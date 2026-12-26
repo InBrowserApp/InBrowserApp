@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator czasu przejścia szlaku",
+  "description": "Oszacuj czas wędrówki na podstawie długości trasy i sumy podejść według reguły Naismitha. Dodaj przerwy i godzinę wyjścia, by sprawdzić, kiedy dotrzesz do celu."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore dei tempi di escursione",
+  "description": "Stima la durata di un’escursione con la regola di Naismith usando distanza e dislivello positivo. Aggiungi soste e ora di partenza per sapere quando arriverai."
+}

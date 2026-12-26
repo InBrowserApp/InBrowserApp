@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de tiempo de senderismo",
+  "description": "Estima la duración de tu ruta según la distancia y el desnivel positivo con la regla de Naismith. Añade las pausas y la hora de salida para prever la llegada."
+}

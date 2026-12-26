@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de tempo de trilha",
+  "description": "Estime a duração da trilha pela distância e pelo ganho de elevação com a regra de Naismith. Inclua as pausas e a hora de saída para prever a chegada."
+}

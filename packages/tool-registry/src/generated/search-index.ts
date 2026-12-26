@@ -66488,6 +66488,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "hiking-time-calculator",
+    category: "time",
+    secondaryCategories: ["geo", "games"],
+    icon: "footprints",
+    tags: [
+      "hiking time",
+      "Naismith's rule",
+      "walking time",
+      "elevation gain",
+      "trekking",
+      "trail planning",
+      "ascent",
+      "hike duration",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مدة المشي في المسارات الجبلية",
+        description:
+          "قدّر مدة المشي حسب المسافة ومجموع الارتفاعات التي تصعدها باستخدام قاعدة نايسميث. أضف مدة الاستراحات ووقت الانطلاق لمعرفة موعد الوصول المتوقع.",
+      },
+      de: {
+        name: "Gehzeitrechner für Wanderungen",
+        description:
+          "Schätze die Gehzeit nach der Naismith-Regel anhand von Strecke und Höhenmetern. Mit Pausen und Startzeit ermittelst du deine voraussichtliche Ankunftszeit.",
+      },
+      en: {
+        name: "Hiking Time Calculator",
+        description:
+          "Estimate how long a hike will take from distance and elevation gain using Naismith’s rule. Add rest stops and a start time to see when you might finish.",
+      },
+      es: {
+        name: "Calculadora de tiempo de senderismo",
+        description:
+          "Estima la duración de tu ruta según la distancia y el desnivel positivo con la regla de Naismith. Añade las pausas y la hora de salida para prever la llegada.",
+      },
+      fr: {
+        name: "Calculateur de temps de randonnée",
+        description:
+          "Estimez la durée selon la distance et le dénivelé positif avec la règle de Naismith. Ajoutez les pauses et l’heure de départ pour prévoir l’arrivée.",
+      },
+      he: {
+        name: "מחשבון זמן הליכה במסלול",
+        description:
+          "העריכו את משך הטיול לפי אורך המסלול והטיפוס המצטבר בעזרת כלל נייסמית׳. הוסיפו הפסקות ושעת יציאה כדי לדעת מתי צפויים לסיים.",
+      },
+      hi: {
+        name: "हाइकिंग समय कैलकुलेटर",
+        description:
+          "दूरी और कुल चढ़ाई से नेस्मिथ के नियम के अनुसार ट्रेक का समय जानें। आराम का समय और निकलने का वक्त भरकर अनुमान लगाएँ कि आप कब पहुँचेंगे।",
+      },
+      id: {
+        name: "Kalkulator Waktu Pendakian",
+        description:
+          "Perkirakan waktu pendakian dari jarak dan total kenaikan elevasi dengan aturan Naismith. Masukkan waktu istirahat dan jam berangkat untuk memperkirakan jam tiba.",
+      },
+      it: {
+        name: "Calcolatore dei tempi di escursione",
+        description:
+          "Stima la durata di un’escursione con la regola di Naismith usando distanza e dislivello positivo. Aggiungi soste e ora di partenza per sapere quando arriverai.",
+      },
+      ja: {
+        name: "登山・ハイキングの所要時間計算ツール",
+        description:
+          "距離と累積標高（上り）からネイスミスの法則で歩行時間を試算。休憩時間と出発時刻を入力すると、到着予定時刻もわかります。",
+      },
+      ko: {
+        name: "등산 시간 계산기",
+        description:
+          "네이스미스 법칙으로 코스 거리와 누적 상승 고도에 따른 등산 시간을 계산하세요. 휴식 시간과 출발 시각을 입력하면 도착 예정 시각도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Masa Pendakian",
+        description:
+          "Anggarkan tempoh pendakian berdasarkan jarak dan jumlah kenaikan altitud dengan kaedah Naismith. Masukkan tempoh rehat dan waktu bertolak untuk menganggarkan waktu tiba.",
+      },
+      nl: {
+        name: "Wandeltijd berekenen",
+        description:
+          "Schat je wandeltijd met de regel van Naismith op basis van afstand en hoogtemeters. Vul je pauzes en vertrektijd in om je verwachte aankomsttijd te zien.",
+      },
+      no: {
+        name: "Beregn tidsbruk på fottur",
+        description:
+          "Anslå hvor lang tid turen tar ut fra avstand og høydemeter med Naismiths regel. Legg inn pauser og starttid for å se når du kan være fremme.",
+      },
+      pl: {
+        name: "Kalkulator czasu przejścia szlaku",
+        description:
+          "Oszacuj czas wędrówki na podstawie długości trasy i sumy podejść według reguły Naismitha. Dodaj przerwy i godzinę wyjścia, by sprawdzić, kiedy dotrzesz do celu.",
+      },
+      pt: {
+        name: "Calculadora de tempo de trilha",
+        description:
+          "Estime a duração da trilha pela distância e pelo ganho de elevação com a regra de Naismith. Inclua as pausas e a hora de saída para prever a chegada.",
+      },
+      ru: {
+        name: "Калькулятор времени пешего похода",
+        description:
+          "Оцените время в пути по расстоянию и набору высоты с помощью правила Нейсмита. Укажите длительность привалов и время выхода, чтобы узнать, когда завершите маршрут.",
+      },
+      sv: {
+        name: "Beräkna vandringstid",
+        description:
+          "Uppskatta vandringstiden med Naismiths regel utifrån sträcka och höjdmeter. Lägg till raster och starttid för att se när du beräknas vara framme.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาเดินป่า",
+        description:
+          "ประมาณเวลาเดินป่าจากระยะทางและความสูงสะสมขาขึ้นตามกฎของเนสมิท ระบุเวลาพักและเวลาออกเดินทางเพื่อดูเวลาที่คาดว่าจะถึง",
+      },
+      tr: {
+        name: "Doğa Yürüyüşü Süresi Hesaplama",
+        description:
+          "Naismith kuralıyla mesafe ve toplam tırmanışa göre yürüyüş süresini hesaplayın. Molaları ve çıkış saatini girerek tahmini varış saatinizi öğrenin.",
+      },
+      vi: {
+        name: "Tính thời gian đi bộ đường dài",
+        description:
+          "Ước tính thời gian đi bộ đường dài theo quy tắc Naismith dựa trên quãng đường và tổng độ cao leo lên. Nhập thời gian nghỉ và giờ khởi hành để dự kiến giờ đến.",
+      },
+      "zh-CN": {
+        name: "徒步时间计算器",
+        description:
+          "根据路线里程和累计爬升，用奈史密斯法则估算徒步用时。填入休息时长和出发时间，查看预计几点走完。",
+      },
+      "zh-TW": {
+        name: "健行時間計算機",
+        description:
+          "依步道里程與累積爬升，使用奈史密斯法則估算健行時間。加上休息時間並輸入出發時刻，就能預估幾點走完。",
+      },
+    },
+  },
+  {
     slug: "histogram-maker",
     category: "math",
     secondaryCategories: ["science", "diagram"],

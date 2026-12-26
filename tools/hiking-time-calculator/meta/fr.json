@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de temps de randonnée",
+  "description": "Estimez la durée selon la distance et le dénivelé positif avec la règle de Naismith. Ajoutez les pauses et l’heure de départ pour prévoir l’arrivée."
+}

@@ -46922,6 +46922,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "hiking-time-calculator",
+    language: "ar",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "de",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "en",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "es",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "fr",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "he",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "hi",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "id",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "it",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "ja",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "ko",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "ms",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "nl",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "no",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "pl",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "pt",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "ru",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "sv",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "th",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "tr",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "vi",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "hiking-time-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "histogram-maker",
     language: "ar",
   },

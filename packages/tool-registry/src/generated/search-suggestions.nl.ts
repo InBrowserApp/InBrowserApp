@@ -2553,6 +2553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "highwayhash-hash-text-or-file",
   },
   {
+    category: "time",
+    name: "Wandeltijd berekenen",
+    slug: "hiking-time-calculator",
+  },
+  {
     category: "math",
     name: "Histogram maken",
     slug: "histogram-maker",

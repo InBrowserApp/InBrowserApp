@@ -1,0 +1,4 @@
+{
+  "name": "Beregn tidsbruk på fottur",
+  "description": "Anslå hvor lang tid turen tar ut fra avstand og høydemeter med Naismiths regel. Legg inn pauser og starttid for å se når du kan være fremme."
+}
