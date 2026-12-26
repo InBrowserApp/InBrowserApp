@@ -76,7 +76,7 @@ export function calculate(input: Inputs, lang: string) {
     stack,
     quantity,
   } = values
-  if (errors.size || !a || !b || !height || !x || !y || !stack)
+  if (!a || !b || !height || !x || !y || !stack)
     return { errors, message: "empty" as const }
   const layers = Math.floor(stack / height)
   const fits = (w: number, h: number) => w <= x && h <= y
