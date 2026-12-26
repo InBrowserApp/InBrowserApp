@@ -86390,6 +86390,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "remove-powerpoint-notes",
+    language: "ar",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "de",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "en",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "es",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "fr",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "he",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "hi",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "id",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "it",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "ja",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "ko",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "ms",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "nl",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "no",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "pl",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "pt",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "ru",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "sv",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "th",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "tr",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "vi",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "zh-CN",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "zh-TW",
+  },
+  {
     slug: "rent-affordability-calculator",
     language: "ar",
   },

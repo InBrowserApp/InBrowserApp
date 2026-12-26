@@ -4698,6 +4698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "document",
+    name: "ลบบันทึกย่อผู้บรรยายจาก PowerPoint",
+    slug: "remove-powerpoint-notes",
+  },
+  {
     category: "finance",
     name: "เครื่องคำนวณงบค่าเช่าที่จ่ายไหว",
     slug: "rent-affordability-calculator",

@@ -4698,6 +4698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "document",
+    name: "PowerPoint Konuşmacı Notlarını Kaldır",
+    slug: "remove-powerpoint-notes",
+  },
+  {
     category: "finance",
     name: "Kira Bütçesi Hesaplayıcı",
     slug: "rent-affordability-calculator",

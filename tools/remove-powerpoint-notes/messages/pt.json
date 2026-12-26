@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Escolher apresentação",
+  "changeFile": "Trocar apresentação",
+  "dropHint": "ou arraste um arquivo .pptx para cá",
+  "privacy": "Sua apresentação permanece neste dispositivo.",
+  "hint": "Remove todas as páginas de anotações, inclusive as vazias. O arquivo original não é alterado.",
+  "busy": "Removendo anotações do orador…",
+  "cancel": "Cancelar",
+  "limit": "Escolha um PPTX de até 256 MiB com menos slides ou arquivos incorporados.",
+  "failed": "Não foi possível processar o arquivo. Escolha um .pptx válido, sem assinatura, senha ou macros.",
+  "empty": "Esta apresentação não tem páginas de anotações para remover.",
+  "removed": "Páginas de anotações removidas",
+  "before": "Tamanho original",
+  "after": "Novo tamanho",
+  "warning": "Confira comentários, slides ocultos, metadados e arquivos incorporados antes de compartilhar. Mesmo mídias usadas apenas nas anotações podem permanecer no arquivo.",
+  "download": "Baixar PPTX sem anotações"
+}

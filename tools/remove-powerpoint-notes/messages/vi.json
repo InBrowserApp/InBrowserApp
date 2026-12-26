@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Chọn bài trình chiếu",
+  "changeFile": "Đổi bài trình chiếu",
+  "dropHint": "hoặc thả tệp .pptx vào đây",
+  "privacy": "Bài trình chiếu được giữ trên thiết bị này.",
+  "hint": "Xóa mọi trang ghi chú, kể cả trang trống. Tệp gốc không thay đổi.",
+  "busy": "Đang xóa ghi chú người thuyết trình…",
+  "cancel": "Hủy",
+  "limit": "Chọn PPTX tối đa 256 MiB với ít trang chiếu hoặc tệp nhúng hơn.",
+  "failed": "Không thể xử lý tệp. Chọn .pptx hợp lệ, chưa ký, không có mật khẩu hoặc macro.",
+  "empty": "Bài trình chiếu không có trang ghi chú để xóa.",
+  "removed": "Số trang ghi chú đã xóa",
+  "before": "Kích thước gốc",
+  "after": "Kích thước mới",
+  "warning": "Kiểm tra bình luận, trang chiếu ẩn, siêu dữ liệu và tệp nhúng trước khi chia sẻ. Nội dung đa phương tiện chỉ dùng trong ghi chú vẫn có thể còn trong tệp.",
+  "download": "Tải PPTX không có ghi chú"
+}

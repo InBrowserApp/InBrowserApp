@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Presentatie kiezen",
+  "changeFile": "Presentatie wijzigen",
+  "dropHint": "of zet hier een .pptx-bestand neer",
+  "privacy": "Je presentatie blijft op dit apparaat.",
+  "hint": "Verwijdert alle notitiepagina’s, ook lege. Het oorspronkelijke bestand blijft ongewijzigd.",
+  "busy": "Sprekersnotities verwijderen…",
+  "cancel": "Annuleren",
+  "limit": "Kies een PPTX van maximaal 256 MiB met minder dia’s of ingesloten bestanden.",
+  "failed": "Bestand kon niet worden verwerkt. Kies een geldig, niet-ondertekend .pptx-bestand zonder wachtwoord of macro’s.",
+  "empty": "Deze presentatie heeft geen notitiepagina’s om te verwijderen.",
+  "removed": "Notitiepagina’s verwijderd",
+  "before": "Oorspronkelijke grootte",
+  "after": "Nieuwe grootte",
+  "warning": "Controleer vóór het delen opmerkingen, verborgen dia’s, metadata en ingesloten bestanden. Ook media die alleen in notities zijn gebruikt, kunnen in het bestand achterblijven.",
+  "download": "PPTX zonder notities downloaden"
+}

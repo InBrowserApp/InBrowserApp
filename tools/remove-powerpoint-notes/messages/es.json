@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Elegir presentación",
+  "changeFile": "Cambiar presentación",
+  "dropHint": "o arrastra aquí un archivo .pptx",
+  "privacy": "Tu presentación permanece en este dispositivo.",
+  "hint": "Elimina todas las páginas de notas, incluso las vacías. El archivo original no cambia.",
+  "busy": "Eliminando notas del orador…",
+  "cancel": "Cancelar",
+  "limit": "Elige un PPTX de hasta 256 MiB con menos diapositivas o archivos incrustados.",
+  "failed": "No se pudo procesar el archivo. Elige un .pptx válido, sin firma, contraseña ni macros.",
+  "empty": "Esta presentación no tiene páginas de notas que eliminar.",
+  "removed": "Páginas de notas eliminadas",
+  "before": "Tamaño original",
+  "after": "Nuevo tamaño",
+  "warning": "Revisa comentarios, diapositivas ocultas, metadatos y archivos incrustados antes de compartir. Incluso los medios usados solo en notas pueden permanecer en el archivo.",
+  "download": "Descargar PPTX sin notas"
+}

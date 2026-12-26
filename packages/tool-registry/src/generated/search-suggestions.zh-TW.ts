@@ -4698,6 +4698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "document",
+    name: "移除 PowerPoint 演講者備忘稿",
+    slug: "remove-powerpoint-notes",
+  },
+  {
     category: "finance",
     name: "租金負擔能力計算機",
     slug: "rent-affordability-calculator",

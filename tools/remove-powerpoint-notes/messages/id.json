@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Pilih presentasi",
+  "changeFile": "Ganti presentasi",
+  "dropHint": "atau letakkan file .pptx di sini",
+  "privacy": "Presentasi tetap di perangkat ini.",
+  "hint": "Semua halaman catatan dihapus, termasuk yang kosong. File asli tidak berubah.",
+  "busy": "Menghapus catatan pembicara…",
+  "cancel": "Batal",
+  "limit": "Pilih PPTX hingga 256 MiB dengan lebih sedikit slide atau file tersemat.",
+  "failed": "File tidak dapat diproses. Pilih .pptx yang valid dan tidak ditandatangani, tanpa kata sandi atau makro.",
+  "empty": "Presentasi ini tidak memiliki halaman catatan untuk dihapus.",
+  "removed": "Halaman catatan dihapus",
+  "before": "Ukuran asli",
+  "after": "Ukuran baru",
+  "warning": "Periksa komentar, slide tersembunyi, metadata, dan file tersemat sebelum berbagi. Media yang hanya digunakan dalam catatan pun dapat tetap ada di file.",
+  "download": "Unduh PPTX tanpa catatan"
+}

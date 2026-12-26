@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Velg presentasjon",
+  "changeFile": "Bytt presentasjon",
+  "dropHint": "eller slipp en .pptx-fil her",
+  "privacy": "Presentasjonen blir på denne enheten.",
+  "hint": "Fjerner alle notatsider, også tomme. Originalfilen forblir uendret.",
+  "busy": "Fjerner foredragsnotater…",
+  "cancel": "Avbryt",
+  "limit": "Velg en PPTX på opptil 256 MiB med færre lysbilder eller innebygde filer.",
+  "failed": "Kunne ikke behandle filen. Velg en gyldig, usignert .pptx uten passordbeskyttelse eller makroer.",
+  "empty": "Presentasjonen har ingen notatsider å fjerne.",
+  "removed": "Notatsider fjernet",
+  "before": "Opprinnelig størrelse",
+  "after": "Ny størrelse",
+  "warning": "Kontroller kommentarer, skjulte lysbilder, metadata og innebygde filer før deling. Selv medier som bare ble brukt i notater kan bli igjen i filen.",
+  "download": "Last ned PPTX uten notater"
+}

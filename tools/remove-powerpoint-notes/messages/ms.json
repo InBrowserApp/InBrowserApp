@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Pilih pembentangan",
+  "changeFile": "Tukar pembentangan",
+  "dropHint": "atau letakkan fail .pptx di sini",
+  "privacy": "Pembentangan kekal pada peranti ini.",
+  "hint": "Semua halaman nota dibuang, termasuk yang kosong. Fail asal tidak berubah.",
+  "busy": "Membuang nota penyampai…",
+  "cancel": "Batal",
+  "limit": "Pilih PPTX sehingga 256 MiB dengan kurang slaid atau fail terbenam.",
+  "failed": "Fail tidak dapat diproses. Pilih .pptx sah yang tidak ditandatangani, tanpa kata laluan atau makro.",
+  "empty": "Pembentangan ini tiada halaman nota untuk dibuang.",
+  "removed": "Halaman nota dibuang",
+  "before": "Saiz asal",
+  "after": "Saiz baharu",
+  "warning": "Semak komen, slaid tersembunyi, metadata dan fail terbenam sebelum berkongsi. Media yang hanya digunakan dalam nota juga mungkin kekal dalam fail.",
+  "download": "Muat turun PPTX tanpa nota"
+}

@@ -4698,6 +4698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "document",
+    name: "PowerPoint से वक्ता नोट्स हटाएँ",
+    slug: "remove-powerpoint-notes",
+  },
+  {
     category: "finance",
     name: "किराया वहन क्षमता कैलकुलेटर",
     slug: "rent-affordability-calculator",

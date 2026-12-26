@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Wybierz prezentację",
+  "changeFile": "Zmień prezentację",
+  "dropHint": "lub upuść tutaj plik .pptx",
+  "privacy": "Prezentacja pozostaje na tym urządzeniu.",
+  "hint": "Usuwa wszystkie strony notatek, także puste. Oryginalny plik pozostaje bez zmian.",
+  "busy": "Usuwanie notatek prelegenta…",
+  "cancel": "Anuluj",
+  "limit": "Wybierz plik PPTX do 256 MiB z mniejszą liczbą slajdów lub osadzonych plików.",
+  "failed": "Nie udało się przetworzyć pliku. Wybierz poprawny plik .pptx bez podpisu, ochrony hasłem i makr.",
+  "empty": "Ta prezentacja nie ma stron notatek do usunięcia.",
+  "removed": "Usunięte strony notatek",
+  "before": "Pierwotny rozmiar",
+  "after": "Nowy rozmiar",
+  "warning": "Przed udostępnieniem sprawdź komentarze, ukryte slajdy, metadane i osadzone pliki. Nawet multimedia użyte tylko w notatkach mogą pozostać w pliku.",
+  "download": "Pobierz PPTX bez notatek"
+}

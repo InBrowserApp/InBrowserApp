@@ -4698,6 +4698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "document",
+    name: "Remove PowerPoint Notes",
+    slug: "remove-powerpoint-notes",
+  },
+  {
     category: "finance",
     name: "Rent Affordability Calculator",
     slug: "rent-affordability-calculator",
