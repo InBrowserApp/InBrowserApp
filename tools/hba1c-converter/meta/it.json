@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore HbA1c",
+  "description": "Converti l’HbA1c tra percentuale NGSP (%) e mmol/mol IFCC. Confronta i referti e visualizza la glicemia media stimata (eAG) in mg/dL e mmol/L."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "糖化血色素（HbA1c）換算器",
+  "description": "在 NGSP 百分比（%）與 IFCC mmol/mol 之間轉換糖化血色素（HbA1c），比較檢驗報告並查看估計平均血糖（eAG），單位為 mg/dL 和 mmol/L。"
+}

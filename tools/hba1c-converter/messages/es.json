@@ -1,0 +1,13 @@
+{
+  "hint": "Introduce el valor de HbA1c de tu análisis en cualquiera de los dos campos.",
+  "example": "Probar un ejemplo",
+  "clear": "Borrar",
+  "average": "Glucosa media estimada (eAG)",
+  "note": "Esta estimación abarca aproximadamente 2–3 meses. No es una medición de glucosa actual ni en ayunas.",
+  "outside": "La herramienta muestra la eAG solo cuando la HbA1c redondeada está entre el 5,0 y el 12,0 %.",
+  "percentError": "Introduce un porcentaje de HbA1c entre 3 y 20. Comprueba la unidad de tu informe.",
+  "ifccError": "Introduce un valor de HbA1c entre 9 y 195 mmol/mol. Comprueba la unidad de tu informe.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar"
+}

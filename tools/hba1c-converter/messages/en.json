@@ -1,0 +1,13 @@
+{
+  "hint": "Enter the HbA1c value from your lab report in either field.",
+  "example": "Try an example",
+  "clear": "Clear",
+  "average": "Estimated average glucose (eAG)",
+  "note": "This estimate covers roughly 2–3 months. It is not a current or fasting glucose reading.",
+  "outside": "This tool shows eAG only when HbA1c rounds to 5.0–12.0%.",
+  "percentError": "Enter an HbA1c percentage from 3 to 20. Check the unit on your report.",
+  "ifccError": "Enter an HbA1c value from 9 to 195 mmol/mol. Check the unit on your report.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "copyFailed": "Could not copy"
+}

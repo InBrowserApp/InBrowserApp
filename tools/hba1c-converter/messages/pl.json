@@ -1,0 +1,13 @@
+{
+  "hint": "Wpisz wartość HbA1c z wyniku badania w dowolnym polu.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "average": "Szacowane średnie stężenie glukozy (eAG)",
+  "note": "Oszacowanie obejmuje około 2–3 miesięcy. Nie jest to aktualny pomiar glukozy ani wynik na czczo.",
+  "outside": "Narzędzie pokazuje eAG tylko wtedy, gdy zaokrąglone HbA1c mieści się w zakresie 5,0–12,0%.",
+  "percentError": "Wpisz HbA1c od 3 do 20%. Sprawdź jednostkę na wyniku badania.",
+  "ifccError": "Wpisz HbA1c od 9 do 195 mmol/mol. Sprawdź jednostkę na wyniku badania.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować"
+}

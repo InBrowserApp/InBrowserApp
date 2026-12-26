@@ -548,6 +548,7 @@
     "@tool/har-analyzer": "workspace:*",
     "@tool/har-compare": "workspace:*",
     "@tool/har-sanitizer": "workspace:*",
+    "@tool/hba1c-converter": "workspace:*",
     "@tool/hdf5-viewer": "workspace:*",
     "@tool/hdr-image-viewer": "workspace:*",
     "@tool/headphone-power-calculator": "workspace:*",

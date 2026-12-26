@@ -1,0 +1,13 @@
+{
+  "hint": "Laboratuvar sonucunuzdaki HbA1c değerini alanlardan birine girin.",
+  "example": "Örnek deneyin",
+  "clear": "Temizle",
+  "average": "Tahmini ortalama glukoz (eAG)",
+  "note": "Bu tahmin yaklaşık 2–3 ayı kapsar. Anlık veya açlık glukoz ölçümü değildir.",
+  "outside": "Bu araç eAG değerini yalnızca yuvarlanmış HbA1c %5,0–12,0 aralığında olduğunda gösterir.",
+  "percentError": "3 ile 20 arasında bir HbA1c yüzdesi girin. Sonucunuzdaki birimi kontrol edin.",
+  "ifccError": "9 ile 195 mmol/mol arasında bir HbA1c değeri girin. Sonucunuzdaki birimi kontrol edin.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı"
+}

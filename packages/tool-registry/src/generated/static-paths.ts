@@ -49774,6 +49774,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "hba1c-converter",
+    language: "ar",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "de",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "en",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "es",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "fr",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "he",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "hi",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "id",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "it",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "ja",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "ko",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "ms",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "nl",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "no",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "pl",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "pt",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "ru",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "sv",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "th",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "tr",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "vi",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "hba1c-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "hdf5-viewer",
     language: "ar",
   },

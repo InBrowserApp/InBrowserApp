@@ -1,0 +1,13 @@
+{
+  "hint": "Ange HbA1c-värdet från ditt provsvar i valfritt fält.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "average": "Uppskattat medelglukos (eAG)",
+  "note": "Uppskattningen omfattar ungefär 2–3 månader. Det är inte ett aktuellt glukosvärde eller fasteglukos.",
+  "outside": "Verktyget visar eAG endast när HbA1c avrundas till 5,0–12,0 %.",
+  "percentError": "Ange ett HbA1c-värde i procent mellan 3 och 20. Kontrollera enheten i ditt provsvar.",
+  "ifccError": "Ange ett HbA1c-värde mellan 9 och 195 mmol/mol. Kontrollera enheten i ditt provsvar.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera"
+}

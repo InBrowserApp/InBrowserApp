@@ -1,0 +1,4 @@
+{
+  "name": "HbA1c-Umrechner",
+  "description": "HbA1c zwischen NGSP-Prozent (%) und IFCC mmol/mol umrechnen. Laborwerte vergleichen und den geschätzten mittleren Glukosewert (eAG) in mg/dL und mmol/L anzeigen."
+}

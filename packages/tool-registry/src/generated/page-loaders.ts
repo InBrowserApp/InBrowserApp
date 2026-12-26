@@ -692,6 +692,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "har-analyzer": () => import("@tool/har-analyzer/page"),
   "har-compare": () => import("@tool/har-compare/page"),
   "har-sanitizer": () => import("@tool/har-sanitizer/page"),
+  "hba1c-converter": () => import("@tool/hba1c-converter/page"),
   "hdf5-viewer": () => import("@tool/hdf5-viewer/page"),
   "hdr-image-viewer": () => import("@tool/hdr-image-viewer/page"),
   "headphone-power-calculator": () =>

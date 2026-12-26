@@ -72795,6 +72795,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["har-analyzer"],
   },
   {
+    slug: "hba1c-converter",
+    category: "science",
+    secondaryCategories: ["math"],
+    icon: "droplets",
+    tags: [
+      "HbA1c converter",
+      "A1C calculator",
+      "glycated hemoglobin",
+      "glycated haemoglobin",
+      "NGSP",
+      "DCCT",
+      "IFCC",
+      "percent to mmol/mol",
+      "estimated average glucose",
+      "eAG",
+      "mg/dL",
+      "mmol/L",
+    ],
+    locales: {
+      ar: {
+        name: "محول HbA1c",
+        description:
+          "حوّل HbA1c بين نسبة NGSP المئوية (%) ووحدة IFCC مليمول/مول. قارن تقارير المختبر واطّلع على متوسط الغلوكوز المقدّر (eAG) بوحدتي ملغم/ديسيلتر ومليمول/لتر.",
+      },
+      de: {
+        name: "HbA1c-Umrechner",
+        description:
+          "HbA1c zwischen NGSP-Prozent (%) und IFCC mmol/mol umrechnen. Laborwerte vergleichen und den geschätzten mittleren Glukosewert (eAG) in mg/dL und mmol/L anzeigen.",
+      },
+      en: {
+        name: "HbA1c Converter",
+        description:
+          "Convert HbA1c between NGSP percent (%) and IFCC mmol/mol. Compare lab reports and see estimated average glucose (eAG) in mg/dL and mmol/L.",
+      },
+      es: {
+        name: "Conversor de HbA1c",
+        description:
+          "Convierte la HbA1c entre porcentaje NGSP (%) y mmol/mol IFCC. Compara resultados de laboratorio y consulta la glucosa media estimada (eAG) en mg/dL y mmol/L.",
+      },
+      fr: {
+        name: "Convertisseur HbA1c",
+        description:
+          "Convertissez le taux d’HbA1c entre le pourcentage NGSP (%) et les mmol/mol IFCC. Comparez les résultats de laboratoire et consultez la glycémie moyenne estimée (eAG) en mg/dL et mmol/L.",
+      },
+      he: {
+        name: "ממיר HbA1c",
+        description:
+          "המרת HbA1c בין אחוזי NGSP ליחידות IFCC של mmol/mol. השוואת תוצאות מעבדה והצגת ממוצע גלוקוז משוער (eAG) ב־mg/dL וב־mmol/L.",
+      },
+      hi: {
+        name: "HbA1c कन्वर्टर",
+        description:
+          "HbA1c को NGSP प्रतिशत (%) और IFCC mmol/mol के बीच बदलें। लैब रिपोर्ट की तुलना करें और अनुमानित औसत ग्लूकोज़ (eAG) mg/dL और mmol/L में देखें।",
+      },
+      id: {
+        name: "Konverter HbA1c",
+        description:
+          "Konversi HbA1c antara persen NGSP (%) dan IFCC mmol/mol. Bandingkan hasil laboratorium dan lihat estimasi rata-rata glukosa (eAG) dalam mg/dL dan mmol/L.",
+      },
+      it: {
+        name: "Convertitore HbA1c",
+        description:
+          "Converti l’HbA1c tra percentuale NGSP (%) e mmol/mol IFCC. Confronta i referti e visualizza la glicemia media stimata (eAG) in mg/dL e mmol/L.",
+      },
+      ja: {
+        name: "HbA1c換算",
+        description:
+          "HbA1cをNGSPの百分率（%）とIFCCのmmol/molの間で換算。検査結果を比較し、推算平均血糖値（eAG）をmg/dLとmmol/Lで確認できます。",
+      },
+      ko: {
+        name: "당화혈색소(HbA1c) 변환기",
+        description:
+          "HbA1c를 NGSP 백분율(%)과 IFCC mmol/mol 사이에서 변환하고 검사 결과를 비교하며 추정 평균 혈당(eAG)을 mg/dL과 mmol/L로 확인하세요.",
+      },
+      ms: {
+        name: "Penukar HbA1c",
+        description:
+          "Tukar HbA1c antara peratus NGSP (%) dan IFCC mmol/mol. Bandingkan laporan makmal dan lihat anggaran purata glukosa (eAG) dalam mg/dL dan mmol/L.",
+      },
+      nl: {
+        name: "HbA1c omrekenen",
+        description:
+          "Reken HbA1c om tussen NGSP-procent (%) en IFCC mmol/mol. Vergelijk laboratoriumuitslagen en bekijk de geschatte gemiddelde glucosewaarde (eAG) in mg/dL en mmol/L.",
+      },
+      no: {
+        name: "HbA1c-omregner",
+        description:
+          "Regn om HbA1c mellom NGSP-prosent (%) og IFCC mmol/mol. Sammenlign prøvesvar og se estimert gjennomsnittlig glukose (eAG) i mg/dL og mmol/L.",
+      },
+      pl: {
+        name: "Przelicznik HbA1c",
+        description:
+          "Przelicz HbA1c między procentami NGSP a mmol/mol IFCC. Porównaj wyniki badań i sprawdź szacowane średnie stężenie glukozy (eAG) w mg/dl i mmol/l.",
+      },
+      pt: {
+        name: "Conversor de HbA1c",
+        description:
+          "Converta a HbA1c entre percentagem NGSP (%) e mmol/mol IFCC. Compare resultados laboratoriais e veja a glicose média estimada (eAG) em mg/dL e mmol/L.",
+      },
+      ru: {
+        name: "Конвертер HbA1c",
+        description:
+          "Перевод HbA1c между процентами NGSP и ммоль/моль IFCC. Сравните результаты анализов и узнайте расчётный средний уровень глюкозы (eAG) в мг/дл и ммоль/л.",
+      },
+      sv: {
+        name: "HbA1c-omvandlare",
+        description:
+          "Omvandla HbA1c mellan NGSP-procent (%) och IFCC mmol/mol. Jämför provsvar och se uppskattat medelglukos (eAG) i mg/dL och mmol/L.",
+      },
+      th: {
+        name: "เครื่องแปลงค่า HbA1c",
+        description:
+          "แปลงค่า HbA1c ระหว่างร้อยละ NGSP (%) และ IFCC mmol/mol เปรียบเทียบผลตรวจและดูค่าน้ำตาลเฉลี่ยโดยประมาณ (eAG) ในหน่วย mg/dL และ mmol/L",
+      },
+      tr: {
+        name: "HbA1c Dönüştürücü",
+        description:
+          "HbA1c değerini NGSP yüzdesi (%) ile IFCC mmol/mol arasında dönüştürün. Laboratuvar sonuçlarını karşılaştırın ve tahmini ortalama glukozu (eAG) mg/dL ve mmol/L cinsinden görün.",
+      },
+      vi: {
+        name: "Chuyển đổi HbA1c",
+        description:
+          "Chuyển đổi HbA1c giữa phần trăm NGSP (%) và IFCC mmol/mol. So sánh kết quả xét nghiệm và xem đường huyết trung bình ước tính (eAG) theo mg/dL và mmol/L.",
+      },
+      "zh-CN": {
+        name: "糖化血红蛋白（HbA1c）换算器",
+        description:
+          "在 NGSP 百分比（%）和 IFCC mmol/mol 之间换算糖化血红蛋白（HbA1c），比较检验报告并查看估算平均血糖（eAG），单位为 mg/dL 和 mmol/L。",
+      },
+      "zh-TW": {
+        name: "糖化血色素（HbA1c）換算器",
+        description:
+          "在 NGSP 百分比（%）與 IFCC mmol/mol 之間轉換糖化血色素（HbA1c），比較檢驗報告並查看估計平均血糖（eAG），單位為 mg/dL 和 mmol/L。",
+      },
+    },
+    relatedTools: ["unit-converter", "date-age-calculator", "bmi-calculator"],
+  },
+  {
     slug: "hdf5-viewer",
     category: "developer",
     icon: "database",
@@ -260647,6 +260785,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["http-inspection"],
     relatedTools: ["har-analyzer"],
+  },
+  "hba1c-converter": {
+    slug: "hba1c-converter",
+    category: "science",
+    secondaryCategories: ["math"],
+    icon: "droplets",
+    tags: [
+      "HbA1c converter",
+      "A1C calculator",
+      "glycated hemoglobin",
+      "glycated haemoglobin",
+      "NGSP",
+      "DCCT",
+      "IFCC",
+      "percent to mmol/mol",
+      "estimated average glucose",
+      "eAG",
+      "mg/dL",
+      "mmol/L",
+    ],
+    locales: {
+      ar: {
+        name: "محول HbA1c",
+        description:
+          "حوّل HbA1c بين نسبة NGSP المئوية (%) ووحدة IFCC مليمول/مول. قارن تقارير المختبر واطّلع على متوسط الغلوكوز المقدّر (eAG) بوحدتي ملغم/ديسيلتر ومليمول/لتر.",
+      },
+      de: {
+        name: "HbA1c-Umrechner",
+        description:
+          "HbA1c zwischen NGSP-Prozent (%) und IFCC mmol/mol umrechnen. Laborwerte vergleichen und den geschätzten mittleren Glukosewert (eAG) in mg/dL und mmol/L anzeigen.",
+      },
+      en: {
+        name: "HbA1c Converter",
+        description:
+          "Convert HbA1c between NGSP percent (%) and IFCC mmol/mol. Compare lab reports and see estimated average glucose (eAG) in mg/dL and mmol/L.",
+      },
+      es: {
+        name: "Conversor de HbA1c",
+        description:
+          "Convierte la HbA1c entre porcentaje NGSP (%) y mmol/mol IFCC. Compara resultados de laboratorio y consulta la glucosa media estimada (eAG) en mg/dL y mmol/L.",
+      },
+      fr: {
+        name: "Convertisseur HbA1c",
+        description:
+          "Convertissez le taux d’HbA1c entre le pourcentage NGSP (%) et les mmol/mol IFCC. Comparez les résultats de laboratoire et consultez la glycémie moyenne estimée (eAG) en mg/dL et mmol/L.",
+      },
+      he: {
+        name: "ממיר HbA1c",
+        description:
+          "המרת HbA1c בין אחוזי NGSP ליחידות IFCC של mmol/mol. השוואת תוצאות מעבדה והצגת ממוצע גלוקוז משוער (eAG) ב־mg/dL וב־mmol/L.",
+      },
+      hi: {
+        name: "HbA1c कन्वर्टर",
+        description:
+          "HbA1c को NGSP प्रतिशत (%) और IFCC mmol/mol के बीच बदलें। लैब रिपोर्ट की तुलना करें और अनुमानित औसत ग्लूकोज़ (eAG) mg/dL और mmol/L में देखें।",
+      },
+      id: {
+        name: "Konverter HbA1c",
+        description:
+          "Konversi HbA1c antara persen NGSP (%) dan IFCC mmol/mol. Bandingkan hasil laboratorium dan lihat estimasi rata-rata glukosa (eAG) dalam mg/dL dan mmol/L.",
+      },
+      it: {
+        name: "Convertitore HbA1c",
+        description:
+          "Converti l’HbA1c tra percentuale NGSP (%) e mmol/mol IFCC. Confronta i referti e visualizza la glicemia media stimata (eAG) in mg/dL e mmol/L.",
+      },
+      ja: {
+        name: "HbA1c換算",
+        description:
+          "HbA1cをNGSPの百分率（%）とIFCCのmmol/molの間で換算。検査結果を比較し、推算平均血糖値（eAG）をmg/dLとmmol/Lで確認できます。",
+      },
+      ko: {
+        name: "당화혈색소(HbA1c) 변환기",
+        description:
+          "HbA1c를 NGSP 백분율(%)과 IFCC mmol/mol 사이에서 변환하고 검사 결과를 비교하며 추정 평균 혈당(eAG)을 mg/dL과 mmol/L로 확인하세요.",
+      },
+      ms: {
+        name: "Penukar HbA1c",
+        description:
+          "Tukar HbA1c antara peratus NGSP (%) dan IFCC mmol/mol. Bandingkan laporan makmal dan lihat anggaran purata glukosa (eAG) dalam mg/dL dan mmol/L.",
+      },
+      nl: {
+        name: "HbA1c omrekenen",
+        description:
+          "Reken HbA1c om tussen NGSP-procent (%) en IFCC mmol/mol. Vergelijk laboratoriumuitslagen en bekijk de geschatte gemiddelde glucosewaarde (eAG) in mg/dL en mmol/L.",
+      },
+      no: {
+        name: "HbA1c-omregner",
+        description:
+          "Regn om HbA1c mellom NGSP-prosent (%) og IFCC mmol/mol. Sammenlign prøvesvar og se estimert gjennomsnittlig glukose (eAG) i mg/dL og mmol/L.",
+      },
+      pl: {
+        name: "Przelicznik HbA1c",
+        description:
+          "Przelicz HbA1c między procentami NGSP a mmol/mol IFCC. Porównaj wyniki badań i sprawdź szacowane średnie stężenie glukozy (eAG) w mg/dl i mmol/l.",
+      },
+      pt: {
+        name: "Conversor de HbA1c",
+        description:
+          "Converta a HbA1c entre percentagem NGSP (%) e mmol/mol IFCC. Compare resultados laboratoriais e veja a glicose média estimada (eAG) em mg/dL e mmol/L.",
+      },
+      ru: {
+        name: "Конвертер HbA1c",
+        description:
+          "Перевод HbA1c между процентами NGSP и ммоль/моль IFCC. Сравните результаты анализов и узнайте расчётный средний уровень глюкозы (eAG) в мг/дл и ммоль/л.",
+      },
+      sv: {
+        name: "HbA1c-omvandlare",
+        description:
+          "Omvandla HbA1c mellan NGSP-procent (%) och IFCC mmol/mol. Jämför provsvar och se uppskattat medelglukos (eAG) i mg/dL och mmol/L.",
+      },
+      th: {
+        name: "เครื่องแปลงค่า HbA1c",
+        description:
+          "แปลงค่า HbA1c ระหว่างร้อยละ NGSP (%) และ IFCC mmol/mol เปรียบเทียบผลตรวจและดูค่าน้ำตาลเฉลี่ยโดยประมาณ (eAG) ในหน่วย mg/dL และ mmol/L",
+      },
+      tr: {
+        name: "HbA1c Dönüştürücü",
+        description:
+          "HbA1c değerini NGSP yüzdesi (%) ile IFCC mmol/mol arasında dönüştürün. Laboratuvar sonuçlarını karşılaştırın ve tahmini ortalama glukozu (eAG) mg/dL ve mmol/L cinsinden görün.",
+      },
+      vi: {
+        name: "Chuyển đổi HbA1c",
+        description:
+          "Chuyển đổi HbA1c giữa phần trăm NGSP (%) và IFCC mmol/mol. So sánh kết quả xét nghiệm và xem đường huyết trung bình ước tính (eAG) theo mg/dL và mmol/L.",
+      },
+      "zh-CN": {
+        name: "糖化血红蛋白（HbA1c）换算器",
+        description:
+          "在 NGSP 百分比（%）和 IFCC mmol/mol 之间换算糖化血红蛋白（HbA1c），比较检验报告并查看估算平均血糖（eAG），单位为 mg/dL 和 mmol/L。",
+      },
+      "zh-TW": {
+        name: "糖化血色素（HbA1c）換算器",
+        description:
+          "在 NGSP 百分比（%）與 IFCC mmol/mol 之間轉換糖化血色素（HbA1c），比較檢驗報告並查看估計平均血糖（eAG），單位為 mg/dL 和 mmol/L。",
+      },
+    },
+    relatedTools: ["unit-converter", "date-age-calculator", "bmi-calculator"],
   },
   "hdf5-viewer": {
     slug: "hdf5-viewer",

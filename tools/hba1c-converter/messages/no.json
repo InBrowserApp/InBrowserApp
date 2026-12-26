@@ -1,0 +1,13 @@
+{
+  "hint": "Skriv inn HbA1c-verdien fra prøvesvaret i ett av feltene.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "average": "Estimert gjennomsnittlig glukose (eAG)",
+  "note": "Estimatet dekker omtrent 2–3 måneder. Det er ikke en aktuell eller fastende glukosemåling.",
+  "outside": "Verktøyet viser eAG bare når HbA1c avrundet er mellom 5,0 og 12,0 %.",
+  "percentError": "Skriv inn en HbA1c-prosent mellom 3 og 20. Kontroller enheten i prøvesvaret.",
+  "ifccError": "Skriv inn en HbA1c-verdi mellom 9 og 195 mmol/mol. Kontroller enheten i prøvesvaret.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere"
+}

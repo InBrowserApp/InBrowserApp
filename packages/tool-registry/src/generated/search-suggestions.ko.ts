@@ -2708,6 +2708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "har-sanitizer",
   },
   {
+    category: "science",
+    name: "당화혈색소(HbA1c) 변환기",
+    slug: "hba1c-converter",
+  },
+  {
     category: "developer",
     name: "HDF5 뷰어",
     slug: "hdf5-viewer",

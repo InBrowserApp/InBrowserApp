@@ -1,0 +1,4 @@
+{
+  "name": "당화혈색소(HbA1c) 변환기",
+  "description": "HbA1c를 NGSP 백분율(%)과 IFCC mmol/mol 사이에서 변환하고 검사 결과를 비교하며 추정 평균 혈당(eAG)을 mg/dL과 mmol/L로 확인하세요."
+}

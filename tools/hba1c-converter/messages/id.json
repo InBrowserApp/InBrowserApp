@@ -1,0 +1,13 @@
+{
+  "hint": "Masukkan nilai HbA1c dari hasil laboratorium pada salah satu kolom.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "average": "Estimasi rata-rata glukosa (eAG)",
+  "note": "Estimasi ini mencakup sekitar 2–3 bulan, bukan kadar glukosa saat ini atau saat puasa.",
+  "outside": "Alat ini hanya menampilkan eAG jika HbA1c setelah pembulatan berada dalam rentang 5,0–12,0%.",
+  "percentError": "Masukkan persentase HbA1c antara 3 dan 20. Periksa satuan pada hasil laboratorium.",
+  "ifccError": "Masukkan nilai HbA1c antara 9 dan 195 mmol/mol. Periksa satuan pada hasil laboratorium.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "copyFailed": "Tidak dapat menyalin"
+}

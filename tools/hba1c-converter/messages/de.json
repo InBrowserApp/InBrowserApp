@@ -1,0 +1,13 @@
+{
+  "hint": "Geben Sie den HbA1c-Wert aus Ihrem Laborbefund in eines der Felder ein.",
+  "example": "Beispiel ausprobieren",
+  "clear": "Löschen",
+  "average": "Geschätzter mittlerer Glukosewert (eAG)",
+  "note": "Diese Schätzung umfasst etwa 2–3 Monate. Sie ist kein aktueller oder Nüchternblutzuckerwert.",
+  "outside": "Das Tool zeigt den eAG nur an, wenn der HbA1c-Wert auf 5,0–12,0 % gerundet wird.",
+  "percentError": "Geben Sie einen HbA1c-Prozentwert von 3 bis 20 ein. Prüfen Sie die Einheit auf Ihrem Befund.",
+  "ifccError": "Geben Sie einen HbA1c-Wert von 9 bis 195 mmol/mol ein. Prüfen Sie die Einheit auf Ihrem Befund.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

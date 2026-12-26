@@ -1,0 +1,13 @@
+{
+  "hint": "在任一欄位輸入檢驗報告上的 HbA1c 數值。",
+  "example": "試用範例",
+  "clear": "清除",
+  "average": "估計平均血糖（eAG）",
+  "note": "此估計值反映約 2–3 個月的情況，並非目前或空腹血糖讀數。",
+  "outside": "只有 HbA1c 四捨五入後為 5.0–12.0% 時，本工具才顯示 eAG。",
+  "percentError": "請輸入 3 到 20 之間的 HbA1c 百分比，並確認報告上的單位。",
+  "ifccError": "請輸入 9 到 195 mmol/mol 之間的 HbA1c 數值，並確認報告上的單位。",
+  "copy": "複製結果",
+  "copied": "已複製",
+  "copyFailed": "無法複製"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "HbA1c Dönüştürücü",
+  "description": "HbA1c değerini NGSP yüzdesi (%) ile IFCC mmol/mol arasında dönüştürün. Laboratuvar sonuçlarını karşılaştırın ve tahmini ortalama glukozu (eAG) mg/dL ve mmol/L cinsinden görün."
+}

@@ -1,0 +1,13 @@
+{
+  "hint": "Masukkan nilai HbA1c daripada laporan makmal dalam mana-mana ruangan.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "average": "Anggaran purata glukosa (eAG)",
+  "note": "Anggaran ini meliputi kira-kira 2–3 bulan. Ia bukan bacaan glukosa semasa atau ketika berpuasa.",
+  "outside": "Alat ini hanya memaparkan eAG apabila HbA1c yang dibundarkan berada dalam julat 5.0–12.0%.",
+  "percentError": "Masukkan peratus HbA1c dari 3 hingga 20. Semak unit pada laporan anda.",
+  "ifccError": "Masukkan nilai HbA1c dari 9 hingga 195 mmol/mol. Semak unit pada laporan anda.",
+  "copy": "Salin keputusan",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin"
+}
