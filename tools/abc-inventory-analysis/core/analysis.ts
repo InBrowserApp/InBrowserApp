@@ -27,8 +27,10 @@ export function inventory(text: string, header: boolean, lang: string) {
   } catch {
     return { error: "invalid" } as const
   }
-  const records = data.rows.filter((_, i) => !data.blankRows?.has(i))
-  const width = records[0]?.length
+  const records = [...data.rows.entries()].filter(
+    ([i]) => !data.blankRows?.has(i)
+  )
+  const width = records[0]?.[1].length
   if ((width !== 2 && width !== 3) || data.format.directive)
     return { error: "invalid" } as const
   const first = header ? 1 : 0
@@ -37,16 +39,17 @@ export function inventory(text: string, header: boolean, lang: string) {
   const seen = new Set<string>()
   const exported = new Set<string>()
   const items: Item[] = []
+  const one = new D(1)
   let total = new D(0)
   for (let i = first; i < records.length; i++) {
-    const fields = records[i]!
+    const [index, fields] = records[i]!
     if (fields.length !== width) return { error: "invalid" } as const
     const sku = fields[0]!.trim()
     const quantity = amount(fields[1]!, lang)
-    const cost = width === 3 ? amount(fields[2]!, lang) : new D(1)
+    const cost = width === 3 ? amount(fields[2]!, lang) : one
     if (!sku || /[\r\n\t]/.test(sku) || !quantity || !cost)
-      return { error: "row", row: i + 1 } as const
-    if (seen.has(sku)) return { error: "duplicate", row: i + 1 } as const
+      return { error: "row", row: index + 1 } as const
+    if (seen.has(sku)) return { error: "duplicate", row: index + 1 } as const
     seen.add(sku)
     // oxlint-disable-next-line no-control-regex -- Spreadsheets may ignore leading control characters.
     const safe = /^[\p{Z}\p{Cf}\x00-\x1F]*[=+@\-＝＋＠－]/u.test(sku)
@@ -63,6 +66,8 @@ export function inventory(text: string, header: boolean, lang: string) {
   return { items, total }
 }
 
+export type Limits = { low: Decimal; high: Decimal }
+
 export function targets(a: string, b: string, lang: string) {
   const low = amount(a, lang)
   const high = amount(b, lang)
@@ -71,11 +76,7 @@ export function targets(a: string, b: string, lang: string) {
   return undefined
 }
 
-export function classify(
-  items: Item[],
-  total: Decimal,
-  limits: { low: Decimal; high: Decimal }
-) {
+export function classify(items: Item[], total: Decimal, limits: Limits) {
   const low = total.mul(limits.low)
   const high = total.mul(limits.high)
   const groups = ["A", "B", "C"].map((grade) => ({

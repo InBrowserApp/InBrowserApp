@@ -8,6 +8,8 @@ import { Results } from "./results"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
+const defaultA = "80"
+const defaultB = "95"
 const panel =
   "grid min-w-0 grid-cols-1 content-start gap-3 rounded-xl border bg-card p-4 sm:p-5"
 
@@ -21,8 +23,8 @@ export default function AbcInventoryAnalysis({
   const id = useId()
   const [text, setText] = useState("")
   const [header, setHeader] = useState(false)
-  const [a, setA] = useState("80")
-  const [b, setB] = useState("95")
+  const [a, setA] = useState(defaultA)
+  const [b, setB] = useState(defaultB)
   const hydrate = useCallback((node: HTMLTextAreaElement | null) => {
     if (node?.value) setText(node.value)
   }, [])
@@ -47,6 +49,10 @@ export default function AbcInventoryAnalysis({
             onClick={() => {
               setText(text ? "" : example)
               setHeader(false)
+              if (!text) {
+                setA(defaultA)
+                setB(defaultB)
+              }
             }}
           >
             {text ? <Eraser /> : <Sparkles />}

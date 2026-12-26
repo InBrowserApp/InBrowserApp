@@ -58,6 +58,16 @@ test("rejects malformed and ambiguous rows and protected identifier collisions",
   expect(error("a;1\n".repeat(5001))).toBe("large")
   expect(error("あ".repeat(90000))).toBe("large")
 })
+test("points to original row numbers across blank lines", () => {
+  expect(inventory("a;5\n\na;4", false, "en")).toEqual({
+    error: "duplicate",
+    row: 3,
+  })
+  expect(inventory("sku;value\n\na;5\n\nb;bad", true, "en")).toEqual({
+    error: "row",
+    row: 5,
+  })
+})
 test("requires increasing cumulative targets inside 0 and 100", () => {
   for (const [a, b] of [
     ["", "95"],
@@ -83,7 +93,9 @@ test("recomputes classes and removes stale export actions on errors", () => {
   change("A + B (%)", "50")
   screen.getByText(m.invalidTargets)
   expect(screen.queryByText(m.download)).toBeNull()
-  change("A + B (%)", "95")
+  fireEvent.click(screen.getByText(m.clear))
+  fireEvent.click(screen.getByText(m.example))
+  expect(screen.getAllByRole("row")[2]!.children[1]!.textContent).toBe("A")
   fireEvent.click(screen.getByText(m.clear))
   change(m.input, "zero;0")
   screen.getByText(m.zero)

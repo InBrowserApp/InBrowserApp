@@ -5,7 +5,7 @@ import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { Download } from "@workspace/ui/icons"
-import { classify, type Item } from "./core/analysis"
+import { classify, type Item, type Limits } from "./core/analysis"
 import type { Messages } from "./client"
 
 export function Results({
@@ -19,7 +19,7 @@ export function Results({
   lang: string
   items: Item[]
   total: Decimal
-  limits: { low: Decimal; high: Decimal }
+  limits: Limits
 }) {
   const { ranked, groups } = classify(items, total, limits)
   const number = new Intl.NumberFormat(lang, { maximumFractionDigits: 20 })
@@ -124,7 +124,7 @@ export function Results({
         tabIndex={0}
         className="max-h-96 overflow-auto rounded-lg focus-visible:ring-2 focus-visible:ring-ring"
       >
-        <table className="w-full text-end text-xs tabular-nums sm:min-w-[32rem] sm:text-sm [&_td]:max-w-56 [&_td]:border-b [&_td]:px-1 [&_td]:py-3 sm:[&_td]:px-3 [&_td:not(:first-child)]:whitespace-nowrap [&_th]:bg-muted [&_th]:px-1 [&_th]:py-3 [&_th]:text-end [&_th]:[overflow-wrap:normal] [&_th]:hyphens-auto sm:[&_th]:px-3 [&_tr>*:first-child]:text-start [&_tr>*:nth-child(2)]:text-center">
+        <table className="w-full text-end text-xs tabular-nums sm:min-w-[32rem] sm:text-sm [&_td]:border-b [&_td]:px-1 [&_td]:py-3 sm:[&_td]:px-3 [&_td:not(:first-child)]:whitespace-nowrap [&_th]:bg-muted [&_th]:px-1 [&_th]:py-3 [&_th]:text-end [&_th]:[overflow-wrap:normal] [&_th]:hyphens-auto sm:[&_th]:px-3 [&_tr>*:first-child]:text-start [&_tr>*:nth-child(2)]:text-center">
           <thead className="sticky top-0">
             <tr>
               {headings.map((h) => (
@@ -137,7 +137,7 @@ export function Results({
           <tbody>
             {ranked.slice(0, 50).map((r) => (
               <tr key={r.sku}>
-                <td className="min-w-11 whitespace-pre-wrap">
+                <td className="max-w-56 min-w-11 whitespace-pre-wrap">
                   <bdi>{r.sku}</bdi>
                 </td>
                 <td className="font-semibold">{r.grade}</td>
