@@ -159130,6 +159130,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "tcx-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["geo"],
+    icon: "table-2",
+    tags: [
+      "TCX to CSV",
+      "Garmin TCX",
+      "activity",
+      "Training Center XML",
+      "heart rate",
+      "cycling power",
+      "cadence",
+      "GPS",
+      "Excel",
+      "indoor trainer",
+    ],
+    locales: {
+      ar: {
+        name: "محول TCX إلى CSV",
+        description:
+          "حوّل تمارين ومسارات TCX إلى CSV مع الوقت ومعدل القلب والتدوير والسرعة والقدرة وإحداثيات GPS اختيارية.",
+      },
+      de: {
+        name: "TCX in CSV umwandeln",
+        description:
+          "Wandle TCX-Trainings und Strecken im Browser in CSV um. Exportiere aufgezeichnete Zeiten, Herzfrequenz, Kadenz, Geschwindigkeit und Leistung für Excel mit optionalen GPS-Koordinaten.",
+      },
+      en: {
+        name: "TCX to CSV Converter",
+        description:
+          "Convert TCX workouts and courses to CSV in your browser. Export recorded times, heart rate, cadence, speed and power for Excel, with optional GPS coordinates.",
+      },
+      es: {
+        name: "Convertidor de TCX a CSV",
+        description:
+          "Convierte entrenamientos y recorridos TCX a CSV en el navegador. Exporta horas registradas, frecuencia cardíaca, cadencia, velocidad y potencia para Excel, con coordenadas GPS opcionales.",
+      },
+      fr: {
+        name: "Convertisseur TCX en CSV",
+        description:
+          "Convertissez des entraînements et parcours TCX en CSV dans votre navigateur. Exportez les heures enregistrées, la fréquence cardiaque, la cadence, la vitesse et la puissance pour Excel, avec les coordonnées GPS en option.",
+      },
+      he: {
+        name: "ממיר TCX ל־CSV",
+        description:
+          "המירו אימוני ומסלולי TCX ל־CSV עם זמן מוקלט, דופק, קצב, מהירות והספק וקואורדינטות GPS אופציונליות.",
+      },
+      hi: {
+        name: "TCX से CSV कन्वर्टर",
+        description:
+          "TCX कसरत और कोर्स को CSV में बदलें। दर्ज समय, हृदय गति, कैडेंस, गति और शक्ति वैकल्पिक GPS निर्देशांक सहित निर्यात करें।",
+      },
+      id: {
+        name: "Konverter TCX ke CSV",
+        description:
+          "Konversi latihan dan rute TCX ke CSV dengan waktu, denyut jantung, kadensi, kecepatan, daya, dan koordinat GPS opsional.",
+      },
+      it: {
+        name: "Convertitore da TCX a CSV",
+        description:
+          "Converti allenamenti e percorsi TCX in CSV nel browser. Esporta orari registrati, frequenza cardiaca, cadenza, velocità e potenza per Excel, con coordinate GPS opzionali.",
+      },
+      ja: {
+        name: "TCXからCSVへの変換",
+        description:
+          "TCXのワークアウトやコースをブラウザーでCSVに変換。記録時刻、心拍数、ケイデンス、速度、パワーをExcel向けに出力し、GPS座標も追加できます。",
+      },
+      ko: {
+        name: "TCX를 CSV로 변환",
+        description:
+          "브라우저에서 TCX 운동과 코스를 CSV로 변환하세요. 기록 시간, 심박수, 케이던스, 속도와 파워를 Excel용으로 내보내고 GPS 좌표도 선택할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar TCX kepada CSV",
+        description:
+          "Tukar latihan dan laluan TCX kepada CSV dengan masa, kadar denyutan jantung, kadens, kelajuan, kuasa dan koordinat GPS pilihan.",
+      },
+      nl: {
+        name: "TCX naar CSV converter",
+        description:
+          "Converteer TCX-trainingen en parcoursen naar CSV in je browser. Exporteer tijden, hartslag, cadans, snelheid en vermogen voor Excel, met optionele GPS-coördinaten.",
+      },
+      no: {
+        name: "TCX til CSV",
+        description:
+          "Konverter TCX-treningsøkter og løyper til CSV i nettleseren. Eksporter registrerte tider, puls, frekvens, fart og effekt til Excel, med valgfrie GPS-koordinater.",
+      },
+      pl: {
+        name: "Konwerter TCX na CSV",
+        description:
+          "Konwertuj treningi i trasy TCX do CSV w przeglądarce. Eksportuj zapisane czasy, tętno, kadencję, prędkość i moc do Excela z opcjonalnymi współrzędnymi GPS.",
+      },
+      pt: {
+        name: "Conversor de TCX para CSV",
+        description:
+          "Converta treinos e percursos TCX em CSV no navegador. Exporte horários registrados, frequência cardíaca, cadência, velocidade e potência para o Excel, com coordenadas GPS opcionais.",
+      },
+      ru: {
+        name: "Конвертер TCX в CSV",
+        description:
+          "Преобразуйте тренировки и маршруты TCX в CSV в браузере. Экспортируйте время, пульс, каденс, скорость и мощность в Excel с координатами GPS по желанию.",
+      },
+      sv: {
+        name: "TCX till CSV",
+        description:
+          "Konvertera TCX-träningspass och banor till CSV i webbläsaren. Exportera registrerade tider, puls, kadens, hastighet och effekt till Excel med valfria GPS-koordinater.",
+      },
+      th: {
+        name: "แปลง TCX เป็น CSV",
+        description:
+          "แปลงการออกกำลังกายและเส้นทาง TCX เป็น CSV ในเบราว์เซอร์ ส่งออกเวลาที่บันทึก อัตราการเต้นหัวใจ รอบขา ความเร็ว และกำลังไปใช้ใน Excel พร้อมเลือกพิกัด GPS ได้",
+      },
+      tr: {
+        name: "TCX CSV Dönüştürücü",
+        description:
+          "TCX antrenmanlarını ve rotalarını tarayıcınızda CSV’ye dönüştürün. Kaydedilen zaman, kalp atış hızı, kadans, hız ve gücü isteğe bağlı GPS koordinatlarıyla Excel için dışa aktarın.",
+      },
+      vi: {
+        name: "Chuyển TCX sang CSV",
+        description:
+          "Chuyển bài tập và lộ trình TCX sang CSV trong trình duyệt. Xuất thời gian, nhịp tim, nhịp chân, tốc độ và công suất cho Excel, có thể kèm tọa độ GPS.",
+      },
+      "zh-CN": {
+        name: "TCX 转 CSV 转换器",
+        description:
+          "在浏览器中将 TCX 运动记录和路线转为 CSV。导出时间、心率、踏频、速度和功率供 Excel 使用，也可选择包含 GPS 坐标。",
+      },
+      "zh-TW": {
+        name: "TCX 轉 CSV 轉換器",
+        description:
+          "在瀏覽器中將 TCX 運動紀錄和路線轉為 CSV。匯出時間、心率、踏頻、速度和功率供 Excel 使用，也可選擇包含 GPS 座標。",
+      },
+    },
+  },
+  {
     slug: "tcx-viewer",
     category: "geo",
     icon: "route",

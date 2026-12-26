@@ -1,0 +1,4 @@
+{
+  "name": "TCX to CSV Converter",
+  "description": "Convert TCX workouts and courses to CSV in your browser. Export recorded times, heart rate, cadence, speed and power for Excel, with optional GPS coordinates."
+}

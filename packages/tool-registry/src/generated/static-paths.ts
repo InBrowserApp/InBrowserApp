@@ -112426,6 +112426,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "tcx-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "tcx-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "tcx-viewer",
     language: "ar",
   },

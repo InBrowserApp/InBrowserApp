@@ -1560,6 +1560,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "syntax-tree-generator": () => import("@tool/syntax-tree-generator/page"),
   "tally-counter": () => import("@tool/tally-counter/page"),
   "tank-volume-calculator": () => import("@tool/tank-volume-calculator/page"),
+  "tcx-to-csv-converter": () => import("@tool/tcx-to-csv-converter/page"),
   "tcx-viewer": () => import("@tool/tcx-viewer/page"),
   "telescope-magnification-calculator": () =>
     import("@tool/telescope-magnification-calculator/page"),

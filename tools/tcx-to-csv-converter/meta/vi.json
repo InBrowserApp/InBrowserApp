@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển TCX sang CSV",
+  "description": "Chuyển bài tập và lộ trình TCX sang CSV trong trình duyệt. Xuất thời gian, nhịp tim, nhịp chân, tốc độ và công suất cho Excel, có thể kèm tọa độ GPS."
+}

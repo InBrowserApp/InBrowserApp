@@ -1229,6 +1229,7 @@
     "@tool/syntax-tree-generator": "workspace:*",
     "@tool/tally-counter": "workspace:*",
     "@tool/tank-volume-calculator": "workspace:*",
+    "@tool/tcx-to-csv-converter": "workspace:*",
     "@tool/tcx-viewer": "workspace:*",
     "@tool/telescope-magnification-calculator": "workspace:*",
     "@tool/telling-time-worksheet-generator": "workspace:*",

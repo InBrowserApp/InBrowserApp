@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "exports": {
+    "./activity": "./src/activity.ts",
     "./coordinates": "./src/coordinates.ts",
     "./preview": "./src/preview.ts",
     ".": "./src/index.ts",

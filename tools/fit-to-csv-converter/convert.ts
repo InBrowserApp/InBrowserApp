@@ -1,3 +1,8 @@
+import {
+  activityCsv,
+  type ActivitySample,
+  type ActivityCsvResult,
+} from "@workspace/record-csv/activity"
 import FitParser, {
   fitTimestampToUnixMilliseconds,
   type ParsedFit,
@@ -17,22 +22,21 @@ const headers = {
   latitude: "latitude",
   longitude: "longitude",
 }
-type Key = keyof typeof headers
-type Sample = Partial<Record<Key, number | string | undefined>>
+export type Key = keyof typeof headers
+type Sample = ActivitySample<Key>
+export type Result = ActivityCsvResult<Key>
 type RecordData = NonNullable<ParsedFit["records"]>[number]
-type Export = { columns: Key[]; file: Blob }
-export type Result =
-  | { count: number; preview: Sample[]; basic?: Export; gps?: Export }
-  | "empty"
-  | "invalid"
-  | "limit"
 const firstAbsolute = fitTimestampToUnixMilliseconds(0x10000000)
 function coordinate(value: number | undefined, limit: number) {
   return value !== undefined && Math.abs(value) <= limit
     ? Number(value.toFixed(7))
     : undefined
 }
-function sample(r: RecordData, part: number, index: number): Sample {
+function sample(
+  r: RecordData,
+  part: number | undefined,
+  index: number
+): Sample {
   const altitude = r.enhanced_altitude ?? r.altitude
   const row: Sample = {
     part,
@@ -59,23 +63,6 @@ function sample(r: RecordData, part: number, index: number): Sample {
       throw new Error("Invalid FIT measurement")
   }
   return row
-}
-function csv(rows: Sample[], columns: Key[]): Export {
-  // Only fixed headers, ISO dates and finite numeric measurements are exported.
-  const lines = rows.map((row) => columns.map((key) => row[key]).join(","))
-  return {
-    columns,
-    file: new Blob(
-      [
-        "\uFEFF",
-        columns.map((key) => headers[key]).join(","),
-        "\r\n",
-        lines.join("\r\n"),
-        "\r\n",
-      ],
-      { type: "text/csv;charset=utf-8" }
-    ),
-  }
 }
 export class FitLimitError extends Error {}
 
@@ -117,22 +104,8 @@ export async function convert(file: File): Promise<Result> {
           record.distance = ticks / 16
         }
       }
-      rows.push(sample(record, i + 1, j + 1))
+      rows.push(sample(record, parts.length > 1 ? i + 1 : undefined, j + 1))
     }
   }
-  const keys = Object.keys(headers) as Key[]
-  const columns = keys.filter((key) =>
-    key === "part"
-      ? parts.length > 1
-      : rows.some((row) => row[key] !== undefined)
-  )
-  const hasData = (keys: Key[]) => keys.some((k) => k !== "row" && k !== "part")
-  if (!hasData(columns)) return "empty"
-  const basic = columns.filter((k) => k !== "latitude" && k !== "longitude")
-  return {
-    count: rows.length,
-    preview: rows.slice(0, 8),
-    basic: hasData(basic) ? csv(rows, basic) : undefined,
-    gps: columns.length > basic.length ? csv(rows, columns) : undefined,
-  }
+  return activityCsv(rows, headers, ["row", "part"])
 }

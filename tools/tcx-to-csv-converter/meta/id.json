@@ -1,0 +1,4 @@
+{
+  "name": "Konverter TCX ke CSV",
+  "description": "Konversi latihan dan rute TCX ke CSV dengan waktu, denyut jantung, kadensi, kecepatan, daya, dan koordinat GPS opsional."
+}
