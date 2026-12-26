@@ -1,0 +1,4 @@
+{
+  "name": "Düngerrechner",
+  "description": "Berechne die Menge an Düngergranulat aus Fläche, NPK-Angaben und gewünschter Nährstoffgabe. Prüfe Nährstoffmengen, benötigte Säcke und Restmenge."
+}

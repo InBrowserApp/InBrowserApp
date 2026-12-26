@@ -2113,6 +2113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fence-post-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Kadar Baja NPK",
+    slug: "fertilizer-calculator",
+  },
+  {
     category: "crypto",
     name: "Pengesah Checksum Fail",
     slug: "file-checksum-verifier",

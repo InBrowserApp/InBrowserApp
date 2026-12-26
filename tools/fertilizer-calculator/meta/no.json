@@ -1,0 +1,4 @@
+{
+  "name": "Gjødselkalkulator",
+  "description": "Beregn mengden granulert gjødsel ut fra areal, NPK-innhold oppgitt som N, P₂O₅ og K₂O og ønsket næringsmengde. Se tilførsel, antall sekker og restmengde."
+}

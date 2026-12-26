@@ -1,0 +1,4 @@
+{
+  "name": "NPK gübre miktarı hesaplama",
+  "description": "Alan, etiketteki NPK oranları ve hedef besin dozuyla uygulanacak granül gübre miktarını hesaplayın. Besin miktarlarını, çuval sayısını ve artan gübreyi görün."
+}

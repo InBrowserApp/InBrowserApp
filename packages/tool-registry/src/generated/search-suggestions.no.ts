@@ -2113,6 +2113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fence-post-calculator",
   },
   {
+    category: "math",
+    name: "Gjødselkalkulator",
+    slug: "fertilizer-calculator",
+  },
+  {
     category: "crypto",
     name: "Kontroller filens kontrollsum",
     slug: "file-checksum-verifier",

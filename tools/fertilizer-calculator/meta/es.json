@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de dosis de fertilizante",
+  "description": "Calcula cuánto fertilizante granulado aplicar según la superficie, la fórmula NPK y la dosis de nutriente deseada. Comprueba los aportes, los sacos y el sobrante."
+}

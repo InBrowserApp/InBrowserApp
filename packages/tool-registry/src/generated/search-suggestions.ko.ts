@@ -2113,6 +2113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fence-post-calculator",
   },
   {
+    category: "math",
+    name: "비료 사용량 계산기",
+    slug: "fertilizer-calculator",
+  },
+  {
     category: "crypto",
     name: "파일 체크섬 검증기",
     slug: "file-checksum-verifier",

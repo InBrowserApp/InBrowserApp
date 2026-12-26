@@ -1,0 +1,4 @@
+{
+  "name": "Calcul de la dose d’engrais",
+  "description": "Calculez la quantité d’engrais granulé à épandre selon la surface, la formule NPK et l’apport visé. Vérifiez les apports, le nombre de sacs à acheter et le reste."
+}

@@ -2113,6 +2113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fence-post-calculator",
   },
   {
+    category: "math",
+    name: "एनपीके उर्वरक कैलकुलेटर",
+    slug: "fertilizer-calculator",
+  },
+  {
     category: "crypto",
     name: "फ़ाइल चेकसम सत्यापन",
     slug: "file-checksum-verifier",

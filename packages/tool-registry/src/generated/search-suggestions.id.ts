@@ -2113,6 +2113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fence-post-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Dosis Pupuk NPK",
+    slug: "fertilizer-calculator",
+  },
+  {
     category: "crypto",
     name: "Verifikasi Checksum Berkas",
     slug: "file-checksum-verifier",

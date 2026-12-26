@@ -2113,6 +2113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fence-post-calculator",
   },
   {
+    category: "math",
+    name: "NPK gübre miktarı hesaplama",
+    slug: "fertilizer-calculator",
+  },
+  {
     category: "crypto",
     name: "Dosya Sağlama Toplamı Doğrulayıcı",
     slug: "file-checksum-verifier",

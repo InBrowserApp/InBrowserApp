@@ -2113,6 +2113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fence-post-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณปริมาณปุ๋ย NPK",
+    slug: "fertilizer-calculator",
+  },
+  {
     category: "crypto",
     name: "ตรวจสอบเช็กซัมไฟล์",
     slug: "file-checksum-verifier",

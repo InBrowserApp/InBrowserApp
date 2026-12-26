@@ -2113,6 +2113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fence-post-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de adubação NPK",
+    slug: "fertilizer-calculator",
+  },
+  {
     category: "crypto",
     name: "Verificador de somas de verificação de ficheiros",
     slug: "file-checksum-verifier",
