@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de valor de vida del cliente (SaaS)",
+  "description": "Estima el valor de vida, los meses pagados y los ingresos por cliente a partir de la cancelación mensual y el margen bruto. Añade el coste de adquisición para ver LTV/CAC."
+}

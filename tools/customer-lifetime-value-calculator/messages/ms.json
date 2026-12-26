@@ -1,0 +1,19 @@
+{
+  "monthly": "Hasil bulanan setiap pelanggan",
+  "churn": "Kadar pelanggan keluar bulanan (%)",
+  "margin": "Margin kasar (%)",
+  "cac": "Kos pemerolehan pelanggan (pilihan)",
+  "hint": "Gunakan mata wang sama untuk hasil dan kos pemerolehan.",
+  "ltv": "Untung kasar sepanjang hayat (LTV)",
+  "months": "Anggaran bulan berbayar",
+  "revenue": "Hasil sepanjang hayat",
+  "ratio": "Nisbah LTV/CAC",
+  "positive": "Masukkan jumlah lebih daripada sifar.",
+  "churnError": "Masukkan kadar melebihi 0% hingga 100%. Kadar sifar tidak memberikan tempoh hayat terhingga.",
+  "marginError": "Masukkan peratus dari 0 hingga 100.",
+  "reset": "Set semula contoh",
+  "missing": "Masukkan hasil bulanan, kadar keluar dan margin kasar.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

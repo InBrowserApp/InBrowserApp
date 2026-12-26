@@ -1503,6 +1503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "customer-churn-rate-calculator",
   },
   {
+    category: "finance",
+    name: "حاسبة القيمة الدائمة للعميل للاشتراكات",
+    slug: "customer-lifetime-value-calculator",
+  },
+  {
     category: "3d-cad",
     name: "تخطيط قص الألواح",
     slug: "cut-list-optimizer",

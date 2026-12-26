@@ -27602,6 +27602,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "customer-lifetime-value-calculator",
+    language: "ar",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "de",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "en",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "es",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "fr",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "he",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "hi",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "id",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "it",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "ja",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "ko",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "ms",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "nl",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "no",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "pl",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "pt",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "ru",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "sv",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "th",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "tr",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "vi",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "customer-lifetime-value-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cut-list-optimizer",
     language: "ar",
   },

@@ -1,0 +1,19 @@
+{
+  "monthly": "Månedlig inntekt per kunde",
+  "churn": "Månedlig kundefrafall (%)",
+  "margin": "Bruttomargin (%)",
+  "cac": "Kundeanskaffelseskostnad (valgfritt)",
+  "hint": "Bruk samme valuta for inntekt og anskaffelseskostnad.",
+  "ltv": "Bruttofortjeneste over kundeforholdet (LTV)",
+  "months": "Forventede betalte måneder",
+  "revenue": "Inntekt over kundeforholdet",
+  "ratio": "LTV/CAC-forhold",
+  "positive": "Oppgi et beløp større enn null.",
+  "churnError": "Oppgi en sats over 0 % og opptil 100 %. Null frafall gir ingen endelig levetid.",
+  "marginError": "Oppgi en prosent fra 0 til 100.",
+  "reset": "Tilbakestill eksempel",
+  "missing": "Oppgi månedlig inntekt, frafall og bruttomargin.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

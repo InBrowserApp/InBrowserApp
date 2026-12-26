@@ -1,0 +1,19 @@
+{
+  "monthly": "Müşteri başına aylık gelir",
+  "churn": "Aylık müşteri kaybı (%)",
+  "margin": "Brüt kâr marjı (%)",
+  "cac": "Müşteri edinme maliyeti (isteğe bağlı)",
+  "hint": "Gelir ve edinme maliyeti için aynı para birimini kullanın.",
+  "ltv": "Yaşam boyu brüt kâr (LTV)",
+  "months": "Beklenen ücretli ay sayısı",
+  "revenue": "Yaşam boyu gelir",
+  "ratio": "LTV/CAC oranı",
+  "positive": "Sıfırdan büyük bir tutar girin.",
+  "churnError": "%0’dan büyük ve en fazla %100 bir oran girin. Sıfır kayıp, sonlu bir müşteri ömrü vermez.",
+  "marginError": "0 ile 100 arasında bir yüzde girin.",
+  "reset": "Örneği sıfırla",
+  "missing": "Yaşam boyu değeri tahmin etmek için aylık gelir, kayıp ve brüt kâr marjını girin.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

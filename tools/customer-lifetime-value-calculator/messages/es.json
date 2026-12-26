@@ -1,0 +1,19 @@
+{
+  "monthly": "Ingresos mensuales por cliente",
+  "churn": "Tasa mensual de bajas (%)",
+  "margin": "Margen bruto (%)",
+  "cac": "Coste de adquisición de clientes (opcional)",
+  "hint": "Usa la misma moneda para ingresos y adquisición.",
+  "ltv": "Beneficio bruto por cliente (LTV)",
+  "months": "Meses pagados esperados",
+  "revenue": "Ingresos totales por cliente",
+  "ratio": "Relación LTV/CAC",
+  "positive": "Introduce un importe mayor que cero.",
+  "churnError": "Introduce una tasa superior al 0 % y hasta el 100 %. Sin bajas no se puede estimar la duración de la suscripción.",
+  "marginError": "Introduce un porcentaje de 0 a 100.",
+  "reset": "Restablecer ejemplo",
+  "missing": "Introduce ingresos mensuales, cancelación y margen bruto.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}
