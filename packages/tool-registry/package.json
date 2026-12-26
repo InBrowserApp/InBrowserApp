@@ -334,6 +334,7 @@
     "@tool/dividend-yield-calculator": "workspace:*",
     "@tool/djvu-to-pdf-converter": "workspace:*",
     "@tool/djvu-viewer": "workspace:*",
+    "@tool/dli-calculator": "workspace:*",
     "@tool/dmarc-record-generator": "workspace:*",
     "@tool/dmarc-report-viewer": "workspace:*",
     "@tool/dms-coordinate-converter": "workspace:*",

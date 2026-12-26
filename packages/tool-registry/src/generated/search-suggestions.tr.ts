@@ -1638,6 +1638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "djvu-viewer",
   },
   {
+    category: "science",
+    name: "Günlük Işık İntegrali (DLI) Hesaplama",
+    slug: "dli-calculator",
+  },
+  {
     category: "network",
     name: "DMARC Kaydı Oluşturucu",
     slug: "dmarc-record-generator",

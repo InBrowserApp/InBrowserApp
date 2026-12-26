@@ -1638,6 +1638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "djvu-viewer",
   },
   {
+    category: "science",
+    name: "每日光照積分（DLI）計算機",
+    slug: "dli-calculator",
+  },
+  {
     category: "network",
     name: "DMARC 記錄產生器",
     slug: "dmarc-record-generator",

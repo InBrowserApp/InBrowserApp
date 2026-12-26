@@ -1,0 +1,4 @@
+{
+  "name": "DLI-kalkulator for vekstlys",
+  "description": "Beregn daglig lysmengde fra PPFD og antall lystimer. Ta med sollyset og finn belysningstiden eller PPFD-verdien du trenger for å nå DLI-målet."
+}

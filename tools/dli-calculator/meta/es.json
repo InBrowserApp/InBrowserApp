@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de integral de luz diaria (DLI)",
+  "description": "Calcula la DLI con la PPFD y las horas de luz de cultivo. Suma el aporte solar para saber qué duración o PPFD necesitas para alcanzar tu objetivo."
+}

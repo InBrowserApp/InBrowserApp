@@ -1638,6 +1638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "djvu-viewer",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณปริมาณแสงสะสมรายวัน (DLI)",
+    slug: "dli-calculator",
+  },
+  {
     category: "network",
     name: "เครื่องมือสร้างระเบียน DMARC",
     slug: "dmarc-record-generator",

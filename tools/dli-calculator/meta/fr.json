@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur d’intégrale lumineuse journalière (DLI)",
+  "description": "Calculez la DLI à partir de la PPFD et des heures d’éclairage. Ajoutez la lumière solaire pour trouver la durée ou la PPFD nécessaire à votre objectif."
+}

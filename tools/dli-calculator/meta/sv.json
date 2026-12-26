@@ -1,0 +1,4 @@
+{
+  "name": "DLI-kalkylator för växtbelysning",
+  "description": "Beräkna den dagliga ljusmängden utifrån PPFD och belysningstid. Räkna med solljuset och se vilken tid eller PPFD som krävs för att nå ditt DLI-mål."
+}

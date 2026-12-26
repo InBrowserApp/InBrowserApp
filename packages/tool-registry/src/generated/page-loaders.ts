@@ -429,6 +429,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/dividend-yield-calculator/page"),
   "djvu-to-pdf-converter": () => import("@tool/djvu-to-pdf-converter/page"),
   "djvu-viewer": () => import("@tool/djvu-viewer/page"),
+  "dli-calculator": () => import("@tool/dli-calculator/page"),
   "dmarc-record-generator": () => import("@tool/dmarc-record-generator/page"),
   "dmarc-report-viewer": () => import("@tool/dmarc-report-viewer/page"),
   "dms-coordinate-converter": () =>

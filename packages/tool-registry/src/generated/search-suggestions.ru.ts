@@ -1638,6 +1638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "djvu-viewer",
   },
   {
+    category: "science",
+    name: "Калькулятор суточной световой дозы (DLI)",
+    slug: "dli-calculator",
+  },
+  {
     category: "network",
     name: "Генератор записей DMARC",
     slug: "dmarc-record-generator",

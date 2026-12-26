@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Integral Cahaya Harian (DLI)",
+  "description": "Hitung DLI dari PPFD lampu tanaman dan lama penyinaran per hari. Tambahkan cahaya matahari untuk mengetahui durasi atau PPFD yang diperlukan agar target DLI tercapai."
+}

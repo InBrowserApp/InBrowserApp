@@ -1638,6 +1638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "djvu-viewer",
   },
   {
+    category: "science",
+    name: "Calcolatore dell’integrale di luce giornaliera (DLI)",
+    slug: "dli-calculator",
+  },
+  {
     category: "network",
     name: "Generatore di record DMARC",
     slug: "dmarc-record-generator",
