@@ -25,6 +25,10 @@ const options = {
     "ExposureTime",
     "FNumber",
     "ISO",
+    "SensitivityType",
+    "ISOSpeed",
+    "StandardOutputSensitivity",
+    "RecommendedExposureIndex",
     "FocalLength",
     "GPSLatitudeRef",
     "GPSLatitude",
@@ -43,6 +47,16 @@ function text(value: unknown) {
 
 function numeric(value: unknown) {
   return typeof value === "number" && Number.isFinite(value) ? value : undefined
+}
+
+function sensitivity(tags: Record<string, unknown>) {
+  const iso = numeric(tags.ISO)
+  // The legacy 16-bit tag uses 65535 for a value in a longer EXIF 2.3 field.
+  if (iso !== undefined && iso !== 65535) return iso
+  if (tags.SensitivityType === 1) return numeric(tags.StandardOutputSensitivity)
+  if (tags.SensitivityType === 2 || tags.SensitivityType === 4)
+    return numeric(tags.RecommendedExposureIndex)
+  return numeric(tags.ISOSpeed)
 }
 
 async function readTags(
@@ -96,7 +110,7 @@ export async function readPhoto(file: File): Promise<Photo> {
     lens: text(tags.LensModel),
     exposure: numeric(tags.ExposureTime),
     aperture: numeric(tags.FNumber),
-    ISO: numeric(tags.ISO),
+    ISO: sensitivity(tags),
     focal: numeric(tags.FocalLength),
     ...(hasGps && { latitude, longitude }),
   }

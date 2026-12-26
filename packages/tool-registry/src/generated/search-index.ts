@@ -50681,9 +50681,9 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "ส่งออกวันที่ถ่าย การตั้งค่ากล้อง และพิกัด GPS ที่เลือกจากภาพหลายภาพเป็น CSV สำหรับ Excel ภาพยังคงอยู่ในเบราว์เซอร์",
       },
       tr: {
-        name: "EXIF - CSV Dönüştürücü",
+        name: "EXIF → CSV Dönüştürücü",
         description:
-          "Birden fazla fotoğrafın çekim tarihlerini, kamera ayarlarını ve isteğe bağlı GPS koordinatlarını Excel için CSV dosyasına aktarın. Fotoğraflarınız tarayıcınızda kalır.",
+          "Fotoğrafların çekim tarihlerini, kamera ayarlarını ve isteğe bağlı GPS koordinatlarını Excel için CSV’ye aktarın. Fotoğraflar tarayıcıda kalır.",
       },
       vi: {
         name: "Chuyển EXIF sang CSV",

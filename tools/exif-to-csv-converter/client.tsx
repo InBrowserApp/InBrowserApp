@@ -44,6 +44,15 @@ const example: Photo[] = [
   { filename: "screenshot.png", size: 152090, status: "empty" },
 ]
 
+// Some spreadsheets also split fields at semicolons or tabs on import.
+function csvCell(value: string | number) {
+  if (typeof value === "number") return value
+  return value.replace(
+    /(^|[;\t\r\n])(?=[\p{Default_Ignorable_Code_Point}\p{Zs}]*[=+@\-＝＋＠－])/gu,
+    "$1'"
+  )
+}
+
 function Preview({ photos, m }: { photos: Photo[]; m: Messages }) {
   const [gps, setGps] = useState(false)
   const columns: (keyof Photo)[] = [
@@ -67,7 +76,10 @@ function Preview({ photos, m }: { photos: Photo[]; m: Messages }) {
     )
 
   function download() {
-    const csv = writeCsv(headers, photos.map(row), /^(?:[\t\r\n]|\s*[=+@-])/)
+    const csv = writeCsv(
+      headers,
+      photos.map((photo) => row(photo).map(csvCell))
+    )
     downloadBlob(
       new Blob(["\ufeff", csv], { type: "text/csv;charset=utf-8" }),
       "photo-metadata.csv"
@@ -107,7 +119,7 @@ function Preview({ photos, m }: { photos: Photo[]; m: Messages }) {
                 <th
                   key={header}
                   scope="col"
-                  className="px-3 py-2 text-start font-medium"
+                  className="px-2 py-2 text-start font-medium"
                 >
                   {header}
                 </th>
@@ -120,7 +132,7 @@ function Preview({ photos, m }: { photos: Photo[]; m: Messages }) {
                 {row(photo).map((value, i) => (
                   <td
                     key={columns[i]}
-                    className="max-w-64 truncate px-3 py-2 tabular-nums"
+                    className="max-w-64 truncate px-2 py-2 tabular-nums"
                     title={String(value)}
                   >
                     <bdi

@@ -1,5 +1,6 @@
 import { act, cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
+import { readCsvRows } from "@workspace/record-csv"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import Client from "./client"
 import m from "./messages/en.json"
@@ -61,6 +62,7 @@ test("resets GPS on replacement, limits only the preview, and protects untrusted
   const photo = {
     filename: '=1,"夜".jpg',
     make: "  +formula",
+    lens: "name;\u200b＝1\t@foo",
     size: 45,
     status: "found",
     longitude: 15,
@@ -72,8 +74,16 @@ test("resets GPS on replacement, limits only the preview, and protects untrusted
   expect(screen.queryByText(m.longitude)).toBeNull()
   fireEvent.click(screen.getByText(m.download))
   const csv = await vi.mocked(downloadBlob).mock.calls[0]![0].text()
-  expect(csv.trim().split("\r\n")).toHaveLength(52)
-  expect(csv).toContain(`"'=1,""夜"".jpg",Metadata found,,"'  +formula",`)
+  const rows = readCsvRows(csv, [","])
+  expect(rows).toHaveLength(52)
+  expect(rows[1]!.slice(0, 6)).toEqual([
+    "'" + photo.filename,
+    m.found,
+    "",
+    "'  +formula",
+    "",
+    "name;'\u200b＝1\t'@foo",
+  ])
   act(() => upload().onerror())
   screen.getByText(m.failed)
   const pending = upload()

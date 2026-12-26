@@ -120,3 +120,26 @@ test("retries a libheif EXIF item at the TIFF header without treating every brok
     )
   }
 })
+
+test("uses the camera's designated sensitivity field and never exports an overflow marker", async () => {
+  const file = new File([], "studio.jpg")
+  for (const [tags, expected] of [
+    [
+      { ISO: 65535, SensitivityType: 1, StandardOutputSensitivity: 81920 },
+      81920,
+    ],
+    [
+      { ISO: 65535, SensitivityType: 2, RecommendedExposureIndex: 128000 },
+      128000,
+    ],
+    [
+      { ISO: 65535, SensitivityType: 4, RecommendedExposureIndex: 102400 },
+      102400,
+    ],
+    [{ ISOSpeed: 204800 }, 204800],
+    [{ ISO: 65535 }, undefined],
+  ] as const) {
+    read.mockResolvedValueOnce(tags)
+    expect((await readPhoto(file)).ISO).toBe(expected)
+  }
+})
