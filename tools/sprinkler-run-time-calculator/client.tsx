@@ -32,8 +32,8 @@ export default function SprinklerRunTimeCalculator({
   const example =
     !input.depths.trim() &&
     !input.target.trim() &&
-    (!input.duration.trim() || input.duration === "15") &&
-    (!input.cycles.trim() || input.cycles === "1")
+    (!input.duration.trim() || input.duration === initial.duration) &&
+    (!input.cycles.trim() || input.cycles === initial.cycles)
   const format = new Intl.NumberFormat(lang, { maximumFractionDigits: 4 })
     .format
   function depth(value: Decimal) {
@@ -117,7 +117,7 @@ export default function SprinklerRunTimeCalculator({
               set(
                 example
                   ? {
-                      duration: "15",
+                      ...initial,
                       depths: "2 3 3 4",
                       target: "10",
                       cycles: "2",
@@ -148,17 +148,14 @@ export default function SprinklerRunTimeCalculator({
             aria-invalid={!!cupError}
             aria-describedby={id + "hint"}
           />
-          <p
-            id={id + "hint"}
-            aria-live="polite"
-            className={
-              cupError
-                ? "text-sm text-destructive"
-                : "text-sm text-muted-foreground"
-            }
-          >
-            {cupError || m.hint}
-          </p>
+          <div id={id + "hint"} className="grid gap-1.5 text-sm">
+            <p className="text-muted-foreground">{m.hint}</p>
+            {cupError && (
+              <p role="alert" className="text-destructive">
+                {cupError}
+              </p>
+            )}
+          </div>
         </div>
         <div className="grid grid-cols-2 gap-x-3 gap-y-1.5 sm:grid-cols-3">
           {field("duration")}

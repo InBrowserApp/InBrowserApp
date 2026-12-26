@@ -22,8 +22,7 @@ export function cups(text: string, lang: string) {
   let high = new D(0)
   let count = 0
   for (const [index, row] of text.split(/\r\n?|\n/).entries()) {
-    if (!row.trim()) continue
-    for (const token of row.trim().split(/\s+/)) {
+    for (const token of row.match(/\S+/g) ?? []) {
       const depth = read(token, lang)
       if (!depth || depth.lt(0)) return { line: index + 1 }
       sum = sum.plus(depth)
