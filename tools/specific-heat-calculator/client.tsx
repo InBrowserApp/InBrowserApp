@@ -117,7 +117,12 @@ export default function SpecificHeatCalculator({
             className={selectClass}
             id={id}
             value={target}
-            onChange={(e) => setTarget(e.target.value as Field)}
+            onChange={(e) => {
+              const next = e.target.value as Field
+              // A hidden value must not reappear as a known quantity in a later calculation.
+              setInput({ ...input, [next]: "" })
+              setTarget(next)
+            }}
           >
             {fields.map((k) => (
               <option value={k} key={k}>
@@ -210,6 +215,12 @@ export default function SpecificHeatCalculator({
             className="text-sm text-destructive"
           >
             {m[error]}
+            {error === "range" && (
+              <>
+                {" "}
+                <bdi dir="ltr">10⁻⁸⁰ ≤ |x| &lt; 10⁸¹</bdi>
+              </>
+            )}
           </p>
         )}
       </fieldset>

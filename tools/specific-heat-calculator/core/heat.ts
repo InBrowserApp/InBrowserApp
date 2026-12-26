@@ -37,8 +37,7 @@ function read(raw: string, lang: string) {
   if (text.length > 20) return null
   const parsed = parseDecimalText(text, lang, { allowGrouping: false })
   if (parsed.kind !== "valid") return null
-  const value = new D(parsed.value)
-  return Math.abs(value.e) <= 80 ? value : null
+  return new D(parsed.value)
 }
 function format(value: Decimal, lang: string) {
   const rounded = value.toSignificantDigits(10)
@@ -58,13 +57,16 @@ export function calculate(
   const factor = (key: Field) => units[key][selected[key]]!
   const values: Partial<Record<Field, Decimal>> = {}
   const invalid: Field[] = []
+  const outside: Field[] = []
   for (const key of fields) {
     if (key === target || !input[key].trim()) continue
     const value = read(input[key], lang)
     if (!value) invalid.push(key)
+    else if (Math.abs(value.e) > 80) outside.push(key)
     else values[key] = value.mul(factor(key))
   }
   if (invalid.length) return { invalid, error: "invalid" } as const
+  if (outside.length) return { invalid: outside, error: "range" } as const
   for (const k of ["mass", "specific"] as const)
     if (values[k]?.lte(0)) invalid.push(k)
   if (invalid.length) return { invalid, error: "positive" } as const

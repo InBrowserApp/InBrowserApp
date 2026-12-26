@@ -22,5 +22,6 @@
   "inconsistent": "Warmte en temperatuurverandering moeten beide positief of beide negatief zijn.",
   "copy": "Berekening kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "range": "Voor waarden anders dan nul"
 }

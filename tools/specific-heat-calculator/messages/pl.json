@@ -22,5 +22,6 @@
   "inconsistent": "Ciepło i zmiana temperatury muszą być obie dodatnie lub obie ujemne.",
   "copy": "Kopiuj obliczenie",
   "copied": "Skopiowano",
-  "failed": "Nie udało się skopiować"
+  "failed": "Nie udało się skopiować",
+  "range": "Dla wartości różnych od zera"
 }

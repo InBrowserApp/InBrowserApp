@@ -22,5 +22,6 @@
   "inconsistent": "Nhiệt lượng và độ thay đổi nhiệt độ phải cùng dương hoặc cùng âm.",
   "copy": "Sao chép phép tính",
   "copied": "Đã sao chép",
-  "failed": "Không thể sao chép"
+  "failed": "Không thể sao chép",
+  "range": "Với các giá trị khác 0"
 }

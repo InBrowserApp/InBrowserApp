@@ -22,5 +22,6 @@
   "inconsistent": "El calor y el cambio de temperatura deben ser ambos positivos o ambos negativos.",
   "copy": "Copiar cálculo",
   "copied": "Copiado",
-  "failed": "No se pudo copiar"
+  "failed": "No se pudo copiar",
+  "range": "Para valores distintos de cero"
 }

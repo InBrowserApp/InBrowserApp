@@ -22,5 +22,6 @@
   "inconsistent": "Kalor dan perubahan suhu harus sama-sama positif atau sama-sama negatif.",
   "copy": "Salin perhitungan",
   "copied": "Tersalin",
-  "failed": "Tidak dapat menyalin"
+  "failed": "Tidak dapat menyalin",
+  "range": "Untuk nilai selain nol"
 }

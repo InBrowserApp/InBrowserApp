@@ -46,8 +46,11 @@ test("supports local decimal and exponent notation and rejects malformed or nonp
   expect(heat("๕๐๐").result).toBe("-41840")
   expect(heat("５×10^2").result).toBe("-41840")
   expect(heat("1e-12").result).toContain("E")
+  for (const n of ["1e81", "1e-81", "-1e81"])
+    expect(heat(n).error).toBe("range")
+  expect(heat("1e-80").result).toBeTruthy()
   expect(heat("0").error).toBe("positive")
-  for (const v of ["x", "1.000", "1e81", "1".repeat(21)])
+  for (const v of ["x", "1.000", "1".repeat(21)])
     expect(heat(v).error).toBe("invalid")
 })
 test("applies presets in SI units and keeps output units separate from input", () => {
@@ -76,6 +79,14 @@ test("applies presets in SI units and keeps output units separate from input", (
   expect(screen.getByRole("alert").textContent).toBe(m.inconsistent)
   edit(m.change, "-20")
   screen.getByText("900")
+  edit(m.solve, "heat")
+  expect((screen.getByLabelText(m.specific) as HTMLInputElement).value).toBe("")
+  expect(
+    (screen.getByRole("button", { name: m.copy }) as HTMLButtonElement).disabled
+  ).toBe(true)
+  edit(m.specific, "1e81")
+  expect(screen.getByRole("alert").textContent).toContain(m.range)
+  edit(m.solve, "specific")
   click(m.clear)
   expect(document.activeElement).toBe(screen.getByLabelText(m.heat))
   screen.getByText(m.empty)

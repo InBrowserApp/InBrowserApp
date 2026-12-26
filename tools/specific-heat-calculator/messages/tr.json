@@ -22,5 +22,6 @@
   "inconsistent": "Isı ve sıcaklık değişimi ikisi de pozitif veya ikisi de negatif olmalıdır.",
   "copy": "Hesabı kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalanamadı"
+  "failed": "Kopyalanamadı",
+  "range": "Sıfır dışındaki değerler için"
 }

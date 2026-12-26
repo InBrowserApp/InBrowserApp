@@ -22,5 +22,6 @@
   "inconsistent": "Varme og temperaturendring må begge være positive eller begge negative.",
   "copy": "Kopier beregningen",
   "copied": "Kopiert",
-  "failed": "Kunne ikke kopiere"
+  "failed": "Kunne ikke kopiere",
+  "range": "For andre verdier enn null"
 }

@@ -22,5 +22,6 @@
   "inconsistent": "Värme och temperaturändring måste båda vara positiva eller båda negativa.",
   "copy": "Kopiera beräkningen",
   "copied": "Kopierat",
-  "failed": "Kunde inte kopiera"
+  "failed": "Kunde inte kopiera",
+  "range": "För värden som inte är noll"
 }

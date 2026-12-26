@@ -22,5 +22,6 @@
   "inconsistent": "La chaleur et la variation de température doivent être toutes deux positives ou négatives.",
   "copy": "Copier le calcul",
   "copied": "Copié",
-  "failed": "Échec de la copie"
+  "failed": "Échec de la copie",
+  "range": "Pour les valeurs non nulles"
 }

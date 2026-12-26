@@ -22,5 +22,6 @@
   "inconsistent": "Wärmemenge und Temperaturänderung müssen beide positiv oder beide negativ sein.",
   "copy": "Berechnung kopieren",
   "copied": "Kopiert",
-  "failed": "Kopieren fehlgeschlagen"
+  "failed": "Kopieren fehlgeschlagen",
+  "range": "Für Werte ungleich null"
 }
