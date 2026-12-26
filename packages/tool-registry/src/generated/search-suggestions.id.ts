@@ -1178,6 +1178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Pembuat Pola Kerucut",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "Kalkulator Selang Kepercayaan",
     slug: "confidence-interval-calculator",

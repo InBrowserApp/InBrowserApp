@@ -1178,6 +1178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Kegelsjabloon maken",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "Betrouwbaarheidsinterval berekenen",
     slug: "confidence-interval-calculator",

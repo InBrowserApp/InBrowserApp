@@ -30686,6 +30686,142 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "cone-template-generator",
+    category: "3d-cad",
+    secondaryCategories: ["pdf"],
+    icon: "drafting-compass",
+    tags: [
+      "cone template",
+      "truncated cone",
+      "frustum development",
+      "cone pattern",
+      "lampshade",
+      "paper cone",
+      "cone net",
+      "party hat",
+      "tapered sleeve",
+      "SVG",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد قالب المخروط",
+        description:
+          "أنشئ قالبًا بالحجم الفعلي لمخروط أو مخروط مبتور باستخدام القطرين والارتفاع العمودي. أضف لسان لصق ونزّل ملف PDF للطباعة أو SVG قابلًا للتعديل.",
+      },
+      de: {
+        name: "Kegelvorlage erstellen",
+        description:
+          "Erstelle eine maßstabsgetreue Vorlage für einen Kegel oder Kegelstumpf aus zwei Durchmessern und der senkrechten Höhe. Ergänze eine Klebelasche und lade ein druckbares PDF oder eine bearbeitbare SVG-Datei herunter.",
+      },
+      en: {
+        name: "Cone Template Generator",
+        description:
+          "Make a full-size cone or truncated cone template from two diameters and the vertical height. Add a glue tab and download a printable PDF or editable SVG.",
+      },
+      es: {
+        name: "Generador de plantillas de cono",
+        description:
+          "Crea una plantilla a tamaño real de un cono o cono truncado a partir de dos diámetros y la altura vertical. Añade una pestaña de pegado y descarga un PDF imprimible o un SVG editable.",
+      },
+      fr: {
+        name: "Générateur de patron de cône",
+        description:
+          "Créez un patron grandeur nature de cône ou de cône tronqué à partir de deux diamètres et de la hauteur verticale. Ajoutez une languette de collage et téléchargez un PDF imprimable ou un SVG modifiable.",
+      },
+      he: {
+        name: "מחולל תבנית לחרוט",
+        description:
+          "צרו תבנית בגודל מלא לחרוט או לחרוט קטום לפי שני קטרים וגובה אנכי. הוסיפו לשונית הדבקה והורידו PDF להדפסה או SVG לעריכה.",
+      },
+      hi: {
+        name: "शंकु टेम्पलेट जनरेटर",
+        description:
+          "दो व्यास और लंबवत ऊँचाई से पूरे आकार का शंकु या छिन्नक टेम्पलेट बनाएँ। चिपकाने की पट्टी जोड़ें और प्रिंट करने योग्य PDF या संपादन योग्य SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Pola Kerucut",
+        description:
+          "Buat pola kerucut atau kerucut terpancung berukuran sebenarnya dari dua diameter dan tinggi tegak. Tambahkan lidah lem dan unduh PDF siap cetak atau SVG yang dapat diedit.",
+      },
+      it: {
+        name: "Generatore di sagome per cono",
+        description:
+          "Crea una sagoma in scala reale per un cono o un tronco di cono usando due diametri e l’altezza verticale. Aggiungi una linguetta e scarica un PDF stampabile o un SVG modificabile.",
+      },
+      ja: {
+        name: "円すい展開図ジェネレーター",
+        description:
+          "上下の直径と垂直な高さから、円すいや円すい台の原寸大の展開図を作成。のりしろを付け、印刷用PDFや編集可能なSVGをダウンロードできます。",
+      },
+      ko: {
+        name: "원뿔 전개도 생성기",
+        description:
+          "두 지름과 수직 높이로 원뿔 또는 잘린 원뿔의 실물 크기 전개도를 만드세요. 풀칠 탭을 추가하고 인쇄용 PDF 또는 편집 가능한 SVG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Templat Kon",
+        description:
+          "Bina templat kon atau kon terpancung bersaiz sebenar daripada dua diameter dan tinggi menegak. Tambah lidah gam dan muat turun PDF untuk dicetak atau SVG yang boleh disunting.",
+      },
+      nl: {
+        name: "Kegelsjabloon maken",
+        description:
+          "Maak een sjabloon op ware grootte voor een kegel of afgeknotte kegel met twee diameters en de verticale hoogte. Voeg een plakstrook toe en download een afdrukbare PDF of bewerkbare SVG.",
+      },
+      no: {
+        name: "Kjeglemalgenerator",
+        description:
+          "Lag en mal i full størrelse for en kjegle eller avkortet kjegle med to diametre og den loddrette høyden. Legg til en limflik og last ned en utskrivbar PDF eller redigerbar SVG.",
+      },
+      pl: {
+        name: "Generator szablonu stożka",
+        description:
+          "Utwórz szablon stożka lub stożka ściętego w rzeczywistym rozmiarze na podstawie dwóch średnic i wysokości pionowej. Dodaj zakładkę do klejenia i pobierz PDF do druku lub edytowalny SVG.",
+      },
+      pt: {
+        name: "Gerador de moldes de cone",
+        description:
+          "Crie um molde em tamanho real de cone ou cone truncado a partir de dois diâmetros e da altura vertical. Adicione uma aba de colagem e baixe um PDF para impressão ou um SVG editável.",
+      },
+      ru: {
+        name: "Генератор развёртки конуса",
+        description:
+          "Создайте развёртку конуса или усечённого конуса в натуральную величину по двум диаметрам и вертикальной высоте. Добавьте клапан для склейки и скачайте PDF для печати или редактируемый SVG.",
+      },
+      sv: {
+        name: "Konmallsgenerator",
+        description:
+          "Skapa en mall i full storlek för en kon eller stympad kon med två diametrar och den lodräta höjden. Lägg till en limflik och ladda ner en utskrivbar PDF eller redigerbar SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแบบกรวย",
+        description:
+          "สร้างแบบกรวยหรือกรวยตัดขนาดจริงจากเส้นผ่านศูนย์กลางสองด้านและความสูงแนวดิ่ง เพิ่มแถบทากาวแล้วดาวน์โหลด PDF สำหรับพิมพ์หรือ SVG ที่แก้ไขได้",
+      },
+      tr: {
+        name: "Koni Şablonu Oluşturucu",
+        description:
+          "İki çap ve dikey yükseklikten tam boyutlu koni veya kesik koni şablonu oluşturun. Yapıştırma payı ekleyip yazdırılabilir PDF veya düzenlenebilir SVG indirin.",
+      },
+      vi: {
+        name: "Tạo rập hình nón",
+        description:
+          "Tạo rập hình nón hoặc hình nón cụt đúng kích thước từ hai đường kính và chiều cao vuông góc. Thêm tai dán rồi tải PDF để in hoặc SVG có thể chỉnh sửa.",
+      },
+      "zh-CN": {
+        name: "圆锥展开图生成器",
+        description:
+          "根据顶径、底径和垂直高度制作原尺寸圆锥或圆台模板。添加粘合边，下载可打印的 PDF 或可编辑的 SVG。",
+      },
+      "zh-TW": {
+        name: "圓錐展開圖產生器",
+        description:
+          "依兩個直徑和垂直高度製作原尺寸圓錐或圓台模板。加入黏貼片，下載可列印的 PDF 或可編輯的 SVG。",
+      },
+    },
+  },
+  {
     slug: "confidence-interval-calculator",
     category: "math",
     icon: "chart-candlestick",

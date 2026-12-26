@@ -1178,6 +1178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Generator szablonu stożka",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "Kalkulator przedziału ufności",
     slug: "confidence-interval-calculator",

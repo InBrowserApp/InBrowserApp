@@ -1178,6 +1178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "원뿔 전개도 생성기",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "신뢰구간 계산기",
     slug: "confidence-interval-calculator",

@@ -1178,6 +1178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "शंकु टेम्पलेट जनरेटर",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "विश्वास अंतराल कैलकुलेटर",
     slug: "confidence-interval-calculator",

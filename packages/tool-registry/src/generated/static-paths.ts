@@ -21622,6 +21622,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cone-template-generator",
+    language: "ar",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "de",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "en",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "es",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "fr",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "he",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "hi",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "id",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "it",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "ja",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "ko",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "ms",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "nl",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "no",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "pl",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "pt",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "ru",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "sv",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "th",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "tr",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "vi",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "confidence-interval-calculator",
     language: "ar",
   },

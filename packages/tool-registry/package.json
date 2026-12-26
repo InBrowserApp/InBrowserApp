@@ -242,6 +242,7 @@
     "@tool/complex-number-calculator": "workspace:*",
     "@tool/compound-interest-calculator": "workspace:*",
     "@tool/concrete-calculator": "workspace:*",
+    "@tool/cone-template-generator": "workspace:*",
     "@tool/confidence-interval-calculator": "workspace:*",
     "@tool/cookie-parser": "workspace:*",
     "@tool/coordinate-plane-generator": "workspace:*",

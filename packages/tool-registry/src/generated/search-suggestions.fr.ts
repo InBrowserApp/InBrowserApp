@@ -1178,6 +1178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Générateur de patron de cône",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "Calculatrice d’intervalle de confiance",
     slug: "confidence-interval-calculator",
