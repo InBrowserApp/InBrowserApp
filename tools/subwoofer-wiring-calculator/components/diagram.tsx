@@ -1,7 +1,7 @@
 import type { Layout } from "../core/wiring"
 
-const positive = "#c93737"
-const negative = "#2563bb"
+const positive = "#d34646"
+const negative = "#2e75c5"
 
 function Terminal({ x, y, plus }: { x: number; y: number; plus?: boolean }) {
   return (

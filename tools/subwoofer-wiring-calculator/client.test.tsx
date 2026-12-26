@@ -67,20 +67,32 @@ test("shows the wiring and restores the selected arrangement after an invalid ed
   render(<Client messages={m} lang="en" />)
   const diagram = () => screen.getByRole("img", { name: new RegExp(m.diagram) })
   expect(diagram().querySelectorAll("circle[r='7']")).toHaveLength(10)
-  fireEvent.click(screen.getAllByRole("radio")[2]!)
+  fireEvent.click(
+    screen.getByRole("radio", {
+      name: /Coils in parallel.*Subs in parallel.*1 Ω.*Below minimum/,
+    })
+  )
   expect(screen.getByText(m.warning)).toBeTruthy()
   change(m.minimum, "invalid")
   expect(screen.queryByText(m.copy)).toBeNull()
   expect(screen.getByRole("alert").textContent).toBe(m.invalid)
   change(m.minimum, "")
   expect(screen.queryByText(m.warning)).toBeNull()
-  expect(screen.getAllByRole("radio")[2]).toHaveProperty("checked", true)
+  expect(
+    screen.getByRole("radio", {
+      name: /Coils in parallel.*Subs in parallel.*1 Ω/,
+    })
+  ).toHaveProperty("checked", true)
   change(m.rating, "")
   expect(screen.getByText(m.empty)).toBeTruthy()
   change(m.rating, "8")
   change(m.count, "4")
   expect(screen.getAllByRole("radio")).toHaveLength(6)
-  fireEvent.click(screen.getAllByRole("radio")[1]!)
+  fireEvent.click(
+    screen.getByRole("radio", {
+      name: /Coils in series.*Two series pairs in parallel/,
+    })
+  )
   expect(diagram().getAttribute("aria-label")).toContain(m.pairs)
   expect(diagram().querySelectorAll("text")).toHaveLength(4)
   change(m.coils, "svc")

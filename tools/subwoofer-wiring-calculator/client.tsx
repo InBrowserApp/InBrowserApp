@@ -83,7 +83,7 @@ export default function SubwooferWiringCalculator({
           <p
             id={id + key + "error"}
             role="alert"
-            className="text-sm text-destructive"
+            className="text-sm text-red-700 dark:text-red-400"
           >
             {m.invalid}
           </p>
@@ -165,8 +165,7 @@ export default function SubwooferWiringCalculator({
             {layouts.map((layout, i) => (
               <label
                 key={layout.coil + layout.connection}
-                aria-labelledby={id + "label" + i}
-                className="flex min-h-12 cursor-pointer items-center gap-3 rounded-lg border px-3 py-2 text-sm has-checked:border-primary has-checked:bg-muted"
+                className="flex min-h-12 cursor-pointer flex-wrap items-center gap-x-3 gap-y-1 rounded-lg border px-3 py-2 text-sm has-checked:border-primary has-checked:bg-muted"
               >
                 <input
                   type="radio"
@@ -175,23 +174,18 @@ export default function SubwooferWiringCalculator({
                   checked={index === i}
                   onChange={() => setIndex(i)}
                 />
-                <span
-                  id={id + "label" + i}
-                  className="flex min-w-0 flex-1 flex-wrap items-center justify-between gap-x-3 gap-y-1"
-                >
-                  <span className="min-w-0 flex-1 basis-32">
-                    {summary(layout)}
-                  </span>
-                  <span className="grid min-w-0 justify-items-end gap-0.5">
-                    <bdi dir="ltr" className="font-semibold tabular-nums">
-                      {layout.load}
-                    </bdi>
-                    {layout.low && (
-                      <span className="text-xs font-medium text-destructive">
-                        {m.low}
-                      </span>
-                    )}
-                  </span>
+                <span className="min-w-0 flex-1 basis-32">
+                  {summary(layout)}
+                </span>
+                <span className="ms-auto grid min-w-0 justify-items-end gap-0.5">
+                  <bdi dir="ltr" className="font-semibold tabular-nums">
+                    {layout.load}
+                  </bdi>
+                  {layout.low && (
+                    <span className="text-xs font-medium text-red-700 dark:text-red-400">
+                      {m.low}
+                    </span>
+                  )}
                 </span>
               </label>
             ))}
@@ -213,7 +207,7 @@ export default function SubwooferWiringCalculator({
                 {m.each} <bdi dir="ltr">{selected.each}</bdi>
               </p>
               {selected.low && (
-                <p className="flex items-start gap-2 rounded-lg bg-destructive/10 p-3 text-sm font-medium text-destructive">
+                <p className="flex items-start gap-2 rounded-lg bg-destructive/10 p-3 text-sm font-medium text-red-700 dark:text-red-400">
                   <TriangleAlert className="mt-0.5 size-4 shrink-0" />
                   {m.warning}
                 </p>

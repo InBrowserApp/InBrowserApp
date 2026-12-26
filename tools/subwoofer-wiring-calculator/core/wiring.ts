@@ -53,6 +53,7 @@ export function calculate(
     const each = ohms.times(
       coil === "svc" ? 1 : coil === "coilSeries" ? 2 : 0.5
     )
+    const eachLabel = display(each)
     // Equal-length series strings share the same two amplifier terminals.
     for (let columns = 1; columns <= count; columns++) {
       if (count % columns) continue
@@ -71,7 +72,7 @@ export function calculate(
                 ? "series"
                 : "pairs",
         load: display(branch.div(rows)),
-        each: display(each),
+        each: eachLabel,
         low: !!min && branch.lt(min.times(rows)),
       })
     }
