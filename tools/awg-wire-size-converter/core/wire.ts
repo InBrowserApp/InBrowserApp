@@ -17,6 +17,7 @@ export const chart = Array.from({ length: 44 }, (_, i) => {
 })
 
 export const precision = 5
+const inputPrecision = 10
 
 function read(raw: string, lang: string) {
   const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
@@ -48,10 +49,18 @@ export function convertInput(
   const converted = convert(source, value, target)
   return Number.isFinite(converted)
     ? converted.toLocaleString(lang, {
-        maximumSignificantDigits: 10,
+        maximumSignificantDigits: inputPrecision,
         useGrouping: false,
       })
     : ""
+}
+
+// A rounded endpoint in any column must still work after conversion and paste.
+function endpointValues(row: (typeof chart)[number], unit: Dimension) {
+  return dimensions.map((source) => {
+    const label = Number(row[source].toPrecision(precision))
+    return Number(convert(source, label, unit).toPrecision(inputPrecision))
+  })
 }
 
 export function lookup(
@@ -62,12 +71,11 @@ export function lookup(
 ) {
   const value = read(raw, lang)
   if (typeof value !== "number") return value
-  const min = chart[chart.length - 1]![unit]
-  const max = chart[0]![unit]
-  // Accept both nominal endpoints and their rounded chart labels.
+  const first = chart[0]!
+  const last = chart[chart.length - 1]!
   if (
-    value < Math.min(min, Number(min.toPrecision(precision))) ||
-    value > Math.max(max, Number(max.toPrecision(precision)))
+    value < Math.min(last[unit], ...endpointValues(last, unit)) ||
+    value > Math.max(first[unit], ...endpointValues(first, unit))
   )
     return "range"
   // Validate the original measurement once, then compare in the displayed unit.

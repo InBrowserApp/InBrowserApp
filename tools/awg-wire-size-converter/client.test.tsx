@@ -1,7 +1,7 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import Client from "./client"
-import { chart, dimensions, lookup, precision } from "./core/wire"
+import { chart, convertInput, dimensions, lookup, precision } from "./core/wire"
 import m from "./messages/en.json"
 
 afterEach(() => {
@@ -132,8 +132,9 @@ test("switching units preserves the chart boundaries even for rounded input", ()
   for (const row of [chart[0]!, chart[43]!])
     for (const source of dimensions)
       for (const target of dimensions) {
-        expect(
-          lookup(source, row[source].toPrecision(precision), "en", target)
-        ).toBe(row)
+        const label = row[source].toPrecision(precision)
+        expect(lookup(source, label, "en", target)).toBe(row)
+        const converted = convertInput(source, label, target, "en")
+        expect(lookup(target, converted, "en")).toBe(row)
       }
 })
