@@ -1,0 +1,16 @@
+{
+  "marking": "Marquage de la résistance",
+  "examples": "Exemples",
+  "clear": "Effacer",
+  "empty": "Saisissez un code ou choisissez un exemple pour voir la résistance.",
+  "invalid": "Vérifiez le marquage. Essayez 103, 1002, 4R7 ou 01C.",
+  "indexError": "Les deux premiers chiffres d’un code EIA-96 doivent aller de 01 à 96.",
+  "three": "Code à 3 chiffres",
+  "four": "Code à 4 chiffres",
+  "decimal": "R comme séparateur décimal",
+  "jumper": "Pont zéro ohm",
+  "ambiguous": "Ce marquage admet deux lectures. Consultez la fiche du fabricant avant de choisir un remplacement.",
+  "copy": "Copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

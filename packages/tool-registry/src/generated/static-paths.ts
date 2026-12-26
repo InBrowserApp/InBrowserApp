@@ -93750,6 +93750,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "smd-resistor-code-calculator",
+    language: "ar",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "de",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "en",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "es",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "fr",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "he",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "hi",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "id",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "it",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "ja",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "ko",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "ms",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "nl",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "no",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "pl",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "pt",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "ru",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "sv",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "th",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "tr",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "vi",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "smd-resistor-code-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "sms-character-counter",
     language: "ar",
   },

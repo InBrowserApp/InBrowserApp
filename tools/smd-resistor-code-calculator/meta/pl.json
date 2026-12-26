@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator kodów rezystorów SMD",
+  "description": "Odczytaj oznaczenia 3-cyfrowe, 4-cyfrowe, z R oraz EIA-96 na rezystorach SMD. Sprawdź rezystancję w omach i znaczenie kodów takich jak 103, 4R7 i 01C."
+}

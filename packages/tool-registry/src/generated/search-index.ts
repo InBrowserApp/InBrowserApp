@@ -132371,6 +132371,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "smd-resistor-code-calculator",
+    category: "science",
+    secondaryCategories: ["developer"],
+    icon: "cpu",
+    tags: [
+      "SMD resistor",
+      "chip resistor",
+      "surface mount",
+      "EIA-96",
+      "resistor marking",
+      "3 digit",
+      "4 digit",
+      "resistance",
+      "ohms",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة رموز مقاومات SMD",
+        description:
+          "افك رموز المقاومات السطحية ذات 3 أو 4 أرقام ورموز R وEIA-96. اعرف المقاومة بالأوم وكيفية قراءة 103 و4R7 و01C.",
+      },
+      de: {
+        name: "SMD-Widerstandscode-Rechner",
+        description:
+          "Entschlüssele 3- und 4-stellige, R- und EIA-96-Aufdrucke auf SMD-Widerständen und lies den Widerstandswert in Ohm ab.",
+      },
+      en: {
+        name: "SMD Resistor Code Calculator",
+        description:
+          "Decode 3-digit, 4-digit, R and EIA-96 markings on surface-mount resistors. See the resistance in ohms and how to read codes like 103, 4R7 and 01C.",
+      },
+      es: {
+        name: "Calculadora de código de resistencias SMD",
+        description:
+          "Descodifica marcas de 3 y 4 dígitos, R y EIA-96 en resistencias SMD y consulta su valor en ohmios.",
+      },
+      fr: {
+        name: "Calculateur de code de résistance CMS",
+        description:
+          "Décodez les marquages à 3 ou 4 chiffres, R et EIA-96 des résistances CMS et obtenez leur valeur en ohms.",
+      },
+      he: {
+        name: "מחשבון קודי נגדי SMD",
+        description:
+          "פענחו סימונים בני 3 או 4 ספרות וסימוני R ו־EIA-96 בנגדי SMD. הציגו התנגדות באוהם וקראו קודים כמו 103, 4R7 ו־01C.",
+      },
+      hi: {
+        name: "SMD रेजिस्टर कोड कैलकुलेटर",
+        description:
+          "सरफेस-माउंट रेजिस्टर के 3-अंकीय, 4-अंकीय, R और EIA-96 चिह्न पढ़ें। 103, 4R7 और 01C का प्रतिरोध ओम में जानें।",
+      },
+      id: {
+        name: "Kalkulator Kode Resistor SMD",
+        description:
+          "Baca kode 3 digit, 4 digit, R, dan EIA-96 pada resistor SMD. Lihat resistansi dalam ohm untuk kode seperti 103, 4R7, dan 01C.",
+      },
+      it: {
+        name: "Calcolatore codici resistenze SMD",
+        description:
+          "Decodifica marcature a 3 e 4 cifre, R ed EIA-96 sulle resistenze SMD e visualizza il valore in ohm.",
+      },
+      ja: {
+        name: "チップ抵抗コード計算ツール",
+        description:
+          "表面実装抵抗の3桁、4桁、R、EIA-96表記を読み解き、抵抗値をΩで表示します。103、4R7、01Cなどの読み方も確認できます。",
+      },
+      ko: {
+        name: "SMD 저항 코드 계산기",
+        description:
+          "표면 실장 저항의 3자리, 4자리, R 및 EIA-96 표기를 해독해 저항값을 옴으로 확인하고 103, 4R7, 01C 등의 읽는 법을 알아보세요.",
+      },
+      ms: {
+        name: "Kalkulator Kod Perintang SMD",
+        description:
+          "Tafsir tanda 3 digit, 4 digit, R dan EIA-96 pada perintang SMD. Lihat rintangan dalam ohm untuk kod seperti 103, 4R7 dan 01C.",
+      },
+      nl: {
+        name: "SMD-weerstandscode berekenen",
+        description:
+          "Decodeer 3- en 4-cijferige, R- en EIA-96-markeringen op SMD-weerstanden en bekijk de weerstand in ohm.",
+      },
+      no: {
+        name: "Kalkulator for SMD-motstander",
+        description:
+          "Dekod markeringer med 3 eller 4 sifre, R og EIA-96 på SMD-motstander og se motstandsverdien i ohm.",
+      },
+      pl: {
+        name: "Kalkulator kodów rezystorów SMD",
+        description:
+          "Odczytaj oznaczenia 3-cyfrowe, 4-cyfrowe, z R oraz EIA-96 na rezystorach SMD. Sprawdź rezystancję w omach i znaczenie kodów takich jak 103, 4R7 i 01C.",
+      },
+      pt: {
+        name: "Calculadora de código de resistor SMD",
+        description:
+          "Decodifique marcações de 3 e 4 dígitos, R e EIA-96 em resistores SMD e veja a resistência em ohms.",
+      },
+      ru: {
+        name: "Калькулятор маркировки SMD-резисторов",
+        description:
+          "Расшифруйте трёхзначную, четырёхзначную маркировку, обозначения с R и коды EIA-96 на резисторах поверхностного монтажа. Узнайте сопротивление в омах и значение кодов 103, 4R7 и 01C.",
+      },
+      sv: {
+        name: "Kalkylator för SMD-motståndskoder",
+        description:
+          "Avkoda märkningar med 3 eller 4 siffror, R och EIA-96 på SMD-motstånd och se resistansen i ohm.",
+      },
+      th: {
+        name: "เครื่องคำนวณรหัสตัวต้านทาน SMD",
+        description:
+          "อ่านรหัส 3 หลัก 4 หลัก R และ EIA-96 บนตัวต้านทาน SMD ดูค่าความต้านทานเป็นโอห์มจากรหัส เช่น 103, 4R7 และ 01C",
+      },
+      tr: {
+        name: "SMD Direnç Kod Hesaplayıcı",
+        description:
+          "Yüzey montaj dirençlerindeki 3 haneli, 4 haneli, R ve EIA-96 işaretlerini çözün. Direnci ohm cinsinden ve 103, 4R7, 01C gibi kodların nasıl okunduğunu görün.",
+      },
+      vi: {
+        name: "Công cụ tính mã điện trở SMD",
+        description:
+          "Giải mã ký hiệu 3 chữ số, 4 chữ số, R và EIA-96 trên điện trở SMD. Xem điện trở theo ohm từ các mã như 103, 4R7 và 01C.",
+      },
+      "zh-CN": {
+        name: "贴片电阻代码计算器",
+        description:
+          "解读贴片电阻上的 3 位、4 位、R 和 EIA-96 标码，以欧姆显示阻值，并了解 103、4R7 和 01C 等代码的读法。",
+      },
+      "zh-TW": {
+        name: "貼片電阻代碼計算機",
+        description:
+          "解讀貼片電阻上的 3 位、4 位、R 和 EIA-96 標碼，以歐姆顯示阻值，並了解 103、4R7 和 01C 等代碼的讀法。",
+      },
+    },
+  },
+  {
     slug: "sms-character-counter",
     category: "text",
     icon: "messages-square",

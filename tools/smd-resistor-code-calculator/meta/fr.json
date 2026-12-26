@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de code de résistance CMS",
+  "description": "Décodez les marquages à 3 ou 4 chiffres, R et EIA-96 des résistances CMS et obtenez leur valeur en ohms."
+}

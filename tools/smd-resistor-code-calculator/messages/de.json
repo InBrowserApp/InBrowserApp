@@ -1,0 +1,16 @@
+{
+  "marking": "Widerstandsaufdruck",
+  "examples": "Beispiele",
+  "clear": "Löschen",
+  "empty": "Code eingeben oder Beispiel auswählen, um den Widerstandswert zu sehen.",
+  "invalid": "Aufdruck prüfen. Versuche 103, 1002, 4R7 oder 01C.",
+  "indexError": "Die ersten zwei Ziffern eines EIA-96-Codes müssen zwischen 01 und 96 liegen.",
+  "three": "3-stelliger Code",
+  "four": "4-stelliger Code",
+  "decimal": "R als Dezimalzeichen",
+  "jumper": "Null-Ohm-Brücke",
+  "ambiguous": "Dieser Aufdruck hat zwei mögliche Bedeutungen. Vor dem Austausch das Datenblatt des Herstellers prüfen.",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

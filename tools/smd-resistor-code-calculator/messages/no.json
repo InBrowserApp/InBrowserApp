@@ -1,0 +1,16 @@
+{
+  "marking": "Motstandsmerking",
+  "examples": "Eksempler",
+  "clear": "Tøm",
+  "empty": "Skriv inn en kode eller velg et eksempel for å se motstanden.",
+  "invalid": "Kontroller merkingen. Prøv 103, 1002, 4R7 eller 01C.",
+  "indexError": "De to første sifrene i en EIA-96-kode må være fra 01 til 96.",
+  "three": "Tresifret kode",
+  "four": "Firesifret kode",
+  "decimal": "R som desimaltegn",
+  "jumper": "Nullohmsbro",
+  "ambiguous": "Denne merkingen kan leses på to måter. Sjekk produsentens datablad før du velger erstatning.",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

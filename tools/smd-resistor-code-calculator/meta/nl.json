@@ -1,0 +1,4 @@
+{
+  "name": "SMD-weerstandscode berekenen",
+  "description": "Decodeer 3- en 4-cijferige, R- en EIA-96-markeringen op SMD-weerstanden en bekijk de weerstand in ohm."
+}

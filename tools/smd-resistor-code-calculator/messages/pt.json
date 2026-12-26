@@ -1,0 +1,16 @@
+{
+  "marking": "Marcação do resistor",
+  "examples": "Exemplos",
+  "clear": "Limpar",
+  "empty": "Digite um código ou escolha um exemplo para ver a resistência.",
+  "invalid": "Confira a marcação. Tente 103, 1002, 4R7 ou 01C.",
+  "indexError": "Os dois primeiros dígitos de um código EIA-96 devem estar entre 01 e 96.",
+  "three": "Código de 3 dígitos",
+  "four": "Código de 4 dígitos",
+  "decimal": "R como separador decimal",
+  "jumper": "Ponte de zero ohm",
+  "ambiguous": "Esta marcação tem duas leituras possíveis. Consulte a ficha do fabricante antes de escolher um substituto.",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

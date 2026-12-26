@@ -1,0 +1,16 @@
+{
+  "marking": "Motståndsmärkning",
+  "examples": "Exempel",
+  "clear": "Rensa",
+  "empty": "Ange en kod eller välj ett exempel för att se resistansen.",
+  "invalid": "Kontrollera märkningen. Prova 103, 1002, 4R7 eller 01C.",
+  "indexError": "De två första siffrorna i en EIA-96-kod måste vara från 01 till 96.",
+  "three": "Tresiffrig kod",
+  "four": "Fyrsiffrig kod",
+  "decimal": "R som decimaltecken",
+  "jumper": "Nollohmsbygel",
+  "ambiguous": "Märkningen kan tolkas på två sätt. Kontrollera tillverkarens datablad innan du väljer en ersättare.",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

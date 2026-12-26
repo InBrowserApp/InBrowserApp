@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Kode Resistor SMD",
+  "description": "Baca kode 3 digit, 4 digit, R, dan EIA-96 pada resistor SMD. Lihat resistansi dalam ohm untuk kode seperti 103, 4R7, dan 01C."
+}

@@ -1,0 +1,16 @@
+{
+  "marking": "Ký hiệu điện trở",
+  "examples": "Ví dụ",
+  "clear": "Xóa",
+  "empty": "Nhập mã hoặc chọn ví dụ để xem điện trở.",
+  "invalid": "Kiểm tra ký hiệu. Thử 103, 1002, 4R7 hoặc 01C.",
+  "indexError": "Hai chữ số đầu của mã EIA-96 phải từ 01 đến 96.",
+  "three": "Mã 3 chữ số",
+  "four": "Mã 4 chữ số",
+  "decimal": "R thay dấu thập phân",
+  "jumper": "Cầu nối không ohm",
+  "ambiguous": "Ký hiệu này có hai cách đọc. Hãy kiểm tra bảng dữ liệu của nhà sản xuất trước khi chọn linh kiện thay thế.",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

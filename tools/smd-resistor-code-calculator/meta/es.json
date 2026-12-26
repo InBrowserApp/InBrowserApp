@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de código de resistencias SMD",
+  "description": "Descodifica marcas de 3 y 4 dígitos, R y EIA-96 en resistencias SMD y consulta su valor en ohmios."
+}

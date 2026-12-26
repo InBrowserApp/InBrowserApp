@@ -1,0 +1,16 @@
+{
+  "marking": "Tanda perintang",
+  "examples": "Contoh",
+  "clear": "Kosongkan",
+  "empty": "Masukkan kod atau pilih contoh untuk melihat rintangan.",
+  "invalid": "Semak tanda. Cuba 103, 1002, 4R7 atau 01C.",
+  "indexError": "Dua digit pertama kod EIA-96 mestilah dari 01 hingga 96.",
+  "three": "Kod 3 digit",
+  "four": "Kod 4 digit",
+  "decimal": "R sebagai titik perpuluhan",
+  "jumper": "Pautan sifar ohm",
+  "ambiguous": "Tanda ini mempunyai dua tafsiran. Semak helaian data pengeluar sebelum memilih pengganti.",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

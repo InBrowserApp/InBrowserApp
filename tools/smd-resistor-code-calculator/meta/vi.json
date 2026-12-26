@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính mã điện trở SMD",
+  "description": "Giải mã ký hiệu 3 chữ số, 4 chữ số, R và EIA-96 trên điện trở SMD. Xem điện trở theo ohm từ các mã như 103, 4R7 và 01C."
+}
