@@ -5,8 +5,9 @@ import {
   TextWriter,
   ZipReader,
   ZipWriter,
+  type FileEntry,
 } from "@zip.js/zip.js"
-import { expect, test } from "vitest"
+import { expect, test, vi } from "vitest"
 import { removeNotes } from "./remove-notes"
 
 const main = "ppt/presentation.xml"
@@ -27,6 +28,7 @@ const presentation = (uri = ns) =>
   `<p:presentation xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:r="${uri}"><p:sldIdLst><p:sldId id="256" r:id="ref"/></p:sldIdLst></p:presentation>`
 async function deck(changes: Record<string, string | undefined> = {}) {
   const writer = new ZipWriter(new BlobWriter(), { useWebWorkers: false })
+  await writer.add("ppt/", undefined, { directory: true })
   const parts = {
     [manifest]: types,
     [main]: presentation(),
@@ -122,4 +124,55 @@ test("accepts strict relationship namespaces and absolute targets", async () => 
     [presentationRels]: link("slide", "/ppt/slides/slide1.xml", strict),
   })
   expect(await removeNotes(file)).toMatchObject({ removed: 1 })
+})
+
+test("handles an empty slide list with no notes count", async () => {
+  const file = await deck({
+    [main]: "<presentation/>",
+    [app]: "<Properties/>",
+    [presentationRels]: undefined,
+    [notes]: undefined,
+    [manifest]: types.replace(
+      /<Override PartName="\/ppt\/notesSlides[^>]+>/,
+      ""
+    ),
+  })
+  expect(await removeNotes(file)).toBe("empty")
+  expect(
+    await removeNotes(await deck({ [app]: "<Properties/>" }))
+  ).toMatchObject({ removed: 1 })
+})
+
+test("rejects incomplete identifiers, missing part attributes and signature declarations", async () => {
+  for (const change of [
+    { [main]: presentation().replace('r:id="ref"', "") },
+    { [presentationRels]: link("slide", "") },
+    { [manifest]: types.replace(/<Override [^>]+>/, "<Override/>") },
+    {
+      [manifest]: types.replace(
+        "presentation.main+xml",
+        "digital-signature-xmlsignature+xml"
+      ),
+    },
+  ])
+    expect(await removeNotes(await deck(change))).toBe("failed")
+})
+
+test("limits oversized inputs and excessive ZIP entries before reading contents", async () => {
+  const large = new File([], "large.pptx")
+  Object.defineProperty(large, "size", { value: 256 * 1024 ** 2 + 1 })
+  expect(await removeNotes(large)).toBe("limit")
+  // Simulate a large central directory without building a 50,001-file archive.
+  const entries = vi
+    .spyOn(ZipReader.prototype, "getEntriesGenerator")
+    .mockImplementationOnce(async function* () {
+      for (let i = 0; i <= 50000; i++)
+        yield { filename: "media/" + i } as FileEntry
+      return true
+    })
+  try {
+    expect(await removeNotes(new File([], "many.pptx"))).toBe("limit")
+  } finally {
+    entries.mockRestore()
+  }
 })
