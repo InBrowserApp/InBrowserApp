@@ -1,0 +1,20 @@
+{
+  "input": "JSON-inndata",
+  "inputHint": "Lim inn et JSON-objekt eller en array",
+  "openFile": "Åpne fil",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "output": "PHP-array",
+  "empty": "Lim inn JSON eller last eksemplet for å forhåndsvise arrayen.",
+  "copy": "Kopier array",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "download": "Last ned .php",
+  "hint": "Kopier arrayen direkte. Den nedlastede filen legger til <?php og en return-setning.",
+  "invalidJson": "Kontroller JSON-syntaksen og Unicode-escape-sekvensene. Fjern dupliserte nøkler.",
+  "root": "Bruk et JSON-objekt eller en array som ytterste verdi.",
+  "number": "Et tall er utenfor området for 64-biters PHP. Sett store identifikatorer i anførselstegn for å bevare alle sifrene.",
+  "large": "Bruk høyst 256 KiB UTF-8 JSON, 32 nivåer og 20 000 verdier.",
+  "reading": "Leser fil…",
+  "fileError": "Kunne ikke lese filen. Velg en UTF-8 JSON-fil."
+}

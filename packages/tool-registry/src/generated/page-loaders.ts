@@ -821,6 +821,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "json-to-kotlin": () => import("@tool/json-to-kotlin/page"),
   "json-to-markdown-table-converter": () =>
     import("@tool/json-to-markdown-table-converter/page"),
+  "json-to-php-array": () => import("@tool/json-to-php-array/page"),
   "json-to-pydantic": () => import("@tool/json-to-pydantic/page"),
   "json-to-rust": () => import("@tool/json-to-rust/page"),
   "json-to-sql-insert-converter": () =>

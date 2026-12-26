@@ -3284,6 +3284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON’dan PHP Dizisine Dönüştürücü",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "JSON’dan Pydantic’e",
     slug: "json-to-pydantic",
   },

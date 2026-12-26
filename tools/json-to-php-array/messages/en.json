@@ -1,0 +1,20 @@
+{
+  "input": "JSON input",
+  "inputHint": "Paste a JSON object or array",
+  "openFile": "Open JSON",
+  "example": "Load example",
+  "clear": "Clear",
+  "output": "PHP array",
+  "empty": "Paste JSON or load the example to preview the array.",
+  "copy": "Copy array",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "download": "Download .php",
+  "hint": "Copy the array directly. The downloaded file adds <?php and a return statement.",
+  "invalidJson": "Check the JSON syntax and Unicode escapes. Remove any duplicate keys.",
+  "root": "Use a JSON object or array as the outermost value.",
+  "number": "A number is out of range for 64-bit PHP. Put large identifiers in quotes to keep every digit.",
+  "large": "Use up to 256 KiB of UTF-8 JSON, 32 levels and 20,000 values.",
+  "reading": "Reading file…",
+  "fileError": "Could not read this file. Choose a UTF-8 JSON file."
+}

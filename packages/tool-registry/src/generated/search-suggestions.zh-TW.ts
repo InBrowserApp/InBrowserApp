@@ -3284,6 +3284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON 轉 PHP 陣列轉換器",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "JSON 轉 Pydantic",
     slug: "json-to-pydantic",
   },

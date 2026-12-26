@@ -1,0 +1,20 @@
+{
+  "input": "JSON-invoer",
+  "inputHint": "Plak een JSON-object of array",
+  "openFile": "Bestand openen",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "output": "PHP-array",
+  "empty": "Plak JSON of laad het voorbeeld om de array te bekijken.",
+  "copy": "Array kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "download": ".php downloaden",
+  "hint": "Kopieer de array rechtstreeks. Het gedownloade bestand voegt <?php en een return-instructie toe.",
+  "invalidJson": "Controleer de JSON-syntaxis en Unicode-escapereeksen. Verwijder dubbele sleutels.",
+  "root": "Gebruik een JSON-object of array als bovenste waarde.",
+  "number": "Een getal valt buiten het bereik van 64-bits PHP. Zet grote identificaties tussen aanhalingstekens om alle cijfers te behouden.",
+  "large": "Gebruik maximaal 256 KiB UTF-8 JSON, 32 niveaus en 20.000 waarden.",
+  "reading": "Bestand lezen…",
+  "fileError": "Bestand kon niet worden gelezen. Kies een UTF-8 JSON-bestand."
+}

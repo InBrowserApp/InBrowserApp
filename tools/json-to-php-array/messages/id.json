@@ -1,0 +1,20 @@
+{
+  "input": "Input JSON",
+  "inputHint": "Tempel objek atau array JSON",
+  "openFile": "Buka JSON",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "output": "Array PHP",
+  "empty": "Tempel JSON atau muat contoh untuk melihat pratinjau array.",
+  "copy": "Salin array",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "download": "Unduh .php",
+  "hint": "Salin array secara langsung. File yang diunduh menambahkan <?php dan pernyataan return.",
+  "invalidJson": "Periksa sintaks JSON dan escape Unicode. Hapus kunci duplikat.",
+  "root": "Gunakan objek atau array JSON sebagai nilai terluar.",
+  "number": "Angka di luar rentang PHP 64-bit. Apit pengenal besar dengan tanda kutip agar setiap digit tetap utuh.",
+  "large": "JSON UTF-8 maksimal 256 KiB, 32 tingkat, dan 20.000 nilai.",
+  "reading": "Membaca file…",
+  "fileError": "Tidak dapat membaca file ini. Pilih file JSON UTF-8."
+}

@@ -3284,6 +3284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON을 PHP 배열로 변환",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "JSON을 Pydantic으로 변환",
     slug: "json-to-pydantic",
   },

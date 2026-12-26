@@ -3284,6 +3284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Penukar JSON kepada Tatasusunan PHP",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "JSON kepada Pydantic",
     slug: "json-to-pydantic",
   },

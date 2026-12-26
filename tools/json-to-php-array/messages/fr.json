@@ -1,0 +1,20 @@
+{
+  "input": "Entrée JSON",
+  "inputHint": "Collez un objet ou un tableau JSON",
+  "openFile": "Ouvrir un fichier",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "output": "Tableau PHP",
+  "empty": "Collez du JSON ou chargez l’exemple pour prévisualiser le tableau.",
+  "copy": "Copier le tableau",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "download": "Télécharger .php",
+  "hint": "Copiez directement le tableau. Le fichier téléchargé ajoute <?php et une instruction return.",
+  "invalidJson": "Vérifiez la syntaxe JSON et les séquences d’échappement Unicode. Supprimez les clés en double.",
+  "root": "Utilisez un objet ou un tableau JSON comme valeur racine.",
+  "number": "Un nombre dépasse la plage de PHP 64 bits. Placez les grands identifiants entre guillemets pour conserver tous leurs chiffres.",
+  "large": "Utilisez au maximum 256 Kio de JSON UTF-8, 32 niveaux et 20 000 valeurs.",
+  "reading": "Lecture du fichier…",
+  "fileError": "Impossible de lire ce fichier. Choisissez un JSON UTF-8."
+}

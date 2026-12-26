@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da JSON ad array PHP",
+  "description": "Converti oggetti e liste JSON in array PHP annidati nel browser. Copia l’espressione dell’array o scarica un file PHP che restituisce i dati."
+}

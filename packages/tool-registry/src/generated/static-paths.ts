@@ -60354,6 +60354,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-to-php-array",
+    language: "ar",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "de",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "en",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "es",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "fr",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "he",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "hi",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "id",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "it",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "ja",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "ko",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "ms",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "nl",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "no",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "pl",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "pt",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "ru",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "sv",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "th",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "tr",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "vi",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-to-php-array",
+    language: "zh-TW",
+  },
+  {
     slug: "json-to-pydantic",
     language: "ar",
   },
