@@ -105,6 +105,7 @@ export function estimate(plan: Plan, room: boolean, lang: string) {
       size: show(width) + " × " + show(length),
       waste: waste.div(100).toNumber().toLocaleString(lang, {
         style: "percent",
+        signDisplay: "never",
         maximumFractionDigits: 12,
       }),
       cost: price && show(count.times(price)),

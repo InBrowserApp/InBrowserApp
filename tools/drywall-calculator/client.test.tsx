@@ -158,6 +158,9 @@ test("retains each unit system, accepts custom sizes and resets from net area", 
 })
 
 test("accepts local dimensions and pasted percentages without changing the estimate", () => {
+  expect(estimate({ ...plan, waste: "-0%" }, true, "en").result?.waste).toBe(
+    "0%"
+  )
   expect(
     estimate({ ...plan, area: "๖๙.๑๒", waste: "๐%" }, false, "th").result?.count
   ).toBe("24")
