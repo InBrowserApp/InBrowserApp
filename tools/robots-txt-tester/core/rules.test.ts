@@ -75,11 +75,26 @@ it("normalizes UTF-8 and unreserved escapes without decoding reserved separators
     rule: { line: 2 },
   })
   expect(decide("Disallow: /a/b", "/a%2fb")).toMatchObject({ rule: undefined })
-  expect(decide("Disallow: /x%2a$", "/x*")).toMatchObject({ rule: undefined })
+
   expect(decide("Disallow: /", "/robots.txt")).toMatchObject({
     rule: undefined,
     reason: "robots",
   })
+})
+it("matches literal operators without turning them into wildcards or anchors", () => {
+  for (const path of ["/path/file-with-a-*.html", "/path/file-with-a-%2A.html"])
+    expect(
+      decide("Disallow: /path/file-with-a-%2a.html", path).rule?.line
+    ).toBe(2)
+  expect(decide("Disallow: /path/foo-%24", "/path/foo-$").rule?.line).toBe(2)
+  expect(decide("Disallow: /x%2a$", "/xyz").rule).toBeUndefined()
+  expect(decide("Disallow: /foo-%24", "/foo-").rule).toBeUndefined()
+})
+it("preserves an empty query when checking end anchors", () => {
+  expect(decide("Disallow: /page$", "/page?").rule).toBeUndefined()
+  expect(
+    decide("Disallow: /page?", "https://example.org/page?#fragment")
+  ).toMatchObject({ path: "/page?", rule: { line: 2 } })
 })
 it("diagnoses malformed lines and skips empty disallows", () => {
   expect(

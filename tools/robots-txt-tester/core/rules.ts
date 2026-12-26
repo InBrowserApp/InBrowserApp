@@ -71,16 +71,22 @@ function pathOf(input: string) {
       input.startsWith("/") ? "https://example.org" + input : input
     )
     if (url.username || url.password) return null
-    return normalize(url.pathname + url.search)
+    // URL.search loses a bare question mark.
+    return normalize(url.href.slice(url.origin.length).split("#", 1)[0]!)
   } catch {
     return null
   }
 }
 
+// RFC 9309 Figure 6. Decode literal operators only after splitting the pattern.
+function literal(value: string) {
+  return value.replaceAll("%2A", "*").replaceAll("%24", "$")
+}
+
 // Match wildcard-separated literals in order, without building a user-controlled regexp.
 function matches(path: string, pattern: string) {
   const end = pattern.endsWith("$")
-  const parts = (end ? pattern.slice(0, -1) : pattern).split("*")
+  const parts = (end ? pattern.slice(0, -1) : pattern).split("*").map(literal)
   const first = parts[0]!
   if (parts.length === 1) return end ? path === first : path.startsWith(first)
   if (!path.startsWith(first)) return false
@@ -106,6 +112,7 @@ export function testUrl(
   if (!input.trim()) return { error: "empty" } as const
   const path = pathOf(input.trim())
   if (!path) return { error: "invalidUrl" } as const
+  const target = literal(path)
   const selected = file.groups.some((g) => g.agents.has(name)) ? name : "*"
   let rule: Rule | undefined
   let group: string | undefined
@@ -113,14 +120,11 @@ export function testUrl(
     if (!g.agents.has(selected)) continue
     group = selected === "*" ? "*" : agent.trim()
     for (const r of g.rules) {
-      if (
-        rule &&
-        (rule.pattern.length > r.pattern.length ||
-          (rule.pattern.length === r.pattern.length &&
-            (rule.allow || !r.allow)))
-      )
-        continue
-      if (matches(path, r.pattern)) rule = r
+      const wins =
+        !rule ||
+        r.pattern.length > rule.pattern.length ||
+        (r.pattern.length === rule.pattern.length && r.allow && !rule.allow)
+      if (wins && matches(target, r.pattern)) rule = r
     }
   }
   const robots = path === "/robots.txt"

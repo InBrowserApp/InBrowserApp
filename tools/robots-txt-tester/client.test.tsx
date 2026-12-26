@@ -31,9 +31,14 @@ it("reads local files and recovers from oversized or unreadable inputs", async (
   const input = container.querySelector('input[type="file"]')!
   const upload = (file: File) =>
     fireEvent.change(input, { target: { files: [file] } })
+  click(m.example)
   fill(m.url, "/test")
   upload(new File([new Uint8Array(512001)], "robots.txt"))
   expect(screen.getByText(m.large)).toBeTruthy()
+  fill(m.url, "/shop/item")
+  expect(screen.getByText(m.blocked)).toBeTruthy()
+  fill(m.url, "/test")
+  expect(screen.getByText(m.allowed)).toBeTruthy()
   const broken = new File([], "robots.txt")
   broken.text = async () => {
     throw new Error("read")
@@ -42,4 +47,5 @@ it("reads local files and recovers from oversized or unreadable inputs", async (
   expect(await screen.findByText(m.fileError)).toBeTruthy()
   upload(new File(["User-agent: *\nDisallow: /test"], "robots.txt"))
   expect(await screen.findByText(m.blocked)).toBeTruthy()
+  expect(screen.queryByRole("alert")).toBeNull()
 })

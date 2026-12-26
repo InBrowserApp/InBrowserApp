@@ -15,6 +15,7 @@ import { maxBytes, parseRules, testUrl } from "./core/rules"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
+const defaultAgent = "Googlebot"
 const sample = `User-agent: *
 Disallow: /shop/
 Allow: /shop/public/
@@ -32,19 +33,19 @@ export default function RobotsTxtTester({
   const importer = useTextFileImport()
   const [source, setSource] = useState("")
   const [url, setUrl] = useState("")
-  const [agent, setAgent] = useState("Googlebot")
+  const [agent, setAgent] = useState(defaultAgent)
   const [issue, setIssue] = useState<"fileError" | "large">()
   const file = useMemo(() => parseRules(source), [source])
-  const result = issue ? { error: issue } : testUrl(file, url, agent)
+  const result = testUrl(file, url, agent)
   const error = result.error
-  function replace(text: string, problem?: "fileError" | "large") {
+  function replace(text: string) {
     importer.cancel()
-    setIssue(problem)
+    setIssue(undefined)
     setSource(text)
   }
   function load(example: boolean) {
     replace(example ? sample : "")
-    setAgent("Googlebot")
+    setAgent(defaultAgent)
     setUrl(example ? "/shop/public/catalog" : "")
   }
   return (
@@ -65,14 +66,11 @@ export default function RobotsTxtTester({
                 size="sm"
                 onFile={(file) => {
                   if (file.size > maxBytes) {
-                    replace(source, "large")
+                    importer.cancel()
+                    setIssue("large")
                     return
                   }
-                  void importer.read(
-                    file,
-                    (text) => replace(text),
-                    () => replace(source, "fileError")
-                  )
+                  void importer.read(file, replace, () => setIssue("fileError"))
                 }}
               />
               <Button size="sm" variant="outline" onClick={() => load(true)}>
@@ -81,6 +79,11 @@ export default function RobotsTxtTester({
               </Button>
             </div>
           </div>
+          {issue && (
+            <p className="text-sm text-destructive" role="alert">
+              {m[issue]}
+            </p>
+          )}
           <Textarea
             id={id + "source"}
             dir="ltr"
@@ -98,7 +101,7 @@ export default function RobotsTxtTester({
             <Button
               variant="ghost"
               onClick={() => load(false)}
-              disabled={!source && !url && !issue && agent === "Googlebot"}
+              disabled={!source && !url && !issue && agent === defaultAgent}
             >
               {m.clear}
             </Button>
@@ -138,7 +141,7 @@ export default function RobotsTxtTester({
               />
             </label>
             <datalist id={id + "agents"}>
-              {["Googlebot", "Bingbot", "DuckDuckBot", "GPTBot", "*"].map(
+              {[defaultAgent, "Bingbot", "DuckDuckBot", "GPTBot", "*"].map(
                 (name) => (
                   <option key={name} value={name} />
                 )
