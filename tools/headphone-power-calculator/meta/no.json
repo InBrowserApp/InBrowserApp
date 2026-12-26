@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for hodetelefoneffekt",
+  "description": "Beregn anslått effekt, RMS-spenning og strøm per kanal fra følsomhet, impedans og ønsket lydnivå. Konverter dB/mW og dB/V og ta høyde for topper."
+}

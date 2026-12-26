@@ -1,0 +1,22 @@
+{
+  "sensitivity": "耳機靈敏度",
+  "reference": "靈敏度單位",
+  "impedance": "阻抗",
+  "target": "目標聲壓級",
+  "headroom": "峰值餘裕",
+  "hint": "選擇規格表上的單位。餘裕留空時以 0 dB 計算。",
+  "reset": "重設範例",
+  "required": "每聲道功率",
+  "level": "含餘裕的聲壓級",
+  "voltage": "均方根電壓",
+  "current": "均方根電流",
+  "equivalent": "等效靈敏度",
+  "notice": "餘裕供短暫峰值使用。長時間高音量聆聽可能損傷聽力。",
+  "empty": "請輸入靈敏度、阻抗和目標聲壓級。",
+  "dbError": "請輸入 0 至 200 的數值。",
+  "impedanceError": "請輸入 0.1 至 100000 Ω。",
+  "headroomError": "請輸入 0 至 60 dB。",
+  "copy": "複製結果",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

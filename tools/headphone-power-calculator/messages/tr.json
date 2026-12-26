@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Kulaklık hassasiyeti",
+  "reference": "Hassasiyet birimi",
+  "impedance": "Empedans",
+  "target": "Hedef seviye",
+  "headroom": "Tepe payı",
+  "hint": "Teknik özelliklerdeki birimi seçin. Payı boş bırakırsanız 0 dB alınır.",
+  "reset": "Örneği sıfırla",
+  "required": "Kanal başına güç",
+  "level": "Pay dahil seviye",
+  "voltage": "RMS gerilim",
+  "current": "RMS akım",
+  "equivalent": "Eşdeğer hassasiyet",
+  "notice": "Pay kısa süreli tepelere olanak sağlar. Yüksek dinleme seviyeleri işitmeye zarar verebilir.",
+  "empty": "Hassasiyet, empedans ve hedef seviyeyi girin.",
+  "dbError": "0 ile 200 arasında bir değer girin.",
+  "impedanceError": "0,1 ile 100000 Ω arasında girin.",
+  "headroomError": "0 ile 60 dB arasında girin.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

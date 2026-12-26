@@ -504,6 +504,7 @@
     "@tool/har-sanitizer": "workspace:*",
     "@tool/hdf5-viewer": "workspace:*",
     "@tool/hdr-image-viewer": "workspace:*",
+    "@tool/headphone-power-calculator": "workspace:*",
     "@tool/heart-rate-zone-calculator": "workspace:*",
     "@tool/heat-index-calculator": "workspace:*",
     "@tool/hex-editor": "workspace:*",

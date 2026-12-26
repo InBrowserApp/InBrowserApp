@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Sensibilità delle cuffie",
+  "reference": "Unità di sensibilità",
+  "impedance": "Impedenza",
+  "target": "Livello obiettivo",
+  "headroom": "Margine per i picchi",
+  "hint": "Scegli l’unità della scheda tecnica. Lascia vuoto il margine per 0 dB.",
+  "reset": "Ripristina esempio",
+  "required": "Potenza per canale",
+  "level": "Livello con margine",
+  "voltage": "Tensione RMS",
+  "current": "Corrente RMS",
+  "equivalent": "Sensibilità equivalente",
+  "notice": "Il margine copre picchi brevi. Livelli elevati possono danneggiare l’udito.",
+  "empty": "Inserisci sensibilità, impedenza e livello obiettivo.",
+  "dbError": "Inserisci un valore da 0 a 200.",
+  "impedanceError": "Inserisci da 0,1 a 100000 Ω.",
+  "headroomError": "Inserisci da 0 a 60 dB.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

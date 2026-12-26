@@ -1,0 +1,22 @@
+{
+  "sensitivity": "헤드폰 감도",
+  "reference": "감도 단위",
+  "impedance": "임피던스",
+  "target": "목표 레벨",
+  "headroom": "피크 여유",
+  "hint": "사양표의 단위를 선택하세요. 여유를 비워 두면 0 dB로 계산합니다.",
+  "reset": "예시 초기화",
+  "required": "채널당 출력",
+  "level": "여유를 포함한 레벨",
+  "voltage": "RMS 전압",
+  "current": "RMS 전류",
+  "equivalent": "환산 감도",
+  "notice": "여유는 짧은 피크에 대비합니다. 높은 음량은 청력을 손상할 수 있습니다.",
+  "empty": "감도, 임피던스와 목표 레벨을 입력하세요.",
+  "dbError": "0부터 200까지 입력하세요.",
+  "impedanceError": "0.1부터 100000 Ω까지 입력하세요.",
+  "headroomError": "0부터 60 dB까지 입력하세요.",
+  "copy": "결과 복사",
+  "copied": "복사됨",
+  "failed": "복사 실패"
+}

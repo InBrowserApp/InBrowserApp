@@ -64769,6 +64769,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "headphone-power-calculator",
+    category: "audio",
+    secondaryCategories: ["science"],
+    icon: "headphones",
+    tags: [
+      "headphone power calculator",
+      "headphone amp",
+      "sensitivity converter",
+      "dB/mW",
+      "dB/V",
+      "headphone impedance",
+      "DAC",
+      "SPL",
+      "Vrms",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قدرة سماعات الرأس",
+        description:
+          "قدّر قدرة مضخم السماعات والجهد والتيار الفعالين لكل قناة من الحساسية والممانعة ومستوى الضغط الصوتي المستهدف.",
+      },
+      de: {
+        name: "Kopfhörer-Leistungsrechner",
+        description:
+          "Schätze Verstärkerleistung, Effektivspannung und Strom pro Kanal aus Empfindlichkeit, Impedanz und Zielpegel. Rechne dB/mW und dB/V um und berücksichtige Pegelspitzen.",
+      },
+      en: {
+        name: "Headphone Power Calculator",
+        description:
+          "Estimate headphone amp power, RMS voltage and current per channel from sensitivity, impedance and target SPL. Convert between dB/mW and dB/V and allow for peaks.",
+      },
+      es: {
+        name: "Calculadora de potencia para auriculares",
+        description:
+          "Estima potencia, tensión y corriente RMS por canal a partir de sensibilidad, impedancia y nivel objetivo. Convierte entre dB/mW y dB/V y deja margen para picos.",
+      },
+      fr: {
+        name: "Calculateur de puissance pour casque",
+        description:
+          "Estimez la puissance, la tension et le courant efficaces par canal selon la sensibilité, l’impédance et le niveau cible. Convertissez les dB/mW et dB/V et prévoyez une marge pour les crêtes.",
+      },
+      he: {
+        name: "מחשבון הספק לאוזניות",
+        description:
+          "העריכו הספק מגבר, מתח וזרם RMS לכל ערוץ לפי רגישות, עכבה ורמת SPL מבוקשת.",
+      },
+      hi: {
+        name: "हेडफ़ोन पावर कैलकुलेटर",
+        description:
+          "संवेदनशीलता, प्रतिबाधा और लक्ष्य SPL से प्रति चैनल एम्पलीफायर पावर, RMS वोल्टेज और करंट का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator Daya Headphone",
+        description:
+          "Perkirakan daya amp, tegangan RMS, dan arus per kanal dari sensitivitas, impedansi, dan target SPL.",
+      },
+      it: {
+        name: "Calcolatore potenza cuffie",
+        description:
+          "Stima potenza, tensione e corrente RMS per canale da sensibilità, impedenza e livello obiettivo. Converti tra dB/mW e dB/V e considera i picchi.",
+      },
+      ja: {
+        name: "ヘッドホン必要電力計算ツール",
+        description:
+          "感度、インピーダンス、目標音圧レベルから、ヘッドホンアンプの片チャンネルあたりの電力、実効電圧、実効電流を推定します。dB/mW と dB/V の換算やピーク余裕の設定もできます。",
+      },
+      ko: {
+        name: "헤드폰 출력 계산기",
+        description:
+          "감도, 임피던스와 목표 음압 레벨로 채널당 헤드폰 앰프 출력, RMS 전압과 전류를 추정합니다. dB/mW와 dB/V를 변환하고 피크 여유를 반영하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kuasa Fon Kepala",
+        description:
+          "Anggarkan kuasa penguat, voltan RMS dan arus bagi setiap saluran daripada kepekaan, impedans dan sasaran SPL.",
+      },
+      nl: {
+        name: "Hoofdtelefoonvermogen berekenen",
+        description:
+          "Schat vermogen, RMS-spanning en stroom per kanaal uit gevoeligheid, impedantie en gewenst geluidsniveau. Reken dB/mW en dB/V om en houd ruimte voor pieken.",
+      },
+      no: {
+        name: "Kalkulator for hodetelefoneffekt",
+        description:
+          "Beregn anslått effekt, RMS-spenning og strøm per kanal fra følsomhet, impedans og ønsket lydnivå. Konverter dB/mW og dB/V og ta høyde for topper.",
+      },
+      pl: {
+        name: "Kalkulator mocy słuchawek",
+        description:
+          "Oszacuj moc wzmacniacza, napięcie i prąd RMS na kanał na podstawie czułości, impedancji i docelowego SPL. Przelicz dB/mW i dB/V oraz uwzględnij zapas na szczyty.",
+      },
+      pt: {
+        name: "Calculadora de potência para fones de ouvido",
+        description:
+          "Estime potência, tensão e corrente RMS por canal a partir da sensibilidade, impedância e nível desejado. Converta dB/mW e dB/V e reserve margem para picos.",
+      },
+      ru: {
+        name: "Калькулятор мощности для наушников",
+        description:
+          "Оцените мощность усилителя, действующие значения напряжения и тока на канал по чувствительности, импедансу и целевому уровню звукового давления. Переводите dB/mW в dB/V и учитывайте запас для пиков.",
+      },
+      sv: {
+        name: "Kalkylator för hörlurseffekt",
+        description:
+          "Uppskatta effekt, RMS-spänning och ström per kanal utifrån känslighet, impedans och önskad ljudnivå. Omvandla dB/mW och dB/V och lägg till marginal för toppar.",
+      },
+      th: {
+        name: "เครื่องคำนวณกำลังหูฟัง",
+        description:
+          "ประมาณกำลังแอมป์ แรงดัน RMS และกระแสต่อแชนเนลจากความไว อิมพีแดนซ์ และ SPL เป้าหมาย",
+      },
+      tr: {
+        name: "Kulaklık Gücü Hesaplayıcı",
+        description:
+          "Hassasiyet, empedans ve hedef SPL değerinden kanal başına kulaklık amfisi gücünü, RMS gerilimi ve akımı tahmin edin. dB/mW ile dB/V arasında dönüşüm yapın ve tepe payı ekleyin.",
+      },
+      vi: {
+        name: "Công cụ tính công suất tai nghe",
+        description:
+          "Ước tính công suất ampli, điện áp RMS và dòng điện mỗi kênh từ độ nhạy, trở kháng và SPL mục tiêu.",
+      },
+      "zh-CN": {
+        name: "耳机功率计算器",
+        description:
+          "根据灵敏度、阻抗和目标声压级估算每声道耳放功率、均方根电压和电流。转换 dB/mW 与 dB/V，并预留峰值余量。",
+      },
+      "zh-TW": {
+        name: "耳機功率計算機",
+        description:
+          "根據靈敏度、阻抗和目標聲壓級估算每聲道耳擴功率、均方根電壓和電流。轉換 dB/mW 與 dB/V，並預留峰值餘裕。",
+      },
+    },
+  },
+  {
     slug: "heart-rate-zone-calculator",
     category: "math",
     icon: "activity",

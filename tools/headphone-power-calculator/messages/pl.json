@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Czułość słuchawek",
+  "reference": "Jednostka czułości",
+  "impedance": "Impedancja",
+  "target": "Poziom docelowy",
+  "headroom": "Zapas na szczyty",
+  "hint": "Wybierz jednostkę z danych technicznych. Puste pole zapasu oznacza 0 dB.",
+  "reset": "Przywróć przykład",
+  "required": "Moc na kanał",
+  "level": "Poziom z zapasem",
+  "voltage": "Napięcie RMS",
+  "current": "Prąd RMS",
+  "equivalent": "Równoważna czułość",
+  "notice": "Zapas uwzględnia krótkie szczyty. Wysokie poziomy odsłuchu mogą uszkodzić słuch.",
+  "empty": "Wpisz czułość, impedancję i poziom docelowy.",
+  "dbError": "Wpisz wartość od 0 do 200.",
+  "impedanceError": "Wpisz od 0,1 do 100000 Ω.",
+  "headroomError": "Wpisz od 0 do 60 dB.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

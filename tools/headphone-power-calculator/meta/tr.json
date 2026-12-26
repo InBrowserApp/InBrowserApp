@@ -1,0 +1,4 @@
+{
+  "name": "Kulaklık Gücü Hesaplayıcı",
+  "description": "Hassasiyet, empedans ve hedef SPL değerinden kanal başına kulaklık amfisi gücünü, RMS gerilimi ve akımı tahmin edin. dB/mW ile dB/V arasında dönüşüm yapın ve tepe payı ekleyin."
+}

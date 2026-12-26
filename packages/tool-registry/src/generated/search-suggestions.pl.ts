@@ -2488,6 +2488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdr-image-viewer",
   },
   {
+    category: "audio",
+    name: "Kalkulator mocy słuchawek",
+    slug: "headphone-power-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator stref tętna",
     slug: "heart-rate-zone-calculator",

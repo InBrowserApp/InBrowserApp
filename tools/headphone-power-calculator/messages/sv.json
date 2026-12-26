@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Hörlurarnas känslighet",
+  "reference": "Enhet för känslighet",
+  "impedance": "Impedans",
+  "target": "Önskad nivå",
+  "headroom": "Marginal för toppar",
+  "hint": "Välj enheten i specifikationen. Lämna marginalen tom för 0 dB.",
+  "reset": "Återställ exempel",
+  "required": "Effekt per kanal",
+  "level": "Nivå med marginal",
+  "voltage": "RMS-spänning",
+  "current": "RMS-ström",
+  "equivalent": "Motsvarande känslighet",
+  "notice": "Marginalen täcker korta toppar. Höga ljudnivåer kan skada hörseln.",
+  "empty": "Ange känslighet, impedans och önskad nivå.",
+  "dbError": "Ange ett värde från 0 till 200.",
+  "impedanceError": "Ange 0,1 till 100000 Ω.",
+  "headroomError": "Ange 0 till 60 dB.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

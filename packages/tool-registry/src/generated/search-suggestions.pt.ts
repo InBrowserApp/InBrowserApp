@@ -2488,6 +2488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdr-image-viewer",
   },
   {
+    category: "audio",
+    name: "Calculadora de potência para fones de ouvido",
+    slug: "headphone-power-calculator",
+  },
+  {
     category: "math",
     name: "Calculadora de zonas de frequência cardíaca",
     slug: "heart-rate-zone-calculator",

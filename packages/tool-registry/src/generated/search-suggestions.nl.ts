@@ -2488,6 +2488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdr-image-viewer",
   },
   {
+    category: "audio",
+    name: "Hoofdtelefoonvermogen berekenen",
+    slug: "headphone-power-calculator",
+  },
+  {
     category: "math",
     name: "Hartslagzones berekenen",
     slug: "heart-rate-zone-calculator",

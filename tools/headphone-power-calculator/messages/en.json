@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Headphone sensitivity",
+  "reference": "Sensitivity unit",
+  "impedance": "Impedance",
+  "target": "Target level",
+  "headroom": "Peak headroom",
+  "hint": "Choose the unit on the spec sheet. Leave headroom blank for 0 dB.",
+  "reset": "Reset example",
+  "required": "Power per channel",
+  "level": "Level with headroom",
+  "voltage": "RMS voltage",
+  "current": "RMS current",
+  "equivalent": "Equivalent sensitivity",
+  "notice": "Headroom allows for brief peaks. High listening levels can damage hearing.",
+  "empty": "Enter sensitivity, impedance and target level.",
+  "dbError": "Enter a value from 0 to 200.",
+  "impedanceError": "Enter 0.1 to 100000 Ω.",
+  "headroomError": "Enter 0 to 60 dB.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

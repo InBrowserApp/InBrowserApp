@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de potência para fones de ouvido",
+  "description": "Estime potência, tensão e corrente RMS por canal a partir da sensibilidade, impedância e nível desejado. Converta dB/mW e dB/V e reserve margem para picos."
+}

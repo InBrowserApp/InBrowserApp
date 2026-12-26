@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Kepekaan fon kepala",
+  "reference": "Unit kepekaan",
+  "impedance": "Impedans",
+  "target": "Tahap sasaran",
+  "headroom": "Ruang puncak",
+  "hint": "Pilih unit pada spesifikasi. Biarkan ruang puncak kosong untuk 0 dB.",
+  "reset": "Set semula contoh",
+  "required": "Kuasa setiap saluran",
+  "level": "Tahap termasuk ruang puncak",
+  "voltage": "Voltan RMS",
+  "current": "Arus RMS",
+  "equivalent": "Kepekaan setara",
+  "notice": "Ruang puncak membolehkan puncak singkat. Tahap pendengaran tinggi boleh merosakkan pendengaran.",
+  "empty": "Masukkan kepekaan, impedans dan tahap sasaran.",
+  "dbError": "Masukkan nilai dari 0 hingga 200.",
+  "impedanceError": "Masukkan 0.1 hingga 100000 Ω.",
+  "headroomError": "Masukkan 0 hingga 60 dB.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

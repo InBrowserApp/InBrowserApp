@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Sensibilidade dos fones",
+  "reference": "Unidade de sensibilidade",
+  "impedance": "Impedância",
+  "target": "Nível desejado",
+  "headroom": "Margem para picos",
+  "hint": "Escolha a unidade da ficha técnica. Deixe a margem em branco para 0 dB.",
+  "reset": "Restaurar exemplo",
+  "required": "Potência por canal",
+  "level": "Nível com margem",
+  "voltage": "Tensão RMS",
+  "current": "Corrente RMS",
+  "equivalent": "Sensibilidade equivalente",
+  "notice": "A margem cobre picos breves. Níveis altos podem prejudicar a audição.",
+  "empty": "Informe sensibilidade, impedância e nível desejado.",
+  "dbError": "Informe um valor de 0 a 200.",
+  "impedanceError": "Informe de 0,1 a 100000 Ω.",
+  "headroomError": "Informe de 0 a 60 dB.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

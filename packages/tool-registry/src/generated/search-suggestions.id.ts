@@ -2488,6 +2488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdr-image-viewer",
   },
   {
+    category: "audio",
+    name: "Kalkulator Daya Headphone",
+    slug: "headphone-power-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Zona Detak Jantung",
     slug: "heart-rate-zone-calculator",

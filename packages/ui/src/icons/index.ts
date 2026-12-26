@@ -70,6 +70,7 @@ export {
   Check,
   ChevronDown,
   HardDrive,
+  Headphones,
   Highlighter,
   House,
   Hash,
