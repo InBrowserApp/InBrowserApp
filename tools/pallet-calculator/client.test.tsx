@@ -51,6 +51,14 @@ test("handles missing dimensions, invalid counts and physically impossible layou
     { boxLength: "81", boxWidth: "81" },
   ])
     expect(calc(data).message).toBe("noFit")
+  expect(
+    calc({
+      boxLength: "1200",
+      boxWidth: "1",
+      deckLength: "1200",
+      deckWidth: "800",
+    }).capacity
+  ).toBe(4000)
   expect(calc({ height: "0.001" }).message).toBe("limit")
   expect(calc({ boxWidth: "0.001" }).message).toBe("limit")
 })
@@ -91,4 +99,14 @@ test("retains dimensions entered before hydration", () => {
     })
   render(client, { container, hydrate: true })
   screen.getByText("30")
+})
+
+test("isolates row arithmetic in right-to-left clipboard text", async () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Client lang="he" messages={m} />)
+  fireEvent.click(screen.getByText(m.example))
+  fireEvent.click(screen.getByText(m.copy))
+  await screen.findByText(m.copied)
+  expect(writeText.mock.calls[0]?.[0]).toContain("\u20661 × 2 + 1 × 4\u2069")
 })

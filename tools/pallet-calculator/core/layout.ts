@@ -18,20 +18,24 @@ export const blank = Object.fromEntries(
 
 function layout(length: number, width: number, w: number, h: number) {
   let total = 0
-  let bands: { rows: number; across: number; w: number; h: number }[] = []
+  let bestRows = 0,
+    bestExtra = 0
   // For a fixed number of rows of one orientation, fill the rest with turned rows.
   const across = Math.floor(length / w)
   const turned = Math.floor(length / h)
-  for (let rows = 0; rows * h <= width; rows++) {
+  const maxRows = across ? Math.floor(width / h) : 0
+  for (let rows = 0; rows <= maxRows; rows++) {
     const extra = Math.floor((width - rows * h) / w)
     const count = rows * across + extra * turned
     if (count <= total) continue
     total = count
-    bands = [
-      { rows, across, w, h },
-      { rows: extra, across: turned, w: h, h: w },
-    ].filter((band) => band.rows && band.across)
+    bestRows = rows
+    bestExtra = extra
   }
+  const bands = [
+    { rows: bestRows, across, w, h, y: 0 },
+    { rows: bestExtra, across: turned, w: h, h: w, y: bestRows * h },
+  ].filter((band) => band.rows && band.across)
   return { total, bands, length, width }
 }
 
@@ -74,13 +78,12 @@ export function calculate(input: Inputs, lang: string) {
   if (errors.size || !a || !b || !height || !x || !y || !stack)
     return { errors, message: "empty" as const }
   const layers = Math.floor(stack / height)
-  if (
-    !layers ||
-    Math.max(a, b) > Math.max(x, y) ||
-    Math.min(a, b) > Math.min(x, y)
-  )
+  const fits = (w: number, h: number) => w <= x && h <= y
+  const tooMany = (w: number, h: number) =>
+    fits(w, h) && (x >= 1001 * w || y >= 1001 * h)
+  if (!layers || (!fits(a, b) && !fits(b, a)))
     return { errors, message: "noFit" as const }
-  if (layers > 1000 || Math.max(x, y) >= 1001 * Math.min(a, b))
+  if (layers > 1000 || tooMany(a, b) || tooMany(b, a))
     return { errors, message: "limit" as const }
   const along = layout(x, y, a, b),
     across = layout(y, x, a, b)

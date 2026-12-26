@@ -49,7 +49,12 @@ export default function PalletCalculator({
           : []),
       ]
     : []
-  const copy = summary.map(([key, n]) => key + ": " + n).join("\n")
+  const rtl = lang === "ar" || lang === "he"
+  const copy = summary
+    .map(([key, n]) => key + ": " + (rtl ? "\u2066" + n + "\u2069" : n))
+    .join("\n")
+  // Keep SVG tile sizes independent of the input unit.
+  const scale = plan ? 1000 / Math.max(plan.length, plan.width) : 1
   function field(key: Field, label: string) {
     const error = errors.has(key)
     return (
@@ -103,7 +108,9 @@ export default function PalletCalculator({
             role="alert"
             className="text-sm text-destructive"
           >
-            {errors.size > Number(errors.has("quantity")) && <p>{m.invalid}</p>}
+            {[...errors].some((key) => key !== "quantity") && (
+              <p>{m.invalid}</p>
+            )}
             {errors.has("quantity") && <p>{m.countError}</p>}
           </div>
         )}
@@ -164,7 +171,7 @@ export default function PalletCalculator({
         {plan && (
           <>
             <svg
-              viewBox={`0 0 ${plan.length} ${plan.width}`}
+              viewBox={`0 0 ${plan.length * scale} ${plan.width * scale}`}
               className="mx-auto max-h-52 w-full text-primary"
               role="img"
               aria-label={m.view}
@@ -178,11 +185,12 @@ export default function PalletCalculator({
                 strokeWidth="2"
                 vectorEffect="non-scaling-stroke"
               />
-              {plan.bands.map(({ w, h, rows, across }, i) => {
-                const y = i ? plan.bands[0]!.rows * plan.bands[0]!.h : 0
+              {plan.bands.map(({ w: width, h: height, rows, across, y }, i) => {
+                const w = width * scale,
+                  h = height * scale
                 const name = id + "band" + i
                 return (
-                  <g key={name} transform={`translate(0 ${y})`}>
+                  <g key={name} transform={`translate(0 ${y * scale})`}>
                     <defs>
                       <pattern
                         id={name}
@@ -197,7 +205,7 @@ export default function PalletCalculator({
                             i ? "fill-amber-400/40" : "fill-sky-400/40"
                           }
                           stroke="currentColor"
-                          strokeWidth="2"
+                          strokeWidth={Math.min(2, Math.min(w, h) / 8)}
                           vectorEffect="non-scaling-stroke"
                         />
                       </pattern>
