@@ -31,16 +31,21 @@ export default function AudioLevelConverter({
   const values = typeof output === "object" ? output : undefined
   function value(key: Unit) {
     if (key === unit) return raw
-    return values
-      ? format(
-          Math.abs(values[key]) < 1e-12 && (key === "dBu" || key === "dBV")
-            ? 0
-            : values[key]
-        )
-      : ""
+    if (!values) return ""
+    const n = values[key]
+    if ((key === "dBu" || key === "dBV") && Math.abs(n) < 1e-12) return "0"
+    if (Math.abs(n) < 0.001 || Math.abs(n) >= 1e8) return n.toExponential(6)
+    return format(n)
   }
   const copy = values
-    ? units.map((k) => value(k).trim() + " " + symbols[k]).join("\n")
+    ? units
+        .map((k) => {
+          const line = value(k).trim() + " " + symbols[k]
+          return lang === "ar" || lang === "he"
+            ? "\u2066" + line + "\u2069"
+            : line
+        })
+        .join("\n")
     : ""
   return (
     <div className="grid min-w-0 gap-5 rounded-xl border bg-card p-4 [overflow-wrap:anywhere] sm:p-5">
@@ -58,7 +63,7 @@ export default function AudioLevelConverter({
           </Button>
         </div>
       </div>
-      <div className="grid min-w-0 grid-cols-2 items-start gap-4 sm:grid-cols-6">
+      <div className="grid min-w-0 grid-cols-2 items-start gap-4 md:grid-cols-6">
         {units.map((k) => {
           const level = k === "dBu" || k === "dBV"
           const invalid = k === unit && error
@@ -67,7 +72,7 @@ export default function AudioLevelConverter({
               key={k}
               className={
                 level
-                  ? "grid min-w-0 gap-2 sm:col-span-3"
+                  ? "grid min-w-0 gap-2 md:col-span-3"
                   : "col-span-2 grid min-w-0 gap-2"
               }
             >
@@ -80,7 +85,7 @@ export default function AudioLevelConverter({
                   name={k}
                   ref={k === "dBu" ? first : undefined}
                   className={
-                    "h-11 tabular-nums md:text-base" + (level ? "" : " pr-20")
+                    "h-11 tabular-nums md:text-base" + (level ? "" : " pr-16")
                   }
                   inputMode={level ? "text" : "decimal"}
                   autoComplete="off"

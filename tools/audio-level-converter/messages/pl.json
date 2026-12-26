@@ -5,7 +5,7 @@
   "pp": "Napięcie międzyszczytowe",
   "note": "Wartości szczytowe zakładają sinusoidę o środku w zerze.",
   "voltageError": "Wpisz napięcie większe od zera.",
-  "levelError": "Wpisz poziom od −300 do +300 dB.",
+  "levelError": "Wpisz prawidłowy poziom w decybelach.",
   "clear": "Wyczyść",
   "copy": "Kopiuj wartości",
   "copied": "Skopiowano",

@@ -5,7 +5,7 @@
   "pp": "Voltan puncak-ke-puncak",
   "note": "Nilai puncak mengandaikan gelombang sinus berpusat pada sifar.",
   "voltageError": "Masukkan voltan melebihi sifar.",
-  "levelError": "Masukkan aras dari −300 hingga +300 dB.",
+  "levelError": "Masukkan aras desibel yang sah.",
   "clear": "Kosongkan",
   "copy": "Salin nilai",
   "copied": "Disalin",

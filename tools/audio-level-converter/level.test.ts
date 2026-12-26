@@ -22,9 +22,9 @@ test("converts localized voltages and sine wave peaks", () => {
 })
 test("allows negative decibels but requires a finite positive voltage", () => {
   expect(convert("rms", " ", "en")).toBeUndefined()
-  for (const s of ["0", "-1", "1e301", "1e-301", "abc"])
+  for (const s of ["0", "-1", "1e308", "1e-999", "abc"])
     expect(convert("rms", s, "en")).toBe("voltageError")
-  for (const s of ["-301", "301", "?"])
+  for (const s of ["-9999", "9999", "?"])
     expect(convert("dBV", s, "en")).toBe("levelError")
   expect(result("dBV", "-300").rms).toBeCloseTo(1e-15, 20)
 })

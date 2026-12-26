@@ -5,7 +5,7 @@
   "pp": "Spitze-Spitze-Spannung",
   "note": "Spitzenwerte gelten für eine um null zentrierte Sinuswelle.",
   "voltageError": "Gib eine Spannung größer als null ein.",
-  "levelError": "Gib einen Pegel von −300 bis +300 dB ein.",
+  "levelError": "Gib einen gültigen Pegel in dB ein.",
   "clear": "Leeren",
   "copy": "Werte kopieren",
   "copied": "Kopiert",

@@ -5,7 +5,7 @@
   "pp": "Tepeden tepeye gerilim",
   "note": "Tepe değerleri sıfır merkezli bir sinüs dalgası varsayar.",
   "voltageError": "Sıfırdan büyük bir gerilim girin.",
-  "levelError": "−300 ile +300 dB arasında bir seviye girin.",
+  "levelError": "Geçerli bir desibel değeri girin.",
   "clear": "Temizle",
   "copy": "Değerleri kopyala",
   "copied": "Kopyalandı",

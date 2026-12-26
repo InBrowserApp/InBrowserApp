@@ -5,7 +5,7 @@
   "pp": "Piek-piekspanning",
   "note": "Piekwaarden gaan uit van een sinus rond nul.",
   "voltageError": "Vul een spanning groter dan nul in.",
-  "levelError": "Vul een niveau van −300 tot +300 dB in.",
+  "levelError": "Voer een geldig niveau in decibel in.",
   "clear": "Wissen",
   "copy": "Waarden kopiëren",
   "copied": "Gekopieerd",

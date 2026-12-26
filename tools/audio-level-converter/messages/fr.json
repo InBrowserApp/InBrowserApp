@@ -5,7 +5,7 @@
   "pp": "Tension crête à crête",
   "note": "Les valeurs de crête supposent une sinusoïde centrée sur zéro.",
   "voltageError": "Saisissez une tension supérieure à zéro.",
-  "levelError": "Saisissez un niveau de −300 à +300 dB.",
+  "levelError": "Saisissez un niveau valide en décibels.",
   "clear": "Effacer",
   "copy": "Copier les valeurs",
   "copied": "Copié",

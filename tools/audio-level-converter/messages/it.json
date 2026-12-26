@@ -5,7 +5,7 @@
   "pp": "Tensione picco-picco",
   "note": "I valori di picco presumono una sinusoide centrata sullo zero.",
   "voltageError": "Inserisci una tensione maggiore di zero.",
-  "levelError": "Inserisci un livello da −300 a +300 dB.",
+  "levelError": "Inserisci un livello valido in decibel.",
   "clear": "Cancella",
   "copy": "Copia valori",
   "copied": "Copiato",

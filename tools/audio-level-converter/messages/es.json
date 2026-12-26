@@ -5,7 +5,7 @@
   "pp": "Tensión pico a pico",
   "note": "Los valores de pico suponen una onda senoidal centrada en cero.",
   "voltageError": "Introduce una tensión mayor que cero.",
-  "levelError": "Introduce un nivel entre −300 y +300 dB.",
+  "levelError": "Introduce un nivel válido en decibelios.",
   "clear": "Borrar",
   "copy": "Copiar valores",
   "copied": "Copiado",

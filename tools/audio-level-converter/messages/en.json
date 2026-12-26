@@ -5,7 +5,7 @@
   "pp": "Peak-to-peak voltage",
   "note": "Peak values assume a sine wave centered on zero.",
   "voltageError": "Enter a voltage greater than zero.",
-  "levelError": "Enter a level from −300 to +300 dB.",
+  "levelError": "Enter a valid decibel level.",
   "clear": "Clear",
   "copy": "Copy values",
   "copied": "Copied",

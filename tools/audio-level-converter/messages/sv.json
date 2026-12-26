@@ -5,7 +5,7 @@
   "pp": "Topp-till-topp-spänning",
   "note": "Toppvärdena förutsätter en sinusvåg centrerad kring noll.",
   "voltageError": "Ange en spänning större än noll.",
-  "levelError": "Ange en nivå från −300 till +300 dB.",
+  "levelError": "Ange en giltig nivå i decibel.",
   "clear": "Rensa",
   "copy": "Kopiera värden",
   "copied": "Kopierat",

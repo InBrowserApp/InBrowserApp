@@ -5,7 +5,7 @@
   "pp": "Topp-til-topp-spenning",
   "note": "Toppverdiene forutsetter en sinusbølge sentrert rundt null.",
   "voltageError": "Oppgi en spenning større enn null.",
-  "levelError": "Oppgi et nivå fra −300 til +300 dB.",
+  "levelError": "Oppgi et gyldig nivå i desibel.",
   "clear": "Tøm",
   "copy": "Kopier verdier",
   "copied": "Kopiert",
