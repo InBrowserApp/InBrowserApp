@@ -151594,7 +151594,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       en: {
         name: "Subtitle Trimmer",
         description:
-          "Trim an SRT or WebVTT file to match a video clip. Set the original start and end times, preview the shifted captions and download subtitles timed from zero.",
+          "Trim SRT or WebVTT subtitles to a video clip. Set the cut points in the original video, then preview and download captions timed to the clip.",
       },
       es: {
         name: "Recortar subtítulos",
@@ -151614,7 +151614,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       hi: {
         name: "सबटाइटल ट्रिमर",
         description:
-          "वीडियो क्लिप के अनुसार SRT या WebVTT फ़ाइल ट्रिम करें। मूल वीडियो के शुरू और अंत का समय सेट करें, बदले हुए समय वाले सबटाइटल देखें और शून्य से शुरू होने वाले सबटाइटल डाउनलोड करें।",
+          "वीडियो क्लिप के हिसाब से SRT या WebVTT फ़ाइल ट्रिम करें। मूल वीडियो में क्लिप की शुरुआत और अंत का समय डालें। क्लिप के अनुसार बदले गए सबटाइटल देखें और डाउनलोड करें।",
       },
       id: {
         name: "Pemotong Subtitle",
@@ -151629,12 +151629,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       ja: {
         name: "字幕トリマー",
         description:
-          "SRT または WebVTT ファイルを動画クリップに合わせてトリミングします。元動画の開始・終了時刻を指定し、調整後の字幕をプレビューして、ゼロから始まる字幕をダウンロードできます。",
+          "動画の一部を切り出すときに、SRT または WebVTT 字幕も同じ範囲で切り取れます。元動画での開始・終了時刻を指定し、クリップの先頭を基準に調整した字幕をプレビューしてダウンロードできます。",
       },
       ko: {
         name: "자막 트리머",
         description:
-          "SRT 또는 WebVTT 파일을 동영상 클립에 맞게 자릅니다. 원본의 시작과 종료 시간을 설정하고 조정된 자막을 미리 본 다음 0부터 시작하는 자막을 다운로드하세요.",
+          "동영상 클립에 맞춰 SRT 또는 WebVTT 자막을 자릅니다. 원본 영상에서 구간을 지정하고 클립 시작 시점을 기준으로 조정된 자막을 미리 본 뒤 다운로드하세요.",
       },
       ms: {
         name: "Pemotong Sarikata",
@@ -151689,12 +151689,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "zh-CN": {
         name: "字幕裁剪工具",
         description:
-          "裁剪 SRT 或 WebVTT 文件以匹配视频片段。设置原视频的起止时间，预览调整后的字幕并下载从零开始计时的字幕。",
+          "将 SRT 或 WebVTT 字幕裁剪到指定的视频片段。输入片段在原视频中的起止时间，预览并下载以片段起点为零点重新计时的字幕。",
       },
       "zh-TW": {
         name: "字幕裁剪工具",
         description:
-          "裁剪 SRT 或 WebVTT 檔案以符合影片片段。設定原影片的起訖時間，預覽調整後的字幕並下載從零開始計時的字幕。",
+          "將 SRT 或 WebVTT 字幕裁剪至指定的影片片段。輸入片段在原影片中的起訖時間，即可預覽並下載以片段起點為基準調整過的字幕。",
       },
     },
     relatedGroups: ["video-subtitles"],
@@ -328080,7 +328080,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       en: {
         name: "Subtitle Trimmer",
         description:
-          "Trim an SRT or WebVTT file to match a video clip. Set the original start and end times, preview the shifted captions and download subtitles timed from zero.",
+          "Trim SRT or WebVTT subtitles to a video clip. Set the cut points in the original video, then preview and download captions timed to the clip.",
       },
       es: {
         name: "Recortar subtítulos",
@@ -328100,7 +328100,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       hi: {
         name: "सबटाइटल ट्रिमर",
         description:
-          "वीडियो क्लिप के अनुसार SRT या WebVTT फ़ाइल ट्रिम करें। मूल वीडियो के शुरू और अंत का समय सेट करें, बदले हुए समय वाले सबटाइटल देखें और शून्य से शुरू होने वाले सबटाइटल डाउनलोड करें।",
+          "वीडियो क्लिप के हिसाब से SRT या WebVTT फ़ाइल ट्रिम करें। मूल वीडियो में क्लिप की शुरुआत और अंत का समय डालें। क्लिप के अनुसार बदले गए सबटाइटल देखें और डाउनलोड करें।",
       },
       id: {
         name: "Pemotong Subtitle",
@@ -328115,12 +328115,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       ja: {
         name: "字幕トリマー",
         description:
-          "SRT または WebVTT ファイルを動画クリップに合わせてトリミングします。元動画の開始・終了時刻を指定し、調整後の字幕をプレビューして、ゼロから始まる字幕をダウンロードできます。",
+          "動画の一部を切り出すときに、SRT または WebVTT 字幕も同じ範囲で切り取れます。元動画での開始・終了時刻を指定し、クリップの先頭を基準に調整した字幕をプレビューしてダウンロードできます。",
       },
       ko: {
         name: "자막 트리머",
         description:
-          "SRT 또는 WebVTT 파일을 동영상 클립에 맞게 자릅니다. 원본의 시작과 종료 시간을 설정하고 조정된 자막을 미리 본 다음 0부터 시작하는 자막을 다운로드하세요.",
+          "동영상 클립에 맞춰 SRT 또는 WebVTT 자막을 자릅니다. 원본 영상에서 구간을 지정하고 클립 시작 시점을 기준으로 조정된 자막을 미리 본 뒤 다운로드하세요.",
       },
       ms: {
         name: "Pemotong Sarikata",
@@ -328175,12 +328175,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "zh-CN": {
         name: "字幕裁剪工具",
         description:
-          "裁剪 SRT 或 WebVTT 文件以匹配视频片段。设置原视频的起止时间，预览调整后的字幕并下载从零开始计时的字幕。",
+          "将 SRT 或 WebVTT 字幕裁剪到指定的视频片段。输入片段在原视频中的起止时间，预览并下载以片段起点为零点重新计时的字幕。",
       },
       "zh-TW": {
         name: "字幕裁剪工具",
         description:
-          "裁剪 SRT 或 WebVTT 檔案以符合影片片段。設定原影片的起訖時間，預覽調整後的字幕並下載從零開始計時的字幕。",
+          "將 SRT 或 WebVTT 字幕裁剪至指定的影片片段。輸入片段在原影片中的起訖時間，即可預覽並下載以片段起點為基準調整過的字幕。",
       },
     },
     relatedGroups: ["video-subtitles"],
