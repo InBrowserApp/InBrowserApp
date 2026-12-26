@@ -69,7 +69,7 @@ export default function PayRaiseCalculator({
           ref={key === "current" ? first : undefined}
           id={id + key}
           dir="ltr"
-          inputMode="decimal"
+          inputMode={key === "rate" ? "text" : "decimal"}
           autoComplete="off"
           required
           className="h-11 tabular-nums md:text-base"

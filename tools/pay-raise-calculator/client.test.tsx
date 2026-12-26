@@ -66,6 +66,17 @@ test("accepts localized decimals, reductions, no change and zero pay offers", ()
   expect(pay({ rate: "-0" }).result?.rate).toBe("0%")
   expect(pay({ rate: "๕" }, "annual", "rate", "th").result?.rate).toBe("5%")
 })
+test("accepts the signed Turkish percentage shown for a lower offer", () => {
+  const compare = (rate: string) => pay({ rate }, "annual", "rate", "tr")
+  const offer = pay({ offer: "56700" }, "annual", "offer", "tr").result!
+  expect(offer.rate).toBe("-%5,5")
+  expect(compare(offer.rate).result).toEqual(offer)
+  expect(compare("−%5").result?.rate).toBe("-%5")
+  expect(compare("+%5").result?.rate).toBe("%5")
+  expect(compare("－５％").result?.rate).toBe("-%5")
+  for (const rate of ["-%5%", "-%+5", "%%5", "-%100,01"])
+    expect(compare(rate).errors.get("rate")).toBe("rateError")
+})
 test("retains sub-cent changes and exact large amounts", () => {
   expect(pay({ current: "0.01", rate: "1" }).result?.rows[0]?.change).toBe(
     "0.0001"
@@ -112,6 +123,10 @@ test("preserves each mode, hides stale reports and clears the comparison", async
     fireEvent.change(screen.getByRole("textbox", { name: label }), {
       target: { value },
     })
+  expect(screen.getByRole("textbox", { name: m.rate })).toHaveProperty(
+    "inputMode",
+    "text"
+  )
   click(m.example)
   click(m.copy)
   expect(writeText).toHaveBeenCalledWith(
@@ -122,6 +137,10 @@ test("preserves each mode, hides stale reports and clears the comparison", async
   await screen.findByText(m.copied)
   fireEvent.click(screen.getByRole("radio", { name: m.offer }))
   expect(screen.getByRole("status").textContent).toBe(m.empty)
+  expect(screen.getByRole("textbox", { name: m.offer })).toHaveProperty(
+    "inputMode",
+    "decimal"
+  )
   enter(m.offer, "54000")
   expect(screen.getByText("-10%")).toBeTruthy()
   fireEvent.click(screen.getByRole("radio", { name: m.rate }))

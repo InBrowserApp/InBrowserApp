@@ -26,11 +26,11 @@ export function calculate(
     const raw = input[key]
       .replace(/\p{Bidi_Control}/gu, "")
       .trim()
-      .replace(/[０-９．，％]/g, (c) => c.normalize("NFKC"))
+      .replace(/[０-９．，％＋－]/g, (c) => c.normalize("NFKC"))
       .replace("−", "-")
     if (!raw) return
     const parsed = parseDecimalText(
-      key === "rate" ? raw.replace(/^[%٪]|[%٪]$/, "") : raw,
+      key === "rate" ? raw.replace(/^([+-]?)[%٪]\s*|[%٪]$/, "$1") : raw,
       lang === "th" ? "th-u-nu-thai" : lang,
       { allowGrouping: false }
     )
