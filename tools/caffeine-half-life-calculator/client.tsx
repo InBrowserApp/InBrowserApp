@@ -1,3 +1,4 @@
+import { flushSync } from "react-dom"
 import { useEffect, useId, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -32,6 +33,14 @@ export default function CaffeineCalculator({
     (value < 0.1 ? "< " + format.format(0.1) : format.format(value)) + " mg"
   const isolate = (value: string) =>
     lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value
+  const changeLine = (i: number) =>
+    mg(rows[i]!.amount) + " → " + mg(rows[i]!.left)
+  function replaceDrinks(next: Drink[], index: number) {
+    flushSync(() => setDrinks(next))
+    document
+      .getElementById(id + "drink" + Math.min(index, next.length - 1))
+      ?.focus()
+  }
   const copy = total
     ? [
         m.bed + " · " + bed,
@@ -43,7 +52,7 @@ export default function CaffeineCalculator({
             m[kind],
             time,
             rows[i]!.previous ? m.yesterday : "",
-            isolate(mg(rows[i]!.amount) + " → " + mg(rows[i]!.left)),
+            isolate(changeLine(i)),
           ]
             .filter(Boolean)
             .join(" · ")
@@ -149,6 +158,7 @@ export default function CaffeineCalculator({
                   {m.drink} {(i + 1).toLocaleString(lang)}
                 </span>
                 <select
+                  id={id + "drink" + i}
                   value={drink.kind}
                   className="h-11 w-full min-w-0 rounded-md border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
                   onChange={(e) => {
@@ -190,7 +200,12 @@ export default function CaffeineCalculator({
                   size="icon"
                   className="row-span-2 size-11 self-end"
                   aria-label={m.remove + " " + (i + 1).toLocaleString(lang)}
-                  onClick={() => setDrinks(drinks.filter((d) => d !== drink))}
+                  onClick={() =>
+                    replaceDrinks(
+                      drinks.filter((d) => d !== drink),
+                      i
+                    )
+                  }
                 >
                   <Trash2 />
                 </Button>
@@ -202,15 +217,18 @@ export default function CaffeineCalculator({
           className={button}
           variant="outline"
           onClick={() =>
-            setDrinks([
-              ...drinks,
-              {
-                id: drinks.at(-1)!.id + 1,
-                kind: "custom",
-                time: drinks.at(-1)!.time,
-                amount: "",
-              },
-            ])
+            replaceDrinks(
+              [
+                ...drinks,
+                {
+                  id: drinks.at(-1)!.id + 1,
+                  kind: "custom",
+                  time: drinks.at(-1)!.time,
+                  amount: "",
+                },
+              ],
+              drinks.length
+            )
           }
         >
           <Plus />
@@ -251,20 +269,12 @@ export default function CaffeineCalculator({
             </div>
             <h3 className="border-t pt-4 text-sm font-medium">{m.byDrink}</h3>
             {drinks.map(({ kind, time, id: key }, i) => (
-              <div className="grid gap-2" key={key}>
-                <div className={pair}>
-                  <span className="text-sm">
-                    {m[kind]} · <bdi>{time}</bdi>
-                    {rows[i]!.previous ? " · " + m.yesterday : ""}
-                  </span>
-                  <bdi dir="ltr">{mg(rows[i]!.left)}</bdi>
-                </div>
-                <div className="h-1.5 overflow-hidden rounded-full bg-muted">
-                  <div
-                    className="h-full rounded-full bg-primary"
-                    style={{ width: (100 * rows[i]!.left) / total.left + "%" }}
-                  />
-                </div>
+              <div className={pair} key={key}>
+                <span className="text-sm">
+                  {m[kind]} · <bdi>{time}</bdi>
+                  {rows[i]!.previous ? " · " + m.yesterday : ""}
+                </span>
+                <bdi dir="ltr">{changeLine(i)}</bdi>
               </div>
             ))}
           </div>

@@ -22,7 +22,7 @@
   "byDrink": "Lượng còn lại theo đồ uống",
   "note": "Tốc độ thải thực tế khác nhau. Ước tính không dự đoán khi nào bạn ngủ.",
   "invalidTime": "Nhập thời gian hợp lệ cho từng đồ uống và giờ đi ngủ.",
-  "invalidAmount": "Nhập 1 đến 2.000 mg mỗi đồ uống, không dùng dấu phân cách hàng nghìn.",
+  "invalidAmount": "Nhập 1 đến 2000 mg mỗi đồ uống, không dùng dấu phân cách hàng nghìn.",
   "invalidHalf": "Nhập thời gian bán thải từ 1 đến 24 giờ.",
   "copy": "Sao chép ước tính",
   "copied": "Đã sao chép",

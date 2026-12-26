@@ -22,7 +22,7 @@
   "byDrink": "Restmenge je Getränk",
   "note": "Der tatsächliche Abbau variiert. Diese Schätzung kann nicht vorhersagen, wann du einschläfst.",
   "invalidTime": "Gib für jedes Getränk und die Schlafenszeit eine gültige Uhrzeit ein.",
-  "invalidAmount": "Gib pro Getränk 1 bis 2.000 mg ohne Tausendertrennzeichen ein.",
+  "invalidAmount": "Gib pro Getränk 1 bis 2000 mg ohne Tausendertrennzeichen ein.",
   "invalidHalf": "Gib eine Halbwertszeit von 1 bis 24 Stunden ein.",
   "copy": "Schätzung kopieren",
   "copied": "Kopiert",

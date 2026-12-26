@@ -22,7 +22,7 @@
   "byDrink": "Remaining by drink",
   "note": "Actual clearance varies. This estimate cannot predict when you will fall asleep.",
   "invalidTime": "Enter a valid time for each drink and bedtime.",
-  "invalidAmount": "Enter 1 to 2,000 mg per drink without thousands separators.",
+  "invalidAmount": "Enter 1 to 2000 mg per drink without thousands separators.",
   "invalidHalf": "Enter a half-life from 1 to 24 hours.",
   "copy": "Copy estimate",
   "copied": "Copied",

@@ -22,7 +22,7 @@
   "byDrink": "Sisa per minuman",
   "note": "Pembersihan sebenarnya berbeda-beda. Perkiraan ini tidak memprediksi kapan Anda tertidur.",
   "invalidTime": "Masukkan waktu yang valid untuk setiap minuman dan waktu tidur.",
-  "invalidAmount": "Masukkan 1 hingga 2.000 mg per minuman tanpa pemisah ribuan.",
+  "invalidAmount": "Masukkan 1 hingga 2000 mg per minuman tanpa pemisah ribuan.",
   "invalidHalf": "Masukkan waktu paruh 1 hingga 24 jam.",
   "copy": "Salin perkiraan",
   "copied": "Tersalin",

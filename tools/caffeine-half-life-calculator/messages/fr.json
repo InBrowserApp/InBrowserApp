@@ -22,7 +22,7 @@
   "byDrink": "Reste par boisson",
   "note": "L’élimination réelle varie. Cette estimation ne prédit pas l’heure d’endormissement.",
   "invalidTime": "Saisissez une heure valide pour chaque boisson et pour le coucher.",
-  "invalidAmount": "Saisissez de 1 à 2 000 mg par boisson sans séparateur de milliers.",
+  "invalidAmount": "Saisissez de 1 à 2000 mg par boisson sans séparateur de milliers.",
   "invalidHalf": "Saisissez une demi-vie de 1 à 24 heures.",
   "copy": "Copier l’estimation",
   "copied": "Copié",

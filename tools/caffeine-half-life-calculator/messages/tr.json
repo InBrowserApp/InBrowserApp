@@ -22,7 +22,7 @@
   "byDrink": "İçeceğe göre kalan",
   "note": "Gerçek temizlenme hızı değişir. Bu tahmin ne zaman uyuyacağınızı öngöremez.",
   "invalidTime": "Her içecek ve yatma saati için geçerli bir saat girin.",
-  "invalidAmount": "İçecek başına binlik ayırıcı kullanmadan 1–2.000 mg girin.",
+  "invalidAmount": "İçecek başına binlik ayırıcı kullanmadan 1–2000 mg girin.",
   "invalidHalf": "1–24 saat arasında bir yarı ömür girin.",
   "copy": "Tahmini kopyala",
   "copied": "Kopyalandı",

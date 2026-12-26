@@ -22,7 +22,7 @@
   "byDrink": "Baki mengikut minuman",
   "note": "Penyingkiran sebenar berbeza-beza. Anggaran ini tidak meramalkan bila anda akan tidur.",
   "invalidTime": "Masukkan masa yang sah bagi setiap minuman dan waktu tidur.",
-  "invalidAmount": "Masukkan 1 hingga 2,000 mg setiap minuman tanpa pemisah ribu.",
+  "invalidAmount": "Masukkan 1 hingga 2000 mg setiap minuman tanpa pemisah ribu.",
   "invalidHalf": "Masukkan separuh hayat antara 1 hingga 24 jam.",
   "copy": "Salin anggaran",
   "copied": "Disalin",

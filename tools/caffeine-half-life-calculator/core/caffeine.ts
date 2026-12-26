@@ -32,7 +32,7 @@ function decimal(raw: string, lang: string) {
   const parsed = parseDecimalText(text, lang === "th" ? "th-u-nu-thai" : lang, {
     allowGrouping: false,
   })
-  return parsed.kind === "valid" && /^\d+(?:\.\d*)?$/.test(parsed.value)
+  return parsed.kind === "valid" && /^\d+(?:\.\d{0,2})?$/.test(parsed.value)
     ? Number(parsed.value)
     : NaN
 }
@@ -55,7 +55,8 @@ export function estimate(
     return {
       previous: start > end,
       invalidTime: Number.isNaN(start),
-      invalidAmount: !(amount >= 1 && amount <= 2000),
+      invalidAmount:
+        drink.amount.trim() !== "" && !(amount >= 1 && amount <= 2000),
       amount,
       left: amount * 2 ** (-elapsed / (60 * hours)),
     }
@@ -63,7 +64,10 @@ export function estimate(
   const invalidTime = invalidBed || rows.some((row) => row.invalidTime)
   const invalidAmount = rows.some((row) => row.invalidAmount)
   const total =
-    invalidHalf || invalidTime || invalidAmount
+    invalidHalf ||
+    invalidTime ||
+    invalidAmount ||
+    drinks.some((drink) => !drink.amount.trim())
       ? undefined
       : {
           intake: rows.reduce((sum, row) => sum + row.amount, 0),
