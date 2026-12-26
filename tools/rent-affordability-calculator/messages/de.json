@@ -20,7 +20,7 @@
   "over": "Über Budget",
   "under": "Im Budget übrig",
   "exact": "Genau im Budget",
-  "invalid": "Gib einen nichtnegativen Betrag bis 1 Billion mit höchstens zwei Nachkommastellen ohne Tausendertrennzeichen ein.",
+  "invalid": "Gib 0 bis 1 Billion ohne Punkte oder Leerzeichen ein, mit bis zu zwei Stellen nach dem Komma.",
   "rateError": "Gib einen Prozentsatz über 0 bis einschließlich 100 mit höchstens zwei Nachkommastellen ein.",
   "needNet": "Gib das Nettoeinkommen ein, um andere Verpflichtungen einzubeziehen.",
   "empty": "Gib das Bruttoeinkommen, das Nettoeinkommen oder beides ein.",
