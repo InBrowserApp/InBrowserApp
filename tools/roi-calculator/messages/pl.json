@@ -17,5 +17,6 @@
   "clear": "Wyczyść",
   "copy": "Kopiuj wyniki",
   "copied": "Skopiowano",
-  "failed": "Nie udało się skopiować"
+  "failed": "Nie udało się skopiować",
+  "tooLong": "Wpisz maksymalnie 30 cyfr przed przecinkiem."
 }

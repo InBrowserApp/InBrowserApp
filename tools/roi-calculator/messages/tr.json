@@ -17,5 +17,6 @@
   "clear": "Temizle",
   "copy": "Sonuçları kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalama başarısız"
+  "failed": "Kopyalama başarısız",
+  "tooLong": "Virgülden önce en fazla 30 basamak girin."
 }

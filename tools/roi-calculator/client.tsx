@@ -1,4 +1,4 @@
-import { useId, useState } from "react"
+import { useCallback, useId, useRef, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -25,7 +25,16 @@ export default function RoiCalculator({
   messages: Messages
 }) {
   const id = useId()
+  const initial = useRef<HTMLInputElement>(null)
   const [inputs, setInputs] = useState(empty)
+  const hydrate = useCallback((node: HTMLDivElement | null) => {
+    if (!node) return
+    const entered = { ...empty }
+    for (const field of node.querySelectorAll("input")) {
+      entered[field.name as keyof typeof empty] = field.value
+    }
+    if (Object.values(entered).some(Boolean)) setInputs(entered)
+  }, [])
   const { errors, result } = calculate(inputs, lang)
   const copy = result
     ? [
@@ -36,10 +45,10 @@ export default function RoiCalculator({
   return (
     <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere] md:grid-cols-2">
       <div className="grid min-w-0 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5">
-        <div className="grid grid-cols-2 gap-x-3 gap-y-2">
+        <div ref={hydrate} className="grid grid-cols-2 gap-x-3 gap-y-2">
           {fields.map((key) => {
             const optional = key === "costs" || key === "income"
-            const error = errors.has(key)
+            const error = errors.get(key)
             return (
               <div
                 key={key}
@@ -59,6 +68,8 @@ export default function RoiCalculator({
                 </Label>
                 <Input
                   id={id + key}
+                  name={key}
+                  ref={key === "initial" ? initial : undefined}
                   dir="ltr"
                   inputMode="decimal"
                   autoComplete="off"
@@ -69,7 +80,7 @@ export default function RoiCalculator({
                   onChange={(e) =>
                     setInputs({ ...inputs, [key]: e.target.value })
                   }
-                  aria-invalid={error}
+                  aria-invalid={!!error}
                   aria-describedby={id + (error ? key + "Error" : "hint")}
                 />
                 {error && (
@@ -78,7 +89,7 @@ export default function RoiCalculator({
                     className="text-sm text-destructive"
                     id={id + key + "Error"}
                   >
-                    {key === "initial" ? m.positive : m.invalid}
+                    {m[error]}
                   </p>
                 )}
               </div>
@@ -100,7 +111,10 @@ export default function RoiCalculator({
             variant="ghost"
             className={action}
             disabled={!Object.values(inputs).some(Boolean)}
-            onClick={() => setInputs(empty)}
+            onClick={() => {
+              setInputs(empty)
+              initial.current?.focus()
+            }}
           >
             {m.clear}
           </Button>

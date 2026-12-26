@@ -17,5 +17,6 @@
   "clear": "Clear",
   "copy": "Copy results",
   "copied": "Copied",
-  "failed": "Copy failed"
+  "failed": "Copy failed",
+  "tooLong": "Enter at most 30 digits before the decimal point."
 }

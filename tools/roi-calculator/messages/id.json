@@ -17,5 +17,6 @@
   "clear": "Hapus",
   "copy": "Salin hasil",
   "copied": "Tersalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "tooLong": "Masukkan maksimal 30 digit sebelum koma."
 }

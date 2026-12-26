@@ -17,5 +17,6 @@
   "clear": "Effacer",
   "copy": "Copier les résultats",
   "copied": "Copié",
-  "failed": "Échec de la copie"
+  "failed": "Échec de la copie",
+  "tooLong": "Saisissez au maximum 30 chiffres avant la virgule."
 }

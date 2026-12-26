@@ -17,5 +17,6 @@
   "clear": "Borrar",
   "copy": "Copiar resultados",
   "copied": "Copiado",
-  "failed": "No se pudo copiar"
+  "failed": "No se pudo copiar",
+  "tooLong": "Introduce un máximo de 30 dígitos en la parte entera."
 }

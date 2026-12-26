@@ -17,5 +17,6 @@
   "clear": "Tøm",
   "copy": "Kopier resultater",
   "copied": "Kopiert",
-  "failed": "Kopiering mislyktes"
+  "failed": "Kopiering mislyktes",
+  "tooLong": "Skriv inn maksimalt 30 sifre før kommaet."
 }

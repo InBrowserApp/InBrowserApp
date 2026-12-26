@@ -17,5 +17,6 @@
   "clear": "Limpar",
   "copy": "Copiar resultados",
   "copied": "Copiado",
-  "failed": "Falha ao copiar"
+  "failed": "Falha ao copiar",
+  "tooLong": "Use no máximo 30 dígitos antes da vírgula."
 }

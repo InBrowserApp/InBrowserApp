@@ -17,5 +17,6 @@
   "clear": "Cancella",
   "copy": "Copia risultati",
   "copied": "Copiato",
-  "failed": "Copia non riuscita"
+  "failed": "Copia non riuscita",
+  "tooLong": "Inserisci al massimo 30 cifre nella parte intera."
 }

@@ -17,5 +17,6 @@
   "clear": "Kosongkan",
   "copy": "Salin hasil",
   "copied": "Disalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "tooLong": "Masukkan maksimum 30 digit sebelum titik perpuluhan."
 }

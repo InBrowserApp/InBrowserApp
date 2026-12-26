@@ -17,5 +17,6 @@
   "clear": "Wissen",
   "copy": "Resultaten kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "tooLong": "Vul maximaal 30 cijfers voor de komma in."
 }

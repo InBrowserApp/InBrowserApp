@@ -17,5 +17,6 @@
   "clear": "Xóa",
   "copy": "Sao chép kết quả",
   "copied": "Đã sao chép",
-  "failed": "Sao chép thất bại"
+  "failed": "Sao chép thất bại",
+  "tooLong": "Nhập tối đa 30 chữ số trước dấu thập phân."
 }

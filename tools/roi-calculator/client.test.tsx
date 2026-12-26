@@ -1,3 +1,4 @@
+import { renderToString } from "react-dom/server"
 import { afterEach, expect, test, vi } from "vitest"
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import Client from "./client"
@@ -72,6 +73,25 @@ test("copies all displayed results, updates immediately and clears stale values"
   expect(screen.queryByText(m.copy)).toBeNull()
   fireEvent.change(screen.getByLabelText(m.final), { target: { value: "-1" } })
   screen.getByText(m.invalid)
+  const first = screen.getByLabelText(m.initial)
+  fireEvent.change(first, { target: { value: "9".repeat(31) } })
+  screen.getByText(m.tooLong)
+  fireEvent.change(first, { target: { value: "9".repeat(30) } })
+  expect(screen.queryByText(m.tooLong)).toBeNull()
   fireEvent.click(screen.getByText(m.clear))
+  expect(document.activeElement).toBe(first)
   screen.getByText(m.empty)
+})
+test("calculates with amounts entered before hydration", () => {
+  const calculator = <Client lang="en" messages={m} />
+  const container = document.body.appendChild(document.createElement("div"))
+  container.innerHTML = renderToString(calculator)
+  fireEvent.change(screen.getByLabelText(m.initial), {
+    target: { value: "125" },
+  })
+  fireEvent.change(screen.getByLabelText(m.final), { target: { value: "150" } })
+  render(calculator, { container, hydrate: true })
+  screen.getByText("20%")
+  fireEvent.change(screen.getByLabelText(m.final), { target: { value: "175" } })
+  screen.getByText("40%")
 })

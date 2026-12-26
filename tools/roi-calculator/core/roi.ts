@@ -8,7 +8,7 @@ export type Inputs = Record<Field, string>
 const Amount = Decimal.clone({ precision: 80 })
 
 export function calculate(inputs: Inputs, lang: string) {
-  const errors = new Set<Field>()
+  const errors = new Map<Field, "tooLong" | "positive" | "invalid">()
   function read(key: Field) {
     const raw = inputs[key]
       .trim()
@@ -21,12 +21,16 @@ export function calculate(inputs: Inputs, lang: string) {
     )
     if (
       parsed.kind === "valid" &&
-      /^\+?\d{1,30}(?:\.\d{0,2})?$/.test(parsed.value)
+      /^\+?\d+(?:\.\d{0,2})?$/.test(parsed.value)
     ) {
+      if (/^\+?\d{31}/.test(parsed.value)) {
+        errors.set(key, "tooLong")
+        return
+      }
       const amount = new Amount(parsed.value)
       if (key !== "initial" || amount.gt(0)) return amount
     }
-    errors.add(key)
+    errors.set(key, key === "initial" ? "positive" : "invalid")
     return undefined
   }
   const initial = read("initial"),

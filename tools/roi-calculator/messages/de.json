@@ -17,5 +17,6 @@
   "clear": "Leeren",
   "copy": "Ergebnisse kopieren",
   "copied": "Kopiert",
-  "failed": "Kopieren fehlgeschlagen"
+  "failed": "Kopieren fehlgeschlagen",
+  "tooLong": "Gib höchstens 30 Stellen vor dem Komma ein."
 }

@@ -17,5 +17,6 @@
   "clear": "Rensa",
   "copy": "Kopiera resultat",
   "copied": "Kopierat",
-  "failed": "Kopieringen misslyckades"
+  "failed": "Kopieringen misslyckades",
+  "tooLong": "Ange högst 30 siffror före decimaltecknet."
 }
