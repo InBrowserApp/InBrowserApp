@@ -1718,6 +1718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "drywall-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator DSCR Properti",
+    slug: "dscr-calculator",
+  },
+  {
     category: "developer",
     name: "Pencari Berkas Duplikat",
     slug: "duplicate-file-finder",

@@ -1718,6 +1718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "drywall-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator DSCR Hartanah",
+    slug: "dscr-calculator",
+  },
+  {
     category: "developer",
     name: "Pencari Fail Pendua",
     slug: "duplicate-file-finder",

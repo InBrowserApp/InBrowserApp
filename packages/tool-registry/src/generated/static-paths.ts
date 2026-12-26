@@ -31558,6 +31558,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dscr-calculator",
+    language: "ar",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "de",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "en",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "es",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "fr",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "he",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "hi",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "id",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "it",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "ja",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "ko",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "ms",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "nl",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "no",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "pl",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "pt",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "ru",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "sv",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "th",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "tr",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "vi",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "dscr-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "duplicate-file-finder",
     language: "ar",
   },

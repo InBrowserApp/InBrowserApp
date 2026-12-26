@@ -350,6 +350,7 @@
     "@tool/download-time-calculator": "workspace:*",
     "@tool/drum-machine": "workspace:*",
     "@tool/drywall-calculator": "workspace:*",
+    "@tool/dscr-calculator": "workspace:*",
     "@tool/duplicate-file-finder": "workspace:*",
     "@tool/duration-calculator": "workspace:*",
     "@tool/dwg-to-dxf-converter": "workspace:*",

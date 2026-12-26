@@ -46126,6 +46126,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "dscr-calculator",
+    category: "finance",
+    icon: "landmark",
+    tags: [
+      "DSCR calculator",
+      "debt service coverage ratio",
+      "net operating income",
+      "NOI",
+      "annual debt service",
+      "commercial real estate",
+      "rental property",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة تغطية خدمة الدين (DSCR)",
+        description:
+          "احسب نسبة تغطية خدمة الدين لعقار تجاري من صافي دخل التشغيل وأقساط القرض. اعرف الدخل المطلوب والحد الأقصى للقسط الشهري عند النسبة المستهدفة.",
+      },
+      de: {
+        name: "DSCR-Rechner für Immobilien",
+        description:
+          "Berechne den Schuldendienstdeckungsgrad einer Gewerbeimmobilie aus dem Nettoertrag und den Kreditraten. Ermittle den nötigen Ertrag und die maximale Monatsrate für deinen Zielwert.",
+      },
+      en: {
+        name: "DSCR Calculator",
+        description:
+          "Calculate a property's debt service coverage ratio from net operating income and loan payments. Find the income needed and maximum monthly payment at your target DSCR.",
+      },
+      es: {
+        name: "Calculadora de cobertura del servicio de la deuda (DSCR)",
+        description:
+          "Calcula el DSCR de un inmueble con el ingreso operativo neto y las cuotas del préstamo. Obtén el ingreso necesario y la cuota mensual máxima para tu objetivo.",
+      },
+      fr: {
+        name: "Calculateur de DSCR immobilier",
+        description:
+          "Calculez le ratio de couverture du service de la dette d’un bien à partir du revenu net d’exploitation et des échéances. Déterminez le revenu requis et la mensualité maximale.",
+      },
+      he: {
+        name: "מחשבון יחס כיסוי שירות החוב (DSCR)",
+        description:
+          "חשבו את יחס כיסוי שירות החוב של נכס מסחרי לפי ההכנסה התפעולית נטו והחזרי ההלוואה. בדקו מה ההכנסה הדרושה ומה ההחזר החודשי המרבי לפי יחס היעד.",
+      },
+      hi: {
+        name: "DSCR कैलकुलेटर",
+        description:
+          "व्यावसायिक संपत्ति की शुद्ध परिचालन आय और लोन की किस्तों से ऋण सेवा कवरेज अनुपात (DSCR) निकालें। अपने लक्ष्य के लिए ज़रूरी आय और अधिकतम मासिक किस्त जानें।",
+      },
+      id: {
+        name: "Kalkulator DSCR Properti",
+        description:
+          "Hitung rasio cakupan pembayaran utang (DSCR) dari pendapatan operasional bersih properti dan angsuran pinjaman. Cari pendapatan minimum dan angsuran bulanan maksimum sesuai target.",
+      },
+      it: {
+        name: "Calcolatore DSCR immobiliare",
+        description:
+          "Calcola l’indice di copertura del servizio del debito di un immobile dal reddito operativo netto e dalle rate. Trova il reddito necessario e la rata mensile massima per il DSCR scelto.",
+      },
+      ja: {
+        name: "DSCR（元利金返済余裕率）計算ツール",
+        description:
+          "収益物件の年間純収益（NOI）と元利返済額から DSCR を計算。目標の返済余裕率を満たすために必要な年間純収益と、毎月の返済額の上限を確認できます。",
+      },
+      ko: {
+        name: "부채상환계수(DSCR) 계산기",
+        description:
+          "상업용 부동산의 순영업소득과 대출 원리금 상환액으로 부채상환계수를 계산하세요. 목표 DSCR에 필요한 최소 연간 소득과 월 상환액 한도를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator DSCR Hartanah",
+        description:
+          "Kira nisbah liputan khidmat hutang (DSCR) daripada pendapatan operasi bersih hartanah dan ansuran pinjaman. Semak pendapatan minimum dan ansuran bulanan maksimum mengikut sasaran.",
+      },
+      nl: {
+        name: "DSCR berekenen voor vastgoed",
+        description:
+          "Bereken de dekkingsgraad van rente en aflossing uit het netto-exploitatieresultaat van een pand en de leninglasten. Bekijk de vereiste opbrengst en de maximale maandlast bij je doel-DSCR.",
+      },
+      no: {
+        name: "DSCR-kalkulator for eiendom",
+        description:
+          "Beregn gjeldsbetjeningsgraden for en næringseiendom ut fra netto driftsinntekter, renter og avdrag. Finn nødvendig inntekt og høyeste månedsbeløp for ønsket DSCR.",
+      },
+      pl: {
+        name: "Kalkulator wskaźnika DSCR",
+        description:
+          "Oblicz wskaźnik pokrycia obsługi długu na podstawie dochodu operacyjnego netto z nieruchomości i rat kredytu. Sprawdź wymagany dochód i maksymalną miesięczną ratę dla wybranego DSCR.",
+      },
+      pt: {
+        name: "Calculadora de DSCR imobiliário",
+        description:
+          "Calcule o índice de cobertura do serviço da dívida de um imóvel com a renda operacional líquida e as prestações. Veja a renda necessária e a prestação mensal máxima para a sua meta.",
+      },
+      ru: {
+        name: "Калькулятор DSCR для недвижимости",
+        description:
+          "Рассчитайте коэффициент покрытия обслуживания долга по чистому операционному доходу объекта и платежам по кредиту. Узнайте нужный доход и предельный ежемесячный платёж при заданном DSCR.",
+      },
+      sv: {
+        name: "DSCR-kalkylator för fastigheter",
+        description:
+          "Beräkna skuldtjänsttäckningsgraden för en fastighet utifrån driftnetto, ränta och amortering. Se vilket driftnetto som krävs och hur mycket du kan betala per månad vid valt DSCR.",
+      },
+      th: {
+        name: "เครื่องคำนวณ DSCR สำหรับอสังหาริมทรัพย์",
+        description:
+          "คำนวณอัตราส่วนความสามารถในการชำระหนี้จากรายได้สุทธิจากการดำเนินงานและค่างวดเงินกู้ ดูรายได้ขั้นต่ำและค่างวดรายเดือนสูงสุดตามค่า DSCR เป้าหมาย",
+      },
+      tr: {
+        name: "Borç Servisi Karşılama Oranı (DSCR) Hesaplama",
+        description:
+          "Gayrimenkulün net işletme geliri ve kredi taksitleriyle DSCR hesaplayın. Hedef oran için gereken geliri ve ödeyebileceğiniz en yüksek aylık taksiti bulun.",
+      },
+      vi: {
+        name: "Công cụ tính hệ số khả năng trả nợ DSCR",
+        description:
+          "Tính hệ số khả năng trả nợ từ thu nhập hoạt động ròng của bất động sản và tiền trả gốc, lãi. Xem mức thu nhập cần có và khoản trả hằng tháng tối đa theo DSCR mục tiêu.",
+      },
+      "zh-CN": {
+        name: "偿债覆盖率（DSCR）计算器",
+        description:
+          "根据商业地产的年净营业收入（NOI）和贷款本息还款额计算偿债覆盖率。设置目标 DSCR，查看所需的最低年净营业收入和每月还款上限。",
+      },
+      "zh-TW": {
+        name: "償債保障倍數（DSCR）計算機",
+        description:
+          "依商用不動產的年度淨營運收益（NOI）與貸款本息還款額試算償債保障倍數。設定目標 DSCR，查看最低年度淨營運收益與每月還款上限。",
+      },
+    },
+    relatedTools: [
+      "rental-yield-calculator",
+      "mortgage-calculator",
+      "loan-amortization-calculator",
+      "debt-to-income-ratio-calculator",
+    ],
+  },
+  {
     slug: "duplicate-file-finder",
     category: "developer",
     icon: "layers",
@@ -223163,6 +223300,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "paint-calculator",
       "flooring-calculator",
       "area-calculator",
+    ],
+  },
+  "dscr-calculator": {
+    slug: "dscr-calculator",
+    category: "finance",
+    icon: "landmark",
+    tags: [
+      "DSCR calculator",
+      "debt service coverage ratio",
+      "net operating income",
+      "NOI",
+      "annual debt service",
+      "commercial real estate",
+      "rental property",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة تغطية خدمة الدين (DSCR)",
+        description:
+          "احسب نسبة تغطية خدمة الدين لعقار تجاري من صافي دخل التشغيل وأقساط القرض. اعرف الدخل المطلوب والحد الأقصى للقسط الشهري عند النسبة المستهدفة.",
+      },
+      de: {
+        name: "DSCR-Rechner für Immobilien",
+        description:
+          "Berechne den Schuldendienstdeckungsgrad einer Gewerbeimmobilie aus dem Nettoertrag und den Kreditraten. Ermittle den nötigen Ertrag und die maximale Monatsrate für deinen Zielwert.",
+      },
+      en: {
+        name: "DSCR Calculator",
+        description:
+          "Calculate a property's debt service coverage ratio from net operating income and loan payments. Find the income needed and maximum monthly payment at your target DSCR.",
+      },
+      es: {
+        name: "Calculadora de cobertura del servicio de la deuda (DSCR)",
+        description:
+          "Calcula el DSCR de un inmueble con el ingreso operativo neto y las cuotas del préstamo. Obtén el ingreso necesario y la cuota mensual máxima para tu objetivo.",
+      },
+      fr: {
+        name: "Calculateur de DSCR immobilier",
+        description:
+          "Calculez le ratio de couverture du service de la dette d’un bien à partir du revenu net d’exploitation et des échéances. Déterminez le revenu requis et la mensualité maximale.",
+      },
+      he: {
+        name: "מחשבון יחס כיסוי שירות החוב (DSCR)",
+        description:
+          "חשבו את יחס כיסוי שירות החוב של נכס מסחרי לפי ההכנסה התפעולית נטו והחזרי ההלוואה. בדקו מה ההכנסה הדרושה ומה ההחזר החודשי המרבי לפי יחס היעד.",
+      },
+      hi: {
+        name: "DSCR कैलकुलेटर",
+        description:
+          "व्यावसायिक संपत्ति की शुद्ध परिचालन आय और लोन की किस्तों से ऋण सेवा कवरेज अनुपात (DSCR) निकालें। अपने लक्ष्य के लिए ज़रूरी आय और अधिकतम मासिक किस्त जानें।",
+      },
+      id: {
+        name: "Kalkulator DSCR Properti",
+        description:
+          "Hitung rasio cakupan pembayaran utang (DSCR) dari pendapatan operasional bersih properti dan angsuran pinjaman. Cari pendapatan minimum dan angsuran bulanan maksimum sesuai target.",
+      },
+      it: {
+        name: "Calcolatore DSCR immobiliare",
+        description:
+          "Calcola l’indice di copertura del servizio del debito di un immobile dal reddito operativo netto e dalle rate. Trova il reddito necessario e la rata mensile massima per il DSCR scelto.",
+      },
+      ja: {
+        name: "DSCR（元利金返済余裕率）計算ツール",
+        description:
+          "収益物件の年間純収益（NOI）と元利返済額から DSCR を計算。目標の返済余裕率を満たすために必要な年間純収益と、毎月の返済額の上限を確認できます。",
+      },
+      ko: {
+        name: "부채상환계수(DSCR) 계산기",
+        description:
+          "상업용 부동산의 순영업소득과 대출 원리금 상환액으로 부채상환계수를 계산하세요. 목표 DSCR에 필요한 최소 연간 소득과 월 상환액 한도를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator DSCR Hartanah",
+        description:
+          "Kira nisbah liputan khidmat hutang (DSCR) daripada pendapatan operasi bersih hartanah dan ansuran pinjaman. Semak pendapatan minimum dan ansuran bulanan maksimum mengikut sasaran.",
+      },
+      nl: {
+        name: "DSCR berekenen voor vastgoed",
+        description:
+          "Bereken de dekkingsgraad van rente en aflossing uit het netto-exploitatieresultaat van een pand en de leninglasten. Bekijk de vereiste opbrengst en de maximale maandlast bij je doel-DSCR.",
+      },
+      no: {
+        name: "DSCR-kalkulator for eiendom",
+        description:
+          "Beregn gjeldsbetjeningsgraden for en næringseiendom ut fra netto driftsinntekter, renter og avdrag. Finn nødvendig inntekt og høyeste månedsbeløp for ønsket DSCR.",
+      },
+      pl: {
+        name: "Kalkulator wskaźnika DSCR",
+        description:
+          "Oblicz wskaźnik pokrycia obsługi długu na podstawie dochodu operacyjnego netto z nieruchomości i rat kredytu. Sprawdź wymagany dochód i maksymalną miesięczną ratę dla wybranego DSCR.",
+      },
+      pt: {
+        name: "Calculadora de DSCR imobiliário",
+        description:
+          "Calcule o índice de cobertura do serviço da dívida de um imóvel com a renda operacional líquida e as prestações. Veja a renda necessária e a prestação mensal máxima para a sua meta.",
+      },
+      ru: {
+        name: "Калькулятор DSCR для недвижимости",
+        description:
+          "Рассчитайте коэффициент покрытия обслуживания долга по чистому операционному доходу объекта и платежам по кредиту. Узнайте нужный доход и предельный ежемесячный платёж при заданном DSCR.",
+      },
+      sv: {
+        name: "DSCR-kalkylator för fastigheter",
+        description:
+          "Beräkna skuldtjänsttäckningsgraden för en fastighet utifrån driftnetto, ränta och amortering. Se vilket driftnetto som krävs och hur mycket du kan betala per månad vid valt DSCR.",
+      },
+      th: {
+        name: "เครื่องคำนวณ DSCR สำหรับอสังหาริมทรัพย์",
+        description:
+          "คำนวณอัตราส่วนความสามารถในการชำระหนี้จากรายได้สุทธิจากการดำเนินงานและค่างวดเงินกู้ ดูรายได้ขั้นต่ำและค่างวดรายเดือนสูงสุดตามค่า DSCR เป้าหมาย",
+      },
+      tr: {
+        name: "Borç Servisi Karşılama Oranı (DSCR) Hesaplama",
+        description:
+          "Gayrimenkulün net işletme geliri ve kredi taksitleriyle DSCR hesaplayın. Hedef oran için gereken geliri ve ödeyebileceğiniz en yüksek aylık taksiti bulun.",
+      },
+      vi: {
+        name: "Công cụ tính hệ số khả năng trả nợ DSCR",
+        description:
+          "Tính hệ số khả năng trả nợ từ thu nhập hoạt động ròng của bất động sản và tiền trả gốc, lãi. Xem mức thu nhập cần có và khoản trả hằng tháng tối đa theo DSCR mục tiêu.",
+      },
+      "zh-CN": {
+        name: "偿债覆盖率（DSCR）计算器",
+        description:
+          "根据商业地产的年净营业收入（NOI）和贷款本息还款额计算偿债覆盖率。设置目标 DSCR，查看所需的最低年净营业收入和每月还款上限。",
+      },
+      "zh-TW": {
+        name: "償債保障倍數（DSCR）計算機",
+        description:
+          "依商用不動產的年度淨營運收益（NOI）與貸款本息還款額試算償債保障倍數。設定目標 DSCR，查看最低年度淨營運收益與每月還款上限。",
+      },
+    },
+    relatedTools: [
+      "rental-yield-calculator",
+      "mortgage-calculator",
+      "loan-amortization-calculator",
+      "debt-to-income-ratio-calculator",
     ],
   },
   "duplicate-file-finder": {
