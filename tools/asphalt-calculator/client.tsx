@@ -6,6 +6,7 @@ import { Label } from "@workspace/ui/components/ui/label"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
 import {
   calculate,
+  empty,
   example,
   formatter,
   modes,
@@ -18,18 +19,7 @@ export type Messages = typeof english
 
 const card =
   "grid min-w-0 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5"
-const pair =
-  "grid min-w-0 gap-3 @min-[19rem]:grid-cols-2 [&>div]:row-span-3 [&>div]:grid-rows-subgrid"
-const empty = {
-  length: "",
-  width: "",
-  area: "",
-  mass: "",
-  strip: "",
-  depth: "",
-  density: "",
-  price: "",
-}
+const pair = "grid min-w-0 gap-3 [&>div]:row-span-3 [&>div]:grid-rows-subgrid"
 
 export default function AsphaltCalculator({
   lang,
@@ -47,8 +37,7 @@ export default function AsphaltCalculator({
   const { invalid, result } = calculate(input, lang)
   const format = formatter(lang)
   const unit = (key: string) => (key === "ton" ? m.ton : key)
-  const first = mode === "dimensions" ? "length" : mode
-  const blank = !Object.keys(empty).some((key) => input[key as Field])
+
   const fields: Field[] =
     mode === "dimensions"
       ? ["length", "width"]
@@ -97,6 +86,7 @@ export default function AsphaltCalculator({
   }
 
   const assumptions: Field[] = [...fields, "depth", "density", "price"]
+  const blank = !assumptions.some((key) => input[key].trim())
   const copy =
     !result || invalid.size
       ? ""
@@ -189,7 +179,7 @@ export default function AsphaltCalculator({
               setInput(blank ? example : { ...input, ...empty })
               requestAnimationFrame(() =>
                 document
-                  .getElementById(id + (blank ? "length" : first))
+                  .getElementById(id + (blank ? "length" : fields[0]))
                   ?.focus()
               )
             }}
@@ -215,10 +205,19 @@ export default function AsphaltCalculator({
             </label>
           ))}
         </div>
-        <div className={fields.length === 2 ? pair : undefined}>
+        <div
+          className={
+            mode === "area"
+              ? undefined
+              : pair +
+                (reverse
+                  ? " @min-[27rem]:grid-cols-2"
+                  : " @min-[19rem]:grid-cols-2")
+          }
+        >
           {fields.map(field)}
         </div>
-        <div className={pair}>
+        <div className={pair + " @min-[19rem]:grid-cols-2"}>
           {field("depth")}
           {field("density")}
         </div>

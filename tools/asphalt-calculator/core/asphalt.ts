@@ -27,16 +27,24 @@ export type Input = Record<Field, string> & {
   units: { [K in Field]: keyof (typeof units)[K] }
 }
 
-export const example: Input = {
-  mode: "dimensions",
-  length: "20",
-  width: "5",
+export const empty = {
+  length: "",
+  width: "",
   area: "",
   mass: "",
   strip: "",
+  depth: "",
+  density: "",
+  price: "",
+} satisfies Record<Field, string>
+
+export const example: Input = {
+  ...empty,
+  mode: "dimensions",
+  length: "20",
+  width: "5",
   depth: "50",
   density: "2400",
-  price: "",
   units: {
     length: "m",
     width: "m",
@@ -84,27 +92,31 @@ export function calculate(input: Input, lang: string) {
   }
   if (!depth || !density || (!area && !mass)) return { invalid, result: null }
 
-  // Keep the density divisor until after the price multiplication so an
-  // exact half cent in US units can't round down during conversion.
+  // Divide only once per output. A repeating intermediate area can change
+  // the last displayed digit of a volume or a price exactly at a half cent.
   const divisor = u.density === "lb/ft³" ? cubicFoot : 1
+  const volumeNumerator = area ? area.times(depth) : mass!.times(divisor)
+  const volumeDenominator = area ? new D(1) : density
+  const areaDenominator = volumeDenominator.times(depth)
+  const massNumerator = mass ?? volumeNumerator.times(density)
+  const massDenominator = new D(mass ? 1 : divisor)
   const rate = depth.times(density)
-  const kg = area ? area.times(rate) : mass!
-  const scale = new D(area ? divisor : 1)
-  const surface = area ?? kg.times(divisor).div(rate)
-  const volume = surface.times(depth)
-  const distance = strip && surface.div(strip)
   const result = {
-    tonnes: kg.div(scale.times(weights.t)),
-    tons: kg.div(scale.times(weights.ton)),
-    area: surface,
-    squareFeet: surface.div(areas["ft²"]),
-    volume,
-    cubicYards: volume.div("0.764554857984"),
+    tonnes: massNumerator.div(massDenominator.times(weights.t)),
+    tons: massNumerator.div(massDenominator.times(weights.ton)),
+    area: volumeNumerator.div(areaDenominator),
+    squareFeet: volumeNumerator.div(areaDenominator.times(areas["ft²"])),
+    volume: volumeNumerator.div(volumeDenominator),
+    cubicYards: volumeNumerator.div(volumeDenominator.times("0.764554857984")),
     rate: rate.div(divisor),
     poundsPerYard: rate.times(areas["yd²"]).div(new D(divisor).times(pound)),
-    distance,
-    feet: distance && distance.div(lengths.ft),
-    cost: price && kg.times(price).div(scale.times(weights[u.price])),
+    distance: strip && volumeNumerator.div(areaDenominator.times(strip)),
+    feet:
+      strip &&
+      volumeNumerator.div(areaDenominator.times(strip).times(lengths.ft)),
+    cost:
+      price &&
+      massNumerator.times(price).div(massDenominator.times(weights[u.price])),
   }
   return { invalid, result }
 }

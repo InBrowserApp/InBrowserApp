@@ -75,6 +75,17 @@ test("parses local decimal marks and rejects unsafe or ambiguous entries", () =>
   expect(result?.tonnes.toNumber()).toBe(12)
 })
 
+test("changing layer thickness preserves load volume at a rounding boundary", () => {
+  for (const depth of ["30", "50"]) {
+    const { result } = calculate(
+      { ...example, mode: "mass", mass: "10.005", depth },
+      "en"
+    )
+    expect(result?.volume.toString()).toBe("4.16875")
+    expect(formatter("en")(result!.volume)).toBe("4.1688")
+  }
+})
+
 afterEach(cleanup)
 const fill = (name: string, value: string) =>
   fireEvent.change(screen.getByRole("textbox", { name }), { target: { value } })
