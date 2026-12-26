@@ -87,9 +87,7 @@ function Editor({
   const [range, set] = useState(defaults)
   const result = useMemo(() => trim(doc, range, lang), [doc, range, lang])
   const format = doc.format === "vtt" ? "WebVTT" : "SRT"
-  const cues = result.cues
-  const preview =
-    cues && cues.length > 4 ? [...cues.slice(0, 2), ...cues.slice(-2)] : cues
+  const { preview, count } = result
   return (
     <>
       <div className={panel}>
@@ -142,13 +140,13 @@ function Editor({
           </p>
         )}
       </div>
-      {cues && (
+      {preview && (
         <section className={panel}>
           <div className={bar}>
             <div>
               <h2 className="font-semibold">{m.preview}</h2>
               <p className="text-sm text-muted-foreground" role="status">
-                {m.count} · {cues.length.toLocaleString(lang)}
+                {m.count} · {count.toLocaleString(lang)}
               </p>
             </div>
             <Button
@@ -157,7 +155,7 @@ function Editor({
                 const suffix = "-clip." + doc.format
                 const base = name.replace(/\.[^.]+$/, "") || "subtitles"
                 downloadBlob(
-                  new Blob([result.output], {
+                  new Blob([result.output()], {
                     type:
                       doc.format === "vtt"
                         ? "text/vtt;charset=utf-8"
@@ -173,7 +171,7 @@ function Editor({
           </div>
           {result.clipped && <p className="text-sm">{m.clipped}</p>}
           <ol className="divide-y">
-            {preview?.map(({ start, end, source }, index) => (
+            {preview.map(({ start, end, source }, index) => (
               <li key={index} className="grid min-w-0 gap-1.5 py-3 text-sm">
                 <bdi
                   dir="ltr"
@@ -187,7 +185,7 @@ function Editor({
               </li>
             ))}
           </ol>
-          {cues.length > 4 && (
+          {count > preview.length && (
             <p className="text-sm text-muted-foreground">{m.edges}</p>
           )}
         </section>

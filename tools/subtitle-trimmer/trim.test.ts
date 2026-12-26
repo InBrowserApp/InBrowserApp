@@ -30,7 +30,7 @@ it("keeps overlaps, clips both edges and renumbers only the remaining SRT cues",
     "en"
   )
   expect(result.clipped).toBe(true)
-  expect(result.output).toBe(`1
+  expect(result.output!()).toBe(`1
 00:00:00,000 --> 00:00:01,000
 <i>First</i>
 line two
@@ -49,9 +49,11 @@ it("uses the video origin, even for unsorted inputs, and accepts localized time"
     "01:36,000 --> 01:37,000\nLate\n\n01:32,000 --> 01:35,000\nEarlier"
   )
   const r = trim(doc, { start: "٩٠٫٥", end: "" }, "ar")
-  expect(r.cues?.map((c) => c.start)).toEqual([5500, 1500])
+  expect(r.preview?.map((c) => c.start)).toEqual([5500, 1500])
   expect(r.clipped).toBe(false)
-  expect(trim(doc, { start: "01:30,500", end: "" }, "de").output).toBe(r.output)
+  expect(trim(doc, { start: "01:30,500", end: "" }, "de").output!()).toBe(
+    r.output!()
+  )
 })
 it("preserves VTT IDs, style and settings, rebasing only in-range inline timestamps", () => {
   const vtt = `WEBVTT
@@ -63,7 +65,7 @@ intro
 00:03.000 --> 00:10.000 align:start
 <v Amy>One <00:04.000>two <00:05.123>three <00:07.000>four`
   const r = trim(parse(vtt), { start: "4", end: "7" }, "en")
-  expect(r.output).toBe(`WEBVTT
+  expect(r.output!()).toBe(`WEBVTT
 
 STYLE
 ::cue { color: lime }
@@ -83,7 +85,16 @@ it("distinguishes invalid times, reversed endpoints and a range with no captions
   ] as const) {
     expect(trim(doc, { start, end }, "en").error).toBe(error)
   }
-  expect(trim(doc, defaults, "en").cues).toHaveLength(5)
+  expect(trim(doc, defaults, "en").count).toBe(5)
+})
+it("keeps clock-like dialogue and aligns preview with the first and last downloaded captions", () => {
+  const doc = parse(source.replace("Outside", "12:00 --> Lunch"))
+  const result = trim(doc, { start: "0.5", end: "125" }, "en")
+  const saved = parse(result.output!())
+  expect(saved.cues[0]!.text).toContain("Lunch")
+  expect(result.preview?.map((c) => [c.start, c.end])).toEqual(
+    [0, 1, 3, 4].map((i) => [saved.cues[i]!.start, saved.cues[i]!.end])
+  )
 })
 it("rejects mapped streams, missing separators, bad encoding and unsafe timestamps", () => {
   for (const [text, error] of [
