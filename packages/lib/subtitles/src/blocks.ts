@@ -7,7 +7,18 @@ type SubtitleBlock = { lines: string[] } & (
   | { cue: Cue; timingLine: number; settings: string }
 )
 
-export const inlineVttTimestamp = /<(?:\d{2,}:)?\d{2}:\d{2}\.\d{3}>/g
+const inlineVttTimestamp = /<(?:\d{2,}:)?\d{2}:\d{2}\.\d{3}>/g
+
+export function replaceVttTimestamps(
+  lines: string[],
+  replace: (tag: string) => string
+) {
+  // Removing a standalone timestamp must not leave a blank cue separator.
+  return lines
+    .map((line) => line.replace(inlineVttTimestamp, replace))
+    .filter(Boolean)
+    .join("\n")
+}
 
 export function readBlocks(
   content: string,
@@ -55,9 +66,9 @@ export function readBlocks(
     const endTime = times[1]!.split(/\s+/)[0]!
     const end = parseTime(endTime)
     const settings = times[1]!.slice(endTime.length)
-    const body = lines.slice(index + 1).join("\n")
+    const body = lines.slice(index + 1)
     const caption =
-      format === "vtt" ? body.replace(inlineVttTimestamp, "") : body
+      format === "vtt" ? replaceVttTimestamps(body, () => "") : body.join("\n")
     const text = cleanMarkup(
       format === "subviewer"
         ? escapeXml(caption.replace(/\[br\]/gi, "\n"))

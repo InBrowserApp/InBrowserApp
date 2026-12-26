@@ -112,3 +112,20 @@ it("rejects mapped streams, missing separators, bad encoding and unsafe timestam
     "encodingError"
   )
 })
+
+it("keeps dialogue in one cue when standalone VTT timestamps are removed", () => {
+  const doc = parse(
+    "WEBVTT\n\n00:00.000 --> 00:05.000\n<00:01.000>\nOne\n<00:02.000>\nTwo\n<00:03.500>Three"
+  )
+  expect(doc.cues[0]!.text).toBe("One\nTwo\nThree")
+  const result = trim(doc, { start: "3", end: "4" }, "en").output!()
+  expect(result).toBe(
+    "WEBVTT\n\n00:00:00.000 --> 00:00:01.000\nOne\nTwo\n<00:00:00.500>Three\n"
+  )
+  expect(parse(result).cues).toHaveLength(1)
+})
+
+it("exports a long multiline SRT cue without spreading each line as an argument", () => {
+  const source = "1\n00:00:00,000 --> 00:00:01,000\n" + "x\n".repeat(150000)
+  expect(trim(parse(source), defaults, "en").output!()).toBe(source)
+})
