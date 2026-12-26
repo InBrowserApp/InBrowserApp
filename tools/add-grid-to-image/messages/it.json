@@ -1,7 +1,7 @@
 {
   "chooseFile": "Scegli un’immagine",
   "changeFile": "Cambia immagine",
-  "dropHint": "oppure trascina qui un PNG, JPEG o WebP",
+  "dropHint": "oppure trascina qui un’immagine statica",
   "privacy": "L’immagine rimane in questo browser.",
   "example": "Prova un esempio",
   "sampleName": "Via Lattea",

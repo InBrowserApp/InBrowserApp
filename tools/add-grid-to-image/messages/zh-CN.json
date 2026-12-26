@@ -1,7 +1,7 @@
 {
   "chooseFile": "选择图片",
   "changeFile": "更换图片",
-  "dropHint": "或将 PNG、JPEG 或 WebP 拖到此处",
+  "dropHint": "或将静态图片拖到这里",
   "privacy": "图片只在当前浏览器中处理。",
   "example": "试用示例",
   "sampleName": "银河",

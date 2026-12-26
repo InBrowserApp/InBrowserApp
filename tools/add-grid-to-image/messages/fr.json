@@ -1,7 +1,7 @@
 {
   "chooseFile": "Choisir une image",
   "changeFile": "Changer d’image",
-  "dropHint": "ou déposez ici un PNG, JPEG ou WebP",
+  "dropHint": "ou déposez une image fixe ici",
   "privacy": "Votre image reste dans ce navigateur.",
   "example": "Essayer un exemple",
   "sampleName": "Voie lactée",

@@ -112,6 +112,20 @@ test("keeps dimensions, toggles the transparent layer and recovers failed saves"
     expect(downloadBlob).toHaveBeenCalledWith(file, "photo-grid.png")
   )
 })
+test("finishes a requested download even when the photo changes", async () => {
+  const upload = setup()
+  const pending = Promise.withResolvers<Blob>()
+  encode.mockReturnValueOnce(pending.promise)
+  upload()
+  fireEvent.click(await screen.findByText(m.download))
+  load.mockResolvedValueOnce({ ...source, width: 600 })
+  upload()
+  await waitFor(() =>
+    expect(screen.getByRole("img").getAttribute("width")).toBe("600")
+  )
+  await act(async () => pending.resolve(file))
+  expect(downloadBlob).toHaveBeenCalledWith(file, "photo-grid.png")
+})
 test("releases superseded images and keeps a good result after a bad file", async () => {
   const upload = setup()
   const pending = Promise.withResolvers<LoadedImageSource>()

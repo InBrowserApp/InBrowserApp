@@ -1,7 +1,7 @@
 {
   "chooseFile": "画像を選択",
   "changeFile": "画像を変更",
-  "dropHint": "または PNG、JPEG、WebP をここにドロップ",
+  "dropHint": "または静止画像をドロップ",
   "privacy": "画像はこのブラウザ内にとどまります。",
   "example": "サンプルを試す",
   "sampleName": "天の川",

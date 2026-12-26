@@ -1,7 +1,7 @@
 {
   "chooseFile": "Elegir imagen",
   "changeFile": "Cambiar imagen",
-  "dropHint": "o arrastra aquí un PNG, JPEG o WebP",
+  "dropHint": "o arrastra aquí una imagen estática",
   "privacy": "Tu imagen permanece en este navegador.",
   "example": "Probar un ejemplo",
   "sampleName": "Vía Láctea",

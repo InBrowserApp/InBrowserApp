@@ -129,11 +129,10 @@ function Editor({ photo, m }: { photo: Photo; m: Messages }) {
     try {
       const blob = await canvasBlob(canvas.current!, "image/png", 1)
       if (!blob) throw new Error("PNG unavailable")
-      if (canvas.current)
-        downloadBlob(
-          blob,
-          (photo.name.replace(/\.[^.]+$/, "") || "image") + "-grid.png"
-        )
+      downloadBlob(
+        blob,
+        (photo.name.replace(/\.[^.]+$/, "") || "image") + "-grid.png"
+      )
       setState(null)
     } catch {
       setState("saveError")

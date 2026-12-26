@@ -1,7 +1,7 @@
 {
   "chooseFile": "選擇圖片",
   "changeFile": "更換圖片",
-  "dropHint": "或將 PNG、JPEG 或 WebP 拖曳到此處",
+  "dropHint": "或將靜態圖片拖放至此",
   "privacy": "圖片保留在此瀏覽器中。",
   "example": "試用範例",
   "sampleName": "銀河",
