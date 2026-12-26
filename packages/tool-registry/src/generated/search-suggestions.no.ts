@@ -1204,7 +1204,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
-    name: "CSS-bakgrunnsmønstergenerator",
+    name: "Lag mønstre med CSS",
     slug: "css-background-pattern-generator",
   },
   {

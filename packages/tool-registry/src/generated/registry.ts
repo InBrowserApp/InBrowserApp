@@ -32302,12 +32302,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Cipta titik, grid, jalur dan papan dam berulang dengan CSS tulen. Laraskan jarak dan warna, pratonton latar telus dan salin CSS.",
       },
       nl: {
-        name: "CSS-achtergrondpatroongenerator",
+        name: "CSS-patronen voor achtergronden",
         description:
           "Maak herhalende stippen, rasters, strepen en damborden met pure CSS. Pas afstanden en kleuren aan, bekijk een transparante achtergrond en kopieer de CSS.",
       },
       no: {
-        name: "CSS-bakgrunnsmønstergenerator",
+        name: "Lag mønstre med CSS",
         description:
           "Lag gjentatte prikker, rutenett, striper og sjakkbrett med ren CSS. Juster avstand og farger, forhåndsvis en gjennomsiktig bakgrunn og kopier CSS-koden.",
       },
@@ -200357,12 +200357,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Cipta titik, grid, jalur dan papan dam berulang dengan CSS tulen. Laraskan jarak dan warna, pratonton latar telus dan salin CSS.",
       },
       nl: {
-        name: "CSS-achtergrondpatroongenerator",
+        name: "CSS-patronen voor achtergronden",
         description:
           "Maak herhalende stippen, rasters, strepen en damborden met pure CSS. Pas afstanden en kleuren aan, bekijk een transparante achtergrond en kopieer de CSS.",
       },
       no: {
-        name: "CSS-bakgrunnsmønstergenerator",
+        name: "Lag mønstre med CSS",
         description:
           "Lag gjentatte prikker, rutenett, striper og sjakkbrett med ren CSS. Juster avstand og farger, forhåndsvis en gjennomsiktig bakgrunn og kopier CSS-koden.",
       },

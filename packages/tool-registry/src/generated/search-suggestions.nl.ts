@@ -1204,7 +1204,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
-    name: "CSS-achtergrondpatroongenerator",
+    name: "CSS-patronen voor achtergronden",
     slug: "css-background-pattern-generator",
   },
   {
