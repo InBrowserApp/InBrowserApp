@@ -1,0 +1,23 @@
+{
+  "test": "Test des arroseurs",
+  "duration": "Durée du test (minutes)",
+  "depths": "Hauteur d’eau dans chaque récipient",
+  "hint": "Utilisez uniquement des mm ou des pouces. Séparez les mesures par des espaces ou des retours à la ligne. Incluez les zéros.",
+  "target": "Hauteur à appliquer",
+  "cycles": "Cycles d’arrosage",
+  "results": "Durée totale",
+  "each": "Par cycle",
+  "count": "Récipients mesurés",
+  "average": "Hauteur moyenne",
+  "range": "Minimum à maximum",
+  "rate": "Hauteur par heure",
+  "units": "Les hauteurs utilisent votre unité de saisie. La durée exclut les pauses.",
+  "dry": "Au moins un récipient est resté sec. Vérifiez la couverture avant d’augmenter la durée.",
+  "zero": "Tous les récipients sont secs. Vérifiez les arroseurs et recommencez le test.",
+  "invalid": "Vérifiez la ligne {line}. Saisissez zéro ou une hauteur positive pour chaque récipient.",
+  "positive": "Saisissez un nombre supérieur à zéro.",
+  "whole": "Saisissez un nombre entier supérieur ou égal à 1.",
+  "empty": "Saisissez la durée du test, les mesures et la hauteur souhaitée.",
+  "example": "Charger un exemple",
+  "clear": "Effacer"
+}

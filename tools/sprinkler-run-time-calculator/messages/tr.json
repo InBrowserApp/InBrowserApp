@@ -1,0 +1,23 @@
+{
+  "test": "Yağmurlama testi",
+  "duration": "Test süresi (dakika)",
+  "depths": "Her kaptaki su derinliği",
+  "hint": "Tüm değerlerde mm veya inç kullanın. Ölçümleri boşluk veya satır sonuyla ayırın; sıfırları da girin.",
+  "target": "Uygulanacak su derinliği",
+  "cycles": "Sulama döngüleri",
+  "results": "Toplam çalışma süresi",
+  "each": "Döngü başına",
+  "count": "Ölçülen kap sayısı",
+  "average": "Ortalama derinlik",
+  "range": "En düşükten en yükseğe",
+  "rate": "Saatlik derinlik",
+  "units": "Derinlikler girdiğiniz birimi kullanır. Çalışma süresine molalar dahil değildir.",
+  "dry": "En az bir kap kuru kaldı. Süreyi artırmadan önce kapsama alanını kontrol edin.",
+  "zero": "Tüm kaplar kuru. Yağmurlama sistemini kontrol edip testi tekrarlayın.",
+  "invalid": "{line}. satırı kontrol edin. Her kap için sıfır veya pozitif bir derinlik girin.",
+  "positive": "Sıfırdan büyük bir sayı girin.",
+  "whole": "En az 1 olan bir tam sayı girin.",
+  "empty": "Test süresini, kap ölçümlerini ve istenen su derinliğini girin.",
+  "example": "Örneği yükle",
+  "clear": "Temizle"
+}

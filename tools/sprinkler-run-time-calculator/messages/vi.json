@@ -1,0 +1,23 @@
+{
+  "test": "Thử vòi phun",
+  "duration": "Thời gian thử (phút)",
+  "depths": "Độ sâu nước mỗi cốc",
+  "hint": "Dùng mm hoặc inch cho mọi giá trị. Ngăn cách bằng dấu cách hoặc xuống dòng, kể cả số 0.",
+  "target": "Độ sâu cần tưới",
+  "cycles": "Số chu kỳ tưới",
+  "results": "Tổng thời gian chạy",
+  "each": "Mỗi chu kỳ",
+  "count": "Số cốc đo",
+  "average": "Độ sâu trung bình",
+  "range": "Thấp nhất đến cao nhất",
+  "rate": "Độ sâu mỗi giờ",
+  "units": "Độ sâu dùng đơn vị đã nhập. Thời gian chạy không gồm thời gian nghỉ.",
+  "dry": "Có cốc không hứng được nước. Kiểm tra độ phủ trước khi tăng thời gian.",
+  "zero": "Tất cả cốc đều khô. Kiểm tra vòi phun và thử lại.",
+  "invalid": "Kiểm tra dòng {line}. Nhập 0 hoặc độ sâu dương cho mỗi cốc.",
+  "positive": "Nhập số lớn hơn 0.",
+  "whole": "Nhập số nguyên ít nhất bằng 1.",
+  "empty": "Nhập thời gian thử, số đo các cốc và độ sâu mục tiêu.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa"
+}

@@ -1,0 +1,23 @@
+{
+  "test": "Beregnungstest",
+  "duration": "Testdauer (Minuten)",
+  "depths": "Wasserhöhe in jedem Becher",
+  "hint": "Verwende durchgehend mm oder Zoll. Trenne Messwerte durch Leerzeichen oder Zeilenumbrüche. Gib auch Nullen ein.",
+  "target": "Gewünschte Wasserhöhe",
+  "cycles": "Bewässerungszyklen",
+  "results": "Gesamtlaufzeit",
+  "each": "Pro Zyklus",
+  "count": "Gemessene Becher",
+  "average": "Mittlere Wasserhöhe",
+  "range": "Niedrigster bis höchster Wert",
+  "rate": "Wasserhöhe pro Stunde",
+  "units": "Wasserhöhen verwenden deine Eingabeeinheit. Pausen zählen nicht zur Laufzeit.",
+  "dry": "Mindestens ein Becher blieb trocken. Prüfe die Abdeckung, bevor du die Laufzeit erhöhst.",
+  "zero": "Alle Becher sind trocken. Prüfe die Regner und wiederhole den Test.",
+  "invalid": "Prüfe Zeile {line}. Gib für jeden Becher null oder eine positive Wasserhöhe ein.",
+  "positive": "Gib eine Zahl größer als null ein.",
+  "whole": "Gib eine ganze Zahl von mindestens 1 ein.",
+  "empty": "Gib Testdauer, Becherwerte und gewünschte Wasserhöhe ein.",
+  "example": "Beispiel laden",
+  "clear": "Leeren"
+}

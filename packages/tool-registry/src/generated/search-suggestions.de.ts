@@ -5498,6 +5498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "math",
+    name: "Beregnungsdauer-Rechner",
+    slug: "sprinkler-run-time-calculator",
+  },
+  {
     category: "image",
     name: "Sprite-Sheet erstellen und aufteilen",
     slug: "sprite-sheet-tool",

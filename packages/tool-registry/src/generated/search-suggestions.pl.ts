@@ -5498,6 +5498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "math",
+    name: "Kalkulator czasu pracy zraszaczy",
+    slug: "sprinkler-run-time-calculator",
+  },
+  {
     category: "image",
     name: "Tworzenie i dzielenie arkuszy sprite’ów",
     slug: "sprite-sheet-tool",

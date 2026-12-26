@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de durée d’arrosage",
+  "description": "Calculez la durée d’arrosage à partir d’un test avec des récipients : durée par cycle et hauteur appliquée en mm ou pouces par heure."
+}

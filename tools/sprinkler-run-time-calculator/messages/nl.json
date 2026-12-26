@@ -1,0 +1,23 @@
+{
+  "test": "Sproeiertest",
+  "duration": "Testduur (minuten)",
+  "depths": "Waterhoogte in elke beker",
+  "hint": "Gebruik overal mm of inch. Scheid metingen met spaties of regeleinden. Neem ook nullen op.",
+  "target": "Gewenste waterhoogte",
+  "cycles": "Beregeningscycli",
+  "results": "Totale sproeitijd",
+  "each": "Per cyclus",
+  "count": "Gemeten bekers",
+  "average": "Gemiddelde waterhoogte",
+  "range": "Laagste tot hoogste",
+  "rate": "Waterhoogte per uur",
+  "units": "Hoogtes gebruiken de ingevoerde eenheid. Pauzes tellen niet mee.",
+  "dry": "Ten minste één beker bleef droog. Controleer de dekking voordat je langer sproeit.",
+  "zero": "Alle bekers zijn droog. Controleer de sproeiers en herhaal de test.",
+  "invalid": "Controleer regel {line}. Voer voor elke beker nul of een positieve hoogte in.",
+  "positive": "Voer een getal groter dan nul in.",
+  "whole": "Voer een geheel getal van minimaal 1 in.",
+  "empty": "Voer de testduur, bekermetingen en gewenste waterhoogte in.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen"
+}

@@ -5498,6 +5498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "math",
+    name: "Công cụ tính thời gian tưới phun",
+    slug: "sprinkler-run-time-calculator",
+  },
+  {
     category: "image",
     name: "Ghép và tách sprite sheet",
     slug: "sprite-sheet-tool",

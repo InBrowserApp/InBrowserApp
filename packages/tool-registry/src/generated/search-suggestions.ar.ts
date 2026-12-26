@@ -5498,6 +5498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "math",
+    name: "حاسبة مدة تشغيل المرشات",
+    slug: "sprinkler-run-time-calculator",
+  },
+  {
     category: "image",
     name: "تجميع لوحات السبرايت وتقسيمها",
     slug: "sprite-sheet-tool",

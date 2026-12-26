@@ -1,0 +1,23 @@
+{
+  "test": "Ujian penyiram",
+  "duration": "Masa ujian (minit)",
+  "depths": "Kedalaman air setiap cawan",
+  "hint": "Gunakan mm atau inci untuk semua nilai. Pisahkan dengan ruang atau baris baharu, termasuk sifar.",
+  "target": "Kedalaman sasaran",
+  "cycles": "Kitaran siraman",
+  "results": "Jumlah masa",
+  "each": "Setiap kitaran",
+  "count": "Cawan diukur",
+  "average": "Kedalaman purata",
+  "range": "Terendah hingga tertinggi",
+  "rate": "Kedalaman sejam",
+  "units": "Kedalaman menggunakan unit input. Masa tidak termasuk jeda.",
+  "dry": "Sekurang-kurangnya satu cawan kering. Semak liputan sebelum menambah masa.",
+  "zero": "Semua cawan kering. Semak penyiram dan ulangi ujian.",
+  "invalid": "Semak baris {line}. Masukkan sifar atau kedalaman positif bagi setiap cawan.",
+  "positive": "Masukkan nombor lebih besar daripada sifar.",
+  "whole": "Masukkan nombor bulat sekurang-kurangnya 1.",
+  "empty": "Masukkan masa ujian, bacaan cawan dan kedalaman sasaran.",
+  "example": "Muat contoh",
+  "clear": "Kosongkan"
+}

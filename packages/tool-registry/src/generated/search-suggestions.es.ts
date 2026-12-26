@@ -5498,6 +5498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "math",
+    name: "Calculadora de tiempo de riego",
+    slug: "sprinkler-run-time-calculator",
+  },
+  {
     category: "image",
     name: "Crear y dividir hojas de sprites",
     slug: "sprite-sheet-tool",

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del tempo di irrigazione",
+  "description": "Calcola la durata dell’irrigazione con una prova di raccolta, i minuti per ciclo e la precipitazione in mm o pollici all’ora."
+}

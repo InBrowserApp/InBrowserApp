@@ -1106,6 +1106,7 @@
     "@tool/spf-record-validator": "workspace:*",
     "@tool/split-pdf-pages-in-half": "workspace:*",
     "@tool/spreadsheet-data-export": "workspace:*",
+    "@tool/sprinkler-run-time-calculator": "workspace:*",
     "@tool/sprite-sheet-tool": "workspace:*",
     "@tool/sql-formatter-and-linter": "workspace:*",
     "@tool/sqlite-to-sql": "workspace:*",

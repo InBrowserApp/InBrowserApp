@@ -5498,6 +5498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "math",
+    name: "スプリンクラー運転時間計算機",
+    slug: "sprinkler-run-time-calculator",
+  },
+  {
     category: "image",
     name: "スプライトシート作成・分割",
     slug: "sprite-sheet-tool",

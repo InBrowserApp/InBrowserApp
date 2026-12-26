@@ -1,0 +1,23 @@
+{
+  "test": "Test av vannspreder",
+  "duration": "Testtid (minutter)",
+  "depths": "Vanndybde i hvert beger",
+  "hint": "Bruk mm eller tommer for alle verdier. Skill målingene med mellomrom eller linjeskift. Ta med nuller.",
+  "target": "Ønsket vanndybde",
+  "cycles": "Vanningssykluser",
+  "results": "Samlet driftstid",
+  "each": "Per syklus",
+  "count": "Antall målte begre",
+  "average": "Gjennomsnittlig dybde",
+  "range": "Laveste til høyeste",
+  "rate": "Dybde per time",
+  "units": "Dybdene bruker samme enhet som inndataene. Driftstiden inkluderer ikke pauser.",
+  "dry": "Minst ett beger forble tørt. Kontroller sprederdekningen før du øker tiden.",
+  "zero": "Alle begrene er tørre. Kontroller sprederne og gjenta testen.",
+  "invalid": "Kontroller linje {line}. Skriv inn null eller en positiv dybde for hvert beger.",
+  "positive": "Skriv inn et tall større enn null.",
+  "whole": "Skriv inn et heltall på minst 1.",
+  "empty": "Skriv inn testtid, målingene fra begrene og ønsket vanndybde.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm"
+}
