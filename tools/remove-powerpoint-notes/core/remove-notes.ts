@@ -1,4 +1,4 @@
-import { DOMParser, XMLSerializer } from "@xmldom/xmldom"
+import { DOMParser, XMLSerializer, type Document } from "@xmldom/xmldom"
 import {
   BlobReader,
   BlobWriter,
@@ -11,6 +11,8 @@ import type { Reply } from "../types"
 
 const mime =
   "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+const notesType =
+  "application/vnd.openxmlformats-officedocument.presentationml.notesslide+xml"
 const manifest = "[Content_Types].xml"
 const main = "ppt/presentation.xml"
 const mib = 1024 ** 2
@@ -34,24 +36,27 @@ const relationships =
 const strictRelationships =
   "http://purl.oclc.org/ooxml/officeDocument/relationships"
 
-async function internalLinks(entry: FileEntry | undefined, kind: string) {
-  const xml = await parse(entry)
+function officeLinks(xml: Document, kind: string) {
   return Array.from(
     xml.getElementsByTagNameNS(
       "http://schemas.openxmlformats.org/package/2006/relationships",
       "Relationship"
     )
-  ).filter(
-    (node) =>
-      node.getAttribute("TargetMode") !== "External" &&
-      [relationships, strictRelationships].some(
-        (ns) => node.getAttribute("Type") === ns + "/" + kind
-      )
+  ).filter((node) =>
+    [relationships, strictRelationships].some(
+      (ns) => node.getAttribute("Type") === ns + "/" + kind
+    )
+  )
+}
+
+async function internalLinks(entry: FileEntry | undefined, kind: string) {
+  return officeLinks(await parse(entry), kind).filter(
+    (node) => node.getAttribute("TargetMode") !== "External"
   )
 }
 
 // Check the slide list without inflating slide contents or following external links.
-async function validDeck(files: Map<string, FileEntry>) {
+async function validDeck(files: Map<string, FileEntry>, omit: Set<string>) {
   const root = await internalLinks(files.get("_rels/.rels"), "officeDocument")
   if (
     root.length !== 1 ||
@@ -73,7 +78,7 @@ async function validDeck(files: Map<string, FileEntry>) {
     const target = link.getAttribute("Target")
     if (!id || !target || ids.has(id)) return false
     const path = target.startsWith("/") ? target.slice(1) : "ppt/" + target
-    if (!files.has(path)) return false
+    if (omit.has(path) || !files.has(path)) return false
     ids.add(id)
   }
   return slides.every((node) =>
@@ -92,18 +97,16 @@ async function cleanManifest(entry: FileEntry, files: Map<string, FileEntry>) {
   const ns = "http://schemas.openxmlformats.org/package/2006/content-types"
   for (const node of Array.from(xml.getElementsByTagNameNS(ns, "*"))) {
     const type = node.getAttribute("ContentType")?.trim().toLowerCase() ?? ""
-    const path = node.getAttribute("PartName")?.slice(1) ?? ""
     if (type.includes("digital-signature")) throw new Error("Signed package")
-    if (
-      node.localName === "Override" &&
-      path === main &&
-      type === mime + ".main+xml"
-    )
-      presentation = true
-    if (type.endsWith(".notesslide+xml")) {
-      // A default declaration can cover arbitrary parts outside ppt/notesSlides.
-      if (node.localName !== "Override")
-        throw new Error("Unsupported notes declaration")
+    if (node.localName === "Default" && type === notesType)
+      throw new Error("Unsupported default notes declaration")
+    if (node.localName !== "Override") continue
+    const partName = node.getAttribute("PartName")
+    if (!type || !partName?.startsWith("/"))
+      throw new Error("Invalid part declaration")
+    const path = partName.slice(1)
+    if (path === main && type === mime + ".main+xml") presentation = true
+    if (type === notesType) {
       if (!/^ppt\/notesSlides\/[^/]+\.xml$/.test(path) || !files.has(path))
         throw new Error("Unsupported notes page")
       pages.add(path)
@@ -131,9 +134,7 @@ async function cleanReferences(entry: FileEntry) {
     count.textContent = "0"
     return xml
   }
-  const links = Array.from(
-    xml.getElementsByTagNameNS("*", "Relationship")
-  ).filter((node) => node.getAttribute("Type")?.endsWith("/notesSlide"))
+  const links = officeLinks(xml, "notesSlide")
   for (const link of links) link.parentNode!.removeChild(link)
   return links.length ? xml : undefined
 }
@@ -169,8 +170,9 @@ export async function removeNotes(file: File): Promise<Reply> {
       files.set(path, entry)
     }
     const types = files.get(manifest)
-    if (!types || !(await validDeck(files))) return "failed"
+    if (!types) return "failed"
     const { xml, removed, omit } = await cleanManifest(types, files)
+    if (!(await validDeck(files, omit))) return "failed"
     if (!removed) return "empty"
 
     const writer = new ZipWriter(new BlobWriter(mime), { useWebWorkers: false })

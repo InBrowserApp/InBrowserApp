@@ -38,7 +38,7 @@ async function deck(changes: Record<string, string | undefined> = {}) {
     [app]: "<Properties><Notes>1</Notes><Slides>1</Slides></Properties>",
     [notes]: "<notes>secret</notes>",
     "ppt/notesSlides/_rels/notesSlide1.xml.rels": "<Relationships/>",
-    [rels]: `<r:Relationships xmlns:r="urn:rels"><r:Relationship Type="urn:r/notesSlide" Target="../notesSlides/notesSlide1.xml"/><r:Relationship Type="urn:r/image" Target="../media/image1.png"/></r:Relationships>`,
+    [rels]: `<r:Relationships xmlns:r="http://schemas.openxmlformats.org/package/2006/relationships"><r:Relationship Type="${ns}/notesSlide" Target="../notesSlides/notesSlide1.xml"/><r:Relationship Type="urn:vendor/notesSlide" Target="../media/image1.png"/><r:Relationship Type="${ns}/image" Target="../media/image1.png"/></r:Relationships>`,
     "ppt/media/image1.png": "picture",
     "ppt/notesMasters/notesMaster1.xml": "<master/>",
     "ppt/slides/slide1.xml": '<slide show="0"/>',
@@ -63,7 +63,9 @@ test("removes the notes page, its links and declaration but keeps the hidden sli
       })
   }
   await reader.close()
-  expect(JSON.stringify(output)).not.toMatch(/secret|notesSlide1|notesSlide\b/)
+  expect(JSON.stringify(output)).not.toMatch(/secret|notesSlide1/)
+  expect(output[rels]).not.toContain(ns + "/notesSlide")
+  expect(output[rels]).toContain("urn:vendor/notesSlide")
   expect(output["ppt/notesSlides/shared.png"]).toBe("shared")
   expect(output[rels]).toContain("../media/image1.png")
   expect(output[app]).toContain("<Notes>0</Notes><Slides>1</Slides>")
@@ -90,6 +92,8 @@ test("rejects signed, macro-enabled, ambiguous and oversized packages", async ()
 })
 test("fails closed for malformed declarations and XML", async () => {
   for (const content of [
+    types.replace("/ppt/notesSlides", "xppt/notesSlides"),
+    types.replace("presentationml.notesSlide", "other.notesSlide"),
     types.replace("notesSlide1", "notesSlide2"),
     types.replace("notesSlide+xml", "slide+xml"),
     types.replace("presentation.main", "template.main"),
@@ -106,6 +110,7 @@ test("rejects broken document and slide links before offering a copy", async () 
     { [root]: "<Relationships/>" },
     { [root]: link("officeDocument", "other.xml") },
     { [presentationRels]: undefined },
+    { [presentationRels]: link("slide", "/" + notes) },
     {
       [presentationRels]: link("slide", "slides/slide1.xml").replace(
         'Id="ref"',
@@ -145,6 +150,7 @@ test("handles an empty slide list with no notes count", async () => {
 
 test("rejects incomplete identifiers, missing part attributes and signature declarations", async () => {
   for (const change of [
+    { [manifest]: undefined },
     { [main]: presentation().replace('r:id="ref"', "") },
     { [presentationRels]: link("slide", "") },
     { [manifest]: types.replace(/<Override [^>]+>/, "<Override/>") },
