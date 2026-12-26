@@ -4559,6 +4559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "पूल नमक कैलकुलेटर",
+    slug: "pool-salt-calculator",
+  },
+  {
+    category: "math",
     name: "स्विमिंग पूल आयतन कैलकुलेटर",
     slug: "pool-volume-calculator",
   },

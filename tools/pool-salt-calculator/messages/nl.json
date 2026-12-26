@@ -1,0 +1,21 @@
+{
+  "inputs": "Zwembadwater",
+  "volume": "Watervolume",
+  "unit": "Volume-eenheid",
+  "us": "US gal",
+  "imperial": "Imperial gal",
+  "salinity": "Zoutconcentratie",
+  "current": "Gemeten",
+  "target": "Streefwaarde",
+  "hint": "Gebruik de streefwaarde uit de handleiding van je zoutelektrolyseapparaat.",
+  "result": "Toe te voegen zout",
+  "gap": "Benodigde verhoging",
+  "equal": "De meting komt overeen met de streefwaarde. Geen zout nodig.",
+  "high": "De meting ligt boven de streefwaarde. Voeg geen zout toe. Controleer de meting en raadpleeg de handleiding.",
+  "note": "Voeg zout in stappen toe. Laat het oplossen en circuleren en meet opnieuw voordat je meer toevoegt.",
+  "empty": "Voer het volume en beide zoutgehaltes in.",
+  "invalid": "Voer nul of een positief getal in.",
+  "positive": "Voer een volume groter dan nul in.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen"
+}

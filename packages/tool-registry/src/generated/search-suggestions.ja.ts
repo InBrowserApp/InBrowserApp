@@ -4559,6 +4559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "プールの塩投入量計算機",
+    slug: "pool-salt-calculator",
+  },
+  {
+    category: "math",
     name: "プールの水量計算機",
     slug: "pool-volume-calculator",
   },

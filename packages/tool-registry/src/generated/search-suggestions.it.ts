@@ -4559,6 +4559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calcolatore del sale per piscina",
+    slug: "pool-salt-calculator",
+  },
+  {
+    category: "math",
     name: "Calcolatrice del volume della piscina",
     slug: "pool-volume-calculator",
   },

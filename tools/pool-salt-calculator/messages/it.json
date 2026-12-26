@@ -1,0 +1,21 @@
+{
+  "inputs": "Acqua della piscina",
+  "volume": "Volume d’acqua",
+  "unit": "Unità di volume",
+  "us": "Gal USA",
+  "imperial": "Gal imperiali",
+  "salinity": "Concentrazione di sale",
+  "current": "Misurata",
+  "target": "Obiettivo",
+  "hint": "Usa il valore indicato nel manuale del cloratore a sale.",
+  "result": "Sale da aggiungere",
+  "gap": "Aumento necessario",
+  "equal": "La misura coincide con l’obiettivo. Non serve aggiungere sale.",
+  "high": "La misura supera l’obiettivo. Non aggiungere sale. Controlla la misura e consulta il manuale.",
+  "note": "Aggiungi il sale gradualmente. Lascialo sciogliere e circolare, poi misura di nuovo prima di aggiungerne altro.",
+  "empty": "Inserisci il volume e i due livelli di sale.",
+  "invalid": "Inserisci zero o un numero positivo.",
+  "positive": "Inserisci un volume maggiore di zero.",
+  "example": "Carica esempio",
+  "clear": "Cancella"
+}

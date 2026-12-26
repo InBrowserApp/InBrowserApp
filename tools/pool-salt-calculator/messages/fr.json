@@ -1,0 +1,21 @@
+{
+  "inputs": "Eau de la piscine",
+  "volume": "Volume d’eau",
+  "unit": "Unité de volume",
+  "us": "Gal US",
+  "imperial": "Gal impérial",
+  "salinity": "Concentration en sel",
+  "current": "Mesurée",
+  "target": "Cible",
+  "hint": "Utilisez la valeur cible indiquée dans la notice de votre électrolyseur au sel.",
+  "result": "Sel à ajouter",
+  "gap": "Augmentation nécessaire",
+  "equal": "La mesure correspond à la cible. Aucun ajout de sel nécessaire.",
+  "high": "La mesure dépasse la cible. N’ajoutez pas de sel. Vérifiez la mesure et consultez la notice.",
+  "note": "Ajoutez le sel par étapes. Laissez-le se dissoudre et circuler, puis mesurez à nouveau avant d’en ajouter.",
+  "empty": "Saisissez le volume et les deux taux de sel.",
+  "invalid": "Saisissez zéro ou un nombre positif.",
+  "positive": "Saisissez un volume supérieur à zéro.",
+  "example": "Charger un exemple",
+  "clear": "Effacer"
+}

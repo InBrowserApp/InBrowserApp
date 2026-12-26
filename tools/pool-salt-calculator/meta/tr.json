@@ -1,0 +1,4 @@
+{
+  "name": "Havuz Tuzu Hesaplayıcı",
+  "description": "Havuza eklenecek tuzu kilogram ve libre cinsinden bulun. Su hacmini ve ölçülen ve hedef tuz seviyelerini ppm veya g/L olarak girin."
+}

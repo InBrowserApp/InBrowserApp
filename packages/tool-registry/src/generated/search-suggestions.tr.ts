@@ -4559,6 +4559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Havuz Tuzu Hesaplayıcı",
+    slug: "pool-salt-calculator",
+  },
+  {
+    category: "math",
     name: "Havuz Hacmi Hesaplayıcı",
     slug: "pool-volume-calculator",
   },

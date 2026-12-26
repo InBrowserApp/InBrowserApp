@@ -4559,6 +4559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Công cụ tính lượng muối hồ bơi",
+    slug: "pool-salt-calculator",
+  },
+  {
+    category: "math",
     name: "Máy tính thể tích hồ bơi",
     slug: "pool-volume-calculator",
   },

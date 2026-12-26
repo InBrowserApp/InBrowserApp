@@ -4559,6 +4559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณปริมาณเกลือสระว่ายน้ำ",
+    slug: "pool-salt-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณปริมาตรสระว่ายน้ำ",
     slug: "pool-volume-calculator",
   },
