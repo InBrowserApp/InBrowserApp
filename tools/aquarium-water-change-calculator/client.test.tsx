@@ -103,3 +103,26 @@ test("complementary percentages round to a combined 100% at a half step", () => 
   expect(screen.getByText("57.812%")).toBeDefined()
   expect(screen.getByText("42.188%")).toBeDefined()
 })
+
+test.each([
+  ["tr", "%25"],
+  ["de", "25\u00a0%"],
+])(
+  "localizes percentages on screen and in the %s clipboard summary",
+  async (lang, share) => {
+    const writeText = vi.fn()
+    vi.stubGlobal("navigator", { clipboard: { writeText } })
+    render(<Calculator lang={lang} messages={m} />)
+    expect(
+      screen.getByText(
+        (_, element) =>
+          element?.tagName === "BDI" && element.textContent === share
+      )
+    ).toBeDefined()
+    fireEvent.click(screen.getByRole("button", { name: m.copy }))
+    await screen.findByText(m.copied)
+    expect(writeText).toHaveBeenCalledWith(
+      expect.stringContaining(m.replaced + ": " + share)
+    )
+  }
+)

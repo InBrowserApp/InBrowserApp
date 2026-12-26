@@ -86,19 +86,21 @@ export default function AquariumWaterChangeCalculator({
       </div>
     )
   }
-  const fmt = new Intl.NumberFormat(lang, {
+  const rounding = {
     maximumFractionDigits: 3,
     roundingMode: "halfEven",
-  })
+  } as const
+  const fmt = new Intl.NumberFormat(lang, rounding)
+  const percent = new Intl.NumberFormat(lang, { ...rounding, style: "percent" })
   function format(n: Decimal) {
     return n.gt(0) && n.lt("0.001")
       ? "< " + fmt.format(0.001)
       : fmt.format(n.toString() as `${number}`)
   }
   function share(n: Decimal, other: Decimal) {
-    return other.gt(0) && other.lt("0.001")
-      ? "> " + fmt.format(99.999) + "%"
-      : format(n) + "%"
+    if (n.gt(0) && n.lt("0.001")) return "< " + percent.format(0.00001)
+    if (other.gt(0) && other.lt("0.001")) return "> " + percent.format(0.99999)
+    return percent.format(n.div(100).toString() as `${number}`)
   }
   const volumeUnit = units[unit]
   const rows: [string, string][] = []
