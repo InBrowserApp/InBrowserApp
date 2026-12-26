@@ -129,3 +129,11 @@ it("keeps the first line among identical rules of the same priority", () => {
     { rule: { line: 2 } }
   )
 })
+
+it("compares equivalent literal spellings at the same priority", () => {
+  for (const allow of ["/x$a", "/x$ab"]) {
+    const lines = ["Disallow: /x%24a", "Allow: " + allow]
+    for (const rules of [lines, lines.slice().reverse()])
+      expect(decide(rules.join("\n"), "/x$ab").rule?.allow).toBe(true)
+  }
+})

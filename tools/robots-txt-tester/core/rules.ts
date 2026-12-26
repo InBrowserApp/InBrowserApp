@@ -2,7 +2,13 @@ export const maxBytes = 500 * 1024
 const encoder = new TextEncoder()
 const token = /^(?:[a-z0-9_-]+|\*)$/i
 
-type Rule = { line: number; allow: boolean; pattern: string; text: string }
+type Rule = {
+  line: number
+  allow: boolean
+  pattern: string
+  priority: number
+  text: string
+}
 type Group = { agents: Set<string>; rules: Rule[] }
 
 // Decode only unreserved ASCII. Encoded slashes and wildcard characters stay literal.
@@ -51,10 +57,12 @@ export function parseRules(source: string) {
         ignored ??= index + 1
         continue
       }
+      const pattern = normalize(value)
       group.rules.push({
         line: index + 1,
         allow: field === "allow",
-        pattern: normalize(value),
+        pattern,
+        priority: literal(pattern).length,
         text,
       })
     }
@@ -122,8 +130,8 @@ export function testUrl(
     for (const r of g.rules) {
       const wins =
         !rule ||
-        r.pattern.length > rule.pattern.length ||
-        (r.pattern.length === rule.pattern.length && r.allow && !rule.allow)
+        r.priority > rule.priority ||
+        (r.priority === rule.priority && r.allow && !rule.allow)
       if (wins && matches(target, r.pattern)) rule = r
     }
   }
