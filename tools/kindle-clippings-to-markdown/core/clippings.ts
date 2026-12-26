@@ -7,7 +7,16 @@ function literal(text: string) {
       // Backslashes inside GFM autolinks become part of the destination.
       .replace(
         /(?:https?:\/\/|www\.)[^\s<>\\[\]\x60]+|[\\*_\x60[\]<>#~|$&]/gi,
-        (token) => (token.length === 1 ? "\\" + token : token)
+        (token, offset: number) => {
+          if (token.length === 1) return "\\" + token
+          // An adjacent escaped tag would add its backslash to the link.
+          if (
+            /^https?:/i.test(token) &&
+            /[<>]/.test(text.charAt(offset + token.length))
+          )
+            return "<" + token + ">"
+          return token
+        }
       )
       .replace(/^([ \t]*)(\d{1,9})?([.)+=-])(?=\s|$|[-=])/gm, "$1$2\\$3")
   )

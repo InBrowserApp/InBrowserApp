@@ -121,8 +121,10 @@ test("blocks stale downloads on file errors and recovers the previous selection"
 
 test("leaves bare links intact and escapes underline headings and adjacent HTML", () => {
   const url = "https://example.org/a_b?x=1&y=2#top"
+  const plain = parse("A\n- Note\n\n" + url)!.books!
+  expect(markdown(plain, "").text).toContain("> " + url + "\n")
   const { books } = parse("A\n- Note\n\n" + url + "<div>\n==\nend\n--")!
   expect(markdown(books!, "").text).toBe(
-    "## A\n\n- Note\n\n> " + url + "\\<div\\>  \n> \\==  \n> end  \n> \\--\n"
+    "## A\n\n- Note\n\n> <" + url + ">\\<div\\>  \n> \\==  \n> end  \n> \\--\n"
   )
 })
