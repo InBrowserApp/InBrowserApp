@@ -1,0 +1,4 @@
+{
+  "name": "Doppler Effect Calculator",
+  "description": "Calculate the frequency a listener hears and the Doppler shift in Hz and percent. Set the speed and direction of the sound source and listener independently."
+}

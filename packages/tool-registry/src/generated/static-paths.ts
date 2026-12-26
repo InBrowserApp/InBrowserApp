@@ -32662,6 +32662,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "doppler-effect-calculator",
+    language: "ar",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "de",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "en",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "es",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "fr",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "he",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "hi",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "id",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "it",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "ja",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "ko",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "ms",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "nl",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "no",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "pl",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "pt",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "ru",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "sv",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "th",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "tr",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "vi",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "doppler-effect-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "download-time-calculator",
     language: "ar",
   },

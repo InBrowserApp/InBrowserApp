@@ -46338,6 +46338,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "doppler-effect-calculator",
+    category: "science",
+    secondaryCategories: ["audio"],
+    icon: "audio-lines",
+    tags: [
+      "Doppler effect",
+      "Doppler shift",
+      "sound waves",
+      "observed frequency",
+      "apparent frequency",
+      "moving source",
+      "moving observer",
+      "acoustics",
+      "siren",
+      "frequency shift",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تأثير دوبلر",
+        description:
+          "احسب التردد الذي يسمعه المستمع وانزياح دوبلر بالهرتز والنسبة المئوية، مع ضبط سرعة المصدر والمستمع واتجاههما.",
+      },
+      de: {
+        name: "Doppler-Effekt berechnen",
+        description:
+          "Berechne die gehörte Frequenz und die Doppler-Verschiebung in Hz und Prozent. Stelle Geschwindigkeit und Richtung von Schallquelle und hörender Person unabhängig ein.",
+      },
+      en: {
+        name: "Doppler Effect Calculator",
+        description:
+          "Calculate the frequency a listener hears and the Doppler shift in Hz and percent. Set the speed and direction of the sound source and listener independently.",
+      },
+      es: {
+        name: "Calculadora del efecto Doppler",
+        description:
+          "Calcula la frecuencia que oye un oyente y el desplazamiento Doppler en Hz y porcentaje. Ajusta por separado la velocidad y dirección de la fuente sonora y del oyente.",
+      },
+      fr: {
+        name: "Calculateur de l’effet Doppler",
+        description:
+          "Calculez la fréquence entendue et le décalage Doppler en Hz et en pourcentage. Réglez séparément la vitesse et la direction de la source sonore et de l’observateur.",
+      },
+      he: {
+        name: "מחשבון אפקט דופלר",
+        description:
+          "חשבו את התדר שהמאזין שומע ואת הסטת דופלר בהרץ ובאחוזים, לפי מהירות וכיוון המקור והמאזין.",
+      },
+      hi: {
+        name: "डॉप्लर प्रभाव कैलकुलेटर",
+        description:
+          "ध्वनि स्रोत और श्रोता की चाल व दिशा से सुनी गई आवृत्ति और डॉप्लर विस्थापन Hz तथा प्रतिशत में निकालें।",
+      },
+      id: {
+        name: "Kalkulator Efek Doppler",
+        description:
+          "Hitung frekuensi yang didengar dan pergeseran Doppler dalam Hz dan persen dari kecepatan serta arah sumber dan pendengar.",
+      },
+      it: {
+        name: "Calcolatore dell’effetto Doppler",
+        description:
+          "Calcola la frequenza udita e lo spostamento Doppler in Hz e percentuale. Imposta separatamente velocità e direzione della sorgente sonora e dell’ascoltatore.",
+      },
+      ja: {
+        name: "ドップラー効果計算機",
+        description:
+          "聞こえる周波数とドップラーシフトを Hz とパーセントで計算します。音源と観測者の速度と方向を個別に設定できます。",
+      },
+      ko: {
+        name: "도플러 효과 계산기",
+        description:
+          "청자가 듣는 주파수와 도플러 주파수 변화를 Hz와 백분율로 계산합니다. 음원과 청자의 속도와 방향을 각각 설정할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kesan Doppler",
+        description:
+          "Kira frekuensi didengar dan anjakan Doppler dalam Hz dan peratus daripada kelajuan serta arah sumber dan pendengar.",
+      },
+      nl: {
+        name: "Dopplereffect berekenen",
+        description:
+          "Bereken de gehoorde frequentie en dopplerverschuiving in Hz en procent. Stel snelheid en richting van geluidsbron en luisteraar afzonderlijk in.",
+      },
+      no: {
+        name: "Dopplereffekt-kalkulator",
+        description:
+          "Beregn frekvensen en lytter hører og dopplerforskyvningen i Hz og prosent. Angi hastighet og retning for lydkilde og lytter uavhengig av hverandre.",
+      },
+      pl: {
+        name: "Kalkulator efektu Dopplera",
+        description:
+          "Oblicz częstotliwość słyszaną przez słuchacza oraz przesunięcie Dopplera w Hz i procentach. Ustaw niezależnie prędkość i kierunek źródła dźwięku oraz słuchacza.",
+      },
+      pt: {
+        name: "Calculadora do efeito Doppler",
+        description:
+          "Calcule a frequência ouvida e o deslocamento Doppler em Hz e porcentagem. Defina separadamente a velocidade e a direção da fonte sonora e do ouvinte.",
+      },
+      ru: {
+        name: "Калькулятор эффекта Доплера",
+        description:
+          "Рассчитайте частоту, слышимую слушателем, и доплеровское смещение в Гц и процентах. Задайте скорость и направление источника звука и слушателя независимо.",
+      },
+      sv: {
+        name: "Dopplereffekt-kalkylator",
+        description:
+          "Beräkna frekvensen en lyssnare hör och dopplerförskjutningen i Hz och procent. Ange ljudkällans och lyssnarens hastighet och riktning separat.",
+      },
+      th: {
+        name: "เครื่องคำนวณปรากฏการณ์ด็อพเพลอร์",
+        description:
+          "คำนวณความถี่ที่ผู้ฟังได้ยินและการเลื่อนด็อพเพลอร์เป็นเฮิรตซ์และเปอร์เซ็นต์ กำหนดความเร็วและทิศทางของแหล่งเสียงและผู้ฟังแยกกันได้",
+      },
+      tr: {
+        name: "Doppler Etkisi Hesaplayıcı",
+        description:
+          "Dinleyicinin duyduğu frekansı ve Doppler kaymasını Hz ve yüzde olarak hesaplayın. Ses kaynağının ve dinleyicinin hızını ve yönünü ayrı ayrı belirleyin.",
+      },
+      vi: {
+        name: "Máy tính hiệu ứng Doppler",
+        description:
+          "Tính tần số người nghe nhận được và độ dịch Doppler theo Hz và phần trăm. Đặt tốc độ và hướng của nguồn âm và người nghe riêng biệt.",
+      },
+      "zh-CN": {
+        name: "多普勒效应计算器",
+        description:
+          "计算听者听到的频率及多普勒频移，结果以赫兹和百分比表示。可分别设置声源和听者的速度与方向。",
+      },
+      "zh-TW": {
+        name: "都卜勒效應計算機",
+        description:
+          "計算聽者聽到的頻率及都卜勒頻移，以赫茲和百分比呈現。可分別設定聲源與聽者的速度及方向。",
+      },
+    },
+  },
+  {
     slug: "download-time-calculator",
     category: "network",
     secondaryCategories: ["time"],

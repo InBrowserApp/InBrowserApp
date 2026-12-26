@@ -1778,6 +1778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "docx-to-txt-converter",
   },
   {
+    category: "science",
+    name: "Calcolatore dell’effetto Doppler",
+    slug: "doppler-effect-calculator",
+  },
+  {
     category: "network",
     name: "Calcolatore del tempo di download",
     slug: "download-time-calculator",
