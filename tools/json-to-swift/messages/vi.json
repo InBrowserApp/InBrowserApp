@@ -1,0 +1,20 @@
+{
+  "input": "Đầu vào JSON",
+  "paste": "Dán đối tượng hoặc mảng JSON",
+  "sample": "Dùng mẫu",
+  "clear": "Xóa",
+  "open": "Mở JSON",
+  "output": "Mã Swift",
+  "name": "Tên kiểu gốc",
+  "copy": "Sao chép mã",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "download": "Tải .swift",
+  "empty": "Dán JSON hoặc tải mẫu để tạo struct Swift.",
+  "invalid": "Kiểm tra cú pháp JSON và xóa các khóa trùng lặp hoặc tương đương Unicode. Dùng số nguyên trong phạm vi Int64 hoặc UInt64 và số thập phân trong phạm vi Double.",
+  "root": "Hãy dùng đối tượng hoặc mảng JSON.",
+  "badName": "Dùng tên không phải từ khóa dành riêng, bắt đầu bằng A–Z. Nhập tối đa 64 chữ cái ASCII, chữ số hoặc dấu gạch dưới.",
+  "limit": "Hãy dùng mẫu nhỏ hơn. Giới hạn gồm 1 MiB, 32 cấp, 2.000 trường và 200 struct.",
+  "read": "Không thể đọc tệp. Hãy thử tệp JSON khác.",
+  "unknown": "Kiểm tra các trường được đánh dấu JSONValue. Mẫu không đủ để xác định kiểu cụ thể an toàn."
+}

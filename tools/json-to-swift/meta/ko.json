@@ -1,0 +1,4 @@
+{
+  "name": "JSON을 Swift Codable로",
+  "description": "JSON 객체나 배열에서 Swift Codable 구조체를 생성합니다. CodingKeys로 키를 매핑하고 옵셔널 속성을 추론하여 코드를 복사하거나 .swift 파일로 다운로드합니다."
+}

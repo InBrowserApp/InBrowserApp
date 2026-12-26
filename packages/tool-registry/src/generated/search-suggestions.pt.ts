@@ -3284,6 +3284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON para Swift Codable",
+    slug: "json-to-swift",
+  },
+  {
+    category: "json",
     name: "Conversor JSON → TOML",
     slug: "json-to-toml-converter",
   },

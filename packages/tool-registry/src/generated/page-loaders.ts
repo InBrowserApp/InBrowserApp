@@ -820,6 +820,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "json-to-rust": () => import("@tool/json-to-rust/page"),
   "json-to-sql-insert-converter": () =>
     import("@tool/json-to-sql-insert-converter/page"),
+  "json-to-swift": () => import("@tool/json-to-swift/page"),
   "json-to-toml-converter": () => import("@tool/json-to-toml-converter/page"),
   "json-to-typescript-zod": () => import("@tool/json-to-typescript-zod/page"),
   "json-to-xml-converter": () => import("@tool/json-to-xml-converter/page"),

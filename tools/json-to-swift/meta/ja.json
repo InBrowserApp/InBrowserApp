@@ -1,0 +1,4 @@
+{
+  "name": "JSONからSwift Codableへ",
+  "description": "JSONオブジェクトまたは配列からSwiftのCodable構造体を生成します。CodingKeysでキーを対応付け、オプショナルなプロパティを推定し、コードのコピーや.swiftファイルのダウンロードができます。"
+}

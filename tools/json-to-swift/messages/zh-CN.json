@@ -1,0 +1,20 @@
+{
+  "input": "JSON 输入",
+  "paste": "粘贴 JSON 对象或数组",
+  "sample": "使用示例",
+  "clear": "清除",
+  "open": "打开 JSON",
+  "output": "Swift 代码",
+  "name": "根类型名称",
+  "copy": "复制代码",
+  "copied": "已复制",
+  "failed": "复制失败",
+  "download": "下载 .swift",
+  "empty": "粘贴 JSON 或加载示例以生成 Swift 结构体。",
+  "invalid": "检查 JSON 语法，并删除重复或 Unicode 等价的键。整数须在 Int64 或 UInt64 范围内，小数须在 Double 范围内。",
+  "root": "请使用 JSON 对象或数组。",
+  "badName": "使用以 A–Z 开头且非保留字的名称，最多输入 64 个 ASCII 字母、数字或下划线。",
+  "limit": "请使用较小的示例。限制包括 1 MiB、32 层、2,000 个字段和 200 个结构体。",
+  "read": "无法读取文件，请尝试其他 JSON 文件。",
+  "unknown": "请检查标记为 JSONValue 的字段。示例不足以确定安全的具体类型。"
+}

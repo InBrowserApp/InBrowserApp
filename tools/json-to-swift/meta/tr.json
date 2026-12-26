@@ -1,0 +1,4 @@
+{
+  "name": "JSON’dan Swift Codable’a",
+  "description": "Bir JSON nesnesinden veya dizisinden Swift Codable yapıları oluşturun. CodingKeys ile anahtarları eşleyin, isteğe bağlı özellikleri çıkarın ve kodu kopyalayın veya .swift dosyası indirin."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "JSON से Swift Codable",
+  "description": "JSON ऑब्जेक्ट या ऐरे से Swift Codable स्ट्रक्चर बनाएँ। CodingKeys से कुंजियाँ मैप करें, वैकल्पिक प्रॉपर्टी का अनुमान लगाएँ और कोड कॉपी करें या .swift फ़ाइल डाउनलोड करें।"
+}

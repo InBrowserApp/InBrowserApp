@@ -1,0 +1,20 @@
+{
+  "input": "JSON girdisi",
+  "paste": "Bir JSON nesnesi veya dizisi yapıştırın",
+  "sample": "Örneği kullan",
+  "clear": "Temizle",
+  "open": "JSON aç",
+  "output": "Swift kodu",
+  "name": "Kök tür adı",
+  "copy": "Kodu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "download": ".swift indir",
+  "empty": "Swift yapıları oluşturmak için JSON yapıştırın veya örneği yükleyin.",
+  "invalid": "JSON söz dizimini kontrol edin ve yinelenen veya Unicode açısından eşdeğer anahtarları kaldırın. Int64 veya UInt64 aralığında tam sayılar ve Double aralığında ondalık sayılar kullanın.",
+  "root": "Bir JSON nesnesi veya dizisi kullanın.",
+  "badName": "A–Z ile başlayan, ayrılmış olmayan bir ad kullanın. En fazla 64 ASCII harfi, rakam veya alt çizgi girin.",
+  "limit": "Daha küçük bir örnek kullanın. Sınırlar 1 MiB, 32 düzey, 2.000 alan ve 200 yapı içerir.",
+  "read": "Dosya okunamadı. Başka bir JSON dosyası deneyin.",
+  "unknown": "JSONValue olarak işaretlenen alanları inceleyin. Örnek, güvenli bir belirli tür belirlemek için yeterli değil."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "JSON إلى Swift Codable",
+  "description": "أنشئ هياكل Swift Codable من كائن JSON أو مصفوفة. طابق المفاتيح باستخدام CodingKeys واستنتج الخصائص الاختيارية وانسخ الشيفرة أو نزّل ملف ‎.swift."
+}

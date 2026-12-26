@@ -60354,6 +60354,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-to-swift",
+    language: "ar",
+  },
+  {
+    slug: "json-to-swift",
+    language: "de",
+  },
+  {
+    slug: "json-to-swift",
+    language: "en",
+  },
+  {
+    slug: "json-to-swift",
+    language: "es",
+  },
+  {
+    slug: "json-to-swift",
+    language: "fr",
+  },
+  {
+    slug: "json-to-swift",
+    language: "he",
+  },
+  {
+    slug: "json-to-swift",
+    language: "hi",
+  },
+  {
+    slug: "json-to-swift",
+    language: "id",
+  },
+  {
+    slug: "json-to-swift",
+    language: "it",
+  },
+  {
+    slug: "json-to-swift",
+    language: "ja",
+  },
+  {
+    slug: "json-to-swift",
+    language: "ko",
+  },
+  {
+    slug: "json-to-swift",
+    language: "ms",
+  },
+  {
+    slug: "json-to-swift",
+    language: "nl",
+  },
+  {
+    slug: "json-to-swift",
+    language: "no",
+  },
+  {
+    slug: "json-to-swift",
+    language: "pl",
+  },
+  {
+    slug: "json-to-swift",
+    language: "pt",
+  },
+  {
+    slug: "json-to-swift",
+    language: "ru",
+  },
+  {
+    slug: "json-to-swift",
+    language: "sv",
+  },
+  {
+    slug: "json-to-swift",
+    language: "th",
+  },
+  {
+    slug: "json-to-swift",
+    language: "tr",
+  },
+  {
+    slug: "json-to-swift",
+    language: "vi",
+  },
+  {
+    slug: "json-to-swift",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-to-swift",
+    language: "zh-TW",
+  },
+  {
     slug: "json-to-toml-converter",
     language: "ar",
   },

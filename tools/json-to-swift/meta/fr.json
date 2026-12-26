@@ -1,0 +1,4 @@
+{
+  "name": "JSON vers Swift Codable",
+  "description": "Générez des structures Swift Codable à partir d’un objet ou tableau JSON. Associez les clés avec CodingKeys, déduisez les propriétés facultatives et copiez le code ou téléchargez un fichier .swift."
+}

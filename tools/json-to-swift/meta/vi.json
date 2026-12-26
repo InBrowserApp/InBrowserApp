@@ -1,0 +1,4 @@
+{
+  "name": "JSON sang Swift Codable",
+  "description": "Tạo struct Swift Codable từ đối tượng hoặc mảng JSON. Ánh xạ khóa bằng CodingKeys, suy luận thuộc tính tùy chọn và sao chép mã hoặc tải tệp .swift."
+}
