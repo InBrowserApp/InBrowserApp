@@ -1,5 +1,10 @@
 import { DOMParser } from "@xmldom/xmldom"
-import { unzipSync } from "fflate"
+import {
+  Uint8ArrayReader,
+  ZipReader,
+  Uint8ArrayWriter,
+  type FileEntry,
+} from "@zip.js/zip.js"
 
 type XmlElement = NonNullable<
   ReturnType<DOMParser["parseFromString"]>["documentElement"]
@@ -148,23 +153,34 @@ function mainPart(relationships: Uint8Array) {
 
 const mib = 1024 * 1024
 
-// Only inflate the requested part, even when the document contains large media.
-function readPart(bytes: Uint8Array, path: string, mode: Mode) {
-  let count = 0
-  let found = false
-  const parts = unzipSync(bytes, {
-    filter({ name, originalSize, size, compression }) {
-      if (mode === "text" && ++count > 10000) throw new Error("resource")
-      if (name !== path) return false
-      if (found || (!compression && size !== originalSize))
-        throw new Error("invalid")
-      if (mode === "text" && originalSize > 16 * mib)
-        throw new Error("resource")
-      found = true
-      return true
-    },
+// Read only the relationships and the document body, checking both ZIP checksums.
+async function readDocument(bytes: Uint8Array, mode: Mode) {
+  const zip = new ZipReader(new Uint8ArrayReader(bytes), {
+    useWebWorkers: false,
   })
-  return found ? parts[path] : undefined
+  const entries = new Map<string, FileEntry>()
+  async function readPart(path: string) {
+    const entry = entries.get(path)
+    if (!entry) return
+    if (mode === "text" && entry.uncompressedSize > 16 * mib)
+      throw new Error("resource")
+    return entry.getData(new Uint8ArrayWriter(), { checkSignature: true })
+  }
+  try {
+    let count = 0
+    for await (const entry of zip.getEntriesGenerator()) {
+      if (mode === "text" && ++count > 10000) throw new Error("resource")
+      if (entry.directory) continue
+      if (entries.has(entry.filename)) throw new Error("invalid")
+      entries.set(entry.filename, entry)
+    }
+    const relationships = await readPart(relationshipsPart)
+    return await readPart(
+      relationships ? mainPart(relationships) : documentPart
+    )
+  } finally {
+    await zip.close()
+  }
 }
 
 export async function readDocx(file: File, mode: Mode) {
@@ -176,12 +192,7 @@ export async function readDocx(file: File, mode: Mode) {
     )
   )
     throw new Error("protected")
-  const relationships = readPart(bytes, relationshipsPart, mode)
-  const xml = readPart(
-    bytes,
-    relationships ? mainPart(relationships) : documentPart,
-    mode
-  )
+  const xml = await readDocument(bytes, mode)
   if (!xml) throw new Error("Missing DOCX document part")
 
   const document = parseXml(xml)
@@ -197,7 +208,10 @@ export async function readDocx(file: File, mode: Mode) {
     if (element.localName !== "p") continue
     text.push(separator, paragraphText(element, mode))
     const markProperties = wordChild(wordChild(element, "pPr"), "rPr")
-    separator = wordChild(markProperties, "del") ? "" : "\n"
+    separator =
+      wordChild(markProperties, "del") || wordChild(markProperties, "moveFrom")
+        ? ""
+        : "\n"
   }
   return text.join("")
 }

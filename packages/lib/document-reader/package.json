@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "fflate": "catalog:",
+    "@zip.js/zip.js": "catalog:",
     "@xmldom/xmldom": "catalog:"
   }
 }

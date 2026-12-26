@@ -102,3 +102,26 @@ test("exports ruby base text without prepending its phonetic guide", async () =>
   )
   expect(result.text).toBe("東京駅")
 })
+
+test("rejects a changed body even when the XML still parses", async () => {
+  const body = strToU8(
+    '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body><w:p><w:r><w:t>1000</w:t></w:r></w:p></w:body></w:document>'
+  )
+  const bytes = zipSync({ "word/document.xml": body }, { level: 0 })
+  const index = new TextDecoder("latin1").decode(bytes).indexOf("1000")
+  expect(index).toBeGreaterThan(0)
+  bytes[index] = "9".charCodeAt(0)
+  expect(
+    await convert(new File([bytes.slice().buffer], "changed.docx"))
+  ).toEqual({ error: "invalid" })
+})
+
+test("joins a moved paragraph mark at its source and keeps the destination break", async () => {
+  const result = await convert(
+    word(`
+    <w:p><w:pPr><w:rPr><w:moveFrom/></w:rPr></w:pPr><w:r><w:t>A</w:t></w:r></w:p>
+    <w:p><w:pPr><w:rPr><w:moveTo/></w:rPr></w:pPr><w:r><w:t>B</w:t></w:r></w:p>
+    <w:p><w:r><w:t>C</w:t></w:r></w:p>`)
+  )
+  expect(result.text).toBe("AB\nC")
+})

@@ -1823,6 +1823,9 @@ importers:
       '@xmldom/xmldom':
         specifier: 'catalog:'
         version: 0.9.12
+      '@zip.js/zip.js':
+        specifier: 'catalog:'
+        version: 2.25.0
       fflate:
         specifier: 'catalog:'
         version: 0.8.3
