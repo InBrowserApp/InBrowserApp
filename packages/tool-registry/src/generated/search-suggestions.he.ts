@@ -3219,6 +3219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "יצירת כל הצירופים מרשימות",
+    slug: "list-combination-generator",
+  },
+  {
+    category: "text",
     name: "כלי להשוואת רשימות",
     slug: "list-comparer",
   },

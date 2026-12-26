@@ -3219,6 +3219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Skapa alla kombinationer från listor",
+    slug: "list-combination-generator",
+  },
+  {
+    category: "text",
     name: "Listjämförare",
     slug: "list-comparer",
   },

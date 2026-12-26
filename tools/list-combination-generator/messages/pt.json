@@ -1,0 +1,20 @@
+{
+  "hint": "Digite um item por linha. Linhas em branco e itens repetidos na mesma lista são ignorados.",
+  "list": "Lista {n}",
+  "remove": "Remover lista {n}",
+  "add": "Adicionar lista",
+  "clear": "Limpar",
+  "example": "Testar exemplo",
+  "separator": "Separador de texto",
+  "none": "Sem separador",
+  "count": "Combinações",
+  "empty": "Insira pelo menos um item em cada lista para ver as combinações.",
+  "preview": "Prévia",
+  "first": "Exibindo as primeiras {n} linhas.",
+  "limit": "Reduza a quantidade ou o tamanho dos itens para copiar ou baixar. O limite é de {n} linhas ou 4 milhões de caracteres.",
+  "copyLimit": "Encurte o separador de texto para copiar todas as linhas. Você ainda pode baixar o CSV.",
+  "copy": "Copiar todas as linhas",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "download": "Baixar CSV"
+}

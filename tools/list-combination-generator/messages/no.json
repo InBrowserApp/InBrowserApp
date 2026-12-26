@@ -1,0 +1,20 @@
+{
+  "hint": "Skriv ett element per linje. Tomme linjer og duplikater i samme liste hoppes over.",
+  "list": "Liste {n}",
+  "remove": "Fjern liste {n}",
+  "add": "Legg til liste",
+  "clear": "Tøm",
+  "example": "Prøv et eksempel",
+  "separator": "Skilletegn i tekst",
+  "none": "Uten skilletegn",
+  "count": "Kombinasjoner",
+  "empty": "Skriv inn minst ett element i hver liste for å se kombinasjonene.",
+  "preview": "Forhåndsvisning",
+  "first": "Viser de første {n} radene.",
+  "limit": "Bruk færre eller kortere elementer for å kopiere eller laste ned. Grensen er {n} rader eller 4 millioner tegn.",
+  "copyLimit": "Forkort skilletegnet i tekst for å kopiere alle radene. Du kan fortsatt laste ned CSV-filen.",
+  "copy": "Kopier alle rader",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "download": "Last ned CSV"
+}

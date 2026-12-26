@@ -1,0 +1,20 @@
+{
+  "hint": "Ein Eintrag pro Zeile. Leerzeilen und doppelte Einträge innerhalb einer Liste werden übersprungen.",
+  "list": "Liste {n}",
+  "remove": "Liste {n} entfernen",
+  "add": "Liste hinzufügen",
+  "clear": "Leeren",
+  "example": "Beispiel ausprobieren",
+  "separator": "Trennzeichen im Text",
+  "none": "Kein Trennzeichen",
+  "count": "Kombinationen",
+  "empty": "Gib in jede Liste mindestens einen Eintrag ein, um Kombinationen zu sehen.",
+  "preview": "Vorschau",
+  "first": "Die ersten {n} Zeilen werden angezeigt.",
+  "limit": "Kürze die Einträge oder reduziere ihre Anzahl, um zu kopieren oder herunterzuladen. Maximal {n} Zeilen oder 4 Millionen Zeichen.",
+  "copyLimit": "Kürze das Trennzeichen im Text, um alle Zeilen zu kopieren. Du kannst die CSV weiterhin herunterladen.",
+  "copy": "Alle Zeilen kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "download": "CSV herunterladen"
+}

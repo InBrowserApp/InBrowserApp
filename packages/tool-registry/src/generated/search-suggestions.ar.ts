@@ -3219,6 +3219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "مولّد جميع التوليفات من قوائم",
+    slug: "list-combination-generator",
+  },
+  {
+    category: "text",
     name: "مقارن القوائم",
     slug: "list-comparer",
   },

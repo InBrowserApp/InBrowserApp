@@ -1,0 +1,20 @@
+{
+  "hint": "Masukkan satu item per baris. Baris kosong dan item duplikat dalam daftar yang sama akan dilewati.",
+  "list": "Daftar {n}",
+  "remove": "Hapus daftar {n}",
+  "add": "Tambah daftar",
+  "clear": "Kosongkan",
+  "example": "Coba contoh",
+  "separator": "Pemisah teks",
+  "none": "Tanpa pemisah",
+  "count": "Kombinasi",
+  "empty": "Masukkan setidaknya satu item di setiap daftar untuk melihat kombinasi.",
+  "preview": "Pratinjau",
+  "first": "Menampilkan {n} baris pertama.",
+  "limit": "Kurangi jumlah atau panjang item untuk menyalin atau mengunduh. Batasnya {n} baris atau 4 juta karakter.",
+  "copyLimit": "Persingkat pemisah teks sebelum menyalin. Anda masih dapat mengunduh CSV.",
+  "copy": "Salin semua baris",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Unduh CSV"
+}

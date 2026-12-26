@@ -1,0 +1,20 @@
+{
+  "hint": "Her satıra bir öğe girin. Boş satırlar ve aynı listedeki tekrarlar atlanır.",
+  "list": "Liste {n}",
+  "remove": "Liste {n} kaldır",
+  "add": "Liste ekle",
+  "clear": "Temizle",
+  "example": "Örneği dene",
+  "separator": "Metin ayırıcısı",
+  "none": "Ayırıcı yok",
+  "count": "Kombinasyonlar",
+  "empty": "Kombinasyonları görmek için her listeye en az bir öğe girin.",
+  "preview": "Önizleme",
+  "first": "İlk {n} satır gösteriliyor.",
+  "limit": "Kopyalamak veya indirmek için öğe sayısını azaltın ya da öğeleri kısaltın. Sınır {n} satır veya 4 milyon karakterdir.",
+  "copyLimit": "Tüm satırları kopyalamak için metin ayırıcısını kısaltın. CSV dosyasını indirmeye devam edebilirsiniz.",
+  "copy": "Tüm satırları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "download": "CSV indir"
+}

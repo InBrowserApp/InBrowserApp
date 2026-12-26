@@ -3219,6 +3219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Alle combinaties van lijsten maken",
+    slug: "list-combination-generator",
+  },
+  {
+    category: "text",
     name: "Lijstenvergelijker",
     slug: "list-comparer",
   },
