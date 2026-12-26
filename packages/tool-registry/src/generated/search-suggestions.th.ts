@@ -473,6 +473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณโอนยอดหนี้บัตรเครดิต",
+    slug: "balance-transfer-calculator",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณระยะห่างลูกกรง",
     slug: "baluster-spacing-calculator",

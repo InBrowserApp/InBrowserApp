@@ -473,6 +473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator przeniesienia zadłużenia karty kredytowej",
+    slug: "balance-transfer-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator rozstawu tralek",
     slug: "baluster-spacing-calculator",

@@ -473,6 +473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "finance",
+    name: "Máy tính chuyển dư nợ thẻ tín dụng",
+    slug: "balance-transfer-calculator",
+  },
+  {
     category: "math",
     name: "Máy tính khoảng cách song lan can",
     slug: "baluster-spacing-calculator",

@@ -473,6 +473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "finance",
+    name: "신용카드 잔액 이전 계산기",
+    slug: "balance-transfer-calculator",
+  },
+  {
     category: "math",
     name: "난간동자 간격 계산기",
     slug: "baluster-spacing-calculator",

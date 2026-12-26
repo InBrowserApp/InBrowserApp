@@ -473,6 +473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Transfer Saldo Kartu Kredit",
+    slug: "balance-transfer-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Jarak Baluster",
     slug: "baluster-spacing-calculator",

@@ -125,6 +125,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "azw3-to-pdf-converter": () => import("@tool/azw3-to-pdf-converter/page"),
   "bakers-percentage-calculator": () =>
     import("@tool/bakers-percentage-calculator/page"),
+  "balance-transfer-calculator": () =>
+    import("@tool/balance-transfer-calculator/page"),
   "baluster-spacing-calculator": () =>
     import("@tool/baluster-spacing-calculator/page"),
   "bar-chart-maker": () => import("@tool/bar-chart-maker/page"),

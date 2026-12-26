@@ -473,6 +473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "finance",
+    name: "Calculadora de transferencia de saldo",
+    slug: "balance-transfer-calculator",
+  },
+  {
     category: "math",
     name: "Calculadora de separación entre barrotes",
     slug: "baluster-spacing-calculator",

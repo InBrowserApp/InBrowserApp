@@ -473,6 +473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkylator för saldoöverföring",
+    slug: "balance-transfer-calculator",
+  },
+  {
     category: "math",
     name: "Beräkna avstånd mellan räckesspjälor",
     slug: "baluster-spacing-calculator",

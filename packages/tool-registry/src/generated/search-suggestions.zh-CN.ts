@@ -473,6 +473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "finance",
+    name: "信用卡余额转移计算器",
+    slug: "balance-transfer-calculator",
+  },
+  {
     category: "math",
     name: "栏杆竖杆间距计算器",
     slug: "baluster-spacing-calculator",
