@@ -1,10 +1,13 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
-import { afterEach, expect, test } from "vitest"
+import { afterEach, expect, test, vi } from "vitest"
 import Client from "./client"
 import { chart, dimensions, lookup, precision } from "./core/wire"
 import m from "./messages/en.json"
 
-afterEach(cleanup)
+afterEach(() => {
+  cleanup()
+  vi.unstubAllGlobals()
+})
 
 test("matches published AWG dimensions and round-trips the whole chart", () => {
   expect(chart).toHaveLength(44)
@@ -22,6 +25,11 @@ test("matches published AWG dimensions and round-trips the whole chart", () => {
     }
 })
 test("uses the smallest absolute difference in the input unit", () => {
+  // One wire can have different nearest neighbors by diameter and by area.
+  const diameter = 1.942
+  const area = (Math.PI * diameter ** 2) / 4
+  expect(lookup("mm", String(diameter), "en")).toMatchObject({ awg: "12" })
+  expect(lookup("area", String(area), "en")).toMatchObject({ awg: "13" })
   expect(lookup("area", "2,5", "de")).toMatchObject({ awg: "13" })
   expect(lookup("mm", "2.5", "en")).toMatchObject({ awg: "10" })
   expect(lookup("inch", "0.005", "en")).toMatchObject({ awg: "36" })
@@ -55,4 +63,23 @@ test("changes units using the match and removes stale results on invalid input",
   change("mm", "")
   change(m.from, "awg")
   screen.getByText("13 AWG")
+})
+
+test("copies the measurement separately from nominal dimensions and resets feedback", async () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Client lang="en" messages={m} />)
+  fireEvent.change(screen.getByLabelText(m.from), { target: { value: "area" } })
+  const field = screen.getByLabelText("mm²")
+  fireEvent.change(field, { target: { value: "2.5" } })
+  fireEvent.click(screen.getByText(m.copy))
+  await screen.findByText(m.copied)
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("2.5 mm²\nClosest wire size: 13 AWG")
+  )
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("Cross-sectional area (mm²): 2.624")
+  )
+  fireEvent.change(field, { target: { value: "2.51" } })
+  screen.getByText(m.copy)
 })

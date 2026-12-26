@@ -39,6 +39,15 @@ export default function AwgWireSizeConverter({
       : lookup(from, value, lang)
   const result = typeof match === "string" ? null : match
   const heading = from === "awg" ? m.size : m.nearest
+  const copy = result
+    ? [
+        ...(from === "awg"
+          ? []
+          : [`${m.from}: ${value.trim()} ${units[from]}`]),
+        `${heading}: ${result.awg} AWG`,
+        ...dimensions.map((k) => `${m[k]}: ${format(result[k])}`),
+      ].join("\n")
+    : ""
   const error = match === "invalid" || match === "range"
   return (
     <div className="grid gap-4 [overflow-wrap:anywhere]">
@@ -101,10 +110,8 @@ export default function AwgWireSizeConverter({
                 copiedLabel={m.copied}
                 failedLabel={m.failed}
                 className="h-auto min-h-10 max-w-full whitespace-normal"
-                value={[
-                  `${heading}: ${result.awg} AWG`,
-                  ...dimensions.map((k) => `${m[k]}: ${format(result[k])}`),
-                ].join("\n")}
+                key={copy}
+                value={copy}
               />
             )}
           </div>
@@ -160,7 +167,7 @@ export default function AwgWireSizeConverter({
         >
           <thead className="sticky top-0">
             <tr className="border-y bg-muted">
-              {["AWG", ...Object.values(units)].map((k) => (
+              {["AWG", ...dimensions.map((k) => units[k])].map((k) => (
                 <th key={k} scope="col" className="py-2">
                   {k}
                 </th>
