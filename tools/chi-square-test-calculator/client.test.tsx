@@ -63,6 +63,14 @@ test("distinguishes zero margins, incomplete rectangles and missing spreadsheet 
   ])
     expect(analyze("1 2\n" + line)).toEqual({ error: "invalid", row: 2 })
 })
+test("reports original input lines but counts only data rows toward the limit", () => {
+  expect(analyze("\r\n10 20\r\n  \r\n30 x")).toEqual({
+    error: "invalid",
+    row: 4,
+  })
+  expect(analyze("10 20\n\n\t")).toEqual({ error: "invalid", row: 3 })
+  expect(analyze("\n1 2\n".repeat(50))).toMatchObject({ total: 150, df: 49 })
+})
 test("bounds input text and output size", () => {
   for (const s of [
     "a".repeat(65537),
