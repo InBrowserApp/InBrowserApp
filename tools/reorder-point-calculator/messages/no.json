@@ -4,7 +4,7 @@
   "buffer": "Sikkerhetslager",
   "position": "Lagerposisjon",
   "optional": "Valgfritt",
-  "hint": "Bruk samme enhet overalt. La sikkerhetslager stå tomt for null.",
+  "hint": "Bruk samme enhet for etterspørsel og lagerbeholdning. La sikkerhetslager stå tomt for null.",
   "positionHint": "På lager + bestilt − restordrer",
   "positive": "Skriv inn et positivt tall med opptil 9 sifre før og 4 etter kommaet.",
   "stockError": "Skriv inn null eller et positivt heltall med opptil 18 sifre.",

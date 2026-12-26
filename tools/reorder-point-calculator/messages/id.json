@@ -4,7 +4,7 @@
   "buffer": "Stok pengaman",
   "position": "Posisi persediaan",
   "optional": "Opsional",
-  "hint": "Gunakan satuan yang sama untuk semua nilai. Kosongkan stok pengaman untuk nol.",
+  "hint": "Gunakan satuan yang sama untuk permintaan dan stok. Kosongkan stok pengaman untuk nol.",
   "positionHint": "Stok tersedia + pesanan pemasok − pesanan pelanggan yang belum terpenuhi",
   "positive": "Masukkan angka positif dengan maksimal 9 digit bilangan bulat dan 4 angka desimal.",
   "stockError": "Masukkan nol atau bilangan bulat positif dengan maksimal 18 digit.",

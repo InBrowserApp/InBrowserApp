@@ -4,7 +4,7 @@
   "buffer": "Scorta di sicurezza",
   "position": "Posizione di magazzino",
   "optional": "Facoltativo",
-  "hint": "Usa la stessa unità ovunque. Lascia vuota la scorta di sicurezza per indicare zero.",
+  "hint": "Usa la stessa unità per la domanda e le scorte. Lascia vuota la scorta di sicurezza per indicare zero.",
   "positionHint": "Disponibilità + ordini in arrivo − ordini clienti inevasi",
   "positive": "Inserisci un numero positivo con massimo 9 cifre intere e 4 decimali.",
   "stockError": "Inserisci zero o un intero positivo di massimo 18 cifre.",

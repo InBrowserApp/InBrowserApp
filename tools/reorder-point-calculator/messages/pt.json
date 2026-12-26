@@ -4,7 +4,7 @@
   "buffer": "Estoque de segurança",
   "position": "Posição de estoque",
   "optional": "Opcional",
-  "hint": "Use a mesma unidade em todos os campos. Deixe o estoque de segurança vazio para usar zero.",
+  "hint": "Use a mesma unidade para a demanda e o estoque. Deixe o estoque de segurança vazio para usar zero.",
   "positionHint": "Estoque disponível + pedidos de compra pendentes − pedidos de clientes pendentes",
   "positive": "Digite um número positivo com até 9 dígitos inteiros e 4 casas decimais.",
   "stockError": "Digite zero ou um inteiro positivo com até 18 dígitos.",

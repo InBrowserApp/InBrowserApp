@@ -15,7 +15,7 @@ export function calculate(inputs: Inputs, lang: string) {
     Record<keyof Inputs, "positive" | "stockError" | "positionError">
   > = {}
   function read(key: keyof Inputs) {
-    const rawInput = inputs[key]
+    const rawInput = inputs[key].replace(/[−－]/g, "-")
     const parsed = parseDecimalText(
       group.trim() ? rawInput : rawInput.replace(/[ \u00a0\u202f]/g, group),
       locale

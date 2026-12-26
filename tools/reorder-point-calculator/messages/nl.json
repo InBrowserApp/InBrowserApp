@@ -4,7 +4,7 @@
   "buffer": "Veiligheidsvoorraad",
   "position": "Voorraadpositie",
   "optional": "Optioneel",
-  "hint": "Gebruik overal dezelfde eenheid. Laat veiligheidsvoorraad leeg voor nul.",
+  "hint": "Gebruik dezelfde eenheid voor vraag en voorraad. Laat veiligheidsvoorraad leeg voor nul.",
   "positionHint": "Aanwezige voorraad + besteld − achterstallige klantorders",
   "positive": "Vul een positief getal in met maximaal 9 cijfers voor en 4 na de komma.",
   "stockError": "Vul nul of een positief geheel getal van maximaal 18 cijfers in.",

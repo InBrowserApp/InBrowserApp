@@ -4,7 +4,7 @@
   "buffer": "Safety stock",
   "position": "Inventory position",
   "optional": "Optional",
-  "hint": "Use the same unit throughout. Leave safety stock blank for zero.",
+  "hint": "Use the same unit for demand and stock, such as items or cases. Leave safety stock blank for zero.",
   "positionHint": "On hand + on order − backorders",
   "positive": "Enter a positive number with up to 9 whole digits and 4 decimal places.",
   "stockError": "Enter zero or a positive whole number with up to 18 digits.",

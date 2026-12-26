@@ -4,7 +4,7 @@
   "buffer": "Tồn kho an toàn",
   "position": "Vị thế tồn kho",
   "optional": "Không bắt buộc",
-  "hint": "Dùng cùng một đơn vị cho mọi giá trị. Để trống tồn kho an toàn nếu bằng 0.",
+  "hint": "Dùng cùng một đơn vị cho nhu cầu và lượng tồn kho. Để trống tồn kho an toàn nếu bằng 0.",
   "positionHint": "Tồn kho hiện có + hàng đã đặt − đơn hàng chưa giao",
   "positive": "Nhập số dương có tối đa 9 chữ số phần nguyên và 4 chữ số thập phân.",
   "stockError": "Nhập 0 hoặc số nguyên dương có tối đa 18 chữ số.",

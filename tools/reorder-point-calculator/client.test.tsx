@@ -20,6 +20,12 @@ test("rounds up once, reporting a gap only above the trigger", () => {
     position: "90",
     above: "7",
   })
+  expect(run({ position: "−7" }).result?.position).toBe("-7")
+  expect(run({ position: "－7" }).result?.position).toBe("-7")
+  expect(run({ position: "−٧" }, "ar").result).toEqual(
+    run({ position: "-7" }, "ar").result
+  )
+  expect(run({ buffer: "−7" }).errors.buffer).toBe("stockError")
   for (const position of ["83", "0", "-7"])
     expect(run({ position }).result).toMatchObject({
       position,

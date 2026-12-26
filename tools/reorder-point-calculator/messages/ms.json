@@ -4,7 +4,7 @@
   "buffer": "Stok keselamatan",
   "position": "Kedudukan inventori",
   "optional": "Pilihan",
-  "hint": "Gunakan unit yang sama untuk semua nilai. Biarkan stok keselamatan kosong untuk sifar.",
+  "hint": "Gunakan unit yang sama untuk permintaan dan stok. Biarkan stok keselamatan kosong untuk sifar.",
   "positionHint": "Stok tersedia + pesanan kepada pembekal − pesanan pelanggan tertunggak",
   "positive": "Masukkan nombor positif dengan maksimum 9 digit nombor bulat dan 4 tempat perpuluhan.",
   "stockError": "Masukkan sifar atau nombor bulat positif dengan maksimum 18 digit.",

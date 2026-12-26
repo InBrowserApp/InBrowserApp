@@ -4,7 +4,7 @@
   "buffer": "Emniyet stoku",
   "position": "Stok pozisyonu",
   "optional": "İsteğe bağlı",
-  "hint": "Her yerde aynı birimi kullanın. Emniyet stoku boşsa sıfır kabul edilir.",
+  "hint": "Talep ve stok miktarları için aynı birimi kullanın. Emniyet stoku boşsa sıfır kabul edilir.",
   "positionHint": "Eldeki + siparişteki − karşılanmamış müşteri siparişleri",
   "positive": "Tam kısmı en fazla 9, ondalık kısmı en fazla 4 basamaklı pozitif sayı girin.",
   "stockError": "Sıfır veya en fazla 18 basamaklı pozitif tam sayı girin.",

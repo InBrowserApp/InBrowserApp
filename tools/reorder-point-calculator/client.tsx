@@ -54,6 +54,7 @@ export default function ReorderPointCalculator({
         <Input
           id={id + key}
           autoComplete="off"
+          required={!optional}
           dir="ltr"
           className="h-11 md:text-base"
           inputMode={
