@@ -45,7 +45,15 @@ test("separates missing dimensions from invalid ones", () => {
   expect(calculate(partial, "en")).toEqual({
     invalid: { bore: false, stroke: true, cylinders: false },
   })
-  for (const cylinders of ["0", "1.2", "-3", "a", "1e3", "2".repeat(25)]) {
+  for (const cylinders of [
+    "0",
+    "1.2",
+    "4.0000000000000001",
+    "-3",
+    "a",
+    "1e3",
+    "2".repeat(25),
+  ]) {
     expect(calculate({ ...example, cylinders }, "en").result).toBeUndefined()
   }
 })
@@ -59,6 +67,9 @@ test("updates the example, copies the V8 results and resets", () => {
   render(<Client lang="en" messages={m} />)
   fireEvent.click(screen.getByText("in"))
   const fields = screen.getAllByRole("textbox")
+  fireEvent.click(screen.getByText("mm"))
+  expect((fields[0] as HTMLInputElement).value).toBe("86")
+  fireEvent.click(screen.getByText("in"))
   for (const [index, value] of ["4", "3.48", "8"].entries())
     fireEvent.change(fields[index]!, { target: { value } })
   fireEvent.click(screen.getByText(m.copy))
@@ -68,4 +79,22 @@ test("updates the example, copies the V8 results and resets", () => {
   expect(screen.queryByText(m.copy)).toBeNull()
   fireEvent.click(screen.getByText(m.reset))
   expect(screen.getByText("1,998.23 cc")).toBeTruthy()
+})
+test("accepts fullwidth engine specifications", () => {
+  expect(
+    calculate({ ...example, bore: mm("８６．０"), cylinders: "４．０" }, "ja")
+      .result
+  ).toEqual(calculate(example, "ja").result)
+})
+test("keeps numbers next to units when pasted into an RTL paragraph", () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Client lang="he" messages={m} />)
+  fireEvent.click(screen.getByText(m.copy))
+  expect(writeText).toHaveBeenCalledWith(
+    m.total +
+      "\n\u20661,998.23 cc · 1.9982 L · 121.94 in³\u2069\n" +
+      m.single +
+      " · \u2066499.56 cc\u2069"
+  )
 })

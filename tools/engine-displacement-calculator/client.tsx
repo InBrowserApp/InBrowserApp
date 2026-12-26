@@ -25,11 +25,13 @@ export default function EngineDisplacementCalculator({
   useEffect(() => setReady(true), [])
   const id = useId()
   const { invalid, result } = calculate(input, lang)
+  const isolate = (text: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + text + "\u2069" : text
   const copy = result
     ? [
         m.total,
-        [result.cc, result.liters, result.inches].join(" · "),
-        m.single + " · " + result.single,
+        isolate([result.cc, result.liters, result.inches].join(" · ")),
+        m.single + " · " + isolate(result.single),
       ].join("\n")
     : ""
   function field(key: "bore" | "stroke" | "cylinders") {
@@ -70,9 +72,9 @@ export default function EngineDisplacementCalculator({
             aria-invalid={invalid[key]}
             aria-describedby={invalid[key] ? errorId : undefined}
           />
-          {invalid[key] && (
+          {!count && invalid[key] && (
             <p role="alert" id={errorId} className="text-sm text-destructive">
-              {count ? m.countError : m.dimensionError}
+              {m.dimensionError}
             </p>
           )}
         </div>
@@ -107,7 +109,7 @@ export default function EngineDisplacementCalculator({
           {field("bore")}
           {field("stroke")}
         </div>
-        <div className="flex flex-wrap items-end gap-3">
+        <div className="flex flex-wrap items-end gap-x-3 gap-y-2">
           <div className="min-w-32 flex-1">{field("cylinders")}</div>
           <Button
             variant="outline"
@@ -120,6 +122,15 @@ export default function EngineDisplacementCalculator({
             <RotateCcw />
             {m.reset}
           </Button>
+          {invalid.cylinders && (
+            <p
+              role="alert"
+              id={id + "cylindersError"}
+              className="basis-full text-sm text-destructive"
+            >
+              {m.countError}
+            </p>
+          )}
         </div>
       </fieldset>
       <section className={panel} hidden={Object.values(invalid).some(Boolean)}>

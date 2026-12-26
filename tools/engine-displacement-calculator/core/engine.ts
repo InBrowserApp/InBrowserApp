@@ -14,16 +14,17 @@ export const example: Engine = {
 }
 const mm = { mm: 1, in: 25.4 }
 
-function read(raw: string, lang: string) {
-  const text = raw
-    .trim()
-    .replace(/[๐-๙]/g, (d) => String(d.charCodeAt(0) - 0xe50))
+function read(raw: string, lang: string, whole = false) {
+  const text = raw.trim().replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
   if (!text) return null
   if (text.length > 24 || /e/i.test(text)) return NaN
-  const parsed = parseDecimalText(text, lang, { allowGrouping: false })
-  return parsed.kind === "valid" && Number(parsed.value) > 0
-    ? Number(parsed.value)
-    : NaN
+  const parsed = parseDecimalText(text, lang === "th" ? "th-u-nu-thai" : lang, {
+    allowGrouping: false,
+  })
+  if (parsed.kind !== "valid" || (whole && /\.\d*[1-9]/.test(parsed.value)))
+    return NaN
+  const value = Number(parsed.value)
+  return value > 0 ? value : NaN
 }
 
 function millimeters(length: Length, lang: string) {
@@ -44,7 +45,7 @@ export function display(length: Length, unit: Unit, lang: string) {
 export function calculate(input: Engine, lang: string) {
   const bore = millimeters(input.bore, lang)
   const stroke = millimeters(input.stroke, lang)
-  const cylinders = read(input.cylinders, lang)
+  const cylinders = read(input.cylinders, lang, true)
   const invalid = {
     bore: Number.isNaN(bore),
     stroke: Number.isNaN(stroke),
