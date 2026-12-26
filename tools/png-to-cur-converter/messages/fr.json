@@ -1,0 +1,14 @@
+{
+  "choose": "Choisir un PNG",
+  "change": "Changer de PNG",
+  "drop": "ou déposez un PNG ici",
+  "loading": "Lecture de l’image…",
+  "error": "Impossible d’ouvrir cette image. Choisissez un PNG fixe de 32 MP maximum.",
+  "hotspot": "Point de clic",
+  "hint": "Sélectionnez le pixel où le clic doit se produire. Utilisez les curseurs X et Y pour un réglage précis.",
+  "size": "Taille du curseur",
+  "center": "Centrer le point de clic",
+  "test": "Déplacez votre souris ici pour essayer le curseur",
+  "actual": "Taille réelle",
+  "download": "Télécharger le CUR"
+}

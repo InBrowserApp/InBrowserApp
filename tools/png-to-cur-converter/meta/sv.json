@@ -1,0 +1,4 @@
+{
+  "name": "PNG till CUR-konverterare",
+  "description": "Skapa en muspekare för Windows från en PNG. Ange klickpunkten, förhandsgranska pekaren och ladda ner en .cur-fil. PNG-bildens transparens bevaras utan att bilden laddas upp."
+}

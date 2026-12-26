@@ -4569,6 +4569,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "המרת PNG ל-CUR",
+    slug: "png-to-cur-converter",
+  },
+  {
+    category: "image",
     name: "ממיר PNG ל-ICNS",
     slug: "png-to-icns-converter",
   },

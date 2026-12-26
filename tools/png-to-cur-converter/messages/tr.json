@@ -1,0 +1,14 @@
+{
+  "choose": "PNG seç",
+  "change": "PNG değiştir",
+  "drop": "veya bir PNG dosyasını buraya bırakın",
+  "loading": "Görsel okunuyor…",
+  "error": "Görsel açılamadı. En fazla 32 MP boyutunda, hareketsiz bir PNG seçin.",
+  "hotspot": "Tıklama noktası",
+  "hint": "Tıklamanın gerçekleşeceği pikseli seçin. Hassas ayar için X ve Y kaydırıcılarını kullanın.",
+  "size": "İmleç boyutu",
+  "center": "Tıklama noktasını ortala",
+  "test": "İmleci denemek için fareyi buraya taşıyın",
+  "actual": "Gerçek boyut",
+  "download": "CUR indir"
+}

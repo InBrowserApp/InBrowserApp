@@ -1,0 +1,14 @@
+{
+  "choose": "Wybierz PNG",
+  "change": "Zmień PNG",
+  "drop": "lub upuść tutaj plik PNG",
+  "loading": "Odczytywanie obrazu…",
+  "error": "Nie można otworzyć obrazu. Wybierz statyczny plik PNG o rozdzielczości do 32 MP.",
+  "hotspot": "Aktywny punkt",
+  "hint": "Wybierz piksel, w którym ma następować kliknięcie. Użyj suwaków X i Y, aby dokładnie ustawić punkt.",
+  "size": "Rozmiar kursora",
+  "center": "Wyśrodkuj aktywny punkt",
+  "test": "Przesuń tutaj mysz, aby wypróbować kursor",
+  "actual": "Rzeczywisty rozmiar",
+  "download": "Pobierz CUR"
+}

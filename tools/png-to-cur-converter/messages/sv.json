@@ -1,0 +1,14 @@
+{
+  "choose": "Välj PNG",
+  "change": "Byt PNG",
+  "drop": "eller släpp en PNG här",
+  "loading": "Läser bilden…",
+  "error": "Bilden kunde inte öppnas. Välj en stillbild i PNG-format på högst 32 MP.",
+  "hotspot": "Klickpunkt",
+  "hint": "Välj den pixel där klicket ska ske. Använd reglagen för X och Y för finjustering.",
+  "size": "Markörstorlek",
+  "center": "Centrera klickpunkten",
+  "test": "Flytta musen hit för att prova markören",
+  "actual": "Verklig storlek",
+  "download": "Ladda ner CUR"
+}

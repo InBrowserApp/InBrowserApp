@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de PNG a CUR",
+  "description": "Crea un puntero de ratón para Windows a partir de un PNG. Define el punto de clic, previsualiza el puntero y descarga un archivo .cur. Se conserva la transparencia del PNG sin subir la imagen."
+}

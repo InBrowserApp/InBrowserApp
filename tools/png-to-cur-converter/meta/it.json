@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da PNG a CUR",
+  "description": "Crea un puntatore del mouse per Windows da un PNG. Imposta il punto di clic, visualizza l’anteprima e scarica un file .cur. La trasparenza del PNG viene mantenuta senza caricare l’immagine."
+}

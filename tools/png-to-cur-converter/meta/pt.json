@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de PNG para CUR",
+  "description": "Crie um ponteiro de mouse para Windows a partir de um PNG. Defina o ponto de clique, visualize o ponteiro e baixe um arquivo .cur. A transparência do PNG é preservada sem enviar sua imagem."
+}

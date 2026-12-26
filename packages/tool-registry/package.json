@@ -920,6 +920,7 @@
     "@tool/ply-viewer": "workspace:*",
     "@tool/pmtiles-viewer": "workspace:*",
     "@tool/png-optimizer": "workspace:*",
+    "@tool/png-to-cur-converter": "workspace:*",
     "@tool/png-to-icns-converter": "workspace:*",
     "@tool/podcast-chapter-generator": "workspace:*",
     "@tool/polygon-area-perimeter-calculator": "workspace:*",

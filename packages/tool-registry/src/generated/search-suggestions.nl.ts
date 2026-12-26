@@ -4569,6 +4569,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "PNG naar CUR converter",
+    slug: "png-to-cur-converter",
+  },
+  {
+    category: "image",
     name: "PNG naar ICNS converteren",
     slug: "png-to-icns-converter",
   },

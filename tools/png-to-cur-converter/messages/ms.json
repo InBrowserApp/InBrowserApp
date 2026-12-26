@@ -1,0 +1,14 @@
+{
+  "choose": "Pilih PNG",
+  "change": "Tukar PNG",
+  "drop": "atau lepaskan PNG di sini",
+  "loading": "Membaca imej…",
+  "error": "Imej ini tidak dapat dibuka. Pilih PNG statik sehingga 32 MP.",
+  "hotspot": "Titik klik",
+  "hint": "Pilih piksel tempat klik akan berlaku. Gunakan peluncur X dan Y untuk pelarasan tepat.",
+  "size": "Saiz kursor",
+  "center": "Pusatkan titik klik",
+  "test": "Gerakkan tetikus ke sini untuk mencuba kursor",
+  "actual": "Saiz sebenar",
+  "download": "Muat turun CUR"
+}

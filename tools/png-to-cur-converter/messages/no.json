@@ -1,0 +1,14 @@
+{
+  "choose": "Velg PNG",
+  "change": "Bytt PNG",
+  "drop": "eller slipp en PNG her",
+  "loading": "Leser bildet…",
+  "error": "Kunne ikke åpne bildet. Velg et stillbilde i PNG-format på opptil 32 MP.",
+  "hotspot": "Klikkpunkt",
+  "hint": "Velg pikselen der klikket skal skje. Bruk glidebryterne for X og Y for nøyaktige justeringer.",
+  "size": "Markørstørrelse",
+  "center": "Sentrer klikkpunktet",
+  "test": "Flytt musen hit for å prøve markøren",
+  "actual": "Faktisk størrelse",
+  "download": "Last ned CUR"
+}
