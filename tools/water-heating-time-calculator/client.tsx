@@ -108,6 +108,7 @@ export default function WaterHeatingCalculator({
             <Input
               id={id + key}
               name={key}
+              required
               inputMode="decimal"
               autoComplete="off"
               className="h-11 min-w-0 tabular-nums md:text-base"

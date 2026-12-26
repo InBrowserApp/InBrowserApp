@@ -69,31 +69,19 @@ export function calculate(input: typeof example, lang: string) {
     } else if (key === "efficiency") {
       if (!(n > 0 && n <= 100)) errors[key] = "percent"
     } else if (!(n > 0)) errors[key] = "positive"
-    return n
+    return errors[key] ? undefined : n
   }
   const liters = get("volume"),
     start = get("start"),
     target = get("target"),
     watts = get("power"),
     percent = get("efficiency")
-  if (
-    start !== undefined &&
-    target !== undefined &&
-    !errors.start &&
-    !errors.target &&
-    target <= start
-  )
-    errors.target = "order"
-  if (
-    !liters ||
-    start === undefined ||
-    target === undefined ||
-    !watts ||
-    !percent ||
-    Object.keys(errors).length
-  )
-    return { errors }
-  const heat = 4.184 * liters * (target - start)
+  if (start === undefined || target === undefined) return { errors }
+  // A Fahrenheit conversion can put equal readings a few ulps apart.
+  const rise = target - start
+  if (rise <= 1e-12) errors.target = "order"
+  if (!liters || !watts || !percent || errors.target) return { errors }
+  const heat = 4.184 * liters * rise
   const joules = (heat * 1000) / (percent / 100)
   return {
     errors,

@@ -44,3 +44,11 @@ test("marks impossible entries and leaves blank values pending", () => {
   )
   expect(calculate(edit("power", "0"), "en").errors.power).toBe("positive")
 })
+test("equivalent temperatures cannot create a tiny positive heating time", () => {
+  const input = { ...edit("start", "23"), target: { text: "73.4", unit: "°F" } }
+  const equal = calculate(input, "en")
+  expect(equal.errors.target).toBe("order")
+  expect(equal.result).toBeUndefined()
+  input.target.text = "73.5"
+  expect(calculate(input, "en").result?.seconds).toBeGreaterThan(0)
+})
