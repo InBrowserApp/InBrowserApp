@@ -1,0 +1,22 @@
+{
+  "measurements": "Misure",
+  "unit": "Unità di lunghezza",
+  "track": "Larghezza del binario o bastone",
+  "drop": "Lunghezza finita",
+  "width": "Larghezza utile del tessuto",
+  "fullness": "Arricciatura",
+  "allowance": "Margine superiore e per orlo",
+  "repeat": "Ripetizione verticale del motivo",
+  "hint": "Usa la larghezza rimasta dopo orli laterali e cuciture di unione. Lascia vuota la ripetizione per tessuto a tinta unita.",
+  "positive": "Inserisci una lunghezza maggiore di zero.",
+  "negative": "Inserisci zero o una lunghezza positiva.",
+  "minimum": "Inserisci un fattore di arricciatura di almeno 1.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "total": "Lunghezza totale del tessuto",
+  "flat": "Larghezza distesa necessaria",
+  "pieces": "Teli interi da tagliare",
+  "cut": "Lunghezza di taglio per telo",
+  "missing": "Inserisci larghezza del binario, lunghezza finita, larghezza del tessuto e arricciatura.",
+  "note": "Per un binario, incluse entrambe le tende se in coppia. Aggiungi margine per restringimento e posizionamento del primo motivo."
+}

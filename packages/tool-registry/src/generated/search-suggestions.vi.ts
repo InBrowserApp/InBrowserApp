@@ -1493,6 +1493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "math",
+    name: "Công cụ tính vải may rèm",
+    slug: "curtain-fabric-calculator",
+  },
+  {
     category: "finance",
     name: "Công cụ tính tỷ lệ khách hàng rời bỏ",
     slug: "customer-churn-rate-calculator",

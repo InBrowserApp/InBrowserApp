@@ -1,0 +1,22 @@
+{
+  "measurements": "Wymiary",
+  "unit": "Jednostka długości",
+  "track": "Szerokość karnisza lub szyny",
+  "drop": "Długość gotowej zasłony",
+  "width": "Użytkowa szerokość tkaniny",
+  "fullness": "Marszczenie",
+  "allowance": "Zapas na górę i podłożenie",
+  "repeat": "Pionowy raport wzoru",
+  "hint": "Podaj szerokość po odjęciu bocznych podłożeń i szwów. Dla gładkiej tkaniny pozostaw raport pusty.",
+  "positive": "Wpisz długość większą od zera.",
+  "negative": "Wpisz zero lub dodatnią długość.",
+  "minimum": "Wpisz współczynnik marszczenia co najmniej 1.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "total": "Łączna długość tkaniny",
+  "flat": "Potrzebna szerokość przed marszczeniem",
+  "pieces": "Pełne bryty do wycięcia",
+  "cut": "Długość cięcia na bryt",
+  "missing": "Wpisz szerokość karnisza, długość gotową, szerokość tkaniny i marszczenie.",
+  "note": "Dla jednego karnisza, z obiema zasłonami w parze. Dodaj zapas na kurczenie i ustawienie pierwszego motywu."
+}

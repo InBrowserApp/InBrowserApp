@@ -1493,6 +1493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "math",
+    name: "Kalkulator Kain Gorden",
+    slug: "curtain-fabric-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator Tingkat Churn Pelanggan",
     slug: "customer-churn-rate-calculator",

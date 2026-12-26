@@ -1493,6 +1493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "math",
+    name: "Calculadora de tecido para cortinas",
+    slug: "curtain-fabric-calculator",
+  },
+  {
     category: "finance",
     name: "Calculadora de taxa de perda de clientes",
     slug: "customer-churn-rate-calculator",

@@ -1,0 +1,22 @@
+{
+  "measurements": "Medidas",
+  "unit": "Unidad de longitud",
+  "track": "Ancho del riel o barra",
+  "drop": "Largo terminado",
+  "width": "Ancho útil de la tela",
+  "fullness": "Frunce",
+  "allowance": "Margen superior y de dobladillo",
+  "repeat": "Repetición vertical del estampado",
+  "hint": "Usa el ancho restante tras dobladillos laterales y costuras de unión. Deja la repetición vacía para tela lisa.",
+  "positive": "Introduce una longitud mayor que cero.",
+  "negative": "Introduce cero o una longitud positiva.",
+  "minimum": "Introduce un factor de frunce de al menos 1.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "total": "Longitud total de tela",
+  "flat": "Ancho plano necesario",
+  "pieces": "Anchos completos que cortar",
+  "cut": "Largo de corte por ancho",
+  "missing": "Introduce el ancho del riel, largo terminado, ancho de tela y frunce.",
+  "note": "Para un riel, incluidas ambas cortinas si forman un par. Añade margen para encogimiento y colocación del primer motivo."
+}

@@ -305,6 +305,7 @@
     "@tool/cups-to-grams-converter": "workspace:*",
     "@tool/curl-converter": "workspace:*",
     "@tool/current-network-time": "workspace:*",
+    "@tool/curtain-fabric-calculator": "workspace:*",
     "@tool/customer-churn-rate-calculator": "workspace:*",
     "@tool/cut-list-optimizer": "workspace:*",
     "@tool/cycling-power-zone-calculator": "workspace:*",

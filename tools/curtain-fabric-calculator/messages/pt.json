@@ -1,0 +1,22 @@
+{
+  "measurements": "Medidas",
+  "unit": "Unidade de comprimento",
+  "track": "Largura do trilho ou varão",
+  "drop": "Comprimento final",
+  "width": "Largura útil do tecido",
+  "fullness": "Franzimento",
+  "allowance": "Margem superior e da bainha",
+  "repeat": "Repetição vertical da estampa",
+  "hint": "Use a largura restante após bainhas laterais e costuras de união. Deixe a repetição em branco para tecido liso.",
+  "positive": "Informe um comprimento maior que zero.",
+  "negative": "Informe zero ou um comprimento positivo.",
+  "minimum": "Informe um fator de franzimento de pelo menos 1.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "total": "Comprimento total de tecido",
+  "flat": "Largura plana necessária",
+  "pieces": "Larguras inteiras para cortar",
+  "cut": "Comprimento de corte por largura",
+  "missing": "Informe a largura do trilho, comprimento final, largura do tecido e franzimento.",
+  "note": "Para um trilho, incluindo as duas cortinas de um par. Acrescente margem para encolhimento e posicionamento do primeiro motivo."
+}
