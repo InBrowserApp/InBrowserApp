@@ -124,7 +124,6 @@ export default function RentAffordabilityCalculator({
           <ToolCopyButton
             value={copy}
             key={copy}
-            disabled={!ready || !result}
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}
