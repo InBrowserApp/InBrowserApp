@@ -6103,6 +6103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tournament-bracket-scheduler",
   },
   {
+    category: "science",
+    name: "Calcul du rapport de spires d’un transformateur",
+    slug: "transformer-turns-ratio-calculator",
+  },
+  {
     category: "image",
     name: "Rogner les bords transparents",
     slug: "transparent-image-trimmer",

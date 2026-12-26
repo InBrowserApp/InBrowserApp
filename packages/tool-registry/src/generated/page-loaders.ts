@@ -1544,6 +1544,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "touchstone-viewer": () => import("@tool/touchstone-viewer/page"),
   "tournament-bracket-scheduler": () =>
     import("@tool/tournament-bracket-scheduler/page"),
+  "transformer-turns-ratio-calculator": () =>
+    import("@tool/transformer-turns-ratio-calculator/page"),
   "transparent-image-trimmer": () =>
     import("@tool/transparent-image-trimmer/page"),
   "triangle-calculator": () => import("@tool/triangle-calculator/page"),

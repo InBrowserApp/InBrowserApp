@@ -6103,6 +6103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tournament-bracket-scheduler",
   },
   {
+    category: "science",
+    name: "Trafo-Rechner für Windungen und Spannung",
+    slug: "transformer-turns-ratio-calculator",
+  },
+  {
     category: "image",
     name: "Transparente Ränder entfernen",
     slug: "transparent-image-trimmer",

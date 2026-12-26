@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator przekładni transformatora",
+  "description": "Oblicz stosunek liczby zwojów uzwojenia pierwotnego do wtórnego na podstawie napięć przemiennych lub liczby zwojów. Oblicz napięcie lub liczbę zwojów uzwojenia wtórnego i sprawdź napięcie po zaokrągleniu liczby zwojów."
+}

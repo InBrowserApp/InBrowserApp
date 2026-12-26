@@ -6103,6 +6103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tournament-bracket-scheduler",
   },
   {
+    category: "science",
+    name: "变压器匝数比计算器",
+    slug: "transformer-turns-ratio-calculator",
+  },
+  {
     category: "image",
     name: "裁剪透明边缘",
     slug: "transparent-image-trimmer",

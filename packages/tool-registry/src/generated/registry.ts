@@ -163573,6 +163573,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "transformer-turns-ratio-calculator",
+    category: "science",
+    icon: "zap",
+    tags: [
+      "transformer turns ratio calculator",
+      "transformer voltage calculator",
+      "primary winding",
+      "secondary voltage",
+      "step up transformer",
+      "step down transformer",
+      "ideal transformer",
+      "AC voltage",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة لفات المحول",
+        description:
+          "احسب نسبة لفات الملف الابتدائي إلى الثانوي من جهود التيار المتردد أو عدد اللفات. احسب جهد الملف الثانوي أو عدد لفاته وتحقق من الجهد بعد التقريب إلى عدد صحيح من اللفات.",
+      },
+      de: {
+        name: "Trafo-Rechner für Windungen und Spannung",
+        description:
+          "Berechne das Übersetzungsverhältnis eines Transformators aus Wechselspannungen oder Windungszahlen. Prüfe die Sekundärspannung nach dem Runden auf ganze Windungen.",
+      },
+      en: {
+        name: "Transformer Turns Ratio Calculator",
+        description:
+          "Find the primary-to-secondary turns ratio from AC voltages or winding turns. Calculate secondary voltage or turns and check the voltage after rounding to whole turns.",
+      },
+      es: {
+        name: "Calculadora de relación de espiras",
+        description:
+          "Calcula la relación de espiras primario-secundario a partir de tensiones de CA o espiras. Calcula la tensión o las espiras secundarias y comprueba la tensión tras redondear a espiras enteras.",
+      },
+      fr: {
+        name: "Calcul du rapport de spires d’un transformateur",
+        description:
+          "Calculez le rapport primaire/secondaire à partir des tensions alternatives ou des nombres de spires. Estimez la tension secondaire après arrondi du nombre de spires.",
+      },
+      he: {
+        name: "מחשבון יחס ליפופים של שנאי",
+        description:
+          "חישוב יחס הליפופים בין הסליל הראשוני למשני לפי מתחי חילופין או מספר ליפופים. אפשר לחשב את המתח או מספר הליפופים בסליל המשני ולבדוק את המתח לאחר עיגול למספר שלם של ליפופים.",
+      },
+      hi: {
+        name: "ट्रांसफ़ॉर्मर टर्न्स रेशियो कैलकुलेटर",
+        description:
+          "AC वोल्टेज या वाइंडिंग के चक्करों से प्राथमिक और द्वितीयक का अनुपात निकालें और पूर्ण चक्करों पर वोल्टेज जाँचें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Lilitan Transformator",
+        description:
+          "Hitung rasio lilitan primer terhadap sekunder dari tegangan AC atau jumlah lilitan, serta tegangan dan jumlah lilitan sekunder.",
+      },
+      it: {
+        name: "Calcolatore del rapporto di spire",
+        description:
+          "Calcola il rapporto di spire primario-secondario da tensioni CA o spire. Calcola tensione o spire secondarie e verifica la tensione dopo l’arrotondamento a spire intere.",
+      },
+      ja: {
+        name: "変圧器の巻数比計算機",
+        description:
+          "交流電圧または巻数から一次対二次の巻数比を計算。二次電圧や巻数、整数巻に丸めた場合の電圧も確認できます。",
+      },
+      ko: {
+        name: "변압기 권수비 계산기",
+        description:
+          "교류 전압 또는 권선 수로 1차 대 2차 권수비를 계산하고 2차 전압과 권선 수를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Lilitan Transformer",
+        description:
+          "Kira nisbah lilitan primer kepada sekunder daripada voltan AC atau bilangan lilitan, serta voltan dan lilitan sekunder.",
+      },
+      nl: {
+        name: "Wikkelverhouding van een trafo",
+        description:
+          "Bereken de verhouding van primaire tot secundaire windingen uit wisselspanningen of windingen. Bereken secundaire spanning of windingen en controleer de spanning na afronding.",
+      },
+      no: {
+        name: "Transformator – vindinger og spenning",
+        description:
+          "Beregn forholdet mellom primær- og sekundærvindinger fra vekselspenninger eller vindingstall. Beregn sekundærspenning eller vindinger og sjekk spenningen etter avrunding.",
+      },
+      pl: {
+        name: "Kalkulator przekładni transformatora",
+        description:
+          "Oblicz stosunek liczby zwojów uzwojenia pierwotnego do wtórnego na podstawie napięć przemiennych lub liczby zwojów. Oblicz napięcie lub liczbę zwojów uzwojenia wtórnego i sprawdź napięcie po zaokrągleniu liczby zwojów.",
+      },
+      pt: {
+        name: "Calculadora de relação de espiras",
+        description:
+          "Calcule a relação de espiras do primário para o secundário a partir de tensões CA ou espiras. Calcule a tensão ou as espiras secundárias e confira a tensão após arredondar para espiras inteiras.",
+      },
+      ru: {
+        name: "Калькулятор коэффициента трансформации",
+        description:
+          "Рассчитайте отношение числа витков первичной и вторичной обмоток по напряжениям переменного тока или числу витков. Узнайте вторичное напряжение или число витков и проверьте напряжение после округления до целого числа витков.",
+      },
+      sv: {
+        name: "Transformator – varv och spänning",
+        description:
+          "Beräkna förhållandet mellan primär- och sekundärvarv från växelspänningar eller lindningsvarv. Beräkna sekundärspänning eller varv och kontrollera spänningen efter avrundning.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนรอบหม้อแปลง",
+        description:
+          "หาอัตราส่วนรอบปฐมภูมิต่อทุติยภูมิจากแรงดัน AC หรือจำนวนรอบ พร้อมคำนวณแรงดันทุติยภูมิและตรวจผลเมื่อปัดเป็นจำนวนรอบเต็ม",
+      },
+      tr: {
+        name: "Transformatör Sarım Oranı Hesaplayıcı",
+        description:
+          "AC gerilimlerden veya sargı sayılarından primer-sekonder sarım oranını, sekonder gerilimi ve tam sarımdaki gerilimi hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ số vòng dây máy biến áp",
+        description:
+          "Tính tỷ số vòng dây sơ cấp trên thứ cấp từ điện áp xoay chiều hoặc số vòng dây, cùng điện áp và số vòng thứ cấp.",
+      },
+      "zh-CN": {
+        name: "变压器匝数比计算器",
+        description:
+          "根据交流电压或绕组匝数计算变压器的初级与次级匝数比，求次级电压或匝数，并查看取整后的理想输出电压。",
+      },
+      "zh-TW": {
+        name: "變壓器匝數比計算機",
+        description:
+          "由交流電壓或繞組匝數計算一次側對二次側匝數比，並計算二次電壓、匝數及整數匝時的電壓。",
+      },
+    },
+    relatedGroups: ["analog-circuits"],
+    relatedTools: [
+      "ohms-law-calculator",
+      "voltage-divider-calculator",
+      "power-factor-calculator",
+    ],
+  },
+  {
     slug: "transparent-image-trimmer",
     category: "image",
     icon: "scissors",
@@ -345045,6 +345183,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "basketball-tactics-board",
       "football-tactics-board",
       "volleyball-rotation-diagram",
+    ],
+  },
+  "transformer-turns-ratio-calculator": {
+    slug: "transformer-turns-ratio-calculator",
+    category: "science",
+    icon: "zap",
+    tags: [
+      "transformer turns ratio calculator",
+      "transformer voltage calculator",
+      "primary winding",
+      "secondary voltage",
+      "step up transformer",
+      "step down transformer",
+      "ideal transformer",
+      "AC voltage",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة لفات المحول",
+        description:
+          "احسب نسبة لفات الملف الابتدائي إلى الثانوي من جهود التيار المتردد أو عدد اللفات. احسب جهد الملف الثانوي أو عدد لفاته وتحقق من الجهد بعد التقريب إلى عدد صحيح من اللفات.",
+      },
+      de: {
+        name: "Trafo-Rechner für Windungen und Spannung",
+        description:
+          "Berechne das Übersetzungsverhältnis eines Transformators aus Wechselspannungen oder Windungszahlen. Prüfe die Sekundärspannung nach dem Runden auf ganze Windungen.",
+      },
+      en: {
+        name: "Transformer Turns Ratio Calculator",
+        description:
+          "Find the primary-to-secondary turns ratio from AC voltages or winding turns. Calculate secondary voltage or turns and check the voltage after rounding to whole turns.",
+      },
+      es: {
+        name: "Calculadora de relación de espiras",
+        description:
+          "Calcula la relación de espiras primario-secundario a partir de tensiones de CA o espiras. Calcula la tensión o las espiras secundarias y comprueba la tensión tras redondear a espiras enteras.",
+      },
+      fr: {
+        name: "Calcul du rapport de spires d’un transformateur",
+        description:
+          "Calculez le rapport primaire/secondaire à partir des tensions alternatives ou des nombres de spires. Estimez la tension secondaire après arrondi du nombre de spires.",
+      },
+      he: {
+        name: "מחשבון יחס ליפופים של שנאי",
+        description:
+          "חישוב יחס הליפופים בין הסליל הראשוני למשני לפי מתחי חילופין או מספר ליפופים. אפשר לחשב את המתח או מספר הליפופים בסליל המשני ולבדוק את המתח לאחר עיגול למספר שלם של ליפופים.",
+      },
+      hi: {
+        name: "ट्रांसफ़ॉर्मर टर्न्स रेशियो कैलकुलेटर",
+        description:
+          "AC वोल्टेज या वाइंडिंग के चक्करों से प्राथमिक और द्वितीयक का अनुपात निकालें और पूर्ण चक्करों पर वोल्टेज जाँचें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Lilitan Transformator",
+        description:
+          "Hitung rasio lilitan primer terhadap sekunder dari tegangan AC atau jumlah lilitan, serta tegangan dan jumlah lilitan sekunder.",
+      },
+      it: {
+        name: "Calcolatore del rapporto di spire",
+        description:
+          "Calcola il rapporto di spire primario-secondario da tensioni CA o spire. Calcola tensione o spire secondarie e verifica la tensione dopo l’arrotondamento a spire intere.",
+      },
+      ja: {
+        name: "変圧器の巻数比計算機",
+        description:
+          "交流電圧または巻数から一次対二次の巻数比を計算。二次電圧や巻数、整数巻に丸めた場合の電圧も確認できます。",
+      },
+      ko: {
+        name: "변압기 권수비 계산기",
+        description:
+          "교류 전압 또는 권선 수로 1차 대 2차 권수비를 계산하고 2차 전압과 권선 수를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Lilitan Transformer",
+        description:
+          "Kira nisbah lilitan primer kepada sekunder daripada voltan AC atau bilangan lilitan, serta voltan dan lilitan sekunder.",
+      },
+      nl: {
+        name: "Wikkelverhouding van een trafo",
+        description:
+          "Bereken de verhouding van primaire tot secundaire windingen uit wisselspanningen of windingen. Bereken secundaire spanning of windingen en controleer de spanning na afronding.",
+      },
+      no: {
+        name: "Transformator – vindinger og spenning",
+        description:
+          "Beregn forholdet mellom primær- og sekundærvindinger fra vekselspenninger eller vindingstall. Beregn sekundærspenning eller vindinger og sjekk spenningen etter avrunding.",
+      },
+      pl: {
+        name: "Kalkulator przekładni transformatora",
+        description:
+          "Oblicz stosunek liczby zwojów uzwojenia pierwotnego do wtórnego na podstawie napięć przemiennych lub liczby zwojów. Oblicz napięcie lub liczbę zwojów uzwojenia wtórnego i sprawdź napięcie po zaokrągleniu liczby zwojów.",
+      },
+      pt: {
+        name: "Calculadora de relação de espiras",
+        description:
+          "Calcule a relação de espiras do primário para o secundário a partir de tensões CA ou espiras. Calcule a tensão ou as espiras secundárias e confira a tensão após arredondar para espiras inteiras.",
+      },
+      ru: {
+        name: "Калькулятор коэффициента трансформации",
+        description:
+          "Рассчитайте отношение числа витков первичной и вторичной обмоток по напряжениям переменного тока или числу витков. Узнайте вторичное напряжение или число витков и проверьте напряжение после округления до целого числа витков.",
+      },
+      sv: {
+        name: "Transformator – varv och spänning",
+        description:
+          "Beräkna förhållandet mellan primär- och sekundärvarv från växelspänningar eller lindningsvarv. Beräkna sekundärspänning eller varv och kontrollera spänningen efter avrundning.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนรอบหม้อแปลง",
+        description:
+          "หาอัตราส่วนรอบปฐมภูมิต่อทุติยภูมิจากแรงดัน AC หรือจำนวนรอบ พร้อมคำนวณแรงดันทุติยภูมิและตรวจผลเมื่อปัดเป็นจำนวนรอบเต็ม",
+      },
+      tr: {
+        name: "Transformatör Sarım Oranı Hesaplayıcı",
+        description:
+          "AC gerilimlerden veya sargı sayılarından primer-sekonder sarım oranını, sekonder gerilimi ve tam sarımdaki gerilimi hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ số vòng dây máy biến áp",
+        description:
+          "Tính tỷ số vòng dây sơ cấp trên thứ cấp từ điện áp xoay chiều hoặc số vòng dây, cùng điện áp và số vòng thứ cấp.",
+      },
+      "zh-CN": {
+        name: "变压器匝数比计算器",
+        description:
+          "根据交流电压或绕组匝数计算变压器的初级与次级匝数比，求次级电压或匝数，并查看取整后的理想输出电压。",
+      },
+      "zh-TW": {
+        name: "變壓器匝數比計算機",
+        description:
+          "由交流電壓或繞組匝數計算一次側對二次側匝數比，並計算二次電壓、匝數及整數匝時的電壓。",
+      },
+    },
+    relatedGroups: ["analog-circuits"],
+    relatedTools: [
+      "ohms-law-calculator",
+      "voltage-divider-calculator",
+      "power-factor-calculator",
     ],
   },
   "transparent-image-trimmer": {

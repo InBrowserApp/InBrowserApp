@@ -1,0 +1,4 @@
+{
+  "name": "Calcul du rapport de spires d’un transformateur",
+  "description": "Calculez le rapport primaire/secondaire à partir des tensions alternatives ou des nombres de spires. Estimez la tension secondaire après arrondi du nombre de spires."
+}
