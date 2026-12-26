@@ -2210,6 +2210,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "add-outline-to-image",
+    language: "ar",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "de",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "en",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "es",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "fr",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "he",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "hi",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "id",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "it",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "ja",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "ko",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "ms",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "nl",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "no",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "pl",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "pt",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "ru",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "sv",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "th",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "tr",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "vi",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "zh-CN",
+  },
+  {
+    slug: "add-outline-to-image",
+    language: "zh-TW",
+  },
+  {
     slug: "add-prefix-suffix",
     language: "ar",
   },

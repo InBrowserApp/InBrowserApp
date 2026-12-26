@@ -123,6 +123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-line-numbers",
   },
   {
+    category: "image",
+    name: "Tambah Garis Luar pada Imej",
+    slug: "add-outline-to-image",
+  },
+  {
     category: "text",
     name: "Tambah Awalan dan Akhiran pada Baris",
     slug: "add-prefix-suffix",

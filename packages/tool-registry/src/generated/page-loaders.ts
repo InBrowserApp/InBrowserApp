@@ -36,6 +36,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "add-border-to-image": () => import("@tool/add-border-to-image/page"),
   "add-grid-to-image": () => import("@tool/add-grid-to-image/page"),
   "add-line-numbers": () => import("@tool/add-line-numbers/page"),
+  "add-outline-to-image": () => import("@tool/add-outline-to-image/page"),
   "add-prefix-suffix": () => import("@tool/add-prefix-suffix/page"),
   "add-vignette-to-photo": () => import("@tool/add-vignette-to-photo/page"),
   "adler32-hash-text-or-file": () =>
