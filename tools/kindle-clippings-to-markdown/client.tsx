@@ -114,17 +114,14 @@ export default function KindleClippingsToMarkdown({
         </p>
         <Textarea
           id={id}
-          className="field-sizing-fixed h-72 font-mono text-base [tab-size:3] md:text-sm"
+          className="field-sizing-fixed h-72 font-mono"
           placeholder={placeholder}
           spellCheck={false}
           autoCorrect="off"
           autoCapitalize="none"
           dir="auto"
           readOnly={excerpt}
-          value={(excerpt ? source.slice(0, previewLimit) : source).replace(
-            /\r\n?/g,
-            "\n"
-          )}
+          value={excerpt ? source.slice(0, previewLimit) : source}
           onChange={(e) => edit(e.target.value)}
           aria-describedby={id + "hint"}
         />
@@ -189,24 +186,26 @@ export default function KindleClippingsToMarkdown({
         </div>
         {books && output && (
           <>
-            <div className="grid gap-1.5 text-sm">
-              <label htmlFor={id + "book"} className="font-medium">
-                {m.book}
-              </label>
-              <select
-                id={id + "book"}
-                className="h-11 w-full min-w-0 truncate rounded-md border bg-background px-3 text-base"
-                value={selected}
-                onChange={(e) => select(e.target.value)}
-              >
-                <option value="">{m.all}</option>
-                {Array.from(books.keys(), (title) => (
-                  <option key={title} value={title} dir="auto">
-                    {title}
-                  </option>
-                ))}
-              </select>
-            </div>
+            {books.size > 1 && (
+              <div className="grid gap-1.5 text-sm">
+                <label htmlFor={id + "book"} className="font-medium">
+                  {m.book}
+                </label>
+                <select
+                  id={id + "book"}
+                  className="h-11 w-full min-w-0 truncate rounded-md border bg-background px-3 text-base"
+                  value={selected}
+                  onChange={(e) => select(e.target.value)}
+                >
+                  <option value="">{m.all}</option>
+                  {Array.from(books.keys(), (title) => (
+                    <option key={title} value={title} dir="auto">
+                      {title}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            )}
             <dl
               className="flex flex-wrap gap-x-6 gap-y-1 text-sm"
               role="status"
@@ -227,7 +226,7 @@ export default function KindleClippingsToMarkdown({
           </>
         )}
         <Textarea
-          className="field-sizing-fixed h-72 font-mono text-base md:text-sm"
+          className="field-sizing-fixed h-72 font-mono"
           readOnly
           spellCheck={false}
           id={id + "out"}

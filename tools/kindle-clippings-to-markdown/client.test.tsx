@@ -76,6 +76,7 @@ test("selects a book, clears the editor and downloads beyond the preview", async
         ("bad" + separator).repeat(13) + highlight + "A".repeat(55000) + "End",
     },
   })
+  expect(screen.queryByRole("combobox")).toBeNull()
   screen.getByText(m.truncated)
   screen.getByText(m.excerpt)
   expect(screen.getByText(/#1, #2, #3/).textContent).toContain("…")
@@ -115,5 +116,13 @@ test("blocks stale downloads on file errors and recovers the previous selection"
     expect(
       (screen.getByLabelText(m.preview) as HTMLTextAreaElement).value
     ).toContain("潮汐")
+  )
+})
+
+test("leaves bare links intact and escapes underline headings and adjacent HTML", () => {
+  const url = "https://example.org/a_b?x=1&y=2#top"
+  const { books } = parse("A\n- Note\n\n" + url + "<div>\n==\nend\n--")!
+  expect(markdown(books!, "").text).toBe(
+    "## A\n\n- Note\n\n> " + url + "\\<div\\>  \n> \\==  \n> end  \n> \\--\n"
   )
 })

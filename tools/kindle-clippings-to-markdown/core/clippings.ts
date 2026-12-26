@@ -2,9 +2,15 @@ export const limit = 5 * 1024 * 1024
 
 // Keep localized dates, locations and annotation types together as plain text.
 function literal(text: string) {
-  return text
-    .replace(/[\\*_\x60[\]<>#~|$&]/g, "\\$&")
-    .replace(/^([ \t]*)(\d{1,9})?([.)+=-])(?=\s|$|--|==)/gm, "$1$2\\$3")
+  return (
+    text
+      // Backslashes inside GFM autolinks become part of the destination.
+      .replace(
+        /(?:https?:\/\/|www\.)[^\s<>\\[\]\x60]+|[\\*_\x60[\]<>#~|$&]/gi,
+        (token) => (token.length === 1 ? "\\" + token : token)
+      )
+      .replace(/^([ \t]*)(\d{1,9})?([.)+=-])(?=\s|$|[-=])/gm, "$1$2\\$3")
+  )
 }
 
 export function parse(source: string) {
