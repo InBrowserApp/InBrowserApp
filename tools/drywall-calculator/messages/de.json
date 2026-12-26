@@ -4,7 +4,7 @@
   "length": "Raumlänge",
   "width": "Raumbreite",
   "height": "Wandhöhe",
-  "openings": "Türen und Fenster",
+  "openings": "Gesamtfläche der Türen und Fenster",
   "ceiling": "Decke einbeziehen",
   "sheet": "Gipsplatte",
   "sheetWidth": "Plattenbreite",

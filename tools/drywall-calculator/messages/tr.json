@@ -4,7 +4,7 @@
   "length": "Oda uzunluğu",
   "width": "Oda genişliği",
   "height": "Duvar yüksekliği",
-  "openings": "Kapı ve pencereler",
+  "openings": "Kapı ve pencerelerin toplam alanı",
   "ceiling": "Tavanı dahil et",
   "sheet": "Alçıpan levha",
   "sheetWidth": "Levha genişliği",

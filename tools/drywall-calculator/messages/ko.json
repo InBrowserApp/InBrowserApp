@@ -4,7 +4,7 @@
   "length": "방 길이",
   "width": "방 너비",
   "height": "벽 높이",
-  "openings": "문과 창문",
+  "openings": "문과 창문의 총면적",
   "ceiling": "천장 포함",
   "sheet": "석고보드",
   "sheetWidth": "보드 너비",
