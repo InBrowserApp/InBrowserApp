@@ -29,12 +29,12 @@ class TestWorker {
     act(() => this.onmessage({ data }))
   }
 }
-function setup() {
+function setup(filename = "test.xlsx") {
   vi.stubGlobal("Worker", TestWorker)
   const { container } = render(<Client lang="en" messages={m} />)
   return () =>
     fireEvent.change(container.querySelector("input[type=file]")!, {
-      target: { files: [new File([""], "test.xlsx")] },
+      target: { files: [new File([""], filename)] },
     })
 }
 afterEach(() => {
@@ -122,7 +122,7 @@ test("copies only matching destinations and clears the confirmation after filter
 test("keeps a single link directly copyable without duplicate bulk controls", async () => {
   const writeText = vi.fn()
   vi.stubGlobal("navigator", { clipboard: { writeText } })
-  const pick = setup()
+  const pick = setup("表".repeat(82) + ".xlsm")
   pick()
   TestWorker.latest.respond([
     {
@@ -139,5 +139,8 @@ test("keeps a single link directly copyable without duplicate bulk controls", as
     expect(writeText).toHaveBeenCalledWith("https://example.org")
   )
   click(m.download)
-  expect(downloadBlob).toHaveBeenCalledOnce()
+  expect(downloadBlob).toHaveBeenCalledExactlyOnceWith(
+    expect.any(Blob),
+    "表".repeat(78) + "-links.csv"
+  )
 })

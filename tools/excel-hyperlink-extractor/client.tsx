@@ -110,9 +110,9 @@ function List({
         [sheet, address, target, label].map(guard)
       ),
     ])
-    const filename = fitDownloadName(
-      (name.replace(/\.xls[xm]$/i, "") || "excel") + "-links.csv"
-    )
+    const suffix = "-links.csv"
+    const stem = name.replace(/\.xls[xm]$/i, "") || "excel"
+    const filename = fitDownloadName(stem, suffix.length) + suffix
     downloadBlob(
       new Blob(["\uFEFF", csv], { type: "text/csv;charset=utf-8" }),
       filename
