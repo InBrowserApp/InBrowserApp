@@ -6974,6 +6974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Yarn Calculator for Knitting & Crochet",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "Z-Score Calculator",
     slug: "z-score-calculator",
   },

@@ -6974,6 +6974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "뜨개실 소요량 계산기",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "Z 점수 계산기",
     slug: "z-score-calculator",
   },

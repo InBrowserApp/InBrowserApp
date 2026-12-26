@@ -6974,6 +6974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Örgü İpi Hesaplama",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "Z Skoru Hesaplama",
     slug: "z-score-calculator",
   },

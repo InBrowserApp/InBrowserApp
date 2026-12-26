@@ -6974,6 +6974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор расхода пряжи",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "Калькулятор Z-оценки",
     slug: "z-score-calculator",
   },

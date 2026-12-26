@@ -6974,6 +6974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Kebutuhan Benang Rajut",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Skor Z",
     slug: "z-score-calculator",
   },

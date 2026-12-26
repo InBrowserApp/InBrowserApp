@@ -6974,6 +6974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Garnrechner fürs Stricken und Häkeln",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "Z-Wert-Rechner",
     slug: "z-score-calculator",
   },

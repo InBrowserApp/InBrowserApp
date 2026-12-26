@@ -6974,6 +6974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "毛糸の必要量計算機",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "Zスコア計算機",
     slug: "z-score-calculator",
   },

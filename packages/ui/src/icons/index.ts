@@ -2,6 +2,7 @@ export {
   Activity,
   Bike,
   Sprout,
+  Spool,
   Dumbbell,
   Telescope,
   Crop,

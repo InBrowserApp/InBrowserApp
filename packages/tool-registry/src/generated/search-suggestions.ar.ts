@@ -6974,6 +6974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة كمية خيوط التريكو والكروشيه",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة الدرجة المعيارية Z",
     slug: "z-score-calculator",
   },

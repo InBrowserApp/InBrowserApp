@@ -6974,6 +6974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beräkna garnåtgång för stickning och virkning",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "Z-värdesräknare",
     slug: "z-score-calculator",
   },
