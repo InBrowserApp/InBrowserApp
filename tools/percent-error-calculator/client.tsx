@@ -42,15 +42,12 @@ export default function PercentErrorCalculator({
       : []
   const first = rows[0]
   const zero = result.kind === "valid" && result.zero
-  const copy =
-    result.kind === "valid" && first
-      ? [
-          [m.reference, ...labels],
-          ...rows.map((row) => [reference.trim(), ...row]),
-        ]
-          .map((row) => row.join("\t"))
-          .join("\n")
-      : ""
+  function copy() {
+    const ref = reference.trim()
+    return [[m.reference, ...labels], ...rows.map((row) => [ref, ...row])]
+      .map((row) => row.join("\t"))
+      .join("\n")
+  }
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
       <div className="grid min-w-0 gap-3 rounded-xl border bg-card p-4 sm:p-5">
@@ -122,7 +119,8 @@ export default function PercentErrorCalculator({
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="text-base font-medium">{m.percent}</h2>
           <ToolCopyButton
-            key={copy}
+            key={first ? reference + "\n" + readings : ""}
+            disabled={!first}
             value={copy}
             copyLabel={m.copy}
             copiedLabel={m.copied}
@@ -131,7 +129,13 @@ export default function PercentErrorCalculator({
           />
         </div>
         {rows.length > 1 ? (
-          <div className="max-h-96 overflow-auto">
+          <div
+            role="region"
+            aria-label={m.percent}
+            // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Keyboard users need to scroll long lists of readings.
+            tabIndex={0}
+            className="max-h-96 overflow-auto focus-visible:outline-2 focus-visible:outline-ring"
+          >
             <table className="w-full text-start text-sm max-sm:block">
               <thead className="sticky top-0 bg-muted max-sm:sr-only">
                 <tr>
@@ -191,7 +195,7 @@ export default function PercentErrorCalculator({
             </dl>
           </div>
         )}
-        {zero && (
+        {zero && first && (
           <p role="status" className="text-sm text-muted-foreground">
             {m.zero}
           </p>

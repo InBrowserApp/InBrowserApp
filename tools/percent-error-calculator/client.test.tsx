@@ -76,3 +76,11 @@ test("keeps absolute error at zero reference and removes stale results on errors
   edit(m.measured, "3")
   expect(screen.getByText("0%")).toBeTruthy()
 })
+
+test("bounds a reference before expanding it across a thousand trials", () => {
+  const readings = "1\n".repeat(1000)
+  expect(calculate("1." + "0".repeat(600000), readings, "en").kind).toBe(
+    "invalid"
+  )
+  expect(calculate("1", readings, "en").kind).toBe("valid")
+})
