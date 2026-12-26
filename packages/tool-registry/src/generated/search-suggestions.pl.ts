@@ -4053,6 +4053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "paint-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator paletowy",
+    slug: "pallet-calculator",
+  },
+  {
     category: "developer",
     name: "Przeglądarka Parquet",
     slug: "parquet-viewer",

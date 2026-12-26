@@ -4053,6 +4053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "paint-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณการจัดเรียงกล่องบนพาเลท",
+    slug: "pallet-calculator",
+  },
+  {
     category: "developer",
     name: "โปรแกรมดู Parquet",
     slug: "parquet-viewer",

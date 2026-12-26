@@ -1010,6 +1010,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/oven-temperature-converter/page"),
   "overtime-pay-calculator": () => import("@tool/overtime-pay-calculator/page"),
   "paint-calculator": () => import("@tool/paint-calculator/page"),
+  "pallet-calculator": () => import("@tool/pallet-calculator/page"),
   "parquet-viewer": () => import("@tool/parquet-viewer/page"),
   "password-strength-checker": () =>
     import("@tool/password-strength-checker/page"),

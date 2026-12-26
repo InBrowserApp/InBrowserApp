@@ -108268,6 +108268,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "pallet-calculator",
+    category: "math",
+    icon: "layers",
+    tags: [
+      "pallet calculator",
+      "boxes per pallet",
+      "cartons per layer",
+      "pallet loading",
+      "pallet pattern",
+      "palletization",
+      "pallet layout",
+      "freight",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تحميل الطبالي",
+        description:
+          "احسب عدد الصناديق التي تتسع لها الطبليّة. عاين ترتيب الطبقة وقارن الصفوف المدورة واحسب عدد الصناديق والطبالي اللازمة للشحنة.",
+      },
+      de: {
+        name: "Palettenrechner",
+        description:
+          "Berechnen Sie, wie viele Kartons auf eine Palette passen. Vergleichen Sie gedrehte Reihen und ermitteln Sie den Palettenbedarf.",
+      },
+      en: {
+        name: "Pallet Calculator",
+        description:
+          "Find how many boxes fit on a pallet. Preview the layer layout, compare rotated rows and calculate boxes per pallet and pallets needed for a shipment.",
+      },
+      es: {
+        name: "Calculadora de palés",
+        description:
+          "Calcula cuántas cajas caben en un palé, compara filas giradas y determina cuántos palés necesita tu envío.",
+      },
+      fr: {
+        name: "Calculateur de palettes",
+        description:
+          "Calculez le nombre de cartons par palette, comparez les rangées pivotées et estimez le nombre de palettes nécessaires.",
+      },
+      he: {
+        name: "מחשבון העמסת משטחים",
+        description:
+          "חשבו כמה ארגזים נכנסים למשטח. הציגו את סידור השכבה, השוו שורות מסובבות וחשבו את מספר הארגזים למשטח ואת מספר המשטחים למשלוח.",
+      },
+      hi: {
+        name: "पैलेट कैलकुलेटर",
+        description:
+          "जानें कि एक पैलेट पर कितने बॉक्स आ सकते हैं। परत का लेआउट देखें, घुमाई गई पंक्तियों की तुलना करें और प्रति पैलेट बॉक्स तथा शिपमेंट के लिए जरूरी पैलेट गिनें।",
+      },
+      id: {
+        name: "Kalkulator Palet",
+        description:
+          "Hitung jumlah kotak yang muat di palet. Lihat tata letak lapisan, bandingkan baris yang diputar, dan hitung kotak per palet serta kebutuhan palet untuk pengiriman.",
+      },
+      it: {
+        name: "Calcolatore pallet",
+        description:
+          "Calcola quante scatole entrano su un pallet, confronta le file ruotate e scopri quanti pallet servono.",
+      },
+      ja: {
+        name: "パレット積載計算機",
+        description:
+          "パレットに積める箱数を計算。各段の配置を確認し、箱の向きを変えた列を比較して、パレットあたりの箱数と必要枚数を求めます。",
+      },
+      ko: {
+        name: "팔레트 적재 계산기",
+        description:
+          "팔레트에 실을 수 있는 상자 수를 계산하세요. 층별 배치를 미리 보고 회전한 줄을 비교하여 팔레트당 상자 수와 필요한 팔레트 수를 구합니다.",
+      },
+      ms: {
+        name: "Kalkulator Palet",
+        description:
+          "Kira bilangan kotak yang muat di atas palet. Lihat susun atur lapisan, bandingkan baris yang diputar dan kira kotak bagi setiap palet serta palet yang diperlukan untuk penghantaran.",
+      },
+      nl: {
+        name: "Palletcalculator",
+        description:
+          "Bereken hoeveel dozen op een pallet passen, vergelijk gedraaide rijen en bepaal hoeveel pallets nodig zijn.",
+      },
+      no: {
+        name: "Pallekalkulator",
+        description:
+          "Beregn hvor mange esker som får plass på en pall, sammenlign dreide rader og finn antall paller som trengs.",
+      },
+      pl: {
+        name: "Kalkulator paletowy",
+        description:
+          "Sprawdź, ile kartonów zmieści się na palecie. Zobacz układ warstwy, porównaj obrócone rzędy i oblicz liczbę kartonów na palecie oraz palet potrzebnych do wysyłki.",
+      },
+      pt: {
+        name: "Calculadora de paletes",
+        description:
+          "Calcula quantas caixas cabem numa palete, compara filas rodadas e determina quantas paletes são necessárias.",
+      },
+      ru: {
+        name: "Калькулятор загрузки палет",
+        description:
+          "Узнайте, сколько коробок поместится на поддоне. Посмотрите схему слоя, сравните ряды с поворотом коробок и рассчитайте количество коробок на палете и палет для отправки.",
+      },
+      sv: {
+        name: "Pallkalkylator",
+        description:
+          "Beräkna hur många lådor som ryms på en pall, jämför vridna rader och se hur många pallar som behövs.",
+      },
+      th: {
+        name: "เครื่องคำนวณการจัดเรียงกล่องบนพาเลท",
+        description:
+          "คำนวณจำนวนกล่องที่วางบนพาเลทได้ ดูผังแต่ละชั้น เปรียบเทียบแถวที่หมุนกล่อง และหาจำนวนกล่องต่อพาเลทกับจำนวนพาเลทที่ต้องใช้",
+      },
+      tr: {
+        name: "Palet Hesaplayıcı",
+        description:
+          "Bir palete kaç kutu sığacağını bulun. Katman yerleşimini görüntüleyin, döndürülmüş sıraları karşılaştırın ve palet başına kutu sayısını ve sevkiyat için gereken palet sayısını hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính xếp pallet",
+        description:
+          "Tính số thùng có thể xếp trên pallet. Xem bố trí từng lớp, so sánh các hàng xoay và tính số thùng mỗi pallet cùng số pallet cần cho lô hàng.",
+      },
+      "zh-CN": {
+        name: "托盘装箱计算器",
+        description:
+          "计算一个托盘可装多少箱。预览每层布局、比较旋转排列，并计算每托盘箱数和运输所需托盘数。",
+      },
+      "zh-TW": {
+        name: "棧板裝箱計算機",
+        description:
+          "計算一個棧板可裝多少箱。預覽每層配置、比較旋轉排列，並計算每棧板箱數和運輸所需棧板數。",
+      },
+    },
+    relatedTools: [
+      "cbm-calculator",
+      "dimensional-weight-calculator",
+      "volume-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "parquet-viewer",
     category: "developer",
     icon: "table-2",
@@ -275769,6 +275907,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedTools: [
       "floor-plan-measurement",
       "tile-layout-planner",
+      "unit-converter",
+    ],
+  },
+  "pallet-calculator": {
+    slug: "pallet-calculator",
+    category: "math",
+    icon: "layers",
+    tags: [
+      "pallet calculator",
+      "boxes per pallet",
+      "cartons per layer",
+      "pallet loading",
+      "pallet pattern",
+      "palletization",
+      "pallet layout",
+      "freight",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تحميل الطبالي",
+        description:
+          "احسب عدد الصناديق التي تتسع لها الطبليّة. عاين ترتيب الطبقة وقارن الصفوف المدورة واحسب عدد الصناديق والطبالي اللازمة للشحنة.",
+      },
+      de: {
+        name: "Palettenrechner",
+        description:
+          "Berechnen Sie, wie viele Kartons auf eine Palette passen. Vergleichen Sie gedrehte Reihen und ermitteln Sie den Palettenbedarf.",
+      },
+      en: {
+        name: "Pallet Calculator",
+        description:
+          "Find how many boxes fit on a pallet. Preview the layer layout, compare rotated rows and calculate boxes per pallet and pallets needed for a shipment.",
+      },
+      es: {
+        name: "Calculadora de palés",
+        description:
+          "Calcula cuántas cajas caben en un palé, compara filas giradas y determina cuántos palés necesita tu envío.",
+      },
+      fr: {
+        name: "Calculateur de palettes",
+        description:
+          "Calculez le nombre de cartons par palette, comparez les rangées pivotées et estimez le nombre de palettes nécessaires.",
+      },
+      he: {
+        name: "מחשבון העמסת משטחים",
+        description:
+          "חשבו כמה ארגזים נכנסים למשטח. הציגו את סידור השכבה, השוו שורות מסובבות וחשבו את מספר הארגזים למשטח ואת מספר המשטחים למשלוח.",
+      },
+      hi: {
+        name: "पैलेट कैलकुलेटर",
+        description:
+          "जानें कि एक पैलेट पर कितने बॉक्स आ सकते हैं। परत का लेआउट देखें, घुमाई गई पंक्तियों की तुलना करें और प्रति पैलेट बॉक्स तथा शिपमेंट के लिए जरूरी पैलेट गिनें।",
+      },
+      id: {
+        name: "Kalkulator Palet",
+        description:
+          "Hitung jumlah kotak yang muat di palet. Lihat tata letak lapisan, bandingkan baris yang diputar, dan hitung kotak per palet serta kebutuhan palet untuk pengiriman.",
+      },
+      it: {
+        name: "Calcolatore pallet",
+        description:
+          "Calcola quante scatole entrano su un pallet, confronta le file ruotate e scopri quanti pallet servono.",
+      },
+      ja: {
+        name: "パレット積載計算機",
+        description:
+          "パレットに積める箱数を計算。各段の配置を確認し、箱の向きを変えた列を比較して、パレットあたりの箱数と必要枚数を求めます。",
+      },
+      ko: {
+        name: "팔레트 적재 계산기",
+        description:
+          "팔레트에 실을 수 있는 상자 수를 계산하세요. 층별 배치를 미리 보고 회전한 줄을 비교하여 팔레트당 상자 수와 필요한 팔레트 수를 구합니다.",
+      },
+      ms: {
+        name: "Kalkulator Palet",
+        description:
+          "Kira bilangan kotak yang muat di atas palet. Lihat susun atur lapisan, bandingkan baris yang diputar dan kira kotak bagi setiap palet serta palet yang diperlukan untuk penghantaran.",
+      },
+      nl: {
+        name: "Palletcalculator",
+        description:
+          "Bereken hoeveel dozen op een pallet passen, vergelijk gedraaide rijen en bepaal hoeveel pallets nodig zijn.",
+      },
+      no: {
+        name: "Pallekalkulator",
+        description:
+          "Beregn hvor mange esker som får plass på en pall, sammenlign dreide rader og finn antall paller som trengs.",
+      },
+      pl: {
+        name: "Kalkulator paletowy",
+        description:
+          "Sprawdź, ile kartonów zmieści się na palecie. Zobacz układ warstwy, porównaj obrócone rzędy i oblicz liczbę kartonów na palecie oraz palet potrzebnych do wysyłki.",
+      },
+      pt: {
+        name: "Calculadora de paletes",
+        description:
+          "Calcula quantas caixas cabem numa palete, compara filas rodadas e determina quantas paletes são necessárias.",
+      },
+      ru: {
+        name: "Калькулятор загрузки палет",
+        description:
+          "Узнайте, сколько коробок поместится на поддоне. Посмотрите схему слоя, сравните ряды с поворотом коробок и рассчитайте количество коробок на палете и палет для отправки.",
+      },
+      sv: {
+        name: "Pallkalkylator",
+        description:
+          "Beräkna hur många lådor som ryms på en pall, jämför vridna rader och se hur många pallar som behövs.",
+      },
+      th: {
+        name: "เครื่องคำนวณการจัดเรียงกล่องบนพาเลท",
+        description:
+          "คำนวณจำนวนกล่องที่วางบนพาเลทได้ ดูผังแต่ละชั้น เปรียบเทียบแถวที่หมุนกล่อง และหาจำนวนกล่องต่อพาเลทกับจำนวนพาเลทที่ต้องใช้",
+      },
+      tr: {
+        name: "Palet Hesaplayıcı",
+        description:
+          "Bir palete kaç kutu sığacağını bulun. Katman yerleşimini görüntüleyin, döndürülmüş sıraları karşılaştırın ve palet başına kutu sayısını ve sevkiyat için gereken palet sayısını hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính xếp pallet",
+        description:
+          "Tính số thùng có thể xếp trên pallet. Xem bố trí từng lớp, so sánh các hàng xoay và tính số thùng mỗi pallet cùng số pallet cần cho lô hàng.",
+      },
+      "zh-CN": {
+        name: "托盘装箱计算器",
+        description:
+          "计算一个托盘可装多少箱。预览每层布局、比较旋转排列，并计算每托盘箱数和运输所需托盘数。",
+      },
+      "zh-TW": {
+        name: "棧板裝箱計算機",
+        description:
+          "計算一個棧板可裝多少箱。預覽每層配置、比較旋轉排列，並計算每棧板箱數和運輸所需棧板數。",
+      },
+    },
+    relatedTools: [
+      "cbm-calculator",
+      "dimensional-weight-calculator",
+      "volume-calculator",
       "unit-converter",
     ],
   },
