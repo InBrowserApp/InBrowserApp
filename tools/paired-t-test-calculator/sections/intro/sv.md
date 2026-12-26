@@ -8,7 +8,7 @@ Klistra in två numeriska kolumner utan rubrik. Varje rad innehåller först vä
 
 I exemplet ändras det första resultatet från 68 till 72, en skillnad på +4. De åtta skillnaderna är 4, 2, −1, 5, 3, 1, 2 och 0. Den genomsnittliga ökningen är 2 poäng, med ett 95 % konfidensintervall på ungefär 0,33 till 3,67 poäng.
 
-Testet ger `t = 2.828` med 7 frihetsgrader och ett tvåsidigt p-värde på cirka 0,0255. Om kolumnerna byter plats ändras tecknen på medelskillnaden och t-värdet. Intervallet blir ungefär −3,67 till −0,33 och p-värdet är oförändrat.
+Testet ger `t = 2,828` med 7 frihetsgrader och ett tvåsidigt p-värde på cirka 0,0255. Om kolumnerna byter plats ändras tecknen på medelskillnaden och t-värdet. Intervallet blir ungefär −3,67 till −0,33 och p-värdet är oförändrat.
 
 ## Formel och tolkning
 

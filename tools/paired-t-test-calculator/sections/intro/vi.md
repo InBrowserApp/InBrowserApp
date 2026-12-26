@@ -6,9 +6,9 @@ Dán hai cột số không có tiêu đề. Mỗi dòng gồm giá trị trướ
 
 ## Ví dụ điểm trước và sau
 
-Trong ví dụ, điểm đầu tiên thay đổi từ 68 lên 72, chênh lệch +4. Tám chênh lệch là 4, 2, −1, 5, 3, 1, 2 và 0. Mức tăng trung bình là 2 điểm, với khoảng tin cậy 95% từ khoảng 0.33 đến 3.67 điểm.
+Trong ví dụ, điểm đầu tiên thay đổi từ 68 lên 72, chênh lệch +4. Tám chênh lệch là 4, 2, −1, 5, 3, 1, 2 và 0. Mức tăng trung bình là 2 điểm, với khoảng tin cậy 95% từ khoảng 0,33 đến 3,67 điểm.
 
-Kiểm định cho `t = 2.828` với 7 bậc tự do và giá trị p hai phía khoảng 0.0255. Đảo hai cột sẽ đổi dấu chênh lệch trung bình và thống kê t. Khoảng trở thành khoảng −3.67 đến −0.33 và giá trị p không đổi.
+Kiểm định cho `t = 2,828` với 7 bậc tự do và giá trị p hai phía khoảng 0,0255. Đảo hai cột sẽ đổi dấu chênh lệch trung bình và thống kê t. Khoảng trở thành khoảng −3,67 đến −0,33 và giá trị p không đổi.
 
 ## Công thức và diễn giải
 

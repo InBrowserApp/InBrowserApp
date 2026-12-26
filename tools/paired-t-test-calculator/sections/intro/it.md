@@ -8,7 +8,7 @@ Incolla due colonne numeriche senza intestazione. Ogni riga contiene prima il va
 
 Nell’esempio, il primo punteggio passa da 68 a 72, con una differenza di +4. Le otto differenze sono 4, 2, −1, 5, 3, 1, 2 e 0. L’aumento medio è di 2 punti, con un intervallo di confidenza al 95% da circa 0,33 a 3,67 punti.
 
-Il test dà `t = 2.828` con 7 gradi di libertà e un valore p bilaterale di circa 0,0255. Invertendo le colonne cambiano i segni della differenza media e della statistica t. L’intervallo diventa circa da −3,67 a −0,33 e il valore p rimane invariato.
+Il test dà `t = 2,828` con 7 gradi di libertà e un valore p bilaterale di circa 0,0255. Invertendo le colonne cambiano i segni della differenza media e della statistica t. L’intervallo diventa circa da −3,67 a −0,33 e il valore p rimane invariato.
 
 ## Formula e interpretazione
 

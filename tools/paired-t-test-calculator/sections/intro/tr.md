@@ -6,9 +6,9 @@ Başlık olmadan iki sayısal sütun yapıştırın. Her satırda önce değeri,
 
 ## Önce ve sonra puanları örneği
 
-Örnekte ilk puan 68'den 72'ye değişir; fark +4'tür. Sekiz fark 4, 2, −1, 5, 3, 1, 2 ve 0'dır. Ortalama artış 2 puandır; %95 güven aralığı yaklaşık 0.33 ile 3.67 puan arasındadır.
+Örnekte ilk puan 68'den 72'ye değişir; fark +4'tür. Sekiz fark 4, 2, −1, 5, 3, 1, 2 ve 0'dır. Ortalama artış 2 puandır; %95 güven aralığı yaklaşık 0,33 ile 3,67 puan arasındadır.
 
-Test sonucu 7 serbestlik derecesiyle `t = 2.828` ve yaklaşık 0.0255 iki yönlü p değeridir. Sütunların yerini değiştirmek ortalama farkın ve t istatistiğinin işaretlerini değiştirir. Aralık yaklaşık −3.67 ile −0.33 olur ve p değeri aynı kalır.
+Test sonucu 7 serbestlik derecesiyle `t = 2,828` ve yaklaşık 0,0255 iki yönlü p değeridir. Sütunların yerini değiştirmek ortalama farkın ve t istatistiğinin işaretlerini değiştirir. Aralık yaklaşık −3,67 ile −0,33 olur ve p değeri aynı kalır.
 
 ## Formül ve yorum
 

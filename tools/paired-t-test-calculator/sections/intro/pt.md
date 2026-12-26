@@ -8,7 +8,7 @@ Cole duas colunas numéricas sem cabeçalho. Cada linha contém primeiro o valor
 
 No exemplo, a primeira pontuação passa de 68 para 72, uma diferença de +4. As oito diferenças são 4, 2, −1, 5, 3, 1, 2 e 0. O aumento médio é de 2 pontos, com um intervalo de confiança de 95% de cerca de 0,33 a 3,67 pontos.
 
-O teste dá `t = 2.828` com 7 graus de liberdade e um valor p bilateral de cerca de 0,0255. Inverter as colunas altera os sinais da diferença média e da estatística t. O intervalo passa a ser de cerca de −3,67 a −0,33 e o valor p mantém-se igual.
+O teste dá `t = 2,828` com 7 graus de liberdade e um valor p bilateral de cerca de 0,0255. Inverter as colunas altera os sinais da diferença média e da estatística t. O intervalo passa a ser de cerca de −3,67 a −0,33 e o valor p mantém-se igual.
 
 ## Fórmula e interpretação
 

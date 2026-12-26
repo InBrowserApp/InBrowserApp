@@ -8,7 +8,7 @@ Lim inn to numeriske kolonner uten overskrift. Hver linje inneholder først før
 
 I eksemplet endres det første resultatet fra 68 til 72, en differanse på +4. De åtte differansene er 4, 2, −1, 5, 3, 1, 2 og 0. Den gjennomsnittlige økningen er 2 poeng, med et 95 % konfidensintervall på omtrent 0,33 til 3,67 poeng.
 
-Testen gir `t = 2.828` med 7 frihetsgrader og en tosidig p-verdi på omtrent 0,0255. Bytter du om kolonnene, endres fortegnene til gjennomsnittlig differanse og t-verdien. Intervallet blir omtrent −3,67 til −0,33, mens p-verdien er uendret.
+Testen gir `t = 2,828` med 7 frihetsgrader og en tosidig p-verdi på omtrent 0,0255. Bytter du om kolonnene, endres fortegnene til gjennomsnittlig differanse og t-verdien. Intervallet blir omtrent −3,67 til −0,33, mens p-verdien er uendret.
 
 ## Formel og tolkning
 

@@ -8,7 +8,7 @@ Plak twee numerieke kolommen zonder kopregel. Elke regel bevat eerst de waarde v
 
 In het voorbeeld verandert de eerste score van 68 naar 72, een verschil van +4. De acht verschillen zijn 4, 2, −1, 5, 3, 1, 2 en 0. De gemiddelde toename is 2 punten, met een 95%-betrouwbaarheidsinterval van ongeveer 0,33 tot 3,67 punten.
 
-De toets geeft `t = 2.828` met 7 vrijheidsgraden en een tweezijdige p-waarde van ongeveer 0,0255. Als je de kolommen omwisselt, veranderen de tekens van het gemiddelde verschil en de t-waarde. Het interval wordt ongeveer −3,67 tot −0,33 en de p-waarde blijft gelijk.
+De toets geeft `t = 2,828` met 7 vrijheidsgraden en een tweezijdige p-waarde van ongeveer 0,0255. Als je de kolommen omwisselt, veranderen de tekens van het gemiddelde verschil en de t-waarde. Het interval wordt ongeveer −3,67 tot −0,33 en de p-waarde blijft gelijk.
 
 ## Formule en interpretatie
 

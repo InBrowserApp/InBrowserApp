@@ -8,7 +8,7 @@ Füge zwei numerische Spalten ohne Überschrift ein. Jede Zeile enthält zuerst 
 
 Im Beispiel ändert sich der erste Wert von 68 auf 72, eine Differenz von +4. Die acht Differenzen sind 4, 2, −1, 5, 3, 1, 2 und 0. Die mittlere Zunahme beträgt 2 Punkte, mit einem 95-%-Konfidenzintervall von etwa 0,33 bis 3,67 Punkten.
 
-Der Test ergibt `t = 2.828` bei 7 Freiheitsgraden und einen zweiseitigen p-Wert von etwa 0,0255. Werden die Spalten vertauscht, ändern sich die Vorzeichen der mittleren Differenz und der t-Statistik. Das Intervall wird zu etwa −3,67 bis −0,33 und der p-Wert bleibt gleich.
+Der Test ergibt `t = 2,828` bei 7 Freiheitsgraden und einen zweiseitigen p-Wert von etwa 0,0255. Werden die Spalten vertauscht, ändern sich die Vorzeichen der mittleren Differenz und der t-Statistik. Das Intervall wird zu etwa −3,67 bis −0,33 und der p-Wert bleibt gleich.
 
 ## Formel und Interpretation
 

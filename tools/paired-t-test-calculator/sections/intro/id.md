@@ -6,9 +6,9 @@ Tempel dua kolom angka tanpa judul. Setiap baris berisi nilai sebelum diikuti ni
 
 ## Contoh nilai sebelum dan sesudah
 
-Dalam contoh, nilai pertama berubah dari 68 menjadi 72, dengan selisih +4. Delapan selisihnya adalah 4, 2, −1, 5, 3, 1, 2, dan 0. Kenaikan rata-ratanya 2 poin, dengan interval kepercayaan 95% sekitar 0.33 hingga 3.67 poin.
+Dalam contoh, nilai pertama berubah dari 68 menjadi 72, dengan selisih +4. Delapan selisihnya adalah 4, 2, −1, 5, 3, 1, 2, dan 0. Kenaikan rata-ratanya 2 poin, dengan interval kepercayaan 95% sekitar 0,33 hingga 3,67 poin.
 
-Hasil uji adalah `t = 2.828` dengan 7 derajat kebebasan dan nilai p dua sisi sekitar 0.0255. Membalik kolom mengubah tanda selisih rata-rata dan statistik t. Interval menjadi sekitar −3.67 hingga −0.33 dan nilai p tetap sama.
+Hasil uji adalah `t = 2,828` dengan 7 derajat kebebasan dan nilai p dua sisi sekitar 0,0255. Membalik kolom mengubah tanda selisih rata-rata dan statistik t. Interval menjadi sekitar −3,67 hingga −0,33 dan nilai p tetap sama.
 
 ## Rumus dan interpretasi
 

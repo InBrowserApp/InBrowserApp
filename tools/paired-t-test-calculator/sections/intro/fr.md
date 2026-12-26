@@ -8,7 +8,7 @@ Collez deux colonnes numériques sans en-tête. Chaque ligne contient la valeur 
 
 Dans l’exemple, le premier score passe de 68 à 72, soit une différence de +4. Les huit différences sont 4, 2, −1, 5, 3, 1, 2 et 0. L’augmentation moyenne est de 2 points, avec un intervalle de confiance à 95 % d’environ 0,33 à 3,67 points.
 
-Le test donne `t = 2.828` avec 7 degrés de liberté et une valeur p bilatérale d’environ 0,0255. Inverser les colonnes change le signe de la différence moyenne et de la statistique t. L’intervalle devient environ −3,67 à −0,33 et la valeur p reste identique.
+Le test donne `t = 2,828` avec 7 degrés de liberté et une valeur p bilatérale d’environ 0,0255. Inverser les colonnes change le signe de la différence moyenne et de la statistique t. L’intervalle devient environ −3,67 à −0,33 et la valeur p reste identique.
 
 ## Formule et interprétation
 

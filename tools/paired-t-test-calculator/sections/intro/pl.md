@@ -6,9 +6,9 @@ Wklej dwie kolumny liczb bez nagłówka. Każdy wiersz zawiera wartość przed, 
 
 ## Przykład wyników przed i po
 
-W przykładzie pierwszy wynik zmienia się z 68 na 72, a różnica wynosi +4. Osiem różnic to 4, 2, −1, 5, 3, 1, 2 i 0. Średni wzrost wynosi 2 punkty, a 95% przedział ufności około 0.33 do 3.67 punktu.
+W przykładzie pierwszy wynik zmienia się z 68 na 72, a różnica wynosi +4. Osiem różnic to 4, 2, −1, 5, 3, 1, 2 i 0. Średni wzrost wynosi 2 punkty, a 95% przedział ufności około 0,33 do 3,67 punktu.
 
-Test daje `t = 2.828` przy 7 stopniach swobody i dwustronnej wartości p około 0.0255. Zamiana kolumn zmienia znaki średniej różnicy i statystyki t. Przedział wynosi wtedy około −3.67 do −0.33, a wartość p pozostaje taka sama.
+Test daje `t = 2,828` przy 7 stopniach swobody i dwustronnej wartości p około 0,0255. Zamiana kolumn zmienia znaki średniej różnicy i statystyki t. Przedział wynosi wtedy około −3,67 do −0,33, a wartość p pozostaje taka sama.
 
 ## Wzór i interpretacja
 

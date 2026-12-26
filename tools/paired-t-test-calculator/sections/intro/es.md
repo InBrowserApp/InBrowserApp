@@ -8,7 +8,7 @@ Pega dos columnas numéricas sin encabezado. Cada fila contiene primero el valor
 
 En el ejemplo, la primera puntuación pasa de 68 a 72, una diferencia de +4. Las ocho diferencias son 4, 2, −1, 5, 3, 1, 2 y 0. El aumento medio es de 2 puntos, con un intervalo de confianza del 95 % de aproximadamente 0,33 a 3,67 puntos.
 
-La prueba da `t = 2.828` con 7 grados de libertad y un valor p bilateral de aproximadamente 0,0255. Al invertir las columnas cambian los signos de la diferencia media y del estadístico t. El intervalo pasa a ser aproximadamente de −3,67 a −0,33 y el valor p permanece igual.
+La prueba da `t = 2,828` con 7 grados de libertad y un valor p bilateral de aproximadamente 0,0255. Al invertir las columnas cambian los signos de la diferencia media y del estadístico t. El intervalo pasa a ser aproximadamente de −3,67 a −0,33 y el valor p permanece igual.
 
 ## Fórmula e interpretación
 

@@ -12,7 +12,6 @@ const delimiter = /[\t;；؛]/
 
 function read(cell: string, lang: string) {
   const raw = cell
-    .trim()
     .replace("−", "-")
     .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC"))
   if (/[eE]/.test(raw)) return null
@@ -27,15 +26,19 @@ export function analyze(text: string, lang: string) {
   let squares = new D(0)
   for (const [index, line] of text.split(/\r\n?|\n/).entries()) {
     // Do not collapse an empty spreadsheet cell into its neighbor.
-    const cells = delimiter.test(line)
-      ? line.split(delimiter)
-      : line.trim().split(/[ 　]+/)
-    if (cells.length === 1 && !cells[0]) continue
-    if (pairs === 5000 || cells.some((cell) => cell.trim().length > 32))
+    if (!line.trim() && !line.includes("\t")) continue
+    const cells = (
+      delimiter.test(line)
+        ? line.split(delimiter, 3)
+        : line.trim().split(/[ 　]+/, 3)
+    ).map((cell) => cell.trim())
+    if (pairs === 5000 || cells.some((cell) => cell.length > 32))
       return { error: "limit" } as const
+    const invalid = { error: "invalid", row: index + 1 } as const
+    if (cells.length !== 2) return invalid
     const before = read(cells[0]!, lang)
-    const after = cells.length === 2 && read(cells[1]!, lang)
-    if (!before || !after) return { error: "invalid", row: index + 1 } as const
+    const after = read(cells[1]!, lang)
+    if (!before || !after) return invalid
     const delta = after.minus(before)
     sum = sum.plus(delta)
     squares = squares.plus(delta.times(delta))

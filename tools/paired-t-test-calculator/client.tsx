@@ -27,7 +27,7 @@ export default function PairedTTestCalculator({
   const result = analyze(text, lang)
   const values = result.error ? null : formatResult(result, lang)
   const issue =
-    result.error && result.error !== "empty"
+    result.error && result.error !== "empty" && result.error !== "few"
       ? result.error === "invalid"
         ? m.invalid.replace("{row}", result.row.toLocaleString(lang))
         : m[result.error]
@@ -75,15 +75,13 @@ export default function PairedTTestCalculator({
           aria-invalid={!!issue}
           aria-describedby={id + "guide" + (issue ? " " + id + "error" : "")}
         />
-        {issue && (
-          <p
-            id={id + "error"}
-            aria-live="polite"
-            className="text-sm text-destructive"
-          >
-            {issue}
-          </p>
-        )}
+        <p
+          id={id + "error"}
+          aria-live="polite"
+          className="text-sm text-destructive empty:sr-only"
+        >
+          {issue}
+        </p>
       </div>
       <section className={panel}>
         <div className="flex flex-wrap items-center justify-between gap-2">
@@ -117,7 +115,7 @@ export default function PairedTTestCalculator({
             </dl>
           ) : (
             <p className="text-sm text-muted-foreground">
-              {issue ? "—" : m.empty}
+              {issue ? "—" : result.error === "few" ? m.few : m.empty}
             </p>
           )}
         </div>
