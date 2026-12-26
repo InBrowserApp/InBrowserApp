@@ -12,7 +12,7 @@ A shop uses 12,000 units per year. Each order costs 50 and storing one unit for 
 
 `Annual cost = (D / Q) × S + (Q / 2) × H`
 
-At **600 units per order**, 20 orders cost 1,000 per year and average stock of 300 units costs 900 to hold. The total is 1,900, compared with about 1,907.14 for 700 units. The calculator picks the cheaper quantity, choosing the smaller one on a tie. A blank pack size means whole units.
+At **600 units per order**, 20 orders cost 1,000 per year and average stock of 300 units costs 900 to hold. The total is 1,900, compared with about 1,907.14 for 700 units. The calculator picks the cheaper quantity, choosing the smaller one on a tie.
 
 ## When the model applies
 

@@ -13,9 +13,7 @@ function read(raw: string, lang: string, pack = false) {
   const text = raw.trim().replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
   if (!text) return pack ? new D(1) : undefined
   if (text.length > 20 || /e/i.test(text)) return null
-  const parsed = parseDecimalText(text, lang === "th" ? "th-u-nu-thai" : lang, {
-    allowGrouping: false,
-  })
+  const parsed = parseDecimalText(text, lang)
   if (parsed.kind !== "valid" || parsed.value.replace(/\D/g, "").length > 12)
     return null
   const value = new D(parsed.value)
@@ -34,7 +32,8 @@ export function calculate(input: Inputs, lang: string) {
     pack: pack === null,
   }
   if (!demand || !ordering || !holding || !pack) return { invalid }
-  const twiceDS = demand.mul(ordering).mul(2)
+  const ds = demand.mul(ordering)
+  const twiceDS = ds.mul(2)
   const ideal = twiceDS.div(holding).sqrt()
   const lower = ideal.div(pack).floor().mul(pack)
   const upper = lower.plus(pack)
@@ -43,7 +42,7 @@ export function calculate(input: Inputs, lang: string) {
   const quantity = twiceDS.gt(holding.mul(lower).mul(upper)) ? upper : lower
   const orders = demand.div(quantity)
   const average = quantity.div(2)
-  const orderCost = twiceDS.div(quantity.mul(2))
+  const orderCost = ds.div(quantity)
   const holdCost = average.mul(holding)
   return {
     invalid,

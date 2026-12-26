@@ -10,9 +10,9 @@ Masukkan permintaan tahunan D, biaya tetap per pesanan S, dan biaya penyimpanan 
 
 Toko memakai 12.000 unit setahun. Setiap pesanan berbiaya 50 dan penyimpanan satu unit setahun 3. EOQ teoretis sekitar 632,46 unit. Dengan 100 unit per kemasan, kalkulator membandingkan biaya tahunan pesanan 600 dan 700 unit.
 
-`Annual cost = (D / Q) × S + (Q / 2) × H`
+`Biaya tahunan = (D / Q) × S + (Q / 2) × H`
 
-Pada **600 unit per pesanan**, 20 pesanan berbiaya 1.000 setahun dan stok rata-rata 300 unit berbiaya penyimpanan 900. Totalnya 1.900, dibanding sekitar 1.907,14 untuk 700. Kalkulator memilih biaya lebih rendah dan jumlah lebih kecil jika sama. Kemasan kosong berarti unit utuh.
+Pada **600 unit per pesanan**, 20 pesanan berbiaya 1.000 setahun dan stok rata-rata 300 unit berbiaya penyimpanan 900. Totalnya 1.900, dibanding sekitar 1.907,14 untuk 700. Kalkulator memilih biaya lebih rendah dan jumlah lebih kecil jika sama.
 
 ## Kapan model berlaku?
 

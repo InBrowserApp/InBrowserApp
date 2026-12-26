@@ -12,7 +12,7 @@ Una tienda usa 12.000 unidades al año. Cada pedido cuesta 50 y almacenar una un
 
 `Coste anual = (D / Q) × S + (Q / 2) × H`
 
-Con **600 unidades por pedido**, 20 pedidos cuestan 1.000 al año y las existencias medias de 300 unidades cuestan 900. El total es 1.900 frente a unos 1.907,14 para 700 unidades. Se elige la cantidad más barata y, en empate, la menor. Un tamaño de paquete vacío significa unidades enteras.
+Con **600 unidades por pedido**, 20 pedidos cuestan 1.000 al año y las existencias medias de 300 unidades cuestan 900. El total es 1.900 frente a unos 1.907,14 para 700 unidades. Se elige la cantidad más barata y, en empate, la menor.
 
 ## Cuándo se aplica el modelo
 

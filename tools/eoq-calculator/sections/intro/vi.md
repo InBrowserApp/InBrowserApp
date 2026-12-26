@@ -10,9 +10,9 @@ Nhập nhu cầu năm D, chi phí cố định mỗi đơn S và chi phí lưu m
 
 Một cửa hàng dùng 12.000 đơn vị mỗi năm. Mỗi đơn tốn 50 và lưu một đơn vị một năm tốn 3. EOQ lý thuyết khoảng 632,46 đơn vị. Với 100 đơn vị mỗi gói, công cụ so sánh chi phí năm khi đặt 600 và 700 đơn vị mỗi lần.
 
-`Annual cost = (D / Q) × S + (Q / 2) × H`
+`Chi phí hằng năm = (D / Q) × S + (Q / 2) × H`
 
-Với **600 đơn vị mỗi đơn**, 20 đơn tốn 1.000 mỗi năm và tồn kho trung bình 300 đơn vị tốn 900 để lưu. Tổng là 1.900, so với khoảng 1.907,14 cho 700 đơn vị. Công cụ chọn chi phí thấp hơn. Nếu bằng nhau chọn lượng nhỏ hơn. Để trống cỡ gói nghĩa là đơn vị nguyên.
+Với **600 đơn vị mỗi đơn**, 20 đơn tốn 1.000 mỗi năm và tồn kho trung bình 300 đơn vị tốn 900 để lưu. Tổng là 1.900, so với khoảng 1.907,14 cho 700 đơn vị. Công cụ chọn chi phí thấp hơn. Nếu bằng nhau chọn lượng nhỏ hơn.
 
 ## Khi nào mô hình áp dụng?
 

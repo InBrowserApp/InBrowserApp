@@ -8,11 +8,11 @@ Ange årsbehov i enheter (D), fast kostnad per order (S) och årlig lagerhållni
 
 ## Beställa hela förpackningar
 
-En butik använder 12 000 enheter per år. Varje order kostar 50 och att lagra en enhet ett år kostar 3. Teoretisk EOQ är cirka 632,46 enheter. Med 100 enheter per förpackning jämför kalkylatorn årskostnaderna för order på 600 och 700 enheter.
+En butik använder 12 000 enheter per år. Varje order kostar 50 och att lagra en enhet ett år kostar 3. Teoretisk EOQ är cirka 632,46 enheter. Med 100 enheter per förpackning jämför kalkylatorn årskostnaderna för order på 600 och 700 enheter.
 
 `Årskostnad = (D / Q) × S + (Q / 2) × H`
 
-Vid **600 enheter per order** kostar 20 order 1 000 per år och ett genomsnittslager på 300 enheter kostar 900. Totalt blir det 1 900 jämfört med cirka 1 907,14 för 700 enheter. Kalkylatorn väljer den billigaste kvantiteten och den mindre vid lika kostnad. Tom förpackningsstorlek innebär hela enheter.
+Vid **600 enheter per order** kostar 20 order 1 000 per år och ett genomsnittslager på 300 enheter kostar 900. Totalt blir det 1 900 jämfört med cirka 1 907,14 för 700 enheter. Kalkylatorn väljer den billigaste kvantiteten och den mindre vid lika kostnad.
 
 ## När gäller modellen?
 

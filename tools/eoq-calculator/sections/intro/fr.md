@@ -8,11 +8,11 @@ Saisissez la demande annuelle en unités (D), le coût fixe d’une commande (S)
 
 ## Commander par colis entiers
 
-Un magasin utilise 12 000 unités par an. Chaque commande coûte 50 et le stockage d’une unité pendant un an coûte 3. L’EOQ théorique est d’environ 632,46 unités. Avec 100 unités par colis, le calculateur compare les coûts annuels de commandes de 600 et de 700 unités.
+Un magasin utilise 12 000 unités par an. Chaque commande coûte 50 et le stockage d’une unité pendant un an coûte 3. L’EOQ théorique est d’environ 632,46 unités. Avec 100 unités par colis, le calculateur compare les coûts annuels de commandes de 600 et de 700 unités.
 
 `Coût annuel = (D / Q) × S + (Q / 2) × H`
 
-À **600 unités par commande**, 20 commandes coûtent 1 000 par an et le stock moyen de 300 unités coûte 900. Le total est de 1 900 contre environ 1 907,14 pour 700 unités. Le calculateur choisit la quantité la moins chère, ou la plus petite en cas d’égalité. Un colis vide signifie des unités entières.
+À **600 unités par commande**, 20 commandes coûtent 1 000 par an et le stock moyen de 300 unités coûte 900. Le total est de 1 900 contre environ 1 907,14 pour 700 unités. Le calculateur choisit la quantité la moins chère, ou la plus petite en cas d’égalité.
 
 ## Quand le modèle s’applique-t-il ?
 

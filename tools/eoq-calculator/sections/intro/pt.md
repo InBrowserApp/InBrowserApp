@@ -12,7 +12,7 @@ Uma loja usa 12.000 unidades por ano. Cada pedido custa 50 e armazenar uma unida
 
 `Custo anual = (D / Q) × S + (Q / 2) × H`
 
-Com **600 unidades por pedido**, 20 pedidos custam 1.000 por ano e o estoque médio de 300 unidades custa 900. O total é 1.900, contra cerca de 1.907,14 para 700 unidades. A calculadora escolhe a quantidade mais barata e, em caso de empate, a menor. Pacote em branco significa unidades inteiras.
+Com **600 unidades por pedido**, 20 pedidos custam 1.000 por ano e o estoque médio de 300 unidades custa 900. O total é 1.900, contra cerca de 1.907,14 para 700 unidades. A calculadora escolhe a quantidade mais barata e, em caso de empate, a menor.
 
 ## Quando o modelo se aplica
 

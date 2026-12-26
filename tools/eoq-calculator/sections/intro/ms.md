@@ -10,9 +10,9 @@ Masukkan permintaan tahunan D, kos tetap setiap pesanan S dan kos simpanan seuni
 
 Kedai menggunakan 12,000 unit setahun. Setiap pesanan berharga 50 dan simpanan seunit setahun berharga 3. EOQ teori kira-kira 632.46 unit. Dengan 100 unit setiap pek, kalkulator membandingkan kos tahunan pesanan 600 dan 700 unit.
 
-`Annual cost = (D / Q) × S + (Q / 2) × H`
+`Kos tahunan = (D / Q) × S + (Q / 2) × H`
 
-Pada **600 unit setiap pesanan**, 20 pesanan berharga 1,000 setahun dan stok purata 300 unit berharga 900 untuk disimpan. Jumlah 1,900 berbanding kira-kira 1,907.14 untuk 700 unit. Kalkulator memilih kos lebih rendah dan kuantiti lebih kecil jika sama. Pek kosong bermaksud unit penuh.
+Pada **600 unit setiap pesanan**, 20 pesanan berharga 1,000 setahun dan stok purata 300 unit berharga 900 untuk disimpan. Jumlah 1,900 berbanding kira-kira 1,907.14 untuk 700 unit. Kalkulator memilih kos lebih rendah dan kuantiti lebih kecil jika sama.
 
 ## Bila model ini sesuai?
 

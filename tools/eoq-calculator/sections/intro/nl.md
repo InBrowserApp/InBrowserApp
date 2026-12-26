@@ -12,7 +12,7 @@ Een winkel gebruikt 12.000 eenheden per jaar. Elke bestelling kost 50 en één e
 
 `Jaarkosten = (D / Q) × S + (Q / 2) × H`
 
-Bij **600 eenheden per bestelling** kosten 20 bestellingen jaarlijks 1.000 en kost een gemiddelde voorraad van 300 eenheden 900. Het totaal is 1.900 tegenover ongeveer 1.907,14 bij 700 eenheden. De calculator kiest de goedkoopste hoeveelheid en bij gelijke kosten de kleinste. Een lege verpakkingsgrootte betekent hele eenheden.
+Bij **600 eenheden per bestelling** kosten 20 bestellingen jaarlijks 1.000 en kost een gemiddelde voorraad van 300 eenheden 900. Het totaal is 1.900 tegenover ongeveer 1.907,14 bij 700 eenheden. De calculator kiest de goedkoopste hoeveelheid en bij gelijke kosten de kleinste.
 
 ## Wanneer is het model toepasbaar?
 

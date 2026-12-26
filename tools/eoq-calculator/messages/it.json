@@ -3,7 +3,7 @@
   "ordering": "Costo fisso per ordine",
   "holding": "Costo annuo di mantenimento per unità",
   "pack": "Unità per confezione (facoltativo)",
-  "hint": "Usa una valuta. Lascia vuota la confezione per ordinare singole unità.",
+  "hint": "Usa la stessa valuta. Per ordinare a pezzi, lascia vuoto il campo «Unità per confezione».",
   "reset": "Ripristina esempio",
   "quantity": "Unità per ordine",
   "ideal": "EOQ teorica",

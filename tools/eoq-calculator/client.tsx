@@ -35,22 +35,22 @@ export default function EOQCalculator({
   }
   const rows = result
     ? ([
-        [m.quantity, format(result.quantity)],
+        ["quantity", format(result.quantity)],
         ...(input.pack.trim()
-          ? [[m.packs, format(result.packs)] as const]
+          ? [["packs", format(result.packs)] as const]
           : []),
-        [m.ideal, format(result.ideal)],
-        [m.orders, format(result.orders)],
-        [m.average, format(result.average)],
-        [m.orderCost, format(result.orderCost, true)],
-        [m.holdCost, format(result.holdCost, true)],
-        [m.total, format(result.total, true)],
+        ["ideal", format(result.ideal)],
+        ["orders", format(result.orders)],
+        ["average", format(result.average)],
+        ["orderCost", format(result.orderCost, true)],
+        ["holdCost", format(result.holdCost, true)],
+        ["total", format(result.total, true)],
       ] as const)
     : []
   const copy = rows
     .map(
-      ([label, value]) =>
-        label +
+      ([key, value]) =>
+        m[key] +
         " · " +
         (lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value)
     )
@@ -127,16 +127,16 @@ export default function EOQCalculator({
                 <bdi dir="ltr">{rows[0][1]}</bdi>
               </strong>
               <dl className="mt-4 divide-y border-t">
-                {rows.slice(1).map(([label, value]) => (
+                {rows.slice(1).map(([key, value]) => (
                   <div
-                    key={label}
+                    key={key}
                     className="flex flex-wrap items-baseline justify-between gap-x-3 py-2.5"
                   >
-                    <dt className="text-sm text-muted-foreground">{label}</dt>
+                    <dt className="text-sm text-muted-foreground">{m[key]}</dt>
                     <dd
                       dir="ltr"
                       className={
-                        label === m.total
+                        key === "total"
                           ? "text-lg font-semibold"
                           : "font-medium"
                       }

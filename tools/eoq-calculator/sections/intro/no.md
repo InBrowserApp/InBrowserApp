@@ -8,11 +8,11 @@ Oppgi årlig etterspørsel i enheter (D), fast kostnad per bestilling (S) og år
 
 ## Bestilling i hele pakker
 
-En butikk bruker 12 000 enheter i året. Hver bestilling koster 50, og lagring av én enhet i ett år koster 3. Teoretisk EOQ er omtrent 632,46 enheter. Med 100 enheter per pakke sammenligner kalkulatoren årlige kostnader ved bestilling av 600 og 700 enheter.
+En butikk bruker 12 000 enheter i året. Hver bestilling koster 50, og lagring av én enhet i ett år koster 3. Teoretisk EOQ er omtrent 632,46 enheter. Med 100 enheter per pakke sammenligner kalkulatoren årlige kostnader ved bestilling av 600 og 700 enheter.
 
 `Årlig kostnad = (D / Q) × S + (Q / 2) × H`
 
-Ved **600 enheter per bestilling** koster 20 bestillinger 1 000 per år, og gjennomsnittslageret på 300 enheter koster 900. Totalt blir det 1 900 mot omtrent 1 907,14 for 700 enheter. Kalkulatoren velger billigst mengde og den minste ved lik kostnad. Tom pakkestørrelse betyr hele enheter.
+Ved **600 enheter per bestilling** koster 20 bestillinger 1 000 per år, og gjennomsnittslageret på 300 enheter koster 900. Totalt blir det 1 900 mot omtrent 1 907,14 for 700 enheter. Kalkulatoren velger billigst mengde og den minste ved lik kostnad.
 
 ## Når gjelder modellen?
 

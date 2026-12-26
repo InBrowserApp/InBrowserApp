@@ -3,7 +3,7 @@
   "ordering": "Coût fixe par commande",
   "holding": "Coût annuel de stockage par unité",
   "pack": "Unités par colis (facultatif)",
-  "hint": "Utilisez une devise. Laissez la taille du colis vide pour commander à l’unité.",
+  "hint": "Utilisez la même devise. Pour commander à l’unité, laissez le champ « Unités par colis » vide.",
   "reset": "Rétablir l’exemple",
   "quantity": "Unités par commande",
   "ideal": "EOQ théorique",

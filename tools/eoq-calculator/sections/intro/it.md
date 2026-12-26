@@ -12,7 +12,7 @@ Un negozio usa 12.000 unità all’anno. Ogni ordine costa 50 e mantenere un’u
 
 `Costo annuo = (D / Q) × S + (Q / 2) × H`
 
-Con **600 unità per ordine**, 20 ordini costano 1.000 all’anno e la scorta media di 300 unità costa 900. Il totale è 1.900, contro circa 1.907,14 per 700 unità. Il calcolatore sceglie la quantità meno costosa, o la minore in caso di parità. Una confezione vuota indica unità intere.
+Con **600 unità per ordine**, 20 ordini costano 1.000 all’anno e la scorta media di 300 unità costa 900. Il totale è 1.900, contro circa 1.907,14 per 700 unità. Il calcolatore sceglie la quantità meno costosa, o la minore in caso di parità.
 
 ## Quando si applica il modello
 

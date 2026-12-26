@@ -12,7 +12,7 @@ Ein Geschäft benötigt 12.000 Einheiten jährlich. Jede Bestellung kostet 50, d
 
 `Jahreskosten = (D / Q) × S + (Q / 2) × H`
 
-Bei **600 Einheiten pro Bestellung** kosten 20 Bestellungen jährlich 1.000. Der Durchschnittsbestand von 300 Einheiten kostet 900. Zusammen sind das 1.900 gegenüber etwa 1.907,14 bei 700 Einheiten. Der Rechner wählt die günstigere Menge, bei Gleichstand die kleinere. Eine leere Packungsgröße bedeutet ganze Einheiten.
+Bei **600 Einheiten pro Bestellung** kosten 20 Bestellungen jährlich 1.000. Der Durchschnittsbestand von 300 Einheiten kostet 900. Zusammen sind das 1.900 gegenüber etwa 1.907,14 bei 700 Einheiten. Der Rechner wählt die günstigere Menge, bei Gleichstand die kleinere.
 
 ## Wann gilt das Modell?
 

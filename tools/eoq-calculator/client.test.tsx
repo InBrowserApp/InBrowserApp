@@ -41,6 +41,16 @@ test("selects the smaller pack count only at a tie or below it", () => {
     ).result?.quantity.toNumber()
   ).toBe(10)
 })
+test("accepts local grouping from examples and rejects misplaced separators", () => {
+  for (const [lang, demand] of [
+    ["en", "12,000"],
+    ["de", "12.000"],
+    ["fr", "12\u202f000"],
+  ] as const) {
+    expect(run({ demand }, lang).result?.quantity.toNumber()).toBe(600)
+  }
+  expect(run({ demand: "1,20,00" }).invalid.demand).toBe(true)
+})
 test("distinguishes empty and invalid values and reads local digits", () => {
   for (const key of ["demand", "ordering", "holding"])
     expect(run({ [key]: "" }).result).toBeUndefined()

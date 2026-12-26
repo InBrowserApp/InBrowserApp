@@ -12,7 +12,7 @@ Bir mağaza yılda 12.000 birim kullanır. Her sipariş 50, bir birimi bir yıl 
 
 `Yıllık maliyet = (D / Q) × S + (Q / 2) × H`
 
-**Sipariş başına 600 birimde** 20 sipariş yılda 1.000, ortalama 300 birim stok bulundurmak 900 tutar. Toplam 1.900’dür. 700 birimde yaklaşık 1.907,14 olur. Hesaplayıcı daha ucuz miktarı, eşitlikte daha küçük olanı seçer. Paket miktarı boşsa tam birimler kullanılır.
+**Sipariş başına 600 birimde** 20 sipariş yılda 1.000, ortalama 300 birim stok bulundurmak 900 tutar. Toplam 1.900’dür. 700 birimde yaklaşık 1.907,14 olur. Hesaplayıcı daha ucuz miktarı, eşitlikte daha küçük olanı seçer.
 
 ## Model hangi durumlarda uygulanır?
 
