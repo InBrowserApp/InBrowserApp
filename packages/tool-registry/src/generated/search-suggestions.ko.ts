@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "ABA 라우팅 번호 검증기",
+    slug: "aba-routing-number-validator",
+  },
+  {
+    category: "finance",
     name: "ABC 재고 분석",
     slug: "abc-inventory-analysis",
   },

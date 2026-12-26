@@ -1,0 +1,4 @@
+{
+  "name": "Verifica routing number ABA",
+  "description": "Controlla gli errori di digitazione in un routing number bancario statunitense di nove cifre. Verifica localmente prefisso ABA e checksum e visualizza le tre parti."
+}

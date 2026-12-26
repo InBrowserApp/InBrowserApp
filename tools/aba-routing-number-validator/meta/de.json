@@ -1,0 +1,4 @@
+{
+  "name": "ABA-Routing-Nummer prüfen",
+  "description": "Prüfe die neunstellige Routing Number einer US-Bank auf Tippfehler. Die Prüfung von Präfix und Prüfziffer läuft lokal und zeigt die drei Bestandteile der Nummer."
+}

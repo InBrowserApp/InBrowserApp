@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "التحقق من رقم التوجيه البنكي الأمريكي ABA",
+    slug: "aba-routing-number-validator",
+  },
+  {
+    category: "finance",
     name: "تحليل ABC للمخزون",
     slug: "abc-inventory-analysis",
   },

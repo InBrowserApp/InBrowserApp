@@ -1,0 +1,19 @@
+{
+  "label": "Amerikaans routingnummer",
+  "hint": "Vul alleen het routingnummer in, nooit je rekeningnummer. Spaties en koppeltekens zijn toegestaan.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "copy": "Cijfers kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "pass": "Formaat en controlesom goedgekeurd",
+  "length": "Vul alle negen cijfers in, inclusief eventuele voorloopnullen.",
+  "characters": "Gebruik alleen cijfers, eventueel met spaties of koppeltekens ertussen.",
+  "zeros": "Negen nullen zijn een tijdelijke aanduiding, geen routingnummer.",
+  "prefix": "Deze eerste twee cijfers zijn gereserveerd. Controleer het nummer bij je bank.",
+  "checksum": "Het controlecijfer klopt niet. Controleer alle negen cijfers opnieuw.",
+  "symbol": "Federal Reserve-routingcode",
+  "institution": "ABA-instellingsidentificatie",
+  "digit": "Controlecijfer",
+  "note": "Deze controle bevestigt niet de toewijzing aan een bank of de geschiktheid voor ACH of bankoverschrijvingen. Bevestig betaalinstructies bij je bank."
+}

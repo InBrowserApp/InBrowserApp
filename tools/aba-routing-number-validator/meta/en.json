@@ -1,0 +1,4 @@
+{
+  "name": "ABA Routing Number Validator",
+  "description": "Check a nine-digit US bank routing number for typing errors. Verify its ABA prefix and checksum locally and see the three parts of the routing number."
+}

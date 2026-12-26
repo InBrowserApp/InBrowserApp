@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Công cụ kiểm tra mã định tuyến ABA",
+    slug: "aba-routing-number-validator",
+  },
+  {
+    category: "finance",
     name: "Phân tích ABC hàng tồn kho",
     slug: "abc-inventory-analysis",
   },

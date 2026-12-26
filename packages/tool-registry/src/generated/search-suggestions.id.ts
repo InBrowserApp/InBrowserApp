@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Validator Nomor Routing ABA",
+    slug: "aba-routing-number-validator",
+  },
+  {
+    category: "finance",
     name: "Analisis ABC Persediaan",
     slug: "abc-inventory-analysis",
   },

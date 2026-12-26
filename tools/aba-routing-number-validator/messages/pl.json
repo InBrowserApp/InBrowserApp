@@ -1,0 +1,19 @@
+{
+  "label": "Amerykański numer routingowy",
+  "hint": "Wpisz tylko numer routingowy, nigdy numer konta. Spacje i łączniki są dozwolone.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj cyfry",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "pass": "Format i cyfra kontrolna poprawne",
+  "length": "Wpisz wszystkie dziewięć cyfr, w tym zera na początku.",
+  "characters": "Użyj samych cyfr, opcjonalnie ze spacjami lub łącznikami między nimi.",
+  "zeros": "Dziewięć zer to wartość zastępcza, a nie numer routingowy.",
+  "prefix": "Pierwsze dwie cyfry są zarezerwowane. Sprawdź numer w banku.",
+  "checksum": "Cyfra kontrolna nie pasuje. Sprawdź wszystkie dziewięć cyfr.",
+  "symbol": "Symbol routingowy Rezerwy Federalnej",
+  "institution": "Identyfikator instytucji ABA",
+  "digit": "Cyfra kontrolna",
+  "note": "Ta kontrola nie potwierdza przypisania numeru do banku ani jego przydatności do przelewów ACH lub wire. Potwierdź instrukcje płatności w banku."
+}

@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "美国银行路由号码校验器（ABA）",
+    slug: "aba-routing-number-validator",
+  },
+  {
+    category: "finance",
     name: "ABC 库存分析",
     slug: "abc-inventory-analysis",
   },

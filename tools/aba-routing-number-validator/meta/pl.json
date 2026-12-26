@@ -1,0 +1,4 @@
+{
+  "name": "Weryfikator numeru routingowego ABA",
+  "description": "Sprawdź dziewięciocyfrowy numer routingowy banku w USA pod kątem błędów. Lokalnie zweryfikuj prefiks ABA i cyfrę kontrolną oraz zobacz trzy części numeru."
+}

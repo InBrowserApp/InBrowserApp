@@ -1,0 +1,19 @@
+{
+  "label": "Amerikanskt routingnummer",
+  "hint": "Ange bara routingnumret, aldrig ditt kontonummer. Mellanslag och bindestreck är tillåtna.",
+  "example": "Prova exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera siffror",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera",
+  "pass": "Format och kontrollsumma godkända",
+  "length": "Ange alla nio siffror, inklusive eventuella inledande nollor.",
+  "characters": "Använd bara siffror, eventuellt med mellanslag eller bindestreck mellan dem.",
+  "zeros": "Nio nollor är en platshållare, inte ett routingnummer.",
+  "prefix": "De två första siffrorna är reserverade. Kontrollera numret med banken.",
+  "checksum": "Kontrollsiffran stämmer inte. Kontrollera alla nio siffror igen.",
+  "symbol": "Federal Reserves routingkod",
+  "institution": "ABA:s institutionsidentifierare",
+  "digit": "Kontrollsiffra",
+  "note": "Kontrollen kan inte bekräfta banktilldelning eller om numret kan användas för ACH eller banköverföring. Bekräfta betalningsuppgifterna med banken."
+}

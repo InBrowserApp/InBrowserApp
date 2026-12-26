@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "ABAルーティング番号検証ツール",
+    slug: "aba-routing-number-validator",
+  },
+  {
+    category: "finance",
     name: "在庫管理の ABC 分析",
     slug: "abc-inventory-analysis",
   },

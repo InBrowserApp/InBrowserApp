@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องตรวจสอบหมายเลข ABA Routing Number",
+    slug: "aba-routing-number-validator",
+  },
+  {
+    category: "finance",
     name: "การวิเคราะห์สินค้าคงคลังแบบ ABC",
     slug: "abc-inventory-analysis",
   },

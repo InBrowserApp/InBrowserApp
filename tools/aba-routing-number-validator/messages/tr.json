@@ -1,0 +1,19 @@
+{
+  "label": "ABD routing numarası",
+  "hint": "Yalnızca routing numarasını girin; hesap numaranızı asla girmeyin. Boşluk ve kısa çizgi kabul edilir.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "copy": "Rakamları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "pass": "Biçim ve kontrol basamağı geçerli",
+  "length": "Baştaki sıfırlar dahil dokuz rakamın tamamını girin.",
+  "characters": "Yalnızca rakam kullanın; aralarına boşluk veya kısa çizgi koyabilirsiniz.",
+  "zeros": "Dokuz sıfır bir yer tutucudur, routing numarası değildir.",
+  "prefix": "İlk iki rakam ayrılmıştır. Numarayı bankanızla kontrol edin.",
+  "checksum": "Kontrol basamağı eşleşmiyor. Dokuz rakamın tümünü yeniden kontrol edin.",
+  "symbol": "Federal Rezerv yönlendirme sembolü",
+  "institution": "ABA kurum tanımlayıcısı",
+  "digit": "Kontrol basamağı",
+  "note": "Bu kontrol numaranın bir bankaya atanmış olduğunu veya ACH ya da wire transferine uygunluğunu doğrulamaz. Ödeme talimatlarını bankanızla teyit edin."
+}

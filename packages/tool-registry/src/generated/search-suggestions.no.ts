@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Sjekk ABA-routingnummer",
+    slug: "aba-routing-number-validator",
+  },
+  {
+    category: "finance",
     name: "ABC-analyse av lager",
     slug: "abc-inventory-analysis",
   },

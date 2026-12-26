@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "בדיקת מספר ניתוב בנקאי אמריקאי ABA",
+    slug: "aba-routing-number-validator",
+  },
+  {
+    category: "finance",
     name: "ניתוח ABC של המלאי",
     slug: "abc-inventory-analysis",
   },

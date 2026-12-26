@@ -1,0 +1,19 @@
+{
+  "label": "Número de ruta de EE. UU.",
+  "hint": "Introduce solo el número de ruta, nunca el número de cuenta. Se aceptan espacios y guiones.",
+  "example": "Probar ejemplo",
+  "clear": "Borrar",
+  "copy": "Copiar dígitos",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "pass": "Formato y suma de comprobación correctos",
+  "length": "Introduce los nueve dígitos, incluidos los ceros iniciales.",
+  "characters": "Usa solo dígitos, con espacios o guiones opcionales entre ellos.",
+  "zeros": "Nueve ceros son un marcador, no un número de ruta.",
+  "prefix": "Los dos primeros dígitos están reservados. Comprueba el número con tu banco.",
+  "checksum": "El dígito de control no coincide. Revisa los nueve dígitos.",
+  "symbol": "Símbolo de ruta de la Reserva Federal",
+  "institution": "Identificador ABA de la entidad",
+  "digit": "Dígito de control",
+  "note": "Esta comprobación no confirma la asignación a un banco ni la validez para ACH o transferencias bancarias. Confirma las instrucciones de pago con tu banco."
+}

@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "ABA-routingnummer controleren",
+    slug: "aba-routing-number-validator",
+  },
+  {
+    category: "finance",
     name: "ABC-analyse van voorraad",
     slug: "abc-inventory-analysis",
   },
