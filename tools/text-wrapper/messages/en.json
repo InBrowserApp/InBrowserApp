@@ -9,6 +9,7 @@
   "split": "Split words longer than the limit",
   "result": "Wrapped text",
   "preview": "Lines with hard breaks will appear here",
+  "limited": "Preview shows the first {limit} lines. Copy and download include all lines.",
   "count": "Lines: {lines} · Longest: {longest}",
   "invalid": "Enter a whole number from 1 to 10000.",
   "tooLong": "Use up to 100,000 UTF-16 code units.",

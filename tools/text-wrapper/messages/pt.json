@@ -9,6 +9,7 @@
   "split": "Dividir palavras que excedam o limite",
   "result": "Texto com quebras de linha",
   "preview": "O texto com as quebras de linha inseridas aparecerá aqui",
+  "limited": "A prévia mostra as primeiras {limit} linhas. Ao copiar ou baixar o texto, você recebe todas as linhas.",
   "count": "Linhas: {lines} · Mais longa: {longest}",
   "invalid": "Digite um número inteiro de 1 a 10000.",
   "tooLong": "Use no máximo 100.000 unidades de código UTF-16.",

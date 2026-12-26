@@ -9,6 +9,7 @@
   "split": "Dela ord som är längre än gränsen",
   "result": "Radbruten text",
   "preview": "Här visas texten med fasta radbrytningar",
+  "limited": "Förhandsvisningen visar de första {limit} raderna. Alla rader följer med när du kopierar eller laddar ner texten.",
   "count": "Rader: {lines} · Längsta rad: {longest}",
   "invalid": "Ange ett heltal från 1 till 10000.",
   "tooLong": "Använd högst 100 000 UTF-16-kodenheter.",

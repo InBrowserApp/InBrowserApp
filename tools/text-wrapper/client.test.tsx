@@ -11,6 +11,9 @@ test("wraps greedily, preserving blank lines and normalizing horizontal spaces",
   expect(
     wrapText(" one\t  two three \r\n \rA\u2028B\u2029C\n", 9, true, false)
   ).toEqual({ text: "one two\nthree\n\nA\nB\n\nC\n", lines: 8, longest: 7 })
+  expect(wrapText("a\n\u3000\nb\n\u00a0\nc\u00a0d", 9, true, true).text).toBe(
+    "a\n\nb\n\nc\u00a0d"
+  )
   expect(wrapText("one\ntwo\nthree\n \t\nfour\nfive", 9, true, true).text).toBe(
     "one two\nthree\n\nfour five"
   )
@@ -40,7 +43,16 @@ test("accepts local decimal digits only for the line limit", () => {
     ["ja", "７２"],
   ] as const)
     expect(lineWidth(raw, lang)).toBe(72)
-  for (const invalid of ["0", "-5", "1.1", "10,000", "10001", "1e2", ""])
+  for (const invalid of [
+    "0",
+    "-5",
+    "1.1",
+    "10,000",
+    "10001",
+    "1e2",
+    "",
+    "０".repeat(1000) + "１",
+  ])
     expect(lineWidth(invalid, "en")).toBeNull()
   expect(lineWidth("10000", "en")).toBe(10000)
 })
@@ -67,7 +79,27 @@ test("updates settings, downloads the full output and suppresses stale results o
   fill(m.width, "0")
   expect(screen.getByRole("alert").textContent).toBe(m.invalid)
   expect(field(m.result)).toHaveProperty("value", "")
+  click(m.clear)
+  click(m.example)
+  expect(field(m.width)).toHaveProperty("value", "72")
+  expect(field(m.result)).toHaveProperty(
+    "value",
+    wrapText(m.sample, 72, false, true).text
+  )
   fill(m.width, "80")
   fill(m.source, "x".repeat(100001))
   expect(screen.getByRole("alert").textContent).toBe(m.tooLong)
+})
+test("limits only the preview of large results", async () => {
+  render(<TextWrapper lang="en" messages={m} />)
+  fireEvent.change(screen.getByLabelText(m.width), { target: { value: "1" } })
+  fireEvent.change(screen.getByLabelText(m.source), {
+    target: { value: "x".repeat(2000) + "y" },
+  })
+  const preview = screen.getByLabelText(m.result)
+  expect(preview).toHaveProperty("value", "x\n".repeat(1999) + "x")
+  expect(screen.getByText(m.limited.replace("{limit}", "2,000"))).toBeTruthy()
+  fireEvent.click(screen.getByRole("button", { name: m.download }))
+  const [blob] = vi.mocked(downloadBlob).mock.calls.at(-1)!
+  expect(await blob.text()).toBe("x\n".repeat(2000) + "y")
 })

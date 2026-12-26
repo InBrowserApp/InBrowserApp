@@ -9,6 +9,7 @@
   "split": "Wörter über dem Limit aufteilen",
   "result": "Umgebrochener Text",
   "preview": "Hier erscheint der Text mit festen Zeilenumbrüchen",
+  "limited": "Die Vorschau zeigt die ersten {limit} Zeilen. Beim Kopieren und Herunterladen sind alle Zeilen enthalten.",
   "count": "Zeilen: {lines} · Längste Zeile: {longest}",
   "invalid": "Gib eine ganze Zahl von 1 bis 10000 ein.",
   "tooLong": "Verwende höchstens 100.000 UTF-16-Codeeinheiten.",

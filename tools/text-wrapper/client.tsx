@@ -11,6 +11,8 @@ import { lineWidth, wrapText } from "./core/wrap"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
+const previewLimit = 2000
+const defaultWidth = "72"
 const editor =
   "field-sizing-fixed [unicode-bidi:plaintext] h-40 resize-y md:h-60"
 
@@ -24,7 +26,7 @@ export default function TextWrapper({
   const id = useId()
   const source = useRef<HTMLTextAreaElement>(null)
   const [input, setInput] = useState("")
-  const [raw, setRaw] = useState("72")
+  const [raw, setRaw] = useState(defaultWidth)
   const [split, setSplit] = useState(true)
   const [reflow, setReflow] = useState(false)
   const width = lineWidth(raw, lang)
@@ -34,6 +36,7 @@ export default function TextWrapper({
       ? wrapText(input, width, split, reflow)
       : null
   const text = result?.text ?? ""
+  const limited = result && result.lines > previewLimit
   const Action = input ? Eraser : FileText
   return (
     <Card className="min-w-0 [overflow-wrap:anywhere]">
@@ -48,6 +51,7 @@ export default function TextWrapper({
               size="sm"
               className="h-auto min-h-10 whitespace-normal"
               onClick={() => {
+                if (!input && !width) setRaw(defaultWidth)
                 setInput(input ? "" : m.sample)
                 source.current?.focus()
               }}
@@ -136,9 +140,15 @@ export default function TextWrapper({
             readOnly
             wrap={text ? "off" : "soft"}
             spellCheck={false}
-            value={text}
+            aria-describedby={limited ? id + "limited" : undefined}
+            value={limited ? text.split("\n", previewLimit).join("\n") : text}
             placeholder={m.preview}
           />
+          {limited && (
+            <p className="text-sm text-muted-foreground" id={id + "limited"}>
+              {m.limited.replace("{limit}", previewLimit.toLocaleString(lang))}
+            </p>
+          )}
           <div className="flex flex-wrap gap-2 [&_button]:h-auto [&_button]:min-h-10 [&_button]:max-w-full [&_button]:whitespace-normal">
             <ToolCopyButton
               key={text}

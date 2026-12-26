@@ -9,6 +9,7 @@
   "split": "Tách từ dài quá giới hạn",
   "result": "Văn bản đã ngắt dòng",
   "preview": "Văn bản có dấu ngắt dòng sẽ xuất hiện ở đây",
+  "limited": "Bản xem trước hiển thị {limit} dòng đầu tiên. Khi sao chép hoặc tải xuống, bạn sẽ nhận được tất cả các dòng.",
   "count": "Số dòng: {lines} · Dòng dài nhất: {longest}",
   "invalid": "Nhập số nguyên từ 1 đến 10000.",
   "tooLong": "Tối đa 100.000 đơn vị mã UTF-16.",

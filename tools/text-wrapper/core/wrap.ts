@@ -1,6 +1,7 @@
 import { parseDecimalText } from "@workspace/localized-number"
 
 export function lineWidth(raw: string, lang: string) {
+  if (raw.length > 32) return null
   const digits = raw
     .trim()
     .replace(/[０-９]/g, (d) => String(d.charCodeAt(0) - 0xff10))
@@ -22,7 +23,9 @@ export function wrapText(
 ) {
   let text = input.replace(/\r\n?|\u2028/g, "\n").replaceAll("\u2029", "\n\n")
   if (reflow) {
-    text = text.replace(/^[ \t]+$/gm, "").replace(/([^\n])\n(?=[^\n])/g, "$1 ")
+    text = text
+      .replace(/^[^\S\n]+$/gm, "")
+      .replace(/([^\n])\n(?=[^\n])/g, "$1 ")
   }
   const lines: string[] = []
   let line = "",

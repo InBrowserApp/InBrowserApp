@@ -9,6 +9,7 @@
   "split": "Dividir las palabras que superen el límite",
   "result": "Texto ajustado",
   "preview": "Aquí aparecerá el texto con los saltos de línea insertados",
+  "limited": "La vista previa muestra las primeras {limit} líneas. Al copiar o descargar el texto se incluyen todas las líneas.",
   "count": "Líneas: {lines} · Más larga: {longest}",
   "invalid": "Introduce un número entero entre 1 y 10000.",
   "tooLong": "Usa como máximo 100 000 unidades de código UTF-16.",

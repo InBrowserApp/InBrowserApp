@@ -9,6 +9,7 @@
   "split": "Dziel słowa dłuższe niż limit",
   "result": "Zawinięty tekst",
   "preview": "Tutaj pojawi się tekst z wstawionymi podziałami wierszy",
+  "limited": "Podgląd pokazuje pierwsze {limit} wierszy. Po skopiowaniu lub pobraniu tekstu otrzymasz wszystkie wiersze.",
   "count": "Wiersze: {lines} · Najdłuższy: {longest}",
   "invalid": "Wpisz liczbę całkowitą od 1 do 10000.",
   "tooLong": "Limit wynosi 100 000 jednostek kodowych UTF-16.",

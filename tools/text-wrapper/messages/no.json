@@ -9,6 +9,7 @@
   "split": "Del ord som er lengre enn grensen",
   "result": "Tekst med linjeskift",
   "preview": "Teksten med faste linjeskift vises her",
+  "limited": "Forhåndsvisningen viser de første {limit} linjene. Alle linjer blir med når du kopierer eller laster ned teksten.",
   "count": "Linjer: {lines} · Lengste linje: {longest}",
   "invalid": "Skriv inn et heltall fra 1 til 10000.",
   "tooLong": "Bruk maksimalt 100 000 UTF-16-kodeenheter.",

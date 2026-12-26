@@ -9,6 +9,7 @@
   "split": "Pecah kata yang melebihi batas",
   "result": "Teks setelah diatur",
   "preview": "Teks dengan pemisah baris akan muncul di sini",
+  "limited": "Pratinjau menampilkan {limit} baris pertama. Semua baris disertakan saat Anda menyalin atau mengunduh teks.",
   "count": "Baris: {lines} · Terpanjang: {longest}",
   "invalid": "Masukkan bilangan bulat dari 1 hingga 10000.",
   "tooLong": "Gunakan maksimal 100.000 unit kode UTF-16.",

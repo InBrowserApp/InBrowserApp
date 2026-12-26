@@ -9,6 +9,7 @@
   "split": "Couper les mots qui dépassent la limite",
   "result": "Texte mis en lignes",
   "preview": "Le texte avec les sauts de ligne insérés apparaîtra ici",
+  "limited": "L’aperçu affiche les {limit} premières lignes. La copie et le téléchargement incluent toutes les lignes.",
   "count": "Lignes : {lines} · Plus longue : {longest}",
   "invalid": "Saisissez un nombre entier de 1 à 10000.",
   "tooLong": "Limite de 100 000 unités de code UTF-16.",

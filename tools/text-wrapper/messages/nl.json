@@ -9,6 +9,7 @@
   "split": "Woorden langer dan de limiet splitsen",
   "result": "Tekst met regeleinden",
   "preview": "Hier verschijnt de tekst met vaste regeleinden",
+  "limited": "De voorvertoning toont de eerste {limit} regels. Bij kopiëren en downloaden worden alle regels meegenomen.",
   "count": "Regels: {lines} · Langste regel: {longest}",
   "invalid": "Voer een geheel getal van 1 tot en met 10000 in.",
   "tooLong": "Gebruik maximaal 100.000 UTF-16-code-eenheden.",

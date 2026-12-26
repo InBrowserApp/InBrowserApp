@@ -9,6 +9,7 @@
   "split": "Dividi le parole che superano il limite",
   "result": "Testo a capo",
   "preview": "Qui apparirà il testo con le interruzioni di riga",
+  "limited": "L’anteprima mostra le prime {limit} righe. Quando copi o scarichi il testo, sono incluse tutte le righe.",
   "count": "Righe: {lines} · Più lunga: {longest}",
   "invalid": "Inserisci un numero intero da 1 a 10000.",
   "tooLong": "Usa al massimo 100.000 unità di codice UTF-16.",
