@@ -124,7 +124,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "이미지에 테두리선 추가",
+    name: "이미지에 외곽선 추가",
     slug: "add-outline-to-image",
   },
   {

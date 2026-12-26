@@ -26,11 +26,14 @@ afterEach(() => {
   vi.resetAllMocks()
 })
 const file = new File(["png"], "test.logo.png", { type: "image/png" })
-function setup(alpha = 0, upload = true) {
+function setup(alpha = 0, upload = true, width = 2, height = 1) {
+  const data = new Uint8ClampedArray(width * height * 4)
+  data[3] = 255
+  data[7] = alpha
   const release = vi.fn()
   vi.mocked(loadStillPhotoSource).mockResolvedValue({
-    width: 2,
-    height: 1,
+    width,
+    height,
     image: document.createElement("canvas"),
     cleanup: release,
   })
@@ -43,9 +46,9 @@ function setup(alpha = 0, upload = true) {
       data: new Uint8ClampedArray(width * height * 4),
     }),
     getImageData: () => ({
-      width: 2,
-      height: 1,
-      data: [0, 0, 0, 255, 0, 0, 0, alpha],
+      width,
+      height,
+      data,
     }),
   } as unknown as CanvasRenderingContext2D)
   const { container } = render(<Editor messages={m} />)
@@ -101,4 +104,41 @@ it("opens the built-in example without uploading a file", async () => {
   fireEvent.click(screen.getByText(m.example))
   expect(await screen.findByLabelText(m.preview)).toBeTruthy()
   expect(loadStillPhotoSource).not.toHaveBeenCalled()
+})
+it("keeps edits after a bad replacement and completes an export during a good one", async () => {
+  const { open, release } = setup()
+  const preview = await screen.findByLabelText(m.preview)
+  fireEvent.change(screen.getByRole("slider"), { target: { value: "17" } })
+  vi.mocked(loadStillPhotoSource).mockRejectedValueOnce(new Error())
+  open()
+  await screen.findByText(m.failed)
+  expect(screen.getByLabelText(m.preview)).toBe(preview)
+  expect(preview.getAttribute("width")).toBe("36")
+  expect(release).not.toHaveBeenCalled()
+  let finish!: (blob: Blob) => void
+  const pending = new Promise<Blob>((resolve) => {
+    finish = resolve
+  })
+  vi.mocked(canvasBlob).mockReturnValueOnce(pending)
+  fireEvent.click(screen.getByText(m.download))
+  open()
+  await waitFor(() => expect(release).toHaveBeenCalledOnce())
+  expect(screen.getByLabelText(m.preview)).not.toBe(preview)
+  finish(file)
+  await waitFor(() =>
+    expect(downloadBlob).toHaveBeenCalledWith(file, "test.logo-outline.png")
+  )
+})
+
+it("flushes the latest large-image changes before exporting", async () => {
+  setup(0, true, 1000, 1000)
+  const canvas = await screen.findByLabelText(m.preview)
+  const slider = screen.getByRole("slider")
+  fireEvent.change(slider, { target: { value: "45" } })
+  fireEvent.change(slider, { target: { value: "55" } })
+  expect(canvas.getAttribute("width")).toBe("1060")
+  vi.mocked(canvasBlob).mockResolvedValueOnce(file)
+  fireEvent.click(screen.getByText(m.download))
+  expect(canvas.getAttribute("width")).toBe("1110")
+  await waitFor(() => expect(downloadBlob).toHaveBeenCalledOnce())
 })

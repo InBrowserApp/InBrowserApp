@@ -28,9 +28,10 @@ export default function AddOutlineToImage({
 }) {
   const sequence = useRef(0)
   const [photo, setPhoto] = useState<Photo>()
-  const [status, setStatus] = useState<
-    "failed" | "empty" | "opaque" | "loading"
-  >()
+  const [status, setStatus] = useState<{
+    kind: "failed" | "empty" | "opaque" | "loading"
+    name: string
+  }>()
   useEffect(
     () => () => {
       sequence.current++
@@ -40,8 +41,8 @@ export default function AddOutlineToImage({
   useEffect(() => photo?.cleanup, [photo])
   async function open(file?: File) {
     const id = ++sequence.current
-    setPhoto(undefined)
-    setStatus("loading")
+    const name = file?.name ?? m.sampleName
+    setStatus({ kind: "loading", name })
     let source: LoadedImageSource | undefined
     try {
       source = file
@@ -56,14 +57,14 @@ export default function AddOutlineToImage({
       ctx.drawImage(source.image, 0, 0)
       const map = distances(ctx.getImageData(0, 0, source.width, source.height))
       if (typeof map === "string") {
-        setStatus(map)
+        setStatus({ kind: map, name })
         return
       }
-      setPhoto({ ...source, map, name: file?.name ?? m.sampleName, id })
+      setPhoto({ ...source, map, name, id })
       source = undefined
       setStatus(undefined)
     } catch {
-      if (id === sequence.current) setStatus("failed")
+      if (id === sequence.current) setStatus({ kind: "failed", name })
     } finally {
       source?.cleanup?.()
     }
@@ -85,13 +86,21 @@ export default function AddOutlineToImage({
       />
       {status && (
         <p
-          role={status === "loading" ? "status" : "alert"}
+          role={status.kind === "loading" ? "status" : "alert"}
           className={
-            status === "loading" ? "text-sm" : "text-sm text-destructive"
+            status.kind === "loading" ? "text-sm" : "text-sm text-destructive"
           }
         >
-          {m[status]}
-          {status === "opaque" && (
+          {photo && (
+            <>
+              <bdi className="inline-block max-w-48 truncate align-bottom">
+                {status.name}
+              </bdi>
+              {" · "}
+            </>
+          )}
+          <span>{m[status.kind]}</span>
+          {status.kind === "opaque" && (
             <>
               {" "}
               <a
@@ -109,6 +118,11 @@ export default function AddOutlineToImage({
   )
 }
 
+function parseHex(text: string) {
+  const hex = "#" + text.trim().replace(/^#/, "")
+  return /^#[a-fA-F0-9]{6}$/.test(hex) ? hex : null
+}
+
 function Editor({ photo, m }: { photo: Photo; m: Messages }) {
   const canvas = useRef<HTMLCanvasElement>(null)
   const initial = Math.min(
@@ -116,36 +130,60 @@ function Editor({ photo, m }: { photo: Photo; m: Messages }) {
     Math.max(1, Math.round(Math.min(photo.width, photo.height) * 0.03))
   )
   const [stroke, setStroke] = useState(initial)
-  const [color, setColor] = useState("#FFFFFF")
+  const [color, setText] = useState("#FFFFFF")
+  const [previewColor, setPreviewColor] = useState("#FFFFFF")
+  function setColor(value: string) {
+    setText(value)
+    const hex = parseHex(value)
+    if (hex) setPreviewColor(hex)
+  }
   const [failed, setFailed] = useState(false)
   const [status, setStatus] = useState<"saving" | "saveError">()
-  const hex = "#" + color.trim().replace(/^#/, "")
-  const valid = /^#[a-fA-F0-9]{6}$/.test(hex)
-  const previewColor = valid ? hex : "#ffffff"
+  const valid = parseHex(color) !== null
   const width = photo.width + 2 * stroke
   const height = photo.height + 2 * stroke
+  const pending = useRef<(() => boolean) | null>(null)
   useLayoutEffect(() => {
-    try {
-      const ctx = canvas.current!.getContext("2d")!
-      const output = ctx.createImageData(width, height)
-      paint(output, photo.map, stroke, previewColor)
-      ctx.putImageData(output, 0, 0)
-      ctx.drawImage(photo.image, stroke, stroke)
-      setFailed(false)
-    } catch {
-      setFailed(true)
+    const target = canvas.current!
+    function draw() {
+      pending.current = null
+      try {
+        target.width = width
+        target.height = height
+        const ctx = target.getContext("2d")!
+        const output = ctx.createImageData(width, height)
+        paint(output, photo.map, stroke, previewColor)
+        ctx.putImageData(output, 0, 0)
+        ctx.drawImage(photo.image, stroke, stroke)
+        setFailed(false)
+        return true
+      } catch {
+        setFailed(true)
+        return false
+      }
     }
+    // Coalesce rapid changes to large images. Save flushes the latest settings.
+    if (target.width * target.height < 1_000_000) {
+      draw()
+      return
+    }
+    const timer = window.setTimeout(draw, 90)
+    pending.current = () => {
+      window.clearTimeout(timer)
+      return draw()
+    }
+    return () => window.clearTimeout(timer)
   }, [photo, width, height, stroke, previewColor])
   async function save() {
+    if (pending.current && !pending.current()) return
     setStatus("saving")
     try {
       const blob = await canvasBlob(canvas.current!, "image/png", 1)
       if (!blob) throw new Error("PNG unavailable")
-      if (canvas.current)
-        downloadBlob(
-          blob,
-          (photo.name.replace(/\.[^.]+$/, "") || "image") + "-outline.png"
-        )
+      downloadBlob(
+        blob,
+        (photo.name.replace(/\.[^.]+$/, "") || "image") + "-outline.png"
+      )
       setStatus(undefined)
     } catch {
       setStatus("saveError")
@@ -181,8 +219,6 @@ function Editor({ photo, m }: { photo: Photo; m: Messages }) {
                 "--ratio": width / height,
               } as React.CSSProperties
             }
-            width={width}
-            height={height}
             ref={canvas}
             className="h-auto max-h-[36svh] min-h-px w-full max-w-[calc(36svh*var(--ratio))] min-w-px bg-neutral-300 bg-[conic-gradient(#aaa_25%,transparent_0_50%,#aaa_0_75%,transparent_0)] bg-size-[24px_24px] shadow-sm md:max-h-[30rem] md:max-w-[calc(30rem*var(--ratio))] dark:bg-neutral-700 dark:bg-[conic-gradient(#555_25%,transparent_0_50%,#555_0_75%,transparent_0)]"
           />

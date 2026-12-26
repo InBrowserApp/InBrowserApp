@@ -3310,7 +3310,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "透明な PNG や WebP に白または好きな色の縁取りを追加。幅を調整し、ステッカー風の仕上がりをプレビューして、透明 PNG をローカルに保存できます。",
       },
       ko: {
-        name: "이미지에 테두리선 추가",
+        name: "이미지에 외곽선 추가",
         description:
           "투명 PNG 또는 WebP의 모양을 따라 흰색이나 원하는 색의 외곽선을 추가하세요. 두께를 조절하고 스티커 효과를 미리 본 뒤 투명 PNG를 기기에 다운로드합니다.",
       },
@@ -187429,7 +187429,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "透明な PNG や WebP に白または好きな色の縁取りを追加。幅を調整し、ステッカー風の仕上がりをプレビューして、透明 PNG をローカルに保存できます。",
       },
       ko: {
-        name: "이미지에 테두리선 추가",
+        name: "이미지에 외곽선 추가",
         description:
           "투명 PNG 또는 WebP의 모양을 따라 흰색이나 원하는 색의 외곽선을 추가하세요. 두께를 조절하고 스티커 효과를 미리 본 뒤 투명 PNG를 기기에 다운로드합니다.",
       },
