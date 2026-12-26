@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för Fishers exakta test",
+  "description": "Ange en 2×2-kontingenstabell för att beräkna Fishers exakta test. Jämför tvåsidigt och ensidiga p-värden och få stickprovets oddskvot för två grupper."
+}

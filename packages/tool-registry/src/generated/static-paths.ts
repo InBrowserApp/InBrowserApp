@@ -40574,6 +40574,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "fishers-exact-test-calculator",
+    language: "ar",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "de",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "en",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "es",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "fr",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "he",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "hi",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "id",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "it",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "ja",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "ko",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "ms",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "nl",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "no",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "pl",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "pt",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "ru",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "sv",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "th",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "tr",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "vi",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "fishers-exact-test-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "fit-to-csv-converter",
     language: "ar",
   },

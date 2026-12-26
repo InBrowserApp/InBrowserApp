@@ -59331,6 +59331,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "fishers-exact-test-calculator",
+    category: "math",
+    icon: "table-2",
+    tags: [
+      "Fisher exact test",
+      "2x2 contingency table",
+      "odds ratio",
+      "p-value",
+      "hypergeometric distribution",
+      "small samples",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار فيشر الدقيق",
+        description:
+          "أدخل جدول توافق 2×2 لحساب اختبار فيشر الدقيق ومقارنة قيم p الثنائية والأحادية الجانب ونسبة الأرجحية للعينة.",
+      },
+      de: {
+        name: "Rechner für den exakten Fisher-Test",
+        description:
+          "Gib eine 2×2-Kontingenztafel ein, um den exakten Fisher-Test zu berechnen. Vergleiche die zweiseitigen und einseitigen p-Werte und erhalte das Stichproben-Odds-Ratio für zwei Gruppen.",
+      },
+      en: {
+        name: "Fisher’s Exact Test Calculator",
+        description:
+          "Enter a 2×2 contingency table to calculate Fisher’s exact test. Compare the two-sided and one-sided p-values and get the sample odds ratio for two groups.",
+      },
+      es: {
+        name: "Calculadora de la prueba exacta de Fisher",
+        description:
+          "Introduce una tabla de contingencia 2×2 para calcular la prueba exacta de Fisher. Compara los valores p bilaterales y unilaterales y obtén la razón de momios muestral para dos grupos.",
+      },
+      fr: {
+        name: "Calculateur du test exact de Fisher",
+        description:
+          "Saisissez un tableau de contingence 2×2 pour calculer le test exact de Fisher. Comparez les valeurs p bilatérale et unilatérales et obtenez le rapport des cotes observé pour deux groupes.",
+      },
+      he: {
+        name: "מחשבון המבחן המדויק של פישר",
+        description:
+          "הזינו טבלת שכיחויות 2×2 לחישוב המבחן המדויק של פישר, להשוואת ערכי p דו־צדדיים וחד־צדדיים ולקבלת יחס הסיכויים במדגם.",
+      },
+      hi: {
+        name: "फिशर सटीक परीक्षण कैलकुलेटर",
+        description:
+          "फिशर सटीक परीक्षण के लिए 2×2 आकस्मिकता तालिका दर्ज करें। द्विपक्षीय और एकपक्षीय p-मूल्यों की तुलना करें और नमूने का ऑड्स अनुपात पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Uji Eksak Fisher",
+        description:
+          "Masukkan tabel kontingensi 2×2 untuk menghitung uji eksak Fisher. Bandingkan nilai p dua sisi dan satu sisi serta rasio odds sampel untuk dua kelompok.",
+      },
+      it: {
+        name: "Calcolatore del test esatto di Fisher",
+        description:
+          "Inserisci una tabella di contingenza 2×2 per calcolare il test esatto di Fisher. Confronta i valori p bilaterale e unilaterali e ottieni l’odds ratio campionario per due gruppi.",
+      },
+      ja: {
+        name: "フィッシャーの正確確率検定計算機",
+        description:
+          "2×2 分割表を入力してフィッシャーの正確確率検定を計算します。両側・片側 p 値と、2 群の標本オッズ比を確認できます。",
+      },
+      ko: {
+        name: "피셔의 정확 검정 계산기",
+        description:
+          "2×2 분할표를 입력해 피셔의 정확 검정을 계산합니다. 양측 및 단측 p값과 두 집단의 표본 오즈비를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Ujian Tepat Fisher",
+        description:
+          "Masukkan jadual kontingensi 2×2 untuk mengira ujian tepat Fisher. Bandingkan nilai p dua hala dan satu hala serta nisbah odds sampel bagi dua kumpulan.",
+      },
+      nl: {
+        name: "Rekenmachine voor Fishers exacte toets",
+        description:
+          "Voer een 2×2-kruistabel in om Fishers exacte toets te berekenen. Vergelijk de tweezijdige en eenzijdige p-waarden en krijg de steekproef-oddsratio voor twee groepen.",
+      },
+      no: {
+        name: "Kalkulator for Fishers eksakte test",
+        description:
+          "Skriv inn en 2×2-krysstabell for å beregne Fishers eksakte test. Sammenlign tosidig og ensidige p-verdier og få utvalgets oddsratio for to grupper.",
+      },
+      pl: {
+        name: "Kalkulator dokładnego testu Fishera",
+        description:
+          "Wprowadź tabelę kontyngencji 2×2, aby obliczyć dokładny test Fishera, porównać dwustronne i jednostronne wartości p oraz uzyskać iloraz szans z próby.",
+      },
+      pt: {
+        name: "Calculadora do teste exato de Fisher",
+        description:
+          "Introduza uma tabela de contingência 2×2 para calcular o teste exato de Fisher. Compare os valores p bilateral e unilaterais e obtenha a razão de chances amostral para dois grupos.",
+      },
+      ru: {
+        name: "Калькулятор точного критерия Фишера",
+        description:
+          "Введите таблицу сопряжённости 2×2, чтобы рассчитать точный критерий Фишера, сравнить двустороннее и односторонние p-значения и получить выборочное отношение шансов.",
+      },
+      sv: {
+        name: "Kalkylator för Fishers exakta test",
+        description:
+          "Ange en 2×2-kontingenstabell för att beräkna Fishers exakta test. Jämför tvåsidigt och ensidiga p-värden och få stickprovets oddskvot för två grupper.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบแม่นตรงของฟิชเชอร์",
+        description:
+          "ป้อนตารางแจกแจงร่วม 2×2 เพื่อคำนวณการทดสอบแม่นตรงของฟิชเชอร์ เปรียบเทียบค่า p แบบสองทางและทางเดียว พร้อมอัตราส่วนออดส์ของตัวอย่างสองกลุ่ม",
+      },
+      tr: {
+        name: "Fisher Kesin Testi Hesaplayıcı",
+        description:
+          "Fisher kesin testini hesaplamak için 2×2 çapraz tablo girin. Çift ve tek yönlü p değerlerini karşılaştırın ve iki grup için örneklem odds oranını bulun.",
+      },
+      vi: {
+        name: "Máy tính kiểm định chính xác Fisher",
+        description:
+          "Nhập bảng chéo 2×2 để tính kiểm định chính xác Fisher. So sánh giá trị p hai phía và một phía, cùng tỷ số odds mẫu của hai nhóm.",
+      },
+      "zh-CN": {
+        name: "Fisher 精确检验计算器",
+        description:
+          "输入 2×2 列联表，计算 Fisher 精确检验。比较双侧和单侧 p 值，并计算两组的样本优势比。",
+      },
+      "zh-TW": {
+        name: "Fisher 精確檢定計算器",
+        description:
+          "輸入 2×2 列聯表，計算 Fisher 精確檢定。比較雙尾與單尾 p 值，並計算兩組的樣本勝算比。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "chi-square-test-calculator",
+      "ab-test-significance-calculator",
+      "probability-distribution-calculator",
+    ],
+  },
+  {
     slug: "fit-to-csv-converter",
     category: "spreadsheet",
     secondaryCategories: ["geo"],
@@ -242888,6 +243024,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "monthly-budget-calculator",
       "savings-withdrawal-calculator",
       "compound-interest-calculator",
+    ],
+  },
+  "fishers-exact-test-calculator": {
+    slug: "fishers-exact-test-calculator",
+    category: "math",
+    icon: "table-2",
+    tags: [
+      "Fisher exact test",
+      "2x2 contingency table",
+      "odds ratio",
+      "p-value",
+      "hypergeometric distribution",
+      "small samples",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار فيشر الدقيق",
+        description:
+          "أدخل جدول توافق 2×2 لحساب اختبار فيشر الدقيق ومقارنة قيم p الثنائية والأحادية الجانب ونسبة الأرجحية للعينة.",
+      },
+      de: {
+        name: "Rechner für den exakten Fisher-Test",
+        description:
+          "Gib eine 2×2-Kontingenztafel ein, um den exakten Fisher-Test zu berechnen. Vergleiche die zweiseitigen und einseitigen p-Werte und erhalte das Stichproben-Odds-Ratio für zwei Gruppen.",
+      },
+      en: {
+        name: "Fisher’s Exact Test Calculator",
+        description:
+          "Enter a 2×2 contingency table to calculate Fisher’s exact test. Compare the two-sided and one-sided p-values and get the sample odds ratio for two groups.",
+      },
+      es: {
+        name: "Calculadora de la prueba exacta de Fisher",
+        description:
+          "Introduce una tabla de contingencia 2×2 para calcular la prueba exacta de Fisher. Compara los valores p bilaterales y unilaterales y obtén la razón de momios muestral para dos grupos.",
+      },
+      fr: {
+        name: "Calculateur du test exact de Fisher",
+        description:
+          "Saisissez un tableau de contingence 2×2 pour calculer le test exact de Fisher. Comparez les valeurs p bilatérale et unilatérales et obtenez le rapport des cotes observé pour deux groupes.",
+      },
+      he: {
+        name: "מחשבון המבחן המדויק של פישר",
+        description:
+          "הזינו טבלת שכיחויות 2×2 לחישוב המבחן המדויק של פישר, להשוואת ערכי p דו־צדדיים וחד־צדדיים ולקבלת יחס הסיכויים במדגם.",
+      },
+      hi: {
+        name: "फिशर सटीक परीक्षण कैलकुलेटर",
+        description:
+          "फिशर सटीक परीक्षण के लिए 2×2 आकस्मिकता तालिका दर्ज करें। द्विपक्षीय और एकपक्षीय p-मूल्यों की तुलना करें और नमूने का ऑड्स अनुपात पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Uji Eksak Fisher",
+        description:
+          "Masukkan tabel kontingensi 2×2 untuk menghitung uji eksak Fisher. Bandingkan nilai p dua sisi dan satu sisi serta rasio odds sampel untuk dua kelompok.",
+      },
+      it: {
+        name: "Calcolatore del test esatto di Fisher",
+        description:
+          "Inserisci una tabella di contingenza 2×2 per calcolare il test esatto di Fisher. Confronta i valori p bilaterale e unilaterali e ottieni l’odds ratio campionario per due gruppi.",
+      },
+      ja: {
+        name: "フィッシャーの正確確率検定計算機",
+        description:
+          "2×2 分割表を入力してフィッシャーの正確確率検定を計算します。両側・片側 p 値と、2 群の標本オッズ比を確認できます。",
+      },
+      ko: {
+        name: "피셔의 정확 검정 계산기",
+        description:
+          "2×2 분할표를 입력해 피셔의 정확 검정을 계산합니다. 양측 및 단측 p값과 두 집단의 표본 오즈비를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Ujian Tepat Fisher",
+        description:
+          "Masukkan jadual kontingensi 2×2 untuk mengira ujian tepat Fisher. Bandingkan nilai p dua hala dan satu hala serta nisbah odds sampel bagi dua kumpulan.",
+      },
+      nl: {
+        name: "Rekenmachine voor Fishers exacte toets",
+        description:
+          "Voer een 2×2-kruistabel in om Fishers exacte toets te berekenen. Vergelijk de tweezijdige en eenzijdige p-waarden en krijg de steekproef-oddsratio voor twee groepen.",
+      },
+      no: {
+        name: "Kalkulator for Fishers eksakte test",
+        description:
+          "Skriv inn en 2×2-krysstabell for å beregne Fishers eksakte test. Sammenlign tosidig og ensidige p-verdier og få utvalgets oddsratio for to grupper.",
+      },
+      pl: {
+        name: "Kalkulator dokładnego testu Fishera",
+        description:
+          "Wprowadź tabelę kontyngencji 2×2, aby obliczyć dokładny test Fishera, porównać dwustronne i jednostronne wartości p oraz uzyskać iloraz szans z próby.",
+      },
+      pt: {
+        name: "Calculadora do teste exato de Fisher",
+        description:
+          "Introduza uma tabela de contingência 2×2 para calcular o teste exato de Fisher. Compare os valores p bilateral e unilaterais e obtenha a razão de chances amostral para dois grupos.",
+      },
+      ru: {
+        name: "Калькулятор точного критерия Фишера",
+        description:
+          "Введите таблицу сопряжённости 2×2, чтобы рассчитать точный критерий Фишера, сравнить двустороннее и односторонние p-значения и получить выборочное отношение шансов.",
+      },
+      sv: {
+        name: "Kalkylator för Fishers exakta test",
+        description:
+          "Ange en 2×2-kontingenstabell för att beräkna Fishers exakta test. Jämför tvåsidigt och ensidiga p-värden och få stickprovets oddskvot för två grupper.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบแม่นตรงของฟิชเชอร์",
+        description:
+          "ป้อนตารางแจกแจงร่วม 2×2 เพื่อคำนวณการทดสอบแม่นตรงของฟิชเชอร์ เปรียบเทียบค่า p แบบสองทางและทางเดียว พร้อมอัตราส่วนออดส์ของตัวอย่างสองกลุ่ม",
+      },
+      tr: {
+        name: "Fisher Kesin Testi Hesaplayıcı",
+        description:
+          "Fisher kesin testini hesaplamak için 2×2 çapraz tablo girin. Çift ve tek yönlü p değerlerini karşılaştırın ve iki grup için örneklem odds oranını bulun.",
+      },
+      vi: {
+        name: "Máy tính kiểm định chính xác Fisher",
+        description:
+          "Nhập bảng chéo 2×2 để tính kiểm định chính xác Fisher. So sánh giá trị p hai phía và một phía, cùng tỷ số odds mẫu của hai nhóm.",
+      },
+      "zh-CN": {
+        name: "Fisher 精确检验计算器",
+        description:
+          "输入 2×2 列联表，计算 Fisher 精确检验。比较双侧和单侧 p 值，并计算两组的样本优势比。",
+      },
+      "zh-TW": {
+        name: "Fisher 精確檢定計算器",
+        description:
+          "輸入 2×2 列聯表，計算 Fisher 精確檢定。比較雙尾與單尾 p 值，並計算兩組的樣本勝算比。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "chi-square-test-calculator",
+      "ab-test-significance-calculator",
+      "probability-distribution-calculator",
     ],
   },
   "fit-to-csv-converter": {

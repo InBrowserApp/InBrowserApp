@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Uji Eksak Fisher",
+  "description": "Masukkan tabel kontingensi 2×2 untuk menghitung uji eksak Fisher. Bandingkan nilai p dua sisi dan satu sisi serta rasio odds sampel untuk dua kelompok."
+}

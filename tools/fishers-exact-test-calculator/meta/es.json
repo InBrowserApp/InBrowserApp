@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de la prueba exacta de Fisher",
+  "description": "Introduce una tabla de contingencia 2×2 para calcular la prueba exacta de Fisher. Compara los valores p bilaterales y unilaterales y obtén la razón de momios muestral para dos grupos."
+}
