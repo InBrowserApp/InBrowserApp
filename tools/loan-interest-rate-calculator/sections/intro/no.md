@@ -2,7 +2,7 @@
 
 En forhandler kan oppgi en månedsbetaling uten å vise renten. Skriv inn beløpet som finansieres etter eventuell egenkapital, delen av hver betaling som dekker avdrag og renter, og antall betalinger. For fire år skriver du inn 48 måneder.
 
-Låner du for eksempel 8 000 og betaler 200 i måneden i 48 måneder, betaler du tilbake 9 600, inkludert 1 600 i renter. Beregnet månedsrente er 0,7701 %, nominell årsrente 9,2418 % og effektiv årsrente 9,6435 %. Deler du de samlede rentene på det opprinnelige lånet og deretter på fire, får du bare 5 %, fordi beregningen overser at restgjelden synker.
+Låner du for eksempel 8000 og betaler 200 i måneden i 48 måneder, betaler du tilbake 9 600, inkludert 1 600 i renter. Beregnet månedsrente er 0,7701 %, nominell årsrente 9,2418 % og effektiv årsrente 9,6435 %. Deler du de samlede rentene på det opprinnelige lånet og deretter på fire, får du bare 5 %, fordi beregningen overser at restgjelden synker.
 
 ## Slik fungerer kalkulatoren
 

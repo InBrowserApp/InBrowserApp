@@ -2,7 +2,7 @@
 
 Bir satıcı faiz oranını göstermeden aylık taksiti söyleyebilir. Peşinat sonrası finanse edilen tutarı, her taksidin anapara ve faize ayrılan kısmını ve taksit sayısını girin. Dört yıllık bir kredi için 48 ay girin.
 
-Örneğin 8.000 borç alıp 48 ay boyunca ayda 200 ödemek, 1.600 faizi de içeren toplam 9.600 geri ödeme demektir. Tahmini aylık oran %0,7701, nominal yıllık oran %9,2418 ve efektif yıllık oran %9,6435'tir. Toplam faizi ilk kredi tutarına ve sonra dörde bölmek yalnızca %5 verir; çünkü azalan borç bakiyesini dikkate almaz.
+Örneğin 8000 borç alıp 48 ay boyunca ayda 200 ödemek, 1.600 faizi de içeren toplam 9.600 geri ödeme demektir. Tahmini aylık oran %0,7701, nominal yıllık oran %9,2418 ve efektif yıllık oran %9,6435'tir. Toplam faizi ilk kredi tutarına ve sonra dörde bölmek yalnızca %5 verir; çünkü azalan borç bakiyesini dikkate almaz.
 
 ## Hesaplama nasıl çalışır?
 

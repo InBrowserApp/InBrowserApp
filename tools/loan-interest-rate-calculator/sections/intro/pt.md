@@ -2,7 +2,7 @@
 
 Um vendedor pode indicar uma prestação mensal sem mostrar a taxa de juros. Introduza o valor financiado após a entrada, a parte de cada prestação destinada ao capital e aos juros e o número de pagamentos. Para quatro anos, introduza 48 meses.
 
-Por exemplo, pedir 8.000 e pagar 200 por mês durante 48 meses significa devolver 9.600, incluindo 1.600 de juros. A taxa mensal estimada é 0,7701%, a taxa anual nominal é 9,2418% e a taxa anual efetiva é 9,6435%. Dividir os juros totais pelo empréstimo inicial e depois por quatro dá apenas 5%, pois ignora a diminuição do saldo em dívida.
+Por exemplo, pedir 8000 e pagar 200 por mês durante 48 meses significa devolver 9.600, incluindo 1.600 de juros. A taxa mensal estimada é 0,7701%, a taxa anual nominal é 9,2418% e a taxa anual efetiva é 9,6435%. Dividir os juros totais pelo empréstimo inicial e depois por quatro dá apenas 5%, pois ignora a diminuição do saldo em dívida.
 
 ## Como funciona a calculadora
 

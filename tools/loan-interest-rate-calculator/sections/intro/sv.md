@@ -2,7 +2,7 @@
 
 En säljare kan ange en månadsbetalning utan att visa räntan. Ange det finansierade beloppet efter eventuell kontantinsats, den del av varje betalning som täcker amortering och ränta samt antalet betalningar. För fyra år anger du 48 månader.
 
-Om du till exempel lånar 8 000 och betalar 200 i månaden i 48 månader betalar du tillbaka 9 600, varav 1 600 i ränta. Den beräknade månadsräntan är 0,7701 %, den nominella årsräntan 9,2418 % och den effektiva årsräntan 9,6435 %. Om du delar den totala räntan med det ursprungliga lånet och sedan med fyra får du bara 5 %, eftersom beräkningen bortser från att skulden minskar.
+Om du till exempel lånar 8000 och betalar 200 i månaden i 48 månader betalar du tillbaka 9 600, varav 1 600 i ränta. Den beräknade månadsräntan är 0,7701 %, den nominella årsräntan 9,2418 % och den effektiva årsräntan 9,6435 %. Om du delar den totala räntan med det ursprungliga lånet och sedan med fyra får du bara 5 %, eftersom beräkningen bortser från att skulden minskar.
 
 ## Så fungerar kalkylatorn
 

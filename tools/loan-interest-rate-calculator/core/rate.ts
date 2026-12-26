@@ -37,11 +37,13 @@ export function calculate(input: Quote, lang: string) {
       raw.length <= 32 && !/[eE]/.test(raw)
         ? parseDecimalText(raw, lang, { allowGrouping: false })
         : null
-    const value = parsed?.kind === "valid" ? new D(parsed.value) : null
+    // Check written digits before Decimal drops zeros from ambiguous inputs like 8.000.
+    const text = parsed?.kind === "valid" ? parsed.value : ""
+    const value = text ? new D(text) : null
     if (key === "months") {
-      if (!value?.isInteger() || value.lt(1) || value.gt(600))
+      if (!value || text.includes(".") || value.lt(1) || value.gt(600))
         errors[key] = "termError"
-    } else if (!value || value.lte(0) || value.gt(1e12) || value.dp() > 2)
+    } else if (!value || value.lte(0) || value.gt(1e12) || /\.\d{3}/.test(text))
       errors[key] = "moneyError"
     return errors[key] ? undefined : value
   }

@@ -2,7 +2,7 @@
 
 Een verkoper kan een maandbedrag noemen zonder de rente te tonen. Vul het gefinancierde bedrag na een eventuele aanbetaling in, het deel van elke betaling voor aflossing en rente en het aantal betalingen. Vul voor vier jaar 48 maanden in.
 
-Bijvoorbeeld: u leent 8.000 en betaalt 48 maanden lang 200 per maand. Dan betaalt u 9.600 terug, waaronder 1.600 rente. De geschatte maandrente is 0,7701%, de nominale jaarrente 9,2418% en de effectieve jaarrente 9,6435%. De totale rente delen door de oorspronkelijke lening en daarna door vier geeft slechts 5%, omdat de dalende schuld buiten beschouwing blijft.
+Bijvoorbeeld: u leent 8000 en betaalt 48 maanden lang 200 per maand. Dan betaalt u 9.600 terug, waaronder 1.600 rente. De geschatte maandrente is 0,7701%, de nominale jaarrente 9,2418% en de effectieve jaarrente 9,6435%. De totale rente delen door de oorspronkelijke lening en daarna door vier geeft slechts 5%, omdat de dalende schuld buiten beschouwing blijft.
 
 ## Hoe werkt de calculator?
 

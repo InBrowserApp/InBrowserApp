@@ -2,7 +2,7 @@
 
 Sprzedawca może podać miesięczną ratę bez wskazania oprocentowania. Wpisz kwotę finansowania po odjęciu wpłaty własnej, część raty obejmującą kapitał i odsetki oraz liczbę rat. Dla kredytu na cztery lata wpisz 48 miesięcy.
 
-Na przykład kredyt w wysokości 8 000 spłacany po 200 miesięcznie przez 48 miesięcy oznacza łączną spłatę 9 600, w tym 1 600 odsetek. Szacowana stopa miesięczna wynosi 0,7701%, nominalna roczna 9,2418%, a efektywna roczna 9,6435%. Podzielenie łącznych odsetek przez początkową kwotę kredytu, a następnie przez cztery daje tylko 5%, ponieważ pomija malejące saldo.
+Na przykład kredyt w wysokości 8000 spłacany po 200 miesięcznie przez 48 miesięcy oznacza łączną spłatę 9 600, w tym 1 600 odsetek. Szacowana stopa miesięczna wynosi 0,7701%, nominalna roczna 9,2418%, a efektywna roczna 9,6435%. Podzielenie łącznych odsetek przez początkową kwotę kredytu, a następnie przez cztery daje tylko 5%, ponieważ pomija malejące saldo.
 
 ## Jak działa kalkulator
 

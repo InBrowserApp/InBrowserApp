@@ -2,7 +2,7 @@
 
 Un vendeur peut annoncer une mensualité sans préciser le taux. Saisissez le montant financé après apport, la part de chaque mensualité consacrée au capital et aux intérêts, puis le nombre de paiements. Pour quatre ans, indiquez 48 mois.
 
-Par exemple, emprunter 8 000 et payer 200 par mois pendant 48 mois revient à rembourser 9 600, dont 1 600 d’intérêts. Le taux mensuel estimé est de 0,7701 %, le taux annuel nominal de 9,2418 % et le taux annuel effectif de 9,6435 %. Diviser les intérêts totaux par le montant initial puis par quatre donne seulement 5 %, car ce calcul ignore la baisse du capital restant dû.
+Par exemple, emprunter 8000 et payer 200 par mois pendant 48 mois revient à rembourser 9 600, dont 1 600 d’intérêts. Le taux mensuel estimé est de 0,7701 %, le taux annuel nominal de 9,2418 % et le taux annuel effectif de 9,6435 %. Diviser les intérêts totaux par le montant initial puis par quatre donne seulement 5 %, car ce calcul ignore la baisse du capital restant dû.
 
 ## Fonctionnement du calculateur
 

@@ -2,7 +2,7 @@
 
 Penjual dapat menyebutkan angsuran bulanan tanpa menunjukkan suku bunga. Masukkan jumlah yang dibiayai setelah uang muka, bagian setiap pembayaran untuk pokok dan bunga, serta jumlah pembayaran. Untuk pinjaman empat tahun, masukkan 48 bulan.
 
-Contohnya, meminjam 8,000 dan membayar 200 per bulan selama 48 bulan berarti total pembayaran 9,600, termasuk bunga 1,600. Perkiraan suku bunga bulanan adalah 0.7701%, suku bunga nominal tahunan 9.2418%, dan suku bunga efektif tahunan 9.6435%. Membagi total bunga dengan pinjaman awal lalu dengan empat hanya menghasilkan 5% karena mengabaikan saldo yang menurun.
+Contohnya, meminjam 8000 dan membayar 200 per bulan selama 48 bulan berarti total pembayaran 9.600, termasuk bunga 1.600. Perkiraan suku bunga bulanan adalah 0,7701%, suku bunga nominal tahunan 9,2418%, dan suku bunga efektif tahunan 9,6435%. Membagi total bunga dengan pinjaman awal lalu dengan empat hanya menghasilkan 5% karena mengabaikan saldo yang menurun.
 
 ## Cara kerja kalkulator
 

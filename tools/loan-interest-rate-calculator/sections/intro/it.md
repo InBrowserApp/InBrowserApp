@@ -2,7 +2,7 @@
 
 Un venditore può indicare una rata mensile senza mostrare il tasso. Inserisci l’importo finanziato dopo l’anticipo, la parte di ogni rata destinata a capitale e interessi e il numero di rate. Per quattro anni, inserisci 48 mesi.
 
-Per esempio, prendere in prestito 8.000 e pagare 200 al mese per 48 mesi significa restituire 9.600, inclusi 1.600 di interessi. Il tasso mensile stimato è 0,7701%, quello annuo nominale 9,2418% e quello annuo effettivo 9,6435%. Dividendo gli interessi totali per il prestito iniziale e poi per quattro si ottiene solo il 5%, perché non si considera la riduzione del debito residuo.
+Per esempio, prendere in prestito 8000 e pagare 200 al mese per 48 mesi significa restituire 9.600, inclusi 1.600 di interessi. Il tasso mensile stimato è 0,7701%, quello annuo nominale 9,2418% e quello annuo effettivo 9,6435%. Dividendo gli interessi totali per il prestito iniziale e poi per quattro si ottiene solo il 5%, perché non si considera la riduzione del debito residuo.
 
 ## Come funziona il calcolatore
 

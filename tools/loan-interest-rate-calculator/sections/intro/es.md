@@ -2,7 +2,7 @@
 
 Un vendedor puede indicar una cuota mensual sin mostrar el tipo de interés. Introduce el importe financiado tras la entrada, la parte de cada cuota destinada a capital e intereses y el número de pagos. Para cuatro años, introduce 48 meses.
 
-Por ejemplo, pedir 8.000 y pagar 200 al mes durante 48 meses supone devolver 9.600, incluidos 1.600 de intereses. El tipo mensual estimado es 0,7701 %, el nominal anual 9,2418 % y el efectivo anual 9,6435 %. Dividir los intereses totales entre el préstamo inicial y después entre cuatro da solo un 5 %, porque no tiene en cuenta la reducción del saldo pendiente.
+Por ejemplo, pedir 8000 y pagar 200 al mes durante 48 meses supone devolver 9.600, incluidos 1.600 de intereses. El tipo mensual estimado es 0,7701 %, el nominal anual 9,2418 % y el efectivo anual 9,6435 %. Dividir los intereses totales entre el préstamo inicial y después entre cuatro da solo un 5 %, porque no tiene en cuenta la reducción del saldo pendiente.
 
 ## Cómo funciona la calculadora
 

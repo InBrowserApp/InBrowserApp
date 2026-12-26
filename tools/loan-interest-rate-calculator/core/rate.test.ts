@@ -39,6 +39,10 @@ it("accepts local decimal marks and digits without guessing grouping", () => {
   expect(rates("30,15", "10,05", "3", "de").interest.isZero()).toBe(true)
   expect(rates("٣٠٫١٥", "١٠٫٠٥", "٣", "ar").interest.isZero()).toBe(true)
   expect(rates("8,000", "200", "48")).toBeNull()
+  expect(rates("8.000", "200", "48")).toBeNull()
+  expect(rates("8,000", "200", "48", "de")).toBeNull()
+  expect(rates("8000", "200.000", "48")).toBeNull()
+  expect(rates("8000", "200", "48.000")).toBeNull()
 })
 
 it("requires valid monthly terms and cent amounts", () => {

@@ -2,7 +2,7 @@
 
 Ein Händler nennt möglicherweise eine Monatsrate, ohne den Zinssatz auszuweisen. Geben Sie den finanzierten Betrag nach Abzug einer Anzahlung, den Anteil jeder Rate für Tilgung und Zinsen sowie die Anzahl der Raten ein. Bei vier Jahren sind das 48 Monate.
 
-Beispiel: Ein Kredit über 8.000 mit 48 Monatsraten zu 200 ergibt eine Rückzahlung von 9.600, darunter 1.600 Zinsen. Der geschätzte Monatszins beträgt 0,7701 %, der nominale Jahreszins 9,2418 % und der effektive Jahreszins 9,6435 %. Teilt man die Gesamtzinsen durch den ursprünglichen Kreditbetrag und dann durch vier, erhält man nur 5 %, da die sinkende Restschuld unberücksichtigt bleibt.
+Beispiel: Ein Kredit über 8000 mit 48 Monatsraten zu 200 ergibt eine Rückzahlung von 9.600, darunter 1.600 Zinsen. Der geschätzte Monatszins beträgt 0,7701 %, der nominale Jahreszins 9,2418 % und der effektive Jahreszins 9,6435 %. Teilt man die Gesamtzinsen durch den ursprünglichen Kreditbetrag und dann durch vier, erhält man nur 5 %, da die sinkende Restschuld unberücksichtigt bleibt.
 
 ## So funktioniert der Rechner
 

@@ -2,7 +2,7 @@
 
 A dealer may quote a monthly payment without showing the interest rate. Enter the amount financed after any down payment, the portion of each payment that covers principal and interest, and the number of payments. For a four-year loan, enter 48 months.
 
-For example, borrowing 8,000 and paying 200 a month for 48 months means repaying 9,600, including 1,600 in interest. The estimated monthly rate is 0.7701%, the nominal annual rate is 9.2418% and the effective annual rate is 9.6435%. Dividing the total interest by the original loan and then by four gives only 5% because it ignores the declining balance.
+For example, borrowing 8000 and paying 200 a month for 48 months means repaying 9,600, including 1,600 in interest. The estimated monthly rate is 0.7701%, the nominal annual rate is 9.2418% and the effective annual rate is 9.6435%. Dividing the total interest by the original loan and then by four gives only 5% because it ignores the declining balance.
 
 ## How the calculator works
 

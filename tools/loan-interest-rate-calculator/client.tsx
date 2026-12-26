@@ -53,17 +53,8 @@ export default function LoanInterestRateCalculator({
               first.current?.focus()
             }}
           >
-            {empty ? (
-              <>
-                <BookOpen />
-                {m.example}
-              </>
-            ) : (
-              <>
-                <Eraser />
-                {m.clear}
-              </>
-            )}
+            {empty ? <BookOpen /> : <Eraser />}
+            {empty ? m.example : m.clear}
           </Button>
         </div>
         {fields.map((key) => {
@@ -134,7 +125,11 @@ export default function LoanInterestRateCalculator({
                   : "text-sm text-muted-foreground"
               }
             >
-              {shortfall ? m.shortfall : m.empty}
+              {shortfall
+                ? m.shortfall
+                : Object.keys(errors).length
+                  ? "—"
+                  : m.empty}
             </p>
           )}
         </div>

@@ -2,7 +2,7 @@
 
 Penjual mungkin menyatakan bayaran bulanan tanpa menunjukkan kadar faedah. Masukkan jumlah yang dibiayai selepas bayaran pendahuluan, bahagian setiap bayaran untuk prinsipal dan faedah, serta bilangan bayaran. Untuk pinjaman empat tahun, masukkan 48 bulan.
 
-Contohnya, meminjam 8,000 dan membayar 200 sebulan selama 48 bulan bermakna jumlah bayaran balik ialah 9,600, termasuk faedah 1,600. Anggaran kadar bulanan ialah 0.7701%, kadar nominal tahunan ialah 9.2418% dan kadar efektif tahunan ialah 9.6435%. Membahagikan jumlah faedah dengan pinjaman asal dan kemudian dengan empat hanya menghasilkan 5% kerana baki yang berkurang diabaikan.
+Contohnya, meminjam 8000 dan membayar 200 sebulan selama 48 bulan bermakna jumlah bayaran balik ialah 9,600, termasuk faedah 1,600. Anggaran kadar bulanan ialah 0.7701%, kadar nominal tahunan ialah 9.2418% dan kadar efektif tahunan ialah 9.6435%. Membahagikan jumlah faedah dengan pinjaman asal dan kemudian dengan empat hanya menghasilkan 5% kerana baki yang berkurang diabaikan.
 
 ## Cara kalkulator berfungsi
 

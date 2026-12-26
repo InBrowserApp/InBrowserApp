@@ -15,6 +15,7 @@ it("clears stale results and recovers from missing or invalid quotes", () => {
   fireEvent.change(payment, { target: { value: "-1" } })
   expect(payment.getAttribute("aria-invalid")).toBe("true")
   expect(screen.getByText(m.moneyError)).toBeTruthy()
+  expect(status.textContent).not.toContain(m.empty)
   fireEvent.click(screen.getByText(m.clear))
   expect(document.activeElement).toBe(screen.getByLabelText(m.amount))
   expect(status.textContent).toContain(m.empty)

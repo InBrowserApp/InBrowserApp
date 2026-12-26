@@ -2,7 +2,7 @@
 
 Người bán có thể báo khoản trả hàng tháng mà không cho biết lãi suất. Nhập số tiền vay sau khi trừ tiền trả trước, phần mỗi kỳ trả dành cho gốc và lãi, cùng số kỳ trả. Với khoản vay bốn năm, nhập 48 tháng.
 
-Ví dụ, vay 8,000 và trả 200 mỗi tháng trong 48 tháng nghĩa là trả tổng cộng 9,600, trong đó có 1,600 tiền lãi. Lãi suất tháng ước tính là 0.7701%, lãi suất danh nghĩa hàng năm là 9.2418% và lãi suất hiệu dụng hàng năm là 9.6435%. Lấy tổng lãi chia cho khoản vay ban đầu rồi chia cho bốn chỉ được 5% vì cách đó bỏ qua dư nợ giảm dần.
+Ví dụ, vay 8000 và trả 200 mỗi tháng trong 48 tháng nghĩa là trả tổng cộng 9.600, trong đó có 1.600 tiền lãi. Lãi suất tháng ước tính là 0,7701%, lãi suất danh nghĩa hàng năm là 9,2418% và lãi suất hiệu dụng hàng năm là 9,6435%. Lấy tổng lãi chia cho khoản vay ban đầu rồi chia cho bốn chỉ được 5% vì cách đó bỏ qua dư nợ giảm dần.
 
 ## Cách tính hoạt động
 
