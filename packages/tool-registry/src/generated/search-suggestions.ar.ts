@@ -6448,6 +6448,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "finance",
+    name: "حاسبة المتوسط المرجح لتكلفة رأس المال WACC",
+    slug: "wacc-calculator",
+  },
+  {
     category: "math",
     name: "حاسبة نسبة محيط الخصر إلى الطول",
     slug: "waist-to-height-ratio-calculator",

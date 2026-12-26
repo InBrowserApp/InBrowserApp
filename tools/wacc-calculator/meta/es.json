@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora del WACC",
+  "description": "Calcula el coste medio ponderado de capital (WACC) a partir del patrimonio, la deuda y los tipos aplicables. Consulta las ponderaciones, el coste de la deuda después de impuestos y el WACC anual."
+}

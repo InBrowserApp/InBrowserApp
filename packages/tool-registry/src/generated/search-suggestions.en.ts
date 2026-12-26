@@ -6448,6 +6448,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "finance",
+    name: "WACC Calculator",
+    slug: "wacc-calculator",
+  },
+  {
     category: "math",
     name: "Waist-to-Height Ratio Calculator",
     slug: "waist-to-height-ratio-calculator",

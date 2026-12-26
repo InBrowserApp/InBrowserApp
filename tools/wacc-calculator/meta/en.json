@@ -1,0 +1,4 @@
+{
+  "name": "WACC Calculator",
+  "description": "Calculate the weighted average cost of capital (WACC) from equity, debt and tax rates. See each funding weight, the after-tax cost of debt and the annual WACC."
+}

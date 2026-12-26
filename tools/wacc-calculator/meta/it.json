@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del WACC",
+  "description": "Calcola il costo medio ponderato del capitale (WACC) a partire da capitale proprio, debito e aliquote applicabili. Visualizza i pesi delle fonti, il costo del debito dopo le imposte e il WACC annuo."
+}

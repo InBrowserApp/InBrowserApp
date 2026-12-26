@@ -1,0 +1,4 @@
+{
+  "name": "WACC-kalkulator",
+  "description": "Beregn vektet gjennomsnittlig kapitalkostnad (WACC) fra egenkapital, gjeld og skatt. Se vektene, gjeldskostnad etter skatt og årlig WACC."
+}

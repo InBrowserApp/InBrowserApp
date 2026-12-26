@@ -118590,6 +118590,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "wacc-calculator",
+    language: "ar",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "de",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "en",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "es",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "fr",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "he",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "hi",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "id",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "it",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "ja",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "ko",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "ms",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "nl",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "no",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "pl",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "pt",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "ru",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "sv",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "th",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "tr",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "vi",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "wacc-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "waist-to-height-ratio-calculator",
     language: "ar",
   },

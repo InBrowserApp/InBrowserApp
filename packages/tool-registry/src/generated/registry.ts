@@ -172813,6 +172813,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "wacc-calculator",
+    category: "finance",
+    icon: "chart-pie",
+    tags: [
+      "WACC calculator",
+      "weighted average cost of capital",
+      "cost of equity",
+      "after-tax cost of debt",
+      "capital structure",
+      "discount rate",
+      "DCF",
+      "corporate finance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المتوسط المرجح لتكلفة رأس المال WACC",
+        description:
+          "احسب المتوسط المرجح لتكلفة رأس المال من حقوق الملكية والدين والضريبة، واعرض الأوزان وتكلفة الدين بعد الضريبة.",
+      },
+      de: {
+        name: "WACC-Rechner",
+        description:
+          "Berechne die gewichteten durchschnittlichen Kapitalkosten (WACC) aus Eigenkapital, Fremdkapital und Steuersatz. Sieh Finanzierungsgewichte, Fremdkapitalkosten nach Steuern und jährlichen WACC.",
+      },
+      en: {
+        name: "WACC Calculator",
+        description:
+          "Calculate the weighted average cost of capital (WACC) from equity, debt and tax rates. See each funding weight, the after-tax cost of debt and the annual WACC.",
+      },
+      es: {
+        name: "Calculadora del WACC",
+        description:
+          "Calcula el coste medio ponderado de capital (WACC) a partir del patrimonio, la deuda y los tipos aplicables. Consulta las ponderaciones, el coste de la deuda después de impuestos y el WACC anual.",
+      },
+      fr: {
+        name: "Calculateur de CMPC",
+        description:
+          "Calculez le coût moyen pondéré du capital (CMPC ou WACC) à partir des fonds propres, de la dette et des taux applicables. Consultez les pondérations, le coût de la dette après impôt et le CMPC annuel.",
+      },
+      he: {
+        name: "מחשבון עלות הון ממוצעת משוקללת WACC",
+        description:
+          "חשבו עלות הון ממוצעת משוקללת מהון עצמי, חוב ומס וצפו במשקלים ובעלות החוב לאחר מס.",
+      },
+      hi: {
+        name: "पूंजी की भारित औसत लागत कैलकुलेटर (WACC)",
+        description:
+          "इक्विटी, ऋण और कर दर से पूंजी की भारित औसत लागत और वित्तपोषण भार निकालें।",
+      },
+      id: {
+        name: "Kalkulator WACC",
+        description:
+          "Hitung biaya modal rata-rata tertimbang dari ekuitas, utang dan pajak. Lihat bobot pendanaan dan biaya utang setelah pajak.",
+      },
+      it: {
+        name: "Calcolatore del WACC",
+        description:
+          "Calcola il costo medio ponderato del capitale (WACC) a partire da capitale proprio, debito e aliquote applicabili. Visualizza i pesi delle fonti, il costo del debito dopo le imposte e il WACC annuo.",
+      },
+      ja: {
+        name: "加重平均資本コスト計算機",
+        description:
+          "株主資本、負債、税率から加重平均資本コスト（WACC）を計算。各資金調達源の構成比、税引後負債コスト、年間 WACC を確認できます。",
+      },
+      ko: {
+        name: "가중평균자본비용 계산기",
+        description:
+          "자기자본, 부채와 세율로 가중평균자본비용(WACC)을 계산하고 각 자금 조달 비중, 세후 부채비용과 연간 WACC를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator WACC",
+        description:
+          "Kira kos modal purata berwajaran daripada ekuiti, hutang dan cukai. Lihat wajaran pembiayaan dan kos hutang selepas cukai.",
+      },
+      nl: {
+        name: "WACC berekenen",
+        description:
+          "Bereken de gewogen gemiddelde vermogenskostenvoet (WACC) uit eigen vermogen, schuld en belastingtarief. Bekijk de wegingsfactoren, schuldkosten na belasting en jaarlijkse WACC.",
+      },
+      no: {
+        name: "WACC-kalkulator",
+        description:
+          "Beregn vektet gjennomsnittlig kapitalkostnad (WACC) fra egenkapital, gjeld og skatt. Se vektene, gjeldskostnad etter skatt og årlig WACC.",
+      },
+      pl: {
+        name: "Kalkulator WACC",
+        description:
+          "Oblicz średni ważony koszt kapitału (WACC) z kapitału własnego, długu i podatku. Sprawdź wagi finansowania, koszt długu po podatku i roczny WACC.",
+      },
+      pt: {
+        name: "Calculadora de WACC",
+        description:
+          "Calcule o custo médio ponderado de capital (WACC) a partir do capital próprio, da dívida e das taxas aplicáveis. Veja os pesos das fontes, o custo da dívida após impostos e o WACC anual.",
+      },
+      ru: {
+        name: "Калькулятор WACC",
+        description:
+          "Рассчитайте средневзвешенную стоимость капитала (WACC) по собственному капиталу, долгу и налогу. Узнайте доли финансирования, стоимость долга после налога и годовую WACC.",
+      },
+      sv: {
+        name: "WACC-kalkylator",
+        description:
+          "Beräkna vägd genomsnittlig kapitalkostnad (WACC) från eget kapital, skulder och skatt. Se finansieringsvikter, skuldkostnad efter skatt och årlig WACC.",
+      },
+      th: {
+        name: "เครื่องคำนวณต้นทุนเงินทุนถัวเฉลี่ยถ่วงน้ำหนัก",
+        description:
+          "คำนวณต้นทุนเงินทุนถัวเฉลี่ยถ่วงน้ำหนัก (WACC) จากส่วนของผู้ถือหุ้น หนี้ และอัตราภาษี พร้อมดูสัดส่วนเงินทุน ต้นทุนหนี้หลังภาษี และ WACC รายปี",
+      },
+      tr: {
+        name: "AOSM Hesaplayıcı",
+        description:
+          "Öz kaynak, borç ve vergi oranlarından ağırlıklı ortalama sermaye maliyetini (AOSM veya WACC) hesaplayın. Finansman ağırlıklarını, vergi sonrası borç maliyetini ve yıllık AOSM’yi görün.",
+      },
+      vi: {
+        name: "Máy tính chi phí sử dụng vốn bình quân gia quyền",
+        description:
+          "Tính chi phí sử dụng vốn bình quân gia quyền (WACC) từ vốn chủ sở hữu, nợ và thuế suất; xem tỷ trọng từng nguồn vốn, chi phí nợ sau thuế và WACC hằng năm.",
+      },
+      "zh-CN": {
+        name: "加权平均资本成本计算器",
+        description:
+          "根据股权、债务和税率计算加权平均资本成本（WACC），查看各融资来源的权重、税后债务成本和年度 WACC。",
+      },
+      "zh-TW": {
+        name: "加權平均資金成本計算機",
+        description:
+          "根據權益、負債與稅率計算加權平均資金成本（WACC），查看各資金來源的權重、稅後負債成本及年度 WACC。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "npv-calculator",
+      "irr-calculator",
+      "bond-yield-calculator",
+      "payback-period-calculator",
+    ],
+  },
+  {
     slug: "waist-to-height-ratio-calculator",
     category: "math",
     icon: "ruler",
@@ -353176,6 +353315,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "dew-point-calculator",
       "unit-converter",
       "plant-spacing-calculator",
+    ],
+  },
+  "wacc-calculator": {
+    slug: "wacc-calculator",
+    category: "finance",
+    icon: "chart-pie",
+    tags: [
+      "WACC calculator",
+      "weighted average cost of capital",
+      "cost of equity",
+      "after-tax cost of debt",
+      "capital structure",
+      "discount rate",
+      "DCF",
+      "corporate finance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المتوسط المرجح لتكلفة رأس المال WACC",
+        description:
+          "احسب المتوسط المرجح لتكلفة رأس المال من حقوق الملكية والدين والضريبة، واعرض الأوزان وتكلفة الدين بعد الضريبة.",
+      },
+      de: {
+        name: "WACC-Rechner",
+        description:
+          "Berechne die gewichteten durchschnittlichen Kapitalkosten (WACC) aus Eigenkapital, Fremdkapital und Steuersatz. Sieh Finanzierungsgewichte, Fremdkapitalkosten nach Steuern und jährlichen WACC.",
+      },
+      en: {
+        name: "WACC Calculator",
+        description:
+          "Calculate the weighted average cost of capital (WACC) from equity, debt and tax rates. See each funding weight, the after-tax cost of debt and the annual WACC.",
+      },
+      es: {
+        name: "Calculadora del WACC",
+        description:
+          "Calcula el coste medio ponderado de capital (WACC) a partir del patrimonio, la deuda y los tipos aplicables. Consulta las ponderaciones, el coste de la deuda después de impuestos y el WACC anual.",
+      },
+      fr: {
+        name: "Calculateur de CMPC",
+        description:
+          "Calculez le coût moyen pondéré du capital (CMPC ou WACC) à partir des fonds propres, de la dette et des taux applicables. Consultez les pondérations, le coût de la dette après impôt et le CMPC annuel.",
+      },
+      he: {
+        name: "מחשבון עלות הון ממוצעת משוקללת WACC",
+        description:
+          "חשבו עלות הון ממוצעת משוקללת מהון עצמי, חוב ומס וצפו במשקלים ובעלות החוב לאחר מס.",
+      },
+      hi: {
+        name: "पूंजी की भारित औसत लागत कैलकुलेटर (WACC)",
+        description:
+          "इक्विटी, ऋण और कर दर से पूंजी की भारित औसत लागत और वित्तपोषण भार निकालें।",
+      },
+      id: {
+        name: "Kalkulator WACC",
+        description:
+          "Hitung biaya modal rata-rata tertimbang dari ekuitas, utang dan pajak. Lihat bobot pendanaan dan biaya utang setelah pajak.",
+      },
+      it: {
+        name: "Calcolatore del WACC",
+        description:
+          "Calcola il costo medio ponderato del capitale (WACC) a partire da capitale proprio, debito e aliquote applicabili. Visualizza i pesi delle fonti, il costo del debito dopo le imposte e il WACC annuo.",
+      },
+      ja: {
+        name: "加重平均資本コスト計算機",
+        description:
+          "株主資本、負債、税率から加重平均資本コスト（WACC）を計算。各資金調達源の構成比、税引後負債コスト、年間 WACC を確認できます。",
+      },
+      ko: {
+        name: "가중평균자본비용 계산기",
+        description:
+          "자기자본, 부채와 세율로 가중평균자본비용(WACC)을 계산하고 각 자금 조달 비중, 세후 부채비용과 연간 WACC를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator WACC",
+        description:
+          "Kira kos modal purata berwajaran daripada ekuiti, hutang dan cukai. Lihat wajaran pembiayaan dan kos hutang selepas cukai.",
+      },
+      nl: {
+        name: "WACC berekenen",
+        description:
+          "Bereken de gewogen gemiddelde vermogenskostenvoet (WACC) uit eigen vermogen, schuld en belastingtarief. Bekijk de wegingsfactoren, schuldkosten na belasting en jaarlijkse WACC.",
+      },
+      no: {
+        name: "WACC-kalkulator",
+        description:
+          "Beregn vektet gjennomsnittlig kapitalkostnad (WACC) fra egenkapital, gjeld og skatt. Se vektene, gjeldskostnad etter skatt og årlig WACC.",
+      },
+      pl: {
+        name: "Kalkulator WACC",
+        description:
+          "Oblicz średni ważony koszt kapitału (WACC) z kapitału własnego, długu i podatku. Sprawdź wagi finansowania, koszt długu po podatku i roczny WACC.",
+      },
+      pt: {
+        name: "Calculadora de WACC",
+        description:
+          "Calcule o custo médio ponderado de capital (WACC) a partir do capital próprio, da dívida e das taxas aplicáveis. Veja os pesos das fontes, o custo da dívida após impostos e o WACC anual.",
+      },
+      ru: {
+        name: "Калькулятор WACC",
+        description:
+          "Рассчитайте средневзвешенную стоимость капитала (WACC) по собственному капиталу, долгу и налогу. Узнайте доли финансирования, стоимость долга после налога и годовую WACC.",
+      },
+      sv: {
+        name: "WACC-kalkylator",
+        description:
+          "Beräkna vägd genomsnittlig kapitalkostnad (WACC) från eget kapital, skulder och skatt. Se finansieringsvikter, skuldkostnad efter skatt och årlig WACC.",
+      },
+      th: {
+        name: "เครื่องคำนวณต้นทุนเงินทุนถัวเฉลี่ยถ่วงน้ำหนัก",
+        description:
+          "คำนวณต้นทุนเงินทุนถัวเฉลี่ยถ่วงน้ำหนัก (WACC) จากส่วนของผู้ถือหุ้น หนี้ และอัตราภาษี พร้อมดูสัดส่วนเงินทุน ต้นทุนหนี้หลังภาษี และ WACC รายปี",
+      },
+      tr: {
+        name: "AOSM Hesaplayıcı",
+        description:
+          "Öz kaynak, borç ve vergi oranlarından ağırlıklı ortalama sermaye maliyetini (AOSM veya WACC) hesaplayın. Finansman ağırlıklarını, vergi sonrası borç maliyetini ve yıllık AOSM’yi görün.",
+      },
+      vi: {
+        name: "Máy tính chi phí sử dụng vốn bình quân gia quyền",
+        description:
+          "Tính chi phí sử dụng vốn bình quân gia quyền (WACC) từ vốn chủ sở hữu, nợ và thuế suất; xem tỷ trọng từng nguồn vốn, chi phí nợ sau thuế và WACC hằng năm.",
+      },
+      "zh-CN": {
+        name: "加权平均资本成本计算器",
+        description:
+          "根据股权、债务和税率计算加权平均资本成本（WACC），查看各融资来源的权重、税后债务成本和年度 WACC。",
+      },
+      "zh-TW": {
+        name: "加權平均資金成本計算機",
+        description:
+          "根據權益、負債與稅率計算加權平均資金成本（WACC），查看各資金來源的權重、稅後負債成本及年度 WACC。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "npv-calculator",
+      "irr-calculator",
+      "bond-yield-calculator",
+      "payback-period-calculator",
     ],
   },
   "waist-to-height-ratio-calculator": {
