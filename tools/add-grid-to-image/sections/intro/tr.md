@@ -1,6 +1,6 @@
 ## Referans fotoğrafın üzerine çizim ızgarası ekleyin
 
-Bir PNG, JPEG veya WebP görsel seçin. Izgara yöntemi için kare hücreleri seçin ve uzun kenardaki sayıyı belirleyin. Çizgilerin kesiştiği yerde ayrıntıları görebilmek için çizgi kalınlığını, matlığını ve rengini ayarlayın. Koyu fotoğrafta beyazı veya açık eskizde siyahı deneyin.
+Bir PNG, JPEG veya WebP görsel seçin. Izgara yöntemi için kare hücreleri seçin ve uzun kenardaki sayıyı belirleyin. Çizgilerin kesiştiği yerde ayrıntıları görebilmek için çizgi kalınlığını, opaklığını ve rengini ayarlayın. Koyu fotoğrafta beyazı veya açık eskizde siyahı deneyin.
 
 Örneğin **1.200 × 900 px** görselin uzun kenarını 12’ye bölmek, 100 piksel genişliğinde kareler ve 9 satır verir. Kâğıtta **24 × 18 cm** çizim için 2 cm karelerden 12 sütun ve 9 satır kullanın. Konturların her kılavuzu nerede kestiğini kontrol ederek şekilleri hücre hücre kopyalayın.
 

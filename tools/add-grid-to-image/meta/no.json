@@ -1,4 +1,4 @@
 {
   "name": "Legg rutenett på bilde",
-  "description": "Legg et kvadratisk tegnerutenett eller egne rader og kolonner over et bilde. Juster linjefarge, bredde og dekkevne."
+  "description": "Legg et rutenett over bildet. Juster farge, tykkelse og dekkevne på linjene. Lagre bildet eller bare rutenettet med gjennomsiktig bakgrunn som PNG."
 }

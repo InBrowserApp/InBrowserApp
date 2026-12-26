@@ -94,7 +94,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "Añadir cuadrícula a imagen",
+    name: "Añadir una cuadrícula a una imagen",
     slug: "add-grid-to-image",
   },
   {

@@ -23,7 +23,7 @@
   "columns": "Sütunlar",
   "color": "Çizgi rengi",
   "width": "Çizgi kalınlığı",
-  "opacity": "Çizgi matlığı",
+  "opacity": "Çizgi opaklığı",
   "transparent": "Saydam arka planda yalnızca ızgara",
   "small": "En az 4 piksel genişliğinde ve yüksekliğinde görsel seçin.",
   "limit": "Dosya boyutu 64 MiB'ı aşmamalıdır."

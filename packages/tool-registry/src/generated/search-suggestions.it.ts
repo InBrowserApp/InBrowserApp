@@ -94,7 +94,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "Aggiungere griglia a immagine",
+    name: "Aggiungere una griglia a un’immagine",
     slug: "add-grid-to-image",
   },
   {

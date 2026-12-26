@@ -1,4 +1,4 @@
 {
-  "name": "Añadir cuadrícula a imagen",
-  "description": "Superpón una cuadrícula de dibujo o filas y columnas a una foto. Ajusta color, ancho y opacidad y guarda la imagen o cuadrícula transparente en PNG."
+  "name": "Añadir una cuadrícula a una imagen",
+  "description": "Superpón una cuadrícula de dibujo o filas y columnas a una foto. Ajusta color, ancho y opacidad y guarda la imagen o la cuadrícula transparente en PNG."
 }

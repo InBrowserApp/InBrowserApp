@@ -2379,7 +2379,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       de: {
         name: "Raster über Bild legen",
         description:
-          "Lege ein quadratisches Zeichenraster oder eigene Zeilen und Spalten über ein Foto. Passe Linienfarbe, Breite und Deckkraft an.",
+          "Lege ein Zeichenraster über dein Foto. Passe Farbe, Stärke und Deckkraft der Linien an und speichere das Foto oder das transparente Raster als PNG.",
       },
       en: {
         name: "Add Grid to Image",
@@ -2387,9 +2387,9 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Overlay a square drawing grid or custom rows and columns on a photo. Adjust line color, width and opacity. Save the full-size image or a transparent grid as PNG.",
       },
       es: {
-        name: "Añadir cuadrícula a imagen",
+        name: "Añadir una cuadrícula a una imagen",
         description:
-          "Superpón una cuadrícula de dibujo o filas y columnas a una foto. Ajusta color, ancho y opacidad y guarda la imagen o cuadrícula transparente en PNG.",
+          "Superpón una cuadrícula de dibujo o filas y columnas a una foto. Ajusta color, ancho y opacidad y guarda la imagen o la cuadrícula transparente en PNG.",
       },
       fr: {
         name: "Ajouter une grille à une image",
@@ -2412,7 +2412,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Tambahkan kisi gambar persegi atau baris dan kolom khusus pada foto. Atur warna, lebar dan opasitas garis, lalu simpan PNG.",
       },
       it: {
-        name: "Aggiungere griglia a immagine",
+        name: "Aggiungere una griglia a un’immagine",
         description:
           "Sovrapponi una griglia quadrata o righe e colonne a una foto. Regola colore, spessore e opacità e salva l’immagine o la griglia trasparente in PNG.",
       },
@@ -2434,17 +2434,17 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       nl: {
         name: "Raster op afbeelding plaatsen",
         description:
-          "Plaats een vierkant tekenraster of eigen rijen en kolommen op een foto. Pas lijnkleur, breedte en dekking aan.",
+          "Leg een tekenraster over je foto. Pas de kleur, dikte en dekking van de lijnen aan en sla de foto of het transparante raster op als PNG.",
       },
       no: {
         name: "Legg rutenett på bilde",
         description:
-          "Legg et kvadratisk tegnerutenett eller egne rader og kolonner over et bilde. Juster linjefarge, bredde og dekkevne.",
+          "Legg et rutenett over bildet. Juster farge, tykkelse og dekkevne på linjene. Lagre bildet eller bare rutenettet med gjennomsiktig bakgrunn som PNG.",
       },
       pl: {
         name: "Dodaj siatkę do obrazu",
         description:
-          "Nałóż kwadratową siatkę rysunkową lub własne wiersze i kolumny na zdjęcie. Dostosuj kolor, szerokość i krycie linii.",
+          "Nałóż siatkę do rysowania na zdjęcie. Ustaw kolor, grubość i krycie linii. Zapisz zdjęcie lub samą siatkę na przezroczystym tle w formacie PNG.",
       },
       pt: {
         name: "Adicionar grade à imagem",
@@ -2454,12 +2454,12 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ru: {
         name: "Добавить сетку на изображение",
         description:
-          "Наложите квадратную сетку для рисования или заданные строки и столбцы на фото. Настройте цвет, ширину и непрозрачность линий.",
+          "Наложите сетку для рисования на фото. Настройте цвет, толщину и непрозрачность линий. Сохраните фото или сетку на прозрачном фоне в формате PNG.",
       },
       sv: {
         name: "Lägg rutnät på bild",
         description:
-          "Lägg ett kvadratiskt ritnät eller egna rader och kolumner över ett foto. Justera linjefärg, bredd och opacitet.",
+          "Lägg ett rutnät över bilden. Anpassa linjernas färg, tjocklek och opacitet. Spara bilden eller bara rutnätet med transparent bakgrund som PNG.",
       },
       th: {
         name: "เพิ่มกริดบนภาพ",
@@ -2469,7 +2469,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       tr: {
         name: "Görsele Izgara Ekle",
         description:
-          "Fotoğrafa kare çizim ızgarası veya satır ve sütunlar ekleyin. Çizgi rengini, kalınlığını ve matlığını ayarlayıp görseli veya saydam ızgarayı PNG kaydedin.",
+          "Fotoğrafa kare çizim ızgarası veya satır ve sütunlar ekleyin. Çizgi rengini, kalınlığını ve opaklığını ayarlayıp görseli veya saydam ızgarayı PNG olarak kaydedin.",
       },
       vi: {
         name: "Thêm lưới vào ảnh",
@@ -2479,12 +2479,12 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       "zh-CN": {
         name: "图片加网格",
         description:
-          "在照片上叠加方格绘画网格或自定义行列。调整线条颜色、宽度和不透明度，保存原尺寸图片或透明网格 PNG。",
+          "在照片上叠加正方形网格，也可自定义行列数。调整线条颜色、粗细和不透明度，导出原尺寸照片或仅含网格的透明 PNG。",
       },
       "zh-TW": {
         name: "圖片加格線",
         description:
-          "在照片上疊加方格繪畫格線或自訂列欄。調整線條顏色、寬度和不透明度，儲存原尺寸圖片或透明格線 PNG。",
+          "在照片上加上正方形格線，也可自訂列數和欄數。調整線條顏色、粗細和不透明度，匯出原尺寸照片或只有格線的透明 PNG。",
       },
     },
   },
