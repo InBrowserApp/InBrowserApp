@@ -1748,6 +1748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "drywall-calculator",
   },
   {
+    category: "finance",
+    name: "Calcolatore DSCR immobiliare",
+    slug: "dscr-calculator",
+  },
+  {
     category: "developer",
     name: "Trova file duplicati",
     slug: "duplicate-file-finder",

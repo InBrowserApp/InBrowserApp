@@ -1748,6 +1748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "drywall-calculator",
   },
   {
+    category: "finance",
+    name: "Calculadora de cobertura del servicio de la deuda (DSCR)",
+    slug: "dscr-calculator",
+  },
+  {
     category: "developer",
     name: "Buscador de archivos duplicados",
     slug: "duplicate-file-finder",

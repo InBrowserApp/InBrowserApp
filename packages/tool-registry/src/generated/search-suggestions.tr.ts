@@ -1748,6 +1748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "drywall-calculator",
   },
   {
+    category: "finance",
+    name: "Borç Servisi Karşılama Oranı (DSCR) Hesaplama",
+    slug: "dscr-calculator",
+  },
+  {
     category: "developer",
     name: "Yinelenen Dosya Bulucu",
     slug: "duplicate-file-finder",

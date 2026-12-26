@@ -1748,6 +1748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "drywall-calculator",
   },
   {
+    category: "finance",
+    name: "Công cụ tính hệ số khả năng trả nợ DSCR",
+    slug: "dscr-calculator",
+  },
+  {
     category: "developer",
     name: "Tìm tệp trùng lặp",
     slug: "duplicate-file-finder",
