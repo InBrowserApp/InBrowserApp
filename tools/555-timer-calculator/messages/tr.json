@@ -1,0 +1,18 @@
+{
+  "astable": "Kararsız",
+  "monostable": "Tek kararlı",
+  "resistor": "Direnç",
+  "capacitor": "Kondansatör",
+  "unit": "{field} birimi",
+  "frequency": "Frekans",
+  "duty": "Görev döngüsü",
+  "period": "Periyot",
+  "high": "Yüksek süre",
+  "low": "Düşük süre",
+  "pulse": "Darbe genişliği",
+  "wave": "Çıkış dalga şekli",
+  "reset": "Örneği sıfırla",
+  "empty": "Çıkış zamanlamasını görmek için bileşen değerlerini girin.",
+  "positive": "Binlik ayırıcı olmadan pozitif bir sayı girin.",
+  "range": "Bu değer hesaplama aralığının dışında."
+}

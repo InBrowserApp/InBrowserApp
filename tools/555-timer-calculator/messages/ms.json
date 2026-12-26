@@ -1,0 +1,18 @@
+{
+  "astable": "Astabil",
+  "monostable": "Monostabil",
+  "resistor": "Perintang",
+  "capacitor": "Kapasitor",
+  "unit": "Unit untuk {field}",
+  "frequency": "Frekuensi",
+  "duty": "Kitar tugas",
+  "period": "Tempoh",
+  "high": "Masa tinggi",
+  "low": "Masa rendah",
+  "pulse": "Lebar denyut",
+  "wave": "Bentuk gelombang keluaran",
+  "reset": "Set semula contoh",
+  "empty": "Masukkan nilai komponen untuk melihat pemasaan keluaran.",
+  "positive": "Masukkan nombor positif tanpa pemisah ribu.",
+  "range": "Nilai ini di luar julat pengiraan."
+}

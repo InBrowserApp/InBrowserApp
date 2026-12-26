@@ -1,0 +1,18 @@
+{
+  "astable": "Astabil",
+  "monostable": "Monostabil",
+  "resistor": "Motstand",
+  "capacitor": "Kondensator",
+  "unit": "Enhet for {field}",
+  "frequency": "Frekvens",
+  "duty": "Arbeidssyklus",
+  "period": "Periode",
+  "high": "Høy tid",
+  "low": "Lav tid",
+  "pulse": "Pulsbredde",
+  "wave": "Utgangens bølgeform",
+  "reset": "Tilbakestill eksempel",
+  "empty": "Oppgi komponentverdiene for å se utgangens tidsforløp.",
+  "positive": "Oppgi et positivt tall uten tusenskilletegn.",
+  "range": "Verdien er utenfor beregningsområdet."
+}

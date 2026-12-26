@@ -1208,6 +1208,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["3mf-to-stl-converter", "stl-viewer"],
   },
   {
+    slug: "555-timer-calculator",
+    category: "science",
+    secondaryCategories: ["developer"],
+    icon: "cpu",
+    tags: [
+      "555 timer",
+      "NE555",
+      "astable",
+      "monostable",
+      "duty cycle",
+      "pulse width",
+      "oscillator frequency",
+      "one-shot",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المؤقت 555",
+        description:
+          "احسب التردد ودورة العمل وزمني المستوى المرتفع والمنخفض لمذبذب 555، أو عرض نبضة المؤقت أحادي الاستقرار. عاين شكل موجة الخرج.",
+      },
+      de: {
+        name: "555-Timer-Rechner",
+        description:
+          "Berechne Frequenz, Tastgrad und High- und Low-Zeit für den astabilen NE555 oder die Impulsdauer einer monostabilen Kippstufe. Sieh dir das Ausgangssignal an.",
+      },
+      en: {
+        name: "555 Timer Calculator",
+        description:
+          "Calculate frequency, duty cycle and high and low times for a 555 oscillator, or find the pulse width of a monostable 555 timer. Preview the output waveform.",
+      },
+      es: {
+        name: "Calculadora del temporizador 555",
+        description:
+          "Calcula la frecuencia, el ciclo de trabajo y los tiempos en alto y bajo de un oscilador 555, o el ancho de pulso de un 555 monoestable. Visualiza la forma de onda de salida.",
+      },
+      fr: {
+        name: "Calculateur NE555",
+        description:
+          "Calculez la fréquence et le rapport cyclique du NE555 en mode astable ou la largeur d’impulsion en mode monostable. Visualisez le signal de sortie.",
+      },
+      he: {
+        name: "מחשבון טיימר 555",
+        description:
+          "חשבו תדר, מחזור עבודה וזמני מצב גבוה ונמוך של מתנד 555, או רוחב פולס של טיימר חד־יציב. צפו בצורת גל המוצא.",
+      },
+      hi: {
+        name: "555 टाइमर कैलकुलेटर",
+        description:
+          "555 ऑसिलेटर की आवृत्ति, ड्यूटी साइकल और उच्च व निम्न समय या एकस्थिर 555 टाइमर की पल्स चौड़ाई निकालें। आउटपुट तरंग देखें।",
+      },
+      id: {
+        name: "Kalkulator Timer 555",
+        description:
+          "Hitung frekuensi, siklus kerja, waktu tinggi dan rendah osilator 555 atau lebar pulsa timer 555 monostabil, serta lihat bentuk gelombang keluarannya.",
+      },
+      it: {
+        name: "Calcolatore timer 555",
+        description:
+          "Calcola frequenza, duty cycle e tempi alto e basso di un oscillatore 555 oppure la durata dell’impulso di un 555 monostabile. Visualizza la forma d’onda in uscita.",
+      },
+      ja: {
+        name: "555タイマー計算機",
+        description:
+          "555発振回路の周波数、デューティ比、High・Low時間や単安定回路のパルス幅を計算し、出力波形を確認できます。",
+      },
+      ko: {
+        name: "555 타이머 계산기",
+        description:
+          "555 발진기의 주파수, 듀티 사이클과 High 및 Low 시간 또는 단안정 타이머의 펄스 폭을 계산하고 출력 파형을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pemasa 555",
+        description:
+          "Kira frekuensi, kitar tugas serta masa tinggi dan rendah pengayun 555 atau lebar denyut pemasa 555 monostabil. Lihat bentuk gelombang keluaran.",
+      },
+      nl: {
+        name: "555-timercalculator",
+        description:
+          "Bereken frequentie, inschakelduur en hoge en lage tijd van een 555-oscillator of de pulsbreedte van een monostabiele 555-timer. Bekijk de uitgangsgolfvorm.",
+      },
+      no: {
+        name: "555-timerkalkulator",
+        description:
+          "Beregn frekvens, arbeidssyklus og høy og lav tid for en 555-oscillator, eller pulsbredde for en monostabil 555-timer. Se utgangens bølgeform.",
+      },
+      pl: {
+        name: "Kalkulator układu 555",
+        description:
+          "Oblicz częstotliwość, wypełnienie i czasy stanów oscylatora 555 lub szerokość impulsu układu monostabilnego. Zobacz przebieg wyjściowy.",
+      },
+      pt: {
+        name: "Calculadora do temporizador 555",
+        description:
+          "Calcule frequência, ciclo de trabalho e tempos em nível alto e baixo de um oscilador 555 ou a largura do pulso de um 555 monoestável. Veja a forma de onda de saída.",
+      },
+      ru: {
+        name: "Калькулятор таймера 555",
+        description:
+          "Рассчитайте частоту, коэффициент заполнения и времена уровней генератора на 555 или длительность импульса одновибратора. Посмотрите форму выходного сигнала.",
+      },
+      sv: {
+        name: "555-timerkalkylator",
+        description:
+          "Beräkna frekvens, arbetscykel och hög och låg tid för en 555-oscillator eller pulsbredden för en monostabil 555-timer. Visa utgångens vågform.",
+      },
+      th: {
+        name: "เครื่องคำนวณไทเมอร์ 555",
+        description:
+          "คำนวณความถี่ ดิวตี้ไซเคิล เวลาระดับสูงและต่ำของวงจรออสซิลเลเตอร์ 555 หรือความกว้างพัลส์ของวงจรโมโนสเทเบิล พร้อมดูรูปคลื่นเอาต์พุต",
+      },
+      tr: {
+        name: "555 Zamanlayıcı Hesaplayıcı",
+        description:
+          "555 osilatörünün frekansını, görev döngüsünü ve yüksek ve düşük sürelerini veya tek kararlı 555 zamanlayıcının darbe genişliğini hesaplayın. Çıkış dalgasını görüntüleyin.",
+      },
+      vi: {
+        name: "Công cụ tính IC định thời 555",
+        description:
+          "Tính tần số, chu kỳ nhiệm vụ, thời gian mức cao và thấp của mạch dao động 555 hoặc độ rộng xung của mạch đơn ổn; xem trước dạng sóng đầu ra.",
+      },
+      "zh-CN": {
+        name: "555 定时器计算器",
+        description:
+          "输入电阻和电容值，计算 555 无稳态振荡电路的频率、占空比、高低电平时间，或单稳态电路的脉冲宽度，并查看输出波形。",
+      },
+      "zh-TW": {
+        name: "555 定時器計算機",
+        description:
+          "計算 555 振盪器的頻率、工作週期與高低電位時間，或計算單穩態 555 定時器的脈衝寬度，並預覽輸出波形。",
+      },
+    },
+    relatedGroups: ["analog-circuits"],
+    relatedTools: [
+      "rc-time-constant-calculator",
+      "led-resistor-calculator",
+      "resistor-color-code-calculator",
+      "ohms-law-calculator",
+    ],
+  },
+  {
     slug: "7z-to-zip-converter",
     category: "developer",
     icon: "archive",
@@ -165257,6 +165397,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["3d-model-viewing"],
     relatedTools: ["3mf-to-stl-converter", "stl-viewer"],
+  },
+  "555-timer-calculator": {
+    slug: "555-timer-calculator",
+    category: "science",
+    secondaryCategories: ["developer"],
+    icon: "cpu",
+    tags: [
+      "555 timer",
+      "NE555",
+      "astable",
+      "monostable",
+      "duty cycle",
+      "pulse width",
+      "oscillator frequency",
+      "one-shot",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المؤقت 555",
+        description:
+          "احسب التردد ودورة العمل وزمني المستوى المرتفع والمنخفض لمذبذب 555، أو عرض نبضة المؤقت أحادي الاستقرار. عاين شكل موجة الخرج.",
+      },
+      de: {
+        name: "555-Timer-Rechner",
+        description:
+          "Berechne Frequenz, Tastgrad und High- und Low-Zeit für den astabilen NE555 oder die Impulsdauer einer monostabilen Kippstufe. Sieh dir das Ausgangssignal an.",
+      },
+      en: {
+        name: "555 Timer Calculator",
+        description:
+          "Calculate frequency, duty cycle and high and low times for a 555 oscillator, or find the pulse width of a monostable 555 timer. Preview the output waveform.",
+      },
+      es: {
+        name: "Calculadora del temporizador 555",
+        description:
+          "Calcula la frecuencia, el ciclo de trabajo y los tiempos en alto y bajo de un oscilador 555, o el ancho de pulso de un 555 monoestable. Visualiza la forma de onda de salida.",
+      },
+      fr: {
+        name: "Calculateur NE555",
+        description:
+          "Calculez la fréquence et le rapport cyclique du NE555 en mode astable ou la largeur d’impulsion en mode monostable. Visualisez le signal de sortie.",
+      },
+      he: {
+        name: "מחשבון טיימר 555",
+        description:
+          "חשבו תדר, מחזור עבודה וזמני מצב גבוה ונמוך של מתנד 555, או רוחב פולס של טיימר חד־יציב. צפו בצורת גל המוצא.",
+      },
+      hi: {
+        name: "555 टाइमर कैलकुलेटर",
+        description:
+          "555 ऑसिलेटर की आवृत्ति, ड्यूटी साइकल और उच्च व निम्न समय या एकस्थिर 555 टाइमर की पल्स चौड़ाई निकालें। आउटपुट तरंग देखें।",
+      },
+      id: {
+        name: "Kalkulator Timer 555",
+        description:
+          "Hitung frekuensi, siklus kerja, waktu tinggi dan rendah osilator 555 atau lebar pulsa timer 555 monostabil, serta lihat bentuk gelombang keluarannya.",
+      },
+      it: {
+        name: "Calcolatore timer 555",
+        description:
+          "Calcola frequenza, duty cycle e tempi alto e basso di un oscillatore 555 oppure la durata dell’impulso di un 555 monostabile. Visualizza la forma d’onda in uscita.",
+      },
+      ja: {
+        name: "555タイマー計算機",
+        description:
+          "555発振回路の周波数、デューティ比、High・Low時間や単安定回路のパルス幅を計算し、出力波形を確認できます。",
+      },
+      ko: {
+        name: "555 타이머 계산기",
+        description:
+          "555 발진기의 주파수, 듀티 사이클과 High 및 Low 시간 또는 단안정 타이머의 펄스 폭을 계산하고 출력 파형을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pemasa 555",
+        description:
+          "Kira frekuensi, kitar tugas serta masa tinggi dan rendah pengayun 555 atau lebar denyut pemasa 555 monostabil. Lihat bentuk gelombang keluaran.",
+      },
+      nl: {
+        name: "555-timercalculator",
+        description:
+          "Bereken frequentie, inschakelduur en hoge en lage tijd van een 555-oscillator of de pulsbreedte van een monostabiele 555-timer. Bekijk de uitgangsgolfvorm.",
+      },
+      no: {
+        name: "555-timerkalkulator",
+        description:
+          "Beregn frekvens, arbeidssyklus og høy og lav tid for en 555-oscillator, eller pulsbredde for en monostabil 555-timer. Se utgangens bølgeform.",
+      },
+      pl: {
+        name: "Kalkulator układu 555",
+        description:
+          "Oblicz częstotliwość, wypełnienie i czasy stanów oscylatora 555 lub szerokość impulsu układu monostabilnego. Zobacz przebieg wyjściowy.",
+      },
+      pt: {
+        name: "Calculadora do temporizador 555",
+        description:
+          "Calcule frequência, ciclo de trabalho e tempos em nível alto e baixo de um oscilador 555 ou a largura do pulso de um 555 monoestável. Veja a forma de onda de saída.",
+      },
+      ru: {
+        name: "Калькулятор таймера 555",
+        description:
+          "Рассчитайте частоту, коэффициент заполнения и времена уровней генератора на 555 или длительность импульса одновибратора. Посмотрите форму выходного сигнала.",
+      },
+      sv: {
+        name: "555-timerkalkylator",
+        description:
+          "Beräkna frekvens, arbetscykel och hög och låg tid för en 555-oscillator eller pulsbredden för en monostabil 555-timer. Visa utgångens vågform.",
+      },
+      th: {
+        name: "เครื่องคำนวณไทเมอร์ 555",
+        description:
+          "คำนวณความถี่ ดิวตี้ไซเคิล เวลาระดับสูงและต่ำของวงจรออสซิลเลเตอร์ 555 หรือความกว้างพัลส์ของวงจรโมโนสเทเบิล พร้อมดูรูปคลื่นเอาต์พุต",
+      },
+      tr: {
+        name: "555 Zamanlayıcı Hesaplayıcı",
+        description:
+          "555 osilatörünün frekansını, görev döngüsünü ve yüksek ve düşük sürelerini veya tek kararlı 555 zamanlayıcının darbe genişliğini hesaplayın. Çıkış dalgasını görüntüleyin.",
+      },
+      vi: {
+        name: "Công cụ tính IC định thời 555",
+        description:
+          "Tính tần số, chu kỳ nhiệm vụ, thời gian mức cao và thấp của mạch dao động 555 hoặc độ rộng xung của mạch đơn ổn; xem trước dạng sóng đầu ra.",
+      },
+      "zh-CN": {
+        name: "555 定时器计算器",
+        description:
+          "输入电阻和电容值，计算 555 无稳态振荡电路的频率、占空比、高低电平时间，或单稳态电路的脉冲宽度，并查看输出波形。",
+      },
+      "zh-TW": {
+        name: "555 定時器計算機",
+        description:
+          "計算 555 振盪器的頻率、工作週期與高低電位時間，或計算單穩態 555 定時器的脈衝寬度，並預覽輸出波形。",
+      },
+    },
+    relatedGroups: ["analog-circuits"],
+    relatedTools: [
+      "rc-time-constant-calculator",
+      "led-resistor-calculator",
+      "resistor-color-code-calculator",
+      "ohms-law-calculator",
+    ],
   },
   "7z-to-zip-converter": {
     slug: "7z-to-zip-converter",

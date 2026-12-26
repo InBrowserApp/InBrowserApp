@@ -1,0 +1,18 @@
+{
+  "astable": "Astabile",
+  "monostable": "Monostabile",
+  "resistor": "Resistenza",
+  "capacitor": "Condensatore",
+  "unit": "Unità per {field}",
+  "frequency": "Frequenza",
+  "duty": "Duty cycle",
+  "period": "Periodo",
+  "high": "Tempo alto",
+  "low": "Tempo basso",
+  "pulse": "Durata impulso",
+  "wave": "Forma d’onda in uscita",
+  "reset": "Ripristina esempio",
+  "empty": "Inserisci i valori dei componenti per vedere i tempi di uscita.",
+  "positive": "Inserisci un numero positivo senza separatori delle migliaia.",
+  "range": "Il valore è fuori dall’intervallo di calcolo."
+}

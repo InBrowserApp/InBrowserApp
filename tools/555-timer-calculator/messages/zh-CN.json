@@ -1,0 +1,18 @@
+{
+  "astable": "无稳态",
+  "monostable": "单稳态",
+  "resistor": "电阻",
+  "capacitor": "电容",
+  "unit": "{field}的单位",
+  "frequency": "频率",
+  "duty": "占空比",
+  "period": "周期",
+  "high": "高电平时间",
+  "low": "低电平时间",
+  "pulse": "脉冲宽度",
+  "wave": "输出波形",
+  "reset": "恢复示例",
+  "empty": "输入元件参数即可查看输出时间。",
+  "positive": "请输入正数，不要使用千位分隔符。",
+  "range": "该数值超出计算范围。"
+}

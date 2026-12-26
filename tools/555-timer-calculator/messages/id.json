@@ -1,0 +1,18 @@
+{
+  "astable": "Astabil",
+  "monostable": "Monostabil",
+  "resistor": "Resistor",
+  "capacitor": "Kapasitor",
+  "unit": "Satuan untuk {field}",
+  "frequency": "Frekuensi",
+  "duty": "Siklus kerja",
+  "period": "Periode",
+  "high": "Waktu tinggi",
+  "low": "Waktu rendah",
+  "pulse": "Lebar pulsa",
+  "wave": "Bentuk gelombang keluaran",
+  "reset": "Atur ulang contoh",
+  "empty": "Masukkan nilai komponen untuk melihat waktu keluaran.",
+  "positive": "Masukkan angka positif tanpa pemisah ribuan.",
+  "range": "Nilai ini di luar rentang perhitungan."
+}

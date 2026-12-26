@@ -1,0 +1,18 @@
+{
+  "astable": "非安定",
+  "monostable": "単安定",
+  "resistor": "抵抗",
+  "capacitor": "コンデンサ",
+  "unit": "{field}の単位",
+  "frequency": "周波数",
+  "duty": "デューティ比",
+  "period": "周期",
+  "high": "High時間",
+  "low": "Low時間",
+  "pulse": "パルス幅",
+  "wave": "出力波形",
+  "reset": "例をリセット",
+  "empty": "部品の値を入力すると出力のタイミングが表示されます。",
+  "positive": "桁区切りを使わず正の数を入力してください。",
+  "range": "この値は計算範囲外です。"
+}

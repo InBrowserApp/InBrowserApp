@@ -1,0 +1,18 @@
+{
+  "astable": "Phi ổn",
+  "monostable": "Đơn ổn",
+  "resistor": "Điện trở",
+  "capacitor": "Tụ điện",
+  "unit": "Đơn vị của {field}",
+  "frequency": "Tần số",
+  "duty": "Chu kỳ nhiệm vụ",
+  "period": "Chu kỳ",
+  "high": "Thời gian mức cao",
+  "low": "Thời gian mức thấp",
+  "pulse": "Độ rộng xung",
+  "wave": "Dạng sóng đầu ra",
+  "reset": "Đặt lại ví dụ",
+  "empty": "Nhập giá trị linh kiện để xem thời gian đầu ra.",
+  "positive": "Nhập số dương không có dấu phân cách hàng nghìn.",
+  "range": "Giá trị này nằm ngoài phạm vi tính toán."
+}

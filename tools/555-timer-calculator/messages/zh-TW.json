@@ -1,0 +1,18 @@
+{
+  "astable": "無穩態",
+  "monostable": "單穩態",
+  "resistor": "電阻",
+  "capacitor": "電容",
+  "unit": "{field}的單位",
+  "frequency": "頻率",
+  "duty": "工作週期",
+  "period": "週期",
+  "high": "高電位時間",
+  "low": "低電位時間",
+  "pulse": "脈衝寬度",
+  "wave": "輸出波形",
+  "reset": "重設範例",
+  "empty": "輸入元件數值以查看輸出時序。",
+  "positive": "請輸入正數，勿使用千分位分隔符號。",
+  "range": "此數值超出計算範圍。"
+}

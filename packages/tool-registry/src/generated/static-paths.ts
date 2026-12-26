@@ -830,6 +830,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "555-timer-calculator",
+    language: "ar",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "de",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "en",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "es",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "fr",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "he",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "hi",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "id",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "it",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "ja",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "ko",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "ms",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "nl",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "no",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "pl",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "pt",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "ru",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "sv",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "th",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "tr",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "vi",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "555-timer-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "7z-to-zip-converter",
     language: "ar",
   },

@@ -48,6 +48,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "science",
+    name: "555 Timer Calculator",
+    slug: "555-timer-calculator",
+  },
+  {
     category: "developer",
     name: "7z to ZIP Converter",
     slug: "7z-to-zip-converter",

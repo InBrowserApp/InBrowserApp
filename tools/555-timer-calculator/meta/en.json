@@ -1,0 +1,4 @@
+{
+  "name": "555 Timer Calculator",
+  "description": "Calculate frequency, duty cycle and high and low times for a 555 oscillator, or find the pulse width of a monostable 555 timer. Preview the output waveform."
+}

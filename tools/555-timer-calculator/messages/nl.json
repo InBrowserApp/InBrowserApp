@@ -1,0 +1,18 @@
+{
+  "astable": "Astabiel",
+  "monostable": "Monostabiel",
+  "resistor": "Weerstand",
+  "capacitor": "Condensator",
+  "unit": "Eenheid voor {field}",
+  "frequency": "Frequentie",
+  "duty": "Inschakelduur",
+  "period": "Periode",
+  "high": "Hoge tijd",
+  "low": "Lage tijd",
+  "pulse": "Pulsbreedte",
+  "wave": "Uitgangsgolfvorm",
+  "reset": "Voorbeeld herstellen",
+  "empty": "Vul de componentwaarden in om de uitgangstijden te zien.",
+  "positive": "Vul een positief getal in zonder scheidingstekens voor duizendtallen.",
+  "range": "Deze waarde valt buiten het berekeningsbereik."
+}

@@ -1,0 +1,18 @@
+{
+  "astable": "비안정",
+  "monostable": "단안정",
+  "resistor": "저항",
+  "capacitor": "커패시터",
+  "unit": "{field} 단위",
+  "frequency": "주파수",
+  "duty": "듀티 사이클",
+  "period": "주기",
+  "high": "High 시간",
+  "low": "Low 시간",
+  "pulse": "펄스 폭",
+  "wave": "출력 파형",
+  "reset": "예제 초기화",
+  "empty": "부품 값을 입력하면 출력 타이밍이 표시됩니다.",
+  "positive": "천 단위 구분자 없이 양수를 입력하세요.",
+  "range": "계산 범위를 벗어난 값입니다."
+}

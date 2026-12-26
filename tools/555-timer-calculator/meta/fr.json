@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur NE555",
+  "description": "Calculez la fréquence et le rapport cyclique du NE555 en mode astable ou la largeur d’impulsion en mode monostable. Visualisez le signal de sortie."
+}
