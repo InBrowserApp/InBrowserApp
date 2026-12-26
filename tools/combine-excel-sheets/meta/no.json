@@ -1,0 +1,4 @@
+{
+  "name": "Kombiner Excel-regneark",
+  "description": "Slå sammen regneark fra én XLSX-arbeidsbok til ett ark. Match kolonner etter overskrift, forhåndsvis rader og ta eventuelt med navnet på kildearket. Behandles lokalt."
+}

@@ -1038,6 +1038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "color-picker",
   },
   {
+    category: "spreadsheet",
+    name: "Excel-Arbeitsblätter zusammenführen",
+    slug: "combine-excel-sheets",
+  },
+  {
     category: "ebook",
     name: "Comic-Bilder extrahieren",
     slug: "comic-image-extractor",

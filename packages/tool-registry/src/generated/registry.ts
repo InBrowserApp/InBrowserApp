@@ -27787,6 +27787,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "combine-excel-sheets",
+    category: "spreadsheet",
+    icon: "table-2",
+    tags: [
+      "combine Excel sheets",
+      "merge worksheets into one",
+      "append rows",
+      "stack sheets",
+      "match headers",
+      "XLSX",
+    ],
+    locales: {
+      ar: {
+        name: "دمج أوراق Excel في ورقة واحدة",
+        description:
+          "ادمج أوراق مصنف XLSX واحد في ورقة حسب عناوين الأعمدة، وعاين الصفوف وأضف اسم الورقة المصدر اختياريًا. تتم المعالجة محليًا.",
+      },
+      de: {
+        name: "Excel-Arbeitsblätter zusammenführen",
+        description:
+          "Arbeitsblätter einer XLSX-Arbeitsmappe zu einem Blatt zusammenführen. Spalten anhand der Überschriften zuordnen, Zeilen prüfen und auf Wunsch das Quellblatt angeben. Lokal im Browser.",
+      },
+      en: {
+        name: "Combine Excel Sheets into One",
+        description:
+          "Merge worksheets from one XLSX workbook into a single sheet. Match columns by header, preview rows and optionally include the source sheet name. Works locally.",
+      },
+      es: {
+        name: "Combinar hojas de Excel",
+        description:
+          "Combina las hojas de un libro XLSX en una sola. Relaciona las columnas por encabezado, previsualiza las filas y añade opcionalmente el nombre de la hoja de origen. Procesamiento local.",
+      },
+      fr: {
+        name: "Combiner des feuilles Excel",
+        description:
+          "Fusionnez les feuilles d’un classeur XLSX en une seule. Faites correspondre les colonnes par en-tête, prévisualisez les lignes et ajoutez si besoin le nom de la feuille source. Traitement local.",
+      },
+      he: {
+        name: "איחוד גיליונות Excel לגיליון אחד",
+        description:
+          "איחוד גיליונות מחוברת XLSX אחת לפי כותרות עמודות, עם תצוגה מקדימה ואפשרות להוסיף את שם גיליון המקור. העיבוד מתבצע מקומית.",
+      },
+      hi: {
+        name: "Excel शीट को एक शीट में जोड़ें",
+        description:
+          "एक XLSX वर्कबुक की शीट को कॉलम शीर्षकों के अनुसार जोड़ें। पंक्तियों का प्रीव्यू देखें और चाहें तो स्रोत शीट का नाम जोड़ें। प्रोसेसिंग स्थानीय रूप से होती है।",
+      },
+      id: {
+        name: "Gabungkan Lembar Excel Menjadi Satu",
+        description:
+          "Gabungkan lembar kerja dari satu buku kerja XLSX. Cocokkan kolom berdasarkan header, pratinjau baris, dan tambahkan nama lembar sumber jika perlu. Diproses secara lokal.",
+      },
+      it: {
+        name: "Unire fogli Excel",
+        description:
+          "Unisci i fogli di una cartella di lavoro XLSX in un solo foglio. Abbina le colonne per intestazione, visualizza le righe e includi facoltativamente il foglio di origine. Elaborazione locale.",
+      },
+      ja: {
+        name: "Excel シートを 1 つに結合",
+        description:
+          "1 つの XLSX ブック内のワークシートを結合します。見出しで列を対応付け、行をプレビューし、元のシート名を追加できます。ローカルで処理します。",
+      },
+      ko: {
+        name: "Excel 시트를 하나로 합치기",
+        description:
+          "하나의 XLSX 통합 문서에서 워크시트를 한 장으로 합칩니다. 머리글로 열을 맞추고 행을 미리 보며 원본 시트 이름을 추가할 수 있습니다. 로컬에서 처리합니다.",
+      },
+      ms: {
+        name: "Gabungkan Helaian Excel Menjadi Satu",
+        description:
+          "Gabungkan lembaran kerja daripada satu buku kerja XLSX. Padankan lajur mengikut pengepala, pratonton baris dan sertakan nama helaian sumber jika perlu. Diproses secara setempat.",
+      },
+      nl: {
+        name: "Excel-werkbladen combineren",
+        description:
+          "Voeg werkbladen uit één XLSX-werkmap samen tot één blad. Koppel kolommen op koptekst, bekijk rijen en voeg eventueel de naam van het bronblad toe. Werkt lokaal.",
+      },
+      no: {
+        name: "Kombiner Excel-regneark",
+        description:
+          "Slå sammen regneark fra én XLSX-arbeidsbok til ett ark. Match kolonner etter overskrift, forhåndsvis rader og ta eventuelt med navnet på kildearket. Behandles lokalt.",
+      },
+      pl: {
+        name: "Połącz arkusze Excel w jeden",
+        description:
+          "Połącz arkusze z jednego skoroszytu XLSX według nagłówków kolumn. Wyświetl podgląd wierszy i opcjonalnie dodaj nazwę arkusza źródłowego. Przetwarzanie odbywa się lokalnie.",
+      },
+      pt: {
+        name: "Combinar planilhas do Excel em uma só",
+        description:
+          "Reúna planilhas de um arquivo XLSX em uma só. Alinhe as colunas pelos cabeçalhos, visualize os dados e inclua o nome da planilha de origem. Tudo no navegador.",
+      },
+      ru: {
+        name: "Объединить листы Excel в один",
+        description:
+          "Объедините листы одной книги XLSX в один лист по заголовкам столбцов. Просмотрите строки и при необходимости добавьте имя исходного листа. Обработка выполняется локально.",
+      },
+      sv: {
+        name: "Kombinera Excel-kalkylblad",
+        description:
+          "Slå ihop kalkylblad från en XLSX-arbetsbok till ett blad. Matcha kolumner efter rubrik, förhandsgranska rader och inkludera vid behov källbladets namn. Bearbetas lokalt.",
+      },
+      th: {
+        name: "รวมแผ่นงาน Excel เป็นแผ่นเดียว",
+        description:
+          "รวมแผ่นงานจากเวิร์กบุ๊ก XLSX เดียว จับคู่คอลัมน์ตามหัวตาราง ดูตัวอย่างแถว และเพิ่มชื่อแผ่นงานต้นทางได้ ประมวลผลในเครื่อง",
+      },
+      tr: {
+        name: "Excel sayfalarını birleştir",
+        description:
+          "Bir XLSX çalışma kitabındaki sayfaları sütun başlıklarına göre tek sayfada birleştirin. Satırları önizleyin ve isterseniz kaynak sayfa adını ekleyin. İşlem yerel olarak yapılır.",
+      },
+      vi: {
+        name: "Gộp các trang tính Excel thành một",
+        description:
+          "Gộp các trang tính trong một sổ làm việc XLSX. Ghép cột theo tiêu đề, xem trước các hàng và tùy chọn thêm tên trang tính nguồn. Xử lý cục bộ.",
+      },
+      "zh-CN": {
+        name: "合并 Excel 工作表",
+        description:
+          "将一个 XLSX 工作簿中的工作表合并到一张表中。按标题匹配列，预览行，并可添加来源表名。本地处理。",
+      },
+      "zh-TW": {
+        name: "合併 Excel 工作表",
+        description:
+          "將一個 XLSX 活頁簿中的工作表合併成一張。依標題對應欄位、預覽資料列，並可加入來源工作表名稱。於本機處理。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data", "spreadsheet-conversion"],
+    relatedTools: [
+      "merge-excel-files",
+      "excel-workbook-splitter",
+      "merge-csv-files",
+      "xlsx-viewer",
+    ],
+  },
+  {
     slug: "comic-image-extractor",
     category: "ebook",
     secondaryCategories: ["image"],
@@ -193357,6 +193494,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "color-converter",
       "color-contrast-checker",
       "html-color-names",
+    ],
+  },
+  "combine-excel-sheets": {
+    slug: "combine-excel-sheets",
+    category: "spreadsheet",
+    icon: "table-2",
+    tags: [
+      "combine Excel sheets",
+      "merge worksheets into one",
+      "append rows",
+      "stack sheets",
+      "match headers",
+      "XLSX",
+    ],
+    locales: {
+      ar: {
+        name: "دمج أوراق Excel في ورقة واحدة",
+        description:
+          "ادمج أوراق مصنف XLSX واحد في ورقة حسب عناوين الأعمدة، وعاين الصفوف وأضف اسم الورقة المصدر اختياريًا. تتم المعالجة محليًا.",
+      },
+      de: {
+        name: "Excel-Arbeitsblätter zusammenführen",
+        description:
+          "Arbeitsblätter einer XLSX-Arbeitsmappe zu einem Blatt zusammenführen. Spalten anhand der Überschriften zuordnen, Zeilen prüfen und auf Wunsch das Quellblatt angeben. Lokal im Browser.",
+      },
+      en: {
+        name: "Combine Excel Sheets into One",
+        description:
+          "Merge worksheets from one XLSX workbook into a single sheet. Match columns by header, preview rows and optionally include the source sheet name. Works locally.",
+      },
+      es: {
+        name: "Combinar hojas de Excel",
+        description:
+          "Combina las hojas de un libro XLSX en una sola. Relaciona las columnas por encabezado, previsualiza las filas y añade opcionalmente el nombre de la hoja de origen. Procesamiento local.",
+      },
+      fr: {
+        name: "Combiner des feuilles Excel",
+        description:
+          "Fusionnez les feuilles d’un classeur XLSX en une seule. Faites correspondre les colonnes par en-tête, prévisualisez les lignes et ajoutez si besoin le nom de la feuille source. Traitement local.",
+      },
+      he: {
+        name: "איחוד גיליונות Excel לגיליון אחד",
+        description:
+          "איחוד גיליונות מחוברת XLSX אחת לפי כותרות עמודות, עם תצוגה מקדימה ואפשרות להוסיף את שם גיליון המקור. העיבוד מתבצע מקומית.",
+      },
+      hi: {
+        name: "Excel शीट को एक शीट में जोड़ें",
+        description:
+          "एक XLSX वर्कबुक की शीट को कॉलम शीर्षकों के अनुसार जोड़ें। पंक्तियों का प्रीव्यू देखें और चाहें तो स्रोत शीट का नाम जोड़ें। प्रोसेसिंग स्थानीय रूप से होती है।",
+      },
+      id: {
+        name: "Gabungkan Lembar Excel Menjadi Satu",
+        description:
+          "Gabungkan lembar kerja dari satu buku kerja XLSX. Cocokkan kolom berdasarkan header, pratinjau baris, dan tambahkan nama lembar sumber jika perlu. Diproses secara lokal.",
+      },
+      it: {
+        name: "Unire fogli Excel",
+        description:
+          "Unisci i fogli di una cartella di lavoro XLSX in un solo foglio. Abbina le colonne per intestazione, visualizza le righe e includi facoltativamente il foglio di origine. Elaborazione locale.",
+      },
+      ja: {
+        name: "Excel シートを 1 つに結合",
+        description:
+          "1 つの XLSX ブック内のワークシートを結合します。見出しで列を対応付け、行をプレビューし、元のシート名を追加できます。ローカルで処理します。",
+      },
+      ko: {
+        name: "Excel 시트를 하나로 합치기",
+        description:
+          "하나의 XLSX 통합 문서에서 워크시트를 한 장으로 합칩니다. 머리글로 열을 맞추고 행을 미리 보며 원본 시트 이름을 추가할 수 있습니다. 로컬에서 처리합니다.",
+      },
+      ms: {
+        name: "Gabungkan Helaian Excel Menjadi Satu",
+        description:
+          "Gabungkan lembaran kerja daripada satu buku kerja XLSX. Padankan lajur mengikut pengepala, pratonton baris dan sertakan nama helaian sumber jika perlu. Diproses secara setempat.",
+      },
+      nl: {
+        name: "Excel-werkbladen combineren",
+        description:
+          "Voeg werkbladen uit één XLSX-werkmap samen tot één blad. Koppel kolommen op koptekst, bekijk rijen en voeg eventueel de naam van het bronblad toe. Werkt lokaal.",
+      },
+      no: {
+        name: "Kombiner Excel-regneark",
+        description:
+          "Slå sammen regneark fra én XLSX-arbeidsbok til ett ark. Match kolonner etter overskrift, forhåndsvis rader og ta eventuelt med navnet på kildearket. Behandles lokalt.",
+      },
+      pl: {
+        name: "Połącz arkusze Excel w jeden",
+        description:
+          "Połącz arkusze z jednego skoroszytu XLSX według nagłówków kolumn. Wyświetl podgląd wierszy i opcjonalnie dodaj nazwę arkusza źródłowego. Przetwarzanie odbywa się lokalnie.",
+      },
+      pt: {
+        name: "Combinar planilhas do Excel em uma só",
+        description:
+          "Reúna planilhas de um arquivo XLSX em uma só. Alinhe as colunas pelos cabeçalhos, visualize os dados e inclua o nome da planilha de origem. Tudo no navegador.",
+      },
+      ru: {
+        name: "Объединить листы Excel в один",
+        description:
+          "Объедините листы одной книги XLSX в один лист по заголовкам столбцов. Просмотрите строки и при необходимости добавьте имя исходного листа. Обработка выполняется локально.",
+      },
+      sv: {
+        name: "Kombinera Excel-kalkylblad",
+        description:
+          "Slå ihop kalkylblad från en XLSX-arbetsbok till ett blad. Matcha kolumner efter rubrik, förhandsgranska rader och inkludera vid behov källbladets namn. Bearbetas lokalt.",
+      },
+      th: {
+        name: "รวมแผ่นงาน Excel เป็นแผ่นเดียว",
+        description:
+          "รวมแผ่นงานจากเวิร์กบุ๊ก XLSX เดียว จับคู่คอลัมน์ตามหัวตาราง ดูตัวอย่างแถว และเพิ่มชื่อแผ่นงานต้นทางได้ ประมวลผลในเครื่อง",
+      },
+      tr: {
+        name: "Excel sayfalarını birleştir",
+        description:
+          "Bir XLSX çalışma kitabındaki sayfaları sütun başlıklarına göre tek sayfada birleştirin. Satırları önizleyin ve isterseniz kaynak sayfa adını ekleyin. İşlem yerel olarak yapılır.",
+      },
+      vi: {
+        name: "Gộp các trang tính Excel thành một",
+        description:
+          "Gộp các trang tính trong một sổ làm việc XLSX. Ghép cột theo tiêu đề, xem trước các hàng và tùy chọn thêm tên trang tính nguồn. Xử lý cục bộ.",
+      },
+      "zh-CN": {
+        name: "合并 Excel 工作表",
+        description:
+          "将一个 XLSX 工作簿中的工作表合并到一张表中。按标题匹配列，预览行，并可添加来源表名。本地处理。",
+      },
+      "zh-TW": {
+        name: "合併 Excel 工作表",
+        description:
+          "將一個 XLSX 活頁簿中的工作表合併成一張。依標題對應欄位、預覽資料列，並可加入來源工作表名稱。於本機處理。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data", "spreadsheet-conversion"],
+    relatedTools: [
+      "merge-excel-files",
+      "excel-workbook-splitter",
+      "merge-csv-files",
+      "xlsx-viewer",
     ],
   },
   "comic-image-extractor": {

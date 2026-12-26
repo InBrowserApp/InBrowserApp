@@ -1,0 +1,4 @@
+{
+  "name": "Excel sayfalarını birleştir",
+  "description": "Bir XLSX çalışma kitabındaki sayfaları sütun başlıklarına göre tek sayfada birleştirin. Satırları önizleyin ve isterseniz kaynak sayfa adını ekleyin. İşlem yerel olarak yapılır."
+}

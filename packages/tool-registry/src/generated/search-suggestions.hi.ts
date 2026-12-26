@@ -1038,6 +1038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "color-picker",
   },
   {
+    category: "spreadsheet",
+    name: "Excel शीट को एक शीट में जोड़ें",
+    slug: "combine-excel-sheets",
+  },
+  {
     category: "ebook",
     name: "कॉमिक से चित्र निकालें",
     slug: "comic-image-extractor",

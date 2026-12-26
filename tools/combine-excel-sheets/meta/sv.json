@@ -1,0 +1,4 @@
+{
+  "name": "Kombinera Excel-kalkylblad",
+  "description": "Slå ihop kalkylblad från en XLSX-arbetsbok till ett blad. Matcha kolumner efter rubrik, förhandsgranska rader och inkludera vid behov källbladets namn. Bearbetas lokalt."
+}

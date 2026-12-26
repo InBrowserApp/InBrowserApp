@@ -1,0 +1,4 @@
+{
+  "name": "Combinar hojas de Excel",
+  "description": "Combina las hojas de un libro XLSX en una sola. Relaciona las columnas por encabezado, previsualiza las filas y añade opcionalmente el nombre de la hoja de origen. Procesamiento local."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Excel-Arbeitsblätter zusammenführen",
+  "description": "Arbeitsblätter einer XLSX-Arbeitsmappe zu einem Blatt zusammenführen. Spalten anhand der Überschriften zuordnen, Zeilen prüfen und auf Wunsch das Quellblatt angeben. Lokal im Browser."
+}

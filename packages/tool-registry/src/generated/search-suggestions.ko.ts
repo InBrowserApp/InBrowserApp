@@ -1038,6 +1038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "color-picker",
   },
   {
+    category: "spreadsheet",
+    name: "Excel 시트를 하나로 합치기",
+    slug: "combine-excel-sheets",
+  },
+  {
     category: "ebook",
     name: "만화 이미지 추출",
     slug: "comic-image-extractor",
