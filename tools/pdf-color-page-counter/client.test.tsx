@@ -30,8 +30,15 @@ test("changes page groups across batches, resets and clears", async () => {
   fireEvent.click(screen.getByText("Page 2"))
   screen.getByText("1-4")
   fireEvent.click(screen.getByText(m.next))
+  expect(document.activeElement).toBe(
+    screen.getByText("Page 13").closest("button")
+  )
   fireEvent.click(screen.getByText("Page 13"))
   screen.getByText("1-4, 13")
+  fireEvent.click(screen.getByText(m.previous))
+  expect(document.activeElement).toBe(
+    screen.getByText("Page 1").closest("button")
+  )
   fireEvent.click(screen.getByText(m.reset))
   screen.getByText("1, 3-4")
   fireEvent.click(screen.getByText(m.clear))

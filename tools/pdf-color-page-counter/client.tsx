@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react"
+import { flushSync } from "react-dom"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -87,6 +88,13 @@ const batch = 12
 function Results({ pages, lang, messages: m }: Props & { pages: Page[] }) {
   const [start, setStart] = useState(0)
   const [changes, setChanges] = useState(new Set<number>())
+  const format = (n: number) => n.toLocaleString(lang)
+  const pageLabel = (n: number) => m.page.replace("{number}", format(n))
+  const firstTile = useRef<HTMLButtonElement>(null)
+  function showBatch(offset: number) {
+    flushSync(() => setStart(offset))
+    firstTile.current?.focus()
+  }
   const color = (page: Page) => page.color !== changes.has(page.number)
   const groups: { color: number[]; mono: number[] } = { color: [], mono: [] }
   for (const page of pages)
@@ -113,7 +121,7 @@ function Results({ pages, lang, messages: m }: Props & { pages: Page[] }) {
                   className="flex items-center gap-2 font-medium"
                 >
                   <span className="text-xl font-semibold tabular-nums">
-                    {groups[key].length.toLocaleString(lang)}
+                    {format(groups[key].length)}
                   </span>
                   {m[key]}
                 </h3>
@@ -150,7 +158,9 @@ function Results({ pages, lang, messages: m }: Props & { pages: Page[] }) {
         {pages.slice(start, start + batch).map((page) => (
           <button
             key={page.number}
+            ref={page.number === start + 1 ? firstTile : undefined}
             type="button"
+            aria-label={pageLabel(page.number) + " · " + m.color}
             aria-pressed={color(page)}
             onClick={() => toggle(page.number)}
             className="grid min-w-0 cursor-pointer content-start gap-1 rounded-xl border bg-card p-2 text-sm hover:bg-muted focus-visible:ring-2 focus-visible:ring-ring aria-pressed:border-primary"
@@ -160,9 +170,7 @@ function Results({ pages, lang, messages: m }: Props & { pages: Page[] }) {
               src={page.image}
               alt=""
             />
-            <span className="font-medium">
-              {m.page.replace("{number}", page.number.toLocaleString(lang))}
-            </span>
+            <span className="font-medium">{pageLabel(page.number)}</span>
             <span className="text-xs text-muted-foreground">
               {color(page) ? m.color : m.mono}
             </span>
@@ -175,18 +183,19 @@ function Results({ pages, lang, messages: m }: Props & { pages: Page[] }) {
             className={button}
             variant="outline"
             disabled={!start}
-            onClick={() => setStart(start - batch)}
+            onClick={() => showBatch(start - batch)}
           >
             {m.previous}
           </Button>
           <bdi dir="ltr" role="status">
-            {start + 1}–{Math.min(pages.length, start + batch)} / {pages.length}
+            {format(start + 1)}–{format(Math.min(pages.length, start + batch))}{" "}
+            / {format(pages.length)}
           </bdi>
           <Button
             className={button}
             variant="outline"
             disabled={start + batch >= pages.length}
-            onClick={() => setStart(start + batch)}
+            onClick={() => showBatch(start + batch)}
           >
             {m.next}
           </Button>
