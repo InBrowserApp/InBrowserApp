@@ -5693,6 +5693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "Excel splitsen op kolomwaarde",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "PDF-pagina’s halveren",
     slug: "split-pdf-pages-in-half",

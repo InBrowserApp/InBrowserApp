@@ -1450,6 +1450,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "speed-of-sound-calculator": () =>
     import("@tool/speed-of-sound-calculator/page"),
   "spf-record-validator": () => import("@tool/spf-record-validator/page"),
+  "split-excel-by-column": () => import("@tool/split-excel-by-column/page"),
   "split-pdf-pages-in-half": () => import("@tool/split-pdf-pages-in-half/page"),
   "spreadsheet-data-export": () => import("@tool/spreadsheet-data-export/page"),
   "sprinkler-run-time-calculator": () =>

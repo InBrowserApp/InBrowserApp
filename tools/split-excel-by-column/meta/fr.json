@@ -1,0 +1,4 @@
+{
+  "name": "Diviser Excel par valeur de colonne",
+  "description": "Divisez une feuille Excel en fichiers XLSX par région, client ou autre valeur de colonne. Vérifiez le nombre de lignes et téléchargez les fichiers groupés dans un ZIP."
+}

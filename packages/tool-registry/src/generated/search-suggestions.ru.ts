@@ -5693,6 +5693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "Разделить Excel по значению столбца",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "Разделить страницы PDF пополам",
     slug: "split-pdf-pages-in-half",

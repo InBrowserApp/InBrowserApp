@@ -148117,6 +148117,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "split-excel-by-column",
+    category: "spreadsheet",
+    icon: "split",
+    tags: [
+      "split Excel by column value",
+      "split worksheet into files",
+      "group rows",
+      "Excel splitter",
+      "XLSX",
+      "ZIP",
+    ],
+    locales: {
+      ar: {
+        name: "تقسيم Excel حسب قيمة العمود",
+        description:
+          "قسّم ورقة Excel إلى ملفات XLSX منفصلة حسب المنطقة أو العميل أو أي قيمة في عمود. راجع أعداد الصفوف ونزّل الملفات المجمعة في ملف ZIP.",
+      },
+      de: {
+        name: "Excel nach Spaltenwert aufteilen",
+        description:
+          "Ein Excel-Arbeitsblatt nach Region, Kunde oder einem anderen Spaltenwert in einzelne XLSX-Dateien aufteilen. Zeilenzahlen prüfen und die Dateien als ZIP herunterladen.",
+      },
+      en: {
+        name: "Split Excel by Column Value",
+        description:
+          "Split one Excel sheet into separate XLSX files by region, customer or any column value. Preview row counts and download the grouped files as a ZIP.",
+      },
+      es: {
+        name: "Dividir Excel por valor de columna",
+        description:
+          "Divide una hoja de Excel en archivos XLSX por región, cliente u otro valor de columna. Revisa el número de filas y descarga los archivos agrupados en un ZIP.",
+      },
+      fr: {
+        name: "Diviser Excel par valeur de colonne",
+        description:
+          "Divisez une feuille Excel en fichiers XLSX par région, client ou autre valeur de colonne. Vérifiez le nombre de lignes et téléchargez les fichiers groupés dans un ZIP.",
+      },
+      he: {
+        name: "פיצול Excel לפי ערך בעמודה",
+        description:
+          "פיצול גיליון Excel לקובצי XLSX נפרדים לפי אזור, לקוח או כל ערך בעמודה. אפשר לבדוק את מספר השורות ולהוריד את הקבצים המקובצים כקובץ ZIP.",
+      },
+      hi: {
+        name: "कॉलम मान से Excel विभाजित करें",
+        description:
+          "क्षेत्र, ग्राहक या किसी भी कॉलम मान के आधार पर एक Excel शीट को अलग XLSX फ़ाइलों में बाँटें। पंक्तियों की संख्या देखें और समूहों को ZIP में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pisahkan Excel berdasarkan nilai kolom",
+        description:
+          "Pisahkan satu lembar Excel menjadi beberapa file XLSX berdasarkan wilayah, pelanggan, atau nilai kolom lainnya. Pratinjau jumlah baris dan unduh file kelompok sebagai ZIP.",
+      },
+      it: {
+        name: "Dividere Excel per valore di colonna",
+        description:
+          "Dividi un foglio Excel in file XLSX separati per regione, cliente o altro valore di colonna. Controlla il numero di righe e scarica i file raggruppati in uno ZIP.",
+      },
+      ja: {
+        name: "列の値でExcelを分割",
+        description:
+          "地域や顧客などの列の値に基づいて、Excelワークシートを複数のXLSXファイルに分割します。行数を確認し、ZIPでダウンロードできます。",
+      },
+      ko: {
+        name: "열 값으로 Excel 분할",
+        description:
+          "지역, 고객 등 열 값을 기준으로 Excel 워크시트를 여러 XLSX 파일로 나눕니다. 행 수를 미리 보고 그룹별 파일을 ZIP으로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pisahkan Excel mengikut nilai lajur",
+        description:
+          "Pisahkan satu helaian Excel kepada fail XLSX mengikut wilayah, pelanggan atau sebarang nilai lajur. Pratonton bilangan baris dan muat turun fail kumpulan sebagai ZIP.",
+      },
+      nl: {
+        name: "Excel splitsen op kolomwaarde",
+        description:
+          "Splits één Excel-werkblad in XLSX-bestanden op regio, klant of een andere kolomwaarde. Bekijk het aantal rijen en download de groepen als ZIP.",
+      },
+      no: {
+        name: "Del Excel etter kolonneverdi",
+        description:
+          "Del ett Excel-ark i separate XLSX-filer etter region, kunde eller en annen kolonneverdi. Kontroller antall rader og last ned gruppene som en ZIP-fil.",
+      },
+      pl: {
+        name: "Podziel Excel według wartości w kolumnie",
+        description:
+          "Podziel arkusz Excel na osobne pliki XLSX według regionu, klienta lub innej wartości w kolumnie. Sprawdź liczbę wierszy i pobierz pliki w archiwum ZIP.",
+      },
+      pt: {
+        name: "Dividir Excel por valor da coluna",
+        description:
+          "Divida uma planilha Excel em arquivos XLSX por região, cliente ou outro valor de coluna. Confira a quantidade de linhas e baixe os arquivos agrupados em um ZIP.",
+      },
+      ru: {
+        name: "Разделить Excel по значению столбца",
+        description:
+          "Разделите лист Excel на отдельные файлы XLSX по региону, клиенту или другому значению столбца. Проверьте число строк и скачайте файлы в ZIP.",
+      },
+      sv: {
+        name: "Dela upp Excel efter kolumnvärde",
+        description:
+          "Dela upp ett Excel-blad i separata XLSX-filer efter region, kund eller annat kolumnvärde. Kontrollera antalet rader och hämta grupperna som en ZIP-fil.",
+      },
+      th: {
+        name: "แยก Excel ตามค่าในคอลัมน์",
+        description:
+          "แยกแผ่นงาน Excel เป็นไฟล์ XLSX ตามภูมิภาค ลูกค้า หรือค่าในคอลัมน์ ดูจำนวนแถวและดาวน์โหลดไฟล์แต่ละกลุ่มเป็น ZIP",
+      },
+      tr: {
+        name: "Excel’i sütun değerine göre böl",
+        description:
+          "Bir Excel çalışma sayfasını bölgeye, müşteriye veya başka bir sütun değerine göre ayrı XLSX dosyalarına bölün. Satır sayılarını kontrol edip gruplandırılmış dosyaları ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Tách Excel theo giá trị cột",
+        description:
+          "Tách một trang tính Excel thành các tệp XLSX theo khu vực, khách hàng hoặc giá trị cột bất kỳ. Xem trước số hàng và tải các tệp nhóm dưới dạng ZIP.",
+      },
+      "zh-CN": {
+        name: "按列值拆分 Excel",
+        description:
+          "按地区、客户或任意列值将一个 Excel 工作表拆分为多个 XLSX 文件。预览行数并以 ZIP 下载分组文件。",
+      },
+      "zh-TW": {
+        name: "依欄位值拆分 Excel",
+        description:
+          "依地區、客戶或任意欄位值將一個 Excel 工作表拆分為多個 XLSX 檔案。預覽列數並以 ZIP 下載分組檔案。",
+      },
+    },
+  },
+  {
     slug: "split-pdf-pages-in-half",
     category: "pdf",
     icon: "columns-2",

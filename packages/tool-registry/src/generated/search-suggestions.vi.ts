@@ -5693,6 +5693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "Tách Excel theo giá trị cột",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "Chia đôi trang PDF",
     slug: "split-pdf-pages-in-half",

@@ -5693,6 +5693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "열 값으로 Excel 분할",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "PDF 페이지 반으로 나누기",
     slug: "split-pdf-pages-in-half",

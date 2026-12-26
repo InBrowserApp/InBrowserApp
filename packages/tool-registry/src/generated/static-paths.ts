@@ -104698,6 +104698,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "split-excel-by-column",
+    language: "ar",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "de",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "en",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "es",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "fr",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "he",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "hi",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "id",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "it",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "ja",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "ko",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "ms",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "nl",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "no",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "pl",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "pt",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "ru",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "sv",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "th",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "tr",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "vi",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "zh-CN",
+  },
+  {
+    slug: "split-excel-by-column",
+    language: "zh-TW",
+  },
+  {
     slug: "split-pdf-pages-in-half",
     language: "ar",
   },
