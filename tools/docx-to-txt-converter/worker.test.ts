@@ -90,3 +90,15 @@ test("keeps tab and layout breaks between words in UTF-8 text", async () => {
   expect(result.blob.type).toBe("text/plain;charset=utf-8")
   expect(await result.blob.text()).toBe(result.text)
 })
+
+test("exports ruby base text without prepending its phonetic guide", async () => {
+  const result = await convert(
+    word(
+      `<w:p><w:r><w:ruby><w:rubyPr/>
+      <w:rt><w:r><w:t>とうきょう</w:t></w:r></w:rt>
+      <w:rubyBase><w:r><w:t>東京</w:t></w:r></w:rubyBase>
+      </w:ruby></w:r><w:r><w:t>駅</w:t></w:r></w:p>`
+    )
+  )
+  expect(result.text).toBe("東京駅")
+})

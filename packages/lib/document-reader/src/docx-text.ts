@@ -82,7 +82,8 @@ type Mode = "compare" | "text"
 
 function paragraphText(paragraph: XmlElement, mode: Mode) {
   const parts: string[] = []
-  for (const node of walk(paragraph)) {
+  // Plain text needs the ruby base without a second, phonetic reading.
+  for (const node of walk(paragraph, mode === "text" ? "rt" : undefined)) {
     switch (node.localName) {
       case "t":
         parts.push(node.textContent ?? "")
