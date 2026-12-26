@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del tempo di triathlon",
+  "description": "Stima il tempo finale dal passo di nuoto, dalla velocità in bici, dal passo di corsa e dalle due transizioni. Visualizza i tempi parziali e cumulativi per distanze predefinite o personalizzate."
+}

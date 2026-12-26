@@ -6128,6 +6128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "triangle-calculator",
   },
   {
+    category: "games",
+    name: "Kalkulator Waktu Triatlon",
+    slug: "triathlon-time-calculator",
+  },
+  {
     category: "math",
     name: "Generator Tabel Kebenaran",
     slug: "truth-table-generator",

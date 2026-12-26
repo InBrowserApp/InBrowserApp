@@ -1232,6 +1232,7 @@
     "@tool/transformer-turns-ratio-calculator": "workspace:*",
     "@tool/transparent-image-trimmer": "workspace:*",
     "@tool/triangle-calculator": "workspace:*",
+    "@tool/triathlon-time-calculator": "workspace:*",
     "@tool/truth-table-generator": "workspace:*",
     "@tool/tuck-end-box-dieline-generator": "workspace:*",
     "@tool/tv-size-distance-calculator": "workspace:*",

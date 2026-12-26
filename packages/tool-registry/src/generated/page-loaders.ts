@@ -1552,6 +1552,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "transparent-image-trimmer": () =>
     import("@tool/transparent-image-trimmer/page"),
   "triangle-calculator": () => import("@tool/triangle-calculator/page"),
+  "triathlon-time-calculator": () =>
+    import("@tool/triathlon-time-calculator/page"),
   "truth-table-generator": () => import("@tool/truth-table-generator/page"),
   "tuck-end-box-dieline-generator": () =>
     import("@tool/tuck-end-box-dieline-generator/page"),

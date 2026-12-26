@@ -164267,6 +164267,150 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "triathlon-time-calculator",
+    category: "games",
+    secondaryCategories: ["time"],
+    icon: "timer",
+    tags: [
+      "triathlon calculator",
+      "race time",
+      "triathlon splits",
+      "swim bike run",
+      "cycling speed",
+      "swim pace",
+      "running pace",
+      "T1",
+      "T2",
+      "sprint triathlon",
+      "70.3",
+      "140.6",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة زمن الترياثلون",
+        description:
+          "قدّر وقت إنهاء الترياثلون من وتيرة السباحة وسرعة الدراجة ووتيرة الجري والانتقالين، مع أزمنة المراحل والإجمالي.",
+      },
+      de: {
+        name: "Triathlon-Zeitrechner",
+        description:
+          "Schätze deine Triathlon-Endzeit anhand von Schwimmtempo, Radgeschwindigkeit, Lauftempo und beiden Wechselzeiten. Sieh Teil- und Gesamtzeiten für vorgegebene oder eigene Distanzen.",
+      },
+      en: {
+        name: "Triathlon Time Calculator",
+        description:
+          "Estimate your triathlon finish time from swim pace, bike speed, run pace and both transitions. See each split and cumulative time for preset or custom distances.",
+      },
+      es: {
+        name: "Calculadora de tiempo de triatlón",
+        description:
+          "Estima tu tiempo de llegada a partir del ritmo de natación, la velocidad en bicicleta, el ritmo de carrera y las dos transiciones. Consulta los parciales y tiempos acumulados para distancias predefinidas o personalizadas.",
+      },
+      fr: {
+        name: "Calculateur de temps de triathlon",
+        description:
+          "Estimez votre temps d’arrivée à partir de votre allure de natation, de votre vitesse à vélo, de votre allure de course et des deux transitions. Consultez les temps intermédiaires et cumulés pour des distances prédéfinies ou personnalisées.",
+      },
+      he: {
+        name: "מחשבון זמן טריאתלון",
+        description:
+          "העריכו זמן סיום טריאתלון לפי קצב שחייה, מהירות רכיבה, קצב ריצה ושני המעברים, עם זמני מקטע ומצטבר.",
+      },
+      hi: {
+        name: "ट्रायथलॉन समय कैलकुलेटर",
+        description:
+          "तैराकी पेस, साइकिल गति, दौड़ पेस और दोनों संक्रमण से ट्रायथलॉन समापन समय तथा चरण और संचयी समय अनुमानित करें।",
+      },
+      id: {
+        name: "Kalkulator Waktu Triatlon",
+        description:
+          "Perkirakan waktu finis triatlon dari pace renang, kecepatan sepeda, pace lari, dan kedua transisi. Lihat split dan waktu kumulatif.",
+      },
+      it: {
+        name: "Calcolatore del tempo di triathlon",
+        description:
+          "Stima il tempo finale dal passo di nuoto, dalla velocità in bici, dal passo di corsa e dalle due transizioni. Visualizza i tempi parziali e cumulativi per distanze predefinite o personalizzate.",
+      },
+      ja: {
+        name: "トライアスロンタイム計算機",
+        description:
+          "スイムのペース、バイクの速度、ランのペースと2回のトランジションから完走タイムを予測し、各区間と累計時間を確認できます。",
+      },
+      ko: {
+        name: "트라이애슬론 시간 계산기",
+        description:
+          "수영 페이스, 자전거 속도, 달리기 페이스와 두 전환 시간으로 완주 시간을 예측하고 구간별 및 누적 시간을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Masa Triatlon",
+        description:
+          "Anggarkan masa tamat triatlon daripada rentak renang, kelajuan basikal, rentak larian dan kedua-dua peralihan serta lihat masa terkumpul.",
+      },
+      nl: {
+        name: "Triatlontijd berekenen",
+        description:
+          "Schat je eindtijd op basis van zwemtempo, fietssnelheid, looptempo en beide wissels. Bekijk tussentijden en verstreken tijd voor vaste of aangepaste afstanden.",
+      },
+      no: {
+        name: "Triatlontid-kalkulator",
+        description:
+          "Beregn anslått sluttid fra svømmetempo, sykkelfart, løpetempo og begge skiftesonene. Se etappetider og samlet tid for faste eller egendefinerte distanser.",
+      },
+      pl: {
+        name: "Kalkulator czasu triathlonu",
+        description:
+          "Oszacuj czas ukończenia na podstawie tempa pływania, prędkości jazdy, tempa biegu i obu zmian. Zobacz czasy etapów i narastające dla gotowych lub własnych dystansów.",
+      },
+      pt: {
+        name: "Calculadora de tempo de triatlo",
+        description:
+          "Estime seu tempo de chegada a partir do ritmo de natação, da velocidade no ciclismo, do ritmo de corrida e das duas transições. Veja os tempos parciais e acumulados para distâncias predefinidas ou personalizadas.",
+      },
+      ru: {
+        name: "Калькулятор времени триатлона",
+        description:
+          "Оцените время финиша по темпу плавания, скорости велосипеда, темпу бега и обоим переходам. Смотрите время этапов и общее время для готовых или своих дистанций.",
+      },
+      sv: {
+        name: "Triatlontid-kalkylator",
+        description:
+          "Uppskatta sluttiden från simtempo, cykelhastighet, löptempo och båda växlingarna. Se deltider och sammanlagd tid för fasta eller egna distanser.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาไตรกีฬา",
+        description:
+          "ประมาณเวลาจบไตรกีฬาจากเพซว่ายน้ำ ความเร็วปั่นจักรยาน เพซวิ่ง และเวลาทรานซิชันทั้งสอง พร้อมดูเวลาแต่ละช่วงและเวลาสะสม",
+      },
+      tr: {
+        name: "Triatlon Süre Hesaplayıcı",
+        description:
+          "Yüzme temposu, bisiklet hızı, koşu temposu ve iki geçiş süresinden tahmini bitiş sürenizi hesaplayın. Hazır veya özel mesafeler için etap ve toplam süreleri görün.",
+      },
+      vi: {
+        name: "Máy tính thời gian ba môn phối hợp",
+        description:
+          "Ước tính thời gian hoàn thành ba môn phối hợp từ pace bơi, tốc độ đạp xe, pace chạy và hai lần chuyển tiếp; xem thời gian từng chặng và thời gian tích lũy.",
+      },
+      "zh-CN": {
+        name: "铁人三项完赛时间计算器",
+        description:
+          "根据游泳配速、骑行速度、跑步配速和两次换项时间估算铁人三项完赛时间，查看各赛段及累计时间。",
+      },
+      "zh-TW": {
+        name: "鐵人三項完賽時間計算機",
+        description:
+          "根據游泳配速、騎車速度、跑步配速與兩次轉換時間估算鐵人三項完賽時間，查看各賽段及累計時間。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: [
+      "swim-pace-calculator",
+      "running-pace-calculator",
+      "race-time-predictor",
+      "fit-viewer",
+    ],
+  },
+  {
     slug: "truth-table-generator",
     category: "math",
     secondaryCategories: ["developer"],
@@ -346153,6 +346297,150 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "area-calculator",
       "dynamic-geometry",
       "unit-converter",
+    ],
+  },
+  "triathlon-time-calculator": {
+    slug: "triathlon-time-calculator",
+    category: "games",
+    secondaryCategories: ["time"],
+    icon: "timer",
+    tags: [
+      "triathlon calculator",
+      "race time",
+      "triathlon splits",
+      "swim bike run",
+      "cycling speed",
+      "swim pace",
+      "running pace",
+      "T1",
+      "T2",
+      "sprint triathlon",
+      "70.3",
+      "140.6",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة زمن الترياثلون",
+        description:
+          "قدّر وقت إنهاء الترياثلون من وتيرة السباحة وسرعة الدراجة ووتيرة الجري والانتقالين، مع أزمنة المراحل والإجمالي.",
+      },
+      de: {
+        name: "Triathlon-Zeitrechner",
+        description:
+          "Schätze deine Triathlon-Endzeit anhand von Schwimmtempo, Radgeschwindigkeit, Lauftempo und beiden Wechselzeiten. Sieh Teil- und Gesamtzeiten für vorgegebene oder eigene Distanzen.",
+      },
+      en: {
+        name: "Triathlon Time Calculator",
+        description:
+          "Estimate your triathlon finish time from swim pace, bike speed, run pace and both transitions. See each split and cumulative time for preset or custom distances.",
+      },
+      es: {
+        name: "Calculadora de tiempo de triatlón",
+        description:
+          "Estima tu tiempo de llegada a partir del ritmo de natación, la velocidad en bicicleta, el ritmo de carrera y las dos transiciones. Consulta los parciales y tiempos acumulados para distancias predefinidas o personalizadas.",
+      },
+      fr: {
+        name: "Calculateur de temps de triathlon",
+        description:
+          "Estimez votre temps d’arrivée à partir de votre allure de natation, de votre vitesse à vélo, de votre allure de course et des deux transitions. Consultez les temps intermédiaires et cumulés pour des distances prédéfinies ou personnalisées.",
+      },
+      he: {
+        name: "מחשבון זמן טריאתלון",
+        description:
+          "העריכו זמן סיום טריאתלון לפי קצב שחייה, מהירות רכיבה, קצב ריצה ושני המעברים, עם זמני מקטע ומצטבר.",
+      },
+      hi: {
+        name: "ट्रायथलॉन समय कैलकुलेटर",
+        description:
+          "तैराकी पेस, साइकिल गति, दौड़ पेस और दोनों संक्रमण से ट्रायथलॉन समापन समय तथा चरण और संचयी समय अनुमानित करें।",
+      },
+      id: {
+        name: "Kalkulator Waktu Triatlon",
+        description:
+          "Perkirakan waktu finis triatlon dari pace renang, kecepatan sepeda, pace lari, dan kedua transisi. Lihat split dan waktu kumulatif.",
+      },
+      it: {
+        name: "Calcolatore del tempo di triathlon",
+        description:
+          "Stima il tempo finale dal passo di nuoto, dalla velocità in bici, dal passo di corsa e dalle due transizioni. Visualizza i tempi parziali e cumulativi per distanze predefinite o personalizzate.",
+      },
+      ja: {
+        name: "トライアスロンタイム計算機",
+        description:
+          "スイムのペース、バイクの速度、ランのペースと2回のトランジションから完走タイムを予測し、各区間と累計時間を確認できます。",
+      },
+      ko: {
+        name: "트라이애슬론 시간 계산기",
+        description:
+          "수영 페이스, 자전거 속도, 달리기 페이스와 두 전환 시간으로 완주 시간을 예측하고 구간별 및 누적 시간을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Masa Triatlon",
+        description:
+          "Anggarkan masa tamat triatlon daripada rentak renang, kelajuan basikal, rentak larian dan kedua-dua peralihan serta lihat masa terkumpul.",
+      },
+      nl: {
+        name: "Triatlontijd berekenen",
+        description:
+          "Schat je eindtijd op basis van zwemtempo, fietssnelheid, looptempo en beide wissels. Bekijk tussentijden en verstreken tijd voor vaste of aangepaste afstanden.",
+      },
+      no: {
+        name: "Triatlontid-kalkulator",
+        description:
+          "Beregn anslått sluttid fra svømmetempo, sykkelfart, løpetempo og begge skiftesonene. Se etappetider og samlet tid for faste eller egendefinerte distanser.",
+      },
+      pl: {
+        name: "Kalkulator czasu triathlonu",
+        description:
+          "Oszacuj czas ukończenia na podstawie tempa pływania, prędkości jazdy, tempa biegu i obu zmian. Zobacz czasy etapów i narastające dla gotowych lub własnych dystansów.",
+      },
+      pt: {
+        name: "Calculadora de tempo de triatlo",
+        description:
+          "Estime seu tempo de chegada a partir do ritmo de natação, da velocidade no ciclismo, do ritmo de corrida e das duas transições. Veja os tempos parciais e acumulados para distâncias predefinidas ou personalizadas.",
+      },
+      ru: {
+        name: "Калькулятор времени триатлона",
+        description:
+          "Оцените время финиша по темпу плавания, скорости велосипеда, темпу бега и обоим переходам. Смотрите время этапов и общее время для готовых или своих дистанций.",
+      },
+      sv: {
+        name: "Triatlontid-kalkylator",
+        description:
+          "Uppskatta sluttiden från simtempo, cykelhastighet, löptempo och båda växlingarna. Se deltider och sammanlagd tid för fasta eller egna distanser.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาไตรกีฬา",
+        description:
+          "ประมาณเวลาจบไตรกีฬาจากเพซว่ายน้ำ ความเร็วปั่นจักรยาน เพซวิ่ง และเวลาทรานซิชันทั้งสอง พร้อมดูเวลาแต่ละช่วงและเวลาสะสม",
+      },
+      tr: {
+        name: "Triatlon Süre Hesaplayıcı",
+        description:
+          "Yüzme temposu, bisiklet hızı, koşu temposu ve iki geçiş süresinden tahmini bitiş sürenizi hesaplayın. Hazır veya özel mesafeler için etap ve toplam süreleri görün.",
+      },
+      vi: {
+        name: "Máy tính thời gian ba môn phối hợp",
+        description:
+          "Ước tính thời gian hoàn thành ba môn phối hợp từ pace bơi, tốc độ đạp xe, pace chạy và hai lần chuyển tiếp; xem thời gian từng chặng và thời gian tích lũy.",
+      },
+      "zh-CN": {
+        name: "铁人三项完赛时间计算器",
+        description:
+          "根据游泳配速、骑行速度、跑步配速和两次换项时间估算铁人三项完赛时间，查看各赛段及累计时间。",
+      },
+      "zh-TW": {
+        name: "鐵人三項完賽時間計算機",
+        description:
+          "根據游泳配速、騎車速度、跑步配速與兩次轉換時間估算鐵人三項完賽時間，查看各賽段及累計時間。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: [
+      "swim-pace-calculator",
+      "running-pace-calculator",
+      "race-time-predictor",
+      "fit-viewer",
     ],
   },
   "truth-table-generator": {
