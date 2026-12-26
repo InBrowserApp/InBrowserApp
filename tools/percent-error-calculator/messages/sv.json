@@ -1,7 +1,7 @@
 {
   "reference": "Referensvärde",
   "measured": "Mätvärden",
-  "hint": "Ange ett värde per rad i samma enhet som referensvärdet.",
+  "hint": "Ange ett värde per rad i samma enhet som referensvärdet. Använd inga tusentalsavgränsare i något av talen.",
   "example": "Visa exempel",
   "clear": "Rensa",
   "absolute": "Absolut fel",

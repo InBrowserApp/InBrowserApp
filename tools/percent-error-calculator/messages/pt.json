@@ -1,7 +1,7 @@
 {
   "reference": "Valor de referência",
   "measured": "Valores medidos",
-  "hint": "Digite um valor por linha na mesma unidade do valor de referência.",
+  "hint": "Digite um valor por linha na mesma unidade do valor de referência. Não use separadores de milhar em nenhum dos números.",
   "example": "Carregar exemplo",
   "clear": "Limpar",
   "absolute": "Erro absoluto",

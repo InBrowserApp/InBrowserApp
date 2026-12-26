@@ -105,15 +105,14 @@ export default function PercentErrorCalculator({
           className="field-sizing-fixed h-28 resize-y font-mono text-base leading-7"
           onChange={(e) => setReadings(e.target.value)}
         />
-        <p
-          id={id + "hint"}
-          aria-live="polite"
-          className={
-            error ? "text-sm text-destructive" : "text-sm text-muted-foreground"
-          }
-        >
-          {error || m.hint}
-        </p>
+        <div id={id + "hint"} className="grid gap-1 text-sm">
+          {error && (
+            <p role="alert" className="text-destructive">
+              {error}
+            </p>
+          )}
+          <p className="text-muted-foreground">{m.hint}</p>
+        </div>
       </div>
       <div className="grid min-w-0 gap-4 rounded-xl border bg-muted/40 p-4 tabular-nums sm:p-5">
         <div className="flex flex-wrap items-center justify-between gap-2">
@@ -134,10 +133,10 @@ export default function PercentErrorCalculator({
             aria-label={m.percent}
             // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Keyboard users need to scroll long lists of readings.
             tabIndex={0}
-            className="max-h-96 overflow-auto focus-visible:outline-2 focus-visible:outline-ring"
+            className="@container max-h-96 overflow-auto focus-visible:outline-2 focus-visible:outline-ring"
           >
-            <table className="w-full text-start text-sm max-sm:block">
-              <thead className="sticky top-0 bg-muted max-sm:sr-only">
+            <table className="w-full text-start text-sm @max-xl:block">
+              <thead className="sticky top-0 bg-muted @max-xl:sr-only">
                 <tr>
                   {labels.map((label) => (
                     <th
@@ -150,20 +149,20 @@ export default function PercentErrorCalculator({
                   ))}
                 </tr>
               </thead>
-              <tbody className="max-sm:grid">
+              <tbody className="@max-xl:grid">
                 {rows.map((row, i) => (
                   <tr
                     key={i}
-                    className="border-b last:border-0 max-sm:grid max-sm:gap-1.5 max-sm:py-3"
+                    className="border-b last:border-0 @max-xl:grid @max-xl:gap-1.5 @max-xl:py-3"
                   >
                     {row.map((cell, j) => (
                       <td
                         key={j}
-                        className="last:font-semibold max-sm:flex max-sm:flex-wrap max-sm:justify-between max-sm:gap-x-3 sm:px-2 sm:py-3 sm:whitespace-nowrap"
+                        className="last:font-semibold @max-xl:flex @max-xl:flex-wrap @max-xl:justify-between @max-xl:gap-x-3 @xl:px-1 @xl:py-3 @xl:not-first:whitespace-nowrap"
                       >
                         <span
                           aria-hidden="true"
-                          className="text-muted-foreground sm:hidden"
+                          className="text-muted-foreground @xl:hidden"
                         >
                           {labels[j]}
                         </span>

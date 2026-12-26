@@ -1,7 +1,7 @@
 {
   "reference": "Nilai rujukan",
   "measured": "Bacaan",
-  "hint": "Masukkan satu bacaan bagi setiap baris dalam unit yang sama dengan nilai rujukan.",
+  "hint": "Masukkan satu bacaan bagi setiap baris dalam unit yang sama dengan nilai rujukan. Jangan gunakan pemisah ribu dalam semua nombor.",
   "example": "Muat contoh",
   "clear": "Kosongkan",
   "absolute": "Ralat mutlak",

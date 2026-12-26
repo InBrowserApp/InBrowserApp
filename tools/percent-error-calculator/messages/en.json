@@ -1,7 +1,7 @@
 {
   "reference": "Reference value",
   "measured": "Measured values",
-  "hint": "Enter one value per line in the same unit as the reference.",
+  "hint": "Enter one value per line in the same unit as the reference. Omit thousands separators in all numbers.",
   "example": "Load example",
   "clear": "Clear",
   "absolute": "Absolute error",

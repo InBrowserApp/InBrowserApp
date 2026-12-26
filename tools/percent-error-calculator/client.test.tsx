@@ -10,6 +10,28 @@ afterEach(() => {
 })
 
 test.each([
+  [
+    "en",
+    "1",
+    "2.234567890123454999999",
+    "1.23456789012345",
+    "123.456789012345%",
+  ],
+  ["en", "1", "2.234567890123455", "1.23456789012346", "123.456789012346%"],
+  [
+    "en",
+    "1",
+    "2.234567890123455000001",
+    "1.23456789012346",
+    "123.456789012346%",
+  ],
+  [
+    "en",
+    "3",
+    "6.703703670370364999999",
+    "3.70370367037036",
+    "123.456789012345%",
+  ],
   ["de", "−0,3", "−0,1", "0,2", "66,6666666666667 %"],
   ["en", "1e-300", "2e-300", "1e-300", "100%"],
   ["en", "1e-300", "1e308", "1e+308", "1e+610%"],
@@ -83,4 +105,16 @@ test("bounds a reference before expanding it across a thousand trials", () => {
     "invalid"
   )
   expect(calculate("1", readings, "en").kind).toBe("valid")
+})
+
+test("rejects ambiguous grouped references and readings instead of changing their magnitude", () => {
+  expect(calculate("9.998", "10", "de").kind).toBe("invalid")
+  expect(calculate("10", "10\n9.998", "de")).toEqual({ kind: "line", line: 2 })
+  expect(calculate("10", "9,998", "en").kind).toBe("line")
+  const result = calculate("10", "9,998\n9.998e0", "de")
+  if (result.kind !== "valid") throw new Error(result.kind)
+  expect(result.rows.map((row) => row.relative?.toString())).toEqual([
+    "0.0002",
+    "0.0002",
+  ])
 })

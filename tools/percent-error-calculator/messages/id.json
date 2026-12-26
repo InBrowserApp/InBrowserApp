@@ -1,7 +1,7 @@
 {
   "reference": "Nilai acuan",
   "measured": "Hasil pengukuran",
-  "hint": "Masukkan satu nilai per baris dengan satuan yang sama dengan nilai acuan.",
+  "hint": "Masukkan satu nilai per baris dengan satuan yang sama dengan nilai acuan. Jangan gunakan pemisah ribuan pada semua angka.",
   "example": "Muat contoh",
   "clear": "Hapus",
   "absolute": "Galat mutlak",

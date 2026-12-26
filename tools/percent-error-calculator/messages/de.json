@@ -1,7 +1,7 @@
 {
   "reference": "Referenzwert",
   "measured": "Messwerte",
-  "hint": "Gib pro Zeile einen Messwert in derselben Einheit wie den Referenzwert ein.",
+  "hint": "Gib pro Zeile einen Messwert in derselben Einheit wie den Referenzwert ein. Lass bei allen Zahlen Tausendertrennzeichen weg.",
   "example": "Beispiel laden",
   "clear": "Leeren",
   "absolute": "Absoluter Fehler",

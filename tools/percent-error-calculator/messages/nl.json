@@ -1,7 +1,7 @@
 {
   "reference": "Referentiewaarde",
   "measured": "Meetwaarden",
-  "hint": "Vul één meetwaarde per regel in. Gebruik dezelfde eenheid als voor de referentiewaarde.",
+  "hint": "Vul één meetwaarde per regel in. Gebruik dezelfde eenheid als voor de referentiewaarde. Gebruik in geen van de getallen scheidingstekens voor duizendtallen.",
   "example": "Voorbeeld laden",
   "clear": "Wissen",
   "absolute": "Absolute afwijking",

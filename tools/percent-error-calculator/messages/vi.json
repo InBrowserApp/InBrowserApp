@@ -1,7 +1,7 @@
 {
   "reference": "Giá trị tham chiếu",
   "measured": "Giá trị đo được",
-  "hint": "Nhập mỗi dòng một giá trị, dùng cùng đơn vị với giá trị tham chiếu.",
+  "hint": "Nhập mỗi dòng một giá trị, dùng cùng đơn vị với giá trị tham chiếu. Không dùng dấu phân cách hàng nghìn trong bất kỳ số nào.",
   "example": "Tải ví dụ",
   "clear": "Xóa",
   "absolute": "Sai số tuyệt đối",
