@@ -5029,7 +5029,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Calculadora de acabamento para quilt",
+    name: "Calculadora de debrum para quilt",
     slug: "quilt-binding-calculator",
   },
   {

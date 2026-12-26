@@ -66,9 +66,9 @@ export default function QuiltBindingCalculator({
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-2">
       <fieldset
         disabled={!ready}
-        className="grid min-w-0 grid-cols-2 gap-4 rounded-xl border bg-card p-4 sm:p-5"
+        className="grid min-w-0 grid-cols-2 gap-x-4 gap-y-1.5 rounded-xl border bg-card p-4 sm:p-5"
       >
-        <div className="col-span-2 flex flex-wrap items-center justify-between gap-2">
+        <div className="col-span-2 mb-2 flex flex-wrap items-center justify-between gap-2">
           <Label htmlFor={id + "unit"}>{m.unit}</Label>
           <select
             dir="ltr"
@@ -87,7 +87,7 @@ export default function QuiltBindingCalculator({
             <div
               key={key}
               className={
-                "grid min-w-0 grid-rows-[1fr_auto] gap-1.5 " +
+                "row-span-3 grid min-w-0 grid-rows-subgrid " +
                 (key === "extra" ? "col-span-2" : "")
               }
             >
@@ -107,11 +107,25 @@ export default function QuiltBindingCalculator({
                 aria-describedby={error ? id + key + "error" : undefined}
                 onChange={(e) => update({ ...input, [key]: e.target.value })}
               />
+              {error && (
+                <p
+                  role="alert"
+                  id={id + key + "error"}
+                  className="text-sm text-destructive"
+                >
+                  {m[error]}{" "}
+                  {error !== "narrow" && (
+                    <bdi dir="ltr" className="whitespace-nowrap">
+                      2½ = {fmt(2.5)}
+                    </bdi>
+                  )}
+                </p>
+              )}
             </div>
           )
         })}
         <p className="col-span-2 text-sm text-muted-foreground">{m.hint}</p>
-        <div className="col-span-2 flex flex-wrap gap-2">
+        <div className="col-span-2 mt-2 flex flex-wrap gap-2">
           <Button
             variant="outline"
             className={action}
@@ -128,69 +142,58 @@ export default function QuiltBindingCalculator({
           </Button>
         </div>
       </fieldset>
-      <div className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5">
-        <div role="status" className="min-w-0 tabular-nums">
-          {Object.keys(errors).length ? (
-            <div className="grid gap-2 text-destructive" role="alert">
-              {fields.map((key) => {
-                const error = errors[key]
-                return (
-                  error && (
-                    <p key={key} id={id + key + "error"}>
-                      <strong>{m[key]}</strong> · {m[error]}
-                    </p>
-                  )
-                )
-              })}
-            </div>
-          ) : message === "limit" ? (
-            <p className="text-destructive">{m.limit}</p>
-          ) : message === "empty" ? (
-            <p className="text-muted-foreground">
-              {missing.some((key) => key !== "width" && key !== "length")
-                ? missing.map((key) => m[key]).join(" · ") + " …"
-                : m.empty}
-            </p>
-          ) : (
-            <dl className="grid gap-3">
-              {rows.map(([label, value], i) => (
-                <div
-                  key={label}
-                  className={
-                    "flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 " +
-                    (i === 3 ? "border-t pt-4" : "")
-                  }
-                >
-                  <dt className="text-sm text-muted-foreground">{label}</dt>
-                  <dd
-                    dir="ltr"
+      {Object.keys(errors).length === 0 && (
+        <div className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5">
+          <div role="status" className="min-w-0 tabular-nums">
+            {message === "limit" ? (
+              <p className="text-destructive">{m.limit}</p>
+            ) : message === "empty" ? (
+              <p className="text-muted-foreground">
+                {missing.some((key) => key !== "width" && key !== "length")
+                  ? missing.map((key) => m[key]).join(" · ") + " …"
+                  : m.empty}
+              </p>
+            ) : (
+              <dl className="grid gap-3">
+                {rows.map(([label, value], i) => (
+                  <div
+                    key={label}
                     className={
-                      i === 0 || i === 2
-                        ? "text-xl font-semibold"
-                        : "font-medium"
+                      "flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 " +
+                      (i === 3 ? "border-t pt-4" : "")
                     }
                   >
-                    {value}
-                  </dd>
-                </div>
-              ))}
-            </dl>
+                    <dt className="text-sm text-muted-foreground">{label}</dt>
+                    <dd
+                      dir="ltr"
+                      className={
+                        i === 0 || i === 2
+                          ? "text-xl font-semibold"
+                          : "font-medium"
+                      }
+                    >
+                      {value}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            )}
+          </div>
+          {result && (
+            <>
+              <p className="text-sm text-muted-foreground">{m.note}</p>
+              <ToolCopyButton
+                key={copy}
+                className={action}
+                value={copy}
+                copyLabel={m.copy}
+                copiedLabel={m.copied}
+                failedLabel={m.failed}
+              />
+            </>
           )}
         </div>
-        {result && (
-          <>
-            <p className="text-sm text-muted-foreground">{m.note}</p>
-            <ToolCopyButton
-              key={copy}
-              className={action}
-              value={copy}
-              copyLabel={m.copy}
-              copiedLabel={m.copied}
-              failedLabel={m.failed}
-            />
-          </>
-        )}
-      </div>
+      )}
     </div>
   )
 }

@@ -5029,7 +5029,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Calcolatore del bordo per quilt",
+    name: "Calcolatore del bordino di rifinitura per quilt",
     slug: "quilt-binding-calculator",
   },
   {

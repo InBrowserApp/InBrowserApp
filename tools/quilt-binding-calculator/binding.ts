@@ -26,11 +26,7 @@ export function calculate(input: Input, unit: Unit, lang: string) {
       .trim()
       .replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
     if (!raw) return
-    const parsed = parseDecimalText(
-      raw,
-      lang === "th" ? "th-u-nu-thai" : lang,
-      { allowGrouping: false }
-    )
+    const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
     if (
       parsed.kind === "valid" &&
       /^\d{1,4}(?:\.\d{0,3})?$/.test(parsed.value)

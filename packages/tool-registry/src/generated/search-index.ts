@@ -130837,9 +130837,9 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Calcula cuántas tiras cortar y cuánta tela comprar en yardas o metros. Tiene en cuenta las uniones diagonales, las esquinas y el cierre del ribete de un quilt rectangular.",
       },
       fr: {
-        name: "Calculateur de bordure pour quilt",
+        name: "Calculateur de bandes de finition pour quilt",
         description:
-          "Calculez le nombre de bandes à couper et le tissu à acheter en yards ou en mètres. Les raccords en diagonale, les coins et la fermeture de la bordure sont pris en compte pour un quilt rectangulaire.",
+          "Calculez le nombre de bandes à couper et le tissu à acheter en yards ou en mètres. Les raccords en diagonale, les coins et la fermeture de la bande de finition sont pris en compte pour un quilt rectangulaire.",
       },
       he: {
         name: "מחשבון סרט גימור לשמיכה",
@@ -130857,9 +130857,9 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Hitung jumlah setrip bisban dan panjang kain yang perlu dibeli dalam yard atau meter untuk quilt persegi panjang, termasuk sambungan diagonal, sudut, dan penyelesaian ujung.",
       },
       it: {
-        name: "Calcolatore del bordo per quilt",
+        name: "Calcolatore del bordino di rifinitura per quilt",
         description:
-          "Calcola quante strisce tagliare e quanta stoffa acquistare in iarde o metri. Considera giunzioni diagonali, angoli e chiusura del bordo di un quilt rettangolare.",
+          "Calcola quante strisce tagliare e quanta stoffa acquistare in iarde o metri. Considera giunzioni diagonali, angoli e chiusura del bordino di un quilt rettangolare.",
       },
       ja: {
         name: "キルトのバインディング計算",
@@ -130892,9 +130892,9 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Oblicz liczbę pasków lamówki i ilość tkaniny w jardach lub metrach, uwzględniając ukośne łączenia, narożniki i połączenie końców prostokątnego quiltu.",
       },
       pt: {
-        name: "Calculadora de acabamento para quilt",
+        name: "Calculadora de debrum para quilt",
         description:
-          "Calcule quantas tiras cortar e quanto tecido comprar em jardas ou metros. Considera emendas diagonais, cantos e o fechamento do acabamento de um quilt retangular.",
+          "Calcule quantas tiras cortar e quanto tecido comprar em jardas ou metros. Considera emendas diagonais, cantos e o fechamento do debrum de um quilt retangular.",
       },
       ru: {
         name: "Калькулятор окантовки квилта",

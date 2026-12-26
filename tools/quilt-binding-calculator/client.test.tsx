@@ -90,6 +90,10 @@ test("uses a local decimal separator for defaults, example and reset", () => {
   expect(screen.getByDisplayValue("2,5")).toBeTruthy()
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText("2,5 × 40 in")).toBeTruthy()
+  fireEvent.change(screen.getByLabelText(/Strip width/), {
+    target: { value: "2.5" },
+  })
+  expect(screen.getByRole("alert").textContent).toContain("2½ = 2,5")
   fireEvent.click(screen.getByText(m.reset))
   expect(screen.queryByRole("alert")).toBeNull()
 })
