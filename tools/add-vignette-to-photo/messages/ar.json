@@ -11,7 +11,7 @@
   "download": "تنزيل PNG",
   "saving": "جارٍ إعداد PNG…",
   "saveError": "تعذر إنشاء PNG. جرّب صورة أصغر.",
-  "limit": "حتى 64 MiB للملف.",
+  "limit": "حتى \u206664 MiB\u2069 للملف.",
   "sampleName": "غروب الصحراء",
   "adjusted": "مع التأثير",
   "dark": "حواف داكنة",

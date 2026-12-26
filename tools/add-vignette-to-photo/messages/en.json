@@ -17,7 +17,7 @@
   "dark": "Dark edges",
   "light": "Light edges",
   "strength": "Strength",
-  "size": "Unaffected area",
+  "size": "Center size",
   "x": "Horizontal center",
   "y": "Vertical center",
   "hint": "Select a point on the photo to move the center.",
