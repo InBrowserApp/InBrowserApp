@@ -1934,6 +1934,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "add-vignette-to-photo",
+    language: "ar",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "de",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "en",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "es",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "fr",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "he",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "hi",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "id",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "it",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "ja",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "ko",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "ms",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "nl",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "no",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "pl",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "pt",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "ru",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "sv",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "th",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "tr",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "vi",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "zh-CN",
+  },
+  {
+    slug: "add-vignette-to-photo",
+    language: "zh-TW",
+  },
+  {
     slug: "adler32-hash-text-or-file",
     language: "ar",
   },

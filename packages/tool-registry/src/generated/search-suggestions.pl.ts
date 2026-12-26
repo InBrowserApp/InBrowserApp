@@ -108,6 +108,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-prefix-suffix",
   },
   {
+    category: "image",
+    name: "Dodaj winietę do zdjęcia",
+    slug: "add-vignette-to-photo",
+  },
+  {
     category: "crypto",
     name: "Hash Adler-32 tekstu lub pliku",
     slug: "adler32-hash-text-or-file",

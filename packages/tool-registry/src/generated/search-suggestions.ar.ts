@@ -108,6 +108,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-prefix-suffix",
   },
   {
+    category: "image",
+    name: "إضافة تظليل الحواف للصورة",
+    slug: "add-vignette-to-photo",
+  },
+  {
     category: "crypto",
     name: "تجزئة Adler-32 للنص أو الملف",
     slug: "adler32-hash-text-or-file",

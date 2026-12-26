@@ -2751,6 +2751,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "add-vignette-to-photo",
+    category: "image",
+    icon: "blend",
+    tags: [
+      "vignette effect",
+      "add vignette to photo",
+      "darken edges",
+      "white vignette",
+      "photo vignette filter",
+      "lighten edges",
+    ],
+    locales: {
+      ar: {
+        name: "إضافة تظليل الحواف للصورة",
+        description:
+          "أغمق أو أفتح حواف الصورة بتأثير ناعم. حرّك المركز واضبط الشدة والحجم ونزّل PNG بالحجم الكامل.",
+      },
+      de: {
+        name: "Vignette zum Foto hinzufügen",
+        description:
+          "Verdunkle oder helle die Ränder eines Fotos mit einer weichen Vignette auf. Passe Zentrum, Stärke und Größe an und lade ein PNG herunter.",
+      },
+      en: {
+        name: "Add Vignette to Photo",
+        description:
+          "Darken or lighten the edges of a photo with a soft vignette. Move the center, adjust strength and size, and download a full-size PNG in your browser.",
+      },
+      es: {
+        name: "Añadir viñeta a una foto",
+        description:
+          "Oscurece o aclara los bordes de una foto con una viñeta suave. Mueve el centro, ajusta intensidad y tamaño y descarga un PNG a tamaño completo.",
+      },
+      fr: {
+        name: "Ajouter une vignette à une photo",
+        description:
+          "Assombrissez ou éclaircissez les bords d’une photo avec une vignette douce. Déplacez le centre, réglez intensité et taille et téléchargez un PNG en taille réelle.",
+      },
+      he: {
+        name: "הוספת וינייטה לתמונה",
+        description:
+          "הכהו או הבהירו את שולי התמונה באפקט רך. הזיזו את המרכז, התאימו עוצמה וגודל והורידו PNG בגודל מלא.",
+      },
+      hi: {
+        name: "फ़ोटो में विन्येट जोड़ें",
+        description:
+          "मुलायम विन्येट से फ़ोटो के किनारे गहरे या हल्के करें। केंद्र, तीव्रता और आकार बदलकर पूर्ण आकार PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Tambahkan Vinyet ke Foto",
+        description:
+          "Gelapkan atau terangkan tepi foto dengan vinyet lembut. Pindahkan pusat, atur kekuatan dan ukuran, lalu unduh PNG ukuran penuh.",
+      },
+      it: {
+        name: "Aggiungere vignettatura a una foto",
+        description:
+          "Scurisci o schiarisci i bordi con una vignettatura morbida. Sposta il centro, regola intensità e dimensione e scarica un PNG a dimensioni originali.",
+      },
+      ja: {
+        name: "写真にビネット効果を追加",
+        description:
+          "柔らかなビネット効果で写真の端を暗くしたり明るくしたりできます。中心、強さ、範囲を調整し、元サイズのPNGをブラウザーで保存します。",
+      },
+      ko: {
+        name: "사진에 비네트 추가",
+        description:
+          "부드러운 비네트로 사진 가장자리를 어둡거나 밝게 만듭니다. 중심, 강도와 크기를 조절하고 브라우저에서 원본 크기 PNG를 다운로드하세요.",
+      },
+      ms: {
+        name: "Tambah Vignet pada Foto",
+        description:
+          "Gelapkan atau cerahkan tepi foto dengan vignet lembut. Alihkan pusat, laraskan kekuatan dan saiz, lalu muat turun PNG saiz penuh.",
+      },
+      nl: {
+        name: "Vignet aan foto toevoegen",
+        description:
+          "Maak de randen van een foto donkerder of lichter met een zacht vignet. Pas midden, sterkte en grootte aan en download een PNG.",
+      },
+      no: {
+        name: "Legg vignettering på bilde",
+        description:
+          "Gjør kantene på et bilde mørkere eller lysere med myk vignettering. Juster sentrum, styrke og størrelse og last ned PNG.",
+      },
+      pl: {
+        name: "Dodaj winietę do zdjęcia",
+        description:
+          "Przyciemnij lub rozjaśnij krawędzie zdjęcia miękką winietą. Dostosuj środek, siłę i rozmiar oraz pobierz PNG.",
+      },
+      pt: {
+        name: "Adicionar vinheta à foto",
+        description:
+          "Escureça ou clareie as bordas de uma foto com vinheta suave. Mova o centro, ajuste intensidade e tamanho e baixe um PNG no tamanho original.",
+      },
+      ru: {
+        name: "Добавить виньетку на фото",
+        description:
+          "Затемните или осветлите края фото мягкой виньеткой. Настройте центр, силу и размер и скачайте PNG.",
+      },
+      sv: {
+        name: "Lägg vinjettering på foto",
+        description:
+          "Gör kanterna mörkare eller ljusare med mjuk vinjettering. Justera centrum, styrka och storlek och ladda ner PNG.",
+      },
+      th: {
+        name: "เพิ่มขอบมืดให้ภาพถ่าย",
+        description:
+          "ทำให้ขอบภาพมืดหรือสว่างด้วยเอฟเฟกต์ขอบนุ่ม เลื่อนจุดศูนย์กลาง ปรับความแรงและขนาด แล้วดาวน์โหลด PNG ขนาดเต็มในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Fotoğrafa Vinyet Ekle",
+        description:
+          "Fotoğrafın kenarlarını yumuşak vinyetle koyulaştırın veya aydınlatın. Merkezi, yoğunluğu ve boyutu ayarlayıp tam boyutlu PNG indirin.",
+      },
+      vi: {
+        name: "Thêm hiệu ứng viền tối cho ảnh",
+        description:
+          "Làm tối hoặc sáng các cạnh ảnh bằng hiệu ứng chuyển mềm. Di chuyển tâm, chỉnh cường độ và kích thước, rồi tải PNG kích thước đầy đủ trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "给照片添加暗角",
+        description:
+          "在线给照片加暗角或提亮边缘。点选主体，调整渐晕强度和范围，实时对比原图，下载保留原尺寸和透明度的 PNG。",
+      },
+      "zh-TW": {
+        name: "為照片加入暗角",
+        description:
+          "用柔和暗角調暗或調亮照片邊緣。移動中心、調整強度和大小，在瀏覽器中下載原尺寸 PNG。",
+      },
+    },
+  },
+  {
     slug: "adler32-hash-text-or-file",
     category: "crypto",
     icon: "lock",

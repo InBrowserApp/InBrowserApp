@@ -108,6 +108,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-prefix-suffix",
   },
   {
+    category: "image",
+    name: "给照片添加暗角",
+    slug: "add-vignette-to-photo",
+  },
+  {
     category: "crypto",
     name: "Adler-32 哈希文本或文件",
     slug: "adler32-hash-text-or-file",

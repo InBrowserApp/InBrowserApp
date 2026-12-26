@@ -32,6 +32,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "add-grid-to-image": () => import("@tool/add-grid-to-image/page"),
   "add-line-numbers": () => import("@tool/add-line-numbers/page"),
   "add-prefix-suffix": () => import("@tool/add-prefix-suffix/page"),
+  "add-vignette-to-photo": () => import("@tool/add-vignette-to-photo/page"),
   "adler32-hash-text-or-file": () =>
     import("@tool/adler32-hash-text-or-file/page"),
   "aes-decryptor": () => import("@tool/aes-decryptor/page"),
