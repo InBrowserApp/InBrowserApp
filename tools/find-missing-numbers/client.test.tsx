@@ -16,6 +16,8 @@ test("keeps uniform widths and includes both outer gaps", () => {
   const result = check("005, 002\n005\t004", "0", "08", true)
   expect(result.count).toBe(6n)
   expect(result.copy()).toBe("000–001\n003\n006–008")
+  expect(check("1000 1002", "0999").copy()).toBe("0999\n1001")
+  expect(check("1000 1002", "999").copy()).toBe("999\n1001")
   expect(check("01, 1, 3").copy()).toBe("2")
   expect(check("0 1 2 2").count).toBe(0n)
 })

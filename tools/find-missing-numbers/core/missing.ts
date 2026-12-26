@@ -5,6 +5,7 @@ export const previewLimit = 200
 const digits = "٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹०१२३४५६७८९๐๑๒๓๔๕๖๗๘๙０１２３４５６７８９"
 
 function normalize(value: string) {
+  if (value.length > 30) return value
   return value.replace(/[٠-٩۰-۹०-९๐-๙０-９]/g, (digit) =>
     String(digits.indexOf(digit) % 10)
   )
@@ -16,29 +17,23 @@ export function parseList(source: string) {
   const numbers = new Set<bigint>()
   let entries = 0
   let width = 0
-  let padded = false
   for (const [token] of source.matchAll(/[^\s,;،，、；]+/g)) {
     if (++entries > entryLimit) return { kind: "large" } as const
-    if (token.length > 30) return { kind: "invalid", entries } as const
     const item = normalize(token)
     if (!integer.test(item)) return { kind: "invalid", entries } as const
     if (entries === 1) width = item.length
     if (item.length !== width) width = 0
-    if (item.startsWith("0")) padded = true
     numbers.add(BigInt(item))
   }
   if (!entries) return { kind: "empty" } as const
   const values = [...numbers].sort((a, b) => (a < b ? -1 : 1))
-  function format(value: bigint) {
-    return value.toString().padStart(padded ? width : 0, "0")
-  }
   return {
     kind: "ready",
     values,
     repeats: entries - values.length,
-    min: format(values[0]!),
-    max: format(values[values.length - 1]!),
-    format,
+    min: values[0]!.toString().padStart(width, "0"),
+    max: values[values.length - 1]!.toString().padStart(width, "0"),
+    width,
   } as const
 }
 
@@ -58,7 +53,7 @@ export function findMissing(
     return { kind: "bounds", start: !validFirst, end: !validLast } as const
   const low = BigInt(first)
   const high = BigInt(last)
-  const { values, format } = list
+  const { values } = list
   const late = low > values[0]!
   const early = high < values[values.length - 1]!
   if (late || early)
@@ -67,6 +62,11 @@ export function findMissing(
   const count = high - low + 1n - BigInt(values.length)
   const forced = count > individualLimit
   const ranges = forced || grouped
+
+  // A matching start such as 0999 can reveal padding just before a list starting at 1000.
+  const width =
+    list.min.startsWith("0") || first.length === list.width ? list.width : 0
+  const format = (value: bigint) => value.toString().padStart(width, "0")
 
   // Include the gap after the last observed ID without iterating over the span.
   function lines(limit: number) {
@@ -87,14 +87,16 @@ export function findMissing(
     }
     return result
   }
-  const preview = lines(previewLimit + 1)
+  const head = lines(previewLimit + 1)
+  const truncated = head.length > previewLimit
+  const preview = head.slice(0, previewLimit).join("\n")
   return {
     kind: "result",
     count,
     forced,
     ranges,
-    preview: preview.slice(0, previewLimit).join("\n"),
-    truncated: preview.length > previewLimit,
-    copy: () => lines(Infinity).join("\n"),
+    preview,
+    truncated,
+    copy: () => (truncated ? lines(Infinity).join("\n") : preview),
   } as const
 }

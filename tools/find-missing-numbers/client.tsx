@@ -151,6 +151,7 @@ export default function FindMissingNumbers({
               aria-label={m.missing}
               dir="ltr"
               className={editor + " flex-1 basis-36 md:basis-48"}
+              wrap="off"
               readOnly
               value={output.preview}
             />
