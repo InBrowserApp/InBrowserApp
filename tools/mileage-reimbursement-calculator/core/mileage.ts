@@ -20,26 +20,28 @@ function quantity(raw: string, lang: string, kind: "rate" | "distance") {
   return Math.round(n * (rate ? 10000 : 100))
 }
 
-export function calculate(trips: Trip[], rawRate: string, lang: string) {
+export function calculate<T extends Trip>(
+  trips: T[],
+  rawRate: string,
+  lang: string
+) {
   const rate = quantity(rawRate, lang, "rate")
   const rows = trips.map((trip) => {
     const distance = quantity(trip.distance, lang, "distance")
-    const covered =
-      typeof distance === "number" ? distance * (trip.round ? 2 : 1) : null
+    if (typeof distance !== "number" || typeof rate !== "number")
+      return { trip, distance, cents: null }
+    const covered = distance * (trip.round ? 2 : 1)
     // Hundredths of a mile/km times ten-thousandths of a currency unit.
     // Round each line to cents before summing the claim.
-    const cents =
-      covered !== null && typeof rate === "number"
-        ? Math.floor((covered * rate + 5000) / 10000)
-        : null
+    const cents = Math.floor((covered * rate + 5000) / 10000)
     return { trip, distance, covered, cents }
   })
-  const total = rows.every((r) => r.cents !== null)
-    ? {
-        covered: rows.reduce((n, r) => n + r.covered!, 0),
-        cents: rows.reduce((n, r) => n + r.cents!, 0),
-      }
-    : null
+  if (typeof rate !== "number" || !rows.every((r) => r.cents !== null))
+    return { rows, rate, total: null }
+  const total = {
+    covered: rows.reduce((n, r) => n + r.covered, 0),
+    cents: rows.reduce((n, r) => n + r.cents, 0),
+  }
   return { rate, rows, total }
 }
 
@@ -48,7 +50,7 @@ export function mileageCsv(
   unit: string,
   m: typeof import("../messages/en.json")
 ) {
-  if (!total || typeof rate !== "number") return
+  if (!total) return
   return writeCsv(
     [
       m.date,
@@ -63,11 +65,11 @@ export function mileageCsv(
       ...rows.map(({ trip, distance, covered, cents }) => [
         trip.date,
         trip.note,
-        Number(distance) / 100,
+        distance / 100,
         trip.round ? m.yes : m.no,
-        covered! / 100,
+        covered / 100,
         rate / 10000,
-        (cents! / 100).toFixed(2),
+        (cents / 100).toFixed(2),
       ]),
       [
         "",

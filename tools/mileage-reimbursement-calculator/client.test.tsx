@@ -48,4 +48,17 @@ it("defaults to kilometers and loads a decimal-comma example in German", () => {
   expect(screen.getByLabelText("Rate per km")).toBeTruthy()
   fireEvent.click(screen.getByRole("button", { name: m.example }))
   expect(screen.getByRole("status").textContent).toContain("21,45")
+  expect(screen.getByRole("status").textContent).toContain("33 km")
+})
+
+it("keeps the surviving trip's native date input and replaces it on clear", () => {
+  render(<Calculator lang="en" messages={m} />)
+  const click = (name: string) =>
+    fireEvent.click(screen.getByRole("button", { name }))
+  click(m.example)
+  const second = screen.getAllByLabelText("Date · Optional")[1]
+  click("Remove trip 1")
+  expect(screen.getByLabelText("Date · Optional")).toBe(second)
+  click(m.clear)
+  expect(screen.getByLabelText("Date · Optional")).not.toBe(second)
 })

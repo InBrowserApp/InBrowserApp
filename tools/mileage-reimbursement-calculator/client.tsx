@@ -1,4 +1,4 @@
-import { useId, useState } from "react"
+import { useId, useRef, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { BookOpen, Download, Eraser, Plus, Trash2 } from "@workspace/ui/icons"
@@ -16,13 +16,20 @@ export default function MileageReimbursementCalculator({
   messages: Messages
 }) {
   const id = useId()
-  const [trips, setTrips] = useState([blank])
+  // Native date inputs can retain partially entered dates even when their value is empty.
+  const nextKey = useRef(1)
+  const [trips, setTrips] = useState([{ ...blank, key: 0 }])
+  function newTrip(values: Partial<Trip> = {}) {
+    return { ...blank, ...values, key: nextKey.current++ }
+  }
   const [unit, setUnit] = useState(lang === "en" ? "mi" : "km")
   const [rate, setRate] = useState("")
   const claim = calculate(trips, rate, lang)
   const { rows, total } = claim
   const empty =
-    !rate && trips.length === 1 && !Object.values(trips[0]!).some(Boolean)
+    !rate &&
+    trips.length === 1 &&
+    trips.every((t) => !t.date && !t.note && !t.distance && !t.round)
   const decimal = new Intl.NumberFormat(lang, { useGrouping: false })
   const money = new Intl.NumberFormat(lang, {
     minimumFractionDigits: 2,
@@ -89,19 +96,17 @@ export default function MileageReimbursementCalculator({
           variant="outline"
           onClick={() => {
             if (empty) {
-              setUnit("mi")
               setRate(decimal.format(0.65))
               setTrips([
-                {
-                  ...blank,
+                newTrip({
                   note: m.visit,
                   distance: decimal.format(12.5),
                   round: true,
-                },
-                { ...blank, note: m.training, distance: "8" },
+                }),
+                newTrip({ note: m.training, distance: "8" }),
               ])
             } else {
-              setTrips([blank])
+              setTrips([newTrip()])
               setRate("")
             }
           }}
@@ -122,7 +127,7 @@ export default function MileageReimbursementCalculator({
             <div
               role="group"
               aria-label={title}
-              key={i}
+              key={trip.key}
               className="grid min-w-0 gap-3 rounded-xl border bg-card p-4"
             >
               <div className="flex flex-wrap items-center justify-between gap-2">
@@ -217,7 +222,7 @@ export default function MileageReimbursementCalculator({
         type="button"
         variant="outline"
         onClick={() => {
-          setTrips([...trips, blank])
+          setTrips([...trips, newTrip()])
           focus(trips.length)
         }}
       >
