@@ -15182,6 +15182,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cash-runway-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "de",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "en",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "es",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "he",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "id",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "it",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "no",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "th",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cb7-reader",
     language: "ar",
   },

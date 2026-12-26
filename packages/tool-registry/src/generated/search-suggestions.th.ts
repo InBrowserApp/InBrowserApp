@@ -828,6 +828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cash-counter",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณ Cash Runway และ Burn Rate",
+    slug: "cash-runway-calculator",
+  },
+  {
     category: "ebook",
     name: "โปรแกรมอ่านการ์ตูน CB7",
     slug: "cb7-reader",

@@ -1,0 +1,23 @@
+{
+  "cash": "Available cash",
+  "inflow": "Monthly cash receipts",
+  "spend": "Monthly cash spending",
+  "target": "Target runway (months)",
+  "hint": "Use one currency without thousands separators. Enter 0 if you have no receipts.",
+  "moneyError": "Enter a nonnegative amount with up to 12 whole digits and 2 decimal places.",
+  "targetError": "Enter a whole number of months from 1 to 1200.",
+  "example": "Use example",
+  "clear": "Clear",
+  "runway": "Cash runway (months)",
+  "prompt": "Enter cash, receipts and spending to see your runway.",
+  "steady": "Cash stays level",
+  "growing": "Cash is growing",
+  "burn": "Monthly net burn",
+  "surplus": "Monthly surplus",
+  "limit": "Monthly spending limit",
+  "cut": "Reduce monthly spending by",
+  "room": "Monthly spending headroom",
+  "copy": "Copy summary",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

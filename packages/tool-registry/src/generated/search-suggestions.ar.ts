@@ -828,6 +828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cash-counter",
   },
   {
+    category: "finance",
+    name: "حاسبة مدة كفاية السيولة ومعدل حرق النقد",
+    slug: "cash-runway-calculator",
+  },
+  {
     category: "ebook",
     name: "قارئ القصص المصوّرة CB7",
     slug: "cb7-reader",

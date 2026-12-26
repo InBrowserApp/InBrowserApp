@@ -828,6 +828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cash-counter",
   },
   {
+    category: "finance",
+    name: "런웨이·번레이트 계산기",
+    slug: "cash-runway-calculator",
+  },
+  {
     category: "ebook",
     name: "CB7 만화 리더",
     slug: "cb7-reader",

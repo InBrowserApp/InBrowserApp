@@ -828,6 +828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cash-counter",
   },
   {
+    category: "finance",
+    name: "Máy tính Cash Runway và Burn Rate",
+    slug: "cash-runway-calculator",
+  },
+  {
     category: "ebook",
     name: "Trình đọc truyện tranh CB7",
     slug: "cb7-reader",

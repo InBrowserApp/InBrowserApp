@@ -172,6 +172,7 @@
     "@tool/car-lease-calculator": "workspace:*",
     "@tool/case-converter": "workspace:*",
     "@tool/cash-counter": "workspace:*",
+    "@tool/cash-runway-calculator": "workspace:*",
     "@tool/cb7-reader": "workspace:*",
     "@tool/cb7-to-pdf-converter": "workspace:*",
     "@tool/cbm-calculator": "workspace:*",

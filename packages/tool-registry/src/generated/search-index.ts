@@ -21581,6 +21581,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "cash-runway-calculator",
+    category: "finance",
+    icon: "trending-down",
+    tags: [
+      "cash runway",
+      "startup runway",
+      "burn rate",
+      "net burn",
+      "cash flow",
+      "monthly spending",
+      "startup finance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مدة كفاية السيولة ومعدل حرق النقد",
+        description:
+          "قدّر عدد الأشهر التي تكفي فيها سيولة شركتك الناشئة. احسب صافي معدل حرق النقد شهريًا وحدّ الإنفاق الشهري الذي يتيح لك بلوغ المدة المستهدفة.",
+      },
+      de: {
+        name: "Rechner für Cash Runway und Burn Rate",
+        description:
+          "Wie lange reicht das Geld deines Start-ups? Berechne die monatliche Netto-Burn-Rate und das Ausgabenlimit für deine gewünschte Liquiditätsreichweite.",
+      },
+      en: {
+        name: "Cash Runway Calculator",
+        description:
+          "Estimate how long your startup’s cash will last. Calculate your monthly net burn rate and see how much you can spend each month to reach a target runway.",
+      },
+      es: {
+        name: "Calculadora de runway y burn rate",
+        description:
+          "Estima cuántos meses durará el efectivo de tu startup. Calcula el consumo neto mensual de efectivo y cuánto puedes gastar al mes para alcanzar tu objetivo.",
+      },
+      fr: {
+        name: "Calculateur de runway et de burn rate",
+        description:
+          "Estimez l’autonomie de trésorerie de votre startup en mois. Calculez votre burn rate net et le plafond mensuel de dépenses pour atteindre votre objectif.",
+      },
+      he: {
+        name: "מחשבון Runway וקצב שריפת מזומנים",
+        description:
+          "בדקו לכמה חודשים יספיק הכסף של הסטארטאפ. חשבו את קצב שריפת המזומנים נטו ואת תקרת ההוצאות החודשית שתאפשר לכם לעמוד ביעד.",
+      },
+      hi: {
+        name: "कैश रनवे और बर्न रेट कैलकुलेटर",
+        description:
+          "जानें कि स्टार्टअप की मौजूदा नकदी कितने महीने चलेगी। हर महीने का नेट बर्न और तय समय तक काम चलाने के लिए मासिक खर्च की सीमा निकालें।",
+      },
+      id: {
+        name: "Kalkulator Cash Runway dan Burn Rate",
+        description:
+          "Hitung berapa bulan kas startup Anda bisa bertahan. Cari tahu net burn per bulan dan batas pengeluaran bulanan agar kas cukup hingga target waktu Anda.",
+      },
+      it: {
+        name: "Calcolatore di runway e burn rate",
+        description:
+          "Stima quanto durerà la liquidità della tua startup. Calcola il burn rate netto mensile e quanto puoi spendere al mese per raggiungere il tuo obiettivo.",
+      },
+      ja: {
+        name: "ランウェイ・バーンレート計算機",
+        description:
+          "スタートアップの手元資金があと何カ月持つかを試算。毎月の入出金からネットバーンレートを求め、目標のランウェイを確保するための月間支出上限を計算します。",
+      },
+      ko: {
+        name: "런웨이·번레이트 계산기",
+        description:
+          "스타트업의 보유 현금으로 몇 개월을 운영할 수 있는지 추정하세요. 월 순현금 소진액과 목표 런웨이에 맞는 월 지출 한도를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Cash Runway dan Burn Rate",
+        description:
+          "Anggarkan berapa bulan tunai syarikat pemula anda boleh bertahan. Kira penggunaan tunai bersih bulanan dan had perbelanjaan untuk mencapai tempoh sasaran.",
+      },
+      nl: {
+        name: "Runway en burn rate berekenen",
+        description:
+          "Bereken hoelang je start-up met het beschikbare geld vooruit kan. Bekijk de netto burn rate en hoeveel je per maand kunt uitgeven om je doel te halen.",
+      },
+      no: {
+        name: "Beregn runway og burn rate",
+        description:
+          "Se hvor lenge pengene i oppstartsbedriften rekker. Beregn netto pengeforbruk per måned og finn ut hvor mye du kan bruke hver måned for å nå målet ditt.",
+      },
+      pl: {
+        name: "Kalkulator runway i burn rate",
+        description:
+          "Sprawdź, na ile miesięcy wystarczy gotówki w startupie. Oblicz miesięczne zużycie gotówki netto i limit wydatków na wybrany okres.",
+      },
+      pt: {
+        name: "Calculadora de runway e burn rate",
+        description:
+          "Estime por quantos meses o caixa da sua startup vai durar. Calcule a queima líquida mensal de caixa e veja quanto pode gastar por mês para atingir sua meta.",
+      },
+      ru: {
+        name: "Калькулятор runway и burn rate для стартапа",
+        description:
+          "Узнайте, на сколько месяцев стартапу хватит денег. Рассчитайте чистый отток средств за месяц и лимит расходов на нужный срок.",
+      },
+      sv: {
+        name: "Beräkna runway och burn rate",
+        description:
+          "Se hur länge pengarna räcker i ditt startupbolag. Beräkna hur mycket av kassan du förbrukar varje månad och hur mycket du kan spendera för att nå ditt mål.",
+      },
+      th: {
+        name: "เครื่องคำนวณ Cash Runway และ Burn Rate",
+        description:
+          "ประเมินว่าเงินสดของสตาร์ทอัพจะใช้ได้อีกกี่เดือน คำนวณเงินสดที่ใช้ไปสุทธิต่อเดือนและวงเงินที่ใช้จ่ายได้ตามระยะเวลาเป้าหมาย",
+      },
+      tr: {
+        name: "Nakit Yakma Hızı ve Nakit Ömrü Hesaplama",
+        description:
+          "Girişiminizin nakdinin kaç ay yeteceğini öğrenin. Aylık net nakit yakma hızını ve hedeflediğiniz süre için aylık harcama sınırını hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính Cash Runway và Burn Rate",
+        description:
+          "Ước tính số tháng công ty khởi nghiệp có thể hoạt động với tiền mặt hiện có. Tính mức đốt tiền ròng và hạn mức chi hằng tháng để đạt mục tiêu.",
+      },
+      "zh-CN": {
+        name: "现金跑道与烧钱率计算器",
+        description:
+          "估算创业公司的现金还能用几个月。根据每月实际收支计算净现金消耗，看看要维持目标月数，每月最多能花多少钱。",
+      },
+      "zh-TW": {
+        name: "現金續航力與燒錢率計算機",
+        description:
+          "估算新創公司的現金還能支撐幾個月。依每月實際收支計算現金淨消耗，並依目標月數算出每月支出上限。",
+      },
+    },
+  },
+  {
     slug: "cb7-reader",
     category: "ebook",
     icon: "book-open",

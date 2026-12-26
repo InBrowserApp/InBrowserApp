@@ -1,0 +1,23 @@
+{
+  "cash": "Verfügbare Mittel",
+  "inflow": "Monatliche Einzahlungen",
+  "spend": "Monatliche Auszahlungen",
+  "target": "Gewünschte Reichweite (Monate)",
+  "hint": "Verwende eine Währung und keine Tausendertrennzeichen. Gib 0 ein, wenn du keine Einzahlungen hast.",
+  "moneyError": "Gib einen Betrag ab 0 mit höchstens 12 Stellen vor und 2 Stellen nach dem Komma ein.",
+  "targetError": "Gib die Monatszahl als ganze Zahl von 1 bis 1200 ein.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "runway": "Liquiditätsreichweite (Monate)",
+  "prompt": "Gib verfügbare Mittel, Einzahlungen und Auszahlungen ein, um die Reichweite zu berechnen.",
+  "steady": "Der Bestand bleibt gleich",
+  "growing": "Der Bestand steigt",
+  "burn": "Monatliche Netto-Burn-Rate",
+  "surplus": "Monatlicher Überschuss",
+  "limit": "Monatliches Ausgabenlimit",
+  "cut": "Nötige Einsparung pro Monat",
+  "room": "Spielraum pro Monat",
+  "copy": "Zusammenfassung kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

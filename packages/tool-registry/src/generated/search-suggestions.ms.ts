@@ -828,6 +828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cash-counter",
   },
   {
+    category: "finance",
+    name: "Kalkulator Cash Runway dan Burn Rate",
+    slug: "cash-runway-calculator",
+  },
+  {
     category: "ebook",
     name: "Pembaca Komik CB7",
     slug: "cb7-reader",

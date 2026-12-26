@@ -1,0 +1,23 @@
+{
+  "cash": "Dostępne środki",
+  "inflow": "Miesięczne wpływy",
+  "spend": "Miesięczne wydatki",
+  "target": "Planowany okres (w miesiącach)",
+  "hint": "Podaj kwoty w jednej walucie bez separatorów tysięcy. Jeśli nie masz wpływów, wpisz 0.",
+  "moneyError": "Wpisz kwotę nie mniejszą niż 0, maksymalnie 12 cyfr przed przecinkiem i 2 po nim.",
+  "targetError": "Podaj liczbę miesięcy jako liczbę całkowitą od 1 do 1200.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "runway": "Na ile miesięcy wystarczy gotówki",
+  "prompt": "Wpisz dostępne środki, wpływy i wydatki, aby sprawdzić, na jak długo wystarczy gotówki.",
+  "steady": "Saldo się nie zmienia",
+  "growing": "Saldo rośnie",
+  "burn": "Miesięczne zużycie gotówki netto",
+  "surplus": "Miesięczna nadwyżka",
+  "limit": "Miesięczny limit wydatków",
+  "cut": "O ile obniżyć miesięczne wydatki",
+  "room": "Ile więcej można wydać miesięcznie",
+  "copy": "Kopiuj podsumowanie",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

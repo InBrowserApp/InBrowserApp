@@ -1,0 +1,23 @@
+{
+  "cash": "Trésorerie disponible",
+  "inflow": "Encaissements mensuels",
+  "spend": "Décaissements mensuels",
+  "target": "Autonomie visée (mois)",
+  "hint": "Utilisez une seule devise, sans séparateur de milliers. Saisissez 0 en l’absence d’encaissements.",
+  "moneyError": "Saisissez un montant positif ou nul avec au maximum 12 chiffres avant la virgule et 2 après.",
+  "targetError": "Saisissez un nombre entier de mois entre 1 et 1200.",
+  "example": "Charger l’exemple",
+  "clear": "Effacer",
+  "runway": "Autonomie de trésorerie (mois)",
+  "prompt": "Renseignez la trésorerie, les encaissements et les décaissements pour connaître votre autonomie.",
+  "steady": "Trésorerie stable",
+  "growing": "Trésorerie en hausse",
+  "burn": "Burn rate net mensuel",
+  "surplus": "Excédent mensuel",
+  "limit": "Plafond de dépenses par mois",
+  "cut": "Économies à réaliser par mois",
+  "room": "Marge de manœuvre par mois",
+  "copy": "Copier le récapitulatif",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

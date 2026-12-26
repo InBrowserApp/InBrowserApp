@@ -1,0 +1,23 @@
+{
+  "cash": "Liquidità disponibile",
+  "inflow": "Incassi mensili",
+  "spend": "Uscite mensili",
+  "target": "Autonomia desiderata (mesi)",
+  "hint": "Usa una sola valuta e ometti i separatori delle migliaia. Se non hai incassi, inserisci 0.",
+  "moneyError": "Inserisci un importo pari o superiore a 0 con al massimo 12 cifre intere e 2 decimali.",
+  "targetError": "Inserisci un numero intero di mesi da 1 a 1200.",
+  "example": "Usa esempio",
+  "clear": "Cancella",
+  "runway": "Autonomia di cassa (mesi)",
+  "prompt": "Inserisci liquidità, incassi e uscite per calcolare la tua autonomia.",
+  "steady": "La liquidità rimane costante",
+  "growing": "La liquidità aumenta",
+  "burn": "Burn rate netto mensile",
+  "surplus": "Avanzo mensile",
+  "limit": "Limite di spesa mensile",
+  "cut": "Risparmio mensile necessario",
+  "room": "Margine di spesa mensile",
+  "copy": "Copia riepilogo",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

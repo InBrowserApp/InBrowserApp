@@ -1,0 +1,23 @@
+{
+  "cash": "Tunai tersedia",
+  "inflow": "Penerimaan tunai bulanan",
+  "spend": "Perbelanjaan tunai bulanan",
+  "target": "Tempoh sasaran (bulan)",
+  "hint": "Gunakan mata wang yang sama tanpa pemisah ribu. Masukkan 0 jika tiada penerimaan tunai.",
+  "moneyError": "Masukkan amaun sifar atau lebih dengan maksimum 12 digit sebelum titik perpuluhan dan 2 digit selepasnya.",
+  "targetError": "Masukkan bilangan bulan dalam nombor bulat dari 1 hingga 1200.",
+  "example": "Gunakan contoh",
+  "clear": "Kosongkan",
+  "runway": "Tempoh tunai bertahan (bulan)",
+  "prompt": "Masukkan tunai tersedia, penerimaan dan perbelanjaan bulanan untuk melihat berapa lama tunai boleh bertahan.",
+  "steady": "Baki tunai kekal sama",
+  "growing": "Baki tunai meningkat",
+  "burn": "Penggunaan tunai bersih bulanan",
+  "surplus": "Lebihan tunai bulanan",
+  "limit": "Had perbelanjaan bulanan",
+  "cut": "Pengurangan belanja bulanan yang diperlukan",
+  "room": "Baki had perbelanjaan bulanan",
+  "copy": "Salin ringkasan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,23 @@
+{
+  "cash": "Beschikbaar geld",
+  "inflow": "Ontvangsten per maand",
+  "spend": "Uitgaven per maand",
+  "target": "Gewenste runway (maanden)",
+  "hint": "Gebruik één valuta en geen scheidingstekens voor duizendtallen. Vul 0 in als je niets ontvangt.",
+  "moneyError": "Vul een bedrag vanaf 0 in met maximaal 12 cijfers voor en 2 cijfers na de komma.",
+  "targetError": "Vul een geheel aantal maanden in van 1 tot en met 1200.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "runway": "Runway (maanden)",
+  "prompt": "Vul het beschikbare bedrag, de ontvangsten en de uitgaven in om je runway te berekenen.",
+  "steady": "Je saldo blijft gelijk",
+  "growing": "Je saldo groeit",
+  "burn": "Netto burn rate per maand",
+  "surplus": "Overschot per maand",
+  "limit": "Uitgavenlimiet per maand",
+  "cut": "Nodige besparing per maand",
+  "room": "Extra bestedingsruimte per maand",
+  "copy": "Samenvatting kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}
