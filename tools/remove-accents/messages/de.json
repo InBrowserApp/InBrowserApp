@@ -1,0 +1,13 @@
+{
+  "source": "Originaltext",
+  "paste": "Namen, Adressen oder anderen Text einfügen",
+  "result": "Text ohne Akzente",
+  "empty": "Das Ergebnis erscheint hier.",
+  "extra": "Auch Buchstaben wie ø, ł und ß ersetzen",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "unchanged": "Mit den aktuellen Einstellungen gibt es keine Änderungen."
+}

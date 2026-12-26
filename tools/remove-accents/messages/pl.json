@@ -1,0 +1,13 @@
+{
+  "source": "Tekst oryginalny",
+  "paste": "Wklej nazwy, adresy lub inny tekst",
+  "result": "Tekst bez znaków diakrytycznych",
+  "empty": "Wynik pojawi się tutaj.",
+  "extra": "Zastąp także litery takie jak ø, ł i ß",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "unchanged": "Brak zmian przy obecnych ustawieniach."
+}

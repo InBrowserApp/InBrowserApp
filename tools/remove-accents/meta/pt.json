@@ -1,0 +1,4 @@
+{
+  "name": "Remover acentos de texto",
+  "description": "Remova acentos e sinais diacríticos de letras latinas, preservando maiúsculas, minúsculas, pontuação e quebras de linha. Também pode substituir letras como ø, ł e ß."
+}

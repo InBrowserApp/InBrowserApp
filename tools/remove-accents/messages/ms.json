@@ -1,0 +1,13 @@
+{
+  "source": "Teks asal",
+  "paste": "Tampal nama, alamat atau teks lain",
+  "result": "Teks tanpa aksen",
+  "empty": "Hasil akan dipaparkan di sini.",
+  "extra": "Gantikan juga huruf seperti ø, ł dan ß",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "unchanged": "Tiada perubahan dengan tetapan semasa."
+}

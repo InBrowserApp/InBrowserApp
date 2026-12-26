@@ -1,0 +1,4 @@
+{
+  "name": "Ta bort accenter från text",
+  "description": "Ta bort accenter och diakritiska tecken från latinska bokstäver och behåll versaler, gemener, skiljetecken och radbrytningar. Du kan även ersätta bokstäver som ø, ł och ß."
+}

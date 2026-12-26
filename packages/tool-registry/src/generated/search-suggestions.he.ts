@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "הסרת סימנים דיאקריטיים מאותיות לטיניות",
+    slug: "remove-accents",
+  },
+  {
+    category: "text",
     name: "הסרת מעברי שורה",
     slug: "remove-line-breaks",
   },

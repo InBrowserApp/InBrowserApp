@@ -1,0 +1,13 @@
+{
+  "source": "Original text",
+  "paste": "Paste names, addresses or other text",
+  "result": "Text without accents",
+  "empty": "The result will appear here.",
+  "extra": "Also replace letters such as ø, ł and ß",
+  "example": "Load example",
+  "clear": "Clear",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "unchanged": "No changes with the current settings."
+}

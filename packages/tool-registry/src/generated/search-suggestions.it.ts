@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Rimuovere gli accenti dal testo",
+    slug: "remove-accents",
+  },
+  {
+    category: "text",
     name: "Rimuovi le interruzioni di riga",
     slug: "remove-line-breaks",
   },

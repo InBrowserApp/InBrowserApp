@@ -1,0 +1,13 @@
+{
+  "source": "Originaltext",
+  "paste": "Klistra in namn, adresser eller annan text",
+  "result": "Text utan accenter",
+  "empty": "Resultatet visas här.",
+  "extra": "Ersätt även bokstäver som ø, ł och ß",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "unchanged": "Inga ändringar med nuvarande inställningar."
+}

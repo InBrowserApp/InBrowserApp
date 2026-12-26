@@ -1,0 +1,4 @@
+{
+  "name": "Rimuovere gli accenti dal testo",
+  "description": "Rimuovi accenti e segni diacritici dalle lettere latine, mantenendo maiuscole, minuscole, punteggiatura e interruzioni di riga. Puoi anche sostituire lettere come ø, ł e ß."
+}

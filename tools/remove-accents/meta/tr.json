@@ -1,0 +1,4 @@
+{
+  "name": "Metindeki aksan işaretlerini kaldır",
+  "description": "Büyük ve küçük harfleri, noktalama işaretlerini ve satır sonlarını koruyarak Latin harflerindeki aksan ve diğer aksan işaretlerini kaldırın. İsterseniz ı, ł ve ß gibi harfleri de değiştirin."
+}

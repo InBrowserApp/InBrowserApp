@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "टेक्स्ट से डायक्रिटिक चिह्न हटाएं",
+    slug: "remove-accents",
+  },
+  {
+    category: "text",
     name: "लाइन ब्रेक हटाएँ",
     slug: "remove-line-breaks",
   },

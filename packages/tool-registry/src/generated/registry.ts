@@ -140864,6 +140864,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "remove-accents",
+    category: "text",
+    icon: "remove-formatting",
+    tags: [
+      "remove accents",
+      "accent remover",
+      "strip diacritics",
+      "unaccent",
+      "Latin letters",
+      "accent insensitive search",
+    ],
+    locales: {
+      ar: {
+        name: "إزالة علامات التشكيل من الحروف اللاتينية",
+        description:
+          "أزل العلامات التشكيلية من الحروف اللاتينية مع الحفاظ على حالة الأحرف وعلامات الترقيم وفواصل الأسطر. يمكنك أيضاً استبدال حروف مثل ø وł وß.",
+      },
+      de: {
+        name: "Akzente aus Text entfernen",
+        description:
+          "Entferne Akzente und diakritische Zeichen von lateinischen Buchstaben. Groß- und Kleinschreibung, Satzzeichen und Zeilenumbrüche bleiben erhalten. Optional auch Buchstaben wie ø, ł und ß ersetzen.",
+      },
+      en: {
+        name: "Remove Accents from Text",
+        description:
+          "Strip accents and diacritics from Latin letters while keeping case, punctuation and line breaks. Optionally replace letters such as ø, ł and ß.",
+      },
+      es: {
+        name: "Quitar acentos de un texto",
+        description:
+          "Elimina acentos y signos diacríticos de letras latinas y conserva mayúsculas, minúsculas, puntuación y saltos de línea. También puedes sustituir letras como ø, ł y ß.",
+      },
+      fr: {
+        name: "Supprimer les accents d’un texte",
+        description:
+          "Supprimez les accents et les signes diacritiques des lettres latines tout en conservant la casse, la ponctuation et les sauts de ligne. Remplacez aussi, si vous le souhaitez, des lettres comme œ, æ et ß.",
+      },
+      he: {
+        name: "הסרת סימנים דיאקריטיים מאותיות לטיניות",
+        description:
+          "הסרת סימנים דיאקריטיים מאותיות לטיניות תוך שמירה על אותיות גדולות וקטנות, סימני פיסוק ומעברי שורה. אפשר גם להחליף אותיות כמו ø, ł ו־ß.",
+      },
+      hi: {
+        name: "टेक्स्ट से डायक्रिटिक चिह्न हटाएं",
+        description:
+          "अक्षरों का बड़ा या छोटा रूप, विराम चिह्न और लाइन ब्रेक बनाए रखते हुए लैटिन अक्षरों से डायक्रिटिक चिह्न हटाएं। चाहें तो ø, ł और ß जैसे अक्षर भी बदलें।",
+      },
+      id: {
+        name: "Hapus Aksen dari Teks",
+        description:
+          "Hapus aksen dan tanda diakritik dari huruf Latin dengan mempertahankan huruf besar-kecil, tanda baca, dan baris baru. Anda juga dapat mengganti huruf seperti ø, ł, dan ß.",
+      },
+      it: {
+        name: "Rimuovere gli accenti dal testo",
+        description:
+          "Rimuovi accenti e segni diacritici dalle lettere latine, mantenendo maiuscole, minuscole, punteggiatura e interruzioni di riga. Puoi anche sostituire lettere come ø, ł e ß.",
+      },
+      ja: {
+        name: "テキストからアクセント記号を削除",
+        description:
+          "大文字・小文字、句読点、改行を保ったまま、ラテン文字のアクセント記号やダイアクリティカルマークを削除します。ø、ł、ß などの文字も任意で置換できます。",
+      },
+      ko: {
+        name: "텍스트에서 악센트 제거",
+        description:
+          "대소문자, 문장 부호와 줄 바꿈을 유지하면서 라틴 문자에서 악센트와 발음 구별 기호를 제거합니다. ø, ł, ß 같은 문자도 선택적으로 바꿀 수 있습니다.",
+      },
+      ms: {
+        name: "Buang Aksen daripada Teks",
+        description:
+          "Buang aksen dan tanda diakritik daripada huruf Latin sambil mengekalkan huruf besar dan kecil, tanda baca serta pemisah baris. Anda juga boleh menggantikan huruf seperti ø, ł dan ß.",
+      },
+      nl: {
+        name: "Accenten uit tekst verwijderen",
+        description:
+          "Verwijder accenten en diakritische tekens van Latijnse letters met behoud van hoofdletters, kleine letters, leestekens en regeleinden. Vervang eventueel ook letters zoals ø, ł en ß.",
+      },
+      no: {
+        name: "Fjern aksenter fra tekst",
+        description:
+          "Fjern aksenter og diakritiske tegn fra latinske bokstaver, og behold store og små bokstaver, tegnsetting og linjeskift. Du kan også erstatte bokstaver som ø, ł og ß.",
+      },
+      pl: {
+        name: "Usuwanie znaków diakrytycznych z tekstu",
+        description:
+          "Usuń znaki diakrytyczne z liter łacińskich, zachowując wielkość liter, interpunkcję i podziały wierszy. Opcjonalnie zastąp litery takie jak ø, ł i ß.",
+      },
+      pt: {
+        name: "Remover acentos de texto",
+        description:
+          "Remova acentos e sinais diacríticos de letras latinas, preservando maiúsculas, minúsculas, pontuação e quebras de linha. Também pode substituir letras como ø, ł e ß.",
+      },
+      ru: {
+        name: "Удаление диакритических знаков из текста",
+        description:
+          "Удалите диакритические знаки с латинских букв, сохранив регистр, пунктуацию и переносы строк. При необходимости замените буквы, например ø, ł и ß.",
+      },
+      sv: {
+        name: "Ta bort accenter från text",
+        description:
+          "Ta bort accenter och diakritiska tecken från latinska bokstäver och behåll versaler, gemener, skiljetecken och radbrytningar. Du kan även ersätta bokstäver som ø, ł och ß.",
+      },
+      th: {
+        name: "ลบเครื่องหมายกำกับเสียงออกจากข้อความ",
+        description:
+          "ลบเครื่องหมายกำกับเสียงออกจากอักษรละติน โดยคงตัวพิมพ์ใหญ่และเล็ก เครื่องหมายวรรคตอน และการขึ้นบรรทัดใหม่ เลือกแทนที่ตัวอักษรอย่าง ø, ł และ ß เพิ่มเติมได้",
+      },
+      tr: {
+        name: "Metindeki aksan işaretlerini kaldır",
+        description:
+          "Büyük ve küçük harfleri, noktalama işaretlerini ve satır sonlarını koruyarak Latin harflerindeki aksan ve diğer aksan işaretlerini kaldırın. İsterseniz ı, ł ve ß gibi harfleri de değiştirin.",
+      },
+      vi: {
+        name: "Xóa dấu khỏi văn bản",
+        description:
+          "Xóa dấu khỏi chữ cái Latin, giữ nguyên chữ hoa, chữ thường, dấu câu và ngắt dòng. Có thể chọn thay thế thêm các chữ như đ, ø và ß.",
+      },
+      "zh-CN": {
+        name: "删除文本中的重音符号",
+        description:
+          "删除拉丁字母上的重音和变音符号，同时保留大小写、标点和换行。还可选择替换 ø、ł、ß 等字母。",
+      },
+      "zh-TW": {
+        name: "移除文字中的重音符號",
+        description:
+          "移除拉丁字母上的重音和變音符號，並保留大小寫、標點及換行。也可選擇替換 ø、ł、ß 等字母。",
+      },
+    },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: [
+      "unicode-normalizer",
+      "slug-generator",
+      "case-converter",
+      "text-diff",
+    ],
+  },
+  {
     slug: "remove-line-breaks",
     category: "text",
     icon: "text-wrap",
@@ -327327,6 +327464,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "3d-printing-cost-calculator",
       "gcode-viewer",
       "density-calculator",
+    ],
+  },
+  "remove-accents": {
+    slug: "remove-accents",
+    category: "text",
+    icon: "remove-formatting",
+    tags: [
+      "remove accents",
+      "accent remover",
+      "strip diacritics",
+      "unaccent",
+      "Latin letters",
+      "accent insensitive search",
+    ],
+    locales: {
+      ar: {
+        name: "إزالة علامات التشكيل من الحروف اللاتينية",
+        description:
+          "أزل العلامات التشكيلية من الحروف اللاتينية مع الحفاظ على حالة الأحرف وعلامات الترقيم وفواصل الأسطر. يمكنك أيضاً استبدال حروف مثل ø وł وß.",
+      },
+      de: {
+        name: "Akzente aus Text entfernen",
+        description:
+          "Entferne Akzente und diakritische Zeichen von lateinischen Buchstaben. Groß- und Kleinschreibung, Satzzeichen und Zeilenumbrüche bleiben erhalten. Optional auch Buchstaben wie ø, ł und ß ersetzen.",
+      },
+      en: {
+        name: "Remove Accents from Text",
+        description:
+          "Strip accents and diacritics from Latin letters while keeping case, punctuation and line breaks. Optionally replace letters such as ø, ł and ß.",
+      },
+      es: {
+        name: "Quitar acentos de un texto",
+        description:
+          "Elimina acentos y signos diacríticos de letras latinas y conserva mayúsculas, minúsculas, puntuación y saltos de línea. También puedes sustituir letras como ø, ł y ß.",
+      },
+      fr: {
+        name: "Supprimer les accents d’un texte",
+        description:
+          "Supprimez les accents et les signes diacritiques des lettres latines tout en conservant la casse, la ponctuation et les sauts de ligne. Remplacez aussi, si vous le souhaitez, des lettres comme œ, æ et ß.",
+      },
+      he: {
+        name: "הסרת סימנים דיאקריטיים מאותיות לטיניות",
+        description:
+          "הסרת סימנים דיאקריטיים מאותיות לטיניות תוך שמירה על אותיות גדולות וקטנות, סימני פיסוק ומעברי שורה. אפשר גם להחליף אותיות כמו ø, ł ו־ß.",
+      },
+      hi: {
+        name: "टेक्स्ट से डायक्रिटिक चिह्न हटाएं",
+        description:
+          "अक्षरों का बड़ा या छोटा रूप, विराम चिह्न और लाइन ब्रेक बनाए रखते हुए लैटिन अक्षरों से डायक्रिटिक चिह्न हटाएं। चाहें तो ø, ł और ß जैसे अक्षर भी बदलें।",
+      },
+      id: {
+        name: "Hapus Aksen dari Teks",
+        description:
+          "Hapus aksen dan tanda diakritik dari huruf Latin dengan mempertahankan huruf besar-kecil, tanda baca, dan baris baru. Anda juga dapat mengganti huruf seperti ø, ł, dan ß.",
+      },
+      it: {
+        name: "Rimuovere gli accenti dal testo",
+        description:
+          "Rimuovi accenti e segni diacritici dalle lettere latine, mantenendo maiuscole, minuscole, punteggiatura e interruzioni di riga. Puoi anche sostituire lettere come ø, ł e ß.",
+      },
+      ja: {
+        name: "テキストからアクセント記号を削除",
+        description:
+          "大文字・小文字、句読点、改行を保ったまま、ラテン文字のアクセント記号やダイアクリティカルマークを削除します。ø、ł、ß などの文字も任意で置換できます。",
+      },
+      ko: {
+        name: "텍스트에서 악센트 제거",
+        description:
+          "대소문자, 문장 부호와 줄 바꿈을 유지하면서 라틴 문자에서 악센트와 발음 구별 기호를 제거합니다. ø, ł, ß 같은 문자도 선택적으로 바꿀 수 있습니다.",
+      },
+      ms: {
+        name: "Buang Aksen daripada Teks",
+        description:
+          "Buang aksen dan tanda diakritik daripada huruf Latin sambil mengekalkan huruf besar dan kecil, tanda baca serta pemisah baris. Anda juga boleh menggantikan huruf seperti ø, ł dan ß.",
+      },
+      nl: {
+        name: "Accenten uit tekst verwijderen",
+        description:
+          "Verwijder accenten en diakritische tekens van Latijnse letters met behoud van hoofdletters, kleine letters, leestekens en regeleinden. Vervang eventueel ook letters zoals ø, ł en ß.",
+      },
+      no: {
+        name: "Fjern aksenter fra tekst",
+        description:
+          "Fjern aksenter og diakritiske tegn fra latinske bokstaver, og behold store og små bokstaver, tegnsetting og linjeskift. Du kan også erstatte bokstaver som ø, ł og ß.",
+      },
+      pl: {
+        name: "Usuwanie znaków diakrytycznych z tekstu",
+        description:
+          "Usuń znaki diakrytyczne z liter łacińskich, zachowując wielkość liter, interpunkcję i podziały wierszy. Opcjonalnie zastąp litery takie jak ø, ł i ß.",
+      },
+      pt: {
+        name: "Remover acentos de texto",
+        description:
+          "Remova acentos e sinais diacríticos de letras latinas, preservando maiúsculas, minúsculas, pontuação e quebras de linha. Também pode substituir letras como ø, ł e ß.",
+      },
+      ru: {
+        name: "Удаление диакритических знаков из текста",
+        description:
+          "Удалите диакритические знаки с латинских букв, сохранив регистр, пунктуацию и переносы строк. При необходимости замените буквы, например ø, ł и ß.",
+      },
+      sv: {
+        name: "Ta bort accenter från text",
+        description:
+          "Ta bort accenter och diakritiska tecken från latinska bokstäver och behåll versaler, gemener, skiljetecken och radbrytningar. Du kan även ersätta bokstäver som ø, ł och ß.",
+      },
+      th: {
+        name: "ลบเครื่องหมายกำกับเสียงออกจากข้อความ",
+        description:
+          "ลบเครื่องหมายกำกับเสียงออกจากอักษรละติน โดยคงตัวพิมพ์ใหญ่และเล็ก เครื่องหมายวรรคตอน และการขึ้นบรรทัดใหม่ เลือกแทนที่ตัวอักษรอย่าง ø, ł และ ß เพิ่มเติมได้",
+      },
+      tr: {
+        name: "Metindeki aksan işaretlerini kaldır",
+        description:
+          "Büyük ve küçük harfleri, noktalama işaretlerini ve satır sonlarını koruyarak Latin harflerindeki aksan ve diğer aksan işaretlerini kaldırın. İsterseniz ı, ł ve ß gibi harfleri de değiştirin.",
+      },
+      vi: {
+        name: "Xóa dấu khỏi văn bản",
+        description:
+          "Xóa dấu khỏi chữ cái Latin, giữ nguyên chữ hoa, chữ thường, dấu câu và ngắt dòng. Có thể chọn thay thế thêm các chữ như đ, ø và ß.",
+      },
+      "zh-CN": {
+        name: "删除文本中的重音符号",
+        description:
+          "删除拉丁字母上的重音和变音符号，同时保留大小写、标点和换行。还可选择替换 ø、ł、ß 等字母。",
+      },
+      "zh-TW": {
+        name: "移除文字中的重音符號",
+        description:
+          "移除拉丁字母上的重音和變音符號，並保留大小寫、標點及換行。也可選擇替換 ø、ł、ß 等字母。",
+      },
+    },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: [
+      "unicode-normalizer",
+      "slug-generator",
+      "case-converter",
+      "text-diff",
     ],
   },
   "remove-line-breaks": {

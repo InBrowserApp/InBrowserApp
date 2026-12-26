@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Accenten uit tekst verwijderen",
+    slug: "remove-accents",
+  },
+  {
+    category: "text",
     name: "Regeleinden verwijderen",
     slug: "remove-line-breaks",
   },

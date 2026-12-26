@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "移除文字中的重音符號",
+    slug: "remove-accents",
+  },
+  {
+    category: "text",
     name: "移除換行符號",
     slug: "remove-line-breaks",
   },
