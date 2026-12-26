@@ -6,7 +6,7 @@ Dla jednej ściany pomnóż jej szerokość przez wysokość i wpisz wynik jako 
 
 ## Przykład z sufitem
 
-W pomieszczeniu 5 × 4 m o wysokości ścian 2,5 m powierzchnia ścian wynosi `2 × (5 + 4) × 2.5 = 45 m²`. Odejmij 2 m² na drzwi i dodaj 20 m² sufitu. Zapas 10% zwiększa wynik z 63 do 69,3 m².
+W pomieszczeniu 5 × 4 m o wysokości ścian 2,5 m powierzchnia ścian wynosi `2 × (5 + 4) × 2,5 = 45 m²`. Odejmij 2 m² na drzwi i dodaj 20 m² sufitu. Zapas 10% zwiększa wynik z 63 do 69,3 m².
 
 Płyta o wymiarach 1,2 × 2,4 m pokrywa 2,88 m². Dzieląc 69,3 przez 2,88, otrzymujemy nieco ponad 24, więc trzeba kupić **25 płyt**. Przy cenie 12 za płytę koszt wynosi 300 w tej samej walucie. Bez sufitu wystarczy 17 płyt.
 

@@ -6,7 +6,7 @@ Tek bir duvar için genişliği yükseklikle çarpıp sonucu **Net alan** bölü
 
 ## Tavan dahil hesaplama örneği
 
-5 × 4 m boyutlarında ve duvar yüksekliği 2,5 m olan bir odanın duvar alanı `2 × (5 + 4) × 2.5 = 45 m²` olur. Kapı için 2 m² çıkarıp tavan için 20 m² ekleyin. %10 fire payı toplamı 63 m²'den 69,3 m²'ye çıkarır.
+5 × 4 m boyutlarında ve duvar yüksekliği 2,5 m olan bir odanın duvar alanı `2 × (5 + 4) × 2,5 = 45 m²` olur. Kapı için 2 m² çıkarıp tavan için 20 m² ekleyin. %10 fire payı toplamı 63 m²'den 69,3 m²'ye çıkarır.
 
 1,2 × 2,4 m boyutundaki bir levha 2,88 m² kaplar. 69,3'ü 2,88'e bölünce 24'ten biraz fazla çıkar; bu nedenle **25 levha** alın. Levha başına fiyat 12 ise maliyet aynı para biriminde 300 olur. Tavan olmadan tahmin 17 levhaya düşer.
 

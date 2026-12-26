@@ -199,3 +199,13 @@ test("offers Japanese metric boards without changing imperial sizes", () => {
   click("4 × 8 ft")
   screen.getByText("16")
 })
+
+test("keeps copied dimensions and units together in RTL text", () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Calculator lang="he" messages={m} />)
+  click(m.copy)
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("\u20661.2 × 2.4 m\u2069")
+  )
+})

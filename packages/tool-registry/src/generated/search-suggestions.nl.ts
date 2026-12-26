@@ -1554,7 +1554,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Gipsplaten calculator",
+    name: "Gipsplatencalculator",
     slug: "drywall-calculator",
   },
   {

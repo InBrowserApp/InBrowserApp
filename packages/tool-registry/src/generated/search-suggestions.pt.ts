@@ -1554,7 +1554,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Calculadora de placas de gesso",
+    name: "Calculadora de placas de drywall",
     slug: "drywall-calculator",
   },
   {

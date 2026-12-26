@@ -87,12 +87,16 @@ export default function DrywallCalculator({
       },
     ]
   })
+  const line = (label: string, value: string) =>
+    label +
+    ": " +
+    (lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value)
   const copy = result
     ? details
-        .map(({ key, value }) => m[key] + ": " + value)
+        .map(({ key, value }) => line(m[key], value))
         .concat(
-          m.sheet + ": " + result.size + " " + unit,
-          m.waste + ": " + result.waste
+          line(m.sheet, result.size + " " + unit),
+          line(m.waste, result.waste)
         )
         .join("\n")
     : ""

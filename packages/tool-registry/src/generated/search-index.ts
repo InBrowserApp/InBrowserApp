@@ -40394,7 +40394,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "قدّر عدد ألواح الجبس بورد للجدران والأسقف، مع خصم الفتحات وضبط حجم اللوح والهدر وحساب تكلفة الألواح الكاملة.",
       },
       de: {
-        name: "Trockenbau-Rechner",
+        name: "Gipskartonplatten-Rechner",
         description:
           "Berechne die Anzahl der Gipskartonplatten für Wände und Decken. Ziehe Öffnungen ab und berücksichtige Plattengröße, Verschnitt und Kosten.",
       },
@@ -40426,7 +40426,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       id: {
         name: "Kalkulator Papan Gipsum",
         description:
-          "Perkirakan jumlah papan gipsum untuk dinding dan plafon. Kurangi luas bukaan, sesuaikan ukuran papan dan cadangan terbuang, lalu hitung biaya papan utuh.",
+          "Perkirakan jumlah papan gipsum untuk dinding dan plafon. Kurangi luas bukaan, sesuaikan ukuran papan dan cadangan untuk sisa potongan, lalu hitung biaya papan utuh.",
       },
       it: {
         name: "Calcolatore cartongesso",
@@ -40449,7 +40449,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Anggarkan bilangan papan gipsum untuk dinding dan siling. Tolak keluasan bukaan, laraskan saiz papan dan lebihan, lalu kira kos papan penuh.",
       },
       nl: {
-        name: "Gipsplaten calculator",
+        name: "Gipsplatencalculator",
         description:
           "Bereken hoeveel gipsplaten je nodig hebt voor wanden en plafonds, met aftrek van openingen en inclusief plaatformaat, snijverlies en kosten.",
       },
@@ -40464,7 +40464,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Oblicz liczbę płyt gipsowo-kartonowych na ściany i sufit, odejmij otwory i uwzględnij zapas oraz koszt całych płyt.",
       },
       pt: {
-        name: "Calculadora de placas de gesso",
+        name: "Calculadora de placas de drywall",
         description:
           "Calcule quantas placas de gesso acartonado são necessárias para paredes e tetos, descontando aberturas e considerando dimensões, perdas e preço.",
       },

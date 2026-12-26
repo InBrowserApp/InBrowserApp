@@ -1554,7 +1554,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Trockenbau-Rechner",
+    name: "Gipskartonplatten-Rechner",
     slug: "drywall-calculator",
   },
   {
