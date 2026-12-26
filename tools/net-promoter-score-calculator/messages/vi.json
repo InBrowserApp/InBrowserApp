@@ -7,7 +7,7 @@
   "countsHint": "Nhập số phản hồi trong mỗi nhóm. Ô trống được tính là không.",
   "ratingsLabel": "Điểm giới thiệu (0–10)",
   "ratingsHint": "Dán một cột bảng tính không có tiêu đề. Phân tách các điểm bằng xuống dòng, dấu cách hoặc tab.",
-  "invalidCount": "Nhập số nguyên từ 0 đến 999.999.999.",
+  "invalidCount": "Nhập số nguyên từ 0 đến {max}.",
   "invalidRating": "Chỉ dùng số nguyên từ 0 đến 10. Kiểm tra mục này",
   "noResponses": "Nhập ít nhất một phản hồi.",
   "score": "Net Promoter Score",

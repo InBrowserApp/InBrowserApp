@@ -78,5 +78,13 @@ test("copies the summary, isolates modes and clears stale scores", async () => {
   edit(first, "0")
   screen.getByText(m.noResponses)
   edit(first, "-5")
-  screen.getByText(m.invalidCount)
+  screen.getByText(m.invalidCount.replace("{max}", "999,999,999"))
+})
+test("accepts localized count limits from the validation hint", () => {
+  for (const lang of ["fr", "hi", "no", "pl", "ru", "sv"]) {
+    const promoters = (999_999_999).toLocaleString(lang)
+    expect(
+      calculate({ promoters, passives: "", detractors: "" }, lang).result?.total
+    ).toBe(999_999_999)
+  }
 })

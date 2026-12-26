@@ -7,7 +7,7 @@
   "countsHint": "Anzahl der Antworten in jeder Gruppe eingeben. Leere Felder zählen als null.",
   "ratingsLabel": "Bewertungen zur Weiterempfehlung (0–10)",
   "ratingsHint": "Eine Tabellenspalte ohne Überschrift einfügen. Bewertungen durch Zeilenumbrüche, Leerzeichen oder Tabulatoren trennen.",
-  "invalidCount": "Eine ganze Zahl von 0 bis 999.999.999 eingeben.",
+  "invalidCount": "Eine ganze Zahl von 0 bis {max} eingeben.",
   "invalidRating": "Nur ganze Zahlen von 0 bis 10 verwenden. Diesen Eintrag prüfen",
   "noResponses": "Mindestens eine Antwort eingeben.",
   "score": "Net Promoter Score",

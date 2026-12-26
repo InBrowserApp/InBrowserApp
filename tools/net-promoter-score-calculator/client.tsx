@@ -4,7 +4,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
-import { calculate, groups, ranges, type Counts } from "./score"
+import { calculate, groups, maxCount, ranges, type Counts } from "./score"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 const empty = { promoters: "", passives: "", detractors: "" }
@@ -34,9 +34,10 @@ export default function NetPromoterScoreCalculator({
   const score = result?.score.toLocaleString(lang, {
     signDisplay: "exceptZero",
   })
-  const total = result?.total.toLocaleString(lang)
-  const rows = groups.map((key) => {
+  const rows = (["total", ...groups] as const).map((key) => {
     if (!result) return { key, value: "—" }
+    if (key === "total")
+      return { key, value: result.total.toLocaleString(lang) }
     const n = result.counts[key]
     const share = (n / result.total).toLocaleString(lang, {
       style: "percent",
@@ -46,12 +47,9 @@ export default function NetPromoterScoreCalculator({
   })
   const copy = result
     ? [
-        [m.score, score],
-        [m.total, total],
-        ...rows.map(({ key, value }) => [m[key], value]),
-      ]
-        .map((row) => row.join(": "))
-        .join("\n")
+        m.score + ": " + score,
+        ...rows.map(({ key, value }) => m[key] + ": " + value),
+      ].join("\n")
     : ""
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-2">
@@ -101,39 +99,45 @@ export default function NetPromoterScoreCalculator({
             </p>
           </div>
         ) : (
-          groups.map((key) => (
-            <div className="grid min-w-0 gap-1.5" key={key}>
-              <Label className="block leading-snug" htmlFor={id + key}>
-                {m[key]}{" "}
-                <bdi dir="ltr" className="text-muted-foreground">
-                  ({ranges[key]})
-                </bdi>
-              </Label>
-              <Input
-                id={id + key}
-                className="h-11 md:text-base"
-                inputMode="numeric"
-                autoComplete="off"
-                dir="ltr"
-                placeholder="0"
-                value={counts[key]}
-                onChange={(e) =>
-                  setCounts({ ...counts, [key]: e.target.value })
-                }
-                aria-invalid={errors.includes(key)}
-                aria-describedby={
-                  id + (errors.includes(key) ? key + "Error" : "hint")
-                }
-              />
-              <p
-                className="text-sm text-destructive empty:sr-only"
-                aria-live="polite"
-                id={id + key + "Error"}
-              >
-                {errors.includes(key) && m.invalidCount}
-              </p>
-            </div>
-          ))
+          groups.map((key) => {
+            const fieldId = id + key
+            const invalid = errors.includes(key)
+            return (
+              <div className="grid min-w-0 gap-1.5" key={key}>
+                <Label className="block leading-snug" htmlFor={fieldId}>
+                  {m[key]}{" "}
+                  <bdi dir="ltr" className="text-muted-foreground">
+                    ({ranges[key]})
+                  </bdi>
+                </Label>
+                <Input
+                  id={fieldId}
+                  className="h-11 md:text-base"
+                  inputMode="numeric"
+                  autoComplete="off"
+                  dir="ltr"
+                  placeholder="0"
+                  value={counts[key]}
+                  onChange={(e) =>
+                    setCounts({ ...counts, [key]: e.target.value })
+                  }
+                  aria-invalid={invalid}
+                  aria-describedby={invalid ? fieldId + "Error" : id + "hint"}
+                />
+                <p
+                  className="text-sm text-destructive empty:sr-only"
+                  aria-live="polite"
+                  id={fieldId + "Error"}
+                >
+                  {invalid &&
+                    m.invalidCount.replace(
+                      "{max}",
+                      maxCount.toLocaleString(lang)
+                    )}
+                </p>
+              </div>
+            )
+          })
         )}
         <p id={id + "hint"} className="text-sm text-muted-foreground">
           {paste ? m.ratingsHint : m.countsHint}
@@ -166,19 +170,17 @@ export default function NetPromoterScoreCalculator({
               <bdi dir="ltr">{score ?? "—"}</bdi>
             </dd>
           </div>
-          {[{ key: "total" as const, value: total ?? "—" }, ...rows].map(
-            ({ key, value }) => (
-              <div
-                key={key}
-                className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1"
-              >
-                <dt className="text-sm text-muted-foreground">{m[key]}</dt>
-                <dd className="font-medium">
-                  <bdi dir="ltr">{value}</bdi>
-                </dd>
-              </div>
-            )
-          )}
+          {rows.map(({ key, value }) => (
+            <div
+              key={key}
+              className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1"
+            >
+              <dt className="text-sm text-muted-foreground">{m[key]}</dt>
+              <dd className="font-medium">
+                <bdi dir="ltr">{value}</bdi>
+              </dd>
+            </div>
+          ))}
         </dl>
         <ToolCopyButton
           key={copy}

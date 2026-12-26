@@ -1,5 +1,6 @@
 import { parseDecimalText } from "@workspace/localized-number"
 
+export const maxCount = 999_999_999
 export const groups = ["promoters", "passives", "detractors"] as const
 type Group = (typeof groups)[number]
 export type Counts = Record<Group, string>
@@ -28,7 +29,7 @@ export function calculate(input: Counts | string, lang: string) {
       const text = input[key].trim()
       if (!text) continue
       const n = integer(text, lang)
-      if (n === undefined || n > 999_999_999) errors.push(key)
+      if (n === undefined || n > maxCount) errors.push(key)
       else counts[key] = n
     }
   }

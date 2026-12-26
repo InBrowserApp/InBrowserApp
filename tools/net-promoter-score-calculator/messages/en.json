@@ -7,7 +7,7 @@
   "countsHint": "Enter the number of responses in each group. Blank fields count as zero.",
   "ratingsLabel": "Recommendation ratings (0–10)",
   "ratingsHint": "Paste a spreadsheet column without its header. Separate ratings with line breaks, spaces or tabs.",
-  "invalidCount": "Enter a whole number from 0 to 999,999,999.",
+  "invalidCount": "Enter a whole number from 0 to {max}.",
   "invalidRating": "Use only whole numbers from 0 to 10. Check this entry",
   "noResponses": "Enter at least one response.",
   "score": "Net Promoter Score",

@@ -7,7 +7,7 @@
   "countsHint": "Saisissez le nombre de réponses par groupe. Les champs vides comptent pour zéro.",
   "ratingsLabel": "Notes de recommandation (0–10)",
   "ratingsHint": "Collez une colonne de tableur sans son en-tête. Séparez les notes par des retours à la ligne, des espaces ou des tabulations.",
-  "invalidCount": "Saisissez un entier de 0 à 999 999 999.",
+  "invalidCount": "Saisissez un entier de 0 à {max}.",
   "invalidRating": "Utilisez uniquement des entiers de 0 à 10. Vérifiez cette valeur",
   "noResponses": "Saisissez au moins une réponse.",
   "score": "Net Promoter Score",

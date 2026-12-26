@@ -7,7 +7,7 @@
   "countsHint": "Masukkan bilangan respons bagi setiap kumpulan. Medan kosong dikira sebagai sifar.",
   "ratingsLabel": "Skor cadangan (0–10)",
   "ratingsHint": "Tampal lajur hamparan tanpa pengepala. Pisahkan skor dengan baris baharu, ruang atau tab.",
-  "invalidCount": "Masukkan nombor bulat dari 0 hingga 999,999,999.",
+  "invalidCount": "Masukkan nombor bulat dari 0 hingga {max}.",
   "invalidRating": "Gunakan nombor bulat dari 0 hingga 10 sahaja. Semak entri ini",
   "noResponses": "Masukkan sekurang-kurangnya satu respons.",
   "score": "Net Promoter Score",

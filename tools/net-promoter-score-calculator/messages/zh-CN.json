@@ -7,7 +7,7 @@
   "countsHint": "输入各组的回复数。空白字段按零计算。",
   "ratingsLabel": "推荐评分（0–10）",
   "ratingsHint": "粘贴不含表头的电子表格列。用换行、空格或制表符分隔评分。",
-  "invalidCount": "请输入 0 到 999,999,999 之间的整数。",
+  "invalidCount": "请输入 0 到 {max} 之间的整数。",
   "invalidRating": "只能使用 0 到 10 之间的整数。请检查此项",
   "noResponses": "请至少输入一个回复。",
   "score": "净推荐值",

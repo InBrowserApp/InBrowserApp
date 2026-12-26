@@ -7,7 +7,7 @@
   "countsHint": "Voer het aantal antwoorden per groep in. Lege velden tellen als nul.",
   "ratingsLabel": "Aanbevelingsscores (0–10)",
   "ratingsHint": "Plak een spreadsheetkolom zonder koptekst. Scheid scores met regeleinden, spaties of tabs.",
-  "invalidCount": "Voer een geheel getal van 0 tot en met 999.999.999 in.",
+  "invalidCount": "Voer een geheel getal van 0 tot en met {max} in.",
   "invalidRating": "Gebruik alleen gehele getallen van 0 tot en met 10. Controleer deze invoer",
   "noResponses": "Voer ten minste één antwoord in.",
   "score": "Net Promoter Score",
