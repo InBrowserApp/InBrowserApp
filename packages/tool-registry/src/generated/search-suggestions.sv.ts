@@ -5713,6 +5713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "split-pdf-pages-in-half",
   },
   {
+    category: "science",
+    name: "Beräkna ekerlängd",
+    slug: "spoke-length-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Exportera data från Excel och Apple Numbers",
     slug: "spreadsheet-data-export",

@@ -5713,6 +5713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "split-pdf-pages-in-half",
   },
   {
+    category: "science",
+    name: "Kalkulator Panjang Jari-jari",
+    slug: "spoke-length-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Pengekspor Data Excel dan Apple Numbers",
     slug: "spreadsheet-data-export",

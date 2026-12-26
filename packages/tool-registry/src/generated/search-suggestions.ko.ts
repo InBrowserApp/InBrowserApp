@@ -5713,6 +5713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "split-pdf-pages-in-half",
   },
   {
+    category: "science",
+    name: "스포크 길이 계산기",
+    slug: "spoke-length-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Excel 및 Apple Numbers 데이터 내보내기",
     slug: "spreadsheet-data-export",

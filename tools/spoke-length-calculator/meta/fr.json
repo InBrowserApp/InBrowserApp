@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de longueur de rayons",
+  "description": "Calculez en millimètres les longueurs de rayons gauche et droite à partir de l’ERD de la jante, des dimensions des flasques, du nombre de rayons et du rayonnage."
+}

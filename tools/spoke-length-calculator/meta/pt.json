@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de comprimento de raios",
+  "description": "Calcule em milímetros os comprimentos dos raios esquerdo e direito a partir do ERD do aro, das medidas das flanges, do número de raios e do padrão de raiamento."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Speichenlänge berechnen",
+  "description": "Berechne die linken und rechten Fahrradspeichenlängen in Millimetern aus Felgen-ERD, Nabenflanschmaßen, Speichenzahl und Einspeichmuster."
+}

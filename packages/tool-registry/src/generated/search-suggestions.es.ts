@@ -5713,6 +5713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "split-pdf-pages-in-half",
   },
   {
+    category: "science",
+    name: "Calculadora de longitud de radios",
+    slug: "spoke-length-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Exportador de datos de Excel y Apple Numbers",
     slug: "spreadsheet-data-export",
