@@ -25956,12 +25956,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       ja: {
         name: "Jupyter Notebookの出力をクリア",
         description:
-          "Jupyterノートブックに保存された図、ログ、実行回数、ウィジェットの状態を削除し、コードとMarkdownを保持した.ipynbのコピーを保存します。",
+          "Jupyterノートブックに保存された図、ログ、実行番号、ウィジェットの状態を削除し、コードとMarkdownを保持した.ipynbのコピーを保存します。",
       },
       ko: {
         name: "Jupyter 노트북 출력 지우기",
         description:
-          "Jupyter 노트북에서 저장된 그래프, 로그, 실행 횟수와 위젯 상태를 제거합니다. 코드와 Markdown을 유지한 .ipynb 사본을 다운로드하세요.",
+          "Jupyter 노트북에서 저장된 그래프, 로그, 실행 번호와 위젯 상태를 제거합니다. 코드와 Markdown을 유지한 .ipynb 사본을 다운로드하세요.",
       },
       ms: {
         name: "Kosongkan Output Buku Nota Jupyter",
@@ -25989,7 +25989,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Remova gráficos, logs, contagens de execução e estado de widgets salvos de um notebook Jupyter. Baixe uma cópia .ipynb limpa com código e Markdown intactos.",
       },
       ru: {
-        name: "Очистить выводы блокнота Jupyter",
+        name: "Очистить вывод ячеек Jupyter",
         description:
           "Удалите сохранённые графики, журналы, счётчики выполнения и состояние виджетов из блокнота Jupyter. Скачайте очищенную копию .ipynb с сохранённым кодом и Markdown.",
       },
@@ -26001,7 +26001,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       th: {
         name: "ล้างผลลัพธ์ Jupyter Notebook",
         description:
-          "ลบกราฟ บันทึก จำนวนครั้งที่รัน และสถานะวิดเจ็ตที่บันทึกจาก Jupyter notebook ดาวน์โหลดสำเนา .ipynb ที่ยังคงโค้ดและ Markdown",
+          "ลบกราฟ บันทึก หมายเลขการรัน และสถานะวิดเจ็ตที่บันทึกจาก Jupyter notebook ดาวน์โหลดสำเนา .ipynb ที่ยังคงโค้ดและ Markdown",
       },
       tr: {
         name: "Jupyter Not Defteri Çıktılarını Temizle",
@@ -26011,7 +26011,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       vi: {
         name: "Xóa đầu ra Jupyter Notebook",
         description:
-          "Xóa biểu đồ, nhật ký, số lần thực thi và trạng thái widget đã lưu khỏi Jupyter notebook. Tải bản sao .ipynb sạch, giữ nguyên mã và Markdown.",
+          "Xóa biểu đồ, nhật ký, số thứ tự thực thi và trạng thái widget đã lưu khỏi Jupyter notebook. Tải bản sao .ipynb sạch, giữ nguyên mã và Markdown.",
       },
       "zh-CN": {
         name: "清除 Jupyter Notebook 输出",
@@ -189869,12 +189869,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       ja: {
         name: "Jupyter Notebookの出力をクリア",
         description:
-          "Jupyterノートブックに保存された図、ログ、実行回数、ウィジェットの状態を削除し、コードとMarkdownを保持した.ipynbのコピーを保存します。",
+          "Jupyterノートブックに保存された図、ログ、実行番号、ウィジェットの状態を削除し、コードとMarkdownを保持した.ipynbのコピーを保存します。",
       },
       ko: {
         name: "Jupyter 노트북 출력 지우기",
         description:
-          "Jupyter 노트북에서 저장된 그래프, 로그, 실행 횟수와 위젯 상태를 제거합니다. 코드와 Markdown을 유지한 .ipynb 사본을 다운로드하세요.",
+          "Jupyter 노트북에서 저장된 그래프, 로그, 실행 번호와 위젯 상태를 제거합니다. 코드와 Markdown을 유지한 .ipynb 사본을 다운로드하세요.",
       },
       ms: {
         name: "Kosongkan Output Buku Nota Jupyter",
@@ -189902,7 +189902,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Remova gráficos, logs, contagens de execução e estado de widgets salvos de um notebook Jupyter. Baixe uma cópia .ipynb limpa com código e Markdown intactos.",
       },
       ru: {
-        name: "Очистить выводы блокнота Jupyter",
+        name: "Очистить вывод ячеек Jupyter",
         description:
           "Удалите сохранённые графики, журналы, счётчики выполнения и состояние виджетов из блокнота Jupyter. Скачайте очищенную копию .ipynb с сохранённым кодом и Markdown.",
       },
@@ -189914,7 +189914,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       th: {
         name: "ล้างผลลัพธ์ Jupyter Notebook",
         description:
-          "ลบกราฟ บันทึก จำนวนครั้งที่รัน และสถานะวิดเจ็ตที่บันทึกจาก Jupyter notebook ดาวน์โหลดสำเนา .ipynb ที่ยังคงโค้ดและ Markdown",
+          "ลบกราฟ บันทึก หมายเลขการรัน และสถานะวิดเจ็ตที่บันทึกจาก Jupyter notebook ดาวน์โหลดสำเนา .ipynb ที่ยังคงโค้ดและ Markdown",
       },
       tr: {
         name: "Jupyter Not Defteri Çıktılarını Temizle",
@@ -189924,7 +189924,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       vi: {
         name: "Xóa đầu ra Jupyter Notebook",
         description:
-          "Xóa biểu đồ, nhật ký, số lần thực thi và trạng thái widget đã lưu khỏi Jupyter notebook. Tải bản sao .ipynb sạch, giữ nguyên mã và Markdown.",
+          "Xóa biểu đồ, nhật ký, số thứ tự thực thi và trạng thái widget đã lưu khỏi Jupyter notebook. Tải bản sao .ipynb sạch, giữ nguyên mã và Markdown.",
       },
       "zh-CN": {
         name: "清除 Jupyter Notebook 输出",

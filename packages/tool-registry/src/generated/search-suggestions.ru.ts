@@ -969,7 +969,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
-    name: "Очистить выводы блокнота Jupyter",
+    name: "Очистить вывод ячеек Jupyter",
     slug: "clear-notebook-outputs",
   },
   {

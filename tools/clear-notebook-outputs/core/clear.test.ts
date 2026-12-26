@@ -73,7 +73,7 @@ test("rejects incomplete or unsupported inputs", async () => {
     null,
     {},
     { ...doc, nbformat: 3 },
-    { ...doc, metadata: { widgets: null } },
+    { ...doc, metadata: { widgets: [] } },
     ...[
       null,
       { ...cell, source: [1] },
@@ -135,4 +135,20 @@ test("bounds dense output and deeply nested metadata before building a JSON tree
       file(JSON.stringify(doc).replace("{}", '{"nested":' + deep + "}"))
     )
   ).toBe("limit")
+})
+
+test("preserves a null widget placeholder without removing adjacent metadata", async () => {
+  const metadata = { widgets: null, next: { keep: true } }
+  const result = await clean({
+    ...doc,
+    metadata,
+    cells: [{ ...cell, execution_count: 42 }],
+  })
+  if (typeof result === "string") throw Error(result)
+  expect(result.widgets).toBe(false)
+  expect(JSON.parse(await result.blob.text())).toEqual({
+    ...doc,
+    metadata,
+    cells: [cell],
+  })
 })

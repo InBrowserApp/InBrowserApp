@@ -55,7 +55,8 @@ export async function clearNotebook(file: File): Promise<Reply> {
     return "failed"
   const { cells, metadata } = doc
   if (cells.length >= 100_000) return "limit"
-  const widgets = Object.hasOwn(metadata, "widgets")
+  const widgets =
+    Object.hasOwn(metadata, "widgets") && metadata.widgets !== null
   if ((widgets && !object(metadata.widgets)) || !cells.every(validCell))
     return "failed"
 
@@ -81,7 +82,12 @@ export async function clearNotebook(file: File): Promise<Reply> {
       const keys = scopes.at(-1)!
       if (keys.has(key)) throw Error("Duplicate key")
       keys.add(key)
-      if (key === "widgets" && scopes.length === 2 && path()[0] === "metadata")
+      if (
+        widgets &&
+        key === "widgets" &&
+        scopes.length === 2 &&
+        path()[0] === "metadata"
+      )
         widgetStart = start
       if (scopes.length !== 3 || key !== "outputs") return
       const [root, index] = path()

@@ -1,4 +1,4 @@
 {
   "name": "ล้างผลลัพธ์ Jupyter Notebook",
-  "description": "ลบกราฟ บันทึก จำนวนครั้งที่รัน และสถานะวิดเจ็ตที่บันทึกจาก Jupyter notebook ดาวน์โหลดสำเนา .ipynb ที่ยังคงโค้ดและ Markdown"
+  "description": "ลบกราฟ บันทึก หมายเลขการรัน และสถานะวิดเจ็ตที่บันทึกจาก Jupyter notebook ดาวน์โหลดสำเนา .ipynb ที่ยังคงโค้ดและ Markdown"
 }
