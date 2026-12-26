@@ -6,9 +6,9 @@ Aby obliczyć czas dla celu, zmień tempo. Przy tempie 1:45 na 100 m przepłyni�
 
 ## Ile długości basenu muszę przepłynąć?
 
-Jedna długość to przepłynięcie od jednej ściany do drugiej. W basenie o długości 25 m dystans 400 m to 16 długości. Przy tempie 2:00 na 100 m przeznacz 30 sekund na każdą długość. Tabela międzyczasów pokazuje, co powinien wskazywać [stoper](/tools/stopwatch/) w każdym punkcie: czwarte dotknięcie ściany nastąpi po 2:00. Przy długich dystansach kilka długości jest grupowanych w jednym wierszu. Ostatnia niepełna długość kończy się przed kolejną ścianą.
+Jedna długość to przepłynięcie od jednej ściany do drugiej. W basenie o długości 25 m dystans 400 m to 16 długości. Przy tempie 2:00 na 100 m przeznacz 30 sekund na każdą długość. Tabela międzyczasów pokazuje, co powinien wskazywać [stoper](../stopwatch/) w każdym punkcie: czwarte dotknięcie ściany nastąpi po 2:00. Przy długich dystansach kilka długości jest grupowanych w jednym wierszu. Ostatnia niepełna długość kończy się przed kolejną ścianą.
 
-Skopiuj międzyczasy do notatek treningowych. Każdy czas docelowy jest obliczany z danych wejściowych i zaokrąglany do setnej sekundy. Do powtórzeń z przerwami użyj [timera interwałowego](/tools/interval-timer/).
+Skopiuj międzyczasy do notatek treningowych. Każdy czas docelowy jest obliczany z danych wejściowych i zaokrąglany do setnej sekundy. Do powtórzeń z przerwami użyj [timera interwałowego](../interval-timer/).
 
 ## Dlaczego czas na 100 jardów jest krótszy?
 

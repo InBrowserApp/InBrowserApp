@@ -8,7 +8,7 @@
   "hours": "Saat",
   "minutes": "Dakika",
   "seconds": "Saniye",
-  "hint": "Süreyi veya tempoyu düzenleyin. Mesafe değiştiğinde en son düzenlediğiniz değer sabit kalır.",
+  "hint": "Mesafeyi değiştirdiğinizde son düzenlediğiniz süre veya tempo sabit kalır. Havuz değiştiğinde birim değişir, girdiğiniz sayılar dönüştürülmez.",
   "perLength": "Havuz boyu başına süre",
   "lengths": "Havuz boyu sayısı",
   "splits": "Eşit ara zamanlar",

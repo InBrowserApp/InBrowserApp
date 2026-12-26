@@ -6,9 +6,9 @@ Para definir um tempo desejado, edite o ritmo. A 1:45 por 100 m, nadar 1.500 m l
 
 ## Quantos comprimentos da piscina devo nadar?
 
-Um comprimento é uma travessia de uma parede à outra. Em uma piscina de 25 m, 400 m correspondem a 16 comprimentos. A 2:00 por 100 m, reserve 30 segundos por comprimento. A tabela mostra o que o [cronômetro](/tools/stopwatch/) deve marcar em cada ponto: no quarto toque na parede, será 2:00. Em distâncias longas, vários comprimentos são agrupados por linha. Um último comprimento parcial termina antes da próxima parede.
+Um comprimento é uma travessia de uma parede à outra. Em uma piscina de 25 m, 400 m correspondem a 16 comprimentos. A 2:00 por 100 m, reserve 30 segundos por comprimento. A tabela mostra o que o [cronômetro](../stopwatch/) deve marcar em cada ponto: no quarto toque na parede, será 2:00. Em distâncias longas, vários comprimentos são agrupados por linha. Um último comprimento parcial termina antes da próxima parede.
 
-Copie as parciais para suas anotações de treino. Cada meta é calculada a partir dos dados originais e arredondada ao centésimo de segundo. Para repetições com descanso, use o [temporizador de intervalos](/tools/interval-timer/).
+Copie as parciais para suas anotações de treino. Cada meta é calculada a partir dos dados originais e arredondada ao centésimo de segundo. Para repetições com descanso, use o [temporizador de intervalos](../interval-timer/).
 
 ## Por que o tempo por 100 jardas é menor?
 

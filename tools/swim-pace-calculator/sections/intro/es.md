@@ -6,9 +6,9 @@ Para calcular un tiempo objetivo, edita el ritmo. A 1:45 por 100 m, nadar 1.500 
 
 ## ¿Cuántos largos de piscina debo nadar?
 
-Un largo es una travesía de una pared a la otra. En una piscina de 25 m, 400 m son 16 largos. A 2:00 por 100 m, calcula 30 segundos por largo. La tabla indica lo que debería marcar el [cronómetro](/tools/stopwatch/) en cada punto: al tocar la pared por cuarta vez marcará 2:00. En distancias largas se agrupan varios largos por fila. Un último largo parcial termina antes de la siguiente pared.
+Un largo es una travesía de una pared a la otra. En una piscina de 25 m, 400 m son 16 largos. A 2:00 por 100 m, calcula 30 segundos por largo. La tabla indica lo que debería marcar el [cronómetro](../stopwatch/) en cada punto: al tocar la pared por cuarta vez marcará 2:00. En distancias largas se agrupan varios largos por fila. Un último largo parcial termina antes de la siguiente pared.
 
-Copia los tiempos de paso en tus notas de entrenamiento. Cada objetivo se calcula a partir de los datos originales y se redondea a la centésima de segundo. Para repeticiones con descanso, usa el [temporizador de intervalos](/tools/interval-timer/).
+Copia los tiempos de paso en tus notas de entrenamiento. Cada objetivo se calcula a partir de los datos originales y se redondea a la centésima de segundo. Para repeticiones con descanso, usa el [temporizador de intervalos](../interval-timer/).
 
 ## ¿Por qué es menor el tiempo por 100 yardas?
 

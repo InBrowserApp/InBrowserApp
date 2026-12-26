@@ -8,7 +8,7 @@
   "hours": "Heures",
   "minutes": "Minutes",
   "seconds": "Secondes",
-  "hint": "Modifiez le temps ou l’allure. La dernière valeur modifiée reste fixe si vous changez la distance.",
+  "hint": "Si la distance change, le temps ou l’allure saisi en dernier reste fixe. Changer de bassin modifie l’unité sans convertir les valeurs saisies.",
   "perLength": "Temps par longueur",
   "lengths": "Longueurs de bassin",
   "splits": "Temps de passage réguliers",

@@ -6,9 +6,9 @@ Hedef süreyi bulmak için tempoyu düzenleyin. 100 m başına 1:45 tempoyla 1.5
 
 ## Kaç havuz boyu yüzmeliyim?
 
-Bir boy, bir duvardan diğerine tek geçiştir. 25 m havuzda 400 m, 16 boya karşılık gelir. 100 m başına 2:00 tempoda her boy için 30 saniye ayırın. Ara zaman tablosu her kontrol noktasında [kronometrenin](/tools/stopwatch/) ne göstermesi gerektiğini belirtir; dördüncü duvar dokunuşu 2:00 anındadır. Uzun yüzüşlerde birkaç boy aynı satırda gruplanır. Son kısmi boy, sonraki duvara ulaşmadan biter.
+Bir boy, bir duvardan diğerine tek geçiştir. 25 m havuzda 400 m, 16 boya karşılık gelir. 100 m başına 2:00 tempoda her boy için 30 saniye ayırın. Ara zaman tablosu her kontrol noktasında [kronometrenin](../stopwatch/) ne göstermesi gerektiğini belirtir; dördüncü duvar dokunuşu 2:00 anındadır. Uzun yüzüşlerde birkaç boy aynı satırda gruplanır. Son kısmi boy, sonraki duvara ulaşmadan biter.
 
-Ara zamanları antrenman notlarınıza kopyalayın. Her hedef orijinal girdiden hesaplanır ve saniyenin en yakın yüzde birine yuvarlanır. Dinlenmeli tekrarlar için [interval zamanlayıcıyı](/tools/interval-timer/) kullanın.
+Ara zamanları antrenman notlarınıza kopyalayın. Her hedef orijinal girdiden hesaplanır ve saniyenin en yakın yüzde birine yuvarlanır. Dinlenmeli tekrarlar için [interval zamanlayıcıyı](../interval-timer/) kullanın.
 
 ## 100 yard başına süre neden daha kısadır?
 

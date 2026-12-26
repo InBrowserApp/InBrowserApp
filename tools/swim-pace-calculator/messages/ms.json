@@ -8,7 +8,7 @@
   "hours": "Jam",
   "minutes": "Minit",
   "seconds": "Saat",
-  "hint": "Ubah masa atau pace. Nilai yang terakhir diubah kekal apabila jarak ditukar.",
+  "hint": "Apabila jarak berubah, masa atau pace yang terakhir diubah kekal sama. Menukar kolam mengubah unit tanpa menukar nilai yang dimasukkan.",
   "perLength": "Masa setiap panjang",
   "lengths": "Bilangan panjang kolam",
   "splits": "Masa pecahan sekata",

@@ -6,9 +6,9 @@ För en måltid kan du i stället ändra tempot. Vid 1:45 per 100 m tar 1 500 m 
 
 ## Hur många bassänglängder ska jag simma?
 
-En längd är en sträcka från ena väggen till den andra. I en 25-metersbassäng motsvarar 400 m 16 längder. Vid 2:00 per 100 m tar varje längd 30 sekunder. Tabellen visar vad [tidtagaruret](/tools/stopwatch/) bör visa vid varje kontrollpunkt: Vid den fjärde väggkontakten är tiden 2:00. Vid långa distanser grupperas flera längder per rad. En sista ofullständig längd slutar före nästa vägg.
+En längd är en sträcka från ena väggen till den andra. I en 25-metersbassäng motsvarar 400 m 16 längder. Vid 2:00 per 100 m tar varje längd 30 sekunder. Tabellen visar vad [tidtagaruret](../stopwatch/) bör visa vid varje kontrollpunkt: Vid den fjärde väggkontakten är tiden 2:00. Vid långa distanser grupperas flera längder per rad. En sista ofullständig längd slutar före nästa vägg.
 
-Kopiera mellantiderna till dina träningsanteckningar. Varje mål beräknas från de ursprungliga värdena och avrundas till närmaste hundradels sekund. Använd [intervalltimern](/tools/interval-timer/) för upprepade intervaller med vila.
+Kopiera mellantiderna till dina träningsanteckningar. Varje mål beräknas från de ursprungliga värdena och avrundas till närmaste hundradels sekund. Använd [intervalltimern](../interval-timer/) för upprepade intervaller med vila.
 
 ## Varför är tiden per 100 yards kortare?
 

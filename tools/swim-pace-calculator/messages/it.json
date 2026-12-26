@@ -8,7 +8,7 @@
   "hours": "Ore",
   "minutes": "Minuti",
   "seconds": "Secondi",
-  "hint": "Modifica il tempo o il passo. L’ultimo valore modificato resta fisso quando cambi la distanza.",
+  "hint": "Se cambi la distanza, resta fisso l’ultimo tempo o passo modificato. Cambiando vasca cambi unità senza convertire i valori inseriti.",
   "perLength": "Tempo per vasca",
   "lengths": "Vasche",
   "splits": "Tempi di passaggio regolari",

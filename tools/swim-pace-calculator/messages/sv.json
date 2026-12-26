@@ -8,7 +8,7 @@
   "hours": "Timmar",
   "minutes": "Minuter",
   "seconds": "Sekunder",
-  "hint": "Ändra tid eller tempo. Det senast ändrade värdet behålls när du ändrar distansen.",
+  "hint": "När du ändrar distansen behålls den tid eller det tempo du senast ändrade. Vid byte av bassäng ändras enheten utan att värdena räknas om.",
   "perLength": "Tid per längd",
   "lengths": "Bassänglängder",
   "splits": "Jämna mellantider",

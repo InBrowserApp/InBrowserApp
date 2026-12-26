@@ -6,9 +6,9 @@ Für eine Zielzeit ändere stattdessen das Tempo. Bei 1:45 pro 100 m dauern 1.50
 
 ## Wie viele Bahnen muss ich schwimmen?
 
-Eine Bahn führt einmal von einer Wand zur anderen. Im 25-m-Becken sind 400 m gleich 16 Bahnen. Bei 2:00 pro 100 m brauchst du 30 Sekunden pro Bahn. Die Tabelle zeigt, was die [Stoppuhr](/tools/stopwatch/) an jedem Kontrollpunkt anzeigen sollte: Der vierte Wandanschlag liegt bei 2:00. Bei langen Strecken werden mehrere Bahnen pro Zeile zusammengefasst. Eine letzte Teilbahn endet vor der nächsten Wand.
+Eine Bahn führt einmal von einer Wand zur anderen. Im 25-m-Becken sind 400 m gleich 16 Bahnen. Bei 2:00 pro 100 m brauchst du 30 Sekunden pro Bahn. Die Tabelle zeigt, was die [Stoppuhr](../stopwatch/) an jedem Kontrollpunkt anzeigen sollte: Der vierte Wandanschlag liegt bei 2:00. Bei langen Strecken werden mehrere Bahnen pro Zeile zusammengefasst. Eine letzte Teilbahn endet vor der nächsten Wand.
 
-Kopiere die Zwischenzeiten in deine Trainingsnotizen. Jeder Zielwert wird aus der ursprünglichen Eingabe berechnet und auf die nächste Hundertstelsekunde gerundet. Für wiederholte Belastungen mit Pausen nutze den [Intervalltimer](/tools/interval-timer/).
+Kopiere die Zwischenzeiten in deine Trainingsnotizen. Jeder Zielwert wird aus der ursprünglichen Eingabe berechnet und auf die nächste Hundertstelsekunde gerundet. Für wiederholte Belastungen mit Pausen nutze den [Intervalltimer](../interval-timer/).
 
 ## Warum ist die Zeit pro 100 Yards kürzer?
 

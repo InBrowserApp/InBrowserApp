@@ -8,7 +8,7 @@
   "hours": "Stunden",
   "minutes": "Minuten",
   "seconds": "Sekunden",
-  "hint": "Ändere Zeit oder Tempo. Der zuletzt bearbeitete Wert bleibt bei einer Streckenänderung fest.",
+  "hint": "Bei neuer Strecke bleibt die zuletzt bearbeitete Zeit oder das Tempo gleich. Ein Beckenwechsel ändert die Einheit, ohne Eingaben umzurechnen.",
   "perLength": "Zeit pro Bahn",
   "lengths": "Bahnen",
   "splits": "Gleichmäßige Zwischenzeiten",

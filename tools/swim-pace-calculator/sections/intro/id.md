@@ -6,9 +6,9 @@ Untuk waktu target, ubah pace. Pada pace 1:45 per 100 m, renang 1.500 m memerluk
 
 ## Berapa panjang kolam yang harus saya renangi?
 
-Satu panjang adalah perjalanan dari satu dinding ke dinding seberang. Di kolam 25 m, 400 m membutuhkan 16 panjang. Pada pace 2:00 per 100 m, setiap panjang memerlukan 30 detik. Tabel catatan menunjukkan angka pada [stopwatch](/tools/stopwatch/) di setiap titik, sehingga sentuhan dinding keempat terjadi pada 2:00. Untuk renang jarak jauh, beberapa panjang digabung dalam satu baris. Panjang terakhir yang tidak penuh berakhir sebelum dinding berikutnya.
+Satu panjang adalah perjalanan dari satu dinding ke dinding seberang. Di kolam 25 m, 400 m membutuhkan 16 panjang. Pada pace 2:00 per 100 m, setiap panjang memerlukan 30 detik. Tabel catatan menunjukkan angka pada [stopwatch](../stopwatch/) di setiap titik, sehingga sentuhan dinding keempat terjadi pada 2:00. Untuk renang jarak jauh, beberapa panjang digabung dalam satu baris. Panjang terakhir yang tidak penuh berakhir sebelum dinding berikutnya.
 
-Salin catatan waktu ke catatan latihan. Setiap target dihitung dari input awal dan dibulatkan ke seperseratus detik. Untuk latihan berulang dengan jeda, gunakan [pengatur waktu interval](/tools/interval-timer/).
+Salin catatan waktu ke catatan latihan. Setiap target dihitung dari input awal dan dibulatkan ke seperseratus detik. Untuk latihan berulang dengan jeda, gunakan [pengatur waktu interval](../interval-timer/).
 
 ## Mengapa waktu per 100 yard lebih singkat?
 

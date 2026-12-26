@@ -6,9 +6,9 @@ For en måltid kan du i stedet endre tempoet. Med 1:45 per 100 m tar 1 500 m 15 
 
 ## Hvor mange bassenglengder skal jeg svømme?
 
-Én lengde er én tur fra vegg til vegg. I et 25-metersbasseng er 400 m lik 16 lengder. Med 2:00 per 100 m bruker du 30 sekunder per lengde. Tabellen viser hva [stoppeklokken](/tools/stopwatch/) bør vise ved hvert kontrollpunkt: Ved fjerde veggberøring er tiden 2:00. Ved lange distanser grupperes flere lengder på hver rad. En siste delvis lengde slutter før neste vegg.
+Én lengde er én tur fra vegg til vegg. I et 25-metersbasseng er 400 m lik 16 lengder. Med 2:00 per 100 m bruker du 30 sekunder per lengde. Tabellen viser hva [stoppeklokken](../stopwatch/) bør vise ved hvert kontrollpunkt: Ved fjerde veggberøring er tiden 2:00. Ved lange distanser grupperes flere lengder på hver rad. En siste delvis lengde slutter før neste vegg.
 
-Kopier mellomtidene til treningsnotatene dine. Hvert mål beregnes ut fra den opprinnelige inntastingen og avrundes til nærmeste hundredels sekund. Bruk [intervalltimeren](/tools/interval-timer/) for gjentatte drag med pauser.
+Kopier mellomtidene til treningsnotatene dine. Hvert mål beregnes ut fra den opprinnelige inntastingen og avrundes til nærmeste hundredels sekund. Bruk [intervalltimeren](../interval-timer/) for gjentatte drag med pauser.
 
 ## Hvorfor er tiden per 100 yards kortere?
 

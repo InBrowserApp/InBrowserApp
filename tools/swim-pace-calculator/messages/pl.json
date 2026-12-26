@@ -8,7 +8,7 @@
   "hours": "Godziny",
   "minutes": "Minuty",
   "seconds": "Sekundy",
-  "hint": "Zmień czas lub tempo. Ostatnio edytowana wartość pozostanie stała po zmianie dystansu.",
+  "hint": "Po zmianie dystansu ostatnio edytowany czas lub tempo pozostaje bez zmian. Zmiana basenu zmienia jednostkę bez przeliczania wpisanych liczb.",
   "perLength": "Czas na długość",
   "lengths": "Liczba długości basenu",
   "splits": "Równe międzyczasy",

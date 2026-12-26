@@ -6,9 +6,9 @@ For a target time, edit the pace instead. At 1:45 per 100 m, a 1,500 m swim take
 
 ## How many pool lengths should I swim?
 
-One length is a single crossing from one wall to the other. In a 25 m pool, 400 m takes 16 lengths. At 2:00 per 100 m, allow 30 seconds per length. The split table shows what the [stopwatch](/tools/stopwatch/) should read at each checkpoint, so the fourth wall touch is at 2:00. Long swims group several lengths per row. A partial final length ends before the next wall.
+One length is a single crossing from one wall to the other. In a 25 m pool, 400 m takes 16 lengths. At 2:00 per 100 m, allow 30 seconds per length. The split table shows what the [stopwatch](../stopwatch/) should read at each checkpoint, so the fourth wall touch is at 2:00. Long swims group several lengths per row. A partial final length ends before the next wall.
 
-Copy the splits to your training notes. Each target is calculated from the original input and rounded to the nearest hundredth of a second. For repeated efforts with rests, use the [interval timer](/tools/interval-timer/).
+Copy the splits to your training notes. Each target is calculated from the original input and rounded to the nearest hundredth of a second. For repeated efforts with rests, use the [interval timer](../interval-timer/).
 
 ## Why is the time per 100 yards shorter?
 

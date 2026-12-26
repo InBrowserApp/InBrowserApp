@@ -6,9 +6,9 @@ Untuk masa sasaran, ubah pace. Pada 1:45 setiap 100 m, renangan 1,500 m mengambi
 
 ## Berapa panjang kolam perlu saya renangi?
 
-Satu panjang ialah perjalanan dari satu dinding kolam ke dinding bertentangan. Dalam kolam 25 m, 400 m memerlukan 16 panjang. Pada pace 2:00 setiap 100 m, setiap panjang mengambil 30 saat. Jadual masa pecahan menunjukkan bacaan [jam randik](/tools/stopwatch/) pada setiap titik, jadi sentuhan dinding keempat berlaku pada 2:00. Untuk renangan jauh, beberapa panjang digabungkan dalam satu baris. Panjang terakhir yang tidak lengkap berakhir sebelum dinding seterusnya.
+Satu panjang ialah perjalanan dari satu dinding kolam ke dinding bertentangan. Dalam kolam 25 m, 400 m memerlukan 16 panjang. Pada pace 2:00 setiap 100 m, setiap panjang mengambil 30 saat. Jadual masa pecahan menunjukkan bacaan [jam randik](../stopwatch/) pada setiap titik, jadi sentuhan dinding keempat berlaku pada 2:00. Untuk renangan jauh, beberapa panjang digabungkan dalam satu baris. Panjang terakhir yang tidak lengkap berakhir sebelum dinding seterusnya.
 
-Salin masa pecahan ke nota latihan anda. Setiap sasaran dikira daripada input asal dan dibundarkan kepada perseratus saat. Untuk latihan berulang dengan rehat, gunakan [pemasa selang](/tools/interval-timer/).
+Salin masa pecahan ke nota latihan anda. Setiap sasaran dikira daripada input asal dan dibundarkan kepada perseratus saat. Untuk latihan berulang dengan rehat, gunakan [pemasa selang](../interval-timer/).
 
 ## Mengapa masa setiap 100 ela lebih pendek?
 

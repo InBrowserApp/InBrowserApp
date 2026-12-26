@@ -6,9 +6,9 @@ Pour viser un temps, modifiez plutôt l’allure. À 1:45 par 100 m, 1 500 m pre
 
 ## Combien de longueurs de bassin faut-il nager ?
 
-Une longueur correspond à une traversée d’un mur à l’autre. Dans un bassin de 25 m, 400 m représentent 16 longueurs. À 2:00 par 100 m, comptez 30 secondes par longueur. Le tableau indique le temps que le [chronomètre](/tools/stopwatch/) devrait afficher à chaque repère : au quatrième toucher de mur, il affiche 2:00. Pour les longues distances, plusieurs longueurs sont regroupées par ligne. Une dernière longueur partielle se termine avant le mur suivant.
+Une longueur correspond à une traversée d’un mur à l’autre. Dans un bassin de 25 m, 400 m représentent 16 longueurs. À 2:00 par 100 m, comptez 30 secondes par longueur. Le tableau indique le temps que le [chronomètre](../stopwatch/) devrait afficher à chaque repère : au quatrième toucher de mur, il affiche 2:00. Pour les longues distances, plusieurs longueurs sont regroupées par ligne. Une dernière longueur partielle se termine avant le mur suivant.
 
-Copiez les temps de passage dans vos notes d’entraînement. Chaque objectif est calculé à partir de la saisie initiale et arrondi au centième de seconde. Pour les répétitions avec pauses, utilisez le [minuteur d’intervalles](/tools/interval-timer/).
+Copiez les temps de passage dans vos notes d’entraînement. Chaque objectif est calculé à partir de la saisie initiale et arrondi au centième de seconde. Pour les répétitions avec pauses, utilisez le [minuteur d’intervalles](../interval-timer/).
 
 ## Pourquoi le temps par 100 yards est-il plus court ?
 

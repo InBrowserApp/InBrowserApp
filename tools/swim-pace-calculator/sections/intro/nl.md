@@ -6,9 +6,9 @@ Voor een doeltijd pas je het tempo aan. Bij 1:45 per 100 m duurt 1.500 m zwemmen
 
 ## Hoeveel banen moet ik zwemmen?
 
-Eén baan is een enkele oversteek van de ene muur naar de andere. In een bad van 25 m zijn 400 m gelijk aan 16 banen. Bij 2:00 per 100 m duurt elke baan 30 seconden. De tabel laat zien wat de [stopwatch](/tools/stopwatch/) bij elk meetpunt moet aangeven: bij de vierde aantik is dat 2:00. Bij lange afstanden staan meerdere banen per rij. Een laatste gedeeltelijke baan eindigt vóór de volgende muur.
+Eén baan is een enkele oversteek van de ene muur naar de andere. In een bad van 25 m zijn 400 m gelijk aan 16 banen. Bij 2:00 per 100 m duurt elke baan 30 seconden. De tabel laat zien wat de [stopwatch](../stopwatch/) bij elk meetpunt moet aangeven: bij de vierde aantik is dat 2:00. Bij lange afstanden staan meerdere banen per rij. Een laatste gedeeltelijke baan eindigt vóór de volgende muur.
 
-Kopieer de tussentijden naar je trainingsnotities. Elk doel wordt berekend op basis van de oorspronkelijke invoer en afgerond op de dichtstbijzijnde honderdste seconde. Gebruik de [intervaltimer](/tools/interval-timer/) voor herhalingen met rust.
+Kopieer de tussentijden naar je trainingsnotities. Elk doel wordt berekend op basis van de oorspronkelijke invoer en afgerond op de dichtstbijzijnde honderdste seconde. Gebruik de [intervaltimer](../interval-timer/) voor herhalingen met rust.
 
 ## Waarom is de tijd per 100 yards korter?
 

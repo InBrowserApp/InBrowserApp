@@ -6,9 +6,9 @@ Per un tempo obiettivo, modifica invece il passo. A 1:45 per 100 m, 1.500 m rich
 
 ## Quante vasche devo nuotare?
 
-Una vasca è un percorso da una parete all’altra. In una piscina da 25 m, 400 m corrispondono a 16 vasche. A 2:00 per 100 m, considera 30 secondi per vasca. La tabella mostra cosa dovrebbe indicare il [cronometro](/tools/stopwatch/) a ogni riferimento: al quarto tocco della parete segnerà 2:00. Per distanze lunghe più vasche sono raggruppate in una riga. Un’ultima vasca parziale termina prima della parete successiva.
+Una vasca è un percorso da una parete all’altra. In una piscina da 25 m, 400 m corrispondono a 16 vasche. A 2:00 per 100 m, considera 30 secondi per vasca. La tabella mostra cosa dovrebbe indicare il [cronometro](../stopwatch/) a ogni riferimento: al quarto tocco della parete segnerà 2:00. Per distanze lunghe più vasche sono raggruppate in una riga. Un’ultima vasca parziale termina prima della parete successiva.
 
-Copia i tempi di passaggio negli appunti di allenamento. Ogni obiettivo è calcolato dai dati iniziali e arrotondato al centesimo di secondo. Per ripetute con pause usa il [timer per intervalli](/tools/interval-timer/).
+Copia i tempi di passaggio negli appunti di allenamento. Ogni obiettivo è calcolato dai dati iniziali e arrotondato al centesimo di secondo. Per ripetute con pause usa il [timer per intervalli](../interval-timer/).
 
 ## Perché il tempo per 100 iarde è più breve?
 

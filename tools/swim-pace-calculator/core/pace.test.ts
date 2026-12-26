@@ -47,3 +47,10 @@ it("reads local fractions and formats hours and hundredths", () => {
   expect(clock(360001, format)).toBe("1:00:00,01")
   expect(clock(360001, format, "pace")).toBe("60:00,01")
 })
+
+it("converts before rounding exact halfway results", () => {
+  expect(planSwim(1500, 50, new Decimal("1531.25"), "time")?.yd).toBe(9335)
+  expect(planSwim(1650, "yards", new Decimal("1508.835438"), "time")?.m).toBe(
+    10001
+  )
+})

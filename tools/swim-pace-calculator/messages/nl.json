@@ -8,7 +8,7 @@
   "hours": "Uren",
   "minutes": "Minuten",
   "seconds": "Seconden",
-  "hint": "Pas de tijd of het tempo aan. De laatst gewijzigde waarde blijft gelijk als je de afstand wijzigt.",
+  "hint": "Bij een andere afstand blijft de laatst aangepaste tijd of het tempo gelijk. Als je van bad wisselt, verandert de eenheid zonder omrekening.",
   "perLength": "Tijd per baan",
   "lengths": "Banen",
   "splits": "Gelijkmatige tussentijden",

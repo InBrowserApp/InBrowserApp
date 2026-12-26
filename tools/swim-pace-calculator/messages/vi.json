@@ -8,7 +8,7 @@
   "hours": "Giờ",
   "minutes": "Phút",
   "seconds": "Giây",
-  "hint": "Chỉnh thời gian hoặc pace. Giá trị chỉnh gần nhất sẽ giữ nguyên khi đổi quãng đường.",
+  "hint": "Khi đổi cự ly, thời gian hoặc pace vừa chỉnh sẽ giữ nguyên. Đổi bể chỉ thay đổi đơn vị, không quy đổi số đã nhập.",
   "perLength": "Thời gian mỗi chiều bể",
   "lengths": "Số chiều bể",
   "splits": "Thời gian chia đều",

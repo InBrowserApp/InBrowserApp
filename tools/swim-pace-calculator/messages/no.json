@@ -8,7 +8,7 @@
   "hours": "Timer",
   "minutes": "Minutter",
   "seconds": "Sekunder",
-  "hint": "Endre tid eller tempo. Verdien du sist endret, beholdes når du endrer distansen.",
+  "hint": "Når du endrer distansen, beholdes tiden eller tempoet du endret sist. Bytter du basseng, endres enheten uten at tallene regnes om.",
   "perLength": "Tid per lengde",
   "lengths": "Bassenglengder",
   "splits": "Jevne mellomtider",

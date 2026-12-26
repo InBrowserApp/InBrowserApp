@@ -8,7 +8,7 @@
   "hours": "Hours",
   "minutes": "Minutes",
   "seconds": "Seconds",
-  "hint": "Edit either time or pace. The last one you edit stays fixed when you change the distance.",
+  "hint": "Changing distance keeps the time or pace you last edited. Switching pools changes units without converting your inputs.",
   "perLength": "Time per length",
   "lengths": "Pool lengths",
   "splits": "Even splits",

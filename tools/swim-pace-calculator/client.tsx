@@ -6,7 +6,7 @@ import { Label } from "@workspace/ui/components/ui/label"
 import {
   clock,
   planSwim,
-  readNumber,
+  readDistance,
   readTime,
   timeFields,
   type Fields,
@@ -42,18 +42,11 @@ export default function SwimPaceCalculator({
     useGrouping: false,
     maximumFractionDigits: 2,
   })
-  const size = readNumber(distance, lang)
-  const valid =
-    size !== null &&
-    size.isInteger() &&
-    size.gt(0) &&
-    Number.isSafeInteger(size.toNumber())
+  const size = readDistance(distance, lang)
   const seconds = readTime(input.fields, lang)
   const plan =
-    valid && seconds
-      ? planSwim(size.toNumber(), pool, seconds, input.source)
-      : null
-  const distanceError = distance.trim() && !valid
+    size && seconds ? planSwim(size, pool, seconds, input.source) : null
+  const distanceError = distance.trim() && !size
   const timeError =
     !seconds && Object.values(input.fields).some((value) => value.trim())
   const [before, after] = m.pace.split("{distance}")
@@ -68,7 +61,7 @@ export default function SwimPaceCalculator({
   )
   const rows =
     plan?.splits.map(({ mark, ticks }) => {
-      const finish = mark === size?.toNumber()
+      const finish = mark === size
       const prefix = finish
         ? (Number.isInteger(plan.lengths) ? m.finish : m.partial) + " · "
         : ""
@@ -78,17 +71,16 @@ export default function SwimPaceCalculator({
         ticks,
       }
     }) ?? []
-  const copy = rows.length
-    ? [
-        [m.distance, m.elapsed],
-        ...rows.map(({ prefix, label, ticks }) => [
-          prefix + label,
-          clock(ticks, format, "copy"),
-        ]),
-      ]
-        .map((row) => row.join("\t"))
-        .join("\n")
-    : ""
+  const copy = () =>
+    [
+      [m.distance, m.elapsed],
+      ...rows.map(({ prefix, label, ticks }) => [
+        prefix + label,
+        clock(ticks, format, "copy"),
+      ]),
+    ]
+      .map((row) => row.join("\t"))
+      .join("\n")
 
   function duration(source: Source) {
     const isPace = source === "pace"
@@ -148,8 +140,12 @@ export default function SwimPaceCalculator({
   }
 
   const metrics = [
-    [pace(m.m), plan && clock(plan.m, format, "pace")],
-    [pace(m.yd), plan && clock(plan.yd, format, "pace")],
+    input.source === "pace"
+      ? [m.time, plan && clock(plan.time, format)]
+      : [pace(unit), plan && clock(plan.pace, format, "pace")],
+    pool === "yards"
+      ? [pace(m.m), plan && clock(plan.m, format, "pace")]
+      : [pace(m.yd), plan && clock(plan.yd, format, "pace")],
     [m.perLength, plan && clock(plan.perLength, format)],
     [m.lengths, plan && number.format(plan.lengths)],
   ] as const
@@ -206,8 +202,8 @@ export default function SwimPaceCalculator({
                 key={n}
                 size="sm"
                 className="min-h-10 px-1"
-                variant={size?.eq(n) ? "default" : "outline"}
-                aria-pressed={size?.eq(n) ?? false}
+                variant={size === n ? "default" : "outline"}
+                aria-pressed={size === n}
                 onClick={() => setDistance(String(n))}
               >
                 {n}
@@ -240,7 +236,8 @@ export default function SwimPaceCalculator({
             {m.splits}
           </h2>
           <ToolCopyButton
-            key={copy}
+            key={pool + "-" + size + "-" + plan?.time}
+            disabled={!plan}
             value={copy}
             copyLabel={m.copy}
             copiedLabel={m.copied}
@@ -287,7 +284,7 @@ export default function SwimPaceCalculator({
           </div>
         ) : (
           <p className="text-sm text-muted-foreground">
-            {valid && seconds ? m.rangeError : m.empty}
+            {size && seconds ? m.rangeError : m.empty}
           </p>
         )}
       </section>

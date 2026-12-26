@@ -13,6 +13,13 @@ export function readNumber(value: string, lang: string) {
   return parsed.kind === "valid" ? new Decimal(parsed.value) : null
 }
 
+export function readDistance(value: string, lang: string) {
+  const size = readNumber(value, lang)
+  if (!size?.isInteger() || size.lte(0)) return null
+  const n = size.toNumber()
+  return Number.isSafeInteger(n) ? n : null
+}
+
 export function readTime(fields: Fields, lang: string) {
   const part = (value: string) => readNumber(value.trim() || "0", lang)
   const h = part(fields.hours),
@@ -39,14 +46,16 @@ export function planSwim(
   source: Source
 ) {
   const length = pool === "yards" ? 25 : pool
-  const base = source === "pace" ? 100 : distance
-  // Round once per checkpoint, even when a single length takes fractional seconds.
-  const at = (mark: number) => seconds.times(mark).times(100).div(base)
-  const pace = at(100)
-  const m = (pool === "yards" ? pace.div("0.9144") : pace).round().toNumber()
-  const yd = (pool === "yards" ? pace : pace.times("0.9144")).round().toNumber()
-  const time = at(distance).round().toNumber()
-  const perLength = at(length).round().toNumber()
+  const yard = 0.9144
+  const unit = pool === "yards" ? yard : 1
+  const base = new Decimal(source === "pace" ? 100 : distance).times(unit)
+  // Convert both distances before dividing. Rounding a recurring pace first can lose a half-centisecond.
+  const at = (mark: number, scale = unit) =>
+    seconds.times(100).times(mark).times(scale).div(base).round().toNumber()
+  const m = at(100, 1)
+  const yd = at(100, yard)
+  const time = at(distance)
+  const perLength = at(length)
   if (![time, perLength, m, yd].every((n) => Number.isSafeInteger(n) && n > 0))
     return null
 
@@ -54,7 +63,7 @@ export function planSwim(
   const step = Math.ceil(lengths / 100) * length
   const splits = []
   for (let mark = step; mark < distance; mark += step) {
-    splits.push({ mark, ticks: at(mark).round().toNumber() })
+    splits.push({ mark, ticks: at(mark) })
   }
   splits.push({ mark: distance, ticks: time })
   return {

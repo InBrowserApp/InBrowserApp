@@ -8,7 +8,7 @@
   "hours": "Jam",
   "minutes": "Menit",
   "seconds": "Detik",
-  "hint": "Ubah waktu atau pace. Nilai yang terakhir diubah tetap saat jarak diganti.",
+  "hint": "Saat jarak berubah, waktu atau pace yang terakhir diedit tetap sama. Berganti kolam mengubah satuan tanpa mengonversi angka yang dimasukkan.",
   "perLength": "Waktu per panjang",
   "lengths": "Jumlah panjang kolam",
   "splits": "Catatan waktu merata",

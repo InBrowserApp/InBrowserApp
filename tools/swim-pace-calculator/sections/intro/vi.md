@@ -6,9 +6,9 @@ Chọn bể và nhập quãng đường cùng thời gian hoàn thành. Bể quy
 
 ## Tôi cần bơi bao nhiêu chiều bể?
 
-Một chiều bể là quãng đường từ thành bể này sang thành đối diện. Trong bể 25 m, 400 m tương đương 16 chiều. Với pace 2:00 trên 100 m, mỗi chiều mất 30 giây. Bảng thời gian từng chặng cho biết [đồng hồ bấm giờ](/tools/stopwatch/) cần chỉ bao nhiêu ở mỗi mốc, nên lần chạm thành thứ tư là 2:00. Quãng bơi dài gộp nhiều chiều vào một hàng. Nếu chiều cuối chưa đủ, điểm kết thúc nằm trước thành bể tiếp theo.
+Một chiều bể là quãng đường từ thành bể này sang thành đối diện. Trong bể 25 m, 400 m tương đương 16 chiều. Với pace 2:00 trên 100 m, mỗi chiều mất 30 giây. Bảng thời gian từng chặng cho biết [đồng hồ bấm giờ](../stopwatch/) cần chỉ bao nhiêu ở mỗi mốc, nên lần chạm thành thứ tư là 2:00. Quãng bơi dài gộp nhiều chiều vào một hàng. Nếu chiều cuối chưa đủ, điểm kết thúc nằm trước thành bể tiếp theo.
 
-Sao chép thời gian từng chặng vào ghi chú tập luyện. Mỗi mốc được tính từ dữ liệu ban đầu và làm tròn đến một phần trăm giây. Để tập lặp lại có nghỉ, hãy dùng [đồng hồ hẹn giờ ngắt quãng](/tools/interval-timer/).
+Sao chép thời gian từng chặng vào ghi chú tập luyện. Mỗi mốc được tính từ dữ liệu ban đầu và làm tròn đến một phần trăm giây. Để tập lặp lại có nghỉ, hãy dùng [đồng hồ hẹn giờ ngắt quãng](../interval-timer/).
 
 ## Vì sao thời gian trên 100 yard ngắn hơn?
 

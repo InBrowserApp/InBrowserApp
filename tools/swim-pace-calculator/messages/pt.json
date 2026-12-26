@@ -8,7 +8,7 @@
   "hours": "Horas",
   "minutes": "Minutos",
   "seconds": "Segundos",
-  "hint": "Edite o tempo ou o ritmo. O último valor editado permanece fixo quando você altera a distância.",
+  "hint": "Ao alterar a distância, mantém-se o último tempo ou ritmo editado. Mudar de piscina altera a unidade sem converter os valores inseridos.",
   "perLength": "Tempo por comprimento",
   "lengths": "Comprimentos da piscina",
   "splits": "Parciais uniformes",
