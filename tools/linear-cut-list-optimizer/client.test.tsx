@@ -70,7 +70,7 @@ test.each(["en", "ar"])(
     screen.getByText("1500 + 897")
     fireEvent.click(screen.getByText(m.copy))
     await screen.findByText(m.copied)
-    expect(writeText.mock.calls[0]?.[0]).toContain("700 + 700 + 700")
+    expect(writeText.mock.calls[0]?.[0]).toContain("700 × 3")
     const change = (label: string, value: string) =>
       fireEvent.change(screen.getByLabelText(label), { target: { value } })
     change(m.parts, "2500")
@@ -94,4 +94,17 @@ test("preserves a pasted list during hydration", () => {
     })
   render(client, { container, hydrate: true })
   screen.getByText("1500 + 897")
+})
+test("keeps dense cuts compact and distinguishes kerf from reusable stock", () => {
+  const { container } = render(<Client lang="en" messages={m} />)
+  const change = (label: string, value: string) =>
+    fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  change(m.stock, "1000")
+  change(m.parts, "1 × 500")
+  screen.getByText("1 × 500", { selector: "bdi" })
+  const offcut = () => container.querySelector("svg[viewBox] rect:last-child")
+  expect(offcut()?.getAttribute("width")).toBe("500000")
+  change(m.kerf, "3")
+  change(m.parts, "997")
+  expect(offcut()?.getAttribute("width")).toBe("0")
 })

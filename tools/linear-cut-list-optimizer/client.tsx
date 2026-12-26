@@ -39,7 +39,7 @@ export default function LinearCutListOptimizer({
     maximumFractionDigits: 3,
   }).format
   const show = (n: number) => format(n / 1000)
-  const summary = plan
+  const summary: [string, string][] = plan
     ? [
         [m.needed, format(plan.needed)],
         [m.pieces, format(plan.pieces)],
@@ -47,10 +47,20 @@ export default function LinearCutListOptimizer({
         [m.remaining, show(plan.remaining)],
       ]
     : []
-  const patterns = plan?.patterns.map((p) => ({
-    ...p,
-    sequence: p.cuts.map(show).join(" + "),
-  }))
+  const patterns = plan?.patterns.map((p) => {
+    const counts = new Map<number, number>()
+    let offset = 0
+    const segments = p.cuts.map((length) => {
+      counts.set(length, (counts.get(length) ?? 0) + 1)
+      const x = offset
+      offset += length + plan.kerf
+      return { x, length }
+    })
+    const sequence = Array.from(counts, ([length, n]) =>
+      n === 1 ? show(length) : show(length) + " × " + format(n)
+    ).join(" + ")
+    return { ...p, segments, sequence }
+  })
   const line = (label: string, value: string) =>
     label +
     ": " +
@@ -60,16 +70,13 @@ export default function LinearCutListOptimizer({
       ? [
           line(m.stock, show(plan.stock)),
           line(m.kerf, show(plan.kerf)),
-          ...summary.map(([k, v]) => line(k!, v!)),
-          ...patterns.map(
-            (p) =>
-              "\n" +
-              [
-                line(m.repeat, format(p.repeat)),
-                line(m.pattern, p.sequence),
-                line(m.offcut, show(p.remaining)),
-              ].join("\n")
-          ),
+          ...summary.map(([k, v]) => line(k, v)),
+          ...patterns.flatMap((p) => [
+            "",
+            line(m.repeat, format(p.repeat)),
+            line(m.pattern, p.sequence),
+            line(m.offcut, show(p.remaining)),
+          ]),
         ].join("\n")
       : ""
   function props(key: keyof typeof draft) {
@@ -200,22 +207,28 @@ export default function LinearCutListOptimizer({
                     {m.repeat} · {format(p.repeat)}
                   </span>
                 </div>
-                <div
+                <svg
                   aria-hidden="true"
-                  dir="ltr"
-                  className="flex h-7 overflow-hidden rounded border bg-muted"
+                  viewBox={`0 0 ${plan.stock} 1`}
+                  preserveAspectRatio="none"
+                  className="h-7 w-full rounded border bg-amber-400"
                 >
-                  {p.cuts.map((length, j) => (
-                    <div
-                      key={j}
-                      className="shrink-0 border-r border-background bg-sky-600 odd:bg-sky-400"
-                      style={{
-                        width: (100 * length) / plan.stock + "%",
-                        marginRight: (100 * plan.kerf) / plan.stock + "%",
-                      }}
+                  {p.segments.map(({ x, length }, j) => (
+                    <rect
+                      key={x}
+                      x={x}
+                      width={length}
+                      height="1"
+                      className={j % 2 ? "fill-sky-600" : "fill-sky-400"}
                     />
                   ))}
-                </div>
+                  <rect
+                    x={plan.stock - p.remaining}
+                    width={p.remaining}
+                    height="1"
+                    className="fill-muted"
+                  />
+                </svg>
                 <bdi dir="ltr" className="font-mono">
                   {p.sequence}
                 </bdi>
