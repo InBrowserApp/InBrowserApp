@@ -1,0 +1,19 @@
+{
+  "input": "URLs ou nomes de host",
+  "placeholder": "Cole uma URL ou nome de host por linha",
+  "example": "Testar exemplo",
+  "sample": "https://shop.example.co.uk/cart?id=42\nwww.example.co.uk\nhttps://docs.example.org:8443/start\nexample.org/about",
+  "clear": "Limpar",
+  "unique": "Remover duplicatas",
+  "keep": "Manter subdomínios (incluindo www)",
+  "output": "Domínios",
+  "hosts": "Nomes de host",
+  "empty": "Os nomes extraídos aparecem aqui",
+  "none": "Nenhum domínio encontrado. Insira um endereço web por linha com uma extensão reconhecida, como .com.",
+  "counts": "Encontrados: {total} · Listados: {count}",
+  "copy": "Copiar lista",
+  "copied": "Copiado",
+  "copyFailed": "Falha ao copiar",
+  "download": "Baixar TXT",
+  "limit": "Divida a lista em lotes de até 1.000.000 de caracteres."
+}

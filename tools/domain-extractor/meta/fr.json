@@ -1,0 +1,4 @@
+{
+  "name": "Extracteur de noms de domaine",
+  "description": "Extrayez les domaines d’une liste d’URL, y compris sous co.uk. Conservez les sous-domaines, supprimez les doublons et copiez ou téléchargez la liste sans ouvrir les liens."
+}

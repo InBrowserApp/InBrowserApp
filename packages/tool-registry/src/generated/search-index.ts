@@ -46338,6 +46338,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "domain-extractor",
+    category: "web",
+    secondaryCategories: ["text"],
+    icon: "globe",
+    tags: [
+      "domain extractor",
+      "extract domains from URLs",
+      "URL to domain",
+      "root domain",
+      "registrable domain",
+      "hostname",
+      "subdomains",
+      "Public Suffix List",
+      "eTLD+1",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج النطاقات",
+        description:
+          "استخرج النطاقات من قائمة عناوين URL، بما فيها المواقع تحت co.uk. احتفظ بالنطاقات الفرعية عند الحاجة، وأزل التكرارات، وانسخ القائمة أو نزّلها دون فتح الروابط.",
+      },
+      de: {
+        name: "Domain-Extraktor",
+        description:
+          "Domains aus einer URL-Liste extrahieren, auch unter co.uk. Subdomains bei Bedarf behalten, Duplikate entfernen und die Liste kopieren oder herunterladen, ohne Links zu öffnen.",
+      },
+      en: {
+        name: "Domain Extractor",
+        description:
+          "Extract domains from a list of URLs, including sites under co.uk. Keep subdomains if needed, remove duplicates and copy or download the list without opening any links.",
+      },
+      es: {
+        name: "Extractor de dominios",
+        description:
+          "Extrae dominios de una lista de URL, incluidos los de co.uk. Conserva subdominios, elimina duplicados y copia o descarga la lista sin abrir enlaces.",
+      },
+      fr: {
+        name: "Extracteur de noms de domaine",
+        description:
+          "Extrayez les domaines d’une liste d’URL, y compris sous co.uk. Conservez les sous-domaines, supprimez les doublons et copiez ou téléchargez la liste sans ouvrir les liens.",
+      },
+      he: {
+        name: "חילוץ דומיינים",
+        description:
+          "חילוץ דומיינים מרשימת כתובות URL, כולל אתרים תחת co.uk. אפשר לשמור תת־דומיינים, להסיר כפילויות ולהעתיק או להוריד את הרשימה בלי לפתוח קישורים.",
+      },
+      hi: {
+        name: "डोमेन एक्सट्रैक्टर",
+        description:
+          "URL की सूची से डोमेन निकालें, co.uk के अंतर्गत साइटों सहित। ज़रूरत हो तो सबडोमेन रखें, डुप्लिकेट हटाएँ और बिना लिंक खोले सूची कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstraktor Domain",
+        description:
+          "Ekstrak domain dari daftar URL, termasuk situs dengan akhiran co.uk. Pertahankan subdomain, hapus duplikat, lalu salin atau unduh daftar tanpa membuka tautan.",
+      },
+      it: {
+        name: "Estrattore di domini",
+        description:
+          "Estrai domini da un elenco di URL, inclusi i siti sotto co.uk. Mantieni i sottodomini, rimuovi i duplicati e copia o scarica l’elenco senza aprire i link.",
+      },
+      ja: {
+        name: "ドメイン抽出ツール",
+        description:
+          "URL の一覧からドメインを抽出。co.uk などにも対応し、サブドメインの保持、重複の削除、結果のコピーやダウンロードができます。リンクを開く必要はありません。",
+      },
+      ko: {
+        name: "도메인 추출기",
+        description:
+          "URL 목록에서 도메인을 추출합니다. co.uk도 지원하며 하위 도메인 유지, 중복 제거, 목록 복사 및 다운로드가 가능합니다. 링크를 열 필요가 없습니다.",
+      },
+      ms: {
+        name: "Pengekstrak Domain",
+        description:
+          "Ekstrak domain daripada senarai URL, termasuk tapak dengan akhiran co.uk. Kekalkan subdomain, buang pendua dan salin atau muat turun senarai tanpa membuka pautan.",
+      },
+      nl: {
+        name: "Domeinen extraheren",
+        description:
+          "Haal domeinen uit een lijst met URL’s, ook van sites onder co.uk. Behoud subdomeinen, verwijder dubbele resultaten en kopieer of download de lijst zonder links te openen.",
+      },
+      no: {
+        name: "Domeneekstraktor",
+        description:
+          "Hent ut domener fra en liste med URL-er, også nettsteder under co.uk. Behold underdomener, fjern duplikater og kopier eller last ned listen uten å åpne lenkene.",
+      },
+      pl: {
+        name: "Wyodrębnianie domen",
+        description:
+          "Wyodrębnij domeny z listy adresów URL, także dla witryn w co.uk. Zachowaj subdomeny, usuń duplikaty i skopiuj lub pobierz listę bez otwierania linków.",
+      },
+      pt: {
+        name: "Extrator de domínios",
+        description:
+          "Extraia domínios de uma lista de URLs, inclusive sites sob co.uk. Mantenha subdomínios, remova duplicatas e copie ou baixe a lista sem abrir os links.",
+      },
+      ru: {
+        name: "Извлечение доменов",
+        description:
+          "Извлекайте домены из списка URL, включая сайты в зоне co.uk. Сохраняйте поддомены при необходимости, удаляйте дубликаты и копируйте или скачивайте список, не открывая ссылки.",
+      },
+      sv: {
+        name: "Domänextraktor",
+        description:
+          "Extrahera domäner ur en lista med URL:er, även webbplatser under co.uk. Behåll subdomäner, ta bort dubbletter och kopiera eller ladda ner listan utan att öppna länkar.",
+      },
+      th: {
+        name: "เครื่องมือแยกโดเมน",
+        description:
+          "แยกโดเมนจากรายการ URL รวมถึงเว็บไซต์ที่ใช้ co.uk เลือกเก็บโดเมนย่อย ลบรายการซ้ำ และคัดลอกหรือดาวน์โหลดรายการได้โดยไม่ต้องเปิดลิงก์",
+      },
+      tr: {
+        name: "Alan Adı Çıkarıcı",
+        description:
+          "co.uk altındaki siteler dahil, URL listesinden alan adlarını çıkarın. İsterseniz alt alan adlarını koruyun, tekrarları kaldırın ve bağlantıları açmadan listeyi kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Công cụ trích xuất tên miền",
+        description:
+          "Trích xuất tên miền từ danh sách URL, kể cả các trang dùng đuôi co.uk. Giữ tên miền phụ, loại bỏ trùng lặp rồi sao chép hoặc tải danh sách mà không cần mở liên kết.",
+      },
+      "zh-CN": {
+        name: "域名提取工具",
+        description:
+          "从 URL 列表中提取域名，支持 co.uk 等后缀。可保留子域名、去重，并复制或下载结果，无需打开链接。",
+      },
+      "zh-TW": {
+        name: "網域擷取工具",
+        description:
+          "從 URL 清單擷取網域，支援 co.uk 等後綴。可保留子網域、移除重複項，並複製或下載清單，無須開啟連結。",
+      },
+    },
+  },
+  {
     slug: "download-time-calculator",
     category: "network",
     secondaryCategories: ["time"],

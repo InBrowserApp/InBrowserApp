@@ -1778,6 +1778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "docx-to-txt-converter",
   },
   {
+    category: "web",
+    name: "도메인 추출기",
+    slug: "domain-extractor",
+  },
+  {
     category: "network",
     name: "다운로드 시간 계산기",
     slug: "download-time-calculator",

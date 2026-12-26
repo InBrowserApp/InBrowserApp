@@ -1,0 +1,19 @@
+{
+  "input": "URL hoặc tên máy chủ",
+  "placeholder": "Dán một URL hoặc tên máy chủ trên mỗi dòng",
+  "example": "Thử ví dụ",
+  "sample": "https://shop.example.co.uk/cart?id=42\nwww.example.co.uk\nhttps://docs.example.org:8443/start\nexample.org/about",
+  "clear": "Xóa",
+  "unique": "Loại bỏ trùng lặp",
+  "keep": "Giữ tên miền phụ (bao gồm www)",
+  "output": "Tên miền",
+  "hosts": "Tên máy chủ",
+  "empty": "Tên được trích xuất sẽ hiện ở đây",
+  "none": "Không tìm thấy tên miền. Nhập một địa chỉ web trên mỗi dòng với đuôi được nhận diện như .com.",
+  "counts": "Tìm thấy {total} · Hiển thị {count}",
+  "copy": "Sao chép danh sách",
+  "copied": "Đã sao chép",
+  "copyFailed": "Sao chép thất bại",
+  "download": "Tải xuống TXT",
+  "limit": "Chia danh sách thành các đợt tối đa 1.000.000 ký tự."
+}

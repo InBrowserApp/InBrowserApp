@@ -1,0 +1,19 @@
+{
+  "input": "URL-er eller vertsnavn",
+  "placeholder": "Lim inn én URL eller ett vertsnavn per linje",
+  "example": "Prøv eksempel",
+  "sample": "https://shop.example.co.uk/cart?id=42\nwww.example.co.uk\nhttps://docs.example.org:8443/start\nexample.org/about",
+  "clear": "Tøm",
+  "unique": "Fjern duplikater",
+  "keep": "Behold underdomener (inkludert www)",
+  "output": "Domener",
+  "hosts": "Vertsnavn",
+  "empty": "Uthentede navn vises her",
+  "none": "Fant ingen domener. Skriv inn én nettadresse per linje med en kjent endelse, som .com.",
+  "counts": "Funnet: {total} · Vist: {count}",
+  "copy": "Kopier liste",
+  "copied": "Kopiert",
+  "copyFailed": "Kopiering mislyktes",
+  "download": "Last ned TXT",
+  "limit": "Del listen i bolker på høyst 1 000 000 tegn."
+}

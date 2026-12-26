@@ -1,0 +1,4 @@
+{
+  "name": "Domeneekstraktor",
+  "description": "Hent ut domener fra en liste med URL-er, også nettsteder under co.uk. Behold underdomener, fjern duplikater og kopier eller last ned listen uten å åpne lenkene."
+}

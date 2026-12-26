@@ -469,6 +469,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "docx-to-markdown-converter": () =>
     import("@tool/docx-to-markdown-converter/page"),
   "docx-to-txt-converter": () => import("@tool/docx-to-txt-converter/page"),
+  "domain-extractor": () => import("@tool/domain-extractor/page"),
   "download-time-calculator": () =>
     import("@tool/download-time-calculator/page"),
   "drum-machine": () => import("@tool/drum-machine/page"),

@@ -450,6 +450,7 @@ catalog:
   tailwind-merge: ^3.7.0
   tailwindcss: ^4.3.5
   temml: ^0.14.0
+  tldts: 7.5.3
   openchemlib: 9.26.0
   mathjax-full: 3.2.2
   transliteration: ^2.7.0

@@ -1,0 +1,19 @@
+{
+  "input": "URL 或主機名稱",
+  "placeholder": "每行貼上一個 URL 或主機名稱",
+  "example": "試用範例",
+  "sample": "https://shop.example.co.uk/cart?id=42\nwww.example.co.uk\nhttps://docs.example.org:8443/start\nexample.org/about",
+  "clear": "清除",
+  "unique": "移除重複項",
+  "keep": "保留子網域（包括 www）",
+  "output": "網域",
+  "hosts": "主機名稱",
+  "empty": "擷取的名稱會顯示在這裡",
+  "none": "找不到網域。請每行輸入一個具有 .com 等已知後綴的網址。",
+  "counts": "找到 {total} 個 · 列出 {count} 個",
+  "copy": "複製清單",
+  "copied": "已複製",
+  "copyFailed": "複製失敗",
+  "download": "下載 TXT",
+  "limit": "請將清單分批，每批不超過 1,000,000 個字元。"
+}

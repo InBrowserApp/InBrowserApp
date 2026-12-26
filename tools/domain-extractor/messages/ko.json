@@ -1,0 +1,19 @@
+{
+  "input": "URL 또는 호스트 이름",
+  "placeholder": "URL 또는 호스트 이름을 한 줄에 하나씩 붙여넣으세요",
+  "example": "예제 사용",
+  "sample": "https://shop.example.co.uk/cart?id=42\nwww.example.co.uk\nhttps://docs.example.org:8443/start\nexample.org/about",
+  "clear": "지우기",
+  "unique": "중복 제거",
+  "keep": "하위 도메인 유지 (www 포함)",
+  "output": "도메인",
+  "hosts": "호스트 이름",
+  "empty": "추출된 이름이 여기에 표시됩니다",
+  "none": "도메인을 찾지 못했습니다. .com처럼 인식 가능한 접미사가 있는 웹 주소를 한 줄에 하나씩 입력하세요.",
+  "counts": "찾은 항목 {total}개 · 표시 {count}개",
+  "copy": "목록 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사 실패",
+  "download": "TXT 다운로드",
+  "limit": "목록을 1,000,000자 이하로 나누어 입력하세요."
+}

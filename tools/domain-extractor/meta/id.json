@@ -1,0 +1,4 @@
+{
+  "name": "Ekstraktor Domain",
+  "description": "Ekstrak domain dari daftar URL, termasuk situs dengan akhiran co.uk. Pertahankan subdomain, hapus duplikat, lalu salin atau unduh daftar tanpa membuka tautan."
+}
