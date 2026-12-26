@@ -16,5 +16,6 @@
   "legend": "Ø = średnica wewnętrzna, C = obwód wewnętrzny. Kreska oznacza, że najbliższy rozmiar wykracza poza podaną skalę.",
   "copy": "Kopiuj rozmiary",
   "copied": "Skopiowano",
-  "failed": "Nie udało się skopiować"
+  "failed": "Nie udało się skopiować",
+  "circumferenceHint": "Owiń palec wąskim paskiem papieru, nie zaciskając go. Zmierz długość do miejsca nałożenia."
 }

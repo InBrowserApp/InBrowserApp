@@ -16,5 +16,6 @@
   "legend": "Ø = diametro interno, C = circonferenza interna. Un trattino indica che la misura più vicina è fuori dalla scala indicata.",
   "copy": "Copia misure",
   "copied": "Copiato",
-  "failed": "Copia non riuscita"
+  "failed": "Copia non riuscita",
+  "circumferenceHint": "Avvolgi una striscia sottile di carta intorno al dito senza stringere. Misura la lunghezza fino al punto di sovrapposizione."
 }

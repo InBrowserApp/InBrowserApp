@@ -10,7 +10,7 @@ US 7 har en innvendig diameter på omtrent 17,32 mm og en innvendig omkrets på 
 
 ## Slik fungerer ringstørrelsestabellen
 
-[Omkretsen av en sirkel](../circle-calculator/) er diameteren ganget med π. EU-størrelsene bruker her innvendig omkrets i hele millimeter, i tråd med [størrelseskonvensjonen ISO 8653](https://www.iso.org/standard/65408.html). Tabellen dekker EU 36 til 78.
+[Omkretsen av en sirkel](../circle-calculator/) er diameteren ganget med π. EU-størrelsene bruker her innvendig omkrets i hele millimeter, i tråd med [størrelseskonvensjonen ISO 8653](https://www.iso.org/standard/65408.html). EU-størrelser fra 36 til 78 kan legges inn.
 
 For amerikanske og canadiske størrelser fra 0 til 16 er den anslåtte diameteren i millimeter `11.63 + 0.8128 × US size`. Tabellen bruker kvartstørrelser. For Storbritannia og Australia brukes halve bokstavtrinn fra A til Z, med C ved 40 mm omkrets og 1,25 mm per hele bokstavtrinn.
 

@@ -16,5 +16,6 @@
   "legend": "Ø = iç çap, C = iç çevre. Çizgi, en yakın ölçünün listedeki ölçeğin dışında olduğunu gösterir.",
   "copy": "Ölçüleri kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalanamadı"
+  "failed": "Kopyalanamadı",
+  "circumferenceHint": "Parmağınıza dar bir kâğıt şeridini sıkmadan sarın. Şeridin birleştiği noktaya kadar olan uzunluğu ölçün."
 }

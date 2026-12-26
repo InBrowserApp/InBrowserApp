@@ -31,9 +31,12 @@ export default function RingSizeConverter({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [from, setFrom] = useState<Unit>("us")
-  const [raw, setRaw] = useState("7")
-  const result = convert(from, raw, lang)
-  const ring = typeof result === "string" ? null : result
+  // Derive every prefill from the last edit so arrow keys don't compound rounding.
+  const [input, setInput] = useState<{ unit: Unit; raw: string }>({
+    unit: "us",
+    raw: "7",
+  })
+  const original = convert(input.unit, input.raw, lang)
   const format = new Intl.NumberFormat(lang, {
     useGrouping: false,
     maximumFractionDigits: 2,
@@ -41,17 +44,13 @@ export default function RingSizeConverter({
   const show = (v: number | string | undefined) =>
     typeof v === "number" ? format(v) : (v ?? "—")
   const measure = from === "diameter" || from === "circumference"
-  function change(next: Unit) {
-    const value = ring?.[next]
-    setRaw(
-      value === undefined
-        ? ""
-        : next === "diameter" || next === "circumference"
-          ? show(value)
-          : String(value)
-    )
-    setFrom(next)
-  }
+  const value = typeof original === "string" ? undefined : original[from]
+  const prefill =
+    value === undefined ? "" : measure ? show(value) : String(value)
+  const raw = from === input.unit ? input.raw : prefill
+  const result = from === input.unit ? original : convert(from, raw, lang)
+  const ring = typeof result === "string" ? null : result
+  const edit = (raw: string) => setInput({ unit: from, raw })
   const summary = ring
     ? units.map((k) => m[k] + " — " + show(ring[k])).join("\n")
     : ""
@@ -65,7 +64,7 @@ export default function RingSizeConverter({
               id={id}
               className={select}
               value={from}
-              onChange={(e) => change(e.target.value as Unit)}
+              onChange={(e) => setFrom(e.target.value as Unit)}
             >
               {units.map((k) => (
                 <option key={k} value={k}>
@@ -83,7 +82,7 @@ export default function RingSizeConverter({
                 className="h-11 text-base"
                 id={id + "size"}
                 value={raw}
-                onChange={(e) => setRaw(e.target.value)}
+                onChange={(e) => edit(e.target.value)}
                 aria-invalid={result === "invalid"}
                 aria-describedby={
                   result === "invalid" ? id + "error" : undefined
@@ -95,7 +94,7 @@ export default function RingSizeConverter({
                 id={id + "size"}
                 className={select}
                 value={raw}
-                onChange={(e) => setRaw(e.target.value)}
+                onChange={(e) => edit(e.target.value)}
               >
                 {!raw && (
                   <option disabled value="">
@@ -112,7 +111,7 @@ export default function RingSizeConverter({
             {measure && result === "invalid" && (
               <p
                 id={id + "error"}
-                role="alert"
+                aria-live="polite"
                 className="text-sm text-destructive"
               >
                 {m.invalid}{" "}
@@ -120,47 +119,51 @@ export default function RingSizeConverter({
               </p>
             )}
           </div>
-          <figure className="flex flex-wrap items-center gap-4 border-t pt-4">
-            <svg
-              viewBox="0 0 120 120"
-              className="size-24 shrink-0"
-              aria-hidden="true"
-            >
-              <circle
-                cx="60"
-                cy="60"
-                r="51"
-                stroke="currentColor"
-                strokeWidth="12"
-                opacity=".15"
-                fill="none"
-              />
-              <circle
-                cx="60"
-                cy="60"
-                r="45"
-                stroke="currentColor"
-                fill="none"
-                strokeWidth="1.5"
-              />
-              <path
-                d="M15 60h90M23 55l-8 5 8 5m74-10 8 5-8 5"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinejoin="round"
-              />
-              <text x="60" y="50" textAnchor="middle" fill="currentColor">
-                Ø
-              </text>
-            </svg>
-            <figcaption className="min-w-32 flex-1 text-sm">
-              {m.hint}
-              <span className="mt-2 block text-xs text-muted-foreground">
-                {m.diagram}
-              </span>
-            </figcaption>
-          </figure>
+          {from === "circumference" ? (
+            <p className="border-t pt-4 text-sm">{m.circumferenceHint}</p>
+          ) : (
+            <figure className="flex flex-wrap items-center gap-4 border-t pt-4">
+              <svg
+                viewBox="0 0 120 120"
+                className="size-24 shrink-0"
+                aria-hidden="true"
+              >
+                <circle
+                  cx="60"
+                  cy="60"
+                  r="51"
+                  stroke="currentColor"
+                  strokeWidth="12"
+                  opacity=".15"
+                  fill="none"
+                />
+                <circle
+                  cx="60"
+                  cy="60"
+                  r="45"
+                  stroke="currentColor"
+                  fill="none"
+                  strokeWidth="1.5"
+                />
+                <path
+                  d="M15 60h90M23 55l-8 5 8 5m74-10 8 5-8 5"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinejoin="round"
+                />
+                <text x="60" y="50" textAnchor="middle" fill="currentColor">
+                  Ø
+                </text>
+              </svg>
+              <figcaption className="min-w-32 flex-1 text-sm">
+                {m.hint}
+                <span className="mt-2 block text-xs text-muted-foreground">
+                  {m.diagram}
+                </span>
+              </figcaption>
+            </figure>
+          )}
         </fieldset>
         <section className={panel}>
           <h2 className="font-heading text-lg font-semibold">{m.nearest}</h2>
@@ -231,7 +234,7 @@ export default function RingSizeConverter({
               <tr
                 key={row.us}
                 className={
-                  row.us === ring?.us
+                  from === "us" && row.us === ring?.us
                     ? "bg-primary/10 font-semibold"
                     : "border-t"
                 }

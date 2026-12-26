@@ -10,7 +10,7 @@ ABD 7 ölçüsünün iç çapı yaklaşık 17,32 mm, iç çevresi 54,41 mm'dir. 
 
 ## Yüzük ölçüsü tablosu nasıl çalışır?
 
-[Çemberin çevresi](../circle-calculator/) çapın π ile çarpımına eşittir. Buradaki AB ölçüleri [ISO 8653 ölçülendirme kuralına](https://www.iso.org/standard/65408.html) göre tam milimetre cinsinden iç çevreyi kullanır. Tablo AB 36 ile 78 arasını kapsar.
+[Çemberin çevresi](../circle-calculator/) çapın π ile çarpımına eşittir. Buradaki AB ölçüleri [ISO 8653 ölçülendirme kuralına](https://www.iso.org/standard/65408.html) göre tam milimetre cinsinden iç çevreyi kullanır. Girdi olarak AB 36 ile 78 arasındaki ölçüler kabul edilir.
 
 ABD ve Kanada ölçüleri 0 ile 16 için tahmini çap milimetre cinsinden `11.63 + 0.8128 × US size` şeklindedir. Tablo çeyrek ölçüler kullanır. İngiltere ve Avustralya için A'dan Z'ye yarım harflik adımlar kullanır; C 40 mm çevreye karşılık gelir ve her tam harf 1,25 mm artar.
 

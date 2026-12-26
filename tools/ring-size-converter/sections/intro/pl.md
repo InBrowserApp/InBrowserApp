@@ -10,7 +10,7 @@ Rozmiar US 7 ma średnicę wewnętrzną około 17,32 mm i obwód wewnętrzny 54,
 
 ## Jak działa tabela rozmiarów pierścionków
 
-[Obwód koła](../circle-calculator/) jest równy średnicy pomnożonej przez π. Rozmiary EU używają tu obwodu wewnętrznego w pełnych milimetrach, zgodnie z [normą rozmiarów ISO 8653](https://www.iso.org/standard/65408.html). Tabela obejmuje rozmiary EU od 36 do 78.
+[Obwód koła](../circle-calculator/) jest równy średnicy pomnożonej przez π. Rozmiary EU używają tu obwodu wewnętrznego w pełnych milimetrach, zgodnie z [normą rozmiarów ISO 8653](https://www.iso.org/standard/65408.html). Jako dane wejściowe przyjmowane są rozmiary EU od 36 do 78.
 
 Dla rozmiarów amerykańskich i kanadyjskich od 0 do 16 przybliżona średnica w milimetrach wynosi `11.63 + 0.8128 × US size`. Tabela używa ćwiartek rozmiaru. Dla Wielkiej Brytanii i Australii stosuje kroki co pół litery od A do Z: C odpowiada obwodowi 40 mm, a każda pełna litera oznacza krok o 1,25 mm.
 

@@ -7,6 +7,7 @@
   "circumference": "Inside circumference (mm)",
   "size": "Ring size",
   "hint": "Measure across the widest part of the opening, from inside edge to inside edge.",
+  "circumferenceHint": "Wrap a narrow paper strip around your finger without pulling tight. Measure the length to the overlap.",
   "diagram": "Measurement guide · not to scale",
   "nearest": "Closest ring sizes",
   "notice": "Brand charts vary. Check the seller’s guide before ordering.",

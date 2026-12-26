@@ -16,5 +16,6 @@
   "legend": "Ø = binnendiameter, C = binnenomtrek. Een streepje betekent dat de dichtstbijzijnde maat buiten de weergegeven schaal valt.",
   "copy": "Maten kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "circumferenceHint": "Wikkel een smalle strook papier losjes om je vinger. Meet de lengte tot waar de uiteinden elkaar overlappen."
 }

@@ -16,5 +16,6 @@
   "legend": "Ø = diámetro interior, C = circunferencia interior. Un guion indica que la talla más cercana queda fuera de la escala indicada.",
   "copy": "Copiar tallas",
   "copied": "Copiado",
-  "failed": "No se ha podido copiar"
+  "failed": "No se ha podido copiar",
+  "circumferenceHint": "Rodea el dedo con una tira estrecha de papel sin apretarla. Mide la longitud hasta el punto donde se solapan los extremos."
 }

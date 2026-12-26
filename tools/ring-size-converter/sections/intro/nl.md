@@ -10,7 +10,7 @@ US 7 heeft een binnendiameter van ongeveer 17,32 mm en een binnenomtrek van 54,4
 
 ## Zo werkt de ringmatentabel
 
-De [omtrek van een cirkel](../circle-calculator/) is gelijk aan de diameter maal π. De EU-maten gebruiken hier de binnenomtrek in hele millimeters, volgens de [maatconventie ISO 8653](https://www.iso.org/standard/65408.html). De tabel loopt van EU 36 tot en met 78.
+De [omtrek van een cirkel](../circle-calculator/) is gelijk aan de diameter maal π. De EU-maten gebruiken hier de binnenomtrek in hele millimeters, volgens de [maatconventie ISO 8653](https://www.iso.org/standard/65408.html). Als invoer worden EU-maten 36 tot en met 78 geaccepteerd.
 
 Voor Amerikaanse en Canadese maten 0 tot en met 16 is de geschatte diameter in millimeters `11.63 + 0.8128 × US size`. De tabel gebruikt kwartmaten. Voor het VK en Australië gebruikt ze halve letterstappen van A tot Z, waarbij C overeenkomt met 40 mm omtrek en elke hele letterstap met 1,25 mm.
 

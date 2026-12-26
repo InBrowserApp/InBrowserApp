@@ -10,7 +10,7 @@ US 7 har en innerdiameter på cirka 17,32 mm och en inneromkrets på 54,41 mm. D
 
 ## Så fungerar tabellen över ringstorlekar
 
-[Omkretsen av en cirkel](../circle-calculator/) är diametern multiplicerad med π. EU-storlekarna använder här inneromkretsen i hela millimeter, enligt [storlekskonventionen ISO 8653](https://www.iso.org/standard/65408.html). Tabellen omfattar EU 36 till 78.
+[Omkretsen av en cirkel](../circle-calculator/) är diametern multiplicerad med π. EU-storlekarna använder här inneromkretsen i hela millimeter, enligt [storlekskonventionen ISO 8653](https://www.iso.org/standard/65408.html). EU-storlekar från 36 till 78 kan anges.
 
 För amerikanska och kanadensiska storlekar från 0 till 16 är den uppskattade diametern i millimeter `11.63 + 0.8128 × US size`. Tabellen använder kvartsstorlekar. För Storbritannien och Australien används halva bokstavssteg från A till Z, med C vid 40 mm omkrets och 1,25 mm per helt bokstavssteg.
 

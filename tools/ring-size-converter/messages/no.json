@@ -16,5 +16,6 @@
   "legend": "Ø = innvendig diameter, C = innvendig omkrets. En strek betyr at nærmeste størrelse ligger utenfor den viste skalaen.",
   "copy": "Kopier størrelser",
   "copied": "Kopiert",
-  "failed": "Kunne ikke kopiere"
+  "failed": "Kunne ikke kopiere",
+  "circumferenceHint": "Legg en smal papirstrimmel løst rundt fingeren. Mål lengden frem til der endene overlapper."
 }

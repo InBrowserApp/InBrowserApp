@@ -10,7 +10,7 @@ US 7 has an inside diameter of about 17.32 mm and an inside circumference of 54.
 
 ## How the ring size chart works
 
-The [circumference of a circle](../circle-calculator/) equals its diameter times π. EU sizes here use the inside circumference in whole millimeters, following the [ISO 8653 sizing convention](https://www.iso.org/standard/65408.html). The chart covers EU 36 to 78.
+The [circumference of a circle](../circle-calculator/) equals its diameter times π. EU sizes here use the inside circumference in whole millimeters, following the [ISO 8653 sizing convention](https://www.iso.org/standard/65408.html). You can enter EU sizes from 36 to 78.
 
 For US and Canadian sizes 0 to 16, the estimated diameter in millimeters is `11.63 + 0.8128 × US size`. The chart uses quarter sizes. For the UK and Australia it uses half-letter steps from A to Z, with C at 40 mm circumference and 1.25 mm per full letter.
 

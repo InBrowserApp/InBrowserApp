@@ -10,7 +10,7 @@ La taille US 7 a un diamètre intérieur d’environ 17,32 mm et une circonfére
 
 ## Comment fonctionne le tableau des tailles de bague ?
 
-La [circonférence d’un cercle](../circle-calculator/) est égale à son diamètre multiplié par π. Les tailles EU utilisent ici la circonférence intérieure en millimètres entiers, selon la [convention de taille ISO 8653](https://www.iso.org/standard/65408.html). Le tableau couvre les tailles EU 36 à 78.
+La [circonférence d’un cercle](../circle-calculator/) est égale à son diamètre multiplié par π. Les tailles EU utilisent ici la circonférence intérieure en millimètres entiers, selon la [convention de taille ISO 8653](https://www.iso.org/standard/65408.html). Les tailles EU 36 à 78 sont acceptées en entrée.
 
 Pour les tailles américaines et canadiennes de 0 à 16, le diamètre estimé en millimètres est `11.63 + 0.8128 × US size`. Le tableau utilise des quarts de taille. Pour le Royaume-Uni et l’Australie, il utilise des demi-lettres de A à Z, avec C à 40 mm de circonférence et 1,25 mm par lettre entière.
 

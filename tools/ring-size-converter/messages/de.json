@@ -16,5 +16,6 @@
   "legend": "Ø = Innendurchmesser, C = Innenumfang. Ein Strich bedeutet, dass die nächstliegende Größe außerhalb der angegebenen Skala liegt.",
   "copy": "Größen kopieren",
   "copied": "Kopiert",
-  "failed": "Kopieren fehlgeschlagen"
+  "failed": "Kopieren fehlgeschlagen",
+  "circumferenceHint": "Lege einen schmalen Papierstreifen locker um deinen Finger. Miss die Länge bis zur Überlappung."
 }

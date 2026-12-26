@@ -10,7 +10,7 @@ La misura US 7 ha un diametro interno di circa 17,32 mm e una circonferenza inte
 
 ## Come funziona la tabella delle misure per anelli
 
-La [circonferenza di un cerchio](../circle-calculator/) è uguale al diametro moltiplicato per π. Qui le misure EU usano la circonferenza interna in millimetri interi, secondo la [convenzione ISO 8653](https://www.iso.org/standard/65408.html). La tabella comprende le misure da EU 36 a 78.
+La [circonferenza di un cerchio](../circle-calculator/) è uguale al diametro moltiplicato per π. Qui le misure EU usano la circonferenza interna in millimetri interi, secondo la [convenzione ISO 8653](https://www.iso.org/standard/65408.html). Sono accettate come input le misure da EU 36 a 78.
 
 Per le misure statunitensi e canadesi da 0 a 16, il diametro stimato in millimetri è `11.63 + 0.8128 × US size`. La tabella usa quarti di misura. Per Regno Unito e Australia usa intervalli di mezza lettera da A a Z, con C a 40 mm di circonferenza e 1,25 mm per ogni lettera intera.
 

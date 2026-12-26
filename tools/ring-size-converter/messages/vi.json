@@ -16,5 +16,6 @@
   "legend": "Ø = đường kính trong, C = chu vi trong. Dấu gạch ngang nghĩa là cỡ gần nhất nằm ngoài thang được liệt kê.",
   "copy": "Sao chép cỡ",
   "copied": "Đã sao chép",
-  "failed": "Không thể sao chép"
+  "failed": "Không thể sao chép",
+  "circumferenceHint": "Quấn một dải giấy hẹp quanh ngón tay mà không kéo chặt. Đo chiều dài đến chỗ giấy chồng lên nhau."
 }

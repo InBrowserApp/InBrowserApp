@@ -16,5 +16,6 @@
   "legend": "Ø = diamètre intérieur, C = circonférence intérieure. Un tiret indique que la taille la plus proche est hors de l’échelle indiquée.",
   "copy": "Copier les tailles",
   "copied": "Copié",
-  "failed": "Échec de la copie"
+  "failed": "Échec de la copie",
+  "circumferenceHint": "Enroulez une fine bande de papier autour du doigt sans serrer. Mesurez la longueur jusqu’au point de chevauchement."
 }

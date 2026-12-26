@@ -10,7 +10,7 @@ O tamanho US 7 tem um diâmetro interior de cerca de 17,32 mm e um perímetro in
 
 ## Como funciona a tabela de tamanhos de anel
 
-O [perímetro de um círculo](../circle-calculator/) é igual ao diâmetro multiplicado por π. Aqui os tamanhos EU usam o perímetro interior em milímetros inteiros, seguindo a [convenção de tamanhos ISO 8653](https://www.iso.org/standard/65408.html). A tabela abrange os tamanhos EU 36 a 78.
+O [perímetro de um círculo](../circle-calculator/) é igual ao diâmetro multiplicado por π. Aqui os tamanhos EU usam o perímetro interior em milímetros inteiros, seguindo a [convenção de tamanhos ISO 8653](https://www.iso.org/standard/65408.html). São aceites como entrada os tamanhos EU 36 a 78.
 
 Para os tamanhos dos EUA e do Canadá de 0 a 16, o diâmetro estimado em milímetros é `11.63 + 0.8128 × US size`. A tabela usa quartos de tamanho. Para o Reino Unido e a Austrália usa intervalos de meia letra de A a Z, com C a 40 mm de perímetro e 1,25 mm por letra inteira.
 
