@@ -4819,6 +4819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Donatı Hesaplayıcı",
+    slug: "rebar-calculator",
+  },
+  {
+    category: "math",
     name: "Tarif Ölçüsü Hesaplama",
     slug: "recipe-scaler",
   },

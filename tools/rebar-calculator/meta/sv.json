@@ -1,0 +1,4 @@
+{
+  "name": "Armeringskalkylator",
+  "description": "Beräkna armering för en rektangulär betongplatta: antal stänger, kaplängder och faktiskt centrumavstånd i varje riktning samt total längd för ett nät."
+}

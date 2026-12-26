@@ -88598,6 +88598,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rebar-calculator",
+    language: "ar",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "de",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "en",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "es",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "fr",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "he",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "hi",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "id",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "it",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "ja",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "ko",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "ms",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "nl",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "no",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "pl",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "pt",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "ru",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "sv",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "th",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "tr",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "vi",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "rebar-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "recipe-scaler",
     language: "ar",
   },

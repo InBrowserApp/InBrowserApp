@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore armature",
+  "description": "Stima l’armatura di una soletta rettangolare in calcestruzzo: numero di barre, lunghezze di taglio e interassi effettivi nelle due direzioni, più la lunghezza totale di una maglia."
+}

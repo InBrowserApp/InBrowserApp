@@ -1,0 +1,4 @@
+{
+  "name": "Rebar Calculator",
+  "description": "Estimate rebar for a rectangular concrete slab. Get the bar count, cut lengths and actual spacing in each direction, plus total length for one grid."
+}

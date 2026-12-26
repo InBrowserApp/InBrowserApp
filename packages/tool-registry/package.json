@@ -970,6 +970,7 @@
     "@tool/rc-time-constant-calculator": "workspace:*",
     "@tool/reaction-time-test": "workspace:*",
     "@tool/reading-speed-test": "workspace:*",
+    "@tool/rebar-calculator": "workspace:*",
     "@tool/recipe-scaler": "workspace:*",
     "@tool/refinance-calculator": "workspace:*",
     "@tool/refresh-rate-test": "workspace:*",

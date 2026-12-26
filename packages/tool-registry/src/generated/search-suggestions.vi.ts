@@ -4819,6 +4819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Công cụ tính cốt thép",
+    slug: "rebar-calculator",
+  },
+  {
+    category: "math",
     name: "Điều chỉnh khẩu phần theo công thức",
     slug: "recipe-scaler",
   },

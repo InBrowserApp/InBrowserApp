@@ -4819,6 +4819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון ברזל זיון",
+    slug: "rebar-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון כמויות למתכון",
     slug: "recipe-scaler",
   },

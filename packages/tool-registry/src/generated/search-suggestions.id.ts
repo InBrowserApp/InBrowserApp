@@ -4819,6 +4819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Besi Beton",
+    slug: "rebar-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Takaran Resep",
     slug: "recipe-scaler",
   },
