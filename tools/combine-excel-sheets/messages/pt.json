@@ -31,7 +31,7 @@
   "missing": "Algumas fórmulas não têm um resultado salvo. Recalcule e salve o arquivo no Excel.",
   "need": "Selecione pelo menos duas planilhas disponíveis. Se necessário, atualize e reabra a pasta de trabalho.",
   "preview": "Primeira linha de dados de cada planilha selecionada",
-  "limit": "A tabela combinada é grande demais. Selecione menos planilhas ou colunas.",
+  "limit": "A tabela combinada é grande demais. Selecione menos planilhas.",
   "formats": "Mais de 332 formatos de número. Simplifique a formatação no Excel.",
   "note": "As planilhas ocultas são ignoradas. As linhas e colunas ocultas são incluídas. Apenas os valores salvos e os formatos de número são copiados."
 }

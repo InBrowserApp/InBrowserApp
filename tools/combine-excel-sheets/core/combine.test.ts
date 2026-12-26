@@ -143,3 +143,34 @@ it("handles a blank first sample and refuses cells beyond Excel's row limit", ()
   expect(() => load(zipSync(parts))).toThrow("unsupported")
   expect(() => load(new Uint8Array([1, 2, 3]))).toThrow("invalid")
 })
+
+it("previews 1904 dates correctly and preserves native errors and escaped literal text", async () => {
+  const source = sheet([
+    ["Date", "Error", "_x005F_x0041_", "A"],
+    [44200, 0, "_x005F_x0041_", "A"],
+  ])
+  source.A2.z = "yyyy-mm-dd"
+  source.B2 = { t: "e", v: 7, f: "1/0" }
+  const data = load(workbook({ Jan: source, Feb: source }))
+  const sample = data.tables[0]!.info.sample
+  expect(sample.get("Date")).toBe("2025-01-05")
+  expect(sample.get("Error")).toBe("#DIV/0!")
+  expect(sample.get("_x0041_")).toBe("_x0041_")
+  const result = combine(data, ["Jan", "Feb"], false)
+  if (!result.blob) throw new Error(result.error)
+  const tab = read(await result.blob.arrayBuffer(), { type: "array" }).Sheets
+    .Combined!
+  expect(tab.B2).toMatchObject({ t: "e", v: 7 })
+  expect(tab.C1.v).toBe("_x0041_")
+  expect(tab.C2.v).toBe("_x0041_")
+  expect(tab.D1.v).toBe("A")
+})
+
+it("bounds repeated inline text even when the original shares one string", () => {
+  const table = sheet([["ID"], ["x"]])
+  const data = load(workbook({ First: table, Second: table }))
+  const row = data.tables[0]!.data[0]!
+  row.get(0)!.v = "x".repeat(30000)
+  data.tables[0]!.data = Array(600).fill(row)
+  expect(combine(data, ["First", "Second"], false)).toEqual({ error: "limit" })
+})

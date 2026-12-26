@@ -31,7 +31,7 @@
   "missing": "Sommige formules hebben geen opgeslagen resultaat. Bereken opnieuw en sla het bestand op in Excel.",
   "need": "Selecteer minstens twee beschikbare bladen. Werk de werkmap zo nodig bij en open deze opnieuw.",
   "preview": "Eerste gegevensrij van elk geselecteerd blad",
-  "limit": "De gecombineerde tabel is te groot. Selecteer minder bladen of kolommen.",
+  "limit": "De gecombineerde tabel is te groot. Selecteer minder bladen.",
   "formats": "Meer dan 332 getalnotaties. Vereenvoudig de opmaak in Excel.",
   "note": "Verborgen bladen worden overgeslagen. Verborgen rijen en kolommen worden opgenomen. Alleen opgeslagen waarden en getalnotaties worden gekopieerd."
 }

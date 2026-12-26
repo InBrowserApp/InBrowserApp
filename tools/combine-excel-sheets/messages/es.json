@@ -31,7 +31,7 @@
   "missing": "Algunas fórmulas no tienen un resultado guardado. Vuelve a calcular y guardar el archivo en Excel.",
   "need": "Selecciona al menos dos hojas disponibles. Si es necesario, actualiza el libro y vuelve a abrirlo.",
   "preview": "Primera fila de datos de cada hoja seleccionada",
-  "limit": "La tabla combinada es demasiado grande. Selecciona menos hojas o columnas.",
+  "limit": "La tabla combinada es demasiado grande. Selecciona menos hojas.",
   "formats": "Más de 332 formatos de número. Simplifica el formato en Excel.",
   "note": "Se omiten las hojas ocultas. Se incluyen las filas y columnas ocultas. Solo se copian los valores guardados y los formatos de número."
 }

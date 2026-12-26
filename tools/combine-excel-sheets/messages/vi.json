@@ -31,7 +31,7 @@
   "missing": "Một số công thức không có kết quả đã lưu. Hãy tính toán lại và lưu trong Excel.",
   "need": "Chọn ít nhất hai trang tính khả dụng. Nếu cần, hãy cập nhật và mở lại sổ làm việc.",
   "preview": "Hàng dữ liệu đầu tiên của mỗi trang tính đã chọn",
-  "limit": "Bảng đã gộp quá lớn. Hãy chọn ít trang tính hoặc cột hơn.",
+  "limit": "Bảng đã gộp quá lớn. Hãy chọn ít trang tính hơn.",
   "formats": "Có hơn 332 định dạng số. Hãy đơn giản hóa định dạng trong Excel.",
   "note": "Bỏ qua trang tính ẩn. Các hàng và cột ẩn vẫn được bao gồm. Chỉ sao chép giá trị đã lưu và định dạng số."
 }

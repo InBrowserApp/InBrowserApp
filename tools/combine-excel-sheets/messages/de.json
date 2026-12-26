@@ -31,7 +31,7 @@
   "missing": "Für einige Formeln fehlt ein gespeichertes Ergebnis. Berechnen und speichern Sie die Datei erneut in Excel.",
   "need": "Wählen Sie mindestens zwei verfügbare Blätter aus. Aktualisieren und öffnen Sie die Arbeitsmappe bei Bedarf erneut.",
   "preview": "Erste Datenzeile jedes ausgewählten Blatts",
-  "limit": "Die zusammengeführte Tabelle ist zu groß. Wählen Sie weniger Blätter oder Spalten aus.",
+  "limit": "Die zusammengeführte Tabelle ist zu groß. Wählen Sie weniger Blätter aus.",
   "formats": "Mehr als 332 Zahlenformate. Vereinfachen Sie die Formatierung in Excel.",
   "note": "Ausgeblendete Blätter werden übersprungen. Ausgeblendete Zeilen und Spalten werden einbezogen. Nur gespeicherte Werte und Zahlenformate werden kopiert."
 }

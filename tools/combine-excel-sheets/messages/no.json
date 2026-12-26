@@ -31,7 +31,7 @@
   "missing": "Noen formler mangler lagret resultat. Beregn og lagre filen på nytt i Excel.",
   "need": "Velg minst to tilgjengelige ark. Oppdater og åpne arbeidsboken på nytt om nødvendig.",
   "preview": "Første datarad fra hvert valgte ark",
-  "limit": "Den kombinerte tabellen er for stor. Velg færre ark eller kolonner.",
+  "limit": "Den kombinerte tabellen er for stor. Velg færre ark.",
   "formats": "Mer enn 332 tallformater. Forenkle formateringen i Excel.",
   "note": "Skjulte ark hoppes over. Skjulte rader og kolonner tas med. Bare lagrede verdier og tallformater kopieres."
 }

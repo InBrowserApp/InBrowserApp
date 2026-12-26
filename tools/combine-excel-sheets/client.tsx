@@ -96,7 +96,7 @@ export default function CombineExcelSheets({
   function download() {
     setError("")
     setBusy(true)
-    worker.current!.postMessage({ names: chosen.map((s) => s.name), source })
+    worker.current!.postMessage({ names: selection, source })
   }
   function choose(names: string[]) {
     setSelection(names)

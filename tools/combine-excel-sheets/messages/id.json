@@ -31,7 +31,7 @@
   "missing": "Beberapa rumus tidak memiliki hasil tersimpan. Hitung ulang dan simpan di Excel.",
   "need": "Pilih setidaknya dua lembar yang tersedia. Jika perlu, perbarui buku kerja dan buka kembali.",
   "preview": "Baris data pertama dari setiap lembar yang dipilih",
-  "limit": "Tabel gabungan terlalu besar. Pilih lebih sedikit lembar atau kolom.",
+  "limit": "Tabel gabungan terlalu besar. Pilih lebih sedikit lembar.",
   "formats": "Lebih dari 332 format angka. Sederhanakan format di Excel.",
   "note": "Lembar tersembunyi dilewati. Baris dan kolom tersembunyi disertakan. Hanya nilai tersimpan dan format angka yang disalin."
 }

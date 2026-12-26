@@ -31,7 +31,7 @@
   "missing": "Niektóre formuły nie mają zapisanego wyniku. Przelicz i zapisz skoroszyt w Excelu.",
   "need": "Wybierz co najmniej dwa dostępne arkusze. W razie potrzeby zmień skoroszyt i otwórz go ponownie.",
   "preview": "Pierwszy wiersz danych z każdego wybranego arkusza",
-  "limit": "Połączona tabela jest zbyt duża. Wybierz mniej arkuszy lub kolumn.",
+  "limit": "Połączona tabela jest zbyt duża. Wybierz mniej arkuszy.",
   "formats": "Ponad 332 formaty liczb. Uprość formatowanie w Excelu.",
   "note": "Ukryte arkusze są pomijane. Ukryte wiersze i kolumny są uwzględniane. Kopiowane są tylko zapisane wartości i formaty liczb."
 }

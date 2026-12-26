@@ -31,7 +31,7 @@
   "missing": "Vissa formler saknar sparade resultat. Beräkna och spara filen på nytt i Excel.",
   "need": "Välj minst två tillgängliga blad. Uppdatera och öppna arbetsboken igen vid behov.",
   "preview": "Första dataraden från varje valt blad",
-  "limit": "Den kombinerade tabellen är för stor. Välj färre blad eller kolumner.",
+  "limit": "Den kombinerade tabellen är för stor. Välj färre blad.",
   "formats": "Fler än 332 talformat. Förenkla formateringen i Excel.",
   "note": "Dolda blad hoppas över. Dolda rader och kolumner inkluderas. Endast sparade värden och talformat kopieras."
 }

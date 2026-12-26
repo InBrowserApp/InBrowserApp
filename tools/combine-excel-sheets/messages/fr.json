@@ -31,7 +31,7 @@
   "missing": "Certaines formules n’ont pas de résultat enregistré. Recalculez et enregistrez le fichier dans Excel.",
   "need": "Sélectionnez au moins deux feuilles disponibles. Si nécessaire, modifiez le classeur et rouvrez-le.",
   "preview": "Première ligne de données de chaque feuille sélectionnée",
-  "limit": "Le tableau combiné est trop volumineux. Sélectionnez moins de feuilles ou de colonnes.",
+  "limit": "Le tableau combiné est trop volumineux. Sélectionnez moins de feuilles.",
   "formats": "Plus de 332 formats numériques. Simplifiez la mise en forme dans Excel.",
   "note": "Les feuilles masquées sont ignorées. Les lignes et colonnes masquées sont incluses. Seuls les valeurs enregistrées et les formats numériques sont copiés."
 }

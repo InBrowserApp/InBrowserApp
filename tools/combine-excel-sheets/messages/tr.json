@@ -31,7 +31,7 @@
   "missing": "Bazı formüllerin kayıtlı sonucu yok. Excel’de yeniden hesaplayıp kaydedin.",
   "need": "En az iki kullanılabilir sayfa seçin. Gerekirse çalışma kitabını düzenleyip yeniden açın.",
   "preview": "Seçilen her sayfanın ilk veri satırı",
-  "limit": "Birleştirilmiş tablo çok büyük. Daha az sayfa veya sütun seçin.",
+  "limit": "Birleştirilmiş tablo çok büyük. Daha az sayfa seçin.",
   "formats": "332’den fazla sayı biçimi var. Excel’de biçimlendirmeyi sadeleştirin.",
   "note": "Gizli sayfalar atlanır. Gizli satır ve sütunlar dahil edilir. Yalnızca kayıtlı değerler ve sayı biçimleri kopyalanır."
 }

@@ -33,9 +33,16 @@ function snapshot(sheet: WorkSheet) {
   }
   return { data, missing }
 }
-export function openWorkbook(bytes: Uint8Array) {
+export function openWorkbook(
+  bytes: Uint8Array,
+  { preserveErrors = false } = {}
+) {
   // A stale worksheet dimension would silently truncate the new workbook.
-  const { book, info } = readXlsx(bytes, { cellStyles: true, nodim: true })
+  const { book, info } = readXlsx(
+    bytes,
+    { cellStyles: true, nodim: true },
+    preserveErrors
+  )
   const sheets = info.sheets.map(({ name, range, hidden }) => {
     const { data, missing } = snapshot(book.Sheets[name]!)
     book.Sheets[name] = data

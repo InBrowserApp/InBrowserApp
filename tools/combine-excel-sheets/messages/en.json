@@ -31,7 +31,7 @@
   "missing": "Some formulas have no saved result. Recalculate and save in Excel.",
   "need": "Select at least two available sheets. If needed, update the workbook and reopen it.",
   "preview": "First data row from each selected sheet",
-  "limit": "The combined table is too large. Select fewer sheets or columns.",
+  "limit": "The combined table is too large. Select fewer sheets.",
   "formats": "More than 332 number formats. Simplify the formatting in Excel.",
   "note": "Hidden sheets are skipped. Hidden rows and columns are included. Only saved values and number formats are copied."
 }

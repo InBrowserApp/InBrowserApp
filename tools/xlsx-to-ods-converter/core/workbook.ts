@@ -16,7 +16,8 @@ const xlsxMime =
 
 export function readXlsx(
   bytes: Uint8Array,
-  options: Pick<ParsingOptions, "cellStyles" | "nodim"> = {}
+  options: Pick<ParsingOptions, "cellStyles" | "nodim"> = {},
+  preserveErrors = false
 ) {
   if (bytes[0] === 0xd0 && bytes[1] === 0xcf) {
     const cfb = CFB.read(bytes, { type: "buffer" })
@@ -168,7 +169,12 @@ export function readXlsx(
     // New Excel errors may have display text without a legacy numeric error
     // code. Preserve that saved text before describe checks for missing caches.
     for (const [address, cell] of Object.entries(sheet))
-      if (!address.startsWith("!") && cell.t === "e" && cell.w !== undefined) {
+      if (
+        !address.startsWith("!") &&
+        cell.t === "e" &&
+        cell.w !== undefined &&
+        (!preserveErrors || cell.v == null)
+      ) {
         cell.t = "s"
         cell.v = cell.w
       }

@@ -31,7 +31,7 @@
   "missing": "Alcune formule non hanno un risultato salvato. Ricalcola e salva il file in Excel.",
   "need": "Seleziona almeno due fogli disponibili. Se necessario, aggiorna e riapri la cartella di lavoro.",
   "preview": "Prima riga di dati di ogni foglio selezionato",
-  "limit": "La tabella unita è troppo grande. Seleziona meno fogli o colonne.",
+  "limit": "La tabella unita è troppo grande. Seleziona meno fogli.",
   "formats": "Oltre 332 formati numerici. Semplifica la formattazione in Excel.",
   "note": "I fogli nascosti vengono ignorati. Le righe e le colonne nascoste sono incluse. Vengono copiati solo i valori salvati e i formati numerici."
 }

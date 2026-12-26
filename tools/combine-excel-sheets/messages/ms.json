@@ -31,7 +31,7 @@
   "missing": "Sesetengah formula tiada hasil yang disimpan. Kira semula dan simpan dalam Excel.",
   "need": "Pilih sekurang-kurangnya dua helaian yang tersedia. Jika perlu, kemas kini buku kerja dan buka semula.",
   "preview": "Baris data pertama daripada setiap helaian yang dipilih",
-  "limit": "Jadual gabungan terlalu besar. Pilih lebih sedikit helaian atau lajur.",
+  "limit": "Jadual gabungan terlalu besar. Pilih lebih sedikit helaian.",
   "formats": "Lebih daripada 332 format nombor. Ringkaskan pemformatan dalam Excel.",
   "note": "Helaian tersembunyi dilangkau. Baris dan lajur tersembunyi disertakan. Hanya nilai tersimpan dan format nombor disalin."
 }
