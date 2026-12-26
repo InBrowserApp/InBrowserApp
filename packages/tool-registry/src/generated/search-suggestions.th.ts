@@ -4594,6 +4594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณงบค่าเช่าที่จ่ายไหว",
+    slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณผลตอบแทนค่าเช่า",
     slug: "rental-yield-calculator",
   },

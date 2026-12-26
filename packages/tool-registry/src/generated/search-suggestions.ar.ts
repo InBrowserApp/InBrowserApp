@@ -4594,6 +4594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة القدرة على دفع الإيجار",
+    slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة العائد الإيجاري",
     slug: "rental-yield-calculator",
   },

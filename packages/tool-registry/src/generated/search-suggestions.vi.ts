@@ -4594,6 +4594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Máy tính khả năng trả tiền thuê nhà",
+    slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
     name: "Máy tính tỷ suất lợi nhuận cho thuê",
     slug: "rental-yield-calculator",
   },

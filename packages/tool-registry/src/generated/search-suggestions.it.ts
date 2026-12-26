@@ -4594,6 +4594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calcolatrice budget affitto",
+    slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
     name: "Calcolatore rendimento da affitto",
     slug: "rental-yield-calculator",
   },

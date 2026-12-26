@@ -4594,6 +4594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון יכולת תשלום שכר דירה",
+    slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון תשואת שכירות",
     slug: "rental-yield-calculator",
   },

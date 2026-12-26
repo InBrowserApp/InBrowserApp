@@ -4594,6 +4594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Mietbudget-Rechner",
+    slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
     name: "Mietrendite-Rechner",
     slug: "rental-yield-calculator",
   },

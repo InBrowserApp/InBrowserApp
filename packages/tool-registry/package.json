@@ -925,6 +925,7 @@
     "@tool/regex-tester-replacer": "workspace:*",
     "@tool/remove-line-breaks": "workspace:*",
     "@tool/remove-pdf-owner-password": "workspace:*",
+    "@tool/rent-affordability-calculator": "workspace:*",
     "@tool/rental-yield-calculator": "workspace:*",
     "@tool/resistor-color-code-calculator": "workspace:*",
     "@tool/resize-pdf-pages": "workspace:*",

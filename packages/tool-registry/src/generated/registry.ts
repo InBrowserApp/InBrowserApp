@@ -122601,6 +122601,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["pdf-protection"],
   },
   {
+    slug: "rent-affordability-calculator",
+    category: "finance",
+    icon: "house",
+    tags: [
+      "rent affordability calculator",
+      "how much rent can I afford",
+      "rental budget",
+      "rent to income ratio",
+      "utilities",
+      "take-home pay",
+      "30% rule",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة القدرة على دفع الإيجار",
+        description:
+          "قدّر الإيجار المناسب بعد المرافق والرسوم وقارن إعلانًا بدخلك ومصروفاتك ومدخراتك الشهرية.",
+      },
+      de: {
+        name: "Mietbudget-Rechner",
+        description:
+          "Schätze die bezahlbare Miete nach Nebenkosten und vergleiche ein Angebot mit Einkommen, Ausgaben und Sparziel.",
+      },
+      en: {
+        name: "Rent Affordability Calculator",
+        description:
+          "Estimate how much rent you can afford after utilities and fees. Compare a listing with your income, monthly expenses and savings goal.",
+      },
+      es: {
+        name: "Calculadora de presupuesto de alquiler",
+        description:
+          "Estima cuánto alquiler puedes pagar después de suministros y gastos. Compara un anuncio con tus ingresos, gastos mensuales y objetivo de ahorro.",
+      },
+      fr: {
+        name: "Calculateur de budget locatif",
+        description:
+          "Estimez le loyer maximal selon vos revenus, vos dépenses et votre épargne. Vérifiez si le loyer et les charges d’une annonce respectent votre budget.",
+      },
+      he: {
+        name: "מחשבון יכולת תשלום שכר דירה",
+        description:
+          "העריכו שכר דירה אפשרי אחרי חשבונות ועמלות והשוו מודעה להכנסה, להוצאות ולחיסכון החודשי.",
+      },
+      hi: {
+        name: "किराया वहन क्षमता कैलकुलेटर",
+        description:
+          "उपयोगिताओं और शुल्क के बाद वहनीय किराए का अनुमान लें और लिस्टिंग की तुलना आय, मासिक खर्च और बचत से करें।",
+      },
+      id: {
+        name: "Kalkulator Kemampuan Sewa",
+        description:
+          "Perkirakan sewa yang terjangkau setelah utilitas dan biaya. Bandingkan iklan dengan pendapatan, pengeluaran bulanan, dan target tabungan.",
+      },
+      it: {
+        name: "Calcolatrice budget affitto",
+        description:
+          "Stima quanto affitto puoi permetterti dopo utenze e spese. Confronta un annuncio con reddito, spese mensili e obiettivo di risparmio.",
+      },
+      ja: {
+        name: "家賃予算計算機",
+        description:
+          "光熱費や諸費用を考慮して無理のない家賃を試算。収入、月々の支出、貯蓄目標と物件の家賃を比較します。",
+      },
+      ko: {
+        name: "월세 부담 가능액 계산기",
+        description:
+          "공과금과 수수료를 고려해 감당 가능한 월세를 추정하고 소득, 월 지출과 저축 목표에 맞춰 매물을 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kemampuan Sewa",
+        description:
+          "Anggarkan sewa mampu dibayar selepas utiliti dan yuran. Bandingkan iklan dengan pendapatan, perbelanjaan bulanan dan sasaran simpanan.",
+      },
+      nl: {
+        name: "Huurbudgetcalculator",
+        description:
+          "Bereken hoeveel huur je per maand kunt betalen na aftrek van vaste lasten en spaargeld. Bekijk of de huurprijs inclusief bijkomende kosten binnen je budget past.",
+      },
+      no: {
+        name: "Husleiebudsjett",
+        description:
+          "Anslå husleie etter strøm og gebyrer, og sammenlign en bolig med inntekt, utgifter og sparemål.",
+      },
+      pl: {
+        name: "Kalkulator budżetu na najem",
+        description:
+          "Oszacuj czynsz po kosztach mediów i opłatach oraz porównaj ofertę z dochodem, wydatkami i celem oszczędnościowym.",
+      },
+      pt: {
+        name: "Calculadora de orçamento de aluguel",
+        description:
+          "Estime quanto aluguel cabe no orçamento após contas e taxas. Compare um anúncio com sua renda, despesas mensais e meta de poupança.",
+      },
+      ru: {
+        name: "Калькулятор бюджета аренды",
+        description:
+          "Оцените доступную аренду после коммунальных услуг и сборов и сравните объявление с доходом, расходами и целью сбережений.",
+      },
+      sv: {
+        name: "Hyresbudgetkalkylator",
+        description:
+          "Uppskatta rimlig hyra efter drift och avgifter och jämför en bostad med inkomst, utgifter och sparmål.",
+      },
+      th: {
+        name: "เครื่องคำนวณงบค่าเช่าที่จ่ายไหว",
+        description:
+          "ประมาณค่าเช่าที่จ่ายไหวหลังหักค่าสาธารณูปโภคและค่าธรรมเนียม เปรียบเทียบประกาศเช่ากับรายได้ ค่าใช้จ่ายรายเดือนและเป้าหมายเงินออม",
+      },
+      tr: {
+        name: "Kira Bütçesi Hesaplayıcı",
+        description:
+          "Fatura ve aidatlardan sonra karşılayabileceğiniz kirayı tahmin edin. İlanı geliriniz, aylık giderleriniz ve birikim hedefinizle karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính khả năng trả tiền thuê nhà",
+        description:
+          "Ước tính tiền thuê có thể trả sau điện nước và phí. So sánh tin thuê với thu nhập, chi tiêu hàng tháng và mục tiêu tiết kiệm.",
+      },
+      "zh-CN": {
+        name: "租金负担能力计算器",
+        description:
+          "根据税前收入、每月到手收入和储蓄目标估算月租上限。扣除另付的水电费等杂费后，看看心仪房源的月租是否超出预算。",
+      },
+      "zh-TW": {
+        name: "租金負擔能力計算機",
+        description:
+          "依稅前收入、每月實領收入與儲蓄目標試算月租上限。扣除另付的水電費等雜費後，確認物件租金是否超出預算。",
+      },
+    },
+    relatedTools: [
+      "monthly-budget-calculator",
+      "prorated-rent-calculator",
+      "debt-to-income-ratio-calculator",
+      "home-affordability-calculator",
+    ],
+  },
+  {
     slug: "rental-yield-calculator",
     category: "finance",
     icon: "building-2",
@@ -284719,6 +284856,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["pdf-protection"],
+  },
+  "rent-affordability-calculator": {
+    slug: "rent-affordability-calculator",
+    category: "finance",
+    icon: "house",
+    tags: [
+      "rent affordability calculator",
+      "how much rent can I afford",
+      "rental budget",
+      "rent to income ratio",
+      "utilities",
+      "take-home pay",
+      "30% rule",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة القدرة على دفع الإيجار",
+        description:
+          "قدّر الإيجار المناسب بعد المرافق والرسوم وقارن إعلانًا بدخلك ومصروفاتك ومدخراتك الشهرية.",
+      },
+      de: {
+        name: "Mietbudget-Rechner",
+        description:
+          "Schätze die bezahlbare Miete nach Nebenkosten und vergleiche ein Angebot mit Einkommen, Ausgaben und Sparziel.",
+      },
+      en: {
+        name: "Rent Affordability Calculator",
+        description:
+          "Estimate how much rent you can afford after utilities and fees. Compare a listing with your income, monthly expenses and savings goal.",
+      },
+      es: {
+        name: "Calculadora de presupuesto de alquiler",
+        description:
+          "Estima cuánto alquiler puedes pagar después de suministros y gastos. Compara un anuncio con tus ingresos, gastos mensuales y objetivo de ahorro.",
+      },
+      fr: {
+        name: "Calculateur de budget locatif",
+        description:
+          "Estimez le loyer maximal selon vos revenus, vos dépenses et votre épargne. Vérifiez si le loyer et les charges d’une annonce respectent votre budget.",
+      },
+      he: {
+        name: "מחשבון יכולת תשלום שכר דירה",
+        description:
+          "העריכו שכר דירה אפשרי אחרי חשבונות ועמלות והשוו מודעה להכנסה, להוצאות ולחיסכון החודשי.",
+      },
+      hi: {
+        name: "किराया वहन क्षमता कैलकुलेटर",
+        description:
+          "उपयोगिताओं और शुल्क के बाद वहनीय किराए का अनुमान लें और लिस्टिंग की तुलना आय, मासिक खर्च और बचत से करें।",
+      },
+      id: {
+        name: "Kalkulator Kemampuan Sewa",
+        description:
+          "Perkirakan sewa yang terjangkau setelah utilitas dan biaya. Bandingkan iklan dengan pendapatan, pengeluaran bulanan, dan target tabungan.",
+      },
+      it: {
+        name: "Calcolatrice budget affitto",
+        description:
+          "Stima quanto affitto puoi permetterti dopo utenze e spese. Confronta un annuncio con reddito, spese mensili e obiettivo di risparmio.",
+      },
+      ja: {
+        name: "家賃予算計算機",
+        description:
+          "光熱費や諸費用を考慮して無理のない家賃を試算。収入、月々の支出、貯蓄目標と物件の家賃を比較します。",
+      },
+      ko: {
+        name: "월세 부담 가능액 계산기",
+        description:
+          "공과금과 수수료를 고려해 감당 가능한 월세를 추정하고 소득, 월 지출과 저축 목표에 맞춰 매물을 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kemampuan Sewa",
+        description:
+          "Anggarkan sewa mampu dibayar selepas utiliti dan yuran. Bandingkan iklan dengan pendapatan, perbelanjaan bulanan dan sasaran simpanan.",
+      },
+      nl: {
+        name: "Huurbudgetcalculator",
+        description:
+          "Bereken hoeveel huur je per maand kunt betalen na aftrek van vaste lasten en spaargeld. Bekijk of de huurprijs inclusief bijkomende kosten binnen je budget past.",
+      },
+      no: {
+        name: "Husleiebudsjett",
+        description:
+          "Anslå husleie etter strøm og gebyrer, og sammenlign en bolig med inntekt, utgifter og sparemål.",
+      },
+      pl: {
+        name: "Kalkulator budżetu na najem",
+        description:
+          "Oszacuj czynsz po kosztach mediów i opłatach oraz porównaj ofertę z dochodem, wydatkami i celem oszczędnościowym.",
+      },
+      pt: {
+        name: "Calculadora de orçamento de aluguel",
+        description:
+          "Estime quanto aluguel cabe no orçamento após contas e taxas. Compare um anúncio com sua renda, despesas mensais e meta de poupança.",
+      },
+      ru: {
+        name: "Калькулятор бюджета аренды",
+        description:
+          "Оцените доступную аренду после коммунальных услуг и сборов и сравните объявление с доходом, расходами и целью сбережений.",
+      },
+      sv: {
+        name: "Hyresbudgetkalkylator",
+        description:
+          "Uppskatta rimlig hyra efter drift och avgifter och jämför en bostad med inkomst, utgifter och sparmål.",
+      },
+      th: {
+        name: "เครื่องคำนวณงบค่าเช่าที่จ่ายไหว",
+        description:
+          "ประมาณค่าเช่าที่จ่ายไหวหลังหักค่าสาธารณูปโภคและค่าธรรมเนียม เปรียบเทียบประกาศเช่ากับรายได้ ค่าใช้จ่ายรายเดือนและเป้าหมายเงินออม",
+      },
+      tr: {
+        name: "Kira Bütçesi Hesaplayıcı",
+        description:
+          "Fatura ve aidatlardan sonra karşılayabileceğiniz kirayı tahmin edin. İlanı geliriniz, aylık giderleriniz ve birikim hedefinizle karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính khả năng trả tiền thuê nhà",
+        description:
+          "Ước tính tiền thuê có thể trả sau điện nước và phí. So sánh tin thuê với thu nhập, chi tiêu hàng tháng và mục tiêu tiết kiệm.",
+      },
+      "zh-CN": {
+        name: "租金负担能力计算器",
+        description:
+          "根据税前收入、每月到手收入和储蓄目标估算月租上限。扣除另付的水电费等杂费后，看看心仪房源的月租是否超出预算。",
+      },
+      "zh-TW": {
+        name: "租金負擔能力計算機",
+        description:
+          "依稅前收入、每月實領收入與儲蓄目標試算月租上限。扣除另付的水電費等雜費後，確認物件租金是否超出預算。",
+      },
+    },
+    relatedTools: [
+      "monthly-budget-calculator",
+      "prorated-rent-calculator",
+      "debt-to-income-ratio-calculator",
+      "home-affordability-calculator",
+    ],
   },
   "rental-yield-calculator": {
     slug: "rental-yield-calculator",

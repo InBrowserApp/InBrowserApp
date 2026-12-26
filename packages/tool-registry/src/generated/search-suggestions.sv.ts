@@ -4594,6 +4594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Hyresbudgetkalkylator",
+    slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkylator för hyresavkastning",
     slug: "rental-yield-calculator",
   },
