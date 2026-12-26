@@ -1,0 +1,22 @@
+{
+  "measurements": "Maße",
+  "unit": "Längeneinheit",
+  "track": "Schienen- oder Stangenbreite",
+  "drop": "Fertige Länge",
+  "width": "Nutzbare Stoffbreite",
+  "fullness": "Faltenfaktor",
+  "allowance": "Zugabe oben und unten",
+  "repeat": "Höhenrapport",
+  "hint": "Ziehe Seitensäume und Nahtzugaben von der Stoffbreite ab. Bei Unistoff bleibt der Rapport leer.",
+  "positive": "Gib eine Länge größer als null ein.",
+  "negative": "Gib null oder eine positive Länge ein.",
+  "minimum": "Der Faltenfaktor muss mindestens 1 betragen.",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "total": "Stoffbedarf insgesamt",
+  "flat": "Breite vor dem Kräuseln",
+  "pieces": "Ganze Stoffbahnen",
+  "cut": "Zuschnittlänge je Bahn",
+  "missing": "Gib Schienenbreite, fertige Länge, Stoffbreite und Faltenfaktor ein.",
+  "note": "Die Menge gilt für eine Schiene, bei einem Paar für beide Vorhänge zusammen. Plane zusätzlich Stoff für Einlaufen und Musteransatz ein."
+}

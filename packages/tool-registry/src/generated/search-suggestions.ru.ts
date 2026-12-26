@@ -1498,6 +1498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "math",
+    name: "Калькулятор ткани для штор",
+    slug: "curtain-fabric-calculator",
+  },
+  {
     category: "finance",
     name: "Калькулятор оттока клиентов",
     slug: "customer-churn-rate-calculator",

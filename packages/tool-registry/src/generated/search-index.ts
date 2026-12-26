@@ -39023,6 +39023,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "curtain-fabric-calculator",
+    category: "math",
+    icon: "scissors",
+    tags: [
+      "curtain fabric calculator",
+      "curtain yardage",
+      "drapery",
+      "curtain fullness",
+      "fabric width",
+      "pattern repeat",
+      "curtain panels",
+      "sewing",
+      "curtain drop",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قماش الستائر",
+        description:
+          "قدّر كمية قماش الستائر بالأمتار والياردات حسب عرض المسار ومعامل الكشكشة والطول النهائي، مع مراعاة تطابق النقش.",
+      },
+      de: {
+        name: "Stoffbedarf für Vorhänge",
+        description:
+          "Berechne den Stoffbedarf in Metern und Yards aus Schienenbreite, Faltenfaktor und fertiger Länge. Erhalte die Anzahl der Bahnen und die Zuschnittlänge mit Musterrapport.",
+      },
+      en: {
+        name: "Curtain Fabric Calculator",
+        description:
+          "Estimate curtain fabric in meters and yards. Enter track width, fullness and finished length to find the number of fabric widths and cut length with pattern matching.",
+      },
+      es: {
+        name: "Calculadora de tela para cortinas",
+        description:
+          "Calcula la tela para cortinas en metros y yardas. Introduce ancho del riel, frunce y largo terminado para obtener anchos de tela y largo de corte con ajuste del estampado.",
+      },
+      fr: {
+        name: "Calcul du métrage de tissu pour rideaux",
+        description:
+          "Estimez le tissu nécessaire en mètres et en yards selon la largeur de tringle, l’ampleur et la hauteur finie. Calculez le nombre de lés et leur longueur avec raccord.",
+      },
+      he: {
+        name: "מחשבון בד לווילונות",
+        description:
+          "הערכת כמות בד לווילונות במטרים וביארדים לפי רוחב המסילה, מקדם הכיווץ והאורך הסופי, כולל התאמת דוגמה.",
+      },
+      hi: {
+        name: "परदे के कपड़े का कैलकुलेटर",
+        description:
+          "ट्रैक की चौड़ाई, चुन्नट और तैयार लंबाई से मीटर और यार्ड में परदे के कपड़े का अनुमान लगाएं, जिसमें पैटर्न मिलान भी शामिल है।",
+      },
+      id: {
+        name: "Kalkulator Kain Gorden",
+        description:
+          "Perkirakan kebutuhan kain gorden dari lebar rel, faktor kerut, dan panjang jadi, termasuk penyesuaian motif.",
+      },
+      it: {
+        name: "Calcolatore tessuto per tende",
+        description:
+          "Stima il tessuto per tende in metri e iarde. Inserisci larghezza del binario, arricciatura e lunghezza finita per trovare numero di teli e lunghezza di taglio con abbinamento del motivo.",
+      },
+      ja: {
+        name: "カーテン生地用尺計算機",
+        description:
+          "レール幅、仕上がり丈、ひだ倍率から必要な生地幅数と用尺を計算。柄合わせにも対応します。",
+      },
+      ko: {
+        name: "커튼 원단 계산기",
+        description:
+          "레일 너비, 주름 배수와 완성 길이로 필요한 원단 폭 수와 재단 길이를 계산하고 무늬 반복을 반영하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kain Langsir",
+        description:
+          "Anggarkan kain langsir daripada lebar rel, faktor kedut dan panjang siap, termasuk padanan corak.",
+      },
+      nl: {
+        name: "Gordijnstofcalculator",
+        description:
+          "Schat gordijnstof in meters en yards. Vul railbreedte, plooifactor en afgewerkte lengte in voor het aantal banen en de kniplengte met patroonafstemming.",
+      },
+      no: {
+        name: "Kalkulator for gardinstoff",
+        description:
+          "Beregn gardinstoff i meter og yard. Oppgi skinnebredde, rynkefaktor og ferdig lengde for å finne antall stoffbredder og klippelengde med mønstertilpasning.",
+      },
+      pl: {
+        name: "Kalkulator tkaniny na zasłony",
+        description:
+          "Oszacuj ilość tkaniny na zasłony w metrach i jardach na podstawie szerokości karnisza, marszczenia i długości gotowej zasłony, z uwzględnieniem wzoru.",
+      },
+      pt: {
+        name: "Calculadora de tecido para cortinas",
+        description:
+          "Estime o tecido para cortinas em metros e jardas. Informe largura do trilho, franzimento e comprimento final para calcular as larguras e o corte com alinhamento da estampa.",
+      },
+      ru: {
+        name: "Калькулятор ткани для штор",
+        description:
+          "Рассчитайте расход ткани для штор в метрах и ярдах по ширине карниза, коэффициенту сборки и готовой длине с учётом раппорта.",
+      },
+      sv: {
+        name: "Kalkylator för gardintyg",
+        description:
+          "Uppskatta gardintyg i meter och yard. Ange skenans bredd, rynkfaktor och färdig längd för att beräkna tygbredder och klipplängd med mönsterpassning.",
+      },
+      th: {
+        name: "เครื่องคำนวณผ้าม่าน",
+        description:
+          "ประมาณปริมาณผ้าม่านจากความกว้างราง อัตราทบ และความยาวสำเร็จ พร้อมเผื่อการต่อรอบลาย",
+      },
+      tr: {
+        name: "Perdelik Kumaş Hesaplayıcı",
+        description:
+          "Korniş genişliği, pile ve bitmiş uzunluktan metre ve yarda cinsinden perde kumaşını desen eşleştirmesiyle hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính vải may rèm",
+        description:
+          "Ước tính lượng vải may rèm từ chiều rộng thanh treo, độ nhún và chiều dài hoàn thiện, có tính khớp họa tiết.",
+      },
+      "zh-CN": {
+        name: "窗帘用布计算器",
+        description:
+          "根据轨道宽度、褶皱倍数、窗帘成品高度和可用布幅，计算所需布幅数、每幅裁剪长度和总用布量。支持直对花，结果同时显示米数和码数。",
+      },
+      "zh-TW": {
+        name: "窗簾布料用量計算機",
+        description:
+          "依軌道寬度、皺褶倍率及完成長度，估算所需布幅數與裁剪長度，並考慮花紋對位。",
+      },
+    },
+  },
+  {
     slug: "customer-churn-rate-calculator",
     category: "finance",
     icon: "users-round",

@@ -1,0 +1,22 @@
+{
+  "measurements": "Mål",
+  "unit": "Lengdeenhet",
+  "track": "Bredde på skinne eller stang",
+  "drop": "Ferdig lengde",
+  "width": "Brukbar stoffbredde",
+  "fullness": "Rynkefaktor",
+  "allowance": "Tillegg for overkant og fald",
+  "repeat": "Loddrett mønsterrapport",
+  "hint": "Bruk bredden som gjenstår etter sidefalder og skjøtesømmer. La rapporten stå tom for ensfarget stoff.",
+  "positive": "Oppgi en lengde større enn null.",
+  "negative": "Oppgi null eller en positiv lengde.",
+  "minimum": "Oppgi en rynkefaktor på minst 1.",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "total": "Total stofflengde",
+  "flat": "Nødvendig flat bredde",
+  "pieces": "Hele stoffbredder som skal klippes",
+  "cut": "Klippelengde per bredde",
+  "missing": "Oppgi skinnebredde, ferdig lengde, stoffbredde og rynkefaktor.",
+  "note": "For én skinne, inkludert begge gardinene i et par. Legg til for krymping og plassering av første motiv."
+}

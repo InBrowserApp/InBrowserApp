@@ -1498,6 +1498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "math",
+    name: "窗帘用布计算器",
+    slug: "curtain-fabric-calculator",
+  },
+  {
     category: "finance",
     name: "客户流失率计算器",
     slug: "customer-churn-rate-calculator",

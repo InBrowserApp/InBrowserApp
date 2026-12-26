@@ -1,0 +1,22 @@
+{
+  "measurements": "Số đo",
+  "unit": "Đơn vị chiều dài",
+  "track": "Chiều rộng thanh hoặc ray",
+  "drop": "Chiều dài hoàn thiện",
+  "width": "Khổ vải sử dụng được",
+  "fullness": "Độ nhún",
+  "allowance": "Phần chừa đầu và gấu",
+  "repeat": "Chu kỳ họa tiết theo chiều dọc",
+  "hint": "Dùng khổ vải sau khi trừ mép gấp và đường nối. Để trống chu kỳ nếu vải trơn.",
+  "positive": "Nhập chiều dài lớn hơn 0.",
+  "negative": "Nhập chiều dài bằng 0 hoặc lớn hơn.",
+  "minimum": "Nhập hệ số độ nhún ít nhất là 1.",
+  "clear": "Xóa",
+  "example": "Dùng ví dụ",
+  "total": "Tổng chiều dài vải",
+  "flat": "Chiều rộng vải trải phẳng cần dùng",
+  "pieces": "Số khổ nguyên cần cắt",
+  "cut": "Chiều dài cắt mỗi khổ",
+  "missing": "Nhập chiều rộng ray, chiều dài hoàn thiện, khổ vải và độ nhún.",
+  "note": "Cho một ray, bao gồm cả hai tấm nếu là rèm đôi. Chừa thêm cho co rút và căn họa tiết đầu tiên."
+}

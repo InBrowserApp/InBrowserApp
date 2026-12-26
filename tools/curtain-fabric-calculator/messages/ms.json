@@ -1,0 +1,22 @@
+{
+  "measurements": "Ukuran",
+  "unit": "Unit panjang",
+  "track": "Lebar rel atau batang",
+  "drop": "Panjang siap",
+  "width": "Lebar kain yang boleh digunakan",
+  "fullness": "Faktor kedut",
+  "allowance": "Elaun bahagian atas dan kelepet bawah",
+  "repeat": "Ulangan corak menegak",
+  "hint": "Gunakan lebar selepas kelepet sisi dan jahitan sambungan. Biarkan ulangan kosong untuk kain polos.",
+  "positive": "Masukkan panjang lebih besar daripada sifar.",
+  "negative": "Masukkan sifar atau panjang positif.",
+  "minimum": "Masukkan faktor kedut sekurang-kurangnya 1.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "total": "Jumlah panjang kain",
+  "flat": "Lebar kain rata diperlukan",
+  "pieces": "Bilangan bidang penuh untuk dipotong",
+  "cut": "Panjang potongan setiap bidang",
+  "missing": "Masukkan lebar rel, panjang siap, lebar kain dan faktor kedut.",
+  "note": "Untuk satu rel, termasuk kedua-dua panel jika berpasangan. Tambah kain untuk pengecutan dan kedudukan motif pertama."
+}

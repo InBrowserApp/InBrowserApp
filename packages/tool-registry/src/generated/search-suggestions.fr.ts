@@ -1498,6 +1498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "math",
+    name: "Calcul du métrage de tissu pour rideaux",
+    slug: "curtain-fabric-calculator",
+  },
+  {
     category: "finance",
     name: "Calculateur de taux d’attrition client",
     slug: "customer-churn-rate-calculator",

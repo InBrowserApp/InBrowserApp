@@ -392,6 +392,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cups-to-grams-converter": () => import("@tool/cups-to-grams-converter/page"),
   "curl-converter": () => import("@tool/curl-converter/page"),
   "current-network-time": () => import("@tool/current-network-time/page"),
+  "curtain-fabric-calculator": () =>
+    import("@tool/curtain-fabric-calculator/page"),
   "customer-churn-rate-calculator": () =>
     import("@tool/customer-churn-rate-calculator/page"),
   "customer-lifetime-value-calculator": () =>

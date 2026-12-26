@@ -27510,6 +27510,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "curtain-fabric-calculator",
+    language: "ar",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "de",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "en",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "es",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "fr",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "he",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "hi",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "id",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "it",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "ja",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "ko",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "ms",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "nl",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "no",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "pl",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "pt",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "ru",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "sv",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "th",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "tr",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "vi",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "curtain-fabric-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "customer-churn-rate-calculator",
     language: "ar",
   },

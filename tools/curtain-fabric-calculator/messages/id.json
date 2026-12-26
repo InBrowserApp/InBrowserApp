@@ -1,0 +1,22 @@
+{
+  "measurements": "Ukuran",
+  "unit": "Satuan panjang",
+  "track": "Lebar rel atau batang",
+  "drop": "Panjang jadi",
+  "width": "Lebar kain yang dapat digunakan",
+  "fullness": "Faktor kerut",
+  "allowance": "Tambahan bagian atas dan kelim bawah",
+  "repeat": "Pengulangan motif vertikal",
+  "hint": "Gunakan lebar setelah dikurangi kelim samping dan sambungan. Kosongkan pengulangan untuk kain polos.",
+  "positive": "Masukkan panjang lebih besar dari nol.",
+  "negative": "Masukkan panjang nol atau positif.",
+  "minimum": "Masukkan faktor kerut minimal 1.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "total": "Total panjang kain",
+  "flat": "Lebar kain datar yang diperlukan",
+  "pieces": "Jumlah lebar utuh yang dipotong",
+  "cut": "Panjang potong per lebar",
+  "missing": "Masukkan lebar rel, panjang jadi, lebar kain, dan faktor kerut.",
+  "note": "Untuk satu rel, termasuk kedua panel jika berpasangan. Tambahkan kain untuk penyusutan dan penempatan motif pertama."
+}
