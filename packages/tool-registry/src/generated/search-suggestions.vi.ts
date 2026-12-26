@@ -3978,6 +3978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "math",
+    name: "Công cụ tính Net Promoter Score (NPS)",
+    slug: "net-promoter-score-calculator",
+  },
+  {
     category: "finance",
     name: "Công cụ tính tài sản ròng",
     slug: "net-worth-calculator",

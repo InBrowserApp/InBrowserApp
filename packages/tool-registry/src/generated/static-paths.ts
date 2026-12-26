@@ -73142,6 +73142,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "net-promoter-score-calculator",
+    language: "ar",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "de",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "en",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "es",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "fr",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "he",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "hi",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "id",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "it",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "ja",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "ko",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "ms",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "nl",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "no",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "pl",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "pt",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "ru",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "sv",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "th",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "tr",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "vi",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "net-promoter-score-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "net-worth-calculator",
     language: "ar",
   },

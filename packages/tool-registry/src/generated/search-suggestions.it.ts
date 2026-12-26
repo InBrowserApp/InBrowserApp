@@ -3978,6 +3978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "math",
+    name: "Calcolatore Net Promoter Score (NPS)",
+    slug: "net-promoter-score-calculator",
+  },
+  {
     category: "finance",
     name: "Calcolatore del patrimonio netto",
     slug: "net-worth-calculator",

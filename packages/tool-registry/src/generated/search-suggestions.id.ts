@@ -3978,6 +3978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Net Promoter Score (NPS)",
+    slug: "net-promoter-score-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator Kekayaan Bersih",
     slug: "net-worth-calculator",

@@ -1,0 +1,20 @@
+{
+  "counts": "Jumlah per kelompok",
+  "ratings": "Tempel nilai",
+  "promoters": "Promotor",
+  "passives": "Pasif",
+  "detractors": "Detraktor",
+  "countsHint": "Masukkan jumlah respons di setiap kelompok. Kolom kosong dihitung sebagai nol.",
+  "ratingsLabel": "Nilai rekomendasi (0–10)",
+  "ratingsHint": "Tempel kolom spreadsheet tanpa judulnya. Pisahkan nilai dengan baris baru, spasi, atau tab.",
+  "invalidCount": "Masukkan bilangan bulat dari 0 hingga {max}.",
+  "invalidRating": "Gunakan hanya bilangan bulat dari 0 hingga 10. Periksa entri ini",
+  "noResponses": "Masukkan setidaknya satu respons.",
+  "score": "Net Promoter Score",
+  "total": "Total respons",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

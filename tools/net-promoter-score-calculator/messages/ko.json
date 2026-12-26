@@ -1,0 +1,20 @@
+{
+  "counts": "그룹별 인원",
+  "ratings": "점수 붙여넣기",
+  "promoters": "추천자",
+  "passives": "중립자",
+  "detractors": "비추천자",
+  "countsHint": "각 그룹의 응답 수를 입력하세요. 빈칸은 0으로 계산합니다.",
+  "ratingsLabel": "추천 점수(0~10)",
+  "ratingsHint": "머리글을 제외한 스프레드시트 열을 붙여 넣으세요. 점수는 줄바꿈, 공백 또는 탭으로 구분하세요.",
+  "invalidCount": "0부터 {max}까지의 정수를 입력하세요.",
+  "invalidRating": "0부터 10까지의 정수만 사용하세요. 다음 항목을 확인하세요",
+  "noResponses": "응답을 하나 이상 입력하세요.",
+  "score": "순추천고객지수",
+  "total": "총 응답 수",
+  "example": "예시 불러오기",
+  "clear": "지우기",
+  "copy": "결과 복사",
+  "copied": "복사됨",
+  "failed": "복사하지 못함"
+}

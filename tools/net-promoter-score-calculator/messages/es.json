@@ -1,0 +1,20 @@
+{
+  "counts": "Recuento por grupo",
+  "ratings": "Pegar puntuaciones",
+  "promoters": "Promotores",
+  "passives": "Pasivos",
+  "detractors": "Detractores",
+  "countsHint": "Introduce el número de respuestas de cada grupo. Los campos vacíos cuentan como cero.",
+  "ratingsLabel": "Puntuaciones de recomendación (0–10)",
+  "ratingsHint": "Pega una columna de una hoja de cálculo sin encabezado. Separa las puntuaciones con saltos de línea, espacios o tabulaciones.",
+  "invalidCount": "Introduce un número entero entre 0 y {max}.",
+  "invalidRating": "Usa solo números enteros entre 0 y 10. Revisa esta entrada",
+  "noResponses": "Introduce al menos una respuesta.",
+  "score": "Net Promoter Score",
+  "total": "Respuestas totales",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

@@ -1,0 +1,20 @@
+{
+  "counts": "Conteggi per gruppo",
+  "ratings": "Incolla valutazioni",
+  "promoters": "Promotori",
+  "passives": "Passivi",
+  "detractors": "Detrattori",
+  "countsHint": "Inserisci il numero di risposte per ogni gruppo. I campi vuoti valgono zero.",
+  "ratingsLabel": "Valutazioni di raccomandazione (0–10)",
+  "ratingsHint": "Incolla una colonna di un foglio di calcolo senza intestazione. Separa le valutazioni con a capo, spazi o tabulazioni.",
+  "invalidCount": "Inserisci un numero intero da 0 a {max}.",
+  "invalidRating": "Usa solo numeri interi da 0 a 10. Controlla questo valore",
+  "noResponses": "Inserisci almeno una risposta.",
+  "score": "Net Promoter Score",
+  "total": "Risposte totali",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

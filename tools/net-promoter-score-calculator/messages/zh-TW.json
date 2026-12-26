@@ -1,0 +1,20 @@
+{
+  "counts": "各組人數",
+  "ratings": "貼上評分",
+  "promoters": "推薦者",
+  "passives": "被動者",
+  "detractors": "批評者",
+  "countsHint": "輸入各組的回覆數。空白欄位以零計算。",
+  "ratingsLabel": "推薦評分（0–10）",
+  "ratingsHint": "貼上不含標題的試算表欄位。以換行、空格或定位字元分隔評分。",
+  "invalidCount": "請輸入 0 到 {max} 之間的整數。",
+  "invalidRating": "只能使用 0 到 10 之間的整數。請檢查此項",
+  "noResponses": "請至少輸入一筆回覆。",
+  "score": "淨推薦分數",
+  "total": "回覆總數",
+  "example": "載入範例",
+  "clear": "清除",
+  "copy": "複製結果",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

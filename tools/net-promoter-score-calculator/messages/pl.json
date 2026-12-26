@@ -1,0 +1,20 @@
+{
+  "counts": "Liczebność grup",
+  "ratings": "Wklej oceny",
+  "promoters": "Promotorzy",
+  "passives": "Neutralni",
+  "detractors": "Krytycy",
+  "countsHint": "Wpisz liczbę odpowiedzi w każdej grupie. Puste pola są liczone jako zero.",
+  "ratingsLabel": "Oceny skłonności do polecenia (0–10)",
+  "ratingsHint": "Wklej kolumnę z arkusza bez nagłówka. Oddziel oceny znakami nowej linii, spacjami lub tabulatorami.",
+  "invalidCount": "Wpisz liczbę całkowitą od 0 do {max}.",
+  "invalidRating": "Użyj tylko liczb całkowitych od 0 do 10. Sprawdź wpis",
+  "noResponses": "Wpisz co najmniej jedną odpowiedź.",
+  "score": "Net Promoter Score",
+  "total": "Liczba odpowiedzi",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

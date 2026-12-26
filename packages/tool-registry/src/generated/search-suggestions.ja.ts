@@ -3978,6 +3978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "math",
+    name: "ネットプロモータースコア（NPS）計算ツール",
+    slug: "net-promoter-score-calculator",
+  },
+  {
     category: "finance",
     name: "純資産計算ツール",
     slug: "net-worth-calculator",

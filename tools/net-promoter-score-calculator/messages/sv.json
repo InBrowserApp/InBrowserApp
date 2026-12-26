@@ -1,0 +1,20 @@
+{
+  "counts": "Antal per grupp",
+  "ratings": "Klistra in betyg",
+  "promoters": "Ambassadörer",
+  "passives": "Passiva",
+  "detractors": "Kritiker",
+  "countsHint": "Ange antalet svar i varje grupp. Tomma fält räknas som noll.",
+  "ratingsLabel": "Rekommendationsbetyg (0–10)",
+  "ratingsHint": "Klistra in en kalkylbladskolumn utan rubrik. Separera betygen med radbrytningar, blanksteg eller tabbar.",
+  "invalidCount": "Ange ett heltal från 0 till {max}.",
+  "invalidRating": "Använd endast heltal från 0 till 10. Kontrollera värdet",
+  "noResponses": "Ange minst ett svar.",
+  "score": "Net Promoter Score",
+  "total": "Totalt antal svar",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}
