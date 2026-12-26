@@ -1,7 +1,7 @@
 {
   "reference": "Valeur de référence",
   "measured": "Valeurs mesurées",
-  "hint": "Saisissez une valeur par ligne, dans la même unité que la valeur de référence.",
+  "hint": "Saisissez une valeur par ligne, dans la même unité que la valeur de référence. Omettez les séparateurs de milliers dans tous les nombres.",
   "example": "Charger l’exemple",
   "clear": "Effacer",
   "absolute": "Erreur absolue",

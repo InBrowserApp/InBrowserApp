@@ -84,3 +84,15 @@ test("bounds a reference before expanding it across a thousand trials", () => {
   )
   expect(calculate("1", readings, "en").kind).toBe("valid")
 })
+
+test("rejects ambiguous grouped references and readings instead of changing their magnitude", () => {
+  expect(calculate("9.998", "10", "de").kind).toBe("invalid")
+  expect(calculate("10", "10\n9.998", "de")).toEqual({ kind: "line", line: 2 })
+  expect(calculate("10", "9,998", "en").kind).toBe("line")
+  const result = calculate("10", "9,998\n9.998e0", "de")
+  if (result.kind !== "valid") throw new Error(result.kind)
+  expect(result.rows.map((row) => row.relative?.toString())).toEqual([
+    "0.0002",
+    "0.0002",
+  ])
+})

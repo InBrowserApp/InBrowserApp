@@ -105,15 +105,14 @@ export default function PercentErrorCalculator({
           className="field-sizing-fixed h-28 resize-y font-mono text-base leading-7"
           onChange={(e) => setReadings(e.target.value)}
         />
-        <p
-          id={id + "hint"}
-          aria-live="polite"
-          className={
-            error ? "text-sm text-destructive" : "text-sm text-muted-foreground"
-          }
-        >
-          {error || m.hint}
-        </p>
+        <div id={id + "hint"} className="grid gap-1 text-sm">
+          {error && (
+            <p role="alert" className="text-destructive">
+              {error}
+            </p>
+          )}
+          <p className="text-muted-foreground">{m.hint}</p>
+        </div>
       </div>
       <div className="grid min-w-0 gap-4 rounded-xl border bg-muted/40 p-4 tabular-nums sm:p-5">
         <div className="flex flex-wrap items-center justify-between gap-2">

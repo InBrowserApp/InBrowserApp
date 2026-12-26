@@ -1,7 +1,7 @@
 {
   "reference": "Valore di riferimento",
   "measured": "Valori misurati",
-  "hint": "Inserisci un valore per riga nella stessa unità di misura del valore di riferimento.",
+  "hint": "Inserisci un valore per riga nella stessa unità di misura del valore di riferimento. Ometti i separatori delle migliaia in tutti i numeri.",
   "example": "Carica esempio",
   "clear": "Cancella",
   "absolute": "Errore assoluto",

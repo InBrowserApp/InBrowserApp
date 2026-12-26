@@ -1,7 +1,7 @@
 {
   "reference": "Wartość odniesienia",
   "measured": "Wartości zmierzone",
-  "hint": "Wpisz po jednej wartości w wierszu, w tej samej jednostce co wartość odniesienia.",
+  "hint": "Wpisz po jednej wartości w wierszu, w tej samej jednostce co wartość odniesienia. Pomiń separatory tysięcy we wszystkich liczbach.",
   "example": "Wczytaj przykład",
   "clear": "Wyczyść",
   "absolute": "Błąd bezwzględny",

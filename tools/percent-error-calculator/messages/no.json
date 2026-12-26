@@ -1,7 +1,7 @@
 {
   "reference": "Referanseverdi",
   "measured": "Måleverdier",
-  "hint": "Skriv én verdi per linje i samme enhet som referanseverdien.",
+  "hint": "Skriv én verdi per linje i samme enhet som referanseverdien. Ikke bruk tusenskilletegn i noen av tallene.",
   "example": "Vis eksempel",
   "clear": "Tøm",
   "absolute": "Absolutt feil",

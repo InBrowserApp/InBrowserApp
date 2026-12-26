@@ -4,7 +4,9 @@ import Decimal from "decimal.js"
 function read(raw: string, lang: string) {
   // A reference can be repeated in up to 1,000 clipboard rows.
   if (raw.trim().length > 1024) return null
-  const parsed = parseDecimalText(raw.replaceAll("−", "-"), lang)
+  const parsed = parseDecimalText(raw.replaceAll("−", "-"), lang, {
+    allowGrouping: false,
+  })
   return parsed.kind === "valid" ? new Decimal(parsed.value) : null
 }
 
