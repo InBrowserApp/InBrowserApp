@@ -1,0 +1,4 @@
+{
+  "name": "Beregn Net Promoter Score (NPS)",
+  "description": "Beregn NPS fra antall per gruppe eller lim inn vurderinger fra 0 til 10. Se poengsummen, totalt antall svar og andelen promotører, passive og kritikere."
+}

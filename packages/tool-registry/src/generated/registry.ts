@@ -105267,6 +105267,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "net-promoter-score-calculator",
+    category: "math",
+    icon: "messages-square",
+    tags: [
+      "NPS calculator",
+      "Net Promoter Score",
+      "customer feedback",
+      "survey ratings",
+      "promoters",
+      "passives",
+      "detractors",
+      "customer loyalty",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة صافي نقاط الترويج (NPS)",
+        description:
+          "احسب NPS من أعداد المجموعات أو الصق تقييمات الاستبيان من 0 إلى 10. اعرض النتيجة وإجمالي الردود ونسب المروجين والمحايدين والمنتقدين.",
+      },
+      de: {
+        name: "Net Promoter Score (NPS) berechnen",
+        description:
+          "NPS aus Gruppenzahlen berechnen oder Umfragebewertungen von 0 bis 10 einfügen. Score, Gesamtzahl und Anteile der Promotoren, Indifferenten und Detraktoren anzeigen.",
+      },
+      en: {
+        name: "Net Promoter Score (NPS) Calculator",
+        description:
+          "Calculate NPS from group counts or paste 0–10 survey ratings. See your score, total responses and the percentage of promoters, passives and detractors.",
+      },
+      es: {
+        name: "Calculadora de Net Promoter Score (NPS)",
+        description:
+          "Calcula el NPS a partir de los recuentos por grupo o pega puntuaciones de encuesta de 0 a 10. Consulta el resultado, las respuestas totales y los porcentajes de promotores, pasivos y detractores.",
+      },
+      fr: {
+        name: "Calculateur de Net Promoter Score (NPS)",
+        description:
+          "Calculez le NPS à partir des effectifs par groupe ou de notes d’enquête de 0 à 10. Consultez le score, le total des réponses et les pourcentages de promoteurs, passifs et détracteurs.",
+      },
+      he: {
+        name: "מחשבון מדד הממליצים (NPS)",
+        description:
+          "חשבו NPS לפי מספר המשיבים בכל קבוצה או הדביקו דירוגי סקר מ־0 עד 10. צפו בציון, במספר התשובות ובאחוז הממליצים, הפסיביים והמשמיצים.",
+      },
+      hi: {
+        name: "नेट प्रमोटर स्कोर (NPS) कैलकुलेटर",
+        description:
+          "समूहों की संख्या से NPS निकालें या सर्वे की 0–10 रेटिंग पेस्ट करें। स्कोर, कुल जवाब और प्रमोटर, पैसिव व डिट्रैक्टर के प्रतिशत देखें।",
+      },
+      id: {
+        name: "Kalkulator Net Promoter Score (NPS)",
+        description:
+          "Hitung NPS dari jumlah per kelompok atau nilai survei 0–10 yang ditempel. Lihat skor, jumlah respons, dan persentase promotor, pasif, serta detraktor.",
+      },
+      it: {
+        name: "Calcolatore Net Promoter Score (NPS)",
+        description:
+          "Calcola il NPS dai conteggi per gruppo o incolla valutazioni da 0 a 10. Visualizza il punteggio, il totale delle risposte e le percentuali di promotori, passivi e detrattori.",
+      },
+      ja: {
+        name: "ネットプロモータースコア（NPS）計算ツール",
+        description:
+          "グループ別人数または貼り付けた0〜10のアンケート回答からNPSを計算。スコア、回答総数、推奨者・中立者・批判者の割合を確認できます。",
+      },
+      ko: {
+        name: "순추천고객지수(NPS) 계산기",
+        description:
+          "그룹별 인원이나 붙여 넣은 0~10점 설문 응답으로 NPS를 계산하고 점수, 총 응답 수, 추천자·중립자·비추천자 비율을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Net Promoter Score (NPS)",
+        description:
+          "Kira NPS daripada bilangan setiap kumpulan atau skor tinjauan 0–10 yang ditampal. Lihat skor, jumlah respons dan peratusan promoter, pasif dan detraktor.",
+      },
+      nl: {
+        name: "Net Promoter Score (NPS) berekenen",
+        description:
+          "Bereken de NPS met aantallen per groep of plak enquêtescores van 0 tot en met 10. Bekijk de score, het totaal en de percentages promotors, passief tevredenen en criticasters.",
+      },
+      no: {
+        name: "Beregn Net Promoter Score (NPS)",
+        description:
+          "Beregn NPS fra antall per gruppe eller lim inn vurderinger fra 0 til 10. Se poengsummen, totalt antall svar og andelen promotører, passive og kritikere.",
+      },
+      pl: {
+        name: "Kalkulator Net Promoter Score (NPS)",
+        description:
+          "Oblicz NPS na podstawie liczebności grup lub wklej ocenę ankietową od 0 do 10. Zobacz wynik, liczbę odpowiedzi oraz odsetek promotorów, neutralnych i krytyków.",
+      },
+      pt: {
+        name: "Calculadora de Net Promoter Score (NPS)",
+        description:
+          "Calcule o NPS pelas contagens dos grupos ou cole notas de pesquisa de 0 a 10. Veja a pontuação, o total de respostas e as porcentagens de promotores, passivos e detratores.",
+      },
+      ru: {
+        name: "Калькулятор индекса лояльности (NPS)",
+        description:
+          "Рассчитайте NPS по числу ответов в группах или вставьте оценки от 0 до 10. Узнайте итоговый балл, число ответов и доли сторонников, нейтралов и критиков.",
+      },
+      sv: {
+        name: "Beräkna Net Promoter Score (NPS)",
+        description:
+          "Beräkna NPS från antal per grupp eller klistra in enkätbetyg från 0 till 10. Se resultatet, totalt antal svar och andelarna ambassadörer, passiva och kritiker.",
+      },
+      th: {
+        name: "เครื่องคำนวณ Net Promoter Score (NPS)",
+        description:
+          "คำนวณ NPS จากจำนวนแต่ละกลุ่มหรือคะแนนสำรวจ 0–10 ที่วาง ดูคะแนน จำนวนคำตอบทั้งหมด และสัดส่วนผู้สนับสนุน ผู้เป็นกลาง และผู้ไม่สนับสนุน",
+      },
+      tr: {
+        name: "Net Tavsiye Skoru (NPS) Hesaplayıcı",
+        description:
+          "Grup sayılarından NPS hesaplayın veya 0–10 arası anket puanlarını yapıştırın. Skoru, toplam yanıtı ve destekleyenlerin, pasiflerin ve eleştirenlerin yüzdesini görün.",
+      },
+      vi: {
+        name: "Công cụ tính Net Promoter Score (NPS)",
+        description:
+          "Tính NPS từ số lượng từng nhóm hoặc điểm khảo sát 0–10 được dán vào. Xem điểm, tổng số phản hồi và tỷ lệ người quảng bá, thụ động và gièm pha.",
+      },
+      "zh-CN": {
+        name: "净推荐值（NPS）计算器",
+        description:
+          "根据各组人数或粘贴的 0–10 调查评分计算 NPS，查看得分、总回复数及推荐者、中立者和贬损者的占比。",
+      },
+      "zh-TW": {
+        name: "淨推薦分數（NPS）計算機",
+        description:
+          "依各組人數或貼上的 0–10 問卷評分計算 NPS，查看分數、回覆總數及推薦者、被動者和批評者的比例。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "survey-sample-size-calculator",
+      "customer-churn-rate-calculator",
+      "csv-random-sampler",
+      "percentage-calculator",
+    ],
+  },
+  {
     slug: "net-worth-calculator",
     category: "finance",
     icon: "scale",
@@ -281056,6 +281195,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "exposure-triangle-practice",
       "time-lapse-calculator",
       "timer",
+    ],
+  },
+  "net-promoter-score-calculator": {
+    slug: "net-promoter-score-calculator",
+    category: "math",
+    icon: "messages-square",
+    tags: [
+      "NPS calculator",
+      "Net Promoter Score",
+      "customer feedback",
+      "survey ratings",
+      "promoters",
+      "passives",
+      "detractors",
+      "customer loyalty",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة صافي نقاط الترويج (NPS)",
+        description:
+          "احسب NPS من أعداد المجموعات أو الصق تقييمات الاستبيان من 0 إلى 10. اعرض النتيجة وإجمالي الردود ونسب المروجين والمحايدين والمنتقدين.",
+      },
+      de: {
+        name: "Net Promoter Score (NPS) berechnen",
+        description:
+          "NPS aus Gruppenzahlen berechnen oder Umfragebewertungen von 0 bis 10 einfügen. Score, Gesamtzahl und Anteile der Promotoren, Indifferenten und Detraktoren anzeigen.",
+      },
+      en: {
+        name: "Net Promoter Score (NPS) Calculator",
+        description:
+          "Calculate NPS from group counts or paste 0–10 survey ratings. See your score, total responses and the percentage of promoters, passives and detractors.",
+      },
+      es: {
+        name: "Calculadora de Net Promoter Score (NPS)",
+        description:
+          "Calcula el NPS a partir de los recuentos por grupo o pega puntuaciones de encuesta de 0 a 10. Consulta el resultado, las respuestas totales y los porcentajes de promotores, pasivos y detractores.",
+      },
+      fr: {
+        name: "Calculateur de Net Promoter Score (NPS)",
+        description:
+          "Calculez le NPS à partir des effectifs par groupe ou de notes d’enquête de 0 à 10. Consultez le score, le total des réponses et les pourcentages de promoteurs, passifs et détracteurs.",
+      },
+      he: {
+        name: "מחשבון מדד הממליצים (NPS)",
+        description:
+          "חשבו NPS לפי מספר המשיבים בכל קבוצה או הדביקו דירוגי סקר מ־0 עד 10. צפו בציון, במספר התשובות ובאחוז הממליצים, הפסיביים והמשמיצים.",
+      },
+      hi: {
+        name: "नेट प्रमोटर स्कोर (NPS) कैलकुलेटर",
+        description:
+          "समूहों की संख्या से NPS निकालें या सर्वे की 0–10 रेटिंग पेस्ट करें। स्कोर, कुल जवाब और प्रमोटर, पैसिव व डिट्रैक्टर के प्रतिशत देखें।",
+      },
+      id: {
+        name: "Kalkulator Net Promoter Score (NPS)",
+        description:
+          "Hitung NPS dari jumlah per kelompok atau nilai survei 0–10 yang ditempel. Lihat skor, jumlah respons, dan persentase promotor, pasif, serta detraktor.",
+      },
+      it: {
+        name: "Calcolatore Net Promoter Score (NPS)",
+        description:
+          "Calcola il NPS dai conteggi per gruppo o incolla valutazioni da 0 a 10. Visualizza il punteggio, il totale delle risposte e le percentuali di promotori, passivi e detrattori.",
+      },
+      ja: {
+        name: "ネットプロモータースコア（NPS）計算ツール",
+        description:
+          "グループ別人数または貼り付けた0〜10のアンケート回答からNPSを計算。スコア、回答総数、推奨者・中立者・批判者の割合を確認できます。",
+      },
+      ko: {
+        name: "순추천고객지수(NPS) 계산기",
+        description:
+          "그룹별 인원이나 붙여 넣은 0~10점 설문 응답으로 NPS를 계산하고 점수, 총 응답 수, 추천자·중립자·비추천자 비율을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Net Promoter Score (NPS)",
+        description:
+          "Kira NPS daripada bilangan setiap kumpulan atau skor tinjauan 0–10 yang ditampal. Lihat skor, jumlah respons dan peratusan promoter, pasif dan detraktor.",
+      },
+      nl: {
+        name: "Net Promoter Score (NPS) berekenen",
+        description:
+          "Bereken de NPS met aantallen per groep of plak enquêtescores van 0 tot en met 10. Bekijk de score, het totaal en de percentages promotors, passief tevredenen en criticasters.",
+      },
+      no: {
+        name: "Beregn Net Promoter Score (NPS)",
+        description:
+          "Beregn NPS fra antall per gruppe eller lim inn vurderinger fra 0 til 10. Se poengsummen, totalt antall svar og andelen promotører, passive og kritikere.",
+      },
+      pl: {
+        name: "Kalkulator Net Promoter Score (NPS)",
+        description:
+          "Oblicz NPS na podstawie liczebności grup lub wklej ocenę ankietową od 0 do 10. Zobacz wynik, liczbę odpowiedzi oraz odsetek promotorów, neutralnych i krytyków.",
+      },
+      pt: {
+        name: "Calculadora de Net Promoter Score (NPS)",
+        description:
+          "Calcule o NPS pelas contagens dos grupos ou cole notas de pesquisa de 0 a 10. Veja a pontuação, o total de respostas e as porcentagens de promotores, passivos e detratores.",
+      },
+      ru: {
+        name: "Калькулятор индекса лояльности (NPS)",
+        description:
+          "Рассчитайте NPS по числу ответов в группах или вставьте оценки от 0 до 10. Узнайте итоговый балл, число ответов и доли сторонников, нейтралов и критиков.",
+      },
+      sv: {
+        name: "Beräkna Net Promoter Score (NPS)",
+        description:
+          "Beräkna NPS från antal per grupp eller klistra in enkätbetyg från 0 till 10. Se resultatet, totalt antal svar och andelarna ambassadörer, passiva och kritiker.",
+      },
+      th: {
+        name: "เครื่องคำนวณ Net Promoter Score (NPS)",
+        description:
+          "คำนวณ NPS จากจำนวนแต่ละกลุ่มหรือคะแนนสำรวจ 0–10 ที่วาง ดูคะแนน จำนวนคำตอบทั้งหมด และสัดส่วนผู้สนับสนุน ผู้เป็นกลาง และผู้ไม่สนับสนุน",
+      },
+      tr: {
+        name: "Net Tavsiye Skoru (NPS) Hesaplayıcı",
+        description:
+          "Grup sayılarından NPS hesaplayın veya 0–10 arası anket puanlarını yapıştırın. Skoru, toplam yanıtı ve destekleyenlerin, pasiflerin ve eleştirenlerin yüzdesini görün.",
+      },
+      vi: {
+        name: "Công cụ tính Net Promoter Score (NPS)",
+        description:
+          "Tính NPS từ số lượng từng nhóm hoặc điểm khảo sát 0–10 được dán vào. Xem điểm, tổng số phản hồi và tỷ lệ người quảng bá, thụ động và gièm pha.",
+      },
+      "zh-CN": {
+        name: "净推荐值（NPS）计算器",
+        description:
+          "根据各组人数或粘贴的 0–10 调查评分计算 NPS，查看得分、总回复数及推荐者、中立者和贬损者的占比。",
+      },
+      "zh-TW": {
+        name: "淨推薦分數（NPS）計算機",
+        description:
+          "依各組人數或貼上的 0–10 問卷評分計算 NPS，查看分數、回覆總數及推薦者、被動者和批評者的比例。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "survey-sample-size-calculator",
+      "customer-churn-rate-calculator",
+      "csv-random-sampler",
+      "percentage-calculator",
     ],
   },
   "net-worth-calculator": {

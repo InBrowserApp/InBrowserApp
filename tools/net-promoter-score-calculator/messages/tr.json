@@ -1,0 +1,20 @@
+{
+  "counts": "Grup sayıları",
+  "ratings": "Puanları yapıştır",
+  "promoters": "Destekleyenler",
+  "passives": "Pasifler",
+  "detractors": "Eleştirenler",
+  "countsHint": "Her gruptaki yanıt sayısını girin. Boş alanlar sıfır sayılır.",
+  "ratingsLabel": "Tavsiye etme olasılığı puanları (0–10)",
+  "ratingsHint": "Elektronik tablodan başlığı olmayan bir sütun yapıştırın. Puanları satır sonu, boşluk veya sekmeyle ayırın.",
+  "invalidCount": "0 ile 999.999.999 arasında bir tam sayı girin.",
+  "invalidRating": "Yalnızca 0 ile 10 arasında tam sayılar kullanın. Şu girdiyi kontrol edin",
+  "noResponses": "En az bir yanıt girin.",
+  "score": "Net Tavsiye Skoru",
+  "total": "Toplam yanıt",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

@@ -1,0 +1,20 @@
+{
+  "counts": "Group counts",
+  "ratings": "Paste ratings",
+  "promoters": "Promoters",
+  "passives": "Passives",
+  "detractors": "Detractors",
+  "countsHint": "Enter the number of responses in each group. Blank fields count as zero.",
+  "ratingsLabel": "Recommendation ratings (0–10)",
+  "ratingsHint": "Paste a spreadsheet column without its header. Separate ratings with line breaks, spaces or tabs.",
+  "invalidCount": "Enter a whole number from 0 to 999,999,999.",
+  "invalidRating": "Use only whole numbers from 0 to 10. Check this entry",
+  "noResponses": "Enter at least one response.",
+  "score": "Net Promoter Score",
+  "total": "Total responses",
+  "example": "Load example",
+  "clear": "Clear",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Couldn’t copy"
+}

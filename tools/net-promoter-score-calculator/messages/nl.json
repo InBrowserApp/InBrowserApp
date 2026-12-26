@@ -1,0 +1,20 @@
+{
+  "counts": "Aantallen per groep",
+  "ratings": "Scores plakken",
+  "promoters": "Promotors",
+  "passives": "Passief tevredenen",
+  "detractors": "Criticasters",
+  "countsHint": "Voer het aantal antwoorden per groep in. Lege velden tellen als nul.",
+  "ratingsLabel": "Aanbevelingsscores (0–10)",
+  "ratingsHint": "Plak een spreadsheetkolom zonder koptekst. Scheid scores met regeleinden, spaties of tabs.",
+  "invalidCount": "Voer een geheel getal van 0 tot en met 999.999.999 in.",
+  "invalidRating": "Gebruik alleen gehele getallen van 0 tot en met 10. Controleer deze invoer",
+  "noResponses": "Voer ten minste één antwoord in.",
+  "score": "Net Promoter Score",
+  "total": "Totaal aantal antwoorden",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

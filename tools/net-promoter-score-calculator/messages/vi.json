@@ -1,0 +1,20 @@
+{
+  "counts": "Số lượng theo nhóm",
+  "ratings": "Dán điểm",
+  "promoters": "Người quảng bá",
+  "passives": "Người thụ động",
+  "detractors": "Người gièm pha",
+  "countsHint": "Nhập số phản hồi trong mỗi nhóm. Ô trống được tính là không.",
+  "ratingsLabel": "Điểm giới thiệu (0–10)",
+  "ratingsHint": "Dán một cột bảng tính không có tiêu đề. Phân tách các điểm bằng xuống dòng, dấu cách hoặc tab.",
+  "invalidCount": "Nhập số nguyên từ 0 đến 999.999.999.",
+  "invalidRating": "Chỉ dùng số nguyên từ 0 đến 10. Kiểm tra mục này",
+  "noResponses": "Nhập ít nhất một phản hồi.",
+  "score": "Net Promoter Score",
+  "total": "Tổng số phản hồi",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

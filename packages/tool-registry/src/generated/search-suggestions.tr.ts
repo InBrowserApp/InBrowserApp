@@ -3938,6 +3938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "math",
+    name: "Net Tavsiye Skoru (NPS) Hesaplayıcı",
+    slug: "net-promoter-score-calculator",
+  },
+  {
     category: "finance",
     name: "Net Varlık Hesaplama",
     slug: "net-worth-calculator",

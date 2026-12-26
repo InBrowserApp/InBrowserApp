@@ -1,0 +1,20 @@
+{
+  "counts": "分组人数",
+  "ratings": "粘贴评分",
+  "promoters": "推荐者",
+  "passives": "中立者",
+  "detractors": "贬损者",
+  "countsHint": "输入各组的回复数。空白字段按零计算。",
+  "ratingsLabel": "推荐评分（0–10）",
+  "ratingsHint": "粘贴不含表头的电子表格列。用换行、空格或制表符分隔评分。",
+  "invalidCount": "请输入 0 到 999,999,999 之间的整数。",
+  "invalidRating": "只能使用 0 到 10 之间的整数。请检查此项",
+  "noResponses": "请至少输入一个回复。",
+  "score": "净推荐值",
+  "total": "回复总数",
+  "example": "加载示例",
+  "clear": "清除",
+  "copy": "复制结果",
+  "copied": "已复制",
+  "failed": "复制失败"
+}

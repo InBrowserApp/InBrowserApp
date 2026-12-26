@@ -1,0 +1,20 @@
+{
+  "counts": "Antall per gruppe",
+  "ratings": "Lim inn vurderinger",
+  "promoters": "Promotører",
+  "passives": "Passive",
+  "detractors": "Kritikere",
+  "countsHint": "Skriv inn antall svar i hver gruppe. Tomme felt teller som null.",
+  "ratingsLabel": "Anbefalingsvurderinger (0–10)",
+  "ratingsHint": "Lim inn en regnearkkolonne uten overskrift. Skill vurderingene med linjeskift, mellomrom eller tabulatorer.",
+  "invalidCount": "Skriv inn et heltall fra 0 til 999 999 999.",
+  "invalidRating": "Bruk bare heltall fra 0 til 10. Kontroller denne verdien",
+  "noResponses": "Skriv inn minst ett svar.",
+  "score": "Net Promoter Score",
+  "total": "Totalt antall svar",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de Net Promoter Score (NPS)",
+  "description": "Calcula el NPS a partir de los recuentos por grupo o pega puntuaciones de encuesta de 0 a 10. Consulta el resultado, las respuestas totales y los porcentajes de promotores, pasivos y detractores."
+}

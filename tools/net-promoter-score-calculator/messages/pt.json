@@ -1,0 +1,20 @@
+{
+  "counts": "Contagem por grupo",
+  "ratings": "Colar notas",
+  "promoters": "Promotores",
+  "passives": "Passivos",
+  "detractors": "Detratores",
+  "countsHint": "Insira o número de respostas em cada grupo. Campos vazios contam como zero.",
+  "ratingsLabel": "Notas de recomendação (0–10)",
+  "ratingsHint": "Cole uma coluna de planilha sem o cabeçalho. Separe as notas por quebras de linha, espaços ou tabulações.",
+  "invalidCount": "Insira um número inteiro de 0 a 999.999.999.",
+  "invalidRating": "Use apenas números inteiros de 0 a 10. Verifique esta entrada",
+  "noResponses": "Insira pelo menos uma resposta.",
+  "score": "Net Promoter Score",
+  "total": "Total de respostas",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar"
+}
