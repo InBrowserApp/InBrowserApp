@@ -155,10 +155,17 @@ it("shows a stored number even if a custom format suppresses it", () => {
 })
 
 it("distinguishes text, surrounding spaces and formatted numbers in the preview", () => {
-  const s = grid([["key"], ["1"], [1], [" "], [1.001], [1.002]])
+  const s = grid([["key"], ["1"], [1], [" "], [1.001], [1.002], ['"1"']])
   s.A5.z = "0.00"
   s.A6.z = "0.00"
   expect(
     group(inspect("Groups", s, 0, false), 0)!.map((g) => g.preview.value)
-  ).toEqual(['"1"', "1", '" "', "1.00 (1.001)", "1.00 (1.002)"])
+  ).toEqual([
+    '"1"',
+    "1",
+    '" "',
+    "1.00 (1.001)",
+    "1.00 (1.002)",
+    JSON.stringify('"1"'),
+  ])
 })

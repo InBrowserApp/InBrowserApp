@@ -102,14 +102,19 @@ export function group(table: Table, column: number) {
       groups.set(key, item)
     }
     item.rows.push(row)
-    item.preview.count++
   }
   // Two formatted cells may look identical. Quote ambiguous text and
   // expose the underlying number when the format hid significant digits.
   for (const { preview, rows } of groups.values()) {
+    preview.count = rows.length
     const { value } = preview
     const cell = rows[0]!.get(column)
-    if (cell?.t === "s" && (value.trim() !== value || labels.get(value)! > 1))
+    if (
+      cell?.t === "s" &&
+      (value.startsWith('"') ||
+        value.trim() !== value ||
+        labels.get(value)! > 1)
+    )
       preview.value = JSON.stringify(value)
     if (cell?.t === "n" && labels.get(value)! > 1 && value !== String(cell.v))
       preview.value = value + " (" + cell.v + ")"
@@ -121,8 +126,9 @@ export function archive(table: Table, groups: Group[]) {
   const files: Record<string, Uint8Array> = {}
   // Bound repeated header cells and expanded shared strings across all files.
   let textBudget = 16 * 1024 * 1024
-  let cellBudget = 2_000_000
   const width = table.info.columns.at(-1)!.index + 1
+  const height = groups.reduce((n, g) => n + g.rows.length + 1, 0)
+  if (height * width > 2_000_000) return
   for (const { preview, rows } of groups) {
     const data: WorkSheet = {
       "!ref": utils.encode_range(
@@ -131,8 +137,6 @@ export function archive(table: Table, groups: Group[]) {
       ),
     }
     for (const [r, row] of [table.rows[0]!, ...rows].entries()) {
-      cellBudget -= width
-      if (cellBudget < 0) return
       for (const [c, cell] of row) {
         const address = utils.encode_cell({ r, c })
         if (typeof cell.v === "string") {
