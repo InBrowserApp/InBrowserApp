@@ -4,7 +4,7 @@
   "length": "部屋の長さ",
   "width": "部屋の幅",
   "height": "壁の高さ",
-  "openings": "ドアと窓",
+  "openings": "ドアと窓の合計面積",
   "ceiling": "天井を含める",
   "sheet": "石膏ボード",
   "sheetWidth": "板の幅",

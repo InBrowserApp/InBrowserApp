@@ -4,7 +4,7 @@
   "length": "Longueur de la pièce",
   "width": "Largeur de la pièce",
   "height": "Hauteur des murs",
-  "openings": "Portes et fenêtres",
+  "openings": "Surface totale des portes et fenêtres",
   "ceiling": "Inclure le plafond",
   "sheet": "Plaque de plâtre",
   "sheetWidth": "Largeur de la plaque",

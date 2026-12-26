@@ -4,7 +4,7 @@
   "length": "Largo de la habitación",
   "width": "Ancho de la habitación",
   "height": "Altura de las paredes",
-  "openings": "Puertas y ventanas",
+  "openings": "Área total de puertas y ventanas",
   "ceiling": "Incluir techo",
   "sheet": "Placa de yeso",
   "sheetWidth": "Ancho de la placa",

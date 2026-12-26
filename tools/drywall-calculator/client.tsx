@@ -5,7 +5,13 @@ import { Checkbox } from "@workspace/ui/components/ui/checkbox"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { blank, sizes, estimate, type Field, type Plan } from "./core/estimate"
+import {
+  blank,
+  sheetSizes,
+  estimate,
+  type Field,
+  type Plan,
+} from "./core/estimate"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
@@ -53,7 +59,12 @@ export default function DrywallCalculator({
             height: (2.5).toLocaleString(lang),
           }
         : { length: "16", width: "12", height: "8" }
-    return { ...blank, ...roomSize, waste: "10", ...sheet(sizes[u][0]) }
+    return {
+      ...blank,
+      ...roomSize,
+      waste: "10",
+      ...sheet(sheetSizes(u, lang)[0]),
+    }
   }
   const [plans, setPlans] = useState(() => ({
     m: example("m"),
@@ -205,7 +216,7 @@ export default function DrywallCalculator({
           aria-label={m.presets}
           className="flex flex-wrap gap-2"
         >
-          {sizes[unit].map((dims) => {
+          {sheetSizes(unit, lang).map((dims) => {
             const option = sheet(dims)
             return (
               <Button

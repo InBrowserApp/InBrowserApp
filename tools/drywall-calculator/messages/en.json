@@ -4,7 +4,7 @@
   "length": "Room length",
   "width": "Room width",
   "height": "Wall height",
-  "openings": "Doors and windows",
+  "openings": "Total door and window area",
   "ceiling": "Include ceiling",
   "sheet": "Drywall sheet",
   "sheetWidth": "Sheet width",

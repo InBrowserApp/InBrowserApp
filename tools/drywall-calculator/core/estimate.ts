@@ -2,18 +2,7 @@
 import { parseDecimalText } from "@workspace/localized-number"
 import { Decimal } from "decimal.js"
 
-export type Field =
-  | "length"
-  | "width"
-  | "height"
-  | "openings"
-  | "area"
-  | "sheetWidth"
-  | "sheetLength"
-  | "waste"
-  | "price"
-export type Plan = Record<Field, string> & { ceiling: boolean }
-export const blank: Plan = {
+export const blank = {
   length: "",
   width: "",
   height: "",
@@ -25,7 +14,15 @@ export const blank: Plan = {
   price: "",
   ceiling: false,
 }
-export const sizes = {
+export type Plan = typeof blank
+export type Field = Exclude<keyof Plan, "ceiling">
+
+const sizes = {
+  japan: [
+    [0.91, 1.82],
+    [0.91, 2.42],
+    [0.91, 2.73],
+  ],
   m: [
     [1.2, 2.4],
     [1.2, 2.5],
@@ -37,6 +34,10 @@ export const sizes = {
     [4, 12],
   ],
 } as const
+
+export function sheetSizes(unit: "m" | "ft", lang: string) {
+  return unit === "m" && lang === "ja" ? sizes.japan : sizes[unit]
+}
 
 type ErrorKey = "invalid" | "positive" | "nonnegative" | "tooLarge"
 

@@ -181,3 +181,18 @@ test("accepts local dimensions and pasted percentages without changing the estim
     "invalid"
   )
 })
+
+test("offers Japanese metric boards without changing imperial sizes", () => {
+  render(<Calculator lang="ja" messages={m} />)
+  edit(m.openings, "2")
+  screen.getByText("29")
+  fireEvent.click(screen.getByRole("checkbox"))
+  edit(m.price, "800")
+  screen.getByText("42")
+  screen.getByText("33,600")
+  click("0.91 × 2.42 m")
+  screen.getByText("32")
+  click("ft")
+  click("4 × 8 ft")
+  screen.getByText("16")
+})
