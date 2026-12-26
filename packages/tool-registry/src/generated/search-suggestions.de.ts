@@ -5224,6 +5224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Positionsgröße für Aktien berechnen",
+    slug: "stock-position-size-calculator",
+  },
+  {
+    category: "finance",
     name: "Aktiengewinnrechner",
     slug: "stock-profit-calculator",
   },

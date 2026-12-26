@@ -5224,6 +5224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Ukuran Posisi Saham",
+    slug: "stock-position-size-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Untung Rugi Saham",
     slug: "stock-profit-calculator",
   },

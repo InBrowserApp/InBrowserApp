@@ -5224,6 +5224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkylator för positionsstorlek i aktier",
+    slug: "stock-position-size-calculator",
+  },
+  {
+    category: "finance",
     name: "Beräkna aktievinst",
     slug: "stock-profit-calculator",
   },

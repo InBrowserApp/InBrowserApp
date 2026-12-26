@@ -1,0 +1,4 @@
+{
+  "name": "Positionsgröße für Aktien berechnen",
+  "description": "Ermitteln Sie, wie viele ganze Aktien zu Ihrem verfügbaren Kapital und Risikolimit passen. Geben Sie Kaufkurs und Stop-Loss-Kurs ein, um Positionswert und geschätzten Verlust beim Stop zu sehen."
+}

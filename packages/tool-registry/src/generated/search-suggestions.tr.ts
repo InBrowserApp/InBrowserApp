@@ -5224,6 +5224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Hisse Senedi Pozisyon Büyüklüğü Hesaplayıcı",
+    slug: "stock-position-size-calculator",
+  },
+  {
+    category: "finance",
     name: "Hisse Senedi Kâr Zarar Hesaplama",
     slug: "stock-profit-calculator",
   },

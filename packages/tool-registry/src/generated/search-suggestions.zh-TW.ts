@@ -5224,6 +5224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "股票部位計算器",
+    slug: "stock-position-size-calculator",
+  },
+  {
+    category: "finance",
     name: "股票損益計算機",
     slug: "stock-profit-calculator",
   },

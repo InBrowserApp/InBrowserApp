@@ -5224,6 +5224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator for posisjonsstørrelse i aksjer",
+    slug: "stock-position-size-calculator",
+  },
+  {
+    category: "finance",
     name: "Aksjegevinstkalkulator",
     slug: "stock-profit-calculator",
   },

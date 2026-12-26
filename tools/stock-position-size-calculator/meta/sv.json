@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för positionsstorlek i aktier",
+  "description": "Beräkna hur många hela aktier som ryms inom ditt tillgängliga kapital och din riskgräns. Ange köpkurs och stop loss-kurs för att se positionsvärdet och den uppskattade förlusten vid stoppen."
+}

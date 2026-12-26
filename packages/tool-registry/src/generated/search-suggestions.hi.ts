@@ -5224,6 +5224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "शेयर पोज़िशन साइज़ कैलकुलेटर",
+    slug: "stock-position-size-calculator",
+  },
+  {
+    category: "finance",
     name: "शेयर लाभ-हानि कैलकुलेटर",
     slug: "stock-profit-calculator",
   },

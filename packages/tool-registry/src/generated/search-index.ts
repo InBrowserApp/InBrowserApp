@@ -135646,6 +135646,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "stock-position-size-calculator",
+    category: "finance",
+    icon: "chart-candlestick",
+    tags: [
+      "stock position size calculator",
+      "position sizing",
+      "share quantity",
+      "risk per trade",
+      "stop loss calculator",
+      "risk per share",
+      "trading capital",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة حجم صفقة الأسهم",
+        description:
+          "احسب عدد الأسهم الكاملة التي تناسب النقد المتاح وحد المخاطرة. أدخل سعر الشراء وسعر وقف الخسارة لمعرفة قيمة الصفقة والخسارة المقدرة عند الوقف.",
+      },
+      de: {
+        name: "Positionsgröße für Aktien berechnen",
+        description:
+          "Ermitteln Sie, wie viele ganze Aktien zu Ihrem verfügbaren Kapital und Risikolimit passen. Geben Sie Kaufkurs und Stop-Loss-Kurs ein, um Positionswert und geschätzten Verlust beim Stop zu sehen.",
+      },
+      en: {
+        name: "Stock Position Size Calculator",
+        description:
+          "Find how many whole shares fit your available cash and risk limit. Enter a buy price and stop-loss price to see the position value and estimated loss at the stop.",
+      },
+      es: {
+        name: "Calculadora de tamaño de posición en acciones",
+        description:
+          "Calcula cuántas acciones enteras permiten tu efectivo disponible y tu límite de riesgo. Introduce el precio de compra y el stop loss para ver el valor de la posición y la pérdida estimada al alcanzar el stop.",
+      },
+      fr: {
+        name: "Calculateur de taille de position en actions",
+        description:
+          "Déterminez combien d’actions entières correspondent à vos liquidités disponibles et à votre limite de risque. Saisissez le prix d’achat et le prix du stop loss pour voir la valeur de la position et la perte estimée au stop.",
+      },
+      he: {
+        name: "מחשבון גודל פוזיציה במניות",
+        description:
+          "חשבו כמה מניות שלמות ניתן לרכוש במסגרת המזומן הזמין ומגבלת הסיכון. הזינו מחיר קנייה ומחיר סטופ לוס כדי לראות את שווי הפוזיציה ואת ההפסד המשוער בסטופ.",
+      },
+      hi: {
+        name: "शेयर पोज़िशन साइज़ कैलकुलेटर",
+        description:
+          "उपलब्ध नकदी और जोखिम सीमा के अनुसार पूरे शेयरों की अधिकतम संख्या जानें। खरीद और स्टॉप-लॉस मूल्य डालकर पोज़िशन का मूल्य और स्टॉप पर अनुमानित नुकसान देखें।",
+      },
+      id: {
+        name: "Kalkulator Ukuran Posisi Saham",
+        description:
+          "Hitung jumlah saham utuh yang sesuai dengan dana tersedia dan batas risiko. Masukkan harga beli dan stop-loss untuk melihat nilai posisi dan perkiraan kerugian pada stop.",
+      },
+      it: {
+        name: "Calcolatore della dimensione della posizione azionaria",
+        description:
+          "Scopri quante azioni intere rientrano nella liquidità disponibile e nel limite di rischio. Inserisci il prezzo di acquisto e lo stop loss per vedere il valore della posizione e la perdita stimata allo stop.",
+      },
+      ja: {
+        name: "株式ポジションサイズ計算機",
+        description:
+          "利用可能な現金とリスク上限から購入できる整数株数を計算します。買値と損切り価格を入力すると、ポジションの金額と損切り時の推定損失がわかります。",
+      },
+      ko: {
+        name: "주식 포지션 크기 계산기",
+        description:
+          "사용 가능한 현금과 위험 한도에 맞는 최대 매수 수량을 계산합니다. 매수가와 손절가를 입력하여 포지션 가치와 손절 시 예상 손실을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Saiz Posisi Saham",
+        description:
+          "Ketahui bilangan saham penuh yang sesuai dengan tunai tersedia dan had risiko anda. Masukkan harga belian dan henti rugi untuk melihat nilai posisi dan anggaran kerugian pada henti rugi.",
+      },
+      nl: {
+        name: "Positiegrootte voor aandelen berekenen",
+        description:
+          "Bereken hoeveel hele aandelen binnen je beschikbare geld en risicolimiet passen. Vul de aankoopprijs en stop-lossprijs in voor de positiewaarde en het geschatte verlies bij de stop.",
+      },
+      no: {
+        name: "Kalkulator for posisjonsstørrelse i aksjer",
+        description:
+          "Finn ut hvor mange hele aksjer som passer innenfor tilgjengelige midler og risikogrensen din. Oppgi kjøpskurs og stop loss-kurs for å se posisjonsverdien og beregnet tap ved stoppen.",
+      },
+      pl: {
+        name: "Kalkulator wielkości pozycji w akcjach",
+        description:
+          "Oblicz, ile całych akcji możesz kupić w ramach dostępnej gotówki i limitu ryzyka. Podaj cenę zakupu i poziom stop loss, aby poznać wartość pozycji i szacowaną stratę przy stop loss.",
+      },
+      pt: {
+        name: "Calculadora de tamanho de posição em ações",
+        description:
+          "Descubra quantas ações inteiras cabem no dinheiro disponível e no limite de risco. Insira o preço de compra e o preço de stop loss para ver o valor da posição e a perda estimada no stop.",
+      },
+      ru: {
+        name: "Калькулятор размера позиции в акциях",
+        description:
+          "Рассчитайте, сколько целых акций можно купить в пределах доступных средств и лимита риска. Укажите цену покупки и стоп-лосса, чтобы узнать стоимость позиции и предполагаемый убыток при стопе.",
+      },
+      sv: {
+        name: "Kalkylator för positionsstorlek i aktier",
+        description:
+          "Beräkna hur många hela aktier som ryms inom ditt tillgängliga kapital och din riskgräns. Ange köpkurs och stop loss-kurs för att se positionsvärdet och den uppskattade förlusten vid stoppen.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดสถานะหุ้น",
+        description:
+          "คำนวณจำนวนหุ้นเต็มที่ซื้อได้ตามเงินสดและวงเงินความเสี่ยง ป้อนราคาซื้อและราคาตัดขาดทุนเพื่อดูมูลค่าสถานะและผลขาดทุนประมาณการ ณ จุดตัดขาดทุน",
+      },
+      tr: {
+        name: "Hisse Senedi Pozisyon Büyüklüğü Hesaplayıcı",
+        description:
+          "Kullanılabilir nakit ve risk limitinize göre kaç tam hisse alabileceğinizi hesaplayın. Pozisyon değerini ve stop seviyesindeki tahmini zararı görmek için alış ve zarar durdur fiyatlarını girin.",
+      },
+      vi: {
+        name: "Công cụ tính khối lượng vị thế cổ phiếu",
+        description:
+          "Tính số cổ phiếu nguyên phù hợp với tiền mặt và giới hạn rủi ro. Nhập giá mua và giá cắt lỗ để xem giá trị vị thế và khoản lỗ ước tính tại mức cắt lỗ.",
+      },
+      "zh-CN": {
+        name: "股票仓位计算器",
+        description:
+          "根据可用资金和风险上限计算最多可以买多少股。输入买入价和止损价，查看仓位价值及按止损价卖出时的预计亏损。",
+      },
+      "zh-TW": {
+        name: "股票部位計算器",
+        description:
+          "依可用資金與風險上限計算最多可買幾股（以一股為單位）。輸入買入價與停損價，查看部位價值和停損時的估計損失。",
+      },
+    },
+  },
+  {
     slug: "stock-profit-calculator",
     category: "finance",
     icon: "chart-candlestick",

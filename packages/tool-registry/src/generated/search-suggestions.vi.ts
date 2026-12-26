@@ -5224,6 +5224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Công cụ tính khối lượng vị thế cổ phiếu",
+    slug: "stock-position-size-calculator",
+  },
+  {
+    category: "finance",
     name: "Công cụ tính lãi lỗ cổ phiếu",
     slug: "stock-profit-calculator",
   },

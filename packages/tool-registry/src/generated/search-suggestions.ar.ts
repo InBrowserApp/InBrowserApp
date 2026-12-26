@@ -5224,6 +5224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة حجم صفقة الأسهم",
+    slug: "stock-position-size-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة أرباح الأسهم",
     slug: "stock-profit-calculator",
   },

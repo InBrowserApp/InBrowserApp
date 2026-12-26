@@ -5224,6 +5224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator wielkości pozycji w akcjach",
+    slug: "stock-position-size-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator zysku z akcji",
     slug: "stock-profit-calculator",
   },
