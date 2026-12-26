@@ -1,0 +1,4 @@
+{
+  "name": "Quilt-Einfassungsrechner",
+  "description": "Berechne die Anzahl der Einfassstreifen und den Stoffbedarf in Yard oder Metern. Berücksichtigt diagonale Nähte, Ecken und das Schließen der Einfassung bei rechteckigen Quilts."
+}

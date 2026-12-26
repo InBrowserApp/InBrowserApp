@@ -5068,6 +5068,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quadratic-equation-solver",
   },
   {
+    category: "math",
+    name: "Calculateur de bandes de finition pour quilt",
+    slug: "quilt-binding-calculator",
+  },
+  {
     category: "image",
     name: "Concepteur de quilts en patchwork",
     slug: "quilt-layout-designer",

@@ -5068,6 +5068,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quadratic-equation-solver",
   },
   {
+    category: "math",
+    name: "حاسبة شريط حافة اللحاف",
+    slug: "quilt-binding-calculator",
+  },
+  {
     category: "image",
     name: "أداة تصميم مخطط لحاف الباتشورك",
     slug: "quilt-layout-designer",

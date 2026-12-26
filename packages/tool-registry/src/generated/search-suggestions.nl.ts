@@ -5068,6 +5068,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quadratic-equation-solver",
   },
   {
+    category: "math",
+    name: "Quiltbiescalculator",
+    slug: "quilt-binding-calculator",
+  },
+  {
     category: "image",
     name: "Quiltindeling ontwerpen",
     slug: "quilt-layout-designer",

@@ -93198,6 +93198,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "quilt-binding-calculator",
+    language: "ar",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "de",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "en",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "es",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "fr",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "he",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "hi",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "id",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "it",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "ja",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "ko",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "ms",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "nl",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "no",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "pl",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "pt",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "ru",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "sv",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "th",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "tr",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "vi",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "quilt-binding-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "quilt-layout-designer",
     language: "ar",
   },

@@ -131866,6 +131866,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "quilt-binding-calculator",
+    category: "math",
+    icon: "scissors",
+    tags: [
+      "quilt binding calculator",
+      "patchwork",
+      "fabric yardage",
+      "binding strips",
+      "width of fabric",
+      "WOF",
+      "diagonal joins",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة شريط حافة اللحاف",
+        description:
+          "احسب عدد أشرطة الحافة وكمية القماش بالياردة أو المتر للحاف مستطيل، مع مراعاة الوصلات القطرية والزوايا ووصل الطرفين.",
+      },
+      de: {
+        name: "Quilt-Einfassungsrechner",
+        description:
+          "Berechne die Anzahl der Einfassstreifen und den Stoffbedarf in Yard oder Metern. Berücksichtigt diagonale Nähte, Ecken und das Schließen der Einfassung bei rechteckigen Quilts.",
+      },
+      en: {
+        name: "Quilt Binding Calculator",
+        description:
+          "Find how many binding strips to cut and how much fabric to buy in yards or meters. Allow for diagonal joins, corners and closing the binding on a rectangular quilt.",
+      },
+      es: {
+        name: "Calculadora de ribete para quilts",
+        description:
+          "Calcula cuántas tiras cortar y cuánta tela comprar en yardas o metros. Tiene en cuenta las uniones diagonales, las esquinas y el cierre del ribete de un quilt rectangular.",
+      },
+      fr: {
+        name: "Calculateur de bandes de finition pour quilt",
+        description:
+          "Calculez le nombre de bandes à couper et le tissu à acheter en yards ou en mètres. Les raccords en diagonale, les coins et la fermeture de la bande de finition sont pris en compte pour un quilt rectangulaire.",
+      },
+      he: {
+        name: "מחשבון סרט גימור לשמיכה",
+        description:
+          "חשבו כמה רצועות גימור לגזור וכמה בד לקנות ביארדים או במטרים, כולל חיבורים אלכסוניים, פינות וחיבור הקצוות בשמיכה מלבנית.",
+      },
+      hi: {
+        name: "क्विल्ट बाइंडिंग कैलकुलेटर",
+        description:
+          "आयताकार क्विल्ट के लिए बाइंडिंग की पट्टियों की संख्या और गज या मीटर में खरीदने वाला कपड़ा जानें। तिरछी जोड़ाई, कोनों और सिरों की फिनिशिंग का अतिरिक्त कपड़ा भी शामिल है।",
+      },
+      id: {
+        name: "Kalkulator Bisban Quilt",
+        description:
+          "Hitung jumlah setrip bisban dan panjang kain yang perlu dibeli dalam yard atau meter untuk quilt persegi panjang, termasuk sambungan diagonal, sudut, dan penyelesaian ujung.",
+      },
+      it: {
+        name: "Calcolatore del bordino di rifinitura per quilt",
+        description:
+          "Calcola quante strisce tagliare e quanta stoffa acquistare in iarde o metri. Considera giunzioni diagonali, angoli e chiusura del bordino di un quilt rettangolare.",
+      },
+      ja: {
+        name: "キルトのバインディング計算",
+        description:
+          "長方形のキルトに必要なバインディングテープの本数と購入する布の長さをヤードまたはメートルで計算します。斜めの継ぎ目や角、端の始末の余分も考慮します。",
+      },
+      ko: {
+        name: "퀼트 바인딩 계산기",
+        description:
+          "직사각형 퀼트에 필요한 바인딩 천 조각 수와 구매할 천의 길이를 야드 또는 미터로 계산합니다. 사선 이음과 모서리, 마무리 여유분을 반영합니다.",
+      },
+      ms: {
+        name: "Kalkulator Jalur Pengemas Kuilt",
+        description:
+          "Kira bilangan jalur pengemas dan panjang kain yang perlu dibeli dalam ela atau meter untuk kuilt segi empat tepat, termasuk sambungan serong, bucu dan kemasan hujung.",
+      },
+      nl: {
+        name: "Quiltbiescalculator",
+        description:
+          "Bereken hoeveel stroken je knipt en hoeveel stof je koopt in yards of meters. Houd rekening met diagonale naden, hoeken en het sluiten van de bies op een rechthoekige quilt.",
+      },
+      no: {
+        name: "Kalkulator for lukkekant til quilt",
+        description:
+          "Beregn hvor mange remser du skal skjære og hvor mye stoff du skal kjøpe i yard eller meter. Kalkulatoren tar hensyn til diagonale skjøter, hjørner og avslutning på en rektangulær quilt.",
+      },
+      pl: {
+        name: "Kalkulator lamówki do quiltu",
+        description:
+          "Oblicz liczbę pasków lamówki i ilość tkaniny w jardach lub metrach, uwzględniając ukośne łączenia, narożniki i połączenie końców prostokątnego quiltu.",
+      },
+      pt: {
+        name: "Calculadora de debrum para quilt",
+        description:
+          "Calcule quantas tiras cortar e quanto tecido comprar em jardas ou metros. Considera emendas diagonais, cantos e o fechamento do debrum de um quilt retangular.",
+      },
+      ru: {
+        name: "Калькулятор окантовки квилта",
+        description:
+          "Рассчитайте число полос и количество ткани в ярдах или метрах с учётом диагональных соединений, углов и соединения концов окантовки прямоугольного квилта.",
+      },
+      sv: {
+        name: "Kalkylator för kantband till quilt",
+        description:
+          "Beräkna hur många remsor du ska skära och hur mycket tyg du ska köpa i yard eller meter. Verktyget räknar med diagonala skarvar, hörn och avslut på en rektangulär quilt.",
+      },
+      th: {
+        name: "เครื่องคำนวณผ้ากุ๊นควิลต์",
+        description:
+          "คำนวณจำนวนแถบผ้ากุ๊นและความยาวผ้าที่ต้องซื้อเป็นหลาหรือเมตรสำหรับควิลต์สี่เหลี่ยมผืนผ้า โดยเผื่อรอยต่อเฉียง มุม และการเก็บปลาย",
+      },
+      tr: {
+        name: "Yorgan Biyesi Hesaplayıcı",
+        description:
+          "Dikdörtgen yorgan için çapraz birleştirme, köşeler ve uçların birleşme payını hesaba katarak kesilecek biye şeritlerini ve yard veya metre cinsinden kumaş miktarını bulun.",
+      },
+      vi: {
+        name: "Công cụ tính viền chăn chần",
+        description:
+          "Tính số dải vải viền và lượng vải cần mua theo yard hoặc mét cho chăn hình chữ nhật, có tính phần nối chéo, góc và nối hai đầu.",
+      },
+      "zh-CN": {
+        name: "拼布被包边计算器",
+        description:
+          "根据矩形拼布被的尺寸计算包边布条数量和购布长度，支持码和米，并计入斜接、转角及收尾余量。",
+      },
+      "zh-TW": {
+        name: "拼布被包邊計算器",
+        description:
+          "依矩形拼布被的尺寸計算包邊布條數量和購布長度，支援碼與公尺，並計入斜接、轉角及收尾餘量。",
+      },
+    },
+  },
+  {
     slug: "quilt-layout-designer",
     category: "image",
     icon: "layout-grid",

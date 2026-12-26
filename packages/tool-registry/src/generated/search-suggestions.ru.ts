@@ -5068,6 +5068,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quadratic-equation-solver",
   },
   {
+    category: "math",
+    name: "Калькулятор окантовки квилта",
+    slug: "quilt-binding-calculator",
+  },
+  {
     category: "image",
     name: "Конструктор раскладки лоскутного одеяла",
     slug: "quilt-layout-designer",

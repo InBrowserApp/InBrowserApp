@@ -5068,6 +5068,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quadratic-equation-solver",
   },
   {
+    category: "math",
+    name: "Kalkulator Bisban Quilt",
+    slug: "quilt-binding-calculator",
+  },
+  {
     category: "image",
     name: "Perancang Tata Letak Selimut Perca",
     slug: "quilt-layout-designer",
