@@ -5723,6 +5723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "Excel nach Spaltenwert aufteilen",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "PDF-Seiten halbieren",
     slug: "split-pdf-pages-in-half",

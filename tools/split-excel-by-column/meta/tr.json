@@ -1,0 +1,4 @@
+{
+  "name": "Excel’i sütun değerine göre böl",
+  "description": "Bir Excel çalışma sayfasını bölgeye, müşteriye veya başka bir sütun değerine göre ayrı XLSX dosyalarına bölün. Satır sayılarını kontrol edip gruplandırılmış dosyaları ZIP olarak indirin."
+}

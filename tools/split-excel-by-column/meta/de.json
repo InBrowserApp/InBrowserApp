@@ -1,0 +1,4 @@
+{
+  "name": "Excel nach Spaltenwert aufteilen",
+  "description": "Ein Excel-Arbeitsblatt nach Region, Kunde oder einem anderen Spaltenwert in einzelne XLSX-Dateien aufteilen. Zeilenzahlen prüfen und die Dateien als ZIP herunterladen."
+}

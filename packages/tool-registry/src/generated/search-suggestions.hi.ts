@@ -5723,6 +5723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "कॉलम मान से Excel विभाजित करें",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "PDF पेज आधे में बाँटें",
     slug: "split-pdf-pages-in-half",

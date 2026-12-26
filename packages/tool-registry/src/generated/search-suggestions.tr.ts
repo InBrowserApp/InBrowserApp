@@ -5723,6 +5723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spf-record-validator",
   },
   {
+    category: "spreadsheet",
+    name: "Excel’i sütun değerine göre böl",
+    slug: "split-excel-by-column",
+  },
+  {
     category: "pdf",
     name: "PDF Sayfalarını İkiye Bölme",
     slug: "split-pdf-pages-in-half",

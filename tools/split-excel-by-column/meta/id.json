@@ -1,0 +1,4 @@
+{
+  "name": "Pisahkan Excel berdasarkan nilai kolom",
+  "description": "Pisahkan satu lembar Excel menjadi beberapa file XLSX berdasarkan wilayah, pelanggan, atau nilai kolom lainnya. Pratinjau jumlah baris dan unduh file kelompok sebagai ZIP."
+}

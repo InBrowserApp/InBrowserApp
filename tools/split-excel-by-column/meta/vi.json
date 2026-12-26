@@ -1,0 +1,4 @@
+{
+  "name": "Tách Excel theo giá trị cột",
+  "description": "Tách một trang tính Excel thành các tệp XLSX theo khu vực, khách hàng hoặc giá trị cột bất kỳ. Xem trước số hàng và tải các tệp nhóm dưới dạng ZIP."
+}
