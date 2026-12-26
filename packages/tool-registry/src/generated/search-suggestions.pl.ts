@@ -2098,6 +2098,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fence-post-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator dawki nawozu NPK",
+    slug: "fertilizer-calculator",
+  },
+  {
     category: "crypto",
     name: "Weryfikator sum kontrolnych plików",
     slug: "file-checksum-verifier",

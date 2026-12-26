@@ -38550,6 +38550,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "fertilizer-calculator",
+    language: "ar",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "de",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "en",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "es",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "fr",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "he",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "hi",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "id",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "it",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "ja",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "ko",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "ms",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "nl",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "no",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "pl",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "pt",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "ru",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "sv",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "th",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "tr",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "vi",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "fertilizer-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "file-checksum-verifier",
     language: "ar",
   },

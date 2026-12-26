@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo della dose di concime",
+  "description": "Calcola quanto concime granulare distribuire in base alla superficie, al titolo NPK e alla dose di nutriente prevista. Verifica gli apporti, i sacchi da acquistare e il residuo."
+}

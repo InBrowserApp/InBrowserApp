@@ -2098,6 +2098,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fence-post-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة كمية السماد المركب NPK",
+    slug: "fertilizer-calculator",
+  },
+  {
     category: "crypto",
     name: "التحقق من المجموع الاختباري للملف",
     slug: "file-checksum-verifier",

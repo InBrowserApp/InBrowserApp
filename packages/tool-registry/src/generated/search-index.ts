@@ -54654,6 +54654,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "fertilizer-calculator",
+    category: "math",
+    icon: "sprout",
+    tags: [
+      "fertilizer calculator",
+      "fertiliser calculator",
+      "lawn fertilizer",
+      "NPK calculator",
+      "nitrogen application rate",
+      "phosphate",
+      "potash",
+      "fertilizer bags",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كمية السماد المركب NPK",
+        description:
+          "احسب كمية السماد الحبيبي حسب المساحة ونسب NPK على العبوة والجرعة المستهدفة للعنصر الغذائي. اعرف كميات العناصر وعدد الأكياس للشراء والوزن المتبقي.",
+      },
+      de: {
+        name: "Düngerrechner",
+        description:
+          "Berechne die Menge an Düngergranulat aus Fläche, NPK-Angaben und gewünschter Nährstoffgabe. Prüfe Nährstoffmengen, benötigte Säcke und Restmenge.",
+      },
+      en: {
+        name: "Fertilizer Calculator",
+        description:
+          "Calculate how much granular fertilizer to apply from the area, NPK label and target nutrient rate. Check nutrient totals, bags to buy and leftover weight.",
+      },
+      es: {
+        name: "Calculadora de dosis de fertilizante",
+        description:
+          "Calcula cuánto fertilizante granulado aplicar según la superficie, la fórmula NPK y la dosis de nutriente deseada. Comprueba los aportes, los sacos y el sobrante.",
+      },
+      fr: {
+        name: "Calcul de la dose d’engrais",
+        description:
+          "Calculez la quantité d’engrais granulé à épandre selon la surface, la formule NPK et l’apport visé. Vérifiez les apports, le nombre de sacs à acheter et le reste.",
+      },
+      he: {
+        name: "מחשבון כמויות דשן NPK",
+        description:
+          "חשבו כמה דשן גרגירי לפזר לפי השטח, אחוזי NPK שעל האריזה ומינון היעד של יסוד ההזנה. בדקו כמה מכל יסוד יתווסף, כמה שקים לקנות וכמה דשן יישאר.",
+      },
+      hi: {
+        name: "एनपीके उर्वरक कैलकुलेटर",
+        description:
+          "क्षेत्रफल, लेबल पर दिए NPK प्रतिशत और पोषक तत्व की तय खुराक से दानेदार उर्वरक की मात्रा निकालें। जानें कितनी बोरियाँ खरीदें और कितना उर्वरक बचेगा।",
+      },
+      id: {
+        name: "Kalkulator Dosis Pupuk NPK",
+        description:
+          "Hitung kebutuhan pupuk butiran dari luas lahan, kadar NPK pada label, dan target unsur hara sekali pemupukan. Cek jumlah hara, berapa kemasan yang perlu dibeli, dan sisa pupuk.",
+      },
+      it: {
+        name: "Calcolo della dose di concime",
+        description:
+          "Calcola quanto concime granulare distribuire in base alla superficie, al titolo NPK e alla dose di nutriente prevista. Verifica gli apporti, i sacchi da acquistare e il residuo.",
+      },
+      ja: {
+        name: "施肥量計算ツール",
+        description:
+          "面積、肥料袋のNPK成分表示、1回分の目標成分量から粒状肥料の必要量を計算。各成分の施用量、購入する袋数、使用後の残量を確認できます。",
+      },
+      ko: {
+        name: "비료 사용량 계산기",
+        description:
+          "시비 면적과 비료 포대의 NPK 함량, 1회 목표 양분량으로 입상 비료 사용량을 계산하세요. 성분별 공급량과 구매할 포대 수, 시비 후 남는 양도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kadar Baja NPK",
+        description:
+          "Kira berat baja berbutir berdasarkan keluasan, kandungan NPK pada label dan sasaran nutrien bagi sekali pembajaan. Semak jumlah nutrien, bilangan beg yang perlu dibeli dan baki baja.",
+      },
+      nl: {
+        name: "Meststof berekenen",
+        description:
+          "Bereken hoeveel mestkorrels je moet strooien op basis van de oppervlakte, de NPK-waarden en de gewenste gift. Bekijk de hoeveelheden voedingsstoffen, het aantal zakken en de rest.",
+      },
+      no: {
+        name: "Gjødselkalkulator",
+        description:
+          "Beregn mengden granulert gjødsel ut fra areal, NPK-innhold oppgitt som N, P₂O₅ og K₂O og ønsket næringsmengde. Se tilførsel, antall sekker og restmengde.",
+      },
+      pl: {
+        name: "Kalkulator dawki nawozu NPK",
+        description:
+          "Oblicz ilość nawozu granulowanego na podstawie powierzchni, składu NPK i dawki składnika. Sprawdź ilości składników, liczbę worków i pozostały zapas.",
+      },
+      pt: {
+        name: "Calculadora de adubação NPK",
+        description:
+          "Calcule quanto adubo granulado aplicar com base na área, na fórmula NPK e na dose desejada do nutriente. Confira os nutrientes fornecidos, os sacos e a sobra.",
+      },
+      ru: {
+        name: "Калькулятор дозы удобрений NPK",
+        description:
+          "Рассчитайте количество гранулированного удобрения по площади, составу NPK и норме внесения элемента питания. Проверьте дозы, число мешков и остаток.",
+      },
+      sv: {
+        name: "Beräkna gödselmängd",
+        description:
+          "Beräkna hur mycket granulerat gödselmedel du behöver utifrån yta, halter av N, P₂O₅ och K₂O och önskad näringsgiva. Se tillförsel, antal säckar och restmängd.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณปุ๋ย NPK",
+        description:
+          "คำนวณน้ำหนักปุ๋ยเม็ดจากพื้นที่ สูตรปุ๋ยบนฉลาก และปริมาณธาตุอาหารที่ต้องการต่อครั้ง ตรวจสอบปริมาณธาตุอาหารแต่ละชนิด จำนวนกระสอบที่ต้องซื้อ และปุ๋ยที่เหลือ",
+      },
+      tr: {
+        name: "NPK gübre miktarı hesaplama",
+        description:
+          "Alan, etiketteki NPK oranları ve hedef besin dozuyla uygulanacak granül gübre miktarını hesaplayın. Besin miktarlarını, çuval sayısını ve artan gübreyi görün.",
+      },
+      vi: {
+        name: "Tính lượng phân bón NPK",
+        description:
+          "Tính lượng phân bón dạng hạt cần dùng theo diện tích, hàm lượng NPK trên bao bì và lượng dinh dưỡng mục tiêu cho một lần bón. Xem lượng từng chất, số bao cần mua và lượng phân còn dư.",
+      },
+      "zh-CN": {
+        name: "施肥量计算器",
+        description:
+          "根据施肥面积、肥料包装上的 NPK 含量和单次目标养分用量，计算颗粒肥用量。查看氮磷钾供应量、需购买的整袋数和施用后的剩余重量。",
+      },
+      "zh-TW": {
+        name: "施肥量計算機",
+        description:
+          "依施肥面積、肥料包裝上的 NPK 含量及單次目標養分量，計算粒狀肥料用量。查看各項養分供應量、應購買的整包數及施用後的剩餘重量。",
+      },
+    },
+  },
+  {
     slug: "file-checksum-verifier",
     category: "crypto",
     icon: "file-check",

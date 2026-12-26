@@ -543,6 +543,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "feet-and-inches-calculator": () =>
     import("@tool/feet-and-inches-calculator/page"),
   "fence-post-calculator": () => import("@tool/fence-post-calculator/page"),
+  "fertilizer-calculator": () => import("@tool/fertilizer-calculator/page"),
   "file-checksum-verifier": () => import("@tool/file-checksum-verifier/page"),
   "file-list-generator": () => import("@tool/file-list-generator/page"),
   "file-splitter-joiner": () => import("@tool/file-splitter-joiner/page"),
