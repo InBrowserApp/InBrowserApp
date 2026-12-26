@@ -45939,7 +45939,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       "zh-TW": {
         name: "Excel 超連結擷取器",
         description:
-          "從 Excel 活頁簿擷取超連結、儲存格位址和連結文字。搜尋 XLSX 或 XLSM 工作表，複製目的網址並將相符連結匯出為 CSV。",
+          "從 Excel 活頁簿擷取超連結、儲存格位址和連結文字。搜尋 XLSX 或 XLSM 工作表，複製連結目的地並將相符連結匯出為 CSV。",
       },
     },
   },
