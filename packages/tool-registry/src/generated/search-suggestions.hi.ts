@@ -1888,6 +1888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ev-charging-time-calculator",
   },
   {
+    category: "finance",
+    name: "EV और पेट्रोल कार के खर्च की तुलना",
+    slug: "ev-vs-gas-cost-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Excel कॉलम अक्षर और नंबर कनवर्टर",
     slug: "excel-column-converter",

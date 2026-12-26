@@ -1888,6 +1888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ev-charging-time-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Kos Kereta Elektrik vs Kereta Petrol",
+    slug: "ev-vs-gas-cost-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Penukar Huruf dan Nombor Lajur Excel",
     slug: "excel-column-converter",

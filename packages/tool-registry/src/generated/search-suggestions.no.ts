@@ -1888,6 +1888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ev-charging-time-calculator",
   },
   {
+    category: "finance",
+    name: "Sammenlign kostnader for elbil og bensinbil",
+    slug: "ev-vs-gas-cost-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Konvertering av Excel-kolonnebokstaver og -numre",
     slug: "excel-column-converter",

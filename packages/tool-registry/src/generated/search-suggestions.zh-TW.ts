@@ -1888,6 +1888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ev-charging-time-calculator",
   },
   {
+    category: "finance",
+    name: "電動車與汽油車費用比較計算機",
+    slug: "ev-vs-gas-cost-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Excel 欄字母與欄號轉換器",
     slug: "excel-column-converter",

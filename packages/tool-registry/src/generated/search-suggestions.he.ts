@@ -1888,6 +1888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ev-charging-time-calculator",
   },
   {
+    category: "finance",
+    name: "מחשבון עלויות טעינה לעומת בנזין",
+    slug: "ev-vs-gas-cost-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "ממיר אותיות ומספרי עמודות ב-Excel",
     slug: "excel-column-converter",

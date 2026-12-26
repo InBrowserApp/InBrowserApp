@@ -1888,6 +1888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ev-charging-time-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Biaya Mobil Listrik vs Mobil Bensin",
+    slug: "ev-vs-gas-cost-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Konverter Huruf dan Nomor Kolom Excel",
     slug: "excel-column-converter",

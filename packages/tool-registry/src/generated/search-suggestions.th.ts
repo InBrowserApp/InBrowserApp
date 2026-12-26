@@ -1888,6 +1888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ev-charging-time-calculator",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณค่าไฟรถ EV เทียบกับค่าน้ำมัน",
+    slug: "ev-vs-gas-cost-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "ตัวแปลงตัวอักษรและหมายเลขคอลัมน์ Excel",
     slug: "excel-column-converter",

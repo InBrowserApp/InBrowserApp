@@ -34686,6 +34686,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "ar",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "de",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "en",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "es",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "fr",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "he",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "hi",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "id",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "it",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "ja",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "ko",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "ms",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "nl",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "no",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "pl",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "pt",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "ru",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "sv",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "th",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "tr",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "vi",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "ev-vs-gas-cost-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "excel-column-converter",
     language: "ar",
   },
