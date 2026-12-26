@@ -1,0 +1,21 @@
+{
+  "swatch": "Sampel gauge",
+  "hint": "Gunakan unit yang sama, contohnya cm atau inci. Lebar dan panjang boleh dikira secara berasingan.",
+  "stitches": "Bilangan mata yang dikira",
+  "width": "Lebar yang diukur",
+  "rows": "Bilangan baris yang dikira",
+  "height": "Panjang yang diukur",
+  "target": "Saiz projek",
+  "goalWidth": "Lebar yang dikehendaki",
+  "goalHeight": "Panjang yang dikehendaki",
+  "repeat": "Bilangan mata bagi setiap ulangan corak (pilihan)",
+  "repeatHint": "Jika corak berulang setiap 4 mata, masukkan 4. Biarkan kosong jika bilangan mata tidak terhad.",
+  "castOn": "Bilangan mata",
+  "rowCount": "Bilangan baris",
+  "actualWidth": "Anggaran lebar",
+  "actualHeight": "Anggaran panjang",
+  "positive": "Masukkan nombor lebih besar daripada sifar.",
+  "whole": "Masukkan nombor bulat positif.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh"
+}

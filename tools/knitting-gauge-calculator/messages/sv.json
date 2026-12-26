@@ -1,0 +1,21 @@
+{
+  "swatch": "Stick- eller virkprov",
+  "hint": "Använd samma enhet överallt, till exempel cm eller tum. Du kan beräkna bredd och längd var för sig.",
+  "stitches": "Räknade maskor",
+  "width": "Uppmätt bredd",
+  "rows": "Räknade varv",
+  "height": "Uppmätt längd",
+  "target": "Projektets storlek",
+  "goalWidth": "Önskad bredd",
+  "goalHeight": "Önskad längd",
+  "repeat": "Maskmultipel (valfritt)",
+  "repeatHint": "För en rapport på 4 maskor, ange 4. Lämna tomt för valfritt maskantal.",
+  "castOn": "Antal maskor",
+  "rowCount": "Antal varv",
+  "actualWidth": "Uppskattad bredd",
+  "actualHeight": "Uppskattad längd",
+  "positive": "Ange ett tal större än noll.",
+  "whole": "Ange ett positivt heltal.",
+  "clear": "Rensa",
+  "example": "Ladda exempel"
+}

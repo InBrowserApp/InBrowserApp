@@ -86114,6 +86114,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["craft-pattern-design"],
   },
   {
+    slug: "knitting-gauge-calculator",
+    category: "math",
+    icon: "ruler",
+    tags: [
+      "knitting gauge calculator",
+      "crochet gauge",
+      "stitch calculator",
+      "cast on",
+      "rows",
+      "gauge swatch",
+      "tension square",
+      "pattern repeat",
+      "blanket sizing",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كثافة التريكو والكروشيه",
+        description:
+          "احسب عدد الغرز والصفوف من عينة القياس والمقاس المطلوب، واضبط العدد حسب تكرار النقشة واعرف الأبعاد التقديرية.",
+      },
+      de: {
+        name: "Maschenrechner zum Stricken und Häkeln",
+        description:
+          "Berechne Maschen und Reihen aus deiner Maschenprobe und den Wunschmaßen. Berücksichtige den Musterrapport und prüfe die Maße nach dem Runden.",
+      },
+      en: {
+        name: "Knitting & Crochet Gauge Calculator",
+        description:
+          "Calculate how many stitches and rows you need from your gauge swatch and target size. Match a stitch repeat and see the width and length after rounding.",
+      },
+      es: {
+        name: "Calculadora de muestra para punto y ganchillo",
+        description:
+          "Calcula los puntos y vueltas necesarios a partir de tu muestra y el tamaño deseado. Ajusta a una repetición del patrón y consulta el ancho y el largo tras el redondeo.",
+      },
+      fr: {
+        name: "Calculateur de mailles et de rangs pour le tricot et le crochet",
+        description:
+          "Calculez le nombre de mailles et de rangs à partir de votre échantillon et des dimensions souhaitées. Vérifiez les dimensions obtenues après arrondi au multiple du motif.",
+      },
+      he: {
+        name: "מחשבון צפיפות סריגה בשתי מסרגות ובמסרגה אחת",
+        description:
+          "חשבו את מספר העיניים והשורות לפי דוגמית הסריגה והמידות הרצויות. התאימו את מספר העיניים לחזרת הדוגמה ובדקו את המידות המשוערות.",
+      },
+      hi: {
+        name: "बुनाई और क्रोशिया गेज कैलकुलेटर",
+        description:
+          "नमूने और वांछित आकार से फंदों और पंक्तियों की संख्या निकालें। डिज़ाइन की दोहराई के अनुसार संख्या चुनें और राउंड करने के बाद चौड़ाई और लंबाई देखें।",
+      },
+      id: {
+        name: "Kalkulator Gauge Rajut dan Crochet",
+        description:
+          "Hitung jumlah tusuk dan baris dari sampel gauge dan ukuran yang diinginkan. Sesuaikan dengan pengulangan motif dan lihat perkiraan ukurannya.",
+      },
+      it: {
+        name: "Calcolatore del campione per maglia e uncinetto",
+        description:
+          "Calcola quante maglie e quanti ferri o righe servono dal campione e dalla dimensione desiderata. Adatta alla ripetizione del motivo e verifica larghezza e lunghezza dopo l’arrotondamento.",
+      },
+      ja: {
+        name: "編み物のゲージ計算機",
+        description:
+          "ゲージと仕上がり寸法から、棒針編み・かぎ針編みに必要な目数と段数を計算。模様の繰り返しに合わせた仕上がり寸法も確認できます。",
+      },
+      ko: {
+        name: "뜨개질 게이지 계산기",
+        description:
+          "게이지와 완성 치수를 입력해 대바늘·코바늘 뜨개에 필요한 코수와 단수를 계산하세요. 무늬 반복에 맞춘 예상 치수도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Gauge Kait dan Crochet",
+        description:
+          "Kira bilangan mata dan baris daripada sampel gauge dan saiz yang dikehendaki. Sesuaikan dengan ulangan corak dan lihat anggaran saiz.",
+      },
+      nl: {
+        name: "Stekenverhouding berekenen voor breien en haken",
+        description:
+          "Bereken het aantal steken en toeren uit je proeflapje en gewenste afmeting. Houd rekening met een patroonherhaling en bekijk de breedte en lengte na afronding.",
+      },
+      no: {
+        name: "Kalkulator for strikke- og heklefasthet",
+        description:
+          "Beregn antall masker og pinner eller rader fra prøvelapp og ønsket størrelse. Tilpass en mønsterrapport og se bredde og lengde etter avrunding.",
+      },
+      pl: {
+        name: "Kalkulator próbki na druty i szydełko",
+        description:
+          "Oblicz liczbę oczek i rzędów na podstawie próbki i docelowego rozmiaru. Dopasuj liczbę oczek do raportu wzoru i sprawdź wymiary po zaokrągleniu.",
+      },
+      pt: {
+        name: "Calculadora de amostra para tricô e crochê",
+        description:
+          "Calcule quantos pontos e carreiras são necessários pela amostra e pelo tamanho desejado. Ajuste ao múltiplo do padrão e veja largura e comprimento após o arredondamento.",
+      },
+      ru: {
+        name: "Калькулятор плотности вязания спицами и крючком",
+        description:
+          "Рассчитайте число петель и рядов по образцу и желаемому размеру. Учтите раппорт узора и посмотрите ширину и длину после округления.",
+      },
+      sv: {
+        name: "Kalkylator för stick- och virkfasthet",
+        description:
+          "Beräkna antal maskor och varv utifrån provlapp och önskad storlek. Anpassa till en mönsterrapport och se bredd och längd efter avrundning.",
+      },
+      th: {
+        name: "เครื่องคำนวณเกจถักนิตติ้งและโครเชต์",
+        description:
+          "คำนวณจำนวนห่วงและแถวจากชิ้นตัวอย่างและขนาดที่ต้องการ พร้อมปรับตามจำนวนห่วงในลายซ้ำและดูขนาดโดยประมาณ",
+      },
+      tr: {
+        name: "Şiş ve tığ işi örgü ölçüsü hesaplayıcı",
+        description:
+          "Ölçü örneği ve hedef boyuttan gereken ilmek ve sıra sayısını hesaplayın. Desen tekrarına uyarlayın ve yuvarlama sonrası genişlik ve uzunluğu görün.",
+      },
+      vi: {
+        name: "Công cụ tính mật độ đan và móc",
+        description:
+          "Tính số mũi và số hàng từ mẫu thử và kích thước mong muốn. Điều chỉnh theo số mũi lặp lại của hoa văn và xem kích thước ước tính.",
+      },
+      "zh-CN": {
+        name: "棒针与钩针编织密度计算器",
+        description:
+          "根据实测小样和目标尺寸计算所需针数和行数。可按花样的循环针数取整，查看预计成品宽度和长度。",
+      },
+      "zh-TW": {
+        name: "編織密度計算機",
+        description:
+          "輸入棒針或鉤針的編織密度與目標尺寸，計算所需針數、行數，並查看配合花樣循環後的預估尺寸。",
+      },
+    },
+    relatedTools: [
+      "knitting-crochet-chart-maker",
+      "feet-and-inches-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "korean-romanization",
     category: "text",
     icon: "languages",
@@ -257495,6 +257633,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["craft-pattern-design"],
+  },
+  "knitting-gauge-calculator": {
+    slug: "knitting-gauge-calculator",
+    category: "math",
+    icon: "ruler",
+    tags: [
+      "knitting gauge calculator",
+      "crochet gauge",
+      "stitch calculator",
+      "cast on",
+      "rows",
+      "gauge swatch",
+      "tension square",
+      "pattern repeat",
+      "blanket sizing",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كثافة التريكو والكروشيه",
+        description:
+          "احسب عدد الغرز والصفوف من عينة القياس والمقاس المطلوب، واضبط العدد حسب تكرار النقشة واعرف الأبعاد التقديرية.",
+      },
+      de: {
+        name: "Maschenrechner zum Stricken und Häkeln",
+        description:
+          "Berechne Maschen und Reihen aus deiner Maschenprobe und den Wunschmaßen. Berücksichtige den Musterrapport und prüfe die Maße nach dem Runden.",
+      },
+      en: {
+        name: "Knitting & Crochet Gauge Calculator",
+        description:
+          "Calculate how many stitches and rows you need from your gauge swatch and target size. Match a stitch repeat and see the width and length after rounding.",
+      },
+      es: {
+        name: "Calculadora de muestra para punto y ganchillo",
+        description:
+          "Calcula los puntos y vueltas necesarios a partir de tu muestra y el tamaño deseado. Ajusta a una repetición del patrón y consulta el ancho y el largo tras el redondeo.",
+      },
+      fr: {
+        name: "Calculateur de mailles et de rangs pour le tricot et le crochet",
+        description:
+          "Calculez le nombre de mailles et de rangs à partir de votre échantillon et des dimensions souhaitées. Vérifiez les dimensions obtenues après arrondi au multiple du motif.",
+      },
+      he: {
+        name: "מחשבון צפיפות סריגה בשתי מסרגות ובמסרגה אחת",
+        description:
+          "חשבו את מספר העיניים והשורות לפי דוגמית הסריגה והמידות הרצויות. התאימו את מספר העיניים לחזרת הדוגמה ובדקו את המידות המשוערות.",
+      },
+      hi: {
+        name: "बुनाई और क्रोशिया गेज कैलकुलेटर",
+        description:
+          "नमूने और वांछित आकार से फंदों और पंक्तियों की संख्या निकालें। डिज़ाइन की दोहराई के अनुसार संख्या चुनें और राउंड करने के बाद चौड़ाई और लंबाई देखें।",
+      },
+      id: {
+        name: "Kalkulator Gauge Rajut dan Crochet",
+        description:
+          "Hitung jumlah tusuk dan baris dari sampel gauge dan ukuran yang diinginkan. Sesuaikan dengan pengulangan motif dan lihat perkiraan ukurannya.",
+      },
+      it: {
+        name: "Calcolatore del campione per maglia e uncinetto",
+        description:
+          "Calcola quante maglie e quanti ferri o righe servono dal campione e dalla dimensione desiderata. Adatta alla ripetizione del motivo e verifica larghezza e lunghezza dopo l’arrotondamento.",
+      },
+      ja: {
+        name: "編み物のゲージ計算機",
+        description:
+          "ゲージと仕上がり寸法から、棒針編み・かぎ針編みに必要な目数と段数を計算。模様の繰り返しに合わせた仕上がり寸法も確認できます。",
+      },
+      ko: {
+        name: "뜨개질 게이지 계산기",
+        description:
+          "게이지와 완성 치수를 입력해 대바늘·코바늘 뜨개에 필요한 코수와 단수를 계산하세요. 무늬 반복에 맞춘 예상 치수도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Gauge Kait dan Crochet",
+        description:
+          "Kira bilangan mata dan baris daripada sampel gauge dan saiz yang dikehendaki. Sesuaikan dengan ulangan corak dan lihat anggaran saiz.",
+      },
+      nl: {
+        name: "Stekenverhouding berekenen voor breien en haken",
+        description:
+          "Bereken het aantal steken en toeren uit je proeflapje en gewenste afmeting. Houd rekening met een patroonherhaling en bekijk de breedte en lengte na afronding.",
+      },
+      no: {
+        name: "Kalkulator for strikke- og heklefasthet",
+        description:
+          "Beregn antall masker og pinner eller rader fra prøvelapp og ønsket størrelse. Tilpass en mønsterrapport og se bredde og lengde etter avrunding.",
+      },
+      pl: {
+        name: "Kalkulator próbki na druty i szydełko",
+        description:
+          "Oblicz liczbę oczek i rzędów na podstawie próbki i docelowego rozmiaru. Dopasuj liczbę oczek do raportu wzoru i sprawdź wymiary po zaokrągleniu.",
+      },
+      pt: {
+        name: "Calculadora de amostra para tricô e crochê",
+        description:
+          "Calcule quantos pontos e carreiras são necessários pela amostra e pelo tamanho desejado. Ajuste ao múltiplo do padrão e veja largura e comprimento após o arredondamento.",
+      },
+      ru: {
+        name: "Калькулятор плотности вязания спицами и крючком",
+        description:
+          "Рассчитайте число петель и рядов по образцу и желаемому размеру. Учтите раппорт узора и посмотрите ширину и длину после округления.",
+      },
+      sv: {
+        name: "Kalkylator för stick- och virkfasthet",
+        description:
+          "Beräkna antal maskor och varv utifrån provlapp och önskad storlek. Anpassa till en mönsterrapport och se bredd och längd efter avrundning.",
+      },
+      th: {
+        name: "เครื่องคำนวณเกจถักนิตติ้งและโครเชต์",
+        description:
+          "คำนวณจำนวนห่วงและแถวจากชิ้นตัวอย่างและขนาดที่ต้องการ พร้อมปรับตามจำนวนห่วงในลายซ้ำและดูขนาดโดยประมาณ",
+      },
+      tr: {
+        name: "Şiş ve tığ işi örgü ölçüsü hesaplayıcı",
+        description:
+          "Ölçü örneği ve hedef boyuttan gereken ilmek ve sıra sayısını hesaplayın. Desen tekrarına uyarlayın ve yuvarlama sonrası genişlik ve uzunluğu görün.",
+      },
+      vi: {
+        name: "Công cụ tính mật độ đan và móc",
+        description:
+          "Tính số mũi và số hàng từ mẫu thử và kích thước mong muốn. Điều chỉnh theo số mũi lặp lại của hoa văn và xem kích thước ước tính.",
+      },
+      "zh-CN": {
+        name: "棒针与钩针编织密度计算器",
+        description:
+          "根据实测小样和目标尺寸计算所需针数和行数。可按花样的循环针数取整，查看预计成品宽度和长度。",
+      },
+      "zh-TW": {
+        name: "編織密度計算機",
+        description:
+          "輸入棒針或鉤針的編織密度與目標尺寸，計算所需針數、行數，並查看配合花樣循環後的預估尺寸。",
+      },
+    },
+    relatedTools: [
+      "knitting-crochet-chart-maker",
+      "feet-and-inches-calculator",
+      "unit-converter",
+    ],
   },
   "korean-romanization": {
     slug: "korean-romanization",

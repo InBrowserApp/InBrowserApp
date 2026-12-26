@@ -3223,6 +3223,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-crochet-chart-maker",
   },
   {
+    category: "math",
+    name: "Kalkylator för stick- och virkfasthet",
+    slug: "knitting-gauge-calculator",
+  },
+  {
     category: "text",
     name: "Konvertera koreanska till latinska bokstäver",
     slug: "korean-romanization",

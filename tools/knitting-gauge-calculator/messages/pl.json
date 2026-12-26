@@ -1,0 +1,21 @@
+{
+  "swatch": "Próbka ściegu",
+  "hint": "Używaj wszędzie tej samej jednostki, np. cm lub cali. Szerokość i długość możesz obliczyć osobno.",
+  "stitches": "Policzone oczka",
+  "width": "Zmierzona szerokość",
+  "rows": "Policzone rzędy",
+  "height": "Zmierzona długość",
+  "target": "Rozmiar robótki",
+  "goalWidth": "Docelowa szerokość",
+  "goalHeight": "Docelowa długość",
+  "repeat": "Wielokrotność oczek (opcjonalnie)",
+  "repeatHint": "Dla powtórzenia co 4 oczka wpisz 4. Pozostaw puste pole, aby dopuścić dowolną liczbę oczek.",
+  "castOn": "Liczba oczek",
+  "rowCount": "Liczba rzędów",
+  "actualWidth": "Szacowana szerokość",
+  "actualHeight": "Szacowana długość",
+  "positive": "Wpisz liczbę większą od zera.",
+  "whole": "Wpisz dodatnią liczbę całkowitą.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład"
+}

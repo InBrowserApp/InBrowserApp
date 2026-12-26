@@ -801,6 +801,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "kml-viewer": () => import("@tool/kml-viewer/page"),
   "knitting-crochet-chart-maker": () =>
     import("@tool/knitting-crochet-chart-maker/page"),
+  "knitting-gauge-calculator": () =>
+    import("@tool/knitting-gauge-calculator/page"),
   "korean-romanization": () => import("@tool/korean-romanization/page"),
   "kra-viewer": () => import("@tool/kra-viewer/page"),
   "ksuid-generator": () => import("@tool/ksuid-generator/page"),

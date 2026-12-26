@@ -1,0 +1,21 @@
+{
+  "swatch": "Gauge swatch",
+  "hint": "Use the same unit throughout, such as cm or inches. You can calculate either direction on its own.",
+  "stitches": "Stitches counted",
+  "width": "Measured width",
+  "rows": "Rows counted",
+  "height": "Measured length",
+  "target": "Project size",
+  "goalWidth": "Target width",
+  "goalHeight": "Target length",
+  "repeat": "Stitch multiple (optional)",
+  "repeatHint": "For a 4-stitch repeat, enter 4. Leave blank for any stitch count.",
+  "castOn": "Stitch count",
+  "rowCount": "Row count",
+  "actualWidth": "Estimated width",
+  "actualHeight": "Estimated length",
+  "positive": "Enter a number greater than zero.",
+  "whole": "Enter a positive whole number.",
+  "clear": "Clear",
+  "example": "Load example"
+}

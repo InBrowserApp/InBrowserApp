@@ -1,0 +1,21 @@
+{
+  "swatch": "Muestra de tensión",
+  "hint": "Usa la misma unidad en todos los campos, como cm o pulgadas. Puedes calcular el ancho y el largo por separado.",
+  "stitches": "Puntos contados",
+  "width": "Ancho medido",
+  "rows": "Vueltas contadas",
+  "height": "Largo medido",
+  "target": "Tamaño de la pieza",
+  "goalWidth": "Ancho deseado",
+  "goalHeight": "Largo deseado",
+  "repeat": "Múltiplo de puntos (opcional)",
+  "repeatHint": "Para una repetición de 4 puntos, introduce 4. Déjalo vacío para permitir cualquier cantidad.",
+  "castOn": "Número de puntos",
+  "rowCount": "Número de vueltas",
+  "actualWidth": "Ancho estimado",
+  "actualHeight": "Largo estimado",
+  "positive": "Introduce un número mayor que cero.",
+  "whole": "Introduce un número entero positivo.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo"
+}

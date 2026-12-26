@@ -59250,6 +59250,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "knitting-gauge-calculator",
+    language: "ar",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "de",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "en",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "es",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "fr",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "he",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "hi",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "id",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "it",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "ja",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "ko",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "ms",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "nl",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "no",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "pl",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "pt",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "ru",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "sv",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "th",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "tr",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "vi",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "knitting-gauge-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "korean-romanization",
     language: "ar",
   },

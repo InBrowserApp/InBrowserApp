@@ -1,0 +1,21 @@
+{
+  "swatch": "Proeflapje",
+  "hint": "Gebruik overal dezelfde eenheid, zoals cm of inch. Je kunt breedte en lengte ook afzonderlijk berekenen.",
+  "stitches": "Getelde steken",
+  "width": "Gemeten breedte",
+  "rows": "Getelde toeren",
+  "height": "Gemeten lengte",
+  "target": "Afmeting van het werk",
+  "goalWidth": "Gewenste breedte",
+  "goalHeight": "Gewenste lengte",
+  "repeat": "Stekenveelvoud (optioneel)",
+  "repeatHint": "Vul 4 in voor een patroonherhaling van 4 steken. Laat leeg voor elk mogelijk aantal steken.",
+  "castOn": "Aantal steken",
+  "rowCount": "Aantal toeren",
+  "actualWidth": "Geschatte breedte",
+  "actualHeight": "Geschatte lengte",
+  "positive": "Vul een getal groter dan nul in.",
+  "whole": "Vul een positief geheel getal in.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden"
+}

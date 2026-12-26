@@ -1,0 +1,21 @@
+{
+  "swatch": "Amostra de tensão",
+  "hint": "Use a mesma unidade em todos os campos, como cm ou polegadas. É possível calcular largura e comprimento separadamente.",
+  "stitches": "Pontos contados",
+  "width": "Largura medida",
+  "rows": "Carreiras contadas",
+  "height": "Comprimento medido",
+  "target": "Tamanho da peça",
+  "goalWidth": "Largura desejada",
+  "goalHeight": "Comprimento desejado",
+  "repeat": "Múltiplo de pontos (opcional)",
+  "repeatHint": "Para uma repetição de 4 pontos, informe 4. Deixe em branco para permitir qualquer quantidade.",
+  "castOn": "Número de pontos",
+  "rowCount": "Número de carreiras",
+  "actualWidth": "Largura estimada",
+  "actualHeight": "Comprimento estimado",
+  "positive": "Informe um número maior que zero.",
+  "whole": "Informe um número inteiro positivo.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo"
+}

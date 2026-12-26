@@ -3223,6 +3223,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-crochet-chart-maker",
   },
   {
+    category: "math",
+    name: "Calculadora de amostra para tricô e crochê",
+    slug: "knitting-gauge-calculator",
+  },
+  {
     category: "text",
     name: "Conversor de coreano para o alfabeto latino",
     slug: "korean-romanization",

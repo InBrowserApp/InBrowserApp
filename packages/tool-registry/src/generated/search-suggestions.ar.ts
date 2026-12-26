@@ -3223,6 +3223,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-crochet-chart-maker",
   },
   {
+    category: "math",
+    name: "حاسبة كثافة التريكو والكروشيه",
+    slug: "knitting-gauge-calculator",
+  },
+  {
     category: "text",
     name: "محوّل الكورية إلى الحروف اللاتينية",
     slug: "korean-romanization",

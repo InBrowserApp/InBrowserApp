@@ -3223,6 +3223,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-crochet-chart-maker",
   },
   {
+    category: "math",
+    name: "Maschenrechner zum Stricken und Häkeln",
+    slug: "knitting-gauge-calculator",
+  },
+  {
     category: "text",
     name: "Koreanisch in lateinische Schrift umwandeln",
     slug: "korean-romanization",

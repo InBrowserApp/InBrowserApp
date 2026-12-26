@@ -3223,6 +3223,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-crochet-chart-maker",
   },
   {
+    category: "math",
+    name: "Kalkulator próbki na druty i szydełko",
+    slug: "knitting-gauge-calculator",
+  },
+  {
     category: "text",
     name: "Konwerter koreańskiego na alfabet łaciński",
     slug: "korean-romanization",
