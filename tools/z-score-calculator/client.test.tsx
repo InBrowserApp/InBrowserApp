@@ -142,6 +142,8 @@ test("prefills only editable and recoverable values", () => {
     "en"
   ).result!
   expect(editable(tiny, "percentile", "en")).toBe("")
+  const long = calculate("z", { ...inputs, mean: "1e90" }, "en").result!
+  expect(editable(long, "raw", "en")).toBe("")
   const edge = calculate("z", { ...inputs, z: "40" }, "en").result!
   expect(editable(edge, "percentile", "en")).toBe("")
   render(<Client lang="en" messages={m} />)

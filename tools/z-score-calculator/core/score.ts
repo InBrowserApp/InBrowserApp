@@ -8,6 +8,8 @@ export type Field = Mode | "mean" | "sd"
 export type Inputs = Record<Field, string>
 type ErrorKey = "invalid" | "positive" | "percentError" | "range"
 
+export const inputLimit = 80
+
 // Adding a mean near 1e100 to a product of two 80-digit inputs
 // near 1e-100 can span up to 459 decimal places.
 const Precise = Decimal.clone({ precision: 480 })
@@ -85,7 +87,8 @@ export function editable(
     inverse(value).minus(result.z).abs().gt(result.z.abs().times("1e-9"))
   )
     return ""
-  return exact(mode === "z" ? value.toSignificantDigits(15) : value, lang)
+  const text = exact(mode === "z" ? value.toSignificantDigits(15) : value, lang)
+  return text.length <= inputLimit ? text : ""
 }
 
 export function exact(value: Decimal, lang: string) {

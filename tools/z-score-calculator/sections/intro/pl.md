@@ -2,7 +2,7 @@
 
 Wynik Z określa, o ile odchyleń standardowych wartość jest oddalona od średniej. Wybierz **Wynik surowy** i wpisz zaobserwowaną wartość, średnią oraz odchylenie standardowe grupy odniesienia. Użyj tej samej jednostki dla wszystkich trzech wartości.
 
-Dla wyniku 85, średniej 70 i odchylenia standardowego 10 wzór daje `z = (85 − 70) / 10 = 1.5`. Wynik 55 daje −1,5. Znak wskazuje, po której stronie średniej leży wynik. Wynik Z równy zero oznacza dokładnie średnią.
+Dla wyniku 85, średniej 70 i odchylenia standardowego 10 wzór daje `z = (85 − 70) / 10 = 1,5`. Wynik 55 daje −1,5. Znak wskazuje, po której stronie średniej leży wynik. Wynik Z równy zero oznacza dokładnie średnią.
 
 ## Przeliczanie percentyla lub wyniku Z na wynik surowy
 

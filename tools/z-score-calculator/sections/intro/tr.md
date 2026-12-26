@@ -2,7 +2,7 @@
 
 Z skoru, bir değerin ortalamadan kaç standart sapma uzakta olduğunu gösterir. **Ham skor** seçeneğini seçin ve gözlenen değeri, referans grubunun ortalamasını ve standart sapmasını girin. Üçü için de aynı ölçü birimini kullanın.
 
-Skor 85, ortalama 70 ve standart sapma 10 olduğunda formül `z = (85 − 70) / 10 = 1.5` sonucunu verir. Skor 55 olduğunda sonuç −1,5’tir. İşaret, skorun ortalamanın hangi tarafında olduğunu gösterir. Sıfır Z skoru tam olarak ortalamadadır.
+Skor 85, ortalama 70 ve standart sapma 10 olduğunda formül `z = (85 − 70) / 10 = 1,5` sonucunu verir. Skor 55 olduğunda sonuç −1,5’tir. İşaret, skorun ortalamanın hangi tarafında olduğunu gösterir. Sıfır Z skoru tam olarak ortalamadadır.
 
 ## Yüzdelik dilimden veya Z skorundan ham skoru bulma
 

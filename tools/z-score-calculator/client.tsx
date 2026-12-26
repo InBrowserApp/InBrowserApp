@@ -5,6 +5,7 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
 import {
   calculate,
+  inputLimit,
   editable,
   exact,
   display,
@@ -176,7 +177,7 @@ export default function ZScoreCalculator({
               dir="ltr"
               autoComplete="off"
               inputMode={k === "sd" || k === "percentile" ? "decimal" : "text"}
-              maxLength={80}
+              maxLength={inputLimit}
               value={input[k]}
               onChange={(e) => {
                 setSource(mode)

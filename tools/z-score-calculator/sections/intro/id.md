@@ -2,7 +2,7 @@
 
 Skor Z menunjukkan jarak suatu nilai dari rata-rata dalam satuan simpangan baku. Pilih **Skor mentah**, lalu masukkan nilai pengamatan, rata-rata, dan simpangan baku kelompok acuan. Gunakan satuan yang sama untuk ketiganya.
 
-Untuk skor 85, rata-rata 70, dan simpangan baku 10, rumus menghasilkan `z = (85 − 70) / 10 = 1.5`. Skor 55 menghasilkan −1,5. Tanda menunjukkan sisi rata-rata tempat skor berada. Skor Z nol tepat berada pada rata-rata.
+Untuk skor 85, rata-rata 70, dan simpangan baku 10, rumus menghasilkan `z = (85 − 70) / 10 = 1,5`. Skor 55 menghasilkan −1,5. Tanda menunjukkan sisi rata-rata tempat skor berada. Skor Z nol tepat berada pada rata-rata.
 
 ## Mengubah persentil atau skor Z kembali menjadi skor mentah
 

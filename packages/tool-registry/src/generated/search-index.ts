@@ -158072,7 +158072,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       no: {
         name: "Z-verdi-kalkulator",
         description:
-          "Gjør om en råverdi til en z-verdi og en normalfordelt persentil, eller regn bakover fra en persentil. Oppgi gjennomsnitt og standardavvik for å se verdien på en klokkekurve.",
+          "Gjør om en råverdi til en z-verdi og en persentil i normalfordelingen, eller regn bakover fra en persentil. Oppgi gjennomsnitt og standardavvik for å se verdien på en klokkekurve.",
       },
       pl: {
         name: "Kalkulator wyniku Z",
@@ -158092,7 +158092,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       sv: {
         name: "Z-värdesräknare",
         description:
-          "Omvandla ett råvärde till ett z-värde och en normalfördelad percentil, eller räkna baklänges från en percentil. Ange medelvärde och standardavvikelse för att se värdet på en klockkurva.",
+          "Omvandla ett råvärde till ett z-värde och en percentil i normalfördelningen, eller räkna baklänges från en percentil. Ange medelvärde och standardavvikelse för att se värdet på en klockkurva.",
       },
       th: {
         name: "เครื่องคำนวณคะแนน Z",
@@ -158107,7 +158107,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       vi: {
         name: "Máy tính điểm Z",
         description:
-          "Chuyển điểm gốc thành điểm Z và phân vị chuẩn hoặc tính ngược từ phân vị. Nhập trung bình và độ lệch chuẩn để xem điểm trên đường cong hình chuông.",
+          "Chuyển điểm gốc thành điểm Z và bách phân vị chuẩn hoặc tính ngược từ bách phân vị. Nhập trung bình và độ lệch chuẩn để xem điểm trên đường cong hình chuông.",
       },
       "zh-CN": {
         name: "Z 分数计算器",
