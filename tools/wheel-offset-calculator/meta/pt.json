@@ -1,4 +1,4 @@
 {
   "name": "Calculadora de offset de rodas",
-  "description": "Compare a largura e o offset (ET) de duas jantes para saber quanto a roda nova fica mais para fora e como muda a folga interior."
+  "description": "Compare a largura e o offset (ET) de duas jantes para calcular o deslocamento do bordo exterior para dentro ou para fora e a variação da folga interior."
 }
