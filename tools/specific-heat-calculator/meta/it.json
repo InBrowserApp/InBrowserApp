@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del calore specifico",
+  "description": "Calcola il calore specifico, il calore scambiato, la massa o la variazione di temperatura con Q = mcΔT. Usa valori dei materiali e converti joule, calorie e kWh."
+}

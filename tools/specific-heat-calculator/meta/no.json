@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for spesifikk varmekapasitet",
+  "description": "Beregn spesifikk varmekapasitet, overført varme, masse eller temperaturendring med Q = mcΔT. Bruk materialverdier og regn om mellom joule, kalorier og kWh."
+}

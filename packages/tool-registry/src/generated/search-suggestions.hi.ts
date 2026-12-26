@@ -5058,6 +5058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "solution-concentration-calculator",
   },
   {
+    category: "science",
+    name: "विशिष्ट ऊष्मा कैलकुलेटर",
+    slug: "specific-heat-calculator",
+  },
+  {
     category: "math",
     name: "गति, दूरी और समय कैलकुलेटर",
     slug: "speed-distance-time-calculator",

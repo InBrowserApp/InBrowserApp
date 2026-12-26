@@ -131315,6 +131315,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "specific-heat-calculator",
+    category: "science",
+    icon: "flask-conical",
+    tags: [
+      "specific heat capacity",
+      "specific heat calculator",
+      "calorimetry",
+      "Q = mcΔT",
+      "thermal energy",
+      "heat transfer",
+      "temperature change",
+      "heat absorbed",
+      "heat released",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الحرارة النوعية",
+        description:
+          "احسب السعة الحرارية النوعية أو الحرارة المنتقلة أو الكتلة أو تغير الحرارة باستخدام Q = mcΔT مع قيم مواد وتحويل وحدات.",
+      },
+      de: {
+        name: "Rechner für spezifische Wärmekapazität",
+        description:
+          "Berechne spezifische Wärmekapazität, Wärmemenge, Masse oder Temperaturänderung mit Q = mcΔT. Nutze Materialwerte und rechne zwischen Joule, Kalorien und kWh um.",
+      },
+      en: {
+        name: "Specific Heat Calculator",
+        description:
+          "Calculate specific heat capacity, heat transfer, mass or temperature change with Q = mcΔT. Use material presets and convert between joules, calories and kWh.",
+      },
+      es: {
+        name: "Calculadora de calor específico",
+        description:
+          "Calcula calor específico, calor transferido, masa o cambio de temperatura con Q = mcΔT. Usa valores de materiales y convierte entre julios, calorías y kWh.",
+      },
+      fr: {
+        name: "Calculatrice de capacité thermique massique",
+        description:
+          "Calculez la capacité thermique massique, la chaleur transférée, la masse ou la variation de température avec Q = mcΔT. Convertissez les joules en calories ou en kWh.",
+      },
+      he: {
+        name: "מחשבון קיבול חום סגולי",
+        description:
+          "חשבו קיבול חום סגולי, חום מועבר, מסה או שינוי טמפרטורה באמצעות Q = mcΔT והמירו יחידות.",
+      },
+      hi: {
+        name: "विशिष्ट ऊष्मा कैलकुलेटर",
+        description:
+          "Q = mcΔT से विशिष्ट ऊष्मा धारिता, ऊष्मा, द्रव्यमान या तापमान परिवर्तन निकालें और इकाइयाँ बदलें।",
+      },
+      id: {
+        name: "Kalkulator Kalor Jenis",
+        description:
+          "Hitung kalor jenis, perpindahan kalor, massa, atau perubahan suhu dengan Q = mcΔT dan konversi satuan.",
+      },
+      it: {
+        name: "Calcolatore del calore specifico",
+        description:
+          "Calcola il calore specifico, il calore scambiato, la massa o la variazione di temperatura con Q = mcΔT. Usa valori dei materiali e converti joule, calorie e kWh.",
+      },
+      ja: {
+        name: "比熱容量計算機",
+        description:
+          "Q = mcΔTを使って比熱容量、熱移動量、質量、温度変化を計算。物質のプリセットやジュール、カロリー、kWhの換算に対応します。",
+      },
+      ko: {
+        name: "비열 계산기",
+        description:
+          "Q = mcΔT로 비열, 열전달량, 질량 또는 온도 변화를 계산합니다. 물질 사전 설정을 사용하고 줄, 칼로리와 kWh를 변환하세요.",
+      },
+      ms: {
+        name: "Kalkulator Haba Tentu",
+        description:
+          "Kira muatan haba tentu, pemindahan haba, jisim atau perubahan suhu dengan Q = mcΔT dan tukar unit.",
+      },
+      nl: {
+        name: "Soortelijke warmte calculator",
+        description:
+          "Bereken soortelijke warmte, overgedragen warmte, massa of temperatuurverandering met Q = mcΔT. Gebruik materiaalwaarden en reken om tussen joule, calorieën en kWh.",
+      },
+      no: {
+        name: "Kalkulator for spesifikk varmekapasitet",
+        description:
+          "Beregn spesifikk varmekapasitet, overført varme, masse eller temperaturendring med Q = mcΔT. Bruk materialverdier og regn om mellom joule, kalorier og kWh.",
+      },
+      pl: {
+        name: "Kalkulator ciepła właściwego",
+        description:
+          "Oblicz ciepło właściwe, przekazane ciepło, masę lub zmianę temperatury za pomocą Q = mcΔT. Skorzystaj z wartości dla materiałów i przeliczaj dżule, kalorie oraz kWh.",
+      },
+      pt: {
+        name: "Calculadora de calor específico",
+        description:
+          "Calcule calor específico, calor transferido, massa ou variação de temperatura com Q = mcΔT. Use valores de materiais e converta joules, calorias e kWh.",
+      },
+      ru: {
+        name: "Калькулятор удельной теплоёмкости",
+        description:
+          "Рассчитайте удельную теплоёмкость, количество теплоты, массу или изменение температуры по формуле Q = mcΔT. Используйте значения для материалов и переводите джоули, калории и кВт·ч.",
+      },
+      sv: {
+        name: "Kalkylator för specifik värmekapacitet",
+        description:
+          "Beräkna specifik värmekapacitet, överförd värme, massa eller temperaturändring med Q = mcΔT. Använd materialvärden och omvandla mellan joule, kalorier och kWh.",
+      },
+      th: {
+        name: "เครื่องคำนวณความจุความร้อนจำเพาะ",
+        description:
+          "คำนวณความจุความร้อนจำเพาะ ความร้อนที่ถ่ายเท มวล หรือการเปลี่ยนอุณหภูมิด้วย Q = mcΔT ใช้ค่าวัสดุสำเร็จรูปและแปลงจูล แคลอรี และ kWh",
+      },
+      tr: {
+        name: "Özgül Isı Hesaplayıcı",
+        description:
+          "Q = mcΔT ile özgül ısıyı, aktarılan ısıyı, kütleyi veya sıcaklık değişimini hesaplayın. Malzeme değerlerini kullanın ve joule, kalori ve kWh arasında dönüştürün.",
+      },
+      vi: {
+        name: "Máy tính nhiệt dung riêng",
+        description:
+          "Tính nhiệt dung riêng, nhiệt lượng truyền, khối lượng hoặc độ thay đổi nhiệt độ bằng Q = mcΔT. Dùng giá trị vật liệu và chuyển đổi joule, calo và kWh.",
+      },
+      "zh-CN": {
+        name: "比热容计算器",
+        description:
+          "用 Q = mcΔT 计算吸放热量、比热容、质量或温度变化量。可选用水、铝、铜、铁的常用比热容，在焦耳、卡和千瓦时之间换算。",
+      },
+      "zh-TW": {
+        name: "比熱容計算機",
+        description:
+          "用 Q = mcΔT 計算吸收或放出的熱量、比熱、質量或溫度變化量。可套用水、鋁、銅、鐵的常用比熱值，並換算焦耳、卡與千瓦小時。",
+      },
+    },
+  },
+  {
     slug: "speed-distance-time-calculator",
     category: "math",
     secondaryCategories: ["time", "science"],

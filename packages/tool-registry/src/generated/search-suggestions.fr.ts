@@ -5058,6 +5058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "solution-concentration-calculator",
   },
   {
+    category: "science",
+    name: "Calculatrice de capacité thermique massique",
+    slug: "specific-heat-calculator",
+  },
+  {
     category: "math",
     name: "Calculateur de vitesse, de distance et de temps",
     slug: "speed-distance-time-calculator",

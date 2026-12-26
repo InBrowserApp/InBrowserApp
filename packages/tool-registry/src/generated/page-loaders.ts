@@ -1273,6 +1273,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "solar-panel-calculator": () => import("@tool/solar-panel-calculator/page"),
   "solution-concentration-calculator": () =>
     import("@tool/solution-concentration-calculator/page"),
+  "specific-heat-calculator": () =>
+    import("@tool/specific-heat-calculator/page"),
   "speed-distance-time-calculator": () =>
     import("@tool/speed-distance-time-calculator/page"),
   "speed-of-sound-calculator": () =>

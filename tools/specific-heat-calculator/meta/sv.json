@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för specifik värmekapacitet",
+  "description": "Beräkna specifik värmekapacitet, överförd värme, massa eller temperaturändring med Q = mcΔT. Använd materialvärden och omvandla mellan joule, kalorier och kWh."
+}

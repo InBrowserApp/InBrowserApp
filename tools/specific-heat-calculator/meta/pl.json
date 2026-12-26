@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator ciepła właściwego",
+  "description": "Oblicz ciepło właściwe, przekazane ciepło, masę lub zmianę temperatury za pomocą Q = mcΔT. Skorzystaj z wartości dla materiałów i przeliczaj dżule, kalorie oraz kWh."
+}

@@ -5058,6 +5058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "solution-concentration-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Haba Tentu",
+    slug: "specific-heat-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Kelajuan, Jarak dan Masa",
     slug: "speed-distance-time-calculator",

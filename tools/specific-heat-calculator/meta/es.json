@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de calor específico",
+  "description": "Calcula calor específico, calor transferido, masa o cambio de temperatura con Q = mcΔT. Usa valores de materiales y convierte entre julios, calorías y kWh."
+}

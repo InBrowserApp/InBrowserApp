@@ -5058,6 +5058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "solution-concentration-calculator",
   },
   {
+    category: "science",
+    name: "Özgül Isı Hesaplayıcı",
+    slug: "specific-heat-calculator",
+  },
+  {
     category: "math",
     name: "Hız, Mesafe ve Süre Hesaplama",
     slug: "speed-distance-time-calculator",
