@@ -25,6 +25,12 @@ const panel = "grid min-w-0 content-start gap-4 rounded-xl border p-4 sm:p-5"
 const row = "flex flex-wrap items-center justify-between gap-2"
 const action = "h-auto min-h-11 max-w-full whitespace-normal"
 
+function overflows(node: HTMLElement) {
+  return (
+    node.scrollWidth > node.clientWidth || node.scrollHeight > node.clientHeight
+  )
+}
+
 export default function EnvelopePrinter({
   lang,
   messages: m,
@@ -40,32 +46,32 @@ export default function EnvelopePrinter({
   const [font, setFont] = useState(12)
   const [width, height] = sizes[size]
   const first = useRef<HTMLTextAreaElement>(null)
-  const paper = useRef<HTMLDivElement>(null)
-  const [overflow, setOverflow] = useState<string[]>([])
+  const delivery = useRef<HTMLDivElement>(null)
+  const sender = useRef<HTMLDivElement>(null)
+  const [deliveryOverflow, setDeliveryOverflow] = useState(false)
+  const [senderOverflow, setSenderOverflow] = useState(false)
+  const overflow = { to: deliveryOverflow, from: senderOverflow }
   const empty = !addresses.to && !addresses.from
-  const valid = ready && !!addresses.to.trim() && !overflow.length
+  const valid = ready && !!addresses.to.trim() && !overflow.to && !overflow.from
   // Measure the unscaled print layout. A narrow preview should never change what fits.
   useLayoutEffect(() => {
-    const root = paper.current
-    if (!root) return
-    const measure = () =>
-      setOverflow(
-        [...root.querySelectorAll<HTMLElement>("[data-field]")]
-          .filter(
-            (node) =>
-              node.scrollWidth > node.clientWidth ||
-              node.scrollHeight > node.clientHeight
-          )
-          .map((node) => node.dataset.field!)
-      )
+    const to = delivery.current
+    const from = sender.current
+    if (!to || !from) return
+    const measure = () => {
+      setDeliveryOverflow(overflows(to))
+      setSenderOverflow(overflows(from))
+    }
     measure()
     document.fonts?.addEventListener("loadingdone", measure)
     return () => document.fonts?.removeEventListener("loadingdone", measure)
   }, [addresses, size, font, ready])
-  function dimensions(k: Size) {
-    return k === "US #10"
-      ? "9½ × 4⅛ in"
-      : sizes[k].map((v) => v.toLocaleString(lang)).join(" × ") + " mm"
+  function sizeLabel(k: Size) {
+    const dimensions =
+      k === "US #10"
+        ? "9½ × 4⅛ in"
+        : sizes[k].map((v) => v.toLocaleString(lang)).join(" × ") + " mm"
+    return `${k} · ${dimensions}`
   }
   function face(printing: boolean) {
     return (
@@ -82,8 +88,9 @@ export default function EnvelopePrinter({
           return (
             <div
               key={k}
+              ref={printing ? (k === "to" ? delivery : sender) : undefined}
               data-field={k}
-              data-overflow={overflow.includes(k)}
+              data-overflow={overflow[k]}
               dir="auto"
               style={{
                 fontSize: printing
@@ -116,7 +123,7 @@ export default function EnvelopePrinter({
           </Button>
         </div>
         {fields.map((k) => {
-          const error = overflow.includes(k)
+          const error = overflow[k]
           return (
             <div key={k} className="grid min-w-0 gap-2">
               <Label htmlFor={id + k} className="leading-snug">
@@ -161,7 +168,7 @@ export default function EnvelopePrinter({
           >
             {(Object.keys(sizes) as Size[]).map((k) => (
               <option key={k} value={k}>
-                {k} · {dimensions(k)}
+                {sizeLabel(k)}
               </option>
             ))}
           </select>
@@ -207,24 +214,15 @@ export default function EnvelopePrinter({
           className="justify-self-center text-sm text-muted-foreground tabular-nums"
           dir="ltr"
         >
-          {size} · {dimensions(size)}
+          {sizeLabel(size)}
         </p>
         <p className="text-sm text-muted-foreground">{m.hint}</p>
       </section>
       {ready &&
         createPortal(
-          <div
-            className="envelope-print"
-            data-valid={valid}
-            aria-hidden="true"
-            ref={paper}
-          >
+          <div className="envelope-print" data-valid={valid} aria-hidden="true">
             <style>
-              {"@page addressed-envelope { size: " +
-                width +
-                "mm " +
-                height +
-                "mm; margin: 0; }"}
+              {`@page addressed-envelope { size: ${width}mm ${height}mm; margin: 0; }`}
             </style>
             {face(true)}
           </div>,
