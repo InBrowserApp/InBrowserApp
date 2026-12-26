@@ -79306,6 +79306,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "plant-spacing-calculator",
+    language: "ar",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "de",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "en",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "es",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "fr",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "he",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "hi",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "id",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "it",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "ja",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "ko",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "ms",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "nl",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "no",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "pl",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "pt",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "ru",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "sv",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "th",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "tr",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "vi",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "plant-spacing-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "playback-speed-calculator",
     language: "ar",
   },

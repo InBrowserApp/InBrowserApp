@@ -4313,6 +4313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "math",
+    name: "Kalkulator rozstawu roślin",
+    slug: "plant-spacing-calculator",
+  },
+  {
     category: "time",
     name: "Kalkulator czasu odtwarzania",
     slug: "playback-speed-calculator",

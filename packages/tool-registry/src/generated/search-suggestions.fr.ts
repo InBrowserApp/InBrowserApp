@@ -4313,6 +4313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "math",
+    name: "Calculateur d’espacement des plants",
+    slug: "plant-spacing-calculator",
+  },
+  {
     category: "time",
     name: "Calculateur de vitesse de lecture",
     slug: "playback-speed-calculator",

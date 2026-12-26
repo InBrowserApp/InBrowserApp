@@ -4313,6 +4313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "math",
+    name: "Công cụ tính khoảng cách trồng cây",
+    slug: "plant-spacing-calculator",
+  },
+  {
     category: "time",
     name: "Tính thời lượng theo tốc độ phát",
     slug: "playback-speed-calculator",

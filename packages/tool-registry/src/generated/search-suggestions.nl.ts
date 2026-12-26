@@ -4313,6 +4313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "math",
+    name: "Plantafstand berekenen",
+    slug: "plant-spacing-calculator",
+  },
+  {
     category: "time",
     name: "Afspeeltijd berekenen",
     slug: "playback-speed-calculator",

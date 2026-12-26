@@ -4313,6 +4313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณระยะปลูก",
+    slug: "plant-spacing-calculator",
+  },
+  {
     category: "time",
     name: "เครื่องคำนวณเวลาเล่นตามความเร็ว",
     slug: "playback-speed-calculator",

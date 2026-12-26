@@ -4313,6 +4313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "math",
+    name: "株間計算機",
+    slug: "plant-spacing-calculator",
+  },
+  {
     category: "time",
     name: "倍速再生の時間計算ツール",
     slug: "playback-speed-calculator",
