@@ -108,8 +108,8 @@ function Editor({
   loading: boolean
 }) {
   const canvas = useRef<HTMLCanvasElement>(null)
-  const [settings, set] = useState(defaults)
-  const [adjusted, setAdjusted] = useState(true)
+  const [settings, setSettings] = useState(defaults)
+  const [showEffect, setShowEffect] = useState(true)
   const [failed, setFailed] = useState(false)
   const [state, setState] = useState<"saving" | "saveError" | null>(null)
   const { width, height } = photo
@@ -118,15 +118,19 @@ function Editor({
   const saving = state === "saving"
   useLayoutEffect(() => {
     try {
-      draw(canvas.current!.getContext("2d")!, photo, adjusted ? settings : null)
+      draw(
+        canvas.current!.getContext("2d")!,
+        photo,
+        showEffect ? settings : null
+      )
       setFailed(false)
     } catch {
       setFailed(true)
     }
-  }, [photo, settings, adjusted])
+  }, [photo, settings, showEffect])
   function edit(change: Partial<typeof defaults>) {
-    set({ ...settings, ...change })
-    setAdjusted(true)
+    setSettings({ ...settings, ...change })
+    setShowEffect(true)
     setState(null)
   }
   async function save() {
@@ -158,16 +162,16 @@ function Editor({
         aria-label={first + " / " + second}
         className="flex max-w-full gap-1 rounded-lg bg-muted p-1"
       >
-        {[first, second].map((label, i) => (
+        {[false, true].map((value) => (
           <Button
             type="button"
-            key={label}
-            aria-pressed={selected === !!i}
-            variant={selected === !!i ? "default" : "ghost"}
+            key={value ? second : first}
+            aria-pressed={selected === value}
+            variant={selected === value ? "default" : "ghost"}
             className="h-auto min-h-9 min-w-0 flex-auto whitespace-normal"
-            onClick={() => choose(!!i)}
+            onClick={() => choose(value)}
           >
-            {label}
+            {value ? second : first}
           </Button>
         ))}
       </div>
@@ -177,7 +181,7 @@ function Editor({
     <div className="grid min-w-0 gap-4 md:grid-cols-[minmax(0,1fr)_minmax(17rem,32%)]">
       <div className="grid min-w-0 content-start gap-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          {choices(m.original, m.adjusted, adjusted, setAdjusted)}
+          {choices(m.original, m.adjusted, showEffect, setShowEffect)}
           <bdi dir="ltr" className="text-sm text-muted-foreground">
             {width} × {height} px
           </bdi>
@@ -188,7 +192,7 @@ function Editor({
             width={Math.max(1, Math.round(width * scale))}
             height={Math.max(1, Math.round(height * scale))}
             role="img"
-            aria-label={adjusted ? m.adjusted : m.original}
+            aria-label={showEffect ? m.adjusted : m.original}
             className="block h-auto max-h-[36svh] max-w-full cursor-crosshair md:max-h-[32rem]"
             onPointerUp={(e) => {
               if (saving || e.button !== 0) return
