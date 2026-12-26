@@ -2762,6 +2762,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "air-conditioner-btu-calculator",
+    language: "ar",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "de",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "en",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "es",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "fr",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "he",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "hi",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "id",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "it",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "ja",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "ko",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "ms",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "nl",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "no",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "pl",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "pt",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "ru",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "sv",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "th",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "tr",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "vi",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "air-conditioner-btu-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "android-app-bundle-viewer",
     language: "ar",
   },

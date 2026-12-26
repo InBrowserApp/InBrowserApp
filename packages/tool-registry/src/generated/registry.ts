@@ -4053,6 +4053,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "air-conditioner-btu-calculator",
+    category: "science",
+    icon: "snowflake",
+    tags: [
+      "air conditioner BTU calculator",
+      "AC size calculator",
+      "room cooling capacity",
+      "window air conditioner",
+      "BTU per hour",
+      "kW",
+      "HVAC",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة BTU للمكيف",
+        description:
+          "ما قدرة المكيف التي تحتاجها؟ قدّر قدرة التبريد بوحدتي BTU/h وkW حسب مساحة الغرفة والتعرض للشمس وعدد الأشخاص واستخدام المطبخ، باستخدام جدول ENERGY STAR.",
+      },
+      de: {
+        name: "BTU-Rechner für Klimaanlagen",
+        description:
+          "Welche Klimaanlage passt zu Ihrem Raum? Schätzen Sie die Kühlleistung in BTU/h und kW anhand von Fläche, Sonneneinstrahlung, Personenzahl und Küchennutzung mit der ENERGY STAR-Tabelle.",
+      },
+      en: {
+        name: "Air Conditioner BTU Calculator",
+        description:
+          "What size AC do you need? Estimate cooling capacity in BTU/h and kW from room area, sunlight, occupants and kitchen use with the ENERGY STAR sizing chart.",
+      },
+      es: {
+        name: "Calculadora de BTU para aire acondicionado",
+        description:
+          "¿Qué potencia de aire acondicionado necesitas? Estima la capacidad de refrigeración en BTU/h y kW según superficie, sol, ocupantes y uso de cocina con la tabla ENERGY STAR.",
+      },
+      fr: {
+        name: "Calculateur de BTU pour climatiseur",
+        description:
+          "Quelle puissance de climatisation choisir ? Estimez la puissance frigorifique en BTU/h et en kW selon la surface, le soleil, les occupants et la cuisine, avec le tableau ENERGY STAR.",
+      },
+      he: {
+        name: "מחשבון BTU למזגן",
+        description:
+          "איזו תפוקת מזגן דרושה לכם? העריכו את תפוקת הקירור ב־BTU/h וב־kW לפי שטח החדר, חשיפה לשמש, מספר השוהים ושימוש כמטבח, בעזרת טבלת ENERGY STAR.",
+      },
+      hi: {
+        name: "एयर कंडीशनर BTU कैलकुलेटर",
+        description:
+          "कितनी क्षमता का एसी चाहिए? ENERGY STAR चार्ट से कमरे के क्षेत्रफल, धूप, लोगों की संख्या और रसोई के उपयोग के आधार पर BTU/h और kW में कूलिंग क्षमता का अनुमान लगाएं।",
+      },
+      id: {
+        name: "Kalkulator BTU AC",
+        description:
+          "Perkirakan kapasitas pendinginan dalam BTU/h dan kW berdasarkan luas ruangan, sinar matahari, jumlah orang, dan penggunaan dapur dengan tabel ENERGY STAR.",
+      },
+      it: {
+        name: "Calcolatore BTU per condizionatore",
+        description:
+          "Quale potenza serve al tuo condizionatore? Stima la capacità di raffreddamento in BTU/h e kW in base a superficie, sole, occupanti e cucina con la tabella ENERGY STAR.",
+      },
+      ja: {
+        name: "エアコン冷房能力・BTU計算機",
+        description:
+          "部屋の面積、日当たり、人数、キッチンの使用状況から、ENERGY STARの早見表を使って必要な冷房能力をBTU/hとkWで推定します。",
+      },
+      ko: {
+        name: "에어컨 냉방 용량 BTU 계산기",
+        description:
+          "ENERGY STAR 용량표를 사용해 방 면적, 일조량, 인원 및 주방 사용 여부에 따른 냉방 능력을 BTU/h와 kW로 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator BTU Penyaman Udara",
+        description:
+          "Anggarkan kapasiti penyejukan dalam BTU/h dan kW berdasarkan keluasan bilik, cahaya matahari, bilangan penghuni dan penggunaan dapur dengan carta ENERGY STAR.",
+      },
+      nl: {
+        name: "BTU-calculator voor airconditioning",
+        description:
+          "Welke airco heb je nodig? Schat het koelvermogen in BTU/h en kW op basis van oppervlakte, zon, personen en keukengebruik met de ENERGY STAR-tabel.",
+      },
+      no: {
+        name: "BTU-kalkulator for klimaanlegg",
+        description:
+          "Hvor stor kapasitet trenger klimaanlegget? Beregn anslått kjøleeffekt i BTU/h og kW ut fra areal, sol, personer og kjøkkenbruk med ENERGY STAR-tabellen.",
+      },
+      pl: {
+        name: "Kalkulator BTU klimatyzatora",
+        description:
+          "Jakiej mocy klimatyzatora potrzebujesz? Oszacuj moc chłodniczą w BTU/h i kW na podstawie powierzchni pokoju, nasłonecznienia, liczby osób i użytkowania kuchni według tabeli ENERGY STAR.",
+      },
+      pt: {
+        name: "Calculadora de BTUs para ar-condicionado",
+        description:
+          "De quantos BTUs seu ambiente precisa? Estime a capacidade de refrigeração em BTU/h e kW com base na área, no sol, no número de pessoas e no uso da cozinha.",
+      },
+      ru: {
+        name: "Калькулятор BTU кондиционера",
+        description:
+          "Какая мощность кондиционера нужна? Оцените мощность охлаждения в BTU/ч и кВт по площади комнаты, освещённости, числу людей и использованию кухни с помощью таблицы ENERGY STAR.",
+      },
+      sv: {
+        name: "BTU-kalkylator för luftkonditionering",
+        description:
+          "Vilken kapacitet behöver din luftkonditionering? Uppskatta kyleffekten i BTU/h och kW utifrån yta, sol, personer och köksanvändning med ENERGY STAR-tabellen.",
+      },
+      th: {
+        name: "เครื่องคำนวณ BTU แอร์",
+        description:
+          "ประมาณกำลังความเย็นเป็น BTU/h และ kW จากพื้นที่ห้อง แสงแดด จำนวนคน และการใช้ห้องครัว โดยใช้ตาราง ENERGY STAR",
+      },
+      tr: {
+        name: "Klima BTU Hesaplama",
+        description:
+          "Kaç BTU klima gerekir? ENERGY STAR tablosuyla oda alanı, güneş, kişi sayısı ve mutfak kullanımına göre soğutma kapasitesini BTU/h ve kW cinsinden hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính BTU điều hòa",
+        description:
+          "Ước tính công suất làm lạnh theo BTU/h và kW từ diện tích phòng, ánh nắng, số người và việc sử dụng bếp theo bảng ENERGY STAR.",
+      },
+      "zh-CN": {
+        name: "空调制冷量计算器",
+        description:
+          "房间需要多大制冷量的空调？根据 ENERGY STAR 选型表，结合房间面积、日照、常用人数和厨房用途，估算所需制冷量（BTU/h 和 kW）。",
+      },
+      "zh-TW": {
+        name: "冷氣冷房能力計算機",
+        description:
+          "依房間面積、日照、人數和廚房用途，使用 ENERGY STAR 冷房能力對照表估算所需冷房能力（BTU/h 和 kW）。",
+      },
+    },
+    relatedTools: [
+      "area-calculator",
+      "electricity-cost-calculator",
+      "air-changes-per-hour-calculator",
+      "room-lighting-calculator",
+    ],
+  },
+  {
     slug: "android-app-bundle-viewer",
     category: "developer",
     icon: "box",
@@ -170312,6 +170449,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "volume-calculator",
       "pipe-flow-rate-calculator",
       "unit-converter",
+    ],
+  },
+  "air-conditioner-btu-calculator": {
+    slug: "air-conditioner-btu-calculator",
+    category: "science",
+    icon: "snowflake",
+    tags: [
+      "air conditioner BTU calculator",
+      "AC size calculator",
+      "room cooling capacity",
+      "window air conditioner",
+      "BTU per hour",
+      "kW",
+      "HVAC",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة BTU للمكيف",
+        description:
+          "ما قدرة المكيف التي تحتاجها؟ قدّر قدرة التبريد بوحدتي BTU/h وkW حسب مساحة الغرفة والتعرض للشمس وعدد الأشخاص واستخدام المطبخ، باستخدام جدول ENERGY STAR.",
+      },
+      de: {
+        name: "BTU-Rechner für Klimaanlagen",
+        description:
+          "Welche Klimaanlage passt zu Ihrem Raum? Schätzen Sie die Kühlleistung in BTU/h und kW anhand von Fläche, Sonneneinstrahlung, Personenzahl und Küchennutzung mit der ENERGY STAR-Tabelle.",
+      },
+      en: {
+        name: "Air Conditioner BTU Calculator",
+        description:
+          "What size AC do you need? Estimate cooling capacity in BTU/h and kW from room area, sunlight, occupants and kitchen use with the ENERGY STAR sizing chart.",
+      },
+      es: {
+        name: "Calculadora de BTU para aire acondicionado",
+        description:
+          "¿Qué potencia de aire acondicionado necesitas? Estima la capacidad de refrigeración en BTU/h y kW según superficie, sol, ocupantes y uso de cocina con la tabla ENERGY STAR.",
+      },
+      fr: {
+        name: "Calculateur de BTU pour climatiseur",
+        description:
+          "Quelle puissance de climatisation choisir ? Estimez la puissance frigorifique en BTU/h et en kW selon la surface, le soleil, les occupants et la cuisine, avec le tableau ENERGY STAR.",
+      },
+      he: {
+        name: "מחשבון BTU למזגן",
+        description:
+          "איזו תפוקת מזגן דרושה לכם? העריכו את תפוקת הקירור ב־BTU/h וב־kW לפי שטח החדר, חשיפה לשמש, מספר השוהים ושימוש כמטבח, בעזרת טבלת ENERGY STAR.",
+      },
+      hi: {
+        name: "एयर कंडीशनर BTU कैलकुलेटर",
+        description:
+          "कितनी क्षमता का एसी चाहिए? ENERGY STAR चार्ट से कमरे के क्षेत्रफल, धूप, लोगों की संख्या और रसोई के उपयोग के आधार पर BTU/h और kW में कूलिंग क्षमता का अनुमान लगाएं।",
+      },
+      id: {
+        name: "Kalkulator BTU AC",
+        description:
+          "Perkirakan kapasitas pendinginan dalam BTU/h dan kW berdasarkan luas ruangan, sinar matahari, jumlah orang, dan penggunaan dapur dengan tabel ENERGY STAR.",
+      },
+      it: {
+        name: "Calcolatore BTU per condizionatore",
+        description:
+          "Quale potenza serve al tuo condizionatore? Stima la capacità di raffreddamento in BTU/h e kW in base a superficie, sole, occupanti e cucina con la tabella ENERGY STAR.",
+      },
+      ja: {
+        name: "エアコン冷房能力・BTU計算機",
+        description:
+          "部屋の面積、日当たり、人数、キッチンの使用状況から、ENERGY STARの早見表を使って必要な冷房能力をBTU/hとkWで推定します。",
+      },
+      ko: {
+        name: "에어컨 냉방 용량 BTU 계산기",
+        description:
+          "ENERGY STAR 용량표를 사용해 방 면적, 일조량, 인원 및 주방 사용 여부에 따른 냉방 능력을 BTU/h와 kW로 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator BTU Penyaman Udara",
+        description:
+          "Anggarkan kapasiti penyejukan dalam BTU/h dan kW berdasarkan keluasan bilik, cahaya matahari, bilangan penghuni dan penggunaan dapur dengan carta ENERGY STAR.",
+      },
+      nl: {
+        name: "BTU-calculator voor airconditioning",
+        description:
+          "Welke airco heb je nodig? Schat het koelvermogen in BTU/h en kW op basis van oppervlakte, zon, personen en keukengebruik met de ENERGY STAR-tabel.",
+      },
+      no: {
+        name: "BTU-kalkulator for klimaanlegg",
+        description:
+          "Hvor stor kapasitet trenger klimaanlegget? Beregn anslått kjøleeffekt i BTU/h og kW ut fra areal, sol, personer og kjøkkenbruk med ENERGY STAR-tabellen.",
+      },
+      pl: {
+        name: "Kalkulator BTU klimatyzatora",
+        description:
+          "Jakiej mocy klimatyzatora potrzebujesz? Oszacuj moc chłodniczą w BTU/h i kW na podstawie powierzchni pokoju, nasłonecznienia, liczby osób i użytkowania kuchni według tabeli ENERGY STAR.",
+      },
+      pt: {
+        name: "Calculadora de BTUs para ar-condicionado",
+        description:
+          "De quantos BTUs seu ambiente precisa? Estime a capacidade de refrigeração em BTU/h e kW com base na área, no sol, no número de pessoas e no uso da cozinha.",
+      },
+      ru: {
+        name: "Калькулятор BTU кондиционера",
+        description:
+          "Какая мощность кондиционера нужна? Оцените мощность охлаждения в BTU/ч и кВт по площади комнаты, освещённости, числу людей и использованию кухни с помощью таблицы ENERGY STAR.",
+      },
+      sv: {
+        name: "BTU-kalkylator för luftkonditionering",
+        description:
+          "Vilken kapacitet behöver din luftkonditionering? Uppskatta kyleffekten i BTU/h och kW utifrån yta, sol, personer och köksanvändning med ENERGY STAR-tabellen.",
+      },
+      th: {
+        name: "เครื่องคำนวณ BTU แอร์",
+        description:
+          "ประมาณกำลังความเย็นเป็น BTU/h และ kW จากพื้นที่ห้อง แสงแดด จำนวนคน และการใช้ห้องครัว โดยใช้ตาราง ENERGY STAR",
+      },
+      tr: {
+        name: "Klima BTU Hesaplama",
+        description:
+          "Kaç BTU klima gerekir? ENERGY STAR tablosuyla oda alanı, güneş, kişi sayısı ve mutfak kullanımına göre soğutma kapasitesini BTU/h ve kW cinsinden hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính BTU điều hòa",
+        description:
+          "Ước tính công suất làm lạnh theo BTU/h và kW từ diện tích phòng, ánh nắng, số người và việc sử dụng bếp theo bảng ENERGY STAR.",
+      },
+      "zh-CN": {
+        name: "空调制冷量计算器",
+        description:
+          "房间需要多大制冷量的空调？根据 ENERGY STAR 选型表，结合房间面积、日照、常用人数和厨房用途，估算所需制冷量（BTU/h 和 kW）。",
+      },
+      "zh-TW": {
+        name: "冷氣冷房能力計算機",
+        description:
+          "依房間面積、日照、人數和廚房用途，使用 ENERGY STAR 冷房能力對照表估算所需冷房能力（BTU/h 和 kW）。",
+      },
+    },
+    relatedTools: [
+      "area-calculator",
+      "electricity-cost-calculator",
+      "air-changes-per-hour-calculator",
+      "room-lighting-calculator",
     ],
   },
   "android-app-bundle-viewer": {
