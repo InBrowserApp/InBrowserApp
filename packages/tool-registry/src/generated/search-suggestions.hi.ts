@@ -678,6 +678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "गिटार के खाली कॉर्ड और फ़्रेटबोर्ड डायग्राम",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "Bluetooth LE एक्सप्लोरर",
     slug: "bluetooth-le-explorer",

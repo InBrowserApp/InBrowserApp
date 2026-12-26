@@ -12422,6 +12422,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "blank-guitar-diagrams",
+    language: "ar",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "de",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "en",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "es",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "fr",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "he",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "hi",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "id",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "it",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "ja",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "ko",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "ms",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "nl",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "no",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "pl",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "pt",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "ru",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "sv",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "th",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "tr",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "vi",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "zh-CN",
+  },
+  {
+    slug: "blank-guitar-diagrams",
+    language: "zh-TW",
+  },
+  {
     slug: "bluetooth-le-explorer",
     language: "ar",
   },

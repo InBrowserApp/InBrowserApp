@@ -142,6 +142,7 @@
     "@tool/blake2b-hash-text-or-file": "workspace:*",
     "@tool/blake2s-hash-text-or-file": "workspace:*",
     "@tool/blake3-hash-text-or-file": "workspace:*",
+    "@tool/blank-guitar-diagrams": "workspace:*",
     "@tool/bluetooth-le-explorer": "workspace:*",
     "@tool/blur-image": "workspace:*",
     "@tool/bmi-calculator": "workspace:*",

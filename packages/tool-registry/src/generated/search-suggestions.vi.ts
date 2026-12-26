@@ -678,6 +678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "Mẫu sơ đồ hợp âm và cần đàn guitar để trống",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "Công cụ khám phá Bluetooth LE",
     slug: "bluetooth-le-explorer",
