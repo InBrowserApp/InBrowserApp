@@ -13,8 +13,8 @@ const plan = (patch: Partial<InputValues> = {}, lang = "en") =>
   compare({ ...example, ...patch }, lang).result
 it("charges only the remaining balance after the offer", () => {
   expect(plan()).toMatchObject({
-    keep: { duration: 18, interest: 48126n },
-    move: { duration: 16, interest: 3256n },
+    keep: { duration: 18, interest: 48126n, total: 348126n },
+    move: { duration: 16, interest: 3256n, total: 312256n },
     savings: 35870n,
     remaining: 69000n,
     feeAmount: 9000n,
@@ -22,6 +22,7 @@ it("charges only the remaining balance after the offer", () => {
   })
   expect(plan({ payment: "257.50" })?.move).toEqual({
     duration: 12,
+    total: 309000n,
     interest: 0n,
   })
   expect(plan({ payment: "257.49" })?.remaining).toBe(12n)
@@ -94,4 +95,17 @@ it("rejects invalid fields and waits for blank amounts", () => {
   for (const payment of ["", "0", "1000000000"])
     expect(plan({ payment })).toBeNull()
   expect(plan({ months: "1.5" })).toBeNull()
+})
+
+it("accepts the formatted promotional payment in its own locale", () => {
+  for (const lang of ["en", "de", "fr", "hi", "ar"]) {
+    const format = new Intl.NumberFormat(lang, { minimumFractionDigits: 2 })
+    expect(
+      plan(
+        { balance: format.format(12000), payment: format.format(1030) },
+        lang
+      )?.remaining
+    ).toBe(0n)
+  }
+  expect(plan({ payment: "10,30.00" })).toBeNull()
 })

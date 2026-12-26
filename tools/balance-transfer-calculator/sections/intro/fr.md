@@ -1,6 +1,6 @@
 ## Le transfert de solde vaut-il les frais ?
 
-Comparez le coût du maintien du solde sur votre carte actuelle à celui de son transfert vers une autre carte. Saisissez le solde total, le taux d’intérêt annuel et un paiement mensuel que vous pouvez maintenir. Utilisez une seule devise et saisissez les montants sans séparateur de milliers. Pour des frais de transfert de 3 %, saisissez 3. Pour une offre sans intérêts, saisissez 0 comme taux promotionnel.
+Comparez le coût du maintien du solde sur votre carte actuelle à celui de son transfert vers une autre carte. Saisissez le solde total, le taux d’intérêt annuel et un paiement mensuel que vous pouvez maintenir. Utilisez une seule devise. Pour des frais de transfert de 3 %, saisissez 3. Pour une offre sans intérêts, saisissez 0 comme taux promotionnel.
 
 Un taux plus bas peut tout de même coûter plus cher si vous êtes proche du remboursement. Le calculateur soustrait les frais de transfert et les intérêts de la nouvelle carte des intérêts que vous paieriez sur la carte actuelle. Il affiche un surcoût si le transfert est plus cher.
 

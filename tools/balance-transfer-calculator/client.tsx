@@ -167,13 +167,7 @@ export default function BalanceTransferCalculator({
                     <dl>
                       {line(m.duration, plan.duration.toLocaleString(lang))}
                       {line(m.interest, money(plan.interest))}
-                      {line(
-                        m.total,
-                        money(
-                          (key === "keep" ? result.start : result.transferred) +
-                            plan.interest
-                        )
-                      )}
+                      {line(m.total, money(plan.total))}
                     </dl>
                   )}
                 </div>

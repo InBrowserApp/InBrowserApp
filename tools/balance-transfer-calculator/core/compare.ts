@@ -13,9 +13,9 @@ type Field = (typeof fields)[number]
 export type InputValues = Record<Field, string>
 
 function parse(raw: string, key: Field, lang: string) {
-  const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
   const limit =
     key === "months" ? 0 : key === "balance" || key === "payment" ? 2 : 4
+  const parsed = parseDecimalText(raw, lang, { allowGrouping: limit === 2 })
   const problem =
     limit === 0 ? "monthsError" : limit === 2 ? "amountError" : "rateError"
   if (parsed.kind !== "valid" || !/^\d+(?:\.\d*)?$/.test(parsed.value))
@@ -39,6 +39,7 @@ function schedule(
   months = 0,
   intro = 0n
 ) {
+  const principal = balance
   let interest = 0n
   let remaining = balance
   for (let i = 1; i <= 1200; i++) {
@@ -48,7 +49,11 @@ function schedule(
     interest += cost
     balance += cost - payment
     if (i <= months) remaining = balance > 0n ? balance : 0n
-    if (balance <= 0n) return { remaining, plan: { duration: i, interest } }
+    if (balance <= 0n)
+      return {
+        remaining,
+        plan: { duration: i, interest, total: principal + interest },
+      }
   }
   return { remaining, plan: "long" as const }
 }
@@ -105,12 +110,10 @@ export function compare(input: InputValues, lang: string) {
   const savings =
     typeof keep === "string" || typeof move === "string"
       ? null
-      : keep.interest - move.interest - feeAmount
+      : keep.total - move.total
   return {
     errors,
     result: {
-      start,
-      transferred,
       feeAmount,
       remaining,
       target: target(transferred, months, BigInt(intro)),

@@ -1,6 +1,6 @@
 ## Czy przeniesienie zadłużenia opłaca się mimo opłaty?
 
-Porównaj koszt spłaty zadłużenia na obecnej karcie z kosztem przeniesienia go na inną kartę. Wpisz całe zadłużenie, roczne oprocentowanie i miesięczną wpłatę, na którą możesz sobie pozwolić. Użyj jednej waluty i wpisuj kwoty bez separatorów tysięcy. Przy opłacie za przeniesienie 3% wpisz 3. Jeśli oferta nie przewiduje odsetek, wpisz 0 jako oprocentowanie początkowe.
+Porównaj koszt spłaty zadłużenia na obecnej karcie z kosztem przeniesienia go na inną kartę. Wpisz całe zadłużenie, roczne oprocentowanie i miesięczną wpłatę, na którą możesz sobie pozwolić. Użyj jednej waluty. Przy opłacie za przeniesienie 3% wpisz 3. Jeśli oferta nie przewiduje odsetek, wpisz 0 jako oprocentowanie początkowe.
 
 Niższe oprocentowanie może mimo to oznaczać wyższy koszt, jeśli zadłużenie jest bliskie spłaty. Kalkulator odejmuje opłatę za przeniesienie i odsetki na nowej karcie od odsetek, które zapłacisz na obecnej. Jeśli przeniesienie jest droższe, pokazuje dodatkowy koszt.
 

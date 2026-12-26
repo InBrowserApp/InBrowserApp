@@ -1,6 +1,6 @@
 ## Bakiye transferi ücretine değer mi?
 
-Mevcut kart borcunuzu korumanın maliyetini başka bir karta taşımanın maliyetiyle karşılaştırın. Toplam borcu, yıllık faiz oranını ve sürdürebileceğiniz bir aylık ödeme tutarını girin. Tek bir para birimi kullanın ve tutarları binlik ayırıcı olmadan girin. %3 transfer ücreti için 3 girin. Faizsiz teklif için başlangıç oranına 0 girin.
+Mevcut kart borcunuzu korumanın maliyetini başka bir karta taşımanın maliyetiyle karşılaştırın. Toplam borcu, yıllık faiz oranını ve sürdürebileceğiniz bir aylık ödeme tutarını girin. Tek bir para birimi kullanın. %3 transfer ücreti için 3 girin. Faizsiz teklif için başlangıç oranına 0 girin.
 
 Kart borcunuzu kapatmaya yakınsanız daha düşük faiz oranı bile daha pahalıya mal olabilir. Hesaplama aracı transfer ücretini ve yeni kartın faizini mevcut kartta ödeyeceğiniz faizden çıkarır. Transfer daha pahalıysa ek maliyeti gösterir.
 

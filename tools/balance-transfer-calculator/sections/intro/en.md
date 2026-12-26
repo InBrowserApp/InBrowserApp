@@ -1,6 +1,6 @@
 ## Is a balance transfer worth the fee?
 
-Compare the cost of keeping your current card balance with moving it to another card. Enter the full balance, the annual interest rate (APR) and a monthly payment you can sustain. Use one currency and enter amounts without thousands separators. For a 3% transfer fee, enter 3. For an interest-free offer, enter 0 as the introductory rate.
+Compare the cost of keeping your current card balance with moving it to another card. Enter the full balance, the annual interest rate (APR) and a monthly payment you can sustain. Use one currency for all amounts. For a 3% transfer fee, enter 3. For an interest-free offer, enter 0 as the introductory rate.
 
 A lower rate can still cost more if you are close to paying off the card. The calculator subtracts both the transfer fee and interest on the new card from the interest you would pay on the current card. It shows extra cost when the transfer is more expensive.
 

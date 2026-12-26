@@ -1,6 +1,6 @@
 ## A comissão de transferência compensa?
 
-Compare o custo de manter o saldo no cartão atual com o de o transferir para outro cartão. Introduza o saldo total, a taxa de juro anual e um pagamento mensal que consiga manter. Use uma só moeda e introduza os montantes sem separadores de milhares. Para uma comissão de transferência de 3 %, introduza 3. Para uma oferta sem juros, introduza 0 como taxa promocional.
+Compare o custo de manter o saldo no cartão atual com o de o transferir para outro cartão. Introduza o saldo total, a taxa de juro anual e um pagamento mensal que consiga manter. Use uma só moeda. Para uma comissão de transferência de 3 %, introduza 3. Para uma oferta sem juros, introduza 0 como taxa promocional.
 
 Uma taxa mais baixa pode ainda assim custar mais se estiver perto de liquidar o cartão. A calculadora subtrai a comissão de transferência e os juros do novo cartão aos juros que pagaria no cartão atual. Se a transferência for mais cara, mostra o custo adicional.
 

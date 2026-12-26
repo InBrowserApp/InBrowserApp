@@ -1,6 +1,6 @@
 ## ¿Compensa la comisión de transferencia?
 
-Compara el coste de mantener el saldo en tu tarjeta actual con el de trasladarlo a otra tarjeta. Introduce el saldo completo, el tipo de interés anual y un pago mensual que puedas mantener. Usa una sola moneda e introduce los importes sin separadores de miles. Para una comisión del 3 %, introduce 3. Para una oferta sin intereses, introduce 0 como tipo promocional.
+Compara el coste de mantener el saldo en tu tarjeta actual con el de trasladarlo a otra tarjeta. Introduce el saldo completo, el tipo de interés anual y un pago mensual que puedas mantener. Usa una sola moneda. Para una comisión del 3 %, introduce 3. Para una oferta sin intereses, introduce 0 como tipo promocional.
 
 Un tipo más bajo puede resultar más caro si estás cerca de liquidar la tarjeta. La calculadora resta la comisión de transferencia y los intereses de la nueva tarjeta de los intereses que pagarías con la tarjeta actual. Si la transferencia cuesta más, muestra el coste adicional.
 

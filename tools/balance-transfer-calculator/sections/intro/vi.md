@@ -1,6 +1,6 @@
 ## Chuyển dư nợ có đáng trả phí không?
 
-So sánh chi phí giữ dư nợ trên thẻ hiện tại với chuyển sang thẻ khác. Nhập toàn bộ dư nợ, lãi suất năm và số tiền có thể trả đều mỗi tháng. Dùng một loại tiền và nhập số tiền không có dấu phân cách hàng nghìn. Nếu phí chuyển là 3%, nhập 3; nếu ưu đãi miễn lãi, nhập 0 cho lãi suất ưu đãi.
+So sánh chi phí giữ dư nợ trên thẻ hiện tại với chuyển sang thẻ khác. Nhập toàn bộ dư nợ, lãi suất năm và số tiền có thể trả đều mỗi tháng. Dùng một loại tiền. Nếu phí chuyển là 3%, nhập 3; nếu ưu đãi miễn lãi, nhập 0 cho lãi suất ưu đãi.
 
 Lãi suất thấp hơn vẫn có thể tốn kém hơn nếu bạn sắp trả hết nợ. Máy tính lấy tiền lãi trên thẻ hiện tại trừ phí chuyển và lãi trên thẻ mới; nếu chuyển tốn hơn, máy hiển thị chi phí tăng thêm.
 

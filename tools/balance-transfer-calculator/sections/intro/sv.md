@@ -1,6 +1,6 @@
 ## Är överföringsavgiften värd det?
 
-Jämför kostnaden för att behålla skulden på ditt nuvarande kreditkort med att flytta den till ett annat kort. Ange hela saldot, årsräntan och en månadsbetalning som du kan upprätthålla. Använd en valuta och ange belopp utan tusentalsavgränsare. Vid en överföringsavgift på 3 % anger du 3. Vid ett räntefritt erbjudande anger du 0 som kampanjränta.
+Jämför kostnaden för att behålla skulden på ditt nuvarande kreditkort med att flytta den till ett annat kort. Ange hela saldot, årsräntan och en månadsbetalning som du kan upprätthålla. Använd. Vid en överföringsavgift på 3 % anger du 3. Vid ett räntefritt erbjudande anger du 0 som kampanjränta.
 
 En lägre ränta kan ändå kosta mer om du snart har betalat av kortet. Kalkylatorn drar av överföringsavgiften och räntan på det nya kortet från räntan du skulle betala på det nuvarande kortet. Den visar extrakostnaden om överföringen är dyrare.
 

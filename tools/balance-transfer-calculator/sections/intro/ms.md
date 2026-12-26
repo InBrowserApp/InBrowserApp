@@ -1,6 +1,6 @@
 ## Adakah pindahan baki berbaloi dengan fi yang dikenakan?
 
-Bandingkan kos mengekalkan baki pada kad semasa dengan memindahkannya ke kad lain. Masukkan seluruh baki, kadar faedah tahunan dan bayaran bulanan yang mampu dikekalkan. Gunakan satu mata wang dan masukkan amaun tanpa pemisah ribu. Untuk fi pindahan 3%, masukkan 3. Untuk tawaran tanpa faedah, masukkan 0 sebagai kadar promosi.
+Bandingkan kos mengekalkan baki pada kad semasa dengan memindahkannya ke kad lain. Masukkan seluruh baki, kadar faedah tahunan dan bayaran bulanan yang mampu dikekalkan. Gunakan satu mata wang. Untuk fi pindahan 3%, masukkan 3. Untuk tawaran tanpa faedah, masukkan 0 sebagai kadar promosi.
 
 Kadar lebih rendah masih boleh menelan kos lebih tinggi jika baki hampir selesai dibayar. Kalkulator menolak fi pindahan dan faedah kad baharu daripada faedah kad semasa, dan menunjukkan kos tambahan jika pindahan lebih mahal.
 

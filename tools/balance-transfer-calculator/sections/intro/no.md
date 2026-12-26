@@ -1,6 +1,6 @@
 ## Er overføringsgebyret verdt det?
 
-Sammenlign kostnaden ved å beholde saldoen på dagens kredittkort med å overføre den til et annet kort. Skriv inn hele saldoen, årlig rente og en månedlig betaling du kan opprettholde. Bruk én valuta og skriv beløp uten tusenskilletegn. Ved 3 % overføringsgebyr skriver du 3. Ved et rentefritt tilbud skriver du 0 som kampanjerente.
+Sammenlign kostnaden ved å beholde saldoen på dagens kredittkort med å overføre den til et annet kort. Skriv inn hele saldoen, årlig rente og en månedlig betaling du kan opprettholde. Bruk én valuta. Ved 3 % overføringsgebyr skriver du 3. Ved et rentefritt tilbud skriver du 0 som kampanjerente.
 
 En lavere rente kan likevel koste mer hvis du snart er ferdig med nedbetalingen. Kalkulatoren trekker overføringsgebyret og rentene på det nye kortet fra rentene du ville betalt på det nåværende kortet. Den viser ekstrakostnaden hvis overføringen er dyrere.
 

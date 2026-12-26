@@ -1,6 +1,6 @@
 ## Apakah transfer saldo sepadan dengan biayanya?
 
-Bandingkan biaya mempertahankan saldo di kartu saat ini dengan memindahkannya ke kartu lain. Masukkan seluruh saldo, suku bunga tahunan, dan pembayaran bulanan yang mampu Anda pertahankan. Gunakan satu mata uang dan masukkan jumlah tanpa pemisah ribuan. Untuk biaya transfer 3%, masukkan 3. Untuk penawaran bebas bunga, masukkan 0 sebagai suku bunga promosi.
+Bandingkan biaya mempertahankan saldo di kartu saat ini dengan memindahkannya ke kartu lain. Masukkan seluruh saldo, suku bunga tahunan, dan pembayaran bulanan yang mampu Anda pertahankan. Gunakan satu mata uang. Untuk biaya transfer 3%, masukkan 3. Untuk penawaran bebas bunga, masukkan 0 sebagai suku bunga promosi.
 
 Suku bunga lebih rendah tetap bisa lebih mahal jika utang hampir lunas. Kalkulator mengurangi bunga pada kartu saat ini dengan biaya transfer dan bunga kartu baru. Biaya tambahan ditampilkan jika transfer lebih mahal.
 

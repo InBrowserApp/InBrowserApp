@@ -1,6 +1,6 @@
 ## Is de overdrachtsvergoeding het waard?
 
-Vergelijk de kosten van het saldo op je huidige creditcard met die van overdracht naar een andere kaart. Vul het volledige saldo, de jaarlijkse rente en een maandelijkse betaling in die je kunt volhouden. Gebruik één valuta en vul bedragen zonder duizendtalscheiding in. Vul bij 3 % overdrachtskosten 3 in. Vul bij een rentevrij aanbod 0 in als actierente.
+Vergelijk de kosten van het saldo op je huidige creditcard met die van overdracht naar een andere kaart. Vul het volledige saldo, de jaarlijkse rente en een maandelijkse betaling in die je kunt volhouden. Gebruik één valuta. Vul bij 3 % overdrachtskosten 3 in. Vul bij een rentevrij aanbod 0 in als actierente.
 
 Een lager tarief kan toch meer kosten als je de kaart bijna hebt afgelost. De calculator trekt de overdrachtskosten en rente op de nieuwe kaart af van de rente die je op de huidige kaart zou betalen. Als overdracht duurder is, toont hij de extra kosten.
 

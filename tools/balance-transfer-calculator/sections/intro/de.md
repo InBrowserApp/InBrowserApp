@@ -1,6 +1,6 @@
 ## Lohnt sich die Übertragungsgebühr?
 
-Vergleiche die Kosten des bestehenden Kreditkartensaldos mit denen einer Übertragung auf eine andere Karte. Gib den gesamten Saldo, den jährlichen Zinssatz und eine monatliche Zahlung ein, die du dauerhaft leisten kannst. Verwende eine Währung und gib Beträge ohne Tausendertrennzeichen ein. Bei 3 % Übertragungsgebühr gib 3 ein; für ein zinsfreies Angebot gib beim Aktionszins 0 ein.
+Vergleiche die Kosten des bestehenden Kreditkartensaldos mit denen einer Übertragung auf eine andere Karte. Gib den gesamten Saldo, den jährlichen Zinssatz und eine monatliche Zahlung ein, die du dauerhaft leisten kannst. Verwende eine Währung. Bei 3 % Übertragungsgebühr gib 3 ein; für ein zinsfreies Angebot gib beim Aktionszins 0 ein.
 
 Ein niedrigerer Zinssatz kann trotzdem mehr kosten, wenn die Karte bald abbezahlt ist. Der Rechner zieht Übertragungsgebühr und Zinsen der neuen Karte von den Zinsen ab, die auf der bisherigen Karte anfallen würden. Ist die Übertragung teurer, zeigt er die Mehrkosten an.
 

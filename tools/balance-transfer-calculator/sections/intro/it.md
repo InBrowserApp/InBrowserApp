@@ -1,6 +1,6 @@
 ## La commissione di trasferimento conviene?
 
-Confronta il costo di mantenere il saldo sulla carta attuale con quello di trasferirlo su un’altra carta. Inserisci il saldo totale, il tasso di interesse annuo e un pagamento mensile sostenibile. Usa una sola valuta e inserisci gli importi senza separatori delle migliaia. Per una commissione del 3 %, inserisci 3. Per un’offerta senza interessi, inserisci 0 come tasso promozionale.
+Confronta il costo di mantenere il saldo sulla carta attuale con quello di trasferirlo su un’altra carta. Inserisci il saldo totale, il tasso di interesse annuo e un pagamento mensile sostenibile. Usa una sola valuta. Per una commissione del 3 %, inserisci 3. Per un’offerta senza interessi, inserisci 0 come tasso promozionale.
 
 Un tasso più basso può comunque costare di più se sei vicino all’estinzione. Il calcolatore sottrae la commissione di trasferimento e gli interessi della nuova carta dagli interessi che pagheresti sulla carta attuale. Se il trasferimento costa di più, mostra il costo aggiuntivo.
 
