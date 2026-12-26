@@ -18449,6 +18449,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "bolt-circle-calculator",
+    category: "3d-cad",
+    secondaryCategories: ["math"],
+    icon: "radius",
+    tags: [
+      "bolt circle calculator",
+      "PCD",
+      "pitch circle diameter",
+      "bolt hole pattern",
+      "hole coordinates",
+      "flange",
+      "CNC",
+      "bolt circle layout",
+      "DXF",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة دائرة الثقوب",
+        description:
+          "احسب إحداثيات X وY لثقوب متساوية التباعد من قطر دائرة مراكزها (PCD) أو المسافة بين الثقوب المتجاورة. عاين التوزيع وصدّره بصيغة CSV أو DXF.",
+      },
+      de: {
+        name: "Lochkreisrechner",
+        description:
+          "X- und Y-Koordinaten gleichmäßig verteilter Bohrungen aus Lochkreisdurchmesser (PCD) oder Abstand benachbarter Bohrungen berechnen. Lochbild ansehen und CSV oder DXF exportieren.",
+      },
+      en: {
+        name: "Bolt Circle Calculator",
+        description:
+          "Find X and Y coordinates for evenly spaced holes from the pitch circle diameter (PCD) or adjacent hole spacing. Preview the pattern and export CSV or DXF.",
+      },
+      es: {
+        name: "Calculadora de círculo de taladros",
+        description:
+          "Calcula las coordenadas X e Y de agujeros equidistantes a partir del diámetro del círculo de taladros (PCD) o la distancia entre agujeros vecinos. Visualiza la distribución y exporta CSV o DXF.",
+      },
+      fr: {
+        name: "Calculateur de cercle de perçage",
+        description:
+          "Calculez les coordonnées X et Y de trous régulièrement espacés à partir du diamètre du cercle de perçage (PCD) ou de la distance entre trous voisins. Prévisualisez et exportez en CSV ou DXF.",
+      },
+      he: {
+        name: "מחשבון מעגל חורים",
+        description:
+          "חישוב קואורדינטות X ו־Y לחורים במרווחים שווים לפי קוטר מעגל המרכזים (PCD) או המרחק בין חורים סמוכים. הצגת התבנית וייצוא ל־CSV או DXF.",
+      },
+      hi: {
+        name: "बोल्ट सर्कल कैलकुलेटर",
+        description:
+          "पिच सर्कल व्यास (PCD) या आसन्न छेदों के केंद्रों की दूरी से समान दूरी पर बने छेदों के X और Y निर्देशांक निकालें। पैटर्न देखें और CSV या DXF में निर्यात करें।",
+      },
+      id: {
+        name: "Kalkulator Lingkar Baut",
+        description:
+          "Hitung koordinat X dan Y lubang berjarak sama dari diameter lingkar baut (PCD) atau jarak pusat lubang yang bersebelahan. Pratinjau pola dan ekspor CSV atau DXF.",
+      },
+      it: {
+        name: "Calcolatore circonferenza di foratura",
+        description:
+          "Calcola le coordinate X e Y di fori equidistanti dal diametro della circonferenza di foratura (PCD) o dalla distanza tra fori adiacenti. Visualizza la disposizione ed esporta CSV o DXF.",
+      },
+      ja: {
+        name: "ボルト穴ピッチ円計算機",
+        description:
+          "ピッチ円直径（PCD）または隣接穴の中心間距離から等間隔の穴の X・Y 座標を計算します。配置を確認し CSV や DXF に出力できます。",
+      },
+      ko: {
+        name: "볼트 홀 원 계산기",
+        description:
+          "피치 원 지름(PCD) 또는 인접 홀 중심 간 거리로 균등 배치된 홀의 X, Y 좌표를 계산합니다. 배치를 미리 보고 CSV 또는 DXF로 내보내세요.",
+      },
+      ms: {
+        name: "Kalkulator Bulatan Bolt",
+        description:
+          "Cari koordinat X dan Y bagi lubang sama jarak daripada diameter bulatan pic (PCD) atau jarak pusat lubang bersebelahan. Pratonton corak dan eksport CSV atau DXF.",
+      },
+      nl: {
+        name: "Steekcirkel berekenen",
+        description:
+          "Bereken X- en Y-coördinaten van gelijkmatig verdeelde gaten uit de steekcirkeldiameter (PCD) of de afstand tussen aangrenzende gaten. Bekijk het patroon en exporteer CSV of DXF.",
+      },
+      no: {
+        name: "Boltsirkelkalkulator",
+        description:
+          "Finn X- og Y-koordinater for jevnt fordelte hull fra boltsirkeldiameter (PCD) eller avstanden mellom nabohull. Se hullmønsteret og eksporter CSV eller DXF.",
+      },
+      pl: {
+        name: "Kalkulator okręgu otworów",
+        description:
+          "Oblicz współrzędne X i Y równomiernie rozmieszczonych otworów na podstawie średnicy okręgu podziałowego (PCD) lub odległości między sąsiednimi otworami. Zobacz układ i wyeksportuj CSV lub DXF.",
+      },
+      pt: {
+        name: "Calculadora de círculo de furação",
+        description:
+          "Calcule as coordenadas X e Y de furos igualmente espaçados pelo diâmetro do círculo de furação (PCD) ou pela distância entre furos adjacentes. Visualize a distribuição e exporte CSV ou DXF.",
+      },
+      ru: {
+        name: "Калькулятор окружности отверстий",
+        description:
+          "Рассчитайте координаты X и Y равноотстоящих отверстий по диаметру окружности центров (PCD) или расстоянию между соседними отверстиями. Просмотрите схему и экспортируйте CSV или DXF.",
+      },
+      sv: {
+        name: "Bultcirkelkalkylator",
+        description:
+          "Beräkna X- och Y-koordinater för jämnt fördelade hål från bultcirkeldiameter (PCD) eller avståndet mellan intilliggande hål. Förhandsgranska mönstret och exportera CSV eller DXF.",
+      },
+      th: {
+        name: "เครื่องคำนวณวงกลมรูโบลต์",
+        description:
+          "หาพิกัด X และ Y ของรูที่เว้นระยะเท่ากันจากเส้นผ่านศูนย์กลางวงพิตช์ (PCD) หรือระยะระหว่างศูนย์กลางรูข้างเคียง ดูผังและส่งออก CSV หรือ DXF",
+      },
+      tr: {
+        name: "Cıvata Dairesi Hesaplayıcı",
+        description:
+          "Eşit aralıklı deliklerin X ve Y koordinatlarını bölüm dairesi çapından (PCD) veya komşu delikler arasındaki mesafeden hesaplayın. Düzeni görüntüleyin ve CSV veya DXF olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Máy tính vòng bu lông",
+        description:
+          "Tính tọa độ X và Y của các lỗ cách đều từ đường kính vòng chia (PCD) hoặc khoảng cách tâm hai lỗ kề nhau. Xem bố trí và xuất CSV hoặc DXF.",
+      },
+      "zh-CN": {
+        name: "螺栓孔分布圆计算器",
+        description:
+          "根据分布圆直径（PCD）或相邻孔中心距计算等间距孔的 X、Y 坐标。预览孔位并导出 CSV 或 DXF。",
+      },
+      "zh-TW": {
+        name: "螺栓孔節圓計算機",
+        description:
+          "根據節圓直徑（PCD）或相鄰孔中心距計算等間距孔的 X、Y 座標。預覽孔位並匯出 CSV 或 DXF。",
+      },
+    },
+    relatedTools: [
+      "dxf-viewer",
+      "cad-measurement",
+      "circle-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "bond-yield-calculator",
     category: "finance",
     icon: "landmark",
@@ -196310,6 +196450,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "bmi-calculator",
       "body-fat-calculator",
       "waist-to-height-ratio-calculator",
+      "unit-converter",
+    ],
+  },
+  "bolt-circle-calculator": {
+    slug: "bolt-circle-calculator",
+    category: "3d-cad",
+    secondaryCategories: ["math"],
+    icon: "radius",
+    tags: [
+      "bolt circle calculator",
+      "PCD",
+      "pitch circle diameter",
+      "bolt hole pattern",
+      "hole coordinates",
+      "flange",
+      "CNC",
+      "bolt circle layout",
+      "DXF",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة دائرة الثقوب",
+        description:
+          "احسب إحداثيات X وY لثقوب متساوية التباعد من قطر دائرة مراكزها (PCD) أو المسافة بين الثقوب المتجاورة. عاين التوزيع وصدّره بصيغة CSV أو DXF.",
+      },
+      de: {
+        name: "Lochkreisrechner",
+        description:
+          "X- und Y-Koordinaten gleichmäßig verteilter Bohrungen aus Lochkreisdurchmesser (PCD) oder Abstand benachbarter Bohrungen berechnen. Lochbild ansehen und CSV oder DXF exportieren.",
+      },
+      en: {
+        name: "Bolt Circle Calculator",
+        description:
+          "Find X and Y coordinates for evenly spaced holes from the pitch circle diameter (PCD) or adjacent hole spacing. Preview the pattern and export CSV or DXF.",
+      },
+      es: {
+        name: "Calculadora de círculo de taladros",
+        description:
+          "Calcula las coordenadas X e Y de agujeros equidistantes a partir del diámetro del círculo de taladros (PCD) o la distancia entre agujeros vecinos. Visualiza la distribución y exporta CSV o DXF.",
+      },
+      fr: {
+        name: "Calculateur de cercle de perçage",
+        description:
+          "Calculez les coordonnées X et Y de trous régulièrement espacés à partir du diamètre du cercle de perçage (PCD) ou de la distance entre trous voisins. Prévisualisez et exportez en CSV ou DXF.",
+      },
+      he: {
+        name: "מחשבון מעגל חורים",
+        description:
+          "חישוב קואורדינטות X ו־Y לחורים במרווחים שווים לפי קוטר מעגל המרכזים (PCD) או המרחק בין חורים סמוכים. הצגת התבנית וייצוא ל־CSV או DXF.",
+      },
+      hi: {
+        name: "बोल्ट सर्कल कैलकुलेटर",
+        description:
+          "पिच सर्कल व्यास (PCD) या आसन्न छेदों के केंद्रों की दूरी से समान दूरी पर बने छेदों के X और Y निर्देशांक निकालें। पैटर्न देखें और CSV या DXF में निर्यात करें।",
+      },
+      id: {
+        name: "Kalkulator Lingkar Baut",
+        description:
+          "Hitung koordinat X dan Y lubang berjarak sama dari diameter lingkar baut (PCD) atau jarak pusat lubang yang bersebelahan. Pratinjau pola dan ekspor CSV atau DXF.",
+      },
+      it: {
+        name: "Calcolatore circonferenza di foratura",
+        description:
+          "Calcola le coordinate X e Y di fori equidistanti dal diametro della circonferenza di foratura (PCD) o dalla distanza tra fori adiacenti. Visualizza la disposizione ed esporta CSV o DXF.",
+      },
+      ja: {
+        name: "ボルト穴ピッチ円計算機",
+        description:
+          "ピッチ円直径（PCD）または隣接穴の中心間距離から等間隔の穴の X・Y 座標を計算します。配置を確認し CSV や DXF に出力できます。",
+      },
+      ko: {
+        name: "볼트 홀 원 계산기",
+        description:
+          "피치 원 지름(PCD) 또는 인접 홀 중심 간 거리로 균등 배치된 홀의 X, Y 좌표를 계산합니다. 배치를 미리 보고 CSV 또는 DXF로 내보내세요.",
+      },
+      ms: {
+        name: "Kalkulator Bulatan Bolt",
+        description:
+          "Cari koordinat X dan Y bagi lubang sama jarak daripada diameter bulatan pic (PCD) atau jarak pusat lubang bersebelahan. Pratonton corak dan eksport CSV atau DXF.",
+      },
+      nl: {
+        name: "Steekcirkel berekenen",
+        description:
+          "Bereken X- en Y-coördinaten van gelijkmatig verdeelde gaten uit de steekcirkeldiameter (PCD) of de afstand tussen aangrenzende gaten. Bekijk het patroon en exporteer CSV of DXF.",
+      },
+      no: {
+        name: "Boltsirkelkalkulator",
+        description:
+          "Finn X- og Y-koordinater for jevnt fordelte hull fra boltsirkeldiameter (PCD) eller avstanden mellom nabohull. Se hullmønsteret og eksporter CSV eller DXF.",
+      },
+      pl: {
+        name: "Kalkulator okręgu otworów",
+        description:
+          "Oblicz współrzędne X i Y równomiernie rozmieszczonych otworów na podstawie średnicy okręgu podziałowego (PCD) lub odległości między sąsiednimi otworami. Zobacz układ i wyeksportuj CSV lub DXF.",
+      },
+      pt: {
+        name: "Calculadora de círculo de furação",
+        description:
+          "Calcule as coordenadas X e Y de furos igualmente espaçados pelo diâmetro do círculo de furação (PCD) ou pela distância entre furos adjacentes. Visualize a distribuição e exporte CSV ou DXF.",
+      },
+      ru: {
+        name: "Калькулятор окружности отверстий",
+        description:
+          "Рассчитайте координаты X и Y равноотстоящих отверстий по диаметру окружности центров (PCD) или расстоянию между соседними отверстиями. Просмотрите схему и экспортируйте CSV или DXF.",
+      },
+      sv: {
+        name: "Bultcirkelkalkylator",
+        description:
+          "Beräkna X- och Y-koordinater för jämnt fördelade hål från bultcirkeldiameter (PCD) eller avståndet mellan intilliggande hål. Förhandsgranska mönstret och exportera CSV eller DXF.",
+      },
+      th: {
+        name: "เครื่องคำนวณวงกลมรูโบลต์",
+        description:
+          "หาพิกัด X และ Y ของรูที่เว้นระยะเท่ากันจากเส้นผ่านศูนย์กลางวงพิตช์ (PCD) หรือระยะระหว่างศูนย์กลางรูข้างเคียง ดูผังและส่งออก CSV หรือ DXF",
+      },
+      tr: {
+        name: "Cıvata Dairesi Hesaplayıcı",
+        description:
+          "Eşit aralıklı deliklerin X ve Y koordinatlarını bölüm dairesi çapından (PCD) veya komşu delikler arasındaki mesafeden hesaplayın. Düzeni görüntüleyin ve CSV veya DXF olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Máy tính vòng bu lông",
+        description:
+          "Tính tọa độ X và Y của các lỗ cách đều từ đường kính vòng chia (PCD) hoặc khoảng cách tâm hai lỗ kề nhau. Xem bố trí và xuất CSV hoặc DXF.",
+      },
+      "zh-CN": {
+        name: "螺栓孔分布圆计算器",
+        description:
+          "根据分布圆直径（PCD）或相邻孔中心距计算等间距孔的 X、Y 坐标。预览孔位并导出 CSV 或 DXF。",
+      },
+      "zh-TW": {
+        name: "螺栓孔節圓計算機",
+        description:
+          "根據節圓直徑（PCD）或相鄰孔中心距計算等間距孔的 X、Y 座標。預覽孔位並匯出 CSV 或 DXF。",
+      },
+    },
+    relatedTools: [
+      "dxf-viewer",
+      "cad-measurement",
+      "circle-calculator",
       "unit-converter",
     ],
   },

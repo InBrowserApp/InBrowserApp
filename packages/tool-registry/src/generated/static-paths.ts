@@ -12606,6 +12606,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bolt-circle-calculator",
+    language: "ar",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "de",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "en",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "es",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "fr",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "he",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "hi",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "id",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "it",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "ja",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "ko",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "ms",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "nl",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "no",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "pl",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "pt",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "ru",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "sv",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "th",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "tr",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "vi",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "bolt-circle-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bond-yield-calculator",
     language: "ar",
   },

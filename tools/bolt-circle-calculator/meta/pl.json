@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator okręgu otworów",
+  "description": "Oblicz współrzędne X i Y równomiernie rozmieszczonych otworów na podstawie średnicy okręgu podziałowego (PCD) lub odległości między sąsiednimi otworami. Zobacz układ i wyeksportuj CSV lub DXF."
+}

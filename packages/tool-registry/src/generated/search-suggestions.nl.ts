@@ -688,6 +688,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-surface-area-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Steekcirkel berekenen",
+    slug: "bolt-circle-calculator",
+  },
+  {
     category: "finance",
     name: "Obligatierendement berekenen",
     slug: "bond-yield-calculator",

@@ -688,6 +688,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-surface-area-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Boltsirkelkalkulator",
+    slug: "bolt-circle-calculator",
+  },
+  {
     category: "finance",
     name: "Beregn avkastning på obligasjoner",
     slug: "bond-yield-calculator",

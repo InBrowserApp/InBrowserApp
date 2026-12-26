@@ -1,0 +1,4 @@
+{
+  "name": "Boltsirkelkalkulator",
+  "description": "Finn X- og Y-koordinater for jevnt fordelte hull fra boltsirkeldiameter (PCD) eller avstanden mellom nabohull. Se hullmønsteret og eksporter CSV eller DXF."
+}

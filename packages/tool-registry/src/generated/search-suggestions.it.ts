@@ -688,6 +688,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-surface-area-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Calcolatore circonferenza di foratura",
+    slug: "bolt-circle-calculator",
+  },
+  {
     category: "finance",
     name: "Calcolo del rendimento delle obbligazioni",
     slug: "bond-yield-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Lochkreisrechner",
+  "description": "X- und Y-Koordinaten gleichmäßig verteilter Bohrungen aus Lochkreisdurchmesser (PCD) oder Abstand benachbarter Bohrungen berechnen. Lochbild ansehen und CSV oder DXF exportieren."
+}

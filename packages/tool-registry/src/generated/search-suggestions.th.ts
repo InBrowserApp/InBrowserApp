@@ -688,6 +688,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-surface-area-calculator",
   },
   {
+    category: "3d-cad",
+    name: "เครื่องคำนวณวงกลมรูโบลต์",
+    slug: "bolt-circle-calculator",
+  },
+  {
     category: "finance",
     name: "เครื่องคำนวณผลตอบแทนตราสารหนี้",
     slug: "bond-yield-calculator",

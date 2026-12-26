@@ -688,6 +688,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-surface-area-calculator",
   },
   {
+    category: "3d-cad",
+    name: "볼트 홀 원 계산기",
+    slug: "bolt-circle-calculator",
+  },
+  {
     category: "finance",
     name: "채권 수익률 계산기",
     slug: "bond-yield-calculator",
