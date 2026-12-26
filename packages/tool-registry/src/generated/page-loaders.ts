@@ -401,6 +401,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "download-time-calculator": () =>
     import("@tool/download-time-calculator/page"),
   "drum-machine": () => import("@tool/drum-machine/page"),
+  "drywall-calculator": () => import("@tool/drywall-calculator/page"),
   "duplicate-file-finder": () => import("@tool/duplicate-file-finder/page"),
   "duration-calculator": () => import("@tool/duration-calculator/page"),
   "dwg-to-dxf-converter": () => import("@tool/dwg-to-dxf-converter/page"),

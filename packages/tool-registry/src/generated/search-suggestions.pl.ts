@@ -1553,6 +1553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "drum-machine",
   },
   {
+    category: "math",
+    name: "Kalkulator płyt gipsowo-kartonowych",
+    slug: "drywall-calculator",
+  },
+  {
     category: "developer",
     name: "Wyszukiwarka duplikatów plików",
     slug: "duplicate-file-finder",

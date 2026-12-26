@@ -28522,6 +28522,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "drywall-calculator",
+    language: "ar",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "de",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "en",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "es",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "fr",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "he",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "hi",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "id",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "it",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "ja",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "ko",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "ms",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "nl",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "no",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "pl",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "pt",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "ru",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "sv",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "th",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "tr",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "vi",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "drywall-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "duplicate-file-finder",
     language: "ar",
   },

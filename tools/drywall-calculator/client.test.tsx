@@ -1,0 +1,137 @@
+import { cleanup, fireEvent, render, screen } from "@testing-library/react"
+import { afterEach, expect, test, vi } from "vitest"
+import { estimate, type Plan } from "./core/estimate"
+import Calculator from "./client"
+import m from "./messages/en.json"
+
+afterEach(() => {
+  cleanup()
+  vi.unstubAllGlobals()
+})
+const plan: Plan = {
+  length: "5",
+  width: "4",
+  height: "2.5",
+  openings: "2",
+  area: "69.12",
+  sheetWidth: "1.2",
+  sheetLength: "2.4",
+  waste: "10",
+  price: "12",
+  ceiling: true,
+}
+test("includes the ceiling before waste and charges for whole sheets", () => {
+  expect(estimate(plan, true, "en").result).toEqual({
+    walls: "45",
+    ceilingArea: "20",
+    area: "63",
+    target: "69.3",
+    coverage: "2.88",
+    count: "25",
+    purchased: "72",
+    cost: "300",
+  })
+  expect(
+    estimate({ ...plan, ceiling: false, price: "" }, true, "en").result
+  ).toMatchObject({ count: "17", area: "43", cost: undefined })
+})
+test("rounds only after waste, including exact decimal multiples", () => {
+  const net = { ...plan, waste: "", height: "", openings: "invalid" }
+  expect(estimate(net, false, "en").result?.count).toBe("24")
+  expect(
+    estimate({ ...net, area: "69.120000001" }, false, "en").result?.count
+  ).toBe("25")
+  expect(
+    estimate({ ...net, area: "57.6", waste: "20" }, false, "en").result?.count
+  ).toBe("24")
+})
+test("validates only applicable dimensions, keeps quantity if just the price is invalid", () => {
+  const bad = {
+    ...plan,
+    width: "",
+    length: "-1",
+    height: "0",
+    sheetWidth: "x",
+    sheetLength: "1e2",
+    openings: "-1",
+    waste: "-1",
+    price: "1234567890123",
+  }
+  expect(estimate(bad, true, "en")).toEqual({
+    errors: {
+      length: "positive",
+      height: "positive",
+      sheetWidth: "invalid",
+      sheetLength: "invalid",
+      openings: "nonnegative",
+      waste: "nonnegative",
+      price: "invalid",
+    },
+  })
+  expect(estimate({ ...plan, price: "-5" }, true, "en")).toMatchObject({
+    errors: { price: "nonnegative" },
+    result: { count: "25", cost: undefined },
+  })
+  for (const key of [
+    "width",
+    "height",
+    "openings",
+    "sheetLength",
+    "sheetWidth",
+    "waste",
+  ]) {
+    expect(
+      estimate({ ...plan, [key]: "bad" }, true, "en").result
+    ).toBeUndefined()
+  }
+})
+const click = (name: string) =>
+  fireEvent.click(screen.getByRole("button", { name }))
+const edit = (label: string, value: string) =>
+  fireEvent.change(screen.getByLabelText(label, { exact: false }), {
+    target: { value },
+  })
+test("adjusts the order, copies it and recovers from excessive deductions", () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Calculator lang="en" messages={m} />)
+  screen.getByText("17")
+  fireEvent.click(screen.getByRole("checkbox"))
+  edit(m.price, "12")
+  screen.getByText("300")
+  click(m.copy)
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("Sheets to buy: 25\nSheet cost: 300")
+  )
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("Drywall sheet: 1.2 × 2.4 m")
+  )
+  edit(m.openings, "45")
+  expect(screen.getByRole("alert").textContent).toBe(m.tooLarge)
+  expect(screen.getByRole("button", { name: m.copy })).toHaveProperty(
+    "disabled",
+    true
+  )
+  edit(m.openings, "")
+  screen.getByText("65 m²")
+})
+test("retains each unit system, accepts custom sizes and resets from net area", () => {
+  render(<Calculator lang="de" messages={m} />)
+  screen.getByText("47,3 m²")
+  edit(m.width, "4,5")
+  click("ft")
+  click("4 × 12 ft")
+  screen.getByText("48 ft²")
+  click(m.area)
+  edit(m.area, "200")
+  edit(m.sheetLength, "11")
+  screen.getByText("5")
+  click("m")
+  click(m.room)
+  screen.getByText("47,5 m²")
+  click(m.area)
+  click(m.clear)
+  screen.getByText(m.empty)
+  click(m.example)
+  screen.getByText("17")
+})

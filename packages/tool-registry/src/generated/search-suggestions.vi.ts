@@ -1553,6 +1553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "drum-machine",
   },
   {
+    category: "math",
+    name: "Công cụ tính tấm thạch cao",
+    slug: "drywall-calculator",
+  },
+  {
     category: "developer",
     name: "Tìm tệp trùng lặp",
     slug: "duplicate-file-finder",

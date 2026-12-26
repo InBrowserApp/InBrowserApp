@@ -1,0 +1,81 @@
+/// <reference lib="es2023.intl" />
+import { parseDecimalText } from "@workspace/localized-number"
+import { Decimal } from "decimal.js"
+
+export type Field =
+  | "length"
+  | "width"
+  | "height"
+  | "openings"
+  | "area"
+  | "sheetWidth"
+  | "sheetLength"
+  | "waste"
+  | "price"
+export type Plan = Record<Field, string> & { ceiling: boolean }
+type ErrorKey = "invalid" | "positive" | "nonnegative" | "tooLarge"
+
+// Keep decimal products exact through the final whole-sheet threshold.
+const D = Decimal.clone({ precision: 96 })
+
+export function estimate(plan: Plan, room: boolean, lang: string) {
+  const errors: Partial<Record<Field, ErrorKey>> = {}
+  function read(key: Field) {
+    const text = plan[key].trim()
+    const optional = key === "openings" || key === "waste" || key === "price"
+    if (!text) return optional && key !== "price" ? new D(0) : undefined
+    const parsed = parseDecimalText(text, lang, { allowGrouping: false })
+    if (
+      parsed.kind !== "valid" ||
+      /[eE]/.test(text) ||
+      parsed.value.replace(/\D/g, "").length > 12
+    ) {
+      errors[key] = "invalid"
+      return
+    }
+    const value = new D(parsed.value)
+    if (optional ? value.lt(0) : value.lte(0)) {
+      errors[key] = optional ? "nonnegative" : "positive"
+      return
+    }
+    return value
+  }
+  const width = read("sheetWidth"),
+    length = read("sheetLength")
+  const waste = read("waste"),
+    price = read("price")
+  let walls, ceiling, net
+  if (room) {
+    const a = read("length"),
+      b = read("width"),
+      h = read("height"),
+      openings = read("openings")
+    if (a && b && h && openings) {
+      walls = a.plus(b).times(2).times(h)
+      if (openings.gte(walls)) errors.openings = "tooLarge"
+      else {
+        if (plan.ceiling) ceiling = a.times(b)
+        net = walls.minus(openings).plus(ceiling ?? 0)
+      }
+    }
+  } else net = read("area")
+  if (!net || !width || !length || !waste) return { errors }
+  const target = net.times(waste.plus(100)).div(100)
+  const coverage = width.times(length)
+  const count = target.div(coverage).ceil()
+  const format = new Intl.NumberFormat(lang, { maximumFractionDigits: 40 })
+  const show = (n: Decimal) => format.format(n.toFixed() as `${number}`)
+  return {
+    errors,
+    result: {
+      count: show(count),
+      cost: price && show(count.times(price)),
+      walls: walls && show(walls),
+      ceilingArea: ceiling && show(ceiling),
+      area: show(net),
+      target: show(target),
+      coverage: show(coverage),
+      purchased: show(count.times(coverage)),
+    },
+  }
+}
