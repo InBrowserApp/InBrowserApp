@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "ตัวแปลง dBu, dBV และโวลต์",
+    slug: "audio-level-converter",
+  },
+  {
+    category: "audio",
     name: "ปรับความดังเสียงตามค่า LUFS",
     slug: "audio-loudness-normalizer",
   },

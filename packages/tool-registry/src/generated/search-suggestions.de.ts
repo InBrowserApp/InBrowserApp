@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "dBu, dBV und Volt umrechnen",
+    slug: "audio-level-converter",
+  },
+  {
+    category: "audio",
     name: "Audio-Lautheit normalisieren",
     slug: "audio-loudness-normalizer",
   },

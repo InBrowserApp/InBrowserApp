@@ -1,0 +1,13 @@
+{
+  "edit": "Zmień dowolną wartość, aby przeliczyć pozostałe.",
+  "rms": "Napięcie RMS",
+  "peak": "Napięcie szczytowe",
+  "pp": "Napięcie międzyszczytowe",
+  "note": "Wartości szczytowe zakładają sinusoidę o środku w zerze.",
+  "voltageError": "Wpisz napięcie większe od zera.",
+  "levelError": "Wpisz poziom od −300 do +300 dB.",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj wartości",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

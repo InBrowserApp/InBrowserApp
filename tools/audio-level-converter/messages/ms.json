@@ -1,0 +1,13 @@
+{
+  "edit": "Ubah mana-mana nilai untuk menukar nilai lain.",
+  "rms": "Voltan RMS",
+  "peak": "Voltan puncak",
+  "pp": "Voltan puncak-ke-puncak",
+  "note": "Nilai puncak mengandaikan gelombang sinus berpusat pada sifar.",
+  "voltageError": "Masukkan voltan melebihi sifar.",
+  "levelError": "Masukkan aras dari −300 hingga +300 dB.",
+  "clear": "Kosongkan",
+  "copy": "Salin nilai",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

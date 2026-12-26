@@ -99,6 +99,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "audio-file-player": () => import("@tool/audio-file-player/page"),
   "audio-file-size-calculator": () =>
     import("@tool/audio-file-size-calculator/page"),
+  "audio-level-converter": () => import("@tool/audio-level-converter/page"),
   "audio-loudness-normalizer": () =>
     import("@tool/audio-loudness-normalizer/page"),
   "audio-noise-reduction": () => import("@tool/audio-noise-reduction/page"),

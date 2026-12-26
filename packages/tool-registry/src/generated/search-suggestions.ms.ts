@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Penukar dBu, dBV dan Volt",
+    slug: "audio-level-converter",
+  },
+  {
+    category: "audio",
     name: "Penyama Kelantangan Audio",
     slug: "audio-loudness-normalizer",
   },

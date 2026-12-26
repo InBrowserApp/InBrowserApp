@@ -1,0 +1,13 @@
+{
+  "edit": "Endre én verdi for å konvertere de andre.",
+  "rms": "RMS-spenning",
+  "peak": "Toppspenning",
+  "pp": "Topp-til-topp-spenning",
+  "note": "Toppverdiene forutsetter en sinusbølge sentrert rundt null.",
+  "voltageError": "Oppgi en spenning større enn null.",
+  "levelError": "Oppgi et nivå fra −300 til +300 dB.",
+  "clear": "Tøm",
+  "copy": "Kopier verdier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

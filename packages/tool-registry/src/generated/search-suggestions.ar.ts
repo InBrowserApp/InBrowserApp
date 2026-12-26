@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "محول dBu وdBV والفولت",
+    slug: "audio-level-converter",
+  },
+  {
+    category: "audio",
     name: "توحيد جهارة الصوت",
     slug: "audio-loudness-normalizer",
   },

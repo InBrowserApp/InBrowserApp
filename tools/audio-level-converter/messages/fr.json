@@ -1,0 +1,13 @@
+{
+  "edit": "Modifiez une valeur pour convertir les autres.",
+  "rms": "Tension efficace",
+  "peak": "Tension de crête",
+  "pp": "Tension crête à crête",
+  "note": "Les valeurs de crête supposent une sinusoïde centrée sur zéro.",
+  "voltageError": "Saisissez une tension supérieure à zéro.",
+  "levelError": "Saisissez un niveau de −300 à +300 dB.",
+  "clear": "Effacer",
+  "copy": "Copier les valeurs",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

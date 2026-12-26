@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Conversor de dBu, dBV y voltios",
+    slug: "audio-level-converter",
+  },
+  {
+    category: "audio",
     name: "Normalizador de sonoridad de audio",
     slug: "audio-loudness-normalizer",
   },

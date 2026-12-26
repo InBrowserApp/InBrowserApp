@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de dBu, dBV e volts",
+  "description": "Converta níveis de linha entre dBu, dBV e volts RMS. Confira tensões de pico e pico a pico para uma senoide, com exemplos de +4 dBu e −10 dBV."
+}

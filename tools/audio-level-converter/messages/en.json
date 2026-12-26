@@ -1,0 +1,13 @@
+{
+  "edit": "Edit any value to convert the others.",
+  "rms": "RMS voltage",
+  "peak": "Peak voltage",
+  "pp": "Peak-to-peak voltage",
+  "note": "Peak values assume a sine wave centered on zero.",
+  "voltageError": "Enter a voltage greater than zero.",
+  "levelError": "Enter a level from −300 to +300 dB.",
+  "clear": "Clear",
+  "copy": "Copy values",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

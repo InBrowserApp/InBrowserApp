@@ -1,0 +1,13 @@
+{
+  "edit": "Ändere einen Wert, um die anderen umzurechnen.",
+  "rms": "Effektivspannung",
+  "peak": "Spitzenspannung",
+  "pp": "Spitze-Spitze-Spannung",
+  "note": "Spitzenwerte gelten für eine um null zentrierte Sinuswelle.",
+  "voltageError": "Gib eine Spannung größer als null ein.",
+  "levelError": "Gib einen Pegel von −300 bis +300 dB ein.",
+  "clear": "Leeren",
+  "copy": "Werte kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

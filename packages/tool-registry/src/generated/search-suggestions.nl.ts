@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "dBu, dBV en volt omrekenen",
+    slug: "audio-level-converter",
+  },
+  {
+    category: "audio",
     name: "Audio normaliseren (LUFS)",
     slug: "audio-loudness-normalizer",
   },

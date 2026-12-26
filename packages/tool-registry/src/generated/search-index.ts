@@ -9391,6 +9391,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "audio-level-converter",
+    category: "audio",
+    secondaryCategories: ["science"],
+    icon: "audio-lines",
+    tags: [
+      "dBu to volts",
+      "dBV to volts",
+      "Vrms",
+      "Vpp",
+      "peak to peak voltage",
+      "line level",
+      "audio interface",
+      "RMS voltage",
+      "sine wave",
+    ],
+    locales: {
+      ar: {
+        name: "محول dBu وdBV والفولت",
+        description:
+          "حوّل مستويات الصوت بين dBu وdBV والفولت الفعال RMS، وافحص جهد الذروة والذروة إلى الذروة لموجة جيبية.",
+      },
+      de: {
+        name: "dBu, dBV und Volt umrechnen",
+        description:
+          "Wandle Audio-Line-Pegel zwischen dBu, dBV und Effektivspannung um. Prüfe Spitzen- und Spitze-Spitze-Spannung einer Sinuswelle mit Beispielen für +4 dBu und −10 dBV.",
+      },
+      en: {
+        name: "dBu, dBV and Volts Converter",
+        description:
+          "Convert audio line levels between dBu, dBV and RMS volts. Check peak and peak-to-peak voltages for a sine wave, with +4 dBu and −10 dBV examples.",
+      },
+      es: {
+        name: "Conversor de dBu, dBV y voltios",
+        description:
+          "Convierte niveles de línea entre dBu, dBV y voltios RMS. Consulta tensiones de pico y pico a pico para una onda senoidal, con ejemplos de +4 dBu y −10 dBV.",
+      },
+      fr: {
+        name: "Convertisseur dBu, dBV et volts",
+        description:
+          "Convertissez les niveaux ligne entre dBu, dBV et volts efficaces. Consultez les tensions de crête et crête à crête d’une sinusoïde, avec des exemples à +4 dBu et −10 dBV.",
+      },
+      he: {
+        name: "ממיר dBu, dBV ווולט",
+        description:
+          "המירו רמות קו בין dBu, ‏dBV ווולט RMS ובדקו מתח שיא ושיא לשיא לגל סינוס.",
+      },
+      hi: {
+        name: "dBu, dBV और वोल्ट कन्वर्टर",
+        description:
+          "ऑडियो लाइन स्तर dBu, dBV और RMS वोल्ट में बदलें। साइन तरंग के लिए पीक और पीक-टू-पीक वोल्टेज देखें।",
+      },
+      id: {
+        name: "Konverter dBu, dBV dan Volt",
+        description:
+          "Konversi level audio antara dBu, dBV dan volt RMS. Periksa tegangan puncak dan puncak-ke-puncak untuk gelombang sinus.",
+      },
+      it: {
+        name: "Convertitore dBu, dBV e volt",
+        description:
+          "Converti i livelli linea tra dBu, dBV e volt RMS. Verifica tensione di picco e picco-picco di una sinusoide, con esempi +4 dBu e −10 dBV.",
+      },
+      ja: {
+        name: "dBu・dBV・電圧変換ツール",
+        description:
+          "オーディオのラインレベルをdBu、dBV、実効電圧の間で変換します。正弦波のピーク電圧とピーク・ツー・ピーク電圧を確認でき、+4 dBuと−10 dBVの例も示します。",
+      },
+      ko: {
+        name: "dBu, dBV 및 전압 변환기",
+        description:
+          "오디오 라인 레벨을 dBu, dBV 및 RMS 전압 사이에서 변환합니다. 사인파의 피크 및 피크 투 피크 전압과 +4 dBu, −10 dBV 예시를 확인하세요.",
+      },
+      ms: {
+        name: "Penukar dBu, dBV dan Volt",
+        description:
+          "Tukar aras audio antara dBu, dBV dan volt RMS. Semak voltan puncak dan puncak-ke-puncak untuk gelombang sinus.",
+      },
+      nl: {
+        name: "dBu, dBV en volt omrekenen",
+        description:
+          "Reken lijnniveaus om tussen dBu, dBV en RMS-spanning. Bekijk piek- en piek-piekspanning voor een sinus, met voorbeelden van +4 dBu en −10 dBV.",
+      },
+      no: {
+        name: "Konverter dBu, dBV og volt",
+        description:
+          "Konverter linjenivåer mellom dBu, dBV og RMS-volt. Se topp- og topp-til-topp-spenning for en sinusbølge, med eksempler på +4 dBu og −10 dBV.",
+      },
+      pl: {
+        name: "Konwerter dBu, dBV i woltów",
+        description:
+          "Przeliczaj poziomy liniowe audio między dBu, dBV i napięciem RMS. Sprawdź napięcie szczytowe i międzyszczytowe sinusoidy na przykładach +4 dBu i −10 dBV.",
+      },
+      pt: {
+        name: "Conversor de dBu, dBV e volts",
+        description:
+          "Converta níveis de linha entre dBu, dBV e volts RMS. Confira tensões de pico e pico a pico para uma senoide, com exemplos de +4 dBu e −10 dBV.",
+      },
+      ru: {
+        name: "Конвертер dBu, dBV и вольт",
+        description:
+          "Переводите уровни аудиосигнала между dBu, dBV и действующим напряжением. Проверьте пиковое и размах напряжения синусоиды на примерах +4 dBu и −10 dBV.",
+      },
+      sv: {
+        name: "Omvandlare för dBu, dBV och volt",
+        description:
+          "Omvandla linjenivåer mellan dBu, dBV och RMS-volt. Se topp- och topp-till-topp-spänning för en sinusvåg, med exempel på +4 dBu och −10 dBV.",
+      },
+      th: {
+        name: "ตัวแปลง dBu, dBV และโวลต์",
+        description:
+          "แปลงระดับสัญญาณเสียงระหว่าง dBu, dBV และโวลต์ RMS พร้อมตรวจแรงดันยอดและยอดถึงยอดสำหรับคลื่นไซน์",
+      },
+      tr: {
+        name: "dBu, dBV ve Volt Dönüştürücü",
+        description:
+          "Ses hat seviyelerini dBu, dBV ve RMS volt arasında dönüştürün. Sinüs dalgası için tepe ve tepeden tepeye gerilimleri +4 dBu ve −10 dBV örnekleriyle kontrol edin.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi dBu, dBV và vôn",
+        description:
+          "Chuyển mức tín hiệu âm thanh giữa dBu, dBV và vôn RMS. Kiểm tra điện áp đỉnh và đỉnh-đỉnh cho sóng sin.",
+      },
+      "zh-CN": {
+        name: "dBu、dBV 与电压转换器",
+        description:
+          "在 dBu、dBV 和均方根电压之间转换音频线路电平。查看正弦波的峰值和峰峰值电压，包含 +4 dBu 和 −10 dBV 示例。",
+      },
+      "zh-TW": {
+        name: "dBu、dBV 與電壓轉換器",
+        description:
+          "在 dBu、dBV 和均方根電壓之間轉換音訊線路電平。查看正弦波的峰值和峰對峰電壓，包含 +4 dBu 和 −10 dBV 範例。",
+      },
+    },
+  },
+  {
     slug: "audio-loudness-normalizer",
     category: "audio",
     icon: "volume-2",

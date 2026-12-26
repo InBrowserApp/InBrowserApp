@@ -1,0 +1,13 @@
+{
+  "edit": "Sửa bất kỳ giá trị nào để chuyển đổi các giá trị còn lại.",
+  "rms": "Điện áp RMS",
+  "peak": "Điện áp đỉnh",
+  "pp": "Điện áp đỉnh-đỉnh",
+  "note": "Giá trị đỉnh giả định sóng sin có tâm tại 0.",
+  "voltageError": "Nhập điện áp lớn hơn 0.",
+  "levelError": "Nhập mức từ −300 đến +300 dB.",
+  "clear": "Xóa",
+  "copy": "Sao chép giá trị",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de dBu, dBV y voltios",
+  "description": "Convierte niveles de línea entre dBu, dBV y voltios RMS. Consulta tensiones de pico y pico a pico para una onda senoidal, con ejemplos de +4 dBu y −10 dBV."
+}

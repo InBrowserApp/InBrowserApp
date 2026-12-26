@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "ממיר dBu, dBV ווולט",
+    slug: "audio-level-converter",
+  },
+  {
+    category: "audio",
     name: "נרמול עוצמת שמע",
     slug: "audio-loudness-normalizer",
   },
