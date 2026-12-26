@@ -734,6 +734,7 @@
     "@tool/loan-comparison-calculator": "workspace:*",
     "@tool/loan-interest-rate-calculator": "workspace:*",
     "@tool/loan-payoff-calculator": "workspace:*",
+    "@tool/loan-to-value-calculator": "workspace:*",
     "@tool/local-font-book": "workspace:*",
     "@tool/local-network-file-transfer": "workspace:*",
     "@tool/logic-circuit-simulator": "workspace:*",

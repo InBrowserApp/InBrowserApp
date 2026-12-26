@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de relación préstamo-valor (LTV)",
+  "description": "Calcula el LTV hipotecario, el LTV combinado (CLTV) y el patrimonio en la vivienda. Consulta cuánto capital amortizar para alcanzar una relación objetivo, incluida una segunda hipoteca."
+}

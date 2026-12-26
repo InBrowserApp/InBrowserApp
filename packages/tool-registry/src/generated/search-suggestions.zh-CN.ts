@@ -3638,6 +3638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-payoff-calculator",
   },
   {
+    category: "finance",
+    name: "贷款价值比（LTV）计算器",
+    slug: "loan-to-value-calculator",
+  },
+  {
     category: "web",
     name: "本地字体册",
     slug: "local-font-book",

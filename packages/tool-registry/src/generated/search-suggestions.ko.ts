@@ -3638,6 +3638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-payoff-calculator",
   },
   {
+    category: "finance",
+    name: "주택담보대출비율(LTV) 계산기",
+    slug: "loan-to-value-calculator",
+  },
+  {
     category: "web",
     name: "로컬 폰트 카탈로그",
     slug: "local-font-book",

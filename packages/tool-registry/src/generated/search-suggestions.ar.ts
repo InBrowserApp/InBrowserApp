@@ -3638,6 +3638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-payoff-calculator",
   },
   {
+    category: "finance",
+    name: "حاسبة نسبة القرض إلى القيمة LTV",
+    slug: "loan-to-value-calculator",
+  },
+  {
     category: "web",
     name: "كتالوج الخطوط المحلية",
     slug: "local-font-book",

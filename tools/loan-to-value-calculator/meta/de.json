@@ -1,0 +1,4 @@
+{
+  "name": "Beleihungsauslauf berechnen (LTV)",
+  "description": "Berechne den Beleihungsauslauf (LTV), den kombinierten Beleihungsauslauf (CLTV) und das Immobilien-Eigenkapital. Sieh, wie viel Tilgung für einen Zielwert einschließlich einer zweiten Hypothek nötig ist."
+}

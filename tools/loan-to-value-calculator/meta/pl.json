@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator LTV kredytu hipotecznego",
+  "description": "Oblicz LTV kredytu, łączny wskaźnik LTV (CLTV) i kapitał własny w nieruchomości. Sprawdź wymaganą spłatę kapitału dla celu, uwzględniając drugi kredyt hipoteczny."
+}
