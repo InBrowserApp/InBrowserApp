@@ -66,3 +66,15 @@ test("recalculates without fees and hides outdated results on invalid input", ()
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText("7.3618%")).toBeTruthy()
 })
+test("rounds half cents up and normalizes negative zero", () => {
+  const one = calc({ amount: "1005", rate: "2", months: "1", fee: "" }).result!
+  expect(one.payment.toFixed()).toBe("1006.675")
+  expect(formatResults(one, "en").interest).toBe("1.68")
+  const two = calc({ amount: "401", months: "2", fee: "0" }).result!
+  expect(two.payment.toFixed()).toBe("202.005")
+  expect(formatResults(two, "en").payment).toBe("202.01")
+  expect(formatResults(two, "en").interest).toBe("3.01")
+  expect(
+    formatResults(calc({ rate: "-0", fee: "-0" }).result!, "en")
+  ).toMatchObject({ apr: "0%", cost: "0.00" })
+})

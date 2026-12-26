@@ -30,9 +30,10 @@ export default function LoanAprCalculator({
   const empty = fields.every((k) => !input[k].trim())
   const { errors, result } = calculate(input, lang)
   const values = result && formatResults(result, lang)
+  const zero = (0).toLocaleString(lang)
   const summary = values
     ? [
-        ...fields.map((k) => m[k] + " — " + (input[k].trim() || "0")),
+        ...fields.map((k) => m[k] + " — " + (input[k].trim() || zero)),
         m.apr + " — " + values.apr,
         ...rows.map((k) => m[k] + " — " + values[k]),
       ].join("\n")
@@ -73,9 +74,7 @@ export default function LoanAprCalculator({
                 autoComplete="off"
                 className="h-11 tabular-nums md:text-base"
                 value={input[key]}
-                placeholder={
-                  key === "fee" ? (0).toLocaleString(lang) : undefined
-                }
+                placeholder={key === "fee" ? zero : undefined}
                 onFocus={(e) => e.currentTarget.select()}
                 onChange={(e) =>
                   setInput({

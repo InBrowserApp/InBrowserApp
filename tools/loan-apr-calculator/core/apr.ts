@@ -5,10 +5,23 @@ export const fields = ["amount", "rate", "months", "fee"] as const
 type Field = (typeof fields)[number]
 export type Quote = Record<Field, string>
 const D = Decimal.clone({ precision: 48 })
-function annuity(rate: Decimal, months: number) {
-  return rate.isZero()
-    ? new D(months)
-    : new D(1).minus(rate.plus(1).pow(-months)).div(rate)
+// Keep the payment fraction exact through exponentiation. Inverting a rounded
+// annuity factor can move exact half-cent payments below the rounding boundary.
+function installments(amount: Decimal, rate: Decimal, months: number) {
+  if (rate.isZero()) return { payment: amount.div(months), interest: new D(0) }
+  const principal = BigInt(amount.mul(100).toFixed())
+  const p = BigInt(rate.mul(10000).toFixed())
+  const q = 12000000n // monthly rate p/q, from annual percent with four decimals
+  const n = BigInt(months)
+  const growth = (q + p) ** n
+  const numerator = principal * p * growth
+  const denominator = q * (growth - q ** n)
+  const money = (value: bigint) =>
+    new D(value.toString()).div((denominator * 100n).toString())
+  return {
+    payment: money(numerator),
+    interest: money(numerator * n - principal * denominator),
+  }
 }
 // A perpetuity at payment/net is worth net. A finite stream is worth less.
 function solve(payment: Decimal, net: Decimal, months: number) {
@@ -16,7 +29,8 @@ function solve(payment: Decimal, net: Decimal, months: number) {
     hi = payment.div(net)
   for (let i = 0; i < 72; i++) {
     const r = lo.plus(hi).div(2)
-    if (annuity(r, months).mul(payment).gt(net)) lo = r
+    const present = payment.mul(new D(1).minus(r.plus(1).pow(-months))).div(r)
+    if (present.gt(net)) lo = r
     else hi = r
   }
   return lo.plus(hi).div(2)
@@ -53,7 +67,7 @@ export function calculate(input: Quote, lang: string) {
       errors[key] = key === "amount" ? "amountError" : "feeError"
     else if (key === "amount" && (n.isZero() || n.gt(1e12)))
       errors.amount = "amountError"
-    return errors[key] ? undefined : n
+    return errors[key] ? undefined : n?.abs()
   }
   const amount = read("amount"),
     fee = read("fee"),
@@ -63,10 +77,8 @@ export function calculate(input: Quote, lang: string) {
   if (!amount || !fee || !term || !rate || errors.fee) return { errors }
   const net = amount.minus(fee)
   const months = term.toNumber()
-  const contract = rate.div(1200)
-  const payment = amount.div(annuity(contract, months))
-  const monthly = fee.isZero() ? contract : solve(payment, net, months)
-  const interest = rate.isZero() ? new D(0) : payment.mul(months).minus(amount)
+  const { payment, interest } = installments(amount, rate, months)
+  const monthly = fee.isZero() ? rate.div(1200) : solve(payment, net, months)
   return {
     errors,
     result: {
