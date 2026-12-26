@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de redondeo",
+  "description": "Redondea un número o una columna a decimales o al múltiplo más cercano. Elige cómo resolver los empates, redondea hacia arriba o abajo y copia los resultados a una hoja de cálculo."
+}

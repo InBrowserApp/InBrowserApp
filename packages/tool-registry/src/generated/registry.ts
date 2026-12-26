@@ -141722,6 +141722,149 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "rounding-calculator",
+    category: "math",
+    icon: "hash",
+    tags: [
+      "round numbers",
+      "decimal places",
+      "nearest multiple",
+      "rounding calculator",
+      "round to nearest integer",
+      "round up",
+      "round down",
+      "ceiling",
+      "floor",
+      "half even",
+      "banker's rounding",
+      "truncate decimals",
+      "batch rounding",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التقريب",
+        description:
+          "قرّب عددًا أو عمودًا إلى منازل عشرية أو أقرب مضاعف، واختر طريقة التعامل مع التعادل وانسخ النتائج.",
+      },
+      de: {
+        name: "Rundungsrechner",
+        description:
+          "Runde eine Zahl oder Spalte auf Dezimalstellen oder das nächste Vielfache. Wähle die Behandlung von Halbwerten sowie Auf- oder Abrunden und kopiere die Ergebnisse in eine Tabelle.",
+      },
+      en: {
+        name: "Rounding Calculator",
+        description:
+          "Round one number or a column to decimal places or the nearest multiple. Choose how to handle ties, round up or down, and copy the results back into a spreadsheet.",
+      },
+      es: {
+        name: "Calculadora de redondeo",
+        description:
+          "Redondea un número o una columna a decimales o al múltiplo más cercano. Elige cómo resolver los empates, redondea hacia arriba o abajo y copia los resultados a una hoja de cálculo.",
+      },
+      fr: {
+        name: "Calculateur d’arrondi",
+        description:
+          "Arrondissez un nombre ou une colonne à un nombre de décimales ou au multiple le plus proche. Choisissez la règle en cas d’égalité, arrondissez vers le haut ou le bas et copiez les résultats dans un tableur.",
+      },
+      he: {
+        name: "מחשבון עיגול",
+        description:
+          "עגלו מספר או עמודה למקומות עשרוניים או לכפולה קרובה. בחרו טיפול בשוויון והעתיקו תוצאות.",
+      },
+      hi: {
+        name: "राउंडिंग कैलकुलेटर",
+        description:
+          "एक संख्या या कॉलम को दशमलव स्थानों या निकटतम गुणज तक गोल करें, बराबरी का नियम चुनें और परिणाम कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Pembulatan",
+        description:
+          "Bulatkan angka atau kolom ke tempat desimal atau kelipatan terdekat. Pilih aturan nilai tengah dan salin hasil.",
+      },
+      it: {
+        name: "Calcolatore di arrotondamento",
+        description:
+          "Arrotonda un numero o una colonna a cifre decimali o al multiplo più vicino. Scegli la regola per i casi di parità, arrotonda per eccesso o difetto e copia i risultati nel foglio di calcolo.",
+      },
+      ja: {
+        name: "数値の丸め計算機",
+        description:
+          "数値や数値の列を指定した小数桁または最も近い倍数に丸めます。中間値の処理や切り上げ・切り下げを選び、結果を表計算にコピーできます。",
+      },
+      ko: {
+        name: "반올림 계산기",
+        description:
+          "숫자 하나나 여러 줄을 지정한 소수 자릿수 또는 가장 가까운 배수로 반올림합니다. 중간값 처리와 올림·내림을 선택하고 결과를 스프레드시트에 복사하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pembundaran",
+        description:
+          "Bundarkan nombor atau lajur kepada tempat perpuluhan atau gandaan terdekat. Pilih peraturan nilai tengah dan salin hasil.",
+      },
+      nl: {
+        name: "Afrondcalculator",
+        description:
+          "Rond één getal of een kolom af op decimalen of het dichtstbijzijnde veelvoud. Kies hoe grensgevallen worden behandeld, rond naar boven of beneden en kopieer de resultaten naar een spreadsheet.",
+      },
+      no: {
+        name: "Avrundingskalkulator",
+        description:
+          "Avrund ett tall eller en kolonne til desimaler eller nærmeste multiplum. Velg behandling av midtverdier, rund opp eller ned og kopier resultatene til et regneark.",
+      },
+      pl: {
+        name: "Kalkulator zaokrąglania",
+        description:
+          "Zaokrąglij liczbę lub kolumnę do miejsc po przecinku albo najbliższej wielokrotności. Wybierz sposób rozstrzygania połówek, zaokrąglaj w górę lub w dół i kopiuj wyniki do arkusza.",
+      },
+      pt: {
+        name: "Calculadora de arredondamento",
+        description:
+          "Arredonde um número ou uma coluna por casas decimais ou para o múltiplo mais próximo. Escolha como resolver empates, arredonde para cima ou para baixo e copie os resultados para uma planilha.",
+      },
+      ru: {
+        name: "Калькулятор округления",
+        description:
+          "Округляйте одно число или столбец до десятичных знаков либо ближайшего кратного. Выберите правило для половин, округление вверх или вниз и скопируйте результаты в таблицу.",
+      },
+      sv: {
+        name: "Avrundningskalkylator",
+        description:
+          "Avrunda ett tal eller en kolumn till decimaler eller närmaste multipel. Välj hur mittvärden hanteras, avrunda uppåt eller nedåt och kopiera resultaten till ett kalkylblad.",
+      },
+      th: {
+        name: "เครื่องคำนวณการปัดเศษ",
+        description:
+          "ปัดตัวเลขหนึ่งค่าหรือทั้งคอลัมน์ตามตำแหน่งทศนิยมหรือพหุคูณที่ใกล้ที่สุด เลือกวิธีจัดการค่ากึ่งกลาง ปัดขึ้นหรือลง และคัดลอกผลกลับไปยังสเปรดชีต",
+      },
+      tr: {
+        name: "Yuvarlama Hesaplayıcı",
+        description:
+          "Bir sayıyı veya sütunu ondalık basamaklara ya da en yakın kata yuvarlayın. Eşit uzaklıktaki değerlerin nasıl yuvarlanacağını seçin, yukarı veya aşağı yuvarlayın ve sonuçları elektronik tabloya kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính làm tròn số",
+        description:
+          "Làm tròn một số hoặc một cột theo số chữ số thập phân hoặc bội số gần nhất. Chọn cách xử lý giá trị giữa, làm tròn lên hoặc xuống và sao chép kết quả vào bảng tính.",
+      },
+      "zh-CN": {
+        name: "数字舍入计算器",
+        description:
+          "将单个数字或一列数字舍入到指定小数位或最接近的倍数。选择中间值的处理方式、向上或向下取整，并将结果复制回电子表格。",
+      },
+      "zh-TW": {
+        name: "數字進位計算機",
+        description:
+          "將單一數字或一欄數字取至指定小數位或最接近的倍數。選擇中間值的處理方式、無條件進位或捨去，並將結果複製回試算表。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "significant-figures-calculator",
+      "scientific-notation-converter",
+      "fraction-calculator",
+    ],
+  },
+  {
     slug: "rowing-pace-calculator",
     category: "time",
     secondaryCategories: ["games"],
@@ -323752,6 +323895,149 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "work-hours-calculator",
       "ical-event-generator",
       "iso-week-number-calculator",
+    ],
+  },
+  "rounding-calculator": {
+    slug: "rounding-calculator",
+    category: "math",
+    icon: "hash",
+    tags: [
+      "round numbers",
+      "decimal places",
+      "nearest multiple",
+      "rounding calculator",
+      "round to nearest integer",
+      "round up",
+      "round down",
+      "ceiling",
+      "floor",
+      "half even",
+      "banker's rounding",
+      "truncate decimals",
+      "batch rounding",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التقريب",
+        description:
+          "قرّب عددًا أو عمودًا إلى منازل عشرية أو أقرب مضاعف، واختر طريقة التعامل مع التعادل وانسخ النتائج.",
+      },
+      de: {
+        name: "Rundungsrechner",
+        description:
+          "Runde eine Zahl oder Spalte auf Dezimalstellen oder das nächste Vielfache. Wähle die Behandlung von Halbwerten sowie Auf- oder Abrunden und kopiere die Ergebnisse in eine Tabelle.",
+      },
+      en: {
+        name: "Rounding Calculator",
+        description:
+          "Round one number or a column to decimal places or the nearest multiple. Choose how to handle ties, round up or down, and copy the results back into a spreadsheet.",
+      },
+      es: {
+        name: "Calculadora de redondeo",
+        description:
+          "Redondea un número o una columna a decimales o al múltiplo más cercano. Elige cómo resolver los empates, redondea hacia arriba o abajo y copia los resultados a una hoja de cálculo.",
+      },
+      fr: {
+        name: "Calculateur d’arrondi",
+        description:
+          "Arrondissez un nombre ou une colonne à un nombre de décimales ou au multiple le plus proche. Choisissez la règle en cas d’égalité, arrondissez vers le haut ou le bas et copiez les résultats dans un tableur.",
+      },
+      he: {
+        name: "מחשבון עיגול",
+        description:
+          "עגלו מספר או עמודה למקומות עשרוניים או לכפולה קרובה. בחרו טיפול בשוויון והעתיקו תוצאות.",
+      },
+      hi: {
+        name: "राउंडिंग कैलकुलेटर",
+        description:
+          "एक संख्या या कॉलम को दशमलव स्थानों या निकटतम गुणज तक गोल करें, बराबरी का नियम चुनें और परिणाम कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Pembulatan",
+        description:
+          "Bulatkan angka atau kolom ke tempat desimal atau kelipatan terdekat. Pilih aturan nilai tengah dan salin hasil.",
+      },
+      it: {
+        name: "Calcolatore di arrotondamento",
+        description:
+          "Arrotonda un numero o una colonna a cifre decimali o al multiplo più vicino. Scegli la regola per i casi di parità, arrotonda per eccesso o difetto e copia i risultati nel foglio di calcolo.",
+      },
+      ja: {
+        name: "数値の丸め計算機",
+        description:
+          "数値や数値の列を指定した小数桁または最も近い倍数に丸めます。中間値の処理や切り上げ・切り下げを選び、結果を表計算にコピーできます。",
+      },
+      ko: {
+        name: "반올림 계산기",
+        description:
+          "숫자 하나나 여러 줄을 지정한 소수 자릿수 또는 가장 가까운 배수로 반올림합니다. 중간값 처리와 올림·내림을 선택하고 결과를 스프레드시트에 복사하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pembundaran",
+        description:
+          "Bundarkan nombor atau lajur kepada tempat perpuluhan atau gandaan terdekat. Pilih peraturan nilai tengah dan salin hasil.",
+      },
+      nl: {
+        name: "Afrondcalculator",
+        description:
+          "Rond één getal of een kolom af op decimalen of het dichtstbijzijnde veelvoud. Kies hoe grensgevallen worden behandeld, rond naar boven of beneden en kopieer de resultaten naar een spreadsheet.",
+      },
+      no: {
+        name: "Avrundingskalkulator",
+        description:
+          "Avrund ett tall eller en kolonne til desimaler eller nærmeste multiplum. Velg behandling av midtverdier, rund opp eller ned og kopier resultatene til et regneark.",
+      },
+      pl: {
+        name: "Kalkulator zaokrąglania",
+        description:
+          "Zaokrąglij liczbę lub kolumnę do miejsc po przecinku albo najbliższej wielokrotności. Wybierz sposób rozstrzygania połówek, zaokrąglaj w górę lub w dół i kopiuj wyniki do arkusza.",
+      },
+      pt: {
+        name: "Calculadora de arredondamento",
+        description:
+          "Arredonde um número ou uma coluna por casas decimais ou para o múltiplo mais próximo. Escolha como resolver empates, arredonde para cima ou para baixo e copie os resultados para uma planilha.",
+      },
+      ru: {
+        name: "Калькулятор округления",
+        description:
+          "Округляйте одно число или столбец до десятичных знаков либо ближайшего кратного. Выберите правило для половин, округление вверх или вниз и скопируйте результаты в таблицу.",
+      },
+      sv: {
+        name: "Avrundningskalkylator",
+        description:
+          "Avrunda ett tal eller en kolumn till decimaler eller närmaste multipel. Välj hur mittvärden hanteras, avrunda uppåt eller nedåt och kopiera resultaten till ett kalkylblad.",
+      },
+      th: {
+        name: "เครื่องคำนวณการปัดเศษ",
+        description:
+          "ปัดตัวเลขหนึ่งค่าหรือทั้งคอลัมน์ตามตำแหน่งทศนิยมหรือพหุคูณที่ใกล้ที่สุด เลือกวิธีจัดการค่ากึ่งกลาง ปัดขึ้นหรือลง และคัดลอกผลกลับไปยังสเปรดชีต",
+      },
+      tr: {
+        name: "Yuvarlama Hesaplayıcı",
+        description:
+          "Bir sayıyı veya sütunu ondalık basamaklara ya da en yakın kata yuvarlayın. Eşit uzaklıktaki değerlerin nasıl yuvarlanacağını seçin, yukarı veya aşağı yuvarlayın ve sonuçları elektronik tabloya kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính làm tròn số",
+        description:
+          "Làm tròn một số hoặc một cột theo số chữ số thập phân hoặc bội số gần nhất. Chọn cách xử lý giá trị giữa, làm tròn lên hoặc xuống và sao chép kết quả vào bảng tính.",
+      },
+      "zh-CN": {
+        name: "数字舍入计算器",
+        description:
+          "将单个数字或一列数字舍入到指定小数位或最接近的倍数。选择中间值的处理方式、向上或向下取整，并将结果复制回电子表格。",
+      },
+      "zh-TW": {
+        name: "數字進位計算機",
+        description:
+          "將單一數字或一欄數字取至指定小數位或最接近的倍數。選擇中間值的處理方式、無條件進位或捨去，並將結果複製回試算表。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "significant-figures-calculator",
+      "scientific-notation-converter",
+      "fraction-calculator",
     ],
   },
   "rowing-pace-calculator": {

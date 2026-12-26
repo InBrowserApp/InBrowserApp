@@ -5288,6 +5288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rotating-shift-schedule-generator",
   },
   {
+    category: "math",
+    name: "반올림 계산기",
+    slug: "rounding-calculator",
+  },
+  {
     category: "time",
     name: "로잉머신 페이스 계산기",
     slug: "rowing-pace-calculator",

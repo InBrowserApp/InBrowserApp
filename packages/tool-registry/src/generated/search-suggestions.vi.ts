@@ -5288,6 +5288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rotating-shift-schedule-generator",
   },
   {
+    category: "math",
+    name: "Máy tính làm tròn số",
+    slug: "rounding-calculator",
+  },
+  {
     category: "time",
     name: "Máy tính pace chèo thuyền",
     slug: "rowing-pace-calculator",
