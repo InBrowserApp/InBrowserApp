@@ -23,7 +23,6 @@
   "copy": "Planı kopyala",
   "copied": "Kopyalandı",
   "copyFailed": "Kopyalanamadı",
-  "distanceError": "0,01 ile 1000 km veya mil arasında bir mesafe girin.",
-  "timeError": "99:59 değerine kadar pozitif bir süre girin; saniye 60’tan küçük olmalıdır.",
+  "timeError": "{max} değerine kadar pozitif bir süre girin; saniye 60’tan küçük olmalıdır.",
   "empty": "Planı görmek için mesafeyi ve iki aralığın süresini ve temposunu girin."
 }

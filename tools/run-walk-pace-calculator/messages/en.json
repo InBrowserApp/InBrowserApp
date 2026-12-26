@@ -23,7 +23,6 @@
   "copy": "Copy plan",
   "copied": "Copied",
   "copyFailed": "Could not copy",
-  "distanceError": "Enter a distance from 0.01 to 1,000 km or mi.",
-  "timeError": "Use a positive time up to 99:59, with seconds below 60.",
+  "timeError": "Use a positive time up to {max}, with seconds below 60.",
   "empty": "Enter the distance, both intervals and both paces to see the plan."
 }

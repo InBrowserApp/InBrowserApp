@@ -23,7 +23,6 @@
   "copy": "Plan kopiëren",
   "copied": "Gekopieerd",
   "copyFailed": "Kopiëren mislukt",
-  "distanceError": "Vul een afstand van 0,01 tot 1.000 km of mi in.",
-  "timeError": "Vul een positieve tijd tot 99:59 in, met minder dan 60 seconden.",
+  "timeError": "Vul een positieve tijd tot {max} in, met minder dan 60 seconden.",
   "empty": "Vul de afstand, beide intervallen en beide tempo’s in om het plan te zien."
 }

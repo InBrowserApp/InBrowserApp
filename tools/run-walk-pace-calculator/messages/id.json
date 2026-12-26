@@ -23,7 +23,6 @@
   "copy": "Salin rencana",
   "copied": "Tersalin",
   "copyFailed": "Tidak dapat menyalin",
-  "distanceError": "Masukkan jarak dari 0,01 hingga 1000 km atau mi.",
-  "timeError": "Masukkan waktu positif hingga 99:59, dengan detik kurang dari 60.",
+  "timeError": "Masukkan waktu positif hingga {max}, dengan detik kurang dari 60.",
   "empty": "Masukkan jarak, kedua durasi interval, dan kedua pace untuk melihat rencana."
 }

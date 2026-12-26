@@ -23,7 +23,6 @@
   "copy": "Salin pelan",
   "copied": "Disalin",
   "copyFailed": "Tidak dapat menyalin",
-  "distanceError": "Masukkan jarak antara 0.01 hingga 1,000 km atau mi.",
-  "timeError": "Masukkan masa positif sehingga 99:59, dengan saat kurang daripada 60.",
+  "timeError": "Masukkan masa positif sehingga {max}, dengan saat kurang daripada 60.",
   "empty": "Masukkan jarak, kedua-dua tempoh selang dan pace untuk melihat pelan."
 }

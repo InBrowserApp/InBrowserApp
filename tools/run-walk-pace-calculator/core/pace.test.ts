@@ -38,11 +38,28 @@ it("rounds only final results and formats long durations", () => {
 it("parses localized digits and rejects ambiguous times and out-of-range distances", () => {
   expect(distance("２１，０９７５", "km", "de")?.toNumber()).toBe(21.0975)
   expect(distance("1", "mi", "en")?.toString()).toBe("1.609344")
-  for (const s of ["", "0.001", "1001", "no"])
+  for (const s of ["", "0.001", "1610", "no"])
     expect(distance(s, "km", "en")).toBeNull()
   expect(duration("０：３０", "ja")).toBe(30)
   expect(duration("٤:٣٥", "ar")).toBe(275)
   expect(duration("4", "en")).toBe(240)
   for (const s of ["", "00:00", "4:60", "-1", "4.5", "1:2", "100", "१२:३४"])
     expect(duration(s, "en")).toBeNull()
+})
+it("accepts displayed distances and paces at both unit limits", () => {
+  for (const [s, unit] of [
+    ["0.01", "km"],
+    ["1000", "mi"],
+    ["1609.344", "km"],
+    ["0.006214", "mi"],
+  ] as const) {
+    const to = unit === "km" ? "mi" : "km"
+    const converted = distance(s, unit, "en")!
+      .div(to === "mi" ? 1.609344 : 1)
+      .toFixed(6)
+    expect(distance(converted, to, "en")).not.toBeNull()
+  }
+  expect(duration("112:39", "en", "mi")).toBe(6759)
+  expect(duration("160:54", "en", "mi")).toBe(9654)
+  expect(duration("160:55", "en", "mi")).toBeNull()
 })

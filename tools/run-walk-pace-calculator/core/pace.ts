@@ -1,9 +1,14 @@
-import { parseDecimalText } from "@workspace/localized-number"
+import { parseDecimalText, parseNumber } from "@workspace/localized-number"
 import { Decimal } from "decimal.js"
 
 export type Unit = "km" | "mi"
 export type Pace = { seconds: number; unit: Unit }
 export const km = { km: 1, mi: 1.609344 }
+// Equivalent limits in each display unit, rounded to six decimals or whole seconds.
+export const limits = {
+  km: { min: 0.01, max: 1609.344, seconds: 5999 },
+  mi: { min: 0.006214, max: 1000, seconds: 9654 },
+}
 // Keep products of the course length, two paces and unit conversions exact.
 const D = Decimal.clone({ precision: 40 })
 
@@ -14,18 +19,20 @@ export function distance(text: string, unit: Unit, lang: string) {
   )
   if (value.kind !== "valid") return null
   const length = new D(value.value)
-  return length.gte(0.01) && length.lte(1000) ? length.times(km[unit]) : null
+  return length.gte(limits[unit].min) && length.lte(limits[unit].max)
+    ? length.times(km[unit])
+    : null
 }
 
-export function duration(text: string, lang: string) {
+export function duration(text: string, lang: string, unit: Unit = "km") {
   const input = text.trim().replace(/[０-９：]/g, (c) => c.normalize("NFKC"))
-  if (!/^\p{Nd}{1,2}(:\p{Nd}{2})?$/u.test(input)) return null
+  if (!/^\p{Nd}{1,3}(:\p{Nd}{2})?$/u.test(input)) return null
   const [min, sec = "00"] = input.split(":")
-  const m = parseDecimalText(min!, lang)
-  const s = parseDecimalText(sec, lang)
-  if (m.kind !== "valid" || s.kind !== "valid" || Number(s.value) >= 60)
-    return null
-  return Number(m.value) * 60 + Number(s.value) || null
+  const m = parseNumber(min!, lang)
+  const s = parseNumber(sec, lang)
+  if (m.kind !== "valid" || s.kind !== "valid" || s.value >= 60) return null
+  const seconds = m.value * 60 + s.value
+  return seconds > 0 && seconds <= limits[unit].seconds ? seconds : null
 }
 
 export function clock(seconds: number, pace = false) {

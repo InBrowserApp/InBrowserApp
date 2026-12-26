@@ -23,7 +23,6 @@
   "copy": "Copiar plano",
   "copied": "Copiado",
   "copyFailed": "Não foi possível copiar",
-  "distanceError": "Digite uma distância de 0,01 a 1.000 km ou mi.",
-  "timeError": "Digite um tempo positivo até 99:59, com menos de 60 segundos.",
+  "timeError": "Digite um tempo positivo até {max}, com menos de 60 segundos.",
   "empty": "Digite a distância, os dois intervalos e os dois ritmos para ver o plano."
 }

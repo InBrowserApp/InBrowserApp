@@ -23,7 +23,6 @@
   "copy": "Kopier plan",
   "copied": "Kopiert",
   "copyFailed": "Kunne ikke kopiere",
-  "distanceError": "Skriv inn en distanse fra 0,01 til 1 000 km eller mi.",
-  "timeError": "Skriv inn en positiv tid opptil 99:59, med færre enn 60 sekunder.",
+  "timeError": "Skriv inn en positiv tid opptil {max}, med færre enn 60 sekunder.",
   "empty": "Skriv inn distansen, begge intervallene og begge tempoene for å se planen."
 }

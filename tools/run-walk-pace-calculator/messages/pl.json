@@ -23,7 +23,6 @@
   "copy": "Kopiuj plan",
   "copied": "Skopiowano",
   "copyFailed": "Nie udało się skopiować",
-  "distanceError": "Wpisz dystans od 0,01 do 1000 km lub mil.",
-  "timeError": "Wpisz dodatni czas do 99:59, z liczbą sekund mniejszą niż 60.",
+  "timeError": "Wpisz dodatni czas do {max}, z liczbą sekund mniejszą niż 60.",
   "empty": "Wpisz dystans oraz czas i tempo obu interwałów, aby zobaczyć plan."
 }

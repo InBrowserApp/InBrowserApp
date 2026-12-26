@@ -8,6 +8,7 @@ import {
   distance,
   duration,
   km,
+  limits,
   plan,
   type Unit,
 } from "./core/pace"
@@ -33,7 +34,7 @@ export default function RunWalkPaceCalculator({
   const id = useId()
   const format = new Intl.NumberFormat(lang, {
     useGrouping: false,
-    maximumFractionDigits: 5,
+    maximumFractionDigits: 6,
   })
   const [unit, setUnit] = useState<Unit>("km")
   const [basis, setBasis] = useState<Unit>("km")
@@ -50,13 +51,16 @@ export default function RunWalkPaceCalculator({
   const paceUnit = basis === "km" ? m.perKm : m.perMi
   function segment(kind: "run" | "walk") {
     const input = inputs[kind]
-    const seconds = duration(input.pace, lang)
+    const seconds = duration(input.pace, lang, input.unit)
     const pace = seconds ? { seconds, unit: input.unit } : null
     const paceText =
       pace && basis !== pace.unit
         ? clock(convert(pace, basis), true)
         : input.pace
-    return { kind, interval: duration(input.text, lang), pace, paceText }
+    const interval = duration(input.text, lang)
+    const badInterval = !interval && !!input.text.trim()
+    const badPace = !pace && !!paceText.trim()
+    return { kind, interval, pace, paceText, badInterval, badPace }
   }
   const run = segment("run"),
     walk = segment("walk")
@@ -66,10 +70,16 @@ export default function RunWalkPaceCalculator({
       ? plan(course, run.interval, walk.interval, run.pace, walk.pace, basis)
       : null
   const badDistance = !course && !!length.text.trim()
-  const badTime = legs.some(
-    ({ interval, pace, kind, paceText }) =>
-      (!interval && inputs[kind].text.trim()) || (!pace && paceText.trim())
-  )
+  const badTime = legs.some((leg) => leg.badInterval || leg.badPace)
+  const maxTime = legs.some((leg) => leg.badInterval)
+    ? limits.km.seconds
+    : limits[basis].seconds
+  const range =
+    [limits[unit].min, limits[unit].max]
+      .map((n) => format.format(n))
+      .join(" – ") +
+    " " +
+    m[unit]
   const metrics = result
     ? ([
         [m.finish, clock(result.finish)],
@@ -79,20 +89,38 @@ export default function RunWalkPaceCalculator({
         [m.breaks, format.format(result.breaks)],
       ] as const)
     : []
-  const copy = [
-    m.distance + " · " + distanceText + " " + m[unit],
-    ...legs.map(
-      ({ kind, interval, paceText }) =>
-        m[kind] +
-        " · " +
-        clock(interval ?? 0, true) +
-        " · " +
-        paceText +
-        " " +
-        paceUnit
-    ),
-    ...metrics.map(([label, value]) => label + " · " + value),
-  ].join("\n")
+  // Keep the original inputs alongside rounded conversions so a copied plan is reproducible.
+  const originalDistance =
+    length.unit === unit
+      ? ""
+      : " (" + length.text.trim() + " " + m[length.unit] + ")"
+  const copy = result
+    ? [
+        m.distance +
+          " · " +
+          distanceText.trim() +
+          " " +
+          m[unit] +
+          originalDistance,
+        ...legs.map(({ kind, interval, pace }) => {
+          const source = pace!
+          const original =
+            source.unit === basis
+              ? ""
+              : " (" +
+                clock(source.seconds, true) +
+                " " +
+                (source.unit === "km" ? m.perKm : m.perMi) +
+                ")"
+          return [
+            m[kind],
+            clock(interval!, true),
+            clock(convert(source, basis), true) + " " + paceUnit + original,
+          ].join(" · ")
+        }),
+        ...metrics.map(([label, value]) => label + " · " + value),
+      ].join("\n")
+    : ""
   return (
     <div
       data-tool="run-walk-pace-calculator"
@@ -111,13 +139,18 @@ export default function RunWalkPaceCalculator({
               className="h-11 min-w-0 tabular-nums"
               value={distanceText}
               aria-invalid={badDistance}
+              aria-describedby={badDistance ? id + "-range" : undefined}
               onChange={(e) => setLength({ text: e.target.value, unit })}
             />
             <select
               aria-label={m.distanceUnit}
               className={selectClass}
               value={unit}
-              onChange={(e) => setUnit(e.target.value as Unit)}
+              onChange={(e) => {
+                const next = e.target.value as Unit
+                if (!course) setLength({ ...length, unit: next })
+                setUnit(next)
+              }}
             >
               <option value="km">{m.km}</option>
               <option value="mi">{m.mi}</option>
@@ -140,8 +173,12 @@ export default function RunWalkPaceCalculator({
             ))}
           </div>
           {badDistance && (
-            <p role="alert" className="text-sm text-destructive">
-              {m.distanceError}
+            <p
+              id={id + "-range"}
+              role="alert"
+              className="text-sm text-destructive"
+            >
+              {m.distance} · <bdi dir="ltr">{range}</bdi>
             </p>
           )}
         </div>
@@ -151,7 +188,14 @@ export default function RunWalkPaceCalculator({
             dir="ltr"
             className={selectClass}
             value={basis}
-            onChange={(e) => setBasis(e.target.value as Unit)}
+            onChange={(e) => {
+              const next = e.target.value as Unit
+              setInputs({
+                run: run.pace ? inputs.run : { ...inputs.run, unit: next },
+                walk: walk.pace ? inputs.walk : { ...inputs.walk, unit: next },
+              })
+              setBasis(next)
+            }}
           >
             <option value="km">{m.perKm}</option>
             <option value="mi">{m.perMi}</option>
@@ -161,7 +205,7 @@ export default function RunWalkPaceCalculator({
           <span />
           <span className="text-muted-foreground">{m.duration}</span>
           <span className="text-muted-foreground">{m.pace}</span>
-          {legs.map(({ kind, interval, pace, paceText }) => (
+          {legs.map(({ kind, badInterval, badPace, paceText }) => (
             <div key={kind} className="contents">
               <span>{m[kind]}</span>
               <Input
@@ -169,7 +213,8 @@ export default function RunWalkPaceCalculator({
                 aria-label={m[kind] + " · " + m.duration}
                 className="h-11 min-w-0 px-2 tabular-nums"
                 value={inputs[kind].text}
-                aria-invalid={!interval && !!inputs[kind].text.trim()}
+                aria-invalid={badInterval}
+                aria-describedby={id + "-hint"}
                 onChange={(e) =>
                   setInputs({
                     ...inputs,
@@ -182,7 +227,8 @@ export default function RunWalkPaceCalculator({
                 aria-label={m[kind] + " · " + m.pace + " (" + paceUnit + ")"}
                 className="h-11 min-w-0 px-2 tabular-nums"
                 value={paceText}
-                aria-invalid={!pace && !!paceText.trim()}
+                aria-invalid={badPace}
+                aria-describedby={id + "-hint"}
                 onChange={(e) =>
                   setInputs({
                     ...inputs,
@@ -197,13 +243,17 @@ export default function RunWalkPaceCalculator({
             </div>
           ))}
         </div>
-        {badTime ? (
-          <p role="alert" className="text-sm text-destructive">
-            {m.timeError}
-          </p>
-        ) : (
-          <p className="text-sm text-muted-foreground">{m.hint}</p>
-        )}
+        <div
+          id={id + "-hint"}
+          className="grid gap-1 text-sm text-muted-foreground"
+        >
+          {badTime && (
+            <p role="alert" className="text-destructive">
+              {m.timeError.replace("{max}", clock(maxTime, true))}
+            </p>
+          )}
+          <p>{m.hint}</p>
+        </div>
       </div>
       <div className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5">
         <div aria-live="polite" aria-atomic="true">
@@ -238,7 +288,6 @@ export default function RunWalkPaceCalculator({
         </div>
         <ToolCopyButton
           key={copy}
-          disabled={!result}
           value={copy}
           copyLabel={m.copy}
           copiedLabel={m.copied}

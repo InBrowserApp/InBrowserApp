@@ -23,7 +23,6 @@
   "copy": "Copier le plan",
   "copied": "Copié",
   "copyFailed": "Copie impossible",
-  "distanceError": "Saisissez une distance de 0,01 à 1 000 km ou mi.",
-  "timeError": "Saisissez un temps positif jusqu’à 99:59, avec moins de 60 secondes.",
+  "timeError": "Saisissez un temps positif jusqu’à {max}, avec moins de 60 secondes.",
   "empty": "Saisissez la distance, les deux intervalles et les deux allures pour afficher le plan."
 }

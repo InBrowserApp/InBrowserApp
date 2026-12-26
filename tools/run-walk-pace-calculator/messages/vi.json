@@ -23,7 +23,6 @@
   "copy": "Sao chép kế hoạch",
   "copied": "Đã sao chép",
   "copyFailed": "Không thể sao chép",
-  "distanceError": "Nhập cự ly từ 0,01 đến 1000 km hoặc mi.",
-  "timeError": "Nhập thời gian dương không quá 99:59, với số giây dưới 60.",
+  "timeError": "Nhập thời gian dương không quá {max}, với số giây dưới 60.",
   "empty": "Nhập cự ly, thời gian và pace của cả hai đoạn để xem kế hoạch."
 }

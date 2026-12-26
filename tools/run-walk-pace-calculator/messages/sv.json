@@ -23,7 +23,6 @@
   "copy": "Kopiera plan",
   "copied": "Kopierad",
   "copyFailed": "Kunde inte kopiera",
-  "distanceError": "Ange en distans från 0,01 till 1 000 km eller mi.",
-  "timeError": "Ange en positiv tid upp till 99:59, med färre än 60 sekunder.",
+  "timeError": "Ange en positiv tid upp till {max}, med färre än 60 sekunder.",
   "empty": "Ange distansen, båda intervallerna och båda tempona för att se planen."
 }
