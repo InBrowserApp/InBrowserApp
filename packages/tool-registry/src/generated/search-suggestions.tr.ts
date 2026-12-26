@@ -5478,6 +5478,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "audio",
+    name: "Subwoofer Bağlantı Hesaplayıcı",
+    slug: "subwoofer-wiring-calculator",
+  },
+  {
     category: "games",
     name: "Yazdırılabilir Sudoku Oluşturucu",
     slug: "sudoku-generator",

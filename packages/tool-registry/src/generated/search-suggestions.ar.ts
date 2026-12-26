@@ -5478,6 +5478,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "audio",
+    name: "حاسبة توصيل الصب ووفر",
+    slug: "subwoofer-wiring-calculator",
+  },
+  {
     category: "games",
     name: "منشئ سودوكو قابل للطباعة",
     slug: "sudoku-generator",

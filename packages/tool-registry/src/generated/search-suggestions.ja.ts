@@ -5478,6 +5478,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "audio",
+    name: "サブウーファー配線・インピーダンス計算ツール",
+    slug: "subwoofer-wiring-calculator",
+  },
+  {
     category: "games",
     name: "印刷できる数独ジェネレーター",
     slug: "sudoku-generator",
