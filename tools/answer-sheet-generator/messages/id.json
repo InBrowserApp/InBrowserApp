@@ -1,0 +1,17 @@
+{
+  "questions": "Jumlah soal",
+  "choices": "Pilihan jawaban",
+  "title": "Judul tes (opsional)",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "two": "Dua salinan per halaman",
+  "limit": "Tersedia untuk maksimal 25 soal.",
+  "print": "Cetak atau simpan PDF",
+  "invalid": "Masukkan bilangan bulat dari 1 sampai 100.",
+  "sheet": "Lembar jawaban",
+  "name": "Nama",
+  "date": "Tanggal",
+  "preview": "Pratinjau cetak",
+  "manual": "Untuk penilaian manual. Tidak dirancang untuk pemindai optik.",
+  "titleLimit": "Persingkat judul menjadi maksimal 80 karakter."
+}

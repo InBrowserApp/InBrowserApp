@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "document",
+    name: "Tạo phiếu trả lời trắc nghiệm",
+    slug: "answer-sheet-generator",
+  },
+  {
     category: "developer",
     name: "Trình xem tệp kê khai APK",
     slug: "apk-manifest-viewer",

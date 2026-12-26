@@ -3958,6 +3958,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "answer-sheet-generator",
+    language: "ar",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "de",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "en",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "es",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "fr",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "he",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "hi",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "id",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "it",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "ja",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "ko",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "ms",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "nl",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "no",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "pl",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "pt",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "ru",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "sv",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "th",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "tr",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "vi",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "answer-sheet-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "apk-manifest-viewer",
     language: "ar",
   },

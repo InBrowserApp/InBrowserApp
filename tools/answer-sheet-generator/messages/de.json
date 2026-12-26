@@ -1,0 +1,17 @@
+{
+  "questions": "Fragen",
+  "choices": "Antwortoptionen",
+  "title": "Testtitel (optional)",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "two": "Zwei Exemplare pro Seite",
+  "limit": "Für bis zu 25 Fragen verfügbar.",
+  "print": "Drucken oder als PDF speichern",
+  "invalid": "Gib eine ganze Zahl von 1 bis 100 ein.",
+  "sheet": "Antwortbogen",
+  "name": "Name",
+  "date": "Datum",
+  "preview": "Druckvorschau",
+  "manual": "Für die Auswertung von Hand. Nicht für optische Scanner geeignet.",
+  "titleLimit": "Kürze den Titel auf höchstens 80 Zeichen."
+}

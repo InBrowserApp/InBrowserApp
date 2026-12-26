@@ -5788,6 +5788,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["pdf-viewer", "sign-pdf", "pdf-ocr"],
   },
   {
+    slug: "answer-sheet-generator",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "list-ordered",
+    tags: [
+      "answer sheet",
+      "bubble sheet",
+      "multiple choice",
+      "printable quiz",
+      "exam",
+      "MCQ",
+      "answer form",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ ورقة الإجابة",
+        description:
+          "أنشئ ورقة إجابة متعددة الخيارات قابلة للطباعة من 1 إلى 100 سؤال. اختر حروفاً أو أرقاماً، وعاين التنسيق واطبع أو احفظ PDF بحجم A4 أو Letter أمريكي.",
+      },
+      de: {
+        name: "Antwortbogen erstellen",
+        description:
+          "Erstelle einen druckbaren Multiple-Choice-Antwortbogen für 1–100 Fragen. Wähle Buchstaben oder Zahlen, prüfe das Layout und drucke oder speichere ein PDF auf A4 oder US Letter.",
+      },
+      en: {
+        name: "Answer Sheet Generator",
+        description:
+          "Make a printable multiple-choice bubble sheet for 1–100 questions. Choose letters or numbers, preview the layout and print or save a PDF on A4 or US Letter.",
+      },
+      es: {
+        name: "Generador de hojas de respuestas",
+        description:
+          "Crea una hoja de respuestas de opción múltiple imprimible para 1–100 preguntas. Elige letras o números, revisa el diseño e imprime o guarda un PDF en A4 o carta.",
+      },
+      fr: {
+        name: "Générateur de feuille de réponses",
+        description:
+          "Créez une grille de réponses à choix multiple imprimable de 1 à 100 questions. Choisissez des lettres ou des chiffres, prévisualisez la mise en page et imprimez ou enregistrez un PDF au format A4 ou US Letter.",
+      },
+      he: {
+        name: "מחולל דפי תשובות",
+        description:
+          "יצירת דף תשובות רב-ברירתי להדפסה עבור 1–100 שאלות. בחרו אותיות או מספרים, צפו בפריסה והדפיסו או שמרו כ-PDF בגודל A4 או Letter אמריקאי.",
+      },
+      hi: {
+        name: "उत्तर पत्रक जनरेटर",
+        description:
+          "1–100 बहुविकल्पीय प्रश्नों के लिए प्रिंट करने योग्य उत्तर पत्रक बनाएँ। अक्षर या अंक चुनें, लेआउट देखें और A4 या US Letter पर प्रिंट करें या PDF सहेजें।",
+      },
+      id: {
+        name: "Pembuat Lembar Jawaban",
+        description:
+          "Buat lembar jawaban pilihan ganda untuk 1–100 soal yang siap dicetak. Pilih huruf atau angka, lihat tata letak, lalu cetak di A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Generatore di fogli risposte",
+        description:
+          "Crea un foglio risposte stampabile per test a scelta multipla da 1 a 100 domande. Scegli lettere o numeri, controlla l’anteprima e stampa o salva un PDF in formato A4 o US Letter.",
+      },
+      ja: {
+        name: "解答用紙ジェネレーター",
+        description:
+          "1〜100問の選択式テスト用マークシートを作成。文字や数字を選び、レイアウトを確認して、A4またはUSレターで印刷・PDF保存できます。",
+      },
+      ko: {
+        name: "답안지 생성기",
+        description:
+          "1~100문항의 객관식 답안지를 만들어 인쇄하세요. 문자나 숫자를 선택하고 레이아웃을 미리 본 뒤 A4 또는 US 레터로 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Lembaran Jawapan",
+        description:
+          "Hasilkan lembaran jawapan aneka pilihan boleh cetak untuk 1–100 soalan. Pilih huruf atau nombor, pratonton susun atur dan cetak pada A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Antwoordblad maken",
+        description:
+          "Maak een afdrukbaar antwoordblad voor 1–100 meerkeuzevragen. Kies letters of cijfers, bekijk de indeling en druk af of sla een pdf op in A4- of US Letter-formaat.",
+      },
+      no: {
+        name: "Lag svarark",
+        description:
+          "Lag et utskrivbart svarark for 1–100 flervalgsspørsmål. Velg bokstaver eller tall, forhåndsvis oppsettet og skriv ut eller lagre en PDF i A4 eller US Letter.",
+      },
+      pl: {
+        name: "Generator kart odpowiedzi",
+        description:
+          "Utwórz kartę odpowiedzi do wydrukowania dla testu z 1–100 pytaniami wyboru. Wybierz litery lub cyfry, sprawdź układ i wydrukuj albo zapisz PDF w formacie A4 lub US Letter.",
+      },
+      pt: {
+        name: "Gerador de folhas de respostas",
+        description:
+          "Crie uma folha de respostas de escolha múltipla para imprimir, com 1 a 100 perguntas. Escolha letras ou números, veja a disposição e imprima ou guarde um PDF em A4 ou carta.",
+      },
+      ru: {
+        name: "Генератор бланков ответов",
+        description:
+          "Создайте бланк ответов для теста с выбором ответа на 1–100 вопросов. Выберите буквы или цифры, просмотрите макет и распечатайте его или сохраните в PDF на бумаге A4 или US Letter.",
+      },
+      sv: {
+        name: "Skapa svarsblad",
+        description:
+          "Skapa ett utskrivbart svarsblad för 1–100 flervalsfrågor. Välj bokstäver eller siffror, förhandsgranska layouten och skriv ut eller spara en PDF på A4 eller US Letter.",
+      },
+      th: {
+        name: "เครื่องมือสร้างกระดาษคำตอบ",
+        description:
+          "สร้างกระดาษคำตอบแบบปรนัยสำหรับ 1–100 ข้อพร้อมพิมพ์ เลือกตัวอักษรหรือตัวเลข ดูตัวอย่าง แล้วพิมพ์บนกระดาษ A4 หรือ US Letter หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Cevap Kâğıdı Oluşturucu",
+        description:
+          "1–100 soruluk, yazdırılabilir çoktan seçmeli cevap kâğıdı oluşturun. Harfleri veya sayıları seçin, düzeni önizleyin ve A4 ya da US Letter boyutunda yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Tạo phiếu trả lời trắc nghiệm",
+        description:
+          "Tạo phiếu trả lời trắc nghiệm có thể in cho 1–100 câu. Chọn chữ hoặc số, xem trước bố cục rồi in trên giấy A4 hoặc US Letter hay lưu PDF.",
+      },
+      "zh-CN": {
+        name: "答题卡生成器",
+        description:
+          "制作可打印的 1–100 题选择题答题卡。选择字母或数字，预览排版，并在 A4 或美式信纸上打印或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "答案卡產生器",
+        description:
+          "製作可列印的 1–100 題選擇題答案卡。選擇字母或數字、預覽版面，並以 A4 或美式信紙列印或儲存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "test-grade-calculator",
+      "math-worksheet-generator",
+      "printable-flashcard-maker",
+      "classroom-seating-chart-maker",
+    ],
+  },
+  {
     slug: "apk-manifest-viewer",
     category: "developer",
     icon: "file-cog",
@@ -183791,6 +183930,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["pdf-page-editing"],
     relatedTools: ["pdf-viewer", "sign-pdf", "pdf-ocr"],
+  },
+  "answer-sheet-generator": {
+    slug: "answer-sheet-generator",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "list-ordered",
+    tags: [
+      "answer sheet",
+      "bubble sheet",
+      "multiple choice",
+      "printable quiz",
+      "exam",
+      "MCQ",
+      "answer form",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ ورقة الإجابة",
+        description:
+          "أنشئ ورقة إجابة متعددة الخيارات قابلة للطباعة من 1 إلى 100 سؤال. اختر حروفاً أو أرقاماً، وعاين التنسيق واطبع أو احفظ PDF بحجم A4 أو Letter أمريكي.",
+      },
+      de: {
+        name: "Antwortbogen erstellen",
+        description:
+          "Erstelle einen druckbaren Multiple-Choice-Antwortbogen für 1–100 Fragen. Wähle Buchstaben oder Zahlen, prüfe das Layout und drucke oder speichere ein PDF auf A4 oder US Letter.",
+      },
+      en: {
+        name: "Answer Sheet Generator",
+        description:
+          "Make a printable multiple-choice bubble sheet for 1–100 questions. Choose letters or numbers, preview the layout and print or save a PDF on A4 or US Letter.",
+      },
+      es: {
+        name: "Generador de hojas de respuestas",
+        description:
+          "Crea una hoja de respuestas de opción múltiple imprimible para 1–100 preguntas. Elige letras o números, revisa el diseño e imprime o guarda un PDF en A4 o carta.",
+      },
+      fr: {
+        name: "Générateur de feuille de réponses",
+        description:
+          "Créez une grille de réponses à choix multiple imprimable de 1 à 100 questions. Choisissez des lettres ou des chiffres, prévisualisez la mise en page et imprimez ou enregistrez un PDF au format A4 ou US Letter.",
+      },
+      he: {
+        name: "מחולל דפי תשובות",
+        description:
+          "יצירת דף תשובות רב-ברירתי להדפסה עבור 1–100 שאלות. בחרו אותיות או מספרים, צפו בפריסה והדפיסו או שמרו כ-PDF בגודל A4 או Letter אמריקאי.",
+      },
+      hi: {
+        name: "उत्तर पत्रक जनरेटर",
+        description:
+          "1–100 बहुविकल्पीय प्रश्नों के लिए प्रिंट करने योग्य उत्तर पत्रक बनाएँ। अक्षर या अंक चुनें, लेआउट देखें और A4 या US Letter पर प्रिंट करें या PDF सहेजें।",
+      },
+      id: {
+        name: "Pembuat Lembar Jawaban",
+        description:
+          "Buat lembar jawaban pilihan ganda untuk 1–100 soal yang siap dicetak. Pilih huruf atau angka, lihat tata letak, lalu cetak di A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Generatore di fogli risposte",
+        description:
+          "Crea un foglio risposte stampabile per test a scelta multipla da 1 a 100 domande. Scegli lettere o numeri, controlla l’anteprima e stampa o salva un PDF in formato A4 o US Letter.",
+      },
+      ja: {
+        name: "解答用紙ジェネレーター",
+        description:
+          "1〜100問の選択式テスト用マークシートを作成。文字や数字を選び、レイアウトを確認して、A4またはUSレターで印刷・PDF保存できます。",
+      },
+      ko: {
+        name: "답안지 생성기",
+        description:
+          "1~100문항의 객관식 답안지를 만들어 인쇄하세요. 문자나 숫자를 선택하고 레이아웃을 미리 본 뒤 A4 또는 US 레터로 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Lembaran Jawapan",
+        description:
+          "Hasilkan lembaran jawapan aneka pilihan boleh cetak untuk 1–100 soalan. Pilih huruf atau nombor, pratonton susun atur dan cetak pada A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Antwoordblad maken",
+        description:
+          "Maak een afdrukbaar antwoordblad voor 1–100 meerkeuzevragen. Kies letters of cijfers, bekijk de indeling en druk af of sla een pdf op in A4- of US Letter-formaat.",
+      },
+      no: {
+        name: "Lag svarark",
+        description:
+          "Lag et utskrivbart svarark for 1–100 flervalgsspørsmål. Velg bokstaver eller tall, forhåndsvis oppsettet og skriv ut eller lagre en PDF i A4 eller US Letter.",
+      },
+      pl: {
+        name: "Generator kart odpowiedzi",
+        description:
+          "Utwórz kartę odpowiedzi do wydrukowania dla testu z 1–100 pytaniami wyboru. Wybierz litery lub cyfry, sprawdź układ i wydrukuj albo zapisz PDF w formacie A4 lub US Letter.",
+      },
+      pt: {
+        name: "Gerador de folhas de respostas",
+        description:
+          "Crie uma folha de respostas de escolha múltipla para imprimir, com 1 a 100 perguntas. Escolha letras ou números, veja a disposição e imprima ou guarde um PDF em A4 ou carta.",
+      },
+      ru: {
+        name: "Генератор бланков ответов",
+        description:
+          "Создайте бланк ответов для теста с выбором ответа на 1–100 вопросов. Выберите буквы или цифры, просмотрите макет и распечатайте его или сохраните в PDF на бумаге A4 или US Letter.",
+      },
+      sv: {
+        name: "Skapa svarsblad",
+        description:
+          "Skapa ett utskrivbart svarsblad för 1–100 flervalsfrågor. Välj bokstäver eller siffror, förhandsgranska layouten och skriv ut eller spara en PDF på A4 eller US Letter.",
+      },
+      th: {
+        name: "เครื่องมือสร้างกระดาษคำตอบ",
+        description:
+          "สร้างกระดาษคำตอบแบบปรนัยสำหรับ 1–100 ข้อพร้อมพิมพ์ เลือกตัวอักษรหรือตัวเลข ดูตัวอย่าง แล้วพิมพ์บนกระดาษ A4 หรือ US Letter หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Cevap Kâğıdı Oluşturucu",
+        description:
+          "1–100 soruluk, yazdırılabilir çoktan seçmeli cevap kâğıdı oluşturun. Harfleri veya sayıları seçin, düzeni önizleyin ve A4 ya da US Letter boyutunda yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Tạo phiếu trả lời trắc nghiệm",
+        description:
+          "Tạo phiếu trả lời trắc nghiệm có thể in cho 1–100 câu. Chọn chữ hoặc số, xem trước bố cục rồi in trên giấy A4 hoặc US Letter hay lưu PDF.",
+      },
+      "zh-CN": {
+        name: "答题卡生成器",
+        description:
+          "制作可打印的 1–100 题选择题答题卡。选择字母或数字，预览排版，并在 A4 或美式信纸上打印或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "答案卡產生器",
+        description:
+          "製作可列印的 1–100 題選擇題答案卡。選擇字母或數字、預覽版面，並以 A4 或美式信紙列印或儲存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "test-grade-calculator",
+      "math-worksheet-generator",
+      "printable-flashcard-maker",
+      "classroom-seating-chart-maker",
+    ],
   },
   "apk-manifest-viewer": {
     slug: "apk-manifest-viewer",

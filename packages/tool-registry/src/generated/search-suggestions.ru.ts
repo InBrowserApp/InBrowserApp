@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "document",
+    name: "Генератор бланков ответов",
+    slug: "answer-sheet-generator",
+  },
+  {
     category: "developer",
     name: "Просмотр манифеста APK",
     slug: "apk-manifest-viewer",
