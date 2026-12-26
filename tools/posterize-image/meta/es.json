@@ -1,0 +1,4 @@
+{
+  "name": "Posterizar una imagen",
+  "description": "Convierte una foto en bloques de color. Ajusta los niveles por canal RGB, compara con el original y descarga el PNG sin perder tamaño ni transparencia."
+}

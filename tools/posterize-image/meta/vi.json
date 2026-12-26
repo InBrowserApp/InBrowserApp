@@ -1,0 +1,4 @@
+{
+  "name": "Tạo hiệu ứng poster cho ảnh",
+  "description": "Biến các dải chuyển màu thành những mảng màu phẳng. Chỉnh số mức trên mỗi kênh RGB, so sánh với ảnh gốc và tải PNG giữ nguyên kích thước và độ trong suốt."
+}

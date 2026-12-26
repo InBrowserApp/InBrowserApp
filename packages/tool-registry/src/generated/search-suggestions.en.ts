@@ -4353,6 +4353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "port-number-lookup",
   },
   {
+    category: "image",
+    name: "Posterize Image",
+    slug: "posterize-image",
+  },
+  {
     category: "document",
     name: "PPT / DPS to PDF Converter",
     slug: "ppt-to-pdf-converter",

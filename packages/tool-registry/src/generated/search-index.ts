@@ -112977,6 +112977,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "posterize-image",
+    category: "image",
+    icon: "palette",
+    tags: [
+      "posterize image",
+      "posterise photo",
+      "posterization",
+      "reduce colors",
+      "color levels",
+      "poster effect",
+      "color quantization",
+    ],
+    locales: {
+      ar: {
+        name: "تقليل ألوان الصورة بتأثير الملصق",
+        description:
+          "حوّل تدرجات الصورة إلى مساحات لونية موحدة. اضبط عدد المستويات لكل قناة RGB وقارن النتيجة بالأصل ثم نزّل ملف PNG بالأبعاد والشفافية الأصليتين.",
+      },
+      de: {
+        name: "Tontrennung für Bilder",
+        description:
+          "Vereinfache Farbverläufe zu klaren Flächen. Wähle die Tonwertstufen pro RGB-Kanal, vergleiche mit dem Original und speichere das PNG in Originalgröße mit Transparenz.",
+      },
+      en: {
+        name: "Posterize Image",
+        description:
+          "Turn a photo into flat bands of color. Adjust the levels per RGB channel, compare with the original and save a full-size PNG with transparency.",
+      },
+      es: {
+        name: "Posterizar una imagen",
+        description:
+          "Convierte los degradados de una foto en zonas de color uniforme. Ajusta los niveles por canal RGB, compara con el original y descarga un PNG sin perder tamaño ni transparencia.",
+      },
+      fr: {
+        name: "Postériser une image",
+        description:
+          "Transformez les dégradés d’une photo en aplats de couleur. Réglez les niveaux par couche RVB, comparez avec l’original et enregistrez le PNG à taille réelle avec sa transparence.",
+      },
+      he: {
+        name: "פוסטריזציה של תמונה",
+        description:
+          "הפכו מעברי צבע בתמונה למשטחי צבע אחידים. בחרו את מספר הרמות בכל ערוץ RGB, השוו למקור והורידו קובץ PNG ששומר על המידות והשקיפות המקוריות.",
+      },
+      hi: {
+        name: "फ़ोटो में पोस्टर इफ़ेक्ट लगाएँ",
+        description:
+          "फ़ोटो पर पोस्टर इफ़ेक्ट लगाएँ। हर RGB चैनल के स्तर चुनें, मूल फ़ोटो से तुलना करें और उसी आकार और पारदर्शिता वाली PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Posterisasi Gambar",
+        description:
+          "Ubah gradasi foto menjadi bidang warna rata. Atur jumlah tingkat per kanal RGB, bandingkan dengan foto asli, lalu unduh PNG dengan ukuran dan transparansi asli.",
+      },
+      it: {
+        name: "Posterizzare un’immagine",
+        description:
+          "Trasforma le sfumature di una foto in campiture di colore. Regola i livelli per canale RGB, confronta con l’originale e salva il PNG mantenendo dimensioni e trasparenza.",
+      },
+      ja: {
+        name: "画像のポスタリゼーション",
+        description:
+          "写真の階調を減らして色の境界をくっきりさせます。RGB 各チャンネルの階調数を調整し、元画像と比較して、サイズと透明度を保った PNG を保存できます。",
+      },
+      ko: {
+        name: "이미지 포스터화",
+        description:
+          "사진의 부드러운 그라데이션을 뚜렷한 색면으로 바꿉니다. RGB 채널별 단계 수를 조절하고 원본과 비교한 뒤 크기와 투명도를 유지한 PNG를 저장하세요.",
+      },
+      ms: {
+        name: "Kesan Poster pada Imej",
+        description:
+          "Tukar peralihan warna foto kepada blok warna sekata. Laraskan aras setiap saluran RGB, bandingkan dengan foto asal dan muat turun PNG dengan saiz dan ketelusan asal.",
+      },
+      nl: {
+        name: "Afbeelding posteriseren",
+        description:
+          "Maak van kleurverlopen in een foto egale kleurvlakken. Kies het aantal niveaus per RGB-kanaal, vergelijk met het origineel en bewaar de PNG met behoud van formaat en transparantie.",
+      },
+      no: {
+        name: "Posteriser et bilde",
+        description:
+          "Gjør fargeoverganger i et foto om til ensfargede felt. Juster nivåene per RGB-kanal, sammenlign med originalen og lagre en PNG med samme størrelse og gjennomsiktighet.",
+      },
+      pl: {
+        name: "Posteryzacja obrazu",
+        description:
+          "Zamień przejścia tonalne na zdjęciu w jednolite plamy koloru. Ustaw poziomy dla kanałów RGB, porównaj z oryginałem i pobierz PNG z zachowaniem wymiarów i przezroczystości.",
+      },
+      pt: {
+        name: "Posterizar imagem",
+        description:
+          "Transforme os degradês de uma foto em blocos de cor. Ajuste os níveis por canal RGB, compare com o original e baixe o PNG com as dimensões e a transparência originais.",
+      },
+      ru: {
+        name: "Постеризация изображения",
+        description:
+          "Превратите плавные переходы на фото в однотонные области. Настройте число уровней на канал RGB, сравните с оригиналом и сохраните PNG без изменения размера и прозрачности.",
+      },
+      sv: {
+        name: "Färgreducera en bild",
+        description:
+          "Gör om toningar i ett foto till enfärgade fält. Justera antalet nivåer per RGB-kanal, jämför med originalet och spara en PNG med samma storlek och genomskinlighet.",
+      },
+      th: {
+        name: "ทำภาพให้เป็นสีแบบโปสเตอร์",
+        description:
+          "เปลี่ยนสีไล่ระดับในภาพถ่ายให้เป็นแถบสีเรียบ ปรับจำนวนระดับต่อช่องสี RGB เปรียบเทียบกับต้นฉบับ แล้วดาวน์โหลด PNG ที่คงขนาดและความโปร่งใสเดิม",
+      },
+      tr: {
+        name: "Görüntüyü Posterleştir",
+        description:
+          "Fotoğraftaki renk geçişlerini düz renk alanlarına dönüştürün. RGB kanallarının düzey sayısını ayarlayın, orijinalle karşılaştırın ve PNG dosyasını boyutlarıyla saydamlığını koruyarak indirin.",
+      },
+      vi: {
+        name: "Tạo hiệu ứng poster cho ảnh",
+        description:
+          "Biến các dải chuyển màu thành những mảng màu phẳng. Chỉnh số mức trên mỗi kênh RGB, so sánh với ảnh gốc và tải PNG giữ nguyên kích thước và độ trong suốt.",
+      },
+      "zh-CN": {
+        name: "图片色调分离",
+        description:
+          "将照片中的渐变简化为清晰的色块。调整每个 RGB 通道的色阶数，对比原图，下载保留原始尺寸和透明度的 PNG。",
+      },
+      "zh-TW": {
+        name: "影像色調分離",
+        description:
+          "將照片中的漸層簡化為輪廓分明的色塊。調整各 RGB 色版的色階數，與原圖比較，再下載保留原始尺寸與透明度的 PNG。",
+      },
+    },
+  },
+  {
     slug: "ppt-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],

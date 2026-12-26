@@ -1,0 +1,21 @@
+{
+  "chooseFile": "画像を選択",
+  "changeFile": "画像を変更",
+  "dropHint": "または静止画像をドロップ",
+  "privacy": "画像はこのブラウザ内に留まります。",
+  "example": "サンプルを試す",
+  "sampleName": "アポロ11号",
+  "loading": "画像を読み込み中…",
+  "failed": "64 MiB、1200万画素、各辺8192ピクセル以下の静止PNG、JPEG、WebPを選んでください。",
+  "amount": "チャンネルごとの階調数",
+  "original": "元画像",
+  "actual": "等倍表示",
+  "fit": "画面に合わせる",
+  "reset": "リセット",
+  "processing": "階調を減らしています…",
+  "download": "PNGをダウンロード",
+  "saving": "PNGを準備中…",
+  "saveError": "画像を作成できませんでした。小さいファイルをお試しください。",
+  "hint": "階調数を減らすと色のまとまりが大きくなり、増やすと細かな陰影が残ります。",
+  "processed": "適用後"
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Chọn ảnh",
+  "changeFile": "Đổi ảnh",
+  "dropHint": "hoặc thả ảnh tĩnh vào đây",
+  "privacy": "Ảnh ở lại trong trình duyệt này.",
+  "example": "Thử ví dụ",
+  "sampleName": "Apollo 11",
+  "loading": "Đang đọc ảnh…",
+  "failed": "Chọn ảnh tĩnh PNG, JPEG hoặc WebP tối đa 64 MiB, 12 megapixel và 8192 pixel mỗi cạnh.",
+  "amount": "Số mức trên mỗi kênh",
+  "original": "Ảnh gốc",
+  "actual": "Kích thước thực",
+  "fit": "Vừa khung xem",
+  "reset": "Đặt lại",
+  "processing": "Đang tạo hiệu ứng poster…",
+  "download": "Tải PNG",
+  "saving": "Đang chuẩn bị PNG…",
+  "saveError": "Không thể tạo ảnh. Hãy thử tệp nhỏ hơn.",
+  "hint": "Ít mức hơn tạo ra các mảng màu lớn hơn. Tăng số mức để giữ các sắc độ tinh tế.",
+  "processed": "Sau khi áp dụng"
+}

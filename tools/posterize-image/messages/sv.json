@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Välj en bild",
+  "changeFile": "Byt bild",
+  "dropHint": "eller släpp en stillbild här",
+  "privacy": "Bilden stannar i den här webbläsaren.",
+  "example": "Prova ett exempel",
+  "sampleName": "Apollo 11",
+  "loading": "Läser bild…",
+  "failed": "Välj en stillbild i PNG, JPEG eller WebP på högst 12 megapixlar och 8192 pixlar per sida. Filer kan vara högst 64 MiB.",
+  "amount": "Nivåer per kanal",
+  "original": "Original",
+  "actual": "Faktisk storlek",
+  "fit": "Anpassa till vy",
+  "reset": "Återställ",
+  "processing": "Minskar antalet färger…",
+  "download": "Ladda ner PNG",
+  "saving": "Förbereder PNG…",
+  "saveError": "Bilden kunde inte skapas. Prova en mindre fil.",
+  "hint": "Färre nivåer ger större färgfält. Fler nivåer bevarar fina nyanser.",
+  "processed": "Färgreducerad"
+}

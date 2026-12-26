@@ -1,0 +1,4 @@
+{
+  "name": "Posteryzacja obrazu",
+  "description": "Zamień przejścia tonalne w plamy koloru. Ustaw poziomy kanałów RGB, porównaj z oryginałem i pobierz PNG z zachowaniem wymiarów i przezroczystości."
+}

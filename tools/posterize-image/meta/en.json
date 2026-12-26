@@ -1,0 +1,4 @@
+{
+  "name": "Posterize Image",
+  "description": "Turn a photo into flat bands of color. Adjust the levels per RGB channel, compare with the original and save a full-size PNG with transparency."
+}

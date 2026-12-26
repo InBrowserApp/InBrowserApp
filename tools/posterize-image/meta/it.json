@@ -1,0 +1,4 @@
+{
+  "name": "Posterizzare un’immagine",
+  "description": "Trasforma le sfumature in campiture di colore. Regola i livelli RGB, confronta con l’originale e salva il PNG mantenendo dimensioni e trasparenza."
+}
