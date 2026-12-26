@@ -4,7 +4,6 @@
   "plant": "Planteavstand",
   "row": "Radavstand",
   "unit": "Enhet",
-  "same": "Samme som planteavstand",
   "hint": "Radene går langs lengden. La radavstanden stå tom for lik avstand i begge retninger.",
   "swap": "Bytt om lengde og bredde",
   "example": "Prøv eksempel",

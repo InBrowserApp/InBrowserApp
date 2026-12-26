@@ -4,7 +4,6 @@
   "plant": "Pflanzabstand",
   "row": "Reihenabstand",
   "unit": "Einheit",
-  "same": "Wie Pflanzabstand",
   "hint": "Die Reihen verlaufen längs. Für gleiche Abstände in beide Richtungen den Reihenabstand leer lassen.",
   "swap": "Länge und Breite tauschen",
   "example": "Beispiel testen",

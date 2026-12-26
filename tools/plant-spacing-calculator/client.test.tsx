@@ -39,6 +39,7 @@ test("centers full rows, splitting unused edge space equally", () => {
     y: 20,
     dx: 30,
     dy: 40,
+    radius: 6,
     columns: 6,
     count: 18,
   })
@@ -120,7 +121,7 @@ test("keeps pre-hydration values and avoids rendering huge grids", () => {
   screen.getByText("9,999,980,000,010,000,000,000")
   fireEvent.click(screen.getByText(m.copy))
   expect(writeText).toHaveBeenCalledWith(
-    expect.stringContaining("\u2066" + m.same + "\u2069")
+    expect.stringContaining(m.row + ": \u20660.001 cm\u2069")
   )
 })
 
@@ -142,4 +143,11 @@ test("keeps both unit selectors and measurements entered before JavaScript loads
   screen.getByText("32")
   fireEvent.change(screen.getByLabelText(m.row), { target: { value: "60.96" } })
   screen.getByText("16")
+  fireEvent.click(screen.getByText(m.clear))
+  expect(
+    Array.from(container.querySelectorAll("select"), (el) => el.value)
+  ).toEqual(["ft", "ft", "in", "cm"])
+  expect(
+    Array.from(container.querySelectorAll("input"), (el) => el.value)
+  ).toEqual(["", "", "", ""])
 })

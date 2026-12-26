@@ -4,7 +4,6 @@
   "plant": "Odstęp między roślinami",
   "row": "Odstęp między rzędami",
   "unit": "Jednostka",
-  "same": "Jak między roślinami",
   "hint": "Rzędy biegną wzdłuż grządki. Pozostaw odstęp między rzędami pusty, aby odstępy w obu kierunkach były równe.",
   "swap": "Zamień długość z szerokością",
   "example": "Wypróbuj przykład",

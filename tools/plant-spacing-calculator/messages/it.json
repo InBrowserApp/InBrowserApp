@@ -4,7 +4,6 @@
   "plant": "Distanza tra le piante",
   "row": "Distanza tra le file",
   "unit": "Unità",
-  "same": "Come tra le piante",
   "hint": "Le file seguono la lunghezza. Lascia vuota la distanza tra le file per usare lo stesso intervallo in entrambe le direzioni.",
   "swap": "Scambia lunghezza e larghezza",
   "example": "Prova esempio",

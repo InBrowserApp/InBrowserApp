@@ -62,8 +62,9 @@ export default function PlantSpacingCalculator({
   const copy = result
     ? [
         ...fields.map((key) => {
-          const { text, unit } = input[key]
-          return line(m[key], text.trim() ? text.trim() + " " + unit : m.same)
+          const { text, unit } =
+            key === "row" && !input.row.text.trim() ? input.plant : input[key]
+          return line(m[key], text.trim() + " " + unit)
         }),
         ...(["total", ...details] as const).map((key) =>
           line(m[key], result[key])
@@ -159,7 +160,10 @@ export default function PlantSpacingCalculator({
             variant="ghost"
             disabled={!fields.some((k) => input[k].text)}
             onClick={() => {
-              setInput(blank)
+              const cleared = { ...input }
+              for (const key of fields)
+                cleared[key] = { ...input[key], text: "" }
+              setInput(cleared)
               first.current?.focus()
             }}
           >
@@ -241,7 +245,7 @@ export default function PlantSpacingCalculator({
                       cy={
                         diagram.y + Math.floor(i / diagram.columns) * diagram.dy
                       }
-                      r={Math.min(diagram.dx, diagram.dy) * 0.2}
+                      r={diagram.radius}
                       className="fill-emerald-700 dark:fill-emerald-400"
                     />
                   ))}

@@ -4,7 +4,6 @@
   "plant": "Espaçamento entre plantas",
   "row": "Espaçamento entre linhas",
   "unit": "Unidade",
-  "same": "Igual ao das plantas",
   "hint": "As linhas seguem o comprimento. Deixe o espaçamento entre linhas em branco para usar o mesmo intervalo nas duas direções.",
   "swap": "Trocar comprimento e largura",
   "example": "Experimentar exemplo",

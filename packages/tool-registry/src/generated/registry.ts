@@ -114305,7 +114305,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Hitung jumlah tanaman yang muat di batas. Masukkan jarak tanaman dan baris untuk melihat rajah, bilangan tanaman setiap baris dan kedudukan anak pokok pertama.",
       },
       nl: {
-        name: "Plantafstand calculator",
+        name: "Plantafstand berekenen",
         description:
           "Bereken hoeveel planten in een bed passen. Vul de plant- en rijafstand in voor een plantplan, het aantal planten per rij en de plaats van de eerste jonge plant.",
       },
@@ -278905,7 +278905,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Hitung jumlah tanaman yang muat di batas. Masukkan jarak tanaman dan baris untuk melihat rajah, bilangan tanaman setiap baris dan kedudukan anak pokok pertama.",
       },
       nl: {
-        name: "Plantafstand calculator",
+        name: "Plantafstand berekenen",
         description:
           "Bereken hoeveel planten in een bed passen. Vul de plant- en rijafstand in voor een plantplan, het aantal planten per rij en de plaats van de eerste jonge plant.",
       },

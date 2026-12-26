@@ -4,7 +4,6 @@
   "plant": "Espacement des plants",
   "row": "Espacement des rangs",
   "unit": "Unité",
-  "same": "Comme entre les plants",
   "hint": "Les rangs suivent la longueur. Laissez leur espacement vide pour utiliser le même écart dans les deux sens.",
   "swap": "Inverser longueur et largeur",
   "example": "Essayer un exemple",

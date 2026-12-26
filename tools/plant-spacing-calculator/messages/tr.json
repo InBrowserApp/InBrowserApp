@@ -4,7 +4,6 @@
   "plant": "Bitkiler arası mesafe",
   "row": "Sıralar arası mesafe",
   "unit": "Birim",
-  "same": "Bitki mesafesiyle aynı",
   "hint": "Sıralar yatak boyunca uzanır. Her iki yönde eşit mesafe için sıra mesafesini boş bırakın.",
   "swap": "Uzunluk ve genişliği değiştir",
   "example": "Örneği dene",

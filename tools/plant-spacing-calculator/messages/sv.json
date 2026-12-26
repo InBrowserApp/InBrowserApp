@@ -4,7 +4,6 @@
   "plant": "Plantavstånd",
   "row": "Radavstånd",
   "unit": "Enhet",
-  "same": "Samma som plantavståndet",
   "hint": "Raderna löper längs bädden. Lämna radavståndet tomt för samma avstånd i båda riktningarna.",
   "swap": "Byt plats på längd och bredd",
   "example": "Prova exempel",

@@ -62,8 +62,9 @@ export function calculate(input: Inputs, lang: string) {
   const scale = Math.min(280 / length.toNumber(), 160 / width.toNumber())
   const dx = plant.toNumber(),
     dy = row.toNumber()
+  const interval = Math.min(dx, dy)
   const diagram =
-    scale * Math.min(dx, dy) >= 5
+    scale * interval >= 5
       ? {
           width: length.toNumber(),
           height: width.toNumber(),
@@ -71,6 +72,7 @@ export function calculate(input: Inputs, lang: string) {
           y: side.toNumber(),
           dx,
           dy,
+          radius: interval * 0.2,
           columns: perRow.toNumber(),
           count: total.toNumber(),
         }

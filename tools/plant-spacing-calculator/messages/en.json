@@ -4,7 +4,6 @@
   "plant": "Plant spacing",
   "row": "Row spacing",
   "unit": "Unit",
-  "same": "Same as plant spacing",
   "hint": "Rows run along the length. Leave row spacing blank for equal spacing in both directions.",
   "swap": "Swap length and width",
   "example": "Try example",

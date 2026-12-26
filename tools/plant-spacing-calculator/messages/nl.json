@@ -4,7 +4,6 @@
   "plant": "Plantafstand",
   "row": "Rijafstand",
   "unit": "Eenheid",
-  "same": "Gelijk aan plantafstand",
   "hint": "De rijen lopen in de lengte. Laat de rijafstand leeg voor gelijke afstanden in beide richtingen.",
   "swap": "Lengte en breedte omwisselen",
   "example": "Voorbeeld proberen",

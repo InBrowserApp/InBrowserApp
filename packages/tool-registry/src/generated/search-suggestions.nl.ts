@@ -4279,7 +4279,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Plantafstand calculator",
+    name: "Plantafstand berekenen",
     slug: "plant-spacing-calculator",
   },
   {

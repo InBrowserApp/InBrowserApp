@@ -4,7 +4,6 @@
   "plant": "Distancia entre plantas",
   "row": "Distancia entre filas",
   "unit": "Unidad",
-  "same": "Igual que entre plantas",
   "hint": "Las filas siguen el largo. Deja vacía la distancia entre filas para usar la misma distancia en ambas direcciones.",
   "swap": "Intercambiar largo y ancho",
   "example": "Probar ejemplo",

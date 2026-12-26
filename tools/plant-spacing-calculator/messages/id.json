@@ -4,7 +4,6 @@
   "plant": "Jarak tanaman",
   "row": "Jarak baris",
   "unit": "Satuan",
-  "same": "Sama dengan jarak tanaman",
   "hint": "Baris mengikuti arah panjang. Kosongkan jarak baris agar jarak kedua arah sama.",
   "swap": "Tukar panjang dan lebar",
   "example": "Coba contoh",
