@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de tela para punto de cruz",
+  "description": "Calcula el tamaño del bordado y cuánta tela Aida o lino cortar. Introduce los puntos, la densidad de la tela y el margen para obtener pulgadas y centímetros."
+}

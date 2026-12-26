@@ -1243,6 +1243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crop-pdf",
   },
   {
+    category: "math",
+    name: "Borduurstof berekenen voor kruissteek",
+    slug: "cross-stitch-fabric-calculator",
+  },
+  {
     category: "image",
     name: "Kruissteekpatroon maken",
     slug: "cross-stitch-pattern-maker",

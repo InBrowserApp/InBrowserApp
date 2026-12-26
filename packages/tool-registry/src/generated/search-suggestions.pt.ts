@@ -1243,6 +1243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crop-pdf",
   },
   {
+    category: "math",
+    name: "Calculadora de tecido para ponto de cruz",
+    slug: "cross-stitch-fabric-calculator",
+  },
+  {
     category: "image",
     name: "Criador de gráficos de ponto de cruz",
     slug: "cross-stitch-pattern-maker",

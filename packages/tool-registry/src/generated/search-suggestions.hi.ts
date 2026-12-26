@@ -1243,6 +1243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crop-pdf",
   },
   {
+    category: "math",
+    name: "क्रॉस स्टिच कपड़े का कैलकुलेटर",
+    slug: "cross-stitch-fabric-calculator",
+  },
+  {
     category: "image",
     name: "क्रॉस स्टिच पैटर्न बनाएँ",
     slug: "cross-stitch-pattern-maker",

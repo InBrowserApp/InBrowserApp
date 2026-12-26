@@ -33342,6 +33342,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["pdf-page-organizer", "pdf-redactor", "pdf-viewer"],
   },
   {
+    slug: "cross-stitch-fabric-calculator",
+    category: "math",
+    icon: "scissors",
+    tags: [
+      "cross stitch fabric calculator",
+      "Aida",
+      "fabric count",
+      "linen",
+      "evenweave",
+      "cross stitch size",
+      "embroidery",
+      "framing margin",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مقاس قماش التطريز بغرزة الصليب",
+        description:
+          "احسب أبعاد التطريز ومقاس قماش الإيتامين أو الكتان المطلوب قصّه. أدخل عدد الغرز وكثافة القماش والهوامش للحصول على المقاسات بالبوصة والسنتيمتر.",
+      },
+      de: {
+        name: "Stoffrechner für Kreuzstich",
+        description:
+          "Berechne die Motivgröße und den Stoffzuschnitt für Kreuzstich auf Aida oder Leinen. Aus Stichzahl, Stoffdichte und Rand erhältst du Maße in Zoll und Zentimetern.",
+      },
+      en: {
+        name: "Cross Stitch Fabric Calculator",
+        description:
+          "Find the finished size of a cross stitch pattern and how much Aida or linen to cut. Enter stitch counts, fabric count and margins to get inches and centimeters.",
+      },
+      es: {
+        name: "Calculadora de tela para punto de cruz",
+        description:
+          "Calcula el tamaño del bordado y cuánta tela Aida o lino cortar. Introduce los puntos, la densidad de la tela y el margen para obtener pulgadas y centímetros.",
+      },
+      fr: {
+        name: "Calculateur de toile pour point de croix",
+        description:
+          "Calculez les dimensions du motif et la taille de toile Aïda ou de lin à couper, en pouces et en centimètres, selon la grille, la densité et les marges.",
+      },
+      he: {
+        name: "מחשבון בד לרקמת צלבים",
+        description:
+          "חשבו את מידות הרקמה וכמה בד איידה או פשתן לגזור. הזינו את מספר הצלבים לרוחב ולגובה, את צפיפות הבד ואת השוליים וקבלו מידות באינצ׳ים ובסנטימטרים.",
+      },
+      hi: {
+        name: "क्रॉस स्टिच कपड़े का कैलकुलेटर",
+        description:
+          "पैटर्न के खानों की संख्या, फ़ैब्रिक काउंट और किनारों पर छोड़ी जाने वाली जगह से जानें कि तैयार कढ़ाई का आकार क्या होगा और कितना आइडा या लिनेन काटना होगा। माप इंच और सेंटीमीटर में देखें।",
+      },
+      id: {
+        name: "Kalkulator Ukuran Kain Kristik",
+        description:
+          "Hitung ukuran jadi motif tusuk silang dan ukuran potongan kain Aida atau linen dalam inci dan sentimeter dari jumlah kotak pola, kerapatan kain, dan sisa tepi.",
+      },
+      it: {
+        name: "Calcolatore della tela per punto croce",
+        description:
+          "Calcola le dimensioni del ricamo e quanta tela Aida o lino tagliare. Inserisci punti, densità del tessuto e margini per avere le misure in pollici e centimetri.",
+      },
+      ja: {
+        name: "クロスステッチの布サイズ計算機",
+        description:
+          "図案の目数、布のカウント数、余白から、刺し上がりのサイズとアイーダやリネンの裁断寸法をインチとセンチで計算します。",
+      },
+      ko: {
+        name: "십자수 원단 크기 계산기",
+        description:
+          "도안의 가로세로 칸 수와 원단 카운트, 여백을 입력하면 완성된 자수의 크기와 아이다나 리넨 원단의 최소 재단 크기를 인치와 센티미터로 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Saiz Kain Sulam Pangkah",
+        description:
+          "Kira saiz sulaman silang pangkah yang siap dan saiz potongan kain Aida atau linen dalam inci dan sentimeter berdasarkan bilangan petak, ketumpatan kain dan lebihan tepi.",
+      },
+      nl: {
+        name: "Borduurstof berekenen voor kruissteek",
+        description:
+          "Bereken de afmetingen van je borduurwerk en hoeveel Aida of linnen je moet knippen. Vul de steken, stofdichtheid en rand in voor maten in inch en centimeter.",
+      },
+      no: {
+        name: "Beregn stoffmengde til korssting",
+        description:
+          "Finn størrelsen på broderiet og hvor mye aidastoff eller lin du må klippe til. Oppgi antall sting, vevtetthet og marg for å få mål i tommer og centimeter.",
+      },
+      pl: {
+        name: "Kalkulator kanwy do haftu krzyżykowego",
+        description:
+          "Oblicz wymiary haftu i sprawdź, ile kanwy Aida lub lnu przyciąć. Podaj liczbę krzyżyków, gęstość tkaniny i zapas. Wynik otrzymasz w centymetrach i calach.",
+      },
+      pt: {
+        name: "Calculadora de tecido para ponto de cruz",
+        description:
+          "Calcule o tamanho do bordado e quanto tecido Aida ou linho cortar. Veja medidas em polegadas e centímetros com a margem de cada lado.",
+      },
+      ru: {
+        name: "Калькулятор канвы для вышивки крестом",
+        description:
+          "Рассчитайте размер вышивки и отреза канвы «Аида» или льна. Укажите размеры схемы в крестиках, каунт и припуски, чтобы получить результат в сантиметрах и дюймах.",
+      },
+      sv: {
+        name: "Beräkna tygåtgång för korsstygn",
+        description:
+          "Ta reda på hur stort broderiet blir och hur mycket aidaväv eller linne du ska klippa till. Ange stygnantal, vävtäthet och marginal för mått i tum och cm.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดผ้าปักครอสติช",
+        description:
+          "คำนวณขนาดลายปักเมื่อเสร็จและขนาดผ้าไอดาหรือผ้าลินินที่ต้องตัดจากจำนวนช่องในผังลาย เบอร์ผ้า และระยะเผื่อขอบ ดูผลเป็นนิ้วและเซนติเมตร",
+      },
+      tr: {
+        name: "Kanaviçe Kumaş Ölçüsü Hesaplama",
+        description:
+          "Kanaviçe deseninizin işlenmiş boyutunu ve kesmeniz gereken Aida veya keten kumaşın ölçülerini hesaplayın. Sonuçları santimetre ve inç olarak görün.",
+      },
+      vi: {
+        name: "Tính kích thước vải thêu chữ thập",
+        description:
+          "Tính kích thước tranh thêu và khổ vải Aida hoặc linen cần cắt theo số ô trên mẫu, mật độ vải và phần chừa mép. Xem kết quả bằng inch và cm.",
+      },
+      "zh-CN": {
+        name: "十字绣绣布尺寸计算器",
+        description:
+          "根据图纸的横竖格数、绣布规格和每边留量，计算十字绣图案的成品尺寸和 Aida 格布或亚麻布的最小裁剪尺寸，同时显示厘米和英寸。",
+      },
+      "zh-TW": {
+        name: "十字繡繡布尺寸計算機",
+        description:
+          "輸入繡圖的橫縱格數、繡布規格和每邊預留寬度，算出圖案繡好後的尺寸，以及 Aida 格布或亞麻布至少要裁多大，同時顯示公分和英吋。",
+      },
+    },
+    relatedTools: [
+      "cross-stitch-pattern-maker",
+      "feet-and-inches-calculator",
+      "knitting-gauge-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "cross-stitch-pattern-maker",
     category: "image",
     icon: "layout-grid",
@@ -210791,6 +210929,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["pdf-page-editing"],
     relatedTools: ["pdf-page-organizer", "pdf-redactor", "pdf-viewer"],
+  },
+  "cross-stitch-fabric-calculator": {
+    slug: "cross-stitch-fabric-calculator",
+    category: "math",
+    icon: "scissors",
+    tags: [
+      "cross stitch fabric calculator",
+      "Aida",
+      "fabric count",
+      "linen",
+      "evenweave",
+      "cross stitch size",
+      "embroidery",
+      "framing margin",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مقاس قماش التطريز بغرزة الصليب",
+        description:
+          "احسب أبعاد التطريز ومقاس قماش الإيتامين أو الكتان المطلوب قصّه. أدخل عدد الغرز وكثافة القماش والهوامش للحصول على المقاسات بالبوصة والسنتيمتر.",
+      },
+      de: {
+        name: "Stoffrechner für Kreuzstich",
+        description:
+          "Berechne die Motivgröße und den Stoffzuschnitt für Kreuzstich auf Aida oder Leinen. Aus Stichzahl, Stoffdichte und Rand erhältst du Maße in Zoll und Zentimetern.",
+      },
+      en: {
+        name: "Cross Stitch Fabric Calculator",
+        description:
+          "Find the finished size of a cross stitch pattern and how much Aida or linen to cut. Enter stitch counts, fabric count and margins to get inches and centimeters.",
+      },
+      es: {
+        name: "Calculadora de tela para punto de cruz",
+        description:
+          "Calcula el tamaño del bordado y cuánta tela Aida o lino cortar. Introduce los puntos, la densidad de la tela y el margen para obtener pulgadas y centímetros.",
+      },
+      fr: {
+        name: "Calculateur de toile pour point de croix",
+        description:
+          "Calculez les dimensions du motif et la taille de toile Aïda ou de lin à couper, en pouces et en centimètres, selon la grille, la densité et les marges.",
+      },
+      he: {
+        name: "מחשבון בד לרקמת צלבים",
+        description:
+          "חשבו את מידות הרקמה וכמה בד איידה או פשתן לגזור. הזינו את מספר הצלבים לרוחב ולגובה, את צפיפות הבד ואת השוליים וקבלו מידות באינצ׳ים ובסנטימטרים.",
+      },
+      hi: {
+        name: "क्रॉस स्टिच कपड़े का कैलकुलेटर",
+        description:
+          "पैटर्न के खानों की संख्या, फ़ैब्रिक काउंट और किनारों पर छोड़ी जाने वाली जगह से जानें कि तैयार कढ़ाई का आकार क्या होगा और कितना आइडा या लिनेन काटना होगा। माप इंच और सेंटीमीटर में देखें।",
+      },
+      id: {
+        name: "Kalkulator Ukuran Kain Kristik",
+        description:
+          "Hitung ukuran jadi motif tusuk silang dan ukuran potongan kain Aida atau linen dalam inci dan sentimeter dari jumlah kotak pola, kerapatan kain, dan sisa tepi.",
+      },
+      it: {
+        name: "Calcolatore della tela per punto croce",
+        description:
+          "Calcola le dimensioni del ricamo e quanta tela Aida o lino tagliare. Inserisci punti, densità del tessuto e margini per avere le misure in pollici e centimetri.",
+      },
+      ja: {
+        name: "クロスステッチの布サイズ計算機",
+        description:
+          "図案の目数、布のカウント数、余白から、刺し上がりのサイズとアイーダやリネンの裁断寸法をインチとセンチで計算します。",
+      },
+      ko: {
+        name: "십자수 원단 크기 계산기",
+        description:
+          "도안의 가로세로 칸 수와 원단 카운트, 여백을 입력하면 완성된 자수의 크기와 아이다나 리넨 원단의 최소 재단 크기를 인치와 센티미터로 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Saiz Kain Sulam Pangkah",
+        description:
+          "Kira saiz sulaman silang pangkah yang siap dan saiz potongan kain Aida atau linen dalam inci dan sentimeter berdasarkan bilangan petak, ketumpatan kain dan lebihan tepi.",
+      },
+      nl: {
+        name: "Borduurstof berekenen voor kruissteek",
+        description:
+          "Bereken de afmetingen van je borduurwerk en hoeveel Aida of linnen je moet knippen. Vul de steken, stofdichtheid en rand in voor maten in inch en centimeter.",
+      },
+      no: {
+        name: "Beregn stoffmengde til korssting",
+        description:
+          "Finn størrelsen på broderiet og hvor mye aidastoff eller lin du må klippe til. Oppgi antall sting, vevtetthet og marg for å få mål i tommer og centimeter.",
+      },
+      pl: {
+        name: "Kalkulator kanwy do haftu krzyżykowego",
+        description:
+          "Oblicz wymiary haftu i sprawdź, ile kanwy Aida lub lnu przyciąć. Podaj liczbę krzyżyków, gęstość tkaniny i zapas. Wynik otrzymasz w centymetrach i calach.",
+      },
+      pt: {
+        name: "Calculadora de tecido para ponto de cruz",
+        description:
+          "Calcule o tamanho do bordado e quanto tecido Aida ou linho cortar. Veja medidas em polegadas e centímetros com a margem de cada lado.",
+      },
+      ru: {
+        name: "Калькулятор канвы для вышивки крестом",
+        description:
+          "Рассчитайте размер вышивки и отреза канвы «Аида» или льна. Укажите размеры схемы в крестиках, каунт и припуски, чтобы получить результат в сантиметрах и дюймах.",
+      },
+      sv: {
+        name: "Beräkna tygåtgång för korsstygn",
+        description:
+          "Ta reda på hur stort broderiet blir och hur mycket aidaväv eller linne du ska klippa till. Ange stygnantal, vävtäthet och marginal för mått i tum och cm.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดผ้าปักครอสติช",
+        description:
+          "คำนวณขนาดลายปักเมื่อเสร็จและขนาดผ้าไอดาหรือผ้าลินินที่ต้องตัดจากจำนวนช่องในผังลาย เบอร์ผ้า และระยะเผื่อขอบ ดูผลเป็นนิ้วและเซนติเมตร",
+      },
+      tr: {
+        name: "Kanaviçe Kumaş Ölçüsü Hesaplama",
+        description:
+          "Kanaviçe deseninizin işlenmiş boyutunu ve kesmeniz gereken Aida veya keten kumaşın ölçülerini hesaplayın. Sonuçları santimetre ve inç olarak görün.",
+      },
+      vi: {
+        name: "Tính kích thước vải thêu chữ thập",
+        description:
+          "Tính kích thước tranh thêu và khổ vải Aida hoặc linen cần cắt theo số ô trên mẫu, mật độ vải và phần chừa mép. Xem kết quả bằng inch và cm.",
+      },
+      "zh-CN": {
+        name: "十字绣绣布尺寸计算器",
+        description:
+          "根据图纸的横竖格数、绣布规格和每边留量，计算十字绣图案的成品尺寸和 Aida 格布或亚麻布的最小裁剪尺寸，同时显示厘米和英寸。",
+      },
+      "zh-TW": {
+        name: "十字繡繡布尺寸計算機",
+        description:
+          "輸入繡圖的橫縱格數、繡布規格和每邊預留寬度，算出圖案繡好後的尺寸，以及 Aida 格布或亞麻布至少要裁多大，同時顯示公分和英吋。",
+      },
+    },
+    relatedTools: [
+      "cross-stitch-pattern-maker",
+      "feet-and-inches-calculator",
+      "knitting-gauge-calculator",
+      "unit-converter",
+    ],
   },
   "cross-stitch-pattern-maker": {
     slug: "cross-stitch-pattern-maker",

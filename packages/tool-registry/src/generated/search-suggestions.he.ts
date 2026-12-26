@@ -1243,6 +1243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crop-pdf",
   },
   {
+    category: "math",
+    name: "מחשבון בד לרקמת צלבים",
+    slug: "cross-stitch-fabric-calculator",
+  },
+  {
     category: "image",
     name: "יצירת דוגמאות לרקמת צלבים",
     slug: "cross-stitch-pattern-maker",

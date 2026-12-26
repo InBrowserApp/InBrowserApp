@@ -1243,6 +1243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crop-pdf",
   },
   {
+    category: "math",
+    name: "Beräkna tygåtgång för korsstygn",
+    slug: "cross-stitch-fabric-calculator",
+  },
+  {
     category: "image",
     name: "Skapa korsstygnsmönster",
     slug: "cross-stitch-pattern-maker",

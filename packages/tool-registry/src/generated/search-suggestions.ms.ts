@@ -1243,6 +1243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crop-pdf",
   },
   {
+    category: "math",
+    name: "Kalkulator Saiz Kain Sulam Pangkah",
+    slug: "cross-stitch-fabric-calculator",
+  },
+  {
     category: "image",
     name: "Pembuat Corak Sulaman Silang Pangkah",
     slug: "cross-stitch-pattern-maker",

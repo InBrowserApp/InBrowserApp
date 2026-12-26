@@ -1243,6 +1243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crop-pdf",
   },
   {
+    category: "math",
+    name: "حاسبة مقاس قماش التطريز بغرزة الصليب",
+    slug: "cross-stitch-fabric-calculator",
+  },
+  {
     category: "image",
     name: "مصمّم أنماط التطريز بغرزة الصليب",
     slug: "cross-stitch-pattern-maker",

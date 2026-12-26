@@ -1243,6 +1243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crop-pdf",
   },
   {
+    category: "math",
+    name: "Kanaviçe Kumaş Ölçüsü Hesaplama",
+    slug: "cross-stitch-fabric-calculator",
+  },
+  {
     category: "image",
     name: "Kanaviçe Desen Oluşturucu",
     slug: "cross-stitch-pattern-maker",

@@ -1243,6 +1243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crop-pdf",
   },
   {
+    category: "math",
+    name: "十字绣绣布尺寸计算器",
+    slug: "cross-stitch-fabric-calculator",
+  },
+  {
     category: "image",
     name: "十字绣图案制作器",
     slug: "cross-stitch-pattern-maker",

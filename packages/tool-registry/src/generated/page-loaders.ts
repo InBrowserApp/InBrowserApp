@@ -325,6 +325,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/cron-expression-generator/page"),
   "cron-expression-parser": () => import("@tool/cron-expression-parser/page"),
   "crop-pdf": () => import("@tool/crop-pdf/page"),
+  "cross-stitch-fabric-calculator": () =>
+    import("@tool/cross-stitch-fabric-calculator/page"),
   "cross-stitch-pattern-maker": () =>
     import("@tool/cross-stitch-pattern-maker/page"),
   "crosswind-calculator": () => import("@tool/crosswind-calculator/page"),
