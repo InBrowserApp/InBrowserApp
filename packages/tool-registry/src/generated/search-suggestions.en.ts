@@ -1864,6 +1864,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Email to CSV Converter",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "Email to PDF Converter",
     slug: "email-to-pdf-converter",
   },

@@ -1864,6 +1864,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "ממיר דוא״ל ל-CSV",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "ממיר דוא״ל ל־PDF",
     slug: "email-to-pdf-converter",
   },

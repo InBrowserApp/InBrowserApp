@@ -1,0 +1,4 @@
+{
+  "name": "이메일 CSV 변환기",
+  "description": "EML, Apple Mail EMLX, Outlook MSG 파일을 하나의 CSV로 변환하고 발신자, 수신자, 제목과 첨부 파일명을 기기에서 미리 확인하세요."
+}

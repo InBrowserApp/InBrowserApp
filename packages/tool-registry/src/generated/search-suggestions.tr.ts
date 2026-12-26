@@ -1864,6 +1864,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "E-postayı CSV’ye Dönüştür",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "E-postadan PDF’ye Dönüştürücü",
     slug: "email-to-pdf-converter",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "E-post til CSV",
+  "description": "Konverter EML-, Apple Mail EMLX- og Outlook MSG-filer til én CSV. Forhåndsvis avsendere, mottakere, datoer, emner og vedleggsnavn lokalt før nedlasting."
+}

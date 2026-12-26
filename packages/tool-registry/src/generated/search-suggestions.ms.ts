@@ -1864,6 +1864,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Penukar E-mel kepada CSV",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "Penukar E-mel kepada PDF",
     slug: "email-to-pdf-converter",
   },

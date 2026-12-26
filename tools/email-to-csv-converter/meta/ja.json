@@ -1,0 +1,4 @@
+{
+  "name": "メールをCSVに変換",
+  "description": "EML、Apple MailのEMLX、OutlookのMSGを1つのCSVに変換。差出人や宛先、件名、添付ファイル名を端末内で確認できます。"
+}

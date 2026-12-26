@@ -1864,6 +1864,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "メールをCSVに変換",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "メールから PDF への変換ツール",
     slug: "email-to-pdf-converter",
   },

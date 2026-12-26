@@ -1,0 +1,4 @@
+{
+  "name": "E-Mails in CSV umwandeln",
+  "description": "Wandle EML-, EMLX- und MSG-Dateien in eine CSV-Datei um. Prüfe Absender, Empfänger, Datum, Betreff und Namen der Anhänge vor dem Download lokal im Browser."
+}

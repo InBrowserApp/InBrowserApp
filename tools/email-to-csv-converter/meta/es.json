@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de correo a CSV",
+  "description": "Convierte archivos EML, EMLX de Apple Mail y MSG de Outlook en un CSV. Previsualiza remitentes, destinatarios, fechas, asuntos y nombres de adjuntos localmente antes de descargar."
+}
