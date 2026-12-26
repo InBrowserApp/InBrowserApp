@@ -1,0 +1,4 @@
+{
+  "name": "Pareto Chart Maker",
+  "description": "Paste category totals to plot descending bars and a cumulative percentage line. See which categories reach 80% and download the chart as PNG or SVG."
+}

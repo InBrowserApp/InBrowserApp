@@ -1,0 +1,22 @@
+{
+  "title": "Chart title (optional)",
+  "data": "Categories and values",
+  "hint": "Enter one category per line. Separate the name and value with a colon or paste two spreadsheet columns without headers.",
+  "sampleTitle": "Reasons for returns",
+  "sample": "Damaged: 35\nWrong size: 45\nOther: 10\nLate delivery: 10",
+  "clear": "Clear",
+  "example": "Load example",
+  "chart": "Pareto chart",
+  "total": "Total",
+  "category": "Category",
+  "value": "Value",
+  "cumulative": "Cumulative %",
+  "threshold": "Categories needed to reach 80%",
+  "png": "Download PNG",
+  "svg": "Download SVG",
+  "empty": "Enter a category and value to draw the chart.",
+  "invalid": "Check line {line}. Use a name and a nonnegative value with up to 12 integer digits and 4 decimal places. Omit thousands separators.",
+  "limit": "Use up to 12 rows, 30 characters per category, 45 for the title and 5,000 for the data.",
+  "zero": "Enter at least one value greater than zero.",
+  "failed": "Could not create the PNG. Try downloading the SVG."
+}
