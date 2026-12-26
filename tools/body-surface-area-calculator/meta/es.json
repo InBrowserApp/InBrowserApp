@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de superficie corporal (SC)",
+  "description": "Estima la superficie corporal adulta en m² según estatura y peso. Compara Mosteller y Du Bois con unidades métricas, imperiales o mixtas."
+}

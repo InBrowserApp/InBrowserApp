@@ -17235,6 +17235,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "body-surface-area-calculator",
+    category: "math",
+    icon: "scale",
+    tags: [
+      "BSA calculator",
+      "body surface area",
+      "Mosteller formula",
+      "Du Bois formula",
+      "Dubois",
+      "height and weight",
+      "m²",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مساحة سطح الجسم (BSA)",
+        description:
+          "قدّر مساحة سطح جسم البالغ بالمتر المربع من الطول والوزن، وقارن معادلتي موستيلر ودوبوا.",
+      },
+      de: {
+        name: "Körperoberfläche berechnen (KOF)",
+        description:
+          "Schätze die Körperoberfläche von Erwachsenen in m² anhand von Größe und Gewicht. Vergleiche Mosteller und Du Bois mit metrischen, imperialen oder gemischten Einheiten.",
+      },
+      en: {
+        name: "Body Surface Area Calculator (BSA)",
+        description:
+          "Estimate adult body surface area in m² from height and weight. Compare Mosteller and Du Bois results using metric, imperial or mixed units.",
+      },
+      es: {
+        name: "Calculadora de superficie corporal (SC)",
+        description:
+          "Estima la superficie corporal adulta en m² según estatura y peso. Compara Mosteller y Du Bois con unidades métricas, imperiales o mixtas.",
+      },
+      fr: {
+        name: "Calculatrice de surface corporelle (SC)",
+        description:
+          "Estimez la surface corporelle adulte en m² selon taille et poids. Comparez Mosteller et Du Bois avec des unités métriques, impériales ou mixtes.",
+      },
+      he: {
+        name: "מחשבון שטח פני גוף (BSA)",
+        description:
+          "העריכו שטח פני גוף של מבוגרים במ״ר לפי גובה ומשקל והשוו תוצאות Mosteller ו־Du Bois.",
+      },
+      hi: {
+        name: "शरीर की सतह का क्षेत्रफल कैलकुलेटर (BSA)",
+        description:
+          "वयस्क की लंबाई और वजन से शरीर की सतह का क्षेत्रफल m² में निकालें। Mosteller और Du Bois के सूत्रों से मिले परिणामों की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Luas Permukaan Tubuh (BSA)",
+        description:
+          "Perkirakan luas permukaan tubuh orang dewasa dalam m² dari tinggi dan berat. Bandingkan hasil Mosteller dan Du Bois.",
+      },
+      it: {
+        name: "Calcolatrice superficie corporea (BSA)",
+        description:
+          "Stima la superficie corporea adulta in m² da altezza e peso. Confronta Mosteller e Du Bois con unità metriche, imperiali o miste.",
+      },
+      ja: {
+        name: "体表面積計算機（BSA）",
+        description:
+          "身長と体重から成人の体表面積をm²で推定。メートル法、ヤード・ポンド法、混合単位でMosteller式とDu Bois式を比較します。",
+      },
+      ko: {
+        name: "체표면적 계산기 (BSA)",
+        description:
+          "키와 몸무게로 성인의 체표면적을 m²로 추정합니다. 미터법, 야드파운드법 또는 혼합 단위로 Mosteller와 Du Bois 결과를 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Luas Permukaan Badan (BSA)",
+        description:
+          "Anggarkan luas permukaan badan orang dewasa dalam m² daripada tinggi dan berat. Bandingkan hasil Mosteller dan Du Bois.",
+      },
+      nl: {
+        name: "Lichaamsoppervlak berekenen (BSA)",
+        description:
+          "Schat het lichaamsoppervlak van volwassenen in m² op basis van lengte en gewicht. Vergelijk Mosteller en Du Bois met metrische, imperiale of gemengde eenheden.",
+      },
+      no: {
+        name: "Beregn kroppsoverflate (BSA)",
+        description:
+          "Beregn anslått kroppsoverflate i m² hos voksne ut fra høyde og vekt. Sammenlign Mosteller og Du Bois med metriske, britiske eller blandede enheter.",
+      },
+      pl: {
+        name: "Kalkulator powierzchni ciała (BSA)",
+        description:
+          "Oszacuj powierzchnię ciała dorosłej osoby w m² na podstawie wzrostu i masy. Porównaj wzory Mostellera i Du Bois w jednostkach metrycznych, imperialnych lub mieszanych.",
+      },
+      pt: {
+        name: "Calculadora de superfície corporal (SC)",
+        description:
+          "Estime a superfície corporal adulta em m² pela altura e peso. Compare Mosteller e Du Bois com unidades métricas, imperiais ou mistas.",
+      },
+      ru: {
+        name: "Калькулятор площади поверхности тела (ППТ)",
+        description:
+          "Оцените площадь поверхности тела взрослого в м² по росту и весу. Сравните формулы Мостеллера и Дюбуа в метрических, имперских или смешанных единицах.",
+      },
+      sv: {
+        name: "Beräkna kroppsyta (BSA)",
+        description:
+          "Uppskatta vuxnas kroppsyta i m² från längd och vikt. Jämför Mosteller och Du Bois med metriska, brittiska eller blandade enheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณพื้นที่ผิวกาย (BSA)",
+        description:
+          "ประมาณพื้นที่ผิวกายผู้ใหญ่เป็น m² จากส่วนสูงและน้ำหนัก เปรียบเทียบผล Mosteller และ Du Bois ด้วยหน่วยเมตริก อิมพีเรียล หรือแบบผสม",
+      },
+      tr: {
+        name: "Vücut Yüzey Alanı Hesaplayıcı (BSA)",
+        description:
+          "Yetişkinlerde boy ve kilodan vücut yüzey alanını m² cinsinden tahmin edin. Metrik, İngiliz veya karma birimlerle Mosteller ve Du Bois sonuçlarını karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính diện tích bề mặt cơ thể (BSA)",
+        description:
+          "Ước tính diện tích bề mặt cơ thể người lớn theo m² từ chiều cao và cân nặng. So sánh kết quả Mosteller và Du Bois với đơn vị mét, Anh hoặc kết hợp.",
+      },
+      "zh-CN": {
+        name: "体表面积计算器（BSA）",
+        description:
+          "根据身高和体重估算成人体表面积（m²），支持公制、英制或混合单位，比较 Mosteller 和 Du Bois 结果。",
+      },
+      "zh-TW": {
+        name: "體表面積計算機（BSA）",
+        description:
+          "根據身高和體重估算成人體表面積（m²），支援公制、英制或混合單位，比較 Mosteller 和 Du Bois 結果。",
+      },
+    },
+  },
+  {
     slug: "bond-yield-calculator",
     category: "finance",
     icon: "landmark",

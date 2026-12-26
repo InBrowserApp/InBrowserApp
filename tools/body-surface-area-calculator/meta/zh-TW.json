@@ -1,0 +1,4 @@
+{
+  "name": "體表面積計算機（BSA）",
+  "description": "根據身高和體重估算成人體表面積（m²），支援公制、英制或混合單位，比較 Mosteller 和 Du Bois 結果。"
+}

@@ -1,0 +1,21 @@
+{
+  "input": "Größe und Gewicht",
+  "height": "Körpergröße",
+  "weight": "Gewicht",
+  "heightUnit": "Einheit der Körpergröße",
+  "weightUnit": "Gewichtseinheit",
+  "feet": "Fuß",
+  "inches": "Zoll",
+  "result": "Geschätzte Körperoberfläche",
+  "note": "Für Erwachsene. Verwende diese Schätzwerte nicht, um eine Medikamentendosis festzulegen oder zu ändern.",
+  "empty": "Gib Größe und Gewicht ein, um beide Formeln zu vergleichen.",
+  "heightError": "Gib eine Größe entsprechend 50–300 cm ein.",
+  "feetError": "Gib ganze Fuß und eine Größe entsprechend 50–300 cm ein.",
+  "inchesError": "Gib Zoll von 0 bis unter 12 ein.",
+  "weightError": "Gib ein Gewicht entsprechend 10–700 kg ein.",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

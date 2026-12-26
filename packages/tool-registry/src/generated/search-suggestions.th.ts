@@ -663,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณพื้นที่ผิวกาย (BSA)",
+    slug: "body-surface-area-calculator",
+  },
+  {
     category: "finance",
     name: "เครื่องคำนวณผลตอบแทนตราสารหนี้",
     slug: "bond-yield-calculator",

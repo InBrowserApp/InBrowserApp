@@ -663,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "math",
+    name: "Körperoberfläche berechnen (KOF)",
+    slug: "body-surface-area-calculator",
+  },
+  {
     category: "finance",
     name: "Anleiherechner für die Rendite bis zur Fälligkeit",
     slug: "bond-yield-calculator",

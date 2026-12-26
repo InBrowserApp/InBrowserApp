@@ -1,0 +1,21 @@
+{
+  "input": "Wzrost i masa",
+  "height": "Wzrost",
+  "weight": "Masa",
+  "heightUnit": "Jednostka wzrostu",
+  "weightUnit": "Jednostka masy",
+  "feet": "Stopy",
+  "inches": "Cale",
+  "result": "Szacowana powierzchnia ciała",
+  "note": "Dla dorosłych. Nie używaj tych szacunków do wybierania ani zmiany dawki leku.",
+  "empty": "Wpisz wzrost i masę, aby porównać oba wzory.",
+  "heightError": "Wpisz wzrost odpowiadający 50–300 cm.",
+  "feetError": "Wpisz całe stopy i wzrost odpowiadający 50–300 cm.",
+  "inchesError": "Wpisz liczbę cali od 0 do mniej niż 12.",
+  "weightError": "Wpisz masę odpowiadającą 10–700 kg.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

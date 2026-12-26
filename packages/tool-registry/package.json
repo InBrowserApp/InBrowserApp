@@ -139,6 +139,7 @@
     "@tool/bmr-calculator": "workspace:*",
     "@tool/board-foot-calculator": "workspace:*",
     "@tool/body-fat-calculator": "workspace:*",
+    "@tool/body-surface-area-calculator": "workspace:*",
     "@tool/bond-yield-calculator": "workspace:*",
     "@tool/borehole-log-generator": "workspace:*",
     "@tool/box-plot-maker": "workspace:*",

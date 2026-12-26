@@ -1,0 +1,21 @@
+{
+  "input": "Chiều cao và cân nặng",
+  "height": "Chiều cao",
+  "weight": "Cân nặng",
+  "heightUnit": "Đơn vị chiều cao",
+  "weightUnit": "Đơn vị cân nặng",
+  "feet": "Foot",
+  "inches": "Inch",
+  "result": "Diện tích bề mặt cơ thể ước tính",
+  "note": "Dành cho người lớn. Không dùng các ước tính này để chọn hoặc thay đổi liều thuốc.",
+  "empty": "Nhập chiều cao và cân nặng để so sánh hai công thức.",
+  "heightError": "Nhập chiều cao tương đương 50–300 cm.",
+  "feetError": "Nhập số foot nguyên và chiều cao tương đương 50–300 cm.",
+  "inchesError": "Nhập inch từ 0 đến dưới 12.",
+  "weightError": "Nhập cân nặng tương đương 10–700 kg.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}
