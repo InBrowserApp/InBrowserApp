@@ -898,6 +898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chess-board-editor",
   },
   {
+    category: "math",
+    name: "카이제곱 검정 계산기",
+    slug: "chi-square-test-calculator",
+  },
+  {
     category: "text",
     name: "병음 표기 한자 쓰기 연습지 만들기",
     slug: "chinese-handwriting-worksheet-generator",

@@ -1,0 +1,23 @@
+{
+  "input": "Kekerapan diperhatikan",
+  "hint": "Tampalkan kekerapan tanpa label atau jumlah. Pisahkan lajur dengan tab atau ruang dan mulakan setiap baris pada baris baharu.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "results": "Ujian kebebasan",
+  "empty": "Masukkan sekurang-kurangnya dua baris dan dua lajur untuk membandingkan kekerapan diperhatikan dengan kekerapan jangkaan.",
+  "statistic": "χ² Pearson",
+  "df": "Darjah kebebasan",
+  "probability": "Nilai p",
+  "effect": "V Cramér",
+  "total": "Saiz sampel",
+  "expected": "Kekerapan jangkaan",
+  "method": "Ujian Pearson tanpa pembetulan kesinambungan Yates.",
+  "sparse": "Sesetengah kekerapan jangkaan kurang daripada 5, jadi nilai p mungkin tidak boleh dipercayai. Bagi jadual 2 × 2, pertimbangkan ujian tepat Fisher.",
+  "shape": "Gunakan sekurang-kurangnya dua baris dan dua lajur, dengan bilangan kekerapan yang sama dalam setiap baris.",
+  "invalid": "Baris {row}: gunakan nombor bulat dari 0 hingga 1,000,000,000 tanpa pemisah. Masukkan 0 bagi kekerapan diperhatikan yang sifar.",
+  "zero": "Jumlah setiap baris dan lajur mesti lebih daripada sifar. Buang kategori kosong.",
+  "limit": "Jadual maksimum 50 baris dan 50 lajur, dengan teks sehingga 64 KiB.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

@@ -898,6 +898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chess-board-editor",
   },
   {
+    category: "math",
+    name: "Calculateur du test du khi carré",
+    slug: "chi-square-test-calculator",
+  },
+  {
     category: "text",
     name: "Générateur de fiches d’écriture chinoise",
     slug: "chinese-handwriting-worksheet-generator",

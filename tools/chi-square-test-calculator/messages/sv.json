@@ -1,0 +1,23 @@
+{
+  "input": "Observerade antal",
+  "hint": "Klistra in antal utan etiketter eller summor. Separera kolumner med tabbar eller blanksteg och börja varje rad på en ny rad.",
+  "example": "Prova exempel",
+  "clear": "Rensa",
+  "results": "Test för oberoende",
+  "empty": "Ange minst två rader och två kolumner för att jämföra observerade och förväntade antal.",
+  "statistic": "Pearsons χ²",
+  "df": "Frihetsgrader",
+  "probability": "p-värde",
+  "effect": "Cramérs V",
+  "total": "Stickprovsstorlek",
+  "expected": "Förväntade antal",
+  "method": "Pearsons test utan Yates kontinuitetskorrektion.",
+  "sparse": "Vissa förväntade antal är under 5. P-värdet kan vara opålitligt. För en 2 × 2-tabell kan du överväga Fishers exakta test.",
+  "shape": "Använd minst två rader och två kolumner med lika många antal i varje rad.",
+  "invalid": "Rad {row}: använd heltal från 0 till 1000000000 utan avgränsare. Ange 0 för ett observerat antal på noll.",
+  "zero": "Varje rad och kolumn måste ha en positiv summa. Ta bort tomma kategorier.",
+  "limit": "Använd en tabell med högst 50 rader och 50 kolumner och högst 64 KiB text.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

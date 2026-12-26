@@ -1,0 +1,23 @@
+{
+  "input": "Frequências observadas",
+  "hint": "Cole as frequências sem rótulos nem totais. Separe as colunas com tabulações ou espaços e coloque cada linha numa nova linha.",
+  "example": "Experimentar exemplo",
+  "clear": "Limpar",
+  "results": "Teste de independência",
+  "empty": "Introduza pelo menos duas linhas e duas colunas para comparar as frequências observadas e esperadas.",
+  "statistic": "χ² de Pearson",
+  "df": "Graus de liberdade",
+  "probability": "Valor p",
+  "effect": "V de Cramér",
+  "total": "Tamanho da amostra",
+  "expected": "Frequências esperadas",
+  "method": "Teste de Pearson sem correção de continuidade de Yates.",
+  "sparse": "Algumas frequências esperadas são inferiores a 5. O valor p pode não ser fiável. Para uma tabela 2 × 2, considere o teste exato de Fisher.",
+  "shape": "Use pelo menos duas linhas e duas colunas, com o mesmo número de frequências em cada linha.",
+  "invalid": "Linha {row}: use números inteiros de 0 a 1000000000 sem separadores. Introduza 0 para uma frequência observada igual a zero.",
+  "zero": "Cada linha e coluna deve ter um total positivo. Remova as categorias vazias.",
+  "limit": "Use uma tabela com até 50 linhas e 50 colunas e um máximo de 64 KiB de texto.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

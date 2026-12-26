@@ -1,0 +1,23 @@
+{
+  "input": "Tần số quan sát",
+  "hint": "Dán tần số, không kèm nhãn hoặc tổng. Ngăn cách các cột bằng tab hoặc dấu cách và bắt đầu mỗi hàng trên dòng mới.",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa",
+  "results": "Kiểm định tính độc lập",
+  "empty": "Nhập ít nhất hai hàng và hai cột để so sánh tần số quan sát và kỳ vọng.",
+  "statistic": "χ² Pearson",
+  "df": "Bậc tự do",
+  "probability": "Giá trị p",
+  "effect": "V của Cramér",
+  "total": "Cỡ mẫu",
+  "expected": "Tần số kỳ vọng",
+  "method": "Kiểm định Pearson không hiệu chỉnh liên tục Yates.",
+  "sparse": "Một số tần số kỳ vọng nhỏ hơn 5, nên giá trị p có thể không đáng tin cậy. Với bảng 2 × 2, hãy cân nhắc kiểm định chính xác Fisher.",
+  "shape": "Dùng ít nhất hai hàng và hai cột, với số lượng tần số bằng nhau ở mỗi hàng.",
+  "invalid": "Hàng {row}: nhập số nguyên từ 0 đến 1,000,000,000 không có dấu phân cách. Nhập 0 nếu tần số quan sát bằng không.",
+  "zero": "Tổng của mỗi hàng và mỗi cột phải lớn hơn 0. Hãy bỏ các nhóm trống.",
+  "limit": "Bảng tối đa 50 hàng và 50 cột, văn bản tối đa 64 KiB.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora do teste qui-quadrado",
+  "description": "Cole uma tabela de contingência para realizar o teste de independência qui-quadrado de Pearson. Obtenha o valor p, os graus de liberdade, as frequências esperadas e o V de Cramér."
+}

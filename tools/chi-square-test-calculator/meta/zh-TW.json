@@ -1,0 +1,4 @@
+{
+  "name": "卡方檢定計算機",
+  "description": "貼上列聯表，進行 Pearson 卡方獨立性檢定，取得 p 值、自由度、期望次數和 Cramér’s V。"
+}

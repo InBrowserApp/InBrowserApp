@@ -1,0 +1,23 @@
+{
+  "input": "Effectifs observés",
+  "hint": "Collez les effectifs sans libellés ni totaux. Séparez les colonnes par des tabulations ou des espaces et placez chaque ligne sur une nouvelle ligne.",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "results": "Test d’indépendance",
+  "empty": "Saisissez au moins deux lignes et deux colonnes pour comparer les effectifs observés et attendus.",
+  "statistic": "χ² de Pearson",
+  "df": "Degrés de liberté",
+  "probability": "Valeur p",
+  "effect": "V de Cramér",
+  "total": "Taille de l’échantillon",
+  "expected": "Effectifs attendus",
+  "method": "Test de Pearson sans correction de continuité de Yates.",
+  "sparse": "Certains effectifs attendus sont inférieurs à 5. La valeur p peut être peu fiable. Pour un tableau 2 × 2, envisagez le test exact de Fisher.",
+  "shape": "Utilisez au moins deux lignes et deux colonnes, avec le même nombre d’effectifs par ligne.",
+  "invalid": "Ligne {row} : utilisez des nombres entiers de 0 à 1000000000 sans séparateurs. Saisissez 0 pour un effectif observé nul.",
+  "zero": "Chaque ligne et chaque colonne doit avoir un total positif. Supprimez les catégories vides.",
+  "limit": "Utilisez un tableau de 50 lignes et 50 colonnes au maximum, avec au plus 64 Kio de texte.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

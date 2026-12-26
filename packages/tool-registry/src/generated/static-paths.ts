@@ -16470,6 +16470,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "chi-square-test-calculator",
+    language: "ar",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "de",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "en",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "es",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "fr",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "he",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "hi",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "id",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "it",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "ja",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "ko",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "ms",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "nl",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "no",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "pl",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "pt",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "ru",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "sv",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "th",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "tr",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "vi",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "chinese-handwriting-worksheet-generator",
     language: "ar",
   },

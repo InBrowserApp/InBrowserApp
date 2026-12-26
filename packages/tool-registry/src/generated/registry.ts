@@ -24040,6 +24040,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["game-position-editors"],
   },
   {
+    slug: "chi-square-test-calculator",
+    category: "math",
+    icon: "table-2",
+    tags: [
+      "chi-square test",
+      "chi squared",
+      "Pearson chi-square",
+      "χ²",
+      "contingency table",
+      "test of independence",
+      "Cramér's V",
+      "p-value",
+      "expected frequencies",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار كاي تربيع",
+        description:
+          "الصق جدول توافق لإجراء اختبار بيرسون للاستقلال والحصول على قيمة p ودرجات الحرية والتكرارات المتوقعة ومعامل V لكرامر.",
+      },
+      de: {
+        name: "Chi-Quadrat-Test-Rechner",
+        description:
+          "Fügen Sie eine Kontingenztabelle ein und führen Sie Pearsons Chi-Quadrat-Unabhängigkeitstest durch. Erhalten Sie p-Wert, Freiheitsgrade, erwartete Häufigkeiten und Cramérs V.",
+      },
+      en: {
+        name: "Chi-Square Test Calculator",
+        description:
+          "Paste a contingency table to run Pearson’s chi-square test of independence. Get the p-value, degrees of freedom, expected counts and Cramér’s V.",
+      },
+      es: {
+        name: "Calculadora de la prueba de chi-cuadrado",
+        description:
+          "Pega una tabla de contingencia para realizar la prueba de independencia chi-cuadrado de Pearson. Obtén el valor p, los grados de libertad, las frecuencias esperadas y la V de Cramér.",
+      },
+      fr: {
+        name: "Calculateur du test du khi carré",
+        description:
+          "Collez un tableau de contingence pour effectuer le test d’indépendance du khi carré de Pearson. Obtenez la valeur p, les degrés de liberté, les effectifs attendus et le V de Cramér.",
+      },
+      he: {
+        name: "מחשבון מבחן כי בריבוע",
+        description:
+          "הדביקו טבלת שכיחויות למבחן אי־תלות של פירסון וקבלו ערך p, דרגות חופש, שכיחויות צפויות ו־V של קרמר.",
+      },
+      hi: {
+        name: "काई-वर्ग परीक्षण कैलकुलेटर",
+        description:
+          "पियरसन का स्वतंत्रता काई-वर्ग परीक्षण करने के लिए आकस्मिकता तालिका पेस्ट करें और p-मूल्य, स्वतंत्रता की डिग्री, अपेक्षित आवृत्तियाँ और क्रैमर का V पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Uji Chi-Kuadrat",
+        description:
+          "Tempel tabel kontingensi untuk menjalankan uji independensi chi-kuadrat Pearson. Dapatkan nilai p, derajat kebebasan, frekuensi harapan, dan V Cramér.",
+      },
+      it: {
+        name: "Calcolatore del test chi quadrato",
+        description:
+          "Incolla una tabella di contingenza per eseguire il test di indipendenza chi quadrato di Pearson. Ottieni valore p, gradi di libertà, frequenze attese e V di Cramér.",
+      },
+      ja: {
+        name: "カイ二乗検定計算機",
+        description:
+          "分割表を貼り付けてPearsonのカイ二乗独立性検定を行い、p値、自由度、期待度数、CramérのVを求めます。",
+      },
+      ko: {
+        name: "카이제곱 검정 계산기",
+        description:
+          "분할표를 붙여 넣어 피어슨 카이제곱 독립성 검정을 수행하고 p값, 자유도, 기대도수와 크래머의 V를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Ujian Khi Kuasa Dua",
+        description:
+          "Tampalkan jadual kontingensi untuk menjalankan ujian kebebasan khi kuasa dua Pearson. Dapatkan nilai p, darjah kebebasan, kekerapan jangkaan dan V Cramér.",
+      },
+      nl: {
+        name: "Chi-kwadraattoets calculator",
+        description:
+          "Plak een kruistabel om Pearsons chi-kwadraattoets voor onafhankelijkheid uit te voeren. Bekijk de p-waarde, vrijheidsgraden, verwachte aantallen en Cramérs V.",
+      },
+      no: {
+        name: "Kjikvadrattest-kalkulator",
+        description:
+          "Lim inn en krysstabell for å utføre Pearsons kjikvadrattest for uavhengighet. Få p-verdi, frihetsgrader, forventede antall og Cramérs V.",
+      },
+      pl: {
+        name: "Kalkulator testu chi-kwadrat",
+        description:
+          "Wklej tabelę kontyngencji, aby wykonać test niezależności chi-kwadrat Pearsona i otrzymać wartość p, stopnie swobody, liczebności oczekiwane oraz V Craméra.",
+      },
+      pt: {
+        name: "Calculadora do teste qui-quadrado",
+        description:
+          "Cole uma tabela de contingência para realizar o teste de independência qui-quadrado de Pearson. Obtenha o valor p, os graus de liberdade, as frequências esperadas e o V de Cramér.",
+      },
+      ru: {
+        name: "Калькулятор критерия хи-квадрат",
+        description:
+          "Введите таблицу сопряжённости для критерия независимости Пирсона: получите p-значение, степени свободы, ожидаемые частоты и V Крамера.",
+      },
+      sv: {
+        name: "Kalkylator för chi-två-test",
+        description:
+          "Klistra in en korstabell för att utföra Pearsons chi-två-test för oberoende. Få p-värde, frihetsgrader, förväntade antal och Cramérs V.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบไคกำลังสอง",
+        description:
+          "วางตารางไขว้เพื่อทดสอบความเป็นอิสระด้วยไคกำลังสองของ Pearson พร้อมดูค่า p องศาอิสระ ความถี่คาดหมาย และ V ของ Cramér",
+      },
+      tr: {
+        name: "Ki-Kare Testi Hesaplayıcı",
+        description:
+          "Pearson ki-kare bağımsızlık testi için çapraz tablo yapıştırarak p değerini, serbestlik derecesini, beklenen frekansları ve Cramér V değerini bulun.",
+      },
+      vi: {
+        name: "Máy tính kiểm định Chi bình phương",
+        description:
+          "Dán bảng chéo để thực hiện kiểm định Chi bình phương Pearson về tính độc lập. Nhận giá trị p, bậc tự do, tần số kỳ vọng và V của Cramér.",
+      },
+      "zh-CN": {
+        name: "卡方检验计算器",
+        description:
+          "粘贴列联表，进行 Pearson 卡方独立性检验，获取 p 值、自由度、期望频数和 Cramér’s V。",
+      },
+      "zh-TW": {
+        name: "卡方檢定計算機",
+        description:
+          "貼上列聯表，進行 Pearson 卡方獨立性檢定，取得 p 值、自由度、期望次數和 Cramér’s V。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "ab-test-significance-calculator",
+      "two-sample-t-test-calculator",
+      "probability-distribution-calculator",
+    ],
+  },
+  {
     slug: "chinese-handwriting-worksheet-generator",
     category: "text",
     icon: "layout-grid",
@@ -191402,6 +191541,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["game-position-editors"],
+  },
+  "chi-square-test-calculator": {
+    slug: "chi-square-test-calculator",
+    category: "math",
+    icon: "table-2",
+    tags: [
+      "chi-square test",
+      "chi squared",
+      "Pearson chi-square",
+      "χ²",
+      "contingency table",
+      "test of independence",
+      "Cramér's V",
+      "p-value",
+      "expected frequencies",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار كاي تربيع",
+        description:
+          "الصق جدول توافق لإجراء اختبار بيرسون للاستقلال والحصول على قيمة p ودرجات الحرية والتكرارات المتوقعة ومعامل V لكرامر.",
+      },
+      de: {
+        name: "Chi-Quadrat-Test-Rechner",
+        description:
+          "Fügen Sie eine Kontingenztabelle ein und führen Sie Pearsons Chi-Quadrat-Unabhängigkeitstest durch. Erhalten Sie p-Wert, Freiheitsgrade, erwartete Häufigkeiten und Cramérs V.",
+      },
+      en: {
+        name: "Chi-Square Test Calculator",
+        description:
+          "Paste a contingency table to run Pearson’s chi-square test of independence. Get the p-value, degrees of freedom, expected counts and Cramér’s V.",
+      },
+      es: {
+        name: "Calculadora de la prueba de chi-cuadrado",
+        description:
+          "Pega una tabla de contingencia para realizar la prueba de independencia chi-cuadrado de Pearson. Obtén el valor p, los grados de libertad, las frecuencias esperadas y la V de Cramér.",
+      },
+      fr: {
+        name: "Calculateur du test du khi carré",
+        description:
+          "Collez un tableau de contingence pour effectuer le test d’indépendance du khi carré de Pearson. Obtenez la valeur p, les degrés de liberté, les effectifs attendus et le V de Cramér.",
+      },
+      he: {
+        name: "מחשבון מבחן כי בריבוע",
+        description:
+          "הדביקו טבלת שכיחויות למבחן אי־תלות של פירסון וקבלו ערך p, דרגות חופש, שכיחויות צפויות ו־V של קרמר.",
+      },
+      hi: {
+        name: "काई-वर्ग परीक्षण कैलकुलेटर",
+        description:
+          "पियरसन का स्वतंत्रता काई-वर्ग परीक्षण करने के लिए आकस्मिकता तालिका पेस्ट करें और p-मूल्य, स्वतंत्रता की डिग्री, अपेक्षित आवृत्तियाँ और क्रैमर का V पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Uji Chi-Kuadrat",
+        description:
+          "Tempel tabel kontingensi untuk menjalankan uji independensi chi-kuadrat Pearson. Dapatkan nilai p, derajat kebebasan, frekuensi harapan, dan V Cramér.",
+      },
+      it: {
+        name: "Calcolatore del test chi quadrato",
+        description:
+          "Incolla una tabella di contingenza per eseguire il test di indipendenza chi quadrato di Pearson. Ottieni valore p, gradi di libertà, frequenze attese e V di Cramér.",
+      },
+      ja: {
+        name: "カイ二乗検定計算機",
+        description:
+          "分割表を貼り付けてPearsonのカイ二乗独立性検定を行い、p値、自由度、期待度数、CramérのVを求めます。",
+      },
+      ko: {
+        name: "카이제곱 검정 계산기",
+        description:
+          "분할표를 붙여 넣어 피어슨 카이제곱 독립성 검정을 수행하고 p값, 자유도, 기대도수와 크래머의 V를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Ujian Khi Kuasa Dua",
+        description:
+          "Tampalkan jadual kontingensi untuk menjalankan ujian kebebasan khi kuasa dua Pearson. Dapatkan nilai p, darjah kebebasan, kekerapan jangkaan dan V Cramér.",
+      },
+      nl: {
+        name: "Chi-kwadraattoets calculator",
+        description:
+          "Plak een kruistabel om Pearsons chi-kwadraattoets voor onafhankelijkheid uit te voeren. Bekijk de p-waarde, vrijheidsgraden, verwachte aantallen en Cramérs V.",
+      },
+      no: {
+        name: "Kjikvadrattest-kalkulator",
+        description:
+          "Lim inn en krysstabell for å utføre Pearsons kjikvadrattest for uavhengighet. Få p-verdi, frihetsgrader, forventede antall og Cramérs V.",
+      },
+      pl: {
+        name: "Kalkulator testu chi-kwadrat",
+        description:
+          "Wklej tabelę kontyngencji, aby wykonać test niezależności chi-kwadrat Pearsona i otrzymać wartość p, stopnie swobody, liczebności oczekiwane oraz V Craméra.",
+      },
+      pt: {
+        name: "Calculadora do teste qui-quadrado",
+        description:
+          "Cole uma tabela de contingência para realizar o teste de independência qui-quadrado de Pearson. Obtenha o valor p, os graus de liberdade, as frequências esperadas e o V de Cramér.",
+      },
+      ru: {
+        name: "Калькулятор критерия хи-квадрат",
+        description:
+          "Введите таблицу сопряжённости для критерия независимости Пирсона: получите p-значение, степени свободы, ожидаемые частоты и V Крамера.",
+      },
+      sv: {
+        name: "Kalkylator för chi-två-test",
+        description:
+          "Klistra in en korstabell för att utföra Pearsons chi-två-test för oberoende. Få p-värde, frihetsgrader, förväntade antal och Cramérs V.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบไคกำลังสอง",
+        description:
+          "วางตารางไขว้เพื่อทดสอบความเป็นอิสระด้วยไคกำลังสองของ Pearson พร้อมดูค่า p องศาอิสระ ความถี่คาดหมาย และ V ของ Cramér",
+      },
+      tr: {
+        name: "Ki-Kare Testi Hesaplayıcı",
+        description:
+          "Pearson ki-kare bağımsızlık testi için çapraz tablo yapıştırarak p değerini, serbestlik derecesini, beklenen frekansları ve Cramér V değerini bulun.",
+      },
+      vi: {
+        name: "Máy tính kiểm định Chi bình phương",
+        description:
+          "Dán bảng chéo để thực hiện kiểm định Chi bình phương Pearson về tính độc lập. Nhận giá trị p, bậc tự do, tần số kỳ vọng và V của Cramér.",
+      },
+      "zh-CN": {
+        name: "卡方检验计算器",
+        description:
+          "粘贴列联表，进行 Pearson 卡方独立性检验，获取 p 值、自由度、期望频数和 Cramér’s V。",
+      },
+      "zh-TW": {
+        name: "卡方檢定計算機",
+        description:
+          "貼上列聯表，進行 Pearson 卡方獨立性檢定，取得 p 值、自由度、期望次數和 Cramér’s V。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "ab-test-significance-calculator",
+      "two-sample-t-test-calculator",
+      "probability-distribution-calculator",
+    ],
   },
   "chinese-handwriting-worksheet-generator": {
     slug: "chinese-handwriting-worksheet-generator",
