@@ -5728,6 +5728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "Cắt phụ đề",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "Tính trở kháng khi đấu loa sub",
     slug: "subwoofer-wiring-calculator",

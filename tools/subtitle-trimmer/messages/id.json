@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih file subtitle",
+  "changeFile": "Ganti file",
+  "dropHint": "atau letakkan file SRT atau WebVTT di sini",
+  "privacy": "Hanya file subtitle yang diperlukan. File tetap berada di perangkat Anda.",
+  "reading": "Membaca subtitle…",
+  "invalid": "Pilih file SRT atau WebVTT mandiri yang valid. Periksa cap waktu dan baris kosong di antara subtitle.",
+  "encoding": "Simpan file sebagai UTF-8 atau UTF-16 dengan penanda urutan byte, lalu coba lagi.",
+  "start": "Awal klip",
+  "end": "Akhir klip",
+  "untilEnd": "Sampai akhir",
+  "hint": "Masukkan waktu dari video asli, misalnya 01:30.500 atau 90.5 detik.",
+  "badTime": "Masukkan detik atau cap waktu seperti 00:01:30.500.",
+  "order": "Waktu akhir harus setelah waktu mulai.",
+  "empty": "Tidak ada subtitle yang tumpang tindih dengan klip ini. Periksa waktu mulai dan akhir.",
+  "count": "Subtitle dalam klip",
+  "preview": "Waktu subtitle baru",
+  "edges": "Menampilkan dua subtitle pertama dan dua terakhir.",
+  "clipped": "Beberapa subtitle melewati titik potong. Waktunya dipersingkat dan seluruh teksnya dipertahankan.",
+  "download": "Unduh {format}",
+  "reset": "Atur ulang waktu"
+}

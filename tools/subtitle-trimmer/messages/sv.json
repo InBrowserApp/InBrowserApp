@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Välj undertextfil",
+  "changeFile": "Byt fil",
+  "dropHint": "eller släpp en SRT- eller WebVTT-fil här",
+  "privacy": "Endast undertextfilen behövs. Den stannar på din enhet.",
+  "reading": "Läser undertexter…",
+  "invalid": "Välj en giltig SRT-fil eller fristående WebVTT-fil. Kontrollera tidsangivelserna och tomraderna mellan undertexterna.",
+  "encoding": "Spara filen som UTF-8 eller UTF-16 med byteordningsmarkering och försök igen.",
+  "start": "Klippets start",
+  "end": "Klippets slut",
+  "untilEnd": "Till slutet",
+  "hint": "Ange tider från originalvideon, till exempel 01:30.500 eller 90.5 sekunder.",
+  "badTime": "Ange sekunder eller en tidsangivelse som 00:01:30.500.",
+  "order": "Sluttiden måste vara senare än starttiden.",
+  "empty": "Inga undertexter överlappar klippet. Kontrollera start- och sluttiden.",
+  "count": "Undertexter i klippet",
+  "preview": "Nya undertexttider",
+  "edges": "De två första och de två sista undertexterna visas.",
+  "clipped": "Vissa undertexter överlappar ett klippställe. Deras tider kortas och hela texten behålls.",
+  "download": "Ladda ner {format}",
+  "reset": "Återställ tider"
+}

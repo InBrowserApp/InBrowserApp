@@ -1152,6 +1152,7 @@
     "@tool/subtitle-checker": "workspace:*",
     "@tool/subtitle-converter": "workspace:*",
     "@tool/subtitle-drift-fixer": "workspace:*",
+    "@tool/subtitle-trimmer": "workspace:*",
     "@tool/subwoofer-wiring-calculator": "workspace:*",
     "@tool/sudoku-generator": "workspace:*",
     "@tool/sudoku-solver": "workspace:*",

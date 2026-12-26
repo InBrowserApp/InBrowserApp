@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choose subtitle file",
+  "changeFile": "Change file",
+  "dropHint": "or drop an SRT or WebVTT file here",
+  "privacy": "Only the subtitle file is needed. It stays on your device.",
+  "reading": "Reading subtitles…",
+  "invalid": "Choose a valid SRT or standalone WebVTT file. Check the timestamps and blank lines between captions.",
+  "encoding": "Save the file as UTF-8 or UTF-16 with a byte-order mark and try again.",
+  "start": "Clip start",
+  "end": "Clip end",
+  "untilEnd": "To the end",
+  "hint": "Enter times from the original video, such as 01:30.500 or 90.5 seconds.",
+  "badTime": "Enter seconds or a timestamp such as 00:01:30.500.",
+  "order": "The end must be later than the start.",
+  "empty": "No captions overlap this clip. Check the start and end times.",
+  "count": "Captions in clip",
+  "preview": "New subtitle times",
+  "edges": "Showing the first two and last two captions.",
+  "clipped": "Some captions cross a cut. Their times are shortened and their full text is kept.",
+  "download": "Download {format}",
+  "reset": "Reset times"
+}

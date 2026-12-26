@@ -5728,6 +5728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "Untertitel zuschneiden",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "Subwoofer-Impedanzrechner",
     slug: "subwoofer-wiring-calculator",

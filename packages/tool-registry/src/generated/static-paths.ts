@@ -105342,6 +105342,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "subtitle-trimmer",
+    language: "ar",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "de",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "en",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "es",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "fr",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "he",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "hi",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "id",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "it",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "ja",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "ko",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "ms",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "nl",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "no",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "pl",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "pt",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "ru",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "sv",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "th",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "tr",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "vi",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "zh-CN",
+  },
+  {
+    slug: "subtitle-trimmer",
+    language: "zh-TW",
+  },
+  {
     slug: "subwoofer-wiring-calculator",
     language: "ar",
   },

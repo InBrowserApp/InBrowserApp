@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih fail sarikata",
+  "changeFile": "Tukar fail",
+  "dropHint": "atau letakkan fail SRT atau WebVTT di sini",
+  "privacy": "Hanya fail sarikata diperlukan. Fail kekal pada peranti anda.",
+  "reading": "Membaca sarikata…",
+  "invalid": "Pilih fail SRT atau WebVTT kendiri yang sah. Semak cap masa dan baris kosong antara sarikata.",
+  "encoding": "Simpan fail sebagai UTF-8 atau UTF-16 dengan penanda tertib bait dan cuba lagi.",
+  "start": "Mula klip",
+  "end": "Tamat klip",
+  "untilEnd": "Hingga akhir",
+  "hint": "Masukkan masa daripada video asal, contohnya 01:30.500 atau 90.5 saat.",
+  "badTime": "Masukkan saat atau cap masa seperti 00:01:30.500.",
+  "order": "Masa tamat mesti selepas masa mula.",
+  "empty": "Tiada sarikata yang bertindih dengan klip ini. Semak masa mula dan tamat.",
+  "count": "Sarikata dalam klip",
+  "preview": "Masa sarikata baharu",
+  "edges": "Memaparkan dua sarikata pertama dan dua yang terakhir.",
+  "clipped": "Sesetengah sarikata merentasi titik potong. Masanya dipendekkan dan teks penuhnya dikekalkan.",
+  "download": "Muat turun {format}",
+  "reset": "Tetapkan semula masa"
+}

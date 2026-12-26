@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Untertiteldatei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "oder eine SRT- oder WebVTT-Datei hier ablegen",
+  "privacy": "Nur die Untertiteldatei wird benötigt. Sie bleibt auf deinem Gerät.",
+  "reading": "Untertitel werden gelesen…",
+  "invalid": "Wähle eine gültige SRT- oder eigenständige WebVTT-Datei. Prüfe die Zeitangaben und Leerzeilen zwischen den Untertiteln.",
+  "encoding": "Speichere die Datei als UTF-8 oder UTF-16 mit Byte Order Mark und versuche es erneut.",
+  "start": "Anfang des Ausschnitts",
+  "end": "Ende des Ausschnitts",
+  "untilEnd": "Bis zum Ende",
+  "hint": "Gib Zeiten des Originalvideos ein, zum Beispiel 01:30.500 oder 90.5 Sekunden.",
+  "badTime": "Gib Sekunden oder eine Zeitangabe wie 00:01:30.500 ein.",
+  "order": "Das Ende muss nach dem Anfang liegen.",
+  "empty": "Keine Untertitel liegen in diesem Ausschnitt. Prüfe Anfang und Ende.",
+  "count": "Untertitel im Ausschnitt",
+  "preview": "Neue Untertitelzeiten",
+  "edges": "Die ersten beiden und die letzten beiden Untertitel werden angezeigt.",
+  "clipped": "Einige Untertitel überlappen einen Schnitt. Ihre Zeiten werden gekürzt, der vollständige Text bleibt erhalten.",
+  "download": "{format} herunterladen",
+  "reset": "Zeiten zurücksetzen"
+}

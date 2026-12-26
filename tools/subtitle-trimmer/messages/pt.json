@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Escolher arquivo de legendas",
+  "changeFile": "Trocar arquivo",
+  "dropHint": "ou solte um arquivo SRT ou WebVTT aqui",
+  "privacy": "Somente o arquivo de legendas é necessário. Ele permanece no seu dispositivo.",
+  "reading": "Lendo legendas…",
+  "invalid": "Escolha um arquivo SRT ou WebVTT independente válido. Confira os tempos e as linhas em branco entre as legendas.",
+  "encoding": "Salve o arquivo em UTF-8 ou UTF-16 com marca de ordem de bytes e tente novamente.",
+  "start": "Início do trecho",
+  "end": "Fim do trecho",
+  "untilEnd": "Até o final",
+  "hint": "Insira os tempos do vídeo original, como 01:30.500 ou 90.5 segundos.",
+  "badTime": "Insira segundos ou um tempo como 00:01:30.500.",
+  "order": "O fim deve ser posterior ao início.",
+  "empty": "Nenhuma legenda se sobrepõe a este trecho. Confira o início e o fim.",
+  "count": "Legendas no trecho",
+  "preview": "Novos tempos das legendas",
+  "edges": "Exibindo as duas primeiras e as duas últimas legendas.",
+  "clipped": "Algumas legendas atravessam um corte. Seus tempos são reduzidos e o texto completo é mantido.",
+  "download": "Baixar {format}",
+  "reset": "Redefinir tempos"
+}
