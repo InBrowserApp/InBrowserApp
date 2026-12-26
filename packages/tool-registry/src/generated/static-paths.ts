@@ -86298,6 +86298,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "remove-pdf-annotations",
+    language: "ar",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "de",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "en",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "es",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "fr",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "he",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "hi",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "id",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "it",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "ja",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "ko",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "ms",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "nl",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "no",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "pl",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "pt",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "ru",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "sv",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "th",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "tr",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "vi",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "zh-CN",
+  },
+  {
+    slug: "remove-pdf-annotations",
+    language: "zh-TW",
+  },
+  {
     slug: "remove-pdf-owner-password",
     language: "ar",
   },

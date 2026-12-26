@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih PDF",
+  "changeFile": "Ganti PDF",
+  "dropHint": "atau letakkan PDF di sini",
+  "privacy": "PDF tetap di perangkat ini.",
+  "hint": "Menghapus tanda tinjauan dari semua halaman. Tautan dan bidang formulir tetap ada.",
+  "busy": "Menghapus anotasi…",
+  "cancel": "Batal",
+  "limit": "Pilih PDF hingga 64 MiB.",
+  "failed": "PDF tidak dapat ditulis ulang dengan aman. Coba salinan lain.",
+  "encrypted": "Pilih PDF yang tidak terenkripsi.",
+  "signed": "Pengeditan akan membatalkan tanda tangan digital. Pilih salinan tanpa tanda tangan.",
+  "redactions": "PDF berisi redaksi yang tertunda. Terapkan dahulu di editor PDF.",
+  "empty": "Tidak ada tanda tinjauan yang dapat dihapus. Tanda yang sudah diratakan ke halaman tetap terlihat.",
+  "removed": "Anotasi dihapus",
+  "pages": "Halaman diubah",
+  "before": "Ukuran asli",
+  "after": "Ukuran baru",
+  "warning": "Menghapus bentuk dan stempel dapat menampilkan teks di bawahnya. Periksa salinan sebelum berbagi.",
+  "download": "Unduh PDF tanpa anotasi"
+}

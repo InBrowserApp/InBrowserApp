@@ -1,0 +1,21 @@
+{
+  "chooseFile": "选择 PDF",
+  "changeFile": "更换 PDF",
+  "dropHint": "或将 PDF 拖到这里",
+  "privacy": "PDF 保留在此设备上。",
+  "hint": "移除所有页面的审阅标记，保留链接和表单字段。",
+  "busy": "正在移除批注…",
+  "cancel": "取消",
+  "limit": "请选择不超过 64 MiB 的 PDF。",
+  "failed": "无法安全重写此 PDF，请尝试其他副本。",
+  "encrypted": "请选择未加密的 PDF。",
+  "signed": "编辑会使数字签名失效，请选择未签名副本。",
+  "redactions": "此 PDF 中有尚未生效的涂黑标记。请先用 PDF 编辑器应用这些标记。",
+  "empty": "未找到可移除的审阅标记。已合并到页面的标记仍会显示。",
+  "removed": "已移除的批注",
+  "pages": "修改页数",
+  "before": "原始大小",
+  "after": "新大小",
+  "warning": "移除形状和图章可能暴露下方文字，分享前请检查副本。",
+  "download": "下载清理后的 PDF"
+}

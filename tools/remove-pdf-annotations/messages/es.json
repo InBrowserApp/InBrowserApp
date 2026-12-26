@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Elegir PDF",
+  "changeFile": "Cambiar PDF",
+  "dropHint": "o arrastra aquí un PDF",
+  "privacy": "Tu PDF permanece en este dispositivo.",
+  "hint": "Elimina marcas de revisión de todas las páginas. Los enlaces y campos de formulario se conservan.",
+  "busy": "Eliminando anotaciones…",
+  "cancel": "Cancelar",
+  "limit": "Elige un PDF de hasta 64 MiB.",
+  "failed": "No se pudo reescribir el PDF de forma segura. Prueba otra copia.",
+  "encrypted": "Elige un PDF sin cifrar.",
+  "signed": "La edición invalidaría una firma digital. Elige una copia sin firma.",
+  "redactions": "Este PDF contiene censuras pendientes. Aplícalas primero en un editor PDF.",
+  "empty": "No se encontraron marcas de revisión eliminables. Las marcas ya integradas en la página siguen visibles.",
+  "removed": "Anotaciones eliminadas",
+  "pages": "Páginas modificadas",
+  "before": "Tamaño original",
+  "after": "Nuevo tamaño",
+  "warning": "Eliminar formas y sellos puede revelar texto debajo. Revisa la copia antes de compartirla.",
+  "download": "Descargar PDF sin anotaciones"
+}

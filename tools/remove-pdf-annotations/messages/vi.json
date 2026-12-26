@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Chọn PDF",
+  "changeFile": "Đổi PDF",
+  "dropHint": "hoặc thả PDF vào đây",
+  "privacy": "PDF được giữ trên thiết bị này.",
+  "hint": "Xóa dấu đánh giá trên mọi trang. Liên kết và trường biểu mẫu vẫn được giữ.",
+  "busy": "Đang xóa chú thích…",
+  "cancel": "Hủy",
+  "limit": "Chọn PDF tối đa 64 MiB.",
+  "failed": "Không thể ghi lại PDF này một cách an toàn. Hãy thử bản sao khác.",
+  "encrypted": "Chọn PDF không mã hóa.",
+  "signed": "Chỉnh sửa sẽ làm chữ ký số mất hiệu lực. Hãy chọn bản sao không ký.",
+  "redactions": "PDF có nội dung che đang chờ áp dụng. Hãy áp dụng trước trong trình chỉnh sửa PDF.",
+  "empty": "Không tìm thấy dấu đánh giá có thể xóa. Dấu đã ghép vào trang vẫn hiển thị.",
+  "removed": "Chú thích đã xóa",
+  "pages": "Trang đã thay đổi",
+  "before": "Kích thước gốc",
+  "after": "Kích thước mới",
+  "warning": "Xóa hình và dấu đóng có thể lộ văn bản bên dưới. Kiểm tra bản sao trước khi chia sẻ.",
+  "download": "Tải PDF không có chú thích"
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choose PDF",
+  "changeFile": "Change PDF",
+  "dropHint": "or drop a PDF here",
+  "privacy": "Your PDF stays on this device.",
+  "hint": "Removes review marks from all pages. Links and form fields stay in place.",
+  "busy": "Removing annotations…",
+  "cancel": "Cancel",
+  "limit": "Choose a PDF up to 64 MiB.",
+  "failed": "Unable to rewrite this PDF safely. Try another copy.",
+  "encrypted": "Choose an unencrypted PDF.",
+  "signed": "Editing would invalidate a digital signature. Choose an unsigned copy.",
+  "redactions": "This PDF contains pending redactions. Apply them in a PDF editor first.",
+  "empty": "No removable review marks found. Marks already merged into the page stay visible.",
+  "removed": "Annotations removed",
+  "pages": "Pages changed",
+  "before": "Original size",
+  "after": "New size",
+  "warning": "Removing shapes and stamps can reveal text underneath. Check the copy before sharing.",
+  "download": "Download PDF without annotations"
+}

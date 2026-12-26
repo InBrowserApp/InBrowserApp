@@ -1,0 +1,21 @@
+{
+  "chooseFile": "PDF seç",
+  "changeFile": "PDF değiştir",
+  "dropHint": "veya buraya PDF bırakın",
+  "privacy": "PDF dosyanız bu cihazda kalır.",
+  "hint": "Tüm sayfalardaki inceleme işaretlerini kaldırır. Bağlantılar ve form alanları korunur.",
+  "busy": "Açıklamalar kaldırılıyor…",
+  "cancel": "İptal",
+  "limit": "En fazla 64 MiB boyutunda PDF seçin.",
+  "failed": "Bu PDF güvenle yeniden yazılamadı. Başka bir kopya deneyin.",
+  "encrypted": "Şifrelenmemiş PDF seçin.",
+  "signed": "Düzenleme dijital imzayı geçersiz kılar. İmzasız bir kopya seçin.",
+  "redactions": "Bu PDF uygulanmayı bekleyen sansürler içeriyor. Önce bir PDF düzenleyicide uygulayın.",
+  "empty": "Kaldırılabilir inceleme işareti bulunamadı. Sayfaya zaten birleştirilmiş işaretler görünür kalır.",
+  "removed": "Kaldırılan açıklamalar",
+  "pages": "Değiştirilen sayfalar",
+  "before": "Orijinal boyut",
+  "after": "Yeni boyut",
+  "warning": "Şekilleri ve damgaları kaldırmak altlarındaki metni açığa çıkarabilir. Paylaşmadan önce kopyayı kontrol edin.",
+  "download": "Açıklamasız PDF indir"
+}

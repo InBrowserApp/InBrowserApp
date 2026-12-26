@@ -4694,6 +4694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF एनोटेशन हटाएँ",
+    slug: "remove-pdf-annotations",
+  },
+  {
+    category: "pdf",
     name: "PDF स्वामी पासवर्ड हटाएं",
     slug: "remove-pdf-owner-password",
   },

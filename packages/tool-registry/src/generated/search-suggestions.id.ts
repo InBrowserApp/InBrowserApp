@@ -4694,6 +4694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Hapus Anotasi PDF",
+    slug: "remove-pdf-annotations",
+  },
+  {
+    category: "pdf",
     name: "Hapus Kata Sandi Pemilik PDF",
     slug: "remove-pdf-owner-password",
   },

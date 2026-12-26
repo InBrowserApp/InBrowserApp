@@ -4694,6 +4694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "إزالة تعليقات PDF التوضيحية",
+    slug: "remove-pdf-annotations",
+  },
+  {
+    category: "pdf",
     name: "إزالة كلمة مرور مالك PDF",
     slug: "remove-pdf-owner-password",
   },

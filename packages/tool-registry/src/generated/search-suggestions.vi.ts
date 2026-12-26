@@ -4694,6 +4694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Xóa chú thích PDF",
+    slug: "remove-pdf-annotations",
+  },
+  {
+    category: "pdf",
     name: "Gỡ mật khẩu chủ sở hữu PDF",
     slug: "remove-pdf-owner-password",
   },

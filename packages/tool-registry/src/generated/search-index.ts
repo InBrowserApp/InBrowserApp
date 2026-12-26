@@ -121856,6 +121856,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "remove-pdf-annotations",
+    category: "pdf",
+    icon: "message-square-x",
+    tags: [
+      "remove PDF annotations",
+      "delete comments",
+      "remove highlights",
+      "stamps",
+      "PDF markup",
+      "drawings",
+    ],
+    locales: {
+      ar: {
+        name: "إزالة تعليقات PDF التوضيحية",
+        description:
+          "احذف التعليقات والتظليل والأختام والرسومات من صفحات PDF ونزّل نسخة منفصلة مع الحفاظ على الروابط وحقول النماذج.",
+      },
+      de: {
+        name: "PDF-Anmerkungen entfernen",
+        description:
+          "Entferne Kommentare, Hervorhebungen, Stempel und Zeichnungen von allen PDF-Seiten im Browser. Lade eine separate Kopie mit erhaltenen Links und Formularfeldern herunter.",
+      },
+      en: {
+        name: "Remove PDF Annotations",
+        description:
+          "Delete comments, highlights, stamps and drawings from all PDF pages in your browser. Download a separate copy with links and form fields intact.",
+      },
+      es: {
+        name: "Eliminar anotaciones de PDF",
+        description:
+          "Elimina comentarios, resaltados, sellos y dibujos de todas las páginas en el navegador. Descarga una copia con enlaces y campos de formulario intactos.",
+      },
+      fr: {
+        name: "Supprimer les annotations PDF",
+        description:
+          "Supprimez commentaires, surlignages, tampons et dessins de toutes les pages dans votre navigateur. Téléchargez une copie conservant liens et champs de formulaire.",
+      },
+      he: {
+        name: "הסרת אנוטציות מ־PDF",
+        description:
+          "מחקו הערות, הדגשות, חותמות וציורים מכל עמודי PDF והורידו עותק נפרד עם קישורים ושדות טופס.",
+      },
+      hi: {
+        name: "PDF एनोटेशन हटाएँ",
+        description:
+          "PDF के सभी पृष्ठों से टिप्पणियाँ, हाइलाइट, स्टैम्प और चित्र हटाएँ और लिंक व फ़ॉर्म फ़ील्ड सहित अलग प्रति डाउनलोड करें।",
+      },
+      id: {
+        name: "Hapus Anotasi PDF",
+        description:
+          "Hapus komentar, sorotan, stempel, dan gambar dari semua halaman PDF. Unduh salinan terpisah dengan tautan dan bidang formulir tetap ada.",
+      },
+      it: {
+        name: "Rimuovere annotazioni PDF",
+        description:
+          "Elimina commenti, evidenziazioni, timbri e disegni da tutte le pagine nel browser. Scarica una copia con link e campi modulo intatti.",
+      },
+      ja: {
+        name: "PDFの注釈を削除",
+        description:
+          "ブラウザー内でPDFの全ページからコメント、ハイライト、スタンプ、描画を削除。リンクとフォームフィールドを保った別のコピーをダウンロードできます。",
+      },
+      ko: {
+        name: "PDF 주석 제거",
+        description:
+          "브라우저에서 PDF의 모든 페이지에 있는 댓글, 강조 표시, 스탬프와 그림을 삭제하고 링크와 양식 필드를 유지한 별도 사본을 다운로드합니다.",
+      },
+      ms: {
+        name: "Buang Anotasi PDF",
+        description:
+          "Padam komen, sorotan, cap dan lukisan daripada semua halaman PDF. Muat turun salinan berasingan dengan pautan dan medan borang dikekalkan.",
+      },
+      nl: {
+        name: "PDF-annotaties verwijderen",
+        description:
+          "Verwijder opmerkingen, markeringen, stempels en tekeningen van alle PDF-pagina’s in je browser. Download een aparte kopie met behoud van links en formuliervelden.",
+      },
+      no: {
+        name: "Fjern merknader fra PDF",
+        description:
+          "Fjern kommentarer, uthevinger, stempler og tegninger fra alle PDF-sider i nettleseren. Last ned en separat kopi der lenker og skjemafelt er bevart.",
+      },
+      pl: {
+        name: "Usuń adnotacje PDF",
+        description:
+          "Usuń komentarze, wyróżnienia, pieczątki i rysunki ze wszystkich stron PDF w przeglądarce. Pobierz osobną kopię z zachowanymi linkami i polami formularza.",
+      },
+      pt: {
+        name: "Remover anotações de PDF",
+        description:
+          "Exclua comentários, destaques, carimbos e desenhos de todas as páginas no navegador. Baixe uma cópia com links e campos de formulário intactos.",
+      },
+      ru: {
+        name: "Удалить аннотации PDF",
+        description:
+          "Удалите комментарии, выделения, штампы и рисунки со всех страниц PDF в браузере. Скачайте отдельную копию с сохранёнными ссылками и полями форм.",
+      },
+      sv: {
+        name: "Ta bort PDF-anteckningar",
+        description:
+          "Ta bort kommentarer, överstrykningar, stämplar och teckningar från alla PDF-sidor i webbläsaren. Ladda ner en separat kopia med länkar och formulärfält bevarade.",
+      },
+      th: {
+        name: "ลบคำอธิบายประกอบ PDF",
+        description:
+          "ลบความคิดเห็น ไฮไลต์ ตราประทับ และภาพวาดจากทุกหน้า PDF ในเบราว์เซอร์ ดาวน์โหลดสำเนาแยกที่ยังมีลิงก์และฟิลด์ฟอร์ม",
+      },
+      tr: {
+        name: "PDF Açıklamalarını Kaldır",
+        description:
+          "Tarayıcıda tüm PDF sayfalarından yorumları, vurguları, damgaları ve çizimleri silin. Bağlantıları ve form alanlarını koruyan ayrı bir kopya indirin.",
+      },
+      vi: {
+        name: "Xóa chú thích PDF",
+        description:
+          "Xóa nhận xét, phần tô sáng, dấu đóng và hình vẽ khỏi mọi trang PDF trong trình duyệt. Tải bản sao riêng vẫn giữ liên kết và trường biểu mẫu.",
+      },
+      "zh-CN": {
+        name: "移除 PDF 批注",
+        description:
+          "在浏览器中删除 PDF 所有页面的批注、高亮、图章和绘图，下载保留链接和表单字段的单独副本。",
+      },
+      "zh-TW": {
+        name: "移除 PDF 註釋",
+        description:
+          "在瀏覽器中刪除 PDF 所有頁面的註解、螢光標記、圖章和繪圖，下載保留連結和表單欄位的獨立副本。",
+      },
+    },
+  },
+  {
     slug: "remove-pdf-owner-password",
     category: "pdf",
     icon: "lock",

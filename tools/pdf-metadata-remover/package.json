@@ -8,12 +8,13 @@
     "./page": "./index.astro"
   },
   "dependencies": {
-    "@jspawn/qpdf-wasm": "catalog:",
+    "@workspace/pdf-rewrite": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
     "pdf-lib": "catalog:"
   },
   "devDependencies": {
+    "@jspawn/qpdf-wasm": "catalog:",
     "@testing-library/react": "catalog:",
     "vitest": "catalog:"
   },

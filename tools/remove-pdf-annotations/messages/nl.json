@@ -1,0 +1,21 @@
+{
+  "chooseFile": "PDF kiezen",
+  "changeFile": "PDF wijzigen",
+  "dropHint": "of zet hier een PDF neer",
+  "privacy": "Je PDF blijft op dit apparaat.",
+  "hint": "Verwijdert beoordelingsmarkeringen van alle pagina’s. Links en formuliervelden blijven behouden.",
+  "busy": "Annotaties verwijderen…",
+  "cancel": "Annuleren",
+  "limit": "Kies een PDF van maximaal 64 MiB.",
+  "failed": "Deze PDF kan niet veilig worden herschreven. Probeer een andere kopie.",
+  "encrypted": "Kies een niet-versleutelde PDF.",
+  "signed": "Bewerken maakt een digitale handtekening ongeldig. Kies een niet-ondertekende kopie.",
+  "redactions": "Deze PDF bevat nog toe te passen redactionele verwijderingen. Pas ze eerst toe in een PDF-editor.",
+  "empty": "Geen verwijderbare beoordelingsmarkeringen gevonden. Markeringen die al met de pagina zijn samengevoegd blijven zichtbaar.",
+  "removed": "Annotaties verwijderd",
+  "pages": "Gewijzigde pagina’s",
+  "before": "Oorspronkelijke grootte",
+  "after": "Nieuwe grootte",
+  "warning": "Door vormen en stempels te verwijderen kan onderliggende tekst zichtbaar worden. Controleer de kopie voordat je deelt.",
+  "download": "PDF zonder annotaties downloaden"
+}

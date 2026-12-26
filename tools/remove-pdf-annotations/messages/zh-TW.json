@@ -1,0 +1,21 @@
+{
+  "chooseFile": "選擇 PDF",
+  "changeFile": "更換 PDF",
+  "dropHint": "或將 PDF 拖放至此",
+  "privacy": "PDF 保留在此裝置上。",
+  "hint": "移除所有頁面的審閱標記，保留連結和表單欄位。",
+  "busy": "正在移除註釋…",
+  "cancel": "取消",
+  "limit": "請選擇不超過 64 MiB 的 PDF。",
+  "failed": "無法安全重寫此 PDF，請嘗試其他副本。",
+  "encrypted": "請選擇未加密的 PDF。",
+  "signed": "編輯會使數位簽章失效，請選擇未簽署副本。",
+  "redactions": "此 PDF 包含待套用的遮密，請先在 PDF 編輯器中套用。",
+  "empty": "找不到可移除的審閱標記。已合併到頁面的標記仍會顯示。",
+  "removed": "已移除的註釋",
+  "pages": "變更的頁面",
+  "before": "原始大小",
+  "after": "新大小",
+  "warning": "移除圖形和圖章可能暴露下方文字，分享前請檢查副本。",
+  "download": "下載無註釋 PDF"
+}

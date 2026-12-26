@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Scegli PDF",
+  "changeFile": "Cambia PDF",
+  "dropHint": "oppure trascina qui un PDF",
+  "privacy": "Il PDF rimane su questo dispositivo.",
+  "hint": "Rimuove i segni di revisione da tutte le pagine. Link e campi modulo rimangono.",
+  "busy": "Rimozione annotazioni…",
+  "cancel": "Annulla",
+  "limit": "Scegli un PDF fino a 64 MiB.",
+  "failed": "Impossibile riscrivere il PDF in sicurezza. Prova un’altra copia.",
+  "encrypted": "Scegli un PDF non crittografato.",
+  "signed": "La modifica invaliderebbe una firma digitale. Scegli una copia non firmata.",
+  "redactions": "Questo PDF contiene oscuramenti in sospeso. Applicali prima in un editor PDF.",
+  "empty": "Nessun segno di revisione rimovibile trovato. I segni già incorporati nella pagina restano visibili.",
+  "removed": "Annotazioni rimosse",
+  "pages": "Pagine modificate",
+  "before": "Dimensione originale",
+  "after": "Nuova dimensione",
+  "warning": "Rimuovere forme e timbri può rivelare il testo sottostante. Controlla la copia prima di condividerla.",
+  "download": "Scarica PDF senza annotazioni"
+}

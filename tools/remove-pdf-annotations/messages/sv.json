@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Välj PDF",
+  "changeFile": "Byt PDF",
+  "dropHint": "eller släpp en PDF här",
+  "privacy": "Din PDF stannar på enheten.",
+  "hint": "Tar bort granskningsmarkeringar från alla sidor. Länkar och formulärfält behålls.",
+  "busy": "Tar bort anteckningar…",
+  "cancel": "Avbryt",
+  "limit": "Välj en PDF på högst 64 MiB.",
+  "failed": "PDF-filen kan inte skrivas om på ett säkert sätt. Försök med en annan kopia.",
+  "encrypted": "Välj en okrypterad PDF.",
+  "signed": "Redigering skulle ogiltigförklara en digital signatur. Välj en osignerad kopia.",
+  "redactions": "PDF-filen innehåller maskeringar som väntar på att tillämpas. Tillämpa dem först i en PDF-redigerare.",
+  "empty": "Inga borttagbara granskningsmarkeringar hittades. Markeringar som redan har slagits samman med sidan förblir synliga.",
+  "removed": "Anteckningar borttagna",
+  "pages": "Ändrade sidor",
+  "before": "Ursprunglig storlek",
+  "after": "Ny storlek",
+  "warning": "När former och stämplar tas bort kan underliggande text bli synlig. Kontrollera kopian före delning.",
+  "download": "Ladda ner PDF utan anteckningar"
+}

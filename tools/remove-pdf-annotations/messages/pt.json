@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Escolher PDF",
+  "changeFile": "Trocar PDF",
+  "dropHint": "ou solte um PDF aqui",
+  "privacy": "Seu PDF permanece neste dispositivo.",
+  "hint": "Remove marcas de revisão de todas as páginas. Links e campos de formulário permanecem.",
+  "busy": "Removendo anotações…",
+  "cancel": "Cancelar",
+  "limit": "Escolha um PDF de até 64 MiB.",
+  "failed": "Não foi possível regravar este PDF com segurança. Tente outra cópia.",
+  "encrypted": "Escolha um PDF sem criptografia.",
+  "signed": "A edição invalidaria uma assinatura digital. Escolha uma cópia sem assinatura.",
+  "redactions": "Este PDF contém tarjas pendentes. Aplique-as primeiro em um editor de PDF.",
+  "empty": "Nenhuma marca de revisão removível encontrada. Marcas já incorporadas à página permanecem visíveis.",
+  "removed": "Anotações removidas",
+  "pages": "Páginas alteradas",
+  "before": "Tamanho original",
+  "after": "Novo tamanho",
+  "warning": "Remover formas e carimbos pode revelar o texto abaixo. Confira a cópia antes de compartilhar.",
+  "download": "Baixar PDF sem anotações"
+}

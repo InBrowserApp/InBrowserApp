@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choisir un PDF",
+  "changeFile": "Changer de PDF",
+  "dropHint": "ou déposez un PDF ici",
+  "privacy": "Votre PDF reste sur cet appareil.",
+  "hint": "Supprime les marques de révision de toutes les pages. Les liens et champs de formulaire restent en place.",
+  "busy": "Suppression des annotations…",
+  "cancel": "Annuler",
+  "limit": "Choisissez un PDF de 64 Mio maximum.",
+  "failed": "Impossible de réécrire ce PDF en toute sécurité. Essayez une autre copie.",
+  "encrypted": "Choisissez un PDF non chiffré.",
+  "signed": "La modification invaliderait une signature numérique. Choisissez une copie non signée.",
+  "redactions": "Ce PDF contient des occultations en attente. Appliquez-les d’abord dans un éditeur PDF.",
+  "empty": "Aucune marque de révision supprimable trouvée. Les marques déjà intégrées à la page restent visibles.",
+  "removed": "Annotations supprimées",
+  "pages": "Pages modifiées",
+  "before": "Taille d’origine",
+  "after": "Nouvelle taille",
+  "warning": "Supprimer des formes et tampons peut révéler le texte dessous. Vérifiez la copie avant de la partager.",
+  "download": "Télécharger le PDF sans annotations"
+}
