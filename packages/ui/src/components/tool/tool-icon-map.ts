@@ -5,6 +5,7 @@ import { documentIcons } from "./document-icon-map"
 import { fitnessIcons } from "./fitness-icon-map"
 import { imageIcons } from "./image-icon-map"
 import { chartIcons } from "./chart-icon-map"
+import { craftIcons } from "./craft-icon-map"
 import {
   Atom,
   Sprout,
@@ -119,7 +120,6 @@ import {
   RotateCw,
   Route,
   Radio,
-  Ruler,
   Triangle,
   TriangleRight,
   Save,
@@ -131,7 +131,6 @@ import {
   Sparkles,
   Spade,
   Split,
-  Scissors,
   Table2,
   Terminal,
   Telescope,
@@ -155,6 +154,7 @@ export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   ...randomIcons,
   ...fitnessIcons,
   ...chartIcons,
+  ...craftIcons,
   ...imageIcons,
   ...buildingIcons,
   ...documentIcons,
@@ -272,7 +272,6 @@ export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   save: Save,
   route: Route,
   radio: Radio,
-  ruler: Ruler,
   triangle: Triangle,
   "triangle-right": TriangleRight,
   "scan-line": ScanLine,
@@ -283,7 +282,6 @@ export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   sparkles: Sparkles,
   spade: Spade,
   split: Split,
-  scissors: Scissors,
   "table-2": Table2,
   terminal: Terminal,
   telescope: Telescope,

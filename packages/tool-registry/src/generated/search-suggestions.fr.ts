@@ -6909,6 +6909,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculateur de pelotes pour tricot et crochet",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "Calculateur de score z",
     slug: "z-score-calculator",
   },

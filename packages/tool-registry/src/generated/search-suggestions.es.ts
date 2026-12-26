@@ -6909,6 +6909,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora de ovillos para punto y ganchillo",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "Calculadora de puntuación z",
     slug: "z-score-calculator",
   },

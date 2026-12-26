@@ -6909,6 +6909,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון כמות חוט לסריגה",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון ציון תקן (Z)",
     slug: "z-score-calculator",
   },

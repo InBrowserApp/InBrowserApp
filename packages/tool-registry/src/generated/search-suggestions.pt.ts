@@ -6909,6 +6909,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora de fios para tricô e crochê",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "Calculadora de escore z",
     slug: "z-score-calculator",
   },

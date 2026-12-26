@@ -127054,6 +127054,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "yarn-calculator",
+    language: "ar",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "de",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "en",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "es",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "fr",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "he",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "hi",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "id",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "it",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "ja",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "ko",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "ms",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "nl",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "no",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "pl",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "pt",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "ru",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "sv",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "th",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "tr",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "vi",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "yarn-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "z-score-calculator",
     language: "ar",
   },

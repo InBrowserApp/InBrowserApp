@@ -6909,6 +6909,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Benang Kait",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Skor Z",
     slug: "z-score-calculator",
   },

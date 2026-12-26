@@ -6909,6 +6909,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Tính lượng len đan móc",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "Máy tính điểm Z",
     slug: "z-score-calculator",
   },

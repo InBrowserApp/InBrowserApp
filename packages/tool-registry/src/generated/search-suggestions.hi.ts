@@ -6909,6 +6909,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "बुनाई के लिए ऊन का कैलकुलेटर",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "Z-स्कोर कैलकुलेटर",
     slug: "z-score-calculator",
   },

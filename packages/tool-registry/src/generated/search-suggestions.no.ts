@@ -6909,6 +6909,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beregn garnforbruk til strikking og hekling",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "Z-verdi-kalkulator",
     slug: "z-score-calculator",
   },

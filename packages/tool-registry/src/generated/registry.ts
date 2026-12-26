@@ -185372,6 +185372,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["toml-to-yaml-converter", "yaml-to-json-converter"],
   },
   {
+    slug: "yarn-calculator",
+    category: "math",
+    icon: "spool",
+    tags: [
+      "yarn calculator",
+      "crochet blanket",
+      "knitting",
+      "yarn yardage",
+      "skeins of yarn",
+      "swatch weight",
+      "yarn requirements",
+      "yarn balls",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كمية خيوط التريكو والكروشيه",
+        description:
+          "قدّر كمية الخيط اللازمة لبطانية أو وشاح أو قطعة مستطيلة من وزن عيّنة. احسب الوزن بالغرام والطول بالمتر أو الياردة وعدد الشلل التي تحتاج إلى شرائها.",
+      },
+      de: {
+        name: "Garnrechner fürs Stricken und Häkeln",
+        description:
+          "Wiege deine Maschenprobe und berechne den Garnbedarf für Decke, Schal oder Einzelteil. Du erhältst Gramm, Meter oder Yards und die Anzahl ganzer Knäuel.",
+      },
+      en: {
+        name: "Yarn Calculator for Knitting & Crochet",
+        description:
+          "Weigh a swatch to estimate how much yarn you need for a blanket, scarf or panel. Get grams, meters or yards and the number of whole skeins to buy.",
+      },
+      es: {
+        name: "Calculadora de ovillos para punto y ganchillo",
+        description:
+          "Pesa una muestra para calcular cuánto hilo necesitas para una manta, bufanda o pieza. Obtén el peso en gramos, los metros o yardas y los ovillos necesarios.",
+      },
+      fr: {
+        name: "Calculateur de pelotes pour tricot et crochet",
+        description:
+          "Pesez un échantillon pour estimer le fil à prévoir pour une couverture ou une écharpe. Obtenez le poids, les mètres ou yards et le nombre de pelotes.",
+      },
+      he: {
+        name: "מחשבון כמות חוט לסריגה",
+        description:
+          "שקלו דוגמית סריגה כדי לחשב כמה חוט צריך לשמיכה, לצעיף או לחלק מהסריג. קבלו משקל בגרמים, אורך במטרים או ביארדים ומספר פקעות לקנייה.",
+      },
+      hi: {
+        name: "बुनाई के लिए ऊन का कैलकुलेटर",
+        description:
+          "बुनाई या क्रोशिया का नमूना तौलकर जानें कि कंबल, मफ़लर या किसी हिस्से के लिए कितने ग्राम ऊन, कितने मीटर या यार्ड धागा और कितने गोले चाहिए।",
+      },
+      id: {
+        name: "Kalkulator Kebutuhan Benang Rajut",
+        description:
+          "Timbang sampel rajutan atau crochet untuk memperkirakan kebutuhan benang selimut, syal, atau panel dalam gram, meter atau yard, serta jumlah gulung yang perlu dibeli.",
+      },
+      it: {
+        name: "Calcolo dei gomitoli per maglia e uncinetto",
+        description:
+          "Pesa un campione per stimare il filato per una coperta, una sciarpa o un pannello. Calcola grammi, metri o iarde e quanti gomitoli interi acquistare.",
+      },
+      ja: {
+        name: "毛糸の必要量計算機",
+        description:
+          "試し編みの重さから、棒針編みやかぎ針編みのブランケット、マフラー、身頃に必要な毛糸の重さ、長さ（メートル・ヤード）、購入する玉数を見積もります。",
+      },
+      ko: {
+        name: "뜨개실 소요량 계산기",
+        description:
+          "스와치 무게로 대바늘이나 코바늘로 뜰 담요, 목도리, 편물 조각에 필요한 실의 무게와 길이(미터 또는 야드), 구매할 실의 볼 수를 계산하세요.",
+      },
+      ms: {
+        name: "Kalkulator Benang Kait",
+        description:
+          "Timbang sampel kait untuk menganggarkan benang bagi selimut, skarf atau panel. Semak berat dalam gram, panjang dalam meter atau ela dan bilangan gulung yang perlu dibeli.",
+      },
+      nl: {
+        name: "Garen berekenen voor breien en haken",
+        description:
+          "Bereken met een gewogen proeflapje hoeveel garen je nodig hebt voor een deken of sjaal. Bekijk het gewicht, de lengte in meter of yard en het aantal bollen.",
+      },
+      no: {
+        name: "Beregn garnforbruk til strikking og hekling",
+        description:
+          "Vei en prøvelapp for å anslå hvor mye garn du trenger til et teppe, skjerf eller panel. Se vekten i gram, lengden i meter eller yard og antall hele nøster.",
+      },
+      pl: {
+        name: "Kalkulator zużycia włóczki",
+        description:
+          "Zważ próbkę na drutach lub szydełku i oblicz, ile włóczki potrzeba na koc, szalik lub część robótki. Sprawdź wagę, długość nitki i liczbę motków do kupienia.",
+      },
+      pt: {
+        name: "Calculadora de fios para tricô e crochê",
+        description:
+          "Pese uma amostra para estimar quanto fio usar em uma manta, um cachecol ou um painel. Veja o peso em gramas, os metros ou jardas e quantos novelos comprar.",
+      },
+      ru: {
+        name: "Калькулятор расхода пряжи",
+        description:
+          "Взвесьте образец, связанный спицами или крючком, и узнайте, сколько пряжи нужно на плед, шарф или деталь изделия. Рассчитайте вес, метраж и число мотков.",
+      },
+      sv: {
+        name: "Beräkna garnåtgång för stickning och virkning",
+        description:
+          "Väg en provlapp för att uppskatta hur mycket garn du behöver till en filt, halsduk eller del av ett plagg. Se gram, meter eller yard och antal hela nystan.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณไหมพรม",
+        description:
+          "ชั่งชิ้นตัวอย่างเพื่อประมาณไหมพรมที่ต้องใช้ถักนิตติ้งหรือโครเชต์สำหรับผ้าห่ม ผ้าพันคอ หรือชิ้นงาน ดูน้ำหนักเป็นกรัม ความยาวเป็นเมตรหรือหลา และจำนวนกลุ่มที่ต้องซื้อ",
+      },
+      tr: {
+        name: "Örgü İpi Hesaplama",
+        description:
+          "Şiş veya tığ işi örneğinizi tartarak battaniye, atkı ya da tek parça için gereken ip miktarını hesaplayın. Gram, metre veya yarda cinsinden sonucu ve yumak sayısını görün.",
+      },
+      vi: {
+        name: "Tính lượng len đan móc",
+        description:
+          "Cân mẫu thử để ước tính lượng len cần đan hoặc móc chăn, khăn quàng hay từng mảnh. Xem số gam, chiều dài len theo mét hoặc yard và số cuộn cần mua.",
+      },
+      "zh-CN": {
+        name: "毛线用量计算器",
+        description:
+          "称一下编织小样，估算棒针或钩针织毯子、围巾或衣片要用多少毛线。查看所需克数、米数或码数，以及要买几团线。",
+      },
+      "zh-TW": {
+        name: "毛線用量計算機",
+        description:
+          "秤一下編織樣片，估算用棒針或鉤針織毯子、圍巾或衣片需要多少毛線。查看所需克數、公尺數或碼數，以及要買幾球毛線。",
+      },
+    },
+    relatedTools: [
+      "knitting-gauge-calculator",
+      "knitting-crochet-chart-maker",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "z-score-calculator",
     category: "math",
     icon: "chart-spline",
@@ -371285,6 +371422,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["yaml-toml"],
     relatedTools: ["toml-to-yaml-converter", "yaml-to-json-converter"],
+  },
+  "yarn-calculator": {
+    slug: "yarn-calculator",
+    category: "math",
+    icon: "spool",
+    tags: [
+      "yarn calculator",
+      "crochet blanket",
+      "knitting",
+      "yarn yardage",
+      "skeins of yarn",
+      "swatch weight",
+      "yarn requirements",
+      "yarn balls",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كمية خيوط التريكو والكروشيه",
+        description:
+          "قدّر كمية الخيط اللازمة لبطانية أو وشاح أو قطعة مستطيلة من وزن عيّنة. احسب الوزن بالغرام والطول بالمتر أو الياردة وعدد الشلل التي تحتاج إلى شرائها.",
+      },
+      de: {
+        name: "Garnrechner fürs Stricken und Häkeln",
+        description:
+          "Wiege deine Maschenprobe und berechne den Garnbedarf für Decke, Schal oder Einzelteil. Du erhältst Gramm, Meter oder Yards und die Anzahl ganzer Knäuel.",
+      },
+      en: {
+        name: "Yarn Calculator for Knitting & Crochet",
+        description:
+          "Weigh a swatch to estimate how much yarn you need for a blanket, scarf or panel. Get grams, meters or yards and the number of whole skeins to buy.",
+      },
+      es: {
+        name: "Calculadora de ovillos para punto y ganchillo",
+        description:
+          "Pesa una muestra para calcular cuánto hilo necesitas para una manta, bufanda o pieza. Obtén el peso en gramos, los metros o yardas y los ovillos necesarios.",
+      },
+      fr: {
+        name: "Calculateur de pelotes pour tricot et crochet",
+        description:
+          "Pesez un échantillon pour estimer le fil à prévoir pour une couverture ou une écharpe. Obtenez le poids, les mètres ou yards et le nombre de pelotes.",
+      },
+      he: {
+        name: "מחשבון כמות חוט לסריגה",
+        description:
+          "שקלו דוגמית סריגה כדי לחשב כמה חוט צריך לשמיכה, לצעיף או לחלק מהסריג. קבלו משקל בגרמים, אורך במטרים או ביארדים ומספר פקעות לקנייה.",
+      },
+      hi: {
+        name: "बुनाई के लिए ऊन का कैलकुलेटर",
+        description:
+          "बुनाई या क्रोशिया का नमूना तौलकर जानें कि कंबल, मफ़लर या किसी हिस्से के लिए कितने ग्राम ऊन, कितने मीटर या यार्ड धागा और कितने गोले चाहिए।",
+      },
+      id: {
+        name: "Kalkulator Kebutuhan Benang Rajut",
+        description:
+          "Timbang sampel rajutan atau crochet untuk memperkirakan kebutuhan benang selimut, syal, atau panel dalam gram, meter atau yard, serta jumlah gulung yang perlu dibeli.",
+      },
+      it: {
+        name: "Calcolo dei gomitoli per maglia e uncinetto",
+        description:
+          "Pesa un campione per stimare il filato per una coperta, una sciarpa o un pannello. Calcola grammi, metri o iarde e quanti gomitoli interi acquistare.",
+      },
+      ja: {
+        name: "毛糸の必要量計算機",
+        description:
+          "試し編みの重さから、棒針編みやかぎ針編みのブランケット、マフラー、身頃に必要な毛糸の重さ、長さ（メートル・ヤード）、購入する玉数を見積もります。",
+      },
+      ko: {
+        name: "뜨개실 소요량 계산기",
+        description:
+          "스와치 무게로 대바늘이나 코바늘로 뜰 담요, 목도리, 편물 조각에 필요한 실의 무게와 길이(미터 또는 야드), 구매할 실의 볼 수를 계산하세요.",
+      },
+      ms: {
+        name: "Kalkulator Benang Kait",
+        description:
+          "Timbang sampel kait untuk menganggarkan benang bagi selimut, skarf atau panel. Semak berat dalam gram, panjang dalam meter atau ela dan bilangan gulung yang perlu dibeli.",
+      },
+      nl: {
+        name: "Garen berekenen voor breien en haken",
+        description:
+          "Bereken met een gewogen proeflapje hoeveel garen je nodig hebt voor een deken of sjaal. Bekijk het gewicht, de lengte in meter of yard en het aantal bollen.",
+      },
+      no: {
+        name: "Beregn garnforbruk til strikking og hekling",
+        description:
+          "Vei en prøvelapp for å anslå hvor mye garn du trenger til et teppe, skjerf eller panel. Se vekten i gram, lengden i meter eller yard og antall hele nøster.",
+      },
+      pl: {
+        name: "Kalkulator zużycia włóczki",
+        description:
+          "Zważ próbkę na drutach lub szydełku i oblicz, ile włóczki potrzeba na koc, szalik lub część robótki. Sprawdź wagę, długość nitki i liczbę motków do kupienia.",
+      },
+      pt: {
+        name: "Calculadora de fios para tricô e crochê",
+        description:
+          "Pese uma amostra para estimar quanto fio usar em uma manta, um cachecol ou um painel. Veja o peso em gramas, os metros ou jardas e quantos novelos comprar.",
+      },
+      ru: {
+        name: "Калькулятор расхода пряжи",
+        description:
+          "Взвесьте образец, связанный спицами или крючком, и узнайте, сколько пряжи нужно на плед, шарф или деталь изделия. Рассчитайте вес, метраж и число мотков.",
+      },
+      sv: {
+        name: "Beräkna garnåtgång för stickning och virkning",
+        description:
+          "Väg en provlapp för att uppskatta hur mycket garn du behöver till en filt, halsduk eller del av ett plagg. Se gram, meter eller yard och antal hela nystan.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณไหมพรม",
+        description:
+          "ชั่งชิ้นตัวอย่างเพื่อประมาณไหมพรมที่ต้องใช้ถักนิตติ้งหรือโครเชต์สำหรับผ้าห่ม ผ้าพันคอ หรือชิ้นงาน ดูน้ำหนักเป็นกรัม ความยาวเป็นเมตรหรือหลา และจำนวนกลุ่มที่ต้องซื้อ",
+      },
+      tr: {
+        name: "Örgü İpi Hesaplama",
+        description:
+          "Şiş veya tığ işi örneğinizi tartarak battaniye, atkı ya da tek parça için gereken ip miktarını hesaplayın. Gram, metre veya yarda cinsinden sonucu ve yumak sayısını görün.",
+      },
+      vi: {
+        name: "Tính lượng len đan móc",
+        description:
+          "Cân mẫu thử để ước tính lượng len cần đan hoặc móc chăn, khăn quàng hay từng mảnh. Xem số gam, chiều dài len theo mét hoặc yard và số cuộn cần mua.",
+      },
+      "zh-CN": {
+        name: "毛线用量计算器",
+        description:
+          "称一下编织小样，估算棒针或钩针织毯子、围巾或衣片要用多少毛线。查看所需克数、米数或码数，以及要买几团线。",
+      },
+      "zh-TW": {
+        name: "毛線用量計算機",
+        description:
+          "秤一下編織樣片，估算用棒針或鉤針織毯子、圍巾或衣片需要多少毛線。查看所需克數、公尺數或碼數，以及要買幾球毛線。",
+      },
+    },
+    relatedTools: [
+      "knitting-gauge-calculator",
+      "knitting-crochet-chart-maker",
+      "unit-converter",
+    ],
   },
   "z-score-calculator": {
     slug: "z-score-calculator",

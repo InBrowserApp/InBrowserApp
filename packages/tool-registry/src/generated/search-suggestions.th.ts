@@ -6909,6 +6909,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณปริมาณไหมพรม",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณคะแนน Z",
     slug: "z-score-calculator",
   },

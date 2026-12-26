@@ -6909,6 +6909,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator zużycia włóczki",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator wyniku Z",
     slug: "z-score-calculator",
   },

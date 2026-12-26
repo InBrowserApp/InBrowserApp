@@ -6909,6 +6909,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Garen berekenen voor breien en haken",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "Z-scorecalculator",
     slug: "z-score-calculator",
   },

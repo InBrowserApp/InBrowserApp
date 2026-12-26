@@ -6909,6 +6909,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calcolo dei gomitoli per maglia e uncinetto",
+    slug: "yarn-calculator",
+  },
+  {
+    category: "math",
     name: "Calcolatore del punteggio z",
     slug: "z-score-calculator",
   },
