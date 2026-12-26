@@ -1,7 +1,7 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test } from "vitest"
 import Client from "./client"
-import { calculate, display, rank } from "./core/score"
+import { calculate, display, rank, editable } from "./core/score"
 import m from "./messages/en.json"
 
 afterEach(cleanup)
@@ -48,6 +48,10 @@ test("does not report absolute certainty after tail rounding", () => {
   }
   const r = calculate("z", { ...inputs, z: "1e-8", mean: "0" }, "en").result!
   expect(display(r.z, "en")).toBe("1E-8")
+  expect(editable(r, "z", "de")).toBe("1e-8")
+  expect(
+    display(calculate("raw", { ...inputs, raw: "70" }, "en").result!.z, "en")
+  ).toBe("0")
   expect(
     display(
       calculate("raw", { ...inputs, raw: "1e15" }, "en").result!.raw,
@@ -95,7 +99,12 @@ test("prefills equivalent scores, respects edits, clears and restores the exampl
   enter("1e15")
   click(m.raw)
   click(m.z)
-  enter("10")
+  enter("8")
+  click(m.percentile)
+  expect(field().value).toMatch(/^99\.9999999999999/)
+  screen.getByText("150")
+  click(m.z)
+  enter("-22")
   click(m.percentile)
   expect(field().value).toBe("")
   enter("100")
@@ -105,4 +114,40 @@ test("prefills equivalent scores, respects edits, clears and restores the exampl
   click(m.example)
   expect(field().value).toBe("85")
   screen.getByRole("img", { name: m.curve })
+})
+
+test("keeps small score differences and localized prefills", () => {
+  render(<Client lang="de" messages={m} />)
+  const fields = screen.getAllByRole("textbox")
+  for (const [i, value] of ["10000000001", "10000000000", "1"].entries())
+    fireEvent.change(fields[i]!, { target: { value } })
+  screen.getByText("10000000001")
+  screen.getByText("1", { selector: "dd" })
+  fireEvent.click(screen.getByRole("button", { name: m.percentile }))
+  expect((screen.getAllByRole("textbox")[0] as HTMLInputElement).value).toMatch(
+    /^84,13/
+  )
+})
+
+test("prefills only editable and recoverable values", () => {
+  const third = calculate(
+    "raw",
+    { ...inputs, raw: "71", sd: "3" },
+    "en"
+  ).result!
+  expect(editable(third, "z", "en")).toBe("0.333333333333333")
+  const tiny = calculate(
+    "z",
+    { ...inputs, z: "1e-17", mean: "0", sd: "1e18" },
+    "en"
+  ).result!
+  expect(editable(tiny, "percentile", "en")).toBe("")
+  const edge = calculate("z", { ...inputs, z: "40" }, "en").result!
+  expect(editable(edge, "percentile", "en")).toBe("")
+  render(<Client lang="en" messages={m} />)
+  fireEvent.click(screen.getByRole("button", { name: m.percentile }))
+  fireEvent.change(screen.getAllByRole("textbox")[0]!, {
+    target: { value: "99.999999999999999" },
+  })
+  screen.getByText("99.999999999999999%")
 })

@@ -5,6 +5,8 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
 import {
   calculate,
+  editable,
+  exact,
   display,
   rank,
   modes,
@@ -92,17 +94,27 @@ export default function ZScoreCalculator({
   messages: Messages
 }) {
   const [mode, setMode] = useState<Mode>("raw")
-  const [input, setInput] = useState(example)
+  const [source, setSource] = useState<Mode>("raw")
+  const [draft, setDraft] = useState(example)
   const id = useId()
   const first = useRef<HTMLInputElement>(null)
   const fields: Field[] = [mode, "mean", "sd"]
+  // Switching views must not feed a rounded result back into the calculation.
+  const { errors, result: solved } = calculate(source, draft, lang)
+  const input =
+    mode !== source && solved
+      ? { ...draft, [mode]: editable(solved, mode, lang) }
+      : draft
+  const result = input[mode] ? solved : null
   const blank = fields.every((k) => !input[k].trim())
-  const { errors, result } = calculate(mode, input, lang)
   const values = result
     ? {
-        z: display(result.z, lang),
-        raw: display(result.raw, lang),
-        percentile: rank(result.percentile, lang),
+        z: source === "z" ? draft.z.trim() : display(result.z, lang),
+        raw: source === "raw" ? draft.raw.trim() : exact(result.raw, lang),
+        percentile:
+          source === "percentile"
+            ? draft.percentile.trim() + "%"
+            : rank(result.percentile, lang),
       }
     : null
   const copy = values
@@ -112,23 +124,6 @@ export default function ZScoreCalculator({
         m.sd + " · " + input.sd,
       ].join("\n")
     : ""
-  function choose(next: Mode) {
-    if (!input[next] && result) {
-      const number = result[next].toSignificantDigits(15).toNumber()
-      if (next !== "percentile" || (number > 0 && number < 100))
-        setInput({
-          ...input,
-          [next]:
-            Math.abs(number) > 1e12 || Math.abs(number) < 1e-6
-              ? String(number)
-              : number.toLocaleString(lang, {
-                  useGrouping: false,
-                  maximumSignificantDigits: 15,
-                }),
-        })
-    }
-    setMode(next)
-  }
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-2">
       <section className={panel}>
@@ -140,7 +135,8 @@ export default function ZScoreCalculator({
             className={action}
             variant="outline"
             onClick={() => {
-              setInput(blank ? example : empty)
+              setDraft(blank ? example : empty)
+              setSource(blank ? "raw" : mode)
               if (blank) setMode("raw")
               first.current?.focus()
             }}
@@ -160,7 +156,7 @@ export default function ZScoreCalculator({
               className={action + " min-w-0 flex-auto px-2"}
               aria-pressed={mode === k}
               variant={mode === k ? "default" : "ghost"}
-              onClick={() => choose(k)}
+              onClick={() => setMode(k)}
             >
               {m[k]}
             </Button>
@@ -180,17 +176,18 @@ export default function ZScoreCalculator({
               dir="ltr"
               autoComplete="off"
               inputMode={k === "sd" || k === "percentile" ? "decimal" : "text"}
-              maxLength={40}
+              maxLength={80}
               value={input[k]}
-              onChange={(e) =>
-                setInput({
+              onChange={(e) => {
+                setSource(mode)
+                setDraft({
                   ...empty,
                   mean: input.mean,
                   sd: input.sd,
                   [mode]: input[mode],
                   [k]: e.target.value,
                 })
-              }
+              }}
               aria-invalid={!!errors[k]}
               aria-describedby={errors[k] ? id + k + "-error" : undefined}
               className="h-11 tabular-nums md:text-base"

@@ -8,6 +8,18 @@ export type Field = Mode | "mean" | "sd"
 export type Inputs = Record<Field, string>
 type ErrorKey = "invalid" | "positive" | "percentError" | "range"
 
+const Precise = Decimal.clone({ precision: 50 })
+
+function inRange(value: Decimal) {
+  return value.isZero() || (value.e >= -100 && value.abs().lte("1e100"))
+}
+
+function inverse(percent: Decimal) {
+  const upper = percent.gt(50)
+  const tail = upper ? new Precise(100).minus(percent) : percent
+  return new Precise(qnorm(tail.div(100).toNumber(), 0, 1, !upper, false))
+}
+
 export function calculate(mode: Mode, input: Inputs, lang: string) {
   const errors: Partial<Record<Field, ErrorKey>> = {}
   function read(key: Field) {
@@ -19,12 +31,8 @@ export function calculate(mode: Mode, input: Inputs, lang: string) {
       errors[key] = "invalid"
       return
     }
-    const value = new Decimal(parsed.value)
-    if (
-      value.abs().gt("1e100") ||
-      (!value.isZero() && value.abs().lt("1e-100"))
-    )
-      errors[key] = "range"
+    const value = new Precise(parsed.value)
+    if (!inRange(value)) errors[key] = "range"
     else if (key === "sd" && value.lte(0)) errors[key] = "positive"
     else if (key === "percentile" && (value.lte(0) || value.gte(100)))
       errors[key] = "percentError"
@@ -35,38 +43,59 @@ export function calculate(mode: Mode, input: Inputs, lang: string) {
     mean = read("mean"),
     sd = read("sd")
   if (!known || !mean || !sd) return { errors, result: null }
-  // Invert the smaller tail to retain precision close to the 100th percentile.
-  const upper = known.gt(50)
   const z =
     mode === "raw"
       ? known.minus(mean).div(sd)
       : mode === "z"
         ? known
-        : new Decimal(
-            qnorm(
-              (upper ? new Decimal(100).minus(known) : known)
-                .div(100)
-                .toNumber(),
-              0,
-              1,
-              !upper,
-              false
-            )
-          )
+        : inverse(known)
   const raw = mode === "raw" ? known : mean.plus(z.times(sd))
+  // Work in the smaller tail in both directions to preserve near-100 percentiles.
+  const tail = new Precise(pnorm(-Math.abs(z.toNumber()))).times(100)
   const percentile =
-    mode === "percentile" ? known : new Decimal(pnorm(z.toNumber())).times(100)
+    mode === "percentile"
+      ? known
+      : z.gt(0)
+        ? new Precise(100).minus(tail)
+        : tail
   return { errors, result: { raw, z, percentile } }
+}
+
+// Input fields must round-trip in the current locale, even when converting a very small tail.
+export function editable(
+  result: Record<Mode, Decimal>,
+  mode: Mode,
+  lang: string
+) {
+  const value = result[mode]
+  if (
+    !inRange(value) ||
+    (mode === "percentile" && (value.isZero() || value.eq(100)))
+  )
+    return ""
+  // A rounded percentile near 50 can erase a small but meaningful z-score.
+  if (
+    mode === "percentile" &&
+    inverse(value).minus(result.z).abs().gt(result.z.abs().times("1e-9"))
+  )
+    return ""
+  return exact(mode === "z" ? value.toSignificantDigits(15) : value, lang)
+}
+
+export function exact(value: Decimal, lang: string) {
+  const text = value.toString()
+  if (text.includes("e")) return text
+  return text.replace(".", (1.1).toLocaleString(lang)[1]!)
 }
 
 export function display(value: Decimal, lang: string) {
   if (value.isZero()) return "0"
   const scientific = value.e < -6 || value.e >= 12
-  return value.toNumber().toLocaleString(lang, {
+  return new Intl.NumberFormat(lang, {
     useGrouping: false,
     maximumSignificantDigits: 10,
     notation: scientific ? "scientific" : "standard",
-  })
+  }).format(value.toNumber())
 }
 
 export function rank(value: Decimal, lang: string) {
