@@ -1,0 +1,4 @@
+{
+  "name": "JSON ke Data Class Kotlin",
+  "description": "Buat data class Kotlin untuk kotlinx.serialization dari objek atau array JSON. Simpulkan field yang dapat bernilai null, petakan kunci dengan @SerialName, dan unduh file .kt."
+}

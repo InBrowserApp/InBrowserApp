@@ -80439,6 +80439,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "json-to-kotlin",
+    category: "json",
+    icon: "braces",
+    tags: [
+      "JSON to Kotlin",
+      "Kotlin data class",
+      "kotlinx.serialization",
+      "SerialName",
+      "Android",
+      "API response",
+      "Kotlin model generator",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل JSON إلى فئة بيانات Kotlin",
+        description:
+          "أنشئ فئات بيانات Kotlin لمكتبة kotlinx.serialization من كائن أو مصفوفة JSON، مع استنتاج الحقول القابلة للقيمة null وتنزيل ملف ⁦.kt⁩.",
+      },
+      de: {
+        name: "JSON in Kotlin Data Classes",
+        description:
+          "Erzeuge Kotlin-Data-Classes für kotlinx.serialization aus einem JSON-Objekt oder Array. Nullable Felder ableiten, Schlüssel mit @SerialName zuordnen und eine .kt-Datei herunterladen.",
+      },
+      en: {
+        name: "JSON to Kotlin Data Class",
+        description:
+          "Generate Kotlin data classes for kotlinx.serialization from a JSON object or array. Infer nullable fields, map keys with @SerialName and download a .kt file.",
+      },
+      es: {
+        name: "JSON a clases de datos Kotlin",
+        description:
+          "Genera clases de datos Kotlin para kotlinx.serialization a partir de un objeto o matriz JSON. Deduce los campos que admiten null, asigna claves con @SerialName y descarga un archivo .kt.",
+      },
+      fr: {
+        name: "JSON vers classes de données Kotlin",
+        description:
+          "Générez des classes de données Kotlin pour kotlinx.serialization à partir d’un objet ou tableau JSON. Déduisez les champs nullables, associez les clés avec @SerialName et téléchargez un fichier .kt.",
+      },
+      he: {
+        name: "JSON למחלקת נתונים ב-Kotlin",
+        description:
+          "יצירת מחלקות נתונים של Kotlin עבור kotlinx.serialization מתוך אובייקט או מערך JSON, כולל שדות הניתנים ל-null, מיפוי מפתחות והורדת קובץ ⁦.kt⁩.",
+      },
+      hi: {
+        name: "JSON से Kotlin डेटा क्लास",
+        description:
+          "JSON ऑब्जेक्ट या ऐरे से kotlinx.serialization के लिए Kotlin डेटा क्लास बनाएँ। nullable फ़ील्ड पहचानें, कुंजियाँ मैप करें और .kt फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "JSON ke Data Class Kotlin",
+        description:
+          "Buat data class Kotlin untuk kotlinx.serialization dari objek atau array JSON. Simpulkan field yang dapat bernilai null, petakan kunci dengan @SerialName, dan unduh file .kt.",
+      },
+      it: {
+        name: "Da JSON a data class Kotlin",
+        description:
+          "Genera data class Kotlin per kotlinx.serialization da un oggetto o array JSON. Deduce i campi nullable, associa le chiavi con @SerialName e scarica un file .kt.",
+      },
+      ja: {
+        name: "JSONからKotlinデータクラスへ",
+        description:
+          "JSONオブジェクトまたは配列からkotlinx.serialization用のKotlinデータクラスを生成します。null許容フィールドを推定し、@SerialNameでキーを対応付けて.ktファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "JSON을 Kotlin 데이터 클래스로 변환",
+        description:
+          "JSON 객체나 배열에서 kotlinx.serialization용 Kotlin 데이터 클래스를 생성합니다. null 허용 필드를 추론하고 @SerialName으로 키를 매핑하며 .kt 파일을 다운로드합니다.",
+      },
+      ms: {
+        name: "JSON kepada Kelas Data Kotlin",
+        description:
+          "Jana kelas data Kotlin untuk kotlinx.serialization daripada objek atau tatasusunan JSON. Tentukan medan yang boleh bernilai null, petakan kunci dengan @SerialName dan muat turun fail .kt.",
+      },
+      nl: {
+        name: "JSON naar Kotlin-dataklassen",
+        description:
+          "Genereer Kotlin-dataklassen voor kotlinx.serialization uit een JSON-object of array. Leid nullable velden af, koppel sleutels met @SerialName en download een .kt-bestand.",
+      },
+      no: {
+        name: "JSON til Kotlin-dataklasser",
+        description:
+          "Generer Kotlin-dataklasser for kotlinx.serialization fra et JSON-objekt eller en array. Utled felter som kan være null, tilordne nøkler med @SerialName og last ned en .kt-fil.",
+      },
+      pl: {
+        name: "JSON na klasy danych Kotlin",
+        description:
+          "Generuj klasy danych Kotlin dla kotlinx.serialization z obiektu lub tablicy JSON. Określaj pola dopuszczające null, mapuj klucze i pobierz plik .kt.",
+      },
+      pt: {
+        name: "JSON para classes de dados Kotlin",
+        description:
+          "Gere classes de dados Kotlin para kotlinx.serialization a partir de um objeto ou array JSON. Infira campos anuláveis, associe chaves com @SerialName e baixe um arquivo .kt.",
+      },
+      ru: {
+        name: "JSON в класс данных Kotlin",
+        description:
+          "Создавайте классы данных Kotlin для kotlinx.serialization из объекта или массива JSON: определяйте nullable-поля, сопоставляйте ключи и скачивайте файл .kt.",
+      },
+      sv: {
+        name: "JSON till Kotlin-dataklasser",
+        description:
+          "Generera Kotlin-dataklasser för kotlinx.serialization från ett JSON-objekt eller en array. Härled fält som kan vara null, koppla nycklar med @SerialName och ladda ner en .kt-fil.",
+      },
+      th: {
+        name: "แปลง JSON เป็น Kotlin Data Class",
+        description:
+          "สร้าง Kotlin data class สำหรับ kotlinx.serialization จากออบเจ็กต์หรืออาร์เรย์ JSON อนุมานฟิลด์ที่รับค่า null จับคู่คีย์ด้วย @SerialName และดาวน์โหลดไฟล์ .kt",
+      },
+      tr: {
+        name: "JSON’dan Kotlin Veri Sınıfına",
+        description:
+          "JSON nesnesinden veya dizisinden kotlinx.serialization için Kotlin veri sınıfları oluşturun; null alabilen alanları belirleyin, anahtarları eşleyin ve .kt dosyasını indirin.",
+      },
+      vi: {
+        name: "JSON sang lớp dữ liệu Kotlin",
+        description:
+          "Tạo lớp dữ liệu Kotlin cho kotlinx.serialization từ đối tượng hoặc mảng JSON. Suy luận trường có thể null, ánh xạ khóa bằng @SerialName và tải tệp .kt.",
+      },
+      "zh-CN": {
+        name: "JSON 转 Kotlin 数据类",
+        description:
+          "从 JSON 对象或数组生成适用于 kotlinx.serialization 的 Kotlin 数据类。推断可空字段，使用 @SerialName 映射键并下载 .kt 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 Kotlin 資料類別",
+        description:
+          "從 JSON 物件或陣列產生適用於 kotlinx.serialization 的 Kotlin 資料類別。推斷可為 null 的欄位，使用 @SerialName 對應鍵並下載 .kt 檔案。",
+      },
+    },
+    relatedTools: [
+      "json-to-java",
+      "json-to-typescript-zod",
+      "json-to-csharp",
+      "json-schema-generator",
+    ],
+  },
+  {
     slug: "json-to-markdown-table-converter",
     category: "json",
     secondaryCategories: ["text"],
@@ -247662,6 +247799,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "json-to-csharp",
       "json-to-typescript-zod",
       "json-to-go-struct",
+      "json-schema-generator",
+    ],
+  },
+  "json-to-kotlin": {
+    slug: "json-to-kotlin",
+    category: "json",
+    icon: "braces",
+    tags: [
+      "JSON to Kotlin",
+      "Kotlin data class",
+      "kotlinx.serialization",
+      "SerialName",
+      "Android",
+      "API response",
+      "Kotlin model generator",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل JSON إلى فئة بيانات Kotlin",
+        description:
+          "أنشئ فئات بيانات Kotlin لمكتبة kotlinx.serialization من كائن أو مصفوفة JSON، مع استنتاج الحقول القابلة للقيمة null وتنزيل ملف ⁦.kt⁩.",
+      },
+      de: {
+        name: "JSON in Kotlin Data Classes",
+        description:
+          "Erzeuge Kotlin-Data-Classes für kotlinx.serialization aus einem JSON-Objekt oder Array. Nullable Felder ableiten, Schlüssel mit @SerialName zuordnen und eine .kt-Datei herunterladen.",
+      },
+      en: {
+        name: "JSON to Kotlin Data Class",
+        description:
+          "Generate Kotlin data classes for kotlinx.serialization from a JSON object or array. Infer nullable fields, map keys with @SerialName and download a .kt file.",
+      },
+      es: {
+        name: "JSON a clases de datos Kotlin",
+        description:
+          "Genera clases de datos Kotlin para kotlinx.serialization a partir de un objeto o matriz JSON. Deduce los campos que admiten null, asigna claves con @SerialName y descarga un archivo .kt.",
+      },
+      fr: {
+        name: "JSON vers classes de données Kotlin",
+        description:
+          "Générez des classes de données Kotlin pour kotlinx.serialization à partir d’un objet ou tableau JSON. Déduisez les champs nullables, associez les clés avec @SerialName et téléchargez un fichier .kt.",
+      },
+      he: {
+        name: "JSON למחלקת נתונים ב-Kotlin",
+        description:
+          "יצירת מחלקות נתונים של Kotlin עבור kotlinx.serialization מתוך אובייקט או מערך JSON, כולל שדות הניתנים ל-null, מיפוי מפתחות והורדת קובץ ⁦.kt⁩.",
+      },
+      hi: {
+        name: "JSON से Kotlin डेटा क्लास",
+        description:
+          "JSON ऑब्जेक्ट या ऐरे से kotlinx.serialization के लिए Kotlin डेटा क्लास बनाएँ। nullable फ़ील्ड पहचानें, कुंजियाँ मैप करें और .kt फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "JSON ke Data Class Kotlin",
+        description:
+          "Buat data class Kotlin untuk kotlinx.serialization dari objek atau array JSON. Simpulkan field yang dapat bernilai null, petakan kunci dengan @SerialName, dan unduh file .kt.",
+      },
+      it: {
+        name: "Da JSON a data class Kotlin",
+        description:
+          "Genera data class Kotlin per kotlinx.serialization da un oggetto o array JSON. Deduce i campi nullable, associa le chiavi con @SerialName e scarica un file .kt.",
+      },
+      ja: {
+        name: "JSONからKotlinデータクラスへ",
+        description:
+          "JSONオブジェクトまたは配列からkotlinx.serialization用のKotlinデータクラスを生成します。null許容フィールドを推定し、@SerialNameでキーを対応付けて.ktファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "JSON을 Kotlin 데이터 클래스로 변환",
+        description:
+          "JSON 객체나 배열에서 kotlinx.serialization용 Kotlin 데이터 클래스를 생성합니다. null 허용 필드를 추론하고 @SerialName으로 키를 매핑하며 .kt 파일을 다운로드합니다.",
+      },
+      ms: {
+        name: "JSON kepada Kelas Data Kotlin",
+        description:
+          "Jana kelas data Kotlin untuk kotlinx.serialization daripada objek atau tatasusunan JSON. Tentukan medan yang boleh bernilai null, petakan kunci dengan @SerialName dan muat turun fail .kt.",
+      },
+      nl: {
+        name: "JSON naar Kotlin-dataklassen",
+        description:
+          "Genereer Kotlin-dataklassen voor kotlinx.serialization uit een JSON-object of array. Leid nullable velden af, koppel sleutels met @SerialName en download een .kt-bestand.",
+      },
+      no: {
+        name: "JSON til Kotlin-dataklasser",
+        description:
+          "Generer Kotlin-dataklasser for kotlinx.serialization fra et JSON-objekt eller en array. Utled felter som kan være null, tilordne nøkler med @SerialName og last ned en .kt-fil.",
+      },
+      pl: {
+        name: "JSON na klasy danych Kotlin",
+        description:
+          "Generuj klasy danych Kotlin dla kotlinx.serialization z obiektu lub tablicy JSON. Określaj pola dopuszczające null, mapuj klucze i pobierz plik .kt.",
+      },
+      pt: {
+        name: "JSON para classes de dados Kotlin",
+        description:
+          "Gere classes de dados Kotlin para kotlinx.serialization a partir de um objeto ou array JSON. Infira campos anuláveis, associe chaves com @SerialName e baixe um arquivo .kt.",
+      },
+      ru: {
+        name: "JSON в класс данных Kotlin",
+        description:
+          "Создавайте классы данных Kotlin для kotlinx.serialization из объекта или массива JSON: определяйте nullable-поля, сопоставляйте ключи и скачивайте файл .kt.",
+      },
+      sv: {
+        name: "JSON till Kotlin-dataklasser",
+        description:
+          "Generera Kotlin-dataklasser för kotlinx.serialization från ett JSON-objekt eller en array. Härled fält som kan vara null, koppla nycklar med @SerialName och ladda ner en .kt-fil.",
+      },
+      th: {
+        name: "แปลง JSON เป็น Kotlin Data Class",
+        description:
+          "สร้าง Kotlin data class สำหรับ kotlinx.serialization จากออบเจ็กต์หรืออาร์เรย์ JSON อนุมานฟิลด์ที่รับค่า null จับคู่คีย์ด้วย @SerialName และดาวน์โหลดไฟล์ .kt",
+      },
+      tr: {
+        name: "JSON’dan Kotlin Veri Sınıfına",
+        description:
+          "JSON nesnesinden veya dizisinden kotlinx.serialization için Kotlin veri sınıfları oluşturun; null alabilen alanları belirleyin, anahtarları eşleyin ve .kt dosyasını indirin.",
+      },
+      vi: {
+        name: "JSON sang lớp dữ liệu Kotlin",
+        description:
+          "Tạo lớp dữ liệu Kotlin cho kotlinx.serialization từ đối tượng hoặc mảng JSON. Suy luận trường có thể null, ánh xạ khóa bằng @SerialName và tải tệp .kt.",
+      },
+      "zh-CN": {
+        name: "JSON 转 Kotlin 数据类",
+        description:
+          "从 JSON 对象或数组生成适用于 kotlinx.serialization 的 Kotlin 数据类。推断可空字段，使用 @SerialName 映射键并下载 .kt 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 Kotlin 資料類別",
+        description:
+          "從 JSON 物件或陣列產生適用於 kotlinx.serialization 的 Kotlin 資料類別。推斷可為 null 的欄位，使用 @SerialName 對應鍵並下載 .kt 檔案。",
+      },
+    },
+    relatedTools: [
+      "json-to-java",
+      "json-to-typescript-zod",
+      "json-to-csharp",
       "json-schema-generator",
     ],
   },

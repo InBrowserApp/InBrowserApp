@@ -1,0 +1,4 @@
+{
+  "name": "JSON से Kotlin डेटा क्लास",
+  "description": "JSON ऑब्जेक्ट या ऐरे से kotlinx.serialization के लिए Kotlin डेटा क्लास बनाएँ। nullable फ़ील्ड पहचानें, कुंजियाँ मैप करें और .kt फ़ाइल डाउनलोड करें।"
+}

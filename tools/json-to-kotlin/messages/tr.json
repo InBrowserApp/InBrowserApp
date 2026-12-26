@@ -1,0 +1,20 @@
+{
+  "input": "JSON girdisi",
+  "paste": "Bir JSON nesnesi veya dizisi yapıştırın",
+  "sample": "Örneği kullan",
+  "clear": "Temizle",
+  "open": "JSON aç",
+  "output": "Kotlin kodu",
+  "name": "Kök tür adı",
+  "copy": "Kodu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "download": ".kt indir",
+  "empty": "Kotlin sınıfları oluşturmak için JSON yapıştırın veya örneği yükleyin.",
+  "invalid": "JSON sözdizimini kontrol edin ve yinelenen anahtarları kaldırın.",
+  "root": "Bir JSON nesnesi veya dizisi kullanın.",
+  "badName": "A–Z ile başlayan, ayrılmış olmayan bir ad kullanın. En fazla 64 ASCII harfi, rakam veya alt çizgi girin.",
+  "limit": "Daha küçük bir örnek kullanın. Sınırlar: 1 MiB, 32 seviye, sınıf başına 100 alan ve 200 sınıf.",
+  "read": "Dosya okunamadı. Başka bir JSON dosyası deneyin.",
+  "unknown": "JsonElement olarak işaretlenen alanları inceleyin. Örnek, daha belirli bir türü güvenle belirlemek için yeterli değil."
+}

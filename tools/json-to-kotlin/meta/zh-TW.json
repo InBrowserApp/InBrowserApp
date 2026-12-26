@@ -1,0 +1,4 @@
+{
+  "name": "JSON 轉 Kotlin 資料類別",
+  "description": "從 JSON 物件或陣列產生適用於 kotlinx.serialization 的 Kotlin 資料類別。推斷可為 null 的欄位，使用 @SerialName 對應鍵並下載 .kt 檔案。"
+}

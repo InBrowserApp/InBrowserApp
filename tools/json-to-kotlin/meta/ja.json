@@ -1,0 +1,4 @@
+{
+  "name": "JSONからKotlinデータクラスへ",
+  "description": "JSONオブジェクトまたは配列からkotlinx.serialization用のKotlinデータクラスを生成します。null許容フィールドを推定し、@SerialNameでキーを対応付けて.ktファイルをダウンロードできます。"
+}
