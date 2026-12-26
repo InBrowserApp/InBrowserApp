@@ -73,3 +73,15 @@ it("handles carrier-specific dialing prefixes without accepting a second trunk z
   )
   expect(checkPhone("00214402079460958", "BR").error).toBe("long")
 })
+
+it("recognizes alternate access codes and national carrier selection", () => {
+  expect(checkPhone("001 44 20 7946 0958", "HK").result?.e164).toBe(
+    "+442079460958"
+  )
+  expect(checkPhone("0018 44 20 7946 0958", "AU").result?.e164).toBe(
+    "+442079460958"
+  )
+  expect(checkPhone("0 21 11 96123 4567", "BR").result?.e164).toBe(
+    "+5511961234567"
+  )
+})

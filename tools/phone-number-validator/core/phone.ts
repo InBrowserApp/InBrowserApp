@@ -1,4 +1,5 @@
 import {
+  Metadata,
   parseDigits,
   parsePhoneNumberWithError,
   validatePhoneNumberLength,
@@ -12,6 +13,22 @@ const errors = {
   TOO_LONG: "long",
   INVALID_LENGTH: "length",
 } as const
+
+// A region can support several international access codes, including
+// carrier-specific ones. Formatting the number would return only one.
+function matchesIDD(
+  digits: string,
+  international: string,
+  region: CountryCode
+) {
+  if (!digits.endsWith(international)) return false
+  const metadata = new Metadata()
+  metadata.selectNumberingPlan(region)
+  const prefix = digits.slice(0, -international.length)
+  return new RegExp("^(?:" + metadata.numberingPlan!.IDDPrefix() + ")$").test(
+    prefix
+  )
+}
 
 export function checkPhone(value: string, region?: CountryCode) {
   const text = value.trim()
@@ -43,18 +60,11 @@ export function checkPhone(value: string, region?: CountryCode) {
     if (!region || base.startsWith("+")) return { error: "long" } as const
     const domestic =
       digits === phone.nationalNumber ||
-      (national && digits === parseDigits(national))
-    if (!domestic) {
-      // Some regions have carrier-specific access codes and no single
-      // preferred IDD format. Preserve the complete international suffix.
-      const dialed = phone.format("IDD", { fromCountry: region })
-      if (
-        dialed
-          ? digits !== parseDigits(dialed)
-          : !digits.endsWith(international)
-      )
-        return { error: "long" } as const
-    }
+      (national && digits === parseDigits(national)) ||
+      (phone.carrierCode &&
+        digits.endsWith(phone.carrierCode + phone.nationalNumber))
+    if (!domestic && !matchesIDD(digits, international, region))
+      return { error: "long" } as const
   }
   const ext = extension?.[1]
   return {
