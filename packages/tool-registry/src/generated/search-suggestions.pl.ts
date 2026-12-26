@@ -1218,6 +1218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crop-pdf",
   },
   {
+    category: "math",
+    name: "Kalkulator kanwy do haftu krzyżykowego",
+    slug: "cross-stitch-fabric-calculator",
+  },
+  {
     category: "image",
     name: "Kreator wzorów haftu krzyżykowego",
     slug: "cross-stitch-pattern-maker",

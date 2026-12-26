@@ -1218,6 +1218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crop-pdf",
   },
   {
+    category: "math",
+    name: "Calculateur de toile pour point de croix",
+    slug: "cross-stitch-fabric-calculator",
+  },
+  {
     category: "image",
     name: "Générateur de grilles de point de croix",
     slug: "cross-stitch-pattern-maker",

@@ -1218,6 +1218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crop-pdf",
   },
   {
+    category: "math",
+    name: "Beregn stoffmengde til korssting",
+    slug: "cross-stitch-fabric-calculator",
+  },
+  {
     category: "image",
     name: "Lag mønstre til korssting",
     slug: "cross-stitch-pattern-maker",

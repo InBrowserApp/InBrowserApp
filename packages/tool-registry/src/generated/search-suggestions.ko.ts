@@ -1218,6 +1218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crop-pdf",
   },
   {
+    category: "math",
+    name: "십자수 원단 크기 계산기",
+    slug: "cross-stitch-fabric-calculator",
+  },
+  {
     category: "image",
     name: "십자수 도안 만들기",
     slug: "cross-stitch-pattern-maker",

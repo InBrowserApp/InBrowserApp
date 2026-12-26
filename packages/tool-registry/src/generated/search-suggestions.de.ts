@@ -1218,6 +1218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crop-pdf",
   },
   {
+    category: "math",
+    name: "Stoffrechner für Kreuzstich",
+    slug: "cross-stitch-fabric-calculator",
+  },
+  {
     category: "image",
     name: "Kreuzstichmuster erstellen",
     slug: "cross-stitch-pattern-maker",

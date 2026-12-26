@@ -1218,6 +1218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crop-pdf",
   },
   {
+    category: "math",
+    name: "Калькулятор канвы для вышивки крестом",
+    slug: "cross-stitch-fabric-calculator",
+  },
+  {
     category: "image",
     name: "Редактор схем вышивки крестом",
     slug: "cross-stitch-pattern-maker",

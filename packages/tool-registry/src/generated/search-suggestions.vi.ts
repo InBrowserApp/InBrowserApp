@@ -1218,6 +1218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crop-pdf",
   },
   {
+    category: "math",
+    name: "Tính kích thước vải thêu chữ thập",
+    slug: "cross-stitch-fabric-calculator",
+  },
+  {
     category: "image",
     name: "Công cụ tạo mẫu thêu chữ thập",
     slug: "cross-stitch-pattern-maker",

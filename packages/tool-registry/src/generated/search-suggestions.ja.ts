@@ -1218,6 +1218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crop-pdf",
   },
   {
+    category: "math",
+    name: "クロスステッチの布サイズ計算機",
+    slug: "cross-stitch-fabric-calculator",
+  },
+  {
     category: "image",
     name: "クロスステッチ図案メーカー",
     slug: "cross-stitch-pattern-maker",

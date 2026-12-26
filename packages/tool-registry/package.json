@@ -250,6 +250,7 @@
     "@tool/cron-expression-generator": "workspace:*",
     "@tool/cron-expression-parser": "workspace:*",
     "@tool/crop-pdf": "workspace:*",
+    "@tool/cross-stitch-fabric-calculator": "workspace:*",
     "@tool/cross-stitch-pattern-maker": "workspace:*",
     "@tool/crosswind-calculator": "workspace:*",
     "@tool/crossword-maker": "workspace:*",

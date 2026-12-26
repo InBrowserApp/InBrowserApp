@@ -1218,6 +1218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crop-pdf",
   },
   {
+    category: "math",
+    name: "Kalkulator Ukuran Kain Kristik",
+    slug: "cross-stitch-fabric-calculator",
+  },
+  {
     category: "image",
     name: "Pembuat Pola Tusuk Silang (Kristik)",
     slug: "cross-stitch-pattern-maker",

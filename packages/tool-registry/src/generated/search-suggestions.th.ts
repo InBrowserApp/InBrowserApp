@@ -1218,6 +1218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crop-pdf",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณขนาดผ้าปักครอสติช",
+    slug: "cross-stitch-fabric-calculator",
+  },
+  {
     category: "image",
     name: "เครื่องมือออกแบบลายปักครอสติช",
     slug: "cross-stitch-pattern-maker",

@@ -22358,6 +22358,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cross-stitch-fabric-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "de",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "en",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "es",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "he",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "id",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "it",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "no",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "th",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cross-stitch-fabric-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cross-stitch-pattern-maker",
     language: "ar",
   },
