@@ -43,6 +43,21 @@ test("reads localized currency amounts and avoids rounding tiny rates to zero", 
   )
 })
 
+test("accepts space-grouped examples without ignoring malformed groups", () => {
+  for (const lang of ["fr", "no", "pl", "ru", "sv"]) {
+    expect(
+      calculate(
+        { ...example, cost: "60 000", start: "8 000", end: "12 000" },
+        false,
+        lang
+      ).result?.turnover
+    ).toBe("6×")
+    expect(
+      calculate({ ...example, cost: "60 00" }, false, lang).errors.cost
+    ).toBe("invalid")
+  }
+})
+
 test("distinguishes missing input, invalid amounts, zero average and no sales", () => {
   expect(calculate(initial, false, "en")).toEqual({ errors: {} })
   for (const cost of ["-1", "1e3", "2x", "1234567890123456"])
@@ -76,6 +91,9 @@ test("switches between independent balance and average inputs, copies results an
       target: { value },
     })
   click(m.example)
+  change(m.days, "")
+  screen.getByText(m.invalidDays)
+  change(m.days, "90")
   screen.getByText("6×")
   toggle()
   change(m.average, "5000")

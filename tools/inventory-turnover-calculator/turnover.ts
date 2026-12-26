@@ -21,13 +21,16 @@ type Field = keyof typeof initial
 
 export function calculate(input: typeof initial, known: boolean, lang: string) {
   const errors: Partial<Record<Field, "invalid" | "invalidDays" | "zero">> = {}
+  const group = new Intl.NumberFormat(lang)
+    .formatToParts(100000)
+    .find((part) => part.type === "group")!.value
   function read(key: Field) {
-    const text = input[key].trim()
-    if (!text) return
+    const text = input[key].replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
     const parsed = parseDecimalText(
-      text.replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
+      group.trim() ? text : text.replace(/[ \u00a0\u202f]/g, group),
       lang
     )
+    if (parsed.kind === "empty") return
     if (
       parsed.kind === "valid" &&
       !/e/i.test(parsed.value) &&

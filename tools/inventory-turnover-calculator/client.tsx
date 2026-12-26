@@ -119,7 +119,6 @@ export default function InventoryTurnoverCalculator({
           <h2 className="font-medium">{m.turnover}</h2>
           <ToolCopyButton
             className={action}
-            disabled={!ready || !result}
             key={copy}
             value={copy}
             copyLabel={m.copy}
@@ -155,7 +154,9 @@ export default function InventoryTurnoverCalculator({
               )}
             </>
           ) : (
-            <p className="text-sm text-muted-foreground">{m.empty}</p>
+            <p className="text-sm text-muted-foreground">
+              {input.days.trim() ? m.empty : m.invalidDays}
+            </p>
           )}
         </div>
       </section>
