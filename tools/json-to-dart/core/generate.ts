@@ -22,10 +22,10 @@ export function readSample(text: string) {
     const n = Number(token)
     if (
       !Number.isFinite(n) ||
-      (n === 0 && /[1-9]/.test(token.split(/[eE]/)[0]!)) ||
-      Math.abs(n) > Number.MAX_SAFE_INTEGER
+      (n === 0 && /[1-9]/.test(token.split(/[eE]/)[0]!))
     )
-      return "unsafe"
+      throw new SyntaxError()
+    if (Math.abs(n) > Number.MAX_SAFE_INTEGER) return "unsafe"
     return /[.eE]/.test(token) ? "num" : "int"
   })
 }
@@ -61,28 +61,35 @@ export function generate(
   const group = createFieldGrouper()
   let unknown = false
 
+  function fallback(): Codec {
+    unknown = true
+    return { type: "Object?", decode: (source) => source }
+  }
+
   function infer(values: Value[], hint: string, root = false): Codec {
     const known = values.filter((v) => v !== null)
+    if (!known.length) return fallback()
     const nullable = known.length < values.length
     const suffix = nullable ? "?" : ""
     const guard = (s: string) => (nullable ? s + " == null ? null : " : "")
-    if (known.length && known.every(Array.isArray)) {
+    if (known.every(Array.isArray)) {
       const item = infer(known.flat(), hint + "Item")
       const encodeItem = item.encode
       return {
         type: `List<${item.type}>${suffix}`,
         decode: (s) =>
-          `${guard(s)}(${s} as List<dynamic>).map((item) => ${item.decode("item")}).toList()`,
+          `(${s} as List<dynamic>${suffix})${suffix}.map((item) => ${item.decode("item")}).toList()`,
         encode: encodeItem
           ? (s) => `${s}${suffix}.map((item) => ${encodeItem("item")}).toList()`
           : undefined,
       }
     }
-    if (
-      known.length &&
-      known.every((v) => v instanceof Map) &&
-      known.some((v) => v.size)
-    ) {
+    if (known.every((v) => v instanceof Map)) {
+      if (known.every((v) => !v.size))
+        return {
+          type: mapType + suffix,
+          decode: (s) => s + " as " + mapType + suffix,
+        }
       const type = root ? name : unique(hint.slice(0, 100), models, "")
       model(known, type)
       return {
@@ -93,16 +100,13 @@ export function generate(
       }
     }
     let type: string
-    if (!known.length) type = "Object?"
-    else if (known.every((v) => v === "string")) type = "String" + suffix
+    if (known.every((v) => v === "string")) type = "String" + suffix
     else if (known.every((v) => v === "bool")) type = "bool" + suffix
     else if (known.every((v) => v === "int")) type = "int" + suffix
     else if (known.every((v) => v === "int" || v === "num"))
       type = "num" + suffix
-    else if (known.every((v) => v instanceof Map)) type = mapType + suffix
-    else type = "Object?"
-    if (type === "Object?") unknown = true
-    return { type, decode: (s) => (type === "Object?" ? s : s + " as " + type) }
+    else return fallback()
+    return { type, decode: (s) => s + " as " + type }
   }
 
   function model(records: Map<string, Value>[], type: string) {

@@ -11,7 +11,7 @@
   "failed": "Kopyalanamadı",
   "download": ".dart indir",
   "empty": "Dart sınıfları oluşturmak için JSON yapıştırın veya örneği yükleyin.",
-  "invalid": "JSON sözdizimini kontrol edin ve yinelenen anahtarları kaldırın.",
+  "invalid": "JSON sözdizimini kontrol edin, yinelenen anahtarları kaldırın ve double türünün sonlu aralığındaki sayıları kullanın.",
   "root": "Bir JSON nesnesi veya dizisi kullanın.",
   "badName": "A–Z ile başlayan, ayrılmış olmayan bir ad kullanın. En fazla 64 ASCII harfi, rakam veya alt çizgi girin.",
   "limit": "Daha küçük bir örnek kullanın. Sınırlar: 1 MiB, 32 seviye, sınıf başına 100 alan ve 200 sınıf.",

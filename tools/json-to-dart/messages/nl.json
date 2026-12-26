@@ -11,7 +11,7 @@
   "failed": "Kopiëren mislukt",
   "download": ".dart downloaden",
   "empty": "Plak JSON of laad het voorbeeld om Dart-klassen te genereren.",
-  "invalid": "Controleer de JSON-syntaxis en verwijder dubbele sleutels.",
+  "invalid": "Controleer de JSON-syntaxis, verwijder dubbele sleutels en gebruik getallen binnen het eindige bereik van double.",
   "root": "Gebruik een JSON-object of array.",
   "badName": "Gebruik een niet-gereserveerde naam die begint met A–Z. Maximaal 64 ASCII-letters, cijfers of underscores.",
   "limit": "Gebruik een kleiner voorbeeld. Limieten: 1 MiB, 32 niveaus, 100 velden per klasse en 200 klassen.",

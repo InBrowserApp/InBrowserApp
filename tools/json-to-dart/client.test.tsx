@@ -32,7 +32,7 @@ it("decodes and encodes nullable lists of nullable models", () => {
     '[{"users":[null,{"values":[1,2.5]}]},{"users":null}]'
   )
   expect(code).toContain("final List<UsersItem?>? users;")
-  expect(code).toContain('json["users"] == null ? null')
+  expect(code).toContain('(json["users"] as List<dynamic>?)?.map')
   expect(code).toContain("item == null ? null : UsersItem.fromJson")
   expect(code).toContain("users?.map((item) => item?.toJson()).toList()")
   expect(code).toContain("final List<num> values;")
@@ -65,7 +65,7 @@ it("avoids reserved identifiers, model collisions and Dart interpolation", () =>
 })
 it("keeps mixed, unknown and unsafe values general", () => {
   const { code, unknown } = output(
-    '{"x":[1,true],"a":[],"n":null,"huge":9223372036854776000,"tiny":1e-500,"empty":{},"decimal":1e2,"zero":0e300}'
+    '{"x":[1,true],"a":[],"n":null,"huge":9223372036854776000,"empty":{},"decimal":1e2,"zero":0e300}'
   )
   expect(unknown).toBe(true)
   for (const field of [
@@ -73,7 +73,6 @@ it("keeps mixed, unknown and unsafe values general", () => {
     "List<Object?> a",
     "Object? n",
     "Object? huge",
-    "Object? tiny",
     "Map<String, dynamic> empty",
     "num decimal",
     "num zero",
@@ -119,3 +118,12 @@ it("updates Dart filenames and removes stale code on errors", () => {
   screen.getByText(m.invalid)
   expect(screen.queryByRole("link")).toBeNull()
 })
+
+it.each(["1e400", "-1e-500"])(
+  "rejects out-of-range Dart numbers (%s) even in mixed lists",
+  (token) => {
+    expect(readSample('[true, {"price":' + token + "}]")).toEqual({
+      error: "invalid",
+    })
+  }
+)

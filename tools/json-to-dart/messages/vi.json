@@ -11,7 +11,7 @@
   "failed": "Sao chép thất bại",
   "download": "Tải .dart",
   "empty": "Dán JSON hoặc tải mẫu để tạo các lớp Dart.",
-  "invalid": "Kiểm tra cú pháp JSON và xóa khóa trùng.",
+  "invalid": "Kiểm tra cú pháp JSON, xóa khóa trùng và dùng số trong phạm vi hữu hạn của kiểu double.",
   "root": "Dùng đối tượng hoặc mảng JSON.",
   "badName": "Dùng tên không phải từ khóa dành riêng, bắt đầu bằng A–Z và tối đa 64 chữ cái ASCII, chữ số hoặc dấu gạch dưới.",
   "limit": "Hãy dùng mẫu nhỏ hơn. Giới hạn gồm 1 MiB, 32 cấp, 100 trường mỗi lớp và 200 lớp.",

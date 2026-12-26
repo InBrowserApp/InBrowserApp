@@ -11,7 +11,7 @@
   "failed": "複製失敗",
   "download": "下載 .dart",
   "empty": "貼上 JSON 或載入範例以產生 Dart 類別。",
-  "invalid": "請檢查 JSON 語法並移除重複鍵。",
+  "invalid": "請檢查 JSON 語法、移除重複鍵，並使用有限 double 範圍內的數字。",
   "root": "請使用 JSON 物件或陣列。",
   "badName": "使用以 A–Z 開頭的非保留名稱，最多 64 個 ASCII 字母、數字或底線。",
   "limit": "請使用較小的範例。限制包括 1 MiB、32 層、每個類別 100 個欄位及 200 個類別。",

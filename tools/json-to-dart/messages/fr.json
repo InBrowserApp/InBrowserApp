@@ -11,7 +11,7 @@
   "failed": "Échec de la copie",
   "download": "Télécharger .dart",
   "empty": "Collez du JSON ou chargez l’exemple pour générer des classes Dart.",
-  "invalid": "Vérifiez la syntaxe JSON et supprimez les clés en double.",
+  "invalid": "Vérifiez la syntaxe JSON, supprimez les clés en double et utilisez des nombres dans la plage finie du type double.",
   "root": "Utilisez un objet ou tableau JSON.",
   "badName": "Utilisez un nom non réservé commençant par A–Z, avec au maximum 64 lettres ASCII, chiffres ou tirets bas.",
   "limit": "Utilisez un échantillon plus petit. Limites : 1 Mio, 32 niveaux, 100 champs par classe et 200 classes.",

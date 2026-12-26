@@ -11,7 +11,7 @@
   "failed": "Kopieringen misslyckades",
   "download": "Ladda ner .dart",
   "empty": "Klistra in JSON eller ladda exemplet för att generera Dart-klasser.",
-  "invalid": "Kontrollera JSON-syntaxen och ta bort dubbla nycklar.",
+  "invalid": "Kontrollera JSON-syntaxen, ta bort dubbla nycklar och använd tal inom det ändliga värdeområdet för double.",
   "root": "Använd ett JSON-objekt eller en array.",
   "badName": "Använd ett icke-reserverat namn som börjar med A–Z. Högst 64 ASCII-bokstäver, siffror eller understreck.",
   "limit": "Använd ett mindre exempel. Gränserna omfattar 1 MiB, 32 nivåer, 100 fält per klass och 200 klasser.",
