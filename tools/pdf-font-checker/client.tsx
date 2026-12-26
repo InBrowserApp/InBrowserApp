@@ -129,17 +129,19 @@ function List({ rows, lang, messages: m }: Props & { rows: Font[] }) {
           failedLabel={m.copyFailed}
         />
       </div>
-      <Input
-        type="search"
-        className="h-11"
-        aria-label={m.search}
-        placeholder={m.search}
-        value={query}
-        onChange={(e) => {
-          setQuery(e.target.value)
-          setShown(batchSize)
-        }}
-      />
+      {rows.length > 1 && (
+        <Input
+          type="search"
+          className="h-11"
+          aria-label={m.search}
+          placeholder={m.search}
+          value={query}
+          onChange={(e) => {
+            setQuery(e.target.value)
+            setShown(batchSize)
+          }}
+        />
+      )}
       <p className="text-sm text-muted-foreground">{m.note}</p>
       {matches.length === 0 && <p role="status">{m.none}</p>}
       <ul className="divide-y">

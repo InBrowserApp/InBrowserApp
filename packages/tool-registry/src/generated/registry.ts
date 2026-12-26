@@ -107253,7 +107253,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       de: {
         name: "PDF-Schriftarten prüfen",
         description:
-          "Prüfe, welche Schriftarten in einem PDF eingebettet sind. Finde nicht eingebettete Schriften nach Seite, prüfe Untergruppenpräfixe und das Vorhandensein einer ToUnicode-Tabelle und kopiere einen Bericht im Browser.",
+          "Finde nicht eingebettete Schriften und die zugehörigen PDF-Seiten. Prüfe Schriftteilmengen und ToUnicode-Tabellen und kopiere den Bericht direkt im Browser.",
       },
       en: {
         name: "PDF Font Checker",
@@ -270063,7 +270063,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       de: {
         name: "PDF-Schriftarten prüfen",
         description:
-          "Prüfe, welche Schriftarten in einem PDF eingebettet sind. Finde nicht eingebettete Schriften nach Seite, prüfe Untergruppenpräfixe und das Vorhandensein einer ToUnicode-Tabelle und kopiere einen Bericht im Browser.",
+          "Finde nicht eingebettete Schriften und die zugehörigen PDF-Seiten. Prüfe Schriftteilmengen und ToUnicode-Tabellen und kopiere den Bericht direkt im Browser.",
       },
       en: {
         name: "PDF Font Checker",

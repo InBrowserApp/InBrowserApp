@@ -3,8 +3,7 @@ import { act, cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import Client from "./client"
 import m from "./messages/en.json"
-import type { Font } from "./read"
-type Reply = Font[] | "failed"
+import type { Font, Reply } from "./read"
 
 class TestWorker {
   static latest: TestWorker
@@ -73,6 +72,10 @@ test("shows missing fonts, filters by name and copies beyond visible rows", asyn
   expect(screen.getAllByRole("listitem")).toHaveLength(1)
   fireEvent.change(input, { target: { value: "xyz" } })
   screen.getByText(m.none)
+  pick()
+  TestWorker.latest.respond([font])
+  expect(screen.queryByRole("searchbox")).toBeNull()
+  screen.getByRole("button", { name: m.copy })
 })
 test("cancels, replaces files and recovers from read failures", () => {
   const pick = setup()

@@ -3,7 +3,7 @@
   "changeFile": "更换 PDF",
   "dropHint": "或将 PDF 拖放到此处",
   "privacy": "PDF 不会离开此设备。",
-  "hint": "最大 32 MiB。检查页面资源，包括嵌套的 PDF 表单 XObject。",
+  "hint": "最大 32 MiB。检查页面资源，包括嵌套的 PDF Form XObject。",
   "busy": "正在检查字体…",
   "cancel": "取消",
   "limit": "请尝试页数或资源更少的 PDF。",

@@ -3,7 +3,7 @@
   "changeFile": "更換 PDF",
   "dropHint": "或將 PDF 拖放至此處",
   "privacy": "PDF 不會離開這部裝置。",
-  "hint": "上限為 32 MiB。檢查頁面資源，包括巢狀 PDF 表單 XObject。",
+  "hint": "上限為 32 MiB。檢查頁面資源，包括巢狀 PDF Form XObject。",
   "busy": "正在檢查字型…",
   "cancel": "取消",
   "limit": "請試用頁數或資源較少的 PDF。",
