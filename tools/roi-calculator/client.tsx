@@ -37,10 +37,14 @@ export default function RoiCalculator({
   }, [])
   const { errors, result } = calculate(inputs, lang)
   const copy = result
-    ? [
-        m.roi + ": " + result.roi,
-        ...details.map((k) => m[k] + ": " + result[k]),
-      ].join("\n")
+    ? (["roi", ...details] as const)
+        .map((key) => {
+          const value = result[key]
+          const text =
+            lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value
+          return m[key] + ": " + text
+        })
+        .join("\n")
     : ""
   return (
     <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere] md:grid-cols-2">

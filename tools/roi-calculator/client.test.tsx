@@ -95,3 +95,21 @@ test("calculates with amounts entered before hydration", () => {
   fireEvent.change(screen.getByLabelText(m.final), { target: { value: "175" } })
   screen.getByText("40%")
 })
+
+test.each(["ar", "he"])(
+  "keeps the approximation sign and losses with copied values in %s",
+  (lang) => {
+    const writeText = vi.fn()
+    vi.stubGlobal("navigator", { clipboard: { writeText } })
+    render(<Client lang={lang} messages={m} />)
+    fireEvent.click(screen.getByText(m.example))
+    fireEvent.click(screen.getByText(m.copy))
+    expect(writeText).toHaveBeenCalledWith(expect.stringContaining("\u2066≈ "))
+    fireEvent.change(screen.getByLabelText(m.final), { target: { value: "0" } })
+    fireEvent.click(screen.getByText(m.copy))
+    const loss = (-9700).toLocaleString(lang, { minimumFractionDigits: 2 })
+    expect(writeText).toHaveBeenLastCalledWith(
+      expect.stringContaining("\u2066" + loss + "\u2069")
+    )
+  }
+)
