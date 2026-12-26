@@ -3073,6 +3073,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "json-to-csv-converter",
   },
   {
+    category: "json",
+    name: "Generatore di modelli Dart da JSON",
+    slug: "json-to-dart",
+  },
+  {
     category: "spreadsheet",
     name: "Convertitore da JSON a Excel",
     slug: "json-to-excel-converter",

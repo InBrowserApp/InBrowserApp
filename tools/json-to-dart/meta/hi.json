@@ -1,0 +1,4 @@
+{
+  "name": "JSON से Dart मॉडल जनरेटर",
+  "description": "JSON ऑब्जेक्ट या ऐरे से Flutter के लिए null-safe Dart क्लास बनाएँ। fromJson और toJson मेथड बनाएँ, कोड कॉपी करें या .dart फ़ाइल डाउनलोड करें।"
+}

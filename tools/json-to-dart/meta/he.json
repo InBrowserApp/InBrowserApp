@@ -1,0 +1,4 @@
+{
+  "name": "מחולל מודלי Dart מ-JSON",
+  "description": "המרת אובייקט או מערך JSON למחלקות Dart בטוחות לשימוש ב-null עבור Flutter. יצירת המתודות fromJson ו-toJson, העתקת הקוד או הורדת קובץ ‎.dart."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "JSON을 Dart 모델로 변환",
+  "description": "JSON 객체나 배열을 Flutter용 null 안전 Dart 클래스로 변환합니다. fromJson과 toJson 메서드를 생성하고 코드를 복사하거나 .dart 파일을 다운로드하세요."
+}

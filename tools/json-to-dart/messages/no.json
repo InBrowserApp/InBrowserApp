@@ -1,0 +1,20 @@
+{
+  "input": "JSON-inndata",
+  "paste": "Lim inn et JSON-objekt eller en array",
+  "sample": "Bruk eksempel",
+  "clear": "Tøm",
+  "open": "Åpne JSON",
+  "output": "Dart-kode",
+  "name": "Navn på rottype",
+  "copy": "Kopier kode",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "download": "Last ned .dart",
+  "empty": "Lim inn JSON eller last eksemplet for å generere Dart-klasser.",
+  "invalid": "Kontroller JSON-syntaksen og fjern dupliserte nøkler.",
+  "root": "Bruk et JSON-objekt eller en array.",
+  "badName": "Bruk et ikke-reservert navn som starter med A–Z. Høyst 64 ASCII-bokstaver, sifre eller understreker.",
+  "limit": "Bruk et mindre eksempel. Grensene omfatter 1 MiB, 32 nivåer, 100 felt per klasse og 200 klasser.",
+  "read": "Kunne ikke lese filen. Prøv en annen JSON-fil.",
+  "unknown": "Kontroller de utledede typene. Noen verdier er tvetydige eller kan miste numerisk presisjon."
+}

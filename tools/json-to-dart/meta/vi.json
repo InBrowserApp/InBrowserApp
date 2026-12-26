@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tạo model Dart từ JSON",
+  "description": "Chuyển đối tượng hoặc mảng JSON thành các lớp Dart an toàn null cho Flutter. Tạo phương thức fromJson và toJson, sao chép mã hoặc tải tệp .dart."
+}

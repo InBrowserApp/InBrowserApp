@@ -1,0 +1,4 @@
+{
+  "name": "مولّد نماذج Dart من JSON",
+  "description": "حوّل كائن JSON أو مصفوفة إلى أصناف Dart آمنة من null لتطبيقات Flutter. أنشئ دالتي fromJson وtoJson، وانسخ الكود أو نزّل ملف .dart."
+}

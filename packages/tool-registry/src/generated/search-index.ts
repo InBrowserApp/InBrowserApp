@@ -79751,6 +79751,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "json-to-dart",
+    category: "json",
+    icon: "braces",
+    tags: [
+      "JSON to Dart",
+      "Flutter",
+      "Dart model",
+      "fromJson",
+      "toJson",
+      "null safety",
+      "API response",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد نماذج Dart من JSON",
+        description:
+          "حوّل كائن JSON أو مصفوفة إلى أصناف Dart آمنة من null لتطبيقات Flutter. أنشئ دالتي fromJson وtoJson، وانسخ الكود أو نزّل ملف .dart.",
+      },
+      de: {
+        name: "JSON-zu-Dart-Modellgenerator",
+        description:
+          "Erzeuge aus einem JSON-Objekt oder Array nullsichere Dart-Klassen für Flutter. Generiere fromJson- und toJson-Methoden, kopiere den Code oder lade eine .dart-Datei herunter.",
+      },
+      en: {
+        name: "JSON to Dart Model Generator",
+        description:
+          "Turn a JSON object or array into null-safe Dart classes for Flutter. Generate fromJson and toJson methods, copy the code or download a .dart file.",
+      },
+      es: {
+        name: "Generador de modelos Dart desde JSON",
+        description:
+          "Convierte un objeto o matriz JSON en clases Dart con seguridad nula para Flutter. Genera métodos fromJson y toJson, copia el código o descarga un archivo .dart.",
+      },
+      fr: {
+        name: "Générateur de modèles Dart à partir de JSON",
+        description:
+          "Transformez un objet ou tableau JSON en classes Dart null-safe pour Flutter. Générez les méthodes fromJson et toJson, copiez le code ou téléchargez un fichier .dart.",
+      },
+      he: {
+        name: "מחולל מודלי Dart מ-JSON",
+        description:
+          "המרת אובייקט או מערך JSON למחלקות Dart בטוחות לשימוש ב-null עבור Flutter. יצירת המתודות fromJson ו-toJson, העתקת הקוד או הורדת קובץ ‎.dart.",
+      },
+      hi: {
+        name: "JSON से Dart मॉडल जनरेटर",
+        description:
+          "JSON ऑब्जेक्ट या ऐरे से Flutter के लिए null-safe Dart क्लास बनाएँ। fromJson और toJson मेथड बनाएँ, कोड कॉपी करें या .dart फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Model Dart dari JSON",
+        description:
+          "Ubah objek atau array JSON menjadi kelas Dart null-safe untuk Flutter. Buat metode fromJson dan toJson, salin kode, atau unduh file .dart.",
+      },
+      it: {
+        name: "Generatore di modelli Dart da JSON",
+        description:
+          "Converti un oggetto o array JSON in classi Dart null-safe per Flutter. Genera i metodi fromJson e toJson, copia il codice o scarica un file .dart.",
+      },
+      ja: {
+        name: "JSONからDartモデルを生成",
+        description:
+          "JSONオブジェクトや配列からFlutter用のnull安全なDartクラスを生成します。fromJsonとtoJsonを含むコードをコピーするか、.dartファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "JSON을 Dart 모델로 변환",
+        description:
+          "JSON 객체나 배열을 Flutter용 null 안전 Dart 클래스로 변환합니다. fromJson과 toJson 메서드를 생성하고 코드를 복사하거나 .dart 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penjana Model Dart daripada JSON",
+        description:
+          "Tukarkan objek atau tatasusunan JSON kepada kelas Dart selamat null untuk Flutter. Jana kaedah fromJson dan toJson, salin kod atau muat turun fail .dart.",
+      },
+      nl: {
+        name: "JSON naar Dart-modelgenerator",
+        description:
+          "Zet een JSON-object of array om in null-veilige Dart-klassen voor Flutter. Genereer fromJson- en toJson-methoden, kopieer de code of download een .dart-bestand.",
+      },
+      no: {
+        name: "JSON til Dart-modellgenerator",
+        description:
+          "Gjør et JSON-objekt eller en array om til nullsikre Dart-klasser for Flutter. Generer fromJson- og toJson-metoder, kopier koden eller last ned en .dart-fil.",
+      },
+      pl: {
+        name: "Generator modeli Dart z JSON",
+        description:
+          "Zamień obiekt lub tablicę JSON na klasy Dart z obsługą null dla Fluttera. Wygeneruj metody fromJson i toJson, skopiuj kod lub pobierz plik .dart.",
+      },
+      pt: {
+        name: "Gerador de modelos Dart a partir de JSON",
+        description:
+          "Transforme um objeto ou array JSON em classes Dart com segurança nula para Flutter. Gere métodos fromJson e toJson, copie o código ou baixe um arquivo .dart.",
+      },
+      ru: {
+        name: "Генератор моделей Dart из JSON",
+        description:
+          "Преобразуйте объект или массив JSON в классы Dart с поддержкой null для Flutter. Создайте методы fromJson и toJson, скопируйте код или скачайте файл .dart.",
+      },
+      sv: {
+        name: "JSON till Dart-modellgenerator",
+        description:
+          "Omvandla ett JSON-objekt eller en array till nullsäkra Dart-klasser för Flutter. Generera metoderna fromJson och toJson, kopiera koden eller ladda ner en .dart-fil.",
+      },
+      th: {
+        name: "เครื่องมือสร้างโมเดล Dart จาก JSON",
+        description:
+          "แปลงออบเจ็กต์หรืออาร์เรย์ JSON เป็นคลาส Dart แบบ null-safe สำหรับ Flutter สร้างเมธอด fromJson และ toJson คัดลอกโค้ดหรือดาวน์โหลดไฟล์ .dart",
+      },
+      tr: {
+        name: "JSON’dan Dart Model Oluşturucu",
+        description:
+          "JSON nesnesini veya dizisini Flutter için null güvenli Dart sınıflarına dönüştürün. fromJson ve toJson metotları oluşturun, kodu kopyalayın veya .dart dosyasını indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo model Dart từ JSON",
+        description:
+          "Chuyển đối tượng hoặc mảng JSON thành các lớp Dart an toàn null cho Flutter. Tạo phương thức fromJson và toJson, sao chép mã hoặc tải tệp .dart.",
+      },
+      "zh-CN": {
+        name: "JSON 转 Dart 模型生成器",
+        description:
+          "将 JSON 对象或数组转换为适用于 Flutter 的空安全 Dart 类，生成 fromJson 和 toJson 方法，复制代码或下载 .dart 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 Dart 模型產生器",
+        description:
+          "將 JSON 物件或陣列轉換為適用於 Flutter 的空值安全 Dart 類別，產生 fromJson 和 toJson 方法，複製程式碼或下載 .dart 檔案。",
+      },
+    },
+  },
+  {
     slug: "json-to-excel-converter",
     category: "spreadsheet",
     secondaryCategories: ["json"],

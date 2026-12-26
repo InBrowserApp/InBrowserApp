@@ -1,0 +1,4 @@
+{
+  "name": "JSON 轉 Dart 模型產生器",
+  "description": "將 JSON 物件或陣列轉換為適用於 Flutter 的空值安全 Dart 類別，產生 fromJson 和 toJson 方法，複製程式碼或下載 .dart 檔案。"
+}

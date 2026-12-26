@@ -621,6 +621,7 @@
     "@tool/json-string-escape-unescape": "workspace:*",
     "@tool/json-to-csharp": "workspace:*",
     "@tool/json-to-csv-converter": "workspace:*",
+    "@tool/json-to-dart": "workspace:*",
     "@tool/json-to-excel-converter": "workspace:*",
     "@tool/json-to-go-struct": "workspace:*",
     "@tool/json-to-java": "workspace:*",

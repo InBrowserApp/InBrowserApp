@@ -1,0 +1,4 @@
+{
+  "name": "JSONからDartモデルを生成",
+  "description": "JSONオブジェクトや配列からFlutter用のnull安全なDartクラスを生成します。fromJsonとtoJsonを含むコードをコピーするか、.dartファイルをダウンロードできます。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "JSON’dan Dart Model Oluşturucu",
+  "description": "JSON nesnesini veya dizisini Flutter için null güvenli Dart sınıflarına dönüştürün. fromJson ve toJson metotları oluşturun, kodu kopyalayın veya .dart dosyasını indirin."
+}
