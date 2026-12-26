@@ -1,0 +1,4 @@
+{
+  "name": "تحويل JSON إلى فئة بيانات Kotlin",
+  "description": "أنشئ فئات بيانات Kotlin لمكتبة kotlinx.serialization من كائن أو مصفوفة JSON، مع استنتاج الحقول القابلة للقيمة null وتنزيل ملف \u2066.kt\u2069."
+}

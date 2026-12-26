@@ -1,0 +1,4 @@
+{
+  "name": "JSON למחלקת נתונים ב-Kotlin",
+  "description": "יצירת מחלקות נתונים של Kotlin עבור kotlinx.serialization מתוך אובייקט או מערך JSON, כולל שדות הניתנים ל-null, מיפוי מפתחות והורדת קובץ \u2066.kt\u2069."
+}

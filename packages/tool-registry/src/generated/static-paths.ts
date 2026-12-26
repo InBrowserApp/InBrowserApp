@@ -55202,6 +55202,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-to-kotlin",
+    language: "ar",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "de",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "en",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "es",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "fr",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "he",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "hi",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "id",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "it",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "ja",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "ko",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "ms",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "nl",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "no",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "pl",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "pt",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "ru",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "sv",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "th",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "tr",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "vi",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "zh-TW",
+  },
+  {
     slug: "json-to-markdown-table-converter",
     language: "ar",
   },

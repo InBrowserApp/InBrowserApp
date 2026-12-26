@@ -1,0 +1,4 @@
+{
+  "name": "JSON kepada Kelas Data Kotlin",
+  "description": "Jana kelas data Kotlin untuk kotlinx.serialization daripada objek atau tatasusunan JSON. Tentukan medan yang boleh bernilai null, petakan kunci dengan @SerialName dan muat turun fail .kt."
+}

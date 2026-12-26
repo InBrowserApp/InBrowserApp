@@ -1,0 +1,20 @@
+{
+  "input": "JSON-indata",
+  "paste": "Klistra in ett JSON-objekt eller en array",
+  "sample": "Använd exempel",
+  "clear": "Rensa",
+  "open": "Öppna JSON",
+  "output": "Kotlin-kod",
+  "name": "Rottypens namn",
+  "copy": "Kopiera kod",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "download": "Ladda ner .kt",
+  "empty": "Klistra in JSON eller ladda exemplet för att generera Kotlin-klasser.",
+  "invalid": "Kontrollera JSON-syntaxen och ta bort dubbla nycklar.",
+  "root": "Använd ett JSON-objekt eller en array.",
+  "badName": "Använd ett icke-reserverat namn som börjar med A–Z. Högst 64 ASCII-bokstäver, siffror eller understreck.",
+  "limit": "Använd ett mindre exempel. Gränserna omfattar 1 MiB, 32 nivåer, 100 fält per klass och 200 klasser.",
+  "read": "Filen kunde inte läsas. Prova en annan JSON-fil.",
+  "unknown": "Granska fält märkta JsonElement. Exemplet fastställer ingen säker specifik typ."
+}

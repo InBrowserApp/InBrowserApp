@@ -1,0 +1,4 @@
+{
+  "name": "JSON을 Kotlin 데이터 클래스로 변환",
+  "description": "JSON 객체나 배열에서 kotlinx.serialization용 Kotlin 데이터 클래스를 생성합니다. null 허용 필드를 추론하고 @SerialName으로 키를 매핑하며 .kt 파일을 다운로드합니다."
+}

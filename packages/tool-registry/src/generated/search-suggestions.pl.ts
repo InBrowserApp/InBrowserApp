@@ -3004,6 +3004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON na klasy danych Kotlin",
+    slug: "json-to-kotlin",
+  },
+  {
+    category: "json",
     name: "Konwerter JSON na tabelę Markdown",
     slug: "json-to-markdown-table-converter",
   },

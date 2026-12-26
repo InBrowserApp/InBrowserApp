@@ -1,0 +1,4 @@
+{
+  "name": "JSON sang lớp dữ liệu Kotlin",
+  "description": "Tạo lớp dữ liệu Kotlin cho kotlinx.serialization từ đối tượng hoặc mảng JSON. Suy luận trường có thể null, ánh xạ khóa bằng @SerialName và tải tệp .kt."
+}

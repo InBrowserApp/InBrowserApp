@@ -1,0 +1,20 @@
+{
+  "input": "Input JSON",
+  "paste": "Tampal objek atau tatasusunan JSON",
+  "sample": "Gunakan contoh",
+  "clear": "Kosongkan",
+  "open": "Buka JSON",
+  "output": "Kod Kotlin",
+  "name": "Nama jenis akar",
+  "copy": "Salin kod",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Muat turun .kt",
+  "empty": "Tampal JSON atau muatkan contoh untuk menjana kelas Kotlin.",
+  "invalid": "Semak sintaks JSON dan buang kunci pendua.",
+  "root": "Gunakan objek atau tatasusunan JSON.",
+  "badName": "Gunakan nama bukan terpelihara yang bermula dengan A–Z. Masukkan sehingga 64 huruf ASCII, digit atau garis bawah.",
+  "limit": "Gunakan contoh yang lebih kecil. Had termasuk 1 MiB, 32 aras, 100 medan bagi setiap kelas dan 200 kelas.",
+  "read": "Fail tidak dapat dibaca. Cuba fail JSON lain.",
+  "unknown": "Semak medan bertanda JsonElement. Sampel tidak menetapkan jenis khusus yang selamat."
+}
