@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de profit sur options",
+  "description": "Calculez le profit à l’échéance d’une position acheteuse ou vendeuse sur un call ou un put. Consultez le graphique, le seuil de rentabilité, le gain et la perte maximums."
+}

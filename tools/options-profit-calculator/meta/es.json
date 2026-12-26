@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de ganancias con opciones",
+  "description": "Calcula la ganancia al vencimiento de una posición compradora o vendedora en una opción call o put. Consulta el gráfico, el punto de equilibrio, la ganancia máxima y la pérdida máxima."
+}

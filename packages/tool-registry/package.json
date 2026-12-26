@@ -895,6 +895,7 @@
     "@tool/openapi-viewer": "workspace:*",
     "@tool/openpgp-signature-verifier": "workspace:*",
     "@tool/opml-editor": "workspace:*",
+    "@tool/options-profit-calculator": "workspace:*",
     "@tool/orbital-diagram-practice": "workspace:*",
     "@tool/org-chart-maker": "workspace:*",
     "@tool/osm-pbf-preview": "workspace:*",

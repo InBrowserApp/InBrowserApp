@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
+    category: "finance",
+    name: "Kalkulator zysku z opcji",
+    slug: "options-profit-calculator",
+  },
+  {
     category: "science",
     name: "Obsadzanie orbitali – ćwiczenia",
     slug: "orbital-diagram-practice",

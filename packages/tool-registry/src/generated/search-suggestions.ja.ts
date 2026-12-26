@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
+    category: "finance",
+    name: "オプション損益計算機",
+    slug: "options-profit-calculator",
+  },
+  {
     category: "science",
     name: "電子配置の練習（軌道図）",
     slug: "orbital-diagram-practice",

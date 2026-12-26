@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
+    category: "finance",
+    name: "Calculateur de profit sur options",
+    slug: "options-profit-calculator",
+  },
+  {
     category: "science",
     name: "Exercice de remplissage des cases quantiques",
     slug: "orbital-diagram-practice",

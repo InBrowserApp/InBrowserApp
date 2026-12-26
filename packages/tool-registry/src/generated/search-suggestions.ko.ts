@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
+    category: "finance",
+    name: "옵션 손익 계산기",
+    slug: "options-profit-calculator",
+  },
+  {
     category: "science",
     name: "오비탈 전자 배치 연습",
     slug: "orbital-diagram-practice",

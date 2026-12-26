@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
+    category: "finance",
+    name: "حاسبة أرباح الخيارات",
+    slug: "options-profit-calculator",
+  },
+  {
     category: "science",
     name: "تمارين ملء المدارات الذرية",
     slug: "orbital-diagram-practice",

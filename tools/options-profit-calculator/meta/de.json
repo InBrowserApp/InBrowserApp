@@ -1,0 +1,4 @@
+{
+  "name": "Gewinnrechner für Optionen",
+  "description": "Berechnen Sie Gewinn und Verlust von Calls und Puts bei Verfall. Prüfen Sie die Gewinnschwelle, den maximalen Gewinn und Verlust sowie das Auszahlungsdiagramm."
+}

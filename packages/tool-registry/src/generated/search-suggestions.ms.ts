@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
+    category: "finance",
+    name: "Kalkulator Untung Rugi Opsyen",
+    slug: "options-profit-calculator",
+  },
+  {
     category: "science",
     name: "Latihan Rajah Orbital",
     slug: "orbital-diagram-practice",
