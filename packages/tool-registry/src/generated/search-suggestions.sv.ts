@@ -6714,6 +6714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Regelkalkylator för vägg",
+    slug: "wall-stud-calculator",
+  },
+  {
+    category: "math",
     name: "Tapetkalkylator",
     slug: "wallpaper-calculator",
   },

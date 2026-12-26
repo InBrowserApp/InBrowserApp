@@ -1,0 +1,4 @@
+{
+  "name": "Ständerwerk-Rechner",
+  "description": "Berechne die Anzahl der Ständer für eine oder mehrere Wände aus Wandlänge und Achsabstand. Berücksichtige zusätzliche Endständer, Verschnitt und Kosten."
+}

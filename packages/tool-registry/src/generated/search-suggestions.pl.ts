@@ -6714,6 +6714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator słupków ściany",
+    slug: "wall-stud-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator tapet",
     slug: "wallpaper-calculator",
   },

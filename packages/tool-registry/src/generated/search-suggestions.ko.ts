@@ -6714,6 +6714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "벽 스터드 수량 계산기",
+    slug: "wall-stud-calculator",
+  },
+  {
+    category: "math",
     name: "벽지 계산기",
     slug: "wallpaper-calculator",
   },

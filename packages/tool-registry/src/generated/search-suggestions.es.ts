@@ -6714,6 +6714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora de montantes de pared",
+    slug: "wall-stud-calculator",
+  },
+  {
+    category: "math",
     name: "Calculadora de papel pintado",
     slug: "wallpaper-calculator",
   },

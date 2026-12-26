@@ -6714,6 +6714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Stud Dinding",
+    slug: "wall-stud-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Wallpaper",
     slug: "wallpaper-calculator",
   },

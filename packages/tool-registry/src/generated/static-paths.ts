@@ -123466,6 +123466,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "wall-stud-calculator",
+    language: "ar",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "de",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "en",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "es",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "fr",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "he",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "hi",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "id",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "it",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "ja",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "ko",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "ms",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "nl",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "no",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "pl",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "pt",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "ru",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "sv",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "th",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "tr",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "vi",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "wall-stud-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "wallpaper-calculator",
     language: "ar",
   },

@@ -6714,6 +6714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Duvar Dikmesi Hesaplayıcı",
+    slug: "wall-stud-calculator",
+  },
+  {
+    category: "math",
     name: "Duvar Kâğıdı Hesaplayıcı",
     slug: "wallpaper-calculator",
   },

@@ -6714,6 +6714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор стоек каркасной стены",
+    slug: "wall-stud-calculator",
+  },
+  {
+    category: "math",
     name: "Калькулятор обоев",
     slug: "wallpaper-calculator",
   },

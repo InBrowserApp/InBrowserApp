@@ -1349,6 +1349,7 @@
     "@tool/vpd-calculator": "workspace:*",
     "@tool/wacc-calculator": "workspace:*",
     "@tool/waist-to-height-ratio-calculator": "workspace:*",
+    "@tool/wall-stud-calculator": "workspace:*",
     "@tool/wallpaper-calculator": "workspace:*",
     "@tool/warc-viewer": "workspace:*",
     "@tool/water-boiling-point-calculator": "workspace:*",

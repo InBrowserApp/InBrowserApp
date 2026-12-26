@@ -6714,6 +6714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Wandstijlen berekenen",
+    slug: "wall-stud-calculator",
+  },
+  {
+    category: "math",
     name: "Behangcalculator",
     slug: "wallpaper-calculator",
   },
