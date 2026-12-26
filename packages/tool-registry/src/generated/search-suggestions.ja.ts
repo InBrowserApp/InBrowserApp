@@ -783,6 +783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "science",
+    name: "コンデンサコード計算機",
+    slug: "capacitor-code-calculator",
+  },
+  {
     category: "music",
     name: "ギターのカポ・コード変換",
     slug: "capo-chord-transposer",

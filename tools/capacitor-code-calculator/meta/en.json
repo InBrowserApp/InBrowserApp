@@ -1,0 +1,4 @@
+{
+  "name": "Capacitor Code Calculator",
+  "description": "Decode three-digit capacitor markings like 104 and 473J. See capacitance in pF, nF and µF, check tolerance limits or find the code for a known value."
+}

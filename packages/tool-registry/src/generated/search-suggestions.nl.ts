@@ -783,6 +783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "science",
+    name: "Condensatorcode berekenen",
+    slug: "capacitor-code-calculator",
+  },
+  {
     category: "music",
     name: "Akkoorden omrekenen met een capo",
     slug: "capo-chord-transposer",

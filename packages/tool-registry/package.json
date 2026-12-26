@@ -163,6 +163,7 @@
     "@tool/cake-pan-converter": "workspace:*",
     "@tool/calories-burned-calculator": "workspace:*",
     "@tool/camera": "workspace:*",
+    "@tool/capacitor-code-calculator": "workspace:*",
     "@tool/capo-chord-transposer": "workspace:*",
     "@tool/car-lease-calculator": "workspace:*",
     "@tool/case-converter": "workspace:*",

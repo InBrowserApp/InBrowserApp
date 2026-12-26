@@ -783,6 +783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "science",
+    name: "电容代码计算器",
+    slug: "capacitor-code-calculator",
+  },
+  {
     category: "music",
     name: "变调夹和弦换算",
     slug: "capo-chord-transposer",

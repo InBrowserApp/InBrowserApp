@@ -1,0 +1,16 @@
+{
+  "input": "Código ou valor do capacitor",
+  "hint": "Digite três dígitos, opcionalmente seguidos de J, K, M ou Z. Para buscar o código, inclua pF, nF ou µF.",
+  "examples": "Exemplos",
+  "clear": "Limpar",
+  "empty": "Experimente 104 para ler uma marcação ou 100 nF para encontrar seu código.",
+  "invalid": "Use três dígitos começando por 1–9, opcionalmente seguidos de J, K, M ou Z, ou um valor positivo com pF, nF ou µF.",
+  "inexact": "Nenhum código exato de três dígitos representa esse valor. Use no máximo dois dígitos significativos, de 0,1 pF a 990 µF.",
+  "code": "Código do capacitor",
+  "value": "Capacitância nominal",
+  "tolerance": "Tolerância",
+  "range": "Faixa de capacitância",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

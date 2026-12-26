@@ -783,6 +783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "science",
+    name: "Kalkulator Kod Kapasitor",
+    slug: "capacitor-code-calculator",
+  },
+  {
     category: "music",
     name: "Penukar Kord Gitar Mengikut Capo",
     slug: "capo-chord-transposer",

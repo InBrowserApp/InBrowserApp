@@ -1,0 +1,16 @@
+{
+  "input": "Condensatorcode of waarde",
+  "hint": "Voer drie cijfers in, eventueel gevolgd door J, K, M of Z. Vermeld pF, nF of µF om een code te zoeken.",
+  "examples": "Voorbeelden",
+  "clear": "Wissen",
+  "empty": "Probeer 104 om een markering te lezen of 100 nF om de code te vinden.",
+  "invalid": "Gebruik drie cijfers die beginnen met 1–9, eventueel gevolgd door J, K, M of Z, of een positieve waarde met pF, nF of µF.",
+  "inexact": "Geen exacte code van drie cijfers geeft deze waarde weer. Gebruik maximaal twee significante cijfers, van 0,1 pF tot 990 µF.",
+  "code": "Condensatorcode",
+  "value": "Nominale capaciteit",
+  "tolerance": "Tolerantie",
+  "range": "Capaciteitsbereik",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

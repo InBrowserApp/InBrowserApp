@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo codice condensatore",
+  "description": "Decodifica marcature a tre cifre come 104 e 473J. Visualizza la capacità in pF, nF e µF, controlla i limiti di tolleranza o trova il codice di un valore."
+}

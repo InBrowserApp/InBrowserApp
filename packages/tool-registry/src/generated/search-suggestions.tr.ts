@@ -783,6 +783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "science",
+    name: "Kondansatör Kodu Hesaplayıcı",
+    slug: "capacitor-code-calculator",
+  },
+  {
     category: "music",
     name: "Gitar Kaposu İçin Akor Dönüştürücü",
     slug: "capo-chord-transposer",

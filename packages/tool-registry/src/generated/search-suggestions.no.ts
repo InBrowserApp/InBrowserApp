@@ -783,6 +783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "science",
+    name: "Beregn kondensatorkode",
+    slug: "capacitor-code-calculator",
+  },
+  {
     category: "music",
     name: "Transponer gitarakkorder med capo",
     slug: "capo-chord-transposer",
