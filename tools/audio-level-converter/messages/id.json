@@ -1,0 +1,13 @@
+{
+  "edit": "Ubah nilai mana pun untuk mengonversi yang lain.",
+  "rms": "Tegangan RMS",
+  "peak": "Tegangan puncak",
+  "pp": "Tegangan puncak-ke-puncak",
+  "note": "Nilai puncak mengasumsikan gelombang sinus berpusat pada nol.",
+  "voltageError": "Masukkan tegangan lebih dari nol.",
+  "levelError": "Masukkan level desibel yang valid.",
+  "clear": "Hapus",
+  "copy": "Salin nilai",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

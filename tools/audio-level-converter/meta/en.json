@@ -1,0 +1,4 @@
+{
+  "name": "dBu, dBV and Volts Converter",
+  "description": "Convert audio line levels between dBu, dBV and RMS volts. Check peak and peak-to-peak voltages for a sine wave, with +4 dBu and −10 dBV examples."
+}

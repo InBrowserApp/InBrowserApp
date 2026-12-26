@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Конвертер dBu, dBV и вольт",
+    slug: "audio-level-converter",
+  },
+  {
+    category: "audio",
     name: "Нормализация громкости аудио",
     slug: "audio-loudness-normalizer",
   },

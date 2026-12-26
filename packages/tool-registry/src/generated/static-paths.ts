@@ -6626,6 +6626,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "audio-level-converter",
+    language: "ar",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "de",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "en",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "es",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "fr",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "he",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "hi",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "id",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "it",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "ja",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "ko",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "ms",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "nl",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "no",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "pl",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "pt",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "ru",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "sv",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "th",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "tr",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "vi",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "audio-level-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "audio-loudness-normalizer",
     language: "ar",
   },

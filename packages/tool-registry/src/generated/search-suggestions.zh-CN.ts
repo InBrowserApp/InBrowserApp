@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "dBu、dBV 与电压转换器",
+    slug: "audio-level-converter",
+  },
+  {
+    category: "audio",
     name: "音频响度标准化",
     slug: "audio-loudness-normalizer",
   },

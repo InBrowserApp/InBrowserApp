@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "dBu, dBV ve Volt Dönüştürücü",
+    slug: "audio-level-converter",
+  },
+  {
+    category: "audio",
     name: "Ses Yüksekliğini Normalleştirme",
     slug: "audio-loudness-normalizer",
   },

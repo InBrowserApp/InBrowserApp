@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter dBu, dBV i woltów",
+  "description": "Przeliczaj poziomy liniowe audio między dBu, dBV i napięciem RMS. Sprawdź napięcie szczytowe i międzyszczytowe sinusoidy na przykładach +4 dBu i −10 dBV."
+}

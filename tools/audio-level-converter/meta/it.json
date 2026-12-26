@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore dBu, dBV e volt",
+  "description": "Converti i livelli linea tra dBu, dBV e volt RMS. Verifica tensione di picco e picco-picco di una sinusoide, con esempi +4 dBu e −10 dBV."
+}

@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "dBu, dBV 및 전압 변환기",
+    slug: "audio-level-converter",
+  },
+  {
+    category: "audio",
     name: "오디오 라우드니스 정규화",
     slug: "audio-loudness-normalizer",
   },

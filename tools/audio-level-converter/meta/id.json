@@ -1,0 +1,4 @@
+{
+  "name": "Konverter dBu, dBV dan Volt",
+  "description": "Konversi level audio antara dBu, dBV dan volt RMS. Periksa tegangan puncak dan puncak-ke-puncak untuk gelombang sinus."
+}

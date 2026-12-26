@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Convertisseur dBu, dBV et volts",
+    slug: "audio-level-converter",
+  },
+  {
+    category: "audio",
     name: "Normalisation audio (LUFS)",
     slug: "audio-loudness-normalizer",
   },

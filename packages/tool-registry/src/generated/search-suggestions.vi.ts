@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Công cụ chuyển đổi dBu, dBV và vôn",
+    slug: "audio-level-converter",
+  },
+  {
+    category: "audio",
     name: "Chuẩn hóa âm lượng (LUFS)",
     slug: "audio-loudness-normalizer",
   },

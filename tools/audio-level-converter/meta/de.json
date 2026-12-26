@@ -1,0 +1,4 @@
+{
+  "name": "dBu, dBV und Volt umrechnen",
+  "description": "Wandle Audio-Line-Pegel zwischen dBu, dBV und Effektivspannung um. Prüfe Spitzen- und Spitze-Spitze-Spannung einer Sinuswelle mit Beispielen für +4 dBu und −10 dBV."
+}
