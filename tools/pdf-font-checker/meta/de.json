@@ -1,0 +1,4 @@
+{
+  "name": "PDF-Schriftarten prüfen",
+  "description": "Prüfe, welche Schriftarten in einem PDF eingebettet sind. Finde nicht eingebettete Schriften nach Seite. Prüfe, ob ein Präfix für eine Schriftteilmenge oder eine ToUnicode-Tabelle vorhanden ist."
+}

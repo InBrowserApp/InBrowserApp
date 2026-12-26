@@ -4024,6 +4024,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Pemeriksa Font PDF",
+    slug: "pdf-font-checker",
+  },
+  {
+    category: "pdf",
     name: "Isi Formulir PDF",
     slug: "pdf-form-filler",
   },

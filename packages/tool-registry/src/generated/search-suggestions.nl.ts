@@ -4024,6 +4024,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF-lettertypen controleren",
+    slug: "pdf-font-checker",
+  },
+  {
+    category: "pdf",
     name: "PDF-formulier invullen",
     slug: "pdf-form-filler",
   },

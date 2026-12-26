@@ -1,0 +1,4 @@
+{
+  "name": "Kontrollera PDF-teckensnitt",
+  "description": "Kontrollera vilka teckensnitt som är inbäddade i en PDF. Hitta teckensnitt som inte är inbäddade per sida, granska delmängdsprefix och se om det finns ToUnicode-tabeller och kopiera en rapport i webbläsaren."
+}

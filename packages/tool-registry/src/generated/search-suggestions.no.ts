@@ -4024,6 +4024,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Kontroller skrifter i PDF",
+    slug: "pdf-font-checker",
+  },
+  {
+    category: "pdf",
     name: "Fyll ut PDF-skjema",
     slug: "pdf-form-filler",
   },

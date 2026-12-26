@@ -1,0 +1,4 @@
+{
+  "name": "Vérifier les polices PDF",
+  "description": "Vérifiez les polices incorporées dans un PDF. Repérez par page les polices non incorporées, examinez les préfixes de sous-ensemble et vérifiez la présence de tables ToUnicode, puis copiez un rapport dans votre navigateur."
+}

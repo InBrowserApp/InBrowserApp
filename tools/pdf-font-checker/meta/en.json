@@ -1,0 +1,4 @@
+{
+  "name": "PDF Font Checker",
+  "description": "Check which fonts are embedded in a PDF. Locate missing font programs by page, check subset prefixes and ToUnicode maps, and copy the report."
+}

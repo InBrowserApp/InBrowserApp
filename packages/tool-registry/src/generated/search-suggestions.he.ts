@@ -4024,6 +4024,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "בודק גופנים ב-PDF",
+    slug: "pdf-font-checker",
+  },
+  {
+    category: "pdf",
     name: "מילוי טופסי PDF",
     slug: "pdf-form-filler",
   },

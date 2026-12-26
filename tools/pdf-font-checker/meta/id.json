@@ -1,0 +1,4 @@
+{
+  "name": "Pemeriksa Font PDF",
+  "description": "Periksa font yang disematkan dalam PDF. Temukan font yang tidak disematkan menurut halaman, periksa nama subset dan keberadaan peta ToUnicode, lalu salin laporan font di browser."
+}
