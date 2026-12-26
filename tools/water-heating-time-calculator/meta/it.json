@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore tempo di riscaldamento dell’acqua",
+  "description": "Stima il tempo e i kWh necessari a un riscaldatore elettrico. Inserisci litri o galloni USA, temperature, potenza ed efficienza."
+}

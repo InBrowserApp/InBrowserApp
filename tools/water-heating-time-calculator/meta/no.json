@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for oppvarmingstid av vann",
+  "description": "Beregn anslått oppvarmingstid og strømforbruk for en elektrisk varmer. Oppgi liter eller amerikanske gallon, temperaturer, effekt og virkningsgrad."
+}

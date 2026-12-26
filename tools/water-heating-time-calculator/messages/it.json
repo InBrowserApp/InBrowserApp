@@ -1,0 +1,21 @@
+{
+  "volume": "Volume d’acqua",
+  "temperature": "Temperatura dell’acqua",
+  "start": "Temperatura iniziale",
+  "target": "Temperatura obiettivo",
+  "power": "Potenza elettrica assorbita",
+  "efficiency": "Efficienza (%)",
+  "hint": "Inserisci la percentuale di energia elettrica che riscalda l’acqua. Usa 100% per una stima ideale.",
+  "time": "Tempo di riscaldamento stimato",
+  "electricity": "Elettricità consumata",
+  "heat": "Calore assorbito dall’acqua",
+  "positive": "Inserisci un valore maggiore di zero.",
+  "temperatureError": "Inserisci 0–100 °C o 32–212 °F.",
+  "order": "Inserisci una temperatura obiettivo superiore a quella iniziale.",
+  "percent": "Inserisci un’efficienza maggiore di 0% e fino al 100%.",
+  "empty": "Compila tutti e cinque i valori per stimare il tempo.",
+  "reset": "Ripristina esempio",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

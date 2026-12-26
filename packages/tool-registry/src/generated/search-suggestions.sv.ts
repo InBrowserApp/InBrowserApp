@@ -6633,6 +6633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-hardness-converter",
   },
   {
+    category: "science",
+    name: "Kalkylator för uppvärmningstid av vatten",
+    slug: "water-heating-time-calculator",
+  },
+  {
     category: "diagram",
     name: "Skapa ett vattenfallsdiagram",
     slug: "waterfall-chart-maker",

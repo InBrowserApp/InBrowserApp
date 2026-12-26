@@ -6633,6 +6633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-hardness-converter",
   },
   {
+    category: "science",
+    name: "Kalkulator Masa Pemanasan Air",
+    slug: "water-heating-time-calculator",
+  },
+  {
     category: "diagram",
     name: "Pembuat Carta Air Terjun",
     slug: "waterfall-chart-maker",

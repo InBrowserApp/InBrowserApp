@@ -1,0 +1,21 @@
+{
+  "volume": "Vannvolum",
+  "temperature": "Vanntemperatur",
+  "start": "Starttemperatur",
+  "target": "Ønsket temperatur",
+  "power": "Elektrisk tilført effekt",
+  "efficiency": "Virkningsgrad (%)",
+  "hint": "Oppgi andelen elektrisk energi som varmer vannet. Bruk 100 % for et ideelt anslag.",
+  "time": "Anslått oppvarmingstid",
+  "electricity": "Strømforbruk",
+  "heat": "Varme tatt opp av vannet",
+  "positive": "Oppgi en verdi større enn null.",
+  "temperatureError": "Oppgi 0–100 °C eller 32–212 °F.",
+  "order": "Oppgi en ønsket temperatur over starttemperaturen.",
+  "percent": "Oppgi virkningsgrad over 0 % og opptil 100 %.",
+  "empty": "Fyll ut alle fem verdiene for å anslå tiden.",
+  "reset": "Tilbakestill eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

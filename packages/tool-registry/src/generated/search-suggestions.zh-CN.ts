@@ -6633,6 +6633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-hardness-converter",
   },
   {
+    category: "science",
+    name: "水加热时间计算器",
+    slug: "water-heating-time-calculator",
+  },
+  {
     category: "diagram",
     name: "瀑布图生成器",
     slug: "waterfall-chart-maker",
