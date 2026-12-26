@@ -4078,6 +4078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "paint-calculator",
   },
   {
+    category: "diagram",
+    name: "Penjana Carta Pareto",
+    slug: "pareto-chart-maker",
+  },
+  {
     category: "developer",
     name: "Pemapar Parquet",
     slug: "parquet-viewer",

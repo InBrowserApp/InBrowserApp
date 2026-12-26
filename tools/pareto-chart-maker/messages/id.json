@@ -1,0 +1,22 @@
+{
+  "title": "Judul diagram (opsional)",
+  "data": "Kategori dan nilai",
+  "hint": "Masukkan satu kategori per baris. Pisahkan nama dan nilai dengan titik dua atau tempel dua kolom dari lembar kerja tanpa judul kolom.",
+  "sampleTitle": "Alasan pengembalian barang",
+  "sample": "Barang rusak: 35\nUkuran tidak sesuai: 45\nLainnya: 10\nPengiriman terlambat: 10",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "chart": "Diagram Pareto",
+  "total": "Total",
+  "category": "Kategori",
+  "value": "Nilai",
+  "cumulative": "% kumulatif",
+  "threshold": "Jumlah kategori untuk mencapai 80%",
+  "png": "Unduh PNG",
+  "svg": "Unduh SVG",
+  "empty": "Masukkan kategori dan nilai untuk membuat diagram.",
+  "invalid": "Periksa baris {line}. Masukkan nama dan nilai nonnegatif dengan maksimal 12 digit sebelum koma dan 4 sesudahnya, tanpa pemisah ribuan.",
+  "limit": "Maksimal 12 baris, 30 karakter per kategori, 45 untuk judul, dan 5.000 untuk data.",
+  "zero": "Masukkan setidaknya satu nilai yang lebih besar dari nol.",
+  "failed": "Gagal membuat PNG. Coba unduh SVG."
+}

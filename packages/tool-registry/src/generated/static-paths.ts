@@ -74982,6 +74982,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pareto-chart-maker",
+    language: "ar",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "de",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "en",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "es",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "fr",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "he",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "hi",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "id",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "it",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "ja",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "ko",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "ms",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "nl",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "no",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "pl",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "pt",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "ru",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "sv",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "th",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "tr",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "vi",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "parquet-viewer",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Pareto Grafiği Oluşturucu",
+  "description": "Kategori toplamlarını yapıştırıp azalan sütunları ve birikimli yüzde çizgisini görün. Hangi kategorilerin toplamda %80’e ulaştığını bulun ve grafiği PNG veya SVG olarak indirin."
+}

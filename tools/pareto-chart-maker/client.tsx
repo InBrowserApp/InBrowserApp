@@ -27,6 +27,7 @@ export default function ParetoChartMaker({
   const svg = useRef<SVGSVGElement>(null)
   const chart = analyze(text, title, lang)
   const empty = !text.trim()
+  const titleError = chart.kind === "limit" && chart.field === "title"
   const busy = status === "saving"
   useEffect(() => setReady(true), [])
   async function save(png: boolean) {
@@ -34,10 +35,7 @@ export default function ParetoChartMaker({
       setStatus("saving")
       const source = chartSvg(svg.current!)
       const blob = png ? await chartPng(source) : source
-      downloadBlob(
-        blob,
-        "pareto-chart" + (png ? ".png" : ".svg")
-      )
+      downloadBlob(blob, "pareto-chart" + (png ? ".png" : ".svg"))
       setStatus(null)
     } catch {
       setStatus("failed")
@@ -54,6 +52,7 @@ export default function ParetoChartMaker({
         <Input
           id={id}
           value={title}
+          aria-invalid={titleError}
           dir="auto"
           className="h-11"
           onChange={(e) => setTitle(e.currentTarget.value)}
@@ -83,7 +82,9 @@ export default function ParetoChartMaker({
           className="max-h-80 min-h-36 leading-relaxed md:text-base"
           spellCheck={false}
           aria-describedby={id + "hint"}
-          aria-invalid={chart.kind === "invalid" || chart.kind === "zero"}
+          aria-invalid={
+            !titleError && chart.kind !== "empty" && chart.kind !== "valid"
+          }
           onChange={(e) => setText(e.currentTarget.value)}
         />
         <p id={id + "hint"} className="text-sm text-muted-foreground">
@@ -109,11 +110,18 @@ export default function ParetoChartMaker({
       {chart.kind === "valid" && (
         <section className="grid min-w-0 gap-3 rounded-xl border bg-card p-3 sm:p-5">
           <div className="overflow-x-auto" dir="ltr">
-            <div style={{ minWidth: Math.max(440, chart.rows.length * 86 + 80) }}>
-              <Pareto svg={svg} chart={chart} title={title.trim()} label={m.chart} lang={lang} />
-            </div>
+            <Pareto
+              svg={svg}
+              chart={chart}
+              title={title.trim()}
+              messages={m}
+              lang={lang}
+            />
           </div>
-          <p className="flex flex-wrap justify-between gap-2 text-sm font-medium" aria-live="polite">
+          <p
+            className="flex flex-wrap justify-between gap-2 text-sm font-medium"
+            aria-live="polite"
+          >
             {m.threshold}
             <bdi>{chart.threshold.toLocaleString(lang)}</bdi>
           </p>
@@ -136,24 +144,45 @@ export default function ParetoChartMaker({
               {m.failed}
             </p>
           )}
-          <table className="w-full table-fixed text-sm tabular-nums">
-            <thead>
-              <tr className="border-b text-muted-foreground">
-                <th scope="col" className="w-2/5 py-2 text-start">{m.category}</th>
-                <th scope="col" className="py-2 text-end">{m.value}</th>
-                <th scope="col" className="py-2 text-end">{m.cumulative}</th>
-              </tr>
-            </thead>
-            <tbody>
-              {chart.rows.map((row, i) => (
-                <tr key={i} className={i + 1 === chart.threshold ? "bg-muted font-semibold" : "border-b last:border-0"}>
-                  <th scope="row" className="py-2 text-start font-normal"><bdi>{row.label}</bdi></th>
-                  <td className="py-2 text-end"><bdi>{row.amount}</bdi></td>
-                  <td className="py-2 text-end"><bdi>{row.share}</bdi></td>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm tabular-nums [&_td]:ps-2 [&_td]:whitespace-nowrap">
+              <thead>
+                <tr className="border-b text-muted-foreground">
+                  <th scope="col" className="w-2/5 min-w-24 py-2 text-start">
+                    {m.category}
+                  </th>
+                  <th scope="col" className="py-2 text-end">
+                    {m.value}
+                  </th>
+                  <th scope="col" className="py-2 text-end">
+                    {m.cumulative}
+                  </th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                {chart.rows.map((row, i) => (
+                  <tr
+                    key={i}
+                    className={
+                      i + 1 === chart.threshold
+                        ? "bg-muted font-semibold"
+                        : "border-b last:border-0"
+                    }
+                  >
+                    <th scope="row" className="py-2 text-start font-normal">
+                      <bdi>{row.label}</bdi>
+                    </th>
+                    <td className="py-2 text-end">
+                      <bdi>{row.amount}</bdi>
+                    </td>
+                    <td className="py-2 text-end">
+                      <bdi>{row.share}</bdi>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </section>
       )}
     </fieldset>

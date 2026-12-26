@@ -4078,6 +4078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "paint-calculator",
   },
   {
+    category: "diagram",
+    name: "Generador de diagramas de Pareto",
+    slug: "pareto-chart-maker",
+  },
+  {
     category: "developer",
     name: "Visor de Parquet",
     slug: "parquet-viewer",

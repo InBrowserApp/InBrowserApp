@@ -1,0 +1,22 @@
+{
+  "title": "Diagramrubrik (valfritt)",
+  "data": "Kategorier och värden",
+  "hint": "Ange en kategori per rad. Skilj namn och värde åt med kolon eller klistra in två kolumner från ett kalkylblad utan kolumnrubriker.",
+  "sampleTitle": "Orsaker till returer",
+  "sample": "Skadad vara: 35\nFel storlek: 45\nÖvrigt: 10\nSen leverans: 10",
+  "clear": "Rensa",
+  "example": "Läs in exempel",
+  "chart": "Paretodiagram",
+  "total": "Totalt",
+  "category": "Kategori",
+  "value": "Värde",
+  "cumulative": "Kumulativ %",
+  "threshold": "Antal kategorier som krävs för att nå 80 %",
+  "png": "Ladda ner PNG",
+  "svg": "Ladda ner SVG",
+  "empty": "Ange en kategori och ett värde för att skapa diagrammet.",
+  "invalid": "Kontrollera rad {line}. Ange ett namn och ett värde som är noll eller större med högst 12 siffror före kommatecknet och 4 efter. Utelämna tusentalsavgränsare.",
+  "limit": "Högst 12 rader, 30 tecken per kategori, 45 för rubriken och 5 000 för uppgifterna.",
+  "zero": "Ange minst ett värde som är större än noll.",
+  "failed": "Det gick inte att skapa PNG-filen. Försök ladda ner SVG-filen."
+}

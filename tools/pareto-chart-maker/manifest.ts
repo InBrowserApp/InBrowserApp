@@ -5,7 +5,12 @@ export const tool = defineTool({
   secondaryCategories: ["math", "spreadsheet"],
   relatedGroups: ["data-statistics"],
   icon: "chart-bar",
-  relatedTools: ["bar-chart-maker", "pie-chart-maker", "histogram-maker", "csv-editor"],
+  relatedTools: [
+    "bar-chart-maker",
+    "pie-chart-maker",
+    "histogram-maker",
+    "csv-editor",
+  ],
   tags: [
     "Pareto chart maker",
     "Pareto diagram",

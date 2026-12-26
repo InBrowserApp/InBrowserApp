@@ -3,8 +3,9 @@ import { parseDecimalText } from "@workspace/localized-number"
 import { Decimal } from "decimal.js"
 
 export function analyze(text: string, title: string, lang: string) {
-  if (text.length > 5000 || Array.from(title).length > 45)
-    return { kind: "limit" } as const
+  if (title.length > 90 || Array.from(title).length > 45)
+    return { kind: "limit", field: "title" } as const
+  if (text.length > 5000) return { kind: "limit", field: "data" } as const
   const data: { label: string; value: Decimal }[] = []
   let total = new Decimal(0)
   for (const [index, line] of text.split(/\r\n?|\n/).entries()) {
@@ -13,7 +14,7 @@ export function analyze(text: string, title: string, lang: string) {
       .split(line.includes("\t") ? "\t" : /[:：]/)
       .map((s) => s.trim())
     if (data.length >= 12 || Array.from(label!).length > 30)
-      return { kind: "limit" } as const
+      return { kind: "limit", field: "data" } as const
     const n = parseDecimalText(amount, lang, { allowGrouping: false })
     if (
       !label ||
@@ -44,11 +45,12 @@ export function analyze(text: string, title: string, lang: string) {
   const rows = data.map(({ label, value }) => {
     cumulative = cumulative.plus(value)
     const ratio = cumulative.div(total)
-    const share = cumulative.lt(target) && ratio.gt("0.799")
-      ? "<" + percent.format(0.8)
-      : ratio.lt(1) && ratio.gt("0.999")
-      ? ">" + percent.format(0.999)
-      : percent.format(ratio.toNumber())
+    const share =
+      cumulative.lt(target) && ratio.gt("0.799")
+        ? "<" + percent.format(0.8)
+        : ratio.lt(1) && ratio.gt("0.999")
+          ? ">" + percent.format(0.999)
+          : percent.format(ratio.toNumber())
     return {
       label,
       amount: number(value),

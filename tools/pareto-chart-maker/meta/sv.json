@@ -1,0 +1,4 @@
+{
+  "name": "Skapa paretodiagram",
+  "description": "Klistra in summor per kategori och se fallande staplar och en kurva för kumulativ procent. Se vilka kategorier som tillsammans når 80 % och ladda ner som PNG eller SVG."
+}

@@ -4078,6 +4078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "paint-calculator",
   },
   {
+    category: "diagram",
+    name: "在线帕累托图生成器",
+    slug: "pareto-chart-maker",
+  },
+  {
     category: "developer",
     name: "Parquet 查看器",
     slug: "parquet-viewer",

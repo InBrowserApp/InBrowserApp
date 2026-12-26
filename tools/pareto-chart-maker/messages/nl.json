@@ -1,0 +1,22 @@
+{
+  "title": "Grafiektitel (optioneel)",
+  "data": "Categorieën en waarden",
+  "hint": "Voer één categorie per regel in. Scheid de naam en de waarde met een dubbele punt of plak twee kolommen uit een spreadsheet zonder kolomkoppen.",
+  "sampleTitle": "Redenen voor retourzendingen",
+  "sample": "Beschadigd: 35\nVerkeerde maat: 45\nOverig: 10\nTe laat geleverd: 10",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "chart": "Paretodiagram",
+  "total": "Totaal",
+  "category": "Categorie",
+  "value": "Waarde",
+  "cumulative": "Cumulatief %",
+  "threshold": "Aantal categorieën om 80% te bereiken",
+  "png": "PNG downloaden",
+  "svg": "SVG downloaden",
+  "empty": "Voer een categorie en een waarde in om het diagram te maken.",
+  "invalid": "Controleer regel {line}. Geef een naam en een getal vanaf nul op met maximaal 12 cijfers voor en 4 na de komma. Laat scheidingstekens voor duizendtallen weg.",
+  "limit": "Maximaal 12 rijen, 30 tekens per categorie, 45 voor de titel en 5.000 voor de gegevens.",
+  "zero": "Voer minstens één waarde groter dan nul in.",
+  "failed": "Kan geen PNG maken. Probeer de SVG te downloaden."
+}

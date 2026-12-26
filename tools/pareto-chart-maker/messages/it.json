@@ -1,0 +1,22 @@
+{
+  "title": "Titolo del grafico (facoltativo)",
+  "data": "Categorie e valori",
+  "hint": "Inserisci una categoria per riga. Separa il nome dal valore con i due punti oppure incolla due colonne di un foglio di calcolo senza intestazioni.",
+  "sampleTitle": "Motivi di reso",
+  "sample": "Articolo danneggiato: 35\nTaglia errata: 45\nAltro: 10\nConsegna in ritardo: 10",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "chart": "Diagramma di Pareto",
+  "total": "Totale",
+  "category": "Categoria",
+  "value": "Valore",
+  "cumulative": "% cumulata",
+  "threshold": "Categorie necessarie per raggiungere l’80%",
+  "png": "Scarica PNG",
+  "svg": "Scarica SVG",
+  "empty": "Inserisci una categoria e un valore per creare il diagramma.",
+  "invalid": "Controlla la riga {line}. Inserisci un nome e un valore non negativo con al massimo 12 cifre intere e 4 decimali, senza separatori delle migliaia.",
+  "limit": "Massimo 12 righe, 30 caratteri per categoria, 45 per il titolo e 5.000 per i dati.",
+  "zero": "Inserisci almeno un valore maggiore di zero.",
+  "failed": "Impossibile creare il PNG. Prova a scaricare l’SVG."
+}
