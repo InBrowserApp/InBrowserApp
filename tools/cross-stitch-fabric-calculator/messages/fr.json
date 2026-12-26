@@ -21,5 +21,6 @@
   "whole": "Saisissez un nombre entier de points supérieur à zéro.",
   "positive": "Saisissez une densité de toile supérieure à zéro.",
   "nonnegative": "Saisissez une marge positive ou nulle.",
-  "number": "Saisissez un nombre sans séparateur de milliers, par exemple 1000."
+  "number": "Saisissez un nombre sans séparateur de milliers, par exemple 1000.",
+  "tooLong": "Saisissez 24 caractères maximum."
 }

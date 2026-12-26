@@ -21,5 +21,6 @@
   "whole": "Enter a whole number of stitches greater than zero.",
   "positive": "Enter a fabric count greater than zero.",
   "nonnegative": "Enter zero or a positive margin.",
-  "number": "Enter a number without thousands separators, such as 1000."
+  "number": "Enter a number without thousands separators, such as 1000.",
+  "tooLong": "Use no more than 24 characters."
 }

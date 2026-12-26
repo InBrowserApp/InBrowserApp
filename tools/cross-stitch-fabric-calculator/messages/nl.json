@@ -21,5 +21,6 @@
   "whole": "Vul een geheel aantal steken groter dan nul in.",
   "positive": "Vul een stofdichtheid groter dan nul in.",
   "nonnegative": "Vul nul of een positieve randbreedte in.",
-  "number": "Vul een getal zonder scheidingstekens voor duizendtallen in, bijvoorbeeld 1000."
+  "number": "Vul een getal zonder scheidingstekens voor duizendtallen in, bijvoorbeeld 1000.",
+  "tooLong": "Voer maximaal 24 tekens in."
 }

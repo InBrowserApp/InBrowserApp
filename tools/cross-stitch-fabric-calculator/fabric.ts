@@ -6,7 +6,8 @@ export const example = { width: "140", height: "112", count: "14", margin: "3" }
 export type Field = keyof typeof example
 export type Options = { unit: "in" | "cm"; over: "1" | "2" }
 export const defaults: Options = { unit: "in", over: "1" }
-const D = Decimal.clone({ precision: 64 })
+// Leave room for products of two 24-character inputs and unit conversion.
+const D = Decimal.clone({ precision: 100 })
 
 export function calculate(
   input: typeof example,
@@ -14,11 +15,16 @@ export function calculate(
   lang: string
 ) {
   const errors: Partial<
-    Record<Field, "number" | "positive" | "whole" | "nonnegative">
+    Record<Field, "tooLong" | "number" | "positive" | "whole" | "nonnegative">
   > = {}
   function read(key: Field) {
+    const raw = input[key].trim()
+    if (raw.length > 24) {
+      errors[key] = "tooLong"
+      return undefined
+    }
     const parsed = parseDecimalText(
-      input[key].replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
+      raw.replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
       lang === "th" ? "th-u-nu-thai" : lang,
       { allowGrouping: false }
     )

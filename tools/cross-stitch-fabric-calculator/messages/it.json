@@ -21,5 +21,6 @@
   "whole": "Inserisci un numero intero di punti maggiore di zero.",
   "positive": "Inserisci una densità della tela maggiore di zero.",
   "nonnegative": "Inserisci zero o un margine positivo.",
-  "number": "Inserisci un numero senza separatori delle migliaia, ad esempio 1000."
+  "number": "Inserisci un numero senza separatori delle migliaia, ad esempio 1000.",
+  "tooLong": "Inserisci al massimo 24 caratteri."
 }

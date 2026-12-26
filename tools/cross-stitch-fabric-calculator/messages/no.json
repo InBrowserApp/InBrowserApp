@@ -21,5 +21,6 @@
   "whole": "Oppgi et helt antall sting større enn null.",
   "positive": "Oppgi en vevtetthet større enn null.",
   "nonnegative": "Oppgi null eller en positiv marg.",
-  "number": "Oppgi et tall uten tusenskilletegn, for eksempel 1000."
+  "number": "Oppgi et tall uten tusenskilletegn, for eksempel 1000.",
+  "tooLong": "Skriv inn maks 24 tegn."
 }

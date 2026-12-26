@@ -21,5 +21,6 @@
   "whole": "Digite um número inteiro de pontos maior que zero.",
   "positive": "Digite uma densidade de tecido maior que zero.",
   "nonnegative": "Digite zero ou uma margem positiva.",
-  "number": "Digite um número sem separador de milhar, como 1000."
+  "number": "Digite um número sem separador de milhar, como 1000.",
+  "tooLong": "Digite no máximo 24 caracteres."
 }

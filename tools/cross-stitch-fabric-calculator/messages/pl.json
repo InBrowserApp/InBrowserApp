@@ -21,5 +21,6 @@
   "whole": "Wpisz całkowitą liczbę krzyżyków większą od zera.",
   "positive": "Podaj gęstość tkaniny większą od zera.",
   "nonnegative": "Podaj zapas równy 0 lub większy.",
-  "number": "Wpisz liczbę bez separatorów tysięcy, np. 1000."
+  "number": "Wpisz liczbę bez separatorów tysięcy, np. 1000.",
+  "tooLong": "Wpisz maksymalnie 24 znaki."
 }

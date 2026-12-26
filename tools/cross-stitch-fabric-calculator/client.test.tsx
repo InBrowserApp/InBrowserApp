@@ -87,3 +87,13 @@ test("copies both sizes, removes stale results and restores the sample", async (
   click(m.example)
   expect(screen.getByText("16 × 14 in")).toBeDefined()
 })
+
+test("rejects oversized fields before extreme ratios can produce infinite dimensions", () => {
+  const { errors, result } = run({
+    width: "1" + "0".repeat(308),
+    count: "0." + "0".repeat(24) + "1",
+  })
+  expect(errors).toEqual({ width: "tooLong", count: "tooLong" })
+  expect(result).toBeUndefined()
+  expect(run({ width: "1".repeat(24) }).result?.cut[0]).not.toContain("∞")
+})

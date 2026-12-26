@@ -21,5 +21,6 @@
   "whole": "Çarpı sayısını sıfırdan büyük bir tam sayı olarak girin.",
   "positive": "Kumaş sıklığı sıfırdan büyük olmalıdır.",
   "nonnegative": "Kenar payı için sıfır veya pozitif bir sayı girin.",
-  "number": "Sayıyı binlik ayırıcı kullanmadan girin. Örneğin 1000 yazın."
+  "number": "Sayıyı binlik ayırıcı kullanmadan girin. Örneğin 1000 yazın.",
+  "tooLong": "En fazla 24 karakter girin."
 }

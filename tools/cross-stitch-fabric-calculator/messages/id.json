@@ -21,5 +21,6 @@
   "whole": "Masukkan jumlah kotak berupa bilangan bulat positif.",
   "positive": "Masukkan kerapatan kain lebih dari nol.",
   "nonnegative": "Masukkan nol atau nilai positif untuk tepi.",
-  "number": "Masukkan angka tanpa pemisah ribuan, misalnya 1000."
+  "number": "Masukkan angka tanpa pemisah ribuan, misalnya 1000.",
+  "tooLong": "Masukkan maksimal 24 karakter."
 }

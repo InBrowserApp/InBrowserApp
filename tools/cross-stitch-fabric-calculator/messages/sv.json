@@ -21,5 +21,6 @@
   "whole": "Ange ett helt antal stygn större än noll.",
   "positive": "Ange en vävtäthet större än noll.",
   "nonnegative": "Ange noll eller en positiv marginal.",
-  "number": "Ange ett tal utan tusentalsavgränsare, till exempel 1000."
+  "number": "Ange ett tal utan tusentalsavgränsare, till exempel 1000.",
+  "tooLong": "Ange högst 24 tecken."
 }

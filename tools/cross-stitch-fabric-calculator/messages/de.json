@@ -21,5 +21,6 @@
   "whole": "Gib eine ganze Stichzahl größer als null ein.",
   "positive": "Gib eine Stoffdichte größer als null ein.",
   "nonnegative": "Gib null oder einen positiven Rand ein.",
-  "number": "Gib eine Zahl ohne Tausendertrennzeichen ein, zum Beispiel 1000."
+  "number": "Gib eine Zahl ohne Tausendertrennzeichen ein, zum Beispiel 1000.",
+  "tooLong": "Gib höchstens 24 Zeichen ein."
 }
