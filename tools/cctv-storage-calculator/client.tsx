@@ -25,14 +25,13 @@ export default function CCTVStorageCalculator({
   useEffect(() => setReady(true), [])
   const id = useId()
   const { invalid, result } = calculate(input, lang)
+  const formatter = new Intl.NumberFormat(lang, { maximumSignificantDigits: 6 })
   function format(
     value: Decimal,
     rounding: Decimal.Rounding = Decimal.ROUND_HALF_UP
   ) {
     const rounded = value.toSignificantDigits(6, rounding)
-    return new Intl.NumberFormat(lang, { maximumSignificantDigits: 6 }).format(
-      rounded.toFixed() as `${number}`
-    )
+    return formatter.format(rounded.toFixed() as `${number}`)
   }
   const rows = result
     ? ([
@@ -109,7 +108,10 @@ export default function CCTVStorageCalculator({
           {m.reset}
         </Button>
       </fieldset>
-      <section className={panel} hidden={Object.values(invalid).some(Boolean)}>
+      <section
+        className={panel}
+        hidden={!result && Object.values(invalid).some(Boolean)}
+      >
         <div className={bar}>
           <h2 className="font-medium">{m.required}</h2>
           {result && (

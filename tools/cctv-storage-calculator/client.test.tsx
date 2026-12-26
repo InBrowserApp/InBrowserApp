@@ -43,7 +43,6 @@ test("distinguishes missing fields from invalid quantities", () => {
   for (const input of [
     { cameras: "1.5" },
     { hours: "24.01" },
-    { capacity: "-1" },
     { rate: "0" },
     { days: "oops" },
     { days: "1e2" },
@@ -56,6 +55,15 @@ test("distinguishes missing fields from invalid quantities", () => {
   }
 })
 
+test("an invalid drive hides only the retention estimate", () => {
+  render(<Client lang="en" messages={m} />)
+  fireEvent.change(screen.getByLabelText(m.capacity), {
+    target: { value: "-1" },
+  })
+  expect(screen.getByRole("alert").textContent).toBe(m.positive)
+  expect(screen.getByRole("status").textContent).toContain("5.184")
+  expect(screen.queryByText(m.retention)).toBeNull()
+})
 afterEach(() => {
   cleanup()
   vi.unstubAllGlobals()

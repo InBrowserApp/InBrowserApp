@@ -37,13 +37,7 @@ export function calculate(input: Inputs, lang: string) {
     days: days === null,
     capacity: capacity === null,
   }
-  if (
-    !cameras ||
-    !rate ||
-    !hours ||
-    !days ||
-    Object.values(invalid).some(Boolean)
-  )
+  if (!cameras || !rate || !hours || !days || invalid.cameras || invalid.hours)
     return { invalid }
 
   const combined = cameras.mul(rate)
