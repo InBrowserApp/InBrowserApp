@@ -5463,6 +5463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณเวลาสปริงเกลอร์",
+    slug: "sprinkler-run-time-calculator",
+  },
+  {
     category: "image",
     name: "รวมและแยกสไปรต์ชีต",
     slug: "sprite-sheet-tool",

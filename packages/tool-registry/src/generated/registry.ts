@@ -146300,6 +146300,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "sprinkler-run-time-calculator",
+    category: "math",
+    icon: "sprout",
+    tags: [
+      "sprinkler run time",
+      "lawn watering",
+      "irrigation",
+      "catch cup test",
+      "catch can test",
+      "precipitation rate",
+      "cycle and soak",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مدة تشغيل المرشات",
+        description:
+          "احسب مدة الري والدقائق لكل دورة ومعدل تطبيق الماء بالملليمتر أو البوصة في الساعة باستخدام اختبار الأكواب.",
+      },
+      de: {
+        name: "Beregnungsdauer-Rechner",
+        description:
+          "Berechne anhand eines Auffangbechertests die Beregnungsdauer, Minuten pro Zyklus und Niederschlagsrate in mm oder Zoll pro Stunde.",
+      },
+      en: {
+        name: "Sprinkler Run Time Calculator",
+        description:
+          "Find how long to run your sprinklers from a catch cup test. Calculate the watering time, minutes per cycle and application rate in mm or inches per hour.",
+      },
+      es: {
+        name: "Calculadora de tiempo de riego",
+        description:
+          "Calcula el tiempo de riego con una prueba de recipientes, los minutos por ciclo y la precipitación en mm o pulgadas por hora.",
+      },
+      fr: {
+        name: "Calculateur de durée d’arrosage",
+        description:
+          "Calculez la durée d’arrosage à partir d’un test avec des récipients : durée par cycle et hauteur appliquée en mm ou pouces par heure.",
+      },
+      he: {
+        name: "מחשבון זמן הפעלת ממטרות",
+        description:
+          "חשבו זמן השקיה, דקות למחזור וקצב השקיה במ״מ או באינץ׳ לשעה על סמך בדיקת כוסות.",
+      },
+      hi: {
+        name: "स्प्रिंकलर चलाने का समय कैलकुलेटर",
+        description:
+          "कप परीक्षण से सिंचाई का समय, हर चक्र के मिनट और प्रति घंटे mm या इंच में पानी देने की दर निकालें।",
+      },
+      id: {
+        name: "Kalkulator Durasi Penyiraman",
+        description:
+          "Hitung berapa lama sprinkler perlu menyala berdasarkan uji gelas penampung. Lihat waktu per siklus dan laju penyiraman dalam mm atau inci per jam.",
+      },
+      it: {
+        name: "Calcolatore del tempo di irrigazione",
+        description:
+          "Calcola la durata dell’irrigazione con una prova di raccolta, i minuti per ciclo e la precipitazione in mm o pollici all’ora.",
+      },
+      ja: {
+        name: "スプリンクラー運転時間計算機",
+        description:
+          "受水カップの測定から散水時間、各回の時間、1時間あたりの散水量を計算します。",
+      },
+      ko: {
+        name: "스프링클러 작동 시간 계산기",
+        description:
+          "물받이 컵 측정으로 총 급수 시간, 회당 시간과 시간당 급수 깊이를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Tempoh Siraman",
+        description:
+          "Kira tempoh operasi pemercik berdasarkan ujian cawan tadahan. Semak tempoh setiap kitaran dan kadar siraman dalam mm atau inci sejam.",
+      },
+      nl: {
+        name: "Beregeningstijd berekenen",
+        description:
+          "Bereken de beregeningstijd met een opvangbekertest, de minuten per cyclus en de neerslag in mm of inch per uur.",
+      },
+      no: {
+        name: "Kalkulator for vannsprederens driftstid",
+        description:
+          "Beregn vanningstid, minutter per syklus og tilførsel i mm eller tommer per time med en oppsamlingstest.",
+      },
+      pl: {
+        name: "Kalkulator czasu pracy zraszaczy",
+        description:
+          "Na podstawie pomiaru w pojemnikach oblicz czas podlewania, minuty na cykl i intensywność w mm lub calach na godzinę.",
+      },
+      pt: {
+        name: "Calculadora de tempo de irrigação",
+        description:
+          "Calcule o tempo de irrigação com um teste de recipientes, os minutos por ciclo e a precipitação em mm ou polegadas por hora.",
+      },
+      ru: {
+        name: "Калькулятор времени работы дождевателей",
+        description:
+          "Рассчитайте время полива, минуты на цикл и интенсивность в мм или дюймах в час по результатам измерения в ёмкостях.",
+      },
+      sv: {
+        name: "Kalkylator för bevattningstid",
+        description:
+          "Beräkna sprinklarnas gångtid med ett uppsamlingstest, minuter per cykel och vattenmängd i mm eller tum per timme.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาสปริงเกลอร์",
+        description: "คำนวณเวลารดน้ำ เวลาต่อรอบ และอัตราน้ำจากการทดสอบด้วยถ้วยรองน้ำ",
+      },
+      tr: {
+        name: "Yağmurlama Çalışma Süresi Hesaplayıcı",
+        description:
+          "Kap testiyle sulama süresini, döngü başına dakikayı ve saatlik uygulama miktarını mm veya inç cinsinden hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính thời gian tưới phun",
+        description:
+          "Tính tổng thời gian, thời gian mỗi chu kỳ và tốc độ tưới từ phép thử cốc hứng nước.",
+      },
+      "zh-CN": {
+        name: "喷灌时长计算器",
+        description:
+          "输入草坪或花园的接水杯测试读数和目标灌水深度，计算喷灌强度、总喷灌时间和每轮运行时长。水深可统一使用毫米或英寸。",
+      },
+      "zh-TW": {
+        name: "灑水器運轉時間計算機",
+        description:
+          "根據接水杯測試計算灑水時間、每次運轉時間及每小時灌水深度。",
+      },
+    },
+    relatedTools: [
+      "timer",
+      "rainwater-collection-calculator",
+      "pipe-flow-rate-calculator",
+      "soil-calculator",
+    ],
+  },
+  {
     slug: "sprite-sheet-tool",
     category: "image",
     icon: "layout-grid",
@@ -321397,6 +321533,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "xlsx-viewer",
       "csv-editor",
       "csv-to-json-converter",
+    ],
+  },
+  "sprinkler-run-time-calculator": {
+    slug: "sprinkler-run-time-calculator",
+    category: "math",
+    icon: "sprout",
+    tags: [
+      "sprinkler run time",
+      "lawn watering",
+      "irrigation",
+      "catch cup test",
+      "catch can test",
+      "precipitation rate",
+      "cycle and soak",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مدة تشغيل المرشات",
+        description:
+          "احسب مدة الري والدقائق لكل دورة ومعدل تطبيق الماء بالملليمتر أو البوصة في الساعة باستخدام اختبار الأكواب.",
+      },
+      de: {
+        name: "Beregnungsdauer-Rechner",
+        description:
+          "Berechne anhand eines Auffangbechertests die Beregnungsdauer, Minuten pro Zyklus und Niederschlagsrate in mm oder Zoll pro Stunde.",
+      },
+      en: {
+        name: "Sprinkler Run Time Calculator",
+        description:
+          "Find how long to run your sprinklers from a catch cup test. Calculate the watering time, minutes per cycle and application rate in mm or inches per hour.",
+      },
+      es: {
+        name: "Calculadora de tiempo de riego",
+        description:
+          "Calcula el tiempo de riego con una prueba de recipientes, los minutos por ciclo y la precipitación en mm o pulgadas por hora.",
+      },
+      fr: {
+        name: "Calculateur de durée d’arrosage",
+        description:
+          "Calculez la durée d’arrosage à partir d’un test avec des récipients : durée par cycle et hauteur appliquée en mm ou pouces par heure.",
+      },
+      he: {
+        name: "מחשבון זמן הפעלת ממטרות",
+        description:
+          "חשבו זמן השקיה, דקות למחזור וקצב השקיה במ״מ או באינץ׳ לשעה על סמך בדיקת כוסות.",
+      },
+      hi: {
+        name: "स्प्रिंकलर चलाने का समय कैलकुलेटर",
+        description:
+          "कप परीक्षण से सिंचाई का समय, हर चक्र के मिनट और प्रति घंटे mm या इंच में पानी देने की दर निकालें।",
+      },
+      id: {
+        name: "Kalkulator Durasi Penyiraman",
+        description:
+          "Hitung berapa lama sprinkler perlu menyala berdasarkan uji gelas penampung. Lihat waktu per siklus dan laju penyiraman dalam mm atau inci per jam.",
+      },
+      it: {
+        name: "Calcolatore del tempo di irrigazione",
+        description:
+          "Calcola la durata dell’irrigazione con una prova di raccolta, i minuti per ciclo e la precipitazione in mm o pollici all’ora.",
+      },
+      ja: {
+        name: "スプリンクラー運転時間計算機",
+        description:
+          "受水カップの測定から散水時間、各回の時間、1時間あたりの散水量を計算します。",
+      },
+      ko: {
+        name: "스프링클러 작동 시간 계산기",
+        description:
+          "물받이 컵 측정으로 총 급수 시간, 회당 시간과 시간당 급수 깊이를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Tempoh Siraman",
+        description:
+          "Kira tempoh operasi pemercik berdasarkan ujian cawan tadahan. Semak tempoh setiap kitaran dan kadar siraman dalam mm atau inci sejam.",
+      },
+      nl: {
+        name: "Beregeningstijd berekenen",
+        description:
+          "Bereken de beregeningstijd met een opvangbekertest, de minuten per cyclus en de neerslag in mm of inch per uur.",
+      },
+      no: {
+        name: "Kalkulator for vannsprederens driftstid",
+        description:
+          "Beregn vanningstid, minutter per syklus og tilførsel i mm eller tommer per time med en oppsamlingstest.",
+      },
+      pl: {
+        name: "Kalkulator czasu pracy zraszaczy",
+        description:
+          "Na podstawie pomiaru w pojemnikach oblicz czas podlewania, minuty na cykl i intensywność w mm lub calach na godzinę.",
+      },
+      pt: {
+        name: "Calculadora de tempo de irrigação",
+        description:
+          "Calcule o tempo de irrigação com um teste de recipientes, os minutos por ciclo e a precipitação em mm ou polegadas por hora.",
+      },
+      ru: {
+        name: "Калькулятор времени работы дождевателей",
+        description:
+          "Рассчитайте время полива, минуты на цикл и интенсивность в мм или дюймах в час по результатам измерения в ёмкостях.",
+      },
+      sv: {
+        name: "Kalkylator för bevattningstid",
+        description:
+          "Beräkna sprinklarnas gångtid med ett uppsamlingstest, minuter per cykel och vattenmängd i mm eller tum per timme.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาสปริงเกลอร์",
+        description: "คำนวณเวลารดน้ำ เวลาต่อรอบ และอัตราน้ำจากการทดสอบด้วยถ้วยรองน้ำ",
+      },
+      tr: {
+        name: "Yağmurlama Çalışma Süresi Hesaplayıcı",
+        description:
+          "Kap testiyle sulama süresini, döngü başına dakikayı ve saatlik uygulama miktarını mm veya inç cinsinden hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính thời gian tưới phun",
+        description:
+          "Tính tổng thời gian, thời gian mỗi chu kỳ và tốc độ tưới từ phép thử cốc hứng nước.",
+      },
+      "zh-CN": {
+        name: "喷灌时长计算器",
+        description:
+          "输入草坪或花园的接水杯测试读数和目标灌水深度，计算喷灌强度、总喷灌时间和每轮运行时长。水深可统一使用毫米或英寸。",
+      },
+      "zh-TW": {
+        name: "灑水器運轉時間計算機",
+        description:
+          "根據接水杯測試計算灑水時間、每次運轉時間及每小時灌水深度。",
+      },
+    },
+    relatedTools: [
+      "timer",
+      "rainwater-collection-calculator",
+      "pipe-flow-rate-calculator",
+      "soil-calculator",
     ],
   },
   "sprite-sheet-tool": {

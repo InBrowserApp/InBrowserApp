@@ -5463,6 +5463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "math",
+    name: "Calculateur de durée d’arrosage",
+    slug: "sprinkler-run-time-calculator",
+  },
+  {
     category: "image",
     name: "Créer et découper une feuille de sprites",
     slug: "sprite-sheet-tool",

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator czasu pracy zraszaczy",
+  "description": "Na podstawie pomiaru w pojemnikach oblicz czas podlewania, minuty na cykl i intensywność w mm lub calach na godzinę."
+}

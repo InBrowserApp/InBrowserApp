@@ -5463,6 +5463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "math",
+    name: "Sprinkler Run Time Calculator",
+    slug: "sprinkler-run-time-calculator",
+  },
+  {
     category: "image",
     name: "Sprite Sheet Packer & Splitter",
     slug: "sprite-sheet-tool",

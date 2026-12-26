@@ -5463,6 +5463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "math",
+    name: "Yağmurlama Çalışma Süresi Hesaplayıcı",
+    slug: "sprinkler-run-time-calculator",
+  },
+  {
     category: "image",
     name: "Sprite Sayfası Paketleme ve Bölme",
     slug: "sprite-sheet-tool",

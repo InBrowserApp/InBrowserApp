@@ -1,0 +1,23 @@
+{
+  "test": "Sprinklertest",
+  "duration": "Testtid (minuter)",
+  "depths": "Vattendjup i varje kärl",
+  "hint": "Använd mm eller tum genomgående. Separera mätvärden med mellanslag eller radbrytningar. Ta med nollor.",
+  "target": "Önskat vattendjup",
+  "cycles": "Bevattningscykler",
+  "results": "Total gångtid",
+  "each": "Per cykel",
+  "count": "Uppmätta kärl",
+  "average": "Genomsnittligt djup",
+  "range": "Lägsta till högsta",
+  "rate": "Djup per timme",
+  "units": "Djupen använder den inmatade enheten. Pauser ingår inte i gångtiden.",
+  "dry": "Minst ett kärl förblev torrt. Kontrollera täckningen innan du ökar tiden.",
+  "zero": "Alla kärl är torra. Kontrollera sprinklerna och upprepa testet.",
+  "invalid": "Kontrollera rad {line}. Ange noll eller ett positivt djup för varje kärl.",
+  "positive": "Ange ett tal större än noll.",
+  "whole": "Ange ett heltal på minst 1.",
+  "empty": "Ange testtid, mätvärden och önskat vattendjup.",
+  "example": "Ladda exempel",
+  "clear": "Rensa"
+}

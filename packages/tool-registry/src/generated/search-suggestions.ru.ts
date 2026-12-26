@@ -5463,6 +5463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "math",
+    name: "Калькулятор времени работы дождевателей",
+    slug: "sprinkler-run-time-calculator",
+  },
+  {
     category: "image",
     name: "Создание и нарезка листов спрайтов",
     slug: "sprite-sheet-tool",

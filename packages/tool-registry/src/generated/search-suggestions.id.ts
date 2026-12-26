@@ -5463,6 +5463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "math",
+    name: "Kalkulator Durasi Penyiraman",
+    slug: "sprinkler-run-time-calculator",
+  },
+  {
     category: "image",
     name: "Gabungkan dan Pisahkan Sprite Sheet",
     slug: "sprite-sheet-tool",

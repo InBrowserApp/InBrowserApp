@@ -5463,6 +5463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "math",
+    name: "स्प्रिंकलर चलाने का समय कैलकुलेटर",
+    slug: "sprinkler-run-time-calculator",
+  },
+  {
     category: "image",
     name: "स्प्राइट शीट पैकर और स्प्लिटर",
     slug: "sprite-sheet-tool",

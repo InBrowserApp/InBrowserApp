@@ -1,0 +1,23 @@
+{
+  "test": "Uji penyiram",
+  "duration": "Waktu uji (menit)",
+  "depths": "Kedalaman air tiap gelas",
+  "hint": "Gunakan mm atau inci untuk semua nilai. Pisahkan dengan spasi atau baris baru, termasuk nol.",
+  "target": "Kedalaman yang diinginkan",
+  "cycles": "Siklus penyiraman",
+  "results": "Total waktu",
+  "each": "Per siklus",
+  "count": "Gelas diukur",
+  "average": "Kedalaman rata-rata",
+  "range": "Terendah hingga tertinggi",
+  "rate": "Kedalaman per jam",
+  "units": "Kedalaman memakai satuan input. Waktu tidak termasuk jeda.",
+  "dry": "Ada gelas yang kering. Periksa cakupan sebelum menambah waktu.",
+  "zero": "Semua gelas kering. Periksa penyiram dan ulangi uji.",
+  "invalid": "Periksa baris {line}. Masukkan nol atau nilai positif untuk tiap gelas.",
+  "positive": "Masukkan angka lebih besar dari nol.",
+  "whole": "Masukkan bilangan bulat minimal 1.",
+  "empty": "Masukkan waktu uji, bacaan gelas dan kedalaman target.",
+  "example": "Muat contoh",
+  "clear": "Hapus"
+}

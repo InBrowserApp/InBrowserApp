@@ -5463,6 +5463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "math",
+    name: "Beregeningstijd berekenen",
+    slug: "sprinkler-run-time-calculator",
+  },
+  {
     category: "image",
     name: "Spritesheets maken en splitsen",
     slug: "sprite-sheet-tool",

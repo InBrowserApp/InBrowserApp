@@ -100466,6 +100466,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sprinkler-run-time-calculator",
+    language: "ar",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "de",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "en",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "es",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "fr",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "he",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "hi",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "id",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "it",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "ja",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "ko",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "ms",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "nl",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "no",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "pl",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "pt",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "ru",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "sv",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "th",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "tr",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "vi",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "sprite-sheet-tool",
     language: "ar",
   },

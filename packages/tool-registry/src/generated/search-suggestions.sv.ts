@@ -5463,6 +5463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "math",
+    name: "Kalkylator för bevattningstid",
+    slug: "sprinkler-run-time-calculator",
+  },
+  {
     category: "image",
     name: "Skapa och dela upp spriteark",
     slug: "sprite-sheet-tool",

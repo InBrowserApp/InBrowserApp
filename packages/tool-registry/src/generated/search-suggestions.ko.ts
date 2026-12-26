@@ -5463,6 +5463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "math",
+    name: "스프링클러 작동 시간 계산기",
+    slug: "sprinkler-run-time-calculator",
+  },
+  {
     category: "image",
     name: "스프라이트 시트 만들기·분할",
     slug: "sprite-sheet-tool",

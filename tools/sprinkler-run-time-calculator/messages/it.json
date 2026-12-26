@@ -1,0 +1,23 @@
+{
+  "test": "Prova degli irrigatori",
+  "duration": "Durata della prova (minuti)",
+  "depths": "Altezza dell’acqua in ogni recipiente",
+  "hint": "Usa sempre mm o pollici. Separa i valori con spazi o a capo. Includi gli zeri.",
+  "target": "Altezza desiderata",
+  "cycles": "Cicli di irrigazione",
+  "results": "Tempo totale",
+  "each": "Per ciclo",
+  "count": "Recipienti misurati",
+  "average": "Altezza media",
+  "range": "Dal minimo al massimo",
+  "rate": "Altezza all’ora",
+  "units": "Le altezze usano l’unità inserita. Il tempo esclude le pause.",
+  "dry": "Almeno un recipiente è rimasto asciutto. Controlla la copertura prima di aumentare il tempo.",
+  "zero": "Tutti i recipienti sono asciutti. Controlla gli irrigatori e ripeti la prova.",
+  "invalid": "Controlla la riga {line}. Inserisci zero o un’altezza positiva per ogni recipiente.",
+  "positive": "Inserisci un numero maggiore di zero.",
+  "whole": "Inserisci un numero intero di almeno 1.",
+  "empty": "Inserisci durata della prova, misure e altezza desiderata.",
+  "example": "Carica esempio",
+  "clear": "Cancella"
+}
