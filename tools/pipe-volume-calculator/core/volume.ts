@@ -11,13 +11,15 @@ export type Field = "inside" | "outside" | "wall" | "length" | "count"
 export type Run = Record<Field, string> & {
   id: number
   useWall: boolean
-  diameterUnit: keyof typeof diameters
+  insideUnit: keyof typeof diameters
+  outsideUnit: keyof typeof diameters
   lengthUnit: keyof typeof lengths
 }
 export const initial: Run = {
   id: 1,
   useWall: false,
-  diameterUnit: "mm",
+  insideUnit: "mm",
+  outsideUnit: "mm",
   lengthUnit: "m",
   inside: "20",
   outside: "",
@@ -55,7 +57,8 @@ export function calculate(run: Run, lang: string) {
   if (!length || !count) return { errors }
 
   // A square millimeter of bore over one meter holds one milliliter.
-  const mm = inside.times(diameters[run.diameterUnit])
+  const diameterUnit = run.useWall ? run.outsideUnit : run.insideUnit
+  const mm = inside.times(diameters[diameterUnit])
   const perMeter = mm.pow(2).times(pi).div(4000)
   const liters = perMeter
     .times(lengths[run.lengthUnit])
@@ -64,7 +67,10 @@ export function calculate(run: Run, lang: string) {
   const feet = run.lengthUnit === "ft"
   const linear = feet ? perMeter.times(lengths.ft).div(usGallon) : perMeter
   const volume = feet ? liters.div(usGallon) : liters
-  return { errors, result: { inside, length, count, linear, volume, liters } }
+  return {
+    errors,
+    result: { inside, diameterUnit, length, count, linear, volume, liters },
+  }
 }
 
 export function totals(rows: ReturnType<typeof calculate>[]) {

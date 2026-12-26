@@ -32,12 +32,12 @@ test("computes the bore before multiplying by length and quantity", () => {
 })
 test("compares US and Imperial gallons and combines different units", () => {
   const imperial = run({
-    diameterUnit: "in",
+    insideUnit: "in",
     inside: "２",
     lengthUnit: "ft",
     length: "10",
   })
-  const metric = run({ diameterUnit: "cm", inside: "5.08", length: "3.048" })
+  const metric = run({ insideUnit: "cm", inside: "5.08", length: "3.048" })
   expect(metric.result!.liters.eq(imperial.result!.liters)).toBe(true)
   expect(imperial.result!.linear.toNumber()).toBeCloseTo(
     (Math.PI * 12) / 231,
@@ -77,7 +77,9 @@ const click = (name: string) =>
   fireEvent.click(screen.getByRole("button", { name }))
 const edit = (label: string, value: string) =>
   fireEvent.change(screen.getByLabelText(label), { target: { value } })
-test("changes units and wall mode without losing the original bore", () => {
+test("changes units and wall mode without losing the original bore", async () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
   render(<Tool lang="en" messages={m} />)
   screen.getByText("0.31415927 L/m")
   fireEvent.click(screen.getByRole("checkbox"))
@@ -92,6 +94,21 @@ test("changes units and wall mode without losing the original bore", () => {
   screen.getByText(/US gal\/ft/)
   fireEvent.click(screen.getByRole("checkbox"))
   screen.getByDisplayValue("20")
+  screen.getByDisplayValue("mm")
+  edit(m.lengthUnit, "m")
+  expect(screen.getAllByText("3.1415927 L")).toHaveLength(2)
+  click(m.copy)
+  await screen.findByText(m.copied)
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("Run 1\t20 mm\t10 m")
+  )
+  fireEvent.click(screen.getByRole("checkbox"))
+  screen.getByDisplayValue("in")
+  screen.getByText("0.5 in")
+  click(m.add)
+  const newRun = within(screen.getByRole("region", { name: "Run 2" }))
+  newRun.getByDisplayValue("in")
+  expect(document.activeElement).toBe(newRun.getByLabelText(m.outside))
   click(m.reset)
   screen.getByText("0.31415927 L/m")
 })
