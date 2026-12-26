@@ -1,0 +1,4 @@
+{
+  "name": "Análisis ABC de inventario",
+  "description": "Clasifica las referencias en A, B o C según su valor de consumo. Pega filas de una hoja de cálculo, ajusta los porcentajes acumulados y exporta la lista ordenada en CSV."
+}

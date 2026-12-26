@@ -63,6 +63,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ab-test-significance-calculator",
   },
   {
+    category: "finance",
+    name: "ABC-analys av lager",
+    slug: "abc-inventory-analysis",
+  },
+  {
     category: "music",
     name: "Förhandsgranskare för ABC-notation",
     slug: "abc-notation-previewer",

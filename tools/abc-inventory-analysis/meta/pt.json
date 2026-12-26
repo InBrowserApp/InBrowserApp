@@ -1,0 +1,4 @@
+{
+  "name": "Análise ABC de estoque",
+  "description": "Classifique SKUs como A, B ou C pelo valor de consumo. Cole linhas de uma planilha, ajuste os limites percentuais acumulados e exporte a lista ordenada em CSV."
+}

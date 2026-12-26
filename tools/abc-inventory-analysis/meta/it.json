@@ -1,0 +1,4 @@
+{
+  "name": "Analisi ABC delle scorte",
+  "description": "Classifica gli SKU in A, B o C in base al valore di consumo. Incolla le righe di un foglio di calcolo, regola le soglie cumulative ed esporta la lista ordinata in CSV."
+}

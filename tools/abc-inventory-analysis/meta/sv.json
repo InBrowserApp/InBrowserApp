@@ -1,0 +1,4 @@
+{
+  "name": "ABC-analys av lager",
+  "description": "Klassificera artikelnummer som A, B eller C efter förbrukningsvärde. Klistra in kalkylbladsrader, justera kumulativa procentmål och exportera den rangordnade lagerlistan som CSV."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "ABC Stok Analizi",
+  "description": "SKU kayıtlarını kullanım değerine göre A, B veya C olarak sınıflandırın. Tablo satırlarını yapıştırın, kümülatif yüzde hedeflerini ayarlayın ve sıralı stok listesini CSV olarak dışa aktarın."
+}
