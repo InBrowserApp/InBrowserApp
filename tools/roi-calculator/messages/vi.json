@@ -1,0 +1,22 @@
+{
+  "initial": "Vốn đầu tư ban đầu",
+  "final": "Giá trị cuối kỳ hoặc tiền bán",
+  "costs": "Chi phí bổ sung",
+  "income": "Thu nhập đã nhận",
+  "optional": "không bắt buộc",
+  "hint": "Dùng cùng một loại tiền tệ. Nhập số tiền không có ký hiệu tiền tệ hoặc dấu phân cách hàng nghìn.",
+  "positive": "Nhập số tiền lớn hơn 0 với tối đa hai chữ số thập phân.",
+  "invalid": "Nhập số 0 hoặc số tiền dương với tối đa hai chữ số thập phân.",
+  "empty": "Nhập vốn đầu tư ban đầu và giá trị cuối kỳ để xem lợi nhuận.",
+  "roi": "Lợi tức đầu tư (ROI)",
+  "profit": "Lãi hoặc lỗ ròng",
+  "totalCost": "Tổng chi phí",
+  "totalValue": "Giá trị cuối kỳ + thu nhập đã nhận",
+  "breakEven": "Giá trị cuối kỳ tối thiểu để hòa vốn",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "tooLong": "Nhập tối đa 30 chữ số trước dấu thập phân."
+}

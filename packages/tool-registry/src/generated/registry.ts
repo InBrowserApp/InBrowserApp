@@ -126143,6 +126143,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["sitemap-xml-generator", "url-parser-builder"],
   },
   {
+    slug: "roi-calculator",
+    category: "finance",
+    icon: "chart-line",
+    tags: [
+      "return on investment",
+      "ROI calculator",
+      "investment return",
+      "ROI formula",
+      "net gain",
+      "net loss",
+      "break-even value",
+      "investment fees",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة العائد على الاستثمار (ROI)",
+        description:
+          "احسب العائد على الاستثمار وصافي الربح أو الخسارة والقيمة النهائية اللازمة للتعادل. أضف الرسوم والتكاليف الأخرى والدخل مثل توزيعات الأرباح أو الإيجار.",
+      },
+      de: {
+        name: "ROI-Rechner für die Kapitalrendite",
+        description:
+          "Berechne ROI, Nettogewinn oder Nettoverlust und den zum Kostenausgleich nötigen Endwert. Berücksichtige Gebühren, weitere Kosten und Einnahmen wie Dividenden oder Miete.",
+      },
+      en: {
+        name: "Return on Investment (ROI) Calculator",
+        description:
+          "Calculate ROI, net profit or loss and the final value needed to break even. Include fees, other costs and income such as dividends or rent.",
+      },
+      es: {
+        name: "Calculadora de rentabilidad de la inversión (ROI)",
+        description:
+          "Calcula el ROI, el beneficio o la pérdida neta y el valor final necesario para recuperar los costes. Incluye comisiones, otros costes e ingresos como dividendos o alquileres.",
+      },
+      fr: {
+        name: "Calculateur de retour sur investissement (ROI)",
+        description:
+          "Calculez le ROI, le gain ou la perte nette et la valeur finale nécessaire pour couvrir les coûts. Incluez les frais, les autres coûts et les revenus comme les dividendes ou les loyers.",
+      },
+      he: {
+        name: "מחשבון תשואה על השקעה (ROI)",
+        description:
+          "חשבו תשואה על השקעה, רווח או הפסד נקי ואת השווי הסופי הדרוש לאיזון. ניתן לכלול עמלות, עלויות נוספות והכנסות כמו דיבידנדים או שכר דירה.",
+      },
+      hi: {
+        name: "निवेश पर रिटर्न (ROI) कैलकुलेटर",
+        description:
+          "ROI, शुद्ध लाभ या हानि और लागत पूरी करने के लिए आवश्यक अंतिम मूल्य की गणना करें। फीस, अन्य लागत और लाभांश या किराए जैसी आय शामिल करें।",
+      },
+      id: {
+        name: "Kalkulator Pengembalian Investasi (ROI)",
+        description:
+          "Hitung ROI, laba atau rugi bersih, dan nilai akhir yang diperlukan untuk mencapai titik impas. Sertakan biaya dan pendapatan seperti dividen atau sewa.",
+      },
+      it: {
+        name: "Calcolatore del ritorno sull’investimento (ROI)",
+        description:
+          "Calcola il ROI, il profitto o la perdita netta e il valore finale necessario per recuperare i costi. Includi commissioni, altri costi e redditi come dividendi o affitti.",
+      },
+      ja: {
+        name: "投資利益率（ROI）計算ツール",
+        description:
+          "ROI、純損益、損益分岐に必要な最終価値を計算します。手数料やその他の費用、配当や賃料などの収入も含められます。",
+      },
+      ko: {
+        name: "투자수익률(ROI) 계산기",
+        description:
+          "투자수익률, 순손익과 손익분기점에 필요한 최종 가치를 계산합니다. 수수료와 기타 비용, 배당금이나 임대료 같은 수입을 포함할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pulangan Pelaburan (ROI)",
+        description:
+          "Kira ROI, untung atau rugi bersih dan nilai akhir yang diperlukan untuk pulang modal. Sertakan yuran, kos lain dan pendapatan seperti dividen atau sewa.",
+      },
+      nl: {
+        name: "Rendement op investering (ROI) berekenen",
+        description:
+          "Bereken de ROI, de nettowinst of het nettoverlies en de eindwaarde die nodig is om de kosten terug te verdienen. Neem kosten en inkomsten zoals dividend of huur mee.",
+      },
+      no: {
+        name: "Kalkulator for avkastning på investering (ROI)",
+        description:
+          "Beregn ROI, netto gevinst eller tap og sluttverdien som trengs for å dekke kostnadene. Ta med gebyrer, andre kostnader og inntekter som utbytte eller leie.",
+      },
+      pl: {
+        name: "Kalkulator zwrotu z inwestycji (ROI)",
+        description:
+          "Oblicz ROI, zysk lub stratę netto oraz wartość końcową potrzebną do wyjścia na zero. Uwzględnij opłaty, inne koszty i dochody, takie jak dywidendy czy czynsz.",
+      },
+      pt: {
+        name: "Calculadora de retorno sobre o investimento (ROI)",
+        description:
+          "Calcule o ROI, o lucro ou prejuízo líquido e o valor final necessário para recuperar os custos. Inclua taxas, outros custos e rendimentos como dividendos ou aluguéis.",
+      },
+      ru: {
+        name: "Калькулятор доходности инвестиций (ROI)",
+        description:
+          "Рассчитайте ROI, чистую прибыль или убыток и итоговую стоимость для безубыточности. Учтите комиссии, другие расходы и доходы, например дивиденды или аренду.",
+      },
+      sv: {
+        name: "Kalkylator för avkastning på investering (ROI)",
+        description:
+          "Beräkna ROI, nettovinst eller nettoförlust och det slutvärde som krävs för att täcka kostnaderna. Ta med avgifter, andra kostnader och inkomster som utdelning eller hyra.",
+      },
+      th: {
+        name: "เครื่องคำนวณผลตอบแทนจากการลงทุน (ROI)",
+        description:
+          "คำนวณ ROI กำไรหรือขาดทุนสุทธิ และมูลค่าสุดท้ายที่ต้องมีเพื่อให้คุ้มทุน รวมค่าธรรมเนียม ต้นทุนอื่น และรายได้ เช่น เงินปันผลหรือค่าเช่า",
+      },
+      tr: {
+        name: "Yatırım Getirisi (ROI) Hesaplama",
+        description:
+          "ROI, net kâr veya zarar ve başabaş için gereken son değeri hesaplayın. Komisyonları, diğer maliyetleri ve temettü veya kira gibi gelirleri ekleyin.",
+      },
+      vi: {
+        name: "Máy tính lợi tức đầu tư (ROI)",
+        description:
+          "Tính ROI, lãi hoặc lỗ ròng và giá trị cuối kỳ cần thiết để hòa vốn. Tính cả phí, chi phí khác và thu nhập như cổ tức hoặc tiền thuê.",
+      },
+      "zh-CN": {
+        name: "投资回报率（ROI）计算器",
+        description:
+          "输入初始投资和期末价值，计算投资回报率、净盈亏和回本所需的最低期末价值。可计入手续费、股息和租金。",
+      },
+      "zh-TW": {
+        name: "投資報酬率（ROI）計算機",
+        description:
+          "計算投資報酬率、淨損益及損益兩平所需的期末價值。可納入費用、其他成本及股息或租金等收入。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "cagr-calculator",
+      "xirr-calculator",
+      "stock-profit-calculator",
+      "roas-calculator",
+    ],
+  },
+  {
     slug: "roman-numeral-converter",
     category: "math",
     icon: "binary",
@@ -289917,6 +290056,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["search-crawler-files"],
     relatedTools: ["sitemap-xml-generator", "url-parser-builder"],
+  },
+  "roi-calculator": {
+    slug: "roi-calculator",
+    category: "finance",
+    icon: "chart-line",
+    tags: [
+      "return on investment",
+      "ROI calculator",
+      "investment return",
+      "ROI formula",
+      "net gain",
+      "net loss",
+      "break-even value",
+      "investment fees",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة العائد على الاستثمار (ROI)",
+        description:
+          "احسب العائد على الاستثمار وصافي الربح أو الخسارة والقيمة النهائية اللازمة للتعادل. أضف الرسوم والتكاليف الأخرى والدخل مثل توزيعات الأرباح أو الإيجار.",
+      },
+      de: {
+        name: "ROI-Rechner für die Kapitalrendite",
+        description:
+          "Berechne ROI, Nettogewinn oder Nettoverlust und den zum Kostenausgleich nötigen Endwert. Berücksichtige Gebühren, weitere Kosten und Einnahmen wie Dividenden oder Miete.",
+      },
+      en: {
+        name: "Return on Investment (ROI) Calculator",
+        description:
+          "Calculate ROI, net profit or loss and the final value needed to break even. Include fees, other costs and income such as dividends or rent.",
+      },
+      es: {
+        name: "Calculadora de rentabilidad de la inversión (ROI)",
+        description:
+          "Calcula el ROI, el beneficio o la pérdida neta y el valor final necesario para recuperar los costes. Incluye comisiones, otros costes e ingresos como dividendos o alquileres.",
+      },
+      fr: {
+        name: "Calculateur de retour sur investissement (ROI)",
+        description:
+          "Calculez le ROI, le gain ou la perte nette et la valeur finale nécessaire pour couvrir les coûts. Incluez les frais, les autres coûts et les revenus comme les dividendes ou les loyers.",
+      },
+      he: {
+        name: "מחשבון תשואה על השקעה (ROI)",
+        description:
+          "חשבו תשואה על השקעה, רווח או הפסד נקי ואת השווי הסופי הדרוש לאיזון. ניתן לכלול עמלות, עלויות נוספות והכנסות כמו דיבידנדים או שכר דירה.",
+      },
+      hi: {
+        name: "निवेश पर रिटर्न (ROI) कैलकुलेटर",
+        description:
+          "ROI, शुद्ध लाभ या हानि और लागत पूरी करने के लिए आवश्यक अंतिम मूल्य की गणना करें। फीस, अन्य लागत और लाभांश या किराए जैसी आय शामिल करें।",
+      },
+      id: {
+        name: "Kalkulator Pengembalian Investasi (ROI)",
+        description:
+          "Hitung ROI, laba atau rugi bersih, dan nilai akhir yang diperlukan untuk mencapai titik impas. Sertakan biaya dan pendapatan seperti dividen atau sewa.",
+      },
+      it: {
+        name: "Calcolatore del ritorno sull’investimento (ROI)",
+        description:
+          "Calcola il ROI, il profitto o la perdita netta e il valore finale necessario per recuperare i costi. Includi commissioni, altri costi e redditi come dividendi o affitti.",
+      },
+      ja: {
+        name: "投資利益率（ROI）計算ツール",
+        description:
+          "ROI、純損益、損益分岐に必要な最終価値を計算します。手数料やその他の費用、配当や賃料などの収入も含められます。",
+      },
+      ko: {
+        name: "투자수익률(ROI) 계산기",
+        description:
+          "투자수익률, 순손익과 손익분기점에 필요한 최종 가치를 계산합니다. 수수료와 기타 비용, 배당금이나 임대료 같은 수입을 포함할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pulangan Pelaburan (ROI)",
+        description:
+          "Kira ROI, untung atau rugi bersih dan nilai akhir yang diperlukan untuk pulang modal. Sertakan yuran, kos lain dan pendapatan seperti dividen atau sewa.",
+      },
+      nl: {
+        name: "Rendement op investering (ROI) berekenen",
+        description:
+          "Bereken de ROI, de nettowinst of het nettoverlies en de eindwaarde die nodig is om de kosten terug te verdienen. Neem kosten en inkomsten zoals dividend of huur mee.",
+      },
+      no: {
+        name: "Kalkulator for avkastning på investering (ROI)",
+        description:
+          "Beregn ROI, netto gevinst eller tap og sluttverdien som trengs for å dekke kostnadene. Ta med gebyrer, andre kostnader og inntekter som utbytte eller leie.",
+      },
+      pl: {
+        name: "Kalkulator zwrotu z inwestycji (ROI)",
+        description:
+          "Oblicz ROI, zysk lub stratę netto oraz wartość końcową potrzebną do wyjścia na zero. Uwzględnij opłaty, inne koszty i dochody, takie jak dywidendy czy czynsz.",
+      },
+      pt: {
+        name: "Calculadora de retorno sobre o investimento (ROI)",
+        description:
+          "Calcule o ROI, o lucro ou prejuízo líquido e o valor final necessário para recuperar os custos. Inclua taxas, outros custos e rendimentos como dividendos ou aluguéis.",
+      },
+      ru: {
+        name: "Калькулятор доходности инвестиций (ROI)",
+        description:
+          "Рассчитайте ROI, чистую прибыль или убыток и итоговую стоимость для безубыточности. Учтите комиссии, другие расходы и доходы, например дивиденды или аренду.",
+      },
+      sv: {
+        name: "Kalkylator för avkastning på investering (ROI)",
+        description:
+          "Beräkna ROI, nettovinst eller nettoförlust och det slutvärde som krävs för att täcka kostnaderna. Ta med avgifter, andra kostnader och inkomster som utdelning eller hyra.",
+      },
+      th: {
+        name: "เครื่องคำนวณผลตอบแทนจากการลงทุน (ROI)",
+        description:
+          "คำนวณ ROI กำไรหรือขาดทุนสุทธิ และมูลค่าสุดท้ายที่ต้องมีเพื่อให้คุ้มทุน รวมค่าธรรมเนียม ต้นทุนอื่น และรายได้ เช่น เงินปันผลหรือค่าเช่า",
+      },
+      tr: {
+        name: "Yatırım Getirisi (ROI) Hesaplama",
+        description:
+          "ROI, net kâr veya zarar ve başabaş için gereken son değeri hesaplayın. Komisyonları, diğer maliyetleri ve temettü veya kira gibi gelirleri ekleyin.",
+      },
+      vi: {
+        name: "Máy tính lợi tức đầu tư (ROI)",
+        description:
+          "Tính ROI, lãi hoặc lỗ ròng và giá trị cuối kỳ cần thiết để hòa vốn. Tính cả phí, chi phí khác và thu nhập như cổ tức hoặc tiền thuê.",
+      },
+      "zh-CN": {
+        name: "投资回报率（ROI）计算器",
+        description:
+          "输入初始投资和期末价值，计算投资回报率、净盈亏和回本所需的最低期末价值。可计入手续费、股息和租金。",
+      },
+      "zh-TW": {
+        name: "投資報酬率（ROI）計算機",
+        description:
+          "計算投資報酬率、淨損益及損益兩平所需的期末價值。可納入費用、其他成本及股息或租金等收入。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "cagr-calculator",
+      "xirr-calculator",
+      "stock-profit-calculator",
+      "roas-calculator",
+    ],
   },
   "roman-numeral-converter": {
     slug: "roman-numeral-converter",

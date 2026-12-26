@@ -1,0 +1,22 @@
+{
+  "initial": "Inwestycja początkowa",
+  "final": "Wartość końcowa lub kwota ze sprzedaży",
+  "costs": "Dodatkowe koszty",
+  "income": "Otrzymany dochód",
+  "optional": "opcjonalnie",
+  "hint": "Użyj jednej waluty. Wpisuj kwoty bez symboli waluty i separatorów tysięcy.",
+  "positive": "Wpisz kwotę większą od zera, z maksymalnie dwoma miejscami po przecinku.",
+  "invalid": "Wpisz zero lub kwotę dodatnią, z maksymalnie dwoma miejscami po przecinku.",
+  "empty": "Wpisz inwestycję początkową i wartość końcową, aby zobaczyć zwrot.",
+  "roi": "Zwrot z inwestycji (ROI)",
+  "profit": "Zysk lub strata netto",
+  "totalCost": "Koszt całkowity",
+  "totalValue": "Wartość końcowa + otrzymany dochód",
+  "breakEven": "Minimalna wartość końcowa potrzebna do wyjścia na zero",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "tooLong": "Wpisz maksymalnie 30 cyfr przed przecinkiem."
+}

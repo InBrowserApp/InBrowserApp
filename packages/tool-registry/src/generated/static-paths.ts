@@ -86850,6 +86850,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "roi-calculator",
+    language: "ar",
+  },
+  {
+    slug: "roi-calculator",
+    language: "de",
+  },
+  {
+    slug: "roi-calculator",
+    language: "en",
+  },
+  {
+    slug: "roi-calculator",
+    language: "es",
+  },
+  {
+    slug: "roi-calculator",
+    language: "fr",
+  },
+  {
+    slug: "roi-calculator",
+    language: "he",
+  },
+  {
+    slug: "roi-calculator",
+    language: "hi",
+  },
+  {
+    slug: "roi-calculator",
+    language: "id",
+  },
+  {
+    slug: "roi-calculator",
+    language: "it",
+  },
+  {
+    slug: "roi-calculator",
+    language: "ja",
+  },
+  {
+    slug: "roi-calculator",
+    language: "ko",
+  },
+  {
+    slug: "roi-calculator",
+    language: "ms",
+  },
+  {
+    slug: "roi-calculator",
+    language: "nl",
+  },
+  {
+    slug: "roi-calculator",
+    language: "no",
+  },
+  {
+    slug: "roi-calculator",
+    language: "pl",
+  },
+  {
+    slug: "roi-calculator",
+    language: "pt",
+  },
+  {
+    slug: "roi-calculator",
+    language: "ru",
+  },
+  {
+    slug: "roi-calculator",
+    language: "sv",
+  },
+  {
+    slug: "roi-calculator",
+    language: "th",
+  },
+  {
+    slug: "roi-calculator",
+    language: "tr",
+  },
+  {
+    slug: "roi-calculator",
+    language: "vi",
+  },
+  {
+    slug: "roi-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "roi-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "roman-numeral-converter",
     language: "ar",
   },

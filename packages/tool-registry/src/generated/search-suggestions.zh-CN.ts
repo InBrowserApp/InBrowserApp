@@ -4723,6 +4723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-generator",
   },
   {
+    category: "finance",
+    name: "投资回报率（ROI）计算器",
+    slug: "roi-calculator",
+  },
+  {
     category: "math",
     name: "罗马数字 ↔ 阿拉伯数字转换器",
     slug: "roman-numeral-converter",

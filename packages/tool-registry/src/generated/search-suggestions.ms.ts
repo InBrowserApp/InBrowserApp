@@ -4723,6 +4723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-generator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Pulangan Pelaburan (ROI)",
+    slug: "roi-calculator",
+  },
+  {
     category: "math",
     name: "Penukar Arab ↔ Rom",
     slug: "roman-numeral-converter",

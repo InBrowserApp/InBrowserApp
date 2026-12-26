@@ -1,0 +1,22 @@
+{
+  "initial": "Investasi awal",
+  "final": "Nilai akhir atau hasil penjualan",
+  "costs": "Biaya tambahan",
+  "income": "Pendapatan yang diterima",
+  "optional": "opsional",
+  "hint": "Gunakan satu mata uang. Masukkan angka tanpa simbol mata uang atau pemisah ribuan.",
+  "positive": "Masukkan jumlah di atas nol dengan maksimal dua angka desimal.",
+  "invalid": "Masukkan nol atau jumlah positif dengan maksimal dua angka desimal.",
+  "empty": "Masukkan investasi awal dan nilai akhir untuk melihat hasilnya.",
+  "roi": "Pengembalian investasi (ROI)",
+  "profit": "Laba atau rugi bersih",
+  "totalCost": "Total biaya",
+  "totalValue": "Nilai akhir + pendapatan diterima",
+  "breakEven": "Nilai akhir minimum untuk impas",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "tooLong": "Masukkan maksimal 30 digit sebelum koma."
+}

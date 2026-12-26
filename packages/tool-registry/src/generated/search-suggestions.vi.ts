@@ -4723,6 +4723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-generator",
   },
   {
+    category: "finance",
+    name: "Máy tính lợi tức đầu tư (ROI)",
+    slug: "roi-calculator",
+  },
+  {
     category: "math",
     name: "Trình Chuyển Đổi Ả Rập ↔ La Mã",
     slug: "roman-numeral-converter",

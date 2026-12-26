@@ -4723,6 +4723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-generator",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณผลตอบแทนจากการลงทุน (ROI)",
+    slug: "roi-calculator",
+  },
+  {
     category: "math",
     name: "ตัวแปลงอารบิก ↔ โรมัน",
     slug: "roman-numeral-converter",

@@ -1,0 +1,22 @@
+{
+  "initial": "Opprinnelig investering",
+  "final": "Sluttverdi eller salgssum",
+  "costs": "Ekstra kostnader",
+  "income": "Mottatte inntekter",
+  "optional": "valgfritt",
+  "hint": "Bruk én valuta. Skriv inn beløp uten valutasymboler eller tusenskilletegn.",
+  "positive": "Skriv inn et beløp over null med opptil to desimaler.",
+  "invalid": "Skriv inn null eller et positivt beløp med opptil to desimaler.",
+  "empty": "Skriv inn opprinnelig investering og sluttverdi for å se avkastningen.",
+  "roi": "Avkastning på investering (ROI)",
+  "profit": "Netto gevinst eller tap",
+  "totalCost": "Totalkostnad",
+  "totalValue": "Sluttverdi + mottatte inntekter",
+  "breakEven": "Laveste sluttverdi for å dekke kostnadene",
+  "example": "Prøv eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "tooLong": "Skriv inn maksimalt 30 sifre før kommaet."
+}

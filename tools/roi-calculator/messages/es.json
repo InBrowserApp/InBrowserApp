@@ -1,0 +1,22 @@
+{
+  "initial": "Inversión inicial",
+  "final": "Valor final o importe de venta",
+  "costs": "Costes adicionales",
+  "income": "Ingresos recibidos",
+  "optional": "opcional",
+  "hint": "Usa una sola moneda. Introduce los importes sin símbolos de moneda ni separadores de miles.",
+  "positive": "Introduce un importe mayor que cero con hasta dos decimales.",
+  "invalid": "Introduce cero o un importe positivo con hasta dos decimales.",
+  "empty": "Introduce la inversión inicial y el valor final para ver la rentabilidad.",
+  "roi": "Rentabilidad de la inversión (ROI)",
+  "profit": "Beneficio o pérdida neta",
+  "totalCost": "Coste total",
+  "totalValue": "Valor final + ingresos recibidos",
+  "breakEven": "Valor final mínimo para recuperar los costes",
+  "example": "Probar ejemplo",
+  "clear": "Borrar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "tooLong": "Introduce un máximo de 30 dígitos en la parte entera."
+}

@@ -4723,6 +4723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-generator",
   },
   {
+    category: "finance",
+    name: "حاسبة العائد على الاستثمار (ROI)",
+    slug: "roi-calculator",
+  },
+  {
     category: "math",
     name: "محول الأرقام العربية ↔ الرومانية",
     slug: "roman-numeral-converter",

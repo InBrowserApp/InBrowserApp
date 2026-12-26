@@ -1,0 +1,22 @@
+{
+  "initial": "Investimento inicial",
+  "final": "Valor final ou valor da venda",
+  "costs": "Custos adicionais",
+  "income": "Rendimentos recebidos",
+  "optional": "opcional",
+  "hint": "Use uma única moeda. Digite os valores sem símbolos de moeda ou separadores de milhar.",
+  "positive": "Digite um valor maior que zero com até duas casas decimais.",
+  "invalid": "Digite zero ou um valor positivo com até duas casas decimais.",
+  "empty": "Informe o investimento inicial e o valor final para ver o retorno.",
+  "roi": "Retorno sobre o investimento (ROI)",
+  "profit": "Lucro ou prejuízo líquido",
+  "totalCost": "Custo total",
+  "totalValue": "Valor final + rendimentos recebidos",
+  "breakEven": "Valor final mínimo para recuperar os custos",
+  "example": "Testar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "tooLong": "Use no máximo 30 dígitos antes da vírgula."
+}

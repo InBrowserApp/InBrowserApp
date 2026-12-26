@@ -4723,6 +4723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-generator",
   },
   {
+    category: "finance",
+    name: "ROI-Rechner für die Kapitalrendite",
+    slug: "roi-calculator",
+  },
+  {
     category: "math",
     name: "Arabisch ↔ Römisch Konverter",
     slug: "roman-numeral-converter",

@@ -1,0 +1,22 @@
+{
+  "initial": "Initial investment",
+  "final": "Final value or sale proceeds",
+  "costs": "Additional costs",
+  "income": "Income received",
+  "optional": "optional",
+  "hint": "Use one currency. Enter amounts without currency symbols or thousands separators.",
+  "positive": "Enter an amount above zero with up to two decimal places.",
+  "invalid": "Enter zero or a positive amount with up to two decimal places.",
+  "empty": "Enter the initial investment and final value to see your return.",
+  "roi": "Return on investment (ROI)",
+  "profit": "Net profit or loss",
+  "totalCost": "Total cost",
+  "totalValue": "Final value + income received",
+  "breakEven": "Minimum final value to break even",
+  "example": "Try example",
+  "clear": "Clear",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "tooLong": "Enter at most 30 digits before the decimal point."
+}

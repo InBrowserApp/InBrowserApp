@@ -1,0 +1,22 @@
+{
+  "initial": "Pelaburan awal",
+  "final": "Nilai akhir atau hasil jualan",
+  "costs": "Kos tambahan",
+  "income": "Pendapatan diterima",
+  "optional": "pilihan",
+  "hint": "Gunakan satu mata wang. Masukkan jumlah tanpa simbol mata wang atau pemisah ribu.",
+  "positive": "Masukkan jumlah lebih daripada sifar dengan sehingga dua tempat perpuluhan.",
+  "invalid": "Masukkan sifar atau jumlah positif dengan sehingga dua tempat perpuluhan.",
+  "empty": "Masukkan pelaburan awal dan nilai akhir untuk melihat pulangan.",
+  "roi": "Pulangan pelaburan (ROI)",
+  "profit": "Untung atau rugi bersih",
+  "totalCost": "Jumlah kos",
+  "totalValue": "Nilai akhir + pendapatan diterima",
+  "breakEven": "Nilai akhir minimum untuk pulang modal",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "tooLong": "Masukkan maksimum 30 digit sebelum titik perpuluhan."
+}
