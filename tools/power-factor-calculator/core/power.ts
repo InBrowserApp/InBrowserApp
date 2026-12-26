@@ -40,13 +40,12 @@ export function calculate(values: Readings, known: Known, lang: string) {
   }
   const apparent = known === "apparent" ? input : active.div(input)
   const factor = known === "factor" ? input : active.div(input)
-  const reactive = apparent.pow(2).minus(active.pow(2)).sqrt()
+  const reactiveAt = (s: Decimal) => s.pow(2).minus(active.pow(2)).sqrt()
+  const reactive = reactiveAt(apparent)
   const current = { active, apparent, factor, reactive }
   if (!target) return { errors, current }
   const met = factor.gte(target)
   const after = met ? apparent : active.div(target)
-  const correction = met
-    ? new D(0)
-    : reactive.minus(after.pow(2).minus(active.pow(2)).sqrt())
-  return { errors, current, plan: { after, correction, met } }
+  const correction = met ? new D(0) : reactive.minus(reactiveAt(after))
+  return { errors, current, plan: { target, after, correction, met } }
 }

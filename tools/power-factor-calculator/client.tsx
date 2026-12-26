@@ -44,13 +44,30 @@ export default function PowerFactorCalculator({
       ? "< " + number(0.001)
       : number(n.toFixed() as `${number}`)
   }
+  function displayFactor(factor: Decimal, target?: Decimal) {
+    // Rounding must not make a load appear to meet a target it falls short of.
+    const digits = Math.max(6, target?.decimalPlaces() ?? 0)
+    const format = new Intl.NumberFormat(lang, {
+      maximumFractionDigits: digits,
+    }).format
+    const rounded = factor.toDecimalPlaces(digits)
+    if (rounded.isZero()) return "< " + format(10 ** -digits)
+    const bound = target && factor.lt(target) ? target : 1
+    const prefix = factor.lt(bound) && rounded.gte(bound) ? "< " : ""
+    return prefix + format(rounded.toFixed() as `${number}`)
+  }
   function field(key: keyof Readings) {
     const error = errors[key]
     return (
       <div className="grid min-w-0 gap-1.5">
         <label className="text-sm font-medium" htmlFor={id + key}>
           {m[key]}
-          {units[key] && <bdi> ({units[key]})</bdi>}
+          {units[key] && (
+            <>
+              {" "}
+              <bdi dir="ltr">({units[key]})</bdi>
+            </>
+          )}
         </label>
         <Input
           ref={key === "active" ? first : undefined}
@@ -135,11 +152,7 @@ export default function PowerFactorCalculator({
           <h2 className="font-semibold">{m.factor}</h2>
           <strong className="text-4xl font-semibold tabular-nums">
             <bdi dir="ltr">
-              {current
-                ? current.factor.lt(1) && current.factor.gte("0.9995")
-                  ? "< " + number(1)
-                  : display(current.factor)
-                : "—"}
+              {current ? displayFactor(current.factor, plan?.target) : "—"}
             </bdi>
           </strong>
           <dl className="grid gap-3">
