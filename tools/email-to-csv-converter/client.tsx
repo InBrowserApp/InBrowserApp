@@ -52,6 +52,7 @@ export default function EmailToCsv({
       if (!controller.signal.aborted) throw error
     }
   }
+  const hasRows = batch && batch.rows.length > 0
   const count = (label: string, n: number) =>
     label.replace("{count}", n.toLocaleString(lang))
   return (
@@ -80,7 +81,7 @@ export default function EmailToCsv({
                 </>
               )}
             </p>
-            {batch && batch.rows.length > 0 && (
+            {hasRows && (
               <Button
                 className="h-auto min-h-10 whitespace-normal"
                 onClick={() =>
@@ -100,23 +101,21 @@ export default function EmailToCsv({
             </Button>
           </div>
           {batch && batch.skipped.length > 0 && (
-            <div
-              role="alert"
-              className="grid gap-2 rounded-lg border border-destructive/30 p-3 text-sm"
-            >
-              <p className="font-medium text-destructive">
+            <div className="grid gap-2 rounded-lg border border-destructive/30 p-3 text-sm">
+              <p role="alert" className="font-medium text-destructive">
                 {count(m.skipped, batch.skipped.length)}
               </p>
-              <ul className="max-h-32 space-y-1 overflow-auto">
-                {batch.skipped.map(({ name, reason }, i) => (
-                  <li key={i}>
-                    <bdi className="font-medium">{name}</bdi> — {m[reason]}
-                  </li>
-                ))}
-              </ul>
+              <p className="max-h-32 overflow-auto whitespace-pre-wrap">
+                {batch.skipped
+                  .map(
+                    ({ name, reason }) =>
+                      "\u2068" + name + "\u2069 — " + m[reason]
+                  )
+                  .join("\n")}
+              </p>
             </div>
           )}
-          {batch && batch.rows.length > 0 && (
+          {hasRows && (
             <>
               {batch.rows.length > 10 && (
                 <p className="text-sm text-muted-foreground">{m.preview}</p>
@@ -127,7 +126,7 @@ export default function EmailToCsv({
                     key={i}
                     className="grid min-w-0 gap-x-4 gap-y-1 p-3 sm:grid-cols-2"
                   >
-                    <div className="grid min-w-0 gap-1">
+                    <div className="grid min-w-0 content-start gap-1">
                       <bdi className="font-medium">
                         {row.subject || row.filename}
                       </bdi>
@@ -136,7 +135,9 @@ export default function EmailToCsv({
                           {row.filename}
                         </bdi>
                       )}
-                      <bdi className="text-muted-foreground">{row.date}</bdi>
+                      {row.date && (
+                        <bdi className="text-muted-foreground">{row.date}</bdi>
+                      )}
                     </div>
                     <div className="grid min-w-0 content-start gap-1">
                       {(["from", "to", "cc"] as const).map(

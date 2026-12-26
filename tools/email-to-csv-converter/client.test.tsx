@@ -53,6 +53,7 @@ test("summarizes attachments and flags incomplete records", async () => {
   vi.mocked(openEmail)
     .mockResolvedValueOnce({
       ...email,
+      subject: "Quote; final; =1+1",
       notices: ["attachmentError"],
       attachments: [
         {
@@ -60,6 +61,12 @@ test("summarizes attachments and flags incomplete records", async () => {
           type: "application/pdf",
           size: 0,
           kind: "attachment",
+        },
+        {
+          name: "@SUM.pdf",
+          kind: "attachment",
+          size: 1,
+          type: "application/pdf",
         },
       ],
     })
@@ -71,10 +78,13 @@ test("summarizes attachments and flags incomplete records", async () => {
     vi.fn()
   )
   expect(rows[0]).toMatchObject({
-    names: "quote.pdf",
-    count: 1,
+    names: "quote.pdf; @SUM.pdf",
+    count: 2,
     note: m.partial,
   })
+  const text = await csvFile(rows, m).text()
+  expect(text).toContain("Quote; final;' =1+1")
+  expect(text).toContain("quote.pdf;' @SUM.pdf")
   expect(rows[1]?.note).toBe(m.partial)
 })
 test("loads examples, downloads and clears", async () => {
@@ -101,6 +111,7 @@ test("cancels a pending read and allows a replacement", async () => {
     },
   })
   await screen.findByText(m.preview)
-  expect(screen.getByRole("alert").textContent).toContain(m.invalid)
+  expect(screen.getByRole("alert").textContent).toBe("Skipped files: 1")
+  expect(screen.getByText(/No readable message headers/)).toBeTruthy()
   expect(screen.getAllByText("a@example.org")).toHaveLength(10)
 })

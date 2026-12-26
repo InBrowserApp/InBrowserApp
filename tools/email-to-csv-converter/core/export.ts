@@ -13,7 +13,7 @@ const columns = [
   "names",
   "note",
 ] as const
-export type Row = Record<(typeof columns)[number], string | number>
+type Row = Record<(typeof columns)[number], string | number>
 export type Batch = {
   rows: Row[]
   skipped: { name: string; reason: Failure }[]
@@ -61,10 +61,17 @@ export async function collect(
   return batch
 }
 export function csvFile(rows: Row[], m: Messages) {
+  // A spreadsheet may interpret semicolons or tabs as additional delimiters.
+  const guard = (cell: string | number) =>
+    typeof cell === "number"
+      ? cell
+      : cell.replace(
+          /(^|[;\t\r\n])(?=[\p{Default_Ignorable_Code_Point}\p{Zs}]*[=+@\-＝＋＠－])/gu,
+          "$1'"
+        )
   const text = writeCsv(
     columns.map((k) => m[k]),
-    rows.map((row) => columns.map((k) => row[k])),
-    /^[\s\p{Cf}]*[=+@\-＝＋＠－]/u
+    rows.map((row) => columns.map((k) => guard(row[k])))
   )
   return new Blob(["\uFEFF", text], { type: "text/csv;charset=utf-8" })
 }
