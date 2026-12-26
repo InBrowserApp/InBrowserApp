@@ -33,3 +33,9 @@ const IntroSection = resolveLocale<AstroComponentFactory>(
     <IntroSection />
   </ToolArticle>
 </ToolPageShell>
+<style is:global>
+  /* Keep Chromium from traversing closed disclosures during large pastes. */
+  body:has([data-combination-editor]) details:not([open])::details-content {
+    display: none;
+  }
+</style>

@@ -45,6 +45,7 @@ export default function ListCombinationGenerator({
   }
   return (
     <fieldset
+      data-combination-editor=""
       disabled={!ready}
       className="grid min-w-0 gap-4 [overflow-wrap:anywhere]"
     >
