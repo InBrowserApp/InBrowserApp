@@ -167,7 +167,9 @@ export async function extract(file: File) {
           link: { sheet, address, target, label },
         })
       }
-      let address = "",
+      let rowIndex = -1,
+        previous = "",
+        address = "",
         type = "",
         value = "",
         formula = "",
@@ -178,8 +180,18 @@ export async function extract(file: File) {
         path,
         (tag) => {
           const a = tag.attributes
-          if (tag.local === "c") {
-            address = a.r?.value ?? ""
+          if (tag.local === "row") {
+            rowIndex = a.r ? Number(a.r.value) - 1 : rowIndex + 1
+            previous = ""
+          } else if (tag.local === "c") {
+            // OOXML permits implicit positions. Explicit references can skip columns.
+            address =
+              a.r?.value ??
+              cellAddress(
+                rowIndex,
+                previous ? parseRange(previous)!.s.c + 1 : 0
+              )
+            previous = address
             type = a.t?.value ?? ""
             value = formula = sharedId = ""
           } else if (tag.local === "f") {

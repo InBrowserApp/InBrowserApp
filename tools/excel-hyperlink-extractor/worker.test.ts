@@ -120,3 +120,21 @@ test("uses each saved label for shared literal targets and skips calculated targ
     ["$b$5:C6", "https://example.org/?x=1&y=2", "Header"],
   ])
 })
+
+test("infers omitted cell references after row and column gaps", async () => {
+  const rows = await extract(
+    book(
+      `<row r="7">
+         <c><f>HYPERLINK("https://example.org","First")</f></c>
+         <c r="D7"/><c t="inlineStr"><is><t>Fifth</t></is></c>
+       </row>
+       <row><c><f>HYPERLINK("#A7","Back")</f></c></row>`,
+      '<hyperlink ref="E7" r:id="u"/>'
+    )
+  )
+  expect(rows.map(({ address, label }) => [address, label])).toEqual([
+    ["A7", "First"],
+    ["E7", "Fifth"],
+    ["A8", "Back"],
+  ])
+})
