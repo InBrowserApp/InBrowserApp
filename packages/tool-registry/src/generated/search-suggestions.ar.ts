@@ -1608,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dimensional-weight-calculator",
   },
   {
+    category: "science",
+    name: "حاسبة طول الهوائي ثنائي القطب",
+    slug: "dipole-antenna-length-calculator",
+  },
+  {
     category: "time",
     name: "مولّد طوابع Discord الزمنية",
     slug: "discord-timestamp-generator",

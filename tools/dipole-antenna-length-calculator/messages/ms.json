@@ -1,0 +1,23 @@
+{
+  "target": "Frekuensi sasaran",
+  "retune": "Laraskan dipol sedia ada",
+  "measured": "Frekuensi resonans yang diukur",
+  "current": "Panjang semasa satu lengan",
+  "unit": "Unit panjang",
+  "example": "Contoh",
+  "clear": "Kosongkan",
+  "invalid": "Masukkan nombor perpuluhan positif tanpa pemisah ribu.",
+  "range": "Gunakan nilai antara 0.000001 dan 1000000.",
+  "prompt": "Masukkan frekuensi untuk menganggarkan panjang wayar.",
+  "incomplete": "Isi ketiga-tiga nilai untuk mengira pelarasan.",
+  "leg": "Panjang setiap lengan",
+  "total": "Jumlah panjang wayar",
+  "trim": "Pendekkan setiap lengan sebanyak",
+  "add": "Panjangkan setiap lengan sebanyak",
+  "same": "Pada sasaran. Tiada perubahan panjang diperlukan.",
+  "hint": "Tinggalkan wayar tambahan pada kedua-dua hujung. Ukur resonans di tempat pemasangan sebelum memotong.",
+  "tuneHint": "Laraskan kedua-dua hujung secara sama dalam langkah kecil dan ukur semula.",
+  "copy": "Salin keputusan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

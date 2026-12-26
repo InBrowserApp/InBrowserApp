@@ -1608,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dimensional-weight-calculator",
   },
   {
+    category: "science",
+    name: "Calcul de la longueur d’une antenne dipôle",
+    slug: "dipole-antenna-length-calculator",
+  },
+  {
     category: "time",
     name: "Générateur de timestamps Discord",
     slug: "discord-timestamp-generator",

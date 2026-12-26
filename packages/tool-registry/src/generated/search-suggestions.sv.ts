@@ -1608,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dimensional-weight-calculator",
   },
   {
+    category: "science",
+    name: "Beräkna dipolantennens längd",
+    slug: "dipole-antenna-length-calculator",
+  },
+  {
     category: "time",
     name: "Discord-tidsstämpelgenerator",
     slug: "discord-timestamp-generator",

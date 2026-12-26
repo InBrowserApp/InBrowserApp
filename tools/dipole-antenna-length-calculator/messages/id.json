@@ -1,0 +1,23 @@
+{
+  "target": "Frekuensi target",
+  "retune": "Sesuaikan dipol yang ada",
+  "measured": "Frekuensi resonansi terukur",
+  "current": "Panjang satu lengan saat ini",
+  "unit": "Satuan panjang",
+  "example": "Contoh",
+  "clear": "Hapus",
+  "invalid": "Masukkan angka desimal positif tanpa pemisah ribuan.",
+  "range": "Gunakan nilai antara 0,000001 dan 1000000.",
+  "prompt": "Masukkan frekuensi untuk memperkirakan panjang kawat.",
+  "incomplete": "Isi ketiga nilai untuk menghitung penyesuaian.",
+  "leg": "Panjang setiap lengan",
+  "total": "Total panjang kawat",
+  "trim": "Pendekkan setiap lengan sebesar",
+  "add": "Panjangkan setiap lengan sebesar",
+  "same": "Sesuai target. Panjang tidak perlu diubah.",
+  "hint": "Sisakan kawat ekstra di kedua ujung. Ukur resonansi di tempat sebelum memotong.",
+  "tuneHint": "Sesuaikan kedua ujung secara sama dalam langkah kecil dan ukur lagi.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

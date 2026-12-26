@@ -1,0 +1,23 @@
+{
+  "target": "Częstotliwość docelowa",
+  "retune": "Dopasuj istniejący dipol",
+  "measured": "Zmierzona częstotliwość rezonansowa",
+  "current": "Obecna długość jednego ramienia",
+  "unit": "Jednostka długości",
+  "example": "Przykład",
+  "clear": "Wyczyść",
+  "invalid": "Wpisz dodatnią liczbę dziesiętną bez separatorów tysięcy.",
+  "range": "Użyj wartości od 0,000001 do 1000000.",
+  "prompt": "Wpisz częstotliwość, aby oszacować długości przewodu.",
+  "incomplete": "Wpisz wszystkie trzy wartości, aby obliczyć korektę.",
+  "leg": "Długość każdego ramienia",
+  "total": "Całkowita długość przewodu",
+  "trim": "Skróć każde ramię o",
+  "add": "Wydłuż każde ramię o",
+  "same": "Cel osiągnięty. Zmiana długości nie jest potrzebna.",
+  "hint": "Zostaw zapas przewodu na obu końcach. Przed skróceniem zmierz rezonans w miejscu instalacji.",
+  "tuneHint": "Reguluj oba końce jednakowo małymi krokami i mierz ponownie.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

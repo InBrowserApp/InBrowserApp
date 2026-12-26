@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de comprimento de antena dipolo",
+  "description": "Estime o comprimento total e o de cada braço de um dipolo de meia onda. Use a frequência de ressonância medida para calcular quanto cortar ou adicionar em cada lado."
+}

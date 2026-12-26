@@ -1,0 +1,4 @@
+{
+  "name": "Beregn lengden på en dipolantenne",
+  "description": "Anslå total ledningslengde og hvert bein i en halvbølgedipol i metriske og amerikanske enheter. Bruk målt resonans til å finne hvor mye hver side bør forkortes eller forlenges."
+}

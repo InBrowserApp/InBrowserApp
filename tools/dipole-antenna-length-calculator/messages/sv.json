@@ -1,0 +1,23 @@
+{
+  "target": "Målfrekvens",
+  "retune": "Justera en befintlig dipol",
+  "measured": "Uppmätt resonansfrekvens",
+  "current": "Nuvarande längd på ett ben",
+  "unit": "Längdenhet",
+  "example": "Exempel",
+  "clear": "Rensa",
+  "invalid": "Ange ett positivt decimaltal utan tusentalsavgränsare.",
+  "range": "Använd ett värde mellan 0,000001 och 1000000.",
+  "prompt": "Ange frekvensen för att uppskatta trådlängderna.",
+  "incomplete": "Fyll i alla tre värdena för att beräkna justeringen.",
+  "leg": "Längd per ben",
+  "total": "Total trådlängd",
+  "trim": "Korta varje ben med",
+  "add": "Förläng varje ben med",
+  "same": "På målet. Ingen längdändring behövs.",
+  "hint": "Lämna extra tråd i båda ändar. Mät resonansen på plats innan du klipper.",
+  "tuneHint": "Justera båda ändarna lika mycket i små steg och mät igen.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

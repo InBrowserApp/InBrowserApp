@@ -1608,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dimensional-weight-calculator",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณความยาวสายอากาศไดโพล",
+    slug: "dipole-antenna-length-calculator",
+  },
+  {
     category: "time",
     name: "ตัวสร้างการประทับเวลา Discord",
     slug: "discord-timestamp-generator",

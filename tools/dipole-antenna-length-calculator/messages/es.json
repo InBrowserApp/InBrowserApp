@@ -1,0 +1,23 @@
+{
+  "target": "Frecuencia objetivo",
+  "retune": "Ajustar un dipolo existente",
+  "measured": "Frecuencia de resonancia medida",
+  "current": "Longitud actual de un brazo",
+  "unit": "Unidad de longitud",
+  "example": "Ejemplo",
+  "clear": "Borrar",
+  "invalid": "Introduce un decimal positivo sin separadores de miles.",
+  "range": "Usa un valor entre 0,000001 y 1000000.",
+  "prompt": "Introduce la frecuencia para estimar las longitudes del cable.",
+  "incomplete": "Completa los tres valores para calcular el ajuste.",
+  "leg": "Longitud de cada brazo",
+  "total": "Longitud total del cable",
+  "trim": "Acortar cada brazo",
+  "add": "Alargar cada brazo",
+  "same": "En el objetivo. No hace falta cambiar la longitud.",
+  "hint": "Deja cable adicional en ambos extremos. Mide la resonancia en su posición antes de cortar.",
+  "tuneHint": "Ajusta ambos extremos por igual en pasos pequeños y vuelve a medir.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

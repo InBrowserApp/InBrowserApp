@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo della lunghezza di un’antenna a dipolo",
+  "description": "Stima la lunghezza totale e quella di ogni braccio di un dipolo a mezz’onda. Usa la risonanza misurata per calcolare quanto accorciare o allungare ogni lato."
+}

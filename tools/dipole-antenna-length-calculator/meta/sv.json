@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna dipolantennens längd",
+  "description": "Uppskatta total trådlängd och varje ben på en halvvågsdipol i metriska och amerikanska enheter. Använd uppmätt resonans för att se hur mycket varje sida ska kortas eller förlängas."
+}

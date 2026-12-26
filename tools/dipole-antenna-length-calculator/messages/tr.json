@@ -1,0 +1,23 @@
+{
+  "target": "Hedef frekans",
+  "retune": "Mevcut dipolü ayarla",
+  "measured": "Ölçülen rezonans frekansı",
+  "current": "Bir kolun mevcut uzunluğu",
+  "unit": "Uzunluk birimi",
+  "example": "Örnek",
+  "clear": "Temizle",
+  "invalid": "Binlik ayırıcı olmadan pozitif ondalık sayı girin.",
+  "range": "0,000001 ile 1000000 arasında değer kullanın.",
+  "prompt": "Tel uzunluklarını tahmin etmek için frekansı girin.",
+  "incomplete": "Ayarlamayı hesaplamak için üç değeri de doldurun.",
+  "leg": "Her kolun uzunluğu",
+  "total": "Toplam tel uzunluğu",
+  "trim": "Her kolu şu kadar kısaltın",
+  "add": "Her kolu şu kadar uzatın",
+  "same": "Hedefte. Uzunluk değişikliği gerekmiyor.",
+  "hint": "İki uçta da fazladan tel bırakın. Kesmeden önce yerinde rezonansı ölçün.",
+  "tuneHint": "İki ucu eşit olarak küçük adımlarla ayarlayıp yeniden ölçün.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

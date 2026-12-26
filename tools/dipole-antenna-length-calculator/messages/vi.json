@@ -1,0 +1,23 @@
+{
+  "target": "Tần số mục tiêu",
+  "retune": "Điều chỉnh anten lưỡng cực hiện có",
+  "measured": "Tần số cộng hưởng đo được",
+  "current": "Chiều dài hiện tại của một nhánh",
+  "unit": "Đơn vị chiều dài",
+  "example": "Ví dụ",
+  "clear": "Xóa",
+  "invalid": "Nhập số thập phân dương không có dấu phân cách hàng nghìn.",
+  "range": "Dùng giá trị từ 0,000001 đến 1000000.",
+  "prompt": "Nhập tần số để ước tính chiều dài dây.",
+  "incomplete": "Điền cả ba giá trị để tính điều chỉnh.",
+  "leg": "Chiều dài mỗi nhánh",
+  "total": "Tổng chiều dài dây",
+  "trim": "Rút ngắn mỗi nhánh",
+  "add": "Kéo dài mỗi nhánh",
+  "same": "Đã đạt mục tiêu, không cần đổi chiều dài.",
+  "hint": "Chừa dây ở cả hai đầu. Đo cộng hưởng tại vị trí lắp trước khi cắt.",
+  "tuneHint": "Điều chỉnh hai đầu bằng nhau từng bước nhỏ rồi đo lại.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

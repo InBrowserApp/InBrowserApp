@@ -207,6 +207,7 @@ export {
   Quote,
   RefreshCcw,
   RectangleHorizontal,
+  Radio,
   Ruler,
   TriangleRight,
   Rss,

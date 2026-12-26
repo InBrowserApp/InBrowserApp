@@ -1608,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dimensional-weight-calculator",
   },
   {
+    category: "science",
+    name: "डाइपोल एंटीना की लंबाई का कैलकुलेटर",
+    slug: "dipole-antenna-length-calculator",
+  },
+  {
     category: "time",
     name: "Discord टाइमस्टैम्प जनरेटर",
     slug: "discord-timestamp-generator",

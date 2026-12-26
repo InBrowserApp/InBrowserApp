@@ -1,0 +1,23 @@
+{
+  "target": "Fréquence cible",
+  "retune": "Ajuster un dipôle existant",
+  "measured": "Fréquence de résonance mesurée",
+  "current": "Longueur actuelle d’un brin",
+  "unit": "Unité de longueur",
+  "example": "Exemple",
+  "clear": "Effacer",
+  "invalid": "Saisissez un nombre décimal positif sans séparateur de milliers.",
+  "range": "Utilisez une valeur entre 0,000001 et 1000000.",
+  "prompt": "Saisissez la fréquence pour estimer les longueurs de fil.",
+  "incomplete": "Renseignez les trois valeurs pour calculer l’ajustement.",
+  "leg": "Longueur de chaque brin",
+  "total": "Longueur totale du fil",
+  "trim": "Raccourcir chaque brin de",
+  "add": "Allonger chaque brin de",
+  "same": "Cible atteinte. Aucun changement de longueur nécessaire.",
+  "hint": "Laissez du fil supplémentaire aux deux extrémités. Mesurez la résonance en place avant de couper.",
+  "tuneHint": "Ajustez les deux extrémités également par petits pas et mesurez à nouveau.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}
