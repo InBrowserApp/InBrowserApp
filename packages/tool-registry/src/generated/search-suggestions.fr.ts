@@ -2208,6 +2208,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fire-calculator",
   },
   {
+    category: "math",
+    name: "Calculateur du test exact de Fisher",
+    slug: "fishers-exact-test-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Convertir FIT en CSV",
     slug: "fit-to-csv-converter",

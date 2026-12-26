@@ -1,0 +1,4 @@
+{
+  "name": "Fisher’s Exact Test Calculator",
+  "description": "Enter a 2×2 contingency table to calculate Fisher’s exact test. Compare the two-sided and one-sided p-values and get the sample odds ratio for two groups."
+}

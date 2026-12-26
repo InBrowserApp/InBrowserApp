@@ -1,0 +1,4 @@
+{
+  "name": "Rechner für den exakten Fisher-Test",
+  "description": "Gib eine 2×2-Kontingenztafel ein, um den exakten Fisher-Test zu berechnen. Vergleiche die zweiseitigen und einseitigen p-Werte und erhalte das Stichproben-Odds-Ratio für zwei Gruppen."
+}
