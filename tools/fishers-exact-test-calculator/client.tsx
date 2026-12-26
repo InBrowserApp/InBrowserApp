@@ -39,8 +39,9 @@ export default function FishersExactTestCalculator({
     if (tail * 10n ** 12n < sum) return "< " + show(1e-12)
     // Scale first since the exact weights may exceed Number.MAX_VALUE.
     const p = Number((tail * 10n ** 24n) / sum) / 1e24
-    if (tail < sum && show(p) === show(1)) return "> " + show(0.999999999)
-    return show(p)
+    const formatted = show(p)
+    if (tail < sum && formatted === show(1)) return "> " + show(0.999999999)
+    return formatted
   }
   const stats =
     result && !issue
@@ -139,7 +140,10 @@ export default function FishersExactTestCalculator({
                         }
                         onPaste={(e) => {
                           const text = e.clipboardData.getData("text/plain")
-                          if (!/[\n\r\t]/.test(text)) return
+                          if (
+                            !/[\n\r\t]/.test(text.replace(/(?:\r\n?|\n)$/, ""))
+                          )
+                            return
                           e.preventDefault()
                           const pasted = range(text)
                           if (pasted) update(pasted)

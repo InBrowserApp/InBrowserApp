@@ -21,6 +21,7 @@ it("loads the example and removes stale results while editing or clearing", () =
   click(m.clear)
   screen.getByText(m.empty)
   expect(paste("1")).toBe(true)
+  expect(paste("42\r\n")).toBe(true)
 })
 it("invalidates exports after a bad paste and recovers with the next table", () => {
   render(<Tool lang="en" messages={m} />)

@@ -16,12 +16,10 @@ export function fisher(a: number, b: number, c: number, d: number) {
   const weightAt = (x: number) => choose(rowA, x) * choose(rowB, yes - x)
   const observed = weightAt(a)
   let weight = weightAt(low)
-  let sum = 0n
   let two = 0n
   let less = 0n
   let greater = 0n
   for (let x = low; x <= high; x++) {
-    sum += weight
     if (weight <= observed) two += weight
     if (x <= a) less += weight
     if (x >= a) greater += weight
@@ -34,7 +32,8 @@ export function fisher(a: number, b: number, c: number, d: number) {
     two,
     less,
     greater,
-    sum,
+    // Both inclusive tails contain the observed table.
+    sum: less + greater - observed,
     odds: (a * d) / (b * c),
     total: rowA + rowB,
   }
