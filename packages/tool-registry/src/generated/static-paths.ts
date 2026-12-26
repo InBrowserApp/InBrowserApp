@@ -14538,6 +14538,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "camt-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "capo-chord-transposer",
     language: "ar",
   },

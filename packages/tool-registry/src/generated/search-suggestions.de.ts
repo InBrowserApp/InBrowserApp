@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "CAMT.053 in CSV umwandeln",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "music",
     name: "Gitarrenakkorde mit Kapodaster umrechnen",
     slug: "capo-chord-transposer",

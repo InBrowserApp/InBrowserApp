@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "CAMT.053 轉 CSV 轉換器",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "music",
     name: "移調夾和弦換算",
     slug: "capo-chord-transposer",

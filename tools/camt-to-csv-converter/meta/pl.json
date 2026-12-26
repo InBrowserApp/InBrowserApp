@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter CAMT.053 na CSV",
+  "description": "Konwertuj wyciągi bankowe ISO 20022 CAMT.053 XML do CSV dla Excela. Podejrzyj operacje z kwotami ze znakiem, walutami i szczegółami płatności bez wysyłania pliku."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da CAMT.053 a CSV",
+  "description": "Converti estratti conto bancari ISO 20022 CAMT.053 in XML in CSV per Excel. Visualizza registrazioni con importi con segno, valute e dettagli di pagamento senza caricare il file."
+}

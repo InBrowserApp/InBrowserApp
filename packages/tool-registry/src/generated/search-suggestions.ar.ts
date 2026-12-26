@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "محول CAMT.053 إلى CSV",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "music",
     name: "تحويل كوردات الغيتار بالكابو",
     slug: "capo-chord-transposer",

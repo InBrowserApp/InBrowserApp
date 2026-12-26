@@ -1,0 +1,4 @@
+{
+  "name": "CAMT.053 - CSV Dönüştürücü",
+  "description": "ISO 20022 CAMT.053 XML banka hesap dökümlerini Excel için CSV biçimine dönüştürün. Dosyayı yüklemeden işaretli tutarları, para birimlerini ve ödeme ayrıntılarını önizleyin."
+}

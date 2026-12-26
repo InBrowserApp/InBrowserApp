@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "Convertisseur CAMT.053 en CSV",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "music",
     name: "Transposition d’accords avec capodastre",
     slug: "capo-chord-transposer",

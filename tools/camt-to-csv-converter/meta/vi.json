@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển CAMT.053 sang CSV",
+  "description": "Chuyển sao kê ngân hàng ISO 20022 CAMT.053 XML sang CSV cho Excel. Xem trước các mục với số tiền có dấu, loại tiền và chi tiết thanh toán mà không tải tệp lên."
+}

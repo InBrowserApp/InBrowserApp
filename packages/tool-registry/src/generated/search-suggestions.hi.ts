@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "CAMT.053 से CSV कन्वर्टर",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "music",
     name: "गिटार कैपो कॉर्ड कैलकुलेटर",
     slug: "capo-chord-transposer",

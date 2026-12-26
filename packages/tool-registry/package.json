@@ -165,6 +165,7 @@
     "@tool/cake-pan-converter": "workspace:*",
     "@tool/calories-burned-calculator": "workspace:*",
     "@tool/camera": "workspace:*",
+    "@tool/camt-to-csv-converter": "workspace:*",
     "@tool/capo-chord-transposer": "workspace:*",
     "@tool/car-lease-calculator": "workspace:*",
     "@tool/case-converter": "workspace:*",

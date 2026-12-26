@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "Penukar CAMT.053 kepada CSV",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "music",
     name: "Penukar Kord Gitar Mengikut Capo",
     slug: "capo-chord-transposer",

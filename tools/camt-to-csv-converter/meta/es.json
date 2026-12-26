@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de CAMT.053 a CSV",
+  "description": "Convierte extractos bancarios ISO 20022 CAMT.053 en XML a CSV para Excel. Previsualiza apuntes con importes con signo, monedas y detalles de pago sin subir el archivo."
+}

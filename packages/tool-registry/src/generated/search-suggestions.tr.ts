@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "CAMT.053 - CSV Dönüştürücü",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "music",
     name: "Gitar Kaposu İçin Akor Dönüştürücü",
     slug: "capo-chord-transposer",
