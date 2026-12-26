@@ -2078,6 +2078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fire-calculator",
   },
   {
+    category: "spreadsheet",
+    name: "แปลง FIT เป็น CSV",
+    slug: "fit-to-csv-converter",
+  },
+  {
     category: "geo",
     name: "โปรแกรมดู FIT และแปลงเป็น GPX",
     slug: "fit-viewer",

@@ -1,0 +1,92 @@
+diff --git a/dist/fit-parser.js b/dist/fit-parser.js
+--- a/dist/fit-parser.js
++++ b/dist/fit-parser.js
+@@ -27,4 +27,7 @@
+         var _a, _b, _c, _d, _e;
+         this.options = {
++            onMessage: options.onMessage,
++            nativeFieldsOnly: options.nativeFieldsOnly,
++            maxFiles: options.maxFiles,
+             force: options.force != null ? options.force : true,
+             strict: (_a = options.strict) !== null && _a !== void 0 ? _a : false,
+@@ -79,4 +82,5 @@
+             let start = 0;
+             do {
++                if (results.length >= this.options.maxFiles) throw new Error('Too many FIT files');
+                 const remaining = blob.length - start;
+                 const headerLength = blob[start];
+@@ -269,4 +273,5 @@
+             loopIndex = nextIndex;
+             if (globalMessageNumber !== undefined) {
++                this.options.onMessage?.(globalMessageNumber);
+                 const messageIndex = (_a = messageCountsByGlobalNumber.get(globalMessageNumber)) !== null && _a !== void 0 ? _a : 0;
+                 messageCountsByGlobalNumber.set(globalMessageNumber, messageIndex + 1);
+diff --git a/dist/fit-parser.d.ts b/dist/fit-parser.d.ts
+--- a/dist/fit-parser.d.ts
++++ b/dist/fit-parser.d.ts
+@@ -8,4 +8,9 @@
+ export type { FitMessageReaderErrorCode, FitMessageReaderIssue, FitMessageReaderIssueCode, FitMessageReaderOptions, FitMessageReaderResult, FitRawDeveloperField, FitRawField, FitRawMessage, } from './raw-message-reader.js';
+ export interface FitParserOptions {
++    /** Called before retaining each data message. Throw to stop parsing. */
++    onMessage?: (globalMessageNumber: number) => void;
++    /** Keep native values even when developer fields share their names. */
++    nativeFieldsOnly?: boolean;
++    maxFiles?: number;
+     /** Skips CRC validation and enables supported best-effort recovery. Defaults to true. */
+     force?: boolean;
+diff --git a/dist/binary.js b/dist/binary.js
+--- a/dist/binary.js
++++ b/dist/binary.js
+@@ -646,5 +646,5 @@
+         // Resolve before deciding whether raw retention is needed. A resolved
+         // description can still have no usable output name, including after cache use.
+-        const fDef = resolveDeveloperFieldDefinition(developerFieldDef, messageType.littleEndian, developerFields, options);
++        const fDef = options.nativeFieldsOnly ? undefined : resolveDeveloperFieldDefinition(developerFieldDef, messageType.littleEndian, developerFields, options);
+         const preserveDeveloper = !fDef || !isOutputFieldName(fDef.name);
+         if ((rawDeveloperFields || (unmappedDeveloperFields && preserveDeveloper))
+diff --git a/dist/cjs/fit-parser.js b/dist/cjs/fit-parser.js
+--- a/dist/cjs/fit-parser.js
++++ b/dist/cjs/fit-parser.js
+@@ -46,4 +46,7 @@
+         var _a, _b, _c, _d, _e;
+         this.options = {
++            onMessage: options.onMessage,
++            nativeFieldsOnly: options.nativeFieldsOnly,
++            maxFiles: options.maxFiles,
+             force: options.force != null ? options.force : true,
+             strict: (_a = options.strict) !== null && _a !== void 0 ? _a : false,
+@@ -98,4 +101,5 @@
+             let start = 0;
+             do {
++                if (results.length >= this.options.maxFiles) throw new Error('Too many FIT files');
+                 const remaining = blob.length - start;
+                 const headerLength = blob[start];
+@@ -288,4 +292,5 @@
+             loopIndex = nextIndex;
+             if (globalMessageNumber !== undefined) {
++                this.options.onMessage?.(globalMessageNumber);
+                 const messageIndex = (_a = messageCountsByGlobalNumber.get(globalMessageNumber)) !== null && _a !== void 0 ? _a : 0;
+                 messageCountsByGlobalNumber.set(globalMessageNumber, messageIndex + 1);
+diff --git a/dist/cjs/fit-parser.d.ts b/dist/cjs/fit-parser.d.ts
+--- a/dist/cjs/fit-parser.d.ts
++++ b/dist/cjs/fit-parser.d.ts
+@@ -8,4 +8,9 @@
+ export type { FitMessageReaderErrorCode, FitMessageReaderIssue, FitMessageReaderIssueCode, FitMessageReaderOptions, FitMessageReaderResult, FitRawDeveloperField, FitRawField, FitRawMessage, } from './raw-message-reader.js';
+ export interface FitParserOptions {
++    /** Called before retaining each data message. Throw to stop parsing. */
++    onMessage?: (globalMessageNumber: number) => void;
++    /** Keep native values even when developer fields share their names. */
++    nativeFieldsOnly?: boolean;
++    maxFiles?: number;
+     /** Skips CRC validation and enables supported best-effort recovery. Defaults to true. */
+     force?: boolean;
+diff --git a/dist/cjs/binary.js b/dist/cjs/binary.js
+--- a/dist/cjs/binary.js
++++ b/dist/cjs/binary.js
+@@ -652,5 +652,5 @@
+         // Resolve before deciding whether raw retention is needed. A resolved
+         // description can still have no usable output name, including after cache use.
+-        const fDef = resolveDeveloperFieldDefinition(developerFieldDef, messageType.littleEndian, developerFields, options);
++        const fDef = options.nativeFieldsOnly ? undefined : resolveDeveloperFieldDefinition(developerFieldDef, messageType.littleEndian, developerFields, options);
+         const preserveDeveloper = !fDef || !isOutputFieldName(fDef.name);
+         if ((rawDeveloperFields || (unmappedDeveloperFields && preserveDeveloper))

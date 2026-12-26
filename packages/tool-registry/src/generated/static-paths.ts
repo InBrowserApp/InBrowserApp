@@ -38182,6 +38182,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "fit-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "fit-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "fit-viewer",
     language: "ar",
   },

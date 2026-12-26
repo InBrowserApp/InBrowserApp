@@ -1,0 +1,4 @@
+{
+  "name": "Convertir FIT a CSV",
+  "description": "Convierte actividades y recorridos FIT de Garmin a CSV en el navegador. Exporta frecuencia cardíaca, potencia, cadencia y otras muestras, con o sin coordenadas GPS."
+}

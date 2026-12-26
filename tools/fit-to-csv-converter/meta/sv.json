@@ -1,0 +1,4 @@
+{
+  "name": "FIT till CSV",
+  "description": "Konvertera Garmin FIT-aktiviteter och banor till CSV i webbläsaren. Exportera puls, effekt, kadens och andra mätvärden med eller utan GPS-koordinater."
+}

@@ -422,6 +422,7 @@
     "@tool/find-missing-numbers": "workspace:*",
     "@tool/finger-joint-box-generator": "workspace:*",
     "@tool/fire-calculator": "workspace:*",
+    "@tool/fit-to-csv-converter": "workspace:*",
     "@tool/fit-viewer": "workspace:*",
     "@tool/fits-viewer": "workspace:*",
     "@tool/flashcard-maker": "workspace:*",
