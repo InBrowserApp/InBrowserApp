@@ -57,6 +57,11 @@ export default function RebarCalculator({
         const r = result[direction]
         return {
           direction,
+          run: r,
+          color:
+            direction === "along"
+              ? "text-sky-700 dark:text-sky-400"
+              : "text-amber-700 dark:text-amber-400",
           cuts: fmt(r.bars) + " × " + dimension(r.cut),
           actual:
             (r.span % r.spaces ? "≈ " : "") +
@@ -72,7 +77,7 @@ export default function RebarCalculator({
     ? [
         line(m.total, total),
         line(m.count, fmt(result.count)),
-        line(m.diameter, input.diameter + " " + unit),
+        line(m.diameter, dimension(result.diameter)),
         ...rows.flatMap((r) => [
           "",
           m[r.direction],
@@ -84,7 +89,7 @@ export default function RebarCalculator({
   function field(key: Field) {
     const error = errors.has(key)
     return (
-      <div key={key} className="grid min-w-0 content-end gap-1.5">
+      <div className="grid min-w-0 content-end gap-1.5">
         <Label htmlFor={id + key} className="leading-snug">
           {m[key]} ({key === "length" || key === "width" ? large : unit})
         </Label>
@@ -203,13 +208,15 @@ export default function RebarCalculator({
                   <p className="flex items-center gap-2 font-medium">
                     <span
                       aria-hidden="true"
-                      className="grid size-4 shrink-0 place-items-center"
+                      className={
+                        "grid size-4 shrink-0 place-items-center " + r.color
+                      }
                     >
                       <span
                         className={
                           r.direction === "along"
-                            ? "h-0.5 w-4 bg-sky-700 dark:bg-sky-400"
-                            : "h-4 w-0.5 bg-amber-700 dark:bg-amber-400"
+                            ? "h-0.5 w-4 bg-current"
+                            : "h-4 w-0.5 bg-current"
                         }
                       />
                     </span>
@@ -246,8 +253,7 @@ export default function RebarCalculator({
                 className="fill-muted stroke-muted-foreground"
                 vectorEffect="non-scaling-stroke"
               />
-              {rows.map(({ direction }) => {
-                const r = result[direction]
+              {rows.map(({ direction, run: r, color }) => {
                 const d = Array.from({ length: r.bars }, (_, i) => {
                   const center = result.inset + (i * r.span) / r.spaces
                   return direction === "along"
@@ -258,11 +264,8 @@ export default function RebarCalculator({
                   <path
                     key={direction}
                     d={d}
-                    className={
-                      direction === "along"
-                        ? "stroke-sky-700 dark:stroke-sky-400"
-                        : "stroke-amber-700 dark:stroke-amber-400"
-                    }
+                    className={color}
+                    stroke="currentColor"
                     strokeWidth={Math.min(1.5, 100 / r.bars)}
                     vectorEffect="non-scaling-stroke"
                   />

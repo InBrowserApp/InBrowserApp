@@ -72,6 +72,6 @@ export function calculate(input: typeof metric, system: System, lang: string) {
   const total = along.cut * along.bars + across.cut * across.bars
   return {
     errors,
-    result: { along, across, x, y, cover, inset, count, total },
+    result: { along, across, x, y, cover, diameter, inset, count, total },
   }
 }

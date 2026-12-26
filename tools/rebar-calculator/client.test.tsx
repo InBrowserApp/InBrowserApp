@@ -85,3 +85,15 @@ test("keeps measurements entered before hydration", () => {
   render(client, { container, hydrate: true })
   screen.getByText("123.3 m")
 })
+test("copies the parsed diameter without pasted direction controls", async () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(client)
+  fireEvent.click(screen.getByText(m.example))
+  fireEvent.change(screen.getByLabelText(m.diameter + " (mm)"), {
+    target: { value: "\u202e12\u202c" },
+  })
+  fireEvent.click(screen.getByText(m.copy))
+  await screen.findByText(m.copied)
+  expect(writeText.mock.calls[0]?.[0]).toContain("Bar diameter: 12 mm")
+})
