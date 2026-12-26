@@ -161178,14 +161178,14 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Đổi giờ và phút sang giờ thập phân hoặc ngược lại sang H:MM:SS. Dán cột bảng chấm công và sao chép kết quả, giữ các dòng trống.",
       },
       "zh-CN": {
-        name: "时间转十进制小时转换器",
+        name: "时分秒与十进制小时互转",
         description:
-          "将小时和分钟转换为十进制小时，或将十进制小时转换为 H:MM:SS。粘贴工时表的一列，复制结果时保留空行。",
+          "粘贴一列工时，把 7:30 换算成 7.5 小时，或将 7.25 小时转为 7:15:00。支持负数和超过 24 小时的时长，复制结果时保留空行。",
       },
       "zh-TW": {
-        name: "時間轉十進位小時轉換器",
+        name: "時分秒與十進位小時換算",
         description:
-          "將小時和分鐘轉換為十進位小時，或將十進位小時轉換為 H:MM:SS。貼上工時表的一欄，複製結果時保留空白列。",
+          "貼上一欄工時，將 7:30 換算成 7.5 小時，或將 7.25 小時轉為 7:15:00。支援負數和超過 24 小時的工時，複製結果時保留空白列。",
       },
     },
   },

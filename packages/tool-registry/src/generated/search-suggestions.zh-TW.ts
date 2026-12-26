@@ -6189,7 +6189,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
-    name: "時間轉十進位小時轉換器",
+    name: "時分秒與十進位小時換算",
     slug: "time-to-decimal-converter",
   },
   {

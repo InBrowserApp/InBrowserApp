@@ -21,6 +21,8 @@ test("adjusts precision and clears stale results on invalid input", () => {
   fireEvent.click(screen.getByText(m.example))
   expect(field(m.time).value).toContain("7:15:00")
   const initial = field(m.input).value
+  expect(field(m.input).selectionStart).toBe(0)
+  expect(field(m.input).selectionEnd).toBe(initial.length)
   fireEvent.paste(field(m.input), {
     clipboardData: { getData: () => "0\n".repeat(501) },
   })

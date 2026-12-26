@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState } from "react"
+import { flushSync } from "react-dom"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -89,9 +90,12 @@ export default function TimeToDecimalConverter({
               className={action}
               variant="ghost"
               onClick={() => {
-                setPasteRejected(false)
-                setInput(empty ? example : "")
+                flushSync(() => {
+                  setPasteRejected(false)
+                  setInput(empty ? example : "")
+                })
                 source.current?.focus()
+                if (empty) source.current?.select()
               }}
             >
               {empty ? <BookOpen /> : <Eraser />}
