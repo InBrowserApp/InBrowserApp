@@ -1998,6 +1998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "find-and-replace-text",
   },
   {
+    category: "text",
+    name: "목록에서 누락된 번호 찾기",
+    slug: "find-missing-numbers",
+  },
+  {
     category: "3d-cad",
     name: "핑거 조인트 상자 생성기",
     slug: "finger-joint-box-generator",

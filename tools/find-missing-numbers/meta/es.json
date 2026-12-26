@@ -1,0 +1,4 @@
+{
+  "name": "Buscar números faltantes en una lista",
+  "description": "Pega una columna o una lista separada por comas para detectar saltos en números de factura o de serie. Define el intervalo y copia los números o rangos que faltan."
+}

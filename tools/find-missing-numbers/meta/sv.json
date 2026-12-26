@@ -1,0 +1,4 @@
+{
+  "name": "Hitta saknade tal i en lista",
+  "description": "Klistra in en kolumn eller kommaseparerad lista för att hitta luckor bland fakturanummer och andra löpnummer. Ange intervallet och kopiera saknade tal eller intervall."
+}

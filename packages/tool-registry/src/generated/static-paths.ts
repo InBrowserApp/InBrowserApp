@@ -36710,6 +36710,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "find-missing-numbers",
+    language: "ar",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "de",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "en",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "es",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "fr",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "he",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "hi",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "id",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "it",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "ja",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "ko",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "ms",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "nl",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "no",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "pl",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "pt",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "ru",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "sv",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "th",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "tr",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "vi",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "zh-CN",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "zh-TW",
+  },
+  {
     slug: "finger-joint-box-generator",
     language: "ar",
   },

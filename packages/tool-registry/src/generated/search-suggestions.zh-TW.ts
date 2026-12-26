@@ -1998,6 +1998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "find-and-replace-text",
   },
   {
+    category: "text",
+    name: "找出清單中缺少的數字",
+    slug: "find-missing-numbers",
+  },
+  {
     category: "3d-cad",
     name: "指接盒產生器",
     slug: "finger-joint-box-generator",

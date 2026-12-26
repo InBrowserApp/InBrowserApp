@@ -51976,6 +51976,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "find-missing-numbers",
+    category: "text",
+    icon: "list-ordered",
+    tags: [
+      "missing number finder",
+      "find missing numbers in a list",
+      "missing sequence numbers",
+      "number gaps",
+      "invoice numbers",
+      "missing IDs",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "البحث عن الأرقام المفقودة في قائمة",
+        description:
+          "الصق عمودًا أو قائمة مفصولة بفواصل لاكتشاف الفجوات في أرقام الفواتير أو المعرّفات المتسلسلة. حدّد النطاق المتوقع وانسخ الأرقام الناقصة منفردة أو في نطاقات.",
+      },
+      de: {
+        name: "Fehlende Zahlen in einer Liste finden",
+        description:
+          "Finde Lücken in Rechnungsnummern und anderen Nummernfolgen. Füge eine Spalte oder eine kommagetrennte Liste ein und kopiere fehlende Zahlen oder Bereiche.",
+      },
+      en: {
+        name: "Find Missing Numbers in a List",
+        description:
+          "Paste a column or comma-separated list to spot gaps in invoice numbers and other sequential IDs. Set the expected range and copy missing numbers or ranges.",
+      },
+      es: {
+        name: "Buscar números faltantes en una lista",
+        description:
+          "Pega una columna o una lista separada por comas para detectar saltos en números de factura o de serie. Define el intervalo y copia los números o rangos que faltan.",
+      },
+      fr: {
+        name: "Trouver les nombres manquants dans une liste",
+        description:
+          "Collez une colonne ou une liste de numéros de facture séparés par des virgules. Définissez les bornes et copiez les numéros manquants ou les plages de numéros.",
+      },
+      he: {
+        name: "איתור מספרים חסרים ברשימה",
+        description:
+          "הדביקו עמודה או רשימה מופרדת בפסיקים כדי לאתר פערים במספרי חשבוניות או במזהים רציפים. הגדירו טווח והעתיקו את המספרים החסרים בנפרד או כטווחים.",
+      },
+      hi: {
+        name: "सूची में छूटी हुई संख्याएँ खोजें",
+        description:
+          "इनवॉइस नंबर या अन्य क्रमिक आईडी में छूटे नंबर खोजने के लिए कोई कॉलम या कॉमा से अलग की गई सूची पेस्ट करें। सीमा तय करें और छूटे नंबर अलग-अलग या रेंज में कॉपी करें।",
+      },
+      id: {
+        name: "Cari Angka yang Hilang dalam Daftar",
+        description:
+          "Tempel kolom atau daftar yang dipisahkan koma untuk mencari nomor faktur atau ID berurutan yang terlewat. Tentukan rentang dan salin nomor atau rentang yang hilang.",
+      },
+      it: {
+        name: "Trova i numeri mancanti in un elenco",
+        description:
+          "Incolla una colonna o un elenco separato da virgole per trovare salti nei numeri di fattura o di serie. Imposta gli estremi e copia i numeri o gli intervalli mancanti.",
+      },
+      ja: {
+        name: "連番の欠番チェック",
+        description:
+          "Excelの列やカンマ区切りのリストを貼り付けて、請求書番号や連続したIDの抜けを見つけます。開始番号と終了番号を指定し、欠番を個別に、または範囲にまとめてコピーできます。",
+      },
+      ko: {
+        name: "목록에서 누락된 번호 찾기",
+        description:
+          "엑셀 열이나 쉼표로 구분한 목록을 붙여넣어 청구서 번호나 일련번호에서 빠진 번호를 찾으세요. 검사 범위를 지정하고 누락된 번호를 개별 값이나 구간으로 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Cari Nombor yang Hilang dalam Senarai",
+        description:
+          "Tampal lajur atau senarai yang dipisahkan dengan koma untuk mengesan jurang dalam nombor invois atau ID berturutan. Tetapkan julat dan salin nombor atau julat yang hilang.",
+      },
+      nl: {
+        name: "Ontbrekende getallen in een lijst vinden",
+        description:
+          "Plak een kolom of een lijst met komma’s om gaten in factuurnummers of andere nummerreeksen te vinden. Stel het bereik in en kopieer ontbrekende nummers of reeksen.",
+      },
+      no: {
+        name: "Finn manglende tall i en liste",
+        description:
+          "Lim inn en kolonne eller kommaseparert liste for å finne hull i fakturanumre og andre nummerserier. Velg intervallet og kopier manglende tall eller intervaller.",
+      },
+      pl: {
+        name: "Znajdź brakujące liczby na liście",
+        description:
+          "Wklej kolumnę lub listę oddzieloną przecinkami, aby znaleźć luki w numeracji faktur i kolejnych identyfikatorach. Ustaw zakres i skopiuj brakujące numery lub przedziały.",
+      },
+      pt: {
+        name: "Encontrar números faltantes em uma lista",
+        description:
+          "Cole uma coluna ou lista separada por vírgulas para detectar falhas na numeração de faturas ou IDs sequenciais. Defina os limites e copie os números ou intervalos que faltam.",
+      },
+      ru: {
+        name: "Поиск пропущенных чисел в списке",
+        description:
+          "Вставьте столбец или список через запятую, чтобы найти пропуски в нумерации счетов и других записях. Задайте границы и скопируйте пропущенные числа или диапазоны.",
+      },
+      sv: {
+        name: "Hitta saknade tal i en lista",
+        description:
+          "Klistra in en kolumn eller kommaseparerad lista för att hitta luckor bland fakturanummer och andra löpnummer. Ange intervallet och kopiera saknade tal eller intervall.",
+      },
+      th: {
+        name: "ค้นหาเลขที่ขาดหายไปในรายการ",
+        description:
+          "วางคอลัมน์หรือรายการที่คั่นด้วยจุลภาคเพื่อตรวจหาเลขใบแจ้งหนี้หรือเลขลำดับที่ขาดไป กำหนดช่วงที่ต้องการตรวจ แล้วคัดลอกเลขที่ขาดเป็นรายตัวหรือเป็นช่วง",
+      },
+      tr: {
+        name: "Listedeki Eksik Sayıları Bulma",
+        description:
+          "Fatura numaralarında veya sıralı kimliklerde atlanan sayıları bulmak için bir sütun veya virgülle ayrılmış liste yapıştırın. Sınırları belirleyip eksik sayıları ya da aralıkları kopyalayın.",
+      },
+      vi: {
+        name: "Tìm số còn thiếu trong danh sách",
+        description:
+          "Dán một cột hoặc danh sách cách nhau bằng dấu phẩy để tìm số hóa đơn hoặc mã số liên tiếp bị thiếu. Đặt phạm vi và sao chép từng số hoặc các khoảng số còn thiếu.",
+      },
+      "zh-CN": {
+        name: "查找列表中缺失的数字",
+        description:
+          "粘贴 Excel 列或用逗号分隔的数字列表，检查发票号码、流水号是否断号。可指定起止编号，复制所有缺失的数字或合并后的连续区间。",
+      },
+      "zh-TW": {
+        name: "找出清單中缺少的數字",
+        description:
+          "貼上 Excel 的一欄資料或以逗號分隔的數字清單，檢查發票號碼或流水號是否有跳號。可指定起訖號碼，逐一複製缺號或將連續缺號合併成區間。",
+      },
+    },
+  },
+  {
     slug: "finger-joint-box-generator",
     category: "3d-cad",
     icon: "box",

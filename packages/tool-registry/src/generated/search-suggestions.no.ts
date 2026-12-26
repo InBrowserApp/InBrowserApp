@@ -1998,6 +1998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "find-and-replace-text",
   },
   {
+    category: "text",
+    name: "Finn manglende tall i en liste",
+    slug: "find-missing-numbers",
+  },
+  {
     category: "3d-cad",
     name: "Malgenerator for kasser med fingerskjøter",
     slug: "finger-joint-box-generator",
