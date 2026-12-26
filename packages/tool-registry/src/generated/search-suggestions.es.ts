@@ -1219,6 +1219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Generador de patrones de fondo CSS",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "Generador CSS de bordes redondeados",
     slug: "css-border-radius-generator",
   },

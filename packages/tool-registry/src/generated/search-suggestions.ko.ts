@@ -1219,6 +1219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS 배경 패턴 생성기",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "CSS 둥근 모서리 생성기",
     slug: "css-border-radius-generator",
   },

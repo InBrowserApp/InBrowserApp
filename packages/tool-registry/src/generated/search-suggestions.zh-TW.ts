@@ -1219,6 +1219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS 背景圖案產生器",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "CSS 圓角產生器",
     slug: "css-border-radius-generator",
   },

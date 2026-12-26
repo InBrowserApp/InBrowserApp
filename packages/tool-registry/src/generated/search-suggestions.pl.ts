@@ -1219,6 +1219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Generator wzorów tła CSS",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "Generator CSS border-radius",
     slug: "css-border-radius-generator",
   },

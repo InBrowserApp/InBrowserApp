@@ -1219,6 +1219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS Arka Plan Deseni Oluşturucu",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "CSS Kenar Yuvarlama Oluşturucu",
     slug: "css-border-radius-generator",
   },
