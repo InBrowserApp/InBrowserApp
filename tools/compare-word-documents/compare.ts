@@ -13,7 +13,7 @@ export type Result =
 async function read(file: File): Promise<ReadResult> {
   try {
     if (!/\.docx$/i.test(file.name)) return { kind: "invalid", name: file.name }
-    const text = await readDocx(file)
+    const text = await readDocx(file, "compare")
     return text.trim()
       ? { kind: "text", text }
       : { kind: "noText", name: file.name }

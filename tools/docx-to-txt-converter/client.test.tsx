@@ -37,7 +37,14 @@ test("exports UTF-8 with the original stem and discards replies after replacemen
   act(() => old.onmessage({ data: { text: "obsolete" } }))
   expect(screen.queryByRole("link")).toBeNull()
   const text = "中文 <script>literal</script>\n\tCafé"
-  act(() => next.onmessage({ data: { text } }))
+  act(() =>
+    next.onmessage({
+      data: {
+        text,
+        blob: new Blob([text], { type: "text/plain;charset=utf-8" }),
+      },
+    })
+  )
   expect(screen.getByRole<HTMLTextAreaElement>("textbox").value).toBe(text)
   expect(screen.getByRole("link").getAttribute("download")).toBe("paper.v2.txt")
   const blob = vi.mocked(URL.createObjectURL).mock.calls[0]![0] as Blob

@@ -35,7 +35,9 @@ test("extracts Unicode literally, skipping tab settings, deleted text, comments,
       "word/comments.xml": strToU8("comment"),
     }
   )
-  expect(await convert(file)).toEqual({ text: "中文 *&*\tΑ\nnew\n\n12.50" })
+  expect(await convert(file)).toMatchObject({
+    text: "中文 *&*\tΑ\nnew\n\n12.50",
+  })
 })
 
 test("identifies images without text, unreadable files and unsupported or encrypted formats", async () => {
@@ -76,4 +78,15 @@ test("rejects oversized files before reading, oversized XML before parsing and e
   expect(await convert(word("", "a.docx", { "_rels/.rels": rel }))).toEqual({
     error: "invalid",
   })
+})
+
+test("keeps tab and layout breaks between words in UTF-8 text", async () => {
+  const result = await convert(
+    word(
+      '<w:p><w:r><w:t>Part</w:t><w:br w:type="page"/><w:t>Two</w:t><w:br w:type="column"/><w:t>三</w:t><w:ptab/><w:t>4</w:t></w:r></w:p>'
+    )
+  )
+  expect(result.text).toBe("Part\nTwo\n三\t4")
+  expect(result.blob.type).toBe("text/plain;charset=utf-8")
+  expect(await result.blob.text()).toBe(result.text)
 })

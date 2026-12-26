@@ -17,8 +17,6 @@ import type english from "./messages/en.json"
 import type { Result } from "./worker"
 
 export type Messages = typeof english
-type Output = { text: string; blob: Blob } | { error: string }
-
 export default function Client({
   messages: m,
   lang,
@@ -27,7 +25,7 @@ export default function Client({
   lang: string
 }) {
   const [file, setFile] = useState<File | null>(null)
-  const [output, setOutput] = useState<Output>()
+  const [output, setOutput] = useState<Result>()
   const { run, cancel } = useWorkerTask<File, Result>(
     () =>
       new Worker(new URL("./worker.ts", import.meta.url), { type: "module" })
@@ -36,21 +34,7 @@ export default function Client({
     setFile(next)
     setOutput(undefined)
     if (!next) return cancel()
-    run(
-      next,
-      (result) =>
-        setOutput(
-          "text" in result
-            ? {
-                text: result.text,
-                blob: new Blob([result.text], {
-                  type: "text/plain;charset=utf-8",
-                }),
-              }
-            : { error: m[result.error] }
-        ),
-      () => setOutput({ error: m.engineUnavailable })
-    )
+    run(next, setOutput, () => setOutput({ error: "engineUnavailable" }))
   }
   return (
     <DocumentWorkspace
@@ -96,7 +80,7 @@ export default function Client({
         ) : "error" in output ? (
           <div className="grid gap-1 p-4 text-sm text-destructive" role="alert">
             <p className="font-medium">{m.error}</p>
-            <p>{output.error}</p>
+            <p>{m[output.error]}</p>
           </div>
         ) : (
           <>

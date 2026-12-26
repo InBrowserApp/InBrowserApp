@@ -78,19 +78,23 @@ function* walk(root: XmlElement, stopAt?: string) {
   }
 }
 
-function paragraphText(paragraph: XmlElement) {
+type Mode = "compare" | "text"
+
+function paragraphText(paragraph: XmlElement, mode: Mode) {
   const parts: string[] = []
   for (const node of walk(paragraph)) {
     switch (node.localName) {
       case "t":
         parts.push(node.textContent ?? "")
         break
+      case "ptab":
       case "tab":
         parts.push("\t")
         break
       case "br": {
         const kind = node.getAttributeNS(node.namespaceURI!, "type")
-        if (kind === "page" || kind === "column") break
+        // Ignore layout changes for comparisons, but keep words separated in TXT.
+        if (mode === "compare" && (kind === "page" || kind === "column")) break
         parts.push("\n")
         break
       }
@@ -144,16 +148,17 @@ function mainPart(relationships: Uint8Array) {
 const mib = 1024 * 1024
 
 // Only inflate the requested part, even when the document contains large media.
-function readPart(bytes: Uint8Array, path: string) {
+function readPart(bytes: Uint8Array, path: string, mode: Mode) {
   let count = 0
   let found = false
   const parts = unzipSync(bytes, {
     filter({ name, originalSize, size, compression }) {
-      if (++count > 10000) throw new Error("resource")
+      if (mode === "text" && ++count > 10000) throw new Error("resource")
       if (name !== path) return false
       if (found || (!compression && size !== originalSize))
         throw new Error("invalid")
-      if (originalSize > 16 * mib) throw new Error("resource")
+      if (mode === "text" && originalSize > 16 * mib)
+        throw new Error("resource")
       found = true
       return true
     },
@@ -161,8 +166,8 @@ function readPart(bytes: Uint8Array, path: string) {
   return found ? parts[path] : undefined
 }
 
-export async function readDocx(file: File) {
-  if (file.size > 64 * mib) throw new Error("resource")
+export async function readDocx(file: File, mode: Mode) {
+  if (mode === "text" && file.size > 64 * mib) throw new Error("resource")
   const bytes = new Uint8Array(await file.arrayBuffer())
   if (
     [0xd0, 0xcf, 0x11, 0xe0, 0xa1, 0xb1, 0x1a, 0xe1].every(
@@ -170,10 +175,11 @@ export async function readDocx(file: File) {
     )
   )
     throw new Error("protected")
-  const relationships = readPart(bytes, relationshipsPart)
+  const relationships = readPart(bytes, relationshipsPart, mode)
   const xml = readPart(
     bytes,
-    relationships ? mainPart(relationships) : documentPart
+    relationships ? mainPart(relationships) : documentPart,
+    mode
   )
   if (!xml) throw new Error("Missing DOCX document part")
 
@@ -188,7 +194,7 @@ export async function readDocx(file: File) {
   let separator = ""
   for (const element of walk(body, "p")) {
     if (element.localName !== "p") continue
-    text.push(separator, paragraphText(element))
+    text.push(separator, paragraphText(element, mode))
     const markProperties = wordChild(wordChild(element, "pPr"), "rPr")
     separator = wordChild(markProperties, "del") ? "" : "\n"
   }
