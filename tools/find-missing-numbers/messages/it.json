@@ -1,6 +1,6 @@
 {
   "list": "Elenco di numeri",
-  "hint": "Separa gli interi con spazi, virgole o a capo. Ometti i separatori delle migliaia.",
+  "hint": "Separa gli interi non negativi con spazi, virgole o a capo. Ometti i separatori delle migliaia.",
   "start": "Inizio",
   "end": "Fine",
   "auto": "Automatico",

@@ -1,6 +1,6 @@
 {
   "list": "Danh sách số",
-  "hint": "Phân cách các số nguyên bằng khoảng trắng, dấu phẩy hoặc xuống dòng. Không dùng dấu phân cách hàng nghìn.",
+  "hint": "Phân cách các số nguyên không âm bằng khoảng trắng, dấu phẩy hoặc xuống dòng. Không dùng dấu phân cách hàng nghìn.",
   "start": "Bắt đầu",
   "end": "Kết thúc",
   "auto": "Tự động",

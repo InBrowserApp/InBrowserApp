@@ -1,6 +1,6 @@
 {
   "list": "Liste de nombres",
-  "hint": "Séparez les entiers par des espaces, des virgules ou des retours à la ligne. Omettez les séparateurs de milliers.",
+  "hint": "Séparez les entiers positifs ou nuls par des espaces, des virgules ou des retours à la ligne. Omettez les séparateurs de milliers.",
   "start": "Début",
   "end": "Fin",
   "auto": "Automatique",

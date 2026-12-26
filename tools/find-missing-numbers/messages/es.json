@@ -1,6 +1,6 @@
 {
   "list": "Lista de números",
-  "hint": "Separa los enteros con espacios, comas o saltos de línea. No uses separadores de miles.",
+  "hint": "Separa los enteros no negativos con espacios, comas o saltos de línea. No uses separadores de miles.",
   "start": "Inicio",
   "end": "Fin",
   "auto": "Automático",

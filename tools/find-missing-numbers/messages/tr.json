@@ -1,6 +1,6 @@
 {
   "list": "Sayı listesi",
-  "hint": "Tam sayıları boşluk, virgül veya satır sonuyla ayırın. Binlik ayırıcı kullanmayın.",
+  "hint": "Negatif olmayan tam sayıları boşluk, virgül veya satır sonuyla ayırın. Binlik ayırıcı kullanmayın.",
   "start": "Başlangıç",
   "end": "Bitiş",
   "auto": "Otomatik",

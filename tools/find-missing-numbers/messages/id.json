@@ -1,6 +1,6 @@
 {
   "list": "Daftar angka",
-  "hint": "Pisahkan bilangan bulat dengan spasi, koma, atau baris baru. Jangan gunakan pemisah ribuan.",
+  "hint": "Pisahkan bilangan bulat nonnegatif dengan spasi, koma, atau baris baru. Jangan gunakan pemisah ribuan.",
   "start": "Awal",
   "end": "Akhir",
   "auto": "Otomatis",

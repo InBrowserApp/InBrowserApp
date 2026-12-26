@@ -1,6 +1,6 @@
 {
   "list": "Tallista",
-  "hint": "Skilj heltal med mellanslag, kommatecken eller radbrytningar. Använd inga tusentalsavgränsare.",
+  "hint": "Skilj icke-negativa heltal med mellanslag, kommatecken eller radbrytningar. Använd inga tusentalsavgränsare.",
   "start": "Start",
   "end": "Slut",
   "auto": "Automatiskt",

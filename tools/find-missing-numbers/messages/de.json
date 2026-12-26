@@ -1,6 +1,6 @@
 {
   "list": "Zahlenliste",
-  "hint": "Trenne ganze Zahlen durch Leerzeichen, Kommas oder Zeilenumbrüche. Verwende keine Tausendertrennzeichen.",
+  "hint": "Trenne nicht negative ganze Zahlen durch Leerzeichen, Kommas oder Zeilenumbrüche. Verwende keine Tausendertrennzeichen.",
   "start": "Anfang",
   "end": "Ende",
   "auto": "Automatisch",

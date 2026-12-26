@@ -1,6 +1,6 @@
 {
   "list": "Talliste",
-  "hint": "Skill heltall med mellomrom, komma eller linjeskift. Unngå tusenskilletegn.",
+  "hint": "Skill ikke-negative heltall med mellomrom, komma eller linjeskift. Unngå tusenskilletegn.",
   "start": "Start",
   "end": "Slutt",
   "auto": "Automatisk",

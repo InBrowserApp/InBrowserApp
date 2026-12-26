@@ -1,6 +1,6 @@
 {
   "list": "Lista de números",
-  "hint": "Separe os números inteiros com espaços, vírgulas ou quebras de linha. Não use separadores de milhar.",
+  "hint": "Separe os números inteiros não negativos com espaços, vírgulas ou quebras de linha. Não use separadores de milhar.",
   "start": "Início",
   "end": "Fim",
   "auto": "Automático",

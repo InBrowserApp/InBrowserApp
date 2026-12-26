@@ -1,6 +1,6 @@
 {
   "list": "Lista liczb",
-  "hint": "Oddziel liczby całkowite spacjami, przecinkami lub znakami nowego wiersza. Nie używaj separatorów tysięcy.",
+  "hint": "Oddziel nieujemne liczby całkowite spacjami, przecinkami lub znakami nowego wiersza. Nie używaj separatorów tysięcy.",
   "start": "Początek",
   "end": "Koniec",
   "auto": "Automatycznie",

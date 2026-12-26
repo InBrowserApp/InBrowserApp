@@ -1,6 +1,6 @@
 {
   "list": "Getallenlijst",
-  "hint": "Scheid gehele getallen met spaties, komma’s of regeleinden. Laat scheidingstekens voor duizendtallen weg.",
+  "hint": "Scheid niet-negatieve gehele getallen met spaties, komma’s of regeleinden. Laat scheidingstekens voor duizendtallen weg.",
   "start": "Begin",
   "end": "Einde",
   "auto": "Automatisch",

@@ -1,6 +1,6 @@
 {
   "list": "Number list",
-  "hint": "Separate whole numbers with spaces, commas or line breaks. Leave out thousands separators.",
+  "hint": "Separate nonnegative integers with spaces, commas or line breaks. Leave out thousands separators.",
   "start": "Start",
   "end": "End",
   "auto": "Automatic",
