@@ -3,6 +3,7 @@ import { parseDecimalText } from "@workspace/localized-number"
 import { Decimal } from "decimal.js"
 
 const D = Decimal.clone({ precision: 40 })
+const mmPerInch = "25.4"
 export const keys = ["opening", "width", "limit"] as const
 export type Field = (typeof keys)[number]
 export type Unit = "mm" | "in"
@@ -17,22 +18,28 @@ export const example: Input = {
 }
 
 function length({ text, unit }: Reading, lang: string) {
-  const value = text.trim()
+  const value = text.trim().replaceAll("⁄", "/")
   if (!value || value.length > 24) return
   if (unit === "in" && value.includes("/")) {
-    const match = /^(?:(\d{1,6})\s+)?(\d{1,2})\/(2|4|8|16|32|64)$/.exec(value)
+    const normalized = value.replace(/\p{Nd}+/gu, (digits) => {
+      const part = parseDecimalText(digits, lang, { allowGrouping: false })
+      return part.kind === "valid" ? part.value : digits
+    })
+    const match = /^(?:(\d{1,6})\s+)?(\d{1,2})\/(2|4|8|16|32|64)$/.exec(
+      normalized
+    )
     if (!match) return
     const numerator = Number(match[2]),
       denominator = Number(match[3])
     if (!numerator || numerator >= denominator) return
     return new D(match[1] ?? 0)
       .plus(new D(numerator).div(denominator))
-      .times("25.4")
+      .times(mmPerInch)
   }
   const parsed = parseDecimalText(value, lang, { allowGrouping: false })
   if (parsed.kind !== "valid" || !/^\d{1,6}(?:\.\d{0,6})?$/.test(parsed.value))
     return
-  const result = new D(parsed.value).times(unit === "in" ? "25.4" : 1)
+  const result = new D(parsed.value).times(unit === "in" ? mmPerInch : 1)
   return result.gt(0) ? result : undefined
 }
 
@@ -55,7 +62,7 @@ export function calculate(input: Input, lang: string) {
     if (input[key].unit === unit) return input[key].text
     const n = mm[key]
     if (!n) return ""
-    return local(fixed(unit === "in" ? n.div("25.4") : n, 6))
+    return local(fixed(unit === "in" ? n.div(mmPerInch) : n, 6))
   }
   const invalid = keys.filter((k) => input[k].text.trim() && !mm[k])
   const raw = input.count.trim()
@@ -69,13 +76,9 @@ export function calculate(input: Input, lang: string) {
   const { opening, width, limit } = mm
   if (!opening || !width || !limit || range)
     return { ...state, kind: "empty" } as const
-  // (opening - n * width) / (n + 1) < limit. An exact boundary needs one more piece.
-  const n =
-    count ||
-    Math.max(
-      1,
-      opening.minus(limit).divToInt(width.plus(limit)).plus(1).toNumber()
-    )
+  // The strict gap condition is n + 1 > (opening + width) / (width + limit).
+  const span = opening.plus(width)
+  const n = count || Math.max(1, span.divToInt(width.plus(limit)).toNumber())
   if (n > 200) return { ...state, kind: "many" } as const
   const free = opening.minus(width.times(n))
   if (free.lte(0)) return { ...state, kind: "fit" } as const
@@ -84,18 +87,19 @@ export function calculate(input: Input, lang: string) {
   const gap = free.div(gaps)
   const pair = (amount: Decimal) => [
     local(fixed(amount, 4)),
-    local(fixed(amount.div("25.4"), 5)),
+    local(fixed(amount.div(mmPerInch), 5)),
   ]
+  const halfWidth = width.div(2)
   const rows = Array.from({ length: n }, (_, i) => {
     // Use the left post as the datum, avoiding any accumulation of rounded marks.
-    const edge = free.plus(opening.plus(width).times(i)).div(gaps)
-    const center = edge.plus(width.div(2))
+    const edge = free.plus(span.times(i)).div(gaps)
+    const center = edge.plus(halfWidth)
     const raw = [
       String(i + 1),
       fixed(edge, 4),
       fixed(center, 4),
-      fixed(edge.div("25.4"), 5),
-      fixed(center.div("25.4"), 5),
+      fixed(edge.div(mmPerInch), 5),
+      fixed(center.div(mmPerInch), 5),
     ]
     return { raw, cells: raw.map(local), offset: edge.div(opening).toNumber() }
   })

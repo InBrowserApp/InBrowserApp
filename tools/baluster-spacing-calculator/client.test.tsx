@@ -62,6 +62,23 @@ test("converts decimal and fractional inches exactly and accepts localized decim
     layout({ width: mm("0.000001"), opening: mm("0.000002") }).rows[0]?.raw[1]
   ).toBe("0.0000005")
 })
+test("parses native digits in mixed and simple inch fractions", () => {
+  for (const [lang, text] of [
+    ["ar", "١ ١/٢"],
+    ["hi", "१ १/२"],
+    ["th", "๑ ๑⁄๒"],
+  ] as const) {
+    expect(
+      layout({ width: inch(text) }, lang).rows.map((row) => row.raw)
+    ).toEqual(layout({ width: inch("1.5") }).rows.map((row) => row.raw))
+  }
+  expect(layout({ width: inch("٣/٤") }, "ar").value("width", "mm")).toBe(
+    (19.05).toLocaleString("ar")
+  )
+  expect(calculate({ ...example, width: inch("๑/๒") }, "en").invalid).toEqual([
+    "width",
+  ])
+})
 test("rejects malformed measurements, impossible fits and oversized layouts", () => {
   for (const text of [
     "-1",
