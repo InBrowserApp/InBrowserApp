@@ -72,7 +72,7 @@ test("updates both results, changes geometry, clears and loads an example", () =
   change(m.limit, "8")
   expect(screen.getByText(m.over)).toBeTruthy()
   click(m.rounded)
-  expect(screen.getByText("8.14159 mm³/s")).toBeTruthy()
+  expect(screen.getByText("8.141593 mm³/s")).toBeTruthy()
   change(m.width, "0.1")
   expect(screen.getByRole("alert").textContent).toBe(m.narrow)
   click(m.rectangle)
@@ -84,9 +84,42 @@ test("updates both results, changes geometry, clears and loads an example", () =
   expect(screen.getAllByText("—")).toHaveLength(3)
   click(m.example)
   expect(screen.getByText(m.under)).toBeTruthy()
-  expect(screen.getByText("133.333 mm/s")).toBeTruthy()
+  expect(screen.getByText("133.333333 mm/s")).toBeTruthy()
   change(m.speed, "")
   expect(screen.queryByText(m.under)).toBeNull()
   change(m.width, "0.000001")
   expect(screen.getByText("2E-7 mm²")).toBeTruthy()
+})
+
+test("allows a displayed ceiling to be entered without exceeding the limit", () => {
+  render(<Calculator lang="en" messages={m} />)
+  const edit = (name: string, value: string) =>
+    fireEvent.change(screen.getByLabelText(name, { exact: false }), {
+      target: { value },
+    })
+  edit(m.limit, "8")
+  for (const [name, safe, high] of [
+    [m.rectangle, "88.888888", "88.88889"],
+    [m.rounded, "98.260872", "98.260873"],
+  ] as const) {
+    fireEvent.click(screen.getByRole("button", { name }))
+    expect(screen.getByText(safe + " mm/s")).toBeTruthy()
+    edit(m.speed, safe)
+    expect(screen.getByText(m.under)).toBeTruthy()
+    expect(screen.getByText("< 8 mm³/s")).toBeTruthy()
+    edit(m.speed, high)
+    expect(screen.getByText(m.over)).toBeTruthy()
+    expect(screen.getByText("> 8 mm³/s")).toBeTruthy()
+  }
+  fireEvent.click(screen.getByRole("button", { name: m.rectangle }))
+  edit(m.width, "0.2")
+  edit(m.height, "0.1")
+  edit(m.limit, "20")
+  expect(screen.getByText("1000 mm/s")).toBeTruthy()
+  edit(m.speed, "1000")
+  expect(screen.getByText(m.equal)).toBeTruthy()
+  expect(screen.getByText("20 mm³/s")).toBeTruthy()
+  edit(m.limit, "0.000001")
+  edit(m.width, "10000")
+  expect(screen.getByText("1E-9 mm/s")).toBeTruthy()
 })

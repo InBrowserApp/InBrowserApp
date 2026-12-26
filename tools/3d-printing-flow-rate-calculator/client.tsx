@@ -1,5 +1,5 @@
 import { useEffect, useId, useState } from "react"
-import type { Decimal } from "decimal.js"
+import { Decimal } from "decimal.js"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
@@ -31,7 +31,7 @@ export default function PrintingFlowRateCalculator({
   }
   const [input, setInput] = useState({ ...example, limit: "" })
   const [shape, setShape] = useState<Shape>("rectangle")
-  const { errors, flow, area, maximum, comparison } = calculate(
+  const { errors, flow, area, maximum, limit, comparison } = calculate(
     input,
     shape,
     lang
@@ -71,14 +71,27 @@ export default function PrintingFlowRateCalculator({
       </div>
     )
   }
-  function amount(value: Decimal | undefined, unit: string) {
+  // Keep a speed copied back into the slicer at or below the exact limit.
+  const ceiling =
+    maximum &&
+    (maximum.e < -6 || maximum.e > 8
+      ? maximum.toSD(6, Decimal.ROUND_DOWN)
+      : maximum.toDP(6, Decimal.ROUND_DOWN))
+  const displayFlow = flow && flow.e >= -6 ? flow.toDP(6) : flow
+  const prefix =
+    comparison && limit && displayFlow?.eq(limit)
+      ? { over: "> ", under: "< ", equal: "" }[comparison]
+      : ""
+  function amount(value: Decimal | undefined, unit: string, qualifier = "") {
     if (!value) return "—"
     const number = value.toNumber().toLocaleString(lang, {
-      maximumSignificantDigits: 6,
-      notation: value.e < -4 || value.e > 8 ? "scientific" : "standard",
+      useGrouping: false,
+      maximumFractionDigits: 6,
+      notation: value.e < -6 || value.e > 8 ? "scientific" : "standard",
     })
     return (
       <bdi dir="ltr">
+        {qualifier}
         {number} {unit}
       </bdi>
     )
@@ -139,11 +152,13 @@ export default function PrintingFlowRateCalculator({
         <div aria-live="polite" className="grid min-w-0 gap-4 tabular-nums">
           <div className="grid gap-1">
             <p className="text-sm font-medium">{m.flow}</p>
-            <p className="text-3xl font-semibold">{amount(flow, "mm³/s")}</p>
+            <p className="text-3xl font-semibold">
+              {amount(displayFlow, "mm³/s", prefix)}
+            </p>
           </div>
           <div className="grid gap-1">
             <p className="text-sm font-medium">{m.maximum}</p>
-            <p className="text-2xl font-semibold">{amount(maximum, "mm/s")}</p>
+            <p className="text-2xl font-semibold">{amount(ceiling, "mm/s")}</p>
           </div>
           {comparison && (
             <p

@@ -14,7 +14,7 @@ export function calculate(input: Inputs, shape: Shape, lang: string) {
     if (!text) return
     const parsed =
       text.length <= 24 &&
-      parseDecimalText(text, lang === "th" ? "th-u-nu-thai" : lang, {
+      parseDecimalText(text, lang, {
         allowGrouping: false,
       })
     if (
@@ -47,5 +47,5 @@ export function calculate(input: Inputs, shape: Shape, lang: string) {
     flow &&
     limit &&
     (flow.gt(limit) ? "over" : flow.eq(limit) ? "equal" : "under")
-  return { errors, area, flow, maximum, comparison }
+  return { errors, area, flow, maximum, limit, comparison }
 }
