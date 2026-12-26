@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "מחשבון החזר נסיעות לפי מרחק",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "3d-cad",
     name: "מחשבון מהירות חיתוך והזנה לכרסום",
     slug: "milling-speeds-and-feeds-calculator",

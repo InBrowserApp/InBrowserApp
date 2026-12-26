@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "حاسبة تعويض المسافات المقطوعة",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "3d-cad",
     name: "حاسبة سرعات القطع والتغذية للتفريز",
     slug: "milling-speeds-and-feeds-calculator",

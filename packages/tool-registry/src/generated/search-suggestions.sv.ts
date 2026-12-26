@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "Beräkna milersättning",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Kalkylator för skärhastighet och matning vid fräsning",
     slug: "milling-speeds-and-feeds-calculator",

@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "주행거리 비용 정산 계산기",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "3d-cad",
     name: "밀링 절삭 속도 및 이송 계산기",
     slug: "milling-speeds-and-feeds-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator zwrotu kosztów przejazdu",
+  "description": "Oblicz zwrot kosztów jednej lub kilku podróży służbowych według stawki za milę lub kilometr. Uwzględnij podróże powrotne i pobierz szczegółową ewidencję przejazdów w CSV."
+}

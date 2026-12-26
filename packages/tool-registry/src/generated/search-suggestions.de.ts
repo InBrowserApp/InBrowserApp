@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "Kilometergeld-Rechner",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Fräsdatenrechner für Drehzahl und Vorschub",
     slug: "milling-speeds-and-feeds-calculator",

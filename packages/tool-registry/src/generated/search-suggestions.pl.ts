@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "Kalkulator zwrotu kosztów przejazdu",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Kalkulator prędkości skrawania i posuwu frezowania",
     slug: "milling-speeds-and-feeds-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de reembolso por kilometraje",
+  "description": "Calcula el reembolso de uno o varios viajes de trabajo según tu tarifa por milla o kilómetro. Incluye viajes de ida y vuelta y descarga un registro detallado en CSV."
+}

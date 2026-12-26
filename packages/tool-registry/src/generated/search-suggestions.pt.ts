@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "Calculadora de reembolso por quilometragem",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Calculadora de velocidade e avanço de fresagem",
     slug: "milling-speeds-and-feeds-calculator",

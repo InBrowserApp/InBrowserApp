@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "Калькулятор компенсации за пробег",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Калькулятор скорости резания и подачи при фрезеровании",
     slug: "milling-speeds-and-feeds-calculator",

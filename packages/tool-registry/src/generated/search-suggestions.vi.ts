@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "Công cụ tính hoàn trả chi phí theo quãng đường",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Máy tính tốc độ cắt và lượng chạy dao phay",
     slug: "milling-speeds-and-feeds-calculator",

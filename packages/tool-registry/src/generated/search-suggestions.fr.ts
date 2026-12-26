@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "Calculateur de remboursement kilométrique",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Calculateur de vitesse de coupe et d’avance en fraisage",
     slug: "milling-speeds-and-feeds-calculator",

@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณเงินชดเชยระยะทาง",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "3d-cad",
     name: "เครื่องคำนวณความเร็วตัดและอัตราป้อนงานกัด",
     slug: "milling-speeds-and-feeds-calculator",

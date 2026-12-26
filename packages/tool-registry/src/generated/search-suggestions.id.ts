@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "Kalkulator Penggantian Biaya Jarak Tempuh",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Kalkulator Kecepatan Potong dan Pemakanan Frais",
     slug: "milling-speeds-and-feeds-calculator",

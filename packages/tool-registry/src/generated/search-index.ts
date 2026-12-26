@@ -100743,6 +100743,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "mileage-reimbursement-calculator",
+    category: "finance",
+    icon: "car",
+    tags: [
+      "mileage reimbursement",
+      "mileage calculator",
+      "mileage log",
+      "business mileage",
+      "mileage allowance",
+      "travel expenses",
+      "rate per mile",
+      "kilometer allowance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تعويض المسافات المقطوعة",
+        description:
+          "احسب تعويض رحلة عمل واحدة أو أكثر وفق المعدل لكل ميل أو كيلومتر. أدرج رحلات العودة ونزّل سجل رحلات مفصلاً بصيغة CSV.",
+      },
+      de: {
+        name: "Kilometergeld-Rechner",
+        description:
+          "Berechne die Fahrtkostenerstattung für eine oder mehrere Geschäftsfahrten anhand deines Satzes pro Meile oder Kilometer. Berücksichtige Hin- und Rückfahrten und lade ein detailliertes Fahrtenprotokoll als CSV herunter.",
+      },
+      en: {
+        name: "Mileage Reimbursement Calculator",
+        description:
+          "Calculate mileage reimbursement for one or more business trips at your rate per mile or kilometer. Include return trips and download an itemized CSV mileage log.",
+      },
+      es: {
+        name: "Calculadora de reembolso por kilometraje",
+        description:
+          "Calcula el reembolso de uno o varios viajes de trabajo según tu tarifa por milla o kilómetro. Incluye viajes de ida y vuelta y descarga un registro detallado en CSV.",
+      },
+      fr: {
+        name: "Calculateur de remboursement kilométrique",
+        description:
+          "Calculez le remboursement d’un ou plusieurs déplacements professionnels selon votre tarif par mile ou kilomètre. Incluez les allers-retours et téléchargez un relevé détaillé au format CSV.",
+      },
+      he: {
+        name: "מחשבון החזר נסיעות לפי מרחק",
+        description:
+          "חשבו החזר עבור נסיעת עבודה אחת או יותר לפי תעריף למייל או לקילומטר. אפשר לכלול נסיעות הלוך ושוב ולהוריד יומן נסיעות מפורט כקובץ CSV.",
+      },
+      hi: {
+        name: "यात्रा दूरी प्रतिपूर्ति कैलकुलेटर",
+        description:
+          "प्रति मील या किलोमीटर की दर से एक या अधिक कार्य यात्राओं की प्रतिपूर्ति की गणना करें। वापसी यात्रा शामिल करें और विस्तृत CSV यात्रा लॉग डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Penggantian Biaya Jarak Tempuh",
+        description:
+          "Hitung penggantian biaya untuk satu atau beberapa perjalanan dinas berdasarkan tarif per mil atau kilometer. Sertakan perjalanan pulang pergi dan unduh catatan jarak terperinci dalam CSV.",
+      },
+      it: {
+        name: "Calcolatore rimborso chilometrico",
+        description:
+          "Calcola il rimborso per uno o più viaggi di lavoro in base alla tariffa per miglio o chilometro. Includi i viaggi di andata e ritorno e scarica un registro dettagliato in CSV.",
+      },
+      ja: {
+        name: "走行距離精算計算機",
+        description:
+          "1マイルまたは1キロメートルあたりの単価から、出張などの走行距離に応じた精算額を計算します。往復も含め、明細付きの走行記録をCSVでダウンロードできます。",
+      },
+      ko: {
+        name: "주행거리 비용 정산 계산기",
+        description:
+          "업무상 이동한 거리에 마일 또는 킬로미터당 요율을 적용해 정산액을 계산합니다. 왕복을 포함하고 항목별 주행 기록을 CSV로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Bayaran Balik Jarak Perjalanan",
+        description:
+          "Kira bayaran balik bagi satu atau beberapa perjalanan kerja mengikut kadar setiap batu atau kilometer. Sertakan perjalanan pergi balik dan muat turun rekod jarak terperinci dalam CSV.",
+      },
+      nl: {
+        name: "Kilometervergoeding berekenen",
+        description:
+          "Bereken de vergoeding voor een of meer zakelijke ritten met je tarief per mijl of kilometer. Neem retourritten mee en download een gespecificeerd rittenoverzicht als CSV.",
+      },
+      no: {
+        name: "Beregn kjøregodtgjørelse",
+        description:
+          "Beregn kjøregodtgjørelse for én eller flere jobbreiser med satsen per mile eller kilometer. Ta med tur-retur-reiser og last ned en spesifisert kjørebok som CSV.",
+      },
+      pl: {
+        name: "Kalkulator zwrotu kosztów przejazdu",
+        description:
+          "Oblicz zwrot kosztów jednej lub kilku podróży służbowych według stawki za milę lub kilometr. Uwzględnij podróże powrotne i pobierz szczegółową ewidencję przejazdów w CSV.",
+      },
+      pt: {
+        name: "Calculadora de reembolso por quilometragem",
+        description:
+          "Calcule o reembolso de uma ou mais viagens de trabalho pela sua tarifa por milha ou quilômetro. Inclua viagens de ida e volta e baixe um registro detalhado em CSV.",
+      },
+      ru: {
+        name: "Калькулятор компенсации за пробег",
+        description:
+          "Рассчитайте компенсацию за одну или несколько служебных поездок по ставке за милю или километр. Учитывайте обратный путь и скачивайте подробный журнал поездок в CSV.",
+      },
+      sv: {
+        name: "Beräkna milersättning",
+        description:
+          "Beräkna ersättning för en eller flera tjänsteresor utifrån din ersättning per mile eller kilometer. Ta med tur- och returresor och ladda ner en specificerad körjournal som CSV.",
+      },
+      th: {
+        name: "เครื่องคำนวณเงินชดเชยระยะทาง",
+        description:
+          "คำนวณเงินชดเชยสำหรับการเดินทางเพื่อธุรกิจหนึ่งเที่ยวหรือหลายเที่ยวตามอัตราต่อไมล์หรือกิโลเมตร รวมเที่ยวไปกลับและดาวน์โหลดบันทึกระยะทางแยกรายการเป็น CSV ได้",
+      },
+      tr: {
+        name: "Kilometre Geri Ödeme Hesaplayıcı",
+        description:
+          "Bir veya daha fazla iş yolculuğu için mil ya da kilometre başına ücretle geri ödemeyi hesaplayın. Gidiş dönüşleri ekleyin ve ayrıntılı yolculuk kaydını CSV olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ tính hoàn trả chi phí theo quãng đường",
+        description:
+          "Tính khoản hoàn trả cho một hoặc nhiều chuyến công tác theo mức trả mỗi dặm hoặc kilômét. Tính cả chuyến khứ hồi và tải nhật ký quãng đường chi tiết dưới dạng CSV.",
+      },
+      "zh-CN": {
+        name: "里程报销计算器",
+        description:
+          "按每英里或每公里的费率计算一次或多次公务出行的里程报销金额。可计入往返行程，并下载逐项列明的 CSV 里程记录。",
+      },
+      "zh-TW": {
+        name: "里程報銷計算機",
+        description:
+          "依每英里或每公里的費率，計算一次或多次公務行程的里程報銷金額。可計入往返行程，並下載逐項列明的 CSV 里程紀錄。",
+      },
+    },
+  },
+  {
     slug: "milling-speeds-and-feeds-calculator",
     category: "3d-cad",
     secondaryCategories: ["science"],

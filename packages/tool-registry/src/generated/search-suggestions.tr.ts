@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "Kilometre Geri Ödeme Hesaplayıcı",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Freze Kesme Hızı ve İlerleme Hesaplayıcı",
     slug: "milling-speeds-and-feeds-calculator",

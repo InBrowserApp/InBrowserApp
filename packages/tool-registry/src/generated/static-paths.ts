@@ -71302,6 +71302,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mileage-reimbursement-calculator",
+    language: "ar",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "de",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "en",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "es",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "fr",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "he",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "hi",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "id",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "it",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "ja",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "ko",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "ms",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "nl",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "no",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "pl",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "pt",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "ru",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "sv",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "th",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "tr",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "vi",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "mileage-reimbursement-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "milling-speeds-and-feeds-calculator",
     language: "ar",
   },

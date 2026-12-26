@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore rimborso chilometrico",
+  "description": "Calcola il rimborso per uno o più viaggi di lavoro in base alla tariffa per miglio o chilometro. Includi i viaggi di andata e ritorno e scarica un registro dettagliato in CSV."
+}
