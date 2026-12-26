@@ -947,6 +947,7 @@
     "@tool/refresh-rate-test": "workspace:*",
     "@tool/regex-tester-replacer": "workspace:*",
     "@tool/remove-line-breaks": "workspace:*",
+    "@tool/remove-pdf-annotations": "workspace:*",
     "@tool/remove-pdf-owner-password": "workspace:*",
     "@tool/rent-affordability-calculator": "workspace:*",
     "@tool/rental-yield-calculator": "workspace:*",

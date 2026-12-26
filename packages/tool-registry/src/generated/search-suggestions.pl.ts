@@ -4704,6 +4704,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Usuń adnotacje PDF",
+    slug: "remove-pdf-annotations",
+  },
+  {
+    category: "pdf",
     name: "Usuń hasło właściciela PDF",
     slug: "remove-pdf-owner-password",
   },

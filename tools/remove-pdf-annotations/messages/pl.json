@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Wybierz PDF",
+  "changeFile": "Zmień PDF",
+  "dropHint": "lub upuść tutaj plik PDF",
+  "privacy": "Plik PDF pozostaje na tym urządzeniu.",
+  "hint": "Usuwa znaczniki recenzji ze wszystkich stron. Linki i pola formularza pozostają bez zmian.",
+  "busy": "Usuwanie adnotacji…",
+  "cancel": "Anuluj",
+  "limit": "Wybierz plik PDF o rozmiarze do 64 MiB.",
+  "failed": "Nie można bezpiecznie zapisać tego pliku PDF. Spróbuj innej kopii.",
+  "encrypted": "Wybierz niezaszyfrowany plik PDF.",
+  "signed": "Edycja unieważniłaby podpis cyfrowy. Wybierz niepodpisaną kopię.",
+  "redactions": "W tym pliku zaznaczono treści do zaczernienia. Najpierw zastosuj zaczernienie w edytorze PDF, aby trwale je usunąć.",
+  "empty": "Nie znaleziono znaczników recenzji możliwych do usunięcia. Znaczniki scalone ze stroną pozostają widoczne.",
+  "removed": "Usunięte adnotacje",
+  "pages": "Zmienione strony",
+  "before": "Rozmiar oryginału",
+  "after": "Nowy rozmiar",
+  "warning": "Usunięcie kształtów i pieczątek może odsłonić znajdujący się pod nimi tekst. Sprawdź kopię przed udostępnieniem.",
+  "download": "Pobierz PDF bez adnotacji"
+}

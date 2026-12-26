@@ -4704,6 +4704,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF Açıklamalarını Kaldır",
+    slug: "remove-pdf-annotations",
+  },
+  {
+    category: "pdf",
     name: "PDF Sahip Parolasını Kaldır",
     slug: "remove-pdf-owner-password",
   },

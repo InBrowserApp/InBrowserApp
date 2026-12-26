@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Velg PDF",
+  "changeFile": "Bytt PDF",
+  "dropHint": "eller slipp en PDF her",
+  "privacy": "PDF-filen blir på denne enheten.",
+  "hint": "Fjerner gjennomgangsmerker fra alle sider. Lenker og skjemafelt beholdes.",
+  "busy": "Fjerner merknader…",
+  "cancel": "Avbryt",
+  "limit": "Velg en PDF på opptil 64 MiB.",
+  "failed": "Kan ikke skrive denne PDF-filen om på en trygg måte. Prøv en annen kopi.",
+  "encrypted": "Velg en ukryptert PDF.",
+  "signed": "Redigering vil ugyldiggjøre en digital signatur. Velg en usignert kopi.",
+  "redactions": "Denne PDF-filen inneholder sladdinger som ikke er brukt. Bruk dem først i et PDF-redigeringsprogram.",
+  "empty": "Fant ingen gjennomgangsmerker som kan fjernes. Merker som allerede er slått sammen med siden, forblir synlige.",
+  "removed": "Merknader fjernet",
+  "pages": "Endrede sider",
+  "before": "Opprinnelig størrelse",
+  "after": "Ny størrelse",
+  "warning": "Fjerning av former og stempler kan avdekke tekst under. Kontroller kopien før deling.",
+  "download": "Last ned PDF uten merknader"
+}

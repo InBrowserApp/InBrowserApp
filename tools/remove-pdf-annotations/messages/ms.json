@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih PDF",
+  "changeFile": "Tukar PDF",
+  "dropHint": "atau lepaskan PDF di sini",
+  "privacy": "PDF kekal pada peranti ini.",
+  "hint": "Membuang tanda semakan daripada semua halaman. Pautan dan medan borang kekal.",
+  "busy": "Membuang anotasi…",
+  "cancel": "Batal",
+  "limit": "Pilih PDF sehingga 64 MiB.",
+  "failed": "PDF tidak dapat ditulis semula dengan selamat. Cuba salinan lain.",
+  "encrypted": "Pilih PDF yang tidak disulitkan.",
+  "signed": "Penyuntingan akan membatalkan tandatangan digital. Pilih salinan tanpa tandatangan.",
+  "redactions": "Ada bahagian PDF yang ditandakan untuk dihitamkan. Hitamkan bahagian tersebut dalam penyunting PDF dahulu untuk membuang kandungannya secara kekal.",
+  "empty": "Tiada tanda semakan yang boleh dibuang. Tanda yang telah diratakan ke halaman kekal kelihatan.",
+  "removed": "Anotasi dibuang",
+  "pages": "Halaman diubah",
+  "before": "Saiz asal",
+  "after": "Saiz baharu",
+  "warning": "Membuang bentuk dan cap boleh mendedahkan teks di bawahnya. Semak salinan sebelum berkongsi.",
+  "download": "Muat turun PDF tanpa anotasi"
+}

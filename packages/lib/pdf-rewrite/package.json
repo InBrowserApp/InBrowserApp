@@ -1,0 +1,14 @@
+{
+  "name": "@workspace/pdf-rewrite",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/document.ts",
+    "./read": "./src/read.ts"
+  },
+  "dependencies": {
+    "@jspawn/qpdf-wasm": "catalog:",
+    "pdf-lib": "catalog:"
+  }
+}

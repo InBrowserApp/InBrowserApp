@@ -4704,6 +4704,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Ta bort PDF-anteckningar",
+    slug: "remove-pdf-annotations",
+  },
+  {
+    category: "pdf",
     name: "Ta bort PDF-ägarlösenord",
     slug: "remove-pdf-owner-password",
   },

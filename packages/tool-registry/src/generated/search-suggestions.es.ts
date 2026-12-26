@@ -4704,6 +4704,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Eliminar anotaciones de PDF",
+    slug: "remove-pdf-annotations",
+  },
+  {
+    category: "pdf",
     name: "Quitar contraseña de propietario del PDF",
     slug: "remove-pdf-owner-password",
   },

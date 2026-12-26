@@ -1,16 +1,12 @@
 import { PDFDocument } from "pdf-lib"
 import { afterEach, expect, test, vi } from "vitest"
 import "./remove-metadata.worker"
+import type createQpdfModule from "@jspawn/qpdf-wasm/qpdf.js"
 
 const { callMain, configureQpdf, mkdir, mount, readFile } = vi.hoisted(() => ({
   callMain: vi.fn(),
   configureQpdf:
-    vi.fn<
-      (options: {
-        locateFile: () => string
-        stderr: (character: number) => void
-      }) => void
-    >(),
+    vi.fn<(options: Parameters<typeof createQpdfModule>[0]) => void>(),
   mkdir: vi.fn(),
   mount: vi.fn(),
   readFile: vi.fn(),
@@ -67,7 +63,7 @@ test("rewrites the active PDF revision before stripping its metadata", async () 
   callMain.mockImplementationOnce(() => {
     const { stderr } = configureQpdf.mock.lastCall![0]
     for (const char of "this.program: /working/input.pdf: invalid password\n") {
-      stderr(char.charCodeAt(0))
+      stderr!(char.charCodeAt(0))
     }
     return 2
   })

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "PDF auswählen",
+  "changeFile": "PDF wechseln",
+  "dropHint": "oder ein PDF hier ablegen",
+  "privacy": "Dein PDF bleibt auf diesem Gerät.",
+  "hint": "Entfernt Prüfmarkierungen von allen Seiten. Links und Formularfelder bleiben erhalten.",
+  "busy": "Anmerkungen werden entfernt…",
+  "cancel": "Abbrechen",
+  "limit": "Wähle ein PDF bis 64 MiB.",
+  "failed": "Dieses PDF kann nicht sicher neu geschrieben werden. Versuche eine andere Kopie.",
+  "encrypted": "Wähle ein unverschlüsseltes PDF.",
+  "signed": "Die Bearbeitung würde eine digitale Signatur ungültig machen. Wähle eine unsignierte Kopie.",
+  "redactions": "Dieses PDF enthält ausstehende Schwärzungen. Wende sie zuerst in einem PDF-Editor an.",
+  "empty": "Keine entfernbaren Prüfmarkierungen gefunden. Bereits in die Seite integrierte Markierungen bleiben sichtbar.",
+  "removed": "Anmerkungen entfernt",
+  "pages": "Geänderte Seiten",
+  "before": "Originalgröße",
+  "after": "Neue Größe",
+  "warning": "Das Entfernen von Formen und Stempeln kann darunterliegenden Text freilegen. Prüfe die Kopie vor dem Teilen.",
+  "download": "PDF ohne Anmerkungen herunterladen"
+}

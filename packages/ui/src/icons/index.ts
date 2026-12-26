@@ -176,6 +176,7 @@ export {
   Mail,
   Mails,
   MessagesSquare,
+  MessageSquareX,
   Superscript,
   MapPin,
   Paperclip,
