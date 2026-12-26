@@ -14,5 +14,6 @@
   "ready": "Dokument Word jest gotowy.",
   "readError": "Otwórz niepusty plik tekstowy UTF-8 bez danych binarnych i nieobsługiwanych znaków sterujących.",
   "limit": "Użyj maksymalnie 2 MiB tekstu, 20 000 wierszy i 50 000 tabulatorów. Większe pliki najpierw podziel.",
-  "failed": "Nie udało się utworzyć dokumentu. Spróbuj ponownie z mniejszą ilością tekstu."
+  "failed": "Nie udało się utworzyć dokumentu. Spróbuj ponownie z mniejszą ilością tekstu.",
+  "invalidText": "Usuń nieobsługiwane znaki sterujące z wklejonego tekstu lub wklej czysty, zwykły tekst."
 }

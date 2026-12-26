@@ -14,5 +14,6 @@
   "ready": "Il documento Word è pronto.",
   "readError": "Apri un file di testo UTF-8 non vuoto, senza dati binari né caratteri di controllo non supportati.",
   "limit": "Usa al massimo 2 MiB di testo, 20.000 righe e 50.000 tabulazioni. Prima dividi i file più grandi.",
-  "failed": "Impossibile creare il documento. Riprova con meno testo."
+  "failed": "Impossibile creare il documento. Riprova con meno testo.",
+  "invalidText": "Rimuovi i caratteri di controllo non supportati dal testo incollato oppure incolla testo semplice senza questi caratteri."
 }

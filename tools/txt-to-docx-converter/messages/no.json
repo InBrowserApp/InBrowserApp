@@ -14,5 +14,6 @@
   "ready": "Word-dokumentet er klart.",
   "readError": "Åpne en UTF-8-kodet tekstfil som ikke er tom og ikke inneholder binærdata eller kontrolltegn som ikke støttes.",
   "limit": "Bruk opptil 2 MiB tekst, 20 000 linjer og 50 000 tabulatorer. Del opp større filer først.",
-  "failed": "Kunne ikke opprette dokumentet. Prøv igjen med mindre tekst."
+  "failed": "Kunne ikke opprette dokumentet. Prøv igjen med mindre tekst.",
+  "invalidText": "Fjern kontrolltegn som ikke støttes fra den innlimte teksten, eller lim inn ren tekst uten slike tegn."
 }

@@ -14,5 +14,6 @@
   "ready": "Dokumen Word anda sudah sedia.",
   "readError": "Buka fail teks UTF-8 yang tidak kosong dan tidak mengandungi data binari atau aksara kawalan yang tidak disokong.",
   "limit": "Gunakan sehingga 2 MiB teks, 20,000 baris dan 50,000 tab. Bahagikan fail yang lebih besar dahulu.",
-  "failed": "Dokumen tidak dapat dicipta. Kurangkan teks dan cuba lagi."
+  "failed": "Dokumen tidak dapat dicipta. Kurangkan teks dan cuba lagi.",
+  "invalidText": "Buang aksara kawalan yang tidak disokong daripada teks yang ditampal, atau tampal teks biasa yang bersih."
 }

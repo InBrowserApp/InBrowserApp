@@ -14,5 +14,6 @@
   "ready": "Word belgeniz hazır.",
   "readError": "İkili veri veya desteklenmeyen kontrol karakterleri içermeyen, boş olmayan bir UTF-8 metin dosyası açın.",
   "limit": "En fazla 2 MiB metin, 20.000 satır ve 50.000 sekme kullanın. Daha büyük dosyaları önce bölün.",
-  "failed": "Belge oluşturulamadı. Daha az metinle tekrar deneyin."
+  "failed": "Belge oluşturulamadı. Daha az metinle tekrar deneyin.",
+  "invalidText": "Yapıştırılan metinden desteklenmeyen kontrol karakterlerini kaldırın veya temiz düz metin yapıştırın."
 }

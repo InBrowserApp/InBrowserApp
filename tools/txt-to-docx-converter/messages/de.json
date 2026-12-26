@@ -14,5 +14,6 @@
   "ready": "Ihr Word-Dokument ist fertig.",
   "readError": "Öffnen Sie eine nicht leere UTF-8-Textdatei ohne Binärdaten oder nicht unterstützte Steuerzeichen.",
   "limit": "Verwenden Sie höchstens 2 MiB Text, 20.000 Zeilen und 50.000 Tabulatoren. Teilen Sie größere Dateien zuerst auf.",
-  "failed": "Das Dokument konnte nicht erstellt werden. Versuchen Sie es mit weniger Text erneut."
+  "failed": "Das Dokument konnte nicht erstellt werden. Versuchen Sie es mit weniger Text erneut.",
+  "invalidText": "Entfernen Sie nicht unterstützte Steuerzeichen aus dem eingefügten Text oder fügen Sie bereinigten Klartext ein."
 }

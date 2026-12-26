@@ -14,5 +14,6 @@
   "ready": "Dokumen Word Anda siap.",
   "readError": "Buka file teks UTF-8 yang tidak kosong dan tidak berisi data biner atau karakter kontrol yang tidak didukung.",
   "limit": "Gunakan maksimal 2 MiB teks, 20.000 baris, dan 50.000 tab. Bagi file yang lebih besar terlebih dahulu.",
-  "failed": "Dokumen tidak dapat dibuat. Kurangi teks dan coba lagi."
+  "failed": "Dokumen tidak dapat dibuat. Kurangi teks dan coba lagi.",
+  "invalidText": "Hapus karakter kontrol yang tidak didukung dari teks yang ditempel, atau tempel teks biasa yang bersih."
 }

@@ -6,10 +6,13 @@ function paragraph(line: string) {
   const first = line.match(/\p{L}/u)?.[0]
   const rtl = first && /[\p{Script=Arabic}\p{Script=Hebrew}]/u.test(first)
   const children: TextRun[] = []
-  for (const [i, text] of line.split("\t").entries()) {
-    if (i) children.push(new TextRun({ children: [new Tab()] }))
-    // The children overload interprets literal strings such as CURRENT as fields.
-    if (text) children.push(new TextRun({ text }))
+  // Split docx's reserved numbering placeholder across runs to keep it literal.
+  for (const part of line.split(/(\t|\{(?=default-bullet-numbering-0\}))/)) {
+    // A string in children, e.g. CURRENT, can become a field. Use text instead.
+    if (part)
+      children.push(
+        new TextRun(part === "\t" ? { children: [new Tab()] } : { text: part })
+      )
   }
   return new Paragraph({ children, bidirectional: rtl || undefined })
 }

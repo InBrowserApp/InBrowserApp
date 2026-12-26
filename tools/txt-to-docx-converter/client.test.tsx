@@ -45,6 +45,9 @@ it("sends the edited sample and print settings, handles worker failures, and cle
   act(() => worker.onmessage!(new MessageEvent("message", { data })))
   expect(downloadBlob).toHaveBeenCalledWith(data, "document.docx")
   expect(screen.getByText(m.ready)).toBeTruthy()
+  expect(document.activeElement).toBe(
+    screen.getByRole("button", { name: m.download })
+  )
   click(m.clear)
   expect(screen.getByRole<HTMLTextAreaElement>("textbox").value).toBe("")
   expect(screen.queryByText(m.ready)).toBeNull()
@@ -76,10 +79,13 @@ it("preserves the loaded draft on bad imports and blocks invalid pasted text", a
     fireEvent.change(editor, { target: { value: "Résumé 🌊" } })
   }
   fireEvent.change(editor, { target: { value: "\u0001" } })
-  expect(screen.getByRole("alert").textContent).toBe(m.readError)
+  expect(screen.getByRole("alert").textContent).toBe(m.invalidText)
   expect(
     screen.getByRole<HTMLButtonElement>("button", { name: m.download }).disabled
   ).toBe(true)
   fireEvent.change(editor, { target: { value: "a".repeat(70000) } })
   expect(editor.getAttribute("wrap")).toBe("off")
+  fireEvent.change(editor, { target: { value: "   " } })
+  click(m.clear)
+  expect(editor.value).toBe("")
 })

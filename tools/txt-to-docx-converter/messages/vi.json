@@ -14,5 +14,6 @@
   "ready": "Tài liệu Word đã sẵn sàng.",
   "readError": "Hãy mở tệp văn bản UTF-8 không rỗng, không chứa dữ liệu nhị phân hoặc ký tự điều khiển không được hỗ trợ.",
   "limit": "Dùng tối đa 2 MiB văn bản, 20.000 dòng và 50.000 tab. Hãy chia nhỏ tệp lớn hơn trước.",
-  "failed": "Không thể tạo tài liệu. Hãy giảm lượng văn bản và thử lại."
+  "failed": "Không thể tạo tài liệu. Hãy giảm lượng văn bản và thử lại.",
+  "invalidText": "Xóa các ký tự điều khiển không được hỗ trợ khỏi văn bản đã dán, hoặc dán văn bản thuần không chứa các ký tự đó."
 }

@@ -53,3 +53,9 @@ it("applies XML, byte, line and tab limits before document assembly", () => {
   ])
     expect(inspect(text)).toBe("limit")
 })
+
+it("keeps the default numbering placeholder as ordinary text", async () => {
+  const source = "a {default-bullet-numbering-0} b"
+  const { document } = await read(source)
+  expect(document.replace(/<[^>]*>/g, "")).toBe(source)
+})

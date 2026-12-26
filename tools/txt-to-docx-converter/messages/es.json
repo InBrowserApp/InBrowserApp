@@ -14,5 +14,6 @@
   "ready": "Tu documento de Word está listo.",
   "readError": "Abre un archivo de texto UTF-8 no vacío, sin datos binarios ni caracteres de control no admitidos.",
   "limit": "Usa como máximo 2 MiB de texto, 20.000 líneas y 50.000 tabulaciones. Divide primero los archivos más grandes.",
-  "failed": "No se pudo crear el documento. Vuelve a intentarlo con menos texto."
+  "failed": "No se pudo crear el documento. Vuelve a intentarlo con menos texto.",
+  "invalidText": "Elimina los caracteres de control no admitidos del texto pegado o pega texto sin formato limpio."
 }

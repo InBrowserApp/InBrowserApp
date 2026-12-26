@@ -1,4 +1,4 @@
-import { useEffect, useId, useMemo, useState } from "react"
+import { useEffect, useId, useMemo, useRef, useState } from "react"
 import {
   ToolOpenTextFile,
   useTextFileImport,
@@ -22,14 +22,34 @@ export default function Client({ messages: m }: { messages: Messages }) {
   const [filename, setFilename] = useState("document.docx")
   const [mono, setMono] = useState(false)
   const [letter, setLetter] = useState(false)
-  const [busy, setBusy] = useState<"loading" | "reading" | "working" | null>(
-    "loading"
-  )
-  const [error, setError] = useState("")
-  const [ready, setReady] = useState(false)
-  useEffect(() => setBusy(null), [])
+  const [status, setStatus] = useState<
+    | "loading"
+    | "reading"
+    | "working"
+    | "ready"
+    | "readError"
+    | "limit"
+    | "failed"
+    | null
+  >("loading")
+  const busy =
+    status === "loading" || status === "reading" || status === "working"
+  const downloadButton = useRef<HTMLButtonElement>(null)
+  useEffect(() => setStatus(null), [])
+  useEffect(() => {
+    if (
+      (status === "ready" || status === "failed") &&
+      document.activeElement === document.body
+    )
+      downloadButton.current?.focus({ preventScroll: true })
+  }, [status])
   const problem = useMemo(() => inspect(text), [text])
-  const empty = !text.trim()
+  const error =
+    status === "failed" || status === "readError" || status === "limit"
+      ? status
+      : problem === "readError"
+        ? "invalidText"
+        : problem
   const importer = useTextFileImport(async (file) =>
     new TextDecoder("utf-8", { fatal: true }).decode(await file.arrayBuffer())
   )
@@ -40,53 +60,33 @@ export default function Client({ messages: m }: { messages: Messages }) {
   function edit(source: string, name = filename) {
     setText(source)
     setFilename(name)
-    setError("")
-    setReady(false)
+    setStatus(null)
   }
   function open(file: File) {
-    setReady(false)
-    if (file.size > maxBytes) {
-      setError(m.limit)
-      return
-    }
-    setBusy("reading")
-    setError("")
+    if (file.size > maxBytes) return setStatus("limit")
+    setStatus("reading")
     void importer.read(
       file,
       (source) => {
         const issue = inspect(source)
-        if (issue || !source.trim()) setError(m[issue || "readError"])
-        else
-          edit(
-            source,
-            fitDownloadName(
-              (file.name.replace(/\.txt$/i, "").trim() || "document") + ".docx"
-            )
-          )
-        setBusy(null)
+        if (issue || !source.trim()) return setStatus(issue || "readError")
+        const stem = file.name.replace(/\.txt$/i, "").trim() || "document"
+        edit(source, fitDownloadName(stem + ".docx"))
       },
-      () => {
-        setBusy(null)
-        setError(m.readError)
-      }
+      () => setStatus("readError")
     )
   }
   function download() {
-    setBusy("working")
-    setReady(false)
-    setError("")
+    setStatus("working")
     function finish(blob: Blob | null) {
-      setBusy(null)
-      if (blob) {
-        downloadBlob(blob, filename)
-        setReady(true)
-      } else setError(m.failed)
+      if (blob) downloadBlob(blob, filename)
+      setStatus(blob ? "ready" : "failed")
     }
     run({ text, mono, letter }, finish, () => finish(null))
   }
   return (
     <fieldset
-      disabled={!!busy}
+      disabled={busy}
       className="grid min-w-0 gap-4 [overflow-wrap:anywhere] lg:grid-cols-[1.5fr_1fr]"
     >
       <div className="grid min-w-0 content-start gap-3 rounded-xl border bg-card p-4 sm:p-5">
@@ -120,20 +120,20 @@ export default function Client({ messages: m }: { messages: Messages }) {
           <Button
             size="sm"
             variant="ghost"
-            onClick={() => edit(empty ? m.sample : "", "document.docx")}
+            onClick={() => edit(text ? "" : m.sample, "document.docx")}
           >
-            {empty ? <BookOpen /> : <Eraser />}
-            {empty ? m.example : m.clear}
+            {text ? <Eraser /> : <BookOpen />}
+            {text ? m.clear : m.example}
           </Button>
-          {busy === "reading" && <Spinner />}
+          {status === "reading" && <Spinner />}
         </div>
-        {(problem || error) && (
+        {error && (
           <p
             role="alert"
             id={id + "error"}
             className="text-sm text-destructive"
           >
-            {problem ? m[problem] : error}
+            {m[error]}
           </p>
         )}
       </div>
@@ -151,7 +151,7 @@ export default function Client({ messages: m }: { messages: Messages }) {
                 checked={letter === v}
                 onChange={() => {
                   setLetter(v)
-                  setReady(false)
+                  setStatus(null)
                 }}
                 className="size-4 shrink-0 accent-primary dark:scheme-dark"
               />
@@ -164,7 +164,7 @@ export default function Client({ messages: m }: { messages: Messages }) {
             checked={mono}
             onCheckedChange={(v) => {
               setMono(v === true)
-              setReady(false)
+              setStatus(null)
             }}
           />
           {m.mono}
@@ -173,15 +173,16 @@ export default function Client({ messages: m }: { messages: Messages }) {
         <div className="grid min-w-0 gap-3 border-t pt-4">
           <bdi className="text-sm">{filename}</bdi>
           <Button
-            disabled={empty || !!problem}
+            ref={downloadButton}
+            disabled={!text.trim() || !!problem}
             onClick={download}
             className="h-auto min-h-11 whitespace-normal"
           >
-            {busy === "working" ? <Spinner /> : <Download />}
-            {busy === "working" ? m.working : m.download}
+            {status === "working" ? <Spinner /> : <Download />}
+            {status === "working" ? m.working : m.download}
           </Button>
           <p role="status" className="text-sm text-muted-foreground">
-            {ready && m.ready}
+            {status === "ready" && m.ready}
           </p>
         </div>
       </div>

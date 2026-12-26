@@ -14,5 +14,6 @@
   "ready": "Je Word-document is klaar.",
   "readError": "Open een niet-leeg UTF-8-tekstbestand zonder binaire gegevens of niet-ondersteunde besturingstekens.",
   "limit": "Gebruik maximaal 2 MiB tekst, 20.000 regels en 50.000 tabs. Splits grotere bestanden eerst op.",
-  "failed": "Het document kon niet worden gemaakt. Probeer het opnieuw met minder tekst."
+  "failed": "Het document kon niet worden gemaakt. Probeer het opnieuw met minder tekst.",
+  "invalidText": "Verwijder niet-ondersteunde besturingstekens uit de geplakte tekst of plak schone platte tekst."
 }
