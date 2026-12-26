@@ -35,7 +35,8 @@ export default function OptionsProfitCalculator({
     maximumFractionDigits: 4,
   })
   const show = (n: Decimal) => format.format(n.toFixed() as `${number}`)
-  const rows = r
+  const net = r ? show(r.net) : ""
+  const rows: [string, string][] = r
     ? [
         [r.buyer ? m.paid : m.received, show(r.cost)],
         [m.breakEven, r.breakEven ? show(r.breakEven) : m.none],
@@ -43,21 +44,16 @@ export default function OptionsProfitCalculator({
         [m.loss, r.loss ? show(r.loss) : m.unlimited],
       ]
     : []
+  function copyLine(label: string, value: string) {
+    const rtl = lang === "ar" || lang === "he"
+    return label + " — " + (rtl ? "\u2066" + value + "\u2069" : value)
+  }
   const copy = r
     ? [
         m[position],
-        ...[
-          ...fields.map((k) => [m[k], inputs[k]]),
-          [m.net, show(r.net)],
-          ...rows,
-        ].map(
-          ([label, value]) =>
-            label +
-            " — " +
-            (lang === "ar" || lang === "he"
-              ? "\u2066" + value + "\u2069"
-              : value)
-        ),
+        ...fields.map((k) => copyLine(m[k], inputs[k])),
+        copyLine(m.net, net),
+        ...rows.map(([label, value]) => copyLine(label, value)),
       ].join("\n")
     : ""
   const chart = r?.chart
@@ -161,7 +157,7 @@ export default function OptionsProfitCalculator({
               : "text-sm text-muted-foreground"
           }
         >
-          {r ? <bdi dir="ltr">{show(r.net)}</bdi> : m.empty}
+          {r ? <bdi dir="ltr">{net}</bdi> : m.empty}
         </p>
         {chart && (
           <>

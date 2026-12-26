@@ -1,6 +1,6 @@
 ## Cómo calcular la ganancia de opciones al vencimiento
 
-Elige una call o una put e indica si la compraste o vendiste para abrir una posición. Introduce el precio de ejercicio, la prima por acción y un posible precio de la acción al vencimiento en la misma moneda. Comprueba el tamaño del contrato con tu bróker. Una opción estándar sobre acciones estadounidenses suele cubrir 100 acciones, pero los contratos ajustados pueden variar.
+Elige una call o una put e indica si la compraste o vendiste para abrir una posición. Introduce el precio de ejercicio, la prima por acción y un posible precio de la acción al vencimiento en la misma moneda. Comprueba el tamaño del contrato con tu bróker. Una opción estándar sobre acciones estadounidenses suele cubrir 100 acciones. Usa esta calculadora solo si el número de acciones entregadas coincide con los multiplicadores del precio de ejercicio y de la prima. Excluye los contratos ajustados no estándar.
 
 Por ejemplo, compra una call con precio de ejercicio de 100 y prima de 4 por acción. Con 100 acciones por contrato pagas **400**. Si la acción termina en 110, la call vale 10 por acción. Tras descontar la prima, tu ganancia es de **600**. A 102, la call aún tiene valor, pero pierdes **200**. El precio de equilibrio es **104**.
 

@@ -1,6 +1,6 @@
 ## Optiewinst bij expiratie berekenen
 
-Kies een call of put en geef aan of u deze hebt gekocht of verkocht om een positie te openen. Vul de uitoefenprijs, premie per aandeel en een mogelijke aandelenkoers bij expiratie in dezelfde valuta in. Controleer de contractgrootte bij uw broker. Een standaard Amerikaanse aandelenoptie omvat meestal 100 aandelen, maar aangepaste contracten kunnen afwijken.
+Kies een call of put en geef aan of u deze hebt gekocht of verkocht om een positie te openen. Vul de uitoefenprijs, premie per aandeel en een mogelijke aandelenkoers bij expiratie in dezelfde valuta in. Controleer de contractgrootte bij uw broker. Een standaard Amerikaanse aandelenoptie omvat meestal 100 aandelen. Gebruik deze calculator alleen als het aantal geleverde aandelen overeenkomt met zowel de multiplier van de uitoefenprijs als die van de premie. Niet-standaard aangepaste contracten zijn uitgesloten.
 
 U koopt bijvoorbeeld één call met een uitoefenprijs van 100 en een premie van 4 per aandeel. Bij 100 aandelen per contract betaalt u **400**. Eindigt het aandeel op 110, dan is de call 10 per aandeel waard. Na aftrek van de premie is uw winst **600**. Bij 102 heeft de call nog waarde, maar verliest u **200**. De break-evenkoers is **104**.
 

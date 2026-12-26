@@ -83,3 +83,24 @@ it("rejects invalid prices and counts, and leaves blanks incomplete", () => {
       calculate({ ...example, [key]: "" }, "shortCall", "en").result
     ).toBeUndefined()
 })
+
+it("accepts displayed prices and contract counts with valid local grouping", () => {
+  for (const lang of ["en", "de", "fr", "hi", "ar"]) {
+    const price = new Intl.NumberFormat(lang, {
+      minimumFractionDigits: 2,
+    }).format(1004)
+    const contracts = new Intl.NumberFormat(lang).format(1000000)
+    const r = calculate(
+      { ...example, strike: "1000", spot: price, contracts },
+      "longCall",
+      lang
+    ).result!
+    expect(r.net.isZero()).toBe(true)
+    expect(r.cost.toFixed()).toBe("400000000")
+  }
+  expect(
+    calculate({ ...example, spot: "1,00.00" }, "longCall", "en").errors.get(
+      "spot"
+    )
+  ).toBe("spotError")
+})

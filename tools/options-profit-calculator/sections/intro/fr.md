@@ -1,6 +1,6 @@
 ## Calculer le profit d’une option à l’échéance
 
-Choisissez un call ou un put et indiquez si vous l’avez acheté ou vendu pour ouvrir une position. Saisissez le prix d’exercice, la prime par action et un cours possible à l’échéance dans la même monnaie. Vérifiez la taille du contrat auprès de votre courtier. Une option standard sur action américaine couvre généralement 100 actions, mais les contrats ajustés peuvent différer.
+Choisissez un call ou un put et indiquez si vous l’avez acheté ou vendu pour ouvrir une position. Saisissez le prix d’exercice, la prime par action et un cours possible à l’échéance dans la même monnaie. Vérifiez la taille du contrat auprès de votre courtier. Une option standard sur action américaine couvre généralement 100 actions. Utilisez ce calculateur uniquement si le nombre d’actions livrées correspond aux multiplicateurs du prix d’exercice et de la prime. Il exclut les contrats ajustés non standard.
 
 Par exemple, achetez un call au prix d’exercice de 100 avec une prime de 4 par action. Avec 100 actions par contrat, vous payez **400**. Si l’action termine à 110, le call vaut 10 par action. Après la prime, votre profit est de **600**. À 102, le call a encore une valeur, mais vous perdez **200**. Le cours au seuil de rentabilité est de **104**.
 

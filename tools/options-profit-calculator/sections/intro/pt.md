@@ -1,6 +1,6 @@
 ## Como calcular o lucro de opções no vencimento
 
-Escolha uma call ou put e indique se você a comprou ou vendeu para abrir uma posição. Informe o preço de exercício, o prêmio por ação e um possível preço da ação no vencimento na mesma moeda. Confira o tamanho do contrato com sua corretora. Uma opção padrão sobre ações dos EUA geralmente cobre 100 ações, mas contratos ajustados podem variar.
+Escolha uma call ou put e indique se você a comprou ou vendeu para abrir uma posição. Informe o preço de exercício, o prêmio por ação e um possível preço da ação no vencimento na mesma moeda. Confira o tamanho do contrato com sua corretora. Uma opção padrão sobre ações dos EUA geralmente cobre 100 ações. Use esta calculadora somente se o número de ações entregues corresponder aos multiplicadores do preço de exercício e do prêmio. Ela exclui contratos ajustados não padronizados.
 
 Por exemplo, compre uma call com preço de exercício de 100 e prêmio de 4 por ação. Com 100 ações por contrato, você paga **400**. Se a ação terminar em 110, a call vale 10 por ação. Após o prêmio, seu lucro é **600**. A 102, a call ainda tem valor, mas você perde **200**. O preço de equilíbrio é **104**.
 

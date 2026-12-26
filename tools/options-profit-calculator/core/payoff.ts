@@ -31,11 +31,11 @@ const Amount = Decimal.clone({ precision: 40 })
 export function calculate(inputs: Inputs, position: Position, lang: string) {
   const errors = new Map<Field, "priceError" | "countError" | "spotError">()
   function read(field: Field) {
-    const text = inputs[field]
-      .trim()
-      .replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
-    if (!text) return
-    const parsed = parseDecimalText(text, lang, { allowGrouping: false })
+    const text = inputs[field].replace(/[０-９．，]/g, (c) =>
+      c.normalize("NFKC")
+    )
+    const parsed = parseDecimalText(text, lang)
+    if (parsed.kind === "empty") return
     const count = field === "size" || field === "contracts"
     if (
       parsed.kind === "valid" &&

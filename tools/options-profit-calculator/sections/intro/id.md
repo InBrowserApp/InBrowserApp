@@ -1,6 +1,6 @@
 ## Cara menghitung laba rugi opsi saat kedaluwarsa
 
-Pilih call atau put dan apakah Anda membeli atau menjual untuk membuka posisi. Masukkan harga kesepakatan, premi per saham, dan kemungkinan harga saham saat kedaluwarsa dalam mata uang yang sama. Periksa ukuran kontrak dengan pialang Anda. Opsi saham AS standar biasanya mencakup 100 saham, tetapi kontrak yang disesuaikan dapat berbeda.
+Pilih call atau put dan apakah Anda membeli atau menjual untuk membuka posisi. Masukkan harga kesepakatan, premi per saham, dan kemungkinan harga saham saat kedaluwarsa dalam mata uang yang sama. Periksa ukuran kontrak dengan pialang Anda. Opsi saham AS standar biasanya mencakup 100 saham. Gunakan kalkulator ini hanya jika jumlah saham yang diserahkan per kontrak sama dengan pengali harga kesepakatan dan pengali premi. Kontrak nonstandar hasil penyesuaian tidak didukung.
 
 Contohnya, beli satu call dengan harga kesepakatan 100 dan premi 4 per saham. Dengan 100 saham per kontrak, Anda membayar **400**. Jika harga saham saat kedaluwarsa 110, nilai call adalah 10 per saham. Setelah dikurangi premi, laba Anda **600**. Pada harga 102, call masih bernilai tetapi Anda rugi **200**. Harga saham impas adalah **104**.
 

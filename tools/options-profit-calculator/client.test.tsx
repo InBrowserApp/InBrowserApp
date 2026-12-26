@@ -1,8 +1,12 @@
-import { afterEach, it, expect } from "vitest"
+import { afterEach, vi, it, expect } from "vitest"
 import { fireEvent, screen, cleanup, render } from "@testing-library/react"
 import Tool from "./client"
 import m from "./messages/en.json"
-afterEach(cleanup)
+import ar from "./messages/ar.json"
+afterEach(() => {
+  cleanup()
+  vi.unstubAllGlobals()
+})
 it("changes direction, clears stale results and resets the scenario", () => {
   render(<Tool lang="en" messages={m} />)
   screen.getByText("600.00")
@@ -24,8 +28,16 @@ it("changes direction, clears stale results and resets the scenario", () => {
   fireEvent.click(screen.getByText(m.reset))
   screen.getByText("600.00")
 })
-it("displays the original buyer example in RTL locales", () => {
-  render(<Tool lang="ar" messages={m} />)
-  screen.getByText(m.paid)
-  screen.getByText(m.unlimited)
+it("isolates localized numbers in Arabic clipboard text", async () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Tool lang="ar" messages={ar} />)
+  screen.getByText(ar.paid)
+  screen.getByText(ar.unlimited)
+  fireEvent.click(screen.getByRole("button", { name: ar.copy }))
+  await screen.findByText(ar.copied)
+  const amount = (600).toLocaleString("ar", { minimumFractionDigits: 2 })
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining(ar.net + " — \u2066" + amount + "\u2069")
+  )
 })

@@ -1,6 +1,6 @@
 ## Så beräknar du optionsvinst vid förfall
 
-Välj en köp- eller säljoption och ange om du köpte eller sålde den för att öppna en position. Ange lösenpris, premie per aktie och en möjlig aktiekurs vid förfall i samma valuta. Kontrollera kontraktets storlek hos din mäklare. En standardoption på amerikanska aktier omfattar vanligen 100 aktier, men justerade kontrakt kan skilja sig.
+Välj en köp- eller säljoption och ange om du köpte eller sålde den för att öppna en position. Ange lösenpris, premie per aktie och en möjlig aktiekurs vid förfall i samma valuta. Kontrollera kontraktets storlek hos din mäklare. En standardoption på amerikanska aktier omfattar vanligen 100 aktier. Använd kalkylatorn endast om antalet levererade aktier motsvarar multiplikatorerna för både lösenpriset och premien. Icke-standardiserade justerade kontrakt ingår inte.
 
 Du köper till exempel en köpoption med lösenpris 100 och premie 4 per aktie. Med 100 aktier per kontrakt betalar du **400**. Om aktien slutar på 110 är köpoptionen värd 10 per aktie. Efter premien är vinsten **600**. Vid 102 har optionen fortfarande ett värde, men du förlorar **200**. Aktiekursen vid nollresultat är **104**.
 

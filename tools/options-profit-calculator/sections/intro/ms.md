@@ -1,6 +1,6 @@
 ## Cara mengira untung rugi opsyen pada tamat tempoh
 
-Pilih call atau put dan sama ada anda membeli atau menjual untuk membuka posisi. Masukkan harga laksanaan, premium sesaham dan kemungkinan harga saham pada tamat tempoh dalam mata wang yang sama. Semak saiz kontrak dengan broker anda. Opsyen ekuiti AS yang standard biasanya meliputi 100 saham, tetapi kontrak yang diselaraskan mungkin berbeza.
+Pilih call atau put dan sama ada anda membeli atau menjual untuk membuka posisi. Masukkan harga laksanaan, premium sesaham dan kemungkinan harga saham pada tamat tempoh dalam mata wang yang sama. Semak saiz kontrak dengan broker anda. Opsyen ekuiti AS yang standard biasanya meliputi 100 saham. Gunakan kalkulator ini hanya jika bilangan saham yang diserahkan bagi setiap kontrak sama dengan kedua-dua pengganda harga laksanaan dan premium. Kontrak bukan standard selepas pelarasan tidak disokong.
 
 Contohnya, beli satu call dengan harga laksanaan 100 dan premium 4 sesaham. Dengan 100 saham setiap kontrak, anda membayar **400**. Jika harga saham pada tamat tempoh ialah 110, call bernilai 10 sesaham. Selepas premium, untung anda ialah **600**. Pada 102, call masih bernilai tetapi anda rugi **200**. Harga saham pulang modal ialah **104**.
 

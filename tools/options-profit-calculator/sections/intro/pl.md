@@ -1,6 +1,6 @@
 ## Jak obliczyć zysk z opcji w dniu wygaśnięcia
 
-Wybierz opcję kupna (call) lub sprzedaży (put) oraz to, czy została kupiona czy sprzedana w celu otwarcia pozycji. Wpisz w tej samej walucie cenę wykonania, premię na akcję i możliwą cenę akcji w dniu wygaśnięcia. Sprawdź wielkość kontraktu u brokera. Standardowa amerykańska opcja na akcje obejmuje zwykle 100 akcji, ale skorygowane kontrakty mogą się różnić.
+Wybierz opcję kupna (call) lub sprzedaży (put) oraz to, czy została kupiona czy sprzedana w celu otwarcia pozycji. Wpisz w tej samej walucie cenę wykonania, premię na akcję i możliwą cenę akcji w dniu wygaśnięcia. Sprawdź wielkość kontraktu u brokera. Standardowa amerykańska opcja na akcje obejmuje zwykle 100 akcji, Korzystaj z kalkulatora tylko wtedy, gdy liczba dostarczanych akcji odpowiada zarówno mnożnikowi ceny wykonania, jak i premii. Kalkulator nie obejmuje niestandardowych skorygowanych kontraktów.
 
 Na przykład kup jedną opcję call z ceną wykonania 100 i premią 4 na akcję. Przy 100 akcjach na kontrakt zapłacisz **400**. Jeśli cena akcji na koniec wyniesie 110, opcja będzie warta 10 na akcję. Po odjęciu premii zysk wyniesie **600**. Przy cenie 102 opcja nadal ma wartość, ale strata wynosi **200**. Cena akcji w progu rentowności wynosi **104**.
 

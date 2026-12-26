@@ -1,6 +1,6 @@
 ## Cách tính lãi lỗ quyền chọn khi đáo hạn
 
-Chọn quyền chọn mua hoặc quyền chọn bán và chọn mua hay bán để mở vị thế. Nhập giá thực hiện, phí quyền chọn mỗi cổ phiếu và giá cổ phiếu có thể xảy ra khi đáo hạn bằng cùng một loại tiền. Kiểm tra quy mô hợp đồng với công ty môi giới. Một quyền chọn cổ phiếu Mỹ tiêu chuẩn thường tương ứng 100 cổ phiếu, nhưng hợp đồng đã điều chỉnh có thể khác.
+Chọn quyền chọn mua hoặc quyền chọn bán và chọn mua hay bán để mở vị thế. Nhập giá thực hiện, phí quyền chọn mỗi cổ phiếu và giá cổ phiếu có thể xảy ra khi đáo hạn bằng cùng một loại tiền. Kiểm tra quy mô hợp đồng với công ty môi giới. Một quyền chọn cổ phiếu Mỹ tiêu chuẩn thường tương ứng 100 cổ phiếu. Chỉ dùng công cụ này khi số cổ phiếu giao nhận mỗi hợp đồng bằng cả hệ số nhân của giá thực hiện và hệ số nhân của phí quyền chọn. Công cụ không áp dụng cho hợp đồng đã điều chỉnh không còn theo quy cách chuẩn.
 
 Ví dụ, mua một quyền chọn mua có giá thực hiện 100 và phí 4 mỗi cổ phiếu. Với 100 cổ phiếu mỗi hợp đồng, bạn trả **400**. Nếu giá cổ phiếu khi đáo hạn là 110, quyền chọn có giá trị 10 mỗi cổ phiếu. Sau khi trừ phí, bạn lãi **600**. Ở mức 102, quyền chọn vẫn có giá trị nhưng bạn lỗ **200**. Giá cổ phiếu hòa vốn là **104**.
 

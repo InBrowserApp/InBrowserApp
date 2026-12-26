@@ -1,6 +1,6 @@
 ## Come calcolare il profitto delle opzioni alla scadenza
 
-Scegli una call o una put e indica se l’hai acquistata o venduta per aprire una posizione. Inserisci prezzo di esercizio, premio per azione e un possibile prezzo dell’azione alla scadenza nella stessa valuta. Verifica la dimensione del contratto con il broker. Un’opzione standard su azioni statunitensi copre di solito 100 azioni, ma i contratti rettificati possono differire.
+Scegli una call o una put e indica se l’hai acquistata o venduta per aprire una posizione. Inserisci prezzo di esercizio, premio per azione e un possibile prezzo dell’azione alla scadenza nella stessa valuta. Verifica la dimensione del contratto con il broker. Un’opzione standard su azioni statunitensi copre di solito 100 azioni. Usa questo calcolatore solo se il numero di azioni consegnate corrisponde ai moltiplicatori del prezzo di esercizio e del premio. Sono esclusi i contratti rettificati non standard.
 
 Per esempio, acquisti una call con prezzo di esercizio 100 e premio di 4 per azione. Con 100 azioni per contratto paghi **400**. Se l’azione chiude a 110, la call vale 10 per azione. Detratto il premio, il profitto è **600**. A 102 la call ha ancora valore, ma perdi **200**. Il prezzo di pareggio è **104**.
 

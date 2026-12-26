@@ -1,6 +1,6 @@
 ## So berechnen Sie den Optionsgewinn bei Verfall
 
-Wählen Sie einen Call oder Put und ob Sie ihn zur Eröffnung einer Position gekauft oder verkauft haben. Geben Sie Basispreis, Prämie pro Aktie und einen möglichen Aktienkurs bei Verfall in derselben Währung ein. Prüfen Sie die Kontraktgröße bei Ihrem Broker. Eine standardisierte US-Aktienoption umfasst meist 100 Aktien, angepasste Kontrakte können abweichen.
+Wählen Sie einen Call oder Put und ob Sie ihn zur Eröffnung einer Position gekauft oder verkauft haben. Geben Sie Basispreis, Prämie pro Aktie und einen möglichen Aktienkurs bei Verfall in derselben Währung ein. Prüfen Sie die Kontraktgröße bei Ihrem Broker. Eine standardisierte US-Aktienoption umfasst meist 100 Aktien. Verwenden Sie diesen Rechner nur, wenn die Zahl der gelieferten Aktien sowohl dem Multiplikator des Basispreises als auch dem der Prämie entspricht. Nicht standardisierte angepasste Kontrakte sind ausgeschlossen.
 
 Beispiel: Sie kaufen einen Call mit Basispreis 100 und einer Prämie von 4 pro Aktie. Bei 100 Aktien pro Kontrakt zahlen Sie **400**. Steht die Aktie am Ende bei 110, ist der Call 10 pro Aktie wert. Nach Abzug der Prämie beträgt Ihr Gewinn **600**. Bei 102 hat der Call noch einen Wert, Sie verlieren aber **200**. Die Gewinnschwelle liegt bei **104**.
 
