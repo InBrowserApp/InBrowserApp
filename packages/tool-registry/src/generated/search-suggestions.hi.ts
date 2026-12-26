@@ -1839,6 +1839,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel टिप्पणी एक्सट्रैक्टर",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel तारीख सीरियल नंबर कन्वर्टर",
     slug: "excel-date-converter",
   },

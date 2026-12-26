@@ -10,12 +10,15 @@
     "./errors": "./src/errors.ts",
     "./read-workbook": "./src/read-workbook.ts",
     "./values": "./src/values.ts",
-    "./range": "./src/range.ts"
+    "./range": "./src/range.ts",
+    "./parts": "./src/parts.ts"
   },
   "dependencies": {
     "@workspace/spreadsheet-conversion": "workspace:*",
     "fflate": "catalog:",
-    "xlsx": "catalog:"
+    "xlsx": "catalog:",
+    "@zip.js/zip.js": "catalog:",
+    "saxes": "catalog:"
   },
   "devDependencies": {
     "vitest": "catalog:",

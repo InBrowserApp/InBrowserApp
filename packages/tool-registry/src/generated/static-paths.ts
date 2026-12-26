@@ -33766,6 +33766,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "excel-comment-extractor",
+    language: "ar",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "de",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "en",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "es",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "fr",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "he",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "hi",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "id",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "it",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "ja",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "ko",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "ms",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "nl",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "no",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "pl",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "pt",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "ru",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "sv",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "th",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "tr",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "vi",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "excel-date-converter",
     language: "ar",
   },

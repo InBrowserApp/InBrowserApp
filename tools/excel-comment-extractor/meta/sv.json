@@ -1,0 +1,4 @@
+{
+  "name": "Exportera Excel-kommentarer",
+  "description": "Exportera Excel-kommentarer, svar och cellanteckningar till CSV. Sök efter författare, text eller cell och filtrera efter kalkylblad utan att ladda upp arbetsboken."
+}

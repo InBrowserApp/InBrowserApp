@@ -1839,6 +1839,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel Yorum Çıkarıcı",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel Tarih Seri Numarası Dönüştürücü",
     slug: "excel-date-converter",
   },

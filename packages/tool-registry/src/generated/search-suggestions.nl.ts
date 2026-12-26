@@ -1839,6 +1839,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel-opmerkingen exporteren",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel-datum en serienummer omrekenen",
     slug: "excel-date-converter",
   },

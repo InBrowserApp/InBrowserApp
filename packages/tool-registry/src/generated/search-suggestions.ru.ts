@@ -1839,6 +1839,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Извлечение комментариев Excel",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Конвертер серийных номеров дат Excel",
     slug: "excel-date-converter",
   },

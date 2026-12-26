@@ -1839,6 +1839,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "مستخرج تعليقات Excel",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "محول الأرقام التسلسلية لتواريخ Excel",
     slug: "excel-date-converter",
   },

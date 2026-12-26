@@ -1,0 +1,4 @@
+{
+  "name": "Estrarre commenti Excel",
+  "description": "Esporta commenti, risposte e note di cella Excel in CSV. Cerca per autore, testo o cella e filtra per foglio senza caricare la cartella."
+}

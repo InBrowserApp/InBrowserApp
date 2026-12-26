@@ -1839,6 +1839,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Công cụ trích xuất nhận xét Excel",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Công cụ chuyển đổi số sê-ri ngày Excel",
     slug: "excel-date-converter",
   },

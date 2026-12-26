@@ -1839,6 +1839,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "חילוץ תגובות והערות מ־Excel",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "ממיר מספרים סידוריים של תאריכי Excel",
     slug: "excel-date-converter",
   },
