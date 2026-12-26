@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter JSON na Java POJO",
+  "description": "Generuj klasy Java z JSON z adnotacjami Jackson, typowanymi listami i zagnieżdżonymi obiektami. Wklej odpowiedź API, skopiuj kod lub pobierz plik .java."
+}

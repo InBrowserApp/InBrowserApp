@@ -1,0 +1,20 @@
+{
+  "input": "Dane JSON",
+  "paste": "Wklej obiekt lub tablicę JSON",
+  "sample": "Użyj przykładu",
+  "clear": "Wyczyść",
+  "open": "Otwórz JSON",
+  "output": "Kod Java",
+  "name": "Nazwa klasy głównej",
+  "copy": "Kopiuj kod",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się",
+  "download": "Pobierz .java",
+  "empty": "Wklej JSON lub wczytaj przykład, aby wygenerować klasy Java.",
+  "invalid": "Sprawdź składnię JSON i usuń zduplikowane lub puste klucze.",
+  "root": "Użyj obiektu lub tablicy JSON.",
+  "badName": "Użyj niezarezerwowanej nazwy zaczynającej się od A–Z. Wpisz do 64 liter ASCII, cyfr lub podkreśleń.",
+  "limit": "Użyj mniejszego przykładu. Limity obejmują 1 MiB, 32 poziomy, 2000 pól i 200 klas.",
+  "read": "Nie udało się odczytać pliku. Spróbuj innego pliku JSON.",
+  "unknown": "Sprawdź pola oznaczone JsonNode. Przykład nie pozwala bezpiecznie ustalić konkretnego typu."
+}

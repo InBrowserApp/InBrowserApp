@@ -1,0 +1,4 @@
+{
+  "name": "Konverter JSON ke Java POJO",
+  "description": "Buat kelas Java dari JSON dengan anotasi Jackson, daftar bertipe, dan objek bertingkat. Salin kode atau unduh file .java."
+}

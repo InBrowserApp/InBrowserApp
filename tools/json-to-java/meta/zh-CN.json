@@ -1,0 +1,4 @@
+{
+  "name": "JSON 转 Java POJO",
+  "description": "从 JSON 生成带 Jackson 注解、类型化列表和嵌套对象的 Java 类。粘贴 API 响应，复制代码或下载 .java 文件。"
+}

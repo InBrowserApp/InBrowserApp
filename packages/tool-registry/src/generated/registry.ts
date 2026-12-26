@@ -79333,6 +79333,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "json-to-java",
+    category: "json",
+    icon: "braces",
+    tags: [
+      "JSON to Java",
+      "POJO",
+      "Java classes",
+      "Jackson",
+      "JsonProperty",
+      "Java model generator",
+      "API response",
+      "DTO",
+    ],
+    locales: {
+      ar: {
+        name: "محول JSON إلى Java POJO",
+        description:
+          "أنشئ فئات Java من JSON مع تعليقات Jackson وقوائم ذات أنواع وكائنات متداخلة. انسخ الكود أو نزّل ملف ‎.java.",
+      },
+      de: {
+        name: "JSON-zu-Java-POJO-Konverter",
+        description:
+          "Erzeuge Java-Klassen aus JSON mit Jackson-Annotationen, typisierten Listen und verschachtelten Objekten. Füge eine API-Antwort ein und kopiere den Code oder lade eine .java-Datei herunter.",
+      },
+      en: {
+        name: "JSON to Java POJO Converter",
+        description:
+          "Generate Java classes from JSON with Jackson annotations, typed lists and nested objects. Paste an API response, copy the code or download a .java file.",
+      },
+      es: {
+        name: "Convertir JSON a POJO Java",
+        description:
+          "Genera clases Java desde JSON con anotaciones Jackson, listas tipadas y objetos anidados. Pega una respuesta API, copia el código o descarga un archivo .java.",
+      },
+      fr: {
+        name: "Convertir JSON en POJO Java",
+        description:
+          "Générez des classes Java à partir de JSON avec annotations Jackson, listes typées et objets imbriqués. Collez une réponse API, copiez le code ou téléchargez un fichier .java.",
+      },
+      he: {
+        name: "ממיר JSON ל־Java POJO",
+        description:
+          "צרו מחלקות Java מ־JSON עם אנוטציות Jackson, רשימות מטיפוס מוגדר ואובייקטים מקוננים. העתיקו קוד או הורידו קובץ ‎.java.",
+      },
+      hi: {
+        name: "JSON से Java POJO कन्वर्टर",
+        description:
+          "JSON से Jackson एनोटेशन, टाइप सूची और नेस्टेड ऑब्जेक्ट वाली Java क्लास बनाएँ। कोड कॉपी करें या .java फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter JSON ke Java POJO",
+        description:
+          "Buat kelas Java dari JSON dengan anotasi Jackson, daftar bertipe, dan objek bertingkat. Salin kode atau unduh file .java.",
+      },
+      it: {
+        name: "Convertire JSON in POJO Java",
+        description:
+          "Genera classi Java da JSON con annotazioni Jackson, liste tipizzate e oggetti annidati. Incolla una risposta API, copia il codice o scarica un file .java.",
+      },
+      ja: {
+        name: "JSONからJava POJOへの変換",
+        description:
+          "JSONからJacksonアノテーション、型付きリスト、ネストしたオブジェクトを持つJavaクラスを生成。APIレスポンスを貼り付け、コードをコピーまたは.javaファイルを保存できます。",
+      },
+      ko: {
+        name: "JSON을 Java POJO로 변환",
+        description:
+          "JSON에서 Jackson 어노테이션, 타입 지정 목록과 중첩 객체를 갖춘 Java 클래스를 생성합니다. API 응답을 붙여 넣고 코드를 복사하거나 .java 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar JSON kepada Java POJO",
+        description:
+          "Jana kelas Java daripada JSON dengan anotasi Jackson, senarai bertip dan objek bersarang. Salin kod atau muat turun fail .java.",
+      },
+      nl: {
+        name: "JSON naar Java POJO-converter",
+        description:
+          "Genereer Java-klassen uit JSON met Jackson-annotaties, getypeerde lijsten en geneste objecten. Plak een API-respons en kopieer de code of download een .java-bestand.",
+      },
+      no: {
+        name: "JSON til Java POJO-konverterer",
+        description:
+          "Generer Java-klasser fra JSON med Jackson-annotasjoner, typede lister og nøstede objekter. Lim inn et API-svar og kopier koden eller last ned en .java-fil.",
+      },
+      pl: {
+        name: "Konwerter JSON na Java POJO",
+        description:
+          "Generuj klasy Java z JSON z adnotacjami Jackson, typowanymi listami i zagnieżdżonymi obiektami. Wklej odpowiedź API, skopiuj kod lub pobierz plik .java.",
+      },
+      pt: {
+        name: "Converter JSON em POJO Java",
+        description:
+          "Gere classes Java de JSON com anotações Jackson, listas tipadas e objetos aninhados. Cole uma resposta de API, copie o código ou baixe um arquivo .java.",
+      },
+      ru: {
+        name: "Конвертер JSON в Java POJO",
+        description:
+          "Создавайте классы Java из JSON с аннотациями Jackson, типизированными списками и вложенными объектами. Вставьте ответ API, скопируйте код или скачайте файл .java.",
+      },
+      sv: {
+        name: "JSON till Java POJO-konverterare",
+        description:
+          "Generera Java-klasser från JSON med Jackson-annotationer, typade listor och nästlade objekt. Klistra in ett API-svar och kopiera koden eller ladda ner en .java-fil.",
+      },
+      th: {
+        name: "แปลง JSON เป็น Java POJO",
+        description:
+          "สร้างคลาส Java จาก JSON พร้อมแอนโนเทชัน Jackson รายการระบุชนิด และออบเจ็กต์ซ้อน วางคำตอบ API คัดลอกโค้ดหรือดาวน์โหลดไฟล์ .java",
+      },
+      tr: {
+        name: "JSON’dan Java POJO’ya Dönüştürücü",
+        description:
+          "JSON’dan Jackson anotasyonları, türlenmiş listeler ve iç içe nesnelerle Java sınıfları oluşturun. API yanıtını yapıştırın, kodu kopyalayın veya .java indirin.",
+      },
+      vi: {
+        name: "Chuyển JSON thành Java POJO",
+        description:
+          "Tạo lớp Java từ JSON với annotation Jackson, danh sách có kiểu và đối tượng lồng nhau. Dán phản hồi API, sao chép mã hoặc tải tệp .java.",
+      },
+      "zh-CN": {
+        name: "JSON 转 Java POJO",
+        description:
+          "从 JSON 生成带 Jackson 注解、类型化列表和嵌套对象的 Java 类。粘贴 API 响应，复制代码或下载 .java 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 Java POJO",
+        description:
+          "從 JSON 產生帶 Jackson 註解、具型別清單和巢狀物件的 Java 類別。貼上 API 回應、複製程式碼或下載 .java 檔案。",
+      },
+    },
+    relatedTools: [
+      "json-to-csharp",
+      "json-to-typescript-zod",
+      "json-to-go-struct",
+      "json-schema-generator",
+    ],
+  },
+  {
     slug: "json-to-markdown-table-converter",
     category: "json",
     secondaryCategories: ["text"],
@@ -244210,6 +244348,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "json-to-typescript-zod",
       "json-schema-generator",
       "json-formatter",
+    ],
+  },
+  "json-to-java": {
+    slug: "json-to-java",
+    category: "json",
+    icon: "braces",
+    tags: [
+      "JSON to Java",
+      "POJO",
+      "Java classes",
+      "Jackson",
+      "JsonProperty",
+      "Java model generator",
+      "API response",
+      "DTO",
+    ],
+    locales: {
+      ar: {
+        name: "محول JSON إلى Java POJO",
+        description:
+          "أنشئ فئات Java من JSON مع تعليقات Jackson وقوائم ذات أنواع وكائنات متداخلة. انسخ الكود أو نزّل ملف ‎.java.",
+      },
+      de: {
+        name: "JSON-zu-Java-POJO-Konverter",
+        description:
+          "Erzeuge Java-Klassen aus JSON mit Jackson-Annotationen, typisierten Listen und verschachtelten Objekten. Füge eine API-Antwort ein und kopiere den Code oder lade eine .java-Datei herunter.",
+      },
+      en: {
+        name: "JSON to Java POJO Converter",
+        description:
+          "Generate Java classes from JSON with Jackson annotations, typed lists and nested objects. Paste an API response, copy the code or download a .java file.",
+      },
+      es: {
+        name: "Convertir JSON a POJO Java",
+        description:
+          "Genera clases Java desde JSON con anotaciones Jackson, listas tipadas y objetos anidados. Pega una respuesta API, copia el código o descarga un archivo .java.",
+      },
+      fr: {
+        name: "Convertir JSON en POJO Java",
+        description:
+          "Générez des classes Java à partir de JSON avec annotations Jackson, listes typées et objets imbriqués. Collez une réponse API, copiez le code ou téléchargez un fichier .java.",
+      },
+      he: {
+        name: "ממיר JSON ל־Java POJO",
+        description:
+          "צרו מחלקות Java מ־JSON עם אנוטציות Jackson, רשימות מטיפוס מוגדר ואובייקטים מקוננים. העתיקו קוד או הורידו קובץ ‎.java.",
+      },
+      hi: {
+        name: "JSON से Java POJO कन्वर्टर",
+        description:
+          "JSON से Jackson एनोटेशन, टाइप सूची और नेस्टेड ऑब्जेक्ट वाली Java क्लास बनाएँ। कोड कॉपी करें या .java फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter JSON ke Java POJO",
+        description:
+          "Buat kelas Java dari JSON dengan anotasi Jackson, daftar bertipe, dan objek bertingkat. Salin kode atau unduh file .java.",
+      },
+      it: {
+        name: "Convertire JSON in POJO Java",
+        description:
+          "Genera classi Java da JSON con annotazioni Jackson, liste tipizzate e oggetti annidati. Incolla una risposta API, copia il codice o scarica un file .java.",
+      },
+      ja: {
+        name: "JSONからJava POJOへの変換",
+        description:
+          "JSONからJacksonアノテーション、型付きリスト、ネストしたオブジェクトを持つJavaクラスを生成。APIレスポンスを貼り付け、コードをコピーまたは.javaファイルを保存できます。",
+      },
+      ko: {
+        name: "JSON을 Java POJO로 변환",
+        description:
+          "JSON에서 Jackson 어노테이션, 타입 지정 목록과 중첩 객체를 갖춘 Java 클래스를 생성합니다. API 응답을 붙여 넣고 코드를 복사하거나 .java 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar JSON kepada Java POJO",
+        description:
+          "Jana kelas Java daripada JSON dengan anotasi Jackson, senarai bertip dan objek bersarang. Salin kod atau muat turun fail .java.",
+      },
+      nl: {
+        name: "JSON naar Java POJO-converter",
+        description:
+          "Genereer Java-klassen uit JSON met Jackson-annotaties, getypeerde lijsten en geneste objecten. Plak een API-respons en kopieer de code of download een .java-bestand.",
+      },
+      no: {
+        name: "JSON til Java POJO-konverterer",
+        description:
+          "Generer Java-klasser fra JSON med Jackson-annotasjoner, typede lister og nøstede objekter. Lim inn et API-svar og kopier koden eller last ned en .java-fil.",
+      },
+      pl: {
+        name: "Konwerter JSON na Java POJO",
+        description:
+          "Generuj klasy Java z JSON z adnotacjami Jackson, typowanymi listami i zagnieżdżonymi obiektami. Wklej odpowiedź API, skopiuj kod lub pobierz plik .java.",
+      },
+      pt: {
+        name: "Converter JSON em POJO Java",
+        description:
+          "Gere classes Java de JSON com anotações Jackson, listas tipadas e objetos aninhados. Cole uma resposta de API, copie o código ou baixe um arquivo .java.",
+      },
+      ru: {
+        name: "Конвертер JSON в Java POJO",
+        description:
+          "Создавайте классы Java из JSON с аннотациями Jackson, типизированными списками и вложенными объектами. Вставьте ответ API, скопируйте код или скачайте файл .java.",
+      },
+      sv: {
+        name: "JSON till Java POJO-konverterare",
+        description:
+          "Generera Java-klasser från JSON med Jackson-annotationer, typade listor och nästlade objekt. Klistra in ett API-svar och kopiera koden eller ladda ner en .java-fil.",
+      },
+      th: {
+        name: "แปลง JSON เป็น Java POJO",
+        description:
+          "สร้างคลาส Java จาก JSON พร้อมแอนโนเทชัน Jackson รายการระบุชนิด และออบเจ็กต์ซ้อน วางคำตอบ API คัดลอกโค้ดหรือดาวน์โหลดไฟล์ .java",
+      },
+      tr: {
+        name: "JSON’dan Java POJO’ya Dönüştürücü",
+        description:
+          "JSON’dan Jackson anotasyonları, türlenmiş listeler ve iç içe nesnelerle Java sınıfları oluşturun. API yanıtını yapıştırın, kodu kopyalayın veya .java indirin.",
+      },
+      vi: {
+        name: "Chuyển JSON thành Java POJO",
+        description:
+          "Tạo lớp Java từ JSON với annotation Jackson, danh sách có kiểu và đối tượng lồng nhau. Dán phản hồi API, sao chép mã hoặc tải tệp .java.",
+      },
+      "zh-CN": {
+        name: "JSON 转 Java POJO",
+        description:
+          "从 JSON 生成带 Jackson 注解、类型化列表和嵌套对象的 Java 类。粘贴 API 响应，复制代码或下载 .java 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 Java POJO",
+        description:
+          "從 JSON 產生帶 Jackson 註解、具型別清單和巢狀物件的 Java 類別。貼上 API 回應、複製程式碼或下載 .java 檔案。",
+      },
+    },
+    relatedTools: [
+      "json-to-csharp",
+      "json-to-typescript-zod",
+      "json-to-go-struct",
+      "json-schema-generator",
     ],
   },
   "json-to-markdown-table-converter": {

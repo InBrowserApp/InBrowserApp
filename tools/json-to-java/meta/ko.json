@@ -1,0 +1,4 @@
+{
+  "name": "JSON을 Java POJO로 변환",
+  "description": "JSON에서 Jackson 어노테이션, 타입 지정 목록과 중첩 객체를 갖춘 Java 클래스를 생성합니다. API 응답을 붙여 넣고 코드를 복사하거나 .java 파일을 다운로드하세요."
+}

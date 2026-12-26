@@ -2974,6 +2974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Convertire JSON in POJO Java",
+    slug: "json-to-java",
+  },
+  {
+    category: "json",
     name: "Convertitore da JSON a tabella Markdown",
     slug: "json-to-markdown-table-converter",
   },

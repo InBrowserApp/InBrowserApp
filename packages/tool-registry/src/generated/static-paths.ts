@@ -54650,6 +54650,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-to-java",
+    language: "ar",
+  },
+  {
+    slug: "json-to-java",
+    language: "de",
+  },
+  {
+    slug: "json-to-java",
+    language: "en",
+  },
+  {
+    slug: "json-to-java",
+    language: "es",
+  },
+  {
+    slug: "json-to-java",
+    language: "fr",
+  },
+  {
+    slug: "json-to-java",
+    language: "he",
+  },
+  {
+    slug: "json-to-java",
+    language: "hi",
+  },
+  {
+    slug: "json-to-java",
+    language: "id",
+  },
+  {
+    slug: "json-to-java",
+    language: "it",
+  },
+  {
+    slug: "json-to-java",
+    language: "ja",
+  },
+  {
+    slug: "json-to-java",
+    language: "ko",
+  },
+  {
+    slug: "json-to-java",
+    language: "ms",
+  },
+  {
+    slug: "json-to-java",
+    language: "nl",
+  },
+  {
+    slug: "json-to-java",
+    language: "no",
+  },
+  {
+    slug: "json-to-java",
+    language: "pl",
+  },
+  {
+    slug: "json-to-java",
+    language: "pt",
+  },
+  {
+    slug: "json-to-java",
+    language: "ru",
+  },
+  {
+    slug: "json-to-java",
+    language: "sv",
+  },
+  {
+    slug: "json-to-java",
+    language: "th",
+  },
+  {
+    slug: "json-to-java",
+    language: "tr",
+  },
+  {
+    slug: "json-to-java",
+    language: "vi",
+  },
+  {
+    slug: "json-to-java",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-to-java",
+    language: "zh-TW",
+  },
+  {
     slug: "json-to-markdown-table-converter",
     language: "ar",
   },

@@ -1,0 +1,20 @@
+{
+  "input": "JSON-indata",
+  "paste": "Klistra in ett JSON-objekt eller en array",
+  "sample": "Använd exempel",
+  "clear": "Rensa",
+  "open": "Öppna JSON",
+  "output": "Java-kod",
+  "name": "Rotklassens namn",
+  "copy": "Kopiera kod",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "download": "Ladda ner .java",
+  "empty": "Klistra in JSON eller ladda exemplet för att generera Java-klasser.",
+  "invalid": "Kontrollera JSON-syntaxen och ta bort dubbla eller tomma nycklar.",
+  "root": "Använd ett JSON-objekt eller en array.",
+  "badName": "Använd ett icke reserverat namn som börjar med A–Z. Ange högst 64 ASCII-bokstäver, siffror eller understreck.",
+  "limit": "Använd ett mindre exempel. Gränserna omfattar 1 MiB, 32 nivåer, 2 000 fält och 200 klasser.",
+  "read": "Kunde inte läsa filen. Prova en annan JSON-fil.",
+  "unknown": "Granska fält märkta JsonNode. Exemplet fastställer ingen säker specifik typ."
+}

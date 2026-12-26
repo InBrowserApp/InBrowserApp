@@ -601,6 +601,7 @@
     "@tool/json-to-csv-converter": "workspace:*",
     "@tool/json-to-excel-converter": "workspace:*",
     "@tool/json-to-go-struct": "workspace:*",
+    "@tool/json-to-java": "workspace:*",
     "@tool/json-to-markdown-table-converter": "workspace:*",
     "@tool/json-to-pydantic": "workspace:*",
     "@tool/json-to-sql-insert-converter": "workspace:*",
