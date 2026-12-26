@@ -1,0 +1,19 @@
+{
+  "settings": "Inställningar för gradskivan",
+  "paper": "Pappersformat",
+  "letter": "US Letter",
+  "shape": "Form",
+  "half": "Halvcirkel (180°)",
+  "full": "Hel cirkel (360°)",
+  "diameter": "Diameter",
+  "step": "Minsta skalsteg",
+  "fill": "Få plats med så många kopior som möjligt på en sida",
+  "count": "Kopior på sidan",
+  "download": "Ladda ner PDF",
+  "preparing": "Förbereder PDF…",
+  "failed": "Det gick inte att skapa PDF-filen. Försök igen.",
+  "preview": "Förhandsvisning",
+  "check": "Skriv ut i verklig storlek (100 %). Kontrollera att kontrollrutan är 20 mm bred och 20 mm hög. Klipp längs ytterkanten och ta bort fälten innanför de streckade linjerna.",
+  "halfGuide": "Använd skalan där nollan ligger på det första vinkelbenet. Den yttre skalan börjar till vänster och den inre till höger.",
+  "fullGuide": "Nollan ligger till höger. Läs av moturs. Upptill står 90°, till vänster 180° och nedtill 270°."
+}

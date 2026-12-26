@@ -4879,6 +4879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "מד זווית להדפסה",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "סרט מדידה להדפסה",
     slug: "printable-tape-measure",
   },

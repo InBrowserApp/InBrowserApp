@@ -4879,6 +4879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Transportador de ángulos para imprimir",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "Cinta métrica para imprimir",
     slug: "printable-tape-measure",
   },

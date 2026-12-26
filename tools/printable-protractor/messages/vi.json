@@ -1,0 +1,19 @@
+{
+  "settings": "Thiết lập thước đo góc",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "shape": "Hình dạng",
+  "half": "Nửa hình tròn 180°",
+  "full": "Hình tròn 360°",
+  "diameter": "Đường kính",
+  "step": "Độ chia nhỏ nhất",
+  "fill": "Xếp tối đa số thước trên một trang",
+  "count": "Số thước trên trang",
+  "download": "Tải PDF",
+  "preparing": "Đang tạo PDF…",
+  "failed": "Không thể tạo PDF. Hãy thử lại.",
+  "preview": "Xem trước trang",
+  "check": "In đúng kích thước thực (100%). Kiểm tra để chiều rộng và chiều cao của ô vuông đều bằng 20 mm. Cắt theo viền ngoài rồi bỏ các phần nằm trong đường nét đứt.",
+  "halfGuide": "Chọn thang đo có vạch 0° trùng với cạnh thứ nhất của góc. Thang ngoài bắt đầu từ bên trái, thang trong từ bên phải.",
+  "fullGuide": "Đọc ngược chiều kim đồng hồ từ 0° bên phải. Phía trên là 90°, bên trái là 180° và phía dưới là 270°."
+}

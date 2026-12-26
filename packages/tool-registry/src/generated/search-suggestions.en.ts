@@ -4879,6 +4879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Printable Protractor",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "Printable Tape Measure",
     slug: "printable-tape-measure",
   },

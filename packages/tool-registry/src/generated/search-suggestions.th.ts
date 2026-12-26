@@ -4879,6 +4879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "แบบไม้โปรแทรกเตอร์สำหรับพิมพ์",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "แบบสายวัดกระดาษสำหรับพิมพ์",
     slug: "printable-tape-measure",
   },

@@ -4879,6 +4879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "منقلة قابلة للطباعة",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "شريط قياس قابل للطباعة",
     slug: "printable-tape-measure",
   },

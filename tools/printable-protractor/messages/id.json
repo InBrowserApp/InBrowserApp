@@ -1,0 +1,19 @@
+{
+  "settings": "Pengaturan busur derajat",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "shape": "Bentuk",
+  "half": "Setengah lingkaran 180°",
+  "full": "Lingkaran penuh 360°",
+  "diameter": "Diameter",
+  "step": "Skala terkecil",
+  "fill": "Muat sebanyak mungkin dalam satu halaman",
+  "count": "Jumlah per halaman",
+  "download": "Unduh PDF",
+  "preparing": "Menyiapkan PDF…",
+  "failed": "PDF tidak dapat dibuat. Coba lagi.",
+  "preview": "Pratinjau halaman",
+  "check": "Cetak sesuai ukuran asli (100%). Pastikan lebar dan tinggi persegi pemeriksa masing-masing 20 mm. Gunting mengikuti tepi luar, lalu buang bagian di dalam garis putus-putus.",
+  "halfGuide": "Gunakan skala dengan angka nol pada kaki sudut pertama. Skala luar dimulai dari kiri dan skala dalam dari kanan.",
+  "fullGuide": "Baca dari 0° di kanan berlawanan arah jarum jam. Di atas 90°, di kiri 180°, dan di bawah 270°."
+}

@@ -4879,6 +4879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Templat Jangka Sudut Boleh Cetak",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "Templat Pita Pengukur Boleh Cetak",
     slug: "printable-tape-measure",
   },

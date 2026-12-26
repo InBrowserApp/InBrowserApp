@@ -4879,6 +4879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Транспортир для печати",
+    slug: "printable-protractor",
+  },
+  {
+    category: "pdf",
     name: "Сантиметровая лента для печати",
     slug: "printable-tape-measure",
   },

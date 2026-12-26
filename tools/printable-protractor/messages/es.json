@@ -1,0 +1,19 @@
+{
+  "settings": "Ajustes del transportador",
+  "paper": "Tamaño del papel",
+  "letter": "Carta (EE. UU.)",
+  "shape": "Forma",
+  "half": "Semicírculo (180°)",
+  "full": "Círculo completo (360°)",
+  "diameter": "Diámetro",
+  "step": "División mínima",
+  "fill": "Colocar el máximo de copias en una página",
+  "count": "Copias en la página",
+  "download": "Descargar PDF",
+  "preparing": "Preparando el PDF…",
+  "failed": "No se pudo crear el PDF. Inténtalo de nuevo.",
+  "preview": "Vista previa",
+  "check": "Imprime a tamaño real (100 %). Comprueba que el cuadrado de control mida 20 mm de ancho y de alto. Recorta el contorno y elimina el interior de las zonas delimitadas por líneas discontinuas.",
+  "halfGuide": "Usa la escala cuyo cero coincida con el primer lado del ángulo. La escala exterior empieza a la izquierda y la interior a la derecha.",
+  "fullGuide": "El cero está a la derecha. Lee en sentido contrario a las agujas del reloj. Arriba están los 90°, a la izquierda los 180° y abajo los 270°."
+}

@@ -1,0 +1,19 @@
+{
+  "settings": "Innstillinger for gradskiven",
+  "paper": "Papirformat",
+  "letter": "US Letter",
+  "shape": "Form",
+  "half": "Halvsirkel (180°)",
+  "full": "Hel sirkel (360°)",
+  "diameter": "Diameter",
+  "step": "Minste inndeling",
+  "fill": "Få plass til flest mulig kopier på én side",
+  "count": "Kopier på siden",
+  "download": "Last ned PDF",
+  "preparing": "Klargjør PDF…",
+  "failed": "Kunne ikke lage PDF-filen. Prøv igjen.",
+  "preview": "Forhåndsvisning",
+  "check": "Skriv ut i faktisk størrelse (100 %). Sjekk at kontrollkvadratet er 20 mm bredt og 20 mm høyt. Klipp langs ytterkanten og fjern feltene innenfor de stiplede linjene.",
+  "halfGuide": "Bruk skalaen der nullpunktet ligger på det første vinkelbeinet. Den ytre skalaen starter til venstre og den indre til høyre.",
+  "fullGuide": "Nullpunktet er til høyre. Les av mot klokka. Øverst er det 90°, til venstre 180° og nederst 270°."
+}
