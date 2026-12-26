@@ -1563,6 +1563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "decibel-calculator",
   },
   {
+    category: "math",
+    name: "Vlonderplanken berekenen",
+    slug: "deck-board-calculator",
+  },
+  {
     category: "web",
     name: "Delta E 2000-calculator voor meerdere kleurmetingen",
     slug: "delta-e-2000-calculator",

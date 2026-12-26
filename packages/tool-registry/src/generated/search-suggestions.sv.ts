@@ -1563,6 +1563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "decibel-calculator",
   },
   {
+    category: "math",
+    name: "Beräkna antal trallbrädor",
+    slug: "deck-board-calculator",
+  },
+  {
     category: "web",
     name: "Beräkna Delta E 2000 för flera färgprov",
     slug: "delta-e-2000-calculator",

@@ -41975,6 +41975,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "deck-board-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "columns-2",
+    tags: [
+      "deck board calculator",
+      "decking calculator",
+      "deck materials",
+      "composite decking",
+      "deck board spacing",
+      "decking cost",
+      "deck layout",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ألواح أرضية التراس",
+        description:
+          "قدّر عدد الألواح اللازمة لتراس مستطيل. قارن بين اتجاهين للتركيب من حيث الفواصل وعرض ألواح الحواف والكمية الاحتياطية والتكلفة.",
+      },
+      de: {
+        name: "Terrassendielen berechnen",
+        description:
+          "Berechne den Dielenbedarf für eine rechteckige Terrasse. Vergleiche beide Verlegerichtungen, Fugen, Randdielenbreiten, Reserve und Materialkosten.",
+      },
+      en: {
+        name: "Deck Board Calculator",
+        description:
+          "Estimate how many deck boards to buy for a rectangular deck. Compare two directions, side gaps, edge board widths, extra boards and material cost.",
+      },
+      es: {
+        name: "Calculadora de tablas de tarima exterior",
+        description:
+          "Calcula cuántas tablas comprar para una terraza rectangular. Compara ambos sentidos de colocación, las juntas, el ancho de las tablas laterales, la reserva y el coste.",
+      },
+      fr: {
+        name: "Calcul du nombre de lames de terrasse",
+        description:
+          "Estimez le nombre de lames à acheter pour une terrasse rectangulaire. Comparez les deux sens de pose, les jeux, la largeur des lames de rive, la réserve et le coût.",
+      },
+      he: {
+        name: "מחשבון לוחות דק",
+        description:
+          "חשבו כמה לוחות לקנות לדק מלבני. השוו בין שני כיווני הנחה ובדקו את המרווחים, רוחב לוחות הקצה, כמות הלוחות הנוספים והעלות.",
+      },
+      hi: {
+        name: "डेक बोर्ड कैलकुलेटर",
+        description:
+          "आयताकार डेक के लिए कितने तख्ते खरीदें, इसका अनुमान लगाएँ। बिछाने की दोनों दिशाओं में अंतराल, किनारे के तख्तों की चौड़ाई, अतिरिक्त तख्ते और लागत की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Kebutuhan Papan Dek",
+        description:
+          "Hitung jumlah papan untuk dek persegi panjang. Bandingkan dua arah pemasangan, celah antarbaris, lebar papan tepi, papan cadangan, dan biaya bahan.",
+      },
+      it: {
+        name: "Calcolo dei listoni per terrazze",
+        description:
+          "Stima quanti listoni acquistare per una terrazza rettangolare. Confronta i due sensi di posa, le fughe, la larghezza dei listoni laterali, la scorta e il costo.",
+      },
+      ja: {
+        name: "ウッドデッキ床板の枚数計算ツール",
+        description:
+          "長方形のデッキに必要な床板の枚数と材料費を見積もります。張り方向を変えた場合の列数、目地幅、両端の板幅、予備の枚数を比較できます。",
+      },
+      ko: {
+        name: "데크재 수량 계산기",
+        description:
+          "직사각형 데크에 필요한 바닥재 수량과 자재비를 계산하세요. 두 시공 방향에 따른 줄 수, 판재 사이 틈, 양쪽 끝판의 폭과 여유분을 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Papan Dek",
+        description:
+          "Anggarkan bilangan papan untuk dek segi empat tepat. Bandingkan dua arah pemasangan, sela antara baris, lebar papan tepi, bilangan papan tambahan dan kos bahan.",
+      },
+      nl: {
+        name: "Vlonderplanken berekenen",
+        description:
+          "Bereken hoeveel planken je nodig hebt voor een rechthoekige vlonder. Vergelijk beide legrichtingen, de tussenruimte, de breedte van de buitenste planken, de reserve en de kosten.",
+      },
+      no: {
+        name: "Beregn antall terrassebord",
+        description:
+          "Beregn hvor mange terrassebord du må kjøpe til en rektangulær terrasse. Sammenlign to leggeretninger, spaltebredde, bredde på kantbord, reserve og kostnad.",
+      },
+      pl: {
+        name: "Kalkulator desek tarasowych",
+        description:
+          "Oblicz, ile desek kupić na prostokątny taras. Porównaj dwa kierunki układania, szczeliny, szerokość skrajnych desek, zapas i koszt zakupu.",
+      },
+      pt: {
+        name: "Calculadora de tábuas para deck",
+        description:
+          "Calcule quantas tábuas comprar para um deck retangular. Compare os dois sentidos de instalação, as folgas, a largura das tábuas laterais, a reserva e o custo.",
+      },
+      ru: {
+        name: "Калькулятор террасной доски",
+        description:
+          "Рассчитайте количество досок для прямоугольной террасы. Сравните два направления укладки, зазоры, ширину крайних досок, запас и стоимость.",
+      },
+      sv: {
+        name: "Beräkna antal trallbrädor",
+        description:
+          "Beräkna hur många trallbrädor du behöver köpa till en rektangulär altan. Jämför två läggriktningar, springor, bredd på kantbrädor, reserv och kostnad.",
+      },
+      th: {
+        name: "เครื่องคำนวณจำนวนแผ่นพื้นระเบียง",
+        description:
+          "ประมาณจำนวนแผ่นพื้นสำหรับระเบียงสี่เหลี่ยมผืนผ้า เปรียบเทียบการปูสองทิศทาง ระยะเว้นร่อง ความกว้างแผ่นริม จำนวนแผ่นสำรอง และค่าแผ่นพื้น",
+      },
+      tr: {
+        name: "Teras deck tahtası hesaplama",
+        description:
+          "Dikdörtgen teras için kaç deck tahtası almanız gerektiğini hesaplayın. İki döşeme yönünü, derzleri, kenar genişliklerini, yedekleri ve maliyeti karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính số tấm ván sàn ngoài trời",
+        description:
+          "Ước tính số tấm ván cần mua cho sàn ngoài trời hình chữ nhật. So sánh hai hướng lát, khe giữa các hàng, bề rộng ván hai mép, số tấm dự phòng và chi phí mua ván.",
+      },
+      "zh-CN": {
+        name: "露台地板用量计算器",
+        description:
+          "估算矩形露台要买多少块地板。对比沿长度和宽度铺设时的排数、板缝、两侧边板宽度、备用板数量及板材费用。",
+      },
+      "zh-TW": {
+        name: "露台地板用量計算機",
+        description:
+          "估算矩形露台要買幾片地板。比較沿長度與寬度鋪設時的排數、板縫、兩側邊板寬度、備料片數與板材費用。",
+      },
+    },
+    relatedGroups: ["construction-materials"],
+    relatedTools: [
+      "linear-cut-list-optimizer",
+      "board-foot-calculator",
+      "baluster-spacing-calculator",
+      "feet-and-inches-calculator",
+    ],
+  },
+  {
     slug: "delta-e-2000-calculator",
     category: "web",
     icon: "gauge",
@@ -221226,6 +221365,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "speed-of-sound-calculator",
       "audio-spectrum-analyzer",
       "reverberation-time-calculator",
+    ],
+  },
+  "deck-board-calculator": {
+    slug: "deck-board-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "columns-2",
+    tags: [
+      "deck board calculator",
+      "decking calculator",
+      "deck materials",
+      "composite decking",
+      "deck board spacing",
+      "decking cost",
+      "deck layout",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ألواح أرضية التراس",
+        description:
+          "قدّر عدد الألواح اللازمة لتراس مستطيل. قارن بين اتجاهين للتركيب من حيث الفواصل وعرض ألواح الحواف والكمية الاحتياطية والتكلفة.",
+      },
+      de: {
+        name: "Terrassendielen berechnen",
+        description:
+          "Berechne den Dielenbedarf für eine rechteckige Terrasse. Vergleiche beide Verlegerichtungen, Fugen, Randdielenbreiten, Reserve und Materialkosten.",
+      },
+      en: {
+        name: "Deck Board Calculator",
+        description:
+          "Estimate how many deck boards to buy for a rectangular deck. Compare two directions, side gaps, edge board widths, extra boards and material cost.",
+      },
+      es: {
+        name: "Calculadora de tablas de tarima exterior",
+        description:
+          "Calcula cuántas tablas comprar para una terraza rectangular. Compara ambos sentidos de colocación, las juntas, el ancho de las tablas laterales, la reserva y el coste.",
+      },
+      fr: {
+        name: "Calcul du nombre de lames de terrasse",
+        description:
+          "Estimez le nombre de lames à acheter pour une terrasse rectangulaire. Comparez les deux sens de pose, les jeux, la largeur des lames de rive, la réserve et le coût.",
+      },
+      he: {
+        name: "מחשבון לוחות דק",
+        description:
+          "חשבו כמה לוחות לקנות לדק מלבני. השוו בין שני כיווני הנחה ובדקו את המרווחים, רוחב לוחות הקצה, כמות הלוחות הנוספים והעלות.",
+      },
+      hi: {
+        name: "डेक बोर्ड कैलकुलेटर",
+        description:
+          "आयताकार डेक के लिए कितने तख्ते खरीदें, इसका अनुमान लगाएँ। बिछाने की दोनों दिशाओं में अंतराल, किनारे के तख्तों की चौड़ाई, अतिरिक्त तख्ते और लागत की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Kebutuhan Papan Dek",
+        description:
+          "Hitung jumlah papan untuk dek persegi panjang. Bandingkan dua arah pemasangan, celah antarbaris, lebar papan tepi, papan cadangan, dan biaya bahan.",
+      },
+      it: {
+        name: "Calcolo dei listoni per terrazze",
+        description:
+          "Stima quanti listoni acquistare per una terrazza rettangolare. Confronta i due sensi di posa, le fughe, la larghezza dei listoni laterali, la scorta e il costo.",
+      },
+      ja: {
+        name: "ウッドデッキ床板の枚数計算ツール",
+        description:
+          "長方形のデッキに必要な床板の枚数と材料費を見積もります。張り方向を変えた場合の列数、目地幅、両端の板幅、予備の枚数を比較できます。",
+      },
+      ko: {
+        name: "데크재 수량 계산기",
+        description:
+          "직사각형 데크에 필요한 바닥재 수량과 자재비를 계산하세요. 두 시공 방향에 따른 줄 수, 판재 사이 틈, 양쪽 끝판의 폭과 여유분을 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Papan Dek",
+        description:
+          "Anggarkan bilangan papan untuk dek segi empat tepat. Bandingkan dua arah pemasangan, sela antara baris, lebar papan tepi, bilangan papan tambahan dan kos bahan.",
+      },
+      nl: {
+        name: "Vlonderplanken berekenen",
+        description:
+          "Bereken hoeveel planken je nodig hebt voor een rechthoekige vlonder. Vergelijk beide legrichtingen, de tussenruimte, de breedte van de buitenste planken, de reserve en de kosten.",
+      },
+      no: {
+        name: "Beregn antall terrassebord",
+        description:
+          "Beregn hvor mange terrassebord du må kjøpe til en rektangulær terrasse. Sammenlign to leggeretninger, spaltebredde, bredde på kantbord, reserve og kostnad.",
+      },
+      pl: {
+        name: "Kalkulator desek tarasowych",
+        description:
+          "Oblicz, ile desek kupić na prostokątny taras. Porównaj dwa kierunki układania, szczeliny, szerokość skrajnych desek, zapas i koszt zakupu.",
+      },
+      pt: {
+        name: "Calculadora de tábuas para deck",
+        description:
+          "Calcule quantas tábuas comprar para um deck retangular. Compare os dois sentidos de instalação, as folgas, a largura das tábuas laterais, a reserva e o custo.",
+      },
+      ru: {
+        name: "Калькулятор террасной доски",
+        description:
+          "Рассчитайте количество досок для прямоугольной террасы. Сравните два направления укладки, зазоры, ширину крайних досок, запас и стоимость.",
+      },
+      sv: {
+        name: "Beräkna antal trallbrädor",
+        description:
+          "Beräkna hur många trallbrädor du behöver köpa till en rektangulär altan. Jämför två läggriktningar, springor, bredd på kantbrädor, reserv och kostnad.",
+      },
+      th: {
+        name: "เครื่องคำนวณจำนวนแผ่นพื้นระเบียง",
+        description:
+          "ประมาณจำนวนแผ่นพื้นสำหรับระเบียงสี่เหลี่ยมผืนผ้า เปรียบเทียบการปูสองทิศทาง ระยะเว้นร่อง ความกว้างแผ่นริม จำนวนแผ่นสำรอง และค่าแผ่นพื้น",
+      },
+      tr: {
+        name: "Teras deck tahtası hesaplama",
+        description:
+          "Dikdörtgen teras için kaç deck tahtası almanız gerektiğini hesaplayın. İki döşeme yönünü, derzleri, kenar genişliklerini, yedekleri ve maliyeti karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính số tấm ván sàn ngoài trời",
+        description:
+          "Ước tính số tấm ván cần mua cho sàn ngoài trời hình chữ nhật. So sánh hai hướng lát, khe giữa các hàng, bề rộng ván hai mép, số tấm dự phòng và chi phí mua ván.",
+      },
+      "zh-CN": {
+        name: "露台地板用量计算器",
+        description:
+          "估算矩形露台要买多少块地板。对比沿长度和宽度铺设时的排数、板缝、两侧边板宽度、备用板数量及板材费用。",
+      },
+      "zh-TW": {
+        name: "露台地板用量計算機",
+        description:
+          "估算矩形露台要買幾片地板。比較沿長度與寬度鋪設時的排數、板縫、兩側邊板寬度、備料片數與板材費用。",
+      },
+    },
+    relatedGroups: ["construction-materials"],
+    relatedTools: [
+      "linear-cut-list-optimizer",
+      "board-foot-calculator",
+      "baluster-spacing-calculator",
+      "feet-and-inches-calculator",
     ],
   },
   "delta-e-2000-calculator": {

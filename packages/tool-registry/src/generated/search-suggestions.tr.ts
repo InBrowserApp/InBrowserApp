@@ -1563,6 +1563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "decibel-calculator",
   },
   {
+    category: "math",
+    name: "Teras deck tahtası hesaplama",
+    slug: "deck-board-calculator",
+  },
+  {
     category: "web",
     name: "Toplu Delta E 2000 Hesaplama",
     slug: "delta-e-2000-calculator",

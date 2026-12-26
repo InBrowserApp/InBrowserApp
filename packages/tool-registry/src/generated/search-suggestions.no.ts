@@ -1563,6 +1563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "decibel-calculator",
   },
   {
+    category: "math",
+    name: "Beregn antall terrassebord",
+    slug: "deck-board-calculator",
+  },
+  {
     category: "web",
     name: "Beregn Delta E 2000 for flere fargeprøver",
     slug: "delta-e-2000-calculator",

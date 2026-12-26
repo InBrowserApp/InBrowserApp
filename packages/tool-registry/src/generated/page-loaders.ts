@@ -409,6 +409,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "debt-to-income-ratio-calculator": () =>
     import("@tool/debt-to-income-ratio-calculator/page"),
   "decibel-calculator": () => import("@tool/decibel-calculator/page"),
+  "deck-board-calculator": () => import("@tool/deck-board-calculator/page"),
   "delta-e-2000-calculator": () => import("@tool/delta-e-2000-calculator/page"),
   "dem-elevation-profile": () => import("@tool/dem-elevation-profile/page"),
   "density-calculator": () => import("@tool/density-calculator/page"),

@@ -1563,6 +1563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "decibel-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة ألواح أرضية التراس",
+    slug: "deck-board-calculator",
+  },
+  {
     category: "web",
     name: "حاسبة فروق الألوان ΔE00 على دفعات",
     slug: "delta-e-2000-calculator",
