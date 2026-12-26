@@ -468,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "finance",
+    name: "Calculateur de transfert de solde",
+    slug: "balance-transfer-calculator",
+  },
+  {
     category: "math",
     name: "Calcul de l’espacement des barreaux",
     slug: "baluster-spacing-calculator",

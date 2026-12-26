@@ -468,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "finance",
+    name: "बैलेंस ट्रांसफर कैलकुलेटर",
+    slug: "balance-transfer-calculator",
+  },
+  {
     category: "math",
     name: "रेलिंग की छड़ों के बीच की दूरी का कैलकुलेटर",
     slug: "baluster-spacing-calculator",

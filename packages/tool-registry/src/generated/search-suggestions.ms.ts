@@ -468,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Pindahan Baki Kad Kredit",
+    slug: "balance-transfer-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Jarak Jeriji Pagar",
     slug: "baluster-spacing-calculator",

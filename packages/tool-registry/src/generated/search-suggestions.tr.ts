@@ -468,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "finance",
+    name: "Bakiye Transferi Hesaplama",
+    slug: "balance-transfer-calculator",
+  },
+  {
     category: "math",
     name: "Korkuluk dikmesi aralığı hesaplama",
     slug: "baluster-spacing-calculator",

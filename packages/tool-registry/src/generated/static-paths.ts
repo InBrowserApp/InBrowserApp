@@ -8558,6 +8558,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "balance-transfer-calculator",
+    language: "ar",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "de",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "en",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "es",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "fr",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "he",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "hi",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "id",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "it",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "ja",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "ko",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "ms",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "nl",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "no",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "pl",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "pt",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "ru",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "sv",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "th",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "tr",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "vi",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "balance-transfer-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "baluster-spacing-calculator",
     language: "ar",
   },

@@ -12557,6 +12557,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "balance-transfer-calculator",
+    category: "finance",
+    icon: "credit-card",
+    tags: [
+      "balance transfer calculator",
+      "credit card balance transfer",
+      "0% APR",
+      "introductory rate",
+      "transfer fee",
+      "interest savings",
+      "credit card payoff",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تحويل رصيد بطاقة الائتمان",
+        description:
+          "قارن وفورات تحويل رصيد بطاقة الائتمان بعد الرسوم والفوائد، واعرف الرصيد المتبقي بعد انتهاء العرض والدفعة الشهرية اللازمة لسداده.",
+      },
+      de: {
+        name: "Kreditkarten-Umschuldungsrechner",
+        description:
+          "Vergleiche die Ersparnis bei der Übertragung eines Kreditkartensaldos nach Gebühren und Zinsen. Sieh, was nach Ablauf des Aktionszinses offen bleibt und wie viel du monatlich zur Tilgung zahlen musst.",
+      },
+      en: {
+        name: "Balance Transfer Calculator",
+        description:
+          "Compare credit card balance transfer savings after fees and interest. See what you’ll owe when the promotional rate ends and how much to pay each month to clear it.",
+      },
+      es: {
+        name: "Calculadora de transferencia de saldo",
+        description:
+          "Compara el ahorro al transferir el saldo de una tarjeta de crédito, teniendo en cuenta comisiones e intereses. Consulta cuánto deberás al terminar el tipo promocional y cuánto pagar al mes para saldar la deuda.",
+      },
+      fr: {
+        name: "Calculateur de transfert de solde",
+        description:
+          "Comparez les économies réalisées en transférant le solde d’une carte de crédit, après frais et intérêts. Découvrez le solde restant à la fin du taux promotionnel et le paiement mensuel nécessaire pour le rembourser.",
+      },
+      he: {
+        name: "מחשבון העברת יתרה בכרטיס אשראי",
+        description:
+          "השוו את החיסכון בהעברת יתרת כרטיס אשראי לאחר עמלות וריבית. בדקו מה תישארו חייבים בתום המבצע וכמה לשלם בכל חודש כדי לסלק את החוב.",
+      },
+      hi: {
+        name: "बैलेंस ट्रांसफर कैलकुलेटर",
+        description:
+          "शुल्क और ब्याज के बाद क्रेडिट कार्ड बैलेंस ट्रांसफर से बचत की तुलना करें। ऑफ़र खत्म होने पर बकाया और उसे चुकाने के लिए मासिक भुगतान जानें।",
+      },
+      id: {
+        name: "Kalkulator Transfer Saldo Kartu Kredit",
+        description:
+          "Bandingkan penghematan transfer saldo setelah biaya dan bunga, serta lihat sisa utang saat promosi berakhir dan pembayaran bulanan untuk melunasinya.",
+      },
+      it: {
+        name: "Calcolatore del trasferimento del saldo",
+        description:
+          "Confronta il risparmio del trasferimento del saldo di una carta di credito, al netto di commissioni e interessi. Scopri quanto resterà da pagare alla fine del tasso promozionale e quanto versare ogni mese per estinguere il debito.",
+      },
+      ja: {
+        name: "クレジットカード残高移行計算機",
+        description:
+          "カード残高の移行による手数料と利息を差し引いた節約額を比較し、優遇期間終了時の残高と完済に必要な月々の返済額を確認します。",
+      },
+      ko: {
+        name: "신용카드 잔액 이전 계산기",
+        description:
+          "수수료와 이자를 고려해 카드 잔액 이전 시 절약액을 비교하고, 우대 기간 종료 시 잔액과 상환에 필요한 월 납입액을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pindahan Baki Kad Kredit",
+        description:
+          "Bandingkan penjimatan pindahan baki selepas fi dan faedah, lihat baki apabila tempoh promosi tamat dan bayaran bulanan untuk melunaskannya.",
+      },
+      nl: {
+        name: "Saldo-overdrachtcalculator",
+        description:
+          "Vergelijk de besparing bij het overzetten van een creditcardsaldo na kosten en rente. Bekijk wat na afloop van het actietarief openstaat en hoeveel je maandelijks moet betalen om de schuld af te lossen.",
+      },
+      no: {
+        name: "Kalkulator for saldooverføring",
+        description:
+          "Sammenlign besparelsen ved å overføre kredittkortgjeld etter gebyrer og renter. Se hvor mye som gjenstår når kampanjerenten utløper, og hvor mye du må betale hver måned for å bli gjeldfri.",
+      },
+      pl: {
+        name: "Kalkulator przeniesienia zadłużenia karty kredytowej",
+        description:
+          "Porównaj oszczędności z przeniesienia zadłużenia karty kredytowej po uwzględnieniu opłaty i odsetek. Sprawdź saldo po promocji oraz ratę potrzebną do spłaty.",
+      },
+      pt: {
+        name: "Calculadora de transferência de saldo",
+        description:
+          "Compare a poupança ao transferir o saldo de um cartão de crédito, após comissões e juros. Veja quanto ficará por pagar no fim da taxa promocional e quanto pagar por mês para liquidar a dívida.",
+      },
+      ru: {
+        name: "Калькулятор перевода задолженности по карте",
+        description:
+          "Сравните экономию при переводе задолженности по кредитной карте с учётом комиссии и процентов. Узнайте остаток после льготного периода и платёж для его погашения.",
+      },
+      sv: {
+        name: "Kalkylator för saldoöverföring",
+        description:
+          "Jämför besparingen när du överför en kreditkortsskuld efter avgifter och ränta. Se vad som återstår när kampanjräntan löper ut och hur mycket du behöver betala varje månad för att betala av skulden.",
+      },
+      th: {
+        name: "เครื่องคำนวณโอนยอดหนี้บัตรเครดิต",
+        description:
+          "เปรียบเทียบเงินที่ประหยัดได้จากการโอนยอดหนี้หลังหักค่าธรรมเนียมและดอกเบี้ย พร้อมดูยอดคงเหลือเมื่อหมดโปรโมชั่นและยอดผ่อนต่อเดือนที่ต้องชำระ",
+      },
+      tr: {
+        name: "Bakiye Transferi Hesaplama",
+        description:
+          "Kredi kartı borcunuzu transfer ettiğinizde ücret ve faizlerden sonra sağlayacağınız tasarrufu karşılaştırın. Kampanya sonunda kalan borcu ve kapatmak için gereken aylık ödemeyi görün.",
+      },
+      vi: {
+        name: "Máy tính chuyển dư nợ thẻ tín dụng",
+        description:
+          "So sánh khoản tiết kiệm khi chuyển dư nợ sau phí và lãi, xem số dư khi hết ưu đãi và số tiền cần trả mỗi tháng để hết nợ.",
+      },
+      "zh-CN": {
+        name: "信用卡余额转移计算器",
+        description:
+          "比较信用卡余额转移扣除手续费和利息后的节省金额，查看优惠期结束时的欠款及还清所需月还款额。",
+      },
+      "zh-TW": {
+        name: "信用卡餘額轉移計算機",
+        description:
+          "比較信用卡餘額轉移扣除手續費及利息後的節省金額，查看優惠期結束時的欠款及還清所需月付款額。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "credit-card-minimum-payment-calculator",
+      "debt-payoff-calculator",
+      "loan-payoff-calculator",
+      "monthly-budget-calculator",
+    ],
+  },
+  {
     slug: "baluster-spacing-calculator",
     category: "math",
     secondaryCategories: ["3d-cad"],
@@ -195281,6 +195419,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "ratio-calculator",
       "unit-converter",
       "coffee-to-water-ratio-calculator",
+    ],
+  },
+  "balance-transfer-calculator": {
+    slug: "balance-transfer-calculator",
+    category: "finance",
+    icon: "credit-card",
+    tags: [
+      "balance transfer calculator",
+      "credit card balance transfer",
+      "0% APR",
+      "introductory rate",
+      "transfer fee",
+      "interest savings",
+      "credit card payoff",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تحويل رصيد بطاقة الائتمان",
+        description:
+          "قارن وفورات تحويل رصيد بطاقة الائتمان بعد الرسوم والفوائد، واعرف الرصيد المتبقي بعد انتهاء العرض والدفعة الشهرية اللازمة لسداده.",
+      },
+      de: {
+        name: "Kreditkarten-Umschuldungsrechner",
+        description:
+          "Vergleiche die Ersparnis bei der Übertragung eines Kreditkartensaldos nach Gebühren und Zinsen. Sieh, was nach Ablauf des Aktionszinses offen bleibt und wie viel du monatlich zur Tilgung zahlen musst.",
+      },
+      en: {
+        name: "Balance Transfer Calculator",
+        description:
+          "Compare credit card balance transfer savings after fees and interest. See what you’ll owe when the promotional rate ends and how much to pay each month to clear it.",
+      },
+      es: {
+        name: "Calculadora de transferencia de saldo",
+        description:
+          "Compara el ahorro al transferir el saldo de una tarjeta de crédito, teniendo en cuenta comisiones e intereses. Consulta cuánto deberás al terminar el tipo promocional y cuánto pagar al mes para saldar la deuda.",
+      },
+      fr: {
+        name: "Calculateur de transfert de solde",
+        description:
+          "Comparez les économies réalisées en transférant le solde d’une carte de crédit, après frais et intérêts. Découvrez le solde restant à la fin du taux promotionnel et le paiement mensuel nécessaire pour le rembourser.",
+      },
+      he: {
+        name: "מחשבון העברת יתרה בכרטיס אשראי",
+        description:
+          "השוו את החיסכון בהעברת יתרת כרטיס אשראי לאחר עמלות וריבית. בדקו מה תישארו חייבים בתום המבצע וכמה לשלם בכל חודש כדי לסלק את החוב.",
+      },
+      hi: {
+        name: "बैलेंस ट्रांसफर कैलकुलेटर",
+        description:
+          "शुल्क और ब्याज के बाद क्रेडिट कार्ड बैलेंस ट्रांसफर से बचत की तुलना करें। ऑफ़र खत्म होने पर बकाया और उसे चुकाने के लिए मासिक भुगतान जानें।",
+      },
+      id: {
+        name: "Kalkulator Transfer Saldo Kartu Kredit",
+        description:
+          "Bandingkan penghematan transfer saldo setelah biaya dan bunga, serta lihat sisa utang saat promosi berakhir dan pembayaran bulanan untuk melunasinya.",
+      },
+      it: {
+        name: "Calcolatore del trasferimento del saldo",
+        description:
+          "Confronta il risparmio del trasferimento del saldo di una carta di credito, al netto di commissioni e interessi. Scopri quanto resterà da pagare alla fine del tasso promozionale e quanto versare ogni mese per estinguere il debito.",
+      },
+      ja: {
+        name: "クレジットカード残高移行計算機",
+        description:
+          "カード残高の移行による手数料と利息を差し引いた節約額を比較し、優遇期間終了時の残高と完済に必要な月々の返済額を確認します。",
+      },
+      ko: {
+        name: "신용카드 잔액 이전 계산기",
+        description:
+          "수수료와 이자를 고려해 카드 잔액 이전 시 절약액을 비교하고, 우대 기간 종료 시 잔액과 상환에 필요한 월 납입액을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pindahan Baki Kad Kredit",
+        description:
+          "Bandingkan penjimatan pindahan baki selepas fi dan faedah, lihat baki apabila tempoh promosi tamat dan bayaran bulanan untuk melunaskannya.",
+      },
+      nl: {
+        name: "Saldo-overdrachtcalculator",
+        description:
+          "Vergelijk de besparing bij het overzetten van een creditcardsaldo na kosten en rente. Bekijk wat na afloop van het actietarief openstaat en hoeveel je maandelijks moet betalen om de schuld af te lossen.",
+      },
+      no: {
+        name: "Kalkulator for saldooverføring",
+        description:
+          "Sammenlign besparelsen ved å overføre kredittkortgjeld etter gebyrer og renter. Se hvor mye som gjenstår når kampanjerenten utløper, og hvor mye du må betale hver måned for å bli gjeldfri.",
+      },
+      pl: {
+        name: "Kalkulator przeniesienia zadłużenia karty kredytowej",
+        description:
+          "Porównaj oszczędności z przeniesienia zadłużenia karty kredytowej po uwzględnieniu opłaty i odsetek. Sprawdź saldo po promocji oraz ratę potrzebną do spłaty.",
+      },
+      pt: {
+        name: "Calculadora de transferência de saldo",
+        description:
+          "Compare a poupança ao transferir o saldo de um cartão de crédito, após comissões e juros. Veja quanto ficará por pagar no fim da taxa promocional e quanto pagar por mês para liquidar a dívida.",
+      },
+      ru: {
+        name: "Калькулятор перевода задолженности по карте",
+        description:
+          "Сравните экономию при переводе задолженности по кредитной карте с учётом комиссии и процентов. Узнайте остаток после льготного периода и платёж для его погашения.",
+      },
+      sv: {
+        name: "Kalkylator för saldoöverföring",
+        description:
+          "Jämför besparingen när du överför en kreditkortsskuld efter avgifter och ränta. Se vad som återstår när kampanjräntan löper ut och hur mycket du behöver betala varje månad för att betala av skulden.",
+      },
+      th: {
+        name: "เครื่องคำนวณโอนยอดหนี้บัตรเครดิต",
+        description:
+          "เปรียบเทียบเงินที่ประหยัดได้จากการโอนยอดหนี้หลังหักค่าธรรมเนียมและดอกเบี้ย พร้อมดูยอดคงเหลือเมื่อหมดโปรโมชั่นและยอดผ่อนต่อเดือนที่ต้องชำระ",
+      },
+      tr: {
+        name: "Bakiye Transferi Hesaplama",
+        description:
+          "Kredi kartı borcunuzu transfer ettiğinizde ücret ve faizlerden sonra sağlayacağınız tasarrufu karşılaştırın. Kampanya sonunda kalan borcu ve kapatmak için gereken aylık ödemeyi görün.",
+      },
+      vi: {
+        name: "Máy tính chuyển dư nợ thẻ tín dụng",
+        description:
+          "So sánh khoản tiết kiệm khi chuyển dư nợ sau phí và lãi, xem số dư khi hết ưu đãi và số tiền cần trả mỗi tháng để hết nợ.",
+      },
+      "zh-CN": {
+        name: "信用卡余额转移计算器",
+        description:
+          "比较信用卡余额转移扣除手续费和利息后的节省金额，查看优惠期结束时的欠款及还清所需月还款额。",
+      },
+      "zh-TW": {
+        name: "信用卡餘額轉移計算機",
+        description:
+          "比較信用卡餘額轉移扣除手續費及利息後的節省金額，查看優惠期結束時的欠款及還清所需月付款額。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "credit-card-minimum-payment-calculator",
+      "debt-payoff-calculator",
+      "loan-payoff-calculator",
+      "monthly-budget-calculator",
     ],
   },
   "baluster-spacing-calculator": {

@@ -468,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "finance",
+    name: "Kreditkarten-Umschuldungsrechner",
+    slug: "balance-transfer-calculator",
+  },
+  {
     category: "math",
     name: "Abstand der Geländerstäbe berechnen",
     slug: "baluster-spacing-calculator",

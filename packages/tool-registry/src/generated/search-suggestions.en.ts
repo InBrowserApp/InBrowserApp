@@ -468,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "finance",
+    name: "Balance Transfer Calculator",
+    slug: "balance-transfer-calculator",
+  },
+  {
     category: "math",
     name: "Baluster Spacing Calculator",
     slug: "baluster-spacing-calculator",
