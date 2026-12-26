@@ -1,0 +1,22 @@
+{
+  "score": "已确认得分",
+  "maximum": "可能的最高分",
+  "final": "最终得分",
+  "current": "第 {frame} 格 · 第 {ball} 球",
+  "pins": "击倒的球瓶数",
+  "strike": "全中",
+  "spare": "补中",
+  "miss": "未击中",
+  "pending": "等待奖励球",
+  "complete": "比赛结束",
+  "undo": "撤销投球",
+  "reset": "新比赛",
+  "restore": "撤销重置",
+  "copy": "复制计分卡",
+  "copied": "已复制",
+  "failed": "复制失败",
+  "frame": "格",
+  "rolls": "投球",
+  "total": "累计得分",
+  "noStorage": "此标签页无法保存比赛。重新加载前请复制计分卡。"
+}

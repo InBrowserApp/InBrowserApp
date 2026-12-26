@@ -1,0 +1,22 @@
+{
+  "score": "Bevestigde score",
+  "maximum": "Hoogst mogelijke score",
+  "final": "Eindscore",
+  "current": "Frame {frame} · Worp {ball}",
+  "pins": "Omgegooide pins",
+  "strike": "Strike",
+  "spare": "Spare",
+  "miss": "Mis",
+  "pending": "Wacht op bonusworpen",
+  "complete": "Spel voltooid",
+  "undo": "Worp ongedaan maken",
+  "reset": "Nieuw spel",
+  "restore": "Reset ongedaan maken",
+  "copy": "Scorekaart kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "frame": "Frame",
+  "rolls": "Worpen",
+  "total": "Tussenstand",
+  "noStorage": "Dit tabblad kan het spel niet opslaan. Kopieer de scorekaart voordat je de pagina opnieuw laadt."
+}

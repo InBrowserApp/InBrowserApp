@@ -1,0 +1,22 @@
+{
+  "score": "Điểm đã xác nhận",
+  "maximum": "Điểm tối đa có thể đạt",
+  "final": "Điểm cuối cùng",
+  "current": "Khung {frame} · Lượt ném {ball}",
+  "pins": "Số pin bị hạ",
+  "strike": "Strike",
+  "spare": "Spare",
+  "miss": "Trượt",
+  "pending": "Đang chờ lượt ném thưởng",
+  "complete": "Đã kết thúc ván",
+  "undo": "Hoàn tác lượt ném",
+  "reset": "Ván mới",
+  "restore": "Hoàn tác đặt lại",
+  "copy": "Sao chép bảng điểm",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "frame": "Khung",
+  "rolls": "Lượt ném",
+  "total": "Tổng điểm",
+  "noStorage": "Thẻ này không thể lưu ván chơi. Hãy sao chép bảng điểm trước khi tải lại."
+}

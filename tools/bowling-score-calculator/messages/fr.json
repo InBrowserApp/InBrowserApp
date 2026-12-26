@@ -1,0 +1,22 @@
+{
+  "score": "Score confirmé",
+  "maximum": "Score maximal possible",
+  "final": "Score final",
+  "current": "Frame {frame} · Lancer {ball}",
+  "pins": "Quilles abattues",
+  "strike": "Strike",
+  "spare": "Spare",
+  "miss": "Raté",
+  "pending": "En attente des lancers bonus",
+  "complete": "Partie terminée",
+  "undo": "Annuler le lancer",
+  "reset": "Nouvelle partie",
+  "restore": "Annuler la réinitialisation",
+  "copy": "Copier la feuille de score",
+  "copied": "Copié",
+  "failed": "Copie impossible",
+  "frame": "Frame",
+  "rolls": "Lancers",
+  "total": "Total cumulé",
+  "noStorage": "Cet onglet ne peut pas enregistrer la partie. Copiez la feuille de score avant de recharger."
+}

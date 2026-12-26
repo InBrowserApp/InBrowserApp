@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator punktów w bowlingu",
+  "description": "Obliczaj wynik gry w bowling rzut po rzucie. Sprawdzaj bonusy za strike i spare, wyniki kolejnych rund oraz najwyższy możliwy wynik końcowy."
+}

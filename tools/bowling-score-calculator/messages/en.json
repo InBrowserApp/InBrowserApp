@@ -1,0 +1,22 @@
+{
+  "score": "Confirmed score",
+  "maximum": "Highest possible score",
+  "final": "Final score",
+  "current": "Frame {frame} · Ball {ball}",
+  "pins": "Pins knocked down",
+  "strike": "Strike",
+  "spare": "Spare",
+  "miss": "Miss",
+  "pending": "Waiting for bonus rolls",
+  "complete": "Game complete",
+  "undo": "Undo roll",
+  "reset": "New game",
+  "restore": "Undo reset",
+  "copy": "Copy scorecard",
+  "copied": "Copied",
+  "failed": "Could not copy",
+  "frame": "Frame",
+  "rolls": "Rolls",
+  "total": "Running total",
+  "noStorage": "This tab cannot save the game. Copy your scorecard before reloading."
+}

@@ -1,0 +1,22 @@
+{
+  "score": "Skor disahkan",
+  "maximum": "Skor tertinggi yang mungkin",
+  "final": "Skor akhir",
+  "current": "Frame {frame} · Balingan {ball}",
+  "pins": "Pin yang dijatuhkan",
+  "strike": "Strike",
+  "spare": "Spare",
+  "miss": "Tersasar",
+  "pending": "Menunggu balingan bonus",
+  "complete": "Permainan tamat",
+  "undo": "Buat asal balingan",
+  "reset": "Permainan baharu",
+  "restore": "Buat asal set semula",
+  "copy": "Salin kad skor",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin",
+  "frame": "Frame",
+  "rolls": "Balingan",
+  "total": "Jumlah terkumpul",
+  "noStorage": "Tab ini tidak dapat menyimpan permainan. Salin kad skor sebelum memuat semula."
+}

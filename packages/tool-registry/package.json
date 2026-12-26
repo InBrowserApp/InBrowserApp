@@ -143,6 +143,7 @@
     "@tool/body-surface-area-calculator": "workspace:*",
     "@tool/bond-yield-calculator": "workspace:*",
     "@tool/borehole-log-generator": "workspace:*",
+    "@tool/bowling-score-calculator": "workspace:*",
     "@tool/box-plot-maker": "workspace:*",
     "@tool/bpm-detector": "workspace:*",
     "@tool/bpm-to-ms-calculator": "workspace:*",

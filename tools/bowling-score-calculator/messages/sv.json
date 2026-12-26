@@ -1,0 +1,22 @@
+{
+  "score": "Bekräftad poäng",
+  "maximum": "Högsta möjliga poäng",
+  "final": "Slutpoäng",
+  "current": "Ruta {frame} · Slag {ball}",
+  "pins": "Nedslagna käglor",
+  "strike": "Strike",
+  "spare": "Spärr",
+  "miss": "Miss",
+  "pending": "Väntar på bonusslag",
+  "complete": "Serien är klar",
+  "undo": "Ångra slag",
+  "reset": "Ny serie",
+  "restore": "Ångra återställning",
+  "copy": "Kopiera poängtavla",
+  "copied": "Kopierad",
+  "failed": "Kunde inte kopiera",
+  "frame": "Ruta",
+  "rolls": "Slag",
+  "total": "Löpande poäng",
+  "noStorage": "Fliken kan inte spara serien. Kopiera poängtavlan innan du laddar om."
+}

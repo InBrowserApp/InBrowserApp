@@ -1,0 +1,22 @@
+{
+  "score": "已確定分數",
+  "maximum": "可能的最高分",
+  "final": "最終得分",
+  "current": "第 {frame} 格 · 第 {ball} 球",
+  "pins": "擊倒的球瓶數",
+  "strike": "全倒",
+  "spare": "補倒",
+  "miss": "未擊中",
+  "pending": "等待獎勵球",
+  "complete": "比賽結束",
+  "undo": "復原投球",
+  "reset": "新比賽",
+  "restore": "復原重設",
+  "copy": "複製計分卡",
+  "copied": "已複製",
+  "failed": "複製失敗",
+  "frame": "格",
+  "rolls": "投球",
+  "total": "累計得分",
+  "noStorage": "此分頁無法儲存比賽。重新載入前請複製計分卡。"
+}

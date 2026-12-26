@@ -1,0 +1,22 @@
+{
+  "score": "Kesinleşen skor",
+  "maximum": "Ulaşılabilecek en yüksek skor",
+  "final": "Son skor",
+  "current": "Frame {frame} · Top {ball}",
+  "pins": "Devrilen lobutlar",
+  "strike": "Strike",
+  "spare": "Spare",
+  "miss": "Iska",
+  "pending": "Bonus atışları bekleniyor",
+  "complete": "Oyun tamamlandı",
+  "undo": "Atışı geri al",
+  "reset": "Yeni oyun",
+  "restore": "Sıfırlamayı geri al",
+  "copy": "Skor kartını kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "frame": "Frame",
+  "rolls": "Atışlar",
+  "total": "Toplam skor",
+  "noStorage": "Oyun bu sekmede kaydedilemiyor. Sayfayı yenilemeden önce skor kartınızı kopyalayın."
+}
