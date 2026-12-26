@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Dosya seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Veya sıkıştırmak için bir dosyayı buraya bırakın",
+  "formats": "Her tür dosya · Bir seferde bir dosya",
+  "privacy": "Sıkıştırma tarayıcınızda yapılır. Dosyanız bu cihazda kalır.",
+  "original": "Orijinal boyut",
+  "compressed": "Gzip boyutu",
+  "smaller": "Boyut azalması",
+  "larger": "Boyut artışı",
+  "same": "Boyut değişmedi",
+  "compressing": "Sıkıştırılıyor…",
+  "cancel": "İptal",
+  "reset": "Temizle",
+  "download": ".gz indir",
+  "multiple": "Yalnızca bir dosya seçin. Birden fazla dosyayı birleştirmek için ZIP Oluşturucu’yu kullanın.",
+  "failed": "Bu dosya sıkıştırılamadı. Dosyayı tekrar seçin veya daha küçük bir dosya deneyin.",
+  "unsupported": "Bu tarayıcı gzip sıkıştırmayı desteklemiyor. Daha yeni bir tarayıcı deneyin."
+}

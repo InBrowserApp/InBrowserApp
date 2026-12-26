@@ -64656,6 +64656,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "gzip-file-compressor",
+    category: "developer",
+    icon: "archive",
+    tags: ["gzip", "gz", "compress", "file", "deflate", "logs", "offline"],
+    locales: {
+      ar: {
+        name: "ضغط ملفات Gzip",
+        description:
+          "اضغط ملفًا إلى ‎.gz في المتصفح. قارن الحجم الأصلي بالحجم المضغوط ونزّل ملف gzip دون رفع بياناتك.",
+      },
+      de: {
+        name: "Gzip-Dateikomprimierung",
+        description:
+          "Komprimiere eine Datei im Browser zu .gz. Vergleiche die Dateigrößen und lade die Gzip-Datei herunter, ohne Daten hochzuladen.",
+      },
+      en: {
+        name: "Gzip File Compressor",
+        description:
+          "Compress a file to .gz in your browser. Compare the original and compressed sizes, then download the gzip file without uploading your data.",
+      },
+      es: {
+        name: "Compresor de archivos Gzip",
+        description:
+          "Comprime un archivo a .gz en el navegador. Compara los tamaños y descarga el archivo gzip sin subir tus datos.",
+      },
+      fr: {
+        name: "Compresseur de fichiers Gzip",
+        description:
+          "Compressez un fichier en .gz dans votre navigateur. Comparez les tailles, puis téléchargez le fichier gzip sans envoyer vos données.",
+      },
+      he: {
+        name: "דחיסת קבצים ל-Gzip",
+        description:
+          "דחסו קובץ ל־‎.gz בדפדפן. השוו בין הגודל המקורי לגודל הדחוס והורידו את קובץ ה־gzip בלי להעלות נתונים לשרת.",
+      },
+      hi: {
+        name: "Gzip फ़ाइल कंप्रेसर",
+        description:
+          "ब्राउज़र में किसी फ़ाइल को .gz में कंप्रेस करें। मूल और कंप्रेस किए गए आकार की तुलना करें और डेटा अपलोड किए बिना gzip फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Kompresor File Gzip",
+        description:
+          "Kompres file menjadi .gz di browser. Bandingkan ukuran asli dan hasil kompresi, lalu unduh file gzip tanpa mengunggah data.",
+      },
+      it: {
+        name: "Compressore di file Gzip",
+        description:
+          "Comprimi un file in .gz nel browser. Confronta le dimensioni e scarica il file gzip senza caricare i tuoi dati.",
+      },
+      ja: {
+        name: "Gzip ファイル圧縮",
+        description:
+          "ブラウザーでファイルを .gz に圧縮します。元のサイズと圧縮後のサイズを比較し、データをアップロードせずに gzip ファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "Gzip 파일 압축기",
+        description:
+          "브라우저에서 파일을 .gz로 압축하세요. 원본과 압축 파일의 크기를 비교하고 데이터를 업로드하지 않고 gzip 파일을 다운로드합니다.",
+      },
+      ms: {
+        name: "Pemampat Fail Gzip",
+        description:
+          "Mampatkan fail kepada .gz dalam pelayar anda. Bandingkan saiz asal dan saiz termampat, kemudian muat turun fail gzip tanpa memuat naik data.",
+      },
+      nl: {
+        name: "Gzip-bestandscompressor",
+        description:
+          "Comprimeer een bestand naar .gz in je browser. Vergelijk de bestandsgroottes en download het gzip-bestand zonder je gegevens te uploaden.",
+      },
+      no: {
+        name: "Gzip-filkomprimering",
+        description:
+          "Komprimer en fil til .gz i nettleseren. Sammenlign størrelsene og last ned gzip-filen uten å laste opp dataene dine.",
+      },
+      pl: {
+        name: "Kompresor plików Gzip",
+        description:
+          "Skompresuj plik do .gz w przeglądarce. Porównaj rozmiary i pobierz plik gzip bez wysyłania danych na serwer.",
+      },
+      pt: {
+        name: "Compactador de arquivos Gzip",
+        description:
+          "Compacte um arquivo em .gz no navegador. Compare os tamanhos e baixe o arquivo gzip sem enviar seus dados.",
+      },
+      ru: {
+        name: "Сжатие файлов Gzip",
+        description:
+          "Сожмите файл в .gz в браузере. Сравните исходный и сжатый размеры и скачайте gzip-файл без отправки данных на сервер.",
+      },
+      sv: {
+        name: "Gzip-filkomprimerare",
+        description:
+          "Komprimera en fil till .gz i webbläsaren. Jämför storlekarna och ladda ner gzip-filen utan att ladda upp dina data.",
+      },
+      th: {
+        name: "เครื่องมือบีบอัดไฟล์ Gzip",
+        description:
+          "บีบอัดไฟล์เป็น .gz ในเบราว์เซอร์ เปรียบเทียบขนาดต้นฉบับกับขนาดหลังบีบอัด แล้วดาวน์โหลดไฟล์ gzip โดยไม่ต้องอัปโหลดข้อมูล",
+      },
+      tr: {
+        name: "Gzip Dosya Sıkıştırıcı",
+        description:
+          "Bir dosyayı tarayıcınızda .gz olarak sıkıştırın. Orijinal ve sıkıştırılmış boyutları karşılaştırın, ardından verilerinizi yüklemeden gzip dosyasını indirin.",
+      },
+      vi: {
+        name: "Công cụ nén tệp Gzip",
+        description:
+          "Nén tệp thành .gz trong trình duyệt. So sánh kích thước gốc và kích thước sau khi nén, rồi tải tệp gzip xuống mà không cần tải dữ liệu lên.",
+      },
+      "zh-CN": {
+        name: "Gzip 文件压缩器",
+        description:
+          "在浏览器中将文件压缩为 .gz。比较原始大小和压缩后大小，然后下载 gzip 文件，无需上传数据。",
+      },
+      "zh-TW": {
+        name: "Gzip 檔案壓縮器",
+        description:
+          "在瀏覽器中將檔案壓縮為 .gz。比較原始與壓縮後的大小，再下載 gzip 檔案，無須上傳資料。",
+      },
+    },
+  },
+  {
     slug: "habit-tracker",
     category: "time",
     icon: "calendar-days",

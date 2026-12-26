@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Välj en fil",
+  "changeFile": "Byt fil",
+  "dropHint": "Eller släpp en fil här för att komprimera den",
+  "formats": "Alla filtyper · En fil åt gången",
+  "privacy": "Komprimeringen sker i webbläsaren. Filen stannar på den här enheten.",
+  "original": "Ursprunglig storlek",
+  "compressed": "Gzip-storlek",
+  "smaller": "Minskad storlek",
+  "larger": "Ökad storlek",
+  "same": "Oförändrad storlek",
+  "compressing": "Komprimerar…",
+  "cancel": "Avbryt",
+  "reset": "Rensa",
+  "download": "Ladda ner .gz",
+  "multiple": "Välj bara en fil. Använd ZIP-skaparen för att slå ihop flera filer.",
+  "failed": "Filen kunde inte komprimeras. Välj den igen eller försök med en mindre fil.",
+  "unsupported": "Webbläsaren stöder inte gzip-komprimering. Prova en nyare webbläsare."
+}

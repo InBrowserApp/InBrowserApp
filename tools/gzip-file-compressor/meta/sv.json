@@ -1,0 +1,4 @@
+{
+  "name": "Gzip-filkomprimerare",
+  "description": "Komprimera en fil till .gz i webbläsaren. Jämför storlekarna och ladda ner gzip-filen utan att ladda upp dina data."
+}

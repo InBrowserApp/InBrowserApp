@@ -1,0 +1,4 @@
+{
+  "name": "Kompresor File Gzip",
+  "description": "Kompres file menjadi .gz di browser. Bandingkan ukuran asli dan hasil kompresi, lalu unduh file gzip tanpa mengunggah data."
+}

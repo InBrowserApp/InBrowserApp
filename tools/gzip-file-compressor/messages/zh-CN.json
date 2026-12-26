@@ -1,0 +1,19 @@
+{
+  "chooseFile": "选择文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将文件拖放到此处进行压缩",
+  "formats": "支持任何文件类型 · 每次一个文件",
+  "privacy": "压缩在浏览器中进行，文件不会离开此设备。",
+  "original": "原始大小",
+  "compressed": "Gzip 大小",
+  "smaller": "大小减少",
+  "larger": "大小增加",
+  "same": "大小不变",
+  "compressing": "正在压缩…",
+  "cancel": "取消",
+  "reset": "清除",
+  "download": "下载 .gz",
+  "multiple": "请选择一个文件。如需合并多个文件，请使用 ZIP 打包工具。",
+  "failed": "无法压缩此文件。请重新选择或尝试较小的文件。",
+  "unsupported": "此浏览器不支持 gzip 压缩。请尝试使用较新版本的浏览器。"
+}

@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Choisir un fichier",
+  "changeFile": "Changer de fichier",
+  "dropHint": "Ou déposez un fichier ici pour le compresser",
+  "formats": "Tous types de fichiers · Un fichier à la fois",
+  "privacy": "La compression se fait dans votre navigateur. Votre fichier reste sur cet appareil.",
+  "original": "Taille d’origine",
+  "compressed": "Taille gzip",
+  "smaller": "Réduction de taille",
+  "larger": "Augmentation de taille",
+  "same": "Taille inchangée",
+  "compressing": "Compression en cours…",
+  "cancel": "Annuler",
+  "reset": "Effacer",
+  "download": "Télécharger le .gz",
+  "multiple": "Choisissez un seul fichier. Pour réunir plusieurs fichiers, utilisez le créateur ZIP.",
+  "failed": "Impossible de compresser ce fichier. Sélectionnez-le à nouveau ou essayez un fichier plus petit.",
+  "unsupported": "Ce navigateur ne prend pas en charge la compression gzip. Essayez un navigateur plus récent."
+}

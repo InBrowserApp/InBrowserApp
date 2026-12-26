@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Datei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Oder eine Datei zum Komprimieren hier ablegen",
+  "formats": "Alle Dateitypen · Eine Datei gleichzeitig",
+  "privacy": "Die Komprimierung erfolgt im Browser. Deine Datei bleibt auf diesem Gerät.",
+  "original": "Originalgröße",
+  "compressed": "Gzip-Größe",
+  "smaller": "Größenersparnis",
+  "larger": "Größenzunahme",
+  "same": "Größe unverändert",
+  "compressing": "Wird komprimiert…",
+  "cancel": "Abbrechen",
+  "reset": "Leeren",
+  "download": ".gz herunterladen",
+  "multiple": "Wähle nur eine Datei aus. Um mehrere Dateien zusammenzufassen, verwende den ZIP-Ersteller.",
+  "failed": "Die Datei konnte nicht komprimiert werden. Wähle sie erneut aus oder versuche es mit einer kleineren Datei.",
+  "unsupported": "Dieser Browser unterstützt keine Gzip-Komprimierung. Versuche es mit einem neueren Browser."
+}

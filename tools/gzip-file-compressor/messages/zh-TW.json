@@ -1,0 +1,19 @@
+{
+  "chooseFile": "選擇檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "或將檔案拖放至此處壓縮",
+  "formats": "支援任何檔案類型 · 一次一個檔案",
+  "privacy": "壓縮在瀏覽器中進行，檔案會留在此裝置上。",
+  "original": "原始大小",
+  "compressed": "Gzip 大小",
+  "smaller": "大小減少",
+  "larger": "大小增加",
+  "same": "大小不變",
+  "compressing": "正在壓縮…",
+  "cancel": "取消",
+  "reset": "清除",
+  "download": "下載 .gz",
+  "multiple": "請只選擇一個檔案。若要合併多個檔案，請使用 ZIP 建立器。",
+  "failed": "無法壓縮此檔案。請重新選擇，或試用較小的檔案。",
+  "unsupported": "此瀏覽器不支援 gzip 壓縮。請試用較新版本的瀏覽器。"
+}

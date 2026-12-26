@@ -1,0 +1,4 @@
+{
+  "name": "Gzip-bestandscompressor",
+  "description": "Comprimeer een bestand naar .gz in je browser. Vergelijk de bestandsgroottes en download het gzip-bestand zonder je gegevens te uploaden."
+}

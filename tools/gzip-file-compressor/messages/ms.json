@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Pilih fail",
+  "changeFile": "Tukar fail",
+  "dropHint": "Atau lepaskan fail di sini untuk memampatkannya",
+  "formats": "Semua jenis fail · Satu fail pada satu masa",
+  "privacy": "Pemampatan berjalan dalam pelayar. Fail anda kekal pada peranti ini.",
+  "original": "Saiz asal",
+  "compressed": "Saiz gzip",
+  "smaller": "Pengurangan saiz",
+  "larger": "Pertambahan saiz",
+  "same": "Saiz tidak berubah",
+  "compressing": "Memampatkan…",
+  "cancel": "Batal",
+  "reset": "Kosongkan",
+  "download": "Muat turun .gz",
+  "multiple": "Pilih satu fail sahaja. Untuk menggabungkan beberapa fail, gunakan Pencipta ZIP.",
+  "failed": "Fail ini tidak dapat dimampatkan. Pilih semula atau cuba fail yang lebih kecil.",
+  "unsupported": "Pelayar ini tidak menyokong pemampatan gzip. Cuba pelayar yang lebih baharu."
+}

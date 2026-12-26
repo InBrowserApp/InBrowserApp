@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ nén tệp Gzip",
+  "description": "Nén tệp thành .gz trong trình duyệt. So sánh kích thước gốc và kích thước sau khi nén, rồi tải tệp gzip xuống mà không cần tải dữ liệu lên."
+}

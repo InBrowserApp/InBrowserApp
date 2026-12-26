@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Velg en fil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Eller slipp en fil her for å komprimere den",
+  "formats": "Alle filtyper · Én fil om gangen",
+  "privacy": "Komprimeringen skjer i nettleseren. Filen blir på denne enheten.",
+  "original": "Opprinnelig størrelse",
+  "compressed": "Gzip-størrelse",
+  "smaller": "Redusert størrelse",
+  "larger": "Økt størrelse",
+  "same": "Uendret størrelse",
+  "compressing": "Komprimerer…",
+  "cancel": "Avbryt",
+  "reset": "Tøm",
+  "download": "Last ned .gz",
+  "multiple": "Velg bare én fil. Bruk ZIP-oppretteren for å samle flere filer.",
+  "failed": "Filen kunne ikke komprimeres. Velg den på nytt eller prøv en mindre fil.",
+  "unsupported": "Denne nettleseren støtter ikke gzip-komprimering. Prøv en nyere nettleser."
+}
