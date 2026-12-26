@@ -1,6 +1,6 @@
 /// <reference lib="es2023.intl" />
 import { useState, useEffect, useId, useRef } from "react"
-import type Decimal from "decimal.js"
+import Decimal from "decimal.js"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
@@ -29,7 +29,27 @@ export default function TransformerCalculator({
   const [primary, secondary, extra] = fields[mode]
   const empty = fields[mode].every((k) => !values[k].trim())
   const { invalid, result } = calculate(values, mode, lang)
+  function hint() {
+    if (invalid[primary] || invalid[secondary]) return
+    if (!result) return voltage ? m.missingVoltage : m.missingTurns
+    if (!result.output && !invalid[extra])
+      return voltage ? m.hintVoltage : m.hintTurns
+    return undefined
+  }
+  const message = hint()
   function display(n: Decimal) {
+    // A rounded display must not push an ideal turn count across a half-turn.
+    if (voltage && n === result?.output && result.whole) {
+      const turns = n.toDecimalPlaces(6, Decimal.ROUND_DOWN)
+      if (turns.isZero())
+        return (
+          "< " + (0.000001).toLocaleString(lang, { maximumFractionDigits: 6 })
+        )
+      return new Intl.NumberFormat(lang, {
+        maximumFractionDigits: 6,
+        useGrouping: false,
+      }).format(turns.toFixed() as `${number}`)
+    }
     return new Intl.NumberFormat(lang, {
       maximumSignificantDigits: n.isInteger() ? undefined : 8,
       useGrouping: false,
@@ -146,7 +166,7 @@ export default function TransformerCalculator({
           </bdi>
           <p className="text-sm text-muted-foreground">{m.order}</p>
         </div>
-        {result?.output ? (
+        {result?.output && (
           <dl className="grid gap-3">
             {row(voltage ? m.ns : m.vs, result.output, voltage ? "" : " V")}
             {result.whole && result.rounded && (
@@ -156,15 +176,8 @@ export default function TransformerCalculator({
               </>
             )}
           </dl>
-        ) : (
-          <p className="text-sm">
-            {!result
-              ? voltage
-                ? m.missingVoltage
-                : m.missingTurns
-              : !invalid[extra] && (voltage ? m.hintVoltage : m.hintTurns)}
-          </p>
         )}
+        {message && <p className="text-sm">{message}</p>}
         <p className="border-t pt-3 text-sm leading-relaxed text-muted-foreground">
           {m.ideal}
         </p>

@@ -35,6 +35,7 @@ test("validates inputs and accepts localized voltages", () => {
   for (const [lang, vs] of [
     ["de", "1,5"],
     ["ar", "١٫٥"],
+    ["ar", "١.٥"],
     ["th", "๑.๕"],
     ["ja", "１．５"],
   ] as const)
@@ -81,4 +82,19 @@ test("preserves edits across modes and restores the example", () => {
   expect(screen.getByText(m.missingTurns)).toBeTruthy()
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText("4 : 1")).toBeTruthy()
+})
+test("does not display a misleading half turn or zero for fractional turns", () => {
+  render(<Client messages={m} lang="en" />)
+  const change = (i: number, value: string) =>
+    fireEvent.change(screen.getAllByRole("textbox")[i]!, { target: { value } })
+  change(0, "230")
+  change(1, "120.333")
+  change(2, "2027")
+  expect(screen.getByText("1060.49996")).toBeTruthy()
+  expect(screen.getByText("1060")).toBeTruthy()
+  change(1, "115")
+  expect(screen.getByText("1013.5")).toBeTruthy()
+  expect(screen.getByText("1014")).toBeTruthy()
+  change(1, "0.00000001")
+  expect(screen.getByText("< 0.000001")).toBeTruthy()
 })

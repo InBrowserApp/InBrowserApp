@@ -43,7 +43,7 @@ export function calculate(values: Readings, mode: Mode, lang: string) {
     mode === "voltage" && output && !output.isInteger()
       ? D.max(1, output.round())
       : undefined
-  const rounded = whole ? a.mul(whole).div(input!) : undefined
+  const rounded = whole && input ? a.mul(whole).div(input) : undefined
   return {
     invalid,
     result: { direction, factor, output, whole, rounded },
