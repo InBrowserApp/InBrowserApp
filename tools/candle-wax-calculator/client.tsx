@@ -20,7 +20,7 @@ export default function CandleWaxCalculator({
   const first = useRef<HTMLInputElement>(null)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const [values, set] = useState(sample)
+  const [values, setValues] = useState(sample)
   const [basis, setBasis] = useState<Basis>("waxBasis")
   const empty = Object.values(values).every((v) => !v.trim())
   const { result, errors } = calculate(values, basis, lang)
@@ -30,8 +30,16 @@ export default function CandleWaxCalculator({
     style: "percent",
     maximumFractionDigits: 2,
   }).format
-  function show(value: Decimal) {
-    return value.gt(0) && value.lt("0.0005")
+  function show(
+    weights: Record<"wax" | "oil" | "total", Decimal>,
+    key: keyof typeof weights
+  ) {
+    // Resolve half ties in favor of the oil so the displayed parts add up.
+    const value =
+      key === "wax"
+        ? weights.total.toDecimalPlaces(3).minus(weights.oil.toDecimalPlaces(3))
+        : weights[key].toDecimalPlaces(3)
+    return value.isZero() && weights[key].gt(0)
       ? "< " + weight(0.001)
       : weight(value.toFixed() as `${number}`)
   }
@@ -50,7 +58,7 @@ export default function CandleWaxCalculator({
           autoComplete="off"
           value={values[key]}
           onFocus={(e) => e.currentTarget.select()}
-          onChange={(e) => set({ ...values, [key]: e.target.value })}
+          onChange={(e) => setValues({ ...values, [key]: e.target.value })}
           aria-invalid={!!errors[key]}
           aria-describedby={
             errors[key]
@@ -81,7 +89,7 @@ export default function CandleWaxCalculator({
             variant="outline"
             className="h-auto min-h-10 whitespace-normal"
             onClick={() => {
-              set(empty ? sample : { count: "", fill: "", rate: "" })
+              setValues(empty ? sample : { count: "", fill: "", rate: "" })
               if (empty) setBasis("waxBasis")
               first.current?.focus()
               if (empty) queueMicrotask(() => first.current?.select())
@@ -151,7 +159,7 @@ export default function CandleWaxCalculator({
                       key={col}
                       className="ps-2 text-end text-base font-semibold"
                     >
-                      <bdi dir="ltr">{result ? show(result[col][k]) : "—"}</bdi>
+                      <bdi dir="ltr">{result ? show(result[col], k) : "—"}</bdi>
                     </td>
                   ))}
                 </tr>
@@ -163,11 +171,9 @@ export default function CandleWaxCalculator({
               {basis === "waxBasis" ? m.ofBlend : m.ofWax}
               <strong>
                 <bdi dir="ltr">
-                  {result.equivalent.gt(0) && result.equivalent.lt("0.005")
+                  {result.equivalent.gt(0) && result.equivalent.lt("0.00005")
                     ? "< " + percent(0.0001)
-                    : percent(
-                        result.equivalent.div(100).toFixed() as `${number}`
-                      )}
+                    : percent(result.equivalent.toFixed() as `${number}`)}
                 </bdi>
               </strong>
             </p>

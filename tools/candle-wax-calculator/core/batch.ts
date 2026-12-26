@@ -44,11 +44,7 @@ export function calculate(values: typeof sample, basis: Basis, lang: string) {
     const oil = total.mul(rate).div(divisor)
     return { total, oil, wax: total.minus(oil) }
   }
-  const equivalent = rate
-    .mul(100)
-    .div(byWax ? rate.plus(100) : new D(100).minus(rate))
-  return {
-    errors,
-    result: { each: split(fill), all: split(fill.mul(count)), equivalent },
-  }
+  const each = split(fill)
+  const equivalent = each.oil.div(byWax ? each.total : each.wax)
+  return { errors, result: { each, all: split(fill.mul(count)), equivalent } }
 }
