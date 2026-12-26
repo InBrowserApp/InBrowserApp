@@ -1233,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-splitter",
   },
   {
+    category: "geo",
+    name: "Omformer fra CSV til GPX",
+    slug: "csv-to-gpx-converter",
+  },
+  {
     category: "spreadsheet",
     name: "CSV til HTML-tabell",
     slug: "csv-to-html-table-converter",

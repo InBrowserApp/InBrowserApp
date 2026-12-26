@@ -32970,6 +32970,148 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "csv-to-gpx-converter",
+    category: "geo",
+    secondaryCategories: ["spreadsheet"],
+    icon: "route",
+    tags: [
+      "gpx",
+      "csv",
+      "tsv",
+      "latitude",
+      "longitude",
+      "spreadsheet",
+      "gps",
+      "track",
+      "route",
+      "waypoint",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل CSV إلى GPX",
+        description:
+          "حوّل أعمدة خط العرض وخط الطول إلى نقاط مرور أو مسار مخطّط أو مسار مسجّل بتنسيق GPX. افتح CSV أو الصق صفوف جدول، وراجع المعاينة ونزّل GPX في المتصفح.",
+      },
+      de: {
+        name: "CSV-zu-GPX-Konverter",
+        description:
+          "Wandle Breiten- und Längengrade aus CSV in GPX-Wegpunkte, eine Route oder einen Track um. Datei öffnen oder Tabellenzeilen einfügen, Vorschau prüfen und GPX lokal herunterladen.",
+      },
+      en: {
+        name: "CSV to GPX Converter",
+        description:
+          "Convert latitude and longitude columns to GPX waypoints, a route or a track. Open a CSV file or paste spreadsheet rows, check the preview and download GPX locally.",
+      },
+      es: {
+        name: "Conversor de CSV a GPX",
+        description:
+          "Convierte columnas de latitud y longitud en puntos de paso, una ruta o un trayecto GPX. Abre un CSV o pega filas, revisa la vista previa y descarga el GPX localmente.",
+      },
+      fr: {
+        name: "Convertisseur CSV vers GPX",
+        description:
+          "Convertissez des colonnes de latitude et longitude en points de cheminement, itinéraire ou trace GPX. Ouvrez un CSV ou collez des lignes, vérifiez l’aperçu et téléchargez le GPX localement.",
+      },
+      he: {
+        name: "ממיר CSV ל־GPX",
+        description:
+          "המירו עמודות של קו רוחב וקו אורך לנקודות ציון, מסלול מתוכנן או מסלול מוקלט ב־GPX. פתחו CSV או הדביקו שורות מגיליון, בדקו את התצוגה והורידו GPX בדפדפן.",
+      },
+      hi: {
+        name: "CSV से GPX कन्वर्टर",
+        description:
+          "अक्षांश और देशांतर कॉलम को GPX वेपॉइंट, मार्ग या ट्रैक में बदलें। CSV फ़ाइल खोलें या स्प्रेडशीट की पंक्तियाँ चिपकाएँ, पूर्वावलोकन जाँचें और GPX स्थानीय रूप से डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter CSV ke GPX",
+        description:
+          "Ubah kolom lintang dan bujur menjadi titik penanda, rute, atau jejak GPX. Buka CSV atau tempel baris spreadsheet, periksa pratinjau, lalu unduh GPX di browser.",
+      },
+      it: {
+        name: "Convertitore da CSV a GPX",
+        description:
+          "Converti colonne di latitudine e longitudine in waypoint, un percorso o una traccia GPX. Apri un CSV o incolla righe, controlla l’anteprima e scarica il GPX localmente.",
+      },
+      ja: {
+        name: "CSV から GPX への変換",
+        description:
+          "緯度・経度の列を GPX のウェイポイント、ルート、トラックに変換。CSV を開くか表の行を貼り付け、プレビューを確認してローカルに保存できます。",
+      },
+      ko: {
+        name: "CSV를 GPX로 변환",
+        description:
+          "위도와 경도 열을 GPX 웨이포인트, 경로 또는 트랙으로 변환하세요. CSV 파일을 열거나 스프레드시트 행을 붙여 넣고 미리 본 뒤 로컬에 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar CSV kepada GPX",
+        description:
+          "Tukar lajur latitud dan longitud kepada titik laluan penanda, laluan atau trek GPX. Buka CSV atau tampal baris hamparan, semak pratonton dan muat turun GPX dalam pelayar.",
+      },
+      nl: {
+        name: "Converter van CSV naar GPX",
+        description:
+          "Zet kolommen met breedte- en lengtegraad om naar GPX-waypoints, een route of een track. Open een CSV of plak rijen, bekijk het voorbeeld en download de GPX lokaal.",
+      },
+      no: {
+        name: "Omformer fra CSV til GPX",
+        description:
+          "Konverter bredde- og lengdegradskolonner til GPX-veipunkter, en rute eller et spor. Åpne en CSV-fil eller lim inn rader, se forhåndsvisningen og last ned GPX lokalt.",
+      },
+      pl: {
+        name: "Konwerter CSV na GPX",
+        description:
+          "Zamień kolumny szerokości i długości geograficznej na punkty nawigacyjne, trasę lub ślad GPX. Otwórz CSV lub wklej wiersze arkusza, sprawdź podgląd i pobierz GPX w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de CSV para GPX",
+        description:
+          "Converta colunas de latitude e longitude em pontos de passagem, uma rota ou uma trilha GPX. Abra um CSV ou cole linhas, confira a prévia e baixe o GPX localmente.",
+      },
+      ru: {
+        name: "Конвертер CSV в GPX",
+        description:
+          "Преобразуйте столбцы широты и долготы в путевые точки, маршрут или трек GPX. Откройте CSV или вставьте строки таблицы, проверьте предпросмотр и скачайте GPX в браузере.",
+      },
+      sv: {
+        name: "Konverterare från CSV till GPX",
+        description:
+          "Konvertera latitud- och longitudkolumner till GPX-waypoints, en rutt eller ett spår. Öppna en CSV-fil eller klistra in rader, granska förhandsvisningen och ladda ned GPX lokalt.",
+      },
+      th: {
+        name: "ตัวแปลง CSV เป็น GPX",
+        description:
+          "แปลงคอลัมน์ละติจูดและลองจิจูดเป็นจุดอ้างอิง เส้นทาง หรือแทร็ก GPX เปิดไฟล์ CSV หรือวางแถวจากสเปรดชีต ตรวจสอบตัวอย่างและดาวน์โหลด GPX ในเครื่อง",
+      },
+      tr: {
+        name: "CSV’den GPX’e Dönüştürücü",
+        description:
+          "Enlem ve boylam sütunlarını GPX yol noktalarına, rotaya veya ize dönüştürün. CSV açın veya tablo satırlarını yapıştırın, önizlemeyi kontrol edin ve GPX dosyasını tarayıcıda indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi CSV sang GPX",
+        description:
+          "Chuyển các cột vĩ độ và kinh độ thành điểm đánh dấu, tuyến đường hoặc vệt đường GPX. Mở tệp CSV hoặc dán các hàng từ bảng tính, xem trước và tải GPX về máy.",
+      },
+      "zh-CN": {
+        name: "CSV 转 GPX 转换器",
+        description:
+          "将经纬度列转换为 GPX 航点、路线或轨迹。打开 CSV 文件或粘贴表格行，检查预览并在本地下载 GPX。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 GPX 轉換器",
+        description:
+          "將經緯度欄轉換為 GPX 航點、路線或軌跡。開啟 CSV 檔案或貼上試算表資料列，查看預覽並在本機下載 GPX。",
+      },
+    },
+    relatedGroups: ["geospatial-conversion"],
+    relatedTools: [
+      "gpx-viewer",
+      "csv-excel-coordinate-map",
+      "gpx-to-csv-converter",
+    ],
+  },
+  {
     slug: "csv-to-html-table-converter",
     category: "spreadsheet",
     secondaryCategories: ["web"],
@@ -194115,6 +194257,148 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "join-csv-files",
       "csv-editor",
       "csv-random-sampler",
+    ],
+  },
+  "csv-to-gpx-converter": {
+    slug: "csv-to-gpx-converter",
+    category: "geo",
+    secondaryCategories: ["spreadsheet"],
+    icon: "route",
+    tags: [
+      "gpx",
+      "csv",
+      "tsv",
+      "latitude",
+      "longitude",
+      "spreadsheet",
+      "gps",
+      "track",
+      "route",
+      "waypoint",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل CSV إلى GPX",
+        description:
+          "حوّل أعمدة خط العرض وخط الطول إلى نقاط مرور أو مسار مخطّط أو مسار مسجّل بتنسيق GPX. افتح CSV أو الصق صفوف جدول، وراجع المعاينة ونزّل GPX في المتصفح.",
+      },
+      de: {
+        name: "CSV-zu-GPX-Konverter",
+        description:
+          "Wandle Breiten- und Längengrade aus CSV in GPX-Wegpunkte, eine Route oder einen Track um. Datei öffnen oder Tabellenzeilen einfügen, Vorschau prüfen und GPX lokal herunterladen.",
+      },
+      en: {
+        name: "CSV to GPX Converter",
+        description:
+          "Convert latitude and longitude columns to GPX waypoints, a route or a track. Open a CSV file or paste spreadsheet rows, check the preview and download GPX locally.",
+      },
+      es: {
+        name: "Conversor de CSV a GPX",
+        description:
+          "Convierte columnas de latitud y longitud en puntos de paso, una ruta o un trayecto GPX. Abre un CSV o pega filas, revisa la vista previa y descarga el GPX localmente.",
+      },
+      fr: {
+        name: "Convertisseur CSV vers GPX",
+        description:
+          "Convertissez des colonnes de latitude et longitude en points de cheminement, itinéraire ou trace GPX. Ouvrez un CSV ou collez des lignes, vérifiez l’aperçu et téléchargez le GPX localement.",
+      },
+      he: {
+        name: "ממיר CSV ל־GPX",
+        description:
+          "המירו עמודות של קו רוחב וקו אורך לנקודות ציון, מסלול מתוכנן או מסלול מוקלט ב־GPX. פתחו CSV או הדביקו שורות מגיליון, בדקו את התצוגה והורידו GPX בדפדפן.",
+      },
+      hi: {
+        name: "CSV से GPX कन्वर्टर",
+        description:
+          "अक्षांश और देशांतर कॉलम को GPX वेपॉइंट, मार्ग या ट्रैक में बदलें। CSV फ़ाइल खोलें या स्प्रेडशीट की पंक्तियाँ चिपकाएँ, पूर्वावलोकन जाँचें और GPX स्थानीय रूप से डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter CSV ke GPX",
+        description:
+          "Ubah kolom lintang dan bujur menjadi titik penanda, rute, atau jejak GPX. Buka CSV atau tempel baris spreadsheet, periksa pratinjau, lalu unduh GPX di browser.",
+      },
+      it: {
+        name: "Convertitore da CSV a GPX",
+        description:
+          "Converti colonne di latitudine e longitudine in waypoint, un percorso o una traccia GPX. Apri un CSV o incolla righe, controlla l’anteprima e scarica il GPX localmente.",
+      },
+      ja: {
+        name: "CSV から GPX への変換",
+        description:
+          "緯度・経度の列を GPX のウェイポイント、ルート、トラックに変換。CSV を開くか表の行を貼り付け、プレビューを確認してローカルに保存できます。",
+      },
+      ko: {
+        name: "CSV를 GPX로 변환",
+        description:
+          "위도와 경도 열을 GPX 웨이포인트, 경로 또는 트랙으로 변환하세요. CSV 파일을 열거나 스프레드시트 행을 붙여 넣고 미리 본 뒤 로컬에 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar CSV kepada GPX",
+        description:
+          "Tukar lajur latitud dan longitud kepada titik laluan penanda, laluan atau trek GPX. Buka CSV atau tampal baris hamparan, semak pratonton dan muat turun GPX dalam pelayar.",
+      },
+      nl: {
+        name: "Converter van CSV naar GPX",
+        description:
+          "Zet kolommen met breedte- en lengtegraad om naar GPX-waypoints, een route of een track. Open een CSV of plak rijen, bekijk het voorbeeld en download de GPX lokaal.",
+      },
+      no: {
+        name: "Omformer fra CSV til GPX",
+        description:
+          "Konverter bredde- og lengdegradskolonner til GPX-veipunkter, en rute eller et spor. Åpne en CSV-fil eller lim inn rader, se forhåndsvisningen og last ned GPX lokalt.",
+      },
+      pl: {
+        name: "Konwerter CSV na GPX",
+        description:
+          "Zamień kolumny szerokości i długości geograficznej na punkty nawigacyjne, trasę lub ślad GPX. Otwórz CSV lub wklej wiersze arkusza, sprawdź podgląd i pobierz GPX w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de CSV para GPX",
+        description:
+          "Converta colunas de latitude e longitude em pontos de passagem, uma rota ou uma trilha GPX. Abra um CSV ou cole linhas, confira a prévia e baixe o GPX localmente.",
+      },
+      ru: {
+        name: "Конвертер CSV в GPX",
+        description:
+          "Преобразуйте столбцы широты и долготы в путевые точки, маршрут или трек GPX. Откройте CSV или вставьте строки таблицы, проверьте предпросмотр и скачайте GPX в браузере.",
+      },
+      sv: {
+        name: "Konverterare från CSV till GPX",
+        description:
+          "Konvertera latitud- och longitudkolumner till GPX-waypoints, en rutt eller ett spår. Öppna en CSV-fil eller klistra in rader, granska förhandsvisningen och ladda ned GPX lokalt.",
+      },
+      th: {
+        name: "ตัวแปลง CSV เป็น GPX",
+        description:
+          "แปลงคอลัมน์ละติจูดและลองจิจูดเป็นจุดอ้างอิง เส้นทาง หรือแทร็ก GPX เปิดไฟล์ CSV หรือวางแถวจากสเปรดชีต ตรวจสอบตัวอย่างและดาวน์โหลด GPX ในเครื่อง",
+      },
+      tr: {
+        name: "CSV’den GPX’e Dönüştürücü",
+        description:
+          "Enlem ve boylam sütunlarını GPX yol noktalarına, rotaya veya ize dönüştürün. CSV açın veya tablo satırlarını yapıştırın, önizlemeyi kontrol edin ve GPX dosyasını tarayıcıda indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi CSV sang GPX",
+        description:
+          "Chuyển các cột vĩ độ và kinh độ thành điểm đánh dấu, tuyến đường hoặc vệt đường GPX. Mở tệp CSV hoặc dán các hàng từ bảng tính, xem trước và tải GPX về máy.",
+      },
+      "zh-CN": {
+        name: "CSV 转 GPX 转换器",
+        description:
+          "将经纬度列转换为 GPX 航点、路线或轨迹。打开 CSV 文件或粘贴表格行，检查预览并在本地下载 GPX。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 GPX 轉換器",
+        description:
+          "將經緯度欄轉換為 GPX 航點、路線或軌跡。開啟 CSV 檔案或貼上試算表資料列，查看預覽並在本機下載 GPX。",
+      },
+    },
+    relatedGroups: ["geospatial-conversion"],
+    relatedTools: [
+      "gpx-viewer",
+      "csv-excel-coordinate-map",
+      "gpx-to-csv-converter",
     ],
   },
   "csv-to-html-table-converter": {

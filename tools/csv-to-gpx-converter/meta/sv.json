@@ -1,0 +1,4 @@
+{
+  "name": "Konverterare från CSV till GPX",
+  "description": "Konvertera latitud- och longitudkolumner till GPX-waypoints, en rutt eller ett spår. Öppna en CSV-fil eller klistra in rader, granska förhandsvisningen och ladda ned GPX lokalt."
+}

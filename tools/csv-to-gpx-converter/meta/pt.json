@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de CSV para GPX",
+  "description": "Converta colunas de latitude e longitude em pontos de passagem, uma rota ou uma trilha GPX. Abra um CSV ou cole linhas, confira a prévia e baixe o GPX localmente."
+}

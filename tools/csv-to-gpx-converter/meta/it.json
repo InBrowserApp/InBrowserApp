@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da CSV a GPX",
+  "description": "Converti colonne di latitudine e longitudine in waypoint, un percorso o una traccia GPX. Apri un CSV o incolla righe, controlla l’anteprima e scarica il GPX localmente."
+}
