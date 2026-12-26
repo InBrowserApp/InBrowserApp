@@ -4,7 +4,7 @@ Oppgi alle gjennomførte timer, også dem du har gått glipp av, og hvor mange d
 
 ## Hvor mange timer kan jeg gå glipp av?
 
-Med oppmøte på 18 av 22 timer kan du miste to og fortsatt ha 18 av 24, eller 75 %. En tredje fraværstime senker andelen til 72 %.
+Med oppmøte på 18 av 22 timer kan du gå glipp av to timer på rad og fortsatt ha 18 av 24, eller 75 %. En tredje fraværstime senker andelen til 72 %.
 
 ## Kan jeg nå målet før kurset slutter?
 

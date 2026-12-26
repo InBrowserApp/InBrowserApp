@@ -4,7 +4,7 @@ Ange alla hållna lektioner, även dem du missat, och hur många du närvarat vi
 
 ## Hur många lektioner kan jag missa?
 
-Med 18 närvarade lektioner av 22 kan du missa två och behålla 18 av 24, eller 75 %. En tredje frånvaro sänker närvaron till 72 %.
+Med 18 närvarade lektioner av 22 kan du missa två i rad och behålla 18 av 24, eller 75 %. En tredje frånvaro sänker närvaron till 72 %.
 
 ## Kan jag nå målet innan kursen slutar?
 

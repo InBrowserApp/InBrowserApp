@@ -4,7 +4,7 @@ Vul alle gegeven lessen in, ook de lessen die je miste, en het aantal gevolgde l
 
 ## Hoeveel lessen mag ik missen?
 
-Bij 18 gevolgde van 22 lessen mag je er twee missen en blijf je met 18 van de 24 op 75%. Een derde gemiste les verlaagt dit tot 72%.
+Bij 18 gevolgde van 22 lessen mag je er twee achter elkaar missen en blijf je met 18 van de 24 op 75%. Een derde gemiste les verlaagt dit tot 72%.
 
 ## Kan ik het doel voor het einde van de cursus halen?
 

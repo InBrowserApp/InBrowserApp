@@ -7570,7 +7570,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       pt: {
         name: "Calculadora de frequência escolar",
         description:
-          "Calcule sua frequência escolar e descubra quantas faltas ainda pode ter. Veja a quantas aulas precisa comparecer para atingir a frequência mínima.",
+          "Calcule sua frequência escolar e descubra quantas aulas seguidas pode perder sem ficar abaixo da meta. Veja quantas presenças ainda são necessárias.",
       },
       ru: {
         name: "Калькулятор посещаемости",
@@ -170654,7 +170654,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       pt: {
         name: "Calculadora de frequência escolar",
         description:
-          "Calcule sua frequência escolar e descubra quantas faltas ainda pode ter. Veja a quantas aulas precisa comparecer para atingir a frequência mínima.",
+          "Calcule sua frequência escolar e descubra quantas aulas seguidas pode perder sem ficar abaixo da meta. Veja quantas presenças ainda são necessárias.",
       },
       ru: {
         name: "Калькулятор посещаемости",

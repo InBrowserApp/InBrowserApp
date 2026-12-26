@@ -4,7 +4,7 @@ Indiquez tous les cours dispensés, y compris ceux que vous avez manqués, puis 
 
 ## Combien de cours puis-je manquer ?
 
-Avec 18 cours suivis sur 22, vous pouvez en manquer deux et rester à 18 sur 24, soit 75 %. Une troisième absence ramène le taux à 72 %.
+Avec 18 cours suivis sur 22, vous pouvez en manquer deux de suite et rester à 18 sur 24, soit 75 %. Une troisième absence ramène le taux à 72 %.
 
 ## Puis-je atteindre l’objectif avant la fin du cours ?
 

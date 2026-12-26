@@ -4,7 +4,7 @@ Informe todas as aulas realizadas, incluindo as que você perdeu, e quantas freq
 
 ## A quantas aulas posso faltar?
 
-Com 18 presenças em 22 aulas, você pode faltar duas e manter 18 de 24, ou 75%. Uma terceira falta reduz a frequência para 72%.
+Com 18 presenças em 22 aulas, você pode faltar a duas aulas seguidas e manter 18 de 24, ou 75%. Uma terceira falta reduz a frequência para 72%.
 
 ## Posso atingir a meta antes do fim do curso?
 

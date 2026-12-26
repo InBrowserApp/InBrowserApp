@@ -4,7 +4,7 @@ Introduce el total de clases impartidas, incluidas aquellas a las que faltaste, 
 
 ## ¿A cuántas clases puedo faltar?
 
-Si has asistido a 18 de 22 clases, puedes faltar a dos más y seguir en el 75 % (18 de 24). Una tercera falta reduce la asistencia al 72 %.
+Si has asistido a 18 de 22 clases, puedes faltar a dos clases seguidas y seguir en el 75 % (18 de 24). Una tercera falta reduce la asistencia al 72 %.
 
 ## ¿Puedo alcanzar el objetivo antes de terminar el curso?
 

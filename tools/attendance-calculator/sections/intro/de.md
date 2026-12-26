@@ -4,7 +4,7 @@ Gib alle abgehaltenen Stunden einschließlich der versäumten und die besuchten 
 
 ## Wie viele Stunden darf ich fehlen?
 
-Bei 18 besuchten von 22 Stunden kannst du zweimal fehlen und bleibst mit 18 von 24 bei 75 %. Eine dritte Fehlstunde senkt die Quote auf 72 %.
+Bei 18 besuchten von 22 Stunden kannst du zweimal in Folge fehlen und bleibst mit 18 von 24 bei 75 %. Eine dritte Fehlstunde senkt die Quote auf 72 %.
 
 ## Kann ich das Ziel bis Kursende erreichen?
 

@@ -4,7 +4,7 @@ Inserisci tutte le lezioni svolte, comprese quelle perse, e quelle frequentate. 
 
 ## Quante lezioni posso saltare?
 
-Con 18 lezioni frequentate su 22 puoi saltarne due e restare a 18 su 24, cioè al 75%. Una terza assenza riduce la presenza al 72%.
+Con 18 lezioni frequentate su 22 puoi saltarne due di fila e restare a 18 su 24, cioè al 75%. Una terza assenza riduce la presenza al 72%.
 
 ## Posso raggiungere l’obiettivo prima della fine del corso?
 
