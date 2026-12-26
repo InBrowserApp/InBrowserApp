@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del test esatto di Fisher",
+  "description": "Inserisci una tabella di contingenza 2×2 per calcolare il test esatto di Fisher. Confronta i valori p bilaterale e unilaterali e ottieni l’odds ratio campionario per due gruppi."
+}

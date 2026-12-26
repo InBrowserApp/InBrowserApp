@@ -2223,6 +2223,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fire-calculator",
   },
   {
+    category: "math",
+    name: "फिशर सटीक परीक्षण कैलकुलेटर",
+    slug: "fishers-exact-test-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "FIT से CSV कन्वर्टर",
     slug: "fit-to-csv-converter",
