@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "대출 APR 계산기",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "대출 비교 계산기",
     slug: "loan-comparison-calculator",
   },

@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "贷款 APR 计算器",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "贷款比较计算器",
     slug: "loan-comparison-calculator",
   },

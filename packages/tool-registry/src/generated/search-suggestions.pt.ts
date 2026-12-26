@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de APR com tarifas",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "Comparador de empréstimos",
     slug: "loan-comparison-calculator",
   },

@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "ローンAPR計算機",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "ローン比較計算機",
     slug: "loan-comparison-calculator",
   },

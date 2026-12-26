@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kredi APR Hesaplayıcı",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "Kredi Karşılaştırma Hesaplayıcı",
     slug: "loan-comparison-calculator",
   },

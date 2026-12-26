@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณ APR สินเชื่อ",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณเปรียบเทียบสินเชื่อ",
     slug: "loan-comparison-calculator",
   },

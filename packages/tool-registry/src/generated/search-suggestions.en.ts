@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Loan APR Calculator",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "Loan Comparison Calculator",
     slug: "loan-comparison-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de APR con comisiones",
+  "description": "Estima una tasa anual nominal de préstamo que incluye comisiones iniciales. Compara el tipo indicado con la tasa anual efectiva, la cuota mensual, el importe neto y el coste total."
+}

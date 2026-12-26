@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "ऋण APR कैलकुलेटर",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "ऋण तुलना कैलकुलेटर",
     slug: "loan-comparison-calculator",
   },

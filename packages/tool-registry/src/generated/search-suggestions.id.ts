@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator APR Pinjaman",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Perbandingan Pinjaman",
     slug: "loan-comparison-calculator",
   },

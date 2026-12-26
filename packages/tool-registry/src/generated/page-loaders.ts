@@ -894,6 +894,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "lithophane-maker": () => import("@tool/lithophane-maker/page"),
   "loan-amortization-calculator": () =>
     import("@tool/loan-amortization-calculator/page"),
+  "loan-apr-calculator": () => import("@tool/loan-apr-calculator/page"),
   "loan-comparison-calculator": () =>
     import("@tool/loan-comparison-calculator/page"),
   "loan-interest-rate-calculator": () =>

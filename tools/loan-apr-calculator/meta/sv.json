@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna låneränta med avgifter",
+  "description": "Uppskatta lånets nominella årsränta inklusive startavgifter. Jämför den angivna räntan med effektiv årsränta, månadsbetalning, nettobelopp och total kostnad."
+}
