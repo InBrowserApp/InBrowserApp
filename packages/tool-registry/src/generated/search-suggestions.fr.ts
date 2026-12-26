@@ -6393,6 +6393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "science",
+    name: "Calculateur de VPD",
+    slug: "vpd-calculator",
+  },
+  {
     category: "math",
     name: "Calcul du rapport du tour de taille à la taille",
     slug: "waist-to-height-ratio-calculator",

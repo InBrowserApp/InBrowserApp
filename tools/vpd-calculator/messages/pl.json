@@ -1,0 +1,20 @@
+{
+  "readings": "Pomiary",
+  "air": "Temperatura powietrza",
+  "unit": "Jednostka temperatury",
+  "humidity": "Wilgotność względna",
+  "leaf": "Temperatura liścia (opcjonalnie)",
+  "temperatureError": "Podaj temperaturę od 0 do 60 °C lub od 32 do 140 °F.",
+  "humidityError": "Podaj wartość od 0 do 100 procent.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "result": "VPD powietrza",
+  "actual": "Rzeczywiste ciśnienie pary",
+  "difference": "VPD liścia",
+  "hint": "Dodaj zmierzoną temperaturę liścia, aby porównać VPD liścia i powietrza.",
+  "condensation": "Na liściu może skraplać się wilgoć.",
+  "missing": "Podaj temperaturę powietrza i wilgotność względną, aby obliczyć VPD.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "VPD-kalkylator",
+  "description": "Beräkna ångtrycksunderskott (VPD) i kPa från lufttemperatur och relativ luftfuktighet. Lägg till bladtemperatur i °C eller °F för att jämföra bladets och luftens VPD."
+}

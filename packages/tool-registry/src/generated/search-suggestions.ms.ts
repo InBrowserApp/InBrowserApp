@@ -6393,6 +6393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator VPD Tumbuhan",
+    slug: "vpd-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Nisbah Pinggang kepada Tinggi",
     slug: "waist-to-height-ratio-calculator",

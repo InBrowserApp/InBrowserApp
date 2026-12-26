@@ -6393,6 +6393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณ VPD ความต่างความดันไอ",
+    slug: "vpd-calculator",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณอัตราส่วนรอบเอวต่อส่วนสูง",
     slug: "waist-to-height-ratio-calculator",

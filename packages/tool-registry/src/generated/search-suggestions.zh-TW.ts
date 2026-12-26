@@ -6393,6 +6393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "science",
+    name: "VPD 飽和水氣壓差計算機",
+    slug: "vpd-calculator",
+  },
+  {
     category: "math",
     name: "腰高比計算器",
     slug: "waist-to-height-ratio-calculator",

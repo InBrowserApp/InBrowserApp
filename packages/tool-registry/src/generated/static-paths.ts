@@ -117578,6 +117578,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "vpd-calculator",
+    language: "ar",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "de",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "en",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "es",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "fr",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "he",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "hi",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "id",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "it",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "ja",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "ko",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "ms",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "nl",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "no",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "pl",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "pt",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "ru",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "sv",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "th",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "tr",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "vi",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "vpd-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "waist-to-height-ratio-calculator",
     language: "ar",
   },

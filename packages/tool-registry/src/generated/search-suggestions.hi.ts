@@ -6393,6 +6393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "science",
+    name: "VPD कैलकुलेटर",
+    slug: "vpd-calculator",
+  },
+  {
     category: "math",
     name: "कमर और लंबाई के अनुपात का कैलकुलेटर",
     slug: "waist-to-height-ratio-calculator",

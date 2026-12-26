@@ -1,0 +1,20 @@
+{
+  "readings": "측정값",
+  "air": "기온",
+  "unit": "온도 단위",
+  "humidity": "상대습도",
+  "leaf": "잎 온도 (선택)",
+  "temperatureError": "0~60 °C 또는 32~140 °F의 온도를 입력하세요.",
+  "humidityError": "0~100 사이의 백분율을 입력하세요.",
+  "clear": "지우기",
+  "example": "예시 불러오기",
+  "result": "공기 VPD",
+  "actual": "실제 수증기압",
+  "difference": "잎 VPD",
+  "hint": "측정한 잎 온도를 입력하면 잎과 공기 기준 VPD를 비교할 수 있습니다.",
+  "condensation": "잎에 물이 응결할 수 있습니다.",
+  "missing": "VPD를 계산하려면 기온과 상대습도를 입력하세요.",
+  "copy": "결과 복사",
+  "copied": "복사됨",
+  "failed": "복사 실패"
+}

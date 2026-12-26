@@ -6393,6 +6393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "science",
+    name: "מחשבון גירעון לחץ אדים VPD",
+    slug: "vpd-calculator",
+  },
+  {
     category: "math",
     name: "מחשבון יחס היקף מותניים לגובה",
     slug: "waist-to-height-ratio-calculator",

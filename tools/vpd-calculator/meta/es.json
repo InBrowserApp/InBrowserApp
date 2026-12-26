@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de VPD",
+  "description": "Calcula el déficit de presión de vapor (VPD) en kPa a partir de la temperatura del aire y la humedad relativa. Añade la temperatura de la hoja en °C o °F para comparar ambos valores."
+}
