@@ -1,0 +1,4 @@
+{
+  "name": "Máy tính ANOVA một yếu tố",
+  "description": "So sánh trung bình của các nhóm độc lập bằng ANOVA một yếu tố. Dán các cột để nhận thống kê F, giá trị p, eta bình phương, bảng ANOVA và tóm tắt từng nhóm."
+}

@@ -77742,6 +77742,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "one-way-anova-calculator",
+    language: "ar",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "de",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "en",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "es",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "fr",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "he",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "hi",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "id",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "it",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "ja",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "ko",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "ms",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "nl",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "no",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "pl",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "pt",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "ru",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "sv",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "th",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "tr",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "vi",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "one-way-anova-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "online-alarm-clock",
     language: "ar",
   },

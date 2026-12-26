@@ -1,0 +1,4 @@
+{
+  "name": "Einfaktorielle ANOVA-Rechner",
+  "description": "Vergleichen Sie unabhängige Gruppenmittelwerte mit einer einfaktoriellen ANOVA. Fügen Sie Spalten ein, um F-Wert, p-Wert, Eta-Quadrat, ANOVA-Tabelle und Gruppenzusammenfassungen zu erhalten."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "One-Way ANOVA Calculator",
+  "description": "Compare independent group means with a one-way ANOVA. Paste columns to get the F statistic, p-value, eta squared, ANOVA table and group summaries."
+}

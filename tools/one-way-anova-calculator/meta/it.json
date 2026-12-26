@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore ANOVA a una via",
+  "description": "Confronta le medie di gruppi indipendenti con un’ANOVA a una via. Incolla le colonne per ottenere la statistica F, il valore p, eta quadrato, la tabella ANOVA e i riepiloghi dei gruppi."
+}

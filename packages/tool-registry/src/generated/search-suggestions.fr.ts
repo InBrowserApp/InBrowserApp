@@ -4228,6 +4228,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "one-rep-max-calculator",
   },
   {
+    category: "math",
+    name: "Calculateur ANOVA à un facteur",
+    slug: "one-way-anova-calculator",
+  },
+  {
     category: "time",
     name: "Réveil en ligne",
     slug: "online-alarm-clock",

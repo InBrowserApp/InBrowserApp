@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for enveis ANOVA",
+  "description": "Sammenlign gjennomsnitt i uavhengige grupper med en enveis ANOVA. Lim inn kolonner for å få F-statistikk, p-verdi, eta-kvadrat, ANOVA-tabell og gruppesammendrag."
+}

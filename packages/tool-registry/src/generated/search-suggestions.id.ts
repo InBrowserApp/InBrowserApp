@@ -4228,6 +4228,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "one-rep-max-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator ANOVA Satu Arah",
+    slug: "one-way-anova-calculator",
+  },
+  {
     category: "time",
     name: "Jam Alarm Online",
     slug: "online-alarm-clock",
