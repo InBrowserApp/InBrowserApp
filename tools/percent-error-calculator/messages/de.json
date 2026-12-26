@@ -1,0 +1,17 @@
+{
+  "reference": "Referenzwert",
+  "measured": "Messwerte",
+  "hint": "Gib pro Zeile einen Messwert in derselben Einheit wie den Referenzwert ein.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "absolute": "Absoluter Fehler",
+  "relative": "Relativer Fehler",
+  "percent": "Prozentualer Fehler",
+  "invalid": "Gib als Referenzwert eine Zahl ein.",
+  "line": "Prüfe Zeile {line}. Gib eine einzelne Zahl ohne Einheit ein.",
+  "zero": "Bei einem Referenzwert von null ist nur der absolute Fehler definiert.",
+  "limit": "Gib höchstens 1.000 Messwerte ein.",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

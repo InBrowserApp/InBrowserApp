@@ -1,0 +1,4 @@
+{
+  "name": "Prozentualen Fehler berechnen",
+  "description": "Vergleiche einen Messwert oder eine ganze Messreihe mit einem Referenzwert. Berechne den absoluten, relativen und prozentualen Fehler je Messung und kopiere die Ergebnisse."
+}

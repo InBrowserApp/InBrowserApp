@@ -1,0 +1,17 @@
+{
+  "reference": "Valor de referência",
+  "measured": "Valores medidos",
+  "hint": "Digite um valor por linha na mesma unidade do valor de referência.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "absolute": "Erro absoluto",
+  "relative": "Erro relativo",
+  "percent": "Erro percentual",
+  "invalid": "Digite um número como valor de referência.",
+  "line": "Confira a linha {line}. Digite apenas um número, sem a unidade.",
+  "zero": "Quando o valor de referência é zero, só é possível calcular o erro absoluto.",
+  "limit": "Digite no máximo 1.000 medições.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "copyFailed": "Não foi possível copiar"
+}

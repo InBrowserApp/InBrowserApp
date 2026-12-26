@@ -4133,6 +4133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "science",
+    name: "Procentuele afwijking berekenen",
+    slug: "percent-error-calculator",
+  },
+  {
     category: "math",
     name: "Procenten berekenen",
     slug: "percentage-calculator",

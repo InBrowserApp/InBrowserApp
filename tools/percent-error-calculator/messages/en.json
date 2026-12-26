@@ -1,0 +1,17 @@
+{
+  "reference": "Reference value",
+  "measured": "Measured values",
+  "hint": "Enter one value per line in the same unit as the reference.",
+  "example": "Load example",
+  "clear": "Clear",
+  "absolute": "Absolute error",
+  "relative": "Relative error",
+  "percent": "Percent error",
+  "invalid": "Enter a number for the reference value.",
+  "line": "Check line {line}. Enter one number without units.",
+  "zero": "With a reference of zero, only absolute error is defined.",
+  "limit": "Enter up to 1,000 measurements.",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "copyFailed": "Copy failed"
+}

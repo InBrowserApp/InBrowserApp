@@ -4133,6 +4133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "science",
+    name: "Yüzde Hata Hesaplama",
+    slug: "percent-error-calculator",
+  },
+  {
     category: "math",
     name: "Yüzde Hesaplayıcı",
     slug: "percentage-calculator",

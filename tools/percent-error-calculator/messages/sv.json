@@ -1,0 +1,17 @@
+{
+  "reference": "Referensvärde",
+  "measured": "Mätvärden",
+  "hint": "Ange ett värde per rad i samma enhet som referensvärdet.",
+  "example": "Visa exempel",
+  "clear": "Rensa",
+  "absolute": "Absolut fel",
+  "relative": "Relativt fel",
+  "percent": "Procentuellt fel",
+  "invalid": "Ange ett tal som referensvärde.",
+  "line": "Kontrollera rad {line}. Ange ett tal utan enhet.",
+  "zero": "När referensvärdet är noll är bara det absoluta felet definierat.",
+  "limit": "Du kan ange högst 1 000 mätvärden.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera"
+}

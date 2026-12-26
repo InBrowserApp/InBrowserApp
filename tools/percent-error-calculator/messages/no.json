@@ -1,0 +1,17 @@
+{
+  "reference": "Referanseverdi",
+  "measured": "Måleverdier",
+  "hint": "Skriv én verdi per linje i samme enhet som referanseverdien.",
+  "example": "Vis eksempel",
+  "clear": "Tøm",
+  "absolute": "Absolutt feil",
+  "relative": "Relativ feil",
+  "percent": "Prosentvis feil",
+  "invalid": "Skriv inn et tall som referanseverdi.",
+  "line": "Sjekk linje {line}. Skriv ett tall uten enhet.",
+  "zero": "Når referanseverdien er null, er bare den absolutte feilen definert.",
+  "limit": "Du kan legge inn opptil 1 000 målinger.",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere"
+}

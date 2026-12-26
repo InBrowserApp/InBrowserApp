@@ -1,0 +1,17 @@
+{
+  "reference": "Nilai rujukan",
+  "measured": "Bacaan",
+  "hint": "Masukkan satu bacaan bagi setiap baris dalam unit yang sama dengan nilai rujukan.",
+  "example": "Muat contoh",
+  "clear": "Kosongkan",
+  "absolute": "Ralat mutlak",
+  "relative": "Ralat relatif",
+  "percent": "Peratus ralat",
+  "invalid": "Masukkan nombor sebagai nilai rujukan.",
+  "line": "Semak baris {line}. Masukkan satu nombor tanpa unit.",
+  "zero": "Jika nilai rujukan sifar, hanya ralat mutlak boleh dikira.",
+  "limit": "Masukkan sehingga 1,000 bacaan.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin"
+}

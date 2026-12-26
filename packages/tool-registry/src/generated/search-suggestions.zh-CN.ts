@@ -4133,6 +4133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "science",
+    name: "百分比误差计算器",
+    slug: "percent-error-calculator",
+  },
+  {
     category: "math",
     name: "百分比计算器",
     slug: "percentage-calculator",

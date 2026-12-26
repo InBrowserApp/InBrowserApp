@@ -1,0 +1,78 @@
+import { cleanup, fireEvent, render, screen } from "@testing-library/react"
+import { afterEach, expect, test, vi } from "vitest"
+import Calculator from "./client"
+import { calculate, formatter } from "./core/errors"
+import m from "./messages/en.json"
+
+afterEach(() => {
+  cleanup()
+  vi.unstubAllGlobals()
+})
+
+test.each([
+  ["de", "−0,3", "−0,1", "0,2", "66,6666666666667 %"],
+  ["en", "1e-300", "2e-300", "1e-300", "100%"],
+  ["en", "1e-300", "1e308", "1e+308", "1e+610%"],
+  [
+    "en",
+    "9007199254740992",
+    "9007199254740992.01",
+    "0.01",
+    "1.11022302462516e-16%",
+  ],
+])(
+  "compares readings against the magnitude of %s %s",
+  (lang, ref, value, absolute, percent) => {
+    const result = calculate(ref, value, lang)
+    if (result.kind !== "valid") throw new Error(result.kind)
+    const row = result.rows[0]!
+    const format = formatter(lang)
+    expect(format(row.absolute)).toBe(absolute)
+    expect(format(row.relative, true)).toBe(percent)
+  }
+)
+
+test("preserves trial order and copies the comparison as spreadsheet cells", async () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Calculator lang="en" messages={m} />)
+  expect(screen.getByText("2%")).toBeTruthy()
+  fireEvent.click(screen.getByText(m.clear))
+  expect(document.activeElement).toBe(screen.getByLabelText(m.reference))
+  expect(screen.getByRole("button", { name: m.copy })).toHaveProperty(
+    "disabled",
+    true
+  )
+  fireEvent.click(screen.getByText(m.example))
+  expect(screen.getAllByText("2%")).toHaveLength(2)
+  fireEvent.click(screen.getByText(m.copy))
+  await screen.findByText(m.copied)
+  expect(writeText.mock.calls[0]![0].split("\n").slice(1)).toEqual([
+    "100\t98\t2\t0.02\t2%",
+    "100\t100\t0\t0\t0%",
+    "100\t102\t2\t0.02\t2%",
+  ])
+})
+
+test("keeps absolute error at zero reference and removes stale results on errors", () => {
+  render(<Calculator lang="en" messages={m} />)
+  const edit = (label: string, value: string) =>
+    fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  edit(m.reference, "0")
+  expect(screen.getByText(m.zero)).toBeTruthy()
+  expect(screen.getByText("98", { selector: "dd bdi" })).toBeTruthy()
+  expect(screen.queryByText("2%")).toBeNull()
+  edit(m.reference, "1x")
+  expect(screen.getByText(m.invalid)).toBeTruthy()
+  edit(m.reference, "3")
+  edit(m.measured, "2\n\n1 cm")
+  expect(screen.getByText(m.line.replace("{line}", "3"))).toBeTruthy()
+  expect(screen.getByRole("button", { name: m.copy })).toHaveProperty(
+    "disabled",
+    true
+  )
+  edit(m.measured, "3\n".repeat(1001))
+  expect(screen.getByText(m.limit)).toBeTruthy()
+  edit(m.measured, "3")
+  expect(screen.getByText("0%")).toBeTruthy()
+})

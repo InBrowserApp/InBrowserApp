@@ -4133,6 +4133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "science",
+    name: "Kalkulator Persentase Galat",
+    slug: "percent-error-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Persen",
     slug: "percentage-calculator",

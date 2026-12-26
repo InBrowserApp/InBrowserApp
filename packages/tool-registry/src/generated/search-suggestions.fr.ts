@@ -4133,6 +4133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "science",
+    name: "Calculateur de pourcentage d’erreur",
+    slug: "percent-error-calculator",
+  },
+  {
     category: "math",
     name: "Calculateur de pourcentage",
     slug: "percentage-calculator",

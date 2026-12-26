@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de pourcentage d’erreur",
+  "description": "Comparez une mesure ou une colonne de mesures à une valeur de référence. Calculez l’erreur absolue, relative et en pourcentage pour chaque mesure et copiez les résultats."
+}

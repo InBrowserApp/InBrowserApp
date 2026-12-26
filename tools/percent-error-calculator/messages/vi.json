@@ -1,0 +1,17 @@
+{
+  "reference": "Giá trị tham chiếu",
+  "measured": "Giá trị đo được",
+  "hint": "Nhập mỗi dòng một giá trị, dùng cùng đơn vị với giá trị tham chiếu.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "absolute": "Sai số tuyệt đối",
+  "relative": "Sai số tương đối",
+  "percent": "Sai số phần trăm",
+  "invalid": "Hãy nhập một số làm giá trị tham chiếu.",
+  "line": "Kiểm tra dòng {line}. Chỉ nhập một số, không kèm đơn vị.",
+  "zero": "Khi giá trị tham chiếu bằng 0, chỉ tính được sai số tuyệt đối.",
+  "limit": "Nhập tối đa 1.000 giá trị đo.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không sao chép được"
+}

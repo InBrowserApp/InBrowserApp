@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de erro percentual",
+  "description": "Compare uma medição ou uma coluna de valores com uma referência. Calcule o erro absoluto, relativo e percentual de cada medição e copie os resultados."
+}

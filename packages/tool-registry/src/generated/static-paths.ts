@@ -75994,6 +75994,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "percent-error-calculator",
+    language: "ar",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "de",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "en",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "es",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "fr",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "he",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "hi",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "id",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "it",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "ja",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "ko",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "ms",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "nl",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "no",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "pl",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "pt",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "ru",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "sv",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "th",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "tr",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "vi",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "percent-error-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "percentage-calculator",
     language: "ar",
   },

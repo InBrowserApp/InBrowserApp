@@ -1,0 +1,17 @@
+{
+  "reference": "Wartość odniesienia",
+  "measured": "Wartości zmierzone",
+  "hint": "Wpisz po jednej wartości w wierszu, w tej samej jednostce co wartość odniesienia.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "absolute": "Błąd bezwzględny",
+  "relative": "Błąd względny",
+  "percent": "Błąd procentowy",
+  "invalid": "Podaj wartość odniesienia w postaci liczby.",
+  "line": "Sprawdź wiersz {line}. Wpisz jedną liczbę bez jednostki.",
+  "zero": "Gdy wartość odniesienia wynosi zero, można obliczyć tylko błąd bezwzględny.",
+  "limit": "Możesz podać maksymalnie 1000 pomiarów.",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować"
+}

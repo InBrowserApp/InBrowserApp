@@ -1,0 +1,4 @@
+{
+  "name": "Yüzde Hata Hesaplama",
+  "description": "Bir veya birden çok ölçümü referans değerle karşılaştırın. Her ölçüm için mutlak hatayı, bağıl hatayı ve yüzde hatayı hesaplayıp sonuçları kopyalayın."
+}

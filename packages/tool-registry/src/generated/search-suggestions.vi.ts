@@ -4133,6 +4133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "science",
+    name: "Máy tính sai số phần trăm",
+    slug: "percent-error-calculator",
+  },
+  {
     category: "math",
     name: "Tính phần trăm",
     slug: "percentage-calculator",
