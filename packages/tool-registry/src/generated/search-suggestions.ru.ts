@@ -823,6 +823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cash-counter",
   },
   {
+    category: "finance",
+    name: "Калькулятор runway и burn rate для стартапа",
+    slug: "cash-runway-calculator",
+  },
+  {
     category: "ebook",
     name: "Читалка комиксов CB7",
     slug: "cb7-reader",

@@ -1,0 +1,23 @@
+{
+  "cash": "Kullanılabilir nakit",
+  "inflow": "Aylık nakit girişi",
+  "spend": "Aylık nakit çıkışı",
+  "target": "Hedef süre (ay)",
+  "hint": "Tüm tutarları aynı para biriminde, binlik ayırıcı kullanmadan girin. Nakit girişi yoksa 0 yazın.",
+  "moneyError": "Sıfır veya pozitif bir tutar girin. Virgülden önce en fazla 12, sonra en fazla 2 basamak kullanın.",
+  "targetError": "Ay sayısını 1 ile 1200 arasında bir tam sayı olarak girin.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "runway": "Nakit ömrü (ay)",
+  "prompt": "Nakdinizin kaç ay yeteceğini görmek için kullanılabilir nakdi, aylık nakit girişini ve çıkışını girin.",
+  "steady": "Nakit bakiyesi sabit kalıyor",
+  "growing": "Nakit bakiyesi artıyor",
+  "burn": "Aylık net nakit yakma hızı",
+  "surplus": "Aylık nakit fazlası",
+  "limit": "Aylık harcama sınırı",
+  "cut": "Aylık harcamada gereken kesinti",
+  "room": "Aylık ek harcama payı",
+  "copy": "Özeti kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

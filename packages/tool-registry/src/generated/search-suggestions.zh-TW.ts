@@ -823,6 +823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cash-counter",
   },
   {
+    category: "finance",
+    name: "現金續航力與燒錢率計算機",
+    slug: "cash-runway-calculator",
+  },
+  {
     category: "ebook",
     name: "CB7 漫畫閱讀器",
     slug: "cb7-reader",

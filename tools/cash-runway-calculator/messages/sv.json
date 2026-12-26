@@ -1,0 +1,23 @@
+{
+  "cash": "Tillgängliga likvida medel",
+  "inflow": "Inbetalningar per månad",
+  "spend": "Utbetalningar per månad",
+  "target": "Önskad runway (månader)",
+  "hint": "Använd en och samma valuta utan tusentalsavgränsare. Ange 0 om du saknar inbetalningar.",
+  "moneyError": "Ange ett belopp på minst 0 med högst 12 siffror före och 2 efter decimaltecknet.",
+  "targetError": "Ange ett helt antal månader från 1 till 1200.",
+  "example": "Använd exempel",
+  "clear": "Rensa",
+  "runway": "Runway (månader)",
+  "prompt": "Ange likvida medel, inbetalningar och utbetalningar för att se hur länge pengarna räcker.",
+  "steady": "Kassan är oförändrad",
+  "growing": "Kassan växer",
+  "burn": "Nettoförbrukning per månad",
+  "surplus": "Överskott per månad",
+  "limit": "Utgiftstak per månad",
+  "cut": "Besparing som krävs per månad",
+  "room": "Extra utrymme per månad",
+  "copy": "Kopiera sammanfattning",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

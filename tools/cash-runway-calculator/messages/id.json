@@ -1,0 +1,23 @@
+{
+  "cash": "Kas tersedia",
+  "inflow": "Penerimaan kas per bulan",
+  "spend": "Pengeluaran kas per bulan",
+  "target": "Target runway (bulan)",
+  "hint": "Gunakan satu mata uang tanpa pemisah ribuan. Masukkan 0 jika tidak ada penerimaan.",
+  "moneyError": "Masukkan nilai nol atau lebih, maksimal 12 digit sebelum koma dan 2 digit setelahnya.",
+  "targetError": "Masukkan jumlah bulan berupa bilangan bulat dari 1 hingga 1200.",
+  "example": "Gunakan contoh",
+  "clear": "Kosongkan",
+  "runway": "Cash runway (bulan)",
+  "prompt": "Masukkan kas tersedia, penerimaan, dan pengeluaran bulanan untuk melihat berapa lama kas akan bertahan.",
+  "steady": "Saldo kas tetap",
+  "growing": "Saldo kas bertambah",
+  "burn": "Net burn per bulan",
+  "surplus": "Surplus kas bulanan",
+  "limit": "Batas pengeluaran bulanan",
+  "cut": "Pengeluaran yang perlu dipangkas per bulan",
+  "room": "Sisa anggaran per bulan",
+  "copy": "Salin ringkasan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

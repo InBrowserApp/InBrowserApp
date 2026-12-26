@@ -823,6 +823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cash-counter",
   },
   {
+    category: "finance",
+    name: "מחשבון Runway וקצב שריפת מזומנים",
+    slug: "cash-runway-calculator",
+  },
+  {
     category: "ebook",
     name: "קורא קומיקס CB7",
     slug: "cb7-reader",

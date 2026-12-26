@@ -823,6 +823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cash-counter",
   },
   {
+    category: "finance",
+    name: "Nakit Yakma Hızı ve Nakit Ömrü Hesaplama",
+    slug: "cash-runway-calculator",
+  },
+  {
     category: "ebook",
     name: "CB7 Çizgi Roman Okuyucu",
     slug: "cb7-reader",
