@@ -1,6 +1,6 @@
 ## Membuat plot serak daripada Excel atau CSV
 
-Salin dua lajur daripada hamparan, X dahulu kemudian Y. Setiap baris mewakili satu titik. Kekalkan nama lajur pada baris pertama sebagai label paksi dan sertakan unit jika perlu. Jika baris pertama mengandungi ukuran, matikan pilihan **Baris pertama mengandungi nama lajur**. Gunakan tab atau koma bernoktah untuk memisahkan lajur jika nombor menggunakan koma perpuluhan.
+Salin dua lajur daripada hamparan, X dahulu kemudian Y. Setiap baris mewakili satu titik. Kekalkan nama lajur pada baris pertama sebagai label paksi dan sertakan unit jika perlu. Jika baris pertama mengandungi ukuran, matikan pilihan **Baris pertama mengandungi nama lajur**. Gunakan titik perpuluhan seperti dalam `1.5` dan jangan gunakan pemisah ribu.
 
 Masukkan `Jarak (km),Masa (min)` diikuti `1,6`, `2,8` dan `5,15` pada baris berasingan. Titik terakhir mewakili perjalanan sejauh 5 km dalam 15 minit. Jarak mendatar dari titik kedua ke titik ketiga ialah tiga kali jarak antara dua titik pertama.
 

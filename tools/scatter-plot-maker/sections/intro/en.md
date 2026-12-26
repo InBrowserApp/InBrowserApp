@@ -1,6 +1,6 @@
 ## Make a scatter plot from Excel or CSV
 
-Copy two columns from a spreadsheet, with X first and Y second. Each row gives one point. Keep the first row of names to label the axes, including units if needed. If the first row already contains measurements, turn off **First row contains column names**. Use tabs or semicolons between columns when numbers contain decimal commas.
+Copy two columns from a spreadsheet, with X first and Y second. Each row gives one point. Keep the first row of names to label the axes, including units if needed. If the first row already contains measurements, turn off **First row contains column names**. Use a decimal point, as in `1.5`, and omit thousands separators.
 
 For example, enter `Distance (km),Time (min)` followed by `1,6`, `2,8` and `5,15` on separate lines. The last point represents 5 km in 15 minutes. Its horizontal distance from the second point is three times the gap between the first two points.
 
