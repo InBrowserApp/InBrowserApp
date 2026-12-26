@@ -34,9 +34,27 @@ test("keeps distinct choices even if joined text collides and protects spreadshe
     "A",
     "B",
   ])
-  expect(csv).toBe(
-    'A,B\r\n"\'=1+1","a,""b"""\r\n"\'+2","a,""b"""\r\n"\'-3","a,""b"""\r\n"\'@x","a,""b"""\r\n'
+  expect(csv.split("\r\n")).toEqual([
+    "A,B",
+    ...["=1+1", "+2", "-3", "@x"].map((item) => `'${item},"a,""b"""`),
+    "",
+  ])
+})
+
+test("protects alternate spreadsheet delimiters and hidden formula prefixes only in CSV", () => {
+  const value = "test;=1+1\t \u200b＠x"
+  const result = combine([value, "\u200b＝1"], "|")!
+  expect(result.output!.csv(["A", "B"])).toBe(
+    "A,B\r\ntest;'=1+1\t' \u200b＠x,'\u200b＝1\r\n"
   )
+  expect(result.output!.text()).toBe(value + "|\u200b＝1")
+})
+
+test("clips only the preview without splitting emoji", () => {
+  const value = "x".repeat(255) + "🍊" + "y".repeat(39000)
+  const result = combine([value, lines(100)], "")!
+  expect(result.preview.split("\n")[0]).toBe("x".repeat(255) + "…0")
+  expect(result.output!.text().endsWith(value + "99")).toBe(true)
 })
 
 test("bounds preview separately from complete exports, including counts beyond safe integers", () => {

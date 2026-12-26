@@ -21,7 +21,7 @@ export default function ListCombinationGenerator({
   lang: string
 }) {
   const id = useId()
-  const next = useRef(2)
+  const next = useRef(sample.length)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [lists, setLists] = useState(sample.map((text, id) => ({ text, id })))
