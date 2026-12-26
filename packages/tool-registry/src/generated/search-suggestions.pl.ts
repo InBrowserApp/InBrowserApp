@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kubernetes-yaml-validator",
   },
   {
+    category: "finance",
+    name: "Kalkulator kosztów importu",
+    slug: "landed-cost-calculator",
+  },
+  {
     category: "geo",
     name: "Redukcja chmur punktów LAS i LAZ",
     slug: "las-laz-point-cloud-thinner",

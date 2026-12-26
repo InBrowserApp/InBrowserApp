@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de coste en destino",
+  "description": "Calcula el coste en destino del envío y de cada unidad vendible. Incluye transporte, seguro, aranceles y pérdidas por artículos dañados o faltantes."
+}

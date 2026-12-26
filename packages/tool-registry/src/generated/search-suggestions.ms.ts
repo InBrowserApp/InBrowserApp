@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kubernetes-yaml-validator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Kos Barang ke Gudang",
+    slug: "landed-cost-calculator",
+  },
+  {
     category: "geo",
     name: "Penipis Awan Titik LAS dan LAZ",
     slug: "las-laz-point-cloud-thinner",

@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kubernetes-yaml-validator",
   },
   {
+    category: "finance",
+    name: "Tính giá vốn hàng nhập kho",
+    slug: "landed-cost-calculator",
+  },
+  {
     category: "geo",
     name: "Công cụ giảm mật độ đám mây điểm LAS và LAZ",
     slug: "las-laz-point-cloud-thinner",

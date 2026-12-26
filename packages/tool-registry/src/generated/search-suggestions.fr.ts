@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kubernetes-yaml-validator",
   },
   {
+    category: "finance",
+    name: "Calcul du coût de revient à destination",
+    slug: "landed-cost-calculator",
+  },
+  {
     category: "geo",
     name: "Sous-échantillonnage de nuages de points LAS et LAZ",
     slug: "las-laz-point-cloud-thinner",

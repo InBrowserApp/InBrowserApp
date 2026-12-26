@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna inköpskostnad per vara",
+  "description": "Beräkna den totala kostnaden fram till lagret och per säljbar enhet. Ta med frakt, försäkring, tull och förluster på grund av skadade eller saknade varor."
+}

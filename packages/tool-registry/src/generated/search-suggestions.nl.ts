@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kubernetes-yaml-validator",
   },
   {
+    category: "finance",
+    name: "Kostprijs per stuk berekenen",
+    slug: "landed-cost-calculator",
+  },
+  {
     category: "geo",
     name: "LAS- en LAZ-puntenwolken uitdunnen",
     slug: "las-laz-point-cloud-thinner",

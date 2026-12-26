@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kubernetes-yaml-validator",
   },
   {
+    category: "finance",
+    name: "คำนวณต้นทุนสินค้าถึงคลัง",
+    slug: "landed-cost-calculator",
+  },
+  {
     category: "geo",
     name: "เครื่องมือลดจำนวนจุดพอยต์คลาวด์ LAS และ LAZ",
     slug: "las-laz-point-cloud-thinner",

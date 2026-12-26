@@ -711,6 +711,7 @@
     "@tool/kra-viewer": "workspace:*",
     "@tool/ksuid-generator": "workspace:*",
     "@tool/kubernetes-yaml-validator": "workspace:*",
+    "@tool/landed-cost-calculator": "workspace:*",
     "@tool/las-laz-point-cloud-thinner": "workspace:*",
     "@tool/las-laz-viewer": "workspace:*",
     "@tool/laser-cut-file-checker": "workspace:*",

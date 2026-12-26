@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator kosztów importu",
+  "description": "Oblicz koszt zakupu z dostawą do magazynu dla całej partii i jednej sztuki. Uwzględnij transport, ubezpieczenie, cło i straty w transporcie."
+}

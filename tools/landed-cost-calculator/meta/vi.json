@@ -1,0 +1,4 @@
+{
+  "name": "Tính giá vốn hàng nhập kho",
+  "description": "Tính tổng chi phí đưa hàng về kho và giá vốn mỗi sản phẩm bán được. Cộng cước vận chuyển, bảo hiểm, thuế nhập khẩu và tính cả hàng hỏng hoặc thất lạc."
+}
