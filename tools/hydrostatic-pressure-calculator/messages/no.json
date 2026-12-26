@@ -1,0 +1,20 @@
+{
+  "known": "Kjent størrelse",
+  "depth": "Vertikal dybde",
+  "gauge": "Overtrykk",
+  "absolute": "Absolutt trykk",
+  "unit": "Inndataenhet",
+  "density": "Væskens tetthet",
+  "fresh": "Ferskvann",
+  "sea": "Sjøvann",
+  "air": "Atmosfæretrykk",
+  "hint": "Bruk den vertikale avstanden under den frie overflaten. Væsken må være i ro og åpen mot atmosfæren.",
+  "note": "Atmosfæretrykket påvirker bare det absolutte trykket.",
+  "reset": "Tilbakestill",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "empty": "Fyll inn målingene for å se resultatene.",
+  "positive": "Skriv inn et positivt desimaltall med opptil 16 tegn.",
+  "nonnegative": "Skriv inn null eller et positivt desimaltall med opptil 16 tegn."
+}

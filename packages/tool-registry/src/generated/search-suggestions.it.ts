@@ -2863,6 +2863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hwp-viewer",
   },
   {
+    category: "science",
+    name: "Calcolatore della pressione idrostatica",
+    slug: "hydrostatic-pressure-calculator",
+  },
+  {
     category: "finance",
     name: "Validatore IBAN",
     slug: "iban-validator",

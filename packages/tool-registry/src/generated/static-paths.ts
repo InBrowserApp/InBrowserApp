@@ -52626,6 +52626,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "hydrostatic-pressure-calculator",
+    language: "ar",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "de",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "en",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "es",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "fr",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "he",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "hi",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "id",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "it",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "ja",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "ko",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "ms",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "nl",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "no",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "pl",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "pt",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "ru",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "sv",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "th",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "tr",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "vi",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "hydrostatic-pressure-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "iban-validator",
     language: "ar",
   },

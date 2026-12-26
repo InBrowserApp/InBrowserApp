@@ -2863,6 +2863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hwp-viewer",
   },
   {
+    category: "science",
+    name: "حاسبة الضغط الهيدروستاتيكي",
+    slug: "hydrostatic-pressure-calculator",
+  },
+  {
     category: "finance",
     name: "مدقق IBAN",
     slug: "iban-validator",

@@ -76914,6 +76914,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "hydrostatic-pressure-calculator",
+    category: "science",
+    icon: "gauge",
+    tags: [
+      "hydrostatic pressure",
+      "water pressure",
+      "pressure at depth",
+      "pressure head",
+      "water column",
+      "liquid level",
+      "gauge pressure",
+      "absolute pressure",
+      "psi",
+      "bar",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الضغط الهيدروستاتيكي",
+        description:
+          "احسب ضغط الماء عند عمق معين أو استخرج مستوى السائل من قراءة الضغط المقاس. قارن الضغط المقاس والمطلق بوحدات kPa وbar وpsi للماء أو لسائل آخر.",
+      },
+      de: {
+        name: "Rechner für hydrostatischen Druck",
+        description:
+          "Berechnen Sie den Wasserdruck in einer Tiefe oder den Flüssigkeitsstand aus einem Überdruckmesswert. Vergleichen Sie Überdruck und Absolutdruck in kPa, bar und psi für Wasser oder andere Flüssigkeiten.",
+      },
+      en: {
+        name: "Hydrostatic Pressure Calculator",
+        description:
+          "Calculate water pressure at depth or find the liquid level from a gauge reading. Compare gauge and absolute pressure in kPa, bar and psi for water or another liquid.",
+      },
+      es: {
+        name: "Calculadora de presión hidrostática",
+        description:
+          "Calcula la presión del agua a una profundidad o el nivel de líquido a partir de una lectura manométrica. Compara la presión manométrica y absoluta en kPa, bar y psi para agua u otro líquido.",
+      },
+      fr: {
+        name: "Calculateur de pression hydrostatique",
+        description:
+          "Calculez la pression de l’eau en profondeur ou le niveau d’un liquide à partir d’une pression manométrique. Comparez les pressions manométrique et absolue en kPa, bar et psi pour l’eau ou un autre liquide.",
+      },
+      he: {
+        name: "מחשבון לחץ הידרוסטטי",
+        description:
+          "חשבו את לחץ המים בעומק נתון או את גובה הנוזל לפי קריאת לחץ יחסי. השוו לחץ יחסי ומוחלט ביחידות kPa, bar ו־psi עבור מים או נוזל אחר.",
+      },
+      hi: {
+        name: "द्रवस्थैतिक दबाव कैलकुलेटर",
+        description:
+          "गहराई पर पानी का दबाव निकालें या गेज दबाव की रीडिंग से द्रव का स्तर जानें। पानी या अन्य द्रव के गेज और निरपेक्ष दबाव की तुलना kPa, bar और psi में करें।",
+      },
+      id: {
+        name: "Kalkulator Tekanan Hidrostatis",
+        description:
+          "Hitung tekanan air pada kedalaman tertentu atau cari tinggi cairan dari pembacaan tekanan ukur. Bandingkan tekanan ukur dan absolut dalam kPa, bar, dan psi untuk air atau cairan lain.",
+      },
+      it: {
+        name: "Calcolatore della pressione idrostatica",
+        description:
+          "Calcola la pressione dell’acqua a una profondità o il livello del liquido da una lettura manometrica. Confronta pressione manometrica e assoluta in kPa, bar e psi per acqua o altri liquidi.",
+      },
+      ja: {
+        name: "静水圧計算機",
+        description:
+          "水深から圧力を計算し、ゲージ圧の測定値から液位を求めます。水や他の液体のゲージ圧と絶対圧を kPa、bar、psi で比較できます。",
+      },
+      ko: {
+        name: "정수압 계산기",
+        description:
+          "수심에서의 압력을 계산하거나 게이지 압력 측정값으로 액위를 구합니다. 물이나 다른 액체의 게이지 압력과 절대 압력을 kPa, bar, psi로 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Tekanan Hidrostatik",
+        description:
+          "Kira tekanan air pada kedalaman tertentu atau cari aras cecair daripada bacaan tekanan tolok. Bandingkan tekanan tolok dan mutlak dalam kPa, bar dan psi untuk air atau cecair lain.",
+      },
+      nl: {
+        name: "Hydrostatische druk berekenen",
+        description:
+          "Bereken de waterdruk op een bepaalde diepte of het vloeistofniveau uit een overdrukmeting. Vergelijk overdruk en absolute druk in kPa, bar en psi voor water of een andere vloeistof.",
+      },
+      no: {
+        name: "Kalkulator for hydrostatisk trykk",
+        description:
+          "Beregn vanntrykk ved en dybde eller væskenivå fra en overtrykksmåling. Sammenlign overtrykk og absolutt trykk i kPa, bar og psi for vann eller en annen væske.",
+      },
+      pl: {
+        name: "Kalkulator ciśnienia hydrostatycznego",
+        description:
+          "Oblicz ciśnienie wody na danej głębokości lub poziom cieczy na podstawie ciśnienia manometrycznego. Porównaj ciśnienie manometryczne i bezwzględne w kPa, bar i psi dla wody lub innej cieczy.",
+      },
+      pt: {
+        name: "Calculadora de pressão hidrostática",
+        description:
+          "Calcule a pressão da água a uma profundidade ou o nível do líquido a partir de uma leitura manométrica. Compare as pressões manométrica e absoluta em kPa, bar e psi para água ou outro líquido.",
+      },
+      ru: {
+        name: "Калькулятор гидростатического давления",
+        description:
+          "Рассчитайте давление воды на глубине или уровень жидкости по показанию избыточного давления. Сравните избыточное и абсолютное давление в кПа, бар и psi для воды или другой жидкости.",
+      },
+      sv: {
+        name: "Beräkna hydrostatiskt tryck",
+        description:
+          "Beräkna vattentrycket på ett djup eller vätskenivån utifrån ett övertryck. Jämför övertryck och absoluttryck i kPa, bar och psi för vatten eller en annan vätska.",
+      },
+      th: {
+        name: "เครื่องคำนวณความดันสถิตของของเหลว",
+        description:
+          "คำนวณความดันน้ำที่ระดับความลึกหรือหาระดับของเหลวจากค่าความดันเกจ เปรียบเทียบความดันเกจและความดันสัมบูรณ์ของน้ำหรือของเหลวอื่นในหน่วย kPa, bar และ psi",
+      },
+      tr: {
+        name: "Hidrostatik Basınç Hesaplayıcı",
+        description:
+          "Derinlikteki su basıncını veya manometre basıncından sıvı seviyesini hesaplayın. Su veya başka bir sıvı için manometre ve mutlak basıncı kPa, bar ve psi cinsinden karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính áp suất thủy tĩnh",
+        description:
+          "Tính áp suất nước theo độ sâu hoặc tìm mức chất lỏng từ số đo áp suất dư. So sánh áp suất dư và áp suất tuyệt đối của nước hoặc chất lỏng khác theo kPa, bar và psi.",
+      },
+      "zh-CN": {
+        name: "静水压力计算器",
+        description:
+          "计算水深处的压力，或根据表压读数求液位。比较水或其他液体的表压和绝对压力，单位支持 kPa、bar 和 psi。",
+      },
+      "zh-TW": {
+        name: "靜水壓力計算器",
+        description:
+          "計算水深處的壓力，或根據表壓讀數求液位。比較水或其他液體的表壓與絕對壓力，支援 kPa、bar 和 psi。",
+      },
+    },
+    relatedTools: [
+      "tank-volume-calculator",
+      "pipe-flow-rate-calculator",
+      "water-boiling-point-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "iban-validator",
     category: "finance",
     icon: "file-text",
@@ -263241,6 +263381,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "hwp-text-extractor",
       "hwp-to-image-converter",
       "hwp-to-pdf-converter",
+    ],
+  },
+  "hydrostatic-pressure-calculator": {
+    slug: "hydrostatic-pressure-calculator",
+    category: "science",
+    icon: "gauge",
+    tags: [
+      "hydrostatic pressure",
+      "water pressure",
+      "pressure at depth",
+      "pressure head",
+      "water column",
+      "liquid level",
+      "gauge pressure",
+      "absolute pressure",
+      "psi",
+      "bar",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الضغط الهيدروستاتيكي",
+        description:
+          "احسب ضغط الماء عند عمق معين أو استخرج مستوى السائل من قراءة الضغط المقاس. قارن الضغط المقاس والمطلق بوحدات kPa وbar وpsi للماء أو لسائل آخر.",
+      },
+      de: {
+        name: "Rechner für hydrostatischen Druck",
+        description:
+          "Berechnen Sie den Wasserdruck in einer Tiefe oder den Flüssigkeitsstand aus einem Überdruckmesswert. Vergleichen Sie Überdruck und Absolutdruck in kPa, bar und psi für Wasser oder andere Flüssigkeiten.",
+      },
+      en: {
+        name: "Hydrostatic Pressure Calculator",
+        description:
+          "Calculate water pressure at depth or find the liquid level from a gauge reading. Compare gauge and absolute pressure in kPa, bar and psi for water or another liquid.",
+      },
+      es: {
+        name: "Calculadora de presión hidrostática",
+        description:
+          "Calcula la presión del agua a una profundidad o el nivel de líquido a partir de una lectura manométrica. Compara la presión manométrica y absoluta en kPa, bar y psi para agua u otro líquido.",
+      },
+      fr: {
+        name: "Calculateur de pression hydrostatique",
+        description:
+          "Calculez la pression de l’eau en profondeur ou le niveau d’un liquide à partir d’une pression manométrique. Comparez les pressions manométrique et absolue en kPa, bar et psi pour l’eau ou un autre liquide.",
+      },
+      he: {
+        name: "מחשבון לחץ הידרוסטטי",
+        description:
+          "חשבו את לחץ המים בעומק נתון או את גובה הנוזל לפי קריאת לחץ יחסי. השוו לחץ יחסי ומוחלט ביחידות kPa, bar ו־psi עבור מים או נוזל אחר.",
+      },
+      hi: {
+        name: "द्रवस्थैतिक दबाव कैलकुलेटर",
+        description:
+          "गहराई पर पानी का दबाव निकालें या गेज दबाव की रीडिंग से द्रव का स्तर जानें। पानी या अन्य द्रव के गेज और निरपेक्ष दबाव की तुलना kPa, bar और psi में करें।",
+      },
+      id: {
+        name: "Kalkulator Tekanan Hidrostatis",
+        description:
+          "Hitung tekanan air pada kedalaman tertentu atau cari tinggi cairan dari pembacaan tekanan ukur. Bandingkan tekanan ukur dan absolut dalam kPa, bar, dan psi untuk air atau cairan lain.",
+      },
+      it: {
+        name: "Calcolatore della pressione idrostatica",
+        description:
+          "Calcola la pressione dell’acqua a una profondità o il livello del liquido da una lettura manometrica. Confronta pressione manometrica e assoluta in kPa, bar e psi per acqua o altri liquidi.",
+      },
+      ja: {
+        name: "静水圧計算機",
+        description:
+          "水深から圧力を計算し、ゲージ圧の測定値から液位を求めます。水や他の液体のゲージ圧と絶対圧を kPa、bar、psi で比較できます。",
+      },
+      ko: {
+        name: "정수압 계산기",
+        description:
+          "수심에서의 압력을 계산하거나 게이지 압력 측정값으로 액위를 구합니다. 물이나 다른 액체의 게이지 압력과 절대 압력을 kPa, bar, psi로 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Tekanan Hidrostatik",
+        description:
+          "Kira tekanan air pada kedalaman tertentu atau cari aras cecair daripada bacaan tekanan tolok. Bandingkan tekanan tolok dan mutlak dalam kPa, bar dan psi untuk air atau cecair lain.",
+      },
+      nl: {
+        name: "Hydrostatische druk berekenen",
+        description:
+          "Bereken de waterdruk op een bepaalde diepte of het vloeistofniveau uit een overdrukmeting. Vergelijk overdruk en absolute druk in kPa, bar en psi voor water of een andere vloeistof.",
+      },
+      no: {
+        name: "Kalkulator for hydrostatisk trykk",
+        description:
+          "Beregn vanntrykk ved en dybde eller væskenivå fra en overtrykksmåling. Sammenlign overtrykk og absolutt trykk i kPa, bar og psi for vann eller en annen væske.",
+      },
+      pl: {
+        name: "Kalkulator ciśnienia hydrostatycznego",
+        description:
+          "Oblicz ciśnienie wody na danej głębokości lub poziom cieczy na podstawie ciśnienia manometrycznego. Porównaj ciśnienie manometryczne i bezwzględne w kPa, bar i psi dla wody lub innej cieczy.",
+      },
+      pt: {
+        name: "Calculadora de pressão hidrostática",
+        description:
+          "Calcule a pressão da água a uma profundidade ou o nível do líquido a partir de uma leitura manométrica. Compare as pressões manométrica e absoluta em kPa, bar e psi para água ou outro líquido.",
+      },
+      ru: {
+        name: "Калькулятор гидростатического давления",
+        description:
+          "Рассчитайте давление воды на глубине или уровень жидкости по показанию избыточного давления. Сравните избыточное и абсолютное давление в кПа, бар и psi для воды или другой жидкости.",
+      },
+      sv: {
+        name: "Beräkna hydrostatiskt tryck",
+        description:
+          "Beräkna vattentrycket på ett djup eller vätskenivån utifrån ett övertryck. Jämför övertryck och absoluttryck i kPa, bar och psi för vatten eller en annan vätska.",
+      },
+      th: {
+        name: "เครื่องคำนวณความดันสถิตของของเหลว",
+        description:
+          "คำนวณความดันน้ำที่ระดับความลึกหรือหาระดับของเหลวจากค่าความดันเกจ เปรียบเทียบความดันเกจและความดันสัมบูรณ์ของน้ำหรือของเหลวอื่นในหน่วย kPa, bar และ psi",
+      },
+      tr: {
+        name: "Hidrostatik Basınç Hesaplayıcı",
+        description:
+          "Derinlikteki su basıncını veya manometre basıncından sıvı seviyesini hesaplayın. Su veya başka bir sıvı için manometre ve mutlak basıncı kPa, bar ve psi cinsinden karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính áp suất thủy tĩnh",
+        description:
+          "Tính áp suất nước theo độ sâu hoặc tìm mức chất lỏng từ số đo áp suất dư. So sánh áp suất dư và áp suất tuyệt đối của nước hoặc chất lỏng khác theo kPa, bar và psi.",
+      },
+      "zh-CN": {
+        name: "静水压力计算器",
+        description:
+          "计算水深处的压力，或根据表压读数求液位。比较水或其他液体的表压和绝对压力，单位支持 kPa、bar 和 psi。",
+      },
+      "zh-TW": {
+        name: "靜水壓力計算器",
+        description:
+          "計算水深處的壓力，或根據表壓讀數求液位。比較水或其他液體的表壓與絕對壓力，支援 kPa、bar 和 psi。",
+      },
+    },
+    relatedTools: [
+      "tank-volume-calculator",
+      "pipe-flow-rate-calculator",
+      "water-boiling-point-calculator",
+      "unit-converter",
     ],
   },
   "iban-validator": {

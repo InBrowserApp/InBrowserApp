@@ -1,0 +1,20 @@
+{
+  "known": "Bekende grootheid",
+  "depth": "Verticale diepte",
+  "gauge": "Overdruk",
+  "absolute": "Absolute druk",
+  "unit": "Invoereenheid",
+  "density": "Dichtheid van de vloeistof",
+  "fresh": "Zoet water",
+  "sea": "Zeewater",
+  "air": "Atmosferische druk",
+  "hint": "Gebruik de verticale afstand onder het vrije oppervlak. De vloeistof moet stilstaan en in verbinding staan met de atmosfeer.",
+  "note": "De atmosferische druk beïnvloedt alleen de absolute druk.",
+  "reset": "Herstellen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "empty": "Vul de metingen in om de resultaten te zien.",
+  "positive": "Voer een positief decimaal getal van maximaal 16 tekens in.",
+  "nonnegative": "Voer nul of een positief decimaal getal van maximaal 16 tekens in."
+}

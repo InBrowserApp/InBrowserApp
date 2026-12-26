@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de presión hidrostática",
+  "description": "Calcula la presión del agua a una profundidad o el nivel de líquido a partir de una lectura manométrica. Compara la presión manométrica y absoluta en kPa, bar y psi para agua u otro líquido."
+}

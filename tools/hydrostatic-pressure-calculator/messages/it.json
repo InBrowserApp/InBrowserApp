@@ -1,0 +1,20 @@
+{
+  "known": "Grandezza nota",
+  "depth": "Profondità verticale",
+  "gauge": "Pressione manometrica",
+  "absolute": "Pressione assoluta",
+  "unit": "Unità di input",
+  "density": "Densità del liquido",
+  "fresh": "Acqua dolce",
+  "sea": "Acqua di mare",
+  "air": "Pressione atmosferica",
+  "hint": "Usa la distanza verticale sotto la superficie libera. Il liquido deve essere fermo e aperto all’atmosfera.",
+  "note": "La pressione atmosferica influisce solo sulla pressione assoluta.",
+  "reset": "Ripristina",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "empty": "Completa le misurazioni per vedere i risultati.",
+  "positive": "Inserisci un numero decimale positivo di massimo 16 caratteri.",
+  "nonnegative": "Inserisci zero o un numero decimale positivo di massimo 16 caratteri."
+}

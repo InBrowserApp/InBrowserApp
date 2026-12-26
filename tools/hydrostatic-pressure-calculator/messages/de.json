@@ -1,0 +1,20 @@
+{
+  "known": "Bekannte Größe",
+  "depth": "Vertikale Tiefe",
+  "gauge": "Überdruck",
+  "absolute": "Absolutdruck",
+  "unit": "Eingabeeinheit",
+  "density": "Dichte der Flüssigkeit",
+  "fresh": "Süßwasser",
+  "sea": "Meerwasser",
+  "air": "Atmosphärendruck",
+  "hint": "Messen Sie den vertikalen Abstand unter der freien Oberfläche. Die Flüssigkeit muss ruhen und zur Atmosphäre hin offen sein.",
+  "note": "Der Atmosphärendruck beeinflusst nur den Absolutdruck.",
+  "reset": "Zurücksetzen",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "empty": "Geben Sie die Messwerte ein, um die Ergebnisse zu sehen.",
+  "positive": "Geben Sie eine positive Dezimalzahl mit höchstens 16 Zeichen ein.",
+  "nonnegative": "Geben Sie null oder eine positive Dezimalzahl mit höchstens 16 Zeichen ein."
+}

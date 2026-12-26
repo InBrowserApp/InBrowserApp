@@ -1,0 +1,20 @@
+{
+  "known": "Besaran yang diketahui",
+  "depth": "Kedalaman vertikal",
+  "gauge": "Tekanan ukur",
+  "absolute": "Tekanan absolut",
+  "unit": "Satuan input",
+  "density": "Massa jenis cairan",
+  "fresh": "Air tawar",
+  "sea": "Air laut",
+  "air": "Tekanan atmosfer",
+  "hint": "Gunakan jarak vertikal di bawah permukaan bebas. Cairan harus diam dan terbuka ke atmosfer.",
+  "note": "Tekanan atmosfer hanya memengaruhi tekanan absolut.",
+  "reset": "Reset",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "empty": "Lengkapi pengukuran untuk melihat hasil.",
+  "positive": "Masukkan bilangan desimal positif hingga 16 karakter.",
+  "nonnegative": "Masukkan nol atau bilangan desimal positif hingga 16 karakter."
+}

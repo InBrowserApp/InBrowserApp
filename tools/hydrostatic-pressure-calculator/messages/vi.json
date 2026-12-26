@@ -1,0 +1,20 @@
+{
+  "known": "Đại lượng đã biết",
+  "depth": "Độ sâu theo phương thẳng đứng",
+  "gauge": "Áp suất dư",
+  "absolute": "Áp suất tuyệt đối",
+  "unit": "Đơn vị đầu vào",
+  "density": "Khối lượng riêng của chất lỏng",
+  "fresh": "Nước ngọt",
+  "sea": "Nước biển",
+  "air": "Áp suất khí quyển",
+  "hint": "Dùng khoảng cách thẳng đứng dưới mặt thoáng. Chất lỏng phải đứng yên và thông với khí quyển.",
+  "note": "Áp suất khí quyển chỉ ảnh hưởng đến áp suất tuyệt đối.",
+  "reset": "Đặt lại",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "empty": "Nhập đầy đủ số đo để xem kết quả.",
+  "positive": "Nhập số thập phân dương có tối đa 16 ký tự.",
+  "nonnegative": "Nhập số không hoặc số thập phân dương có tối đa 16 ký tự."
+}

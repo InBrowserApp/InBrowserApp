@@ -1,0 +1,20 @@
+{
+  "known": "Kuantiti diketahui",
+  "depth": "Kedalaman menegak",
+  "gauge": "Tekanan tolok",
+  "absolute": "Tekanan mutlak",
+  "unit": "Unit input",
+  "density": "Ketumpatan cecair",
+  "fresh": "Air tawar",
+  "sea": "Air laut",
+  "air": "Tekanan atmosfera",
+  "hint": "Gunakan jarak menegak di bawah permukaan bebas. Cecair mesti pegun dan terbuka kepada atmosfera.",
+  "note": "Tekanan atmosfera hanya mempengaruhi tekanan mutlak.",
+  "reset": "Set semula",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "empty": "Lengkapkan ukuran untuk melihat hasil.",
+  "positive": "Masukkan nombor perpuluhan positif sehingga 16 aksara.",
+  "nonnegative": "Masukkan sifar atau nombor perpuluhan positif sehingga 16 aksara."
+}

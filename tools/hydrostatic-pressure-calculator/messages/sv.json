@@ -1,0 +1,20 @@
+{
+  "known": "Känd storhet",
+  "depth": "Vertikalt djup",
+  "gauge": "Övertryck",
+  "absolute": "Absoluttryck",
+  "unit": "Inmatningsenhet",
+  "density": "Vätskans densitet",
+  "fresh": "Sötvatten",
+  "sea": "Havsvatten",
+  "air": "Atmosfärstryck",
+  "hint": "Använd det vertikala avståndet under den fria ytan. Vätskan måste vara stilla och öppen mot atmosfären.",
+  "note": "Atmosfärstrycket påverkar endast absoluttrycket.",
+  "reset": "Återställ",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "empty": "Fyll i mätvärdena för att se resultaten.",
+  "positive": "Ange ett positivt decimaltal med högst 16 tecken.",
+  "nonnegative": "Ange noll eller ett positivt decimaltal med högst 16 tecken."
+}

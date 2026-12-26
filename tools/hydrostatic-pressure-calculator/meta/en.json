@@ -1,0 +1,4 @@
+{
+  "name": "Hydrostatic Pressure Calculator",
+  "description": "Calculate water pressure at depth or find the liquid level from a gauge reading. Compare gauge and absolute pressure in kPa, bar and psi for water or another liquid."
+}

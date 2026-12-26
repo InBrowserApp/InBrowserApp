@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore della pressione idrostatica",
+  "description": "Calcola la pressione dell’acqua a una profondità o il livello del liquido da una lettura manometrica. Confronta pressione manometrica e assoluta in kPa, bar e psi per acqua o altri liquidi."
+}

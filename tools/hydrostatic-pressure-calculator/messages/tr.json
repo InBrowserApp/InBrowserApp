@@ -1,0 +1,20 @@
+{
+  "known": "Bilinen büyüklük",
+  "depth": "Düşey derinlik",
+  "gauge": "Manometre basıncı",
+  "absolute": "Mutlak basınç",
+  "unit": "Giriş birimi",
+  "density": "Sıvı yoğunluğu",
+  "fresh": "Tatlı su",
+  "sea": "Deniz suyu",
+  "air": "Atmosfer basıncı",
+  "hint": "Serbest yüzeyin altındaki düşey mesafeyi kullanın. Sıvı durgun ve atmosfere açık olmalıdır.",
+  "note": "Atmosfer basıncı yalnızca mutlak basıncı etkiler.",
+  "reset": "Sıfırla",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "empty": "Sonuçları görmek için ölçümleri tamamlayın.",
+  "positive": "En fazla 16 karakterden oluşan pozitif bir ondalık sayı girin.",
+  "nonnegative": "Sıfır veya en fazla 16 karakterden oluşan pozitif bir ondalık sayı girin."
+}
