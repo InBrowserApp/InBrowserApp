@@ -32,6 +32,7 @@ export default function SlaUptimeCalculator({
   const defaults = { target: format(99.9), days: format(30), minutes: "" }
   const [input, setInput] = useState(defaults)
   const { result, errors } = calculate(input, lang)
+  const allowed = result ? duration(result.allowed, lang) : ""
   const actual = result?.actual
   const rows = actual
     ? [
@@ -53,7 +54,7 @@ export default function SlaUptimeCalculator({
     ? [
         [m.target, percent(result.target / 100)],
         [m.days, format(result.days)],
-        [m.allowed, duration(result.allowed, lang)],
+        [m.allowed, allowed],
         ...rows,
       ]
         .map(([label, value]) => label + ": " + value)
@@ -144,7 +145,7 @@ export default function SlaUptimeCalculator({
           {result ? (
             <>
               <strong className="text-3xl">
-                <bdi>{duration(result.allowed, lang)}</bdi>
+                <bdi>{allowed}</bdi>
               </strong>
               {actual && (
                 <div className="border-t pt-3">

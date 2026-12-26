@@ -16,7 +16,14 @@ function number(text: string, lang: string, pattern: RegExp) {
 const minute = 60_000_000
 
 export function calculate(input: Inputs, lang: string) {
-  const target = number(input.target, lang, /^\d+(?:\.\d{0,6})?$/)
+  const target = number(
+    input.target
+      .replace(/\p{Bidi_Control}/gu, "")
+      .trim()
+      .replace(/^[%٪％]|[%٪％]$/, ""),
+    lang,
+    /^\d+(?:\.\d{0,6})?$/
+  )
   const days = number(input.days, lang, /^\d+$/)
   const minutes = number(input.minutes, lang, /^\d+(?:\.\d{0,3})?$/)
   const validDays = days >= 1 && days <= 366
@@ -38,10 +45,11 @@ export function calculate(input: Inputs, lang: string) {
   // Work in whole microseconds so equality at the SLA boundary is exact.
   const daily = (100_000_000 - Math.round(target * 1_000_000)) * 864
   const allowed = daily * days
+  const period = days * 1440 * minute
   const used = Math.round(minutes * minute)
   const actual =
     !errors.minutes && Number.isFinite(minutes)
-      ? { used, balance: allowed - used, uptime: 1 - minutes / (days * 1440) }
+      ? { used, balance: allowed - used, uptime: (period - used) / period }
       : undefined
   return { errors, result: { target, days, daily, allowed, actual } }
 }

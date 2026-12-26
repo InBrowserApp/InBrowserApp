@@ -49,6 +49,14 @@ test("distinguishes an omitted outage from zero and handles exact and exceeded l
 
 test("accepts local digits and decimal separators without treating a group as a decimal", () => {
   const standard = run({ minutes: "43.2" })
+  for (const [lang, target] of [
+    ["en", "99.9%"],
+    ["fr", "99,9 %"],
+    ["tr", "%99,9"],
+    ["ja", "９９．９％"],
+    ["ar", "٩٩٫٩٪\u061c"],
+  ] as const)
+    expect(run({ target }, lang)).toEqual(run())
   expect(run({ target: "99,9", minutes: "43,2" }, "de")).toEqual(standard)
   expect(run({ target: "٩٩٫٩", days: "٣٠", minutes: "٤٣٫٢" }, "ar")).toEqual(
     standard
@@ -60,7 +68,7 @@ test("accepts local digits and decimal separators without treating a group as a 
 })
 
 test("validates each field independently and keeps the allowance on an invalid outage", () => {
-  for (const target of ["-1", "100.01", "99.1234567", "1e1"])
+  for (const target of ["-1", "99%%", "9%9", "100.01", "99.1234567", "1e1"])
     expect(run({ target }).errors.target).toBe("targetError")
   for (const days of ["0", "367", "2.5"])
     expect(run({ days }).errors.days).toBe("daysError")
@@ -101,4 +109,9 @@ test("updates the comparison, copies an outage summary and resets after errors",
   fireEvent.click(screen.getByText(m.reset))
   expect(screen.getAllByText("43 min 12 sec")).toHaveLength(2)
   expect(screen.queryByText(m.measured)).toBeNull()
+})
+
+test("rounds actual availability once at a decimal midpoint", () => {
+  const { result } = run({ days: "32", minutes: "138.699" })
+  expect(result?.actual?.uptime).toBe(0.9969900390625)
 })
