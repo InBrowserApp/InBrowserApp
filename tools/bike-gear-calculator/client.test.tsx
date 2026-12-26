@@ -57,10 +57,15 @@ test("updates the chart, clears stale values and restores both examples", () => 
   const click = (name: string) =>
     fireEvent.click(screen.getByRole("button", { name }))
   expect(table().getAllByRole("row")).toHaveLength(23)
+  edit("front", "５０")
+  edit("rear", "１０")
+  edit("wheel", "2115")
+  table().getByText("57.11")
   click(m.mtb)
   expect(table().getAllByRole("row")).toHaveLength(13)
   edit("front", "4")
   screen.getByText(m.frontError)
+  expect(screen.queryByText(m.empty)).toBeNull()
   expect(screen.queryByRole("table")).toBeNull()
   expect(
     screen.getByRole("button", { name: m.copy }).hasAttribute("disabled")
@@ -79,4 +84,14 @@ test("updates the chart, clears stale values and restores both examples", () => 
   table().getByText("0.0026")
   click(m.road)
   expect(table().getAllByRole("row")).toHaveLength(23)
+})
+
+test("supports full-width tooth lists and Thai cadence and wheel digits", () => {
+  const result = calculate(
+    { front: "５０，３４", rear: "２０", wheel: "๒๑๐๐", cadence: "๘๐" },
+    "th",
+    "km/h"
+  )
+  expect(result.rows?.map((row) => row.f)).toEqual([34, 50])
+  expect(result.rows?.[1]?.speed).toBe(25.2)
 })

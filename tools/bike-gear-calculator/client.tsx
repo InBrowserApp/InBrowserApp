@@ -40,14 +40,18 @@ export default function BikeGearCalculator({
     m.inches,
   ]
   const table = rows?.map((row) => [
-    format.format(row.f) + " × " + format.format(row.r),
+    format.format(row.f),
+    format.format(row.r),
     speed(row.speed),
     format.format(row.ratio),
     format.format(row.rollout),
     format.format(row.inches),
   ])
+  const pair = ([front, rear]: string[]) => front + " × " + rear
   const copy = table
-    ? [headers, ...table].map((line) => line.join("\t")).join("\n")
+    ? [[m.front, m.rear, ...headers.slice(1)], ...table]
+        .map((line) => line.join("\t"))
+        .join("\n")
     : ""
   function field(k: keyof typeof input) {
     const list = k === "front" || k === "rear"
@@ -166,8 +170,8 @@ export default function BikeGearCalculator({
               {table.length > 1 && (
                 <dl className="grid grid-cols-3 gap-2 rounded-lg bg-muted p-3 text-xs sm:text-sm">
                   {[
-                    [m.low, table[0]![0]],
-                    [m.high, table.at(-1)![0]],
+                    [m.low, pair(table[0]!)],
+                    [m.high, pair(table.at(-1)!)],
                     [
                       m.range,
                       range!.toLocaleString(lang, {
@@ -193,8 +197,8 @@ export default function BikeGearCalculator({
                 dir="ltr"
                 aria-label={m.speed}
               >
-                {table[0]![1]}
-                {table.length > 1 && " – " + table.at(-1)![1]} {unit}
+                {table[0]![2]}
+                {table.length > 1 && " – " + table.at(-1)![2]} {unit}
               </output>
             </div>
             <div
@@ -222,15 +226,15 @@ export default function BikeGearCalculator({
                   </tr>
                 </thead>
                 <tbody className="divide-y">
-                  {table.map(([pair, ...values]) => (
-                    <tr key={pair} className="hover:bg-muted/60">
+                  {table.map((row) => (
+                    <tr key={pair(row)} className="hover:bg-muted/60">
                       <th
                         scope="row"
                         className="sticky start-0 bg-card px-2 py-2 font-medium whitespace-nowrap"
                       >
-                        <bdi dir="ltr">{pair}</bdi>
+                        <bdi dir="ltr">{pair(row)}</bdi>
                       </th>
-                      {values.map((v, i) => (
+                      {row.slice(2).map((v, i) => (
                         <td
                           key={headers[i + 1]}
                           className="px-2 py-2 whitespace-nowrap first-of-type:font-semibold"
@@ -244,9 +248,9 @@ export default function BikeGearCalculator({
               </table>
             </div>
           </>
-        ) : (
+        ) : !Object.keys(errors).length ? (
           <p className="text-sm text-muted-foreground">{m.empty}</p>
-        )}
+        ) : null}
       </section>
     </div>
   )

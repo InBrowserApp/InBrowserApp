@@ -19,7 +19,10 @@ type Key = keyof Input
 export function calculate(input: Input, lang: string, unit: Unit) {
   const errors: Partial<Record<Key, boolean>> = {}
   function whole(text: string, min: number, max: number) {
-    const n = parseNumber(text, lang)
+    const normalized = text
+      .replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
+      .replace(/[๐-๙]/g, (c) => String(c.charCodeAt(0) - 0xe50))
+    const n = parseNumber(normalized, lang)
     return n.kind === "valid" &&
       Number.isInteger(n.value) &&
       n.value >= min &&
@@ -60,13 +63,16 @@ export function calculate(input: Input, lang: string, unit: Unit) {
     .flatMap((f) =>
       rear.map((r) => {
         const ratio = f / r
-        const rollout = (ratio * wheel) / 1000
+        const rollout = (f * wheel) / (r * 1000)
         const inches = (ratio * wheel) / (Math.PI * 25.4)
         const speed =
-          (rollout * cadence * 60) / (unit === "km/h" ? 1000 : 1609.344)
+          (f * wheel * cadence * 60) /
+          (r * (unit === "km/h" ? 1_000_000 : 1_609_344))
         return { f, r, ratio, rollout, inches, speed }
       })
     )
     .sort((a, b) => a.ratio - b.ratio)
-  return { errors, rows, range: rows.at(-1)!.ratio / rows[0]!.ratio }
+  const low = rows[0]!,
+    high = rows.at(-1)!
+  return { errors, rows, range: (high.f * low.r) / (high.r * low.f) }
 }
