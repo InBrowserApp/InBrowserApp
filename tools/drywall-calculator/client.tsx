@@ -9,6 +9,7 @@ import {
   blank,
   sheetSizes,
   estimate,
+  isOptional,
   type Field,
   type Plan,
 } from "./core/estimate"
@@ -79,13 +80,8 @@ export default function DrywallCalculator({
   const details = rows.flatMap((key) => {
     const value = result?.[key]
     if (!value) return []
-    return [
-      {
-        key,
-        value:
-          key === "count" || key === "cost" ? value : value + " " + surface,
-      },
-    ]
+    const area = key !== "count" && key !== "cost"
+    return [{ key, value: area ? value + " " + surface : value }]
   })
   const line = (label: string, value: string) =>
     label +
@@ -117,6 +113,7 @@ export default function DrywallCalculator({
           dir="ltr"
           className="h-11 md:text-base"
           inputMode="decimal"
+          required={!isOptional(key)}
           autoComplete="off"
           value={plan[key]}
           onChange={(e) => update({ [key]: e.target.value })}

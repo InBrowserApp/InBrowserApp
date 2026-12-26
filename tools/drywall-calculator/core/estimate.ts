@@ -44,6 +44,10 @@ type ErrorKey = "invalid" | "positive" | "nonnegative" | "tooLarge"
 // Keep decimal products exact through the final whole-sheet threshold.
 const D = Decimal.clone({ precision: 96 })
 
+export function isOptional(field: Field) {
+  return field === "openings" || field === "waste" || field === "price"
+}
+
 export function estimate(plan: Plan, room: boolean, lang: string) {
   const errors: Partial<Record<Field, ErrorKey>> = {}
   function read(key: Field) {
@@ -51,7 +55,7 @@ export function estimate(plan: Plan, room: boolean, lang: string) {
       .replace(/\p{Bidi_Control}/gu, "")
       .trim()
       .replace(/[０-９．，％]/g, (c) => c.normalize("NFKC"))
-    const optional = key === "openings" || key === "waste" || key === "price"
+    const optional = isOptional(key)
     if (!text) return optional && key !== "price" ? new D(0) : undefined
     const parsed = parseDecimalText(
       key === "waste" ? text.replace(/^[%٪]|[%٪]$/, "") : text,

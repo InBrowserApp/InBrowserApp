@@ -200,12 +200,38 @@ test("offers Japanese metric boards without changing imperial sizes", () => {
   screen.getByText("16")
 })
 
-test("keeps copied dimensions and units together in RTL text", () => {
-  const writeText = vi.fn()
-  vi.stubGlobal("navigator", { clipboard: { writeText } })
-  render(<Calculator lang="he" messages={m} />)
-  click(m.copy)
-  expect(writeText).toHaveBeenCalledWith(
-    expect.stringContaining("\u20661.2 × 2.4 m\u2069")
+test("accepts full-width and Thai decimal dimensions", () => {
+  expect(
+    estimate({ ...plan, height: "２．５" }, true, "ja").result?.count
+  ).toBe("25")
+  expect(estimate({ ...plan, height: "๒.๕" }, true, "th").result?.count).toBe(
+    "25"
   )
 })
+
+test.each(["ar", "he"])(
+  "keeps copied dimensions in reading order in %s",
+  (lang) => {
+    const writeText = vi.fn()
+    vi.stubGlobal("navigator", { clipboard: { writeText } })
+    render(<Calculator lang={lang} messages={m} />)
+    expect(screen.getByLabelText(m.height, { exact: false })).toHaveProperty(
+      "required",
+      true
+    )
+    expect(screen.getByLabelText(m.openings, { exact: false })).toHaveProperty(
+      "required",
+      false
+    )
+    click(m.copy)
+    expect(writeText).toHaveBeenCalledWith(
+      expect.stringContaining(
+        "\u2066" +
+          (1.2).toLocaleString(lang) +
+          " × " +
+          (2.4).toLocaleString(lang) +
+          " m\u2069"
+      )
+    )
+  }
+)
