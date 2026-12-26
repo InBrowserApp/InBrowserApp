@@ -56,6 +56,7 @@ export default function AttendanceCalculator({
                 id={id + field}
                 dir="ltr"
                 autoComplete="off"
+                required={field !== "remaining"}
                 inputMode={field === "target" ? "decimal" : "numeric"}
                 className="h-11 tabular-nums md:text-base"
                 value={values[field]}
