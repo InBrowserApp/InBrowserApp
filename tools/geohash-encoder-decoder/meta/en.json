@@ -1,0 +1,4 @@
+{
+  "name": "Geohash Encoder & Decoder",
+  "description": "Convert latitude and longitude to a Geohash or decode a Geohash to its center and bounds. Compare cell sizes at 1 to 12 characters, locally in your browser."
+}

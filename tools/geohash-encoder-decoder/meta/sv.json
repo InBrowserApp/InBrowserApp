@@ -1,0 +1,4 @@
+{
+  "name": "Geohash-kodare och avkodare",
+  "description": "Omvandla latitud och longitud till en Geohash eller avkoda en Geohash till dess mittpunkt och gränser. Jämför cellstorlekar för 1 till 12 tecken i webbläsaren."
+}

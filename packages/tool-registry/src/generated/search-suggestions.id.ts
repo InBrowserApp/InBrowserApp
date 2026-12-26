@@ -2339,6 +2339,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Encoder & Decoder Geohash",
+    slug: "geohash-encoder-decoder",
+  },
+  {
+    category: "geo",
     name: "Editor Geometri GeoJSON",
     slug: "geojson-geometry-editor",
   },

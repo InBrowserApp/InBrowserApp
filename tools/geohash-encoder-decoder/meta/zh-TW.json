@@ -1,0 +1,4 @@
+{
+  "name": "Geohash 編碼與解碼",
+  "description": "將緯度和經度轉換為 Geohash，或解碼 Geohash 取得中心點與邊界。在瀏覽器本機比較 1 至 12 個字元的網格大小。"
+}

@@ -2339,6 +2339,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Geohash 인코더 및 디코더",
+    slug: "geohash-encoder-decoder",
+  },
+  {
+    category: "geo",
     name: "GeoJSON 도형 편집기",
     slug: "geojson-geometry-editor",
   },

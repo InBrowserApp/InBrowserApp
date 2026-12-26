@@ -1,0 +1,4 @@
+{
+  "name": "Geohash-codering en -decodering",
+  "description": "Zet breedte- en lengtegraad om naar een Geohash of decodeer een Geohash naar het middelpunt en de grenzen. Vergelijk celgroottes van 1 tot 12 tekens in je browser."
+}

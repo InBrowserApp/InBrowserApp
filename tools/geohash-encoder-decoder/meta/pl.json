@@ -1,0 +1,4 @@
+{
+  "name": "Kodowanie i dekodowanie geohash",
+  "description": "Zamień szerokość i długość geograficzną na geohash lub odczytaj środek i granice komórki z kodu. Porównuj rozmiary komórek dla kodów od 1 do 12 znaków w przeglądarce."
+}

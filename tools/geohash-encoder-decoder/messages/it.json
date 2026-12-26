@@ -1,0 +1,21 @@
+{
+  "encode": "Codifica",
+  "decode": "Decodifica",
+  "point": "Latitudine, longitudine",
+  "hint": "Usa gradi decimali e il segno meno per sud o ovest. Se usi la virgola decimale, separa le coordinate con un punto e virgola.",
+  "length": "Lunghezza Geohash",
+  "code": "Geohash",
+  "alphabet": "Usa da 1 a 12 caratteri. Le lettere a, i, l e o sono escluse.",
+  "invalidPoint": "Inserisci una latitudine da −90 a 90 e una longitudine da −180 a 180, separate da virgola o punto e virgola.",
+  "invalidCode": "Geohash non valido.",
+  "center": "Centro della cella",
+  "southwest": "Angolo sud-ovest",
+  "northeast": "Angolo nord-est",
+  "size": "Larghezza × altezza appross.",
+  "empty": "Inserisci coordinate o un Geohash per vedere i dettagli della cella.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Impossibile copiare"
+}

@@ -1,0 +1,21 @@
+{
+  "encode": "编码",
+  "decode": "解码",
+  "point": "纬度，经度",
+  "hint": "使用十进制度数，南纬或西经使用负号。如果使用小数逗号，请用分号分隔坐标。",
+  "length": "Geohash 长度",
+  "code": "Geohash",
+  "alphabet": "使用 1–12 个字符，不包含字母 a、i、l 和 o。",
+  "invalidPoint": "请输入纬度（−90 到 90）和经度（−180 到 180），以逗号或分号分隔。",
+  "invalidCode": "Geohash 无效。",
+  "center": "网格中心",
+  "southwest": "西南角",
+  "northeast": "东北角",
+  "size": "近似宽度 × 高度",
+  "empty": "输入坐标或 Geohash 以查看网格详情。",
+  "clear": "清除",
+  "example": "加载示例",
+  "copy": "复制",
+  "copied": "已复制",
+  "failed": "复制失败"
+}

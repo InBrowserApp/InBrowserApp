@@ -62826,6 +62826,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "geohash-encoder-decoder",
+    category: "geo",
+    icon: "map",
+    tags: [
+      "geohash",
+      "geohash decoder",
+      "latitude longitude",
+      "GPS",
+      "bounding box",
+      "geohash precision",
+      "PostGIS",
+      "Elasticsearch",
+    ],
+    locales: {
+      ar: {
+        name: "ترميز Geohash وفك ترميزه",
+        description:
+          "حوّل خط العرض وخط الطول إلى Geohash أو فك ترميزه لمعرفة مركز الخلية وحدودها. قارن أحجام الخلايا لأكواد من 1 إلى 12 محرفًا محليًا في متصفحك.",
+      },
+      de: {
+        name: "Geohash kodieren und dekodieren",
+        description:
+          "Breiten- und Längengrad in einen Geohash umwandeln oder Mittelpunkt und Grenzen eines Geohashs dekodieren. Zellgrößen für 1 bis 12 Zeichen direkt im Browser vergleichen.",
+      },
+      en: {
+        name: "Geohash Encoder & Decoder",
+        description:
+          "Convert latitude and longitude to a Geohash or decode a Geohash to its center and bounds. Compare cell sizes at 1 to 12 characters, locally in your browser.",
+      },
+      es: {
+        name: "Codificador y decodificador Geohash",
+        description:
+          "Convierte latitud y longitud a Geohash o decodifica un Geohash para obtener su centro y límites. Compara tamaños de celda de 1 a 12 caracteres en tu navegador.",
+      },
+      fr: {
+        name: "Encodeur et décodeur Geohash",
+        description:
+          "Convertissez une latitude et une longitude en Geohash ou décodez un Geohash pour obtenir son centre et ses limites. Comparez les tailles de cellules de 1 à 12 caractères, dans votre navigateur.",
+      },
+      he: {
+        name: "קידוד ופענוח Geohash",
+        description:
+          "המרת קו רוחב וקו אורך ל־Geohash או פענוח קוד למרכז התא ולגבולותיו. השוואת גודל תאים לקודים באורך 1 עד 12 תווים, בדפדפן.",
+      },
+      hi: {
+        name: "Geohash एन्कोडर और डिकोडर",
+        description:
+          "अक्षांश और देशांतर को Geohash में बदलें या Geohash डिकोड करके सेल का केंद्र और सीमाएँ पाएँ। ब्राउज़र में 1 से 12 वर्णों वाले सेल के आकार की तुलना करें।",
+      },
+      id: {
+        name: "Encoder & Decoder Geohash",
+        description:
+          "Ubah lintang dan bujur menjadi Geohash atau dekode Geohash untuk memperoleh pusat dan batasnya. Bandingkan ukuran sel 1 hingga 12 karakter secara lokal di browser.",
+      },
+      it: {
+        name: "Codificatore e decodificatore Geohash",
+        description:
+          "Converti latitudine e longitudine in un Geohash o decodifica un Geohash per ottenere centro e confini. Confronta le dimensioni delle celle da 1 a 12 caratteri nel browser.",
+      },
+      ja: {
+        name: "Geohash エンコード・デコード",
+        description:
+          "緯度と経度を Geohash に変換、または Geohash をデコードして中心と境界を取得します。1〜12文字のセルのサイズをブラウザー内で比較できます。",
+      },
+      ko: {
+        name: "Geohash 인코더 및 디코더",
+        description:
+          "위도와 경도를 Geohash로 변환하거나 Geohash를 디코딩해 중심과 경계를 확인합니다. 브라우저에서 1~12자 셀의 크기를 비교합니다.",
+      },
+      ms: {
+        name: "Pengekod dan Penyahkod Geohash",
+        description:
+          "Tukar latitud dan longitud kepada Geohash atau nyahkod Geohash untuk mendapatkan pusat dan sempadannya. Bandingkan saiz sel 1 hingga 12 aksara secara setempat dalam pelayar.",
+      },
+      nl: {
+        name: "Geohash-codering en -decodering",
+        description:
+          "Zet breedte- en lengtegraad om naar een Geohash of decodeer een Geohash naar het middelpunt en de grenzen. Vergelijk celgroottes van 1 tot 12 tekens in je browser.",
+      },
+      no: {
+        name: "Geohash-koder og dekoder",
+        description:
+          "Konverter breddegrad og lengdegrad til en Geohash eller dekod en Geohash til sentrum og grenser. Sammenlign cellestørrelser fra 1 til 12 tegn i nettleseren.",
+      },
+      pl: {
+        name: "Kodowanie i dekodowanie geohash",
+        description:
+          "Zamień szerokość i długość geograficzną na geohash lub odczytaj środek i granice komórki z kodu. Porównuj rozmiary komórek dla kodów od 1 do 12 znaków w przeglądarce.",
+      },
+      pt: {
+        name: "Codificador e decodificador Geohash",
+        description:
+          "Converta latitude e longitude em Geohash ou decodifique um Geohash para obter o centro e os limites. Compare tamanhos de células de 1 a 12 caracteres no navegador.",
+      },
+      ru: {
+        name: "Кодирование и декодирование геохаша",
+        description:
+          "Преобразуйте широту и долготу в геохаш или декодируйте его, чтобы узнать центр и границы ячейки. Сравнивайте размеры ячеек для кодов длиной от 1 до 12 символов прямо в браузере.",
+      },
+      sv: {
+        name: "Geohash-kodare och avkodare",
+        description:
+          "Omvandla latitud och longitud till en Geohash eller avkoda en Geohash till dess mittpunkt och gränser. Jämför cellstorlekar för 1 till 12 tecken i webbläsaren.",
+      },
+      th: {
+        name: "ตัวเข้ารหัสและถอดรหัส Geohash",
+        description:
+          "แปลงละติจูดและลองจิจูดเป็น Geohash หรือถอดรหัส Geohash เพื่อหาจุดศูนย์กลางและขอบเขต เปรียบเทียบขนาดเซลล์ตั้งแต่ 1 ถึง 12 อักขระในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "Geohash Kodlama ve Kod Çözme",
+        description:
+          "Enlem ve boylamı Geohash’e dönüştürün veya bir Geohash kodunun hücre merkezini ve sınırlarını bulun. 1–12 karakterlik hücre boyutlarını tarayıcınızda karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ mã hóa và giải mã Geohash",
+        description:
+          "Chuyển vĩ độ và kinh độ thành Geohash hoặc giải mã Geohash để lấy tâm và ranh giới. So sánh kích thước ô từ 1 đến 12 ký tự ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Geohash 编码与解码",
+        description:
+          "将纬度和经度转换为 Geohash，或解码 Geohash 获取中心点和边界。在浏览器本地比较 1 至 12 个字符的网格大小。",
+      },
+      "zh-TW": {
+        name: "Geohash 編碼與解碼",
+        description:
+          "將緯度和經度轉換為 Geohash，或解碼 Geohash 取得中心點與邊界。在瀏覽器本機比較 1 至 12 個字元的網格大小。",
+      },
+    },
+    relatedGroups: ["coordinate-conversion"],
+    relatedTools: [
+      "dms-coordinate-converter",
+      "latitude-longitude-distance-calculator",
+      "epsg-coordinate-transformer",
+    ],
+  },
+  {
     slug: "geojson-geometry-editor",
     category: "geo",
     secondaryCategories: ["json"],
@@ -243328,6 +243466,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "ratio-calculator",
       "force-calculator",
       "kinetic-energy-calculator",
+    ],
+  },
+  "geohash-encoder-decoder": {
+    slug: "geohash-encoder-decoder",
+    category: "geo",
+    icon: "map",
+    tags: [
+      "geohash",
+      "geohash decoder",
+      "latitude longitude",
+      "GPS",
+      "bounding box",
+      "geohash precision",
+      "PostGIS",
+      "Elasticsearch",
+    ],
+    locales: {
+      ar: {
+        name: "ترميز Geohash وفك ترميزه",
+        description:
+          "حوّل خط العرض وخط الطول إلى Geohash أو فك ترميزه لمعرفة مركز الخلية وحدودها. قارن أحجام الخلايا لأكواد من 1 إلى 12 محرفًا محليًا في متصفحك.",
+      },
+      de: {
+        name: "Geohash kodieren und dekodieren",
+        description:
+          "Breiten- und Längengrad in einen Geohash umwandeln oder Mittelpunkt und Grenzen eines Geohashs dekodieren. Zellgrößen für 1 bis 12 Zeichen direkt im Browser vergleichen.",
+      },
+      en: {
+        name: "Geohash Encoder & Decoder",
+        description:
+          "Convert latitude and longitude to a Geohash or decode a Geohash to its center and bounds. Compare cell sizes at 1 to 12 characters, locally in your browser.",
+      },
+      es: {
+        name: "Codificador y decodificador Geohash",
+        description:
+          "Convierte latitud y longitud a Geohash o decodifica un Geohash para obtener su centro y límites. Compara tamaños de celda de 1 a 12 caracteres en tu navegador.",
+      },
+      fr: {
+        name: "Encodeur et décodeur Geohash",
+        description:
+          "Convertissez une latitude et une longitude en Geohash ou décodez un Geohash pour obtenir son centre et ses limites. Comparez les tailles de cellules de 1 à 12 caractères, dans votre navigateur.",
+      },
+      he: {
+        name: "קידוד ופענוח Geohash",
+        description:
+          "המרת קו רוחב וקו אורך ל־Geohash או פענוח קוד למרכז התא ולגבולותיו. השוואת גודל תאים לקודים באורך 1 עד 12 תווים, בדפדפן.",
+      },
+      hi: {
+        name: "Geohash एन्कोडर और डिकोडर",
+        description:
+          "अक्षांश और देशांतर को Geohash में बदलें या Geohash डिकोड करके सेल का केंद्र और सीमाएँ पाएँ। ब्राउज़र में 1 से 12 वर्णों वाले सेल के आकार की तुलना करें।",
+      },
+      id: {
+        name: "Encoder & Decoder Geohash",
+        description:
+          "Ubah lintang dan bujur menjadi Geohash atau dekode Geohash untuk memperoleh pusat dan batasnya. Bandingkan ukuran sel 1 hingga 12 karakter secara lokal di browser.",
+      },
+      it: {
+        name: "Codificatore e decodificatore Geohash",
+        description:
+          "Converti latitudine e longitudine in un Geohash o decodifica un Geohash per ottenere centro e confini. Confronta le dimensioni delle celle da 1 a 12 caratteri nel browser.",
+      },
+      ja: {
+        name: "Geohash エンコード・デコード",
+        description:
+          "緯度と経度を Geohash に変換、または Geohash をデコードして中心と境界を取得します。1〜12文字のセルのサイズをブラウザー内で比較できます。",
+      },
+      ko: {
+        name: "Geohash 인코더 및 디코더",
+        description:
+          "위도와 경도를 Geohash로 변환하거나 Geohash를 디코딩해 중심과 경계를 확인합니다. 브라우저에서 1~12자 셀의 크기를 비교합니다.",
+      },
+      ms: {
+        name: "Pengekod dan Penyahkod Geohash",
+        description:
+          "Tukar latitud dan longitud kepada Geohash atau nyahkod Geohash untuk mendapatkan pusat dan sempadannya. Bandingkan saiz sel 1 hingga 12 aksara secara setempat dalam pelayar.",
+      },
+      nl: {
+        name: "Geohash-codering en -decodering",
+        description:
+          "Zet breedte- en lengtegraad om naar een Geohash of decodeer een Geohash naar het middelpunt en de grenzen. Vergelijk celgroottes van 1 tot 12 tekens in je browser.",
+      },
+      no: {
+        name: "Geohash-koder og dekoder",
+        description:
+          "Konverter breddegrad og lengdegrad til en Geohash eller dekod en Geohash til sentrum og grenser. Sammenlign cellestørrelser fra 1 til 12 tegn i nettleseren.",
+      },
+      pl: {
+        name: "Kodowanie i dekodowanie geohash",
+        description:
+          "Zamień szerokość i długość geograficzną na geohash lub odczytaj środek i granice komórki z kodu. Porównuj rozmiary komórek dla kodów od 1 do 12 znaków w przeglądarce.",
+      },
+      pt: {
+        name: "Codificador e decodificador Geohash",
+        description:
+          "Converta latitude e longitude em Geohash ou decodifique um Geohash para obter o centro e os limites. Compare tamanhos de células de 1 a 12 caracteres no navegador.",
+      },
+      ru: {
+        name: "Кодирование и декодирование геохаша",
+        description:
+          "Преобразуйте широту и долготу в геохаш или декодируйте его, чтобы узнать центр и границы ячейки. Сравнивайте размеры ячеек для кодов длиной от 1 до 12 символов прямо в браузере.",
+      },
+      sv: {
+        name: "Geohash-kodare och avkodare",
+        description:
+          "Omvandla latitud och longitud till en Geohash eller avkoda en Geohash till dess mittpunkt och gränser. Jämför cellstorlekar för 1 till 12 tecken i webbläsaren.",
+      },
+      th: {
+        name: "ตัวเข้ารหัสและถอดรหัส Geohash",
+        description:
+          "แปลงละติจูดและลองจิจูดเป็น Geohash หรือถอดรหัส Geohash เพื่อหาจุดศูนย์กลางและขอบเขต เปรียบเทียบขนาดเซลล์ตั้งแต่ 1 ถึง 12 อักขระในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "Geohash Kodlama ve Kod Çözme",
+        description:
+          "Enlem ve boylamı Geohash’e dönüştürün veya bir Geohash kodunun hücre merkezini ve sınırlarını bulun. 1–12 karakterlik hücre boyutlarını tarayıcınızda karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ mã hóa và giải mã Geohash",
+        description:
+          "Chuyển vĩ độ và kinh độ thành Geohash hoặc giải mã Geohash để lấy tâm và ranh giới. So sánh kích thước ô từ 1 đến 12 ký tự ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Geohash 编码与解码",
+        description:
+          "将纬度和经度转换为 Geohash，或解码 Geohash 获取中心点和边界。在浏览器本地比较 1 至 12 个字符的网格大小。",
+      },
+      "zh-TW": {
+        name: "Geohash 編碼與解碼",
+        description:
+          "將緯度和經度轉換為 Geohash，或解碼 Geohash 取得中心點與邊界。在瀏覽器本機比較 1 至 12 個字元的網格大小。",
+      },
+    },
+    relatedGroups: ["coordinate-conversion"],
+    relatedTools: [
+      "dms-coordinate-converter",
+      "latitude-longitude-distance-calculator",
+      "epsg-coordinate-transformer",
     ],
   },
   "geojson-geometry-editor": {

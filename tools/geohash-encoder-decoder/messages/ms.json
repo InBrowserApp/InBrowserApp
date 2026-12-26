@@ -1,0 +1,21 @@
+{
+  "encode": "Kodkan",
+  "decode": "Nyahkod",
+  "point": "Latitud, longitud",
+  "hint": "Gunakan darjah perpuluhan, dengan tanda negatif untuk selatan atau barat. Gunakan koma bertitik antara koordinat jika anda menggunakan koma perpuluhan.",
+  "length": "Panjang Geohash",
+  "code": "Geohash",
+  "alphabet": "Gunakan 1–12 aksara. Huruf a, i, l dan o tidak digunakan.",
+  "invalidPoint": "Masukkan latitud dari −90 hingga 90 dan longitud dari −180 hingga 180, dipisahkan dengan koma atau koma bertitik.",
+  "invalidCode": "Geohash tidak sah.",
+  "center": "Pusat sel",
+  "southwest": "Sudut barat daya",
+  "northeast": "Sudut timur laut",
+  "size": "Anggaran lebar × tinggi",
+  "empty": "Masukkan koordinat atau Geohash untuk melihat butiran sel.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

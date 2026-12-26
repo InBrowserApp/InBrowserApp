@@ -1,0 +1,21 @@
+{
+  "encode": "Encode",
+  "decode": "Decode",
+  "point": "Latitude, longitude",
+  "hint": "Use decimal degrees, with a minus sign for south or west. Use a semicolon between coordinates if you use decimal commas.",
+  "length": "Geohash length",
+  "code": "Geohash",
+  "alphabet": "Use 1–12 characters. The letters a, i, l and o are excluded.",
+  "invalidPoint": "Enter latitude from −90 to 90 and longitude from −180 to 180, separated by a comma or semicolon.",
+  "invalidCode": "Invalid Geohash.",
+  "center": "Cell center",
+  "southwest": "Southwest corner",
+  "northeast": "Northeast corner",
+  "size": "Approx. width × height",
+  "empty": "Enter coordinates or a Geohash to see the cell details.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Couldn’t copy"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Codificador e decodificador Geohash",
+  "description": "Converta latitude e longitude em Geohash ou decodifique um Geohash para obter o centro e os limites. Compare tamanhos de células de 1 a 12 caracteres no navegador."
+}

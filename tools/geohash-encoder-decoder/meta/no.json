@@ -1,0 +1,4 @@
+{
+  "name": "Geohash-koder og dekoder",
+  "description": "Konverter breddegrad og lengdegrad til en Geohash eller dekod en Geohash til sentrum og grenser. Sammenlign cellestørrelser fra 1 til 12 tegn i nettleseren."
+}
