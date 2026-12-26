@@ -1,0 +1,4 @@
+{
+  "name": "M3U-Wiedergabelisten-Pfade umwandeln",
+  "description": "Pfade in M3U- und M3U8-Wiedergabelisten nach dem Verschieben von Dateien korrigieren. Ordner ersetzen, Pfade relativ machen oder zwischen Windows- und Unix-Trennzeichen wechseln, ohne Stream-URLs zu ändern."
+}

@@ -3688,6 +3688,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lut-preview",
   },
   {
+    category: "audio",
+    name: "M3U-afspeellijstpaden converteren",
+    slug: "m3u-path-converter",
+  },
+  {
     category: "network",
     name: "MAC-adresblokken opzoeken",
     slug: "mac-address-block-lookup",

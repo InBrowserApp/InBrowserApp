@@ -67806,6 +67806,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "m3u-path-converter",
+    language: "ar",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "de",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "en",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "es",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "fr",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "he",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "hi",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "id",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "it",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "ja",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "ko",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "ms",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "nl",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "no",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "pl",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "pt",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "ru",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "sv",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "th",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "tr",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "vi",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "m3u-path-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "mac-address-block-lookup",
     language: "ar",
   },

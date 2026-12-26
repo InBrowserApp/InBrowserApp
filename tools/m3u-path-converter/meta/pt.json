@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de caminhos de listas M3U",
+  "description": "Corrija caminhos de listas M3U e M3U8 após mover arquivos. Substitua uma pasta, torne os caminhos relativos ou altere os separadores do Windows e Unix sem modificar URLs de transmissão."
+}

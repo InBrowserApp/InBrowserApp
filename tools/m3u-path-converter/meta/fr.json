@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur de chemins de listes M3U",
+  "description": "Corrigez les chemins des listes M3U et M3U8 après un déplacement de fichiers. Remplacez un dossier, rendez les chemins relatifs ou changez les séparateurs Windows et Unix sans modifier les URL de flux."
+}

@@ -936,6 +936,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/lossless-audio-converter/page"),
   "ltspice-raw-viewer": () => import("@tool/ltspice-raw-viewer/page"),
   "lut-preview": () => import("@tool/lut-preview/page"),
+  "m3u-path-converter": () => import("@tool/m3u-path-converter/page"),
   "mac-address-block-lookup": () =>
     import("@tool/mac-address-block-lookup/page"),
   "mac-address-lookup": () => import("@tool/mac-address-lookup/page"),

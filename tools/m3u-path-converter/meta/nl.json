@@ -1,0 +1,4 @@
+{
+  "name": "M3U-afspeellijstpaden converteren",
+  "description": "Herstel paden in M3U- en M3U8-afspeellijsten na het verplaatsen van bestanden. Vervang een map, maak paden relatief of wissel tussen Windows- en Unix-scheidingstekens zonder stream-URL’s te wijzigen."
+}

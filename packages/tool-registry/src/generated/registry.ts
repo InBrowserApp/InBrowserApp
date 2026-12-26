@@ -98836,6 +98836,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-histogram", "exposure-triangle-practice"],
   },
   {
+    slug: "m3u-path-converter",
+    category: "audio",
+    secondaryCategories: ["text"],
+    icon: "list-music",
+    tags: [
+      "M3U path converter",
+      "M3U8 playlist",
+      "fix playlist paths",
+      "relative paths",
+      "Windows to Linux",
+      "playlist migration",
+      "extended M3U",
+      "folder prefix",
+      "backslash",
+    ],
+    locales: {
+      ar: {
+        name: "محول مسارات قوائم M3U",
+        description:
+          "أصلح مسارات قوائم M3U وM3U8 بعد نقل الملفات. استبدل مجلدًا أو اجعل المسارات نسبية أو بدّل فواصل Windows وUnix دون تغيير روابط البث.",
+      },
+      de: {
+        name: "M3U-Wiedergabelisten-Pfade umwandeln",
+        description:
+          "Pfade in M3U- und M3U8-Wiedergabelisten nach dem Verschieben von Dateien korrigieren. Ordner ersetzen, Pfade relativ machen oder zwischen Windows- und Unix-Trennzeichen wechseln, ohne Stream-URLs zu ändern.",
+      },
+      en: {
+        name: "M3U Playlist Path Converter",
+        description:
+          "Fix M3U and M3U8 playlist paths after moving files. Replace a folder, make paths relative or switch Windows and Unix separators without changing stream URLs.",
+      },
+      es: {
+        name: "Conversor de rutas de listas M3U",
+        description:
+          "Corrige rutas de listas M3U y M3U8 después de mover archivos. Sustituye una carpeta, convierte rutas en relativas o cambia los separadores de Windows y Unix sin modificar las URL de transmisión.",
+      },
+      fr: {
+        name: "Convertisseur de chemins de listes M3U",
+        description:
+          "Corrigez les chemins des listes M3U et M3U8 après un déplacement de fichiers. Remplacez un dossier, rendez les chemins relatifs ou changez les séparateurs Windows et Unix sans modifier les URL de flux.",
+      },
+      he: {
+        name: "ממיר נתיבי רשימות השמעה M3U",
+        description:
+          "תיקון נתיבי רשימות M3U ו־M3U8 לאחר העברת קבצים. החלפת תיקייה, יצירת נתיבים יחסיים או שינוי מפרידים של Windows ו־Unix בלי לשנות כתובות שידור.",
+      },
+      hi: {
+        name: "M3U प्लेलिस्ट पाथ कन्वर्टर",
+        description:
+          "फ़ाइलें ले जाने के बाद M3U और M3U8 प्लेलिस्ट के पाथ ठीक करें। स्ट्रीम URL बदले बिना फ़ोल्डर बदलें, पाथ सापेक्ष बनाएँ या Windows और Unix के सेपरेटर बदलें।",
+      },
+      id: {
+        name: "Pengonversi Jalur Daftar Putar M3U",
+        description:
+          "Perbaiki jalur daftar putar M3U dan M3U8 setelah memindahkan file. Ganti folder, buat jalur relatif, atau ubah pemisah Windows dan Unix tanpa mengubah URL streaming.",
+      },
+      it: {
+        name: "Convertitore di percorsi per playlist M3U",
+        description:
+          "Correggi i percorsi delle playlist M3U e M3U8 dopo aver spostato i file. Sostituisci una cartella, rendi relativi i percorsi o cambia i separatori Windows e Unix senza modificare gli URL dei flussi.",
+      },
+      ja: {
+        name: "M3Uプレイリストパス変換",
+        description:
+          "ファイル移動後のM3U・M3U8プレイリストのパスを修正します。フォルダーの置換、相対パス化、WindowsとUnixの区切り文字の切り替えができ、ストリームURLは変わりません。",
+      },
+      ko: {
+        name: "M3U 재생 목록 경로 변환기",
+        description:
+          "파일을 옮긴 후 M3U 및 M3U8 재생 목록 경로를 수정합니다. 폴더를 바꾸거나 상대 경로로 만들고 Windows와 Unix 구분자를 전환해도 스트림 URL은 그대로 유지됩니다.",
+      },
+      ms: {
+        name: "Penukar Laluan Senarai Main M3U",
+        description:
+          "Baiki laluan senarai main M3U dan M3U8 selepas memindahkan fail. Ganti folder, jadikan laluan relatif atau tukar pemisah Windows dan Unix tanpa mengubah URL strim.",
+      },
+      nl: {
+        name: "M3U-afspeellijstpaden converteren",
+        description:
+          "Herstel paden in M3U- en M3U8-afspeellijsten na het verplaatsen van bestanden. Vervang een map, maak paden relatief of wissel tussen Windows- en Unix-scheidingstekens zonder stream-URL’s te wijzigen.",
+      },
+      no: {
+        name: "Stikonverterer for M3U-spillelister",
+        description:
+          "Rett opp stier i M3U- og M3U8-spillelister etter flytting av filer. Erstatt en mappe, lag relative stier eller bytt skilletegn mellom Windows og Unix uten å endre strømmeadresser.",
+      },
+      pl: {
+        name: "Konwerter ścieżek list odtwarzania M3U",
+        description:
+          "Popraw ścieżki list M3U i M3U8 po przeniesieniu plików. Zastąp folder, ustaw ścieżki względne lub zmień separatory Windows i Unix bez zmiany adresów strumieni.",
+      },
+      pt: {
+        name: "Conversor de caminhos de listas M3U",
+        description:
+          "Corrija caminhos de listas M3U e M3U8 após mover arquivos. Substitua uma pasta, torne os caminhos relativos ou altere os separadores do Windows e Unix sem modificar URLs de transmissão.",
+      },
+      ru: {
+        name: "Конвертер путей плейлистов M3U",
+        description:
+          "Исправьте пути в плейлистах M3U и M3U8 после перемещения файлов. Замените папку, сделайте пути относительными или смените разделители Windows и Unix, не меняя URL потоков.",
+      },
+      sv: {
+        name: "Konvertera sökvägar i M3U-spellistor",
+        description:
+          "Rätta sökvägar i M3U- och M3U8-spellistor när filer har flyttats. Ersätt en mapp, gör sökvägar relativa eller byt mellan Windows- och Unix-avgränsare utan att ändra strömningsadresser.",
+      },
+      th: {
+        name: "ตัวแปลงพาธเพลย์ลิสต์ M3U",
+        description:
+          "แก้พาธเพลย์ลิสต์ M3U และ M3U8 หลังย้ายไฟล์ แทนที่โฟลเดอร์ เปลี่ยนเป็นพาธสัมพัทธ์ หรือสลับตัวคั่น Windows และ Unix โดยไม่เปลี่ยน URL สตรีม",
+      },
+      tr: {
+        name: "M3U Çalma Listesi Yol Dönüştürücü",
+        description:
+          "Dosyaları taşıdıktan sonra M3U ve M3U8 çalma listesi yollarını düzeltin. Akış URL’lerini değiştirmeden klasörü değiştirin, yolları göreli yapın veya Windows ve Unix ayırıcılarını değiştirin.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi đường dẫn danh sách phát M3U",
+        description:
+          "Sửa đường dẫn danh sách phát M3U và M3U8 sau khi di chuyển tệp. Thay thư mục, tạo đường dẫn tương đối hoặc đổi dấu phân cách Windows và Unix mà không thay đổi URL luồng.",
+      },
+      "zh-CN": {
+        name: "M3U 播放列表路径转换器",
+        description:
+          "移动文件后修复 M3U 和 M3U8 播放列表路径。替换文件夹、转为相对路径或切换 Windows 和 Unix 分隔符，同时保持流媒体 URL 不变。",
+      },
+      "zh-TW": {
+        name: "M3U 播放清單路徑轉換器",
+        description:
+          "移動檔案後修復 M3U 和 M3U8 播放清單路徑。取代資料夾、轉為相對路徑或切換 Windows 和 Unix 分隔符號，串流網址保持不變。",
+      },
+    },
+    relatedTools: [
+      "audio-file-player",
+      "file-list-generator",
+      "text-encoding-converter",
+      "find-and-replace-text",
+    ],
+  },
+  {
     slug: "mac-address-block-lookup",
     category: "network",
     icon: "blocks",
@@ -286274,6 +286414,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["photography-planning"],
     relatedTools: ["image-histogram", "exposure-triangle-practice"],
+  },
+  "m3u-path-converter": {
+    slug: "m3u-path-converter",
+    category: "audio",
+    secondaryCategories: ["text"],
+    icon: "list-music",
+    tags: [
+      "M3U path converter",
+      "M3U8 playlist",
+      "fix playlist paths",
+      "relative paths",
+      "Windows to Linux",
+      "playlist migration",
+      "extended M3U",
+      "folder prefix",
+      "backslash",
+    ],
+    locales: {
+      ar: {
+        name: "محول مسارات قوائم M3U",
+        description:
+          "أصلح مسارات قوائم M3U وM3U8 بعد نقل الملفات. استبدل مجلدًا أو اجعل المسارات نسبية أو بدّل فواصل Windows وUnix دون تغيير روابط البث.",
+      },
+      de: {
+        name: "M3U-Wiedergabelisten-Pfade umwandeln",
+        description:
+          "Pfade in M3U- und M3U8-Wiedergabelisten nach dem Verschieben von Dateien korrigieren. Ordner ersetzen, Pfade relativ machen oder zwischen Windows- und Unix-Trennzeichen wechseln, ohne Stream-URLs zu ändern.",
+      },
+      en: {
+        name: "M3U Playlist Path Converter",
+        description:
+          "Fix M3U and M3U8 playlist paths after moving files. Replace a folder, make paths relative or switch Windows and Unix separators without changing stream URLs.",
+      },
+      es: {
+        name: "Conversor de rutas de listas M3U",
+        description:
+          "Corrige rutas de listas M3U y M3U8 después de mover archivos. Sustituye una carpeta, convierte rutas en relativas o cambia los separadores de Windows y Unix sin modificar las URL de transmisión.",
+      },
+      fr: {
+        name: "Convertisseur de chemins de listes M3U",
+        description:
+          "Corrigez les chemins des listes M3U et M3U8 après un déplacement de fichiers. Remplacez un dossier, rendez les chemins relatifs ou changez les séparateurs Windows et Unix sans modifier les URL de flux.",
+      },
+      he: {
+        name: "ממיר נתיבי רשימות השמעה M3U",
+        description:
+          "תיקון נתיבי רשימות M3U ו־M3U8 לאחר העברת קבצים. החלפת תיקייה, יצירת נתיבים יחסיים או שינוי מפרידים של Windows ו־Unix בלי לשנות כתובות שידור.",
+      },
+      hi: {
+        name: "M3U प्लेलिस्ट पाथ कन्वर्टर",
+        description:
+          "फ़ाइलें ले जाने के बाद M3U और M3U8 प्लेलिस्ट के पाथ ठीक करें। स्ट्रीम URL बदले बिना फ़ोल्डर बदलें, पाथ सापेक्ष बनाएँ या Windows और Unix के सेपरेटर बदलें।",
+      },
+      id: {
+        name: "Pengonversi Jalur Daftar Putar M3U",
+        description:
+          "Perbaiki jalur daftar putar M3U dan M3U8 setelah memindahkan file. Ganti folder, buat jalur relatif, atau ubah pemisah Windows dan Unix tanpa mengubah URL streaming.",
+      },
+      it: {
+        name: "Convertitore di percorsi per playlist M3U",
+        description:
+          "Correggi i percorsi delle playlist M3U e M3U8 dopo aver spostato i file. Sostituisci una cartella, rendi relativi i percorsi o cambia i separatori Windows e Unix senza modificare gli URL dei flussi.",
+      },
+      ja: {
+        name: "M3Uプレイリストパス変換",
+        description:
+          "ファイル移動後のM3U・M3U8プレイリストのパスを修正します。フォルダーの置換、相対パス化、WindowsとUnixの区切り文字の切り替えができ、ストリームURLは変わりません。",
+      },
+      ko: {
+        name: "M3U 재생 목록 경로 변환기",
+        description:
+          "파일을 옮긴 후 M3U 및 M3U8 재생 목록 경로를 수정합니다. 폴더를 바꾸거나 상대 경로로 만들고 Windows와 Unix 구분자를 전환해도 스트림 URL은 그대로 유지됩니다.",
+      },
+      ms: {
+        name: "Penukar Laluan Senarai Main M3U",
+        description:
+          "Baiki laluan senarai main M3U dan M3U8 selepas memindahkan fail. Ganti folder, jadikan laluan relatif atau tukar pemisah Windows dan Unix tanpa mengubah URL strim.",
+      },
+      nl: {
+        name: "M3U-afspeellijstpaden converteren",
+        description:
+          "Herstel paden in M3U- en M3U8-afspeellijsten na het verplaatsen van bestanden. Vervang een map, maak paden relatief of wissel tussen Windows- en Unix-scheidingstekens zonder stream-URL’s te wijzigen.",
+      },
+      no: {
+        name: "Stikonverterer for M3U-spillelister",
+        description:
+          "Rett opp stier i M3U- og M3U8-spillelister etter flytting av filer. Erstatt en mappe, lag relative stier eller bytt skilletegn mellom Windows og Unix uten å endre strømmeadresser.",
+      },
+      pl: {
+        name: "Konwerter ścieżek list odtwarzania M3U",
+        description:
+          "Popraw ścieżki list M3U i M3U8 po przeniesieniu plików. Zastąp folder, ustaw ścieżki względne lub zmień separatory Windows i Unix bez zmiany adresów strumieni.",
+      },
+      pt: {
+        name: "Conversor de caminhos de listas M3U",
+        description:
+          "Corrija caminhos de listas M3U e M3U8 após mover arquivos. Substitua uma pasta, torne os caminhos relativos ou altere os separadores do Windows e Unix sem modificar URLs de transmissão.",
+      },
+      ru: {
+        name: "Конвертер путей плейлистов M3U",
+        description:
+          "Исправьте пути в плейлистах M3U и M3U8 после перемещения файлов. Замените папку, сделайте пути относительными или смените разделители Windows и Unix, не меняя URL потоков.",
+      },
+      sv: {
+        name: "Konvertera sökvägar i M3U-spellistor",
+        description:
+          "Rätta sökvägar i M3U- och M3U8-spellistor när filer har flyttats. Ersätt en mapp, gör sökvägar relativa eller byt mellan Windows- och Unix-avgränsare utan att ändra strömningsadresser.",
+      },
+      th: {
+        name: "ตัวแปลงพาธเพลย์ลิสต์ M3U",
+        description:
+          "แก้พาธเพลย์ลิสต์ M3U และ M3U8 หลังย้ายไฟล์ แทนที่โฟลเดอร์ เปลี่ยนเป็นพาธสัมพัทธ์ หรือสลับตัวคั่น Windows และ Unix โดยไม่เปลี่ยน URL สตรีม",
+      },
+      tr: {
+        name: "M3U Çalma Listesi Yol Dönüştürücü",
+        description:
+          "Dosyaları taşıdıktan sonra M3U ve M3U8 çalma listesi yollarını düzeltin. Akış URL’lerini değiştirmeden klasörü değiştirin, yolları göreli yapın veya Windows ve Unix ayırıcılarını değiştirin.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi đường dẫn danh sách phát M3U",
+        description:
+          "Sửa đường dẫn danh sách phát M3U và M3U8 sau khi di chuyển tệp. Thay thư mục, tạo đường dẫn tương đối hoặc đổi dấu phân cách Windows và Unix mà không thay đổi URL luồng.",
+      },
+      "zh-CN": {
+        name: "M3U 播放列表路径转换器",
+        description:
+          "移动文件后修复 M3U 和 M3U8 播放列表路径。替换文件夹、转为相对路径或切换 Windows 和 Unix 分隔符，同时保持流媒体 URL 不变。",
+      },
+      "zh-TW": {
+        name: "M3U 播放清單路徑轉換器",
+        description:
+          "移動檔案後修復 M3U 和 M3U8 播放清單路徑。取代資料夾、轉為相對路徑或切換 Windows 和 Unix 分隔符號，串流網址保持不變。",
+      },
+    },
+    relatedTools: [
+      "audio-file-player",
+      "file-list-generator",
+      "text-encoding-converter",
+      "find-and-replace-text",
+    ],
   },
   "mac-address-block-lookup": {
     slug: "mac-address-block-lookup",

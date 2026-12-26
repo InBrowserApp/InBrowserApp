@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera sökvägar i M3U-spellistor",
+  "description": "Rätta sökvägar i M3U- och M3U8-spellistor när filer har flyttats. Ersätt en mapp, gör sökvägar relativa eller byt mellan Windows- och Unix-avgränsare utan att ändra strömningsadresser."
+}

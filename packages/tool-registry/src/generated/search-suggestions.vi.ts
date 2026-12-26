@@ -3688,6 +3688,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lut-preview",
   },
   {
+    category: "audio",
+    name: "Công cụ chuyển đổi đường dẫn danh sách phát M3U",
+    slug: "m3u-path-converter",
+  },
+  {
     category: "network",
     name: "Tra cứu khối địa chỉ MAC",
     slug: "mac-address-block-lookup",
