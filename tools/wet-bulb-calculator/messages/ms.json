@@ -1,0 +1,21 @@
+{
+  "readings": "Keadaan udara",
+  "reset": "Pulihkan contoh",
+  "air": "Suhu udara (bebuli kering)",
+  "humidity": "Kelembapan relatif",
+  "pressure": "Tekanan stesen",
+  "hint": "Gunakan tekanan setempat sebelum pembetulan ke paras laut. Nilai lalai ialah tekanan piawai paras laut.",
+  "airError": "Masukkan suhu dari −40 hingga 60 °C atau −40 hingga 140 °F.",
+  "humidityError": "Masukkan kelembapan relatif dari 1% hingga 100%.",
+  "pressureError": "Masukkan tekanan setempat dari 500 hingga 1100 hPa.",
+  "result": "Suhu bebuli basah",
+  "difference": "Beza bebuli kering dan basah",
+  "ratio": "Nisbah kelembapan",
+  "enthalpy": "Entalpi udara lembap",
+  "basis": "Kedua-dua nilai per kg merujuk kepada satu kilogram udara kering.",
+  "empty": "Isi ketiga-tiga bacaan untuk melihat anggaran.",
+  "note": "Anggaran ini bukan suhu bebuli basah glob (WBGT). Jangan gunakannya untuk menetapkan had kerja atau senaman.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,21 @@
+{
+  "readings": "Condiciones del aire",
+  "reset": "Restaurar ejemplo",
+  "air": "Temperatura del aire (bulbo seco)",
+  "humidity": "Humedad relativa",
+  "pressure": "Presión de estación",
+  "hint": "Usa la presión local sin corregir al nivel del mar. El valor inicial es la presión estándar al nivel del mar.",
+  "airError": "Introduce una temperatura de −40 a 60 °C o de −40 a 140 °F.",
+  "humidityError": "Introduce una humedad relativa del 1 % al 100 %.",
+  "pressureError": "Introduce una presión local de 500 a 1100 hPa.",
+  "result": "Temperatura de bulbo húmedo",
+  "difference": "Bulbo seco menos bulbo húmedo",
+  "ratio": "Razón de humedad",
+  "enthalpy": "Entalpía del aire húmedo",
+  "basis": "Ambos valores por kg se refieren a un kilogramo de aire seco.",
+  "empty": "Completa las tres mediciones para ver la estimación.",
+  "note": "Esta estimación no es la temperatura de globo y bulbo húmedo (WBGT). No la uses para establecer límites de trabajo o ejercicio.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Error al copiar"
+}

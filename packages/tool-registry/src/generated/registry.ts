@@ -181376,6 +181376,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "wet-bulb-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "wet bulb calculator",
+      "wet-bulb temperature",
+      "dry bulb",
+      "relative humidity",
+      "wet bulb depression",
+      "psychrometric calculator",
+      "humidity ratio",
+      "moist air enthalpy",
+      "evaporative cooling",
+      "HVAC",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة درجة حرارة البصيلة الرطبة",
+        description:
+          "قدّر درجة حرارة البصيلة الرطبة من حرارة الهواء والرطوبة النسبية والضغط المحلي، واعرف نسبة الرطوبة وإنثالبي الهواء الرطب.",
+      },
+      de: {
+        name: "Feuchtkugeltemperatur-Rechner",
+        description:
+          "Feuchtkugeltemperatur in °C und °F aus Lufttemperatur, relativer Feuchte und Stationsdruck schätzen. Verdunstungskühlung, Feuchtegehalt und Enthalpie anzeigen.",
+      },
+      en: {
+        name: "Wet Bulb Calculator",
+        description:
+          "Estimate wet-bulb temperature in °C and °F from air temperature, relative humidity and local pressure. See evaporative cooling potential, humidity ratio and enthalpy.",
+      },
+      es: {
+        name: "Calculadora de temperatura de bulbo húmedo",
+        description:
+          "Estima la temperatura de bulbo húmedo en °C y °F a partir de la temperatura del aire, la humedad relativa y la presión local. Consulta el potencial de enfriamiento evaporativo, la razón de humedad y la entalpía.",
+      },
+      fr: {
+        name: "Calculateur de température humide",
+        description:
+          "Estimez la température humide en °C et °F à partir de la température de l’air, de l’humidité relative et de la pression locale. Consultez le potentiel de refroidissement par évaporation, le rapport d’humidité et l’enthalpie.",
+      },
+      he: {
+        name: "מחשבון טמפרטורת מדחום לח",
+        description:
+          "הערכת טמפרטורת מדחום לח לפי טמפרטורת האוויר, לחות יחסית ולחץ מקומי, לצד יחס הלחות ואנתלפיית האוויר הלח.",
+      },
+      hi: {
+        name: "वेट बल्ब तापमान कैलकुलेटर",
+        description:
+          "हवा के तापमान, सापेक्ष आर्द्रता और स्थानीय दबाव से वेट बल्ब तापमान का अनुमान लगाएं और आर्द्रता अनुपात व नम हवा की एन्थैल्पी देखें।",
+      },
+      id: {
+        name: "Kalkulator Suhu Bola Basah",
+        description:
+          "Perkirakan suhu bola basah dalam °C dan °F dari suhu udara, kelembapan relatif, dan tekanan setempat. Lihat potensi pendinginan evaporatif, rasio kelembapan, dan entalpi.",
+      },
+      it: {
+        name: "Calcolatore della temperatura a bulbo umido",
+        description:
+          "Stima la temperatura a bulbo umido in °C e °F da temperatura dell’aria, umidità relativa e pressione locale. Visualizza il potenziale di raffrescamento evaporativo, il rapporto di umidità e l’entalpia.",
+      },
+      ja: {
+        name: "湿球温度計算機",
+        description:
+          "気温、相対湿度、現地気圧から湿球温度（°C・°F）を推定し、蒸発冷却の可能性、絶対湿度、エンタルピーを確認します。",
+      },
+      ko: {
+        name: "습구 온도 계산기",
+        description:
+          "기온, 상대 습도와 현지 기압으로 습구 온도(°C, °F)를 추정하고 증발 냉각 가능성, 절대 습도와 엔탈피를 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Suhu Bebuli Basah",
+        description:
+          "Anggarkan suhu bebuli basah dalam °C dan °F daripada suhu udara, kelembapan relatif dan tekanan setempat. Lihat potensi penyejukan penyejatan, nisbah kelembapan dan entalpi.",
+      },
+      nl: {
+        name: "Natteboltemperatuur berekenen",
+        description:
+          "Schat de natteboltemperatuur in °C en °F op basis van luchttemperatuur, relatieve luchtvochtigheid en lokale druk. Bekijk het koelpotentieel door verdamping, het vochtgehalte en de enthalpie.",
+      },
+      no: {
+        name: "Våttemperaturkalkulator",
+        description:
+          "Beregn et anslag for våttemperatur fra lufttemperatur, relativ fuktighet og lokalt trykk, og se fuktinnhold og entalpi.",
+      },
+      pl: {
+        name: "Kalkulator temperatury termometru mokrego",
+        description:
+          "Oszacuj temperaturę termometru mokrego na podstawie temperatury powietrza, wilgotności względnej i ciśnienia lokalnego oraz sprawdź zawartość wilgoci i entalpię.",
+      },
+      pt: {
+        name: "Calculadora de temperatura de bulbo úmido",
+        description:
+          "Estime a temperatura de bulbo úmido em °C e °F a partir da temperatura do ar, da umidade relativa e da pressão local. Veja o potencial de resfriamento evaporativo, a razão de umidade e a entalpia.",
+      },
+      ru: {
+        name: "Калькулятор температуры влажного термометра",
+        description:
+          "Оцените температуру влажного термометра по температуре воздуха, относительной влажности и местному давлению, а также влагосодержание и энтальпию влажного воздуха.",
+      },
+      sv: {
+        name: "Kalkylator för våttemperatur",
+        description:
+          "Uppskatta våttemperaturen i °C och °F utifrån lufttemperatur, relativ luftfuktighet och lokalt tryck. Se potentialen för evaporativ kylning, fukthalt och entalpi.",
+      },
+      th: {
+        name: "เครื่องคำนวณอุณหภูมิกระเปาะเปียก",
+        description:
+          "ประมาณอุณหภูมิกระเปาะเปียกเป็น °C และ °F จากอุณหภูมิอากาศ ความชื้นสัมพัทธ์ และความกดอากาศ ณ จุดวัด พร้อมดูศักยภาพการทำความเย็นด้วยการระเหย อัตราส่วนความชื้น และเอนทัลปี",
+      },
+      tr: {
+        name: "Yaş Termometre Hesaplayıcı",
+        description:
+          "Hava sıcaklığı, bağıl nem ve yerel basınçtan yaş termometre sıcaklığını tahmin edin; nem oranını ve nemli hava entalpisini görün.",
+      },
+      vi: {
+        name: "Máy tính nhiệt độ bầu ướt",
+        description:
+          "Ước tính nhiệt độ bầu ướt theo °C và °F từ nhiệt độ không khí, độ ẩm tương đối và áp suất tại chỗ. Xem khả năng làm mát bay hơi, tỉ số ẩm và entanpi.",
+      },
+      "zh-CN": {
+        name: "湿球温度计算器",
+        description:
+          "根据气温、相对湿度和当地气压估算湿球温度（°C 和 °F），查看蒸发冷却潜力、含湿量和焓。",
+      },
+      "zh-TW": {
+        name: "濕球溫度計算器",
+        description:
+          "依氣溫、相對濕度和當地氣壓估算濕球溫度（°C 與 °F），查看蒸發冷卻潛力、含濕量和焓。",
+      },
+    },
+    relatedTools: [
+      "dew-point-calculator",
+      "heat-index-calculator",
+      "air-changes-per-hour-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "wgs84-gcj02-converter",
     category: "geo",
     icon: "arrow-left-right",
@@ -368673,6 +368813,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "standard-deviation-percentile-calculator",
       "unit-price-calculator",
       "percentage-change-calculator",
+    ],
+  },
+  "wet-bulb-calculator": {
+    slug: "wet-bulb-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "wet bulb calculator",
+      "wet-bulb temperature",
+      "dry bulb",
+      "relative humidity",
+      "wet bulb depression",
+      "psychrometric calculator",
+      "humidity ratio",
+      "moist air enthalpy",
+      "evaporative cooling",
+      "HVAC",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة درجة حرارة البصيلة الرطبة",
+        description:
+          "قدّر درجة حرارة البصيلة الرطبة من حرارة الهواء والرطوبة النسبية والضغط المحلي، واعرف نسبة الرطوبة وإنثالبي الهواء الرطب.",
+      },
+      de: {
+        name: "Feuchtkugeltemperatur-Rechner",
+        description:
+          "Feuchtkugeltemperatur in °C und °F aus Lufttemperatur, relativer Feuchte und Stationsdruck schätzen. Verdunstungskühlung, Feuchtegehalt und Enthalpie anzeigen.",
+      },
+      en: {
+        name: "Wet Bulb Calculator",
+        description:
+          "Estimate wet-bulb temperature in °C and °F from air temperature, relative humidity and local pressure. See evaporative cooling potential, humidity ratio and enthalpy.",
+      },
+      es: {
+        name: "Calculadora de temperatura de bulbo húmedo",
+        description:
+          "Estima la temperatura de bulbo húmedo en °C y °F a partir de la temperatura del aire, la humedad relativa y la presión local. Consulta el potencial de enfriamiento evaporativo, la razón de humedad y la entalpía.",
+      },
+      fr: {
+        name: "Calculateur de température humide",
+        description:
+          "Estimez la température humide en °C et °F à partir de la température de l’air, de l’humidité relative et de la pression locale. Consultez le potentiel de refroidissement par évaporation, le rapport d’humidité et l’enthalpie.",
+      },
+      he: {
+        name: "מחשבון טמפרטורת מדחום לח",
+        description:
+          "הערכת טמפרטורת מדחום לח לפי טמפרטורת האוויר, לחות יחסית ולחץ מקומי, לצד יחס הלחות ואנתלפיית האוויר הלח.",
+      },
+      hi: {
+        name: "वेट बल्ब तापमान कैलकुलेटर",
+        description:
+          "हवा के तापमान, सापेक्ष आर्द्रता और स्थानीय दबाव से वेट बल्ब तापमान का अनुमान लगाएं और आर्द्रता अनुपात व नम हवा की एन्थैल्पी देखें।",
+      },
+      id: {
+        name: "Kalkulator Suhu Bola Basah",
+        description:
+          "Perkirakan suhu bola basah dalam °C dan °F dari suhu udara, kelembapan relatif, dan tekanan setempat. Lihat potensi pendinginan evaporatif, rasio kelembapan, dan entalpi.",
+      },
+      it: {
+        name: "Calcolatore della temperatura a bulbo umido",
+        description:
+          "Stima la temperatura a bulbo umido in °C e °F da temperatura dell’aria, umidità relativa e pressione locale. Visualizza il potenziale di raffrescamento evaporativo, il rapporto di umidità e l’entalpia.",
+      },
+      ja: {
+        name: "湿球温度計算機",
+        description:
+          "気温、相対湿度、現地気圧から湿球温度（°C・°F）を推定し、蒸発冷却の可能性、絶対湿度、エンタルピーを確認します。",
+      },
+      ko: {
+        name: "습구 온도 계산기",
+        description:
+          "기온, 상대 습도와 현지 기압으로 습구 온도(°C, °F)를 추정하고 증발 냉각 가능성, 절대 습도와 엔탈피를 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Suhu Bebuli Basah",
+        description:
+          "Anggarkan suhu bebuli basah dalam °C dan °F daripada suhu udara, kelembapan relatif dan tekanan setempat. Lihat potensi penyejukan penyejatan, nisbah kelembapan dan entalpi.",
+      },
+      nl: {
+        name: "Natteboltemperatuur berekenen",
+        description:
+          "Schat de natteboltemperatuur in °C en °F op basis van luchttemperatuur, relatieve luchtvochtigheid en lokale druk. Bekijk het koelpotentieel door verdamping, het vochtgehalte en de enthalpie.",
+      },
+      no: {
+        name: "Våttemperaturkalkulator",
+        description:
+          "Beregn et anslag for våttemperatur fra lufttemperatur, relativ fuktighet og lokalt trykk, og se fuktinnhold og entalpi.",
+      },
+      pl: {
+        name: "Kalkulator temperatury termometru mokrego",
+        description:
+          "Oszacuj temperaturę termometru mokrego na podstawie temperatury powietrza, wilgotności względnej i ciśnienia lokalnego oraz sprawdź zawartość wilgoci i entalpię.",
+      },
+      pt: {
+        name: "Calculadora de temperatura de bulbo úmido",
+        description:
+          "Estime a temperatura de bulbo úmido em °C e °F a partir da temperatura do ar, da umidade relativa e da pressão local. Veja o potencial de resfriamento evaporativo, a razão de umidade e a entalpia.",
+      },
+      ru: {
+        name: "Калькулятор температуры влажного термометра",
+        description:
+          "Оцените температуру влажного термометра по температуре воздуха, относительной влажности и местному давлению, а также влагосодержание и энтальпию влажного воздуха.",
+      },
+      sv: {
+        name: "Kalkylator för våttemperatur",
+        description:
+          "Uppskatta våttemperaturen i °C och °F utifrån lufttemperatur, relativ luftfuktighet och lokalt tryck. Se potentialen för evaporativ kylning, fukthalt och entalpi.",
+      },
+      th: {
+        name: "เครื่องคำนวณอุณหภูมิกระเปาะเปียก",
+        description:
+          "ประมาณอุณหภูมิกระเปาะเปียกเป็น °C และ °F จากอุณหภูมิอากาศ ความชื้นสัมพัทธ์ และความกดอากาศ ณ จุดวัด พร้อมดูศักยภาพการทำความเย็นด้วยการระเหย อัตราส่วนความชื้น และเอนทัลปี",
+      },
+      tr: {
+        name: "Yaş Termometre Hesaplayıcı",
+        description:
+          "Hava sıcaklığı, bağıl nem ve yerel basınçtan yaş termometre sıcaklığını tahmin edin; nem oranını ve nemli hava entalpisini görün.",
+      },
+      vi: {
+        name: "Máy tính nhiệt độ bầu ướt",
+        description:
+          "Ước tính nhiệt độ bầu ướt theo °C và °F từ nhiệt độ không khí, độ ẩm tương đối và áp suất tại chỗ. Xem khả năng làm mát bay hơi, tỉ số ẩm và entanpi.",
+      },
+      "zh-CN": {
+        name: "湿球温度计算器",
+        description:
+          "根据气温、相对湿度和当地气压估算湿球温度（°C 和 °F），查看蒸发冷却潜力、含湿量和焓。",
+      },
+      "zh-TW": {
+        name: "濕球溫度計算器",
+        description:
+          "依氣溫、相對濕度和當地氣壓估算濕球溫度（°C 與 °F），查看蒸發冷卻潛力、含濕量和焓。",
+      },
+    },
+    relatedTools: [
+      "dew-point-calculator",
+      "heat-index-calculator",
+      "air-changes-per-hour-calculator",
+      "unit-converter",
     ],
   },
   "wgs84-gcj02-converter": {

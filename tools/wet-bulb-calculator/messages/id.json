@@ -1,0 +1,21 @@
+{
+  "readings": "Kondisi udara",
+  "reset": "Pulihkan contoh",
+  "air": "Suhu udara (bola kering)",
+  "humidity": "Kelembapan relatif",
+  "pressure": "Tekanan stasiun",
+  "hint": "Gunakan tekanan setempat sebelum dikoreksi ke permukaan laut. Nilai awal adalah tekanan standar permukaan laut.",
+  "airError": "Masukkan suhu dari −40 hingga 60 °C atau −40 hingga 140 °F.",
+  "humidityError": "Masukkan kelembapan relatif dari 1% hingga 100%.",
+  "pressureError": "Masukkan tekanan setempat dari 500 hingga 1100 hPa.",
+  "result": "Suhu bola basah",
+  "difference": "Selisih bola kering dan basah",
+  "ratio": "Rasio kelembapan",
+  "enthalpy": "Entalpi udara lembap",
+  "basis": "Kedua nilai per kg mengacu pada satu kilogram udara kering.",
+  "empty": "Isi ketiga pembacaan untuk melihat perkiraan.",
+  "note": "Perkiraan ini bukan suhu bola basah dan bola hitam (WBGT). Jangan gunakan untuk menentukan batas kerja atau olahraga.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

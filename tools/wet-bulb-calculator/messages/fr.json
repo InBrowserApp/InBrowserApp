@@ -1,0 +1,21 @@
+{
+  "readings": "Conditions de l’air",
+  "reset": "Rétablir l’exemple",
+  "air": "Température de l’air (bulbe sec)",
+  "humidity": "Humidité relative",
+  "pressure": "Pression à la station",
+  "hint": "Utilisez la pression locale avant correction au niveau de la mer. Par défaut : pression standard au niveau de la mer.",
+  "airError": "Saisissez une température de −40 à 60 °C ou de −40 à 140 °F.",
+  "humidityError": "Saisissez une humidité relative de 1 % à 100 %.",
+  "pressureError": "Saisissez une pression locale de 500 à 1100 hPa.",
+  "result": "Température humide",
+  "difference": "Bulbe sec moins bulbe humide",
+  "ratio": "Rapport d’humidité",
+  "enthalpy": "Enthalpie de l’air humide",
+  "basis": "Les deux valeurs par kg se rapportent à un kilogramme d’air sec.",
+  "empty": "Renseignez les trois mesures pour afficher l’estimation.",
+  "note": "Cette estimation n’est pas la température au thermomètre-globe mouillé (WBGT). Ne l’utilisez pas pour fixer des limites de travail ou d’exercice.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

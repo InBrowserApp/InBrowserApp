@@ -124294,6 +124294,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "wet-bulb-calculator",
+    language: "ar",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "de",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "en",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "es",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "fr",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "he",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "hi",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "id",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "it",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "ja",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "ko",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "ms",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "nl",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "no",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "pl",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "pt",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "ru",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "sv",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "th",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "tr",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "vi",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "wet-bulb-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "wgs84-gcj02-converter",
     language: "ar",
   },

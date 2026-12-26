@@ -1,0 +1,21 @@
+{
+  "readings": "Điều kiện không khí",
+  "reset": "Khôi phục ví dụ",
+  "air": "Nhiệt độ không khí (bầu khô)",
+  "humidity": "Độ ẩm tương đối",
+  "pressure": "Áp suất tại trạm",
+  "hint": "Dùng áp suất tại chỗ trước khi quy về mực nước biển. Mặc định là áp suất tiêu chuẩn ở mực nước biển.",
+  "airError": "Nhập nhiệt độ từ −40 đến 60 °C hoặc −40 đến 140 °F.",
+  "humidityError": "Nhập độ ẩm tương đối từ 1% đến 100%.",
+  "pressureError": "Nhập áp suất tại chỗ từ 500 đến 1100 hPa.",
+  "result": "Nhiệt độ bầu ướt",
+  "difference": "Chênh lệch bầu khô và bầu ướt",
+  "ratio": "Tỉ số ẩm",
+  "enthalpy": "Entanpi không khí ẩm",
+  "basis": "Cả hai giá trị trên mỗi kg đều tính theo một kg không khí khô.",
+  "empty": "Nhập đủ ba số đo để xem ước tính.",
+  "note": "Ước tính này không phải nhiệt độ cầu ướt bầu đen (WBGT). Không dùng để đặt giới hạn làm việc hoặc tập luyện.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

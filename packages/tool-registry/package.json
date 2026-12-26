@@ -1358,6 +1358,7 @@
     "@tool/webm-to-mp4-converter": "workspace:*",
     "@tool/wedding-seating-chart-maker": "workspace:*",
     "@tool/weighted-average-calculator": "workspace:*",
+    "@tool/wet-bulb-calculator": "workspace:*",
     "@tool/wgs84-gcj02-converter": "workspace:*",
     "@tool/whatsapp-chat-viewer": "workspace:*",
     "@tool/whatsapp-link-generator": "workspace:*",

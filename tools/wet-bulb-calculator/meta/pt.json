@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de temperatura de bulbo úmido",
+  "description": "Estime a temperatura de bulbo úmido em °C e °F a partir da temperatura do ar, da umidade relativa e da pressão local. Veja o potencial de resfriamento evaporativo, a razão de umidade e a entalpia."
+}

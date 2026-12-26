@@ -6758,6 +6758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "weighted-average-calculator",
   },
   {
+    category: "science",
+    name: "حاسبة درجة حرارة البصيلة الرطبة",
+    slug: "wet-bulb-calculator",
+  },
+  {
     category: "geo",
     name: "محوّل الإحداثيات بين WGS84 وGCJ‑02",
     slug: "wgs84-gcj02-converter",

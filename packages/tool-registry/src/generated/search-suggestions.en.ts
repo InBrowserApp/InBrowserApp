@@ -6758,6 +6758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "weighted-average-calculator",
   },
   {
+    category: "science",
+    name: "Wet Bulb Calculator",
+    slug: "wet-bulb-calculator",
+  },
+  {
     category: "geo",
     name: "WGS84 ↔ GCJ‑02 Coordinate Converter",
     slug: "wgs84-gcj02-converter",

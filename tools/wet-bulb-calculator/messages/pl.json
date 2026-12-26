@@ -1,0 +1,21 @@
+{
+  "readings": "Warunki powietrza",
+  "reset": "Przywróć przykład",
+  "air": "Temperatura powietrza (sucha)",
+  "humidity": "Wilgotność względna",
+  "pressure": "Ciśnienie na stacji",
+  "hint": "Użyj ciśnienia lokalnego przed przeliczeniem na poziom morza. Domyślnie podano standardowe ciśnienie na poziomie morza.",
+  "airError": "Podaj temperaturę od −40 do 60 °C lub od −40 do 140 °F.",
+  "humidityError": "Podaj wilgotność względną od 1% do 100%.",
+  "pressureError": "Podaj ciśnienie lokalne od 500 do 1100 hPa.",
+  "result": "Temperatura termometru mokrego",
+  "difference": "Różnica temperatur suchej i mokrej",
+  "ratio": "Zawartość wilgoci",
+  "enthalpy": "Entalpia wilgotnego powietrza",
+  "basis": "Obie wartości na kg odnoszą się do jednego kilograma suchego powietrza.",
+  "empty": "Uzupełnij trzy pomiary, aby zobaczyć wynik.",
+  "note": "To oszacowanie nie jest wskaźnikiem WBGT. Nie używaj go do ustalania limitów pracy ani ćwiczeń.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

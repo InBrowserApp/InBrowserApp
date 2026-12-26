@@ -1,0 +1,21 @@
+{
+  "readings": "Luchtcondities",
+  "reset": "Voorbeeld herstellen",
+  "air": "Luchttemperatuur (droge bol)",
+  "humidity": "Relatieve luchtvochtigheid",
+  "pressure": "Stationsdruk",
+  "hint": "Gebruik de lokale druk zonder correctie naar zeeniveau. De standaardwaarde is de standaarddruk op zeeniveau.",
+  "airError": "Voer een temperatuur in van −40 tot 60 °C of −40 tot 140 °F.",
+  "humidityError": "Voer een relatieve luchtvochtigheid in van 1% tot 100%.",
+  "pressureError": "Voer een lokale druk in van 500 tot 1100 hPa.",
+  "result": "Natteboltemperatuur",
+  "difference": "Droge bol min natte bol",
+  "ratio": "Vochtgehalte",
+  "enthalpy": "Enthalpie van vochtige lucht",
+  "basis": "Beide waarden per kg gelden voor één kilogram droge lucht.",
+  "empty": "Vul alle drie de metingen in om de schatting te zien.",
+  "note": "Deze schatting is niet de wet bulb globe temperature (WBGT). Gebruik haar niet om werk- of inspanningsgrenzen vast te stellen.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

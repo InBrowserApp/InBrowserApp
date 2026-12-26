@@ -6758,6 +6758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "weighted-average-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Suhu Bola Basah",
+    slug: "wet-bulb-calculator",
+  },
+  {
     category: "geo",
     name: "Konverter Koordinat WGS84 ↔ GCJ‑02",
     slug: "wgs84-gcj02-converter",

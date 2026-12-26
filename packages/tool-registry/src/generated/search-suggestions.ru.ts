@@ -6758,6 +6758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "weighted-average-calculator",
   },
   {
+    category: "science",
+    name: "Калькулятор температуры влажного термометра",
+    slug: "wet-bulb-calculator",
+  },
+  {
     category: "geo",
     name: "Конвертер координат WGS84 ↔ GCJ‑02",
     slug: "wgs84-gcj02-converter",
