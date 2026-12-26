@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för envägs-ANOVA",
+  "description": "Jämför medelvärden i oberoende grupper med envägs-ANOVA. Klistra in kolumner för att få F-statistik, p-värde, eta-kvadrat, ANOVA-tabell och gruppsammanfattningar."
+}

@@ -4248,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "one-rep-max-calculator",
   },
   {
+    category: "math",
+    name: "一元配置分散分析計算機",
+    slug: "one-way-anova-calculator",
+  },
+  {
     category: "time",
     name: "オンラインアラーム",
     slug: "online-alarm-clock",

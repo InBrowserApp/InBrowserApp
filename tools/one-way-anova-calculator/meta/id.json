@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator ANOVA Satu Arah",
+  "description": "Bandingkan rata-rata kelompok independen dengan ANOVA satu arah. Tempel kolom untuk mendapatkan statistik F, nilai p, eta kuadrat, tabel ANOVA, dan ringkasan kelompok."
+}

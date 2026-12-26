@@ -4248,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "one-rep-max-calculator",
   },
   {
+    category: "math",
+    name: "Однофакторный дисперсионный анализ (ANOVA)",
+    slug: "one-way-anova-calculator",
+  },
+  {
     category: "time",
     name: "Будильник онлайн",
     slug: "online-alarm-clock",

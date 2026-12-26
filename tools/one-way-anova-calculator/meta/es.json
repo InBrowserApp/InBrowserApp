@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora ANOVA de un factor",
+  "description": "Compare medias de grupos independientes con un ANOVA de un factor. Pegue columnas para obtener el estadístico F, el valor p, eta cuadrado, la tabla ANOVA y resúmenes de los grupos."
+}

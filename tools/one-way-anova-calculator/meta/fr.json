@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur ANOVA à un facteur",
+  "description": "Comparez les moyennes de groupes indépendants avec une ANOVA à un facteur. Collez des colonnes pour obtenir la statistique F, la valeur p, l’êta carré, le tableau ANOVA et les résumés des groupes."
+}

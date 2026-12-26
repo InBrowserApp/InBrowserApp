@@ -4248,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "one-rep-max-calculator",
   },
   {
+    category: "math",
+    name: "Máy tính ANOVA một yếu tố",
+    slug: "one-way-anova-calculator",
+  },
+  {
     category: "time",
     name: "Đồng hồ báo thức trực tuyến",
     slug: "online-alarm-clock",

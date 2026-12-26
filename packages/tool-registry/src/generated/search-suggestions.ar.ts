@@ -4248,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "one-rep-max-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة تحليل التباين أحادي الاتجاه",
+    slug: "one-way-anova-calculator",
+  },
+  {
     category: "time",
     name: "منبّه أون لاين",
     slug: "online-alarm-clock",

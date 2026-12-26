@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator jednoczynnikowej ANOVA",
+  "description": "Porównaj średnie niezależnych grup za pomocą jednoczynnikowej analizy wariancji. Wklej kolumny, aby uzyskać statystykę F, wartość p, eta kwadrat, tabelę ANOVA i podsumowania grup."
+}

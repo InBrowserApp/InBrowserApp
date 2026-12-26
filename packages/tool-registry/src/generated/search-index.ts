@@ -110416,6 +110416,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "one-way-anova-calculator",
+    category: "math",
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "one-way ANOVA",
+      "analysis of variance",
+      "single factor",
+      "F test",
+      "eta squared",
+      "group means",
+      "p-value",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تحليل التباين أحادي الاتجاه",
+        description:
+          "قارن متوسطات المجموعات المستقلة بتحليل التباين أحادي الاتجاه. الصق الأعمدة للحصول على إحصائية F والقيمة الاحتمالية ومربع إيتا وجدول ANOVA وملخصات المجموعات.",
+      },
+      de: {
+        name: "Rechner für einfaktorielle ANOVA",
+        description:
+          "Vergleichen Sie unabhängige Gruppenmittelwerte mit einer einfaktoriellen ANOVA. Fügen Sie Spalten ein, um F-Wert, p-Wert, Eta-Quadrat, ANOVA-Tabelle und Gruppenzusammenfassungen zu erhalten.",
+      },
+      en: {
+        name: "One-Way ANOVA Calculator",
+        description:
+          "Compare independent group means with a one-way ANOVA. Paste columns to get the F statistic, p-value, eta squared, ANOVA table and group summaries.",
+      },
+      es: {
+        name: "Calculadora ANOVA de un factor",
+        description:
+          "Compare medias de grupos independientes con un ANOVA de un factor. Pegue columnas para obtener el estadístico F, el valor p, eta cuadrado, la tabla ANOVA y resúmenes de los grupos.",
+      },
+      fr: {
+        name: "Calculateur ANOVA à un facteur",
+        description:
+          "Comparez les moyennes de groupes indépendants avec une ANOVA à un facteur. Collez des colonnes pour obtenir la statistique F, la valeur p, l’êta carré, le tableau ANOVA et les résumés des groupes.",
+      },
+      he: {
+        name: "מחשבון ניתוח שונות חד־כיווני",
+        description:
+          "השוואת ממוצעים של קבוצות בלתי תלויות באמצעות ניתוח שונות חד־כיווני. הדביקו עמודות לקבלת סטטיסטי F, ערך p, אטא בריבוע, טבלת ANOVA וסיכומי קבוצות.",
+      },
+      hi: {
+        name: "एकतरफ़ा ANOVA कैलकुलेटर",
+        description:
+          "एकतरफ़ा ANOVA से स्वतंत्र समूहों के माध्यों की तुलना करें। F सांख्यिकी, p-मूल्य, ईटा वर्ग, ANOVA तालिका और समूह सारांश पाने के लिए कॉलम पेस्ट करें।",
+      },
+      id: {
+        name: "Kalkulator ANOVA Satu Arah",
+        description:
+          "Bandingkan rata-rata kelompok independen dengan ANOVA satu arah. Tempel kolom untuk mendapatkan statistik F, nilai p, eta kuadrat, tabel ANOVA, dan ringkasan kelompok.",
+      },
+      it: {
+        name: "Calcolatore ANOVA a una via",
+        description:
+          "Confronta le medie di gruppi indipendenti con un’ANOVA a una via. Incolla le colonne per ottenere la statistica F, il valore p, eta quadrato, la tabella ANOVA e i riepiloghi dei gruppi.",
+      },
+      ja: {
+        name: "一元配置分散分析計算機",
+        description:
+          "独立したグループの平均を一元配置分散分析で比較します。列を貼り付けると、F値、p値、イータ二乗、分散分析表、各群の要約を表示します。",
+      },
+      ko: {
+        name: "일원분산분석 계산기",
+        description:
+          "독립 집단의 평균을 일원분산분석으로 비교합니다. 열을 붙여 넣으면 F 통계량, p값, 에타 제곱, 분산분석표와 집단 요약을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator ANOVA Sehala",
+        description:
+          "Bandingkan min kumpulan bebas dengan ANOVA sehala. Tampal lajur untuk mendapatkan statistik F, nilai p, eta kuasa dua, jadual ANOVA dan ringkasan kumpulan.",
+      },
+      nl: {
+        name: "Eenweg-ANOVA-calculator",
+        description:
+          "Vergelijk gemiddelden van onafhankelijke groepen met een eenweg-ANOVA. Plak kolommen voor de F-statistiek, p-waarde, eta-kwadraat, ANOVA-tabel en groepsoverzichten.",
+      },
+      no: {
+        name: "Kalkulator for enveis ANOVA",
+        description:
+          "Sammenlign gjennomsnitt i uavhengige grupper med en enveis ANOVA. Lim inn kolonner for å få F-statistikk, p-verdi, eta-kvadrat, ANOVA-tabell og gruppesammendrag.",
+      },
+      pl: {
+        name: "Kalkulator jednoczynnikowej ANOVA",
+        description:
+          "Porównaj średnie niezależnych grup za pomocą jednoczynnikowej analizy wariancji. Wklej kolumny, aby uzyskać statystykę F, wartość p, eta kwadrat, tabelę ANOVA i podsumowania grup.",
+      },
+      pt: {
+        name: "Calculadora de ANOVA de um fator",
+        description:
+          "Compare médias de grupos independentes com uma ANOVA de um fator. Cole colunas para obter a estatística F, o valor p, eta quadrado, a tabela ANOVA e resumos dos grupos.",
+      },
+      ru: {
+        name: "Однофакторный дисперсионный анализ (ANOVA)",
+        description:
+          "Сравните средние независимых групп с помощью однофакторного дисперсионного анализа. Вставьте столбцы, чтобы получить статистику F, p-значение, эта-квадрат, таблицу ANOVA и сводки по группам.",
+      },
+      sv: {
+        name: "Kalkylator för envägs-ANOVA",
+        description:
+          "Jämför medelvärden i oberoende grupper med envägs-ANOVA. Klistra in kolumner för att få F-statistik, p-värde, eta-kvadrat, ANOVA-tabell och gruppsammanfattningar.",
+      },
+      th: {
+        name: "เครื่องคำนวณ ANOVA ทางเดียว",
+        description:
+          "เปรียบเทียบค่าเฉลี่ยของกลุ่มอิสระด้วย ANOVA ทางเดียว วางข้อมูลเป็นคอลัมน์เพื่อดูค่าสถิติ F ค่า p อีตากำลังสอง ตาราง ANOVA และสรุปแต่ละกลุ่ม",
+      },
+      tr: {
+        name: "Tek Yönlü ANOVA Hesaplayıcı",
+        description:
+          "Tek yönlü ANOVA ile bağımsız grupların ortalamalarını karşılaştırın. F istatistiği, p değeri, eta kare, ANOVA tablosu ve grup özetleri için sütunları yapıştırın.",
+      },
+      vi: {
+        name: "Máy tính ANOVA một yếu tố",
+        description:
+          "So sánh trung bình của các nhóm độc lập bằng ANOVA một yếu tố. Dán các cột để nhận thống kê F, giá trị p, eta bình phương, bảng ANOVA và tóm tắt từng nhóm.",
+      },
+      "zh-CN": {
+        name: "单因素方差分析计算器",
+        description:
+          "使用单因素方差分析比较独立组的均值。粘贴数据列，获取 F 统计量、p 值、η²、方差分析表和各组摘要。",
+      },
+      "zh-TW": {
+        name: "單因子變異數分析計算機",
+        description:
+          "使用單因子變異數分析比較獨立組別的平均數。貼上資料欄，即可取得 F 統計量、p 值、η²、變異數分析表及各組摘要。",
+      },
+    },
+  },
+  {
     slug: "online-alarm-clock",
     category: "time",
     icon: "calendar-clock",
