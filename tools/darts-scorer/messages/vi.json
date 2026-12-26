@@ -1,0 +1,22 @@
+{
+  "start": "Điểm bắt đầu",
+  "players": "Người chơi",
+  "solo": "Một người",
+  "two": "2 người",
+  "player": "Người chơi {n}",
+  "turn": "Đang ném",
+  "winner": "Người thắng",
+  "remaining": "Còn lại",
+  "checkout": "Cách kết thúc",
+  "total": "Tổng lượt",
+  "score": "Ghi điểm",
+  "bust": "Bust",
+  "invalid": "Nhập tổng điểm có thể đạt được với tối đa ba phi tiêu (0–180).",
+  "confirm": "Phi tiêu cuối có trúng ô đôi hoặc tâm trong không?",
+  "finish": "Có, kết thúc",
+  "undo": "Hoàn tác",
+  "reset": "Ván mới",
+  "restore": "Hoàn tác đặt lại",
+  "recent": "Các lượt gần đây",
+  "storage": "Trình duyệt này không thể lưu ván. Hãy giữ tab này mở."
+}

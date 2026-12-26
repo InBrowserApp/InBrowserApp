@@ -1,0 +1,22 @@
+{
+  "start": "Başlangıç puanı",
+  "players": "Oyuncular",
+  "solo": "Tek oyuncu",
+  "two": "2 oyuncu",
+  "player": "Oyuncu {n}",
+  "turn": "Atış sırası",
+  "winner": "Kazanan",
+  "remaining": "Kalan",
+  "checkout": "Bitiriş yolu",
+  "total": "Tur toplamı",
+  "score": "Kaydet",
+  "bust": "Bust",
+  "invalid": "En fazla üç dart için mümkün bir toplam girin (0–180).",
+  "confirm": "Son dart double veya iç bull bölgesine mi isabet etti?",
+  "finish": "Evet, bitir",
+  "undo": "Geri al",
+  "reset": "Yeni leg",
+  "restore": "Sıfırlamayı geri al",
+  "recent": "Son turlar",
+  "storage": "Bu tarayıcı legi kaydedemiyor. Bu sekmeyi açık tutun."
+}

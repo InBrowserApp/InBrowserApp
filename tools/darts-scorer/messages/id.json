@@ -1,0 +1,22 @@
+{
+  "start": "Skor awal",
+  "players": "Pemain",
+  "solo": "Solo",
+  "two": "2 pemain",
+  "player": "Pemain {n}",
+  "turn": "Giliran melempar",
+  "winner": "Pemenang",
+  "remaining": "Sisa",
+  "checkout": "Checkout",
+  "total": "Total giliran",
+  "score": "Catat skor",
+  "bust": "Bust",
+  "invalid": "Masukkan total yang mungkin untuk maksimal tiga dart (0–180).",
+  "confirm": "Apakah dart terakhir mengenai double atau inner bull?",
+  "finish": "Ya, akhiri",
+  "undo": "Urungkan",
+  "reset": "Leg baru",
+  "restore": "Urungkan reset",
+  "recent": "Giliran terakhir",
+  "storage": "Browser ini tidak dapat menyimpan leg. Biarkan tab ini terbuka."
+}

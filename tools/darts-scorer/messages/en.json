@@ -1,0 +1,22 @@
+{
+  "start": "Starting score",
+  "players": "Players",
+  "solo": "Solo",
+  "two": "2 players",
+  "player": "Player {n}",
+  "turn": "To throw",
+  "winner": "Winner",
+  "remaining": "Remaining",
+  "checkout": "Checkout",
+  "total": "Turn total",
+  "score": "Score",
+  "bust": "Bust",
+  "invalid": "Enter a possible total for up to three darts (0–180).",
+  "confirm": "Did the last dart hit a double or the inner bull?",
+  "finish": "Yes, finish",
+  "undo": "Undo",
+  "reset": "New leg",
+  "restore": "Undo reset",
+  "recent": "Recent turns",
+  "storage": "This browser cannot save the leg. Keep this tab open."
+}

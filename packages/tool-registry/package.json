@@ -301,6 +301,7 @@
     "@tool/customer-churn-rate-calculator": "workspace:*",
     "@tool/cut-list-optimizer": "workspace:*",
     "@tool/cycling-power-zone-calculator": "workspace:*",
+    "@tool/darts-scorer": "workspace:*",
     "@tool/data-uri-to-file-converter": "workspace:*",
     "@tool/date-age-calculator": "workspace:*",
     "@tool/day-of-year-calculator": "workspace:*",

@@ -384,6 +384,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cut-list-optimizer": () => import("@tool/cut-list-optimizer/page"),
   "cycling-power-zone-calculator": () =>
     import("@tool/cycling-power-zone-calculator/page"),
+  "darts-scorer": () => import("@tool/darts-scorer/page"),
   "data-uri-to-file-converter": () =>
     import("@tool/data-uri-to-file-converter/page"),
   "date-age-calculator": () => import("@tool/date-age-calculator/page"),

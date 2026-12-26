@@ -1473,6 +1473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cycling-power-zone-calculator",
   },
   {
+    category: "games",
+    name: "Bảng điểm phi tiêu",
+    slug: "darts-scorer",
+  },
+  {
     category: "web",
     name: "Trình chuyển Data URI sang tệp",
     slug: "data-uri-to-file-converter",

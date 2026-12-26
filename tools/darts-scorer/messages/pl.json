@@ -1,0 +1,22 @@
+{
+  "start": "Wynik początkowy",
+  "players": "Gracze",
+  "solo": "Solo",
+  "two": "2 graczy",
+  "player": "Gracz {n}",
+  "turn": "Rzuca",
+  "winner": "Zwycięzca",
+  "remaining": "Pozostało",
+  "checkout": "Zamknięcie",
+  "total": "Suma kolejki",
+  "score": "Zapisz",
+  "bust": "Przerzut",
+  "invalid": "Wpisz możliwą sumę maksymalnie trzech lotek (0–180).",
+  "confirm": "Czy ostatnia lotka trafiła w pole podwójne lub środek tarczy?",
+  "finish": "Tak, zakończ",
+  "undo": "Cofnij",
+  "reset": "Nowy leg",
+  "restore": "Cofnij reset",
+  "recent": "Ostatnie kolejki",
+  "storage": "Przeglądarka nie może zapisać lega. Nie zamykaj tej karty."
+}

@@ -1,0 +1,22 @@
+{
+  "start": "Beginstand",
+  "players": "Spelers",
+  "solo": "Solo",
+  "two": "2 spelers",
+  "player": "Speler {n}",
+  "turn": "Aan de beurt",
+  "winner": "Winnaar",
+  "remaining": "Resterend",
+  "checkout": "Finish",
+  "total": "Beurttotaal",
+  "score": "Invoeren",
+  "bust": "Bust",
+  "invalid": "Voer een mogelijk totaal voor maximaal drie darts in (0–180).",
+  "confirm": "Raakte de laatste dart een dubbel of de binnenste bull?",
+  "finish": "Ja, afronden",
+  "undo": "Ongedaan maken",
+  "reset": "Nieuwe leg",
+  "restore": "Reset ongedaan maken",
+  "recent": "Recente beurten",
+  "storage": "Deze browser kan de leg niet opslaan. Houd dit tabblad open."
+}

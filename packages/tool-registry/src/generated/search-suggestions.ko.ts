@@ -1473,6 +1473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cycling-power-zone-calculator",
   },
   {
+    category: "games",
+    name: "다트 점수판",
+    slug: "darts-scorer",
+  },
+  {
     category: "web",
     name: "Data URI → 파일 변환기",
     slug: "data-uri-to-file-converter",
