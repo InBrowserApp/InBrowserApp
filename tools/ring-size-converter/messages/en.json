@@ -1,0 +1,21 @@
+{
+  "from": "Convert from",
+  "us": "US / Canada",
+  "uk": "UK / Australia",
+  "eu": "EU (circumference)",
+  "diameter": "Inside diameter (mm)",
+  "circumference": "Inside circumference (mm)",
+  "size": "Ring size",
+  "hint": "Measure across the widest part of the opening, from inside edge to inside edge.",
+  "circumferenceHint": "Wrap a narrow paper strip around your finger without pulling tight. Measure the length to the overlap.",
+  "diagram": "Measurement guide · not to scale",
+  "nearest": "Closest ring sizes",
+  "notice": "Brand charts vary. Check the seller’s guide before ordering.",
+  "empty": "Choose a size or enter a measurement.",
+  "invalid": "Enter a measurement in millimeters within this range.",
+  "chart": "Ring size conversion chart",
+  "legend": "Ø = inside diameter, C = inside circumference. A dash means the closest size falls outside the listed scale.",
+  "copy": "Copy sizes",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

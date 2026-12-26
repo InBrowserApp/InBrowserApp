@@ -1000,6 +1000,7 @@
     "@tool/rhythm-dictation": "workspace:*",
     "@tool/rich-text-cleaner": "workspace:*",
     "@tool/right-triangle-calculator": "workspace:*",
+    "@tool/ring-size-converter": "workspace:*",
     "@tool/ripemd128-hash-text-or-file": "workspace:*",
     "@tool/ripemd160-hash-text-or-file": "workspace:*",
     "@tool/ripemd256-hash-text-or-file": "workspace:*",

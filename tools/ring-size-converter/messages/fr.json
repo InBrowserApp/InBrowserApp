@@ -1,0 +1,21 @@
+{
+  "from": "Convertir depuis",
+  "us": "États-Unis / Canada",
+  "uk": "Royaume-Uni / Australie",
+  "eu": "EU (circonférence)",
+  "diameter": "Diamètre intérieur (mm)",
+  "circumference": "Circonférence intérieure (mm)",
+  "size": "Taille de bague",
+  "hint": "Mesurez la partie la plus large de l’ouverture, d’un bord intérieur à l’autre.",
+  "diagram": "Guide de mesure · non à l’échelle",
+  "nearest": "Tailles de bague les plus proches",
+  "notice": "Les tableaux varient selon les marques. Consultez le guide du vendeur avant de commander.",
+  "empty": "Choisissez une taille ou saisissez une mesure.",
+  "invalid": "Saisissez une mesure en millimètres dans cette plage.",
+  "chart": "Tableau de conversion des tailles de bague",
+  "legend": "Ø = diamètre intérieur, C = circonférence intérieure. Un tiret indique que la taille la plus proche est hors de l’échelle indiquée.",
+  "copy": "Copier les tailles",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "circumferenceHint": "Enroulez une fine bande de papier autour du doigt sans serrer. Mesurez la longueur jusqu’au point de chevauchement."
+}

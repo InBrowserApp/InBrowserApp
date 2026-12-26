@@ -1,0 +1,21 @@
+{
+  "from": "Dönüştürülecek ölçü",
+  "us": "ABD / Kanada",
+  "uk": "İngiltere / Avustralya",
+  "eu": "AB (çevre)",
+  "diameter": "İç çap (mm)",
+  "circumference": "İç çevre (mm)",
+  "size": "Yüzük ölçüsü",
+  "hint": "Açıklığın en geniş yerini iç kenardan iç kenara ölçün.",
+  "diagram": "Ölçüm rehberi · ölçekli değildir",
+  "nearest": "En yakın yüzük ölçüleri",
+  "notice": "Markaların ölçü tabloları farklıdır. Sipariş vermeden önce satıcının rehberini kontrol edin.",
+  "empty": "Bir ölçü seçin veya ölçüm girin.",
+  "invalid": "Bu aralıkta milimetre cinsinden bir ölçüm girin.",
+  "chart": "Yüzük ölçüsü dönüşüm tablosu",
+  "legend": "Ø = iç çap, C = iç çevre. Çizgi, en yakın ölçünün listedeki ölçeğin dışında olduğunu gösterir.",
+  "copy": "Ölçüleri kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "circumferenceHint": "Parmağınıza dar bir kâğıt şeridini sıkmadan sarın. Şeridin birleştiği noktaya kadar olan uzunluğu ölçün."
+}

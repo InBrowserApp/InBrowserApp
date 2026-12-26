@@ -91358,6 +91358,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ring-size-converter",
+    language: "ar",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "de",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "en",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "es",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "fr",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "he",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "hi",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "id",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "it",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "ja",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "ko",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "ms",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "nl",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "no",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "pl",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "pt",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "ru",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "sv",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "th",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "tr",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "vi",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "ring-size-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "ripemd128-hash-text-or-file",
     language: "ar",
   },

@@ -1,0 +1,21 @@
+{
+  "from": "Przelicz z",
+  "us": "USA / Kanada",
+  "uk": "Wielka Brytania / Australia",
+  "eu": "EU (obwód)",
+  "diameter": "Średnica wewnętrzna (mm)",
+  "circumference": "Obwód wewnętrzny (mm)",
+  "size": "Rozmiar pierścionka",
+  "hint": "Zmierz najszerszą część otworu od jednej wewnętrznej krawędzi do drugiej.",
+  "diagram": "Instrukcja pomiaru · rysunek nie jest w skali",
+  "nearest": "Najbliższe rozmiary pierścionków",
+  "notice": "Tabele marek mogą się różnić. Przed zamówieniem sprawdź tabelę sprzedawcy.",
+  "empty": "Wybierz rozmiar lub wpisz pomiar.",
+  "invalid": "Wpisz pomiar w milimetrach w podanym zakresie.",
+  "chart": "Tabela przeliczania rozmiarów pierścionków",
+  "legend": "Ø = średnica wewnętrzna, C = obwód wewnętrzny. Kreska oznacza, że najbliższy rozmiar wykracza poza podaną skalę.",
+  "copy": "Kopiuj rozmiary",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "circumferenceHint": "Owiń palec wąskim paskiem papieru, nie zaciskając go. Zmierz długość do miejsca nałożenia."
+}

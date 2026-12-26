@@ -1,0 +1,21 @@
+{
+  "from": "Đổi từ",
+  "us": "Mỹ / Canada",
+  "uk": "Anh / Úc",
+  "eu": "Châu Âu (chu vi)",
+  "diameter": "Đường kính trong (mm)",
+  "circumference": "Chu vi trong (mm)",
+  "size": "Cỡ nhẫn",
+  "hint": "Đo phần rộng nhất của lòng nhẫn, từ mép trong bên này đến mép trong bên kia.",
+  "diagram": "Hướng dẫn đo · không theo tỷ lệ",
+  "nearest": "Cỡ nhẫn gần nhất",
+  "notice": "Bảng cỡ có thể khác nhau giữa các thương hiệu. Hãy xem hướng dẫn của người bán trước khi đặt hàng.",
+  "empty": "Chọn một cỡ hoặc nhập số đo.",
+  "invalid": "Nhập số đo bằng milimét trong khoảng này.",
+  "chart": "Bảng quy đổi cỡ nhẫn",
+  "legend": "Ø = đường kính trong, C = chu vi trong. Dấu gạch ngang nghĩa là cỡ gần nhất nằm ngoài thang được liệt kê.",
+  "copy": "Sao chép cỡ",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "circumferenceHint": "Quấn một dải giấy hẹp quanh ngón tay mà không kéo chặt. Đo chiều dài đến chỗ giấy chồng lên nhau."
+}

@@ -1,0 +1,21 @@
+{
+  "from": "Omvandla från",
+  "us": "USA / Kanada",
+  "uk": "Storbritannien / Australien",
+  "eu": "EU (omkrets)",
+  "diameter": "Innerdiameter (mm)",
+  "circumference": "Inneromkrets (mm)",
+  "size": "Ringstorlek",
+  "hint": "Mät öppningens bredaste del, från innerkant till innerkant.",
+  "diagram": "Mätguide · inte skalenlig",
+  "nearest": "Närmaste ringstorlekar",
+  "notice": "Storlekstabeller varierar mellan märken. Kontrollera säljarens guide innan du beställer.",
+  "empty": "Välj en storlek eller ange ett mått.",
+  "invalid": "Ange ett mått i millimeter inom detta intervall.",
+  "chart": "Omvandlingstabell för ringstorlekar",
+  "legend": "Ø = innerdiameter, C = inneromkrets. Ett streck betyder att närmaste storlek ligger utanför den angivna skalan.",
+  "copy": "Kopiera storlekar",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera",
+  "circumferenceHint": "Linda en smal pappersremsa löst runt fingret. Mät längden fram till där ändarna överlappar."
+}
