@@ -1,0 +1,20 @@
+{
+  "first": "Tanggal lahir pertama",
+  "second": "Tanggal lahir kedua",
+  "gap": "Selisih usia",
+  "firstOlder": "Orang pertama lebih tua",
+  "secondOlder": "Orang kedua lebih tua",
+  "same": "Tanggal lahir sama",
+  "total": "Total selisih hari",
+  "ages": "Usia hari ini",
+  "one": "Orang pertama",
+  "two": "Orang kedua",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "empty": "Masukkan kedua tanggal lahir dalam urutan apa pun.",
+  "future": "Pilih tanggal lahir hari ini atau sebelumnya.",
+  "invalid": "Masukkan tanggal lahir yang valid.",
+  "copy": "Salin selisih usia",
+  "copied": "Tersalin",
+  "failed": "Tidak dapat menyalin"
+}

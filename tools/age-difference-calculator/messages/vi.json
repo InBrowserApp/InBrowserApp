@@ -1,0 +1,20 @@
+{
+  "first": "Ngày sinh thứ nhất",
+  "second": "Ngày sinh thứ hai",
+  "gap": "Chênh lệch tuổi",
+  "firstOlder": "Người thứ nhất lớn tuổi hơn",
+  "secondOlder": "Người thứ hai lớn tuổi hơn",
+  "same": "Cùng ngày sinh",
+  "total": "Tổng số ngày chênh lệch",
+  "ages": "Tuổi hôm nay",
+  "one": "Người thứ nhất",
+  "two": "Người thứ hai",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "empty": "Nhập hai ngày sinh theo bất kỳ thứ tự nào.",
+  "future": "Chọn ngày sinh không sau hôm nay.",
+  "invalid": "Nhập ngày sinh hợp lệ.",
+  "copy": "Sao chép chênh lệch tuổi",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

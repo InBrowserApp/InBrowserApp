@@ -1,0 +1,20 @@
+{
+  "first": "Første fødselsdato",
+  "second": "Andre fødselsdato",
+  "gap": "Aldersforskjell",
+  "firstOlder": "Den første personen er eldst",
+  "secondOlder": "Den andre personen er eldst",
+  "same": "Samme fødselsdato",
+  "total": "Totalt antall dager mellom",
+  "ages": "Alder i dag",
+  "one": "Første person",
+  "two": "Andre person",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "empty": "Skriv inn begge fødselsdatoene i valgfri rekkefølge.",
+  "future": "Velg en fødselsdato som er i dag eller tidligere.",
+  "invalid": "Skriv inn en gyldig fødselsdato.",
+  "copy": "Kopier aldersforskjellen",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

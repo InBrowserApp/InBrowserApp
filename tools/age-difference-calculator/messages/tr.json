@@ -1,0 +1,20 @@
+{
+  "first": "İlk doğum tarihi",
+  "second": "İkinci doğum tarihi",
+  "gap": "Yaş farkı",
+  "firstOlder": "İlk kişi daha büyük",
+  "secondOlder": "İkinci kişi daha büyük",
+  "same": "Aynı doğum tarihi",
+  "total": "Toplam gün farkı",
+  "ages": "Bugünkü yaşlar",
+  "one": "İlk kişi",
+  "two": "İkinci kişi",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "empty": "İki doğum tarihini herhangi bir sırayla girin.",
+  "future": "Bugün veya öncesinde bir doğum tarihi seçin.",
+  "invalid": "Geçerli bir doğum tarihi girin.",
+  "copy": "Yaş farkını kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

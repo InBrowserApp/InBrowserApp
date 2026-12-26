@@ -1,0 +1,20 @@
+{
+  "first": "Erstes Geburtsdatum",
+  "second": "Zweites Geburtsdatum",
+  "gap": "Altersunterschied",
+  "firstOlder": "Die erste Person ist älter",
+  "secondOlder": "Die zweite Person ist älter",
+  "same": "Gleiches Geburtsdatum",
+  "total": "Abstand insgesamt in Tagen",
+  "ages": "Heutiges Alter",
+  "one": "Erste Person",
+  "two": "Zweite Person",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "empty": "Gib beide Geburtsdaten in beliebiger Reihenfolge ein.",
+  "future": "Wähle ein Geburtsdatum, das heute oder früher liegt.",
+  "invalid": "Gib ein gültiges Geburtsdatum ein.",
+  "copy": "Altersunterschied kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

@@ -1,0 +1,20 @@
+{
+  "first": "Första födelsedatumet",
+  "second": "Andra födelsedatumet",
+  "gap": "Åldersskillnad",
+  "firstOlder": "Den första personen är äldst",
+  "secondOlder": "Den andra personen är äldst",
+  "same": "Samma födelsedatum",
+  "total": "Totalt antal dagar emellan",
+  "ages": "Ålder i dag",
+  "one": "Första personen",
+  "two": "Andra personen",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "empty": "Ange båda födelsedatumen i valfri ordning.",
+  "future": "Välj ett födelsedatum som är i dag eller tidigare.",
+  "invalid": "Ange ett giltigt födelsedatum.",
+  "copy": "Kopiera åldersskillnaden",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

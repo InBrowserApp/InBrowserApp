@@ -1,0 +1,20 @@
+{
+  "first": "Eerste geboortedatum",
+  "second": "Tweede geboortedatum",
+  "gap": "Leeftijdsverschil",
+  "firstOlder": "De eerste persoon is ouder",
+  "secondOlder": "De tweede persoon is ouder",
+  "same": "Dezelfde geboortedatum",
+  "total": "Totaal aantal dagen verschil",
+  "ages": "Leeftijden vandaag",
+  "one": "Eerste persoon",
+  "two": "Tweede persoon",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "empty": "Vul beide geboortedatums in, in willekeurige volgorde.",
+  "future": "Kies een geboortedatum die niet na vandaag ligt.",
+  "invalid": "Vul een geldige geboortedatum in.",
+  "copy": "Leeftijdsverschil kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

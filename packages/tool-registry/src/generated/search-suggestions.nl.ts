@@ -128,6 +128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aes-encryptor",
   },
   {
+    category: "time",
+    name: "Leeftijdsverschil berekenen",
+    slug: "age-difference-calculator",
+  },
+  {
     category: "crypto",
     name: "age-bestanden versleutelen en ontsleutelen",
     slug: "age-file-encryption",
