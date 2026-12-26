@@ -3,7 +3,7 @@
 import { createZip } from "@workspace/archive/write-zip"
 import { describe, expect, it } from "vitest"
 import { example } from "./example"
-import { readDocument } from "./document"
+import { KmlLimitError, readDocument } from "./document"
 import { openFile, readFeatures } from "./read"
 
 const kml = (name: string, text = example) => new File([text], name)
@@ -24,7 +24,7 @@ describe("KML viewer files", () => {
     for (const input of [file, await kmz([file])]) {
       await expect(readDocument(input, file.size)).resolves.toBe(example)
       await expect(readDocument(input, file.size - 1)).rejects.toThrow(
-        RangeError
+        KmlLimitError
       )
     }
   })

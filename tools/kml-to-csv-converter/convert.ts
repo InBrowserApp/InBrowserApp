@@ -1,7 +1,8 @@
 import { parseXml, xmlChildren } from "@workspace/geospatial/xml"
 import { writeCsv } from "@workspace/record-csv"
 import { columns, type PointRow, type PointType } from "./columns"
-export { readDocument } from "@tool/kml-viewer/document"
+import { KmlLimitError } from "@tool/kml-viewer/document"
+export { KmlLimitError, readDocument } from "@tool/kml-viewer/document"
 
 const gx = "http://www.google.com/kml/ext/2.2"
 const invalid = () => new Error("Invalid KML coordinates")
@@ -44,7 +45,7 @@ export function readPoints(text: string) {
     ) {
       chars += name.length + folder.length + (time?.length ?? 0)
       if (rows.length >= 100000 || chars > 8000000)
-        throw new RangeError("Large table")
+        throw new KmlLimitError("Large table")
       if (tuple.length < 2 || tuple.length > 3) throw invalid()
       const longitude = number(tuple[0]!),
         latitude = number(tuple[1]!)
@@ -84,6 +85,7 @@ export function readPoints(text: string) {
           break
         case "Point":
         case "LineString":
+        case "LinearRing":
           part++
           coords(el, el.localName === "Point" ? "point" : "line")
           break
@@ -144,8 +146,8 @@ export function readPoints(text: string) {
 
 export function pointsToCsv(rows: readonly PointRow[]) {
   return writeCsv(
-    columns.map((c) => c.header),
-    rows.map((row) => columns.map((c) => row[c.key] ?? "")),
+    columns.map((key) => (key === "altitude" ? "altitude_m" : key)),
+    rows.map((row) => columns.map((key) => row[key] ?? "")),
     /^(?:[\t\r\n]|\s*[=+\-@＝＋－＠])/u
   )
 }

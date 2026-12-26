@@ -58,15 +58,22 @@ export default function Client({
     setName(file?.name ?? exampleName)
     setSelection("all")
     setResult(undefined)
+    let converter: typeof import("./convert") | undefined
     try {
-      const { readPoints, readDocument } = await import("./convert")
-      const xml = file ? await readDocument(file, 8 * 1024 ** 2) : example
+      converter = await import("./convert")
+      const xml = file
+        ? await converter.readDocument(file, 8 * 1024 ** 2)
+        : example
       if (current !== token.current) return
-      const points = readPoints(xml)
+      const points = converter.readPoints(xml)
       setResult(points.length ? points : "empty")
     } catch (error) {
       if (current === token.current)
-        setResult(error instanceof RangeError ? "large" : "invalid")
+        setResult(
+          converter && error instanceof converter.KmlLimitError
+            ? "large"
+            : "invalid"
+        )
     }
   }
 
@@ -164,7 +171,7 @@ export default function Client({
               <table className="w-full text-sm" aria-labelledby={id}>
                 <TableHeader>
                   <TableRow>
-                    {columns.map(({ key }) => (
+                    {columns.map((key) => (
                       <TableHead className="text-start" scope="col" key={key}>
                         {m[key]}
                       </TableHead>
@@ -174,7 +181,7 @@ export default function Client({
                 <TableBody>
                   {rows.slice(0, limit).map((point, index) => (
                     <TableRow key={index}>
-                      {columns.map(({ key }) => (
+                      {columns.map((key) => (
                         <TableCell
                           key={key}
                           className={

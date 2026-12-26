@@ -14,15 +14,15 @@ export type PointRow = {
   time?: string
 }
 export const columns = [
-  { key: "name", header: "name" },
-  { key: "latitude", header: "latitude" },
-  { key: "longitude", header: "longitude" },
-  { key: "type", header: "type" },
-  { key: "altitude", header: "altitude_m" },
-  { key: "placemark", header: "placemark" },
-  { key: "part", header: "part" },
-  { key: "ring", header: "ring" },
-  { key: "vertex", header: "vertex" },
-  { key: "folder", header: "folder" },
-  { key: "time", header: "time" },
-] as const satisfies readonly { key: keyof PointRow; header: string }[]
+  "name",
+  "latitude",
+  "longitude",
+  "type",
+  "altitude",
+  "placemark",
+  "part",
+  "ring",
+  "vertex",
+  "folder",
+  "time",
+] as const satisfies readonly (keyof PointRow)[]

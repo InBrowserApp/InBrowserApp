@@ -2,7 +2,7 @@
 
 import { readCsvRows } from "@workspace/record-csv"
 import { describe, expect, it } from "vitest"
-import { pointsToCsv, readPoints } from "./convert"
+import { KmlLimitError, pointsToCsv, readPoints } from "./convert"
 import { example } from "./example"
 
 const place = (geometry: string) =>
@@ -53,6 +53,16 @@ describe("KML to CSV", () => {
       "",
     ])
   })
+  it("treats standalone rings as closed paths without losing later parts", () => {
+    const rows = readPoints(
+      place(`<MultiGeometry>
+      <LinearRing><coordinates>1,1 2,1 2,2 1,1</coordinates></LinearRing>
+      <Point><coordinates>3,4</coordinates></Point></MultiGeometry>`)
+    )
+    expect(rows).toHaveLength(5)
+    expect(rows[3]).toEqual({ ...rows[0], type: "line", vertex: 4 })
+    expect(rows[4]).toMatchObject({ type: "point", part: 2, vertex: 1 })
+  })
   it("separates nested geometry parts and holes", () => {
     const ring =
       "<innerBoundaryIs><LinearRing><coordinates>1,1 2,1 2,2 1,1</coordinates></LinearRing></innerBoundaryIs>"
@@ -91,7 +101,7 @@ describe("KML to CSV", () => {
     expect(() => readPoints('<kml xmlns="urn:test"/>')).toThrow(
       "Invalid KML coordinates"
     )
-    expect(() => readPoints("<kml>")).toThrow(Error)
+    expect(() => readPoints("<kml>")).toThrow("Invalid XML")
   })
   it.each(["181,0", "0,-91", "1,", "NaN,0", "1,0,2,3", "0x1,2", "1,2 3,4"])(
     "rejects invalid point %s",
@@ -112,6 +122,6 @@ describe("KML to CSV", () => {
             `<name>${name}</name><LineString><coordinates>${"1,2 ".repeat(count)}</coordinates></LineString>`
           )
         )
-      ).toThrow(RangeError)
+      ).toThrow(KmlLimitError)
   })
 })
