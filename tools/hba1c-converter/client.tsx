@@ -13,6 +13,14 @@ const units = [
   ["ifcc", "IFCC", "mmol/mol"],
 ] as const
 
+function cleanInput(value: string, source: Source) {
+  // Match the parser's digit order in both the input and the clipboard.
+  const text = value.replace(/\p{Bidi_Control}/gu, "")
+  return source === "percent"
+    ? text.replace(/^\s*[%٪％]\s*(?=\p{Nd})|(\p{Nd})\s*[%٪％]\s*$/u, "$1")
+    : text
+}
+
 export default function HbA1cConverter({
   lang,
   messages: m,
@@ -26,6 +34,7 @@ export default function HbA1cConverter({
     source: "percent",
     value: "",
   })
+  const [focused, setFocused] = useState<Source>()
   const first = useRef<HTMLInputElement>(null)
   const error = useId()
   const result = convert(input.value, input.source, lang)
@@ -37,22 +46,25 @@ export default function HbA1cConverter({
   }
   const summary = result
     ? units
-        .map(([key, label, symbol]) => {
-          const number = values[key].trim()
-          return "HbA1c (" + label + ") · " + number + " " + symbol
-        })
+        .map(
+          ([key, label, symbol]) =>
+            `HbA1c (${label}) · ${values[key].trim()} ${symbol}`
+        )
         .join("\n")
     : ""
   const estimate = result?.glucose
+  const readings = [
+    [estimate?.mg, "mg/dL"],
+    [estimate?.mmol, "mmol/L"],
+  ] as const
   const copy = estimate
-    ? summary +
-      "\n" +
-      m.average +
-      " · " +
-      estimate.mg +
-      " mg/dL · " +
-      estimate.mmol +
-      " mmol/L"
+    ? [
+        summary,
+        [
+          m.average,
+          ...readings.map(([number, symbol]) => `${number} ${symbol}`),
+        ].join(" · "),
+      ].join("\n")
     : summary
   return (
     <fieldset
@@ -77,7 +89,9 @@ export default function HbA1cConverter({
       </div>
       <div className="grid gap-4 sm:grid-cols-2">
         {units.map(([key, label, symbol]) => {
-          const invalid = result === null && input.source === key
+          const incomplete =
+            focused === key && /^\p{Nd}$/u.test(input.value.trim())
+          const invalid = result === null && input.source === key && !incomplete
           return (
             <div className="grid min-w-0 content-start gap-2" key={key}>
               <label className="grid gap-2 font-medium">
@@ -90,18 +104,16 @@ export default function HbA1cConverter({
                     inputMode="decimal"
                     spellCheck={false}
                     className="h-12 pe-24 text-lg tabular-nums md:text-lg"
-                    onFocus={(e) => e.currentTarget.select()}
+                    onFocus={(e) => {
+                      setFocused(key)
+                      e.currentTarget.select()
+                    }}
+                    onBlur={() => setFocused(undefined)}
                     value={values[key]}
                     onChange={(e) =>
                       setInput({
                         source: key,
-                        value:
-                          key === "percent"
-                            ? e.target.value.replace(
-                                /(\p{Nd})\s*[%٪％][\s\u061c]*$/u,
-                                "$1"
-                              )
-                            : e.target.value,
+                        value: cleanInput(e.target.value, key),
                       })
                     }
                     aria-invalid={invalid}
@@ -137,10 +149,7 @@ export default function HbA1cConverter({
         ) : (
           <>
             <div className="flex flex-wrap gap-x-6 gap-y-2">
-              {[
-                [estimate?.mg, "mg/dL"],
-                [estimate?.mmol, "mmol/L"],
-              ].map(([number, symbol]) => (
+              {readings.map(([number, symbol]) => (
                 <bdi key={symbol} dir="ltr" className="whitespace-nowrap">
                   <strong className="text-2xl font-semibold tabular-nums">
                     {number ?? "—"}
