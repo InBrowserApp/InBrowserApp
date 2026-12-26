@@ -31,8 +31,8 @@ export function extract(file: File) {
         const element = modern ? "threadedComment" : "comment"
         for (const target of (await relationships(path, kind)).values()) {
           const authors: string[] = []
-          let author = "",
-            body = "",
+          let run = "",
+            text = "",
             ref = "",
             person = "",
             reply = false,
@@ -47,7 +47,7 @@ export function extract(file: File) {
                   ? (a.personId?.value ?? "")
                   : (a.authorId?.value ?? "")
                 reply = !!a.parentId
-                body = ""
+                text = ""
               } else if (local === "author" && !modern) part = "author"
               else if (local === "rPh") phonetic = true
               else if (local === (modern ? "text" : "t") && !phonetic)
@@ -57,17 +57,16 @@ export function extract(file: File) {
               if (local === "rPh") phonetic = false
               if (local === "author" && !modern) {
                 limit(authors.length >= 100000)
-                authors.push(decode(author))
-                author = ""
+                authors.push(decode(run))
               }
-              part = ""
+              if (part === "body") text += decode(run)
+              run = part = ""
               if (local !== element) return
               const { r, c } = parseRange(ref)!.s
               const address = cellAddress(r, c)
+              if (!text.trim()) return
               if (modern) threads.add(address)
               else if (threads.has(address)) return
-              const text = decode(body)
-              if (!text.trim()) return
               const name =
                 (modern
                   ? people.get(person.toLowerCase())
@@ -86,8 +85,7 @@ export function extract(file: File) {
               })
             },
             (value) => {
-              if (part === "body") body += value
-              if (part === "author") author += value
+              if (part) run += value
             }
           )
         }

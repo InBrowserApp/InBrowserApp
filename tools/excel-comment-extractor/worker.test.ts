@@ -103,3 +103,22 @@ test("distinguishes oversized and invalid workbooks from empty results", async (
     await worker.onmessage!({ data })
   expect(worker.postMessage.mock.calls).toEqual([[[]], ["failed"], ["limit"]])
 })
+
+test("decodes Excel escapes inside a rich text run without combining neighboring runs into an escape", async () => {
+  const rows = await extract(
+    book(
+      '<comment ref="B1"><text><r><t>_x00</t></r><r><t>41_</t></r><r><t>_x0042_</t></r></text></comment>'
+    )
+  )
+  expect(rows[0]?.text).toBe("_x0041_B")
+})
+
+test("does not hide a written note when the conversation is empty", async () => {
+  const file = book(
+    '<comment ref="C4"><text><t>Keep</t></text></comment>',
+    '<threadedComment ref="C4"><text> </text></threadedComment>'
+  )
+  expect(await extract(file)).toMatchObject([
+    { address: "C4", kind: "note", text: "Keep" },
+  ])
+})

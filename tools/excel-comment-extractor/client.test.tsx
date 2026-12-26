@@ -21,9 +21,9 @@ class TestWorker {
     act(() => this.onmessage({ data }))
   }
 }
-function setup(filename = "test.xlsx") {
+function setup(filename = "test.xlsx", lang = "en") {
   vi.stubGlobal("Worker", TestWorker)
-  const { container } = render(<Client lang="en" messages={m} />)
+  const { container } = render(<Client lang={lang} messages={m} />)
   return () =>
     fireEvent.change(container.querySelector("input[type=file]")!, {
       target: { files: [new File([""], filename)] },
@@ -73,4 +73,21 @@ test("filters feedback by author and exports only the matching messages with gua
     '"Worksheet","Cell","Type","Author","Text"',
     '"Prices","B7","Comment","Ada","\x27@team"',
   ])
+})
+
+test("matches Turkish names without changing ASCII column addresses", () => {
+  setup("notes.xlsx", "tr")()
+  TestWorker.latest.respond([
+    { sheet: "A", address: "I7", author: "İpek", kind: "note", text: "A" },
+    { sheet: "A", address: "B2", author: "Işık", kind: "comment", text: "B" },
+  ])
+  for (const [value, name] of [
+    ["ipek", "İpek"],
+    ["ışık", "Işık"],
+    ["i7", "İpek"],
+  ] as const) {
+    fireEvent.change(screen.getByRole("searchbox"), { target: { value } })
+    expect(screen.getAllByRole("listitem")).toHaveLength(1)
+    screen.getByText(name)
+  }
 })

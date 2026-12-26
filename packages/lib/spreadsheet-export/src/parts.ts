@@ -67,20 +67,25 @@ export async function withWorkbook<T>(
       .write(new TextDecoder(encoding, { fatal: true }).decode(bytes))
       .close()
   }
+  // A workbook or sheet can have several relevant relationship types.
+  // Keep just the current part so each XML file is charged once.
+  let lastPath = ""
+  const targets = new Map<string, Map<string, string>>()
   async function relationships(part: string, kind: string) {
     const path = part.replace(/[^/]+$/, "_rels/$&.rels")
-    const map = new Map<string, string>()
-    if (files.has(path))
-      await xml(path, ({ local, attributes: a }) => {
-        if (
-          local === "Relationship" &&
-          a.Type?.value.endsWith("/" + kind) &&
-          a.Id &&
-          a.Target
-        )
-          map.set(a.Id.value, a.Target.value)
-      })
-    return map
+    if (path !== lastPath) {
+      lastPath = path
+      targets.clear()
+      if (files.has(path))
+        await xml(path, ({ local, attributes: a }) => {
+          if (local !== "Relationship" || !a.Type || !a.Id || !a.Target) return
+          const type = a.Type.value.split("/").pop()!
+          const byId = targets.get(type) ?? new Map<string, string>()
+          byId.set(a.Id.value, a.Target.value)
+          targets.set(type, byId)
+        })
+    }
+    return targets.get(kind) ?? new Map<string, string>()
   }
   try {
     for await (const entry of zip.getEntriesGenerator()) {

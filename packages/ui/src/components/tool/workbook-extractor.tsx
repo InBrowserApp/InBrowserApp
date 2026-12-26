@@ -125,16 +125,20 @@ function List<Row extends Cell>({
   const [shown, setShown] = useState(batchSize)
   const sheets = useMemo(() => [...new Set(rows.map((r) => r.sheet))], [rows])
   const matches = useMemo(() => {
-    const term = search.trim().toLowerCase()
+    const query = search.trim()
+    const term = query.toLocaleLowerCase(lang)
+    const address = query.toLowerCase()
     if (!term && !sheet) return rows
     return rows.filter(
       (r) =>
         (!sheet || r.sheet === sheet) &&
         (!term ||
-          r.address.toLowerCase().includes(term) ||
-          fields(r).some((value) => value.toLowerCase().includes(term)))
+          r.address.toLowerCase().includes(address) ||
+          fields(r).some((value) =>
+            value.toLocaleLowerCase(lang).includes(term)
+          ))
     )
-  }, [sheet, search, rows, fields])
+  }, [sheet, search, rows, fields, lang])
   function download() {
     // A spreadsheet using a different delimiter can split inside quoted CSV fields.
     const guard = (value: string) =>
