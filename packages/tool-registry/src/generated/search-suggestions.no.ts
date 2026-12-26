@@ -2188,6 +2188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "image",
+    name: "Ledetallskalkulator for blits",
+    slug: "flash-guide-number-calculator",
+  },
+  {
     category: "text",
     name: "Lag puggekort",
     slug: "flashcard-maker",

@@ -2188,6 +2188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "image",
+    name: "Калькулятор ведущего числа вспышки",
+    slug: "flash-guide-number-calculator",
+  },
+  {
     category: "text",
     name: "Создание карточек для запоминания",
     slug: "flashcard-maker",

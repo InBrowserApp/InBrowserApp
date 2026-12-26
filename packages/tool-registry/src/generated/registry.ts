@@ -58754,6 +58754,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["hdf5-viewer", "netcdf-classic-viewer"],
   },
   {
+    slug: "flash-guide-number-calculator",
+    category: "image",
+    icon: "zap",
+    tags: [
+      "flash guide number",
+      "GN calculator",
+      "flash distance",
+      "manual flash power",
+      "speedlight",
+      "flash aperture",
+      "ISO",
+      "flash exposure",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الرقم الدليلي للفلاش",
+        description:
+          "احسب مسافة الفلاش أو فتحة العدسة في الوضع اليدوي. أدخل الرقم الدليلي وحساسية ISO لمقارنة الإعدادات من القدرة الكاملة إلى 1/128 بالمتر أو القدم.",
+      },
+      de: {
+        name: "Leitzahlrechner für manuelles Blitzen",
+        description:
+          "Berechne Blitzabstand oder Blende aus Leitzahl und ISO. Vergleiche die Einstellungen von voller Leistung bis 1/128 in Metern oder Fuß.",
+      },
+      en: {
+        name: "Flash Guide Number Calculator",
+        description:
+          "Find the flash distance or aperture for a manual flash. Enter the guide number and ISO to compare exposure settings from full power to 1/128 in meters or feet.",
+      },
+      es: {
+        name: "Calculadora del número guía del flash",
+        description:
+          "Calcula la distancia del flash manual o la apertura a partir del número guía y el ISO. Compara los ajustes desde plena potencia hasta 1/128 en metros o pies.",
+      },
+      fr: {
+        name: "Calculateur de nombre guide du flash",
+        description:
+          "Calculez la distance du flash ou l’ouverture avec le nombre guide et les ISO. Comparez les réglages de la pleine puissance à 1/128 en mètres ou en pieds.",
+      },
+      he: {
+        name: "מחשבון מספר מנחה לפלאש",
+        description:
+          "חשבו את מרחק הפלאש או את מפתח הצמצם במצב ידני. הזינו מספר מנחה ורגישות ISO להשוואת הגדרות מעוצמה מלאה ועד 1/128 במטרים או ברגליים.",
+      },
+      hi: {
+        name: "फ़्लैश गाइड नंबर कैलकुलेटर",
+        description:
+          "गाइड नंबर और ISO से मैनुअल फ़्लैश की दूरी या अपर्चर निकालें। पूरी पावर से 1/128 तक की एक्सपोज़र सेटिंग की तुलना मीटर या फ़ुट में करें।",
+      },
+      id: {
+        name: "Kalkulator Guide Number Flash",
+        description:
+          "Hitung jarak atau bukaan untuk lampu kilat manual dari guide number dan ISO. Bandingkan pengaturan eksposur dari daya penuh hingga 1/128 dalam meter atau kaki.",
+      },
+      it: {
+        name: "Calcolatore del numero guida del flash",
+        description:
+          "Calcola la distanza del flash manuale o il diaframma con il numero guida e gli ISO. Confronta le impostazioni dalla piena potenza a 1/128 in metri o piedi.",
+      },
+      ja: {
+        name: "ストロボのガイドナンバー計算機",
+        description:
+          "ガイドナンバーとISO感度からマニュアル発光時の撮影距離や絞り値を計算。フル発光から1/128発光までの設定をメートルまたはフィートで比較できます。",
+      },
+      ko: {
+        name: "플래시 가이드 넘버 계산기",
+        description:
+          "가이드 넘버와 ISO 감도로 수동 플래시의 발광 거리나 조리개 값을 계산하세요. 최대 광량부터 1/128까지 노출 설정을 미터 또는 피트 기준으로 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Nombor Panduan Denyar",
+        description:
+          "Kira jarak denyar atau apertur daripada nombor panduan dan ISO untuk denyar manual. Bandingkan tetapan dedahan daripada kuasa penuh hingga 1/128 dalam meter atau kaki.",
+      },
+      nl: {
+        name: "Richtgetalcalculator voor flitsers",
+        description:
+          "Bereken de flitsafstand of het diafragma uit het richtgetal en de ISO-waarde. Vergelijk handmatige instellingen van vol vermogen tot 1/128 in meter of voet.",
+      },
+      no: {
+        name: "Ledetallskalkulator for blits",
+        description:
+          "Beregn blitsavstand eller blenderåpning ut fra ledetall og ISO. Sammenlign manuelle blitsinnstillinger fra full styrke til 1/128 i meter eller fot.",
+      },
+      pl: {
+        name: "Kalkulator liczby przewodniej lampy błyskowej",
+        description:
+          "Oblicz zasięg lampy błyskowej lub przysłonę w trybie manualnym. Podaj liczbę przewodnią i ISO, aby porównać ustawienia od pełnej mocy do 1/128 w metrach lub stopach.",
+      },
+      pt: {
+        name: "Calculadora de número-guia do flash",
+        description:
+          "Calcule a distância do flash manual ou a abertura com o número-guia e o ISO. Compare os ajustes da potência máxima até 1/128 em metros ou pés.",
+      },
+      ru: {
+        name: "Калькулятор ведущего числа вспышки",
+        description:
+          "Рассчитайте расстояние до объекта или диафрагму для ручной вспышки. Введите ведущее число и ISO, чтобы сравнить настройки от полной мощности до 1/128 в метрах или футах.",
+      },
+      sv: {
+        name: "Ledtalskalkylator för blixt",
+        description:
+          "Beräkna blixtavstånd eller bländare med ledtal och ISO. Jämför manuella blixtinställningar från full effekt till 1/128 med avstånd i meter eller fot.",
+      },
+      th: {
+        name: "เครื่องคำนวณไกด์นัมเบอร์แฟลช",
+        description:
+          "คำนวณระยะแฟลชหรือรูรับแสงสำหรับแฟลชแบบปรับเองจากไกด์นัมเบอร์และ ISO เปรียบเทียบการตั้งค่าตั้งแต่เต็มกำลังถึง 1/128 โดยใช้หน่วยเมตรหรือฟุต",
+      },
+      tr: {
+        name: "Flaş Kılavuz Numarası Hesaplama",
+        description:
+          "Manuel flaş için mesafeyi veya diyaframı hesaplayın. Kılavuz numarası ve ISO ile tam güçten 1/128 güce kadar ayarları metre veya fit cinsinden karşılaştırın.",
+      },
+      vi: {
+        name: "Tính khoảng cách và khẩu độ theo GN đèn flash",
+        description:
+          "Tính khoảng cách đèn flash hoặc khẩu độ khi chỉnh đèn thủ công dựa trên chỉ số GN và ISO. So sánh thông số phơi sáng từ toàn công suất đến 1/128 theo mét hoặc feet.",
+      },
+      "zh-CN": {
+        name: "闪光指数（GN）计算器",
+        description:
+          "用闪光指数和 ISO 计算手动闪光时的灯距或光圈。对比从全功率到 1/128 功率的曝光设置，距离可用米或英尺表示。",
+      },
+      "zh-TW": {
+        name: "閃光指數（GN）計算機",
+        description:
+          "輸入閃光指數與 ISO，計算手動閃光時的燈距或光圈。比較從全光到 1/128 出力的曝光設定，距離可用公尺或英呎表示。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
+    relatedTools: [
+      "lighting-diagram-editor",
+      "exposure-triangle-practice",
+      "depth-of-field-simulator",
+      "nd-filter-calculator",
+    ],
+  },
+  {
     slug: "flashcard-maker",
     category: "text",
     icon: "layers",
@@ -238560,6 +238699,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["hdf5-viewer", "netcdf-classic-viewer"],
+  },
+  "flash-guide-number-calculator": {
+    slug: "flash-guide-number-calculator",
+    category: "image",
+    icon: "zap",
+    tags: [
+      "flash guide number",
+      "GN calculator",
+      "flash distance",
+      "manual flash power",
+      "speedlight",
+      "flash aperture",
+      "ISO",
+      "flash exposure",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الرقم الدليلي للفلاش",
+        description:
+          "احسب مسافة الفلاش أو فتحة العدسة في الوضع اليدوي. أدخل الرقم الدليلي وحساسية ISO لمقارنة الإعدادات من القدرة الكاملة إلى 1/128 بالمتر أو القدم.",
+      },
+      de: {
+        name: "Leitzahlrechner für manuelles Blitzen",
+        description:
+          "Berechne Blitzabstand oder Blende aus Leitzahl und ISO. Vergleiche die Einstellungen von voller Leistung bis 1/128 in Metern oder Fuß.",
+      },
+      en: {
+        name: "Flash Guide Number Calculator",
+        description:
+          "Find the flash distance or aperture for a manual flash. Enter the guide number and ISO to compare exposure settings from full power to 1/128 in meters or feet.",
+      },
+      es: {
+        name: "Calculadora del número guía del flash",
+        description:
+          "Calcula la distancia del flash manual o la apertura a partir del número guía y el ISO. Compara los ajustes desde plena potencia hasta 1/128 en metros o pies.",
+      },
+      fr: {
+        name: "Calculateur de nombre guide du flash",
+        description:
+          "Calculez la distance du flash ou l’ouverture avec le nombre guide et les ISO. Comparez les réglages de la pleine puissance à 1/128 en mètres ou en pieds.",
+      },
+      he: {
+        name: "מחשבון מספר מנחה לפלאש",
+        description:
+          "חשבו את מרחק הפלאש או את מפתח הצמצם במצב ידני. הזינו מספר מנחה ורגישות ISO להשוואת הגדרות מעוצמה מלאה ועד 1/128 במטרים או ברגליים.",
+      },
+      hi: {
+        name: "फ़्लैश गाइड नंबर कैलकुलेटर",
+        description:
+          "गाइड नंबर और ISO से मैनुअल फ़्लैश की दूरी या अपर्चर निकालें। पूरी पावर से 1/128 तक की एक्सपोज़र सेटिंग की तुलना मीटर या फ़ुट में करें।",
+      },
+      id: {
+        name: "Kalkulator Guide Number Flash",
+        description:
+          "Hitung jarak atau bukaan untuk lampu kilat manual dari guide number dan ISO. Bandingkan pengaturan eksposur dari daya penuh hingga 1/128 dalam meter atau kaki.",
+      },
+      it: {
+        name: "Calcolatore del numero guida del flash",
+        description:
+          "Calcola la distanza del flash manuale o il diaframma con il numero guida e gli ISO. Confronta le impostazioni dalla piena potenza a 1/128 in metri o piedi.",
+      },
+      ja: {
+        name: "ストロボのガイドナンバー計算機",
+        description:
+          "ガイドナンバーとISO感度からマニュアル発光時の撮影距離や絞り値を計算。フル発光から1/128発光までの設定をメートルまたはフィートで比較できます。",
+      },
+      ko: {
+        name: "플래시 가이드 넘버 계산기",
+        description:
+          "가이드 넘버와 ISO 감도로 수동 플래시의 발광 거리나 조리개 값을 계산하세요. 최대 광량부터 1/128까지 노출 설정을 미터 또는 피트 기준으로 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Nombor Panduan Denyar",
+        description:
+          "Kira jarak denyar atau apertur daripada nombor panduan dan ISO untuk denyar manual. Bandingkan tetapan dedahan daripada kuasa penuh hingga 1/128 dalam meter atau kaki.",
+      },
+      nl: {
+        name: "Richtgetalcalculator voor flitsers",
+        description:
+          "Bereken de flitsafstand of het diafragma uit het richtgetal en de ISO-waarde. Vergelijk handmatige instellingen van vol vermogen tot 1/128 in meter of voet.",
+      },
+      no: {
+        name: "Ledetallskalkulator for blits",
+        description:
+          "Beregn blitsavstand eller blenderåpning ut fra ledetall og ISO. Sammenlign manuelle blitsinnstillinger fra full styrke til 1/128 i meter eller fot.",
+      },
+      pl: {
+        name: "Kalkulator liczby przewodniej lampy błyskowej",
+        description:
+          "Oblicz zasięg lampy błyskowej lub przysłonę w trybie manualnym. Podaj liczbę przewodnią i ISO, aby porównać ustawienia od pełnej mocy do 1/128 w metrach lub stopach.",
+      },
+      pt: {
+        name: "Calculadora de número-guia do flash",
+        description:
+          "Calcule a distância do flash manual ou a abertura com o número-guia e o ISO. Compare os ajustes da potência máxima até 1/128 em metros ou pés.",
+      },
+      ru: {
+        name: "Калькулятор ведущего числа вспышки",
+        description:
+          "Рассчитайте расстояние до объекта или диафрагму для ручной вспышки. Введите ведущее число и ISO, чтобы сравнить настройки от полной мощности до 1/128 в метрах или футах.",
+      },
+      sv: {
+        name: "Ledtalskalkylator för blixt",
+        description:
+          "Beräkna blixtavstånd eller bländare med ledtal och ISO. Jämför manuella blixtinställningar från full effekt till 1/128 med avstånd i meter eller fot.",
+      },
+      th: {
+        name: "เครื่องคำนวณไกด์นัมเบอร์แฟลช",
+        description:
+          "คำนวณระยะแฟลชหรือรูรับแสงสำหรับแฟลชแบบปรับเองจากไกด์นัมเบอร์และ ISO เปรียบเทียบการตั้งค่าตั้งแต่เต็มกำลังถึง 1/128 โดยใช้หน่วยเมตรหรือฟุต",
+      },
+      tr: {
+        name: "Flaş Kılavuz Numarası Hesaplama",
+        description:
+          "Manuel flaş için mesafeyi veya diyaframı hesaplayın. Kılavuz numarası ve ISO ile tam güçten 1/128 güce kadar ayarları metre veya fit cinsinden karşılaştırın.",
+      },
+      vi: {
+        name: "Tính khoảng cách và khẩu độ theo GN đèn flash",
+        description:
+          "Tính khoảng cách đèn flash hoặc khẩu độ khi chỉnh đèn thủ công dựa trên chỉ số GN và ISO. So sánh thông số phơi sáng từ toàn công suất đến 1/128 theo mét hoặc feet.",
+      },
+      "zh-CN": {
+        name: "闪光指数（GN）计算器",
+        description:
+          "用闪光指数和 ISO 计算手动闪光时的灯距或光圈。对比从全功率到 1/128 功率的曝光设置，距离可用米或英尺表示。",
+      },
+      "zh-TW": {
+        name: "閃光指數（GN）計算機",
+        description:
+          "輸入閃光指數與 ISO，計算手動閃光時的燈距或光圈。比較從全光到 1/128 出力的曝光設定，距離可用公尺或英呎表示。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
+    relatedTools: [
+      "lighting-diagram-editor",
+      "exposure-triangle-practice",
+      "depth-of-field-simulator",
+      "nd-filter-calculator",
+    ],
   },
   "flashcard-maker": {
     slug: "flashcard-maker",

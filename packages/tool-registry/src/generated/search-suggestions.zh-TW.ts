@@ -2188,6 +2188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "image",
+    name: "閃光指數（GN）計算機",
+    slug: "flash-guide-number-calculator",
+  },
+  {
     category: "text",
     name: "線上單字卡製作工具",
     slug: "flashcard-maker",

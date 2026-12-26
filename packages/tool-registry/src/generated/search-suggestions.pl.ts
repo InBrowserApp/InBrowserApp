@@ -2188,6 +2188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "image",
+    name: "Kalkulator liczby przewodniej lampy błyskowej",
+    slug: "flash-guide-number-calculator",
+  },
+  {
     category: "text",
     name: "Generator fiszek",
     slug: "flashcard-maker",

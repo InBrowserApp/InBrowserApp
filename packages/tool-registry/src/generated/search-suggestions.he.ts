@@ -2188,6 +2188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "image",
+    name: "מחשבון מספר מנחה לפלאש",
+    slug: "flash-guide-number-calculator",
+  },
+  {
     category: "text",
     name: "יצירת כרטיסיות לימוד",
     slug: "flashcard-maker",
