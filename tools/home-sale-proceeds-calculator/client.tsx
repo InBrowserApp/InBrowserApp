@@ -72,10 +72,10 @@ export default function HomeSaleProceedsCalculator({
       </div>
     )
   }
+  // Preserve fractional commissions so deductions and proceeds reconcile.
+  const money = new Intl.NumberFormat(lang, { maximumFractionDigits: 40 })
   function format(n: Decimal) {
-    return new Intl.NumberFormat(lang, {
-      maximumFractionDigits: Math.max(2, 1 - n.e),
-    }).format(n.toString() as `${number}`)
+    return money.format(n.toString() as `${number}`)
   }
   const net = result?.net
   const minimumLabel = result?.target?.gt(0) ? m.minimum : m.cover
@@ -85,7 +85,7 @@ export default function HomeSaleProceedsCalculator({
   if (result) {
     for (const key of ["payoff", "fee", "costs", "credits", "total"] as const) {
       const value = result[key]
-      if (value?.gt(0)) rows.push([m[key], format(value)])
+      if (value.gt(0)) rows.push([m[key], format(value)])
     }
     if (net && result.minimum) rows.push([minimumLabel, format(result.minimum)])
   }

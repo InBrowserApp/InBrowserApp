@@ -88,3 +88,20 @@ test("copies cash needed instead of a negative payout, then clears the summary",
   click(m.clear)
   expect(screen.getByText(m.prompt)).toBeDefined()
 })
+
+test("keeps half-cent commission and proceeds consistent on screen and in the clipboard", async () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Calculator lang="en" messages={m} />)
+  fireEvent.click(screen.getByRole("button", { name: m.example }))
+  fireEvent.change(screen.getByLabelText(m.price), {
+    target: { value: "400000.10" },
+  })
+  fireEvent.change(screen.getByLabelText(m.rate), { target: { value: "5" } })
+  fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  await screen.findByText(m.copied)
+  for (const amount of ["20,000.005", "268,000.005", "132,000.095"]) {
+    expect(screen.getByText(amount)).toBeDefined()
+    expect(writeText).toHaveBeenCalledWith(expect.stringContaining(amount))
+  }
+})
