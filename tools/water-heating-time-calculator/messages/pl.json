@@ -1,0 +1,21 @@
+{
+  "volume": "Objętość wody",
+  "temperature": "Temperatura wody",
+  "start": "Temperatura początkowa",
+  "target": "Temperatura docelowa",
+  "power": "Moc wejściowa grzałki",
+  "efficiency": "Sprawność (%)",
+  "hint": "Wpisz procent energii elektrycznej ogrzewającej wodę. Dla idealnego oszacowania użyj 100%.",
+  "time": "Szacowany czas podgrzewania",
+  "electricity": "Zużyta energia elektryczna",
+  "heat": "Ciepło pochłonięte przez wodę",
+  "positive": "Wpisz wartość większą od zera.",
+  "temperatureError": "Wpisz 0–100 °C lub 32–212 °F.",
+  "order": "Temperatura docelowa musi być wyższa od początkowej.",
+  "percent": "Wpisz sprawność większą od 0% i nie większą niż 100%.",
+  "empty": "Wpisz wszystkie pięć wartości, aby oszacować czas.",
+  "reset": "Przywróć przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

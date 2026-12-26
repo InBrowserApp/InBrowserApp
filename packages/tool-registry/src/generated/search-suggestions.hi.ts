@@ -6608,6 +6608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-hardness-converter",
   },
   {
+    category: "science",
+    name: "पानी गर्म होने का समय कैलकुलेटर",
+    slug: "water-heating-time-calculator",
+  },
+  {
     category: "diagram",
     name: "वॉटरफ़ॉल चार्ट मेकर",
     slug: "waterfall-chart-maker",

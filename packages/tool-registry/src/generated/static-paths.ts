@@ -121534,6 +121534,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "water-heating-time-calculator",
+    language: "ar",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "de",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "en",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "es",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "fr",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "he",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "hi",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "id",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "it",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "ja",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "ko",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "ms",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "nl",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "no",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "pl",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "pt",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "ru",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "sv",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "th",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "tr",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "vi",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "water-heating-time-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "waterfall-chart-maker",
     language: "ar",
   },

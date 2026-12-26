@@ -6608,6 +6608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-hardness-converter",
   },
   {
+    category: "science",
+    name: "Opwarmtijd van water berekenen",
+    slug: "water-heating-time-calculator",
+  },
+  {
     category: "diagram",
     name: "Watervalgrafiek maken",
     slug: "waterfall-chart-maker",

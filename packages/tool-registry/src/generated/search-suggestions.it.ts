@@ -6608,6 +6608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-hardness-converter",
   },
   {
+    category: "science",
+    name: "Calcolatore tempo di riscaldamento dell’acqua",
+    slug: "water-heating-time-calculator",
+  },
+  {
     category: "diagram",
     name: "Generatore di grafici a cascata",
     slug: "waterfall-chart-maker",

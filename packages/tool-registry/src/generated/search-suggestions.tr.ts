@@ -6608,6 +6608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-hardness-converter",
   },
   {
+    category: "science",
+    name: "Su Isıtma Süresi Hesaplayıcı",
+    slug: "water-heating-time-calculator",
+  },
+  {
     category: "diagram",
     name: "Şelale Grafiği Oluşturucu",
     slug: "waterfall-chart-maker",

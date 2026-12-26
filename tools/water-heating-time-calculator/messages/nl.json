@@ -1,0 +1,21 @@
+{
+  "volume": "Watervolume",
+  "temperature": "Watertemperatuur",
+  "start": "Begintemperatuur",
+  "target": "Doeltemperatuur",
+  "power": "Elektrisch ingangsvermogen",
+  "efficiency": "Rendement (%)",
+  "hint": "Vul het percentage elektrische energie in dat het water verwarmt. Gebruik 100% voor een ideale schatting.",
+  "time": "Geschatte opwarmtijd",
+  "electricity": "Elektriciteitsverbruik",
+  "heat": "Door water opgenomen warmte",
+  "positive": "Vul een waarde groter dan nul in.",
+  "temperatureError": "Vul 0–100 °C of 32–212 °F in.",
+  "order": "Vul een doeltemperatuur boven de begintemperatuur in.",
+  "percent": "Vul een rendement boven 0% en maximaal 100% in.",
+  "empty": "Vul alle vijf waarden in om de tijd te schatten.",
+  "reset": "Voorbeeld herstellen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

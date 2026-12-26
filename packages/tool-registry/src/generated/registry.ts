@@ -177242,6 +177242,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "water-heating-time-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "water heating time",
+      "kettle boiling time",
+      "electric water heater",
+      "tank heating",
+      "kWh",
+      "heater wattage",
+      "water temperature rise",
+      "thermal energy",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وقت تسخين الماء",
+        description:
+          "قدّر وقت تسخين الماء بسخان كهربائي والطاقة المستهلكة بالكيلوواط ساعة باستخدام الحجم والحرارة والقدرة والكفاءة.",
+      },
+      de: {
+        name: "Wassererwärmungszeit berechnen",
+        description:
+          "Schätze Aufheizzeit und Stromverbrauch eines elektrischen Heizgeräts. Gib Liter oder US-Gallonen, Temperaturen, Leistung und Wirkungsgrad ein.",
+      },
+      en: {
+        name: "Water Heating Time Calculator",
+        description:
+          "Estimate how long an electric heater takes to heat water and how many kWh it uses. Enter liters or US gallons, temperatures, heater power and efficiency.",
+      },
+      es: {
+        name: "Calculadora de tiempo para calentar agua",
+        description:
+          "Estima cuánto tarda un calentador eléctrico en calentar agua y cuántos kWh consume. Introduce litros o galones estadounidenses, temperaturas, potencia y eficiencia.",
+      },
+      fr: {
+        name: "Calculateur de temps de chauffe de l’eau",
+        description:
+          "Estimez le temps nécessaire à un appareil électrique pour chauffer l’eau et sa consommation en kWh. Saisissez litres ou gallons américains, températures, puissance et rendement.",
+      },
+      he: {
+        name: "מחשבון זמן חימום מים",
+        description:
+          "העריכו זמן חימום וצריכת חשמל של מחמם חשמלי לפי נפח, טמפרטורות, הספק ונצילות.",
+      },
+      hi: {
+        name: "पानी गर्म होने का समय कैलकुलेटर",
+        description:
+          "पानी की मात्रा, तापमान, हीटर की इनपुट पावर और दक्षता से समय और बिजली की kWh खपत का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator Waktu Pemanasan Air",
+        description:
+          "Perkirakan waktu pemanas listrik memanaskan air dan pemakaian kWh dari volume, suhu, daya masukan, dan efisiensi.",
+      },
+      it: {
+        name: "Calcolatore tempo di riscaldamento dell’acqua",
+        description:
+          "Stima il tempo e i kWh necessari a un riscaldatore elettrico. Inserisci litri o galloni USA, temperature, potenza ed efficienza.",
+      },
+      ja: {
+        name: "水の加熱時間計算ツール",
+        description:
+          "電気ヒーターで水を温める時間と消費電力量を推定します。リットルまたは米ガロンの水量、温度、ヒーターの入力電力、効率を入力します。",
+      },
+      ko: {
+        name: "물 가열 시간 계산기",
+        description:
+          "전기 히터로 물을 가열하는 데 걸리는 시간과 소비 전력량을 추정합니다. 리터 또는 미국 갤런, 온도, 히터 입력 전력과 효율을 입력하세요.",
+      },
+      ms: {
+        name: "Kalkulator Masa Pemanasan Air",
+        description:
+          "Anggarkan masa pemanas elektrik memanaskan air dan penggunaan kWh daripada isi padu, suhu, kuasa input dan kecekapan.",
+      },
+      nl: {
+        name: "Opwarmtijd van water berekenen",
+        description:
+          "Schat hoe lang een elektrische verwarmer water opwarmt en hoeveel kWh dat kost. Vul liters of Amerikaanse gallons, temperaturen, vermogen en rendement in.",
+      },
+      no: {
+        name: "Kalkulator for oppvarmingstid av vann",
+        description:
+          "Beregn anslått oppvarmingstid og strømforbruk for en elektrisk varmer. Oppgi liter eller amerikanske gallon, temperaturer, effekt og virkningsgrad.",
+      },
+      pl: {
+        name: "Kalkulator czasu podgrzewania wody",
+        description:
+          "Oszacuj czas podgrzewania wody grzałką elektryczną i zużycie energii w kWh. Wpisz litry lub galony amerykańskie, temperatury, moc i sprawność.",
+      },
+      pt: {
+        name: "Calculadora de tempo para aquecer água",
+        description:
+          "Estime quanto tempo um aquecedor elétrico leva para aquecer água e quantos kWh consome. Informe litros ou galões americanos, temperaturas, potência e eficiência.",
+      },
+      ru: {
+        name: "Калькулятор времени нагрева воды",
+        description:
+          "Оцените время нагрева воды электрическим нагревателем и расход электроэнергии в кВт·ч. Введите литры или американские галлоны, температуры, мощность и КПД.",
+      },
+      sv: {
+        name: "Kalkylator för uppvärmningstid av vatten",
+        description:
+          "Uppskatta hur lång tid en elektrisk värmare tar och hur många kWh som används. Ange liter eller amerikanska gallon, temperaturer, effekt och verkningsgrad.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาต้มน้ำ",
+        description:
+          "ประมาณเวลาที่เครื่องทำความร้อนไฟฟ้าใช้ต้มน้ำและพลังงาน kWh จากปริมาตร อุณหภูมิ กำลังไฟฟ้า และประสิทธิภาพ",
+      },
+      tr: {
+        name: "Su Isıtma Süresi Hesaplayıcı",
+        description:
+          "Elektrikli ısıtıcının suyu ısıtma süresini ve tükettiği kWh miktarını tahmin edin. Litre veya ABD galonu, sıcaklıklar, ısıtıcı gücü ve verim girin.",
+      },
+      vi: {
+        name: "Công cụ tính thời gian đun nước",
+        description:
+          "Ước tính thời gian và điện năng kWh để thiết bị điện đun nước theo thể tích, nhiệt độ, công suất đầu vào và hiệu suất.",
+      },
+      "zh-CN": {
+        name: "水加热时间计算器",
+        description:
+          "估算电加热器加热水所需的时间和耗电量。输入升或美制加仑、水温、加热器功率和效率。",
+      },
+      "zh-TW": {
+        name: "水加熱時間計算機",
+        description:
+          "估算電加熱器加熱水所需的時間和耗電量。輸入公升或美制加侖、水溫、加熱器功率和效率。",
+      },
+    },
+    relatedTools: [
+      "water-boiling-point-calculator",
+      "specific-heat-calculator",
+      "electricity-cost-calculator",
+      "tank-volume-calculator",
+    ],
+  },
+  {
     slug: "waterfall-chart-maker",
     category: "diagram",
     secondaryCategories: ["spreadsheet"],
@@ -361357,6 +361495,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "unit-converter",
       "solution-concentration-calculator",
       "coffee-to-water-ratio-calculator",
+    ],
+  },
+  "water-heating-time-calculator": {
+    slug: "water-heating-time-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "water heating time",
+      "kettle boiling time",
+      "electric water heater",
+      "tank heating",
+      "kWh",
+      "heater wattage",
+      "water temperature rise",
+      "thermal energy",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وقت تسخين الماء",
+        description:
+          "قدّر وقت تسخين الماء بسخان كهربائي والطاقة المستهلكة بالكيلوواط ساعة باستخدام الحجم والحرارة والقدرة والكفاءة.",
+      },
+      de: {
+        name: "Wassererwärmungszeit berechnen",
+        description:
+          "Schätze Aufheizzeit und Stromverbrauch eines elektrischen Heizgeräts. Gib Liter oder US-Gallonen, Temperaturen, Leistung und Wirkungsgrad ein.",
+      },
+      en: {
+        name: "Water Heating Time Calculator",
+        description:
+          "Estimate how long an electric heater takes to heat water and how many kWh it uses. Enter liters or US gallons, temperatures, heater power and efficiency.",
+      },
+      es: {
+        name: "Calculadora de tiempo para calentar agua",
+        description:
+          "Estima cuánto tarda un calentador eléctrico en calentar agua y cuántos kWh consume. Introduce litros o galones estadounidenses, temperaturas, potencia y eficiencia.",
+      },
+      fr: {
+        name: "Calculateur de temps de chauffe de l’eau",
+        description:
+          "Estimez le temps nécessaire à un appareil électrique pour chauffer l’eau et sa consommation en kWh. Saisissez litres ou gallons américains, températures, puissance et rendement.",
+      },
+      he: {
+        name: "מחשבון זמן חימום מים",
+        description:
+          "העריכו זמן חימום וצריכת חשמל של מחמם חשמלי לפי נפח, טמפרטורות, הספק ונצילות.",
+      },
+      hi: {
+        name: "पानी गर्म होने का समय कैलकुलेटर",
+        description:
+          "पानी की मात्रा, तापमान, हीटर की इनपुट पावर और दक्षता से समय और बिजली की kWh खपत का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator Waktu Pemanasan Air",
+        description:
+          "Perkirakan waktu pemanas listrik memanaskan air dan pemakaian kWh dari volume, suhu, daya masukan, dan efisiensi.",
+      },
+      it: {
+        name: "Calcolatore tempo di riscaldamento dell’acqua",
+        description:
+          "Stima il tempo e i kWh necessari a un riscaldatore elettrico. Inserisci litri o galloni USA, temperature, potenza ed efficienza.",
+      },
+      ja: {
+        name: "水の加熱時間計算ツール",
+        description:
+          "電気ヒーターで水を温める時間と消費電力量を推定します。リットルまたは米ガロンの水量、温度、ヒーターの入力電力、効率を入力します。",
+      },
+      ko: {
+        name: "물 가열 시간 계산기",
+        description:
+          "전기 히터로 물을 가열하는 데 걸리는 시간과 소비 전력량을 추정합니다. 리터 또는 미국 갤런, 온도, 히터 입력 전력과 효율을 입력하세요.",
+      },
+      ms: {
+        name: "Kalkulator Masa Pemanasan Air",
+        description:
+          "Anggarkan masa pemanas elektrik memanaskan air dan penggunaan kWh daripada isi padu, suhu, kuasa input dan kecekapan.",
+      },
+      nl: {
+        name: "Opwarmtijd van water berekenen",
+        description:
+          "Schat hoe lang een elektrische verwarmer water opwarmt en hoeveel kWh dat kost. Vul liters of Amerikaanse gallons, temperaturen, vermogen en rendement in.",
+      },
+      no: {
+        name: "Kalkulator for oppvarmingstid av vann",
+        description:
+          "Beregn anslått oppvarmingstid og strømforbruk for en elektrisk varmer. Oppgi liter eller amerikanske gallon, temperaturer, effekt og virkningsgrad.",
+      },
+      pl: {
+        name: "Kalkulator czasu podgrzewania wody",
+        description:
+          "Oszacuj czas podgrzewania wody grzałką elektryczną i zużycie energii w kWh. Wpisz litry lub galony amerykańskie, temperatury, moc i sprawność.",
+      },
+      pt: {
+        name: "Calculadora de tempo para aquecer água",
+        description:
+          "Estime quanto tempo um aquecedor elétrico leva para aquecer água e quantos kWh consome. Informe litros ou galões americanos, temperaturas, potência e eficiência.",
+      },
+      ru: {
+        name: "Калькулятор времени нагрева воды",
+        description:
+          "Оцените время нагрева воды электрическим нагревателем и расход электроэнергии в кВт·ч. Введите литры или американские галлоны, температуры, мощность и КПД.",
+      },
+      sv: {
+        name: "Kalkylator för uppvärmningstid av vatten",
+        description:
+          "Uppskatta hur lång tid en elektrisk värmare tar och hur många kWh som används. Ange liter eller amerikanska gallon, temperaturer, effekt och verkningsgrad.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาต้มน้ำ",
+        description:
+          "ประมาณเวลาที่เครื่องทำความร้อนไฟฟ้าใช้ต้มน้ำและพลังงาน kWh จากปริมาตร อุณหภูมิ กำลังไฟฟ้า และประสิทธิภาพ",
+      },
+      tr: {
+        name: "Su Isıtma Süresi Hesaplayıcı",
+        description:
+          "Elektrikli ısıtıcının suyu ısıtma süresini ve tükettiği kWh miktarını tahmin edin. Litre veya ABD galonu, sıcaklıklar, ısıtıcı gücü ve verim girin.",
+      },
+      vi: {
+        name: "Công cụ tính thời gian đun nước",
+        description:
+          "Ước tính thời gian và điện năng kWh để thiết bị điện đun nước theo thể tích, nhiệt độ, công suất đầu vào và hiệu suất.",
+      },
+      "zh-CN": {
+        name: "水加热时间计算器",
+        description:
+          "估算电加热器加热水所需的时间和耗电量。输入升或美制加仑、水温、加热器功率和效率。",
+      },
+      "zh-TW": {
+        name: "水加熱時間計算機",
+        description:
+          "估算電加熱器加熱水所需的時間和耗電量。輸入公升或美制加侖、水溫、加熱器功率和效率。",
+      },
+    },
+    relatedTools: [
+      "water-boiling-point-calculator",
+      "specific-heat-calculator",
+      "electricity-cost-calculator",
+      "tank-volume-calculator",
     ],
   },
   "waterfall-chart-maker": {

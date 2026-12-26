@@ -1,0 +1,21 @@
+{
+  "volume": "Thể tích nước",
+  "temperature": "Nhiệt độ nước",
+  "start": "Nhiệt độ ban đầu",
+  "target": "Nhiệt độ mục tiêu",
+  "power": "Công suất điện đầu vào của thiết bị",
+  "efficiency": "Hiệu suất (%)",
+  "hint": "Nhập phần trăm điện năng làm nóng nước. Dùng 100% cho ước tính lý tưởng.",
+  "time": "Thời gian đun ước tính",
+  "electricity": "Điện năng sử dụng",
+  "heat": "Nhiệt nước hấp thụ",
+  "positive": "Nhập giá trị lớn hơn 0.",
+  "temperatureError": "Nhập 0–100 °C hoặc 32–212 °F.",
+  "order": "Nhập nhiệt độ mục tiêu cao hơn ban đầu.",
+  "percent": "Nhập hiệu suất lớn hơn 0% đến 100%.",
+  "empty": "Điền cả năm giá trị để ước tính thời gian.",
+  "reset": "Đặt lại ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}
