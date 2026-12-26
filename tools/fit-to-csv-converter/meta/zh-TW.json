@@ -1,0 +1,4 @@
+{
+  "name": "FIT 轉 CSV 轉換器",
+  "description": "在瀏覽器中將 Garmin FIT 活動和路線轉換為 CSV。匯出心率、功率、踏頻等記錄樣本，可選擇是否包含 GPS 座標。"
+}

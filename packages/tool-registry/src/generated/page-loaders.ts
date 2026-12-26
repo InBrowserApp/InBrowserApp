@@ -531,6 +531,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "finger-joint-box-generator": () =>
     import("@tool/finger-joint-box-generator/page"),
   "fire-calculator": () => import("@tool/fire-calculator/page"),
+  "fit-to-csv-converter": () => import("@tool/fit-to-csv-converter/page"),
   "fit-viewer": () => import("@tool/fit-viewer/page"),
   "fits-viewer": () => import("@tool/fits-viewer/page"),
   "flashcard-maker": () => import("@tool/flashcard-maker/page"),

@@ -2063,6 +2063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fire-calculator",
   },
   {
+    category: "spreadsheet",
+    name: "FIT till CSV",
+    slug: "fit-to-csv-converter",
+  },
+  {
     category: "geo",
     name: "FIT-visare med GPX-export",
     slug: "fit-viewer",

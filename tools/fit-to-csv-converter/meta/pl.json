@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter FIT na CSV",
+  "description": "Konwertuj aktywności i trasy Garmin FIT do CSV w przeglądarce. Eksportuj tętno, moc, kadencję i inne pomiary z koordynatami GPS lub bez nich."
+}

@@ -53693,6 +53693,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "fit-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["geo"],
+    icon: "table-2",
+    tags: [
+      "FIT to CSV",
+      "Garmin FIT",
+      "activity",
+      "record",
+      "heart rate",
+      "cycling power",
+      "cadence",
+      "GPS",
+      "Excel",
+      "indoor trainer",
+    ],
+    locales: {
+      ar: {
+        name: "محول FIT إلى CSV",
+        description:
+          "حوّل أنشطة ومسارات Garmin FIT إلى CSV وصدّر معدل القلب والقدرة ومعدل التدوير مع إحداثيات GPS أو دونها.",
+      },
+      de: {
+        name: "FIT in CSV umwandeln",
+        description:
+          "Wandle Garmin-FIT-Aktivitäten und Strecken im Browser in CSV um. Exportiere Herzfrequenz, Leistung, Trittfrequenz und weitere Messwerte mit oder ohne GPS-Koordinaten.",
+      },
+      en: {
+        name: "FIT to CSV Converter",
+        description:
+          "Convert Garmin FIT activities and courses to CSV in your browser. Export heart rate, power, cadence and other recorded samples, with or without GPS coordinates.",
+      },
+      es: {
+        name: "Convertir FIT a CSV",
+        description:
+          "Convierte actividades y recorridos FIT de Garmin a CSV en el navegador. Exporta frecuencia cardíaca, potencia, cadencia y otras muestras, con o sin coordenadas GPS.",
+      },
+      fr: {
+        name: "Convertir FIT en CSV",
+        description:
+          "Convertissez activités et parcours FIT Garmin en CSV dans le navigateur. Exportez fréquence cardiaque, puissance, cadence et autres échantillons, avec ou sans coordonnées GPS.",
+      },
+      he: {
+        name: "ממיר FIT ל־CSV",
+        description:
+          "המירו פעילויות ומסלולי Garmin FIT ל־CSV וייצאו דופק, הספק וקצב דיווש עם קואורדינטות GPS או בלעדיהן.",
+      },
+      hi: {
+        name: "FIT से CSV कन्वर्टर",
+        description:
+          "ब्राउज़र में Garmin FIT गतिविधि और कोर्स को CSV में बदलें। हृदय गति, शक्ति और कैडेंस GPS निर्देशांक सहित या बिना निर्यात करें।",
+      },
+      id: {
+        name: "Konverter FIT ke CSV",
+        description:
+          "Konversi aktivitas dan rute Garmin FIT ke CSV di browser. Ekspor denyut jantung, daya, kadensi dan sampel lain dengan atau tanpa koordinat GPS.",
+      },
+      it: {
+        name: "Convertire FIT in CSV",
+        description:
+          "Converti attività e percorsi FIT Garmin in CSV nel browser. Esporta frequenza cardiaca, potenza, cadenza e altri campioni, con o senza coordinate GPS.",
+      },
+      ja: {
+        name: "FITからCSVへの変換",
+        description:
+          "GarminのFITアクティビティやコースをブラウザーでCSVに変換。心拍数、パワー、ケイデンスなどの記録をGPS座標の有無を選んで出力します。",
+      },
+      ko: {
+        name: "FIT를 CSV로 변환",
+        description:
+          "Garmin FIT 활동과 코스를 브라우저에서 CSV로 변환합니다. 심박수, 파워, 케이던스 등의 기록을 GPS 좌표 포함 여부를 선택해 내보내세요.",
+      },
+      ms: {
+        name: "Penukar FIT kepada CSV",
+        description:
+          "Tukar aktiviti dan laluan Garmin FIT kepada CSV dalam pelayar. Eksport kadar denyutan jantung, kuasa, kadens dan sampel lain dengan atau tanpa koordinat GPS.",
+      },
+      nl: {
+        name: "FIT naar CSV converter",
+        description:
+          "Converteer Garmin FIT-activiteiten en parcoursen naar CSV in je browser. Exporteer hartslag, vermogen, cadans en andere metingen met of zonder GPS-coördinaten.",
+      },
+      no: {
+        name: "FIT til CSV",
+        description:
+          "Konverter Garmin FIT-aktiviteter og løyper til CSV i nettleseren. Eksporter puls, effekt, tråkkfrekvens og andre målinger med eller uten GPS-koordinater.",
+      },
+      pl: {
+        name: "Konwerter FIT na CSV",
+        description:
+          "Konwertuj aktywności i trasy Garmin FIT do CSV w przeglądarce. Eksportuj tętno, moc, kadencję i inne pomiary z koordynatami GPS lub bez nich.",
+      },
+      pt: {
+        name: "Converter FIT para CSV",
+        description:
+          "Converta atividades e percursos FIT Garmin em CSV no navegador. Exporte frequência cardíaca, potência, cadência e outras amostras, com ou sem coordenadas GPS.",
+      },
+      ru: {
+        name: "Конвертер FIT в CSV",
+        description:
+          "Преобразуйте активности и маршруты Garmin FIT в CSV в браузере. Экспортируйте пульс, мощность, каденс и другие измерения с GPS-координатами или без них.",
+      },
+      sv: {
+        name: "FIT till CSV",
+        description:
+          "Konvertera Garmin FIT-aktiviteter och banor till CSV i webbläsaren. Exportera puls, effekt, kadens och andra mätvärden med eller utan GPS-koordinater.",
+      },
+      th: {
+        name: "แปลง FIT เป็น CSV",
+        description:
+          "แปลงกิจกรรมและเส้นทาง Garmin FIT เป็น CSV ในเบราว์เซอร์ ส่งออกอัตราการเต้นหัวใจ กำลัง รอบขา และตัวอย่างอื่น โดยเลือกได้ว่าจะรวมพิกัด GPS หรือไม่",
+      },
+      tr: {
+        name: "FIT’ten CSV’ye Dönüştürücü",
+        description:
+          "Garmin FIT etkinliklerini ve rotalarını tarayıcıda CSV’ye dönüştürün. Kalp atış hızı, güç, kadans ve diğer örnekleri GPS koordinatlı veya koordinatsız dışa aktarın.",
+      },
+      vi: {
+        name: "Chuyển FIT sang CSV",
+        description:
+          "Chuyển hoạt động và tuyến đường Garmin FIT sang CSV trong trình duyệt. Xuất nhịp tim, công suất, nhịp đạp và các mẫu khác, có hoặc không có tọa độ GPS.",
+      },
+      "zh-CN": {
+        name: "FIT 转 CSV 转换器",
+        description:
+          "在浏览器中将 Garmin FIT 活动和路线转换为 CSV。导出心率、功率、踏频等记录样本，可选择是否包含 GPS 坐标。",
+      },
+      "zh-TW": {
+        name: "FIT 轉 CSV 轉換器",
+        description:
+          "在瀏覽器中將 Garmin FIT 活動和路線轉換為 CSV。匯出心率、功率、踏頻等記錄樣本，可選擇是否包含 GPS 座標。",
+      },
+    },
+  },
+  {
     slug: "fit-viewer",
     category: "geo",
     icon: "activity",

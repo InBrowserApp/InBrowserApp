@@ -1,0 +1,4 @@
+{
+  "name": "FIT to CSV Converter",
+  "description": "Convert Garmin FIT activities and courses to CSV in your browser. Export heart rate, power, cadence and other recorded samples, with or without GPS coordinates."
+}
