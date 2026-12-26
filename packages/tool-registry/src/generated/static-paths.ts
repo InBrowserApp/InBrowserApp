@@ -45082,6 +45082,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "grout-calculator",
+    language: "ar",
+  },
+  {
+    slug: "grout-calculator",
+    language: "de",
+  },
+  {
+    slug: "grout-calculator",
+    language: "en",
+  },
+  {
+    slug: "grout-calculator",
+    language: "es",
+  },
+  {
+    slug: "grout-calculator",
+    language: "fr",
+  },
+  {
+    slug: "grout-calculator",
+    language: "he",
+  },
+  {
+    slug: "grout-calculator",
+    language: "hi",
+  },
+  {
+    slug: "grout-calculator",
+    language: "id",
+  },
+  {
+    slug: "grout-calculator",
+    language: "it",
+  },
+  {
+    slug: "grout-calculator",
+    language: "ja",
+  },
+  {
+    slug: "grout-calculator",
+    language: "ko",
+  },
+  {
+    slug: "grout-calculator",
+    language: "ms",
+  },
+  {
+    slug: "grout-calculator",
+    language: "nl",
+  },
+  {
+    slug: "grout-calculator",
+    language: "no",
+  },
+  {
+    slug: "grout-calculator",
+    language: "pl",
+  },
+  {
+    slug: "grout-calculator",
+    language: "pt",
+  },
+  {
+    slug: "grout-calculator",
+    language: "ru",
+  },
+  {
+    slug: "grout-calculator",
+    language: "sv",
+  },
+  {
+    slug: "grout-calculator",
+    language: "th",
+  },
+  {
+    slug: "grout-calculator",
+    language: "tr",
+  },
+  {
+    slug: "grout-calculator",
+    language: "vi",
+  },
+  {
+    slug: "grout-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "grout-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "gs1-barcode-parser",
     language: "ar",
   },

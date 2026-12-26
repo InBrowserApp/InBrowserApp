@@ -2453,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "group-expense-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор расхода затирки для плитки",
+    slug: "grout-calculator",
+  },
+  {
     category: "developer",
     name: "Разбор штрихкодов GS1",
     slug: "gs1-barcode-parser",

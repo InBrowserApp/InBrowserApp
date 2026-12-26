@@ -2453,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "group-expense-calculator",
   },
   {
+    category: "math",
+    name: "Calcolo del consumo di stucco per fughe",
+    slug: "grout-calculator",
+  },
+  {
     category: "developer",
     name: "Analizzatore di codici a barre GS1",
     slug: "gs1-barcode-parser",

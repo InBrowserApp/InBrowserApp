@@ -2453,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "group-expense-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de rejunte para pisos e paredes",
+    slug: "grout-calculator",
+  },
+  {
     category: "developer",
     name: "Analisador de códigos de barras GS1",
     slug: "gs1-barcode-parser",

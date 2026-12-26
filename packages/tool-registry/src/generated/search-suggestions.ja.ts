@@ -2453,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "group-expense-calculator",
   },
   {
+    category: "math",
+    name: "タイル目地材の必要量計算",
+    slug: "grout-calculator",
+  },
+  {
     category: "developer",
     name: "GS1バーコード解析",
     slug: "gs1-barcode-parser",

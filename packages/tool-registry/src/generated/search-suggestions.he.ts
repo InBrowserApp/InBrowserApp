@@ -2453,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "group-expense-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון רובה לאריחים",
+    slug: "grout-calculator",
+  },
+  {
     category: "developer",
     name: "מפענח ברקודים של GS1",
     slug: "gs1-barcode-parser",

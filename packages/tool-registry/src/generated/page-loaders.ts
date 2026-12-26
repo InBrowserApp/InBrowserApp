@@ -622,6 +622,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/gross-margin-markup-calculator/page"),
   "group-expense-calculator": () =>
     import("@tool/group-expense-calculator/page"),
+  "grout-calculator": () => import("@tool/grout-calculator/page"),
   "gs1-barcode-parser": () => import("@tool/gs1-barcode-parser/page"),
   "gs1-check-digit-calculator": () =>
     import("@tool/gs1-check-digit-calculator/page"),

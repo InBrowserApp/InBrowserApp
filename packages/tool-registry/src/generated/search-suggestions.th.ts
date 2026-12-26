@@ -2453,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "group-expense-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณปริมาณยาแนวกระเบื้อง",
+    slug: "grout-calculator",
+  },
+  {
     category: "developer",
     name: "แยกข้อมูลบาร์โค้ด GS1",
     slug: "gs1-barcode-parser",

@@ -2453,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "group-expense-calculator",
   },
   {
+    category: "math",
+    name: "Công cụ tính lượng keo chà ron",
+    slug: "grout-calculator",
+  },
+  {
     category: "developer",
     name: "Trình phân tích mã vạch GS1",
     slug: "gs1-barcode-parser",
