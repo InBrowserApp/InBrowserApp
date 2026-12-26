@@ -92,7 +92,7 @@ export default function BodySurfaceAreaCalculator({
             </dl>
           ) : (
             <p className="rounded-lg bg-muted p-4 text-center text-sm text-muted-foreground">
-              {m.empty}
+              {Object.keys(measurements.errors).length ? "—" : m.empty}
             </p>
           )}
         </div>

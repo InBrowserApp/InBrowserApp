@@ -65,6 +65,7 @@ test("preserves estimates across unit changes and removes stale results on error
   const inches = screen.getByRole("textbox", { name: /Inches/ })
   edit(inches, "12")
   screen.getByText(m.inchesError)
+  expect(screen.queryByText(m.empty)).toBeNull()
   expect(screen.queryByText("1.752")).toBeNull()
   expect(copy().disabled).toBe(true)
   edit(inches, "8")
