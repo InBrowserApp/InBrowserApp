@@ -955,6 +955,7 @@
     "@tool/photo-gps-map": "workspace:*",
     "@tool/phrase-frequency-counter": "workspace:*",
     "@tool/piano-chord-finder": "workspace:*",
+    "@tool/picture-frame-mat-calculator": "workspace:*",
     "@tool/pie-chart-maker": "workspace:*",
     "@tool/pipe-flow-rate-calculator": "workspace:*",
     "@tool/pipe-volume-calculator": "workspace:*",

@@ -4743,6 +4743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "piano-chord-finder",
   },
   {
+    category: "math",
+    name: "Kalkulator Mat Bingkai Gambar",
+    slug: "picture-frame-mat-calculator",
+  },
+  {
     category: "diagram",
     name: "Penjana Carta Pai",
     slug: "pie-chart-maker",
