@@ -1,0 +1,20 @@
+{
+  "from": "Converter de",
+  "us": "EUA / Canadá",
+  "uk": "Reino Unido / Austrália",
+  "eu": "UE (perímetro)",
+  "diameter": "Diâmetro interior (mm)",
+  "circumference": "Perímetro interior (mm)",
+  "size": "Tamanho do anel",
+  "hint": "Meça a parte mais larga da abertura, de uma extremidade interior à outra.",
+  "diagram": "Guia de medição · não está à escala",
+  "nearest": "Tamanhos de anel mais próximos",
+  "notice": "As tabelas variam consoante a marca. Consulte o guia do vendedor antes de encomendar.",
+  "empty": "Escolha um tamanho ou introduza uma medida.",
+  "invalid": "Introduza uma medida em milímetros dentro deste intervalo.",
+  "chart": "Tabela de conversão de tamanhos de anel",
+  "legend": "Ø = diâmetro interior, C = perímetro interior. Um traço indica que o tamanho mais próximo está fora da escala apresentada.",
+  "copy": "Copiar tamanhos",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar"
+}

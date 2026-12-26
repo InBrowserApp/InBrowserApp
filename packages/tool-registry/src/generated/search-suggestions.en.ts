@@ -4928,6 +4928,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "right-triangle-calculator",
   },
   {
+    category: "math",
+    name: "Ring Size Converter",
+    slug: "ring-size-converter",
+  },
+  {
     category: "crypto",
     name: "RIPEMD-128 Hash Text or File",
     slug: "ripemd128-hash-text-or-file",

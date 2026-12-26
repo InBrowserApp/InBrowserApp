@@ -4928,6 +4928,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "right-triangle-calculator",
   },
   {
+    category: "math",
+    name: "Ringmaat omrekenen",
+    slug: "ring-size-converter",
+  },
+  {
     category: "crypto",
     name: "RIPEMD-128-hash tekst of bestand",
     slug: "ripemd128-hash-text-or-file",

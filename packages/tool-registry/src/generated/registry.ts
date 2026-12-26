@@ -131816,6 +131816,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "ring-size-converter",
+    category: "math",
+    icon: "circle-dot",
+    tags: [
+      "ring size",
+      "ring size chart",
+      "jewelry",
+      "inside diameter",
+      "circumference",
+      "US UK EU",
+      "ring sizing",
+    ],
+    locales: {
+      ar: {
+        name: "محول مقاسات الخواتم",
+        description:
+          "حوّل مقاسات الخواتم الأمريكية والبريطانية والأوروبية، أو أدخل القطر أو المحيط الداخلي بالمليمتر. قارن أقرب المقاسات وراجع جدول المقاسات.",
+      },
+      de: {
+        name: "Ringgrößen umrechnen",
+        description:
+          "US-, UK- und EU-Ringgrößen umrechnen oder Innendurchmesser bzw. Innenumfang in Millimetern eingeben. Vergleiche die nächstliegenden Größen in der Ringgrößentabelle.",
+      },
+      en: {
+        name: "Ring Size Converter",
+        description:
+          "Convert US, UK and EU ring sizes or enter an inside diameter or circumference in millimeters. Compare the closest sizes and check a ring size chart.",
+      },
+      es: {
+        name: "Conversor de tallas de anillos",
+        description:
+          "Convierte tallas de anillos de EE. UU., Reino Unido y la UE o introduce el diámetro o la circunferencia interior en milímetros. Compara las tallas más cercanas en la tabla.",
+      },
+      fr: {
+        name: "Convertisseur de tailles de bague",
+        description:
+          "Convertissez les tailles de bague US, UK et EU ou saisissez un diamètre intérieur ou une circonférence intérieure en millimètres. Comparez les tailles les plus proches dans le tableau.",
+      },
+      he: {
+        name: "ממיר מידות טבעות",
+        description:
+          "המרת מידות טבעות אמריקאיות, בריטיות ואירופיות או הזנת קוטר או היקף פנימי במילימטרים. השוו בין המידות הקרובות ועיינו בטבלת המידות.",
+      },
+      hi: {
+        name: "अंगूठी के साइज़ का कन्वर्टर",
+        description:
+          "अमेरिका, ब्रिटेन और यूरोप के अंगूठी साइज़ बदलें या भीतरी व्यास या परिधि मिलीमीटर में दर्ज करें। निकटतम साइज़ और चार्ट देखें।",
+      },
+      id: {
+        name: "Konverter Ukuran Cincin",
+        description:
+          "Konversi ukuran cincin AS, Inggris, dan Eropa atau masukkan diameter dalam atau keliling dalam dalam milimeter. Bandingkan ukuran terdekat dan lihat tabel konversi.",
+      },
+      it: {
+        name: "Convertitore di misure per anelli",
+        description:
+          "Converti le misure per anelli USA, UK e UE oppure inserisci il diametro o la circonferenza interna in millimetri. Confronta le misure più vicine nella tabella.",
+      },
+      ja: {
+        name: "指輪サイズ変換",
+        description:
+          "米国・英国・欧州の指輪サイズを変換。内径または内周をミリメートルで入力し、近いサイズや早見表を確認できます。",
+      },
+      ko: {
+        name: "반지 사이즈 변환기",
+        description:
+          "미국, 영국, 유럽 반지 사이즈를 변환하거나 안지름 또는 안둘레를 밀리미터로 입력하세요. 가장 가까운 사이즈와 변환표를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Saiz Cincin",
+        description:
+          "Tukar saiz cincin AS, UK dan Eropah atau masukkan diameter dalam atau lilitan dalam milimeter. Bandingkan saiz terdekat dan lihat carta penukaran.",
+      },
+      nl: {
+        name: "Ringmaat omrekenen",
+        description:
+          "Reken Amerikaanse, Britse en Europese ringmaten om of voer de binnendiameter of binnenomtrek in millimeters in. Vergelijk de dichtstbijzijnde maten in de ringmatentabel.",
+      },
+      no: {
+        name: "Omregning av ringstørrelser",
+        description:
+          "Regn om ringstørrelser fra USA, Storbritannia og EU, eller skriv inn innvendig diameter eller omkrets i millimeter. Sammenlign de nærmeste størrelsene i tabellen.",
+      },
+      pl: {
+        name: "Przelicznik rozmiarów pierścionków",
+        description:
+          "Przelicz rozmiary pierścionków US, UK i EU lub wpisz średnicę albo obwód wewnętrzny w milimetrach. Porównaj najbliższe rozmiary i sprawdź tabelę.",
+      },
+      pt: {
+        name: "Conversor de tamanhos de anel",
+        description:
+          "Converta tamanhos de anel dos EUA, Reino Unido e UE ou introduza o diâmetro ou perímetro interior em milímetros. Compare os tamanhos mais próximos na tabela.",
+      },
+      ru: {
+        name: "Конвертер размеров колец",
+        description:
+          "Переводите размеры колец США, Великобритании и ЕС или вводите внутренний диаметр или окружность в миллиметрах. Сравните ближайшие размеры и изучите таблицу.",
+      },
+      sv: {
+        name: "Omvandlare för ringstorlekar",
+        description:
+          "Omvandla ringstorlekar från USA, Storbritannien och EU eller ange innerdiameter eller inneromkrets i millimeter. Jämför de närmaste storlekarna i tabellen.",
+      },
+      th: {
+        name: "เครื่องมือแปลงไซซ์แหวน",
+        description:
+          "แปลงไซซ์แหวนสหรัฐฯ อังกฤษ และยุโรป หรือป้อนเส้นผ่านศูนย์กลางด้านในหรือเส้นรอบวงด้านในเป็นมิลลิเมตร เปรียบเทียบไซซ์ที่ใกล้ที่สุดและดูตารางเทียบไซซ์",
+      },
+      tr: {
+        name: "Yüzük Ölçüsü Dönüştürücü",
+        description:
+          "ABD, İngiltere ve AB yüzük ölçülerini dönüştürün veya iç çapı ya da iç çevreyi milimetre cinsinden girin. En yakın ölçüleri ve tabloyu karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ đổi cỡ nhẫn",
+        description:
+          "Chuyển đổi cỡ nhẫn Mỹ, Anh và châu Âu hoặc nhập đường kính trong hay chu vi trong bằng milimét. So sánh cỡ gần nhất và xem bảng quy đổi.",
+      },
+      "zh-CN": {
+        name: "戒指尺寸换算器",
+        description:
+          "查询戒指尺码对照表，换算美码、英码和欧码。也可以输入戒指内径或内周长（毫米），查找各地区最接近的戒指尺码。",
+      },
+      "zh-TW": {
+        name: "戒指尺寸換算器",
+        description:
+          "換算美、英、歐戒圍，或輸入以毫米為單位的內徑或內周長。比較最接近的尺寸並查看戒圍對照表。",
+      },
+    },
+    relatedGroups: ["unit-conversion"],
+    relatedTools: ["online-ruler", "circle-calculator", "unit-converter"],
+  },
+  {
     slug: "ripemd128-hash-text-or-file",
     category: "crypto",
     icon: "lock",
@@ -303611,6 +303744,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "unit-converter",
       "quadratic-equation-solver",
     ],
+  },
+  "ring-size-converter": {
+    slug: "ring-size-converter",
+    category: "math",
+    icon: "circle-dot",
+    tags: [
+      "ring size",
+      "ring size chart",
+      "jewelry",
+      "inside diameter",
+      "circumference",
+      "US UK EU",
+      "ring sizing",
+    ],
+    locales: {
+      ar: {
+        name: "محول مقاسات الخواتم",
+        description:
+          "حوّل مقاسات الخواتم الأمريكية والبريطانية والأوروبية، أو أدخل القطر أو المحيط الداخلي بالمليمتر. قارن أقرب المقاسات وراجع جدول المقاسات.",
+      },
+      de: {
+        name: "Ringgrößen umrechnen",
+        description:
+          "US-, UK- und EU-Ringgrößen umrechnen oder Innendurchmesser bzw. Innenumfang in Millimetern eingeben. Vergleiche die nächstliegenden Größen in der Ringgrößentabelle.",
+      },
+      en: {
+        name: "Ring Size Converter",
+        description:
+          "Convert US, UK and EU ring sizes or enter an inside diameter or circumference in millimeters. Compare the closest sizes and check a ring size chart.",
+      },
+      es: {
+        name: "Conversor de tallas de anillos",
+        description:
+          "Convierte tallas de anillos de EE. UU., Reino Unido y la UE o introduce el diámetro o la circunferencia interior en milímetros. Compara las tallas más cercanas en la tabla.",
+      },
+      fr: {
+        name: "Convertisseur de tailles de bague",
+        description:
+          "Convertissez les tailles de bague US, UK et EU ou saisissez un diamètre intérieur ou une circonférence intérieure en millimètres. Comparez les tailles les plus proches dans le tableau.",
+      },
+      he: {
+        name: "ממיר מידות טבעות",
+        description:
+          "המרת מידות טבעות אמריקאיות, בריטיות ואירופיות או הזנת קוטר או היקף פנימי במילימטרים. השוו בין המידות הקרובות ועיינו בטבלת המידות.",
+      },
+      hi: {
+        name: "अंगूठी के साइज़ का कन्वर्टर",
+        description:
+          "अमेरिका, ब्रिटेन और यूरोप के अंगूठी साइज़ बदलें या भीतरी व्यास या परिधि मिलीमीटर में दर्ज करें। निकटतम साइज़ और चार्ट देखें।",
+      },
+      id: {
+        name: "Konverter Ukuran Cincin",
+        description:
+          "Konversi ukuran cincin AS, Inggris, dan Eropa atau masukkan diameter dalam atau keliling dalam dalam milimeter. Bandingkan ukuran terdekat dan lihat tabel konversi.",
+      },
+      it: {
+        name: "Convertitore di misure per anelli",
+        description:
+          "Converti le misure per anelli USA, UK e UE oppure inserisci il diametro o la circonferenza interna in millimetri. Confronta le misure più vicine nella tabella.",
+      },
+      ja: {
+        name: "指輪サイズ変換",
+        description:
+          "米国・英国・欧州の指輪サイズを変換。内径または内周をミリメートルで入力し、近いサイズや早見表を確認できます。",
+      },
+      ko: {
+        name: "반지 사이즈 변환기",
+        description:
+          "미국, 영국, 유럽 반지 사이즈를 변환하거나 안지름 또는 안둘레를 밀리미터로 입력하세요. 가장 가까운 사이즈와 변환표를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Saiz Cincin",
+        description:
+          "Tukar saiz cincin AS, UK dan Eropah atau masukkan diameter dalam atau lilitan dalam milimeter. Bandingkan saiz terdekat dan lihat carta penukaran.",
+      },
+      nl: {
+        name: "Ringmaat omrekenen",
+        description:
+          "Reken Amerikaanse, Britse en Europese ringmaten om of voer de binnendiameter of binnenomtrek in millimeters in. Vergelijk de dichtstbijzijnde maten in de ringmatentabel.",
+      },
+      no: {
+        name: "Omregning av ringstørrelser",
+        description:
+          "Regn om ringstørrelser fra USA, Storbritannia og EU, eller skriv inn innvendig diameter eller omkrets i millimeter. Sammenlign de nærmeste størrelsene i tabellen.",
+      },
+      pl: {
+        name: "Przelicznik rozmiarów pierścionków",
+        description:
+          "Przelicz rozmiary pierścionków US, UK i EU lub wpisz średnicę albo obwód wewnętrzny w milimetrach. Porównaj najbliższe rozmiary i sprawdź tabelę.",
+      },
+      pt: {
+        name: "Conversor de tamanhos de anel",
+        description:
+          "Converta tamanhos de anel dos EUA, Reino Unido e UE ou introduza o diâmetro ou perímetro interior em milímetros. Compare os tamanhos mais próximos na tabela.",
+      },
+      ru: {
+        name: "Конвертер размеров колец",
+        description:
+          "Переводите размеры колец США, Великобритании и ЕС или вводите внутренний диаметр или окружность в миллиметрах. Сравните ближайшие размеры и изучите таблицу.",
+      },
+      sv: {
+        name: "Omvandlare för ringstorlekar",
+        description:
+          "Omvandla ringstorlekar från USA, Storbritannien och EU eller ange innerdiameter eller inneromkrets i millimeter. Jämför de närmaste storlekarna i tabellen.",
+      },
+      th: {
+        name: "เครื่องมือแปลงไซซ์แหวน",
+        description:
+          "แปลงไซซ์แหวนสหรัฐฯ อังกฤษ และยุโรป หรือป้อนเส้นผ่านศูนย์กลางด้านในหรือเส้นรอบวงด้านในเป็นมิลลิเมตร เปรียบเทียบไซซ์ที่ใกล้ที่สุดและดูตารางเทียบไซซ์",
+      },
+      tr: {
+        name: "Yüzük Ölçüsü Dönüştürücü",
+        description:
+          "ABD, İngiltere ve AB yüzük ölçülerini dönüştürün veya iç çapı ya da iç çevreyi milimetre cinsinden girin. En yakın ölçüleri ve tabloyu karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ đổi cỡ nhẫn",
+        description:
+          "Chuyển đổi cỡ nhẫn Mỹ, Anh và châu Âu hoặc nhập đường kính trong hay chu vi trong bằng milimét. So sánh cỡ gần nhất và xem bảng quy đổi.",
+      },
+      "zh-CN": {
+        name: "戒指尺寸换算器",
+        description:
+          "查询戒指尺码对照表，换算美码、英码和欧码。也可以输入戒指内径或内周长（毫米），查找各地区最接近的戒指尺码。",
+      },
+      "zh-TW": {
+        name: "戒指尺寸換算器",
+        description:
+          "換算美、英、歐戒圍，或輸入以毫米為單位的內徑或內周長。比較最接近的尺寸並查看戒圍對照表。",
+      },
+    },
+    relatedGroups: ["unit-conversion"],
+    relatedTools: ["online-ruler", "circle-calculator", "unit-converter"],
   },
   "ripemd128-hash-text-or-file": {
     slug: "ripemd128-hash-text-or-file",

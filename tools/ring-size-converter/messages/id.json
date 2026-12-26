@@ -1,0 +1,20 @@
+{
+  "from": "Konversi dari",
+  "us": "AS / Kanada",
+  "uk": "Inggris / Australia",
+  "eu": "Eropa (keliling)",
+  "diameter": "Diameter dalam (mm)",
+  "circumference": "Keliling dalam (mm)",
+  "size": "Ukuran cincin",
+  "hint": "Ukur bagian terlebar lubang cincin dari tepi dalam ke tepi dalam yang berseberangan.",
+  "diagram": "Panduan pengukuran · tidak sesuai skala",
+  "nearest": "Ukuran cincin terdekat",
+  "notice": "Tabel ukuran tiap merek dapat berbeda. Periksa panduan penjual sebelum memesan.",
+  "empty": "Pilih ukuran atau masukkan hasil pengukuran.",
+  "invalid": "Masukkan hasil pengukuran dalam milimeter pada rentang ini.",
+  "chart": "Tabel konversi ukuran cincin",
+  "legend": "Ø = diameter dalam, C = keliling dalam. Tanda pisah berarti ukuran terdekat berada di luar rentang yang ditampilkan.",
+  "copy": "Salin ukuran",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

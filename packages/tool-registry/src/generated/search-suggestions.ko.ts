@@ -4928,6 +4928,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "right-triangle-calculator",
   },
   {
+    category: "math",
+    name: "반지 사이즈 변환기",
+    slug: "ring-size-converter",
+  },
+  {
     category: "crypto",
     name: "RIPEMD-128 해시 텍스트 또는 파일",
     slug: "ripemd128-hash-text-or-file",

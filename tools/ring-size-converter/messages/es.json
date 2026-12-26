@@ -1,0 +1,20 @@
+{
+  "from": "Convertir desde",
+  "us": "EE. UU. / Canadá",
+  "uk": "Reino Unido / Australia",
+  "eu": "UE (circunferencia)",
+  "diameter": "Diámetro interior (mm)",
+  "circumference": "Circunferencia interior (mm)",
+  "size": "Talla de anillo",
+  "hint": "Mide la parte más ancha de la abertura, de borde interior a borde interior.",
+  "diagram": "Guía de medición · no está a escala",
+  "nearest": "Tallas de anillo más cercanas",
+  "notice": "Las tablas varían según la marca. Consulta la guía del vendedor antes de comprar.",
+  "empty": "Elige una talla o introduce una medida.",
+  "invalid": "Introduce una medida en milímetros dentro de este intervalo.",
+  "chart": "Tabla de conversión de tallas de anillos",
+  "legend": "Ø = diámetro interior, C = circunferencia interior. Un guion indica que la talla más cercana queda fuera de la escala indicada.",
+  "copy": "Copiar tallas",
+  "copied": "Copiado",
+  "failed": "No se ha podido copiar"
+}

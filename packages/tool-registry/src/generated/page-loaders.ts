@@ -1237,6 +1237,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "rich-text-cleaner": () => import("@tool/rich-text-cleaner/page"),
   "right-triangle-calculator": () =>
     import("@tool/right-triangle-calculator/page"),
+  "ring-size-converter": () => import("@tool/ring-size-converter/page"),
   "ripemd128-hash-text-or-file": () =>
     import("@tool/ripemd128-hash-text-or-file/page"),
   "ripemd160-hash-text-or-file": () =>

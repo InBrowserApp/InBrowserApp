@@ -1,0 +1,20 @@
+{
+  "from": "Umrechnen von",
+  "us": "USA / Kanada",
+  "uk": "UK / Australien",
+  "eu": "EU (Umfang)",
+  "diameter": "Innendurchmesser (mm)",
+  "circumference": "Innenumfang (mm)",
+  "size": "Ringgröße",
+  "hint": "Miss die breiteste Stelle der Öffnung von Innenkante zu Innenkante.",
+  "diagram": "Messhilfe · nicht maßstabsgetreu",
+  "nearest": "Nächstliegende Ringgrößen",
+  "notice": "Größentabellen unterscheiden sich je nach Marke. Prüfe vor der Bestellung die Tabelle des Anbieters.",
+  "empty": "Wähle eine Größe oder gib ein Maß ein.",
+  "invalid": "Gib ein Maß in Millimetern innerhalb dieses Bereichs ein.",
+  "chart": "Ringgrößen-Umrechnungstabelle",
+  "legend": "Ø = Innendurchmesser, C = Innenumfang. Ein Strich bedeutet, dass die nächstliegende Größe außerhalb der angegebenen Skala liegt.",
+  "copy": "Größen kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

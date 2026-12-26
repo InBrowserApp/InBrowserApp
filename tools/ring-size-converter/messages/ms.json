@@ -1,0 +1,20 @@
+{
+  "from": "Tukar daripada",
+  "us": "AS / Kanada",
+  "uk": "UK / Australia",
+  "eu": "Eropah (lilitan)",
+  "diameter": "Diameter dalam (mm)",
+  "circumference": "Lilitan dalam (mm)",
+  "size": "Saiz cincin",
+  "hint": "Ukur bahagian bukaan yang paling lebar dari satu tepi dalam ke tepi dalam yang bertentangan.",
+  "diagram": "Panduan ukuran · bukan mengikut skala",
+  "nearest": "Saiz cincin terdekat",
+  "notice": "Carta saiz berbeza mengikut jenama. Semak panduan penjual sebelum membuat pesanan.",
+  "empty": "Pilih saiz atau masukkan ukuran.",
+  "invalid": "Masukkan ukuran dalam milimeter dalam julat ini.",
+  "chart": "Carta penukaran saiz cincin",
+  "legend": "Ø = diameter dalam, C = lilitan dalam. Tanda sengkang bermaksud saiz terdekat berada di luar skala yang disenaraikan.",
+  "copy": "Salin saiz",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

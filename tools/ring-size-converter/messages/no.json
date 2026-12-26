@@ -1,0 +1,20 @@
+{
+  "from": "Regn om fra",
+  "us": "USA / Canada",
+  "uk": "Storbritannia / Australia",
+  "eu": "EU (omkrets)",
+  "diameter": "Innvendig diameter (mm)",
+  "circumference": "Innvendig omkrets (mm)",
+  "size": "Ringstørrelse",
+  "hint": "Mål den bredeste delen av åpningen, fra innerkant til innerkant.",
+  "diagram": "Måleveiledning · ikke i målestokk",
+  "nearest": "Nærmeste ringstørrelser",
+  "notice": "Størrelsestabeller varierer mellom merker. Sjekk selgerens veiledning før du bestiller.",
+  "empty": "Velg en størrelse eller skriv inn et mål.",
+  "invalid": "Skriv inn et mål i millimeter innenfor dette intervallet.",
+  "chart": "Omregningstabell for ringstørrelser",
+  "legend": "Ø = innvendig diameter, C = innvendig omkrets. En strek betyr at nærmeste størrelse ligger utenfor den viste skalaen.",
+  "copy": "Kopier størrelser",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

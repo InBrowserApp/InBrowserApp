@@ -1,0 +1,20 @@
+{
+  "from": "Converti da",
+  "us": "USA / Canada",
+  "uk": "Regno Unito / Australia",
+  "eu": "UE (circonferenza)",
+  "diameter": "Diametro interno (mm)",
+  "circumference": "Circonferenza interna (mm)",
+  "size": "Misura dell’anello",
+  "hint": "Misura la parte più larga dell’apertura, da un bordo interno all’altro.",
+  "diagram": "Guida alla misurazione · non in scala",
+  "nearest": "Misure di anello più vicine",
+  "notice": "Le tabelle variano da marchio a marchio. Consulta la guida del venditore prima di ordinare.",
+  "empty": "Scegli una misura o inserisci una misurazione.",
+  "invalid": "Inserisci una misurazione in millimetri compresa in questo intervallo.",
+  "chart": "Tabella di conversione delle misure per anelli",
+  "legend": "Ø = diametro interno, C = circonferenza interna. Un trattino indica che la misura più vicina è fuori dalla scala indicata.",
+  "copy": "Copia misure",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

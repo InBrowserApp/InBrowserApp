@@ -1,0 +1,20 @@
+{
+  "from": "Omrekenen van",
+  "us": "VS / Canada",
+  "uk": "VK / Australië",
+  "eu": "EU (omtrek)",
+  "diameter": "Binnendiameter (mm)",
+  "circumference": "Binnenomtrek (mm)",
+  "size": "Ringmaat",
+  "hint": "Meet het breedste deel van de opening, van binnenrand tot binnenrand.",
+  "diagram": "Meethulp · niet op schaal",
+  "nearest": "Dichtstbijzijnde ringmaten",
+  "notice": "Maattabellen verschillen per merk. Controleer de tabel van de verkoper voordat je bestelt.",
+  "empty": "Kies een maat of voer een meting in.",
+  "invalid": "Voer een meting in millimeters binnen dit bereik in.",
+  "chart": "Omrekentabel voor ringmaten",
+  "legend": "Ø = binnendiameter, C = binnenomtrek. Een streepje betekent dat de dichtstbijzijnde maat buiten de weergegeven schaal valt.",
+  "copy": "Maten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}
