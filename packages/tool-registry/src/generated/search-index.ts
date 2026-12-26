@@ -48987,6 +48987,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "ev-vs-gas-cost-calculator",
+    category: "finance",
+    icon: "car",
+    tags: [
+      "EV vs gas",
+      "electric car",
+      "petrol vs electric",
+      "charging cost",
+      "gasoline",
+      "fuel savings",
+      "electricity price",
+      "annual mileage",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تكلفة شحن السيارة الكهربائية مقارنة بالبنزين",
+        description:
+          "قارن تكلفة الشحن والبنزين سنويًا للمسافة نفسها. اعرف كم توفّر شهريًا وبأي سعر للكيلوواط ساعة تتساوى تكلفة الشحن مع تكلفة الوقود.",
+      },
+      de: {
+        name: "Kostenrechner für E-Auto und Benziner",
+        description:
+          "Vergleiche Strom- und Spritkosten bei gleicher Jahresfahrleistung. Berechne die monatliche Ersparnis und den Strompreis, bei dem beide gleich viel kosten.",
+      },
+      en: {
+        name: "EV vs Gas Cost Calculator",
+        description:
+          "Compare annual electricity and fuel costs for the same driving distance. See monthly savings and the price per kWh at which charging costs as much as gas.",
+      },
+      es: {
+        name: "Comparador de costes de coche eléctrico y de gasolina",
+        description:
+          "Compara el gasto anual en electricidad y gasolina a igual distancia. Calcula el ahorro mensual y el precio por kWh al que cargar cuesta lo mismo que repostar.",
+      },
+      fr: {
+        name: "Comparateur de coûts entre voiture électrique et essence",
+        description:
+          "Comparez les dépenses annuelles à distance égale. Calculez les économies mensuelles et le prix du kWh auquel la recharge coûte autant que l’essence.",
+      },
+      he: {
+        name: "מחשבון עלויות טעינה לעומת בנזין",
+        description:
+          "השוו את עלויות החשמל והבנזין באותו מרחק נסיעה שנתי. בדקו כמה תחסכו בחודש ובאיזה מחיר לקוט״ש עלות הטעינה משתווה לעלות הדלק.",
+      },
+      hi: {
+        name: "EV और पेट्रोल कार के खर्च की तुलना",
+        description:
+          "एक ही दूरी के लिए साल भर के चार्जिंग और पेट्रोल खर्च की तुलना करें। जानें कि हर महीने कितनी बचत होगी और बिजली की किस दर पर दोनों का खर्च बराबर होगा।",
+      },
+      id: {
+        name: "Kalkulator Biaya Mobil Listrik vs Mobil Bensin",
+        description:
+          "Bandingkan biaya pengisian daya dan bensin per tahun untuk jarak tempuh yang sama. Hitung penghematan bulanan dan tarif listrik per kWh saat kedua biaya sama.",
+      },
+      it: {
+        name: "Confronto costi auto elettrica e a benzina",
+        description:
+          "Confronta la spesa annua per elettricità e benzina a parità di distanza. Calcola il risparmio mensile e il prezzo del kWh che rende uguali i costi.",
+      },
+      ja: {
+        name: "EVとガソリン車の電気代・ガソリン代比較",
+        description:
+          "同じ距離を走った場合の年間の充電代とガソリン代を比較。月々の節約額と、両車の費用が同じになる電気料金の単価を計算できます。",
+      },
+      ko: {
+        name: "전기차 충전비와 휘발유차 주유비 비교 계산기",
+        description:
+          "같은 거리를 달릴 때 드는 연간 충전비와 주유비를 비교하세요. 월평균 절약 금액과 두 비용이 같아지는 kWh당 충전 요금을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kos Kereta Elektrik vs Kereta Petrol",
+        description:
+          "Bandingkan kos pengecasan dan petrol setahun untuk jarak pemanduan yang sama. Kira penjimatan bulanan dan tarif elektrik per kWh apabila kedua-dua kos sama.",
+      },
+      nl: {
+        name: "Kosten elektrische auto en benzineauto vergelijken",
+        description:
+          "Vergelijk de jaarlijkse laad- en benzinekosten voor dezelfde afstand. Bereken je maandelijkse besparing en de kWh-prijs waarbij laden evenveel kost als tanken.",
+      },
+      no: {
+        name: "Sammenlign kostnader for elbil og bensinbil",
+        description:
+          "Sammenlign årlige lade- og drivstoffkostnader ved samme kjørelengde. Se hvor mye du sparer i måneden og ved hvilken strømpris lading koster like mye som bensin.",
+      },
+      pl: {
+        name: "Kalkulator kosztów jazdy autem elektrycznym i benzynowym",
+        description:
+          "Porównaj roczne koszty ładowania i tankowania przy tym samym przebiegu. Sprawdź miesięczne oszczędności i cenę za kWh, przy której koszty się zrównują.",
+      },
+      pt: {
+        name: "Comparador de custos de carro elétrico e a gasolina",
+        description:
+          "Compare os gastos anuais com eletricidade e gasolina para a mesma distância. Veja a economia mensal e o preço do kWh que iguala os custos.",
+      },
+      ru: {
+        name: "Калькулятор затрат на зарядку электромобиля и бензин",
+        description:
+          "Сравните годовые расходы на электричество и бензин при одинаковом пробеге. Узнайте экономию за месяц и тариф за кВт·ч, при котором расходы сравняются.",
+      },
+      sv: {
+        name: "Jämför kostnader för elbil och bensinbil",
+        description:
+          "Jämför årliga el- och bensinkostnader för samma körsträcka. Se din besparing per månad och vid vilket elpris laddning kostar lika mycket som bensin.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าไฟรถ EV เทียบกับค่าน้ำมัน",
+        description:
+          "เปรียบเทียบค่าชาร์จรถไฟฟ้ากับค่าน้ำมันต่อปีเมื่อขับระยะทางเท่ากัน ดูเงินที่ประหยัดได้ต่อเดือนและค่าไฟต่อหน่วยที่ทำให้ค่าใช้จ่ายเท่ากัน",
+      },
+      tr: {
+        name: "Elektrikli ve Benzinli Araçlarda Enerji Maliyeti Hesaplama",
+        description:
+          "Aynı mesafe için yıllık şarj ve yakıt maliyetlerini karşılaştırın. Aylık tasarrufu ve iki maliyeti eşitleyen elektrik birim fiyatını hesaplayın.",
+      },
+      vi: {
+        name: "Tính chi phí xe điện so với xe xăng",
+        description:
+          "So sánh tiền sạc và tiền xăng hằng năm trên cùng quãng đường. Tính số tiền tiết kiệm mỗi tháng và giá điện mỗi kWh để hai khoản chi bằng nhau.",
+      },
+      "zh-CN": {
+        name: "电动车与燃油车用车成本计算器",
+        description:
+          "按相同行驶里程比较电动车一年的充电费和燃油车的油费，算出每月能省多少钱，以及每度电多少钱时两者费用相同。",
+      },
+      "zh-TW": {
+        name: "電動車與汽油車費用比較計算機",
+        description:
+          "以相同的行駛里程比較電動車的全年充電費與汽油車的全年油費，算出平均每月能省多少錢，以及兩者費用相同時的每度電價。",
+      },
+    },
+  },
+  {
     slug: "excel-column-converter",
     category: "spreadsheet",
     secondaryCategories: ["developer"],

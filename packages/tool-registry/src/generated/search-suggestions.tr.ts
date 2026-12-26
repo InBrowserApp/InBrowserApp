@@ -1883,6 +1883,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ev-charging-time-calculator",
   },
   {
+    category: "finance",
+    name: "Elektrikli ve Benzinli Araçlarda Enerji Maliyeti Hesaplama",
+    slug: "ev-vs-gas-cost-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Excel Sütun Harfi ve Numarası Dönüştürücü",
     slug: "excel-column-converter",

@@ -383,6 +383,7 @@
     "@tool/error-bar-graph-maker": "workspace:*",
     "@tool/eu-vat-number-validator": "workspace:*",
     "@tool/ev-charging-time-calculator": "workspace:*",
+    "@tool/ev-vs-gas-cost-calculator": "workspace:*",
     "@tool/excel-column-converter": "workspace:*",
     "@tool/excel-comment-extractor": "workspace:*",
     "@tool/excel-date-converter": "workspace:*",
