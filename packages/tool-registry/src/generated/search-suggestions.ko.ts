@@ -4878,6 +4878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "pdf",
+    name: "인쇄용 종이 줄자 만들기",
+    slug: "printable-tape-measure",
+  },
+  {
     category: "time",
     name: "인쇄용 주간 시간표",
     slug: "printable-weekly-schedule",

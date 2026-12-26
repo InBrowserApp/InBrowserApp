@@ -4878,6 +4878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "pdf",
+    name: "แบบสายวัดกระดาษสำหรับพิมพ์",
+    slug: "printable-tape-measure",
+  },
+  {
     category: "time",
     name: "ตารางเวลารายสัปดาห์สำหรับพิมพ์",
     slug: "printable-weekly-schedule",

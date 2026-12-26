@@ -1228,6 +1228,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/printable-flashcard-maker/page"),
   "printable-monthly-calendar": () =>
     import("@tool/printable-monthly-calendar/page"),
+  "printable-tape-measure": () => import("@tool/printable-tape-measure/page"),
   "printable-weekly-schedule": () =>
     import("@tool/printable-weekly-schedule/page"),
   "printable-yearly-calendar": () =>

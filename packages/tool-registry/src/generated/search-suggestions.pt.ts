@@ -4878,6 +4878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "pdf",
+    name: "Fita métrica para imprimir",
+    slug: "printable-tape-measure",
+  },
+  {
     category: "time",
     name: "Agenda semanal para imprimir",
     slug: "printable-weekly-schedule",

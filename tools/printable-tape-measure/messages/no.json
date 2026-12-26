@@ -1,0 +1,17 @@
+{
+  "settings": "Innstillinger for målebåndet",
+  "paper": "Papirformat",
+  "letter": "US Letter",
+  "marks": "Minste inndeling",
+  "length": "Lengde etter skjøting",
+  "strips": "Remser",
+  "pages": "Sider",
+  "download": "Last ned PDF",
+  "preparing": "Klargjør PDF…",
+  "failed": "Kunne ikke lage PDF-filen. Prøv igjen.",
+  "preview": "Forhåndsvisning",
+  "previous": "Forrige side",
+  "next": "Neste side",
+  "scale": "Skriv ut i faktisk størrelse (100 %). Mål kontrollinjen på hvert ark før du klipper. Forhåndsvisningen er tilpasset skjermen.",
+  "join": "Klipp ut hver remse med den skraverte fliken. Dekk fliken med neste remse. Legg venstre kant av den nye remsen langs den stiplede linjen."
+}

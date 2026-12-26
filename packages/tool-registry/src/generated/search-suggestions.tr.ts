@@ -4878,6 +4878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "pdf",
+    name: "Yazdırılabilir mezura",
+    slug: "printable-tape-measure",
+  },
+  {
     category: "time",
     name: "Yazdırılabilir Haftalık Program",
     slug: "printable-weekly-schedule",

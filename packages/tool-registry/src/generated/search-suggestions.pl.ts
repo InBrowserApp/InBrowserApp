@@ -4878,6 +4878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "pdf",
+    name: "Miarka krawiecka do wydruku",
+    slug: "printable-tape-measure",
+  },
+  {
     category: "time",
     name: "Plan tygodnia do druku",
     slug: "printable-weekly-schedule",

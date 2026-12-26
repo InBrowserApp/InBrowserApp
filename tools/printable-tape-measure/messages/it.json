@@ -1,0 +1,17 @@
+{
+  "settings": "Impostazioni del metro di carta",
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "marks": "Divisione minima",
+  "length": "Lunghezza dopo il montaggio",
+  "strips": "Strisce",
+  "pages": "Pagine",
+  "download": "Scarica PDF",
+  "preparing": "Preparazione del PDF…",
+  "failed": "Impossibile creare il PDF. Riprova.",
+  "preview": "Anteprima di pagina",
+  "previous": "Pagina precedente",
+  "next": "Pagina successiva",
+  "scale": "Stampa in dimensioni effettive (100%). Misura la linea di controllo su ogni foglio prima di tagliare. L’anteprima si adatta allo schermo.",
+  "join": "Ritaglia ogni striscia lasciando attaccata la linguetta a righe diagonali. Copri la linguetta con la striscia successiva, allineando il bordo sinistro di quest’ultima alla linea tratteggiata."
+}

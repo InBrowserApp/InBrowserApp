@@ -1,0 +1,17 @@
+{
+  "settings": "Inställningar för måttbandet",
+  "paper": "Pappersformat",
+  "letter": "US Letter",
+  "marks": "Minsta skalsteg",
+  "length": "Längd efter hopfogning",
+  "strips": "Remsor",
+  "pages": "Sidor",
+  "download": "Ladda ner PDF",
+  "preparing": "Förbereder PDF…",
+  "failed": "Det gick inte att skapa PDF-filen. Försök igen.",
+  "preview": "Förhandsvisning",
+  "previous": "Föregående sida",
+  "next": "Nästa sida",
+  "scale": "Skriv ut i verklig storlek (100 %). Mät kontrollinjen på varje ark innan du klipper. Förhandsvisningen är anpassad till skärmen.",
+  "join": "Klipp ut varje remsa med den skrafferade fliken kvar. Täck fliken med nästa remsa och lägg den nya remsans vänsterkant längs den streckade linjen."
+}

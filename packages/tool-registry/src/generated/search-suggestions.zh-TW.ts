@@ -4878,6 +4878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "pdf",
+    name: "可列印的布尺範本",
+    slug: "printable-tape-measure",
+  },
+  {
     category: "time",
     name: "可列印週計畫表",
     slug: "printable-weekly-schedule",

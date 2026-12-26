@@ -1,0 +1,17 @@
+{
+  "settings": "Réglages du mètre en papier",
+  "paper": "Format du papier",
+  "letter": "US Letter",
+  "marks": "Plus petite graduation",
+  "length": "Longueur après assemblage",
+  "strips": "Bandes",
+  "pages": "Pages",
+  "download": "Télécharger le PDF",
+  "preparing": "Préparation du PDF…",
+  "failed": "Impossible de créer le PDF. Réessayez.",
+  "preview": "Aperçu de la page",
+  "previous": "Page précédente",
+  "next": "Page suivante",
+  "scale": "Imprimez à taille réelle (100 %). Mesurez le trait de contrôle sur chaque feuille avant la découpe. L’aperçu est ajusté à l’écran.",
+  "join": "Découpez chaque bande en gardant la languette hachurée. Recouvrez cette languette avec la bande suivante en alignant le bord gauche de celle-ci sur le trait en pointillés."
+}
