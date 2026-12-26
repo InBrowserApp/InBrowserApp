@@ -53,12 +53,13 @@ export default function DiceProbabilityCalculator({
   const table = useMemo(() => {
     const peak = Number(dice.ways[Math.floor(dice.ways.length / 2)])
     return dice.ways.map((ways, i) => ({
-      sum: count + i,
+      sum: dice.minimum + i,
+      label: num(dice.minimum + i),
       ways: num(ways),
       percent: percent(ways),
       width: (Number(ways) * 100) / peak,
     }))
-  }, [dice, count, num, percent])
+  }, [dice, num, percent])
   function select(
     key: "count" | "sides",
     value: number,
@@ -225,7 +226,7 @@ export default function DiceProbabilityCalculator({
                     scope="row"
                     className="px-1.5 py-2 text-start font-[inherit] sm:px-3"
                   >
-                    {num(r.sum)}
+                    {r.label}
                   </th>
                   <td className="px-1.5 py-2 text-end sm:px-3">{r.ways}</td>
                   <td className="relative px-1.5 py-2 text-end sm:px-3">
