@@ -8,6 +8,8 @@ test("accepts SG and thousandths across locales", () => {
   for (const [og, fg, locale] of [
     ["１．０５０", "1010", "ja"],
     ["1050", "1,010", "de"],
+    ["١.٠٥٠", "١,٠١٠", "ar"],
+    ["1.050", "1010", "ar"],
     ["١٫٠٥٠", "١٫٠١٠", "ar"],
     ["๑๐๕๐", "๑๐๑๐", "th"],
     ["१०५०", "१०१०", "hi"],
@@ -43,6 +45,7 @@ test("does not guess invalid readings or calculate reversed results", () => {
     "1.000",
   ])
     expect(calculate(input, "1010", "en").originalError).toBe(true)
+  expect(calculate("١٫٠.٥٠", "1010", "ar").originalError).toBe(true)
   expect(calculate("1.02", "899", "en").finalError).toBe(true)
   expect(calculate("1010", "1050", "en").order).toBe(true)
   expect(calculate("", "1010", "en").result).toBeUndefined()
@@ -54,6 +57,7 @@ test("swaps reversed readings and clears errors on reset", () => {
   screen.getByText("5.25%")
   click(messages.swap)
   screen.getByText(messages.order)
+  expect(screen.queryByText(messages.empty)).toBeNull()
   expect(screen.queryByText("5.25%")).toBeNull()
   click(messages.swap)
   fireEvent.change(fg!, { target: { value: "998" } })
@@ -63,6 +67,7 @@ test("swaps reversed readings and clears errors on reset", () => {
   screen.getByText(messages.originalError)
   screen.getByText(messages.finalError)
   click(messages.clear)
+  screen.getByText(messages.empty)
   expect(document.activeElement).toBe(og)
   click(messages.example)
   screen.getByText("80%")

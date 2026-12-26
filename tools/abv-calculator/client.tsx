@@ -129,7 +129,9 @@ export default function AbvCalculator({
             <p className="text-sm text-muted-foreground">{m.note}</p>
           </>
         ) : (
-          <p className="text-sm text-muted-foreground">{m.empty}</p>
+          <p className="text-sm text-muted-foreground">
+            {originalError || finalError || order ? "—" : m.empty}
+          </p>
         )}
       </section>
     </div>
