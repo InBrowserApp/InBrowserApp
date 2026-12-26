@@ -6,7 +6,7 @@ Ouvrez ou déposez un fichier DOCX, DOCM, DOTX ou DOTM. Prévisualisez le texte 
 
 Les paragraphes apparaissent dans l’ordre de lecture, y compris ceux des tableaux. Le texte de chaque cellule apparaît sur des lignes séparées, sans grille. Les tabulations et sauts de ligne manuels sont conservés. Un lien hypertexte fournit son texte affiché. Les insertions suivies sont incluses et les suppressions suivies ignorées.
 
-Mise en forme, numéros automatiques, en-têtes, pieds de page, commentaires, notes de bas de page, zones de texte et images sont omis. Le texte masqué du corps peut apparaître : vérifiez le résultat avant de partager. Pour conserver titres, liens et structure des tableaux, utilisez [DOCX vers Markdown](../docx-to-markdown-converter/).
+Mise en forme, numéros automatiques, en-têtes, pieds de page, commentaires, notes de bas de page, équations insérées avec l’éditeur d’équations de Word, zones de texte et images sont omis. Le texte masqué du corps peut apparaître : vérifiez le résultat avant de partager. Pour conserver titres, liens et structure des tableaux, utilisez [DOCX vers Markdown](../docx-to-markdown-converter/).
 
 ## Si le document ne contient pas de texte lisible
 

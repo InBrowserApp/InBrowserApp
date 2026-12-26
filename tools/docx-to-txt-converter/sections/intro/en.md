@@ -6,7 +6,7 @@ Open or drop a DOCX, DOCM, DOTX or DOTM file. Preview the body text, copy it int
 
 Paragraphs appear in reading order, including paragraphs inside tables. Each cell’s text appears on separate lines, without the table grid. Tabs and manual line breaks are preserved. A hyperlink contributes its displayed text. Tracked insertions are included and tracked deletions are skipped.
 
-Formatting, automatic list numbers, headers, footers, comments, footnotes, text boxes and images are omitted. Hidden body text may still appear, so review the result before sharing. To keep headings, links and table structure, use [DOCX to Markdown](../docx-to-markdown-converter/).
+Formatting, automatic list numbers, headers, footers, comments, footnotes, equations inserted with Word’s equation editor, text boxes and images are omitted. Hidden body text may still appear, so review the result before sharing. To keep headings, links and table structure, use [DOCX to Markdown](../docx-to-markdown-converter/).
 
 ## If the document has no readable text
 

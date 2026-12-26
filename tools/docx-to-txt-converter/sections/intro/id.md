@@ -6,7 +6,7 @@ Buka atau letakkan file DOCX, DOCM, DOTX, atau DOTM. Pratinjau teks isi, salin k
 
 Paragraf muncul dalam urutan baca, termasuk paragraf dalam tabel. Teks setiap sel muncul pada baris terpisah tanpa kisi tabel. Tab dan pemisah baris manual dipertahankan. Hyperlink menyumbangkan teks yang ditampilkan. Penyisipan terlacak disertakan dan penghapusan terlacak dilewati.
 
-Pemformatan, nomor daftar otomatis, header, footer, komentar, catatan kaki, kotak teks, dan gambar tidak disertakan. Teks isi tersembunyi masih dapat muncul, jadi tinjau sebelum berbagi. Untuk mempertahankan judul, tautan, dan struktur tabel, gunakan [DOCX ke Markdown](../docx-to-markdown-converter/).
+Pemformatan, nomor daftar otomatis, header, footer, komentar, catatan kaki, persamaan yang disisipkan dengan editor persamaan Word, kotak teks, dan gambar tidak disertakan. Teks isi tersembunyi masih dapat muncul, jadi tinjau sebelum berbagi. Untuk mempertahankan judul, tautan, dan struktur tabel, gunakan [DOCX ke Markdown](../docx-to-markdown-converter/).
 
 ## Jika dokumen tidak memiliki teks yang terbaca
 

@@ -6,7 +6,7 @@ Buka atau lepaskan fail DOCX, DOCM, DOTX atau DOTM. Pratonton teks isi, salin ke
 
 Perenggan muncul mengikut turutan bacaan, termasuk perenggan dalam jadual. Teks setiap sel muncul pada baris berasingan tanpa grid jadual. Tab dan pemisah baris manual dikekalkan. Hiperpautan menyumbang teks yang dipaparkan. Sisipan dijejak disertakan dan pemadaman dijejak dilangkau.
 
-Pemformatan, nombor senarai automatik, pengepala, pengaki, komen, nota kaki, kotak teks dan imej tidak disertakan. Teks isi tersembunyi masih mungkin muncul, jadi semak sebelum berkongsi. Untuk mengekalkan tajuk, pautan dan struktur jadual, gunakan [DOCX kepada Markdown](../docx-to-markdown-converter/).
+Pemformatan, nombor senarai automatik, pengepala, pengaki, komen, nota kaki, persamaan yang disisipkan dengan penyunting persamaan Word, kotak teks dan imej tidak disertakan. Teks isi tersembunyi masih mungkin muncul, jadi semak sebelum berkongsi. Untuk mengekalkan tajuk, pautan dan struktur jadual, gunakan [DOCX kepada Markdown](../docx-to-markdown-converter/).
 
 ## Jika dokumen tiada teks yang boleh dibaca
 

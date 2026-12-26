@@ -6,7 +6,7 @@
 
 Stycken visas i läsordning, även stycken i tabeller. Varje cells text visas på separata rader utan tabellrutnätet. Tabbar och manuella radbrytningar bevaras. En hyperlänk bidrar med sin visade text. Spårade infogningar tas med och spårade borttagningar hoppas över.
 
-Formatering, automatiska listnummer, sidhuvuden, sidfötter, kommentarer, fotnoter, textrutor och bilder utelämnas. Dold brödtext kan ändå visas, så granska resultatet före delning. Använd [DOCX till Markdown](../docx-to-markdown-converter/) för att behålla rubriker, länkar och tabellstruktur.
+Formatering, automatiska listnummer, sidhuvuden, sidfötter, kommentarer, fotnoter, ekvationer som infogats med ekvationsredigeraren i Word, textrutor och bilder utelämnas. Dold brödtext kan ändå visas, så granska resultatet före delning. Använd [DOCX till Markdown](../docx-to-markdown-converter/) för att behålla rubriker, länkar och tabellstruktur.
 
 ## Om dokumentet saknar läsbar text
 

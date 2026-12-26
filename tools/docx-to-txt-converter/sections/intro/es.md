@@ -6,7 +6,7 @@ Abre o arrastra un archivo DOCX, DOCM, DOTX o DOTM. Previsualiza el texto del cu
 
 Los párrafos aparecen en orden de lectura, incluidos los de tablas. El texto de cada celda aparece en líneas separadas, sin la cuadrícula. Se conservan tabulaciones y saltos de línea manuales. Un hipervínculo aporta su texto visible. Se incluyen inserciones controladas y se omiten eliminaciones controladas.
 
-Se omiten formato, numeración automática, encabezados, pies de página, comentarios, notas al pie, cuadros de texto e imágenes. El texto oculto del cuerpo puede aparecer, así que revisa el resultado antes de compartirlo. Para conservar encabezados, enlaces y estructura de tablas, usa [DOCX a Markdown](../docx-to-markdown-converter/).
+Se omiten formato, numeración automática, encabezados, pies de página, comentarios, notas al pie, ecuaciones insertadas con el editor de ecuaciones de Word, cuadros de texto e imágenes. El texto oculto del cuerpo puede aparecer, así que revisa el resultado antes de compartirlo. Para conservar encabezados, enlaces y estructura de tablas, usa [DOCX a Markdown](../docx-to-markdown-converter/).
 
 ## Si el documento no tiene texto legible
 

@@ -6,7 +6,7 @@ Bir DOCX, DOCM, DOTX veya DOTM dosyası açın ya da bırakın. Gövde metnini �
 
 Tabloların içindekiler dahil paragraflar okuma sırasıyla görünür. Her hücrenin metni tablo ızgarası olmadan ayrı satırlarda görünür. Sekmeler ve elle eklenen satır sonları korunur. Bir köprü, görünen metnini sağlar. İzlenen eklemeler dahil edilir, izlenen silmeler atlanır.
 
-Biçimlendirme, otomatik liste numaraları, üst bilgiler, alt bilgiler, yorumlar, dipnotlar, metin kutuları ve görseller dahil edilmez. Gizli gövde metni yine de görünebilir; paylaşmadan önce sonucu inceleyin. Başlıkları, bağlantıları ve tablo yapısını korumak için [DOCX’ten Markdown’a](../docx-to-markdown-converter/) aracını kullanın.
+Biçimlendirme, otomatik liste numaraları, üst bilgiler, alt bilgiler, yorumlar, dipnotlar, Word denklem düzenleyicisiyle eklenen denklemler, metin kutuları ve görseller dahil edilmez. Gizli gövde metni yine de görünebilir; paylaşmadan önce sonucu inceleyin. Başlıkları, bağlantıları ve tablo yapısını korumak için [DOCX’ten Markdown’a](../docx-to-markdown-converter/) aracını kullanın.
 
 ## Belgede okunabilir metin yoksa
 

@@ -6,7 +6,7 @@
 
 Absätze erscheinen in Lesereihenfolge, auch innerhalb von Tabellen. Der Text jeder Zelle steht in eigenen Zeilen ohne Tabellenraster. Tabulatoren und manuelle Zeilenumbrüche bleiben erhalten. Ein Hyperlink liefert seinen angezeigten Text. Nachverfolgte Einfügungen werden übernommen, nachverfolgte Löschungen ausgelassen.
 
-Formatierung, automatische Listennummern, Kopf- und Fußzeilen, Kommentare, Fußnoten, Textfelder und Bilder entfallen. Verborgener Text im Dokumentkörper kann dennoch erscheinen; prüfe das Ergebnis vor dem Teilen. Um Überschriften, Links und Tabellenstruktur zu erhalten, nutze [DOCX in Markdown](../docx-to-markdown-converter/).
+Formatierung, automatische Listennummern, Kopf- und Fußzeilen, Kommentare, Fußnoten, mit dem Formeleditor von Word eingefügte Formeln, Textfelder und Bilder entfallen. Verborgener Text im Dokumentkörper kann dennoch erscheinen; prüfe das Ergebnis vor dem Teilen. Um Überschriften, Links und Tabellenstruktur zu erhalten, nutze [DOCX in Markdown](../docx-to-markdown-converter/).
 
 ## Wenn das Dokument keinen lesbaren Text enthält
 

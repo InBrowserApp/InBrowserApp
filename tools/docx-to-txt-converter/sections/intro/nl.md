@@ -6,7 +6,7 @@ Open of sleep een DOCX-, DOCM-, DOTX- of DOTM-bestand hierheen. Bekijk de hoofdt
 
 Alinea’s verschijnen in leesvolgorde, ook binnen tabellen. De tekst van elke cel staat op afzonderlijke regels, zonder tabelraster. Tabs en handmatige regeleinden blijven behouden. Een hyperlink levert de weergegeven tekst. Bijgehouden invoegingen worden opgenomen en bijgehouden verwijderingen overgeslagen.
 
-Opmaak, automatische lijstnummers, kop- en voetteksten, opmerkingen, voetnoten, tekstvakken en afbeeldingen worden weggelaten. Verborgen hoofdtekst kan toch verschijnen; controleer het resultaat voordat je deelt. Gebruik [DOCX naar Markdown](../docx-to-markdown-converter/) om koppen, links en tabelstructuur te behouden.
+Opmaak, automatische lijstnummers, kop- en voetteksten, opmerkingen, voetnoten, formules die met de formule-editor van Word zijn ingevoegd, tekstvakken en afbeeldingen worden weggelaten. Verborgen hoofdtekst kan toch verschijnen; controleer het resultaat voordat je deelt. Gebruik [DOCX naar Markdown](../docx-to-markdown-converter/) om koppen, links en tabelstructuur te behouden.
 
 ## Als het document geen leesbare tekst bevat
 

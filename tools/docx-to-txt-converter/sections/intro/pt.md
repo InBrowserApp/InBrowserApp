@@ -6,7 +6,7 @@ Abra ou solte um arquivo DOCX, DOCM, DOTX ou DOTM. Veja o texto do corpo, copie-
 
 Os parágrafos aparecem na ordem de leitura, inclusive dentro de tabelas. O texto de cada célula aparece em linhas separadas, sem a grade. Tabulações e quebras de linha manuais são preservadas. Um hiperlink fornece seu texto exibido. Inserções controladas são incluídas e exclusões controladas ignoradas.
 
-Formatação, números automáticos de lista, cabeçalhos, rodapés, comentários, notas de rodapé, caixas de texto e imagens são omitidos. Texto oculto do corpo ainda pode aparecer; revise antes de compartilhar. Para manter títulos, links e estrutura de tabelas, use [DOCX para Markdown](../docx-to-markdown-converter/).
+Formatação, números automáticos de lista, cabeçalhos, rodapés, comentários, notas de rodapé, equações inseridas com o editor de equações do Word, caixas de texto e imagens são omitidos. Texto oculto do corpo ainda pode aparecer; revise antes de compartilhar. Para manter títulos, links e estrutura de tabelas, use [DOCX para Markdown](../docx-to-markdown-converter/).
 
 ## Se o documento não tiver texto legível
 

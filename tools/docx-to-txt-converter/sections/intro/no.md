@@ -6,7 +6,7 @@
 
 Avsnitt vises i leserekkefølge, også avsnitt inne i tabeller. Teksten i hver celle vises på egne linjer uten tabellrutenett. Tabulatorer og manuelle linjeskift beholdes. En hyperkobling bidrar med teksten som vises. Sporede innsettinger tas med, mens sporede slettinger utelates.
 
-Formatering, automatiske listenumre, topptekst, bunntekst, kommentarer, fotnoter, tekstbokser og bilder utelates. Skjult brødtekst kan likevel vises, så kontroller resultatet før deling. Bruk [DOCX til Markdown](../docx-to-markdown-converter/) for å beholde overskrifter, lenker og tabellstruktur.
+Formatering, automatiske listenumre, topptekst, bunntekst, kommentarer, fotnoter, formler satt inn med formelredigeringsprogrammet i Word, tekstbokser og bilder utelates. Skjult brødtekst kan likevel vises, så kontroller resultatet før deling. Bruk [DOCX til Markdown](../docx-to-markdown-converter/) for å beholde overskrifter, lenker og tabellstruktur.
 
 ## Hvis dokumentet ikke har lesbar tekst
 
