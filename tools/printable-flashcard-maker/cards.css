@@ -6,11 +6,11 @@
   background: white;
   color: black;
   aspect-ratio: 210/297;
-  padding: 10.7142857% 7.142857%;
+  padding: calc(100% * 22.5 / 210) calc(100% * 15 / 210);
 }
 [data-paper="letter"] .study-page {
   aspect-ratio: 215.9/279.4;
-  padding: 6.3455% 8.314%;
+  padding: calc(100% * 13.7 / 215.9) calc(100% * 17.95 / 215.9);
 }
 .study-preview {
   display: grid;
@@ -28,6 +28,7 @@
     sans-serif;
 }
 .study-cell bdi {
+  white-space: pre-wrap;
   display: block;
   width: 88%;
 }

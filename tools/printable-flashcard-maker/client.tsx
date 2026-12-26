@@ -62,17 +62,20 @@ export default function PrintableFlashcardMaker({
   const [text, setText] = useState("")
   const [paper, setPaper] = useState("a4")
   const [face, setFace] = useState<Face>("front")
-  const [index, setIndex] = useState(0)
+  const [selected, setIndex] = useState(0)
   const result = useMemo(() => parseCards(text), [text])
   const cards = result.cards ?? []
   const sheets = Math.ceil(cards.length / perSheet)
+  const index = sheets ? Math.min(selected, sheets - 1) : 0
   const error =
     result.error && m[result.error].replace("{line}", String(result.line))
   const preview = cards.length ? cards : parseCards(m.sample).cards!
   function edit(value: string) {
     setText(value)
-    setIndex(0)
-    setFace("front")
+    if (!value) {
+      setIndex(0)
+      setFace("front")
+    }
   }
   return (
     <fieldset
