@@ -7565,7 +7565,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       pl: {
         name: "Kalkulator frekwencji",
         description:
-          "Oblicz frekwencję i sprawdź, ile zajęć trzeba jeszcze odbyć lub można opuścić oraz czy osiągniesz wymagany próg.",
+          "Oblicz frekwencję i sprawdź, w ilu zajęciach trzeba jeszcze uczestniczyć, by osiągnąć wymagany próg. Zobacz, ile zajęć z rzędu można opuścić.",
       },
       pt: {
         name: "Calculadora de frequência escolar",
@@ -170649,7 +170649,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       pl: {
         name: "Kalkulator frekwencji",
         description:
-          "Oblicz frekwencję i sprawdź, ile zajęć trzeba jeszcze odbyć lub można opuścić oraz czy osiągniesz wymagany próg.",
+          "Oblicz frekwencję i sprawdź, w ilu zajęciach trzeba jeszcze uczestniczyć, by osiągnąć wymagany próg. Zobacz, ile zajęć z rzędu można opuścić.",
       },
       pt: {
         name: "Calculadora de frequência escolar",

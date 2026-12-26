@@ -7354,7 +7354,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       pl: {
         name: "Kalkulator frekwencji",
         description:
-          "Oblicz frekwencję i sprawdź, ile zajęć trzeba jeszcze odbyć lub można opuścić oraz czy osiągniesz wymagany próg.",
+          "Oblicz frekwencję i sprawdź, w ilu zajęciach trzeba jeszcze uczestniczyć, by osiągnąć wymagany próg. Zobacz, ile zajęć z rzędu można opuścić.",
       },
       pt: {
         name: "Calculadora de frequência escolar",
