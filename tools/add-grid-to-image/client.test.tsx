@@ -103,6 +103,10 @@ test("keeps dimensions, toggles the transparent layer and recovers failed saves"
   fireEvent.click(screen.getByLabelText(m.transparent))
   expect(clear).toHaveBeenLastCalledWith(0, 0, 1200, 900)
   expect(draw).not.toHaveBeenCalled()
+  fireEvent.click(download)
+  await waitFor(() =>
+    expect(downloadBlob).toHaveBeenCalledWith(file, "photo-grid-only.png")
+  )
   encode.mockResolvedValueOnce(null)
   fireEvent.click(download)
   await screen.findByText(m.saveError)
