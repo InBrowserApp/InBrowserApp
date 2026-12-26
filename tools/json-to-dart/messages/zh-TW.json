@@ -1,0 +1,20 @@
+{
+  "input": "JSON 輸入",
+  "paste": "貼上 JSON 物件或陣列",
+  "sample": "使用範例",
+  "clear": "清除",
+  "open": "開啟 JSON",
+  "output": "Dart 程式碼",
+  "name": "根類型名稱",
+  "copy": "複製程式碼",
+  "copied": "已複製",
+  "failed": "複製失敗",
+  "download": "下載 .dart",
+  "empty": "貼上 JSON 或載入範例以產生 Dart 類別。",
+  "invalid": "請檢查 JSON 語法、移除重複鍵，並使用有限 double 範圍內的數字。",
+  "root": "請使用 JSON 物件或陣列。",
+  "badName": "使用以 A–Z 開頭的非保留名稱，最多 64 個 ASCII 字母、數字或底線。",
+  "limit": "請使用較小的範例。限制包括 1 MiB、32 層、每個類別 100 個欄位及 200 個類別。",
+  "read": "無法讀取檔案，請嘗試其他 JSON 檔案。",
+  "unknown": "請檢查推斷的型別。部分值可能不明確或損失數值精度。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de modelos Dart a partir de JSON",
+  "description": "Transforme um objeto ou array JSON em classes Dart com segurança nula para Flutter. Gere métodos fromJson e toJson, copie o código ou baixe um arquivo .dart."
+}

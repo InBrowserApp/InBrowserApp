@@ -56490,6 +56490,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-to-dart",
+    language: "ar",
+  },
+  {
+    slug: "json-to-dart",
+    language: "de",
+  },
+  {
+    slug: "json-to-dart",
+    language: "en",
+  },
+  {
+    slug: "json-to-dart",
+    language: "es",
+  },
+  {
+    slug: "json-to-dart",
+    language: "fr",
+  },
+  {
+    slug: "json-to-dart",
+    language: "he",
+  },
+  {
+    slug: "json-to-dart",
+    language: "hi",
+  },
+  {
+    slug: "json-to-dart",
+    language: "id",
+  },
+  {
+    slug: "json-to-dart",
+    language: "it",
+  },
+  {
+    slug: "json-to-dart",
+    language: "ja",
+  },
+  {
+    slug: "json-to-dart",
+    language: "ko",
+  },
+  {
+    slug: "json-to-dart",
+    language: "ms",
+  },
+  {
+    slug: "json-to-dart",
+    language: "nl",
+  },
+  {
+    slug: "json-to-dart",
+    language: "no",
+  },
+  {
+    slug: "json-to-dart",
+    language: "pl",
+  },
+  {
+    slug: "json-to-dart",
+    language: "pt",
+  },
+  {
+    slug: "json-to-dart",
+    language: "ru",
+  },
+  {
+    slug: "json-to-dart",
+    language: "sv",
+  },
+  {
+    slug: "json-to-dart",
+    language: "th",
+  },
+  {
+    slug: "json-to-dart",
+    language: "tr",
+  },
+  {
+    slug: "json-to-dart",
+    language: "vi",
+  },
+  {
+    slug: "json-to-dart",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-to-dart",
+    language: "zh-TW",
+  },
+  {
     slug: "json-to-excel-converter",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "เครื่องมือสร้างโมเดล Dart จาก JSON",
+  "description": "แปลงออบเจ็กต์หรืออาร์เรย์ JSON เป็นคลาส Dart แบบ null-safe สำหรับ Flutter สร้างเมธอด fromJson และ toJson คัดลอกโค้ดหรือดาวน์โหลดไฟล์ .dart"
+}

@@ -765,6 +765,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/json-string-escape-unescape/page"),
   "json-to-csharp": () => import("@tool/json-to-csharp/page"),
   "json-to-csv-converter": () => import("@tool/json-to-csv-converter/page"),
+  "json-to-dart": () => import("@tool/json-to-dart/page"),
   "json-to-excel-converter": () => import("@tool/json-to-excel-converter/page"),
   "json-to-go-struct": () => import("@tool/json-to-go-struct/page"),
   "json-to-java": () => import("@tool/json-to-java/page"),

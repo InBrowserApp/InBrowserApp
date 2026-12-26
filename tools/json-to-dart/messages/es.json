@@ -1,0 +1,20 @@
+{
+  "input": "Entrada JSON",
+  "paste": "Pega un objeto o matriz JSON",
+  "sample": "Usar ejemplo",
+  "clear": "Borrar",
+  "open": "Abrir JSON",
+  "output": "Código Dart",
+  "name": "Nombre del tipo raíz",
+  "copy": "Copiar código",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "download": "Descargar .dart",
+  "empty": "Pega JSON o carga el ejemplo para generar clases Dart.",
+  "invalid": "Revisa la sintaxis JSON, elimina las claves duplicadas y usa números dentro del rango finito de double.",
+  "root": "Usa un objeto o matriz JSON.",
+  "badName": "Usa un nombre no reservado que empiece con A–Z. Introduce hasta 64 letras ASCII, dígitos o guiones bajos.",
+  "limit": "Usa una muestra menor. Los límites incluyen 1 MiB, 32 niveles, 100 campos por clase y 200 clases.",
+  "read": "No se pudo leer el archivo. Prueba otro archivo JSON.",
+  "unknown": "Revisa los tipos inferidos. Algunos valores son ambiguos o pueden perder precisión numérica."
+}
