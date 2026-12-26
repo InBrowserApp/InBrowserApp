@@ -39,6 +39,16 @@ it("sets paper and font and detects paragraph direction independently", async ()
   expect(styles).toContain('w:ascii="Courier New"')
 })
 
+it("honors direction marks before the first letter", async () => {
+  const { document } = await read("\u200fHello\n\u200eمرحبا\n\u061cHello")
+  const paragraphs = document.split("</w:p>").slice(0, 3)
+  expect(paragraphs.map((p) => p.includes("<w:bidi/>"))).toEqual([
+    true,
+    false,
+    true,
+  ])
+})
+
 it("applies XML, byte, line and tab limits before document assembly", () => {
   expect(inspect("👋\t\r\n")).toBeNull()
   for (const text of ["\u0000", "\u000c", "\ud800", "\uffff"])

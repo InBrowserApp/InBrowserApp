@@ -3,8 +3,10 @@ import { Document, Packer, Paragraph, Tab, TextRun } from "docx"
 export type Options = { text: string; mono: boolean; letter: boolean }
 
 function paragraph(line: string) {
-  const first = line.match(/\p{L}/u)?.[0]
-  const rtl = first && /[\p{Script=Arabic}\p{Script=Hebrew}]/u.test(first)
+  // A leading LRM, RLM or Arabic Letter Mark sets direction before any letters.
+  const first = line.match(/[\p{L}\u200e\u200f\u061c]/u)?.[0]
+  const rtl =
+    first && /[\p{Script=Arabic}\p{Script=Hebrew}\u200f\u061c]/u.test(first)
   const children: TextRun[] = []
   // Split docx's reserved numbering placeholder across runs to keep it literal.
   for (const part of line.split(/(\t|\{(?=default-bullet-numbering-0\}))/)) {
