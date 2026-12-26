@@ -48482,6 +48482,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["unicode-escape-unescape", "html-entity-encoder-decoder"],
   },
   {
+    slug: "engine-displacement-calculator",
+    category: "science",
+    icon: "car",
+    tags: [
+      "engine displacement calculator",
+      "engine size",
+      "bore and stroke",
+      "swept volume",
+      "engine cc calculator",
+      "cubic inches",
+      "motorcycle",
+      "cylinder capacity",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة سعة المحرك",
+        description:
+          "احسب سعة المحرك بالسنتيمتر المكعب واللتر والبوصة المكعبة من قطر الأسطوانة والشوط وعدد الأسطوانات.",
+      },
+      de: {
+        name: "Hubraumrechner",
+        description:
+          "Berechne den Hubraum in cm³, Litern und Kubikzoll aus Bohrung, Hub und Zylinderzahl. Gib Millimeter oder Zoll ein und prüfe den Hubraum pro Zylinder.",
+      },
+      en: {
+        name: "Engine Displacement Calculator",
+        description:
+          "Calculate engine size in cc, liters and cubic inches from bore, stroke and cylinder count. Enter millimeters or inches and check swept volume per cylinder.",
+      },
+      es: {
+        name: "Calculadora de cilindrada del motor",
+        description:
+          "Calcula la cilindrada en cc, litros y pulgadas cúbicas a partir del diámetro, la carrera y el número de cilindros. Introduce milímetros o pulgadas y consulta el volumen por cilindro.",
+      },
+      fr: {
+        name: "Calculateur de cylindrée moteur",
+        description:
+          "Calculez la cylindrée en cm³, litres et pouces cubes à partir de l’alésage, de la course et du nombre de cylindres. Saisissez des millimètres ou des pouces et vérifiez le volume par cylindre.",
+      },
+      he: {
+        name: "מחשבון נפח מנוע",
+        description:
+          "חשבו נפח מנוע בסמ״ק, ליטרים ואינצ׳ים מעוקבים לפי קוטר הצילינדר, מהלך הבוכנה ומספר הצילינדרים.",
+      },
+      hi: {
+        name: "इंजन डिस्प्लेसमेंट कैलकुलेटर",
+        description:
+          "बोर, स्ट्रोक और सिलेंडरों की संख्या से इंजन क्षमता cc, लीटर और घन इंच में निकालें।",
+      },
+      id: {
+        name: "Kalkulator Kapasitas Mesin",
+        description:
+          "Hitung kapasitas mesin dalam cc, liter, dan inci kubik dari diameter silinder, langkah piston, dan jumlah silinder.",
+      },
+      it: {
+        name: "Calcolatore cilindrata motore",
+        description:
+          "Calcola la cilindrata in cc, litri e pollici cubi da alesaggio, corsa e numero di cilindri. Inserisci millimetri o pollici e verifica il volume per cilindro.",
+      },
+      ja: {
+        name: "エンジン排気量計算ツール",
+        description:
+          "ボア、ストローク、気筒数から排気量を cc、リットル、立方インチで計算します。ミリまたはインチで入力し、1気筒あたりの行程容積も確認できます。",
+      },
+      ko: {
+        name: "엔진 배기량 계산기",
+        description:
+          "보어, 스트로크, 실린더 수로 배기량을 cc, 리터, 세제곱인치로 계산합니다. 밀리미터 또는 인치로 입력하고 실린더당 행정 체적을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Sesaran Enjin",
+        description:
+          "Kira sesaran enjin dalam cc, liter dan inci padu daripada gerek, lejang dan bilangan silinder.",
+      },
+      nl: {
+        name: "Motorcilinderinhoud berekenen",
+        description:
+          "Bereken cilinderinhoud in cc, liters en kubieke inches uit boring, slag en aantal cilinders. Voer millimeters of inches in en bekijk het slagvolume per cilinder.",
+      },
+      no: {
+        name: "Kalkulator for motorens slagvolum",
+        description:
+          "Beregn slagvolum i cm³, liter og kubikktommer fra boring, slaglengde og antall sylindere. Oppgi millimeter eller tommer og se volumet per sylinder.",
+      },
+      pl: {
+        name: "Kalkulator pojemności silnika",
+        description:
+          "Oblicz pojemność silnika w cm³, litrach i calach sześciennych na podstawie średnicy cylindra, skoku tłoka i liczby cylindrów. Wpisz milimetry lub cale i sprawdź pojemność jednego cylindra.",
+      },
+      pt: {
+        name: "Calculadora de cilindrada do motor",
+        description:
+          "Calcule a cilindrada em cc, litros e polegadas cúbicas a partir do diâmetro, curso e número de cilindros. Informe milímetros ou polegadas e veja o volume por cilindro.",
+      },
+      ru: {
+        name: "Калькулятор объёма двигателя",
+        description:
+          "Рассчитайте рабочий объём двигателя в см³, литрах и кубических дюймах по диаметру цилиндра, ходу поршня и числу цилиндров. Вводите размеры в миллиметрах или дюймах и проверьте объём одного цилиндра.",
+      },
+      sv: {
+        name: "Kalkylator för motorvolym",
+        description:
+          "Beräkna slagvolym i cm³, liter och kubiktum från borrning, slaglängd och antal cylindrar. Ange millimeter eller tum och se volymen per cylinder.",
+      },
+      th: {
+        name: "เครื่องคำนวณความจุกระบอกสูบ",
+        description:
+          "คำนวณความจุเครื่องยนต์เป็น cc ลิตร และลูกบาศก์นิ้ว จากขนาดกระบอกสูบ ช่วงชัก และจำนวนสูบ",
+      },
+      tr: {
+        name: "Motor Hacmi Hesaplayıcı",
+        description:
+          "Silindir çapı, strok ve silindir sayısından motor hacmini cc, litre ve inç küp olarak hesaplayın. Milimetre veya inç girin ve silindir başına hacmi görün.",
+      },
+      vi: {
+        name: "Công cụ tính dung tích động cơ",
+        description:
+          "Tính dung tích động cơ theo cc, lít và inch khối từ đường kính xi-lanh, hành trình pít-tông và số xi-lanh.",
+      },
+      "zh-CN": {
+        name: "发动机排量计算器",
+        description:
+          "根据缸径、行程和气缸数计算发动机排量，以 cc、升和立方英寸显示。可输入毫米或英寸并查看单缸扫气容积。",
+      },
+      "zh-TW": {
+        name: "引擎排氣量計算機",
+        description:
+          "依缸徑、行程及汽缸數計算引擎排氣量，以 cc、公升及立方英吋顯示。可輸入毫米或英吋並查看單缸掃氣容積。",
+      },
+    },
+    relatedTools: [
+      "volume-calculator",
+      "2-stroke-mix-calculator",
+      "gear-ratio-calculator",
+    ],
+  },
+  {
     slug: "env-converter",
     category: "developer",
     icon: "file-cog",
@@ -219169,6 +219306,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["unicode-escape-unescape", "html-entity-encoder-decoder"],
+  },
+  "engine-displacement-calculator": {
+    slug: "engine-displacement-calculator",
+    category: "science",
+    icon: "car",
+    tags: [
+      "engine displacement calculator",
+      "engine size",
+      "bore and stroke",
+      "swept volume",
+      "engine cc calculator",
+      "cubic inches",
+      "motorcycle",
+      "cylinder capacity",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة سعة المحرك",
+        description:
+          "احسب سعة المحرك بالسنتيمتر المكعب واللتر والبوصة المكعبة من قطر الأسطوانة والشوط وعدد الأسطوانات.",
+      },
+      de: {
+        name: "Hubraumrechner",
+        description:
+          "Berechne den Hubraum in cm³, Litern und Kubikzoll aus Bohrung, Hub und Zylinderzahl. Gib Millimeter oder Zoll ein und prüfe den Hubraum pro Zylinder.",
+      },
+      en: {
+        name: "Engine Displacement Calculator",
+        description:
+          "Calculate engine size in cc, liters and cubic inches from bore, stroke and cylinder count. Enter millimeters or inches and check swept volume per cylinder.",
+      },
+      es: {
+        name: "Calculadora de cilindrada del motor",
+        description:
+          "Calcula la cilindrada en cc, litros y pulgadas cúbicas a partir del diámetro, la carrera y el número de cilindros. Introduce milímetros o pulgadas y consulta el volumen por cilindro.",
+      },
+      fr: {
+        name: "Calculateur de cylindrée moteur",
+        description:
+          "Calculez la cylindrée en cm³, litres et pouces cubes à partir de l’alésage, de la course et du nombre de cylindres. Saisissez des millimètres ou des pouces et vérifiez le volume par cylindre.",
+      },
+      he: {
+        name: "מחשבון נפח מנוע",
+        description:
+          "חשבו נפח מנוע בסמ״ק, ליטרים ואינצ׳ים מעוקבים לפי קוטר הצילינדר, מהלך הבוכנה ומספר הצילינדרים.",
+      },
+      hi: {
+        name: "इंजन डिस्प्लेसमेंट कैलकुलेटर",
+        description:
+          "बोर, स्ट्रोक और सिलेंडरों की संख्या से इंजन क्षमता cc, लीटर और घन इंच में निकालें।",
+      },
+      id: {
+        name: "Kalkulator Kapasitas Mesin",
+        description:
+          "Hitung kapasitas mesin dalam cc, liter, dan inci kubik dari diameter silinder, langkah piston, dan jumlah silinder.",
+      },
+      it: {
+        name: "Calcolatore cilindrata motore",
+        description:
+          "Calcola la cilindrata in cc, litri e pollici cubi da alesaggio, corsa e numero di cilindri. Inserisci millimetri o pollici e verifica il volume per cilindro.",
+      },
+      ja: {
+        name: "エンジン排気量計算ツール",
+        description:
+          "ボア、ストローク、気筒数から排気量を cc、リットル、立方インチで計算します。ミリまたはインチで入力し、1気筒あたりの行程容積も確認できます。",
+      },
+      ko: {
+        name: "엔진 배기량 계산기",
+        description:
+          "보어, 스트로크, 실린더 수로 배기량을 cc, 리터, 세제곱인치로 계산합니다. 밀리미터 또는 인치로 입력하고 실린더당 행정 체적을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Sesaran Enjin",
+        description:
+          "Kira sesaran enjin dalam cc, liter dan inci padu daripada gerek, lejang dan bilangan silinder.",
+      },
+      nl: {
+        name: "Motorcilinderinhoud berekenen",
+        description:
+          "Bereken cilinderinhoud in cc, liters en kubieke inches uit boring, slag en aantal cilinders. Voer millimeters of inches in en bekijk het slagvolume per cilinder.",
+      },
+      no: {
+        name: "Kalkulator for motorens slagvolum",
+        description:
+          "Beregn slagvolum i cm³, liter og kubikktommer fra boring, slaglengde og antall sylindere. Oppgi millimeter eller tommer og se volumet per sylinder.",
+      },
+      pl: {
+        name: "Kalkulator pojemności silnika",
+        description:
+          "Oblicz pojemność silnika w cm³, litrach i calach sześciennych na podstawie średnicy cylindra, skoku tłoka i liczby cylindrów. Wpisz milimetry lub cale i sprawdź pojemność jednego cylindra.",
+      },
+      pt: {
+        name: "Calculadora de cilindrada do motor",
+        description:
+          "Calcule a cilindrada em cc, litros e polegadas cúbicas a partir do diâmetro, curso e número de cilindros. Informe milímetros ou polegadas e veja o volume por cilindro.",
+      },
+      ru: {
+        name: "Калькулятор объёма двигателя",
+        description:
+          "Рассчитайте рабочий объём двигателя в см³, литрах и кубических дюймах по диаметру цилиндра, ходу поршня и числу цилиндров. Вводите размеры в миллиметрах или дюймах и проверьте объём одного цилиндра.",
+      },
+      sv: {
+        name: "Kalkylator för motorvolym",
+        description:
+          "Beräkna slagvolym i cm³, liter och kubiktum från borrning, slaglängd och antal cylindrar. Ange millimeter eller tum och se volymen per cylinder.",
+      },
+      th: {
+        name: "เครื่องคำนวณความจุกระบอกสูบ",
+        description:
+          "คำนวณความจุเครื่องยนต์เป็น cc ลิตร และลูกบาศก์นิ้ว จากขนาดกระบอกสูบ ช่วงชัก และจำนวนสูบ",
+      },
+      tr: {
+        name: "Motor Hacmi Hesaplayıcı",
+        description:
+          "Silindir çapı, strok ve silindir sayısından motor hacmini cc, litre ve inç küp olarak hesaplayın. Milimetre veya inç girin ve silindir başına hacmi görün.",
+      },
+      vi: {
+        name: "Công cụ tính dung tích động cơ",
+        description:
+          "Tính dung tích động cơ theo cc, lít và inch khối từ đường kính xi-lanh, hành trình pít-tông và số xi-lanh.",
+      },
+      "zh-CN": {
+        name: "发动机排量计算器",
+        description:
+          "根据缸径、行程和气缸数计算发动机排量，以 cc、升和立方英寸显示。可输入毫米或英寸并查看单缸扫气容积。",
+      },
+      "zh-TW": {
+        name: "引擎排氣量計算機",
+        description:
+          "依缸徑、行程及汽缸數計算引擎排氣量，以 cc、公升及立方英吋顯示。可輸入毫米或英吋並查看單缸掃氣容積。",
+      },
+    },
+    relatedTools: [
+      "volume-calculator",
+      "2-stroke-mix-calculator",
+      "gear-ratio-calculator",
+    ],
   },
   "env-converter": {
     slug: "env-converter",

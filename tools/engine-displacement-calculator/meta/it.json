@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore cilindrata motore",
+  "description": "Calcola la cilindrata in cc, litri e pollici cubi da alesaggio, corsa e numero di cilindri. Inserisci millimetri o pollici e verifica il volume per cilindro."
+}

@@ -1808,6 +1808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "emoji-picker",
   },
   {
+    category: "science",
+    name: "Motor Hacmi Hesaplayıcı",
+    slug: "engine-displacement-calculator",
+  },
+  {
     category: "developer",
     name: ".env Dönüştürücü",
     slug: "env-converter",

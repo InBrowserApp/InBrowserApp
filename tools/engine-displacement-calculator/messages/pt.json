@@ -1,0 +1,15 @@
+{
+  "unit": "Unidade do diâmetro e curso",
+  "bore": "Diâmetro",
+  "stroke": "Curso",
+  "cylinders": "Número de cilindros",
+  "total": "Cilindrada do motor",
+  "single": "Por cilindro",
+  "reset": "Restaurar exemplo",
+  "dimensionError": "Informe um comprimento maior que zero.",
+  "countError": "Informe um número inteiro positivo.",
+  "empty": "Informe diâmetro, curso e número de cilindros para ver a cilindrada.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

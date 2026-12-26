@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de cilindrada del motor",
+  "description": "Calcula la cilindrada en cc, litros y pulgadas cúbicas a partir del diámetro, la carrera y el número de cilindros. Introduce milímetros o pulgadas y consulta el volumen por cilindro."
+}

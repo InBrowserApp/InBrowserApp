@@ -1808,6 +1808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "emoji-picker",
   },
   {
+    category: "science",
+    name: "Kalkylator för motorvolym",
+    slug: "engine-displacement-calculator",
+  },
+  {
     category: "developer",
     name: ".env-konverterare",
     slug: "env-converter",

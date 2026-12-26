@@ -1,0 +1,15 @@
+{
+  "unit": "Satuan diameter dan langkah",
+  "bore": "Diameter silinder",
+  "stroke": "Langkah piston",
+  "cylinders": "Jumlah silinder",
+  "total": "Kapasitas mesin",
+  "single": "Per silinder",
+  "reset": "Atur ulang contoh",
+  "dimensionError": "Masukkan panjang lebih dari nol.",
+  "countError": "Masukkan bilangan bulat positif.",
+  "empty": "Masukkan diameter, langkah, dan jumlah silinder untuk melihat kapasitas.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

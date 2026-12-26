@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator pojemności silnika",
+  "description": "Oblicz pojemność silnika w cm³, litrach i calach sześciennych na podstawie średnicy cylindra, skoku tłoka i liczby cylindrów. Wpisz milimetry lub cale i sprawdź pojemność jednego cylindra."
+}

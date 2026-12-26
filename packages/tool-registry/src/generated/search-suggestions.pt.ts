@@ -1808,6 +1808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "emoji-picker",
   },
   {
+    category: "science",
+    name: "Calculadora de cilindrada do motor",
+    slug: "engine-displacement-calculator",
+  },
+  {
     category: "developer",
     name: "Conversor .env",
     slug: "env-converter",

@@ -1,0 +1,15 @@
+{
+  "unit": "缸徑與行程單位",
+  "bore": "缸徑",
+  "stroke": "行程",
+  "cylinders": "汽缸數",
+  "total": "引擎排氣量",
+  "single": "單缸排氣量",
+  "reset": "重設範例",
+  "dimensionError": "請輸入大於零的長度。",
+  "countError": "請輸入正整數。",
+  "empty": "輸入缸徑、行程及汽缸數以查看排氣量。",
+  "copy": "複製結果",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

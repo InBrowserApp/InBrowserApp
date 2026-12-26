@@ -1,0 +1,4 @@
+{
+  "name": "Hubraumrechner",
+  "description": "Berechne den Hubraum in cm³, Litern und Kubikzoll aus Bohrung, Hub und Zylinderzahl. Gib Millimeter oder Zoll ein und prüfe den Hubraum pro Zylinder."
+}

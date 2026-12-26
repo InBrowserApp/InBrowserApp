@@ -1808,6 +1808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "emoji-picker",
   },
   {
+    category: "science",
+    name: "Kalkulator Sesaran Enjin",
+    slug: "engine-displacement-calculator",
+  },
+  {
     category: "developer",
     name: "Penukar .env",
     slug: "env-converter",

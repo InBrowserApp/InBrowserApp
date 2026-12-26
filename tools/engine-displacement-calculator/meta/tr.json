@@ -1,0 +1,4 @@
+{
+  "name": "Motor Hacmi Hesaplayıcı",
+  "description": "Silindir çapı, strok ve silindir sayısından motor hacmini cc, litre ve inç küp olarak hesaplayın. Milimetre veya inç girin ve silindir başına hacmi görün."
+}

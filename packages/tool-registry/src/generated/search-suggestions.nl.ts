@@ -1808,6 +1808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "emoji-picker",
   },
   {
+    category: "science",
+    name: "Motorcilinderinhoud berekenen",
+    slug: "engine-displacement-calculator",
+  },
+  {
     category: "developer",
     name: ".env-converter",
     slug: "env-converter",

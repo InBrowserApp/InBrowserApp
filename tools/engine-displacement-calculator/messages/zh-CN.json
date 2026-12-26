@@ -1,0 +1,15 @@
+{
+  "unit": "缸径和行程单位",
+  "bore": "缸径",
+  "stroke": "行程",
+  "cylinders": "气缸数",
+  "total": "发动机排量",
+  "single": "单缸排量",
+  "reset": "重置示例",
+  "dimensionError": "请输入大于零的长度。",
+  "countError": "请输入正整数。",
+  "empty": "输入缸径、行程和气缸数以查看排量。",
+  "copy": "复制结果",
+  "copied": "已复制",
+  "failed": "复制失败"
+}

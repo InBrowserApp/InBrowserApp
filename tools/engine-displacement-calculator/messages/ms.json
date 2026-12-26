@@ -1,0 +1,15 @@
+{
+  "unit": "Unit gerek dan lejang",
+  "bore": "Gerek",
+  "stroke": "Lejang",
+  "cylinders": "Bilangan silinder",
+  "total": "Sesaran enjin",
+  "single": "Setiap silinder",
+  "reset": "Set semula contoh",
+  "dimensionError": "Masukkan panjang lebih daripada sifar.",
+  "countError": "Masukkan nombor bulat positif.",
+  "empty": "Masukkan gerek, lejang dan bilangan silinder untuk melihat sesaran.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

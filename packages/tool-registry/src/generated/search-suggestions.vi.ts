@@ -1808,6 +1808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "emoji-picker",
   },
   {
+    category: "science",
+    name: "Công cụ tính dung tích động cơ",
+    slug: "engine-displacement-calculator",
+  },
+  {
     category: "developer",
     name: "Trình chuyển đổi .env",
     slug: "env-converter",

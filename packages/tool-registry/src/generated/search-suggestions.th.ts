@@ -1808,6 +1808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "emoji-picker",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณความจุกระบอกสูบ",
+    slug: "engine-displacement-calculator",
+  },
+  {
     category: "developer",
     name: "ตัวแปลง .env",
     slug: "env-converter",
