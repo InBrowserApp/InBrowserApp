@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "document",
+    name: "ChatGPT para Markdown",
+    slug: "chatgpt-to-markdown",
+  },
+  {
     category: "developer",
     name: "Conversor de CHD para BIN/CUE",
     slug: "chd-to-bin-cue-converter",

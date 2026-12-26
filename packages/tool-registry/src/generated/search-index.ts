@@ -25627,6 +25627,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "chatgpt-to-markdown",
+    category: "document",
+    secondaryCategories: ["text"],
+    icon: "messages-square",
+    tags: [
+      "ChatGPT to Markdown",
+      "ChatGPT export",
+      "conversations.json",
+      "chat history",
+      "Obsidian",
+      "OpenAI",
+      "ZIP",
+      "transcript",
+      "MD",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل ChatGPT إلى Markdown",
+        description:
+          "حوّل ملف ZIP المصدّر من ChatGPT أو ملف conversations.json إلى Markdown محليًا. ابحث عن محادثة بعنوانها وانسخ نصها أو نزّل ملف ZIP يحتوي على ملف .md لكل محادثة.",
+      },
+      de: {
+        name: "ChatGPT in Markdown",
+        description:
+          "Konvertiere ein ChatGPT-Export-ZIP oder conversations.json lokal in Markdown. Suche Chats nach Titel, kopiere ein Transkript oder lade ein ZIP mit einer .md-Datei pro Chat herunter.",
+      },
+      en: {
+        name: "ChatGPT to Markdown",
+        description:
+          "Convert a ChatGPT export ZIP or conversations.json into Markdown locally. Find a chat by title, copy one transcript or download a ZIP with one .md file per chat.",
+      },
+      es: {
+        name: "ChatGPT a Markdown",
+        description:
+          "Convierte un ZIP exportado de ChatGPT o conversations.json a Markdown localmente. Busca un chat por título, copia una transcripción o descarga un ZIP con un archivo .md por chat.",
+      },
+      fr: {
+        name: "ChatGPT vers Markdown",
+        description:
+          "Convertissez localement un ZIP exporté de ChatGPT ou conversations.json en Markdown. Recherchez une discussion par titre, copiez une transcription ou téléchargez un ZIP contenant un fichier .md par discussion.",
+      },
+      he: {
+        name: "המרת ChatGPT ל־Markdown",
+        description:
+          "המרת קובץ ZIP מיוצא של ChatGPT או conversations.json ל־Markdown באופן מקומי. אפשר לחפש שיחה לפי כותרת, להעתיק תמליל או להוריד ZIP עם קובץ .md לכל שיחה.",
+      },
+      hi: {
+        name: "ChatGPT से Markdown",
+        description:
+          "ChatGPT निर्यात ZIP या conversations.json को अपने डिवाइस पर Markdown में बदलें। शीर्षक से चैट खोजें, एक ट्रांसक्रिप्ट कॉपी करें या हर चैट की एक .md फ़ाइल वाला ZIP डाउनलोड करें।",
+      },
+      id: {
+        name: "ChatGPT ke Markdown",
+        description:
+          "Ubah ZIP ekspor ChatGPT atau conversations.json menjadi Markdown secara lokal. Cari percakapan menurut judul, salin satu transkrip, atau unduh ZIP berisi satu file .md per percakapan.",
+      },
+      it: {
+        name: "Da ChatGPT a Markdown",
+        description:
+          "Converti localmente uno ZIP esportato da ChatGPT o conversations.json in Markdown. Cerca una chat per titolo, copia una trascrizione o scarica uno ZIP con un file .md per chat.",
+      },
+      ja: {
+        name: "ChatGPT を Markdown に変換",
+        description:
+          "ChatGPT のエクスポート ZIP または conversations.json をローカルで Markdown に変換します。タイトルで会話を探し、1件をコピーするか、会話ごとに .md ファイルを含む ZIP をダウンロードできます。",
+      },
+      ko: {
+        name: "ChatGPT를 Markdown으로 변환",
+        description:
+          "ChatGPT 내보내기 ZIP 또는 conversations.json을 기기에서 Markdown으로 변환합니다. 제목으로 대화를 찾고 대화 하나를 복사하거나 대화마다 .md 파일이 담긴 ZIP을 다운로드합니다.",
+      },
+      ms: {
+        name: "ChatGPT ke Markdown",
+        description:
+          "Tukar ZIP eksport ChatGPT atau conversations.json kepada Markdown secara setempat. Cari perbualan mengikut tajuk, salin satu transkrip atau muat turun ZIP dengan satu fail .md bagi setiap perbualan.",
+      },
+      nl: {
+        name: "ChatGPT naar Markdown",
+        description:
+          "Converteer een ChatGPT-export als ZIP of conversations.json lokaal naar Markdown. Zoek een chat op titel, kopieer een transcript of download een ZIP met één .md-bestand per chat.",
+      },
+      no: {
+        name: "ChatGPT til Markdown",
+        description:
+          "Konverter en ChatGPT-eksport som ZIP eller conversations.json til Markdown lokalt. Søk etter en samtale med tittel, kopier en transkripsjon eller last ned en ZIP med én .md-fil per samtale.",
+      },
+      pl: {
+        name: "ChatGPT do Markdown",
+        description:
+          "Konwertuj lokalnie eksport ChatGPT w pliku ZIP lub plik conversations.json na Markdown. Znajdź rozmowę po tytule, skopiuj jej treść lub pobierz ZIP z plikiem .md dla każdej rozmowy.",
+      },
+      pt: {
+        name: "ChatGPT para Markdown",
+        description:
+          "Converta localmente um ZIP de exportação do ChatGPT ou conversations.json em Markdown. Pesquise uma conversa pelo título, copie uma transcrição ou baixe um ZIP com um arquivo .md por conversa.",
+      },
+      ru: {
+        name: "ChatGPT в Markdown",
+        description:
+          "Преобразуйте экспорт ChatGPT в ZIP или файл conversations.json в Markdown локально. Найдите чат по названию, скопируйте его текст или скачайте ZIP с файлом .md для каждого чата.",
+      },
+      sv: {
+        name: "ChatGPT till Markdown",
+        description:
+          "Konvertera en ChatGPT-export som ZIP eller conversations.json till Markdown lokalt. Sök efter en chatt med titel, kopiera en transkription eller ladda ner en ZIP med en .md-fil per chatt.",
+      },
+      th: {
+        name: "ChatGPT เป็น Markdown",
+        description:
+          "แปลง ZIP ส่งออกของ ChatGPT หรือ conversations.json เป็น Markdown บนอุปกรณ์ ค้นหาแชตตามชื่อ คัดลอกบทสนทนาหนึ่งรายการ หรือดาวน์โหลด ZIP ที่มีไฟล์ .md แยกตามแชต",
+      },
+      tr: {
+        name: "ChatGPT’den Markdown’a",
+        description:
+          "ChatGPT dışa aktarma ZIP dosyasını veya conversations.json dosyasını yerel olarak Markdown’a dönüştürün. Başlığa göre sohbet bulun, bir konuşmayı kopyalayın veya her sohbet için bir .md dosyası içeren ZIP indirin.",
+      },
+      vi: {
+        name: "ChatGPT sang Markdown",
+        description:
+          "Chuyển ZIP xuất từ ChatGPT hoặc conversations.json thành Markdown ngay trên thiết bị. Tìm cuộc trò chuyện theo tiêu đề, sao chép một bản ghi hoặc tải ZIP gồm một tệp .md cho mỗi cuộc trò chuyện.",
+      },
+      "zh-CN": {
+        name: "ChatGPT 转 Markdown",
+        description:
+          "在浏览器本地将 ChatGPT 导出的 ZIP 或 conversations.json 转为 Markdown。按标题搜索并复制对话，或将全部对话分别保存为 .md 文件，打包下载。",
+      },
+      "zh-TW": {
+        name: "ChatGPT 轉 Markdown",
+        description:
+          "在瀏覽器中將 ChatGPT 匯出的 ZIP 或 conversations.json 轉成 Markdown。依標題搜尋並複製對話，或將每則對話各存成一個 .md 檔，一次打包下載。",
+      },
+    },
+  },
+  {
     slug: "chd-to-bin-cue-converter",
     category: "developer",
     icon: "arrow-left-right",

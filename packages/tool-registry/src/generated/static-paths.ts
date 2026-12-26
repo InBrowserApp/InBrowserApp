@@ -18034,6 +18034,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "chatgpt-to-markdown",
+    language: "ar",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "de",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "en",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "es",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "fr",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "he",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "hi",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "id",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "it",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "ja",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "ko",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "ms",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "nl",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "no",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "pl",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "pt",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "ru",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "sv",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "th",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "tr",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "vi",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "zh-CN",
+  },
+  {
+    slug: "chatgpt-to-markdown",
+    language: "zh-TW",
+  },
+  {
     slug: "chd-to-bin-cue-converter",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "ChatGPT’den Markdown’a",
+  "description": "ChatGPT dışa aktarma ZIP dosyasını veya conversations.json dosyasını yerel olarak Markdown’a dönüştürün. Başlığa göre sohbet bulun, bir konuşmayı kopyalayın veya her sohbet için bir .md dosyası içeren ZIP indirin."
+}

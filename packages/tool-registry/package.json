@@ -203,6 +203,7 @@
     "@tool/cbz-to-pdf-converter": "workspace:*",
     "@tool/cctv-storage-calculator": "workspace:*",
     "@tool/certificate-public-key-parser": "workspace:*",
+    "@tool/chatgpt-to-markdown": "workspace:*",
     "@tool/chd-to-bin-cue-converter": "workspace:*",
     "@tool/chemical-equation-balancer": "workspace:*",
     "@tool/chemical-equation-editor": "workspace:*",

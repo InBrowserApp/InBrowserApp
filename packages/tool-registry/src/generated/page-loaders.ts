@@ -255,6 +255,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cctv-storage-calculator": () => import("@tool/cctv-storage-calculator/page"),
   "certificate-public-key-parser": () =>
     import("@tool/certificate-public-key-parser/page"),
+  "chatgpt-to-markdown": () => import("@tool/chatgpt-to-markdown/page"),
   "chd-to-bin-cue-converter": () =>
     import("@tool/chd-to-bin-cue-converter/page"),
   "chemical-equation-balancer": () =>
