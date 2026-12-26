@@ -12,7 +12,7 @@ Bytt om lengde og bredde for å la radene gå på tvers av bedet. Nå får fire 
 
 ## Hvor skal den første planten stå?
 
-Planen lar minst halve den angitte avstanden være fri ved hver kant. Eventuell ekstra plass fordeles likt mellom motstående kanter. I den opprinnelige planen gir seks planter fem mellomrom på 30 cm. Det gjenstår 200 − 150 = 50 cm: Marker den første planten **25 cm fra bedets kortside** og den første raden **20 cm fra langsiden**. Hold de valgte avstandene mellom de neste markeringene.
+Planen lar minst halve den angitte avstanden være fri ved hver kant. Eventuell ekstra plass fordeles likt mellom motstående kanter. I den opprinnelige planen gir seks planter fem mellomrom på 30 cm. Det gjenstår 200 − 150 = 50 cm: Marker den første planten **25 cm fra enden av bedet** og den første raden **20 cm fra siden av bedet**. Hold de valgte avstandene mellom de neste markeringene.
 
 ## Hvorfor kan et anslag basert på areal gi et annet antall?
 

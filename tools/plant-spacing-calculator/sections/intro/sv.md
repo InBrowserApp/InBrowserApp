@@ -12,7 +12,7 @@ Byt plats på längd och bredd för att låta raderna gå tvärs över bädden. 
 
 ## Var ska den första plantan stå?
 
-Planen lämnar minst halva det angivna avståndet vid varje kant. Eventuellt extra utrymme delas lika mellan motstående kanter. I den ursprungliga planen ger sex plantor fem mellanrum på 30 cm. Kvar blir 200 − 150 = 50 cm: markera den första plantan **25 cm från bäddens kortsida** och den första raden **20 cm från långsidan**. Behåll de valda avstånden mellan följande markeringar.
+Planen lämnar minst halva det angivna avståndet vid varje kant. Eventuellt extra utrymme delas lika mellan motstående kanter. I den ursprungliga planen ger sex plantor fem mellanrum på 30 cm. Kvar blir 200 − 150 = 50 cm: markera den första plantan **25 cm från bäddens ände** och den första raden **20 cm från bäddens sida**. Behåll de valda avstånden mellan följande markeringar.
 
 ## Varför kan en uppskattning utifrån ytan ge ett annat antal?
 
