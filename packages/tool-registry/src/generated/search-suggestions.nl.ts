@@ -6723,6 +6723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "weighted-average-calculator",
   },
   {
+    category: "science",
+    name: "Natteboltemperatuur berekenen",
+    slug: "wet-bulb-calculator",
+  },
+  {
     category: "geo",
     name: "Coördinaten omrekenen tussen WGS84 en GCJ‑02",
     slug: "wgs84-gcj02-converter",

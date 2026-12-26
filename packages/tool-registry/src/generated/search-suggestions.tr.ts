@@ -6723,6 +6723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "weighted-average-calculator",
   },
   {
+    category: "science",
+    name: "Yaş Termometre Hesaplayıcı",
+    slug: "wet-bulb-calculator",
+  },
+  {
     category: "geo",
     name: "WGS84 ve GCJ‑02 Koordinat Dönüştürücü",
     slug: "wgs84-gcj02-converter",

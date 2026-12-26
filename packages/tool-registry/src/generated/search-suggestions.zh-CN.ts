@@ -6723,6 +6723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "weighted-average-calculator",
   },
   {
+    category: "science",
+    name: "湿球温度计算器",
+    slug: "wet-bulb-calculator",
+  },
+  {
     category: "geo",
     name: "WGS84 与 GCJ‑02 坐标转换器",
     slug: "wgs84-gcj02-converter",

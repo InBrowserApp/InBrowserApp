@@ -1,0 +1,21 @@
+{
+  "readings": "Luftforhold",
+  "reset": "Gjenopprett eksempel",
+  "air": "Lufttemperatur (tørrtemperatur)",
+  "humidity": "Relativ luftfuktighet",
+  "pressure": "Stasjonstrykk",
+  "hint": "Bruk lokalt trykk før korreksjon til havnivå. Standardverdien er standardtrykk ved havnivå.",
+  "airError": "Skriv inn en temperatur fra −40 til 60 °C eller −40 til 140 °F.",
+  "humidityError": "Skriv inn relativ luftfuktighet fra 1 % til 100 %.",
+  "pressureError": "Skriv inn lokalt trykk fra 500 til 1100 hPa.",
+  "result": "Våttemperatur",
+  "difference": "Forskjell mellom tørr- og våttemperatur",
+  "ratio": "Fuktinnhold",
+  "enthalpy": "Entalpi for fuktig luft",
+  "basis": "Begge verdiene per kg gjelder ett kilogram tørr luft.",
+  "empty": "Fyll inn alle tre målingene for å se anslaget.",
+  "note": "Dette anslaget er ikke våtkuletemperaturindeksen (WBGT). Ikke bruk det til å fastsette grenser for arbeid eller trening.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator temperatury termometru mokrego",
+  "description": "Oszacuj temperaturę termometru mokrego na podstawie temperatury powietrza, wilgotności względnej i ciśnienia lokalnego oraz sprawdź zawartość wilgoci i entalpię."
+}

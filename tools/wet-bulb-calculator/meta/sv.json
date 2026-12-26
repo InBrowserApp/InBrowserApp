@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för våttemperatur",
+  "description": "Uppskatta våttemperaturen i °C och °F utifrån lufttemperatur, relativ luftfuktighet och lokalt tryck. Se potentialen för evaporativ kylning, fukthalt och entalpi."
+}

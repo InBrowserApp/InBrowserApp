@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore della temperatura a bulbo umido",
+  "description": "Stima la temperatura a bulbo umido in °C e °F da temperatura dell’aria, umidità relativa e pressione locale. Visualizza il potenziale di raffrescamento evaporativo, il rapporto di umidità e l’entalpia."
+}

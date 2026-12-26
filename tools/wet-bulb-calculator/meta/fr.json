@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de température humide",
+  "description": "Estimez la température humide en °C et °F à partir de la température de l’air, de l’humidité relative et de la pression locale. Consultez le potentiel de refroidissement par évaporation, l’humidité absolue et l’enthalpie."
+}

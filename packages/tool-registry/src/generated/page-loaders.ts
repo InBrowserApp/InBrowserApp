@@ -1706,6 +1706,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/wedding-seating-chart-maker/page"),
   "weighted-average-calculator": () =>
     import("@tool/weighted-average-calculator/page"),
+  "wet-bulb-calculator": () => import("@tool/wet-bulb-calculator/page"),
   "wgs84-gcj02-converter": () => import("@tool/wgs84-gcj02-converter/page"),
   "whatsapp-chat-viewer": () => import("@tool/whatsapp-chat-viewer/page"),
   "whatsapp-link-generator": () => import("@tool/whatsapp-link-generator/page"),

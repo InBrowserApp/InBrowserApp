@@ -1,0 +1,21 @@
+{
+  "readings": "Air conditions",
+  "reset": "Restore example",
+  "air": "Air temperature (dry bulb)",
+  "humidity": "Relative humidity",
+  "pressure": "Station pressure",
+  "hint": "Use local pressure before sea-level correction. The default is standard sea-level pressure.",
+  "airError": "Enter a temperature from −40 to 60 °C or −40 to 140 °F.",
+  "humidityError": "Enter relative humidity from 1% to 100%.",
+  "pressureError": "Enter local pressure from 500 to 1,100 hPa.",
+  "result": "Wet-bulb temperature",
+  "difference": "Dry bulb minus wet bulb",
+  "ratio": "Humidity ratio",
+  "enthalpy": "Moist air enthalpy",
+  "basis": "Both values per kg refer to one kilogram of dry air.",
+  "empty": "Complete the three readings to see the estimate.",
+  "note": "This estimate is not the wet-bulb globe temperature (WBGT). Do not use it to set work or exercise limits.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

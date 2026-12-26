@@ -6723,6 +6723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "weighted-average-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Suhu Bebuli Basah",
+    slug: "wet-bulb-calculator",
+  },
+  {
     category: "geo",
     name: "Penukar Koordinat WGS84 ↔ GCJ‑02",
     slug: "wgs84-gcj02-converter",

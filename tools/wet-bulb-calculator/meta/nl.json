@@ -1,0 +1,4 @@
+{
+  "name": "Natteboltemperatuur berekenen",
+  "description": "Schat de natteboltemperatuur in °C en °F op basis van luchttemperatuur, relatieve luchtvochtigheid en lokale druk. Bekijk het koelpotentieel door verdamping, het vochtgehalte en de enthalpie."
+}

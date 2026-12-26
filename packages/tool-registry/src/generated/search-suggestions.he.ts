@@ -6723,6 +6723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "weighted-average-calculator",
   },
   {
+    category: "science",
+    name: "מחשבון טמפרטורת מדחום לח",
+    slug: "wet-bulb-calculator",
+  },
+  {
     category: "geo",
     name: "ממיר קואורדינטות בין WGS84 ל־GCJ‑02",
     slug: "wgs84-gcj02-converter",

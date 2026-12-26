@@ -1,0 +1,4 @@
+{
+  "name": "Wet Bulb Calculator",
+  "description": "Estimate wet-bulb temperature in °C and °F from air temperature, relative humidity and local pressure. See evaporative cooling potential, humidity ratio and enthalpy."
+}

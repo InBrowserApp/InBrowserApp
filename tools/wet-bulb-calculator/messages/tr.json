@@ -1,0 +1,21 @@
+{
+  "readings": "Hava koşulları",
+  "reset": "Örneği geri yükle",
+  "air": "Hava sıcaklığı (kuru termometre)",
+  "humidity": "Bağıl nem",
+  "pressure": "İstasyon basıncı",
+  "hint": "Deniz seviyesine düzeltilmemiş yerel basıncı kullanın. Varsayılan değer standart deniz seviyesi basıncıdır.",
+  "airError": "−40 ile 60 °C veya −40 ile 140 °F arasında sıcaklık girin.",
+  "humidityError": "%1 ile %100 arasında bağıl nem girin.",
+  "pressureError": "500 ile 1100 hPa arasında yerel basınç girin.",
+  "result": "Yaş termometre sıcaklığı",
+  "difference": "Kuru ve yaş termometre farkı",
+  "ratio": "Nem oranı",
+  "enthalpy": "Nemli hava entalpisi",
+  "basis": "Kg başına iki değer de bir kilogram kuru hava içindir.",
+  "empty": "Tahmini görmek için üç ölçümü tamamlayın.",
+  "note": "Bu tahmin yaş küre sıcaklığı (WBGT) değildir. Çalışma veya egzersiz sınırları belirlemek için kullanmayın.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

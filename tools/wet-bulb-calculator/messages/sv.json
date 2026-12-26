@@ -1,0 +1,21 @@
+{
+  "readings": "Luftförhållanden",
+  "reset": "Återställ exempel",
+  "air": "Lufttemperatur (torr temperatur)",
+  "humidity": "Relativ luftfuktighet",
+  "pressure": "Stationstryck",
+  "hint": "Använd lokalt tryck utan korrigering till havsnivå. Standardvärdet är standardtryck vid havsnivå.",
+  "airError": "Ange en temperatur från −40 till 60 °C eller −40 till 140 °F.",
+  "humidityError": "Ange en relativ luftfuktighet från 1 % till 100 %.",
+  "pressureError": "Ange ett lokalt tryck från 500 till 1 100 hPa.",
+  "result": "Våttemperatur",
+  "difference": "Torr temperatur minus våttemperatur",
+  "ratio": "Fukthalt",
+  "enthalpy": "Fuktig lufts entalpi",
+  "basis": "Båda värdena per kg avser ett kilogram torr luft.",
+  "empty": "Fyll i alla tre mätvärden för att se uppskattningen.",
+  "note": "Uppskattningen är inte wet bulb globe temperature (WBGT). Använd den inte för att fastställa gränser för arbete eller träning.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

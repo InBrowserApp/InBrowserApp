@@ -1,0 +1,4 @@
+{
+  "name": "Feuchtkugeltemperatur-Rechner",
+  "description": "Feuchtkugeltemperatur in °C und °F aus Lufttemperatur, relativer Feuchte und Stationsdruck schätzen. Verdunstungskühlung, Feuchtegehalt und Enthalpie anzeigen."
+}

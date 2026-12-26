@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de temperatura de bulbo húmedo",
+  "description": "Estima la temperatura de bulbo húmedo en °C y °F a partir de la temperatura del aire, la humedad relativa y la presión local. Consulta el potencial de enfriamiento evaporativo, la razón de humedad y la entalpía."
+}
