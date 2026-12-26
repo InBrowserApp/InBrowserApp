@@ -36498,6 +36498,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "cycling-power-zone-calculator",
+    category: "math",
+    icon: "bike",
+    tags: [
+      "cycling power zones",
+      "FTP calculator",
+      "functional threshold power",
+      "zone 2 watts",
+      "20 minute FTP test",
+      "Coggan",
+      "indoor cycling",
+      "power meter",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مناطق قدرة ركوب الدراجات",
+        description:
+          "اعرف قدرة المنطقة 2 وغيرها من مناطق التدريب بالواط من FTP أو اختبار 20 دقيقة. انسخ نطاقات كوجان إلى حاسوب الدراجة أو جهاز التدريب الداخلي.",
+      },
+      de: {
+        name: "Leistungszonen-Rechner fürs Radfahren",
+        description:
+          "Berechnen Sie Zone 2 und weitere Leistungsbereiche in Watt aus Ihrer FTP oder einem 20-Minuten-Test. Kopieren Sie die Trainingszonen für den Radcomputer.",
+      },
+      en: {
+        name: "Cycling Power Zone Calculator",
+        description:
+          "Find your Zone 2 watts and other cycling power zones from FTP or a 20-minute test. Copy your Coggan training ranges for a bike computer or indoor trainer.",
+      },
+      es: {
+        name: "Calculadora de zonas de potencia para ciclismo",
+        description:
+          "Calcula los vatios de la zona 2 y otras zonas de ciclismo a partir del FTP o una prueba de 20 minutos. Copia tus intervalos de Coggan al ciclocomputador o rodillo.",
+      },
+      fr: {
+        name: "Calculateur de zones de puissance à vélo",
+        description:
+          "Calculez votre zone 2 en watts et vos autres zones de puissance à partir de votre FTP ou d’un test de 20 minutes. Copiez les plages pour votre compteur vélo.",
+      },
+      he: {
+        name: "מחשבון אזורי הספק לרכיבה",
+        description:
+          "גלו את ההספק בוואט באזור 2 ובאזורי רכיבה נוספים לפי FTP או מבחן 20 דקות. העתיקו את טווחי האימון של קוגן למחשב האופניים או למאמן הביתי.",
+      },
+      hi: {
+        name: "साइकिलिंग पावर ज़ोन कैलकुलेटर",
+        description:
+          "FTP या 20 मिनट के टेस्ट से ज़ोन 2 और अन्य साइकिलिंग पावर ज़ोन वाट में पाएँ। बाइक कंप्यूटर या इनडोर ट्रेनर के लिए कॉगन ट्रेनिंग रेंज कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Zona Daya Bersepeda",
+        description:
+          "Temukan watt Zona 2 dan zona daya bersepeda lainnya dari FTP atau tes 20 menit. Salin rentang latihan Coggan untuk komputer sepeda atau pelatih dalam ruangan.",
+      },
+      it: {
+        name: "Calcolatore delle zone di potenza per ciclismo",
+        description:
+          "Calcola i watt della zona 2 e delle altre zone ciclistiche da FTP o test di 20 minuti. Copia gli intervalli di Coggan sul ciclocomputer o sui rulli.",
+      },
+      ja: {
+        name: "サイクリングパワーゾーン計算機",
+        description:
+          "FTPまたは20分テストからゾーン2などのパワー範囲を算出。Cogganのトレーニング範囲をコピーしてサイクルコンピューターや室内トレーナーで使えます。",
+      },
+      ko: {
+        name: "사이클링 파워 존 계산기",
+        description:
+          "FTP 또는 20분 테스트로 존 2 와트와 사이클링 파워 존을 확인하세요. Coggan 훈련 범위를 복사해 사이클 컴퓨터나 실내 트레이너에서 사용할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Zon Kuasa Berbasikal",
+        description:
+          "Cari watt Zon 2 dan zon kuasa berbasikal lain daripada FTP atau ujian 20 minit. Salin julat latihan Coggan untuk komputer basikal atau pelatih dalaman.",
+      },
+      nl: {
+        name: "Fietsvermogenszones berekenen",
+        description:
+          "Bereken je vermogen voor zone 2 en andere fietszones op basis van FTP of een 20-minutentest. Kopieer je Coggan-trainingszones naar je fietscomputer of fietstrainer.",
+      },
+      no: {
+        name: "Effektsonekalkulator for sykling",
+        description:
+          "Finn watt for sone 2 og andre effektsoner fra FTP eller en 20-minutterstest. Kopier Coggan-treningssonene til sykkelcomputeren eller rullen.",
+      },
+      pl: {
+        name: "Kalkulator kolarskich stref mocy",
+        description:
+          "Wyznacz moc w strefie 2 i pozostałe strefy kolarskie z FTP lub testu 20-minutowego. Skopiuj zakresy treningowe Coggana do licznika lub trenażera.",
+      },
+      pt: {
+        name: "Calculadora de zonas de potência para ciclismo",
+        description:
+          "Descubra os watts da zona 2 e de outras zonas de ciclismo a partir do FTP ou de um teste de 20 minutos. Copie as faixas de treino de Coggan para seu ciclocomputador ou rolo.",
+      },
+      ru: {
+        name: "Калькулятор зон мощности для велоспорта",
+        description:
+          "Определите мощность во 2-й и других зонах по FTP или 20-минутному тесту. Скопируйте тренировочные диапазоны Коггана для велокомпьютера или станка.",
+      },
+      sv: {
+        name: "Effektzonskalkylator för cykling",
+        description:
+          "Beräkna watt för zon 2 och andra effektzoner från FTP eller ett 20-minuterstest. Kopiera dina Coggan-zoner till cykeldatorn eller trainern.",
+      },
+      th: {
+        name: "เครื่องคำนวณโซนกำลังปั่นจักรยาน",
+        description:
+          "หากำลังโซน 2 และโซนกำลังปั่นจักรยานอื่นจาก FTP หรือการทดสอบ 20 นาที คัดลอกช่วงฝึกซ้อม Coggan ไปใช้กับคอมพิวเตอร์จักรยานหรือเทรนเนอร์ในร่ม",
+      },
+      tr: {
+        name: "Bisiklet Güç Bölgesi Hesaplayıcı",
+        description:
+          "FTP veya 20 dakikalık testten Bölge 2 ve diğer bisiklet güç bölgelerini watt cinsinden bulun. Coggan antrenman aralıklarını bisiklet bilgisayarına veya iç mekân antrenörüne kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tính vùng công suất đạp xe",
+        description:
+          "Tìm số watt Zone 2 và các vùng công suất đạp xe từ FTP hoặc bài kiểm tra 20 phút. Sao chép khoảng tập luyện Coggan cho máy tính xe đạp hoặc máy tập trong nhà.",
+      },
+      "zh-CN": {
+        name: "骑行功率区间计算器",
+        description:
+          "输入 FTP 或 20 分钟测试的平均功率，计算骑行二区耐力训练的瓦数范围和其他功率区间，复制分区表供码表或骑行台使用。",
+      },
+      "zh-TW": {
+        name: "自行車功率區間計算機",
+        description:
+          "根據 FTP 或 20 分鐘測試找出 Zone 2 瓦數及其他自行車功率區間。複製 Coggan 訓練範圍，供自行車碼表或室內訓練台使用。",
+      },
+    },
+  },
+  {
     slug: "data-uri-to-file-converter",
     category: "web",
     icon: "file-text",

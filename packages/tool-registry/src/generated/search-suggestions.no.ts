@@ -1403,6 +1403,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cut-list-optimizer",
   },
   {
+    category: "math",
+    name: "Effektsonekalkulator for sykling",
+    slug: "cycling-power-zone-calculator",
+  },
+  {
     category: "web",
     name: "Data URI til fil-konverterer",
     slug: "data-uri-to-file-converter",

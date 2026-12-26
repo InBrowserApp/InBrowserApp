@@ -25762,6 +25762,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cycling-power-zone-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "de",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "en",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "es",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "he",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "id",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "it",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "no",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "th",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "data-uri-to-file-converter",
     language: "ar",
   },

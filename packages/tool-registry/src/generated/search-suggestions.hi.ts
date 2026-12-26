@@ -1403,6 +1403,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cut-list-optimizer",
   },
   {
+    category: "math",
+    name: "साइकिलिंग पावर ज़ोन कैलकुलेटर",
+    slug: "cycling-power-zone-calculator",
+  },
+  {
     category: "web",
     name: "Data URI से फ़ाइल कन्वर्टर",
     slug: "data-uri-to-file-converter",
