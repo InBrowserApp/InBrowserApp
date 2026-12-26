@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de círculo de taladros",
+  "description": "Calcula las coordenadas X e Y de agujeros equidistantes a partir del diámetro del círculo de taladros (PCD) o la distancia entre agujeros vecinos. Visualiza la distribución y exporta CSV o DXF."
+}

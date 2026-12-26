@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore circonferenza di foratura",
+  "description": "Calcola le coordinate X e Y di fori equidistanti dal diametro della circonferenza di foratura (PCD) o dalla distanza tra fori adiacenti. Visualizza la disposizione ed esporta CSV o DXF."
+}

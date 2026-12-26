@@ -683,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-surface-area-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Calculadora de círculo de taladros",
+    slug: "bolt-circle-calculator",
+  },
+  {
     category: "finance",
     name: "Calculadora de rentabilidad de bonos",
     slug: "bond-yield-calculator",

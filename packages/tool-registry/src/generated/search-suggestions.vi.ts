@@ -683,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-surface-area-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Máy tính vòng bu lông",
+    slug: "bolt-circle-calculator",
+  },
+  {
     category: "finance",
     name: "Máy tính lợi suất trái phiếu",
     slug: "bond-yield-calculator",

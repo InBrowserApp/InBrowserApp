@@ -683,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-surface-area-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Lochkreisrechner",
+    slug: "bolt-circle-calculator",
+  },
+  {
     category: "finance",
     name: "Anleiherechner für die Rendite bis zur Fälligkeit",
     slug: "bond-yield-calculator",

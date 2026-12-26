@@ -683,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-surface-area-calculator",
   },
   {
+    category: "3d-cad",
+    name: "螺栓孔分布圆计算器",
+    slug: "bolt-circle-calculator",
+  },
+  {
     category: "finance",
     name: "债券收益率计算器",
     slug: "bond-yield-calculator",
