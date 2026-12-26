@@ -4954,6 +4954,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Калькулятор темпа на гребном тренажёре",
+    slug: "rowing-pace-calculator",
+  },
+  {
+    category: "time",
     name: "Проверка RRULE",
     slug: "rrule-tester",
   },

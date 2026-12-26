@@ -4954,6 +4954,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Kalkulator Pace Dayung",
+    slug: "rowing-pace-calculator",
+  },
+  {
+    category: "time",
     name: "Penguji RRULE",
     slug: "rrule-tester",
   },

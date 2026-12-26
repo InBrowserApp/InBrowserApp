@@ -1,0 +1,17 @@
+{
+  "distance": "Afstand (m)",
+  "time": "Eindtijd",
+  "split": "Tijd per 500 m",
+  "power": "Vermogen (W)",
+  "minutes": "Minuten",
+  "seconds": "Seconden",
+  "hint": "Pas de eindtijd, de tijd per 500 m of het vermogen aan. Als je de afstand wijzigt, blijft de laatst aangepaste waarde gelijk.",
+  "distanceError": "Vul een geheel aantal meters in van 1 tot en met 100000.",
+  "timeError": "De tijd moet groter zijn dan 0. Vul hele minuten in en 0 tot en met 59,9 seconden met maximaal één decimaal.",
+  "powerError": "Vul een vermogen boven 0 watt in met maximaal één decimaal.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "copy": "Doelwaarden kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

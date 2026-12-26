@@ -4954,6 +4954,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "로잉머신 페이스 계산기",
+    slug: "rowing-pace-calculator",
+  },
+  {
+    category: "time",
     name: "RRULE 테스터",
     slug: "rrule-tester",
   },

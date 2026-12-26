@@ -4954,6 +4954,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Calcolatore del passo al remoergometro",
+    slug: "rowing-pace-calculator",
+  },
+  {
+    category: "time",
     name: "Tester RRULE",
     slug: "rrule-tester",
   },

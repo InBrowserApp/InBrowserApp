@@ -4954,6 +4954,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "रोइंग पेस कैलकुलेटर",
+    slug: "rowing-pace-calculator",
+  },
+  {
+    category: "time",
     name: "RRULE टेस्टर",
     slug: "rrule-tester",
   },

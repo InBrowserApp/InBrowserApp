@@ -1,0 +1,17 @@
+{
+  "distance": "Distance (m)",
+  "time": "Finish time",
+  "split": "Pace per 500 m",
+  "power": "Power (W)",
+  "minutes": "Minutes",
+  "seconds": "Seconds",
+  "hint": "Edit the finish time, pace or power. Changing the distance keeps the last value you edited.",
+  "distanceError": "Enter a whole number of metres from 1 to 100000.",
+  "timeError": "Enter a positive time. Use whole minutes and seconds from 0 to 59.9 in tenths.",
+  "powerError": "Enter positive watts with at most one decimal place.",
+  "example": "Use example",
+  "clear": "Clear",
+  "copy": "Copy targets",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

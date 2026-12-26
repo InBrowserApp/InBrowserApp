@@ -4954,6 +4954,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Máy tính pace chèo thuyền",
+    slug: "rowing-pace-calculator",
+  },
+  {
+    category: "time",
     name: "Công cụ kiểm tra RRULE",
     slug: "rrule-tester",
   },

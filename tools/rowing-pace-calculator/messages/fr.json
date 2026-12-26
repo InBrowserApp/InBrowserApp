@@ -1,0 +1,17 @@
+{
+  "distance": "Distance (m)",
+  "time": "Temps final",
+  "split": "Allure aux 500 m",
+  "power": "Puissance (W)",
+  "minutes": "Minutes",
+  "seconds": "Secondes",
+  "hint": "Modifiez le temps final, l’allure ou la puissance. Si vous changez la distance, la dernière valeur modifiée est conservée.",
+  "distanceError": "Saisissez un nombre entier de mètres entre 1 et 100000.",
+  "timeError": "Le temps doit être supérieur à 0. Saisissez des minutes entières et de 0 à 59,9 secondes au dixième près.",
+  "powerError": "Saisissez une puissance supérieure à 0 watt avec une décimale au maximum.",
+  "example": "Charger l’exemple",
+  "clear": "Effacer",
+  "copy": "Copier les objectifs",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

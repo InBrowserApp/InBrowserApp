@@ -4954,6 +4954,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Tempokalkylator för roddmaskin",
+    slug: "rowing-pace-calculator",
+  },
+  {
+    category: "time",
     name: "RRULE-testare",
     slug: "rrule-tester",
   },

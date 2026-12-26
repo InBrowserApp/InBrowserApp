@@ -1,0 +1,17 @@
+{
+  "distance": "Distanza (m)",
+  "time": "Tempo finale",
+  "split": "Passo sui 500 m",
+  "power": "Potenza (W)",
+  "minutes": "Minuti",
+  "seconds": "Secondi",
+  "hint": "Modifica il tempo finale, il passo o la potenza. Se cambi la distanza, l’ultimo valore modificato resta invariato.",
+  "distanceError": "Inserisci un numero intero di metri da 1 a 100000.",
+  "timeError": "Il tempo deve essere maggiore di 0. Inserisci minuti interi e secondi da 0 a 59,9 con al massimo un decimale.",
+  "powerError": "Inserisci una potenza superiore a 0 watt con al massimo un decimale.",
+  "example": "Usa esempio",
+  "clear": "Cancella",
+  "copy": "Copia obiettivi",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

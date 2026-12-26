@@ -1,0 +1,17 @@
+{
+  "distance": "Distância (m)",
+  "time": "Tempo final",
+  "split": "Ritmo por 500 m",
+  "power": "Potência (W)",
+  "minutes": "Minutos",
+  "seconds": "Segundos",
+  "hint": "Altere o tempo final, o ritmo ou a potência. Ao mudar a distância, o último valor editado é mantido.",
+  "distanceError": "Digite um número inteiro de metros entre 1 e 100000.",
+  "timeError": "O tempo deve ser maior que 0. Digite os minutos inteiros e os segundos de 0 a 59,9 com até uma casa decimal.",
+  "powerError": "Digite uma potência maior que 0 watt com até uma casa decimal.",
+  "example": "Usar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar metas",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

@@ -4954,6 +4954,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Calculadora de ritmo de remo indoor",
+    slug: "rowing-pace-calculator",
+  },
+  {
+    category: "time",
     name: "Probador de RRULE",
     slug: "rrule-tester",
   },
