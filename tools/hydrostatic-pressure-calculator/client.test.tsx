@@ -43,7 +43,7 @@ test("recovers head in multiple units without using the air pressure", () => {
 })
 test("rejects invalid values and empty measurements, allows localized decimals", () => {
   for (const key of ["air", "density", "depth"]) {
-    for (const v of ["-1", "abc", "1e5", "12345678901234567"])
+    for (const v of ["-1", "abc", "1e150", "12345678901234567"])
       expect(at({ [key]: v }).result).toBeUndefined()
     expect(at({ [key]: "" }).errors).toEqual({})
   }
@@ -101,3 +101,19 @@ test("accepts Arabic digits and formats small nonzero readings", () => {
     })
   )
 })
+test.each(["de", "sv", "ar", "no"])(
+  "reads back localized scientific notation in %s",
+  (lang) => {
+    const tiny = (9.80665e-7).toLocaleString(lang, {
+      notation: "scientific",
+      maximumSignificantDigits: 9,
+    })
+    const { result } = calculate(
+      { ...defaults(lang), gauge: tiny },
+      "gauge",
+      "kPa",
+      lang
+    )
+    expect(result!.depth.toNumber()).toBe(1e-7)
+  }
+)

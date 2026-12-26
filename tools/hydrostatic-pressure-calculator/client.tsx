@@ -26,10 +26,11 @@ export default function HydrostaticPressureCalculator({
   const [units, setUnits] = useState(baseUnits)
   const { errors, result } = calculate(input, mode, units[mode], lang)
   function fmt(n: Decimal) {
+    const scientific = n.e < -3 || n.e >= 10
     return n.toNumber().toLocaleString(lang, {
       useGrouping: false,
-      maximumSignificantDigits: 9,
-      notation: n.e < -5 || n.e >= 10 ? "scientific" : "standard",
+      maximumSignificantDigits: scientific ? 6 : 9,
+      notation: scientific ? "scientific" : "standard",
     })
   }
   const depth =
@@ -176,7 +177,14 @@ export default function HydrostaticPressureCalculator({
             <>
               <div className="grid gap-1">
                 <span className="text-sm text-muted-foreground">{m.depth}</span>
-                <bdi dir="ltr" className="text-xl font-semibold">
+                <bdi
+                  dir="ltr"
+                  className={
+                    mode === "gauge"
+                      ? "text-xl font-semibold text-balance"
+                      : "font-medium text-balance"
+                  }
+                >
                   {depth}
                 </bdi>
               </div>
@@ -198,7 +206,14 @@ export default function HydrostaticPressureCalculator({
                       <th scope="row" className="py-3 text-start font-medium">
                         <bdi>{r.unit}</bdi>
                       </th>
-                      <td className="py-3 text-end">
+                      <td
+                        className={
+                          "py-3 text-end " +
+                          (mode === "depth" && r.unit === "kPa"
+                            ? "font-bold"
+                            : "")
+                        }
+                      >
                         <bdi dir="ltr">{r.gauge}</bdi>
                       </td>
                       <td className="py-3 ps-2 text-end">

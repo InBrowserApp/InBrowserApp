@@ -38,13 +38,17 @@ export function calculate(
     const raw = input[key]
       .trim()
       .replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
+      // Swedish Intl writes the exponent as ×10^ instead of E.
+      .replace("×10^", "E")
     if (!raw) return
     const positive = key === "density" || key === "air"
-    if (raw.length <= 16 && !/e/i.test(raw)) {
+    if (raw.length <= 16) {
       const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
       if (parsed.kind === "valid") {
         const n = new Decimal(parsed.value)
-        if (positive ? n.gt(0) : n.gte(0)) return n.abs()
+        // Keep products and ratios finite when formatting them as JS numbers.
+        if (Math.abs(n.e) <= 100 && (positive ? n.gt(0) : n.gte(0)))
+          return n.abs()
       }
     }
     errors[key] = positive ? "positive" : "nonnegative"
