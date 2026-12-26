@@ -4568,6 +4568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "port-number-lookup",
   },
   {
+    category: "finance",
+    name: "Calcolatore di ribilanciamento del portafoglio",
+    slug: "portfolio-rebalancing-calculator",
+  },
+  {
     category: "image",
     name: "Posterizzare un’immagine",
     slug: "posterize-image",

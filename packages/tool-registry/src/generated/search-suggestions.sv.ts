@@ -4568,6 +4568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "port-number-lookup",
   },
   {
+    category: "finance",
+    name: "Balansera om portföljen",
+    slug: "portfolio-rebalancing-calculator",
+  },
+  {
     category: "image",
     name: "Färgreducera en bild",
     slug: "posterize-image",

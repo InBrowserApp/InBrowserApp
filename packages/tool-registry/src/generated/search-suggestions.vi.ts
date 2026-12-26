@@ -4568,6 +4568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "port-number-lookup",
   },
   {
+    category: "finance",
+    name: "Máy tính tái cân bằng danh mục đầu tư",
+    slug: "portfolio-rebalancing-calculator",
+  },
+  {
     category: "image",
     name: "Tạo hiệu ứng poster cho ảnh",
     slug: "posterize-image",

@@ -4568,6 +4568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "port-number-lookup",
   },
   {
+    category: "finance",
+    name: "Kalkulator Pengimbangan Semula Portfolio",
+    slug: "portfolio-rebalancing-calculator",
+  },
+  {
     category: "image",
     name: "Kesan Poster pada Imej",
     slug: "posterize-image",

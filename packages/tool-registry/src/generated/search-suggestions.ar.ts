@@ -4568,6 +4568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "port-number-lookup",
   },
   {
+    category: "finance",
+    name: "حاسبة إعادة توازن المحفظة",
+    slug: "portfolio-rebalancing-calculator",
+  },
+  {
     category: "image",
     name: "تقليل ألوان الصورة بتأثير الملصق",
     slug: "posterize-image",
