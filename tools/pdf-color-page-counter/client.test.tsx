@@ -29,7 +29,9 @@ test("changes page groups across batches, resets and clears", async () => {
   screen.getByText("2, 5-13")
   fireEvent.click(screen.getByText("Page 2"))
   screen.getByText("1-4")
+  screen.getByText("1–12 / 13")
   fireEvent.click(screen.getByText(m.next))
+  screen.getByText("13 / 13")
   expect(document.activeElement).toBe(
     screen.getByText("Page 13").closest("button")
   )
@@ -42,6 +44,9 @@ test("changes page groups across batches, resets and clears", async () => {
   fireEvent.click(screen.getByText(m.reset))
   screen.getByText("1, 3-4")
   fireEvent.click(screen.getByText(m.clear))
+  expect(document.activeElement).toBe(
+    screen.getByRole("button", { name: m.chooseFile })
+  )
   expect(screen.queryByText("1, 3-4")).toBeNull()
 })
 test("does not display a previous range after a file fails", async () => {
@@ -65,5 +70,8 @@ test("cancels a pending render", async () => {
   setup()()
   screen.getByText("Checking page 1 of 5…")
   fireEvent.click(screen.getByText(m.cancel))
+  expect(document.activeElement).toBe(
+    screen.getByRole("button", { name: m.chooseFile })
+  )
   expect(vi.mocked(scan).mock.calls[0]![1].aborted).toBe(true)
 })

@@ -12,6 +12,7 @@ type Props = { lang: string; messages: Messages }
 const button = "h-auto min-h-10 max-w-full whitespace-normal"
 
 export default function Client({ lang, messages: m }: Props) {
+  const picker = useRef<HTMLButtonElement>(null)
   const request = useRef<AbortController>(null)
   const [name, setName] = useState("")
   const [status, setStatus] = useState("")
@@ -51,6 +52,7 @@ export default function Client({ lang, messages: m }: Props) {
     >
       <FileDropPicker
         compactName
+        buttonRef={picker}
         name={name}
         onFile={open}
         labels={m}
@@ -72,7 +74,14 @@ export default function Client({ lang, messages: m }: Props) {
           ) : (
             <h2 className="font-medium">{m.review}</h2>
           )}
-          <Button className={button} variant="outline" onClick={clear}>
+          <Button
+            className={button}
+            variant="outline"
+            onClick={() => {
+              flushSync(clear)
+              picker.current?.focus()
+            }}
+          >
             {result ? m.clear : m.cancel}
           </Button>
         </div>
@@ -87,6 +96,7 @@ export default function Client({ lang, messages: m }: Props) {
 const batch = 12
 function Results({ pages, lang, messages: m }: Props & { pages: Page[] }) {
   const [start, setStart] = useState(0)
+  const end = Math.min(pages.length, start + batch)
   const [changes, setChanges] = useState(new Set<number>())
   const format = (n: number) => n.toLocaleString(lang)
   const pageLabel = (n: number) => m.page.replace("{number}", format(n))
@@ -155,7 +165,7 @@ function Results({ pages, lang, messages: m }: Props & { pages: Page[] }) {
         </Button>
       </div>
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-6">
-        {pages.slice(start, start + batch).map((page) => (
+        {pages.slice(start, end).map((page) => (
           <button
             key={page.number}
             ref={page.number === start + 1 ? firstTile : undefined}
@@ -188,13 +198,13 @@ function Results({ pages, lang, messages: m }: Props & { pages: Page[] }) {
             {m.previous}
           </Button>
           <bdi dir="ltr" role="status">
-            {format(start + 1)}–{format(Math.min(pages.length, start + batch))}{" "}
-            / {format(pages.length)}
+            {format(start + 1)}
+            {end > start + 1 && "–" + format(end)} / {format(pages.length)}
           </bdi>
           <Button
             className={button}
             variant="outline"
-            disabled={start + batch >= pages.length}
+            disabled={end === pages.length}
             onClick={() => showBatch(start + batch)}
           >
             {m.next}
