@@ -24,8 +24,16 @@ export default function ListCombinationGenerator({
   const next = useRef(sample.length)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const [lists, setLists] = useState(sample.map((text, id) => ({ text, id })))
+  const [lists, updateLists] = useState(
+    sample.map((text, id) => ({ text, id }))
+  )
   const [separator, setSeparator] = useState("-")
+  const [revision, setRevision] = useState(0)
+  // Reset copy feedback even for edits beyond the preview, without serializing the lists.
+  function setLists(values: typeof lists) {
+    updateLists(values)
+    setRevision((n) => n + 1)
+  }
   const filled = lists.some((list) => list.text)
   const inputs = lists.map((list) => list.text)
   const result = combine(inputs, separator)
@@ -146,7 +154,7 @@ export default function ListCombinationGenerator({
           </h2>
           <div className="grid w-full min-w-0 grid-cols-2 gap-2 sm:flex sm:w-auto">
             <ToolCopyButton
-              key={output ? JSON.stringify([separator, ...inputs]) : ""}
+              key={revision + ":" + separator}
               size="default"
               variant="default"
               className={button}

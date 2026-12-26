@@ -122,6 +122,11 @@ test("clears copy feedback when the same number of rows changes", async () => {
     )
     fill(m.separator, "/")
     expect(button(m.copy)).toBeTruthy()
+    fill("List 1", lines(101))
+    click(m.copy)
+    await screen.findByRole("button", { name: m.copied })
+    fill("List 1", lines(100) + "\nchanged")
+    expect(button(m.copy)).toBeTruthy()
   } finally {
     write.mockRestore()
   }
