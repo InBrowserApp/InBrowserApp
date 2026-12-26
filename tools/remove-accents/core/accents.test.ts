@@ -22,3 +22,10 @@ it("only expands selected letters on request, after removing accents", () => {
   )
   expect(removeAccents("Ǽ ǿ Łódź Straße", true)).toBe("AE o Lodz Strasse")
 })
+
+it("strips long runs of combining accents but preserves unrelated marks", () => {
+  expect(
+    removeAccents("A" + "\u0301\u0327".repeat(25000) + "\uFE0F\u20DD")
+  ).toBe("A\uFE0F\u20DD")
+  expect(removeAccents("K\u0301 ø\u0301", true)).toBe("K o")
+})
