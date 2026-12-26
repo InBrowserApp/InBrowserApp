@@ -106,10 +106,18 @@ test("renders stages, ranks drop-offs, escapes XML and recovers after an export 
   expect(screen.queryByRole("button", { name: m.svg })).toBeNull()
   change(m.data, "x".repeat(31) + ":2")
   expect(screen.getByRole("alert").textContent).toBe(m.limit)
+  change(m.data, "A:10000\nB:30\nC:3\nD:0")
+  const widths = Array.from(
+    screen.getByRole("img").querySelectorAll("g rect"),
+    (node) => Number(node.getAttribute("width"))
+  )
+  expect(widths).toEqual([344, 1.032, 1, 0])
+  expect(
+    screen.getByRole("img").querySelectorAll("path")[2]?.getAttribute("d")
+  ).toContain("M379.5 ")
   change(m.title, "列\u000b車🚆")
   change(m.data, "<script>&\uffffX:999999999999\nSmall:1\nZero:0")
 
-  expect(screen.getByRole("img").querySelectorAll("line")).toHaveLength(2)
   click(m.svg)
   const [file, name] = vi.mocked(downloadBlob).mock.calls.at(-1)!
   expect(name).toBe("funnel-chart.svg")

@@ -38,7 +38,12 @@ function Fit({
 }
 const width = 828
 const center = 380
-const half = 172
+const barHeight = 56
+const gap = 20
+const pitch = barHeight + gap
+// Keep every positive stage visible without widening a later stage.
+const halfWidth = (share: number) =>
+  share === 0 ? 0 : Math.max(0.5, 172 * share)
 
 export function Funnel({
   chart,
@@ -55,7 +60,7 @@ export function Funnel({
 }) {
   const { rows } = chart
   const top = title ? 102 : 54
-  const height = top + rows.length * 76
+  const height = top + rows.length * pitch
   return (
     <div style={{ minWidth: zoomed ? `max(${width}px, 135%)` : undefined }}>
       <svg
@@ -92,8 +97,9 @@ export function Funnel({
           stroke="#cbd5e1"
         />
         {rows.map((row, i) => {
-          const y = top + i * 76
-          const size = half * row.share
+          const y = top + i * pitch
+          const labelY = y + barHeight / 2 + 6
+          const size = halfWidth(row.share)
           const previous = rows[i - 1]
           const hue = Math.round(224 - (54 * i) / (rows.length - 1))
           const color = `hsl(${hue}, 72%, 33%)`
@@ -101,7 +107,7 @@ export function Funnel({
             <g key={i}>
               {previous && (
                 <path
-                  d={`M${center - half * previous.share} ${y - 20} H${center + half * previous.share} L${center + size} ${y} H${center - size} Z`}
+                  d={`M${center - halfWidth(previous.share)} ${y - gap} H${center + halfWidth(previous.share)} L${center + size} ${y} H${center - size} Z`}
                   fill={color}
                   fillOpacity={0.16}
                 />
@@ -110,23 +116,13 @@ export function Funnel({
                 x={center - size}
                 y={y}
                 width={size * 2}
-                height={56}
+                height={barHeight}
                 fill={color}
               />
-              {size > 0 && size < 0.5 && (
-                <line
-                  x1={center}
-                  x2={center}
-                  y1={y}
-                  y2={y + 56}
-                  stroke={color}
-                  strokeWidth={1.5}
-                />
-              )}
-              <Fit text={row.name} x={105} y={y + 34} width={180} />
-              <Fit text={row.count} x={633} y={y + 34} width={141} />
+              <Fit text={row.name} x={105} y={labelY} width={180} />
+              <Fit text={row.count} x={633} y={labelY} width={141} />
               <g fill="#164e63">
-                <Fit text={row.first} x={759} y={y + 34} width={107} />
+                <Fit text={row.first} x={759} y={labelY} width={107} />
               </g>
             </g>
           )

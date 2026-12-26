@@ -1,6 +1,6 @@
 import { parseDecimalText } from "@workspace/localized-number"
 
-type Stage = { name: string; count: number }
+type Step = { name: string; count: number; base: number; lost: number }
 
 function percentFormatter(lang: string) {
   const formatter = new Intl.NumberFormat(lang, {
@@ -24,7 +24,7 @@ export function analyze(text: string, title: string, lang: string) {
   if (title.length > 90 || Array.from(title).length > 45)
     return { kind: "limit", field: "title" } as const
   if (text.length > 5000) return limit
-  const stages: Stage[] = []
+  const steps: Step[] = []
   for (const [index, line] of text.split(/\r\n?|\n/).entries()) {
     if (!line.trim()) continue
     const [name, raw = "", ...extra] = line
@@ -32,26 +32,23 @@ export function analyze(text: string, title: string, lang: string) {
       .map((v) => v.trim())
     const error = { kind: "invalid", line: index + 1 } as const
     if (!name || extra.length) return error
-    if (stages.length === 12 || Array.from(name).length > 30) return limit
+    if (steps.length === 12 || Array.from(name).length > 30) return limit
     const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
     if (parsed.kind !== "valid" || !/^\d{1,12}$/.test(parsed.value))
       return error
     const count = Number(parsed.value)
-    const prior = stages.at(-1)
+    const prior = steps.at(-1)
     if (!prior && count === 0) return error
     if (prior && count > prior.count)
       return { kind: "increase", line: index + 1 } as const
-    stages.push({ name, count })
+    const base = prior?.count ?? count
+    steps.push({ name, count, base, lost: base - count })
   }
-  if (stages.length < 2) return { kind: "empty" } as const
-  const first = stages[0]!.count
-  const steps = stages.map(({ name, count }, i) => {
-    const base = i ? stages[i - 1]!.count : count
-    return { name, count, base, lost: base - count }
-  })
+  if (steps.length < 2) return { kind: "empty" } as const
+  const first = steps[0]!.count
   const most = Math.max(...steps.map((s) => s.lost))
   // Compare fractions before rounding so only genuine ties share a highlight.
-  const compare = (a: (typeof steps)[number], b: (typeof steps)[number]) =>
+  const compare = (a: Step, b: Step) =>
     BigInt(a.lost) * BigInt(b.base) - BigInt(b.lost) * BigInt(a.base)
   const highest = steps.reduce((best, s) => (compare(s, best) > 0n ? s : best))
   const percent = percentFormatter(lang)
