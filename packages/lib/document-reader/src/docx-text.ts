@@ -18,6 +18,8 @@ const ignore = new Set([
   "pict",
   "object",
   "txbxContent",
+  "pPr",
+  "rPr",
 ])
 const documentPart = "word/document.xml"
 const relationshipsPart = "_rels/.rels"
@@ -112,11 +114,13 @@ function decode(bytes: Uint8Array) {
 }
 
 function parseXml(bytes: Uint8Array) {
+  const source = decode(bytes)
+  if (source.includes("<!DOCTYPE")) throw new Error("Invalid document type")
   return new DOMParser({
     onError: (_level, message) => {
       throw new Error(message)
     },
-  }).parseFromString(decode(bytes), "application/xml")
+  }).parseFromString(source, "application/xml")
 }
 
 function mainPart(relationships: Uint8Array) {
@@ -137,20 +141,40 @@ function mainPart(relationships: Uint8Array) {
   return part.pathname.slice(1)
 }
 
-export async function readDocx(file: File) {
-  if (!/\.docx$/i.test(file.name)) throw new Error("Expected DOCX")
-  const bytes = new Uint8Array(await file.arrayBuffer())
+const mib = 1024 * 1024
+
+// Only inflate the requested part, even when the document contains large media.
+function readPart(bytes: Uint8Array, path: string) {
+  let count = 0
+  let found = false
   const parts = unzipSync(bytes, {
-    filter: ({ name }) => name === documentPart || name === relationshipsPart,
+    filter({ name, originalSize, size, compression }) {
+      if (++count > 10000) throw new Error("resource")
+      if (name !== path) return false
+      if (found || (!compression && size !== originalSize))
+        throw new Error("invalid")
+      if (originalSize > 16 * mib) throw new Error("resource")
+      found = true
+      return true
+    },
   })
-  const relationships = parts[relationshipsPart]
-  const path = relationships ? mainPart(relationships) : documentPart
-  const xml =
-    path === documentPart
-      ? parts[documentPart]
-      : unzipSync(bytes, {
-          filter: ({ name }) => name === path,
-        })[path]
+  return found ? parts[path] : undefined
+}
+
+export async function readDocx(file: File) {
+  if (file.size > 64 * mib) throw new Error("resource")
+  const bytes = new Uint8Array(await file.arrayBuffer())
+  if (
+    [0xd0, 0xcf, 0x11, 0xe0, 0xa1, 0xb1, 0x1a, 0xe1].every(
+      (b, i) => bytes[i] === b
+    )
+  )
+    throw new Error("protected")
+  const relationships = readPart(bytes, relationshipsPart)
+  const xml = readPart(
+    bytes,
+    relationships ? mainPart(relationships) : documentPart
+  )
   if (!xml) throw new Error("Missing DOCX document part")
 
   const document = parseXml(xml)

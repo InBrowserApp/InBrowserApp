@@ -1,7 +1,7 @@
 import { strToU8, zipSync } from "fflate"
 import { expect, it } from "vitest"
 import { compareFiles } from "./compare"
-import { readDocx } from "./read-docx"
+import { readDocx } from "@workspace/document-reader/docx-text"
 
 const wordNamespace =
   "http://schemas.openxmlformats.org/wordprocessingml/2006/main"

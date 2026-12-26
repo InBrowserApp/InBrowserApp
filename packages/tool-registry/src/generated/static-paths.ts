@@ -30270,6 +30270,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "docx-to-txt-converter",
+    language: "ar",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "de",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "en",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "es",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "fr",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "he",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "hi",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "id",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "it",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "ja",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "ko",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "ms",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "nl",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "no",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "pl",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "pt",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "ru",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "sv",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "th",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "tr",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "vi",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "docx-to-txt-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "download-time-calculator",
     language: "ar",
   },

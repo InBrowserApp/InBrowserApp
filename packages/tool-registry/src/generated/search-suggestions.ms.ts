@@ -1648,6 +1648,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "docx-to-markdown-converter",
   },
   {
+    category: "document",
+    name: "Penukar DOCX kepada TXT",
+    slug: "docx-to-txt-converter",
+  },
+  {
     category: "network",
     name: "Kalkulator Masa Muat Turun",
     slug: "download-time-calculator",
