@@ -5333,6 +5333,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sitemap-xml-generator",
   },
   {
+    category: "developer",
+    name: "SLA-calculator voor uptime",
+    slug: "sla-uptime-calculator",
+  },
+  {
     category: "time",
     name: "Slaapcalculator",
     slug: "sleep-calculator",

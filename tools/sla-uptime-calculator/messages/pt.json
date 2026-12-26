@@ -1,0 +1,20 @@
+{
+  "target": "Meta de disponibilidade (%)",
+  "days": "Período (dias)",
+  "minutes": "Tempo de inatividade real (minutos, opcional)",
+  "targetError": "Digite um valor de 0 a 100 com até 6 casas decimais.",
+  "daysError": "Digite um número inteiro de 1 a 366.",
+  "minutesError": "Digite um número não negativo com até 3 casas decimais.",
+  "tooLong": "O tempo de inatividade não pode ultrapassar todo o período.",
+  "allowed": "Tempo de inatividade permitido",
+  "measured": "Disponibilidade real",
+  "remaining": "Tempo de inatividade restante",
+  "excess": "Excesso sobre o limite",
+  "used": "Tempo de inatividade registrado",
+  "other": "Tempo de inatividade permitido por período",
+  "empty": "Digite uma meta de disponibilidade e um período.",
+  "reset": "Redefinir",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar"
+}

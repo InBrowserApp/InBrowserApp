@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de disponibilité SLA",
+  "description": "Calculez le temps d’indisponibilité autorisé selon votre objectif de disponibilité. Comparez les limites quotidiennes, hebdomadaires, mensuelles et annuelles et vérifiez le temps restant."
+}

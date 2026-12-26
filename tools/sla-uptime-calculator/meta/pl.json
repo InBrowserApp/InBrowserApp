@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator dostępności SLA",
+  "description": "Oblicz dopuszczalny czas niedostępności dla celu dostępności. Porównaj limity dzienne, tygodniowe, miesięczne i roczne oraz sprawdź pozostały czas."
+}

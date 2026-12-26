@@ -1,0 +1,20 @@
+{
+  "target": "Tillgänglighetsmål (%)",
+  "days": "Period (dagar)",
+  "minutes": "Faktisk nertid (minuter, valfritt)",
+  "targetError": "Ange ett värde från 0 till 100 med högst 6 decimaler.",
+  "daysError": "Ange ett heltal från 1 till 366.",
+  "minutesError": "Ange ett icke-negativt tal med högst 3 decimaler.",
+  "tooLong": "Nertiden får inte överstiga hela perioden.",
+  "allowed": "Tillåten nertid",
+  "measured": "Faktisk tillgänglighet",
+  "remaining": "Återstående nertid",
+  "excess": "Över gränsen med",
+  "used": "Registrerad nertid",
+  "other": "Tillåten nertid per period",
+  "empty": "Ange ett tillgänglighetsmål och en period.",
+  "reset": "Återställ",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

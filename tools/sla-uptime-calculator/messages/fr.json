@@ -1,0 +1,20 @@
+{
+  "target": "Objectif de disponibilité (%)",
+  "days": "Période (jours)",
+  "minutes": "Indisponibilité réelle (minutes, facultatif)",
+  "targetError": "Saisissez une valeur de 0 à 100 avec au plus 6 décimales.",
+  "daysError": "Saisissez un nombre entier de 1 à 366.",
+  "minutesError": "Saisissez un nombre positif ou nul avec au plus 3 décimales.",
+  "tooLong": "L’indisponibilité ne peut pas dépasser la période entière.",
+  "allowed": "Indisponibilité autorisée",
+  "measured": "Disponibilité réelle",
+  "remaining": "Indisponibilité restante",
+  "excess": "Dépassement de",
+  "used": "Indisponibilité enregistrée",
+  "other": "Indisponibilité autorisée par période",
+  "empty": "Saisissez un objectif de disponibilité et une période.",
+  "reset": "Réinitialiser",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

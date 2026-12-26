@@ -138608,6 +138608,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "sla-uptime-calculator",
+    category: "developer",
+    secondaryCategories: ["time"],
+    icon: "activity",
+    tags: [
+      "SLA calculator",
+      "uptime calculator",
+      "downtime",
+      "service availability",
+      "error budget",
+      "SLO",
+      "five nines",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة توافر الخدمة وفق SLA",
+        description:
+          "احسب وقت التوقف المسموح به لهدف التوافر، وقارن الفترات اليومية والأسبوعية والشهرية والسنوية وتحقق من الوقت المتبقي.",
+      },
+      de: {
+        name: "SLA-Verfügbarkeitsrechner",
+        description:
+          "Berechne die zulässige Ausfallzeit für dein Verfügbarkeitsziel. Vergleiche tägliche, wöchentliche, monatliche und jährliche Grenzen und prüfe die verbleibende Ausfallzeit.",
+      },
+      en: {
+        name: "SLA Uptime Calculator",
+        description:
+          "Calculate allowed downtime for any uptime target. Compare daily, weekly, monthly and yearly limits, then check how much downtime you have left.",
+      },
+      es: {
+        name: "Calculadora de disponibilidad SLA",
+        description:
+          "Calcula el tiempo de inactividad permitido según tu objetivo de disponibilidad. Compara límites diarios, semanales, mensuales y anuales y consulta el tiempo restante.",
+      },
+      fr: {
+        name: "Calculateur de disponibilité SLA",
+        description:
+          "Calculez le temps d’indisponibilité autorisé selon votre objectif de disponibilité. Comparez les limites quotidiennes, hebdomadaires, mensuelles et annuelles et vérifiez le temps restant.",
+      },
+      he: {
+        name: "מחשבון זמינות SLA",
+        description:
+          "חשבו את זמן ההשבתה המותר לפי יעד הזמינות, השוו מגבלות יומיות, שבועיות, חודשיות ושנתיות ובדקו את הזמן שנותר.",
+      },
+      hi: {
+        name: "SLA अपटाइम कैलकुलेटर",
+        description:
+          "अपटाइम लक्ष्य के लिए अनुमत डाउनटाइम की गणना करें। दैनिक, साप्ताहिक, मासिक और वार्षिक सीमाओं की तुलना करें और बचा समय जाँचें।",
+      },
+      id: {
+        name: "Kalkulator Waktu Aktif SLA",
+        description:
+          "Hitung waktu henti yang diizinkan menurut target uptime, bandingkan batas harian hingga tahunan, dan periksa sisa waktu henti.",
+      },
+      it: {
+        name: "Calcolatore disponibilità SLA",
+        description:
+          "Calcola il tempo di inattività consentito per il tuo obiettivo di disponibilità. Confronta i limiti giornalieri, settimanali, mensili e annuali e verifica il tempo residuo.",
+      },
+      ja: {
+        name: "SLA 稼働率計算機",
+        description:
+          "稼働率目標から許容停止時間を計算し、日・週・月・年の上限と残り時間を確認します。",
+      },
+      ko: {
+        name: "SLA 가동률 계산기",
+        description:
+          "가동률 목표에 따른 허용 중단 시간을 계산하고 일별, 주별, 월별, 연별 한도와 남은 시간을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Masa Aktif SLA",
+        description:
+          "Kira masa henti yang dibenarkan berdasarkan sasaran masa aktif, bandingkan had harian hingga tahunan dan semak baki masa henti.",
+      },
+      nl: {
+        name: "SLA-calculator voor uptime",
+        description:
+          "Bereken de toegestane uitvaltijd voor je beschikbaarheidsdoel. Vergelijk dagelijkse, wekelijkse, maandelijkse en jaarlijkse limieten en bekijk de resterende uitvaltijd.",
+      },
+      no: {
+        name: "SLA-kalkulator for tilgjengelighet",
+        description:
+          "Beregn tillatt nedetid for tilgjengelighetsmålet ditt. Sammenlign grenser per dag, uke, måned og år, og se hvor mye nedetid som gjenstår.",
+      },
+      pl: {
+        name: "Kalkulator dostępności SLA",
+        description:
+          "Oblicz dopuszczalny czas niedostępności dla celu dostępności. Porównaj limity dzienne, tygodniowe, miesięczne i roczne oraz sprawdź pozostały czas.",
+      },
+      pt: {
+        name: "Calculadora de disponibilidade SLA",
+        description:
+          "Calcule o tempo de inatividade permitido para sua meta de disponibilidade. Compare limites diários, semanais, mensais e anuais e veja o tempo restante.",
+      },
+      ru: {
+        name: "Калькулятор доступности SLA",
+        description:
+          "Рассчитайте допустимое время простоя для заданной доступности. Сравните дневной, недельный, месячный и годовой лимиты и проверьте остаток.",
+      },
+      sv: {
+        name: "SLA-kalkylator för tillgänglighet",
+        description:
+          "Beräkna tillåten nertid för ditt tillgänglighetsmål. Jämför gränser per dag, vecka, månad och år och se hur mycket nertid som återstår.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาให้บริการ SLA",
+        description:
+          "คำนวณเวลาหยุดให้บริการที่ยอมรับได้ตามเป้าหมาย เปรียบเทียบรายวัน รายสัปดาห์ รายเดือนและรายปี พร้อมตรวจสอบเวลาที่เหลือ",
+      },
+      tr: {
+        name: "SLA Kullanılabilirlik Hesaplayıcı",
+        description:
+          "Kullanılabilirlik hedefi için izin verilen kesinti süresini hesaplayın. Günlük, haftalık, aylık ve yıllık sınırları karşılaştırın ve kalan süreyi kontrol edin.",
+      },
+      vi: {
+        name: "Máy tính thời gian hoạt động SLA",
+        description:
+          "Tính thời gian ngừng hoạt động cho phép theo mục tiêu, so sánh giới hạn theo ngày, tuần, tháng, năm và xem thời gian còn lại.",
+      },
+      "zh-CN": {
+        name: "SLA 可用性计算器",
+        description:
+          "计算可用性目标允许的停机时间，比较每日、每周、每月和每年限额，并查看剩余停机时间。",
+      },
+      "zh-TW": {
+        name: "SLA 可用性計算機",
+        description:
+          "計算可用性目標允許的停機時間，比較每日、每週、每月及每年限額，並查看剩餘停機時間。",
+      },
+    },
+  },
+  {
     slug: "sleep-calculator",
     category: "time",
     icon: "moon",

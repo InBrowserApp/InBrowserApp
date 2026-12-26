@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore disponibilità SLA",
+  "description": "Calcola il tempo di inattività consentito per il tuo obiettivo di disponibilità. Confronta i limiti giornalieri, settimanali, mensili e annuali e verifica il tempo residuo."
+}

@@ -5333,6 +5333,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sitemap-xml-generator",
   },
   {
+    category: "developer",
+    name: "Kalkulator Masa Aktif SLA",
+    slug: "sla-uptime-calculator",
+  },
+  {
     category: "time",
     name: "Kalkulator Tidur",
     slug: "sleep-calculator",

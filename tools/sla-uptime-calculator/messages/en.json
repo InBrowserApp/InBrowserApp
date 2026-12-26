@@ -1,0 +1,20 @@
+{
+  "target": "Uptime target (%)",
+  "days": "Period (days)",
+  "minutes": "Actual downtime (minutes, optional)",
+  "targetError": "Enter 0 to 100 with up to 6 decimal places.",
+  "daysError": "Enter a whole number from 1 to 366.",
+  "minutesError": "Enter a nonnegative number with up to 3 decimal places.",
+  "tooLong": "Downtime cannot exceed the whole period.",
+  "allowed": "Allowed downtime",
+  "measured": "Actual uptime",
+  "remaining": "Downtime left",
+  "excess": "Over the limit by",
+  "used": "Downtime recorded",
+  "other": "Allowed downtime by period",
+  "empty": "Enter an uptime target and a period to see the limit.",
+  "reset": "Reset",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Could not copy"
+}

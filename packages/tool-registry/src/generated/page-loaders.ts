@@ -1351,6 +1351,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/siphash-2-4-hash-text-or-file/page"),
   "sitemap-compare": () => import("@tool/sitemap-compare/page"),
   "sitemap-xml-generator": () => import("@tool/sitemap-xml-generator/page"),
+  "sla-uptime-calculator": () => import("@tool/sla-uptime-calculator/page"),
   "sleep-calculator": () => import("@tool/sleep-calculator/page"),
   "slope-calculator": () => import("@tool/slope-calculator/page"),
   "slug-generator": () => import("@tool/slug-generator/page"),

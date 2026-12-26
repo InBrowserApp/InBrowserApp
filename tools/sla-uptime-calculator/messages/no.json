@@ -1,0 +1,20 @@
+{
+  "target": "Tilgjengelighetsmål (%)",
+  "days": "Periode (dager)",
+  "minutes": "Faktisk nedetid (minutter, valgfritt)",
+  "targetError": "Angi en verdi fra 0 til 100 med opptil 6 desimaler.",
+  "daysError": "Angi et heltall fra 1 til 366.",
+  "minutesError": "Angi et ikke-negativt tall med opptil 3 desimaler.",
+  "tooLong": "Nedetiden kan ikke overstige hele perioden.",
+  "allowed": "Tillatt nedetid",
+  "measured": "Faktisk tilgjengelighet",
+  "remaining": "Gjenværende nedetid",
+  "excess": "Over grensen med",
+  "used": "Registrert nedetid",
+  "other": "Tillatt nedetid per periode",
+  "empty": "Angi et tilgjengelighetsmål og en periode.",
+  "reset": "Nullstill",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}
