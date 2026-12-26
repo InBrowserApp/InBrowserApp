@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "Калькулятор периода полувыведения кофеина",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "Калькулятор CAGR",
     slug: "cagr-calculator",

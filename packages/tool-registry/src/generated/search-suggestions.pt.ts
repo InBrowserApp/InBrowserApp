@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "Calculadora de meia-vida da cafeína",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "Calculadora de CAGR",
     slug: "cagr-calculator",

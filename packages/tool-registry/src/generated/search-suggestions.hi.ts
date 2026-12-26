@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "कैफीन अर्ध-आयु कैलकुलेटर",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "CAGR कैलकुलेटर",
     slug: "cagr-calculator",

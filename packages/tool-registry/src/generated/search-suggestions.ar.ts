@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "حاسبة عمر النصف للكافيين",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "حاسبة معدل النمو السنوي المركب",
     slug: "cagr-calculator",

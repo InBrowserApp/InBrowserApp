@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "Công cụ tính thời gian bán thải caffeine",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "Máy tính CAGR",
     slug: "cagr-calculator",

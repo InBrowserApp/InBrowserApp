@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "Calcolatore dell’emivita della caffeina",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "Calcolatore CAGR",
     slug: "cagr-calculator",

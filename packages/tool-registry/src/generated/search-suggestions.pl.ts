@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "Kalkulator okresu półtrwania kofeiny",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator CAGR",
     slug: "cagr-calculator",

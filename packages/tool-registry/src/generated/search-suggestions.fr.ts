@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "Calculateur de demi-vie de la caféine",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "Calculateur de taux de croissance annuel composé",
     slug: "cagr-calculator",

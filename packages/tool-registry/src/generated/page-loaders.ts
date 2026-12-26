@@ -197,6 +197,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/business-hours-calculator/page"),
   "bvh-viewer": () => import("@tool/bvh-viewer/page"),
   "cad-measurement": () => import("@tool/cad-measurement/page"),
+  "caffeine-half-life-calculator": () =>
+    import("@tool/caffeine-half-life-calculator/page"),
   "cagr-calculator": () => import("@tool/cagr-calculator/page"),
   "caj-to-pdf-converter": () => import("@tool/caj-to-pdf-converter/page"),
   "caj-viewer": () => import("@tool/caj-viewer/page"),

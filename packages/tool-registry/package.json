@@ -159,6 +159,7 @@
     "@tool/business-hours-calculator": "workspace:*",
     "@tool/bvh-viewer": "workspace:*",
     "@tool/cad-measurement": "workspace:*",
+    "@tool/caffeine-half-life-calculator": "workspace:*",
     "@tool/cagr-calculator": "workspace:*",
     "@tool/caj-to-pdf-converter": "workspace:*",
     "@tool/caj-viewer": "workspace:*",
