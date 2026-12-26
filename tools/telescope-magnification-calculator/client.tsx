@@ -46,9 +46,10 @@ export default function TelescopeMagnificationCalculator({
   const rows = []
   if (result?.pupil) rows.push([m.pupil, format(result.pupil) + " mm"])
   if (result?.field) rows.push([m.field, "≈ " + format(result.field) + "°"])
-  const copy = [[m.power, power], ...rows]
-    .map((row) => row.join(": "))
-    .join("\n")
+  const copy =
+    power && !Object.keys(errors).length
+      ? [[m.power, power], ...rows].map((row) => row.join(": ")).join("\n")
+      : ""
   function field(key: keyof Inputs) {
     const error = errors[key]
     return (
@@ -119,7 +120,7 @@ export default function TelescopeMagnificationCalculator({
           ) : (
             <p className="text-sm text-muted-foreground">{m.prompt}</p>
           )}
-          {rows.length > 0 && (
+          {rows.length > 0 ? (
             <dl className="grid gap-3 border-t pt-4">
               {rows.map(([label, value]) => (
                 <div
@@ -133,12 +134,11 @@ export default function TelescopeMagnificationCalculator({
                 </div>
               ))}
             </dl>
-          )}
-          {rows.length === 0 && (
+          ) : (
             <p className="text-sm text-muted-foreground">{m.more}</p>
           )}
         </div>
-        {result && !Object.keys(errors).length && (
+        {copy && (
           <ToolCopyButton
             className={action}
             key={copy}
