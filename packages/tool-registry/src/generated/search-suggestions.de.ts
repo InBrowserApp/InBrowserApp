@@ -4148,6 +4148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "odt-viewer",
   },
   {
+    category: "math",
+    name: "OEE-Rechner",
+    slug: "oee-calculator",
+  },
+  {
     category: "document",
     name: "Rechnungsdaten aus OFD extrahieren",
     slug: "ofd-invoice-extractor",

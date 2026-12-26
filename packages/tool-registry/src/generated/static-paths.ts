@@ -76270,6 +76270,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "oee-calculator",
+    language: "ar",
+  },
+  {
+    slug: "oee-calculator",
+    language: "de",
+  },
+  {
+    slug: "oee-calculator",
+    language: "en",
+  },
+  {
+    slug: "oee-calculator",
+    language: "es",
+  },
+  {
+    slug: "oee-calculator",
+    language: "fr",
+  },
+  {
+    slug: "oee-calculator",
+    language: "he",
+  },
+  {
+    slug: "oee-calculator",
+    language: "hi",
+  },
+  {
+    slug: "oee-calculator",
+    language: "id",
+  },
+  {
+    slug: "oee-calculator",
+    language: "it",
+  },
+  {
+    slug: "oee-calculator",
+    language: "ja",
+  },
+  {
+    slug: "oee-calculator",
+    language: "ko",
+  },
+  {
+    slug: "oee-calculator",
+    language: "ms",
+  },
+  {
+    slug: "oee-calculator",
+    language: "nl",
+  },
+  {
+    slug: "oee-calculator",
+    language: "no",
+  },
+  {
+    slug: "oee-calculator",
+    language: "pl",
+  },
+  {
+    slug: "oee-calculator",
+    language: "pt",
+  },
+  {
+    slug: "oee-calculator",
+    language: "ru",
+  },
+  {
+    slug: "oee-calculator",
+    language: "sv",
+  },
+  {
+    slug: "oee-calculator",
+    language: "th",
+  },
+  {
+    slug: "oee-calculator",
+    language: "tr",
+  },
+  {
+    slug: "oee-calculator",
+    language: "vi",
+  },
+  {
+    slug: "oee-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "oee-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "ofd-invoice-extractor",
     language: "ar",
   },

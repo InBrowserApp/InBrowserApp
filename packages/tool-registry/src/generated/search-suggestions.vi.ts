@@ -4148,6 +4148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "odt-viewer",
   },
   {
+    category: "math",
+    name: "Tính hiệu suất thiết bị tổng thể (OEE)",
+    slug: "oee-calculator",
+  },
+  {
     category: "document",
     name: "Trích xuất dữ liệu hóa đơn OFD",
     slug: "ofd-invoice-extractor",

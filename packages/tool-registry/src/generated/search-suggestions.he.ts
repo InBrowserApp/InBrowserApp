@@ -4148,6 +4148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "odt-viewer",
   },
   {
+    category: "math",
+    name: "מחשבון יעילות ציוד כוללת (OEE)",
+    slug: "oee-calculator",
+  },
+  {
     category: "document",
     name: "חילוץ נתונים מחשבוניות OFD",
     slug: "ofd-invoice-extractor",

@@ -4148,6 +4148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "odt-viewer",
   },
   {
+    category: "math",
+    name: "حاسبة الفعالية الإجمالية للمعدات (OEE)",
+    slug: "oee-calculator",
+  },
+  {
     category: "document",
     name: "استخراج بيانات فواتير OFD",
     slug: "ofd-invoice-extractor",

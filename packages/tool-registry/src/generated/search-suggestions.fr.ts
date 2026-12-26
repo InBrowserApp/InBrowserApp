@@ -4148,6 +4148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "odt-viewer",
   },
   {
+    category: "math",
+    name: "Calculateur de TRS (OEE)",
+    slug: "oee-calculator",
+  },
+  {
     category: "document",
     name: "Extraire les données des factures OFD",
     slug: "ofd-invoice-extractor",
