@@ -163,7 +163,7 @@ function Editor({
             type="button"
             key={label}
             aria-pressed={selected === !!i}
-            variant={selected === !!i ? "outline" : "ghost"}
+            variant={selected === !!i ? "default" : "ghost"}
             className="h-auto min-h-9 min-w-0 flex-auto whitespace-normal"
             onClick={() => choose(!!i)}
           >
