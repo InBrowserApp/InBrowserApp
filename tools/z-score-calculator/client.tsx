@@ -164,7 +164,7 @@ export default function ZScoreCalculator({
           ))}
         </div>
         {fields.map((k) => (
-          <div key={k} className="grid min-w-0 gap-1.5">
+          <div key={k === mode ? "known" : k} className="grid min-w-0 gap-1.5">
             <label htmlFor={id + k} className="text-sm font-medium">
               {m[k]}{" "}
               <bdi dir="ltr">

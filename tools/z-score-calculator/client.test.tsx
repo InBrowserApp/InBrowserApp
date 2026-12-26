@@ -112,6 +112,7 @@ test("prefills equivalent scores, respects edits, clears and restores the exampl
   expect(screen.queryByRole("img")).toBeNull()
   click(m.clear)
   click(m.example)
+  expect(document.activeElement).toBe(field())
   expect(field().value).toBe("85")
   screen.getByRole("img", { name: m.curve })
 })
