@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ đếm tần suất cụm từ",
+  "description": "Tìm từ và cụm từ lặp lại trong văn bản, xếp hạng chuỗi từ 1 đến 5 từ, lọc và tải số lần cùng tỷ lệ phần trăm dưới dạng CSV."
+}

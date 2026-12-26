@@ -1,0 +1,23 @@
+{
+  "input": "Analiz edilecek metin",
+  "placeholder": "Bir taslak yapıştırın veya her anket yanıtını ayrı satıra yazın…",
+  "sample": "Hızlı teslimat ve güler yüzlü hizmet.\nHızlı teslimat, harika paketleme.\nGüler yüzlü hizmet ve hızlı teslimat.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "size": "İfade başına kelime",
+  "caseSensitive": "Büyük/küçük harfi eşleştir",
+  "results": "İfade sıklıkları",
+  "filter": "İfadeleri filtrele",
+  "phrase": "İfade",
+  "count": "Sayı",
+  "share": "Pay (%)",
+  "total": "Toplam geçiş",
+  "matches": "Eşleşen ifadeler",
+  "download": "CSV indir",
+  "empty": "Tekrarlanan ifadeleri görmek için metin yapıştırın veya örneği yükleyin.",
+  "short": "Bu uzunlukta ifade yok. Daha az kelime deneyin.",
+  "none": "Eşleşen ifade yok. Başka bir filtre deneyin.",
+  "limit": "En fazla 50.000 karakter kullanın. Uzun belgeleri bölümlere ayırın.",
+  "preview": "İlk 50 eşleşme gösteriliyor. CSV tüm eşleşmeleri içerir.",
+  "unsupported": "Kelime bölümlemeyi kullanmak için tarayıcınızı güncelleyin."
+}

@@ -4733,6 +4733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "text",
+    name: "フレーズ出現頻度カウンター",
+    slug: "phrase-frequency-counter",
+  },
+  {
     category: "music",
     name: "ピアノコード検索",
     slug: "piano-chord-finder",

@@ -1,0 +1,23 @@
+{
+  "input": "Văn bản cần phân tích",
+  "placeholder": "Dán bản thảo hoặc đặt mỗi câu trả lời khảo sát trên một dòng…",
+  "sample": "Giao hàng nhanh và phục vụ tận tình.\nGiao hàng nhanh, đóng gói đẹp.\nPhục vụ tận tình và giao hàng nhanh.",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa",
+  "size": "Số từ mỗi cụm",
+  "caseSensitive": "Phân biệt chữ hoa và chữ thường",
+  "results": "Tần suất cụm từ",
+  "filter": "Lọc cụm từ",
+  "phrase": "Cụm từ",
+  "count": "Số lần",
+  "share": "Tỷ lệ (%)",
+  "total": "Tổng số lần xuất hiện",
+  "matches": "Cụm từ phù hợp",
+  "download": "Tải CSV",
+  "empty": "Dán văn bản hoặc dùng ví dụ để xem cụm từ lặp lại.",
+  "short": "Không có cụm từ độ dài này. Hãy thử ít từ hơn.",
+  "none": "Không có cụm từ phù hợp. Hãy thử bộ lọc khác.",
+  "limit": "Dùng tối đa 50.000 ký tự. Hãy chia tài liệu dài hơn thành các phần.",
+  "preview": "Hiển thị 50 kết quả đầu; CSV gồm tất cả kết quả phù hợp.",
+  "unsupported": "Hãy cập nhật trình duyệt để sử dụng tính năng phân đoạn từ."
+}

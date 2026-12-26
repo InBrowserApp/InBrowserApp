@@ -1,0 +1,4 @@
+{
+  "name": "İfade Sıklığı Sayacı",
+  "description": "Yapıştırılan metindeki tekrar eden kelimeleri ve ifadeleri bulun. Bir ila beş kelimelik dizileri sıklığa göre sıralayın, sonuçları filtreleyin ve sayıları ve yüzdeleri CSV olarak indirin."
+}

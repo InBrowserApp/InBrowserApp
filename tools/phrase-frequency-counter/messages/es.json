@@ -1,0 +1,23 @@
+{
+  "input": "Texto que analizar",
+  "placeholder": "Pega un borrador o escribe cada respuesta de encuesta en una línea…",
+  "sample": "Entrega rápida y trato amable.\nEntrega rápida, buen embalaje.\nTrato amable y entrega rápida.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "size": "Palabras por frase",
+  "caseSensitive": "Distinguir mayúsculas",
+  "results": "Frecuencia de frases",
+  "filter": "Filtrar frases",
+  "phrase": "Frase",
+  "count": "Recuento",
+  "share": "Porcentaje (%)",
+  "total": "Apariciones totales",
+  "matches": "Frases coincidentes",
+  "download": "Descargar CSV",
+  "empty": "Pega texto o carga el ejemplo para ver las frases repetidas.",
+  "short": "No hay frases de esta longitud. Prueba con menos palabras por frase.",
+  "none": "No hay frases coincidentes. Prueba otro filtro.",
+  "limit": "Usa hasta 50.000 caracteres. Divide los documentos más largos en secciones.",
+  "preview": "Se muestran las primeras 50 coincidencias. El CSV incluye todas.",
+  "unsupported": "Actualiza tu navegador para usar la segmentación de palabras."
+}

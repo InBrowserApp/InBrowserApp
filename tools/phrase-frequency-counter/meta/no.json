@@ -1,0 +1,4 @@
+{
+  "name": "Tell frasefrekvens",
+  "description": "Finn gjentatte ord og fraser i tekst. Ranger sekvenser på ett til fem ord etter frekvens, filtrer resultatene og last ned antall og prosenter som CSV."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Licznik częstotliwości fraz",
+  "description": "Znajdź powtarzające się słowa i frazy we wklejonym tekście. Porządkuj ciągi od jednego do pięciu słów według częstotliwości, filtruj wyniki i pobierz liczby oraz udziały jako CSV."
+}

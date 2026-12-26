@@ -1,0 +1,23 @@
+{
+  "input": "Text att analysera",
+  "placeholder": "Klistra in ett utkast eller skriv varje enkätsvar på en egen rad…",
+  "sample": "Snabb leverans och vänlig service.\nSnabb leverans, fin förpackning.\nVänlig service och snabb leverans.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "size": "Ord per fras",
+  "caseSensitive": "Skilj på stora och små bokstäver",
+  "results": "Frasfrekvenser",
+  "filter": "Filtrera fraser",
+  "phrase": "Fras",
+  "count": "Antal",
+  "share": "Andel (%)",
+  "total": "Totalt antal förekomster",
+  "matches": "Matchande fraser",
+  "download": "Ladda ner CSV",
+  "empty": "Klistra in text eller ladda exemplet för att se upprepade fraser.",
+  "short": "Inga fraser med denna längd. Prova färre ord per fras.",
+  "none": "Inga matchande fraser. Prova ett annat filter.",
+  "limit": "Använd högst 50 000 tecken. Dela upp längre dokument i avsnitt.",
+  "preview": "Visar de första 50 träffarna. CSV-filen innehåller alla träffar.",
+  "unsupported": "Uppdatera webbläsaren för att använda ordsegmentering."
+}

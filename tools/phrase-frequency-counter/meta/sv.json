@@ -1,0 +1,4 @@
+{
+  "name": "Räkna frasfrekvens",
+  "description": "Hitta upprepade ord och fraser i text. Rangordna sekvenser på ett till fem ord efter frekvens, filtrera resultaten och ladda ner antal och procent som CSV."
+}

@@ -1,0 +1,23 @@
+{
+  "input": "Tekst do analizy",
+  "placeholder": "Wklej tekst lub umieść każdą odpowiedź ankiety w osobnym wierszu…",
+  "sample": "Szybka dostawa i miła obsługa.\nSzybka dostawa, świetne opakowanie.\nMiła obsługa i szybka dostawa.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "size": "Słów we frazie",
+  "caseSensitive": "Uwzględniaj wielkość liter",
+  "results": "Częstotliwość fraz",
+  "filter": "Filtruj frazy",
+  "phrase": "Fraza",
+  "count": "Liczba",
+  "share": "Udział (%)",
+  "total": "Łączna liczba wystąpień",
+  "matches": "Pasujące frazy",
+  "download": "Pobierz CSV",
+  "empty": "Wklej tekst lub wczytaj przykład, aby zobaczyć powtarzające się frazy.",
+  "short": "Brak fraz tej długości. Spróbuj mniejszej liczby słów.",
+  "none": "Brak pasujących fraz. Wypróbuj inny filtr.",
+  "limit": "Użyj maksymalnie 50 000 znaków. Dłuższe dokumenty podziel na części.",
+  "preview": "Wyświetlono pierwsze 50 wyników. CSV zawiera wszystkie wyniki.",
+  "unsupported": "Zaktualizuj przeglądarkę, aby korzystać z segmentacji słów."
+}

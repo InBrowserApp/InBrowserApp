@@ -1,0 +1,23 @@
+{
+  "input": "Teks untuk dianalisis",
+  "placeholder": "Tampal draf atau letakkan setiap jawapan tinjauan pada baris berasingan…",
+  "sample": "Penghantaran cepat dan layanan mesra.\nPenghantaran cepat, bungkusan kemas.\nLayanan mesra dan penghantaran cepat.",
+  "example": "Muat contoh",
+  "clear": "Kosongkan",
+  "size": "Perkataan setiap frasa",
+  "caseSensitive": "Bezakan huruf besar dan kecil",
+  "results": "Kekerapan frasa",
+  "filter": "Tapis frasa",
+  "phrase": "Frasa",
+  "count": "Bilangan",
+  "share": "Peratus (%)",
+  "total": "Jumlah kemunculan",
+  "matches": "Frasa yang sepadan",
+  "download": "Muat turun CSV",
+  "empty": "Tampal teks atau muat contoh untuk melihat frasa berulang.",
+  "short": "Tiada frasa sepanjang ini. Cuba kurangkan bilangan perkataan.",
+  "none": "Tiada frasa sepadan. Cuba penapis lain.",
+  "limit": "Gunakan sehingga 50,000 aksara. Bahagikan dokumen yang lebih panjang.",
+  "preview": "Memaparkan 50 padanan pertama. CSV mengandungi semua padanan.",
+  "unsupported": "Kemas kini pelayar untuk menggunakan pembahagian perkataan."
+}

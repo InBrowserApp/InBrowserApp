@@ -1,0 +1,23 @@
+{
+  "input": "Testo da analizzare",
+  "placeholder": "Incolla una bozza o inserisci ogni risposta del sondaggio su una riga…",
+  "sample": "Consegna rapida e servizio cordiale.\nConsegna rapida, ottimo imballaggio.\nServizio cordiale e consegna rapida.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "size": "Parole per frase",
+  "caseSensitive": "Distingui maiuscole",
+  "results": "Frequenza delle frasi",
+  "filter": "Filtra frasi",
+  "phrase": "Frase",
+  "count": "Conteggio",
+  "share": "Percentuale (%)",
+  "total": "Occorrenze totali",
+  "matches": "Frasi corrispondenti",
+  "download": "Scarica CSV",
+  "empty": "Incolla il testo o carica l’esempio per vedere le frasi ripetute.",
+  "short": "Nessuna frase di questa lunghezza. Prova con meno parole per frase.",
+  "none": "Nessuna frase corrispondente. Prova un altro filtro.",
+  "limit": "Usa fino a 50.000 caratteri. Dividi i documenti più lunghi in sezioni.",
+  "preview": "Sono mostrate le prime 50 corrispondenze. Il CSV le include tutte.",
+  "unsupported": "Aggiorna il browser per usare la segmentazione delle parole."
+}

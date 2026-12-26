@@ -1,0 +1,23 @@
+{
+  "input": "Tekst som skal analyseres",
+  "placeholder": "Lim inn et utkast eller skriv hvert spørreskjema­svar på en egen linje…",
+  "sample": "Rask levering og vennlig service.\nRask levering, fin emballasje.\nVennlig service og rask levering.",
+  "example": "Last eksempel",
+  "clear": "Tøm",
+  "size": "Ord per frase",
+  "caseSensitive": "Skill mellom store og små bokstaver",
+  "results": "Frasefrekvenser",
+  "filter": "Filtrer fraser",
+  "phrase": "Frase",
+  "count": "Antall",
+  "share": "Andel (%)",
+  "total": "Totalt antall forekomster",
+  "matches": "Treffende fraser",
+  "download": "Last ned CSV",
+  "empty": "Lim inn tekst eller last eksempelet for å se gjentatte fraser.",
+  "short": "Ingen fraser med denne lengden. Prøv færre ord per frase.",
+  "none": "Ingen treffende fraser. Prøv et annet filter.",
+  "limit": "Bruk høyst 50 000 tegn. Del lengre dokumenter i deler.",
+  "preview": "Viser de første 50 treffene. CSV-filen inneholder alle treff.",
+  "unsupported": "Oppdater nettleseren for å bruke ordsegmentering."
+}

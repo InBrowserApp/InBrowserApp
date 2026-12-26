@@ -4733,6 +4733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "text",
+    name: "Công cụ đếm tần suất cụm từ",
+    slug: "phrase-frequency-counter",
+  },
+  {
     category: "music",
     name: "Tìm hợp âm piano",
     slug: "piano-chord-finder",

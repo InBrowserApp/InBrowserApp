@@ -4733,6 +4733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "text",
+    name: "เครื่องนับความถี่วลี",
+    slug: "phrase-frequency-counter",
+  },
+  {
     category: "music",
     name: "ค้นหาคอร์ดเปียโน",
     slug: "piano-chord-finder",
