@@ -48817,6 +48817,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "email-to-csv-converter",
+    category: "document",
+    icon: "mails",
+    tags: [
+      "eml to csv",
+      "msg to csv",
+      "emlx",
+      "outlook",
+      "email to excel",
+      "email headers",
+      "batch",
+      "spreadsheet",
+      "attachments",
+    ],
+    locales: {
+      ar: {
+        name: "محول البريد الإلكتروني إلى CSV",
+        description:
+          "حوّل ملفات EML وEMLX من Apple Mail وMSG من Outlook إلى ملف CSV واحد. عاين المرسلين والمستلمين والتواريخ والمواضيع وأسماء المرفقات محليًا قبل التنزيل.",
+      },
+      de: {
+        name: "E-Mails in CSV umwandeln",
+        description:
+          "Wandle EML-, EMLX- und MSG-Dateien in eine CSV-Datei um. Prüfe Absender, Empfänger, Datum, Betreff und Namen der Anhänge vor dem Download lokal im Browser.",
+      },
+      en: {
+        name: "Email to CSV Converter",
+        description:
+          "Convert EML, Apple Mail EMLX and Outlook MSG files to one CSV. Preview senders, recipients, dates, subjects and attachment names locally before downloading.",
+      },
+      es: {
+        name: "Conversor de correo a CSV",
+        description:
+          "Convierte archivos EML, EMLX de Apple Mail y MSG de Outlook en un CSV. Previsualiza remitentes, destinatarios, fechas, asuntos y nombres de adjuntos localmente antes de descargar.",
+      },
+      fr: {
+        name: "Convertisseur d’e-mails en CSV",
+        description:
+          "Regroupez vos fichiers EML, EMLX d’Apple Mail et MSG d’Outlook en un seul CSV. Vérifiez localement les expéditeurs, destinataires, dates, objets et noms des pièces jointes.",
+      },
+      he: {
+        name: "ממיר דוא״ל ל-CSV",
+        description:
+          "המרת קובצי EML, קובצי EMLX של Apple Mail וקובצי MSG של Outlook לקובץ CSV אחד. אפשר לצפות בשולחים, בנמענים, בתאריכים, בנושאים ובשמות הקבצים המצורפים באופן מקומי לפני ההורדה.",
+      },
+      hi: {
+        name: "ईमेल से CSV कन्वर्टर",
+        description:
+          "EML, Apple Mail EMLX और Outlook MSG फ़ाइलों को एक CSV में बदलें। डाउनलोड से पहले प्रेषक, प्राप्तकर्ता और अटैचमेंट के नाम डिवाइस पर देखें।",
+      },
+      id: {
+        name: "Konverter Email ke CSV",
+        description:
+          "Ubah file EML, Apple Mail EMLX, dan Outlook MSG menjadi satu CSV. Pratinjau pengirim, penerima, subjek, dan nama lampiran di perangkat.",
+      },
+      it: {
+        name: "Convertitore email in CSV",
+        description:
+          "Converti file EML, EMLX di Apple Mail e MSG di Outlook in un unico CSV. Visualizza localmente mittenti, destinatari, date, oggetti e nomi degli allegati prima del download.",
+      },
+      ja: {
+        name: "メールをCSVに変換",
+        description:
+          "EML、Apple MailのEMLX、OutlookのMSGを1つのCSVに変換。差出人や宛先、件名、添付ファイル名を端末内で確認できます。",
+      },
+      ko: {
+        name: "이메일 CSV 변환기",
+        description:
+          "EML, Apple Mail EMLX, Outlook MSG 파일을 하나의 CSV로 변환하고 발신자, 수신자, 제목과 첨부 파일명을 기기에서 미리 확인하세요.",
+      },
+      ms: {
+        name: "Penukar E-mel kepada CSV",
+        description:
+          "Tukarkan fail EML, Apple Mail EMLX dan Outlook MSG kepada satu CSV. Pratonton pengirim, penerima, subjek dan nama lampiran pada peranti.",
+      },
+      nl: {
+        name: "E-mail naar CSV",
+        description:
+          "Converteer EML-, Apple Mail EMLX- en Outlook MSG-bestanden naar één CSV. Bekijk afzenders, ontvangers, datums, onderwerpen en namen van bijlagen lokaal voordat je downloadt.",
+      },
+      no: {
+        name: "E-post til CSV",
+        description:
+          "Konverter EML-, Apple Mail EMLX- og Outlook MSG-filer til én CSV. Forhåndsvis avsendere, mottakere, datoer, emner og vedleggsnavn lokalt før nedlasting.",
+      },
+      pl: {
+        name: "Konwerter wiadomości e-mail do CSV",
+        description:
+          "Przekształć pliki EML, Apple Mail EMLX i Outlook MSG w jeden plik CSV. Przed pobraniem lokalnie sprawdź nadawców, odbiorców, daty, tematy i nazwy załączników.",
+      },
+      pt: {
+        name: "Conversor de email para CSV",
+        description:
+          "Converta arquivos EML, EMLX do Apple Mail e MSG do Outlook em um CSV. Confira remetentes, destinatários, datas, assuntos e nomes de anexos localmente antes de baixar.",
+      },
+      ru: {
+        name: "Конвертер писем в CSV",
+        description:
+          "Преобразуйте файлы EML, EMLX из Apple Mail и MSG из Outlook в один CSV. Перед скачиванием просмотрите отправителей, получателей, даты, темы и имена вложений на своём устройстве.",
+      },
+      sv: {
+        name: "E-post till CSV",
+        description:
+          "Konvertera EML-, Apple Mail EMLX- och Outlook MSG-filer till en CSV. Förhandsgranska avsändare, mottagare, datum, ämnen och bilagors namn lokalt före nedladdning.",
+      },
+      th: {
+        name: "แปลงอีเมลเป็น CSV",
+        description:
+          "แปลงไฟล์ EML, Apple Mail EMLX และ Outlook MSG เป็น CSV เดียว พร้อมดูผู้ส่ง ผู้รับ หัวเรื่อง และชื่อไฟล์แนบบนอุปกรณ์",
+      },
+      tr: {
+        name: "E-postayı CSV’ye Dönüştür",
+        description:
+          "EML, Apple Mail EMLX ve Outlook MSG dosyalarını tek bir CSV’ye dönüştürün. Gönderenleri, alıcıları, konuları ve ek adlarını cihazınızda önizleyin.",
+      },
+      vi: {
+        name: "Chuyển email sang CSV",
+        description:
+          "Chuyển tệp EML, Apple Mail EMLX và Outlook MSG thành một CSV. Xem trước người gửi, người nhận, chủ đề và tên tệp đính kèm trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "邮件转 CSV",
+        description:
+          "将 EML、Apple 邮件的 EMLX 和 Outlook 的 MSG 文件批量转成一份 CSV 表格。在本地预览发件人、收件人、日期、主题及附件名称，再下载到电脑或手机。",
+      },
+      "zh-TW": {
+        name: "電子郵件轉 CSV",
+        description:
+          "將 EML、Apple Mail EMLX 和 Outlook MSG 轉成單一 CSV，在裝置上預覽寄件者、收件者、主旨與附件名稱。",
+      },
+    },
+  },
+  {
     slug: "email-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],

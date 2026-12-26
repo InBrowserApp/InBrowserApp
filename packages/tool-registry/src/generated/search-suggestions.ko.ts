@@ -1874,6 +1874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "이메일 CSV 변환기",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "이메일 PDF 변환기",
     slug: "email-to-pdf-converter",
   },

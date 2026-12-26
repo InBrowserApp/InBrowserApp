@@ -1874,6 +1874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "電子郵件轉 CSV",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "電子郵件轉 PDF 轉換器",
     slug: "email-to-pdf-converter",
   },

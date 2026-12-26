@@ -1874,6 +1874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "แปลงอีเมลเป็น CSV",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "โปรแกรมแปลงอีเมลเป็น PDF",
     slug: "email-to-pdf-converter",
   },

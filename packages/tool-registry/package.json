@@ -381,6 +381,7 @@
     "@tool/email-extractor": "workspace:*",
     "@tool/email-header-analyzer": "workspace:*",
     "@tool/email-signature-generator": "workspace:*",
+    "@tool/email-to-csv-converter": "workspace:*",
     "@tool/email-to-pdf-converter": "workspace:*",
     "@tool/email-validator": "workspace:*",
     "@tool/email-viewer": "workspace:*",

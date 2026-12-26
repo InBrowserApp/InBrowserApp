@@ -1874,6 +1874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Chuyển email sang CSV",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "Trình chuyển đổi email sang PDF",
     slug: "email-to-pdf-converter",
   },
