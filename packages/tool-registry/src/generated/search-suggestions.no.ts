@@ -4573,6 +4573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "posterize-image",
   },
   {
+    category: "science",
+    name: "Beregn effektfaktor",
+    slug: "power-factor-calculator",
+  },
+  {
     category: "document",
     name: "Konverterer fra PPT og DPS til PDF",
     slug: "ppt-to-pdf-converter",

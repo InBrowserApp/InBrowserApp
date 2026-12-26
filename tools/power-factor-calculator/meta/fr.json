@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de facteur de puissance",
+  "description": "Calculez le facteur de puissance à partir des kW et kVA ou saisissez sa valeur. Estimez la puissance réactive, la compensation en kvar et les kVA après correction."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Power Factor Calculator",
+  "description": "Calculate power factor from kW and kVA, or enter a known power factor. Estimate reactive power, correction in kvar and the new kVA at your target."
+}

@@ -1,0 +1,19 @@
+{
+  "load": "Carga de corriente alterna",
+  "known": "Valor conocido",
+  "active": "Potencia activa",
+  "apparent": "Potencia aparente",
+  "factor": "Factor de potencia",
+  "target": "Factor de potencia objetivo (opcional)",
+  "hint": "Introduce factores de potencia mayores que 0 y hasta 1. Usa 0,95 para el 95%.",
+  "powerError": "Introduce una potencia mayor que cero.",
+  "order": "La potencia aparente no puede ser menor que la potencia activa.",
+  "factorError": "Introduce un número mayor que 0 y como máximo 1.",
+  "reactive": "Potencia reactiva",
+  "correction": "Compensación necesaria",
+  "after": "Potencia aparente tras la corrección",
+  "met": "El objetivo ya se ha alcanzado. No hace falta corrección.",
+  "note": "Las estimaciones de potencia reactiva y compensación suponen una alimentación sinusoidal y una carga inductiva sin armónicos significativos.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo"
+}

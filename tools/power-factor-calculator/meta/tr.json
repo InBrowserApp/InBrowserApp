@@ -1,0 +1,4 @@
+{
+  "name": "Güç Faktörü Hesaplama",
+  "description": "kW ve kVA değerlerinden güç faktörünü hesaplayın veya bilinen değeri girin. Reaktif gücü, kvar cinsinden kompanzasyonu ve hedefteki yeni kVA değerini tahmin edin."
+}

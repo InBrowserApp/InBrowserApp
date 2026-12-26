@@ -1,0 +1,19 @@
+{
+  "load": "Wechselstromlast",
+  "known": "Bekannte Größe",
+  "active": "Wirkleistung",
+  "apparent": "Scheinleistung",
+  "factor": "Leistungsfaktor",
+  "target": "Zielwert des Leistungsfaktors (optional)",
+  "hint": "Gib einen Wert größer als 0 und höchstens 1 ein. Für 95 % verwende 0,95.",
+  "powerError": "Gib eine Leistung größer als null ein.",
+  "order": "Die Scheinleistung darf nicht kleiner sein als die Wirkleistung.",
+  "factorError": "Gib eine Zahl größer als 0 und höchstens 1 ein.",
+  "reactive": "Blindleistung",
+  "correction": "Benötigte Kompensationsleistung",
+  "after": "Scheinleistung nach Kompensation",
+  "met": "Ziel bereits erreicht. Keine Kompensation nötig.",
+  "note": "Die Schätzung von Blindleistung und Kompensation setzt eine induktive Last und sinusförmige Größen ohne nennenswerte Oberschwingungen voraus.",
+  "clear": "Leeren",
+  "example": "Beispiel laden"
+}

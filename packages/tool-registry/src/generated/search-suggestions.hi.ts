@@ -4573,6 +4573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "posterize-image",
   },
   {
+    category: "science",
+    name: "शक्ति गुणांक कैलकुलेटर",
+    slug: "power-factor-calculator",
+  },
+  {
     category: "document",
     name: "PPT और DPS से PDF कन्वर्टर",
     slug: "ppt-to-pdf-converter",

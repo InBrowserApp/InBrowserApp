@@ -4573,6 +4573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "posterize-image",
   },
   {
+    category: "science",
+    name: "Калькулятор коэффициента мощности",
+    slug: "power-factor-calculator",
+  },
+  {
     category: "document",
     name: "Конвертер PPT и DPS в PDF",
     slug: "ppt-to-pdf-converter",

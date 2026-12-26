@@ -1,0 +1,19 @@
+{
+  "load": "Carga em corrente alternada",
+  "known": "Valor conhecido",
+  "active": "Potência ativa",
+  "apparent": "Potência aparente",
+  "factor": "Fator de potência",
+  "target": "Fator de potência desejado (opcional)",
+  "hint": "Informe fatores de potência maiores que 0 e até 1. Use 0,95 para 95%.",
+  "powerError": "Informe uma potência maior que zero.",
+  "order": "A potência aparente não pode ser menor que a potência ativa.",
+  "factorError": "Informe um número maior que 0 e no máximo 1.",
+  "reactive": "Potência reativa",
+  "correction": "Compensação necessária",
+  "after": "Potência aparente após correção",
+  "met": "Meta já atingida. Nenhuma correção é necessária.",
+  "note": "As estimativas de potência reativa e compensação pressupõem alimentação senoidal e carga indutiva sem harmônicas significativas.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo"
+}

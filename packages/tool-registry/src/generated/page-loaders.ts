@@ -1144,6 +1144,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pool-volume-calculator": () => import("@tool/pool-volume-calculator/page"),
   "port-number-lookup": () => import("@tool/port-number-lookup/page"),
   "posterize-image": () => import("@tool/posterize-image/page"),
+  "power-factor-calculator": () => import("@tool/power-factor-calculator/page"),
   "ppt-to-pdf-converter": () => import("@tool/ppt-to-pdf-converter/page"),
   "ppt-to-pptx-converter": () => import("@tool/ppt-to-pptx-converter/page"),
   "ppt-viewer": () => import("@tool/ppt-viewer/page"),

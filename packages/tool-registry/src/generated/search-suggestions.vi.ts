@@ -4573,6 +4573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "posterize-image",
   },
   {
+    category: "science",
+    name: "Công cụ tính hệ số công suất",
+    slug: "power-factor-calculator",
+  },
+  {
     category: "document",
     name: "Trình chuyển đổi PPT / DPS sang PDF",
     slug: "ppt-to-pdf-converter",

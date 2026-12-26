@@ -1,0 +1,19 @@
+{
+  "load": "Vekselstrømslast",
+  "known": "Kjent verdi",
+  "active": "Aktiv effekt",
+  "apparent": "Tilsynelatende effekt",
+  "factor": "Effektfaktor",
+  "target": "Ønsket effektfaktor (valgfritt)",
+  "hint": "Oppgi effektfaktorer over 0 og høyst 1. Bruk 0,95 for 95 %.",
+  "powerError": "Oppgi en effekt større enn null.",
+  "order": "Tilsynelatende effekt kan ikke være mindre enn aktiv effekt.",
+  "factorError": "Oppgi et tall større enn 0 og høyst 1.",
+  "reactive": "Reaktiv effekt",
+  "correction": "Nødvendig kompensering",
+  "after": "Tilsynelatende effekt etter kompensering",
+  "met": "Målet er allerede nådd. Ingen kompensering er nødvendig.",
+  "note": "Anslagene for reaktiv effekt og kompensering forutsetter sinusformet forsyning og en induktiv last uten betydelige harmoniske overtoner.",
+  "clear": "Tøm",
+  "example": "Last eksempel"
+}

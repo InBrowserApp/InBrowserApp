@@ -1,0 +1,19 @@
+{
+  "load": "Växelströmslast",
+  "known": "Känt värde",
+  "active": "Aktiv effekt",
+  "apparent": "Skenbar effekt",
+  "factor": "Effektfaktor",
+  "target": "Önskad effektfaktor (valfritt)",
+  "hint": "Ange effektfaktorer över 0 och högst 1. Använd 0,95 för 95 %.",
+  "powerError": "Ange en effekt större än noll.",
+  "order": "Skenbar effekt kan inte vara mindre än aktiv effekt.",
+  "factorError": "Ange ett tal större än 0 och högst 1.",
+  "reactive": "Reaktiv effekt",
+  "correction": "Nödvändig kompensering",
+  "after": "Skenbar effekt efter kompensering",
+  "met": "Målet är redan uppnått. Ingen kompensering behövs.",
+  "note": "Uppskattningarna av reaktiv effekt och kompensering förutsätter sinusformad matning och en induktiv last utan betydande övertoner.",
+  "clear": "Rensa",
+  "example": "Ladda exempel"
+}

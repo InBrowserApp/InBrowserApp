@@ -4573,6 +4573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "posterize-image",
   },
   {
+    category: "science",
+    name: "力率計算機",
+    slug: "power-factor-calculator",
+  },
+  {
     category: "document",
     name: "PPT・DPSからPDFへの変換ツール",
     slug: "ppt-to-pdf-converter",

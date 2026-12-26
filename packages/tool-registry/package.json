@@ -921,6 +921,7 @@
     "@tool/pool-volume-calculator": "workspace:*",
     "@tool/port-number-lookup": "workspace:*",
     "@tool/posterize-image": "workspace:*",
+    "@tool/power-factor-calculator": "workspace:*",
     "@tool/ppt-to-pdf-converter": "workspace:*",
     "@tool/ppt-to-pptx-converter": "workspace:*",
     "@tool/ppt-viewer": "workspace:*",

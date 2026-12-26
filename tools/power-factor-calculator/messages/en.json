@@ -1,0 +1,19 @@
+{
+  "load": "AC load",
+  "known": "Known value",
+  "active": "Active power",
+  "apparent": "Apparent power",
+  "factor": "Power factor",
+  "target": "Target power factor (optional)",
+  "hint": "Enter power factors from 0 to 1, excluding 0. Use 0.95 for 95%.",
+  "powerError": "Enter a power greater than zero.",
+  "order": "Apparent power cannot be less than active power.",
+  "factorError": "Enter a number greater than 0 and at most 1.",
+  "reactive": "Reactive power",
+  "correction": "Required compensation",
+  "after": "Apparent power after correction",
+  "met": "Target already met. No correction is needed.",
+  "note": "Reactive power and correction estimates assume a sinusoidal supply and a lagging load without significant harmonics.",
+  "clear": "Clear",
+  "example": "Load example"
+}

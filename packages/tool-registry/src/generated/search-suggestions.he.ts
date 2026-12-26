@@ -4573,6 +4573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "posterize-image",
   },
   {
+    category: "science",
+    name: "מחשבון מקדם הספק",
+    slug: "power-factor-calculator",
+  },
+  {
     category: "document",
     name: "ממיר PPT / DPS ל-PDF",
     slug: "ppt-to-pdf-converter",

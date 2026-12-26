@@ -84090,6 +84090,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "power-factor-calculator",
+    language: "ar",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "de",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "en",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "es",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "fr",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "he",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "hi",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "id",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "it",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "ja",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "ko",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "ms",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "nl",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "no",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "pl",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "pt",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "ru",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "sv",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "th",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "tr",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "vi",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "power-factor-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "ppt-to-pdf-converter",
     language: "ar",
   },

@@ -1,0 +1,19 @@
+{
+  "load": "AC yük",
+  "known": "Bilinen değer",
+  "active": "Aktif güç",
+  "apparent": "Görünür güç",
+  "factor": "Güç faktörü",
+  "target": "Hedef güç faktörü (isteğe bağlı)",
+  "hint": "0'dan büyük ve en fazla 1 olan bir güç faktörü girin. %95 için 0,95 kullanın.",
+  "powerError": "Sıfırdan büyük bir güç girin.",
+  "order": "Görünür güç aktif güçten küçük olamaz.",
+  "factorError": "0'dan büyük ve en fazla 1 olan bir sayı girin.",
+  "reactive": "Reaktif güç",
+  "correction": "Gerekli kompanzasyon",
+  "after": "Kompanzasyon sonrası görünür güç",
+  "met": "Hedefe zaten ulaşılmış. Kompanzasyon gerekmiyor.",
+  "note": "Reaktif güç ve kompanzasyon tahminleri sinüzoidal besleme ve önemli harmonikler içermeyen endüktif yük varsayar.",
+  "clear": "Temizle",
+  "example": "Örneği yükle"
+}

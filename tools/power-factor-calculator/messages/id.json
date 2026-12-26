@@ -1,0 +1,19 @@
+{
+  "load": "Beban arus bolak-balik",
+  "known": "Nilai yang diketahui",
+  "active": "Daya aktif",
+  "apparent": "Daya semu",
+  "factor": "Faktor daya",
+  "target": "Target faktor daya (opsional)",
+  "hint": "Masukkan faktor daya lebih dari 0 hingga 1. Untuk 95%, masukkan 0,95.",
+  "powerError": "Masukkan daya lebih besar dari nol.",
+  "order": "Daya semu tidak boleh lebih kecil daripada daya aktif.",
+  "factorError": "Masukkan angka lebih dari 0 dan paling besar 1.",
+  "reactive": "Daya reaktif",
+  "correction": "Kompensasi yang diperlukan",
+  "after": "Daya semu setelah kompensasi",
+  "met": "Target sudah tercapai. Kompensasi tidak diperlukan.",
+  "note": "Perkiraan daya reaktif dan kompensasi mengasumsikan suplai sinusoidal dan beban tertinggal tanpa harmonisa signifikan.",
+  "clear": "Hapus",
+  "example": "Muat contoh"
+}
