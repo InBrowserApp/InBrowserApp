@@ -4784,7 +4784,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
-    name: "पढ़ाई की योजना कैलकुलेटर",
+    name: "किताब पढ़ने का शेड्यूल कैलकुलेटर",
     slug: "reading-plan-calculator",
   },
   {
