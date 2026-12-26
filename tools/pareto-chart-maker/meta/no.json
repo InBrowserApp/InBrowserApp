@@ -1,0 +1,4 @@
+{
+  "name": "Lag paretodiagram",
+  "description": "Lim inn summene per kategori for å vise synkende søyler og en kurve for kumulativ prosent. Se hvilke kategorier som til sammen når 80 %, og last ned som PNG eller SVG."
+}

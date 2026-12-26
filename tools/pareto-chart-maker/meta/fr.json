@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de diagrammes de Pareto",
+  "description": "Collez les totaux par catégorie pour tracer les barres décroissantes et la courbe des pourcentages cumulés. Repérez le seuil de 80 % et exportez en PNG ou SVG."
+}

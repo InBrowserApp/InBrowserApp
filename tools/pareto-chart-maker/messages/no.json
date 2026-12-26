@@ -1,0 +1,22 @@
+{
+  "title": "Diagramtittel (valgfritt)",
+  "data": "Kategorier og verdier",
+  "hint": "Skriv én kategori per linje. Skill navn og verdi med kolon, eller lim inn to kolonner fra et regneark uten kolonneoverskrifter.",
+  "sampleTitle": "Årsaker til retur",
+  "sample": "Skadet vare: 35\nFeil størrelse: 45\nAnnet: 10\nForsinket levering: 10",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "chart": "Paretodiagram",
+  "total": "Totalt",
+  "category": "Kategori",
+  "value": "Verdi",
+  "cumulative": "Kumulativ %",
+  "threshold": "Antall kategorier for å nå 80 %",
+  "png": "Last ned PNG",
+  "svg": "Last ned SVG",
+  "empty": "Skriv inn en kategori og en verdi for å lage diagrammet.",
+  "invalid": "Sjekk linje {line}. Oppgi et navn og en verdi på null eller mer med opptil 12 sifre før komma og 4 etter. Utelat tusenskilletegn.",
+  "limit": "Maksimalt 12 rader, 30 tegn per kategori, 45 for tittelen og 5 000 for dataene.",
+  "zero": "Oppgi minst én verdi som er større enn null.",
+  "failed": "Kunne ikke laste ned diagrammet. Prøv igjen."
+}

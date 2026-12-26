@@ -1,0 +1,22 @@
+{
+  "title": "Tajuk carta (pilihan)",
+  "data": "Kategori dan nilai",
+  "hint": "Masukkan satu kategori setiap baris. Pisahkan nama dan nilai dengan tanda titik bertindih atau tampal dua lajur daripada hamparan tanpa pengepala.",
+  "sampleTitle": "Sebab pemulangan barang",
+  "sample": "Barang rosak: 35\nSaiz tidak sesuai: 45\nLain-lain: 10\nPenghantaran lewat: 10",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "chart": "Carta Pareto",
+  "total": "Jumlah",
+  "category": "Kategori",
+  "value": "Nilai",
+  "cumulative": "% kumulatif",
+  "threshold": "Bilangan kategori untuk mencapai 80%",
+  "png": "Muat turun PNG",
+  "svg": "Muat turun SVG",
+  "empty": "Masukkan kategori dan nilai untuk menghasilkan carta.",
+  "invalid": "Semak baris {line}. Masukkan nama dan nilai bukan negatif dengan maksimum 12 digit sebelum titik perpuluhan dan 4 digit selepasnya, tanpa pemisah ribu.",
+  "limit": "Maksimum 12 baris, 30 aksara bagi setiap kategori, 45 untuk tajuk dan 5,000 untuk data.",
+  "zero": "Masukkan sekurang-kurangnya satu nilai yang melebihi sifar.",
+  "failed": "Carta tidak dapat dimuat turun. Cuba lagi."
+}

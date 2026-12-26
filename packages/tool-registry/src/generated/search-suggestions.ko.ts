@@ -4113,6 +4113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "paint-calculator",
   },
   {
+    category: "diagram",
+    name: "파레토 차트 만들기",
+    slug: "pareto-chart-maker",
+  },
+  {
     category: "developer",
     name: "Parquet 뷰어",
     slug: "parquet-viewer",

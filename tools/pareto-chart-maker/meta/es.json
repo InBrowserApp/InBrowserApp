@@ -1,0 +1,4 @@
+{
+  "name": "Generador de diagramas de Pareto",
+  "description": "Pega los totales por categoría para crear barras en orden descendente y una línea de porcentaje acumulado. Identifica qué categorías suman el 80 % y descarga el gráfico en PNG o SVG."
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Título del gráfico (opcional)",
+  "data": "Categorías y valores",
+  "hint": "Escribe una categoría por línea. Separa el nombre del valor con dos puntos o pega dos columnas de una hoja de cálculo sin encabezados.",
+  "sampleTitle": "Motivos de devolución",
+  "sample": "Daños: 35\nTalla incorrecta: 45\nOtros: 10\nEntrega tardía: 10",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "chart": "Diagrama de Pareto",
+  "total": "Total",
+  "category": "Categoría",
+  "value": "Valor",
+  "cumulative": "% acumulado",
+  "threshold": "Categorías necesarias para llegar al 80 %",
+  "png": "Descargar PNG",
+  "svg": "Descargar SVG",
+  "empty": "Introduce una categoría y un valor para crear el diagrama.",
+  "invalid": "Revisa la línea {line}. Indica un nombre y un valor no negativo con hasta 12 cifras enteras y 4 decimales, sin separadores de miles.",
+  "limit": "Máximo de 12 filas, 30 caracteres por categoría, 45 para el título y 5000 para los datos.",
+  "zero": "Introduce al menos un valor mayor que cero.",
+  "failed": "No se pudo descargar el diagrama. Vuelve a intentarlo."
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Tytuł wykresu (opcjonalnie)",
+  "data": "Kategorie i wartości",
+  "hint": "Wpisz każdą kategorię w osobnym wierszu. Oddziel nazwę od wartości dwukropkiem lub wklej dwie kolumny z arkusza bez nagłówków.",
+  "sampleTitle": "Przyczyny zwrotów",
+  "sample": "Uszkodzenie: 35\nZły rozmiar: 45\nInne: 10\nOpóźniona dostawa: 10",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "chart": "Wykres Pareto",
+  "total": "Suma",
+  "category": "Kategoria",
+  "value": "Wartość",
+  "cumulative": "% skumulowany",
+  "threshold": "Liczba kategorii potrzebna do osiągnięcia 80%",
+  "png": "Pobierz PNG",
+  "svg": "Pobierz SVG",
+  "empty": "Podaj kategorię i wartość, aby utworzyć wykres.",
+  "invalid": "Sprawdź wiersz {line}. Podaj nazwę i nieujemną wartość z maksymalnie 12 cyframi przed przecinkiem i 4 po nim, bez separatorów tysięcy.",
+  "limit": "Maksymalnie 12 wierszy, 30 znaków na kategorię, 45 na tytuł i 5000 na dane.",
+  "zero": "Podaj co najmniej jedną wartość większą od zera.",
+  "failed": "Nie udało się pobrać wykresu. Spróbuj ponownie."
+}

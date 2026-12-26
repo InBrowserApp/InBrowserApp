@@ -1,0 +1,22 @@
+{
+  "title": "Diagrammtitel (optional)",
+  "data": "Kategorien und Werte",
+  "hint": "Gib pro Zeile eine Kategorie ein. Trenne Name und Wert mit einem Doppelpunkt oder füge zwei Tabellenspalten ohne Überschriften ein.",
+  "sampleTitle": "Rücksendegründe",
+  "sample": "Beschädigt: 35\nFalsche Größe: 45\nSonstiges: 10\nVerspätete Lieferung: 10",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "chart": "Pareto-Diagramm",
+  "total": "Summe",
+  "category": "Kategorie",
+  "value": "Wert",
+  "cumulative": "Kumuliert in %",
+  "threshold": "Benötigte Kategorien für 80 %",
+  "png": "PNG herunterladen",
+  "svg": "SVG herunterladen",
+  "empty": "Gib eine Kategorie und einen Wert ein, um das Diagramm zu erstellen.",
+  "invalid": "Prüfe Zeile {line}. Gib einen Namen und einen nicht negativen Wert mit bis zu 12 Vor- und 4 Nachkommastellen ohne Tausendertrennzeichen ein.",
+  "limit": "Maximal 12 Zeilen, 30 Zeichen pro Kategorie, 45 für den Titel und 5.000 für die Daten.",
+  "zero": "Mindestens ein Wert muss größer als null sein.",
+  "failed": "Das Diagramm konnte nicht heruntergeladen werden. Versuche es erneut."
+}

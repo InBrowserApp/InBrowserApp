@@ -106820,6 +106820,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pareto-chart-maker",
+    category: "diagram",
+    secondaryCategories: ["math", "spreadsheet"],
+    icon: "chart-bar",
+    tags: [
+      "Pareto chart maker",
+      "Pareto diagram",
+      "Pareto analysis",
+      "cumulative percentage",
+      "80/20 rule",
+      "quality control",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء مخطط باريتو",
+        description:
+          "الصق مجموع كل فئة لرسم أعمدة تنازلية ومنحنى النسبة المئوية التراكمية. حدّد الفئات التي تبلغ معًا 80% ونزّل المخطط بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Pareto-Diagramm erstellen",
+        description:
+          "Füge die Summen je Kategorie ein. Sieh an absteigenden Säulen und der kumulierten Prozentkurve, welche Kategorien 80 % erreichen. Download als PNG oder SVG.",
+      },
+      en: {
+        name: "Pareto Chart Maker",
+        description:
+          "Paste category totals to plot descending bars and a cumulative percentage line. See which categories reach 80% and download the chart as PNG or SVG.",
+      },
+      es: {
+        name: "Generador de diagramas de Pareto",
+        description:
+          "Pega los totales por categoría para crear barras en orden descendente y una línea de porcentaje acumulado. Identifica qué categorías suman el 80 % y descarga el gráfico en PNG o SVG.",
+      },
+      fr: {
+        name: "Générateur de diagrammes de Pareto",
+        description:
+          "Collez les totaux par catégorie pour tracer les barres décroissantes et la courbe des pourcentages cumulés. Repérez le seuil de 80 % et exportez en PNG ou SVG.",
+      },
+      he: {
+        name: "יצירת תרשים פארטו",
+        description:
+          "הדביקו סכומים לפי קטגוריה כדי להציג עמודות בסדר יורד וקו של אחוז מצטבר. בדקו אילו קטגוריות מגיעות יחד ל־80% והורידו את התרשים כקובץ PNG או SVG.",
+      },
+      hi: {
+        name: "परेटो चार्ट मेकर",
+        description:
+          "हर श्रेणी का कुल मान पेस्ट करें और घटते क्रम में स्तंभों के साथ संचयी प्रतिशत की रेखा देखें। जानें कि किन श्रेणियों से 80% पूरा होता है और PNG या SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Diagram Pareto",
+        description:
+          "Tempel total tiap kategori untuk membuat diagram batang menurun dan garis persentase kumulatif. Lihat kategori yang mencakup 80% lalu unduh PNG atau SVG.",
+      },
+      it: {
+        name: "Generatore di diagrammi di Pareto",
+        description:
+          "Incolla i totali per categoria per tracciare barre decrescenti e la curva delle percentuali cumulate. Scopri quali categorie raggiungono l’80% e scarica il grafico in PNG o SVG.",
+      },
+      ja: {
+        name: "パレート図作成ツール",
+        description:
+          "項目別の合計を貼り付けると、値の大きい順に並ぶ棒グラフと累積比率の折れ線を作成します。どの項目までで全体の80%に達するかを確認し、PNGやSVGで保存できます。",
+      },
+      ko: {
+        name: "파레토 차트 만들기",
+        description:
+          "항목별 합계를 붙여넣어 내림차순 막대와 누적 백분율 선을 그리세요. 어떤 항목까지 더하면 전체의 80%에 도달하는지 확인하고 PNG 또는 SVG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Carta Pareto",
+        description:
+          "Tampal jumlah mengikut kategori untuk memaparkan bar menurun dan garis peratusan terkumpul. Kenal pasti kategori yang mencapai 80% dan muat turun PNG atau SVG.",
+      },
+      nl: {
+        name: "Paretodiagram maken",
+        description:
+          "Plak de totalen per categorie en bekijk de aflopende kolommen en de lijn met cumulatieve percentages. Zie welke categorieën samen 80% halen en download een PNG of SVG.",
+      },
+      no: {
+        name: "Lag paretodiagram",
+        description:
+          "Lim inn summene per kategori for å vise synkende søyler og en kurve for kumulativ prosent. Se hvilke kategorier som til sammen når 80 %, og last ned som PNG eller SVG.",
+      },
+      pl: {
+        name: "Generator wykresów Pareto",
+        description:
+          "Wklej sumy dla kategorii, aby uzyskać malejące słupki i linię skumulowanego udziału procentowego. Sprawdź, które kategorie dają łącznie 80%, i pobierz PNG lub SVG.",
+      },
+      pt: {
+        name: "Gerador de gráfico de Pareto",
+        description:
+          "Cole os totais por categoria para gerar barras em ordem decrescente e a linha de porcentagem acumulada. Veja quais categorias atingem 80% e baixe o gráfico em PNG ou SVG.",
+      },
+      ru: {
+        name: "Построение диаграммы Парето",
+        description:
+          "Вставьте суммы по категориям, чтобы построить столбцы по убыванию и кривую накопленного процента. Узнайте, какие категории дают 80%, и скачайте PNG или SVG.",
+      },
+      sv: {
+        name: "Skapa paretodiagram",
+        description:
+          "Klistra in summor per kategori och se fallande staplar och en kurva för kumulativ procent. Se vilka kategorier som tillsammans når 80 % och ladda ner som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนภูมิพาเรโต",
+        description:
+          "วางยอดรวมแต่ละหมวดหมู่เพื่อสร้างแผนภูมิแท่งเรียงจากมากไปน้อยพร้อมเส้นร้อยละสะสม ดูว่าหมวดใดรวมกันได้ถึง 80% แล้วดาวน์โหลด PNG หรือ SVG",
+      },
+      tr: {
+        name: "Pareto Grafiği Oluşturucu",
+        description:
+          "Kategori toplamlarını yapıştırıp azalan sütunları ve birikimli yüzde çizgisini görün. Hangi kategorilerin toplamda %80’e ulaştığını bulun ve grafiği PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ vẽ biểu đồ Pareto",
+        description:
+          "Dán tổng theo nhóm để vẽ các cột giảm dần và đường phần trăm tích lũy. Xem những nhóm nào cộng lại đạt 80% rồi tải biểu đồ PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "在线帕累托图生成器",
+        description:
+          "粘贴各类别的合计值，自动绘制按数值降序排列的柱形图和累计百分比折线。找出累计占比达到 80% 的主要类别，下载 PNG 或 SVG 格式的排列图。",
+      },
+      "zh-TW": {
+        name: "線上柏拉圖產生器",
+        description:
+          "貼上各類別的合計值，自動繪製由大到小排列的直條圖與累積百分比折線。找出累積占比達 80% 的主要類別，下載 PNG 或 SVG 格式的柏拉圖。",
+      },
+    },
+  },
+  {
     slug: "parquet-viewer",
     category: "developer",
     icon: "table-2",
