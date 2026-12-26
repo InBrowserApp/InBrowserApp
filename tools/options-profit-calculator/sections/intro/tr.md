@@ -1,6 +1,6 @@
 ## Vade sonunda opsiyon kârı nasıl hesaplanır?
 
-Alım (call) veya satım (put) opsiyonunu ve pozisyon açmak için onu satın aldığınızı veya sattığınızı seçin. Kullanım fiyatını, hisse başına primi ve vade sonunda olası hisse fiyatını aynı para biriminde girin. Sözleşme büyüklüğünü aracı kurumunuzdan kontrol edin. Standart bir ABD hisse opsiyonu genellikle 100 hisseyi kapsar, Bu hesaplayıcıyı yalnızca teslim edilecek hisse sayısı hem kullanım fiyatının hem de primin çarpanıyla eşleşiyorsa kullanın. Standart dışı düzeltilmiş sözleşmeler hesaplamaya dahil değildir.
+Alım (call) veya satım (put) opsiyonunu ve pozisyon açmak için onu satın aldığınızı veya sattığınızı seçin. Kullanım fiyatını, hisse başına primi ve vade sonunda olası hisse fiyatını aynı para biriminde girin. Sözleşme büyüklüğünü aracı kurumunuzdan kontrol edin. Standart bir ABD hisse opsiyonu genellikle 100 hisseyi kapsar. Bu hesaplayıcıyı yalnızca teslim edilecek hisse sayısı hem kullanım fiyatının hem de primin çarpanıyla eşleşiyorsa kullanın. Standart dışı düzeltilmiş sözleşmeler hesaplamaya dahil değildir.
 
 Örneğin kullanım fiyatı 100 ve hisse başına primi 4 olan bir alım opsiyonu alın. Sözleşme başına 100 hisse için **400** ödersiniz. Hisse vadeyi 110'dan kapatırsa opsiyonun değeri hisse başına 10 olur. Prim düşüldüğünde kârınız **600** olur. Fiyat 102 iken opsiyonun hâlâ değeri vardır, ancak **200** zarar edersiniz. Başa baş hisse fiyatı **104** olur.
 
