@@ -4859,6 +4859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Bewehrungsrechner",
+    slug: "rebar-calculator",
+  },
+  {
+    category: "math",
     name: "Rezept umrechnen",
     slug: "recipe-scaler",
   },

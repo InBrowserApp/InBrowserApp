@@ -4859,6 +4859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "鋼筋計算器",
+    slug: "rebar-calculator",
+  },
+  {
+    category: "math",
     name: "食譜份量換算器",
     slug: "recipe-scaler",
   },

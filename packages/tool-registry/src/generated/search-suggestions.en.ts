@@ -4859,6 +4859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Rebar Calculator",
+    slug: "rebar-calculator",
+  },
+  {
+    category: "math",
     name: "Recipe Scaler",
     slug: "recipe-scaler",
   },

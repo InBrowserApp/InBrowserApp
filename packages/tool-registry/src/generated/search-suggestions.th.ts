@@ -4859,6 +4859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณเหล็กเสริม",
+    slug: "rebar-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณปรับสูตรอาหาร",
     slug: "recipe-scaler",
   },

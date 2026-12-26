@@ -4859,6 +4859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calcolatore armature",
+    slug: "rebar-calculator",
+  },
+  {
+    category: "math",
     name: "Calcolatore delle dosi per ricette",
     slug: "recipe-scaler",
   },

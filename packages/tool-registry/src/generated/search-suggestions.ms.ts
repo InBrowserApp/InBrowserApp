@@ -4859,6 +4859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Besi Tetulang",
+    slug: "rebar-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Sukatan Resipi",
     slug: "recipe-scaler",
   },

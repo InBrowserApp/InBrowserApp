@@ -4859,6 +4859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة حديد التسليح",
+    slug: "rebar-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة مقادير الوصفات",
     slug: "recipe-scaler",
   },

@@ -4859,6 +4859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор арматуры",
+    slug: "rebar-calculator",
+  },
+  {
+    category: "math",
     name: "Пересчёт ингредиентов по порциям",
     slug: "recipe-scaler",
   },

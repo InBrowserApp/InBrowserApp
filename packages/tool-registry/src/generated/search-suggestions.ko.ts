@@ -4859,6 +4859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "철근 계산기",
+    slug: "rebar-calculator",
+  },
+  {
+    category: "math",
     name: "레시피 분량 계산기",
     slug: "recipe-scaler",
   },

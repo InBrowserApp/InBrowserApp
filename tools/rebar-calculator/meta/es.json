@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de armadura",
+  "description": "Calcula la armadura de una losa rectangular de hormigón: número de barras, longitudes de corte y separación real en cada dirección, y longitud total de una malla."
+}

@@ -126245,6 +126245,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "rebar-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "grid-3x3",
+    tags: [
+      "rebar calculator",
+      "reinforcement grid",
+      "concrete slab",
+      "rebar spacing",
+      "bar count",
+      "reinforcing steel",
+      "cut lengths",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة حديد التسليح",
+        description:
+          "قدّر حديد التسليح لبلاطة خرسانية مستطيلة، بما في ذلك عدد القضبان وأطوال القص والتباعد الفعلي في كل اتجاه والطول الإجمالي لشبكة واحدة.",
+      },
+      de: {
+        name: "Bewehrungsrechner",
+        description:
+          "Bewehrung für eine rechteckige Betonplatte schätzen: Anzahl, Schnittlängen und tatsächliche Abstände in beiden Richtungen sowie Gesamtlänge für eine Bewehrungslage.",
+      },
+      en: {
+        name: "Rebar Calculator",
+        description:
+          "Estimate rebar for a rectangular concrete slab. Get the bar count, cut lengths and actual spacing in each direction, plus total length for one grid.",
+      },
+      es: {
+        name: "Calculadora de armadura",
+        description:
+          "Calcula la armadura de una losa rectangular de hormigón: número de barras, longitudes de corte y separación real en cada dirección, y longitud total de una malla.",
+      },
+      fr: {
+        name: "Calculateur d’armatures",
+        description:
+          "Estimez les armatures d’une dalle rectangulaire en béton : nombre de barres, longueurs de coupe, entraxes réels et longueur totale pour un treillis.",
+      },
+      he: {
+        name: "מחשבון ברזל זיון",
+        description:
+          "אומדן ברזל זיון לתקרת בטון מלבנית: מספר המוטות, אורכי החיתוך והמרווח בפועל בכל כיוון, והאורך הכולל לרשת אחת.",
+      },
+      hi: {
+        name: "सरिया कैलकुलेटर",
+        description:
+          "आयताकार कंक्रीट स्लैब के लिए सरिए की संख्या, कटाई की लंबाई, दोनों दिशाओं में वास्तविक दूरी और एक जाल की कुल लंबाई का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator Besi Beton",
+        description:
+          "Perkirakan besi beton untuk pelat persegi panjang: jumlah batang, panjang potong, jarak aktual tiap arah, dan panjang total satu lapis.",
+      },
+      it: {
+        name: "Calcolatore armature",
+        description:
+          "Stima l’armatura di una soletta rettangolare in calcestruzzo: numero di barre, lunghezze di taglio e interassi effettivi nelle due direzioni, più la lunghezza totale di una maglia.",
+      },
+      ja: {
+        name: "鉄筋計算機",
+        description:
+          "長方形のコンクリートスラブに必要な鉄筋を概算。各方向の本数、切断長さ、実際の中心間隔と、一層分の総延長を求めます。",
+      },
+      ko: {
+        name: "철근 계산기",
+        description:
+          "직사각형 콘크리트 슬래브의 철근을 추정합니다. 각 방향의 철근 수, 절단 길이와 실제 간격, 한 겹의 총길이를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Besi Tetulang",
+        description:
+          "Anggarkan besi tetulang bagi papak segi empat tepat, termasuk bilangan, panjang potongan, jarak sebenar dan jumlah panjang satu lapisan.",
+      },
+      nl: {
+        name: "Wapeningscalculator",
+        description:
+          "Bereken de wapening voor een rechthoekige betonplaat: aantal staven, kniplengtes en werkelijke hartafstanden in beide richtingen, plus de totale lengte voor één net.",
+      },
+      no: {
+        name: "Armeringskalkulator",
+        description:
+          "Beregn armering til en rektangulær betongplate: antall stenger, kappelengder og faktisk senteravstand i hver retning samt total lengde for ett nett.",
+      },
+      pl: {
+        name: "Kalkulator zbrojenia",
+        description:
+          "Oszacuj zbrojenie prostokątnej płyty betonowej: liczbę prętów, długości cięcia i rzeczywisty rozstaw w obu kierunkach oraz łączną długość jednej siatki.",
+      },
+      pt: {
+        name: "Calculadora de armadura",
+        description:
+          "Estime a armadura de uma laje retangular de concreto: quantidade de barras, comprimentos de corte e espaçamentos reais em cada direção, além do comprimento total de uma malha.",
+      },
+      ru: {
+        name: "Калькулятор арматуры",
+        description:
+          "Рассчитайте арматуру для прямоугольной бетонной плиты: количество стержней, длины резки, фактический шаг в каждом направлении и общую длину одной сетки.",
+      },
+      sv: {
+        name: "Armeringskalkylator",
+        description:
+          "Beräkna armering för en rektangulär betongplatta: antal stänger, kaplängder och faktiskt centrumavstånd i varje riktning samt total längd för ett nät.",
+      },
+      th: {
+        name: "เครื่องคำนวณเหล็กเสริม",
+        description:
+          "ประมาณเหล็กเสริมสำหรับพื้นคอนกรีตสี่เหลี่ยมผืนผ้า ทั้งจำนวน ความยาวตัด ระยะจริงแต่ละทิศทาง และความยาวรวมของตะแกรงหนึ่งชั้น",
+      },
+      tr: {
+        name: "Donatı Hesaplayıcı",
+        description:
+          "Dikdörtgen bir beton döşeme için donatı adedini, kesim boylarını, her yöndeki gerçek aralığı ve bir ağın toplam uzunluğunu hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính cốt thép",
+        description:
+          "Ước tính cốt thép cho bản bê tông chữ nhật: số thanh, chiều dài cắt, khoảng cách thực tế theo từng phương và tổng chiều dài một lớp lưới.",
+      },
+      "zh-CN": {
+        name: "钢筋计算器",
+        description:
+          "估算矩形混凝土板的钢筋用量，获得两个方向的钢筋数量、下料长度和实际间距，以及单层钢筋网的总长度。",
+      },
+      "zh-TW": {
+        name: "鋼筋計算器",
+        description:
+          "估算矩形混凝土板的鋼筋用量，取得兩方向的鋼筋數量、裁切長度及實際間距，以及單層鋼筋網總長度。",
+      },
+    },
+  },
+  {
     slug: "recipe-scaler",
     category: "math",
     icon: "scale",
