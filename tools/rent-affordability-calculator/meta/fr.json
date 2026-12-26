@@ -1,4 +1,4 @@
 {
-  "name": "Calculatrice de budget loyer",
-  "description": "Estimez le loyer accessible après charges et services. Comparez une annonce à vos revenus, dépenses mensuelles et objectif d’épargne."
+  "name": "Calculateur de budget locatif",
+  "description": "Estimez le loyer maximal selon vos revenus, vos dépenses et votre épargne. Vérifiez si le loyer et les charges d’une annonce respectent votre budget."
 }

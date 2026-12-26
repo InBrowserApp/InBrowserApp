@@ -6,7 +6,7 @@
   "annual": "Annual",
   "share": "Housing share (%)",
   "extras": "Monthly utilities and fees",
-  "hint": "Use one currency. Include only fees and utilities paid on top of rent.",
+  "hint": "Use one currency and omit thousands separators. Include only fees and utilities paid on top of rent.",
   "check": "Monthly budget check (optional)",
   "net": "Take-home pay",
   "other": "Other spending and savings",

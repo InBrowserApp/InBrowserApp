@@ -122635,9 +122635,9 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Estima cuánto alquiler puedes pagar después de suministros y gastos. Compara un anuncio con tus ingresos, gastos mensuales y objetivo de ahorro.",
       },
       fr: {
-        name: "Calculatrice de budget loyer",
+        name: "Calculateur de budget locatif",
         description:
-          "Estimez le loyer accessible après charges et services. Comparez une annonce à vos revenus, dépenses mensuelles et objectif d’épargne.",
+          "Estimez le loyer maximal selon vos revenus, vos dépenses et votre épargne. Vérifiez si le loyer et les charges d’une annonce respectent votre budget.",
       },
       he: {
         name: "מחשבון יכולת תשלום שכר דירה",
@@ -122722,12 +122722,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "zh-CN": {
         name: "租金负担能力计算器",
         description:
-          "扣除水电和费用后估算可负担租金，并结合收入、每月支出和储蓄目标比较房源。",
+          "根据税前收入、每月到手收入和储蓄目标估算月租上限。扣除另付的水电费等杂费后，看看心仪房源的月租是否超出预算。",
       },
       "zh-TW": {
         name: "租金負擔能力計算機",
         description:
-          "扣除水電和費用後估算可負擔租金，並結合收入、每月支出和儲蓄目標比較房源。",
+          "依稅前收入、每月實領收入與儲蓄目標試算月租上限。扣除另付的水電費等雜費後，確認物件租金是否超出預算。",
       },
     },
     relatedTools: [
@@ -284755,9 +284755,9 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Estima cuánto alquiler puedes pagar después de suministros y gastos. Compara un anuncio con tus ingresos, gastos mensuales y objetivo de ahorro.",
       },
       fr: {
-        name: "Calculatrice de budget loyer",
+        name: "Calculateur de budget locatif",
         description:
-          "Estimez le loyer accessible après charges et services. Comparez une annonce à vos revenus, dépenses mensuelles et objectif d’épargne.",
+          "Estimez le loyer maximal selon vos revenus, vos dépenses et votre épargne. Vérifiez si le loyer et les charges d’une annonce respectent votre budget.",
       },
       he: {
         name: "מחשבון יכולת תשלום שכר דירה",
@@ -284842,12 +284842,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "zh-CN": {
         name: "租金负担能力计算器",
         description:
-          "扣除水电和费用后估算可负担租金，并结合收入、每月支出和储蓄目标比较房源。",
+          "根据税前收入、每月到手收入和储蓄目标估算月租上限。扣除另付的水电费等杂费后，看看心仪房源的月租是否超出预算。",
       },
       "zh-TW": {
         name: "租金負擔能力計算機",
         description:
-          "扣除水電和費用後估算可負擔租金，並結合收入、每月支出和儲蓄目標比較房源。",
+          "依稅前收入、每月實領收入與儲蓄目標試算月租上限。扣除另付的水電費等雜費後，確認物件租金是否超出預算。",
       },
     },
     relatedTools: [
