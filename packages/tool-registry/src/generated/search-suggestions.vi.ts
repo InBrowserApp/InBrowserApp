@@ -5443,6 +5443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "audio",
+    name: "Tính trở kháng khi đấu loa sub",
+    slug: "subwoofer-wiring-calculator",
+  },
+  {
     category: "games",
     name: "Công cụ tạo Sudoku để in",
     slug: "sudoku-generator",

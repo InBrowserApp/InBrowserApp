@@ -5443,6 +5443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "audio",
+    name: "低音炮接线阻抗计算器",
+    slug: "subwoofer-wiring-calculator",
+  },
+  {
     category: "games",
     name: "可打印数独生成器",
     slug: "sudoku-generator",

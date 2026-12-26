@@ -145637,6 +145637,148 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "subwoofer-wiring-calculator",
+    category: "audio",
+    secondaryCategories: ["science"],
+    icon: "volume-2",
+    tags: [
+      "subwoofer wiring calculator",
+      "speaker impedance",
+      "wiring diagram",
+      "dual voice coil",
+      "SVC",
+      "DVC",
+      "ohm load",
+      "mono amplifier",
+      "series parallel",
+      "car audio",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة توصيل الصب ووفر",
+        description:
+          "قارن مخططات توصيل ما يصل إلى أربع سماعات صب ووفر متماثلة بملف واحد أو ملفين. احسب الحمل بالأوم وتحقق من الحد الأدنى لمضخم الصوت.",
+      },
+      de: {
+        name: "Subwoofer-Impedanzrechner",
+        description:
+          "Vergleiche Schaltpläne und Gesamtimpedanzen für ein bis vier baugleiche SVC- oder DVC-Subwoofer. Prüfe die Mindestimpedanz deiner Endstufe.",
+      },
+      en: {
+        name: "Subwoofer Wiring Calculator",
+        description:
+          "Compare wiring diagrams and nominal ohm loads for one to four identical single or dual voice coil subwoofers. Check each layout against your amp’s minimum load.",
+      },
+      es: {
+        name: "Calculadora de impedancia de subwoofers",
+        description:
+          "Compara los esquemas de conexión de 1 a 4 subwoofers idénticos de bobina simple o doble. Comprueba la impedancia total frente a la mínima del amplificador.",
+      },
+      fr: {
+        name: "Calculateur d’impédance des subwoofers",
+        description:
+          "Comparez les schémas de câblage de 1 à 4 subwoofers identiques à simple ou double bobine. Vérifiez l’impédance obtenue par rapport au minimum de l’ampli.",
+      },
+      he: {
+        name: "מחשבון חיבור סאב־וופרים",
+        description:
+          "השוו תרשימי חיבור של עד ארבעה סאב־וופרים זהים עם סליל אחד או שניים. חשבו את עכבת העומס באוהם ובדקו אותה מול המינימום המותר למגבר.",
+      },
+      hi: {
+        name: "सबवूफर वायरिंग कैलकुलेटर",
+        description:
+          "एक से चार एक जैसे SVC या DVC सबवूफर के वायरिंग डायग्राम और ओम में लोड की तुलना करें। जाँचें कि लोड एम्प्लीफायर की न्यूनतम सीमा से कम तो नहीं है।",
+      },
+      id: {
+        name: "Kalkulator Impedansi Subwoofer",
+        description:
+          "Bandingkan diagram sambungan seri dan paralel untuk 1 hingga 4 subwoofer identik dengan satu atau dua kumparan suara. Periksa impedansi beban tiap rangkaian terhadap batas minimum amplifier.",
+      },
+      it: {
+        name: "Calcolatore di impedenza dei subwoofer",
+        description:
+          "Confronta gli schemi di collegamento di 1–4 subwoofer identici a bobina singola o doppia. Verifica l’impedenza totale rispetto al minimo dell’amplificatore.",
+      },
+      ja: {
+        name: "サブウーファー配線・インピーダンス計算ツール",
+        description:
+          "同じサブウーファーを1〜4台つなぐときの配線図と合成インピーダンスを比較。シングルとデュアルの両ボイスコイルに対応し、アンプの最小負荷インピーダンスを下回る配線を確認できます。",
+      },
+      ko: {
+        name: "서브우퍼 배선 임피던스 계산기",
+        description:
+          "같은 모델의 싱글 또는 듀얼 보이스 코일 서브우퍼 1~4대의 배선도와 합성 임피던스를 비교하세요. 앰프의 최소 부하 임피던스보다 낮아지는 연결 방식도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Impedans Subwufer",
+        description:
+          "Bandingkan rajah sambungan dan impedans beban bagi 1 hingga 4 subwufer sejenis dengan gegelung suara tunggal atau berganda. Semak setiap sambungan berdasarkan beban minimum penguat.",
+      },
+      nl: {
+        name: "Impedantie van subwoofers berekenen",
+        description:
+          "Vergelijk aansluitschema’s voor 1 tot 4 identieke subwoofers met enkele of dubbele spreekspoel. Toets de totale impedantie aan het minimum van je versterker.",
+      },
+      no: {
+        name: "Impedanskalkulator for subwoofere",
+        description:
+          "Sammenlign koblingsskjemaer for én til fire like subwoofere med enkel eller dobbel spole. Sjekk samlet impedans mot forsterkerens minste tillatte impedans.",
+      },
+      pl: {
+        name: "Kalkulator podłączenia subwooferów",
+        description:
+          "Porównaj schematy połączeń i impedancję od 1 do 4 jednakowych subwooferów SVC lub DVC. Sprawdź, czy obciążenie mieści się w limicie wzmacniacza.",
+      },
+      pt: {
+        name: "Calculadora de impedância de subwoofers",
+        description:
+          "Compare esquemas de ligação de 1 a 4 subwoofers idênticos de bobina simples ou dupla. Confira a impedância final em relação à mínima do amplificador.",
+      },
+      ru: {
+        name: "Калькулятор подключения сабвуферов",
+        description:
+          "Сравните схемы подключения от 1 до 4 одинаковых сабвуферов с одной или двумя катушками. Рассчитайте нагрузку в омах и проверьте минимум для усилителя.",
+      },
+      sv: {
+        name: "Impedanskalkylator för subwoofrar",
+        description:
+          "Jämför kopplingsscheman för en till fyra likadana basar med enkel eller dubbel talspole. Kontrollera den totala impedansen mot slutstegets lägsta tillåtna värde.",
+      },
+      th: {
+        name: "เครื่องคำนวณอิมพีแดนซ์ซับวูฟเฟอร์",
+        description:
+          "เปรียบเทียบผังการต่อซับวูฟเฟอร์รุ่นเดียวกัน 1 ถึง 4 ดอก ทั้งแบบวอยซ์คอยล์เดี่ยวและคู่ ดูค่าโหลดเป็นโอห์มและตรวจว่าแต่ละแบบต่ำกว่าค่าขั้นต่ำของแอมป์หรือไม่",
+      },
+      tr: {
+        name: "Subwoofer Bağlantı Hesaplayıcı",
+        description:
+          "Bir ila dört özdeş tek veya çift bobinli subwoofer için bağlantı şemalarını ve ohm değerlerini karşılaştırın. Amfinin minimum yük empedansını kontrol edin.",
+      },
+      vi: {
+        name: "Tính trở kháng khi đấu loa sub",
+        description:
+          "So sánh sơ đồ đấu dây và trở kháng danh định của 1 đến 4 loa siêu trầm cùng loại, cuộn dây đơn hoặc đôi. Kiểm tra tải của từng cách đấu so với mức tối thiểu của ampli.",
+      },
+      "zh-CN": {
+        name: "低音炮接线阻抗计算器",
+        description:
+          "对比 1 到 4 只同型号单音圈或双音圈低音炮的串并联接线图，计算功放端的标称负载阻抗，检查各接法是否低于功放允许的最低阻抗。",
+      },
+      "zh-TW": {
+        name: "重低音喇叭接線阻抗計算機",
+        description:
+          "比較 1 至 4 顆同型號單音圈或雙音圈重低音喇叭的串並聯接線圖，計算擴大機端的標稱負載阻抗，確認各種接法是否低於擴大機的最低負載阻抗。",
+      },
+    },
+    relatedGroups: ["speaker-wiring"],
+    relatedTools: [
+      "ohms-law-calculator",
+      "dc-circuit-lab",
+      "decibel-calculator",
+      "awg-wire-size-converter",
+    ],
+  },
+  {
     slug: "sudoku-generator",
     category: "games",
     secondaryCategories: ["pdf"],
@@ -315073,6 +315215,148 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "subtitle-converter",
       "bilingual-subtitle-merger",
       "mkv-track-extractor",
+    ],
+  },
+  "subwoofer-wiring-calculator": {
+    slug: "subwoofer-wiring-calculator",
+    category: "audio",
+    secondaryCategories: ["science"],
+    icon: "volume-2",
+    tags: [
+      "subwoofer wiring calculator",
+      "speaker impedance",
+      "wiring diagram",
+      "dual voice coil",
+      "SVC",
+      "DVC",
+      "ohm load",
+      "mono amplifier",
+      "series parallel",
+      "car audio",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة توصيل الصب ووفر",
+        description:
+          "قارن مخططات توصيل ما يصل إلى أربع سماعات صب ووفر متماثلة بملف واحد أو ملفين. احسب الحمل بالأوم وتحقق من الحد الأدنى لمضخم الصوت.",
+      },
+      de: {
+        name: "Subwoofer-Impedanzrechner",
+        description:
+          "Vergleiche Schaltpläne und Gesamtimpedanzen für ein bis vier baugleiche SVC- oder DVC-Subwoofer. Prüfe die Mindestimpedanz deiner Endstufe.",
+      },
+      en: {
+        name: "Subwoofer Wiring Calculator",
+        description:
+          "Compare wiring diagrams and nominal ohm loads for one to four identical single or dual voice coil subwoofers. Check each layout against your amp’s minimum load.",
+      },
+      es: {
+        name: "Calculadora de impedancia de subwoofers",
+        description:
+          "Compara los esquemas de conexión de 1 a 4 subwoofers idénticos de bobina simple o doble. Comprueba la impedancia total frente a la mínima del amplificador.",
+      },
+      fr: {
+        name: "Calculateur d’impédance des subwoofers",
+        description:
+          "Comparez les schémas de câblage de 1 à 4 subwoofers identiques à simple ou double bobine. Vérifiez l’impédance obtenue par rapport au minimum de l’ampli.",
+      },
+      he: {
+        name: "מחשבון חיבור סאב־וופרים",
+        description:
+          "השוו תרשימי חיבור של עד ארבעה סאב־וופרים זהים עם סליל אחד או שניים. חשבו את עכבת העומס באוהם ובדקו אותה מול המינימום המותר למגבר.",
+      },
+      hi: {
+        name: "सबवूफर वायरिंग कैलकुलेटर",
+        description:
+          "एक से चार एक जैसे SVC या DVC सबवूफर के वायरिंग डायग्राम और ओम में लोड की तुलना करें। जाँचें कि लोड एम्प्लीफायर की न्यूनतम सीमा से कम तो नहीं है।",
+      },
+      id: {
+        name: "Kalkulator Impedansi Subwoofer",
+        description:
+          "Bandingkan diagram sambungan seri dan paralel untuk 1 hingga 4 subwoofer identik dengan satu atau dua kumparan suara. Periksa impedansi beban tiap rangkaian terhadap batas minimum amplifier.",
+      },
+      it: {
+        name: "Calcolatore di impedenza dei subwoofer",
+        description:
+          "Confronta gli schemi di collegamento di 1–4 subwoofer identici a bobina singola o doppia. Verifica l’impedenza totale rispetto al minimo dell’amplificatore.",
+      },
+      ja: {
+        name: "サブウーファー配線・インピーダンス計算ツール",
+        description:
+          "同じサブウーファーを1〜4台つなぐときの配線図と合成インピーダンスを比較。シングルとデュアルの両ボイスコイルに対応し、アンプの最小負荷インピーダンスを下回る配線を確認できます。",
+      },
+      ko: {
+        name: "서브우퍼 배선 임피던스 계산기",
+        description:
+          "같은 모델의 싱글 또는 듀얼 보이스 코일 서브우퍼 1~4대의 배선도와 합성 임피던스를 비교하세요. 앰프의 최소 부하 임피던스보다 낮아지는 연결 방식도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Impedans Subwufer",
+        description:
+          "Bandingkan rajah sambungan dan impedans beban bagi 1 hingga 4 subwufer sejenis dengan gegelung suara tunggal atau berganda. Semak setiap sambungan berdasarkan beban minimum penguat.",
+      },
+      nl: {
+        name: "Impedantie van subwoofers berekenen",
+        description:
+          "Vergelijk aansluitschema’s voor 1 tot 4 identieke subwoofers met enkele of dubbele spreekspoel. Toets de totale impedantie aan het minimum van je versterker.",
+      },
+      no: {
+        name: "Impedanskalkulator for subwoofere",
+        description:
+          "Sammenlign koblingsskjemaer for én til fire like subwoofere med enkel eller dobbel spole. Sjekk samlet impedans mot forsterkerens minste tillatte impedans.",
+      },
+      pl: {
+        name: "Kalkulator podłączenia subwooferów",
+        description:
+          "Porównaj schematy połączeń i impedancję od 1 do 4 jednakowych subwooferów SVC lub DVC. Sprawdź, czy obciążenie mieści się w limicie wzmacniacza.",
+      },
+      pt: {
+        name: "Calculadora de impedância de subwoofers",
+        description:
+          "Compare esquemas de ligação de 1 a 4 subwoofers idênticos de bobina simples ou dupla. Confira a impedância final em relação à mínima do amplificador.",
+      },
+      ru: {
+        name: "Калькулятор подключения сабвуферов",
+        description:
+          "Сравните схемы подключения от 1 до 4 одинаковых сабвуферов с одной или двумя катушками. Рассчитайте нагрузку в омах и проверьте минимум для усилителя.",
+      },
+      sv: {
+        name: "Impedanskalkylator för subwoofrar",
+        description:
+          "Jämför kopplingsscheman för en till fyra likadana basar med enkel eller dubbel talspole. Kontrollera den totala impedansen mot slutstegets lägsta tillåtna värde.",
+      },
+      th: {
+        name: "เครื่องคำนวณอิมพีแดนซ์ซับวูฟเฟอร์",
+        description:
+          "เปรียบเทียบผังการต่อซับวูฟเฟอร์รุ่นเดียวกัน 1 ถึง 4 ดอก ทั้งแบบวอยซ์คอยล์เดี่ยวและคู่ ดูค่าโหลดเป็นโอห์มและตรวจว่าแต่ละแบบต่ำกว่าค่าขั้นต่ำของแอมป์หรือไม่",
+      },
+      tr: {
+        name: "Subwoofer Bağlantı Hesaplayıcı",
+        description:
+          "Bir ila dört özdeş tek veya çift bobinli subwoofer için bağlantı şemalarını ve ohm değerlerini karşılaştırın. Amfinin minimum yük empedansını kontrol edin.",
+      },
+      vi: {
+        name: "Tính trở kháng khi đấu loa sub",
+        description:
+          "So sánh sơ đồ đấu dây và trở kháng danh định của 1 đến 4 loa siêu trầm cùng loại, cuộn dây đơn hoặc đôi. Kiểm tra tải của từng cách đấu so với mức tối thiểu của ampli.",
+      },
+      "zh-CN": {
+        name: "低音炮接线阻抗计算器",
+        description:
+          "对比 1 到 4 只同型号单音圈或双音圈低音炮的串并联接线图，计算功放端的标称负载阻抗，检查各接法是否低于功放允许的最低阻抗。",
+      },
+      "zh-TW": {
+        name: "重低音喇叭接線阻抗計算機",
+        description:
+          "比較 1 至 4 顆同型號單音圈或雙音圈重低音喇叭的串並聯接線圖，計算擴大機端的標稱負載阻抗，確認各種接法是否低於擴大機的最低負載阻抗。",
+      },
+    },
+    relatedGroups: ["speaker-wiring"],
+    relatedTools: [
+      "ohms-law-calculator",
+      "dc-circuit-lab",
+      "decibel-calculator",
+      "awg-wire-size-converter",
     ],
   },
   "sudoku-generator": {

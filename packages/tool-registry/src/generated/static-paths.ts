@@ -100098,6 +100098,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "subwoofer-wiring-calculator",
+    language: "ar",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "de",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "en",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "es",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "fr",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "he",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "hi",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "id",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "it",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "ja",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "ko",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "ms",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "nl",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "no",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "pl",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "pt",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "ru",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "sv",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "th",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "tr",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "vi",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "subwoofer-wiring-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "sudoku-generator",
     language: "ar",
   },

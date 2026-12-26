@@ -5443,6 +5443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "audio",
+    name: "Subwoofer-Impedanzrechner",
+    slug: "subwoofer-wiring-calculator",
+  },
+  {
     category: "games",
     name: "Sudoku zum Ausdrucken",
     slug: "sudoku-generator",

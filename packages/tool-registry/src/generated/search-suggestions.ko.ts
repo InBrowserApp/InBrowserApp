@@ -5443,6 +5443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "audio",
+    name: "서브우퍼 배선 임피던스 계산기",
+    slug: "subwoofer-wiring-calculator",
+  },
+  {
     category: "games",
     name: "인쇄용 스도쿠 생성기",
     slug: "sudoku-generator",
