@@ -4,11 +4,19 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Button } from "@workspace/ui/components/ui/button"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { calculate, fields, type Unit } from "./core/vpd"
+import { calculate, fields, type Readings, type Unit } from "./core/vpd"
 import type english from "./messages/en.json"
 export type Messages = typeof english
-const example = { air: "25", humidity: "60", leaf: "23" }
-const blank = { air: "", humidity: "", leaf: "" }
+const example: Readings = {
+  air: { text: "25", unit: "°C" },
+  humidity: "60",
+  leaf: { text: "23", unit: "°C" },
+}
+const blank: Readings = {
+  air: { text: "", unit: "°C" },
+  humidity: "",
+  leaf: { text: "", unit: "°C" },
+}
 export default function VpdCalculator({
   lang,
   messages: m,
@@ -20,10 +28,10 @@ export default function VpdCalculator({
   const first = useRef<HTMLInputElement>(null)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const [values, setValues] = useState(example)
+  const [input, setInput] = useState(example)
   const [unit, setUnit] = useState<Unit>("°C")
+  const { invalid, values, result } = calculate(input, unit, lang)
   const empty = fields.every((k) => !values[k].trim())
-  const { invalid, converted, result } = calculate(values, unit, lang)
   function format(n: number) {
     return (
       n.toLocaleString(
@@ -61,13 +69,7 @@ export default function VpdCalculator({
             size="sm"
             className="h-auto min-h-9 max-w-full whitespace-normal"
             onClick={() => {
-              setValues(
-                !empty
-                  ? blank
-                  : unit === "°C"
-                    ? example
-                    : calculate(example, "°C", lang).converted
-              )
+              setInput(empty ? example : blank)
               first.current?.focus()
               if (empty) queueMicrotask(() => first.current?.select())
             }}
@@ -96,7 +98,13 @@ export default function VpdCalculator({
                 aria-invalid={invalid[k]}
                 aria-describedby={invalid[k] ? id + k + "error" : undefined}
                 onChange={(e) =>
-                  setValues({ ...values, [k]: e.currentTarget.value })
+                  setInput({
+                    ...input,
+                    [k]:
+                      k === "humidity"
+                        ? e.currentTarget.value
+                        : { text: e.currentTarget.value, unit },
+                  })
                 }
               />
               {k === "air" && (
@@ -106,7 +114,6 @@ export default function VpdCalculator({
                   aria-label={m.unit}
                   value={unit}
                   onChange={(e) => {
-                    setValues(converted)
                     setUnit(e.currentTarget.value as Unit)
                   }}
                 >
@@ -175,7 +182,9 @@ export default function VpdCalculator({
                 )}
             </>
           ) : (
-            <p className="text-sm text-muted-foreground">{m.missing}</p>
+            <p className="text-sm text-muted-foreground">
+              {invalid.air || invalid.humidity ? "—" : m.missing}
+            </p>
           )}
         </div>
       </section>

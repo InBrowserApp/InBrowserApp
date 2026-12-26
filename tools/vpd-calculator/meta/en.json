@@ -1,4 +1,4 @@
 {
   "name": "VPD Calculator",
-  "description": "Calculate vapor pressure deficit (VPD) in kPa from air temperature and relative humidity. Add a leaf temperature to compare leaf and air VPD in °C or °F."
+  "description": "Calculate vapor pressure deficit (VPD) in kPa from air temperature and relative humidity. Enter air and leaf temperatures in °C or °F to compare their deficits."
 }

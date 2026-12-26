@@ -1,6 +1,7 @@
 import { parseNumber } from "@workspace/localized-number"
 export const fields = ["air", "humidity", "leaf"] as const
-export type Readings = Record<(typeof fields)[number], string>
+type Temperature = { text: string; unit: Unit }
+export type Readings = { air: Temperature; humidity: string; leaf: Temperature }
 export type Unit = "°C" | "°F"
 
 function read(raw: string, lang: string) {
@@ -25,42 +26,49 @@ function saturation(celsius: number) {
   return 0.6108 * Math.exp((17.27 * celsius) / (celsius + 237.3))
 }
 
-export function calculate(values: Readings, unit: Unit, lang: string) {
-  const fahrenheit = unit === "°F"
-  const air = read(values.air, lang)
-  const humidity = read(values.humidity, lang)
-  const leaf = read(values.leaf, lang)
-  const celsius = (t: number) => (fahrenheit ? ((t - 32) * 5) / 9 : t)
-  const invalidTemperature = (t: number | null) =>
-    t !== null && !(celsius(t) >= 0 && celsius(t) <= 60)
+export function calculate(input: Readings, unit: Unit, lang: string) {
+  function temperature({ text, unit: source }: Temperature) {
+    const n = read(text, lang)
+    if (n === null) return { text, celsius: null, invalid: false }
+    const celsius = source === "°C" ? n : ((n - 32) * 5) / 9
+    const display = unit === "°C" ? celsius : (celsius * 9) / 5 + 32
+    return {
+      text:
+        source === unit || !Number.isFinite(n)
+          ? text
+          : display.toLocaleString(lang, {
+              maximumFractionDigits: 4,
+              useGrouping: false,
+            }),
+      celsius,
+      invalid: !(celsius >= 0 && celsius <= 60),
+    }
+  }
+  const air = temperature(input.air)
+  const leaf = temperature(input.leaf)
+  const humidity = read(input.humidity, lang)
+  const values = { air: air.text, leaf: leaf.text, humidity: input.humidity }
   const invalid = {
-    air: invalidTemperature(air),
+    air: air.invalid,
+    leaf: leaf.invalid,
     humidity: humidity !== null && !(humidity >= 0 && humidity <= 100),
-    leaf: invalidTemperature(leaf),
   }
-  function convert(t: number | null, raw: string) {
-    if (t === null || !Number.isFinite(t)) return raw
-    return (fahrenheit ? celsius(t) : (t * 9) / 5 + 32).toLocaleString(lang, {
-      maximumFractionDigits: 8,
-      useGrouping: false,
-    })
-  }
-  const converted = {
-    air: convert(air, values.air),
-    humidity: values.humidity,
-    leaf: convert(leaf, values.leaf),
-  }
-  if (air === null || humidity === null || invalid.air || invalid.humidity)
-    return { invalid, converted }
-  const pressure = saturation(celsius(air))
+  if (
+    air.celsius === null ||
+    humidity === null ||
+    invalid.air ||
+    invalid.humidity
+  )
+    return { invalid, values }
+  const pressure = saturation(air.celsius)
   const actual = pressure * (humidity / 100)
   const difference =
-    leaf === null || invalid.leaf
+    leaf.celsius === null || invalid.leaf
       ? undefined
-      : saturation(celsius(leaf)) - actual
+      : saturation(leaf.celsius) - actual
   return {
     invalid,
-    converted,
+    values,
     result: { air: pressure - actual, actual, difference },
   }
 }

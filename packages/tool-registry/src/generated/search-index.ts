@@ -164971,7 +164971,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ar: {
         name: "حاسبة عجز ضغط البخار VPD",
         description:
-          "احسب عجز ضغط البخار بالكيلوباسكال من حرارة الهواء والرطوبة النسبية. أضف حرارة الورقة لمقارنة عجز الورقة والهواء بالدرجة المئوية أو فهرنهايت.",
+          "احسب عجز ضغط البخار بالكيلوباسكال من درجة حرارة الهواء والرطوبة النسبية. أدخل درجة حرارة الورقة بالمئوية أو الفهرنهايت لمقارنة القيمتين.",
       },
       de: {
         name: "VPD-Rechner",
@@ -164981,7 +164981,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       en: {
         name: "VPD Calculator",
         description:
-          "Calculate vapor pressure deficit (VPD) in kPa from air temperature and relative humidity. Add a leaf temperature to compare leaf and air VPD in °C or °F.",
+          "Calculate vapor pressure deficit (VPD) in kPa from air temperature and relative humidity. Enter air and leaf temperatures in °C or °F to compare their deficits.",
       },
       es: {
         name: "Calculadora de VPD",
@@ -164996,12 +164996,12 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       he: {
         name: "מחשבון גירעון לחץ אדים VPD",
         description:
-          "חשבו גירעון לחץ אדים בקילו־פסקל מטמפרטורת האוויר והלחות היחסית. הוסיפו טמפרטורת עלה להשוואה בין העלה לאוויר במעלות צלזיוס או פרנהייט.",
+          "חשבו את גירעון לחץ האדים בקילו־פסקל לפי טמפרטורת האוויר והלחות היחסית. להשוואה בין העלה לאוויר, הזינו את טמפרטורת העלה במעלות צלזיוס או פרנהייט.",
       },
       hi: {
         name: "VPD कैलकुलेटर",
         description:
-          "हवा के तापमान और सापेक्ष आर्द्रता से वाष्प दाब घाटा (VPD) kPa में निकालें। पत्ती का तापमान जोड़कर °C या °F में पत्ती और हवा के VPD की तुलना करें।",
+          "हवा के तापमान और सापेक्ष आर्द्रता से वाष्प दाब घाटा (VPD) kPa में निकालें। पत्ती और हवा के VPD की तुलना के लिए पत्ती का तापमान °C या °F में दर्ज करें।",
       },
       id: {
         name: "Kalkulator VPD Tanaman",
@@ -165041,7 +165041,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       pl: {
         name: "Kalkulator VPD",
         description:
-          "Oblicz deficyt ciśnienia pary wodnej (VPD) w kPa z temperatury powietrza i wilgotności względnej. Dodaj temperaturę liścia, aby porównać VPD liścia i powietrza w °C lub °F.",
+          "Oblicz deficyt ciśnienia pary wodnej (VPD) w kPa z temperatury powietrza i wilgotności względnej. Podaj temperaturę liścia w °C lub °F, aby porównać oba wyniki.",
       },
       pt: {
         name: "Calculadora de VPD",
@@ -165051,7 +165051,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ru: {
         name: "Калькулятор VPD",
         description:
-          "Рассчитайте дефицит давления водяного пара (VPD) в кПа по температуре воздуха и относительной влажности. Добавьте температуру листа для сравнения VPD листа и воздуха в °C или °F.",
+          "Рассчитайте дефицит давления водяного пара (VPD) в кПа по температуре воздуха и относительной влажности. Для сравнения введите температуру листа в °C или °F.",
       },
       sv: {
         name: "VPD-kalkylator",
@@ -165066,7 +165066,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       tr: {
         name: "VPD Hesaplayıcı",
         description:
-          "Hava sıcaklığı ve bağıl nemden buhar basıncı açığını (VPD) kPa cinsinden hesaplayın. Yaprak sıcaklığını ekleyerek hava ve yaprak VPD değerlerini °C veya °F ile karşılaştırın.",
+          "Hava sıcaklığı ve bağıl nemden buhar basıncı açığını (VPD) kPa cinsinden hesaplayın. İki değeri karşılaştırmak için yaprak sıcaklığını °C veya °F olarak girin.",
       },
       vi: {
         name: "Công cụ tính VPD cho cây trồng",
