@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da EXIF a CSV",
+  "description": "Esporta date di scatto, impostazioni della fotocamera e coordinate GPS facoltative di più foto in un CSV per Excel. Le foto restano nel browser."
+}

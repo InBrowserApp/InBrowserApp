@@ -1,0 +1,4 @@
+{
+  "name": "照片 EXIF 匯出為 CSV",
+  "description": "將多張照片的拍攝日期、相機設定和選用的 GPS 座標匯出為適用於 Excel 的 CSV。照片保留在瀏覽器中。"
+}

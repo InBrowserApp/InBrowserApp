@@ -525,6 +525,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/excel-hyperlink-extractor/page"),
   "excel-to-ofx-converter": () => import("@tool/excel-to-ofx-converter/page"),
   "excel-workbook-splitter": () => import("@tool/excel-workbook-splitter/page"),
+  "exif-to-csv-converter": () => import("@tool/exif-to-csv-converter/page"),
   "exif-viewer": () => import("@tool/exif-viewer/page"),
   "expense-ratio-calculator": () =>
     import("@tool/expense-ratio-calculator/page"),

@@ -2029,6 +2029,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "แปลง EXIF เป็น CSV",
+    slug: "exif-to-csv-converter",
+  },
+  {
+    category: "image",
     name: "โปรแกรมดู EXIF",
     slug: "exif-viewer",
   },

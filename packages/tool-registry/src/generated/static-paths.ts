@@ -37262,6 +37262,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "exif-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "exif-viewer",
     language: "ar",
   },

@@ -2029,6 +2029,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "EXIFからCSVへの変換",
+    slug: "exif-to-csv-converter",
+  },
+  {
+    category: "image",
     name: "EXIF ビューアー",
     slug: "exif-viewer",
   },
