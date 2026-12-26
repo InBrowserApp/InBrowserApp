@@ -23,6 +23,7 @@ function Wave({
   time: string
 }) {
   const end = duty === undefined ? 272 : 20 + 160 * duty
+  const marker = duty === undefined ? end : 180
   return (
     <svg
       role="img"
@@ -32,7 +33,7 @@ function Wave({
     >
       <path d="M20 12H340M20 72H340" className="stroke-border" />
       <path
-        d={`M20 5V80 M${duty === undefined ? end : 180} 5V80`}
+        d={`M20 5V80 M${marker} 5V80`}
         className="stroke-muted-foreground"
         strokeDasharray="3 4"
       />
@@ -49,7 +50,7 @@ function Wave({
         <text x="20" y="99">
           0
         </text>
-        <text x={duty === undefined ? end : 180} y="99">
+        <text x={marker} y="99">
           {time}
         </text>
       </g>
@@ -112,10 +113,7 @@ export default function Timer555({
   const time = (n: number) => quantity(n, lang)
   function row(label: string, value: string, main = false) {
     return (
-      <div
-        className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1"
-        key={label}
-      >
+      <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
         <dt className="text-sm text-muted-foreground">{label}</dt>
         <dd
           dir="ltr"
