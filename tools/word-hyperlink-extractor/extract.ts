@@ -73,11 +73,16 @@ function collect(
           const bookmark = el.getAttributeNS(ns, "anchor")
           const destination = id ? targets.get(id) : undefined
           if (id && !destination) return
-          const target = destination || (bookmark ? "#" + bookmark : "")
+          // Word can split an external URL between the relationship and w:anchor.
+          const target =
+            bookmark && !destination?.includes("#")
+              ? (destination ?? "") + "#" + bookmark
+              : destination
           if (!target) return
           link = { target, label: "", part, paragraph }
+          for (const child of el.children) visit(child, paragraph, link)
           add(link)
-          break
+          return
         }
         case "t":
           if (link) link.label += el.textContent
@@ -88,7 +93,13 @@ function collect(
           if (link) link.label += " "
           return
       }
-    } else if (el.localName === "Fallback") return
+    } else if (
+      el.localName === "Fallback" ||
+      (el.localName === "conflictDel" &&
+        el.namespaceURI ===
+          "http://schemas.microsoft.com/office/word/2010/wordml")
+    )
+      return
     for (const child of el.children) visit(child, paragraph, link)
   }
   visit(root, 0)
@@ -137,7 +148,7 @@ export async function extract(
         if (queue.size > 256) return "limit"
       }
       collect(node, rels, part, (link) => {
-        remaining -= link.part.length + link.target.length
+        remaining -= link.part.length + link.target.length + link.label.length
         if (links.length >= 10000 || remaining < 0) throw limit
         links.push(link)
       })

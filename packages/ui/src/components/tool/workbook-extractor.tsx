@@ -7,7 +7,7 @@ import { Download, LoaderCircle } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
 import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
-import { csvPreview } from "@workspace/record-csv/preview"
+import { csvPreview, guardCsvDelimiters } from "@workspace/record-csv/preview"
 import type { ReactNode } from "react"
 import type { LucideIcon } from "lucide-react"
 
@@ -140,15 +140,11 @@ function List<Row extends Cell>({
     )
   }, [sheet, search, rows, fields, lang])
   function download() {
-    // A spreadsheet using a different delimiter can split inside quoted CSV fields.
-    const guard = (value: string) =>
-      value.replace(
-        /([;\t\r\n])(?=[\p{Default_Ignorable_Code_Point}\p{Zs}]*[=+@\-＝＋＠－])/gu,
-        "$1'"
-      )
     const { csv } = csvPreview([
       [m.sheet, m.cell, ...headers],
-      ...matches.map((r) => [r.sheet, r.address, ...fields(r)].map(guard)),
+      ...matches.map((r) =>
+        [r.sheet, r.address, ...fields(r)].map(guardCsvDelimiters)
+      ),
     ])
     const stem = name.replace(/\.xls[xm]$/i, "") || "excel"
     const filename = fitDownloadName(stem, suffix.length) + suffix

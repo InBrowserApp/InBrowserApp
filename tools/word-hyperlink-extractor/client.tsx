@@ -6,7 +6,7 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Link2, Download, LoaderCircle } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
-import { csvPreview } from "@workspace/record-csv/preview"
+import { csvPreview, guardCsvDelimiters } from "@workspace/record-csv/preview"
 import type { Link, Result } from "./extract"
 import type english from "./messages/en.json"
 export type Messages = typeof english
@@ -98,16 +98,10 @@ function List({
   }, [links, lang, search])
   const count = (n: number) => n.toLocaleString(lang)
   function download() {
-    // A spreadsheet using a different delimiter can split inside quoted CSV fields.
-    const guard = (value: string) =>
-      value.replace(
-        /([;\t\r\n])(?=[\p{Default_Ignorable_Code_Point}\p{Zs}]*[=+@\-＝＋＠－])/gu,
-        "$1'"
-      )
     const { csv } = csvPreview([
       [m.part, m.paragraph, m.target, m.label],
       ...matches.map((n) =>
-        [n.part, String(n.paragraph), n.target, n.label].map(guard)
+        [n.part, String(n.paragraph), n.target, n.label].map(guardCsvDelimiters)
       ),
     ])
     const filename = fitDownloadName(
@@ -177,6 +171,11 @@ function List({
                 </span>
                 <ToolCopyButton
                   className="h-auto min-h-9 max-w-full whitespace-normal"
+                  ariaLabel={[
+                    m.copy,
+                    n.part,
+                    m.paragraph + " " + count(n.paragraph),
+                  ].join(" · ")}
                   value={n.target}
                   copyLabel={m.copy}
                   copiedLabel={m.copied}

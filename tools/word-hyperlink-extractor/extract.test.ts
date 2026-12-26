@@ -106,3 +106,36 @@ test("skips fallback copies and preserves spaces between lines in link text", as
   ])
   expect(await read("", { "word/content.xml": "<root/>" })).toBe("failed")
 })
+test("joins a separate anchor once and skips deleted conflict revisions", async () => {
+  const anchored = link.replace("r:id=", 'w:anchor="payment" r:id=')
+  for (const target of [
+    "https://example.org/terms",
+    "https://example.org/terms#payment",
+  ]) {
+    const results = await read(
+      '<w:p xmlns:v="http://schemas.microsoft.com/office/word/2010/wordml"><v:conflictDel>' +
+        link +
+        "</v:conflictDel><v:conflictIns>" +
+        anchored +
+        "</v:conflictIns></w:p>",
+      { "word/_rels/content.xml.rels": rels(destination(target)) }
+    )
+    expect(results).toEqual([
+      {
+        part: "word/content.xml",
+        paragraph: 1,
+        target: "https://example.org/terms#payment",
+        label: "Read this",
+      },
+    ])
+  }
+})
+test("counts the visible label toward the result size limit", async () => {
+  expect(
+    await read(
+      '<w:p><w:hyperlink w:anchor="A"><w:t>' +
+        "a".repeat(2000000) +
+        "</w:t></w:hyperlink></w:p>"
+    )
+  ).toBe("limit")
+})
