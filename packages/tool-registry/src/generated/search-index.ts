@@ -108608,6 +108608,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "number-extractor",
+    category: "text",
+    icon: "hash",
+    tags: [
+      "number extractor",
+      "extract numbers from text",
+      "digits only",
+      "extract numbers from strings",
+      "decimal numbers",
+      "numeric IDs",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج الأرقام من النص",
+        description:
+          "استخرج الأرقام في عمود واحد مع الاحتفاظ بالأصفار البادئة. اختر مجموعات الأرقام أو الأعداد العشرية بإشاراتها، وأزل التكرارات ثم انسخ القائمة أو نزّلها.",
+      },
+      de: {
+        name: "Zahlen aus Text extrahieren",
+        description:
+          "Extrahiere Ziffernfolgen oder Dezimalzahlen mit Vorzeichen in eine Spalte. Behalte führende Nullen, entferne Duplikate und kopiere die Liste oder lade sie herunter.",
+      },
+      en: {
+        name: "Extract Numbers from Text",
+        description:
+          "Pull numbers from mixed text into a column. Keep leading zeros, choose digit groups or signed decimals, remove duplicates and copy or download the list.",
+      },
+      es: {
+        name: "Extraer números de un texto",
+        description:
+          "Extrae grupos de dígitos o números decimales con signo en una columna. Conserva los ceros iniciales, elimina duplicados y copia o descarga la lista.",
+      },
+      fr: {
+        name: "Extraire les nombres d’un texte",
+        description:
+          "Regroupez les suites de chiffres ou les nombres décimaux signés dans une colonne. Gardez les zéros initiaux, supprimez les doublons et copiez ou téléchargez la liste.",
+      },
+      he: {
+        name: "חילוץ מספרים מטקסט",
+        description:
+          "חלצו רצפי ספרות או מספרים עשרוניים עם סימן לעמודה אחת. שמרו על האפסים בתחילת המספר, הסירו כפילויות והעתיקו או הורידו את הרשימה.",
+      },
+      hi: {
+        name: "टेक्स्ट से संख्याएँ निकालें",
+        description:
+          "टेक्स्ट से अंकों के समूह या चिह्न सहित दशमलव संख्याएँ एक कॉलम में निकालें। शुरुआती शून्य बनाए रखें, डुप्लिकेट हटाएँ और सूची कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstrak Angka dari Teks",
+        description:
+          "Ambil deretan angka atau bilangan desimal beserta tandanya ke dalam satu kolom. Pertahankan nol di depan, hapus duplikat, lalu salin atau unduh daftar.",
+      },
+      it: {
+        name: "Estrarre numeri da un testo",
+        description:
+          "Estrai sequenze di cifre o numeri decimali con segno in una colonna. Mantieni gli zeri iniziali, rimuovi i duplicati e copia o scarica l’elenco.",
+      },
+      ja: {
+        name: "テキストから数字を抽出",
+        description:
+          "文章や品番から連続する数字や符号付きの小数を抽出し、1行に1つずつ表示します。先頭のゼロを残したまま重複を除き、一覧をコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "텍스트에서 숫자 추출",
+        description:
+          "텍스트에서 연속된 숫자나 부호가 있는 소수를 추출해 한 열로 정리하세요. 앞자리 0을 유지하고 중복을 제거한 뒤 목록을 복사하거나 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Ekstrak Nombor daripada Teks",
+        description:
+          "Asingkan deretan digit atau nombor perpuluhan bertanda ke dalam satu lajur. Kekalkan sifar di hadapan, buang pendua dan salin atau muat turun senarai.",
+      },
+      nl: {
+        name: "Getallen uit tekst halen",
+        description:
+          "Haal cijferreeksen of decimale getallen met teken uit tekst en zet ze in één kolom. Behoud voorloopnullen, verwijder duplicaten en kopieer of download de lijst.",
+      },
+      no: {
+        name: "Hent ut tall fra tekst",
+        description:
+          "Trekk ut siffergrupper eller desimaltall med fortegn i én kolonne. Behold innledende nuller, fjern duplikater og kopier eller last ned listen.",
+      },
+      pl: {
+        name: "Wyodrębnianie liczb z tekstu",
+        description:
+          "Wyodrębnij ciągi cyfr lub liczby dziesiętne ze znakiem do jednej kolumny. Zachowaj zera wiodące, usuń duplikaty i skopiuj lub pobierz listę.",
+      },
+      pt: {
+        name: "Extrair números de um texto",
+        description:
+          "Extraia sequências de dígitos ou números decimais com sinal em uma coluna. Mantenha os zeros à esquerda, remova duplicados e copie ou baixe a lista.",
+      },
+      ru: {
+        name: "Извлечь числа из текста",
+        description:
+          "Соберите группы цифр или десятичные числа со знаком в один столбец. Сохраните начальные нули, удалите дубликаты и скопируйте или скачайте список.",
+      },
+      sv: {
+        name: "Extrahera tal ur text",
+        description:
+          "Plocka ut sifferföljder eller decimaltal med tecken i en kolumn. Behåll inledande nollor, ta bort dubbletter och kopiera eller ladda ner listan.",
+      },
+      th: {
+        name: "แยกตัวเลขออกจากข้อความ",
+        description:
+          "ดึงกลุ่มตัวเลขหรือเลขทศนิยมพร้อมเครื่องหมายมาเรียงในคอลัมน์เดียว เก็บเลขศูนย์นำหน้า ลบรายการซ้ำ แล้วคัดลอกหรือดาวน์โหลดรายการ",
+      },
+      tr: {
+        name: "Metinden Sayıları Ayıklama",
+        description:
+          "Metindeki rakam gruplarını veya işaretli ondalık sayıları tek sütuna çıkarın. Baştaki sıfırları koruyun, tekrarları kaldırın ve listeyi kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Tách số từ văn bản",
+        description:
+          "Tách các nhóm chữ số hoặc số thập phân có dấu thành một cột. Giữ nguyên số 0 ở đầu, xóa các mục trùng lặp rồi sao chép hoặc tải danh sách xuống.",
+      },
+      "zh-CN": {
+        name: "从文本中提取数字",
+        description:
+          "从文字、订单号或商品编码中批量提取连续数字或带正负号的小数，按原顺序排成一列。保留开头的零，可去重、复制或下载为 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "從文字中擷取數字",
+        description:
+          "從文字、訂單編號或商品代碼中擷取連續數字或帶正負號的小數，依原順序排成一欄。保留前置零，可移除重複項目、複製或下載 TXT 檔。",
+      },
+    },
+  },
+  {
     slug: "number-line-generator",
     category: "math",
     secondaryCategories: ["pdf"],

@@ -1,0 +1,22 @@
+{
+  "format": "Format nombor",
+  "digits": "Deretan digit",
+  "point": "Titik perpuluhan",
+  "comma": "Koma perpuluhan",
+  "input": "Teks sumber",
+  "placeholder": "Tampal kod pesanan, ukuran atau nota",
+  "example": "Cuba contoh",
+  "sample": "Pesanan A007, rak B12\nPerubahan: -3.50 kg\nPesanan A007",
+  "clear": "Kosongkan",
+  "unique": "Buang pendua",
+  "output": "Nombor yang diekstrak",
+  "empty": "Satu nombor setiap baris",
+  "none": "Tiada nombor ditemukan.",
+  "limit": "Gunakan sehingga 100,000 aksara setiap kali.",
+  "counts": "Ditemui {total} · Disenaraikan {count}",
+  "copy": "Salin nombor",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "download": "Muat turun TXT",
+  "preview": "Hanya 2,000 hasil pertama dipaparkan. Anda mendapat senarai penuh apabila menyalin atau memuat turun."
+}

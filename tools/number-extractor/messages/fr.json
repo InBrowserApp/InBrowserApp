@@ -1,0 +1,22 @@
+{
+  "format": "Format des nombres",
+  "digits": "Suites de chiffres",
+  "point": "Point décimal",
+  "comma": "Virgule décimale",
+  "input": "Texte source",
+  "placeholder": "Collez des références de commande, des mesures ou des notes",
+  "example": "Essayer un exemple",
+  "sample": "Commande A007, étagère B12\nVariation : -3.50 kg\nCommande A007",
+  "clear": "Effacer",
+  "unique": "Supprimer les doublons",
+  "output": "Nombres extraits",
+  "empty": "Un nombre par ligne",
+  "none": "Aucun nombre trouvé.",
+  "limit": "Utilisez au maximum 100 000 caractères à la fois.",
+  "counts": "Trouvés {total} · Listés {count}",
+  "copy": "Copier les nombres",
+  "copied": "Copié",
+  "copyFailed": "Échec de la copie",
+  "download": "Télécharger TXT",
+  "preview": "Seuls les 2 000 premiers résultats sont affichés. La copie et le téléchargement incluent la liste complète."
+}

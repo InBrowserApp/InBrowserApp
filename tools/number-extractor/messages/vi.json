@@ -1,0 +1,22 @@
+{
+  "format": "Định dạng số",
+  "digits": "Nhóm chữ số",
+  "point": "Dấu chấm thập phân",
+  "comma": "Dấu phẩy thập phân",
+  "input": "Văn bản nguồn",
+  "placeholder": "Dán mã đơn hàng, số đo hoặc ghi chú",
+  "example": "Thử ví dụ",
+  "sample": "Đơn hàng A007, kệ B12\nThay đổi: -3.50 kg\nĐơn hàng A007",
+  "clear": "Xóa",
+  "unique": "Xóa trùng lặp",
+  "output": "Các số đã tách",
+  "empty": "Mỗi dòng một số",
+  "none": "Không tìm thấy số nào.",
+  "limit": "Tối đa 100.000 ký tự mỗi lần.",
+  "counts": "Tìm thấy {total} · Liệt kê {count}",
+  "copy": "Sao chép số",
+  "copied": "Đã sao chép",
+  "copyFailed": "Sao chép thất bại",
+  "download": "Tải TXT",
+  "preview": "Chỉ hiển thị 2.000 kết quả đầu tiên. Khi sao chép hoặc tải xuống, bạn sẽ nhận được toàn bộ danh sách."
+}

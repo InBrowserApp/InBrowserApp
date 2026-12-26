@@ -1,0 +1,22 @@
+{
+  "format": "數字格式",
+  "digits": "連續數字",
+  "point": "小數點用圓點",
+  "comma": "小數點用逗號",
+  "input": "來源文字",
+  "placeholder": "貼上訂單編號、測量值或筆記",
+  "example": "試用範例",
+  "sample": "訂單 A007，貨架 B12\n變化量：-3.50 kg\n訂單 A007",
+  "clear": "清除",
+  "unique": "移除重複項目",
+  "output": "擷取的數字",
+  "empty": "每行一個數字",
+  "none": "找不到數字。",
+  "limit": "每次最多輸入 100,000 個字元。",
+  "counts": "找到 {total} 個 · 列出 {count} 個",
+  "copy": "複製數字",
+  "copied": "已複製",
+  "copyFailed": "複製失敗",
+  "download": "下載 TXT",
+  "preview": "只顯示前 2,000 筆結果。複製或下載時會包含完整清單。"
+}

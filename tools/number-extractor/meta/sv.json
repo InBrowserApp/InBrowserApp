@@ -1,0 +1,4 @@
+{
+  "name": "Extrahera tal ur text",
+  "description": "Plocka ut sifferföljder eller decimaltal med tecken i en kolumn. Behåll inledande nollor, ta bort dubbletter och kopiera eller ladda ner listan."
+}

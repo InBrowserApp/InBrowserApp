@@ -4178,6 +4178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "text",
+    name: "テキストから数字を抽出",
+    slug: "number-extractor",
+  },
+  {
     category: "math",
     name: "数直線ジェネレーター",
     slug: "number-line-generator",

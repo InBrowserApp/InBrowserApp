@@ -4178,6 +4178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "text",
+    name: "टेक्स्ट से संख्याएँ निकालें",
+    slug: "number-extractor",
+  },
+  {
     category: "math",
     name: "संख्या रेखा जनरेटर",
     slug: "number-line-generator",
