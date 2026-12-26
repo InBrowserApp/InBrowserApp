@@ -1,0 +1,21 @@
+{
+  "measurements": "Fingerboard measurements",
+  "scale": "Scale length",
+  "half": "Nut to 12th fret",
+  "hint": "Edit any measurement. The other three update automatically.",
+  "count": "Number of frets",
+  "invalid": "Enter a positive number of up to 12 characters without thousands separators.",
+  "range": "Enter a whole number from 1 to 48.",
+  "empty": "Enter one measurement and the number of frets to see the layout.",
+  "layout": "Fret layout",
+  "nut": "Nut",
+  "guide": "Measure from the face of the nut to the center of each slot. The drawing is a preview, not a cutting template.",
+  "fret": "Fret",
+  "position": "From nut",
+  "gap": "From previous fret",
+  "copy": "Copy table",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "download": "Download CSV",
+  "reset": "Reset"
+}

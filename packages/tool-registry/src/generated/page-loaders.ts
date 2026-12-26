@@ -552,6 +552,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "fraction-calculator": () => import("@tool/fraction-calculator/page"),
   "freelance-rate-calculator": () =>
     import("@tool/freelance-rate-calculator/page"),
+  "fret-calculator": () => import("@tool/fret-calculator/page"),
   "fuel-cost-calculator": () => import("@tool/fuel-cost-calculator/page"),
   "fuel-economy-calculator": () => import("@tool/fuel-economy-calculator/page"),
   "fuse-bead-pattern-maker": () => import("@tool/fuse-bead-pattern-maker/page"),

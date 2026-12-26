@@ -1,0 +1,21 @@
+{
+  "measurements": "Mål på gripebrettet",
+  "scale": "Mensur",
+  "half": "Fra oversadel til 12. bånd",
+  "hint": "Endre ett av målene. De tre andre oppdateres automatisk.",
+  "count": "Antall bånd",
+  "invalid": "Skriv inn et positivt tall med høyst 12 tegn uten tusenskilletegn.",
+  "range": "Skriv inn et heltall fra 1 til 48.",
+  "empty": "Oppgi ett mål og antall bånd for å se båndplasseringen.",
+  "layout": "Båndplassering",
+  "nut": "Oversadel",
+  "guide": "Mål fra kanten av oversadelen som vender mot båndene, til midten av hvert båndspor. Tegningen er en forhåndsvisning og skal ikke brukes som sagmal.",
+  "fret": "Bånd",
+  "position": "Fra oversadelen",
+  "gap": "Fra forrige bånd",
+  "copy": "Kopier tabell",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "download": "Last ned CSV",
+  "reset": "Tilbakestill"
+}

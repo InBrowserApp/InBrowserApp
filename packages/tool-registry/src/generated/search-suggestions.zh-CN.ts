@@ -2153,6 +2153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "freelance-rate-calculator",
   },
   {
+    category: "music",
+    name: "吉他品位计算器",
+    slug: "fret-calculator",
+  },
+  {
     category: "finance",
     name: "油费计算器",
     slug: "fuel-cost-calculator",

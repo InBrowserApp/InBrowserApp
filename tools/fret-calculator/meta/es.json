@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de trastes",
+  "description": "Calcula la posición y separación de los trastes en mm y pulgadas a partir de la escala o la distancia al traste 12. Para guitarra, bajo y ukelele. Exporta a CSV."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo della posizione dei tasti",
+  "description": "Inserisci il diapason o la distanza dal capotasto al 12° tasto. Calcola le distanze in mm e pollici per chitarra, basso o ukulele ed esportale in CSV."
+}

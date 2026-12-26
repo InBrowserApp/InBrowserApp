@@ -1,0 +1,21 @@
+{
+  "measurements": "Afmetingen van de toets",
+  "scale": "Mensuur",
+  "half": "Topkam tot 12e fret",
+  "hint": "Wijzig één maat. De andere drie worden automatisch bijgewerkt.",
+  "count": "Aantal frets",
+  "invalid": "Vul een positief getal van maximaal 12 tekens in zonder scheidingstekens voor duizendtallen.",
+  "range": "Vul een geheel getal van 1 tot en met 48 in.",
+  "empty": "Vul één maat en het aantal frets in om de fretindeling te zien.",
+  "layout": "Fretindeling",
+  "nut": "Topkam",
+  "guide": "Meet vanaf de rand van de topkam aan de kant van de frets tot het midden van elke fretsleuf. De tekening is een voorbeeld en geen zaagmal.",
+  "fret": "Fret",
+  "position": "Vanaf de topkam",
+  "gap": "Vanaf de vorige fret",
+  "copy": "Tabel kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "download": "CSV downloaden",
+  "reset": "Herstellen"
+}

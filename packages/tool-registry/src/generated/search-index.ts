@@ -56041,6 +56041,143 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "fret-calculator",
+    category: "music",
+    secondaryCategories: ["3d-cad"],
+    icon: "guitar",
+    tags: [
+      "fret calculator",
+      "fret position",
+      "fret spacing",
+      "fret slot layout",
+      "scale length",
+      "guitar",
+      "bass",
+      "ukulele",
+      "luthier",
+      "fingerboard",
+      "12th fret",
+      "equal temperament",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مواضع الفريتات",
+        description:
+          "أدخل طول الوتر الفعّال أو المسافة إلى الفريت 12. احسب مواضع شقوق الفريتات وتباعدها بالملليمتر والبوصة للغيتار والباس واليوكليلي، ونزّل الجدول بصيغة CSV.",
+      },
+      de: {
+        name: "Bundrechner für Gitarre, Bass und Ukulele",
+        description:
+          "Berechne Bundpositionen und Abstände aus der Mensur oder dem Abstand zum 12. Bund. Alle Maße in Millimetern und Zoll, mit CSV-Export.",
+      },
+      en: {
+        name: "Fret Position Calculator",
+        description:
+          "Enter a scale length or the distance to the 12th fret. Get fret slot positions and spacing in millimeters and inches for guitar, bass or ukulele. Export as CSV.",
+      },
+      es: {
+        name: "Calculadora de trastes",
+        description:
+          "Calcula la posición y separación de los trastes en mm y pulgadas a partir de la escala o la distancia al traste 12. Para guitarra, bajo y ukelele. Exporta a CSV.",
+      },
+      fr: {
+        name: "Calculateur de position des frettes",
+        description:
+          "Saisissez le diapason ou la distance à la 12e frette. Calculez les positions et espacements en mm et en pouces pour guitare, basse ou ukulélé. Export CSV.",
+      },
+      he: {
+        name: "מחשבון מיקום שריגים",
+        description:
+          "הזינו את אורך הסקאלה או את המרחק לשריג ה־12. חשבו את מיקומי החריצים והמרווחים בגיטרה, בבס או ביוקולילי במילימטרים ובאינצ׳ים וייצאו לקובץ CSV.",
+      },
+      hi: {
+        name: "गिटार फ़्रेट पोज़िशन कैलकुलेटर",
+        description:
+          "स्केल लेंथ या 12वें फ़्रेट तक की दूरी भरें। गिटार, बास या यूकुलेले के फ़्रेट स्लॉट की जगह और अंतर मिलीमीटर और इंच में निकालें। तालिका CSV में डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Posisi Fret Gitar",
+        description:
+          "Masukkan panjang skala atau jarak dari nut ke fret ke-12. Hitung posisi dan jarak antaralur fret gitar, bas, atau ukulele dalam milimeter dan inci. Unduh tabel CSV.",
+      },
+      it: {
+        name: "Calcolo della posizione dei tasti",
+        description:
+          "Inserisci il diapason o la distanza dal capotasto al 12° tasto. Calcola le distanze in mm e pollici per chitarra, basso o ukulele ed esportale in CSV.",
+      },
+      ja: {
+        name: "フレット位置計算ツール",
+        description:
+          "スケール長またはナットから12フレットまでの距離を入力すると、ギター、ベース、ウクレレのフレット溝の位置と間隔をミリとインチで計算できます。CSV出力にも対応。",
+      },
+      ko: {
+        name: "기타 프렛 위치 계산기",
+        description:
+          "스케일 길이나 너트에서 12프렛까지의 거리를 입력하세요. 기타, 베이스, 우쿨렐레의 프렛 홈 위치와 간격을 밀리미터와 인치로 계산하고 CSV로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kedudukan Fret Gitar",
+        description:
+          "Masukkan panjang skala atau jarak dari nut ke fret ke-12. Kira kedudukan alur dan jarak antara fret gitar, bes atau ukulele dalam milimeter dan inci. Muat turun jadual CSV.",
+      },
+      nl: {
+        name: "Fretcalculator voor gitaar, bas en ukelele",
+        description:
+          "Vul de mensuur of de afstand tot de 12e fret in. Bereken de fretposities en tussenafstanden in millimeters en inches. Download de tabel als CSV.",
+      },
+      no: {
+        name: "Båndkalkulator for gitar, bass og ukulele",
+        description:
+          "Oppgi mensuren eller avstanden til 12. bånd. Beregn plasseringen av båndene og avstanden mellom dem i millimeter og tommer. Last ned tabellen som CSV.",
+      },
+      pl: {
+        name: "Kalkulator rozstawu progów",
+        description:
+          "Podaj menzurę lub odległość do 12. progu. Oblicz położenie i rozstaw progów gitary, basu lub ukulele w milimetrach i calach. Pobierz tabelę CSV.",
+      },
+      pt: {
+        name: "Calculadora de trastes",
+        description:
+          "Calcule os trastes pela escala ou distância até o 12º traste. Veja posições e intervalos em mm e polegadas para violão, guitarra, baixo ou ukulele. Exporte em CSV.",
+      },
+      ru: {
+        name: "Калькулятор разметки ладов",
+        description:
+          "Введите мензуру или расстояние до 12-го лада. Рассчитайте положение ладов и интервалы между ними в мм и дюймах для гитары, баса или укулеле. Скачайте CSV.",
+      },
+      sv: {
+        name: "Bandkalkylator för gitarr, bas och ukulele",
+        description:
+          "Ange mensuren eller avståndet till 12:e bandet. Beräkna bandens placering och inbördes avstånd i millimeter och tum. Ladda ned tabellen som CSV.",
+      },
+      th: {
+        name: "เครื่องคำนวณตำแหน่งเฟรตกีตาร์",
+        description:
+          "ป้อนความยาวสเกลหรือระยะจากนัทถึงเฟรตที่ 12 เพื่อหาตำแหน่งร่องเฟรตและระยะห่างของเฟรตกีตาร์ เบส หรืออูคูเลเล่ ทั้งหน่วยมิลลิเมตรและนิ้ว พร้อมดาวน์โหลด CSV",
+      },
+      tr: {
+        name: "Gitar Perde Aralığı Hesaplama",
+        description:
+          "Skala uzunluğunu veya 12. perdeye olan mesafeyi girin. Gitar, bas ve ukulele için perde yerlerini ve aralıklarını mm ve inç olarak hesaplayın. CSV indirin.",
+      },
+      vi: {
+        name: "Máy tính vị trí phím đàn guitar",
+        description:
+          "Nhập chiều dài dây hữu dụng hoặc khoảng cách từ lược đàn đến phím 12. Tính vị trí rãnh phím và khoảng cách giữa các phím của guitar, bass và ukulele theo milimét và inch. Tải bảng CSV.",
+      },
+      "zh-CN": {
+        name: "吉他品位计算器",
+        description:
+          "输入有效弦长或上弦枕到第 12 品的距离，计算吉他、贝斯或尤克里里指板上各品槽的中心位置和品距。可同时查看毫米和英寸数据，支持导出 CSV。",
+      },
+      "zh-TW": {
+        name: "吉他琴衍位置計算機",
+        description:
+          "輸入有效弦長或上弦枕到第 12 格琴衍的距離，計算吉他、貝斯或烏克麗麗的琴衍溝槽中心位置與間距。可同時查看毫米及英吋數據，並下載 CSV。",
+      },
+    },
+  },
+  {
     slug: "fuel-cost-calculator",
     category: "finance",
     icon: "fuel",

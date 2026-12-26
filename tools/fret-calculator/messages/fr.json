@@ -1,0 +1,21 @@
+{
+  "measurements": "Mesures de la touche",
+  "scale": "Diapason",
+  "half": "Du sillet à la 12e frette",
+  "hint": "Modifiez une mesure. Les trois autres se mettent à jour automatiquement.",
+  "count": "Nombre de frettes",
+  "invalid": "Saisissez un nombre positif de 12 caractères maximum, sans séparateur de milliers.",
+  "range": "Saisissez un nombre entier entre 1 et 48.",
+  "empty": "Indiquez une mesure et le nombre de frettes pour afficher le tracé.",
+  "layout": "Position des frettes",
+  "nut": "Sillet de tête",
+  "guide": "Mesurez du bord du sillet côté touche au centre de chaque rainure. Ce dessin est un aperçu et ne sert pas de gabarit de sciage.",
+  "fret": "Frette",
+  "position": "Depuis le sillet",
+  "gap": "Depuis la frette précédente",
+  "copy": "Copier le tableau",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "download": "Télécharger le CSV",
+  "reset": "Réinitialiser"
+}

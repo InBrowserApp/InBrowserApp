@@ -1,0 +1,21 @@
+{
+  "measurements": "Medidas del diapasón",
+  "scale": "Longitud de escala",
+  "half": "De la cejuela al traste 12",
+  "hint": "Modifica cualquier medida y las otras tres se actualizarán automáticamente.",
+  "count": "Número de trastes",
+  "invalid": "Introduce un número positivo de hasta 12 caracteres sin separadores de miles.",
+  "range": "Introduce un número entero del 1 al 48.",
+  "empty": "Introduce una medida y el número de trastes para ver la distribución.",
+  "layout": "Distribución de los trastes",
+  "nut": "Cejuela",
+  "guide": "Mide desde el borde de la cejuela que mira hacia los trastes hasta el centro de cada ranura. El dibujo es orientativo y no sirve de plantilla de corte.",
+  "fret": "Traste",
+  "position": "Desde la cejuela",
+  "gap": "Desde el traste anterior",
+  "copy": "Copiar tabla",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "download": "Descargar CSV",
+  "reset": "Restablecer"
+}

@@ -1,0 +1,21 @@
+{
+  "measurements": "Greppbrädans mått",
+  "scale": "Mensur",
+  "half": "Från översadeln till 12:e bandet",
+  "hint": "Ändra ett av måtten. De övriga tre uppdateras automatiskt.",
+  "count": "Antal band",
+  "invalid": "Ange ett positivt tal med högst 12 tecken utan tusentalsavgränsare.",
+  "range": "Ange ett heltal från 1 till 48.",
+  "empty": "Ange ett mått och antalet band för att se bandens placering.",
+  "layout": "Bandens placering",
+  "nut": "Översadel",
+  "guide": "Mät från översadelns kant mot banden till mitten av varje bandspår. Ritningen är en förhandsvisning och ska inte användas som sågmall.",
+  "fret": "Band",
+  "position": "Från översadeln",
+  "gap": "Från föregående band",
+  "copy": "Kopiera tabell",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "download": "Ladda ned CSV",
+  "reset": "Återställ"
+}

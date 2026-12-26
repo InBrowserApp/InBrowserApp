@@ -1,0 +1,21 @@
+{
+  "measurements": "Misure della tastiera",
+  "scale": "Diapason",
+  "half": "Dal capotasto al 12° tasto",
+  "hint": "Modifica una misura. Le altre tre si aggiornano automaticamente.",
+  "count": "Numero di tasti",
+  "invalid": "Inserisci un numero positivo di massimo 12 caratteri senza separatori delle migliaia.",
+  "range": "Inserisci un numero intero da 1 a 48.",
+  "empty": "Inserisci una misura e il numero di tasti per visualizzare le posizioni.",
+  "layout": "Posizione dei tasti",
+  "nut": "Capotasto",
+  "guide": "Misura dal bordo del capotasto rivolto verso i tasti fino al centro di ogni solco. Il disegno è solo un’anteprima e non va usato come dima di taglio.",
+  "fret": "Tasto",
+  "position": "Dal capotasto",
+  "gap": "Dal tasto precedente",
+  "copy": "Copia tabella",
+  "copied": "Copiato",
+  "failed": "Impossibile copiare",
+  "download": "Scarica CSV",
+  "reset": "Ripristina"
+}

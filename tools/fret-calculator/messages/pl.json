@@ -1,0 +1,21 @@
+{
+  "measurements": "Wymiary podstrunnicy",
+  "scale": "Menzura",
+  "half": "Od siodełka do 12. progu",
+  "hint": "Zmień dowolny wymiar. Pozostałe trzy zaktualizują się automatycznie.",
+  "count": "Liczba progów",
+  "invalid": "Wpisz liczbę dodatnią o długości do 12 znaków, bez separatorów tysięcy.",
+  "range": "Wpisz liczbę całkowitą od 1 do 48.",
+  "empty": "Podaj jeden wymiar i liczbę progów, aby zobaczyć ich rozmieszczenie.",
+  "layout": "Rozmieszczenie progów",
+  "nut": "Siodełko",
+  "guide": "Mierz od krawędzi siodełka po stronie progów do środka każdego nacięcia. Rysunek jest poglądowy i nie służy jako szablon do cięcia.",
+  "fret": "Próg",
+  "position": "Od siodełka",
+  "gap": "Od poprzedniego progu",
+  "copy": "Kopiuj tabelę",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "download": "Pobierz CSV",
+  "reset": "Przywróć domyślne"
+}

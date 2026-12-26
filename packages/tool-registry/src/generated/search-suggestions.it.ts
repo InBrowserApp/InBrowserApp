@@ -2153,6 +2153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "freelance-rate-calculator",
   },
   {
+    category: "music",
+    name: "Calcolo della posizione dei tasti",
+    slug: "fret-calculator",
+  },
+  {
     category: "finance",
     name: "Calcolo del costo del carburante",
     slug: "fuel-cost-calculator",
