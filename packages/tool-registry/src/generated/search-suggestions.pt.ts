@@ -4203,6 +4203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "text",
+    name: "Extrair números de um texto",
+    slug: "number-extractor",
+  },
+  {
     category: "math",
     name: "Gerador de reta numérica",
     slug: "number-line-generator",

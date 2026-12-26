@@ -1,0 +1,22 @@
+{
+  "format": "Getalnotatie",
+  "digits": "Cijferreeksen",
+  "point": "Decimale punt",
+  "comma": "Decimale komma",
+  "input": "Brontekst",
+  "placeholder": "Plak bestelcodes, meetwaarden of notities",
+  "example": "Voorbeeld proberen",
+  "sample": "Bestelling A007, stelling B12\nVerschil: -3.50 kg\nBestelling A007",
+  "clear": "Wissen",
+  "unique": "Duplicaten verwijderen",
+  "output": "Gevonden getallen",
+  "empty": "Eén getal per regel",
+  "none": "Geen getallen gevonden.",
+  "limit": "Gebruik maximaal 100.000 tekens tegelijk.",
+  "counts": "Gevonden: {total} · Vermeld: {count}",
+  "copy": "Getallen kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "download": "TXT downloaden",
+  "preview": "Je ziet alleen de eerste 2.000 resultaten. Bij kopiëren of downloaden krijg je de volledige lijst."
+}

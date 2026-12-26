@@ -1,0 +1,4 @@
+{
+  "name": "Estrarre numeri da un testo",
+  "description": "Estrai sequenze di cifre o numeri decimali con segno in una colonna. Mantieni gli zeri iniziali, rimuovi i duplicati e copia o scarica l’elenco."
+}

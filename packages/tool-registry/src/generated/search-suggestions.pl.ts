@@ -4203,6 +4203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "text",
+    name: "Wyodrębnianie liczb z tekstu",
+    slug: "number-extractor",
+  },
+  {
     category: "math",
     name: "Generator osi liczbowej",
     slug: "number-line-generator",

@@ -1,0 +1,22 @@
+{
+  "format": "数字格式",
+  "digits": "连续数字",
+  "point": "小数点用圆点",
+  "comma": "小数点用逗号",
+  "input": "源文本",
+  "placeholder": "粘贴订单号、测量值或笔记",
+  "example": "试用示例",
+  "sample": "订单 A007，货架 B12\n变化量：-3.50 kg\n订单 A007",
+  "clear": "清空",
+  "unique": "去除重复项",
+  "output": "提取的数字",
+  "empty": "每行一个数字",
+  "none": "未找到数字。",
+  "limit": "每次最多输入 100,000 个字符。",
+  "counts": "找到 {total} 个 · 列出 {count} 个",
+  "copy": "复制数字",
+  "copied": "已复制",
+  "copyFailed": "复制失败",
+  "download": "下载 TXT",
+  "preview": "仅显示前 2,000 条结果。复制或下载时会包含完整列表。"
+}

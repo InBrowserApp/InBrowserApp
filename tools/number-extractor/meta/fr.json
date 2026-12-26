@@ -1,0 +1,4 @@
+{
+  "name": "Extraire les nombres d’un texte",
+  "description": "Regroupez les suites de chiffres ou les nombres décimaux signés dans une colonne. Gardez les zéros initiaux, supprimez les doublons et copiez ou téléchargez la liste."
+}

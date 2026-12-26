@@ -4203,6 +4203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-base-converter",
   },
   {
+    category: "text",
+    name: "Metinden Sayıları Ayıklama",
+    slug: "number-extractor",
+  },
+  {
     category: "math",
     name: "Sayı Doğrusu Oluşturucu",
     slug: "number-line-generator",

@@ -1,0 +1,22 @@
+{
+  "format": "Formato numerico",
+  "digits": "Sequenze di cifre",
+  "point": "Punto decimale",
+  "comma": "Virgola decimale",
+  "input": "Testo di origine",
+  "placeholder": "Incolla codici ordine, misure o appunti",
+  "example": "Prova esempio",
+  "sample": "Ordine A007, scaffale B12\nVariazione: -3.50 kg\nOrdine A007",
+  "clear": "Cancella",
+  "unique": "Rimuovi duplicati",
+  "output": "Numeri estratti",
+  "empty": "Un numero per riga",
+  "none": "Nessun numero trovato.",
+  "limit": "Usa fino a 100.000 caratteri alla volta.",
+  "counts": "Trovati {total} · Elencati {count}",
+  "copy": "Copia numeri",
+  "copied": "Copiato",
+  "copyFailed": "Copia non riuscita",
+  "download": "Scarica TXT",
+  "preview": "Sono visibili solo i primi 2.000 risultati. Quando copi o scarichi, ottieni l’elenco completo."
+}
