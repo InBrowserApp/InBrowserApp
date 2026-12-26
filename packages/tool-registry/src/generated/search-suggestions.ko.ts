@@ -313,6 +313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ass-subtitle-preview",
   },
   {
+    category: "image",
+    name: "천체사진 노출 시간 계산기",
+    slug: "astrophotography-exposure-calculator",
+  },
+  {
     category: "math",
     name: "출석률 계산기",
     slug: "attendance-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Esposizione per astrofotografia",
+  "description": "Stima il tempo di scatto per stelle e Via Lattea su treppiede fisso. Usa la regola NPF semplificata con focale, apertura e dimensione dei pixel per limitare le scie."
+}

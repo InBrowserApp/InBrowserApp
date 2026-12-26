@@ -1,0 +1,21 @@
+{
+  "camera": "Kamera dan lensa",
+  "focal": "Jarak fokus sebenar",
+  "aperture": "Apertur (nombor f)",
+  "method": "Input jarak piksel",
+  "sensor": "Dimensi sensor",
+  "direct": "Jarak piksel diketahui",
+  "width": "Lebar sensor",
+  "pixels": "Lebar imej dalam piksel",
+  "pitch": "Jarak piksel",
+  "full": "Bingkai penuh",
+  "hint": "Gunakan lebar imej beresolusi penuh dalam piksel. Pratetap hanya menetapkan lebar sensor yang lazim.",
+  "estimate": "Anggaran dedahan NPF",
+  "setting": "Tetapan pengatup yang dicadangkan",
+  "faster": "Gunakan masa pengatup lebih pendek daripada 1/8000 saat.",
+  "note": "Untuk tripod tetap tanpa penjejakan. Periksa gambar ujian pada 100% dan pendekkan dedahan jika bintang kelihatan memanjang.",
+  "positive": "Masukkan nombor lebih besar daripada sifar.",
+  "whole": "Masukkan nombor bulat positif.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh"
+}

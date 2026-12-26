@@ -1,0 +1,4 @@
+{
+  "name": "Exposición para astrofotografía",
+  "description": "Estima el tiempo de obturación para estrellas y la Vía Láctea con trípode fijo. Usa la regla NPF simplificada con distancia focal, apertura y tamaño de píxel para limitar las trazas."
+}

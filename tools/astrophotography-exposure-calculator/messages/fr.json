@@ -1,0 +1,21 @@
+{
+  "camera": "Boîtier et objectif",
+  "focal": "Focale réelle",
+  "aperture": "Ouverture (nombre f)",
+  "method": "Pas des pixels",
+  "sensor": "Dimensions du capteur",
+  "direct": "Pas des pixels connu",
+  "width": "Largeur du capteur",
+  "pixels": "Largeur de l’image",
+  "pitch": "Pas des pixels",
+  "full": "Plein format",
+  "hint": "Indiquez la largeur de l’image en pixels à pleine résolution. Les préréglages ne renseignent qu’une largeur de capteur courante.",
+  "estimate": "Temps de pose estimé par la règle NPF",
+  "setting": "Vitesse conseillée",
+  "faster": "Utilisez un temps de pose inférieur à 1/8000 s.",
+  "note": "Pour un trépied fixe sans suivi. Examinez une photo d’essai à 100 % et raccourcissez la pose si les étoiles semblent allongées.",
+  "positive": "Saisissez un nombre supérieur à zéro.",
+  "whole": "Saisissez un entier supérieur à zéro.",
+  "clear": "Effacer",
+  "example": "Charger l’exemple"
+}

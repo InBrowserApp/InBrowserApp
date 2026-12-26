@@ -1,0 +1,4 @@
+{
+  "name": "Astrophotography Exposure Calculator",
+  "description": "Estimate shutter time for stars and the Milky Way on a fixed tripod. Use the simplified NPF rule with focal length, aperture and pixel pitch to limit star trails."
+}

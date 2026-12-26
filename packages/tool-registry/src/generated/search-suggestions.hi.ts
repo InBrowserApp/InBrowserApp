@@ -313,6 +313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ass-subtitle-preview",
   },
   {
+    category: "image",
+    name: "एस्ट्रोफोटोग्राफी एक्सपोज़र कैलकुलेटर",
+    slug: "astrophotography-exposure-calculator",
+  },
+  {
     category: "math",
     name: "उपस्थिति कैलकुलेटर",
     slug: "attendance-calculator",

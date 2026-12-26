@@ -1,0 +1,21 @@
+{
+  "camera": "Câmera e lente",
+  "focal": "Distância focal real",
+  "aperture": "Abertura (número f)",
+  "method": "Entrada do tamanho do pixel",
+  "sensor": "Dimensões do sensor",
+  "direct": "Tamanho do pixel conhecido",
+  "width": "Largura do sensor",
+  "pixels": "Largura da imagem",
+  "pitch": "Tamanho do pixel",
+  "full": "Full frame",
+  "hint": "Use a largura em pixels da imagem em resolução total. As predefinições apenas ajustam uma largura típica de sensor.",
+  "estimate": "Exposição estimada pela NPF",
+  "setting": "Velocidade sugerida",
+  "faster": "Use um tempo de obturação menor que 1/8000 s.",
+  "note": "Para tripé fixo sem rastreamento. Confira uma foto de teste a 100% e reduza a exposição se as estrelas parecerem alongadas.",
+  "positive": "Informe um número maior que zero.",
+  "whole": "Informe um número inteiro positivo.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo"
+}

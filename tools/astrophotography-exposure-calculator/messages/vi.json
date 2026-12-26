@@ -1,0 +1,21 @@
+{
+  "camera": "Máy ảnh và ống kính",
+  "focal": "Tiêu cự thực",
+  "aperture": "Khẩu độ (số f)",
+  "method": "Cách nhập khoảng cách điểm ảnh",
+  "sensor": "Kích thước cảm biến",
+  "direct": "Đã biết khoảng cách điểm ảnh",
+  "width": "Chiều rộng cảm biến",
+  "pixels": "Số pixel theo chiều rộng ảnh",
+  "pitch": "Khoảng cách điểm ảnh",
+  "full": "Full-frame",
+  "hint": "Dùng số pixel theo chiều rộng ảnh ở độ phân giải đầy đủ. Giá trị đặt sẵn chỉ xác định chiều rộng cảm biến thường gặp.",
+  "estimate": "Thời gian phơi sáng ước tính theo NPF",
+  "setting": "Thiết lập màn trập đề xuất",
+  "faster": "Dùng thời gian màn trập ngắn hơn 1/8000 giây.",
+  "note": "Dành cho chân máy cố định không theo dõi sao. Kiểm tra ảnh thử ở mức 100% và giảm thời gian phơi sáng nếu sao bị kéo dài.",
+  "positive": "Nhập số lớn hơn 0.",
+  "whole": "Nhập số nguyên dương.",
+  "clear": "Xóa",
+  "example": "Dùng ví dụ"
+}

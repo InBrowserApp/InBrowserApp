@@ -1,0 +1,21 @@
+{
+  "camera": "Camera and lens",
+  "focal": "Actual focal length",
+  "aperture": "Aperture (f-number)",
+  "method": "Pixel pitch input",
+  "sensor": "Sensor dimensions",
+  "direct": "Known pixel pitch",
+  "width": "Sensor width",
+  "pixels": "Image width",
+  "pitch": "Pixel pitch",
+  "full": "Full frame",
+  "hint": "Use the full-resolution image width in pixels. Presets only set a typical sensor width.",
+  "estimate": "NPF exposure estimate",
+  "setting": "Suggested shutter setting",
+  "faster": "Use a shutter time shorter than 1/8000 s.",
+  "note": "For a fixed tripod without tracking. Check a test shot at 100% and shorten the exposure if stars look elongated.",
+  "positive": "Enter a number greater than zero.",
+  "whole": "Enter a positive whole number.",
+  "clear": "Clear",
+  "example": "Load example"
+}

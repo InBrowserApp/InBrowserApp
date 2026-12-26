@@ -313,6 +313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ass-subtitle-preview",
   },
   {
+    category: "image",
+    name: "Belichting voor astrofotografie",
+    slug: "astrophotography-exposure-calculator",
+  },
+  {
     category: "math",
     name: "Aanwezigheid berekenen",
     slug: "attendance-calculator",

@@ -1,0 +1,21 @@
+{
+  "camera": "Kamera och objektiv",
+  "focal": "Faktisk brännvidd",
+  "aperture": "Bländare (f-tal)",
+  "method": "Ange pixelstorlek via",
+  "sensor": "Sensormått",
+  "direct": "Känd pixelstorlek",
+  "width": "Sensorbredd",
+  "pixels": "Bildbredd",
+  "pitch": "Pixelstorlek",
+  "full": "Fullformat",
+  "hint": "Använd bildens bredd i pixlar vid full upplösning. Förvalen anger bara en typisk sensorbredd.",
+  "estimate": "Uppskattad NPF-tid",
+  "setting": "Föreslagen slutartid",
+  "faster": "Använd en slutartid kortare än 1/8000 s.",
+  "note": "För fast stativ utan följning. Kontrollera en testbild i 100 % och korta tiden om stjärnorna ser utdragna ut.",
+  "positive": "Ange ett tal större än noll.",
+  "whole": "Ange ett positivt heltal.",
+  "clear": "Rensa",
+  "example": "Ladda exempel"
+}

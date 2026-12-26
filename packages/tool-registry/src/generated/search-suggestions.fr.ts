@@ -313,6 +313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ass-subtitle-preview",
   },
   {
+    category: "image",
+    name: "Temps de pose en astrophotographie",
+    slug: "astrophotography-exposure-calculator",
+  },
+  {
     category: "math",
     name: "Calculateur de présence",
     slug: "attendance-calculator",
