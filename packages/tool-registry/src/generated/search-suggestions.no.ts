@@ -2148,6 +2148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "freelance-rate-calculator",
   },
   {
+    category: "music",
+    name: "Båndkalkulator for gitar, bass og ukulele",
+    slug: "fret-calculator",
+  },
+  {
     category: "finance",
     name: "Drivstoffkalkulator",
     slug: "fuel-cost-calculator",

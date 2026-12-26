@@ -1,0 +1,4 @@
+{
+  "name": "Bundrechner für Gitarre, Bass und Ukulele",
+  "description": "Berechne Bundpositionen und Abstände aus der Mensur oder dem Abstand zum 12. Bund. Alle Maße in Millimetern und Zoll, mit CSV-Export."
+}

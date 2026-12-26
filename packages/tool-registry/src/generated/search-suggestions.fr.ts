@@ -2148,6 +2148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "freelance-rate-calculator",
   },
   {
+    category: "music",
+    name: "Calculateur de position des frettes",
+    slug: "fret-calculator",
+  },
+  {
     category: "finance",
     name: "Calcul du coût du carburant",
     slug: "fuel-cost-calculator",

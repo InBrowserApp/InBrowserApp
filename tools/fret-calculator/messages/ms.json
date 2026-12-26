@@ -1,0 +1,21 @@
+{
+  "measurements": "Ukuran papan jari",
+  "scale": "Panjang skala",
+  "half": "Nut ke fret ke-12",
+  "hint": "Ubah mana-mana ukuran. Tiga ukuran lain akan dikemas kini secara automatik.",
+  "count": "Bilangan fret",
+  "invalid": "Masukkan nombor positif sehingga 12 aksara tanpa pemisah ribu.",
+  "range": "Masukkan nombor bulat dari 1 hingga 48.",
+  "empty": "Masukkan satu ukuran dan bilangan fret untuk melihat susun atur.",
+  "layout": "Susun atur fret",
+  "nut": "Nut",
+  "guide": "Ukur dari tepi nut yang menghadap fret ke tengah setiap alur. Rajah ini untuk pratonton sahaja dan tidak boleh digunakan sebagai templat pemotongan.",
+  "fret": "Fret",
+  "position": "Dari nut",
+  "gap": "Dari fret sebelumnya",
+  "copy": "Salin jadual",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Muat turun CSV",
+  "reset": "Tetapkan semula"
+}

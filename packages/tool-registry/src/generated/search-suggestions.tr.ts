@@ -2148,6 +2148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "freelance-rate-calculator",
   },
   {
+    category: "music",
+    name: "Gitar Perde Aralığı Hesaplama",
+    slug: "fret-calculator",
+  },
+  {
     category: "finance",
     name: "Yakıt Maliyeti Hesaplama",
     slug: "fuel-cost-calculator",

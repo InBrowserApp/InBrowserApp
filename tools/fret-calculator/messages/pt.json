@@ -1,0 +1,21 @@
+{
+  "measurements": "Medidas da escala",
+  "scale": "Comprimento da escala",
+  "half": "Da pestana ao 12º traste",
+  "hint": "Altere qualquer medida. As outras três serão atualizadas automaticamente.",
+  "count": "Número de trastes",
+  "invalid": "Digite um número positivo de até 12 caracteres sem separadores de milhar.",
+  "range": "Digite um número inteiro de 1 a 48.",
+  "empty": "Informe uma medida e o número de trastes para ver a distribuição.",
+  "layout": "Posição dos trastes",
+  "nut": "Pestana",
+  "guide": "Meça da borda da pestana voltada para os trastes até o centro de cada ranhura. O desenho é uma prévia e não deve ser usado como gabarito de corte.",
+  "fret": "Traste",
+  "position": "A partir da pestana",
+  "gap": "A partir do traste anterior",
+  "copy": "Copiar tabela",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar",
+  "download": "Baixar CSV",
+  "reset": "Redefinir"
+}

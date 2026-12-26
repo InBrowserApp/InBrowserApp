@@ -1,0 +1,21 @@
+{
+  "measurements": "Klavye ölçüleri",
+  "scale": "Skala uzunluğu",
+  "half": "Üst eşikten 12. perdeye",
+  "hint": "Herhangi bir ölçüyü değiştirin. Diğer üçü otomatik olarak güncellenir.",
+  "count": "Perde sayısı",
+  "invalid": "Binlik ayırıcı kullanmadan en fazla 12 karakterlik pozitif bir sayı girin.",
+  "range": "1 ile 48 arasında bir tam sayı girin.",
+  "empty": "Perde yerlerini görmek için bir ölçü ve perde sayısını girin.",
+  "layout": "Perde yerleşimi",
+  "nut": "Üst eşik",
+  "guide": "Üst eşiğin perdelere bakan kenarından her kanalın merkezine kadar ölçün. Çizim ön izleme amaçlıdır, kesim şablonu olarak kullanmayın.",
+  "fret": "Perde",
+  "position": "Üst eşikten",
+  "gap": "Önceki perdeden",
+  "copy": "Tabloyu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "download": "CSV indir",
+  "reset": "Sıfırla"
+}

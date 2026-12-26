@@ -1,0 +1,21 @@
+{
+  "measurements": "Griffbrettmaße",
+  "scale": "Mensur",
+  "half": "Sattel bis 12. Bund",
+  "hint": "Ändere einen der vier Werte. Die anderen drei werden automatisch aktualisiert.",
+  "count": "Anzahl der Bünde",
+  "invalid": "Gib eine positive Zahl mit höchstens 12 Zeichen ohne Tausendertrennzeichen ein.",
+  "range": "Gib eine ganze Zahl von 1 bis 48 ein.",
+  "empty": "Gib ein Maß und die Anzahl der Bünde ein, um die Bundpositionen zu sehen.",
+  "layout": "Bundpositionen",
+  "nut": "Sattel",
+  "guide": "Miss von der griffbrettseitigen Sattelkante bis zur Mitte jedes Bundschlitzes. Die Zeichnung ist nur eine Vorschau und keine Sägeschablone.",
+  "fret": "Bund",
+  "position": "Ab Sattel",
+  "gap": "Ab vorigem Bund",
+  "copy": "Tabelle kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "download": "CSV herunterladen",
+  "reset": "Zurücksetzen"
+}

@@ -1,0 +1,21 @@
+{
+  "measurements": "Kích thước mặt phím",
+  "scale": "Chiều dài dây hữu dụng",
+  "half": "Từ lược đàn đến phím 12",
+  "hint": "Sửa một số đo, ba số đo còn lại sẽ tự cập nhật.",
+  "count": "Số phím",
+  "invalid": "Nhập số dương dài tối đa 12 ký tự, không dùng dấu phân cách hàng nghìn.",
+  "range": "Nhập số nguyên từ 1 đến 48.",
+  "empty": "Nhập một số đo và số phím để xem sơ đồ.",
+  "layout": "Sơ đồ bố trí phím",
+  "nut": "Lược đàn",
+  "guide": "Đo từ mép lược đàn phía mặt phím đến tâm từng rãnh. Sơ đồ chỉ để xem trước, không dùng làm dưỡng cắt rãnh.",
+  "fret": "Phím",
+  "position": "Từ lược đàn",
+  "gap": "Từ phím trước",
+  "copy": "Sao chép bảng",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "download": "Tải CSV",
+  "reset": "Đặt lại"
+}

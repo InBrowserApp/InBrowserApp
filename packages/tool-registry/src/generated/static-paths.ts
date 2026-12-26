@@ -39470,6 +39470,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "fret-calculator",
+    language: "ar",
+  },
+  {
+    slug: "fret-calculator",
+    language: "de",
+  },
+  {
+    slug: "fret-calculator",
+    language: "en",
+  },
+  {
+    slug: "fret-calculator",
+    language: "es",
+  },
+  {
+    slug: "fret-calculator",
+    language: "fr",
+  },
+  {
+    slug: "fret-calculator",
+    language: "he",
+  },
+  {
+    slug: "fret-calculator",
+    language: "hi",
+  },
+  {
+    slug: "fret-calculator",
+    language: "id",
+  },
+  {
+    slug: "fret-calculator",
+    language: "it",
+  },
+  {
+    slug: "fret-calculator",
+    language: "ja",
+  },
+  {
+    slug: "fret-calculator",
+    language: "ko",
+  },
+  {
+    slug: "fret-calculator",
+    language: "ms",
+  },
+  {
+    slug: "fret-calculator",
+    language: "nl",
+  },
+  {
+    slug: "fret-calculator",
+    language: "no",
+  },
+  {
+    slug: "fret-calculator",
+    language: "pl",
+  },
+  {
+    slug: "fret-calculator",
+    language: "pt",
+  },
+  {
+    slug: "fret-calculator",
+    language: "ru",
+  },
+  {
+    slug: "fret-calculator",
+    language: "sv",
+  },
+  {
+    slug: "fret-calculator",
+    language: "th",
+  },
+  {
+    slug: "fret-calculator",
+    language: "tr",
+  },
+  {
+    slug: "fret-calculator",
+    language: "vi",
+  },
+  {
+    slug: "fret-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "fret-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "fuel-cost-calculator",
     language: "ar",
   },

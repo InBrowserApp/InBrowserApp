@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de position des frettes",
+  "description": "Saisissez le diapason ou la distance à la 12e frette. Calculez les positions et espacements en mm et en pouces pour guitare, basse ou ukulélé. Export CSV."
+}
