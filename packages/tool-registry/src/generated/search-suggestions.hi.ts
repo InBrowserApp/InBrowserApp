@@ -583,6 +583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bcrypt-hash-password-verifier",
   },
   {
+    category: "3d-cad",
+    name: "बेंड अलाउंस कैलकुलेटर",
+    slug: "bend-allowance-calculator",
+  },
+  {
     category: "text",
     name: "संदर्भ सूची कन्वर्टर",
     slug: "bibliography-converter",

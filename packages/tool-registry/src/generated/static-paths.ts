@@ -10674,6 +10674,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bend-allowance-calculator",
+    language: "ar",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "de",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "en",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "es",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "fr",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "he",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "hi",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "id",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "it",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "ja",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "ko",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "ms",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "nl",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "no",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "pl",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "pt",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "ru",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "sv",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "th",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "tr",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "vi",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "bend-allowance-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bibliography-converter",
     language: "ar",
   },

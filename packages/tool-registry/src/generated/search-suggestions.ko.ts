@@ -583,6 +583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bcrypt-hash-password-verifier",
   },
   {
+    category: "3d-cad",
+    name: "굽힘 여유 계산기",
+    slug: "bend-allowance-calculator",
+  },
+  {
     category: "text",
     name: "참고문헌 형식 변환기",
     slug: "bibliography-converter",

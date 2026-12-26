@@ -583,6 +583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bcrypt-hash-password-verifier",
   },
   {
+    category: "3d-cad",
+    name: "Calculateur de pliage de tôle",
+    slug: "bend-allowance-calculator",
+  },
+  {
     category: "text",
     name: "Convertisseur de références bibliographiques",
     slug: "bibliography-converter",
