@@ -6,7 +6,7 @@ Teilst du die lange Seite eines **1.200 × 900 px** großen Bildes in 12, entste
 
 ## Quadratische Zellen oder feste Zeilen- und Spaltenzahl?
 
-Quadratische Zellen beginnen oben links. Passen keine ganzen Quadrate, ist die letzte Zeile oder Spalte angeschnitten. Das Foto bleibt erhalten. Für ein exaktes Seitenverhältnis nutze zuerst den [Bildzuschnitt](../image-cropper/).
+Quadratische Zellen beginnen oben links. Geht die kürzere Seite nicht genau auf, bleibt am Rand eine unvollständige Zeile oder Spalte. Das Foto bleibt erhalten. Für ein exaktes Seitenverhältnis nutze zuerst den [Bildzuschnitt](../image-cropper/).
 
 Wähle Zeilen und Spalten für gleichmäßige Teilungen auf jeder Achse. Bei jeweils 3 liegen Hilfslinien auf den Dritteln zur Prüfung der Bildkomposition. Die Zellen können rechteckig sein. Für ein leeres Zeichenblatt nutze den [Karopapiergenerator](../graph-paper-generator/).
 

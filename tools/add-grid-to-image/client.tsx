@@ -51,14 +51,10 @@ export default function AddGridToImage({
       }
       if (id !== sequence.current) return
       const photo = await loadStillPhotoSource(input, undefined, fits)
-      if (id !== sequence.current || !fits(photo)) {
+      const small = Math.min(photo.width, photo.height) < 4
+      if (id !== sequence.current || !fits(photo) || small) {
         photo.cleanup?.()
-        if (id === sequence.current) setStatus("failed")
-        return
-      }
-      if (Math.min(photo.width, photo.height) < 4) {
-        photo.cleanup?.()
-        setStatus("small")
+        if (id === sequence.current) setStatus(small ? "small" : "failed")
         return
       }
       setImage({ ...photo, id, name: file?.name ?? m.sampleName })
@@ -67,6 +63,7 @@ export default function AddGridToImage({
       if (id === sequence.current) setStatus("failed")
     }
   }
+  const loading = status === "loading"
   return (
     <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere]">
       <FileDropPicker
@@ -81,19 +78,18 @@ export default function AddGridToImage({
       />
       {status && (
         <p
-          role={status !== "loading" ? "alert" : "status"}
-          className={
-            status !== "loading" ? "text-sm text-destructive" : "text-sm"
-          }
+          role={!loading ? "alert" : "status"}
+          className={!loading ? "text-sm text-destructive" : "text-sm"}
         >
           {m[status]}
         </p>
       )}
-      {image && <Editor key={image.id} photo={image} m={m} />}
+      {image && <Editor key={image.id} photo={image} m={m} loading={loading} />}
     </div>
   )
 }
-function Editor({ photo, m }: { photo: Photo; m: Messages }) {
+type EditorProps = { photo: Photo; m: Messages; loading: boolean }
+function Editor({ photo, m, loading }: EditorProps) {
   const canvas = useRef<HTMLCanvasElement>(null)
   const [settings, set] = useState(() => defaults(photo))
   const [failed, setFailed] = useState(false)
@@ -284,7 +280,7 @@ function Editor({ photo, m }: { photo: Photo; m: Messages }) {
           {m.reset}
         </Button>
         <Button
-          disabled={!color || failed}
+          disabled={loading || !color || failed}
           className="h-auto min-h-11 max-w-full whitespace-normal"
           onClick={save}
         >
