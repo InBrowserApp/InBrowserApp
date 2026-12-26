@@ -214,6 +214,7 @@
     "@tool/color-mixer": "workspace:*",
     "@tool/color-palette-generator": "workspace:*",
     "@tool/color-picker": "workspace:*",
+    "@tool/combine-excel-sheets": "workspace:*",
     "@tool/comic-image-extractor": "workspace:*",
     "@tool/comma-separated-list-converter": "workspace:*",
     "@tool/compare-excel-csv": "workspace:*",

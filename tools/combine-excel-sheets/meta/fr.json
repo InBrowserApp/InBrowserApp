@@ -1,0 +1,4 @@
+{
+  "name": "Combiner des feuilles Excel",
+  "description": "Fusionnez les feuilles d’un classeur XLSX en une seule. Faites correspondre les colonnes par en-tête, prévisualisez les lignes et ajoutez si besoin le nom de la feuille source. Traitement local."
+}

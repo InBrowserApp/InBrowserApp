@@ -1,0 +1,4 @@
+{
+  "name": "Excel-werkbladen combineren",
+  "description": "Voeg werkbladen uit één XLSX-werkmap samen tot één blad. Koppel kolommen op koptekst, bekijk rijen en voeg eventueel de naam van het bronblad toe. Werkt lokaal."
+}

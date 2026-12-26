@@ -1,0 +1,4 @@
+{
+  "name": "Gabungkan Lembar Excel Menjadi Satu",
+  "description": "Gabungkan lembar kerja dari satu buku kerja XLSX. Cocokkan kolom berdasarkan header, pratinjau baris, dan tambahkan nama lembar sumber jika perlu. Diproses secara lokal."
+}

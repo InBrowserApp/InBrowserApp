@@ -1,0 +1,4 @@
+{
+  "name": "Combine Excel Sheets into One",
+  "description": "Merge worksheets from one XLSX workbook into a single sheet. Match columns by header, preview rows and optionally include the source sheet name. Works locally."
+}

@@ -1038,6 +1038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "color-picker",
   },
   {
+    category: "spreadsheet",
+    name: "Excel-werkbladen combineren",
+    slug: "combine-excel-sheets",
+  },
+  {
     category: "ebook",
     name: "Afbeeldingen uit strips halen",
     slug: "comic-image-extractor",

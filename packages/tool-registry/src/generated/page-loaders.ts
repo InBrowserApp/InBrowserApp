@@ -268,6 +268,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "color-mixer": () => import("@tool/color-mixer/page"),
   "color-palette-generator": () => import("@tool/color-palette-generator/page"),
   "color-picker": () => import("@tool/color-picker/page"),
+  "combine-excel-sheets": () => import("@tool/combine-excel-sheets/page"),
   "comic-image-extractor": () => import("@tool/comic-image-extractor/page"),
   "comma-separated-list-converter": () =>
     import("@tool/comma-separated-list-converter/page"),

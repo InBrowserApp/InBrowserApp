@@ -1,0 +1,4 @@
+{
+  "name": "Połącz arkusze Excel w jeden",
+  "description": "Połącz arkusze z jednego skoroszytu XLSX według nagłówków kolumn. Wyświetl podgląd wierszy i opcjonalnie dodaj nazwę arkusza źródłowego. Przetwarzanie odbywa się lokalnie."
+}

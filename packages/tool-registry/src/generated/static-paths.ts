@@ -19046,6 +19046,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "combine-excel-sheets",
+    language: "ar",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "de",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "en",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "es",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "fr",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "he",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "hi",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "id",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "it",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "ja",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "ko",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "ms",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "nl",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "no",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "pl",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "pt",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "ru",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "sv",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "th",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "tr",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "vi",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "zh-CN",
+  },
+  {
+    slug: "combine-excel-sheets",
+    language: "zh-TW",
+  },
+  {
     slug: "comic-image-extractor",
     language: "ar",
   },
