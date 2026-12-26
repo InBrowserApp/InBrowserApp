@@ -4594,6 +4594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Kemampuan Sewa",
+    slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Rental Yield",
     slug: "rental-yield-calculator",
   },

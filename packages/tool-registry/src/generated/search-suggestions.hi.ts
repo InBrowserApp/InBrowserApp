@@ -4594,6 +4594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "किराया वहन क्षमता कैलकुलेटर",
+    slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
     name: "रेंटल यील्ड कैलकुलेटर",
     slug: "rental-yield-calculator",
   },

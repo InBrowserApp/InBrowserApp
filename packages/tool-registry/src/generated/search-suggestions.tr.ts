@@ -4594,6 +4594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kira Bütçesi Hesaplayıcı",
+    slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
     name: "Kira Getirisi Hesaplama",
     slug: "rental-yield-calculator",
   },

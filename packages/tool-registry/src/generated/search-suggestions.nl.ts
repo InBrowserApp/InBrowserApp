@@ -4594,6 +4594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Huur­budgetcalculator",
+    slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
     name: "Huurrendement berekenen",
     slug: "rental-yield-calculator",
   },

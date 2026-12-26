@@ -4594,6 +4594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "월세 부담 가능액 계산기",
+    slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
     name: "임대 수익률 계산기",
     slug: "rental-yield-calculator",
   },

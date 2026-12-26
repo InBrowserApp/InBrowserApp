@@ -84458,6 +84458,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rent-affordability-calculator",
+    language: "ar",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "de",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "en",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "es",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "fr",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "he",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "hi",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "id",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "it",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "ja",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "ko",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "ms",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "nl",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "no",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "pl",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "pt",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "ru",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "sv",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "th",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "tr",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "vi",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "rent-affordability-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "rental-yield-calculator",
     language: "ar",
   },

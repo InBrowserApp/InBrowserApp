@@ -4594,6 +4594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "租金負擔能力計算機",
+    slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
     name: "租金報酬率計算機",
     slug: "rental-yield-calculator",
   },

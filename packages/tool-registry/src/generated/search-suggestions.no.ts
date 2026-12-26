@@ -4594,6 +4594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Husleiebudsjett",
+    slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator for utleieavkastning",
     slug: "rental-yield-calculator",
   },

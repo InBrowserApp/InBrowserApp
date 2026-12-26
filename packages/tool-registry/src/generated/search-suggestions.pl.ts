@@ -4594,6 +4594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator budżetu na najem",
+    slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator rentowności najmu",
     slug: "rental-yield-calculator",
   },

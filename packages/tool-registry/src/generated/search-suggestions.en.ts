@@ -4594,6 +4594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Rent Affordability Calculator",
+    slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
     name: "Rental Yield Calculator",
     slug: "rental-yield-calculator",
   },

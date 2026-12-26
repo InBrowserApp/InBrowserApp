@@ -1,0 +1,98 @@
+import { parseDecimalText } from "@workspace/localized-number"
+import { Decimal } from "decimal.js"
+
+export const blank = {
+  gross: "",
+  share: "30",
+  extras: "",
+  net: "",
+  other: "",
+  listing: "",
+  period: "monthly",
+}
+export const example = {
+  gross: "60000",
+  share: "30",
+  extras: "200",
+  net: "3800",
+  other: "2400",
+  listing: "1250",
+  period: "annual",
+}
+export type Field = Exclude<keyof typeof blank, "period">
+type Issue = "invalid" | "rateError" | "needNet"
+type Row =
+  | "grossCap"
+  | "netCap"
+  | "budget"
+  | "extras"
+  | "gap"
+  | "total"
+  | "over"
+  | "under"
+  | "exact"
+
+export function calculate(input: typeof blank, lang: string) {
+  const errors: Partial<Record<Field, Issue>> = {}
+  function read(field: Field) {
+    const raw = input[field]
+      .trim()
+      .replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
+      .replace(/[๐-๙]/g, (d) => String(d.charCodeAt(0) - 0xe50))
+    if (!raw) return
+    const parsed =
+      raw.length > 32 || /[eE]/.test(raw)
+        ? null
+        : parseDecimalText(raw, lang, { allowGrouping: false })
+    const n = parsed?.kind === "valid" ? new Decimal(parsed.value) : null
+    if (
+      !n ||
+      n.dp() > 2 ||
+      (field === "share" ? n.lte(0) || n.gt(100) : n.lt(0) || n.gt(1e12))
+    ) {
+      errors[field] = field === "share" ? "rateError" : "invalid"
+      return
+    }
+    return n
+  }
+  const gross = read("gross"),
+    share = read("share")
+  const extras = read("extras") ?? new Decimal(0)
+  const net = read("net"),
+    other = read("other"),
+    listing = read("listing")
+  if (!input.net.trim() && other?.gt(0)) errors.net = "needNet"
+  if (!gross || !share || Object.keys(errors).length)
+    return { errors, result: null }
+  // Round down only once so the displayed limit never exceeds the chosen share.
+  const grossCap = gross
+    .times(share)
+    .div(input.period === "annual" ? 1200 : 100)
+    .toDecimalPlaces(2, Decimal.ROUND_DOWN)
+  const netCap = net?.minus(other ?? 0)
+  const budget = netCap ? Decimal.min(grossCap, netCap) : grossCap
+  const room = budget.minus(extras)
+  const fmt = new Intl.NumberFormat(lang, {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  })
+  const money = (amount: Decimal) => fmt.format(amount.toNumber())
+  const rows: { key: Row; value: string }[] = []
+  function add(key: Row, n: Decimal) {
+    rows.push({ key, value: money(n) })
+  }
+  add("grossCap", grossCap)
+  if (netCap) {
+    add("netCap", netCap)
+    add("budget", budget)
+  }
+  add("extras", extras)
+  if (room.lt(0)) add("gap", room.neg())
+  if (listing) {
+    const cost = listing.plus(extras)
+    add("total", cost)
+    const diff = budget.minus(cost)
+    add(diff.lt(0) ? "over" : diff.gt(0) ? "under" : "exact", diff.abs())
+  }
+  return { errors, result: { limit: money(Decimal.max(0, room)), rows } }
+}

@@ -1,0 +1,103 @@
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+} from "@testing-library/react"
+import { afterEach, expect, test, vi } from "vitest"
+import { blank, example, calculate } from "./core/rent"
+import Client from "./client"
+import m from "./messages/en.json"
+afterEach(() => {
+  cleanup()
+  vi.unstubAllGlobals()
+})
+const solve = (patch: Partial<typeof blank> = {}, lang = "en") =>
+  calculate({ ...blank, gross: "5000", ...patch }, lang)
+test("compares all-in cost with the tighter of the two limits", () => {
+  expect(solve(example).result).toEqual({
+    limit: "1,200.00",
+    rows: [
+      { key: "grossCap", value: "1,500.00" },
+      { key: "netCap", value: "1,400.00" },
+      { key: "budget", value: "1,400.00" },
+      { key: "extras", value: "200.00" },
+      { key: "total", value: "1,450.00" },
+      { key: "over", value: "50.00" },
+    ],
+  })
+  expect(solve({ ...example, net: "5000" }).result?.rows.at(-1)).toEqual({
+    key: "under",
+    value: "50.00",
+  })
+  expect(solve({ listing: "1500" }).result?.rows.at(-1)).toEqual({
+    key: "exact",
+    value: "0.00",
+  })
+})
+test("retains shortfalls even when rent is zero", () => {
+  expect(solve({ net: "900" }).result?.limit).toBe("900.00")
+  const { result } = solve({
+    net: "50",
+    other: "80",
+    extras: "40",
+    listing: "0",
+  })
+  expect(result?.limit).toBe("0.00")
+  expect(result?.rows).toContainEqual({ key: "gap", value: "70.00" })
+  expect(result?.rows.at(-1)).toEqual({ key: "over", value: "70.00" })
+  expect(solve({ gross: "0" }).result?.limit).toBe("0.00")
+})
+test("rounds down once, after applying the annual share", () => {
+  expect(solve({ gross: "1000", period: "annual" }).result?.limit).toBe("25.00")
+  expect(solve({ gross: "100", period: "annual" }).result?.limit).toBe("2.50")
+  expect(solve({ gross: "1", period: "annual" }).result?.limit).toBe("0.02")
+  expect(
+    solve({ gross: "999999999999.99", share: "99.99" }).result?.limit
+  ).toBe("999,899,999,999.99")
+})
+test("parses local amounts and avoids silently ignoring expenses", () => {
+  expect(solve({ extras: "99,15" }, "de").result?.limit).toBe("1.400,85")
+  expect(solve({ gross: "５０００", extras: "๑๐๐" }).result?.limit).toBe(
+    "1,400.00"
+  )
+  expect(solve({ other: "100" }).errors.net).toBe("needNet")
+  expect(solve({ gross: "", share: "" }).result).toBeNull()
+  for (const share of ["0", "100.01", "1.003", "-1"])
+    expect(solve({ share }).errors.share).toBe("rateError")
+  for (const listing of [
+    "1e4",
+    "-10",
+    "1000000000001",
+    "1,234",
+    "abc",
+    "3.125",
+  ])
+    expect(solve({ listing }).errors.listing).toBe("invalid")
+})
+test("updates the comparison, copies it and clears private inputs", async () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Client lang="en" messages={m} />)
+  const click = (name: string) =>
+    fireEvent.click(screen.getByRole("button", { name }))
+  const fill = (label: string, value: string) =>
+    fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  click(m.example)
+  screen.getByText("1,200.00")
+  click(m.copy)
+  await waitFor(() =>
+    expect(writeText).toHaveBeenCalledWith(
+      expect.stringContaining("Over budget — 50.00")
+    )
+  )
+  fill(m.period, "monthly")
+  fill(m.gross, "3000")
+  screen.getByText("700.00")
+  fill(m.net, "")
+  screen.getByRole("alert")
+  click(m.clear)
+  screen.getByText(m.empty)
+  expect(document.activeElement).toBe(screen.getByLabelText(m.gross))
+})

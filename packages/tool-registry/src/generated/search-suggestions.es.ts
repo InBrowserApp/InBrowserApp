@@ -4594,6 +4594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de presupuesto de alquiler",
+    slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de rentabilidad del alquiler",
     slug: "rental-yield-calculator",
   },
