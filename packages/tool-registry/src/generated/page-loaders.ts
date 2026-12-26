@@ -1137,6 +1137,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "ply-viewer": () => import("@tool/ply-viewer/page"),
   "pmtiles-viewer": () => import("@tool/pmtiles-viewer/page"),
   "png-optimizer": () => import("@tool/png-optimizer/page"),
+  "png-to-cur-converter": () => import("@tool/png-to-cur-converter/page"),
   "png-to-icns-converter": () => import("@tool/png-to-icns-converter/page"),
   "podcast-chapter-generator": () =>
     import("@tool/podcast-chapter-generator/page"),

@@ -1,0 +1,14 @@
+{
+  "choose": "PNG kiezen",
+  "change": "PNG wijzigen",
+  "drop": "of sleep hier een PNG naartoe",
+  "loading": "Afbeelding lezen…",
+  "error": "Deze afbeelding kon niet worden geopend. Kies een geldig PNG-bestand.",
+  "hotspot": "Klikpunt",
+  "hint": "Selecteer de pixel waarop de klik moet plaatsvinden. Gebruik de pijltjestoetsen voor nauwkeurige aanpassingen.",
+  "size": "Cursorgrootte",
+  "center": "Klikpunt centreren",
+  "test": "Beweeg je muis hierheen om de cursor te proberen",
+  "actual": "Ware grootte",
+  "download": "CUR downloaden"
+}

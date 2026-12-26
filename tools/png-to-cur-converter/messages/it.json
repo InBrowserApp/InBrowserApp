@@ -1,0 +1,14 @@
+{
+  "choose": "Scegli PNG",
+  "change": "Cambia PNG",
+  "drop": "oppure trascina qui un PNG",
+  "loading": "Lettura dell’immagine…",
+  "error": "Impossibile aprire questa immagine. Scegli un file PNG valido.",
+  "hotspot": "Punto di clic",
+  "hint": "Seleziona il pixel in cui deve avvenire il clic. Usa i tasti freccia per regolazioni precise.",
+  "size": "Dimensione del cursore",
+  "center": "Centra il punto di clic",
+  "test": "Sposta qui il mouse per provare il cursore",
+  "actual": "Dimensioni reali",
+  "download": "Scarica CUR"
+}

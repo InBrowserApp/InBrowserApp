@@ -121655,6 +121655,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-size-compressor", "image-to-webp-converter"],
   },
   {
+    slug: "png-to-cur-converter",
+    category: "image",
+    icon: "mouse-pointer-click",
+    tags: [
+      "png",
+      "cur",
+      "cursor",
+      "mouse",
+      "pointer",
+      "windows",
+      "hotspot",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل PNG إلى CUR",
+        description:
+          "أنشئ مؤشر ماوس مخصصًا لنظام Windows من صورة PNG. حدد نقطة النقر وعاين المؤشر ونزّل ملف .cur شفافًا دون رفع صورتك.",
+      },
+      de: {
+        name: "PNG-in-CUR-Konverter",
+        description:
+          "Erstelle aus einem PNG einen eigenen Windows-Mauszeiger. Lege den Klickpunkt fest, prüfe die Vorschau und lade eine transparente .cur-Datei herunter, ohne dein Bild hochzuladen.",
+      },
+      en: {
+        name: "PNG to CUR Converter",
+        description:
+          "Make a custom Windows mouse cursor from a PNG. Set the click hotspot, preview the pointer and download a transparent .cur file without uploading your image.",
+      },
+      es: {
+        name: "Convertidor de PNG a CUR",
+        description:
+          "Crea un puntero de ratón personalizado para Windows a partir de un PNG. Define el punto de clic, previsualiza el puntero y descarga un archivo .cur transparente sin subir la imagen.",
+      },
+      fr: {
+        name: "Convertisseur PNG en CUR",
+        description:
+          "Créez un pointeur de souris Windows personnalisé à partir d’un PNG. Définissez le point de clic, prévisualisez le pointeur et téléchargez un fichier .cur transparent sans envoyer votre image.",
+      },
+      he: {
+        name: "המרת PNG ל-CUR",
+        description:
+          "צרו סמן עכבר מותאם אישית ל-Windows מתמונת PNG. הגדירו את נקודת הלחיצה, הציגו תצוגה מקדימה והורידו קובץ ‎.cur שקוף בלי להעלות את התמונה.",
+      },
+      hi: {
+        name: "PNG से CUR कनवर्टर",
+        description:
+          "PNG से अपना Windows माउस कर्सर बनाएँ। क्लिक बिंदु सेट करें, पॉइंटर का पूर्वावलोकन देखें और अपनी इमेज अपलोड किए बिना पारदर्शी .cur फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter PNG ke CUR",
+        description:
+          "Buat kursor mouse Windows khusus dari PNG. Atur titik klik, pratinjau penunjuk, dan unduh berkas .cur transparan tanpa mengunggah gambar.",
+      },
+      it: {
+        name: "Convertitore da PNG a CUR",
+        description:
+          "Crea un puntatore del mouse personalizzato per Windows da un PNG. Imposta il punto di clic, visualizza l’anteprima e scarica un file .cur trasparente senza caricare l’immagine.",
+      },
+      ja: {
+        name: "PNGからCURへの変換",
+        description:
+          "PNGからWindows用のカスタムマウスカーソルを作成します。画像をアップロードせずにクリック位置を設定し、プレビューして、透過された.curファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "PNG CUR 변환기",
+        description:
+          "PNG로 나만의 Windows 마우스 커서를 만드세요. 이미지를 업로드하지 않고 클릭 지점을 설정하고 포인터를 미리 본 뒤 투명한 .cur 파일을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar PNG kepada CUR",
+        description:
+          "Buat kursor tetikus Windows tersuai daripada PNG. Tetapkan titik klik, pratonton penuding dan muat turun fail .cur lutsinar tanpa memuat naik imej.",
+      },
+      nl: {
+        name: "PNG naar CUR converter",
+        description:
+          "Maak van een PNG een aangepaste Windows-muisaanwijzer. Stel het klikpunt in, bekijk de aanwijzer en download een transparant .cur-bestand zonder je afbeelding te uploaden.",
+      },
+      no: {
+        name: "PNG til CUR-konverterer",
+        description:
+          "Lag en egendefinert musepeker for Windows fra en PNG. Angi klikkpunktet, forhåndsvis pekeren og last ned en gjennomsiktig .cur-fil uten å laste opp bildet.",
+      },
+      pl: {
+        name: "Konwerter PNG na CUR",
+        description:
+          "Utwórz własny wskaźnik myszy dla systemu Windows z pliku PNG. Ustaw aktywny punkt, sprawdź podgląd i pobierz przezroczysty plik .cur bez przesyłania obrazu.",
+      },
+      pt: {
+        name: "Conversor de PNG para CUR",
+        description:
+          "Crie um ponteiro de mouse personalizado para Windows a partir de um PNG. Defina o ponto de clique, visualize o ponteiro e baixe um arquivo .cur transparente sem enviar sua imagem.",
+      },
+      ru: {
+        name: "Конвертер PNG в CUR",
+        description:
+          "Создайте собственный указатель мыши для Windows из PNG. Укажите активную точку, проверьте курсор и скачайте прозрачный файл .cur без загрузки изображения на сервер.",
+      },
+      sv: {
+        name: "PNG till CUR-konverterare",
+        description:
+          "Skapa en egen muspekare för Windows från en PNG. Ange klickpunkten, förhandsgranska pekaren och ladda ner en transparent .cur-fil utan att ladda upp bilden.",
+      },
+      th: {
+        name: "แปลง PNG เป็น CUR",
+        description:
+          "สร้างเคอร์เซอร์เมาส์ Windows จาก PNG กำหนดจุดคลิก ดูตัวอย่างตัวชี้ และดาวน์โหลดไฟล์ .cur โปร่งใสโดยไม่ต้องอัปโหลดภาพ",
+      },
+      tr: {
+        name: "PNG’den CUR’a Dönüştürücü",
+        description:
+          "PNG görselinden özel bir Windows fare imleci oluşturun. Tıklama noktasını belirleyin, işaretçiyi önizleyin ve görselinizi yüklemeden saydam bir .cur dosyası indirin.",
+      },
+      vi: {
+        name: "Công cụ chuyển PNG sang CUR",
+        description:
+          "Tạo con trỏ chuột Windows tùy chỉnh từ PNG. Đặt điểm nhấp, xem trước con trỏ và tải tệp .cur trong suốt mà không cần tải ảnh lên.",
+      },
+      "zh-CN": {
+        name: "PNG 转 CUR 转换器",
+        description:
+          "将 PNG 制作为自定义 Windows 鼠标光标。设置点击热点、预览指针并下载透明的 .cur 文件，无需上传图像。",
+      },
+      "zh-TW": {
+        name: "PNG 轉 CUR 轉換器",
+        description:
+          "將 PNG 製作成自訂 Windows 滑鼠游標。設定點擊熱點、預覽指標並下載透明的 .cur 檔案，無須上傳圖片。",
+      },
+    },
+    relatedTools: [
+      "image-to-ico",
+      "transparent-image-trimmer",
+      "image-background-remover",
+    ],
+  },
+  {
     slug: "png-to-icns-converter",
     category: "image",
     icon: "file-image",
@@ -295927,6 +296064,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["image-file-optimization"],
     relatedTools: ["image-size-compressor", "image-to-webp-converter"],
+  },
+  "png-to-cur-converter": {
+    slug: "png-to-cur-converter",
+    category: "image",
+    icon: "mouse-pointer-click",
+    tags: [
+      "png",
+      "cur",
+      "cursor",
+      "mouse",
+      "pointer",
+      "windows",
+      "hotspot",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل PNG إلى CUR",
+        description:
+          "أنشئ مؤشر ماوس مخصصًا لنظام Windows من صورة PNG. حدد نقطة النقر وعاين المؤشر ونزّل ملف .cur شفافًا دون رفع صورتك.",
+      },
+      de: {
+        name: "PNG-in-CUR-Konverter",
+        description:
+          "Erstelle aus einem PNG einen eigenen Windows-Mauszeiger. Lege den Klickpunkt fest, prüfe die Vorschau und lade eine transparente .cur-Datei herunter, ohne dein Bild hochzuladen.",
+      },
+      en: {
+        name: "PNG to CUR Converter",
+        description:
+          "Make a custom Windows mouse cursor from a PNG. Set the click hotspot, preview the pointer and download a transparent .cur file without uploading your image.",
+      },
+      es: {
+        name: "Convertidor de PNG a CUR",
+        description:
+          "Crea un puntero de ratón personalizado para Windows a partir de un PNG. Define el punto de clic, previsualiza el puntero y descarga un archivo .cur transparente sin subir la imagen.",
+      },
+      fr: {
+        name: "Convertisseur PNG en CUR",
+        description:
+          "Créez un pointeur de souris Windows personnalisé à partir d’un PNG. Définissez le point de clic, prévisualisez le pointeur et téléchargez un fichier .cur transparent sans envoyer votre image.",
+      },
+      he: {
+        name: "המרת PNG ל-CUR",
+        description:
+          "צרו סמן עכבר מותאם אישית ל-Windows מתמונת PNG. הגדירו את נקודת הלחיצה, הציגו תצוגה מקדימה והורידו קובץ ‎.cur שקוף בלי להעלות את התמונה.",
+      },
+      hi: {
+        name: "PNG से CUR कनवर्टर",
+        description:
+          "PNG से अपना Windows माउस कर्सर बनाएँ। क्लिक बिंदु सेट करें, पॉइंटर का पूर्वावलोकन देखें और अपनी इमेज अपलोड किए बिना पारदर्शी .cur फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter PNG ke CUR",
+        description:
+          "Buat kursor mouse Windows khusus dari PNG. Atur titik klik, pratinjau penunjuk, dan unduh berkas .cur transparan tanpa mengunggah gambar.",
+      },
+      it: {
+        name: "Convertitore da PNG a CUR",
+        description:
+          "Crea un puntatore del mouse personalizzato per Windows da un PNG. Imposta il punto di clic, visualizza l’anteprima e scarica un file .cur trasparente senza caricare l’immagine.",
+      },
+      ja: {
+        name: "PNGからCURへの変換",
+        description:
+          "PNGからWindows用のカスタムマウスカーソルを作成します。画像をアップロードせずにクリック位置を設定し、プレビューして、透過された.curファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "PNG CUR 변환기",
+        description:
+          "PNG로 나만의 Windows 마우스 커서를 만드세요. 이미지를 업로드하지 않고 클릭 지점을 설정하고 포인터를 미리 본 뒤 투명한 .cur 파일을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar PNG kepada CUR",
+        description:
+          "Buat kursor tetikus Windows tersuai daripada PNG. Tetapkan titik klik, pratonton penuding dan muat turun fail .cur lutsinar tanpa memuat naik imej.",
+      },
+      nl: {
+        name: "PNG naar CUR converter",
+        description:
+          "Maak van een PNG een aangepaste Windows-muisaanwijzer. Stel het klikpunt in, bekijk de aanwijzer en download een transparant .cur-bestand zonder je afbeelding te uploaden.",
+      },
+      no: {
+        name: "PNG til CUR-konverterer",
+        description:
+          "Lag en egendefinert musepeker for Windows fra en PNG. Angi klikkpunktet, forhåndsvis pekeren og last ned en gjennomsiktig .cur-fil uten å laste opp bildet.",
+      },
+      pl: {
+        name: "Konwerter PNG na CUR",
+        description:
+          "Utwórz własny wskaźnik myszy dla systemu Windows z pliku PNG. Ustaw aktywny punkt, sprawdź podgląd i pobierz przezroczysty plik .cur bez przesyłania obrazu.",
+      },
+      pt: {
+        name: "Conversor de PNG para CUR",
+        description:
+          "Crie um ponteiro de mouse personalizado para Windows a partir de um PNG. Defina o ponto de clique, visualize o ponteiro e baixe um arquivo .cur transparente sem enviar sua imagem.",
+      },
+      ru: {
+        name: "Конвертер PNG в CUR",
+        description:
+          "Создайте собственный указатель мыши для Windows из PNG. Укажите активную точку, проверьте курсор и скачайте прозрачный файл .cur без загрузки изображения на сервер.",
+      },
+      sv: {
+        name: "PNG till CUR-konverterare",
+        description:
+          "Skapa en egen muspekare för Windows från en PNG. Ange klickpunkten, förhandsgranska pekaren och ladda ner en transparent .cur-fil utan att ladda upp bilden.",
+      },
+      th: {
+        name: "แปลง PNG เป็น CUR",
+        description:
+          "สร้างเคอร์เซอร์เมาส์ Windows จาก PNG กำหนดจุดคลิก ดูตัวอย่างตัวชี้ และดาวน์โหลดไฟล์ .cur โปร่งใสโดยไม่ต้องอัปโหลดภาพ",
+      },
+      tr: {
+        name: "PNG’den CUR’a Dönüştürücü",
+        description:
+          "PNG görselinden özel bir Windows fare imleci oluşturun. Tıklama noktasını belirleyin, işaretçiyi önizleyin ve görselinizi yüklemeden saydam bir .cur dosyası indirin.",
+      },
+      vi: {
+        name: "Công cụ chuyển PNG sang CUR",
+        description:
+          "Tạo con trỏ chuột Windows tùy chỉnh từ PNG. Đặt điểm nhấp, xem trước con trỏ và tải tệp .cur trong suốt mà không cần tải ảnh lên.",
+      },
+      "zh-CN": {
+        name: "PNG 转 CUR 转换器",
+        description:
+          "将 PNG 制作为自定义 Windows 鼠标光标。设置点击热点、预览指针并下载透明的 .cur 文件，无需上传图像。",
+      },
+      "zh-TW": {
+        name: "PNG 轉 CUR 轉換器",
+        description:
+          "將 PNG 製作成自訂 Windows 滑鼠游標。設定點擊熱點、預覽指標並下載透明的 .cur 檔案，無須上傳圖片。",
+      },
+    },
+    relatedTools: [
+      "image-to-ico",
+      "transparent-image-trimmer",
+      "image-background-remover",
+    ],
   },
   "png-to-icns-converter": {
     slug: "png-to-icns-converter",

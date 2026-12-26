@@ -83630,6 +83630,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "png-to-cur-converter",
+    language: "ar",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "de",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "en",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "es",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "fr",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "he",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "hi",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "id",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "it",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "ja",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "ko",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "ms",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "nl",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "no",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "pl",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "pt",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "ru",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "sv",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "th",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "tr",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "vi",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "png-to-cur-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "png-to-icns-converter",
     language: "ar",
   },

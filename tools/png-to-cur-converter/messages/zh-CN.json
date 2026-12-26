@@ -1,0 +1,14 @@
+{
+  "choose": "选择 PNG",
+  "change": "更换 PNG",
+  "drop": "或将 PNG 拖放到此处",
+  "loading": "正在读取图像…",
+  "error": "无法打开此图像。请选择有效的 PNG 文件。",
+  "hotspot": "点击热点",
+  "hint": "选择点击位置对应的像素。使用方向键精确调整。",
+  "size": "光标大小",
+  "center": "热点居中",
+  "test": "将鼠标移到此处试用光标",
+  "actual": "实际大小",
+  "download": "下载 CUR"
+}

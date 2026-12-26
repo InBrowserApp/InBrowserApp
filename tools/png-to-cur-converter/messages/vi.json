@@ -1,0 +1,14 @@
+{
+  "choose": "Chọn PNG",
+  "change": "Đổi PNG",
+  "drop": "hoặc thả PNG vào đây",
+  "loading": "Đang đọc ảnh…",
+  "error": "Không thể mở ảnh này. Hãy chọn một tệp PNG hợp lệ.",
+  "hotspot": "Điểm nhấp",
+  "hint": "Chọn pixel nơi bạn muốn nhấp. Dùng các phím mũi tên để điều chỉnh chính xác.",
+  "size": "Kích thước con trỏ",
+  "center": "Đưa điểm nhấp vào giữa",
+  "test": "Di chuyển chuột vào đây để thử con trỏ",
+  "actual": "Kích thước thực",
+  "download": "Tải CUR xuống"
+}

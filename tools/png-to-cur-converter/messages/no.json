@@ -1,0 +1,14 @@
+{
+  "choose": "Velg PNG",
+  "change": "Bytt PNG",
+  "drop": "eller slipp en PNG her",
+  "loading": "Leser bildet…",
+  "error": "Kunne ikke åpne bildet. Velg en gyldig PNG-fil.",
+  "hotspot": "Klikkpunkt",
+  "hint": "Velg pikselen der klikket skal skje. Bruk piltastene for nøyaktige justeringer.",
+  "size": "Markørstørrelse",
+  "center": "Sentrer klikkpunktet",
+  "test": "Flytt musen hit for å prøve markøren",
+  "actual": "Faktisk størrelse",
+  "download": "Last ned CUR"
+}

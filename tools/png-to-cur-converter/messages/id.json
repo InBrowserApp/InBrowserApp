@@ -1,0 +1,14 @@
+{
+  "choose": "Pilih PNG",
+  "change": "Ganti PNG",
+  "drop": "atau letakkan PNG di sini",
+  "loading": "Membaca gambar…",
+  "error": "Gambar tidak dapat dibuka. Pilih berkas PNG yang valid.",
+  "hotspot": "Titik klik",
+  "hint": "Pilih piksel tempat klik akan dilakukan. Gunakan tombol panah untuk penyesuaian yang tepat.",
+  "size": "Ukuran kursor",
+  "center": "Pusatkan titik klik",
+  "test": "Gerakkan mouse ke sini untuk mencoba kursor",
+  "actual": "Ukuran asli",
+  "download": "Unduh CUR"
+}
