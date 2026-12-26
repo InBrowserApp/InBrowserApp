@@ -1,0 +1,22 @@
+{
+  "period": "Periode pelaporan",
+  "cost": "Harga pokok penjualan (HPP)",
+  "days": "Jumlah hari dalam periode",
+  "known": "Masukkan rata-rata persediaan langsung",
+  "start": "Persediaan awal",
+  "end": "Persediaan akhir",
+  "average": "Rata-rata persediaan",
+  "hint": "Gunakan mata uang yang sama untuk semua jumlah. Masukkan persediaan berdasarkan biaya tanpa simbol mata uang.",
+  "invalid": "Masukkan jumlah tidak negatif dengan maksimal 15 digit.",
+  "invalidDays": "Masukkan jumlah hari berupa bilangan bulat positif dengan maksimal 15 digit.",
+  "zero": "Rata-rata persediaan harus lebih besar dari nol.",
+  "turnover": "Perputaran persediaan",
+  "dio": "Hari persediaan",
+  "noCost": "Hari persediaan tidak dapat dihitung jika harga pokok penjualan nol.",
+  "empty": "Masukkan harga pokok penjualan dan nilai persediaan untuk periode tersebut.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

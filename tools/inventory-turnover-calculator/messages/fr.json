@@ -1,0 +1,22 @@
+{
+  "period": "Période",
+  "cost": "Coût des marchandises vendues",
+  "days": "Jours dans la période",
+  "known": "Saisir directement le stock moyen",
+  "start": "Stock initial",
+  "end": "Stock final",
+  "average": "Stock moyen",
+  "hint": "Utilisez la même devise pour tous les montants. Saisissez les stocks à leur coût, sans symbole monétaire.",
+  "invalid": "Saisissez un montant positif ou nul de 15 chiffres maximum.",
+  "invalidDays": "Saisissez un nombre entier positif de jours de 15 chiffres maximum.",
+  "zero": "Le stock moyen doit être supérieur à zéro.",
+  "turnover": "Rotation des stocks",
+  "dio": "Durée de stockage en jours",
+  "noCost": "La durée de stockage ne peut pas être calculée si le coût des marchandises vendues est nul.",
+  "empty": "Saisissez le coût des marchandises vendues et les stocks de la période.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

@@ -3113,6 +3113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "finance",
+    name: "棚卸資産回転率計算機",
+    slug: "inventory-turnover-calculator",
+  },
+  {
     category: "image",
     name: "画像の色を反転",
     slug: "invert-image-colors",

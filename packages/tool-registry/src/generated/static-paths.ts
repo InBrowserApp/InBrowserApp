@@ -57226,6 +57226,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "inventory-turnover-calculator",
+    language: "ar",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "de",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "en",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "es",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "fr",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "he",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "hi",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "id",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "it",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "ja",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "ko",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "ms",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "nl",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "no",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "pl",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "pt",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "ru",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "sv",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "th",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "tr",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "vi",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "inventory-turnover-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "invert-image-colors",
     language: "ar",
   },

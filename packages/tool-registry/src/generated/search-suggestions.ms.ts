@@ -3113,6 +3113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "finance",
+    name: "Kalkulator Pusing Ganti Inventori",
+    slug: "inventory-turnover-calculator",
+  },
+  {
     category: "image",
     name: "Songsangkan Warna Imej",
     slug: "invert-image-colors",

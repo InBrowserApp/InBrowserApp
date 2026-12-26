@@ -3113,6 +3113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "finance",
+    name: "حاسبة معدل دوران المخزون",
+    slug: "inventory-turnover-calculator",
+  },
+  {
     category: "image",
     name: "عكس ألوان الصورة",
     slug: "invert-image-colors",

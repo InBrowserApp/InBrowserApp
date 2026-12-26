@@ -3113,6 +3113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "finance",
+    name: "Omloopsnelheid voorraad berekenen",
+    slug: "inventory-turnover-calculator",
+  },
+  {
     category: "image",
     name: "Afbeeldingskleuren omkeren",
     slug: "invert-image-colors",

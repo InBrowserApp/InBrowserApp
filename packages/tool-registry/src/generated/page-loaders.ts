@@ -786,6 +786,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "interleave-pdf-pages": () => import("@tool/interleave-pdf-pages/page"),
   "interval-ear-training": () => import("@tool/interval-ear-training/page"),
   "interval-timer": () => import("@tool/interval-timer/page"),
+  "inventory-turnover-calculator": () =>
+    import("@tool/inventory-turnover-calculator/page"),
   "invert-image-colors": () => import("@tool/invert-image-colors/page"),
   "invoice-receipt-generator": () =>
     import("@tool/invoice-receipt-generator/page"),

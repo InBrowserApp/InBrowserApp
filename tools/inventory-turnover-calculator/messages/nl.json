@@ -1,0 +1,22 @@
+{
+  "period": "Verslagperiode",
+  "cost": "Inkoopwaarde van de omzet",
+  "days": "Dagen in de periode",
+  "known": "Gemiddelde voorraad rechtstreeks invoeren",
+  "start": "Beginvoorraad",
+  "end": "Eindvoorraad",
+  "average": "Gemiddelde voorraad",
+  "hint": "Gebruik voor alle bedragen dezelfde valuta. Voer de voorraad tegen kostprijs in, zonder valutasymbolen.",
+  "invalid": "Voer een niet-negatief bedrag van maximaal 15 cijfers in.",
+  "invalidDays": "Voer een positief geheel aantal dagen van maximaal 15 cijfers in.",
+  "zero": "De gemiddelde voorraad moet groter zijn dan nul.",
+  "turnover": "Omloopsnelheid voorraad",
+  "dio": "Voorraadduur in dagen",
+  "noCost": "Bij een inkoopwaarde van nul kan de voorraadduur niet worden berekend.",
+  "empty": "Voer de inkoopwaarde van de omzet en de voorraadwaarden voor de periode in.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

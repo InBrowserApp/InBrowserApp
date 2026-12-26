@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de giro de estoque",
+  "description": "Calcule o giro e os dias de estoque a partir do custo das mercadorias vendidas e dos estoques de um mês, trimestre ou ano."
+}

@@ -3113,6 +3113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "finance",
+    name: "Calculadora de giro de estoque",
+    slug: "inventory-turnover-calculator",
+  },
+  {
     category: "image",
     name: "Inverter cores da imagem",
     slug: "invert-image-colors",

@@ -1,0 +1,22 @@
+{
+  "period": "Rapporteringsperiode",
+  "cost": "Varekostnad",
+  "days": "Dager i perioden",
+  "known": "Angi gjennomsnittslager direkte",
+  "start": "Inngående lager",
+  "end": "Utgående lager",
+  "average": "Gjennomsnittslager",
+  "hint": "Bruk samme valuta for alle beløp. Angi lageret til kostpris, uten valutasymboler.",
+  "invalid": "Angi et ikke-negativt beløp med opptil 15 sifre.",
+  "invalidDays": "Angi et positivt heltall dager med opptil 15 sifre.",
+  "zero": "Gjennomsnittslageret må være større enn null.",
+  "turnover": "Lagerets omløpshastighet",
+  "dio": "Lagertid i dager",
+  "noCost": "Lagertiden kan ikke beregnes når varekostnaden er null.",
+  "empty": "Angi varekostnad og lagerverdier for perioden.",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

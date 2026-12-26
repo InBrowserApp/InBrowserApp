@@ -3113,6 +3113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "finance",
+    name: "Calcul du taux de rotation des stocks",
+    slug: "inventory-turnover-calculator",
+  },
+  {
     category: "image",
     name: "Inverser les couleurs d’une image",
     slug: "invert-image-colors",

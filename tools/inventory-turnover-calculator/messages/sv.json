@@ -1,0 +1,22 @@
+{
+  "period": "Rapportperiod",
+  "cost": "Varukostnad",
+  "days": "Dagar i perioden",
+  "known": "Ange genomsnittligt lager direkt",
+  "start": "Ingående lager",
+  "end": "Utgående lager",
+  "average": "Genomsnittligt lager",
+  "hint": "Använd samma valuta för alla belopp. Ange lagret till anskaffningsvärde utan valutasymboler.",
+  "invalid": "Ange ett icke-negativt belopp med högst 15 siffror.",
+  "invalidDays": "Ange ett positivt heltal dagar med högst 15 siffror.",
+  "zero": "Det genomsnittliga lagret måste vara större än noll.",
+  "turnover": "Lagrets omsättningshastighet",
+  "dio": "Lagringstid i dagar",
+  "noCost": "Lagringstiden kan inte beräknas när varukostnaden är noll.",
+  "empty": "Ange varukostnad och lagervärden för perioden.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

@@ -3113,6 +3113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "finance",
+    name: "Công cụ tính vòng quay hàng tồn kho",
+    slug: "inventory-turnover-calculator",
+  },
+  {
     category: "image",
     name: "Đảo màu ảnh",
     slug: "invert-image-colors",

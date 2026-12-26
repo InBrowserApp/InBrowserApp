@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de rotación de inventario",
+  "description": "Calcula la rotación y los días de inventario a partir del coste de ventas y las existencias de un mes, trimestre o año."
+}

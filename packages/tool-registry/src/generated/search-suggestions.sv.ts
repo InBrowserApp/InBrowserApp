@@ -3113,6 +3113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "finance",
+    name: "Beräkna lagrets omsättningshastighet",
+    slug: "inventory-turnover-calculator",
+  },
+  {
     category: "image",
     name: "Invertera bildfärger",
     slug: "invert-image-colors",

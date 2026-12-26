@@ -1,0 +1,22 @@
+{
+  "period": "Periodo",
+  "cost": "Costo del venduto",
+  "days": "Giorni nel periodo",
+  "known": "Inserisci direttamente la giacenza media",
+  "start": "Giacenza iniziale",
+  "end": "Giacenza finale",
+  "average": "Giacenza media",
+  "hint": "Usa la stessa valuta per tutti gli importi. Inserisci le scorte al costo, senza simboli di valuta.",
+  "invalid": "Inserisci un importo non negativo di massimo 15 cifre.",
+  "invalidDays": "Inserisci un numero intero positivo di giorni di massimo 15 cifre.",
+  "zero": "La giacenza media deve essere maggiore di zero.",
+  "turnover": "Rotazione del magazzino",
+  "dio": "Giorni di giacenza",
+  "noCost": "Non è possibile calcolare i giorni di giacenza quando il costo del venduto è zero.",
+  "empty": "Inserisci il costo del venduto e le giacenze del periodo.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

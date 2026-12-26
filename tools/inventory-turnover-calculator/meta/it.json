@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo della rotazione del magazzino",
+  "description": "Calcola la rotazione e i giorni di giacenza dal costo del venduto e dalle scorte di un mese, trimestre o anno."
+}
