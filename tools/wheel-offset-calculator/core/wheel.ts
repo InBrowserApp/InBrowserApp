@@ -11,7 +11,11 @@ export function measure(wheel: Wheel, lang: string) {
   function read(key: keyof Wheel) {
     const text = wheel[key].trim().replace("−", "-")
     if (!text) return
-    const parsed = parseDecimalText(text, lang, { allowGrouping: false })
+    const parsed = parseDecimalText(
+      key === "offset" ? text.replace(/^ET\s*/i, "") : text,
+      lang,
+      { allowGrouping: false }
+    )
     if (
       parsed.kind === "valid" &&
       parsed.value.length <= 12 &&
