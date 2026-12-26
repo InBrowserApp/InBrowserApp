@@ -36,6 +36,7 @@ export default function WaterHardnessConverter({
             setSource(units[0])
             setValue(empty ? example : "")
             first.current?.focus()
+            if (empty) queueMicrotask(() => first.current?.select())
           }}
         >
           {empty ? <BookOpen /> : <Eraser />}

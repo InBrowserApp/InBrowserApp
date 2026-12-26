@@ -15,15 +15,17 @@ export function convert(raw: string, source: Unit, lang: string) {
   const text = raw
     .trim()
     .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC"))
-    .replace(/[๐-๙]/g, (c) => String(c.charCodeAt(0) - 0xe50))
   if (!text) return
-  if (text.length > 32 || /e/i.test(text)) return null
-  const parsed = parseDecimalText(text, lang, { allowGrouping: false })
-  if (parsed.kind !== "valid" || Number(parsed.value) < 0) return null
-  const mg = Number(parsed.value) * source[2] || 0
+  if (text.length > 310 || /e/i.test(text)) return null
+  const parsed = parseDecimalText(text, lang === "th" ? "th-u-nu-thai" : lang, {
+    allowGrouping: false,
+  })
+  if (parsed.kind !== "valid") return null
+  const mg = Number(parsed.value) * source[2]
+  if (mg < 0 || !Number.isFinite(mg)) return null
   const format = new Intl.NumberFormat(lang, {
     useGrouping: false,
     maximumSignificantDigits: 6,
   }).format
-  return units.map(([, , factor]) => format(mg / factor))
+  return units.map(([, , factor]) => format(Math.abs(mg) / factor))
 }

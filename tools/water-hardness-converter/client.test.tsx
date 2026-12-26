@@ -24,15 +24,18 @@ test("reads local decimals and native digits without interpreting thousands grou
     ["１．５", "ja"],
     ["๑.๕", "th"],
   ] as const) {
-    expect(
-      Number(convert(raw, units[2], locale)?.[0]?.replace("١٥", "15"))
-    ).toBe(15)
+    expect(convert(raw, units[2], locale)?.[0]).toBe(
+      (15).toLocaleString(locale)
+    )
   }
-  for (const invalid of ["1,000", "-1", "1e300", "5".repeat(33), "NaN"])
+  for (const invalid of ["1,000", "-1", "1e300", "5".repeat(311), "NaN"])
     expect(convert(invalid, units[0], "en")).toBeNull()
+  expect(convert("9".repeat(308), units[5], "en")).toBeNull()
+  const large = convert("5".repeat(32), units[5], "en")!
+  expect(convert(large[0]!, units[0], "en")?.[0]).toBe(large[0])
   expect(convert("0", units[1], "en")).toEqual(Array(6).fill("0"))
 })
-test("keeps the source precise, clears stale results and restores the example", () => {
+test("keeps the source precise, clears stale results and restores the example", async () => {
   render(<Tool lang="en" messages={messages} />)
   const fields = screen.getAllByRole<HTMLInputElement>("textbox")
   const change = (value: string) =>
@@ -48,4 +51,7 @@ test("keeps the source precise, clears stale results and restores the example", 
   expect(fields.every((field) => !field.value)).toBe(true)
   fireEvent.click(screen.getByText(messages.example))
   expect(fields[0]!.value).toBe("150")
+  await Promise.resolve()
+  expect(fields[0]!.selectionStart).toBe(0)
+  expect(fields[0]!.selectionEnd).toBe(3)
 })
