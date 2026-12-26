@@ -1,0 +1,4 @@
+{
+  "name": "Extractor de hipervínculos de Word",
+  "description": "Extrae hipervínculos de archivos DOCX con su texto visible y ubicación. Busca, copia destinos o descarga un CSV en el navegador."
+}

@@ -6738,6 +6738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-document-cleaner",
   },
   {
+    category: "document",
+    name: "Extrator de hiperlinks do Word",
+    slug: "word-hyperlink-extractor",
+  },
+  {
     category: "games",
     name: "Gerador de palavras embaralhadas",
     slug: "word-scramble-maker",

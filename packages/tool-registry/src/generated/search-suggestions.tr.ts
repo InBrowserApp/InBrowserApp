@@ -6738,6 +6738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-document-cleaner",
   },
   {
+    category: "document",
+    name: "Word Köprü Çıkarıcı",
+    slug: "word-hyperlink-extractor",
+  },
+  {
     category: "games",
     name: "Karışık Kelime Oluşturucu",
     slug: "word-scramble-maker",

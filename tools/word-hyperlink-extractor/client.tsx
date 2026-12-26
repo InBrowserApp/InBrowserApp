@@ -1,0 +1,212 @@
+import { useState, useEffect, useRef, useMemo } from "react"
+import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
+import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
+import { Button } from "@workspace/ui/components/ui/button"
+import { Input } from "@workspace/ui/components/ui/input"
+import { Link2, Download, LoaderCircle } from "@workspace/ui/icons"
+import { downloadBlob } from "@workspace/ui/lib/download-blob"
+import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
+import { csvPreview } from "@workspace/record-csv/preview"
+import type { Link, Result } from "./extract"
+import type english from "./messages/en.json"
+export type Messages = typeof english
+type Props = { lang: string; messages: Messages }
+const button = "h-auto min-h-11 max-w-full whitespace-normal"
+export default function Client({ lang, messages: m }: Props) {
+  const active = useRef<AbortController>(null)
+  const [source, setSource] = useState<{ name: string; result?: Result }>()
+  useEffect(() => () => active.current?.abort(), [])
+  async function open(file: File) {
+    active.current?.abort()
+    const controller = new AbortController()
+    active.current = controller
+    const { name } = file
+    setSource({ name })
+    try {
+      const { extract } = await import("./extract")
+      const result = await extract(file, controller.signal)
+      if (!controller.signal.aborted) setSource({ name, result })
+    } catch {
+      if (!controller.signal.aborted) setSource({ name, result: "failed" })
+    }
+  }
+  const result = source?.result
+  return (
+    <div
+      className="grid min-w-0 gap-4 [overflow-wrap:anywhere]"
+      data-suppress-language-suggestion={!!source || undefined}
+    >
+      <FileDropPicker
+        compactName
+        name={source?.name ?? ""}
+        onFile={open}
+        accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        formats="DOCX · 32 MiB"
+        labels={m}
+        icon={Link2}
+      />
+      <p className="text-center text-sm text-muted-foreground">{m.hint}</p>
+      {source &&
+        (!result ? (
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <span role="status" className="flex items-center gap-2 text-sm">
+              <LoaderCircle className="size-4 motion-safe:animate-spin" />
+              {m.busy}
+            </span>
+            <Button
+              variant="outline"
+              className={button}
+              onClick={() => {
+                active.current?.abort()
+                setSource(undefined)
+              }}
+            >
+              {m.cancel}
+            </Button>
+          </div>
+        ) : typeof result === "string" ? (
+          <p role="alert" className="text-sm text-destructive">
+            {m[result]}
+          </p>
+        ) : result.length ? (
+          <List links={result} name={source.name} messages={m} lang={lang} />
+        ) : (
+          <p role="status" className="text-sm">
+            {m.empty}
+          </p>
+        ))}
+    </div>
+  )
+}
+const batchSize = 50
+function List({
+  links,
+  name,
+  messages: m,
+  lang,
+}: Props & { links: Link[]; name: string }) {
+  const [search, setSearch] = useState("")
+  const [shown, setShown] = useState(batchSize)
+  const matches = useMemo(() => {
+    const query = search.trim().toLocaleLowerCase(lang)
+    if (!query) return links
+    return links.filter((n) =>
+      [n.target, n.label, n.part].some((v) =>
+        v.toLocaleLowerCase(lang).includes(query)
+      )
+    )
+  }, [links, lang, search])
+  const count = (n: number) => n.toLocaleString(lang)
+  function download() {
+    // A spreadsheet using a different delimiter can split inside quoted CSV fields.
+    const guard = (value: string) =>
+      value.replace(
+        /([;\t\r\n])(?=[\p{Default_Ignorable_Code_Point}\p{Zs}]*[=+@\-＝＋＠－])/gu,
+        "$1'"
+      )
+    const { csv } = csvPreview([
+      [m.part, m.paragraph, m.target, m.label],
+      ...matches.map((n) =>
+        [n.part, String(n.paragraph), n.target, n.label].map(guard)
+      ),
+    ])
+    const filename = fitDownloadName(
+      (name.replace(/\.docx$/i, "") || "docx") + "-links.csv"
+    )
+    downloadBlob(
+      new Blob(["\uFEFF", csv], { type: "text/csv;charset=utf-8" }),
+      filename
+    )
+  }
+  return (
+    <section className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h2 className="font-medium" aria-live="polite">
+          {m.count} ·{" "}
+          <bdi dir="ltr">
+            {count(matches.length)} / {count(links.length)}
+          </bdi>
+        </h2>
+        <div className="flex flex-wrap items-center gap-2">
+          <ToolCopyButton
+            key={search}
+            disabled={!matches.length}
+            className={button}
+            value={() => matches.map((n) => n.target).join("\n")}
+            copyLabel={m.copyAll}
+            copiedLabel={m.copied}
+            failedLabel={m.copyFailed}
+          />
+          <Button
+            className={button}
+            disabled={!matches.length}
+            onClick={download}
+          >
+            <Download />
+            {m.download}
+          </Button>
+        </div>
+      </div>
+      <label className="grid min-w-0 gap-1.5 text-sm font-medium">
+        {m.search}
+        <Input
+          type="search"
+          className="h-11"
+          value={search}
+          onChange={(e) => {
+            setSearch(e.target.value)
+            setShown(batchSize)
+          }}
+        />
+      </label>
+      {!matches.length ? (
+        <p role="status" className="text-sm text-muted-foreground">
+          {m.none}
+        </p>
+      ) : (
+        <ol key={search} className="divide-y">
+          {matches.slice(0, shown).map((n, index) => (
+            <li
+              key={index}
+              className="grid min-w-0 gap-1.5 py-3 first:pt-0 last:pb-0"
+            >
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span className="text-sm text-muted-foreground">
+                  <bdi dir="ltr">{n.part}</bdi> · {m.paragraph}{" "}
+                  {count(n.paragraph)}
+                </span>
+                <ToolCopyButton
+                  className="h-auto min-h-9 max-w-full whitespace-normal"
+                  value={n.target}
+                  copyLabel={m.copy}
+                  copiedLabel={m.copied}
+                  failedLabel={m.copyFailed}
+                />
+              </div>
+              <code dir="ltr" className="text-sm whitespace-pre-wrap">
+                {n.target}
+              </code>
+              {n.label && n.label !== n.target && (
+                <p
+                  dir="auto"
+                  className="text-sm whitespace-pre-wrap text-muted-foreground"
+                >
+                  {n.label}
+                </p>
+              )}
+            </li>
+          ))}
+        </ol>
+      )}
+      {shown < matches.length && (
+        <Button
+          className={button}
+          variant="outline"
+          onClick={() => setShown(shown + batchSize)}
+        >
+          {m.more}
+        </Button>
+      )}
+    </section>
+  )
+}

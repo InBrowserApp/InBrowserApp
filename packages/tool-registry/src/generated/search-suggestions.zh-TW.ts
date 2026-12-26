@@ -6738,6 +6738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-document-cleaner",
   },
   {
+    category: "document",
+    name: "Word 超連結擷取工具",
+    slug: "word-hyperlink-extractor",
+  },
+  {
     category: "games",
     name: "單字重組練習產生器",
     slug: "word-scramble-maker",

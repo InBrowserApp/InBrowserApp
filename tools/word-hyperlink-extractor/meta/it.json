@@ -1,0 +1,4 @@
+{
+  "name": "Estrattore di collegamenti ipertestuali Word",
+  "description": "Estrai collegamenti dai file DOCX con testo visualizzato e posizione. Cerca, copia destinazioni o scarica un CSV nel browser."
+}
