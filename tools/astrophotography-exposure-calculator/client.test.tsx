@@ -22,17 +22,17 @@ test("gets 6 micrometers and 13.9 s in either mode with localized f-numbers", ()
       const r = calculate({ ...values, aperture }, method, lang).result!
       expect(r.pitch.toNumber()).toBe(6)
       expect(r.time.toNumber()).toBe(13.9)
-      expect(r.whole).toBe(13)
+      expect(r.settingSeconds).toBe(13)
     }
   }
 })
 test("compares unrounded times including fractional shutter boundaries and the 30 s cap", () => {
   const shot = (focal: string) =>
     calculate({ ...values, focal }, "direct", "en").result!
-  expect(shot("27.8").whole).toBe(10)
-  expect(shot("27.80001").whole).toBe(8)
-  expect(shot("5").whole).toBe(30)
-  expect(shot("556").whole).toBe(0.5)
+  expect(shot("27.8").settingSeconds).toBe(10)
+  expect(shot("27.80001").settingSeconds).toBe(8)
+  expect(shot("5").settingSeconds).toBe(30)
+  expect(shot("556").settingSeconds).toBe(0.5)
   expect(shot("1112").reciprocal).toBe(4)
   expect(shot("1112.00001").reciprocal).toBe(5)
 })
@@ -75,4 +75,22 @@ test("presets update width only, modes retain edits, clear and restore focus", (
   expect(document.activeElement).toBe(screen.getAllByRole("textbox")[0])
   click(m.example)
   screen.getByText("13 s")
+})
+test("does not round an estimate up to the next shutter setting", () => {
+  render(<Client lang="en" messages={m} />)
+  const edit = (index: number, value: string) =>
+    fireEvent.change(screen.getAllByRole("textbox")[index]!, {
+      target: { value },
+    })
+  edit(0, "15")
+  edit(1, "3.2")
+  edit(2, "23.5")
+  edit(3, "6240")
+  screen.getByText("14.998 s")
+  screen.getByText("13 s")
+  edit(0, "20")
+  edit(1, "3")
+  edit(2, "39")
+  edit(3, "6000")
+  expect(screen.getAllByText("15 s")).toHaveLength(2)
 })

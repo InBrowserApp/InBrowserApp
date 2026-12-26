@@ -1,6 +1,6 @@
 /// <reference lib="es2023.intl" />
 import { useState, useEffect, useRef, useId } from "react"
-import type Decimal from "decimal.js"
+import Decimal from "decimal.js"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
@@ -46,10 +46,12 @@ export default function AstrophotographyExposureCalculator({
     values.aperture,
     ...(method === "sensor" ? [values.width, values.pixels] : [values.pitch]),
   ].some((v) => v.trim())
+  const format = new Intl.NumberFormat(lang, { maximumSignificantDigits: 5 })
+    .format
+  // Never round the estimate up to a shutter setting that exceeds the limit.
+  const time = result?.time.toSignificantDigits(5, Decimal.ROUND_DOWN)
   function display(n: Decimal) {
-    return new Intl.NumberFormat(lang, { maximumSignificantDigits: 4 }).format(
-      n.toFixed() as `${number}`
-    )
+    return format(n.toFixed() as `${number}`)
   }
   function field(key: keyof Values) {
     const error = errors[key]
@@ -171,15 +173,15 @@ export default function AstrophotographyExposureCalculator({
         <div className="grid gap-4" aria-live="polite" aria-atomic="true">
           <h2 className="font-semibold">{m.estimate}</h2>
           <strong className="text-4xl font-semibold tabular-nums">
-            <bdi dir="ltr">{result ? display(result.time) + " s" : "—"}</bdi>
+            <bdi dir="ltr">{time ? display(time) + " s" : "—"}</bdi>
           </strong>
           <div className={bar + " border-t pt-3"}>
             <span className="text-sm">{m.setting}</span>
             <strong>
               {!result ? (
                 "—"
-              ) : result.whole ? (
-                <bdi dir="ltr">{local(result.whole)} s</bdi>
+              ) : result.settingSeconds ? (
+                <bdi dir="ltr">{local(result.settingSeconds)} s</bdi>
               ) : result.reciprocal ? (
                 <bdi dir="ltr">1/{result.reciprocal} s</bdi>
               ) : (

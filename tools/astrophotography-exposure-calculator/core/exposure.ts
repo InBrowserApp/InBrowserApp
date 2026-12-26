@@ -50,8 +50,10 @@ export function calculate(values: Values, method: Method, lang: string) {
   const microns = method === "sensor" ? width.times(1000) : width
   const numerator = aperture.times(35).times(pixels).plus(microns.times(30))
   const denominator = focal.times(pixels)
-  const whole = seconds.find((s) => denominator.times(s).lte(numerator))
-  const reciprocal = whole
+  const settingSeconds = seconds.find((s) =>
+    denominator.times(s).lte(numerator)
+  )
+  const reciprocal = settingSeconds
     ? undefined
     : fractions.find((n) => numerator.times(n).gte(denominator))
   return {
@@ -59,7 +61,7 @@ export function calculate(values: Values, method: Method, lang: string) {
     result: {
       pitch: microns.div(pixels),
       time: numerator.div(denominator),
-      whole,
+      settingSeconds,
       reciprocal,
     },
   }
