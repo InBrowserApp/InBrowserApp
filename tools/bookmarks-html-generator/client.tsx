@@ -57,8 +57,8 @@ export default function BookmarksHtmlGenerator({
     setStatus(undefined)
   }
   function open(file: File) {
-    task.cancel()
     if (file.size > limit) {
+      task.cancel()
       setStatus("large")
       return
     }
@@ -122,6 +122,19 @@ export default function BookmarksHtmlGenerator({
           >
             {m[problem]}
           </p>
+        )}
+        {source && status && status !== "reading" && (
+          <Button
+            variant="outline"
+            size="sm"
+            className="h-auto min-h-10 justify-self-start whitespace-normal"
+            onClick={() => {
+              edit(source)
+              document.getElementById(id)?.focus()
+            }}
+          >
+            {m.back}
+          </Button>
         )}
         <p className="text-sm text-muted-foreground">{m.privacy}</p>
       </section>

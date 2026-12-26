@@ -17,5 +17,6 @@
   "more": "Se muestran los primeros 50 marcadores. El archivo incluye todas las entradas válidas.",
   "privacy": "Los enlaces permanecen en tu dispositivo. El generador no los visita.",
   "sampleFolder": "Reading",
-  "sampleSubfolder": "Reference"
+  "sampleSubfolder": "Reference",
+  "back": "Volver al editor"
 }

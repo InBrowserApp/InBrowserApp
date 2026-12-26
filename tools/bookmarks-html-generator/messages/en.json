@@ -17,5 +17,6 @@
   "more": "Showing the first 50 bookmarks. The file includes all valid entries.",
   "privacy": "Links stay on your device. The generator does not visit them.",
   "sampleFolder": "Reading",
-  "sampleSubfolder": "Reference"
+  "sampleSubfolder": "Reference",
+  "back": "Back to editor"
 }

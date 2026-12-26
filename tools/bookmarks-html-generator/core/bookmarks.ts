@@ -16,34 +16,43 @@ function webAddress(text: string) {
 }
 
 function records(text: string) {
-  const first = text.split("\n", 1)[0]!
+  const lines = text.split("\n")
+  while (lines.at(-1) === "") lines.pop()
+  const start = lines.findIndex((line) => line.trim())
+  const first = lines[start]!
+  const separators = new Set(first.match(/[,;\t]/g))
   if (
-    /^https?:\/\//i.test(first) ||
-    (!/[,;\t]/.test(first) && !/^"?url"?$/i.test(first))
+    !separators.has("\t") &&
+    (/^https?:\/\//i.test(first.trimStart()) ||
+      (!separators.size && !/^"?url"?$/i.test(first.trim())))
   ) {
     return {
       header: ["url"],
-      rows: text.split("\n").map((line) => [line]),
-      offset: 1,
+      rows: lines.slice(start).map((line) => [line]),
+      offset: start + 1,
     }
   }
-  const delimiter = first.includes("\t")
-    ? "\t"
-    : first.includes(";") && !first.includes(",")
-      ? ";"
-      : ","
-  const [head, ...rows] = parseCsv(text, "", "utf-8", delimiter).rows
+  // In a single URL column, commas and semicolons belong to the address.
+  // Let the shared reader disambiguate punctuation in quoted headers.
+  const [only] = separators
+  const delimiter = separators.size > 1 ? undefined : (only ?? "\t")
+  const [head, ...rows] = parseCsv(
+    lines.slice(start).join("\n"),
+    "",
+    "utf-8",
+    delimiter
+  ).rows
   const header = head!.map((cell) => cell.trim().toLowerCase())
   if (!header.includes("url") || new Set(header).size !== header.length)
     throw new Error("header")
-  return { header, rows, offset: 2 }
+  return { header, rows, offset: start + 2 }
 }
 
 export function parse(source: string) {
   if (source.length > limit || new TextEncoder().encode(source).length > limit)
     return { error: "large" } as const
-  const text = source.replace(/\r\n?/g, "\n").trim()
-  if (!text) return null
+  const text = source.replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n")
+  if (!text.trim()) return null
   let table
   try {
     table = records(text)
@@ -82,20 +91,26 @@ function escapeHtml(value: string) {
     .replaceAll('"', "&quot;")
 }
 
-type Folder = { children: Map<string, Folder>; entries: (Bookmark | string)[] }
-function folder(): Folder {
-  return { children: new Map(), entries: [] }
+type Folder = {
+  name: string
+  children: Map<string, Folder>
+  entries: (Bookmark | Folder)[]
+}
+function folder(name = ""): Folder {
+  return { name, children: new Map(), entries: [] }
 }
 export function bookmarksHtml(items: Bookmark[]) {
   const root = folder()
   for (const item of items) {
     let parent = root
     for (const name of item.path) {
-      if (!parent.children.has(name)) {
-        parent.children.set(name, folder())
-        parent.entries.push(name)
+      let child = parent.children.get(name)
+      if (!child) {
+        child = folder(name)
+        parent.children.set(name, child)
+        parent.entries.push(child)
       }
-      parent = parent.children.get(name)!
+      parent = child
     }
     parent.entries.push(item)
   }
@@ -109,9 +124,9 @@ export function bookmarksHtml(items: Bookmark[]) {
     lines.push(indent + "<DL><p>")
     for (const entry of parent.entries) {
       const prefix = indent + "    <DT>"
-      if (typeof entry === "string") {
-        lines.push(prefix + "<H3>" + escapeHtml(entry) + "</H3>")
-        write(parent.children.get(entry)!, indent + "    ")
+      if ("children" in entry) {
+        lines.push(prefix + "<H3>" + escapeHtml(entry.name) + "</H3>")
+        write(entry, indent + "    ")
       } else {
         lines.push(
           prefix +

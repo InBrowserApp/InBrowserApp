@@ -17,5 +17,6 @@
   "more": "显示前 50 个书签。文件包含所有有效条目。",
   "privacy": "链接保留在您的设备上，生成器不会访问它们。",
   "sampleFolder": "Reading",
-  "sampleSubfolder": "Reference"
+  "sampleSubfolder": "Reference",
+  "back": "返回编辑器"
 }

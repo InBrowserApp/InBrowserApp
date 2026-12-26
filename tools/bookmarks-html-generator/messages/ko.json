@@ -17,5 +17,6 @@
   "more": "처음 50개 북마크를 표시합니다. 파일에는 유효한 모든 항목이 포함됩니다.",
   "privacy": "링크는 기기에 남으며 생성기가 링크에 접속하지 않습니다.",
   "sampleFolder": "Reading",
-  "sampleSubfolder": "Reference"
+  "sampleSubfolder": "Reference",
+  "back": "편집기로 돌아가기"
 }

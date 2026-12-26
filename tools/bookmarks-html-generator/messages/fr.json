@@ -17,5 +17,6 @@
   "more": "Les 50 premiers favoris sont affichés. Le fichier contient toutes les entrées valides.",
   "privacy": "Les liens restent sur votre appareil. Le générateur ne les visite pas.",
   "sampleFolder": "Reading",
-  "sampleSubfolder": "Reference"
+  "sampleSubfolder": "Reference",
+  "back": "Retour à l’éditeur"
 }

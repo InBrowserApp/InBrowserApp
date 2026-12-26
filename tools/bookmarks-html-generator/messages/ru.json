@@ -17,5 +17,6 @@
   "more": "Показаны первые 50 закладок. Файл содержит все допустимые записи.",
   "privacy": "Ссылки остаются на вашем устройстве. Генератор не открывает их.",
   "sampleFolder": "Reading",
-  "sampleSubfolder": "Reference"
+  "sampleSubfolder": "Reference",
+  "back": "К редактору"
 }

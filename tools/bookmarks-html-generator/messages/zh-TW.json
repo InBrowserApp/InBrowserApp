@@ -17,5 +17,6 @@
   "more": "顯示前 50 個書籤。檔案包含所有有效項目。",
   "privacy": "連結保留在您的裝置上，產生器不會造訪這些連結。",
   "sampleFolder": "Reading",
-  "sampleSubfolder": "Reference"
+  "sampleSubfolder": "Reference",
+  "back": "返回編輯器"
 }

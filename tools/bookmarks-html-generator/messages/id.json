@@ -17,5 +17,6 @@
   "more": "Menampilkan 50 bookmark pertama. File berisi semua entri yang valid.",
   "privacy": "Tautan tetap berada di perangkat Anda. Generator tidak mengunjunginya.",
   "sampleFolder": "Reading",
-  "sampleSubfolder": "Reference"
+  "sampleSubfolder": "Reference",
+  "back": "Kembali ke editor"
 }

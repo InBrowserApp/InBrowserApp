@@ -115,6 +115,28 @@ test("failed replacements cannot download stale bookmarks and valid imports reco
     (screen.getByRole("button", { name: m.download }) as HTMLButtonElement)
       .disabled
   ).toBe(true)
+  click(m.back)
+  expect(screen.getByText("MDN")).toBeTruthy()
   pick(new File(["URL,Title\nhttps://example.org,Test"], "demo.csv"))
   await waitFor(() => expect(screen.getByText("Test")).toBeTruthy())
+})
+
+test("keeps empty spreadsheet cells and original record numbers", () => {
+  const result = parse(
+    "\n\tURL\tTitle\nhttps://ref.example\thttps://target.example\t\n2\tbad\t"
+  )
+  expect(result?.items?.map((b) => b.url)).toEqual(["https://target.example/"])
+  expect(result?.skipped).toEqual([4])
+  expect(parse("\n\nhttps://x.com/\nbad")?.skipped).toEqual([4])
+  expect(parse("https://example.org\tNews")?.error).toBe("format")
+})
+test("preserves punctuation in a URL column and quoted header", () => {
+  expect(
+    parse(
+      'URL\nhttps://example.org/1,2\n"https://example.org/3;4"'
+    )?.items?.map((b) => b.url)
+  ).toEqual(["https://example.org/1,2", "https://example.org/3;4"])
+  expect(
+    parse('URL;"Notes, extra";Title\nhttps://x.com/;z;OK')?.items?.[0]?.title
+  ).toBe("OK")
 })

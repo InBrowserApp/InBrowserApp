@@ -17,5 +17,6 @@
   "more": "แสดงบุ๊กมาร์ก 50 รายการแรก ไฟล์มีรายการที่ถูกต้องทั้งหมด",
   "privacy": "ลิงก์จะอยู่ในอุปกรณ์ของคุณ เครื่องมือจะไม่เข้าไปยังลิงก์เหล่านั้น",
   "sampleFolder": "Reading",
-  "sampleSubfolder": "Reference"
+  "sampleSubfolder": "Reference",
+  "back": "กลับไปแก้ไข"
 }

@@ -17,5 +17,6 @@
   "more": "Sono mostrati i primi 50 segnalibri. Il file include tutte le voci valide.",
   "privacy": "I link restano sul tuo dispositivo. Il generatore non li visita.",
   "sampleFolder": "Reading",
-  "sampleSubfolder": "Reference"
+  "sampleSubfolder": "Reference",
+  "back": "Torna all’editor"
 }
