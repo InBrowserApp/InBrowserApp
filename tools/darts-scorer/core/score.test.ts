@@ -1,16 +1,11 @@
 import { it, expect } from "vitest"
-import {
-  checkout,
-  totals,
-  initial,
-  restore,
-  scoreboard,
-  outcome,
-} from "./score"
+import { checkout, initial, restore, scoreboard, outcome } from "./score"
 
 it("distinguishes impossible visits from totals that cannot finish on a double", () => {
   expect(
-    Array.from({ length: 181 }, (_, i) => i).filter((i) => !totals.has(i))
+    Array.from({ length: 181 }, (_, i) => i).filter(
+      (i) => outcome(301, i) === "invalid"
+    )
   ).toEqual([163, 166, 169, 172, 173, 175, 176, 178, 179])
   expect(checkout.size).toBe(162)
   expect(checkout.get(170)).toBe("T20 → T20 → 50")

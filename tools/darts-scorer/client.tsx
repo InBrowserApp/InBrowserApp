@@ -33,7 +33,9 @@ export default function DartsScorer({ messages: m }: { messages: Messages }) {
   const name = (i: number) => m.player.replace("{n}", String(i + 1))
   const label = (i: number) => leg.names[i]!.trim() || name(i)
   const current = winner < 0 ? active : winner
-  const started = history.length > 0
+  const status = winner < 0 ? m.turn : m.winner
+  const last = history.at(-1)
+  const started = !!last
   const numeric = text.replace(/[٠-٩۰-۹०-९０-９๐-๙]/g, (d) =>
     String(digits.indexOf(d) % 10)
   )
@@ -68,12 +70,11 @@ export default function DartsScorer({ messages: m }: { messages: Messages }) {
             {([501, 301] as const).map((start) => (
               <Button
                 key={start}
-                disabled={started && leg.start !== start}
+                disabled={started}
+                className="disabled:aria-pressed:opacity-100"
                 variant={leg.start === start ? "default" : "outline"}
                 aria-pressed={leg.start === start}
-                onClick={() => {
-                  if (!started) update({ ...leg, start })
-                }}
+                onClick={() => save({ ...leg, start })}
               >
                 {start}
               </Button>
@@ -83,12 +84,11 @@ export default function DartsScorer({ messages: m }: { messages: Messages }) {
             {[false, true].map((solo) => (
               <Button
                 key={String(solo)}
-                disabled={started && solo !== leg.solo}
+                disabled={started}
+                className="disabled:aria-pressed:opacity-100"
                 variant={leg.solo === solo ? "default" : "outline"}
                 aria-pressed={leg.solo === solo}
-                onClick={() => {
-                  if (!started) update({ ...leg, solo })
-                }}
+                onClick={() => save({ ...leg, solo })}
               >
                 {solo ? m.solo : m.two}
               </Button>
@@ -121,7 +121,7 @@ export default function DartsScorer({ messages: m }: { messages: Messages }) {
                 placeholder={name(i)}
                 value={leg.names[i]}
                 maxLength={32}
-                className="text-center font-medium"
+                className="px-0.5 text-center font-medium sm:px-2.5"
                 onChange={(e) => {
                   const names: [string, string] = [...leg.names]
                   names[i] = e.target.value
@@ -129,11 +129,7 @@ export default function DartsScorer({ messages: m }: { messages: Messages }) {
                 }}
               />
               <span className="text-sm font-medium">
-                {highlighted
-                  ? winner === -1
-                    ? m.turn
-                    : m.winner
-                  : m.remaining}
+                {highlighted ? status : m.remaining}
               </span>
               <strong className="text-5xl tracking-tight tabular-nums sm:text-7xl">
                 {left}
@@ -143,7 +139,7 @@ export default function DartsScorer({ messages: m }: { messages: Messages }) {
                   {m.checkout}{" "}
                   <bdi
                     dir="ltr"
-                    className="block font-mono font-semibold text-foreground"
+                    className="block font-mono text-xs font-semibold text-foreground sm:text-sm"
                   >
                     {route}
                   </bdi>
@@ -157,7 +153,13 @@ export default function DartsScorer({ messages: m }: { messages: Messages }) {
         role="status"
         className={winner < 0 ? "sr-only" : "text-center text-xl font-bold"}
       >
-        {winner < 0 ? m.turn : m.winner} · <bdi>{label(current)}</bdi>
+        {last && winner < 0 && (
+          <>
+            #{history.length} · <bdi>{label(last.player)}</bdi> ·{" "}
+            {last.score ?? m.bust}.{" "}
+          </>
+        )}
+        {status} · <bdi>{label(current)}</bdi>
         {winner < 0 && <> · {scores[current]}</>}
       </div>
       {winner < 0 && (
@@ -173,6 +175,7 @@ export default function DartsScorer({ messages: m }: { messages: Messages }) {
             {m.total} · {label(active)}
             <Input
               ref={input}
+              dir="ltr"
               inputMode="numeric"
               autoComplete="off"
               value={text}

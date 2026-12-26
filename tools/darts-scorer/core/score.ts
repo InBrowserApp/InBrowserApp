@@ -23,7 +23,7 @@ const hits = [
 
 // Keep the shortest route for each total. Prefer a single setup dart or a high treble.
 export const checkout = new Map(doubles)
-export const totals = new Set([0, ...hits.map(([score]) => score)])
+const totals = new Set([0, ...hits.map(([score]) => score)])
 for (let count = 2; count <= 3; count++) {
   const routes = [...checkout]
   const previous = [...totals]
