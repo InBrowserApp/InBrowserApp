@@ -109942,6 +109942,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "unpivot-csv",
+    language: "ar",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "de",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "en",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "es",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "fr",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "he",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "hi",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "id",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "it",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "ja",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "ko",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "ms",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "nl",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "no",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "pl",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "pt",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "ru",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "sv",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "th",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "tr",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "vi",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "zh-CN",
+  },
+  {
+    slug: "unpivot-csv",
+    language: "zh-TW",
+  },
+  {
     slug: "url-component-encoder-decoder",
     language: "ar",
   },

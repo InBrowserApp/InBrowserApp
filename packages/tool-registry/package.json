@@ -1202,6 +1202,7 @@
     "@tool/unit-converter": "workspace:*",
     "@tool/unit-price-calculator": "workspace:*",
     "@tool/unix-timestamp-converter": "workspace:*",
+    "@tool/unpivot-csv": "workspace:*",
     "@tool/url-component-encoder-decoder": "workspace:*",
     "@tool/url-extractor": "workspace:*",
     "@tool/url-parser-builder": "workspace:*",

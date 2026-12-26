@@ -1,0 +1,4 @@
+{
+  "name": "Ubah Kolom CSV Menjadi Baris",
+  "description": "Ubah data CSV atau TSV format lebar menjadi format panjang. Pertahankan kolom ID, ubah header menjadi baris, lalu salin hasil atau unduh CSV."
+}

@@ -5978,6 +5978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unix-timestamp-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Annulla pivot CSV",
+    slug: "unpivot-csv",
+  },
+  {
     category: "web",
     name: "Codificatore/Decodificatore Componenti URL",
     slug: "url-component-encoder-decoder",

@@ -1,0 +1,4 @@
+{
+  "name": "Dépivoter un CSV",
+  "description": "Convertissez des données CSV ou TSV du format large au format long. Conservez les colonnes d’identifiant, transformez les en-têtes en lignes et copiez le résultat dans un tableur ou téléchargez un CSV."
+}

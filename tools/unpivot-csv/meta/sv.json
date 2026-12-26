@@ -1,0 +1,4 @@
+{
+  "name": "Avpivotera CSV",
+  "description": "Omvandla breda CSV- eller TSV-data till långt format. Behåll ID-kolumner, omvandla rubriker till rader och kopiera resultatet till ett kalkylark eller ladda ned en CSV-fil."
+}

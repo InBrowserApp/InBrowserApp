@@ -5978,6 +5978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unix-timestamp-converter",
   },
   {
+    category: "spreadsheet",
+    name: "تحويل أعمدة CSV إلى صفوف",
+    slug: "unpivot-csv",
+  },
+  {
     category: "web",
     name: "مُرمز/مُفكك تشفير مكونات URL",
     slug: "url-component-encoder-decoder",

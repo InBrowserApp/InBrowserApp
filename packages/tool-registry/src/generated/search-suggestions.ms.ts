@@ -5978,6 +5978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unix-timestamp-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Tukar Lajur CSV kepada Baris",
+    slug: "unpivot-csv",
+  },
+  {
     category: "web",
     name: "Pengekod/Penyahkod Komponen URL",
     slug: "url-component-encoder-decoder",

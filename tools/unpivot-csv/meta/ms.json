@@ -1,0 +1,4 @@
+{
+  "name": "Tukar Lajur CSV kepada Baris",
+  "description": "Tukar data CSV atau TSV yang lebar kepada format panjang. Kekalkan lajur ID, tukar pengepala kepada baris dan salin hasil atau muat turun CSV."
+}
