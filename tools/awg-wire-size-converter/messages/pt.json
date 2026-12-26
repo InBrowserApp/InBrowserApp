@@ -1,0 +1,17 @@
+{
+  "from": "Converter de",
+  "awg": "Bitola do fio (AWG)",
+  "mm": "Diâmetro (mm)",
+  "inch": "Diâmetro (pol.)",
+  "area": "Área da seção transversal (mm²)",
+  "hint": "Use as dimensões do condutor nu, sem o isolamento.",
+  "size": "Bitola nominal do fio",
+  "nearest": "Bitola mais próxima",
+  "empty": "Digite uma medida para encontrar a bitola mais próxima.",
+  "invalid": "Digite um número decimal positivo sem separadores de milhar.",
+  "range": "Fora do intervalo da tabela",
+  "chart": "Tabela de bitolas AWG",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

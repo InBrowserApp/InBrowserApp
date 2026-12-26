@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur de calibres de fil AWG",
+  "description": "Convertissez un calibre AWG en diamètre en mm ou en pouces et en section en mm². Trouvez le calibre le plus proche d’une mesure ou comparez les tailles dans le tableau de 4/0 à 40 AWG."
+}

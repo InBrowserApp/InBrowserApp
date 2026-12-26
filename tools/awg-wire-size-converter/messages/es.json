@@ -1,0 +1,17 @@
+{
+  "from": "Convertir desde",
+  "awg": "Calibre del cable (AWG)",
+  "mm": "Diámetro (mm)",
+  "inch": "Diámetro (pulg.)",
+  "area": "Sección transversal (mm²)",
+  "hint": "Usa las dimensiones del conductor desnudo, sin aislamiento.",
+  "size": "Calibre nominal del cable",
+  "nearest": "Calibre más cercano",
+  "empty": "Introduce una medida para encontrar el calibre más cercano.",
+  "invalid": "Introduce un número decimal positivo sin separadores de miles.",
+  "range": "Fuera del intervalo de la tabla",
+  "chart": "Tabla de calibres AWG",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "Error al copiar"
+}

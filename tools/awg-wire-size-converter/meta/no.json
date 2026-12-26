@@ -1,0 +1,4 @@
+{
+  "name": "Omregner for AWG-ledningsstørrelse",
+  "description": "Regn om AWG til diameter i mm eller tommer og tverrsnitt i mm². Finn nærmeste ledningsstørrelse ut fra et mål eller sammenlign størrelser i tabellen fra 4/0 til 40 AWG."
+}

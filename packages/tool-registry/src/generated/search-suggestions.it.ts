@@ -398,6 +398,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "award-certificate-maker",
   },
   {
+    category: "science",
+    name: "Convertitore di calibri AWG",
+    slug: "awg-wire-size-converter",
+  },
+  {
     category: "ebook",
     name: "Convertitore da AZW3 a PDF",
     slug: "azw3-to-pdf-converter",

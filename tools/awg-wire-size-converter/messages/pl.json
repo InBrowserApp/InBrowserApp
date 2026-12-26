@@ -1,0 +1,17 @@
+{
+  "from": "Przelicz z",
+  "awg": "Rozmiar przewodu (AWG)",
+  "mm": "Średnica (mm)",
+  "inch": "Średnica (in)",
+  "area": "Pole przekroju (mm²)",
+  "hint": "Podaj wymiary samej żyły, bez izolacji.",
+  "size": "Nominalny rozmiar przewodu",
+  "nearest": "Najbliższy rozmiar przewodu",
+  "empty": "Podaj pomiar, aby znaleźć najbliższy rozmiar.",
+  "invalid": "Wpisz dodatnią liczbę dziesiętną bez separatorów tysięcy.",
+  "range": "Poza zakresem tabeli",
+  "chart": "Tabela rozmiarów przewodów AWG",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

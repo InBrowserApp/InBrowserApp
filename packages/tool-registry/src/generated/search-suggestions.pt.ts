@@ -398,6 +398,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "award-certificate-maker",
   },
   {
+    category: "science",
+    name: "Conversor de bitolas de fio AWG",
+    slug: "awg-wire-size-converter",
+  },
+  {
     category: "ebook",
     name: "Conversor de AZW3 para PDF",
     slug: "azw3-to-pdf-converter",

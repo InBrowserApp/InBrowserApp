@@ -7270,6 +7270,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "awg-wire-size-converter",
+    language: "ar",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "de",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "en",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "es",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "fr",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "he",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "hi",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "id",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "it",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "ja",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "ko",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "ms",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "nl",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "no",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "pl",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "pt",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "ru",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "sv",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "th",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "tr",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "vi",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "awg-wire-size-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "azw3-to-pdf-converter",
     language: "ar",
   },

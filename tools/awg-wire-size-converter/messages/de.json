@@ -1,0 +1,17 @@
+{
+  "from": "Umrechnen von",
+  "awg": "Drahtgröße (AWG)",
+  "mm": "Durchmesser (mm)",
+  "inch": "Durchmesser (Zoll)",
+  "area": "Querschnittsfläche (mm²)",
+  "hint": "Maße des blanken Leiters ohne Isolierung verwenden.",
+  "size": "Nenngröße",
+  "nearest": "Nächste AWG-Größe",
+  "empty": "Messwert eingeben, um die nächstliegende Drahtgröße zu finden.",
+  "invalid": "Eine positive Dezimalzahl ohne Tausendertrennzeichen eingeben.",
+  "range": "Außerhalb des Tabellenbereichs",
+  "chart": "AWG-Drahtgrößentabelle",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

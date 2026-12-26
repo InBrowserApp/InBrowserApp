@@ -105,6 +105,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/audio-waveform-generator/page"),
   "auto-loan-calculator": () => import("@tool/auto-loan-calculator/page"),
   "award-certificate-maker": () => import("@tool/award-certificate-maker/page"),
+  "awg-wire-size-converter": () => import("@tool/awg-wire-size-converter/page"),
   "azw3-to-pdf-converter": () => import("@tool/azw3-to-pdf-converter/page"),
   "bakers-percentage-calculator": () =>
     import("@tool/bakers-percentage-calculator/page"),

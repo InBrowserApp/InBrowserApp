@@ -10300,6 +10300,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "awg-wire-size-converter",
+    category: "science",
+    icon: "ruler",
+    tags: [
+      "AWG",
+      "American wire gauge",
+      "wire size chart",
+      "AWG to mm",
+      "AWG to mm²",
+      "wire diameter",
+      "cross-sectional area",
+      "mm2 to AWG",
+    ],
+    locales: {
+      ar: {
+        name: "محول مقاسات الأسلاك AWG",
+        description:
+          "حوّل مقاس AWG إلى قطر بالملليمتر أو البوصة ومساحة مقطع بالملليمتر المربع. اعثر على أقرب مقاس من قياس أو قارن المقاسات في جدول 4/0 إلى 40 AWG.",
+      },
+      de: {
+        name: "AWG-Drahtgrößen umrechnen",
+        description:
+          "AWG in Durchmesser in mm oder Zoll und Querschnitt in mm² umrechnen. Die nächste Drahtgröße zu einem Messwert finden oder Größen in der Tabelle von 4/0 bis 40 AWG vergleichen.",
+      },
+      en: {
+        name: "AWG Wire Size Converter",
+        description:
+          "Convert AWG to diameter in mm or inches and area in mm². Find the closest wire gauge from a measurement or compare sizes in the 4/0 to 40 AWG chart.",
+      },
+      es: {
+        name: "Conversor de calibres de cable AWG",
+        description:
+          "Convierte AWG a diámetro en mm o pulgadas y sección en mm². Busca el calibre más cercano a una medida o compara tamaños en la tabla de 4/0 a 40 AWG.",
+      },
+      fr: {
+        name: "Convertisseur de calibres de fil AWG",
+        description:
+          "Convertissez un calibre AWG en diamètre en mm ou en pouces et en section en mm². Trouvez le calibre le plus proche d’une mesure ou comparez les tailles dans le tableau de 4/0 à 40 AWG.",
+      },
+      he: {
+        name: "ממיר מידות חוטים AWG",
+        description:
+          "המירו מידת AWG לקוטר במ״מ או באינצ׳ים ולשטח חתך בממ״ר. מצאו את המידה הקרובה ביותר לפי מדידה או השוו מידות בטבלת 4/0 עד 40 AWG.",
+      },
+      hi: {
+        name: "AWG वायर गेज कन्वर्टर",
+        description:
+          "AWG से तार का व्यास (mm या इंच) और अनुप्रस्थ काट का क्षेत्रफल (mm²) जानें। अपने माप से निकटतम गेज खोजें या 4/0 से 40 AWG तक की तालिका देखें।",
+      },
+      id: {
+        name: "Konverter Ukuran Kabel AWG",
+        description:
+          "Konversi AWG ke diameter dalam mm atau inci dan luas penampang dalam mm². Temukan ukuran kawat terdekat dari hasil pengukuran atau bandingkan ukuran pada tabel 4/0 hingga 40 AWG.",
+      },
+      it: {
+        name: "Convertitore di calibri AWG",
+        description:
+          "Converti i calibri AWG in diametro in mm o pollici e sezione in mm². Trova il calibro più vicino a una misura o confronta le dimensioni nella tabella da 4/0 a 40 AWG.",
+      },
+      ja: {
+        name: "AWG電線サイズ変換",
+        description:
+          "AWGを直径（mmまたはインチ）と断面積（mm²）に変換します。測定値に最も近い線番を探したり、4/0〜40 AWGの一覧でサイズを比較したりできます。",
+      },
+      ko: {
+        name: "AWG 전선 굵기 변환기",
+        description:
+          "AWG를 직경(mm 또는 인치)과 단면적(mm²)으로 변환합니다. 측정값에 가장 가까운 전선 규격을 찾거나 4/0~40 AWG 표에서 크기를 비교하세요.",
+      },
+      ms: {
+        name: "Penukar Saiz Wayar AWG",
+        description:
+          "Tukar AWG kepada diameter dalam mm atau inci dan luas keratan rentas dalam mm². Cari tolok wayar terdekat daripada ukuran atau bandingkan saiz dalam carta 4/0 hingga 40 AWG.",
+      },
+      nl: {
+        name: "AWG-draaddikte omrekenen",
+        description:
+          "Reken AWG om naar diameter in mm of inch en doorsnede in mm². Zoek de dichtstbijzijnde draadmaat bij een meting of vergelijk maten in de tabel van 4/0 tot 40 AWG.",
+      },
+      no: {
+        name: "Omregner for AWG-ledningsstørrelse",
+        description:
+          "Regn om AWG til diameter i mm eller tommer og tverrsnitt i mm². Finn nærmeste ledningsstørrelse ut fra et mål eller sammenlign størrelser i tabellen fra 4/0 til 40 AWG.",
+      },
+      pl: {
+        name: "Konwerter rozmiarów przewodów AWG",
+        description:
+          "Przelicz rozmiar AWG na średnicę w mm lub calach i przekrój w mm². Znajdź najbliższy rozmiar na podstawie pomiaru lub porównaj rozmiary w tabeli od 4/0 do 40 AWG.",
+      },
+      pt: {
+        name: "Conversor de bitolas de fio AWG",
+        description:
+          "Converta AWG em diâmetro em mm ou polegadas e seção em mm². Encontre a bitola mais próxima de uma medida ou compare tamanhos na tabela de 4/0 a 40 AWG.",
+      },
+      ru: {
+        name: "Конвертер размеров проводов AWG",
+        description:
+          "Переводите калибр AWG в диаметр в мм или дюймах и площадь сечения в мм². Найдите ближайший калибр по измерению или сравните размеры в таблице от 4/0 до 40 AWG.",
+      },
+      sv: {
+        name: "Omvandlare för AWG-ledararea",
+        description:
+          "Omvandla AWG till diameter i mm eller tum och area i mm². Hitta närmaste trådstorlek utifrån ett mått eller jämför storlekar i tabellen från 4/0 till 40 AWG.",
+      },
+      th: {
+        name: "เครื่องมือแปลงขนาดสายไฟ AWG",
+        description:
+          "แปลง AWG เป็นเส้นผ่านศูนย์กลางหน่วยมิลลิเมตรหรือนิ้วและพื้นที่หน้าตัดหน่วย mm² ค้นหาเบอร์สายที่ใกล้เคียงจากค่าที่วัด หรือเปรียบเทียบขนาดในตาราง 4/0 ถึง 40 AWG",
+      },
+      tr: {
+        name: "AWG Kablo Ölçüsü Dönüştürücü",
+        description:
+          "AWG ölçüsünü mm veya inç cinsinden çapa ve mm² cinsinden kesit alanına dönüştürün. Ölçümden en yakın kablo ölçüsünü bulun veya 4/0 ile 40 AWG arasındaki ölçüleri tabloda karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi cỡ dây AWG",
+        description:
+          "Chuyển AWG sang đường kính tính bằng mm hoặc inch và tiết diện tính bằng mm². Tìm cỡ dây gần nhất từ số đo hoặc so sánh trong bảng từ 4/0 đến 40 AWG.",
+      },
+      "zh-CN": {
+        name: "AWG 线规转换器",
+        description:
+          "将 AWG 转换为直径（毫米或英寸）和截面积（mm²）。根据测量值查找最接近的线规，或在 4/0 至 40 AWG 对照表中比较尺寸。",
+      },
+      "zh-TW": {
+        name: "AWG 線規轉換器",
+        description:
+          "將 AWG 轉換為直徑（毫米或英吋）和截面積（mm²）。根據測量值尋找最接近的線規，或在 4/0 至 40 AWG 對照表中比較尺寸。",
+      },
+    },
+  },
+  {
     slug: "azw3-to-pdf-converter",
     category: "ebook",
     secondaryCategories: ["pdf"],

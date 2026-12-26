@@ -1,0 +1,17 @@
+{
+  "from": "Dönüştürülecek değer",
+  "awg": "Kablo ölçüsü (AWG)",
+  "mm": "Çap (mm)",
+  "inch": "Çap (inç)",
+  "area": "Kesit alanı (mm²)",
+  "hint": "Yalıtım hariç, çıplak iletkenin ölçülerini kullanın.",
+  "size": "Nominal kablo ölçüsü",
+  "nearest": "En yakın kablo ölçüsü",
+  "empty": "En yakın ölçüyü bulmak için bir değer girin.",
+  "invalid": "Binlik ayırıcı kullanmadan pozitif bir ondalık sayı girin.",
+  "range": "Tablo aralığının dışında",
+  "chart": "AWG kablo ölçüleri tablosu",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

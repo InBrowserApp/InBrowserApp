@@ -1,0 +1,17 @@
+{
+  "from": "Omrekenen vanuit",
+  "awg": "Draaddikte (AWG)",
+  "mm": "Diameter (mm)",
+  "inch": "Diameter (inch)",
+  "area": "Doorsnede (mm²)",
+  "hint": "Gebruik de afmetingen van de blanke geleider, zonder isolatie.",
+  "size": "Nominale draadmaat",
+  "nearest": "Dichtstbijzijnde draadmaat",
+  "empty": "Voer een meting in om de dichtstbijzijnde draadmaat te vinden.",
+  "invalid": "Voer een positief decimaal getal zonder scheidingstekens voor duizendtallen in.",
+  "range": "Buiten het bereik van de tabel",
+  "chart": "AWG-draaddiktetabel",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

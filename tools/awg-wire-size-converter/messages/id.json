@@ -1,0 +1,17 @@
+{
+  "from": "Konversi dari",
+  "awg": "Ukuran kawat (AWG)",
+  "mm": "Diameter (mm)",
+  "inch": "Diameter (inci)",
+  "area": "Luas penampang (mm²)",
+  "hint": "Gunakan dimensi konduktor tanpa isolasi.",
+  "size": "Ukuran kawat nominal",
+  "nearest": "Ukuran kawat terdekat",
+  "empty": "Masukkan hasil pengukuran untuk mencari ukuran terdekat.",
+  "invalid": "Masukkan bilangan desimal positif tanpa pemisah ribuan.",
+  "range": "Di luar rentang tabel",
+  "chart": "Tabel ukuran kawat AWG",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

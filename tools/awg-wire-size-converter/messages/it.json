@@ -1,0 +1,17 @@
+{
+  "from": "Converti da",
+  "awg": "Calibro del filo (AWG)",
+  "mm": "Diametro (mm)",
+  "inch": "Diametro (pollici)",
+  "area": "Area della sezione (mm²)",
+  "hint": "Usa le dimensioni del conduttore nudo, senza isolamento.",
+  "size": "Calibro nominale del filo",
+  "nearest": "Calibro più vicino",
+  "empty": "Inserisci una misura per trovare il calibro più vicino.",
+  "invalid": "Inserisci un numero decimale positivo senza separatori delle migliaia.",
+  "range": "Fuori dall’intervallo della tabella",
+  "chart": "Tabella dei calibri AWG",
+  "copy": "Copia risultato",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}
