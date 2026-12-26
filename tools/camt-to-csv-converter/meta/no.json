@@ -1,0 +1,4 @@
+{
+  "name": "CAMT.053 til CSV",
+  "description": "Konverter ISO 20022 CAMT.053-kontoutskrifter i XML til CSV for Excel. Forhåndsvis poster med fortegn på beløp, valuta og betalingsinformasjon uten å laste opp filen."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "CAMT.053 轉 CSV 轉換器",
+  "description": "將 ISO 20022 CAMT.053 XML 銀行帳單轉成適用於 Excel 的 CSV，無須上傳檔案即可預覽帶正負號的金額、幣別與付款明細。"
+}

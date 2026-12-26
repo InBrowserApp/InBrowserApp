@@ -21278,6 +21278,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["webcam-test", "image-cropper"],
   },
   {
+    slug: "camt-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["finance"],
+    icon: "landmark",
+    tags: [
+      "CAMT.053",
+      "ISO 20022",
+      "CAMT to CSV",
+      "bank transactions",
+      "statement",
+      "XML bank statement",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "محول CAMT.053 إلى CSV",
+        description:
+          "حوّل كشوف الحساب البنكية ISO 20022 CAMT.053 XML إلى CSV لبرنامج Excel. عاين القيود بمبالغها الموقعة وعملاتها وتفاصيل الدفع دون رفع الملف.",
+      },
+      de: {
+        name: "CAMT.053 in CSV umwandeln",
+        description:
+          "XML-Kontoauszüge im Format CAMT.053 (ISO 20022) direkt im Browser in CSV für Excel umwandeln. Beträge mit Vorzeichen, Währungen und Verwendungszwecke prüfen.",
+      },
+      en: {
+        name: "CAMT.053 to CSV Converter",
+        description:
+          "Convert ISO 20022 CAMT.053 XML bank statements to CSV for Excel. Preview entries with signed amounts, currencies and payment details without uploading the file.",
+      },
+      es: {
+        name: "Conversor de CAMT.053 a CSV",
+        description:
+          "Convierte extractos bancarios ISO 20022 CAMT.053 en XML a CSV para Excel. Previsualiza apuntes con importes con signo, monedas y detalles de pago sin subir el archivo.",
+      },
+      fr: {
+        name: "Convertisseur CAMT.053 en CSV",
+        description:
+          "Convertissez vos relevés bancaires XML CAMT.053 (ISO 20022) en CSV pour Excel. Vérifiez les montants signés, devises et libellés sans envoyer de fichier.",
+      },
+      he: {
+        name: "ממיר CAMT.053 ל־CSV",
+        description:
+          "המירו דפי חשבון בנק מסוג ISO 20022 CAMT.053 XML ל־CSV עבור Excel. צפו ברשומות עם סכומים חתומים, מטבעות ופרטי תשלום בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "CAMT.053 से CSV कन्वर्टर",
+        description:
+          "ISO 20022 CAMT.053 XML बैंक स्टेटमेंट को Excel के लिए CSV में बदलें। फ़ाइल अपलोड किए बिना चिह्न सहित राशियाँ, मुद्राएँ और भुगतान विवरण देखें।",
+      },
+      id: {
+        name: "Konverter CAMT.053 ke CSV",
+        description:
+          "Konversi mutasi bank ISO 20022 CAMT.053 XML ke CSV untuk Excel. Pratinjau entri dengan jumlah bertanda, mata uang, dan rincian pembayaran tanpa mengunggah file.",
+      },
+      it: {
+        name: "Convertitore da CAMT.053 a CSV",
+        description:
+          "Converti estratti conto bancari ISO 20022 CAMT.053 in XML in CSV per Excel. Visualizza registrazioni con importi con segno, valute e dettagli di pagamento senza caricare il file.",
+      },
+      ja: {
+        name: "CAMT.053をCSVに変換",
+        description:
+          "ISO 20022 CAMT.053 XML銀行明細をExcel用CSVに変換。ファイルをアップロードせずに、符号付き金額、通貨、支払詳細をプレビューできます。",
+      },
+      ko: {
+        name: "CAMT.053을 CSV로 변환",
+        description:
+          "ISO 20022 CAMT.053 XML 은행 명세서를 Excel용 CSV로 변환하세요. 파일을 업로드하지 않고 부호가 있는 금액, 통화와 지급 상세를 미리 볼 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar CAMT.053 kepada CSV",
+        description:
+          "Tukar penyata bank ISO 20022 CAMT.053 XML kepada CSV untuk Excel. Pratonton entri dengan amaun bertanda, mata wang dan butiran pembayaran tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "CAMT.053 naar CSV",
+        description:
+          "Converteer ISO 20022 CAMT.053-rekeningafschriften in XML naar CSV voor Excel. Bekijk posten met bedragen inclusief teken, valuta en betalingsgegevens zonder het bestand te uploaden.",
+      },
+      no: {
+        name: "CAMT.053 til CSV",
+        description:
+          "Konverter ISO 20022 CAMT.053-kontoutskrifter i XML til CSV for Excel. Forhåndsvis poster med fortegn på beløp, valuta og betalingsinformasjon uten å laste opp filen.",
+      },
+      pl: {
+        name: "Konwerter CAMT.053 na CSV",
+        description:
+          "Konwertuj wyciągi bankowe ISO 20022 CAMT.053 XML do CSV dla Excela. Podejrzyj operacje z kwotami ze znakiem, walutami i szczegółami płatności bez wysyłania pliku.",
+      },
+      pt: {
+        name: "Conversor de CAMT.053 para CSV",
+        description:
+          "Converta extratos bancários ISO 20022 CAMT.053 em XML para CSV no Excel. Confira lançamentos com valores sinalizados, moedas e detalhes de pagamento sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Конвертер CAMT.053 в CSV",
+        description:
+          "Преобразуйте банковские выписки ISO 20022 CAMT.053 XML в CSV для Excel. Просматривайте операции с суммами со знаком, валютами и деталями платежа без отправки файла.",
+      },
+      sv: {
+        name: "CAMT.053 till CSV",
+        description:
+          "Konvertera ISO 20022 CAMT.053-kontoutdrag i XML till CSV för Excel. Förhandsgranska poster med belopp, valutor och betalningsinformation utan att ladda upp filen.",
+      },
+      th: {
+        name: "แปลง CAMT.053 เป็น CSV",
+        description:
+          "แปลงรายการเดินบัญชีธนาคาร ISO 20022 CAMT.053 XML เป็น CSV สำหรับ Excel ดูตัวอย่างจำนวนเงินพร้อมเครื่องหมาย สกุลเงิน และรายละเอียดการชำระเงินโดยไม่อัปโหลดไฟล์",
+      },
+      tr: {
+        name: "CAMT.053 - CSV Dönüştürücü",
+        description:
+          "ISO 20022 CAMT.053 XML banka hesap dökümlerini Excel için CSV biçimine dönüştürün. Dosyayı yüklemeden işaretli tutarları, para birimlerini ve ödeme ayrıntılarını önizleyin.",
+      },
+      vi: {
+        name: "Chuyển CAMT.053 sang CSV",
+        description:
+          "Chuyển sao kê ngân hàng ISO 20022 CAMT.053 XML sang CSV cho Excel. Xem trước các mục với số tiền có dấu, loại tiền và chi tiết thanh toán mà không tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "CAMT.053 转 CSV 转换器",
+        description:
+          "在浏览器中将 ISO 20022 CAMT.053 XML 银行对账单转换为可导入 Excel 的 CSV。预览收支金额、币种和付款详情，无需上传银行流水。",
+      },
+      "zh-TW": {
+        name: "CAMT.053 轉 CSV 轉換器",
+        description:
+          "將 ISO 20022 CAMT.053 XML 銀行帳單轉成適用於 Excel 的 CSV，無須上傳檔案即可預覽帶正負號的金額、幣別與付款明細。",
+      },
+    },
+    relatedGroups: ["bank-statement-conversion"],
+    relatedTools: [
+      "ofx-to-excel",
+      "csv-editor",
+      "csv-to-xlsx-converter",
+      "qif-to-csv-converter",
+    ],
+  },
+  {
     slug: "capacitor-code-calculator",
     category: "science",
     secondaryCategories: ["developer"],
@@ -189332,6 +189471,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["camera-capture"],
     relatedTools: ["webcam-test", "image-cropper"],
+  },
+  "camt-to-csv-converter": {
+    slug: "camt-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["finance"],
+    icon: "landmark",
+    tags: [
+      "CAMT.053",
+      "ISO 20022",
+      "CAMT to CSV",
+      "bank transactions",
+      "statement",
+      "XML bank statement",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "محول CAMT.053 إلى CSV",
+        description:
+          "حوّل كشوف الحساب البنكية ISO 20022 CAMT.053 XML إلى CSV لبرنامج Excel. عاين القيود بمبالغها الموقعة وعملاتها وتفاصيل الدفع دون رفع الملف.",
+      },
+      de: {
+        name: "CAMT.053 in CSV umwandeln",
+        description:
+          "XML-Kontoauszüge im Format CAMT.053 (ISO 20022) direkt im Browser in CSV für Excel umwandeln. Beträge mit Vorzeichen, Währungen und Verwendungszwecke prüfen.",
+      },
+      en: {
+        name: "CAMT.053 to CSV Converter",
+        description:
+          "Convert ISO 20022 CAMT.053 XML bank statements to CSV for Excel. Preview entries with signed amounts, currencies and payment details without uploading the file.",
+      },
+      es: {
+        name: "Conversor de CAMT.053 a CSV",
+        description:
+          "Convierte extractos bancarios ISO 20022 CAMT.053 en XML a CSV para Excel. Previsualiza apuntes con importes con signo, monedas y detalles de pago sin subir el archivo.",
+      },
+      fr: {
+        name: "Convertisseur CAMT.053 en CSV",
+        description:
+          "Convertissez vos relevés bancaires XML CAMT.053 (ISO 20022) en CSV pour Excel. Vérifiez les montants signés, devises et libellés sans envoyer de fichier.",
+      },
+      he: {
+        name: "ממיר CAMT.053 ל־CSV",
+        description:
+          "המירו דפי חשבון בנק מסוג ISO 20022 CAMT.053 XML ל־CSV עבור Excel. צפו ברשומות עם סכומים חתומים, מטבעות ופרטי תשלום בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "CAMT.053 से CSV कन्वर्टर",
+        description:
+          "ISO 20022 CAMT.053 XML बैंक स्टेटमेंट को Excel के लिए CSV में बदलें। फ़ाइल अपलोड किए बिना चिह्न सहित राशियाँ, मुद्राएँ और भुगतान विवरण देखें।",
+      },
+      id: {
+        name: "Konverter CAMT.053 ke CSV",
+        description:
+          "Konversi mutasi bank ISO 20022 CAMT.053 XML ke CSV untuk Excel. Pratinjau entri dengan jumlah bertanda, mata uang, dan rincian pembayaran tanpa mengunggah file.",
+      },
+      it: {
+        name: "Convertitore da CAMT.053 a CSV",
+        description:
+          "Converti estratti conto bancari ISO 20022 CAMT.053 in XML in CSV per Excel. Visualizza registrazioni con importi con segno, valute e dettagli di pagamento senza caricare il file.",
+      },
+      ja: {
+        name: "CAMT.053をCSVに変換",
+        description:
+          "ISO 20022 CAMT.053 XML銀行明細をExcel用CSVに変換。ファイルをアップロードせずに、符号付き金額、通貨、支払詳細をプレビューできます。",
+      },
+      ko: {
+        name: "CAMT.053을 CSV로 변환",
+        description:
+          "ISO 20022 CAMT.053 XML 은행 명세서를 Excel용 CSV로 변환하세요. 파일을 업로드하지 않고 부호가 있는 금액, 통화와 지급 상세를 미리 볼 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar CAMT.053 kepada CSV",
+        description:
+          "Tukar penyata bank ISO 20022 CAMT.053 XML kepada CSV untuk Excel. Pratonton entri dengan amaun bertanda, mata wang dan butiran pembayaran tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "CAMT.053 naar CSV",
+        description:
+          "Converteer ISO 20022 CAMT.053-rekeningafschriften in XML naar CSV voor Excel. Bekijk posten met bedragen inclusief teken, valuta en betalingsgegevens zonder het bestand te uploaden.",
+      },
+      no: {
+        name: "CAMT.053 til CSV",
+        description:
+          "Konverter ISO 20022 CAMT.053-kontoutskrifter i XML til CSV for Excel. Forhåndsvis poster med fortegn på beløp, valuta og betalingsinformasjon uten å laste opp filen.",
+      },
+      pl: {
+        name: "Konwerter CAMT.053 na CSV",
+        description:
+          "Konwertuj wyciągi bankowe ISO 20022 CAMT.053 XML do CSV dla Excela. Podejrzyj operacje z kwotami ze znakiem, walutami i szczegółami płatności bez wysyłania pliku.",
+      },
+      pt: {
+        name: "Conversor de CAMT.053 para CSV",
+        description:
+          "Converta extratos bancários ISO 20022 CAMT.053 em XML para CSV no Excel. Confira lançamentos com valores sinalizados, moedas e detalhes de pagamento sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Конвертер CAMT.053 в CSV",
+        description:
+          "Преобразуйте банковские выписки ISO 20022 CAMT.053 XML в CSV для Excel. Просматривайте операции с суммами со знаком, валютами и деталями платежа без отправки файла.",
+      },
+      sv: {
+        name: "CAMT.053 till CSV",
+        description:
+          "Konvertera ISO 20022 CAMT.053-kontoutdrag i XML till CSV för Excel. Förhandsgranska poster med belopp, valutor och betalningsinformation utan att ladda upp filen.",
+      },
+      th: {
+        name: "แปลง CAMT.053 เป็น CSV",
+        description:
+          "แปลงรายการเดินบัญชีธนาคาร ISO 20022 CAMT.053 XML เป็น CSV สำหรับ Excel ดูตัวอย่างจำนวนเงินพร้อมเครื่องหมาย สกุลเงิน และรายละเอียดการชำระเงินโดยไม่อัปโหลดไฟล์",
+      },
+      tr: {
+        name: "CAMT.053 - CSV Dönüştürücü",
+        description:
+          "ISO 20022 CAMT.053 XML banka hesap dökümlerini Excel için CSV biçimine dönüştürün. Dosyayı yüklemeden işaretli tutarları, para birimlerini ve ödeme ayrıntılarını önizleyin.",
+      },
+      vi: {
+        name: "Chuyển CAMT.053 sang CSV",
+        description:
+          "Chuyển sao kê ngân hàng ISO 20022 CAMT.053 XML sang CSV cho Excel. Xem trước các mục với số tiền có dấu, loại tiền và chi tiết thanh toán mà không tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "CAMT.053 转 CSV 转换器",
+        description:
+          "在浏览器中将 ISO 20022 CAMT.053 XML 银行对账单转换为可导入 Excel 的 CSV。预览收支金额、币种和付款详情，无需上传银行流水。",
+      },
+      "zh-TW": {
+        name: "CAMT.053 轉 CSV 轉換器",
+        description:
+          "將 ISO 20022 CAMT.053 XML 銀行帳單轉成適用於 Excel 的 CSV，無須上傳檔案即可預覽帶正負號的金額、幣別與付款明細。",
+      },
+    },
+    relatedGroups: ["bank-statement-conversion"],
+    relatedTools: [
+      "ofx-to-excel",
+      "csv-editor",
+      "csv-to-xlsx-converter",
+      "qif-to-csv-converter",
+    ],
   },
   "capacitor-code-calculator": {
     slug: "capacitor-code-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Konverter CAMT.053 ke CSV",
+  "description": "Konversi mutasi bank ISO 20022 CAMT.053 XML ke CSV untuk Excel. Pratinjau entri dengan jumlah bertanda, mata uang, dan rincian pembayaran tanpa mengunggah file."
+}

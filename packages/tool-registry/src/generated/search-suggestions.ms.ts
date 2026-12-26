@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "Penukar CAMT.053 kepada CSV",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "science",
     name: "Kalkulator Kod Kapasitor",
     slug: "capacitor-code-calculator",

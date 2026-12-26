@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "CAMT.053 till CSV",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "science",
     name: "Beräkna kondensatorkod",
     slug: "capacitor-code-calculator",

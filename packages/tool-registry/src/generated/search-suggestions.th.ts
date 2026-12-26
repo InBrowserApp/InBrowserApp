@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "แปลง CAMT.053 เป็น CSV",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "science",
     name: "เครื่องคำนวณรหัสตัวเก็บประจุ",
     slug: "capacitor-code-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "CAMT.053 to CSV Converter",
+  "description": "Convert ISO 20022 CAMT.053 XML bank statements to CSV for Excel. Preview entries with signed amounts, currencies and payment details without uploading the file."
+}

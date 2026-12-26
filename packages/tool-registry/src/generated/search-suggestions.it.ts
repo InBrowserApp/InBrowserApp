@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "Convertitore da CAMT.053 a CSV",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "science",
     name: "Calcolo codice condensatore",
     slug: "capacitor-code-calculator",

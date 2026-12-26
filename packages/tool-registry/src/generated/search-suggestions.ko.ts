@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "CAMT.053을 CSV로 변환",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "science",
     name: "커패시터 코드 계산기",
     slug: "capacitor-code-calculator",

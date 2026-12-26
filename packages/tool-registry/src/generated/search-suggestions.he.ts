@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "ממיר CAMT.053 ל־CSV",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "science",
     name: "מחשבון קודי קבלים",
     slug: "capacitor-code-calculator",
