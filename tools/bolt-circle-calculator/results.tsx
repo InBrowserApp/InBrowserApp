@@ -33,8 +33,11 @@ export function Results({
   const rows = layout.positions.map((p) => [p.n, p.angle, p.x, p.y])
   function serialize(csv: boolean) {
     const delimiter = csv ? "," : "\t"
+    const decimal = csv
+      ? "."
+      : format.formatToParts(1.5).find((part) => part.type === "decimal")!.value
     const values = rows.map((row) =>
-      row.map((v) => (csv ? fixed(v) : format.format(Number(fixed(v)))))
+      row.map((v) => fixed(v).replace(".", decimal))
     )
     return [headers, ...values].map((r) => r.join(delimiter)).join("\r\n")
   }

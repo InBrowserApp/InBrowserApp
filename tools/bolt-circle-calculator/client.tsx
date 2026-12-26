@@ -32,7 +32,14 @@ export default function BoltCircleCalculator({
   const [cw, setCw] = useState(false)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const { layout, errors } = calculate(input, unit, measure, cw, lang)
+  const { layout, errors, alternate } = calculate(
+    input,
+    unit,
+    measure,
+    cw,
+    lang
+  )
+  const locked = alternate === undefined && input.size.trim() !== ""
   function field(key: Field) {
     const error = errors[key]
     return (
@@ -113,11 +120,17 @@ export default function BoltCircleCalculator({
                 type="button"
                 variant={next === measure ? "default" : "outline"}
                 aria-pressed={next === measure}
+                disabled={next !== measure && locked}
+                title={
+                  next !== measure && locked && layout
+                    ? m.lengthError
+                    : undefined
+                }
                 className="px-2 text-center"
                 onClick={() => {
                   if (next === measure) return
-                  if (layout)
-                    setInput({ ...input, size: editNumber(layout[next], lang) })
+                  if (alternate !== undefined)
+                    setInput({ ...input, size: editNumber(alternate, lang) })
                   setMeasure(next)
                 }}
               >

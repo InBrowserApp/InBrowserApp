@@ -52,17 +52,15 @@ export function calculate(
     Record<Field, "countError" | "lengthError" | "centerError" | "angleError">
   > = {}
   const factor = unit === "mm" ? 1 : 25.4
+  // Allow roundoff at the endpoints after switching units.
+  const inRange = (value: number, center = false) =>
+    Math.abs(value * factor) <= 1e6 + 1e-7 &&
+    (center || value * factor >= 0.001 - 1e-16)
   function length(key: "size" | "hole" | "centerX" | "centerY") {
     if (key !== "size" && !input[key].trim()) return 0
     const value = read(input[key], lang)
-    const mm = value * factor
     const center = key === "centerX" || key === "centerY"
-    // Allow roundoff at the endpoints after switching units.
-    if (
-      !Number.isFinite(mm) ||
-      Math.abs(mm) > 1e6 + 1e-7 ||
-      (!center && mm < 0.001 - 1e-16)
-    )
+    if (!inRange(value, center))
       errors[key] = center ? "centerError" : "lengthError"
     return value
   }
@@ -76,12 +74,16 @@ export function calculate(
     errors.count = "countError"
   if (!Number.isFinite(start) || Math.abs(start) > 360)
     errors.start = "angleError"
-  if (Object.keys(errors).length) return { errors }
+  if (errors.size || errors.count) return { errors }
 
   const step = 360 / count
   const sine = Math.sin(Math.PI / count)
   const pcd = measure === "pcd" ? size : size / sine
   const spacing = measure === "spacing" ? size : size * sine
+  // Keep the two dimensions in sync even while another field is being edited.
+  const other = measure === "pcd" ? spacing : pcd
+  const alternate = inRange(other) ? other : undefined
+  if (Object.keys(errors).length) return { errors, alternate }
   const radius = pcd / 2
   const positions = Array.from({ length: count }, (_, i) => {
     const degrees = start + (clockwise ? -i : i) * step
@@ -93,6 +95,7 @@ export function calculate(
   })
   return {
     errors,
+    alternate,
     layout: {
       positions,
       pcd,

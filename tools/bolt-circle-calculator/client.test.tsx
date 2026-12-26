@@ -80,6 +80,10 @@ test("checks invalid dimensions and distinguishes touching holes from overlaps",
     centerX: "centerError",
     centerY: "centerError",
   })
+  expect(
+    calculate({ ...initial, count: "360" }, "mm", "pcd", false, "en").layout!
+      .positions
+  ).toHaveLength(360)
   for (const count of ["x", "1", "361"])
     expect(
       calculate({ ...initial, count }, "mm", "pcd", false, "en").layout
@@ -120,8 +124,8 @@ test("changes measurement and units, suppresses invalid output and resets", () =
   )
   change(m.unit, "in")
   change(m.direction, "cw")
-  change(m.count, "360")
-  expect(screen.getAllByRole("row")).toHaveLength(361)
+  change(m.count, "20")
+  expect(screen.getAllByRole("row")).toHaveLength(21)
   change(m.hole, "0.01")
   change(m.hole, "3")
   screen.getByText(m.overlap)
@@ -134,6 +138,27 @@ test("changes measurement and units, suppresses invalid output and resets", () =
   click(m.csv)
   expect(downloadBlob).toHaveBeenCalledWith(expect.any(Blob), "bolt-circle.csv")
 })
+test("switching dimensions preserves the pattern during invalid edits and at limits", () => {
+  render(<Tool messages={m} lang="en" />)
+  const size = () => screen.getAllByRole("textbox")[1] as HTMLInputElement
+  change(m.hole, "-1")
+  click(m.spacing)
+  expect(size().value).toBe("50")
+  fireEvent.change(screen.getAllByRole("textbox").at(-1)!, {
+    target: { value: "8" },
+  })
+  expect(screen.getAllByRole("row")[1]!.children[2]!.textContent).toBe("50")
+  click(m.reset)
+  change(m.pcd, "0.001")
+  click(m.spacing)
+  expect(size().value).toBe("0.001")
+  expect(screen.getAllByRole("row")).toHaveLength(7)
+  change(m.pcd, "")
+  click(m.spacing)
+  expect(
+    screen.getByRole("button", { name: m.spacing }).getAttribute("aria-pressed")
+  ).toBe("true")
+})
 test("copies coordinates and retries failed DXF downloads", async () => {
   const writeText = vi.fn()
   const old = Object.getOwnPropertyDescriptor(navigator, "clipboard")
@@ -142,11 +167,11 @@ test("copies coordinates and retries failed DXF downloads", async () => {
     configurable: true,
   })
   try {
-    render(<Tool messages={m} lang="en" />)
+    render(<Tool messages={m} lang="sv" />)
     click(m.copy)
     await screen.findByText(m.copied)
     expect(writeText).toHaveBeenCalledWith(
-      expect.stringContaining("2\t60\t25\t43.30127019")
+      expect.stringContaining("3\t120\t-25\t43,30127019")
     )
     change(m.hole, "6")
     vi.mocked(downloadBlob).mockImplementationOnce(() => {
