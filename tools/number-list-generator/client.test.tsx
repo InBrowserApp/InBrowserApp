@@ -63,7 +63,9 @@ test("downloads the whole list, rejects an invalid step and resets", async () =>
   change(m.separator, "tab")
   const output = screen.getByLabelText(m.output) as HTMLTextAreaElement
   expect(output.value.split("\t")).toHaveLength(100)
-  screen.getByText(m.preview)
+  expect(output.getAttribute("aria-describedby")).toBe(
+    screen.getByText(m.preview).id
+  )
   fireEvent.click(button(m.download))
   const [blob, filename] = vi.mocked(downloadBlob).mock.calls[0]!
   expect(filename).toBe("number-list.txt")
@@ -80,6 +82,7 @@ test("downloads the whole list, rejects an invalid step and resets", async () =>
   expect(button(m.copy)).toHaveProperty("disabled", true)
   expect(button(m.download)).toHaveProperty("disabled", true)
   fireEvent.click(button(m.reset))
+  expect(output.hasAttribute("aria-describedby")).toBe(false)
   expect(output.value).toBe("1\n2\n3\n4\n5\n6\n7\n8\n9\n10")
   expect(screen.queryByRole("alert")).toBeNull()
 })

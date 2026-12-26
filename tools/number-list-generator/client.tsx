@@ -5,7 +5,13 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Download, RotateCcw } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { generate, previewLimit, type Inputs, type Separator } from "./numbers"
+import {
+  generate,
+  previewLimit,
+  separatorKeys,
+  type Inputs,
+  type Separator,
+} from "./numbers"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
@@ -24,6 +30,7 @@ export default function NumberListGenerator({
   const [inputs, setInputs] = useState<Inputs>(defaults)
   const [separator, setSeparator] = useState<Separator>("line")
   const { errors, error, result } = generate(inputs, separator, lang)
+  const truncated = result && result.count > previewLimit
   function field(key: keyof Inputs) {
     const numeric = key !== "prefix" && key !== "suffix"
     const issue = numeric ? errors[key] : undefined
@@ -89,7 +96,7 @@ export default function NumberListGenerator({
             value={separator}
             onChange={(e) => setSeparator(e.target.value as Separator)}
           >
-            {(["line", "comma", "space", "tab"] as const).map((key) => (
+            {separatorKeys.map((key) => (
               <option key={key} value={key}>
                 {m[key]}
               </option>
@@ -122,7 +129,7 @@ export default function NumberListGenerator({
           className="field-sizing-fixed h-56 resize-y font-mono text-base/5 md:h-60 md:text-base/5"
           id={id + "out"}
           dir="ltr"
-          wrap="soft"
+          aria-describedby={truncated ? id + "preview" : undefined}
           readOnly
           spellCheck={false}
           value={result?.preview ?? ""}
@@ -132,8 +139,10 @@ export default function NumberListGenerator({
             {m[error]}
           </p>
         )}
-        {result && result.count > previewLimit && (
-          <p className="text-sm text-muted-foreground">{m.preview}</p>
+        {truncated && (
+          <p id={id + "preview"} className="text-sm text-muted-foreground">
+            {m.preview}
+          </p>
         )}
         <div className="flex flex-wrap gap-2">
           <ToolCopyButton

@@ -2,6 +2,7 @@ import { parseDecimalText } from "@workspace/localized-number"
 
 const separators = { line: "\n", comma: ", ", space: " ", tab: "\t" }
 export type Separator = keyof typeof separators
+export const separatorKeys = Object.keys(separators) as Separator[]
 export type Inputs = Record<
   "start" | "end" | "step" | "prefix" | "suffix",
   string
@@ -49,8 +50,9 @@ export function generate(inputs: Inputs, separator: Separator, lang: string) {
   }
   let length =
     count * (prefix.length + suffix.length) + (count - 1) * joiner.length
-  // Most lists fit even at the widest possible integer size.
-  if (length + 16 * count > outputLimit) {
+  // With fixed padding the widest signed number is at one of the endpoints.
+  const widest = Math.max(numberAt(0).length, numberAt(count - 1).length)
+  if (length + widest * count > outputLimit) {
     for (let i = 0; i < count; i++) {
       length += numberAt(i).length
       if (length > outputLimit) return { errors, error: "long" as const }
