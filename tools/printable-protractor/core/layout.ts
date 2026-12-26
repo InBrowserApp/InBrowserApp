@@ -43,9 +43,22 @@ export function layout(settings: Settings) {
   function line(path: string, weight: number, dashed = false) {
     strokes.push({ path, weight, dashed })
   }
+  const arc = `A${radius} ${radius} 0 0 1`
+
+  // Leave a solid center bridge after the windows have been cut out.
+  const bridgeHalf = 4
+  const windowRadius = radius - (full ? 16 : 21)
+  const run = Math.sqrt(windowRadius ** 2 - bridgeHalf ** 2)
+  function windowAt(y: number, sweep: number) {
+    line(
+      `M${cx - run} ${y}A${windowRadius} ${windowRadius} 0 0 ${sweep} ${cx + run} ${y}Z`,
+      0.22,
+      true
+    )
+  }
+
   for (let i = 0; i < count; i++) {
     const cy = top + radius + i * (depth + gap)
-    const arc = `A${radius} ${radius} 0 0 1`
     const bottom = full ? `${arc} ${left} ${cy}` : `v${lip}H${left}`
     line(`M${left} ${cy}${arc} ${right} ${cy}${bottom}Z`, 0.25)
     line(
@@ -53,18 +66,8 @@ export function layout(settings: Settings) {
       0.26
     )
 
-    // Leave a solid center bridge after the windows have been cut out.
-    const windowRadius = radius - (full ? 16 : 21)
-    const run = Math.sqrt(windowRadius ** 2 - 4 ** 2)
-    function windowAt(y: number, sweep: number) {
-      line(
-        `M${cx - run} ${y}A${windowRadius} ${windowRadius} 0 0 ${sweep} ${cx + run} ${y}Z`,
-        0.22,
-        true
-      )
-    }
-    windowAt(cy - 4, 1)
-    if (full) windowAt(cy + 4, 0)
+    windowAt(cy - bridgeHalf, 1)
+    if (full) windowAt(cy + bridgeHalf, 0)
     line(`M${cx - 10} ${cy - 32}h20v20h-20Z`, 0.22)
     labels.push({ text: "20 mm", x: cx, y: cy - 21, size: 3.1, inner: false })
 
