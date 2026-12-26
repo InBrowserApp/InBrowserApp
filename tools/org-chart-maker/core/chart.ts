@@ -1,5 +1,10 @@
 import { parseCsv } from "@workspace/record-csv/table"
 
+export const boxHeight = 72
+export const rowGap = 42
+const margin = 24
+const columnGap = 20
+
 type Person = {
   name: string
   manager: string
@@ -59,10 +64,7 @@ export function analyze(text: string): Result {
     if (!cells.some(Boolean)) continue
     if (!name || row.length > 3 || row.some((v) => /[\r\n]/.test(v)))
       return { kind: "invalid" }
-    if (
-      members.size === 100 ||
-      [name, manager, role].some((v) => Array.from(v).length > 60)
-    )
+    if (members.size === 100 || cells.some((v) => Array.from(v).length > 60))
       return { kind: "limit" }
     if (members.has(name)) return { kind: "duplicate", name }
     members.set(name, { name, manager, role, children: [], x: 0, y: 0 })
@@ -89,16 +91,16 @@ export function analyze(text: string): Result {
   function place(person: Person, y: number) {
     visited++
     person.y = y
-    height = Math.max(height, y + 96)
+    height = Math.max(height, y + boxHeight + margin)
     const children = person.children
-    for (const child of children) place(child, y + 114)
+    for (const child of children) place(child, y + boxHeight + rowGap)
     person.x = children.length
       ? (children[0]!.x + children.at(-1)!.x) / 2
-      : 24 + box / 2 + leaves++ * (box + 20)
+      : margin + box / 2 + leaves++ * (box + columnGap)
   }
-  place(root, 24)
+  place(root, margin)
   if (visited !== people.length) return { kind: "cycle" }
-  const width = leaves * (box + 20) + 28
+  const width = 2 * margin + leaves * box + (leaves - 1) * columnGap
   const scale =
     [3, 2, 1].find(
       (n) =>

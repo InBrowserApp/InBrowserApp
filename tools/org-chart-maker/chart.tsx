@@ -1,5 +1,5 @@
 import { useLayoutEffect, useRef, type Ref } from "react"
-import type { Chart } from "./core/chart"
+import { boxHeight, rowGap, type Chart } from "./core/chart"
 
 function Label({
   value,
@@ -26,6 +26,7 @@ function Label({
       ref={ref}
       y={y}
       textAnchor="middle"
+      style={{ whiteSpace: "pre" }}
       fontSize={title ? 18 : 15}
       fontWeight={title ? 650 : 400}
       fill={
@@ -78,7 +79,7 @@ export function Diagram({
           parent.children.map((child) => (
             <path
               key={child.name}
-              d={`M${parent.x} ${parent.y + 72}v21H${child.x}v21`}
+              d={`M${parent.x} ${parent.y + boxHeight}v${rowGap / 2}H${child.x}V${child.y}`}
             />
           ))
         )}
@@ -90,7 +91,7 @@ export function Diagram({
             <rect
               x={-box / 2}
               width={box}
-              height={72}
+              height={boxHeight}
               rx={10}
               fill={
                 root ? "#174879" : p.children.length ? "#e9f3ff" : "#f8fafc"
