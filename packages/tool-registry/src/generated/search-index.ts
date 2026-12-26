@@ -51313,6 +51313,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "fire-calculator",
+    category: "finance",
+    icon: "goal",
+    tags: [
+      "FIRE number",
+      "financial independence",
+      "retire early",
+      "early retirement",
+      "withdrawal rate",
+      "4% rule",
+      "time to retirement",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة FIRE للاستقلال المالي",
+        description:
+          "احسب رقم FIRE وقدّر المدة اللازمة لبلوغ الاستقلال المالي بناءً على نفقاتك واستثماراتك ومساهماتك الشهرية.",
+      },
+      de: {
+        name: "FIRE-Rechner",
+        description:
+          "Ermittle deine FIRE-Zielsumme und schätze anhand deiner Ausgaben, Anlagen und monatlichen Beiträge, wann du finanziell unabhängig sein könntest.",
+      },
+      en: {
+        name: "FIRE Calculator",
+        description:
+          "Find your FIRE number and estimate how long it could take to reach financial independence based on your spending, investments and monthly contributions.",
+      },
+      es: {
+        name: "Calculadora FIRE",
+        description:
+          "Calcula tu objetivo FIRE y estima cuánto podrías tardar en alcanzar la independencia financiera según tus gastos, inversiones y aportaciones mensuales.",
+      },
+      fr: {
+        name: "Calculateur FIRE",
+        description:
+          "Calculez votre objectif FIRE et estimez le temps nécessaire pour atteindre l’indépendance financière selon vos dépenses, vos placements et vos versements mensuels.",
+      },
+      he: {
+        name: "מחשבון FIRE",
+        description:
+          "חשבו את יעד FIRE והעריכו כמה זמן עשוי להידרש לעצמאות כלכלית לפי ההוצאות, ההשקעות וההפקדות החודשיות שלכם.",
+      },
+      hi: {
+        name: "FIRE कैलकुलेटर",
+        description:
+          "अपने खर्च, निवेश और मासिक योगदान के आधार पर FIRE लक्ष्य और वित्तीय स्वतंत्रता तक पहुँचने में लगने वाले समय का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator FIRE",
+        description:
+          "Hitung target dana FIRE dan perkiraan waktu menuju kebebasan finansial berdasarkan pengeluaran, investasi, dan setoran bulanan.",
+      },
+      it: {
+        name: "Calcolatore FIRE",
+        description:
+          "Calcola il tuo obiettivo FIRE e stima quanto tempo potrebbe servirti per raggiungere l’indipendenza finanziaria in base a spese, investimenti e versamenti mensili.",
+      },
+      ja: {
+        name: "FIRE計算機",
+        description:
+          "支出、投資額、毎月の積立額からFIREに必要な資産額と経済的自立までの期間を試算します。",
+      },
+      ko: {
+        name: "FIRE 계산기",
+        description:
+          "지출, 투자 자산, 월 투자액을 바탕으로 FIRE 목표 금액과 경제적 자립까지 걸리는 시간을 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator FIRE",
+        description:
+          "Kira sasaran dana FIRE dan anggaran masa untuk mencapai kebebasan kewangan berdasarkan perbelanjaan, pelaburan dan caruman bulanan.",
+      },
+      nl: {
+        name: "FIRE-calculator",
+        description:
+          "Bereken je FIRE-doelbedrag en schat hoe lang het duurt voordat je financieel onafhankelijk bent op basis van je uitgaven, beleggingen en maandelijkse inleg.",
+      },
+      no: {
+        name: "FIRE-kalkulator",
+        description:
+          "Finn FIRE-målet ditt og anslå hvor lang tid det kan ta å bli økonomisk uavhengig ut fra utgifter, investeringer og månedlig sparing.",
+      },
+      pl: {
+        name: "Kalkulator FIRE",
+        description:
+          "Oblicz docelowy kapitał FIRE i oszacuj czas do niezależności finansowej na podstawie wydatków, inwestycji i miesięcznych wpłat.",
+      },
+      pt: {
+        name: "Calculadora FIRE",
+        description:
+          "Calcule a sua meta FIRE e estime quanto tempo pode levar para atingir a independência financeira com base nas suas despesas, investimentos e contribuições mensais.",
+      },
+      ru: {
+        name: "Калькулятор FIRE",
+        description:
+          "Рассчитайте капитал для финансовой независимости по стратегии FIRE и оцените срок его накопления с учётом расходов, инвестиций и ежемесячных взносов.",
+      },
+      sv: {
+        name: "FIRE-kalkylator",
+        description:
+          "Beräkna ditt FIRE-mål och uppskatta hur lång tid det kan ta att bli ekonomiskt oberoende utifrån dina utgifter, investeringar och ditt månadssparande.",
+      },
+      th: {
+        name: "เครื่องคำนวณ FIRE",
+        description:
+          "คำนวณเงินเป้าหมาย FIRE และประมาณเวลาสู่การมีอิสรภาพทางการเงินจากค่าใช้จ่าย เงินลงทุน และเงินลงทุนรายเดือน",
+      },
+      tr: {
+        name: "FIRE Hesaplama",
+        description:
+          "Harcamalarınıza, yatırımlarınıza ve aylık katkılarınıza göre FIRE hedefinizi ve finansal bağımsızlığa ulaşmanın ne kadar sürebileceğini hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính FIRE",
+        description:
+          "Tính số tiền FIRE và ước tính thời gian đạt độc lập tài chính dựa trên chi tiêu, khoản đầu tư và số tiền đóng góp hàng tháng.",
+      },
+      "zh-CN": {
+        name: "FIRE 计算器",
+        description:
+          "根据支出、投资和每月投入，计算 FIRE 目标金额并估算实现财务自由所需的时间。",
+      },
+      "zh-TW": {
+        name: "FIRE 計算機",
+        description:
+          "根據支出、投資和每月投入金額，計算 FIRE 目標金額並估算達成財務自由所需的時間。",
+      },
+    },
+  },
+  {
     slug: "fit-viewer",
     category: "geo",
     icon: "activity",

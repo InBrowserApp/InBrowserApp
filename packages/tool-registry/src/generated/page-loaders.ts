@@ -504,6 +504,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "find-and-replace-text": () => import("@tool/find-and-replace-text/page"),
   "finger-joint-box-generator": () =>
     import("@tool/finger-joint-box-generator/page"),
+  "fire-calculator": () => import("@tool/fire-calculator/page"),
   "fit-viewer": () => import("@tool/fit-viewer/page"),
   "fits-viewer": () => import("@tool/fits-viewer/page"),
   "flashcard-maker": () => import("@tool/flashcard-maker/page"),

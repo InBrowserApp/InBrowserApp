@@ -36250,6 +36250,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "fire-calculator",
+    language: "ar",
+  },
+  {
+    slug: "fire-calculator",
+    language: "de",
+  },
+  {
+    slug: "fire-calculator",
+    language: "en",
+  },
+  {
+    slug: "fire-calculator",
+    language: "es",
+  },
+  {
+    slug: "fire-calculator",
+    language: "fr",
+  },
+  {
+    slug: "fire-calculator",
+    language: "he",
+  },
+  {
+    slug: "fire-calculator",
+    language: "hi",
+  },
+  {
+    slug: "fire-calculator",
+    language: "id",
+  },
+  {
+    slug: "fire-calculator",
+    language: "it",
+  },
+  {
+    slug: "fire-calculator",
+    language: "ja",
+  },
+  {
+    slug: "fire-calculator",
+    language: "ko",
+  },
+  {
+    slug: "fire-calculator",
+    language: "ms",
+  },
+  {
+    slug: "fire-calculator",
+    language: "nl",
+  },
+  {
+    slug: "fire-calculator",
+    language: "no",
+  },
+  {
+    slug: "fire-calculator",
+    language: "pl",
+  },
+  {
+    slug: "fire-calculator",
+    language: "pt",
+  },
+  {
+    slug: "fire-calculator",
+    language: "ru",
+  },
+  {
+    slug: "fire-calculator",
+    language: "sv",
+  },
+  {
+    slug: "fire-calculator",
+    language: "th",
+  },
+  {
+    slug: "fire-calculator",
+    language: "tr",
+  },
+  {
+    slug: "fire-calculator",
+    language: "vi",
+  },
+  {
+    slug: "fire-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "fire-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "fit-viewer",
     language: "ar",
   },

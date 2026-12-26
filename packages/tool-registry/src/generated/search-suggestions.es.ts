@@ -1973,6 +1973,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "finger-joint-box-generator",
   },
   {
+    category: "finance",
+    name: "Calculadora FIRE",
+    slug: "fire-calculator",
+  },
+  {
     category: "geo",
     name: "Visor FIT y conversor de FIT a GPX",
     slug: "fit-viewer",

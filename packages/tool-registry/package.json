@@ -401,6 +401,7 @@
     "@tool/final-grade-calculator": "workspace:*",
     "@tool/find-and-replace-text": "workspace:*",
     "@tool/finger-joint-box-generator": "workspace:*",
+    "@tool/fire-calculator": "workspace:*",
     "@tool/fit-viewer": "workspace:*",
     "@tool/fits-viewer": "workspace:*",
     "@tool/flashcard-maker": "workspace:*",
