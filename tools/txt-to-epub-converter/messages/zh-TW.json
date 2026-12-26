@@ -1,0 +1,23 @@
+{
+  "source": "純文字",
+  "open": "開啟 TXT",
+  "paste": "貼上故事、筆記或草稿…",
+  "example": "試用範例",
+  "clear": "清除",
+  "title": "書名",
+  "author": "作者",
+  "language": "語言代碼",
+  "untitled": "未命名的書",
+  "detect": "偵測編號章節",
+  "join": "合併段落內的換行",
+  "contents": "目錄",
+  "empty": "新增文字以預覽目錄。",
+  "download": "下載 EPUB",
+  "working": "正在建立 EPUB…",
+  "readError": "無法讀取此檔案。請開啟 UTF-8 純文字檔。",
+  "limit": "文字上限為 5 MiB、50,000 行及 500 個章節。",
+  "badLanguage": "請輸入語言代碼，例如 en 或 fr-CA，或留空。",
+  "failed": "無法建立電子書。請檢查文字後再試一次。",
+  "sampleTitle": "最後一班渡船",
+  "sample": "第一章 — 碼頭\n\n我在售票窗口下\n發現了一把黃銅鑰匙。\n\n第二章 — 渡海\n\n渡船駛過海灣一半時，船長問有沒有人見過他的鑰匙。"
+}

@@ -1,0 +1,23 @@
+{
+  "source": "Oformaterad text",
+  "open": "Öppna TXT",
+  "paste": "Klistra in en berättelse, anteckningar eller ett utkast…",
+  "example": "Prova exempel",
+  "clear": "Rensa",
+  "title": "Boktitel",
+  "author": "Författare",
+  "language": "Språkkod",
+  "untitled": "Bok utan titel",
+  "detect": "Identifiera numrerade kapitel",
+  "join": "Slå ihop rader inom stycken",
+  "contents": "Innehållsförteckning",
+  "empty": "Lägg till text för att förhandsgranska innehållsförteckningen.",
+  "download": "Ladda ner EPUB",
+  "working": "Skapar EPUB…",
+  "readError": "Det gick inte att läsa filen. Öppna en UTF-8-fil med oformaterad text.",
+  "limit": "Använd högst 5 MiB text, 50 000 rader och 500 kapitel.",
+  "badLanguage": "Använd en språkkod som en eller fr-CA, eller lämna fältet tomt.",
+  "failed": "Det gick inte att skapa boken. Kontrollera texten och försök igen.",
+  "sampleTitle": "Den sista färjan",
+  "sample": "Kapitel 1 — Piren\n\nJag hittade en mässingsnyckel\nunder biljettluckan.\n\nKapitel 2 — Överfarten\n\nHalvvägs över bukten frågade kaptenen om någon hade sett hans nyckel."
+}

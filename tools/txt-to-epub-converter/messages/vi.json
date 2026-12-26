@@ -1,0 +1,23 @@
+{
+  "source": "Văn bản thuần",
+  "open": "Mở TXT",
+  "paste": "Dán truyện, ghi chú hoặc bản nháp…",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa",
+  "title": "Tên sách",
+  "author": "Tác giả",
+  "language": "Mã ngôn ngữ",
+  "untitled": "Sách chưa có tên",
+  "detect": "Nhận diện chương có đánh số",
+  "join": "Nối các dòng trong đoạn",
+  "contents": "Mục lục",
+  "empty": "Thêm văn bản để xem trước mục lục.",
+  "download": "Tải EPUB",
+  "working": "Đang tạo EPUB…",
+  "readError": "Không thể đọc tệp này. Hãy mở tệp văn bản thuần UTF-8.",
+  "limit": "Văn bản tối đa 5 MiB, 50.000 dòng và 500 chương.",
+  "badLanguage": "Nhập mã ngôn ngữ như en hoặc fr-CA, hoặc để trống.",
+  "failed": "Không thể tạo sách. Hãy kiểm tra văn bản và thử lại.",
+  "sampleTitle": "Chuyến phà cuối",
+  "sample": "Chương 1 — Bến tàu\n\nTôi tìm thấy một chiếc chìa khóa đồng\ndưới ô bán vé.\n\nChương 2 — Chuyến qua vịnh\n\nĐi được nửa vịnh, thuyền trưởng hỏi có ai thấy chìa khóa của ông không."
+}

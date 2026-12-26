@@ -1,0 +1,23 @@
+{
+  "source": "Teks biasa",
+  "open": "Buka TXT",
+  "paste": "Tampal cerita, nota atau draf…",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "title": "Tajuk buku",
+  "author": "Pengarang",
+  "language": "Kod bahasa",
+  "untitled": "Buku tanpa tajuk",
+  "detect": "Kesan bab bernombor",
+  "join": "Gabungkan baris dalam perenggan",
+  "contents": "Isi kandungan",
+  "empty": "Tambah teks untuk pratonton isi kandungan.",
+  "download": "Muat turun EPUB",
+  "working": "Sedang mencipta EPUB…",
+  "readError": "Fail ini tidak dapat dibaca. Buka fail teks biasa UTF-8.",
+  "limit": "Gunakan sehingga 5 MiB teks, 50,000 baris dan 500 bab.",
+  "badLanguage": "Gunakan kod bahasa seperti en atau fr-CA, atau biarkan kosong.",
+  "failed": "Buku tidak dapat dicipta. Semak teks dan cuba lagi.",
+  "sampleTitle": "Feri Terakhir",
+  "sample": "Bab 1 — Jeti\n\nAku menemui kunci tembaga\ndi bawah tingkap tiket.\n\nBab 2 — Penyeberangan\n\nDi tengah teluk, kapten bertanya jika sesiapa ternampak kuncinya."
+}

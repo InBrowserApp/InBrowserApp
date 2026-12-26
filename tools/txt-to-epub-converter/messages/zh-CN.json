@@ -1,0 +1,23 @@
+{
+  "source": "纯文本",
+  "open": "打开 TXT",
+  "paste": "粘贴故事、笔记或草稿…",
+  "example": "试用示例",
+  "clear": "清空",
+  "title": "书名",
+  "author": "作者",
+  "language": "语言代码",
+  "untitled": "未命名的书",
+  "detect": "识别带编号的章节",
+  "join": "合并段落内的换行",
+  "contents": "目录",
+  "empty": "添加文本以预览目录。",
+  "download": "下载 EPUB",
+  "working": "正在创建 EPUB…",
+  "readError": "无法读取此文件。请打开 UTF-8 纯文本文件。",
+  "limit": "文本最多为 5 MiB、50,000 行和 500 个章节。",
+  "badLanguage": "请输入语言代码，例如 en 或 fr-CA，或留空。",
+  "failed": "无法创建电子书。请检查文本后重试。",
+  "sampleTitle": "最后一班渡船",
+  "sample": "第一章 — 码头\n\n我在售票窗口下\n发现了一把黄铜钥匙。\n\n第二章 — 渡海\n\n渡船驶过海湾一半时，船长问有没有人见过他的钥匙。"
+}

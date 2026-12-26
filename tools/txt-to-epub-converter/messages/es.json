@@ -1,0 +1,23 @@
+{
+  "source": "Texto sin formato",
+  "open": "Abrir TXT",
+  "paste": "Pega una historia, notas o un borrador…",
+  "example": "Probar ejemplo",
+  "clear": "Borrar",
+  "title": "Título del libro",
+  "author": "Autor",
+  "language": "Código de idioma",
+  "untitled": "Libro sin título",
+  "detect": "Detectar capítulos numerados",
+  "join": "Unir líneas dentro de los párrafos",
+  "contents": "Tabla de contenido",
+  "empty": "Añade texto para previsualizar la tabla de contenido.",
+  "download": "Descargar EPUB",
+  "working": "Creando EPUB…",
+  "readError": "No se pudo leer el archivo. Abre un archivo de texto sin formato UTF-8.",
+  "limit": "Usa hasta 5 MiB de texto, 50.000 líneas y 500 capítulos.",
+  "badLanguage": "Usa un código de idioma como en o fr-CA, o deja el campo vacío.",
+  "failed": "No se pudo crear el libro. Revisa el texto y vuelve a intentarlo.",
+  "sampleTitle": "El último ferry",
+  "sample": "Capítulo 1 — El muelle\n\nEncontré una llave de latón\ndebajo de la taquilla.\n\nCapítulo 2 — La travesía\n\nA mitad de camino por la bahía, el capitán preguntó si alguien había visto su llave."
+}

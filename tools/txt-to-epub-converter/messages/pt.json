@@ -1,0 +1,23 @@
+{
+  "source": "Texto simples",
+  "open": "Abrir TXT",
+  "paste": "Cole uma história, notas ou um rascunho…",
+  "example": "Experimentar exemplo",
+  "clear": "Limpar",
+  "title": "Título do livro",
+  "author": "Autor",
+  "language": "Código do idioma",
+  "untitled": "Livro sem título",
+  "detect": "Detectar capítulos numerados",
+  "join": "Unir linhas dentro dos parágrafos",
+  "contents": "Sumário",
+  "empty": "Adicione texto para pré-visualizar o sumário.",
+  "download": "Baixar EPUB",
+  "working": "Criando EPUB…",
+  "readError": "Não foi possível ler o arquivo. Abra um arquivo de texto simples em UTF-8.",
+  "limit": "Use até 5 MiB de texto, 50.000 linhas e 500 capítulos.",
+  "badLanguage": "Use um código de idioma como en ou fr-CA, ou deixe o campo em branco.",
+  "failed": "Não foi possível criar o livro. Confira o texto e tente novamente.",
+  "sampleTitle": "A última balsa",
+  "sample": "Capítulo 1 — O píer\n\nEncontrei uma chave de latão\nsob a bilheteria.\n\nCapítulo 2 — A travessia\n\nNo meio da travessia da baía, o capitão perguntou se alguém tinha visto sua chave."
+}

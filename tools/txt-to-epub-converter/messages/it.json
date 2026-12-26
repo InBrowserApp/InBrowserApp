@@ -1,0 +1,23 @@
+{
+  "source": "Testo semplice",
+  "open": "Apri TXT",
+  "paste": "Incolla una storia, appunti o una bozza…",
+  "example": "Prova esempio",
+  "clear": "Cancella",
+  "title": "Titolo del libro",
+  "author": "Autore",
+  "language": "Codice lingua",
+  "untitled": "Libro senza titolo",
+  "detect": "Rileva capitoli numerati",
+  "join": "Unisci le righe nei paragrafi",
+  "contents": "Indice",
+  "empty": "Aggiungi del testo per visualizzare l’anteprima dell’indice.",
+  "download": "Scarica EPUB",
+  "working": "Creazione EPUB…",
+  "readError": "Impossibile leggere il file. Apri un file di testo semplice UTF-8.",
+  "limit": "Usa al massimo 5 MiB di testo, 50.000 righe e 500 capitoli.",
+  "badLanguage": "Usa un codice lingua come en o fr-CA oppure lascia il campo vuoto.",
+  "failed": "Impossibile creare il libro. Controlla il testo e riprova.",
+  "sampleTitle": "L’ultimo traghetto",
+  "sample": "Capitolo 1 — Il molo\n\nHo trovato una chiave di ottone\nsotto la biglietteria.\n\nCapitolo 2 — La traversata\n\nA metà della traversata della baia, il capitano chiese se qualcuno avesse visto la sua chiave."
+}

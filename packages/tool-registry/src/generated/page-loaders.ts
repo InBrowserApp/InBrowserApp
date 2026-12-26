@@ -1449,6 +1449,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/tv-size-distance-calculator/page"),
   "two-sample-t-test-calculator": () =>
     import("@tool/two-sample-t-test-calculator/page"),
+  "txt-to-epub-converter": () => import("@tool/txt-to-epub-converter/page"),
   "typing-speed-test": () => import("@tool/typing-speed-test/page"),
   "typst-to-pdf-converter": () => import("@tool/typst-to-pdf-converter/page"),
   "typst-viewer": () => import("@tool/typst-viewer/page"),

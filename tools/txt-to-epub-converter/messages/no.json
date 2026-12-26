@@ -1,0 +1,23 @@
+{
+  "source": "Ren tekst",
+  "open": "Åpne TXT",
+  "paste": "Lim inn en historie, notater eller et utkast…",
+  "example": "Prøv eksempel",
+  "clear": "Tøm",
+  "title": "Boktittel",
+  "author": "Forfatter",
+  "language": "Språkkode",
+  "untitled": "Bok uten tittel",
+  "detect": "Finn nummererte kapitler",
+  "join": "Slå sammen linjer i avsnitt",
+  "contents": "Innholdsfortegnelse",
+  "empty": "Legg til tekst for å forhåndsvise innholdsfortegnelsen.",
+  "download": "Last ned EPUB",
+  "working": "Oppretter EPUB…",
+  "readError": "Kunne ikke lese filen. Åpne en UTF-8-fil med ren tekst.",
+  "limit": "Bruk opptil 5 MiB tekst, 50 000 linjer og 500 kapitler.",
+  "badLanguage": "Bruk en språkkode som en eller fr-CA, eller la feltet stå tomt.",
+  "failed": "Kunne ikke opprette boken. Sjekk teksten og prøv igjen.",
+  "sampleTitle": "Den siste fergen",
+  "sample": "Kapittel 1 — Bryggen\n\nJeg fant en messingnøkkel\nunder billettluken.\n\nKapittel 2 — Overfarten\n\nHalvveis over bukten spurte kapteinen om noen hadde sett nøkkelen hans."
+}

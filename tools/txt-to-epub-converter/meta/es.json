@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de TXT a EPUB",
+  "description": "Convierte texto sin formato en un libro EPUB adaptable. Abre un archivo TXT o pega un borrador, previsualiza los capítulos numerados, ajusta los saltos de línea y descarga el libro localmente."
+}
