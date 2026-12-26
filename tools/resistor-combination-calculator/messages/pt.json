@@ -1,0 +1,19 @@
+{
+  "target": "Resistência desejada",
+  "unit": "Unidade de resistência",
+  "family": "Série padronizada",
+  "range": "Valor desejado e resistores individuais de 1 Ω a 10 MΩ. Os dois resistores podem ter o mesmo valor.",
+  "invalid": "Insira um valor de 1 Ω a 10 MΩ sem separadores de milhar.",
+  "matches": "Resultados mais próximos",
+  "single": "Um resistor",
+  "series": "Dois em série",
+  "parallel": "Dois em paralelo",
+  "error": "Erro",
+  "note": "O erro compara a resistência nominal com o valor desejado. Ele não inclui as tolerâncias dos componentes.",
+  "empty": "Insira uma resistência desejada para comparar combinações.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar"
+}

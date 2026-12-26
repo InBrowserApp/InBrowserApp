@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di combinazioni di resistori",
+  "description": "Trova il resistore normalizzato o la coppia in serie o in parallelo più vicina alla resistenza desiderata. Confronta le serie E6, E12, E24 ed E96 e il relativo errore percentuale."
+}

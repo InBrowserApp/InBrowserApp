@@ -1,0 +1,19 @@
+{
+  "target": "Target resistance",
+  "unit": "Resistance unit",
+  "family": "Standard resistor series",
+  "range": "Target and individual resistors from 1 Ω to 10 MΩ. Both resistors can have the same value.",
+  "invalid": "Enter a value from 1 Ω to 10 MΩ without thousands separators.",
+  "matches": "Closest matches",
+  "single": "Single resistor",
+  "series": "Two in series",
+  "parallel": "Two in parallel",
+  "error": "Error",
+  "note": "Error compares the nominal resistance with your target. It excludes component tolerances.",
+  "empty": "Enter a target resistance to compare combinations.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Couldn’t copy"
+}

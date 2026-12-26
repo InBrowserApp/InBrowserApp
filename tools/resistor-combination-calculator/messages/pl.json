@@ -1,0 +1,19 @@
+{
+  "target": "Docelowa rezystancja",
+  "unit": "Jednostka rezystancji",
+  "family": "Szereg wartości rezystorów",
+  "range": "Rezystancja docelowa i każdego rezystora: od 1 Ω do 10 MΩ. Oba rezystory mogą mieć tę samą wartość.",
+  "invalid": "Wpisz wartość od 1 Ω do 10 MΩ bez separatorów tysięcy.",
+  "matches": "Najbliższe wyniki",
+  "single": "Jeden rezystor",
+  "series": "Dwa szeregowo",
+  "parallel": "Dwa równolegle",
+  "error": "Błąd",
+  "note": "Błąd porównuje rezystancję nominalną z docelową. Nie uwzględnia tolerancji elementów.",
+  "empty": "Wpisz rezystancję docelową, aby porównać kombinacje.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

@@ -5128,6 +5128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resistor-color-code-calculator",
   },
   {
+    category: "science",
+    name: "प्रतिरोधक संयोजन कैलकुलेटर",
+    slug: "resistor-combination-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF पेज का आकार बदलें",
     slug: "resize-pdf-pages",

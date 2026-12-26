@@ -5128,6 +5128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resistor-color-code-calculator",
   },
   {
+    category: "science",
+    name: "電阻組合計算機",
+    slug: "resistor-combination-calculator",
+  },
+  {
     category: "pdf",
     name: "調整 PDF 頁面大小",
     slug: "resize-pdf-pages",

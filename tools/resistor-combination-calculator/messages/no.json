@@ -1,0 +1,19 @@
+{
+  "target": "Ønsket resistans",
+  "unit": "Resistansenhet",
+  "family": "Standardserie",
+  "range": "Målverdi og enkeltmotstander fra 1 Ω til 10 MΩ. Begge motstandene kan ha samme verdi.",
+  "invalid": "Skriv inn en verdi fra 1 Ω til 10 MΩ uten tusenskilletegn.",
+  "matches": "Nærmeste treff",
+  "single": "Én motstand",
+  "series": "To i serie",
+  "parallel": "To i parallell",
+  "error": "Avvik",
+  "note": "Avviket sammenligner nominell resistans med målverdien. Komponenttoleranser er ikke tatt med.",
+  "empty": "Skriv inn ønsket resistans for å sammenligne kombinasjoner.",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

@@ -1032,6 +1032,7 @@
     "@tool/rental-yield-calculator": "workspace:*",
     "@tool/reorder-point-calculator": "workspace:*",
     "@tool/resistor-color-code-calculator": "workspace:*",
+    "@tool/resistor-combination-calculator": "workspace:*",
     "@tool/resize-pdf-pages": "workspace:*",
     "@tool/retirement-calculator": "workspace:*",
     "@tool/reverberation-time-calculator": "workspace:*",

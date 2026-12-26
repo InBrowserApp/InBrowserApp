@@ -5128,6 +5128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resistor-color-code-calculator",
   },
   {
+    category: "science",
+    name: "저항 조합 계산기",
+    slug: "resistor-combination-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF 페이지 크기 변경",
     slug: "resize-pdf-pages",

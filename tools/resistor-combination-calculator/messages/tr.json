@@ -1,0 +1,19 @@
+{
+  "target": "Hedef direnç",
+  "unit": "Direnç birimi",
+  "family": "Standart direnç serisi",
+  "range": "Hedef ve her bir direnç 1 Ω ile 10 MΩ arasında olmalıdır. İki direnç aynı değerde olabilir.",
+  "invalid": "Binlik ayırıcı kullanmadan 1 Ω ile 10 MΩ arasında bir değer girin.",
+  "matches": "En yakın sonuçlar",
+  "single": "Tek direnç",
+  "series": "İki direnç seri",
+  "parallel": "İki direnç paralel",
+  "error": "Hata",
+  "note": "Hata, nominal direnci hedefle karşılaştırır. Bileşen toleransları dahil değildir.",
+  "empty": "Kombinasyonları karşılaştırmak için hedef direnci girin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

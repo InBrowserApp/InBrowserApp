@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator kombinacji rezystorów",
+  "description": "Znajdź najbliższy standardowy rezystor lub parę rezystorów połączonych szeregowo albo równolegle. Porównaj wartości E6, E12, E24 i E96 oraz błąd procentowy."
+}

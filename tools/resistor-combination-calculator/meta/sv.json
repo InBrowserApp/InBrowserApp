@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för resistorkombinationer",
+  "description": "Hitta det närmaste standardmotståndet eller ett par i serie eller parallellt för ett önskat resistansvärde. Jämför E6, E12, E24 och E96 och se avvikelsen i procent."
+}

@@ -5128,6 +5128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resistor-color-code-calculator",
   },
   {
+    category: "science",
+    name: "Máy tính tổ hợp điện trở",
+    slug: "resistor-combination-calculator",
+  },
+  {
     category: "pdf",
     name: "Đổi kích thước trang PDF",
     slug: "resize-pdf-pages",

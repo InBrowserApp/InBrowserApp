@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Kombinasi Resistor",
+  "description": "Temukan resistor standar atau pasangan seri maupun paralel yang paling mendekati resistansi target. Bandingkan nilai E6, E12, E24, atau E96 beserta persentase kesalahannya."
+}

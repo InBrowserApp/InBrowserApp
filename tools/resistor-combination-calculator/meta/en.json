@@ -1,0 +1,4 @@
+{
+  "name": "Resistor Combination Calculator",
+  "description": "Find the closest standard resistor or pair in series or parallel for a target resistance. Compare E6, E12, E24 or E96 values and see the percentage error."
+}

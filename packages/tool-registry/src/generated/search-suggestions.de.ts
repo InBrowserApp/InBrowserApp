@@ -5128,6 +5128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resistor-color-code-calculator",
   },
   {
+    category: "science",
+    name: "Widerstände kombinieren",
+    slug: "resistor-combination-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF-Seitengröße ändern",
     slug: "resize-pdf-pages",

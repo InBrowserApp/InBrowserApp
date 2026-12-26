@@ -1,0 +1,19 @@
+{
+  "target": "Zielwiderstand",
+  "unit": "Widerstandseinheit",
+  "family": "Widerstands-Normreihe",
+  "range": "Zielwert und einzelne Widerstände von 1 Ω bis 10 MΩ. Beide Widerstände dürfen denselben Wert haben.",
+  "invalid": "Gib einen Wert von 1 Ω bis 10 MΩ ohne Tausendertrennzeichen ein.",
+  "matches": "Nächste Treffer",
+  "single": "Einzelner Widerstand",
+  "series": "Zwei in Reihe",
+  "parallel": "Zwei parallel",
+  "error": "Abweichung",
+  "note": "Die Abweichung vergleicht den Nennwiderstand mit dem Zielwert. Bauteiltoleranzen sind nicht berücksichtigt.",
+  "empty": "Gib einen Zielwiderstand ein, um Kombinationen zu vergleichen.",
+  "clear": "Löschen",
+  "example": "Beispiel laden",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

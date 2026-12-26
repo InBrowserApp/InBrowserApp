@@ -5128,6 +5128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resistor-color-code-calculator",
   },
   {
+    category: "science",
+    name: "Calcolatore di combinazioni di resistori",
+    slug: "resistor-combination-calculator",
+  },
+  {
     category: "pdf",
     name: "Ridimensiona le pagine PDF",
     slug: "resize-pdf-pages",

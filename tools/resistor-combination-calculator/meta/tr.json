@@ -1,0 +1,4 @@
+{
+  "name": "Direnç Kombinasyonu Hesaplayıcı",
+  "description": "Hedef direnç için en yakın standart direnci veya seri ya da paralel direnç çiftini bulun. E6, E12, E24 ve E96 değerlerini ve yüzde hatayı karşılaştırın."
+}

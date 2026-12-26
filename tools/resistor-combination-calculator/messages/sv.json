@@ -1,0 +1,19 @@
+{
+  "target": "Önskad resistans",
+  "unit": "Resistansenhet",
+  "family": "Standardserie",
+  "range": "Målvärde och enskilda resistorer från 1 Ω till 10 MΩ. Båda resistorerna kan ha samma värde.",
+  "invalid": "Ange ett värde från 1 Ω till 10 MΩ utan tusentalsavgränsare.",
+  "matches": "Närmsta träffar",
+  "single": "En resistor",
+  "series": "Två i serie",
+  "parallel": "Två parallellt",
+  "error": "Avvikelse",
+  "note": "Avvikelsen jämför den nominella resistansen med målvärdet. Komponenternas toleranser ingår inte.",
+  "empty": "Ange en önskad resistans för att jämföra kombinationer.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

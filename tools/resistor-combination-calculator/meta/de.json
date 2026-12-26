@@ -1,0 +1,4 @@
+{
+  "name": "Widerstände kombinieren",
+  "description": "Finde den nächstliegenden Normwiderstand oder ein Paar in Reihen- oder Parallelschaltung für einen Zielwiderstand. Vergleiche E6, E12, E24 und E96 und sieh die prozentuale Abweichung."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de combinações de resistores",
+  "description": "Encontre o resistor padronizado ou par em série ou em paralelo mais próximo da resistência desejada. Compare as séries E6, E12, E24 e E96 e veja o erro percentual."
+}
