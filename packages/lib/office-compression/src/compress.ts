@@ -108,24 +108,23 @@ export async function compressOffice(
     })
     if (!pictures.length) return { kind: "noPictures" }
     // Non-image parts are copied compressed, even for very large worksheets.
-    const maxPictureBytes = 64 * 1024 ** 2
-    let total = 0
-    for (const { entry } of pictures) {
-      if (entry.uncompressedSize <= maxPictureBytes)
-        total += entry.uncompressedSize
-    }
+    const eligible = pictures.filter(
+      ({ entry }) => entry.uncompressedSize <= 64 * 1024 ** 2
+    )
+    const total = eligible.reduce(
+      (sum, { entry }) => sum + entry.uncompressedSize,
+      0
+    )
     if (total > 512 * 1024 ** 2) return { kind: "failed" }
     const replacements = new Map<string, Blob>()
-    for (const [index, { entry, type }] of pictures.entries()) {
-      if (entry.uncompressedSize <= maxPictureBytes) {
-        const original = await entry.getData(new BlobWriter(type), {
-          checkSignature: true,
-        })
-        const output = await optimizeImage(original, type, preset)
-        if (output && output.size < entry.compressedSize)
-          replacements.set(entry.filename, output)
-      }
-      progress(index + 1, pictures.length)
+    for (const [index, { entry, type }] of eligible.entries()) {
+      const original = await entry.getData(new BlobWriter(type), {
+        checkSignature: true,
+      })
+      const output = await optimizeImage(original, type, preset)
+      if (output && output.size < entry.compressedSize)
+        replacements.set(entry.filename, output)
+      progress(index + 1, eligible.length)
     }
     if (!replacements.size) return { kind: "noSavings" }
 

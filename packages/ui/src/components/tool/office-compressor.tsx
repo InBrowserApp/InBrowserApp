@@ -120,6 +120,7 @@ export function OfficeCompressor({
     style: "percent",
     maximumFractionDigits: 1,
   })
+  const saved = ready ? ready.file.size - ready.output.size : 0
   const metrics =
     ready &&
     ([
@@ -127,9 +128,9 @@ export function OfficeCompressor({
       [m.compressedSize, sizes(ready.output.size)],
       [
         m.sizeSaved,
-        percentage.format(
-          (ready.file.size - ready.output.size) / ready.file.size
-        ),
+        saved / ready.file.size < 0.001
+          ? sizes(saved)
+          : percentage.format(saved / ready.file.size),
         true,
       ],
     ] as const)

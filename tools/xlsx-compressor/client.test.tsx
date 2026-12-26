@@ -6,11 +6,17 @@ import Client from "./client"
 import messages from "./messages/en.json"
 
 it.each([
-  ["Catalog.XLSX", "Catalog-compressed.xlsx"],
-  ["表".repeat(82) + ".xlsx", "表".repeat(76) + "-compressed.xlsx"],
+  ["Catalog.XLSX", "Catalog-compressed.xlsx", 4096, 4095, "1 B"],
+  [
+    "表".repeat(82) + ".xlsx",
+    "表".repeat(76) + "-compressed.xlsx",
+    4,
+    2,
+    "50%",
+  ],
 ])(
   "requests Excel compression and links a smaller copy of %s",
-  (inputName, outputName) => {
+  (inputName, outputName, original, compressed, savings) => {
     const send = vi.fn()
     let reply: (data: Update) => void
     class Worker {
@@ -28,7 +34,7 @@ it.each([
     const root = createRoot(container)
     try {
       act(() => root.render(<Client lang="en" messages={messages} />))
-      const file = new File(["data"], inputName)
+      const file = new File([new Uint8Array(original)], inputName)
       const input = container.querySelector('input[type="file"]')!
       expect(input.getAttribute("accept")).toBe(".xlsx")
       Object.defineProperty(input, "files", { value: [file] })
@@ -44,8 +50,13 @@ it.each([
         format: "xlsx",
         preset: "balanced",
       })
-      act(() => reply({ kind: "ready", output: new Blob(["ok"]) }))
+      act(() =>
+        reply({ kind: "ready", output: new Blob([new Uint8Array(compressed)]) })
+      )
       expect(container.querySelector("a")?.download).toBe(outputName)
+      expect(
+        container.querySelector("dd[data-emphasis=true]")?.textContent
+      ).toBe(savings)
     } finally {
       act(() => root.unmount())
       vi.unstubAllGlobals()
