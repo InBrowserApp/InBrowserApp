@@ -5028,6 +5028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quadratic-equation-solver",
   },
   {
+    category: "math",
+    name: "Yorgan Biyesi Hesaplayıcı",
+    slug: "quilt-binding-calculator",
+  },
+  {
     category: "image",
     name: "Kırkyama yorgan düzeni tasarım aracı",
     slug: "quilt-layout-designer",

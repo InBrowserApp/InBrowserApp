@@ -5028,6 +5028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quadratic-equation-solver",
   },
   {
+    category: "math",
+    name: "Kalkulator Jalur Pengemas Kuilt",
+    slug: "quilt-binding-calculator",
+  },
+  {
     category: "image",
     name: "Pereka Susun Atur Kuilt Tampal Cantum",
     slug: "quilt-layout-designer",

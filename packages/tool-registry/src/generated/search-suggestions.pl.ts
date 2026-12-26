@@ -5028,6 +5028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quadratic-equation-solver",
   },
   {
+    category: "math",
+    name: "Kalkulator lamówki do quiltu",
+    slug: "quilt-binding-calculator",
+  },
+  {
     category: "image",
     name: "Projektant patchworku",
     slug: "quilt-layout-designer",

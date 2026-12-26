@@ -5028,6 +5028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quadratic-equation-solver",
   },
   {
+    category: "math",
+    name: "Calcolatore del bordo per quilt",
+    slug: "quilt-binding-calculator",
+  },
+  {
     category: "image",
     name: "Progetta trapunte patchwork",
     slug: "quilt-layout-designer",

@@ -5028,6 +5028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quadratic-equation-solver",
   },
   {
+    category: "math",
+    name: "Công cụ tính viền chăn chần",
+    slug: "quilt-binding-calculator",
+  },
+  {
     category: "image",
     name: "Thiết kế bố cục chăn ghép vải",
     slug: "quilt-layout-designer",

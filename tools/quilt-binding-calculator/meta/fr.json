@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de bordure pour quilt",
+  "description": "Calculez le nombre de bandes à couper et le tissu à acheter en yards ou en mètres. Les raccords en diagonale, les coins et la fermeture de la bordure sont pris en compte pour un quilt rectangulaire."
+}

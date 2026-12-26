@@ -5028,6 +5028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quadratic-equation-solver",
   },
   {
+    category: "math",
+    name: "Calculadora de ribete para quilts",
+    slug: "quilt-binding-calculator",
+  },
+  {
     category: "image",
     name: "Diseñador de colchas de patchwork",
     slug: "quilt-layout-designer",
