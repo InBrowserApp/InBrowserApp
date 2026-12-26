@@ -11,6 +11,7 @@
   "clear": "クリア",
   "download": "CSVをダウンロード",
   "includeGps": "GPS座標を含める",
+  "gpsOnly": "GPS 座標のみが記録されています。チェックを入れると出力できます。",
   "noGps": "GPS座標は記録されていません。センサーデータは出力できます。",
   "preview": "CSVプレビュー",
   "previewCount": "全{total}行中{shown}行を表示。",

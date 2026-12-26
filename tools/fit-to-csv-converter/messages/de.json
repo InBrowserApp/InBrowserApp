@@ -11,6 +11,7 @@
   "clear": "Leeren",
   "download": "CSV herunterladen",
   "includeGps": "GPS-Koordinaten einbeziehen",
+  "gpsOnly": "Nur GPS-Koordinaten vorhanden. Zum Exportieren einschließen.",
   "noGps": "Keine GPS-Koordinaten aufgezeichnet. Sensordaten können dennoch exportiert werden.",
   "preview": "CSV-Vorschau",
   "previewCount": "{shown} von {total} Zeilen angezeigt.",

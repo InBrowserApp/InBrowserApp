@@ -11,6 +11,7 @@
   "clear": "Wyczyść",
   "download": "Pobierz CSV",
   "includeGps": "Uwzględnij współrzędne GPS",
+  "gpsOnly": "Dostępne są tylko współrzędne GPS. Zaznacz, aby je wyeksportować.",
   "noGps": "Nie zapisano współrzędnych GPS. Dane czujników nadal można wyeksportować.",
   "preview": "Podgląd CSV",
   "previewCount": "Wyświetlono {shown} z {total} wierszy.",

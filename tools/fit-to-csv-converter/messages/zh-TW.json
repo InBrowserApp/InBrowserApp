@@ -11,6 +11,7 @@
   "clear": "清除",
   "download": "下載 CSV",
   "includeGps": "包含 GPS 座標",
+  "gpsOnly": "檔案中只有 GPS 座標，勾選後即可匯出。",
   "noGps": "未記錄 GPS 座標，仍可匯出感測器資料。",
   "preview": "CSV 預覽",
   "previewCount": "顯示 {shown} 列，共 {total} 列。",

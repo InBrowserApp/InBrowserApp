@@ -11,6 +11,7 @@
   "clear": "Tøm",
   "download": "Last ned CSV",
   "includeGps": "Ta med GPS-koordinater",
+  "gpsOnly": "Bare GPS-koordinater er tilgjengelige. Kryss av for å eksportere dem.",
   "noGps": "Ingen GPS-koordinater er registrert. Sensordata kan likevel eksporteres.",
   "preview": "CSV-forhåndsvisning",
   "previewCount": "Viser {shown} av {total} rader.",

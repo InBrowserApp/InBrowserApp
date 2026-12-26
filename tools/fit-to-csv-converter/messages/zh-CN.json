@@ -11,6 +11,7 @@
   "clear": "清空",
   "download": "下载 CSV",
   "includeGps": "包含 GPS 坐标",
+  "gpsOnly": "文件中只有 GPS 坐标，勾选后即可导出。",
   "noGps": "未记录 GPS 坐标，仍可导出传感器数据。",
   "preview": "CSV 预览",
   "previewCount": "显示 {shown} 行，共 {total} 行。",

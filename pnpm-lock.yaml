@@ -1573,6 +1573,7 @@ patchedDependencies:
   dockerfile-ast@0.7.1: a8f2d491de24447a6637bf584c0e8b0e1af72c4c9bb611bf30b32ec6f0949312
   dockerfile-utils@0.16.3: a20d9b72dcf744af69df351b4ecc4cc31b3aef792f20d21519489a79af510cd7
   dxf-viewer@1.0.51: b365740b27318f0d316d99dd0ec321625c7ac8b8bfeb7a3d023a36bc701a1a42
+  fit-file-parser@6.2.12: 6d0d8b293148a295f0afb4009279dddafed006478470bb7d3157c889843c89e1
   foliate-js@1.0.1: d0bc6b9699dd4d50d9a64bc548f0687f1f0b92f3b2faa0141c75cb96ddb03236
   gdal3.js@2.8.1: 3f1c962b2c6d396b900fa52f4bfdb5e85088ebdf0eec614adb176dc346e5da62
   hyparquet@1.33.1: f8440c629287acafd8c426b011ccffd5bf88e0cb818750dcc80629f628594830
@@ -18444,7 +18445,7 @@ importers:
         version: 7.4.14(@types/node@26.6.12)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       fit-file-parser:
         specifier: 'catalog:'
-        version: 6.2.12
+        version: 6.2.12(patch_hash=6d0d8b293148a295f0afb4009279dddafed006478470bb7d3157c889843c89e1)
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -18475,7 +18476,7 @@ importers:
         version: 7.4.14(@types/node@26.6.12)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       fit-file-parser:
         specifier: 'catalog:'
-        version: 6.2.12
+        version: 6.2.12(patch_hash=6d0d8b293148a295f0afb4009279dddafed006478470bb7d3157c889843c89e1)
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -60855,7 +60856,7 @@ snapshots:
       locate-path: 5.0.0
       path-exists: 4.0.0
 
-  fit-file-parser@6.2.12:
+  fit-file-parser@6.2.12(patch_hash=6d0d8b293148a295f0afb4009279dddafed006478470bb7d3157c889843c89e1):
     dependencies:
       buffer: 6.0.3
 

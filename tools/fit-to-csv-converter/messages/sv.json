@@ -11,6 +11,7 @@
   "clear": "Rensa",
   "download": "Ladda ner CSV",
   "includeGps": "Inkludera GPS-koordinater",
+  "gpsOnly": "Det finns bara GPS-koordinater. Markera för att exportera dem.",
   "noGps": "Inga GPS-koordinater registrerades. Sensordata kan ändå exporteras.",
   "preview": "CSV-förhandsvisning",
   "previewCount": "Visar {shown} av {total} rader.",

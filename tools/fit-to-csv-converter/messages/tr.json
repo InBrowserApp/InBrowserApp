@@ -11,6 +11,7 @@
   "clear": "Temizle",
   "download": "CSV indir",
   "includeGps": "GPS koordinatlarını dahil et",
+  "gpsOnly": "Yalnızca GPS koordinatları var. Dışa aktarmak için işaretleyin.",
   "noGps": "GPS koordinatı kaydedilmemiş. Sensör verileri yine de dışa aktarılabilir.",
   "preview": "CSV önizlemesi",
   "previewCount": "{total} satırdan {shown} gösteriliyor.",

@@ -11,6 +11,7 @@
   "clear": "Xóa",
   "download": "Tải CSV",
   "includeGps": "Bao gồm tọa độ GPS",
+  "gpsOnly": "Chỉ có tọa độ GPS. Đánh dấu để xuất tọa độ.",
   "noGps": "Không có tọa độ GPS được ghi. Dữ liệu cảm biến vẫn có thể xuất.",
   "preview": "Xem trước CSV",
   "previewCount": "Hiển thị {shown} trong {total} hàng.",

@@ -11,6 +11,7 @@
   "clear": "Cancella",
   "download": "Scarica CSV",
   "includeGps": "Includi coordinate GPS",
+  "gpsOnly": "Sono disponibili solo le coordinate GPS. Seleziona per esportarle.",
   "noGps": "Nessuna coordinata GPS registrata. I dati dei sensori possono comunque essere esportati.",
   "preview": "Anteprima CSV",
   "previewCount": "Visualizzate {shown} righe su {total}.",

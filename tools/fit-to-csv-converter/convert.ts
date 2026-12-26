@@ -22,7 +22,7 @@ type Sample = Partial<Record<Key, number | string | undefined>>
 type RecordData = NonNullable<ParsedFit["records"]>[number]
 type Export = { columns: Key[]; file: Blob }
 export type Result =
-  | { count: number; preview: Sample[]; basic: Export; gps?: Export }
+  | { count: number; preview: Sample[]; basic?: Export; gps?: Export }
   | "empty"
   | "invalid"
   | "limit"
@@ -77,12 +77,22 @@ function csv(rows: Sample[], columns: Key[]): Export {
     ),
   }
 }
+export class FitLimitError extends Error {}
+
 export async function convert(file: File): Promise<Result> {
   if (file.size > 8 * 1024 * 1024) return "limit"
+  let recordCount = 0
+  let messageCount = 0
   const parts = await new FitParser({
     force: false,
     strict: true,
-    includeRawDeveloperFields: [20], // record messages
+    nativeFieldsOnly: true,
+    maxFiles: 1024,
+    onMessage(number) {
+      // Bound both retained records and other messages before allocation grows.
+      if (++messageCount > 500000 || (number === 20 && ++recordCount > 200000))
+        throw new FitLimitError()
+    },
   }).parseFilesAsync(await file.arrayBuffer())
   const rows: Sample[] = []
   for (const [i, part] of parts.entries()) {
@@ -90,23 +100,25 @@ export async function convert(file: File): Promise<Result> {
     if (kind !== undefined && kind !== "activity" && kind !== "course")
       return "invalid"
     const records = part.records ?? []
-    if (rows.length + records.length > 200000) return "limit"
-    // The decoder merges custom fields by name. Omit ambiguous readings
-    // only on records where the custom field was actually present.
-    const names = new Map(
-      part.field_descriptions?.map((field) => [
-        field.developer_data_index + "/" + field.field_definition_number,
-        field.field_name,
-      ])
-    )
-    for (const field of part.raw_developer_fields ?? []) {
-      const name = names.get(
-        field.developer_data_index + "/" + field.field_definition_number
-      )
-      if (name) Reflect.deleteProperty(records[field.message_index]!, name)
-    }
-    for (const [j, record] of records.entries())
+    let ticks = 0
+    for (const [j, record] of records.entries()) {
+      // FIT field 8 packs speed and a rolling distance into two 12-bit values.
+      const bytes = record.compressed_speed_distance
+      if (record.distance !== undefined)
+        ticks = Math.floor(record.distance * 16)
+      if (Array.isArray(bytes) && bytes.length === 3) {
+        const bits =
+          (bytes[0] ?? 255) |
+          ((bytes[1] ?? 255) << 8) |
+          ((bytes[2] ?? 255) << 16)
+        record.speed ??= (bits & 0xfff) / 100
+        if (record.distance === undefined) {
+          ticks += ((bits >>> 12) - ticks) & 0xfff
+          record.distance = ticks / 16
+        }
+      }
       rows.push(sample(record, i + 1, j + 1))
+    }
   }
   const keys = Object.keys(headers) as Key[]
   const columns = keys.filter((key) =>
@@ -114,12 +126,13 @@ export async function convert(file: File): Promise<Result> {
       ? parts.length > 1
       : rows.some((row) => row[key] !== undefined)
   )
-  if (!columns.some((k) => k !== "row" && k !== "part")) return "empty"
+  const hasData = (keys: Key[]) => keys.some((k) => k !== "row" && k !== "part")
+  if (!hasData(columns)) return "empty"
   const basic = columns.filter((k) => k !== "latitude" && k !== "longitude")
   return {
     count: rows.length,
     preview: rows.slice(0, 8),
-    basic: csv(rows, basic),
+    basic: hasData(basic) ? csv(rows, basic) : undefined,
     gps: columns.length > basic.length ? csv(rows, columns) : undefined,
   }
 }

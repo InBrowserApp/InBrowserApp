@@ -86,7 +86,7 @@ export default function Client({
                 onChange={(e) => setGPS(e.target.checked)}
                 className="size-4 shrink-0 accent-primary"
               />
-              {m.includeGps}
+              {result.basic ? m.includeGps : m.gpsOnly}
             </label>
           ) : (
             <p className="text-sm text-muted-foreground">{m.noGps}</p>
@@ -96,7 +96,7 @@ export default function Client({
               <Eraser />
               {m.clear}
             </Button>
-            {output?.columns.some((k) => k !== "row" && k !== "part") && (
+            {output && (
               <DocumentDownload
                 file={output.file}
                 filename={filename}

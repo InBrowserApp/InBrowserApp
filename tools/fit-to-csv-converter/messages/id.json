@@ -11,6 +11,7 @@
   "clear": "Bersihkan",
   "download": "Unduh CSV",
   "includeGps": "Sertakan koordinat GPS",
+  "gpsOnly": "Hanya ada koordinat GPS. Centang untuk mengekspornya.",
   "noGps": "Tidak ada koordinat GPS yang direkam. Data sensor tetap dapat diekspor.",
   "preview": "Pratinjau CSV",
   "previewCount": "Menampilkan {shown} dari {total} baris.",

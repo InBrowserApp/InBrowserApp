@@ -35,12 +35,12 @@ test("coordinates are opt-in and reset on replacement", () => {
   const data = {
     count: 1,
     preview: [{ row: 1, latitude: 0 }],
-    basic: { columns: ["row"], file: new Blob() },
+
     gps: { columns: ["row", "latitude"], file: new Blob() },
   }
   act(() => workers[0]!.onmessage({ data }))
   expect(screen.queryByRole("link")).toBeNull()
-  fireEvent.click(screen.getByRole("checkbox"))
+  fireEvent.click(screen.getByRole("checkbox", { name: m.gpsOnly }))
   screen.getByText(m.latitude)
   expect(screen.getByRole("link").getAttribute("download")).toBe("ride.csv")
   const next = upload("test.run.FIT")

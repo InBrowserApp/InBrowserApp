@@ -520,6 +520,7 @@ publicHoistPattern:
   - "@types/*"
 
 patchedDependencies:
+  fit-file-parser@6.2.12: patches/fit-file-parser@6.2.12.patch
   gdal3.js@2.8.1: patches/gdal3.js@2.8.1.patch
   dockerfile-ast@0.7.1: patches/dockerfile-ast@0.7.1.patch
   dockerfile-utils@0.16.3: patches/dockerfile-utils@0.16.3.patch

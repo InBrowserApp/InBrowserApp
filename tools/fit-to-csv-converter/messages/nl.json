@@ -11,6 +11,7 @@
   "clear": "Wissen",
   "download": "CSV downloaden",
   "includeGps": "GPS-coördinaten opnemen",
+  "gpsOnly": "Alleen GPS-coördinaten beschikbaar. Vink aan om ze te exporteren.",
   "noGps": "Geen GPS-coördinaten vastgelegd. Sensorgegevens kunnen nog steeds worden geëxporteerd.",
   "preview": "CSV-voorbeeld",
   "previewCount": "{shown} van {total} rijen weergegeven.",
