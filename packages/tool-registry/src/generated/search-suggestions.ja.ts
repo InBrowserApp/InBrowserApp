@@ -123,6 +123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-line-numbers",
   },
   {
+    category: "image",
+    name: "画像に縁取りを追加",
+    slug: "add-outline-to-image",
+  },
+  {
     category: "text",
     name: "各行に接頭辞・接尾辞を追加",
     slug: "add-prefix-suffix",

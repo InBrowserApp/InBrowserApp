@@ -123,6 +123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-line-numbers",
   },
   {
+    category: "image",
+    name: "เพิ่มเส้นขอบรอบรูปภาพ",
+    slug: "add-outline-to-image",
+  },
+  {
     category: "text",
     name: "เพิ่มข้อความต้นและท้ายแต่ละบรรทัด",
     slug: "add-prefix-suffix",

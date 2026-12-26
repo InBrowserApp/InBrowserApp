@@ -123,6 +123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-line-numbers",
   },
   {
+    category: "image",
+    name: "为图片添加描边",
+    slug: "add-outline-to-image",
+  },
+  {
     category: "text",
     name: "为每行添加前缀和后缀",
     slug: "add-prefix-suffix",

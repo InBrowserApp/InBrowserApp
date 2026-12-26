@@ -123,6 +123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-line-numbers",
   },
   {
+    category: "image",
+    name: "إضافة مخطط حول الصورة",
+    slug: "add-outline-to-image",
+  },
+  {
     category: "text",
     name: "إضافة نص إلى بداية الأسطر ونهايتها",
     slug: "add-prefix-suffix",

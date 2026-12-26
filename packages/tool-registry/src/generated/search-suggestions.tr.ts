@@ -123,6 +123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-line-numbers",
   },
   {
+    category: "image",
+    name: "Resme dış çizgi ekle",
+    slug: "add-outline-to-image",
+  },
+  {
     category: "text",
     name: "Satırlara Ön Ek ve Son Ek Ekle",
     slug: "add-prefix-suffix",

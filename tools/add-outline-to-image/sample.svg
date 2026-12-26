@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="520" viewBox="0 0 640 520">
+<g stroke="#202046" stroke-linejoin="round" stroke-width="13">
+<g transform="rotate(45 320 260)">
+<path d="M274 416Q226 506 320 586Q415 506 366 416Z" fill="#ff744b"/>
+<path d="M304 465Q280 508 320 545Q357 501 336 465" fill="#ffd658" stroke="none"/>
+<path d="M276 261Q155 300 188 462L268 390H372L452 462Q485 300 364 261Z" fill="#ff5163"/>
+<rect x="259" y="373" width="122" height="59" rx="19" fill="#7870d2"/>
+<path d="M256 393C184 186 261 4 320 -35C379 4 456 186 384 393Z" fill="#b3c6ef"/>
+<path d="M263 386C200 204 262 34 320 -25C358 61 380 245 337 386Z" fill="#ecf5ff" stroke="none"/>
+<path d="M320 -35Q271 2 248 97Q320 122 392 97Q369 2 320 -35Z" fill="#ff5163"/>
+<circle cx="320" cy="220" r="58" fill="#7966ec"/>
+<circle cx="320" cy="220" r="39" stroke-width="9" fill="#5cddec"/>
+<path d="M301 219L318 202" stroke="#fff" stroke-linecap="round"/>
+</g>
+<path d="M127 83L139 117L171 129L139 141L127 175L115 141L83 129L115 117Z M503 319L516 359L555 372L516 385L503 425L490 385L451 372L490 359Z" stroke-width="10" fill="#ffd658"/>
+</g>
+</svg>

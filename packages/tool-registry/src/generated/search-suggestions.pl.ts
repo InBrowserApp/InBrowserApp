@@ -123,6 +123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-line-numbers",
   },
   {
+    category: "image",
+    name: "Dodaj kontur do obrazu",
+    slug: "add-outline-to-image",
+  },
+  {
     category: "text",
     name: "Dodaj prefiks i sufiks do wierszy",
     slug: "add-prefix-suffix",
