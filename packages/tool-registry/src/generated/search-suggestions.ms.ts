@@ -4778,6 +4778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "raid-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Penuaian Air Hujan",
+    slug: "rainwater-collection-calculator",
+  },
+  {
     category: "random",
     name: "Penjana Koordinat Rawak",
     slug: "random-coordinate-generator",

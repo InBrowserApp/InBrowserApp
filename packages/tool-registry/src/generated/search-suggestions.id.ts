@@ -4778,6 +4778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "raid-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Pemanenan Air Hujan",
+    slug: "rainwater-collection-calculator",
+  },
+  {
     category: "random",
     name: "Pembuat Koordinat Acak",
     slug: "random-coordinate-generator",

@@ -127872,6 +127872,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "rainwater-collection-calculator",
+    category: "math",
+    icon: "droplets",
+    tags: [
+      "rainwater harvesting",
+      "roof runoff",
+      "rain barrel",
+      "rainwater collection",
+      "rainfall volume",
+      "catchment area",
+      "cistern",
+      "water storage",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تجميع مياه الأمطار من الأسطح",
+        description:
+          "قدّر كمية مياه الأمطار التي تصل من السطح إلى الخزان خلال هطول واحد. احسب كمية المياه التي ستفيض ومقدار المطر اللازم لملء السعة المتبقية.",
+      },
+      de: {
+        name: "Regenwasserertrag vom Dach berechnen",
+        description:
+          "Schätze, wie viel Regenwasser bei einem Schauer vom Dach in die Zisterne fließt. Berechne die Überlaufmenge und wie viel Regen die Zisterne füllt.",
+      },
+      en: {
+        name: "Rainwater Collection Calculator",
+        description:
+          "Estimate how much rainwater your roof can collect from a shower. Check tank overflow and how much rain it takes to fill the remaining space.",
+      },
+      es: {
+        name: "Calculadora de captación de agua de lluvia",
+        description:
+          "Estima cuánta agua de lluvia puedes recoger del tejado, cuánto se desbordará del depósito y cuánta lluvia hace falta para llenar el espacio libre.",
+      },
+      fr: {
+        name: "Calculateur de récupération d’eau de pluie",
+        description:
+          "Estimez le volume de pluie récupérable sur votre toit, la quantité qui débordera de la cuve et la hauteur de pluie nécessaire pour la remplir.",
+      },
+      he: {
+        name: "מחשבון איסוף מי גשמים מהגג",
+        description:
+          "חשבו כמה מי גשמים יגיעו מהגג למכל באירוע גשם אחד. בדקו כמה מים יגלשו וכמה גשם דרוש כדי למלא את הנפח הפנוי במכל.",
+      },
+      hi: {
+        name: "वर्षा जल संचयन कैलकुलेटर",
+        description:
+          "जानें कि एक बारिश में छत से कितना पानी इकट्ठा हो सकता है, कितना पानी टंकी से छलकेगा और बची हुई जगह भरने के लिए कितनी बारिश चाहिए।",
+      },
+      id: {
+        name: "Kalkulator Pemanenan Air Hujan",
+        description:
+          "Hitung berapa banyak air hujan yang bisa ditampung dari atap sekali hujan, berapa yang meluap, dan berapa curah hujan yang diperlukan agar tangki penuh.",
+      },
+      it: {
+        name: "Calcolatore di raccolta dell’acqua piovana",
+        description:
+          "Stima quanta acqua piovana puoi raccogliere dal tetto, quanta ne traboccherà dal serbatoio e quanta pioggia serve per riempire lo spazio libero.",
+      },
+      ja: {
+        name: "屋根の雨水集水量計算ツール",
+        description:
+          "屋根の面積と降水量から、ひと雨で集められる雨水の量を試算。雨水タンクからあふれる量と、満水になるまでに必要な降水量もわかります。",
+      },
+      ko: {
+        name: "지붕 빗물 집수량 계산기",
+        description:
+          "비가 한 번 내릴 때 지붕에서 모을 수 있는 빗물의 양을 계산하세요. 빗물통에서 넘치는 양과 통을 가득 채우는 데 필요한 강수량도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Penuaian Air Hujan",
+        description:
+          "Anggarkan jumlah air hujan yang boleh dikumpulkan dari bumbung setiap kali hujan, jumlah yang melimpah dan jumlah hujan yang diperlukan untuk memenuhi tangki.",
+      },
+      nl: {
+        name: "Regenwateropvang berekenen",
+        description:
+          "Bereken hoeveel regenwater je dak bij een bui opvangt, hoeveel water overloopt en hoeveel regen er nodig is om de vrije ruimte in je tank te vullen.",
+      },
+      no: {
+        name: "Beregn hvor mye regnvann du kan samle opp",
+        description:
+          "Se hvor mye regnvann som når tanken fra taket under en regnbyge, hvor mye som renner over og hvor mye regn som trengs for å fylle tanken.",
+      },
+      pl: {
+        name: "Kalkulator ilości deszczówki z dachu",
+        description:
+          "Oblicz, ile deszczówki spłynie z dachu do zbiornika podczas opadu. Sprawdź, ile wody się przeleje i jaki opad wystarczy do zapełnienia zbiornika.",
+      },
+      pt: {
+        name: "Calculadora de captação de água da chuva",
+        description:
+          "Estime quanta água da chuva seu telhado pode captar, quanto vai transbordar da cisterna e quanta chuva falta para preencher o espaço livre.",
+      },
+      ru: {
+        name: "Калькулятор сбора дождевой воды с крыши",
+        description:
+          "Рассчитайте, сколько воды поступит с крыши в бак за один дождь. Узнайте, сколько воды перельётся через край и сколько осадков нужно для заполнения бака.",
+      },
+      sv: {
+        name: "Beräkna hur mycket regnvatten du kan samla upp",
+        description:
+          "Se hur mycket regnvatten som når tanken från taket under en skur, hur mycket som rinner över och hur mycket regn som behövs för att fylla tanken.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณน้ำฝนที่เก็บได้จากหลังคา",
+        description:
+          "ประมาณปริมาณน้ำฝนที่เก็บได้จากหลังคาเมื่อฝนตกหนึ่งครั้ง ดูปริมาณน้ำที่จะล้นถังและปริมาณฝนที่ต้องตกเพื่อเติมน้ำให้เต็มถัง",
+      },
+      tr: {
+        name: "Yağmur Suyu Hasadı Hesaplama",
+        description:
+          "Bir yağışta çatınızdan depoya ne kadar su ulaşacağını hesaplayın. Taşacak su miktarını ve depodaki boş hacmi doldurmak için gereken yağış miktarını öğrenin.",
+      },
+      vi: {
+        name: "Tính lượng nước mưa thu được từ mái nhà",
+        description:
+          "Ước tính lượng nước thu được sau một trận mưa, lượng nước tràn khỏi bồn và lượng mưa cần thiết để đổ đầy phần dung tích còn trống.",
+      },
+      "zh-CN": {
+        name: "屋顶雨水收集量计算器",
+        description:
+          "根据屋顶集水面积、降雨量和收集效率估算一场雨能收集多少水，查看水箱会溢出多少水，以及还需下多少雨才能装满。",
+      },
+      "zh-TW": {
+        name: "屋頂雨水回收量計算機",
+        description:
+          "輸入屋頂集水面積、雨量和收集效率，估算一場雨能回收多少水、雨水撲滿會溢出多少水，以及蓄滿所需的雨量。",
+      },
+    },
+    relatedTools: [
+      "tank-volume-calculator",
+      "area-calculator",
+      "roof-pitch-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "random-coordinate-generator",
     category: "random",
     icon: "map",
@@ -301866,6 +302004,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "download-time-calculator",
       "unit-converter",
       "file-checksum-verifier",
+    ],
+  },
+  "rainwater-collection-calculator": {
+    slug: "rainwater-collection-calculator",
+    category: "math",
+    icon: "droplets",
+    tags: [
+      "rainwater harvesting",
+      "roof runoff",
+      "rain barrel",
+      "rainwater collection",
+      "rainfall volume",
+      "catchment area",
+      "cistern",
+      "water storage",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تجميع مياه الأمطار من الأسطح",
+        description:
+          "قدّر كمية مياه الأمطار التي تصل من السطح إلى الخزان خلال هطول واحد. احسب كمية المياه التي ستفيض ومقدار المطر اللازم لملء السعة المتبقية.",
+      },
+      de: {
+        name: "Regenwasserertrag vom Dach berechnen",
+        description:
+          "Schätze, wie viel Regenwasser bei einem Schauer vom Dach in die Zisterne fließt. Berechne die Überlaufmenge und wie viel Regen die Zisterne füllt.",
+      },
+      en: {
+        name: "Rainwater Collection Calculator",
+        description:
+          "Estimate how much rainwater your roof can collect from a shower. Check tank overflow and how much rain it takes to fill the remaining space.",
+      },
+      es: {
+        name: "Calculadora de captación de agua de lluvia",
+        description:
+          "Estima cuánta agua de lluvia puedes recoger del tejado, cuánto se desbordará del depósito y cuánta lluvia hace falta para llenar el espacio libre.",
+      },
+      fr: {
+        name: "Calculateur de récupération d’eau de pluie",
+        description:
+          "Estimez le volume de pluie récupérable sur votre toit, la quantité qui débordera de la cuve et la hauteur de pluie nécessaire pour la remplir.",
+      },
+      he: {
+        name: "מחשבון איסוף מי גשמים מהגג",
+        description:
+          "חשבו כמה מי גשמים יגיעו מהגג למכל באירוע גשם אחד. בדקו כמה מים יגלשו וכמה גשם דרוש כדי למלא את הנפח הפנוי במכל.",
+      },
+      hi: {
+        name: "वर्षा जल संचयन कैलकुलेटर",
+        description:
+          "जानें कि एक बारिश में छत से कितना पानी इकट्ठा हो सकता है, कितना पानी टंकी से छलकेगा और बची हुई जगह भरने के लिए कितनी बारिश चाहिए।",
+      },
+      id: {
+        name: "Kalkulator Pemanenan Air Hujan",
+        description:
+          "Hitung berapa banyak air hujan yang bisa ditampung dari atap sekali hujan, berapa yang meluap, dan berapa curah hujan yang diperlukan agar tangki penuh.",
+      },
+      it: {
+        name: "Calcolatore di raccolta dell’acqua piovana",
+        description:
+          "Stima quanta acqua piovana puoi raccogliere dal tetto, quanta ne traboccherà dal serbatoio e quanta pioggia serve per riempire lo spazio libero.",
+      },
+      ja: {
+        name: "屋根の雨水集水量計算ツール",
+        description:
+          "屋根の面積と降水量から、ひと雨で集められる雨水の量を試算。雨水タンクからあふれる量と、満水になるまでに必要な降水量もわかります。",
+      },
+      ko: {
+        name: "지붕 빗물 집수량 계산기",
+        description:
+          "비가 한 번 내릴 때 지붕에서 모을 수 있는 빗물의 양을 계산하세요. 빗물통에서 넘치는 양과 통을 가득 채우는 데 필요한 강수량도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Penuaian Air Hujan",
+        description:
+          "Anggarkan jumlah air hujan yang boleh dikumpulkan dari bumbung setiap kali hujan, jumlah yang melimpah dan jumlah hujan yang diperlukan untuk memenuhi tangki.",
+      },
+      nl: {
+        name: "Regenwateropvang berekenen",
+        description:
+          "Bereken hoeveel regenwater je dak bij een bui opvangt, hoeveel water overloopt en hoeveel regen er nodig is om de vrije ruimte in je tank te vullen.",
+      },
+      no: {
+        name: "Beregn hvor mye regnvann du kan samle opp",
+        description:
+          "Se hvor mye regnvann som når tanken fra taket under en regnbyge, hvor mye som renner over og hvor mye regn som trengs for å fylle tanken.",
+      },
+      pl: {
+        name: "Kalkulator ilości deszczówki z dachu",
+        description:
+          "Oblicz, ile deszczówki spłynie z dachu do zbiornika podczas opadu. Sprawdź, ile wody się przeleje i jaki opad wystarczy do zapełnienia zbiornika.",
+      },
+      pt: {
+        name: "Calculadora de captação de água da chuva",
+        description:
+          "Estime quanta água da chuva seu telhado pode captar, quanto vai transbordar da cisterna e quanta chuva falta para preencher o espaço livre.",
+      },
+      ru: {
+        name: "Калькулятор сбора дождевой воды с крыши",
+        description:
+          "Рассчитайте, сколько воды поступит с крыши в бак за один дождь. Узнайте, сколько воды перельётся через край и сколько осадков нужно для заполнения бака.",
+      },
+      sv: {
+        name: "Beräkna hur mycket regnvatten du kan samla upp",
+        description:
+          "Se hur mycket regnvatten som når tanken från taket under en skur, hur mycket som rinner över och hur mycket regn som behövs för att fylla tanken.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณน้ำฝนที่เก็บได้จากหลังคา",
+        description:
+          "ประมาณปริมาณน้ำฝนที่เก็บได้จากหลังคาเมื่อฝนตกหนึ่งครั้ง ดูปริมาณน้ำที่จะล้นถังและปริมาณฝนที่ต้องตกเพื่อเติมน้ำให้เต็มถัง",
+      },
+      tr: {
+        name: "Yağmur Suyu Hasadı Hesaplama",
+        description:
+          "Bir yağışta çatınızdan depoya ne kadar su ulaşacağını hesaplayın. Taşacak su miktarını ve depodaki boş hacmi doldurmak için gereken yağış miktarını öğrenin.",
+      },
+      vi: {
+        name: "Tính lượng nước mưa thu được từ mái nhà",
+        description:
+          "Ước tính lượng nước thu được sau một trận mưa, lượng nước tràn khỏi bồn và lượng mưa cần thiết để đổ đầy phần dung tích còn trống.",
+      },
+      "zh-CN": {
+        name: "屋顶雨水收集量计算器",
+        description:
+          "根据屋顶集水面积、降雨量和收集效率估算一场雨能收集多少水，查看水箱会溢出多少水，以及还需下多少雨才能装满。",
+      },
+      "zh-TW": {
+        name: "屋頂雨水回收量計算機",
+        description:
+          "輸入屋頂集水面積、雨量和收集效率，估算一場雨能回收多少水、雨水撲滿會溢出多少水，以及蓄滿所需的雨量。",
+      },
+    },
+    relatedTools: [
+      "tank-volume-calculator",
+      "area-calculator",
+      "roof-pitch-calculator",
+      "unit-converter",
     ],
   },
   "random-coordinate-generator": {

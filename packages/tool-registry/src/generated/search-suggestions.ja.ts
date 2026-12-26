@@ -4778,6 +4778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "raid-calculator",
   },
   {
+    category: "math",
+    name: "屋根の雨水集水量計算ツール",
+    slug: "rainwater-collection-calculator",
+  },
+  {
     category: "random",
     name: "ランダム座標生成",
     slug: "random-coordinate-generator",

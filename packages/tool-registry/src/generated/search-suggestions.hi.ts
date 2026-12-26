@@ -4778,6 +4778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "raid-calculator",
   },
   {
+    category: "math",
+    name: "वर्षा जल संचयन कैलकुलेटर",
+    slug: "rainwater-collection-calculator",
+  },
+  {
     category: "random",
     name: "रैंडम निर्देशांक जनरेटर",
     slug: "random-coordinate-generator",

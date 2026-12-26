@@ -87862,6 +87862,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rainwater-collection-calculator",
+    language: "ar",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "de",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "en",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "es",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "fr",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "he",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "hi",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "id",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "it",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "ja",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "ko",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "ms",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "nl",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "no",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "pl",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "pt",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "ru",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "sv",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "th",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "tr",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "vi",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "rainwater-collection-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "random-coordinate-generator",
     language: "ar",
   },

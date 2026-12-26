@@ -1198,6 +1198,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "radio-timecode": () => import("@tool/radio-timecode/page"),
   "raffle-ticket-generator": () => import("@tool/raffle-ticket-generator/page"),
   "raid-calculator": () => import("@tool/raid-calculator/page"),
+  "rainwater-collection-calculator": () =>
+    import("@tool/rainwater-collection-calculator/page"),
   "random-coordinate-generator": () =>
     import("@tool/random-coordinate-generator/page"),
   "random-date-generator": () => import("@tool/random-date-generator/page"),

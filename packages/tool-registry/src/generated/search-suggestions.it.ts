@@ -4778,6 +4778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "raid-calculator",
   },
   {
+    category: "math",
+    name: "Calcolatore di raccolta dell’acqua piovana",
+    slug: "rainwater-collection-calculator",
+  },
+  {
     category: "random",
     name: "Generatore di coordinate casuali",
     slug: "random-coordinate-generator",

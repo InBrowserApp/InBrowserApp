@@ -4778,6 +4778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "raid-calculator",
   },
   {
+    category: "math",
+    name: "Tính lượng nước mưa thu được từ mái nhà",
+    slug: "rainwater-collection-calculator",
+  },
+  {
     category: "random",
     name: "Trình tạo tọa độ ngẫu nhiên",
     slug: "random-coordinate-generator",
