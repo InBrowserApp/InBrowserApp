@@ -5568,6 +5568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "time",
+    name: "Calcolatore del passo di nuoto",
+    slug: "swim-pace-calculator",
+  },
+  {
     category: "text",
     name: "Copia e incolla simboli",
     slug: "symbol-picker",

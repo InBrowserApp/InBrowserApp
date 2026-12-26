@@ -5568,6 +5568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "time",
+    name: "수영 페이스 계산기",
+    slug: "swim-pace-calculator",
+  },
+  {
     category: "text",
     name: "기호 복사 및 붙여넣기",
     slug: "symbol-picker",

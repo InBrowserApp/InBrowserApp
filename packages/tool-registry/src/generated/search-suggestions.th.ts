@@ -5568,6 +5568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "time",
+    name: "เครื่องคำนวณเพซว่ายน้ำ",
+    slug: "swim-pace-calculator",
+  },
+  {
     category: "text",
     name: "คัดลอกและวางสัญลักษณ์",
     slug: "symbol-picker",

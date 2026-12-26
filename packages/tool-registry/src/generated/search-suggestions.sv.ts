@@ -5568,6 +5568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "time",
+    name: "Kalkylator för simtempo",
+    slug: "swim-pace-calculator",
+  },
+  {
     category: "text",
     name: "Kopiera symboler",
     slug: "symbol-picker",

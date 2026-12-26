@@ -5568,6 +5568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "time",
+    name: "游泳配速计算器",
+    slug: "swim-pace-calculator",
+  },
+  {
     category: "text",
     name: "符号复制粘贴",
     slug: "symbol-picker",

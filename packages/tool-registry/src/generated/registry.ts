@@ -148984,6 +148984,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["svg-optimizer", "svg-to-image-converter"],
   },
   {
+    slug: "swim-pace-calculator",
+    category: "time",
+    secondaryCategories: ["games"],
+    icon: "waves-ladder",
+    tags: [
+      "swim pace calculator",
+      "swimming splits",
+      "pace per 100m",
+      "100 yards",
+      "pool lengths",
+      "SCY",
+      "SCM",
+      "LCM",
+      "triathlon swim",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وتيرة السباحة",
+        description:
+          "احسب وتيرة السباحة لكل 100 متر أو 100 ياردة، أو أدخل وتيرة مستهدفة لمعرفة زمن الوصول. راجع زمن كل طول وانسخ الأزمنة التراكمية.",
+      },
+      de: {
+        name: "Schwimmtempo-Rechner",
+        description:
+          "Berechne dein Schwimmtempo pro 100 m und 100 yd oder gib ein Zieltempo für deine Endzeit ein. Sieh dir jede Bahn an und kopiere die kumulierten Zwischenzeiten.",
+      },
+      en: {
+        name: "Swim Pace Calculator",
+        description:
+          "Find your swim pace per 100 m and 100 yd, or enter a target pace to get your finish time. Check each pool length and copy cumulative splits.",
+      },
+      es: {
+        name: "Calculadora de ritmo de natación",
+        description:
+          "Calcula tu ritmo de natación por 100 m y 100 yd, o introduce un ritmo objetivo para obtener tu tiempo final. Consulta cada largo y copia los tiempos de paso acumulados.",
+      },
+      fr: {
+        name: "Calculateur d’allure de natation",
+        description:
+          "Calculez votre allure de nage par 100 m et 100 yd, ou saisissez une allure cible pour obtenir votre temps final. Consultez chaque longueur et copiez les temps de passage cumulés.",
+      },
+      he: {
+        name: "מחשבון קצב שחייה",
+        description:
+          "חשבו את קצב השחייה ל־100 מטר או ל־100 יארד, או הזינו קצב יעד לקבלת זמן הסיום. בדקו כל אורך בריכה והעתיקו זמני ביניים מצטברים.",
+      },
+      hi: {
+        name: "तैराकी गति कैलकुलेटर",
+        description:
+          "प्रति 100 मीटर या 100 यार्ड अपनी तैराकी गति जानें, या लक्ष्य गति से पूरा करने का समय निकालें। पूल की हर लंबाई का समय देखें और संचयी स्प्लिट कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Pace Renang",
+        description:
+          "Hitung pace renang per 100 m dan 100 yd, atau masukkan pace target untuk mendapatkan waktu finis. Periksa setiap panjang kolam dan salin catatan waktu kumulatif.",
+      },
+      it: {
+        name: "Calcolatore del passo di nuoto",
+        description:
+          "Calcola il passo di nuoto per 100 m e 100 yd oppure inserisci un passo obiettivo per ottenere il tempo finale. Controlla ogni vasca e copia i tempi di passaggio cumulativi.",
+      },
+      ja: {
+        name: "水泳ペース計算機",
+        description:
+          "100 m・100 ydあたりの水泳ペースを計算。目標ペースから完泳時間を求め、各プール長の累積スプリットをコピーできます。",
+      },
+      ko: {
+        name: "수영 페이스 계산기",
+        description:
+          "100 m와 100 yd당 수영 페이스를 계산하거나 목표 페이스로 완주 시간을 구하세요. 풀 한 길이별 누적 구간 기록을 확인하고 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pace Renang",
+        description:
+          "Kira pace renang setiap 100 m dan 100 yd, atau masukkan pace sasaran untuk mendapatkan masa tamat. Semak setiap panjang kolam dan salin masa terkumpul.",
+      },
+      nl: {
+        name: "Zwemtempo calculator",
+        description:
+          "Bereken je zwemtempo per 100 m en 100 yd, of vul een doeltempo in om je eindtijd te bepalen. Bekijk elke baan en kopieer de cumulatieve tussentijden.",
+      },
+      no: {
+        name: "Kalkulator for svømmetempo",
+        description:
+          "Beregn svømmetempo per 100 m og 100 yd, eller oppgi et måltempo for å finne sluttiden. Se hver bassenglengde og kopier kumulative mellomtider.",
+      },
+      pl: {
+        name: "Kalkulator tempa pływania",
+        description:
+          "Oblicz tempo pływania na 100 metrów lub jardów albo podaj tempo docelowe, aby poznać czas ukończenia. Sprawdź czas każdej długości basenu i skopiuj narastające międzyczasy.",
+      },
+      pt: {
+        name: "Calculadora de ritmo de natação",
+        description:
+          "Calcule o ritmo de natação por 100 m e 100 yd ou informe um ritmo desejado para obter o tempo final. Confira cada comprimento da piscina e copie os tempos parciais acumulados.",
+      },
+      ru: {
+        name: "Калькулятор темпа плавания",
+        description:
+          "Рассчитайте темп плавания на 100 метров или ярдов либо введите целевой темп, чтобы узнать время финиша. Проверьте время на каждом отрезке бассейна и скопируйте промежуточные результаты.",
+      },
+      sv: {
+        name: "Kalkylator för simtempo",
+        description:
+          "Beräkna ditt simtempo per 100 m och 100 yd eller ange ett måltempo för att få sluttiden. Se varje bassänglängd och kopiera sammanlagda mellantider.",
+      },
+      th: {
+        name: "เครื่องคำนวณเพซว่ายน้ำ",
+        description:
+          "คำนวณเพซว่ายน้ำต่อ 100 m และ 100 yd หรือใส่เพซเป้าหมายเพื่อหาเวลาที่ใช้ ตรวจสอบเวลาแต่ละเที่ยวและคัดลอกเวลาสะสม",
+      },
+      tr: {
+        name: "Yüzme Temposu Hesaplama",
+        description:
+          "100 metre veya 100 yard için yüzme temponuzu hesaplayın ya da bitiş süresini bulmak için hedef tempo girin. Her havuz boyunu kontrol edin ve birikimli ara zamanları kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tính pace bơi",
+        description:
+          "Tính pace bơi trên 100 m và 100 yd hoặc nhập pace mục tiêu để tính thời gian hoàn thành. Xem từng chiều bể và sao chép thời gian tích lũy.",
+      },
+      "zh-CN": {
+        name: "游泳配速计算器",
+        description:
+          "计算每 100 米和每 100 码的游泳配速，或输入目标配速计算完成时间。查看每趟用时并复制累计分段时间。",
+      },
+      "zh-TW": {
+        name: "游泳配速計算機",
+        description:
+          "計算每 100 公尺和每 100 碼的游泳配速，或輸入目標配速來計算完成時間。查看每趟時間並複製累計分段時間。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: [
+      "stopwatch",
+      "interval-timer",
+      "running-pace-calculator",
+      "fit-viewer",
+    ],
+  },
+  {
     slug: "symbol-picker",
     category: "text",
     icon: "keyboard",
@@ -320224,6 +320365,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["svg-processing"],
     relatedTools: ["svg-optimizer", "svg-to-image-converter"],
+  },
+  "swim-pace-calculator": {
+    slug: "swim-pace-calculator",
+    category: "time",
+    secondaryCategories: ["games"],
+    icon: "waves-ladder",
+    tags: [
+      "swim pace calculator",
+      "swimming splits",
+      "pace per 100m",
+      "100 yards",
+      "pool lengths",
+      "SCY",
+      "SCM",
+      "LCM",
+      "triathlon swim",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وتيرة السباحة",
+        description:
+          "احسب وتيرة السباحة لكل 100 متر أو 100 ياردة، أو أدخل وتيرة مستهدفة لمعرفة زمن الوصول. راجع زمن كل طول وانسخ الأزمنة التراكمية.",
+      },
+      de: {
+        name: "Schwimmtempo-Rechner",
+        description:
+          "Berechne dein Schwimmtempo pro 100 m und 100 yd oder gib ein Zieltempo für deine Endzeit ein. Sieh dir jede Bahn an und kopiere die kumulierten Zwischenzeiten.",
+      },
+      en: {
+        name: "Swim Pace Calculator",
+        description:
+          "Find your swim pace per 100 m and 100 yd, or enter a target pace to get your finish time. Check each pool length and copy cumulative splits.",
+      },
+      es: {
+        name: "Calculadora de ritmo de natación",
+        description:
+          "Calcula tu ritmo de natación por 100 m y 100 yd, o introduce un ritmo objetivo para obtener tu tiempo final. Consulta cada largo y copia los tiempos de paso acumulados.",
+      },
+      fr: {
+        name: "Calculateur d’allure de natation",
+        description:
+          "Calculez votre allure de nage par 100 m et 100 yd, ou saisissez une allure cible pour obtenir votre temps final. Consultez chaque longueur et copiez les temps de passage cumulés.",
+      },
+      he: {
+        name: "מחשבון קצב שחייה",
+        description:
+          "חשבו את קצב השחייה ל־100 מטר או ל־100 יארד, או הזינו קצב יעד לקבלת זמן הסיום. בדקו כל אורך בריכה והעתיקו זמני ביניים מצטברים.",
+      },
+      hi: {
+        name: "तैराकी गति कैलकुलेटर",
+        description:
+          "प्रति 100 मीटर या 100 यार्ड अपनी तैराकी गति जानें, या लक्ष्य गति से पूरा करने का समय निकालें। पूल की हर लंबाई का समय देखें और संचयी स्प्लिट कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Pace Renang",
+        description:
+          "Hitung pace renang per 100 m dan 100 yd, atau masukkan pace target untuk mendapatkan waktu finis. Periksa setiap panjang kolam dan salin catatan waktu kumulatif.",
+      },
+      it: {
+        name: "Calcolatore del passo di nuoto",
+        description:
+          "Calcola il passo di nuoto per 100 m e 100 yd oppure inserisci un passo obiettivo per ottenere il tempo finale. Controlla ogni vasca e copia i tempi di passaggio cumulativi.",
+      },
+      ja: {
+        name: "水泳ペース計算機",
+        description:
+          "100 m・100 ydあたりの水泳ペースを計算。目標ペースから完泳時間を求め、各プール長の累積スプリットをコピーできます。",
+      },
+      ko: {
+        name: "수영 페이스 계산기",
+        description:
+          "100 m와 100 yd당 수영 페이스를 계산하거나 목표 페이스로 완주 시간을 구하세요. 풀 한 길이별 누적 구간 기록을 확인하고 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pace Renang",
+        description:
+          "Kira pace renang setiap 100 m dan 100 yd, atau masukkan pace sasaran untuk mendapatkan masa tamat. Semak setiap panjang kolam dan salin masa terkumpul.",
+      },
+      nl: {
+        name: "Zwemtempo calculator",
+        description:
+          "Bereken je zwemtempo per 100 m en 100 yd, of vul een doeltempo in om je eindtijd te bepalen. Bekijk elke baan en kopieer de cumulatieve tussentijden.",
+      },
+      no: {
+        name: "Kalkulator for svømmetempo",
+        description:
+          "Beregn svømmetempo per 100 m og 100 yd, eller oppgi et måltempo for å finne sluttiden. Se hver bassenglengde og kopier kumulative mellomtider.",
+      },
+      pl: {
+        name: "Kalkulator tempa pływania",
+        description:
+          "Oblicz tempo pływania na 100 metrów lub jardów albo podaj tempo docelowe, aby poznać czas ukończenia. Sprawdź czas każdej długości basenu i skopiuj narastające międzyczasy.",
+      },
+      pt: {
+        name: "Calculadora de ritmo de natação",
+        description:
+          "Calcule o ritmo de natação por 100 m e 100 yd ou informe um ritmo desejado para obter o tempo final. Confira cada comprimento da piscina e copie os tempos parciais acumulados.",
+      },
+      ru: {
+        name: "Калькулятор темпа плавания",
+        description:
+          "Рассчитайте темп плавания на 100 метров или ярдов либо введите целевой темп, чтобы узнать время финиша. Проверьте время на каждом отрезке бассейна и скопируйте промежуточные результаты.",
+      },
+      sv: {
+        name: "Kalkylator för simtempo",
+        description:
+          "Beräkna ditt simtempo per 100 m och 100 yd eller ange ett måltempo för att få sluttiden. Se varje bassänglängd och kopiera sammanlagda mellantider.",
+      },
+      th: {
+        name: "เครื่องคำนวณเพซว่ายน้ำ",
+        description:
+          "คำนวณเพซว่ายน้ำต่อ 100 m และ 100 yd หรือใส่เพซเป้าหมายเพื่อหาเวลาที่ใช้ ตรวจสอบเวลาแต่ละเที่ยวและคัดลอกเวลาสะสม",
+      },
+      tr: {
+        name: "Yüzme Temposu Hesaplama",
+        description:
+          "100 metre veya 100 yard için yüzme temponuzu hesaplayın ya da bitiş süresini bulmak için hedef tempo girin. Her havuz boyunu kontrol edin ve birikimli ara zamanları kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tính pace bơi",
+        description:
+          "Tính pace bơi trên 100 m và 100 yd hoặc nhập pace mục tiêu để tính thời gian hoàn thành. Xem từng chiều bể và sao chép thời gian tích lũy.",
+      },
+      "zh-CN": {
+        name: "游泳配速计算器",
+        description:
+          "计算每 100 米和每 100 码的游泳配速，或输入目标配速计算完成时间。查看每趟用时并复制累计分段时间。",
+      },
+      "zh-TW": {
+        name: "游泳配速計算機",
+        description:
+          "計算每 100 公尺和每 100 碼的游泳配速，或輸入目標配速來計算完成時間。查看每趟時間並複製累計分段時間。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: [
+      "stopwatch",
+      "interval-timer",
+      "running-pace-calculator",
+      "fit-viewer",
+    ],
   },
   "symbol-picker": {
     slug: "symbol-picker",
