@@ -24,6 +24,7 @@ function regionOptions(lang: string) {
     .sort((a, b) => collator.compare(a.label, b.label))
 }
 
+const example = "+44 20 7946 0958"
 const panel = "grid min-w-0 gap-3 rounded-xl border bg-card p-4 sm:p-5"
 export default function PhoneNumberValidator({
   lang,
@@ -39,7 +40,8 @@ export default function PhoneNumberValidator({
   const [options, setOptions] = useState<ReturnType<typeof regionOptions>>([])
   useEffect(() => setOptions(regionOptions(lang)), [lang])
   const { result, error } = checkPhone(text, region || undefined)
-  const country = options.find((item) => item.code === result?.country)
+  const country =
+    result?.country && options.find((item) => item.code === result.country)
   const rows = result
     ? ([
         ["E.164", result.e164],
@@ -49,7 +51,7 @@ export default function PhoneNumberValidator({
         [m.link, result.link],
       ] as const)
     : []
-  const empty = !text.trim()
+  const empty = !result && !error
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-2">
       <section className={panel}>
@@ -62,7 +64,7 @@ export default function PhoneNumberValidator({
             className="h-auto min-h-9 whitespace-normal"
             variant={empty ? "outline" : "ghost"}
             onClick={() => {
-              setText(empty ? "+44 20 7946 0958" : "")
+              setText(empty ? example : "")
               input.current!.focus()
             }}
           >
@@ -78,21 +80,19 @@ export default function PhoneNumberValidator({
           autoComplete="off"
           spellCheck={false}
           value={text}
-          placeholder="+44 20 7946 0958"
+          placeholder={example}
           onChange={(e) => setText(e.target.value)}
           aria-invalid={!!error}
           aria-describedby={id + "hint" + (error ? " " + id + "error" : "")}
           className="field-sizing-fixed h-20 tabular-nums"
         />
-        {error && (
-          <p
-            id={id + "error"}
-            role="alert"
-            className="text-sm text-destructive"
-          >
-            {m[error]}
-          </p>
-        )}
+        <p
+          id={id + "error"}
+          aria-live="polite"
+          className="text-sm text-destructive empty:sr-only"
+        >
+          {error && m[error]}
+        </p>
         <label className="text-sm font-medium" htmlFor={id + "region"}>
           {m.region}
         </label>
@@ -154,7 +154,7 @@ export default function PhoneNumberValidator({
                         copyLabel={m.copy}
                         copiedLabel={m.copied}
                         failedLabel={m.failed}
-                        ariaLabel={m.copy + " " + label}
+                        ariaLabel={m.copy + " · " + label}
                       />
                     </dd>
                   </div>

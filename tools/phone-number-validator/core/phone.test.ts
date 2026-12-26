@@ -54,3 +54,22 @@ it("distinguishes unrecognized ranges and invalid lengths from malformed input",
   expect(checkPhone("1".repeat(251)).error).toBe("long")
   expect(checkPhone("+11234567890").error).toBe("pattern")
 })
+
+it("round-trips domestic and regional direct dialing without dropping repeated prefixes", () => {
+  expect(checkPhone("1 1 202 555 0148", "US").error).toBe("long")
+  expect(checkPhone("011 44 020 7946 0958", "US").error).toBe("long")
+  expect(checkPhone("00 1 1 202 555 0148", "GB").error).toBe("long")
+  expect(checkPhone("011 44 20 7946 0958", "US").result?.e164).toBe(
+    "+442079460958"
+  )
+  expect(checkPhone("1 202 555 0148", "US").result?.e164).toBe("+12025550148")
+  expect(checkPhone("2025550148", "US").result?.e164).toBe("+12025550148")
+  expect(checkPhone("+80012345678").result?.national).toBeUndefined()
+})
+
+it("handles carrier-specific dialing prefixes without accepting a second trunk zero", () => {
+  expect(checkPhone("0021442079460958", "BR").result?.e164).toBe(
+    "+442079460958"
+  )
+  expect(checkPhone("00214402079460958", "BR").error).toBe("long")
+})

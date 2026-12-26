@@ -1,4 +1,5 @@
 import {
+  parseDigits,
   parsePhoneNumberWithError,
   validatePhoneNumberLength,
   type CountryCode,
@@ -33,17 +34,35 @@ export function checkPhone(value: string, region?: CountryCode) {
   if (issue) return { error: errors[issue] }
   const phone = parsePhoneNumberWithError(base, options)
   if (!phone.isValid()) return { error: "pattern" } as const
-  // International input must not become valid by silently dropping digits
-  // such as an extra trunk prefix or duplicated calling code.
-  if (base.startsWith("+") && base.replace(/[^+0-9]/g, "") !== phone.number)
-    return { error: "long" } as const
+  // Parsing may discard a repeated trunk prefix. Check the input against
+  // the actual national, international and regional dialing forms.
+  const digits = parseDigits(base)
+  const national = phone.isNonGeographic() ? undefined : phone.formatNational()
+  const international = phone.number.slice(1)
+  if (digits !== international) {
+    if (!region || base.startsWith("+")) return { error: "long" } as const
+    const domestic =
+      digits === phone.nationalNumber ||
+      (national && digits === parseDigits(national))
+    if (!domestic) {
+      // Some regions have carrier-specific access codes and no single
+      // preferred IDD format. Preserve the complete international suffix.
+      const dialed = phone.format("IDD", { fromCountry: region })
+      if (
+        dialed
+          ? digits !== parseDigits(dialed)
+          : !digits.endsWith(international)
+      )
+        return { error: "long" } as const
+    }
+  }
   const ext = extension?.[1]
   return {
     result: {
       country: phone.country,
       prefix: "+" + phone.countryCallingCode,
       international: phone.formatInternational(),
-      national: phone.formatNational(),
+      national,
       e164: phone.number.length <= 16 ? phone.number : undefined,
       extension: ext,
       link: phone.getURI() + (ext ? ";ext=" + ext : ""),

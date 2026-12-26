@@ -14,7 +14,7 @@ it("recovers a local number by selecting a region and clears previous copy optio
   expect(screen.queryByText("+442079460958")).toBeNull()
   fireEvent.change(screen.getByLabelText(m.region), { target: { value: "US" } })
   screen.getByText("tel:+12025550148;ext=23")
-  screen.getByRole("button", { name: "Copy E.164" })
+  screen.getByRole("button", { name: "Copy · E.164" })
   fireEvent.click(screen.getByText(m.clear))
   screen.getByText(m.empty)
   expect(screen.queryByText(m.link)).toBeNull()
