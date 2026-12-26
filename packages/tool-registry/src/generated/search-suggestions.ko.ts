@@ -3748,6 +3748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "media-info-viewer",
   },
   {
+    category: "finance",
+    name: "회의 비용 계산기",
+    slug: "meeting-cost-calculator",
+  },
+  {
     category: "time",
     name: "여러 시간대의 회의 시간 찾기",
     slug: "meeting-time-planner",

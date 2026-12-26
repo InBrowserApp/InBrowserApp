@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de coste de reuniones",
+  "description": "Estima el coste y las horas de trabajo según los asistentes, el coste por hora y la duración. Compara reuniones más cortas o calcula el total de una serie."
+}

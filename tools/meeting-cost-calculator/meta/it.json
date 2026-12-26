@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del costo delle riunioni",
+  "description": "Stima il costo e le ore di lavoro in base a partecipanti, costo orario e durata. Confronta una riunione più breve o calcola il totale per una serie di incontri."
+}

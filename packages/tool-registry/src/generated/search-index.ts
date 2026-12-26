@@ -97342,6 +97342,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "meeting-cost-calculator",
+    category: "finance",
+    secondaryCategories: ["time"],
+    icon: "users-round",
+    tags: [
+      "meeting cost calculator",
+      "recurring meetings",
+      "person hours",
+      "staff time",
+      "hourly cost",
+      "meeting budget",
+      "labor cost",
+      "time savings",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تكلفة الاجتماعات",
+        description:
+          "قدّر تكلفة الاجتماع وساعات عمل الفريق من عدد المشاركين وتكلفة الساعة ومدة الاجتماع. قارن المدة الحالية بمدة أقصر أو احسب الوقت الذي تستغرقه الاجتماعات المتكررة.",
+      },
+      de: {
+        name: "Meetingkosten berechnen",
+        description:
+          "Berechne Kosten und Personenstunden aus Teilnehmerzahl, Stundensatz und Dauer. Vergleiche kürzere Meetings und schätze den Aufwand für eine Terminserie.",
+      },
+      en: {
+        name: "Meeting Cost Calculator",
+        description:
+          "Estimate meeting costs and staff hours from attendance, hourly cost and duration. Compare a shorter meeting or see how much time a recurring series uses.",
+      },
+      es: {
+        name: "Calculadora de coste de reuniones",
+        description:
+          "Estima el coste y las horas de trabajo según los asistentes, el coste por hora y la duración. Compara reuniones más cortas o calcula el total de una serie.",
+      },
+      fr: {
+        name: "Calculateur du coût des réunions",
+        description:
+          "Estimez le coût et les heures de travail selon le nombre de participants, le coût horaire et la durée. Comparez un format plus court ou une série de réunions.",
+      },
+      he: {
+        name: "מחשבון עלות פגישות",
+        description:
+          "חשבו את עלות הפגישה ואת שעות העבודה של הצוות לפי מספר המשתתפים, העלות לשעה ומשך הפגישה. בדקו כמה זמן אפשר לפנות בקיצור פגישה או סדרת פגישות.",
+      },
+      hi: {
+        name: "मीटिंग की लागत का कैलकुलेटर",
+        description:
+          "प्रतिभागियों की संख्या, प्रति घंटे की लागत और मीटिंग की अवधि से कुल लागत और काम के घंटे निकालें। छोटी मीटिंग से बचने वाले समय या नियमित मीटिंगों में लगने वाले कुल समय का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator Biaya Rapat",
+        description:
+          "Hitung biaya rapat dan jam kerja seluruh peserta dari jumlah peserta, biaya per jam, dan durasi. Bandingkan rapat yang lebih singkat atau lihat total waktu untuk rapat rutin.",
+      },
+      it: {
+        name: "Calcolatore del costo delle riunioni",
+        description:
+          "Stima il costo e le ore di lavoro in base a partecipanti, costo orario e durata. Confronta una riunione più breve o calcola il totale per una serie di incontri.",
+      },
+      ja: {
+        name: "会議コスト計算ツール",
+        description:
+          "参加人数、1人あたりの時間単価、会議時間から会議コストと工数を試算。定例会の合計工数や、会議を短縮したときに確保できる時間を確認できます。",
+      },
+      ko: {
+        name: "회의 비용 계산기",
+        description:
+          "참석 인원과 개인별 시간당 비용의 평균, 회의 시간으로 회의 비용과 총 투입 시간을 계산하세요. 정기 회의에 쓰는 시간과 회의를 줄이면 확보할 수 있는 시간을 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kos Mesyuarat",
+        description:
+          "Anggarkan kos dan jumlah jam kerja berdasarkan bilangan peserta, kos sejam dan tempoh mesyuarat. Bandingkan tempoh yang lebih singkat atau semak masa untuk mesyuarat berkala.",
+      },
+      nl: {
+        name: "Vergaderkosten berekenen",
+        description:
+          "Bereken kosten en werkuren op basis van het aantal deelnemers, de uurkosten en de duur. Vergelijk een kortere vergadering of bekijk het totaal voor een reeks.",
+      },
+      no: {
+        name: "Beregn møtekostnader",
+        description:
+          "Beregn kostnader og arbeidstimer ut fra antall deltakere, timekostnad og møtelengde. Sammenlign med et kortere møte eller se tidsbruken for en hel møteserie.",
+      },
+      pl: {
+        name: "Kalkulator kosztów spotkań",
+        description:
+          "Oblicz koszt spotkania i liczbę roboczogodzin na podstawie liczby osób, stawki godzinowej i czasu trwania. Sprawdź, ile czasu zyskasz, skracając cykliczne spotkania.",
+      },
+      pt: {
+        name: "Calculadora de custo de reuniões",
+        description:
+          "Estime o custo e as horas de trabalho com base no número de participantes, a taxa horária e a duração. Compare reuniões mais curtas ou uma série inteira.",
+      },
+      ru: {
+        name: "Калькулятор стоимости совещания",
+        description:
+          "Рассчитайте стоимость совещания и затраты времени в человеко-часах по числу участников, ставке и длительности. Узнайте, сколько времени освободится, если сократить встречи.",
+      },
+      sv: {
+        name: "Beräkna möteskostnader",
+        description:
+          "Beräkna kostnad och arbetstid utifrån antal deltagare, timkostnad och möteslängd. Jämför med ett kortare möte eller se tidsåtgången för en hel mötesserie.",
+      },
+      th: {
+        name: "เครื่องคำนวณต้นทุนการประชุม",
+        description:
+          "ประมาณต้นทุนและชั่วโมงทำงานรวมจากจำนวนผู้เข้าร่วม ต้นทุนต่อชั่วโมง และเวลาประชุม เปรียบเทียบผลเมื่อย่นเวลาประชุมหรือดูเวลารวมที่ใช้ในการประชุมประจำ",
+      },
+      tr: {
+        name: "Toplantı Maliyeti Hesaplama",
+        description:
+          "Katılımcı sayısı, saatlik maliyet ve süreyle toplantı maliyetini ve kişi-saat toplamını hesaplayın. Düzenli toplantıları kısaltınca kazanacağınız zamanı görün.",
+      },
+      vi: {
+        name: "Tính chi phí cuộc họp",
+        description:
+          "Ước tính chi phí và số giờ công từ số người tham dự, chi phí mỗi giờ và thời lượng họp. So sánh khi rút ngắn cuộc họp hoặc xem tổng thời gian dành cho các cuộc họp định kỳ.",
+      },
+      "zh-CN": {
+        name: "会议成本计算器",
+        description:
+          "根据参会人数、人均小时成本和会议时长估算开会成本与总工时。查看例会累计占用多少时间，比较缩短会议前后的差异。",
+      },
+      "zh-TW": {
+        name: "會議成本計算機",
+        description:
+          "依出席人數、每人每小時平均成本和會議長度估算開會成本與總工時。查看例會累計占用多少時間，並比較縮短會議前後的差異。",
+      },
+    },
+  },
+  {
     slug: "meeting-time-planner",
     category: "time",
     icon: "clock3",

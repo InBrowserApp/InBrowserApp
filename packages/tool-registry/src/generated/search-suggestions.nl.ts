@@ -3748,6 +3748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "media-info-viewer",
   },
   {
+    category: "finance",
+    name: "Vergaderkosten berekenen",
+    slug: "meeting-cost-calculator",
+  },
+  {
     category: "time",
     name: "Vergadertijd plannen tussen tijdzones",
     slug: "meeting-time-planner",

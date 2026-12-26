@@ -3748,6 +3748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "media-info-viewer",
   },
   {
+    category: "finance",
+    name: "Kalkulator kosztów spotkań",
+    slug: "meeting-cost-calculator",
+  },
+  {
     category: "time",
     name: "Planowanie spotkań w różnych strefach czasowych",
     slug: "meeting-time-planner",

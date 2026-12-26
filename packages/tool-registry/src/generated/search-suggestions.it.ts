@@ -3748,6 +3748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "media-info-viewer",
   },
   {
+    category: "finance",
+    name: "Calcolatore del costo delle riunioni",
+    slug: "meeting-cost-calculator",
+  },
+  {
     category: "time",
     name: "Pianificatore di riunioni tra fusi orari",
     slug: "meeting-time-planner",
