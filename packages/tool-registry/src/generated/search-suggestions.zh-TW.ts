@@ -1944,6 +1944,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "照片 EXIF 匯出為 CSV",
+    slug: "exif-to-csv-converter",
+  },
+  {
+    category: "image",
     name: "EXIF 檢視器",
     slug: "exif-viewer",
   },

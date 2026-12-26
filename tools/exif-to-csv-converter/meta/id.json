@@ -1,0 +1,4 @@
+{
+  "name": "Konverter EXIF ke CSV",
+  "description": "Ekspor tanggal pemotretan, pengaturan kamera, dan koordinat GPS opsional dari beberapa foto ke CSV untuk Excel. Foto tetap di browser."
+}

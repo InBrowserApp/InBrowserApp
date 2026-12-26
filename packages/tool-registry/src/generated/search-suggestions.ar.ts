@@ -1944,6 +1944,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "محول EXIF إلى CSV",
+    slug: "exif-to-csv-converter",
+  },
+  {
+    category: "image",
     name: "عارض EXIF",
     slug: "exif-viewer",
   },

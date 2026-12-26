@@ -395,6 +395,7 @@
     "@tool/excel-hyperlink-extractor": "workspace:*",
     "@tool/excel-to-ofx-converter": "workspace:*",
     "@tool/excel-workbook-splitter": "workspace:*",
+    "@tool/exif-to-csv-converter": "workspace:*",
     "@tool/exif-viewer": "workspace:*",
     "@tool/expense-ratio-calculator": "workspace:*",
     "@tool/exposure-triangle-practice": "workspace:*",

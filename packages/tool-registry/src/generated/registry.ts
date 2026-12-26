@@ -52114,6 +52114,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "exif-to-csv-converter",
+    category: "image",
+    secondaryCategories: ["spreadsheet"],
+    icon: "camera",
+    tags: [
+      "EXIF to CSV",
+      "photo metadata",
+      "EXIF export",
+      "batch EXIF extractor",
+      "camera settings",
+      "photo inventory",
+      "GPS coordinates",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "محول EXIF إلى CSV",
+        description:
+          "صدّر تاريخ التصوير وإعدادات الكاميرا وإحداثيات GPS الاختيارية من صور متعددة إلى ملف CSV لبرنامج Excel. تبقى صورك في المتصفح.",
+      },
+      de: {
+        name: "EXIF in CSV umwandeln",
+        description:
+          "Exportiere Aufnahmedaten, Kameraeinstellungen und optional GPS-Koordinaten mehrerer Fotos als CSV für Excel. Deine Fotos bleiben im Browser.",
+      },
+      en: {
+        name: "EXIF to CSV Converter",
+        description:
+          "Export capture dates, camera settings and optional GPS coordinates from multiple photos to a CSV file for Excel. Your photos stay in your browser.",
+      },
+      es: {
+        name: "Convertidor de EXIF a CSV",
+        description:
+          "Exporta fechas de captura, ajustes de cámara y coordenadas GPS opcionales de varias fotos a un CSV para Excel. Tus fotos permanecen en el navegador.",
+      },
+      fr: {
+        name: "Convertisseur EXIF en CSV",
+        description:
+          "Exportez les dates de prise de vue, réglages de l’appareil et coordonnées GPS facultatives de plusieurs photos en CSV pour Excel. Vos photos restent dans le navigateur.",
+      },
+      he: {
+        name: "ממיר EXIF ל-CSV",
+        description:
+          "ייצאו תאריכי צילום, הגדרות מצלמה וקואורדינטות GPS לבחירה מתמונות רבות לקובץ CSV עבור Excel. התמונות נשארות בדפדפן.",
+      },
+      hi: {
+        name: "EXIF से CSV कनवर्टर",
+        description:
+          "कई फ़ोटो की तारीख, कैमरा सेटिंग और वैकल्पिक GPS निर्देशांक Excel के लिए CSV में निर्यात करें। फ़ोटो ब्राउज़र में रहती हैं।",
+      },
+      id: {
+        name: "Konverter EXIF ke CSV",
+        description:
+          "Ekspor tanggal pemotretan, pengaturan kamera, dan koordinat GPS opsional dari beberapa foto ke CSV untuk Excel. Foto tetap di browser.",
+      },
+      it: {
+        name: "Convertitore da EXIF a CSV",
+        description:
+          "Esporta date di scatto, impostazioni della fotocamera e coordinate GPS facoltative di più foto in un CSV per Excel. Le foto restano nel browser.",
+      },
+      ja: {
+        name: "EXIFからCSVへの変換",
+        description:
+          "複数の写真の撮影日時、カメラ設定、必要に応じてGPS座標をExcel用CSVに出力します。写真はブラウザ内に残ります。",
+      },
+      ko: {
+        name: "EXIF를 CSV로 변환",
+        description:
+          "여러 사진의 촬영 날짜, 카메라 설정과 선택한 GPS 좌표를 Excel용 CSV로 내보냅니다. 사진은 브라우저에 남습니다.",
+      },
+      ms: {
+        name: "Penukar EXIF kepada CSV",
+        description:
+          "Eksport tarikh rakaman, tetapan kamera dan koordinat GPS pilihan daripada beberapa foto ke CSV untuk Excel. Foto kekal dalam pelayar.",
+      },
+      nl: {
+        name: "EXIF naar CSV omzetten",
+        description:
+          "Exporteer opnamedatums, camera-instellingen en optionele gps-coördinaten van meerdere foto’s naar CSV voor Excel. Je foto’s blijven in je browser.",
+      },
+      no: {
+        name: "EXIF til CSV",
+        description:
+          "Eksporter opptaksdatoer, kamerainnstillinger og valgfrie GPS-koordinater fra flere bilder til en CSV-fil for Excel. Bildene blir i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter EXIF na CSV",
+        description:
+          "Eksportuj daty zdjęć, ustawienia aparatu i opcjonalne współrzędne GPS wielu zdjęć do pliku CSV dla Excela. Zdjęcia pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de EXIF para CSV",
+        description:
+          "Exporte datas de captura, configurações da câmera e coordenadas GPS opcionais de várias fotos para um CSV do Excel. Suas fotos permanecem no navegador.",
+      },
+      ru: {
+        name: "Конвертер EXIF в CSV",
+        description:
+          "Экспортируйте даты съёмки, настройки камеры и при необходимости координаты GPS нескольких фотографий в CSV для Excel. Фотографии остаются в браузере.",
+      },
+      sv: {
+        name: "EXIF till CSV",
+        description:
+          "Exportera fotograferingsdatum, kamerainställningar och valfria GPS-koordinater från flera foton till en CSV-fil för Excel. Fotona stannar i webbläsaren.",
+      },
+      th: {
+        name: "แปลง EXIF เป็น CSV",
+        description:
+          "ส่งออกวันที่ถ่าย การตั้งค่ากล้อง และพิกัด GPS ที่เลือกจากภาพหลายภาพเป็น CSV สำหรับ Excel ภาพยังคงอยู่ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "EXIF - CSV Dönüştürücü",
+        description:
+          "Birden fazla fotoğrafın çekim tarihlerini, kamera ayarlarını ve isteğe bağlı GPS koordinatlarını Excel için CSV dosyasına aktarın. Fotoğraflarınız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Chuyển EXIF sang CSV",
+        description:
+          "Xuất ngày chụp, cài đặt máy ảnh và tọa độ GPS tùy chọn từ nhiều ảnh sang CSV cho Excel. Ảnh vẫn nằm trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "照片 EXIF 导出为 CSV",
+        description:
+          "将多张照片的拍摄日期、相机设置和可选 GPS 坐标导出为适用于 Excel 的 CSV。照片保留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "照片 EXIF 匯出為 CSV",
+        description:
+          "將多張照片的拍攝日期、相機設定和選用的 GPS 座標匯出為適用於 Excel 的 CSV。照片保留在瀏覽器中。",
+      },
+    },
+    relatedGroups: ["image-metadata"],
+    relatedTools: [
+      "exif-viewer",
+      "photo-gps-map",
+      "image-metadata-cleaner",
+      "csv-editor",
+    ],
+  },
+  {
     slug: "exif-viewer",
     category: "image",
     secondaryCategories: ["geo"],
@@ -226798,6 +226938,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "spreadsheet-data-export",
       "csv-splitter",
       "xls-to-xlsx-converter",
+    ],
+  },
+  "exif-to-csv-converter": {
+    slug: "exif-to-csv-converter",
+    category: "image",
+    secondaryCategories: ["spreadsheet"],
+    icon: "camera",
+    tags: [
+      "EXIF to CSV",
+      "photo metadata",
+      "EXIF export",
+      "batch EXIF extractor",
+      "camera settings",
+      "photo inventory",
+      "GPS coordinates",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "محول EXIF إلى CSV",
+        description:
+          "صدّر تاريخ التصوير وإعدادات الكاميرا وإحداثيات GPS الاختيارية من صور متعددة إلى ملف CSV لبرنامج Excel. تبقى صورك في المتصفح.",
+      },
+      de: {
+        name: "EXIF in CSV umwandeln",
+        description:
+          "Exportiere Aufnahmedaten, Kameraeinstellungen und optional GPS-Koordinaten mehrerer Fotos als CSV für Excel. Deine Fotos bleiben im Browser.",
+      },
+      en: {
+        name: "EXIF to CSV Converter",
+        description:
+          "Export capture dates, camera settings and optional GPS coordinates from multiple photos to a CSV file for Excel. Your photos stay in your browser.",
+      },
+      es: {
+        name: "Convertidor de EXIF a CSV",
+        description:
+          "Exporta fechas de captura, ajustes de cámara y coordenadas GPS opcionales de varias fotos a un CSV para Excel. Tus fotos permanecen en el navegador.",
+      },
+      fr: {
+        name: "Convertisseur EXIF en CSV",
+        description:
+          "Exportez les dates de prise de vue, réglages de l’appareil et coordonnées GPS facultatives de plusieurs photos en CSV pour Excel. Vos photos restent dans le navigateur.",
+      },
+      he: {
+        name: "ממיר EXIF ל-CSV",
+        description:
+          "ייצאו תאריכי צילום, הגדרות מצלמה וקואורדינטות GPS לבחירה מתמונות רבות לקובץ CSV עבור Excel. התמונות נשארות בדפדפן.",
+      },
+      hi: {
+        name: "EXIF से CSV कनवर्टर",
+        description:
+          "कई फ़ोटो की तारीख, कैमरा सेटिंग और वैकल्पिक GPS निर्देशांक Excel के लिए CSV में निर्यात करें। फ़ोटो ब्राउज़र में रहती हैं।",
+      },
+      id: {
+        name: "Konverter EXIF ke CSV",
+        description:
+          "Ekspor tanggal pemotretan, pengaturan kamera, dan koordinat GPS opsional dari beberapa foto ke CSV untuk Excel. Foto tetap di browser.",
+      },
+      it: {
+        name: "Convertitore da EXIF a CSV",
+        description:
+          "Esporta date di scatto, impostazioni della fotocamera e coordinate GPS facoltative di più foto in un CSV per Excel. Le foto restano nel browser.",
+      },
+      ja: {
+        name: "EXIFからCSVへの変換",
+        description:
+          "複数の写真の撮影日時、カメラ設定、必要に応じてGPS座標をExcel用CSVに出力します。写真はブラウザ内に残ります。",
+      },
+      ko: {
+        name: "EXIF를 CSV로 변환",
+        description:
+          "여러 사진의 촬영 날짜, 카메라 설정과 선택한 GPS 좌표를 Excel용 CSV로 내보냅니다. 사진은 브라우저에 남습니다.",
+      },
+      ms: {
+        name: "Penukar EXIF kepada CSV",
+        description:
+          "Eksport tarikh rakaman, tetapan kamera dan koordinat GPS pilihan daripada beberapa foto ke CSV untuk Excel. Foto kekal dalam pelayar.",
+      },
+      nl: {
+        name: "EXIF naar CSV omzetten",
+        description:
+          "Exporteer opnamedatums, camera-instellingen en optionele gps-coördinaten van meerdere foto’s naar CSV voor Excel. Je foto’s blijven in je browser.",
+      },
+      no: {
+        name: "EXIF til CSV",
+        description:
+          "Eksporter opptaksdatoer, kamerainnstillinger og valgfrie GPS-koordinater fra flere bilder til en CSV-fil for Excel. Bildene blir i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter EXIF na CSV",
+        description:
+          "Eksportuj daty zdjęć, ustawienia aparatu i opcjonalne współrzędne GPS wielu zdjęć do pliku CSV dla Excela. Zdjęcia pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de EXIF para CSV",
+        description:
+          "Exporte datas de captura, configurações da câmera e coordenadas GPS opcionais de várias fotos para um CSV do Excel. Suas fotos permanecem no navegador.",
+      },
+      ru: {
+        name: "Конвертер EXIF в CSV",
+        description:
+          "Экспортируйте даты съёмки, настройки камеры и при необходимости координаты GPS нескольких фотографий в CSV для Excel. Фотографии остаются в браузере.",
+      },
+      sv: {
+        name: "EXIF till CSV",
+        description:
+          "Exportera fotograferingsdatum, kamerainställningar och valfria GPS-koordinater från flera foton till en CSV-fil för Excel. Fotona stannar i webbläsaren.",
+      },
+      th: {
+        name: "แปลง EXIF เป็น CSV",
+        description:
+          "ส่งออกวันที่ถ่าย การตั้งค่ากล้อง และพิกัด GPS ที่เลือกจากภาพหลายภาพเป็น CSV สำหรับ Excel ภาพยังคงอยู่ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "EXIF - CSV Dönüştürücü",
+        description:
+          "Birden fazla fotoğrafın çekim tarihlerini, kamera ayarlarını ve isteğe bağlı GPS koordinatlarını Excel için CSV dosyasına aktarın. Fotoğraflarınız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Chuyển EXIF sang CSV",
+        description:
+          "Xuất ngày chụp, cài đặt máy ảnh và tọa độ GPS tùy chọn từ nhiều ảnh sang CSV cho Excel. Ảnh vẫn nằm trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "照片 EXIF 导出为 CSV",
+        description:
+          "将多张照片的拍摄日期、相机设置和可选 GPS 坐标导出为适用于 Excel 的 CSV。照片保留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "照片 EXIF 匯出為 CSV",
+        description:
+          "將多張照片的拍攝日期、相機設定和選用的 GPS 座標匯出為適用於 Excel 的 CSV。照片保留在瀏覽器中。",
+      },
+    },
+    relatedGroups: ["image-metadata"],
+    relatedTools: [
+      "exif-viewer",
+      "photo-gps-map",
+      "image-metadata-cleaner",
+      "csv-editor",
     ],
   },
   "exif-viewer": {

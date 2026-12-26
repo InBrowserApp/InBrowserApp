@@ -1,0 +1,4 @@
+{
+  "name": "EXIF to CSV Converter",
+  "description": "Export capture dates, camera settings and optional GPS coordinates from multiple photos to a CSV file for Excel. Your photos stay in your browser."
+}

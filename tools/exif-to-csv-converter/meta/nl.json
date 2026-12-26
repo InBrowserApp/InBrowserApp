@@ -1,0 +1,4 @@
+{
+  "name": "EXIF naar CSV omzetten",
+  "description": "Exporteer opnamedatums, camera-instellingen en optionele gps-coördinaten van meerdere foto’s naar CSV voor Excel. Je foto’s blijven in je browser."
+}
