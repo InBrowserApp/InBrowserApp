@@ -6063,6 +6063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tournament-bracket-scheduler",
   },
   {
+    category: "science",
+    name: "Calcolatore del rapporto di spire",
+    slug: "transformer-turns-ratio-calculator",
+  },
+  {
     category: "image",
     name: "Ritaglia bordi trasparenti",
     slug: "transparent-image-trimmer",

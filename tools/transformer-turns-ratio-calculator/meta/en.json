@@ -1,0 +1,4 @@
+{
+  "name": "Transformer Turns Ratio Calculator",
+  "description": "Find the primary-to-secondary turns ratio from AC voltages or winding turns. Calculate secondary voltage or turns and check the voltage after rounding to whole turns."
+}

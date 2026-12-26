@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del rapporto di spire",
+  "description": "Calcola il rapporto di spire primario-secondario da tensioni CA o spire. Calcola tensione o spire secondarie e verifica la tensione dopo l’arrotondamento a spire intere."
+}

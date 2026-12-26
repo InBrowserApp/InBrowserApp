@@ -6063,6 +6063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tournament-bracket-scheduler",
   },
   {
+    category: "science",
+    name: "Kalkulator przekładni transformatora",
+    slug: "transformer-turns-ratio-calculator",
+  },
+  {
     category: "image",
     name: "Przycinanie przezroczystych krawędzi",
     slug: "transparent-image-trimmer",

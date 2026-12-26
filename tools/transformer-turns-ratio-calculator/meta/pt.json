@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de relação de espiras",
+  "description": "Calcule a relação de espiras do primário para o secundário a partir de tensões CA ou espiras. Calcule a tensão ou as espiras secundárias e confira a tensão após arredondar para espiras inteiras."
+}

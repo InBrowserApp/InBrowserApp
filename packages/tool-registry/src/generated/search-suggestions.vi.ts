@@ -6063,6 +6063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tournament-bracket-scheduler",
   },
   {
+    category: "science",
+    name: "Công cụ tính tỷ số vòng dây máy biến áp",
+    slug: "transformer-turns-ratio-calculator",
+  },
+  {
     category: "image",
     name: "Cắt viền trong suốt",
     slug: "transparent-image-trimmer",

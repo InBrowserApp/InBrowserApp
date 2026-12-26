@@ -6063,6 +6063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tournament-bracket-scheduler",
   },
   {
+    category: "science",
+    name: "حاسبة نسبة لفات المحول",
+    slug: "transformer-turns-ratio-calculator",
+  },
+  {
     category: "image",
     name: "قصّ الحواف الشفافة",
     slug: "transparent-image-trimmer",

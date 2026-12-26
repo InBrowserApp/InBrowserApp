@@ -6063,6 +6063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tournament-bracket-scheduler",
   },
   {
+    category: "science",
+    name: "Kalkulator Rasio Lilitan Transformator",
+    slug: "transformer-turns-ratio-calculator",
+  },
+  {
     category: "image",
     name: "Pangkas Tepi Transparan",
     slug: "transparent-image-trimmer",

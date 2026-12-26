@@ -6063,6 +6063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tournament-bracket-scheduler",
   },
   {
+    category: "science",
+    name: "Calculadora de relación de espiras",
+    slug: "transformer-turns-ratio-calculator",
+  },
+  {
     category: "image",
     name: "Recortar bordes transparentes",
     slug: "transparent-image-trimmer",

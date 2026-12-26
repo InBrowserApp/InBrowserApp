@@ -1,0 +1,4 @@
+{
+  "name": "Trafo-Rechner für Windungen und Spannung",
+  "description": "Berechne das Übersetzungsverhältnis eines Transformators aus Wechselspannungen oder Windungszahlen. Prüfe die Sekundärspannung nach dem Runden auf ganze Windungen."
+}

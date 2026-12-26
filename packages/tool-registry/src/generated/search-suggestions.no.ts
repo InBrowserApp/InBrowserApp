@@ -6063,6 +6063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tournament-bracket-scheduler",
   },
   {
+    category: "science",
+    name: "Transformator – vindinger og spenning",
+    slug: "transformer-turns-ratio-calculator",
+  },
+  {
     category: "image",
     name: "Beskjær gjennomsiktige kanter",
     slug: "transparent-image-trimmer",

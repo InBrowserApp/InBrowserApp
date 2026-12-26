@@ -111506,6 +111506,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "transformer-turns-ratio-calculator",
+    language: "ar",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "de",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "en",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "es",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "fr",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "he",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "hi",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "id",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "it",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "ja",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "ko",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "ms",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "nl",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "no",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "pl",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "pt",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "ru",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "sv",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "th",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "tr",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "vi",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "transparent-image-trimmer",
     language: "ar",
   },
