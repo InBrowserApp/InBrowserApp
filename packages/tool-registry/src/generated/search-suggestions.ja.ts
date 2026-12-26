@@ -2518,6 +2518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gif-to-apng-converter",
   },
   {
+    category: "math",
+    name: "ジニ係数計算ツール",
+    slug: "gini-coefficient-calculator",
+  },
+  {
     category: "developer",
     name: "Git パッチビューアー",
     slug: "git-patch-viewer",

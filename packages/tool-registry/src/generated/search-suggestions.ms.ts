@@ -2518,6 +2518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gif-to-apng-converter",
   },
   {
+    category: "math",
+    name: "Kalkulator Pekali Gini",
+    slug: "gini-coefficient-calculator",
+  },
+  {
     category: "developer",
     name: "Pemapar Patch Git",
     slug: "git-patch-viewer",

@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna Ginikoefficienten",
+  "description": "Beräkna Ginikoefficienten och Giniindex från enskilda värden eller en frekvenstabell. Visa Lorenzkurvan, jämför andelar per decilgrupp och exportera diagrammet eller data."
+}

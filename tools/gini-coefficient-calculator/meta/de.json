@@ -1,0 +1,4 @@
+{
+  "name": "Gini-Koeffizient berechnen",
+  "description": "Berechne Gini-Koeffizient und Gini-Index aus Einzelwerten oder einer Häufigkeitstabelle. Vergleiche die Anteile der Dezilgruppen und exportiere die Lorenzkurve oder ihre Daten."
+}

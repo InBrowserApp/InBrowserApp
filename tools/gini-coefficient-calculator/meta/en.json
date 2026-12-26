@@ -1,0 +1,4 @@
+{
+  "name": "Gini Coefficient Calculator",
+  "description": "Calculate the Gini coefficient and Gini index from values or a frequency table. Plot the Lorenz curve, compare decile shares and export the chart or data."
+}

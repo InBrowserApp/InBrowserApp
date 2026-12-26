@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora do coeficiente de Gini",
+  "description": "Calcule o coeficiente e o índice de Gini com valores individuais ou uma tabela de frequências. Trace a curva de Lorenz, compare as parcelas por decil e exporte o gráfico ou os dados."
+}

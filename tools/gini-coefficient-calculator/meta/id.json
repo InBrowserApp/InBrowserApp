@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Koefisien Gini",
+  "description": "Hitung rasio Gini dan indeks Gini dari daftar nilai atau tabel frekuensi. Buat kurva Lorenz, bandingkan pangsa tiap desil, lalu unduh grafik atau datanya."
+}
