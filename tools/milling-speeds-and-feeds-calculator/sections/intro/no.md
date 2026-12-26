@@ -10,9 +10,9 @@ Mating per tann (ofte kalt sponlast i verktøytabeller) er avstanden fresen beve
 
 ### Hva om maskinen ikke når målverdien?
 
-En fres på 10 mm med skjærehastighet 120 m/min gir omtrent 3819.72 o/min. Avrundet ned til 3819 o/min, med fire tenner og 0.05 mm per tann, blir resultatet `3819 × 4 × 0.05 = 763.8 mm/min`.
+En fres på 10 mm med skjærehastighet 120 m/min gir omtrent 3819,72 o/min. Avrundet ned til 3819 o/min, med fire tenner og 0,05 mm per tann, blir resultatet `3819 × 4 × 0,05 = 763,8 mm/min`.
 
-Hvis matingen er begrenset til 600 mm/min, må spindelen gå ned til `600 / (4 × 0.05) = 3000 RPM` for å beholde samme mating per tann. Faktisk skjærehastighet faller til omtrent 94.25 m/min. Hvis spindelens maksimale turtall er lavere, gjelder denne grensen først.
+Hvis matingen er begrenset til 600 mm/min, må spindelen gå ned til `600 / (4 × 0,05) = 3000 RPM` for å beholde samme mating per tann. Faktisk skjærehastighet faller til omtrent 94,25 m/min. Hvis spindelens maksimale turtall er lavere, gjelder denne grensen først.
 
 Kontroller at beregnet turtall er over spindelens minimum og at den lavere skjærehastigheten passer til verktøy og emne. Radial inngrepsbredde, sponfortynning, verktøyutstikk og maskinstivhet påvirker passende mating per tann. Kalkulatoren kompenserer ikke for disse faktorene.
 

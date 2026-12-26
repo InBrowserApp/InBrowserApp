@@ -10,9 +10,9 @@ Diş başına ilerleme (takım tablolarında sıklıkla talaş yükü olarak adl
 
 ### Tezgâh hedefe ulaşamıyorsa ne olur?
 
-120 m/dak kesme hızında 10 mm çaplı bir kesici yaklaşık 3819.72 dev/dak verir. Dört diş ve diş başına 0.05 mm ile devir 3819'a aşağı yuvarlandığında `3819 × 4 × 0.05 = 763.8 mm/min` elde edilir.
+120 m/dak kesme hızında 10 mm çaplı bir kesici yaklaşık 3819,72 dev/dak verir. Dört diş ve diş başına 0,05 mm ile devir 3819'a aşağı yuvarlandığında `3819 × 4 × 0,05 = 763,8 mm/min` elde edilir.
 
-İlerleme 600 mm/dak ile sınırlanırsa aynı diş başına ilerlemeyi korumak için iş mili `600 / (4 × 0.05) = 3000 RPM` değerine yavaşlamalıdır. Gerçek kesme hızı yaklaşık 94.25 m/dak değerine düşer. İş milinin maksimum devri daha düşükse bu sınır önceliklidir.
+İlerleme 600 mm/dak ile sınırlanırsa aynı diş başına ilerlemeyi korumak için iş mili `600 / (4 × 0,05) = 3000 RPM` değerine yavaşlamalıdır. Gerçek kesme hızı yaklaşık 94,25 m/dak değerine düşer. İş milinin maksimum devri daha düşükse bu sınır önceliklidir.
 
 Bulunan devrin iş milinin minimum değerinden yüksek ve düşük kesme hızının takım ile iş parçasına uygun olduğunu kontrol edin. Radyal kavrama, talaş incelmesi, takım çıkıntısı ve tezgâh rijitliği uygun diş başına ilerlemeyi etkiler. Hesaplayıcı bu etkenleri telafi etmez.
 

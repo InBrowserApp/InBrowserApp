@@ -1,6 +1,9 @@
 import Decimal from "decimal.js"
 import { parseDecimalText } from "@workspace/localized-number"
 
+const NumberValue = Decimal.clone({ precision: 40 })
+const pi = NumberValue.acos(-1)
+
 export type Unit = "metric" | "inch"
 const defaults = {
   diameter: "10",
@@ -20,13 +23,18 @@ export function format(value: Decimal, lang: string, digits = 10) {
   return value.toSignificantDigits(digits).toFixed().replace(".", separator)
 }
 
+// A displayed or copied feed must not round up past a machine limit.
+export function formatFeed(feed: Decimal, lang: string) {
+  return format(feed.toSignificantDigits(10, Decimal.ROUND_DOWN), lang)
+}
+
 export function example(lang: string): Inputs {
   const metric = (text: string) => ({ text, unit: "metric" as const })
   return {
     diameter: metric(defaults.diameter),
     teeth: metric(defaults.teeth),
     speed: metric(defaults.speed),
-    chip: metric(format(new Decimal(defaults.chip), lang)),
+    chip: metric(format(new NumberValue(defaults.chip), lang)),
     maxRpm: metric(""),
     maxFeed: metric(""),
   }
@@ -42,6 +50,10 @@ const inchFactor = {
   maxRpm: 1,
   maxFeed: 25.4,
 }
+export function integerField(field: Field) {
+  return field === "teeth" || field === "maxRpm"
+}
+
 export function calculate(inputs: Inputs, unit: Unit, lang: string) {
   const errors: Partial<Record<Field, "positive" | "integer">> = {}
   const display = { ...defaults }
@@ -49,16 +61,16 @@ export function calculate(inputs: Inputs, unit: Unit, lang: string) {
     const { text, unit: source } = inputs[field]
     display[field] = text
     if ((field === "maxFeed" || field === "maxRpm") && !text.trim())
-      return new Decimal(Infinity)
+      return new NumberValue(Infinity)
     const parsed = parseDecimalText(
-      text.trim().replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
+      text.replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
       lang,
       { allowGrouping: false }
     )
-    const value = new Decimal(
+    const value = new NumberValue(
       parsed.kind === "valid" && !/e/i.test(parsed.value) ? parsed.value : NaN
     )
-    const integer = field === "teeth" || field === "maxRpm"
+    const integer = integerField(field)
     if (!value.gt(0) || (integer && !value.isInteger())) {
       errors[field] = integer ? "integer" : "positive"
       return value
@@ -80,21 +92,21 @@ export function calculate(inputs: Inputs, unit: Unit, lang: string) {
     maxRpm = read("maxRpm"),
     maxFeed = read("maxFeed")
   if (Object.keys(errors).length) return { errors, display }
-  const circumference = diameter.times(Math.PI)
-  const unlimited = speed.times(1000).div(circumference).floor()
+  const circumference = diameter.times(pi)
+  const unlimited = speed.times(1000).divToInt(circumference)
   const travel = chip.times(teeth)
-  const feedLimit = maxFeed.div(travel).floor()
-  const rpm = Decimal.min(unlimited, maxRpm, feedLimit)
+  const feedLimit = maxFeed.divToInt(travel)
+  const rpm = NumberValue.min(unlimited, maxRpm, feedLimit)
   if (rpm.lt(1)) return { errors, display, low: true }
-  const perRev = unit === "inch" ? travel.div(25.4) : travel
+  const lengthUnit = unit === "inch" ? 25.4 : 1
   const actual = circumference.times(rpm).div(unit === "inch" ? 304.8 : 1000)
   return {
     errors,
     display,
     result: {
       rpm,
-      feed: perRev.times(rpm),
-      perRev,
+      feed: travel.times(rpm).div(lengthUnit),
+      perRev: travel.div(lengthUnit),
       actual,
       unlimited,
       rpmCap: rpm.lt(unlimited) && rpm.eq(maxRpm),

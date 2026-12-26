@@ -10,9 +10,9 @@ Pemakanan per gigi (sering disebut chip load pada tabel pahat) adalah jarak maju
 
 ### Bagaimana jika mesin tidak mencapai target?
 
-Pahat berdiameter 10 mm pada 120 m/min menghasilkan sekitar 3819.72 RPM. Dibulatkan ke bawah menjadi 3819 RPM, dengan empat gigi dan 0.05 mm per gigi menghasilkan `3819 × 4 × 0.05 = 763.8 mm/min`.
+Pahat berdiameter 10 mm pada 120 m/min menghasilkan sekitar 3819,72 RPM. Dibulatkan ke bawah menjadi 3819 RPM, dengan empat gigi dan 0,05 mm per gigi menghasilkan `3819 × 4 × 0,05 = 763,8 mm/min`.
 
-Jika pemakanan dibatasi hingga 600 mm/min, spindel harus diperlambat menjadi `600 / (4 × 0.05) = 3000 RPM` agar pemakanan per gigi tetap sama. Kecepatan potong aktual turun menjadi sekitar 94.25 m/min. Jika putaran maksimum spindel lebih rendah, batas tersebut diutamakan.
+Jika pemakanan dibatasi hingga 600 mm/min, spindel harus diperlambat menjadi `600 / (4 × 0,05) = 3000 RPM` agar pemakanan per gigi tetap sama. Kecepatan potong aktual turun menjadi sekitar 94,25 m/min. Jika putaran maksimum spindel lebih rendah, batas tersebut diutamakan.
 
 Pastikan putaran hasil perhitungan lebih tinggi dari putaran minimum spindel dan kecepatan potong yang lebih rendah sesuai untuk pahat dan benda kerja. Keterlibatan radial, penipisan geram, panjang tonjolan pahat dan kekakuan mesin memengaruhi pemakanan per gigi yang sesuai. Kalkulator ini tidak mengompensasi faktor tersebut.
 

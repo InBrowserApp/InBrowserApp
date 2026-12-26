@@ -10,9 +10,9 @@ Posuw na ząb (często nazywany obciążeniem ostrza, chip load, w tabelach narz
 
 ### Co, jeśli maszyna nie osiąga wymaganej wartości?
 
-Frez o średnicy 10 mm przy prędkości skrawania 120 m/min daje około 3819.72 obr./min. Po zaokrągleniu w dół do 3819 obr./min, przy czterech ostrzach i posuwie 0.05 mm na ząb, otrzymujemy `3819 × 4 × 0.05 = 763.8 mm/min`.
+Frez o średnicy 10 mm przy prędkości skrawania 120 m/min daje około 3819,72 obr./min. Po zaokrągleniu w dół do 3819 obr./min, przy czterech ostrzach i posuwie 0,05 mm na ząb, otrzymujemy `3819 × 4 × 0,05 = 763,8 mm/min`.
 
-Jeśli posuw jest ograniczony do 600 mm/min, wrzeciono musi zwolnić do `600 / (4 × 0.05) = 3000 RPM`, aby zachować ten sam posuw na ząb. Rzeczywista prędkość skrawania spada do około 94.25 m/min. Jeśli maksymalne obroty wrzeciona są jeszcze niższe, to ograniczenie ma pierwszeństwo.
+Jeśli posuw jest ograniczony do 600 mm/min, wrzeciono musi zwolnić do `600 / (4 × 0,05) = 3000 RPM`, aby zachować ten sam posuw na ząb. Rzeczywista prędkość skrawania spada do około 94,25 m/min. Jeśli maksymalne obroty wrzeciona są jeszcze niższe, to ograniczenie ma pierwszeństwo.
 
 Sprawdź, czy wynikowe obroty przekraczają minimum wrzeciona oraz czy niższa prędkość skrawania jest odpowiednia dla narzędzia i materiału. Szerokość skrawania, ścienianie wióra, wysięg narzędzia i sztywność maszyny wpływają na właściwy posuw na ząb. Kalkulator nie kompensuje tych czynników.
 

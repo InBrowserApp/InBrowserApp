@@ -7,6 +7,8 @@ import {
   calculate,
   example,
   format,
+  formatFeed,
+  integerField,
   type Field,
   type Unit,
 } from "./core/milling"
@@ -44,9 +46,7 @@ export default function MillingCalculator({
         <Input
           className="h-11 font-normal md:text-base"
           dir="ltr"
-          inputMode={
-            key === "teeth" || key === "maxRpm" ? "numeric" : "decimal"
-          }
+          inputMode={integerField(key) ? "numeric" : "decimal"}
           value={display[key]}
           onChange={(e) =>
             setInputs({ ...inputs, [key]: { text: e.target.value, unit } })
@@ -65,7 +65,7 @@ export default function MillingCalculator({
   const rows = result
     ? [
         [m.rpm, result.rpm.toFixed(), "RPM"],
-        [m.feed, format(result.feed, lang), feedUnit],
+        [m.feed, formatFeed(result.feed, lang), feedUnit],
         [m.actual, format(result.actual, lang, 6), speedUnit],
         [m.perRev, format(result.perRev, lang), length + "/rev"],
         ...(result.rpm.lt(result.unlimited)
@@ -73,6 +73,9 @@ export default function MillingCalculator({
           : []),
       ]
     : []
+  const settings = rows
+    .map(([label, value, suffix]) => label + "\t" + value + " " + suffix)
+    .join("\n")
   return (
     <fieldset
       disabled={!ready}
@@ -127,18 +130,11 @@ export default function MillingCalculator({
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="font-medium">{m.result}</h2>
           <ToolCopyButton
-            disabled={!result}
+            key={settings}
+            value={settings}
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}
-            value={() =>
-              rows
-                .map(
-                  ([label, value, suffix]) =>
-                    label + "\t" + value + " " + suffix
-                )
-                .join("\n")
-            }
           />
         </div>
         <div role="status" className="grid gap-3 text-sm">
