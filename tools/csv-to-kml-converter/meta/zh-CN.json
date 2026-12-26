@@ -1,0 +1,4 @@
+{
+  "name": "CSV 转 KML 转换器",
+  "description": "将 CSV 或粘贴的电子表格坐标转换为 Google Earth KML。创建带名称、描述和海拔的地标，并可用路径连接。"
+}

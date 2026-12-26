@@ -1,0 +1,4 @@
+{
+  "name": "CSV’den KML’ye Dönüştürücü",
+  "description": "CSV veya elektronik tablo koordinatlarını Google Earth KML’ye dönüştürün. Ad, açıklama ve yükseklikli yer işaretleri oluşturup isteğe bağlı yolla birleştirin."
+}

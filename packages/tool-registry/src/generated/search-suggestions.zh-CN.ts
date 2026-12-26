@@ -1383,6 +1383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "geo",
+    name: "CSV 转 KML 转换器",
+    slug: "csv-to-kml-converter",
+  },
+  {
     category: "spreadsheet",
     name: "CSV 转 OFX 转换器",
     slug: "csv-to-ofx-converter",

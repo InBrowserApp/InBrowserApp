@@ -36006,6 +36006,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "csv-to-kml-converter",
+    category: "geo",
+    secondaryCategories: ["spreadsheet"],
+    icon: "map",
+    tags: [
+      "CSV to KML",
+      "Google Earth",
+      "spreadsheet coordinates",
+      "latitude",
+      "longitude",
+      "placemarks",
+      "path",
+      "LineString",
+      "TSV",
+    ],
+    locales: {
+      ar: {
+        name: "محول CSV إلى KML",
+        description:
+          "حوّل إحداثيات CSV أو الجدول إلى KML لبرنامج Google Earth مع أسماء وأوصاف وارتفاع ومسار اختياري.",
+      },
+      de: {
+        name: "CSV in KML umwandeln",
+        description:
+          "Wandle CSV- oder Tabellenkoordinaten in Google-Earth-KML um. Erstelle Ortsmarkierungen mit Namen, Beschreibungen und Höhe und verbinde sie optional mit einem Pfad.",
+      },
+      en: {
+        name: "CSV to KML Converter",
+        description:
+          "Convert CSV or pasted spreadsheet coordinates to Google Earth KML. Create placemarks with names, descriptions and altitude, and optionally connect them with a path.",
+      },
+      es: {
+        name: "Convertir CSV a KML",
+        description:
+          "Convierte coordenadas CSV o de hojas de cálculo a KML de Google Earth. Crea marcas con nombres, descripciones y altitud y conéctalas opcionalmente.",
+      },
+      fr: {
+        name: "Convertir CSV en KML",
+        description:
+          "Convertissez des coordonnées CSV ou de tableur en KML Google Earth. Créez des repères avec noms, descriptions et altitude et reliez-les éventuellement.",
+      },
+      he: {
+        name: "ממיר CSV ל־KML",
+        description:
+          "המירו קואורדינטות CSV או גיליון ל־KML עבור Google Earth עם שמות, תיאורים, גובה ומסלול אופציונלי.",
+      },
+      hi: {
+        name: "CSV से KML कन्वर्टर",
+        description:
+          "CSV या स्प्रेडशीट निर्देशांक को नाम, विवरण, ऊँचाई और वैकल्पिक पथ सहित Google Earth KML में बदलें।",
+      },
+      id: {
+        name: "Konverter CSV ke KML",
+        description:
+          "Konversi koordinat CSV atau spreadsheet menjadi KML Google Earth dengan nama, deskripsi, ketinggian, dan jalur opsional.",
+      },
+      it: {
+        name: "Convertire CSV in KML",
+        description:
+          "Converti coordinate CSV o di fogli di calcolo in KML Google Earth. Crea segnaposto con nomi, descrizioni e altitudine e collegali facoltativamente.",
+      },
+      ja: {
+        name: "CSVからKMLへの変換",
+        description:
+          "CSVや表計算から貼り付けた座標をGoogle Earth KMLに変換。名前、説明、高度付きの目印を作成し、必要に応じてパスで結びます。",
+      },
+      ko: {
+        name: "CSV를 KML로 변환",
+        description:
+          "CSV 또는 붙여 넣은 스프레드시트 좌표를 Google Earth KML로 변환합니다. 이름, 설명과 고도가 있는 위치표시를 만들고 경로로 연결할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar CSV kepada KML",
+        description:
+          "Tukar koordinat CSV atau hamparan kepada KML Google Earth dengan nama, perihalan, ketinggian dan laluan pilihan.",
+      },
+      nl: {
+        name: "CSV naar KML converter",
+        description:
+          "Converteer CSV- of spreadsheetcoördinaten naar Google Earth KML. Maak plaatsmarkeringen met namen, beschrijvingen en hoogte en verbind ze eventueel met een pad.",
+      },
+      no: {
+        name: "CSV til KML",
+        description:
+          "Konverter CSV- eller regnearkkoordinater til Google Earth KML. Lag stedsmerker med navn, beskrivelser og høyde, og koble dem eventuelt med en bane.",
+      },
+      pl: {
+        name: "Konwerter CSV na KML",
+        description:
+          "Konwertuj współrzędne z CSV lub arkusza do KML Google Earth. Twórz znaczniki z nazwami, opisami i wysokością oraz opcjonalnie połącz je ścieżką.",
+      },
+      pt: {
+        name: "Converter CSV para KML",
+        description:
+          "Converta coordenadas CSV ou de planilha em KML do Google Earth. Crie marcadores com nomes, descrições e altitude e conecte-os opcionalmente.",
+      },
+      ru: {
+        name: "Конвертер CSV в KML",
+        description:
+          "Преобразуйте координаты из CSV или таблицы в KML для Google Earth. Создавайте метки с названиями, описаниями и высотой и при желании соединяйте их линией.",
+      },
+      sv: {
+        name: "CSV till KML",
+        description:
+          "Konvertera CSV- eller kalkylbladskoordinater till Google Earth KML. Skapa platsmarkeringar med namn, beskrivningar och höjd och koppla dem vid behov med en bana.",
+      },
+      th: {
+        name: "แปลง CSV เป็น KML",
+        description:
+          "แปลง CSV หรือพิกัดที่วางจากสเปรดชีตเป็น KML สำหรับ Google Earth สร้างหมุดพร้อมชื่อ คำอธิบายและความสูง และเลือกเชื่อมด้วยเส้นทาง",
+      },
+      tr: {
+        name: "CSV’den KML’ye Dönüştürücü",
+        description:
+          "CSV veya elektronik tablo koordinatlarını Google Earth KML’ye dönüştürün. Ad, açıklama ve yükseklikli yer işaretleri oluşturup isteğe bağlı yolla birleştirin.",
+      },
+      vi: {
+        name: "Chuyển CSV sang KML",
+        description:
+          "Chuyển CSV hoặc tọa độ dán từ bảng tính thành KML cho Google Earth. Tạo dấu địa điểm có tên, mô tả, độ cao và tùy chọn nối bằng đường đi.",
+      },
+      "zh-CN": {
+        name: "CSV 转 KML 转换器",
+        description:
+          "将 CSV 或粘贴的电子表格坐标转换为 Google Earth KML。创建带名称、描述和海拔的地标，并可用路径连接。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 KML 轉換器",
+        description:
+          "將 CSV 或貼上的試算表座標轉換為 Google Earth KML。建立含名稱、描述和海拔的地標，並可用路徑連接。",
+      },
+    },
+  },
+  {
     slug: "csv-to-ofx-converter",
     category: "spreadsheet",
     secondaryCategories: ["finance"],

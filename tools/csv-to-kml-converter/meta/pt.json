@@ -1,0 +1,4 @@
+{
+  "name": "Converter CSV para KML",
+  "description": "Converta coordenadas CSV ou de planilha em KML do Google Earth. Crie marcadores com nomes, descrições e altitude e conecte-os opcionalmente."
+}
