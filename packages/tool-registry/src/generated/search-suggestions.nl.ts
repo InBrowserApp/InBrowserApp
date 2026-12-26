@@ -684,7 +684,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
-    name: "Bowling score calculator",
+    name: "Bowlingscore berekenen",
     slug: "bowling-score-calculator",
   },
   {

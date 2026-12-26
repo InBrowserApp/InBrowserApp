@@ -17837,7 +17837,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Catat skor boling 10 pin bagi setiap balingan. Lihat bonus strike dan spare, jumlah terkumpul setiap frame dan skor akhir tertinggi yang mungkin.",
       },
       nl: {
-        name: "Bowling score calculator",
+        name: "Bowlingscore berekenen",
         description:
           "Bereken de score van een bowlingpartij met tien pins, worp voor worp. Bekijk strike- en sparebonussen, tussenstanden en de hoogst mogelijke eindscore.",
       },

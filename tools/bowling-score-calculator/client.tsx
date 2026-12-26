@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { RotateCcw, Undo2 } from "@workspace/ui/icons"
@@ -26,6 +26,18 @@ export default function BowlingScoreCalculator({
   }, [])
   const rolls = saved ?? []
   const { frames, next, total, maximum } = game(rolls)
+  const keyboardRoll = useRef<number | null>(null)
+  const focusTarget = useRef<HTMLButtonElement>(null)
+  useEffect(() => {
+    const pin = keyboardRoll.current
+    if (pin !== null && (!next || pin > next.pins)) focusTarget.current?.focus()
+    keyboardRoll.current = null
+  }, [next])
+  const labels: Record<string, string> = {
+    X: m.strike,
+    "/": m.spare,
+    "–": m.miss,
+  }
   const current = next
     ? m.current
         .replace("{frame}", String(next.frame))
@@ -93,12 +105,16 @@ export default function BowlingScoreCalculator({
               {i + 1}
             </div>
             <div className="flex h-6 items-center justify-center gap-1 text-sm font-medium sm:gap-2 sm:text-base">
-              {marks.join(" ")}
+              <span aria-hidden="true">{marks.join(" ")}</span>
+              <span className="sr-only">
+                {marks.map((mark) => labels[mark] ?? mark).join(", ")}
+              </span>
             </div>
             <div className="mx-1 min-h-8 border-t py-1 font-semibold">
               {pending ? (
-                <span aria-label={m.pending} title={m.pending}>
-                  …
+                <span title={m.pending}>
+                  <span aria-hidden="true">…</span>
+                  <span className="sr-only">{m.pending}</span>
                 </span>
               ) : (
                 total
@@ -114,19 +130,13 @@ export default function BowlingScoreCalculator({
           dir="ltr"
         >
           {Array.from({ length: 11 }, (_, n) => {
-            const mark =
-              n === next?.pins ? (next.fresh ? "X" : "/") : n === 10 ? "X" : ""
-            const label =
-              mark === "X"
-                ? m.strike
-                : mark === "/"
-                  ? m.spare
-                  : n === 0
-                    ? m.miss
-                    : undefined
+            const spare = n === next?.pins && !next.fresh
+            const mark = spare ? "/" : n === 10 ? "X" : ""
+            const label = n === 0 ? m.miss : labels[mark]
             return (
               <Button
                 key={n}
+                ref={n === next?.pins ? focusTarget : undefined}
                 type="button"
                 disabled={next && n > next.pins}
                 variant={n === next?.pins ? "default" : "outline"}
@@ -135,7 +145,10 @@ export default function BowlingScoreCalculator({
                   "h-12 touch-manipulation px-0 text-lg tabular-nums disabled:opacity-35" +
                   (n === 10 ? " col-span-2" : "")
                 }
-                onClick={() => update([...rolls, n])}
+                onClick={(event) => {
+                  if (event.detail === 0) keyboardRoll.current = n
+                  update([...rolls, n])
+                }}
               >
                 {n}
                 {mark && " " + mark}
@@ -159,6 +172,7 @@ export default function BowlingScoreCalculator({
           type="button"
           variant="outline"
           className="min-h-11"
+          ref={!next ? focusTarget : undefined}
           disabled={!rolls.length}
           onClick={() => update(rolls.slice(0, -1))}
         >

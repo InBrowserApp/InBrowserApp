@@ -11,8 +11,9 @@ function score(rolls: readonly number[]) {
     const second = rolls[start + 1] ?? 0
     const strike = first === 10
     const spare = !strike && first + second === 10
-    const last = frame === 10
-    const count = last ? (strike || spare ? 3 : 2) : strike ? 1 : 2
+    const bonus = strike || spare
+    const needed = bonus ? 3 : 2
+    const count = frame === 10 ? needed : strike ? 1 : 2
     const marks: string[] = []
     for (let i = 0; i < count; i++) {
       // Only the tenth frame can start a new rack within the frame.
@@ -27,7 +28,6 @@ function score(rolls: readonly number[]) {
         hit === pins ? (fresh ? "X" : "/") : hit === 0 ? "–" : String(hit)
       )
     }
-    const needed = strike || spare ? 3 : 2
     const settled = start + needed <= rolls.length
     if (settled) {
       total += first + second + (needed === 3 ? rolls[start + 2]! : 0)
@@ -35,7 +35,7 @@ function score(rolls: readonly number[]) {
     frames.push({
       marks,
       total: settled ? total : undefined,
-      pending: !settled && (strike || spare),
+      pending: !settled && bonus,
     })
     start += count
   }
