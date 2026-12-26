@@ -86,6 +86,11 @@ test("cancels, replaces files and recovers from read failures", () => {
   pick()
   act(() => TestWorker.latest.onerror())
   screen.getByText(m.failed)
+  for (const reason of ["locked", "limit"] as const) {
+    pick()
+    TestWorker.latest.respond(reason)
+    expect(screen.getByRole("alert").textContent).toBe(m[reason])
+  }
   pick()
   TestWorker.latest.respond([])
   screen.getByText(m.empty)
