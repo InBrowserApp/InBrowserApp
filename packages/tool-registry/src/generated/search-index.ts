@@ -119055,6 +119055,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "portfolio-rebalancing-calculator",
+    category: "finance",
+    icon: "chart-pie",
+    tags: [
+      "portfolio rebalancing calculator",
+      "asset allocation",
+      "portfolio weights",
+      "ETF",
+      "investments",
+      "target allocation",
+      "cash contribution",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة إعادة توازن المحفظة",
+        description:
+          "أدخل قيمة الاستثمارات والنسب المستهدفة لمعرفة ما تشتريه أو تبيعه. أضف أموالًا جديدة لمعرفة أثرها على التعديلات.",
+      },
+      de: {
+        name: "Rebalancing-Rechner für Portfolios",
+        description:
+          "Gib aktuelle Anlagen und Zielanteile ein. Sieh, wie viel du kaufen oder verkaufen musst und wie zusätzliches Geld die Anpassung verändert.",
+      },
+      en: {
+        name: "Portfolio Rebalancing Calculator",
+        description:
+          "Enter current holdings and target percentages to see how much to buy or sell. Add new cash to see how it changes each adjustment.",
+      },
+      es: {
+        name: "Calculadora de rebalanceo de cartera",
+        description:
+          "Introduce tus inversiones y porcentajes objetivo para calcular compras y ventas. Añade efectivo para ver cómo cambia el ajuste.",
+      },
+      fr: {
+        name: "Calculateur de rééquilibrage de portefeuille",
+        description:
+          "Saisissez vos placements et leurs pourcentages cibles pour voir les achats et ventes nécessaires. Ajoutez des fonds pour mesurer leur effet.",
+      },
+      he: {
+        name: "מחשבון איזון מחדש של תיק השקעות",
+        description:
+          "הזינו את שווי ההחזקות ואת אחוזי היעד כדי לראות כמה לקנות או למכור. הוסיפו כסף חדש כדי לבדוק את השפעתו.",
+      },
+      hi: {
+        name: "पोर्टफोलियो रीबैलेंसिंग कैलकुलेटर",
+        description:
+          "मौजूदा निवेश और लक्ष्य प्रतिशत डालकर देखें कि कितना खरीदना या बेचना है। नए पैसे का हर समायोजन पर असर देखें।",
+      },
+      id: {
+        name: "Kalkulator Penyeimbangan Ulang Portofolio",
+        description:
+          "Masukkan nilai investasi dan persentase target untuk menghitung pembelian atau penjualan serta dampak dana tambahan.",
+      },
+      it: {
+        name: "Calcolatore di ribilanciamento del portafoglio",
+        description:
+          "Inserisci investimenti e percentuali obiettivo per calcolare acquisti e vendite. Aggiungi liquidità per vedere come cambia il piano.",
+      },
+      ja: {
+        name: "ポートフォリオのリバランス計算機",
+        description:
+          "保有資産の現在価値と目標比率から売買額を計算し、追加資金による変化を確認します。",
+      },
+      ko: {
+        name: "포트폴리오 리밸런싱 계산기",
+        description:
+          "보유 자산의 현재 가치와 목표 비율로 매수 또는 매도 금액을 계산하고 추가 자금의 영향을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pengimbangan Semula Portfolio",
+        description:
+          "Masukkan nilai pegangan dan peratusan sasaran untuk melihat jumlah belian atau jualan serta kesan wang tambahan.",
+      },
+      nl: {
+        name: "Portefeuille herbalanceren",
+        description:
+          "Vul je beleggingen en doelpercentages in om aankopen en verkopen te berekenen. Voeg geld toe om het effect op de aanpassing te zien.",
+      },
+      no: {
+        name: "Rebalanser porteføljen",
+        description:
+          "Angi beholdninger og målprosenter for å se hvor mye du skal kjøpe eller selge. Legg til penger for å se hvordan planen endres.",
+      },
+      pl: {
+        name: "Kalkulator rebalancingu portfela",
+        description:
+          "Podaj wartość inwestycji i docelowe udziały, aby sprawdzić kwoty zakupu i sprzedaży. Dodaj nowe środki i sprawdź ich wpływ.",
+      },
+      pt: {
+        name: "Calculadora de rebalanceamento de carteira",
+        description:
+          "Informe seus investimentos e percentuais desejados para calcular compras e vendas. Adicione dinheiro para ver como o ajuste muda.",
+      },
+      ru: {
+        name: "Калькулятор ребалансировки портфеля",
+        description:
+          "Введите стоимость активов и целевые доли, чтобы узнать суммы покупки и продажи. Добавьте новые средства и оцените их влияние.",
+      },
+      sv: {
+        name: "Balansera om portföljen",
+        description:
+          "Ange innehav och målprocent för att se hur mycket du ska köpa eller sälja. Lägg till pengar för att se hur planen ändras.",
+      },
+      th: {
+        name: "เครื่องคำนวณปรับสมดุลพอร์ตลงทุน",
+        description:
+          "กรอกมูลค่าปัจจุบันและสัดส่วนเป้าหมายเพื่อดูจำนวนที่ต้องซื้อหรือขาย รวมถึงผลของเงินลงทุนเพิ่มเติม",
+      },
+      tr: {
+        name: "Portföy Yeniden Dengeleme Hesaplayıcı",
+        description:
+          "Mevcut yatırımları ve hedef yüzdeleri girerek ne kadar alıp satacağınızı görün. Yeni nakdin etkisini hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính tái cân bằng danh mục đầu tư",
+        description:
+          "Nhập giá trị hiện tại và tỷ trọng mục tiêu để tính số tiền mua hoặc bán và xem ảnh hưởng của vốn bổ sung.",
+      },
+      "zh-CN": {
+        name: "投资组合再平衡计算器",
+        description:
+          "输入持仓现值和目标比例，计算买入或卖出金额，并查看新增资金如何改变调整方案。",
+      },
+      "zh-TW": {
+        name: "投資組合再平衡計算機",
+        description:
+          "輸入持倉現值和目標比例，計算買入或賣出金額，並查看新增資金如何改變調整方案。",
+      },
+    },
+  },
+  {
     slug: "posterize-image",
     category: "image",
     icon: "palette",

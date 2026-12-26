@@ -4583,6 +4583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "port-number-lookup",
   },
   {
+    category: "finance",
+    name: "Calculadora de rebalanceo de cartera",
+    slug: "portfolio-rebalancing-calculator",
+  },
+  {
     category: "image",
     name: "Posterizar una imagen",
     slug: "posterize-image",

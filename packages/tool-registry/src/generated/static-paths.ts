@@ -84274,6 +84274,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "portfolio-rebalancing-calculator",
+    language: "ar",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "de",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "en",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "es",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "fr",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "he",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "hi",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "id",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "it",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "ja",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "ko",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "ms",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "nl",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "no",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "pl",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "pt",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "ru",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "sv",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "th",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "tr",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "vi",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "portfolio-rebalancing-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "posterize-image",
     language: "ar",
   },
