@@ -10,13 +10,14 @@ export function calculate(
   reverse: boolean,
   places: number
 ) {
-  function read(raw: string) {
-    const parsed = parseDecimalText(raw, lang)
+  function read(raw: string, allowGrouping = true) {
+    const parsed = parseDecimalText(raw, lang, { allowGrouping })
     return parsed.kind === "valid" ? new Money(parsed.value) : null
   }
   const amount = read(input.amount)?.toDecimalPlaces(places)
   const fixed = read(input.fixed)
-  const rate = read(input.rate)
+  // A rate below 100 never needs a thousands separator.
+  const rate = read(input.rate, false)
   const errors = {
     amount: !amount?.gt(0),
     fixed: !fixed || fixed.lt(0),
@@ -42,6 +43,12 @@ export function calculate(
   const fee = gross.times(fraction).toDecimalPlaces(places).plus(flat)
   return {
     errors,
-    result: { gross, fee, net: gross.minus(fee), effective: fee.div(gross) },
+    result: {
+      gross,
+      fee,
+      roundedFixed: fixed.eq(flat) ? null : flat,
+      net: gross.minus(fee),
+      effective: fee.div(gross),
+    },
   }
 }

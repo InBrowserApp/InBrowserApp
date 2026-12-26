@@ -43,3 +43,23 @@ it("distinguishes small nonzero shares from zero and near-total fees from 100%",
   fill(m.fixed, "9999.99")
   expect(screen.getByText(">99.99%")).toBeTruthy()
 })
+
+it("rejects ambiguous grouped rates and shows the fixed fee used after rounding", () => {
+  render(<Client lang="de" messages={m} />)
+  fill(m.rate, "0.030")
+  expect(screen.getByText(m.rateError)).toBeTruthy()
+  fill(m.rate, "0,030")
+  expect(screen.getByText("99,67")).toBeTruthy()
+  fill(m.places, "0")
+  expect(screen.getByText("≈ 0")).toBeTruthy()
+})
+it("distinguishes a small loss from break-even and avoids infinite percentages", () => {
+  render(<Client lang="en" messages={m} />)
+  fill(m.rate, "0")
+  fill(m.gross, "1000")
+  fill(m.fixed, "1000.01")
+  expect(screen.getByText(">100%")).toBeTruthy()
+  fill(m.gross, "0.01")
+  fill(m.fixed, "1e308")
+  expect(screen.getByText(">100%")).toBeTruthy()
+})

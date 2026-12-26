@@ -17,7 +17,9 @@ function percent(lang: string, rate: Decimal) {
   })
   if (rate.gt(0) && rate.lt("0.0001")) return "<" + format.format(0.0001)
   if (rate.lt(1) && rate.gt("0.9999")) return ">" + format.format(0.9999)
-  return format.format(rate.toNumber())
+  if (rate.gt(1) && (rate.lt("1.0001") || !Number.isFinite(rate.toNumber())))
+    return ">" + format.format(1)
+  return (format.format as (value: string | number) => string)(rate.toString())
 }
 
 export default function PaymentFeeCalculator({
@@ -43,7 +45,7 @@ export default function PaymentFeeCalculator({
     ["rate", m.rate, m.rateError],
     ["fixed", m.fixed, m.fixedError],
   ] as const
-  function money(value: Decimal, useGrouping = true) {
+  function moneyFormatter(useGrouping: boolean) {
     const format = new Intl.NumberFormat(lang, {
       minimumFractionDigits: places,
       maximumFractionDigits: places,
@@ -51,11 +53,14 @@ export default function PaymentFeeCalculator({
     })
     // Give Intl a decimal string so large amounts retain the minor units.
     const localize = format.format as (n: string | number) => string
-    return Number.isFinite(value.toNumber())
-      ? localize(value.toFixed(places))
-      : value.toFixed(places)
+    return (value: Decimal) =>
+      Number.isFinite(value.toNumber())
+        ? localize(value.toFixed(places))
+        : value.toFixed(places)
   }
+  const money = moneyFormatter(true)
   const primary = result && (reverse ? result.gross : result.net)
+  const copyValue = primary && moneyFormatter(false)(primary)
   const rows = result
     ? ([
         [reverse ? m.net : m.gross, money(reverse ? result.net : result.gross)],
@@ -107,13 +112,17 @@ export default function PaymentFeeCalculator({
                   inputMode="decimal"
                   dir="ltr"
                   value={input[key]}
-                  maxLength={100}
                   onChange={(event) =>
                     setInput({ ...input, [key]: event.currentTarget.value })
                   }
                   aria-invalid={error ? true : undefined}
                   aria-describedby={error ? field + "-error" : undefined}
                 />
+                {key === "fixed" && result?.roundedFixed && (
+                  <p className="text-sm text-muted-foreground">
+                    <bdi dir="ltr">≈ {money(result.roundedFixed)}</bdi>
+                  </p>
+                )}
                 {error && (
                   <p className="text-sm text-destructive" id={field + "-error"}>
                     {error}
@@ -174,11 +183,11 @@ export default function PaymentFeeCalculator({
             <p className="text-sm text-muted-foreground">{m.empty}</p>
           )}
         </div>
-        {primary && (
+        {copyValue && (
           <ToolCopyButton
-            key={money(primary, false)}
+            key={copyValue}
             className="h-auto min-h-11 max-w-full justify-self-start whitespace-normal"
-            value={money(primary, false)}
+            value={copyValue}
             copyLabel={reverse ? m.copyCharge : m.copyNet}
             copiedLabel={m.copied}
             failedLabel={m.copyFailed}
