@@ -18,9 +18,9 @@ export const precision = 5
 
 export function lookup(unit: Dimension, raw: string, lang: string) {
   const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
-  if (parsed.kind === "empty") return "empty"
-  if (parsed.kind !== "valid" || Number(parsed.value) <= 0) return "invalid"
+  if (parsed.kind !== "valid") return parsed.kind
   const value = Number(parsed.value)
+  if (value <= 0) return "invalid"
   const min = chart[chart.length - 1]![unit]
   const max = chart[0]![unit]
   // Accept both nominal endpoints and their rounded chart labels.
