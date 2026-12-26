@@ -60,3 +60,13 @@ it("caps rows by total observations and bounds field and input sizes", () => {
   ])
     expect(analyze(text, "en").error).toBe("limit")
 })
+
+it("uses the same rounding for equal means and preserves their order for close groups", () => {
+  const equal = analyze("0\t0\n0\t0\n0\t0.5\n0\n0\n1", "en")
+  expect(equal.f).toBe(0)
+  expect(equal.summary![0]!.mean).toBe(equal.summary![1]!.mean)
+  const close = analyze("0\t0\n0\t0\n1\t0.999999999999999", "en")
+  expect(Number(close.summary![0]!.mean)).toBeGreaterThan(
+    Number(close.summary![1]!.mean)
+  )
+})

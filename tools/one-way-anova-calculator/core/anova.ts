@@ -50,6 +50,8 @@ export function analyze(text: string, lang: string) {
   const total = groups.reduce((acc, g) => acc.plus(g.sum), new D(0))
   let within = 0,
     between = 0
+  // A shared precision keeps equal means identical even for unequal group sizes.
+  const meanPlaces = Math.max(...groups.map((group) => group.sum.dp())) + 10
   const summary = groups.map(({ count, sum, squares }) => {
     // Subtract before dividing so large offsets cannot hide small differences.
     const ss = squares.times(count).minus(sum.times(sum)).div(count).toNumber()
@@ -62,11 +64,7 @@ export function analyze(text: string, lang: string) {
     between += count * delta * delta
     return {
       count,
-      // Allow four extra places for division by up to 10,000 and six for rounding.
-      mean: sum
-        .div(count)
-        .toDecimalPlaces(sum.dp() + 10)
-        .toFixed(),
+      mean: sum.div(count).toDecimalPlaces(meanPlaces).toFixed(),
       sd: Math.sqrt(ss / (count - 1)),
     }
   })
