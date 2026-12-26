@@ -1,0 +1,20 @@
+{
+  "from": "Titik awal",
+  "to": "Tujuan",
+  "hint": "Masukkan lintang, bujur dalam derajat desimal. Gunakan tanda minus untuk selatan atau barat.",
+  "invalid": "Masukkan lintang dari −90 hingga 90 dan bujur dari −180 hingga 180. Pisahkan dengan koma atau titik koma.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "distance": "Jarak permukaan",
+  "bearing": "Arah awal",
+  "unit": "Satuan jarak",
+  "north": "Searah jarum jam dari utara sejati. Timur adalah 90°.",
+  "badAngle": "Masukkan arah dari 0° hingga 360°.",
+  "badDistance": "Masukkan jarak dari nol hingga 40076 km, sekitar satu keliling Bumi.",
+  "arrival": "Arah akhir",
+  "next": "Gunakan sebagai titik awal",
+  "empty": "Masukkan titik awal, arah, dan jarak untuk mencari tujuan.",
+  "copy": "Salin koordinat",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

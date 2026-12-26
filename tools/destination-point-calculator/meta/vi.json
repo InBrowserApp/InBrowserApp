@@ -1,0 +1,4 @@
+{
+  "name": "Máy tính tọa độ điểm đến",
+  "description": "Tìm tọa độ GPS điểm đến từ vĩ độ, kinh độ xuất phát, phương vị và khoảng cách. Tính điểm tham chiếu trên WGS 84 và sao chép kết quả tại chỗ."
+}

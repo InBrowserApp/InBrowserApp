@@ -1,7 +1,8 @@
 import { afterEach, expect, test, vi } from "vitest"
 import { cleanup, render, fireEvent, screen } from "@testing-library/react"
 import Client from "./client"
-import { normalizePair, parsePair, measure } from "./core/distance"
+import { normalizePair, parsePair } from "@workspace/ui/lib/coordinate-pair"
+import { measure } from "./core/distance"
 import m from "./messages/en.json"
 afterEach(() => {
   cleanup()

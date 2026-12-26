@@ -3,7 +3,13 @@ import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { ArrowLeftRight, BookOpen, Eraser } from "@workspace/ui/icons"
-import { normalizePair, parsePair, measure } from "./core/distance"
+import {
+  normalizePair,
+  parsePair,
+  formatPair,
+} from "@workspace/ui/lib/coordinate-pair"
+import { BearingCompass } from "@workspace/ui/components/tool/bearing-compass"
+import { measure } from "./core/distance"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 const example = ["51.5074, -0.1278", "48.8566, 2.3522"]
@@ -11,44 +17,6 @@ const panel =
   "grid min-w-0 grid-cols-1 gap-4 rounded-xl border bg-card p-4 sm:p-5"
 const bar = "flex flex-wrap items-center justify-between gap-2"
 const button = "h-auto min-h-11 max-w-full whitespace-normal"
-function Compass({ angle }: { angle: number }) {
-  return (
-    <svg
-      aria-hidden="true"
-      viewBox="-94 -78 188 156"
-      direction="ltr"
-      className="h-36 w-full"
-    >
-      <circle r="52" className="fill-muted/50 stroke-border" />
-      {Array.from({ length: 24 }, (_, i) => (
-        <path
-          key={i}
-          transform={`rotate(${i * 15})`}
-          d={i % 3 === 0 ? "M0 -52v9" : "M0 -52v4"}
-          className="stroke-muted-foreground"
-        />
-      ))}
-      <g className="fill-muted-foreground text-xs" textAnchor="middle">
-        <text y="-60">0°</text>
-        <text x="72" y="4">
-          90°
-        </text>
-        <text y="70">180°</text>
-        <text x="-72" y="4">
-          270°
-        </text>
-      </g>
-      <g transform={`rotate(${angle})`}>
-        <path
-          d="M0 -44L10 0L0 -4L-10 0Z"
-          className="fill-sky-700 dark:fill-sky-400"
-        />
-        <path d="M0 44L10 0L0 -4L-10 0Z" className="fill-muted-foreground/50" />
-      </g>
-      <circle r="4" className="fill-background stroke-foreground" />
-    </svg>
-  )
-}
 export default function CoordinateDistanceCalculator({
   lang,
   messages: m,
@@ -80,16 +48,7 @@ export default function CoordinateDistanceCalculator({
       ]
     : []
   const point = r?.midpoint
-  const midpoint =
-    point &&
-    [point.lat, point.lon]
-      .map((n) =>
-        n
-          .toFixed(7)
-          .replace(/\.?0+$/, "")
-          .replace(/^-0$/, "0")
-      )
-      .join(", ")
+  const midpoint = point && formatPair(point)
   const bearing =
     r?.bearing === undefined
       ? null
@@ -198,7 +157,7 @@ export default function CoordinateDistanceCalculator({
             </div>
             {r.bearing !== undefined && (
               <div className="grid items-center gap-2 border-t pt-3 sm:grid-cols-[9rem_1fr]">
-                <Compass angle={r.bearing} />
+                <BearingCompass angle={r.bearing} />
                 <dl className="grid gap-3">
                   <div>
                     <dt className="text-sm text-muted-foreground">

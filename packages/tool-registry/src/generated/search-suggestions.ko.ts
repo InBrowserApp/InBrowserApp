@@ -1538,6 +1538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "geo",
+    name: "목적지 좌표 계산기",
+    slug: "destination-point-calculator",
+  },
+  {
     category: "device",
     name: "기기 정보",
     slug: "device-information",

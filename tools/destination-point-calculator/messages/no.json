@@ -1,0 +1,20 @@
+{
+  "from": "Startpunkt",
+  "to": "Destinasjon",
+  "hint": "Skriv inn breddegrad og lengdegrad i desimalgrader. Bruk minustegn for sør eller vest.",
+  "invalid": "Skriv inn breddegrad fra −90 til 90 og lengdegrad fra −180 til 180. Skill dem med komma eller semikolon.",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "distance": "Avstand langs overflaten",
+  "bearing": "Startpeiling",
+  "unit": "Avstandsenhet",
+  "north": "Med klokken fra geografisk nord. Øst er 90°.",
+  "badAngle": "Skriv inn en peiling fra 0° til 360°.",
+  "badDistance": "Skriv inn en avstand fra null til 40076 km (omtrent én jordomreise).",
+  "arrival": "Sluttpeiling",
+  "next": "Bruk som startpunkt",
+  "empty": "Skriv inn startpunkt, peiling og avstand for å finne målet.",
+  "copy": "Kopier koordinater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

@@ -1,0 +1,20 @@
+{
+  "from": "Titik mula",
+  "to": "Destinasi",
+  "hint": "Masukkan latitud, longitud dalam darjah perpuluhan. Gunakan tanda negatif untuk selatan atau barat.",
+  "invalid": "Masukkan latitud dari −90 hingga 90 dan longitud dari −180 hingga 180. Pisahkan dengan koma atau koma bernoktah.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "distance": "Jarak permukaan",
+  "bearing": "Bearing awal",
+  "unit": "Unit jarak",
+  "north": "Mengikut arah jam dari utara benar. Timur ialah 90°.",
+  "badAngle": "Masukkan bearing dari 0° hingga 360°.",
+  "badDistance": "Masukkan jarak dari sifar hingga 40076 km, kira-kira satu keliling Bumi.",
+  "arrival": "Bearing akhir",
+  "next": "Gunakan sebagai titik mula",
+  "empty": "Masukkan titik mula, bearing dan jarak untuk mencari destinasi.",
+  "copy": "Salin koordinat",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

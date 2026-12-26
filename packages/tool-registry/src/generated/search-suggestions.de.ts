@@ -1538,6 +1538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "geo",
+    name: "Zielpunkt berechnen",
+    slug: "destination-point-calculator",
+  },
+  {
     category: "device",
     name: "Geräteinformationen",
     slug: "device-information",

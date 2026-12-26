@@ -1,0 +1,4 @@
+{
+  "name": "Zielpunkt berechnen",
+  "description": "Finde GPS-Zielkoordinaten aus Startbreite und -länge, Peilung und Entfernung. Projiziere einen Wegpunkt auf WGS 84 und kopiere das Ergebnis lokal."
+}

@@ -28246,6 +28246,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "destination-point-calculator",
+    language: "ar",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "de",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "en",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "es",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "fr",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "he",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "hi",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "id",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "it",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "ja",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "ko",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "ms",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "nl",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "no",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "pl",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "pt",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "ru",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "sv",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "th",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "tr",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "vi",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "destination-point-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "device-information",
     language: "ar",
   },

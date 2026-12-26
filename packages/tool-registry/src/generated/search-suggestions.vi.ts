@@ -1538,6 +1538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "geo",
+    name: "Máy tính tọa độ điểm đến",
+    slug: "destination-point-calculator",
+  },
+  {
     category: "device",
     name: "Thông tin thiết bị",
     slug: "device-information",

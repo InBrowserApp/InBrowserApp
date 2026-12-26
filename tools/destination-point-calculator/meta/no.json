@@ -1,0 +1,4 @@
+{
+  "name": "Beregn destinasjonspunkt",
+  "description": "Finn GPS-koordinater for et mål fra startbredde, lengdegrad, peiling og avstand. Projiser et veipunkt på WGS 84 og kopier resultatet lokalt."
+}

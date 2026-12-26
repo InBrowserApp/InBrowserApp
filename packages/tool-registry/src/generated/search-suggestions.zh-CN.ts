@@ -1538,6 +1538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "geo",
+    name: "目的地坐标计算器",
+    slug: "destination-point-calculator",
+  },
+  {
     category: "device",
     name: "设备信息",
     slug: "device-information",

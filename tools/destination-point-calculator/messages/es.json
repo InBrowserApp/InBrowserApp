@@ -1,0 +1,20 @@
+{
+  "from": "Punto de partida",
+  "to": "Destino",
+  "hint": "Introduce latitud y longitud en grados decimales. Usa un signo menos para sur u oeste.",
+  "invalid": "Introduce una latitud entre −90 y 90 y una longitud entre −180 y 180. Sepáralas con una coma o punto y coma.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "distance": "Distancia sobre la superficie",
+  "bearing": "Rumbo inicial",
+  "unit": "Unidad de distancia",
+  "north": "En sentido horario desde el norte verdadero. El este es 90°.",
+  "badAngle": "Introduce un rumbo de 0° a 360°.",
+  "badDistance": "Introduce una distancia de cero a 40076 km (aproximadamente una vuelta a la Tierra).",
+  "arrival": "Rumbo final",
+  "next": "Usar como punto de partida",
+  "empty": "Introduce un punto de partida, rumbo y distancia para hallar el destino.",
+  "copy": "Copiar coordenadas",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}
