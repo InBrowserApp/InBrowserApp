@@ -37194,6 +37194,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["time-zone-converter", "time-diff-calculator"],
   },
   {
+    slug: "customer-churn-rate-calculator",
+    category: "finance",
+    icon: "users-round",
+    tags: [
+      "customer churn",
+      "customer retention rate",
+      "attrition",
+      "subscription cancellations",
+      "SaaS",
+      "membership",
+      "lost customers",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معدل فقدان العملاء",
+        description:
+          "احسب معدلي فقدان العملاء والاحتفاظ بهم من عدد العملاء المغادرين أو أعداد نهاية الفترة. اعرف عدد العملاء الأصليين الذين بقوا حتى لو زاد العدد الإجمالي.",
+      },
+      de: {
+        name: "Churn-Rate berechnen",
+        description:
+          "Berechne die Abwanderungsrate und die Kundenbindungsrate aus der Zahl verlorener Kunden oder dem Kundenbestand am Ende des Zeitraums. Sieh, wie viele ursprüngliche Kunden geblieben sind, auch wenn die Gesamtzahl gestiegen ist.",
+      },
+      en: {
+        name: "Customer Churn Rate Calculator",
+        description:
+          "Calculate customer churn and retention rates from losses in your starting group or end-of-period counts. See how many original customers stayed as membership changed.",
+      },
+      es: {
+        name: "Calculadora de tasa de abandono de clientes",
+        description:
+          "Calcula las tasas de abandono y retención a partir de los clientes perdidos o del recuento final. Descubre cuántos clientes iniciales permanecen aunque el total haya crecido.",
+      },
+      fr: {
+        name: "Calculateur de taux d’attrition client",
+        description:
+          "Calculez les taux d’attrition et de fidélisation à partir des clients perdus ou des effectifs finaux. Voyez combien de clients initiaux restent, même si le nombre total a augmenté.",
+      },
+      he: {
+        name: "מחשבון שיעור נטישת לקוחות",
+        description:
+          "חשבו שיעורי נטישה ושימור לפי מספר הלקוחות שעזבו או מספר הלקוחות בסוף התקופה. ראו כמה מהלקוחות המקוריים נשארו גם כשמספר הלקוחות הכולל גדל.",
+      },
+      hi: {
+        name: "ग्राहक छोड़ने की दर कैलकुलेटर",
+        description:
+          "छोड़ने वाले ग्राहकों या अवधि के अंत की संख्या से ग्राहक छोड़ने और बने रहने की दर निकालें। कुल संख्या बढ़ने पर भी देखें कि शुरुआती ग्राहकों में से कितने बने रहे।",
+      },
+      id: {
+        name: "Kalkulator Tingkat Churn Pelanggan",
+        description:
+          "Hitung tingkat churn dan retensi pelanggan dari jumlah pelanggan yang hilang atau jumlah akhir periode. Lihat berapa pelanggan awal yang bertahan meski jumlah total bertambah.",
+      },
+      it: {
+        name: "Calcolatore del tasso di abbandono clienti",
+        description:
+          "Calcola i tassi di abbandono e fidelizzazione dai clienti persi o dal totale finale. Scopri quanti clienti iniziali sono rimasti anche se il totale è cresciuto.",
+      },
+      ja: {
+        name: "顧客解約率計算ツール",
+        description:
+          "解約数または期間末の顧客数から解約率と継続率を計算します。顧客総数が増えた場合も、元の顧客が何人残ったか確認できます。",
+      },
+      ko: {
+        name: "고객 이탈률 계산기",
+        description:
+          "이탈 고객 수 또는 기간 말 고객 수로 이탈률과 유지율을 계산합니다. 전체 고객이 늘어도 기존 고객이 얼마나 남았는지 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kadar Kehilangan Pelanggan",
+        description:
+          "Kira kadar kehilangan dan pengekalan pelanggan daripada bilangan yang hilang atau bilangan pada akhir tempoh. Lihat berapa pelanggan asal yang kekal walaupun jumlah keseluruhan meningkat.",
+      },
+      nl: {
+        name: "Klantverloop berekenen",
+        description:
+          "Bereken het klantverloop en de retentie op basis van verloren klanten of het eindaantal. Zie hoeveel oorspronkelijke klanten bleven, ook als het totaal groeide.",
+      },
+      no: {
+        name: "Beregn kundefrafall",
+        description:
+          "Beregn kundefrafall og kundebevaring ut fra tapte kunder eller antallet ved periodens slutt. Se hvor mange opprinnelige kunder som ble, selv om totalen økte.",
+      },
+      pl: {
+        name: "Kalkulator wskaźnika utraty klientów",
+        description:
+          "Oblicz wskaźniki utraty i utrzymania klientów na podstawie liczby utraconych klientów lub stanu na koniec okresu. Sprawdź, ilu pierwotnych klientów zostało mimo wzrostu ich łącznej liczby.",
+      },
+      pt: {
+        name: "Calculadora de taxa de perda de clientes",
+        description:
+          "Calcule as taxas de perda e retenção com base em clientes perdidos ou no total final. Veja quantos clientes iniciais permaneceram, mesmo com o crescimento do total.",
+      },
+      ru: {
+        name: "Калькулятор оттока клиентов",
+        description:
+          "Рассчитайте отток и удержание клиентов по числу ушедших или по данным на конец периода. Узнайте, сколько первоначальных клиентов осталось, даже если общее число выросло.",
+      },
+      sv: {
+        name: "Beräkna kundbortfall",
+        description:
+          "Beräkna kundbortfall och kundretention utifrån förlorade kunder eller antalet vid periodens slut. Se hur många ursprungliga kunder som stannade även om totalen växte.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราการสูญเสียลูกค้า",
+        description:
+          "คำนวณอัตราการสูญเสียและการรักษาลูกค้าจากจำนวนที่สูญเสียหรือจำนวนปลายงวด ดูว่าลูกค้าเดิมเหลืออยู่เท่าใดแม้จำนวนลูกค้ารวมจะเพิ่มขึ้น",
+      },
+      tr: {
+        name: "Müşteri Kaybı Oranı Hesaplayıcı",
+        description:
+          "Ayrılan müşteri sayısından veya dönem sonu sayılarından müşteri kaybı ve elde tutma oranlarını hesaplayın. Toplam müşteri sayısı artsa bile başlangıçtaki müşterilerin kaçının kaldığını görün.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ lệ khách hàng rời bỏ",
+        description:
+          "Tính tỷ lệ rời bỏ và giữ chân từ số khách hàng đã mất hoặc số khách hàng cuối kỳ. Xem có bao nhiêu khách hàng ban đầu ở lại ngay cả khi tổng số tăng.",
+      },
+      "zh-CN": {
+        name: "客户流失率计算器",
+        description:
+          "根据流失人数或期末人数计算客户流失率和留存率。即使客户总数增长，也能查看原有客户的留存情况。",
+      },
+      "zh-TW": {
+        name: "客戶流失率計算器",
+        description:
+          "根據流失人數或期末人數計算客戶流失率與留存率。即使客戶總數成長，也能查看原有客戶的留存情況。",
+      },
+    },
+    relatedTools: [
+      "percentage-change-calculator",
+      "cpc-cpa-calculator",
+      "roas-calculator",
+      "weighted-average-calculator",
+    ],
+  },
+  {
     slug: "cut-list-optimizer",
     category: "3d-cad",
     secondaryCategories: ["diagram"],
@@ -204834,6 +204971,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["clock-synchronization"],
     relatedTools: ["time-zone-converter", "time-diff-calculator"],
+  },
+  "customer-churn-rate-calculator": {
+    slug: "customer-churn-rate-calculator",
+    category: "finance",
+    icon: "users-round",
+    tags: [
+      "customer churn",
+      "customer retention rate",
+      "attrition",
+      "subscription cancellations",
+      "SaaS",
+      "membership",
+      "lost customers",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معدل فقدان العملاء",
+        description:
+          "احسب معدلي فقدان العملاء والاحتفاظ بهم من عدد العملاء المغادرين أو أعداد نهاية الفترة. اعرف عدد العملاء الأصليين الذين بقوا حتى لو زاد العدد الإجمالي.",
+      },
+      de: {
+        name: "Churn-Rate berechnen",
+        description:
+          "Berechne die Abwanderungsrate und die Kundenbindungsrate aus der Zahl verlorener Kunden oder dem Kundenbestand am Ende des Zeitraums. Sieh, wie viele ursprüngliche Kunden geblieben sind, auch wenn die Gesamtzahl gestiegen ist.",
+      },
+      en: {
+        name: "Customer Churn Rate Calculator",
+        description:
+          "Calculate customer churn and retention rates from losses in your starting group or end-of-period counts. See how many original customers stayed as membership changed.",
+      },
+      es: {
+        name: "Calculadora de tasa de abandono de clientes",
+        description:
+          "Calcula las tasas de abandono y retención a partir de los clientes perdidos o del recuento final. Descubre cuántos clientes iniciales permanecen aunque el total haya crecido.",
+      },
+      fr: {
+        name: "Calculateur de taux d’attrition client",
+        description:
+          "Calculez les taux d’attrition et de fidélisation à partir des clients perdus ou des effectifs finaux. Voyez combien de clients initiaux restent, même si le nombre total a augmenté.",
+      },
+      he: {
+        name: "מחשבון שיעור נטישת לקוחות",
+        description:
+          "חשבו שיעורי נטישה ושימור לפי מספר הלקוחות שעזבו או מספר הלקוחות בסוף התקופה. ראו כמה מהלקוחות המקוריים נשארו גם כשמספר הלקוחות הכולל גדל.",
+      },
+      hi: {
+        name: "ग्राहक छोड़ने की दर कैलकुलेटर",
+        description:
+          "छोड़ने वाले ग्राहकों या अवधि के अंत की संख्या से ग्राहक छोड़ने और बने रहने की दर निकालें। कुल संख्या बढ़ने पर भी देखें कि शुरुआती ग्राहकों में से कितने बने रहे।",
+      },
+      id: {
+        name: "Kalkulator Tingkat Churn Pelanggan",
+        description:
+          "Hitung tingkat churn dan retensi pelanggan dari jumlah pelanggan yang hilang atau jumlah akhir periode. Lihat berapa pelanggan awal yang bertahan meski jumlah total bertambah.",
+      },
+      it: {
+        name: "Calcolatore del tasso di abbandono clienti",
+        description:
+          "Calcola i tassi di abbandono e fidelizzazione dai clienti persi o dal totale finale. Scopri quanti clienti iniziali sono rimasti anche se il totale è cresciuto.",
+      },
+      ja: {
+        name: "顧客解約率計算ツール",
+        description:
+          "解約数または期間末の顧客数から解約率と継続率を計算します。顧客総数が増えた場合も、元の顧客が何人残ったか確認できます。",
+      },
+      ko: {
+        name: "고객 이탈률 계산기",
+        description:
+          "이탈 고객 수 또는 기간 말 고객 수로 이탈률과 유지율을 계산합니다. 전체 고객이 늘어도 기존 고객이 얼마나 남았는지 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kadar Kehilangan Pelanggan",
+        description:
+          "Kira kadar kehilangan dan pengekalan pelanggan daripada bilangan yang hilang atau bilangan pada akhir tempoh. Lihat berapa pelanggan asal yang kekal walaupun jumlah keseluruhan meningkat.",
+      },
+      nl: {
+        name: "Klantverloop berekenen",
+        description:
+          "Bereken het klantverloop en de retentie op basis van verloren klanten of het eindaantal. Zie hoeveel oorspronkelijke klanten bleven, ook als het totaal groeide.",
+      },
+      no: {
+        name: "Beregn kundefrafall",
+        description:
+          "Beregn kundefrafall og kundebevaring ut fra tapte kunder eller antallet ved periodens slutt. Se hvor mange opprinnelige kunder som ble, selv om totalen økte.",
+      },
+      pl: {
+        name: "Kalkulator wskaźnika utraty klientów",
+        description:
+          "Oblicz wskaźniki utraty i utrzymania klientów na podstawie liczby utraconych klientów lub stanu na koniec okresu. Sprawdź, ilu pierwotnych klientów zostało mimo wzrostu ich łącznej liczby.",
+      },
+      pt: {
+        name: "Calculadora de taxa de perda de clientes",
+        description:
+          "Calcule as taxas de perda e retenção com base em clientes perdidos ou no total final. Veja quantos clientes iniciais permaneceram, mesmo com o crescimento do total.",
+      },
+      ru: {
+        name: "Калькулятор оттока клиентов",
+        description:
+          "Рассчитайте отток и удержание клиентов по числу ушедших или по данным на конец периода. Узнайте, сколько первоначальных клиентов осталось, даже если общее число выросло.",
+      },
+      sv: {
+        name: "Beräkna kundbortfall",
+        description:
+          "Beräkna kundbortfall och kundretention utifrån förlorade kunder eller antalet vid periodens slut. Se hur många ursprungliga kunder som stannade även om totalen växte.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราการสูญเสียลูกค้า",
+        description:
+          "คำนวณอัตราการสูญเสียและการรักษาลูกค้าจากจำนวนที่สูญเสียหรือจำนวนปลายงวด ดูว่าลูกค้าเดิมเหลืออยู่เท่าใดแม้จำนวนลูกค้ารวมจะเพิ่มขึ้น",
+      },
+      tr: {
+        name: "Müşteri Kaybı Oranı Hesaplayıcı",
+        description:
+          "Ayrılan müşteri sayısından veya dönem sonu sayılarından müşteri kaybı ve elde tutma oranlarını hesaplayın. Toplam müşteri sayısı artsa bile başlangıçtaki müşterilerin kaçının kaldığını görün.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ lệ khách hàng rời bỏ",
+        description:
+          "Tính tỷ lệ rời bỏ và giữ chân từ số khách hàng đã mất hoặc số khách hàng cuối kỳ. Xem có bao nhiêu khách hàng ban đầu ở lại ngay cả khi tổng số tăng.",
+      },
+      "zh-CN": {
+        name: "客户流失率计算器",
+        description:
+          "根据流失人数或期末人数计算客户流失率和留存率。即使客户总数增长，也能查看原有客户的留存情况。",
+      },
+      "zh-TW": {
+        name: "客戶流失率計算器",
+        description:
+          "根據流失人數或期末人數計算客戶流失率與留存率。即使客戶總數成長，也能查看原有客戶的留存情況。",
+      },
+    },
+    relatedTools: [
+      "percentage-change-calculator",
+      "cpc-cpa-calculator",
+      "roas-calculator",
+      "weighted-average-calculator",
+    ],
   },
   "cut-list-optimizer": {
     slug: "cut-list-optimizer",

@@ -1388,6 +1388,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Beräkna kundbortfall",
+    slug: "customer-churn-rate-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Kapoptimering för skivmaterial",
     slug: "cut-list-optimizer",

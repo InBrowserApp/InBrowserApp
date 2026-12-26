@@ -1388,6 +1388,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Kalkulator Kadar Kehilangan Pelanggan",
+    slug: "customer-churn-rate-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Pengoptimuman Potongan Panel Kayu",
     slug: "cut-list-optimizer",

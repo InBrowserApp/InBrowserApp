@@ -25486,6 +25486,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "customer-churn-rate-calculator",
+    language: "ar",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "de",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "en",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "es",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "fr",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "he",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "hi",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "id",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "it",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "ja",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "ko",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "ms",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "nl",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "no",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "pl",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "pt",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "ru",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "sv",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "th",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "tr",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "vi",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cut-list-optimizer",
     language: "ar",
   },

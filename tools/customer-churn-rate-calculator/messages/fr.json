@@ -1,0 +1,22 @@
+{
+  "direct": "Clients perdus",
+  "balance": "Effectifs finaux",
+  "start": "Clients au début",
+  "lost": "Clients perdus",
+  "end": "Clients à la fin",
+  "added": "Combien étaient nouveaux ?",
+  "directHint": "Comptez uniquement les clients actifs au début et absents à la fin.",
+  "balanceHint": "Incluez les clients revenus qui étaient absents au début. Excluez ceux qui sont repartis avant la fin.",
+  "invalid": "Saisissez un entier entre {min} et {max}.",
+  "tooMany": "Les pertes ne peuvent pas dépasser l’effectif initial.",
+  "tooNew": "Les nouveaux clients ne peuvent pas dépasser l’effectif final.",
+  "tooFew": "Vérifiez le nombre de nouveaux clients. Il reste plus de clients initiaux qu’au départ.",
+  "churn": "Taux d’attrition",
+  "retention": "Taux de fidélisation",
+  "kept": "Clients conservés",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

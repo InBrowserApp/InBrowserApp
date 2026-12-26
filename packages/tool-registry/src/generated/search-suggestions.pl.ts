@@ -1388,6 +1388,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Kalkulator wskaźnika utraty klientów",
+    slug: "customer-churn-rate-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Optymalizator rozkroju płyt",
     slug: "cut-list-optimizer",

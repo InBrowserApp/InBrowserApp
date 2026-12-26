@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de taxa de perda de clientes",
+  "description": "Calcule as taxas de perda e retenção com base em clientes perdidos ou no total final. Veja quantos clientes iniciais permaneceram, mesmo com o crescimento do total."
+}

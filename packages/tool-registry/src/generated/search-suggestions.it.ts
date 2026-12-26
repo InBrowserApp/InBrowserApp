@@ -1388,6 +1388,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Calcolatore del tasso di abbandono clienti",
+    slug: "customer-churn-rate-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Ottimizzatore di taglio per pannelli",
     slug: "cut-list-optimizer",
