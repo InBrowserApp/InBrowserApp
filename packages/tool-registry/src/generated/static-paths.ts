@@ -29074,6 +29074,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dipole-antenna-length-calculator",
+    language: "ar",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "de",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "en",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "es",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "fr",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "he",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "hi",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "id",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "it",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "ja",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "ko",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "ms",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "nl",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "no",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "pl",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "pt",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "ru",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "sv",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "th",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "tr",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "vi",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "dipole-antenna-length-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "discord-timestamp-generator",
     language: "ar",
   },

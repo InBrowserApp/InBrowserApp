@@ -1,0 +1,23 @@
+{
+  "target": "Målfrekvens",
+  "retune": "Juster en eksisterende dipol",
+  "measured": "Målt resonansfrekvens",
+  "current": "Nåværende lengde på ett bein",
+  "unit": "Lengdeenhet",
+  "example": "Eksempel",
+  "clear": "Tøm",
+  "invalid": "Skriv inn et positivt desimaltall uten tusenskilletegn.",
+  "range": "Bruk en verdi mellom 0,000001 og 1000000.",
+  "prompt": "Skriv inn frekvensen for å anslå ledningslengdene.",
+  "incomplete": "Fyll inn alle tre verdiene for å beregne justeringen.",
+  "leg": "Lengde per bein",
+  "total": "Total ledningslengde",
+  "trim": "Forkort hvert bein med",
+  "add": "Forleng hvert bein med",
+  "same": "På målet. Ingen lengdeendring er nødvendig.",
+  "hint": "La det være ekstra ledning i begge ender. Mål resonansen på plass før du klipper.",
+  "tuneHint": "Juster begge ender likt i små trinn og mål på nytt.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

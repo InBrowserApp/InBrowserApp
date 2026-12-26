@@ -1,0 +1,23 @@
+{
+  "target": "Zielfrequenz",
+  "retune": "Vorhandenen Dipol anpassen",
+  "measured": "Gemessene Resonanzfrequenz",
+  "current": "Aktuelle Länge eines Schenkels",
+  "unit": "Längeneinheit",
+  "example": "Beispiel",
+  "clear": "Leeren",
+  "invalid": "Gib eine positive Dezimalzahl ohne Tausendertrennzeichen ein.",
+  "range": "Verwende einen Wert zwischen 0,000001 und 1000000.",
+  "prompt": "Gib die Frequenz ein, um die Drahtlängen zu schätzen.",
+  "incomplete": "Fülle alle drei Werte aus, um die Anpassung zu berechnen.",
+  "leg": "Länge je Schenkel",
+  "total": "Gesamtdrahtlänge",
+  "trim": "Jeden Schenkel kürzen um",
+  "add": "Jeden Schenkel verlängern um",
+  "same": "Ziel erreicht. Keine Längenänderung nötig.",
+  "hint": "Lass an beiden Enden Drahtreserve. Miss die Resonanz am Aufstellort vor dem Kürzen.",
+  "tuneHint": "Passe beide Enden gleichmäßig in kleinen Schritten an und miss erneut.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

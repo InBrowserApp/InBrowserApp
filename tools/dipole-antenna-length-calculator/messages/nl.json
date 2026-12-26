@@ -1,0 +1,23 @@
+{
+  "target": "Doelfrequentie",
+  "retune": "Bestaande dipool aanpassen",
+  "measured": "Gemeten resonantiefrequentie",
+  "current": "Huidige lengte van één been",
+  "unit": "Lengte-eenheid",
+  "example": "Voorbeeld",
+  "clear": "Wissen",
+  "invalid": "Vul een positief decimaal getal zonder duizendtalscheiding in.",
+  "range": "Gebruik een waarde tussen 0,000001 en 1000000.",
+  "prompt": "Vul de frequentie in om de draadlengtes te schatten.",
+  "incomplete": "Vul alle drie de waarden in om de aanpassing te berekenen.",
+  "leg": "Lengte per been",
+  "total": "Totale draadlengte",
+  "trim": "Kort elk been in met",
+  "add": "Verleng elk been met",
+  "same": "Op doel. Geen lengtewijziging nodig.",
+  "hint": "Laat aan beide uiteinden extra draad over. Meet de resonantie op de plaats van gebruik vóór het inkorten.",
+  "tuneHint": "Pas beide uiteinden gelijkmatig in kleine stappen aan en meet opnieuw.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

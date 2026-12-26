@@ -1583,6 +1583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dimensional-weight-calculator",
   },
   {
+    category: "science",
+    name: "偶极子天线长度计算器",
+    slug: "dipole-antenna-length-calculator",
+  },
+  {
     category: "time",
     name: "Discord 时间戳生成器",
     slug: "discord-timestamp-generator",

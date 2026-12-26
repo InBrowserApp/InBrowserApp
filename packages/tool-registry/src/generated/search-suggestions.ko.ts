@@ -1583,6 +1583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dimensional-weight-calculator",
   },
   {
+    category: "science",
+    name: "다이폴 안테나 길이 계산기",
+    slug: "dipole-antenna-length-calculator",
+  },
+  {
     category: "time",
     name: "Discord 타임스탬프 생성기",
     slug: "discord-timestamp-generator",

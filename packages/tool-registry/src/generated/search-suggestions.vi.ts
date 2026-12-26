@@ -1583,6 +1583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dimensional-weight-calculator",
   },
   {
+    category: "science",
+    name: "Máy tính chiều dài anten lưỡng cực",
+    slug: "dipole-antenna-length-calculator",
+  },
+  {
     category: "time",
     name: "Tạo dấu thời gian Discord",
     slug: "discord-timestamp-generator",

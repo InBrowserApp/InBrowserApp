@@ -1,0 +1,4 @@
+{
+  "name": "Calcul de la longueur d’une antenne dipôle",
+  "description": "Estimez la longueur totale et celle de chaque brin d’un dipôle demi-onde. La fréquence de résonance mesurée indique de combien raccourcir ou allonger chaque brin."
+}

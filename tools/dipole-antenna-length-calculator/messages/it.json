@@ -1,0 +1,23 @@
+{
+  "target": "Frequenza desiderata",
+  "retune": "Regola un dipolo esistente",
+  "measured": "Frequenza di risonanza misurata",
+  "current": "Lunghezza attuale di un braccio",
+  "unit": "Unità di lunghezza",
+  "example": "Esempio",
+  "clear": "Cancella",
+  "invalid": "Inserisci un numero decimale positivo senza separatori delle migliaia.",
+  "range": "Usa un valore tra 0,000001 e 1000000.",
+  "prompt": "Inserisci la frequenza per stimare le lunghezze del filo.",
+  "incomplete": "Compila tutti e tre i valori per calcolare la regolazione.",
+  "leg": "Lunghezza di ogni braccio",
+  "total": "Lunghezza totale del filo",
+  "trim": "Accorcia ogni braccio di",
+  "add": "Allunga ogni braccio di",
+  "same": "Obiettivo raggiunto. Nessuna modifica necessaria.",
+  "hint": "Lascia filo extra alle due estremità. Misura la risonanza in posizione prima di tagliare.",
+  "tuneHint": "Regola entrambi i lati ugualmente a piccoli passi e misura di nuovo.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

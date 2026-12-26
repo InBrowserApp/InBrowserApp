@@ -41231,6 +41231,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "dipole-antenna-length-calculator",
+    category: "science",
+    icon: "radio",
+    tags: [
+      "dipole calculator",
+      "half-wave antenna",
+      "ham radio",
+      "wire length",
+      "resonant frequency",
+      "dipole tuning",
+      "MHz",
+      "antenna legs",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طول الهوائي ثنائي القطب",
+        description:
+          "قدّر طول السلك الكلي وطول كل ذراع لهوائي ثنائي نصف موجة، واستخدم الرنين المقاس لمعرفة التعديل.",
+      },
+      de: {
+        name: "Dipolantenne: Länge berechnen",
+        description:
+          "Berechne die Gesamtlänge und die Schenkellänge eines Halbwellendipols. Berechne anhand der gemessenen Resonanzfrequenz, wie viel je Seite zu kürzen oder zu verlängern ist.",
+      },
+      en: {
+        name: "Dipole Antenna Length Calculator",
+        description:
+          "Estimate the total wire length and each leg of a half-wave dipole in metric and US units. Use measured resonance to see how much to trim or add to each side.",
+      },
+      es: {
+        name: "Calculadora de longitud de antena dipolo",
+        description:
+          "Estima la longitud total y la de cada brazo de un dipolo de media onda. Usa la frecuencia de resonancia medida para calcular cuánto cortar o añadir a cada lado.",
+      },
+      fr: {
+        name: "Calcul de la longueur d’une antenne dipôle",
+        description:
+          "Estimez la longueur totale et celle de chaque brin d’un dipôle demi-onde. La fréquence de résonance mesurée indique de combien raccourcir ou allonger chaque brin.",
+      },
+      he: {
+        name: "מחשבון אורך אנטנת דיפול",
+        description:
+          "העריכו אורך תיל כולל ואורך כל זרוע בדיפול חצי גל, והשתמשו בתהודה מדודה לחישוב ההתאמה.",
+      },
+      hi: {
+        name: "डाइपोल एंटीना की लंबाई का कैलकुलेटर",
+        description:
+          "अर्ध-तरंग डाइपोल के कुल तार और प्रत्येक भुजा की लंबाई अनुमानित करें और मापे अनुनाद से समायोजन जानें।",
+      },
+      id: {
+        name: "Kalkulator Panjang Antena Dipol",
+        description:
+          "Perkirakan panjang kawat total dan setiap lengan dipol setengah gelombang, lalu gunakan resonansi terukur untuk penyesuaian.",
+      },
+      it: {
+        name: "Calcolo della lunghezza di un’antenna a dipolo",
+        description:
+          "Stima la lunghezza totale e quella di ogni braccio di un dipolo a mezz’onda. Usa la risonanza misurata per calcolare quanto accorciare o allungare ogni lato.",
+      },
+      ja: {
+        name: "ダイポールアンテナの長さ計算",
+        description:
+          "半波長ダイポールのワイヤー全長と片側の長さをメートルとフィートで推定。実測共振周波数から各側の調整量を求めます。",
+      },
+      ko: {
+        name: "다이폴 안테나 길이 계산기",
+        description:
+          "반파장 다이폴의 전체 도선과 각 팔 길이를 미터와 피트 단위로 추정합니다. 측정 공진 주파수로 양쪽 조정량을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Panjang Antena Dipol",
+        description:
+          "Anggarkan panjang wayar keseluruhan dan setiap lengan dipol separuh gelombang, kemudian gunakan frekuensi resonans yang diukur untuk pelarasan.",
+      },
+      nl: {
+        name: "Lengte van een dipoolantenne berekenen",
+        description:
+          "Bereken de totale draadlengte en de lengte per been van een halvegolfdipool. Bereken met de gemeten resonantiefrequentie hoeveel je per zijde moet inkorten of verlengen.",
+      },
+      no: {
+        name: "Beregn lengden på en dipolantenne",
+        description:
+          "Anslå total ledningslengde og hvert bein i en halvbølgedipol i metriske og amerikanske enheter. Bruk målt resonans til å finne hvor mye hver side bør forkortes eller forlenges.",
+      },
+      pl: {
+        name: "Kalkulator długości anteny dipolowej",
+        description:
+          "Oblicz długość całego dipola półfalowego i każdego z ramion. Na podstawie zmierzonej częstotliwości rezonansowej sprawdź, o ile skrócić lub wydłużyć każdą stronę.",
+      },
+      pt: {
+        name: "Calculadora de comprimento de antena dipolo",
+        description:
+          "Estime o comprimento total e o de cada braço de um dipolo de meia onda. Use a frequência de ressonância medida para calcular quanto cortar ou adicionar em cada lado.",
+      },
+      ru: {
+        name: "Калькулятор длины дипольной антенны",
+        description:
+          "Оцените общую длину провода и каждого плеча полуволнового диполя в метрах и футах. По измеренной частоте резонанса узнайте, насколько укоротить или удлинить каждую сторону.",
+      },
+      sv: {
+        name: "Beräkna dipolantennens längd",
+        description:
+          "Uppskatta total trådlängd och varje ben på en halvvågsdipol i metriska och amerikanska enheter. Använd uppmätt resonans för att se hur mycket varje sida ska kortas eller förlängas.",
+      },
+      th: {
+        name: "เครื่องคำนวณความยาวสายอากาศไดโพล",
+        description:
+          "ประมาณความยาวสายรวมและแต่ละข้างของไดโพลครึ่งคลื่นในหน่วยเมตริกและสหรัฐ ใช้ความถี่เรโซแนนซ์ที่วัดได้เพื่อหาปริมาณตัดหรือเพิ่มแต่ละด้าน",
+      },
+      tr: {
+        name: "Dipol Anten Uzunluğu Hesaplayıcı",
+        description:
+          "Yarım dalga dipolün toplam tel ve kol uzunluğunu tahmin edin. Ölçülen rezonansla her tarafta ne kadar kısaltma veya uzatma gerektiğini görün.",
+      },
+      vi: {
+        name: "Máy tính chiều dài anten lưỡng cực",
+        description:
+          "Ước tính tổng chiều dài dây và mỗi nhánh của anten lưỡng cực nửa bước sóng theo mét và feet. Dùng tần số cộng hưởng đo được để biết cần cắt hoặc nối thêm mỗi bên.",
+      },
+      "zh-CN": {
+        name: "偶极子天线长度计算器",
+        description:
+          "估算半波偶极子天线的总导线长度和每臂长度，同时显示米和英尺等单位。根据实测谐振频率估算每侧需剪短或加长多少。",
+      },
+      "zh-TW": {
+        name: "偶極天線長度計算機",
+        description:
+          "估算半波偶極天線的總導線長度和每臂長度，同時顯示公尺和英尺等單位。根據實測諧振頻率估算每側需剪短或加長多少。",
+      },
+    },
+  },
+  {
     slug: "discord-timestamp-generator",
     category: "time",
     icon: "messages-square",

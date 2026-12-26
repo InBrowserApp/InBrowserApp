@@ -1,0 +1,4 @@
+{
+  "name": "Dipole Antenna Length Calculator",
+  "description": "Estimate the total wire length and each leg of a half-wave dipole in metric and US units. Use measured resonance to see how much to trim or add to each side."
+}

@@ -1,0 +1,23 @@
+{
+  "target": "Frequência desejada",
+  "retune": "Ajustar um dipolo existente",
+  "measured": "Frequência de ressonância medida",
+  "current": "Comprimento atual de um braço",
+  "unit": "Unidade de comprimento",
+  "example": "Exemplo",
+  "clear": "Limpar",
+  "invalid": "Insira um número decimal positivo sem separadores de milhares.",
+  "range": "Use um valor entre 0,000001 e 1000000.",
+  "prompt": "Insira a frequência para estimar os comprimentos do fio.",
+  "incomplete": "Preencha os três valores para calcular o ajuste.",
+  "leg": "Comprimento de cada braço",
+  "total": "Comprimento total do fio",
+  "trim": "Encurtar cada braço em",
+  "add": "Alongar cada braço em",
+  "same": "Na meta. Nenhuma mudança de comprimento necessária.",
+  "hint": "Deixe fio extra nas duas pontas. Meça a ressonância no local antes de cortar.",
+  "tuneHint": "Ajuste as duas pontas igualmente em pequenos passos e meça novamente.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

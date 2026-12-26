@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator długości anteny dipolowej",
+  "description": "Oblicz długość całego dipola półfalowego i każdego z ramion. Na podstawie zmierzonej częstotliwości rezonansowej sprawdź, o ile skrócić lub wydłużyć każdą stronę."
+}

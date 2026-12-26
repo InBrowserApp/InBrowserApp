@@ -1,0 +1,23 @@
+{
+  "target": "Target frequency",
+  "retune": "Adjust an existing dipole",
+  "measured": "Measured resonant frequency",
+  "current": "Current length of one leg",
+  "unit": "Length unit",
+  "example": "Example",
+  "clear": "Clear",
+  "invalid": "Enter a positive decimal number without thousands separators.",
+  "range": "Use a value between 0.000001 and 1000000.",
+  "prompt": "Enter the frequency to estimate wire lengths.",
+  "incomplete": "Fill in all three values to calculate the adjustment.",
+  "leg": "Length of each leg",
+  "total": "Total wire length",
+  "trim": "Shorten each leg by",
+  "add": "Lengthen each leg by",
+  "same": "On target. No length change needed.",
+  "hint": "Leave extra wire at both ends. Measure resonance in place before trimming.",
+  "tuneHint": "Adjust both ends equally in small steps and measure again.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

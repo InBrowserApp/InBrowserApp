@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de longitud de antena dipolo",
+  "description": "Estima la longitud total y la de cada brazo de un dipolo de media onda. Usa la frecuencia de resonancia medida para calcular cuánto cortar o añadir a cada lado."
+}

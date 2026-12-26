@@ -323,6 +323,7 @@
     "@tool/dice-roller": "workspace:*",
     "@tool/dicom-viewer": "workspace:*",
     "@tool/dimensional-weight-calculator": "workspace:*",
+    "@tool/dipole-antenna-length-calculator": "workspace:*",
     "@tool/discord-timestamp-generator": "workspace:*",
     "@tool/discount-calculator": "workspace:*",
     "@tool/distance-and-midpoint-calculator": "workspace:*",
