@@ -21,6 +21,6 @@
   "sizeError": "Enter a positive measurement up to 1,000 mm.",
   "countError": "Enter a multiple of 4 from 8 to 64.",
   "holeError": "Enter a hub hole diameter from 1 to 5 mm.",
-  "pcdError": "The flange diameter must exceed the hole diameter and be smaller than the ERD.",
+  "pcdError": "Leave space between adjacent holes and keep their outer edges inside the ERD.",
   "crossError": "Enter a whole number from 0 to {max}."
 }

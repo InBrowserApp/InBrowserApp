@@ -21,6 +21,6 @@
   "sizeError": "Nhập kích thước lớn hơn 0 và không quá 1.000 mm.",
   "countError": "Nhập bội số của 4 từ 8 đến 64.",
   "holeError": "Nhập đường kính lỗ moay-ơ từ 1 đến 5 mm.",
-  "pcdError": "Đường kính mặt bích phải lớn hơn đường kính lỗ và nhỏ hơn ERD.",
+  "pcdError": "Cần có khoảng hở giữa các lỗ liền kề và mép ngoài của lỗ phải nằm trong vòng tròn ERD.",
   "crossError": "Nhập số nguyên từ 0 đến {max}."
 }

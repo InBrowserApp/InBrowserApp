@@ -21,6 +21,6 @@
   "sizeError": "Saisissez une mesure positive jusqu’à 1 000 mm.",
   "countError": "Saisissez un multiple de 4 entre 8 et 64.",
   "holeError": "Saisissez un diamètre de trou de moyeu entre 1 et 5 mm.",
-  "pcdError": "Le diamètre du flasque doit dépasser celui du trou et être inférieur à l’ERD.",
+  "pcdError": "Laissez un espace entre les trous voisins. Leurs bords extérieurs doivent rester à l’intérieur du cercle défini par l’ERD.",
   "crossError": "Saisissez un entier entre 0 et {max}."
 }

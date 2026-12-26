@@ -21,6 +21,6 @@
   "sizeError": "Digite uma medida positiva de até 1.000 mm.",
   "countError": "Digite um múltiplo de 4 entre 8 e 64.",
   "holeError": "Digite um diâmetro de furo do cubo entre 1 e 5 mm.",
-  "pcdError": "O diâmetro da flange deve ser maior que o do furo e menor que o ERD.",
+  "pcdError": "Deixe espaço entre os furos vizinhos. As bordas externas devem ficar dentro do círculo definido pelo ERD.",
   "crossError": "Digite um número inteiro de 0 a {max}."
 }

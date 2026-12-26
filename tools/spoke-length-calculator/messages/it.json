@@ -21,6 +21,6 @@
   "sizeError": "Inserisci una misura positiva fino a 1.000 mm.",
   "countError": "Inserisci un multiplo di 4 da 8 a 64.",
   "holeError": "Inserisci un diametro del foro del mozzo da 1 a 5 mm.",
-  "pcdError": "Il diametro della flangia deve superare quello del foro ed essere inferiore all’ERD.",
+  "pcdError": "Lascia spazio tra i fori adiacenti. I bordi esterni devono rimanere all’interno del cerchio definito dall’ERD.",
   "crossError": "Inserisci un numero intero da 0 a {max}."
 }

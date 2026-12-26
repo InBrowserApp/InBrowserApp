@@ -21,6 +21,6 @@
   "sizeError": "1.000 mm’ye kadar pozitif bir ölçü girin.",
   "countError": "8 ile 64 arasında 4’ün katı bir sayı girin.",
   "holeError": "1 ile 5 mm arasında bir göbek deliği çapı girin.",
-  "pcdError": "Flanş çapı delik çapından büyük, ERD değerinden küçük olmalıdır.",
+  "pcdError": "Bitişik delikler arasında boşluk bırakın. Deliklerin dış kenarları ERD çemberinin içinde kalmalıdır.",
   "crossError": "0 ile {max} arasında bir tam sayı girin."
 }

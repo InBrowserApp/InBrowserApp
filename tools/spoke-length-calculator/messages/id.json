@@ -21,6 +21,6 @@
   "sizeError": "Masukkan ukuran positif hingga 1.000 mm.",
   "countError": "Masukkan kelipatan 4 dari 8 hingga 64.",
   "holeError": "Masukkan diameter lubang hub 1 hingga 5 mm.",
-  "pcdError": "Diameter flens harus lebih besar dari diameter lubang dan lebih kecil dari ERD.",
+  "pcdError": "Sisakan jarak antara lubang yang bersebelahan dan pastikan tepi luar lubang berada di dalam lingkaran ERD.",
   "crossError": "Masukkan bilangan bulat dari 0 hingga {max}."
 }

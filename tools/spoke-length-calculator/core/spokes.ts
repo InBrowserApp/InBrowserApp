@@ -24,9 +24,8 @@ type ErrorKey =
 export function calculate(input: Record<Field, string>, lang: string) {
   const errors: Partial<Record<Field, ErrorKey>> = {}
   function read(key: Field, error: ErrorKey, valid: (n: number) => boolean) {
-    const raw = input[key].trim()
-    if (!raw) return NaN
-    const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
+    const parsed = parseDecimalText(input[key], lang, { allowGrouping: false })
+    if (parsed.kind === "empty") return NaN
     if (parsed.kind === "valid" && !/[eE]/.test(parsed.value)) {
       const n = Number(parsed.value)
       if (valid(n)) return n
@@ -43,11 +42,13 @@ export function calculate(input: Record<Field, string>, lang: string) {
     (n) => n >= 8 && n <= 64 && n % 4 === 0
   )
   const max = count ? Math.floor(count / 8) : 8
+  // Adjacent hole centers on one flange are a chord one hole pitch apart.
+  const pitchFactor = Math.sin((2 * Math.PI) / count)
   function length(side: "left" | "right") {
     const pcd = read(
       `${side}Pcd`,
       "pcdError",
-      (n) => size(n) && !(n <= hole || n + hole >= erd)
+      (n) => size(n) && !(n * pitchFactor <= hole || n + hole >= erd)
     )
     const d = read(`${side}Distance`, "sizeError", size)
     const cross = read(

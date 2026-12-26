@@ -21,6 +21,6 @@
   "sizeError": "Vul een positieve maat tot 1.000 mm in.",
   "countError": "Vul een veelvoud van 4 van 8 tot 64 in.",
   "holeError": "Vul een naafgatdiameter van 1 tot 5 mm in.",
-  "pcdError": "De flensdiameter moet groter zijn dan de gatdiameter en kleiner dan de ERD.",
+  "pcdError": "Laat ruimte tussen aangrenzende gaten. De buitenranden moeten binnen de ERD-cirkel vallen.",
   "crossError": "Vul een geheel getal van 0 tot {max} in."
 }

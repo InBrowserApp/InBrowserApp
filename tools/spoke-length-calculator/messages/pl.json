@@ -21,6 +21,6 @@
   "sizeError": "Wpisz dodatni wymiar do 1000 mm.",
   "countError": "Wpisz wielokrotność 4 od 8 do 64.",
   "holeError": "Wpisz średnicę otworu piasty od 1 do 5 mm.",
-  "pcdError": "Średnica kołnierza musi być większa od średnicy otworu i mniejsza od ERD.",
+  "pcdError": "Zachowaj odstęp między sąsiednimi otworami. Ich zewnętrzne krawędzie muszą leżeć wewnątrz okręgu ERD.",
   "crossError": "Wpisz liczbę całkowitą od 0 do {max}."
 }

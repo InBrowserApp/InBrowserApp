@@ -41,7 +41,7 @@ test("matches the 36 spoke, 60 degree reference geometry with localized measurem
     calculate({ ...example("ar"), hole: "٢٫٦" }, "ar").result?.left
   ).toBeCloseTo(290.945, 3)
 })
-test("rejects invalid dimensions, asymmetric counts and excess crossings", () => {
+test("rejects invalid dimensions, unsupported counts and excess crossings", () => {
   for (const [key, value] of Object.entries({
     count: "18",
     erd: "-10",
@@ -65,7 +65,9 @@ test("updates the crossing limit and clears stale results before restoring the e
   render(<Client messages={m} lang="en" />)
   screen.getByText("290.9 mm")
   const change = (value: string) =>
-    fireEvent.change(screen.getByLabelText(m.count), { target: { value } })
+    fireEvent.change(screen.getByLabelText(m.count, { exact: false }), {
+      target: { value },
+    })
   change("20")
   expect(screen.getAllByRole("alert").map((p) => p.textContent)).toEqual(
     Array(2).fill(m.crossError.replace("{max}", "2"))
@@ -80,4 +82,17 @@ test("updates the crossing limit and clears stale results before restoring the e
   screen.getByText(m.empty)
   fireEvent.click(screen.getByRole("button", { name: m.reset }))
   screen.getByText("290.3 mm")
+})
+
+test("rejects overlapping spoke holes and holes reaching the rim", () => {
+  const input = example("en")
+  const { result, errors } = calculate(
+    { ...input, leftPcd: "5.8", rightPcd: "598" },
+    "en"
+  )
+  expect(result).toBeNull()
+  expect(errors).toEqual({ leftPcd: "pcdError", rightPcd: "pcdError" })
+  expect(
+    calculate({ ...input, leftPcd: "13.4", rightPcd: "597.3" }, "en").result
+  ).not.toBeNull()
 })

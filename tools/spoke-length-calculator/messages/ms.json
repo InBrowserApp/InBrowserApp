@@ -21,6 +21,6 @@
   "sizeError": "Masukkan ukuran positif sehingga 1,000 mm.",
   "countError": "Masukkan gandaan 4 dari 8 hingga 64.",
   "holeError": "Masukkan diameter lubang hab dari 1 hingga 5 mm.",
-  "pcdError": "Diameter bebibir mesti lebih besar daripada diameter lubang dan lebih kecil daripada ERD.",
+  "pcdError": "Tinggalkan ruang antara lubang bersebelahan dan pastikan tepi luar lubang berada di dalam bulatan ERD.",
   "crossError": "Masukkan nombor bulat dari 0 hingga {max}."
 }

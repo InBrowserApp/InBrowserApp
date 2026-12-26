@@ -28,9 +28,11 @@ export default function SpokeLengthCalculator({
       maximumFractionDigits: 1,
     }) + " mm"
   const quantity = result?.quantity.toLocaleString(lang)
-  const copy = result
+  const lengths =
+    result && sides.map((side) => ({ side, value: length(result[side]) }))
+  const copy = lengths
     ? [
-        ...sides.map((side) => m[side] + "\t" + length(result[side])),
+        ...lengths.map(({ side, value }) => m[side] + "\t" + value),
         m.quantity + "\t" + quantity,
       ].join("\n")
     : ""
@@ -47,6 +49,14 @@ export default function SpokeLengthCalculator({
         <label className="self-end text-sm font-medium" htmlFor={name}>
           {label}
           {!integer && " (mm)"}
+          {key === "count" && (
+            <>
+              {" "}
+              <bdi dir="ltr" className="whitespace-nowrap">
+                (8, 12, …, 64)
+              </bdi>
+            </>
+          )}
         </label>
         <div className="grid min-w-0 content-start gap-1.5">
           <Input
@@ -118,7 +128,6 @@ export default function SpokeLengthCalculator({
           <ToolCopyButton
             key={copy}
             value={copy}
-            disabled={!result}
             className={action}
             copyLabel={m.copy}
             copiedLabel={m.copied}
@@ -126,13 +135,13 @@ export default function SpokeLengthCalculator({
           />
         </div>
         <div role="status">
-          {result ? (
+          {lengths ? (
             <dl className="grid gap-4 tabular-nums">
-              {sides.map((side) => (
+              {lengths.map(({ side, value }) => (
                 <div key={side} className={bar}>
                   <dt>{m[side]}</dt>
                   <dd className="text-2xl font-semibold">
-                    <bdi dir="ltr">{length(result[side])}</bdi>
+                    <bdi dir="ltr">{value}</bdi>
                   </dd>
                 </div>
               ))}

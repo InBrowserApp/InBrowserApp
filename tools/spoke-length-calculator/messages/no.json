@@ -21,6 +21,6 @@
   "sizeError": "Skriv inn et positivt mål på høyst 1 000 mm.",
   "countError": "Skriv inn et multiplum av 4 fra 8 til 64.",
   "holeError": "Skriv inn en hull­diameter i navet fra 1 til 5 mm.",
-  "pcdError": "Flensdiameteren må være større enn hulldiameteren og mindre enn ERD.",
+  "pcdError": "La det være plass mellom nabohullene. Ytterkantene må ligge innenfor ERD-sirkelen.",
   "crossError": "Skriv inn et heltall fra 0 til {max}."
 }

@@ -21,6 +21,6 @@
   "sizeError": "Introduce una medida positiva de hasta 1000 mm.",
   "countError": "Introduce un múltiplo de 4 entre 8 y 64.",
   "holeError": "Introduce un diámetro de agujero del buje entre 1 y 5 mm.",
-  "pcdError": "El diámetro de la brida debe ser mayor que el del agujero y menor que el ERD.",
+  "pcdError": "Deja espacio entre los orificios contiguos. Sus bordes exteriores deben quedar dentro del círculo definido por el ERD.",
   "crossError": "Introduce un número entero de 0 a {max}."
 }

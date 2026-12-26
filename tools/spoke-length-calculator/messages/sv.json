@@ -21,6 +21,6 @@
   "sizeError": "Ange ett positivt mått upp till 1 000 mm.",
   "countError": "Ange en multipel av 4 från 8 till 64.",
   "holeError": "Ange en diameter för navhålet från 1 till 5 mm.",
-  "pcdError": "Flänsdiametern måste vara större än håldiametern och mindre än ERD.",
+  "pcdError": "Lämna utrymme mellan intilliggande hål. Ytterkanterna måste ligga innanför ERD-cirkeln.",
   "crossError": "Ange ett heltal från 0 till {max}."
 }
