@@ -93,6 +93,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-border-to-image",
   },
   {
+    category: "image",
+    name: "Add Grid to Image",
+    slug: "add-grid-to-image",
+  },
+  {
     category: "text",
     name: "Add Line Numbers to Text",
     slug: "add-line-numbers",

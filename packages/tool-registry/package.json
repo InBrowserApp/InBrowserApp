@@ -25,6 +25,7 @@
     "@tool/acceleration-calculator": "workspace:*",
     "@tool/acid-base-titration-curve": "workspace:*",
     "@tool/add-border-to-image": "workspace:*",
+    "@tool/add-grid-to-image": "workspace:*",
     "@tool/add-line-numbers": "workspace:*",
     "@tool/add-prefix-suffix": "workspace:*",
     "@tool/adler32-hash-text-or-file": "workspace:*",

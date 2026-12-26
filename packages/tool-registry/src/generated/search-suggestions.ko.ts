@@ -93,6 +93,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-border-to-image",
   },
   {
+    category: "image",
+    name: "이미지에 격자 추가",
+    slug: "add-grid-to-image",
+  },
+  {
     category: "text",
     name: "텍스트에 줄 번호 매기기",
     slug: "add-line-numbers",

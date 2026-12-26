@@ -93,6 +93,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-border-to-image",
   },
   {
+    category: "image",
+    name: "Ajouter une grille à une image",
+    slug: "add-grid-to-image",
+  },
+  {
     category: "text",
     name: "Ajouter des numéros de ligne à un texte",
     slug: "add-line-numbers",

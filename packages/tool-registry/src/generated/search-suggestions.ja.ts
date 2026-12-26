@@ -93,6 +93,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-border-to-image",
   },
   {
+    category: "image",
+    name: "画像にグリッドを追加",
+    slug: "add-grid-to-image",
+  },
+  {
     category: "text",
     name: "テキストに行番号を付ける",
     slug: "add-line-numbers",

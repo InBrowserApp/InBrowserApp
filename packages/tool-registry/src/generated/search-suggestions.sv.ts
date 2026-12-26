@@ -93,6 +93,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-border-to-image",
   },
   {
+    category: "image",
+    name: "Lägg rutnät på bild",
+    slug: "add-grid-to-image",
+  },
+  {
     category: "text",
     name: "Lägg till radnummer i text",
     slug: "add-line-numbers",

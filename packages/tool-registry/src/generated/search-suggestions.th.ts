@@ -93,6 +93,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-border-to-image",
   },
   {
+    category: "image",
+    name: "เพิ่มกริดบนภาพ",
+    slug: "add-grid-to-image",
+  },
+  {
     category: "text",
     name: "ใส่หมายเลขบรรทัดให้ข้อความ",
     slug: "add-line-numbers",

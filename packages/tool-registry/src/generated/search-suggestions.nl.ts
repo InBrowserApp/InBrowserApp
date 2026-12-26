@@ -93,6 +93,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-border-to-image",
   },
   {
+    category: "image",
+    name: "Raster op afbeelding plaatsen",
+    slug: "add-grid-to-image",
+  },
+  {
     category: "text",
     name: "Regelnummers toevoegen aan tekst",
     slug: "add-line-numbers",
