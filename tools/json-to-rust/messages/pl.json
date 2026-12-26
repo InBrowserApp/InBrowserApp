@@ -1,0 +1,20 @@
+{
+  "input": "Dane JSON",
+  "paste": "Wklej obiekt lub tablicę JSON",
+  "sample": "Użyj przykładu",
+  "clear": "Wyczyść",
+  "open": "Otwórz JSON",
+  "output": "Kod Rust",
+  "name": "Nazwa typu głównego",
+  "copy": "Kopiuj kod",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się",
+  "download": "Pobierz .rs",
+  "empty": "Wklej JSON lub wczytaj przykład, aby wygenerować struktury Rust.",
+  "invalid": "Sprawdź składnię JSON i usuń zduplikowane klucze.",
+  "root": "Użyj obiektu lub tablicy JSON.",
+  "badName": "Użyj niezarezerwowanej nazwy zaczynającej się od A–Z. Wpisz do 64 liter ASCII, cyfr lub podkreśleń.",
+  "limit": "Użyj mniejszego przykładu. Limity obejmują 1 MiB, 32 poziomy, 2000 pól i 200 struktur.",
+  "read": "Nie udało się odczytać pliku. Spróbuj innego pliku JSON.",
+  "unknown": "Sprawdź pola oznaczone serde_json::Value. Przykład nie pozwala bezpiecznie ustalić konkretnego typu."
+}

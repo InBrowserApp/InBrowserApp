@@ -79615,6 +79615,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "json-to-rust",
+    category: "json",
+    icon: "braces",
+    tags: [
+      "JSON to Rust",
+      "Serde",
+      "Rust struct generator",
+      "serde_json",
+      "Deserialize",
+      "Serialize",
+      "API response",
+      "Rust types",
+    ],
+    locales: {
+      ar: {
+        name: "محول JSON إلى بنى Rust",
+        description:
+          "أنشئ بنى Rust باستخدام Serde من JSON، واستنتج الحقول الاختيارية والأنواع المتداخلة مع الحفاظ على المفاتيح.",
+      },
+      de: {
+        name: "JSON in Rust-Strukturen",
+        description:
+          "Erzeuge Rust-Strukturen mit Serde aus einem JSON-Objekt oder Array. Leite optionale Felder und verschachtelte Typen ab, erhalte JSON-Schlüssel und lade eine .rs-Datei herunter.",
+      },
+      en: {
+        name: "JSON to Rust Struct Converter",
+        description:
+          "Generate Rust structs with Serde from a JSON object or array. Infer optional fields and nested types, preserve JSON keys and download a .rs file.",
+      },
+      es: {
+        name: "Convertir JSON a structs Rust",
+        description:
+          "Genera structs Rust con Serde desde un objeto o matriz JSON. Deduce campos opcionales y tipos anidados, conserva claves y descarga un archivo .rs.",
+      },
+      fr: {
+        name: "Convertir JSON en structures Rust",
+        description:
+          "Générez des structures Rust avec Serde depuis un objet ou tableau JSON. Déduisez champs facultatifs et types imbriqués, conservez les clés et téléchargez un fichier .rs.",
+      },
+      he: {
+        name: "ממיר JSON למבני Rust",
+        description:
+          "צרו מבני Rust עם Serde מ־JSON, הסיקו שדות אופציונליים וטיפוסים מקוננים ושמרו על המפתחות.",
+      },
+      hi: {
+        name: "JSON से Rust Struct कन्वर्टर",
+        description:
+          "JSON ऑब्जेक्ट या ऐरे से Serde सहित Rust struct बनाएँ। वैकल्पिक फ़ील्ड और नेस्टेड प्रकार अनुमानित कर कुंजियाँ सुरक्षित रखें।",
+      },
+      id: {
+        name: "Konverter JSON ke Rust Struct",
+        description:
+          "Buat struct Rust dengan Serde dari objek atau array JSON. Simpulkan bidang opsional dan tipe bertingkat serta pertahankan kunci.",
+      },
+      it: {
+        name: "Convertire JSON in struct Rust",
+        description:
+          "Genera struct Rust con Serde da un oggetto o array JSON. Deduce campi facoltativi e tipi annidati, conserva le chiavi e scarica un file .rs.",
+      },
+      ja: {
+        name: "JSONからRust構造体への変換",
+        description:
+          "JSONオブジェクトや配列からSerdeを使うRust構造体を生成。オプションフィールドとネストした型を推論し、JSONキーを保持して.rsファイルを保存します。",
+      },
+      ko: {
+        name: "JSON을 Rust 구조체로 변환",
+        description:
+          "JSON 객체나 배열에서 Serde를 사용하는 Rust 구조체를 생성합니다. 선택적 필드와 중첩 타입을 추론하고 JSON 키를 유지해 .rs 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar JSON kepada Rust Struct",
+        description:
+          "Jana struct Rust dengan Serde daripada objek atau tatasusunan JSON. Inferens medan pilihan dan jenis bersarang serta kekalkan kunci.",
+      },
+      nl: {
+        name: "JSON naar Rust-structs",
+        description:
+          "Genereer Rust-structs met Serde uit een JSON-object of array. Leid optionele velden en geneste typen af, behoud JSON-sleutels en download een .rs-bestand.",
+      },
+      no: {
+        name: "JSON til Rust-strukturer",
+        description:
+          "Generer Rust-strukturer med Serde fra et JSON-objekt eller en array. Utled valgfrie felt og nøstede typer, behold JSON-nøkler og last ned en .rs-fil.",
+      },
+      pl: {
+        name: "JSON na struktury Rust",
+        description:
+          "Generuj struktury Rust z Serde z obiektu lub tablicy JSON. Wnioskuj pola opcjonalne i zagnieżdżone typy, zachowaj klucze JSON i pobierz plik .rs.",
+      },
+      pt: {
+        name: "Converter JSON em structs Rust",
+        description:
+          "Gere structs Rust com Serde a partir de objeto ou array JSON. Infira campos opcionais e tipos aninhados, preserve chaves e baixe um arquivo .rs.",
+      },
+      ru: {
+        name: "JSON в структуры Rust",
+        description:
+          "Создавайте структуры Rust с Serde из объекта или массива JSON. Определяйте необязательные поля и вложенные типы, сохраняйте ключи JSON и скачивайте файл .rs.",
+      },
+      sv: {
+        name: "JSON till Rust-strukturer",
+        description:
+          "Generera Rust-strukturer med Serde från ett JSON-objekt eller en array. Härled valfria fält och nästlade typer, behåll JSON-nycklar och ladda ner en .rs-fil.",
+      },
+      th: {
+        name: "แปลง JSON เป็น Rust Struct",
+        description:
+          "สร้าง Rust struct ด้วย Serde จากออบเจ็กต์หรืออาร์เรย์ JSON อนุมานฟิลด์ทางเลือกและชนิดซ้อน รักษาคีย์ JSON และดาวน์โหลดไฟล์ .rs",
+      },
+      tr: {
+        name: "JSON’dan Rust Yapısına Dönüştürücü",
+        description:
+          "JSON nesnesi veya dizisinden Serde ile Rust yapıları oluşturun. İsteğe bağlı alanları ve iç içe türleri çıkarın, anahtarları koruyun ve .rs indirin.",
+      },
+      vi: {
+        name: "Chuyển JSON thành Rust Struct",
+        description:
+          "Tạo Rust struct với Serde từ đối tượng hoặc mảng JSON. Suy luận trường tùy chọn và kiểu lồng nhau, giữ khóa JSON và tải tệp .rs.",
+      },
+      "zh-CN": {
+        name: "JSON 转 Rust 结构体",
+        description:
+          "从 JSON 对象或数组生成使用 Serde 的 Rust 结构体，推断可选字段和嵌套类型，保留 JSON 键并下载 .rs 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 Rust 結構體",
+        description:
+          "從 JSON 物件或陣列產生使用 Serde 的 Rust 結構體，推斷選填欄位和巢狀型別，保留 JSON 鍵並下載 .rs 檔案。",
+      },
+    },
+  },
+  {
     slug: "json-to-sql-insert-converter",
     category: "json",
     secondaryCategories: ["developer"],

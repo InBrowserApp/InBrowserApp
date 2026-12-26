@@ -1,0 +1,4 @@
+{
+  "name": "JSON in Rust-Strukturen",
+  "description": "Erzeuge Rust-Strukturen mit Serde aus einem JSON-Objekt oder Array. Leite optionale Felder und verschachtelte Typen ab, erhalte JSON-Schlüssel und lade eine .rs-Datei herunter."
+}

@@ -1,0 +1,20 @@
+{
+  "input": "JSON-Eingabe",
+  "paste": "JSON-Objekt oder Array einfügen",
+  "sample": "Beispiel verwenden",
+  "clear": "Leeren",
+  "open": "JSON öffnen",
+  "output": "Rust-Code",
+  "name": "Name des Wurzeltyps",
+  "copy": "Code kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "download": ".rs herunterladen",
+  "empty": "Füge JSON ein oder lade das Beispiel, um Rust-Strukturen zu erzeugen.",
+  "invalid": "Prüfe die JSON-Syntax und entferne doppelte Schlüssel.",
+  "root": "Verwende ein JSON-Objekt oder Array.",
+  "badName": "Verwende einen nicht reservierten Namen, der mit A–Z beginnt. Gib höchstens 64 ASCII-Buchstaben, Ziffern oder Unterstriche ein.",
+  "limit": "Verwende ein kleineres Beispiel. Die Grenzen umfassen 1 MiB, 32 Ebenen, 2.000 Felder und 200 Strukturen.",
+  "read": "Die Datei konnte nicht gelesen werden. Versuche eine andere JSON-Datei.",
+  "unknown": "Prüfe mit serde_json::Value markierte Felder. Das Beispiel erlaubt keine sichere Bestimmung eines genaueren Typs."
+}

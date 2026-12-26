@@ -1,0 +1,4 @@
+{
+  "name": "JSON을 Rust 구조체로 변환",
+  "description": "JSON 객체나 배열에서 Serde를 사용하는 Rust 구조체를 생성합니다. 선택적 필드와 중첩 타입을 추론하고 JSON 키를 유지해 .rs 파일을 다운로드하세요."
+}

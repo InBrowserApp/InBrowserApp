@@ -1,0 +1,4 @@
+{
+  "name": "JSON till Rust-strukturer",
+  "description": "Generera Rust-strukturer med Serde från ett JSON-objekt eller en array. Härled valfria fält och nästlade typer, behåll JSON-nycklar och ladda ner en .rs-fil."
+}

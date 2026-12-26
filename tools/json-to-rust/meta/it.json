@@ -1,0 +1,4 @@
+{
+  "name": "Convertire JSON in struct Rust",
+  "description": "Genera struct Rust con Serde da un oggetto o array JSON. Deduce campi facoltativi e tipi annidati, conserva le chiavi e scarica un file .rs."
+}
