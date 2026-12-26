@@ -63,6 +63,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ab-test-significance-calculator",
   },
   {
+    category: "finance",
+    name: "ABA-routingnummer controleren",
+    slug: "aba-routing-number-validator",
+  },
+  {
     category: "music",
     name: "Voorvertoner voor ABC-notatie",
     slug: "abc-notation-previewer",

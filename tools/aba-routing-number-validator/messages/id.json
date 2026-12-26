@@ -1,0 +1,19 @@
+{
+  "label": "Nomor routing AS",
+  "hint": "Masukkan hanya nomor routing, jangan masukkan nomor rekening. Spasi dan tanda hubung diperbolehkan.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "copy": "Salin angka",
+  "copied": "Tersalin",
+  "failed": "Tidak dapat menyalin",
+  "pass": "Format dan checksum lolos",
+  "length": "Masukkan semua sembilan digit, termasuk nol di depan.",
+  "characters": "Gunakan angka saja; spasi atau tanda hubung boleh disisipkan di antara angka.",
+  "zeros": "Sembilan nol adalah nilai pengisi, bukan nomor routing.",
+  "prefix": "Dua digit pertama ini dicadangkan. Periksa nomornya dengan bank Anda.",
+  "checksum": "Digit pemeriksa tidak cocok. Periksa kembali semua sembilan digit.",
+  "symbol": "Simbol routing Federal Reserve",
+  "institution": "Pengidentifikasi institusi ABA",
+  "digit": "Digit pemeriksa",
+  "note": "Pemeriksaan ini tidak dapat memastikan penetapan nomor kepada bank atau kelayakannya untuk ACH atau transfer kawat. Konfirmasikan instruksi pembayaran dengan bank Anda."
+}

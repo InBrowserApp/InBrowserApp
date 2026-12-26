@@ -1,0 +1,19 @@
+{
+  "label": "Numéro de routage américain",
+  "hint": "Saisissez uniquement le numéro de routage, jamais le numéro de compte. Les espaces et les traits d’union sont acceptés.",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "copy": "Copier les chiffres",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "pass": "Format et clé de contrôle corrects",
+  "length": "Saisissez les neuf chiffres, y compris les zéros initiaux.",
+  "characters": "Utilisez uniquement des chiffres, éventuellement séparés par des espaces ou des traits d’union.",
+  "zeros": "Neuf zéros constituent une valeur fictive et non un numéro de routage.",
+  "prefix": "Ces deux premiers chiffres sont réservés. Vérifiez le numéro auprès de votre banque.",
+  "checksum": "La clé de contrôle ne correspond pas. Vérifiez les neuf chiffres.",
+  "symbol": "Code de routage de la Réserve fédérale",
+  "institution": "Identifiant ABA de l’établissement",
+  "digit": "Clé de contrôle",
+  "note": "Ce contrôle ne confirme ni l’attribution à une banque ni la prise en charge des virements ACH ou Wire. Vérifiez les instructions de paiement auprès de votre banque."
+}

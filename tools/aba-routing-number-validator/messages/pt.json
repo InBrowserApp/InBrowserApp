@@ -1,0 +1,19 @@
+{
+  "label": "Routing number dos EUA",
+  "hint": "Informe apenas o routing number, nunca o número da conta. Espaços e hífens são aceitos.",
+  "example": "Experimentar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar dígitos",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar",
+  "pass": "Formato e dígito verificador aprovados",
+  "length": "Informe os nove dígitos, incluindo zeros iniciais.",
+  "characters": "Use apenas dígitos, com espaços ou hífens opcionais entre eles.",
+  "zeros": "Nove zeros são um marcador, não um routing number.",
+  "prefix": "Os dois primeiros dígitos são reservados. Confira o número com seu banco.",
+  "checksum": "O dígito verificador não confere. Revise os nove dígitos.",
+  "symbol": "Símbolo de roteamento do Federal Reserve",
+  "institution": "Identificador da instituição ABA",
+  "digit": "Dígito verificador",
+  "note": "Esta verificação não confirma a atribuição a um banco nem a elegibilidade para ACH ou transferências bancárias. Confirme as instruções de pagamento com seu banco."
+}

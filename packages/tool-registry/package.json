@@ -19,6 +19,7 @@
     "@tool/555-timer-calculator": "workspace:*",
     "@tool/7z-to-zip-converter": "workspace:*",
     "@tool/ab-test-significance-calculator": "workspace:*",
+    "@tool/aba-routing-number-validator": "workspace:*",
     "@tool/abc-notation-previewer": "workspace:*",
     "@tool/abc-notation-to-image-converter": "workspace:*",
     "@tool/abc-notation-to-midi-converter": "workspace:*",

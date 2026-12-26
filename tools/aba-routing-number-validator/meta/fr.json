@@ -1,0 +1,4 @@
+{
+  "name": "Vérification du numéro de routage ABA",
+  "description": "Vérifiez les neuf chiffres du numéro de routage d’une banque américaine. Contrôlez le préfixe ABA et la clé dans votre navigateur et identifiez les trois parties du numéro."
+}

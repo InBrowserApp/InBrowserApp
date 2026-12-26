@@ -1,0 +1,19 @@
+{
+  "label": "Nombor routing AS",
+  "hint": "Masukkan nombor routing sahaja, jangan masukkan nombor akaun. Ruang dan tanda sempang dibenarkan.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin digit",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin",
+  "pass": "Format dan jumlah semak lulus",
+  "length": "Masukkan kesemua sembilan digit, termasuk sifar di hadapan.",
+  "characters": "Gunakan digit sahaja; ruang atau tanda sempang boleh diletakkan antara digit.",
+  "zeros": "Sembilan sifar ialah nilai pemegang tempat, bukan nombor routing.",
+  "prefix": "Dua digit pertama ini dikhaskan. Semak nombor dengan bank anda.",
+  "checksum": "Digit semak tidak sepadan. Semak semula kesemua sembilan digit.",
+  "symbol": "Simbol routing Federal Reserve",
+  "institution": "Pengenal institusi ABA",
+  "digit": "Digit semak",
+  "note": "Semakan ini tidak dapat mengesahkan penetapan kepada bank atau kelayakan untuk ACH atau pindahan kawat. Sahkan arahan pembayaran dengan bank anda."
+}

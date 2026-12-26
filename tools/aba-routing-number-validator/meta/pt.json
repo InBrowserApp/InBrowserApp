@@ -1,0 +1,4 @@
+{
+  "name": "Validador de routing number ABA",
+  "description": "Verifique erros de digitação em um routing number bancário americano de nove dígitos. Confira localmente o prefixo ABA e o dígito verificador e veja as três partes do número."
+}

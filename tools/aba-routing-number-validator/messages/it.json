@@ -1,0 +1,19 @@
+{
+  "label": "Routing number statunitense",
+  "hint": "Inserisci solo il routing number, mai il numero di conto. Sono ammessi spazi e trattini.",
+  "example": "Prova esempio",
+  "clear": "Cancella",
+  "copy": "Copia cifre",
+  "copied": "Copiato",
+  "failed": "Impossibile copiare",
+  "pass": "Formato e checksum validi",
+  "length": "Inserisci tutte le nove cifre, inclusi gli eventuali zeri iniziali.",
+  "characters": "Usa solo cifre, eventualmente separate da spazi o trattini.",
+  "zeros": "Nove zeri sono un segnaposto, non un routing number.",
+  "prefix": "Le prime due cifre sono riservate. Verifica il numero con la banca.",
+  "checksum": "La cifra di controllo non corrisponde. Controlla tutte le nove cifre.",
+  "symbol": "Simbolo di instradamento della Federal Reserve",
+  "institution": "Identificativo ABA dell’istituto",
+  "digit": "Cifra di controllo",
+  "note": "Questo controllo non conferma l’assegnazione a una banca né l’idoneità per ACH o bonifici. Conferma le istruzioni di pagamento con la banca."
+}

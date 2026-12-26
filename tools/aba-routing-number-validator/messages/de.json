@@ -1,0 +1,19 @@
+{
+  "label": "US-Routing-Nummer",
+  "hint": "Gib nur die Routing-Nummer ein, nie deine Kontonummer. Leerzeichen und Bindestriche sind erlaubt.",
+  "example": "Beispiel testen",
+  "clear": "Leeren",
+  "copy": "Ziffern kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "pass": "Format und Prüfziffer stimmen",
+  "length": "Gib alle neun Ziffern einschließlich führender Nullen ein.",
+  "characters": "Verwende nur Ziffern und dazwischen bei Bedarf Leerzeichen oder Bindestriche.",
+  "zeros": "Neun Nullen sind ein Platzhalter und keine Routing-Nummer.",
+  "prefix": "Die ersten beiden Ziffern sind reserviert. Frage bei deiner Bank nach.",
+  "checksum": "Die Prüfziffer stimmt nicht. Prüfe alle neun Ziffern erneut.",
+  "symbol": "Routing-Code der Federal Reserve",
+  "institution": "ABA-Institutskennung",
+  "digit": "Prüfziffer",
+  "note": "Die Prüfung bestätigt weder die Vergabe an eine Bank noch die Eignung für ACH- oder Wire-Überweisungen. Frage deine Bank nach den Zahlungsdetails."
+}

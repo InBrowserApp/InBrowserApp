@@ -63,6 +63,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ab-test-significance-calculator",
   },
   {
+    category: "finance",
+    name: "ABA 라우팅 번호 검증기",
+    slug: "aba-routing-number-validator",
+  },
+  {
     category: "music",
     name: "ABC 기보법 미리보기",
     slug: "abc-notation-previewer",

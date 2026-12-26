@@ -1,0 +1,4 @@
+{
+  "name": "Validador de números de ruta ABA",
+  "description": "Comprueba errores de escritura en un número de ruta bancario estadounidense de nueve dígitos. Verifica localmente el prefijo ABA y la suma de comprobación y consulta sus tres partes."
+}

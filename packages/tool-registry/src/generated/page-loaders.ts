@@ -19,6 +19,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "7z-to-zip-converter": () => import("@tool/7z-to-zip-converter/page"),
   "ab-test-significance-calculator": () =>
     import("@tool/ab-test-significance-calculator/page"),
+  "aba-routing-number-validator": () =>
+    import("@tool/aba-routing-number-validator/page"),
   "abc-notation-previewer": () => import("@tool/abc-notation-previewer/page"),
   "abc-notation-to-image-converter": () =>
     import("@tool/abc-notation-to-image-converter/page"),

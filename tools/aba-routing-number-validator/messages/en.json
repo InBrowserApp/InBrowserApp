@@ -1,0 +1,19 @@
+{
+  "label": "US routing number",
+  "hint": "Enter only the routing number, never your account number. Spaces and hyphens are accepted.",
+  "example": "Try example",
+  "clear": "Clear",
+  "copy": "Copy digits",
+  "copied": "Copied",
+  "failed": "Could not copy",
+  "pass": "Format and checksum pass",
+  "length": "Enter all nine digits, including any leading zeros.",
+  "characters": "Use digits only, with optional spaces or hyphens between them.",
+  "zeros": "Nine zeros are a placeholder, not a routing number.",
+  "prefix": "These first two digits are reserved. Check the number with your bank.",
+  "checksum": "The check digit does not match. Recheck all nine digits.",
+  "symbol": "Federal Reserve routing symbol",
+  "institution": "ABA institution identifier",
+  "digit": "Check digit",
+  "note": "This check cannot confirm bank assignment or eligibility for ACH or wire transfers. Confirm payment instructions with your bank."
+}

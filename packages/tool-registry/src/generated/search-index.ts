@@ -1572,6 +1572,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "aba-routing-number-validator",
+    category: "finance",
+    icon: "landmark",
+    tags: [
+      "ABA routing number validator",
+      "US routing number checker",
+      "routing transit number",
+      "RTN",
+      "ACH routing number",
+      "Fedwire",
+      "direct deposit",
+      "check digit",
+      "checksum",
+    ],
+    locales: {
+      ar: {
+        name: "التحقق من رقم التوجيه البنكي الأمريكي ABA",
+        description:
+          "تحقق من أخطاء كتابة رقم التوجيه الأمريكي المكون من تسعة أرقام. افحص البادئة ورقم التحقق محليًا وتعرّف على أجزاء الرقم الثلاثة.",
+      },
+      de: {
+        name: "ABA-Routing-Nummer prüfen",
+        description:
+          "Prüfe die neunstellige Routing Number einer US-Bank auf Tippfehler. Die Prüfung von Präfix und Prüfziffer läuft lokal und zeigt die drei Bestandteile der Nummer.",
+      },
+      en: {
+        name: "ABA Routing Number Validator",
+        description:
+          "Check a nine-digit US bank routing number for typing errors. Verify its ABA prefix and checksum locally and see the three parts of the routing number.",
+      },
+      es: {
+        name: "Validador de números de ruta ABA",
+        description:
+          "Comprueba errores de escritura en un número de ruta bancario estadounidense de nueve dígitos. Verifica localmente el prefijo ABA y la suma de comprobación y consulta sus tres partes.",
+      },
+      fr: {
+        name: "Vérification du numéro de routage ABA",
+        description:
+          "Vérifiez les neuf chiffres du numéro de routage d’une banque américaine. Contrôlez le préfixe ABA et la clé dans votre navigateur et identifiez les trois parties du numéro.",
+      },
+      he: {
+        name: "בדיקת מספר ניתוב בנקאי אמריקאי ABA",
+        description:
+          "בדקו שגיאות הקלדה במספר ניתוב אמריקאי בן תשע ספרות. בדקו את הקידומת וספרת הביקורת מקומית וראו את שלושת חלקי המספר.",
+      },
+      hi: {
+        name: "ABA रूटिंग नंबर सत्यापन",
+        description:
+          "अमेरिकी बैंक के नौ अंकों वाले रूटिंग नंबर में टाइपिंग की गलतियां जांचें। ABA प्रीफिक्स और चेकसम स्थानीय रूप से जांचें और नंबर के तीन हिस्से देखें।",
+      },
+      id: {
+        name: "Validator Nomor Routing ABA",
+        description:
+          "Periksa nomor routing bank AS sembilan digit secara lokal, termasuk awalan ABA dan checksum, serta lihat tiga bagian nomornya.",
+      },
+      it: {
+        name: "Verifica routing number ABA",
+        description:
+          "Controlla gli errori di digitazione in un routing number bancario statunitense di nove cifre. Verifica localmente prefisso ABA e checksum e visualizza le tre parti.",
+      },
+      ja: {
+        name: "ABAルーティング番号検証ツール",
+        description:
+          "米国の9桁の銀行ルーティング番号をローカルで検証。ABAの先頭番号とチェックサムを確認し、番号の構成を表示します。",
+      },
+      ko: {
+        name: "ABA 라우팅 번호 검증기",
+        description:
+          "미국 은행의 9자리 라우팅 번호를 로컬에서 확인합니다. ABA 접두부와 체크섬을 검사하고 번호의 구성 요소를 표시합니다.",
+      },
+      ms: {
+        name: "Pengesah Nombor Routing ABA",
+        description:
+          "Semak nombor routing bank AS sembilan digit secara setempat, termasuk awalan ABA dan jumlah semak, serta lihat tiga bahagian nombor.",
+      },
+      nl: {
+        name: "ABA-routingnummer controleren",
+        description:
+          "Controleer een Amerikaans routingnummer van negen cijfers op typefouten. Controleer het ABA-prefix en de controlesom lokaal en bekijk de drie onderdelen.",
+      },
+      no: {
+        name: "Sjekk ABA-routingnummer",
+        description:
+          "Sjekk et nisifret amerikansk routingnummer for tastefeil. Kontroller ABA-prefiks og kontrollsum lokalt og se nummerets tre deler.",
+      },
+      pl: {
+        name: "Weryfikator numeru routingowego ABA",
+        description:
+          "Sprawdź dziewięciocyfrowy numer routingowy banku w USA pod kątem błędów. Lokalnie zweryfikuj prefiks ABA i cyfrę kontrolną oraz zobacz trzy części numeru.",
+      },
+      pt: {
+        name: "Validador de routing number ABA",
+        description:
+          "Verifique erros de digitação em um routing number bancário americano de nove dígitos. Confira localmente o prefixo ABA e o dígito verificador e veja as três partes do número.",
+      },
+      ru: {
+        name: "Проверка банковского маршрутного номера ABA",
+        description:
+          "Проверьте девятизначный маршрутный номер банка США на ошибки ввода. Локально проверьте префикс ABA и контрольную цифру и посмотрите три части номера.",
+      },
+      sv: {
+        name: "Kontrollera ABA-routingnummer",
+        description:
+          "Kontrollera skrivfel i ett niosiffrigt amerikanskt routingnummer. Granska ABA-prefix och kontrollsumma lokalt och se numrets tre delar.",
+      },
+      th: {
+        name: "เครื่องตรวจสอบหมายเลข ABA Routing Number",
+        description:
+          "ตรวจสอบหมายเลข routing number ธนาคารสหรัฐฯ 9 หลักในเครื่อง ทั้งเลขนำหน้าและเช็กซัม พร้อมดูองค์ประกอบของหมายเลข",
+      },
+      tr: {
+        name: "ABA Routing Numarası Doğrulama",
+        description:
+          "Dokuz haneli ABD banka routing numarasındaki yazım hatalarını kontrol edin. ABA ön ekini ve kontrol basamağını yerel olarak doğrulayın, numaranın üç bölümünü görün.",
+      },
+      vi: {
+        name: "Công cụ kiểm tra mã định tuyến ABA",
+        description:
+          "Kiểm tra mã định tuyến ngân hàng Mỹ gồm chín chữ số ngay trên thiết bị, bao gồm tiền tố ABA và tổng kiểm tra, đồng thời xem cấu trúc mã.",
+      },
+      "zh-CN": {
+        name: "美国银行路由号码校验器（ABA）",
+        description:
+          "在浏览器本地检查美国银行的九位路由号码（Routing Number），验证 ABA 前缀和校验位，查看号码的三段结构，排查录入错误。",
+      },
+      "zh-TW": {
+        name: "ABA 銀行路由號碼驗證器",
+        description:
+          "在本機檢查美國銀行的九位數路由號碼，驗證 ABA 前綴與檢查碼，並查看號碼的三個部分。",
+      },
+    },
+  },
+  {
     slug: "abc-notation-previewer",
     category: "music",
     icon: "list-music",

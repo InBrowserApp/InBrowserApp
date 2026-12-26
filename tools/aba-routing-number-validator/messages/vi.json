@@ -1,0 +1,19 @@
+{
+  "label": "Mã định tuyến ngân hàng Mỹ",
+  "hint": "Chỉ nhập mã định tuyến, không nhập số tài khoản. Có thể dùng dấu cách và dấu gạch nối.",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép chữ số",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "pass": "Đạt kiểm tra định dạng và tổng kiểm",
+  "length": "Nhập đủ chín chữ số, kể cả các số 0 ở đầu.",
+  "characters": "Chỉ dùng chữ số; có thể thêm dấu cách hoặc gạch nối giữa các chữ số.",
+  "zeros": "Chín số 0 là giá trị giữ chỗ, không phải mã định tuyến.",
+  "prefix": "Hai chữ số đầu thuộc phạm vi dành riêng. Hãy kiểm tra với ngân hàng.",
+  "checksum": "Chữ số kiểm tra không khớp. Hãy kiểm tra lại cả chín chữ số.",
+  "symbol": "Ký hiệu định tuyến của Cục Dự trữ Liên bang",
+  "institution": "Mã định danh tổ chức ABA",
+  "digit": "Chữ số kiểm tra",
+  "note": "Kiểm tra này không xác nhận mã đã được cấp cho ngân hàng hoặc có dùng được cho ACH hay chuyển khoản điện tín hay không. Hãy xác nhận hướng dẫn thanh toán với ngân hàng."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kontrollera ABA-routingnummer",
+  "description": "Kontrollera skrivfel i ett niosiffrigt amerikanskt routingnummer. Granska ABA-prefix och kontrollsumma lokalt och se numrets tre delar."
+}

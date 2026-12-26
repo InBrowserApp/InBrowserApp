@@ -1,0 +1,4 @@
+{
+  "name": "ABA Routing Numarası Doğrulama",
+  "description": "Dokuz haneli ABD banka routing numarasındaki yazım hatalarını kontrol edin. ABA ön ekini ve kontrol basamağını yerel olarak doğrulayın, numaranın üç bölümünü görün."
+}

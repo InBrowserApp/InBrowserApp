@@ -1,0 +1,4 @@
+{
+  "name": "Validator Nomor Routing ABA",
+  "description": "Periksa nomor routing bank AS sembilan digit secara lokal, termasuk awalan ABA dan checksum, serta lihat tiga bagian nomornya."
+}
