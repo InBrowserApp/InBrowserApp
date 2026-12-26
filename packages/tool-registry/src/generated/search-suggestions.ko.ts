@@ -3898,6 +3898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nmea-to-gpx-converter",
   },
   {
+    category: "image",
+    name: "노멀 맵 생성기",
+    slug: "normal-map-generator",
+  },
+  {
     category: "music",
     name: "음표 주파수 계산기",
     slug: "note-frequency-calculator",

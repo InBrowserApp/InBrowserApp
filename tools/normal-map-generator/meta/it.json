@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di mappe delle normali",
+  "description": "Crea una normal map OpenGL o DirectX da una mappa di altezza. Regola l’intensità, inverti il rilievo o collega i bordi per ripetere la texture. Scarica il PNG nelle dimensioni originali."
+}

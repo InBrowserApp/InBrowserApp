@@ -3898,6 +3898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nmea-to-gpx-converter",
   },
   {
+    category: "image",
+    name: "Normal map maken",
+    slug: "normal-map-generator",
+  },
+  {
     category: "music",
     name: "Nootfrequentie berekenen",
     slug: "note-frequency-calculator",

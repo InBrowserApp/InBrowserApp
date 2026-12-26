@@ -1,0 +1,4 @@
+{
+  "name": "Normal Map Generator",
+  "description": "Convert a height map to an OpenGL or DirectX normal map. Adjust strength, invert height or wrap edges for tiled textures. Download a full-size PNG locally."
+}

@@ -150,6 +150,18 @@ test("keeps the current edit when a replacement fails to load", async () => {
   expect(screen.getByRole("slider")).toHaveProperty("value", "180")
   await ready()
 })
+test("pauses controls while a replacement image is decoding", async () => {
+  const open = setup()
+  open()
+  await ready()
+  const pending = Promise.withResolvers<LoadedImageSource>()
+  load.mockReturnValueOnce(pending.promise)
+  open()
+  expect(screen.getByRole("group")).toHaveProperty("disabled", true)
+  await act(async () => pending.resolve(source))
+  await ready()
+  expect(screen.getByRole("group")).toHaveProperty("disabled", false)
+})
 test("does not download a stale export after replacement", async () => {
   const deferred = Promise.withResolvers<Blob>()
   encode.mockReturnValueOnce(deferred.promise)

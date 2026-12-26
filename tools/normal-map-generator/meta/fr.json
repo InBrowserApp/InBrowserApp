@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de cartes de normales",
+  "description": "Créez une normal map OpenGL ou DirectX à partir d’une carte de hauteur. Réglez l’intensité, inversez le relief ou raccordez les bords pour le pavage. Exportez le PNG à sa taille d’origine."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Generador de mapas de normales",
+  "description": "Convierte un mapa de alturas en un mapa de normales OpenGL o DirectX. Ajusta la intensidad, invierte las alturas o une los bordes para repetir la textura. Descarga el PNG a tamaño original."
+}
