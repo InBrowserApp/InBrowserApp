@@ -5918,6 +5918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unix-timestamp-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Chuyển CSV từ dạng rộng sang dạng dài",
+    slug: "unpivot-csv",
+  },
+  {
     category: "web",
     name: "Bộ mã hóa/giải mã thành phần URL",
     slug: "url-component-encoder-decoder",

@@ -5918,6 +5918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unix-timestamp-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Ubah Kolom CSV Menjadi Baris",
+    slug: "unpivot-csv",
+  },
+  {
     category: "web",
     name: "Encoder/Decoder Komponen URL",
     slug: "url-component-encoder-decoder",

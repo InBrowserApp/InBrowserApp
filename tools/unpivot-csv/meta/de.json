@@ -1,0 +1,4 @@
+{
+  "name": "CSV entpivotieren",
+  "description": "Wandle breite CSV- oder TSV-Daten in ein langes Format um. Behalte ID-Spalten, wandle Überschriften in Zeilen um und kopiere das Ergebnis in eine Tabelle oder lade eine CSV-Datei herunter."
+}

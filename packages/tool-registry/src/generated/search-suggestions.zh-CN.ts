@@ -5918,6 +5918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unix-timestamp-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV 逆透视（宽表转长表）",
+    slug: "unpivot-csv",
+  },
+  {
     category: "web",
     name: "URL 组件编码器/解码器",
     slug: "url-component-encoder-decoder",

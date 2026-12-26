@@ -1496,6 +1496,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "unit-price-calculator": () => import("@tool/unit-price-calculator/page"),
   "unix-timestamp-converter": () =>
     import("@tool/unix-timestamp-converter/page"),
+  "unpivot-csv": () => import("@tool/unpivot-csv/page"),
   "url-component-encoder-decoder": () =>
     import("@tool/url-component-encoder-decoder/page"),
   "url-extractor": () => import("@tool/url-extractor/page"),

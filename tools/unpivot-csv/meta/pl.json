@@ -1,0 +1,4 @@
+{
+  "name": "Anuluj przestawienie kolumn CSV",
+  "description": "Zmień dane CSV lub TSV z układu szerokiego na długi. Zachowaj kolumny identyfikatorów, zamień nagłówki na wiersze i skopiuj wynik do arkusza lub pobierz plik CSV."
+}

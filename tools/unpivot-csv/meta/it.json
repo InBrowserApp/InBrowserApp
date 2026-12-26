@@ -1,0 +1,4 @@
+{
+  "name": "Annulla pivot CSV",
+  "description": "Converti dati CSV o TSV dal formato largo a quello lungo. Mantieni le colonne identificative, trasforma le intestazioni in righe e copia il risultato in un foglio di calcolo o scarica un CSV."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "CSV sütunlarını satırlara dönüştür",
+  "description": "CSV veya TSV verilerini geniş biçimden uzun biçime dönüştürün. Kimlik sütunlarını koruyun, başlıkları satırlara dönüştürün ve sonucu e-tabloya kopyalayın veya CSV olarak indirin."
+}

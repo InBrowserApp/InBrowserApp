@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển CSV từ dạng rộng sang dạng dài",
+  "description": "Chuyển dữ liệu CSV hoặc TSV dạng rộng sang dạng dài. Giữ các cột ID, chuyển tiêu đề thành hàng rồi sao chép kết quả hoặc tải CSV."
+}

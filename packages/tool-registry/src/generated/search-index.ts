@@ -153791,6 +153791,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "unpivot-csv",
+    category: "spreadsheet",
+    icon: "table-2",
+    tags: [
+      "unpivot CSV",
+      "wide to long",
+      "melt data",
+      "unpivot columns",
+      "spreadsheet rows",
+      "reshape table",
+      "TSV",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل أعمدة CSV إلى صفوف",
+        description:
+          "حوّل بيانات CSV أو TSV من التنسيق العريض إلى الطويل. احتفظ بأعمدة المعرّفات وحوّل الرؤوس إلى صفوف وانسخ النتيجة إلى جدول بيانات أو نزّلها كملف CSV.",
+      },
+      de: {
+        name: "CSV entpivotieren",
+        description:
+          "Wandle breite CSV- oder TSV-Daten in ein langes Format um. Behalte ID-Spalten, wandle Überschriften in Zeilen um und kopiere das Ergebnis in eine Tabelle oder lade eine CSV-Datei herunter.",
+      },
+      en: {
+        name: "Unpivot CSV",
+        description:
+          "Convert wide CSV or TSV data to long format. Keep ID columns, turn headers into rows and copy the result to a spreadsheet or download a CSV.",
+      },
+      es: {
+        name: "Anular dinamización de CSV",
+        description:
+          "Convierte datos CSV o TSV de formato ancho a largo. Conserva columnas de identificación, convierte encabezados en filas y copia el resultado a una hoja de cálculo o descarga un CSV.",
+      },
+      fr: {
+        name: "Dépivoter un CSV",
+        description:
+          "Convertissez des données CSV ou TSV du format large au format long. Conservez les colonnes d’identifiant, transformez les en-têtes en lignes et copiez le résultat dans un tableur ou téléchargez un CSV.",
+      },
+      he: {
+        name: "המרת עמודות CSV לשורות",
+        description:
+          "המרת נתוני CSV או TSV ממבנה רחב למבנה ארוך. שמרו עמודות מזהים, הפכו כותרות לשורות והעתיקו את התוצאה לגיליון או הורידו קובץ CSV.",
+      },
+      hi: {
+        name: "CSV अनपिवट करें",
+        description:
+          "चौड़े CSV या TSV डेटा को लंबे प्रारूप में बदलें। ID कॉलम रखें, शीर्षकों को पंक्तियों में बदलें और परिणाम कॉपी करें या CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Ubah Kolom CSV Menjadi Baris",
+        description:
+          "Ubah data CSV atau TSV format lebar menjadi format panjang. Pertahankan kolom ID, ubah header menjadi baris, lalu salin hasil atau unduh CSV.",
+      },
+      it: {
+        name: "Annulla pivot CSV",
+        description:
+          "Converti dati CSV o TSV dal formato largo a quello lungo. Mantieni le colonne identificative, trasforma le intestazioni in righe e copia il risultato in un foglio di calcolo o scarica un CSV.",
+      },
+      ja: {
+        name: "CSV のピボット解除",
+        description:
+          "横持ちの CSV または TSV を縦持ちに変換します。ID 列を保持し、見出しを行に変換して、結果をコピーまたは CSV としてダウンロードできます。",
+      },
+      ko: {
+        name: "CSV 열 피벗 해제",
+        description:
+          "가로로 넓은 CSV 또는 TSV 데이터를 세로 형식으로 변환합니다. ID 열을 유지하고 머리글을 행으로 바꾼 다음 결과를 복사하거나 CSV로 다운로드합니다.",
+      },
+      ms: {
+        name: "Tukar Lajur CSV kepada Baris",
+        description:
+          "Tukar data CSV atau TSV yang lebar kepada format panjang. Kekalkan lajur ID, tukar pengepala kepada baris dan salin hasil atau muat turun CSV.",
+      },
+      nl: {
+        name: "CSV-kolommen naar rijen omzetten",
+        description:
+          "Zet brede CSV- of TSV-gegevens om naar lang formaat. Behoud ID-kolommen, zet kolomkoppen om in rijen en kopieer het resultaat naar een spreadsheet of download een CSV.",
+      },
+      no: {
+        name: "Opphev pivotering av CSV",
+        description:
+          "Gjør brede CSV- eller TSV-data om til langt format. Behold ID-kolonner, gjør overskrifter om til rader og kopier resultatet til et regneark eller last ned en CSV-fil.",
+      },
+      pl: {
+        name: "Anuluj przestawienie kolumn CSV",
+        description:
+          "Zmień dane CSV lub TSV z układu szerokiego na długi. Zachowaj kolumny identyfikatorów, zamień nagłówki na wiersze i skopiuj wynik do arkusza lub pobierz plik CSV.",
+      },
+      pt: {
+        name: "Anular dinamização de CSV",
+        description:
+          "Converta dados CSV ou TSV do formato largo para o longo. Mantenha colunas de identificação, transforme cabeçalhos em linhas e copie o resultado para uma folha de cálculo ou descarregue um CSV.",
+      },
+      ru: {
+        name: "Отмена сводных столбцов CSV",
+        description:
+          "Преобразуйте данные CSV или TSV из широкого формата в длинный. Сохраните столбцы идентификаторов, превратите заголовки в строки и скопируйте результат в таблицу или скачайте CSV.",
+      },
+      sv: {
+        name: "Avpivotera CSV",
+        description:
+          "Omvandla breda CSV- eller TSV-data till långt format. Behåll ID-kolumner, omvandla rubriker till rader och kopiera resultatet till ett kalkylark eller ladda ned en CSV-fil.",
+      },
+      th: {
+        name: "ยกเลิก Pivot CSV",
+        description:
+          "แปลงข้อมูล CSV หรือ TSV แบบกว้างเป็นแบบยาว เก็บคอลัมน์ ID เปลี่ยนหัวคอลัมน์เป็นแถว แล้วคัดลอกผลลัพธ์หรือดาวน์โหลด CSV",
+      },
+      tr: {
+        name: "CSV sütunlarını satırlara dönüştür",
+        description:
+          "CSV veya TSV verilerini geniş biçimden uzun biçime dönüştürün. Kimlik sütunlarını koruyun, başlıkları satırlara dönüştürün ve sonucu e-tabloya kopyalayın veya CSV olarak indirin.",
+      },
+      vi: {
+        name: "Chuyển CSV từ dạng rộng sang dạng dài",
+        description:
+          "Chuyển dữ liệu CSV hoặc TSV dạng rộng sang dạng dài. Giữ các cột ID, chuyển tiêu đề thành hàng rồi sao chép kết quả hoặc tải CSV.",
+      },
+      "zh-CN": {
+        name: "CSV 逆透视（宽表转长表）",
+        description:
+          "将 CSV、TSV 或粘贴的电子表格从宽表转换为长表。保留标识列，把多列拆成属性和值，再复制结果或下载 CSV。",
+      },
+      "zh-TW": {
+        name: "CSV 寬表轉長表",
+        description:
+          "將 CSV、TSV 或貼上的試算表資料取消樞紐，保留識別欄位，把多個欄位整理成屬性與值，再複製結果或下載 CSV。",
+      },
+    },
+  },
+  {
     slug: "url-component-encoder-decoder",
     category: "web",
     icon: "globe",

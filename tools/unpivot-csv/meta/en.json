@@ -1,0 +1,4 @@
+{
+  "name": "Unpivot CSV",
+  "description": "Convert wide CSV or TSV data to long format. Keep ID columns, turn headers into rows and copy the result to a spreadsheet or download a CSV."
+}

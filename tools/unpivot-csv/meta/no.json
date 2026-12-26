@@ -1,0 +1,4 @@
+{
+  "name": "Opphev pivotering av CSV",
+  "description": "Gjør brede CSV- eller TSV-data om til langt format. Behold ID-kolonner, gjør overskrifter om til rader og kopier resultatet til et regneark eller last ned en CSV-fil."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Anular dinamización de CSV",
+  "description": "Convierte datos CSV o TSV de formato ancho a largo. Conserva columnas de identificación, convierte encabezados en filas y copia el resultado a una hoja de cálculo o descarga un CSV."
+}

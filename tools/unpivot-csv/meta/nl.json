@@ -1,0 +1,4 @@
+{
+  "name": "CSV-kolommen naar rijen omzetten",
+  "description": "Zet brede CSV- of TSV-gegevens om naar lang formaat. Behoud ID-kolommen, zet kolomkoppen om in rijen en kopieer het resultaat naar een spreadsheet of download een CSV."
+}

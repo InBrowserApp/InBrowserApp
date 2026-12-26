@@ -5918,6 +5918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unix-timestamp-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Отмена сводных столбцов CSV",
+    slug: "unpivot-csv",
+  },
+  {
     category: "web",
     name: "URL-кодировщик/декодер компонентов",
     slug: "url-component-encoder-decoder",

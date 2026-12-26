@@ -5918,6 +5918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unix-timestamp-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV のピボット解除",
+    slug: "unpivot-csv",
+  },
+  {
     category: "web",
     name: "URL コンポーネント エンコーダー/デコーダー",
     slug: "url-component-encoder-decoder",
