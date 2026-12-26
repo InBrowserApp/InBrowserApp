@@ -1,0 +1,4 @@
+{
+  "name": "Type Scale Calculator",
+  "description": "Build a typography scale from a base font size and ratio. Preview your text at each size, compare px and rem, and copy CSS variables for your design."
+}

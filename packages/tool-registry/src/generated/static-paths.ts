@@ -113162,6 +113162,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "type-scale-calculator",
+    language: "ar",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "de",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "en",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "es",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "fr",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "he",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "hi",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "id",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "it",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "ja",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "ko",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "ms",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "nl",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "no",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "pl",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "pt",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "ru",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "sv",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "th",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "tr",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "vi",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "type-scale-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "typing-speed-test",
     language: "ar",
   },

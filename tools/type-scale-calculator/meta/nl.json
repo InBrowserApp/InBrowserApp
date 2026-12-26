@@ -1,0 +1,4 @@
+{
+  "name": "Typografische schaal berekenen",
+  "description": "Maak een typografische schaal met een basislettergrootte en een schaalfactor. Bekijk je tekst in elk formaat, vergelijk px en rem en kopieer de CSS-variabelen."
+}
