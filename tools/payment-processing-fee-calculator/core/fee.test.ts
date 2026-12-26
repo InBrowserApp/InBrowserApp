@@ -50,3 +50,10 @@ it("rejects nonpositive rounded amounts, negative fees and rates outside [0,100)
     calculate({ amount: "1", rate: "-1", fixed: "0" }, "en", false, 2).result
   ).toBeNull()
 })
+
+it("rejects a pasted rate too precise to distinguish from 100% in the reverse calculation", () => {
+  const input = { amount: "1", fixed: "0", rate: "99." + "9".repeat(1000) }
+  const { result, errors } = calculate(input, "en", true, 2)
+  expect(result).toBeNull()
+  expect(errors.rate).toBe(true)
+})

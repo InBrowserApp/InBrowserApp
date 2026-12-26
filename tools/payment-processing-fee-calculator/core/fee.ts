@@ -21,7 +21,8 @@ export function calculate(
   const errors = {
     amount: !amount?.gt(0),
     fixed: !fixed || fixed.lt(0),
-    rate: !rate || rate.lt(0) || rate.gte(100),
+    // Leave precision for the reverse quotient and the fee product near 100%.
+    rate: !rate || rate.lt(0) || rate.gte(100) || rate.dp() > 100,
   }
   if (!amount || !fixed || !rate || Object.values(errors).some(Boolean))
     return { errors, result: null }
