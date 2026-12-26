@@ -1,3 +1,4 @@
+import { renderToString } from "react-dom/server"
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test } from "vitest"
 import Client from "./client"
@@ -80,4 +81,19 @@ test("uses localized component values and matches capacitor thresholds", () => {
     const one = calculate(values, defaults, "monostable", lang).result!
     expect(1 - Math.exp(-one.pulse! / (10000 * 4.7e-6))).toBeCloseTo(2 / 3, 12)
   }
+})
+
+test("only accepts edits when timing can update and preserves the first change", () => {
+  const app = <Client lang="en" messages={m} />
+  const container = document.body.appendChild(document.createElement("div"))
+  container.innerHTML = renderToString(app)
+  expect(
+    container.querySelectorAll("fieldset[disabled] :is(input,select,button)")
+  ).toHaveLength(9)
+  render(app, { container, hydrate: true })
+  expect(container.querySelector("fieldset[disabled]")).toBeNull()
+  enter(0, "100")
+  enter(1, "50")
+  expect(screen.getAllByRole("textbox")[0]).toHaveProperty("value", "100")
+  screen.getByText("0.721348 Hz")
 })
