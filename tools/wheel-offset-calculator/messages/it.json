@@ -1,0 +1,23 @@
+{
+  "current": "Ruota attuale",
+  "replacement": "Nuova ruota",
+  "width": "Larghezza del cerchio (pollici)",
+  "offset": "Offset (ET, mm)",
+  "swap": "Scambia le ruote",
+  "outer": "Posizione esterna",
+  "inner": "Spazio interno",
+  "out": "Più verso l’esterno",
+  "in": "Più verso l’interno",
+  "more": "Più spazio",
+  "less": "Meno spazio",
+  "same": "Nessuna variazione",
+  "suspension": "Sospensione",
+  "fender": "Parafango",
+  "mount": "Piano di montaggio",
+  "empty": "Inserisci larghezza e offset di entrambe le ruote per confrontarle.",
+  "invalidWidth": "Inserisci una larghezza positiva in pollici.",
+  "invalidOffset": "Inserisci l’offset in mm. Sono validi anche zero e valori negativi.",
+  "note": "Il calcolo usa la larghezza nominale dei cerchi. Verifica separatamente lo spazio per pneumatici, freni e carrozzeria.",
+  "clear": "Cancella",
+  "example": "Prova un esempio"
+}

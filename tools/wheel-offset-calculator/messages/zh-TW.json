@@ -1,0 +1,23 @@
+{
+  "current": "目前輪圈",
+  "replacement": "新輪圈",
+  "width": "輪圈寬度（英吋）",
+  "offset": "偏距（ET，mm）",
+  "swap": "交換輪圈",
+  "outer": "外側位置",
+  "inner": "內側間隙",
+  "out": "更向外",
+  "in": "更向內",
+  "more": "間隙增加",
+  "less": "間隙減少",
+  "same": "沒有變化",
+  "suspension": "懸吊",
+  "fender": "葉子板",
+  "mount": "安裝面",
+  "empty": "輸入兩組寬度和偏距以比較輪圈。",
+  "invalidWidth": "請輸入大於零的寬度，單位為英吋。",
+  "invalidOffset": "請輸入偏距，單位為 mm。負數和零皆有效。",
+  "note": "依輪圈公稱寬度計算。請另行檢查輪胎、煞車與車身間隙。",
+  "clear": "清除",
+  "example": "試用範例"
+}

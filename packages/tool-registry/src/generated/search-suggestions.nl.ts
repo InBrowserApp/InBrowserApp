@@ -5923,6 +5923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "whatsapp-link-generator",
   },
   {
+    category: "math",
+    name: "ET-waarde berekenen",
+    slug: "wheel-offset-calculator",
+  },
+  {
     category: "crypto",
     name: "Whirlpool-hash tekst of bestand",
     slug: "whirlpool-hash-text-or-file",

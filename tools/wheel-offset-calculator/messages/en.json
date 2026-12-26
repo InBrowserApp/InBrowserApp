@@ -1,0 +1,23 @@
+{
+  "current": "Current wheel",
+  "replacement": "New wheel",
+  "width": "Rim width (in)",
+  "offset": "Offset (ET, mm)",
+  "swap": "Swap wheels",
+  "outer": "Outer position",
+  "inner": "Inner clearance",
+  "out": "Farther out",
+  "in": "Farther in",
+  "more": "More clearance",
+  "less": "Less clearance",
+  "same": "No change",
+  "suspension": "Suspension",
+  "fender": "Fender",
+  "mount": "Mounting face",
+  "empty": "Enter both widths and offsets to compare wheels.",
+  "invalidWidth": "Enter a positive width in inches.",
+  "invalidOffset": "Enter the offset in mm. Negative values and zero are valid.",
+  "note": "Based on nominal rim widths. Check tire, brake and body clearance separately.",
+  "clear": "Clear",
+  "example": "Try example"
+}

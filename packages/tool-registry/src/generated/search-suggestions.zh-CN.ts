@@ -5923,6 +5923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "whatsapp-link-generator",
   },
   {
+    category: "math",
+    name: "轮毂偏距计算器",
+    slug: "wheel-offset-calculator",
+  },
+  {
     category: "crypto",
     name: "Whirlpool 哈希文本或文件",
     slug: "whirlpool-hash-text-or-file",

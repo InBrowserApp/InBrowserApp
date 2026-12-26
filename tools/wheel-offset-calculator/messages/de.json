@@ -1,0 +1,23 @@
+{
+  "current": "Bisherige Felge",
+  "replacement": "Neue Felge",
+  "width": "Felgenbreite (Zoll)",
+  "offset": "Einpresstiefe (ET, mm)",
+  "swap": "Felgen tauschen",
+  "outer": "Position außen",
+  "inner": "Abstand innen",
+  "out": "Weiter außen",
+  "in": "Weiter innen",
+  "more": "Mehr Platz",
+  "less": "Weniger Platz",
+  "same": "Unverändert",
+  "suspension": "Fahrwerk",
+  "fender": "Kotflügel",
+  "mount": "Anlagefläche",
+  "empty": "Gib für beide Felgen Breite und Einpresstiefe ein.",
+  "invalidWidth": "Gib eine Breite größer als null in Zoll ein.",
+  "invalidOffset": "Gib die ET in mm ein. Auch null und negative Werte sind möglich.",
+  "note": "Die Berechnung verwendet die Nennbreite. Prüfe den Freigang von Reifen, Bremse und Karosserie separat.",
+  "clear": "Leeren",
+  "example": "Beispiel laden"
+}

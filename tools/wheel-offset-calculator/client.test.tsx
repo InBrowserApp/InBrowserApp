@@ -1,0 +1,59 @@
+import { cleanup, fireEvent, render, screen } from "@testing-library/react"
+import { afterEach, expect, test } from "vitest"
+import Client from "./client"
+import m from "./messages/en.json"
+import { measure } from "./core/wheel"
+afterEach(cleanup)
+
+function setup() {
+  render(<Client lang="en" messages={m} />)
+  const inputs = screen.getAllByRole("textbox")
+  return (i: number, value: string) =>
+    fireEvent.change(inputs[i]!, { target: { value } })
+}
+function click(name: string) {
+  fireEvent.click(screen.getByRole("button", { name }))
+}
+test("compares both edges and reverses the directions on swap", () => {
+  setup()
+  screen.getByText("22.7 mm")
+  screen.getByText("2.7 mm")
+  screen.getByText(m.out)
+  screen.getByText(m.less)
+  click(m.swap)
+  screen.getByText(m.in)
+  screen.getByText(m.more)
+  screen.getByText("22.7 mm")
+})
+test("zero offset and negative offset shift both edges together", () => {
+  const set = setup()
+  set(2, "7.5")
+  set(1, "0")
+  set(3, "−10")
+  expect(screen.getAllByText("10 mm")).toHaveLength(2)
+  screen.getByText(m.out)
+  screen.getByText(m.more)
+  set(3, "0")
+  expect(screen.getAllByText(m.same)).toHaveLength(2)
+})
+test("invalid or incomplete inputs hide stale results and can be restored", () => {
+  const set = setup()
+  set(0, "0")
+  set(3, "ET45")
+  screen.getByText(m.invalidWidth)
+  screen.getByText(m.invalidOffset)
+  expect(screen.queryByText("22.7 mm")).toBeNull()
+  click(m.clear)
+  screen.getByText(m.empty)
+  expect(screen.queryByRole("alert")).toBeNull()
+  click(m.example)
+  screen.getByText("22.7 mm")
+})
+test("uses localized decimals and exact coincident edges", () => {
+  const a = measure({ width: "7,5", offset: "+45" }, "de").span!
+  const b = measure({ width: "8,5", offset: "32,3" }, "de").span!
+  expect(b.left.eq(a.left)).toBe(true)
+  expect(b.right.minus(a.right).toNumber()).toBe(25.4)
+  for (const width of ["-2", "1e4", "1234567890123"])
+    expect(measure({ width, offset: "0" }, "en").errors.has("width")).toBe(true)
+})

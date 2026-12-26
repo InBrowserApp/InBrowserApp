@@ -1,0 +1,23 @@
+{
+  "current": "Huidig wiel",
+  "replacement": "Nieuw wiel",
+  "width": "Velgbreedte (inch)",
+  "offset": "Offset (ET, mm)",
+  "swap": "Wielen omwisselen",
+  "outer": "Positie buitenzijde",
+  "inner": "Ruimte binnenzijde",
+  "out": "Verder naar buiten",
+  "in": "Verder naar binnen",
+  "more": "Meer ruimte",
+  "less": "Minder ruimte",
+  "same": "Geen verandering",
+  "suspension": "Wielophanging",
+  "fender": "Spatbord",
+  "mount": "Montagevlak",
+  "empty": "Vul de breedte en offset van beide wielen in om ze te vergelijken.",
+  "invalidWidth": "Vul een positieve breedte in inch in.",
+  "invalidOffset": "Vul de offset in mm in. Negatieve waarden en nul zijn toegestaan.",
+  "note": "Gebaseerd op nominale velgbreedtes. Controleer de ruimte voor band, remmen en carrosserie apart.",
+  "clear": "Wissen",
+  "example": "Voorbeeld proberen"
+}

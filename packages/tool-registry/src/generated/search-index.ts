@@ -153826,6 +153826,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "wheel-offset-calculator",
+    category: "math",
+    icon: "car",
+    tags: [
+      "wheel offset",
+      "ET",
+      "rim width",
+      "wheel clearance",
+      "wheel fitment",
+      "wheel poke",
+      "wheel spacers",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة إزاحة العجلات",
+        description:
+          "قارن عرض جنطين وإزاحتهما (ET) لمعرفة مدى بروز العجلة الجديدة والتغير في الخلوص الداخلي.",
+      },
+      de: {
+        name: "ET-Rechner für Felgen",
+        description:
+          "Vergleiche Felgenbreite und Einpresstiefe (ET). So siehst du, wie weit die neue Felge nach außen rückt und wie sich der Abstand zum Fahrwerk ändert.",
+      },
+      en: {
+        name: "Wheel Offset Calculator",
+        description:
+          "Compare two rim widths and wheel offsets (ET) to see how far the new wheel will stick out and how much inner clearance you gain or lose.",
+      },
+      es: {
+        name: "Calculadora de desplazamiento de llantas",
+        description:
+          "Compara la anchura y el desplazamiento (ET) de dos llantas para saber cuánto sobresaldrá la rueda nueva y cómo cambiará la holgura interior.",
+      },
+      fr: {
+        name: "Calculateur de déport de jante",
+        description:
+          "Comparez la largeur et le déport (ET) de deux jantes pour connaître le déplacement du bord extérieur et le gain ou la perte de place côté suspension.",
+      },
+      he: {
+        name: "מחשבון היסט גלגלים",
+        description:
+          "השוו רוחב והיסט (ET) של שני חישוקים כדי לראות כמה הגלגל החדש יבלוט וכיצד ישתנה המרווח הפנימי.",
+      },
+      hi: {
+        name: "व्हील ऑफसेट कैलकुलेटर",
+        description:
+          "दो रिम की चौड़ाई और व्हील ऑफसेट (ET) की तुलना करके देखें कि नया पहिया कितना बाहर निकलेगा और भीतरी जगह कितनी बदलेगी।",
+      },
+      id: {
+        name: "Kalkulator Offset Velg",
+        description:
+          "Bandingkan lebar dan offset (ET) dua velg untuk melihat perubahan posisi luar dan jarak sisi dalam velg baru.",
+      },
+      it: {
+        name: "Calcolatore offset cerchi",
+        description:
+          "Confronta larghezza e offset (ET) di due cerchi per vedere quanto sporgerà la nuova ruota e come varierà lo spazio interno.",
+      },
+      ja: {
+        name: "ホイールオフセット計算機",
+        description:
+          "2組のリム幅とオフセット（ET）を比較し、新しいホイールの外側への出幅と内側のクリアランスの変化を確認します。",
+      },
+      ko: {
+        name: "휠 오프셋 계산기",
+        description:
+          "두 림의 폭과 휠 오프셋(ET)을 비교해 새 휠이 바깥으로 얼마나 나오고 안쪽 간격이 얼마나 달라지는지 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Offset Rim",
+        description:
+          "Bandingkan lebar dan offset (ET) dua rim untuk melihat sejauh mana rim baharu terkeluar dan perubahan kelegaan dalam.",
+      },
+      nl: {
+        name: "ET-waarde berekenen",
+        description:
+          "Vergelijk de velgbreedte en ET-waarde van twee wielen en zie hoeveel verder het nieuwe wiel uitsteekt en hoe de ruimte aan de binnenzijde verandert.",
+      },
+      no: {
+        name: "Kalkulator for felginnpress",
+        description:
+          "Sammenlign to felgbredder og innpress (ET) for å se hvor langt den nye felgen kommer ut og hvordan klaringen på innsiden endres.",
+      },
+      pl: {
+        name: "Kalkulator ET felg",
+        description:
+          "Porównaj szerokość i odsadzenie (ET) dwóch felg, aby sprawdzić, jak daleko wysunie się nowa felga i jak zmieni się luz wewnętrzny.",
+      },
+      pt: {
+        name: "Calculadora de offset de rodas",
+        description:
+          "Compare a largura e o offset (ET) de duas jantes para saber quanto a roda nova fica mais para fora e como muda a folga interior.",
+      },
+      ru: {
+        name: "Калькулятор вылета дисков",
+        description:
+          "Сравните ширину и вылет (ET) двух дисков, чтобы узнать, насколько выступит новый диск и как изменится внутренний зазор.",
+      },
+      sv: {
+        name: "Fälgkalkylator för ET",
+        description:
+          "Jämför två fälgbredder och inpressningsdjup (ET) för att se hur mycket den nya fälgen flyttas utåt och hur den inre frigången ändras.",
+      },
+      th: {
+        name: "เครื่องคำนวณออฟเซ็ตล้อ",
+        description:
+          "เปรียบเทียบความกว้างและออฟเซ็ต (ET) ของล้อสองชุด เพื่อดูว่าล้อใหม่ยื่นออกเท่าใดและระยะห่างด้านในเปลี่ยนไปเท่าใด",
+      },
+      tr: {
+        name: "Jant Ofset Hesaplayıcı",
+        description:
+          "Yeni jantın ne kadar dışarı çıkacağını ve iç boşluğun nasıl değişeceğini görmek için iki jantın genişliğini ve ofsetini (ET) karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính độ lệch mâm xe",
+        description:
+          "So sánh chiều rộng và độ lệch (ET) của hai mâm để biết mâm mới nhô ra bao nhiêu và khoảng hở phía trong thay đổi thế nào.",
+      },
+      "zh-CN": {
+        name: "轮毂偏距计算器",
+        description:
+          "比较两组轮辋宽度和轮毂偏距（ET），查看新车轮向外突出多少以及内侧间隙的变化。",
+      },
+      "zh-TW": {
+        name: "輪圈偏距計算機",
+        description:
+          "比較兩組輪圈寬度與偏距（ET），查看新輪圈向外突出多少，以及內側間隙如何變化。",
+      },
+    },
+  },
+  {
     slug: "whirlpool-hash-text-or-file",
     category: "crypto",
     icon: "lock",

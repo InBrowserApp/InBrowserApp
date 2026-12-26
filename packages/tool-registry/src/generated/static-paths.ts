@@ -108930,6 +108930,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "wheel-offset-calculator",
+    language: "ar",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "de",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "en",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "es",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "fr",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "he",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "hi",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "id",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "it",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "ja",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "ko",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "ms",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "nl",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "no",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "pl",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "pt",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "ru",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "sv",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "th",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "tr",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "vi",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "wheel-offset-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "whirlpool-hash-text-or-file",
     language: "ar",
   },

@@ -1,0 +1,23 @@
+{
+  "current": "Roda atual",
+  "replacement": "Roda nova",
+  "width": "Largura da jante (pol.)",
+  "offset": "Offset (ET, mm)",
+  "swap": "Trocar rodas",
+  "outer": "Posição exterior",
+  "inner": "Folga interior",
+  "out": "Mais para fora",
+  "in": "Mais para dentro",
+  "more": "Mais folga",
+  "less": "Menos folga",
+  "same": "Sem alteração",
+  "suspension": "Suspensão",
+  "fender": "Guarda-lamas",
+  "mount": "Face de montagem",
+  "empty": "Introduza a largura e o offset de ambas as rodas para comparar.",
+  "invalidWidth": "Introduza uma largura positiva em polegadas.",
+  "invalidOffset": "Introduza o offset em mm. São aceites valores negativos e zero.",
+  "note": "Baseado nas larguras nominais das jantes. Verifique separadamente a folga do pneu, dos travões e da carroçaria.",
+  "clear": "Limpar",
+  "example": "Experimentar exemplo"
+}

@@ -1,0 +1,23 @@
+{
+  "current": "当前车轮",
+  "replacement": "新车轮",
+  "width": "轮辋宽度（英寸）",
+  "offset": "偏距（ET，mm）",
+  "swap": "交换车轮",
+  "outer": "外侧位置",
+  "inner": "内侧间隙",
+  "out": "更向外",
+  "in": "更向内",
+  "more": "间隙增大",
+  "less": "间隙减小",
+  "same": "无变化",
+  "suspension": "悬架",
+  "fender": "翼子板",
+  "mount": "安装面",
+  "empty": "输入两组宽度和偏距以比较车轮。",
+  "invalidWidth": "请输入大于零的宽度，单位为英寸。",
+  "invalidOffset": "请输入偏距，单位为 mm。负数和零均有效。",
+  "note": "基于轮辋公称宽度。请另行检查轮胎、制动器和车身间隙。",
+  "clear": "清除",
+  "example": "试用示例"
+}

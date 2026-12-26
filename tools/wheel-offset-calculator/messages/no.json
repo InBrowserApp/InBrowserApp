@@ -1,0 +1,23 @@
+{
+  "current": "Nåværende felg",
+  "replacement": "Ny felg",
+  "width": "Felgbredde (tommer)",
+  "offset": "Innpress (ET, mm)",
+  "swap": "Bytt om felgene",
+  "outer": "Ytre posisjon",
+  "inner": "Klaring på innsiden",
+  "out": "Lenger ut",
+  "in": "Lenger inn",
+  "more": "Mer klaring",
+  "less": "Mindre klaring",
+  "same": "Ingen endring",
+  "suspension": "Hjuloppheng",
+  "fender": "Skjerm",
+  "mount": "Anleggsflate",
+  "empty": "Oppgi bredde og innpress for begge felgene for å sammenligne.",
+  "invalidWidth": "Oppgi en positiv bredde i tommer.",
+  "invalidOffset": "Oppgi innpress i mm. Negative verdier og null er gyldige.",
+  "note": "Basert på nominell felgbredde. Kontroller klaring til dekk, bremser og karosseri separat.",
+  "clear": "Tøm",
+  "example": "Prøv eksempel"
+}

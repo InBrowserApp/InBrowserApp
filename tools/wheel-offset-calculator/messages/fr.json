@@ -1,0 +1,23 @@
+{
+  "current": "Jante actuelle",
+  "replacement": "Nouvelle jante",
+  "width": "Largeur (pouces)",
+  "offset": "Déport (ET, mm)",
+  "swap": "Permuter les jantes",
+  "outer": "Bord extérieur",
+  "inner": "Espace côté suspension",
+  "out": "Vers l’extérieur",
+  "in": "Vers l’intérieur",
+  "more": "Espace gagné",
+  "less": "Espace perdu",
+  "same": "Aucun changement",
+  "suspension": "Suspension",
+  "fender": "Aile",
+  "mount": "Face d’appui",
+  "empty": "Indiquez la largeur et le déport de chaque jante.",
+  "invalidWidth": "Saisissez une largeur positive en pouces.",
+  "invalidOffset": "Saisissez le déport en mm. Les valeurs négatives et zéro sont admis.",
+  "note": "Le calcul repose sur les largeurs nominales. Vérifiez séparément le dégagement des pneus, des freins et de la carrosserie.",
+  "clear": "Effacer",
+  "example": "Charger l’exemple"
+}

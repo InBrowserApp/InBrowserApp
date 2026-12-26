@@ -1,0 +1,23 @@
+{
+  "current": "Rueda actual",
+  "replacement": "Rueda nueva",
+  "width": "Anchura de la llanta (pulgadas)",
+  "offset": "Desplazamiento (ET, mm)",
+  "swap": "Intercambiar ruedas",
+  "outer": "Posición exterior",
+  "inner": "Holgura interior",
+  "out": "Más hacia fuera",
+  "in": "Más hacia dentro",
+  "more": "Más holgura",
+  "less": "Menos holgura",
+  "same": "Sin cambios",
+  "suspension": "Suspensión",
+  "fender": "Aleta",
+  "mount": "Superficie de montaje",
+  "empty": "Introduce la anchura y el desplazamiento de ambas ruedas para compararlas.",
+  "invalidWidth": "Introduce una anchura positiva en pulgadas.",
+  "invalidOffset": "Introduce el desplazamiento en mm. Se admiten el cero y los valores negativos.",
+  "note": "El cálculo usa la anchura nominal de las llantas. Comprueba por separado la holgura del neumático, los frenos y la carrocería.",
+  "clear": "Borrar",
+  "example": "Probar ejemplo"
+}
