@@ -52,14 +52,18 @@ export function calculate(input: typeof example, mode: Mode, lang: string) {
   const sum = starter.plus(flour).plus(water)
   const base = amount.plus(reserve)
   const divisor = mode === "target" ? sum : starter
-  const grams = new Intl.NumberFormat(lang, {
+  const unit: Intl.NumberFormatOptions = {
     style: "unit",
     unit: "gram",
+    // Arabic short units omit the numeral for a single gram.
+    unitDisplay: lang === "ar" ? "narrow" : "short",
+  }
+  const grams = new Intl.NumberFormat(lang, {
+    ...unit,
     maximumFractionDigits: 2,
   })
   const small = new Intl.NumberFormat(lang, {
-    style: "unit",
-    unit: "gram",
+    ...unit,
     maximumSignificantDigits: 3,
   })
   let rounded = false

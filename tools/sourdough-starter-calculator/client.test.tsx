@@ -118,3 +118,14 @@ test("isolates the ratio when copying into RTL text", async () => {
     expect.stringContaining("\u20661:2:2\u2069")
   )
 })
+
+test("keeps the numeral visible for exact and rounded single grams in Arabic", () => {
+  const one = new Intl.NumberFormat("ar").format(1)
+  expect(
+    build({ available: "١" }, "seed", "ar").result?.weights.starter
+  ).toContain(one)
+  expect(
+    build({ recipe: "5.01", reserve: "" }, "target", "ar").result?.weights
+      .starter
+  ).toContain("≈ " + one)
+})
