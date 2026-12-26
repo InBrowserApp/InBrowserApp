@@ -5269,6 +5269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "ลบเครื่องหมายกำกับเสียงออกจากข้อความ",
+    slug: "remove-accents",
+  },
+  {
+    category: "text",
     name: "ลบการขึ้นบรรทัดใหม่",
     slug: "remove-line-breaks",
   },

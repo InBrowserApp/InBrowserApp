@@ -5269,6 +5269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Ta bort accenter från text",
+    slug: "remove-accents",
+  },
+  {
+    category: "text",
     name: "Ta bort radbrytningar",
     slug: "remove-line-breaks",
   },

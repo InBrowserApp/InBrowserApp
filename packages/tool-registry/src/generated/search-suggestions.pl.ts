@@ -5269,6 +5269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Usuwanie znaków diakrytycznych z tekstu",
+    slug: "remove-accents",
+  },
+  {
+    category: "text",
     name: "Usuwanie podziałów wierszy",
     slug: "remove-line-breaks",
   },

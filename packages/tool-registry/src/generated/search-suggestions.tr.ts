@@ -5269,6 +5269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Metindeki aksan işaretlerini kaldır",
+    slug: "remove-accents",
+  },
+  {
+    category: "text",
     name: "Satır Sonlarını Kaldırma",
     slug: "remove-line-breaks",
   },

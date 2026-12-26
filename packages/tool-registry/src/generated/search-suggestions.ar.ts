@@ -5269,6 +5269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "إزالة علامات التشكيل من الحروف اللاتينية",
+    slug: "remove-accents",
+  },
+  {
+    category: "text",
     name: "إزالة فواصل الأسطر",
     slug: "remove-line-breaks",
   },

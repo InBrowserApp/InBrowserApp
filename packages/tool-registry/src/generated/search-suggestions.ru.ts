@@ -5269,6 +5269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Удаление диакритических знаков из текста",
+    slug: "remove-accents",
+  },
+  {
+    category: "text",
     name: "Удаление разрывов строк",
     slug: "remove-line-breaks",
   },

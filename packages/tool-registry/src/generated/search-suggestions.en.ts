@@ -5269,6 +5269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Remove Accents from Text",
+    slug: "remove-accents",
+  },
+  {
+    category: "text",
     name: "Remove Line Breaks",
     slug: "remove-line-breaks",
   },

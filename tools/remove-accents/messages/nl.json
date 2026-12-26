@@ -1,0 +1,13 @@
+{
+  "source": "Oorspronkelijke tekst",
+  "paste": "Plak namen, adressen of andere tekst",
+  "result": "Tekst zonder accenten",
+  "empty": "Het resultaat verschijnt hier.",
+  "extra": "Ook letters zoals ø, ł en ß vervangen",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "unchanged": "Geen wijzigingen met de huidige instellingen."
+}

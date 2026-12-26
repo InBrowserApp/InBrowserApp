@@ -1,0 +1,13 @@
+{
+  "source": "Testo originale",
+  "paste": "Incolla nomi, indirizzi o altro testo",
+  "result": "Testo senza accenti",
+  "empty": "Il risultato apparirà qui.",
+  "extra": "Sostituisci anche lettere come ø, ł e ß",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "copy": "Copia risultato",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "unchanged": "Nessuna modifica con le impostazioni attuali."
+}

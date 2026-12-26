@@ -96878,6 +96878,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "remove-accents",
+    language: "ar",
+  },
+  {
+    slug: "remove-accents",
+    language: "de",
+  },
+  {
+    slug: "remove-accents",
+    language: "en",
+  },
+  {
+    slug: "remove-accents",
+    language: "es",
+  },
+  {
+    slug: "remove-accents",
+    language: "fr",
+  },
+  {
+    slug: "remove-accents",
+    language: "he",
+  },
+  {
+    slug: "remove-accents",
+    language: "hi",
+  },
+  {
+    slug: "remove-accents",
+    language: "id",
+  },
+  {
+    slug: "remove-accents",
+    language: "it",
+  },
+  {
+    slug: "remove-accents",
+    language: "ja",
+  },
+  {
+    slug: "remove-accents",
+    language: "ko",
+  },
+  {
+    slug: "remove-accents",
+    language: "ms",
+  },
+  {
+    slug: "remove-accents",
+    language: "nl",
+  },
+  {
+    slug: "remove-accents",
+    language: "no",
+  },
+  {
+    slug: "remove-accents",
+    language: "pl",
+  },
+  {
+    slug: "remove-accents",
+    language: "pt",
+  },
+  {
+    slug: "remove-accents",
+    language: "ru",
+  },
+  {
+    slug: "remove-accents",
+    language: "sv",
+  },
+  {
+    slug: "remove-accents",
+    language: "th",
+  },
+  {
+    slug: "remove-accents",
+    language: "tr",
+  },
+  {
+    slug: "remove-accents",
+    language: "vi",
+  },
+  {
+    slug: "remove-accents",
+    language: "zh-CN",
+  },
+  {
+    slug: "remove-accents",
+    language: "zh-TW",
+  },
+  {
     slug: "remove-line-breaks",
     language: "ar",
   },

@@ -5269,6 +5269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Xóa dấu khỏi văn bản",
+    slug: "remove-accents",
+  },
+  {
+    category: "text",
     name: "Xóa dấu ngắt dòng",
     slug: "remove-line-breaks",
   },

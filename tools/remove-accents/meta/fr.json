@@ -1,0 +1,4 @@
+{
+  "name": "Supprimer les accents d’un texte",
+  "description": "Supprimez les accents et les signes diacritiques des lettres latines tout en conservant la casse, la ponctuation et les sauts de ligne. Remplacez aussi, si vous le souhaitez, des lettres comme œ, æ et ß."
+}

@@ -5269,6 +5269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Quitar acentos de un texto",
+    slug: "remove-accents",
+  },
+  {
+    category: "text",
     name: "Eliminar saltos de línea",
     slug: "remove-line-breaks",
   },

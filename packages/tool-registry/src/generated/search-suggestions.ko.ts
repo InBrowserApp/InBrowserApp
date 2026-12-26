@@ -5269,6 +5269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "텍스트에서 악센트 제거",
+    slug: "remove-accents",
+  },
+  {
+    category: "text",
     name: "줄바꿈 제거",
     slug: "remove-line-breaks",
   },

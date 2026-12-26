@@ -1,0 +1,4 @@
+{
+  "name": "Remove Accents from Text",
+  "description": "Strip accents and diacritics from Latin letters while keeping case, punctuation and line breaks. Optionally replace letters such as ø, ł and ß."
+}

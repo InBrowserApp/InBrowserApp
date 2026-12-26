@@ -5269,6 +5269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Akzente aus Text entfernen",
+    slug: "remove-accents",
+  },
+  {
+    category: "text",
     name: "Zeilenumbrüche entfernen",
     slug: "remove-line-breaks",
   },

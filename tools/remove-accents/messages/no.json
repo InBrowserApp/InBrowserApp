@@ -1,0 +1,13 @@
+{
+  "source": "Originaltekst",
+  "paste": "Lim inn navn, adresser eller annen tekst",
+  "result": "Tekst uten aksenter",
+  "empty": "Resultatet vises her.",
+  "extra": "Erstatt også bokstaver som ø, ł og ß",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "unchanged": "Ingen endringer med gjeldende innstillinger."
+}

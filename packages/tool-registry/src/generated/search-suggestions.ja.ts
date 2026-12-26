@@ -5269,6 +5269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "テキストからアクセント記号を削除",
+    slug: "remove-accents",
+  },
+  {
+    category: "text",
     name: "改行削除ツール",
     slug: "remove-line-breaks",
   },

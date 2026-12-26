@@ -1,0 +1,13 @@
+{
+  "source": "Teks asli",
+  "paste": "Tempel nama, alamat, atau teks lain",
+  "result": "Teks tanpa aksen",
+  "empty": "Hasil akan muncul di sini.",
+  "extra": "Ganti juga huruf seperti ø, ł, dan ß",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "unchanged": "Tidak ada perubahan dengan pengaturan saat ini."
+}

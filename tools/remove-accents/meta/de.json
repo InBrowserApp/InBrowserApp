@@ -1,0 +1,4 @@
+{
+  "name": "Akzente aus Text entfernen",
+  "description": "Entferne Akzente und diakritische Zeichen von lateinischen Buchstaben. Groß- und Kleinschreibung, Satzzeichen und Zeilenumbrüche bleiben erhalten. Optional auch Buchstaben wie ø, ł und ß ersetzen."
+}

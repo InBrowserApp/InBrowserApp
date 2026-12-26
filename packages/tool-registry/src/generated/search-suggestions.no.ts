@@ -5269,6 +5269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Fjern aksenter fra tekst",
+    slug: "remove-accents",
+  },
+  {
+    category: "text",
     name: "Fjern linjeskift",
     slug: "remove-line-breaks",
   },

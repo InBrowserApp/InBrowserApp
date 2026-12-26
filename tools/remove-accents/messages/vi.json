@@ -1,0 +1,13 @@
+{
+  "source": "Văn bản gốc",
+  "paste": "Dán tên, địa chỉ hoặc văn bản khác",
+  "result": "Văn bản không dấu",
+  "empty": "Kết quả sẽ xuất hiện ở đây.",
+  "extra": "Thay thế thêm các chữ như đ, ø và ß",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "unchanged": "Không có thay đổi với cài đặt hiện tại."
+}

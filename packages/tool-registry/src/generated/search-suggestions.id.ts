@@ -5269,6 +5269,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Hapus Aksen dari Teks",
+    slug: "remove-accents",
+  },
+  {
+    category: "text",
     name: "Hapus Pemisah Baris",
     slug: "remove-line-breaks",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Usuwanie znaków diakrytycznych z tekstu",
+  "description": "Usuń znaki diakrytyczne z liter łacińskich, zachowując wielkość liter, interpunkcję i podziały wierszy. Opcjonalnie zastąp litery takie jak ø, ł i ß."
+}

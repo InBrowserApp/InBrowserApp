@@ -1335,6 +1335,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "regex-tester-replacer": () => import("@tool/regex-tester-replacer/page"),
   "remaining-filament-calculator": () =>
     import("@tool/remaining-filament-calculator/page"),
+  "remove-accents": () => import("@tool/remove-accents/page"),
   "remove-line-breaks": () => import("@tool/remove-line-breaks/page"),
   "remove-pdf-annotations": () => import("@tool/remove-pdf-annotations/page"),
   "remove-pdf-owner-password": () =>

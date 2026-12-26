@@ -1,0 +1,13 @@
+{
+  "source": "Orijinal metin",
+  "paste": "Adları, adresleri veya başka bir metni yapıştırın",
+  "result": "Aksan işareti içermeyen metin",
+  "empty": "Sonuç burada görünecek.",
+  "extra": "ı, ł ve ß gibi harfleri de değiştir",
+  "example": "Örnek yükle",
+  "clear": "Temizle",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "unchanged": "Geçerli ayarlarla değişiklik yok."
+}

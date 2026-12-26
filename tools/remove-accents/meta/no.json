@@ -1,0 +1,4 @@
+{
+  "name": "Fjern aksenter fra tekst",
+  "description": "Fjern aksenter og diakritiske tegn fra latinske bokstaver, og behold store og små bokstaver, tegnsetting og linjeskift. Du kan også erstatte bokstaver som ø, ł og ß."
+}
