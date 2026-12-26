@@ -5234,6 +5234,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณขนาดสถานะหุ้น",
+    slug: "stock-position-size-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณกำไรขาดทุนหุ้น",
     slug: "stock-profit-calculator",
   },

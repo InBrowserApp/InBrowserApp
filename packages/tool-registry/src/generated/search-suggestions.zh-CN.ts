@@ -5234,6 +5234,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "股票仓位计算器",
+    slug: "stock-position-size-calculator",
+  },
+  {
+    category: "finance",
     name: "股票盈亏计算器",
     slug: "stock-profit-calculator",
   },

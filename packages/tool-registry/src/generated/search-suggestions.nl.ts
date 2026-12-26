@@ -5234,6 +5234,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Positiegrootte voor aandelen berekenen",
+    slug: "stock-position-size-calculator",
+  },
+  {
+    category: "finance",
     name: "Winst op aandelen berekenen",
     slug: "stock-profit-calculator",
   },

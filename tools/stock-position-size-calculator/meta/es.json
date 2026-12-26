@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de tamaño de posición en acciones",
+  "description": "Calcula cuántas acciones enteras permiten tu efectivo disponible y tu límite de riesgo. Introduce el precio de compra y el stop loss para ver el valor de la posición y la pérdida estimada al alcanzar el stop."
+}

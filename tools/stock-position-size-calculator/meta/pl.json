@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator wielkości pozycji w akcjach",
+  "description": "Oblicz, ile całych akcji możesz kupić w ramach dostępnej gotówki i limitu ryzyka. Podaj cenę zakupu i poziom stop loss, aby poznać wartość pozycji i szacowaną stratę przy stop loss."
+}

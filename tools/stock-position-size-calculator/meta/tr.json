@@ -1,0 +1,4 @@
+{
+  "name": "Hisse Senedi Pozisyon Büyüklüğü Hesaplayıcı",
+  "description": "Kullanılabilir nakit ve risk limitinize göre kaç tam hisse alabileceğinizi hesaplayın. Pozisyon değerini ve stop seviyesindeki tahmini zararı görmek için alış ve zarar durdur fiyatlarını girin."
+}

@@ -5234,6 +5234,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Stock Position Size Calculator",
+    slug: "stock-position-size-calculator",
+  },
+  {
+    category: "finance",
     name: "Stock Profit Calculator",
     slug: "stock-profit-calculator",
   },

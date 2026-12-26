@@ -5234,6 +5234,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Калькулятор размера позиции в акциях",
+    slug: "stock-position-size-calculator",
+  },
+  {
+    category: "finance",
     name: "Калькулятор прибыли по акциям",
     slug: "stock-profit-calculator",
   },

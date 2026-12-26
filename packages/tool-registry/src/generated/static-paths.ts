@@ -96234,6 +96234,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "stock-position-size-calculator",
+    language: "ar",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "de",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "en",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "es",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "fr",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "he",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "hi",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "id",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "it",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "ja",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "ko",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "ms",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "nl",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "no",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "pl",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "pt",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "ru",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "sv",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "th",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "tr",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "vi",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "stock-position-size-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "stock-profit-calculator",
     language: "ar",
   },

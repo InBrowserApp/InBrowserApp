@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de taille de position en actions",
+  "description": "Déterminez combien d’actions entières correspondent à vos liquidités disponibles et à votre limite de risque. Saisissez le prix d’achat et le prix du stop loss pour voir la valeur de la position et la perte estimée au stop."
+}

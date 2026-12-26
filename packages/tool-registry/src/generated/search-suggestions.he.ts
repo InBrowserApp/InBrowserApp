@@ -5234,6 +5234,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון גודל פוזיציה במניות",
+    slug: "stock-position-size-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון רווח ממניות",
     slug: "stock-profit-calculator",
   },

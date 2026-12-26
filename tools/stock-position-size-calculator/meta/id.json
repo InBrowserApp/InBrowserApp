@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Ukuran Posisi Saham",
+  "description": "Hitung jumlah saham utuh yang sesuai dengan dana tersedia dan batas risiko. Masukkan harga beli dan stop-loss untuk melihat nilai posisi dan perkiraan kerugian pada stop."
+}

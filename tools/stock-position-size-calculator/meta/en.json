@@ -1,0 +1,4 @@
+{
+  "name": "Stock Position Size Calculator",
+  "description": "Find how many whole shares fit your available cash and risk limit. Enter a buy price and stop-loss price to see the position value and estimated loss at the stop."
+}

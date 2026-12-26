@@ -5234,6 +5234,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "주식 포지션 크기 계산기",
+    slug: "stock-position-size-calculator",
+  },
+  {
+    category: "finance",
     name: "주식 손익 계산기",
     slug: "stock-profit-calculator",
   },

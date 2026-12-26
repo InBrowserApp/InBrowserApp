@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for posisjonsstørrelse i aksjer",
+  "description": "Finn ut hvor mange hele aksjer som passer innenfor tilgjengelige midler og risikogrensen din. Oppgi kjøpskurs og stop loss-kurs for å se posisjonsverdien og beregnet tap ved stoppen."
+}
