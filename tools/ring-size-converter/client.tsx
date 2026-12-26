@@ -49,6 +49,9 @@ export default function RingSizeConverter({
     value === undefined ? "" : measure ? show(value) : String(value)
   const raw = from === input.unit ? input.raw : prefill
   const result = from === input.unit ? original : convert(from, raw, lang)
+  const [editing, setEditing] = useState(false)
+  const invalid =
+    result === "invalid" && !(editing && /^\p{Nd}$/u.test(raw.trim()))
   const ring = typeof result === "string" ? null : result
   const edit = (raw: string) => setInput({ unit: from, raw })
   const summary = ring
@@ -83,10 +86,10 @@ export default function RingSizeConverter({
                 id={id + "size"}
                 value={raw}
                 onChange={(e) => edit(e.target.value)}
-                aria-invalid={result === "invalid"}
-                aria-describedby={
-                  result === "invalid" ? id + "error" : undefined
-                }
+                onFocus={() => setEditing(true)}
+                onBlur={() => setEditing(false)}
+                aria-invalid={invalid}
+                aria-describedby={invalid ? id + "error" : undefined}
               />
             ) : (
               <select
@@ -108,7 +111,7 @@ export default function RingSizeConverter({
                 ))}
               </select>
             )}
-            {measure && result === "invalid" && (
+            {measure && invalid && (
               <p
                 id={id + "error"}
                 aria-live="polite"
