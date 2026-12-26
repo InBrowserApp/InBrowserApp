@@ -1,0 +1,4 @@
+{
+  "name": "Recortes de Kindle a Markdown",
+  "description": "Convierte My Clippings.txt a Markdown para Obsidian u otros editores. Agrupa subrayados, notas y marcadores de Kindle por libro y exporta un título o todo el archivo."
+}

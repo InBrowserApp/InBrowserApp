@@ -62746,6 +62746,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "kindle-clippings-to-markdown",
+    language: "ar",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "de",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "en",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "es",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "fr",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "he",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "hi",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "id",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "it",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "ja",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "ko",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "ms",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "nl",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "no",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "pl",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "pt",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "ru",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "sv",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "th",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "tr",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "vi",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "zh-CN",
+  },
+  {
+    slug: "kindle-clippings-to-markdown",
+    language: "zh-TW",
+  },
+  {
     slug: "kinetic-energy-calculator",
     language: "ar",
   },

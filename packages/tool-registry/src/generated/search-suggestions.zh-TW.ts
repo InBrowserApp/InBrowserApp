@@ -3413,6 +3413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kicad-viewer",
   },
   {
+    category: "ebook",
+    name: "Kindle 摘錄轉 Markdown",
+    slug: "kindle-clippings-to-markdown",
+  },
+  {
     category: "science",
     name: "動能計算機",
     slug: "kinetic-energy-calculator",

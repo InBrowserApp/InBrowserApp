@@ -3413,6 +3413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kicad-viewer",
   },
   {
+    category: "ebook",
+    name: "Kindle क्लिपिंग्स को Markdown में बदलें",
+    slug: "kindle-clippings-to-markdown",
+  },
+  {
     category: "science",
     name: "गतिज ऊर्जा कैलकुलेटर",
     slug: "kinetic-energy-calculator",

@@ -88703,6 +88703,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "kindle-clippings-to-markdown",
+    category: "ebook",
+    secondaryCategories: ["text"],
+    icon: "highlighter",
+    tags: [
+      "Kindle highlights",
+      "My Clippings.txt",
+      "export Kindle notes",
+      "Kindle clippings to Markdown",
+      "Obsidian",
+      "reading notes",
+      "book annotations",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل مقتطفات Kindle إلى Markdown",
+        description:
+          "حوّل My Clippings.txt إلى Markdown لاستخدامه في Obsidian أو محررات أخرى. اجمع تظليلات Kindle وملاحظاته وإشاراته المرجعية حسب الكتاب وصدّر كتابًا واحدًا أو الملف كله.",
+      },
+      de: {
+        name: "Kindle-Markierungen in Markdown",
+        description:
+          "My Clippings.txt für Obsidian oder andere Editoren in Markdown umwandeln. Kindle-Markierungen, Notizen und Lesezeichen nach Buch gruppieren und ein einzelnes Buch oder die gesamte Datei exportieren.",
+      },
+      en: {
+        name: "Kindle Clippings to Markdown",
+        description:
+          "Convert My Clippings.txt to Markdown for Obsidian or other editors. Group Kindle highlights, notes and bookmarks by book and export one title or the whole file.",
+      },
+      es: {
+        name: "Recortes de Kindle a Markdown",
+        description:
+          "Convierte My Clippings.txt a Markdown para Obsidian u otros editores. Agrupa subrayados, notas y marcadores de Kindle por libro y exporta un título o todo el archivo.",
+      },
+      fr: {
+        name: "Extraits Kindle en Markdown",
+        description:
+          "Convertissez My Clippings.txt en Markdown pour Obsidian ou un autre éditeur. Regroupez les surlignements, notes et signets Kindle par livre et exportez un titre ou tout le fichier.",
+      },
+      he: {
+        name: "קטעי Kindle ל-Markdown",
+        description:
+          "המרת My Clippings.txt ל-Markdown עבור Obsidian או עורכים אחרים. קיבוץ סימונים, הערות וסימניות של Kindle לפי ספר וייצוא ספר אחד או הקובץ כולו.",
+      },
+      hi: {
+        name: "Kindle क्लिपिंग्स को Markdown में बदलें",
+        description:
+          "My Clippings.txt को Obsidian या अन्य संपादकों के लिए Markdown में बदलें। Kindle हाइलाइट, नोट्स और बुकमार्क किताब के अनुसार समूहित करके एक किताब या पूरी फ़ाइल निर्यात करें।",
+      },
+      id: {
+        name: "Kliping Kindle ke Markdown",
+        description:
+          "Ubah My Clippings.txt menjadi Markdown untuk Obsidian atau editor lain. Kelompokkan sorotan, catatan, dan penanda Kindle per buku, lalu ekspor satu buku atau seluruh berkas.",
+      },
+      it: {
+        name: "Ritagli Kindle in Markdown",
+        description:
+          "Converti My Clippings.txt in Markdown per Obsidian o altri editor. Raggruppa evidenziazioni, note e segnalibri Kindle per libro ed esporta un titolo o tutto il file.",
+      },
+      ja: {
+        name: "Kindle のクリッピングを Markdown に変換",
+        description:
+          "My Clippings.txt を Obsidian などで使える Markdown に変換。Kindle のハイライト、メモ、ブックマークを本ごとにまとめ、1 冊または全体を出力します。",
+      },
+      ko: {
+        name: "Kindle 스크랩을 Markdown으로 변환",
+        description:
+          "My Clippings.txt를 Obsidian 등에서 사용할 Markdown으로 변환합니다. Kindle 강조 표시, 메모, 책갈피를 책별로 묶어 한 권이나 전체 파일을 내보내세요.",
+      },
+      ms: {
+        name: "Keratan Kindle ke Markdown",
+        description:
+          "Tukar My Clippings.txt kepada Markdown untuk Obsidian atau penyunting lain. Kumpulkan serlahan, nota dan penanda buku Kindle mengikut buku dan eksport satu buku atau seluruh fail.",
+      },
+      nl: {
+        name: "Kindle-fragmenten naar Markdown",
+        description:
+          "Zet My Clippings.txt om naar Markdown voor Obsidian of andere editors. Groepeer Kindle-markeringen, notities en bladwijzers per boek en exporteer één titel of het hele bestand.",
+      },
+      no: {
+        name: "Kindle-utklipp til Markdown",
+        description:
+          "Konverter My Clippings.txt til Markdown for Obsidian eller andre redigeringsprogrammer. Grupper Kindle-markeringer, notater og bokmerker etter bok, og eksporter én eller alle.",
+      },
+      pl: {
+        name: "Wycinki Kindle do Markdown",
+        description:
+          "Konwertuj My Clippings.txt na Markdown do Obsidian lub innych edytorów. Grupuj zaznaczenia, notatki i zakładki Kindle według książek i eksportuj jedną lub wszystkie.",
+      },
+      pt: {
+        name: "Recortes do Kindle para Markdown",
+        description:
+          "Converta My Clippings.txt em Markdown para o Obsidian ou outros editores. Agrupe destaques, notas e marcadores do Kindle por livro e exporte um título ou o arquivo inteiro.",
+      },
+      ru: {
+        name: "Вырезки Kindle в Markdown",
+        description:
+          "Преобразуйте My Clippings.txt в Markdown для Obsidian и других редакторов. Группируйте выделения, заметки и закладки Kindle по книгам и экспортируйте одну книгу или весь файл.",
+      },
+      sv: {
+        name: "Kindle-urklipp till Markdown",
+        description:
+          "Konvertera My Clippings.txt till Markdown för Obsidian eller andra redigerare. Gruppera Kindle-markeringar, anteckningar och bokmärken per bok och exportera en titel eller hela filen.",
+      },
+      th: {
+        name: "แปลงคลิป Kindle เป็น Markdown",
+        description:
+          "แปลง My Clippings.txt เป็น Markdown สำหรับ Obsidian หรือโปรแกรมแก้ไขอื่น จัดกลุ่มไฮไลต์ โน้ต และที่คั่นหน้า Kindle ตามหนังสือ แล้วส่งออกหนึ่งเล่มหรือทั้งไฟล์",
+      },
+      tr: {
+        name: "Kindle Alıntılarını Markdown’a Dönüştür",
+        description:
+          "My Clippings.txt dosyasını Obsidian veya diğer düzenleyiciler için Markdown’a dönüştürün. Kindle vurgularını, notlarını ve yer işaretlerini kitaba göre gruplayıp birini veya tümünü dışa aktarın.",
+      },
+      vi: {
+        name: "Chuyển đoạn trích Kindle sang Markdown",
+        description:
+          "Chuyển My Clippings.txt sang Markdown cho Obsidian hoặc trình soạn thảo khác. Nhóm phần tô sáng, ghi chú và dấu trang Kindle theo sách, rồi xuất một sách hoặc toàn bộ tệp.",
+      },
+      "zh-CN": {
+        name: "Kindle 摘录转 Markdown",
+        description:
+          "将 My Clippings.txt 转为适用于 Obsidian 或其他编辑器的 Markdown。按书名整理 Kindle 高亮、笔记和书签，可导出一本书或全部书籍的摘录。",
+      },
+      "zh-TW": {
+        name: "Kindle 摘錄轉 Markdown",
+        description:
+          "將 My Clippings.txt 轉為適用於 Obsidian 或其他編輯器的 Markdown。依書籍整理 Kindle 螢光標示、筆記和書籤，可匯出單本或全部書籍的摘錄。",
+      },
+    },
+  },
+  {
     slug: "kinetic-energy-calculator",
     category: "science",
     icon: "gauge",
