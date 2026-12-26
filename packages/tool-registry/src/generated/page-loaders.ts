@@ -1257,6 +1257,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/ripemd320-hash-text-or-file/page"),
   "roas-calculator": () => import("@tool/roas-calculator/page"),
   "robots-txt-generator": () => import("@tool/robots-txt-generator/page"),
+  "robots-txt-tester": () => import("@tool/robots-txt-tester/page"),
   "roi-calculator": () => import("@tool/roi-calculator/page"),
   "roman-numeral-converter": () => import("@tool/roman-numeral-converter/page"),
   "roof-pitch-calculator": () => import("@tool/roof-pitch-calculator/page"),

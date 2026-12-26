@@ -1,0 +1,4 @@
+{
+  "name": "Comprobador de robots.txt",
+  "description": "Comprueba una URL o ruta con tu archivo robots.txt. Consulta si un agente de usuario puede rastrearla y qué regla se aplica, con su número de línea. Sin solicitudes al sitio."
+}

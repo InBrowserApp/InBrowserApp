@@ -1,0 +1,4 @@
+{
+  "name": "Testeur robots.txt",
+  "description": "Testez une URL ou un chemin avec votre fichier robots.txt. Vérifiez si un agent utilisateur est autorisé à explorer la page et quelle règle s’applique, avec son numéro de ligne. Aucune requête au site."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ kiểm tra robots.txt",
+  "description": "Kiểm tra URL hoặc đường dẫn theo tệp robots.txt. Xem tác nhân người dùng có được phép thu thập dữ liệu không, quy tắc nào có hiệu lực và số dòng tương ứng. Không gửi yêu cầu tới trang web."
+}

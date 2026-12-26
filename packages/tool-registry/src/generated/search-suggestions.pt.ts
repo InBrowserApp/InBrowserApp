@@ -4993,6 +4993,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-generator",
   },
   {
+    category: "web",
+    name: "Testador de robots.txt",
+    slug: "robots-txt-tester",
+  },
+  {
     category: "finance",
     name: "Calculadora de retorno sobre o investimento (ROI)",
     slug: "roi-calculator",

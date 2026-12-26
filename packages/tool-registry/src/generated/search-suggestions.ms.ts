@@ -4993,6 +4993,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-generator",
   },
   {
+    category: "web",
+    name: "Penguji robots.txt",
+    slug: "robots-txt-tester",
+  },
+  {
     category: "finance",
     name: "Kalkulator Pulangan Pelaburan (ROI)",
     slug: "roi-calculator",

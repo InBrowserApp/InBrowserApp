@@ -1,0 +1,4 @@
+{
+  "name": "Tester robots.txt",
+  "description": "Sprawdź adres URL lub ścieżkę względem pliku robots.txt. Zobacz, czy robot może skanować stronę oraz która reguła i linia o tym decydują. Bez wysyłania żądań do witryny."
+}

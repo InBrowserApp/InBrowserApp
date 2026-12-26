@@ -4993,6 +4993,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-generator",
   },
   {
+    category: "web",
+    name: "robots.txt Test Aracı",
+    slug: "robots-txt-tester",
+  },
+  {
     category: "finance",
     name: "Yatırım Getirisi (ROI) Hesaplama",
     slug: "roi-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "robots.txt-tester",
+  "description": "Test en URL eller bane mot robots.txt-filen din. Se om gjennomsøking er tillatt for en brukeragent, og hvilken regel som gjelder, med linjenummer. Ingen forespørsler til nettstedet."
+}
