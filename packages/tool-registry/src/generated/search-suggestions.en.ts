@@ -458,6 +458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Baluster Spacing Calculator",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Bar Chart Maker",
     slug: "bar-chart-maker",

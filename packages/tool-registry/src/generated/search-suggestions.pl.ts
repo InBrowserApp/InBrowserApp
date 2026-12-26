@@ -458,6 +458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator rozstawu tralek",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Generator wykresów słupkowych",
     slug: "bar-chart-maker",

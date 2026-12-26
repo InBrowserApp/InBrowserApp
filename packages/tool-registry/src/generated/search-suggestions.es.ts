@@ -458,6 +458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de separación entre barrotes",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Generador de gráficos de barras",
     slug: "bar-chart-maker",

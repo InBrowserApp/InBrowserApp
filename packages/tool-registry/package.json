@@ -98,6 +98,7 @@
     "@tool/awg-wire-size-converter": "workspace:*",
     "@tool/azw3-to-pdf-converter": "workspace:*",
     "@tool/bakers-percentage-calculator": "workspace:*",
+    "@tool/baluster-spacing-calculator": "workspace:*",
     "@tool/bar-chart-maker": "workspace:*",
     "@tool/barbell-plate-calculator": "workspace:*",
     "@tool/barcode-generator": "workspace:*",

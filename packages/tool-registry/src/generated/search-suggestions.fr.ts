@@ -458,6 +458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Calcul de l’espacement des barreaux",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Créateur de graphiques à barres",
     slug: "bar-chart-maker",

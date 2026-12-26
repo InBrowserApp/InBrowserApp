@@ -458,6 +458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор расстояния между балясинами",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Построение линейчатой диаграммы",
     slug: "bar-chart-maker",

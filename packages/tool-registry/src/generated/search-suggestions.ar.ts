@@ -458,6 +458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة المسافات بين قضبان الدرابزين",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "إنشاء رسم بياني شريطي",
     slug: "bar-chart-maker",

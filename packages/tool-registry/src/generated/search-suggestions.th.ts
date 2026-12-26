@@ -458,6 +458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณระยะห่างลูกกรง",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "เครื่องมือสร้างแผนภูมิแท่ง",
     slug: "bar-chart-maker",

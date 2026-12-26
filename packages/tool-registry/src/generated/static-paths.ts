@@ -8374,6 +8374,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "baluster-spacing-calculator",
+    language: "ar",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "de",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "en",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "es",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "fr",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "he",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "hi",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "id",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "it",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "ja",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "ko",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "ms",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "nl",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "no",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "pl",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "pt",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "ru",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "sv",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "th",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "tr",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "vi",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "baluster-spacing-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bar-chart-maker",
     language: "ar",
   },

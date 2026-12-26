@@ -458,6 +458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Jarak Jeriji Pagar",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Penjana Carta Bar",
     slug: "bar-chart-maker",

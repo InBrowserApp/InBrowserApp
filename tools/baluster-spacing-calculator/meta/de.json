@@ -1,0 +1,4 @@
+{
+  "name": "Abstand der Geländerstäbe berechnen",
+  "description": "Berechne die Anzahl der Geländerstäbe für gleichmäßige Abstände zwischen zwei Pfosten. Prüfe eine eigene Stückzahl und lade die Anrissmaße in mm und Zoll herunter."
+}

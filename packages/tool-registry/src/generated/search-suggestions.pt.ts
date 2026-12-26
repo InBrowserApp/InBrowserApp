@@ -458,6 +458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de espaçamento entre balaústres",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Gerador de gráfico de barras",
     slug: "bar-chart-maker",

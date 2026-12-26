@@ -458,6 +458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Máy tính khoảng cách song lan can",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Công cụ vẽ biểu đồ thanh ngang",
     slug: "bar-chart-maker",

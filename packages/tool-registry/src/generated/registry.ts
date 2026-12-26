@@ -12283,6 +12283,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "baluster-spacing-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "fence",
+    tags: [
+      "baluster spacing calculator",
+      "spindle spacing",
+      "deck railing",
+      "baluster count",
+      "picket spacing",
+      "equal gaps",
+      "center marks",
+      "woodworking",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المسافات بين قضبان الدرابزين",
+        description:
+          "احسب عدد القضبان الرأسية بين عمودين بفراغات متساوية. جرّب عددًا من اختيارك ونزّل مواضع الحواف والمراكز بالمليمتر والبوصة.",
+      },
+      de: {
+        name: "Abstand der Geländerstäbe berechnen",
+        description:
+          "Berechne die Anzahl der Geländerstäbe für gleichmäßige Abstände zwischen zwei Pfosten. Prüfe eine eigene Stückzahl und lade die Anrissmaße in mm und Zoll herunter.",
+      },
+      en: {
+        name: "Baluster Spacing Calculator",
+        description:
+          "Find how many balusters fit between two posts with equal gaps. Check a custom count and download edge and center marks in millimeters and inches.",
+      },
+      es: {
+        name: "Calculadora de separación entre barrotes",
+        description:
+          "Calcula cuántos barrotes necesitas entre dos postes para dejar huecos iguales. Prueba otra cantidad y descarga las marcas de bordes y centros en mm y pulgadas.",
+      },
+      fr: {
+        name: "Calcul de l’espacement des barreaux",
+        description:
+          "Calculez le nombre de barreaux à répartir entre deux poteaux à intervalles égaux. Testez un autre nombre et téléchargez les cotes de traçage en mm et en pouces.",
+      },
+      he: {
+        name: "מחשבון מרווחים בין שלבי מעקה",
+        description:
+          "חשבו כמה שלבים אנכיים ייכנסו בין שני עמודי מעקה במרווחים שווים. בדקו כמות לבחירתכם והורידו מידות לסימון השפות והמרכזים במילימטרים ובאינצ׳ים.",
+      },
+      hi: {
+        name: "रेलिंग की छड़ों के बीच की दूरी का कैलकुलेटर",
+        description:
+          "जानें कि दो खंभों के बीच बराबर अंतर पर कितनी छड़ें लगेंगी। अपनी चुनी हुई संख्या जाँचें और किनारों व केंद्रों के निशानों की माप मिलीमीटर और इंच में डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Jarak Baluster",
+        description:
+          "Hitung jumlah baluster di antara dua tiang pagar dengan celah yang sama rata. Uji jumlah pilihan Anda dan unduh posisi tepi kiri serta titik tengah dalam milimeter dan inci.",
+      },
+      it: {
+        name: "Calcolo della distanza tra le barre della ringhiera",
+        description:
+          "Calcola quante barre servono tra due montanti per lasciare spazi uguali. Prova un altro numero di barre e scarica le quote di bordi e assi in mm e pollici.",
+      },
+      ja: {
+        name: "手すり子の間隔計算ツール",
+        description:
+          "支柱間の内法寸法から、手すり子を等間隔に並べるための本数、隙間、芯々寸法を計算します。本数を指定して割り付けを確認し、左端と中心の墨出し寸法をミリとインチでダウンロードできます。",
+      },
+      ko: {
+        name: "난간동자 간격 계산기",
+        description:
+          "두 기둥 사이에 난간동자를 균등하게 배치할 때 필요한 개수와 틈새 폭, 중심 간격을 계산하세요. 직접 개수를 지정하고 왼쪽 모서리와 중심선 위치를 밀리미터와 인치로 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Jarak Jeriji Pagar",
+        description:
+          "Kira bilangan batang jeriji yang boleh dipasang dengan sela seragam antara dua tiang pagar. Semak bilangan pilihan anda dan muat turun kedudukan tepi kiri dan titik tengah dalam milimeter dan inci.",
+      },
+      nl: {
+        name: "Afstand tussen spijlen berekenen",
+        description:
+          "Bereken hoeveel spijlen je tussen twee staanders nodig hebt voor gelijke tussenruimtes. Test een eigen aantal en download de aftekenmaten in mm en inches.",
+      },
+      no: {
+        name: "Beregn avstand mellom rekkverksspiler",
+        description:
+          "Finn antall spiler som gir like store åpninger mellom to stolper. Prøv et eget antall og last ned mål for kant og senter i millimeter og tommer.",
+      },
+      pl: {
+        name: "Kalkulator rozstawu tralek",
+        description:
+          "Oblicz liczbę tralek między słupkami balustrady przy równych odstępach. Sprawdź własną liczbę tralek i pobierz położenia krawędzi i osi w milimetrach i calach.",
+      },
+      pt: {
+        name: "Calculadora de espaçamento entre balaústres",
+        description:
+          "Calcule quantos balaústres usar entre dois montantes para deixar vãos iguais. Teste outra quantidade e baixe as medidas de marcação em mm e polegadas.",
+      },
+      ru: {
+        name: "Калькулятор расстояния между балясинами",
+        description:
+          "Рассчитайте количество балясин с равными зазорами между столбами. Проверьте свой вариант и скачайте разметку кромок и осей в миллиметрах и дюймах.",
+      },
+      sv: {
+        name: "Beräkna avstånd mellan räckesspjälor",
+        description:
+          "Beräkna hur många spjälor som ger lika stora mellanrum mellan två stolpar. Prova ett eget antal och ladda ner måtten för kant och mitt i mm och tum.",
+      },
+      th: {
+        name: "เครื่องคำนวณระยะห่างลูกกรง",
+        description:
+          "คำนวณจำนวนซี่ลูกกรงระหว่างเสาสองต้นให้มีช่องว่างเท่ากัน ลองระบุจำนวนซี่เองและดาวน์โหลดตำแหน่งขอบซ้ายกับแนวกึ่งกลางเป็นมิลลิเมตรและนิ้ว",
+      },
+      tr: {
+        name: "Korkuluk dikmesi aralığı hesaplama",
+        description:
+          "İki direk arasına eşit boşluklarla kaç dikme yerleştireceğinizi hesaplayın. Kendi sayınızı deneyin, kenar ve eksen ölçülerini milimetre ve inç olarak indirin.",
+      },
+      vi: {
+        name: "Máy tính khoảng cách song lan can",
+        description:
+          "Tính số song đứng cần lắp giữa hai trụ để các khe hở đều nhau. Thử số lượng tùy chọn và tải bảng vị trí mép trái, tim song theo milimét và inch.",
+      },
+      "zh-CN": {
+        name: "栏杆竖杆间距计算器",
+        description:
+          "按两根立柱之间的净宽计算等距排列所需的竖杆数量、净间距和中心距。也可指定根数核对排布，下载以毫米和英寸标注的左边缘与中心线位置表。",
+      },
+      "zh-TW": {
+        name: "欄杆直桿間距計算機",
+        description:
+          "依兩根立柱間的淨寬，計算等距排列所需的直桿支數、淨間距和中心距。也可指定支數檢查配置，下載以毫米和英吋列出的左緣及中心線定位表。",
+      },
+    },
+    relatedGroups: ["construction-materials"],
+    relatedTools: [
+      "fence-post-calculator",
+      "feet-and-inches-calculator",
+      "stair-calculator",
+      "linear-cut-list-optimizer",
+    ],
+  },
+  {
     slug: "bar-chart-maker",
     category: "diagram",
     secondaryCategories: ["math"],
@@ -189044,6 +189184,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "ratio-calculator",
       "unit-converter",
       "coffee-to-water-ratio-calculator",
+    ],
+  },
+  "baluster-spacing-calculator": {
+    slug: "baluster-spacing-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "fence",
+    tags: [
+      "baluster spacing calculator",
+      "spindle spacing",
+      "deck railing",
+      "baluster count",
+      "picket spacing",
+      "equal gaps",
+      "center marks",
+      "woodworking",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المسافات بين قضبان الدرابزين",
+        description:
+          "احسب عدد القضبان الرأسية بين عمودين بفراغات متساوية. جرّب عددًا من اختيارك ونزّل مواضع الحواف والمراكز بالمليمتر والبوصة.",
+      },
+      de: {
+        name: "Abstand der Geländerstäbe berechnen",
+        description:
+          "Berechne die Anzahl der Geländerstäbe für gleichmäßige Abstände zwischen zwei Pfosten. Prüfe eine eigene Stückzahl und lade die Anrissmaße in mm und Zoll herunter.",
+      },
+      en: {
+        name: "Baluster Spacing Calculator",
+        description:
+          "Find how many balusters fit between two posts with equal gaps. Check a custom count and download edge and center marks in millimeters and inches.",
+      },
+      es: {
+        name: "Calculadora de separación entre barrotes",
+        description:
+          "Calcula cuántos barrotes necesitas entre dos postes para dejar huecos iguales. Prueba otra cantidad y descarga las marcas de bordes y centros en mm y pulgadas.",
+      },
+      fr: {
+        name: "Calcul de l’espacement des barreaux",
+        description:
+          "Calculez le nombre de barreaux à répartir entre deux poteaux à intervalles égaux. Testez un autre nombre et téléchargez les cotes de traçage en mm et en pouces.",
+      },
+      he: {
+        name: "מחשבון מרווחים בין שלבי מעקה",
+        description:
+          "חשבו כמה שלבים אנכיים ייכנסו בין שני עמודי מעקה במרווחים שווים. בדקו כמות לבחירתכם והורידו מידות לסימון השפות והמרכזים במילימטרים ובאינצ׳ים.",
+      },
+      hi: {
+        name: "रेलिंग की छड़ों के बीच की दूरी का कैलकुलेटर",
+        description:
+          "जानें कि दो खंभों के बीच बराबर अंतर पर कितनी छड़ें लगेंगी। अपनी चुनी हुई संख्या जाँचें और किनारों व केंद्रों के निशानों की माप मिलीमीटर और इंच में डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Jarak Baluster",
+        description:
+          "Hitung jumlah baluster di antara dua tiang pagar dengan celah yang sama rata. Uji jumlah pilihan Anda dan unduh posisi tepi kiri serta titik tengah dalam milimeter dan inci.",
+      },
+      it: {
+        name: "Calcolo della distanza tra le barre della ringhiera",
+        description:
+          "Calcola quante barre servono tra due montanti per lasciare spazi uguali. Prova un altro numero di barre e scarica le quote di bordi e assi in mm e pollici.",
+      },
+      ja: {
+        name: "手すり子の間隔計算ツール",
+        description:
+          "支柱間の内法寸法から、手すり子を等間隔に並べるための本数、隙間、芯々寸法を計算します。本数を指定して割り付けを確認し、左端と中心の墨出し寸法をミリとインチでダウンロードできます。",
+      },
+      ko: {
+        name: "난간동자 간격 계산기",
+        description:
+          "두 기둥 사이에 난간동자를 균등하게 배치할 때 필요한 개수와 틈새 폭, 중심 간격을 계산하세요. 직접 개수를 지정하고 왼쪽 모서리와 중심선 위치를 밀리미터와 인치로 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Jarak Jeriji Pagar",
+        description:
+          "Kira bilangan batang jeriji yang boleh dipasang dengan sela seragam antara dua tiang pagar. Semak bilangan pilihan anda dan muat turun kedudukan tepi kiri dan titik tengah dalam milimeter dan inci.",
+      },
+      nl: {
+        name: "Afstand tussen spijlen berekenen",
+        description:
+          "Bereken hoeveel spijlen je tussen twee staanders nodig hebt voor gelijke tussenruimtes. Test een eigen aantal en download de aftekenmaten in mm en inches.",
+      },
+      no: {
+        name: "Beregn avstand mellom rekkverksspiler",
+        description:
+          "Finn antall spiler som gir like store åpninger mellom to stolper. Prøv et eget antall og last ned mål for kant og senter i millimeter og tommer.",
+      },
+      pl: {
+        name: "Kalkulator rozstawu tralek",
+        description:
+          "Oblicz liczbę tralek między słupkami balustrady przy równych odstępach. Sprawdź własną liczbę tralek i pobierz położenia krawędzi i osi w milimetrach i calach.",
+      },
+      pt: {
+        name: "Calculadora de espaçamento entre balaústres",
+        description:
+          "Calcule quantos balaústres usar entre dois montantes para deixar vãos iguais. Teste outra quantidade e baixe as medidas de marcação em mm e polegadas.",
+      },
+      ru: {
+        name: "Калькулятор расстояния между балясинами",
+        description:
+          "Рассчитайте количество балясин с равными зазорами между столбами. Проверьте свой вариант и скачайте разметку кромок и осей в миллиметрах и дюймах.",
+      },
+      sv: {
+        name: "Beräkna avstånd mellan räckesspjälor",
+        description:
+          "Beräkna hur många spjälor som ger lika stora mellanrum mellan två stolpar. Prova ett eget antal och ladda ner måtten för kant och mitt i mm och tum.",
+      },
+      th: {
+        name: "เครื่องคำนวณระยะห่างลูกกรง",
+        description:
+          "คำนวณจำนวนซี่ลูกกรงระหว่างเสาสองต้นให้มีช่องว่างเท่ากัน ลองระบุจำนวนซี่เองและดาวน์โหลดตำแหน่งขอบซ้ายกับแนวกึ่งกลางเป็นมิลลิเมตรและนิ้ว",
+      },
+      tr: {
+        name: "Korkuluk dikmesi aralığı hesaplama",
+        description:
+          "İki direk arasına eşit boşluklarla kaç dikme yerleştireceğinizi hesaplayın. Kendi sayınızı deneyin, kenar ve eksen ölçülerini milimetre ve inç olarak indirin.",
+      },
+      vi: {
+        name: "Máy tính khoảng cách song lan can",
+        description:
+          "Tính số song đứng cần lắp giữa hai trụ để các khe hở đều nhau. Thử số lượng tùy chọn và tải bảng vị trí mép trái, tim song theo milimét và inch.",
+      },
+      "zh-CN": {
+        name: "栏杆竖杆间距计算器",
+        description:
+          "按两根立柱之间的净宽计算等距排列所需的竖杆数量、净间距和中心距。也可指定根数核对排布，下载以毫米和英寸标注的左边缘与中心线位置表。",
+      },
+      "zh-TW": {
+        name: "欄杆直桿間距計算機",
+        description:
+          "依兩根立柱間的淨寬，計算等距排列所需的直桿支數、淨間距和中心距。也可指定支數檢查配置，下載以毫米和英吋列出的左緣及中心線定位表。",
+      },
+    },
+    relatedGroups: ["construction-materials"],
+    relatedTools: [
+      "fence-post-calculator",
+      "feet-and-inches-calculator",
+      "stair-calculator",
+      "linear-cut-list-optimizer",
     ],
   },
   "bar-chart-maker": {
