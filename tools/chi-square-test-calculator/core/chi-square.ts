@@ -3,13 +3,10 @@ import { pchisq } from "lib-r-math.js"
 export function analyze(text: string) {
   if (text.length > 65536 || new TextEncoder().encode(text).length > 65536)
     return { error: "limit" } as const
-  const lines = text
-    .split(/\r\n?|\n/)
-    .filter((line) => line.includes("\t") || line.trim())
-  if (!lines.length) return { error: "empty" } as const
-  if (lines.length > 50) return { error: "limit" } as const
   const table: number[][] = []
-  for (const [i, line] of lines.entries()) {
+  for (const [i, line] of text.split(/\r\n?|\n/).entries()) {
+    if (!line.includes("\t") && !line.trim()) continue
+    if (table.length === 50) return { error: "limit" } as const
     // Preserve empty cells at either edge of spreadsheet rows.
     // Nonbreaking spaces may group thousands inside a single count.
     const cells = line.includes("\t")
@@ -25,10 +22,11 @@ export function analyze(text: string) {
     })
     if (row.some((n) => !Number.isFinite(n) || n > 1e9))
       return { error: "invalid", row: i + 1 } as const
-    if (row.length < 2 || (i && row.length !== table[0]!.length))
+    if (row.length < 2 || (table.length && row.length !== table[0]!.length))
       return { error: "shape" } as const
     table.push(row)
   }
+  if (!table.length) return { error: "empty" } as const
   if (table.length < 2) return { error: "shape" } as const
   const sum = (values: number[]) => values.reduce((a, b) => a + b, 0)
   const rows = table.map(sum)
