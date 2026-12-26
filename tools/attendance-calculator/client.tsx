@@ -20,19 +20,24 @@ export default function AttendanceCalculator({
   const { result, errors } = calculate(values, lang)
   const { next, end } = result ?? {}
   const shortfall = end && end.minimum > end.remaining
+  const target = result ? result.rate / 10000 : 1
   const number = new Intl.NumberFormat(lang).format
   function percent(ratio: number) {
-    // Rounding must not imply a met target, perfect attendance or zero attendance.
-    const close =
-      (ratio > 0 && ratio < 0.00005) ||
-      (ratio >= 0.99995 && ratio < 1) ||
-      (result &&
-        ratio < result.rate / 10000 &&
-        ratio >= (result.rate - 0.5) / 10000)
-    return ratio.toLocaleString(lang, {
-      style: "percent",
-      maximumFractionDigits: close ? 9 : 2,
-    })
+    // Use only the extra digits needed to distinguish a near miss from
+    // reaching the target, perfect attendance or zero attendance.
+    const boundary = ratio < 0.00005 ? 0 : ratio < target ? target : 1
+    const format = (value: number, digits = 2) =>
+      value.toLocaleString(lang, {
+        style: "percent",
+        maximumFractionDigits: digits,
+      })
+    let text = format(ratio)
+    if (ratio !== boundary) {
+      const limit = format(boundary)
+      for (let digits = 3; text === limit && digits <= 9; digits++)
+        text = format(ratio, digits)
+    }
+    return text
   }
   return (
     <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere] md:grid-cols-2">

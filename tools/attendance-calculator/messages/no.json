@@ -10,7 +10,7 @@
   "empty": "Oppgi gjennomførte timer, timer med oppmøte og kravet i prosent.",
   "current": "Nåværende oppmøte",
   "needed": "Timer på rad du må møte til for å nå målet",
-  "allowed": "Timer på rad du kan gå glipp av og fortsatt nå målet",
+  "allowed": "Timer på rad du kan gå glipp av uten å falle under målet",
   "impossible": "Etter fravær kan du ikke lenger nå 100 %.",
   "minimum": "Gjenstående timer du må møte til",
   "shortfall": "Selv fullt oppmøte resten av tiden er ikke nok.",

@@ -110,3 +110,16 @@ test("does not round a nonzero attendance or absence count away", () => {
   change(m.attended, "1")
   screen.getByText("0.0001%")
 })
+
+test("uses only the extra precision needed to distinguish a near miss", () => {
+  render(<Client lang="en" messages={m} />)
+  change(m.total, "3")
+  change(m.attended, "2")
+  change(m.target, "66.67")
+  screen.getByText("66.667%")
+  screen.getByText(m.needed)
+  change(m.attended, "3")
+  screen.getByText("100%")
+  change(m.attended, "0")
+  screen.getByText("0%")
+})
