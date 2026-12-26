@@ -71670,6 +71670,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "number-list-generator",
+    language: "ar",
+  },
+  {
+    slug: "number-list-generator",
+    language: "de",
+  },
+  {
+    slug: "number-list-generator",
+    language: "en",
+  },
+  {
+    slug: "number-list-generator",
+    language: "es",
+  },
+  {
+    slug: "number-list-generator",
+    language: "fr",
+  },
+  {
+    slug: "number-list-generator",
+    language: "he",
+  },
+  {
+    slug: "number-list-generator",
+    language: "hi",
+  },
+  {
+    slug: "number-list-generator",
+    language: "id",
+  },
+  {
+    slug: "number-list-generator",
+    language: "it",
+  },
+  {
+    slug: "number-list-generator",
+    language: "ja",
+  },
+  {
+    slug: "number-list-generator",
+    language: "ko",
+  },
+  {
+    slug: "number-list-generator",
+    language: "ms",
+  },
+  {
+    slug: "number-list-generator",
+    language: "nl",
+  },
+  {
+    slug: "number-list-generator",
+    language: "no",
+  },
+  {
+    slug: "number-list-generator",
+    language: "pl",
+  },
+  {
+    slug: "number-list-generator",
+    language: "pt",
+  },
+  {
+    slug: "number-list-generator",
+    language: "ru",
+  },
+  {
+    slug: "number-list-generator",
+    language: "sv",
+  },
+  {
+    slug: "number-list-generator",
+    language: "th",
+  },
+  {
+    slug: "number-list-generator",
+    language: "tr",
+  },
+  {
+    slug: "number-list-generator",
+    language: "vi",
+  },
+  {
+    slug: "number-list-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "number-list-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "numbers-to-xlsx-converter",
     language: "ar",
   },

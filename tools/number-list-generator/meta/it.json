@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di liste di numeri",
+  "description": "Genera una lista di numeri interi in ordine crescente o decrescente. Imposta il passo, mantieni gli zeri iniziali e aggiungi un prefisso o suffisso. Copia la lista o scarica un file TXT."
+}

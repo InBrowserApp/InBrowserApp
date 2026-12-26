@@ -3898,6 +3898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-line-generator",
   },
   {
+    category: "text",
+    name: "Penjana Senarai Nombor",
+    slug: "number-list-generator",
+  },
+  {
     category: "spreadsheet",
     name: "Penukar Numbers ke XLSX",
     slug: "numbers-to-xlsx-converter",

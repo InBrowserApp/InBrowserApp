@@ -3898,6 +3898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-line-generator",
   },
   {
+    category: "text",
+    name: "เครื่องมือสร้างรายการตัวเลข",
+    slug: "number-list-generator",
+  },
+  {
     category: "spreadsheet",
     name: "โปรแกรมแปลง Numbers เป็น XLSX",
     slug: "numbers-to-xlsx-converter",

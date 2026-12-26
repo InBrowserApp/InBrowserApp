@@ -3898,6 +3898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-line-generator",
   },
   {
+    category: "text",
+    name: "Generer en talliste",
+    slug: "number-list-generator",
+  },
+  {
     category: "spreadsheet",
     name: "Numbers til XLSX-konverterer",
     slug: "numbers-to-xlsx-converter",

@@ -1,0 +1,4 @@
+{
+  "name": "Generador de lista de números",
+  "description": "Genera una lista de enteros en orden ascendente o descendente. Define el paso, conserva los ceros iniciales y añade un prefijo o sufijo. Copia la lista o descarga un archivo TXT."
+}
