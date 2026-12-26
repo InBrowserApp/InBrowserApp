@@ -1,0 +1,21 @@
+{
+  "volume": "Su hacmi",
+  "temperature": "Su sıcaklığı",
+  "start": "Başlangıç sıcaklığı",
+  "target": "Hedef sıcaklık",
+  "power": "Isıtıcı giriş gücü",
+  "efficiency": "Verim (%)",
+  "hint": "Suyu ısıtan elektrik enerjisinin yüzdesini girin. İdeal tahmin için %100 kullanın.",
+  "time": "Tahmini ısıtma süresi",
+  "electricity": "Kullanılan elektrik",
+  "heat": "Suyun aldığı ısı",
+  "positive": "Sıfırdan büyük bir değer girin.",
+  "temperatureError": "0–100 °C veya 32–212 °F girin.",
+  "order": "Başlangıç sıcaklığından yüksek bir hedef girin.",
+  "percent": "%0’dan büyük ve en fazla %100 verim girin.",
+  "empty": "Isıtma süresini tahmin etmek için beş değerin tamamını girin.",
+  "reset": "Örneği sıfırla",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

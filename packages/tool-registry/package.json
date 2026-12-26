@@ -1326,6 +1326,7 @@
     "@tool/warc-viewer": "workspace:*",
     "@tool/water-boiling-point-calculator": "workspace:*",
     "@tool/water-hardness-converter": "workspace:*",
+    "@tool/water-heating-time-calculator": "workspace:*",
     "@tool/waterfall-chart-maker": "workspace:*",
     "@tool/watts-to-amps-calculator": "workspace:*",
     "@tool/wavelength-calculator": "workspace:*",

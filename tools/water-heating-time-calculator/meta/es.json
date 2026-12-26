@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de tiempo para calentar agua",
+  "description": "Estima cuánto tarda un calentador eléctrico en calentar agua y cuántos kWh consume. Introduce litros o galones estadounidenses, temperaturas, potencia y eficiencia."
+}

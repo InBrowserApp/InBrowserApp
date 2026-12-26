@@ -1,0 +1,21 @@
+{
+  "volume": "Volumen de agua",
+  "temperature": "Temperatura del agua",
+  "start": "Temperatura inicial",
+  "target": "Temperatura objetivo",
+  "power": "Potencia eléctrica de entrada",
+  "efficiency": "Eficiencia (%)",
+  "hint": "Introduce el porcentaje de energía eléctrica que calienta el agua. Usa 100 % para una estimación ideal.",
+  "time": "Tiempo estimado de calentamiento",
+  "electricity": "Electricidad consumida",
+  "heat": "Calor absorbido por el agua",
+  "positive": "Introduce un valor mayor que cero.",
+  "temperatureError": "Introduce 0–100 °C o 32–212 °F.",
+  "order": "Introduce una temperatura objetivo superior a la inicial.",
+  "percent": "Introduce una eficiencia superior al 0 % y hasta el 100 %.",
+  "empty": "Completa los cinco valores para estimar el tiempo.",
+  "reset": "Restablecer ejemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

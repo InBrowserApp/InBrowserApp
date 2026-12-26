@@ -6598,6 +6598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-hardness-converter",
   },
   {
+    category: "science",
+    name: "حاسبة وقت تسخين الماء",
+    slug: "water-heating-time-calculator",
+  },
+  {
     category: "diagram",
     name: "إنشاء مخطط انحداري (مخطط الشلال)",
     slug: "waterfall-chart-maker",

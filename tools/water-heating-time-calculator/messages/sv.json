@@ -1,0 +1,21 @@
+{
+  "volume": "Vattenvolym",
+  "temperature": "Vattentemperatur",
+  "start": "Starttemperatur",
+  "target": "Önskad temperatur",
+  "power": "Tillförd elektrisk effekt",
+  "efficiency": "Verkningsgrad (%)",
+  "hint": "Ange andelen elektrisk energi som värmer vattnet. Använd 100 % för en ideal uppskattning.",
+  "time": "Uppskattad uppvärmningstid",
+  "electricity": "Elförbrukning",
+  "heat": "Värme upptagen av vattnet",
+  "positive": "Ange ett värde större än noll.",
+  "temperatureError": "Ange 0–100 °C eller 32–212 °F.",
+  "order": "Ange en önskad temperatur över starttemperaturen.",
+  "percent": "Ange en verkningsgrad över 0 % och högst 100 %.",
+  "empty": "Fyll i alla fem värden för att uppskatta tiden.",
+  "reset": "Återställ exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

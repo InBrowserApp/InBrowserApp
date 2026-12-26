@@ -1,0 +1,21 @@
+{
+  "volume": "Volume de água",
+  "temperature": "Temperatura da água",
+  "start": "Temperatura inicial",
+  "target": "Temperatura desejada",
+  "power": "Potência elétrica de entrada",
+  "efficiency": "Eficiência (%)",
+  "hint": "Informe a porcentagem da energia elétrica que aquece a água. Use 100% para uma estimativa ideal.",
+  "time": "Tempo estimado de aquecimento",
+  "electricity": "Eletricidade consumida",
+  "heat": "Calor absorvido pela água",
+  "positive": "Informe um valor maior que zero.",
+  "temperatureError": "Informe 0–100 °C ou 32–212 °F.",
+  "order": "Informe uma temperatura desejada acima da inicial.",
+  "percent": "Informe eficiência acima de 0% e até 100%.",
+  "empty": "Preencha os cinco valores para estimar o tempo.",
+  "reset": "Restaurar exemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

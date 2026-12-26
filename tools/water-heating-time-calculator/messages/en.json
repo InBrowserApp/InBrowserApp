@@ -1,0 +1,21 @@
+{
+  "volume": "Water volume",
+  "temperature": "Water temperature",
+  "start": "Starting temperature",
+  "target": "Target temperature",
+  "power": "Heater input power",
+  "efficiency": "Efficiency (%)",
+  "hint": "Enter the percentage of electrical energy that heats the water. Use 100% for an ideal estimate.",
+  "time": "Estimated heating time",
+  "electricity": "Electricity used",
+  "heat": "Heat absorbed by water",
+  "positive": "Enter a value greater than zero.",
+  "temperatureError": "Enter 0–100 °C or 32–212 °F.",
+  "order": "Enter a target above the starting temperature.",
+  "percent": "Enter an efficiency above 0% and up to 100%.",
+  "empty": "Fill in all five values to estimate heating time.",
+  "reset": "Reset example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

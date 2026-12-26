@@ -1,0 +1,21 @@
+{
+  "volume": "Volume d’eau",
+  "temperature": "Température de l’eau",
+  "start": "Température initiale",
+  "target": "Température cible",
+  "power": "Puissance électrique absorbée",
+  "efficiency": "Rendement (%)",
+  "hint": "Saisissez le pourcentage d’énergie électrique qui chauffe l’eau. Utilisez 100 % pour une estimation idéale.",
+  "time": "Temps de chauffe estimé",
+  "electricity": "Électricité consommée",
+  "heat": "Chaleur absorbée par l’eau",
+  "positive": "Saisissez une valeur supérieure à zéro.",
+  "temperatureError": "Saisissez 0–100 °C ou 32–212 °F.",
+  "order": "Saisissez une température cible supérieure à la température initiale.",
+  "percent": "Saisissez un rendement supérieur à 0 % et inférieur ou égal à 100 %.",
+  "empty": "Renseignez les cinq valeurs pour estimer le temps.",
+  "reset": "Rétablir l’exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

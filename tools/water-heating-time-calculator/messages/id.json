@@ -1,0 +1,21 @@
+{
+  "volume": "Volume air",
+  "temperature": "Suhu air",
+  "start": "Suhu awal",
+  "target": "Suhu target",
+  "power": "Daya listrik masukan pemanas",
+  "efficiency": "Efisiensi (%)",
+  "hint": "Masukkan persentase energi listrik yang memanaskan air. Gunakan 100% untuk perkiraan ideal.",
+  "time": "Perkiraan waktu pemanasan",
+  "electricity": "Listrik yang digunakan",
+  "heat": "Kalor yang diserap air",
+  "positive": "Masukkan nilai lebih dari nol.",
+  "temperatureError": "Masukkan 0–100 °C atau 32–212 °F.",
+  "order": "Masukkan target di atas suhu awal.",
+  "percent": "Masukkan efisiensi di atas 0% hingga 100%.",
+  "empty": "Isi kelima nilai untuk memperkirakan waktu.",
+  "reset": "Atur ulang contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}
