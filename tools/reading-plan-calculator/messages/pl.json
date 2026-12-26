@@ -1,0 +1,22 @@
+{
+  "first": "Pierwsza nieprzeczytana strona",
+  "last": "Ostatnia strona",
+  "start": "Data rozpoczęcia",
+  "end": "Termin zakończenia",
+  "weekdays": "Dni czytania",
+  "reset": "Resetuj",
+  "pageError": "Podaj numery stron jako liczby całkowite od 1 do 999999.",
+  "orderError": "Numer ostatniej strony nie może być mniejszy niż numer pierwszej nieprzeczytanej strony.",
+  "dateError": "Wybierz dzień rozpoczęcia lub późniejszy termin. Plan może obejmować najwyżej 3660 dni kalendarzowych.",
+  "daysError": "Wybierz co najmniej jeden dzień tygodnia, który występuje w podanym okresie.",
+  "prompt": "Wpisz oba numery stron i wybierz obie daty, aby zobaczyć plan.",
+  "daily": "Stron na dzień czytania",
+  "remaining": "Pozostałe strony",
+  "sessions": "Liczba sesji",
+  "date": "Data",
+  "range": "Strony do przeczytania",
+  "count": "Liczba stron",
+  "copy": "Kopiuj harmonogram",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

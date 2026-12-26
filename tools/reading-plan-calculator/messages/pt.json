@@ -1,0 +1,22 @@
+{
+  "first": "Próxima página a ler",
+  "last": "Última página",
+  "start": "Data de início",
+  "end": "Data limite",
+  "weekdays": "Dias de leitura",
+  "reset": "Redefinir",
+  "pageError": "Digite números de página inteiros de 1 a 999999.",
+  "orderError": "O número da última página deve ser maior ou igual ao da próxima página a ler.",
+  "dateError": "A data limite deve ser igual ou posterior à data de início. O período não pode passar de 3660 dias corridos.",
+  "daysError": "Selecione pelo menos um dia da semana que ocorra no período escolhido.",
+  "prompt": "Informe os dois números de página e as duas datas para ver seu plano.",
+  "daily": "Páginas por dia de leitura",
+  "remaining": "Páginas restantes",
+  "sessions": "Sessões de leitura",
+  "date": "Data",
+  "range": "Páginas para ler",
+  "count": "Páginas",
+  "copy": "Copiar cronograma",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

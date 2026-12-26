@@ -1,0 +1,22 @@
+{
+  "first": "Volgende ongelezen pagina",
+  "last": "Laatste pagina",
+  "start": "Begindatum",
+  "end": "Einddatum",
+  "weekdays": "Leesdagen",
+  "reset": "Opnieuw instellen",
+  "pageError": "Vul hele paginanummers van 1 tot en met 999999 in.",
+  "orderError": "Het laatste paginanummer moet minstens zo hoog zijn als dat van de eerstvolgende ongelezen pagina.",
+  "dateError": "Kies een einddatum op of na de begindatum. De periode mag maximaal 3660 kalenderdagen duren.",
+  "daysError": "Kies minstens één dag van de week die binnen deze periode valt.",
+  "prompt": "Vul beide paginanummers en de begin- en einddatum in om je planning te zien.",
+  "daily": "Pagina’s per leesdag",
+  "remaining": "Pagina’s te gaan",
+  "sessions": "Leessessies",
+  "date": "Datum",
+  "range": "Te lezen pagina’s",
+  "count": "Pagina’s",
+  "copy": "Schema kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

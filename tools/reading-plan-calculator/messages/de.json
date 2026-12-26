@@ -1,0 +1,22 @@
+{
+  "first": "Nächste ungelesene Seite",
+  "last": "Letzte Seite",
+  "start": "Startdatum",
+  "end": "Fertig bis",
+  "weekdays": "Lesetage",
+  "reset": "Zurücksetzen",
+  "pageError": "Gib ganze Seitenzahlen von 1 bis 999999 ein.",
+  "orderError": "Die letzte Seitenzahl muss mindestens so groß sein wie die der nächsten ungelesenen Seite.",
+  "dateError": "Das Enddatum darf nicht vor dem Startdatum liegen. Der Zeitraum darf höchstens 3660 Kalendertage umfassen.",
+  "daysError": "Wähle mindestens einen Wochentag, der im gewählten Zeitraum vorkommt.",
+  "prompt": "Gib beide Seitenzahlen sowie Start- und Enddatum ein, um deinen Leseplan zu sehen.",
+  "daily": "Seiten pro Lesetag",
+  "remaining": "Verbleibende Seiten",
+  "sessions": "Leseeinheiten",
+  "date": "Datum",
+  "range": "Zu lesende Seiten",
+  "count": "Seiten",
+  "copy": "Leseplan kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

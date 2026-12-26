@@ -1,0 +1,22 @@
+{
+  "first": "Nästa olästa sida",
+  "last": "Sista sidan",
+  "start": "Startdatum",
+  "end": "Klar senast",
+  "weekdays": "Läsdagar",
+  "reset": "Återställ",
+  "pageError": "Ange sidnumren som heltal från 1 till 999999.",
+  "orderError": "Det sista sidnumret måste vara minst lika högt som numret på nästa olästa sida.",
+  "dateError": "Välj ett slutdatum på eller efter startdatumet. Perioden får vara högst 3660 kalenderdagar.",
+  "daysError": "Välj minst en veckodag som infaller under perioden.",
+  "prompt": "Ange båda sidnumren och datumen för att se ditt lässchema.",
+  "daily": "Sidor per läsdag",
+  "remaining": "Sidor kvar",
+  "sessions": "Läspass",
+  "date": "Datum",
+  "range": "Sidor att läsa",
+  "count": "Sidor",
+  "copy": "Kopiera schema",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

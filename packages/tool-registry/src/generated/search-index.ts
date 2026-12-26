@@ -125184,6 +125184,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "reading-plan-calculator",
+    category: "time",
+    icon: "bookmark",
+    tags: [
+      "reading plan",
+      "reading schedule",
+      "pages per day",
+      "book club",
+      "study schedule",
+      "reading goals",
+      "finish a book",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة خطة القراءة",
+        description:
+          "احسب عدد الصفحات التي تحتاج إلى قراءتها يوميًا لإنهاء كتابك في الموعد المحدد. اختر أيام القراءة وانسخ جدولًا يحدّد التاريخ والصفحات المطلوبة لكل يوم.",
+      },
+      de: {
+        name: "Leseplan erstellen",
+        description:
+          "Berechne, wie viele Seiten du pro Tag lesen musst, um dein Buch rechtzeitig zu beenden. Wähle deine Lesetage und kopiere den Plan mit Datum und Seitenzahlen.",
+      },
+      en: {
+        name: "Reading Plan Calculator",
+        description:
+          "Find how many pages to read each day to finish a book by your deadline. Choose your reading days and copy a dated schedule with the exact pages to cover.",
+      },
+      es: {
+        name: "Calculadora de plan de lectura",
+        description:
+          "Calcula cuántas páginas leer al día para terminar un libro a tiempo. Elige tus días de lectura y copia el calendario con las páginas de cada fecha.",
+      },
+      fr: {
+        name: "Calculateur de plan de lecture",
+        description:
+          "Calculez combien de pages lire par jour pour finir un livre à temps. Choisissez vos jours de lecture et copiez le planning avec les pages à lire à chaque date.",
+      },
+      he: {
+        name: "מחשבון לתכנון קריאה",
+        description:
+          "בדקו כמה עמודים לקרוא ביום כדי לסיים ספר בזמן. בחרו באילו ימים לקרוא והעתיקו את לוח הקריאה עם התאריכים וטווח העמודים לכל יום.",
+      },
+      hi: {
+        name: "किताब पढ़ने का शेड्यूल कैलकुलेटर",
+        description:
+          "तय तारीख तक किताब पूरी करने के लिए रोज़ कितने पन्ने पढ़ने हैं, यह जानें। पढ़ने के दिन चुनें और हर तारीख के लिए पन्नों के नंबर के साथ पूरी योजना कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Jadwal Membaca",
+        description:
+          "Hitung berapa halaman yang perlu dibaca setiap hari agar buku selesai tepat waktu. Pilih hari membaca dan salin jadwal lengkap dengan tanggal serta rentang halaman.",
+      },
+      it: {
+        name: "Calcolatore del piano di lettura",
+        description:
+          "Calcola quante pagine leggere al giorno per finire un libro in tempo. Scegli i giorni di lettura e copia il calendario con le pagine da leggere per ogni data.",
+      },
+      ja: {
+        name: "読書計画計算機",
+        description:
+          "期限までに本を読み終えるには1日何ページ読めばよいかを計算します。読書する曜日を選び、日付ごとのページ範囲を記したスケジュールをコピーできます。",
+      },
+      ko: {
+        name: "독서 계획 계산기",
+        description:
+          "목표일까지 책을 다 읽으려면 하루에 몇 쪽씩 읽어야 할지 계산하세요. 책을 읽을 요일을 선택하고 날짜별로 읽을 쪽수가 표시된 일정표를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Jadual Membaca",
+        description:
+          "Kira bilangan halaman yang perlu dibaca setiap hari untuk menghabiskan buku mengikut tarikh sasaran. Pilih hari membaca dan salin jadual berserta tarikh dan julat halaman.",
+      },
+      nl: {
+        name: "Leesplanning maken",
+        description:
+          "Bereken hoeveel pagina’s je per dag moet lezen om je boek op tijd uit te hebben. Kies je leesdagen en kopieer het schema met de pagina’s per datum.",
+      },
+      no: {
+        name: "Lag en leseplan",
+        description:
+          "Regn ut hvor mange sider du må lese hver dag for å bli ferdig med boka innen fristen. Velg lesedager og kopier planen med dato og sidetall for hver økt.",
+      },
+      pl: {
+        name: "Kalkulator planu czytania",
+        description:
+          "Sprawdź, ile stron dziennie czytać, żeby skończyć książkę na czas. Wybierz dni czytania i skopiuj harmonogram z datami i zakresami stron.",
+      },
+      pt: {
+        name: "Calculadora de plano de leitura",
+        description:
+          "Calcule quantas páginas ler por dia para terminar um livro no prazo. Escolha os dias de leitura e copie o cronograma com as páginas de cada data.",
+      },
+      ru: {
+        name: "Калькулятор плана чтения",
+        description:
+          "Узнайте, сколько страниц в день нужно читать, чтобы закончить книгу к сроку. Выберите дни для чтения и скопируйте график с датами и номерами страниц.",
+      },
+      sv: {
+        name: "Skapa ett lässchema",
+        description:
+          "Räkna ut hur många sidor du behöver läsa per dag för att läsa ut en bok i tid. Välj läsdagar och kopiera schemat med datum och sidor för varje läspass.",
+      },
+      th: {
+        name: "เครื่องคำนวณแผนอ่านหนังสือ",
+        description:
+          "คำนวณว่าต้องอ่านวันละกี่หน้าจึงจะจบเล่มทันกำหนด เลือกวันที่สะดวกอ่าน แล้วคัดลอกตารางที่ระบุวันที่และช่วงหน้าที่ต้องอ่านในแต่ละครั้ง",
+      },
+      tr: {
+        name: "Kitap Okuma Planı Hesaplama",
+        description:
+          "Kitabı zamanında bitirmek için günde kaç sayfa okumanız gerektiğini hesaplayın. Okuma günlerini seçip tarihleri ve sayfa aralıklarını içeren planı kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ lập kế hoạch đọc sách",
+        description:
+          "Tính số trang cần đọc mỗi ngày để hoàn thành cuốn sách đúng hạn. Chọn các ngày đọc trong tuần và sao chép lịch ghi rõ ngày cùng số trang bắt đầu và kết thúc của từng buổi.",
+      },
+      "zh-CN": {
+        name: "阅读计划计算器",
+        description:
+          "想按时读完一本书？选择每周能阅读的日子，计算每天要读多少页，复制列有日期和具体页码的阅读计划。",
+      },
+      "zh-TW": {
+        name: "閱讀計畫計算機",
+        description:
+          "算出每天要讀幾頁，才能如期讀完一本書。選擇每週可以閱讀的日子，複製列出日期與閱讀頁碼的進度表。",
+      },
+    },
+  },
+  {
     slug: "reading-speed-test",
     category: "text",
     icon: "book-open",

@@ -1,0 +1,22 @@
+{
+  "first": "Neste uleste side",
+  "last": "Siste side",
+  "start": "Startdato",
+  "end": "Ferdig innen",
+  "weekdays": "Lesedager",
+  "reset": "Tilbakestill",
+  "pageError": "Oppgi sidetall som hele tall fra 1 til 999999.",
+  "orderError": "Sidetallet på siste side må være minst like høyt som på neste uleste side.",
+  "dateError": "Velg en sluttdato på eller etter startdatoen. Perioden kan være på høyst 3660 kalenderdager.",
+  "daysError": "Velg minst én ukedag som faller innenfor perioden.",
+  "prompt": "Oppgi begge sidetallene og datoene for å se leseplanen.",
+  "daily": "Sider per lesedag",
+  "remaining": "Sider igjen",
+  "sessions": "Leseøkter",
+  "date": "Dato",
+  "range": "Sider å lese",
+  "count": "Sider",
+  "copy": "Kopier leseplan",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

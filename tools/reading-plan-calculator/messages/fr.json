@@ -1,0 +1,22 @@
+{
+  "first": "Prochaine page à lire",
+  "last": "Dernière page",
+  "start": "Date de début",
+  "end": "Date limite",
+  "weekdays": "Jours de lecture",
+  "reset": "Réinitialiser",
+  "pageError": "Saisissez des numéros de page entiers de 1 à 999999.",
+  "orderError": "Le numéro de la dernière page doit être supérieur ou égal à celui de la prochaine page à lire.",
+  "dateError": "Choisissez une date de fin égale ou postérieure à la date de début. La période ne doit pas dépasser 3660 jours calendaires.",
+  "daysError": "Sélectionnez au moins un jour de la semaine compris dans cette période.",
+  "prompt": "Indiquez les deux numéros de page et les deux dates pour afficher votre plan.",
+  "daily": "Pages par jour de lecture",
+  "remaining": "Pages restantes",
+  "sessions": "Séances de lecture",
+  "date": "Date",
+  "range": "Pages à lire",
+  "count": "Pages",
+  "copy": "Copier le planning",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

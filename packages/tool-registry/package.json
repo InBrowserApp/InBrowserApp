@@ -970,6 +970,7 @@
     "@tool/rc-rlc-bode-plot": "workspace:*",
     "@tool/rc-time-constant-calculator": "workspace:*",
     "@tool/reaction-time-test": "workspace:*",
+    "@tool/reading-plan-calculator": "workspace:*",
     "@tool/reading-speed-test": "workspace:*",
     "@tool/recipe-scaler": "workspace:*",
     "@tool/refinance-calculator": "workspace:*",

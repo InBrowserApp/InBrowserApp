@@ -1,0 +1,22 @@
+{
+  "first": "Okunacak ilk sayfa",
+  "last": "Son sayfa",
+  "start": "Başlangıç tarihi",
+  "end": "Son okuma tarihi",
+  "weekdays": "Okuma günleri",
+  "reset": "Sıfırla",
+  "pageError": "Sayfa numaralarını 1 ile 999999 arasında tam sayı olarak girin.",
+  "orderError": "Son sayfa numarası, okunacak ilk sayfa numarasından küçük olamaz.",
+  "dateError": "Bitiş tarihi başlangıç tarihinden önce olamaz. Plan en fazla 3660 takvim gününü kapsayabilir.",
+  "daysError": "Seçtiğiniz tarih aralığına denk gelen en az bir gün seçin.",
+  "prompt": "Planı görmek için iki sayfa numarasını ve her iki tarihi girin.",
+  "daily": "Okuma günü başına sayfa",
+  "remaining": "Kalan sayfa",
+  "sessions": "Oturum sayısı",
+  "date": "Tarih",
+  "range": "Okunacak sayfalar",
+  "count": "Sayfa sayısı",
+  "copy": "Planı kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

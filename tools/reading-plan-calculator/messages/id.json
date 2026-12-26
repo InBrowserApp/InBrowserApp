@@ -1,0 +1,22 @@
+{
+  "first": "Halaman berikutnya yang akan dibaca",
+  "last": "Halaman terakhir",
+  "start": "Tanggal mulai",
+  "end": "Batas waktu selesai",
+  "weekdays": "Hari membaca",
+  "reset": "Atur ulang",
+  "pageError": "Masukkan nomor halaman berupa bilangan bulat dari 1 hingga 999999.",
+  "orderError": "Nomor halaman terakhir tidak boleh lebih kecil dari nomor halaman berikutnya yang akan dibaca.",
+  "dateError": "Pilih tanggal selesai pada atau setelah tanggal mulai. Jangka waktu maksimal 3660 hari kalender.",
+  "daysError": "Pilih setidaknya satu hari dalam seminggu yang tercakup dalam rentang tanggal ini.",
+  "prompt": "Masukkan kedua nomor halaman dan tanggal untuk melihat jadwal.",
+  "daily": "Halaman per hari membaca",
+  "remaining": "Sisa halaman",
+  "sessions": "Jumlah sesi membaca",
+  "date": "Tanggal",
+  "range": "Halaman yang dibaca",
+  "count": "Jumlah halaman",
+  "copy": "Salin jadwal",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}
