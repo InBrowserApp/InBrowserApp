@@ -7,7 +7,7 @@
   "hint": "Use local pressure before sea-level correction. The default is standard sea-level pressure.",
   "airError": "Enter a temperature from −40 to 60 °C or −40 to 140 °F.",
   "humidityError": "Enter relative humidity from 1% to 100%.",
-  "pressureError": "Enter local pressure from 500 to 1,100 hPa.",
+  "pressureError": "Enter local pressure from 500 to 1100 hPa.",
   "result": "Wet-bulb temperature",
   "difference": "Dry bulb minus wet bulb",
   "ratio": "Humidity ratio",

@@ -7,7 +7,7 @@
   "hint": "Gunakan tekanan setempat sebelum pembetulan ke paras laut. Nilai lalai ialah tekanan piawai paras laut.",
   "airError": "Masukkan suhu dari −40 hingga 60 °C atau −40 hingga 140 °F.",
   "humidityError": "Masukkan kelembapan relatif dari 1% hingga 100%.",
-  "pressureError": "Masukkan tekanan setempat dari 500 hingga 1,100 hPa.",
+  "pressureError": "Masukkan tekanan setempat dari 500 hingga 1100 hPa.",
   "result": "Suhu bebuli basah",
   "difference": "Beza bebuli kering dan basah",
   "ratio": "Nisbah kelembapan",

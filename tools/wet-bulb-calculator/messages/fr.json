@@ -7,7 +7,7 @@
   "hint": "Utilisez la pression locale avant correction au niveau de la mer. Par défaut : pression standard au niveau de la mer.",
   "airError": "Saisissez une température de −40 à 60 °C ou de −40 à 140 °F.",
   "humidityError": "Saisissez une humidité relative de 1 % à 100 %.",
-  "pressureError": "Saisissez une pression locale de 500 à 1 100 hPa.",
+  "pressureError": "Saisissez une pression locale de 500 à 1100 hPa.",
   "result": "Température humide",
   "difference": "Bulbe sec moins bulbe humide",
   "ratio": "Rapport d’humidité",

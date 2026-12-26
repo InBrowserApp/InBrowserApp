@@ -7,7 +7,7 @@
   "hint": "Gunakan tekanan setempat sebelum dikoreksi ke permukaan laut. Nilai awal adalah tekanan standar permukaan laut.",
   "airError": "Masukkan suhu dari −40 hingga 60 °C atau −40 hingga 140 °F.",
   "humidityError": "Masukkan kelembapan relatif dari 1% hingga 100%.",
-  "pressureError": "Masukkan tekanan setempat dari 500 hingga 1.100 hPa.",
+  "pressureError": "Masukkan tekanan setempat dari 500 hingga 1100 hPa.",
   "result": "Suhu bola basah",
   "difference": "Selisih bola kering dan basah",
   "ratio": "Rasio kelembapan",

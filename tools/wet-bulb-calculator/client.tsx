@@ -19,7 +19,8 @@ export default function WetBulbCalculator({
   messages: Messages
 }) {
   const id = useId()
-  const [input, set] = useState(() => example(lang))
+  const defaults = example(lang)
+  const [input, set] = useState(defaults)
   const [unit, setUnit] = useState<Unit>("°C")
   const { errors, result, converted } = calculate(input, unit, lang)
   const units = { air: unit, humidity: "%", pressure: "hPa" }
@@ -35,26 +36,26 @@ export default function WetBulbCalculator({
     const b = format(c * 1.8 + (delta ? 0 : 32), "°F")
     return unit === "°C" ? [a, b] : [b, a]
   }
-  const wet = result && temperatures(result.wet)
-  const rows =
-    result &&
-    ([
+  function displayResult() {
+    if (!result) return null
+    const wet = temperatures(result.wet)
+    const rows = [
       [m.difference, temperatures(result.difference, true).join(" / ")],
       [m.ratio, format(result.ratio, "g/kg", result.ratio < 0.01 ? 4 : 2)],
       [m.enthalpy, format(result.enthalpy, "kJ/kg")],
-    ] as const)
-  const copy =
-    wet && rows
-      ? [
-          ...fields.map((k) => [m[k], input[k].trim() + " " + units[k]]),
-          [m.result, wet.join(" / ")],
-          ...rows,
-        ]
-          .map((row) => row.join("\t"))
-          .join("\n") +
-        "\n" +
-        m.basis
-      : ""
+    ] as const
+    const copy = [
+      ...fields.map((k) => [m[k], input[k].trim() + " " + units[k]]),
+      [m.result, wet.join(" / ")],
+      ...rows,
+      [m.basis],
+    ]
+      .map((row) => row.join("\t"))
+      .join("\n")
+    return { wet, rows, copy }
+  }
+  const display = displayResult()
+  const copy = display?.copy ?? ""
   return (
     <div className="grid min-w-0 items-start gap-4 md:grid-cols-2">
       <section className={panel + " bg-card"}>
@@ -64,8 +65,11 @@ export default function WetBulbCalculator({
             size="sm"
             className={action}
             variant="ghost"
+            disabled={
+              unit === "°C" && fields.every((k) => input[k] === defaults[k])
+            }
             onClick={() => {
-              set(example(lang))
+              set(defaults)
               setUnit("°C")
             }}
           >
@@ -86,7 +90,7 @@ export default function WetBulbCalculator({
                   id={id + k}
                   dir="ltr"
                   autoComplete="off"
-                  inputMode="decimal"
+                  inputMode={k === "air" ? "text" : "decimal"}
                   className="h-11 min-w-0 tabular-nums md:text-base"
                   value={input[k]}
                   onChange={(e) => set({ ...input, [k]: e.target.value })}
@@ -144,18 +148,18 @@ export default function WetBulbCalculator({
           />
         </div>
         <div role="status" className="grid min-w-0 gap-4 tabular-nums">
-          {wet && rows ? (
+          {display ? (
             <>
               <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
                 <bdi dir="ltr" className="text-3xl font-semibold">
-                  {wet[0]}
+                  {display.wet[0]}
                 </bdi>
                 <bdi dir="ltr" className="text-lg text-muted-foreground">
-                  {wet[1]}
+                  {display.wet[1]}
                 </bdi>
               </div>
               <dl className="grid gap-3 border-t pt-4 text-sm">
-                {rows.map(([label, value]) => (
+                {display.rows.map(([label, value]) => (
                   <div className={bar} key={label}>
                     <dt>{label}</dt>
                     <dd className="font-semibold">

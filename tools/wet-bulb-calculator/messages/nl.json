@@ -7,7 +7,7 @@
   "hint": "Gebruik de lokale druk zonder correctie naar zeeniveau. De standaardwaarde is de standaarddruk op zeeniveau.",
   "airError": "Voer een temperatuur in van −40 tot 60 °C of −40 tot 140 °F.",
   "humidityError": "Voer een relatieve luchtvochtigheid in van 1% tot 100%.",
-  "pressureError": "Voer een lokale druk in van 500 tot 1.100 hPa.",
+  "pressureError": "Voer een lokale druk in van 500 tot 1100 hPa.",
   "result": "Natteboltemperatuur",
   "difference": "Droge bol min natte bol",
   "ratio": "Vochtgehalte",

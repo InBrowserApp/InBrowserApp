@@ -48,6 +48,9 @@ test("converts temperatures, scales differences without an offset and resets", (
   const edit = setup()
   screen.getByText("22.0 °C")
   screen.getByText("13.31 g/kg")
+  expect(
+    screen.getByRole("button", { name: m.reset }).hasAttribute("disabled")
+  ).toBe(true)
   fireEvent.change(screen.getByRole("combobox"), { target: { value: "°F" } })
   screen.getByDisplayValue("86")
   screen.getByText("14.4 °F / 8.0 °C")

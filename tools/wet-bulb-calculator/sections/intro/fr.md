@@ -2,7 +2,7 @@
 
 La température ordinaire de l’air est la **température de bulbe sec**. L’évaporation de l’eau dans un air non saturé absorbe de la chaleur. La température humide thermodynamique estime le point où ce refroidissement s’arrête si l’air devient saturé sans échange de chaleur avec son environnement.
 
-À **30 °C, 50 % d’humidité relative et 1 013,25 hPa**, la température humide est d’environ **22,0 °C (71,6 °F)**. L’écart de 8,0 °C, appelé dépression humide, indique une limite idéale du refroidissement évaporatif direct. Les appareils réels refroidissent généralement moins. À 100 % d’humidité relative, les températures coïncident.
+À **30 °C, 50 % d’humidité relative et 1013,25 hPa**, la température humide est d’environ **22,0 °C (71,6 °F)**. L’écart de 8,0 °C, appelé dépression humide, indique une limite idéale du refroidissement évaporatif direct. Les appareils réels refroidissent généralement moins. À 100 % d’humidité relative, les températures coïncident.
 
 ## Quelle pression saisir ?
 

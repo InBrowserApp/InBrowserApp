@@ -180445,7 +180445,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       fr: {
         name: "Calculateur de température humide",
         description:
-          "Estimez la température humide en °C et °F à partir de la température de l’air, de l’humidité relative et de la pression locale. Consultez le potentiel de refroidissement par évaporation, l’humidité absolue et l’enthalpie.",
+          "Estimez la température humide en °C et °F à partir de la température de l’air, de l’humidité relative et de la pression locale. Consultez le potentiel de refroidissement par évaporation, le rapport d’humidité et l’enthalpie.",
       },
       he: {
         name: "מחשבון טמפרטורת מדחום לח",
@@ -366778,7 +366778,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       fr: {
         name: "Calculateur de température humide",
         description:
-          "Estimez la température humide en °C et °F à partir de la température de l’air, de l’humidité relative et de la pression locale. Consultez le potentiel de refroidissement par évaporation, l’humidité absolue et l’enthalpie.",
+          "Estimez la température humide en °C et °F à partir de la température de l’air, de l’humidité relative et de la pression locale. Consultez le potentiel de refroidissement par évaporation, le rapport d’humidité et l’enthalpie.",
       },
       he: {
         name: "מחשבון טמפרטורת מדחום לח",

@@ -7,7 +7,7 @@
   "hint": "Use a pressão local sem correção ao nível do mar. O padrão é a pressão ao nível do mar.",
   "airError": "Insira uma temperatura de −40 a 60 °C ou de −40 a 140 °F.",
   "humidityError": "Insira uma umidade relativa de 1% a 100%.",
-  "pressureError": "Insira uma pressão local de 500 a 1.100 hPa.",
+  "pressureError": "Insira uma pressão local de 500 a 1100 hPa.",
   "result": "Temperatura de bulbo úmido",
   "difference": "Bulbo seco menos bulbo úmido",
   "ratio": "Razão de umidade",

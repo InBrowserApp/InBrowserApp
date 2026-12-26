@@ -7,7 +7,7 @@
   "hint": "Lokalen Druck ohne Meereshöhenkorrektur verwenden. Standardwert ist der Normdruck auf Meereshöhe.",
   "airError": "Temperatur von −40 bis 60 °C oder −40 bis 140 °F eingeben.",
   "humidityError": "Relative Luftfeuchte von 1 % bis 100 % eingeben.",
-  "pressureError": "Lokalen Druck von 500 bis 1.100 hPa eingeben.",
+  "pressureError": "Lokalen Druck von 500 bis 1100 hPa eingeben.",
   "result": "Feuchtkugeltemperatur",
   "difference": "Trockenkugel minus Feuchtkugel",
   "ratio": "Feuchtegehalt",

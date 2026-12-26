@@ -7,7 +7,7 @@
   "hint": "使用未经海平面修正的当地气压。默认值为标准海平面气压。",
   "airError": "请输入 −40 至 60 °C 或 −40 至 140 °F 的温度。",
   "humidityError": "请输入 1% 至 100% 的相对湿度。",
-  "pressureError": "请输入 500 至 1,100 hPa 的当地气压。",
+  "pressureError": "请输入 500 至 1100 hPa 的当地气压。",
   "result": "湿球温度",
   "difference": "干球与湿球温差",
   "ratio": "含湿量",

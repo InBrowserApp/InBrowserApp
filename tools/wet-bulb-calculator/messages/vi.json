@@ -7,7 +7,7 @@
   "hint": "Dùng áp suất tại chỗ trước khi quy về mực nước biển. Mặc định là áp suất tiêu chuẩn ở mực nước biển.",
   "airError": "Nhập nhiệt độ từ −40 đến 60 °C hoặc −40 đến 140 °F.",
   "humidityError": "Nhập độ ẩm tương đối từ 1% đến 100%.",
-  "pressureError": "Nhập áp suất tại chỗ từ 500 đến 1.100 hPa.",
+  "pressureError": "Nhập áp suất tại chỗ từ 500 đến 1100 hPa.",
   "result": "Nhiệt độ bầu ướt",
   "difference": "Chênh lệch bầu khô và bầu ướt",
   "ratio": "Tỉ số ẩm",

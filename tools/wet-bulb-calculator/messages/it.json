@@ -7,7 +7,7 @@
   "hint": "Usa la pressione locale non corretta al livello del mare. Il valore iniziale è la pressione standard al livello del mare.",
   "airError": "Inserisci una temperatura da −40 a 60 °C o da −40 a 140 °F.",
   "humidityError": "Inserisci un’umidità relativa dall’1% al 100%.",
-  "pressureError": "Inserisci una pressione locale da 500 a 1.100 hPa.",
+  "pressureError": "Inserisci una pressione locale da 500 a 1100 hPa.",
   "result": "Temperatura a bulbo umido",
   "difference": "Bulbo secco meno bulbo umido",
   "ratio": "Rapporto di umidità",

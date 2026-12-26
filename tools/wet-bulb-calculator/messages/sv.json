@@ -7,7 +7,7 @@
   "hint": "Använd lokalt tryck utan korrigering till havsnivå. Standardvärdet är standardtryck vid havsnivå.",
   "airError": "Ange en temperatur från −40 till 60 °C eller −40 till 140 °F.",
   "humidityError": "Ange en relativ luftfuktighet från 1 % till 100 %.",
-  "pressureError": "Ange ett lokalt tryck från 500 till 1 100 hPa.",
+  "pressureError": "Ange ett lokalt tryck från 500 till 1100 hPa.",
   "result": "Våttemperatur",
   "difference": "Torr temperatur minus våttemperatur",
   "ratio": "Fukthalt",
