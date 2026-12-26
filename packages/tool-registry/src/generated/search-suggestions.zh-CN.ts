@@ -1119,6 +1119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "信用卡最低还款额计算器",
+    slug: "credit-card-minimum-payment-calculator",
+  },
+  {
+    category: "finance",
     name: "信用卡号验证器",
     slug: "credit-card-validator",
   },

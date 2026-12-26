@@ -1119,6 +1119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Công cụ tính khoản thanh toán tối thiểu thẻ tín dụng",
+    slug: "credit-card-minimum-payment-calculator",
+  },
+  {
+    category: "finance",
     name: "Trình Xác Thực Thẻ Tín Dụng",
     slug: "credit-card-validator",
   },

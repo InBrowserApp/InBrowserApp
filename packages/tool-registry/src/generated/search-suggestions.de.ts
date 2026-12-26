@@ -1119,6 +1119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kreditkarten-Mindestzahlung berechnen",
+    slug: "credit-card-minimum-payment-calculator",
+  },
+  {
+    category: "finance",
     name: "Kreditkarten-Validator",
     slug: "credit-card-validator",
   },

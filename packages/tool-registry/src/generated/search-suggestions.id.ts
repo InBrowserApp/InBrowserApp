@@ -1119,6 +1119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Pembayaran Minimum Kartu Kredit",
+    slug: "credit-card-minimum-payment-calculator",
+  },
+  {
+    category: "finance",
     name: "Validator Kartu Kredit",
     slug: "credit-card-validator",
   },

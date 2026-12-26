@@ -1119,6 +1119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון תשלום מינימלי בכרטיס אשראי",
+    slug: "credit-card-minimum-payment-calculator",
+  },
+  {
+    category: "finance",
     name: "מאמת כרטיס אשראי",
     slug: "credit-card-validator",
   },

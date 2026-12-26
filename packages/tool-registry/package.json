@@ -230,6 +230,7 @@
     "@tool/cpm-calculator": "workspace:*",
     "@tool/crc-checksum-calculator": "workspace:*",
     "@tool/create-fillable-pdf": "workspace:*",
+    "@tool/credit-card-minimum-payment-calculator": "workspace:*",
     "@tool/credit-card-validator": "workspace:*",
     "@tool/cron-expression-generator": "workspace:*",
     "@tool/cron-expression-parser": "workspace:*",

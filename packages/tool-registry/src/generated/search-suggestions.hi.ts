@@ -1119,6 +1119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "क्रेडिट कार्ड न्यूनतम भुगतान कैलकुलेटर",
+    slug: "credit-card-minimum-payment-calculator",
+  },
+  {
+    category: "finance",
     name: "क्रेडिट कार्ड सत्यापनकर्ता",
     slug: "credit-card-validator",
   },

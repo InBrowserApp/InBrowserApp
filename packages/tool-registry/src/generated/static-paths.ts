@@ -20518,6 +20518,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "ar",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "de",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "en",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "es",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "fr",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "he",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "hi",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "id",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "it",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "ja",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "ko",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "ms",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "nl",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "no",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "pl",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "pt",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "ru",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "sv",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "th",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "tr",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "vi",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "credit-card-minimum-payment-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "credit-card-validator",
     language: "ar",
   },

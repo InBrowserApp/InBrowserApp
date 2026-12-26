@@ -29948,6 +29948,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["pdf-form-filler", "pdf-viewer", "sign-pdf"],
   },
   {
+    slug: "credit-card-minimum-payment-calculator",
+    category: "finance",
+    icon: "credit-card",
+    tags: [
+      "credit card payoff",
+      "minimum payment calculator",
+      "minimum due",
+      "credit card interest",
+      "APR",
+      "repayment time",
+      "interest savings",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الحد الأدنى لسداد بطاقة الائتمان",
+        description:
+          "قدّر أول دفعة دنيا ومدة السداد وإجمالي الفائدة، وتعرّف على الوفر المحتمل عند دفع المبلغ نفسه كل شهر مع انخفاض الرصيد.",
+      },
+      de: {
+        name: "Kreditkarten-Mindestzahlung berechnen",
+        description:
+          "Schätzen Sie erste Mindestzahlung, Rückzahlungsdauer und Zinsen. Sehen Sie, wie viel Sie sparen, wenn Sie den ersten Betrag jeden Monat weiterzahlen.",
+      },
+      en: {
+        name: "Credit Card Minimum Payment Calculator",
+        description:
+          "Estimate your first minimum payment, payoff time and total interest. See how much you could save by paying the same amount each month as your balance falls.",
+      },
+      es: {
+        name: "Calculadora de pago mínimo de tarjeta de crédito",
+        description:
+          "Calcula el primer pago mínimo, el tiempo de pago y los intereses totales. Descubre cuánto ahorrarías pagando cada mes el mismo importe.",
+      },
+      fr: {
+        name: "Calculateur de paiement minimum de carte de crédit",
+        description:
+          "Estimez le premier paiement minimum, la durée de remboursement et les intérêts. Découvrez les économies possibles en payant chaque mois le même montant.",
+      },
+      he: {
+        name: "מחשבון תשלום מינימלי בכרטיס אשראי",
+        description:
+          "העריכו את התשלום המינימלי הראשון, משך הפירעון וסך הריבית, ובדקו כמה אפשר לחסוך בתשלום אותו סכום בכל חודש כשהיתרה יורדת.",
+      },
+      hi: {
+        name: "क्रेडिट कार्ड न्यूनतम भुगतान कैलकुलेटर",
+        description:
+          "पहले न्यूनतम भुगतान, चुकौती की अवधि और कुल ब्याज का अनुमान लगाएँ। देखें कि बकाया घटने पर भी हर महीने वही राशि चुकाने से कितनी बचत हो सकती है।",
+      },
+      id: {
+        name: "Kalkulator Pembayaran Minimum Kartu Kredit",
+        description:
+          "Perkirakan pembayaran minimum pertama, waktu pelunasan, dan total bunga. Lihat penghematan jika Anda terus membayar jumlah yang sama setiap bulan.",
+      },
+      it: {
+        name: "Calcolatore del pagamento minimo della carta di credito",
+        description:
+          "Stima il primo pagamento minimo, i tempi di rimborso e gli interessi totali. Scopri quanto puoi risparmiare pagando ogni mese lo stesso importo.",
+      },
+      ja: {
+        name: "クレジットカード最低返済額計算機",
+        description:
+          "初回の最低返済額、完済までの期間、利息総額を試算します。残高が減っても毎月同額を払い続けた場合の節約額も確認できます。",
+      },
+      ko: {
+        name: "신용카드 최소 결제금액 계산기",
+        description:
+          "첫 달 최소 결제금액, 상환 기간과 총이자를 예상합니다. 잔액이 줄어도 매달 같은 금액을 내면 얼마나 절약되는지 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Bayaran Minimum Kad Kredit",
+        description:
+          "Anggarkan bayaran minimum pertama, tempoh penyelesaian dan jumlah faedah. Lihat penjimatan jika anda terus membayar jumlah yang sama setiap bulan.",
+      },
+      nl: {
+        name: "Minimumbetaling creditcard berekenen",
+        description:
+          "Bereken de eerste minimumbetaling, de aflostijd en de totale rente. Bekijk hoeveel u bespaart door elke maand hetzelfde bedrag te betalen.",
+      },
+      no: {
+        name: "Beregn minstebetaling på kredittkort",
+        description:
+          "Beregn første minstebetaling, nedbetalingstid og totale renter. Se hvor mye du kan spare ved å betale samme beløp hver måned.",
+      },
+      pl: {
+        name: "Kalkulator minimalnej spłaty karty kredytowej",
+        description:
+          "Oszacuj pierwszą minimalną wpłatę, czas spłaty i łączne odsetki. Sprawdź, ile możesz zaoszczędzić, płacąc co miesiąc tę samą kwotę mimo malejącego zadłużenia.",
+      },
+      pt: {
+        name: "Calculadora de pagamento mínimo do cartão de crédito",
+        description:
+          "Estime o primeiro pagamento mínimo, o prazo de pagamento e os juros totais. Saiba quanto pode poupar pagando o mesmo valor todos os meses.",
+      },
+      ru: {
+        name: "Калькулятор минимального платежа по кредитной карте",
+        description:
+          "Рассчитайте первый минимальный платёж, срок погашения и общую сумму процентов. Узнайте, сколько можно сэкономить, продолжая платить первоначальную сумму каждый месяц.",
+      },
+      sv: {
+        name: "Beräkna minimibetalning på kreditkort",
+        description:
+          "Uppskatta första minimibetalningen, återbetalningstiden och den totala räntan. Se hur mycket du kan spara genom att betala samma belopp varje månad.",
+      },
+      th: {
+        name: "เครื่องคำนวณยอดชำระขั้นต่ำบัตรเครดิต",
+        description:
+          "ประมาณยอดชำระขั้นต่ำงวดแรก ระยะเวลาปลดหนี้ และดอกเบี้ยรวม พร้อมดูว่าจะประหยัดได้เท่าไรหากจ่ายเท่าเดิมทุกเดือน",
+      },
+      tr: {
+        name: "Kredi Kartı Asgari Ödeme Hesaplama",
+        description:
+          "İlk asgari ödemenizi, borcun kapanma süresini ve toplam faizi hesaplayın. Borç azalsa da her ay aynı tutarı ödeyerek ne kadar tasarruf edebileceğinizi görün.",
+      },
+      vi: {
+        name: "Công cụ tính khoản thanh toán tối thiểu thẻ tín dụng",
+        description:
+          "Ước tính khoản thanh toán tối thiểu đầu tiên, thời gian trả hết và tổng lãi. Xem số tiền lãi có thể tiết kiệm khi tiếp tục trả cùng một khoản mỗi tháng.",
+      },
+      "zh-CN": {
+        name: "信用卡最低还款额计算器",
+        description:
+          "估算首月最低还款额、还清时间和总利息。了解余额减少时每月继续还相同金额可以节省多少。",
+      },
+      "zh-TW": {
+        name: "信用卡最低應繳金額計算機",
+        description:
+          "估算首月最低應繳金額、還清時間及總利息。看看餘額減少時，每月繼續繳付相同金額能省下多少。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "loan-payoff-calculator",
+      "debt-payoff-calculator",
+      "monthly-budget-calculator",
+    ],
+  },
+  {
     slug: "credit-card-validator",
     category: "finance",
     icon: "credit-card",
@@ -194552,6 +194689,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["pdf-form-editing"],
     relatedTools: ["pdf-form-filler", "pdf-viewer", "sign-pdf"],
+  },
+  "credit-card-minimum-payment-calculator": {
+    slug: "credit-card-minimum-payment-calculator",
+    category: "finance",
+    icon: "credit-card",
+    tags: [
+      "credit card payoff",
+      "minimum payment calculator",
+      "minimum due",
+      "credit card interest",
+      "APR",
+      "repayment time",
+      "interest savings",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الحد الأدنى لسداد بطاقة الائتمان",
+        description:
+          "قدّر أول دفعة دنيا ومدة السداد وإجمالي الفائدة، وتعرّف على الوفر المحتمل عند دفع المبلغ نفسه كل شهر مع انخفاض الرصيد.",
+      },
+      de: {
+        name: "Kreditkarten-Mindestzahlung berechnen",
+        description:
+          "Schätzen Sie erste Mindestzahlung, Rückzahlungsdauer und Zinsen. Sehen Sie, wie viel Sie sparen, wenn Sie den ersten Betrag jeden Monat weiterzahlen.",
+      },
+      en: {
+        name: "Credit Card Minimum Payment Calculator",
+        description:
+          "Estimate your first minimum payment, payoff time and total interest. See how much you could save by paying the same amount each month as your balance falls.",
+      },
+      es: {
+        name: "Calculadora de pago mínimo de tarjeta de crédito",
+        description:
+          "Calcula el primer pago mínimo, el tiempo de pago y los intereses totales. Descubre cuánto ahorrarías pagando cada mes el mismo importe.",
+      },
+      fr: {
+        name: "Calculateur de paiement minimum de carte de crédit",
+        description:
+          "Estimez le premier paiement minimum, la durée de remboursement et les intérêts. Découvrez les économies possibles en payant chaque mois le même montant.",
+      },
+      he: {
+        name: "מחשבון תשלום מינימלי בכרטיס אשראי",
+        description:
+          "העריכו את התשלום המינימלי הראשון, משך הפירעון וסך הריבית, ובדקו כמה אפשר לחסוך בתשלום אותו סכום בכל חודש כשהיתרה יורדת.",
+      },
+      hi: {
+        name: "क्रेडिट कार्ड न्यूनतम भुगतान कैलकुलेटर",
+        description:
+          "पहले न्यूनतम भुगतान, चुकौती की अवधि और कुल ब्याज का अनुमान लगाएँ। देखें कि बकाया घटने पर भी हर महीने वही राशि चुकाने से कितनी बचत हो सकती है।",
+      },
+      id: {
+        name: "Kalkulator Pembayaran Minimum Kartu Kredit",
+        description:
+          "Perkirakan pembayaran minimum pertama, waktu pelunasan, dan total bunga. Lihat penghematan jika Anda terus membayar jumlah yang sama setiap bulan.",
+      },
+      it: {
+        name: "Calcolatore del pagamento minimo della carta di credito",
+        description:
+          "Stima il primo pagamento minimo, i tempi di rimborso e gli interessi totali. Scopri quanto puoi risparmiare pagando ogni mese lo stesso importo.",
+      },
+      ja: {
+        name: "クレジットカード最低返済額計算機",
+        description:
+          "初回の最低返済額、完済までの期間、利息総額を試算します。残高が減っても毎月同額を払い続けた場合の節約額も確認できます。",
+      },
+      ko: {
+        name: "신용카드 최소 결제금액 계산기",
+        description:
+          "첫 달 최소 결제금액, 상환 기간과 총이자를 예상합니다. 잔액이 줄어도 매달 같은 금액을 내면 얼마나 절약되는지 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Bayaran Minimum Kad Kredit",
+        description:
+          "Anggarkan bayaran minimum pertama, tempoh penyelesaian dan jumlah faedah. Lihat penjimatan jika anda terus membayar jumlah yang sama setiap bulan.",
+      },
+      nl: {
+        name: "Minimumbetaling creditcard berekenen",
+        description:
+          "Bereken de eerste minimumbetaling, de aflostijd en de totale rente. Bekijk hoeveel u bespaart door elke maand hetzelfde bedrag te betalen.",
+      },
+      no: {
+        name: "Beregn minstebetaling på kredittkort",
+        description:
+          "Beregn første minstebetaling, nedbetalingstid og totale renter. Se hvor mye du kan spare ved å betale samme beløp hver måned.",
+      },
+      pl: {
+        name: "Kalkulator minimalnej spłaty karty kredytowej",
+        description:
+          "Oszacuj pierwszą minimalną wpłatę, czas spłaty i łączne odsetki. Sprawdź, ile możesz zaoszczędzić, płacąc co miesiąc tę samą kwotę mimo malejącego zadłużenia.",
+      },
+      pt: {
+        name: "Calculadora de pagamento mínimo do cartão de crédito",
+        description:
+          "Estime o primeiro pagamento mínimo, o prazo de pagamento e os juros totais. Saiba quanto pode poupar pagando o mesmo valor todos os meses.",
+      },
+      ru: {
+        name: "Калькулятор минимального платежа по кредитной карте",
+        description:
+          "Рассчитайте первый минимальный платёж, срок погашения и общую сумму процентов. Узнайте, сколько можно сэкономить, продолжая платить первоначальную сумму каждый месяц.",
+      },
+      sv: {
+        name: "Beräkna minimibetalning på kreditkort",
+        description:
+          "Uppskatta första minimibetalningen, återbetalningstiden och den totala räntan. Se hur mycket du kan spara genom att betala samma belopp varje månad.",
+      },
+      th: {
+        name: "เครื่องคำนวณยอดชำระขั้นต่ำบัตรเครดิต",
+        description:
+          "ประมาณยอดชำระขั้นต่ำงวดแรก ระยะเวลาปลดหนี้ และดอกเบี้ยรวม พร้อมดูว่าจะประหยัดได้เท่าไรหากจ่ายเท่าเดิมทุกเดือน",
+      },
+      tr: {
+        name: "Kredi Kartı Asgari Ödeme Hesaplama",
+        description:
+          "İlk asgari ödemenizi, borcun kapanma süresini ve toplam faizi hesaplayın. Borç azalsa da her ay aynı tutarı ödeyerek ne kadar tasarruf edebileceğinizi görün.",
+      },
+      vi: {
+        name: "Công cụ tính khoản thanh toán tối thiểu thẻ tín dụng",
+        description:
+          "Ước tính khoản thanh toán tối thiểu đầu tiên, thời gian trả hết và tổng lãi. Xem số tiền lãi có thể tiết kiệm khi tiếp tục trả cùng một khoản mỗi tháng.",
+      },
+      "zh-CN": {
+        name: "信用卡最低还款额计算器",
+        description:
+          "估算首月最低还款额、还清时间和总利息。了解余额减少时每月继续还相同金额可以节省多少。",
+      },
+      "zh-TW": {
+        name: "信用卡最低應繳金額計算機",
+        description:
+          "估算首月最低應繳金額、還清時間及總利息。看看餘額減少時，每月繼續繳付相同金額能省下多少。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "loan-payoff-calculator",
+      "debt-payoff-calculator",
+      "monthly-budget-calculator",
+    ],
   },
   "credit-card-validator": {
     slug: "credit-card-validator",

@@ -1119,6 +1119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة الحد الأدنى لسداد بطاقة الائتمان",
+    slug: "credit-card-minimum-payment-calculator",
+  },
+  {
+    category: "finance",
     name: "مدقق بطاقة الائتمان",
     slug: "credit-card-validator",
   },

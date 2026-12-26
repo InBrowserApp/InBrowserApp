@@ -1119,6 +1119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kredi Kartı Asgari Ödeme Hesaplama",
+    slug: "credit-card-minimum-payment-calculator",
+  },
+  {
+    category: "finance",
     name: "Kredi Kartı Doğrulayıcı",
     slug: "credit-card-validator",
   },
