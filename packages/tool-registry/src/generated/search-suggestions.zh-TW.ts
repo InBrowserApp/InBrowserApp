@@ -4638,6 +4638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "math",
+    name: "披薩麵團計算機",
+    slug: "pizza-dough-calculator",
+  },
+  {
     category: "document",
     name: "可列印席位卡製作工具",
     slug: "place-card-maker",

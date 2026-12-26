@@ -85286,6 +85286,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pizza-dough-calculator",
+    language: "ar",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "de",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "en",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "es",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "fr",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "he",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "hi",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "id",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "it",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "ja",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "ko",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "ms",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "nl",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "no",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "pl",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "pt",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "ru",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "sv",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "th",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "tr",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "vi",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "pizza-dough-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "place-card-maker",
     language: "ar",
   },

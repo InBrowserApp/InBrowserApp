@@ -4638,6 +4638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "math",
+    name: "Pizzateig-Rechner",
+    slug: "pizza-dough-calculator",
+  },
+  {
     category: "document",
     name: "Tischkarten zum Ausdrucken erstellen",
     slug: "place-card-maker",

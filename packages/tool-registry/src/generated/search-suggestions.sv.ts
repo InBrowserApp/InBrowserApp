@@ -4638,6 +4638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "math",
+    name: "Pizzadegskalkylator",
+    slug: "pizza-dough-calculator",
+  },
+  {
     category: "document",
     name: "Skapa placeringskort att skriva ut",
     slug: "place-card-maker",

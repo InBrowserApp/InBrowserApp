@@ -4638,6 +4638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pixel-art-editor",
   },
   {
+    category: "math",
+    name: "Kalkulator Adonan Pizza",
+    slug: "pizza-dough-calculator",
+  },
+  {
     category: "document",
     name: "Pembuat Kartu Tempat Duduk Siap Cetak",
     slug: "place-card-maker",

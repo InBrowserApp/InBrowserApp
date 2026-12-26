@@ -120561,6 +120561,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pizza-dough-calculator",
+    category: "math",
+    icon: "pizza",
+    tags: [
+      "pizza dough calculator",
+      "pizza dough ball weight",
+      "pizza hydration",
+      "pizza dough recipe",
+      "pizza size",
+      "baker's percentages",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة عجينة البيتزا",
+        description:
+          "احسب مقادير الدقيق والماء والملح والخميرة الفورية والزيت بالغرام لأي عدد من حبات البيتزا. حدّد وزن كرة العجين ونسبة الترطيب أو عدّل الكميات حسب القطر.",
+      },
+      de: {
+        name: "Pizzateig-Rechner",
+        description:
+          "Berechne Mehl, Wasser, Salz, Instant-Trockenhefe und Öl in Gramm für beliebig viele Pizzen. Gib Teiglingsgewicht und Hydration an oder passe die Menge an den Durchmesser an.",
+      },
+      en: {
+        name: "Pizza Dough Calculator",
+        description:
+          "Calculate flour, water, salt, instant yeast and oil in grams for any number of pizzas. Set the dough ball weight and hydration, or resize by diameter.",
+      },
+      es: {
+        name: "Calculadora de masa de pizza",
+        description:
+          "Calcula los gramos de harina, agua, sal, levadura seca instantánea y aceite para tus pizzas. Elige el peso de cada bola y la hidratación o ajusta la masa según el diámetro.",
+      },
+      fr: {
+        name: "Calculateur de pâte à pizza",
+        description:
+          "Calculez les quantités de farine, d’eau, de sel, de levure sèche instantanée et d’huile en grammes. Réglez le poids des pâtons et l’hydratation ou adaptez la recette au diamètre.",
+      },
+      he: {
+        name: "מחשבון בצק לפיצה",
+        description:
+          "חשבו כמה גרם קמח, מים, מלח, שמרים יבשים מיידיים ושמן דרושים לכל כמות של פיצות. בחרו משקל לכדור בצק ואחוז הידרציה או התאימו את הכמויות לקוטר הפיצה.",
+      },
+      hi: {
+        name: "पिज़्ज़ा डो कैलकुलेटर",
+        description:
+          "जितने पिज़्ज़ा बनाने हों, उनके लिए मैदा, पानी, नमक, इंस्टेंट ड्राई यीस्ट और तेल की मात्रा ग्राम में निकालें। लोई का वज़न और पानी का प्रतिशत तय करें या व्यास के हिसाब से मात्रा बदलें।",
+      },
+      id: {
+        name: "Kalkulator Adonan Pizza",
+        description:
+          "Hitung tepung, air, garam, ragi instan, dan minyak dalam gram untuk berapa pun jumlah pizza. Atur berat tiap bulatan adonan dan hidrasi atau sesuaikan dengan diameter pizza.",
+      },
+      it: {
+        name: "Calcolatore impasto pizza",
+        description:
+          "Calcola i grammi di farina, acqua, sale, lievito di birra secco istantaneo e olio per le tue pizze. Imposta il peso dei panetti e l’idratazione o adatta le dosi al diametro.",
+      },
+      ja: {
+        name: "ピザ生地の分量計算機",
+        description:
+          "ピザの枚数、生地1個の重さ、加水率から、小麦粉・水・塩・インスタントドライイースト・油の分量をグラム単位で計算。ピザの直径に合わせて生地の量も調整できます。",
+      },
+      ko: {
+        name: "피자 도우 계산기",
+        description:
+          "피자 개수, 도우 한 덩이의 무게와 수분율을 설정하면 밀가루, 물, 소금, 인스턴트 드라이 이스트, 오일의 양을 그램 단위로 계산합니다. 피자 지름에 맞춰 분량도 조절할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Doh Piza",
+        description:
+          "Kira sukatan tepung, air, garam, yis segera dan minyak dalam gram untuk sebarang bilangan piza. Tetapkan berat setiap bebola doh dan tahap hidrasi atau laraskan mengikut diameter piza.",
+      },
+      nl: {
+        name: "Pizzadeeg berekenen",
+        description:
+          "Bereken hoeveel gram bloem, water, zout, instantgist en olie je nodig hebt voor je pizza’s. Kies het gewicht per deegbol en de hydratatie of pas de hoeveelheden aan de diameter aan.",
+      },
+      no: {
+        name: "Pizzadeigkalkulator",
+        description:
+          "Beregn mel, vann, salt, instant tørrgjær og olje i gram til så mange pizzaer du vil. Velg vekt per deigemne og hydrering, eller tilpass mengden etter diameteren.",
+      },
+      pl: {
+        name: "Kalkulator ciasta na pizzę",
+        description:
+          "Oblicz, ile gramów mąki, wody, soli, drożdży instant i oleju potrzebujesz na dowolną liczbę pizz. Ustaw wagę kulki i hydratację lub przelicz składniki według średnicy pizzy.",
+      },
+      pt: {
+        name: "Calculadora de massa de pizza",
+        description:
+          "Calcule as quantidades de farinha, água, sal, fermento biológico seco instantâneo e óleo em gramas. Defina o peso das bolas e a hidratação ou ajuste a receita pelo diâmetro da pizza.",
+      },
+      ru: {
+        name: "Калькулятор теста для пиццы",
+        description:
+          "Рассчитайте муку, воду, соль, сухие быстродействующие дрожжи и масло в граммах для любого числа пицц. Задайте вес шарика теста и гидратацию или пересчитайте рецепт по диаметру.",
+      },
+      sv: {
+        name: "Pizzadegskalkylator",
+        description:
+          "Beräkna mängden mjöl, vatten, salt, instantjäst och olja i gram till valfritt antal pizzor. Ange vikt per degboll och hydrering eller anpassa mängden efter pizzans diameter.",
+      },
+      th: {
+        name: "เครื่องคำนวณแป้งพิซซ่า",
+        description:
+          "คำนวณปริมาณแป้งสาลี น้ำ เกลือ ยีสต์แห้งสำเร็จรูป และน้ำมันเป็นกรัมตามจำนวนพิซซ่า กำหนดน้ำหนักโดต่อก้อนและเปอร์เซ็นต์น้ำ หรือปรับตามเส้นผ่านศูนย์กลางพิซซ่า",
+      },
+      tr: {
+        name: "Pizza Hamuru Hesaplama",
+        description:
+          "İstediğiniz sayıda pizza için un, su, tuz, instant maya ve yağ miktarını gram olarak hesaplayın. Beze ağırlığını ve su oranını belirleyin veya tarifi pizza çapına göre ayarlayın.",
+      },
+      vi: {
+        name: "Tính lượng bột làm pizza",
+        description:
+          "Tính số gam bột mì, nước, muối, men khô instant và dầu cho số bánh pizza bạn muốn làm. Chọn khối lượng mỗi viên bột và tỷ lệ nước hoặc điều chỉnh theo đường kính bánh.",
+      },
+      "zh-CN": {
+        name: "披萨面团计算器",
+        description:
+          "根据披萨数量、单个面团重量和含水率，计算面粉、水、盐、即发干酵母和油各需多少克。还可按披萨直径换算配方。",
+      },
+      "zh-TW": {
+        name: "披薩麵團計算機",
+        description:
+          "依披薩數量、單顆麵團重量和含水率，計算麵粉、水、鹽、速發乾酵母和油各需幾公克。也能按披薩直徑調整配方。",
+      },
+    },
+  },
+  {
     slug: "place-card-maker",
     category: "document",
     secondaryCategories: ["pdf"],

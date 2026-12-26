@@ -173,6 +173,7 @@ export {
   Snowflake,
   Trophy,
   Utensils,
+  Pizza,
   Map,
   Magnet,
   Mail,
