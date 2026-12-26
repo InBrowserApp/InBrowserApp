@@ -32,6 +32,7 @@ test("supports partial stitches and localized swatch readings", () => {
   for (const [lang, stitches] of [
     ["de", "１８，５"],
     ["ar", "١٨٫٥"],
+    ["ar", "١٨.٥"],
     ["th", "๑๘.๕"],
   ] as const) {
     expect(
@@ -55,6 +56,7 @@ test("updates live and clears and restores both dimensions", () => {
     fireEvent.change(screen.getByLabelText(label), { target: { value } })
   change(messages.repeat, "2.5")
   screen.getByText(messages.whole)
+  expect(screen.queryByText("94")).toBeNull()
   screen.getByText("180")
   change(messages.repeat, "4")
   screen.getByText("92")
@@ -65,6 +67,12 @@ test("updates live and clears and restores both dimensions", () => {
   fireEvent.click(screen.getByText(messages.clear))
   expect(document.activeElement).toBe(screen.getByLabelText(messages.stitches))
   expect(screen.queryByText("180")).toBeNull()
+  change(messages.stitches, "18")
+  change(messages.width, "4")
+  change(messages.goalWidth, "20")
+  screen.getByText("90")
+  expect(screen.queryByText("180")).toBeNull()
+  fireEvent.click(screen.getByText(messages.clear))
   fireEvent.click(screen.getByText(messages.example))
   screen.getByText("94")
 })

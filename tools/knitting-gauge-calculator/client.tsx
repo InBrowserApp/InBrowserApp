@@ -7,6 +7,15 @@ import { calculate, sample, type Field } from "./core/gauge"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
+const blank = {
+  stitches: "",
+  width: "",
+  rows: "",
+  height: "",
+  goalWidth: "",
+  goalHeight: "",
+  repeat: "",
+}
 const panel =
   "grid min-w-0 content-start gap-3 rounded-xl border bg-card p-4 sm:p-5"
 const pair = "grid grid-cols-2 gap-x-3 gap-y-1.5"
@@ -67,7 +76,7 @@ export default function KnittingGaugeCalculator({
   }
   function result(title: string, label: string, data: typeof across) {
     return (
-      <div className="grid min-w-0 content-start gap-1">
+      <div className="row-span-3 grid min-w-0 grid-rows-subgrid gap-1">
         <h2 className="font-semibold">{title}</h2>
         <strong className="text-3xl font-semibold tabular-nums">
           {data ? number(data.total as `${number}`) : "—"}
@@ -96,19 +105,7 @@ export default function KnittingGaugeCalculator({
           variant="outline"
           className="h-auto min-h-10 whitespace-normal"
           onClick={() => {
-            setValues(
-              empty
-                ? sample
-                : {
-                    stitches: "",
-                    width: "",
-                    rows: "",
-                    height: "",
-                    goalWidth: "",
-                    goalHeight: "",
-                    repeat: "",
-                  }
-            )
+            setValues(empty ? sample : blank)
             first.current?.focus()
             if (empty) queueMicrotask(() => first.current?.select())
           }}

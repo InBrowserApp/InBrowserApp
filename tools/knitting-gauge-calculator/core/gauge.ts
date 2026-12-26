@@ -11,7 +11,8 @@ export const sample = {
   repeat: "",
 }
 export type Field = keyof typeof sample
-// Keep fractional stitches until the last step, even for half-repeat ties.
+// With up to 24 digits per input, products need at most 48 digits.
+// Keep extra precision for division near a half-repeat boundary.
 const D = Decimal.clone({ precision: 100 })
 export function calculate(values: typeof sample, lang: string) {
   const errors: Partial<Record<Field, "positive" | "whole">> = {}
@@ -22,9 +23,13 @@ export function calculate(values: typeof sample, lang: string) {
     if (!raw) return
     const parsed =
       raw.length <= 24 && !/e/i.test(raw)
-        ? parseDecimalText(raw, lang === "th" ? "th-u-nu-thai" : lang, {
-            allowGrouping: false,
-          })
+        ? parseDecimalText(
+            lang === "ar" ? raw.replace(".", "٫") : raw,
+            lang === "th" ? "th-u-nu-thai" : lang,
+            {
+              allowGrouping: false,
+            }
+          )
         : null
     if (parsed?.kind === "valid") {
       const n = new D(parsed.value)
