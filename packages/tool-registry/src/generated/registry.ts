@@ -57706,7 +57706,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       tr: {
         name: "Gitar Perde Aralığı Hesaplama",
         description:
-          "Skala uzunluğunu veya 12. perdeye olan mesafeyi girin. Gitar, bas gitar ve ukulele için perde yerlerini ve aralıklarını mm ve inç olarak hesaplayıp CSV indirin.",
+          "Skala uzunluğunu veya 12. perdeye olan mesafeyi girin. Gitar, bas ve ukulele için perde yerlerini ve aralıklarını mm ve inç olarak hesaplayın. CSV indirin.",
       },
       vi: {
         name: "Máy tính vị trí phím đàn guitar",
@@ -228539,7 +228539,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       tr: {
         name: "Gitar Perde Aralığı Hesaplama",
         description:
-          "Skala uzunluğunu veya 12. perdeye olan mesafeyi girin. Gitar, bas gitar ve ukulele için perde yerlerini ve aralıklarını mm ve inç olarak hesaplayıp CSV indirin.",
+          "Skala uzunluğunu veya 12. perdeye olan mesafeyi girin. Gitar, bas ve ukulele için perde yerlerini ve aralıklarını mm ve inç olarak hesaplayın. CSV indirin.",
       },
       vi: {
         name: "Máy tính vị trí phím đàn guitar",
