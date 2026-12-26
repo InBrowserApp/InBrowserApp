@@ -42,6 +42,7 @@ const reserved = new Set([
   "JsonElement",
   "Serializable",
   "SerialName",
+  "Companion",
   "Json",
 ])
 
@@ -67,26 +68,22 @@ export function generate(
 
   function infer(values: Value[], hint: string, root = false): string {
     const known = values.filter((v) => v !== null)
-    let type: string
-    if (known.length && known.every(Array.isArray)) {
-      type = "List<" + infer(known.flat(), hint + "Item") + ">"
-    } else if (
-      known.length &&
-      known.every((v) => v instanceof Map) &&
-      known.some((v) => v.size)
-    ) {
-      type = model(known, root ? name : unique(hint.slice(0, 100), models))
-    } else if (known.length && known.every((v) => v === "string"))
-      type = "String"
-    else if (known.length && known.every((v) => v === "bool")) type = "Boolean"
-    else if (known.length && known.every((v) => v === "Long" || v === "wide"))
-      type = "Long"
-    else if (known.length && known.every((v) => v === "Long" || v === "Double"))
-      type = "Double"
-    else {
-      imports.add("json.JsonElement")
-      type = "JsonElement"
+    let type = "JsonElement"
+    if (known.length) {
+      if (known.every(Array.isArray)) {
+        type = "List<" + infer(known.flat(), hint + "Item") + ">"
+      } else if (
+        known.every((v) => v instanceof Map) &&
+        known.some((v) => v.size)
+      ) {
+        type = model(known, root ? name : unique(hint.slice(0, 100), models))
+      } else if (known.every((v) => v === "string")) type = "String"
+      else if (known.every((v) => v === "bool")) type = "Boolean"
+      else if (known.every((v) => v === "Long" || v === "wide")) type = "Long"
+      else if (known.every((v) => v === "Long" || v === "Double"))
+        type = "Double"
     }
+    if (type === "JsonElement") imports.add("json.JsonElement")
     return type + (known.length < values.length ? "?" : "")
   }
 

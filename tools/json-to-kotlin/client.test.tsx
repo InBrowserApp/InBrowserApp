@@ -115,3 +115,9 @@ it("keeps a pasted sample and root name entered before hydration", () => {
     "val early: Long"
   )
 })
+
+it("does not shadow nested records with the serialization plugin's companion object", () => {
+  const { code } = output('{"companion":{"id":1}}')
+  expect(code).toContain("val companion: Companion_2,")
+  expect(code).toContain("data class Companion_2(")
+})
