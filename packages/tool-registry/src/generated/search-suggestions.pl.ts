@@ -2688,6 +2688,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "imei-validator",
   },
   {
+    category: "science",
+    name: "Kalkulator równi pochyłej",
+    slug: "inclined-plane-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator inflacji",
     slug: "inflation-calculator",

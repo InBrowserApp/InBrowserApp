@@ -49406,6 +49406,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "inclined-plane-calculator",
+    language: "ar",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "de",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "en",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "es",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "fr",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "he",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "hi",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "id",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "it",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "ja",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "ko",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "ms",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "nl",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "no",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "pl",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "pt",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "ru",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "sv",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "th",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "tr",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "vi",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "inclined-plane-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "inflation-calculator",
     language: "ar",
   },

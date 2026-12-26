@@ -544,6 +544,7 @@
     "@tool/image-watermark": "workspace:*",
     "@tool/images-to-cbz-converter": "workspace:*",
     "@tool/imei-validator": "workspace:*",
+    "@tool/inclined-plane-calculator": "workspace:*",
     "@tool/inflation-calculator": "workspace:*",
     "@tool/intel-hex-to-bin": "workspace:*",
     "@tool/interleave-pdf-pages": "workspace:*",

@@ -2688,6 +2688,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "imei-validator",
   },
   {
+    category: "science",
+    name: "Eğik Düzlem Hesaplayıcı",
+    slug: "inclined-plane-calculator",
+  },
+  {
     category: "finance",
     name: "Enflasyon Hesaplama",
     slug: "inflation-calculator",
