@@ -12,6 +12,7 @@
   "preview": "Forhåndsvisning",
   "first": "Viser de første {n} radene.",
   "limit": "Bruk færre eller kortere elementer for å kopiere eller laste ned. Grensen er {n} rader eller 4 millioner tegn.",
+  "copyLimit": "Forkort skilletegnet i tekst for å kopiere alle radene. Du kan fortsatt laste ned CSV-filen.",
   "copy": "Kopier alle rader",
   "copied": "Kopiert",
   "failed": "Kopiering mislyktes",

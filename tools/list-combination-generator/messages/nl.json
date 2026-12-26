@@ -12,6 +12,7 @@
   "preview": "Voorbeeldweergave",
   "first": "De eerste {n} rijen worden getoond.",
   "limit": "Gebruik minder of kortere items om te kopiëren of te downloaden. De limiet is {n} rijen of 4 miljoen tekens.",
+  "copyLimit": "Maak het scheidingsteken in tekst korter om alle rijen te kopiëren. Je kunt de CSV nog steeds downloaden.",
   "copy": "Alle rijen kopiëren",
   "copied": "Gekopieerd",
   "failed": "Kopiëren mislukt",

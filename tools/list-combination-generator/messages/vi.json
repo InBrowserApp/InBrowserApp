@@ -12,6 +12,7 @@
   "preview": "Xem trước",
   "first": "Hiển thị {n} dòng đầu tiên.",
   "limit": "Giảm số lượng hoặc độ dài các mục để sao chép hoặc tải xuống. Giới hạn là {n} dòng hoặc 4 triệu ký tự.",
+  "copyLimit": "Hãy rút ngắn dấu phân cách văn bản trước khi sao chép. Bạn vẫn có thể tải CSV.",
   "copy": "Sao chép tất cả các dòng",
   "copied": "Đã sao chép",
   "failed": "Không thể sao chép",

@@ -37,7 +37,7 @@ export default function ListCombinationGenerator({
   const filled = lists.some((list) => list.text)
   const inputs = lists.map((list) => list.text)
   const result = combine(inputs, separator)
-  const output = result?.output
+  const csv = result?.csv
   const label = (template: string, n: number) =>
     template.replace("{n}", n.toLocaleString(lang))
   function focus(key: number) {
@@ -158,7 +158,7 @@ export default function ListCombinationGenerator({
               size="default"
               variant="default"
               className={button}
-              value={output?.text ?? ""}
+              value={result?.text ?? ""}
               copyLabel={m.copy}
               copiedLabel={m.copied}
               failedLabel={m.failed}
@@ -166,13 +166,13 @@ export default function ListCombinationGenerator({
             <Button
               className={button}
               variant="outline"
-              disabled={!output}
+              disabled={!csv}
               onClick={() => {
-                const csv = output!.csv(
-                  lists.map((_, i) => label(m.list, i + 1))
-                )
+                const content = csv!(lists.map((_, i) => label(m.list, i + 1)))
                 downloadBlob(
-                  new Blob(["\uFEFF", csv], { type: "text/csv;charset=utf-8" }),
+                  new Blob(["\uFEFF", content], {
+                    type: "text/csv;charset=utf-8",
+                  }),
                   "combinations.csv"
                 )
               }}
@@ -184,9 +184,9 @@ export default function ListCombinationGenerator({
         </div>
         {result ? (
           <>
-            {!output && (
+            {!result.text && (
               <p role="alert" className="text-sm text-destructive">
-                {label(m.limit, rowLimit)}
+                {csv ? m.copyLimit : label(m.limit, rowLimit)}
               </p>
             )}
             {result.count > previewLimit && (

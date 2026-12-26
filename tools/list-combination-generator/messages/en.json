@@ -12,6 +12,7 @@
   "preview": "Preview",
   "first": "Showing the first {n} rows.",
   "limit": "Reduce the number or length of items to copy or download. The limit is {n} rows or 4 million characters.",
+  "copyLimit": "Shorten the text separator to copy all rows. You can still download the CSV.",
   "copy": "Copy all rows",
   "copied": "Copied",
   "failed": "Copy failed",

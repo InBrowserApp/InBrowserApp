@@ -12,6 +12,7 @@
   "preview": "Förhandsgranskning",
   "first": "Visar de första {n} raderna.",
   "limit": "Använd färre eller kortare poster för att kopiera eller ladda ner. Gränsen är {n} rader eller 4 miljoner tecken.",
+  "copyLimit": "Korta av avgränsaren i text för att kopiera alla rader. Du kan fortfarande ladda ner CSV-filen.",
   "copy": "Kopiera alla rader",
   "copied": "Kopierat",
   "failed": "Kopieringen misslyckades",

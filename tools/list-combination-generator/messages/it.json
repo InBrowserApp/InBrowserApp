@@ -12,6 +12,7 @@
   "preview": "Anteprima",
   "first": "Sono visibili le prime {n} righe.",
   "limit": "Riduci il numero o la lunghezza degli elementi per copiare o scaricare. Il limite è di {n} righe o 4 milioni di caratteri.",
+  "copyLimit": "Accorcia il separatore di testo per copiare tutte le righe. Puoi comunque scaricare il CSV.",
   "copy": "Copia tutte le righe",
   "copied": "Copiato",
   "failed": "Copia non riuscita",

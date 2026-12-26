@@ -12,6 +12,7 @@
   "preview": "Podgląd",
   "first": "Wyświetlono pierwsze {n} wierszy.",
   "limit": "Aby skopiować lub pobrać wyniki, zmniejsz liczbę lub długość elementów. Limit to {n} wierszy lub 4 miliony znaków.",
+  "copyLimit": "Skróć separator tekstu, aby skopiować wszystkie wiersze. Nadal możesz pobrać CSV.",
   "copy": "Kopiuj wszystko",
   "copied": "Skopiowano",
   "failed": "Nie udało się skopiować",

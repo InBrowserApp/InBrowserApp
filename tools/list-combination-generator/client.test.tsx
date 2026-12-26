@@ -21,19 +21,14 @@ function lines(n: number) {
 test("keeps first occurrence and case per column, with the last column changing fastest", () => {
   const result = combine(["  A\r\na\rA", " A\n\n", "蓝\n🟩\n蓝"], " / ")!
   expect(result.count).toBe(4n)
-  expect(result.output!.text()).toBe(
-    "A / A / 蓝\nA / A / 🟩\na / A / 蓝\na / A / 🟩"
-  )
+  expect(result.text!()).toBe("A / A / 蓝\nA / A / 🟩\na / A / 蓝\na / A / 🟩")
   expect(combine(["A", "  \n "], "")).toBeNull()
 })
 
 test("keeps distinct choices even if joined text collides and protects spreadsheet cells", () => {
   const result = combine(["a\nab", "bc\nc"], "")!
   expect(result.preview).toBe("abc\nac\nabbc\nabc")
-  const csv = combine([" =1+1\n+2\n-3\n@x", 'a,"b"'], "")!.output!.csv([
-    "A",
-    "B",
-  ])
+  const csv = combine([" =1+1\n+2\n-3\n@x", 'a,"b"'], "")!.csv!(["A", "B"])
   expect(csv.split("\r\n")).toEqual([
     "A,B",
     ...["=1+1", "+2", "-3", "@x"].map((item) => `'${item},"a,""b"""`),
@@ -44,29 +39,29 @@ test("keeps distinct choices even if joined text collides and protects spreadshe
 test("protects alternate spreadsheet delimiters and hidden formula prefixes only in CSV", () => {
   const value = "test;=1+1\t \u200b＠x"
   const result = combine([value, "\u200b＝1"], "|")!
-  expect(result.output!.csv(["A", "B"])).toBe(
+  expect(result.csv!(["A", "B"])).toBe(
     "A,B\r\ntest;'=1+1\t' \u200b＠x,'\u200b＝1\r\n"
   )
-  expect(result.output!.text()).toBe(value + "|\u200b＝1")
+  expect(result.text!()).toBe(value + "|\u200b＝1")
 })
 
 test("clips only the preview without splitting emoji", () => {
   const value = "x".repeat(255) + "🍊" + "y".repeat(39000)
   const result = combine([value, lines(100)], "")!
   expect(result.preview.split("\n")[0]).toBe("x".repeat(255) + "…0")
-  expect(result.output!.text().endsWith(value + "99")).toBe(true)
+  expect(result.text!().endsWith(value + "99")).toBe(true)
 })
 
 test("bounds preview separately from complete exports, including counts beyond safe integers", () => {
   const ok = combine([lines(250), lines(200)], "-")!
   expect(ok.preview.split("\n")).toHaveLength(100)
-  expect(ok.output!.text().split("\n")).toHaveLength(50000)
+  expect(ok.text!().split("\n")).toHaveLength(50000)
   const huge = combine(Array(6).fill(lines(1001)), "")!
   expect(huge.count).toBe(1001n ** 6n)
-  expect(huge.output).toBeNull()
+  expect(huge.csv).toBeUndefined()
   expect(huge.preview.split("\n")).toHaveLength(100)
   const long = combine(["x".repeat(40000), lines(100)], "")!
-  expect(long.output).toBeNull()
+  expect(long.csv).toBeUndefined()
   expect(long.preview.startsWith("x".repeat(256) + "…")).toBe(true)
 })
 
@@ -130,4 +125,15 @@ test("clears copy feedback when the same number of rows changes", async () => {
   } finally {
     write.mockRestore()
   }
+})
+
+test("keeps CSV available when only the text separator exceeds the copy limit", () => {
+  const lists = [20, 20, 10, 10].map(lines)
+  const headers = ["A", "B", "C", "D"]
+  const wide = combine(lists, "-".repeat(32))!
+  const compact = combine(lists, "")!
+  expect(wide.count).toBe(40000n)
+  expect(wide.text).toBeUndefined()
+  expect(wide.csv!(headers)).toBe(compact.csv!(headers))
+  expect(compact.text!()).toContain("191999")
 })

@@ -12,6 +12,7 @@
   "preview": "Önizleme",
   "first": "İlk {n} satır gösteriliyor.",
   "limit": "Kopyalamak veya indirmek için öğe sayısını azaltın ya da öğeleri kısaltın. Sınır {n} satır veya 4 milyon karakterdir.",
+  "copyLimit": "Tüm satırları kopyalamak için metin ayırıcısını kısaltın. CSV dosyasını indirmeye devam edebilirsiniz.",
   "copy": "Tüm satırları kopyala",
   "copied": "Kopyalandı",
   "failed": "Kopyalanamadı",

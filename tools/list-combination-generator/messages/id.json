@@ -12,6 +12,7 @@
   "preview": "Pratinjau",
   "first": "Menampilkan {n} baris pertama.",
   "limit": "Kurangi jumlah atau panjang item untuk menyalin atau mengunduh. Batasnya {n} baris atau 4 juta karakter.",
+  "copyLimit": "Persingkat pemisah teks sebelum menyalin. Anda masih dapat mengunduh CSV.",
   "copy": "Salin semua baris",
   "copied": "Disalin",
   "failed": "Gagal menyalin",

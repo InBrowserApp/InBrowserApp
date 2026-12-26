@@ -12,6 +12,7 @@
   "preview": "Prévia",
   "first": "Exibindo as primeiras {n} linhas.",
   "limit": "Reduza a quantidade ou o tamanho dos itens para copiar ou baixar. O limite é de {n} linhas ou 4 milhões de caracteres.",
+  "copyLimit": "Encurte o separador de texto para copiar todas as linhas. Você ainda pode baixar o CSV.",
   "copy": "Copiar todas as linhas",
   "copied": "Copiado",
   "failed": "Falha ao copiar",

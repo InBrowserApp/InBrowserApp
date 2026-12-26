@@ -12,6 +12,7 @@
   "preview": "Pratonton",
   "first": "Memaparkan {n} baris pertama.",
   "limit": "Kurangkan bilangan atau panjang item untuk menyalin atau memuat turun. Hadnya ialah {n} baris atau 4 juta aksara.",
+  "copyLimit": "Pendekkan pemisah teks sebelum menyalin. Anda masih boleh memuat turun CSV.",
   "copy": "Salin semua baris",
   "copied": "Disalin",
   "failed": "Gagal menyalin",
