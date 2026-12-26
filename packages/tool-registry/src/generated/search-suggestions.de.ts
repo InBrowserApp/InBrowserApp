@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kreditzins mit Gebühren (APR)",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "Kreditvergleichsrechner",
     slug: "loan-comparison-calculator",
   },

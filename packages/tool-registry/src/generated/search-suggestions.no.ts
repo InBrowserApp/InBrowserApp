@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Beregn lånerente med gebyrer",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "Sammenlign lån",
     slug: "loan-comparison-calculator",
   },

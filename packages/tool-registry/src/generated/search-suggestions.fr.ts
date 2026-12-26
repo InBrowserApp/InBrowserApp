@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calcul de l’APR d’un prêt",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "Comparateur de prêts",
     slug: "loan-comparison-calculator",
   },

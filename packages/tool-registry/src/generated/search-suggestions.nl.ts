@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Leningrente met kosten berekenen",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "Leningen vergelijken",
     slug: "loan-comparison-calculator",
   },

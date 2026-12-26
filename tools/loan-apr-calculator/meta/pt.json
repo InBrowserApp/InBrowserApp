@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de APR com tarifas",
+  "description": "Estime uma taxa anual nominal de empréstimo que inclui tarifas iniciais. Compare a taxa declarada com a taxa anual efetiva, parcela mensal, valor líquido e custo total."
+}

@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة معدل النسبة السنوي للقرض (APR)",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة مقارنة القروض",
     slug: "loan-comparison-calculator",
   },

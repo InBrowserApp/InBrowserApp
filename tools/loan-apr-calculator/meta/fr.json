@@ -1,0 +1,4 @@
+{
+  "name": "Calcul de l’APR d’un prêt",
+  "description": "Estimez le taux annuel d’un prêt avec frais initiaux (APR). Comparez le taux du contrat, le taux annuel effectif, les mensualités et le coût total du crédit."
+}

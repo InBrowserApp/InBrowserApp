@@ -65690,6 +65690,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "loan-apr-calculator",
+    language: "ar",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "de",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "en",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "es",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "fr",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "he",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "hi",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "id",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "it",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "ja",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "ko",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "ms",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "nl",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "no",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "pl",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "pt",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "ru",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "sv",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "th",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "tr",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "vi",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "loan-apr-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "loan-comparison-calculator",
     language: "ar",
   },

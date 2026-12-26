@@ -92873,6 +92873,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "loan-apr-calculator",
+    category: "finance",
+    icon: "badge-percent",
+    tags: [
+      "loan APR calculator",
+      "annual percentage rate",
+      "loan fees",
+      "origination fee",
+      "cost of borrowing",
+      "effective annual rate",
+      "fixed rate loan",
+      "personal loan",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معدل النسبة السنوي للقرض (APR)",
+        description:
+          "قدّر المعدل السنوي مع الرسوم المقدمة والمعدل السنوي الفعلي وتكلفة القرض.",
+      },
+      de: {
+        name: "Kreditzins mit Gebühren (APR)",
+        description:
+          "Berechne den annualisierten Kreditzins (APR) mit einmaligen Gebühren. Vergleiche Sollzins, effektiven Jahreszins, Monatsrate, Auszahlungsbetrag und Kreditkosten.",
+      },
+      en: {
+        name: "Loan APR Calculator",
+        description:
+          "Estimate loan APR including upfront fees. Compare the stated interest rate with the effective annual rate, monthly payment, net proceeds and total borrowing cost.",
+      },
+      es: {
+        name: "Calculadora de APR con comisiones",
+        description:
+          "Estima una tasa anual nominal de préstamo que incluye comisiones iniciales. Compara el tipo indicado con la tasa anual efectiva, la cuota mensual, el importe neto y el coste total.",
+      },
+      fr: {
+        name: "Calcul de l’APR d’un prêt",
+        description:
+          "Estimez le taux annuel d’un prêt avec frais initiaux (APR). Comparez le taux du contrat, le taux annuel effectif, les mensualités et le coût total du crédit.",
+      },
+      he: {
+        name: "מחשבון APR להלוואה",
+        description:
+          "הערכת שיעור APR כולל עמלות מראש והשוואתו לריבית השנתית האפקטיבית, לתשלום ולעלות ההלוואה.",
+      },
+      hi: {
+        name: "ऋण APR कैलकुलेटर",
+        description:
+          "अग्रिम शुल्क सहित ऋण APR का अनुमान लगाएं और प्रभावी वार्षिक दर, मासिक भुगतान तथा कुल लागत से तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator APR Pinjaman",
+        description:
+          "Perkirakan APR dengan biaya awal dan bandingkan dengan suku bunga efektif tahunan, cicilan bulanan, dana diterima, serta total biaya.",
+      },
+      it: {
+        name: "Calcolo del tasso annuo con spese (APR)",
+        description:
+          "Stima un tasso annuo nominale del prestito che include i costi iniziali. Confronta il tasso dichiarato con tasso annuo effettivo, rata mensile, somma netta e costo totale.",
+      },
+      ja: {
+        name: "ローンAPR計算機",
+        description:
+          "初期手数料を含む推定APRと複利実効年率、毎月返済額、受取額、総費用を計算します。",
+      },
+      ko: {
+        name: "대출 APR 계산기",
+        description:
+          "선취 수수료를 포함한 추정 APR과 복리 유효 연이율, 월 상환액, 실수령액 및 총비용을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator APR Pinjaman",
+        description:
+          "Anggarkan APR termasuk fi pendahuluan serta bandingkan kadar tahunan efektif, bayaran bulanan, hasil bersih dan jumlah kos pinjaman.",
+      },
+      nl: {
+        name: "Leningrente met kosten berekenen",
+        description:
+          "Schat een nominale jaarrente voor een lening inclusief kosten vooraf. Vergelijk de opgegeven rente met effectieve jaarrente, maandbetaling, netto ontvangst en totale kosten.",
+      },
+      no: {
+        name: "Beregn lånerente med gebyrer",
+        description:
+          "Anslå lånets nominelle årsrente inkludert gebyrer ved start. Sammenlign oppgitt rente med effektiv årsrente, månedsbetaling, netto utbetaling og totalkostnad.",
+      },
+      pl: {
+        name: "Kalkulator APR kredytu",
+        description:
+          "Oszacuj APR z opłatami początkowymi, efektywną stopę roczną i koszt kredytu.",
+      },
+      pt: {
+        name: "Calculadora de APR com tarifas",
+        description:
+          "Estime uma taxa anual nominal de empréstimo que inclui tarifas iniciais. Compare a taxa declarada com a taxa anual efetiva, parcela mensal, valor líquido e custo total.",
+      },
+      ru: {
+        name: "Калькулятор APR кредита",
+        description:
+          "Оцените APR с учётом первоначальных комиссий, эффективную годовую ставку и стоимость кредита.",
+      },
+      sv: {
+        name: "Beräkna låneränta med avgifter",
+        description:
+          "Uppskatta lånets nominella årsränta inklusive startavgifter. Jämför den angivna räntan med effektiv årsränta, månadsbetalning, nettobelopp och total kostnad.",
+      },
+      th: {
+        name: "เครื่องคำนวณ APR สินเชื่อ",
+        description:
+          "ประมาณ APR รวมค่าธรรมเนียมล่วงหน้า เปรียบเทียบอัตราต่อปีแบบทบต้น ค่างวด ยอดรับสุทธิ และต้นทุนรวม",
+      },
+      tr: {
+        name: "Kredi APR Hesaplayıcı",
+        description:
+          "Peşin masraflar dahil kredi APR değerini tahmin edin; efektif yıllık oranı, aylık ödemeyi ve toplam maliyeti karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính APR khoản vay",
+        description:
+          "Ước tính APR gồm phí trả trước và so sánh với lãi suất hiệu dụng năm, tiền trả hằng tháng, tiền thực nhận và tổng chi phí.",
+      },
+      "zh-CN": {
+        name: "贷款 APR 计算器",
+        description:
+          "将前期费用计入借款成本，估算贷款年化利率（APR）。查看实际到账金额、每月还款额、利息与费用合计，以及按月复利计算的实际年利率。",
+      },
+      "zh-TW": {
+        name: "貸款 APR 計算機",
+        description:
+          "估算含前期費用的 APR、按月複利的有效年利率、每月還款額、實收金額和總借款成本。",
+      },
+    },
+  },
+  {
     slug: "loan-comparison-calculator",
     category: "finance",
     icon: "scale",

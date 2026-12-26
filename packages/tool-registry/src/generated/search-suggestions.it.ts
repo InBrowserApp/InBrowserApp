@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calcolo del tasso annuo con spese (APR)",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "Comparatore di prestiti",
     slug: "loan-comparison-calculator",
   },

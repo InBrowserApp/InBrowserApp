@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון APR להלוואה",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון השוואת הלוואות",
     slug: "loan-comparison-calculator",
   },

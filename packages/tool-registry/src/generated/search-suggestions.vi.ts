@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Công cụ tính APR khoản vay",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "Máy tính so sánh khoản vay",
     slug: "loan-comparison-calculator",
   },

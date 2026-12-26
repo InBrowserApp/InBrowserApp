@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Beräkna låneränta med avgifter",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "Jämför lån",
     slug: "loan-comparison-calculator",
   },

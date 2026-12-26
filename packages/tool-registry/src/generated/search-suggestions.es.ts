@@ -3574,6 +3574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de APR con comisiones",
+    slug: "loan-apr-calculator",
+  },
+  {
+    category: "finance",
     name: "Comparador de préstamos",
     slug: "loan-comparison-calculator",
   },
