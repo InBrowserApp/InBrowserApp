@@ -3280,6 +3280,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "age-difference-calculator",
+    category: "time",
+    icon: "users-round",
+    tags: [
+      "age difference calculator",
+      "age gap",
+      "birthday comparison",
+      "who is older",
+      "years months days",
+      "date of birth",
+      "siblings",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة فرق العمر",
+        description:
+          "قارن تاريخي ميلاد لمعرفة الأكبر وفرق العمر بالسنوات والأشهر والأيام وإجمالي الأيام والعمرين اليوم.",
+      },
+      de: {
+        name: "Altersunterschied berechnen",
+        description:
+          "Vergleiche zwei Geburtsdaten und erfahre, wer älter ist, wie groß der Altersunterschied in Jahren, Monaten und Tagen sowie insgesamt in Tagen ist und wie alt beide heute sind. Die Geburtsdaten bleiben im Browser.",
+      },
+      en: {
+        name: "Age Difference Calculator",
+        description:
+          "Compare two dates of birth to see who is older, the age gap in years, months and days, total days apart and both ages today. Birthdays stay in your browser.",
+      },
+      es: {
+        name: "Calculadora de diferencia de edad",
+        description:
+          "Compara dos fechas de nacimiento para ver quién es mayor, la diferencia en años, meses y días, los días totales y las edades de hoy.",
+      },
+      fr: {
+        name: "Calculatrice de différence d’âge",
+        description:
+          "Comparez deux dates de naissance : personne la plus âgée, écart en années, mois et jours, nombre total de jours et âges actuels.",
+      },
+      he: {
+        name: "מחשבון הפרש גילאים",
+        description:
+          "השוו שני תאריכי לידה כדי למצוא מי מבוגר יותר, את ההפרש בשנים, חודשים וימים ואת הגילים היום.",
+      },
+      hi: {
+        name: "उम्र का अंतर कैलकुलेटर",
+        description:
+          "दो जन्मतिथियों से बड़ा व्यक्ति, वर्षों, महीनों और दिनों में उम्र का अंतर, कुल दिन और आज की उम्र जानें।",
+      },
+      id: {
+        name: "Kalkulator Selisih Usia",
+        description:
+          "Bandingkan dua tanggal lahir untuk mengetahui siapa lebih tua, selisih usia dalam tahun, bulan dan hari, total hari serta usia hari ini.",
+      },
+      it: {
+        name: "Calcolatrice differenza di età",
+        description:
+          "Confronta due date di nascita per vedere chi è più grande, la differenza in anni, mesi e giorni, i giorni totali e le età attuali.",
+      },
+      ja: {
+        name: "年齢差計算機",
+        description:
+          "2人の生年月日から年上の人、年・月・日での年齢差、総日数、今日の年齢を表示します。生年月日はブラウザー内に留まります。",
+      },
+      ko: {
+        name: "나이 차이 계산기",
+        description:
+          "두 생년월일을 비교해 누가 더 나이가 많은지, 몇 년 몇 개월 며칠 차이인지와 총 일수, 오늘의 나이를 확인합니다. 생일은 브라우저에 남습니다.",
+      },
+      ms: {
+        name: "Kalkulator Beza Umur",
+        description:
+          "Bandingkan dua tarikh lahir untuk mengetahui siapa lebih tua, beza umur dalam tahun, bulan dan hari, jumlah hari serta umur hari ini.",
+      },
+      nl: {
+        name: "Leeftijdsverschil berekenen",
+        description:
+          "Vergelijk twee geboortedatums en zie wie ouder is, het leeftijdsverschil in jaren, maanden en dagen, het totale aantal dagen en beide leeftijden vandaag. Geboortedatums blijven in je browser.",
+      },
+      no: {
+        name: "Beregn aldersforskjell",
+        description:
+          "Sammenlign to fødselsdatoer og se hvem som er eldst, aldersforskjellen i år, måneder og dager, totalt antall dager og begges alder i dag. Fødselsdatoene blir i nettleseren.",
+      },
+      pl: {
+        name: "Kalkulator różnicy wieku",
+        description:
+          "Porównaj dwie daty urodzenia, aby sprawdzić, kto jest starszy, jaka jest różnica wieku w latach, miesiącach i dniach oraz łącznie w dniach, a także ile lat mają obie osoby. Daty pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Calculadora de diferença de idade",
+        description:
+          "Compare duas datas de nascimento para ver quem é mais velho, a diferença em anos, meses e dias, o total de dias e as idades atuais.",
+      },
+      ru: {
+        name: "Калькулятор разницы в возрасте",
+        description:
+          "Сравните две даты рождения, чтобы узнать, кто старше, разницу в годах, месяцах и днях, общее число дней между датами и возраст обоих людей сегодня. Даты остаются в браузере.",
+      },
+      sv: {
+        name: "Beräkna åldersskillnad",
+        description:
+          "Jämför två födelsedatum och se vem som är äldst, åldersskillnaden i år, månader och dagar, totalt antal dagar och bådas ålder i dag. Födelsedatumen stannar i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องคำนวณผลต่างอายุ",
+        description:
+          "เปรียบเทียบวันเกิดสองวันเพื่อดูว่าใครอายุมากกว่า ผลต่างเป็นปี เดือน วัน จำนวนวันรวม และอายุทั้งสองคนวันนี้ วันเกิดอยู่ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Yaş Farkı Hesaplayıcı",
+        description:
+          "Kimin büyük olduğunu, yıl, ay ve gün cinsinden yaş farkını, toplam gün farkını ve bugünkü yaşları görmek için iki doğum tarihini karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính chênh lệch tuổi",
+        description:
+          "So sánh hai ngày sinh để biết ai lớn tuổi hơn, chênh lệch theo năm, tháng, ngày và tổng số ngày, cùng tuổi của hai người hôm nay. Ngày sinh được giữ trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "年龄差计算器",
+        description:
+          "输入两人的出生日期，查看谁更年长、相差几年几个月零几天，以及两人的当前年龄和相差的总天数。计算在浏览器内完成，无需上传生日。",
+      },
+      "zh-TW": {
+        name: "年齡差計算機",
+        description:
+          "輸入兩人的出生日期，查看誰較年長、相差幾年幾個月又幾天，以及兩人目前的年齡和相差的總天數。計算在瀏覽器內完成，無須上傳生日。",
+      },
+    },
+  },
+  {
     slug: "age-file-encryption",
     category: "crypto",
     icon: "lock",

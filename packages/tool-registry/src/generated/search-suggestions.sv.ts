@@ -128,6 +128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aes-encryptor",
   },
   {
+    category: "time",
+    name: "Beräkna åldersskillnad",
+    slug: "age-difference-calculator",
+  },
+  {
     category: "crypto",
     name: "Kryptera och dekryptera age-filer",
     slug: "age-file-encryption",

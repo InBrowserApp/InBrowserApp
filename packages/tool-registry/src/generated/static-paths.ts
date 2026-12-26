@@ -2302,6 +2302,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "age-difference-calculator",
+    language: "ar",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "de",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "en",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "es",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "fr",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "he",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "hi",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "id",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "it",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "ja",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "ko",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "ms",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "nl",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "no",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "pl",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "pt",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "ru",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "sv",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "th",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "tr",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "vi",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "age-difference-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "age-file-encryption",
     language: "ar",
   },

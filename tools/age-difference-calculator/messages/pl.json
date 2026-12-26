@@ -1,0 +1,20 @@
+{
+  "first": "Pierwsza data urodzenia",
+  "second": "Druga data urodzenia",
+  "gap": "Różnica wieku",
+  "firstOlder": "Pierwsza osoba jest starsza",
+  "secondOlder": "Druga osoba jest starsza",
+  "same": "Ta sama data urodzenia",
+  "total": "Łączna liczba dni różnicy",
+  "ages": "Wiek na dziś",
+  "one": "Pierwsza osoba",
+  "two": "Druga osoba",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "empty": "Wpisz obie daty urodzenia w dowolnej kolejności.",
+  "future": "Wybierz datę urodzenia nie późniejszą niż dzisiaj.",
+  "invalid": "Wpisz prawidłową datę urodzenia.",
+  "copy": "Kopiuj różnicę wieku",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

@@ -128,6 +128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aes-encryptor",
   },
   {
+    category: "time",
+    name: "Kalkulator Beza Umur",
+    slug: "age-difference-calculator",
+  },
+  {
     category: "crypto",
     name: "Penyulitan dan Penyahsulitan Fail age",
     slug: "age-file-encryption",

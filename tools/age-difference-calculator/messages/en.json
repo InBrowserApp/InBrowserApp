@@ -1,0 +1,20 @@
+{
+  "first": "First date of birth",
+  "second": "Second date of birth",
+  "gap": "Age difference",
+  "firstOlder": "The first person is older",
+  "secondOlder": "The second person is older",
+  "same": "Same date of birth",
+  "total": "Total days apart",
+  "ages": "Ages today",
+  "one": "First person",
+  "two": "Second person",
+  "example": "Load example",
+  "clear": "Clear",
+  "empty": "Enter both dates of birth in either order.",
+  "future": "Choose a date of birth on or before today.",
+  "invalid": "Enter a valid date of birth.",
+  "copy": "Copy age gap",
+  "copied": "Copied",
+  "failed": "Could not copy"
+}

@@ -1,0 +1,20 @@
+{
+  "first": "Primeira data de nascimento",
+  "second": "Segunda data de nascimento",
+  "gap": "Diferença de idade",
+  "firstOlder": "A primeira pessoa é mais velha",
+  "secondOlder": "A segunda pessoa é mais velha",
+  "same": "Mesma data de nascimento",
+  "total": "Total de dias de diferença",
+  "ages": "Idades hoje",
+  "one": "Primeira pessoa",
+  "two": "Segunda pessoa",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "empty": "Insira as duas datas de nascimento em qualquer ordem.",
+  "future": "Escolha uma data de nascimento até hoje.",
+  "invalid": "Insira uma data de nascimento válida.",
+  "copy": "Copiar diferença de idade",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

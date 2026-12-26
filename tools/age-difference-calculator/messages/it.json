@@ -1,0 +1,20 @@
+{
+  "first": "Prima data di nascita",
+  "second": "Seconda data di nascita",
+  "gap": "Differenza di età",
+  "firstOlder": "La prima persona è più grande",
+  "secondOlder": "La seconda persona è più grande",
+  "same": "Stessa data di nascita",
+  "total": "Giorni totali di differenza",
+  "ages": "Età oggi",
+  "one": "Prima persona",
+  "two": "Seconda persona",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "empty": "Inserisci entrambe le date di nascita in qualsiasi ordine.",
+  "future": "Scegli una data di nascita non successiva a oggi.",
+  "invalid": "Inserisci una data di nascita valida.",
+  "copy": "Copia differenza di età",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}
