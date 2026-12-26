@@ -23,7 +23,8 @@ function numberType(token: string): Numeric {
   // serde_json reads negative zero as a float, even when written without a decimal.
   if (token === "-0" || /[.eE]/.test(token)) {
     const value = Number(token)
-    return Number.isFinite(value) &&
+    // serde_json can overflow at the boundary even when JS rounds down to MAX_VALUE.
+    return Math.abs(value) < Number.MAX_VALUE &&
       (value !== 0 || !/[1-9]/.test(token.split(/[eE]/)[0]!))
       ? "f64"
       : "unknown"
@@ -38,7 +39,13 @@ function numberType(token: string): Numeric {
 }
 
 export function readSample(text: string) {
-  return read(text, numberType)
+  let needsPrecision = false
+  const sample = read(text, (token) => {
+    const type = numberType(token)
+    if (type === "unknown") needsPrecision = true
+    return type
+  })
+  return "error" in sample ? sample : { ...sample, needsPrecision }
 }
 
 const keywords = new Set(
@@ -127,6 +134,10 @@ export function generate(
     const root = infer([sample.data], name, true)
     if (root !== name)
       definitions.unshift("pub type " + name + " = " + root + ";")
+    if (sample.needsPrecision)
+      definitions.unshift(
+        "// cargo add serde_json --features arbitrary_precision"
+      )
     const code = definitions.join("\n\n") + "\n"
     if (code.length > 200000) return { error: "limit" }
     return { code, unknown }

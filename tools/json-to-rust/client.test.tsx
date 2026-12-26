@@ -70,6 +70,23 @@ it("uses exact integer ranges and falls back when types or precision conflict", 
   expect(code).toContain("pub n: Option<serde_json::Value>")
   expect(output("{}").code).toContain("pub type Response = serde_json::Value;")
 })
+it("shows how to preserve extreme numbers even inside heterogeneous arrays", () => {
+  for (const sample of [
+    "[1.7976931348623158e308]",
+    "[1e999]",
+    "[1e-999]",
+    '[true,{"id":18446744073709551616}]',
+  ]) {
+    const { code, unknown } = output(sample)
+    expect(unknown).toBe(true)
+    expect(code).toContain(
+      "// cargo add serde_json --features arbitrary_precision"
+    )
+    expect(code).toContain("Vec<serde_json::Value>")
+  }
+  expect(output("[1e200]").code).toBe("pub type Response = Vec<f64>;\n")
+})
+
 it("rejects unsupported roots, duplicate keys, reserved names and models over limits", () => {
   expect(generate(readSample("42"), "Data")).toEqual({ error: "root" })
   expect(generate(readSample('{"a":1,"a":2}'), "Data")).toEqual({
