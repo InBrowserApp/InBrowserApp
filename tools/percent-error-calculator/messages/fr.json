@@ -1,0 +1,17 @@
+{
+  "reference": "Valeur de référence",
+  "measured": "Valeurs mesurées",
+  "hint": "Saisissez une valeur par ligne, dans la même unité que la valeur de référence.",
+  "example": "Charger l’exemple",
+  "clear": "Effacer",
+  "absolute": "Erreur absolue",
+  "relative": "Erreur relative",
+  "percent": "Pourcentage d’erreur",
+  "invalid": "Saisissez un nombre comme valeur de référence.",
+  "line": "Vérifiez la ligne {line}. Saisissez un seul nombre sans unité.",
+  "zero": "Si la valeur de référence est nulle, seule l’erreur absolue est définie.",
+  "limit": "Saisissez au maximum 1 000 mesures.",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "copyFailed": "Copie impossible"
+}

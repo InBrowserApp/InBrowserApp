@@ -1,0 +1,17 @@
+{
+  "reference": "Valor de referencia",
+  "measured": "Valores medidos",
+  "hint": "Introduce un valor por línea en la misma unidad que el valor de referencia.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "absolute": "Error absoluto",
+  "relative": "Error relativo",
+  "percent": "Error porcentual",
+  "invalid": "Introduce un número como valor de referencia.",
+  "line": "Revisa la línea {line}. Escribe un solo número sin unidades.",
+  "zero": "Si el valor de referencia es cero, solo se puede calcular el error absoluto.",
+  "limit": "Introduce hasta 1000 mediciones.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar"
+}

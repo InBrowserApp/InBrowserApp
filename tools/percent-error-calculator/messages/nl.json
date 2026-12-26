@@ -1,0 +1,17 @@
+{
+  "reference": "Referentiewaarde",
+  "measured": "Meetwaarden",
+  "hint": "Vul één meetwaarde per regel in. Gebruik dezelfde eenheid als voor de referentiewaarde.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "absolute": "Absolute afwijking",
+  "relative": "Relatieve afwijking",
+  "percent": "Procentuele afwijking",
+  "invalid": "Vul een getal in als referentiewaarde.",
+  "line": "Controleer regel {line}. Vul één getal zonder eenheid in.",
+  "zero": "Bij een referentiewaarde van nul kun je alleen de absolute afwijking berekenen.",
+  "limit": "Voer maximaal 1.000 meetwaarden in.",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}

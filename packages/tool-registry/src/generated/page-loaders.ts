@@ -1023,6 +1023,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pdf-to-tiff-converter": () => import("@tool/pdf-to-tiff-converter/page"),
   "pdf-viewer": () => import("@tool/pdf-viewer/page"),
   "pdf-watermark": () => import("@tool/pdf-watermark/page"),
+  "percent-error-calculator": () =>
+    import("@tool/percent-error-calculator/page"),
   "percentage-calculator": () => import("@tool/percentage-calculator/page"),
   "percentage-change-calculator": () =>
     import("@tool/percentage-change-calculator/page"),

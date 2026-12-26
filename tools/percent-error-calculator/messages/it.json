@@ -1,0 +1,17 @@
+{
+  "reference": "Valore di riferimento",
+  "measured": "Valori misurati",
+  "hint": "Inserisci un valore per riga nella stessa unità di misura del valore di riferimento.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "absolute": "Errore assoluto",
+  "relative": "Errore relativo",
+  "percent": "Errore percentuale",
+  "invalid": "Inserisci un numero come valore di riferimento.",
+  "line": "Controlla la riga {line}. Inserisci un solo numero senza unità di misura.",
+  "zero": "Se il valore di riferimento è zero, è definito solo l’errore assoluto.",
+  "limit": "Inserisci al massimo 1.000 misure.",
+  "copy": "Copia risultato",
+  "copied": "Copiato",
+  "copyFailed": "Impossibile copiare"
+}

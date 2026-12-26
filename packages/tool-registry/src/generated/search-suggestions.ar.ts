@@ -4133,6 +4133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "science",
+    name: "حاسبة الخطأ المئوي",
+    slug: "percent-error-calculator",
+  },
+  {
     category: "math",
     name: "حاسبة النسبة المئوية",
     slug: "percentage-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di errore percentuale",
+  "description": "Confronta una misura o una colonna di misure con un valore di riferimento. Calcola l’errore assoluto, relativo e percentuale per ogni misura e copia i risultati."
+}

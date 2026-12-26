@@ -1,0 +1,17 @@
+{
+  "reference": "Nilai acuan",
+  "measured": "Hasil pengukuran",
+  "hint": "Masukkan satu nilai per baris dengan satuan yang sama dengan nilai acuan.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "absolute": "Galat mutlak",
+  "relative": "Galat relatif",
+  "percent": "Persentase galat",
+  "invalid": "Masukkan angka sebagai nilai acuan.",
+  "line": "Periksa baris {line}. Masukkan satu angka tanpa satuan.",
+  "zero": "Jika nilai acuan nol, hanya galat mutlak yang dapat dihitung.",
+  "limit": "Masukkan maksimal 1.000 hasil pengukuran.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}

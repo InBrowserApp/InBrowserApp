@@ -4133,6 +4133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "science",
+    name: "Kalkulator Peratus Ralat",
+    slug: "percent-error-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Peratus",
     slug: "percentage-calculator",

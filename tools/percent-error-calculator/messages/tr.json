@@ -1,0 +1,17 @@
+{
+  "reference": "Referans değer",
+  "measured": "Ölçüm değerleri",
+  "hint": "Her satıra referans değerle aynı birimde tek bir değer girin.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "absolute": "Mutlak hata",
+  "relative": "Bağıl hata",
+  "percent": "Yüzde hata",
+  "invalid": "Referans değer olarak bir sayı girin.",
+  "line": "{line}. satırı kontrol edin. Birim belirtmeden tek bir sayı girin.",
+  "zero": "Referans değer sıfırsa yalnızca mutlak hata tanımlıdır.",
+  "limit": "En fazla 1.000 ölçüm girebilirsiniz.",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı"
+}

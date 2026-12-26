@@ -4133,6 +4133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "science",
+    name: "백분율 오차 계산기",
+    slug: "percent-error-calculator",
+  },
+  {
     category: "math",
     name: "퍼센트 계산기",
     slug: "percentage-calculator",

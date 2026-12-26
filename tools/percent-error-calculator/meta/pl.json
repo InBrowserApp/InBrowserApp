@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator błędu procentowego",
+  "description": "Porównaj jeden pomiar lub całą kolumnę wyników z wartością odniesienia. Oblicz błąd bezwzględny, względny i procentowy dla każdego pomiaru i skopiuj wyniki."
+}

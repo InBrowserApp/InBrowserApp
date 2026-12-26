@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Persentase Galat",
+  "description": "Bandingkan satu hasil pengukuran atau satu kolom data dengan nilai acuan. Hitung galat mutlak, galat relatif, dan persentase galat tiap pengukuran, lalu salin hasilnya."
+}

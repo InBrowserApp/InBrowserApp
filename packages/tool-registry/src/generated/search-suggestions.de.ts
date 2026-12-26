@@ -4133,6 +4133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "science",
+    name: "Prozentualen Fehler berechnen",
+    slug: "percent-error-calculator",
+  },
+  {
     category: "math",
     name: "Prozentrechner",
     slug: "percentage-calculator",

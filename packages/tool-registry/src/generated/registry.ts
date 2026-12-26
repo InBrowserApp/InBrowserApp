@@ -110251,6 +110251,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["pdf-page-organizer", "pdf-merger", "pdf-splitter"],
   },
   {
+    slug: "percent-error-calculator",
+    category: "science",
+    secondaryCategories: ["math"],
+    icon: "percent",
+    tags: [
+      "percent error",
+      "percentage error",
+      "relative error",
+      "absolute error",
+      "experimental value",
+      "accepted value",
+      "measurement",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الخطأ المئوي",
+        description:
+          "قارن قياسًا واحدًا أو عمودًا من القراءات بقيمة مرجعية. احسب الخطأ المطلق والنسبي والمئوي لكل قياس وانسخ النتائج.",
+      },
+      de: {
+        name: "Prozentualen Fehler berechnen",
+        description:
+          "Vergleiche einen Messwert oder eine ganze Messreihe mit einem Referenzwert. Berechne den absoluten, relativen und prozentualen Fehler je Messung und kopiere die Ergebnisse.",
+      },
+      en: {
+        name: "Percent Error Calculator",
+        description:
+          "Compare one measurement or a column of readings with a reference value. Calculate absolute, relative and percent error for each trial and copy the results.",
+      },
+      es: {
+        name: "Calculadora de error porcentual",
+        description:
+          "Compara una medición o una columna de datos con un valor de referencia. Calcula el error absoluto, relativo y porcentual de cada medición y copia los resultados.",
+      },
+      fr: {
+        name: "Calculateur de pourcentage d’erreur",
+        description:
+          "Comparez une mesure ou une colonne de mesures à une valeur de référence. Calculez l’erreur absolue, relative et en pourcentage pour chaque mesure et copiez les résultats.",
+      },
+      he: {
+        name: "מחשבון שגיאה באחוזים",
+        description:
+          "השוו מדידה אחת או עמודה שלמה של מדידות לערך ייחוס. חשבו את השגיאה המוחלטת, השגיאה היחסית והשגיאה באחוזים לכל מדידה והעתיקו את התוצאות.",
+      },
+      hi: {
+        name: "प्रतिशत त्रुटि कैलकुलेटर",
+        description:
+          "एक माप दर्ज करें या कई मापों का कॉलम पेस्ट करें। संदर्भ मान से तुलना करके हर माप की निरपेक्ष, सापेक्ष और प्रतिशत त्रुटि निकालें और नतीजे कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Persentase Galat",
+        description:
+          "Bandingkan satu hasil pengukuran atau satu kolom data dengan nilai acuan. Hitung galat mutlak, galat relatif, dan persentase galat tiap pengukuran, lalu salin hasilnya.",
+      },
+      it: {
+        name: "Calcolatore di errore percentuale",
+        description:
+          "Confronta una misura o una colonna di misure con un valore di riferimento. Calcola l’errore assoluto, relativo e percentuale per ogni misura e copia i risultati.",
+      },
+      ja: {
+        name: "誤差率計算ツール",
+        description:
+          "測定値を1つ入力するか、表から1列分を貼り付けて基準値と比較します。測定ごとの絶対誤差、相対誤差、誤差率を計算し、結果をコピーできます。",
+      },
+      ko: {
+        name: "백분율 오차 계산기",
+        description:
+          "측정값 하나를 입력하거나 한 열을 붙여 넣어 기준값과 비교하세요. 각 측정값의 절대 오차, 상대 오차, 백분율 오차를 계산하고 결과를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Peratus Ralat",
+        description:
+          "Bandingkan satu bacaan atau satu lajur bacaan dengan nilai rujukan. Kira ralat mutlak, ralat relatif dan peratus ralat bagi setiap bacaan, kemudian salin hasilnya.",
+      },
+      nl: {
+        name: "Procentuele afwijking berekenen",
+        description:
+          "Vergelijk één meetwaarde of een hele kolom met een referentiewaarde. Bereken de absolute, relatieve en procentuele afwijking per meting en kopieer de resultaten.",
+      },
+      no: {
+        name: "Beregn prosentvis feil",
+        description:
+          "Finn absolutt, relativ og prosentvis feil for én måling eller en hel kolonne med måleverdier. Bruk én felles referanseverdi og kopier resultatene.",
+      },
+      pl: {
+        name: "Kalkulator błędu procentowego",
+        description:
+          "Porównaj jeden pomiar lub całą kolumnę wyników z wartością odniesienia. Oblicz błąd bezwzględny, względny i procentowy dla każdego pomiaru i skopiuj wyniki.",
+      },
+      pt: {
+        name: "Calculadora de erro percentual",
+        description:
+          "Compare uma medição ou uma coluna de valores com uma referência. Calcule o erro absoluto, relativo e percentual de cada medição e copie os resultados.",
+      },
+      ru: {
+        name: "Калькулятор погрешности в процентах",
+        description:
+          "Сравните одно измерение или столбец показаний с опорным значением. Найдите абсолютную погрешность и относительную в долях и процентах. Скопируйте результаты.",
+      },
+      sv: {
+        name: "Räkna ut procentuellt fel",
+        description:
+          "Jämför en eller flera mätningar med ett referensvärde. Beräkna absolut, relativt och procentuellt fel för varje rad och kopiera resultaten.",
+      },
+      th: {
+        name: "เครื่องคำนวณเปอร์เซ็นต์ความคลาดเคลื่อน",
+        description:
+          "เปรียบเทียบค่าที่วัดได้หนึ่งค่าหรือทั้งคอลัมน์กับค่าอ้างอิง คำนวณความคลาดเคลื่อนสัมบูรณ์ สัมพัทธ์ และร้อยละของการวัดแต่ละครั้ง แล้วคัดลอกผลลัพธ์ได้",
+      },
+      tr: {
+        name: "Yüzde Hata Hesaplama",
+        description:
+          "Bir veya birden çok ölçümü referans değerle karşılaştırın. Her ölçüm için mutlak hatayı, bağıl hatayı ve yüzde hatayı hesaplayıp sonuçları kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính sai số phần trăm",
+        description:
+          "So sánh một giá trị đo hoặc cả cột số liệu với giá trị tham chiếu. Tính sai số tuyệt đối, sai số tương đối và sai số phần trăm cho từng lần đo rồi sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "百分比误差计算器",
+        description:
+          "输入一个测量值或粘贴一列实验数据，与参考值逐一比较。计算每次测量的绝对误差、相对误差和百分比误差，并复制结果。",
+      },
+      "zh-TW": {
+        name: "百分比誤差計算機",
+        description:
+          "輸入單筆測量值或貼上一整欄實驗數據，逐筆與參考值比較。計算每次測量的絕對誤差、相對誤差和百分比誤差，並複製結果。",
+      },
+    },
+    relatedTools: [
+      "significant-figures-calculator",
+      "standard-deviation-percentile-calculator",
+      "percentage-change-calculator",
+      "percentage-calculator",
+    ],
+  },
+  {
     slug: "percentage-calculator",
     category: "math",
     secondaryCategories: ["finance"],
@@ -272506,6 +272644,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["pdf-page-editing"],
     relatedTools: ["pdf-page-organizer", "pdf-merger", "pdf-splitter"],
+  },
+  "percent-error-calculator": {
+    slug: "percent-error-calculator",
+    category: "science",
+    secondaryCategories: ["math"],
+    icon: "percent",
+    tags: [
+      "percent error",
+      "percentage error",
+      "relative error",
+      "absolute error",
+      "experimental value",
+      "accepted value",
+      "measurement",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الخطأ المئوي",
+        description:
+          "قارن قياسًا واحدًا أو عمودًا من القراءات بقيمة مرجعية. احسب الخطأ المطلق والنسبي والمئوي لكل قياس وانسخ النتائج.",
+      },
+      de: {
+        name: "Prozentualen Fehler berechnen",
+        description:
+          "Vergleiche einen Messwert oder eine ganze Messreihe mit einem Referenzwert. Berechne den absoluten, relativen und prozentualen Fehler je Messung und kopiere die Ergebnisse.",
+      },
+      en: {
+        name: "Percent Error Calculator",
+        description:
+          "Compare one measurement or a column of readings with a reference value. Calculate absolute, relative and percent error for each trial and copy the results.",
+      },
+      es: {
+        name: "Calculadora de error porcentual",
+        description:
+          "Compara una medición o una columna de datos con un valor de referencia. Calcula el error absoluto, relativo y porcentual de cada medición y copia los resultados.",
+      },
+      fr: {
+        name: "Calculateur de pourcentage d’erreur",
+        description:
+          "Comparez une mesure ou une colonne de mesures à une valeur de référence. Calculez l’erreur absolue, relative et en pourcentage pour chaque mesure et copiez les résultats.",
+      },
+      he: {
+        name: "מחשבון שגיאה באחוזים",
+        description:
+          "השוו מדידה אחת או עמודה שלמה של מדידות לערך ייחוס. חשבו את השגיאה המוחלטת, השגיאה היחסית והשגיאה באחוזים לכל מדידה והעתיקו את התוצאות.",
+      },
+      hi: {
+        name: "प्रतिशत त्रुटि कैलकुलेटर",
+        description:
+          "एक माप दर्ज करें या कई मापों का कॉलम पेस्ट करें। संदर्भ मान से तुलना करके हर माप की निरपेक्ष, सापेक्ष और प्रतिशत त्रुटि निकालें और नतीजे कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Persentase Galat",
+        description:
+          "Bandingkan satu hasil pengukuran atau satu kolom data dengan nilai acuan. Hitung galat mutlak, galat relatif, dan persentase galat tiap pengukuran, lalu salin hasilnya.",
+      },
+      it: {
+        name: "Calcolatore di errore percentuale",
+        description:
+          "Confronta una misura o una colonna di misure con un valore di riferimento. Calcola l’errore assoluto, relativo e percentuale per ogni misura e copia i risultati.",
+      },
+      ja: {
+        name: "誤差率計算ツール",
+        description:
+          "測定値を1つ入力するか、表から1列分を貼り付けて基準値と比較します。測定ごとの絶対誤差、相対誤差、誤差率を計算し、結果をコピーできます。",
+      },
+      ko: {
+        name: "백분율 오차 계산기",
+        description:
+          "측정값 하나를 입력하거나 한 열을 붙여 넣어 기준값과 비교하세요. 각 측정값의 절대 오차, 상대 오차, 백분율 오차를 계산하고 결과를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Peratus Ralat",
+        description:
+          "Bandingkan satu bacaan atau satu lajur bacaan dengan nilai rujukan. Kira ralat mutlak, ralat relatif dan peratus ralat bagi setiap bacaan, kemudian salin hasilnya.",
+      },
+      nl: {
+        name: "Procentuele afwijking berekenen",
+        description:
+          "Vergelijk één meetwaarde of een hele kolom met een referentiewaarde. Bereken de absolute, relatieve en procentuele afwijking per meting en kopieer de resultaten.",
+      },
+      no: {
+        name: "Beregn prosentvis feil",
+        description:
+          "Finn absolutt, relativ og prosentvis feil for én måling eller en hel kolonne med måleverdier. Bruk én felles referanseverdi og kopier resultatene.",
+      },
+      pl: {
+        name: "Kalkulator błędu procentowego",
+        description:
+          "Porównaj jeden pomiar lub całą kolumnę wyników z wartością odniesienia. Oblicz błąd bezwzględny, względny i procentowy dla każdego pomiaru i skopiuj wyniki.",
+      },
+      pt: {
+        name: "Calculadora de erro percentual",
+        description:
+          "Compare uma medição ou uma coluna de valores com uma referência. Calcule o erro absoluto, relativo e percentual de cada medição e copie os resultados.",
+      },
+      ru: {
+        name: "Калькулятор погрешности в процентах",
+        description:
+          "Сравните одно измерение или столбец показаний с опорным значением. Найдите абсолютную погрешность и относительную в долях и процентах. Скопируйте результаты.",
+      },
+      sv: {
+        name: "Räkna ut procentuellt fel",
+        description:
+          "Jämför en eller flera mätningar med ett referensvärde. Beräkna absolut, relativt och procentuellt fel för varje rad och kopiera resultaten.",
+      },
+      th: {
+        name: "เครื่องคำนวณเปอร์เซ็นต์ความคลาดเคลื่อน",
+        description:
+          "เปรียบเทียบค่าที่วัดได้หนึ่งค่าหรือทั้งคอลัมน์กับค่าอ้างอิง คำนวณความคลาดเคลื่อนสัมบูรณ์ สัมพัทธ์ และร้อยละของการวัดแต่ละครั้ง แล้วคัดลอกผลลัพธ์ได้",
+      },
+      tr: {
+        name: "Yüzde Hata Hesaplama",
+        description:
+          "Bir veya birden çok ölçümü referans değerle karşılaştırın. Her ölçüm için mutlak hatayı, bağıl hatayı ve yüzde hatayı hesaplayıp sonuçları kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính sai số phần trăm",
+        description:
+          "So sánh một giá trị đo hoặc cả cột số liệu với giá trị tham chiếu. Tính sai số tuyệt đối, sai số tương đối và sai số phần trăm cho từng lần đo rồi sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "百分比误差计算器",
+        description:
+          "输入一个测量值或粘贴一列实验数据，与参考值逐一比较。计算每次测量的绝对误差、相对误差和百分比误差，并复制结果。",
+      },
+      "zh-TW": {
+        name: "百分比誤差計算機",
+        description:
+          "輸入單筆測量值或貼上一整欄實驗數據，逐筆與參考值比較。計算每次測量的絕對誤差、相對誤差和百分比誤差，並複製結果。",
+      },
+    },
+    relatedTools: [
+      "significant-figures-calculator",
+      "standard-deviation-percentile-calculator",
+      "percentage-change-calculator",
+      "percentage-calculator",
+    ],
   },
   "percentage-calculator": {
     slug: "percentage-calculator",
