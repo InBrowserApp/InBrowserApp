@@ -1418,6 +1418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cut-list-optimizer",
   },
   {
+    category: "math",
+    name: "自行車功率區間計算機",
+    slug: "cycling-power-zone-calculator",
+  },
+  {
     category: "web",
     name: "Data URI 轉檔案轉換器",
     slug: "data-uri-to-file-converter",

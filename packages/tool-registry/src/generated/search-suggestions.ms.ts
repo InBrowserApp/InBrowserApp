@@ -1418,6 +1418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cut-list-optimizer",
   },
   {
+    category: "math",
+    name: "Kalkulator Zon Kuasa Berbasikal",
+    slug: "cycling-power-zone-calculator",
+  },
+  {
     category: "web",
     name: "Penukar Data URI ke fail",
     slug: "data-uri-to-file-converter",

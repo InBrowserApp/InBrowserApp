@@ -1418,6 +1418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cut-list-optimizer",
   },
   {
+    category: "math",
+    name: "Calcolatore delle zone di potenza per ciclismo",
+    slug: "cycling-power-zone-calculator",
+  },
+  {
     category: "web",
     name: "Convertitore da Data URI a file",
     slug: "data-uri-to-file-converter",

@@ -1418,6 +1418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cut-list-optimizer",
   },
   {
+    category: "math",
+    name: "Kalkulator Zona Daya Bersepeda",
+    slug: "cycling-power-zone-calculator",
+  },
+  {
     category: "web",
     name: "Konverter Data URI ke file",
     slug: "data-uri-to-file-converter",

@@ -1418,6 +1418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cut-list-optimizer",
   },
   {
+    category: "math",
+    name: "Công cụ tính vùng công suất đạp xe",
+    slug: "cycling-power-zone-calculator",
+  },
+  {
     category: "web",
     name: "Trình chuyển Data URI sang tệp",
     slug: "data-uri-to-file-converter",

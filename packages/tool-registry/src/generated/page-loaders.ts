@@ -369,6 +369,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "customer-churn-rate-calculator": () =>
     import("@tool/customer-churn-rate-calculator/page"),
   "cut-list-optimizer": () => import("@tool/cut-list-optimizer/page"),
+  "cycling-power-zone-calculator": () =>
+    import("@tool/cycling-power-zone-calculator/page"),
   "data-uri-to-file-converter": () =>
     import("@tool/data-uri-to-file-converter/page"),
   "date-age-calculator": () => import("@tool/date-age-calculator/page"),
