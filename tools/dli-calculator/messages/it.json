@@ -23,5 +23,6 @@
   "nonnegative": "Inserisci zero o un valore positivo.",
   "range": "Inserisci una durata superiore a 0 e non oltre 24 ore.",
   "number": "Inserisci un numero senza separatori delle migliaia, ad esempio 1000.",
-  "tooLong": "Usa al massimo 24 caratteri."
+  "tooLong": "Usa al massimo 24 caratteri.",
+  "matched": "Con le impostazioni attuali raggiungi esattamente il DLI desiderato."
 }

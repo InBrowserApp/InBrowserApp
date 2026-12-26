@@ -95,9 +95,9 @@ export default function DliCalculator({
   const plan = result?.plan
   if (result?.sun.gt(0))
     breakdown.push([m.lamp, value(result.lamp)], [m.sun, value(result.sun)])
-  if (plan?.status === "either")
+  if (plan?.minutes !== undefined)
     settings.push([m.duration, duration(plan.minutes, lang)])
-  if (plan && plan.status !== "enough")
+  if (plan?.intensity !== undefined)
     settings.push([m.intensity, value(plan.intensity, units.ppfd)])
   const line = ([label, v]: [string, string]) =>
     label +
@@ -106,6 +106,8 @@ export default function DliCalculator({
   const copy = result
     ? [
         line([m.total, value(result.total)]),
+        line([m.ppfd, input.ppfd.trim() + " " + units.ppfd]),
+        line([m.hours, input.hours.trim() + " " + units.hours]),
         ...breakdown.map(line),
         ...(plan && result.target
           ? [

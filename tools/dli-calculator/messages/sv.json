@@ -23,5 +23,6 @@
   "nonnegative": "Ange noll eller ett positivt värde.",
   "range": "Ange mer än 0 och högst 24 timmar.",
   "number": "Ange ett tal utan tusentalsavgränsare, till exempel 1000.",
-  "tooLong": "Använd högst 24 tecken."
+  "tooLong": "Använd högst 24 tecken.",
+  "matched": "Med de nuvarande inställningarna når du exakt ditt DLI-mål."
 }

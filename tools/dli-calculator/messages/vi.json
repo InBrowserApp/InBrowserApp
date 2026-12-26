@@ -23,5 +23,6 @@
   "nonnegative": "Nhập 0 hoặc một số dương.",
   "range": "Nhập thời gian lớn hơn 0 và không quá 24 giờ.",
   "number": "Nhập số không có dấu phân cách hàng nghìn, ví dụ 1000.",
-  "tooLong": "Nhập tối đa 24 ký tự."
+  "tooLong": "Nhập tối đa 24 ký tự.",
+  "matched": "Với cài đặt hiện tại, DLI đã bằng đúng mức mục tiêu."
 }

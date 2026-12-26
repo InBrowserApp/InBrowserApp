@@ -23,5 +23,6 @@
   "nonnegative": "Wpisz zero lub wartość dodatnią.",
   "range": "Czas musi być większy od 0 i nie może przekraczać 24 godzin.",
   "number": "Wpisz liczbę bez separatorów tysięcy, np. 1000.",
-  "tooLong": "Użyj maksymalnie 24 znaków."
+  "tooLong": "Użyj maksymalnie 24 znaków.",
+  "matched": "Przy obecnych ustawieniach DLI jest dokładnie równe wartości docelowej."
 }

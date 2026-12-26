@@ -23,5 +23,6 @@
   "nonnegative": "Sıfır veya pozitif bir değer girin.",
   "range": "Süre 0 saatten uzun ve en fazla 24 saat olmalıdır.",
   "number": "Sayıyı binlik ayırıcı kullanmadan girin. Örneğin 1000 yazın.",
-  "tooLong": "En fazla 24 karakter kullanın."
+  "tooLong": "En fazla 24 karakter kullanın.",
+  "matched": "Mevcut ayarlarla hedef DLI değerine tam olarak ulaşıyorsunuz."
 }

@@ -23,5 +23,6 @@
   "nonnegative": "Saisissez zéro ou une valeur positive.",
   "range": "Saisissez une durée supérieure à 0 et inférieure ou égale à 24 heures.",
   "number": "Saisissez un nombre sans séparateur de milliers, par exemple 1000.",
-  "tooLong": "Utilisez au maximum 24 caractères."
+  "tooLong": "Utilisez au maximum 24 caractères.",
+  "matched": "Vos réglages actuels donnent exactement le DLI souhaité."
 }

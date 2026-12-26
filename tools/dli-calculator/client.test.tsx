@@ -78,3 +78,24 @@ test("copies the plan, removes stale settings after an error, clears and resets"
   click(m.example)
   expect(screen.getByText("14.4")).toBeDefined()
 })
+
+test("exact targets need no adjustment, with or without sunlight", async () => {
+  expect(run({ target: "14.4" }).result?.plan).toEqual({ status: "matched" })
+  expect(run({ sun: "3.6" }).result?.plan).toEqual({ status: "matched" })
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Calculator lang="en" messages={m} />)
+  fireEvent.change(screen.getByLabelText(m.target + " (" + m.optional + ")"), {
+    target: { value: "14.4" },
+  })
+  expect(screen.getByText(m.matched)).toBeDefined()
+  expect(screen.queryByText(m.duration)).toBeNull()
+  expect(screen.queryByText(m.intensity)).toBeNull()
+  fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  await screen.findByText(m.copied)
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining(
+      "Grow light PPFD: 250 µmol·m⁻²·s⁻¹\nLight hours per day: 16 h"
+    )
+  )
+})

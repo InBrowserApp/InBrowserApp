@@ -23,5 +23,6 @@
   "nonnegative": "Vul nul of een positieve waarde in.",
   "range": "Vul meer dan 0 en maximaal 24 uur in.",
   "number": "Vul een getal zonder scheidingstekens voor duizendtallen in, bijvoorbeeld 1000.",
-  "tooLong": "Gebruik maximaal 24 tekens."
+  "tooLong": "Gebruik maximaal 24 tekens.",
+  "matched": "Met de huidige instellingen bereik je precies de gewenste DLI."
 }

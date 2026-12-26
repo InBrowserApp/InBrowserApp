@@ -43,6 +43,7 @@ export function calculate(input: typeof example, lang: string) {
   function plan(duration: Decimal) {
     if (!needed) return undefined
     if (needed.lte(0)) return { status: "enough" as const }
+    if (needed.eq(lamp)) return { status: "matched" as const }
     const intensity = needed
       .div(duration.times(0.0036))
       .toDecimalPlaces(2, D.ROUND_CEIL)

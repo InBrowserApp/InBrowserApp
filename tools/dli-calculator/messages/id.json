@@ -23,5 +23,6 @@
   "nonnegative": "Masukkan nol atau nilai positif.",
   "range": "Masukkan durasi lebih dari 0 hingga 24 jam.",
   "number": "Masukkan angka tanpa pemisah ribuan, misalnya 1000.",
-  "tooLong": "Gunakan maksimal 24 karakter."
+  "tooLong": "Gunakan maksimal 24 karakter.",
+  "matched": "Pengaturan saat ini sudah menghasilkan DLI sesuai target."
 }

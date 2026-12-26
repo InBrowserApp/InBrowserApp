@@ -23,5 +23,6 @@
   "nonnegative": "Digite zero ou um valor positivo.",
   "range": "Digite uma duração maior que 0 e de no máximo 24 horas.",
   "number": "Digite um número sem separador de milhar, como 1000.",
-  "tooLong": "Use no máximo 24 caracteres."
+  "tooLong": "Use no máximo 24 caracteres.",
+  "matched": "Com as configurações atuais, você já atinge exatamente o DLI desejado."
 }

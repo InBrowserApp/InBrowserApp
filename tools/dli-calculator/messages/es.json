@@ -23,5 +23,6 @@
   "nonnegative": "Introduce cero o un valor positivo.",
   "range": "Introduce más de 0 horas y un máximo de 24.",
   "number": "Introduce un número sin separadores de miles, por ejemplo 1000.",
-  "tooLong": "Usa un máximo de 24 caracteres."
+  "tooLong": "Usa un máximo de 24 caracteres.",
+  "matched": "Con los ajustes actuales ya alcanzas exactamente el DLI objetivo."
 }
