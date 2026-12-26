@@ -75,23 +75,29 @@ export async function inspect(file: File): Promise<Reply> {
     if (!resources) continue
     // A Form XObject can be shared or cyclic. Count each resource once per page.
     const pending = new Set([resources])
+    function addForm(object: unknown) {
+      if (
+        object instanceof PDFStream &&
+        object.dict.lookup(key("Subtype")) === key("Form")
+      ) {
+        const nested = object.dict.lookupMaybe(key("Resources"), PDFDict)
+        if (nested) pending.add(nested)
+      }
+    }
     for (const dict of pending) {
       for (const kind of ["Font", "ExtGState", "XObject"]) {
         const entries = dict.lookupMaybe(key(kind), PDFDict)
         for (const [alias, ref] of entries?.entries() ?? []) {
           if (--remaining < 0) return "limit"
           if (kind === "XObject") {
-            const object = doc.context.lookup(ref)
-            if (
-              object instanceof PDFStream &&
-              object.dict.lookup(key("Subtype")) === key("Form")
-            ) {
-              const nested = object.dict.lookupMaybe(key("Resources"), PDFDict)
-              if (nested) pending.add(nested)
-            }
+            addForm(doc.context.lookup(ref))
             continue
           }
           const resource = doc.context.lookup(ref, PDFDict)
+          if (kind === "ExtGState") {
+            const mask = resource.lookup(key("SMask"))
+            if (mask instanceof PDFDict) addForm(mask.lookup(key("G")))
+          }
           // Graphics states can select a font with a [font, size] pair.
           const font =
             kind === "Font"

@@ -104305,12 +104305,12 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       de: {
         name: "PDF-Schriftarten prüfen",
         description:
-          "Finde nicht eingebettete Schriften und die zugehörigen PDF-Seiten. Prüfe Schriftteilmengen und ToUnicode-Tabellen und kopiere den Bericht direkt im Browser.",
+          "Prüfe, welche Schriftarten in einem PDF eingebettet sind. Finde nicht eingebettete Schriften nach Seite. Prüfe, ob ein Präfix für eine Schriftteilmenge oder eine ToUnicode-Tabelle vorhanden ist.",
       },
       en: {
         name: "PDF Font Checker",
         description:
-          "Check which fonts are embedded in a PDF. Find unembedded fonts by page, identify subsets and check for ToUnicode maps, and copy a font report in your browser.",
+          "Check which fonts are embedded in a PDF. Locate missing font programs by page, check subset prefixes and ToUnicode maps, and copy the report.",
       },
       es: {
         name: "Comprobar fuentes de PDF",

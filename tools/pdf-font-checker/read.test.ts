@@ -184,3 +184,32 @@ test("reads graphic state fonts, UTF-8 names and escaped legacy bytes", async ()
     expect.objectContaining({ name: "Caf#E9", pages: [2] }),
   ])
 })
+
+test("tracks fonts in shared soft mask groups and ignores a disabled mask", async () => {
+  const doc = await PDFDocument.create()
+  const c = doc.context
+  const font = c.register(c.obj({ Subtype: "Type1", BaseFont: "Courier" }))
+  const group = c.register(
+    c.stream("BT /F 12 Tf (Mask) Tj ET", {
+      Subtype: "Form",
+      Group: { S: "Transparency" },
+      Resources: { Font: { F: font } },
+    })
+  )
+  const mask = c.register(c.obj({ S: "Luminosity", G: group }))
+  doc.addPage().node.set(
+    PDFName.of("Resources"),
+    c.obj({
+      ExtGState: { A: { SMask: mask }, B: { SMask: mask } },
+    })
+  )
+  doc.addPage().node.set(
+    PDFName.of("Resources"),
+    c.obj({
+      ExtGState: { Reset: { SMask: "None" } },
+    })
+  )
+  expect(await inspect(await file(doc))).toEqual([
+    expect.objectContaining({ name: "Courier", pages: [1] }),
+  ])
+})
