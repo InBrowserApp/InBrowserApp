@@ -1,0 +1,19 @@
+{
+  "source": "Ren tekst",
+  "open": "Åpne TXT",
+  "paste": "Lim inn tekst her eller åpne en UTF-8-kodet TXT-fil.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "sample": "Møtenotater\n\n#1  Gå gjennom utkastet\n#2  Bekreft datoen\n\nNeste møte:\tmandag kl. 10.00",
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "mono": "Bruk en skrifttype med fast bredde",
+  "hint": "Hver linje blir et Word-avsnitt. Tomme linjer og tabulatorer beholdes.",
+  "download": "Last ned DOCX",
+  "working": "Oppretter dokument…",
+  "ready": "Word-dokumentet er klart.",
+  "readError": "Åpne en UTF-8-kodet tekstfil som ikke er tom og ikke inneholder binærdata eller kontrolltegn som ikke støttes.",
+  "limit": "Bruk opptil 2 MiB tekst, 20 000 linjer og 50 000 tabulatorer. Del opp større filer først.",
+  "failed": "Kunne ikke opprette dokumentet. Prøv igjen med mindre tekst.",
+  "invalidText": "Fjern kontrolltegn som ikke støttes fra den innlimte teksten, eller lim inn ren tekst uten slike tegn."
+}

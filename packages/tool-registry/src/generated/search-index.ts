@@ -155815,6 +155815,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "txt-to-docx-converter",
+    category: "document",
+    icon: "file-pen-line",
+    tags: [
+      "TXT to DOCX",
+      "text to Word",
+      "plain text",
+      "Microsoft Word",
+      "editable document",
+      "UTF-8",
+    ],
+    locales: {
+      ar: {
+        name: "محول TXT إلى Word",
+        description:
+          "حوّل ملف TXT أو نصًا ملصقًا إلى مستند Word قابل للتحرير (.docx). احتفظ بفواصل الأسطر والمسافات وعلامات الجدولة. يبقى النص في متصفحك.",
+      },
+      de: {
+        name: "TXT-in-Word-Konverter",
+        description:
+          "TXT-Datei oder eingefügten Text in ein bearbeitbares Word-Dokument (.docx) umwandeln. Zeilenumbrüche, Leerzeichen und Tabulatoren bleiben erhalten. Ihr Text bleibt in Ihrem Browser.",
+      },
+      en: {
+        name: "TXT to Word Converter",
+        description:
+          "Convert a TXT file or pasted text to an editable Word document (.docx). Keep line breaks, spaces and tabs. Your text stays in your browser.",
+      },
+      es: {
+        name: "Conversor de TXT a Word",
+        description:
+          "Convierte un archivo TXT o texto pegado en un documento de Word editable (.docx). Conserva los saltos de línea, espacios y tabulaciones. El texto permanece en tu navegador.",
+      },
+      fr: {
+        name: "Convertisseur TXT en Word",
+        description:
+          "Convertissez un fichier TXT ou du texte collé en document Word modifiable (.docx). Les sauts de ligne, espaces et tabulations sont conservés. Votre texte reste dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר TXT ל־Word",
+        description:
+          "המרת קובץ TXT או טקסט שהודבק למסמך Word ‏(.docx) שניתן לעריכה. מעברי שורה, רווחים וטאבים נשמרים. הטקסט נשאר בדפדפן שלך.",
+      },
+      hi: {
+        name: "TXT से Word कन्वर्टर",
+        description:
+          "TXT फ़ाइल या पेस्ट किए गए टेक्स्ट को संपादन योग्य Word दस्तावेज़ (.docx) में बदलें। लाइन ब्रेक, स्पेस और टैब बनाए रखें। आपका टेक्स्ट आपके ब्राउज़र में रहता है।",
+      },
+      id: {
+        name: "Konverter TXT ke Word",
+        description:
+          "Ubah file TXT atau teks yang ditempel menjadi dokumen Word (.docx) yang dapat diedit. Pertahankan jeda baris, spasi, dan tab. Teks tetap berada di browser Anda.",
+      },
+      it: {
+        name: "Convertitore da TXT a Word",
+        description:
+          "Converti un file TXT o testo incollato in un documento Word modificabile (.docx). Conserva interruzioni di riga, spazi e tabulazioni. Il testo rimane nel browser.",
+      },
+      ja: {
+        name: "TXT Word 変換",
+        description:
+          "TXTファイルや貼り付けたテキストを編集可能なWord文書（.docx）に変換します。改行、スペース、タブを保持し、テキストはブラウザー内で処理します。",
+      },
+      ko: {
+        name: "TXT Word 변환기",
+        description:
+          "TXT 파일이나 붙여 넣은 텍스트를 편집 가능한 Word 문서(.docx)로 변환합니다. 줄바꿈, 공백, 탭이 유지되며 텍스트는 브라우저에 남습니다.",
+      },
+      ms: {
+        name: "Penukar TXT kepada Word",
+        description:
+          "Tukar fail TXT atau teks yang ditampal kepada dokumen Word (.docx) yang boleh diedit. Pemisah baris, ruang dan tab dikekalkan. Teks kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "TXT naar Word-converter",
+        description:
+          "Converteer een TXT-bestand of geplakte tekst naar een bewerkbaar Word-document (.docx). Behoud regeleinden, spaties en tabs. Je tekst blijft in je browser.",
+      },
+      no: {
+        name: "TXT til Word-konverterer",
+        description:
+          "Konverter en TXT-fil eller innlimt tekst til et redigerbart Word-dokument (.docx). Behold linjeskift, mellomrom og tabulatorer. Teksten blir i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter TXT do Word",
+        description:
+          "Konwertuj plik TXT lub wklejony tekst na edytowalny dokument Word (.docx). Zachowaj podziały wierszy, spacje i tabulatory. Tekst pozostaje w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de TXT para Word",
+        description:
+          "Converta um arquivo TXT ou texto colado em um documento Word editável (.docx). Preserve quebras de linha, espaços e tabulações. Seu texto permanece no navegador.",
+      },
+      ru: {
+        name: "Конвертер TXT в Word",
+        description:
+          "Преобразуйте файл TXT или вставленный текст в редактируемый документ Word (.docx). Переносы строк, пробелы и табуляция сохраняются. Текст остаётся в браузере.",
+      },
+      sv: {
+        name: "TXT till Word-konverterare",
+        description:
+          "Konvertera en TXT-fil eller inklistrad text till ett redigerbart Word-dokument (.docx). Behåll radbrytningar, blanksteg och tabbar. Texten stannar i webbläsaren.",
+      },
+      th: {
+        name: "แปลง TXT เป็น Word",
+        description:
+          "แปลงไฟล์ TXT หรือข้อความที่วางเป็นเอกสาร Word (.docx) ที่แก้ไขได้ โดยคงการขึ้นบรรทัดใหม่ ช่องว่าง และแท็บไว้ ข้อความจะอยู่ในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "TXT Word Dönüştürücü",
+        description:
+          "TXT dosyasını veya yapıştırılmış metni düzenlenebilir bir Word belgesine (.docx) dönüştürün. Satır sonlarını, boşlukları ve sekmeleri koruyun. Metniniz tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Chuyển TXT sang Word",
+        description:
+          "Chuyển tệp TXT hoặc văn bản đã dán thành tài liệu Word (.docx) có thể chỉnh sửa. Giữ nguyên dấu xuống dòng, khoảng trắng và tab. Văn bản được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "TXT 转 Word 转换器",
+        description:
+          "将 TXT 文件或粘贴的文本转换为可编辑的 Word 文档（.docx），保留换行、空格和制表符。文本始终留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "TXT 轉 Word 轉換器",
+        description:
+          "將 TXT 檔案或貼上的文字轉換為可編輯的 Word 文件（.docx），保留換行、空格和定位字元。文字只會留在瀏覽器中。",
+      },
+    },
+  },
+  {
     slug: "txt-to-epub-converter",
     category: "ebook",
     secondaryCategories: ["document"],

@@ -1,0 +1,19 @@
+{
+  "source": "Klartext",
+  "open": "TXT öffnen",
+  "paste": "Text hier einfügen oder eine UTF-8-TXT-Datei öffnen.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "sample": "Besprechungsnotizen\n\n#1  Entwurf prüfen\n#2  Termin bestätigen\n\nNächstes Treffen:\tMontag um 10:00 Uhr",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "mono": "Schrift mit fester Zeichenbreite verwenden",
+  "hint": "Jede Zeile wird zu einem Word-Absatz. Leerzeilen und Tabulatoren bleiben erhalten.",
+  "download": "DOCX herunterladen",
+  "working": "Dokument wird erstellt…",
+  "ready": "Ihr Word-Dokument ist fertig.",
+  "readError": "Öffnen Sie eine nicht leere UTF-8-Textdatei ohne Binärdaten oder nicht unterstützte Steuerzeichen.",
+  "limit": "Verwenden Sie höchstens 2 MiB Text, 20.000 Zeilen und 50.000 Tabulatoren. Teilen Sie größere Dateien zuerst auf.",
+  "failed": "Das Dokument konnte nicht erstellt werden. Versuchen Sie es mit weniger Text erneut.",
+  "invalidText": "Entfernen Sie nicht unterstützte Steuerzeichen aus dem eingefügten Text oder fügen Sie bereinigten Klartext ein."
+}

@@ -1,0 +1,19 @@
+{
+  "source": "Texto sin formato",
+  "open": "Abrir TXT",
+  "paste": "Pega texto aquí o abre un archivo TXT en UTF-8.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "sample": "Notas de la reunión\n\n#1  Revisar el borrador\n#2  Confirmar la fecha\n\nPróxima reunión:\tlunes a las 10:00",
+  "paper": "Tamaño de papel",
+  "letter": "US Letter",
+  "mono": "Usar una fuente monoespaciada",
+  "hint": "Cada línea se convierte en un párrafo de Word. Se conservan las líneas en blanco y las tabulaciones.",
+  "download": "Descargar DOCX",
+  "working": "Creando documento…",
+  "ready": "Tu documento de Word está listo.",
+  "readError": "Abre un archivo de texto UTF-8 no vacío, sin datos binarios ni caracteres de control no admitidos.",
+  "limit": "Usa como máximo 2 MiB de texto, 20.000 líneas y 50.000 tabulaciones. Divide primero los archivos más grandes.",
+  "failed": "No se pudo crear el documento. Vuelve a intentarlo con menos texto.",
+  "invalidText": "Elimina los caracteres de control no admitidos del texto pegado o pega texto sin formato limpio."
+}

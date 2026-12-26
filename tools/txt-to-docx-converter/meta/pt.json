@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de TXT para Word",
+  "description": "Converta um arquivo TXT ou texto colado em um documento Word editável (.docx). Preserve quebras de linha, espaços e tabulações. Seu texto permanece no navegador."
+}

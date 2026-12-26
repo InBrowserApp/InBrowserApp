@@ -1,0 +1,19 @@
+{
+  "source": "Văn bản thuần",
+  "open": "Mở TXT",
+  "paste": "Dán văn bản vào đây hoặc mở tệp TXT UTF-8.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "sample": "Ghi chú cuộc họp\n\n#1  Xem bản nháp\n#2  Xác nhận ngày\n\nCuộc họp tiếp theo:\tThứ Hai lúc 10:00",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "mono": "Dùng phông chữ đơn cách",
+  "hint": "Mỗi dòng trở thành một đoạn Word. Dòng trống và tab được giữ lại.",
+  "download": "Tải DOCX",
+  "working": "Đang tạo tài liệu…",
+  "ready": "Tài liệu Word đã sẵn sàng.",
+  "readError": "Hãy mở tệp văn bản UTF-8 không rỗng, không chứa dữ liệu nhị phân hoặc ký tự điều khiển không được hỗ trợ.",
+  "limit": "Dùng tối đa 2 MiB văn bản, 20.000 dòng và 50.000 tab. Hãy chia nhỏ tệp lớn hơn trước.",
+  "failed": "Không thể tạo tài liệu. Hãy giảm lượng văn bản và thử lại.",
+  "invalidText": "Xóa các ký tự điều khiển không được hỗ trợ khỏi văn bản đã dán, hoặc dán văn bản thuần không chứa các ký tự đó."
+}

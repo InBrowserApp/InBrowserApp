@@ -1,0 +1,19 @@
+{
+  "source": "Testo semplice",
+  "open": "Apri TXT",
+  "paste": "Incolla qui il testo o apri un file TXT UTF-8.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "sample": "Note della riunione\n\n#1  Rivedere la bozza\n#2  Confermare la data\n\nProssima riunione:\tlunedì alle 10:00",
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "mono": "Usa un carattere a larghezza fissa",
+  "hint": "Ogni riga diventa un paragrafo Word. Le righe vuote e le tabulazioni vengono conservate.",
+  "download": "Scarica DOCX",
+  "working": "Creazione del documento…",
+  "ready": "Il documento Word è pronto.",
+  "readError": "Apri un file di testo UTF-8 non vuoto, senza dati binari né caratteri di controllo non supportati.",
+  "limit": "Usa al massimo 2 MiB di testo, 20.000 righe e 50.000 tabulazioni. Prima dividi i file più grandi.",
+  "failed": "Impossibile creare il documento. Riprova con meno testo.",
+  "invalidText": "Rimuovi i caratteri di controllo non supportati dal testo incollato oppure incolla testo semplice senza questi caratteri."
+}

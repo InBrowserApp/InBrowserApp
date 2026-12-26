@@ -1,0 +1,19 @@
+{
+  "source": "Texte brut",
+  "open": "Ouvrir un TXT",
+  "paste": "Collez du texte ici ou ouvrez un fichier TXT en UTF-8.",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "sample": "Notes de réunion\n\n#1  Relire le brouillon\n#2  Confirmer la date\n\nProchaine réunion :\tlundi à 10 h",
+  "paper": "Format du papier",
+  "letter": "US Letter",
+  "mono": "Utiliser une police à chasse fixe",
+  "hint": "Chaque ligne devient un paragraphe Word. Les lignes vides et les tabulations sont conservées.",
+  "download": "Télécharger le DOCX",
+  "working": "Création du document…",
+  "ready": "Votre document Word est prêt.",
+  "readError": "Ouvrez un fichier texte UTF-8 non vide, sans données binaires ni caractères de contrôle non pris en charge.",
+  "limit": "Utilisez au maximum 2 MiB de texte, 20 000 lignes et 50 000 tabulations. Divisez d’abord les fichiers plus volumineux.",
+  "failed": "Impossible de créer le document. Réessayez avec moins de texte.",
+  "invalidText": "Supprimez les caractères de contrôle non pris en charge du texte collé ou collez du texte brut sans ces caractères."
+}
