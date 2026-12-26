@@ -1,0 +1,4 @@
+{
+  "name": "Extracteur de liens hypertextes Word",
+  "description": "Extrayez les liens hypertextes DOCX avec leur texte affiché et leur emplacement. Recherchez, copiez les destinations ou téléchargez un CSV dans le navigateur."
+}

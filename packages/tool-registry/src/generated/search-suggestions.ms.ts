@@ -6793,6 +6793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-document-cleaner",
   },
   {
+    category: "document",
+    name: "Pengekstrak Hiperpautan Word",
+    slug: "word-hyperlink-extractor",
+  },
+  {
     category: "games",
     name: "Pembuat Teka-teki Susun Huruf",
     slug: "word-scramble-maker",

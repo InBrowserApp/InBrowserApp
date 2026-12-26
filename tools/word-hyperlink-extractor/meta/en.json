@@ -1,0 +1,4 @@
+{
+  "name": "Word Hyperlink Extractor",
+  "description": "Extract hyperlinks from DOCX files with their display text and source locations. Search, copy destinations or download a CSV in your browser."
+}

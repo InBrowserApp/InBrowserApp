@@ -6793,6 +6793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-document-cleaner",
   },
   {
+    category: "document",
+    name: "Công cụ trích xuất siêu liên kết Word",
+    slug: "word-hyperlink-extractor",
+  },
+  {
     category: "games",
     name: "Tạo bài tập xáo chữ",
     slug: "word-scramble-maker",

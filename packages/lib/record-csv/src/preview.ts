@@ -29,3 +29,10 @@ export function csvPreview(rows: string[][]) {
     protected: escaped,
   }
 }
+
+// A spreadsheet using a different delimiter can split inside quoted CSV fields.
+export const guardCsvDelimiters = (value: string) =>
+  value.replace(
+    /([;\t\r\n])(?=[\p{Default_Ignorable_Code_Point}\p{Zs}]*[=+@\-＝＋＠－])/gu,
+    "$1'"
+  )

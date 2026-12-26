@@ -124938,6 +124938,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "word-hyperlink-extractor",
+    language: "ar",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "de",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "en",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "es",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "fr",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "he",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "hi",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "id",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "it",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "ja",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "ko",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "ms",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "nl",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "no",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "pl",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "pt",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "ru",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "sv",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "th",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "tr",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "vi",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "word-hyperlink-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "word-scramble-maker",
     language: "ar",
   },

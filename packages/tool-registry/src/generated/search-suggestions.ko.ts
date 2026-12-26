@@ -6793,6 +6793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-document-cleaner",
   },
   {
+    category: "document",
+    name: "Word 하이퍼링크 추출기",
+    slug: "word-hyperlink-extractor",
+  },
+  {
     category: "games",
     name: "낱말 섞기 학습지 만들기",
     slug: "word-scramble-maker",

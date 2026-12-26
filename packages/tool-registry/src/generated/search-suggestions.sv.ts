@@ -6793,6 +6793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-document-cleaner",
   },
   {
+    category: "document",
+    name: "Extrahera hyperlänkar från Word",
+    slug: "word-hyperlink-extractor",
+  },
+  {
     category: "games",
     name: "Skapa bokstavsblandning",
     slug: "word-scramble-maker",

@@ -1365,6 +1365,7 @@
     "@tool/word-cloud-generator": "workspace:*",
     "@tool/word-comment-extractor": "workspace:*",
     "@tool/word-document-cleaner": "workspace:*",
+    "@tool/word-hyperlink-extractor": "workspace:*",
     "@tool/word-scramble-maker": "workspace:*",
     "@tool/word-search-maker": "workspace:*",
     "@tool/word-template-filler": "workspace:*",

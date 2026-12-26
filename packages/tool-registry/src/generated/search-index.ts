@@ -176843,6 +176843,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "word-hyperlink-extractor",
+    category: "document",
+    icon: "link-2",
+    tags: [
+      "extract hyperlinks from Word",
+      "DOCX links",
+      "extract URLs",
+      "link text",
+      "bookmarks",
+      "CSV",
+    ],
+    locales: {
+      ar: {
+        name: "مستخرج ارتباطات Word التشعبية",
+        description:
+          "استخرج الارتباطات من ملفات DOCX مع نص العرض ومواقعها. ابحث وانسخ الوجهات أو نزّل CSV في المتصفح.",
+      },
+      de: {
+        name: "Word-Hyperlinks extrahieren",
+        description:
+          "Extrahiere Hyperlinks aus DOCX-Dateien mit Anzeigetext und Fundstelle. Suche, kopiere Ziele oder lade eine CSV im Browser herunter.",
+      },
+      en: {
+        name: "Word Hyperlink Extractor",
+        description:
+          "Extract hyperlinks from DOCX files with their display text and source locations. Search, copy destinations or download a CSV in your browser.",
+      },
+      es: {
+        name: "Extractor de hipervínculos de Word",
+        description:
+          "Extrae hipervínculos de archivos DOCX con su texto visible y ubicación. Busca, copia destinos o descarga un CSV en el navegador.",
+      },
+      fr: {
+        name: "Extracteur de liens hypertextes Word",
+        description:
+          "Extrayez les liens hypertextes DOCX avec leur texte affiché et leur emplacement. Recherchez, copiez les destinations ou téléchargez un CSV dans le navigateur.",
+      },
+      he: {
+        name: "חילוץ היפר־קישורים מ־Word",
+        description:
+          "חלצו היפר־קישורים מקובצי DOCX עם טקסט התצוגה ומיקום המקור. חפשו, העתיקו יעדים או הורידו CSV בדפדפן.",
+      },
+      hi: {
+        name: "Word हाइपरलिंक एक्सट्रैक्टर",
+        description:
+          "DOCX से हाइपरलिंक, उनका दिखने वाला टेक्स्ट और स्रोत स्थान निकालें। खोजें, गंतव्य कॉपी करें या CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstraktor Hyperlink Word",
+        description:
+          "Ekstrak hyperlink dari DOCX beserta teks tampilan dan lokasi sumber. Cari, salin tujuan, atau unduh CSV di browser.",
+      },
+      it: {
+        name: "Estrattore di collegamenti ipertestuali Word",
+        description:
+          "Estrai collegamenti dai file DOCX con testo visualizzato e posizione. Cerca, copia destinazioni o scarica un CSV nel browser.",
+      },
+      ja: {
+        name: "Word ハイパーリンク抽出ツール",
+        description:
+          "DOCXファイルからハイパーリンクと表示テキスト、元の位置を抽出します。ブラウザーで検索、リンク先のコピー、CSVのダウンロードができます。",
+      },
+      ko: {
+        name: "Word 하이퍼링크 추출기",
+        description:
+          "DOCX 파일에서 하이퍼링크와 표시 텍스트, 원본 위치를 추출합니다. 브라우저에서 검색하고 대상 주소를 복사하거나 CSV를 다운로드하세요.",
+      },
+      ms: {
+        name: "Pengekstrak Hiperpautan Word",
+        description:
+          "Ekstrak hiperpautan daripada DOCX bersama teks paparan dan lokasi sumber. Cari, salin destinasi atau muat turun CSV dalam pelayar.",
+      },
+      nl: {
+        name: "Word-hyperlinks extraheren",
+        description:
+          "Extraheer hyperlinks uit DOCX-bestanden met weergavetekst en locatie. Zoek, kopieer doelen of download een CSV in je browser.",
+      },
+      no: {
+        name: "Trekk ut hyperkoblinger fra Word",
+        description:
+          "Trekk ut hyperkoblinger fra DOCX-filer med visningstekst og plassering. Søk, kopier mål eller last ned CSV i nettleseren.",
+      },
+      pl: {
+        name: "Ekstraktor hiperłączy Word",
+        description:
+          "Wyodrębnij hiperłącza z plików DOCX wraz z tekstem wyświetlanym i lokalizacją źródła. Wyszukuj, kopiuj adresy lub pobierz CSV w przeglądarce.",
+      },
+      pt: {
+        name: "Extrator de hiperlinks do Word",
+        description:
+          "Extraia hiperlinks de arquivos DOCX com texto exibido e localização. Pesquise, copie destinos ou baixe um CSV no navegador.",
+      },
+      ru: {
+        name: "Извлечение гиперссылок Word",
+        description:
+          "Извлекайте гиперссылки из DOCX вместе с отображаемым текстом и расположением. Ищите, копируйте адреса или скачивайте CSV в браузере.",
+      },
+      sv: {
+        name: "Extrahera hyperlänkar från Word",
+        description:
+          "Extrahera hyperlänkar från DOCX-filer med visningstext och plats. Sök, kopiera mål eller ladda ner CSV i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องดึงไฮเปอร์ลิงก์ Word",
+        description:
+          "ดึงไฮเปอร์ลิงก์จาก DOCX พร้อมข้อความที่แสดงและตำแหน่งต้นทาง ค้นหา คัดลอกปลายทาง หรือดาวน์โหลด CSV ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Word Köprü Çıkarıcı",
+        description:
+          "DOCX dosyalarındaki köprüleri görünen metinleri ve kaynak konumlarıyla çıkarın. Tarayıcıda arayın, hedefleri kopyalayın veya CSV indirin.",
+      },
+      vi: {
+        name: "Công cụ trích xuất siêu liên kết Word",
+        description:
+          "Trích xuất siêu liên kết từ DOCX cùng văn bản hiển thị và vị trí nguồn. Tìm kiếm, sao chép đích hoặc tải CSV trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Word 超链接提取器",
+        description:
+          "从 DOCX 文件中提取超链接及其显示文本和来源位置。在浏览器中搜索、复制目标地址或下载 CSV。",
+      },
+      "zh-TW": {
+        name: "Word 超連結擷取工具",
+        description:
+          "從 DOCX 檔案擷取超連結及其顯示文字和來源位置。在瀏覽器中搜尋、複製目的地或下載 CSV。",
+      },
+    },
+  },
+  {
     slug: "word-scramble-maker",
     category: "games",
     secondaryCategories: ["pdf"],

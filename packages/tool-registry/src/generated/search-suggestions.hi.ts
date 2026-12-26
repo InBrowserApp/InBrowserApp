@@ -6793,6 +6793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-document-cleaner",
   },
   {
+    category: "document",
+    name: "Word हाइपरलिंक एक्सट्रैक्टर",
+    slug: "word-hyperlink-extractor",
+  },
+  {
     category: "games",
     name: "शब्दों के उलझे अक्षर वर्कशीट बनाएं",
     slug: "word-scramble-maker",

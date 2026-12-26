@@ -1,0 +1,4 @@
+{
+  "name": "Word-Hyperlinks extrahieren",
+  "description": "Extrahiere Hyperlinks aus DOCX-Dateien mit Anzeigetext und Fundstelle. Suche, kopiere Ziele oder lade eine CSV im Browser herunter."
+}

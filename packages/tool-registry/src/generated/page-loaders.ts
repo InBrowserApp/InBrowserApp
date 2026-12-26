@@ -1722,6 +1722,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "word-cloud-generator": () => import("@tool/word-cloud-generator/page"),
   "word-comment-extractor": () => import("@tool/word-comment-extractor/page"),
   "word-document-cleaner": () => import("@tool/word-document-cleaner/page"),
+  "word-hyperlink-extractor": () =>
+    import("@tool/word-hyperlink-extractor/page"),
   "word-scramble-maker": () => import("@tool/word-scramble-maker/page"),
   "word-search-maker": () => import("@tool/word-search-maker/page"),
   "word-template-filler": () => import("@tool/word-template-filler/page"),
