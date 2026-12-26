@@ -1205,6 +1205,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "phrase-frequency-counter": () =>
     import("@tool/phrase-frequency-counter/page"),
   "piano-chord-finder": () => import("@tool/piano-chord-finder/page"),
+  "picture-frame-mat-calculator": () =>
+    import("@tool/picture-frame-mat-calculator/page"),
   "pie-chart-maker": () => import("@tool/pie-chart-maker/page"),
   "pipe-flow-rate-calculator": () =>
     import("@tool/pipe-flow-rate-calculator/page"),

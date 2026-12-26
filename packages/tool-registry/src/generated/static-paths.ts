@@ -87770,6 +87770,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "picture-frame-mat-calculator",
+    language: "ar",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "de",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "en",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "es",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "fr",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "he",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "hi",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "id",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "it",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "ja",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "ko",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "ms",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "nl",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "no",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "pl",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "pt",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "ru",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "sv",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "th",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "tr",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "vi",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "picture-frame-mat-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "pie-chart-maker",
     language: "ar",
   },

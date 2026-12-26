@@ -4773,6 +4773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "piano-chord-finder",
   },
   {
+    category: "math",
+    name: "Kalkulator for passepartout",
+    slug: "picture-frame-mat-calculator",
+  },
+  {
     category: "diagram",
     name: "Lag sektordiagram",
     slug: "pie-chart-maker",

@@ -4773,6 +4773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "piano-chord-finder",
   },
   {
+    category: "math",
+    name: "相框卡紙開口計算機",
+    slug: "picture-frame-mat-calculator",
+  },
+  {
     category: "diagram",
     name: "線上圓餅圖產生器",
     slug: "pie-chart-maker",

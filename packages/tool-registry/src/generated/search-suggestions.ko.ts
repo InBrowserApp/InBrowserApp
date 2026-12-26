@@ -4773,6 +4773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "piano-chord-finder",
   },
   {
+    category: "math",
+    name: "액자 매트 치수 계산기",
+    slug: "picture-frame-mat-calculator",
+  },
+  {
     category: "diagram",
     name: "원그래프 만들기",
     slug: "pie-chart-maker",

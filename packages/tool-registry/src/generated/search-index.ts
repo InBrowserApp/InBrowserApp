@@ -124136,6 +124136,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "picture-frame-mat-calculator",
+    category: "math",
+    icon: "crop",
+    tags: [
+      "picture frame mat calculator",
+      "mat board",
+      "mat opening",
+      "photo framing",
+      "passe-partout",
+      "mount board",
+      "bottom weighting",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة باسبارتو الإطار",
+        description:
+          "احسب فتحة الباسبارتو وعرض الهوامش لصورة أو مطبوعة. عاين الملاءمة في الإطار واضبط التداخل واجعل الهامش السفلي أعرض.",
+      },
+      de: {
+        name: "Passepartout-Rechner",
+        description:
+          "Berechne Ausschnitt und Randbreiten für ein Foto im Bilderrahmen. Passe die Überdeckung an und prüfe in der Vorschau, wie ein breiterer unterer Rand wirkt.",
+      },
+      en: {
+        name: "Picture Frame Mat Calculator",
+        description:
+          "Calculate the mat opening and border widths for a photo or print. Preview the fit in your frame, adjust the overlap and make the bottom border wider.",
+      },
+      es: {
+        name: "Calculadora de paspartú",
+        description:
+          "Calcula la abertura y los márgenes del paspartú para una foto o lámina. Comprueba el ajuste en el marco, modifica el solape y amplía el margen inferior.",
+      },
+      fr: {
+        name: "Calculateur de passe-partout",
+        description:
+          "Calculez les dimensions de la fenêtre et les marges du passe-partout pour votre cadre. Ajustez le recouvrement et visualisez l’effet d’une marge inférieure plus large.",
+      },
+      he: {
+        name: "מחשבון פספרטו למסגרת",
+        description:
+          "חשבו את פתח הפסספרטו ורוחב השוליים לתמונה או להדפס. צפו בהתאמה למסגרת, שנו את החפיפה והרחיבו את השוליים התחתונים.",
+      },
+      hi: {
+        name: "पिक्चर फ्रेम मैट कैलकुलेटर",
+        description:
+          "फ़ोटो या प्रिंट के लिए मैट का खुला भाग और किनारों की चौड़ाई निकालें। फ्रेम में फिट देखें, ओवरलैप समायोजित करें और निचला किनारा चौड़ा करें।",
+      },
+      id: {
+        name: "Kalkulator Mat Bingkai Foto",
+        description:
+          "Hitung bukaan dan lebar tepi mat untuk foto atau cetakan, serta sesuaikan tumpang tindih dan tepi bawah.",
+      },
+      it: {
+        name: "Calcolatore passe-partout",
+        description:
+          "Calcola apertura e bordi del passe-partout per una foto o stampa. Controlla l’adattamento alla cornice, regola la sovrapposizione e allarga il bordo inferiore.",
+      },
+      ja: {
+        name: "額装マット寸法計算機",
+        description:
+          "写真やプリントのマット窓と余白を計算。重なりや下余白を調整し、額への収まりを確認できます。",
+      },
+      ko: {
+        name: "액자 매트 치수 계산기",
+        description:
+          "사진이나 인화물의 매트 창과 테두리 폭을 계산하고 겹침과 아래쪽 여백을 조정하세요.",
+      },
+      ms: {
+        name: "Kalkulator Mat Bingkai Gambar",
+        description:
+          "Kira bukaan dan lebar bingkai mat untuk foto atau cetakan, serta laraskan tindihan dan tepi bawah.",
+      },
+      nl: {
+        name: "Passe-partoutcalculator",
+        description:
+          "Bereken de opening en randbreedtes van een passe-partout voor een foto of afdruk. Bekijk de pasvorm in de lijst, pas de overlap aan en maak de onderrand breder.",
+      },
+      no: {
+        name: "Kalkulator for passepartout",
+        description:
+          "Beregn åpning og kantbredder for et bilde i passepartout. Se hvordan det passer i rammen, juster overlappet og gjør nedre kant bredere.",
+      },
+      pl: {
+        name: "Kalkulator passe-partout",
+        description:
+          "Oblicz okno i szerokości marginesów passe-partout dla zdjęcia lub wydruku. Sprawdź dopasowanie do ramy, ustaw zakładkę i poszerz dolny margines.",
+      },
+      pt: {
+        name: "Calculadora de passe-partout",
+        description:
+          "Calcule a abertura e as bordas do passe-partout para uma foto ou impressão. Confira o encaixe na moldura, ajuste a sobreposição e amplie a borda inferior.",
+      },
+      ru: {
+        name: "Калькулятор паспарту",
+        description:
+          "Рассчитайте окно и поля паспарту для фотографии или отпечатка. Проверьте расположение в раме, настройте перекрытие и увеличьте нижнее поле.",
+      },
+      sv: {
+        name: "Beräkna passepartout",
+        description:
+          "Beräkna öppning och kantbredder för en bild i passepartout. Förhandsgranska passformen i ramen, justera överlappet och gör nederkanten bredare.",
+      },
+      th: {
+        name: "เครื่องคำนวณแผ่นพาสปาร์ตู",
+        description:
+          "คำนวณช่องเปิดและขอบแผ่นพาสปาร์ตูสำหรับภาพถ่าย ปรับระยะทับและความกว้างขอบล่าง",
+      },
+      tr: {
+        name: "Çerçeve Paspartu Hesaplayıcı",
+        description:
+          "Fotoğraf veya baskı için paspartu açıklığını ve kenar genişliklerini hesaplayın. Çerçevedeki yerleşimi görün, örtüşmeyi ayarlayın ve alt kenarı genişletin.",
+      },
+      vi: {
+        name: "Công cụ tính passe-partout khung ảnh",
+        description:
+          "Tính kích thước ô cửa và viền passe-partout cho ảnh, điều chỉnh độ chồng mép và viền dưới.",
+      },
+      "zh-CN": {
+        name: "相框卡纸开窗计算器",
+        description:
+          "输入相框背板和照片尺寸，计算装裱卡纸的开窗宽高和四边留宽。调整每边压住照片的宽度和底边加宽量，按比例预览裁切位置。",
+      },
+      "zh-TW": {
+        name: "相框卡紙開口計算機",
+        description:
+          "計算照片或印刷品的卡紙開口與邊框寬度，調整覆蓋量及下邊框並預覽配置。",
+      },
+    },
+  },
+  {
     slug: "pie-chart-maker",
     category: "diagram",
     secondaryCategories: ["math"],

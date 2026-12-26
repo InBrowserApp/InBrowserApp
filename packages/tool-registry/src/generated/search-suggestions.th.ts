@@ -4773,6 +4773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "piano-chord-finder",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณแผ่นพาสปาร์ตู",
+    slug: "picture-frame-mat-calculator",
+  },
+  {
     category: "diagram",
     name: "เครื่องมือสร้างแผนภูมิวงกลม",
     slug: "pie-chart-maker",
