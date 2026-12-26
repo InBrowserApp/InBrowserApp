@@ -1,0 +1,21 @@
+{
+  "known": "Känt värde",
+  "raw": "Råvärde",
+  "z": "Z-värde",
+  "percentile": "Percentil",
+  "mean": "Medelvärde",
+  "sd": "Standardavvikelse",
+  "result": "Motsvarande värden",
+  "curve": "Standardnormalfördelning",
+  "note": "Det skuggade området uppskattar andelen på eller under detta värde enligt en normalfördelning.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "empty": "Ange det kända värdet, medelvärdet och standardavvikelsen.",
+  "invalid": "Ange ett tal utan tusentalsavgränsare.",
+  "positive": "Ange en standardavvikelse större än noll.",
+  "percentError": "Ange en percentil större än 0 och mindre än 100.",
+  "range": "Värdena ligger utanför det talområde som stöds.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

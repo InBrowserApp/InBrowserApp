@@ -1,0 +1,21 @@
+{
+  "known": "Valor conocido",
+  "raw": "Puntuación directa",
+  "z": "Puntuación z",
+  "percentile": "Percentil",
+  "mean": "Media",
+  "sd": "Desviación estándar",
+  "result": "Puntuaciones equivalentes",
+  "curve": "Distribución normal estándar",
+  "note": "El área sombreada estima el porcentaje igual o inferior a esta puntuación en una distribución normal.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "empty": "Introduce el valor conocido, la media y la desviación estándar.",
+  "invalid": "Introduce un número sin separadores de miles.",
+  "positive": "Introduce una desviación estándar mayor que cero.",
+  "percentError": "Introduce un percentil mayor que 0 y menor que 100.",
+  "range": "Estos valores están fuera del rango numérico admitido.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

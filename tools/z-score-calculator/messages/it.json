@@ -1,0 +1,21 @@
+{
+  "known": "Valore noto",
+  "raw": "Punteggio grezzo",
+  "z": "Punteggio z",
+  "percentile": "Percentile",
+  "mean": "Media",
+  "sd": "Deviazione standard",
+  "result": "Punteggi equivalenti",
+  "curve": "Distribuzione normale standard",
+  "note": "L’area ombreggiata stima la percentuale pari o inferiore a questo punteggio in una distribuzione normale.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "empty": "Inserisci il valore noto, la media e la deviazione standard.",
+  "invalid": "Inserisci un numero senza separatori delle migliaia.",
+  "positive": "Inserisci una deviazione standard maggiore di zero.",
+  "percentError": "Inserisci un percentile maggiore di 0 e minore di 100.",
+  "range": "Questi valori sono fuori dall’intervallo numerico supportato.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

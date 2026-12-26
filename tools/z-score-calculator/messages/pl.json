@@ -1,0 +1,21 @@
+{
+  "known": "Znana wartość",
+  "raw": "Wynik surowy",
+  "z": "Wynik Z",
+  "percentile": "Percentyl",
+  "mean": "Średnia",
+  "sd": "Odchylenie standardowe",
+  "result": "Równoważne wyniki",
+  "curve": "Standardowy rozkład normalny",
+  "note": "Zacieniowany obszar szacuje odsetek wartości równych temu wynikowi lub od niego niższych w rozkładzie normalnym.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "empty": "Podaj znaną wartość, średnią i odchylenie standardowe.",
+  "invalid": "Podaj liczbę bez separatorów tysięcy.",
+  "positive": "Podaj odchylenie standardowe większe od zera.",
+  "percentError": "Podaj percentyl większy od 0 i mniejszy od 100.",
+  "range": "Te wartości wykraczają poza obsługiwany zakres liczbowy.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

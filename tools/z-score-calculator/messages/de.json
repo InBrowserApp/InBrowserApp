@@ -1,0 +1,21 @@
+{
+  "known": "Bekannter Wert",
+  "raw": "Rohwert",
+  "z": "Z-Wert",
+  "percentile": "Perzentil",
+  "mean": "Mittelwert",
+  "sd": "Standardabweichung",
+  "result": "Entsprechende Werte",
+  "curve": "Standardnormalverteilung",
+  "note": "Die schattierte Fläche schätzt den Prozentsatz bei oder unter diesem Wert für eine Normalverteilung.",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "empty": "Gib den bekannten Wert, den Mittelwert und die Standardabweichung ein.",
+  "invalid": "Gib eine Zahl ohne Tausendertrennzeichen ein.",
+  "positive": "Gib eine Standardabweichung größer als null ein.",
+  "percentError": "Gib ein Perzentil über 0 und unter 100 ein.",
+  "range": "Diese Werte liegen außerhalb des unterstützten Zahlenbereichs.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

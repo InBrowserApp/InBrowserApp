@@ -1520,6 +1520,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/xxhash-xxh64-hash-text-or-file/page"),
   "yaml-to-json-converter": () => import("@tool/yaml-to-json-converter/page"),
   "yaml-to-toml-converter": () => import("@tool/yaml-to-toml-converter/page"),
+  "z-score-calculator": () => import("@tool/z-score-calculator/page"),
   "zip-creator": () => import("@tool/zip-creator/page"),
   "zip-file-recovery": () => import("@tool/zip-file-recovery/page"),
   "zpl-viewer": () => import("@tool/zpl-viewer/page"),

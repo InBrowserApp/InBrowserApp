@@ -1,0 +1,21 @@
+{
+  "known": "Known value",
+  "raw": "Raw score",
+  "z": "Z-score",
+  "percentile": "Percentile",
+  "mean": "Mean",
+  "sd": "Standard deviation",
+  "result": "Equivalent scores",
+  "curve": "Standard normal distribution",
+  "note": "The shaded area estimates the percentage at or below this score under a normal distribution.",
+  "clear": "Clear",
+  "example": "Load example",
+  "empty": "Enter the known value, mean and standard deviation.",
+  "invalid": "Enter a number without thousands separators.",
+  "positive": "Enter a standard deviation greater than zero.",
+  "percentError": "Enter a percentile above 0 and below 100.",
+  "range": "These values are outside the supported numeric range.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

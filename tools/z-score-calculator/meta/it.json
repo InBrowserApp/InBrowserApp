@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del punteggio z",
+  "description": "Converti un punteggio grezzo in punteggio z e percentile normale, oppure ricava un punteggio da un percentile. Inserisci media e deviazione standard per vedere il punteggio sulla curva a campana."
+}

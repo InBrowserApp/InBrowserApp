@@ -1,0 +1,21 @@
+{
+  "known": "Bekende waarde",
+  "raw": "Ruwe score",
+  "z": "Z-score",
+  "percentile": "Percentiel",
+  "mean": "Gemiddelde",
+  "sd": "Standaardafwijking",
+  "result": "Overeenkomstige scores",
+  "curve": "Standaardnormale verdeling",
+  "note": "Het gearceerde gebied schat het percentage op of onder deze score bij een normale verdeling.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "empty": "Vul de bekende waarde, het gemiddelde en de standaardafwijking in.",
+  "invalid": "Vul een getal zonder duizendtalscheidingstekens in.",
+  "positive": "Vul een standaardafwijking groter dan nul in.",
+  "percentError": "Vul een percentiel groter dan 0 en kleiner dan 100 in.",
+  "range": "Deze waarden vallen buiten het ondersteunde getalbereik.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

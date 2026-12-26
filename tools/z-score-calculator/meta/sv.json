@@ -1,0 +1,4 @@
+{
+  "name": "Z-värdesräknare",
+  "description": "Omvandla ett råvärde till ett z-värde och en normalfördelad percentil, eller räkna baklänges från en percentil. Ange medelvärde och standardavvikelse för att se värdet på en klockkurva."
+}

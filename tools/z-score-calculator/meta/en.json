@@ -1,0 +1,4 @@
+{
+  "name": "Z-Score Calculator",
+  "description": "Convert a raw score to a z-score and normal percentile, or work backward from a percentile. Enter the mean and standard deviation to see the score on a bell curve."
+}

@@ -157989,6 +157989,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "z-score-calculator",
+    category: "math",
+    icon: "chart-spline",
+    tags: [
+      "z score",
+      "z-score",
+      "standard score",
+      "standardization",
+      "raw score",
+      "z table",
+      "normal percentile",
+      "inverse normal",
+      "standard deviation",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الدرجة المعيارية Z",
+        description:
+          "حوّل الدرجة الخام إلى درجة Z ورتبة مئينية وفق التوزيع الطبيعي، أو احسب الدرجة من الرتبة المئينية. أدخل المتوسط والانحراف المعياري لعرض الدرجة على المنحنى الجَرَسي.",
+      },
+      de: {
+        name: "Z-Wert-Rechner",
+        description:
+          "Wandle einen Rohwert in einen Z-Wert und ein Perzentil der Normalverteilung um oder berechne einen Rohwert aus einem Perzentil. Gib Mittelwert und Standardabweichung ein, um den Wert auf einer Glockenkurve zu sehen.",
+      },
+      en: {
+        name: "Z-Score Calculator",
+        description:
+          "Convert a raw score to a z-score and normal percentile, or work backward from a percentile. Enter the mean and standard deviation to see the score on a bell curve.",
+      },
+      es: {
+        name: "Calculadora de puntuación z",
+        description:
+          "Convierte una puntuación directa en una puntuación z y un percentil normal, o calcula la puntuación a partir de un percentil. Introduce la media y la desviación estándar para verla en una curva de campana.",
+      },
+      fr: {
+        name: "Calculateur de score z",
+        description:
+          "Convertissez un score brut en score z et en percentile normal, ou retrouvez un score à partir d’un percentile. Saisissez la moyenne et l’écart type pour situer le score sur une courbe en cloche.",
+      },
+      he: {
+        name: "מחשבון ציון תקן (Z)",
+        description:
+          "המרת ציון גולמי לציון תקן ולאחוזון בהתפלגות נורמלית, או חישוב ציון מתוך אחוזון. מזינים ממוצע וסטיית תקן כדי לראות את הציון על עקומת הפעמון.",
+      },
+      hi: {
+        name: "Z-स्कोर कैलकुलेटर",
+        description:
+          "कच्चे स्कोर को Z-स्कोर और सामान्य वितरण के प्रतिशतक में बदलें या प्रतिशतक से स्कोर निकालें। घंटी के आकार के वक्र पर स्कोर देखने के लिए माध्य और मानक विचलन दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Skor Z",
+        description:
+          "Ubah skor mentah menjadi skor Z dan persentil normal, atau hitung balik dari persentil. Masukkan rata-rata dan simpangan baku untuk melihat skor pada kurva lonceng.",
+      },
+      it: {
+        name: "Calcolatore del punteggio z",
+        description:
+          "Converti un punteggio grezzo in punteggio z e percentile normale, oppure ricava un punteggio da un percentile. Inserisci media e deviazione standard per vedere il punteggio sulla curva a campana.",
+      },
+      ja: {
+        name: "Zスコア計算機",
+        description:
+          "素点をZスコアと正規分布のパーセンタイルに変換し、パーセンタイルから逆算することもできます。平均と標準偏差を入力し、釣鐘型の曲線で位置を確認できます。",
+      },
+      ko: {
+        name: "Z 점수 계산기",
+        description:
+          "원점수를 Z 점수와 정규분포 백분위수로 변환하거나 백분위수에서 역산합니다. 평균과 표준편차를 입력해 종 모양 곡선에서 점수를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Skor Z",
+        description:
+          "Tukar skor mentah kepada skor Z dan persentil normal, atau kira semula daripada persentil. Masukkan min dan sisihan piawai untuk melihat skor pada lengkung loceng.",
+      },
+      nl: {
+        name: "Z-scorecalculator",
+        description:
+          "Zet een ruwe score om in een z-score en normaal percentiel, of bereken een score vanuit een percentiel. Vul het gemiddelde en de standaardafwijking in om de score op een klokcurve te zien.",
+      },
+      no: {
+        name: "Z-verdi-kalkulator",
+        description:
+          "Gjør om en råverdi til en z-verdi og en normalfordelt persentil, eller regn bakover fra en persentil. Oppgi gjennomsnitt og standardavvik for å se verdien på en klokkekurve.",
+      },
+      pl: {
+        name: "Kalkulator wyniku Z",
+        description:
+          "Przelicz wynik surowy na wynik Z i percentyl rozkładu normalnego albo oblicz wynik na podstawie percentyla. Podaj średnią i odchylenie standardowe, aby zobaczyć wynik na krzywej dzwonowej.",
+      },
+      pt: {
+        name: "Calculadora de escore z",
+        description:
+          "Converta um escore bruto em escore z e percentil normal, ou calcule o escore a partir de um percentil. Informe a média e o desvio padrão para ver o escore em uma curva em sino.",
+      },
+      ru: {
+        name: "Калькулятор Z-оценки",
+        description:
+          "Преобразуйте исходное значение в Z-оценку и процентиль нормального распределения или найдите значение по процентилю. Введите среднее и стандартное отклонение, чтобы увидеть результат на кривой нормального распределения.",
+      },
+      sv: {
+        name: "Z-värdesräknare",
+        description:
+          "Omvandla ett råvärde till ett z-värde och en normalfördelad percentil, eller räkna baklänges från en percentil. Ange medelvärde och standardavvikelse för att se värdet på en klockkurva.",
+      },
+      th: {
+        name: "เครื่องคำนวณคะแนน Z",
+        description:
+          "แปลงคะแนนดิบเป็นคะแนน Z และเปอร์เซ็นไทล์ของการแจกแจงปกติ หรือคำนวณย้อนกลับจากเปอร์เซ็นไทล์ ป้อนค่าเฉลี่ยและส่วนเบี่ยงเบนมาตรฐานเพื่อดูคะแนนบนเส้นโค้งรูประฆัง",
+      },
+      tr: {
+        name: "Z Skoru Hesaplama",
+        description:
+          "Ham skoru Z skoruna ve normal dağılım yüzdelik dilimine dönüştürün veya yüzdelik dilimden skoru hesaplayın. Skoru çan eğrisinde görmek için ortalama ve standart sapmayı girin.",
+      },
+      vi: {
+        name: "Máy tính điểm Z",
+        description:
+          "Chuyển điểm gốc thành điểm Z và phân vị chuẩn hoặc tính ngược từ phân vị. Nhập trung bình và độ lệch chuẩn để xem điểm trên đường cong hình chuông.",
+      },
+      "zh-CN": {
+        name: "Z 分数计算器",
+        description:
+          "将原始分数转换为 Z 分数和正态分布百分位数，或从百分位数反推。输入均值和标准差，在钟形曲线上查看分数。",
+      },
+      "zh-TW": {
+        name: "Z 分數計算機",
+        description:
+          "將原始分數轉換為 Z 分數和常態分布百分位數，或從百分位數反推。輸入平均數和標準差，在鐘形曲線上查看分數。",
+      },
+    },
+  },
+  {
     slug: "zip-creator",
     category: "developer",
     icon: "archive",

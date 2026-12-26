@@ -1,0 +1,21 @@
+{
+  "known": "Kjent verdi",
+  "raw": "Råverdi",
+  "z": "Z-verdi",
+  "percentile": "Persentil",
+  "mean": "Gjennomsnitt",
+  "sd": "Standardavvik",
+  "result": "Tilsvarende verdier",
+  "curve": "Standard normalfordeling",
+  "note": "Det skraverte området anslår andelen på eller under denne verdien i en normalfordeling.",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "empty": "Oppgi kjent verdi, gjennomsnitt og standardavvik.",
+  "invalid": "Skriv inn et tall uten tusenskilletegn.",
+  "positive": "Oppgi et standardavvik større enn null.",
+  "percentError": "Oppgi en persentil større enn 0 og mindre enn 100.",
+  "range": "Disse verdiene er utenfor det støttede tallområdet.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

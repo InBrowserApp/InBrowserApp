@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de score z",
+  "description": "Convertissez un score brut en score z et en percentile normal, ou retrouvez un score à partir d’un percentile. Saisissez la moyenne et l’écart type pour situer le score sur une courbe en cloche."
+}

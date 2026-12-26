@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator wyniku Z",
+  "description": "Przelicz wynik surowy na wynik Z i percentyl rozkładu normalnego albo oblicz wynik na podstawie percentyla. Podaj średnią i odchylenie standardowe, aby zobaczyć wynik na krzywej dzwonowej."
+}
