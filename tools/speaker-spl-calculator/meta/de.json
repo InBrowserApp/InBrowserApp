@@ -1,0 +1,4 @@
+{
+  "name": "Lautsprecher-Schalldruckrechner",
+  "description": "Schätze den Schalldruckpegel am Hörplatz und die Verstärkerleistung für einen Zielpegel anhand der Empfindlichkeit bei 1 W oder 2,83 V und der Entfernung."
+}

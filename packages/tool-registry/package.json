@@ -1108,6 +1108,7 @@
     "@tool/solar-panel-calculator": "workspace:*",
     "@tool/solution-concentration-calculator": "workspace:*",
     "@tool/sourdough-starter-calculator": "workspace:*",
+    "@tool/speaker-spl-calculator": "workspace:*",
     "@tool/specific-heat-calculator": "workspace:*",
     "@tool/speed-distance-time-calculator": "workspace:*",
     "@tool/speed-of-sound-calculator": "workspace:*",

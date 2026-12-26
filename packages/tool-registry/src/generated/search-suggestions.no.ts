@@ -5508,6 +5508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sourdough-starter-calculator",
   },
   {
+    category: "audio",
+    name: "SPL-kalkulator for høyttalere",
+    slug: "speaker-spl-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator for spesifikk varmekapasitet",
     slug: "specific-heat-calculator",

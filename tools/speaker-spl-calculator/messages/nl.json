@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Luidsprekergevoeligheid",
+  "reference": "Gevoeligheidsreferentie op 1 m",
+  "impedance": "Nominale impedantie",
+  "distance": "Luisterafstand",
+  "unit": "Afstandseenheid",
+  "power": "Versterkervermogen",
+  "target": "Gewenst geluidsniveau",
+  "level": "SPL op de luisterplek",
+  "required": "Vermogen voor gewenste SPL",
+  "change": "Niveauverschil vanaf 1 m",
+  "normalized": "Gevoeligheid bij 1 W, 1 m",
+  "note": "Schatting voor één luidspreker in een vrij veld. Reflecties en luidsprekergrenzen kunnen het werkelijke niveau veranderen.",
+  "hint": "Gebruik de gevoeligheid gemeten op 1 m en kies de referentie uit de specificaties.",
+  "range": "Vul een getal van 0 tot 200 in.",
+  "positive": "Vul een getal groter dan nul in.",
+  "empty": "Vul de luidsprekergegevens, afstand en het vermogen of gewenste niveau in.",
+  "reset": "Voorbeeld herstellen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

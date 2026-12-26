@@ -5508,6 +5508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sourdough-starter-calculator",
   },
   {
+    category: "audio",
+    name: "حاسبة مستوى ضغط صوت السماعة",
+    slug: "speaker-spl-calculator",
+  },
+  {
     category: "science",
     name: "حاسبة الحرارة النوعية",
     slug: "specific-heat-calculator",

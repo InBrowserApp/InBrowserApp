@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Sensibilità del diffusore",
+  "reference": "Riferimento sensibilità a 1 m",
+  "impedance": "Impedenza nominale",
+  "distance": "Distanza d’ascolto",
+  "unit": "Unità di distanza",
+  "power": "Potenza dell’amplificatore",
+  "target": "Livello sonoro obiettivo",
+  "level": "SPL nel punto d’ascolto",
+  "required": "Potenza per SPL obiettivo",
+  "change": "Variazione rispetto a 1 m",
+  "normalized": "Sensibilità a 1 W, 1 m",
+  "note": "Stima per un diffusore in campo libero. Riflessioni e limiti del diffusore possono cambiare il livello effettivo.",
+  "hint": "Usa la sensibilità misurata a 1 m e il riferimento indicato nelle specifiche.",
+  "range": "Inserisci un numero da 0 a 200.",
+  "positive": "Inserisci un numero maggiore di zero.",
+  "empty": "Inserisci i dati del diffusore, la distanza e la potenza o il livello desiderato.",
+  "reset": "Ripristina esempio",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

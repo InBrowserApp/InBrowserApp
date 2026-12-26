@@ -101294,6 +101294,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "speaker-spl-calculator",
+    language: "ar",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "de",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "en",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "es",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "fr",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "he",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "hi",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "id",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "it",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "ja",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "ko",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "ms",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "nl",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "no",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "pl",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "pt",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "ru",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "sv",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "th",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "tr",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "vi",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "speaker-spl-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "specific-heat-calculator",
     language: "ar",
   },

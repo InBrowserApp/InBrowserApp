@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Độ nhạy loa",
+  "reference": "Mốc độ nhạy tại 1 m",
+  "impedance": "Trở kháng danh định",
+  "distance": "Khoảng cách nghe",
+  "unit": "Đơn vị khoảng cách",
+  "power": "Công suất ampli",
+  "target": "Mức âm mục tiêu",
+  "level": "SPL tại vị trí nghe",
+  "required": "Công suất cho SPL mục tiêu",
+  "change": "Thay đổi mức so với 1 m",
+  "normalized": "Độ nhạy tại 1 W, 1 m",
+  "note": "Ước tính cho một loa trong trường tự do. Phản xạ phòng và giới hạn loa có thể làm thay đổi mức thực tế.",
+  "hint": "Dùng độ nhạy đo tại 1 m và chọn mốc khớp thông số loa.",
+  "range": "Nhập số từ 0 đến 200.",
+  "positive": "Nhập số lớn hơn 0.",
+  "empty": "Nhập thông số loa, khoảng cách và công suất hoặc mức âm mong muốn.",
+  "reset": "Đặt lại ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

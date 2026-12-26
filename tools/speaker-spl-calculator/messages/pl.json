@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Czułość głośnika",
+  "reference": "Warunek pomiaru czułości przy 1 m",
+  "impedance": "Impedancja nominalna",
+  "distance": "Odległość odsłuchu",
+  "unit": "Jednostka odległości",
+  "power": "Moc wzmacniacza",
+  "target": "Docelowy poziom dźwięku",
+  "level": "SPL w miejscu odsłuchu",
+  "required": "Moc dla docelowego SPL",
+  "change": "Zmiana poziomu względem 1 m",
+  "normalized": "Czułość przy 1 W, 1 m",
+  "note": "Szacunek dla jednego głośnika w polu swobodnym. Odbicia w pomieszczeniu i ograniczenia głośnika zmieniają rzeczywisty poziom.",
+  "hint": "Użyj czułości zmierzonej przy 1 m i wybierz warunek zgodny ze specyfikacją głośnika.",
+  "range": "Wpisz liczbę od 0 do 200.",
+  "positive": "Wpisz liczbę większą od zera.",
+  "empty": "Podaj parametry głośnika, odległość i moc lub docelowy poziom dźwięku.",
+  "reset": "Przywróć przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

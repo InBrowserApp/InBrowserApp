@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur SPL pour enceinte",
+  "description": "Estimez le niveau de pression acoustique au point d’écoute et la puissance nécessaire pour un niveau cible selon la sensibilité à 1 W ou 2,83 V et la distance."
+}

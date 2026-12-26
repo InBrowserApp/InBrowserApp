@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Högtalarens känslighet",
+  "reference": "Känslighetens referens vid 1 m",
+  "impedance": "Nominell impedans",
+  "distance": "Lyssningsavstånd",
+  "unit": "Avståndsenhet",
+  "power": "Förstärkareffekt",
+  "target": "Önskad ljudnivå",
+  "level": "SPL vid lyssningsplatsen",
+  "required": "Effekt för önskad SPL",
+  "change": "Nivåändring från 1 m",
+  "normalized": "Känslighet vid 1 W, 1 m",
+  "note": "Uppskattning för en högtalare i fritt fält. Rumsreflexer och högtalarens begränsningar kan ändra den faktiska nivån.",
+  "hint": "Använd känsligheten mätt vid 1 m och referensen i högtalarens specifikationer.",
+  "range": "Ange ett tal från 0 till 200.",
+  "positive": "Ange ett tal större än noll.",
+  "empty": "Ange högtalardata, avstånd och antingen effekt eller önskad ljudnivå.",
+  "reset": "Återställ exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

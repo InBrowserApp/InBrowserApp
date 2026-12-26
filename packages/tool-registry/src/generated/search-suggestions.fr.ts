@@ -5508,6 +5508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sourdough-starter-calculator",
   },
   {
+    category: "audio",
+    name: "Calculateur SPL pour enceinte",
+    slug: "speaker-spl-calculator",
+  },
+  {
     category: "science",
     name: "Calculatrice de capacité thermique massique",
     slug: "specific-heat-calculator",

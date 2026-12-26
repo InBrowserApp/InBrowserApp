@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator SPL głośnika",
+  "description": "Oszacuj poziom ciśnienia akustycznego w miejscu odsłuchu i moc wzmacniacza dla docelowego SPL na podstawie czułości głośnika przy 1 W lub 2,83 V i odległości."
+}

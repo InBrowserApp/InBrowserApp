@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Hoparlör hassasiyeti",
+  "reference": "1 m’de hassasiyet referansı",
+  "impedance": "Nominal empedans",
+  "distance": "Dinleme mesafesi",
+  "unit": "Mesafe birimi",
+  "power": "Amfi gücü",
+  "target": "Hedef ses seviyesi",
+  "level": "Dinleme konumunda SPL",
+  "required": "Hedef SPL için güç",
+  "change": "1 m’ye göre seviye değişimi",
+  "normalized": "1 W, 1 m’de hassasiyet",
+  "note": "Serbest alanda tek hoparlör için tahmindir. Oda yansımaları ve hoparlör sınırları gerçek seviyeyi değiştirebilir.",
+  "hint": "1 m’de ölçülen hassasiyeti kullanın ve hoparlör özelliklerine uygun referansı seçin.",
+  "range": "0 ile 200 arasında bir sayı girin.",
+  "positive": "Sıfırdan büyük bir sayı girin.",
+  "empty": "Hoparlör bilgilerini, mesafeyi ve gücü veya hedef ses düzeyini girin.",
+  "reset": "Örneği sıfırla",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

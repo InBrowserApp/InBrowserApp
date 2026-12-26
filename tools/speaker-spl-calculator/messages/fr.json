@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Sensibilité de l’enceinte",
+  "reference": "Référence de sensibilité à 1 m",
+  "impedance": "Impédance nominale",
+  "distance": "Distance d’écoute",
+  "unit": "Unité de distance",
+  "power": "Puissance de l’amplificateur",
+  "target": "Niveau sonore cible",
+  "level": "SPL au point d’écoute",
+  "required": "Puissance pour le SPL cible",
+  "change": "Variation depuis 1 m",
+  "normalized": "Sensibilité à 1 W, 1 m",
+  "note": "Estimation pour une enceinte en champ libre. Les réflexions et les limites de l’enceinte peuvent modifier le niveau réel.",
+  "hint": "Utilisez la sensibilité mesurée à 1 m et la référence indiquée dans les caractéristiques.",
+  "range": "Saisissez un nombre de 0 à 200.",
+  "positive": "Saisissez un nombre supérieur à zéro.",
+  "empty": "Indiquez les caractéristiques de l’enceinte, la distance et la puissance ou le niveau cible.",
+  "reset": "Rétablir l’exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Kepekaan pembesar suara",
+  "reference": "Rujukan kepekaan pada 1 m",
+  "impedance": "Impedans nominal",
+  "distance": "Jarak mendengar",
+  "unit": "Unit jarak",
+  "power": "Kuasa penguat",
+  "target": "Aras bunyi sasaran",
+  "level": "SPL pada tempat mendengar",
+  "required": "Kuasa untuk sasaran SPL",
+  "change": "Perubahan aras dari 1 m",
+  "normalized": "Kepekaan pada 1 W, 1 m",
+  "note": "Anggaran bagi satu pembesar suara dalam medan bebas. Pantulan bilik dan had pembesar suara boleh mengubah aras sebenar.",
+  "hint": "Gunakan kepekaan yang diukur pada 1 m dan padankan rujukan dengan spesifikasi.",
+  "range": "Masukkan nombor dari 0 hingga 200.",
+  "positive": "Masukkan nombor lebih daripada sifar.",
+  "empty": "Masukkan butiran pembesar suara, jarak dan kuasa atau aras sasaran.",
+  "reset": "Set semula contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

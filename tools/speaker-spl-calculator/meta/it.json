@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore SPL per diffusori",
+  "description": "Stima il livello di pressione sonora nel punto d’ascolto e la potenza necessaria per un livello obiettivo usando sensibilità a 1 W o 2,83 V e distanza."
+}
