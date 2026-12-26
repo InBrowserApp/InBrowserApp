@@ -71,14 +71,24 @@ export async function clearNotebook(file: File): Promise<Reply> {
   }
   let widgetStart: number | undefined
   let outputStart: number | undefined
-  const scopes: Set<string>[] = []
-  function enter() {
-    scopes.push(new Set())
-  }
+  const scopes: (Set<string> | null)[] = []
   visit(text, {
-    onObjectBegin: enter,
-    onArrayBegin: enter,
-    onObjectProperty(key, start, length, _line, _column, path) {
+    onObjectBegin() {
+      scopes.push(new Set())
+    },
+    onArrayBegin(start, _length, _line, _column, path) {
+      scopes.push(null)
+      if (scopes.length !== 4) return
+      const [root, index, key] = path()
+      if (root !== "cells" || typeof index !== "number" || key !== "outputs")
+        return
+      const cell = cells[index]
+      if (cell.cell_type === "code" && cell.outputs.length) {
+        outputs += cell.outputs.length
+        outputStart = start
+      }
+    },
+    onObjectProperty(key, start, _length, _line, _column, path) {
       const keys = scopes.at(-1)!
       if (keys.has(key)) throw Error("Duplicate key")
       keys.add(key)
@@ -89,15 +99,6 @@ export async function clearNotebook(file: File): Promise<Reply> {
         path()[0] === "metadata"
       )
         widgetStart = start
-      if (scopes.length !== 3 || key !== "outputs") return
-      const [root, index] = path()
-      if (root !== "cells" || typeof index !== "number") return
-      const cell = cells[index]
-      if (cell.cell_type !== "code") return
-      if (cell.outputs.length) {
-        outputs += cell.outputs.length
-        outputStart = text.indexOf("[", start + length)
-      }
     },
     onArrayEnd(offset) {
       if (scopes.length === 4 && outputStart !== undefined) {
