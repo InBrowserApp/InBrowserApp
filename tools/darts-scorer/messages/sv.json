@@ -1,0 +1,22 @@
+{
+  "start": "Startpoäng",
+  "players": "Spelare",
+  "solo": "Solo",
+  "two": "2 spelare",
+  "player": "Spelare {n}",
+  "turn": "På tur",
+  "winner": "Vinnare",
+  "remaining": "Kvar",
+  "checkout": "Utgång",
+  "total": "Omgångens poäng",
+  "score": "Registrera",
+  "bust": "Bust",
+  "invalid": "Ange en möjlig summa för högst tre pilar (0–180).",
+  "confirm": "Träffade sista pilen en dubbel eller inre bull?",
+  "finish": "Ja, avsluta",
+  "undo": "Ångra",
+  "reset": "Nytt leg",
+  "restore": "Ångra återställning",
+  "recent": "Senaste omgångar",
+  "storage": "Webbläsaren kan inte spara leget. Låt fliken vara öppen."
+}

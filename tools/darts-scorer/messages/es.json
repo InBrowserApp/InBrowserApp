@@ -1,0 +1,22 @@
+{
+  "start": "Puntuación inicial",
+  "players": "Jugadores",
+  "solo": "Individual",
+  "two": "2 jugadores",
+  "player": "Jugador {n}",
+  "turn": "Su turno",
+  "winner": "Ganador",
+  "remaining": "Restante",
+  "checkout": "Cierre",
+  "total": "Total de ronda",
+  "score": "Anotar",
+  "bust": "Pasado",
+  "invalid": "Introduce un total posible para un máximo de tres dardos (0–180).",
+  "confirm": "¿El último dardo acertó en un doble o en el centro interior?",
+  "finish": "Sí, terminar",
+  "undo": "Deshacer",
+  "reset": "Nueva partida",
+  "restore": "Deshacer reinicio",
+  "recent": "Rondas recientes",
+  "storage": "Este navegador no puede guardar la partida. Mantén abierta esta pestaña."
+}

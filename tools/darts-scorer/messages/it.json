@@ -1,0 +1,22 @@
+{
+  "start": "Punteggio iniziale",
+  "players": "Giocatori",
+  "solo": "Singolo",
+  "two": "2 giocatori",
+  "player": "Giocatore {n}",
+  "turn": "Al tiro",
+  "winner": "Vincitore",
+  "remaining": "Rimanente",
+  "checkout": "Chiusura",
+  "total": "Totale turno",
+  "score": "Segna",
+  "bust": "Sballato",
+  "invalid": "Inserisci un totale possibile per un massimo di tre freccette (0–180).",
+  "confirm": "L'ultima freccetta ha colpito un doppio o il centro interno?",
+  "finish": "Sì, termina",
+  "undo": "Annulla",
+  "reset": "Nuovo leg",
+  "restore": "Annulla reset",
+  "recent": "Ultimi turni",
+  "storage": "Il browser non può salvare il leg. Lascia aperta questa scheda."
+}

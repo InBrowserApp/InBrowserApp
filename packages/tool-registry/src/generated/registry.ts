@@ -38979,6 +38979,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "darts-scorer",
+    category: "games",
+    icon: "goal",
+    tags: [
+      "darts",
+      "darts scorer",
+      "darts counter",
+      "scoreboard",
+      "501",
+      "301",
+      "double out",
+      "checkout",
+      "x01",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نقاط الدارتس",
+        description:
+          "احسب نقاط 501 أو 301 عبر الإنترنت. أدخل مجموع الرميات وشاهد طرق الإنهاء بضعف وتراجع عن الأخطاء. العب منفردًا أو مع لاعب آخر على جهاز واحد.",
+      },
+      de: {
+        name: "Darts-Zähler",
+        description:
+          "Zähle 501 oder 301 online. Gib Aufnahmen ein, sieh Checkout-Vorschläge und korrigiere Fehler. Spiele allein oder zu zweit auf einem Gerät.",
+      },
+      en: {
+        name: "Darts Scorer",
+        description:
+          "Keep score for 501 or 301 darts online. Enter turn totals, see double-out checkouts and undo mistakes. Play solo or with two players on one device.",
+      },
+      es: {
+        name: "Marcador de dardos",
+        description:
+          "Lleva la cuenta de 501 o 301 en línea. Anota rondas, consulta cierres en doble y corrige errores. Juega solo o con otra persona en un dispositivo.",
+      },
+      fr: {
+        name: "Compteur de fléchettes",
+        description:
+          "Comptez les points au 501 ou au 301 en ligne. Saisissez les volées, consultez les sorties en double et corrigez les erreurs. Jouez seul ou à deux sur un appareil.",
+      },
+      he: {
+        name: "מונה נקודות לדארטס",
+        description:
+          "ניהול ניקוד לדארטס 501 או 301 באינטרנט. הזינו סכומי תורים, ראו מסלולי סיום בדאבל ובטלו טעויות. לשחקן יחיד או לשני שחקנים במכשיר אחד.",
+      },
+      hi: {
+        name: "डार्ट्स स्कोरर",
+        description:
+          "501 या 301 डार्ट्स का स्कोर ऑनलाइन रखें। बारी का कुल दर्ज करें, डबल से समाप्ति के तरीके देखें और गलतियाँ पूर्ववत करें। एक डिवाइस पर अकेले या दो खिलाड़ी खेलें।",
+      },
+      id: {
+        name: "Pencatat Skor Dart",
+        description:
+          "Catat skor dart 501 atau 301 secara online. Masukkan total giliran, lihat rute double-out, dan urungkan kesalahan. Main sendiri atau berdua di satu perangkat.",
+      },
+      it: {
+        name: "Segnapunti freccette",
+        description:
+          "Tieni il punteggio di 501 o 301 online. Inserisci i turni, consulta le chiusure in doppio e correggi gli errori. Gioca da solo o in due su un dispositivo.",
+      },
+      ja: {
+        name: "ダーツスコアラー",
+        description:
+          "501・301のスコアをオンラインで記録。ダブルアウトのルートを確認し、間違いを取り消せます。1台で1人または2人でプレイ。",
+      },
+      ko: {
+        name: "다트 점수판",
+        description:
+          "501 또는 301 다트 점수를 온라인으로 기록하고 더블 아웃 경로를 확인하세요. 한 기기에서 혼자 또는 2명이 플레이하고 실수를 취소할 수 있습니다.",
+      },
+      ms: {
+        name: "Pencatat Skor Dart",
+        description:
+          "Catat skor dart 501 atau 301 dalam talian. Masukkan jumlah giliran, lihat laluan double-out dan buat asal kesilapan. Main solo atau berdua pada satu peranti.",
+      },
+      nl: {
+        name: "Dartscore bijhouden",
+        description:
+          "Houd online de score bij voor 501 of 301. Voer beurten in, bekijk finishes op een dubbel en herstel fouten. Speel alleen of met twee op één apparaat.",
+      },
+      no: {
+        name: "Dartpoengteller",
+        description:
+          "Hold styr på poengene i 501 eller 301 på nett. Registrer runder, se utganger på dobbel og rett feil. Spill alene eller to på én enhet.",
+      },
+      pl: {
+        name: "Licznik punktów darta",
+        description:
+          "Licz punkty w darcie 501 lub 301 online. Wpisuj sumy kolejek, sprawdzaj zamknięcia podwójnym polem i cofaj błędy. Graj solo lub we dwie osoby na jednym urządzeniu.",
+      },
+      pt: {
+        name: "Marcador de dardos",
+        description:
+          "Conte pontos de 501 ou 301 online. Registe rodadas, consulte saídas em duplo e corrija erros. Jogue sozinho ou a dois num dispositivo.",
+      },
+      ru: {
+        name: "Счётчик очков для дартса",
+        description:
+          "Ведите счёт в дартсе 501 или 301 онлайн. Вводите суммы подходов, смотрите варианты закрытия через удвоение и отменяйте ошибки. Играйте один или вдвоём на одном устройстве.",
+      },
+      sv: {
+        name: "Dartpoängräknare",
+        description:
+          "Räkna poäng i 501 eller 301 online. Ange omgångar, se utgångar på dubbel och rätta misstag. Spela ensam eller två på en enhet.",
+      },
+      th: {
+        name: "เครื่องนับคะแนนปาเป้า",
+        description:
+          "นับคะแนนปาเป้า 501 หรือ 301 ออนไลน์ ป้อนคะแนนแต่ละตา ดูวิธีปิดด้วยดับเบิล และเลิกทำเมื่อผิด เล่นคนเดียวหรือสองคนบนอุปกรณ์เดียวกัน",
+      },
+      tr: {
+        name: "Dart Skor Sayacı",
+        description:
+          "501 veya 301 dart skorunu çevrimiçi tutun. Tur toplamlarını girin, double ile bitiriş yollarını görün ve hataları geri alın. Tek başınıza veya aynı cihazda iki kişi oynayın.",
+      },
+      vi: {
+        name: "Bảng điểm phi tiêu",
+        description:
+          "Ghi điểm phi tiêu 501 hoặc 301 trực tuyến. Nhập tổng mỗi lượt, xem cách kết thúc bằng ô đôi và hoàn tác lỗi. Chơi một mình hoặc hai người trên cùng thiết bị.",
+      },
+      "zh-CN": {
+        name: "飞镖计分器",
+        description:
+          "在线记录 501 或 301 飞镖得分，查看双倍结镖路线并撤销错误。支持单人或两人在同一设备上玩。",
+      },
+      "zh-TW": {
+        name: "飛鏢計分器",
+        description:
+          "線上記錄 501 或 301 飛鏢得分，查看雙倍結鏢路線並復原錯誤。支援單人或兩人在同一裝置上玩。",
+      },
+    },
+    relatedTools: [
+      "online-scoreboard",
+      "tournament-bracket-scheduler",
+      "bowling-score-calculator",
+    ],
+  },
+  {
     slug: "data-uri-to-file-converter",
     category: "web",
     icon: "file-text",
@@ -214632,6 +214770,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "bike-gear-calculator",
       "interval-timer",
       "fit-viewer",
+    ],
+  },
+  "darts-scorer": {
+    slug: "darts-scorer",
+    category: "games",
+    icon: "goal",
+    tags: [
+      "darts",
+      "darts scorer",
+      "darts counter",
+      "scoreboard",
+      "501",
+      "301",
+      "double out",
+      "checkout",
+      "x01",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نقاط الدارتس",
+        description:
+          "احسب نقاط 501 أو 301 عبر الإنترنت. أدخل مجموع الرميات وشاهد طرق الإنهاء بضعف وتراجع عن الأخطاء. العب منفردًا أو مع لاعب آخر على جهاز واحد.",
+      },
+      de: {
+        name: "Darts-Zähler",
+        description:
+          "Zähle 501 oder 301 online. Gib Aufnahmen ein, sieh Checkout-Vorschläge und korrigiere Fehler. Spiele allein oder zu zweit auf einem Gerät.",
+      },
+      en: {
+        name: "Darts Scorer",
+        description:
+          "Keep score for 501 or 301 darts online. Enter turn totals, see double-out checkouts and undo mistakes. Play solo or with two players on one device.",
+      },
+      es: {
+        name: "Marcador de dardos",
+        description:
+          "Lleva la cuenta de 501 o 301 en línea. Anota rondas, consulta cierres en doble y corrige errores. Juega solo o con otra persona en un dispositivo.",
+      },
+      fr: {
+        name: "Compteur de fléchettes",
+        description:
+          "Comptez les points au 501 ou au 301 en ligne. Saisissez les volées, consultez les sorties en double et corrigez les erreurs. Jouez seul ou à deux sur un appareil.",
+      },
+      he: {
+        name: "מונה נקודות לדארטס",
+        description:
+          "ניהול ניקוד לדארטס 501 או 301 באינטרנט. הזינו סכומי תורים, ראו מסלולי סיום בדאבל ובטלו טעויות. לשחקן יחיד או לשני שחקנים במכשיר אחד.",
+      },
+      hi: {
+        name: "डार्ट्स स्कोरर",
+        description:
+          "501 या 301 डार्ट्स का स्कोर ऑनलाइन रखें। बारी का कुल दर्ज करें, डबल से समाप्ति के तरीके देखें और गलतियाँ पूर्ववत करें। एक डिवाइस पर अकेले या दो खिलाड़ी खेलें।",
+      },
+      id: {
+        name: "Pencatat Skor Dart",
+        description:
+          "Catat skor dart 501 atau 301 secara online. Masukkan total giliran, lihat rute double-out, dan urungkan kesalahan. Main sendiri atau berdua di satu perangkat.",
+      },
+      it: {
+        name: "Segnapunti freccette",
+        description:
+          "Tieni il punteggio di 501 o 301 online. Inserisci i turni, consulta le chiusure in doppio e correggi gli errori. Gioca da solo o in due su un dispositivo.",
+      },
+      ja: {
+        name: "ダーツスコアラー",
+        description:
+          "501・301のスコアをオンラインで記録。ダブルアウトのルートを確認し、間違いを取り消せます。1台で1人または2人でプレイ。",
+      },
+      ko: {
+        name: "다트 점수판",
+        description:
+          "501 또는 301 다트 점수를 온라인으로 기록하고 더블 아웃 경로를 확인하세요. 한 기기에서 혼자 또는 2명이 플레이하고 실수를 취소할 수 있습니다.",
+      },
+      ms: {
+        name: "Pencatat Skor Dart",
+        description:
+          "Catat skor dart 501 atau 301 dalam talian. Masukkan jumlah giliran, lihat laluan double-out dan buat asal kesilapan. Main solo atau berdua pada satu peranti.",
+      },
+      nl: {
+        name: "Dartscore bijhouden",
+        description:
+          "Houd online de score bij voor 501 of 301. Voer beurten in, bekijk finishes op een dubbel en herstel fouten. Speel alleen of met twee op één apparaat.",
+      },
+      no: {
+        name: "Dartpoengteller",
+        description:
+          "Hold styr på poengene i 501 eller 301 på nett. Registrer runder, se utganger på dobbel og rett feil. Spill alene eller to på én enhet.",
+      },
+      pl: {
+        name: "Licznik punktów darta",
+        description:
+          "Licz punkty w darcie 501 lub 301 online. Wpisuj sumy kolejek, sprawdzaj zamknięcia podwójnym polem i cofaj błędy. Graj solo lub we dwie osoby na jednym urządzeniu.",
+      },
+      pt: {
+        name: "Marcador de dardos",
+        description:
+          "Conte pontos de 501 ou 301 online. Registe rodadas, consulte saídas em duplo e corrija erros. Jogue sozinho ou a dois num dispositivo.",
+      },
+      ru: {
+        name: "Счётчик очков для дартса",
+        description:
+          "Ведите счёт в дартсе 501 или 301 онлайн. Вводите суммы подходов, смотрите варианты закрытия через удвоение и отменяйте ошибки. Играйте один или вдвоём на одном устройстве.",
+      },
+      sv: {
+        name: "Dartpoängräknare",
+        description:
+          "Räkna poäng i 501 eller 301 online. Ange omgångar, se utgångar på dubbel och rätta misstag. Spela ensam eller två på en enhet.",
+      },
+      th: {
+        name: "เครื่องนับคะแนนปาเป้า",
+        description:
+          "นับคะแนนปาเป้า 501 หรือ 301 ออนไลน์ ป้อนคะแนนแต่ละตา ดูวิธีปิดด้วยดับเบิล และเลิกทำเมื่อผิด เล่นคนเดียวหรือสองคนบนอุปกรณ์เดียวกัน",
+      },
+      tr: {
+        name: "Dart Skor Sayacı",
+        description:
+          "501 veya 301 dart skorunu çevrimiçi tutun. Tur toplamlarını girin, double ile bitiriş yollarını görün ve hataları geri alın. Tek başınıza veya aynı cihazda iki kişi oynayın.",
+      },
+      vi: {
+        name: "Bảng điểm phi tiêu",
+        description:
+          "Ghi điểm phi tiêu 501 hoặc 301 trực tuyến. Nhập tổng mỗi lượt, xem cách kết thúc bằng ô đôi và hoàn tác lỗi. Chơi một mình hoặc hai người trên cùng thiết bị.",
+      },
+      "zh-CN": {
+        name: "飞镖计分器",
+        description:
+          "在线记录 501 或 301 飞镖得分，查看双倍结镖路线并撤销错误。支持单人或两人在同一设备上玩。",
+      },
+      "zh-TW": {
+        name: "飛鏢計分器",
+        description:
+          "線上記錄 501 或 301 飛鏢得分，查看雙倍結鏢路線並復原錯誤。支援單人或兩人在同一裝置上玩。",
+      },
+    },
+    relatedTools: [
+      "online-scoreboard",
+      "tournament-bracket-scheduler",
+      "bowling-score-calculator",
     ],
   },
   "data-uri-to-file-converter": {

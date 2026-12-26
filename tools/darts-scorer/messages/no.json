@@ -1,0 +1,22 @@
+{
+  "start": "Startpoeng",
+  "players": "Spillere",
+  "solo": "Solo",
+  "two": "2 spillere",
+  "player": "Spiller {n}",
+  "turn": "Din tur",
+  "winner": "Vinner",
+  "remaining": "Igjen",
+  "checkout": "Utgang",
+  "total": "Rundesum",
+  "score": "Registrer",
+  "bust": "Bust",
+  "invalid": "Skriv inn en mulig sum for opptil tre piler (0–180).",
+  "confirm": "Traff den siste pilen en dobbel eller indre bull?",
+  "finish": "Ja, avslutt",
+  "undo": "Angre",
+  "reset": "Nytt leg",
+  "restore": "Angre nullstilling",
+  "recent": "Siste runder",
+  "storage": "Nettleseren kan ikke lagre leget. Hold denne fanen åpen."
+}

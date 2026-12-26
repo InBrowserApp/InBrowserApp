@@ -1,0 +1,22 @@
+{
+  "start": "Score de départ",
+  "players": "Joueurs",
+  "solo": "Solo",
+  "two": "2 joueurs",
+  "player": "Joueur {n}",
+  "turn": "À lancer",
+  "winner": "Gagnant",
+  "remaining": "Reste",
+  "checkout": "Sortie",
+  "total": "Total de volée",
+  "score": "Valider",
+  "bust": "Dépassement",
+  "invalid": "Saisissez un total possible pour trois fléchettes au maximum (0–180).",
+  "confirm": "La dernière fléchette a-t-elle touché un double ou le centre intérieur ?",
+  "finish": "Oui, terminer",
+  "undo": "Annuler",
+  "reset": "Nouvelle manche",
+  "restore": "Annuler la remise à zéro",
+  "recent": "Volées récentes",
+  "storage": "Ce navigateur ne peut pas enregistrer la manche. Gardez cet onglet ouvert."
+}

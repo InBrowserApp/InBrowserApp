@@ -26682,6 +26682,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "darts-scorer",
+    language: "ar",
+  },
+  {
+    slug: "darts-scorer",
+    language: "de",
+  },
+  {
+    slug: "darts-scorer",
+    language: "en",
+  },
+  {
+    slug: "darts-scorer",
+    language: "es",
+  },
+  {
+    slug: "darts-scorer",
+    language: "fr",
+  },
+  {
+    slug: "darts-scorer",
+    language: "he",
+  },
+  {
+    slug: "darts-scorer",
+    language: "hi",
+  },
+  {
+    slug: "darts-scorer",
+    language: "id",
+  },
+  {
+    slug: "darts-scorer",
+    language: "it",
+  },
+  {
+    slug: "darts-scorer",
+    language: "ja",
+  },
+  {
+    slug: "darts-scorer",
+    language: "ko",
+  },
+  {
+    slug: "darts-scorer",
+    language: "ms",
+  },
+  {
+    slug: "darts-scorer",
+    language: "nl",
+  },
+  {
+    slug: "darts-scorer",
+    language: "no",
+  },
+  {
+    slug: "darts-scorer",
+    language: "pl",
+  },
+  {
+    slug: "darts-scorer",
+    language: "pt",
+  },
+  {
+    slug: "darts-scorer",
+    language: "ru",
+  },
+  {
+    slug: "darts-scorer",
+    language: "sv",
+  },
+  {
+    slug: "darts-scorer",
+    language: "th",
+  },
+  {
+    slug: "darts-scorer",
+    language: "tr",
+  },
+  {
+    slug: "darts-scorer",
+    language: "vi",
+  },
+  {
+    slug: "darts-scorer",
+    language: "zh-CN",
+  },
+  {
+    slug: "darts-scorer",
+    language: "zh-TW",
+  },
+  {
     slug: "data-uri-to-file-converter",
     language: "ar",
   },

@@ -1,0 +1,22 @@
+{
+  "start": "Pontuação inicial",
+  "players": "Jogadores",
+  "solo": "Individual",
+  "two": "2 jogadores",
+  "player": "Jogador {n}",
+  "turn": "A lançar",
+  "winner": "Vencedor",
+  "remaining": "Restante",
+  "checkout": "Saída",
+  "total": "Total da rodada",
+  "score": "Registar",
+  "bust": "Estouro",
+  "invalid": "Introduza um total possível para até três dardos (0–180).",
+  "confirm": "O último dardo acertou num duplo ou no centro interior?",
+  "finish": "Sim, terminar",
+  "undo": "Desfazer",
+  "reset": "Novo leg",
+  "restore": "Desfazer reinício",
+  "recent": "Rodadas recentes",
+  "storage": "Este navegador não consegue guardar o leg. Mantenha este separador aberto."
+}

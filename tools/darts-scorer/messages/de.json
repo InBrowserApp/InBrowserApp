@@ -1,0 +1,22 @@
+{
+  "start": "Startpunktzahl",
+  "players": "Spieler",
+  "solo": "Allein",
+  "two": "2 Spieler",
+  "player": "Spieler {n}",
+  "turn": "Am Wurf",
+  "winner": "Sieger",
+  "remaining": "Rest",
+  "checkout": "Checkout",
+  "total": "Aufnahme",
+  "score": "Eintragen",
+  "bust": "Überworfen",
+  "invalid": "Gib eine mögliche Summe für bis zu drei Darts ein (0–180).",
+  "confirm": "Hat der letzte Dart ein Doppel oder das Bullseye getroffen?",
+  "finish": "Ja, beenden",
+  "undo": "Rückgängig",
+  "reset": "Neues Leg",
+  "restore": "Reset rückgängig",
+  "recent": "Letzte Aufnahmen",
+  "storage": "Dieser Browser kann das Leg nicht speichern. Lass diesen Tab geöffnet."
+}
