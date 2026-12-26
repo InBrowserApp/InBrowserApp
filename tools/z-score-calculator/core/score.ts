@@ -8,13 +8,19 @@ export type Field = Mode | "mean" | "sd"
 export type Inputs = Record<Field, string>
 type ErrorKey = "invalid" | "positive" | "percentError" | "range"
 
-const Precise = Decimal.clone({ precision: 50 })
+// Adding a mean near 1e100 to a product of two 80-digit inputs
+// near 1e-100 can span up to 459 decimal places.
+const Precise = Decimal.clone({ precision: 480 })
 
 function inRange(value: Decimal) {
   return value.isZero() || (value.e >= -100 && value.abs().lte("1e100"))
 }
 
 function inverse(percent: Decimal) {
+  // Subtract before converting to double. Near the median the inverse
+  // normal CDF is linear to within 1.1e-14 relative error at this cutoff.
+  const offset = percent.minus(50).div(100)
+  if (offset.abs().lte("1e-7")) return offset.times(Math.sqrt(2 * Math.PI))
   const upper = percent.gt(50)
   const tail = upper ? new Precise(100).minus(percent) : percent
   return new Precise(qnorm(tail.div(100).toNumber(), 0, 1, !upper, false))

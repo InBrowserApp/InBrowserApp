@@ -151,3 +151,26 @@ test("prefills only editable and recoverable values", () => {
   })
   screen.getByText("99.999999999999999%")
 })
+
+test("preserves differences around the median before scaling by a large deviation", () => {
+  for (const [percentile, expected] of [
+    ["50.000000000000001", 25.06628274631],
+    ["49.999999999999999", -25.06628274631],
+  ] as const) {
+    const result = calculate(
+      "percentile",
+      { ...inputs, percentile, mean: "0", sd: "1e18" },
+      "en"
+    ).result!
+    expect(result.raw.toNumber()).toBeCloseTo(expected, 11)
+  }
+})
+
+test("retains a small score increment on a large mean across input modes", () => {
+  const params = { ...inputs, mean: "1e60", z: "1", sd: "1" }
+  const result = calculate("z", params, "en").result!
+  const raw = editable(result, "raw", "en")
+  expect(calculate("raw", { ...params, raw }, "en").result!.z.toNumber()).toBe(
+    1
+  )
+})
