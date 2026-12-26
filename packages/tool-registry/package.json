@@ -1018,6 +1018,7 @@
     "@tool/soil-calculator": "workspace:*",
     "@tool/solar-panel-calculator": "workspace:*",
     "@tool/solution-concentration-calculator": "workspace:*",
+    "@tool/specific-heat-calculator": "workspace:*",
     "@tool/speed-distance-time-calculator": "workspace:*",
     "@tool/speed-of-sound-calculator": "workspace:*",
     "@tool/spf-record-validator": "workspace:*",

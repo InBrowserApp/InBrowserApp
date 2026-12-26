@@ -93014,6 +93014,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "specific-heat-calculator",
+    language: "ar",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "de",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "en",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "es",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "fr",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "he",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "hi",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "id",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "it",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "ja",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "ko",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "ms",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "nl",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "no",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "pl",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "pt",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "ru",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "sv",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "th",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "tr",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "vi",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "specific-heat-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "speed-distance-time-calculator",
     language: "ar",
   },

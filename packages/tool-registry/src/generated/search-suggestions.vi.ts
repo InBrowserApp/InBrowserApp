@@ -5058,6 +5058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "solution-concentration-calculator",
   },
   {
+    category: "science",
+    name: "Máy tính nhiệt dung riêng",
+    slug: "specific-heat-calculator",
+  },
+  {
     category: "math",
     name: "Tính tốc độ, quãng đường và thời gian",
     slug: "speed-distance-time-calculator",

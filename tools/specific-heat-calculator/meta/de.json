@@ -1,0 +1,4 @@
+{
+  "name": "Rechner für spezifische Wärmekapazität",
+  "description": "Berechne spezifische Wärmekapazität, Wärmemenge, Masse oder Temperaturänderung mit Q = mcΔT. Nutze Materialwerte und rechne zwischen Joule, Kalorien und kWh um."
+}
