@@ -101662,6 +101662,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "swim-pace-calculator",
+    language: "ar",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "de",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "en",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "es",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "fr",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "he",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "hi",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "id",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "it",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "ja",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "ko",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "ms",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "nl",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "no",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "pl",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "pt",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "ru",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "sv",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "th",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "tr",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "vi",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "swim-pace-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "symbol-picker",
     language: "ar",
   },

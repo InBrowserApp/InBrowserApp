@@ -5528,6 +5528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "time",
+    name: "Kalkulator Pace Renang",
+    slug: "swim-pace-calculator",
+  },
+  {
     category: "text",
     name: "Salin dan Tampal Simbol",
     slug: "symbol-picker",

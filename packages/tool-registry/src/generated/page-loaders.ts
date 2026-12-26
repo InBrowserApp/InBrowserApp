@@ -1396,6 +1396,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "svg-to-pdf-converter": () => import("@tool/svg-to-pdf-converter/page"),
   "svg-to-react-converter": () => import("@tool/svg-to-react-converter/page"),
   "svg-viewer": () => import("@tool/svg-viewer/page"),
+  "swim-pace-calculator": () => import("@tool/swim-pace-calculator/page"),
   "symbol-picker": () => import("@tool/symbol-picker/page"),
   "syntax-tree-generator": () => import("@tool/syntax-tree-generator/page"),
   "tally-counter": () => import("@tool/tally-counter/page"),

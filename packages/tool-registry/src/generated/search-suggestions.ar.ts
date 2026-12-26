@@ -5528,6 +5528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "time",
+    name: "حاسبة وتيرة السباحة",
+    slug: "swim-pace-calculator",
+  },
+  {
     category: "text",
     name: "نسخ الرموز ولصقها",
     slug: "symbol-picker",

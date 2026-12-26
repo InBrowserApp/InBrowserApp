@@ -5528,6 +5528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "time",
+    name: "Kalkulator tempa pływania",
+    slug: "swim-pace-calculator",
+  },
+  {
     category: "text",
     name: "Kopiuj symbole",
     slug: "symbol-picker",

@@ -245,6 +245,7 @@ export {
   Volleyball,
   Volume2,
   VolumeX,
+  WavesLadder,
   Wind,
   Wrench,
   Workflow,
