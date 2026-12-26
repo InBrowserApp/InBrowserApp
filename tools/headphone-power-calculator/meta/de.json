@@ -1,0 +1,4 @@
+{
+  "name": "Kopfhörer-Leistungsrechner",
+  "description": "Schätze Verstärkerleistung, Effektivspannung und Strom pro Kanal aus Empfindlichkeit, Impedanz und Zielpegel. Rechne dB/mW und dB/V um und berücksichtige Pegelspitzen."
+}

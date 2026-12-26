@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore potenza cuffie",
+  "description": "Stima potenza, tensione e corrente RMS per canale da sensibilità, impedenza e livello obiettivo. Converti tra dB/mW e dB/V e considera i picchi."
+}

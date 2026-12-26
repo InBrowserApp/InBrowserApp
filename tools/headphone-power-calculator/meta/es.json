@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de potencia para auriculares",
+  "description": "Estima potencia, tensión y corriente RMS por canal a partir de sensibilidad, impedancia y nivel objetivo. Convierte entre dB/mW y dB/V y deja margen para picos."
+}

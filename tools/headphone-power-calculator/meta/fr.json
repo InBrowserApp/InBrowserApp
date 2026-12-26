@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de puissance pour casque",
+  "description": "Estimez la puissance, la tension et le courant efficaces par canal selon la sensibilité, l’impédance et le niveau cible. Convertissez les dB/mW et dB/V et prévoyez une marge pour les crêtes."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Headphone Power Calculator",
+  "description": "Estimate headphone amp power, RMS voltage and current per channel from sensitivity, impedance and target SPL. Convert between dB/mW and dB/V and allow for peaks."
+}

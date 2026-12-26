@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Sensibilité du casque",
+  "reference": "Unité de sensibilité",
+  "impedance": "Impédance",
+  "target": "Niveau cible",
+  "headroom": "Marge pour les crêtes",
+  "hint": "Choisissez l’unité de la fiche technique. Laissez la marge vide pour 0 dB.",
+  "reset": "Rétablir l’exemple",
+  "required": "Puissance par canal",
+  "level": "Niveau avec marge",
+  "voltage": "Tension efficace",
+  "current": "Courant efficace",
+  "equivalent": "Sensibilité équivalente",
+  "notice": "La marge couvre les crêtes brèves. Les niveaux élevés peuvent endommager l’audition.",
+  "empty": "Saisissez la sensibilité, l’impédance et le niveau cible.",
+  "dbError": "Saisissez une valeur de 0 à 200.",
+  "impedanceError": "Saisissez de 0,1 à 100 000 Ω.",
+  "headroomError": "Saisissez de 0 à 60 dB.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

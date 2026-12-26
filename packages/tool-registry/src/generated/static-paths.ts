@@ -45726,6 +45726,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "headphone-power-calculator",
+    language: "ar",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "de",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "en",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "es",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "fr",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "he",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "hi",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "id",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "it",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "ja",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "ko",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "ms",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "nl",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "no",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "pl",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "pt",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "ru",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "sv",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "th",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "tr",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "vi",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "headphone-power-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "heart-rate-zone-calculator",
     language: "ar",
   },

@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Gevoeligheid hoofdtelefoon",
+  "reference": "Eenheid gevoeligheid",
+  "impedance": "Impedantie",
+  "target": "Gewenst niveau",
+  "headroom": "Piekreserve",
+  "hint": "Kies de eenheid uit de specificaties. Laat de reserve leeg voor 0 dB.",
+  "reset": "Voorbeeld herstellen",
+  "required": "Vermogen per kanaal",
+  "level": "Niveau met reserve",
+  "voltage": "RMS-spanning",
+  "current": "RMS-stroom",
+  "equivalent": "Equivalente gevoeligheid",
+  "notice": "De reserve is voor korte pieken. Hoge luistervolumes kunnen gehoorschade veroorzaken.",
+  "empty": "Vul gevoeligheid, impedantie en gewenst niveau in.",
+  "dbError": "Vul een waarde van 0 tot 200 in.",
+  "impedanceError": "Vul 0,1 tot 100.000 Ω in.",
+  "headroomError": "Vul 0 tot 60 dB in.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

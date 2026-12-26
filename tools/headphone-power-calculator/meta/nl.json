@@ -1,0 +1,4 @@
+{
+  "name": "Hoofdtelefoonvermogen berekenen",
+  "description": "Schat vermogen, RMS-spanning en stroom per kanaal uit gevoeligheid, impedantie en gewenst geluidsniveau. Reken dB/mW en dB/V om en houd ruimte voor pieken."
+}

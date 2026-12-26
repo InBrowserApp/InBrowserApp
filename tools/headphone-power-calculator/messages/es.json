@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Sensibilidad de auriculares",
+  "reference": "Unidad de sensibilidad",
+  "impedance": "Impedancia",
+  "target": "Nivel objetivo",
+  "headroom": "Margen para picos",
+  "hint": "Elige la unidad de la ficha técnica. Deja el margen vacío para 0 dB.",
+  "reset": "Restablecer ejemplo",
+  "required": "Potencia por canal",
+  "level": "Nivel con margen",
+  "voltage": "Tensión RMS",
+  "current": "Corriente RMS",
+  "equivalent": "Sensibilidad equivalente",
+  "notice": "El margen cubre picos breves. Los niveles altos pueden dañar la audición.",
+  "empty": "Introduce sensibilidad, impedancia y nivel objetivo.",
+  "dbError": "Introduce un valor de 0 a 200.",
+  "impedanceError": "Introduce de 0,1 a 100.000 Ω.",
+  "headroomError": "Introduce de 0 a 60 dB.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

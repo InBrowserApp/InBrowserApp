@@ -2488,6 +2488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdr-image-viewer",
   },
   {
+    category: "audio",
+    name: "Калькулятор мощности для наушников",
+    slug: "headphone-power-calculator",
+  },
+  {
     category: "math",
     name: "Калькулятор пульсовых зон",
     slug: "heart-rate-zone-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för hörlurseffekt",
+  "description": "Uppskatta effekt, RMS-spänning och ström per kanal utifrån känslighet, impedans och önskad ljudnivå. Omvandla dB/mW och dB/V och lägg till marginal för toppar."
+}

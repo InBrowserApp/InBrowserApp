@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator mocy słuchawek",
+  "description": "Oszacuj moc wzmacniacza, napięcie i prąd RMS na kanał na podstawie czułości, impedancji i docelowego SPL. Przelicz dB/mW i dB/V oraz uwzględnij zapas na szczyty."
+}

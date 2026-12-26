@@ -2488,6 +2488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdr-image-viewer",
   },
   {
+    category: "audio",
+    name: "Kalkulator Kuasa Fon Kepala",
+    slug: "headphone-power-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Zon Kadar Denyutan Jantung",
     slug: "heart-rate-zone-calculator",

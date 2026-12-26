@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Hodetelefonenes følsomhet",
+  "reference": "Enhet for følsomhet",
+  "impedance": "Impedans",
+  "target": "Ønsket nivå",
+  "headroom": "Margin for topper",
+  "hint": "Velg enheten i spesifikasjonene. La marginen stå tom for 0 dB.",
+  "reset": "Tilbakestill eksempel",
+  "required": "Effekt per kanal",
+  "level": "Nivå med margin",
+  "voltage": "RMS-spenning",
+  "current": "RMS-strøm",
+  "equivalent": "Tilsvarende følsomhet",
+  "notice": "Marginen dekker korte topper. Høye lydnivåer kan skade hørselen.",
+  "empty": "Oppgi følsomhet, impedans og ønsket nivå.",
+  "dbError": "Oppgi en verdi fra 0 til 200.",
+  "impedanceError": "Oppgi 0,1 til 100 000 Ω.",
+  "headroomError": "Oppgi 0 til 60 dB.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

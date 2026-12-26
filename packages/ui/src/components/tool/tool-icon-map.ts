@@ -1,3 +1,4 @@
+import { audioIcons } from "./audio-icon-map"
 import { randomIcons } from "./random-icon-map"
 import { buildingIcons } from "./building-icon-map"
 import { documentIcons } from "./document-icon-map"
@@ -11,7 +12,6 @@ import {
   Cog,
   AtSign,
   ArrowLeftRight,
-  AudioLines,
   BadgeCheck,
   BadgePercent,
   BatteryCharging,
@@ -48,7 +48,6 @@ import {
   Download,
   DraftingCompass,
   Drum,
-  Ear,
   Eraser,
   Eye,
   EyeOff,
@@ -87,7 +86,6 @@ import {
   ListTodo,
   ListMusic,
   Lock,
-  Mic,
   Minimize2,
   Monitor,
   Mouse,
@@ -140,8 +138,6 @@ import {
   UsersRound,
   Video,
   Volleyball,
-  Volume2,
-  VolumeX,
   Wind,
   Wrench,
   Workflow,
@@ -150,6 +146,7 @@ import {
 import { timeIcons } from "./time-icon-map"
 
 export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
+  ...audioIcons,
   ...timeIcons,
   ...randomIcons,
   ...fitnessIcons,
@@ -164,7 +161,6 @@ export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   "at-sign": AtSign,
   "arrow-left-right": ArrowLeftRight,
   archive: FileArchive,
-  "audio-lines": AudioLines,
   "badge-check": BadgeCheck,
   "badge-percent": BadgePercent,
   "battery-charging": BatteryCharging,
@@ -201,7 +197,6 @@ export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   divide: Divide,
   download: Download,
   drum: Drum,
-  ear: Ear,
   eraser: Eraser,
   eye: Eye,
   "eye-off": EyeOff,
@@ -239,7 +234,6 @@ export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   "list-music": ListMusic,
   "list-tree": ListTree,
   lock: Lock,
-  mic: Mic,
   "minimize-2": Minimize2,
   mouse: Mouse,
   "mouse-pointer-click": MousePointerClick,
@@ -292,8 +286,6 @@ export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   "users-round": UsersRound,
   video: Video,
   volleyball: Volleyball,
-  "volume-2": Volume2,
-  "volume-x": VolumeX,
   wind: Wind,
   wrench: Wrench,
   workflow: Workflow,

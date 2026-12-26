@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Độ nhạy tai nghe",
+  "reference": "Đơn vị độ nhạy",
+  "impedance": "Trở kháng",
+  "target": "Mức mục tiêu",
+  "headroom": "Dự phòng đỉnh",
+  "hint": "Chọn đơn vị trên thông số kỹ thuật. Để trống dự phòng nếu là 0 dB.",
+  "reset": "Đặt lại ví dụ",
+  "required": "Công suất mỗi kênh",
+  "level": "Mức gồm dự phòng",
+  "voltage": "Điện áp RMS",
+  "current": "Dòng điện RMS",
+  "equivalent": "Độ nhạy tương đương",
+  "notice": "Dự phòng dành cho đỉnh ngắn. Nghe ở mức cao có thể gây hại thính giác.",
+  "empty": "Nhập độ nhạy, trở kháng và mức mục tiêu.",
+  "dbError": "Nhập giá trị từ 0 đến 200.",
+  "impedanceError": "Nhập từ 0,1 đến 100.000 Ω.",
+  "headroomError": "Nhập từ 0 đến 60 dB.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}
