@@ -14,7 +14,7 @@
   "missing": "Nicht eingebettet",
   "embedded": "Eingebettet",
   "unknown": "Unbekannt",
-  "subset": "Untergruppenpräfix",
+  "subset": "Präfix der Schriftteilmenge",
   "pages": "PDF-Seiten",
   "yes": "Ja",
   "no": "Nein",

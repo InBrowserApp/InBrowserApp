@@ -7,7 +7,7 @@
   "busy": "Memeriksa font…",
   "cancel": "Batal",
   "limit": "Coba PDF dengan lebih sedikit halaman atau sumber daya.",
-  "locked": "PDF ini terenkripsi. Pilih salinan yang tidak terkunci.",
+  "locked": "PDF ini terenkripsi. Pilih salinan yang tidak terenkripsi.",
   "failed": "Tidak dapat membaca sumber daya font. Coba PDF lain.",
   "empty": "Tidak ada font dalam sumber daya halaman. PDF mungkin berisi gambar atau teks yang diubah menjadi outline.",
   "count": "Sumber daya font",

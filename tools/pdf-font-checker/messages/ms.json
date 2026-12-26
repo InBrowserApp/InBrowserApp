@@ -7,7 +7,7 @@
   "busy": "Memeriksa fon…",
   "cancel": "Batal",
   "limit": "Cuba PDF yang mempunyai lebih sedikit halaman atau sumber.",
-  "locked": "PDF ini disulitkan. Pilih salinan yang tidak dikunci.",
+  "locked": "PDF ini disulitkan. Pilih salinan yang tidak disulitkan.",
   "failed": "Tidak dapat membaca sumber fon. Cuba PDF lain.",
   "empty": "Tiada fon ditemui dalam sumber halaman. PDF mungkin mengandungi imej atau teks yang ditukar menjadi garis luar.",
   "count": "Sumber fon",

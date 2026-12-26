@@ -7,7 +7,7 @@ Suche nach Schriftnamen, um den Bericht einzugrenzen. Beim Kopieren werden alle 
 ## Was bedeuten die Schriftdetails?
 
 - **Eingebettet** bedeutet, dass das PDF einen Schriftprogramm-Stream oder bei einer Type-3-Schrift Glyphendefinitionen enthält. Es garantiert nicht, dass jede Glyphe funktioniert. Auch eine Standardschrift wie Helvetica kann ohne Einbettung durch eine andere Schrift ersetzt werden.
-- Ein **Untergruppenpräfix** wie `ABCDEF+` in `ABCDEF+MyFont` deutet darauf hin, dass beim Export nur ausgewählte Glyphen aufgenommen wurden. Eine Untergruppe kann eingebettet sein. Der Name allein belegt nicht, welche Glyphen enthalten sind.
+- Ein **Präfix der Schriftteilmenge** wie `ABCDEF+` in `ABCDEF+MyFont` deutet darauf hin, dass beim Export nur ausgewählte Glyphen aufgenommen wurden. Eine Schriftteilmenge kann eingebettet sein. Der Name allein belegt nicht, welche Glyphen enthalten sind.
 - **ToUnicode** bezeichnet eine explizite Zuordnung von Zeichencodes zu Unicode-Text. Ohne sie kann das Kopieren über andere Kodierungen dennoch funktionieren. Prüfe das Ergebnis durch [Textextraktion](../pdf-text-extractor/).
 
 ## Warum kann die Liste von der gedruckten Seite abweichen?

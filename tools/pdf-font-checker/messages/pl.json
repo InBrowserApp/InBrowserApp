@@ -7,7 +7,7 @@
   "busy": "Sprawdzanie fontów…",
   "cancel": "Anuluj",
   "limit": "Spróbuj użyć mniejszego pliku PDF z mniejszą liczbą stron lub zasobów.",
-  "locked": "Ten plik PDF jest zaszyfrowany. Wybierz odblokowaną kopię.",
+  "locked": "Ten plik PDF jest zaszyfrowany. Wybierz niezaszyfrowaną kopię.",
   "failed": "Nie udało się odczytać zasobów fontów. Spróbuj użyć innego pliku PDF.",
   "empty": "Nie znaleziono fontów w zasobach stron. PDF może zawierać obrazy lub tekst zamieniony na krzywe.",
   "count": "Zasoby fontów",

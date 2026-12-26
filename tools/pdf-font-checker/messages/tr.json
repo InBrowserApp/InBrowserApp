@@ -7,7 +7,7 @@
   "busy": "Yazı tipleri denetleniyor…",
   "cancel": "İptal",
   "limit": "Daha az sayfa veya kaynak içeren daha küçük bir PDF deneyin.",
-  "locked": "Bu PDF şifrelenmiş. Kilidi açık bir kopya seçin.",
+  "locked": "Bu PDF şifrelenmiş. Şifrelenmemiş bir kopya seçin.",
   "failed": "Yazı tipi kaynakları okunamadı. Başka bir PDF deneyin.",
   "empty": "Sayfa kaynaklarında yazı tipi bulunamadı. PDF, görüntüler veya ana hatlara dönüştürülmüş metin içerebilir.",
   "count": "Yazı tipi kaynakları",

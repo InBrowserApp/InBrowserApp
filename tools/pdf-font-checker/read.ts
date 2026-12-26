@@ -28,17 +28,14 @@ function nameOf(dict: PDFDict, field: string) {
   }
 }
 
-function hasStream(dict: PDFDict, field: string) {
-  const stream = dict.lookup(key(field))
+function isNonEmptyStream(stream: unknown) {
   return stream instanceof PDFStream && stream.getContentsSize() > 0
 }
 
 function embedding(font: PDFDict, type: string): Status {
   if (type === "Type3") {
     const glyphs = font.lookupMaybe(key("CharProcs"), PDFDict)
-    return glyphs
-      ?.keys()
-      .some((name) => glyphs.lookup(name) instanceof PDFStream)
+    return glyphs?.keys().some((name) => isNonEmptyStream(glyphs.lookup(name)))
       ? "embedded"
       : "unknown"
   }
@@ -54,7 +51,8 @@ function embedding(font: PDFDict, type: string): Status {
   const descriptor = face.lookupMaybe(key("FontDescriptor"), PDFDict)
   if (!descriptor) return "missing"
   const files = ["FontFile", "FontFile2", "FontFile3"]
-  if (files.some((field) => hasStream(descriptor, field))) return "embedded"
+  if (files.some((field) => isNonEmptyStream(descriptor.lookup(key(field)))))
+    return "embedded"
   return files.some((field) => descriptor.has(key(field)))
     ? "unknown"
     : "missing"
@@ -114,7 +112,7 @@ export async function inspect(file: File): Promise<Reply> {
               type,
               status: embedding(font, type),
               subset: /^[A-Z]{6}\+./.test(name),
-              unicode: hasStream(font, "ToUnicode"),
+              unicode: isNonEmptyStream(font.lookup(key("ToUnicode"))),
               pages: [],
             }
             fonts.set(font, row)

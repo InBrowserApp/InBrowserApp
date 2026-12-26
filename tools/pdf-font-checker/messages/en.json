@@ -7,7 +7,7 @@
   "busy": "Checking fonts…",
   "cancel": "Cancel",
   "limit": "Try a smaller PDF with fewer pages or resources.",
-  "locked": "This PDF is encrypted. Choose an unlocked copy.",
+  "locked": "This PDF is encrypted. Choose an unencrypted copy.",
   "failed": "Could not read the font resources. Try another PDF.",
   "empty": "No fonts found in page resources. The PDF may contain images or outlined text.",
   "count": "Font resources",

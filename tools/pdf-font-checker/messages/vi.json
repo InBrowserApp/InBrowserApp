@@ -7,7 +7,7 @@
   "busy": "Đang kiểm tra phông chữ…",
   "cancel": "Hủy",
   "limit": "Hãy thử PDF có ít trang hoặc tài nguyên hơn.",
-  "locked": "PDF này đã được mã hóa. Hãy chọn bản không bị khóa.",
+  "locked": "PDF này đã được mã hóa. Hãy chọn bản không mã hóa.",
   "failed": "Không thể đọc tài nguyên phông chữ. Hãy thử PDF khác.",
   "empty": "Không tìm thấy phông chữ trong tài nguyên trang. PDF có thể chứa hình ảnh hoặc chữ đã chuyển thành đường viền.",
   "count": "Tài nguyên phông chữ",

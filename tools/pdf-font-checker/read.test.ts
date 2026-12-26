@@ -70,7 +70,11 @@ test("recognizes subset prefixes and represents incomplete font data conservativ
       BaseFont: "ABCDEF+Book",
       FontDescriptor: { FontFile2: stream },
     },
-    B: { Subtype: "Type3", Name: "Shapes", CharProcs: { A: stream } },
+    B: {
+      Subtype: "Type3",
+      Name: "Shapes",
+      CharProcs: { A: c.register(c.stream("")), B: stream },
+    },
     C: { Subtype: "Type0" },
     D: { Subtype: "Type3" },
     E: {
@@ -79,6 +83,7 @@ test("recognizes subset prefixes and represents incomplete font data conservativ
     },
     F: { Subtype: "Type1", FontDescriptor: {} },
     G: {},
+    H: { Subtype: "Type3", CharProcs: { A: c.register(c.stream("")) } },
   })
   doc.addPage().node.set(PDFName.of("Resources"), c.obj({ Font: fonts }))
   const result = await inspect(await file(doc))
@@ -91,7 +96,7 @@ test("recognizes subset prefixes and represents incomplete font data conservativ
       }),
       expect.objectContaining({ name: "Shapes", status: "embedded" }),
       expect.objectContaining({ name: "/F", status: "missing" }),
-      ...["/C", "/D", "/E", "/G"].map((name) =>
+      ...["/C", "/D", "/E", "/G", "/H"].map((name) =>
         expect.objectContaining({ name, status: "unknown" })
       ),
     ])
