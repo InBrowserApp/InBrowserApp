@@ -1968,6 +1968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "find-and-replace-text",
   },
   {
+    category: "text",
+    name: "Trova i numeri mancanti in un elenco",
+    slug: "find-missing-numbers",
+  },
+  {
     category: "3d-cad",
     name: "Generatore di scatole con incastri a pettine",
     slug: "finger-joint-box-generator",

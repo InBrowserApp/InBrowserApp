@@ -1968,6 +1968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "find-and-replace-text",
   },
   {
+    category: "text",
+    name: "Tìm số còn thiếu trong danh sách",
+    slug: "find-missing-numbers",
+  },
+  {
     category: "3d-cad",
     name: "Trình tạo mẫu hộp mộng răng lược",
     slug: "finger-joint-box-generator",

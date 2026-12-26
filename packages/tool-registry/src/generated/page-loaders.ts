@@ -502,6 +502,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/filecoin-storage-cost-calculator/page"),
   "final-grade-calculator": () => import("@tool/final-grade-calculator/page"),
   "find-and-replace-text": () => import("@tool/find-and-replace-text/page"),
+  "find-missing-numbers": () => import("@tool/find-missing-numbers/page"),
   "finger-joint-box-generator": () =>
     import("@tool/finger-joint-box-generator/page"),
   "fire-calculator": () => import("@tool/fire-calculator/page"),

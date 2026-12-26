@@ -400,6 +400,7 @@
     "@tool/filecoin-storage-cost-calculator": "workspace:*",
     "@tool/final-grade-calculator": "workspace:*",
     "@tool/find-and-replace-text": "workspace:*",
+    "@tool/find-missing-numbers": "workspace:*",
     "@tool/finger-joint-box-generator": "workspace:*",
     "@tool/fire-calculator": "workspace:*",
     "@tool/fit-viewer": "workspace:*",

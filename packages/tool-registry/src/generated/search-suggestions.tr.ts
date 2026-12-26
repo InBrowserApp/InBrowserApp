@@ -1968,6 +1968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "find-and-replace-text",
   },
   {
+    category: "text",
+    name: "Listedeki Eksik Sayıları Bulma",
+    slug: "find-missing-numbers",
+  },
+  {
     category: "3d-cad",
     name: "Parmak Geçmeli Kutu Şablonu Oluşturucu",
     slug: "finger-joint-box-generator",

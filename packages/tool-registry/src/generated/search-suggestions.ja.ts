@@ -1968,6 +1968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "find-and-replace-text",
   },
   {
+    category: "text",
+    name: "連番の欠番チェック",
+    slug: "find-missing-numbers",
+  },
+  {
     category: "3d-cad",
     name: "指組みボックス生成ツール",
     slug: "finger-joint-box-generator",

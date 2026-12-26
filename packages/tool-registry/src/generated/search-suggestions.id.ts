@@ -1968,6 +1968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "find-and-replace-text",
   },
   {
+    category: "text",
+    name: "Cari Angka yang Hilang dalam Daftar",
+    slug: "find-missing-numbers",
+  },
+  {
     category: "3d-cad",
     name: "Pembuat Pola Kotak Sambungan Jari",
     slug: "finger-joint-box-generator",
