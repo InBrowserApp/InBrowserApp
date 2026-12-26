@@ -84,6 +84,8 @@ test("updates the comparison, copies it and clears private inputs", async () => 
     fireEvent.click(screen.getByRole("button", { name }))
   const fill = (label: string, value: string) =>
     fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  const copy = screen.getByRole("button", { name: m.copy })
+  expect(copy.hasAttribute("disabled")).toBe(true)
   click(m.example)
   screen.getByText("1,200.00")
   const live = screen.getByText(m.over).parentElement!
@@ -102,6 +104,9 @@ test("updates the comparison, copies it and clears private inputs", async () => 
   screen.getByText("700.00")
   fill(m.net, "")
   screen.getByRole("alert")
+  expect(
+    screen.getByRole("button", { name: m.copy }).hasAttribute("disabled")
+  ).toBe(true)
   click(m.clear)
   screen.getByText(m.empty)
   expect(document.activeElement).toBe(screen.getByLabelText(m.gross))
@@ -112,6 +117,10 @@ test("rejects ambiguous pasted groups and formats negative zero consistently", (
     "invalid"
   )
   expect(solve({ gross: "5.000" }).errors.gross).toBe("invalid")
+  expect(solve({ listing: "١٫٢٥٠" }, "ar").errors.listing).toBe("invalid")
+  expect(solve({ listing: "١٢٥٠٫٥٠" }, "ar").result?.rows.at(-1)?.key).toBe(
+    "under"
+  )
   expect(solve({ share: "30.000" }).errors.share).toBe("rateError")
   const r = solve({
     net: "-0",
