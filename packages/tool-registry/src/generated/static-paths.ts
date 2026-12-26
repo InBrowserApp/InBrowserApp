@@ -98074,6 +98074,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rounding-calculator",
+    language: "ar",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "de",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "en",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "es",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "fr",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "he",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "hi",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "id",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "it",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "ja",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "ko",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "ms",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "nl",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "no",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "pl",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "pt",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "ru",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "sv",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "th",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "tr",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "vi",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "rounding-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "rowing-pace-calculator",
     language: "ar",
   },

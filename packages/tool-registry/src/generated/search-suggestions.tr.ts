@@ -5333,6 +5333,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rotating-shift-schedule-generator",
   },
   {
+    category: "math",
+    name: "Yuvarlama Hesaplayıcı",
+    slug: "rounding-calculator",
+  },
+  {
     category: "time",
     name: "Kürek Temposu Hesaplama",
     slug: "rowing-pace-calculator",

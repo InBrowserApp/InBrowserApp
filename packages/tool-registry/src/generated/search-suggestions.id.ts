@@ -5333,6 +5333,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rotating-shift-schedule-generator",
   },
   {
+    category: "math",
+    name: "Kalkulator Pembulatan",
+    slug: "rounding-calculator",
+  },
+  {
     category: "time",
     name: "Kalkulator Pace Dayung",
     slug: "rowing-pace-calculator",

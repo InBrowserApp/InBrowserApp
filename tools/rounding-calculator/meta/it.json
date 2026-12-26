@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di arrotondamento",
+  "description": "Arrotonda un numero o una colonna a cifre decimali o al multiplo più vicino. Scegli la regola per i casi di parità, arrotonda per eccesso o difetto e copia i risultati nel foglio di calcolo."
+}
