@@ -1,0 +1,17 @@
+{
+  "readings": "Hidrometre okumaları",
+  "og": "Başlangıç yoğunluğu (OG)",
+  "fg": "Son yoğunluk (FG)",
+  "hint": "Bağıl yoğunluğu 1,050 veya 1050 olarak girin. En fazla dört ondalık basamak kullanın.",
+  "originalError": "1,000’den büyük ve en fazla 1,300 olan bir başlangıç yoğunluğu girin.",
+  "finalError": "0,900 ile 1,300 arasında bir son yoğunluk girin.",
+  "order": "Son yoğunluk başlangıç yoğunluğunu aşamaz.",
+  "swap": "Okumaları değiştir",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "abv": "Tahmini hacimce alkol",
+  "attenuation": "Görünür fermantasyon derecesi",
+  "empty": "ABV tahmini için iki okumayı da girin.",
+  "note": "Yüksek alkollü içeceklerde tahmin daha az güvenilirdir.",
+  "above": "Son yoğunluk 1,000’in altındaysa görünür fermantasyon derecesi %100’ü aşabilir."
+}

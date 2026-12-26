@@ -1,0 +1,17 @@
+{
+  "readings": "Bacaan hidrometer",
+  "og": "Graviti tentu asal (OG)",
+  "fg": "Graviti tentu akhir (FG)",
+  "hint": "Masukkan graviti tentu sebagai 1.050 atau 1050. Gunakan sehingga empat tempat perpuluhan.",
+  "originalError": "Masukkan graviti tentu asal melebihi 1.000 dan sehingga 1.300.",
+  "finalError": "Masukkan graviti tentu akhir dari 0.900 hingga 1.300.",
+  "order": "Graviti tentu akhir tidak boleh melebihi graviti tentu asal.",
+  "swap": "Tukar bacaan",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "abv": "Anggaran alkohol mengikut isi padu",
+  "attenuation": "Atenuasi ketara",
+  "empty": "Masukkan kedua-dua bacaan untuk menganggarkan ABV.",
+  "note": "Anggaran kurang boleh dipercayai bagi minuman beralkohol tinggi.",
+  "above": "Atenuasi ketara boleh melebihi 100% apabila graviti tentu akhir di bawah 1.000."
+}

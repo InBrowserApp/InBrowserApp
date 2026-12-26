@@ -1,0 +1,17 @@
+{
+  "readings": "Leituras do densímetro",
+  "og": "Densidade inicial (OG)",
+  "fg": "Densidade final (FG)",
+  "hint": "Informe a densidade relativa como 1,050 ou 1050. Use até quatro casas decimais.",
+  "originalError": "Informe uma densidade inicial acima de 1,000 e de no máximo 1,300.",
+  "finalError": "Informe uma densidade final entre 0,900 e 1,300.",
+  "order": "A densidade final não pode superar a inicial.",
+  "swap": "Trocar leituras",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "abv": "Teor alcoólico estimado em volume",
+  "attenuation": "Atenuação aparente",
+  "empty": "Informe as duas leituras para estimar o teor alcoólico.",
+  "note": "A estimativa é menos confiável para bebidas com alto teor alcoólico.",
+  "above": "A atenuação aparente pode superar 100% quando a densidade final é inferior a 1,000."
+}

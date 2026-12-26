@@ -84,6 +84,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Beräkna alkoholhalt",
+    slug: "abv-calculator",
+  },
+  {
+    category: "science",
     name: "Beräkna acceleration",
     slug: "acceleration-calculator",
   },

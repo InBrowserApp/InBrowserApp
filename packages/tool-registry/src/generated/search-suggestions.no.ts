@@ -84,6 +84,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Beregn alkoholprosent",
+    slug: "abv-calculator",
+  },
+  {
+    category: "science",
     name: "Beregn akselerasjon",
     slug: "acceleration-calculator",
   },

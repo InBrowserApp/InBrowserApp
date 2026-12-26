@@ -84,6 +84,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Alcoholpercentage berekenen",
+    slug: "abv-calculator",
+  },
+  {
+    category: "science",
     name: "Versnelling berekenen",
     slug: "acceleration-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de ABV",
+  "description": "Estima el alcohol por volumen (ABV) y la atenuación aparente a partir de la densidad inicial y final. Introduce lecturas del densímetro de cerveza o sidra como 1,050 o 1050."
+}

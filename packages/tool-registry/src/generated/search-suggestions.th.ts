@@ -84,6 +84,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "เครื่องคำนวณ ABV",
+    slug: "abv-calculator",
+  },
+  {
+    category: "science",
     name: "เครื่องคำนวณความเร่ง",
     slug: "acceleration-calculator",
   },

@@ -1,0 +1,17 @@
+{
+  "readings": "Hydrometeravlesninger",
+  "og": "Startdensitet (OG)",
+  "fg": "Sluttdensitet (FG)",
+  "hint": "Oppgi relativ densitet som 1,050 eller 1050. Bruk opptil fire desimaler.",
+  "originalError": "Oppgi en startdensitet over 1,000 og høyst 1,300.",
+  "finalError": "Oppgi en sluttdensitet fra 0,900 til 1,300.",
+  "order": "Sluttdensiteten kan ikke overstige startdensiteten.",
+  "swap": "Bytt om avlesningene",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "abv": "Estimert alkoholinnhold i volumprosent",
+  "attenuation": "Tilsynelatende utgjæring",
+  "empty": "Oppgi begge avlesningene for å anslå alkoholinnholdet.",
+  "note": "Anslaget er mindre pålitelig ved høyt alkoholinnhold.",
+  "above": "Tilsynelatende utgjæring kan overstige 100 % når sluttdensiteten er under 1,000."
+}

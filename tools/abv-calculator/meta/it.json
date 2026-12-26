@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore ABV",
+  "description": "Stima l’alcol in volume (ABV) e l’attenuazione apparente dalla densità iniziale e finale. Inserisci le letture del densimetro per birra o sidro come 1,050 o 1050."
+}

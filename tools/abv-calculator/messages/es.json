@@ -1,0 +1,17 @@
+{
+  "readings": "Lecturas del densímetro",
+  "og": "Densidad inicial (OG)",
+  "fg": "Densidad final (FG)",
+  "hint": "Introduce la densidad relativa como 1,050 o 1050. Usa hasta cuatro decimales.",
+  "originalError": "Introduce una densidad inicial superior a 1,000 y no mayor que 1,300.",
+  "finalError": "Introduce una densidad final entre 0,900 y 1,300.",
+  "order": "La densidad final no puede superar la inicial.",
+  "swap": "Intercambiar lecturas",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "abv": "Alcohol por volumen estimado",
+  "attenuation": "Atenuación aparente",
+  "empty": "Introduce ambas lecturas para estimar el ABV.",
+  "note": "La estimación es menos fiable para bebidas con alto contenido de alcohol.",
+  "above": "La atenuación aparente puede superar el 100 % si la densidad final es inferior a 1,000."
+}

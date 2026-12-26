@@ -1,0 +1,4 @@
+{
+  "name": "Alkoholgehalt berechnen (ABV)",
+  "description": "Berechnen Sie den Alkoholgehalt in Volumenprozent und den scheinbaren Vergärungsgrad aus Anfangs- und Enddichte von Bier oder Cider. Eingabe als 1,050 oder 1050."
+}

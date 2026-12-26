@@ -1,0 +1,17 @@
+{
+  "readings": "Relevés du densimètre",
+  "og": "Densité initiale (OG)",
+  "fg": "Densité finale (FG)",
+  "hint": "Saisissez la densité sous la forme 1,050 ou 1050, avec quatre décimales au maximum.",
+  "originalError": "La densité initiale doit dépasser 1,000 sans excéder 1,300.",
+  "finalError": "Saisissez une densité finale comprise entre 0,900 et 1,300.",
+  "order": "La densité finale ne peut pas dépasser la densité initiale.",
+  "swap": "Inverser les valeurs",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "abv": "Taux d’alcool estimé (% vol.)",
+  "attenuation": "Atténuation apparente",
+  "empty": "Saisissez les deux densités pour estimer le taux d’alcool.",
+  "note": "L’estimation est moins fiable pour les boissons fortement alcoolisées.",
+  "above": "Si la densité finale est inférieure à 1,000, l’atténuation apparente peut dépasser 100 %."
+}

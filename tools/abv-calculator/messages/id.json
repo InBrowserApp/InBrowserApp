@@ -1,0 +1,17 @@
+{
+  "readings": "Pembacaan hidrometer",
+  "og": "Berat jenis awal (OG)",
+  "fg": "Berat jenis akhir (FG)",
+  "hint": "Masukkan berat jenis sebagai 1,050 atau 1050. Gunakan maksimal empat angka desimal.",
+  "originalError": "Masukkan berat jenis awal lebih dari 1,000 dan paling tinggi 1,300.",
+  "finalError": "Masukkan berat jenis akhir dari 0,900 hingga 1,300.",
+  "order": "Berat jenis akhir tidak boleh melebihi berat jenis awal.",
+  "swap": "Tukar pembacaan",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "abv": "Perkiraan alkohol berdasarkan volume",
+  "attenuation": "Atenuasi semu",
+  "empty": "Masukkan kedua pembacaan untuk memperkirakan ABV.",
+  "note": "Perkiraan kurang andal untuk minuman berkadar alkohol tinggi.",
+  "above": "Atenuasi semu dapat melebihi 100% jika berat jenis akhir di bawah 1,000."
+}

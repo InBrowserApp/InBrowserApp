@@ -1,0 +1,17 @@
+{
+  "readings": "Chỉ số tỷ trọng kế",
+  "og": "Tỷ trọng ban đầu (OG)",
+  "fg": "Tỷ trọng cuối (FG)",
+  "hint": "Nhập tỷ trọng dạng 1,050 hoặc 1050, tối đa bốn chữ số thập phân.",
+  "originalError": "Nhập tỷ trọng ban đầu lớn hơn 1,000 và không quá 1,300.",
+  "finalError": "Nhập tỷ trọng cuối từ 0,900 đến 1,300.",
+  "order": "Tỷ trọng cuối không được lớn hơn tỷ trọng ban đầu.",
+  "swap": "Đổi vị trí chỉ số",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "abv": "Nồng độ cồn theo thể tích ước tính",
+  "attenuation": "Độ lên men biểu kiến",
+  "empty": "Nhập cả hai chỉ số để ước tính ABV.",
+  "note": "Ước tính kém tin cậy hơn với đồ uống có độ cồn cao.",
+  "above": "Độ lên men biểu kiến có thể vượt 100% khi tỷ trọng cuối dưới 1,000."
+}
