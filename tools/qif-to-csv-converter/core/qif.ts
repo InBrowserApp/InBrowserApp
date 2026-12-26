@@ -50,6 +50,8 @@ export function parseQif(text: string): Transaction[] | Problem {
         continue
       }
       if (!header.startsWith("!type:")) return "invalid"
+      // An account header names the next transaction section only.
+      if (section !== "account") account = ""
       section = header.slice(6).trim()
       if (section === "invst") return "investment"
       if (!transactionTypes.has(section) && !lists.has(section))

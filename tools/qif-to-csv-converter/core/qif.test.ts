@@ -89,3 +89,14 @@ test("makes percentage splits readable without changing the transaction total", 
     { amount: "-125", splits: "Fees · (Annual) · 20%\nRent · 80%" },
   ])
 })
+
+test("limits account names to the following section even when lists intervene", () => {
+  const bank = "!Account\nNChecking\n^\n!Type:Bank\nD1\nT1\n^\nD2\nT2\n^\n"
+  for (const middle of ["", "!Type:Cat\nNFood\n^\n"]) {
+    expect(parseQif(bank + middle + "!Type:Cash\nD3\nT-1\n^")).toMatchObject([
+      { account: "Checking" },
+      { account: "Checking" },
+      { account: "" },
+    ])
+  }
+})
