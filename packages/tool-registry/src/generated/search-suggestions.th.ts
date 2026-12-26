@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "เครื่องคำนวณเส้นทางวิกฤต",
+    slug: "critical-path-calculator",
+  },
+  {
+    category: "time",
     name: "ตัวสร้างนิพจน์ Cron",
     slug: "cron-expression-generator",
   },

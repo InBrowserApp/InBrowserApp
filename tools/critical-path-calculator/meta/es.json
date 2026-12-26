@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de ruta crítica",
+  "description": "Calcula la duración del proyecto y las rutas críticas a partir de las tareas, sus duraciones y predecesoras. Consulta los inicios tempranos y tardíos y las holguras. Exporta la tabla a CSV."
+}

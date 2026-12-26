@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "주공정 경로 계산기",
+    slug: "critical-path-calculator",
+  },
+  {
+    category: "time",
     name: "Cron 표현식 생성기",
     slug: "cron-expression-generator",
   },

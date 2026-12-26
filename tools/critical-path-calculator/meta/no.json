@@ -1,0 +1,4 @@
+{
+  "name": "Beregn kritisk linje",
+  "description": "Beregn prosjektets varighet og kritiske linjer ut fra aktiviteter, varighet og avhengigheter. Sjekk tidligste og seneste start, total og fri slakk, og last ned CSV-filen."
+}

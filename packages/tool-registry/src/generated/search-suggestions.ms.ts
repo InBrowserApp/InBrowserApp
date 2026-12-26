@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Kalkulator Laluan Kritikal",
+    slug: "critical-path-calculator",
+  },
+  {
+    category: "time",
     name: "Penjana Ungkapan Cron",
     slug: "cron-expression-generator",
   },

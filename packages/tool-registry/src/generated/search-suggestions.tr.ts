@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Kritik yol hesaplayıcı (CPM)",
+    slug: "critical-path-calculator",
+  },
+  {
+    category: "time",
     name: "Cron İfadesi Oluşturucu",
     slug: "cron-expression-generator",
   },

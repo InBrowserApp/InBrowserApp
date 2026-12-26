@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna kritiska linjen",
+  "description": "Beräkna projektets längd och kritiska linjer utifrån aktiviteter, varaktighet och föregångare. Se tidigaste och senaste start, total och fri tidsmarginal och ladda ner en CSV-fil."
+}

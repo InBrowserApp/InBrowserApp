@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo del percorso critico",
+  "description": "Calcola la durata del progetto e i percorsi critici da attività, durate e predecessori. Verifica gli inizi al più presto e al più tardi e gli scorrimenti. Esporta la tabella in CSV."
+}

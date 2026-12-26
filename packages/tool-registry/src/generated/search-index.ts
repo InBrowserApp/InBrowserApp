@@ -33316,6 +33316,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "critical-path-calculator",
+    category: "time",
+    secondaryCategories: ["spreadsheet"],
+    icon: "workflow",
+    tags: [
+      "critical path method",
+      "project scheduling",
+      "CPM schedule",
+      "task dependencies",
+      "total float",
+      "free float",
+      "early start",
+      "late finish",
+      "slack time",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المسار الحرج (CPM)",
+        description:
+          "أدخل المهام ومددها والمهام السابقة لحساب مدة المشروع ومساراته الحرجة. راجع أوقات البدء المبكرة والمتأخرة والسماح الكلي والحر، ثم نزّل جدول CSV.",
+      },
+      de: {
+        name: "Kritischen Pfad berechnen",
+        description:
+          "Berechne Projektdauer und kritische Pfade aus Vorgängen, Dauern und Vorgängern. Prüfe früheste und späteste Termine sowie Gesamtpuffer und freien Puffer. Exportiere den Plan als CSV.",
+      },
+      en: {
+        name: "Critical Path Calculator",
+        description:
+          "Enter tasks, durations and predecessors to find the project duration and critical paths. Check early and late start times, total float and free float, then export a CSV.",
+      },
+      es: {
+        name: "Calculadora de ruta crítica",
+        description:
+          "Calcula la duración del proyecto y las rutas críticas a partir de las tareas, sus duraciones y predecesoras. Consulta los inicios tempranos y tardíos y las holguras. Exporta la tabla a CSV.",
+      },
+      fr: {
+        name: "Calcul du chemin critique",
+        description:
+          "Calculez la durée du projet et les chemins critiques à partir des tâches, durées et prédécesseurs. Vérifiez les dates au plus tôt et au plus tard et les marges, puis exportez le tableau en CSV.",
+      },
+      he: {
+        name: "מחשבון נתיב קריטי (CPM)",
+        description:
+          "הזינו משימות, משכי זמן ומשימות קודמות לחישוב משך הפרויקט והנתיבים הקריטיים. בדקו זמני התחלה מוקדמים ומאוחרים, מרווח כולל ומרווח חופשי והורידו קובץ CSV.",
+      },
+      hi: {
+        name: "क्रिटिकल पाथ कैलकुलेटर (CPM)",
+        description:
+          "काम, अवधि और पहले पूरे होने वाले काम दर्ज करके प्रोजेक्ट की अवधि और क्रिटिकल पाथ निकालें। शुरू होने के समय, टोटल फ़्लोट और फ़्री फ़्लोट की जाँच करें और CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Jalur Kritis",
+        description:
+          "Masukkan tugas, durasi, dan pendahulu untuk mencari jalur kritis dan durasi proyek. Lihat waktu mulai paling awal dan paling lambat, kelonggaran total dan bebas, lalu ekspor CSV.",
+      },
+      it: {
+        name: "Calcolo del percorso critico",
+        description:
+          "Calcola la durata del progetto e i percorsi critici da attività, durate e predecessori. Verifica gli inizi al più presto e al più tardi e gli scorrimenti. Esporta la tabella in CSV.",
+      },
+      ja: {
+        name: "クリティカルパス計算ツール",
+        description:
+          "タスク名、所要時間、先行タスクを入力して、プロジェクトの所要期間とクリティカルパスを算出。最早・最遅開始時刻、全余裕時間と自由余裕時間を確認し、CSVでダウンロードできます。",
+      },
+      ko: {
+        name: "주공정 경로 계산기",
+        description:
+          "작업명과 소요 기간, 선행 작업을 입력해 전체 프로젝트 기간과 주공정 경로를 계산하세요. 가장 이른 시작 시점과 가장 늦은 시작 시점, 총여유시간과 자유여유시간을 확인하고 CSV로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Laluan Kritikal",
+        description:
+          "Masukkan tugas, tempoh dan tugas terdahulu untuk mencari laluan kritikal dan tempoh projek. Semak masa mula paling awal dan paling lewat, apungan jumlah dan apungan bebas, kemudian eksport CSV.",
+      },
+      nl: {
+        name: "Het kritieke pad berekenen",
+        description:
+          "Bereken de projectduur en de kritieke paden op basis van taken, looptijden en voorgangers. Bekijk de vroegste en laatste start, de totale en vrije speling en download het CSV-bestand.",
+      },
+      no: {
+        name: "Beregn kritisk linje",
+        description:
+          "Beregn prosjektets varighet og kritiske linjer ut fra aktiviteter, varighet og avhengigheter. Sjekk tidligste og seneste start, total og fri slakk, og last ned CSV-filen.",
+      },
+      pl: {
+        name: "Kalkulator ścieżki krytycznej CPM",
+        description:
+          "Podaj zadania, czasy trwania i poprzedniki. Oblicz czas trwania projektu i ścieżki krytyczne. Sprawdź terminy oraz całkowity i swobodny zapas czasu. Pobierz CSV.",
+      },
+      pt: {
+        name: "Calculadora de caminho crítico",
+        description:
+          "Calcule a duração do projeto e os caminhos críticos com base nas tarefas, durações e predecessoras. Confira os inícios mais cedo e mais tarde, as folgas e exporte a tabela em CSV.",
+      },
+      ru: {
+        name: "Калькулятор критического пути CPM",
+        description:
+          "Введите задачи, длительность и предшественников. Рассчитайте срок проекта, критические пути, ранние и поздние сроки, общий и свободный резервы. Скачайте CSV.",
+      },
+      sv: {
+        name: "Beräkna kritiska linjen",
+        description:
+          "Beräkna projektets längd och kritiska linjer utifrån aktiviteter, varaktighet och föregångare. Se tidigaste och senaste start, total och fri tidsmarginal och ladda ner en CSV-fil.",
+      },
+      th: {
+        name: "เครื่องคำนวณเส้นทางวิกฤต",
+        description:
+          "ป้อนชื่องาน ระยะเวลา และงานก่อนหน้าเพื่อหาเส้นทางวิกฤตและระยะเวลาโครงการ ดูเวลาเริ่มเร็วที่สุดและช้าที่สุด เวลาลอยตัวรวมและเวลาลอยตัวอิสระ แล้วส่งออกเป็น CSV",
+      },
+      tr: {
+        name: "Kritik yol hesaplayıcı (CPM)",
+        description:
+          "Görevleri, süreleri ve öncülleri girerek proje süresini ve kritik yolları bulun. Erken ve geç başlangıçları, toplam ve serbest bolluğu inceleyip CSV indirin.",
+      },
+      vi: {
+        name: "Tính đường găng dự án",
+        description:
+          "Nhập công việc, thời lượng và công việc trước để tìm đường găng và thời gian hoàn thành dự án. Xem thời điểm bắt đầu sớm, muộn, dự trữ toàn phần và dự trữ tự do rồi xuất CSV.",
+      },
+      "zh-CN": {
+        name: "关键路径计算器",
+        description:
+          "输入项目任务、工期和紧前任务，计算项目总工期和关键路径。查看最早与最迟开始时间、总时差和自由时差，导出 CSV。",
+      },
+      "zh-TW": {
+        name: "要徑計算機",
+        description:
+          "輸入任務、工期及前置任務，找出專案總工期與關鍵路徑。查看最早和最晚開始時間、總浮時及自由浮時，並匯出 CSV。",
+      },
+    },
+  },
+  {
     slug: "cron-expression-generator",
     category: "time",
     icon: "clock3",

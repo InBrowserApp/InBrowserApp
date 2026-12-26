@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Tính đường găng dự án",
+    slug: "critical-path-calculator",
+  },
+  {
+    category: "time",
     name: "Trình tạo biểu thức cron",
     slug: "cron-expression-generator",
   },

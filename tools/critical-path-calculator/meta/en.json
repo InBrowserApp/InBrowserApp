@@ -1,0 +1,4 @@
+{
+  "name": "Critical Path Calculator",
+  "description": "Enter tasks, durations and predecessors to find the project duration and critical paths. Check early and late start times, total float and free float, then export a CSV."
+}

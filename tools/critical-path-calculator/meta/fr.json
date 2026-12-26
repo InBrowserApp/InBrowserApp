@@ -1,0 +1,4 @@
+{
+  "name": "Calcul du chemin critique",
+  "description": "Calculez la durée du projet et les chemins critiques à partir des tâches, durées et prédécesseurs. Vérifiez les dates au plus tôt et au plus tard et les marges, puis exportez le tableau en CSV."
+}
