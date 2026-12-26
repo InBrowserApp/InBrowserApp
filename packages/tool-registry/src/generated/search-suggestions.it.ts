@@ -678,6 +678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "Diagrammi vuoti di accordi e tastiera per chitarra",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "Esplora Bluetooth LE",
     slug: "bluetooth-le-explorer",

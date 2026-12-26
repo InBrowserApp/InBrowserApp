@@ -678,6 +678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "Diagramas de acordes y diapasón de guitarra en blanco",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "Explorador de Bluetooth LE",
     slug: "bluetooth-le-explorer",

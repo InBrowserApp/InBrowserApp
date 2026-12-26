@@ -18187,6 +18187,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["blake2b-hash-text-or-file", "blake2s-hash-text-or-file"],
   },
   {
+    slug: "blank-guitar-diagrams",
+    category: "music",
+    secondaryCategories: ["pdf"],
+    icon: "guitar",
+    tags: [
+      "blank guitar chord chart",
+      "printable fretboard",
+      "chord boxes",
+      "guitar neck diagram",
+      "left handed guitar",
+      "fingering chart",
+    ],
+    locales: {
+      ar: {
+        name: "مخططات فارغة لكوردات الغيتار ولوحة الأصابع",
+        description:
+          "اطبع مخططات فارغة للكوردات أو لوحة أصابع الغيتار على ورق A4 أو US Letter. اختر من 4 إلى 8 أوتار ونطاق الفريتات واتجاه العزف لليمين أو اليسار، ثم نزّل ملف PDF.",
+      },
+      de: {
+        name: "Leere Akkord- und Griffbrettdiagramme für Gitarre",
+        description:
+          "Drucke leere Griffbilder oder Griffbrettdiagramme für Gitarre auf A4 oder US Letter. Wähle 4–8 Saiten, Bundbereich und Spielhand. Lade das PDF herunter.",
+      },
+      en: {
+        name: "Blank Guitar Chord & Fretboard Diagrams",
+        description:
+          "Print blank guitar chord boxes or fretboard diagrams on A4 or US Letter. Choose 4–8 strings, fret range and left- or right-handed layout, then download the PDF.",
+      },
+      es: {
+        name: "Diagramas de acordes y diapasón de guitarra en blanco",
+        description:
+          "Imprime diagramas de acordes o del diapasón en A4 o Carta. Elige de 4 a 8 cuerdas, el rango de trastes y el diseño para diestros o zurdos y descarga el PDF.",
+      },
+      fr: {
+        name: "Grilles d’accords et manches de guitare vierges",
+        description:
+          "Imprimez des grilles d’accords ou des schémas de manche vierges sur A4 ou US Letter. Choisissez 4 à 8 cordes, les cases et le sens de lecture pour droitier ou gaucher, puis téléchargez le PDF.",
+      },
+      he: {
+        name: "תרשימי אקורדים וצוואר גיטרה ריקים להדפסה",
+        description:
+          "הדפיסו תרשימי אקורדים או צוואר גיטרה על נייר A4 או US Letter. בחרו 4–8 מיתרים, טווח שריגים ופריסה לימניים או לשמאליים והורידו קובץ PDF.",
+      },
+      hi: {
+        name: "गिटार के खाली कॉर्ड और फ़्रेटबोर्ड डायग्राम",
+        description:
+          "गिटार के खाली कॉर्ड या फ़्रेटबोर्ड डायग्राम A4 या US Letter पर प्रिंट करें। 4–8 तार, फ़्रेट की रेंज और दाएँ या बाएँ हाथ का लेआउट चुनकर PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Diagram Kunci Gitar dan Fretboard Kosong",
+        description:
+          "Cetak diagram kunci gitar atau fretboard kosong di kertas A4 atau US Letter. Pilih 4–8 senar, rentang fret, dan tata letak untuk pemain kidal atau nonkidal, lalu unduh PDF.",
+      },
+      it: {
+        name: "Diagrammi vuoti di accordi e tastiera per chitarra",
+        description:
+          "Stampa griglie vuote per accordi o schemi della tastiera su A4 o US Letter. Scegli da 4 a 8 corde, i tasti e il formato per destrimani o mancini, poi scarica il PDF.",
+      },
+      ja: {
+        name: "ギター用の白紙コード表・指板図",
+        description:
+          "書き込み用のギターコード表や指板図を作成。弦の本数（4～8弦）、フレットの範囲、右利き用・左利き用を選び、A4またはレターサイズのPDFをダウンロードして印刷できます。",
+      },
+      ko: {
+        name: "빈 기타 코드표와 지판 그림",
+        description:
+          "직접 그려 넣을 기타 코드표나 지판 그림을 만들어 보세요. 줄 수(4~8줄), 프렛 범위, 왼손잡이용 또는 오른손잡이용 배치를 선택하고 A4나 미국 레터 크기의 PDF로 내려받아 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Rajah Kord dan Papan Fret Gitar Kosong",
+        description:
+          "Cetak rajah kosong untuk kord atau papan fret gitar pada kertas A4 atau US Letter. Pilih 4–8 tali, julat fret dan susun atur tangan kiri atau kanan, kemudian muat turun PDF.",
+      },
+      nl: {
+        name: "Lege akkoord- en halsdiagrammen voor gitaar",
+        description:
+          "Print lege akkoorddiagrammen of schema’s van de gitaarhals op A4 of US Letter. Kies 4 tot 8 snaren, het fretbereik en de indeling voor links- of rechtshandigen en download de PDF.",
+      },
+      no: {
+        name: "Tomme grepdiagrammer og gripebrett for gitar",
+        description:
+          "Skriv ut tomme grepdiagrammer eller gripebrett på A4 eller US Letter. Velg 4–8 strenger, båndområde og visning for høyre- eller venstrehendte, og last ned PDF-filen.",
+      },
+      pl: {
+        name: "Puste diagramy akordów i gryfu gitary",
+        description:
+          "Wydrukuj puste diagramy akordów lub gryfu gitary na A4 albo US Letter. Wybierz 4–8 strun, zakres progów i układ dla prawo- lub leworęcznych. Pobierz PDF.",
+      },
+      pt: {
+        name: "Diagramas em branco de acordes e braço do violão",
+        description:
+          "Imprima diagramas em branco para violão ou guitarra em A4 ou Carta. Escolha de 4 a 8 cordas, o intervalo de casas e a orientação para destros ou canhotos e baixe o PDF.",
+      },
+      ru: {
+        name: "Пустые схемы аккордов и грифа гитары",
+        description:
+          "Распечатайте пустые схемы аккордов или грифа на A4 или US Letter. Выберите от 4 до 8 струн, диапазон ладов и вариант для правши или левши. Скачайте PDF.",
+      },
+      sv: {
+        name: "Tomma ackorddiagram och greppbrädor för gitarr",
+        description:
+          "Skriv ut tomma ackorddiagram eller greppbrädor på A4 eller US Letter. Välj 4–8 strängar, vilka band som visas och layout för höger- eller vänsterhänta. Ladda ner som PDF.",
+      },
+      th: {
+        name: "แบบฟอร์มคอร์ดและผังคอกีตาร์เปล่า",
+        description:
+          "พิมพ์ตารางคอร์ดหรือผังคอกีตาร์เปล่าลงบนกระดาษ A4 หรือ US Letter เลือกจำนวนสาย 4–8 สาย ช่วงเฟรต และแบบสำหรับคนถนัดซ้ายหรือขวา แล้วดาวน์โหลด PDF",
+      },
+      tr: {
+        name: "Boş gitar akor ve klavye şemaları",
+        description:
+          "Boş gitar akor veya klavye şemalarını A4 ya da US Letter kâğıda yazdırın. Tel sayısını (4–8), perde aralığını ve sağ veya sol el düzenini seçip PDF'yi indirin.",
+      },
+      vi: {
+        name: "Mẫu sơ đồ hợp âm và cần đàn guitar để trống",
+        description:
+          "In sơ đồ hợp âm hoặc cần đàn guitar để tự điền trên giấy A4 hoặc US Letter. Chọn 4–8 dây, khoảng ngăn đàn và bố cục cho người thuận tay trái hoặc tay phải, rồi tải PDF.",
+      },
+      "zh-CN": {
+        name: "空白吉他和弦图和指板图",
+        description:
+          "制作可打印的空白吉他和弦图或指板图。选择 4–8 根弦、品位范围和左手或右手布局，下载适合 A4 或美式 Letter 纸的 PDF。",
+      },
+      "zh-TW": {
+        name: "空白吉他和弦圖與指板圖",
+        description:
+          "自訂 4–8 弦吉他的空白和弦圖或指板圖，選擇格數範圍及左手或右手版面，下載適合 A4 或美規 Letter 紙張列印的 PDF。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: [
+      "guitar-chord-finder",
+      "guitar-scale-finder",
+      "staff-paper-generator",
+      "guitar-tab-editor",
+    ],
+  },
+  {
     slug: "bluetooth-le-explorer",
     category: "developer",
     icon: "bluetooth",
@@ -202303,6 +202441,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["blake-hashes"],
     relatedTools: ["blake2b-hash-text-or-file", "blake2s-hash-text-or-file"],
+  },
+  "blank-guitar-diagrams": {
+    slug: "blank-guitar-diagrams",
+    category: "music",
+    secondaryCategories: ["pdf"],
+    icon: "guitar",
+    tags: [
+      "blank guitar chord chart",
+      "printable fretboard",
+      "chord boxes",
+      "guitar neck diagram",
+      "left handed guitar",
+      "fingering chart",
+    ],
+    locales: {
+      ar: {
+        name: "مخططات فارغة لكوردات الغيتار ولوحة الأصابع",
+        description:
+          "اطبع مخططات فارغة للكوردات أو لوحة أصابع الغيتار على ورق A4 أو US Letter. اختر من 4 إلى 8 أوتار ونطاق الفريتات واتجاه العزف لليمين أو اليسار، ثم نزّل ملف PDF.",
+      },
+      de: {
+        name: "Leere Akkord- und Griffbrettdiagramme für Gitarre",
+        description:
+          "Drucke leere Griffbilder oder Griffbrettdiagramme für Gitarre auf A4 oder US Letter. Wähle 4–8 Saiten, Bundbereich und Spielhand. Lade das PDF herunter.",
+      },
+      en: {
+        name: "Blank Guitar Chord & Fretboard Diagrams",
+        description:
+          "Print blank guitar chord boxes or fretboard diagrams on A4 or US Letter. Choose 4–8 strings, fret range and left- or right-handed layout, then download the PDF.",
+      },
+      es: {
+        name: "Diagramas de acordes y diapasón de guitarra en blanco",
+        description:
+          "Imprime diagramas de acordes o del diapasón en A4 o Carta. Elige de 4 a 8 cuerdas, el rango de trastes y el diseño para diestros o zurdos y descarga el PDF.",
+      },
+      fr: {
+        name: "Grilles d’accords et manches de guitare vierges",
+        description:
+          "Imprimez des grilles d’accords ou des schémas de manche vierges sur A4 ou US Letter. Choisissez 4 à 8 cordes, les cases et le sens de lecture pour droitier ou gaucher, puis téléchargez le PDF.",
+      },
+      he: {
+        name: "תרשימי אקורדים וצוואר גיטרה ריקים להדפסה",
+        description:
+          "הדפיסו תרשימי אקורדים או צוואר גיטרה על נייר A4 או US Letter. בחרו 4–8 מיתרים, טווח שריגים ופריסה לימניים או לשמאליים והורידו קובץ PDF.",
+      },
+      hi: {
+        name: "गिटार के खाली कॉर्ड और फ़्रेटबोर्ड डायग्राम",
+        description:
+          "गिटार के खाली कॉर्ड या फ़्रेटबोर्ड डायग्राम A4 या US Letter पर प्रिंट करें। 4–8 तार, फ़्रेट की रेंज और दाएँ या बाएँ हाथ का लेआउट चुनकर PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Diagram Kunci Gitar dan Fretboard Kosong",
+        description:
+          "Cetak diagram kunci gitar atau fretboard kosong di kertas A4 atau US Letter. Pilih 4–8 senar, rentang fret, dan tata letak untuk pemain kidal atau nonkidal, lalu unduh PDF.",
+      },
+      it: {
+        name: "Diagrammi vuoti di accordi e tastiera per chitarra",
+        description:
+          "Stampa griglie vuote per accordi o schemi della tastiera su A4 o US Letter. Scegli da 4 a 8 corde, i tasti e il formato per destrimani o mancini, poi scarica il PDF.",
+      },
+      ja: {
+        name: "ギター用の白紙コード表・指板図",
+        description:
+          "書き込み用のギターコード表や指板図を作成。弦の本数（4～8弦）、フレットの範囲、右利き用・左利き用を選び、A4またはレターサイズのPDFをダウンロードして印刷できます。",
+      },
+      ko: {
+        name: "빈 기타 코드표와 지판 그림",
+        description:
+          "직접 그려 넣을 기타 코드표나 지판 그림을 만들어 보세요. 줄 수(4~8줄), 프렛 범위, 왼손잡이용 또는 오른손잡이용 배치를 선택하고 A4나 미국 레터 크기의 PDF로 내려받아 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Rajah Kord dan Papan Fret Gitar Kosong",
+        description:
+          "Cetak rajah kosong untuk kord atau papan fret gitar pada kertas A4 atau US Letter. Pilih 4–8 tali, julat fret dan susun atur tangan kiri atau kanan, kemudian muat turun PDF.",
+      },
+      nl: {
+        name: "Lege akkoord- en halsdiagrammen voor gitaar",
+        description:
+          "Print lege akkoorddiagrammen of schema’s van de gitaarhals op A4 of US Letter. Kies 4 tot 8 snaren, het fretbereik en de indeling voor links- of rechtshandigen en download de PDF.",
+      },
+      no: {
+        name: "Tomme grepdiagrammer og gripebrett for gitar",
+        description:
+          "Skriv ut tomme grepdiagrammer eller gripebrett på A4 eller US Letter. Velg 4–8 strenger, båndområde og visning for høyre- eller venstrehendte, og last ned PDF-filen.",
+      },
+      pl: {
+        name: "Puste diagramy akordów i gryfu gitary",
+        description:
+          "Wydrukuj puste diagramy akordów lub gryfu gitary na A4 albo US Letter. Wybierz 4–8 strun, zakres progów i układ dla prawo- lub leworęcznych. Pobierz PDF.",
+      },
+      pt: {
+        name: "Diagramas em branco de acordes e braço do violão",
+        description:
+          "Imprima diagramas em branco para violão ou guitarra em A4 ou Carta. Escolha de 4 a 8 cordas, o intervalo de casas e a orientação para destros ou canhotos e baixe o PDF.",
+      },
+      ru: {
+        name: "Пустые схемы аккордов и грифа гитары",
+        description:
+          "Распечатайте пустые схемы аккордов или грифа на A4 или US Letter. Выберите от 4 до 8 струн, диапазон ладов и вариант для правши или левши. Скачайте PDF.",
+      },
+      sv: {
+        name: "Tomma ackorddiagram och greppbrädor för gitarr",
+        description:
+          "Skriv ut tomma ackorddiagram eller greppbrädor på A4 eller US Letter. Välj 4–8 strängar, vilka band som visas och layout för höger- eller vänsterhänta. Ladda ner som PDF.",
+      },
+      th: {
+        name: "แบบฟอร์มคอร์ดและผังคอกีตาร์เปล่า",
+        description:
+          "พิมพ์ตารางคอร์ดหรือผังคอกีตาร์เปล่าลงบนกระดาษ A4 หรือ US Letter เลือกจำนวนสาย 4–8 สาย ช่วงเฟรต และแบบสำหรับคนถนัดซ้ายหรือขวา แล้วดาวน์โหลด PDF",
+      },
+      tr: {
+        name: "Boş gitar akor ve klavye şemaları",
+        description:
+          "Boş gitar akor veya klavye şemalarını A4 ya da US Letter kâğıda yazdırın. Tel sayısını (4–8), perde aralığını ve sağ veya sol el düzenini seçip PDF'yi indirin.",
+      },
+      vi: {
+        name: "Mẫu sơ đồ hợp âm và cần đàn guitar để trống",
+        description:
+          "In sơ đồ hợp âm hoặc cần đàn guitar để tự điền trên giấy A4 hoặc US Letter. Chọn 4–8 dây, khoảng ngăn đàn và bố cục cho người thuận tay trái hoặc tay phải, rồi tải PDF.",
+      },
+      "zh-CN": {
+        name: "空白吉他和弦图和指板图",
+        description:
+          "制作可打印的空白吉他和弦图或指板图。选择 4–8 根弦、品位范围和左手或右手布局，下载适合 A4 或美式 Letter 纸的 PDF。",
+      },
+      "zh-TW": {
+        name: "空白吉他和弦圖與指板圖",
+        description:
+          "自訂 4–8 弦吉他的空白和弦圖或指板圖，選擇格數範圍及左手或右手版面，下載適合 A4 或美規 Letter 紙張列印的 PDF。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: [
+      "guitar-chord-finder",
+      "guitar-scale-finder",
+      "staff-paper-generator",
+      "guitar-tab-editor",
+    ],
   },
   "bluetooth-le-explorer": {
     slug: "bluetooth-le-explorer",

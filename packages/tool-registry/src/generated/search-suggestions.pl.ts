@@ -678,6 +678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "Puste diagramy akordów i gryfu gitary",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "Eksplorator Bluetooth LE",
     slug: "bluetooth-le-explorer",

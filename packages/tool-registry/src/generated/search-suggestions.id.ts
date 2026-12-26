@@ -678,6 +678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "Diagram Kunci Gitar dan Fretboard Kosong",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "Penjelajah Bluetooth LE",
     slug: "bluetooth-le-explorer",

@@ -180,6 +180,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/blake2s-hash-text-or-file/page"),
   "blake3-hash-text-or-file": () =>
     import("@tool/blake3-hash-text-or-file/page"),
+  "blank-guitar-diagrams": () => import("@tool/blank-guitar-diagrams/page"),
   "bluetooth-le-explorer": () => import("@tool/bluetooth-le-explorer/page"),
   "blur-image": () => import("@tool/blur-image/page"),
   "bmi-calculator": () => import("@tool/bmi-calculator/page"),

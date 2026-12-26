@@ -678,6 +678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "תרשימי אקורדים וצוואר גיטרה ריקים להדפסה",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "סייר Bluetooth LE",
     slug: "bluetooth-le-explorer",
