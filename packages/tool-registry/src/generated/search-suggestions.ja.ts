@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "円すい展開図ジェネレーター",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "信頼区間計算機",
     slug: "confidence-interval-calculator",
@@ -1874,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "メールをCSVに変換",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "メールから PDF への変換ツール",
     slug: "email-to-pdf-converter",
   },
@@ -2026,6 +2036,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Excelシート分割ツール",
     slug: "excel-workbook-splitter",
+  },
+  {
+    category: "image",
+    name: "EXIFからCSVへの変換",
+    slug: "exif-to-csv-converter",
   },
   {
     category: "image",
@@ -3853,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mileage-reimbursement-calculator",
   },
   {
+    category: "3d-cad",
+    name: "フライス加工の切削速度・送り計算機",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "MIME タイプ検索",
     slug: "mime-type-lookup",
@@ -4161,6 +4181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "ODT ビューアー",
     slug: "odt-viewer",
+  },
+  {
+    category: "math",
+    name: "設備総合効率（OEE）計算機",
+    slug: "oee-calculator",
   },
   {
     category: "document",
@@ -5871,6 +5896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "時計の読み方プリント作成",
     slug: "telling-time-worksheet-generator",
+  },
+  {
+    category: "games",
+    name: "テニススコアボード",
+    slug: "tennis-scoreboard",
   },
   {
     category: "random",

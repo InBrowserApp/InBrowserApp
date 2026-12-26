@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Penjana Templat Kon",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "Kalkulator Selang Keyakinan",
     slug: "confidence-interval-calculator",
@@ -1874,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Penukar E-mel kepada CSV",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "Penukar E-mel kepada PDF",
     slug: "email-to-pdf-converter",
   },
@@ -2026,6 +2036,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Pemecah Buku Kerja Excel",
     slug: "excel-workbook-splitter",
+  },
+  {
+    category: "image",
+    name: "Penukar EXIF kepada CSV",
+    slug: "exif-to-csv-converter",
   },
   {
     category: "image",
@@ -3853,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mileage-reimbursement-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Kalkulator Kelajuan Pemotongan dan Suapan Pengilangan",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "Carian Jenis MIME",
     slug: "mime-type-lookup",
@@ -4161,6 +4181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Pemapar ODT",
     slug: "odt-viewer",
+  },
+  {
+    category: "math",
+    name: "Kalkulator OEE",
+    slug: "oee-calculator",
   },
   {
     category: "document",
@@ -5871,6 +5896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Penjana Lembaran Kerja Membaca Jam",
     slug: "telling-time-worksheet-generator",
+  },
+  {
+    category: "games",
+    name: "Papan Skor Tenis",
+    slug: "tennis-scoreboard",
   },
   {
     category: "random",

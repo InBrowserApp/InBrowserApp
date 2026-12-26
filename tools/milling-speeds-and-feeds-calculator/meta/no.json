@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for skjærehastighet og mating ved fresing",
+  "description": "Beregn spindelturtall og matehastighet ut fra fresediameter, antall skjær, skjærehastighet og mating per tann. Bytt enheter og ta hensyn til CNC-maskinens begrensninger."
+}

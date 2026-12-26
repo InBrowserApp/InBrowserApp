@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Cone Template Generator",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "Confidence Interval Calculator",
     slug: "confidence-interval-calculator",
@@ -1874,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Email to CSV Converter",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "Email to PDF Converter",
     slug: "email-to-pdf-converter",
   },
@@ -2026,6 +2036,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Excel Workbook Splitter",
     slug: "excel-workbook-splitter",
+  },
+  {
+    category: "image",
+    name: "EXIF to CSV Converter",
+    slug: "exif-to-csv-converter",
   },
   {
     category: "image",
@@ -3853,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mileage-reimbursement-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Milling Speeds and Feeds Calculator",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "MIME Type Lookup",
     slug: "mime-type-lookup",
@@ -4161,6 +4181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "ODT Viewer",
     slug: "odt-viewer",
+  },
+  {
+    category: "math",
+    name: "OEE Calculator",
+    slug: "oee-calculator",
   },
   {
     category: "document",
@@ -5871,6 +5896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Telling Time Worksheet Generator",
     slug: "telling-time-worksheet-generator",
+  },
+  {
+    category: "games",
+    name: "Tennis Scoreboard",
+    slug: "tennis-scoreboard",
   },
   {
     category: "random",

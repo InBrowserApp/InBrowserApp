@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Tạo rập hình nón",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "Máy tính khoảng tin cậy",
     slug: "confidence-interval-calculator",
@@ -1874,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Chuyển email sang CSV",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "Trình chuyển đổi email sang PDF",
     slug: "email-to-pdf-converter",
   },
@@ -2026,6 +2036,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Tách sổ làm việc Excel",
     slug: "excel-workbook-splitter",
+  },
+  {
+    category: "image",
+    name: "Chuyển EXIF sang CSV",
+    slug: "exif-to-csv-converter",
   },
   {
     category: "image",
@@ -3853,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mileage-reimbursement-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Máy tính tốc độ cắt và lượng chạy dao phay",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "Tra Cứu Loại MIME",
     slug: "mime-type-lookup",
@@ -4161,6 +4181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Trình xem ODT",
     slug: "odt-viewer",
+  },
+  {
+    category: "math",
+    name: "Tính hiệu suất thiết bị tổng thể (OEE)",
+    slug: "oee-calculator",
   },
   {
     category: "document",
@@ -5871,6 +5896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Công cụ tạo phiếu bài tập xem đồng hồ",
     slug: "telling-time-worksheet-generator",
+  },
+  {
+    category: "games",
+    name: "Bảng điểm quần vợt",
+    slug: "tennis-scoreboard",
   },
   {
     category: "random",

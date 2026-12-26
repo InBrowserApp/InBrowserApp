@@ -1,0 +1,4 @@
+{
+  "name": "EXIF till CSV",
+  "description": "Exportera fotograferingsdatum, kamerainställningar och valfria GPS-koordinater från flera foton till en CSV-fil för Excel. Fotona stannar i webbläsaren."
+}

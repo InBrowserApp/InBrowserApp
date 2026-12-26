@@ -310,6 +310,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "compound-interest-calculator": () =>
     import("@tool/compound-interest-calculator/page"),
   "concrete-calculator": () => import("@tool/concrete-calculator/page"),
+  "cone-template-generator": () => import("@tool/cone-template-generator/page"),
   "confidence-interval-calculator": () =>
     import("@tool/confidence-interval-calculator/page"),
   "cookie-parser": () => import("@tool/cookie-parser/page"),
@@ -488,6 +489,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "email-header-analyzer": () => import("@tool/email-header-analyzer/page"),
   "email-signature-generator": () =>
     import("@tool/email-signature-generator/page"),
+  "email-to-csv-converter": () => import("@tool/email-to-csv-converter/page"),
   "email-to-pdf-converter": () => import("@tool/email-to-pdf-converter/page"),
   "email-validator": () => import("@tool/email-validator/page"),
   "email-viewer": () => import("@tool/email-viewer/page"),
@@ -525,6 +527,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/excel-hyperlink-extractor/page"),
   "excel-to-ofx-converter": () => import("@tool/excel-to-ofx-converter/page"),
   "excel-workbook-splitter": () => import("@tool/excel-workbook-splitter/page"),
+  "exif-to-csv-converter": () => import("@tool/exif-to-csv-converter/page"),
   "exif-viewer": () => import("@tool/exif-viewer/page"),
   "expense-ratio-calculator": () =>
     import("@tool/expense-ratio-calculator/page"),
@@ -974,6 +977,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "midi-transposer": () => import("@tool/midi-transposer/page"),
   "mileage-reimbursement-calculator": () =>
     import("@tool/mileage-reimbursement-calculator/page"),
+  "milling-speeds-and-feeds-calculator": () =>
+    import("@tool/milling-speeds-and-feeds-calculator/page"),
   "mime-type-lookup": () => import("@tool/mime-type-lookup/page"),
   "mkv-to-mp4-converter": () => import("@tool/mkv-to-mp4-converter/page"),
   "mkv-track-extractor": () => import("@tool/mkv-track-extractor/page"),
@@ -1052,6 +1057,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "odt-docx-converter": () => import("@tool/odt-docx-converter/page"),
   "odt-to-pdf-converter": () => import("@tool/odt-to-pdf-converter/page"),
   "odt-viewer": () => import("@tool/odt-viewer/page"),
+  "oee-calculator": () => import("@tool/oee-calculator/page"),
   "ofd-invoice-extractor": () => import("@tool/ofd-invoice-extractor/page"),
   "ofd-to-pdf-converter": () => import("@tool/ofd-to-pdf-converter/page"),
   "ofd-viewer": () => import("@tool/ofd-viewer/page"),
@@ -1492,6 +1498,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/telescope-magnification-calculator/page"),
   "telling-time-worksheet-generator": () =>
     import("@tool/telling-time-worksheet-generator/page"),
+  "tennis-scoreboard": () => import("@tool/tennis-scoreboard/page"),
   "test-email-address-generator": () =>
     import("@tool/test-email-address-generator/page"),
   "test-grade-calculator": () => import("@tool/test-grade-calculator/page"),

@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "מחולל תבנית לחרוט",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "מחשבון רווח סמך",
     slug: "confidence-interval-calculator",
@@ -1874,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "ממיר דוא״ל ל-CSV",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "ממיר דוא״ל ל־PDF",
     slug: "email-to-pdf-converter",
   },
@@ -2026,6 +2036,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "פיצול חוברת עבודה של Excel",
     slug: "excel-workbook-splitter",
+  },
+  {
+    category: "image",
+    name: "ממיר EXIF ל-CSV",
+    slug: "exif-to-csv-converter",
   },
   {
     category: "image",
@@ -3853,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mileage-reimbursement-calculator",
   },
   {
+    category: "3d-cad",
+    name: "מחשבון מהירות חיתוך והזנה לכרסום",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "חיפוש סוג MIME",
     slug: "mime-type-lookup",
@@ -4161,6 +4181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "מציג ODT",
     slug: "odt-viewer",
+  },
+  {
+    category: "math",
+    name: "מחשבון יעילות ציוד כוללת (OEE)",
+    slug: "oee-calculator",
   },
   {
     category: "document",
@@ -5871,6 +5896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "מחולל דפי עבודה לקריאת שעון",
     slug: "telling-time-worksheet-generator",
+  },
+  {
+    category: "games",
+    name: "לוח תוצאות לטניס",
+    slug: "tennis-scoreboard",
   },
   {
     category: "random",

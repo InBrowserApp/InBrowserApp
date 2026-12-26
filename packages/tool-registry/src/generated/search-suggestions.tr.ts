@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Koni Şablonu Oluşturucu",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "Güven Aralığı Hesaplayıcı",
     slug: "confidence-interval-calculator",
@@ -1874,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "E-postayı CSV’ye Dönüştür",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "E-postadan PDF’ye Dönüştürücü",
     slug: "email-to-pdf-converter",
   },
@@ -2026,6 +2036,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Excel Çalışma Kitabını Sayfalara Böl",
     slug: "excel-workbook-splitter",
+  },
+  {
+    category: "image",
+    name: "EXIF → CSV Dönüştürücü",
+    slug: "exif-to-csv-converter",
   },
   {
     category: "image",
@@ -3853,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mileage-reimbursement-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Freze Kesme Hızı ve İlerleme Hesaplayıcı",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "MIME Türü Arama",
     slug: "mime-type-lookup",
@@ -4161,6 +4181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "ODT Görüntüleyici",
     slug: "odt-viewer",
+  },
+  {
+    category: "math",
+    name: "OEE Hesaplama",
+    slug: "oee-calculator",
   },
   {
     category: "document",
@@ -5871,6 +5896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Saat Okuma Çalışma Kâğıdı Oluşturucu",
     slug: "telling-time-worksheet-generator",
+  },
+  {
+    category: "games",
+    name: "Tenis Skor Tablosu",
+    slug: "tennis-scoreboard",
   },
   {
     category: "random",

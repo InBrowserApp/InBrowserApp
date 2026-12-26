@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Gerador de moldes de cone",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "Calculadora de intervalo de confiança",
     slug: "confidence-interval-calculator",
@@ -1874,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Conversor de email para CSV",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "Conversor de e-mail para PDF",
     slug: "email-to-pdf-converter",
   },
@@ -2026,6 +2036,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Dividir pasta de trabalho do Excel por planilha",
     slug: "excel-workbook-splitter",
+  },
+  {
+    category: "image",
+    name: "Conversor de EXIF para CSV",
+    slug: "exif-to-csv-converter",
   },
   {
     category: "image",
@@ -3853,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mileage-reimbursement-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Calculadora de velocidade e avanço de fresagem",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "Consulta de Tipos MIME",
     slug: "mime-type-lookup",
@@ -4161,6 +4181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Visualizador de ODT",
     slug: "odt-viewer",
+  },
+  {
+    category: "math",
+    name: "Calculadora de OEE",
+    slug: "oee-calculator",
   },
   {
     category: "document",
@@ -5871,6 +5896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Gerador de atividades sobre as horas",
     slug: "telling-time-worksheet-generator",
+  },
+  {
+    category: "games",
+    name: "Placar de tênis online",
+    slug: "tennis-scoreboard",
   },
   {
     category: "random",

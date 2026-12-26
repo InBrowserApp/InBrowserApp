@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Generatore di sagome per cono",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "Calcolatrice intervallo di confidenza",
     slug: "confidence-interval-calculator",
@@ -1874,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Convertitore email in CSV",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "Convertitore da email a PDF",
     slug: "email-to-pdf-converter",
   },
@@ -2026,6 +2036,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Dividi cartelle di lavoro Excel per foglio",
     slug: "excel-workbook-splitter",
+  },
+  {
+    category: "image",
+    name: "Convertitore da EXIF a CSV",
+    slug: "exif-to-csv-converter",
   },
   {
     category: "image",
@@ -3853,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mileage-reimbursement-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Calcolatore di velocità e avanzamento di fresatura",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "Ricerca Tipi MIME",
     slug: "mime-type-lookup",
@@ -4161,6 +4181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Visualizzatore ODT",
     slug: "odt-viewer",
+  },
+  {
+    category: "math",
+    name: "Calcolatore OEE",
+    slug: "oee-calculator",
   },
   {
     category: "document",
@@ -5871,6 +5896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Generatore di schede per imparare a leggere l’orologio",
     slug: "telling-time-worksheet-generator",
+  },
+  {
+    category: "games",
+    name: "Segnapunti tennis online",
+    slug: "tennis-scoreboard",
   },
   {
     category: "random",

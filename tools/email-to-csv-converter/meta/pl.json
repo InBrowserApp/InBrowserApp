@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter wiadomości e-mail do CSV",
+  "description": "Przekształć pliki EML, Apple Mail EMLX i Outlook MSG w jeden plik CSV. Przed pobraniem lokalnie sprawdź nadawców, odbiorców, daty, tematy i nazwy załączników."
+}

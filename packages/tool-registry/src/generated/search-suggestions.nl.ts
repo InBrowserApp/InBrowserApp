@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Kegelsjabloon maken",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "Betrouwbaarheidsinterval berekenen",
     slug: "confidence-interval-calculator",
@@ -1874,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "E-mail naar CSV",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "E-mail naar PDF-converter",
     slug: "email-to-pdf-converter",
   },
@@ -2026,6 +2036,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Excel-werkmap splitsen per werkblad",
     slug: "excel-workbook-splitter",
+  },
+  {
+    category: "image",
+    name: "EXIF naar CSV omzetten",
+    slug: "exif-to-csv-converter",
   },
   {
     category: "image",
@@ -3853,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mileage-reimbursement-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Calculator voor freessnelheid en voeding",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "MIME Type Opzoeken",
     slug: "mime-type-lookup",
@@ -4161,6 +4181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "ODT-viewer",
     slug: "odt-viewer",
+  },
+  {
+    category: "math",
+    name: "OEE-calculator",
+    slug: "oee-calculator",
   },
   {
     category: "document",
@@ -5871,6 +5896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Werkblad klokkijken maken",
     slug: "telling-time-worksheet-generator",
+  },
+  {
+    category: "games",
+    name: "Tennisscorebord",
+    slug: "tennis-scoreboard",
   },
   {
     category: "random",

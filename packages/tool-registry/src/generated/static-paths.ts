@@ -21806,6 +21806,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cone-template-generator",
+    language: "ar",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "de",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "en",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "es",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "fr",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "he",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "hi",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "id",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "it",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "ja",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "ko",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "ms",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "nl",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "no",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "pl",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "pt",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "ru",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "sv",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "th",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "tr",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "vi",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cone-template-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "confidence-interval-calculator",
     language: "ar",
   },
@@ -34410,6 +34502,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "email-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "email-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "email-to-pdf-converter",
     language: "ar",
   },
@@ -37259,6 +37443,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "excel-workbook-splitter",
+    language: "zh-TW",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "exif-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "exif-to-csv-converter",
     language: "zh-TW",
   },
   {
@@ -70842,6 +71118,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "ar",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "de",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "en",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "es",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "fr",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "he",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "hi",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "id",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "it",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "ja",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "ko",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "ms",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "nl",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "no",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "pl",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "pt",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "ru",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "sv",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "th",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "tr",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "vi",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "mime-type-lookup",
     language: "ar",
   },
@@ -76543,6 +76911,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "odt-viewer",
+    language: "zh-TW",
+  },
+  {
+    slug: "oee-calculator",
+    language: "ar",
+  },
+  {
+    slug: "oee-calculator",
+    language: "de",
+  },
+  {
+    slug: "oee-calculator",
+    language: "en",
+  },
+  {
+    slug: "oee-calculator",
+    language: "es",
+  },
+  {
+    slug: "oee-calculator",
+    language: "fr",
+  },
+  {
+    slug: "oee-calculator",
+    language: "he",
+  },
+  {
+    slug: "oee-calculator",
+    language: "hi",
+  },
+  {
+    slug: "oee-calculator",
+    language: "id",
+  },
+  {
+    slug: "oee-calculator",
+    language: "it",
+  },
+  {
+    slug: "oee-calculator",
+    language: "ja",
+  },
+  {
+    slug: "oee-calculator",
+    language: "ko",
+  },
+  {
+    slug: "oee-calculator",
+    language: "ms",
+  },
+  {
+    slug: "oee-calculator",
+    language: "nl",
+  },
+  {
+    slug: "oee-calculator",
+    language: "no",
+  },
+  {
+    slug: "oee-calculator",
+    language: "pl",
+  },
+  {
+    slug: "oee-calculator",
+    language: "pt",
+  },
+  {
+    slug: "oee-calculator",
+    language: "ru",
+  },
+  {
+    slug: "oee-calculator",
+    language: "sv",
+  },
+  {
+    slug: "oee-calculator",
+    language: "th",
+  },
+  {
+    slug: "oee-calculator",
+    language: "tr",
+  },
+  {
+    slug: "oee-calculator",
+    language: "vi",
+  },
+  {
+    slug: "oee-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "oee-calculator",
     language: "zh-TW",
   },
   {
@@ -108007,6 +108467,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "telling-time-worksheet-generator",
+    language: "zh-TW",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "ar",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "de",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "en",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "es",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "fr",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "he",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "hi",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "id",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "it",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "ja",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "ko",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "ms",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "nl",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "no",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "pl",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "pt",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "ru",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "sv",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "th",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "tr",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "vi",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "zh-CN",
+  },
+  {
+    slug: "tennis-scoreboard",
     language: "zh-TW",
   },
   {

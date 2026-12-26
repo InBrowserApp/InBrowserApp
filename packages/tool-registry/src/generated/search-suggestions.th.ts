@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "เครื่องมือสร้างแบบกรวย",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณช่วงความเชื่อมั่น",
     slug: "confidence-interval-calculator",
@@ -1874,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "แปลงอีเมลเป็น CSV",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "โปรแกรมแปลงอีเมลเป็น PDF",
     slug: "email-to-pdf-converter",
   },
@@ -2026,6 +2036,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "แยกชีต Excel เป็นไฟล์",
     slug: "excel-workbook-splitter",
+  },
+  {
+    category: "image",
+    name: "แปลง EXIF เป็น CSV",
+    slug: "exif-to-csv-converter",
   },
   {
     category: "image",
@@ -3853,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mileage-reimbursement-calculator",
   },
   {
+    category: "3d-cad",
+    name: "เครื่องคำนวณความเร็วตัดและอัตราป้อนงานกัด",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "ค้นหาประเภท MIME",
     slug: "mime-type-lookup",
@@ -4161,6 +4181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "โปรแกรมดู ODT",
     slug: "odt-viewer",
+  },
+  {
+    category: "math",
+    name: "เครื่องคำนวณ OEE",
+    slug: "oee-calculator",
   },
   {
     category: "document",
@@ -5871,6 +5896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "เครื่องสร้างใบงานการบอกเวลา",
     slug: "telling-time-worksheet-generator",
+  },
+  {
+    category: "games",
+    name: "กระดานคะแนนเทนนิส",
+    slug: "tennis-scoreboard",
   },
   {
     category: "random",

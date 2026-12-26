@@ -1,0 +1,4 @@
+{
+  "name": "OEE-Rechner",
+  "description": "Berechne die Gesamtanlageneffektivität (OEE) aus Schichtdaten. Vergleiche die Zeitverluste durch Stillstand, geringere Geschwindigkeit und fehlerhafte Teile."
+}

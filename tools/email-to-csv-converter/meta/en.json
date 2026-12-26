@@ -1,0 +1,4 @@
+{
+  "name": "Email to CSV Converter",
+  "description": "Convert EML, Apple Mail EMLX and Outlook MSG files to one CSV. Preview senders, recipients, dates, subjects and attachment names locally before downloading."
+}

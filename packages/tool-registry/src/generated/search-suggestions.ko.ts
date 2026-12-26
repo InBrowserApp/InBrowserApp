@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "원뿔 전개도 생성기",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "신뢰구간 계산기",
     slug: "confidence-interval-calculator",
@@ -1874,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "이메일 CSV 변환기",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "이메일 PDF 변환기",
     slug: "email-to-pdf-converter",
   },
@@ -2026,6 +2036,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Excel 시트 분리기",
     slug: "excel-workbook-splitter",
+  },
+  {
+    category: "image",
+    name: "EXIF를 CSV로 변환",
+    slug: "exif-to-csv-converter",
   },
   {
     category: "image",
@@ -3853,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mileage-reimbursement-calculator",
   },
   {
+    category: "3d-cad",
+    name: "밀링 절삭 속도 및 이송 계산기",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "MIME 타입 조회",
     slug: "mime-type-lookup",
@@ -4161,6 +4181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "ODT 뷰어",
     slug: "odt-viewer",
+  },
+  {
+    category: "math",
+    name: "설비종합효율(OEE) 계산기",
+    slug: "oee-calculator",
   },
   {
     category: "document",
@@ -5871,6 +5896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "시계 보기 학습지 만들기",
     slug: "telling-time-worksheet-generator",
+  },
+  {
+    category: "games",
+    name: "테니스 점수판",
+    slug: "tennis-scoreboard",
   },
   {
     category: "random",

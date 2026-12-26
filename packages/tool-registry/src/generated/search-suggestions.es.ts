@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Generador de plantillas de cono",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "Calculadora de intervalos de confianza",
     slug: "confidence-interval-calculator",
@@ -1874,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Conversor de correo a CSV",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "Convertidor de correo electrónico a PDF",
     slug: "email-to-pdf-converter",
   },
@@ -2026,6 +2036,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Dividir libros de Excel por hojas",
     slug: "excel-workbook-splitter",
+  },
+  {
+    category: "image",
+    name: "Convertidor de EXIF a CSV",
+    slug: "exif-to-csv-converter",
   },
   {
     category: "image",
@@ -3853,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mileage-reimbursement-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Calculadora de velocidad y avance de fresado",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "Consulta de Tipos MIME",
     slug: "mime-type-lookup",
@@ -4161,6 +4181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Visor de ODT",
     slug: "odt-viewer",
+  },
+  {
+    category: "math",
+    name: "Calculadora de OEE",
+    slug: "oee-calculator",
   },
   {
     category: "document",
@@ -5871,6 +5896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Generador de fichas para aprender las horas",
     slug: "telling-time-worksheet-generator",
+  },
+  {
+    category: "games",
+    name: "Marcador de tenis online",
+    slug: "tennis-scoreboard",
   },
   {
     category: "random",

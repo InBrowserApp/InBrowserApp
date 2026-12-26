@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "शंकु टेम्पलेट जनरेटर",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "विश्वास अंतराल कैलकुलेटर",
     slug: "confidence-interval-calculator",
@@ -1874,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "ईमेल से CSV कन्वर्टर",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "ईमेल से PDF कनवर्टर",
     slug: "email-to-pdf-converter",
   },
@@ -2026,6 +2036,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Excel वर्कबुक स्प्लिटर",
     slug: "excel-workbook-splitter",
+  },
+  {
+    category: "image",
+    name: "EXIF से CSV कनवर्टर",
+    slug: "exif-to-csv-converter",
   },
   {
     category: "image",
@@ -3853,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mileage-reimbursement-calculator",
   },
   {
+    category: "3d-cad",
+    name: "मिलिंग स्पीड और फ़ीड कैलकुलेटर",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "MIME प्रकार खोज",
     slug: "mime-type-lookup",
@@ -4161,6 +4181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "ODT व्यूअर",
     slug: "odt-viewer",
+  },
+  {
+    category: "math",
+    name: "OEE कैलकुलेटर",
+    slug: "oee-calculator",
   },
   {
     category: "document",
@@ -5871,6 +5896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "घड़ी पढ़ने की वर्कशीट बनाएँ",
     slug: "telling-time-worksheet-generator",
+  },
+  {
+    category: "games",
+    name: "टेनिस स्कोरबोर्ड",
+    slug: "tennis-scoreboard",
   },
   {
     category: "random",

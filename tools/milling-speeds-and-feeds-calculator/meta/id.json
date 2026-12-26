@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Kecepatan Potong dan Pemakanan Frais",
+  "description": "Hitung putaran spindel dan laju pemakanan dari diameter pahat, jumlah mata potong, kecepatan potong, dan pemakanan per gigi. Ganti satuan dan pertimbangkan batas mesin CNC."
+}

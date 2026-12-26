@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Konmallsgenerator",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "Beräkna konfidensintervall",
     slug: "confidence-interval-calculator",
@@ -1874,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "E-post till CSV",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "E-post till PDF-konverterare",
     slug: "email-to-pdf-converter",
   },
@@ -2026,6 +2036,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Dela upp Excel-arbetsbok efter blad",
     slug: "excel-workbook-splitter",
+  },
+  {
+    category: "image",
+    name: "EXIF till CSV",
+    slug: "exif-to-csv-converter",
   },
   {
     category: "image",
@@ -3853,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mileage-reimbursement-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Kalkylator för skärhastighet och matning vid fräsning",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "MIME-typsökning",
     slug: "mime-type-lookup",
@@ -4161,6 +4181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "ODT-visare",
     slug: "odt-viewer",
+  },
+  {
+    category: "math",
+    name: "TAK- och OEE-kalkylator",
+    slug: "oee-calculator",
   },
   {
     category: "document",
@@ -5871,6 +5896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Skapa arbetsblad om klockan",
     slug: "telling-time-worksheet-generator",
+  },
+  {
+    category: "games",
+    name: "Resultattavla för tennis",
+    slug: "tennis-scoreboard",
   },
   {
     category: "random",

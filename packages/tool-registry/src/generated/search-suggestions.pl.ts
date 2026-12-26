@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Generator szablonu stożka",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "Kalkulator przedziału ufności",
     slug: "confidence-interval-calculator",
@@ -1874,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Konwerter wiadomości e-mail do CSV",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "Konwerter e-maili na PDF",
     slug: "email-to-pdf-converter",
   },
@@ -2026,6 +2036,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Dzielenie skoroszytu Excel na arkusze",
     slug: "excel-workbook-splitter",
+  },
+  {
+    category: "image",
+    name: "Konwerter EXIF na CSV",
+    slug: "exif-to-csv-converter",
   },
   {
     category: "image",
@@ -3853,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mileage-reimbursement-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Kalkulator prędkości skrawania i posuwu frezowania",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "Wyszukiwanie Typów MIME",
     slug: "mime-type-lookup",
@@ -4161,6 +4181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Przeglądarka ODT",
     slug: "odt-viewer",
+  },
+  {
+    category: "math",
+    name: "Kalkulator OEE",
+    slug: "oee-calculator",
   },
   {
     category: "document",
@@ -5871,6 +5896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Generator kart pracy do nauki zegara",
     slug: "telling-time-worksheet-generator",
+  },
+  {
+    category: "games",
+    name: "Tablica wyników tenisa",
+    slug: "tennis-scoreboard",
   },
   {
     category: "random",

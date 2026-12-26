@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "مولّد قالب المخروط",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "حاسبة فترة الثقة",
     slug: "confidence-interval-calculator",
@@ -1874,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "محول البريد الإلكتروني إلى CSV",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "محوّل البريد الإلكتروني إلى PDF",
     slug: "email-to-pdf-converter",
   },
@@ -2026,6 +2036,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "تقسيم مصنف Excel",
     slug: "excel-workbook-splitter",
+  },
+  {
+    category: "image",
+    name: "محول EXIF إلى CSV",
+    slug: "exif-to-csv-converter",
   },
   {
     category: "image",
@@ -3853,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mileage-reimbursement-calculator",
   },
   {
+    category: "3d-cad",
+    name: "حاسبة سرعات القطع والتغذية للتفريز",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "البحث عن أنواع MIME",
     slug: "mime-type-lookup",
@@ -4161,6 +4181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "عارض ODT",
     slug: "odt-viewer",
+  },
+  {
+    category: "math",
+    name: "حاسبة الفعالية الإجمالية للمعدات (OEE)",
+    slug: "oee-calculator",
   },
   {
     category: "document",
@@ -5871,6 +5896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "مولّد أوراق عمل قراءة الساعة",
     slug: "telling-time-worksheet-generator",
+  },
+  {
+    category: "games",
+    name: "لوحة نتائج التنس",
+    slug: "tennis-scoreboard",
   },
   {
     category: "random",

@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di sagome per cono",
+  "description": "Crea una sagoma in scala reale per un cono o un tronco di cono usando due diametri e l’altezza verticale. Aggiungi una linguetta e scarica un PDF stampabile o un SVG modificabile."
+}

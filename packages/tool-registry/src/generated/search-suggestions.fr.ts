@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Générateur de patron de cône",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "Calculatrice d’intervalle de confiance",
     slug: "confidence-interval-calculator",
@@ -1874,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Convertisseur d’e-mails en CSV",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "Convertisseur d’e-mails en PDF",
     slug: "email-to-pdf-converter",
   },
@@ -2026,6 +2036,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Diviser un classeur Excel par feuille",
     slug: "excel-workbook-splitter",
+  },
+  {
+    category: "image",
+    name: "Convertisseur EXIF en CSV",
+    slug: "exif-to-csv-converter",
   },
   {
     category: "image",
@@ -3853,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mileage-reimbursement-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Calculateur de vitesse de coupe et d’avance en fraisage",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "Recherche de Types MIME",
     slug: "mime-type-lookup",
@@ -4161,6 +4181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Visionneuse ODT",
     slug: "odt-viewer",
+  },
+  {
+    category: "math",
+    name: "Calculateur de TRS (OEE)",
+    slug: "oee-calculator",
   },
   {
     category: "document",
@@ -5871,6 +5896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Générateur de fiches pour lire l’heure",
     slug: "telling-time-worksheet-generator",
+  },
+  {
+    category: "games",
+    name: "Tableau de score de tennis",
+    slug: "tennis-scoreboard",
   },
   {
     category: "random",

@@ -1,0 +1,4 @@
+{
+  "name": "電子郵件轉 CSV",
+  "description": "將 EML、Apple Mail EMLX 和 Outlook MSG 轉成單一 CSV，在裝置上預覽寄件者、收件者、主旨與附件名稱。"
+}

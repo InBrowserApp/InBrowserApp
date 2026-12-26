@@ -31898,6 +31898,148 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "cone-template-generator",
+    category: "3d-cad",
+    secondaryCategories: ["pdf"],
+    icon: "drafting-compass",
+    tags: [
+      "cone template",
+      "truncated cone",
+      "frustum development",
+      "cone pattern",
+      "lampshade",
+      "paper cone",
+      "cone net",
+      "party hat",
+      "tapered sleeve",
+      "SVG",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد قالب المخروط",
+        description:
+          "أنشئ قالبًا بالحجم الفعلي لمخروط أو مخروط مبتور باستخدام القطرين والارتفاع العمودي. أضف لسان لصق ونزّل ملف PDF للطباعة أو SVG قابلًا للتعديل.",
+      },
+      de: {
+        name: "Kegelvorlage erstellen",
+        description:
+          "Erstelle eine maßstabsgetreue Vorlage für einen Kegel oder Kegelstumpf aus zwei Durchmessern und der senkrechten Höhe. Ergänze eine Klebelasche und lade ein druckbares PDF oder eine bearbeitbare SVG-Datei herunter.",
+      },
+      en: {
+        name: "Cone Template Generator",
+        description:
+          "Make a full-size cone or truncated cone template from two diameters and the vertical height. Add a glue tab and download a printable PDF or editable SVG.",
+      },
+      es: {
+        name: "Generador de plantillas de cono",
+        description:
+          "Crea una plantilla a tamaño real de un cono o cono truncado a partir de dos diámetros y la altura vertical. Añade una pestaña de pegado y descarga un PDF imprimible o un SVG editable.",
+      },
+      fr: {
+        name: "Générateur de patron de cône",
+        description:
+          "Créez un patron grandeur nature de cône ou de cône tronqué à partir de deux diamètres et de la hauteur verticale. Ajoutez une languette de collage et téléchargez un PDF imprimable ou un SVG modifiable.",
+      },
+      he: {
+        name: "מחולל תבנית לחרוט",
+        description:
+          "צרו תבנית בגודל מלא לחרוט או לחרוט קטום לפי שני קטרים וגובה אנכי. הוסיפו לשונית הדבקה והורידו PDF להדפסה או SVG לעריכה.",
+      },
+      hi: {
+        name: "शंकु टेम्पलेट जनरेटर",
+        description:
+          "दो व्यास और लंबवत ऊँचाई से पूरे आकार का शंकु या छिन्नक टेम्पलेट बनाएँ। चिपकाने की पट्टी जोड़ें और प्रिंट करने योग्य PDF या संपादन योग्य SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Pola Kerucut",
+        description:
+          "Buat pola kerucut atau kerucut terpancung berukuran sebenarnya dari dua diameter dan tinggi tegak. Tambahkan lidah lem dan unduh PDF siap cetak atau SVG yang dapat diedit.",
+      },
+      it: {
+        name: "Generatore di sagome per cono",
+        description:
+          "Crea una sagoma in scala reale per un cono o un tronco di cono usando due diametri e l’altezza verticale. Aggiungi una linguetta e scarica un PDF stampabile o un SVG modificabile.",
+      },
+      ja: {
+        name: "円すい展開図ジェネレーター",
+        description:
+          "上下の直径と垂直な高さから、円すいや円すい台の原寸大の展開図を作成。のりしろを付け、印刷用PDFや編集可能なSVGをダウンロードできます。",
+      },
+      ko: {
+        name: "원뿔 전개도 생성기",
+        description:
+          "두 지름과 수직 높이로 원뿔 또는 잘린 원뿔의 실물 크기 전개도를 만드세요. 풀칠 탭을 추가하고 인쇄용 PDF 또는 편집 가능한 SVG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Templat Kon",
+        description:
+          "Bina templat kon atau kon terpancung bersaiz sebenar daripada dua diameter dan tinggi menegak. Tambah lidah gam dan muat turun PDF untuk dicetak atau SVG yang boleh disunting.",
+      },
+      nl: {
+        name: "Kegelsjabloon maken",
+        description:
+          "Maak een sjabloon op ware grootte voor een kegel of afgeknotte kegel met twee diameters en de verticale hoogte. Voeg een plakstrook toe en download een afdrukbare PDF of bewerkbare SVG.",
+      },
+      no: {
+        name: "Kjeglemalgenerator",
+        description:
+          "Lag en mal i full størrelse for en kjegle eller avkortet kjegle med to diametre og den loddrette høyden. Legg til en limflik og last ned en utskrivbar PDF eller redigerbar SVG.",
+      },
+      pl: {
+        name: "Generator szablonu stożka",
+        description:
+          "Utwórz szablon stożka lub stożka ściętego w rzeczywistym rozmiarze na podstawie dwóch średnic i wysokości pionowej. Dodaj zakładkę do klejenia i pobierz PDF do druku lub edytowalny SVG.",
+      },
+      pt: {
+        name: "Gerador de moldes de cone",
+        description:
+          "Crie um molde em tamanho real de cone ou cone truncado a partir de dois diâmetros e da altura vertical. Adicione uma aba de colagem e baixe um PDF para impressão ou um SVG editável.",
+      },
+      ru: {
+        name: "Генератор развёртки конуса",
+        description:
+          "Создайте развёртку конуса или усечённого конуса в натуральную величину по двум диаметрам и вертикальной высоте. Добавьте клапан для склейки и скачайте PDF для печати или редактируемый SVG.",
+      },
+      sv: {
+        name: "Konmallsgenerator",
+        description:
+          "Skapa en mall i full storlek för en kon eller stympad kon med två diametrar och den lodräta höjden. Lägg till en limflik och ladda ner en utskrivbar PDF eller redigerbar SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแบบกรวย",
+        description:
+          "สร้างแบบกรวยหรือกรวยตัดขนาดจริงจากเส้นผ่านศูนย์กลางสองด้านและความสูงแนวดิ่ง เพิ่มแถบทากาวแล้วดาวน์โหลด PDF สำหรับพิมพ์หรือ SVG ที่แก้ไขได้",
+      },
+      tr: {
+        name: "Koni Şablonu Oluşturucu",
+        description:
+          "İki çap ve dikey yükseklikten tam boyutlu koni veya kesik koni şablonu oluşturun. Yapıştırma payı ekleyip yazdırılabilir PDF veya düzenlenebilir SVG indirin.",
+      },
+      vi: {
+        name: "Tạo rập hình nón",
+        description:
+          "Tạo rập hình nón hoặc hình nón cụt đúng kích thước từ hai đường kính và chiều cao vuông góc. Thêm tai dán rồi tải PDF để in hoặc SVG có thể chỉnh sửa.",
+      },
+      "zh-CN": {
+        name: "圆锥展开图生成器",
+        description:
+          "根据顶径、底径和垂直高度制作原尺寸圆锥或圆台模板。添加粘合边，下载可打印的 PDF 或可编辑的 SVG。",
+      },
+      "zh-TW": {
+        name: "圓錐展開圖產生器",
+        description:
+          "依兩個直徑和垂直高度製作原尺寸圓錐或圓台模板。加入黏貼片，下載可列印的 PDF 或可編輯的 SVG。",
+      },
+    },
+    relatedTools: [
+      "pdf-tiler",
+      "tuck-end-box-dieline-generator",
+      "laser-cut-file-checker",
+      "volume-calculator",
+    ],
+  },
+  {
     slug: "confidence-interval-calculator",
     category: "math",
     icon: "chart-candlestick",
@@ -50334,6 +50476,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "email-to-csv-converter",
+    category: "document",
+    icon: "mails",
+    tags: [
+      "eml to csv",
+      "msg to csv",
+      "emlx",
+      "outlook",
+      "email to excel",
+      "email headers",
+      "batch",
+      "spreadsheet",
+      "attachments",
+    ],
+    locales: {
+      ar: {
+        name: "محول البريد الإلكتروني إلى CSV",
+        description:
+          "حوّل ملفات EML وEMLX من Apple Mail وMSG من Outlook إلى ملف CSV واحد. عاين المرسلين والمستلمين والتواريخ والمواضيع وأسماء المرفقات محليًا قبل التنزيل.",
+      },
+      de: {
+        name: "E-Mails in CSV umwandeln",
+        description:
+          "Wandle EML-, EMLX- und MSG-Dateien in eine CSV-Datei um. Prüfe Absender, Empfänger, Datum, Betreff und Namen der Anhänge vor dem Download lokal im Browser.",
+      },
+      en: {
+        name: "Email to CSV Converter",
+        description:
+          "Convert EML, Apple Mail EMLX and Outlook MSG files to one CSV. Preview senders, recipients, dates, subjects and attachment names locally before downloading.",
+      },
+      es: {
+        name: "Conversor de correo a CSV",
+        description:
+          "Convierte archivos EML, EMLX de Apple Mail y MSG de Outlook en un CSV. Previsualiza remitentes, destinatarios, fechas, asuntos y nombres de adjuntos localmente antes de descargar.",
+      },
+      fr: {
+        name: "Convertisseur d’e-mails en CSV",
+        description:
+          "Regroupez vos fichiers EML, EMLX d’Apple Mail et MSG d’Outlook en un seul CSV. Vérifiez localement les expéditeurs, destinataires, dates, objets et noms des pièces jointes.",
+      },
+      he: {
+        name: "ממיר דוא״ל ל-CSV",
+        description:
+          "המרת קובצי EML, קובצי EMLX של Apple Mail וקובצי MSG של Outlook לקובץ CSV אחד. אפשר לצפות בשולחים, בנמענים, בתאריכים, בנושאים ובשמות הקבצים המצורפים באופן מקומי לפני ההורדה.",
+      },
+      hi: {
+        name: "ईमेल से CSV कन्वर्टर",
+        description:
+          "EML, Apple Mail EMLX और Outlook MSG फ़ाइलों को एक CSV में बदलें। डाउनलोड से पहले प्रेषक, प्राप्तकर्ता और अटैचमेंट के नाम डिवाइस पर देखें।",
+      },
+      id: {
+        name: "Konverter Email ke CSV",
+        description:
+          "Ubah file EML, Apple Mail EMLX, dan Outlook MSG menjadi satu CSV. Pratinjau pengirim, penerima, subjek, dan nama lampiran di perangkat.",
+      },
+      it: {
+        name: "Convertitore email in CSV",
+        description:
+          "Converti file EML, EMLX di Apple Mail e MSG di Outlook in un unico CSV. Visualizza localmente mittenti, destinatari, date, oggetti e nomi degli allegati prima del download.",
+      },
+      ja: {
+        name: "メールをCSVに変換",
+        description:
+          "EML、Apple MailのEMLX、OutlookのMSGを1つのCSVに変換。差出人や宛先、件名、添付ファイル名を端末内で確認できます。",
+      },
+      ko: {
+        name: "이메일 CSV 변환기",
+        description:
+          "EML, Apple Mail EMLX, Outlook MSG 파일을 하나의 CSV로 변환하고 발신자, 수신자, 제목과 첨부 파일명을 기기에서 미리 확인하세요.",
+      },
+      ms: {
+        name: "Penukar E-mel kepada CSV",
+        description:
+          "Tukarkan fail EML, Apple Mail EMLX dan Outlook MSG kepada satu CSV. Pratonton pengirim, penerima, subjek dan nama lampiran pada peranti.",
+      },
+      nl: {
+        name: "E-mail naar CSV",
+        description:
+          "Converteer EML-, Apple Mail EMLX- en Outlook MSG-bestanden naar één CSV. Bekijk afzenders, ontvangers, datums, onderwerpen en namen van bijlagen lokaal voordat je downloadt.",
+      },
+      no: {
+        name: "E-post til CSV",
+        description:
+          "Konverter EML-, Apple Mail EMLX- og Outlook MSG-filer til én CSV. Forhåndsvis avsendere, mottakere, datoer, emner og vedleggsnavn lokalt før nedlasting.",
+      },
+      pl: {
+        name: "Konwerter wiadomości e-mail do CSV",
+        description:
+          "Przekształć pliki EML, Apple Mail EMLX i Outlook MSG w jeden plik CSV. Przed pobraniem lokalnie sprawdź nadawców, odbiorców, daty, tematy i nazwy załączników.",
+      },
+      pt: {
+        name: "Conversor de email para CSV",
+        description:
+          "Converta arquivos EML, EMLX do Apple Mail e MSG do Outlook em um CSV. Confira remetentes, destinatários, datas, assuntos e nomes de anexos localmente antes de baixar.",
+      },
+      ru: {
+        name: "Конвертер писем в CSV",
+        description:
+          "Преобразуйте файлы EML, EMLX из Apple Mail и MSG из Outlook в один CSV. Перед скачиванием просмотрите отправителей, получателей, даты, темы и имена вложений на своём устройстве.",
+      },
+      sv: {
+        name: "E-post till CSV",
+        description:
+          "Konvertera EML-, Apple Mail EMLX- och Outlook MSG-filer till en CSV. Förhandsgranska avsändare, mottagare, datum, ämnen och bilagors namn lokalt före nedladdning.",
+      },
+      th: {
+        name: "แปลงอีเมลเป็น CSV",
+        description:
+          "แปลงไฟล์ EML, Apple Mail EMLX และ Outlook MSG เป็น CSV เดียว พร้อมดูผู้ส่ง ผู้รับ หัวเรื่อง และชื่อไฟล์แนบบนอุปกรณ์",
+      },
+      tr: {
+        name: "E-postayı CSV’ye Dönüştür",
+        description:
+          "EML, Apple Mail EMLX ve Outlook MSG dosyalarını tek bir CSV’ye dönüştürün. Gönderenleri, alıcıları, konuları ve ek adlarını cihazınızda önizleyin.",
+      },
+      vi: {
+        name: "Chuyển email sang CSV",
+        description:
+          "Chuyển tệp EML, Apple Mail EMLX và Outlook MSG thành một CSV. Xem trước người gửi, người nhận, chủ đề và tên tệp đính kèm trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "邮件转 CSV",
+        description:
+          "将 EML、Apple 邮件的 EMLX 和 Outlook 的 MSG 文件批量转成一份 CSV 表格。在本地预览发件人、收件人、日期、主题及附件名称，再下载到电脑或手机。",
+      },
+      "zh-TW": {
+        name: "電子郵件轉 CSV",
+        description:
+          "將 EML、Apple Mail EMLX 和 Outlook MSG 轉成單一 CSV，在裝置上預覽寄件者、收件者、主旨與附件名稱。",
+      },
+    },
+    relatedGroups: ["email-files"],
+    relatedTools: [
+      "email-viewer",
+      "email-attachment-extractor",
+      "csv-to-xlsx-converter",
+    ],
+  },
+  {
     slug: "email-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -54465,6 +54746,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "spreadsheet-data-export",
       "csv-splitter",
       "xls-to-xlsx-converter",
+    ],
+  },
+  {
+    slug: "exif-to-csv-converter",
+    category: "image",
+    secondaryCategories: ["spreadsheet"],
+    icon: "camera",
+    tags: [
+      "EXIF to CSV",
+      "photo metadata",
+      "EXIF export",
+      "batch EXIF extractor",
+      "camera settings",
+      "photo inventory",
+      "GPS coordinates",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "محول EXIF إلى CSV",
+        description:
+          "صدّر تاريخ التصوير وإعدادات الكاميرا وإحداثيات GPS الاختيارية من صور متعددة إلى ملف CSV لبرنامج Excel. تبقى صورك في المتصفح.",
+      },
+      de: {
+        name: "EXIF in CSV umwandeln",
+        description:
+          "Exportiere Aufnahmedaten, Kameraeinstellungen und optional GPS-Koordinaten mehrerer Fotos als CSV für Excel. Deine Fotos bleiben im Browser.",
+      },
+      en: {
+        name: "EXIF to CSV Converter",
+        description:
+          "Export capture dates, camera settings and optional GPS coordinates from multiple photos to a CSV file for Excel. Your photos stay in your browser.",
+      },
+      es: {
+        name: "Convertidor de EXIF a CSV",
+        description:
+          "Exporta fechas de captura, ajustes de cámara y coordenadas GPS opcionales de varias fotos a un CSV para Excel. Tus fotos permanecen en el navegador.",
+      },
+      fr: {
+        name: "Convertisseur EXIF en CSV",
+        description:
+          "Exportez les dates de prise de vue, réglages de l’appareil et coordonnées GPS facultatives de plusieurs photos en CSV pour Excel. Vos photos restent dans le navigateur.",
+      },
+      he: {
+        name: "ממיר EXIF ל-CSV",
+        description:
+          "ייצאו תאריכי צילום, הגדרות מצלמה וקואורדינטות GPS לבחירה מתמונות רבות לקובץ CSV עבור Excel. התמונות נשארות בדפדפן.",
+      },
+      hi: {
+        name: "EXIF से CSV कनवर्टर",
+        description:
+          "कई फ़ोटो की तारीख, कैमरा सेटिंग और वैकल्पिक GPS निर्देशांक Excel के लिए CSV में निर्यात करें। फ़ोटो ब्राउज़र में रहती हैं।",
+      },
+      id: {
+        name: "Konverter EXIF ke CSV",
+        description:
+          "Ekspor tanggal pemotretan, pengaturan kamera, dan koordinat GPS opsional dari beberapa foto ke CSV untuk Excel. Foto tetap di browser.",
+      },
+      it: {
+        name: "Convertitore da EXIF a CSV",
+        description:
+          "Esporta date di scatto, impostazioni della fotocamera e coordinate GPS facoltative di più foto in un CSV per Excel. Le foto restano nel browser.",
+      },
+      ja: {
+        name: "EXIFからCSVへの変換",
+        description:
+          "複数の写真の撮影日時、カメラ設定、必要に応じてGPS座標をExcel用CSVに出力します。写真はブラウザ内に残ります。",
+      },
+      ko: {
+        name: "EXIF를 CSV로 변환",
+        description:
+          "여러 사진의 촬영 날짜, 카메라 설정과 선택한 GPS 좌표를 Excel용 CSV로 내보냅니다. 사진은 브라우저에 남습니다.",
+      },
+      ms: {
+        name: "Penukar EXIF kepada CSV",
+        description:
+          "Eksport tarikh rakaman, tetapan kamera dan koordinat GPS pilihan daripada beberapa foto ke CSV untuk Excel. Foto kekal dalam pelayar.",
+      },
+      nl: {
+        name: "EXIF naar CSV omzetten",
+        description:
+          "Exporteer opnamedatums, camera-instellingen en optionele gps-coördinaten van meerdere foto’s naar CSV voor Excel. Je foto’s blijven in je browser.",
+      },
+      no: {
+        name: "EXIF til CSV",
+        description:
+          "Eksporter opptaksdatoer, kamerainnstillinger og valgfrie GPS-koordinater fra flere bilder til en CSV-fil for Excel. Bildene blir i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter EXIF na CSV",
+        description:
+          "Eksportuj daty zdjęć, ustawienia aparatu i opcjonalne współrzędne GPS wielu zdjęć do pliku CSV dla Excela. Zdjęcia pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de EXIF para CSV",
+        description:
+          "Exporte datas de captura, configurações da câmera e coordenadas GPS opcionais de várias fotos para um CSV do Excel. Suas fotos permanecem no navegador.",
+      },
+      ru: {
+        name: "Конвертер EXIF в CSV",
+        description:
+          "Экспортируйте даты съёмки, настройки камеры и при необходимости координаты GPS нескольких фотографий в CSV для Excel. Фотографии остаются в браузере.",
+      },
+      sv: {
+        name: "EXIF till CSV",
+        description:
+          "Exportera fotograferingsdatum, kamerainställningar och valfria GPS-koordinater från flera foton till en CSV-fil för Excel. Fotona stannar i webbläsaren.",
+      },
+      th: {
+        name: "แปลง EXIF เป็น CSV",
+        description:
+          "ส่งออกวันที่ถ่าย การตั้งค่ากล้อง และพิกัด GPS ที่เลือกจากภาพหลายภาพเป็น CSV สำหรับ Excel ภาพยังคงอยู่ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "EXIF → CSV Dönüştürücü",
+        description:
+          "Fotoğrafların çekim tarihlerini, kamera ayarlarını ve isteğe bağlı GPS koordinatlarını Excel için CSV’ye aktarın. Fotoğraflar tarayıcıda kalır.",
+      },
+      vi: {
+        name: "Chuyển EXIF sang CSV",
+        description:
+          "Xuất ngày chụp, cài đặt máy ảnh và tọa độ GPS tùy chọn từ nhiều ảnh sang CSV cho Excel. Ảnh vẫn nằm trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "照片 EXIF 导出为 CSV",
+        description:
+          "将多张照片的拍摄日期、相机设置和可选 GPS 坐标导出为适用于 Excel 的 CSV。照片保留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "照片 EXIF 匯出為 CSV",
+        description:
+          "將多張照片的拍攝日期、相機設定和選用的 GPS 座標匯出為適用於 Excel 的 CSV。照片保留在瀏覽器中。",
+      },
+    },
+    relatedGroups: ["image-metadata"],
+    relatedTools: [
+      "exif-viewer",
+      "photo-gps-map",
+      "image-metadata-cleaner",
+      "csv-editor",
     ],
   },
   {
@@ -103056,6 +103477,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "milling-speeds-and-feeds-calculator",
+    category: "3d-cad",
+    secondaryCategories: ["science"],
+    icon: "gauge",
+    tags: [
+      "milling speeds and feeds calculator",
+      "CNC router",
+      "spindle RPM",
+      "feed rate",
+      "chip load",
+      "end mill",
+      "surface speed",
+      "SFM",
+      "IPM",
+      "machining",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة سرعات القطع والتغذية للتفريز",
+        description:
+          "احسب سرعة دوران المغزل ومعدل التغذية من قطر القاطع وعدد الأسنان وسرعة القطع والتغذية لكل سن. بدّل الوحدات وراعِ حدود ماكينة CNC.",
+      },
+      de: {
+        name: "Fräsdatenrechner für Drehzahl und Vorschub",
+        description:
+          "Berechnen Sie Spindeldrehzahl und Vorschub aus Fräserdurchmesser, Schneidenzahl, Schnittgeschwindigkeit und Vorschub pro Zahn. Wechseln Sie die Einheiten und berücksichtigen Sie die Grenzen der CNC-Maschine.",
+      },
+      en: {
+        name: "Milling Speeds and Feeds Calculator",
+        description:
+          "Calculate spindle RPM and feed rate from cutter diameter, flute count, cutting speed and chip load. Switch units and account for CNC machine limits.",
+      },
+      es: {
+        name: "Calculadora de velocidad y avance de fresado",
+        description:
+          "Calcula las revoluciones del husillo y la velocidad de avance a partir del diámetro de la fresa, el número de dientes, la velocidad de corte y el avance por diente. Cambia las unidades y considera los límites de la máquina CNC.",
+      },
+      fr: {
+        name: "Calculateur de vitesse de coupe et d’avance en fraisage",
+        description:
+          "Calculez la vitesse de broche et l’avance à partir du diamètre de la fraise, du nombre de dents, de la vitesse de coupe et de l’avance par dent. Changez d’unité et tenez compte des limites de la machine CNC.",
+      },
+      he: {
+        name: "מחשבון מהירות חיתוך והזנה לכרסום",
+        description:
+          "חישוב מהירות הציר וקצב ההזנה לפי קוטר הכלי, מספר השיניים, מהירות החיתוך וההזנה לשן. ניתן להחליף יחידות ולהביא בחשבון את מגבלות מכונת ה־CNC.",
+      },
+      hi: {
+        name: "मिलिंग स्पीड और फ़ीड कैलकुलेटर",
+        description:
+          "कटर व्यास, फ़्लूट की संख्या, कटिंग स्पीड और प्रति दाँत फ़ीड से स्पिंडल RPM और फ़ीड दर की गणना करें। इकाइयाँ बदलें और CNC मशीन की सीमाएँ ध्यान में रखें।",
+      },
+      id: {
+        name: "Kalkulator Kecepatan Potong dan Pemakanan Frais",
+        description:
+          "Hitung putaran spindel dan laju pemakanan dari diameter pahat, jumlah mata potong, kecepatan potong, dan pemakanan per gigi. Ganti satuan dan pertimbangkan batas mesin CNC.",
+      },
+      it: {
+        name: "Calcolatore di velocità e avanzamento di fresatura",
+        description:
+          "Calcola i giri del mandrino e la velocità di avanzamento dal diametro della fresa, dal numero di denti, dalla velocità di taglio e dall’avanzamento per dente. Cambia unità e considera i limiti della macchina CNC.",
+      },
+      ja: {
+        name: "フライス加工の切削速度・送り計算機",
+        description:
+          "工具径、刃数、切削速度、1刃当たりの送りから主軸回転速度と送り速度を計算します。単位の切り替えや CNC 機械の制限にも対応します。",
+      },
+      ko: {
+        name: "밀링 절삭 속도 및 이송 계산기",
+        description:
+          "공구 직경, 날 수, 절삭 속도와 날당 이송량으로 주축 회전수와 이송 속도를 계산합니다. 단위를 전환하고 CNC 기계의 한계를 고려할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kelajuan Pemotongan dan Suapan Pengilangan",
+        description:
+          "Kira kelajuan gelendong dan kadar suapan daripada diameter pemotong, bilangan mata, kelajuan pemotongan dan suapan setiap gigi. Tukar unit dan ambil kira had mesin CNC.",
+      },
+      nl: {
+        name: "Calculator voor freessnelheid en voeding",
+        description:
+          "Bereken het spiltoerental en de voedingssnelheid uit de freesdiameter, het aantal tanden, de snijsnelheid en de voeding per tand. Wissel van eenheid en houd rekening met de grenzen van de CNC-machine.",
+      },
+      no: {
+        name: "Kalkulator for skjærehastighet og mating ved fresing",
+        description:
+          "Beregn spindelturtall og matehastighet ut fra fresediameter, antall skjær, skjærehastighet og mating per tann. Bytt enheter og ta hensyn til CNC-maskinens begrensninger.",
+      },
+      pl: {
+        name: "Kalkulator prędkości skrawania i posuwu frezowania",
+        description:
+          "Oblicz prędkość obrotową wrzeciona i posuw na podstawie średnicy frezu, liczby ostrzy, prędkości skrawania i posuwu na ząb. Zmieniaj jednostki i uwzględniaj ograniczenia maszyny CNC.",
+      },
+      pt: {
+        name: "Calculadora de velocidade e avanço de fresagem",
+        description:
+          "Calcule a rotação do spindle e a velocidade de avanço a partir do diâmetro da fresa, do número de dentes, da velocidade de corte e do avanço por dente. Altere as unidades e considere os limites da máquina CNC.",
+      },
+      ru: {
+        name: "Калькулятор скорости резания и подачи при фрезеровании",
+        description:
+          "Рассчитайте частоту вращения шпинделя и подачу по диаметру фрезы, числу зубьев, скорости резания и подаче на зуб. Переключайте единицы и учитывайте ограничения станка с ЧПУ.",
+      },
+      sv: {
+        name: "Kalkylator för skärhastighet och matning vid fräsning",
+        description:
+          "Beräkna spindelvarvtal och matningshastighet utifrån fräsdiameter, antal tänder, skärhastighet och matning per tand. Byt enheter och ta hänsyn till CNC-maskinens gränser.",
+      },
+      th: {
+        name: "เครื่องคำนวณความเร็วตัดและอัตราป้อนงานกัด",
+        description:
+          "คำนวณความเร็วรอบสปินเดิลและอัตราป้อนจากเส้นผ่านศูนย์กลางดอกกัด จำนวนคมตัด ความเร็วตัด และระยะป้อนต่อฟัน พร้อมสลับหน่วยและคำนึงถึงขีดจำกัดของเครื่อง CNC",
+      },
+      tr: {
+        name: "Freze Kesme Hızı ve İlerleme Hesaplayıcı",
+        description:
+          "Kesici çapı, ağız sayısı, kesme hızı ve diş başına ilerlemeden iş mili devrini ve ilerleme hızını hesaplayın. Birimleri değiştirin ve CNC tezgâhı sınırlarını hesaba katın.",
+      },
+      vi: {
+        name: "Máy tính tốc độ cắt và lượng chạy dao phay",
+        description:
+          "Tính tốc độ trục chính và tốc độ chạy dao từ đường kính dao, số me, tốc độ cắt và lượng chạy dao mỗi răng. Chuyển đổi đơn vị và tính đến giới hạn máy CNC.",
+      },
+      "zh-CN": {
+        name: "铣削转速与进给计算器",
+        description:
+          "根据刀具直径、刃数、切削速度和每齿进给量计算主轴转速和进给速度。可切换单位并考虑 CNC 机床限制。",
+      },
+      "zh-TW": {
+        name: "銑削轉速與進給計算機",
+        description:
+          "根據刀具直徑、刃數、切削速度與每齒進給量計算主軸轉速和進給速度。可切換單位並考量 CNC 機台限制。",
+      },
+    },
+    relatedTools: [
+      "bolt-circle-calculator",
+      "cad-measurement",
+      "metal-weight-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "mime-type-lookup",
     category: "network",
     icon: "network",
@@ -111376,6 +111938,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["odt"],
     relatedTools: ["odt-to-pdf-converter"],
+  },
+  {
+    slug: "oee-calculator",
+    category: "math",
+    icon: "cog",
+    tags: [
+      "OEE calculator",
+      "overall equipment effectiveness",
+      "manufacturing",
+      "downtime",
+      "ideal cycle time",
+      "availability",
+      "performance",
+      "quality loss",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الفعالية الإجمالية للمعدات (OEE)",
+        description:
+          "احسب الفعالية الإجمالية للمعدات والتوافر والأداء والجودة من بيانات الوردية. قارن بالدقائق خسائر التوقف وانخفاض السرعة وعيوب الإنتاج.",
+      },
+      de: {
+        name: "OEE-Rechner",
+        description:
+          "Berechne die Gesamtanlageneffektivität (OEE) aus Schichtdaten. Vergleiche die Zeitverluste durch Stillstand, geringere Geschwindigkeit und fehlerhafte Teile.",
+      },
+      en: {
+        name: "OEE Calculator",
+        description:
+          "Calculate overall equipment effectiveness (OEE), availability, performance and quality from shift data. Compare downtime, speed and quality losses in minutes.",
+      },
+      es: {
+        name: "Calculadora de OEE",
+        description:
+          "Calcula el OEE, la disponibilidad, el rendimiento y la calidad por turno. Compara los minutos perdidos por paradas, menor velocidad y defectos.",
+      },
+      fr: {
+        name: "Calculateur de TRS (OEE)",
+        description:
+          "Calculez le taux de rendement synthétique par poste. Comparez en minutes les pertes dues aux arrêts, aux ralentissements et aux défauts.",
+      },
+      he: {
+        name: "מחשבון יעילות ציוד כוללת (OEE)",
+        description:
+          "חשבו את יעילות הציוד הכוללת, הזמינות, הביצועים והאיכות לפי נתוני המשמרת. השוו כמה דקות אבדו בגלל עצירות, ירידה במהירות ופגמים.",
+      },
+      hi: {
+        name: "OEE कैलकुलेटर",
+        description:
+          "शिफ़्ट के आँकड़ों से समग्र उपकरण प्रभावशीलता (OEE), उपलब्धता, प्रदर्शन और गुणवत्ता निकालें। मशीन रुकने, गति घटने और खराब उत्पादों से हुए नुकसान की तुलना मिनटों में करें।",
+      },
+      id: {
+        name: "Kalkulator OEE",
+        description:
+          "Hitung efektivitas peralatan secara keseluruhan (OEE), ketersediaan, kinerja, dan kualitas per sif. Bandingkan kerugian akibat mesin berhenti, penurunan kecepatan, dan cacat dalam menit.",
+      },
+      it: {
+        name: "Calcolatore OEE",
+        description:
+          "Calcola l’OEE, disponibilità, prestazioni e qualità per turno. Confronta i minuti persi per fermi, rallentamenti e difetti.",
+      },
+      ja: {
+        name: "設備総合効率（OEE）計算機",
+        description:
+          "シフトの実績から設備総合効率（OEE）、時間稼働率、性能稼働率、良品率を計算。停止、速度低下、不良によるロスを分単位で比較できます。",
+      },
+      ko: {
+        name: "설비종합효율(OEE) 계산기",
+        description:
+          "교대조별 생산 실적으로 설비종합효율(OEE), 시간가동률, 성능가동률, 양품률을 계산하세요. 정지, 속도 저하, 불량에 따른 손실을 분 단위로 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator OEE",
+        description:
+          "Kira keberkesanan keseluruhan peralatan (OEE), ketersediaan, prestasi dan kualiti mengikut syif. Bandingkan kehilangan masa akibat mesin berhenti, kelajuan berkurang dan kecacatan dalam minit.",
+      },
+      nl: {
+        name: "OEE-calculator",
+        description:
+          "Bereken de OEE, beschikbaarheid, prestatie en kwaliteit per ploegendienst. Vergelijk de tijd die je verliest door stilstand, lagere snelheid en afkeur.",
+      },
+      no: {
+        name: "OEE-kalkulator",
+        description:
+          "Beregn total utstyrseffektivitet, tilgjengelighet, ytelse og kvalitet for et skift. Sammenlign tap i minutter på grunn av stopp, lavere hastighet og feil.",
+      },
+      pl: {
+        name: "Kalkulator OEE",
+        description:
+          "Oblicz całkowitą efektywność wyposażenia (OEE), dostępność, wydajność i jakość na podstawie danych ze zmiany. Porównaj straty czasu z powodu przestojów, spadku prędkości i wad.",
+      },
+      pt: {
+        name: "Calculadora de OEE",
+        description:
+          "Calcule o OEE, a disponibilidade, a performance e a qualidade por turno. Compare as perdas por paradas, velocidade e defeitos em minutos.",
+      },
+      ru: {
+        name: "Калькулятор OEE",
+        description:
+          "Рассчитайте общую эффективность оборудования (OEE), доступность, производительность и качество за смену. Сравните потери от простоев, снижения скорости и брака в минутах.",
+      },
+      sv: {
+        name: "TAK- och OEE-kalkylator",
+        description:
+          "Beräkna TAK (OEE), tillgänglighet, anläggningsutnyttjande och kvalitet för ett skift. Jämför förluster på grund av stopp, lägre takt och fel i minuter.",
+      },
+      th: {
+        name: "เครื่องคำนวณ OEE",
+        description:
+          "คำนวณประสิทธิผลโดยรวมของเครื่องจักร (OEE) อัตราการเดินเครื่อง ประสิทธิภาพการเดินเครื่อง และอัตราคุณภาพจากข้อมูลรายกะ เปรียบเทียบเวลาสูญเสียเป็นนาที",
+      },
+      tr: {
+        name: "OEE Hesaplama",
+        description:
+          "Vardiya verileriyle toplam ekipman etkinliğini (OEE), kullanılabilirliği, performansı ve kaliteyi hesaplayın. Duruş, hız ve kalite kayıplarını dakika bazında karşılaştırın.",
+      },
+      vi: {
+        name: "Tính hiệu suất thiết bị tổng thể (OEE)",
+        description:
+          "Tính OEE, tỷ lệ sẵn sàng, hiệu suất và tỷ lệ chất lượng từ dữ liệu ca sản xuất. So sánh thời gian tổn thất do dừng máy, giảm tốc độ và sản phẩm lỗi theo phút.",
+      },
+      "zh-CN": {
+        name: "设备综合效率（OEE）计算器",
+        description:
+          "根据班次数据计算设备综合效率（OEE）、时间开动率、性能开动率和合格品率，按分钟比较停机、降速和质量损失。",
+      },
+      "zh-TW": {
+        name: "設備綜合效率（OEE）計算機",
+        description:
+          "依班別資料計算設備綜合效率（OEE）、時間稼動率、性能稼動率和良率，以分鐘比較停機、降速和品質損失。",
+      },
+    },
+    relatedTools: [
+      "work-hours-calculator",
+      "weighted-average-calculator",
+      "pareto-chart-maker",
+      "rotating-shift-schedule-generator",
+    ],
   },
   {
     slug: "ofd-invoice-extractor",
@@ -157396,6 +158096,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "online-clock",
       "flashcard-maker",
       "multiplication-chart",
+    ],
+  },
+  {
+    slug: "tennis-scoreboard",
+    category: "games",
+    icon: "tennis-ball",
+    tags: [
+      "tennis scoreboard",
+      "tennis score keeper",
+      "tennis scoring",
+      "tiebreak",
+      "deuce",
+      "singles",
+      "tennis counter",
+    ],
+    locales: {
+      ar: {
+        name: "لوحة نتائج التنس",
+        description:
+          "سجّل نقاط مباراة تنس فردي يفوز بها من يحسم مجموعتين من ثلاث. تابع الأشواط والمجموعات والتعادل والأفضلية وشوط كسر التعادل والمرسل التالي. تراجع عن نقطة أو اعرض النتيجة بملء الشاشة.",
+      },
+      de: {
+        name: "Tennis-Zähltafel",
+        description:
+          "Zähle per Fingertipp ein Tennis-Einzel auf zwei Gewinnsätze. Behalte Punkte, Spiele, Sätze, Einstand, Tiebreak und Aufschlag im Blick. Mit Punktkorrektur und Vollbild.",
+      },
+      en: {
+        name: "Tennis Scoreboard",
+        description:
+          "Tap to keep score in a best-of-three singles match. Track points, games, sets, deuce, tiebreaks and the next server. Undo a point or go full screen.",
+      },
+      es: {
+        name: "Marcador de tenis online",
+        description:
+          "Lleva el marcador de un partido individual al mejor de tres sets. Sigue puntos, juegos, iguales, desempates y turnos de saque. Deshaz un punto o usa la pantalla completa.",
+      },
+      fr: {
+        name: "Tableau de score de tennis",
+        description:
+          "Comptez les points d’un simple en deux sets gagnants. Suivez les jeux, les sets, les égalités, les jeux décisifs et le service. Annulez un point ou passez en plein écran.",
+      },
+      he: {
+        name: "לוח תוצאות לטניס",
+        description:
+          "עקבו בלחיצה אחר משחק יחידים בשיטת הטוב משלוש מערכות. צפו בנקודות, במשחקונים, בשוויון, בשובר השוויון ובתור ההגשה. אפשר לבטל נקודה ולעבור למסך מלא.",
+      },
+      hi: {
+        name: "टेनिस स्कोरबोर्ड",
+        description:
+          "तीन सेट में से दो जीतने वाले सिंगल्स मैच का स्कोर टैप करके रखें। पॉइंट, गेम, सेट, ड्यूस, टाईब्रेक और अगली सर्विस देखें। पिछला पॉइंट हटाएँ या फ़ुल स्क्रीन में देखें।",
+      },
+      id: {
+        name: "Papan Skor Tenis",
+        description:
+          "Catat skor tenis tunggal dengan dua kemenangan set dari maksimal tiga set. Pantau poin, gim, set, deuce, tiebreak, dan giliran servis. Batalkan poin atau gunakan layar penuh.",
+      },
+      it: {
+        name: "Segnapunti tennis online",
+        description:
+          "Tieni il punteggio del singolare al meglio dei tre set. Segui punti, giochi, parità, tie-break e turni di servizio. Annulla un punto o passa a schermo intero.",
+      },
+      ja: {
+        name: "テニススコアボード",
+        description:
+          "3 セットマッチ（2 セット先取）のシングルスをタップで記録。ポイント、ゲーム、セット、デュース、タイブレーク、次のサーバーを確認できます。得点の取り消しと全画面表示にも対応。",
+      },
+      ko: {
+        name: "테니스 점수판",
+        description:
+          "3세트 2선승제 단식 경기의 점수를 탭으로 기록하세요. 포인트, 게임, 세트, 듀스, 타이브레이크와 다음 서버를 확인하고 점수 취소나 전체 화면을 이용할 수 있습니다.",
+      },
+      ms: {
+        name: "Papan Skor Tenis",
+        description:
+          "Catat mata perlawanan perseorangan dengan dua kemenangan set daripada maksimum tiga set. Ikuti mata, permainan, set, deuce, pemecah seri dan giliran servis. Batalkan mata atau gunakan skrin penuh.",
+      },
+      nl: {
+        name: "Tennisscorebord",
+        description:
+          "Houd met één tik de stand bij in het enkelspel om twee gewonnen sets. Volg punten, games, sets, deuce, tiebreaks en de servicebeurt. Maak een punt ongedaan of gebruik volledig scherm.",
+      },
+      no: {
+        name: "Resultattavle for tennis",
+        description:
+          "Trykk for å føre poeng i en singlekamp best av tre sett. Følg poeng, game, sett, deuce, tiebreak og hvem som server. Angre et poeng eller bruk fullskjerm.",
+      },
+      pl: {
+        name: "Tablica wyników tenisa",
+        description:
+          "Zapisuj punkty w singlu do dwóch wygranych setów. Śledź gemy, sety, równowagi, tie-breaki i kolejność serwowania. Cofnij punkt lub włącz pełny ekran.",
+      },
+      pt: {
+        name: "Placar de tênis online",
+        description:
+          "Marque os pontos de uma partida de simples em melhor de três sets. Acompanhe games, sets, iguais, tie-breaks e quem saca. Desfaça um ponto ou use a tela cheia.",
+      },
+      ru: {
+        name: "Табло для большого тенниса",
+        description:
+          "Ведите счёт в одиночном матче до двух выигранных сетов. Следите за очками, геймами, сетами, тай-брейками и подачей. Отменяйте очки или включайте полноэкранный режим.",
+      },
+      sv: {
+        name: "Resultattavla för tennis",
+        description:
+          "Tryck för att räkna poäng i singel bäst av tre set. Följ poäng, game, set, lika, tiebreak och vem som servar. Ångra en poäng eller visa tavlan i helskärm.",
+      },
+      th: {
+        name: "กระดานคะแนนเทนนิส",
+        description:
+          "แตะเพื่อบันทึกคะแนนเทนนิสประเภทเดี่ยวแบบชนะ 2 ใน 3 เซต ติดตามแต้ม เกม เซต ดิวซ์ ไทเบรก และผู้เสิร์ฟคนถัดไป ย้อนแต้มล่าสุดหรือเปิดเต็มหน้าจอได้",
+      },
+      tr: {
+        name: "Tenis Skor Tablosu",
+        description:
+          "İki set kazananın galip geldiği tekler maçında dokunarak skor tutun. Puanları, oyunları, setleri, beraberliği, tie-break’i ve servis sırasını izleyin. Puanı geri alın veya tam ekranı açın.",
+      },
+      vi: {
+        name: "Bảng điểm quần vợt",
+        description:
+          "Chạm để ghi điểm trận tennis đơn thắng hai trong ba set. Theo dõi điểm, game, set, lợi đều, tie-break và lượt giao bóng. Hoàn tác điểm hoặc xem toàn màn hình.",
+      },
+      "zh-CN": {
+        name: "网球计分板",
+        description:
+          "轻点记录三盘两胜制网球单打比分。自动跟踪每分、局数、盘数、平分、占先、抢七和下一分发球方。支持撤销上一分、交换两侧和全屏显示。",
+      },
+      "zh-TW": {
+        name: "網球計分板",
+        description:
+          "輕點記錄三盤兩勝制網球單打比分。自動追蹤每一分、局數、盤數、平分、佔先、搶七與下一分發球方。支援復原上一分、交換兩側及全螢幕顯示。",
+      },
+    },
+    relatedTools: [
+      "online-scoreboard",
+      "tournament-bracket-scheduler",
+      "stopwatch",
     ],
   },
   {
@@ -211566,6 +212402,148 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "tile-layout-planner",
     ],
   },
+  "cone-template-generator": {
+    slug: "cone-template-generator",
+    category: "3d-cad",
+    secondaryCategories: ["pdf"],
+    icon: "drafting-compass",
+    tags: [
+      "cone template",
+      "truncated cone",
+      "frustum development",
+      "cone pattern",
+      "lampshade",
+      "paper cone",
+      "cone net",
+      "party hat",
+      "tapered sleeve",
+      "SVG",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد قالب المخروط",
+        description:
+          "أنشئ قالبًا بالحجم الفعلي لمخروط أو مخروط مبتور باستخدام القطرين والارتفاع العمودي. أضف لسان لصق ونزّل ملف PDF للطباعة أو SVG قابلًا للتعديل.",
+      },
+      de: {
+        name: "Kegelvorlage erstellen",
+        description:
+          "Erstelle eine maßstabsgetreue Vorlage für einen Kegel oder Kegelstumpf aus zwei Durchmessern und der senkrechten Höhe. Ergänze eine Klebelasche und lade ein druckbares PDF oder eine bearbeitbare SVG-Datei herunter.",
+      },
+      en: {
+        name: "Cone Template Generator",
+        description:
+          "Make a full-size cone or truncated cone template from two diameters and the vertical height. Add a glue tab and download a printable PDF or editable SVG.",
+      },
+      es: {
+        name: "Generador de plantillas de cono",
+        description:
+          "Crea una plantilla a tamaño real de un cono o cono truncado a partir de dos diámetros y la altura vertical. Añade una pestaña de pegado y descarga un PDF imprimible o un SVG editable.",
+      },
+      fr: {
+        name: "Générateur de patron de cône",
+        description:
+          "Créez un patron grandeur nature de cône ou de cône tronqué à partir de deux diamètres et de la hauteur verticale. Ajoutez une languette de collage et téléchargez un PDF imprimable ou un SVG modifiable.",
+      },
+      he: {
+        name: "מחולל תבנית לחרוט",
+        description:
+          "צרו תבנית בגודל מלא לחרוט או לחרוט קטום לפי שני קטרים וגובה אנכי. הוסיפו לשונית הדבקה והורידו PDF להדפסה או SVG לעריכה.",
+      },
+      hi: {
+        name: "शंकु टेम्पलेट जनरेटर",
+        description:
+          "दो व्यास और लंबवत ऊँचाई से पूरे आकार का शंकु या छिन्नक टेम्पलेट बनाएँ। चिपकाने की पट्टी जोड़ें और प्रिंट करने योग्य PDF या संपादन योग्य SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Pola Kerucut",
+        description:
+          "Buat pola kerucut atau kerucut terpancung berukuran sebenarnya dari dua diameter dan tinggi tegak. Tambahkan lidah lem dan unduh PDF siap cetak atau SVG yang dapat diedit.",
+      },
+      it: {
+        name: "Generatore di sagome per cono",
+        description:
+          "Crea una sagoma in scala reale per un cono o un tronco di cono usando due diametri e l’altezza verticale. Aggiungi una linguetta e scarica un PDF stampabile o un SVG modificabile.",
+      },
+      ja: {
+        name: "円すい展開図ジェネレーター",
+        description:
+          "上下の直径と垂直な高さから、円すいや円すい台の原寸大の展開図を作成。のりしろを付け、印刷用PDFや編集可能なSVGをダウンロードできます。",
+      },
+      ko: {
+        name: "원뿔 전개도 생성기",
+        description:
+          "두 지름과 수직 높이로 원뿔 또는 잘린 원뿔의 실물 크기 전개도를 만드세요. 풀칠 탭을 추가하고 인쇄용 PDF 또는 편집 가능한 SVG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Templat Kon",
+        description:
+          "Bina templat kon atau kon terpancung bersaiz sebenar daripada dua diameter dan tinggi menegak. Tambah lidah gam dan muat turun PDF untuk dicetak atau SVG yang boleh disunting.",
+      },
+      nl: {
+        name: "Kegelsjabloon maken",
+        description:
+          "Maak een sjabloon op ware grootte voor een kegel of afgeknotte kegel met twee diameters en de verticale hoogte. Voeg een plakstrook toe en download een afdrukbare PDF of bewerkbare SVG.",
+      },
+      no: {
+        name: "Kjeglemalgenerator",
+        description:
+          "Lag en mal i full størrelse for en kjegle eller avkortet kjegle med to diametre og den loddrette høyden. Legg til en limflik og last ned en utskrivbar PDF eller redigerbar SVG.",
+      },
+      pl: {
+        name: "Generator szablonu stożka",
+        description:
+          "Utwórz szablon stożka lub stożka ściętego w rzeczywistym rozmiarze na podstawie dwóch średnic i wysokości pionowej. Dodaj zakładkę do klejenia i pobierz PDF do druku lub edytowalny SVG.",
+      },
+      pt: {
+        name: "Gerador de moldes de cone",
+        description:
+          "Crie um molde em tamanho real de cone ou cone truncado a partir de dois diâmetros e da altura vertical. Adicione uma aba de colagem e baixe um PDF para impressão ou um SVG editável.",
+      },
+      ru: {
+        name: "Генератор развёртки конуса",
+        description:
+          "Создайте развёртку конуса или усечённого конуса в натуральную величину по двум диаметрам и вертикальной высоте. Добавьте клапан для склейки и скачайте PDF для печати или редактируемый SVG.",
+      },
+      sv: {
+        name: "Konmallsgenerator",
+        description:
+          "Skapa en mall i full storlek för en kon eller stympad kon med två diametrar och den lodräta höjden. Lägg till en limflik och ladda ner en utskrivbar PDF eller redigerbar SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแบบกรวย",
+        description:
+          "สร้างแบบกรวยหรือกรวยตัดขนาดจริงจากเส้นผ่านศูนย์กลางสองด้านและความสูงแนวดิ่ง เพิ่มแถบทากาวแล้วดาวน์โหลด PDF สำหรับพิมพ์หรือ SVG ที่แก้ไขได้",
+      },
+      tr: {
+        name: "Koni Şablonu Oluşturucu",
+        description:
+          "İki çap ve dikey yükseklikten tam boyutlu koni veya kesik koni şablonu oluşturun. Yapıştırma payı ekleyip yazdırılabilir PDF veya düzenlenebilir SVG indirin.",
+      },
+      vi: {
+        name: "Tạo rập hình nón",
+        description:
+          "Tạo rập hình nón hoặc hình nón cụt đúng kích thước từ hai đường kính và chiều cao vuông góc. Thêm tai dán rồi tải PDF để in hoặc SVG có thể chỉnh sửa.",
+      },
+      "zh-CN": {
+        name: "圆锥展开图生成器",
+        description:
+          "根据顶径、底径和垂直高度制作原尺寸圆锥或圆台模板。添加粘合边，下载可打印的 PDF 或可编辑的 SVG。",
+      },
+      "zh-TW": {
+        name: "圓錐展開圖產生器",
+        description:
+          "依兩個直徑和垂直高度製作原尺寸圓錐或圓台模板。加入黏貼片，下載可列印的 PDF 或可編輯的 SVG。",
+      },
+    },
+    relatedTools: [
+      "pdf-tiler",
+      "tuck-end-box-dieline-generator",
+      "laser-cut-file-checker",
+      "volume-calculator",
+    ],
+  },
   "confidence-interval-calculator": {
     slug: "confidence-interval-calculator",
     category: "math",
@@ -230002,6 +230980,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "online-signature-maker",
     ],
   },
+  "email-to-csv-converter": {
+    slug: "email-to-csv-converter",
+    category: "document",
+    icon: "mails",
+    tags: [
+      "eml to csv",
+      "msg to csv",
+      "emlx",
+      "outlook",
+      "email to excel",
+      "email headers",
+      "batch",
+      "spreadsheet",
+      "attachments",
+    ],
+    locales: {
+      ar: {
+        name: "محول البريد الإلكتروني إلى CSV",
+        description:
+          "حوّل ملفات EML وEMLX من Apple Mail وMSG من Outlook إلى ملف CSV واحد. عاين المرسلين والمستلمين والتواريخ والمواضيع وأسماء المرفقات محليًا قبل التنزيل.",
+      },
+      de: {
+        name: "E-Mails in CSV umwandeln",
+        description:
+          "Wandle EML-, EMLX- und MSG-Dateien in eine CSV-Datei um. Prüfe Absender, Empfänger, Datum, Betreff und Namen der Anhänge vor dem Download lokal im Browser.",
+      },
+      en: {
+        name: "Email to CSV Converter",
+        description:
+          "Convert EML, Apple Mail EMLX and Outlook MSG files to one CSV. Preview senders, recipients, dates, subjects and attachment names locally before downloading.",
+      },
+      es: {
+        name: "Conversor de correo a CSV",
+        description:
+          "Convierte archivos EML, EMLX de Apple Mail y MSG de Outlook en un CSV. Previsualiza remitentes, destinatarios, fechas, asuntos y nombres de adjuntos localmente antes de descargar.",
+      },
+      fr: {
+        name: "Convertisseur d’e-mails en CSV",
+        description:
+          "Regroupez vos fichiers EML, EMLX d’Apple Mail et MSG d’Outlook en un seul CSV. Vérifiez localement les expéditeurs, destinataires, dates, objets et noms des pièces jointes.",
+      },
+      he: {
+        name: "ממיר דוא״ל ל-CSV",
+        description:
+          "המרת קובצי EML, קובצי EMLX של Apple Mail וקובצי MSG של Outlook לקובץ CSV אחד. אפשר לצפות בשולחים, בנמענים, בתאריכים, בנושאים ובשמות הקבצים המצורפים באופן מקומי לפני ההורדה.",
+      },
+      hi: {
+        name: "ईमेल से CSV कन्वर्टर",
+        description:
+          "EML, Apple Mail EMLX और Outlook MSG फ़ाइलों को एक CSV में बदलें। डाउनलोड से पहले प्रेषक, प्राप्तकर्ता और अटैचमेंट के नाम डिवाइस पर देखें।",
+      },
+      id: {
+        name: "Konverter Email ke CSV",
+        description:
+          "Ubah file EML, Apple Mail EMLX, dan Outlook MSG menjadi satu CSV. Pratinjau pengirim, penerima, subjek, dan nama lampiran di perangkat.",
+      },
+      it: {
+        name: "Convertitore email in CSV",
+        description:
+          "Converti file EML, EMLX di Apple Mail e MSG di Outlook in un unico CSV. Visualizza localmente mittenti, destinatari, date, oggetti e nomi degli allegati prima del download.",
+      },
+      ja: {
+        name: "メールをCSVに変換",
+        description:
+          "EML、Apple MailのEMLX、OutlookのMSGを1つのCSVに変換。差出人や宛先、件名、添付ファイル名を端末内で確認できます。",
+      },
+      ko: {
+        name: "이메일 CSV 변환기",
+        description:
+          "EML, Apple Mail EMLX, Outlook MSG 파일을 하나의 CSV로 변환하고 발신자, 수신자, 제목과 첨부 파일명을 기기에서 미리 확인하세요.",
+      },
+      ms: {
+        name: "Penukar E-mel kepada CSV",
+        description:
+          "Tukarkan fail EML, Apple Mail EMLX dan Outlook MSG kepada satu CSV. Pratonton pengirim, penerima, subjek dan nama lampiran pada peranti.",
+      },
+      nl: {
+        name: "E-mail naar CSV",
+        description:
+          "Converteer EML-, Apple Mail EMLX- en Outlook MSG-bestanden naar één CSV. Bekijk afzenders, ontvangers, datums, onderwerpen en namen van bijlagen lokaal voordat je downloadt.",
+      },
+      no: {
+        name: "E-post til CSV",
+        description:
+          "Konverter EML-, Apple Mail EMLX- og Outlook MSG-filer til én CSV. Forhåndsvis avsendere, mottakere, datoer, emner og vedleggsnavn lokalt før nedlasting.",
+      },
+      pl: {
+        name: "Konwerter wiadomości e-mail do CSV",
+        description:
+          "Przekształć pliki EML, Apple Mail EMLX i Outlook MSG w jeden plik CSV. Przed pobraniem lokalnie sprawdź nadawców, odbiorców, daty, tematy i nazwy załączników.",
+      },
+      pt: {
+        name: "Conversor de email para CSV",
+        description:
+          "Converta arquivos EML, EMLX do Apple Mail e MSG do Outlook em um CSV. Confira remetentes, destinatários, datas, assuntos e nomes de anexos localmente antes de baixar.",
+      },
+      ru: {
+        name: "Конвертер писем в CSV",
+        description:
+          "Преобразуйте файлы EML, EMLX из Apple Mail и MSG из Outlook в один CSV. Перед скачиванием просмотрите отправителей, получателей, даты, темы и имена вложений на своём устройстве.",
+      },
+      sv: {
+        name: "E-post till CSV",
+        description:
+          "Konvertera EML-, Apple Mail EMLX- och Outlook MSG-filer till en CSV. Förhandsgranska avsändare, mottagare, datum, ämnen och bilagors namn lokalt före nedladdning.",
+      },
+      th: {
+        name: "แปลงอีเมลเป็น CSV",
+        description:
+          "แปลงไฟล์ EML, Apple Mail EMLX และ Outlook MSG เป็น CSV เดียว พร้อมดูผู้ส่ง ผู้รับ หัวเรื่อง และชื่อไฟล์แนบบนอุปกรณ์",
+      },
+      tr: {
+        name: "E-postayı CSV’ye Dönüştür",
+        description:
+          "EML, Apple Mail EMLX ve Outlook MSG dosyalarını tek bir CSV’ye dönüştürün. Gönderenleri, alıcıları, konuları ve ek adlarını cihazınızda önizleyin.",
+      },
+      vi: {
+        name: "Chuyển email sang CSV",
+        description:
+          "Chuyển tệp EML, Apple Mail EMLX và Outlook MSG thành một CSV. Xem trước người gửi, người nhận, chủ đề và tên tệp đính kèm trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "邮件转 CSV",
+        description:
+          "将 EML、Apple 邮件的 EMLX 和 Outlook 的 MSG 文件批量转成一份 CSV 表格。在本地预览发件人、收件人、日期、主题及附件名称，再下载到电脑或手机。",
+      },
+      "zh-TW": {
+        name: "電子郵件轉 CSV",
+        description:
+          "將 EML、Apple Mail EMLX 和 Outlook MSG 轉成單一 CSV，在裝置上預覽寄件者、收件者、主旨與附件名稱。",
+      },
+    },
+    relatedGroups: ["email-files"],
+    relatedTools: [
+      "email-viewer",
+      "email-attachment-extractor",
+      "csv-to-xlsx-converter",
+    ],
+  },
   "email-to-pdf-converter": {
     slug: "email-to-pdf-converter",
     category: "document",
@@ -234134,6 +235251,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "spreadsheet-data-export",
       "csv-splitter",
       "xls-to-xlsx-converter",
+    ],
+  },
+  "exif-to-csv-converter": {
+    slug: "exif-to-csv-converter",
+    category: "image",
+    secondaryCategories: ["spreadsheet"],
+    icon: "camera",
+    tags: [
+      "EXIF to CSV",
+      "photo metadata",
+      "EXIF export",
+      "batch EXIF extractor",
+      "camera settings",
+      "photo inventory",
+      "GPS coordinates",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "محول EXIF إلى CSV",
+        description:
+          "صدّر تاريخ التصوير وإعدادات الكاميرا وإحداثيات GPS الاختيارية من صور متعددة إلى ملف CSV لبرنامج Excel. تبقى صورك في المتصفح.",
+      },
+      de: {
+        name: "EXIF in CSV umwandeln",
+        description:
+          "Exportiere Aufnahmedaten, Kameraeinstellungen und optional GPS-Koordinaten mehrerer Fotos als CSV für Excel. Deine Fotos bleiben im Browser.",
+      },
+      en: {
+        name: "EXIF to CSV Converter",
+        description:
+          "Export capture dates, camera settings and optional GPS coordinates from multiple photos to a CSV file for Excel. Your photos stay in your browser.",
+      },
+      es: {
+        name: "Convertidor de EXIF a CSV",
+        description:
+          "Exporta fechas de captura, ajustes de cámara y coordenadas GPS opcionales de varias fotos a un CSV para Excel. Tus fotos permanecen en el navegador.",
+      },
+      fr: {
+        name: "Convertisseur EXIF en CSV",
+        description:
+          "Exportez les dates de prise de vue, réglages de l’appareil et coordonnées GPS facultatives de plusieurs photos en CSV pour Excel. Vos photos restent dans le navigateur.",
+      },
+      he: {
+        name: "ממיר EXIF ל-CSV",
+        description:
+          "ייצאו תאריכי צילום, הגדרות מצלמה וקואורדינטות GPS לבחירה מתמונות רבות לקובץ CSV עבור Excel. התמונות נשארות בדפדפן.",
+      },
+      hi: {
+        name: "EXIF से CSV कनवर्टर",
+        description:
+          "कई फ़ोटो की तारीख, कैमरा सेटिंग और वैकल्पिक GPS निर्देशांक Excel के लिए CSV में निर्यात करें। फ़ोटो ब्राउज़र में रहती हैं।",
+      },
+      id: {
+        name: "Konverter EXIF ke CSV",
+        description:
+          "Ekspor tanggal pemotretan, pengaturan kamera, dan koordinat GPS opsional dari beberapa foto ke CSV untuk Excel. Foto tetap di browser.",
+      },
+      it: {
+        name: "Convertitore da EXIF a CSV",
+        description:
+          "Esporta date di scatto, impostazioni della fotocamera e coordinate GPS facoltative di più foto in un CSV per Excel. Le foto restano nel browser.",
+      },
+      ja: {
+        name: "EXIFからCSVへの変換",
+        description:
+          "複数の写真の撮影日時、カメラ設定、必要に応じてGPS座標をExcel用CSVに出力します。写真はブラウザ内に残ります。",
+      },
+      ko: {
+        name: "EXIF를 CSV로 변환",
+        description:
+          "여러 사진의 촬영 날짜, 카메라 설정과 선택한 GPS 좌표를 Excel용 CSV로 내보냅니다. 사진은 브라우저에 남습니다.",
+      },
+      ms: {
+        name: "Penukar EXIF kepada CSV",
+        description:
+          "Eksport tarikh rakaman, tetapan kamera dan koordinat GPS pilihan daripada beberapa foto ke CSV untuk Excel. Foto kekal dalam pelayar.",
+      },
+      nl: {
+        name: "EXIF naar CSV omzetten",
+        description:
+          "Exporteer opnamedatums, camera-instellingen en optionele gps-coördinaten van meerdere foto’s naar CSV voor Excel. Je foto’s blijven in je browser.",
+      },
+      no: {
+        name: "EXIF til CSV",
+        description:
+          "Eksporter opptaksdatoer, kamerainnstillinger og valgfrie GPS-koordinater fra flere bilder til en CSV-fil for Excel. Bildene blir i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter EXIF na CSV",
+        description:
+          "Eksportuj daty zdjęć, ustawienia aparatu i opcjonalne współrzędne GPS wielu zdjęć do pliku CSV dla Excela. Zdjęcia pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de EXIF para CSV",
+        description:
+          "Exporte datas de captura, configurações da câmera e coordenadas GPS opcionais de várias fotos para um CSV do Excel. Suas fotos permanecem no navegador.",
+      },
+      ru: {
+        name: "Конвертер EXIF в CSV",
+        description:
+          "Экспортируйте даты съёмки, настройки камеры и при необходимости координаты GPS нескольких фотографий в CSV для Excel. Фотографии остаются в браузере.",
+      },
+      sv: {
+        name: "EXIF till CSV",
+        description:
+          "Exportera fotograferingsdatum, kamerainställningar och valfria GPS-koordinater från flera foton till en CSV-fil för Excel. Fotona stannar i webbläsaren.",
+      },
+      th: {
+        name: "แปลง EXIF เป็น CSV",
+        description:
+          "ส่งออกวันที่ถ่าย การตั้งค่ากล้อง และพิกัด GPS ที่เลือกจากภาพหลายภาพเป็น CSV สำหรับ Excel ภาพยังคงอยู่ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "EXIF → CSV Dönüştürücü",
+        description:
+          "Fotoğrafların çekim tarihlerini, kamera ayarlarını ve isteğe bağlı GPS koordinatlarını Excel için CSV’ye aktarın. Fotoğraflar tarayıcıda kalır.",
+      },
+      vi: {
+        name: "Chuyển EXIF sang CSV",
+        description:
+          "Xuất ngày chụp, cài đặt máy ảnh và tọa độ GPS tùy chọn từ nhiều ảnh sang CSV cho Excel. Ảnh vẫn nằm trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "照片 EXIF 导出为 CSV",
+        description:
+          "将多张照片的拍摄日期、相机设置和可选 GPS 坐标导出为适用于 Excel 的 CSV。照片保留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "照片 EXIF 匯出為 CSV",
+        description:
+          "將多張照片的拍攝日期、相機設定和選用的 GPS 座標匯出為適用於 Excel 的 CSV。照片保留在瀏覽器中。",
+      },
+    },
+    relatedGroups: ["image-metadata"],
+    relatedTools: [
+      "exif-viewer",
+      "photo-gps-map",
+      "image-metadata-cleaner",
+      "csv-editor",
     ],
   },
   "exif-viewer": {
@@ -282724,6 +283981,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "work-hours-calculator",
     ],
   },
+  "milling-speeds-and-feeds-calculator": {
+    slug: "milling-speeds-and-feeds-calculator",
+    category: "3d-cad",
+    secondaryCategories: ["science"],
+    icon: "gauge",
+    tags: [
+      "milling speeds and feeds calculator",
+      "CNC router",
+      "spindle RPM",
+      "feed rate",
+      "chip load",
+      "end mill",
+      "surface speed",
+      "SFM",
+      "IPM",
+      "machining",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة سرعات القطع والتغذية للتفريز",
+        description:
+          "احسب سرعة دوران المغزل ومعدل التغذية من قطر القاطع وعدد الأسنان وسرعة القطع والتغذية لكل سن. بدّل الوحدات وراعِ حدود ماكينة CNC.",
+      },
+      de: {
+        name: "Fräsdatenrechner für Drehzahl und Vorschub",
+        description:
+          "Berechnen Sie Spindeldrehzahl und Vorschub aus Fräserdurchmesser, Schneidenzahl, Schnittgeschwindigkeit und Vorschub pro Zahn. Wechseln Sie die Einheiten und berücksichtigen Sie die Grenzen der CNC-Maschine.",
+      },
+      en: {
+        name: "Milling Speeds and Feeds Calculator",
+        description:
+          "Calculate spindle RPM and feed rate from cutter diameter, flute count, cutting speed and chip load. Switch units and account for CNC machine limits.",
+      },
+      es: {
+        name: "Calculadora de velocidad y avance de fresado",
+        description:
+          "Calcula las revoluciones del husillo y la velocidad de avance a partir del diámetro de la fresa, el número de dientes, la velocidad de corte y el avance por diente. Cambia las unidades y considera los límites de la máquina CNC.",
+      },
+      fr: {
+        name: "Calculateur de vitesse de coupe et d’avance en fraisage",
+        description:
+          "Calculez la vitesse de broche et l’avance à partir du diamètre de la fraise, du nombre de dents, de la vitesse de coupe et de l’avance par dent. Changez d’unité et tenez compte des limites de la machine CNC.",
+      },
+      he: {
+        name: "מחשבון מהירות חיתוך והזנה לכרסום",
+        description:
+          "חישוב מהירות הציר וקצב ההזנה לפי קוטר הכלי, מספר השיניים, מהירות החיתוך וההזנה לשן. ניתן להחליף יחידות ולהביא בחשבון את מגבלות מכונת ה־CNC.",
+      },
+      hi: {
+        name: "मिलिंग स्पीड और फ़ीड कैलकुलेटर",
+        description:
+          "कटर व्यास, फ़्लूट की संख्या, कटिंग स्पीड और प्रति दाँत फ़ीड से स्पिंडल RPM और फ़ीड दर की गणना करें। इकाइयाँ बदलें और CNC मशीन की सीमाएँ ध्यान में रखें।",
+      },
+      id: {
+        name: "Kalkulator Kecepatan Potong dan Pemakanan Frais",
+        description:
+          "Hitung putaran spindel dan laju pemakanan dari diameter pahat, jumlah mata potong, kecepatan potong, dan pemakanan per gigi. Ganti satuan dan pertimbangkan batas mesin CNC.",
+      },
+      it: {
+        name: "Calcolatore di velocità e avanzamento di fresatura",
+        description:
+          "Calcola i giri del mandrino e la velocità di avanzamento dal diametro della fresa, dal numero di denti, dalla velocità di taglio e dall’avanzamento per dente. Cambia unità e considera i limiti della macchina CNC.",
+      },
+      ja: {
+        name: "フライス加工の切削速度・送り計算機",
+        description:
+          "工具径、刃数、切削速度、1刃当たりの送りから主軸回転速度と送り速度を計算します。単位の切り替えや CNC 機械の制限にも対応します。",
+      },
+      ko: {
+        name: "밀링 절삭 속도 및 이송 계산기",
+        description:
+          "공구 직경, 날 수, 절삭 속도와 날당 이송량으로 주축 회전수와 이송 속도를 계산합니다. 단위를 전환하고 CNC 기계의 한계를 고려할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kelajuan Pemotongan dan Suapan Pengilangan",
+        description:
+          "Kira kelajuan gelendong dan kadar suapan daripada diameter pemotong, bilangan mata, kelajuan pemotongan dan suapan setiap gigi. Tukar unit dan ambil kira had mesin CNC.",
+      },
+      nl: {
+        name: "Calculator voor freessnelheid en voeding",
+        description:
+          "Bereken het spiltoerental en de voedingssnelheid uit de freesdiameter, het aantal tanden, de snijsnelheid en de voeding per tand. Wissel van eenheid en houd rekening met de grenzen van de CNC-machine.",
+      },
+      no: {
+        name: "Kalkulator for skjærehastighet og mating ved fresing",
+        description:
+          "Beregn spindelturtall og matehastighet ut fra fresediameter, antall skjær, skjærehastighet og mating per tann. Bytt enheter og ta hensyn til CNC-maskinens begrensninger.",
+      },
+      pl: {
+        name: "Kalkulator prędkości skrawania i posuwu frezowania",
+        description:
+          "Oblicz prędkość obrotową wrzeciona i posuw na podstawie średnicy frezu, liczby ostrzy, prędkości skrawania i posuwu na ząb. Zmieniaj jednostki i uwzględniaj ograniczenia maszyny CNC.",
+      },
+      pt: {
+        name: "Calculadora de velocidade e avanço de fresagem",
+        description:
+          "Calcule a rotação do spindle e a velocidade de avanço a partir do diâmetro da fresa, do número de dentes, da velocidade de corte e do avanço por dente. Altere as unidades e considere os limites da máquina CNC.",
+      },
+      ru: {
+        name: "Калькулятор скорости резания и подачи при фрезеровании",
+        description:
+          "Рассчитайте частоту вращения шпинделя и подачу по диаметру фрезы, числу зубьев, скорости резания и подаче на зуб. Переключайте единицы и учитывайте ограничения станка с ЧПУ.",
+      },
+      sv: {
+        name: "Kalkylator för skärhastighet och matning vid fräsning",
+        description:
+          "Beräkna spindelvarvtal och matningshastighet utifrån fräsdiameter, antal tänder, skärhastighet och matning per tand. Byt enheter och ta hänsyn till CNC-maskinens gränser.",
+      },
+      th: {
+        name: "เครื่องคำนวณความเร็วตัดและอัตราป้อนงานกัด",
+        description:
+          "คำนวณความเร็วรอบสปินเดิลและอัตราป้อนจากเส้นผ่านศูนย์กลางดอกกัด จำนวนคมตัด ความเร็วตัด และระยะป้อนต่อฟัน พร้อมสลับหน่วยและคำนึงถึงขีดจำกัดของเครื่อง CNC",
+      },
+      tr: {
+        name: "Freze Kesme Hızı ve İlerleme Hesaplayıcı",
+        description:
+          "Kesici çapı, ağız sayısı, kesme hızı ve diş başına ilerlemeden iş mili devrini ve ilerleme hızını hesaplayın. Birimleri değiştirin ve CNC tezgâhı sınırlarını hesaba katın.",
+      },
+      vi: {
+        name: "Máy tính tốc độ cắt và lượng chạy dao phay",
+        description:
+          "Tính tốc độ trục chính và tốc độ chạy dao từ đường kính dao, số me, tốc độ cắt và lượng chạy dao mỗi răng. Chuyển đổi đơn vị và tính đến giới hạn máy CNC.",
+      },
+      "zh-CN": {
+        name: "铣削转速与进给计算器",
+        description:
+          "根据刀具直径、刃数、切削速度和每齿进给量计算主轴转速和进给速度。可切换单位并考虑 CNC 机床限制。",
+      },
+      "zh-TW": {
+        name: "銑削轉速與進給計算機",
+        description:
+          "根據刀具直徑、刃數、切削速度與每齒進給量計算主軸轉速和進給速度。可切換單位並考量 CNC 機台限制。",
+      },
+    },
+    relatedTools: [
+      "bolt-circle-calculator",
+      "cad-measurement",
+      "metal-weight-calculator",
+      "unit-converter",
+    ],
+  },
   "mime-type-lookup": {
     slug: "mime-type-lookup",
     category: "network",
@@ -291045,6 +292443,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["odt"],
     relatedTools: ["odt-to-pdf-converter"],
+  },
+  "oee-calculator": {
+    slug: "oee-calculator",
+    category: "math",
+    icon: "cog",
+    tags: [
+      "OEE calculator",
+      "overall equipment effectiveness",
+      "manufacturing",
+      "downtime",
+      "ideal cycle time",
+      "availability",
+      "performance",
+      "quality loss",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الفعالية الإجمالية للمعدات (OEE)",
+        description:
+          "احسب الفعالية الإجمالية للمعدات والتوافر والأداء والجودة من بيانات الوردية. قارن بالدقائق خسائر التوقف وانخفاض السرعة وعيوب الإنتاج.",
+      },
+      de: {
+        name: "OEE-Rechner",
+        description:
+          "Berechne die Gesamtanlageneffektivität (OEE) aus Schichtdaten. Vergleiche die Zeitverluste durch Stillstand, geringere Geschwindigkeit und fehlerhafte Teile.",
+      },
+      en: {
+        name: "OEE Calculator",
+        description:
+          "Calculate overall equipment effectiveness (OEE), availability, performance and quality from shift data. Compare downtime, speed and quality losses in minutes.",
+      },
+      es: {
+        name: "Calculadora de OEE",
+        description:
+          "Calcula el OEE, la disponibilidad, el rendimiento y la calidad por turno. Compara los minutos perdidos por paradas, menor velocidad y defectos.",
+      },
+      fr: {
+        name: "Calculateur de TRS (OEE)",
+        description:
+          "Calculez le taux de rendement synthétique par poste. Comparez en minutes les pertes dues aux arrêts, aux ralentissements et aux défauts.",
+      },
+      he: {
+        name: "מחשבון יעילות ציוד כוללת (OEE)",
+        description:
+          "חשבו את יעילות הציוד הכוללת, הזמינות, הביצועים והאיכות לפי נתוני המשמרת. השוו כמה דקות אבדו בגלל עצירות, ירידה במהירות ופגמים.",
+      },
+      hi: {
+        name: "OEE कैलकुलेटर",
+        description:
+          "शिफ़्ट के आँकड़ों से समग्र उपकरण प्रभावशीलता (OEE), उपलब्धता, प्रदर्शन और गुणवत्ता निकालें। मशीन रुकने, गति घटने और खराब उत्पादों से हुए नुकसान की तुलना मिनटों में करें।",
+      },
+      id: {
+        name: "Kalkulator OEE",
+        description:
+          "Hitung efektivitas peralatan secara keseluruhan (OEE), ketersediaan, kinerja, dan kualitas per sif. Bandingkan kerugian akibat mesin berhenti, penurunan kecepatan, dan cacat dalam menit.",
+      },
+      it: {
+        name: "Calcolatore OEE",
+        description:
+          "Calcola l’OEE, disponibilità, prestazioni e qualità per turno. Confronta i minuti persi per fermi, rallentamenti e difetti.",
+      },
+      ja: {
+        name: "設備総合効率（OEE）計算機",
+        description:
+          "シフトの実績から設備総合効率（OEE）、時間稼働率、性能稼働率、良品率を計算。停止、速度低下、不良によるロスを分単位で比較できます。",
+      },
+      ko: {
+        name: "설비종합효율(OEE) 계산기",
+        description:
+          "교대조별 생산 실적으로 설비종합효율(OEE), 시간가동률, 성능가동률, 양품률을 계산하세요. 정지, 속도 저하, 불량에 따른 손실을 분 단위로 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator OEE",
+        description:
+          "Kira keberkesanan keseluruhan peralatan (OEE), ketersediaan, prestasi dan kualiti mengikut syif. Bandingkan kehilangan masa akibat mesin berhenti, kelajuan berkurang dan kecacatan dalam minit.",
+      },
+      nl: {
+        name: "OEE-calculator",
+        description:
+          "Bereken de OEE, beschikbaarheid, prestatie en kwaliteit per ploegendienst. Vergelijk de tijd die je verliest door stilstand, lagere snelheid en afkeur.",
+      },
+      no: {
+        name: "OEE-kalkulator",
+        description:
+          "Beregn total utstyrseffektivitet, tilgjengelighet, ytelse og kvalitet for et skift. Sammenlign tap i minutter på grunn av stopp, lavere hastighet og feil.",
+      },
+      pl: {
+        name: "Kalkulator OEE",
+        description:
+          "Oblicz całkowitą efektywność wyposażenia (OEE), dostępność, wydajność i jakość na podstawie danych ze zmiany. Porównaj straty czasu z powodu przestojów, spadku prędkości i wad.",
+      },
+      pt: {
+        name: "Calculadora de OEE",
+        description:
+          "Calcule o OEE, a disponibilidade, a performance e a qualidade por turno. Compare as perdas por paradas, velocidade e defeitos em minutos.",
+      },
+      ru: {
+        name: "Калькулятор OEE",
+        description:
+          "Рассчитайте общую эффективность оборудования (OEE), доступность, производительность и качество за смену. Сравните потери от простоев, снижения скорости и брака в минутах.",
+      },
+      sv: {
+        name: "TAK- och OEE-kalkylator",
+        description:
+          "Beräkna TAK (OEE), tillgänglighet, anläggningsutnyttjande och kvalitet för ett skift. Jämför förluster på grund av stopp, lägre takt och fel i minuter.",
+      },
+      th: {
+        name: "เครื่องคำนวณ OEE",
+        description:
+          "คำนวณประสิทธิผลโดยรวมของเครื่องจักร (OEE) อัตราการเดินเครื่อง ประสิทธิภาพการเดินเครื่อง และอัตราคุณภาพจากข้อมูลรายกะ เปรียบเทียบเวลาสูญเสียเป็นนาที",
+      },
+      tr: {
+        name: "OEE Hesaplama",
+        description:
+          "Vardiya verileriyle toplam ekipman etkinliğini (OEE), kullanılabilirliği, performansı ve kaliteyi hesaplayın. Duruş, hız ve kalite kayıplarını dakika bazında karşılaştırın.",
+      },
+      vi: {
+        name: "Tính hiệu suất thiết bị tổng thể (OEE)",
+        description:
+          "Tính OEE, tỷ lệ sẵn sàng, hiệu suất và tỷ lệ chất lượng từ dữ liệu ca sản xuất. So sánh thời gian tổn thất do dừng máy, giảm tốc độ và sản phẩm lỗi theo phút.",
+      },
+      "zh-CN": {
+        name: "设备综合效率（OEE）计算器",
+        description:
+          "根据班次数据计算设备综合效率（OEE）、时间开动率、性能开动率和合格品率，按分钟比较停机、降速和质量损失。",
+      },
+      "zh-TW": {
+        name: "設備綜合效率（OEE）計算機",
+        description:
+          "依班別資料計算設備綜合效率（OEE）、時間稼動率、性能稼動率和良率，以分鐘比較停機、降速和品質損失。",
+      },
+    },
+    relatedTools: [
+      "work-hours-calculator",
+      "weighted-average-calculator",
+      "pareto-chart-maker",
+      "rotating-shift-schedule-generator",
+    ],
   },
   "ofd-invoice-extractor": {
     slug: "ofd-invoice-extractor",
@@ -337065,6 +338601,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "online-clock",
       "flashcard-maker",
       "multiplication-chart",
+    ],
+  },
+  "tennis-scoreboard": {
+    slug: "tennis-scoreboard",
+    category: "games",
+    icon: "tennis-ball",
+    tags: [
+      "tennis scoreboard",
+      "tennis score keeper",
+      "tennis scoring",
+      "tiebreak",
+      "deuce",
+      "singles",
+      "tennis counter",
+    ],
+    locales: {
+      ar: {
+        name: "لوحة نتائج التنس",
+        description:
+          "سجّل نقاط مباراة تنس فردي يفوز بها من يحسم مجموعتين من ثلاث. تابع الأشواط والمجموعات والتعادل والأفضلية وشوط كسر التعادل والمرسل التالي. تراجع عن نقطة أو اعرض النتيجة بملء الشاشة.",
+      },
+      de: {
+        name: "Tennis-Zähltafel",
+        description:
+          "Zähle per Fingertipp ein Tennis-Einzel auf zwei Gewinnsätze. Behalte Punkte, Spiele, Sätze, Einstand, Tiebreak und Aufschlag im Blick. Mit Punktkorrektur und Vollbild.",
+      },
+      en: {
+        name: "Tennis Scoreboard",
+        description:
+          "Tap to keep score in a best-of-three singles match. Track points, games, sets, deuce, tiebreaks and the next server. Undo a point or go full screen.",
+      },
+      es: {
+        name: "Marcador de tenis online",
+        description:
+          "Lleva el marcador de un partido individual al mejor de tres sets. Sigue puntos, juegos, iguales, desempates y turnos de saque. Deshaz un punto o usa la pantalla completa.",
+      },
+      fr: {
+        name: "Tableau de score de tennis",
+        description:
+          "Comptez les points d’un simple en deux sets gagnants. Suivez les jeux, les sets, les égalités, les jeux décisifs et le service. Annulez un point ou passez en plein écran.",
+      },
+      he: {
+        name: "לוח תוצאות לטניס",
+        description:
+          "עקבו בלחיצה אחר משחק יחידים בשיטת הטוב משלוש מערכות. צפו בנקודות, במשחקונים, בשוויון, בשובר השוויון ובתור ההגשה. אפשר לבטל נקודה ולעבור למסך מלא.",
+      },
+      hi: {
+        name: "टेनिस स्कोरबोर्ड",
+        description:
+          "तीन सेट में से दो जीतने वाले सिंगल्स मैच का स्कोर टैप करके रखें। पॉइंट, गेम, सेट, ड्यूस, टाईब्रेक और अगली सर्विस देखें। पिछला पॉइंट हटाएँ या फ़ुल स्क्रीन में देखें।",
+      },
+      id: {
+        name: "Papan Skor Tenis",
+        description:
+          "Catat skor tenis tunggal dengan dua kemenangan set dari maksimal tiga set. Pantau poin, gim, set, deuce, tiebreak, dan giliran servis. Batalkan poin atau gunakan layar penuh.",
+      },
+      it: {
+        name: "Segnapunti tennis online",
+        description:
+          "Tieni il punteggio del singolare al meglio dei tre set. Segui punti, giochi, parità, tie-break e turni di servizio. Annulla un punto o passa a schermo intero.",
+      },
+      ja: {
+        name: "テニススコアボード",
+        description:
+          "3 セットマッチ（2 セット先取）のシングルスをタップで記録。ポイント、ゲーム、セット、デュース、タイブレーク、次のサーバーを確認できます。得点の取り消しと全画面表示にも対応。",
+      },
+      ko: {
+        name: "테니스 점수판",
+        description:
+          "3세트 2선승제 단식 경기의 점수를 탭으로 기록하세요. 포인트, 게임, 세트, 듀스, 타이브레이크와 다음 서버를 확인하고 점수 취소나 전체 화면을 이용할 수 있습니다.",
+      },
+      ms: {
+        name: "Papan Skor Tenis",
+        description:
+          "Catat mata perlawanan perseorangan dengan dua kemenangan set daripada maksimum tiga set. Ikuti mata, permainan, set, deuce, pemecah seri dan giliran servis. Batalkan mata atau gunakan skrin penuh.",
+      },
+      nl: {
+        name: "Tennisscorebord",
+        description:
+          "Houd met één tik de stand bij in het enkelspel om twee gewonnen sets. Volg punten, games, sets, deuce, tiebreaks en de servicebeurt. Maak een punt ongedaan of gebruik volledig scherm.",
+      },
+      no: {
+        name: "Resultattavle for tennis",
+        description:
+          "Trykk for å føre poeng i en singlekamp best av tre sett. Følg poeng, game, sett, deuce, tiebreak og hvem som server. Angre et poeng eller bruk fullskjerm.",
+      },
+      pl: {
+        name: "Tablica wyników tenisa",
+        description:
+          "Zapisuj punkty w singlu do dwóch wygranych setów. Śledź gemy, sety, równowagi, tie-breaki i kolejność serwowania. Cofnij punkt lub włącz pełny ekran.",
+      },
+      pt: {
+        name: "Placar de tênis online",
+        description:
+          "Marque os pontos de uma partida de simples em melhor de três sets. Acompanhe games, sets, iguais, tie-breaks e quem saca. Desfaça um ponto ou use a tela cheia.",
+      },
+      ru: {
+        name: "Табло для большого тенниса",
+        description:
+          "Ведите счёт в одиночном матче до двух выигранных сетов. Следите за очками, геймами, сетами, тай-брейками и подачей. Отменяйте очки или включайте полноэкранный режим.",
+      },
+      sv: {
+        name: "Resultattavla för tennis",
+        description:
+          "Tryck för att räkna poäng i singel bäst av tre set. Följ poäng, game, set, lika, tiebreak och vem som servar. Ångra en poäng eller visa tavlan i helskärm.",
+      },
+      th: {
+        name: "กระดานคะแนนเทนนิส",
+        description:
+          "แตะเพื่อบันทึกคะแนนเทนนิสประเภทเดี่ยวแบบชนะ 2 ใน 3 เซต ติดตามแต้ม เกม เซต ดิวซ์ ไทเบรก และผู้เสิร์ฟคนถัดไป ย้อนแต้มล่าสุดหรือเปิดเต็มหน้าจอได้",
+      },
+      tr: {
+        name: "Tenis Skor Tablosu",
+        description:
+          "İki set kazananın galip geldiği tekler maçında dokunarak skor tutun. Puanları, oyunları, setleri, beraberliği, tie-break’i ve servis sırasını izleyin. Puanı geri alın veya tam ekranı açın.",
+      },
+      vi: {
+        name: "Bảng điểm quần vợt",
+        description:
+          "Chạm để ghi điểm trận tennis đơn thắng hai trong ba set. Theo dõi điểm, game, set, lợi đều, tie-break và lượt giao bóng. Hoàn tác điểm hoặc xem toàn màn hình.",
+      },
+      "zh-CN": {
+        name: "网球计分板",
+        description:
+          "轻点记录三盘两胜制网球单打比分。自动跟踪每分、局数、盘数、平分、占先、抢七和下一分发球方。支持撤销上一分、交换两侧和全屏显示。",
+      },
+      "zh-TW": {
+        name: "網球計分板",
+        description:
+          "輕點記錄三盤兩勝制網球單打比分。自動追蹤每一分、局數、盤數、平分、佔先、搶七與下一分發球方。支援復原上一分、交換兩側及全螢幕顯示。",
+      },
+    },
+    relatedTools: [
+      "online-scoreboard",
+      "tournament-bracket-scheduler",
+      "stopwatch",
     ],
   },
   "test-email-address-generator": {

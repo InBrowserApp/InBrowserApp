@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de OEE",
+  "description": "Calcula el OEE, la disponibilidad, el rendimiento y la calidad por turno. Compara los minutos perdidos por paradas, menor velocidad y defectos."
+}

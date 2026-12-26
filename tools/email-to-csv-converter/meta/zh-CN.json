@@ -1,0 +1,4 @@
+{
+  "name": "邮件转 CSV",
+  "description": "将 EML、Apple 邮件的 EMLX 和 Outlook 的 MSG 文件批量转成一份 CSV 表格。在本地预览发件人、收件人、日期、主题及附件名称，再下载到电脑或手机。"
+}

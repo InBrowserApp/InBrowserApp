@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "3d-cad",
+    name: "圆锥展开图生成器",
+    slug: "cone-template-generator",
+  },
+  {
     category: "math",
     name: "置信区间计算器",
     slug: "confidence-interval-calculator",
@@ -1874,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "邮件转 CSV",
+    slug: "email-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "邮件转 PDF 转换器",
     slug: "email-to-pdf-converter",
   },
@@ -2026,6 +2036,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Excel 工作簿拆分器",
     slug: "excel-workbook-splitter",
+  },
+  {
+    category: "image",
+    name: "照片 EXIF 导出为 CSV",
+    slug: "exif-to-csv-converter",
   },
   {
     category: "image",
@@ -3853,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mileage-reimbursement-calculator",
   },
   {
+    category: "3d-cad",
+    name: "铣削转速与进给计算器",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "MIME 类型查询",
     slug: "mime-type-lookup",
@@ -4161,6 +4181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "ODT 查看器",
     slug: "odt-viewer",
+  },
+  {
+    category: "math",
+    name: "设备综合效率（OEE）计算器",
+    slug: "oee-calculator",
   },
   {
     category: "document",
@@ -5871,6 +5896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "认识钟表练习题生成器",
     slug: "telling-time-worksheet-generator",
+  },
+  {
+    category: "games",
+    name: "网球计分板",
+    slug: "tennis-scoreboard",
   },
   {
     category: "random",

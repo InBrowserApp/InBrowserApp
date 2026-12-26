@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển EXIF sang CSV",
+  "description": "Xuất ngày chụp, cài đặt máy ảnh và tọa độ GPS tùy chọn từ nhiều ảnh sang CSV cho Excel. Ảnh vẫn nằm trong trình duyệt."
+}
