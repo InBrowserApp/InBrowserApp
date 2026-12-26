@@ -111782,6 +111782,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "triathlon-time-calculator",
+    language: "ar",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "de",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "en",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "es",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "fr",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "he",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "hi",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "id",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "it",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "ja",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "ko",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "ms",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "nl",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "no",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "pl",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "pt",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "ru",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "sv",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "th",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "tr",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "vi",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "triathlon-time-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "truth-table-generator",
     language: "ar",
   },
