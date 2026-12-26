@@ -168,9 +168,10 @@ function Editor({ photo, m, loading }: EditorProps) {
           type="range"
           aria-label={m[key]}
           aria-valuetext={suffix ? value + suffix : undefined}
-          className="h-7 w-full min-w-0 cursor-pointer accent-primary"
+          className="h-7 w-full min-w-0 cursor-pointer accent-primary disabled:cursor-default disabled:opacity-50"
           min={min}
           max={max}
+          disabled={min === max}
           value={value}
           onChange={(e) => edit({ [key]: e.currentTarget.valueAsNumber })}
         />
@@ -203,7 +204,7 @@ function Editor({ photo, m, loading }: EditorProps) {
             width={width}
             height={height}
             style={{ "--ratio": width / height } as React.CSSProperties}
-            className="h-auto max-h-[36svh] min-h-px w-full max-w-[calc(36svh*var(--ratio))] min-w-px bg-muted bg-[conic-gradient(var(--color-border)_25%,transparent_0_50%,var(--color-border)_0_75%,transparent_0)] bg-size-[20px_20px] shadow-sm md:max-h-[32rem] md:max-w-[calc(32rem*var(--ratio))]"
+            className="h-auto max-h-[36svh] min-h-px w-full max-w-[calc(36svh*var(--ratio))] min-w-px bg-[#888] bg-[conic-gradient(#777_25%,transparent_0_50%,#777_0_75%,transparent_0)] bg-size-[20px_20px] shadow-sm md:max-h-[32rem] md:max-w-[calc(32rem*var(--ratio))]"
           />
         </div>
       </div>
