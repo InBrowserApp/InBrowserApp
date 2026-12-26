@@ -150,8 +150,8 @@ test("rejects incomplete identifiers, missing part attributes and signature decl
     { [manifest]: types.replace(/<Override [^>]+>/, "<Override/>") },
     {
       [manifest]: types.replace(
-        "presentation.main+xml",
-        "digital-signature-xmlsignature+xml"
+        "</Types>",
+        '<Override PartName="/signatures/sig.xml" ContentType="application/vnd.openxmlformats-package.digital-signature-xmlsignature+xml"/></Types>'
       ),
     },
   ])
