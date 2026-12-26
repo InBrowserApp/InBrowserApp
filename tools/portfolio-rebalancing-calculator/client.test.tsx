@@ -148,12 +148,12 @@ test("edits, copies, adds and removes rows, and clears stale results", async () 
   screen.getByText("Sell 1,000.00")
   fill(m.cash, "2000")
   screen.getByText("Buy 200.00")
-  fill("Holding 1 · Name", "Index")
+  fill("Holding 1 · Name", "מדד")
   fireEvent.click(button(m.copy))
   await screen.findByText(m.copied)
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining(
-      "Index · 70% → 60% · Target value 7,200.00 · Buy 200.00"
+      "מדד · \u206670% → 60%\u2069 · Target value 7,200.00 · Buy 200.00"
     )
   )
   fireEvent.click(button(m.add))
@@ -185,4 +185,21 @@ test("edits, copies, adds and removes rows, and clears stale results", async () 
   fill("Holding 2 · Current value", "0")
   fill("Holding 1 · Current value", "0")
   screen.getByText("Buy 0.01")
+})
+
+test("distinguishes a slight mismatch from an exact 50/50 split", () => {
+  render(<Calculator lang="en" messages={m} />)
+  function change(label: string, value: string) {
+    fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  }
+  change("Holding 1 · Target (%)", "50")
+  change("Holding 2 · Target (%)", "50")
+  change("Holding 1 · Current value", "5000.01")
+  change("Holding 2 · Current value", "4999.99")
+  screen.getByText("Sell 0.01")
+  expect(screen.getAllByText("≈50% → 50%")).toHaveLength(2)
+  change("Holding 2 · Current value", "5000.01")
+  change(m.cash, "100")
+  expect(screen.getAllByText("50% → 50%")).toHaveLength(2)
+  expect(screen.getAllByText("Buy 50.00")).toHaveLength(2)
 })

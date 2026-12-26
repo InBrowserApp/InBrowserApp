@@ -56,10 +56,12 @@ export default function PortfolioRebalancingCalculator({
     const from = result.current
       ? percent(Number(value) / Number(result.current))
       : "—"
+    const to = percent(Number(target) / 10000)
+    const roundedMatch =
+      from === to && value * 10000n !== result.current * target
     return {
       name,
-      from,
-      to: percent(Number(target) / 10000),
+      transition: (roundedMatch ? "≈" : "") + from + " → " + to,
       goal: money(goal),
       action,
     }
@@ -76,7 +78,8 @@ export default function PortfolioRebalancingCalculator({
         ...plan.map((item) =>
           [
             item.name,
-            item.from + " → " + item.to,
+            // A holding name can set the direction of the whole clipboard line.
+            "\u2066" + item.transition + "\u2069",
             m.goal + " " + item.goal,
             item.action,
           ].join(" · ")
@@ -253,9 +256,7 @@ export default function PortfolioRebalancingCalculator({
                     <strong className="text-lg">{item.action}</strong>
                   </div>
                   <div className="flex flex-wrap items-baseline justify-between gap-x-3 text-sm text-muted-foreground">
-                    <span dir="ltr">
-                      {item.from} → {item.to}
-                    </span>
+                    <span dir="ltr">{item.transition}</span>
                     <span>
                       {m.goal} <bdi>{item.goal}</bdi>
                     </span>
