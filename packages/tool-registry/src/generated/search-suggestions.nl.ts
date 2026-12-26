@@ -3293,6 +3293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "line-graph-maker",
   },
   {
+    category: "3d-cad",
+    name: "Optimalisatie van zaaglijsten",
+    slug: "linear-cut-list-optimizer",
+  },
+  {
     category: "math",
     name: "Lineaire interpolatiecalculator",
     slug: "linear-interpolation-calculator",

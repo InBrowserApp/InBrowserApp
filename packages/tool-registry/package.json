@@ -665,6 +665,7 @@
     "@tool/lighting-diagram-editor": "workspace:*",
     "@tool/line-animated-sticker-checker": "workspace:*",
     "@tool/line-graph-maker": "workspace:*",
+    "@tool/linear-cut-list-optimizer": "workspace:*",
     "@tool/linear-interpolation-calculator": "workspace:*",
     "@tool/linear-regression-calculator": "workspace:*",
     "@tool/linear-system-solver": "workspace:*",

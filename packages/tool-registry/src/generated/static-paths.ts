@@ -60538,6 +60538,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "linear-cut-list-optimizer",
+    language: "ar",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "de",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "en",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "es",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "fr",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "he",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "hi",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "id",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "it",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "ja",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "ko",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "ms",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "nl",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "no",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "pl",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "pt",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "ru",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "sv",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "th",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "tr",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "vi",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "zh-CN",
+  },
+  {
+    slug: "linear-cut-list-optimizer",
+    language: "zh-TW",
+  },
+  {
     slug: "linear-interpolation-calculator",
     language: "ar",
   },

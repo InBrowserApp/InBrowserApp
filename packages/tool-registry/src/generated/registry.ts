@@ -87972,6 +87972,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "linear-cut-list-optimizer",
+    category: "3d-cad",
+    secondaryCategories: ["math"],
+    icon: "scissors",
+    tags: [
+      "linear cut list optimizer",
+      "1D cutting stock",
+      "lumber cutting",
+      "pipe cut calculator",
+      "bar cutting",
+      "saw kerf",
+      "offcuts",
+      "woodworking",
+    ],
+    locales: {
+      ar: {
+        name: "تحسين قائمة القص الطولي",
+        description:
+          "خطط لقص الأخشاب والأنابيب والقضبان المعدنية. أدخل طول الخام وعرض القطع وقائمة القطع لتقدير عدد الأطوال المطلوبة وعرض القطع والبقايا لكل طول.",
+      },
+      de: {
+        name: "Zuschnittoptimierung für Stangen",
+        description:
+          "Planen Sie Zuschnitte für Holz, Rohre und Metallstangen. Geben Sie Ausgangslänge, Schnittfuge und Teile ein, um den Bedarf sowie Zuschnitte und Reststücke zu sehen.",
+      },
+      en: {
+        name: "Linear Cut List Optimizer",
+        description:
+          "Plan cuts for lumber, pipes and metal bars. Enter stock length, saw kerf and parts to estimate how many lengths to buy and see cuts and offcuts for each one.",
+      },
+      es: {
+        name: "Optimizador de cortes lineales",
+        description:
+          "Planifica cortes de madera, tubos y barras metálicas. Introduce la longitud inicial, el ancho de corte y las piezas para estimar cuántas barras comprar y ver cortes y sobrantes.",
+      },
+      fr: {
+        name: "Optimiseur de découpe linéaire",
+        description:
+          "Planifiez les découpes de bois, tubes et barres métalliques. Indiquez la longueur initiale, le trait de scie et les pièces pour estimer les longueurs à acheter et voir les découpes et les chutes.",
+      },
+      he: {
+        name: "מיטוב רשימת חיתוך לאורך",
+        description:
+          "תכננו חיתוך של עץ, צינורות ומוטות מתכת. הזינו את אורך חומר הגלם, רוחב החיתוך ורשימת החלקים כדי להעריך כמה מוטות או קורות לקנות ולראות את החיתוכים והשאריות בכל אחד.",
+      },
+      hi: {
+        name: "लंबाई कटिंग सूची ऑप्टिमाइज़र",
+        description:
+          "लकड़ी, पाइप और धातु की छड़ों की कटाई की योजना बनाएं। स्टॉक की लंबाई, आरी की कटाई चौड़ाई और हिस्से दर्ज करके आवश्यक स्टॉक और प्रत्येक का कटिंग पैटर्न व बचा टुकड़ा देखें।",
+      },
+      id: {
+        name: "Pengoptimal daftar potong linear",
+        description:
+          "Rencanakan pemotongan kayu, pipa, dan batang logam. Masukkan panjang bahan, lebar potong gergaji, dan komponen untuk memperkirakan jumlah bahan serta melihat pola potong dan sisa tiap batang.",
+      },
+      it: {
+        name: "Ottimizzatore di taglio lineare",
+        description:
+          "Pianifica i tagli di legname, tubi e barre metalliche. Inserisci lunghezza iniziale, spessore di taglio e pezzi per stimare quante barre acquistare e vedere tagli e scarti.",
+      },
+      ja: {
+        name: "長尺材カットリスト最適化",
+        description:
+          "木材、パイプ、金属棒の切断を計画します。材料の長さ、切りしろ、部材を入力すると、必要本数と各材料の切断パターン、端材を確認できます。",
+      },
+      ko: {
+        name: "길이 재단 최적화",
+        description:
+          "목재, 파이프, 금속 봉의 절단을 계획하세요. 원자재 길이, 톱날 두께와 부재를 입력하여 필요한 자재 수량과 각 자재의 절단 및 잔재를 확인합니다.",
+      },
+      ms: {
+        name: "Pengoptimum senarai potongan linear",
+        description:
+          "Rancang pemotongan kayu, paip dan batang logam. Masukkan panjang stok, lebar potongan gergaji dan komponen untuk menganggar jumlah stok serta melihat corak potongan dan baki setiap batang.",
+      },
+      nl: {
+        name: "Optimalisatie van zaaglijsten",
+        description:
+          "Plan zaagsneden voor hout, buizen en metalen staven. Vul de uitgangslengte, zaagbreedte en onderdelen in om het aantal lengtes en de zaagsneden en reststukken te bekijken.",
+      },
+      no: {
+        name: "Optimalisering av kappeliste",
+        description:
+          "Planlegg kutt i treverk, rør og metallstenger. Angi utgangslengde, snittbredde og deler for å anslå antall lengder og se kutt og restbiter.",
+      },
+      pl: {
+        name: "Optymalizator rozkroju liniowego",
+        description:
+          "Zaplanuj cięcie drewna, rur i prętów metalowych. Podaj długość materiału, szerokość rzazu i listę elementów, aby oszacować liczbę potrzebnych odcinków oraz zobaczyć cięcia i resztki.",
+      },
+      pt: {
+        name: "Otimizador de corte linear",
+        description:
+          "Planeje cortes de madeira, tubos e barras metálicas. Informe o comprimento inicial, a largura do corte e as peças para estimar quantas barras comprar e ver os cortes e as sobras.",
+      },
+      ru: {
+        name: "Оптимизация линейного раскроя",
+        description:
+          "Спланируйте раскрой досок, труб и металлических прутков. Укажите длину заготовки, ширину пропила и список деталей, чтобы оценить количество заготовок и увидеть раскрой и остатки каждой.",
+      },
+      sv: {
+        name: "Optimering av kaplista",
+        description:
+          "Planera kapning av virke, rör och metallstänger. Ange utgångslängd, sågspår och delar för att uppskatta hur många längder som behövs och se kapningar och restbitar.",
+      },
+      th: {
+        name: "เครื่องมือจัดแผนตัดตามความยาว",
+        description:
+          "วางแผนตัดไม้ ท่อ และแท่งโลหะ ป้อนความยาววัสดุ ความกว้างรอยตัดและชิ้นงาน เพื่อประมาณจำนวนวัสดุที่ต้องซื้อและดูรูปแบบตัดกับเศษที่เหลือแต่ละท่อน",
+      },
+      tr: {
+        name: "Boy Kesim Optimizasyonu",
+        description:
+          "Kereste, boru ve metal çubukların kesimini planlayın. Kaç boy malzeme alacağınızı tahmin etmek ve her boydaki kesimleri ve artan parçaları görmek için stok boyunu, testere kesim payını ve parça listesini girin.",
+      },
+      vi: {
+        name: "Tối ưu danh sách cắt theo chiều dài",
+        description:
+          "Lập kế hoạch cắt gỗ, ống và thanh kim loại. Nhập chiều dài cây nguyên liệu, độ rộng mạch cưa và các chi tiết để ước tính số cây cần mua, xem cách cắt và phần thừa của từng cây.",
+      },
+      "zh-CN": {
+        name: "一维下料优化器",
+        description:
+          "规划木材、管材和金属棒材的切割。输入原料长度、锯缝和零件，估算所需原料数量并查看每根的切割方案和余料。",
+      },
+      "zh-TW": {
+        name: "一維裁切最佳化工具",
+        description:
+          "規劃木材、管材及金屬棒材的裁切。輸入原料長度、鋸縫和零件，估算需要的原料數量，並查看每根的裁切方式與餘料。",
+      },
+    },
+    relatedTools: [
+      "cut-list-optimizer",
+      "board-foot-calculator",
+      "metal-weight-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "linear-interpolation-calculator",
     category: "math",
     icon: "chart-line",
@@ -258516,6 +258655,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "pie-chart-maker",
       "error-bar-graph-maker",
       "csv-editor",
+    ],
+  },
+  "linear-cut-list-optimizer": {
+    slug: "linear-cut-list-optimizer",
+    category: "3d-cad",
+    secondaryCategories: ["math"],
+    icon: "scissors",
+    tags: [
+      "linear cut list optimizer",
+      "1D cutting stock",
+      "lumber cutting",
+      "pipe cut calculator",
+      "bar cutting",
+      "saw kerf",
+      "offcuts",
+      "woodworking",
+    ],
+    locales: {
+      ar: {
+        name: "تحسين قائمة القص الطولي",
+        description:
+          "خطط لقص الأخشاب والأنابيب والقضبان المعدنية. أدخل طول الخام وعرض القطع وقائمة القطع لتقدير عدد الأطوال المطلوبة وعرض القطع والبقايا لكل طول.",
+      },
+      de: {
+        name: "Zuschnittoptimierung für Stangen",
+        description:
+          "Planen Sie Zuschnitte für Holz, Rohre und Metallstangen. Geben Sie Ausgangslänge, Schnittfuge und Teile ein, um den Bedarf sowie Zuschnitte und Reststücke zu sehen.",
+      },
+      en: {
+        name: "Linear Cut List Optimizer",
+        description:
+          "Plan cuts for lumber, pipes and metal bars. Enter stock length, saw kerf and parts to estimate how many lengths to buy and see cuts and offcuts for each one.",
+      },
+      es: {
+        name: "Optimizador de cortes lineales",
+        description:
+          "Planifica cortes de madera, tubos y barras metálicas. Introduce la longitud inicial, el ancho de corte y las piezas para estimar cuántas barras comprar y ver cortes y sobrantes.",
+      },
+      fr: {
+        name: "Optimiseur de découpe linéaire",
+        description:
+          "Planifiez les découpes de bois, tubes et barres métalliques. Indiquez la longueur initiale, le trait de scie et les pièces pour estimer les longueurs à acheter et voir les découpes et les chutes.",
+      },
+      he: {
+        name: "מיטוב רשימת חיתוך לאורך",
+        description:
+          "תכננו חיתוך של עץ, צינורות ומוטות מתכת. הזינו את אורך חומר הגלם, רוחב החיתוך ורשימת החלקים כדי להעריך כמה מוטות או קורות לקנות ולראות את החיתוכים והשאריות בכל אחד.",
+      },
+      hi: {
+        name: "लंबाई कटिंग सूची ऑप्टिमाइज़र",
+        description:
+          "लकड़ी, पाइप और धातु की छड़ों की कटाई की योजना बनाएं। स्टॉक की लंबाई, आरी की कटाई चौड़ाई और हिस्से दर्ज करके आवश्यक स्टॉक और प्रत्येक का कटिंग पैटर्न व बचा टुकड़ा देखें।",
+      },
+      id: {
+        name: "Pengoptimal daftar potong linear",
+        description:
+          "Rencanakan pemotongan kayu, pipa, dan batang logam. Masukkan panjang bahan, lebar potong gergaji, dan komponen untuk memperkirakan jumlah bahan serta melihat pola potong dan sisa tiap batang.",
+      },
+      it: {
+        name: "Ottimizzatore di taglio lineare",
+        description:
+          "Pianifica i tagli di legname, tubi e barre metalliche. Inserisci lunghezza iniziale, spessore di taglio e pezzi per stimare quante barre acquistare e vedere tagli e scarti.",
+      },
+      ja: {
+        name: "長尺材カットリスト最適化",
+        description:
+          "木材、パイプ、金属棒の切断を計画します。材料の長さ、切りしろ、部材を入力すると、必要本数と各材料の切断パターン、端材を確認できます。",
+      },
+      ko: {
+        name: "길이 재단 최적화",
+        description:
+          "목재, 파이프, 금속 봉의 절단을 계획하세요. 원자재 길이, 톱날 두께와 부재를 입력하여 필요한 자재 수량과 각 자재의 절단 및 잔재를 확인합니다.",
+      },
+      ms: {
+        name: "Pengoptimum senarai potongan linear",
+        description:
+          "Rancang pemotongan kayu, paip dan batang logam. Masukkan panjang stok, lebar potongan gergaji dan komponen untuk menganggar jumlah stok serta melihat corak potongan dan baki setiap batang.",
+      },
+      nl: {
+        name: "Optimalisatie van zaaglijsten",
+        description:
+          "Plan zaagsneden voor hout, buizen en metalen staven. Vul de uitgangslengte, zaagbreedte en onderdelen in om het aantal lengtes en de zaagsneden en reststukken te bekijken.",
+      },
+      no: {
+        name: "Optimalisering av kappeliste",
+        description:
+          "Planlegg kutt i treverk, rør og metallstenger. Angi utgangslengde, snittbredde og deler for å anslå antall lengder og se kutt og restbiter.",
+      },
+      pl: {
+        name: "Optymalizator rozkroju liniowego",
+        description:
+          "Zaplanuj cięcie drewna, rur i prętów metalowych. Podaj długość materiału, szerokość rzazu i listę elementów, aby oszacować liczbę potrzebnych odcinków oraz zobaczyć cięcia i resztki.",
+      },
+      pt: {
+        name: "Otimizador de corte linear",
+        description:
+          "Planeje cortes de madeira, tubos e barras metálicas. Informe o comprimento inicial, a largura do corte e as peças para estimar quantas barras comprar e ver os cortes e as sobras.",
+      },
+      ru: {
+        name: "Оптимизация линейного раскроя",
+        description:
+          "Спланируйте раскрой досок, труб и металлических прутков. Укажите длину заготовки, ширину пропила и список деталей, чтобы оценить количество заготовок и увидеть раскрой и остатки каждой.",
+      },
+      sv: {
+        name: "Optimering av kaplista",
+        description:
+          "Planera kapning av virke, rör och metallstänger. Ange utgångslängd, sågspår och delar för att uppskatta hur många längder som behövs och se kapningar och restbitar.",
+      },
+      th: {
+        name: "เครื่องมือจัดแผนตัดตามความยาว",
+        description:
+          "วางแผนตัดไม้ ท่อ และแท่งโลหะ ป้อนความยาววัสดุ ความกว้างรอยตัดและชิ้นงาน เพื่อประมาณจำนวนวัสดุที่ต้องซื้อและดูรูปแบบตัดกับเศษที่เหลือแต่ละท่อน",
+      },
+      tr: {
+        name: "Boy Kesim Optimizasyonu",
+        description:
+          "Kereste, boru ve metal çubukların kesimini planlayın. Kaç boy malzeme alacağınızı tahmin etmek ve her boydaki kesimleri ve artan parçaları görmek için stok boyunu, testere kesim payını ve parça listesini girin.",
+      },
+      vi: {
+        name: "Tối ưu danh sách cắt theo chiều dài",
+        description:
+          "Lập kế hoạch cắt gỗ, ống và thanh kim loại. Nhập chiều dài cây nguyên liệu, độ rộng mạch cưa và các chi tiết để ước tính số cây cần mua, xem cách cắt và phần thừa của từng cây.",
+      },
+      "zh-CN": {
+        name: "一维下料优化器",
+        description:
+          "规划木材、管材和金属棒材的切割。输入原料长度、锯缝和零件，估算所需原料数量并查看每根的切割方案和余料。",
+      },
+      "zh-TW": {
+        name: "一維裁切最佳化工具",
+        description:
+          "規劃木材、管材及金屬棒材的裁切。輸入原料長度、鋸縫和零件，估算需要的原料數量，並查看每根的裁切方式與餘料。",
+      },
+    },
+    relatedTools: [
+      "cut-list-optimizer",
+      "board-foot-calculator",
+      "metal-weight-calculator",
+      "unit-converter",
     ],
   },
   "linear-interpolation-calculator": {

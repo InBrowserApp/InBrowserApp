@@ -3293,6 +3293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "line-graph-maker",
   },
   {
+    category: "3d-cad",
+    name: "เครื่องมือจัดแผนตัดตามความยาว",
+    slug: "linear-cut-list-optimizer",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณการประมาณค่าในช่วงเชิงเส้น",
     slug: "linear-interpolation-calculator",

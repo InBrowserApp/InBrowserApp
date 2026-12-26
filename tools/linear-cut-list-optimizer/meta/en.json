@@ -1,0 +1,4 @@
+{
+  "name": "Linear Cut List Optimizer",
+  "description": "Plan cuts for lumber, pipes and metal bars. Enter stock length, saw kerf and parts to estimate how many lengths to buy and see cuts and offcuts for each one."
+}

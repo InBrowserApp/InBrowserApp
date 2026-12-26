@@ -1,0 +1,4 @@
+{
+  "name": "Optimizador de cortes lineales",
+  "description": "Planifica cortes de madera, tubos y barras metálicas. Introduce la longitud inicial, el ancho de corte y las piezas para estimar cuántas barras comprar y ver cortes y sobrantes."
+}
