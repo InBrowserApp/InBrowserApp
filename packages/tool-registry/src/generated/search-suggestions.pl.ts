@@ -3299,6 +3299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Konwerter JSON na tablicę PHP",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "JSON na Pydantic",
     slug: "json-to-pydantic",
   },

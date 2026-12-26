@@ -1,0 +1,20 @@
+{
+  "input": "JSON 입력",
+  "inputHint": "JSON 객체 또는 배열 붙여넣기",
+  "openFile": "JSON 열기",
+  "example": "예제 불러오기",
+  "clear": "지우기",
+  "output": "PHP 배열",
+  "empty": "JSON을 붙여넣거나 예제를 불러와 배열을 미리 보세요.",
+  "copy": "배열 복사",
+  "copied": "복사됨",
+  "failed": "복사 실패",
+  "download": ".php 다운로드",
+  "hint": "배열을 직접 복사하세요. 다운로드한 파일에는 <?php와 return 문이 추가됩니다.",
+  "invalidJson": "JSON 구문과 Unicode 이스케이프를 확인하고 중복 키를 제거하세요.",
+  "root": "최상위 값으로 JSON 객체 또는 배열을 사용하세요.",
+  "number": "숫자가 64비트 PHP의 범위를 벗어났습니다. 큰 식별자는 따옴표로 감싸 모든 자릿수를 유지하세요.",
+  "large": "UTF-8 JSON은 최대 256 KiB, 32단계, 20,000개 값까지 허용됩니다.",
+  "reading": "파일을 읽는 중…",
+  "fileError": "파일을 읽을 수 없습니다. UTF-8 JSON 파일을 선택하세요."
+}

@@ -3299,6 +3299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSONからPHP配列への変換",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "JSONからPydanticモデルを生成",
     slug: "json-to-pydantic",
   },

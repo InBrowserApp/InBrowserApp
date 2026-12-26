@@ -1,0 +1,20 @@
+{
+  "input": "Dữ liệu JSON",
+  "inputHint": "Dán đối tượng hoặc mảng JSON",
+  "openFile": "Mở JSON",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "output": "Mảng PHP",
+  "empty": "Dán JSON hoặc tải ví dụ để xem trước mảng.",
+  "copy": "Sao chép mảng",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "download": "Tải .php",
+  "hint": "Sao chép trực tiếp mảng. Tệp tải xuống thêm <?php và câu lệnh return.",
+  "invalidJson": "Kiểm tra cú pháp JSON và chuỗi thoát Unicode. Xóa các khóa trùng lặp.",
+  "root": "Dùng đối tượng hoặc mảng JSON làm giá trị ngoài cùng.",
+  "number": "Một số vượt quá phạm vi của PHP 64 bit. Đặt mã định danh lớn trong dấu ngoặc kép để giữ mọi chữ số.",
+  "large": "JSON UTF-8 tối đa 256 KiB, 32 cấp và 20.000 giá trị.",
+  "reading": "Đang đọc tệp…",
+  "fileError": "Không thể đọc tệp. Hãy chọn tệp JSON UTF-8."
+}

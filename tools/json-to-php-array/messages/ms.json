@@ -1,0 +1,20 @@
+{
+  "input": "Input JSON",
+  "inputHint": "Tampal objek atau tatasusunan JSON",
+  "openFile": "Buka JSON",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "output": "Tatasusunan PHP",
+  "empty": "Tampal JSON atau muatkan contoh untuk pratonton tatasusunan.",
+  "copy": "Salin tatasusunan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Muat turun .php",
+  "hint": "Salin tatasusunan secara terus. Fail yang dimuat turun menambah <?php dan pernyataan return.",
+  "invalidJson": "Semak sintaks JSON dan jujukan lepas Unicode. Buang kunci pendua.",
+  "root": "Gunakan objek atau tatasusunan JSON sebagai nilai paling luar.",
+  "number": "Nombor di luar julat PHP 64-bit. Letakkan pengecam besar dalam tanda petikan untuk mengekalkan setiap digit.",
+  "large": "JSON UTF-8 maksimum 256 KiB, 32 aras dan 20,000 nilai.",
+  "reading": "Membaca fail…",
+  "fileError": "Fail ini tidak dapat dibaca. Pilih fail JSON UTF-8."
+}

@@ -1,0 +1,20 @@
+{
+  "input": "Input JSON",
+  "inputHint": "Incolla un oggetto o array JSON",
+  "openFile": "Apri file",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "output": "Array PHP",
+  "empty": "Incolla JSON o carica l’esempio per visualizzare l’array.",
+  "copy": "Copia array",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "download": "Scarica .php",
+  "hint": "Copia direttamente l’array. Il file scaricato aggiunge <?php e un’istruzione return.",
+  "invalidJson": "Controlla la sintassi JSON e le sequenze di escape Unicode. Rimuovi le chiavi duplicate.",
+  "root": "Usa un oggetto o array JSON come valore principale.",
+  "number": "Un numero è fuori dall’intervallo di PHP a 64 bit. Racchiudi gli identificativi grandi tra virgolette per conservare tutte le cifre.",
+  "large": "Usa al massimo 256 KiB di JSON UTF-8, 32 livelli e 20.000 valori.",
+  "reading": "Lettura file…",
+  "fileError": "Impossibile leggere il file. Scegli un file JSON UTF-8."
+}

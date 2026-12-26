@@ -1,0 +1,4 @@
+{
+  "name": "JSON 轉 PHP 陣列轉換器",
+  "description": "在瀏覽器中將 JSON 物件和清單轉換為巢狀 PHP 陣列。複製陣列運算式或下載回傳資料的 PHP 檔案。"
+}

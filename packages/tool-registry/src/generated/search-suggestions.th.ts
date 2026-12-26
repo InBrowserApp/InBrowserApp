@@ -3299,6 +3299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "แปลง JSON เป็นอาร์เรย์ PHP",
+    slug: "json-to-php-array",
+  },
+  {
+    category: "json",
     name: "แปลง JSON เป็น Pydantic",
     slug: "json-to-pydantic",
   },

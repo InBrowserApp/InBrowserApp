@@ -88324,6 +88324,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "json-to-php-array",
+    category: "json",
+    icon: "braces",
+    tags: [
+      "JSON to PHP",
+      "associative array",
+      "PHP array",
+      "json_decode",
+      "PHP configuration",
+      "fixture",
+    ],
+    locales: {
+      ar: {
+        name: "محول JSON إلى مصفوفة PHP",
+        description:
+          "حوّل كائنات وقوائم JSON إلى مصفوفات PHP متداخلة في متصفحك. انسخ تعبير المصفوفة أو نزّل ملف PHP يعيد البيانات.",
+      },
+      de: {
+        name: "JSON-zu-PHP-Array-Konverter",
+        description:
+          "Konvertiere JSON-Objekte und -Listen im Browser in verschachtelte PHP-Arrays. Kopiere den Array-Ausdruck oder lade eine PHP-Datei herunter, die die Daten zurückgibt.",
+      },
+      en: {
+        name: "JSON to PHP Array Converter",
+        description:
+          "Convert JSON objects and lists to nested PHP arrays in your browser. Copy the array expression or download a PHP file that returns the data.",
+      },
+      es: {
+        name: "Conversor de JSON a arrays PHP",
+        description:
+          "Convierte objetos y listas JSON en arrays PHP anidados en el navegador. Copia la expresión del array o descarga un archivo PHP que devuelve los datos.",
+      },
+      fr: {
+        name: "Convertisseur JSON vers tableau PHP",
+        description:
+          "Convertissez des objets et listes JSON en tableaux PHP imbriqués dans votre navigateur. Copiez l’expression du tableau ou téléchargez un fichier PHP qui renvoie les données.",
+      },
+      he: {
+        name: "ממיר JSON למערך PHP",
+        description:
+          "המירו אובייקטים ורשימות JSON למערכי PHP מקוננים בדפדפן. העתיקו את ביטוי המערך או הורידו קובץ PHP שמחזיר את הנתונים.",
+      },
+      hi: {
+        name: "JSON से PHP ऐरे कनवर्टर",
+        description:
+          "ब्राउज़र में JSON ऑब्जेक्ट और सूचियों को नेस्टेड PHP ऐरे में बदलें। ऐरे एक्सप्रेशन कॉपी करें या डेटा लौटाने वाली PHP फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter JSON ke Array PHP",
+        description:
+          "Konversi objek dan daftar JSON menjadi array PHP bertingkat di browser. Salin ekspresi array atau unduh file PHP yang mengembalikan data.",
+      },
+      it: {
+        name: "Convertitore da JSON ad array PHP",
+        description:
+          "Converti oggetti e liste JSON in array PHP annidati nel browser. Copia l’espressione dell’array o scarica un file PHP che restituisce i dati.",
+      },
+      ja: {
+        name: "JSONからPHP配列への変換",
+        description:
+          "ブラウザでJSONオブジェクトやリストを入れ子のPHP配列に変換します。配列式をコピーするか、データを返すPHPファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "JSON을 PHP 배열로 변환",
+        description:
+          "브라우저에서 JSON 객체와 목록을 중첩 PHP 배열로 변환합니다. 배열 표현식을 복사하거나 데이터를 반환하는 PHP 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar JSON kepada Tatasusunan PHP",
+        description:
+          "Tukar objek dan senarai JSON kepada tatasusunan PHP bersarang dalam pelayar. Salin ungkapan tatasusunan atau muat turun fail PHP yang memulangkan data.",
+      },
+      nl: {
+        name: "JSON naar PHP-array converter",
+        description:
+          "Converteer JSON-objecten en -lijsten naar geneste PHP-arrays in je browser. Kopieer de array-expressie of download een PHP-bestand dat de gegevens teruggeeft.",
+      },
+      no: {
+        name: "JSON til PHP-array-konverterer",
+        description:
+          "Konverter JSON-objekter og -lister til nøstede PHP-arrayer i nettleseren. Kopier arrayuttrykket eller last ned en PHP-fil som returnerer dataene.",
+      },
+      pl: {
+        name: "Konwerter JSON na tablicę PHP",
+        description:
+          "Konwertuj obiekty i listy JSON na zagnieżdżone tablice PHP w przeglądarce. Skopiuj wyrażenie tablicy lub pobierz plik PHP zwracający dane.",
+      },
+      pt: {
+        name: "Conversor de JSON para array PHP",
+        description:
+          "Converta objetos e listas JSON em arrays PHP aninhados no navegador. Copie a expressão do array ou baixe um arquivo PHP que retorna os dados.",
+      },
+      ru: {
+        name: "Конвертер JSON в массив PHP",
+        description:
+          "Преобразуйте объекты и списки JSON во вложенные массивы PHP в браузере. Скопируйте выражение массива или скачайте файл PHP, возвращающий данные.",
+      },
+      sv: {
+        name: "JSON till PHP-array-konverterare",
+        description:
+          "Konvertera JSON-objekt och listor till nästlade PHP-arrayer i webbläsaren. Kopiera arrayuttrycket eller ladda ner en PHP-fil som returnerar data.",
+      },
+      th: {
+        name: "แปลง JSON เป็นอาร์เรย์ PHP",
+        description:
+          "แปลงออบเจ็กต์และรายการ JSON เป็นอาร์เรย์ PHP แบบซ้อนในเบราว์เซอร์ คัดลอกนิพจน์อาร์เรย์หรือดาวน์โหลดไฟล์ PHP ที่คืนค่าข้อมูล",
+      },
+      tr: {
+        name: "JSON’dan PHP Dizisine Dönüştürücü",
+        description:
+          "JSON nesnelerini ve listelerini tarayıcınızda iç içe PHP dizilerine dönüştürün. Dizi ifadesini kopyalayın veya verileri döndüren bir PHP dosyası indirin.",
+      },
+      vi: {
+        name: "Chuyển đổi JSON sang mảng PHP",
+        description:
+          "Chuyển đối tượng và danh sách JSON thành mảng PHP lồng nhau ngay trong trình duyệt. Sao chép biểu thức mảng hoặc tải tệp PHP trả về dữ liệu.",
+      },
+      "zh-CN": {
+        name: "JSON 转 PHP 数组转换器",
+        description:
+          "在浏览器中将 JSON 对象和列表转换为嵌套 PHP 数组。复制数组表达式或下载返回数据的 PHP 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 PHP 陣列轉換器",
+        description:
+          "在瀏覽器中將 JSON 物件和清單轉換為巢狀 PHP 陣列。複製陣列運算式或下載回傳資料的 PHP 檔案。",
+      },
+    },
+    relatedTools: [
+      "json-formatter",
+      "json-to-sql-insert-converter",
+      "json-to-yaml-converter",
+      "json-string-escape-unescape",
+    ],
+  },
+  {
     slug: "json-to-pydantic",
     category: "json",
     icon: "braces",
@@ -271745,6 +271881,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "json-to-csv-converter",
       "json-to-excel-converter",
       "json-formatter",
+    ],
+  },
+  "json-to-php-array": {
+    slug: "json-to-php-array",
+    category: "json",
+    icon: "braces",
+    tags: [
+      "JSON to PHP",
+      "associative array",
+      "PHP array",
+      "json_decode",
+      "PHP configuration",
+      "fixture",
+    ],
+    locales: {
+      ar: {
+        name: "محول JSON إلى مصفوفة PHP",
+        description:
+          "حوّل كائنات وقوائم JSON إلى مصفوفات PHP متداخلة في متصفحك. انسخ تعبير المصفوفة أو نزّل ملف PHP يعيد البيانات.",
+      },
+      de: {
+        name: "JSON-zu-PHP-Array-Konverter",
+        description:
+          "Konvertiere JSON-Objekte und -Listen im Browser in verschachtelte PHP-Arrays. Kopiere den Array-Ausdruck oder lade eine PHP-Datei herunter, die die Daten zurückgibt.",
+      },
+      en: {
+        name: "JSON to PHP Array Converter",
+        description:
+          "Convert JSON objects and lists to nested PHP arrays in your browser. Copy the array expression or download a PHP file that returns the data.",
+      },
+      es: {
+        name: "Conversor de JSON a arrays PHP",
+        description:
+          "Convierte objetos y listas JSON en arrays PHP anidados en el navegador. Copia la expresión del array o descarga un archivo PHP que devuelve los datos.",
+      },
+      fr: {
+        name: "Convertisseur JSON vers tableau PHP",
+        description:
+          "Convertissez des objets et listes JSON en tableaux PHP imbriqués dans votre navigateur. Copiez l’expression du tableau ou téléchargez un fichier PHP qui renvoie les données.",
+      },
+      he: {
+        name: "ממיר JSON למערך PHP",
+        description:
+          "המירו אובייקטים ורשימות JSON למערכי PHP מקוננים בדפדפן. העתיקו את ביטוי המערך או הורידו קובץ PHP שמחזיר את הנתונים.",
+      },
+      hi: {
+        name: "JSON से PHP ऐरे कनवर्टर",
+        description:
+          "ब्राउज़र में JSON ऑब्जेक्ट और सूचियों को नेस्टेड PHP ऐरे में बदलें। ऐरे एक्सप्रेशन कॉपी करें या डेटा लौटाने वाली PHP फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter JSON ke Array PHP",
+        description:
+          "Konversi objek dan daftar JSON menjadi array PHP bertingkat di browser. Salin ekspresi array atau unduh file PHP yang mengembalikan data.",
+      },
+      it: {
+        name: "Convertitore da JSON ad array PHP",
+        description:
+          "Converti oggetti e liste JSON in array PHP annidati nel browser. Copia l’espressione dell’array o scarica un file PHP che restituisce i dati.",
+      },
+      ja: {
+        name: "JSONからPHP配列への変換",
+        description:
+          "ブラウザでJSONオブジェクトやリストを入れ子のPHP配列に変換します。配列式をコピーするか、データを返すPHPファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "JSON을 PHP 배열로 변환",
+        description:
+          "브라우저에서 JSON 객체와 목록을 중첩 PHP 배열로 변환합니다. 배열 표현식을 복사하거나 데이터를 반환하는 PHP 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar JSON kepada Tatasusunan PHP",
+        description:
+          "Tukar objek dan senarai JSON kepada tatasusunan PHP bersarang dalam pelayar. Salin ungkapan tatasusunan atau muat turun fail PHP yang memulangkan data.",
+      },
+      nl: {
+        name: "JSON naar PHP-array converter",
+        description:
+          "Converteer JSON-objecten en -lijsten naar geneste PHP-arrays in je browser. Kopieer de array-expressie of download een PHP-bestand dat de gegevens teruggeeft.",
+      },
+      no: {
+        name: "JSON til PHP-array-konverterer",
+        description:
+          "Konverter JSON-objekter og -lister til nøstede PHP-arrayer i nettleseren. Kopier arrayuttrykket eller last ned en PHP-fil som returnerer dataene.",
+      },
+      pl: {
+        name: "Konwerter JSON na tablicę PHP",
+        description:
+          "Konwertuj obiekty i listy JSON na zagnieżdżone tablice PHP w przeglądarce. Skopiuj wyrażenie tablicy lub pobierz plik PHP zwracający dane.",
+      },
+      pt: {
+        name: "Conversor de JSON para array PHP",
+        description:
+          "Converta objetos e listas JSON em arrays PHP aninhados no navegador. Copie a expressão do array ou baixe um arquivo PHP que retorna os dados.",
+      },
+      ru: {
+        name: "Конвертер JSON в массив PHP",
+        description:
+          "Преобразуйте объекты и списки JSON во вложенные массивы PHP в браузере. Скопируйте выражение массива или скачайте файл PHP, возвращающий данные.",
+      },
+      sv: {
+        name: "JSON till PHP-array-konverterare",
+        description:
+          "Konvertera JSON-objekt och listor till nästlade PHP-arrayer i webbläsaren. Kopiera arrayuttrycket eller ladda ner en PHP-fil som returnerar data.",
+      },
+      th: {
+        name: "แปลง JSON เป็นอาร์เรย์ PHP",
+        description:
+          "แปลงออบเจ็กต์และรายการ JSON เป็นอาร์เรย์ PHP แบบซ้อนในเบราว์เซอร์ คัดลอกนิพจน์อาร์เรย์หรือดาวน์โหลดไฟล์ PHP ที่คืนค่าข้อมูล",
+      },
+      tr: {
+        name: "JSON’dan PHP Dizisine Dönüştürücü",
+        description:
+          "JSON nesnelerini ve listelerini tarayıcınızda iç içe PHP dizilerine dönüştürün. Dizi ifadesini kopyalayın veya verileri döndüren bir PHP dosyası indirin.",
+      },
+      vi: {
+        name: "Chuyển đổi JSON sang mảng PHP",
+        description:
+          "Chuyển đối tượng và danh sách JSON thành mảng PHP lồng nhau ngay trong trình duyệt. Sao chép biểu thức mảng hoặc tải tệp PHP trả về dữ liệu.",
+      },
+      "zh-CN": {
+        name: "JSON 转 PHP 数组转换器",
+        description:
+          "在浏览器中将 JSON 对象和列表转换为嵌套 PHP 数组。复制数组表达式或下载返回数据的 PHP 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 PHP 陣列轉換器",
+        description:
+          "在瀏覽器中將 JSON 物件和清單轉換為巢狀 PHP 陣列。複製陣列運算式或下載回傳資料的 PHP 檔案。",
+      },
+    },
+    relatedTools: [
+      "json-formatter",
+      "json-to-sql-insert-converter",
+      "json-to-yaml-converter",
+      "json-string-escape-unescape",
     ],
   },
   "json-to-pydantic": {
