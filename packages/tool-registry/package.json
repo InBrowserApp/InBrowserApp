@@ -49,6 +49,7 @@
     "@tool/animated-webp-to-gif-converter": "workspace:*",
     "@tool/animation-frame-extractor": "workspace:*",
     "@tool/annotate-pdf": "workspace:*",
+    "@tool/answer-sheet-generator": "workspace:*",
     "@tool/apk-manifest-viewer": "workspace:*",
     "@tool/apk-permission-comparison": "workspace:*",
     "@tool/apng-compressor": "workspace:*",

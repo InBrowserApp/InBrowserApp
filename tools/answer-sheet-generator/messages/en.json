@@ -1,0 +1,16 @@
+{
+  "questions": "Questions",
+  "choices": "Answer choices",
+  "title": "Test title (optional)",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "two": "Two copies per page",
+  "limit": "Available for up to 25 questions.",
+  "print": "Print or save PDF",
+  "invalid": "Enter a whole number from 1 to 100.",
+  "sheet": "Answer sheet",
+  "name": "Name",
+  "date": "Date",
+  "preview": "Print preview",
+  "manual": "For manual grading. Not designed for optical scanners."
+}

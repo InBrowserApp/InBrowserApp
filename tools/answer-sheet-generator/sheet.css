@@ -1,0 +1,113 @@
+.bubble-paper {
+  container-type: inline-size;
+  color: black;
+  background: white;
+  font-family: Arial, sans-serif;
+}
+.bubble-page {
+  height: 141.42cqw;
+  display: grid;
+  grid-auto-rows: minmax(0, 1fr);
+}
+.bubble-paper[data-paper="letter"] .bubble-page {
+  height: 129.4cqw;
+}
+.bubble-copy {
+  display: flex;
+  flex-direction: column;
+  padding: 5.5cqw;
+}
+.bubble-copy + .bubble-copy {
+  border-top: 0.12cqw dashed #555;
+}
+.bubble-heading {
+  font-weight: bold;
+  font-size: 3cqw;
+  text-align: center;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.bubble-fields {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  font-size: 1.95cqw;
+  line-height: 1.4;
+  gap: 6cqw;
+  margin: 3cqw 0;
+}
+.bubble-fields span {
+  display: flex;
+  gap: 1.2cqw;
+  align-items: end;
+}
+.bubble-fields span::after {
+  content: "";
+  flex: 1;
+  border-bottom: 0.12cqw solid;
+}
+.bubble-items {
+  display: grid;
+  flex: 1;
+  min-height: 0;
+  column-gap: 1.4cqw;
+  grid-auto-flow: column;
+  font-variant-numeric: tabular-nums;
+}
+.bubble-row {
+  display: flex;
+  justify-self: center;
+  align-items: center;
+  gap: 0.65cqw;
+  font-size: 1.65cqw;
+  line-height: 1;
+}
+.bubble-row[data-end="true"] {
+  border-bottom: 0.1cqw solid #999;
+}
+.bubble-row strong {
+  width: 3.2cqw;
+  text-align: end;
+}
+.bubble-row span {
+  display: grid;
+  place-items: center;
+  width: 2.8cqw;
+  height: 2.8cqw;
+  border: 0.14cqw solid #222;
+  border-radius: 50%;
+}
+.bubble-print {
+  display: none;
+}
+@media print {
+  @page bubble-a4 {
+    size: A4 portrait;
+    margin: 0;
+  }
+  @page bubble-letter {
+    size: letter portrait;
+    margin: 0;
+  }
+  body:has(> .bubble-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .bubble-print) > :not(.bubble-print) {
+    display: none !important;
+  }
+  .bubble-print {
+    display: block;
+    page: bubble-a4;
+  }
+  .bubble-print[data-paper="letter"] {
+    page: bubble-letter;
+  }
+  .bubble-print .bubble-paper .bubble-page {
+    height: 296mm;
+    break-inside: avoid;
+  }
+  .bubble-print[data-paper="letter"] .bubble-page {
+    height: 279mm;
+  }
+}

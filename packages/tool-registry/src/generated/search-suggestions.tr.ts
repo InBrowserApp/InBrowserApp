@@ -213,6 +213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "document",
+    name: "Cevap Kâğıdı Oluşturucu",
+    slug: "answer-sheet-generator",
+  },
+  {
     category: "developer",
     name: "APK Manifest Görüntüleyici",
     slug: "apk-manifest-viewer",

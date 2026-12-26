@@ -1,0 +1,16 @@
+{
+  "questions": "Preguntas",
+  "choices": "Opciones de respuesta",
+  "title": "Título del examen (opcional)",
+  "paper": "Tamaño del papel",
+  "letter": "Carta (US Letter)",
+  "two": "Dos copias por página",
+  "limit": "Disponible hasta 25 preguntas.",
+  "print": "Imprimir o guardar en PDF",
+  "invalid": "Introduce un número entero del 1 al 100.",
+  "sheet": "Hoja de respuestas",
+  "name": "Nombre",
+  "date": "Fecha",
+  "preview": "Vista previa de impresión",
+  "manual": "Para corrección manual. No está diseñada para lectores ópticos."
+}

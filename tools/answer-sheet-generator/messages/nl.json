@@ -1,0 +1,16 @@
+{
+  "questions": "Vragen",
+  "choices": "Antwoordopties",
+  "title": "Toetstitel (optioneel)",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "two": "Twee exemplaren per pagina",
+  "limit": "Beschikbaar voor maximaal 25 vragen.",
+  "print": "Afdrukken of opslaan als pdf",
+  "invalid": "Vul een geheel getal van 1 tot 100 in.",
+  "sheet": "Antwoordblad",
+  "name": "Naam",
+  "date": "Datum",
+  "preview": "Afdrukvoorbeeld",
+  "manual": "Voor handmatige nakijking. Niet bedoeld voor optische scanners."
+}

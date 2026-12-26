@@ -1,0 +1,16 @@
+{
+  "questions": "Spørsmål",
+  "choices": "Svaralternativer",
+  "title": "Prøvens tittel (valgfritt)",
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "two": "To eksemplarer per side",
+  "limit": "Tilgjengelig for opptil 25 spørsmål.",
+  "print": "Skriv ut eller lagre som PDF",
+  "invalid": "Skriv inn et heltall fra 1 til 100.",
+  "sheet": "Svarark",
+  "name": "Navn",
+  "date": "Dato",
+  "preview": "Forhåndsvisning",
+  "manual": "For manuell retting. Ikke laget for optiske lesere."
+}

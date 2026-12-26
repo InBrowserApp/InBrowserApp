@@ -1,0 +1,16 @@
+{
+  "questions": "Sorular",
+  "choices": "Cevap seçenekleri",
+  "title": "Test başlığı (isteğe bağlı)",
+  "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "two": "Sayfa başına iki kopya",
+  "limit": "En fazla 25 soru için kullanılabilir.",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "invalid": "1 ile 100 arasında bir tam sayı girin.",
+  "sheet": "Cevap kâğıdı",
+  "name": "Ad Soyad",
+  "date": "Tarih",
+  "preview": "Baskı önizleme",
+  "manual": "Elle değerlendirme içindir. Optik okuyucular için tasarlanmamıştır."
+}

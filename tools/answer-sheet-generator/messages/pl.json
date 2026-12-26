@@ -1,0 +1,16 @@
+{
+  "questions": "Pytania",
+  "choices": "Warianty odpowiedzi",
+  "title": "Tytuł testu (opcjonalnie)",
+  "paper": "Rozmiar papieru",
+  "letter": "US Letter",
+  "two": "Dwa egzemplarze na stronie",
+  "limit": "Dostępne dla maksymalnie 25 pytań.",
+  "print": "Drukuj lub zapisz jako PDF",
+  "invalid": "Wpisz liczbę całkowitą od 1 do 100.",
+  "sheet": "Karta odpowiedzi",
+  "name": "Imię i nazwisko",
+  "date": "Data",
+  "preview": "Podgląd wydruku",
+  "manual": "Do sprawdzania ręcznego. Nie jest przeznaczona do skanerów optycznych."
+}
