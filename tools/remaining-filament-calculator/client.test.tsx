@@ -36,6 +36,23 @@ test("handles a different diameter and decimal commas", () => {
     10
   )
 })
+test("rejects ambiguous density grouping without rejecting grouped weights or Thai digits", () => {
+  const grouped = { ...sample, gross: "1.500", tare: "1.200", density: "1,240" }
+  const localized = calculate(grouped, 1.75, "m", "de")
+  expect(localized.meters?.eq(run().meters!)).toBe(true)
+  const wrong = calculate({ ...grouped, density: "1.240" }, 1.75, "m", "de")
+  expect(wrong.errors.density).toBe("positive")
+  expect(wrong.grams?.toString()).toBe("300")
+  expect(wrong.meters).toBeUndefined()
+  expect(run({ density: "1,240" }).errors.density).toBe("positive")
+  const thai = calculate(
+    { ...sample, gross: "๕๐๐", density: "๑.๒๔" },
+    1.75,
+    "g",
+    "th"
+  )
+  expect(thai.meters?.eq(run().meters!)).toBe(true)
+})
 test("keeps the measured mass when only length inputs are invalid", () => {
   expect(
     run({ gross: "-1", job: "0", tare: "x", density: "-3" }).errors

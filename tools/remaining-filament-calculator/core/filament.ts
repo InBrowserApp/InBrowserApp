@@ -21,7 +21,11 @@ export function calculate(
     const text = input[field].trim()
     if (!text) return
     const parsed =
-      text.length <= 20 && !/[eE]/.test(text) && parseDecimalText(text, lang)
+      text.length <= 20 &&
+      !/[eE]/.test(text) &&
+      parseDecimalText(text, lang === "th" ? "th-u-nu-thai" : lang, {
+        allowGrouping: field !== "density",
+      })
     const value = parsed && parsed.kind === "valid" ? new D(parsed.value) : null
     const positive = field === "density" || field === "job"
     if (!value || value.lt(0) || (positive && value.isZero())) {

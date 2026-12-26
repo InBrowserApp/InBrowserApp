@@ -40,7 +40,7 @@ export default function RemainingFilamentCalculator({
     unit,
     lang
   )
-  const empty = !input.gross && !input.tare && !input.job && !input.density
+  const empty = !Object.values(input).some((value) => value.trim())
   function amount(value: Decimal | undefined, suffix: Unit) {
     if (!value) return "—"
     const n = value.abs()
@@ -80,6 +80,7 @@ export default function RemainingFilamentCalculator({
             className="h-11 min-w-0 tabular-nums md:text-base"
             autoComplete="off"
             inputMode="decimal"
+            placeholder={key === "density" ? local(densities.PLA) : undefined}
             value={input[key]}
             onChange={(e) => setInput({ ...input, [key]: e.target.value })}
             aria-invalid={!!error}
