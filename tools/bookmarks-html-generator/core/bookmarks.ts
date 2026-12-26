@@ -8,7 +8,7 @@ function webAddress(text: string) {
     return null
   try {
     const url = new URL(text)
-    if (url.username || url.password || url.hostname.includes(",")) return null
+    if (url.username || url.password || /[,;]/.test(url.hostname)) return null
     return url.href
   } catch {
     return null
@@ -36,16 +36,14 @@ function records(text: string) {
   // Let the shared reader disambiguate punctuation in quoted headers.
   const [only] = separators
   const delimiter = separators.size > 1 ? undefined : (only ?? "\t")
-  const [head, ...rows] = parseCsv(
-    lines.slice(start).join("\n"),
-    "",
-    "utf-8",
-    delimiter
-  ).rows
+  const {
+    rows: [head, ...rows],
+    format,
+  } = parseCsv(lines.slice(start).join("\n"), "", "utf-8", delimiter)
   const header = head!.map((cell) => cell.trim().toLowerCase())
   if (!header.includes("url") || new Set(header).size !== header.length)
     throw new Error("header")
-  return { header, rows, offset: start + 2 }
+  return { header, rows, offset: start + (format.directive ? 3 : 2) }
 }
 
 export function parse(source: string) {

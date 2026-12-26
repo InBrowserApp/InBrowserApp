@@ -24,6 +24,7 @@ test("preserves URL punctuation and skips unsafe, malformed and incomplete addre
       "https://user:pwd@example.org",
       "https://[",
       "https://example.org,foo",
+      "https://example.org;Title",
       "https://example.org\\test",
       "http://example.org",
     ].join("\r\n")
@@ -32,7 +33,7 @@ test("preserves URL punctuation and skips unsafe, malformed and incomplete addre
     "https://example.org/a,b;c",
     "http://example.org/",
   ])
-  expect(value.skipped).toEqual([3, 4, 5, 6, 7, 8, 9])
+  expect(value.skipped).toEqual([3, 4, 5, 6, 7, 8, 9, 10])
   expect(parse("bad")?.skipped).toEqual([1])
 })
 test("reads semicolons and quoted CSV fields, retains duplicate destinations and escapes HTML", () => {
@@ -70,6 +71,7 @@ test("rejects ambiguous tables and reports logical row numbers", () => {
         "a/".repeat(20)
     )?.skipped
   ).toEqual([3, 4, 5])
+  expect(parse("sep=;\nURL;Title\nbad;Title")?.skipped).toEqual([3])
   expect(parse("Title\tURL\nMissing")?.skipped).toEqual([2])
   for (const input of [
     "a".repeat(limit + 1),
