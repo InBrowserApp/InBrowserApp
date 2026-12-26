@@ -1,4 +1,4 @@
-import { useId, useState } from "react"
+import { useEffect, useId, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
@@ -20,7 +20,9 @@ export default function WheelOffsetCalculator({
     current: { width: (7.5).toLocaleString(lang), offset: "45" },
     replacement: { width: (8.5).toLocaleString(lang), offset: "35" },
   }
-  const [wheels, set] = useState(example)
+  const [wheels, setWheels] = useState(example)
+  const [ready, setReady] = useState(false)
+  useEffect(() => setReady(true), [])
   const { current, replacement } = wheels
   const blank = sides.every((s) => fields.every((f) => !wheels[s][f].trim()))
   const measurements = {
@@ -129,7 +131,10 @@ export default function WheelOffsetCalculator({
   }
   return (
     <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere] md:grid-cols-2">
-      <div className="grid min-w-0 content-start gap-5 rounded-xl border bg-card p-4 sm:p-5">
+      <fieldset
+        disabled={!ready}
+        className="grid min-w-0 content-start gap-5 rounded-xl border bg-card p-4 sm:p-5"
+      >
         {sides.map((s) => (
           <fieldset key={s} className="min-w-0">
             <legend className="mb-3 font-medium">{m[s]}</legend>
@@ -155,7 +160,7 @@ export default function WheelOffsetCalculator({
                       aria-invalid={error}
                       aria-describedby={error ? name + "error" : undefined}
                       onChange={(e) =>
-                        set({
+                        setWheels({
                           ...wheels,
                           [s]: { ...wheels[s], [f]: e.target.value },
                         })
@@ -181,7 +186,9 @@ export default function WheelOffsetCalculator({
             variant="outline"
             className={action}
             disabled={blank}
-            onClick={() => set({ current: replacement, replacement: current })}
+            onClick={() =>
+              setWheels({ current: replacement, replacement: current })
+            }
           >
             <ArrowLeftRight />
             {m.swap}
@@ -190,14 +197,16 @@ export default function WheelOffsetCalculator({
             variant="ghost"
             className={action}
             onClick={() =>
-              set(blank ? example : { current: empty, replacement: empty })
+              setWheels(
+                blank ? example : { current: empty, replacement: empty }
+              )
             }
           >
             {blank ? <BookOpen /> : <Eraser />}
             {blank ? m.example : m.clear}
           </Button>
         </div>
-      </div>
+      </fieldset>
       <div
         role="status"
         className="grid min-w-0 content-center gap-5 rounded-xl border bg-muted/30 p-4 sm:p-5"
