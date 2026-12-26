@@ -399,7 +399,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "AWG तार आकार कन्वर्टर",
+    name: "AWG वायर गेज कन्वर्टर",
     slug: "awg-wire-size-converter",
   },
   {
