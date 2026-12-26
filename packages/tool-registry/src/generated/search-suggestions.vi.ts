@@ -583,6 +583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bcrypt-hash-password-verifier",
   },
   {
+    category: "3d-cad",
+    name: "Máy tính lượng dư uốn",
+    slug: "bend-allowance-calculator",
+  },
+  {
     category: "text",
     name: "Trình chuyển đổi tài liệu tham khảo",
     slug: "bibliography-converter",

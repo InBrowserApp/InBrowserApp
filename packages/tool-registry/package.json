@@ -123,6 +123,7 @@
     "@tool/battery-runtime-calculator": "workspace:*",
     "@tool/bcrypt-hash-password": "workspace:*",
     "@tool/bcrypt-hash-password-verifier": "workspace:*",
+    "@tool/bend-allowance-calculator": "workspace:*",
     "@tool/bibliography-converter": "workspace:*",
     "@tool/bic-swift-validator": "workspace:*",
     "@tool/bike-gear-calculator": "workspace:*",

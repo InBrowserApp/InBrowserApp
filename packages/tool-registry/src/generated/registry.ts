@@ -15656,6 +15656,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["bcrypt-hash-password", "password-strength-checker"],
   },
   {
+    slug: "bend-allowance-calculator",
+    category: "3d-cad",
+    secondaryCategories: ["science"],
+    icon: "radius",
+    tags: [
+      "bend allowance calculator",
+      "bend deduction",
+      "sheet metal",
+      "K-factor",
+      "outside setback",
+      "press brake",
+      "flat pattern",
+      "blank length",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة سماح الثني",
+        description:
+          "احسب سماح الثني وخصم الثني والارتداد الخارجي وطول الفرد لثنية واحدة في الصفائح المعدنية بالملليمتر أو البوصة.",
+      },
+      de: {
+        name: "Biegezugabenrechner",
+        description:
+          "Berechne Biegezugabe, Biegeverkürzung, Außenrücksprung und Abwicklungslänge für eine einzelne Biegung in Millimetern oder Zoll.",
+      },
+      en: {
+        name: "Bend Allowance Calculator",
+        description:
+          "Calculate sheet metal bend allowance, bend deduction, outside setback and flat length for a single bend in millimeters or inches.",
+      },
+      es: {
+        name: "Calculadora de desarrollo de plegado",
+        description:
+          "Calcula la longitud de desarrollo, la deducción de plegado, el retroceso exterior y la longitud plana para un solo pliegue en milímetros o pulgadas.",
+      },
+      fr: {
+        name: "Calculateur de pliage de tôle",
+        description:
+          "Calculez la zone de pliage, la perte au pli, le retrait extérieur et la longueur développée pour un pli en millimètres ou en pouces.",
+      },
+      he: {
+        name: "מחשבון תוספת כיפוף",
+        description:
+          "חישוב תוספת כיפוף, הפחתת כיפוף, מרחק נסיגה חיצוני ואורך הפריסה לכיפוף יחיד בפח, במילימטרים או באינצ׳ים.",
+      },
+      hi: {
+        name: "बेंड अलाउंस कैलकुलेटर",
+        description:
+          "एक शीट मेटल मोड़ के लिए बेंड अलाउंस, बेंड डिडक्शन, बाहरी सेटबैक और सपाट लंबाई मिलीमीटर या इंच में गणना करें।",
+      },
+      id: {
+        name: "Kalkulator Bend Allowance",
+        description:
+          "Hitung bend allowance, pengurangan tekukan, setback luar, dan panjang bentangan untuk satu tekukan pelat dalam milimeter atau inci.",
+      },
+      it: {
+        name: "Calcolatore sviluppo piega",
+        description:
+          "Calcola la lunghezza di piega, la deduzione di piega, l’arretramento esterno e la lunghezza sviluppata per una singola piega in millimetri o pollici.",
+      },
+      ja: {
+        name: "曲げ展開長さ計算機",
+        description:
+          "板金の単一曲げについて、曲げ展開長さ、曲げ控除、外側セットバックと展開全長をミリまたはインチで計算します。",
+      },
+      ko: {
+        name: "굽힘 여유 계산기",
+        description:
+          "단일 판금 굽힘의 굽힘 여유, 굽힘 차감, 외측 셋백과 전개 길이를 밀리미터 또는 인치로 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Elaun Bengkok",
+        description:
+          "Kira elaun bengkok, deduksi bengkok, setback luar dan panjang bentangan bagi satu bengkokan kepingan logam dalam milimeter atau inci.",
+      },
+      nl: {
+        name: "Buigtoeslagcalculator",
+        description:
+          "Bereken de buigtoeslag, buigaftrek, buitenste terugligging en uitslaglengte voor één buiging in millimeters of inches.",
+      },
+      no: {
+        name: "Kalkulator for bøyetillegg",
+        description:
+          "Beregn bøyetillegg, bøyefradrag, ytre tilbakesett og utbrettet lengde for én bøy i millimeter eller tommer.",
+      },
+      pl: {
+        name: "Kalkulator naddatku na gięcie",
+        description:
+          "Oblicz naddatek na gięcie, skrócenie przy gięciu, odsunięcie zewnętrzne i długość rozwinięcia blachy dla jednego gięcia w milimetrach lub calach.",
+      },
+      pt: {
+        name: "Calculadora de desenvolvimento de dobra",
+        description:
+          "Calcule a margem de dobra, a dedução de dobra, o recuo externo e o comprimento planificado para uma dobra em milímetros ou polegadas.",
+      },
+      ru: {
+        name: "Калькулятор припуска на гибку",
+        description:
+          "Рассчитайте припуск на гибку, вычет на гибку, внешний отступ и длину развёртки для одного сгиба листового металла в миллиметрах или дюймах.",
+      },
+      sv: {
+        name: "Kalkylator för bockningstillägg",
+        description:
+          "Beräkna bockningstillägg, bockningsavdrag, yttre bakåtsättning och utbredd längd för en bockning i millimeter eller tum.",
+      },
+      th: {
+        name: "เครื่องคำนวณระยะเผื่อดัด",
+        description:
+          "คำนวณระยะเผื่อดัด ระยะหักดัด ระยะถอยด้านนอก และความยาวคลี่ของการดัดแผ่นโลหะหนึ่งครั้งในหน่วยมิลลิเมตรหรือนิ้ว",
+      },
+      tr: {
+        name: "Büküm Payı Hesaplayıcı",
+        description:
+          "Tek bir sac bükümü için büküm payını, büküm eksiltmesini, dış geri çekilme mesafesini ve açınım uzunluğunu milimetre veya inç cinsinden hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính lượng dư uốn",
+        description:
+          "Tính lượng dư uốn, lượng trừ uốn, khoảng lùi ngoài và chiều dài trải phẳng cho một lần uốn tấm kim loại bằng milimét hoặc inch.",
+      },
+      "zh-CN": {
+        name: "钣金折弯计算器",
+        description:
+          "输入板厚、内半径、折弯角度和 K 因子，计算单次折弯的余量、扣除量和外侧退距。填写两边外尺寸即可得到下料展开长度，支持毫米和英寸。",
+      },
+      "zh-TW": {
+        name: "鈑金折彎計算器",
+        description:
+          "輸入板厚、內半徑、折彎角度和 K 因子，計算單次折彎的餘量、扣除量及外側退距。填入兩邊外尺寸即可算出展開長度，支援公釐和英吋。",
+      },
+    },
+    relatedTools: [
+      "metal-weight-calculator",
+      "linear-cut-list-optimizer",
+      "cad-measurement",
+      "cone-template-generator",
+    ],
+  },
+  {
     slug: "bibliography-converter",
     category: "text",
     icon: "book-open",
@@ -196020,6 +196159,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["bcrypt-password-hashing"],
     relatedTools: ["bcrypt-hash-password", "password-strength-checker"],
+  },
+  "bend-allowance-calculator": {
+    slug: "bend-allowance-calculator",
+    category: "3d-cad",
+    secondaryCategories: ["science"],
+    icon: "radius",
+    tags: [
+      "bend allowance calculator",
+      "bend deduction",
+      "sheet metal",
+      "K-factor",
+      "outside setback",
+      "press brake",
+      "flat pattern",
+      "blank length",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة سماح الثني",
+        description:
+          "احسب سماح الثني وخصم الثني والارتداد الخارجي وطول الفرد لثنية واحدة في الصفائح المعدنية بالملليمتر أو البوصة.",
+      },
+      de: {
+        name: "Biegezugabenrechner",
+        description:
+          "Berechne Biegezugabe, Biegeverkürzung, Außenrücksprung und Abwicklungslänge für eine einzelne Biegung in Millimetern oder Zoll.",
+      },
+      en: {
+        name: "Bend Allowance Calculator",
+        description:
+          "Calculate sheet metal bend allowance, bend deduction, outside setback and flat length for a single bend in millimeters or inches.",
+      },
+      es: {
+        name: "Calculadora de desarrollo de plegado",
+        description:
+          "Calcula la longitud de desarrollo, la deducción de plegado, el retroceso exterior y la longitud plana para un solo pliegue en milímetros o pulgadas.",
+      },
+      fr: {
+        name: "Calculateur de pliage de tôle",
+        description:
+          "Calculez la zone de pliage, la perte au pli, le retrait extérieur et la longueur développée pour un pli en millimètres ou en pouces.",
+      },
+      he: {
+        name: "מחשבון תוספת כיפוף",
+        description:
+          "חישוב תוספת כיפוף, הפחתת כיפוף, מרחק נסיגה חיצוני ואורך הפריסה לכיפוף יחיד בפח, במילימטרים או באינצ׳ים.",
+      },
+      hi: {
+        name: "बेंड अलाउंस कैलकुलेटर",
+        description:
+          "एक शीट मेटल मोड़ के लिए बेंड अलाउंस, बेंड डिडक्शन, बाहरी सेटबैक और सपाट लंबाई मिलीमीटर या इंच में गणना करें।",
+      },
+      id: {
+        name: "Kalkulator Bend Allowance",
+        description:
+          "Hitung bend allowance, pengurangan tekukan, setback luar, dan panjang bentangan untuk satu tekukan pelat dalam milimeter atau inci.",
+      },
+      it: {
+        name: "Calcolatore sviluppo piega",
+        description:
+          "Calcola la lunghezza di piega, la deduzione di piega, l’arretramento esterno e la lunghezza sviluppata per una singola piega in millimetri o pollici.",
+      },
+      ja: {
+        name: "曲げ展開長さ計算機",
+        description:
+          "板金の単一曲げについて、曲げ展開長さ、曲げ控除、外側セットバックと展開全長をミリまたはインチで計算します。",
+      },
+      ko: {
+        name: "굽힘 여유 계산기",
+        description:
+          "단일 판금 굽힘의 굽힘 여유, 굽힘 차감, 외측 셋백과 전개 길이를 밀리미터 또는 인치로 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Elaun Bengkok",
+        description:
+          "Kira elaun bengkok, deduksi bengkok, setback luar dan panjang bentangan bagi satu bengkokan kepingan logam dalam milimeter atau inci.",
+      },
+      nl: {
+        name: "Buigtoeslagcalculator",
+        description:
+          "Bereken de buigtoeslag, buigaftrek, buitenste terugligging en uitslaglengte voor één buiging in millimeters of inches.",
+      },
+      no: {
+        name: "Kalkulator for bøyetillegg",
+        description:
+          "Beregn bøyetillegg, bøyefradrag, ytre tilbakesett og utbrettet lengde for én bøy i millimeter eller tommer.",
+      },
+      pl: {
+        name: "Kalkulator naddatku na gięcie",
+        description:
+          "Oblicz naddatek na gięcie, skrócenie przy gięciu, odsunięcie zewnętrzne i długość rozwinięcia blachy dla jednego gięcia w milimetrach lub calach.",
+      },
+      pt: {
+        name: "Calculadora de desenvolvimento de dobra",
+        description:
+          "Calcule a margem de dobra, a dedução de dobra, o recuo externo e o comprimento planificado para uma dobra em milímetros ou polegadas.",
+      },
+      ru: {
+        name: "Калькулятор припуска на гибку",
+        description:
+          "Рассчитайте припуск на гибку, вычет на гибку, внешний отступ и длину развёртки для одного сгиба листового металла в миллиметрах или дюймах.",
+      },
+      sv: {
+        name: "Kalkylator för bockningstillägg",
+        description:
+          "Beräkna bockningstillägg, bockningsavdrag, yttre bakåtsättning och utbredd längd för en bockning i millimeter eller tum.",
+      },
+      th: {
+        name: "เครื่องคำนวณระยะเผื่อดัด",
+        description:
+          "คำนวณระยะเผื่อดัด ระยะหักดัด ระยะถอยด้านนอก และความยาวคลี่ของการดัดแผ่นโลหะหนึ่งครั้งในหน่วยมิลลิเมตรหรือนิ้ว",
+      },
+      tr: {
+        name: "Büküm Payı Hesaplayıcı",
+        description:
+          "Tek bir sac bükümü için büküm payını, büküm eksiltmesini, dış geri çekilme mesafesini ve açınım uzunluğunu milimetre veya inç cinsinden hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính lượng dư uốn",
+        description:
+          "Tính lượng dư uốn, lượng trừ uốn, khoảng lùi ngoài và chiều dài trải phẳng cho một lần uốn tấm kim loại bằng milimét hoặc inch.",
+      },
+      "zh-CN": {
+        name: "钣金折弯计算器",
+        description:
+          "输入板厚、内半径、折弯角度和 K 因子，计算单次折弯的余量、扣除量和外侧退距。填写两边外尺寸即可得到下料展开长度，支持毫米和英寸。",
+      },
+      "zh-TW": {
+        name: "鈑金折彎計算器",
+        description:
+          "輸入板厚、內半徑、折彎角度和 K 因子，計算單次折彎的餘量、扣除量及外側退距。填入兩邊外尺寸即可算出展開長度，支援公釐和英吋。",
+      },
+    },
+    relatedTools: [
+      "metal-weight-calculator",
+      "linear-cut-list-optimizer",
+      "cad-measurement",
+      "cone-template-generator",
+    ],
   },
   "bibliography-converter": {
     slug: "bibliography-converter",
