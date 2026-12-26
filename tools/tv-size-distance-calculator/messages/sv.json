@@ -1,0 +1,22 @@
+{
+  "setup": "Tv och sittplats",
+  "distance": "Tittavstånd",
+  "unit": "Avståndsenhet",
+  "diagonal": "Skärmdiagonal",
+  "sizes": "Vanliga tv-storlekar",
+  "hint": "Mät från ögonen till skärmen. Ange ett eller båda värdena.",
+  "results": "Tittguide",
+  "size": "Tv-storlek vid detta avstånd",
+  "seating": "Avstånd för denna tv",
+  "panel": "Skärmens bredd × höjd",
+  "angle": "Horisontell synvinkel",
+  "reference": "För en platt 16:9-skärm. Intervallet går från 30° för vardagstittande till 40° för en mer omslutande bild.",
+  "empty": "Ange ett tittavstånd eller en tv-storlek.",
+  "positive": "Ange ett tal större än noll.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "inches": "Tum"
+}

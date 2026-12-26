@@ -5643,6 +5643,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tuck-end-box-dieline-generator",
   },
   {
+    category: "device",
+    name: "Calcolatore delle dimensioni TV e della distanza di visione",
+    slug: "tv-size-distance-calculator",
+  },
+  {
     category: "math",
     name: "Calcolatrice test t per due campioni",
     slug: "two-sample-t-test-calculator",

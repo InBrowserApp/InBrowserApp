@@ -1,0 +1,22 @@
+{
+  "setup": "Telewizor i miejsce oglądania",
+  "distance": "Odległość oglądania",
+  "unit": "Jednostka odległości",
+  "diagonal": "Przekątna telewizora",
+  "sizes": "Popularne rozmiary telewizorów",
+  "hint": "Zmierz odległość od oczu do ekranu. Wpisz jedną lub obie wartości.",
+  "results": "Wskazówki dotyczące oglądania",
+  "size": "Rozmiar telewizora dla tej odległości",
+  "seating": "Odległość dla tego telewizora",
+  "panel": "Szerokość × wysokość ekranu",
+  "angle": "Poziomy kąt widzenia",
+  "reference": "Dla płaskiego ekranu 16:9. Zakres obejmuje od 30° do codziennego oglądania do 40° dla bardziej wciągającego obrazu.",
+  "empty": "Wpisz odległość oglądania lub rozmiar telewizora.",
+  "positive": "Wpisz liczbę większą od zera.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "inches": "Cale"
+}

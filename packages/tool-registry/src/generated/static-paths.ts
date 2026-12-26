@@ -103778,6 +103778,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "tv-size-distance-calculator",
+    language: "ar",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "de",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "en",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "es",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "fr",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "he",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "hi",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "id",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "it",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "ja",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "ko",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "ms",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "nl",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "no",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "pl",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "pt",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "ru",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "sv",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "th",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "tr",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "vi",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "two-sample-t-test-calculator",
     language: "ar",
   },

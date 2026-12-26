@@ -1135,6 +1135,7 @@
     "@tool/triangle-calculator": "workspace:*",
     "@tool/truth-table-generator": "workspace:*",
     "@tool/tuck-end-box-dieline-generator": "workspace:*",
+    "@tool/tv-size-distance-calculator": "workspace:*",
     "@tool/two-sample-t-test-calculator": "workspace:*",
     "@tool/typing-speed-test": "workspace:*",
     "@tool/typst-to-pdf-converter": "workspace:*",

@@ -1418,6 +1418,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "truth-table-generator": () => import("@tool/truth-table-generator/page"),
   "tuck-end-box-dieline-generator": () =>
     import("@tool/tuck-end-box-dieline-generator/page"),
+  "tv-size-distance-calculator": () =>
+    import("@tool/tv-size-distance-calculator/page"),
   "two-sample-t-test-calculator": () =>
     import("@tool/two-sample-t-test-calculator/page"),
   "typing-speed-test": () => import("@tool/typing-speed-test/page"),

@@ -1,0 +1,22 @@
+{
+  "setup": "TV và chỗ ngồi",
+  "distance": "Khoảng cách xem",
+  "unit": "Đơn vị khoảng cách",
+  "diagonal": "Đường chéo TV",
+  "sizes": "Kích thước TV phổ biến",
+  "hint": "Đo từ mắt đến màn hình. Nhập một hoặc cả hai giá trị.",
+  "results": "Hướng dẫn xem",
+  "size": "Kích thước TV ở khoảng cách này",
+  "seating": "Khoảng cách xem TV này",
+  "panel": "Chiều rộng × chiều cao màn hình",
+  "angle": "Góc nhìn ngang",
+  "reference": "Áp dụng cho màn hình phẳng 16:9. Phạm vi từ 30° để xem hằng ngày đến 40° để có trải nghiệm đắm chìm hơn.",
+  "empty": "Nhập khoảng cách xem hoặc kích thước TV.",
+  "positive": "Nhập số lớn hơn 0.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "inches": "Inch"
+}

@@ -1,0 +1,22 @@
+{
+  "setup": "Tv en zitplaats",
+  "distance": "Kijkafstand",
+  "unit": "Afstandseenheid",
+  "diagonal": "Schermdiagonaal",
+  "sizes": "Gangbare tv-formaten",
+  "hint": "Meet vanaf je ogen tot het scherm. Vul één of beide waarden in.",
+  "results": "Kijkadvies",
+  "size": "Tv-formaat bij deze afstand",
+  "seating": "Afstand voor deze tv",
+  "panel": "Schermbreedte × hoogte",
+  "angle": "Horizontale kijkhoek",
+  "reference": "Voor een plat 16:9-scherm. Het bereik loopt van 30° voor dagelijks kijken tot 40° voor een meeslepender beeld.",
+  "empty": "Vul een kijkafstand of tv-formaat in.",
+  "positive": "Vul een getal groter dan nul in.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "inches": "Inches"
+}

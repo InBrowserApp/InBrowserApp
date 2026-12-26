@@ -5643,6 +5643,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tuck-end-box-dieline-generator",
   },
   {
+    category: "device",
+    name: "TV Boyutu ve İzleme Mesafesi Hesaplayıcı",
+    slug: "tv-size-distance-calculator",
+  },
+  {
     category: "math",
     name: "İki Örneklem t Testi Hesaplayıcı",
     slug: "two-sample-t-test-calculator",

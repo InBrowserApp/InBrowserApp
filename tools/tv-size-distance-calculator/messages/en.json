@@ -1,0 +1,22 @@
+{
+  "setup": "TV and seating",
+  "distance": "Viewing distance",
+  "unit": "Distance unit",
+  "diagonal": "TV diagonal",
+  "sizes": "Common TV sizes",
+  "hint": "Measure from your eyes to the screen. Enter either value or both.",
+  "results": "Viewing guide",
+  "size": "TV size at this distance",
+  "seating": "Distance for this TV",
+  "panel": "Screen width × height",
+  "angle": "Horizontal viewing angle",
+  "reference": "For a flat 16:9 screen. The ranges span 30° for everyday viewing to 40° for a more immersive picture.",
+  "empty": "Enter a viewing distance or TV size.",
+  "positive": "Enter a number greater than zero.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "inches": "Inches"
+}
