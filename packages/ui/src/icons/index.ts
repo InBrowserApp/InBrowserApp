@@ -169,6 +169,7 @@ export {
   Plane,
   Shapes,
   Smile,
+  Snowflake,
   Trophy,
   Utensils,
   Map,

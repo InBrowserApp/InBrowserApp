@@ -153,6 +153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "air-changes-per-hour-calculator",
   },
   {
+    category: "science",
+    name: "에어컨 냉방 용량 BTU 계산기",
+    slug: "air-conditioner-btu-calculator",
+  },
+  {
     category: "developer",
     name: "Android App Bundle 뷰어",
     slug: "android-app-bundle-viewer",

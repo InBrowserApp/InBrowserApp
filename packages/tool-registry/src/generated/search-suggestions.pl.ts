@@ -153,6 +153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "air-changes-per-hour-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator BTU klimatyzatora",
+    slug: "air-conditioner-btu-calculator",
+  },
+  {
     category: "developer",
     name: "Przeglądarka Android App Bundle",
     slug: "android-app-bundle-viewer",

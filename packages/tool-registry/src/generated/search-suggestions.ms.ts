@@ -153,6 +153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "air-changes-per-hour-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator BTU Penyaman Udara",
+    slug: "air-conditioner-btu-calculator",
+  },
+  {
     category: "developer",
     name: "Pemapar Android App Bundle",
     slug: "android-app-bundle-viewer",

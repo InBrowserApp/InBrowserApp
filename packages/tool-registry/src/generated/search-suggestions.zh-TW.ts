@@ -153,6 +153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "air-changes-per-hour-calculator",
   },
   {
+    category: "science",
+    name: "冷氣冷房能力計算機",
+    slug: "air-conditioner-btu-calculator",
+  },
+  {
     category: "developer",
     name: "Android AAB 檢視器",
     slug: "android-app-bundle-viewer",
