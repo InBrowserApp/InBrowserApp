@@ -1,0 +1,4 @@
+{
+  "name": "Doppler Etkisi Hesaplayıcı",
+  "description": "Dinleyicinin duyduğu frekansı ve Doppler kaymasını Hz ve yüzde olarak hesaplayın. Ses kaynağının ve dinleyicinin hızını ve yönünü ayrı ayrı belirleyin."
+}

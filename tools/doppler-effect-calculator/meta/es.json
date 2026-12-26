@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora del efecto Doppler",
+  "description": "Calcula la frecuencia que oye un oyente y el desplazamiento Doppler en Hz y porcentaje. Ajusta por separado la velocidad y dirección de la fuente sonora y del oyente."
+}

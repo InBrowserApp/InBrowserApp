@@ -1773,6 +1773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "docx-to-txt-converter",
   },
   {
+    category: "science",
+    name: "Kalkulator Kesan Doppler",
+    slug: "doppler-effect-calculator",
+  },
+  {
     category: "network",
     name: "Kalkulator Masa Muat Turun",
     slug: "download-time-calculator",
