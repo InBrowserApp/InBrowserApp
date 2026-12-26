@@ -55,6 +55,7 @@ test("accepts localized input without rounding or guessing ambiguous codes", () 
     "000",
     "004",
     "100V",
+    "104K",
     "K",
     "102X",
     "1mF",

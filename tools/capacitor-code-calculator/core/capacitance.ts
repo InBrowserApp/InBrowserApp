@@ -10,7 +10,7 @@ export function readCapacitor(text: string, lang: string) {
     .trim()
     .replace(/[０-９Ａ-Ｚａ-ｚ．，]/g, (c) => c.normalize("NFKC"))
   if (!input) return
-  const mark = /^(\p{Nd}{3})\s*([jkmz]?)$/iu.exec(input)
+  const mark = /^(\p{Nd}{3})\s*([jJkKmMzZ]?)$/u.exec(input)
   const value = /^(.+)([pnuµμ])f$/i.exec(input)
   const raw = mark?.[1] ?? value?.[1]
   if (!raw) return "invalid"
@@ -23,22 +23,22 @@ export function readCapacitor(text: string, lang: string) {
   let pf: Decimal
   let code: string
   const letter = mark?.[2]?.toUpperCase() as Letter | "" | undefined
-  if (mark) {
-    if (number.lt(100)) return "invalid"
-    code = parsed.value
-    const last = Number(code[2])
-    // The two fractional multipliers wrap around after 7.
-    const exponent = last >= 8 ? last - 10 : last
-    pf = new Decimal(code.slice(0, 2) + "e" + exponent)
-  } else {
+  const prefix = value?.[2]?.toLowerCase()
+  if (prefix) {
     if (number.sd() > 2) return "inexact"
-    const prefix = value![2]!.toLowerCase()
     pf = number.times(prefix === "p" ? 1 : prefix === "n" ? 1000 : 1e6)
     if (pf.lt("0.1") || pf.gt(990e6)) return "inexact"
     const exponent = pf.e - 1
     code =
       pf.div(Decimal.pow(10, exponent)).toFixed() +
       (exponent < 0 ? 10 + exponent : exponent)
+  } else {
+    if (number.lt(100)) return "invalid"
+    code = parsed.value
+    const last = Number(code[2])
+    // The two fractional multipliers wrap around after 7.
+    const exponent = last >= 8 ? last - 10 : last
+    pf = new Decimal(code.slice(0, 2) + "e" + exponent)
   }
   const format = new Intl.NumberFormat(lang, {
     maximumSignificantDigits: 6,

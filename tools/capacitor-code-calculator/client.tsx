@@ -22,12 +22,8 @@ export default function CapacitorCodeCalculator({
   const error = typeof reading === "string" ? reading : undefined
   const result = typeof reading === "object" ? reading : undefined
   const details = result?.details
-  const copy = result
-    ? [
-        result.code + " = " + result.values.join(" = "),
-        ...(details ? [details.tolerance + " (" + details.range + ")"] : []),
-      ].join("\n")
-    : ""
+  let copy = result ? [result.code, ...result.values].join(" = ") : ""
+  if (details) copy += `\n${details.tolerance} (${details.range})`
   function choose(value: string) {
     setText(value)
     input.current!.value = value
