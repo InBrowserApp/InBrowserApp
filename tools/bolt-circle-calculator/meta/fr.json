@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de cercle de perçage",
+  "description": "Calculez les coordonnées X et Y de trous régulièrement espacés à partir du diamètre du cercle de perçage (PCD) ou de la distance entre trous voisins. Prévisualisez et exportez en CSV ou DXF."
+}

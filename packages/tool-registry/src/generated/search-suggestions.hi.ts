@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "document",
+    name: "उत्तर पत्रक जनरेटर",
+    slug: "answer-sheet-generator",
+  },
+  {
     category: "developer",
     name: "APK मेनिफ़ेस्ट व्यूअर",
     slug: "apk-manifest-viewer",
@@ -463,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "रेलिंग की छड़ों के बीच की दूरी का कैलकुलेटर",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "बार चार्ट मेकर",
     slug: "bar-chart-maker",
@@ -686,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "शरीर की सतह का क्षेत्रफल कैलकुलेटर (BSA)",
     slug: "body-surface-area-calculator",
+  },
+  {
+    category: "3d-cad",
+    name: "बोल्ट सर्कल कैलकुलेटर",
+    slug: "bolt-circle-calculator",
   },
   {
     category: "finance",
@@ -1593,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "पासा प्रायिकता कैलकुलेटर",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "ऑनलाइन पासा फेंकें",
     slug: "dice-roller",
@@ -1641,6 +1661,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "DjVu व्यूअर",
     slug: "djvu-viewer",
+  },
+  {
+    category: "science",
+    name: "दैनिक प्रकाश समाकलन (DLI) कैलकुलेटर",
+    slug: "dli-calculator",
   },
   {
     category: "network",
@@ -1731,6 +1756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "जिप्सम बोर्ड कैलकुलेटर",
     slug: "drywall-calculator",
+  },
+  {
+    category: "finance",
+    name: "DSCR कैलकुलेटर",
+    slug: "dscr-calculator",
   },
   {
     category: "developer",
@@ -4279,6 +4309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "युग्मित t-परीक्षण कैलकुलेटर",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "पैलेट कैलकुलेटर",
     slug: "pallet-calculator",
   },
@@ -5708,6 +5743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "सबटाइटल ट्रिमर",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "सबवूफर वायरिंग कैलकुलेटर",
     slug: "subwoofer-wiring-calculator",
@@ -6048,6 +6088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Excel की छिपी शीट दिखाएँ",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Unicode एस्केप / अनएस्केप",
     slug: "unicode-escape-unescape",
@@ -6356,6 +6401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "आयतन कैलकुलेटर",
     slug: "volume-calculator",
+  },
+  {
+    category: "science",
+    name: "VPD कैलकुलेटर",
+    slug: "vpd-calculator",
   },
   {
     category: "finance",

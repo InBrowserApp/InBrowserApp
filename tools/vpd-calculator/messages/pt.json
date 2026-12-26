@@ -1,0 +1,20 @@
+{
+  "readings": "Medições",
+  "air": "Temperatura do ar",
+  "unit": "Unidade de temperatura",
+  "humidity": "Umidade relativa",
+  "leaf": "Temperatura da folha (opcional)",
+  "temperatureError": "Informe uma temperatura de 0 a 60 °C ou de 32 a 140 °F.",
+  "humidityError": "Informe uma porcentagem de 0 a 100.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "result": "VPD do ar",
+  "actual": "Pressão real de vapor",
+  "difference": "VPD da folha",
+  "hint": "Adicione uma temperatura medida da folha para comparar o VPD da folha e do ar.",
+  "condensation": "A umidade pode condensar na folha.",
+  "missing": "Informe a temperatura do ar e a umidade relativa para calcular o VPD.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

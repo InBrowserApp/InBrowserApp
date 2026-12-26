@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "document",
+    name: "Tạo phiếu trả lời trắc nghiệm",
+    slug: "answer-sheet-generator",
+  },
+  {
     category: "developer",
     name: "Trình xem tệp kê khai APK",
     slug: "apk-manifest-viewer",
@@ -463,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Máy tính khoảng cách song lan can",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Công cụ vẽ biểu đồ thanh ngang",
     slug: "bar-chart-maker",
@@ -686,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Máy tính diện tích bề mặt cơ thể (BSA)",
     slug: "body-surface-area-calculator",
+  },
+  {
+    category: "3d-cad",
+    name: "Máy tính vòng bu lông",
+    slug: "bolt-circle-calculator",
   },
   {
     category: "finance",
@@ -1593,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "Máy tính xác suất xúc xắc",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "Gieo xúc xắc trực tuyến",
     slug: "dice-roller",
@@ -1641,6 +1661,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "Trình xem DjVu",
     slug: "djvu-viewer",
+  },
+  {
+    category: "science",
+    name: "Tính tổng lượng ánh sáng hằng ngày (DLI)",
+    slug: "dli-calculator",
   },
   {
     category: "network",
@@ -1731,6 +1756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Công cụ tính tấm thạch cao",
     slug: "drywall-calculator",
+  },
+  {
+    category: "finance",
+    name: "Công cụ tính hệ số khả năng trả nợ DSCR",
+    slug: "dscr-calculator",
   },
   {
     category: "developer",
@@ -4279,6 +4309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Máy tính kiểm định t cặp",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Công cụ tính xếp pallet",
     slug: "pallet-calculator",
   },
@@ -5708,6 +5743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "Cắt phụ đề",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "Tính trở kháng khi đấu loa sub",
     slug: "subwoofer-wiring-calculator",
@@ -6048,6 +6088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Hiện trang tính Excel bị ẩn",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Mã hóa / giải mã escape Unicode",
     slug: "unicode-escape-unescape",
@@ -6356,6 +6401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Máy tính thể tích",
     slug: "volume-calculator",
+  },
+  {
+    category: "science",
+    name: "Công cụ tính VPD cho cây trồng",
+    slug: "vpd-calculator",
   },
   {
     category: "finance",

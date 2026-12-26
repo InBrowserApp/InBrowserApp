@@ -63,6 +63,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "animation-frame-extractor": () =>
     import("@tool/animation-frame-extractor/page"),
   "annotate-pdf": () => import("@tool/annotate-pdf/page"),
+  "answer-sheet-generator": () => import("@tool/answer-sheet-generator/page"),
   "apk-manifest-viewer": () => import("@tool/apk-manifest-viewer/page"),
   "apk-permission-comparison": () =>
     import("@tool/apk-permission-comparison/page"),
@@ -123,6 +124,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "azw3-to-pdf-converter": () => import("@tool/azw3-to-pdf-converter/page"),
   "bakers-percentage-calculator": () =>
     import("@tool/bakers-percentage-calculator/page"),
+  "baluster-spacing-calculator": () =>
+    import("@tool/baluster-spacing-calculator/page"),
   "bar-chart-maker": () => import("@tool/bar-chart-maker/page"),
   "barbell-plate-calculator": () =>
     import("@tool/barbell-plate-calculator/page"),
@@ -180,6 +183,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "body-fat-calculator": () => import("@tool/body-fat-calculator/page"),
   "body-surface-area-calculator": () =>
     import("@tool/body-surface-area-calculator/page"),
+  "bolt-circle-calculator": () => import("@tool/bolt-circle-calculator/page"),
   "bond-yield-calculator": () => import("@tool/bond-yield-calculator/page"),
   "borehole-log-generator": () => import("@tool/borehole-log-generator/page"),
   "bowling-score-calculator": () =>
@@ -416,6 +420,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/destination-point-calculator/page"),
   "device-information": () => import("@tool/device-information/page"),
   "dew-point-calculator": () => import("@tool/dew-point-calculator/page"),
+  "dice-probability-calculator": () =>
+    import("@tool/dice-probability-calculator/page"),
   "dice-roller": () => import("@tool/dice-roller/page"),
   "dicom-viewer": () => import("@tool/dicom-viewer/page"),
   "dimensional-weight-calculator": () =>
@@ -431,6 +437,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/dividend-yield-calculator/page"),
   "djvu-to-pdf-converter": () => import("@tool/djvu-to-pdf-converter/page"),
   "djvu-viewer": () => import("@tool/djvu-viewer/page"),
+  "dli-calculator": () => import("@tool/dli-calculator/page"),
   "dmarc-record-generator": () => import("@tool/dmarc-record-generator/page"),
   "dmarc-report-viewer": () => import("@tool/dmarc-report-viewer/page"),
   "dms-coordinate-converter": () =>
@@ -455,6 +462,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/download-time-calculator/page"),
   "drum-machine": () => import("@tool/drum-machine/page"),
   "drywall-calculator": () => import("@tool/drywall-calculator/page"),
+  "dscr-calculator": () => import("@tool/dscr-calculator/page"),
   "duplicate-file-finder": () => import("@tool/duplicate-file-finder/page"),
   "duration-calculator": () => import("@tool/duration-calculator/page"),
   "dwg-to-dxf-converter": () => import("@tool/dwg-to-dxf-converter/page"),
@@ -1076,6 +1084,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/oven-temperature-converter/page"),
   "overtime-pay-calculator": () => import("@tool/overtime-pay-calculator/page"),
   "paint-calculator": () => import("@tool/paint-calculator/page"),
+  "paired-t-test-calculator": () =>
+    import("@tool/paired-t-test-calculator/page"),
   "pallet-calculator": () => import("@tool/pallet-calculator/page"),
   "paper-weight-calculator": () => import("@tool/paper-weight-calculator/page"),
   "pareto-chart-maker": () => import("@tool/pareto-chart-maker/page"),
@@ -1450,6 +1460,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "subtitle-checker": () => import("@tool/subtitle-checker/page"),
   "subtitle-converter": () => import("@tool/subtitle-converter/page"),
   "subtitle-drift-fixer": () => import("@tool/subtitle-drift-fixer/page"),
+  "subtitle-trimmer": () => import("@tool/subtitle-trimmer/page"),
   "subwoofer-wiring-calculator": () =>
     import("@tool/subwoofer-wiring-calculator/page"),
   "sudoku-generator": () => import("@tool/sudoku-generator/page"),
@@ -1531,6 +1542,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "typst-to-pdf-converter": () => import("@tool/typst-to-pdf-converter/page"),
   "typst-viewer": () => import("@tool/typst-viewer/page"),
   "ulid-generator": () => import("@tool/ulid-generator/page"),
+  "unhide-excel-sheets": () => import("@tool/unhide-excel-sheets/page"),
   "unicode-escape-unescape": () => import("@tool/unicode-escape-unescape/page"),
   "unicode-invisible-character-checker": () =>
     import("@tool/unicode-invisible-character-checker/page"),
@@ -1603,6 +1615,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "voltage-divider-calculator": () =>
     import("@tool/voltage-divider-calculator/page"),
   "volume-calculator": () => import("@tool/volume-calculator/page"),
+  "vpd-calculator": () => import("@tool/vpd-calculator/page"),
   "wacc-calculator": () => import("@tool/wacc-calculator/page"),
   "waist-to-height-ratio-calculator": () =>
     import("@tool/waist-to-height-ratio-calculator/page"),

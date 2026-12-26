@@ -1,0 +1,18 @@
+{
+  "count": "주사위 개수",
+  "sides": "주사위 면의 수",
+  "target": "목표 합계",
+  "range": "가능한 합계",
+  "invalid": "0부터 9999까지의 정수를 입력하세요.",
+  "exact": "정확히",
+  "atLeast": "최소",
+  "atMost": "최대",
+  "distribution": "합계 분포",
+  "sum": "합계",
+  "ways": "결과 수",
+  "probability": "확률",
+  "reset": "초기화",
+  "copy": "결과 복사",
+  "copied": "복사됨",
+  "failed": "복사하지 못했습니다"
+}

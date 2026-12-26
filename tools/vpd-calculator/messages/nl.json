@@ -1,0 +1,20 @@
+{
+  "readings": "Metingen",
+  "air": "Luchttemperatuur",
+  "unit": "Temperatuureenheid",
+  "humidity": "Relatieve luchtvochtigheid",
+  "leaf": "Bladtemperatuur (optioneel)",
+  "temperatureError": "Vul een temperatuur van 0 tot 60 °C of 32 tot 140 °F in.",
+  "humidityError": "Vul een percentage van 0 tot 100 in.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "result": "VPD van de lucht",
+  "actual": "Werkelijke dampdruk",
+  "difference": "VPD van het blad",
+  "hint": "Voeg een gemeten bladtemperatuur toe om de VPD van blad en lucht te vergelijken.",
+  "condensation": "Vocht kan op het blad condenseren.",
+  "missing": "Vul luchttemperatuur en relatieve luchtvochtigheid in om de VPD te berekenen.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

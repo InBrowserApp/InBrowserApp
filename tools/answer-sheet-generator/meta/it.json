@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di fogli risposte",
+  "description": "Crea un foglio risposte stampabile per test a scelta multipla da 1 a 100 domande. Scegli lettere o numeri, controlla l’anteprima e stampa o salva un PDF in formato A4 o US Letter."
+}

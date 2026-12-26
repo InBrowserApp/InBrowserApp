@@ -1,0 +1,4 @@
+{
+  "name": "Bolt Circle Calculator",
+  "description": "Find X and Y coordinates for evenly spaced holes from the pitch circle diameter (PCD) or adjacent hole spacing. Preview the pattern and export CSV or DXF."
+}

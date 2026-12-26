@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Pilih buku kerja",
+  "changeFile": "Ganti buku kerja",
+  "dropHint": "atau letakkan file .xlsx di sini",
+  "privacy": "Buku kerja tetap di perangkat ini.",
+  "hint": "Periksa lembar tersembunyi sebelum mengunduh salinan. File asli tidak berubah.",
+  "busy": "Memeriksa lembar kerja…",
+  "cancel": "Batal",
+  "limit": "Pilih XLSX hingga 64 MiB dengan lebih sedikit lembar atau file tersemat.",
+  "failed": "Pilih buku kerja .xlsx valid yang tidak ditandatangani, tanpa enkripsi atau makro.",
+  "protected": "Struktur buku kerja ini dilindungi. Pilih salinan tanpa perlindungan.",
+  "empty": "Semua lembar sudah terlihat.",
+  "found": "Lembar tersembunyi",
+  "hidden": "Tersembunyi",
+  "veryHidden": "Sangat tersembunyi",
+  "warning": "Salinan menampilkan semua lembar. Periksa data sensitif sebelum berbagi.",
+  "download": "Unduh XLSX dengan semua lembar terlihat",
+  "clear": "Hapus"
+}

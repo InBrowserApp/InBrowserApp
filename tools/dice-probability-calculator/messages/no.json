@@ -1,0 +1,18 @@
+{
+  "count": "Antall terninger",
+  "sides": "Sider per terning",
+  "target": "Målsum",
+  "range": "Mulige summer",
+  "invalid": "Skriv inn et heltall fra 0 til 9999.",
+  "exact": "Nøyaktig",
+  "atLeast": "Minst",
+  "atMost": "Høyst",
+  "distribution": "Fordeling av summer",
+  "sum": "Sum",
+  "ways": "Utfall",
+  "probability": "Sannsynlighet",
+  "reset": "Tilbakestill",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

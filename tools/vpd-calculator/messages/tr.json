@@ -1,0 +1,20 @@
+{
+  "readings": "Ölçümler",
+  "air": "Hava sıcaklığı",
+  "unit": "Sıcaklık birimi",
+  "humidity": "Bağıl nem",
+  "leaf": "Yaprak sıcaklığı (isteğe bağlı)",
+  "temperatureError": "0 ile 60 °C veya 32 ile 140 °F arasında bir sıcaklık girin.",
+  "humidityError": "0 ile 100 arasında bir yüzde girin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "result": "Hava VPD",
+  "actual": "Gerçek buhar basıncı",
+  "difference": "Yaprak VPD",
+  "hint": "Yaprak ve hava VPD değerlerini karşılaştırmak için ölçülen yaprak sıcaklığını ekleyin.",
+  "condensation": "Yaprak üzerinde nem yoğunlaşabilir.",
+  "missing": "VPD hesaplamak için hava sıcaklığını ve bağıl nemi girin.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

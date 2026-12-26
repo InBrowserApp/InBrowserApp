@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "document",
+    name: "答题卡生成器",
+    slug: "answer-sheet-generator",
+  },
+  {
     category: "developer",
     name: "APK 清单查看器",
     slug: "apk-manifest-viewer",
@@ -463,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "栏杆竖杆间距计算器",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "在线条形图生成器",
     slug: "bar-chart-maker",
@@ -686,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "体表面积计算器（BSA）",
     slug: "body-surface-area-calculator",
+  },
+  {
+    category: "3d-cad",
+    name: "螺栓孔分布圆计算器",
+    slug: "bolt-circle-calculator",
   },
   {
     category: "finance",
@@ -1593,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "骰子概率计算器",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "在线掷骰子",
     slug: "dice-roller",
@@ -1641,6 +1661,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "DjVu 查看器",
     slug: "djvu-viewer",
+  },
+  {
+    category: "science",
+    name: "日光积分（DLI）计算器",
+    slug: "dli-calculator",
   },
   {
     category: "network",
@@ -1731,6 +1756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "石膏板用量计算器",
     slug: "drywall-calculator",
+  },
+  {
+    category: "finance",
+    name: "偿债覆盖率（DSCR）计算器",
+    slug: "dscr-calculator",
   },
   {
     category: "developer",
@@ -4279,6 +4309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "配对 t 检验计算器",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "托盘装箱计算器",
     slug: "pallet-calculator",
   },
@@ -5708,6 +5743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "字幕裁剪工具",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "低音炮接线阻抗计算器",
     slug: "subwoofer-wiring-calculator",
@@ -6048,6 +6088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "取消隐藏 Excel 工作表",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Unicode 转义 / 反转义",
     slug: "unicode-escape-unescape",
@@ -6356,6 +6401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "体积计算器",
     slug: "volume-calculator",
+  },
+  {
+    category: "science",
+    name: "VPD 水汽压差计算器",
+    slug: "vpd-calculator",
   },
   {
     category: "finance",

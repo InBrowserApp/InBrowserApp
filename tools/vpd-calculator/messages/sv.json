@@ -1,0 +1,20 @@
+{
+  "readings": "Mätvärden",
+  "air": "Lufttemperatur",
+  "unit": "Temperaturenhet",
+  "humidity": "Relativ luftfuktighet",
+  "leaf": "Bladtemperatur (valfritt)",
+  "temperatureError": "Ange en temperatur från 0 till 60 °C eller 32 till 140 °F.",
+  "humidityError": "Ange en procent från 0 till 100.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "result": "Luftens VPD",
+  "actual": "Faktiskt ångtryck",
+  "difference": "Bladets VPD",
+  "hint": "Lägg till en uppmätt bladtemperatur för att jämföra bladets och luftens VPD.",
+  "condensation": "Fukt kan kondensera på bladet.",
+  "missing": "Ange lufttemperatur och relativ luftfuktighet för att beräkna VPD.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

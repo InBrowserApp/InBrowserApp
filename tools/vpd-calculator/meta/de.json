@@ -1,0 +1,4 @@
+{
+  "name": "VPD-Rechner",
+  "description": "Berechne das Dampfdruckdefizit (VPD) der Luft in kPa aus Temperatur und relativer Luftfeuchte. Gib die Blatttemperatur ein, um den Wert am Blatt zu vergleichen."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de círculo de furação",
+  "description": "Calcule as coordenadas X e Y de furos igualmente espaçados pelo diâmetro do círculo de furação (PCD) ou pela distância entre furos adjacentes. Visualize a distribuição e exporte CSV ou DXF."
+}

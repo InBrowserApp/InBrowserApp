@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "document",
+    name: "Answer Sheet Generator",
+    slug: "answer-sheet-generator",
+  },
+  {
     category: "developer",
     name: "APK Manifest Viewer",
     slug: "apk-manifest-viewer",
@@ -463,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Baluster Spacing Calculator",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Bar Chart Maker",
     slug: "bar-chart-maker",
@@ -686,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Body Surface Area Calculator (BSA)",
     slug: "body-surface-area-calculator",
+  },
+  {
+    category: "3d-cad",
+    name: "Bolt Circle Calculator",
+    slug: "bolt-circle-calculator",
   },
   {
     category: "finance",
@@ -1593,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "Dice Probability Calculator",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "Dice Roller",
     slug: "dice-roller",
@@ -1641,6 +1661,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "DjVu Viewer",
     slug: "djvu-viewer",
+  },
+  {
+    category: "science",
+    name: "DLI Calculator",
+    slug: "dli-calculator",
   },
   {
     category: "network",
@@ -1731,6 +1756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Drywall Calculator",
     slug: "drywall-calculator",
+  },
+  {
+    category: "finance",
+    name: "DSCR Calculator",
+    slug: "dscr-calculator",
   },
   {
     category: "developer",
@@ -4279,6 +4309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Paired t-Test Calculator",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Pallet Calculator",
     slug: "pallet-calculator",
   },
@@ -5708,6 +5743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "Subtitle Trimmer",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "Subwoofer Wiring Calculator",
     slug: "subwoofer-wiring-calculator",
@@ -6048,6 +6088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Unhide Excel Sheets",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Unicode Escape / Unescape",
     slug: "unicode-escape-unescape",
@@ -6356,6 +6401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Volume Calculator",
     slug: "volume-calculator",
+  },
+  {
+    category: "science",
+    name: "VPD Calculator",
+    slug: "vpd-calculator",
   },
   {
     category: "finance",

@@ -1,0 +1,4 @@
+{
+  "name": "Excel-Arbeitsblätter einblenden",
+  "description": "Finde ausgeblendete und VeryHidden-Blätter in einer XLSX-Arbeitsmappe. Prüfe die Namen und lade eine Kopie mit allen sichtbaren Blättern herunter, ohne die Datei hochzuladen."
+}

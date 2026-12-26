@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "document",
+    name: "เครื่องมือสร้างกระดาษคำตอบ",
+    slug: "answer-sheet-generator",
+  },
+  {
     category: "developer",
     name: "โปรแกรมดู Manifest ของ APK",
     slug: "apk-manifest-viewer",
@@ -463,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณระยะห่างลูกกรง",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "เครื่องมือสร้างแผนภูมิแท่ง",
     slug: "bar-chart-maker",
@@ -686,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "เครื่องคำนวณพื้นที่ผิวกาย (BSA)",
     slug: "body-surface-area-calculator",
+  },
+  {
+    category: "3d-cad",
+    name: "เครื่องคำนวณวงกลมรูโบลต์",
+    slug: "bolt-circle-calculator",
   },
   {
     category: "finance",
@@ -1593,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณความน่าจะเป็นของลูกเต๋า",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "ทอยลูกเต๋าออนไลน์",
     slug: "dice-roller",
@@ -1641,6 +1661,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "โปรแกรมดู DjVu",
     slug: "djvu-viewer",
+  },
+  {
+    category: "science",
+    name: "เครื่องคำนวณปริมาณแสงสะสมรายวัน (DLI)",
+    slug: "dli-calculator",
   },
   {
     category: "network",
@@ -1731,6 +1756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "เครื่องคำนวณแผ่นยิปซัม",
     slug: "drywall-calculator",
+  },
+  {
+    category: "finance",
+    name: "เครื่องคำนวณ DSCR สำหรับอสังหาริมทรัพย์",
+    slug: "dscr-calculator",
   },
   {
     category: "developer",
@@ -4279,6 +4309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณการทดสอบ t แบบจับคู่",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณการจัดเรียงกล่องบนพาเลท",
     slug: "pallet-calculator",
   },
@@ -5708,6 +5743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "เครื่องมือตัดคำบรรยาย",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "เครื่องคำนวณอิมพีแดนซ์ซับวูฟเฟอร์",
     slug: "subwoofer-wiring-calculator",
@@ -6048,6 +6088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "แสดงแผ่นงาน Excel ที่ซ่อน",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "ตัวเข้ารหัส / ถอดรหัส Unicode Escape",
     slug: "unicode-escape-unescape",
@@ -6356,6 +6401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "เครื่องคำนวณปริมาตร",
     slug: "volume-calculator",
+  },
+  {
+    category: "science",
+    name: "เครื่องคำนวณ VPD ความต่างความดันไอ",
+    slug: "vpd-calculator",
   },
   {
     category: "finance",

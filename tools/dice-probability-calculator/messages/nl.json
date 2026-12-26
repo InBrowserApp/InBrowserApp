@@ -1,0 +1,18 @@
+{
+  "count": "Aantal dobbelstenen",
+  "sides": "Zijden per dobbelsteen",
+  "target": "Doelsom",
+  "range": "Mogelijke sommen",
+  "invalid": "Vul een geheel getal van 0 tot en met 9999 in.",
+  "exact": "Precies",
+  "atLeast": "Minstens",
+  "atMost": "Hoogstens",
+  "distribution": "Verdeling van sommen",
+  "sum": "Som",
+  "ways": "Uitkomsten",
+  "probability": "Kans",
+  "reset": "Opnieuw instellen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

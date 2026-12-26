@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "document",
+    name: "מחולל דפי תשובות",
+    slug: "answer-sheet-generator",
+  },
+  {
     category: "developer",
     name: "מציג מניפסט APK",
     slug: "apk-manifest-viewer",
@@ -463,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון מרווחים בין שלבי מעקה",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "מחולל תרשימי עמודות אופקיים",
     slug: "bar-chart-maker",
@@ -686,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "מחשבון שטח פני גוף (BSA)",
     slug: "body-surface-area-calculator",
+  },
+  {
+    category: "3d-cad",
+    name: "מחשבון מעגל חורים",
+    slug: "bolt-circle-calculator",
   },
   {
     category: "finance",
@@ -1593,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון הסתברות להטלת קוביות",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "הטלת קוביות אונליין",
     slug: "dice-roller",
@@ -1641,6 +1661,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "מציג DjVu",
     slug: "djvu-viewer",
+  },
+  {
+    category: "science",
+    name: "מחשבון כמות אור יומית לצמחים (DLI)",
+    slug: "dli-calculator",
   },
   {
     category: "network",
@@ -1731,6 +1756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "מחשבון לוחות גבס",
     slug: "drywall-calculator",
+  },
+  {
+    category: "finance",
+    name: "מחשבון יחס כיסוי שירות החוב (DSCR)",
+    slug: "dscr-calculator",
   },
   {
     category: "developer",
@@ -4279,6 +4309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון מבחן t למדגמים מזווגים",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון העמסת משטחים",
     slug: "pallet-calculator",
   },
@@ -5708,6 +5743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "חיתוך כתוביות",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "מחשבון חיבור סאב־וופרים",
     slug: "subwoofer-wiring-calculator",
@@ -6048,6 +6088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "הצגת גיליונות מוסתרים ב־Excel",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "קידוד ופענוח Unicode",
     slug: "unicode-escape-unescape",
@@ -6356,6 +6401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "מחשבון נפח",
     slug: "volume-calculator",
+  },
+  {
+    category: "science",
+    name: "מחשבון גירעון לחץ אדים VPD",
+    slug: "vpd-calculator",
   },
   {
     category: "finance",

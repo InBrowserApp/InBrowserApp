@@ -1,4 +1,4 @@
-import { inlineVttTimestamp, readBlocks } from "./blocks"
+import { readBlocks, replaceVttTimestamps } from "./blocks"
 import { normalizeSubtitleLines, validateCueTiming } from "./files"
 import { SubtitleError } from "./model"
 import { clock, parseTime } from "./time"
@@ -50,10 +50,12 @@ export function retimeSubtitle(
       `${clock(start, separator)} --> ${clock(end, separator)}${block.settings}`
     )
     const body = block.lines.slice(block.timingLine + 1)
-    if (vtt && body.length) {
-      lines.push(retimeInlineTimestamps(body.join("\n"), start, end, project))
-    } else {
-      lines.push(...body)
+    if (body.length) {
+      lines.push(
+        vtt
+          ? retimeInlineTimestamps(body, start, end, project)
+          : body.join("\n")
+      )
     }
     output.push(lines.join("\n"))
     cues.push({ source: cue, start, end })
@@ -62,13 +64,13 @@ export function retimeSubtitle(
 }
 
 function retimeInlineTimestamps(
-  text: string,
+  lines: string[],
   start: number,
   end: number,
   project: (milliseconds: number) => number
 ) {
   let previous = start
-  return text.replace(inlineVttTimestamp, (tag) => {
+  return replaceVttTimestamps(lines, (tag) => {
     let time: number
     try {
       time = Math.round(project(parseTime(tag.slice(1, -1))))

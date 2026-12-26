@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "document",
+    name: "解答用紙ジェネレーター",
+    slug: "answer-sheet-generator",
+  },
+  {
     category: "developer",
     name: "APK マニフェストビューアー",
     slug: "apk-manifest-viewer",
@@ -463,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "手すり子の間隔計算ツール",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "横棒グラフ作成ツール",
     slug: "bar-chart-maker",
@@ -686,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "体表面積計算機（BSA）",
     slug: "body-surface-area-calculator",
+  },
+  {
+    category: "3d-cad",
+    name: "ボルト穴ピッチ円計算機",
+    slug: "bolt-circle-calculator",
   },
   {
     category: "finance",
@@ -1593,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "サイコロの確率計算機",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "オンラインサイコロ",
     slug: "dice-roller",
@@ -1641,6 +1661,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "DjVu ビューアー",
     slug: "djvu-viewer",
+  },
+  {
+    category: "science",
+    name: "日積算光量（DLI）計算機",
+    slug: "dli-calculator",
   },
   {
     category: "network",
@@ -1731,6 +1756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "石膏ボード計算機",
     slug: "drywall-calculator",
+  },
+  {
+    category: "finance",
+    name: "DSCR（元利金返済余裕率）計算ツール",
+    slug: "dscr-calculator",
   },
   {
     category: "developer",
@@ -4279,6 +4309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "対応のある t 検定計算機",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "パレット積載計算機",
     slug: "pallet-calculator",
   },
@@ -5708,6 +5743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "字幕トリマー",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "サブウーファー配線・インピーダンス計算ツール",
     slug: "subwoofer-wiring-calculator",
@@ -6048,6 +6088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Excel シートの再表示",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Unicode エスケープ / アンエスケープ",
     slug: "unicode-escape-unescape",
@@ -6356,6 +6401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "体積計算機",
     slug: "volume-calculator",
+  },
+  {
+    category: "science",
+    name: "VPD（飽差）計算機",
+    slug: "vpd-calculator",
   },
   {
     category: "finance",

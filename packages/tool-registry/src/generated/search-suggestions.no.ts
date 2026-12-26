@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "document",
+    name: "Lag svarark",
+    slug: "answer-sheet-generator",
+  },
+  {
     category: "developer",
     name: "APK-manifestviser",
     slug: "apk-manifest-viewer",
@@ -463,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Beregn avstand mellom rekkverksspiler",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Lag stolpediagram",
     slug: "bar-chart-maker",
@@ -686,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Beregn kroppsoverflate (BSA)",
     slug: "body-surface-area-calculator",
+  },
+  {
+    category: "3d-cad",
+    name: "Boltsirkelkalkulator",
+    slug: "bolt-circle-calculator",
   },
   {
     category: "finance",
@@ -1593,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "Beregn sannsynlighet for terningkast",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "Kast terning på nett",
     slug: "dice-roller",
@@ -1641,6 +1661,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "DjVu-viser",
     slug: "djvu-viewer",
+  },
+  {
+    category: "science",
+    name: "DLI-kalkulator for vekstlys",
+    slug: "dli-calculator",
   },
   {
     category: "network",
@@ -1731,6 +1756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Beregn antall gipsplater",
     slug: "drywall-calculator",
+  },
+  {
+    category: "finance",
+    name: "DSCR-kalkulator for eiendom",
+    slug: "dscr-calculator",
   },
   {
     category: "developer",
@@ -4279,6 +4309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator for paret t-test",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Pallekalkulator",
     slug: "pallet-calculator",
   },
@@ -5708,6 +5743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "Klipp undertekster",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "Impedanskalkulator for subwoofere",
     slug: "subwoofer-wiring-calculator",
@@ -6048,6 +6088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Vis skjulte Excel-ark",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Unicode-escaping og -avkoding",
     slug: "unicode-escape-unescape",
@@ -6356,6 +6401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Volumkalkulator",
     slug: "volume-calculator",
+  },
+  {
+    category: "science",
+    name: "VPD-kalkulator",
+    slug: "vpd-calculator",
   },
   {
     category: "finance",

@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de test t apparié",
+  "description": "Collez deux colonnes de mesures avant et après pour effectuer un test t apparié. Obtenez la variation moyenne, son intervalle de confiance à 95 %, la statistique t et la valeur p bilatérale."
+}

@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "document",
+    name: "답안지 생성기",
+    slug: "answer-sheet-generator",
+  },
+  {
     category: "developer",
     name: "APK 매니페스트 뷰어",
     slug: "apk-manifest-viewer",
@@ -463,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "난간동자 간격 계산기",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "가로 막대 그래프 만들기",
     slug: "bar-chart-maker",
@@ -686,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "체표면적 계산기 (BSA)",
     slug: "body-surface-area-calculator",
+  },
+  {
+    category: "3d-cad",
+    name: "볼트 홀 원 계산기",
+    slug: "bolt-circle-calculator",
   },
   {
     category: "finance",
@@ -1593,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "주사위 확률 계산기",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "온라인 주사위 굴리기",
     slug: "dice-roller",
@@ -1641,6 +1661,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "DjVu 뷰어",
     slug: "djvu-viewer",
+  },
+  {
+    category: "science",
+    name: "일적산광량(DLI) 계산기",
+    slug: "dli-calculator",
   },
   {
     category: "network",
@@ -1731,6 +1756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "석고보드 계산기",
     slug: "drywall-calculator",
+  },
+  {
+    category: "finance",
+    name: "부채상환계수(DSCR) 계산기",
+    slug: "dscr-calculator",
   },
   {
     category: "developer",
@@ -4279,6 +4309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "대응표본 t 검정 계산기",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "팔레트 적재 계산기",
     slug: "pallet-calculator",
   },
@@ -5708,6 +5743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "자막 트리머",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "서브우퍼 배선 임피던스 계산기",
     slug: "subwoofer-wiring-calculator",
@@ -6048,6 +6088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Excel 시트 숨기기 취소",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Unicode 이스케이프 / 언이스케이프",
     slug: "unicode-escape-unescape",
@@ -6356,6 +6401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "부피 계산기",
     slug: "volume-calculator",
+  },
+  {
+    category: "science",
+    name: "VPD 증기압 부족분 계산기",
+    slug: "vpd-calculator",
   },
   {
     category: "finance",

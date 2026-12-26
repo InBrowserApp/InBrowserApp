@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "document",
+    name: "Generator kart odpowiedzi",
+    slug: "answer-sheet-generator",
+  },
+  {
     category: "developer",
     name: "Przeglądarka manifestu APK",
     slug: "apk-manifest-viewer",
@@ -463,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator rozstawu tralek",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Generator wykresów słupkowych",
     slug: "bar-chart-maker",
@@ -686,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator powierzchni ciała (BSA)",
     slug: "body-surface-area-calculator",
+  },
+  {
+    category: "3d-cad",
+    name: "Kalkulator okręgu otworów",
+    slug: "bolt-circle-calculator",
   },
   {
     category: "finance",
@@ -1593,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator szans w rzucie kośćmi",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "Rzut kostką online",
     slug: "dice-roller",
@@ -1641,6 +1661,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "Przeglądarka DjVu",
     slug: "djvu-viewer",
+  },
+  {
+    category: "science",
+    name: "Kalkulator dziennej całki światła (DLI)",
+    slug: "dli-calculator",
   },
   {
     category: "network",
@@ -1731,6 +1756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator płyt gipsowo-kartonowych",
     slug: "drywall-calculator",
+  },
+  {
+    category: "finance",
+    name: "Kalkulator wskaźnika DSCR",
+    slug: "dscr-calculator",
   },
   {
     category: "developer",
@@ -4279,6 +4309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator testu t dla prób zależnych",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator paletowy",
     slug: "pallet-calculator",
   },
@@ -5708,6 +5743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "Przycinanie napisów",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "Kalkulator podłączenia subwooferów",
     slug: "subwoofer-wiring-calculator",
@@ -6048,6 +6088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Odkryj arkusze Excela",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Kodowanie i dekodowanie Unicode",
     slug: "unicode-escape-unescape",
@@ -6356,6 +6401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator objętości",
     slug: "volume-calculator",
+  },
+  {
+    category: "science",
+    name: "Kalkulator VPD",
+    slug: "vpd-calculator",
   },
   {
     category: "finance",

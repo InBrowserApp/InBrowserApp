@@ -1,0 +1,20 @@
+{
+  "readings": "Số đo",
+  "air": "Nhiệt độ không khí",
+  "unit": "Đơn vị nhiệt độ",
+  "humidity": "Độ ẩm tương đối",
+  "leaf": "Nhiệt độ lá (không bắt buộc)",
+  "temperatureError": "Nhập nhiệt độ từ 0 đến 60 °C hoặc 32 đến 140 °F.",
+  "humidityError": "Nhập tỷ lệ từ 0 đến 100.",
+  "clear": "Xóa",
+  "example": "Dùng ví dụ",
+  "result": "VPD không khí",
+  "actual": "Áp suất hơi thực tế",
+  "difference": "VPD lá",
+  "hint": "Thêm nhiệt độ lá đo được để so sánh VPD lá và không khí.",
+  "condensation": "Hơi nước có thể ngưng tụ trên lá.",
+  "missing": "Nhập nhiệt độ không khí và độ ẩm tương đối để tính VPD.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

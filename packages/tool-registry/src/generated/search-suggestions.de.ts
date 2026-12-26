@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "document",
+    name: "Antwortbogen erstellen",
+    slug: "answer-sheet-generator",
+  },
+  {
     category: "developer",
     name: "APK-Manifestbetrachter",
     slug: "apk-manifest-viewer",
@@ -463,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Abstand der Geländerstäbe berechnen",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Balkendiagramm erstellen",
     slug: "bar-chart-maker",
@@ -686,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Körperoberfläche berechnen (KOF)",
     slug: "body-surface-area-calculator",
+  },
+  {
+    category: "3d-cad",
+    name: "Lochkreisrechner",
+    slug: "bolt-circle-calculator",
   },
   {
     category: "finance",
@@ -1593,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "Wahrscheinlichkeit beim Würfeln",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "Online-Würfel",
     slug: "dice-roller",
@@ -1641,6 +1661,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "DjVu-Betrachter",
     slug: "djvu-viewer",
+  },
+  {
+    category: "science",
+    name: "DLI-Rechner für Pflanzenbeleuchtung",
+    slug: "dli-calculator",
   },
   {
     category: "network",
@@ -1731,6 +1756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Gipskartonplatten-Rechner",
     slug: "drywall-calculator",
+  },
+  {
+    category: "finance",
+    name: "DSCR-Rechner für Immobilien",
+    slug: "dscr-calculator",
   },
   {
     category: "developer",
@@ -4279,6 +4309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Rechner für gepaarte t-Tests",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Palettenrechner",
     slug: "pallet-calculator",
   },
@@ -5708,6 +5743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "Untertitel zuschneiden",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "Subwoofer-Impedanzrechner",
     slug: "subwoofer-wiring-calculator",
@@ -6048,6 +6088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Excel-Arbeitsblätter einblenden",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Unicode-Escaping und -Unescaping",
     slug: "unicode-escape-unescape",
@@ -6356,6 +6401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Volumenrechner",
     slug: "volume-calculator",
+  },
+  {
+    category: "science",
+    name: "VPD-Rechner",
+    slug: "vpd-calculator",
   },
   {
     category: "finance",

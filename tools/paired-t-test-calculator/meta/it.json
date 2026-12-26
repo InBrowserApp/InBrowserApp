@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del test t per dati appaiati",
+  "description": "Incolla due colonne di misurazioni prima e dopo per eseguire un test t per dati appaiati. Ottieni la variazione media, l’intervallo di confidenza al 95%, la statistica t e il valore p bilaterale."
+}

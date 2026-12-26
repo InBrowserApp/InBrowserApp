@@ -1,0 +1,17 @@
+{
+  "questions": "Questions",
+  "choices": "Choix de réponse",
+  "title": "Titre du test (facultatif)",
+  "paper": "Format du papier",
+  "letter": "US Letter",
+  "two": "Deux exemplaires par page",
+  "limit": "Disponible jusqu’à 25 questions.",
+  "print": "Imprimer ou enregistrer en PDF",
+  "invalid": "Saisissez un nombre entier entre 1 et 100.",
+  "sheet": "Feuille de réponses",
+  "name": "Nom",
+  "date": "Date",
+  "preview": "Aperçu avant impression",
+  "manual": "Pour une correction manuelle. Non conçu pour les lecteurs optiques.",
+  "titleLimit": "Limitez le titre à 80 caractères maximum."
+}

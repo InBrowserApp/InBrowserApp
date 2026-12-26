@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "document",
+    name: "Pembuat Lembar Jawaban",
+    slug: "answer-sheet-generator",
+  },
+  {
     category: "developer",
     name: "Penampil Manifes APK",
     slug: "apk-manifest-viewer",
@@ -463,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Jarak Baluster",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Pembuat Diagram Batang",
     slug: "bar-chart-maker",
@@ -686,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator Luas Permukaan Tubuh (BSA)",
     slug: "body-surface-area-calculator",
+  },
+  {
+    category: "3d-cad",
+    name: "Kalkulator Lingkar Baut",
+    slug: "bolt-circle-calculator",
   },
   {
     category: "finance",
@@ -1593,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Probabilitas Dadu",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "Lempar Dadu Online",
     slug: "dice-roller",
@@ -1641,6 +1661,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "Penampil DjVu",
     slug: "djvu-viewer",
+  },
+  {
+    category: "science",
+    name: "Kalkulator Integral Cahaya Harian (DLI)",
+    slug: "dli-calculator",
   },
   {
     category: "network",
@@ -1731,6 +1756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator Papan Gipsum",
     slug: "drywall-calculator",
+  },
+  {
+    category: "finance",
+    name: "Kalkulator DSCR Properti",
+    slug: "dscr-calculator",
   },
   {
     category: "developer",
@@ -4279,6 +4309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Uji t Berpasangan",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Palet",
     slug: "pallet-calculator",
   },
@@ -5708,6 +5743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "Pemotong Subtitle",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "Kalkulator Impedansi Subwoofer",
     slug: "subwoofer-wiring-calculator",
@@ -6048,6 +6088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Tampilkan Lembar Excel yang Tersembunyi",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Pengodean / Penguraian Escape Unicode",
     slug: "unicode-escape-unescape",
@@ -6356,6 +6401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator Volume",
     slug: "volume-calculator",
+  },
+  {
+    category: "science",
+    name: "Kalkulator VPD Tanaman",
+    slug: "vpd-calculator",
   },
   {
     category: "finance",

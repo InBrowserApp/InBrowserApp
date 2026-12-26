@@ -1,0 +1,20 @@
+{
+  "readings": "Målinger",
+  "air": "Lufttemperatur",
+  "unit": "Temperaturenhet",
+  "humidity": "Relativ luftfuktighet",
+  "leaf": "Bladtemperatur (valgfritt)",
+  "temperatureError": "Oppgi en temperatur fra 0 til 60 °C eller 32 til 140 °F.",
+  "humidityError": "Oppgi en prosent fra 0 til 100.",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "result": "Luftens VPD",
+  "actual": "Faktisk damptrykk",
+  "difference": "Bladets VPD",
+  "hint": "Legg til målt bladtemperatur for å sammenligne bladets og luftens VPD.",
+  "condensation": "Fukt kan kondensere på bladet.",
+  "missing": "Oppgi lufttemperatur og relativ luftfuktighet for å beregne VPD.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

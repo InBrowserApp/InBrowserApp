@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Choose workbook",
+  "changeFile": "Change workbook",
+  "dropHint": "or drop an .xlsx file here",
+  "privacy": "Your workbook stays on this device.",
+  "hint": "Check which sheets are hidden before downloading a copy. Your original file stays unchanged.",
+  "busy": "Checking worksheets…",
+  "cancel": "Cancel",
+  "limit": "Choose an XLSX file up to 64 MiB with fewer sheets or embedded files.",
+  "failed": "Choose a valid, unsigned .xlsx workbook without encryption or macros.",
+  "protected": "This workbook has a protected structure. Choose an unprotected copy.",
+  "empty": "All sheets are already visible.",
+  "found": "Hidden sheets",
+  "hidden": "Hidden",
+  "veryHidden": "Very hidden",
+  "warning": "The copy makes every sheet visible. Check for sensitive data before sharing it.",
+  "download": "Download XLSX with all sheets visible",
+  "clear": "Clear"
+}

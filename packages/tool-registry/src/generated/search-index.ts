@@ -5625,6 +5625,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "answer-sheet-generator",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "list-ordered",
+    tags: [
+      "answer sheet",
+      "bubble sheet",
+      "multiple choice",
+      "printable quiz",
+      "exam",
+      "MCQ",
+      "answer form",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ ورقة الإجابة",
+        description:
+          "أنشئ ورقة إجابة متعددة الخيارات قابلة للطباعة من 1 إلى 100 سؤال. اختر حروفاً أو أرقاماً، وعاين التنسيق واطبع أو احفظ PDF بحجم A4 أو Letter أمريكي.",
+      },
+      de: {
+        name: "Antwortbogen erstellen",
+        description:
+          "Erstelle einen druckbaren Multiple-Choice-Antwortbogen für 1–100 Fragen. Wähle Buchstaben oder Zahlen, prüfe das Layout und drucke oder speichere ein PDF auf A4 oder US Letter.",
+      },
+      en: {
+        name: "Answer Sheet Generator",
+        description:
+          "Make a printable multiple-choice bubble sheet for 1–100 questions. Choose letters or numbers, preview the layout and print or save a PDF on A4 or US Letter.",
+      },
+      es: {
+        name: "Generador de hojas de respuestas",
+        description:
+          "Crea una hoja de respuestas de opción múltiple imprimible para 1–100 preguntas. Elige letras o números, revisa el diseño e imprime o guarda un PDF en A4 o carta.",
+      },
+      fr: {
+        name: "Générateur de feuille de réponses",
+        description:
+          "Créez une grille de réponses à choix multiple imprimable de 1 à 100 questions. Choisissez des lettres ou des chiffres, prévisualisez la mise en page et imprimez ou enregistrez un PDF au format A4 ou US Letter.",
+      },
+      he: {
+        name: "מחולל דפי תשובות",
+        description:
+          "יצירת דף תשובות רב-ברירתי להדפסה עבור 1–100 שאלות. בחרו אותיות או מספרים, צפו בפריסה והדפיסו או שמרו כ-PDF בגודל A4 או Letter אמריקאי.",
+      },
+      hi: {
+        name: "उत्तर पत्रक जनरेटर",
+        description:
+          "1–100 बहुविकल्पीय प्रश्नों के लिए प्रिंट करने योग्य उत्तर पत्रक बनाएँ। अक्षर या अंक चुनें, लेआउट देखें और A4 या US Letter पर प्रिंट करें या PDF सहेजें।",
+      },
+      id: {
+        name: "Pembuat Lembar Jawaban",
+        description:
+          "Buat lembar jawaban pilihan ganda untuk 1–100 soal yang siap dicetak. Pilih huruf atau angka, lihat tata letak, lalu cetak di A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Generatore di fogli risposte",
+        description:
+          "Crea un foglio risposte stampabile per test a scelta multipla da 1 a 100 domande. Scegli lettere o numeri, controlla l’anteprima e stampa o salva un PDF in formato A4 o US Letter.",
+      },
+      ja: {
+        name: "解答用紙ジェネレーター",
+        description:
+          "1〜100問の選択式テスト用マークシートを作成。文字や数字を選び、レイアウトを確認して、A4またはUSレターで印刷・PDF保存できます。",
+      },
+      ko: {
+        name: "답안지 생성기",
+        description:
+          "1~100문항의 객관식 답안지를 만들어 인쇄하세요. 문자나 숫자를 선택하고 레이아웃을 미리 본 뒤 A4 또는 US 레터로 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Lembaran Jawapan",
+        description:
+          "Hasilkan lembaran jawapan aneka pilihan boleh cetak untuk 1–100 soalan. Pilih huruf atau nombor, pratonton susun atur dan cetak pada A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Antwoordblad maken",
+        description:
+          "Maak een afdrukbaar antwoordblad voor 1–100 meerkeuzevragen. Kies letters of cijfers, bekijk de indeling en druk af of sla een pdf op in A4- of US Letter-formaat.",
+      },
+      no: {
+        name: "Lag svarark",
+        description:
+          "Lag et utskrivbart svarark for 1–100 flervalgsspørsmål. Velg bokstaver eller tall, forhåndsvis oppsettet og skriv ut eller lagre en PDF i A4 eller US Letter.",
+      },
+      pl: {
+        name: "Generator kart odpowiedzi",
+        description:
+          "Utwórz kartę odpowiedzi do wydrukowania dla testu z 1–100 pytaniami wyboru. Wybierz litery lub cyfry, sprawdź układ i wydrukuj albo zapisz PDF w formacie A4 lub US Letter.",
+      },
+      pt: {
+        name: "Gerador de folhas de respostas",
+        description:
+          "Crie uma folha de respostas de escolha múltipla para imprimir, com 1 a 100 perguntas. Escolha letras ou números, veja a disposição e imprima ou guarde um PDF em A4 ou carta.",
+      },
+      ru: {
+        name: "Генератор бланков ответов",
+        description:
+          "Создайте бланк ответов для теста с выбором ответа на 1–100 вопросов. Выберите буквы или цифры, просмотрите макет и распечатайте его или сохраните в PDF на бумаге A4 или US Letter.",
+      },
+      sv: {
+        name: "Skapa svarsblad",
+        description:
+          "Skapa ett utskrivbart svarsblad för 1–100 flervalsfrågor. Välj bokstäver eller siffror, förhandsgranska layouten och skriv ut eller spara en PDF på A4 eller US Letter.",
+      },
+      th: {
+        name: "เครื่องมือสร้างกระดาษคำตอบ",
+        description:
+          "สร้างกระดาษคำตอบแบบปรนัยสำหรับ 1–100 ข้อพร้อมพิมพ์ เลือกตัวอักษรหรือตัวเลข ดูตัวอย่าง แล้วพิมพ์บนกระดาษ A4 หรือ US Letter หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Cevap Kâğıdı Oluşturucu",
+        description:
+          "1–100 soruluk, yazdırılabilir çoktan seçmeli cevap kâğıdı oluşturun. Harfleri veya sayıları seçin, düzeni önizleyin ve A4 ya da US Letter boyutunda yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Tạo phiếu trả lời trắc nghiệm",
+        description:
+          "Tạo phiếu trả lời trắc nghiệm có thể in cho 1–100 câu. Chọn chữ hoặc số, xem trước bố cục rồi in trên giấy A4 hoặc US Letter hay lưu PDF.",
+      },
+      "zh-CN": {
+        name: "答题卡生成器",
+        description:
+          "制作可打印的 1–100 题选择题答题卡。选择字母或数字，预览排版，并在 A4 或美式信纸上打印或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "答案卡產生器",
+        description:
+          "製作可列印的 1–100 題選擇題答案卡。選擇字母或數字、預覽版面，並以 A4 或美式信紙列印或儲存為 PDF。",
+      },
+    },
+  },
+  {
     slug: "apk-manifest-viewer",
     category: "developer",
     icon: "file-cog",
@@ -12017,6 +12150,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "baluster-spacing-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "fence",
+    tags: [
+      "baluster spacing calculator",
+      "spindle spacing",
+      "deck railing",
+      "baluster count",
+      "picket spacing",
+      "equal gaps",
+      "center marks",
+      "woodworking",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المسافات بين قضبان الدرابزين",
+        description:
+          "احسب عدد القضبان الرأسية بين عمودين بفراغات متساوية. جرّب عددًا من اختيارك ونزّل مواضع الحواف والمراكز بالمليمتر والبوصة.",
+      },
+      de: {
+        name: "Abstand der Geländerstäbe berechnen",
+        description:
+          "Berechne die Anzahl der Geländerstäbe für gleichmäßige Abstände zwischen zwei Pfosten. Prüfe eine eigene Stückzahl und lade die Anrissmaße in mm und Zoll herunter.",
+      },
+      en: {
+        name: "Baluster Spacing Calculator",
+        description:
+          "Find how many balusters fit between two posts with equal gaps. Check a custom count and download edge and center marks in millimeters and inches.",
+      },
+      es: {
+        name: "Calculadora de separación entre barrotes",
+        description:
+          "Calcula cuántos barrotes necesitas entre dos postes para dejar huecos iguales. Prueba otra cantidad y descarga las marcas de bordes y centros en mm y pulgadas.",
+      },
+      fr: {
+        name: "Calcul de l’espacement des barreaux",
+        description:
+          "Calculez le nombre de barreaux à répartir entre deux poteaux à intervalles égaux. Testez un autre nombre et téléchargez les cotes de traçage en mm et en pouces.",
+      },
+      he: {
+        name: "מחשבון מרווחים בין שלבי מעקה",
+        description:
+          "חשבו כמה שלבים אנכיים ייכנסו בין שני עמודי מעקה במרווחים שווים. בדקו כמות לבחירתכם והורידו מידות לסימון השפות והמרכזים במילימטרים ובאינצ׳ים.",
+      },
+      hi: {
+        name: "रेलिंग की छड़ों के बीच की दूरी का कैलकुलेटर",
+        description:
+          "जानें कि दो खंभों के बीच बराबर अंतर पर कितनी छड़ें लगेंगी। अपनी चुनी हुई संख्या जाँचें और किनारों व केंद्रों के निशानों की माप मिलीमीटर और इंच में डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Jarak Baluster",
+        description:
+          "Hitung jumlah baluster di antara dua tiang pagar dengan celah yang sama rata. Uji jumlah pilihan Anda dan unduh posisi tepi kiri serta titik tengah dalam milimeter dan inci.",
+      },
+      it: {
+        name: "Calcolo della distanza tra le barre della ringhiera",
+        description:
+          "Calcola quante barre servono tra due montanti per lasciare spazi uguali. Prova un altro numero di barre e scarica le quote di bordi e assi in mm e pollici.",
+      },
+      ja: {
+        name: "手すり子の間隔計算ツール",
+        description:
+          "支柱間の内法寸法から、手すり子を等間隔に並べるための本数、隙間、芯々寸法を計算します。本数を指定して割り付けを確認し、左端と中心の墨出し寸法をミリとインチでダウンロードできます。",
+      },
+      ko: {
+        name: "난간동자 간격 계산기",
+        description:
+          "두 기둥 사이에 난간동자를 균등하게 배치할 때 필요한 개수와 틈새 폭, 중심 간격을 계산하세요. 직접 개수를 지정하고 왼쪽 모서리와 중심선 위치를 밀리미터와 인치로 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Jarak Jeriji Pagar",
+        description:
+          "Kira bilangan batang jeriji yang boleh dipasang dengan sela seragam antara dua tiang pagar. Semak bilangan pilihan anda dan muat turun kedudukan tepi kiri dan titik tengah dalam milimeter dan inci.",
+      },
+      nl: {
+        name: "Afstand tussen spijlen berekenen",
+        description:
+          "Bereken hoeveel spijlen je tussen twee staanders nodig hebt voor gelijke tussenruimtes. Test een eigen aantal en download de aftekenmaten in mm en inches.",
+      },
+      no: {
+        name: "Beregn avstand mellom rekkverksspiler",
+        description:
+          "Finn antall spiler som gir like store åpninger mellom to stolper. Prøv et eget antall og last ned mål for kant og senter i millimeter og tommer.",
+      },
+      pl: {
+        name: "Kalkulator rozstawu tralek",
+        description:
+          "Oblicz liczbę tralek między słupkami balustrady przy równych odstępach. Sprawdź własną liczbę tralek i pobierz położenia krawędzi i osi w milimetrach i calach.",
+      },
+      pt: {
+        name: "Calculadora de espaçamento entre balaústres",
+        description:
+          "Calcule quantos balaústres usar entre dois montantes para deixar vãos iguais. Teste outra quantidade e baixe as medidas de marcação em mm e polegadas.",
+      },
+      ru: {
+        name: "Калькулятор расстояния между балясинами",
+        description:
+          "Рассчитайте количество балясин с равными зазорами между столбами. Проверьте свой вариант и скачайте разметку кромок и осей в миллиметрах и дюймах.",
+      },
+      sv: {
+        name: "Beräkna avstånd mellan räckesspjälor",
+        description:
+          "Beräkna hur många spjälor som ger lika stora mellanrum mellan två stolpar. Prova ett eget antal och ladda ner måtten för kant och mitt i mm och tum.",
+      },
+      th: {
+        name: "เครื่องคำนวณระยะห่างลูกกรง",
+        description:
+          "คำนวณจำนวนซี่ลูกกรงระหว่างเสาสองต้นให้มีช่องว่างเท่ากัน ลองระบุจำนวนซี่เองและดาวน์โหลดตำแหน่งขอบซ้ายกับแนวกึ่งกลางเป็นมิลลิเมตรและนิ้ว",
+      },
+      tr: {
+        name: "Korkuluk dikmesi aralığı hesaplama",
+        description:
+          "İki direk arasına eşit boşluklarla kaç dikme yerleştireceğinizi hesaplayın. Kendi sayınızı deneyin, kenar ve eksen ölçülerini milimetre ve inç olarak indirin.",
+      },
+      vi: {
+        name: "Máy tính khoảng cách song lan can",
+        description:
+          "Tính số song đứng cần lắp giữa hai trụ để các khe hở đều nhau. Thử số lượng tùy chọn và tải bảng vị trí mép trái, tim song theo milimét và inch.",
+      },
+      "zh-CN": {
+        name: "栏杆竖杆间距计算器",
+        description:
+          "按两根立柱之间的净宽计算等距排列所需的竖杆数量、净间距和中心距。也可指定根数核对排布，下载以毫米和英寸标注的左边缘与中心线位置表。",
+      },
+      "zh-TW": {
+        name: "欄杆直桿間距計算機",
+        description:
+          "依兩根立柱間的淨寬，計算等距排列所需的直桿支數、淨間距和中心距。也可指定支數檢查配置，下載以毫米和英吋列出的左緣及中心線定位表。",
+      },
+    },
+  },
+  {
     slug: "bar-chart-maker",
     category: "diagram",
     secondaryCategories: ["math"],
@@ -17893,6 +18159,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "體表面積計算機（BSA）",
         description:
           "根據身高和體重估算成人體表面積（m²），支援公制、英制或混合單位，比較 Mosteller 和 Du Bois 結果。",
+      },
+    },
+  },
+  {
+    slug: "bolt-circle-calculator",
+    category: "3d-cad",
+    secondaryCategories: ["math"],
+    icon: "radius",
+    tags: [
+      "bolt circle calculator",
+      "PCD",
+      "pitch circle diameter",
+      "bolt hole pattern",
+      "hole coordinates",
+      "flange",
+      "CNC",
+      "bolt circle layout",
+      "DXF",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة دائرة الثقوب",
+        description:
+          "احسب إحداثيات X وY لثقوب متساوية التباعد من قطر دائرة مراكزها (PCD) أو المسافة بين الثقوب المتجاورة. عاين التوزيع وصدّره بصيغة CSV أو DXF.",
+      },
+      de: {
+        name: "Lochkreisrechner",
+        description:
+          "X- und Y-Koordinaten gleichmäßig verteilter Bohrungen aus Lochkreisdurchmesser (PCD) oder Abstand benachbarter Bohrungen berechnen. Lochbild ansehen und CSV oder DXF exportieren.",
+      },
+      en: {
+        name: "Bolt Circle Calculator",
+        description:
+          "Find X and Y coordinates for evenly spaced holes from the pitch circle diameter (PCD) or adjacent hole spacing. Preview the pattern and export CSV or DXF.",
+      },
+      es: {
+        name: "Calculadora de círculo de taladros",
+        description:
+          "Calcula las coordenadas X e Y de agujeros equidistantes a partir del diámetro del círculo de taladros (PCD) o la distancia entre agujeros vecinos. Visualiza la distribución y exporta CSV o DXF.",
+      },
+      fr: {
+        name: "Calculateur de cercle de perçage",
+        description:
+          "Calculez les coordonnées X et Y de trous régulièrement espacés à partir du diamètre du cercle de perçage (PCD) ou de la distance entre trous voisins. Prévisualisez et exportez en CSV ou DXF.",
+      },
+      he: {
+        name: "מחשבון מעגל חורים",
+        description:
+          "חישוב קואורדינטות X ו־Y לחורים במרווחים שווים לפי קוטר מעגל המרכזים (PCD) או המרחק בין חורים סמוכים. הצגת התבנית וייצוא ל־CSV או DXF.",
+      },
+      hi: {
+        name: "बोल्ट सर्कल कैलकुलेटर",
+        description:
+          "पिच सर्कल व्यास (PCD) या आसन्न छेदों के केंद्रों की दूरी से समान दूरी पर बने छेदों के X और Y निर्देशांक निकालें। पैटर्न देखें और CSV या DXF में निर्यात करें।",
+      },
+      id: {
+        name: "Kalkulator Lingkar Baut",
+        description:
+          "Hitung koordinat X dan Y lubang berjarak sama dari diameter lingkar baut (PCD) atau jarak pusat lubang yang bersebelahan. Pratinjau pola dan ekspor CSV atau DXF.",
+      },
+      it: {
+        name: "Calcolatore circonferenza di foratura",
+        description:
+          "Calcola le coordinate X e Y di fori equidistanti dal diametro della circonferenza di foratura (PCD) o dalla distanza tra fori adiacenti. Visualizza la disposizione ed esporta CSV o DXF.",
+      },
+      ja: {
+        name: "ボルト穴ピッチ円計算機",
+        description:
+          "ピッチ円直径（PCD）または隣接穴の中心間距離から等間隔の穴の X・Y 座標を計算します。配置を確認し CSV や DXF に出力できます。",
+      },
+      ko: {
+        name: "볼트 홀 원 계산기",
+        description:
+          "피치 원 지름(PCD) 또는 인접 홀 중심 간 거리로 균등 배치된 홀의 X, Y 좌표를 계산합니다. 배치를 미리 보고 CSV 또는 DXF로 내보내세요.",
+      },
+      ms: {
+        name: "Kalkulator Bulatan Bolt",
+        description:
+          "Cari koordinat X dan Y bagi lubang sama jarak daripada diameter bulatan pic (PCD) atau jarak pusat lubang bersebelahan. Pratonton corak dan eksport CSV atau DXF.",
+      },
+      nl: {
+        name: "Steekcirkel berekenen",
+        description:
+          "Bereken X- en Y-coördinaten van gelijkmatig verdeelde gaten uit de steekcirkeldiameter (PCD) of de afstand tussen aangrenzende gaten. Bekijk het patroon en exporteer CSV of DXF.",
+      },
+      no: {
+        name: "Boltsirkelkalkulator",
+        description:
+          "Finn X- og Y-koordinater for jevnt fordelte hull fra boltsirkeldiameter (PCD) eller avstanden mellom nabohull. Se hullmønsteret og eksporter CSV eller DXF.",
+      },
+      pl: {
+        name: "Kalkulator okręgu otworów",
+        description:
+          "Oblicz współrzędne X i Y równomiernie rozmieszczonych otworów na podstawie średnicy okręgu podziałowego (PCD) lub odległości między sąsiednimi otworami. Zobacz układ i wyeksportuj CSV lub DXF.",
+      },
+      pt: {
+        name: "Calculadora de círculo de furação",
+        description:
+          "Calcule as coordenadas X e Y de furos igualmente espaçados pelo diâmetro do círculo de furação (PCD) ou pela distância entre furos adjacentes. Visualize a distribuição e exporte CSV ou DXF.",
+      },
+      ru: {
+        name: "Калькулятор окружности отверстий",
+        description:
+          "Рассчитайте координаты X и Y равноотстоящих отверстий по диаметру окружности центров (PCD) или расстоянию между соседними отверстиями. Просмотрите схему и экспортируйте CSV или DXF.",
+      },
+      sv: {
+        name: "Bultcirkelkalkylator",
+        description:
+          "Beräkna X- och Y-koordinater för jämnt fördelade hål från bultcirkeldiameter (PCD) eller avståndet mellan intilliggande hål. Förhandsgranska mönstret och exportera CSV eller DXF.",
+      },
+      th: {
+        name: "เครื่องคำนวณวงกลมรูโบลต์",
+        description:
+          "หาพิกัด X และ Y ของรูที่เว้นระยะเท่ากันจากเส้นผ่านศูนย์กลางวงพิตช์ (PCD) หรือระยะระหว่างศูนย์กลางรูข้างเคียง ดูผังและส่งออก CSV หรือ DXF",
+      },
+      tr: {
+        name: "Cıvata Dairesi Hesaplayıcı",
+        description:
+          "Eşit aralıklı deliklerin X ve Y koordinatlarını bölüm dairesi çapından (PCD) veya komşu delikler arasındaki mesafeden hesaplayın. Düzeni görüntüleyin ve CSV veya DXF olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Máy tính vòng bu lông",
+        description:
+          "Tính tọa độ X và Y của các lỗ cách đều từ đường kính vòng chia (PCD) hoặc khoảng cách tâm hai lỗ kề nhau. Xem bố trí và xuất CSV hoặc DXF.",
+      },
+      "zh-CN": {
+        name: "螺栓孔分布圆计算器",
+        description:
+          "根据分布圆直径（PCD）或相邻孔中心距计算等间距孔的 X、Y 坐标。预览孔位并导出 CSV 或 DXF。",
+      },
+      "zh-TW": {
+        name: "螺栓孔節圓計算機",
+        description:
+          "根據節圓直徑（PCD）或相鄰孔中心距計算等間距孔的 X、Y 座標。預覽孔位並匯出 CSV 或 DXF。",
       },
     },
   },
@@ -41492,6 +41892,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "dice-probability-calculator",
+    category: "math",
+    secondaryCategories: ["games"],
+    icon: "dices",
+    tags: [
+      "dice probability",
+      "dice odds",
+      "dice sum",
+      "2d6",
+      "3d6",
+      "d20",
+      "tabletop",
+      "RPG",
+      "probability distribution",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة احتمالات رمي النرد",
+        description:
+          "احسب احتمال أن يساوي مجموع النرد قيمة محددة تمامًا أو أن يكون على الأقل أو على الأكثر تلك القيمة. قارن المجاميع باستخدام أعداد النتائج الدقيقة ومخطط التوزيع.",
+      },
+      de: {
+        name: "Wahrscheinlichkeit beim Würfeln",
+        description:
+          "Berechne die Wahrscheinlichkeit, eine Zielsumme genau, mindestens oder höchstens zu würfeln. Vergleiche Würfelsummen anhand exakter Ergebniszahlen und eines Verteilungsdiagramms.",
+      },
+      en: {
+        name: "Dice Probability Calculator",
+        description:
+          "Find the probability of rolling exactly, at least or at most a target sum. Compare dice totals with exact outcome counts and a distribution chart.",
+      },
+      es: {
+        name: "Calculadora de probabilidad de dados",
+        description:
+          "Calcula la probabilidad de obtener exactamente, al menos o como máximo una suma objetivo. Compara las sumas con recuentos exactos de resultados y una gráfica de distribución.",
+      },
+      fr: {
+        name: "Calculateur de probabilité des dés",
+        description:
+          "Calculez la probabilité d’obtenir exactement, au moins ou au plus une somme cible. Comparez les sommes grâce aux nombres exacts de résultats et à un graphique de distribution.",
+      },
+      he: {
+        name: "מחשבון הסתברות להטלת קוביות",
+        description:
+          "חשבו את ההסתברות שסכום הקוביות יהיה בדיוק, לפחות או לכל היותר ערך מסוים. השוו בין הסכומים לפי מספר התוצאות המדויק ותרשים ההתפלגות.",
+      },
+      hi: {
+        name: "पासा प्रायिकता कैलकुलेटर",
+        description:
+          "किसी तय योग के ठीक बराबर, कम से कम या अधिक से अधिक आने की प्रायिकता निकालें। सटीक परिणामों की संख्या और वितरण चार्ट से योगों की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Probabilitas Dadu",
+        description:
+          "Hitung probabilitas jumlah mata dadu tepat, setidaknya, atau paling banyak sebesar target. Bandingkan jumlah dengan hitungan hasil yang tepat dan grafik distribusi.",
+      },
+      it: {
+        name: "Calcolatore di probabilità dei dadi",
+        description:
+          "Calcola la probabilità di ottenere esattamente, almeno o al massimo una somma obiettivo. Confronta le somme con conteggi esatti dei risultati e un grafico della distribuzione.",
+      },
+      ja: {
+        name: "サイコロの確率計算機",
+        description:
+          "目の合計が目標値と等しい、以上、以下となる確率を計算し、正確な結果数と分布グラフで比較します。",
+      },
+      ko: {
+        name: "주사위 확률 계산기",
+        description:
+          "눈의 합이 목표값과 정확히 같거나 그 이상 또는 이하일 확률을 구하고, 정확한 결과 수와 분포 차트로 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kebarangkalian Dadu",
+        description:
+          "Cari kebarangkalian jumlah mata dadu tepat, sekurang-kurangnya atau paling banyak sebesar sasaran. Bandingkan jumlah dengan bilangan hasil tepat dan carta taburan.",
+      },
+      nl: {
+        name: "Kansen met dobbelstenen berekenen",
+        description:
+          "Bereken de kans om precies, minstens of hoogstens een doelsom te gooien. Vergelijk dobbelsteensommen met exacte aantallen uitkomsten en een verdelingsgrafiek.",
+      },
+      no: {
+        name: "Beregn sannsynlighet for terningkast",
+        description:
+          "Beregn sannsynligheten for å kaste nøyaktig, minst eller høyst en målsum. Sammenlign terningsummer med eksakte antall utfall og et fordelingsdiagram.",
+      },
+      pl: {
+        name: "Kalkulator szans w rzucie kośćmi",
+        description:
+          "Oblicz prawdopodobieństwo uzyskania sumy dokładnie równej, co najmniej lub co najwyżej zadanej wartości. Porównaj sumy na podstawie dokładnej liczby wyników i wykresu rozkładu.",
+      },
+      pt: {
+        name: "Calculadora de probabilidade de dados",
+        description:
+          "Calcule a probabilidade de obter exatamente, pelo menos ou no máximo uma soma desejada. Compare as somas com contagens exatas de resultados e um gráfico de distribuição.",
+      },
+      ru: {
+        name: "Калькулятор вероятности броска костей",
+        description:
+          "Найдите вероятность получить в сумме ровно, не менее или не более заданного числа. Сравните суммы по точному числу исходов и диаграмме распределения.",
+      },
+      sv: {
+        name: "Beräkna sannolikhet för tärningskast",
+        description:
+          "Beräkna sannolikheten att slå exakt, minst eller högst en målsumma. Jämför tärningssummor med exakta antal utfall och ett fördelningsdiagram.",
+      },
+      th: {
+        name: "เครื่องคำนวณความน่าจะเป็นของลูกเต๋า",
+        description:
+          "หาความน่าจะเป็นที่ผลรวมแต้มเท่ากับ อย่างน้อย หรือไม่เกินค่าเป้าหมาย เปรียบเทียบผลรวมด้วยจำนวนผลลัพธ์ที่แน่นอนและกราฟการแจกแจง",
+      },
+      tr: {
+        name: "Zar Olasılığı Hesaplayıcı",
+        description:
+          "Zarların toplamının hedef değere tam eşit, en az veya en çok olma olasılığını bulun. Kesin sonuç sayıları ve dağılım grafiğiyle toplamları karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính xác suất xúc xắc",
+        description:
+          "Tính xác suất tổng điểm xúc xắc bằng đúng, ít nhất hoặc nhiều nhất bằng mục tiêu. So sánh các tổng bằng số kết quả chính xác và biểu đồ phân phối.",
+      },
+      "zh-CN": {
+        name: "骰子概率计算器",
+        description:
+          "计算点数之和恰好、至少或至多达到目标值的概率，通过精确结果数和分布图比较各点数之和。",
+      },
+      "zh-TW": {
+        name: "骰子機率計算機",
+        description:
+          "計算點數總和恰好、至少或至多達到目標值的機率，透過精確結果數和分布圖比較各點數總和。",
+      },
+    },
+  },
+  {
     slug: "dice-roller",
     category: "random",
     secondaryCategories: ["games"],
@@ -42793,6 +43327,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "DjVu 檢視器",
         description:
           "線上開啟並閱讀 .djvu 和 .djv 檔案。翻頁、跳至指定頁碼，並放大檢視掃描書籍和文件。檔案會留在您的裝置上。",
+      },
+    },
+  },
+  {
+    slug: "dli-calculator",
+    category: "science",
+    icon: "sprout",
+    tags: [
+      "DLI calculator",
+      "daily light integral",
+      "PPFD to DLI",
+      "grow light",
+      "photoperiod",
+      "PAR",
+      "supplemental lighting",
+      "greenhouse",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التكامل الضوئي اليومي (DLI)",
+        description:
+          "احسب التكامل الضوئي اليومي من قيمة PPFD وساعات تشغيل مصباح النمو. أضف ضوء الشمس لمعرفة مدة الإضاءة أو قيمة PPFD اللازمة لبلوغ هدفك.",
+      },
+      de: {
+        name: "DLI-Rechner für Pflanzenbeleuchtung",
+        description:
+          "Berechne das tägliche Lichtintegral aus PPFD und Beleuchtungsdauer. Beziehe Sonnenlicht ein und ermittle die nötige Dauer oder PPFD für deinen Zielwert.",
+      },
+      en: {
+        name: "DLI Calculator",
+        description:
+          "Calculate daily light integral (DLI) from PPFD and grow light hours. Include sunlight and find the hours or PPFD needed to reach your target.",
+      },
+      es: {
+        name: "Calculadora de integral de luz diaria (DLI)",
+        description:
+          "Calcula la DLI con la PPFD y las horas de luz de cultivo. Suma el aporte solar para saber qué duración o PPFD necesitas para alcanzar tu objetivo.",
+      },
+      fr: {
+        name: "Calculateur d’intégrale lumineuse journalière (DLI)",
+        description:
+          "Calculez la DLI à partir de la PPFD et des heures d’éclairage. Ajoutez la lumière solaire pour trouver la durée ou la PPFD nécessaire à votre objectif.",
+      },
+      he: {
+        name: "מחשבון כמות אור יומית לצמחים (DLI)",
+        description:
+          "חשבו את ה־DLI לפי ה־PPFD של מנורת הגידול ושעות ההפעלה. הוסיפו את אור השמש ובדקו כמה זמן תאורה או איזו עוצמת PPFD דרושים להשגת היעד.",
+      },
+      hi: {
+        name: "दैनिक प्रकाश समाकलन (DLI) कैलकुलेटर",
+        description:
+          "ग्रो लाइट के PPFD और रोज़ लाइट जलने के घंटों से DLI निकालें। धूप का योगदान जोड़कर जानें कि लक्ष्य तक पहुँचने के लिए कितने समय तक लाइट जलानी होगी या कितना PPFD चाहिए।",
+      },
+      id: {
+        name: "Kalkulator Integral Cahaya Harian (DLI)",
+        description:
+          "Hitung DLI dari PPFD lampu tanaman dan lama penyinaran per hari. Tambahkan cahaya matahari untuk mengetahui durasi atau PPFD yang diperlukan agar target DLI tercapai.",
+      },
+      it: {
+        name: "Calcolatore dell’integrale di luce giornaliera (DLI)",
+        description:
+          "Calcola il DLI da PPFD e ore di illuminazione. Aggiungi la luce solare per trovare la durata o la PPFD necessaria a raggiungere il tuo obiettivo.",
+      },
+      ja: {
+        name: "日積算光量（DLI）計算機",
+        description:
+          "植物育成ライトのPPFDと1日の点灯時間から日積算光量を計算。太陽光の分を加えて、目標DLIに必要な点灯時間やPPFDも求められます。",
+      },
+      ko: {
+        name: "일적산광량(DLI) 계산기",
+        description:
+          "식물등의 PPFD와 하루 점등 시간으로 일적산광량을 계산하세요. 자연광을 더해 목표 DLI에 필요한 점등 시간이나 PPFD도 구할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Integral Cahaya Harian (DLI)",
+        description:
+          "Kira DLI daripada PPFD lampu tanaman dan tempoh pencahayaan harian. Tambahkan cahaya matahari untuk mencari tempoh atau PPFD yang diperlukan bagi mencapai sasaran DLI.",
+      },
+      nl: {
+        name: "DLI berekenen voor groeilampen",
+        description:
+          "Bereken de dagelijkse lichtsom uit de PPFD en de brandduur van je groeilamp. Tel zonlicht mee en bepaal de brandduur of PPFD die je nodig hebt voor je doel.",
+      },
+      no: {
+        name: "DLI-kalkulator for vekstlys",
+        description:
+          "Beregn daglig lysmengde fra PPFD og antall lystimer. Ta med sollyset og finn belysningstiden eller PPFD-verdien du trenger for å nå DLI-målet.",
+      },
+      pl: {
+        name: "Kalkulator dziennej całki światła (DLI)",
+        description:
+          "Przelicz PPFD i czas świecenia lampy na DLI. Uwzględnij światło słoneczne i sprawdź, jak długo doświetlać rośliny lub jakie PPFD ustawić, aby osiągnąć cel.",
+      },
+      pt: {
+        name: "Calculadora de integral de luz diária (DLI)",
+        description:
+          "Calcule a DLI com a PPFD e as horas de iluminação. Some a luz solar e veja a duração ou a PPFD necessária para atingir sua meta.",
+      },
+      ru: {
+        name: "Калькулятор суточной световой дозы (DLI)",
+        description:
+          "Рассчитайте DLI по PPFD фитолампы и времени её работы. Учтите солнечный свет и узнайте, сколько часов досветки или какое значение PPFD потребуется для вашей цели.",
+      },
+      sv: {
+        name: "DLI-kalkylator för växtbelysning",
+        description:
+          "Beräkna den dagliga ljusmängden utifrån PPFD och belysningstid. Räkna med solljuset och se vilken tid eller PPFD som krävs för att nå ditt DLI-mål.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณแสงสะสมรายวัน (DLI)",
+        description:
+          "คำนวณ DLI จากค่า PPFD และจำนวนชั่วโมงที่เปิดไฟปลูกพืชต่อวัน รวมแสงแดดเพื่อหาเวลาเปิดไฟหรือค่า PPFD ที่ต้องใช้ให้ถึงเป้าหมาย",
+      },
+      tr: {
+        name: "Günlük Işık İntegrali (DLI) Hesaplama",
+        description:
+          "PPFD ve günlük aydınlatma süresinden DLI değerini hesaplayın. Güneş ışığını da ekleyerek hedef DLI için gereken süreyi veya PPFD değerini bulun.",
+      },
+      vi: {
+        name: "Tính tổng lượng ánh sáng hằng ngày (DLI)",
+        description:
+          "Tính DLI từ PPFD và số giờ bật đèn trồng cây mỗi ngày. Cộng thêm ánh sáng mặt trời để biết thời gian chiếu sáng hoặc PPFD cần thiết để đạt DLI mục tiêu.",
+      },
+      "zh-CN": {
+        name: "日光积分（DLI）计算器",
+        description:
+          "根据植物补光灯的 PPFD 和每天开灯时长计算日光积分。计入自然光后，可反推达到目标 DLI 所需的补光时长或 PPFD。",
+      },
+      "zh-TW": {
+        name: "每日光照積分（DLI）計算機",
+        description:
+          "用植物燈的 PPFD 和每天開燈時數計算每日光照積分。加上自然光後，還能推算達到目標 DLI 所需的補光時間或 PPFD。",
       },
     },
   },
@@ -45132,6 +45798,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "石膏板用量計算機",
         description:
           "估算牆面與天花板所需的石膏板數量。扣除門窗面積，調整板材尺寸與損耗，計算整張板材的費用。",
+      },
+    },
+  },
+  {
+    slug: "dscr-calculator",
+    category: "finance",
+    icon: "landmark",
+    tags: [
+      "DSCR calculator",
+      "debt service coverage ratio",
+      "net operating income",
+      "NOI",
+      "annual debt service",
+      "commercial real estate",
+      "rental property",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة تغطية خدمة الدين (DSCR)",
+        description:
+          "احسب نسبة تغطية خدمة الدين لعقار تجاري من صافي دخل التشغيل وأقساط القرض. اعرف الدخل المطلوب والحد الأقصى للقسط الشهري عند النسبة المستهدفة.",
+      },
+      de: {
+        name: "DSCR-Rechner für Immobilien",
+        description:
+          "Berechne den Schuldendienstdeckungsgrad einer Gewerbeimmobilie aus dem Nettoertrag und den Kreditraten. Ermittle den nötigen Ertrag und die maximale Monatsrate für deinen Zielwert.",
+      },
+      en: {
+        name: "DSCR Calculator",
+        description:
+          "Calculate a property's debt service coverage ratio from net operating income and loan payments. Find the income needed and maximum monthly payment at your target DSCR.",
+      },
+      es: {
+        name: "Calculadora de cobertura del servicio de la deuda (DSCR)",
+        description:
+          "Calcula el DSCR de un inmueble con el ingreso operativo neto y las cuotas del préstamo. Obtén el ingreso necesario y la cuota mensual máxima para tu objetivo.",
+      },
+      fr: {
+        name: "Calculateur de DSCR immobilier",
+        description:
+          "Calculez le ratio de couverture du service de la dette d’un bien à partir du revenu net d’exploitation et des échéances. Déterminez le revenu requis et la mensualité maximale.",
+      },
+      he: {
+        name: "מחשבון יחס כיסוי שירות החוב (DSCR)",
+        description:
+          "חשבו את יחס כיסוי שירות החוב של נכס מסחרי לפי ההכנסה התפעולית נטו והחזרי ההלוואה. בדקו מה ההכנסה הדרושה ומה ההחזר החודשי המרבי לפי יחס היעד.",
+      },
+      hi: {
+        name: "DSCR कैलकुलेटर",
+        description:
+          "व्यावसायिक संपत्ति की शुद्ध परिचालन आय और लोन की किस्तों से ऋण सेवा कवरेज अनुपात (DSCR) निकालें। अपने लक्ष्य के लिए ज़रूरी आय और अधिकतम मासिक किस्त जानें।",
+      },
+      id: {
+        name: "Kalkulator DSCR Properti",
+        description:
+          "Hitung rasio cakupan pembayaran utang (DSCR) dari pendapatan operasional bersih properti dan angsuran pinjaman. Cari pendapatan minimum dan angsuran bulanan maksimum sesuai target.",
+      },
+      it: {
+        name: "Calcolatore DSCR immobiliare",
+        description:
+          "Calcola l’indice di copertura del servizio del debito di un immobile dal reddito operativo netto e dalle rate. Trova il reddito necessario e la rata mensile massima per il DSCR scelto.",
+      },
+      ja: {
+        name: "DSCR（元利金返済余裕率）計算ツール",
+        description:
+          "収益物件の年間純収益（NOI）と元利返済額から DSCR を計算。目標の返済余裕率を満たすために必要な年間純収益と、毎月の返済額の上限を確認できます。",
+      },
+      ko: {
+        name: "부채상환계수(DSCR) 계산기",
+        description:
+          "상업용 부동산의 순영업소득과 대출 원리금 상환액으로 부채상환계수를 계산하세요. 목표 DSCR에 필요한 최소 연간 소득과 월 상환액 한도를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator DSCR Hartanah",
+        description:
+          "Kira nisbah liputan khidmat hutang (DSCR) daripada pendapatan operasi bersih hartanah dan ansuran pinjaman. Semak pendapatan minimum dan ansuran bulanan maksimum mengikut sasaran.",
+      },
+      nl: {
+        name: "DSCR berekenen voor vastgoed",
+        description:
+          "Bereken de dekkingsgraad van rente en aflossing uit het netto-exploitatieresultaat van een pand en de leninglasten. Bekijk de vereiste opbrengst en de maximale maandlast bij je doel-DSCR.",
+      },
+      no: {
+        name: "DSCR-kalkulator for eiendom",
+        description:
+          "Beregn gjeldsbetjeningsgraden for en næringseiendom ut fra netto driftsinntekter, renter og avdrag. Finn nødvendig inntekt og høyeste månedsbeløp for ønsket DSCR.",
+      },
+      pl: {
+        name: "Kalkulator wskaźnika DSCR",
+        description:
+          "Oblicz wskaźnik pokrycia obsługi długu na podstawie dochodu operacyjnego netto z nieruchomości i rat kredytu. Sprawdź wymagany dochód i maksymalną miesięczną ratę dla wybranego DSCR.",
+      },
+      pt: {
+        name: "Calculadora de DSCR imobiliário",
+        description:
+          "Calcule o índice de cobertura do serviço da dívida de um imóvel com a renda operacional líquida e as prestações. Veja a renda necessária e a prestação mensal máxima para a sua meta.",
+      },
+      ru: {
+        name: "Калькулятор DSCR для недвижимости",
+        description:
+          "Рассчитайте коэффициент покрытия обслуживания долга по чистому операционному доходу объекта и платежам по кредиту. Узнайте нужный доход и предельный ежемесячный платёж при заданном DSCR.",
+      },
+      sv: {
+        name: "DSCR-kalkylator för fastigheter",
+        description:
+          "Beräkna skuldtjänsttäckningsgraden för en fastighet utifrån driftnetto, ränta och amortering. Se vilket driftnetto som krävs och hur mycket du kan betala per månad vid valt DSCR.",
+      },
+      th: {
+        name: "เครื่องคำนวณ DSCR สำหรับอสังหาริมทรัพย์",
+        description:
+          "คำนวณอัตราส่วนความสามารถในการชำระหนี้จากรายได้สุทธิจากการดำเนินงานและค่างวดเงินกู้ ดูรายได้ขั้นต่ำและค่างวดรายเดือนสูงสุดตามค่า DSCR เป้าหมาย",
+      },
+      tr: {
+        name: "Borç Servisi Karşılama Oranı (DSCR) Hesaplama",
+        description:
+          "Gayrimenkulün net işletme geliri ve kredi taksitleriyle DSCR hesaplayın. Hedef oran için gereken geliri ve ödeyebileceğiniz en yüksek aylık taksiti bulun.",
+      },
+      vi: {
+        name: "Công cụ tính hệ số khả năng trả nợ DSCR",
+        description:
+          "Tính hệ số khả năng trả nợ từ thu nhập hoạt động ròng của bất động sản và tiền trả gốc, lãi. Xem mức thu nhập cần có và khoản trả hằng tháng tối đa theo DSCR mục tiêu.",
+      },
+      "zh-CN": {
+        name: "偿债覆盖率（DSCR）计算器",
+        description:
+          "根据商业地产的年净营业收入（NOI）和贷款本息还款额计算偿债覆盖率。设置目标 DSCR，查看所需的最低年净营业收入和每月还款上限。",
+      },
+      "zh-TW": {
+        name: "償債保障倍數（DSCR）計算機",
+        description:
+          "依商用不動產的年度淨營運收益（NOI）與貸款本息還款額試算償債保障倍數。設定目標 DSCR，查看最低年度淨營運收益與每月還款上限。",
       },
     },
   },
@@ -111189,6 +111986,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "paired-t-test-calculator",
+    category: "math",
+    icon: "chart-line",
+    tags: [
+      "paired t-test",
+      "paired samples t test",
+      "dependent samples",
+      "matched pairs",
+      "before and after",
+      "mean difference",
+      "p-value",
+      "confidence interval",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار t للعينات المترابطة",
+        description:
+          "الصق عمودين من القياسات قبل وبعد لإجراء اختبار t للعينات المترابطة. احصل على متوسط التغير وفاصل الثقة 95% وإحصائية t وقيمة p ثنائية الطرف.",
+      },
+      de: {
+        name: "Rechner für gepaarte t-Tests",
+        description:
+          "Füge zwei Spalten mit Vorher- und Nachher-Messwerten ein, um einen gepaarten t-Test durchzuführen. Erhalte die mittlere Veränderung, das 95-%-Konfidenzintervall, die t-Statistik und den zweiseitigen p-Wert.",
+      },
+      en: {
+        name: "Paired t-Test Calculator",
+        description:
+          "Paste two columns of before and after measurements to run a paired t-test. Get the mean change, 95% confidence interval, t statistic and two-sided p-value.",
+      },
+      es: {
+        name: "Calculadora de prueba t pareada",
+        description:
+          "Pega dos columnas de mediciones antes y después para realizar una prueba t pareada. Obtén el cambio medio, el intervalo de confianza del 95 %, el estadístico t y el valor p bilateral.",
+      },
+      fr: {
+        name: "Calculateur de test t apparié",
+        description:
+          "Collez deux colonnes de mesures avant et après pour effectuer un test t apparié. Obtenez la variation moyenne, son intervalle de confiance à 95 %, la statistique t et la valeur p bilatérale.",
+      },
+      he: {
+        name: "מחשבון מבחן t למדגמים מזווגים",
+        description:
+          "הדביקו שתי עמודות של מדידות לפני ואחרי כדי לבצע מבחן t למדגמים מזווגים. קבלו את השינוי הממוצע, רווח סמך של 95%, סטטיסטי t וערך p דו־צדדי.",
+      },
+      hi: {
+        name: "युग्मित t-परीक्षण कैलकुलेटर",
+        description:
+          "युग्मित t-परीक्षण के लिए पहले और बाद के मापों के दो कॉलम पेस्ट करें। औसत परिवर्तन, 95% विश्वास अंतराल, t सांख्यिकी और दो-पक्षीय p-मान पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Uji t Berpasangan",
+        description:
+          "Tempel dua kolom pengukuran sebelum dan sesudah untuk menjalankan uji t berpasangan. Dapatkan perubahan rata-rata, interval kepercayaan 95%, statistik t, dan nilai p dua sisi.",
+      },
+      it: {
+        name: "Calcolatore del test t per dati appaiati",
+        description:
+          "Incolla due colonne di misurazioni prima e dopo per eseguire un test t per dati appaiati. Ottieni la variazione media, l’intervallo di confidenza al 95%, la statistica t e il valore p bilaterale.",
+      },
+      ja: {
+        name: "対応のある t 検定計算機",
+        description:
+          "前後の測定値を2列で貼り付け、対応のある t 検定を行います。平均変化、95%信頼区間、t 統計量、両側 p 値を求めます。",
+      },
+      ko: {
+        name: "대응표본 t 검정 계산기",
+        description:
+          "전후 측정값 두 열을 붙여 넣어 대응표본 t 검정을 수행합니다. 평균 변화, 95% 신뢰구간, t 통계량 및 양측 p값을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Ujian t Berpasangan",
+        description:
+          "Tampalkan dua lajur ukuran sebelum dan selepas untuk menjalankan ujian t berpasangan. Dapatkan perubahan min, selang keyakinan 95%, statistik t dan nilai p dua hala.",
+      },
+      nl: {
+        name: "Gepaarde t-toets calculator",
+        description:
+          "Plak twee kolommen met metingen van voor en na om een gepaarde t-toets uit te voeren. Bekijk de gemiddelde verandering, het 95%-betrouwbaarheidsinterval, de t-waarde en de tweezijdige p-waarde.",
+      },
+      no: {
+        name: "Kalkulator for paret t-test",
+        description:
+          "Lim inn to kolonner med målinger før og etter for å utføre en paret t-test. Få gjennomsnittlig endring, 95 % konfidensintervall, t-verdi og tosidig p-verdi.",
+      },
+      pl: {
+        name: "Kalkulator testu t dla prób zależnych",
+        description:
+          "Wklej dwie kolumny pomiarów przed i po, aby wykonać test t dla prób zależnych. Otrzymasz średnią zmianę, 95% przedział ufności, statystykę t i dwustronną wartość p.",
+      },
+      pt: {
+        name: "Calculadora de teste t emparelhado",
+        description:
+          "Cole duas colunas de medições antes e depois para realizar um teste t emparelhado. Obtenha a variação média, o intervalo de confiança de 95%, a estatística t e o valor p bilateral.",
+      },
+      ru: {
+        name: "Калькулятор парного t-критерия",
+        description:
+          "Вставьте два столбца измерений до и после, чтобы выполнить парный t-тест. Получите среднее изменение, 95%-й доверительный интервал, t-статистику и двустороннее p-значение.",
+      },
+      sv: {
+        name: "Kalkylator för parat t-test",
+        description:
+          "Klistra in två kolumner med mätvärden före och efter för att utföra ett parat t-test. Få medelförändringen, 95 % konfidensintervall, t-värde och tvåsidigt p-värde.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบ t แบบจับคู่",
+        description:
+          "วางข้อมูลการวัดก่อนและหลังสองคอลัมน์เพื่อทดสอบ t แบบจับคู่ พร้อมดูการเปลี่ยนแปลงเฉลี่ย ช่วงความเชื่อมั่น 95% สถิติ t และค่า p แบบสองด้าน",
+      },
+      tr: {
+        name: "Eşleştirilmiş t Testi Hesaplayıcı",
+        description:
+          "Eşleştirilmiş t testi yapmak için önce ve sonra ölçümlerini iki sütun halinde yapıştırın. Ortalama değişimi, %95 güven aralığını, t istatistiğini ve iki yönlü p değerini alın.",
+      },
+      vi: {
+        name: "Máy tính kiểm định t cặp",
+        description:
+          "Dán hai cột số đo trước và sau để chạy kiểm định t cặp. Nhận thay đổi trung bình, khoảng tin cậy 95%, thống kê t và giá trị p hai phía.",
+      },
+      "zh-CN": {
+        name: "配对 t 检验计算器",
+        description:
+          "粘贴前后测量值的两列数据，进行配对 t 检验。获取平均变化、95% 置信区间、t 统计量和双侧 p 值。",
+      },
+      "zh-TW": {
+        name: "成對 t 檢定計算機",
+        description:
+          "貼上前後測量值的兩欄資料，進行成對 t 檢定。取得平均變化、95% 信賴區間、t 統計量和雙尾 p 值。",
+      },
+    },
+  },
+  {
     slug: "pallet-calculator",
     category: "math",
     icon: "layers",
@@ -148461,6 +149390,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "subtitle-trimmer",
+    category: "video",
+    secondaryCategories: ["text"],
+    icon: "scissors",
+    tags: [
+      "subtitle trimmer",
+      "cut subtitles",
+      "trim SRT",
+      "clip subtitles",
+      "SRT cutter",
+      "WebVTT",
+      "VTT",
+      "captions",
+      "subtitle timing",
+    ],
+    locales: {
+      ar: {
+        name: "قص الترجمة",
+        description:
+          "قص ملف SRT أو WebVTT ليتوافق مع مقطع فيديو. حدد وقتي البداية والنهاية الأصليين، وعاين الترجمة بعد إزاحة توقيتها، ثم نزّلها بتوقيت يبدأ من الصفر.",
+      },
+      de: {
+        name: "Untertitel zuschneiden",
+        description:
+          "Schneide SRT- oder WebVTT-Untertitel passend zum Videoclip zu. Gib Start und Ende im Original an und prüfe die neuen Zeiten vor dem Download.",
+      },
+      en: {
+        name: "Subtitle Trimmer",
+        description:
+          "Trim SRT or WebVTT subtitles to a video clip. Set the cut points in the original video, then preview and download captions timed to the clip.",
+      },
+      es: {
+        name: "Recortar subtítulos",
+        description:
+          "Recorta subtítulos SRT o WebVTT para un clip. Indica el inicio y el final en el vídeo original, revisa los tiempos y descarga el archivo ajustado.",
+      },
+      fr: {
+        name: "Découper les sous-titres",
+        description:
+          "Découpez des sous-titres SRT ou WebVTT pour un extrait vidéo. Indiquez le début et la fin, puis vérifiez les nouveaux temps avant le téléchargement.",
+      },
+      he: {
+        name: "חיתוך כתוביות",
+        description:
+          "חיתוך קובץ SRT או WebVTT להתאמה לקטע וידאו. הגדירו את זמני ההתחלה והסיום המקוריים, הציגו את הכתוביות בתזמון החדש והורידו אותן מתוזמנות מאפס.",
+      },
+      hi: {
+        name: "सबटाइटल ट्रिमर",
+        description:
+          "वीडियो क्लिप के हिसाब से SRT या WebVTT फ़ाइल ट्रिम करें। मूल वीडियो में क्लिप की शुरुआत और अंत का समय डालें। क्लिप के अनुसार बदले गए सबटाइटल देखें और डाउनलोड करें।",
+      },
+      id: {
+        name: "Pemotong Subtitle",
+        description:
+          "Potong subtitle SRT atau WebVTT untuk klip video. Masukkan waktu mulai dan selesai pada video asli, periksa waktu baru, lalu unduh hasilnya.",
+      },
+      it: {
+        name: "Ritaglia sottotitoli",
+        description:
+          "Ritaglia i sottotitoli SRT o WebVTT per una clip. Indica inizio e fine nel video originale, verifica i nuovi tempi e scarica il file.",
+      },
+      ja: {
+        name: "字幕トリマー",
+        description:
+          "動画の一部を切り出すときに、SRT または WebVTT 字幕も同じ範囲で切り取れます。元動画での開始・終了時刻を指定し、クリップの先頭を基準に調整した字幕をプレビューしてダウンロードできます。",
+      },
+      ko: {
+        name: "자막 트리머",
+        description:
+          "동영상 클립에 맞춰 SRT 또는 WebVTT 자막을 자릅니다. 원본 영상에서 구간을 지정하고 클립 시작 시점을 기준으로 조정된 자막을 미리 본 뒤 다운로드하세요.",
+      },
+      ms: {
+        name: "Pemotong Sarikata",
+        description:
+          "Potong sari kata SRT atau WebVTT untuk klip video. Masukkan masa mula dan tamat dalam video asal, semak masa baharu dan muat turun fail.",
+      },
+      nl: {
+        name: "Ondertitels inkorten",
+        description:
+          "Kort SRT- of WebVTT-ondertitels in voor een videofragment. Vul de begin- en eindtijd in en controleer de nieuwe tijden voordat je het bestand downloadt.",
+      },
+      no: {
+        name: "Klipp undertekster",
+        description:
+          "Tilpass SRT- eller WebVTT-undertekster til et videoklipp. Angi start og slutt i originalvideoen, sjekk de nye tidene og last ned filen.",
+      },
+      pl: {
+        name: "Przycinanie napisów",
+        description:
+          "Przytnij plik SRT lub WebVTT do fragmentu filmu. Ustaw początek i koniec na oryginalnej osi czasu, sprawdź przesunięte napisy i pobierz je z czasem liczonym od zera.",
+      },
+      pt: {
+        name: "Recortar legendas",
+        description:
+          "Recorte legendas SRT ou WebVTT para um trecho de vídeo. Defina o início e o fim no vídeo original, confira os novos tempos e baixe o arquivo.",
+      },
+      ru: {
+        name: "Обрезка субтитров",
+        description:
+          "Обрежьте файл SRT или WebVTT под видеофрагмент. Укажите начало и конец в исходном видео, проверьте сдвинутые субтитры и скачайте их с отсчётом времени от нуля.",
+      },
+      sv: {
+        name: "Klipp undertexter",
+        description:
+          "Klipp SRT- eller WebVTT-undertexter för ett videoklipp. Ange start och slut i originalvideon, kontrollera de nya tiderna och ladda ner filen.",
+      },
+      th: {
+        name: "เครื่องมือตัดคำบรรยาย",
+        description:
+          "ตัดไฟล์ SRT หรือ WebVTT ให้ตรงกับคลิปวิดีโอ กำหนดเวลาเริ่มและสิ้นสุดจากวิดีโอต้นฉบับ ดูตัวอย่างคำบรรยายที่ปรับเวลาแล้วและดาวน์โหลดไฟล์ที่เริ่มนับจากศูนย์",
+      },
+      tr: {
+        name: "Altyazı Kırpıcı",
+        description:
+          "SRT veya WebVTT altyazılarını video klibine göre kırpın. Orijinal videodaki başlangıç ve bitiş zamanlarını girin, yeni zamanları kontrol edip dosyayı indirin.",
+      },
+      vi: {
+        name: "Cắt phụ đề",
+        description:
+          "Cắt tệp SRT hoặc WebVTT cho khớp với đoạn video. Đặt thời điểm bắt đầu và kết thúc trên video gốc, xem trước phụ đề đã điều chỉnh và tải xuống phụ đề tính từ mốc 0.",
+      },
+      "zh-CN": {
+        name: "字幕裁剪工具",
+        description:
+          "将 SRT 或 WebVTT 字幕裁剪到指定的视频片段。输入片段在原视频中的起止时间，预览并下载以片段起点为零点重新计时的字幕。",
+      },
+      "zh-TW": {
+        name: "字幕裁剪工具",
+        description:
+          "將 SRT 或 WebVTT 字幕裁剪至指定的影片片段。輸入片段在原影片中的起訖時間，即可預覽並下載以片段起點為基準調整過的字幕。",
+      },
+    },
+  },
+  {
     slug: "subwoofer-wiring-calculator",
     category: "audio",
     secondaryCategories: ["science"],
@@ -157253,6 +158316,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "unhide-excel-sheets",
+    category: "spreadsheet",
+    icon: "eye",
+    tags: [
+      "unhide sheets",
+      "hidden worksheets",
+      "VeryHidden",
+      "Excel",
+      "XLSX",
+      "show all tabs",
+      "workbook",
+    ],
+    locales: {
+      ar: {
+        name: "إظهار أوراق Excel المخفية",
+        description:
+          "ابحث عن الأوراق المخفية وVeryHidden في مصنف XLSX، وراجع أسماءها ونزّل نسخة تظهر فيها جميع الأوراق دون رفع الملف.",
+      },
+      de: {
+        name: "Excel-Arbeitsblätter einblenden",
+        description:
+          "Finde ausgeblendete und VeryHidden-Blätter in einer XLSX-Arbeitsmappe. Prüfe die Namen und lade eine Kopie mit allen sichtbaren Blättern herunter, ohne die Datei hochzuladen.",
+      },
+      en: {
+        name: "Unhide Excel Sheets",
+        description:
+          "Find hidden and VeryHidden sheets in an XLSX workbook. Review the sheet names and download a copy with all sheets visible, without uploading your file.",
+      },
+      es: {
+        name: "Mostrar hojas ocultas de Excel",
+        description:
+          "Encuentra hojas ocultas y VeryHidden en un libro XLSX. Revisa sus nombres y descarga una copia con todas visibles sin subir el archivo.",
+      },
+      fr: {
+        name: "Afficher les feuilles masquées d’Excel",
+        description:
+          "Trouvez les feuilles masquées et VeryHidden d’un classeur XLSX. Vérifiez leurs noms et téléchargez une copie où toutes sont visibles sans envoyer le fichier.",
+      },
+      he: {
+        name: "הצגת גיליונות מוסתרים ב־Excel",
+        description:
+          "מצאו גיליונות מוסתרים ו־VeryHidden בחוברת XLSX, בדקו את שמותיהם והורידו עותק שכל גיליונותיו גלויים ללא העלאת הקובץ.",
+      },
+      hi: {
+        name: "Excel की छिपी शीट दिखाएँ",
+        description:
+          "XLSX वर्कबुक में छिपी और VeryHidden शीट खोजें। नाम जाँचें और फ़ाइल अपलोड किए बिना सभी शीट दिखाने वाली कॉपी डाउनलोड करें।",
+      },
+      id: {
+        name: "Tampilkan Lembar Excel yang Tersembunyi",
+        description:
+          "Temukan lembar tersembunyi dan VeryHidden dalam buku kerja XLSX. Periksa namanya dan unduh salinan dengan semua lembar terlihat tanpa mengunggah file.",
+      },
+      it: {
+        name: "Mostra fogli Excel nascosti",
+        description:
+          "Trova i fogli nascosti e VeryHidden in una cartella XLSX. Controlla i nomi e scarica una copia con tutti i fogli visibili senza caricare il file.",
+      },
+      ja: {
+        name: "Excel シートの再表示",
+        description:
+          "XLSX ブック内の非表示および VeryHidden のシートを探します。シート名を確認し、ファイルをアップロードせずにすべてのシートを表示したコピーをダウンロードできます。",
+      },
+      ko: {
+        name: "Excel 시트 숨기기 취소",
+        description:
+          "XLSX 통합 문서에서 숨김 및 VeryHidden 시트를 찾습니다. 시트 이름을 확인하고 파일을 업로드하지 않고 모든 시트가 표시된 사본을 다운로드하세요.",
+      },
+      ms: {
+        name: "Paparkan Helaian Excel Tersembunyi",
+        description:
+          "Cari helaian tersembunyi dan VeryHidden dalam buku kerja XLSX. Semak nama dan muat turun salinan dengan semua helaian kelihatan tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "Verborgen Excel-bladen zichtbaar maken",
+        description:
+          "Vind verborgen en VeryHidden-bladen in een XLSX-werkmap. Bekijk de namen en download een kopie met alle bladen zichtbaar zonder je bestand te uploaden.",
+      },
+      no: {
+        name: "Vis skjulte Excel-ark",
+        description:
+          "Finn skjulte og VeryHidden-ark i en XLSX-arbeidsbok. Kontroller navnene og last ned en kopi med alle ark synlige uten å laste opp filen.",
+      },
+      pl: {
+        name: "Odkryj arkusze Excela",
+        description:
+          "Znajdź ukryte arkusze oraz arkusze VeryHidden w skoroszycie XLSX. Sprawdź nazwy i pobierz kopię ze wszystkimi widocznymi arkuszami bez przesyłania pliku.",
+      },
+      pt: {
+        name: "Reexibir planilhas do Excel",
+        description:
+          "Encontre planilhas ocultas e VeryHidden em uma pasta XLSX. Confira os nomes e baixe uma cópia com todas visíveis sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Отобразить листы Excel",
+        description:
+          "Найдите скрытые листы и листы VeryHidden в книге XLSX. Проверьте имена листов и скачайте копию, в которой все листы видимы, не загружая файл на сервер.",
+      },
+      sv: {
+        name: "Visa dolda Excel-blad",
+        description:
+          "Hitta dolda och VeryHidden-blad i en XLSX-arbetsbok. Granska namnen och ladda ner en kopia med alla blad synliga utan att ladda upp filen.",
+      },
+      th: {
+        name: "แสดงแผ่นงาน Excel ที่ซ่อน",
+        description:
+          "ค้นหาแผ่นงานที่ซ่อนและ VeryHidden ในสมุดงาน XLSX ตรวจชื่อและดาวน์โหลดสำเนาที่แสดงทุกแผ่นงานโดยไม่อัปโหลดไฟล์",
+      },
+      tr: {
+        name: "Excel Sayfalarını Göster",
+        description:
+          "XLSX çalışma kitabındaki gizli ve VeryHidden sayfaları bulun. Sayfa adlarını inceleyin ve dosyanızı yüklemeden tüm sayfaları görünür bir kopya indirin.",
+      },
+      vi: {
+        name: "Hiện trang tính Excel bị ẩn",
+        description:
+          "Tìm trang tính ẩn và VeryHidden trong sổ XLSX. Xem tên và tải bản sao hiện tất cả trang tính mà không tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "取消隐藏 Excel 工作表",
+        description:
+          "查找 XLSX 工作簿中隐藏和 VeryHidden 的工作表。查看工作表名称，无需上传文件即可下载所有工作表均可见的副本。",
+      },
+      "zh-TW": {
+        name: "取消隱藏 Excel 工作表",
+        description:
+          "尋找 XLSX 活頁簿中隱藏和 VeryHidden 的工作表。查看工作表名稱，無須上傳檔案即可下載所有工作表均可見的副本。",
+      },
+    },
+  },
+  {
     slug: "unicode-escape-unescape",
     category: "web",
     icon: "globe",
@@ -165347,6 +166541,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "體積計算機",
         description:
           "計算長方體、正方體、圓柱體、球體、圓錐體與正四角錐的體積。各項尺寸可分別選擇單位，並可查看公式及以立方公尺、公升和加侖表示的結果。",
+      },
+    },
+  },
+  {
+    slug: "vpd-calculator",
+    category: "science",
+    icon: "sprout",
+    tags: [
+      "VPD calculator",
+      "vapor pressure deficit",
+      "vapour pressure deficit",
+      "leaf VPD",
+      "air VPD",
+      "relative humidity",
+      "saturation vapor pressure",
+      "greenhouse",
+      "kPa",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة عجز ضغط البخار VPD",
+        description:
+          "احسب عجز ضغط البخار بالكيلوباسكال من درجة حرارة الهواء والرطوبة النسبية. أدخل درجة حرارة الورقة بالمئوية أو الفهرنهايت لمقارنة القيمتين.",
+      },
+      de: {
+        name: "VPD-Rechner",
+        description:
+          "Berechne das Dampfdruckdefizit (VPD) der Luft in kPa aus Temperatur und relativer Luftfeuchte. Gib die Blatttemperatur ein, um den Wert am Blatt zu vergleichen.",
+      },
+      en: {
+        name: "VPD Calculator",
+        description:
+          "Calculate vapor pressure deficit (VPD) in kPa from air temperature and relative humidity. Enter air and leaf temperatures in °C or °F to compare their deficits.",
+      },
+      es: {
+        name: "Calculadora de VPD",
+        description:
+          "Calcula el déficit de presión de vapor (VPD) en kPa a partir de la temperatura del aire y la humedad relativa. Añade la temperatura de la hoja en °C o °F para comparar ambos valores.",
+      },
+      fr: {
+        name: "Calculateur de VPD",
+        description:
+          "Calculez le déficit de pression de vapeur (VPD) en kPa selon la température et l’humidité relative de l’air. Ajoutez la température de la feuille pour comparer les deux valeurs.",
+      },
+      he: {
+        name: "מחשבון גירעון לחץ אדים VPD",
+        description:
+          "חשבו את גירעון לחץ האדים בקילו־פסקל לפי טמפרטורת האוויר והלחות היחסית. להשוואה בין העלה לאוויר, הזינו את טמפרטורת העלה במעלות צלזיוס או פרנהייט.",
+      },
+      hi: {
+        name: "VPD कैलकुलेटर",
+        description:
+          "हवा के तापमान और सापेक्ष आर्द्रता से वाष्प दाब घाटा (VPD) kPa में निकालें। पत्ती और हवा के VPD की तुलना के लिए पत्ती का तापमान °C या °F में दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator VPD Tanaman",
+        description:
+          "Hitung defisit tekanan uap (VPD) dari suhu dan kelembapan relatif. Tambahkan suhu daun untuk membandingkan VPD dalam kPa.",
+      },
+      it: {
+        name: "Calcolatore VPD",
+        description:
+          "Calcola il deficit di pressione di vapore (VPD) in kPa da temperatura dell’aria e umidità relativa. Aggiungi la temperatura della foglia in °C o °F per confrontare i due valori.",
+      },
+      ja: {
+        name: "VPD（飽差）計算機",
+        description:
+          "気温と相対湿度からVPD（飽差）をkPaで計算。葉温を追加して気温基準と葉温基準の値を比較できます。",
+      },
+      ko: {
+        name: "VPD 증기압 부족분 계산기",
+        description:
+          "기온과 상대습도로 증기압 부족분(VPD)을 kPa로 계산하고, 잎 온도를 추가해 공기와 잎 기준 VPD를 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator VPD Tumbuhan",
+        description:
+          "Kira defisit tekanan wap (VPD) daripada suhu udara dan kelembapan relatif. Tambahkan suhu daun untuk membandingkan VPD dalam kPa.",
+      },
+      nl: {
+        name: "VPD-calculator",
+        description:
+          "Bereken het dampdruktekort (VPD) in kPa uit luchttemperatuur en relatieve luchtvochtigheid. Voeg een bladtemperatuur in °C of °F toe om blad- en lucht-VPD te vergelijken.",
+      },
+      no: {
+        name: "VPD-kalkulator",
+        description:
+          "Beregn damptrykkunderskudd (VPD) i kPa fra lufttemperatur og relativ luftfuktighet. Legg til bladtemperatur i °C eller °F for å sammenligne bladets og luftens VPD.",
+      },
+      pl: {
+        name: "Kalkulator VPD",
+        description:
+          "Oblicz deficyt ciśnienia pary wodnej (VPD) w kPa z temperatury powietrza i wilgotności względnej. Podaj temperaturę liścia w °C lub °F, aby porównać oba wyniki.",
+      },
+      pt: {
+        name: "Calculadora de VPD",
+        description:
+          "Calcule o déficit de pressão de vapor (VPD) em kPa a partir da temperatura do ar e da umidade relativa. Adicione a temperatura da folha em °C ou °F para comparar os valores.",
+      },
+      ru: {
+        name: "Калькулятор VPD",
+        description:
+          "Рассчитайте дефицит давления водяного пара (VPD) в кПа по температуре воздуха и относительной влажности. Для сравнения введите температуру листа в °C или °F.",
+      },
+      sv: {
+        name: "VPD-kalkylator",
+        description:
+          "Beräkna ångtrycksunderskott (VPD) i kPa från lufttemperatur och relativ luftfuktighet. Lägg till bladtemperatur i °C eller °F för att jämföra bladets och luftens VPD.",
+      },
+      th: {
+        name: "เครื่องคำนวณ VPD ความต่างความดันไอ",
+        description:
+          "คำนวณ VPD จากอุณหภูมิอากาศและความชื้นสัมพัทธ์ เพิ่มอุณหภูมิใบเพื่อเปรียบเทียบค่าในหน่วย kPa",
+      },
+      tr: {
+        name: "VPD Hesaplayıcı",
+        description:
+          "Hava sıcaklığı ve bağıl nemden buhar basıncı açığını (VPD) kPa cinsinden hesaplayın. İki değeri karşılaştırmak için yaprak sıcaklığını °C veya °F olarak girin.",
+      },
+      vi: {
+        name: "Công cụ tính VPD cho cây trồng",
+        description:
+          "Tính độ thiếu hụt áp suất hơi VPD từ nhiệt độ và độ ẩm tương đối; thêm nhiệt độ lá để so sánh VPD theo kPa.",
+      },
+      "zh-CN": {
+        name: "VPD 水汽压差计算器",
+        description:
+          "输入气温和相对湿度，计算空气饱和水汽压差（VPD），单位为 kPa。还可输入实测叶温，对比叶片与空气的 VPD。支持摄氏度和华氏度。",
+      },
+      "zh-TW": {
+        name: "VPD 飽和水氣壓差計算機",
+        description:
+          "依氣溫與相對濕度計算 VPD（kPa）；加入葉溫後，可比較空氣與葉片 VPD，支援 °C 和 °F。",
       },
     },
   },

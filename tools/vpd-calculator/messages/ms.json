@@ -1,0 +1,20 @@
+{
+  "readings": "Bacaan",
+  "air": "Suhu udara",
+  "unit": "Unit suhu",
+  "humidity": "Kelembapan relatif",
+  "leaf": "Suhu daun (pilihan)",
+  "temperatureError": "Masukkan suhu 0 hingga 60 °C atau 32 hingga 140 °F.",
+  "humidityError": "Masukkan peratus dari 0 hingga 100.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "result": "VPD udara",
+  "actual": "Tekanan wap sebenar",
+  "difference": "VPD daun",
+  "hint": "Tambahkan suhu daun yang diukur untuk membandingkan VPD daun dan udara.",
+  "condensation": "Wap air mungkin terkondensasi pada daun.",
+  "missing": "Masukkan suhu udara dan kelembapan relatif untuk mengira VPD.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

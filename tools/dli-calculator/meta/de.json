@@ -1,0 +1,4 @@
+{
+  "name": "DLI-Rechner für Pflanzenbeleuchtung",
+  "description": "Berechne das tägliche Lichtintegral aus PPFD und Beleuchtungsdauer. Beziehe Sonnenlicht ein und ermittle die nötige Dauer oder PPFD für deinen Zielwert."
+}

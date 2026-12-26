@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator VPD Tanaman",
+  "description": "Hitung defisit tekanan uap (VPD) dari suhu dan kelembapan relatif. Tambahkan suhu daun untuk membandingkan VPD dalam kPa."
+}

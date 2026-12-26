@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore DSCR immobiliare",
+  "description": "Calcola l’indice di copertura del servizio del debito di un immobile dal reddito operativo netto e dalle rate. Trova il reddito necessario e la rata mensile massima per il DSCR scelto."
+}

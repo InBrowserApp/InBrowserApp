@@ -1,0 +1,17 @@
+{
+  "questions": "Perguntas",
+  "choices": "Opções de resposta",
+  "title": "Título do teste (opcional)",
+  "paper": "Tamanho do papel",
+  "letter": "Carta (US Letter)",
+  "two": "Duas cópias por página",
+  "limit": "Disponível para até 25 perguntas.",
+  "print": "Imprimir ou guardar em PDF",
+  "invalid": "Introduza um número inteiro de 1 a 100.",
+  "sheet": "Folha de respostas",
+  "name": "Nome",
+  "date": "Data",
+  "preview": "Pré-visualização de impressão",
+  "manual": "Para correção manual. Não foi concebida para leitores óticos.",
+  "titleLimit": "Reduza o título para 80 caracteres ou menos."
+}

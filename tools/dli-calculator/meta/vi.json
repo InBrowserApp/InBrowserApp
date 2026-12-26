@@ -1,0 +1,4 @@
+{
+  "name": "Tính tổng lượng ánh sáng hằng ngày (DLI)",
+  "description": "Tính DLI từ PPFD và số giờ bật đèn trồng cây mỗi ngày. Cộng thêm ánh sáng mặt trời để biết thời gian chiếu sáng hoặc PPFD cần thiết để đạt DLI mục tiêu."
+}

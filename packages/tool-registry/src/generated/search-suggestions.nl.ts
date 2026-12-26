@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "document",
+    name: "Antwoordblad maken",
+    slug: "answer-sheet-generator",
+  },
+  {
     category: "developer",
     name: "APK-manifestviewer",
     slug: "apk-manifest-viewer",
@@ -463,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Afstand tussen spijlen berekenen",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Staafdiagram maken",
     slug: "bar-chart-maker",
@@ -686,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Lichaamsoppervlak berekenen (BSA)",
     slug: "body-surface-area-calculator",
+  },
+  {
+    category: "3d-cad",
+    name: "Steekcirkel berekenen",
+    slug: "bolt-circle-calculator",
   },
   {
     category: "finance",
@@ -1593,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "Kansen met dobbelstenen berekenen",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "Online dobbelstenen gooien",
     slug: "dice-roller",
@@ -1641,6 +1661,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "DjVu-viewer",
     slug: "djvu-viewer",
+  },
+  {
+    category: "science",
+    name: "DLI berekenen voor groeilampen",
+    slug: "dli-calculator",
   },
   {
     category: "network",
@@ -1731,6 +1756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Gipsplatencalculator",
     slug: "drywall-calculator",
+  },
+  {
+    category: "finance",
+    name: "DSCR berekenen voor vastgoed",
+    slug: "dscr-calculator",
   },
   {
     category: "developer",
@@ -4279,6 +4309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Gepaarde t-toets calculator",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Palletcalculator",
     slug: "pallet-calculator",
   },
@@ -5708,6 +5743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "Ondertitels inkorten",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "Impedantie van subwoofers berekenen",
     slug: "subwoofer-wiring-calculator",
@@ -6048,6 +6088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Verborgen Excel-bladen zichtbaar maken",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Unicode-escapes coderen / decoderen",
     slug: "unicode-escape-unescape",
@@ -6356,6 +6401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Volume berekenen",
     slug: "volume-calculator",
+  },
+  {
+    category: "science",
+    name: "VPD-calculator",
+    slug: "vpd-calculator",
   },
   {
     category: "finance",

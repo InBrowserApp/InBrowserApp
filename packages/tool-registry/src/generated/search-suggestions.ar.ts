@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "document",
+    name: "منشئ ورقة الإجابة",
+    slug: "answer-sheet-generator",
+  },
+  {
     category: "developer",
     name: "عارض ملف بيان APK",
     slug: "apk-manifest-viewer",
@@ -463,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة المسافات بين قضبان الدرابزين",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "إنشاء رسم بياني شريطي",
     slug: "bar-chart-maker",
@@ -686,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "حاسبة مساحة سطح الجسم (BSA)",
     slug: "body-surface-area-calculator",
+  },
+  {
+    category: "3d-cad",
+    name: "حاسبة دائرة الثقوب",
+    slug: "bolt-circle-calculator",
   },
   {
     category: "finance",
@@ -1593,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة احتمالات رمي النرد",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "رمي النرد أونلاين",
     slug: "dice-roller",
@@ -1641,6 +1661,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "عارض DjVu",
     slug: "djvu-viewer",
+  },
+  {
+    category: "science",
+    name: "حاسبة التكامل الضوئي اليومي (DLI)",
+    slug: "dli-calculator",
   },
   {
     category: "network",
@@ -1731,6 +1756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "حاسبة ألواح الجبس بورد",
     slug: "drywall-calculator",
+  },
+  {
+    category: "finance",
+    name: "حاسبة نسبة تغطية خدمة الدين (DSCR)",
+    slug: "dscr-calculator",
   },
   {
     category: "developer",
@@ -4279,6 +4309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة اختبار t للعينات المترابطة",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة تحميل الطبالي",
     slug: "pallet-calculator",
   },
@@ -5708,6 +5743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "قص الترجمة",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "حاسبة توصيل الصب ووفر",
     slug: "subwoofer-wiring-calculator",
@@ -6048,6 +6088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "إظهار أوراق Excel المخفية",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "تحويل Unicode",
     slug: "unicode-escape-unescape",
@@ -6356,6 +6401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "حاسبة الحجم",
     slug: "volume-calculator",
+  },
+  {
+    category: "science",
+    name: "حاسبة عجز ضغط البخار VPD",
+    slug: "vpd-calculator",
   },
   {
     category: "finance",

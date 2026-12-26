@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "document",
+    name: "Cevap Kâğıdı Oluşturucu",
+    slug: "answer-sheet-generator",
+  },
+  {
     category: "developer",
     name: "APK Manifest Görüntüleyici",
     slug: "apk-manifest-viewer",
@@ -463,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Korkuluk dikmesi aralığı hesaplama",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Çubuk Grafik Oluşturucu",
     slug: "bar-chart-maker",
@@ -686,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Vücut Yüzey Alanı Hesaplayıcı (BSA)",
     slug: "body-surface-area-calculator",
+  },
+  {
+    category: "3d-cad",
+    name: "Cıvata Dairesi Hesaplayıcı",
+    slug: "bolt-circle-calculator",
   },
   {
     category: "finance",
@@ -1593,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "Zar Olasılığı Hesaplayıcı",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "Online Zar Atma",
     slug: "dice-roller",
@@ -1641,6 +1661,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "DjVu Görüntüleyici",
     slug: "djvu-viewer",
+  },
+  {
+    category: "science",
+    name: "Günlük Işık İntegrali (DLI) Hesaplama",
+    slug: "dli-calculator",
   },
   {
     category: "network",
@@ -1731,6 +1756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Alçıpan Hesaplama",
     slug: "drywall-calculator",
+  },
+  {
+    category: "finance",
+    name: "Borç Servisi Karşılama Oranı (DSCR) Hesaplama",
+    slug: "dscr-calculator",
   },
   {
     category: "developer",
@@ -4279,6 +4309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Eşleştirilmiş t Testi Hesaplayıcı",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Palet Hesaplayıcı",
     slug: "pallet-calculator",
   },
@@ -5708,6 +5743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "Altyazı Kırpıcı",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "Subwoofer Bağlantı Hesaplayıcı",
     slug: "subwoofer-wiring-calculator",
@@ -6048,6 +6088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Excel Sayfalarını Göster",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Unicode Kaçış / Kaçış Geri Alma",
     slug: "unicode-escape-unescape",
@@ -6356,6 +6401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Hacim Hesaplama",
     slug: "volume-calculator",
+  },
+  {
+    category: "science",
+    name: "VPD Hesaplayıcı",
+    slug: "vpd-calculator",
   },
   {
     category: "finance",

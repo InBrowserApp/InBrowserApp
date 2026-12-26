@@ -1,0 +1,4 @@
+{
+  "name": "Przycinanie napisów",
+  "description": "Przytnij plik SRT lub WebVTT do fragmentu filmu. Ustaw początek i koniec na oryginalnej osi czasu, sprawdź przesunięte napisy i pobierz je z czasem liczonym od zera."
+}

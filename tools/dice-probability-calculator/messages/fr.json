@@ -1,0 +1,18 @@
+{
+  "count": "Nombre de dés",
+  "sides": "Faces par dé",
+  "target": "Somme cible",
+  "range": "Sommes possibles",
+  "invalid": "Saisissez un entier entre 0 et 9999.",
+  "exact": "Exactement",
+  "atLeast": "Au moins",
+  "atMost": "Au plus",
+  "distribution": "Distribution des sommes",
+  "sum": "Somme",
+  "ways": "Résultats",
+  "probability": "Probabilité",
+  "reset": "Réinitialiser",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

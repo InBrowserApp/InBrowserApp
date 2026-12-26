@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Escolher pasta de trabalho",
+  "changeFile": "Trocar pasta de trabalho",
+  "dropHint": "ou arraste um arquivo .xlsx para cá",
+  "privacy": "Sua pasta de trabalho permanece neste dispositivo.",
+  "hint": "Confira quais planilhas estão ocultas antes de baixar uma cópia. O arquivo original não é alterado.",
+  "busy": "Verificando planilhas…",
+  "cancel": "Cancelar",
+  "limit": "Escolha um XLSX de até 64 MiB com menos planilhas ou arquivos incorporados.",
+  "failed": "Escolha uma pasta .xlsx válida, sem assinatura, criptografia ou macros.",
+  "protected": "A estrutura desta pasta de trabalho está protegida. Escolha uma cópia desprotegida.",
+  "empty": "Todas as planilhas já estão visíveis.",
+  "found": "Planilhas ocultas",
+  "hidden": "Oculta",
+  "veryHidden": "Muito oculta",
+  "warning": "A cópia torna todas as planilhas visíveis. Confira dados sensíveis antes de compartilhá-la.",
+  "download": "Baixar XLSX com todas as planilhas visíveis",
+  "clear": "Limpar"
+}

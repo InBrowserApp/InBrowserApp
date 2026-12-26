@@ -1,0 +1,4 @@
+{
+  "name": "VPD Hesaplayıcı",
+  "description": "Hava sıcaklığı ve bağıl nemden buhar basıncı açığını (VPD) kPa cinsinden hesaplayın. İki değeri karşılaştırmak için yaprak sıcaklığını °C veya °F olarak girin."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de teste t emparelhado",
+  "description": "Cole duas colunas de medições antes e depois para realizar um teste t emparelhado. Obtenha a variação média, o intervalo de confiança de 95%, a estatística t e o valor p bilateral."
+}

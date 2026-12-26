@@ -1,0 +1,18 @@
+{
+  "count": "Bilangan dadu",
+  "sides": "Sisi setiap dadu",
+  "target": "Jumlah sasaran",
+  "range": "Jumlah yang mungkin",
+  "invalid": "Masukkan nombor bulat dari 0 hingga 9999.",
+  "exact": "Tepat",
+  "atLeast": "Sekurang-kurangnya",
+  "atMost": "Paling banyak",
+  "distribution": "Taburan jumlah",
+  "sum": "Jumlah",
+  "ways": "Hasil",
+  "probability": "Kebarangkalian",
+  "reset": "Tetapkan semula",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

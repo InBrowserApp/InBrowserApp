@@ -1,0 +1,4 @@
+{
+  "name": "Bultcirkelkalkylator",
+  "description": "Beräkna X- och Y-koordinater för jämnt fördelade hål från bultcirkeldiameter (PCD) eller avståndet mellan intilliggande hål. Förhandsgranska mönstret och exportera CSV eller DXF."
+}

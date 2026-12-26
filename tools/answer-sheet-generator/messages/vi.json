@@ -1,0 +1,17 @@
+{
+  "questions": "Số câu hỏi",
+  "choices": "Ký hiệu đáp án",
+  "title": "Tên bài kiểm tra (không bắt buộc)",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "two": "Hai bản mỗi trang",
+  "limit": "Dùng cho tối đa 25 câu.",
+  "print": "In hoặc lưu PDF",
+  "invalid": "Nhập số nguyên từ 1 đến 100.",
+  "sheet": "Phiếu trả lời",
+  "name": "Họ tên",
+  "date": "Ngày",
+  "preview": "Xem trước khi in",
+  "manual": "Dùng để chấm thủ công, không dành cho máy quét quang học.",
+  "titleLimit": "Vui lòng rút ngắn tiêu đề còn tối đa 80 ký tự."
+}

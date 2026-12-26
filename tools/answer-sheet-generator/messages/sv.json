@@ -1,0 +1,17 @@
+{
+  "questions": "Frågor",
+  "choices": "Svarsalternativ",
+  "title": "Provets titel (valfritt)",
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "two": "Två exemplar per sida",
+  "limit": "Tillgängligt för högst 25 frågor.",
+  "print": "Skriv ut eller spara som PDF",
+  "invalid": "Ange ett heltal från 1 till 100.",
+  "sheet": "Svarsblad",
+  "name": "Namn",
+  "date": "Datum",
+  "preview": "Förhandsgranska utskrift",
+  "manual": "För manuell rättning. Inte avsett för optiska läsare.",
+  "titleLimit": "Korta ned titeln till högst 80 tecken."
+}

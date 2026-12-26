@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "document",
+    name: "Генератор бланков ответов",
+    slug: "answer-sheet-generator",
+  },
+  {
     category: "developer",
     name: "Просмотр манифеста APK",
     slug: "apk-manifest-viewer",
@@ -463,6 +468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bakers-percentage-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор расстояния между балясинами",
+    slug: "baluster-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Построение линейчатой диаграммы",
     slug: "bar-chart-maker",
@@ -686,6 +696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Калькулятор площади поверхности тела (ППТ)",
     slug: "body-surface-area-calculator",
+  },
+  {
+    category: "3d-cad",
+    name: "Калькулятор окружности отверстий",
+    slug: "bolt-circle-calculator",
   },
   {
     category: "finance",
@@ -1593,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор вероятности броска костей",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "Бросок кубиков онлайн",
     slug: "dice-roller",
@@ -1641,6 +1661,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ebook",
     name: "Просмотр DjVu",
     slug: "djvu-viewer",
+  },
+  {
+    category: "science",
+    name: "Калькулятор суточной световой дозы (DLI)",
+    slug: "dli-calculator",
   },
   {
     category: "network",
@@ -1731,6 +1756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Калькулятор гипсокартона",
     slug: "drywall-calculator",
+  },
+  {
+    category: "finance",
+    name: "Калькулятор DSCR для недвижимости",
+    slug: "dscr-calculator",
   },
   {
     category: "developer",
@@ -4279,6 +4309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор парного t-критерия",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Калькулятор загрузки палет",
     slug: "pallet-calculator",
   },
@@ -5708,6 +5743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "Обрезка субтитров",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "Калькулятор подключения сабвуферов",
     slug: "subwoofer-wiring-calculator",
@@ -6048,6 +6088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Отобразить листы Excel",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Unicode экранирование / деэкранирование",
     slug: "unicode-escape-unescape",
@@ -6356,6 +6401,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Калькулятор объёма",
     slug: "volume-calculator",
+  },
+  {
+    category: "science",
+    name: "Калькулятор VPD",
+    slug: "vpd-calculator",
   },
   {
     category: "finance",

@@ -1,0 +1,18 @@
+{
+  "count": "骰子数量",
+  "sides": "每个骰子的面数",
+  "target": "目标点数之和",
+  "range": "可能的点数之和",
+  "invalid": "请输入 0 到 9999 之间的整数。",
+  "exact": "恰好",
+  "atLeast": "至少",
+  "atMost": "至多",
+  "distribution": "点数之和分布",
+  "sum": "点数之和",
+  "ways": "结果数",
+  "probability": "概率",
+  "reset": "重置",
+  "copy": "复制结果",
+  "copied": "已复制",
+  "failed": "复制失败"
+}

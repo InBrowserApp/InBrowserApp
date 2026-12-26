@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Probabilitas Dadu",
+  "description": "Hitung probabilitas jumlah mata dadu tepat, setidaknya, atau paling banyak sebesar target. Bandingkan jumlah dengan hitungan hasil yang tepat dan grafik distribusi."
+}

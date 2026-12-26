@@ -1,0 +1,4 @@
+{
+  "name": "Afficher les feuilles masquées d’Excel",
+  "description": "Trouvez les feuilles masquées et VeryHidden d’un classeur XLSX. Vérifiez leurs noms et téléchargez une copie où toutes sont visibles sans envoyer le fichier."
+}

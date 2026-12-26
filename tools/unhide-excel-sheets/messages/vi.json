@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Chọn sổ làm việc",
+  "changeFile": "Đổi sổ làm việc",
+  "dropHint": "hoặc thả tệp .xlsx vào đây",
+  "privacy": "Sổ làm việc được giữ trên thiết bị này.",
+  "hint": "Kiểm tra trang tính ẩn trước khi tải bản sao. Tệp gốc không thay đổi.",
+  "busy": "Đang kiểm tra trang tính…",
+  "cancel": "Hủy",
+  "limit": "Chọn XLSX tối đa 64 MiB với ít trang tính hoặc tệp nhúng hơn.",
+  "failed": "Chọn sổ .xlsx hợp lệ, chưa ký, không mã hóa và không có macro.",
+  "protected": "Cấu trúc sổ này được bảo vệ. Chọn bản không được bảo vệ.",
+  "empty": "Tất cả trang tính đã hiển thị.",
+  "found": "Trang tính ẩn",
+  "hidden": "Ẩn",
+  "veryHidden": "Ẩn rất kỹ",
+  "warning": "Bản sao hiển thị mọi trang tính. Kiểm tra dữ liệu nhạy cảm trước khi chia sẻ.",
+  "download": "Tải XLSX hiện tất cả trang tính",
+  "clear": "Xóa"
+}

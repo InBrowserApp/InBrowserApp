@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Choisir un classeur",
+  "changeFile": "Changer de classeur",
+  "dropHint": "ou déposez un fichier .xlsx ici",
+  "privacy": "Votre classeur reste sur cet appareil.",
+  "hint": "Vérifiez les feuilles masquées avant de télécharger une copie. Le fichier d’origine reste inchangé.",
+  "busy": "Vérification des feuilles…",
+  "cancel": "Annuler",
+  "limit": "Choisissez un fichier XLSX de 64 Mio maximum avec moins de feuilles ou de fichiers incorporés.",
+  "failed": "Choisissez un classeur .xlsx valide, non signé, sans chiffrement ni macro.",
+  "protected": "La structure de ce classeur est protégée. Choisissez une copie non protégée.",
+  "empty": "Toutes les feuilles sont déjà visibles.",
+  "found": "Feuilles masquées",
+  "hidden": "Masquée",
+  "veryHidden": "Très masquée",
+  "warning": "La copie rend toutes les feuilles visibles. Vérifiez les données sensibles avant de la partager.",
+  "download": "Télécharger le XLSX avec toutes les feuilles visibles",
+  "clear": "Effacer"
+}
