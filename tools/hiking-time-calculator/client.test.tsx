@@ -86,3 +86,21 @@ test("copies the finish, removes stale results on error, clears and restores the
   click(m.example)
   expect(screen.getByText("11:30")).toBeDefined()
 })
+
+test("marks rounded components on screen and in the copied estimate", async () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Calculator lang="en" messages={m} />)
+  fireEvent.change(screen.getByLabelText(m.distance), {
+    target: { value: "10.167" },
+  })
+  expect(screen.getByText("≈ 122 min")).toBeDefined()
+  expect(screen.getByText("3 hr 3 min")).toBeDefined()
+  fireEvent.change(screen.getByLabelText(m.gain), { target: { value: "0.01" } })
+  expect(screen.getByText("< 0.01 min")).toBeDefined()
+  fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  await screen.findByText(m.copied)
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("Time for distance: ≈ 122 min")
+  )
+})

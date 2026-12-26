@@ -28,6 +28,11 @@ export default function HikingTimeCalculator({
     unit: "minute",
     maximumFractionDigits: 2,
   })
+  function detailMinutes(time: number) {
+    if (time > 0 && time < 0.01) return "< " + minutes.format(0.01)
+    const rounded = Number(time.toFixed(2)) !== time
+    return (rounded ? "≈ " : "") + minutes.format(time)
+  }
   function duration(time: number) {
     const h = Math.floor(time / 60),
       min = time % 60
@@ -44,15 +49,22 @@ export default function HikingTimeCalculator({
     }
     rows.push(
       ["moving", duration(result.moving)],
-      ["flat", minutes.format(result.flat)],
-      ["climb", minutes.format(result.climb)],
+      ["flat", detailMinutes(result.flat)],
+      ["climb", detailMinutes(result.climb)],
       ["rest", duration(result.rest)]
     )
   }
   const copy = result
     ? [
         m.total + ": " + duration(result.total),
-        ...rows.map(([key, value]) => m[key] + ": " + value),
+        ...rows.map(
+          ([key, value]) =>
+            m[key] +
+            ": " +
+            (lang === "ar" || lang === "he"
+              ? "\u2068" + value + "\u2069"
+              : value)
+        ),
       ].join("\n")
     : ""
   function field(key: Field) {
