@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "Waterverversing aquarium berekenen",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "Archiefviewer",
     slug: "archive-viewer",

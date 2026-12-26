@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "어항 환수량 계산기",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "아카이브 뷰어",
     slug: "archive-viewer",

@@ -4786,6 +4786,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "aquarium-water-change-calculator",
+    language: "ar",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "de",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "en",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "es",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "fr",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "he",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "hi",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "id",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "it",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "ja",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "ko",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "ms",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "nl",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "no",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "pl",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "pt",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "ru",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "sv",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "th",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "tr",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "vi",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "aquarium-water-change-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "archive-viewer",
     language: "ar",
   },

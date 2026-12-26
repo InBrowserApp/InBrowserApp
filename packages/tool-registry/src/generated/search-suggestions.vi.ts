@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "Tính lượng nước cần thay cho bể cá",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "Trình xem tệp nén",
     slug: "archive-viewer",
