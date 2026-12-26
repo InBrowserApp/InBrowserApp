@@ -3758,6 +3758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "media-info-viewer",
   },
   {
+    category: "finance",
+    name: "Kalkulator Biaya Rapat",
+    slug: "meeting-cost-calculator",
+  },
+  {
     category: "time",
     name: "Perencana Rapat Lintas Zona Waktu",
     slug: "meeting-time-planner",

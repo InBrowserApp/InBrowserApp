@@ -3758,6 +3758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "media-info-viewer",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณต้นทุนการประชุม",
+    slug: "meeting-cost-calculator",
+  },
+  {
     category: "time",
     name: "วางแผนเวลาประชุมข้ามเขตเวลา",
     slug: "meeting-time-planner",

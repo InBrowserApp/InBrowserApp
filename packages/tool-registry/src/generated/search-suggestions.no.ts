@@ -3758,6 +3758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "media-info-viewer",
   },
   {
+    category: "finance",
+    name: "Beregn møtekostnader",
+    slug: "meeting-cost-calculator",
+  },
+  {
     category: "time",
     name: "Møteplanlegger for flere tidssoner",
     slug: "meeting-time-planner",

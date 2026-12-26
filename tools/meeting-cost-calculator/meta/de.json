@@ -1,0 +1,4 @@
+{
+  "name": "Meetingkosten berechnen",
+  "description": "Berechne Kosten und Personenstunden aus Teilnehmerzahl, Stundensatz und Dauer. Vergleiche kürzere Meetings und schätze den Aufwand für eine Terminserie."
+}

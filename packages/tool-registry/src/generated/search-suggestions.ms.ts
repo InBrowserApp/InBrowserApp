@@ -3758,6 +3758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "media-info-viewer",
   },
   {
+    category: "finance",
+    name: "Kalkulator Kos Mesyuarat",
+    slug: "meeting-cost-calculator",
+  },
+  {
     category: "time",
     name: "Perancang Waktu Mesyuarat",
     slug: "meeting-time-planner",

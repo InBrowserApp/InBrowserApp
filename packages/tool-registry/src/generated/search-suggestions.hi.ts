@@ -3758,6 +3758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "media-info-viewer",
   },
   {
+    category: "finance",
+    name: "मीटिंग की लागत का कैलकुलेटर",
+    slug: "meeting-cost-calculator",
+  },
+  {
     category: "time",
     name: "मीटिंग का समय तय करें",
     slug: "meeting-time-planner",

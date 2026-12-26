@@ -953,6 +953,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "mdf-to-iso-converter": () => import("@tool/mdf-to-iso-converter/page"),
   "mdf-viewer": () => import("@tool/mdf-viewer/page"),
   "media-info-viewer": () => import("@tool/media-info-viewer/page"),
+  "meeting-cost-calculator": () => import("@tool/meeting-cost-calculator/page"),
   "meeting-time-planner": () => import("@tool/meeting-time-planner/page"),
   "meme-generator": () => import("@tool/meme-generator/page"),
   "merge-csv-files": () => import("@tool/merge-csv-files/page"),

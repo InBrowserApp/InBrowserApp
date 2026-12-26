@@ -69094,6 +69094,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "meeting-cost-calculator",
+    language: "ar",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "de",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "en",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "es",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "fr",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "he",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "hi",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "id",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "it",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "ja",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "ko",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "ms",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "nl",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "no",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "pl",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "pt",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "ru",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "sv",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "th",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "tr",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "vi",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "meeting-cost-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "meeting-time-planner",
     language: "ar",
   },

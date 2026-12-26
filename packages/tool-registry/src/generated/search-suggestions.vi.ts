@@ -3758,6 +3758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "media-info-viewer",
   },
   {
+    category: "finance",
+    name: "Tính chi phí cuộc họp",
+    slug: "meeting-cost-calculator",
+  },
+  {
     category: "time",
     name: "Tìm thời gian họp theo múi giờ",
     slug: "meeting-time-planner",
