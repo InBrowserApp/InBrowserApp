@@ -974,6 +974,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "opml-editor": () => import("@tool/opml-editor/page"),
   "orbital-diagram-practice": () =>
     import("@tool/orbital-diagram-practice/page"),
+  "org-chart-maker": () => import("@tool/org-chart-maker/page"),
   "osm-pbf-preview": () => import("@tool/osm-pbf-preview/page"),
   "oven-temperature-converter": () =>
     import("@tool/oven-temperature-converter/page"),

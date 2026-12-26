@@ -72038,6 +72038,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "org-chart-maker",
+    language: "ar",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "de",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "en",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "es",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "fr",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "he",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "hi",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "id",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "it",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "ja",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "ko",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "ms",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "nl",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "no",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "pl",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "pt",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "ru",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "sv",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "th",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "tr",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "vi",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "org-chart-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "osm-pbf-preview",
     language: "ar",
   },

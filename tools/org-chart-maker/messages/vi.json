@@ -1,0 +1,20 @@
+{
+  "data": "Thành viên nhóm",
+  "hint": "Mỗi người một dòng, không có dòng tiêu đề. Nhập lần lượt tên, tên quản lý trực tiếp và chức danh (nếu có). Chỉ để trống tên quản lý của một người.",
+  "sample": "Alex,,Giám đốc\nSam,Alex,Trưởng nhóm kinh doanh\nRae,Alex,Trưởng nhóm sản phẩm\nKim,Sam,Quản lý khách hàng\nLuis,Rae,Nhà thiết kế\nJo,Rae,Kỹ sư",
+  "chart": "Sơ đồ tổ chức",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa",
+  "size": "Kích thước thực",
+  "fit": "Vừa chiều rộng",
+  "png": "Tải PNG xuống",
+  "svg": "Tải SVG xuống",
+  "failed": "Không thể xuất sơ đồ. Hãy thử lại hoặc dùng định dạng SVG.",
+  "invalid": "Dùng tối đa ba cột, phân cách bằng dấu phẩy hoặc tab. Kiểm tra dấu ngoặc kép và đảm bảo mỗi người đều có tên.",
+  "duplicate": "Tên “{name}” xuất hiện hai lần. Hãy đặt tên riêng cho từng người để tránh trùng lặp.",
+  "unknown": "Chưa có dòng nào cho người quản lý “{name}”. Hãy thêm một dòng hoặc sửa lại tên.",
+  "roots": "Chỉ để trống ô tên quản lý của người đứng đầu sơ đồ.",
+  "cycle": "Quan hệ quản lý tạo thành vòng lặp. Hãy kiểm tra để đảm bảo không ai trực tiếp hoặc gián tiếp quản lý chính mình.",
+  "limit": "Nhập tối đa 100 người và 60 ký tự cho mỗi trường.",
+  "large": "Sơ đồ quá lớn nên ảnh PNG sẽ khó đọc. Hãy tải tệp SVG hoặc giảm số người trong nhóm."
+}

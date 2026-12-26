@@ -1,0 +1,4 @@
+{
+  "name": "Creador de organigramas",
+  "description": "Crea un organigrama a partir de una hoja de cálculo o de datos CSV. Pega los nombres de los miembros del equipo y de sus superiores, añade los cargos si quieres y descarga el organigrama en PNG o SVG desde tu navegador."
+}

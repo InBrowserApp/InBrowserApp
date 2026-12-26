@@ -104536,6 +104536,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["atomic-properties"],
   },
   {
+    slug: "org-chart-maker",
+    category: "diagram",
+    secondaryCategories: ["spreadsheet"],
+    icon: "network",
+    tags: [
+      "org chart maker",
+      "organizational chart",
+      "organisation chart",
+      "reporting structure",
+      "employee hierarchy",
+      "Excel org chart",
+      "CSV",
+      "team structure",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ الهيكل التنظيمي",
+        description:
+          "أنشئ هيكلًا تنظيميًا من صفوف جدول بيانات أو ملف CSV. الصق أسماء الموظفين ومديريهم وأضف المسمّيات الوظيفية إن شئت، ثم نزّل المخطط بصيغة PNG أو SVG من متصفّحك.",
+      },
+      de: {
+        name: "Organigramm erstellen",
+        description:
+          "Erstelle ein Organigramm aus Tabellendaten oder CSV. Füge Namen, Vorgesetzte und auf Wunsch auch Positionen ein. Lade das Organigramm direkt im Browser als PNG oder SVG herunter.",
+      },
+      en: {
+        name: "Org Chart Maker",
+        description:
+          "Make an organizational chart from spreadsheet rows or CSV. Paste names, managers and optional job titles, then download a PNG or SVG in your browser.",
+      },
+      es: {
+        name: "Creador de organigramas",
+        description:
+          "Crea un organigrama a partir de una hoja de cálculo o de datos CSV. Pega los nombres de los miembros del equipo y de sus superiores, añade los cargos si quieres y descarga el organigrama en PNG o SVG desde tu navegador.",
+      },
+      fr: {
+        name: "Créateur d’organigrammes",
+        description:
+          "Créez un organigramme à partir d’un tableur ou de données CSV. Collez les noms des membres de l’équipe, ceux de leurs responsables et, si vous le souhaitez, les intitulés de poste. Téléchargez le résultat au format PNG ou SVG depuis votre navigateur.",
+      },
+      he: {
+        name: "מחולל תרשים ארגוני",
+        description:
+          "צרו תרשים ארגוני מנתוני גיליון אלקטרוני או מטקסט בפורמט CSV. הדביקו את שמות העובדים והמנהלים, הוסיפו תפקידים לפי הצורך והורידו את התרשים כקובץ PNG או SVG ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "संगठन चार्ट मेकर",
+        description:
+          "स्प्रेडशीट की पंक्तियों या CSV से संगठन चार्ट बनाएँ। टीम के सदस्यों और उनके मैनेजरों के नाम पेस्ट करें। चाहें तो पद भी जोड़ें। अपने ब्राउज़र से पूरा चार्ट PNG या SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Bagan Organisasi",
+        description:
+          "Buat bagan struktur organisasi dari data spreadsheet atau CSV. Tempel nama anggota tim, nama atasan, dan jabatan jika ada, lalu unduh bagan dalam format PNG atau SVG langsung dari browser.",
+      },
+      it: {
+        name: "Creatore di organigrammi",
+        description:
+          "Crea un organigramma da un foglio di calcolo o da dati CSV. Incolla i nomi delle persone e dei loro responsabili, aggiungi i ruoli se vuoi e scarica l’organigramma in PNG o SVG dal browser.",
+      },
+      ja: {
+        name: "組織図作成ツール",
+        description:
+          "ExcelやGoogle スプレッドシートの表、CSVから組織図を作成できます。氏名、上司の氏名、役職（任意）を貼り付けると、ブラウザ上で組織図を確認し、PNGまたはSVGでダウンロードできます。",
+      },
+      ko: {
+        name: "조직도 만들기",
+        description:
+          "스프레드시트나 CSV에서 이름과 직속 상사 이름을 복사해 붙여넣으면 조직도가 만들어집니다. 직함도 추가할 수 있습니다. 완성한 조직도를 브라우저에서 PNG 또는 SVG로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pembuat Carta Organisasi",
+        description:
+          "Cipta carta organisasi daripada data hamparan atau CSV. Tampal nama ahli pasukan, nama pengurus dan jawatan jika perlu, kemudian muat turun carta sebagai PNG atau SVG dalam pelayar anda.",
+      },
+      nl: {
+        name: "Organogram maken",
+        description:
+          "Maak een organogram van spreadsheetgegevens of CSV. Plak de namen van teamleden en hun leidinggevenden, voeg eventueel functies toe en download het organogram als PNG of SVG.",
+      },
+      no: {
+        name: "Lag et organisasjonskart",
+        description:
+          "Lag et organisasjonskart fra et regneark eller CSV. Lim inn navn, nærmeste ledere og eventuelt stillingstitler. Last ned kartet som PNG eller SVG direkte i nettleseren.",
+      },
+      pl: {
+        name: "Kreator schematów organizacyjnych",
+        description:
+          "Utwórz schemat organizacyjny z danych z arkusza lub pliku CSV. Wklej listę osób i ich przełożonych, opcjonalnie dodaj stanowiska, a następnie pobierz schemat z przeglądarki jako PNG lub SVG.",
+      },
+      pt: {
+        name: "Criador de organogramas",
+        description:
+          "Crie um organograma a partir de uma planilha ou de dados CSV. Cole os nomes da equipe e dos respectivos gestores e, se quiser, inclua os cargos. Baixe o organograma em PNG ou SVG direto no navegador.",
+      },
+      ru: {
+        name: "Конструктор организационной структуры",
+        description:
+          "Создайте схему подчинения из электронной таблицы или CSV. Вставьте имена сотрудников и их руководителей, при желании добавьте должности и скачайте схему в формате PNG или SVG прямо в браузере.",
+      },
+      sv: {
+        name: "Skapa ett organisationsschema",
+        description:
+          "Skapa ett organisationsschema från ett kalkylark eller en CSV-fil. Klistra in namn, chefer och eventuella befattningar och ladda ner schemat som PNG eller SVG direkt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนผังองค์กร",
+        description:
+          "สร้างแผนผังองค์กรจากข้อมูลในสเปรดชีตหรือ CSV วางรายชื่อและชื่อหัวหน้างาน พร้อมระบุตำแหน่งงานได้ตามต้องการ แล้วดาวน์โหลดเป็น PNG หรือ SVG ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Organizasyon Şeması Oluşturucu",
+        description:
+          "Excel, Google E-Tablolar veya CSV verilerinden organizasyon şeması oluşturun. Çalışanların ve yöneticilerinin adlarını, isterseniz unvanlarını da yapıştırın. Şemayı tarayıcınızdan PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Tạo sơ đồ tổ chức",
+        description:
+          "Tạo sơ đồ tổ chức từ bảng tính hoặc dữ liệu CSV. Dán tên từng người, tên quản lý trực tiếp và chức danh nếu có, rồi tải sơ đồ xuống dưới dạng PNG hoặc SVG ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "组织架构图生成器",
+        description:
+          "从电子表格或 CSV 粘贴姓名、直属上级和可选的职位信息，在浏览器中生成组织架构图并下载为 PNG 或 SVG 图片。",
+      },
+      "zh-TW": {
+        name: "組織圖製作工具",
+        description:
+          "從試算表或 CSV 貼上成員姓名、直屬主管和職稱（選填），直接在瀏覽器中製作組織架構圖，並下載 PNG 或 SVG 圖檔。",
+      },
+    },
+    relatedTools: [
+      "csv-editor",
+      "mermaid-previewer",
+      "gantt-chart-maker",
+      "online-whiteboard",
+    ],
+  },
+  {
     slug: "osm-pbf-preview",
     category: "geo",
     icon: "map",
@@ -266239,6 +266378,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["atomic-properties"],
+  },
+  "org-chart-maker": {
+    slug: "org-chart-maker",
+    category: "diagram",
+    secondaryCategories: ["spreadsheet"],
+    icon: "network",
+    tags: [
+      "org chart maker",
+      "organizational chart",
+      "organisation chart",
+      "reporting structure",
+      "employee hierarchy",
+      "Excel org chart",
+      "CSV",
+      "team structure",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ الهيكل التنظيمي",
+        description:
+          "أنشئ هيكلًا تنظيميًا من صفوف جدول بيانات أو ملف CSV. الصق أسماء الموظفين ومديريهم وأضف المسمّيات الوظيفية إن شئت، ثم نزّل المخطط بصيغة PNG أو SVG من متصفّحك.",
+      },
+      de: {
+        name: "Organigramm erstellen",
+        description:
+          "Erstelle ein Organigramm aus Tabellendaten oder CSV. Füge Namen, Vorgesetzte und auf Wunsch auch Positionen ein. Lade das Organigramm direkt im Browser als PNG oder SVG herunter.",
+      },
+      en: {
+        name: "Org Chart Maker",
+        description:
+          "Make an organizational chart from spreadsheet rows or CSV. Paste names, managers and optional job titles, then download a PNG or SVG in your browser.",
+      },
+      es: {
+        name: "Creador de organigramas",
+        description:
+          "Crea un organigrama a partir de una hoja de cálculo o de datos CSV. Pega los nombres de los miembros del equipo y de sus superiores, añade los cargos si quieres y descarga el organigrama en PNG o SVG desde tu navegador.",
+      },
+      fr: {
+        name: "Créateur d’organigrammes",
+        description:
+          "Créez un organigramme à partir d’un tableur ou de données CSV. Collez les noms des membres de l’équipe, ceux de leurs responsables et, si vous le souhaitez, les intitulés de poste. Téléchargez le résultat au format PNG ou SVG depuis votre navigateur.",
+      },
+      he: {
+        name: "מחולל תרשים ארגוני",
+        description:
+          "צרו תרשים ארגוני מנתוני גיליון אלקטרוני או מטקסט בפורמט CSV. הדביקו את שמות העובדים והמנהלים, הוסיפו תפקידים לפי הצורך והורידו את התרשים כקובץ PNG או SVG ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "संगठन चार्ट मेकर",
+        description:
+          "स्प्रेडशीट की पंक्तियों या CSV से संगठन चार्ट बनाएँ। टीम के सदस्यों और उनके मैनेजरों के नाम पेस्ट करें। चाहें तो पद भी जोड़ें। अपने ब्राउज़र से पूरा चार्ट PNG या SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Bagan Organisasi",
+        description:
+          "Buat bagan struktur organisasi dari data spreadsheet atau CSV. Tempel nama anggota tim, nama atasan, dan jabatan jika ada, lalu unduh bagan dalam format PNG atau SVG langsung dari browser.",
+      },
+      it: {
+        name: "Creatore di organigrammi",
+        description:
+          "Crea un organigramma da un foglio di calcolo o da dati CSV. Incolla i nomi delle persone e dei loro responsabili, aggiungi i ruoli se vuoi e scarica l’organigramma in PNG o SVG dal browser.",
+      },
+      ja: {
+        name: "組織図作成ツール",
+        description:
+          "ExcelやGoogle スプレッドシートの表、CSVから組織図を作成できます。氏名、上司の氏名、役職（任意）を貼り付けると、ブラウザ上で組織図を確認し、PNGまたはSVGでダウンロードできます。",
+      },
+      ko: {
+        name: "조직도 만들기",
+        description:
+          "스프레드시트나 CSV에서 이름과 직속 상사 이름을 복사해 붙여넣으면 조직도가 만들어집니다. 직함도 추가할 수 있습니다. 완성한 조직도를 브라우저에서 PNG 또는 SVG로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pembuat Carta Organisasi",
+        description:
+          "Cipta carta organisasi daripada data hamparan atau CSV. Tampal nama ahli pasukan, nama pengurus dan jawatan jika perlu, kemudian muat turun carta sebagai PNG atau SVG dalam pelayar anda.",
+      },
+      nl: {
+        name: "Organogram maken",
+        description:
+          "Maak een organogram van spreadsheetgegevens of CSV. Plak de namen van teamleden en hun leidinggevenden, voeg eventueel functies toe en download het organogram als PNG of SVG.",
+      },
+      no: {
+        name: "Lag et organisasjonskart",
+        description:
+          "Lag et organisasjonskart fra et regneark eller CSV. Lim inn navn, nærmeste ledere og eventuelt stillingstitler. Last ned kartet som PNG eller SVG direkte i nettleseren.",
+      },
+      pl: {
+        name: "Kreator schematów organizacyjnych",
+        description:
+          "Utwórz schemat organizacyjny z danych z arkusza lub pliku CSV. Wklej listę osób i ich przełożonych, opcjonalnie dodaj stanowiska, a następnie pobierz schemat z przeglądarki jako PNG lub SVG.",
+      },
+      pt: {
+        name: "Criador de organogramas",
+        description:
+          "Crie um organograma a partir de uma planilha ou de dados CSV. Cole os nomes da equipe e dos respectivos gestores e, se quiser, inclua os cargos. Baixe o organograma em PNG ou SVG direto no navegador.",
+      },
+      ru: {
+        name: "Конструктор организационной структуры",
+        description:
+          "Создайте схему подчинения из электронной таблицы или CSV. Вставьте имена сотрудников и их руководителей, при желании добавьте должности и скачайте схему в формате PNG или SVG прямо в браузере.",
+      },
+      sv: {
+        name: "Skapa ett organisationsschema",
+        description:
+          "Skapa ett organisationsschema från ett kalkylark eller en CSV-fil. Klistra in namn, chefer och eventuella befattningar och ladda ner schemat som PNG eller SVG direkt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนผังองค์กร",
+        description:
+          "สร้างแผนผังองค์กรจากข้อมูลในสเปรดชีตหรือ CSV วางรายชื่อและชื่อหัวหน้างาน พร้อมระบุตำแหน่งงานได้ตามต้องการ แล้วดาวน์โหลดเป็น PNG หรือ SVG ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Organizasyon Şeması Oluşturucu",
+        description:
+          "Excel, Google E-Tablolar veya CSV verilerinden organizasyon şeması oluşturun. Çalışanların ve yöneticilerinin adlarını, isterseniz unvanlarını da yapıştırın. Şemayı tarayıcınızdan PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Tạo sơ đồ tổ chức",
+        description:
+          "Tạo sơ đồ tổ chức từ bảng tính hoặc dữ liệu CSV. Dán tên từng người, tên quản lý trực tiếp và chức danh nếu có, rồi tải sơ đồ xuống dưới dạng PNG hoặc SVG ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "组织架构图生成器",
+        description:
+          "从电子表格或 CSV 粘贴姓名、直属上级和可选的职位信息，在浏览器中生成组织架构图并下载为 PNG 或 SVG 图片。",
+      },
+      "zh-TW": {
+        name: "組織圖製作工具",
+        description:
+          "從試算表或 CSV 貼上成員姓名、直屬主管和職稱（選填），直接在瀏覽器中製作組織架構圖，並下載 PNG 或 SVG 圖檔。",
+      },
+    },
+    relatedTools: [
+      "csv-editor",
+      "mermaid-previewer",
+      "gantt-chart-maker",
+      "online-whiteboard",
+    ],
   },
   "osm-pbf-preview": {
     slug: "osm-pbf-preview",

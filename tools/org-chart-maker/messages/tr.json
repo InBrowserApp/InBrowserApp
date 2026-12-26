@@ -1,0 +1,20 @@
+{
+  "data": "Ekip üyeleri",
+  "hint": "Başlık satırı eklemeden her satıra bir kişi girin. Sırasıyla kişinin adını, yöneticisinin adını ve isteğe bağlı olarak unvanını yazın. Yalnızca bir kişinin yönetici alanını boş bırakın.",
+  "sample": "Alex,,Direktör\nSam,Alex,Satış lideri\nRae,Alex,Ürün lideri\nKim,Sam,Müşteri yöneticisi\nLuis,Rae,Tasarımcı\nJo,Rae,Mühendis",
+  "chart": "Organizasyon şeması",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "size": "Gerçek boyut",
+  "fit": "Genişliğe sığdır",
+  "png": "PNG indir",
+  "svg": "SVG indir",
+  "failed": "Şema dışa aktarılamadı. Yeniden deneyin veya SVG kullanın.",
+  "invalid": "Virgül veya sekmeyle ayrılmış en fazla üç sütun kullanın. Her kişinin adını girin ve tırnak işaretlerini kontrol edin.",
+  "duplicate": "“{name}” adı iki kez geçiyor. Her kişi için farklı bir ad kullanın.",
+  "unknown": "“{name}” adlı yönetici için satır yok. Bir satır ekleyin veya adı düzeltin.",
+  "roots": "Yalnızca en üstteki kişinin yönetici alanını boş bırakın.",
+  "cycle": "Yönetici ilişkilerinde döngü var. Kimsenin doğrudan veya dolaylı olarak kendisine bağlı olmadığını kontrol edin.",
+  "limit": "En fazla 100 kişi ve her alan için en fazla 60 karakter girin.",
+  "large": "Bu şema okunaklı bir PNG oluşturmak için fazla büyük. SVG olarak indirin veya kişi sayısını azaltın."
+}

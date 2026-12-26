@@ -1,0 +1,20 @@
+{
+  "data": "Członkowie zespołu",
+  "hint": "Wpisz po jednej osobie w każdym wierszu, bez nagłówków. Podaj kolejno imię i nazwisko, przełożonego i opcjonalnie stanowisko. Dla jednej osoby pozostaw puste pole przełożonego.",
+  "sample": "Alex,,Dyrektor\nSam,Alex,Lider sprzedaży\nRae,Alex,Lider produktu\nKim,Sam,Opiekun klienta\nLuis,Rae,Projektant\nJo,Rae,Inżynier",
+  "chart": "Schemat organizacyjny",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "size": "Rozmiar rzeczywisty",
+  "fit": "Dopasuj do szerokości",
+  "png": "Pobierz PNG",
+  "svg": "Pobierz SVG",
+  "failed": "Nie udało się wyeksportować schematu. Spróbuj ponownie lub wybierz SVG.",
+  "invalid": "Użyj maksymalnie trzech kolumn rozdzielonych przecinkami lub tabulatorami. Wpisz imię każdej osoby i sprawdź cudzysłowy.",
+  "duplicate": "Wartość „{name}” występuje dwukrotnie. Nadaj każdej osobie unikalne oznaczenie.",
+  "unknown": "Brakuje wiersza dla przełożonego „{name}”. Dodaj go lub popraw pisownię.",
+  "roots": "Pozostaw puste pole przełożonego tylko dla jednej osoby na szczycie hierarchii.",
+  "cycle": "Zależności służbowe tworzą pętlę. Sprawdź, czy nikt nie podlega sobie bezpośrednio ani pośrednio.",
+  "limit": "Podaj maksymalnie 100 osób. Każde pole może zawierać do 60 znaków.",
+  "large": "Schemat jest zbyt duży, by pozostał czytelny w formacie PNG. Pobierz plik SVG lub zmniejsz liczbę osób."
+}

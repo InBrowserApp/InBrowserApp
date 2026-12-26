@@ -1,0 +1,4 @@
+{
+  "name": "Pembuat Bagan Organisasi",
+  "description": "Buat bagan struktur organisasi dari data spreadsheet atau CSV. Tempel nama anggota tim, nama atasan, dan jabatan jika ada, lalu unduh bagan dalam format PNG atau SVG langsung dari browser."
+}

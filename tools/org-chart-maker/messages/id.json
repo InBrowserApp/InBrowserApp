@@ -1,0 +1,20 @@
+{
+  "data": "Anggota tim",
+  "hint": "Masukkan satu orang per baris tanpa judul kolom. Urutkan kolom mulai dari nama, nama atasan, lalu jabatan (opsional). Kosongkan nama atasan untuk satu orang saja.",
+  "sample": "Alex,,Direktur\nSam,Alex,Kepala Penjualan\nRae,Alex,Kepala Produk\nKim,Sam,Manajer Akun\nLuis,Rae,Desainer\nJo,Rae,Insinyur",
+  "chart": "Bagan organisasi",
+  "example": "Muat contoh",
+  "clear": "Kosongkan",
+  "size": "Ukuran asli",
+  "fit": "Sesuaikan dengan lebar",
+  "png": "Unduh PNG",
+  "svg": "Unduh SVG",
+  "failed": "Gagal mengekspor bagan. Coba lagi atau gunakan SVG.",
+  "invalid": "Gunakan maksimal tiga kolom yang dipisahkan dengan koma atau tab. Isi nama setiap orang dan periksa tanda kutip.",
+  "duplicate": "Nama “{name}” muncul dua kali. Gunakan nama yang berbeda untuk setiap orang.",
+  "unknown": "Belum ada baris untuk atasan bernama “{name}”. Tambahkan baris atau perbaiki namanya.",
+  "roots": "Kosongkan nama atasan hanya untuk satu orang di puncak bagan.",
+  "cycle": "Hubungan pelaporan membentuk siklus. Pastikan tidak ada orang yang menjadi atasannya sendiri, baik secara langsung maupun tidak langsung.",
+  "limit": "Masukkan maksimal 100 orang dan 60 karakter per kolom untuk tiap orang.",
+  "large": "Bagan terlalu besar untuk dibaca dengan jelas dalam format PNG. Unduh SVG atau kurangi jumlah anggota tim."
+}

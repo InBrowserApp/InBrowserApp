@@ -1,0 +1,20 @@
+{
+  "data": "Team members",
+  "hint": "One person per row, without headers. Use names, managers and optional job titles in that order. Leave the manager blank for one person.",
+  "sample": "Alex,,Director\nSam,Alex,Sales lead\nRae,Alex,Product lead\nKim,Sam,Account manager\nLuis,Rae,Designer\nJo,Rae,Engineer",
+  "chart": "Org chart",
+  "example": "Load example",
+  "clear": "Clear",
+  "size": "Actual size",
+  "fit": "Fit to width",
+  "png": "Download PNG",
+  "svg": "Download SVG",
+  "failed": "Couldn’t export the chart. Try again or use SVG.",
+  "invalid": "Use up to three columns separated by commas or tabs. Give each person a name and check the quotation marks.",
+  "duplicate": "The name “{name}” appears twice. Give each person a unique name.",
+  "unknown": "Manager “{name}” has no row. Add one or correct the name.",
+  "roots": "Leave exactly one manager field blank for the person at the top.",
+  "cycle": "The reporting lines form a loop. Check that nobody reports to themselves, directly or indirectly.",
+  "limit": "Use up to 100 people and 60 characters per field.",
+  "large": "This chart is too large for a readable PNG. Download the SVG or reduce the team size."
+}
