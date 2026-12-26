@@ -54,7 +54,7 @@ test("uses paid hours before rounding fractional raises", () => {
   expect(
     pay({ current: "19.99", rate: "2.5", hours: "37.5", weeks: "50" }, "hourly")
       .result?.rows[1]?.change
-  ).toBe("937.03")
+  ).toBe("≈ 937.03")
 })
 test("accepts localized decimals, reductions, no change and zero pay offers", () => {
   expect(
@@ -77,10 +77,10 @@ test("retains sub-cent changes and exact large amounts", () => {
       "offer"
     ).result
   ).toMatchObject({
-    rate: "0.000000000000001%",
+    rate: "≈ 0.000000000000001%",
     rows: [
       { change: "0.01", after: "999,999,999,999,999.99" },
-      { change: "0.00083" },
+      { change: "≈ 0.00083" },
     ],
   })
 })
@@ -131,10 +131,17 @@ test("preserves each mode, hides stale reports and clears the comparison", async
   })
   enter(m.hours, "169")
   expect(screen.getByRole("alert").textContent).toBe(m.hoursError)
+  expect(screen.queryByRole("status")).toBeNull()
   enter(m.current, "0")
   click(m.clear)
   expect(screen.getByRole("status").textContent).toBe(m.empty)
   expect(document.activeElement).toBe(screen.getByLabelText(m.current))
+  fireEvent.change(screen.getByLabelText(m.period), {
+    target: { value: "hourly" },
+  })
+  enter(m.weeks, "48")
+  click(m.clear)
+  expect(screen.getByRole("button", { name: m.example })).toBeTruthy()
 })
 
 test("keeps loss signs attached to numbers in a pasted RTL report", async () => {
@@ -152,4 +159,20 @@ test("keeps loss signs attached to numbers in a pasted RTL report", async () => 
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining("\u2066\u200e-5.00\u2069")
   )
+})
+
+test("marks rounded amounts and percentages in offers and percentage changes", () => {
+  expect(
+    pay({ current: "20.10", rate: "−5 %" }, "hourly").result?.rows[0]
+  ).toMatchObject({ after: "≈ 19.10", change: "≈ -1.01" })
+  expect(pay({ offer: "1" }, "annual", "offer").result?.rate).toBe("≈ -100%")
+  expect(pay({ rate: "５％" }).result?.rate).toBe("5%")
+  expect(pay({ rate: "%5" }, "annual", "rate", "tr").result?.rate).toBe("%5")
+  expect(
+    pay({ rate: "٥٪\u061c" }, "annual", "rate", "ar").result?.rows[0]?.after
+  ).toBe(
+    new Intl.NumberFormat("ar", { minimumFractionDigits: 2 }).format(63000)
+  )
+  expect(pay({ rate: "5%%" }).result).toBeUndefined()
+  expect(pay({ current: "5%" }).result).toBeUndefined()
 })

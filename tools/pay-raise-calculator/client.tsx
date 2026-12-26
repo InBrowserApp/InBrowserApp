@@ -34,7 +34,12 @@ export default function PayRaiseCalculator({
   const [mode, setMode] = useState<Mode>("rate")
   const [input, setInput] = useState(empty)
   const { errors, result } = calculate(input, period, mode, lang)
-  const example = !input.current && !input.rate && !input.offer
+  const example =
+    !input.current &&
+    !input.rate &&
+    !input.offer &&
+    input.hours === empty.hours &&
+    input.weeks === empty.weeks
   const isolate = (value: string) =>
     lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value
   const copy = result
@@ -156,7 +161,10 @@ export default function PayRaiseCalculator({
           {example ? m.example : m.clear}
         </Button>
       </fieldset>
-      <section className="grid min-w-0 gap-3 rounded-xl border bg-card p-4 sm:p-5">
+      <section
+        hidden={errors.size > 0}
+        className="grid min-w-0 gap-3 rounded-xl border bg-card p-4 sm:p-5"
+      >
         <div className="flex flex-wrap items-center justify-between gap-2">
           <span className="font-medium">{m.results}</span>
           {result && (

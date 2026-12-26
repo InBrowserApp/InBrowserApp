@@ -24,12 +24,13 @@ export function calculate(
   const errors = new Map<Field, ErrorKey>()
   function read(key: Field, error: ErrorKey, min: number, max?: number) {
     const raw = input[key]
+      .replace(/\p{Bidi_Control}/gu, "")
       .trim()
-      .replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
+      .replace(/[０-９．，％]/g, (c) => c.normalize("NFKC"))
       .replace("−", "-")
     if (!raw) return
     const parsed = parseDecimalText(
-      raw,
+      key === "rate" ? raw.replace(/^[%٪]|[%٪]$/, "") : raw,
       lang === "th" ? "th-u-nu-thai" : lang,
       { allowGrouping: false }
     )
@@ -71,9 +72,16 @@ export function calculate(
     maximumFractionDigits: 2,
   })
   const tiny = new Intl.NumberFormat(lang, { maximumSignificantDigits: 2 })
+  function display(n: Decimal, rounded: Decimal, formatter: Intl.NumberFormat) {
+    return (
+      (n.eq(rounded) ? "" : "≈ ") +
+      formatter.format(rounded.toFixed() as `${number}`)
+    )
+  }
   function show(n: Decimal) {
-    const formatter = n.abs().lt(0.01) && !n.isZero() ? tiny : money
-    return formatter.format(n.toFixed() as `${number}`)
+    return n.abs().lt(0.01) && !n.isZero()
+      ? display(n, n.toSD(2), tiny)
+      : display(n, n.toDP(2), money)
   }
   const row = (key: Period, scale: Decimal.Value, divisor = 1) => {
     const format = (amount: Decimal) => show(amount.times(scale).div(divisor))
@@ -87,14 +95,16 @@ export function calculate(
   const rows = [row("annual", factor), row("monthly", factor, 12)]
   if (period === "hourly") rows.unshift(row("hourly", 1))
   if (period === "monthly") rows.reverse()
+  const small = rate.abs().lt("0.001")
   const percent = new Intl.NumberFormat(lang, {
     style: "percent",
-    ...(rate.abs().lt("0.001")
-      ? { maximumSignificantDigits: 2 }
-      : { maximumFractionDigits: 2 }),
+    ...(small ? { maximumSignificantDigits: 2 } : { maximumFractionDigits: 2 }),
   })
   return {
     errors,
-    result: { rate: percent.format(rate.toFixed() as `${number}`), rows },
+    result: {
+      rate: display(rate, small ? rate.toSD(2) : rate.toDP(4), percent),
+      rows,
+    },
   }
 }
