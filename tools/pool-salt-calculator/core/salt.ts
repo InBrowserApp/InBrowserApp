@@ -12,7 +12,11 @@ const D = Decimal.clone({ precision: 60 })
 export function read(raw: string, lang: string) {
   const text = raw.trim().replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
   if (!text || text.length > 32 || /e/i.test(text)) return
-  const parsed = parseDecimalText(text, lang, { allowGrouping: false })
+  const parsed = parseDecimalText(
+    lang === "ar" ? text.replace(".", "٫") : text,
+    lang,
+    { allowGrouping: false }
+  )
   return parsed.kind === "valid" ? new D(parsed.value) : undefined
 }
 
@@ -20,11 +24,18 @@ export function calculate(
   values: typeof blank,
   unit: Unit,
   scale: Scale,
-  lang: string
+  lang: string,
+  sources = { current: scale, target: scale }
 ) {
   const volume = read(values.volume, lang)
-  const current = read(values.current, lang)
-  const target = read(values.target, lang)
+  function reading(key: "current" | "target") {
+    const value = read(values[key], lang)
+    return sources[key] === scale
+      ? value
+      : value?.mul(scale === "ppm" ? 1000 : 0.001)
+  }
+  const current = reading("current")
+  const target = reading("target")
   const errors: Partial<Record<Field, "invalid" | "positive" | "range">> = {}
   const limit = scale === "ppm" ? 350000 : 350
   for (const [key, value] of [
@@ -37,11 +48,17 @@ export function calculate(
   }
   if (values.volume.trim() && !volume?.gt(0)) errors.volume = "positive"
   if (!volume || !current || !target || Object.keys(errors).length)
-    return { errors, limit }
+    return { errors, limit, current, target }
   const gap = target.minus(current)
   const kg = D.max(0, gap)
     .mul(volume)
     .mul(liters[unit])
     .div(scale === "ppm" ? 1000000 : 1000)
-  return { errors, limit, result: { gap, kg, lb: kg.div("0.45359237") } }
+  return {
+    errors,
+    limit,
+    current,
+    target,
+    result: { gap, kg, lb: kg.div("0.45359237") },
+  }
 }

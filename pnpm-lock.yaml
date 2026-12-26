@@ -5613,6 +5613,9 @@ importers:
       '@tool/pomodoro-timer':
         specifier: workspace:*
         version: link:../../tools/pomodoro-timer
+      '@tool/pool-salt-calculator':
+        specifier: workspace:*
+        version: link:../../tools/pool-salt-calculator
       '@tool/pool-volume-calculator':
         specifier: workspace:*
         version: link:../../tools/pool-volume-calculator

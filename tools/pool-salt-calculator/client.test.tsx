@@ -19,6 +19,7 @@ test("handles localized decimals without subtracting rounded measurements", () =
     ["de", "2,8", "3,5"],
     ["ja", "２．８", "３．５"],
     ["ar", "٢٫٨", "٣٫٥"],
+    ["ar", "٢.٨", "٣.٥"],
     ["th", "๒.๘", "๓.๕"],
   ] as const) {
     const r = calculate(
@@ -102,4 +103,17 @@ test("stops showing a dose for high, matching and invalid readings", () => {
   set(volume, "0.01")
   expect(screen.getByText("< 0.001 kg")).toBeTruthy()
   expect(screen.getByText("< 0.001 g/L")).toBeTruthy()
+})
+test("keeps original readings across unit changes and edits to just one value", () => {
+  const { current, target, scale } = setup()
+  const precise = "3200.0000000000000000001"
+  set(current, precise)
+  set(scale, "g/L")
+  expect(screen.getByText(messages.high)).toBeTruthy()
+  expect(current).toHaveProperty("value", "3.2000000000000000000001")
+  set(target, "3.3")
+  set(scale, "ppm")
+  expect(target).toHaveProperty("value", "3300")
+  expect(current).toHaveProperty("value", precise)
+  expect(screen.getByText("5 kg")).toBeTruthy()
 })

@@ -37,7 +37,12 @@ export default function PoolSaltCalculator({
   // Keep the original measurement when switching between rounded gallon equivalents.
   const [sourceUnit, setSourceUnit] = useState<Unit>("m³")
   const [scale, setScale] = useState<Scale>("ppm")
-  const { errors, limit, result } = calculate(values, sourceUnit, scale, lang)
+  const [sources, setSources] = useState<{ current: Scale; target: Scale }>({
+    current: "ppm",
+    target: "ppm",
+  })
+  const calculation = calculate(values, sourceUnit, scale, lang, sources)
+  const { errors, limit, result } = calculation
   const empty = Object.values(values).every((v) => !v.trim())
   const format = new Intl.NumberFormat(lang, { maximumFractionDigits: 3 })
     .format
@@ -46,13 +51,24 @@ export default function PoolSaltCalculator({
       ? "< " + format(0.001)
       : format(n.toFixed() as `${number}`)
   }
-  function convert(key: Field, from: number, to: number) {
-    const n = read(values[key], lang)
-    if (!n) return values[key]
+  function display(key: Field) {
+    if (key === "volume") {
+      if (sourceUnit === unit) return values.volume
+      const n = read(values.volume, lang)
+      if (!n) return values.volume
+      return new Intl.NumberFormat(lang, {
+        useGrouping: false,
+        maximumSignificantDigits: 8,
+      }).format(
+        n.mul(liters[sourceUnit]).div(liters[unit]).toFixed() as `${number}`
+      )
+    }
+    const n = calculation[key]
+    if (sources[key] === scale || !n) return values[key]
     return new Intl.NumberFormat(lang, {
       useGrouping: false,
-      maximumSignificantDigits: key === "volume" ? 8 : 21,
-    }).format(n.mul(from).div(to).toFixed() as `${number}`)
+      maximumFractionDigits: 35,
+    }).format(n.toFixed() as `${number}`)
   }
   function field(key: Field, picker?: ReactNode) {
     const error = errors[key]
@@ -76,14 +92,11 @@ export default function PoolSaltCalculator({
           className="h-11 tabular-nums md:text-base"
           autoComplete="off"
           inputMode="decimal"
-          value={
-            key === "volume" && sourceUnit !== unit
-              ? convert(key, liters[sourceUnit], liters[unit])
-              : values[key]
-          }
+          value={display(key)}
           onFocus={(e) => e.target.select()}
           onChange={(e) => {
             if (key === "volume") setSourceUnit(unit)
+            else setSources({ ...sources, [key]: scale })
             setValues({ ...values, [key]: e.target.value })
           }}
           aria-invalid={!!error}
@@ -103,7 +116,7 @@ export default function PoolSaltCalculator({
           >
             {error === "range" ? (
               <bdi dir="ltr">
-                0 – {format(limit)} {scale}
+                0 – {limit} {scale}
               </bdi>
             ) : (
               m[error]
@@ -126,6 +139,7 @@ export default function PoolSaltCalculator({
                 setUnit("m³")
                 setSourceUnit("m³")
                 setScale("ppm")
+                setSources({ current: "ppm", target: "ppm" })
               }
               setValues(
                 empty
@@ -164,16 +178,7 @@ export default function PoolSaltCalculator({
             className={select}
             dir="ltr"
             value={scale}
-            onChange={(e) => {
-              const next = e.target.value as Scale
-              const factor = next === "ppm" ? 1000 : 0.001
-              setValues({
-                ...values,
-                current: convert("current", factor, 1),
-                target: convert("target", factor, 1),
-              })
-              setScale(next)
-            }}
+            onChange={(e) => setScale(e.target.value as Scale)}
           >
             <option>ppm</option>
             <option>g/L</option>
