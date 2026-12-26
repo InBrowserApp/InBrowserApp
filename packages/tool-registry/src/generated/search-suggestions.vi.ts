@@ -548,6 +548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bic-swift-validator",
   },
   {
+    category: "science",
+    name: "Máy tính tỷ số truyền xe đạp",
+    slug: "bike-gear-calculator",
+  },
+  {
     category: "video",
     name: "Ghép phụ đề song ngữ",
     slug: "bilingual-subtitle-merger",

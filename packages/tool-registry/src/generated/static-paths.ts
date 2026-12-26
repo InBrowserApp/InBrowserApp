@@ -10030,6 +10030,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bike-gear-calculator",
+    language: "ar",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "de",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "en",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "es",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "fr",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "he",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "hi",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "id",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "it",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "ja",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "ko",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "ms",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "nl",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "no",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "pl",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "pt",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "ru",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "sv",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "th",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "tr",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "vi",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "bike-gear-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bilingual-subtitle-merger",
     language: "ar",
   },

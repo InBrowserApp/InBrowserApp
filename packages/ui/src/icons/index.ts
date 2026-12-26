@@ -1,5 +1,6 @@
 export {
   Activity,
+  Bike,
   Sprout,
   Dumbbell,
   Telescope,

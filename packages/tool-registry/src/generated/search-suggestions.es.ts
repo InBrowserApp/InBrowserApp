@@ -548,6 +548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bic-swift-validator",
   },
   {
+    category: "science",
+    name: "Calculadora de desarrollos de bicicleta",
+    slug: "bike-gear-calculator",
+  },
+  {
     category: "video",
     name: "Combinar subtítulos en dos idiomas",
     slug: "bilingual-subtitle-merger",

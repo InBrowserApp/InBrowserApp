@@ -14231,6 +14231,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "bike-gear-calculator",
+    category: "science",
+    icon: "bike",
+    tags: [
+      "bike gear calculator",
+      "bicycle gear ratio",
+      "cycling cadence",
+      "gear inches",
+      "development",
+      "rollout",
+      "chainring",
+      "cassette",
+      "sprocket",
+      "bike speed",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تروس الدراجة",
+        description:
+          "قارن نسب تروس الدراجة وبوصات الترس والمسافة لكل دورة والسرعة عند معدل تدويرك باستخدام أسنان الأطباق والمسننات.",
+      },
+      de: {
+        name: "Fahrrad-Übersetzungsrechner",
+        description:
+          "Vergleiche Übersetzung, Entfaltung, Gear Inches und Geschwindigkeit bei deiner Trittfrequenz. Gib die Zähnezahlen von Kettenblättern und Ritzeln für eine Tabelle in km/h oder mph ein.",
+      },
+      en: {
+        name: "Bike Gear Calculator",
+        description:
+          "Compare bicycle gear ratios, gear inches, rollout and speed at your cadence. Enter chainring and cassette teeth to build a gear chart in km/h or mph.",
+      },
+      es: {
+        name: "Calculadora de desarrollos de bicicleta",
+        description:
+          "Compara relaciones, pulgadas de desarrollo, avance y velocidad según tu cadencia. Introduce dientes de platos y piñones para crear una tabla.",
+      },
+      fr: {
+        name: "Calculatrice de développements vélo",
+        description:
+          "Comparez rapports, développement en pouces, distance par tour et vitesse selon votre cadence. Saisissez les dents des plateaux et pignons pour créer un tableau.",
+      },
+      he: {
+        name: "מחשבון הילוכי אופניים",
+        description:
+          "השוו יחסי הילוכים, אינצ׳ים של הילוך, מרחק לסיבוב ומהירות בקצב הדיווש שלכם לפי שיני גלגלי השיניים.",
+      },
+      hi: {
+        name: "साइकिल गियर कैलकुलेटर",
+        description:
+          "चेनरिंग और कैसेट के दाँतों से गियर अनुपात, गियर इंच, प्रति चक्कर दूरी और पैडल दर पर गति की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Gigi Sepeda",
+        description:
+          "Bandingkan rasio gigi sepeda, gear inches, jarak per putaran dan kecepatan pada kadensi Anda berdasarkan gigi chainring dan kaset.",
+      },
+      it: {
+        name: "Calcolatrice rapporti bici",
+        description:
+          "Confronta rapporti, gear inches, sviluppo metrico e velocità alla tua cadenza. Inserisci i denti di corone e pignoni per creare una tabella.",
+      },
+      ja: {
+        name: "自転車ギア計算機",
+        description:
+          "自転車のギア比、ギアインチ、クランク1回転あたりの進行距離、ケイデンスに応じた速度を比較。前後の歯数からkm/hまたはmphの表を作ります。",
+      },
+      ko: {
+        name: "자전거 기어 계산기",
+        description:
+          "자전거 기어비, 기어 인치, 크랭크 한 바퀴당 이동 거리와 케이던스에 따른 속도를 비교합니다. 체인링과 스프라켓 톱니 수로 km/h 또는 mph 기어표를 만드세요.",
+      },
+      ms: {
+        name: "Kalkulator Gear Basikal",
+        description:
+          "Bandingkan nisbah gear basikal, inci gear, jarak setiap putaran dan kelajuan pada kadens anda berdasarkan gigi gegelang dan kaset.",
+      },
+      nl: {
+        name: "Fietsversnelling calculator",
+        description:
+          "Vergelijk overbrengingsverhoudingen, gear inches, ontwikkeling en snelheid bij je trapfrequentie. Vul de tanden van kettingbladen en cassette in voor een tabel in km/h of mph.",
+      },
+      no: {
+        name: "Sykkelgir-kalkulator",
+        description:
+          "Sammenlign utveksling, girinches, utvikling og hastighet ved din tråkkfrekvens. Skriv inn tenner på krankdrev og kassett for en tabell i km/h eller mph.",
+      },
+      pl: {
+        name: "Kalkulator przełożeń rowerowych",
+        description:
+          "Porównaj przełożenia, cale przekładni, rozwinięcie i prędkość przy zadanej kadencji. Wpisz liczbę zębów tarcz i kasety, aby utworzyć tabelę w km/h lub mph.",
+      },
+      pt: {
+        name: "Calculadora de marchas de bicicleta",
+        description:
+          "Compare relações, polegadas de marcha, desenvolvimento e velocidade na sua cadência. Insira dentes de coroas e pinhões para criar uma tabela.",
+      },
+      ru: {
+        name: "Калькулятор передач велосипеда",
+        description:
+          "Сравните передаточные числа, gear inches, развитие передачи и скорость при заданном каденсе. Введите число зубьев звёзд системы и кассеты для таблицы в км/ч или mph.",
+      },
+      sv: {
+        name: "Cykelväxelräknare",
+        description:
+          "Jämför utväxling, gear inches, utveckling och hastighet vid din kadens. Ange antal tänder på klingor och kassett för en tabell i km/h eller mph.",
+      },
+      th: {
+        name: "เครื่องคำนวณเกียร์จักรยาน",
+        description:
+          "เปรียบเทียบอัตราทดเกียร์ เกียร์นิ้ว ระยะต่อรอบขา และความเร็วตามรอบขา ป้อนจำนวนฟันจานหน้าและเฟืองหลังเพื่อสร้างตาราง km/h หรือ mph",
+      },
+      tr: {
+        name: "Bisiklet Vites Hesaplayıcı",
+        description:
+          "Kadansınıza göre vites oranlarını, vites inçini, ilerlemeyi ve hızı karşılaştırın. Tablo oluşturmak için ön ve arka diş sayılarını girin.",
+      },
+      vi: {
+        name: "Máy tính tỷ số truyền xe đạp",
+        description:
+          "So sánh tỷ số truyền, gear inches, quãng đường mỗi vòng đạp và tốc độ theo nhịp đạp. Nhập số răng đĩa trước và líp sau để tạo bảng km/h hoặc mph.",
+      },
+      "zh-CN": {
+        name: "自行车齿比计算器",
+        description:
+          "比较自行车齿比、齿轮英寸、每踏一圈行进距离和踏频对应速度。输入前后齿数，生成 km/h 或 mph 齿比表。",
+      },
+      "zh-TW": {
+        name: "自行車齒比計算機",
+        description:
+          "比較自行車齒比、齒輪英寸、每踩一圈前進距離和踏頻對應速度。輸入前後齒數，產生 km/h 或 mph 齒比表。",
+      },
+    },
+  },
+  {
     slug: "bilingual-subtitle-merger",
     category: "video",
     secondaryCategories: ["text"],
