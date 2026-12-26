@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "document",
+    name: "Pembuat Kartu Belajar Siap Cetak",
+    slug: "printable-flashcard-maker",
+  },
+  {
     category: "time",
     name: "Kalender Bulanan Siap Cetak",
     slug: "printable-monthly-calendar",

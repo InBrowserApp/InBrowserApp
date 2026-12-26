@@ -1,0 +1,22 @@
+{
+  "list": "Spørsmål og svar",
+  "hint": "Ett kort per linje. Skill sidene med | eller lim inn to regnearkkolonner uten overskrift.",
+  "sample": "7 × 8 | 56\nJapans hovedstad | Tokyo\nH₂O | Vann\nDager i en uke | 7",
+  "example": "Bruk eksempel",
+  "clear": "Tøm",
+  "paper": "Papirstørrelse",
+  "preview": "Forhåndsvisning av arket",
+  "sampleLabel": "Eksempelark",
+  "front": "Forsider",
+  "back": "Baksider",
+  "previous": "Forrige ark",
+  "next": "Neste ark",
+  "sheet": "Ark {index} av {total}",
+  "cards": "Kort",
+  "print": "Skriv ut eller lagre PDF",
+  "instructions": "Skriv ut tosidig i 100 % og vend langs langsiden. Klipp langs de stiplede linjene på forsiden.",
+  "mirror": "Kolonnene bytter plass på baksiden slik at hvert svar havner bak riktig spørsmål.",
+  "limit": "Bruk opptil 200 kort og 50 000 tegn om gangen.",
+  "invalid": "Kontroller linje {line}. Skriv inn begge sider av ett kort eller lim inn nøyaktig to kolonner.",
+  "long": "Kort ned linje {line} til høyst 100 tegn per side."
+}

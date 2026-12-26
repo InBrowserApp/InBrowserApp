@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "document",
+    name: "인쇄용 플래시카드 만들기",
+    slug: "printable-flashcard-maker",
+  },
+  {
     category: "time",
     name: "인쇄용 월간 달력",
     slug: "printable-monthly-calendar",

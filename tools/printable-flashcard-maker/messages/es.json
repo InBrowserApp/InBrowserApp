@@ -1,0 +1,22 @@
+{
+  "list": "Preguntas y respuestas",
+  "hint": "Una ficha por línea. Separa las dos caras con | o pega dos columnas de una hoja de cálculo sin encabezado.",
+  "sample": "7 × 8 | 56\nCapital de Japón | Tokio\nH₂O | Agua\nDías de una semana | 7",
+  "example": "Usar ejemplo",
+  "clear": "Borrar",
+  "paper": "Tamaño del papel",
+  "preview": "Vista previa de la hoja",
+  "sampleLabel": "Hoja de ejemplo",
+  "front": "Anversos",
+  "back": "Reversos",
+  "previous": "Hoja anterior",
+  "next": "Hoja siguiente",
+  "sheet": "Hoja {index} de {total}",
+  "cards": "Fichas",
+  "print": "Imprimir o guardar PDF",
+  "instructions": "Imprime a doble cara al 100 % y voltea por el borde largo. Recorta por las líneas discontinuas del anverso.",
+  "mirror": "Las columnas se intercambian en el reverso para que cada respuesta coincida con su pregunta.",
+  "limit": "Usa hasta 200 fichas y 50.000 caracteres a la vez.",
+  "invalid": "Revisa la línea {line}. Introduce las dos caras de una ficha o pega exactamente dos columnas.",
+  "long": "Acorta la línea {line} a 100 caracteres o menos por cara."
+}

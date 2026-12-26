@@ -1,0 +1,22 @@
+{
+  "list": "Perguntas e respostas",
+  "hint": "Um cartão por linha. Separe os dois lados com | ou cole duas colunas de uma planilha sem cabeçalho.",
+  "sample": "7 × 8 | 56\nCapital do Japão | Tóquio\nH₂O | Água\nDias em uma semana | 7",
+  "example": "Usar exemplo",
+  "clear": "Limpar",
+  "paper": "Tamanho do papel",
+  "preview": "Prévia da folha",
+  "sampleLabel": "Folha de exemplo",
+  "front": "Frentes",
+  "back": "Versos",
+  "previous": "Folha anterior",
+  "next": "Próxima folha",
+  "sheet": "Folha {index} de {total}",
+  "cards": "Cartões",
+  "print": "Imprimir ou salvar PDF",
+  "instructions": "Imprima frente e verso em 100% e vire pela borda longa. Recorte pelas linhas tracejadas na frente.",
+  "mirror": "As colunas trocam de posição no verso para que cada resposta fique atrás da sua pergunta.",
+  "limit": "Use até 200 cartões e 50.000 caracteres por vez.",
+  "invalid": "Confira a linha {line}. Insira os dois lados de um cartão ou cole exatamente duas colunas.",
+  "long": "Reduza a linha {line} para no máximo 100 caracteres por lado."
+}

@@ -1,0 +1,22 @@
+{
+  "list": "Questions et réponses",
+  "hint": "Une carte par ligne. Séparez les deux faces par | ou collez deux colonnes de tableur sans en-tête.",
+  "sample": "7 × 8 | 56\nCapitale du Japon | Tokyo\nH₂O | Eau\nJours dans une semaine | 7",
+  "example": "Utiliser l’exemple",
+  "clear": "Effacer",
+  "paper": "Format du papier",
+  "preview": "Aperçu de la feuille",
+  "sampleLabel": "Feuille d’exemple",
+  "front": "Rectos",
+  "back": "Versos",
+  "previous": "Feuille précédente",
+  "next": "Feuille suivante",
+  "sheet": "Feuille {index} sur {total}",
+  "cards": "Cartes",
+  "print": "Imprimer ou enregistrer en PDF",
+  "instructions": "Imprimez en recto verso à 100 % en retournant sur le bord long. Découpez selon les pointillés au recto.",
+  "mirror": "Les colonnes sont inversées au verso pour placer chaque réponse derrière sa question.",
+  "limit": "Utilisez jusqu’à 200 cartes et 50 000 caractères à la fois.",
+  "invalid": "Vérifiez la ligne {line}. Saisissez les deux faces d’une carte ou collez exactement deux colonnes.",
+  "long": "Limitez la ligne {line} à 100 caractères par face."
+}

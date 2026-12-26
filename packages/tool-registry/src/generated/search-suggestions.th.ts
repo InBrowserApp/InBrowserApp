@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "document",
+    name: "เครื่องมือสร้างแฟลชการ์ดสำหรับพิมพ์",
+    slug: "printable-flashcard-maker",
+  },
+  {
     category: "time",
     name: "ปฏิทินรายเดือนสำหรับพิมพ์",
     slug: "printable-monthly-calendar",

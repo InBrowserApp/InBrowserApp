@@ -1,0 +1,22 @@
+{
+  "list": "Frågor och svar",
+  "hint": "Ett kort per rad. Skilj sidorna åt med | eller klistra in två kalkylbladskolumner utan rubrik.",
+  "sample": "7 × 8 | 56\nJapans huvudstad | Tokyo\nH₂O | Vatten\nDagar på en vecka | 7",
+  "example": "Använd exempel",
+  "clear": "Rensa",
+  "paper": "Pappersstorlek",
+  "preview": "Förhandsgranskning av arket",
+  "sampleLabel": "Exempelark",
+  "front": "Framsidor",
+  "back": "Baksidor",
+  "previous": "Föregående ark",
+  "next": "Nästa ark",
+  "sheet": "Ark {index} av {total}",
+  "cards": "Kort",
+  "print": "Skriv ut eller spara PDF",
+  "instructions": "Skriv ut dubbelsidigt i 100 % och vänd längs långsidan. Klipp längs de streckade linjerna på framsidan.",
+  "mirror": "Kolumnerna byter plats på baksidan så att varje svar hamnar bakom rätt fråga.",
+  "limit": "Använd högst 200 kort och 50 000 tecken åt gången.",
+  "invalid": "Kontrollera rad {line}. Ange båda sidorna av ett kort eller klistra in exakt två kolumner.",
+  "long": "Korta rad {line} till högst 100 tecken per sida."
+}

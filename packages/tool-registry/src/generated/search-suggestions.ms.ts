@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "document",
+    name: "Penjana Kad Imbas Boleh Cetak",
+    slug: "printable-flashcard-maker",
+  },
+  {
     category: "time",
     name: "Kalendar Bulanan Boleh Cetak",
     slug: "printable-monthly-calendar",

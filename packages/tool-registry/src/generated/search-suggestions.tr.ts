@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "document",
+    name: "Yazdırılabilir Çalışma Kartı Oluşturucu",
+    slug: "printable-flashcard-maker",
+  },
+  {
     category: "time",
     name: "Yazdırılabilir Aylık Takvim",
     slug: "printable-monthly-calendar",

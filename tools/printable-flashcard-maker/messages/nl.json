@@ -1,0 +1,22 @@
+{
+  "list": "Vragen en antwoorden",
+  "hint": "Eén kaart per regel. Scheid de twee zijden met | of plak twee spreadsheetkolommen zonder koptekst.",
+  "sample": "7 × 8 | 56\nHoofdstad van Japan | Tokio\nH₂O | Water\nDagen in een week | 7",
+  "example": "Voorbeeld gebruiken",
+  "clear": "Wissen",
+  "paper": "Papierformaat",
+  "preview": "Voorbeeld van het vel",
+  "sampleLabel": "Voorbeeldvel",
+  "front": "Voorkanten",
+  "back": "Achterkanten",
+  "previous": "Vorig vel",
+  "next": "Volgend vel",
+  "sheet": "Vel {index} van {total}",
+  "cards": "Kaarten",
+  "print": "Afdrukken of PDF opslaan",
+  "instructions": "Druk dubbelzijdig af op 100% en draai om langs de lange zijde. Knip langs de stippellijnen op de voorkant.",
+  "mirror": "Op de achterkant wisselen de kolommen van plaats, zodat elk antwoord bij de vraag past.",
+  "limit": "Gebruik maximaal 200 kaarten en 50.000 tekens per keer.",
+  "invalid": "Controleer regel {line}. Vul beide zijden van één kaart in of plak precies twee kolommen.",
+  "long": "Kort regel {line} in tot maximaal 100 tekens per zijde."
+}

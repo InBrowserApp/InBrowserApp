@@ -1,0 +1,22 @@
+{
+  "list": "Soalan dan jawapan",
+  "hint": "Satu kad setiap baris. Pisahkan kedua-dua muka dengan | atau tampal dua lajur hamparan tanpa pengepala.",
+  "sample": "7 × 8 | 56\nIbu negara Jepun | Tokyo\nH₂O | Air\nHari dalam seminggu | 7",
+  "example": "Guna contoh",
+  "clear": "Kosongkan",
+  "paper": "Saiz kertas",
+  "preview": "Pratonton helaian",
+  "sampleLabel": "Helaian contoh",
+  "front": "Depan",
+  "back": "Belakang",
+  "previous": "Helaian sebelumnya",
+  "next": "Helaian seterusnya",
+  "sheet": "Helaian {index} daripada {total}",
+  "cards": "Kad",
+  "print": "Cetak atau simpan PDF",
+  "instructions": "Cetak dua muka pada 100% dan terbalikkan pada tepi panjang. Potong mengikut garis putus-putus di depan.",
+  "mirror": "Lajur di belakang bertukar tempat supaya setiap jawapan sepadan dengan soalannya.",
+  "limit": "Gunakan sehingga 200 kad dan 50,000 aksara pada satu masa.",
+  "invalid": "Semak baris {line}. Masukkan kedua-dua muka satu kad atau tampal tepat dua lajur.",
+  "long": "Pendekkan setiap muka pada baris {line} kepada 100 aksara atau kurang."
+}

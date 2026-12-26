@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "document",
+    name: "Afdrukbare flashcards maken",
+    slug: "printable-flashcard-maker",
+  },
+  {
     category: "time",
     name: "Maandkalender om af te drukken",
     slug: "printable-monthly-calendar",

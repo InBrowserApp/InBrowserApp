@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "document",
+    name: "可打印闪卡制作工具",
+    slug: "printable-flashcard-maker",
+  },
+  {
     category: "time",
     name: "可打印月历",
     slug: "printable-monthly-calendar",

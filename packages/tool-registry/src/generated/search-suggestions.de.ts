@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "document",
+    name: "Karteikarten zum Ausdrucken erstellen",
+    slug: "printable-flashcard-maker",
+  },
+  {
     category: "time",
     name: "Monatskalender zum Ausdrucken",
     slug: "printable-monthly-calendar",

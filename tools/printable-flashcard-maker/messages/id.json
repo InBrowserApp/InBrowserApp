@@ -1,0 +1,22 @@
+{
+  "list": "Pertanyaan dan jawaban",
+  "hint": "Satu kartu per baris. Pisahkan kedua sisi dengan | atau tempel dua kolom spreadsheet tanpa header.",
+  "sample": "7 × 8 | 56\nIbu kota Jepang | Tokyo\nH₂O | Air\nHari dalam seminggu | 7",
+  "example": "Gunakan contoh",
+  "clear": "Hapus",
+  "paper": "Ukuran kertas",
+  "preview": "Pratinjau lembar",
+  "sampleLabel": "Lembar contoh",
+  "front": "Depan",
+  "back": "Belakang",
+  "previous": "Lembar sebelumnya",
+  "next": "Lembar berikutnya",
+  "sheet": "Lembar {index} dari {total}",
+  "cards": "Kartu",
+  "print": "Cetak atau simpan PDF",
+  "instructions": "Cetak dua sisi pada 100% dan balik pada sisi panjang. Potong mengikuti garis putus-putus di depan.",
+  "mirror": "Kolom di sisi belakang bertukar posisi agar setiap jawaban cocok dengan pertanyaannya.",
+  "limit": "Gunakan hingga 200 kartu dan 50.000 karakter sekaligus.",
+  "invalid": "Periksa baris {line}. Masukkan kedua sisi satu kartu atau tempel tepat dua kolom.",
+  "long": "Persingkat setiap sisi pada baris {line} menjadi maksimal 100 karakter."
+}

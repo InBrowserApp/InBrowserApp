@@ -1,0 +1,85 @@
+.study-page {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(4, minmax(0, 1fr));
+  box-sizing: border-box;
+  background: white;
+  color: black;
+  aspect-ratio: 210/297;
+  padding: 10.7142857% 7.142857%;
+}
+[data-paper="letter"] .study-page {
+  aspect-ratio: 215.9/279.4;
+  padding: 6.3455% 8.314%;
+}
+.study-preview {
+  display: grid;
+  grid-template-columns: minmax(0, 23rem);
+  justify-content: center;
+}
+.study-cell {
+  display: grid;
+  place-items: center;
+  container-type: inline-size;
+  text-align: center;
+  overflow-wrap: anywhere;
+  font:
+    normal 1rem/1.3 Arial,
+    sans-serif;
+}
+.study-cell bdi {
+  display: block;
+  width: 88%;
+}
+.study-page[data-face="front"] .study-cell {
+  outline: 1px dashed #888;
+}
+.study-preview [data-face="back"] .study-cell {
+  outline: 1px dotted #ccc;
+}
+.study-print {
+  display: none;
+}
+@media print {
+  @page study-a4 {
+    size: A4 portrait;
+    margin: 0;
+  }
+  @page study-letter {
+    size: letter portrait;
+    margin: 0;
+  }
+  body:has(> .study-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .study-print) > :not(.study-print) {
+    display: none !important;
+  }
+  .study-print {
+    display: block;
+    page: study-a4;
+  }
+  .study-print[data-paper="letter"] {
+    page: study-letter;
+  }
+  .study-print .study-page {
+    width: 180mm;
+    height: 252mm;
+    margin-inline: auto;
+    padding: 0;
+    position: relative;
+    top: 22.5mm;
+    break-inside: avoid;
+  }
+  .study-print[data-paper="letter"] .study-page {
+    top: 13.7mm;
+  }
+  .study-page + .study-page {
+    break-before: page;
+  }
+  .study-page[data-face="front"] .study-cell {
+    outline: 0.2mm dashed #888;
+  }
+}

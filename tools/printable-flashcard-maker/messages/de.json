@@ -1,0 +1,22 @@
+{
+  "list": "Fragen und Antworten",
+  "hint": "Eine Karte pro Zeile. Trenne die beiden Seiten mit | oder füge zwei Tabellenspalten ohne Überschrift ein.",
+  "sample": "7 × 8 | 56\nHauptstadt von Japan | Tokio\nH₂O | Wasser\nTage einer Woche | 7",
+  "example": "Beispiel verwenden",
+  "clear": "Leeren",
+  "paper": "Papierformat",
+  "preview": "Blattvorschau",
+  "sampleLabel": "Beispielblatt",
+  "front": "Vorderseiten",
+  "back": "Rückseiten",
+  "previous": "Vorheriges Blatt",
+  "next": "Nächstes Blatt",
+  "sheet": "Blatt {index} von {total}",
+  "cards": "Karten",
+  "print": "Drucken oder PDF speichern",
+  "instructions": "Drucke beidseitig mit 100 % und wende an der langen Kante. Schneide entlang der gestrichelten Linien auf der Vorderseite.",
+  "mirror": "Auf der Rückseite werden die Spalten vertauscht, damit jede Antwort zu ihrer Frage passt.",
+  "limit": "Verwende höchstens 200 Karten und 50.000 Zeichen gleichzeitig.",
+  "invalid": "Prüfe Zeile {line}. Gib beide Seiten einer Karte ein oder füge genau zwei Spalten ein.",
+  "long": "Kürze Zeile {line} auf höchstens 100 Zeichen pro Seite."
+}

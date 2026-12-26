@@ -115616,6 +115616,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "printable-flashcard-maker",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "printer",
+    tags: [
+      "printable flashcards",
+      "double-sided flashcard maker",
+      "flashcards PDF",
+      "duplex printing",
+      "study cards",
+      "vocabulary cards",
+      "spreadsheet to flashcards",
+      "revision cards",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء بطاقات تعليمية قابلة للطباعة",
+        description:
+          "حوّل ملاحظاتك أو عمودين من جدول بيانات إلى بطاقات تعليمية على الوجهين. عاين الوجهين المتطابقين، ثم اطبع ثماني بطاقات في كل ورقة أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Karteikarten zum Ausdrucken erstellen",
+        description:
+          "Erstelle beidseitige Karteikarten aus Notizen oder zwei Tabellenspalten. Prüfe Vorder- und Rückseiten und drucke acht Karten pro Blatt oder speichere ein PDF.",
+      },
+      en: {
+        name: "Printable Flashcard Maker",
+        description:
+          "Turn notes or two spreadsheet columns into double-sided flashcards. Preview matching fronts and backs, then print eight cards per sheet or save a PDF.",
+      },
+      es: {
+        name: "Creador de fichas de estudio para imprimir",
+        description:
+          "Convierte apuntes o dos columnas de una hoja de cálculo en fichas a doble cara. Comprueba ambos lados e imprime ocho fichas por hoja o guarda un PDF.",
+      },
+      fr: {
+        name: "Créateur de cartes mémo à imprimer",
+        description:
+          "Transformez des notes ou deux colonnes de tableur en cartes recto verso. Vérifiez les deux faces, puis imprimez huit cartes par feuille ou enregistrez un PDF.",
+      },
+      he: {
+        name: "יצירת כרטיסיות לימוד להדפסה",
+        description:
+          "הפכו סיכומים או שתי עמודות מגיליון אלקטרוני לכרטיסיות דו־צדדיות. בדקו את ההתאמה בתצוגה המקדימה והדפיסו שמונה כרטיסיות בגיליון או שמרו כ־PDF.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य फ़्लैशकार्ड मेकर",
+        description:
+          "नोट्स या स्प्रेडशीट के दो कॉलम से दो तरफ़ा फ़्लैशकार्ड बनाएँ। दोनों तरफ़ का मिलान देखें और प्रति शीट आठ कार्ड प्रिंट करें या PDF सहेजें।",
+      },
+      id: {
+        name: "Pembuat Kartu Belajar Siap Cetak",
+        description:
+          "Ubah catatan atau dua kolom spreadsheet menjadi kartu belajar dua sisi. Pratinjau pasangan depan dan belakang, lalu cetak delapan kartu per lembar atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Creatore di flashcard stampabili",
+        description:
+          "Trasforma appunti o due colonne di un foglio di calcolo in flashcard fronte-retro. Controlla entrambi i lati e stampa otto carte per foglio o salva un PDF.",
+      },
+      ja: {
+        name: "印刷用フラッシュカード作成ツール",
+        description:
+          "ノートや表計算の2列から両面フラッシュカードを作成。対応する表裏を確認し、1枚に8枚印刷するかPDFで保存できます。",
+      },
+      ko: {
+        name: "인쇄용 플래시카드 만들기",
+        description:
+          "노트나 스프레드시트의 두 열로 양면 플래시카드를 만드세요. 앞뒤가 맞는지 미리 보고 한 장에 카드 8개를 인쇄하거나 PDF로 저장합니다.",
+      },
+      ms: {
+        name: "Penjana Kad Imbas Boleh Cetak",
+        description:
+          "Tukar nota atau dua lajur hamparan kepada kad imbas dua muka. Pratonton padanan depan dan belakang, kemudian cetak lapan kad setiap helaian atau simpan PDF.",
+      },
+      nl: {
+        name: "Afdrukbare flashcards maken",
+        description:
+          "Maak dubbelzijdige flashcards van notities of twee spreadsheetkolommen. Controleer beide zijden en druk acht kaarten per vel af of sla een PDF op.",
+      },
+      no: {
+        name: "Lag puggekort til utskrift",
+        description:
+          "Lag tosidige puggekort fra notater eller to kolonner i et regneark. Kontroller begge sidene og skriv ut åtte kort per ark eller lagre en PDF.",
+      },
+      pl: {
+        name: "Generator fiszek do druku",
+        description:
+          "Zamień notatki lub dwie kolumny arkusza na dwustronne fiszki. Sprawdź przody i pasujące do nich tyły, a następnie wydrukuj osiem fiszek na arkuszu lub zapisz PDF.",
+      },
+      pt: {
+        name: "Criador de flashcards para imprimir",
+        description:
+          "Transforme anotações ou duas colunas de uma planilha em cartões frente e verso. Confira os dois lados e imprima oito cartões por folha ou salve um PDF.",
+      },
+      ru: {
+        name: "Создание карточек для печати",
+        description:
+          "Создавайте двусторонние карточки из заметок или двух столбцов таблицы. Проверьте соответствие сторон и напечатайте по восемь карточек на листе или сохраните PDF.",
+      },
+      sv: {
+        name: "Skapa utskrivbara flashkort",
+        description:
+          "Gör dubbelsidiga flashkort av anteckningar eller två kolumner i ett kalkylblad. Kontrollera båda sidorna och skriv ut åtta kort per ark eller spara en PDF.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแฟลชการ์ดสำหรับพิมพ์",
+        description:
+          "เปลี่ยนโน้ตหรือข้อมูลสองคอลัมน์ในสเปรดชีตเป็นแฟลชการ์ดสองหน้า ดูตัวอย่างด้านหน้าและหลังที่ตรงกัน แล้วพิมพ์แปดใบต่อแผ่นหรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Yazdırılabilir Çalışma Kartı Oluşturucu",
+        description:
+          "Notlarınızı veya bir elektronik tablonun iki sütununu çift taraflı çalışma kartlarına dönüştürün. Eşleşen ön ve arka yüzleri önizleyin, ardından sayfa başına sekiz kart yazdırın veya PDF kaydedin.",
+      },
+      vi: {
+        name: "Công cụ tạo thẻ ghi nhớ để in",
+        description:
+          "Biến ghi chú hoặc hai cột bảng tính thành thẻ ghi nhớ hai mặt. Xem trước mặt trước và sau tương ứng, rồi in tám thẻ mỗi tờ hoặc lưu PDF.",
+      },
+      "zh-CN": {
+        name: "可打印闪卡制作工具",
+        description:
+          "将笔记或电子表格中的两列数据制作成双面闪卡。预览对应的正反面，每张纸打印八张卡片或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印單字卡製作工具",
+        description:
+          "將筆記或試算表中的兩欄資料製成雙面單字卡。預覽對應的正反面，每張紙列印八張卡片或儲存為 PDF。",
+      },
+    },
+  },
+  {
     slug: "printable-monthly-calendar",
     category: "time",
     secondaryCategories: ["pdf"],
