@@ -1,0 +1,23 @@
+{
+  "first": "Birinci sütun",
+  "second": "İkinci sütun",
+  "hint": "Her satıra bir öğe yapıştırın. Boş satırlar yerini korur.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "swap": "Sütunları değiştir",
+  "separator": "Ayraç",
+  "space": "Boşluk",
+  "tab": "Sekme",
+  "none": "Yok",
+  "custom": "Özel",
+  "delimiter": "Özel ayraç",
+  "result": "Birleştirilmiş metin",
+  "empty": "Birleştirilmiş satırları görmek için iki sütuna da metin girin.",
+  "different": "Sütunların uzunlukları farklı. Eksik değerler boş bırakılır.",
+  "limit": "Her sütunda en fazla 100.000 satır ve 1 milyon karakter, ayraçta en fazla 32 karakter kullanın.",
+  "preview": "Önizleme kısaltıldı. Metnin tamamını kopyalayın veya indirin.",
+  "copy": "Metni kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "download": "TXT indir"
+}

@@ -782,6 +782,7 @@
     "@tool/merge-excel-files": "workspace:*",
     "@tool/merge-json-files": "workspace:*",
     "@tool/merge-text-files": "workspace:*",
+    "@tool/merge-text-line-by-line": "workspace:*",
     "@tool/mermaid-previewer": "workspace:*",
     "@tool/mermaid-to-image-converter": "workspace:*",
     "@tool/mermaid-to-pdf-converter": "workspace:*",

@@ -1,0 +1,23 @@
+{
+  "first": "Prima colonna",
+  "second": "Seconda colonna",
+  "hint": "Incolla un elemento per riga. Le righe vuote mantengono la posizione.",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "swap": "Scambia colonne",
+  "separator": "Separatore",
+  "space": "Spazio",
+  "tab": "Tabulazione",
+  "none": "Nessuno",
+  "custom": "Personalizzato",
+  "delimiter": "Separatore personalizzato",
+  "result": "Testo combinato",
+  "empty": "Inserisci testo in entrambe le colonne per vedere le righe combinate.",
+  "different": "Le colonne hanno lunghezze diverse. I valori mancanti restano vuoti.",
+  "limit": "Usa fino a 100.000 righe e 1 milione di caratteri per colonna e fino a 32 caratteri per il separatore.",
+  "preview": "Anteprima ridotta. Copia o scarica il testo completo.",
+  "copy": "Copia testo",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "download": "Scarica TXT"
+}

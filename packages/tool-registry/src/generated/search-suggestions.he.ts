@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "merge-text-files",
   },
   {
+    category: "text",
+    name: "מיזוג טקסט שורה אחר שורה",
+    slug: "merge-text-line-by-line",
+  },
+  {
     category: "diagram",
     name: "תצוגה מקדימה של Mermaid",
     slug: "mermaid-previewer",

@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "merge-text-files",
   },
   {
+    category: "text",
+    name: "텍스트 줄별 병합",
+    slug: "merge-text-line-by-line",
+  },
+  {
     category: "diagram",
     name: "Mermaid 미리보기",
     slug: "mermaid-previewer",

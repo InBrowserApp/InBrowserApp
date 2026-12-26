@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "merge-text-files",
   },
   {
+    category: "text",
+    name: "逐行合併文字",
+    slug: "merge-text-line-by-line",
+  },
+  {
     category: "diagram",
     name: "Mermaid 預覽器",
     slug: "mermaid-previewer",

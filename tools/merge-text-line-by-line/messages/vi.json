@@ -1,0 +1,23 @@
+{
+  "first": "Cột thứ nhất",
+  "second": "Cột thứ hai",
+  "hint": "Dán mỗi mục trên một dòng. Dòng trống được giữ nguyên vị trí.",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "swap": "Đổi chỗ hai cột",
+  "separator": "Dấu phân cách",
+  "space": "Dấu cách",
+  "tab": "Tab",
+  "none": "Không có",
+  "custom": "Tùy chỉnh",
+  "delimiter": "Dấu phân cách tùy chỉnh",
+  "result": "Văn bản đã ghép",
+  "empty": "Nhập văn bản vào cả hai cột để xem kết quả.",
+  "different": "Hai cột có độ dài khác nhau. Giá trị thiếu sẽ được để trống.",
+  "limit": "Mỗi cột tối đa 100.000 dòng và 1 triệu ký tự; dấu phân cách tối đa 32 ký tự.",
+  "preview": "Bản xem trước đã được rút gọn. Sao chép hoặc tải xuống để lấy toàn bộ văn bản.",
+  "copy": "Sao chép văn bản",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "download": "Tải TXT"
+}

@@ -1,0 +1,23 @@
+{
+  "first": "Första kolumnen",
+  "second": "Andra kolumnen",
+  "hint": "Klistra in ett objekt per rad. Tomma rader behåller sin plats.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "swap": "Byt plats på kolumnerna",
+  "separator": "Avgränsare",
+  "space": "Blanksteg",
+  "tab": "Tabb",
+  "none": "Ingen",
+  "custom": "Anpassad",
+  "delimiter": "Anpassad avgränsare",
+  "result": "Kombinerad text",
+  "empty": "Ange text i båda kolumnerna för att se de kombinerade raderna.",
+  "different": "Kolumnerna har olika längd. Saknade värden lämnas tomma.",
+  "limit": "Använd högst 100 000 rader och 1 miljon tecken per kolumn och högst 32 tecken för avgränsaren.",
+  "preview": "Förhandsvisningen är förkortad. Kopiera eller ladda ner hela texten.",
+  "copy": "Kopiera text",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "download": "Ladda ner TXT"
+}

@@ -988,6 +988,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "merge-excel-files": () => import("@tool/merge-excel-files/page"),
   "merge-json-files": () => import("@tool/merge-json-files/page"),
   "merge-text-files": () => import("@tool/merge-text-files/page"),
+  "merge-text-line-by-line": () => import("@tool/merge-text-line-by-line/page"),
   "mermaid-previewer": () => import("@tool/mermaid-previewer/page"),
   "mermaid-to-image-converter": () =>
     import("@tool/mermaid-to-image-converter/page"),

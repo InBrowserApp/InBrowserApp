@@ -1,0 +1,23 @@
+{
+  "first": "Kolom pertama",
+  "second": "Kolom kedua",
+  "hint": "Tempel satu item per baris. Posisi baris kosong tetap dipertahankan.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "swap": "Tukar kolom",
+  "separator": "Pemisah",
+  "space": "Spasi",
+  "tab": "Tab",
+  "none": "Tanpa pemisah",
+  "custom": "Khusus",
+  "delimiter": "Pemisah khusus",
+  "result": "Teks gabungan",
+  "empty": "Masukkan teks di kedua kolom untuk melihat hasil gabungan.",
+  "different": "Panjang kolom berbeda. Nilai yang tidak ada akan dikosongkan.",
+  "limit": "Maksimal 100.000 baris dan 1 juta karakter per kolom, serta 32 karakter untuk pemisah.",
+  "preview": "Pratinjau dipersingkat. Salin atau unduh untuk mendapatkan seluruh teks.",
+  "copy": "Salin teks",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "download": "Unduh TXT"
+}

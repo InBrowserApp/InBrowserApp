@@ -1,0 +1,23 @@
+{
+  "first": "Pierwsza kolumna",
+  "second": "Druga kolumna",
+  "hint": "Wklej jeden element w każdym wierszu. Puste wiersze zachowują swoje miejsce.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "swap": "Zamień kolumny",
+  "separator": "Separator",
+  "space": "Spacja",
+  "tab": "Tabulator",
+  "none": "Brak",
+  "custom": "Własny",
+  "delimiter": "Własny separator",
+  "result": "Połączony tekst",
+  "empty": "Wpisz tekst w obu kolumnach, aby zobaczyć połączone wiersze.",
+  "different": "Kolumny mają różną długość. Brakujące wartości pozostają puste.",
+  "limit": "Maksymalnie 100 000 wierszy i 1 milion znaków na kolumnę oraz 32 znaki separatora.",
+  "preview": "Podgląd skrócono. Skopiuj lub pobierz cały tekst.",
+  "copy": "Kopiuj tekst",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "download": "Pobierz TXT"
+}

@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "merge-text-files",
   },
   {
+    category: "text",
+    name: "Combinare testo riga per riga",
+    slug: "merge-text-line-by-line",
+  },
+  {
     category: "diagram",
     name: "Anteprima Mermaid",
     slug: "mermaid-previewer",

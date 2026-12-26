@@ -1,0 +1,23 @@
+{
+  "first": "Lajur pertama",
+  "second": "Lajur kedua",
+  "hint": "Tampal satu item setiap baris. Kedudukan baris kosong dikekalkan.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "swap": "Tukar lajur",
+  "separator": "Pemisah",
+  "space": "Ruang",
+  "tab": "Tab",
+  "none": "Tiada",
+  "custom": "Tersuai",
+  "delimiter": "Pemisah tersuai",
+  "result": "Teks gabungan",
+  "empty": "Masukkan teks dalam kedua-dua lajur untuk melihat hasil gabungan.",
+  "different": "Panjang lajur berbeza. Nilai yang tiada dibiarkan kosong.",
+  "limit": "Maksimum 100,000 baris dan 1 juta aksara setiap lajur, serta 32 aksara untuk pemisah.",
+  "preview": "Pratonton dipendekkan. Salin atau muat turun untuk mendapatkan semua teks.",
+  "copy": "Salin teks",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Muat turun TXT"
+}

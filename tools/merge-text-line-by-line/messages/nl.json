@@ -1,0 +1,23 @@
+{
+  "first": "Eerste kolom",
+  "second": "Tweede kolom",
+  "hint": "Plak één item per regel. Lege regels blijven op hun plaats.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "swap": "Kolommen omwisselen",
+  "separator": "Scheidingsteken",
+  "space": "Spatie",
+  "tab": "Tab",
+  "none": "Geen",
+  "custom": "Aangepast",
+  "delimiter": "Aangepast scheidingsteken",
+  "result": "Gecombineerde tekst",
+  "empty": "Voer tekst in beide kolommen in om de gecombineerde regels te zien.",
+  "different": "De kolommen zijn niet even lang. Ontbrekende waarden blijven leeg.",
+  "limit": "Gebruik maximaal 100.000 regels en 1 miljoen tekens per kolom en maximaal 32 tekens voor het scheidingsteken.",
+  "preview": "Voorbeeld ingekort. Kopieer of download de volledige tekst.",
+  "copy": "Tekst kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "download": "TXT downloaden"
+}

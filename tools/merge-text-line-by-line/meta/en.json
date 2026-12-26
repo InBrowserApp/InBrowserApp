@@ -1,0 +1,4 @@
+{
+  "name": "Merge Text Line by Line",
+  "description": "Combine two lists by matching line numbers. Keep blank rows aligned, choose a space, tab or custom separator and copy or download the merged text."
+}

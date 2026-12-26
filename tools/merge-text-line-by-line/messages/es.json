@@ -1,0 +1,23 @@
+{
+  "first": "Primera columna",
+  "second": "Segunda columna",
+  "hint": "Pega un elemento por línea. Las líneas vacías conservan su posición.",
+  "example": "Probar un ejemplo",
+  "clear": "Borrar",
+  "swap": "Intercambiar columnas",
+  "separator": "Separador",
+  "space": "Espacio",
+  "tab": "Tabulador",
+  "none": "Ninguno",
+  "custom": "Personalizado",
+  "delimiter": "Separador personalizado",
+  "result": "Texto combinado",
+  "empty": "Introduce texto en ambas columnas para ver las líneas combinadas.",
+  "different": "Las columnas tienen distinta longitud. Los valores que faltan quedan vacíos.",
+  "limit": "Usa hasta 100.000 líneas y 1 millón de caracteres por columna, y hasta 32 caracteres para el separador.",
+  "preview": "Vista previa acortada. Copia o descarga el texto completo.",
+  "copy": "Copiar texto",
+  "copied": "Copiado",
+  "failed": "Error al copiar",
+  "download": "Descargar TXT"
+}

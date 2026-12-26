@@ -3878,6 +3878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "merge-text-files",
   },
   {
+    category: "text",
+    name: "Gabung Teks Baris demi Baris",
+    slug: "merge-text-line-by-line",
+  },
+  {
     category: "diagram",
     name: "Pratonton Mermaid",
     slug: "mermaid-previewer",
