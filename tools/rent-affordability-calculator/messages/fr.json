@@ -23,7 +23,7 @@
   "invalid": "Saisissez un montant positif ou nul jusqu’à 1 000 milliards, avec deux décimales maximum et sans séparateur de milliers.",
   "rateError": "Saisissez un pourcentage supérieur à 0 et jusqu’à 100 avec deux décimales maximum.",
   "needNet": "Saisissez le revenu net pour inclure les autres engagements.",
-  "empty": "Saisissez le revenu brut et le pourcentage logement pour estimer le loyer.",
+  "empty": "Saisissez le revenu brut, le revenu net ou les deux.",
   "fix": "Vérifiez les champs surlignés.",
   "clear": "Effacer",
   "example": "Charger un exemple",

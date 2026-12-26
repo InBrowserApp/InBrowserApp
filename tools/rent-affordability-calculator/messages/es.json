@@ -23,7 +23,7 @@
   "invalid": "Usa un importe no negativo hasta 1 billón con máximo dos decimales y sin separadores de miles.",
   "rateError": "Introduce un porcentaje mayor que 0 y hasta 100 con máximo dos decimales.",
   "needNet": "Introduce ingresos netos para incluir otros compromisos.",
-  "empty": "Introduce ingresos brutos y porcentaje de vivienda para estimar el alquiler.",
+  "empty": "Introduce los ingresos brutos, los netos o ambos.",
   "fix": "Revisa los campos resaltados.",
   "clear": "Borrar",
   "example": "Cargar ejemplo",

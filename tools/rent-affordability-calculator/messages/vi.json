@@ -23,7 +23,7 @@
   "invalid": "Nhập số không âm đến 1 nghìn tỷ, tối đa hai chữ số thập phân, không có dấu phân cách hàng nghìn.",
   "rateError": "Nhập tỷ lệ lớn hơn 0 và không quá 100, tối đa hai chữ số thập phân.",
   "needNet": "Nhập thu nhập thực nhận để tính các khoản khác.",
-  "empty": "Nhập thu nhập trước thuế và tỷ lệ nhà ở để ước tính tiền thuê.",
+  "empty": "Nhập thu nhập trước thuế, thu nhập thực nhận hoặc cả hai.",
   "fix": "Kiểm tra các trường được đánh dấu.",
   "clear": "Xóa",
   "example": "Tải ví dụ",

@@ -23,7 +23,7 @@
   "invalid": "Gunakan amaun bukan negatif sehingga 1 trilion dengan dua tempat perpuluhan dan tanpa pemisah ribu.",
   "rateError": "Masukkan peratusan melebihi 0 hingga 100 dengan sehingga dua tempat perpuluhan.",
   "needNet": "Masukkan pendapatan bersih untuk memasukkan komitmen lain.",
-  "empty": "Masukkan pendapatan kasar dan peratus perumahan untuk menganggarkan sewa.",
+  "empty": "Masukkan pendapatan kasar, pendapatan bersih atau kedua-duanya.",
   "fix": "Semak medan yang diserlahkan.",
   "clear": "Kosongkan",
   "example": "Muat contoh",

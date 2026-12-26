@@ -44,7 +44,8 @@ export default function RentAffordabilityCalculator({
           id={id + key}
           ref={key === "gross" ? first : undefined}
           inputMode="decimal"
-          required={key === "gross" || key === "share"}
+          required={key === "share" && !!input.gross.trim()}
+          disabled={key === "share" && !input.gross.trim()}
           autoComplete="off"
           dir="ltr"
           className="h-11 tabular-nums md:text-base"
@@ -97,6 +98,7 @@ export default function RentAffordabilityCalculator({
             </Label>
             <select
               id={id + "period"}
+              disabled={!input.gross.trim() && !!input.net.trim()}
               value={input.period}
               className="h-11 min-w-0 rounded-md border border-input bg-background px-2 text-sm"
               onChange={(e) =>

@@ -23,7 +23,7 @@
   "invalid": "Voer een niet-negatief bedrag tot 1 biljoen in met maximaal twee decimalen en zonder duizendtalscheiding.",
   "rateError": "Voer een percentage boven 0 tot en met 100 in met maximaal twee decimalen.",
   "needNet": "Voer netto-inkomen in om overige verplichtingen mee te nemen.",
-  "empty": "Voer bruto-inkomen en woonpercentage in.",
+  "empty": "Vul bruto-inkomen, netto-inkomen of beide in.",
   "fix": "Controleer de gemarkeerde velden.",
   "clear": "Wissen",
   "example": "Voorbeeld laden",

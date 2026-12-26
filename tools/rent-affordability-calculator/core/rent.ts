@@ -58,22 +58,27 @@ export function calculate(input: typeof blank, lang: string) {
     }
     return n.abs() // Normalize signed zero after rejecting negative amounts.
   }
-  const gross = read("gross"),
-    share = read("share")
+  const gross = read("gross")
+  const share = gross && read("share")
+  if (gross && !share) errors.share = "rateError"
   const extras = read("extras") ?? new Decimal(0)
   const net = read("net"),
     other = read("other"),
     listing = read("listing")
   if (!input.net.trim() && other?.gt(0)) errors.net = "needNet"
-  if (!gross || !share || Object.keys(errors).length)
-    return { errors, result: null }
+  if (Object.keys(errors).length) return { errors, result: null }
   // Round down only once so the displayed limit never exceeds the chosen share.
-  const grossCap = gross
-    .times(share)
-    .div(input.period === "annual" ? 1200 : 100)
-    .toDecimalPlaces(2, Decimal.ROUND_DOWN)
+  const grossCap =
+    gross &&
+    share &&
+    gross
+      .times(share)
+      .div(input.period === "annual" ? 1200 : 100)
+      .toDecimalPlaces(2, Decimal.ROUND_DOWN)
   const netCap = net?.minus(other ?? 0)
-  const budget = netCap ? Decimal.min(grossCap, netCap) : grossCap
+  const budget =
+    netCap && grossCap ? Decimal.min(grossCap, netCap) : (grossCap ?? netCap)
+  if (!budget) return { errors, result: null }
   const room = budget.minus(extras)
   const fmt = new Intl.NumberFormat(lang, {
     minimumFractionDigits: 2,
@@ -84,11 +89,9 @@ export function calculate(input: typeof blank, lang: string) {
   function add(key: Row, n: Decimal) {
     rows.push({ key, value: money(n) })
   }
-  add("grossCap", grossCap)
-  if (netCap) {
-    add("netCap", netCap)
-    add("budget", budget)
-  }
+  if (grossCap) add("grossCap", grossCap)
+  if (netCap) add("netCap", netCap)
+  if (grossCap && netCap) add("budget", budget)
   add("extras", extras)
   if (room.lt(0)) add("gap", room.neg())
   if (listing) {

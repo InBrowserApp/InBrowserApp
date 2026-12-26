@@ -23,7 +23,7 @@
   "invalid": "Binlik ayırıcı olmadan en fazla iki ondalık basamaklı, 1 trilyona kadar negatif olmayan tutar girin.",
   "rateError": "En fazla iki ondalık basamakla 0’dan büyük ve en fazla 100 yüzde girin.",
   "needNet": "Diğer yükümlülükleri eklemek için net gelir girin.",
-  "empty": "Kirayı tahmin etmek için brüt gelir ve konut yüzdesi girin.",
+  "empty": "Brüt geliri, net geliri veya ikisini de girin.",
   "fix": "Vurgulanan alanları kontrol edin.",
   "clear": "Temizle",
   "example": "Örneği yükle",

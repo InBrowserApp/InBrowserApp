@@ -23,7 +23,7 @@
   "invalid": "Skriv inn et ikke-negativt beløp opptil 1 billion med høyst to desimaler og uten tusenskilletegn.",
   "rateError": "Skriv inn en prosent over 0 og opptil 100 med høyst to desimaler.",
   "needNet": "Skriv inn utbetalt inntekt for å ta med andre forpliktelser.",
-  "empty": "Skriv inn bruttoinntekt og boligandel.",
+  "empty": "Oppgi bruttoinntekt, nettoinntekt eller begge deler.",
   "fix": "Kontroller de markerte feltene.",
   "clear": "Tøm",
   "example": "Last inn eksempel",

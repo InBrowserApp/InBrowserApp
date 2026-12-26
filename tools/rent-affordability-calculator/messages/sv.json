@@ -23,7 +23,7 @@
   "invalid": "Ange ett icke-negativt belopp upp till 1 biljon med högst två decimaler och utan tusentalsavgränsare.",
   "rateError": "Ange en procent över 0 och högst 100 med högst två decimaler.",
   "needNet": "Ange inkomst efter skatt för att ta med övriga åtaganden.",
-  "empty": "Ange bruttoinkomst och boendeandel.",
+  "empty": "Ange bruttoinkomst, nettoinkomst eller båda.",
   "fix": "Kontrollera de markerade fälten.",
   "clear": "Rensa",
   "example": "Ladda exempel",

@@ -121,3 +121,16 @@ test("rejects ambiguous pasted groups and formats negative zero consistently", (
   }).result
   expect(r?.rows.map((row) => row.value)).toEqual(Array(6).fill("0.00"))
 })
+
+test("allows a take-home budget without imposing the default gross share", () => {
+  const { result } = solve({ ...example, gross: "", share: "" })
+  expect(result?.limit).toBe("1,200.00")
+  expect(result?.rows.map((r) => r.key)).toEqual([
+    "netCap",
+    "extras",
+    "total",
+    "over",
+  ])
+  expect(solve({ gross: "-0" }).result?.rows[0]?.value).toBe("0.00")
+  expect(solve({ share: "" }).errors.share).toBe("rateError")
+})

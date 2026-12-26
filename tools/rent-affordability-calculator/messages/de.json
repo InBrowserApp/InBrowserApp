@@ -23,7 +23,7 @@
   "invalid": "Gib einen nichtnegativen Betrag bis 1 Billion mit höchstens zwei Nachkommastellen ohne Tausendertrennzeichen ein.",
   "rateError": "Gib einen Prozentsatz über 0 bis einschließlich 100 mit höchstens zwei Nachkommastellen ein.",
   "needNet": "Gib das Nettoeinkommen ein, um andere Verpflichtungen einzubeziehen.",
-  "empty": "Gib Bruttoeinkommen und Wohnkostenanteil ein.",
+  "empty": "Gib das Bruttoeinkommen, das Nettoeinkommen oder beides ein.",
   "fix": "Prüfe die markierten Felder.",
   "clear": "Löschen",
   "example": "Beispiel laden",

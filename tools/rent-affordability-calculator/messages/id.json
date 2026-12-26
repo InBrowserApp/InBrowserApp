@@ -23,7 +23,7 @@
   "invalid": "Gunakan jumlah nonnegatif hingga 1 triliun dengan maksimal dua desimal dan tanpa pemisah ribuan.",
   "rateError": "Masukkan persentase di atas 0 hingga 100 dengan maksimal dua desimal.",
   "needNet": "Masukkan pendapatan bersih untuk menyertakan kewajiban lain.",
-  "empty": "Masukkan pendapatan bruto dan persentase hunian untuk memperkirakan sewa.",
+  "empty": "Masukkan pendapatan bruto, pendapatan bersih, atau keduanya.",
   "fix": "Periksa kolom yang disorot.",
   "clear": "Hapus",
   "example": "Muat contoh",
