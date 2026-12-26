@@ -4363,6 +4363,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "port-number-lookup",
   },
   {
+    category: "image",
+    name: "Tontrennung für Bilder",
+    slug: "posterize-image",
+  },
+  {
     category: "document",
     name: "PPT/DPS-zu-PDF-Konverter",
     slug: "ppt-to-pdf-converter",

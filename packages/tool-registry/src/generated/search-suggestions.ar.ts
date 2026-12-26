@@ -4363,6 +4363,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "port-number-lookup",
   },
   {
+    category: "image",
+    name: "تقليل ألوان الصورة بتأثير الملصق",
+    slug: "posterize-image",
+  },
+  {
     category: "document",
     name: "محول PPT / DPS إلى PDF",
     slug: "ppt-to-pdf-converter",

@@ -16,6 +16,7 @@ type Messages = Omit<typeof english, "sharpened"> & { processed: string }
 type Filter = {
   initial: number
   neutral?: number
+  min?: number
   max: number
   step: number
   suffix: string
@@ -247,7 +248,7 @@ function Editor({
             type="range"
             dir="ltr"
             aria-valuetext={valueLabel}
-            min="0"
+            min={filter.min ?? 0}
             max={filter.max}
             step={filter.step}
             className="h-10 w-full min-w-0 cursor-pointer accent-primary"

@@ -4363,6 +4363,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "port-number-lookup",
   },
   {
+    category: "image",
+    name: "影像色調分離",
+    slug: "posterize-image",
+  },
+  {
     category: "document",
     name: "PPT / DPS 轉 PDF 轉換器",
     slug: "ppt-to-pdf-converter",

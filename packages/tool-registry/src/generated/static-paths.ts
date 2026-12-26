@@ -80226,6 +80226,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "posterize-image",
+    language: "ar",
+  },
+  {
+    slug: "posterize-image",
+    language: "de",
+  },
+  {
+    slug: "posterize-image",
+    language: "en",
+  },
+  {
+    slug: "posterize-image",
+    language: "es",
+  },
+  {
+    slug: "posterize-image",
+    language: "fr",
+  },
+  {
+    slug: "posterize-image",
+    language: "he",
+  },
+  {
+    slug: "posterize-image",
+    language: "hi",
+  },
+  {
+    slug: "posterize-image",
+    language: "id",
+  },
+  {
+    slug: "posterize-image",
+    language: "it",
+  },
+  {
+    slug: "posterize-image",
+    language: "ja",
+  },
+  {
+    slug: "posterize-image",
+    language: "ko",
+  },
+  {
+    slug: "posterize-image",
+    language: "ms",
+  },
+  {
+    slug: "posterize-image",
+    language: "nl",
+  },
+  {
+    slug: "posterize-image",
+    language: "no",
+  },
+  {
+    slug: "posterize-image",
+    language: "pl",
+  },
+  {
+    slug: "posterize-image",
+    language: "pt",
+  },
+  {
+    slug: "posterize-image",
+    language: "ru",
+  },
+  {
+    slug: "posterize-image",
+    language: "sv",
+  },
+  {
+    slug: "posterize-image",
+    language: "th",
+  },
+  {
+    slug: "posterize-image",
+    language: "tr",
+  },
+  {
+    slug: "posterize-image",
+    language: "vi",
+  },
+  {
+    slug: "posterize-image",
+    language: "zh-CN",
+  },
+  {
+    slug: "posterize-image",
+    language: "zh-TW",
+  },
+  {
     slug: "ppt-to-pdf-converter",
     language: "ar",
   },

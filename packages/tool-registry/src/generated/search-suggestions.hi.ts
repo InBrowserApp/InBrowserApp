@@ -4363,6 +4363,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "port-number-lookup",
   },
   {
+    category: "image",
+    name: "फ़ोटो में पोस्टर इफ़ेक्ट लगाएँ",
+    slug: "posterize-image",
+  },
+  {
     category: "document",
     name: "PPT और DPS से PDF कन्वर्टर",
     slug: "ppt-to-pdf-converter",

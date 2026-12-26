@@ -4363,6 +4363,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "port-number-lookup",
   },
   {
+    category: "image",
+    name: "ทำภาพให้เป็นสีแบบโปสเตอร์",
+    slug: "posterize-image",
+  },
+  {
     category: "document",
     name: "โปรแกรมแปลง PPT และ DPS เป็น PDF",
     slug: "ppt-to-pdf-converter",

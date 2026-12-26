@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Elegir imagen",
+  "changeFile": "Cambiar imagen",
+  "dropHint": "o arrastra aquí una imagen estática",
+  "privacy": "Tu imagen permanece en este navegador.",
+  "example": "Probar un ejemplo",
+  "sampleName": "Apollo 11",
+  "loading": "Leyendo imagen…",
+  "failed": "Elige un PNG, JPEG o WebP estático de hasta 12 megapíxeles y 8192 píxeles por lado. Los archivos pueden tener hasta 64 MiB.",
+  "amount": "Niveles por canal",
+  "original": "Original",
+  "actual": "Tamaño real",
+  "fit": "Ajustar a la vista",
+  "reset": "Restablecer",
+  "processing": "Posterizando la imagen…",
+  "download": "Descargar PNG",
+  "saving": "Preparando PNG…",
+  "saveError": "No se pudo crear la imagen. Prueba con un archivo más pequeño.",
+  "hint": "Menos niveles crean zonas de color más amplias. Más niveles conservan los matices de las sombras.",
+  "processed": "Posterizada"
+}
