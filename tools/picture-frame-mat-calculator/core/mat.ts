@@ -66,18 +66,24 @@ export function calculate(values: Measurements, unit: Unit, lang: string) {
     errors[key] = optional ? "negative" : "positive"
     return undefined
   }
-  const [boardW, boardH, printW, printH, overlap, extra] = fields.map(read)
-  if (!boardW || !boardH || !printW || !printH || !overlap || !extra)
-    return { display, errors, problem: undefined, result: undefined }
-  const invalid = (problem: "fit" | "covered" | "offset" | "border") => ({
+  const boardW = read("boardW")
+  const boardH = read("boardH")
+  const printW = read("printW")
+  const printH = read("printH")
+  const overlap = read("overlap")
+  const extra = read("extra")
+  const invalid = (problem?: "fit" | "covered" | "offset" | "border") => ({
     display,
     errors,
     problem,
     result: undefined,
   })
+  if (!boardW || !boardH || !printW || !printH || !overlap || !extra)
+    return invalid()
   if (printW.gt(boardW) || printH.gt(boardH)) return invalid("fit")
-  const width = printW.minus(overlap.mul(2)),
-    height = printH.minus(overlap.mul(2))
+  const doubleOverlap = overlap.mul(2)
+  const width = printW.minus(doubleOverlap)
+  const height = printH.minus(doubleOverlap)
   if (width.lte(0) || height.lte(0)) return invalid("covered")
   const sides = boardW.minus(width).div(2)
   const top = boardH.minus(height).minus(extra).div(2)

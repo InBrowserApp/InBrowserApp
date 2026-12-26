@@ -92,7 +92,7 @@ export default function MatCalculator({
                   aria-describedby={
                     error
                       ? id + k + "err"
-                      : k === "boardW" || k === "extra"
+                      : k === "boardW" || k === "boardH" || k === "extra"
                         ? id + "hint"
                         : undefined
                   }
