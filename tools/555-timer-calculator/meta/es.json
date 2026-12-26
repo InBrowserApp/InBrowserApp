@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora del temporizador 555",
+  "description": "Calcula la frecuencia, el ciclo de trabajo y los tiempos en alto y bajo de un oscilador 555, o el ancho de pulso de un 555 monoestable. Visualiza la forma de onda de salida."
+}

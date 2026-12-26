@@ -1,0 +1,18 @@
+{
+  "astable": "Astabilny",
+  "monostable": "Monostabilny",
+  "resistor": "Rezystor",
+  "capacitor": "Kondensator",
+  "unit": "Jednostka: {field}",
+  "frequency": "Częstotliwość",
+  "duty": "Współczynnik wypełnienia",
+  "period": "Okres",
+  "high": "Czas stanu wysokiego",
+  "low": "Czas stanu niskiego",
+  "pulse": "Szerokość impulsu",
+  "wave": "Przebieg wyjściowy",
+  "reset": "Przywróć przykład",
+  "empty": "Wpisz wartości elementów, aby zobaczyć czasy sygnału.",
+  "positive": "Wpisz liczbę dodatnią bez separatorów tysięcy.",
+  "range": "Wartość jest poza zakresem obliczeń."
+}

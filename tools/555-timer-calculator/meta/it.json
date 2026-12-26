@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore timer 555",
+  "description": "Calcola frequenza, duty cycle e tempi alto e basso di un oscillatore 555 oppure la durata dell’impulso di un 555 monostabile. Visualizza la forma d’onda in uscita."
+}

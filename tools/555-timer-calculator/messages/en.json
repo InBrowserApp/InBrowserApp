@@ -1,0 +1,18 @@
+{
+  "astable": "Astable",
+  "monostable": "Monostable",
+  "resistor": "Resistor",
+  "capacitor": "Capacitor",
+  "unit": "Unit for {field}",
+  "frequency": "Frequency",
+  "duty": "Duty cycle",
+  "period": "Period",
+  "high": "High time",
+  "low": "Low time",
+  "pulse": "Pulse width",
+  "wave": "Output waveform",
+  "reset": "Reset example",
+  "empty": "Enter the component values to see the output timing.",
+  "positive": "Enter a positive number without thousands separators.",
+  "range": "This value is outside the calculation range."
+}

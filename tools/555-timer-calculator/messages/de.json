@@ -1,0 +1,18 @@
+{
+  "astable": "Astabil",
+  "monostable": "Monostabil",
+  "resistor": "Widerstand",
+  "capacitor": "Kondensator",
+  "unit": "Einheit für {field}",
+  "frequency": "Frequenz",
+  "duty": "Tastgrad",
+  "period": "Periodendauer",
+  "high": "High-Zeit",
+  "low": "Low-Zeit",
+  "pulse": "Impulsdauer",
+  "wave": "Ausgangssignal",
+  "reset": "Beispiel zurücksetzen",
+  "empty": "Gib die Bauteilwerte ein, um die Zeiten zu berechnen.",
+  "positive": "Gib eine positive Zahl ohne Tausendertrennzeichen ein.",
+  "range": "Der Wert liegt außerhalb des Rechenbereichs."
+}

@@ -48,6 +48,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณไทเมอร์ 555",
+    slug: "555-timer-calculator",
+  },
+  {
     category: "developer",
     name: "ตัวแปลง 7z เป็น ZIP",
     slug: "7z-to-zip-converter",

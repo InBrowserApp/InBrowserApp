@@ -48,6 +48,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "science",
+    name: "Kalkulator Pemasa 555",
+    slug: "555-timer-calculator",
+  },
+  {
     category: "developer",
     name: "Penukar 7z kepada ZIP",
     slug: "7z-to-zip-converter",
