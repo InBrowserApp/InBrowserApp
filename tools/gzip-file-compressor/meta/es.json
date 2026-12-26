@@ -1,0 +1,4 @@
+{
+  "name": "Compresor de archivos Gzip",
+  "description": "Comprime un archivo a .gz en el navegador. Compara los tamaños y descarga el archivo gzip sin subir tus datos."
+}

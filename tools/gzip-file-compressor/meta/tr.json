@@ -1,0 +1,4 @@
+{
+  "name": "Gzip Dosya Sıkıştırıcı",
+  "description": "Bir dosyayı tarayıcınızda .gz olarak sıkıştırın. Orijinal ve sıkıştırılmış boyutları karşılaştırın, ardından verilerinizi yüklemeden gzip dosyasını indirin."
+}

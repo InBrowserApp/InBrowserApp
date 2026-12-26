@@ -497,6 +497,7 @@
     "@tool/guitar-pro-viewer": "workspace:*",
     "@tool/guitar-scale-finder": "workspace:*",
     "@tool/guitar-tab-editor": "workspace:*",
+    "@tool/gzip-file-compressor": "workspace:*",
     "@tool/habit-tracker": "workspace:*",
     "@tool/half-life-calculator": "workspace:*",
     "@tool/har-analyzer": "workspace:*",

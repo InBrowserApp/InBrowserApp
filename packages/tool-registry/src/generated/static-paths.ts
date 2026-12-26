@@ -45082,6 +45082,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gzip-file-compressor",
+    language: "ar",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "de",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "en",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "es",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "fr",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "he",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "hi",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "id",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "it",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "ja",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "ko",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "ms",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "nl",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "no",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "pl",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "pt",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "ru",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "sv",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "th",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "tr",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "vi",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "zh-CN",
+  },
+  {
+    slug: "gzip-file-compressor",
+    language: "zh-TW",
+  },
+  {
     slug: "habit-tracker",
     language: "ar",
   },

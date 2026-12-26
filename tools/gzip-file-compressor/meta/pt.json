@@ -1,0 +1,4 @@
+{
+  "name": "Compactador de arquivos Gzip",
+  "description": "Compacte um arquivo em .gz no navegador. Compare os tamanhos e baixe o arquivo gzip sem enviar seus dados."
+}

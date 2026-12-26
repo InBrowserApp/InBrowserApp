@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Chọn tệp",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Hoặc thả tệp vào đây để nén",
+  "formats": "Mọi loại tệp · Mỗi lần một tệp",
+  "privacy": "Quá trình nén diễn ra trong trình duyệt. Tệp của bạn vẫn nằm trên thiết bị này.",
+  "original": "Kích thước gốc",
+  "compressed": "Kích thước gzip",
+  "smaller": "Kích thước giảm",
+  "larger": "Kích thước tăng",
+  "same": "Kích thước không đổi",
+  "compressing": "Đang nén…",
+  "cancel": "Hủy",
+  "reset": "Xóa",
+  "download": "Tải .gz xuống",
+  "multiple": "Chỉ chọn một tệp. Để gộp nhiều tệp, hãy dùng Trình tạo ZIP.",
+  "failed": "Không thể nén tệp này. Hãy chọn lại hoặc thử tệp nhỏ hơn.",
+  "unsupported": "Trình duyệt này không hỗ trợ nén gzip. Hãy thử trình duyệt mới hơn."
+}

@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Bestand kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "Of zet hier een bestand neer om het te comprimeren",
+  "formats": "Alle bestandstypen · Eén bestand tegelijk",
+  "privacy": "De compressie gebeurt in je browser. Je bestand blijft op dit apparaat.",
+  "original": "Oorspronkelijke grootte",
+  "compressed": "Gzip-grootte",
+  "smaller": "Grootte afgenomen",
+  "larger": "Grootte toegenomen",
+  "same": "Grootte ongewijzigd",
+  "compressing": "Comprimeren…",
+  "cancel": "Annuleren",
+  "reset": "Wissen",
+  "download": ".gz downloaden",
+  "multiple": "Kies één bestand. Gebruik de ZIP-maker om meerdere bestanden samen te voegen.",
+  "failed": "Het bestand kon niet worden gecomprimeerd. Selecteer het opnieuw of probeer een kleiner bestand.",
+  "unsupported": "Deze browser ondersteunt geen gzip-compressie. Probeer een nieuwere browser."
+}

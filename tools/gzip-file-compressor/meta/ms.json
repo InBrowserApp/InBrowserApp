@@ -1,0 +1,4 @@
+{
+  "name": "Pemampat Fail Gzip",
+  "description": "Mampatkan fail kepada .gz dalam pelayar anda. Bandingkan saiz asal dan saiz termampat, kemudian muat turun fail gzip tanpa memuat naik data."
+}

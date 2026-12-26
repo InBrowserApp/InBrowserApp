@@ -2453,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "guitar-tab-editor",
   },
   {
+    category: "developer",
+    name: "Compressore di file Gzip",
+    slug: "gzip-file-compressor",
+  },
+  {
     category: "time",
     name: "Monitoraggio delle abitudini",
     slug: "habit-tracker",

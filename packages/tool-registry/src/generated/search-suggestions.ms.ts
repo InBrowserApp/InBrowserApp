@@ -2453,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "guitar-tab-editor",
   },
   {
+    category: "developer",
+    name: "Pemampat Fail Gzip",
+    slug: "gzip-file-compressor",
+  },
+  {
     category: "time",
     name: "Penjejak Tabiat",
     slug: "habit-tracker",

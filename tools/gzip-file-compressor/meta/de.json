@@ -1,0 +1,4 @@
+{
+  "name": "Gzip-Dateikomprimierung",
+  "description": "Komprimiere eine Datei im Browser zu .gz. Vergleiche die Dateigrößen und lade die Gzip-Datei herunter, ohne Daten hochzuladen."
+}

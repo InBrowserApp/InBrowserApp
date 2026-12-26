@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Pilih file",
+  "changeFile": "Ganti file",
+  "dropHint": "Atau letakkan file di sini untuk mengompresnya",
+  "formats": "Semua jenis file · Satu file dalam satu waktu",
+  "privacy": "Kompresi berlangsung di browser. File tetap berada di perangkat ini.",
+  "original": "Ukuran asli",
+  "compressed": "Ukuran gzip",
+  "smaller": "Pengurangan ukuran",
+  "larger": "Pertambahan ukuran",
+  "same": "Ukuran tidak berubah",
+  "compressing": "Mengompres…",
+  "cancel": "Batal",
+  "reset": "Hapus",
+  "download": "Unduh .gz",
+  "multiple": "Pilih satu file saja. Untuk menggabungkan beberapa file, gunakan Pembuat ZIP.",
+  "failed": "File tidak dapat dikompres. Pilih lagi atau coba file yang lebih kecil.",
+  "unsupported": "Browser ini tidak mendukung kompresi gzip. Coba browser yang lebih baru."
+}

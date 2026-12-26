@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Escolher arquivo",
+  "changeFile": "Trocar arquivo",
+  "dropHint": "Ou solte um arquivo aqui para compactar",
+  "formats": "Qualquer tipo de arquivo · Um arquivo por vez",
+  "privacy": "A compactação acontece no navegador. Seu arquivo permanece neste dispositivo.",
+  "original": "Tamanho original",
+  "compressed": "Tamanho gzip",
+  "smaller": "Redução de tamanho",
+  "larger": "Aumento de tamanho",
+  "same": "Tamanho inalterado",
+  "compressing": "Compactando…",
+  "cancel": "Cancelar",
+  "reset": "Limpar",
+  "download": "Baixar .gz",
+  "multiple": "Escolha apenas um arquivo. Para juntar vários arquivos, use o criador de ZIP.",
+  "failed": "Não foi possível compactar este arquivo. Selecione-o novamente ou tente um arquivo menor.",
+  "unsupported": "Este navegador não oferece suporte à compactação gzip. Tente um navegador mais recente."
+}
