@@ -153,7 +153,7 @@ export default function ListCombinationGenerator({
               {(result?.count ?? 0n).toLocaleString(lang)}
             </bdi>
           </h2>
-          <div className="grid w-full min-w-0 grid-cols-2 gap-2 sm:flex sm:w-auto">
+          <div className="grid w-full min-w-0 gap-2 min-[380px]:grid-cols-2 sm:flex sm:w-auto">
             <ToolCopyButton
               key={revision + ":" + separator}
               size="default"
