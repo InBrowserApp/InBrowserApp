@@ -36,15 +36,17 @@ export default function ChiSquareTestCalculator({
   })
   const show = (n: number) =>
     n > 0 && n < 1e-6 ? small.format(n) : format.format(n)
+  function probability(p: number) {
+    if (p < 1e-12) return "< " + show(1e-12)
+    // Keep the side of common significance thresholds visible.
+    if ([0.1, 0.05, 0.01, 0.001].includes(Number(p.toPrecision(6))))
+      return p.toLocaleString(lang, { maximumSignificantDigits: 17 })
+    return show(p)
+  }
   const stats = result.error
     ? []
     : [
-        [
-          m.probability,
-          result.probability < 1e-12
-            ? "< " + show(1e-12)
-            : show(result.probability),
-        ],
+        [m.probability, probability(result.probability)],
         [m.statistic, show(result.statistic)],
         [m.df, show(result.df)],
         [m.effect, show(result.effect)],
@@ -157,10 +159,16 @@ export default function ChiSquareTestCalculator({
         {expected && (
           <div className="grid min-w-0 gap-2">
             <h3 className="text-sm font-medium">{m.expected}</h3>
-            <div className="max-h-64 overflow-auto rounded-lg border">
+            <div
+              role="region"
+              aria-label={m.expected}
+              dir="ltr"
+              // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Keyboard scrolling for large tables.
+              tabIndex={0}
+              className="max-h-64 overflow-auto rounded-lg border focus-visible:ring-2 focus-visible:ring-ring"
+            >
               <table
                 aria-label={m.expected}
-                dir="ltr"
                 className="w-full text-center text-sm tabular-nums"
               >
                 <tbody className="divide-y">

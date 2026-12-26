@@ -113,3 +113,29 @@ test("reads an early paste and isolates tiny upper-tail probabilities in RTL", a
   await screen.findByText(m.copied)
   expect(writeText).toHaveBeenCalledWith(expect.stringContaining("\u2066< "))
 })
+
+test("does not round across a conventional significance threshold", () => {
+  render(<Calculator messages={m} lang="en" />)
+  const field = screen.getByLabelText(m.input)
+  for (const [a, b, threshold, side] of [
+    [22956, 22660, 0.05, -1],
+    [7539, 7317, 0.01, 1],
+  ] as const) {
+    fireEvent.change(field, {
+      target: { value: a + " " + b + "\n" + b + " " + a },
+    })
+    const displayed = Number(screen.getAllByRole("definition")[0]!.textContent)
+    expect(Math.sign(displayed - threshold)).toBe(side)
+  }
+})
+
+test("does not split grouped counts into extra columns", () => {
+  for (const space of ["\u00a0", "\u202f"]) {
+    const text = "1_200 1_800\n2_400 3_600".replaceAll("_", space)
+    expect(analyze(text)).toEqual({ error: "invalid", row: 1 })
+  }
+  expect(analyze("1200 1800\n2400 3600")).toMatchObject({
+    total: 9000,
+    probability: 1,
+  })
+})

@@ -11,9 +11,10 @@ export function analyze(text: string) {
   const table: number[][] = []
   for (const [i, line] of lines.entries()) {
     // Preserve empty cells at either edge of spreadsheet rows.
+    // Nonbreaking spaces may group thousands inside a single count.
     const cells = line.includes("\t")
       ? line.split("\t").map((v) => v.trim())
-      : line.trim().split(/\s+/)
+      : line.trim().split(/[ \u3000]+/)
     if (cells.length > 50) return { error: "limit" } as const
     const row = cells.map((v) => {
       const digits = v.replace(/[０-９٠-٩۰-۹०-९๐-๙]/g, (c) => {
