@@ -1204,6 +1204,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Penjana Corak Latar CSS",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "Penjana Jejari Sempadan CSS",
     slug: "css-border-radius-generator",
   },

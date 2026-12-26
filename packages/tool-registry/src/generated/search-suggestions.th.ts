@@ -1204,6 +1204,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "เครื่องมือสร้างลวดลายพื้นหลัง CSS",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "เครื่องสร้าง CSS มุมโค้ง",
     slug: "css-border-radius-generator",
   },

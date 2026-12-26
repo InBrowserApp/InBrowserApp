@@ -1204,6 +1204,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "מחולל דפוסי רקע ב־CSS",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "מחולל פינות מעוגלות ב־CSS",
     slug: "css-border-radius-generator",
   },

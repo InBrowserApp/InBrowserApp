@@ -1204,6 +1204,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Trình tạo họa tiết nền CSS",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "Công cụ tạo góc bo CSS",
     slug: "css-border-radius-generator",
   },

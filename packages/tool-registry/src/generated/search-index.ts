@@ -31294,6 +31294,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "css-background-pattern-generator",
+    category: "web",
+    icon: "grid-3x3",
+    tags: [
+      "CSS background pattern generator",
+      "repeating gradients",
+      "dot grid",
+      "diagonal stripes",
+      "checkerboard",
+      "graph paper",
+      "transparent background",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد أنماط خلفيات CSS",
+        description:
+          "أنشئ نقاطًا وشبكات وخطوطًا ورقع شطرنج متكررة باستخدام CSS فقط. اضبط التباعد والألوان، وعاين الخلفية الشفافة، ثم انسخ CSS.",
+      },
+      de: {
+        name: "CSS-Hintergrundmuster-Generator",
+        description:
+          "Erstelle wiederholte Punkte, Raster, Streifen und Schachbrettmuster mit reinem CSS. Passe Abstände und Farben an, prüfe einen transparenten Hintergrund und kopiere das CSS.",
+      },
+      en: {
+        name: "CSS Background Pattern Generator",
+        description:
+          "Create repeating dots, grids, stripes and checkerboards with pure CSS. Adjust spacing and colors, preview a transparent background and copy the CSS.",
+      },
+      es: {
+        name: "Generador de patrones de fondo CSS",
+        description:
+          "Crea puntos, cuadrículas, rayas y tableros de ajedrez repetidos con CSS puro. Ajusta espacios y colores, previsualiza un fondo transparente y copia el CSS.",
+      },
+      fr: {
+        name: "Générateur de motifs de fond CSS",
+        description:
+          "Créez des points, grilles, rayures et damiers répétitifs en CSS pur. Réglez les espacements et les couleurs, prévisualisez un fond transparent et copiez le CSS.",
+      },
+      he: {
+        name: "מחולל דפוסי רקע ב־CSS",
+        description:
+          "יצירת נקודות, רשתות, פסים ולוחות שחמט חוזרים ב־CSS בלבד. אפשר לכוון מרווחים וצבעים, להציג רקע שקוף ולהעתיק את ה־CSS.",
+      },
+      hi: {
+        name: "CSS बैकग्राउंड पैटर्न जनरेटर",
+        description:
+          "सिर्फ CSS से दोहराए जाने वाले डॉट, ग्रिड, धारियाँ और चेकबोर्ड बनाएँ। दूरी और रंग बदलें, पारदर्शी बैकग्राउंड का प्रीव्यू देखें और CSS कॉपी करें।",
+      },
+      id: {
+        name: "Generator Pola Latar CSS",
+        description:
+          "Buat titik, kisi, garis, dan papan catur berulang dengan CSS murni. Atur jarak dan warna, pratinjau latar transparan, lalu salin CSS.",
+      },
+      it: {
+        name: "Generatore di motivi di sfondo CSS",
+        description:
+          "Crea punti, griglie, righe e scacchi ripetuti con puro CSS. Regola spaziatura e colori, visualizza uno sfondo trasparente e copia il CSS.",
+      },
+      ja: {
+        name: "CSS 背景パターン生成ツール",
+        description:
+          "純粋な CSS で繰り返す水玉、格子、ストライプ、市松模様を作成。間隔や色を調整し、透明な背景をプレビューして CSS をコピーできます。",
+      },
+      ko: {
+        name: "CSS 배경 패턴 생성기",
+        description:
+          "순수 CSS로 반복되는 점, 격자, 줄무늬와 체크무늬를 만드세요. 간격과 색상을 조절하고 투명 배경을 미리 본 뒤 CSS를 복사하세요.",
+      },
+      ms: {
+        name: "Penjana Corak Latar CSS",
+        description:
+          "Cipta titik, grid, jalur dan papan dam berulang dengan CSS tulen. Laraskan jarak dan warna, pratonton latar telus dan salin CSS.",
+      },
+      nl: {
+        name: "CSS-achtergrondpatroongenerator",
+        description:
+          "Maak herhalende stippen, rasters, strepen en damborden met pure CSS. Pas afstanden en kleuren aan, bekijk een transparante achtergrond en kopieer de CSS.",
+      },
+      no: {
+        name: "CSS-bakgrunnsmønstergenerator",
+        description:
+          "Lag gjentatte prikker, rutenett, striper og sjakkbrett med ren CSS. Juster avstand og farger, forhåndsvis en gjennomsiktig bakgrunn og kopier CSS-koden.",
+      },
+      pl: {
+        name: "Generator wzorów tła CSS",
+        description:
+          "Twórz powtarzające się kropki, siatki, paski i szachownice za pomocą samego CSS. Dostosuj odstępy i kolory, sprawdź przezroczyste tło i skopiuj CSS.",
+      },
+      pt: {
+        name: "Gerador de padrões de fundo CSS",
+        description:
+          "Crie pontos, grelhas, riscas e tabuleiros de xadrez repetidos em CSS puro. Ajuste o espaçamento e as cores, pré-visualize um fundo transparente e copie o CSS.",
+      },
+      ru: {
+        name: "Генератор фоновых узоров CSS",
+        description:
+          "Создавайте повторяющиеся точки, сетки, полосы и шахматные узоры средствами CSS. Настройте интервалы и цвета, просмотрите прозрачный фон и скопируйте CSS.",
+      },
+      sv: {
+        name: "Generator för CSS-bakgrundsmönster",
+        description:
+          "Skapa upprepade prickar, rutnät, ränder och schackrutor med ren CSS. Justera avstånd och färger, förhandsgranska en transparent bakgrund och kopiera CSS-koden.",
+      },
+      th: {
+        name: "เครื่องมือสร้างลวดลายพื้นหลัง CSS",
+        description:
+          "สร้างลายจุด ตาราง แถบ และกระดานหมากรุกแบบซ้ำด้วย CSS ล้วน ปรับระยะและสี ดูตัวอย่างพื้นหลังโปร่งใส แล้วคัดลอก CSS",
+      },
+      tr: {
+        name: "CSS Arka Plan Deseni Oluşturucu",
+        description:
+          "Yalnızca CSS ile tekrarlanan noktalar, ızgaralar, şeritler ve dama desenleri oluşturun. Aralıkları ve renkleri ayarlayın, şeffaf arka planı önizleyin ve CSS kodunu kopyalayın.",
+      },
+      vi: {
+        name: "Trình tạo họa tiết nền CSS",
+        description:
+          "Tạo các họa tiết chấm, lưới, sọc và bàn cờ lặp lại bằng CSS thuần. Điều chỉnh khoảng cách và màu sắc, xem trước nền trong suốt rồi sao chép CSS.",
+      },
+      "zh-CN": {
+        name: "CSS 背景图案生成器",
+        description:
+          "用纯 CSS 创建重复的圆点、网格、条纹和棋盘格。调整间距和颜色，预览透明背景并复制 CSS。",
+      },
+      "zh-TW": {
+        name: "CSS 背景圖案產生器",
+        description:
+          "使用純 CSS 建立重複的圓點、網格、條紋和棋盤格。調整間距與顏色，預覽透明背景並複製 CSS。",
+      },
+    },
+  },
+  {
     slug: "css-border-radius-generator",
     category: "web",
     icon: "radius",

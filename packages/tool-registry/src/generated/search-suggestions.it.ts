@@ -1204,6 +1204,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Generatore di motivi di sfondo CSS",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "Generatore CSS di bordi arrotondati",
     slug: "css-border-radius-generator",
   },

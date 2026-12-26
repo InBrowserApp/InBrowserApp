@@ -1204,6 +1204,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Generator Pola Latar CSS",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "Generator Border Radius CSS",
     slug: "css-border-radius-generator",
   },

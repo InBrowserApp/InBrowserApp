@@ -1204,6 +1204,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS बैकग्राउंड पैटर्न जनरेटर",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "CSS बॉर्डर रेडियस जनरेटर",
     slug: "css-border-radius-generator",
   },

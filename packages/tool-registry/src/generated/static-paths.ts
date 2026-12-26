@@ -22082,6 +22082,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "css-background-pattern-generator",
+    language: "ar",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "de",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "en",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "es",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "fr",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "he",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "hi",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "id",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "it",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "ja",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "ko",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "ms",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "nl",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "no",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "pl",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "pt",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "ru",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "sv",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "th",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "tr",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "vi",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "css-border-radius-generator",
     language: "ar",
   },

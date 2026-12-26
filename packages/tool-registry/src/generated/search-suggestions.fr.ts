@@ -1204,6 +1204,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Générateur de motifs de fond CSS",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "Générateur CSS de coins arrondis",
     slug: "css-border-radius-generator",
   },

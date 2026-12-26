@@ -1204,6 +1204,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS 背景パターン生成ツール",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "CSS角丸ジェネレーター",
     slug: "css-border-radius-generator",
   },
