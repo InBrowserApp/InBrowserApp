@@ -1,0 +1,4 @@
+{
+  "name": "KML naar CSV-converter",
+  "description": "Converteer KML- en KMZ-bestanden uit Google Earth naar CSV. Bekijk plaatsmarkeringen, paden, polygoonpunten en tracks en download de coördinaten lokaal voor Excel."
+}

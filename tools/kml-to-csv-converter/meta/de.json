@@ -1,0 +1,4 @@
+{
+  "name": "KML-zu-CSV-Konverter",
+  "description": "KML- und KMZ-Dateien aus Google Earth in CSV umwandeln. Ortsmarkierungen, Pfade, Polygon-Eckpunkte und Tracks prüfen und Koordinaten lokal für Excel herunterladen."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "KML’den CSV’ye Dönüştürücü",
+  "description": "Google Earth KML ve KMZ dosyalarını CSV’ye dönüştürün. Yer işaretlerini, yolları, çokgen köşelerini ve izleri önizleyin; ardından koordinatları Excel için yerel olarak indirin."
+}

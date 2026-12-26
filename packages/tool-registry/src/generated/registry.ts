@@ -84609,6 +84609,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "kml-to-csv-converter",
+    category: "geo",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: [
+      "KML to CSV",
+      "KMZ to CSV",
+      "Google Earth to Excel",
+      "latitude longitude",
+      "placemark coordinates",
+      "polygon vertices",
+      "track",
+    ],
+    locales: {
+      ar: {
+        name: "محول KML إلى CSV",
+        description:
+          "حوّل ملفات KML وKMZ من Google Earth إلى CSV. عاين العلامات الموضعية والمسارات ورؤوس المضلعات والمسارات المسجلة، ثم نزّل الإحداثيات لاستخدامها في Excel محليًا.",
+      },
+      de: {
+        name: "KML-zu-CSV-Konverter",
+        description:
+          "KML- und KMZ-Dateien aus Google Earth in CSV umwandeln. Ortsmarkierungen, Pfade, Polygon-Eckpunkte und Tracks prüfen und Koordinaten lokal für Excel herunterladen.",
+      },
+      en: {
+        name: "KML to CSV Converter",
+        description:
+          "Convert KML and KMZ files from Google Earth to CSV. Preview placemarks, paths, polygon vertices and tracks, then download coordinates for Excel locally.",
+      },
+      es: {
+        name: "Conversor de KML a CSV",
+        description:
+          "Convierte archivos KML y KMZ de Google Earth a CSV. Previsualiza marcadores, rutas, vértices de polígonos y recorridos, y descarga las coordenadas para Excel localmente.",
+      },
+      fr: {
+        name: "Convertisseur KML en CSV",
+        description:
+          "Convertissez les fichiers KML et KMZ de Google Earth en CSV. Prévisualisez les repères, trajets, sommets de polygones et traces, puis téléchargez les coordonnées pour Excel en local.",
+      },
+      he: {
+        name: "ממיר KML ל-CSV",
+        description:
+          "המרת קובצי KML ו-KMZ מ-Google Earth ל-CSV. הצגת סמנים, נתיבים, קודקודי מצולעים ועקבות בתצוגה מקדימה והורדת הקואורדינטות ל-Excel באופן מקומי.",
+      },
+      hi: {
+        name: "KML से CSV कन्वर्टर",
+        description:
+          "Google Earth की KML और KMZ फ़ाइलों को CSV में बदलें। प्लेसमार्क, पथ, बहुभुज के शीर्ष और ट्रैक का प्रीव्यू देखें, फिर Excel के लिए निर्देशांक स्थानीय रूप से डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter KML ke CSV",
+        description:
+          "Konversi file KML dan KMZ dari Google Earth ke CSV. Pratinjau penanda tempat, jalur, titik sudut poligon, dan trek, lalu unduh koordinat untuk Excel secara lokal.",
+      },
+      it: {
+        name: "Convertitore da KML a CSV",
+        description:
+          "Converti file KML e KMZ di Google Earth in CSV. Visualizza in anteprima segnaposto, percorsi, vertici di poligoni e tracce, poi scarica localmente le coordinate per Excel.",
+      },
+      ja: {
+        name: "KML CSV 変換",
+        description:
+          "Google Earth の KML・KMZ ファイルを CSV に変換します。目印、パス、ポリゴンの頂点、軌跡をローカルでプレビューし、Excel 用に座標をダウンロードできます。",
+      },
+      ko: {
+        name: "KML CSV 변환기",
+        description:
+          "Google 어스의 KML 및 KMZ 파일을 CSV로 변환합니다. 장소표시, 경로, 다각형 꼭짓점과 트랙을 로컬에서 미리 보고 Excel용 좌표를 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar KML kepada CSV",
+        description:
+          "Tukar fail KML dan KMZ daripada Google Earth kepada CSV. Pratonton penanda tempat, laluan, bucu poligon dan trek, kemudian muat turun koordinat untuk Excel secara setempat.",
+      },
+      nl: {
+        name: "KML naar CSV-converter",
+        description:
+          "Converteer KML- en KMZ-bestanden uit Google Earth naar CSV. Bekijk plaatsmarkeringen, paden, polygoonpunten en tracks en download de coördinaten lokaal voor Excel.",
+      },
+      no: {
+        name: "KML til CSV-konverterer",
+        description:
+          "Konverter KML- og KMZ-filer fra Google Earth til CSV. Forhåndsvis stedsmarkører, baner, polygonhjørner og spor, og last ned koordinater for Excel lokalt.",
+      },
+      pl: {
+        name: "Konwerter KML na CSV",
+        description:
+          "Konwertuj pliki KML i KMZ z Google Earth na CSV. Wyświetl podgląd oznaczeń miejsc, ścieżek, wierzchołków wielokątów i śladów, a następnie pobierz współrzędne do Excela lokalnie.",
+      },
+      pt: {
+        name: "Conversor de KML para CSV",
+        description:
+          "Converta ficheiros KML e KMZ do Google Earth em CSV. Pré-visualize marcadores, caminhos, vértices de polígonos e trajetos e transfira as coordenadas para o Excel localmente.",
+      },
+      ru: {
+        name: "Конвертер KML в CSV",
+        description:
+          "Преобразуйте файлы KML и KMZ из Google Планета Земля в CSV. Просмотрите метки, пути, вершины полигонов и треки, затем скачайте координаты для Excel на устройство.",
+      },
+      sv: {
+        name: "KML till CSV-konverterare",
+        description:
+          "Konvertera KML- och KMZ-filer från Google Earth till CSV. Förhandsgranska platsmärken, vägar, polygonhörn och spår och ladda ner koordinater för Excel lokalt.",
+      },
+      th: {
+        name: "ตัวแปลง KML เป็น CSV",
+        description:
+          "แปลงไฟล์ KML และ KMZ จาก Google Earth เป็น CSV ดูตัวอย่างหมุด เส้นทาง จุดยอดรูปหลายเหลี่ยม และแทร็ก แล้วดาวน์โหลดพิกัดสำหรับ Excel ในเครื่อง",
+      },
+      tr: {
+        name: "KML’den CSV’ye Dönüştürücü",
+        description:
+          "Google Earth KML ve KMZ dosyalarını CSV’ye dönüştürün. Yer işaretlerini, yolları, çokgen köşelerini ve izleri önizleyin; ardından koordinatları Excel için yerel olarak indirin.",
+      },
+      vi: {
+        name: "Chuyển đổi KML sang CSV",
+        description:
+          "Chuyển tệp KML và KMZ từ Google Earth sang CSV. Xem trước địa điểm, đường đi, đỉnh đa giác và tuyến theo dõi, rồi tải tọa độ về để dùng trong Excel ngay trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "KML 转 CSV 转换器",
+        description:
+          "将 Google Earth 的 KML 和 KMZ 文件转换为 CSV。在本地预览地标、路径、多边形顶点和轨迹，然后下载坐标供 Excel 使用。",
+      },
+      "zh-TW": {
+        name: "KML 轉 CSV 轉換器",
+        description:
+          "將 Google 地球的 KML 和 KMZ 檔案轉換為 CSV。在本機預覽地標、路徑、多邊形頂點和軌跡，然後下載座標供 Excel 使用。",
+      },
+    },
+    relatedGroups: ["geospatial-conversion"],
+    relatedTools: [
+      "kml-viewer",
+      "csv-excel-coordinate-map",
+      "kml-geojson-converter",
+      "gpx-to-csv-converter",
+    ],
+  },
+  {
     slug: "kml-viewer",
     category: "geo",
     icon: "layers",
@@ -253352,6 +253491,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "kml-geojson-converter",
       "archive-viewer",
       "gpx-kml-converter",
+    ],
+  },
+  "kml-to-csv-converter": {
+    slug: "kml-to-csv-converter",
+    category: "geo",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: [
+      "KML to CSV",
+      "KMZ to CSV",
+      "Google Earth to Excel",
+      "latitude longitude",
+      "placemark coordinates",
+      "polygon vertices",
+      "track",
+    ],
+    locales: {
+      ar: {
+        name: "محول KML إلى CSV",
+        description:
+          "حوّل ملفات KML وKMZ من Google Earth إلى CSV. عاين العلامات الموضعية والمسارات ورؤوس المضلعات والمسارات المسجلة، ثم نزّل الإحداثيات لاستخدامها في Excel محليًا.",
+      },
+      de: {
+        name: "KML-zu-CSV-Konverter",
+        description:
+          "KML- und KMZ-Dateien aus Google Earth in CSV umwandeln. Ortsmarkierungen, Pfade, Polygon-Eckpunkte und Tracks prüfen und Koordinaten lokal für Excel herunterladen.",
+      },
+      en: {
+        name: "KML to CSV Converter",
+        description:
+          "Convert KML and KMZ files from Google Earth to CSV. Preview placemarks, paths, polygon vertices and tracks, then download coordinates for Excel locally.",
+      },
+      es: {
+        name: "Conversor de KML a CSV",
+        description:
+          "Convierte archivos KML y KMZ de Google Earth a CSV. Previsualiza marcadores, rutas, vértices de polígonos y recorridos, y descarga las coordenadas para Excel localmente.",
+      },
+      fr: {
+        name: "Convertisseur KML en CSV",
+        description:
+          "Convertissez les fichiers KML et KMZ de Google Earth en CSV. Prévisualisez les repères, trajets, sommets de polygones et traces, puis téléchargez les coordonnées pour Excel en local.",
+      },
+      he: {
+        name: "ממיר KML ל-CSV",
+        description:
+          "המרת קובצי KML ו-KMZ מ-Google Earth ל-CSV. הצגת סמנים, נתיבים, קודקודי מצולעים ועקבות בתצוגה מקדימה והורדת הקואורדינטות ל-Excel באופן מקומי.",
+      },
+      hi: {
+        name: "KML से CSV कन्वर्टर",
+        description:
+          "Google Earth की KML और KMZ फ़ाइलों को CSV में बदलें। प्लेसमार्क, पथ, बहुभुज के शीर्ष और ट्रैक का प्रीव्यू देखें, फिर Excel के लिए निर्देशांक स्थानीय रूप से डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter KML ke CSV",
+        description:
+          "Konversi file KML dan KMZ dari Google Earth ke CSV. Pratinjau penanda tempat, jalur, titik sudut poligon, dan trek, lalu unduh koordinat untuk Excel secara lokal.",
+      },
+      it: {
+        name: "Convertitore da KML a CSV",
+        description:
+          "Converti file KML e KMZ di Google Earth in CSV. Visualizza in anteprima segnaposto, percorsi, vertici di poligoni e tracce, poi scarica localmente le coordinate per Excel.",
+      },
+      ja: {
+        name: "KML CSV 変換",
+        description:
+          "Google Earth の KML・KMZ ファイルを CSV に変換します。目印、パス、ポリゴンの頂点、軌跡をローカルでプレビューし、Excel 用に座標をダウンロードできます。",
+      },
+      ko: {
+        name: "KML CSV 변환기",
+        description:
+          "Google 어스의 KML 및 KMZ 파일을 CSV로 변환합니다. 장소표시, 경로, 다각형 꼭짓점과 트랙을 로컬에서 미리 보고 Excel용 좌표를 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar KML kepada CSV",
+        description:
+          "Tukar fail KML dan KMZ daripada Google Earth kepada CSV. Pratonton penanda tempat, laluan, bucu poligon dan trek, kemudian muat turun koordinat untuk Excel secara setempat.",
+      },
+      nl: {
+        name: "KML naar CSV-converter",
+        description:
+          "Converteer KML- en KMZ-bestanden uit Google Earth naar CSV. Bekijk plaatsmarkeringen, paden, polygoonpunten en tracks en download de coördinaten lokaal voor Excel.",
+      },
+      no: {
+        name: "KML til CSV-konverterer",
+        description:
+          "Konverter KML- og KMZ-filer fra Google Earth til CSV. Forhåndsvis stedsmarkører, baner, polygonhjørner og spor, og last ned koordinater for Excel lokalt.",
+      },
+      pl: {
+        name: "Konwerter KML na CSV",
+        description:
+          "Konwertuj pliki KML i KMZ z Google Earth na CSV. Wyświetl podgląd oznaczeń miejsc, ścieżek, wierzchołków wielokątów i śladów, a następnie pobierz współrzędne do Excela lokalnie.",
+      },
+      pt: {
+        name: "Conversor de KML para CSV",
+        description:
+          "Converta ficheiros KML e KMZ do Google Earth em CSV. Pré-visualize marcadores, caminhos, vértices de polígonos e trajetos e transfira as coordenadas para o Excel localmente.",
+      },
+      ru: {
+        name: "Конвертер KML в CSV",
+        description:
+          "Преобразуйте файлы KML и KMZ из Google Планета Земля в CSV. Просмотрите метки, пути, вершины полигонов и треки, затем скачайте координаты для Excel на устройство.",
+      },
+      sv: {
+        name: "KML till CSV-konverterare",
+        description:
+          "Konvertera KML- och KMZ-filer från Google Earth till CSV. Förhandsgranska platsmärken, vägar, polygonhörn och spår och ladda ner koordinater för Excel lokalt.",
+      },
+      th: {
+        name: "ตัวแปลง KML เป็น CSV",
+        description:
+          "แปลงไฟล์ KML และ KMZ จาก Google Earth เป็น CSV ดูตัวอย่างหมุด เส้นทาง จุดยอดรูปหลายเหลี่ยม และแทร็ก แล้วดาวน์โหลดพิกัดสำหรับ Excel ในเครื่อง",
+      },
+      tr: {
+        name: "KML’den CSV’ye Dönüştürücü",
+        description:
+          "Google Earth KML ve KMZ dosyalarını CSV’ye dönüştürün. Yer işaretlerini, yolları, çokgen köşelerini ve izleri önizleyin; ardından koordinatları Excel için yerel olarak indirin.",
+      },
+      vi: {
+        name: "Chuyển đổi KML sang CSV",
+        description:
+          "Chuyển tệp KML và KMZ từ Google Earth sang CSV. Xem trước địa điểm, đường đi, đỉnh đa giác và tuyến theo dõi, rồi tải tọa độ về để dùng trong Excel ngay trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "KML 转 CSV 转换器",
+        description:
+          "将 Google Earth 的 KML 和 KMZ 文件转换为 CSV。在本地预览地标、路径、多边形顶点和轨迹，然后下载坐标供 Excel 使用。",
+      },
+      "zh-TW": {
+        name: "KML 轉 CSV 轉換器",
+        description:
+          "將 Google 地球的 KML 和 KMZ 檔案轉換為 CSV。在本機預覽地標、路徑、多邊形頂點和軌跡，然後下載座標供 Excel 使用。",
+      },
+    },
+    relatedGroups: ["geospatial-conversion"],
+    relatedTools: [
+      "kml-viewer",
+      "csv-excel-coordinate-map",
+      "kml-geojson-converter",
+      "gpx-to-csv-converter",
     ],
   },
   "kml-viewer": {

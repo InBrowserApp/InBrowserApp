@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur KML en CSV",
+  "description": "Convertissez les fichiers KML et KMZ de Google Earth en CSV. Prévisualisez les repères, trajets, sommets de polygones et traces, puis téléchargez les coordonnées pour Excel en local."
+}
