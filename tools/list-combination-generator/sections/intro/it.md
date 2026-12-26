@@ -11,3 +11,5 @@ Ogni riga contiene un elemento per lista. Moltiplica le lunghezze delle liste pe
 ## Copiare il testo o scaricare le colonne
 
 L’anteprima mostra le prime 100 righe. Entro i limiti di esportazione puoi copiare tutto il testo o scaricare tutte le righe in CSV. Ogni lista ha una colonna con intestazione e le righe restano distinte anche quando il testo unito coincide. Rinomina le colonne nell’[editor CSV](../csv-editor/). Per ridurre il rischio di eseguire formule, il CSV antepone un apostrofo ai valori che iniziano con `=`, `+`, `-`, `@`. Tutto avviene nel browser.
+
+L’anteprima abbrevia le voci lunghe con i puntini di sospensione. La protezione del CSV si applica anche dopo un punto e virgola o una tabulazione (`A;=B` → `A;'=B`). Copia il testo per ottenere le voci complete senza apostrofi aggiunti.

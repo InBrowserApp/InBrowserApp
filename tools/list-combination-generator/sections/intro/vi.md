@@ -11,3 +11,5 @@ Mỗi dòng lấy một mục từ mỗi danh sách. Nhân số mục của các
 ## Sao chép văn bản hoặc tải các cột
 
 Bản xem trước hiển thị 100 dòng đầu tiên. Trong giới hạn xuất dữ liệu, bạn có thể sao chép toàn bộ văn bản hoặc tải tất cả các dòng dưới dạng CSV. Mỗi danh sách có một cột riêng kèm tiêu đề. Các dòng vẫn tách biệt dù văn bản sau khi ghép giống nhau. Đổi tên cột trong [trình chỉnh sửa CSV](../csv-editor/). Để hạn chế việc chạy công thức, tệp CSV thêm dấu nháy đơn trước giá trị bắt đầu bằng `=`, `+`, `-`, `@`. Dữ liệu được xử lý trong trình duyệt.
+
+Bản xem trước rút gọn các mục dài bằng dấu ba chấm. CSV cũng được bảo vệ sau dấu chấm phẩy hoặc ký tự tab (`A;=B` → `A;'=B`). Sao chép văn bản để lấy toàn bộ nội dung mà không thêm dấu nháy đơn.

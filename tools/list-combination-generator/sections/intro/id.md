@@ -11,3 +11,5 @@ Setiap baris mengambil satu item dari tiap daftar. Kalikan jumlah item di setiap
 ## Salin teks atau unduh kolom
 
 Pratinjau menampilkan 100 baris pertama. Selama batas keluaran tidak terlampaui, Anda dapat menyalin seluruh teks atau mengunduh semua baris dalam CSV. Setiap daftar menempati satu kolom dengan judul. Baris tetap terpisah meski teks gabungannya sama. Ubah judul di [editor CSV](../csv-editor/). Untuk mengurangi risiko eksekusi rumus, ekspor menambahkan apostrof di depan nilai yang diawali `=`, `+`, `-`, `@`. Semua data diproses di browser.
+
+Pratinjau menyingkat entri panjang dengan tanda elipsis. Perlindungan CSV juga berlaku setelah titik koma atau tab (`A;=B` → `A;'=B`). Salin teks untuk mendapatkan entri lengkap tanpa apostrof tambahan.

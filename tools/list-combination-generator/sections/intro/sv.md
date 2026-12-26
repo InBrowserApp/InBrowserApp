@@ -11,3 +11,5 @@ Varje rad får en post från varje lista. Multiplicera antalet poster i listorna
 ## Kopiera text eller ladda ner kolumner
 
 Förhandsgranskningen visar de första 100 raderna. Inom gränserna kan du kopiera all text eller ladda ner alla rader som CSV. Varje lista får en kolumn med rubrik. Rader med samma sammanfogade text hålls isär. Ändra kolumnnamnen i [CSV-redigeraren](../csv-editor/). För att motverka att kalkylprogram kör formler får värden som börjar med `=`, `+`, `-`, `@` en inledande apostrof vid export. Allt sker i webbläsaren.
+
+Förhandsgranskningen förkortar långa poster med tre punkter. CSV-skyddet gäller även efter semikolon eller tabb (`A;=B` → `A;'=B`). Kopiera texten för att få hela poster utan extra apostrofer.

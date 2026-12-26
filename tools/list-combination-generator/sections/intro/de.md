@@ -11,3 +11,5 @@ Jede Zeile enthält einen Eintrag pro Liste. Multipliziere die Anzahl der Eintr�
 ## Text kopieren oder Spalten herunterladen
 
 Die Vorschau zeigt die ersten 100 Zeilen. Innerhalb der Ausgabegrenzen kannst du alle verbundenen Zeilen kopieren oder als CSV laden. Jede Liste bekommt eine Spalte mit Überschrift. Auch bei identischem Gesamttext bleiben die Zeilen getrennt. Spaltennamen änderst du im [CSV-Editor](../csv-editor/). Damit Tabellenprogramme die Werte nicht als Formeln ausführen, setzt der CSV-Export einen Apostroph vor Einträge mit diesen Anfangszeichen: `=`, `+`, `-`, `@`. Alles läuft im Browser.
+
+Die Vorschau kürzt lange Einträge mit Auslassungspunkten. Der CSV-Schutz greift auch nach einem Semikolon oder Tabulator (`A;=B` → `A;'=B`). Kopiere den Text für vollständige Einträge ohne zusätzliche Apostrophe.

@@ -13,3 +13,5 @@ Each row takes one item from every list. Multiply the list lengths to get the ro
 Copy the joined rows for a text file. The CSV keeps each list in its own column with a header, even when two combinations produce the same joined text. You can rename the columns in the [CSV Editor](../csv-editor/). The export prefixes entries beginning with `=`, `+`, `-` or `@` with an apostrophe to help prevent spreadsheet formulas from running.
 
 Only the first 100 rows appear in the preview. Copy and download include every row within the output limits. All processing stays in this browser.
+
+The preview shortens long items with an ellipsis. CSV protection also applies after a semicolon or tab (`A;=B` → `A;'=B`). Copy the text to keep full items without added apostrophes.

@@ -11,3 +11,5 @@ Hver rad får ett element fra hver liste. Multipliser antall elementer i listene
 ## Kopier tekst eller last ned kolonner
 
 Forhåndsvisningen viser de første 100 radene. Innenfor grensene kan du kopiere all teksten eller laste ned alle radene som CSV. Hver liste får en kolonne med overskrift, og rader med lik sammensatt tekst beholdes hver for seg. Endre kolonnenavn i [CSV-redigereren](../csv-editor/). For å hindre at regneark kjører formler, får verdier som begynner med `=`, `+`, `-`, `@` en apostrof foran seg ved eksport. Alt skjer i nettleseren.
+
+Forhåndsvisningen forkorter lange oppføringer med tre prikker. CSV-beskyttelsen gjelder også etter semikolon eller tabulatortegn (`A;=B` → `A;'=B`). Kopier teksten for å få hele oppføringer uten ekstra apostrofer.

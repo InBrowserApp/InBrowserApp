@@ -11,3 +11,5 @@ Chaque ligne prend un élément de chaque liste. Multipliez les nombres d’él�
 ## Copier le texte ou télécharger les colonnes
 
 L’aperçu affiche les 100 premières lignes. Dans les limites de sortie, la copie du texte et le téléchargement CSV incluent toutes les lignes. Le CSV réserve une colonne avec en-tête par liste et conserve les lignes dont le texte assemblé est identique. Renommez les colonnes dans l’[éditeur CSV](../csv-editor/). Pour limiter le risque d’exécution de formules, l’export ajoute une apostrophe devant les valeurs commençant par `=`, `+`, `-`, `@`. Tout se passe dans le navigateur.
+
+L’aperçu abrège les éléments longs avec des points de suspension. La protection du CSV s’applique aussi après un point-virgule ou une tabulation (`A;=B` → `A;'=B`). Copiez le texte pour conserver les éléments entiers sans apostrophes ajoutées.

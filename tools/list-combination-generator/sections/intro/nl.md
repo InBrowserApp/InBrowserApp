@@ -11,3 +11,5 @@ Elke rij bevat één item per lijst. Vermenigvuldig de aantallen items om het to
 ## Tekst kopiëren of kolommen downloaden
 
 Je ziet de eerste 100 rijen. Binnen de uitvoerlimieten kun je alle samengevoegde tekst kopiëren of alle rijen als CSV downloaden. Elke lijst krijgt een kolom met koptekst. Ook rijen met dezelfde samengevoegde tekst blijven apart. Pas kolomnamen aan in de [CSV-editor](../csv-editor/). Om uitvoering van formules tegen te gaan zet de export een apostrof voor waarden die beginnen met `=`, `+`, `-`, `@`. Alles gebeurt in je browser.
+
+In de voorvertoning worden lange items ingekort met een beletselteken. De CSV-beveiliging geldt ook na een puntkomma of tab (`A;=B` → `A;'=B`). Kopieer de tekst voor volledige items zonder extra apostrofs.

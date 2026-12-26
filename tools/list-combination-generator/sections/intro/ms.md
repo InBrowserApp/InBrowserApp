@@ -11,3 +11,5 @@ Setiap baris mengandungi satu item daripada setiap senarai. Darabkan bilangan it
 ## Salin teks atau muat turun lajur
 
 Pratonton memaparkan 100 baris pertama. Selagi tidak melebihi had, anda boleh menyalin semua teks atau memuat turun semua baris dalam CSV. Setiap senarai mempunyai lajur bertajuk. Baris kekal berasingan walaupun teks gabungannya sama. Tukar tajuk dalam [penyunting CSV](../csv-editor/). Untuk mengurangkan risiko formula dijalankan, eksport menambah tanda petik tunggal sebelum nilai yang bermula dengan `=`, `+`, `-`, `@`. Semuanya diproses dalam pelayar.
+
+Pratonton memendekkan entri panjang dengan tanda elipsis. Perlindungan CSV turut digunakan selepas koma bertitik atau tab (`A;=B` → `A;'=B`). Salin teks untuk mendapatkan entri penuh tanpa tanda petik tunggal tambahan.

@@ -11,3 +11,5 @@ Cada linha contém um item de cada lista. Multiplique as quantidades de itens pa
 ## Copiar o texto ou baixar as colunas
 
 A prévia mostra as primeiras 100 linhas. Dentro dos limites de saída, você pode copiar todo o texto ou baixar todas as linhas em CSV. Cada lista ocupa uma coluna com cabeçalho e as linhas ficam separadas mesmo quando o texto combinado é igual. Renomeie as colunas no [editor de CSV](../csv-editor/). Para reduzir o risco de executar fórmulas, a exportação adiciona um apóstrofo antes dos valores iniciados por `=`, `+`, `-`, `@`. Tudo é processado no navegador.
+
+A prévia abrevia itens longos com reticências. A proteção do CSV também se aplica após um ponto e vírgula ou uma tabulação (`A;=B` → `A;'=B`). Copie o texto para manter os itens completos sem apóstrofos extras.

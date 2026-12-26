@@ -11,3 +11,5 @@ Każdy wiersz zawiera po jednym elemencie z każdej listy. Pomnóż liczby eleme
 ## Kopiowanie tekstu i pobieranie kolumn
 
 Podgląd obejmuje pierwsze 100 wierszy. W granicach limitów możesz skopiować cały tekst lub pobrać wszystkie wiersze w CSV. Każda lista ma kolumnę z nagłówkiem. Wiersze pozostają osobne, nawet gdy połączony tekst jest identyczny. Nagłówki zmienisz w [edytorze CSV](../csv-editor/). Aby ograniczyć ryzyko uruchomienia formuł, eksport dodaje apostrof przed wartościami zaczynającymi się od `=`, `+`, `-`, `@`. Dane są przetwarzane w przeglądarce.
+
+Podgląd skraca długie elementy wielokropkiem. Zabezpieczenie CSV działa też po średniku lub tabulatorze (`A;=B` → `A;'=B`). Skopiuj tekst, aby zachować pełne elementy bez dodatkowych apostrofów.

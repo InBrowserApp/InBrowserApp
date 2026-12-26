@@ -11,3 +11,5 @@ Cada fila toma un elemento de cada lista. Multiplica las cantidades de elementos
 ## Copiar texto o descargar columnas
 
 La vista previa muestra las primeras 100 filas. Dentro de los límites de salida puedes copiar todo el texto o descargar todas las filas en CSV. Cada lista ocupa una columna con encabezado y se conservan las filas aunque el texto unido coincida. Cambia los encabezados en el [editor de CSV](../csv-editor/). Para evitar que se ejecuten fórmulas, el CSV antepone un apóstrofo a los valores que empiezan por uno de estos caracteres: `=`, `+`, `-`, `@`. Todo se procesa en el navegador.
+
+La vista previa acorta los elementos largos con puntos suspensivos. La protección del CSV también se aplica después de un punto y coma o un tabulador (`A;=B` → `A;'=B`). Copia el texto para conservar los elementos completos sin apóstrofos añadidos.
