@@ -1,0 +1,4 @@
+{
+  "name": "Validator Nomor Telepon",
+  "description": "Periksa panjang dan awalan nomor telepon berdasarkan rencana penomoran nasional. Salin format E.164, internasional atau nasional dan tautan telepon langsung di browser."
+}

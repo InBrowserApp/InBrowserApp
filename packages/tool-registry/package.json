@@ -945,6 +945,7 @@
     "@tool/permutation-combination-calculator": "workspace:*",
     "@tool/pgp-key-generator": "workspace:*",
     "@tool/phone-number-extractor": "workspace:*",
+    "@tool/phone-number-validator": "workspace:*",
     "@tool/photo-collage-maker": "workspace:*",
     "@tool/photo-contact-sheet-generator": "workspace:*",
     "@tool/photo-date-stamp": "workspace:*",

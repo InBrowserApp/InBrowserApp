@@ -1182,6 +1182,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/permutation-combination-calculator/page"),
   "pgp-key-generator": () => import("@tool/pgp-key-generator/page"),
   "phone-number-extractor": () => import("@tool/phone-number-extractor/page"),
+  "phone-number-validator": () => import("@tool/phone-number-validator/page"),
   "photo-collage-maker": () => import("@tool/photo-collage-maker/page"),
   "photo-contact-sheet-generator": () =>
     import("@tool/photo-contact-sheet-generator/page"),

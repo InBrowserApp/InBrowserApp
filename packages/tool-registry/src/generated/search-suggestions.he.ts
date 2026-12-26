@@ -4693,6 +4693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "phone-number-extractor",
   },
   {
+    category: "text",
+    name: "בדיקת מספר טלפון",
+    slug: "phone-number-validator",
+  },
+  {
     category: "image",
     name: "יוצר קולאז׳ תמונות",
     slug: "photo-collage-maker",

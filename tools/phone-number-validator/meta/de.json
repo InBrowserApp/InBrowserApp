@@ -1,0 +1,4 @@
+{
+  "name": "Telefonnummer prüfen",
+  "description": "Prüfe Länge und Vorwahlen von Telefonnummern anhand nationaler Nummernpläne. Kopiere das E.164-, internationale oder nationale Format und einen tel-Link direkt im Browser."
+}

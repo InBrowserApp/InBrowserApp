@@ -1,0 +1,4 @@
+{
+  "name": "Kontrollera telefonnummer",
+  "description": "Kontrollera telefonnumrets längd och prefix mot nationella nummerplaner. Kopiera E.164-format, internationellt eller nationellt format och en tel-länk direkt i webbläsaren."
+}

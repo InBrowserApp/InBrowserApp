@@ -1,0 +1,4 @@
+{
+  "name": "Phone Number Validator",
+  "description": "Check phone number length and prefixes against national numbering plans. Copy the E.164, international or national format and a tel link, all in your browser."
+}

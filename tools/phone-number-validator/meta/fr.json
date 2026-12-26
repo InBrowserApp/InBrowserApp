@@ -1,0 +1,4 @@
+{
+  "name": "Vérificateur de numéro de téléphone",
+  "description": "Vérifiez la longueur et les préfixes des numéros selon les plans de numérotation nationaux. Copiez le format E.164, international ou national et un lien tel, directement dans votre navigateur."
+}

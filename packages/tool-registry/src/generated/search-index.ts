@@ -122017,6 +122017,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "phone-number-validator",
+    category: "text",
+    icon: "phone",
+    tags: [
+      "phone number checker",
+      "phone number formatter",
+      "international telephone number",
+      "E.164",
+      "country calling code",
+      "national number",
+      "tel URI",
+    ],
+    locales: {
+      ar: {
+        name: "التحقق من رقم الهاتف",
+        description:
+          "تحقق من طول رقم الهاتف وبوادئه وفق خطط الترقيم الوطنية. انسخ صيغة E.164 أو الصيغة الدولية أو الوطنية ورابط الهاتف، كل ذلك في متصفحك.",
+      },
+      de: {
+        name: "Telefonnummer prüfen",
+        description:
+          "Prüfe Länge und Vorwahlen von Telefonnummern anhand nationaler Nummernpläne. Kopiere das E.164-, internationale oder nationale Format und einen tel-Link direkt im Browser.",
+      },
+      en: {
+        name: "Phone Number Validator",
+        description:
+          "Check phone number length and prefixes against national numbering plans. Copy the E.164, international or national format and a tel link, all in your browser.",
+      },
+      es: {
+        name: "Validador de números de teléfono",
+        description:
+          "Comprueba la longitud y los prefijos según los planes nacionales de numeración. Copia el formato E.164, internacional o nacional y un enlace tel, directamente en el navegador.",
+      },
+      fr: {
+        name: "Vérificateur de numéro de téléphone",
+        description:
+          "Vérifiez la longueur et les préfixes des numéros selon les plans de numérotation nationaux. Copiez le format E.164, international ou national et un lien tel, directement dans votre navigateur.",
+      },
+      he: {
+        name: "בדיקת מספר טלפון",
+        description:
+          "בדיקת אורך מספר הטלפון והקידומות שלו לפי תוכניות המספור הלאומיות. אפשר להעתיק את המספר בפורמט E.164, בפורמט בינלאומי או מקומי, וגם קישור טלפון, ישירות בדפדפן.",
+      },
+      hi: {
+        name: "फ़ोन नंबर सत्यापन",
+        description:
+          "राष्ट्रीय नंबरिंग योजनाओं के अनुसार फ़ोन नंबर की लंबाई और प्रीफ़िक्स जाँचें। E.164, अंतरराष्ट्रीय या राष्ट्रीय फ़ॉर्मैट और फ़ोन लिंक अपने ब्राउज़र में कॉपी करें।",
+      },
+      id: {
+        name: "Validator Nomor Telepon",
+        description:
+          "Periksa panjang dan awalan nomor telepon berdasarkan rencana penomoran nasional. Salin format E.164, internasional atau nasional dan tautan telepon langsung di browser.",
+      },
+      it: {
+        name: "Validatore di numeri di telefono",
+        description:
+          "Verifica lunghezza e prefissi in base ai piani di numerazione nazionali. Copia il formato E.164, internazionale o nazionale e un link tel, direttamente nel browser.",
+      },
+      ja: {
+        name: "電話番号バリデーター",
+        description:
+          "各国の番号計画に照らして電話番号の長さと接頭番号を確認します。E.164、国際形式、国内形式と電話リンクをブラウザーでコピーできます。",
+      },
+      ko: {
+        name: "전화번호 유효성 검사기",
+        description:
+          "국가별 번호 계획을 기준으로 전화번호 길이와 접두 번호를 확인합니다. 브라우저에서 E.164, 국제 또는 국내 형식과 전화 링크를 복사하세요.",
+      },
+      ms: {
+        name: "Pengesah Nombor Telefon",
+        description:
+          "Semak panjang dan awalan nombor telefon berdasarkan pelan penomboran negara. Salin format E.164, antarabangsa atau nasional dan pautan telefon dalam pelayar anda.",
+      },
+      nl: {
+        name: "Telefoonnummer controleren",
+        description:
+          "Controleer de lengte en voorvoegsels van telefoonnummers aan de hand van nationale nummerplannen. Kopieer de E.164-, internationale of nationale notatie en een tel-link, direct in je browser.",
+      },
+      no: {
+        name: "Kontroller telefonnummer",
+        description:
+          "Kontroller lengde og prefikser mot nasjonale nummerplaner. Kopier E.164-format, internasjonalt eller nasjonalt format og en tel-lenke direkte i nettleseren.",
+      },
+      pl: {
+        name: "Weryfikator numerów telefonów",
+        description:
+          "Sprawdź długość i prefiksy numeru telefonu według krajowych planów numeracji. Skopiuj format E.164, międzynarodowy lub krajowy oraz łącze telefoniczne w przeglądarce.",
+      },
+      pt: {
+        name: "Validador de números de telefone",
+        description:
+          "Verifique o comprimento e os prefixos de números segundo os planos nacionais de numeração. Copie o formato E.164, internacional ou nacional e um link tel, diretamente no navegador.",
+      },
+      ru: {
+        name: "Проверка номера телефона",
+        description:
+          "Проверьте длину и префиксы номера телефона по национальным планам нумерации. Скопируйте номер в формате E.164, международном или национальном формате и телефонную ссылку прямо в браузере.",
+      },
+      sv: {
+        name: "Kontrollera telefonnummer",
+        description:
+          "Kontrollera telefonnumrets längd och prefix mot nationella nummerplaner. Kopiera E.164-format, internationellt eller nationellt format och en tel-länk direkt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบหมายเลขโทรศัพท์",
+        description:
+          "ตรวจสอบความยาวและเลขนำหน้าของหมายเลขโทรศัพท์ตามแผนเลขหมายของแต่ละประเทศ คัดลอกรูปแบบ E.164 รูปแบบระหว่างประเทศหรือภายในประเทศ และลิงก์โทรศัพท์ได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Telefon Numarası Doğrulayıcı",
+        description:
+          "Telefon numarasının uzunluğunu ve ön eklerini ulusal numaralandırma planlarına göre kontrol edin. E.164, uluslararası veya ulusal biçimi ve telefon bağlantısını tarayıcınızda kopyalayın.",
+      },
+      vi: {
+        name: "Trình kiểm tra số điện thoại",
+        description:
+          "Kiểm tra độ dài và tiền tố của số điện thoại theo kế hoạch đánh số quốc gia. Sao chép định dạng E.164, quốc tế hoặc quốc gia và liên kết điện thoại ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "电话号码验证器",
+        description:
+          "在浏览器中检查电话号码的位数和号段是否符合当地规则。可复制 E.164、国际或国内格式的号码，以及带分机号的电话链接。",
+      },
+      "zh-TW": {
+        name: "電話號碼驗證器",
+        description:
+          "在瀏覽器中檢查電話號碼的位數與字首是否符合當地規則。可複製 E.164、國際或國內格式的號碼，以及含分機的電話連結。",
+      },
+    },
+  },
+  {
     slug: "photo-collage-maker",
     category: "image",
     icon: "layout-grid",
