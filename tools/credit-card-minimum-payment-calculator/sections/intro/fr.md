@@ -9,7 +9,7 @@ Le montant dû est le plus élevé entre le résultat de la formule et le montan
 
 ## Pourquoi continuer à payer le premier montant ?
 
-Pour un solde de 3 000 à 18 % par an, les intérêts du premier mois sont de 45. Avec un minimum de 3 % du nouveau solde et un montant minimum de 25, le premier paiement est de 91,35. Seuls 46,35 réduisent la dette.
+Pour un solde de 3000 à 18 % par an, les intérêts du premier mois sont de 45. Avec un minimum de 3 % du nouveau solde et un montant minimum de 25, le premier paiement est de 91,35. Seuls 46,35 réduisent la dette.
 
 Quand le solde baisse, le paiement exigé baisse généralement aussi. Dans cet exemple, payer uniquement le minimum prend **129 mois** et coûte 2 433,85 d’intérêts. Maintenir le paiement à 91,35 solde la dette en **46 mois** et économise 1 270,86 d’intérêts. Le dernier paiement peut être inférieur.
 

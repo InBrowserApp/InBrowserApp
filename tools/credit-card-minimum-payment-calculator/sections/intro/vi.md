@@ -9,9 +9,9 @@ Số tiền phải trả là mức cao hơn giữa kết quả công thức và 
 
 ## Vì sao tiếp tục trả mức ban đầu?
 
-Với dư nợ 3,000 và lãi suất năm 18%, lãi tháng đầu là 45. Nếu mức tối thiểu bằng 3% dư nợ mới và không dưới 25, khoản đầu là 91.35, trong đó chỉ 46.35 làm giảm nợ.
+Với dư nợ 3000 và lãi suất năm 18%, lãi tháng đầu là 45. Nếu mức tối thiểu bằng 3% dư nợ mới và không dưới 25, khoản đầu là 91,35, trong đó chỉ 46,35 làm giảm nợ.
 
-Khi dư nợ giảm, mức tối thiểu thường giảm theo. Trong ví dụ này, chỉ trả tối thiểu mất **129 tháng** và tốn 2,433.85 tiền lãi. Tiếp tục trả 91.35 mỗi tháng giúp trả hết trong **46 tháng** và tiết kiệm 1,270.86 tiền lãi. Khoản cuối có thể nhỏ hơn.
+Khi dư nợ giảm, mức tối thiểu thường giảm theo. Trong ví dụ này, chỉ trả tối thiểu mất **129 tháng** và tốn 2.433,85 tiền lãi. Tiếp tục trả 91,35 mỗi tháng giúp trả hết trong **46 tháng** và tiết kiệm 1.270,86 tiền lãi. Khoản cuối có thể nhỏ hơn.
 
 ## Vì sao sao kê có thể khác?
 

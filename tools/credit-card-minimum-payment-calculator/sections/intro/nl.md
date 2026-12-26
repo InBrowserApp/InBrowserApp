@@ -9,7 +9,7 @@ Het hoogste bedrag van de formule en het minimumbedrag is verschuldigd, tot maxi
 
 ## Waarom het eerste bedrag blijven betalen?
 
-Bij een saldo van 3.000 en 18% rente per jaar komt er in de eerste maand 45 rente bij. Bij een minimum van 3% van het nieuwe saldo en een minimumbedrag van 25 is de eerste betaling 91,35. Slechts 46,35 verlaagt de schuld.
+Bij een saldo van 3000 en 18% rente per jaar komt er in de eerste maand 45 rente bij. Bij een minimum van 3% van het nieuwe saldo en een minimumbedrag van 25 is de eerste betaling 91,35. Slechts 46,35 verlaagt de schuld.
 
 Als het saldo daalt, daalt de vereiste betaling meestal ook. Alleen het minimum betalen duurt in dit voorbeeld **129 maanden** en kost 2.433,85 aan rente. Door 91,35 te blijven betalen is de schuld in **46 maanden** afgelost en bespaart u 1.270,86 aan rente. De laatste betaling kan lager zijn.
 

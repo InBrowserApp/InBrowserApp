@@ -9,7 +9,7 @@ Amaun perlu dibayar ialah nilai yang lebih tinggi antara hasil formula dan had b
 
 ## Mengapa terus membayar amaun pertama?
 
-Bagi baki 3,000 pada kadar tahunan 18%, faedah bulan pertama ialah 45. Jika minimum ialah 3% daripada baki baharu dan had bawah ialah 25, bayaran pertama ialah 91.35. Hanya 46.35 mengurangkan hutang.
+Bagi baki 3000 pada kadar tahunan 18%, faedah bulan pertama ialah 45. Jika minimum ialah 3% daripada baki baharu dan had bawah ialah 25, bayaran pertama ialah 91.35. Hanya 46.35 mengurangkan hutang.
 
 Apabila baki berkurang, bayaran minimum biasanya turut berkurang. Dalam contoh ini, membayar minimum sahaja mengambil **129 bulan** dan menelan faedah 2,433.85. Terus membayar 91.35 setiap bulan menyelesaikan hutang dalam **46 bulan** dan menjimatkan faedah 1,270.86. Bayaran terakhir mungkin lebih kecil.
 

@@ -9,7 +9,7 @@ Si paga il maggiore tra il risultato della formula e l’importo minimo, fino a 
 
 ## Perché continuare a pagare il primo importo?
 
-Con un saldo di 3.000 al 18% annuo, il primo mese aggiunge 45 di interessi. Con un minimo del 3% del nuovo saldo e un importo minimo di 25, il primo pagamento è 91,35. Solo 46,35 riducono il debito.
+Con un saldo di 3000 al 18% annuo, il primo mese aggiunge 45 di interessi. Con un minimo del 3% del nuovo saldo e un importo minimo di 25, il primo pagamento è 91,35. Solo 46,35 riducono il debito.
 
 Quando il saldo scende, di solito scende anche il pagamento richiesto. In questo esempio pagare solo il minimo richiede **129 mesi** e costa 2.433,85 di interessi. Mantenendo il pagamento a 91,35 si estingue il debito in **46 mesi** e si risparmiano 1.270,86 di interessi. L’ultimo pagamento può essere inferiore.
 

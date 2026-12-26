@@ -9,7 +9,7 @@ Do zapłaty przypada wyższa z kwot: wynik wzoru lub minimalna kwota wpłaty, le
 
 ## Dlaczego warto nadal płacić pierwszą kwotę?
 
-Przy zadłużeniu 3 000 i rocznej stopie 18% w pierwszym miesiącu dochodzi 45 odsetek. Jeśli minimum wynosi 3% nowego zadłużenia, a minimalna kwota wpłaty to 25, pierwsza wpłata wynosi 91,35. Tylko 46,35 zmniejsza dług.
+Przy zadłużeniu 3000 i rocznej stopie 18% w pierwszym miesiącu dochodzi 45 odsetek. Jeśli minimum wynosi 3% nowego zadłużenia, a minimalna kwota wpłaty to 25, pierwsza wpłata wynosi 91,35. Tylko 46,35 zmniejsza dług.
 
 Wraz ze spadkiem zadłużenia wymagana wpłata zwykle też maleje. W tym przykładzie spłacanie tylko minimum trwa 129 miesięcy i kosztuje 2 433,85 odsetek. Stała wpłata 91,35 pozwala spłacić dług w 46 miesięcy i zaoszczędzić 1 270,86 odsetek. Ostatnia wpłata może być mniejsza.
 

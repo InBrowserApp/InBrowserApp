@@ -9,7 +9,7 @@ Det høyeste av formelbeløpet og minstebeløpet skal betales, men aldri mer enn
 
 ## Hvorfor fortsette å betale det første beløpet?
 
-Med en saldo på 3 000 og 18 % årlig rente kommer det 45 i renter første måned. Med et minimum på 3 % av den nye saldoen og et minstebeløp på 25 blir første betaling 91,35. Bare 46,35 reduserer gjelden.
+Med en saldo på 3000 og 18 % årlig rente kommer det 45 i renter første måned. Med et minimum på 3 % av den nye saldoen og et minstebeløp på 25 blir første betaling 91,35. Bare 46,35 reduserer gjelden.
 
 Når saldoen synker, synker vanligvis også beløpet du må betale. I dette eksemplet tar det **129 måneder** å betale bare minimum og koster 2 433,85 i renter. Fortsetter du å betale 91,35, er gjelden nedbetalt på **46 måneder**, og du sparer 1 270,86 i renter. Siste betaling kan være lavere.
 

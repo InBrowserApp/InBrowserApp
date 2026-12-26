@@ -9,9 +9,9 @@ Jumlah yang harus dibayar adalah nilai yang lebih besar antara hasil rumus dan b
 
 ## Mengapa terus membayar jumlah pertama?
 
-Pada saldo 3,000 dengan bunga tahunan 18%, bunga bulan pertama adalah 45. Jika minimum 3% dari saldo baru dan batasnya 25, pembayaran pertama adalah 91.35. Hanya 46.35 yang mengurangi utang.
+Pada saldo 3000 dengan bunga tahunan 18%, bunga bulan pertama adalah 45. Jika minimum 3% dari saldo baru dan batasnya 25, pembayaran pertama adalah 91,35. Hanya 46,35 yang mengurangi utang.
 
-Saat saldo turun, pembayaran minimum biasanya ikut turun. Dalam contoh ini, membayar minimum saja membutuhkan **129 bulan** dengan bunga 2,433.85. Terus membayar 91.35 setiap bulan melunasi utang dalam **46 bulan** dan menghemat bunga 1,270.86. Pembayaran terakhir bisa lebih kecil.
+Saat saldo turun, pembayaran minimum biasanya ikut turun. Dalam contoh ini, membayar minimum saja membutuhkan **129 bulan** dengan bunga 2.433,85. Terus membayar 91,35 setiap bulan melunasi utang dalam **46 bulan** dan menghemat bunga 1.270,86. Pembayaran terakhir bisa lebih kecil.
 
 ## Mengapa tagihan saya bisa berbeda?
 

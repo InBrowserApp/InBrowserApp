@@ -9,7 +9,7 @@ Se debe pagar el mayor de los importes resultantes de la fórmula y del mínimo,
 
 ## ¿Por qué seguir pagando el primer importe?
 
-Con un saldo de 3.000 al 18 % anual, el primer mes genera 45 de intereses. Con un mínimo del 3 % del nuevo saldo y un importe mínimo de 25, el primer pago es de 91,35. Solo 46,35 reducen la deuda.
+Con un saldo de 3000 al 18 % anual, el primer mes genera 45 de intereses. Con un mínimo del 3 % del nuevo saldo y un importe mínimo de 25, el primer pago es de 91,35. Solo 46,35 reducen la deuda.
 
 Al bajar el saldo, normalmente también baja el pago exigido. En este ejemplo, pagar solo el mínimo lleva **129 meses** y cuesta 2.433,85 en intereses. Mantener el pago en 91,35 liquida la deuda en **46 meses** y ahorra 1.270,86 en intereses. El último pago puede ser menor.
 

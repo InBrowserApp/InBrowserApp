@@ -9,7 +9,7 @@ The higher of the formula amount and the payment floor is due, up to the full am
 
 ## Why keep paying the first amount?
 
-On a balance of 3,000 at 18% a year, the first month adds 45 in interest. With a 3% minimum on the new balance and a floor of 25, the first payment is 91.35. Only 46.35 reduces the debt.
+On a balance of 3000 at 18% a year, the first month adds 45 in interest. With a 3% minimum on the new balance and a floor of 25, the first payment is 91.35. Only 46.35 reduces the debt.
 
 As the balance falls, the required payment usually falls too. Paying only the minimum takes **129 months** and costs 2,433.85 in interest in this example. Keeping the payment at 91.35 clears the balance in **46 months** and saves 1,270.86 in interest. The final payment can be smaller.
 

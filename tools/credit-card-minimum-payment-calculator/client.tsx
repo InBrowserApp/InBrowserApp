@@ -31,25 +31,21 @@ export default function CreditCardMinimumPaymentCalculator({
   const empty = fields.every((k) => !input[k])
   const { errors, result } = calculate(input, rule, lang)
 
-  const plans = strategies.filter(
-    (k) =>
-      k === "minimum" ||
-      typeof result?.fixed !== "string" ||
-      result.fixed !== result.minimum
-  )
+  const plans = !result
+    ? []
+    : typeof result.minimum === "string" && result.minimum === result.fixed
+      ? [{ title: null, plan: result.minimum }]
+      : strategies.map((k) => ({ title: m[k], plan: result[k] }))
   const savings = result?.savings
   const copyText = result
     ? [
         ...initial.map((k) => m[k] + " — " + result[k]),
-        ...plans.map((k) => {
-          const plan = result[k]
-          return [
-            m[k],
-            ...(typeof plan === "string"
-              ? [m[plan]]
-              : rows.map((row) => m[row] + " — " + plan[row])),
-          ].join("\n")
-        }),
+        ...plans.flatMap(({ title, plan }) => [
+          ...(title ? [title] : []),
+          ...(typeof plan === "string"
+            ? [m[plan]]
+            : rows.map((row) => m[row] + " — " + plan[row])),
+        ]),
         ...(savings ? metrics.map((k) => m[k] + " — " + savings[k]) : []),
       ].join("\n")
     : ""
@@ -134,7 +130,7 @@ export default function CreditCardMinimumPaymentCalculator({
           <ToolCopyButton
             key={copyText}
             value={copyText}
-            disabled={!ready || !result}
+            disabled={!ready}
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.copyFailed}
@@ -159,36 +155,33 @@ export default function CreditCardMinimumPaymentCalculator({
                   </div>
                 ))}
               </dl>
-              {plans.map((k) => {
-                const plan = result[k]
-                return (
-                  <div
-                    key={k}
-                    className="grid gap-2 border-b pb-4 last:border-0 last:pb-0"
-                  >
-                    <h3 className="font-medium">{m[k]}</h3>
-                    {typeof plan === "string" ? (
-                      <p className="text-sm text-destructive" role="alert">
-                        {m[plan]}
-                      </p>
-                    ) : (
-                      <dl className="grid gap-1 text-sm">
-                        {rows.map((row) => (
-                          <div
-                            key={row}
-                            className="flex flex-wrap justify-between gap-x-2"
-                          >
-                            <dt className="text-muted-foreground">{m[row]}</dt>
-                            <dd className="font-medium tabular-nums">
-                              <bdi dir="ltr">{plan[row]}</bdi>
-                            </dd>
-                          </div>
-                        ))}
-                      </dl>
-                    )}
-                  </div>
-                )
-              })}
+              {plans.map(({ title, plan }) => (
+                <div
+                  key={title ?? "shared"}
+                  className="grid gap-2 border-b pb-4 last:border-0 last:pb-0"
+                >
+                  {title && <h3 className="font-medium">{title}</h3>}
+                  {typeof plan === "string" ? (
+                    <p className="text-sm text-destructive" role="alert">
+                      {m[plan]}
+                    </p>
+                  ) : (
+                    <dl className="grid gap-1 text-sm">
+                      {rows.map((row) => (
+                        <div
+                          key={row}
+                          className="flex flex-wrap justify-between gap-x-2"
+                        >
+                          <dt className="text-muted-foreground">{m[row]}</dt>
+                          <dd className="font-medium tabular-nums">
+                            <bdi dir="ltr">{plan[row]}</bdi>
+                          </dd>
+                        </div>
+                      ))}
+                    </dl>
+                  )}
+                </div>
+              ))}
               {savings && (
                 <dl className="grid gap-2">
                   {metrics.map((k) => (

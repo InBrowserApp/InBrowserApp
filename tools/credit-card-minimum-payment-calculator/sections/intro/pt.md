@@ -9,7 +9,7 @@ Introduza o saldo no início do mês, a taxa de juro anual e as condições de p
 
 ## Porquê continuar a pagar o primeiro valor?
 
-Num saldo de 3.000 a 18% ao ano, o primeiro mês acrescenta 45 de juros. Com um mínimo de 3% do novo saldo e um valor mínimo de 25, o primeiro pagamento é 91,35. Apenas 46,35 reduzem a dívida.
+Num saldo de 3000 a 18% ao ano, o primeiro mês acrescenta 45 de juros. Com um mínimo de 3% do novo saldo e um valor mínimo de 25, o primeiro pagamento é 91,35. Apenas 46,35 reduzem a dívida.
 
 À medida que o saldo diminui, o pagamento exigido também costuma diminuir. Neste exemplo, pagar apenas o mínimo demora **129 meses** e custa 2.433,85 em juros. Manter o pagamento em 91,35 liquida a dívida em **46 meses** e poupa 1.270,86 em juros. O último pagamento pode ser menor.
 

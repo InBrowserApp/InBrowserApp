@@ -72,3 +72,12 @@ test("accepts localized decimals and rejects grouped, malformed or imprecise val
   ])
     expect(compare({ balance }).result).toBeNull()
 })
+
+test("keeps the fixed alternative when the minimum exceeds the projection window", () => {
+  expect(compare({ percent: "1.5" }).result).toMatchObject({
+    first: "45.68",
+    minimum: "tooLong",
+    fixed: { months: "283", interest: "9,907.48", total: "12,907.48" },
+    savings: null,
+  })
+})

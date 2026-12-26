@@ -9,7 +9,7 @@ Formül sonucu ile en düşük ödeme tutarından büyük olanı ödenir; ödeme
 
 ## Neden ilk tutarı ödemeye devam etmeli?
 
-Yıllık %18 faizle 3.000 borca ilk ay 45 faiz eklenir. Yeni borcun %3'ü asgari ödeme ve en düşük tutar 25 ise ilk ödeme 91,35 olur. Bunun yalnızca 46,35'i borcu azaltır.
+Yıllık %18 faizle 3000 borca ilk ay 45 faiz eklenir. Yeni borcun %3'ü asgari ödeme ve en düşük tutar 25 ise ilk ödeme 91,35 olur. Bunun yalnızca 46,35'i borcu azaltır.
 
 Borç azaldıkça gereken ödeme de genellikle azalır. Bu örnekte yalnızca asgari tutarı ödemek 129 ay sürer ve 2.433,85 faiz maliyeti oluşturur. Her ay 91,35 ödemek borcu 46 ayda kapatır ve 1.270,86 faiz tasarrufu sağlar. Son ödeme daha küçük olabilir.
 
