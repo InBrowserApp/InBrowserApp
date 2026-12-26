@@ -132,7 +132,7 @@ test("keeps both unit selectors and measurements entered before JavaScript loads
     [m.length, "8", "ft"],
     [m.width, "4", "ft"],
     [m.plant, "12", "in"],
-  ]) {
+  ] as const) {
     fireEvent.change(screen.getByLabelText(label), { target: { value: text } })
     fireEvent.change(screen.getByLabelText(label + " · " + m.unit), {
       target: { value: unit },
