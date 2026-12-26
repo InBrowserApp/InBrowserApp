@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Notebook kiezen",
+  "changeFile": "Notebook wijzigen",
+  "dropHint": "of zet hier een .ipynb-bestand neer",
+  "privacy": "Je notebook blijft op dit apparaat. Er wordt geen code uitgevoerd.",
+  "hint": "Wist alle uitvoer van codecellen, uitvoeringstellers en opgeslagen widgetstatus.",
+  "busy": "Uitvoer wissen…",
+  "cancel": "Annuleren",
+  "limit": "Kies een notebook van maximaal 64 MiB met minder dan 100.000 cellen.",
+  "failed": "Dit notebook kon niet worden gelezen. Kies een geldig UTF-8-.ipynb-bestand in notebookformaat 4.",
+  "empty": "Dit notebook bevat al geen uitvoer, uitvoeringstellers of opgeslagen widgetstatus.",
+  "outputs": "Uitvoer verwijderd",
+  "counts": "Uitvoeringstellers gereset",
+  "widgets": "Opgeslagen widgetstatus verwijderd",
+  "before": "Oorspronkelijke grootte",
+  "after": "Nieuwe grootte",
+  "warning": "Controleer code, Markdown, bijlagen en resterende metadata voordat je deelt. Ze kunnen privégegevens bevatten.",
+  "download": "Opgeschoond notebook downloaden"
+}

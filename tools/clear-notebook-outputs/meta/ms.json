@@ -1,0 +1,4 @@
+{
+  "name": "Kosongkan Output Buku Nota Jupyter",
+  "description": "Buang plot, log, kiraan pelaksanaan dan keadaan widget tersimpan daripada buku nota Jupyter. Muat turun salinan .ipynb dengan kod dan Markdown utuh."
+}

@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Notebook auswählen",
+  "changeFile": "Notebook wechseln",
+  "dropHint": "oder eine .ipynb-Datei hier ablegen",
+  "privacy": "Dein Notebook bleibt auf diesem Gerät. Es wird kein Code ausgeführt.",
+  "hint": "Entfernt alle Codezellen-Ausgaben, Ausführungszähler und gespeicherten Widget-Zustände.",
+  "busy": "Ausgaben werden gelöscht…",
+  "cancel": "Abbrechen",
+  "limit": "Wähle ein Notebook bis 64 MiB mit weniger als 100.000 Zellen.",
+  "failed": "Dieses Notebook konnte nicht gelesen werden. Wähle eine gültige UTF-8-.ipynb-Datei im Notebookformat 4.",
+  "empty": "Dieses Notebook enthält bereits keine Ausgaben, Ausführungszähler oder gespeicherten Widget-Zustände.",
+  "outputs": "Ausgaben entfernt",
+  "counts": "Ausführungszähler zurückgesetzt",
+  "widgets": "Gespeicherter Widget-Zustand entfernt",
+  "before": "Originalgröße",
+  "after": "Neue Größe",
+  "warning": "Prüfe Code, Markdown, Anhänge und verbleibende Metadaten vor dem Teilen. Sie können private Daten enthalten.",
+  "download": "Bereinigtes Notebook herunterladen"
+}

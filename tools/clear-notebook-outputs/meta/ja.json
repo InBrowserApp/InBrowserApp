@@ -1,0 +1,4 @@
+{
+  "name": "Jupyter Notebookの出力をクリア",
+  "description": "Jupyterノートブックに保存された図、ログ、実行回数、ウィジェットの状態を削除し、コードとMarkdownを保持した.ipynbのコピーを保存します。"
+}

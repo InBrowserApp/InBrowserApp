@@ -25895,6 +25895,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "clear-notebook-outputs",
+    category: "document",
+    icon: "eraser",
+    tags: [
+      "jupyter",
+      "notebook",
+      "ipynb",
+      "clear",
+      "outputs",
+      "code",
+      "cleanup",
+    ],
+    locales: {
+      ar: {
+        name: "مسح مخرجات دفتر Jupyter",
+        description:
+          "احذف الرسوم والسجلات وأعداد التنفيذ وحالة أدوات التفاعل المحفوظة من دفتر Jupyter ونزّل نسخة ‎.ipynb مع بقاء الكود وMarkdown.",
+      },
+      de: {
+        name: "Jupyter-Notebook-Ausgaben löschen",
+        description:
+          "Entferne gespeicherte Diagramme, Protokolle, Ausführungszähler und Widget-Zustände aus einem Jupyter-Notebook. Lade eine bereinigte .ipynb-Kopie mit unverändertem Code und Markdown herunter.",
+      },
+      en: {
+        name: "Clear Jupyter Notebook Outputs",
+        description:
+          "Remove saved plots, logs, execution counts and widget state from a Jupyter notebook. Download a clean .ipynb copy with code and Markdown intact.",
+      },
+      es: {
+        name: "Borrar salidas de Jupyter Notebook",
+        description:
+          "Elimina gráficos, registros, contadores de ejecución y estado de widgets guardados de un cuaderno Jupyter. Descarga una copia .ipynb limpia con código y Markdown intactos.",
+      },
+      fr: {
+        name: "Effacer les sorties d’un notebook Jupyter",
+        description:
+          "Supprimez graphiques, journaux, compteurs d’exécution et état des widgets enregistrés d’un notebook Jupyter. Téléchargez une copie .ipynb propre avec code et Markdown intacts.",
+      },
+      he: {
+        name: "ניקוי פלטי מחברת Jupyter",
+        description:
+          "הסירו תרשימים, יומנים, מוני הרצה ומצב יישומונים שמור ממחברת Jupyter והורידו עותק ‎.ipynb עם קוד ו־Markdown.",
+      },
+      hi: {
+        name: "Jupyter नोटबुक आउटपुट साफ़ करें",
+        description:
+          "Jupyter नोटबुक से सहेजे प्लॉट, लॉग, निष्पादन गणना और विजेट स्थिति हटाएँ। कोड और Markdown सहित साफ़ .ipynb प्रति डाउनलोड करें।",
+      },
+      id: {
+        name: "Hapus Output Notebook Jupyter",
+        description:
+          "Hapus plot, log, hitungan eksekusi, dan status widget tersimpan dari notebook Jupyter. Unduh salinan .ipynb dengan kode dan Markdown tetap utuh.",
+      },
+      it: {
+        name: "Cancellare output di Jupyter Notebook",
+        description:
+          "Rimuovi grafici, log, conteggi di esecuzione e stato dei widget salvati da un notebook Jupyter. Scarica una copia .ipynb pulita con codice e Markdown intatti.",
+      },
+      ja: {
+        name: "Jupyter Notebookの出力をクリア",
+        description:
+          "Jupyterノートブックに保存された図、ログ、実行回数、ウィジェットの状態を削除し、コードとMarkdownを保持した.ipynbのコピーを保存します。",
+      },
+      ko: {
+        name: "Jupyter 노트북 출력 지우기",
+        description:
+          "Jupyter 노트북에서 저장된 그래프, 로그, 실행 횟수와 위젯 상태를 제거합니다. 코드와 Markdown을 유지한 .ipynb 사본을 다운로드하세요.",
+      },
+      ms: {
+        name: "Kosongkan Output Buku Nota Jupyter",
+        description:
+          "Buang plot, log, kiraan pelaksanaan dan keadaan widget tersimpan daripada buku nota Jupyter. Muat turun salinan .ipynb dengan kod dan Markdown utuh.",
+      },
+      nl: {
+        name: "Jupyter-notebookuitvoer wissen",
+        description:
+          "Verwijder opgeslagen grafieken, logboeken, uitvoeringstellers en widgetstatus uit een Jupyter-notebook. Download een schone .ipynb-kopie met code en Markdown intact.",
+      },
+      no: {
+        name: "Fjern utdata fra Jupyter-notatbok",
+        description:
+          "Fjern lagrede diagrammer, logger, kjøretellere og widgettilstand fra en Jupyter-notatbok. Last ned en ren .ipynb-kopi med kode og Markdown intakt.",
+      },
+      pl: {
+        name: "Usuń wyniki z notatnika Jupyter",
+        description:
+          "Usuń zapisane wykresy, dzienniki, liczniki wykonań i stan widżetów z notatnika Jupyter. Pobierz czystą kopię .ipynb z zachowanym kodem i Markdown.",
+      },
+      pt: {
+        name: "Limpar saídas de notebook Jupyter",
+        description:
+          "Remova gráficos, logs, contagens de execução e estado de widgets salvos de um notebook Jupyter. Baixe uma cópia .ipynb limpa com código e Markdown intactos.",
+      },
+      ru: {
+        name: "Очистить выводы блокнота Jupyter",
+        description:
+          "Удалите сохранённые графики, журналы, счётчики выполнения и состояние виджетов из блокнота Jupyter. Скачайте очищенную копию .ipynb с сохранённым кодом и Markdown.",
+      },
+      sv: {
+        name: "Rensa utdata i Jupyter-anteckningsbok",
+        description:
+          "Ta bort sparade diagram, loggar, körningsräknare och widgettillstånd från en Jupyter-anteckningsbok. Ladda ner en ren .ipynb-kopia med kod och Markdown intakta.",
+      },
+      th: {
+        name: "ล้างผลลัพธ์ Jupyter Notebook",
+        description:
+          "ลบกราฟ บันทึก จำนวนครั้งที่รัน และสถานะวิดเจ็ตที่บันทึกจาก Jupyter notebook ดาวน์โหลดสำเนา .ipynb ที่ยังคงโค้ดและ Markdown",
+      },
+      tr: {
+        name: "Jupyter Not Defteri Çıktılarını Temizle",
+        description:
+          "Jupyter not defterinden kayıtlı grafikleri, günlükleri, yürütme sayılarını ve widget durumunu kaldırın. Kod ve Markdown korunarak temiz .ipynb kopyası indirin.",
+      },
+      vi: {
+        name: "Xóa đầu ra Jupyter Notebook",
+        description:
+          "Xóa biểu đồ, nhật ký, số lần thực thi và trạng thái widget đã lưu khỏi Jupyter notebook. Tải bản sao .ipynb sạch, giữ nguyên mã và Markdown.",
+      },
+      "zh-CN": {
+        name: "清除 Jupyter Notebook 输出",
+        description:
+          "从 Jupyter Notebook 中移除保存的图表、日志、执行计数和小部件状态，下载保留代码与 Markdown 的干净 .ipynb 副本。",
+      },
+      "zh-TW": {
+        name: "清除 Jupyter Notebook 輸出",
+        description:
+          "從 Jupyter Notebook 移除儲存的圖表、日誌、執行計數和小工具狀態，下載保留程式碼與 Markdown 的乾淨 .ipynb 副本。",
+      },
+    },
+    relatedGroups: ["notebook-document"],
+    relatedTools: [
+      "notebook-viewer",
+      "notebook-export",
+      "ipynb-to-pdf-converter",
+    ],
+  },
+  {
     slug: "click-speed-test",
     category: "games",
     secondaryCategories: ["device"],
@@ -189668,6 +189805,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "random-name-picker",
       "printable-weekly-schedule",
       "wedding-seating-chart-maker",
+    ],
+  },
+  "clear-notebook-outputs": {
+    slug: "clear-notebook-outputs",
+    category: "document",
+    icon: "eraser",
+    tags: [
+      "jupyter",
+      "notebook",
+      "ipynb",
+      "clear",
+      "outputs",
+      "code",
+      "cleanup",
+    ],
+    locales: {
+      ar: {
+        name: "مسح مخرجات دفتر Jupyter",
+        description:
+          "احذف الرسوم والسجلات وأعداد التنفيذ وحالة أدوات التفاعل المحفوظة من دفتر Jupyter ونزّل نسخة ‎.ipynb مع بقاء الكود وMarkdown.",
+      },
+      de: {
+        name: "Jupyter-Notebook-Ausgaben löschen",
+        description:
+          "Entferne gespeicherte Diagramme, Protokolle, Ausführungszähler und Widget-Zustände aus einem Jupyter-Notebook. Lade eine bereinigte .ipynb-Kopie mit unverändertem Code und Markdown herunter.",
+      },
+      en: {
+        name: "Clear Jupyter Notebook Outputs",
+        description:
+          "Remove saved plots, logs, execution counts and widget state from a Jupyter notebook. Download a clean .ipynb copy with code and Markdown intact.",
+      },
+      es: {
+        name: "Borrar salidas de Jupyter Notebook",
+        description:
+          "Elimina gráficos, registros, contadores de ejecución y estado de widgets guardados de un cuaderno Jupyter. Descarga una copia .ipynb limpia con código y Markdown intactos.",
+      },
+      fr: {
+        name: "Effacer les sorties d’un notebook Jupyter",
+        description:
+          "Supprimez graphiques, journaux, compteurs d’exécution et état des widgets enregistrés d’un notebook Jupyter. Téléchargez une copie .ipynb propre avec code et Markdown intacts.",
+      },
+      he: {
+        name: "ניקוי פלטי מחברת Jupyter",
+        description:
+          "הסירו תרשימים, יומנים, מוני הרצה ומצב יישומונים שמור ממחברת Jupyter והורידו עותק ‎.ipynb עם קוד ו־Markdown.",
+      },
+      hi: {
+        name: "Jupyter नोटबुक आउटपुट साफ़ करें",
+        description:
+          "Jupyter नोटबुक से सहेजे प्लॉट, लॉग, निष्पादन गणना और विजेट स्थिति हटाएँ। कोड और Markdown सहित साफ़ .ipynb प्रति डाउनलोड करें।",
+      },
+      id: {
+        name: "Hapus Output Notebook Jupyter",
+        description:
+          "Hapus plot, log, hitungan eksekusi, dan status widget tersimpan dari notebook Jupyter. Unduh salinan .ipynb dengan kode dan Markdown tetap utuh.",
+      },
+      it: {
+        name: "Cancellare output di Jupyter Notebook",
+        description:
+          "Rimuovi grafici, log, conteggi di esecuzione e stato dei widget salvati da un notebook Jupyter. Scarica una copia .ipynb pulita con codice e Markdown intatti.",
+      },
+      ja: {
+        name: "Jupyter Notebookの出力をクリア",
+        description:
+          "Jupyterノートブックに保存された図、ログ、実行回数、ウィジェットの状態を削除し、コードとMarkdownを保持した.ipynbのコピーを保存します。",
+      },
+      ko: {
+        name: "Jupyter 노트북 출력 지우기",
+        description:
+          "Jupyter 노트북에서 저장된 그래프, 로그, 실행 횟수와 위젯 상태를 제거합니다. 코드와 Markdown을 유지한 .ipynb 사본을 다운로드하세요.",
+      },
+      ms: {
+        name: "Kosongkan Output Buku Nota Jupyter",
+        description:
+          "Buang plot, log, kiraan pelaksanaan dan keadaan widget tersimpan daripada buku nota Jupyter. Muat turun salinan .ipynb dengan kod dan Markdown utuh.",
+      },
+      nl: {
+        name: "Jupyter-notebookuitvoer wissen",
+        description:
+          "Verwijder opgeslagen grafieken, logboeken, uitvoeringstellers en widgetstatus uit een Jupyter-notebook. Download een schone .ipynb-kopie met code en Markdown intact.",
+      },
+      no: {
+        name: "Fjern utdata fra Jupyter-notatbok",
+        description:
+          "Fjern lagrede diagrammer, logger, kjøretellere og widgettilstand fra en Jupyter-notatbok. Last ned en ren .ipynb-kopi med kode og Markdown intakt.",
+      },
+      pl: {
+        name: "Usuń wyniki z notatnika Jupyter",
+        description:
+          "Usuń zapisane wykresy, dzienniki, liczniki wykonań i stan widżetów z notatnika Jupyter. Pobierz czystą kopię .ipynb z zachowanym kodem i Markdown.",
+      },
+      pt: {
+        name: "Limpar saídas de notebook Jupyter",
+        description:
+          "Remova gráficos, logs, contagens de execução e estado de widgets salvos de um notebook Jupyter. Baixe uma cópia .ipynb limpa com código e Markdown intactos.",
+      },
+      ru: {
+        name: "Очистить выводы блокнота Jupyter",
+        description:
+          "Удалите сохранённые графики, журналы, счётчики выполнения и состояние виджетов из блокнота Jupyter. Скачайте очищенную копию .ipynb с сохранённым кодом и Markdown.",
+      },
+      sv: {
+        name: "Rensa utdata i Jupyter-anteckningsbok",
+        description:
+          "Ta bort sparade diagram, loggar, körningsräknare och widgettillstånd från en Jupyter-anteckningsbok. Ladda ner en ren .ipynb-kopia med kod och Markdown intakta.",
+      },
+      th: {
+        name: "ล้างผลลัพธ์ Jupyter Notebook",
+        description:
+          "ลบกราฟ บันทึก จำนวนครั้งที่รัน และสถานะวิดเจ็ตที่บันทึกจาก Jupyter notebook ดาวน์โหลดสำเนา .ipynb ที่ยังคงโค้ดและ Markdown",
+      },
+      tr: {
+        name: "Jupyter Not Defteri Çıktılarını Temizle",
+        description:
+          "Jupyter not defterinden kayıtlı grafikleri, günlükleri, yürütme sayılarını ve widget durumunu kaldırın. Kod ve Markdown korunarak temiz .ipynb kopyası indirin.",
+      },
+      vi: {
+        name: "Xóa đầu ra Jupyter Notebook",
+        description:
+          "Xóa biểu đồ, nhật ký, số lần thực thi và trạng thái widget đã lưu khỏi Jupyter notebook. Tải bản sao .ipynb sạch, giữ nguyên mã và Markdown.",
+      },
+      "zh-CN": {
+        name: "清除 Jupyter Notebook 输出",
+        description:
+          "从 Jupyter Notebook 中移除保存的图表、日志、执行计数和小部件状态，下载保留代码与 Markdown 的干净 .ipynb 副本。",
+      },
+      "zh-TW": {
+        name: "清除 Jupyter Notebook 輸出",
+        description:
+          "從 Jupyter Notebook 移除儲存的圖表、日誌、執行計數和小工具狀態，下載保留程式碼與 Markdown 的乾淨 .ipynb 副本。",
+      },
+    },
+    relatedGroups: ["notebook-document"],
+    relatedTools: [
+      "notebook-viewer",
+      "notebook-export",
+      "ipynb-to-pdf-converter",
     ],
   },
   "click-speed-test": {

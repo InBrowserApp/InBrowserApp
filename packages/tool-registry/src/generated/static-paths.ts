@@ -17758,6 +17758,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "clear-notebook-outputs",
+    language: "ar",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "de",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "en",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "es",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "fr",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "he",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "hi",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "id",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "it",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "ja",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "ko",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "ms",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "nl",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "no",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "pl",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "pt",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "ru",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "sv",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "th",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "tr",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "vi",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "zh-CN",
+  },
+  {
+    slug: "clear-notebook-outputs",
+    language: "zh-TW",
+  },
+  {
     slug: "click-speed-test",
     language: "ar",
   },

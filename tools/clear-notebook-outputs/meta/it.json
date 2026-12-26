@@ -1,0 +1,4 @@
+{
+  "name": "Cancellare output di Jupyter Notebook",
+  "description": "Rimuovi grafici, log, conteggi di esecuzione e stato dei widget salvati da un notebook Jupyter. Scarica una copia .ipynb pulita con codice e Markdown intatti."
+}

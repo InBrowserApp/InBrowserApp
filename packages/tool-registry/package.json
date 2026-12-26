@@ -200,6 +200,7 @@
     "@tool/circle-of-fifths": "workspace:*",
     "@tool/cityhash64-hash-text-or-file": "workspace:*",
     "@tool/classroom-seating-chart-maker": "workspace:*",
+    "@tool/clear-notebook-outputs": "workspace:*",
     "@tool/click-speed-test": "workspace:*",
     "@tool/code-minifier": "workspace:*",
     "@tool/code-screenshot-generator": "workspace:*",

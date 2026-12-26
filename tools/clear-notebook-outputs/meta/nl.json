@@ -1,0 +1,4 @@
+{
+  "name": "Jupyter-notebookuitvoer wissen",
+  "description": "Verwijder opgeslagen grafieken, logboeken, uitvoeringstellers en widgetstatus uit een Jupyter-notebook. Download een schone .ipynb-kopie met code en Markdown intact."
+}

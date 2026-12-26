@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Choisir un notebook",
+  "changeFile": "Changer de notebook",
+  "dropHint": "ou déposez un fichier .ipynb ici",
+  "privacy": "Votre notebook reste sur cet appareil. Aucun code n’est exécuté.",
+  "hint": "Efface toutes les sorties des cellules de code, les compteurs d’exécution et l’état enregistré des widgets.",
+  "busy": "Effacement des sorties…",
+  "cancel": "Annuler",
+  "limit": "Choisissez un notebook de 64 Mio maximum avec moins de 100 000 cellules.",
+  "failed": "Impossible de lire ce notebook. Choisissez un fichier .ipynb UTF-8 valide au format 4.",
+  "empty": "Ce notebook ne contient déjà aucune sortie, aucun compteur d’exécution ni état de widget enregistré.",
+  "outputs": "Sorties supprimées",
+  "counts": "Compteurs d’exécution réinitialisés",
+  "widgets": "État enregistré des widgets supprimé",
+  "before": "Taille d’origine",
+  "after": "Nouvelle taille",
+  "warning": "Vérifiez le code, Markdown, les pièces jointes et métadonnées restantes avant de partager. Ils peuvent contenir des données privées.",
+  "download": "Télécharger le notebook nettoyé"
+}

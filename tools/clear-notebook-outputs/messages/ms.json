@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Pilih buku nota",
+  "changeFile": "Tukar buku nota",
+  "dropHint": "atau lepaskan fail .ipynb di sini",
+  "privacy": "Buku nota kekal pada peranti ini. Tiada kod dijalankan.",
+  "hint": "Mengosongkan semua output sel kod, kiraan pelaksanaan dan keadaan widget tersimpan.",
+  "busy": "Mengosongkan output…",
+  "cancel": "Batal",
+  "limit": "Pilih buku nota sehingga 64 MiB dengan kurang daripada 100,000 sel.",
+  "failed": "Buku nota tidak dapat dibaca. Pilih fail .ipynb UTF-8 sah dalam format buku nota 4.",
+  "empty": "Buku nota ini sudah tiada output, kiraan pelaksanaan atau keadaan widget tersimpan.",
+  "outputs": "Output dibuang",
+  "counts": "Kiraan pelaksanaan ditetapkan semula",
+  "widgets": "Keadaan widget tersimpan dibuang",
+  "before": "Saiz asal",
+  "after": "Saiz baharu",
+  "warning": "Semak kod, Markdown, lampiran dan metadata yang tinggal sebelum berkongsi. Ia mungkin mengandungi data peribadi.",
+  "download": "Muat turun buku nota bersih"
+}

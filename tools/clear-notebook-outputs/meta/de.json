@@ -1,0 +1,4 @@
+{
+  "name": "Jupyter-Notebook-Ausgaben löschen",
+  "description": "Entferne gespeicherte Diagramme, Protokolle, Ausführungszähler und Widget-Zustände aus einem Jupyter-Notebook. Lade eine bereinigte .ipynb-Kopie mit unverändertem Code und Markdown herunter."
+}

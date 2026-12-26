@@ -1,0 +1,4 @@
+{
+  "name": "Clear Jupyter Notebook Outputs",
+  "description": "Remove saved plots, logs, execution counts and widget state from a Jupyter notebook. Download a clean .ipynb copy with code and Markdown intact."
+}

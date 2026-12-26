@@ -1,0 +1,4 @@
+{
+  "name": "Rensa utdata i Jupyter-anteckningsbok",
+  "description": "Ta bort sparade diagram, loggar, körningsräknare och widgettillstånd från en Jupyter-anteckningsbok. Ladda ner en ren .ipynb-kopia med kod och Markdown intakta."
+}

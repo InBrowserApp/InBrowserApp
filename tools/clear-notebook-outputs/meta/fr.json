@@ -1,0 +1,4 @@
+{
+  "name": "Effacer les sorties d’un notebook Jupyter",
+  "description": "Supprimez graphiques, journaux, compteurs d’exécution et état des widgets enregistrés d’un notebook Jupyter. Téléchargez une copie .ipynb propre avec code et Markdown intacts."
+}

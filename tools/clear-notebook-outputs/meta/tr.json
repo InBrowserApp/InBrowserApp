@@ -1,0 +1,4 @@
+{
+  "name": "Jupyter Not Defteri Çıktılarını Temizle",
+  "description": "Jupyter not defterinden kayıtlı grafikleri, günlükleri, yürütme sayılarını ve widget durumunu kaldırın. Kod ve Markdown korunarak temiz .ipynb kopyası indirin."
+}

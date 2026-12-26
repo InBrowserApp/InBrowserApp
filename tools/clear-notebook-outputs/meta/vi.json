@@ -1,0 +1,4 @@
+{
+  "name": "Xóa đầu ra Jupyter Notebook",
+  "description": "Xóa biểu đồ, nhật ký, số lần thực thi và trạng thái widget đã lưu khỏi Jupyter notebook. Tải bản sao .ipynb sạch, giữ nguyên mã và Markdown."
+}

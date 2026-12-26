@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Välj anteckningsbok",
+  "changeFile": "Byt anteckningsbok",
+  "dropHint": "eller släpp en .ipynb-fil här",
+  "privacy": "Anteckningsboken stannar på enheten. Ingen kod körs.",
+  "hint": "Rensar alla kodcellers utdata, körningsräknare och sparade widgettillstånd.",
+  "busy": "Rensar utdata…",
+  "cancel": "Avbryt",
+  "limit": "Välj en anteckningsbok på högst 64 MiB med färre än 100 000 celler.",
+  "failed": "Kunde inte läsa anteckningsboken. Välj en giltig UTF-8-.ipynb-fil i anteckningsboksformat 4.",
+  "empty": "Anteckningsboken har redan inga utdata, körningsräknare eller sparade widgettillstånd.",
+  "outputs": "Utdata borttagna",
+  "counts": "Körningsräknare återställda",
+  "widgets": "Sparat widgettillstånd borttaget",
+  "before": "Ursprunglig storlek",
+  "after": "Ny storlek",
+  "warning": "Granska kod, Markdown, bilagor och återstående metadata före delning. De kan innehålla privata uppgifter.",
+  "download": "Ladda ner rensad anteckningsbok"
+}
