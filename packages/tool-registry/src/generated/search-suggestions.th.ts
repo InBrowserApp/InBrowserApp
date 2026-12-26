@@ -913,6 +913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cbz-to-pdf-converter",
   },
   {
+    category: "video",
+    name: "เครื่องคำนวณพื้นที่เก็บข้อมูลกล้องวงจรปิด",
+    slug: "cctv-storage-calculator",
+  },
+  {
     category: "network",
     name: "ตัวแยกวิเคราะห์ใบรับรอง X.509 และกุญแจสาธารณะ",
     slug: "certificate-public-key-parser",

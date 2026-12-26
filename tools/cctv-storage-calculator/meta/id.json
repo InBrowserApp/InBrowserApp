@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Penyimpanan CCTV",
+  "description": "Perkirakan penyimpanan kamera dan jumlah hari rekaman yang muat di NVR atau DVR berdasarkan bitrate rata-rata dan jam rekam harian."
+}

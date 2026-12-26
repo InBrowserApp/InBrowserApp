@@ -913,6 +913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cbz-to-pdf-converter",
   },
   {
+    category: "video",
+    name: "Opslagcalculator voor bewakingscamera’s",
+    slug: "cctv-storage-calculator",
+  },
+  {
     category: "network",
     name: "Parser voor X.509-certificaten en openbare sleutels",
     slug: "certificate-public-key-parser",

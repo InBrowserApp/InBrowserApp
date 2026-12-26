@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de stockage pour la vidéosurveillance",
+  "description": "Estimez le stockage nécessaire aux caméras et la durée d’enregistrement sur NVR ou DVR selon le débit moyen et les heures enregistrées par jour."
+}

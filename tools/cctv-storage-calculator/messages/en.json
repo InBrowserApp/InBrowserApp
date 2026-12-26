@@ -1,0 +1,21 @@
+{
+  "cameras": "Number of cameras",
+  "rate": "Average bitrate per camera (Mbps)",
+  "hours": "Recording hours per day",
+  "days": "Days to keep recordings",
+  "capacity": "Usable storage (TB, optional)",
+  "hint": "Use 24 hours for continuous recording. For motion events, enter the average hours actually recorded each day.",
+  "reset": "Reset example",
+  "required": "Storage needed (TB)",
+  "combined": "Combined bitrate (Mbps)",
+  "daily": "Storage per day (GB)",
+  "retention": "Estimated retention (days)",
+  "note": "Estimates use decimal storage units. Allow extra space for variable bitrates and recorder overhead.",
+  "empty": "Enter the camera count, bitrate, hours and days.",
+  "positive": "Enter a number greater than zero.",
+  "whole": "Enter a positive whole number.",
+  "hoursError": "Enter more than 0 and at most 24 hours.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

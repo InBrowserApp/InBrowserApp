@@ -189,6 +189,7 @@
     "@tool/cbz-reader": "workspace:*",
     "@tool/cbz-to-epub-converter": "workspace:*",
     "@tool/cbz-to-pdf-converter": "workspace:*",
+    "@tool/cctv-storage-calculator": "workspace:*",
     "@tool/certificate-public-key-parser": "workspace:*",
     "@tool/chd-to-bin-cue-converter": "workspace:*",
     "@tool/chemical-equation-balancer": "workspace:*",

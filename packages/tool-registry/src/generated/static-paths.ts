@@ -16746,6 +16746,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cctv-storage-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "de",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "en",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "es",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "he",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "id",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "it",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "no",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "th",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "certificate-public-key-parser",
     language: "ar",
   },

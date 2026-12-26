@@ -1,0 +1,21 @@
+{
+  "cameras": "Jumlah kamera",
+  "rate": "Bitrate rata-rata per kamera (Mbps)",
+  "hours": "Jam rekam per hari",
+  "days": "Hari penyimpanan rekaman",
+  "capacity": "Penyimpanan yang dapat digunakan (TB, opsional)",
+  "hint": "Gunakan 24 jam untuk rekaman terus-menerus. Untuk gerakan, masukkan rata-rata jam yang benar-benar direkam per hari.",
+  "reset": "Atur ulang contoh",
+  "required": "Penyimpanan diperlukan (TB)",
+  "combined": "Bitrate gabungan (Mbps)",
+  "daily": "Penyimpanan per hari (GB)",
+  "retention": "Lama penyimpanan (hari)",
+  "note": "Perkiraan memakai satuan desimal. Sisakan ruang untuk bitrate variabel dan overhead perekam.",
+  "empty": "Masukkan jumlah kamera, bitrate, jam, dan hari.",
+  "positive": "Masukkan angka lebih dari nol.",
+  "whole": "Masukkan bilangan bulat positif.",
+  "hoursError": "Masukkan lebih dari 0 hingga 24 jam.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

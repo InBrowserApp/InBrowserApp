@@ -1,0 +1,21 @@
+{
+  "cameras": "Antall kameraer",
+  "rate": "Gjennomsnittlig bithastighet per kamera (Mbps)",
+  "hours": "Opptakstimer per dag",
+  "days": "Dager opptak beholdes",
+  "capacity": "Brukbar lagring (TB, valgfritt)",
+  "hint": "Bruk 24 timer for kontinuerlig opptak. Ved bevegelsesopptak oppgir du gjennomsnittlige timer som faktisk tas opp per dag.",
+  "reset": "Tilbakestill eksempel",
+  "required": "Nødvendig lagring (TB)",
+  "combined": "Samlet bithastighet (Mbps)",
+  "daily": "Lagring per dag (GB)",
+  "retention": "Lagringstid (dager)",
+  "note": "Anslag bruker desimale lagringsenheter. Sett av ekstra plass til variabel bithastighet og opptakerens overhead.",
+  "empty": "Oppgi antall kameraer, bithastighet, timer og dager.",
+  "positive": "Oppgi et tall større enn null.",
+  "whole": "Oppgi et positivt heltall.",
+  "hoursError": "Oppgi mer enn 0 og høyst 24 timer.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}
