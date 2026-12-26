@@ -5,7 +5,7 @@ export type Fields = { hours: string; minutes: string; seconds: string }
 export type Source = "time" | "pace"
 export type Pool = 25 | 50 | "yards"
 
-export function readNumber(value: string, lang: string) {
+function readNumber(value: string, lang: string) {
   const parsed = parseDecimalText(
     value.replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
     lang
