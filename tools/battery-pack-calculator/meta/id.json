@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Paket Baterai",
+  "description": "Hitung tegangan, kapasitas Ah, energi Wh, dan jumlah sel paket baterai berdasarkan sambungan seri dan paralel. Bandingkan konfigurasi menggunakan kapasitas sel dalam mAh atau Ah."
+}

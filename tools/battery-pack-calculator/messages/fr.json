@@ -1,0 +1,21 @@
+{
+  "settings": "Cellules et montage",
+  "voltage": "Tension nominale par cellule",
+  "capacity": "Capacité par cellule",
+  "unit": "Unité de capacité",
+  "series": "Groupes en série (S)",
+  "parallel": "Cellules par groupe (P)",
+  "pack": "Pack batterie",
+  "count": "Nombre de cellules",
+  "volts": "Tension nominale",
+  "ah": "Capacité du pack",
+  "wh": "Énergie nominale",
+  "positive": "Saisissez un nombre supérieur à zéro.",
+  "whole": "Saisissez un entier strictement positif.",
+  "empty": "Renseignez les quatre champs pour obtenir les caractéristiques du pack.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

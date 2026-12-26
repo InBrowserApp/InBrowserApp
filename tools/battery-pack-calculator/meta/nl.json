@@ -1,0 +1,4 @@
+{
+  "name": "Accupakketcalculator",
+  "description": "Bereken spanning, capaciteit in Ah, energie in Wh en aantal cellen van een accupakket op basis van serie- en parallelschakelingen. Vergelijk configuraties met celcapaciteit in mAh of Ah."
+}

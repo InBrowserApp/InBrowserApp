@@ -9570,6 +9570,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "battery-pack-calculator",
+    language: "ar",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "de",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "en",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "es",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "fr",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "he",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "hi",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "id",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "it",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "ja",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "ko",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "ms",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "nl",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "no",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "pl",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "pt",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "ru",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "sv",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "th",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "tr",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "vi",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "battery-pack-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "battery-runtime-calculator",
     language: "ar",
   },

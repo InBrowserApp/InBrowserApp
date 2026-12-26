@@ -524,6 +524,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Калькулятор аккумуляторной сборки",
+    slug: "battery-pack-calculator",
+  },
+  {
+    category: "science",
     name: "Калькулятор времени работы батареи",
     slug: "battery-runtime-calculator",
   },

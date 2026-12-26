@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore pacco batteria",
+  "description": "Calcola tensione, capacità in Ah, energia in Wh e numero di celle di un pacco batteria da collegamenti in serie e parallelo. Confronta configurazioni con capacità delle celle in mAh o Ah."
+}

@@ -1,0 +1,21 @@
+{
+  "settings": "Ogniwa i konfiguracja",
+  "voltage": "Napięcie nominalne ogniwa",
+  "capacity": "Pojemność ogniwa",
+  "unit": "Jednostka pojemności",
+  "series": "Grupy szeregowo (S)",
+  "parallel": "Ogniwa w grupie równolegle (P)",
+  "pack": "Pakiet akumulatorów",
+  "count": "Łączna liczba ogniw",
+  "volts": "Napięcie nominalne",
+  "ah": "Pojemność pakietu",
+  "wh": "Energia nominalna",
+  "positive": "Wpisz liczbę większą od zera.",
+  "whole": "Wpisz dodatnią liczbę całkowitą.",
+  "empty": "Wpisz wszystkie cztery wartości, aby zobaczyć parametry pakietu.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

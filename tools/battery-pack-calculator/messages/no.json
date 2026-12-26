@@ -1,0 +1,21 @@
+{
+  "settings": "Celler og konfigurasjon",
+  "voltage": "Nominell cellespenning",
+  "capacity": "Kapasitet per celle",
+  "unit": "Kapasitetsenhet",
+  "series": "Grupper i serie (S)",
+  "parallel": "Celler per gruppe (P)",
+  "pack": "Batteripakke",
+  "count": "Totalt antall celler",
+  "volts": "Nominell spenning",
+  "ah": "Batteripakkens kapasitet",
+  "wh": "Nominell energi",
+  "positive": "Oppgi et tall større enn null.",
+  "whole": "Oppgi et positivt heltall.",
+  "empty": "Oppgi alle fire verdiene for å se batteripakkens verdier.",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

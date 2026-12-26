@@ -1,0 +1,21 @@
+{
+  "settings": "Cellen en configuratie",
+  "voltage": "Nominale celspanning",
+  "capacity": "Capaciteit per cel",
+  "unit": "Capaciteitseenheid",
+  "series": "Groepen in serie (S)",
+  "parallel": "Cellen per groep (P)",
+  "pack": "Accupakket",
+  "count": "Totaal aantal cellen",
+  "volts": "Nominale spanning",
+  "ah": "Capaciteit van het pakket",
+  "wh": "Nominale energie",
+  "positive": "Vul een getal groter dan nul in.",
+  "whole": "Vul een positief geheel getal in.",
+  "empty": "Vul alle vier de waarden in om de specificaties te zien.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

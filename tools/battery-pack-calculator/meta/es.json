@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de paquetes de baterías",
+  "description": "Calcula tensión, capacidad en Ah, energía en Wh y número de celdas de un paquete de baterías a partir de conexiones en serie y paralelo. Compara configuraciones con capacidades en mAh o Ah."
+}

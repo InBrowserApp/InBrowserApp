@@ -1,0 +1,21 @@
+{
+  "settings": "Celler och konfiguration",
+  "voltage": "Nominell cellspänning",
+  "capacity": "Kapacitet per cell",
+  "unit": "Kapacitetsenhet",
+  "series": "Grupper i serie (S)",
+  "parallel": "Celler per grupp (P)",
+  "pack": "Batteripaket",
+  "count": "Totalt antal celler",
+  "volts": "Nominell spänning",
+  "ah": "Batteripaketets kapacitet",
+  "wh": "Nominell energi",
+  "positive": "Ange ett tal större än noll.",
+  "whole": "Ange ett positivt heltal.",
+  "empty": "Ange alla fyra värden för att se batteripaketets värden.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

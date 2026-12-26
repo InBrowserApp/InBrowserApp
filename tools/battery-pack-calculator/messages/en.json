@@ -1,0 +1,21 @@
+{
+  "settings": "Cells and configuration",
+  "voltage": "Nominal cell voltage",
+  "capacity": "Capacity per cell",
+  "unit": "Capacity unit",
+  "series": "Groups in series (S)",
+  "parallel": "Cells per group (P)",
+  "pack": "Battery pack",
+  "count": "Total cells",
+  "volts": "Nominal voltage",
+  "ah": "Pack capacity",
+  "wh": "Nominal energy",
+  "positive": "Enter a number greater than zero.",
+  "whole": "Enter a positive whole number.",
+  "empty": "Enter all four values to see the pack ratings.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

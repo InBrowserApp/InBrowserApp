@@ -524,6 +524,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "מחשבון מארז סוללה",
+    slug: "battery-pack-calculator",
+  },
+  {
+    category: "science",
     name: "מחשבון זמן פעולת סוללה",
     slug: "battery-runtime-calculator",
   },

@@ -1,0 +1,21 @@
+{
+  "settings": "Sel dan konfigurasi",
+  "voltage": "Tegangan nominal sel",
+  "capacity": "Kapasitas per sel",
+  "unit": "Satuan kapasitas",
+  "series": "Kelompok seri (S)",
+  "parallel": "Sel per kelompok paralel (P)",
+  "pack": "Paket baterai",
+  "count": "Total sel",
+  "volts": "Tegangan nominal",
+  "ah": "Kapasitas paket",
+  "wh": "Energi nominal",
+  "positive": "Masukkan angka lebih besar dari nol.",
+  "whole": "Masukkan bilangan bulat positif.",
+  "empty": "Masukkan keempat nilai untuk melihat spesifikasi paket.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

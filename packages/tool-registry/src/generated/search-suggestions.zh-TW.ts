@@ -524,6 +524,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "電池組計算機",
+    slug: "battery-pack-calculator",
+  },
+  {
+    category: "science",
     name: "電池續航時間計算機",
     slug: "battery-runtime-calculator",
   },

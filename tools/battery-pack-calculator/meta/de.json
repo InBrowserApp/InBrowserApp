@@ -1,0 +1,4 @@
+{
+  "name": "Akkupack-Rechner",
+  "description": "Berechnen Sie Spannung, Kapazität in Ah, Energie in Wh und Zellenzahl eines Akkupacks aus Reihen- und Parallelschaltung. Vergleichen Sie Varianten wie 10S3P und 5S6P."
+}
