@@ -131272,6 +131272,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "recipe-cost-calculator",
+    category: "finance",
+    secondaryCategories: ["math"],
+    icon: "receipt-text",
+    tags: [
+      "recipe cost calculator",
+      "food cost",
+      "ingredient cost",
+      "cost per serving",
+      "cost per portion",
+      "meal prep",
+      "bakery costing",
+      "grocery budget",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تكلفة الوصفة",
+        description:
+          "احسب تكلفة المكونات والتكلفة الإجمالية للوصفة وتكلفة الحصة من أسعار العبوات والكميات المستخدمة. امزج الوحدات المتوافقة وانسخ التفاصيل.",
+      },
+      de: {
+        name: "Rezeptkostenrechner",
+        description:
+          "Berechne Zutatenkosten, Gesamtkosten und Kosten pro Portion anhand von Einkaufspreisen und verwendeten Mengen. Kombiniere passende Einheiten und kopiere die Aufstellung.",
+      },
+      en: {
+        name: "Recipe Cost Calculator",
+        description:
+          "Calculate ingredient costs, total recipe cost and cost per serving from grocery prices and the amounts you use. Mix compatible units and copy the breakdown.",
+      },
+      es: {
+        name: "Calculadora de costes de recetas",
+        description:
+          "Calcula el coste de los ingredientes, el coste total y el coste por ración a partir de los precios y las cantidades utilizadas. Combina unidades compatibles y copia el desglose.",
+      },
+      fr: {
+        name: "Calculateur du coût de recette",
+        description:
+          "Calculez le coût des ingrédients, le coût total et le coût par portion à partir des prix et des quantités utilisées. Combinez des unités compatibles et copiez le détail.",
+      },
+      he: {
+        name: "מחשבון עלות מתכון",
+        description:
+          "חשבו את עלות המרכיבים, עלות המתכון והעלות למנה לפי מחירי האריזות והכמויות שבשימוש. אפשר לשלב יחידות תואמות ולהעתיק את הפירוט.",
+      },
+      hi: {
+        name: "रेसिपी लागत कैलकुलेटर",
+        description:
+          "पैकेट की कीमत और इस्तेमाल की गई मात्रा से सामग्री, पूरी रेसिपी और प्रति सर्विंग की लागत निकालें। संगत इकाइयाँ मिलाएँ और विवरण कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Biaya Resep",
+        description:
+          "Hitung biaya bahan, total biaya resep, dan biaya per porsi dari harga belanja dan jumlah yang digunakan. Gabungkan satuan yang sesuai dan salin rinciannya.",
+      },
+      it: {
+        name: "Calcolatore del costo delle ricette",
+        description:
+          "Calcola il costo degli ingredienti, il costo totale e il costo per porzione dai prezzi di acquisto e dalle quantità utilizzate. Combina unità compatibili e copia il dettaglio.",
+      },
+      ja: {
+        name: "レシピ原価計算機",
+        description:
+          "購入価格と使用量から食材費、レシピの合計原価、1人前あたりの原価を計算します。換算可能な単位を混在でき、内訳をコピーできます。",
+      },
+      ko: {
+        name: "레시피 원가 계산기",
+        description:
+          "구매 가격과 사용량으로 재료비, 레시피 총원가, 1인분당 원가를 계산하세요. 호환되는 단위를 섞어 쓰고 내역을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kos Resipi",
+        description:
+          "Kira kos bahan, jumlah kos resipi dan kos setiap hidangan daripada harga belian dan kuantiti yang digunakan. Gabungkan unit yang serasi dan salin butirannya.",
+      },
+      nl: {
+        name: "Receptkosten calculator",
+        description:
+          "Bereken de kosten van ingrediënten, de totale receptkosten en de kosten per portie op basis van aankoopprijzen en gebruikte hoeveelheden. Combineer passende eenheden en kopieer het overzicht.",
+      },
+      no: {
+        name: "Kalkulator for oppskriftskostnad",
+        description:
+          "Beregn ingredienskostnader, total kostnad og pris per porsjon ut fra pakkepriser og mengdene du bruker. Kombiner kompatible enheter og kopier oversikten.",
+      },
+      pl: {
+        name: "Kalkulator kosztu przepisu",
+        description:
+          "Oblicz koszt składników, całego przepisu i jednej porcji na podstawie cen opakowań i zużytych ilości. Łącz zgodne jednostki i kopiuj zestawienie.",
+      },
+      pt: {
+        name: "Calculadora de custo de receitas",
+        description:
+          "Calcule o custo dos ingredientes, o custo total e o custo por porção a partir dos preços de compra e das quantidades usadas. Combine unidades compatíveis e copie o detalhamento.",
+      },
+      ru: {
+        name: "Калькулятор стоимости рецепта",
+        description:
+          "Рассчитайте стоимость ингредиентов, всего рецепта и одной порции по ценам упаковок и используемым количествам. Сочетайте совместимые единицы и копируйте расчёт.",
+      },
+      sv: {
+        name: "Kostnadskalkylator för recept",
+        description:
+          "Beräkna ingrediensernas kostnad, receptets totalkostnad och kostnaden per portion utifrån inköpspriser och använda mängder. Kombinera kompatibla enheter och kopiera sammanställningen.",
+      },
+      th: {
+        name: "เครื่องคำนวณต้นทุนสูตรอาหาร",
+        description:
+          "คำนวณต้นทุนวัตถุดิบ ต้นทุนรวมของสูตร และต้นทุนต่อเสิร์ฟจากราคาซื้อและปริมาณที่ใช้ ผสมหน่วยที่แปลงกันได้และคัดลอกรายละเอียด",
+      },
+      tr: {
+        name: "Tarif Maliyeti Hesaplayıcı",
+        description:
+          "Paket fiyatları ve kullandığınız miktarlardan malzeme, toplam tarif ve porsiyon başı maliyetini hesaplayın. Uyumlu birimleri birleştirip dökümü kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tính chi phí công thức",
+        description:
+          "Tính chi phí nguyên liệu, tổng chi phí công thức và chi phí mỗi phần từ giá mua và lượng sử dụng. Kết hợp các đơn vị tương thích và sao chép bảng chi tiết.",
+      },
+      "zh-CN": {
+        name: "食谱成本计算器",
+        description:
+          "根据采购价格和用量计算食材成本、食谱总成本及每份成本。可混合兼容单位并复制明细。",
+      },
+      "zh-TW": {
+        name: "食譜成本計算器",
+        description:
+          "根據採購價格和用量計算食材成本、食譜總成本及每份成本。可混合相容單位並複製明細。",
+      },
+    },
+  },
+  {
     slug: "recipe-scaler",
     category: "math",
     icon: "scale",

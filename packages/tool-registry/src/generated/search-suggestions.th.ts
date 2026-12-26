@@ -5048,6 +5048,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rebar-calculator",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณต้นทุนสูตรอาหาร",
+    slug: "recipe-cost-calculator",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณปรับสูตรอาหาร",
     slug: "recipe-scaler",

@@ -5048,6 +5048,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rebar-calculator",
   },
   {
+    category: "finance",
+    name: "Kostnadskalkylator för recept",
+    slug: "recipe-cost-calculator",
+  },
+  {
     category: "math",
     name: "Räkna om recept",
     slug: "recipe-scaler",
