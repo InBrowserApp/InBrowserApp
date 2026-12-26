@@ -1,0 +1,21 @@
+{
+  "input": "Lengte en gewicht",
+  "height": "Lengte",
+  "weight": "Gewicht",
+  "heightUnit": "Lengte-eenheid",
+  "weightUnit": "Gewichtseenheid",
+  "feet": "Voet",
+  "inches": "Inch",
+  "result": "Geschat lichaamsoppervlak",
+  "note": "Voor volwassenen. Gebruik deze schattingen niet om een medicatiedosis te bepalen of te wijzigen.",
+  "empty": "Vul lengte en gewicht in om beide formules te vergelijken.",
+  "heightError": "Vul een lengte in gelijk aan 50–300 cm.",
+  "feetError": "Vul hele voeten in en een lengte gelijk aan 50–300 cm.",
+  "inchesError": "Vul inches in van 0 tot minder dan 12.",
+  "weightError": "Vul een gewicht in gelijk aan 10–700 kg.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

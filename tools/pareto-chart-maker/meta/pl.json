@@ -1,0 +1,4 @@
+{
+  "name": "Generator wykresów Pareto",
+  "description": "Wklej sumy dla kategorii, aby uzyskać malejące słupki i linię skumulowanego udziału procentowego. Sprawdź, które kategorie dają łącznie 80%, i pobierz PNG lub SVG."
+}

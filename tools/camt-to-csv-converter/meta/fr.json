@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur CAMT.053 en CSV",
+  "description": "Convertissez vos relevés bancaires XML CAMT.053 (ISO 20022) en CSV pour Excel. Vérifiez les montants signés, devises et libellés sans envoyer de fichier."
+}

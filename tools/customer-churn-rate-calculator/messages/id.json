@@ -1,0 +1,22 @@
+{
+  "direct": "Pelanggan hilang",
+  "balance": "Jumlah akhir",
+  "start": "Pelanggan pada awal periode",
+  "lost": "Pelanggan hilang",
+  "end": "Pelanggan pada akhir periode",
+  "added": "Berapa di antaranya pelanggan baru?",
+  "directHint": "Hitung hanya pelanggan yang aktif di awal dan tidak ada di akhir.",
+  "balanceHint": "Sertakan pelanggan kembali yang tidak ada di awal. Kecualikan yang pergi lagi sebelum akhir.",
+  "invalid": "Masukkan bilangan bulat dari {min} hingga {max}.",
+  "tooMany": "Jumlah yang hilang tidak boleh melebihi jumlah awal.",
+  "tooNew": "Pelanggan baru tidak boleh melebihi jumlah akhir.",
+  "tooFew": "Periksa jumlah pelanggan baru. Pelanggan awal yang tersisa melebihi jumlah awal.",
+  "churn": "Tingkat churn",
+  "retention": "Tingkat retensi",
+  "kept": "Pelanggan bertahan",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

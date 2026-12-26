@@ -1,0 +1,23 @@
+{
+  "cash": "Caixa disponível",
+  "inflow": "Recebimentos mensais",
+  "spend": "Pagamentos mensais",
+  "target": "Meta de autonomia (meses)",
+  "hint": "Use uma única moeda, sem separadores de milhar. Se não tiver recebimentos, digite 0.",
+  "moneyError": "Digite um valor maior ou igual a 0 com até 12 dígitos antes da vírgula e 2 depois.",
+  "targetError": "Digite um número inteiro de meses entre 1 e 1200.",
+  "example": "Usar exemplo",
+  "clear": "Limpar",
+  "runway": "Autonomia de caixa (meses)",
+  "prompt": "Informe o caixa, os recebimentos e os pagamentos para calcular a autonomia.",
+  "steady": "O saldo se mantém",
+  "growing": "O saldo aumenta",
+  "burn": "Queima líquida de caixa por mês",
+  "surplus": "Sobra mensal",
+  "limit": "Limite de gastos por mês",
+  "cut": "Corte mensal necessário",
+  "room": "Margem para gastos adicionais por mês",
+  "copy": "Copiar resumo",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Penukar JSON kepada Rust Struct",
+  "description": "Jana struct Rust dengan Serde daripada objek atau tatasusunan JSON. Inferens medan pilihan dan jenis bersarang serta kekalkan kunci."
+}

@@ -1,0 +1,22 @@
+{
+  "setup": "Fernseher und Sitzplatz",
+  "distance": "Sitzabstand",
+  "unit": "Abstandseinheit",
+  "diagonal": "Bildschirmdiagonale",
+  "sizes": "Gängige TV-Größen",
+  "hint": "Miss den Abstand von deinen Augen bis zum Bildschirm. Gib einen oder beide Werte ein.",
+  "results": "Orientierungshilfe",
+  "size": "TV-Größe für diesen Abstand",
+  "seating": "Abstand für diesen Fernseher",
+  "panel": "Bildschirmbreite × Höhe",
+  "angle": "Horizontaler Blickwinkel",
+  "reference": "Für einen flachen 16:9-Bildschirm. Der Bereich reicht von 30° für alltägliches Fernsehen bis 40° für ein intensiveres Bild.",
+  "empty": "Gib einen Sitzabstand oder eine TV-Größe ein.",
+  "positive": "Gib eine Zahl größer als null ein.",
+  "clear": "Löschen",
+  "example": "Beispiel laden",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "inches": "Zoll"
+}

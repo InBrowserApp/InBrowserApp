@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de lista de números",
+  "description": "Gere uma lista de números inteiros em ordem crescente ou decrescente. Defina o passo, mantenha zeros à esquerda e adicione um prefixo ou sufixo. Copie a lista ou baixe um arquivo TXT."
+}

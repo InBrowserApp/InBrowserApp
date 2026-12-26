@@ -1,0 +1,21 @@
+{
+  "input": "Height and weight",
+  "height": "Height",
+  "weight": "Weight",
+  "heightUnit": "Height unit",
+  "weightUnit": "Weight unit",
+  "feet": "Feet",
+  "inches": "Inches",
+  "result": "Estimated body surface area",
+  "note": "For adults. Do not use these estimates to choose or change a medication dose.",
+  "empty": "Enter height and weight to compare both formulas.",
+  "heightError": "Enter a height equivalent to 50–300 cm.",
+  "feetError": "Enter whole feet and a height equivalent to 50–300 cm.",
+  "inchesError": "Enter inches from 0 up to but not including 12.",
+  "weightError": "Enter a weight equivalent to 10–700 kg.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Could not copy"
+}

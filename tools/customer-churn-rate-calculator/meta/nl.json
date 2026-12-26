@@ -1,0 +1,4 @@
+{
+  "name": "Klantverloop berekenen",
+  "description": "Bereken het klantverloop en de retentie op basis van verloren klanten of het eindaantal. Zie hoeveel oorspronkelijke klanten bleven, ook als het totaal groeide."
+}

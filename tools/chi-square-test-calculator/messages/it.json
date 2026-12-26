@@ -1,0 +1,23 @@
+{
+  "input": "Frequenze osservate",
+  "hint": "Incolla le frequenze senza etichette o totali. Separa le colonne con tabulazioni o spazi e inserisci ogni riga su una nuova riga.",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "results": "Test di indipendenza",
+  "empty": "Inserisci almeno due righe e due colonne per confrontare le frequenze osservate e attese.",
+  "statistic": "χ² di Pearson",
+  "df": "Gradi di libertà",
+  "probability": "Valore p",
+  "effect": "V di Cramér",
+  "total": "Dimensione del campione",
+  "expected": "Frequenze attese",
+  "method": "Test di Pearson senza correzione di continuità di Yates.",
+  "sparse": "Alcune frequenze attese sono inferiori a 5. Il valore p potrebbe non essere affidabile. Per una tabella 2 × 2, considera il test esatto di Fisher.",
+  "shape": "Usa almeno due righe e due colonne, con lo stesso numero di frequenze in ogni riga.",
+  "invalid": "Riga {row}: usa numeri interi da 0 a 1000000000 senza separatori. Inserisci 0 per una frequenza osservata nulla.",
+  "zero": "Ogni riga e colonna deve avere un totale positivo. Rimuovi le categorie vuote.",
+  "limit": "Usa una tabella di massimo 50 righe e 50 colonne, con testo fino a 64 KiB.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

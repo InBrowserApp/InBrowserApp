@@ -1,0 +1,22 @@
+{
+  "setup": "TV og sitteplass",
+  "distance": "Seeravstand",
+  "unit": "Avstandsenhet",
+  "diagonal": "Skjermdiagonal",
+  "sizes": "Vanlige TV-størrelser",
+  "hint": "Mål fra øynene til skjermen. Skriv inn én eller begge verdiene.",
+  "results": "Seerveiledning",
+  "size": "TV-størrelse ved denne avstanden",
+  "seating": "Avstand for denne TV-en",
+  "panel": "Skjermbredde × høyde",
+  "angle": "Horisontal synsvinkel",
+  "reference": "For en flat 16:9-skjerm. Intervallet går fra 30° for vanlig TV-titting til 40° for et mer oppslukende bilde.",
+  "empty": "Skriv inn en seeravstand eller TV-størrelse.",
+  "positive": "Skriv inn et tall større enn null.",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere",
+  "inches": "Tommer"
+}

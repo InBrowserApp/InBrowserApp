@@ -1,0 +1,23 @@
+{
+  "cash": "Tiền mặt sẵn có",
+  "inflow": "Tiền thực thu mỗi tháng",
+  "spend": "Tiền thực chi mỗi tháng",
+  "target": "Thời gian muốn duy trì (tháng)",
+  "hint": "Dùng cùng một loại tiền tệ và không nhập dấu phân cách hàng nghìn. Nhập 0 nếu không có khoản thu.",
+  "moneyError": "Nhập số tiền không âm, tối đa 12 chữ số trước dấu phẩy và 2 chữ số sau dấu phẩy.",
+  "targetError": "Nhập số tháng là số nguyên từ 1 đến 1200.",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa",
+  "runway": "Thời gian duy trì hoạt động (tháng)",
+  "prompt": "Nhập tiền mặt sẵn có và các khoản thực thu, thực chi hằng tháng để xem tiền còn đủ dùng trong bao lâu.",
+  "steady": "Số dư tiền mặt không đổi",
+  "growing": "Số dư tiền mặt đang tăng",
+  "burn": "Mức đốt tiền ròng mỗi tháng",
+  "surplus": "Tiền dư mỗi tháng",
+  "limit": "Hạn mức chi mỗi tháng",
+  "cut": "Số tiền cần cắt giảm mỗi tháng",
+  "room": "Số tiền có thể chi thêm mỗi tháng",
+  "copy": "Sao chép tóm tắt",
+  "copied": "Đã sao chép",
+  "failed": "Không sao chép được"
+}

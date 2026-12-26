@@ -1,0 +1,23 @@
+{
+  "input": "Observed counts",
+  "hint": "Paste counts without labels or totals. Separate columns with tabs or spaces and start each row on a new line.",
+  "example": "Try example",
+  "clear": "Clear",
+  "results": "Test of independence",
+  "empty": "Enter at least two rows and two columns to compare observed and expected counts.",
+  "statistic": "Pearson’s χ²",
+  "df": "Degrees of freedom",
+  "probability": "p-value",
+  "effect": "Cramér’s V",
+  "total": "Sample size",
+  "expected": "Expected counts",
+  "method": "Pearson’s test without Yates’ continuity correction.",
+  "sparse": "Some expected counts are below 5. The p-value may be unreliable. For a 2 × 2 table, consider Fisher’s exact test.",
+  "shape": "Use at least two rows and two columns, with the same number of counts in each row.",
+  "invalid": "Row {row}: use whole numbers from 0 to 1,000,000,000 without separators. Enter 0 for an observed count of zero.",
+  "zero": "Each row and column must have a positive total. Remove empty categories.",
+  "limit": "Use a table of at most 50 rows and 50 columns, up to 64 KiB of text.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

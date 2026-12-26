@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator testu chi-kwadrat",
+  "description": "Wklej tabelę kontyngencji, aby wykonać test niezależności chi-kwadrat Pearsona i otrzymać wartość p, stopnie swobody, liczebności oczekiwane oraz V Craméra."
+}

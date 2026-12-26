@@ -1,0 +1,23 @@
+{
+  "input": "Frekuensi observasi",
+  "hint": "Tempel frekuensi tanpa label atau total. Pisahkan kolom dengan tab atau spasi dan mulai setiap baris pada baris baru.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "results": "Uji independensi",
+  "empty": "Masukkan setidaknya dua baris dan dua kolom untuk membandingkan frekuensi observasi dan harapan.",
+  "statistic": "χ² Pearson",
+  "df": "Derajat kebebasan",
+  "probability": "Nilai p",
+  "effect": "V Cramér",
+  "total": "Ukuran sampel",
+  "expected": "Frekuensi harapan",
+  "method": "Uji Pearson tanpa koreksi kontinuitas Yates.",
+  "sparse": "Sebagian frekuensi harapan kurang dari 5 sehingga nilai p mungkin tidak andal. Untuk tabel 2 × 2, pertimbangkan uji eksak Fisher.",
+  "shape": "Gunakan setidaknya dua baris dan dua kolom, dengan jumlah frekuensi yang sama pada setiap baris.",
+  "invalid": "Baris {row}: gunakan bilangan bulat dari 0 hingga 1,000,000,000 tanpa pemisah. Masukkan 0 untuk frekuensi observasi nol.",
+  "zero": "Total setiap baris dan kolom harus lebih dari nol. Hapus kategori kosong.",
+  "limit": "Tabel maksimal 50 baris dan 50 kolom, dengan teks maksimal 64 KiB.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

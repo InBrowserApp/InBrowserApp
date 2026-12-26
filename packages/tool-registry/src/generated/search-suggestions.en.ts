@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aspect-ratio-calculator",
   },
   {
+    category: "math",
+    name: "Asphalt Calculator",
+    slug: "asphalt-calculator",
+  },
+  {
     category: "video",
     name: "ASS & SSA Subtitle Preview",
     slug: "ass-subtitle-preview",
@@ -658,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "math",
+    name: "Body Surface Area Calculator (BSA)",
+    slug: "body-surface-area-calculator",
+  },
+  {
     category: "finance",
     name: "Bond Yield Calculator",
     slug: "bond-yield-calculator",
@@ -763,6 +773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "Caffeine Half-Life Calculator",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "CAGR Calculator",
     slug: "cagr-calculator",
@@ -793,6 +808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "CAMT.053 to CSV Converter",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "science",
     name: "Capacitor Code Calculator",
     slug: "capacitor-code-calculator",
@@ -816,6 +836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Cash Counter",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "Cash Runway Calculator",
+    slug: "cash-runway-calculator",
   },
   {
     category: "ebook",
@@ -901,6 +926,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "Chess Board Editor (FEN & PGN)",
     slug: "chess-board-editor",
+  },
+  {
+    category: "math",
+    name: "Chi-Square Test Calculator",
+    slug: "chi-square-test-calculator",
   },
   {
     category: "text",
@@ -1204,6 +1234,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS Background Pattern Generator",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "CSS Border Radius Generator",
     slug: "css-border-radius-generator",
   },
@@ -1388,9 +1423,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Customer Churn Rate Calculator",
+    slug: "customer-churn-rate-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Cut List Optimizer",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Cycling Power Zone Calculator",
+    slug: "cycling-power-zone-calculator",
   },
   {
     category: "web",
@@ -1834,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel Comment Extractor",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel Date Serial Number Converter",
     slug: "excel-date-converter",
   },
@@ -1983,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "find-and-replace-text",
   },
   {
+    category: "text",
+    name: "Find Missing Numbers in a List",
+    slug: "find-missing-numbers",
+  },
+  {
     category: "3d-cad",
     name: "Finger Joint Box Generator",
     slug: "finger-joint-box-generator",
@@ -2081,6 +2136,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Fraction Calculator",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "Freelance Rate Calculator",
+    slug: "freelance-rate-calculator",
   },
   {
     category: "finance",
@@ -3034,6 +3094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON to Rust Struct Converter",
+    slug: "json-to-rust",
+  },
+  {
+    category: "json",
     name: "JSON to SQL INSERT Converter",
     slug: "json-to-sql-insert-converter",
   },
@@ -3853,6 +3918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-line-generator",
   },
   {
+    category: "text",
+    name: "Number List Generator",
+    slug: "number-list-generator",
+  },
+  {
     category: "spreadsheet",
     name: "Numbers to XLSX Converter",
     slug: "numbers-to-xlsx-converter",
@@ -4056,6 +4126,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Pallet Calculator",
     slug: "pallet-calculator",
+  },
+  {
+    category: "diagram",
+    name: "Pareto Chart Maker",
+    slug: "pareto-chart-maker",
   },
   {
     category: "developer",
@@ -4746,6 +4821,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Remove PDF Owner Password",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "document",
+    name: "Remove PowerPoint Notes",
+    slug: "remove-powerpoint-notes",
   },
   {
     category: "finance",
@@ -5661,6 +5741,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Tuck End Box Dieline Generator",
     slug: "tuck-end-box-dieline-generator",
+  },
+  {
+    category: "device",
+    name: "TV Size & Viewing Distance Calculator",
+    slug: "tv-size-distance-calculator",
   },
   {
     category: "math",

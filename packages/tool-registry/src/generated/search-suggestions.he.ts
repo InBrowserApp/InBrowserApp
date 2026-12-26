@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aspect-ratio-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון כמויות אספלט",
+    slug: "asphalt-calculator",
+  },
+  {
     category: "video",
     name: "תצוגה מקדימה של כתוביות ASS ו-SSA",
     slug: "ass-subtitle-preview",
@@ -658,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון שטח פני גוף (BSA)",
+    slug: "body-surface-area-calculator",
+  },
+  {
     category: "finance",
     name: "מחשבון תשואת אג״ח",
     slug: "bond-yield-calculator",
@@ -763,6 +773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "מחשבון זמן מחצית חיים של קפאין",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "מחשבון שיעור צמיחה שנתי מורכב",
     slug: "cagr-calculator",
@@ -793,6 +808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "ממיר CAMT.053 ל־CSV",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "science",
     name: "מחשבון קודי קבלים",
     slug: "capacitor-code-calculator",
@@ -816,6 +836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "מחשבון ספירת מזומנים",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "מחשבון Runway וקצב שריפת מזומנים",
+    slug: "cash-runway-calculator",
   },
   {
     category: "ebook",
@@ -901,6 +926,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "עורך לוח שחמט (FEN ו־PGN)",
     slug: "chess-board-editor",
+  },
+  {
+    category: "math",
+    name: "מחשבון מבחן כי בריבוע",
+    slug: "chi-square-test-calculator",
   },
   {
     category: "text",
@@ -1204,6 +1234,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "מחולל דפוסי רקע ב־CSS",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "מחולל פינות מעוגלות ב־CSS",
     slug: "css-border-radius-generator",
   },
@@ -1388,9 +1423,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "מחשבון שיעור נטישת לקוחות",
+    slug: "customer-churn-rate-calculator",
+  },
+  {
     category: "3d-cad",
     name: "מתכנן חיתוך לוחות",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "מחשבון אזורי הספק לרכיבה",
+    slug: "cycling-power-zone-calculator",
   },
   {
     category: "web",
@@ -1834,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "חילוץ תגובות והערות מ־Excel",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "ממיר מספרים סידוריים של תאריכי Excel",
     slug: "excel-date-converter",
   },
@@ -1983,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "find-and-replace-text",
   },
   {
+    category: "text",
+    name: "איתור מספרים חסרים ברשימה",
+    slug: "find-missing-numbers",
+  },
+  {
     category: "3d-cad",
     name: "מחולל תבניות לקופסאות בחיבורי שיניים",
     slug: "finger-joint-box-generator",
@@ -2081,6 +2136,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "מחשבון שברים",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "מחשבון תעריף לפרילנסר",
+    slug: "freelance-rate-calculator",
   },
   {
     category: "finance",
@@ -3034,6 +3094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "ממיר JSON למבני Rust",
+    slug: "json-to-rust",
+  },
+  {
+    category: "json",
     name: "המרת JSON ל־SQL INSERT",
     slug: "json-to-sql-insert-converter",
   },
@@ -3853,6 +3918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-line-generator",
   },
   {
+    category: "text",
+    name: "מחולל רשימת מספרים",
+    slug: "number-list-generator",
+  },
+  {
     category: "spreadsheet",
     name: "ממיר Numbers ל-XLSX",
     slug: "numbers-to-xlsx-converter",
@@ -4056,6 +4126,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "מחשבון העמסת משטחים",
     slug: "pallet-calculator",
+  },
+  {
+    category: "diagram",
+    name: "יצירת תרשים פארטו",
+    slug: "pareto-chart-maker",
   },
   {
     category: "developer",
@@ -4746,6 +4821,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "הסרת מגבלות סיסמת בעלים מ-PDF",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "document",
+    name: "הסרת הערות דובר מ־PowerPoint",
+    slug: "remove-powerpoint-notes",
   },
   {
     category: "finance",
@@ -5661,6 +5741,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "מחולל דיילין לקופסת קרטון עם לשוניות סגירה",
     slug: "tuck-end-box-dieline-generator",
+  },
+  {
+    category: "device",
+    name: "מחשבון גודל טלוויזיה ומרחק צפייה",
+    slug: "tv-size-distance-calculator",
   },
   {
     category: "math",

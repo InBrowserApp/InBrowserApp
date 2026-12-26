@@ -1,0 +1,22 @@
+{
+  "title": "Título do gráfico (opcional)",
+  "data": "Categorias e valores",
+  "hint": "Digite uma categoria por linha. Separe o nome do valor com dois-pontos ou cole duas colunas de uma planilha sem os cabeçalhos.",
+  "sampleTitle": "Motivos de devolução",
+  "sample": "Produto danificado: 35\nTamanho errado: 45\nOutros: 10\nAtraso na entrega: 10",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "chart": "Gráfico de Pareto",
+  "total": "Total",
+  "category": "Categoria",
+  "value": "Valor",
+  "cumulative": "% acumulado",
+  "threshold": "Categorias necessárias para atingir 80%",
+  "png": "Baixar PNG",
+  "svg": "Baixar SVG",
+  "empty": "Insira uma categoria e um valor para criar o gráfico.",
+  "invalid": "Confira a linha {line}. Informe um nome e um valor não negativo com até 12 dígitos antes da vírgula e 4 depois, sem separadores de milhar.",
+  "limit": "Máximo de 12 linhas, 30 caracteres por categoria, 45 para o título e 5.000 para os dados.",
+  "zero": "Insira pelo menos um valor maior que zero.",
+  "failed": "Não foi possível baixar o gráfico. Tente novamente."
+}

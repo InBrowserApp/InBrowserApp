@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aspect-ratio-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Keperluan Asfalt",
+    slug: "asphalt-calculator",
+  },
+  {
     category: "video",
     name: "Pratonton Sari Kata ASS & SSA",
     slug: "ass-subtitle-preview",
@@ -658,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Luas Permukaan Badan (BSA)",
+    slug: "body-surface-area-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator Hasil Bon",
     slug: "bond-yield-calculator",
@@ -763,6 +773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "Kalkulator Separuh Hayat Kafein",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator CAGR",
     slug: "cagr-calculator",
@@ -793,6 +808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "Penukar CAMT.053 kepada CSV",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "science",
     name: "Kalkulator Kod Kapasitor",
     slug: "capacitor-code-calculator",
@@ -816,6 +836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Pengira Wang Tunai",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "Kalkulator Cash Runway dan Burn Rate",
+    slug: "cash-runway-calculator",
   },
   {
     category: "ebook",
@@ -901,6 +926,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "Penyunting Papan Catur (FEN dan PGN)",
     slug: "chess-board-editor",
+  },
+  {
+    category: "math",
+    name: "Kalkulator Ujian Khi Kuasa Dua",
+    slug: "chi-square-test-calculator",
   },
   {
     category: "text",
@@ -1204,6 +1234,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Penjana Corak Latar CSS",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "Penjana Jejari Sempadan CSS",
     slug: "css-border-radius-generator",
   },
@@ -1388,9 +1423,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Kalkulator Kadar Kehilangan Pelanggan",
+    slug: "customer-churn-rate-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Pengoptimuman Potongan Panel Kayu",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Kalkulator Zon Kuasa Berbasikal",
+    slug: "cycling-power-zone-calculator",
   },
   {
     category: "web",
@@ -1834,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Pengekstrak Komen Excel",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Penukar Nombor Siri Tarikh Excel",
     slug: "excel-date-converter",
   },
@@ -1983,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "find-and-replace-text",
   },
   {
+    category: "text",
+    name: "Cari Nombor yang Hilang dalam Senarai",
+    slug: "find-missing-numbers",
+  },
+  {
     category: "3d-cad",
     name: "Penjana Templat Kotak Sambungan Jari",
     slug: "finger-joint-box-generator",
@@ -2081,6 +2136,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator Pecahan",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "Kalkulator Kadar Freelancer",
+    slug: "freelance-rate-calculator",
   },
   {
     category: "finance",
@@ -3034,6 +3094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Penukar JSON kepada Rust Struct",
+    slug: "json-to-rust",
+  },
+  {
+    category: "json",
     name: "Penukar JSON kepada SQL INSERT",
     slug: "json-to-sql-insert-converter",
   },
@@ -3853,6 +3918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-line-generator",
   },
   {
+    category: "text",
+    name: "Penjana Senarai Nombor",
+    slug: "number-list-generator",
+  },
+  {
     category: "spreadsheet",
     name: "Penukar Numbers ke XLSX",
     slug: "numbers-to-xlsx-converter",
@@ -4056,6 +4126,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator Palet",
     slug: "pallet-calculator",
+  },
+  {
+    category: "diagram",
+    name: "Penjana Carta Pareto",
+    slug: "pareto-chart-maker",
   },
   {
     category: "developer",
@@ -4746,6 +4821,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Alih Keluar Kata Laluan Pemilik PDF",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "document",
+    name: "Buang Nota Penyampai daripada PowerPoint",
+    slug: "remove-powerpoint-notes",
   },
   {
     category: "finance",
@@ -5661,6 +5741,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Penjana Pola Kotak Karton Penutup Selit",
     slug: "tuck-end-box-dieline-generator",
+  },
+  {
+    category: "device",
+    name: "Kalkulator Saiz TV dan Jarak Tontonan",
+    slug: "tv-size-distance-calculator",
   },
   {
     category: "math",

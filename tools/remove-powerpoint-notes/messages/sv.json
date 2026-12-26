@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Välj presentation",
+  "changeFile": "Byt presentation",
+  "dropHint": "eller släpp en .pptx-fil här",
+  "privacy": "Presentationens innehåll stannar på den här enheten.",
+  "hint": "Tar bort alla anteckningssidor, även tomma. Originalfilen ändras inte.",
+  "busy": "Tar bort stödanteckningar…",
+  "cancel": "Avbryt",
+  "limit": "Välj en PPTX på högst 256 MiB med färre bilder eller inbäddade filer.",
+  "failed": "Filen kunde inte bearbetas. Välj en giltig, osignerad .pptx utan lösenordsskydd eller makron.",
+  "empty": "Presentationen har inga anteckningssidor att ta bort.",
+  "removed": "Anteckningssidor borttagna",
+  "before": "Ursprunglig storlek",
+  "after": "Ny storlek",
+  "warning": "Kontrollera kommentarer, dolda bilder, metadata och inbäddade filer före delning. Även medier som bara användes i anteckningar kan finnas kvar i filen.",
+  "download": "Ladda ner PPTX utan anteckningar"
+}

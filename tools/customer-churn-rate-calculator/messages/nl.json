@@ -1,0 +1,22 @@
+{
+  "direct": "Verloren klanten",
+  "balance": "Eindaantallen",
+  "start": "Klanten aan het begin",
+  "lost": "Verloren klanten",
+  "end": "Klanten aan het einde",
+  "added": "Hoeveel daarvan waren nieuw?",
+  "directHint": "Tel alleen klanten die aan het begin actief waren en aan het einde ontbraken.",
+  "balanceHint": "Tel teruggekeerde klanten mee die aan het begin afwezig waren. Tel niemand mee die vóór het einde opnieuw vertrok.",
+  "invalid": "Vul een geheel getal van {min} tot {max} in.",
+  "tooMany": "Het verlies kan niet groter zijn dan het beginaantal.",
+  "tooNew": "Het aantal nieuwe klanten kan niet groter zijn dan het eindaantal.",
+  "tooFew": "Controleer het aantal nieuwe klanten. Er blijven meer oorspronkelijke klanten over dan er aan het begin waren.",
+  "churn": "Verlooppercentage",
+  "retention": "Retentiepercentage",
+  "kept": "Behouden klanten",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

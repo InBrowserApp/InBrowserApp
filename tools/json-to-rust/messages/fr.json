@@ -1,0 +1,20 @@
+{
+  "input": "Entrée JSON",
+  "paste": "Collez un objet ou tableau JSON",
+  "sample": "Utiliser l’exemple",
+  "clear": "Effacer",
+  "open": "Ouvrir un JSON",
+  "output": "Code Rust",
+  "name": "Nom du type racine",
+  "copy": "Copier le code",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "download": "Télécharger .rs",
+  "empty": "Collez du JSON ou chargez l’exemple pour générer des structures Rust.",
+  "invalid": "Vérifiez la syntaxe JSON et supprimez les clés en double.",
+  "root": "Utilisez un objet ou tableau JSON.",
+  "badName": "Utilisez un nom non réservé commençant par A–Z, avec au maximum 64 lettres ASCII, chiffres ou tirets bas.",
+  "limit": "Utilisez un échantillon plus petit. Limites : 1 Mio, 32 niveaux, 2 000 champs et 200 structures.",
+  "read": "Impossible de lire le fichier. Essayez un autre fichier JSON.",
+  "unknown": "Vérifiez les champs marqués serde_json::Value. L’exemple ne détermine pas un type spécifique sûr."
+}

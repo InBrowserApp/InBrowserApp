@@ -1,0 +1,4 @@
+{
+  "name": "CAMT.053 naar CSV",
+  "description": "Converteer ISO 20022 CAMT.053-rekeningafschriften in XML naar CSV voor Excel. Bekijk posten met bedragen inclusief teken, valuta en betalingsgegevens zonder het bestand te uploaden."
+}

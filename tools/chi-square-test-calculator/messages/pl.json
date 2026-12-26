@@ -1,0 +1,23 @@
+{
+  "input": "Liczebności obserwowane",
+  "hint": "Wklej liczebności bez etykiet i sum. Oddziel kolumny tabulatorami lub spacjami, a każdy wiersz wpisz w nowej linii.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "results": "Test niezależności",
+  "empty": "Wpisz co najmniej dwa wiersze i dwie kolumny, aby porównać liczebności obserwowane i oczekiwane.",
+  "statistic": "χ² Pearsona",
+  "df": "Stopnie swobody",
+  "probability": "Wartość p",
+  "effect": "V Craméra",
+  "total": "Liczebność próby",
+  "expected": "Liczebności oczekiwane",
+  "method": "Test Pearsona bez poprawki Yatesa na ciągłość.",
+  "sparse": "Niektóre liczebności oczekiwane są mniejsze niż 5. Wartość p może być niewiarygodna. Dla tabeli 2 × 2 rozważ dokładny test Fishera.",
+  "shape": "Użyj co najmniej dwóch wierszy i dwóch kolumn, z taką samą liczbą wartości w każdym wierszu.",
+  "invalid": "Wiersz {row}: wpisz liczby całkowite od 0 do 1 000 000 000 bez separatorów. Dla zerowej liczebności wpisz 0.",
+  "zero": "Suma każdego wiersza i każdej kolumny musi być dodatnia. Usuń puste kategorie.",
+  "limit": "Użyj tabeli o najwyżej 50 wierszach i 50 kolumnach oraz tekstu do 64 KiB.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

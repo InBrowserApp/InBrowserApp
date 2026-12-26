@@ -73,21 +73,31 @@ function parse<N>(
   return root[0]
 }
 
-export function pascal(key: string) {
-  const words = key
+function splitWords(key: string) {
+  return key
     .replace(/([A-Z]+)([A-Z][a-z])/g, "$1 $2")
     .replace(/([a-z0-9])([A-Z])/g, "$1 $2")
     .match(/[a-zA-Z0-9]+/g)
+}
+export function snakeCase(key: string) {
+  const name = splitWords(key)?.join("_").toLowerCase() ?? "field"
+  return /^\d/.test(name) ? "field_" + name : name
+}
+export function pascal(key: string) {
   const name =
-    words
+    splitWords(key)
       ?.map((w) => w[0]!.toUpperCase() + w.slice(1).toLowerCase())
       .join("") ?? "Field"
   return /^\d/.test(name) ? "Field" + name : name
 }
-export function unique(base: string, used: Map<string, number>) {
+export function unique(
+  base: string,
+  used: Map<string, number>,
+  separator = "_"
+) {
   let name = base
   let next = used.get(base) ?? 2
-  while (used.has(name)) name = base + "_" + next++
+  while (used.has(name)) name = base + separator + next++
   used.set(name, 2)
   used.set(base, next)
   return name

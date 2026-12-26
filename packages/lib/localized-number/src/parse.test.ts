@@ -44,6 +44,15 @@ describe("parseNumber", () => {
     expect(parseNumber(",5", "de")).toEqual({ kind: "valid", value: 0.5 })
   })
 
+  test("reads Thai numerals and decimal points in Thai locales", () => {
+    expect(parseDecimalText("๑๗๐.๕", "th")).toEqual({
+      kind: "valid",
+      value: "170.5",
+    })
+    expect(parseNumber("๖๕", "th-TH")).toEqual({ kind: "valid", value: 65 })
+    expect(parseNumber("๖๕", "en")).toEqual({ kind: "invalid" })
+  })
+
   test("parses Indian grouping and Devanagari digits", () => {
     expect(parseNumber("12,34,567.8", "hi")).toEqual({
       kind: "valid",

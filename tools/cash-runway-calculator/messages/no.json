@@ -1,0 +1,23 @@
+{
+  "cash": "Tilgjengelige midler",
+  "inflow": "Innbetalinger per måned",
+  "spend": "Utbetalinger per måned",
+  "target": "Ønsket runway (måneder)",
+  "hint": "Bruk én valuta og skriv beløpene uten tusenskilletegn. Skriv 0 hvis du ikke har innbetalinger.",
+  "moneyError": "Oppgi et beløp på minst 0 med høyst 12 sifre før komma og 2 etter.",
+  "targetError": "Oppgi et helt antall måneder fra 1 til 1200.",
+  "example": "Bruk eksempel",
+  "clear": "Tøm",
+  "runway": "Runway (måneder)",
+  "prompt": "Oppgi tilgjengelige midler, innbetalinger og utbetalinger for å se hvor lenge pengene rekker.",
+  "steady": "Saldoen er uendret",
+  "growing": "Saldoen øker",
+  "burn": "Netto pengeforbruk per måned",
+  "surplus": "Overskudd per måned",
+  "limit": "Utgiftsgrense per måned",
+  "cut": "Nødvendig kutt per måned",
+  "room": "Ekstra handlingsrom per måned",
+  "copy": "Kopier sammendrag",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

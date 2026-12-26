@@ -1,0 +1,4 @@
+{
+  "name": "CAMT.053 in CSV umwandeln",
+  "description": "XML-Kontoauszüge im Format CAMT.053 (ISO 20022) direkt im Browser in CSV für Excel umwandeln. Beträge mit Vorzeichen, Währungen und Verwendungszwecke prüfen."
+}

@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aspect-ratio-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор асфальта",
+    slug: "asphalt-calculator",
+  },
+  {
     category: "video",
     name: "Предпросмотр субтитров ASS и SSA",
     slug: "ass-subtitle-preview",
@@ -658,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор площади поверхности тела (ППТ)",
+    slug: "body-surface-area-calculator",
+  },
+  {
     category: "finance",
     name: "Калькулятор доходности облигаций",
     slug: "bond-yield-calculator",
@@ -763,6 +773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "Калькулятор периода полувыведения кофеина",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "Калькулятор CAGR",
     slug: "cagr-calculator",
@@ -793,6 +808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "Конвертер CAMT.053 в CSV",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "science",
     name: "Калькулятор кодов конденсаторов",
     slug: "capacitor-code-calculator",
@@ -816,6 +836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Калькулятор наличных",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "Калькулятор runway и burn rate для стартапа",
+    slug: "cash-runway-calculator",
   },
   {
     category: "ebook",
@@ -901,6 +926,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "Редактор шахматной доски (FEN и PGN)",
     slug: "chess-board-editor",
+  },
+  {
+    category: "math",
+    name: "Калькулятор критерия хи-квадрат",
+    slug: "chi-square-test-calculator",
   },
   {
     category: "text",
@@ -1204,6 +1234,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Генератор фоновых узоров CSS",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "Генератор CSS border-radius",
     slug: "css-border-radius-generator",
   },
@@ -1388,9 +1423,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Калькулятор оттока клиентов",
+    slug: "customer-churn-rate-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Оптимизатор раскроя листов",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Калькулятор зон мощности для велоспорта",
+    slug: "cycling-power-zone-calculator",
   },
   {
     category: "web",
@@ -1834,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Извлечение комментариев Excel",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Конвертер серийных номеров дат Excel",
     slug: "excel-date-converter",
   },
@@ -1983,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "find-and-replace-text",
   },
   {
+    category: "text",
+    name: "Поиск пропущенных чисел в списке",
+    slug: "find-missing-numbers",
+  },
+  {
     category: "3d-cad",
     name: "Генератор шаблонов ящиков на прямых шипах",
     slug: "finger-joint-box-generator",
@@ -2081,6 +2136,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Калькулятор дробей",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "Калькулятор ставки фрилансера",
+    slug: "freelance-rate-calculator",
   },
   {
     category: "finance",
@@ -3034,6 +3094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON в структуры Rust",
+    slug: "json-to-rust",
+  },
+  {
+    category: "json",
     name: "JSON в SQL INSERT",
     slug: "json-to-sql-insert-converter",
   },
@@ -3853,6 +3918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-line-generator",
   },
   {
+    category: "text",
+    name: "Генератор списка чисел",
+    slug: "number-list-generator",
+  },
+  {
     category: "spreadsheet",
     name: "Конвертер Numbers в XLSX",
     slug: "numbers-to-xlsx-converter",
@@ -4056,6 +4126,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Калькулятор загрузки палет",
     slug: "pallet-calculator",
+  },
+  {
+    category: "diagram",
+    name: "Построение диаграммы Парето",
+    slug: "pareto-chart-maker",
   },
   {
     category: "developer",
@@ -4746,6 +4821,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Удаление пароля владельца PDF",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "document",
+    name: "Удалить заметки докладчика из PowerPoint",
+    slug: "remove-powerpoint-notes",
   },
   {
     category: "finance",
@@ -5661,6 +5741,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Генератор развёртки коробки со встречными клапанами",
     slug: "tuck-end-box-dieline-generator",
+  },
+  {
+    category: "device",
+    name: "Калькулятор диагонали телевизора и расстояния просмотра",
+    slug: "tv-size-distance-calculator",
   },
   {
     category: "math",

@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aspect-ratio-calculator",
   },
   {
+    category: "math",
+    name: "아스콘 물량 계산기",
+    slug: "asphalt-calculator",
+  },
+  {
     category: "video",
     name: "ASS 및 SSA 자막 미리보기",
     slug: "ass-subtitle-preview",
@@ -658,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "math",
+    name: "체표면적 계산기 (BSA)",
+    slug: "body-surface-area-calculator",
+  },
+  {
     category: "finance",
     name: "채권 수익률 계산기",
     slug: "bond-yield-calculator",
@@ -763,6 +773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "카페인 반감기 계산기",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "CAGR 계산기",
     slug: "cagr-calculator",
@@ -793,6 +808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "CAMT.053을 CSV로 변환",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "science",
     name: "커패시터 코드 계산기",
     slug: "capacitor-code-calculator",
@@ -816,6 +836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "현금 계산기",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "런웨이·번레이트 계산기",
+    slug: "cash-runway-calculator",
   },
   {
     category: "ebook",
@@ -901,6 +926,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "체스 보드 편집기 (FEN / PGN)",
     slug: "chess-board-editor",
+  },
+  {
+    category: "math",
+    name: "카이제곱 검정 계산기",
+    slug: "chi-square-test-calculator",
   },
   {
     category: "text",
@@ -1204,6 +1234,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS 배경 패턴 생성기",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "CSS 둥근 모서리 생성기",
     slug: "css-border-radius-generator",
   },
@@ -1388,9 +1423,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "고객 이탈률 계산기",
+    slug: "customer-churn-rate-calculator",
+  },
+  {
     category: "3d-cad",
     name: "판재 재단 최적화",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "사이클링 파워 존 계산기",
+    slug: "cycling-power-zone-calculator",
   },
   {
     category: "web",
@@ -1834,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel 댓글 추출기",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel 날짜 일련 번호 변환기",
     slug: "excel-date-converter",
   },
@@ -1983,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "find-and-replace-text",
   },
   {
+    category: "text",
+    name: "목록에서 누락된 번호 찾기",
+    slug: "find-missing-numbers",
+  },
+  {
     category: "3d-cad",
     name: "핑거 조인트 상자 생성기",
     slug: "finger-joint-box-generator",
@@ -2081,6 +2136,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "분수 계산기",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "프리랜서 단가 계산기",
+    slug: "freelance-rate-calculator",
   },
   {
     category: "finance",
@@ -3034,6 +3094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON을 Rust 구조체로 변환",
+    slug: "json-to-rust",
+  },
+  {
+    category: "json",
     name: "JSON을 SQL INSERT로 변환",
     slug: "json-to-sql-insert-converter",
   },
@@ -3853,6 +3918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-line-generator",
   },
   {
+    category: "text",
+    name: "숫자 목록 생성기",
+    slug: "number-list-generator",
+  },
+  {
     category: "spreadsheet",
     name: "Numbers → XLSX 변환기",
     slug: "numbers-to-xlsx-converter",
@@ -4056,6 +4126,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "팔레트 적재 계산기",
     slug: "pallet-calculator",
+  },
+  {
+    category: "diagram",
+    name: "파레토 차트 만들기",
+    slug: "pareto-chart-maker",
   },
   {
     category: "developer",
@@ -4746,6 +4821,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "PDF 소유자 비밀번호 제거",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "document",
+    name: "PowerPoint 발표자 노트 제거",
+    slug: "remove-powerpoint-notes",
   },
   {
     category: "finance",
@@ -5661,6 +5741,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "맞뚜껑 단상자 전개도 만들기",
     slug: "tuck-end-box-dieline-generator",
+  },
+  {
+    category: "device",
+    name: "TV 크기 및 시청 거리 계산기",
+    slug: "tv-size-distance-calculator",
   },
   {
     category: "math",

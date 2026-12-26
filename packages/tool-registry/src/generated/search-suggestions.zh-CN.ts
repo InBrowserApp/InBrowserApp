@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aspect-ratio-calculator",
   },
   {
+    category: "math",
+    name: "沥青混合料用量计算器",
+    slug: "asphalt-calculator",
+  },
+  {
     category: "video",
     name: "ASS 和 SSA 字幕预览",
     slug: "ass-subtitle-preview",
@@ -658,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "math",
+    name: "体表面积计算器（BSA）",
+    slug: "body-surface-area-calculator",
+  },
+  {
     category: "finance",
     name: "债券收益率计算器",
     slug: "bond-yield-calculator",
@@ -763,6 +773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "咖啡因半衰期计算器",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "复合年增长率计算器",
     slug: "cagr-calculator",
@@ -793,6 +808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "CAMT.053 转 CSV 转换器",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "science",
     name: "电容代码计算器",
     slug: "capacitor-code-calculator",
@@ -816,6 +836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "现金清点计算器",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "现金跑道与烧钱率计算器",
+    slug: "cash-runway-calculator",
   },
   {
     category: "ebook",
@@ -901,6 +926,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "国际象棋棋盘编辑器（FEN / PGN）",
     slug: "chess-board-editor",
+  },
+  {
+    category: "math",
+    name: "卡方检验计算器",
+    slug: "chi-square-test-calculator",
   },
   {
     category: "text",
@@ -1204,6 +1234,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS 背景图案生成器",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "CSS 圆角生成器",
     slug: "css-border-radius-generator",
   },
@@ -1388,9 +1423,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "客户流失率计算器",
+    slug: "customer-churn-rate-calculator",
+  },
+  {
     category: "3d-cad",
     name: "板材切割排样",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "骑行功率区间计算器",
+    slug: "cycling-power-zone-calculator",
   },
   {
     category: "web",
@@ -1834,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel 批注提取器",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel 日期序列号转换器",
     slug: "excel-date-converter",
   },
@@ -1983,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "find-and-replace-text",
   },
   {
+    category: "text",
+    name: "查找列表中缺失的数字",
+    slug: "find-missing-numbers",
+  },
+  {
     category: "3d-cad",
     name: "指接盒生成器",
     slug: "finger-joint-box-generator",
@@ -2081,6 +2136,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "分数计算器",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "自由职业报价计算器",
+    slug: "freelance-rate-calculator",
   },
   {
     category: "finance",
@@ -3034,6 +3094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON 转 Rust 结构体",
+    slug: "json-to-rust",
+  },
+  {
+    category: "json",
     name: "JSON 转 SQL INSERT 转换器",
     slug: "json-to-sql-insert-converter",
   },
@@ -3853,6 +3918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-line-generator",
   },
   {
+    category: "text",
+    name: "数字列表生成器",
+    slug: "number-list-generator",
+  },
+  {
     category: "spreadsheet",
     name: "Numbers 转 XLSX 转换器",
     slug: "numbers-to-xlsx-converter",
@@ -4056,6 +4126,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "托盘装箱计算器",
     slug: "pallet-calculator",
+  },
+  {
+    category: "diagram",
+    name: "在线帕累托图生成器",
+    slug: "pareto-chart-maker",
   },
   {
     category: "developer",
@@ -4746,6 +4821,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "移除 PDF 所有者密码",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "document",
+    name: "删除 PowerPoint 演讲者备注",
+    slug: "remove-powerpoint-notes",
   },
   {
     category: "finance",
@@ -5661,6 +5741,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "插舌盒刀模展开图生成器",
     slug: "tuck-end-box-dieline-generator",
+  },
+  {
+    category: "device",
+    name: "电视尺寸与观看距离计算器",
+    slug: "tv-size-distance-calculator",
   },
   {
     category: "math",

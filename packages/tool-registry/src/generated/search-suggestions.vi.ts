@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aspect-ratio-calculator",
   },
   {
+    category: "math",
+    name: "Máy tính khối lượng bê tông nhựa",
+    slug: "asphalt-calculator",
+  },
+  {
     category: "video",
     name: "Xem trước phụ đề ASS & SSA",
     slug: "ass-subtitle-preview",
@@ -658,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "math",
+    name: "Máy tính diện tích bề mặt cơ thể (BSA)",
+    slug: "body-surface-area-calculator",
+  },
+  {
     category: "finance",
     name: "Máy tính lợi suất trái phiếu",
     slug: "bond-yield-calculator",
@@ -763,6 +773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "Công cụ tính thời gian bán thải caffeine",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "Máy tính CAGR",
     slug: "cagr-calculator",
@@ -793,6 +808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "Chuyển CAMT.053 sang CSV",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "science",
     name: "Công cụ tính mã tụ điện",
     slug: "capacitor-code-calculator",
@@ -816,6 +836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Công cụ đếm tiền mặt",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "Máy tính Cash Runway và Burn Rate",
+    slug: "cash-runway-calculator",
   },
   {
     category: "ebook",
@@ -901,6 +926,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "Trình chỉnh sửa bàn cờ vua (FEN / PGN)",
     slug: "chess-board-editor",
+  },
+  {
+    category: "math",
+    name: "Máy tính kiểm định Chi bình phương",
+    slug: "chi-square-test-calculator",
   },
   {
     category: "text",
@@ -1204,6 +1234,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Trình tạo họa tiết nền CSS",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "Công cụ tạo góc bo CSS",
     slug: "css-border-radius-generator",
   },
@@ -1388,9 +1423,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Công cụ tính tỷ lệ khách hàng rời bỏ",
+    slug: "customer-churn-rate-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Tối ưu sơ đồ cắt ván",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Công cụ tính vùng công suất đạp xe",
+    slug: "cycling-power-zone-calculator",
   },
   {
     category: "web",
@@ -1834,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Công cụ trích xuất nhận xét Excel",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Công cụ chuyển đổi số sê-ri ngày Excel",
     slug: "excel-date-converter",
   },
@@ -1983,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "find-and-replace-text",
   },
   {
+    category: "text",
+    name: "Tìm số còn thiếu trong danh sách",
+    slug: "find-missing-numbers",
+  },
+  {
     category: "3d-cad",
     name: "Trình tạo mẫu hộp mộng răng lược",
     slug: "finger-joint-box-generator",
@@ -2081,6 +2136,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Máy tính phân số",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "Công cụ tính giá dịch vụ freelancer",
+    slug: "freelance-rate-calculator",
   },
   {
     category: "finance",
@@ -3034,6 +3094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Chuyển JSON thành Rust Struct",
+    slug: "json-to-rust",
+  },
+  {
+    category: "json",
     name: "Chuyển JSON thành SQL INSERT",
     slug: "json-to-sql-insert-converter",
   },
@@ -3853,6 +3918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-line-generator",
   },
   {
+    category: "text",
+    name: "Công cụ tạo danh sách số",
+    slug: "number-list-generator",
+  },
+  {
     category: "spreadsheet",
     name: "Trình chuyển đổi Numbers sang XLSX",
     slug: "numbers-to-xlsx-converter",
@@ -4056,6 +4126,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Công cụ tính xếp pallet",
     slug: "pallet-calculator",
+  },
+  {
+    category: "diagram",
+    name: "Công cụ vẽ biểu đồ Pareto",
+    slug: "pareto-chart-maker",
   },
   {
     category: "developer",
@@ -4746,6 +4821,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Gỡ mật khẩu chủ sở hữu PDF",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "document",
+    name: "Xóa ghi chú người thuyết trình khỏi PowerPoint",
+    slug: "remove-powerpoint-notes",
   },
   {
     category: "finance",
@@ -5661,6 +5741,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Tạo khuôn bế hộp giấy nắp gài",
     slug: "tuck-end-box-dieline-generator",
+  },
+  {
+    category: "device",
+    name: "Công cụ tính kích thước TV và khoảng cách xem",
+    slug: "tv-size-distance-calculator",
   },
   {
     category: "math",

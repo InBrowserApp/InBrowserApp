@@ -1,0 +1,23 @@
+{
+  "cash": "Efectivo disponible",
+  "inflow": "Cobros mensuales",
+  "spend": "Pagos mensuales",
+  "target": "Autonomía deseada (meses)",
+  "hint": "Usa una sola moneda y omite los separadores de miles. Si no tienes cobros, escribe 0.",
+  "moneyError": "Introduce un importe igual o superior a 0 con hasta 12 cifras enteras y 2 decimales.",
+  "targetError": "Introduce un número entero de meses entre 1 y 1200.",
+  "example": "Usar ejemplo",
+  "clear": "Borrar",
+  "runway": "Autonomía de caja (meses)",
+  "prompt": "Introduce el efectivo, los cobros y los pagos para calcular tu autonomía.",
+  "steady": "El saldo se mantiene",
+  "growing": "El saldo aumenta",
+  "burn": "Consumo neto mensual de efectivo",
+  "surplus": "Excedente mensual",
+  "limit": "Límite de gasto mensual",
+  "cut": "Ahorro mensual necesario",
+  "room": "Margen de gasto adicional al mes",
+  "copy": "Copiar resumen",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

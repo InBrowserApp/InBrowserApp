@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Sunum seç",
+  "changeFile": "Sunumu değiştir",
+  "dropHint": "veya bir .pptx dosyasını buraya bırakın",
+  "privacy": "Sunumunuz bu cihazda kalır.",
+  "hint": "Boş olanlar dahil tüm not sayfalarını kaldırır. Özgün dosyanız değişmez.",
+  "busy": "Konuşmacı notları kaldırılıyor…",
+  "cancel": "İptal",
+  "limit": "En fazla 256 MiB boyutunda, daha az slayt veya gömülü dosya içeren bir PPTX seçin.",
+  "failed": "Dosya işlenemedi. İmzalanmamış, parola koruması veya makro içermeyen geçerli bir .pptx seçin.",
+  "empty": "Bu sunumda kaldırılacak not sayfası yok.",
+  "removed": "Kaldırılan not sayfası",
+  "before": "Özgün boyut",
+  "after": "Yeni boyut",
+  "warning": "Paylaşmadan önce yorumları, gizli slaytları, meta verileri ve gömülü dosyaları kontrol edin. Yalnızca notlarda kullanılan medya bile dosyada kalabilir.",
+  "download": "Notsuz PPTX indir"
+}

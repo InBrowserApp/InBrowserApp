@@ -5430,6 +5430,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "asphalt-calculator",
+    language: "ar",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "de",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "en",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "es",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "fr",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "he",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "hi",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "id",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "it",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "ja",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "ko",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "ms",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "nl",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "no",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "pl",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "pt",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "ru",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "sv",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "th",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "tr",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "vi",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "ass-subtitle-preview",
     language: "ar",
   },
@@ -12054,6 +12146,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "body-surface-area-calculator",
+    language: "ar",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "de",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "en",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "es",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "fr",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "he",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "hi",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "id",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "it",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "ja",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "ko",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "ms",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "nl",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "no",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "pl",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "pt",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "ru",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "sv",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "th",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "tr",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "vi",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bond-yield-calculator",
     language: "ar",
   },
@@ -13986,6 +14170,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "caffeine-half-life-calculator",
+    language: "ar",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "de",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "en",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "es",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "fr",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "he",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "hi",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "id",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "it",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "ja",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "ko",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "ms",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "nl",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "no",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "pl",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "pt",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "ru",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "sv",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "th",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "tr",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "vi",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "caffeine-half-life-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cagr-calculator",
     language: "ar",
   },
@@ -14538,6 +14814,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "camt-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "camt-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "capacitor-code-calculator",
     language: "ar",
   },
@@ -14995,6 +15363,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "cash-counter",
+    language: "zh-TW",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "de",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "en",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "es",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "he",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "id",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "it",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "no",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "th",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cash-runway-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cash-runway-calculator",
     language: "zh-TW",
   },
   {
@@ -16559,6 +17019,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "chess-board-editor",
+    language: "zh-TW",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "ar",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "de",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "en",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "es",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "fr",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "he",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "hi",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "id",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "it",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "ja",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "ko",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "ms",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "nl",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "no",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "pl",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "pt",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "ru",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "sv",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "th",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "tr",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "vi",
+  },
+  {
+    slug: "chi-square-test-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "chi-square-test-calculator",
     language: "zh-TW",
   },
   {
@@ -22082,6 +22634,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "css-background-pattern-generator",
+    language: "ar",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "de",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "en",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "es",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "fr",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "he",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "hi",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "id",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "it",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "ja",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "ko",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "ms",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "nl",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "no",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "pl",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "pt",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "ru",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "sv",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "th",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "tr",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "vi",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "css-background-pattern-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "css-border-radius-generator",
     language: "ar",
   },
@@ -25486,6 +26130,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "customer-churn-rate-calculator",
+    language: "ar",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "de",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "en",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "es",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "fr",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "he",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "hi",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "id",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "it",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "ja",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "ko",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "ms",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "nl",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "no",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "pl",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "pt",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "ru",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "sv",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "th",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "tr",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "vi",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "customer-churn-rate-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cut-list-optimizer",
     language: "ar",
   },
@@ -25575,6 +26311,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "cut-list-optimizer",
+    language: "zh-TW",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "de",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "en",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "es",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "he",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "id",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "it",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "no",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "th",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cycling-power-zone-calculator",
     language: "zh-TW",
   },
   {
@@ -33674,6 +34502,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "excel-comment-extractor",
+    language: "ar",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "de",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "en",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "es",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "fr",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "he",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "hi",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "id",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "it",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "ja",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "ko",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "ms",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "nl",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "no",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "pl",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "pt",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "ru",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "sv",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "th",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "tr",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "vi",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "excel-comment-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "excel-date-converter",
     language: "ar",
   },
@@ -36434,6 +37354,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "find-missing-numbers",
+    language: "ar",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "de",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "en",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "es",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "fr",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "he",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "hi",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "id",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "it",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "ja",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "ko",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "ms",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "nl",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "no",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "pl",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "pt",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "ru",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "sv",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "th",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "tr",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "vi",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "zh-CN",
+  },
+  {
+    slug: "find-missing-numbers",
+    language: "zh-TW",
+  },
+  {
     slug: "finger-joint-box-generator",
     language: "ar",
   },
@@ -38271,6 +39283,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "fraction-calculator",
+    language: "zh-TW",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "ar",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "de",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "en",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "es",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "fr",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "he",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "hi",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "id",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "it",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "ja",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "ko",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "ms",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "nl",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "no",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "pl",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "pt",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "ru",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "sv",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "th",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "tr",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "vi",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "freelance-rate-calculator",
     language: "zh-TW",
   },
   {
@@ -55754,6 +56858,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-to-rust",
+    language: "ar",
+  },
+  {
+    slug: "json-to-rust",
+    language: "de",
+  },
+  {
+    slug: "json-to-rust",
+    language: "en",
+  },
+  {
+    slug: "json-to-rust",
+    language: "es",
+  },
+  {
+    slug: "json-to-rust",
+    language: "fr",
+  },
+  {
+    slug: "json-to-rust",
+    language: "he",
+  },
+  {
+    slug: "json-to-rust",
+    language: "hi",
+  },
+  {
+    slug: "json-to-rust",
+    language: "id",
+  },
+  {
+    slug: "json-to-rust",
+    language: "it",
+  },
+  {
+    slug: "json-to-rust",
+    language: "ja",
+  },
+  {
+    slug: "json-to-rust",
+    language: "ko",
+  },
+  {
+    slug: "json-to-rust",
+    language: "ms",
+  },
+  {
+    slug: "json-to-rust",
+    language: "nl",
+  },
+  {
+    slug: "json-to-rust",
+    language: "no",
+  },
+  {
+    slug: "json-to-rust",
+    language: "pl",
+  },
+  {
+    slug: "json-to-rust",
+    language: "pt",
+  },
+  {
+    slug: "json-to-rust",
+    language: "ru",
+  },
+  {
+    slug: "json-to-rust",
+    language: "sv",
+  },
+  {
+    slug: "json-to-rust",
+    language: "th",
+  },
+  {
+    slug: "json-to-rust",
+    language: "tr",
+  },
+  {
+    slug: "json-to-rust",
+    language: "vi",
+  },
+  {
+    slug: "json-to-rust",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-to-rust",
+    language: "zh-TW",
+  },
+  {
     slug: "json-to-sql-insert-converter",
     language: "ar",
   },
@@ -70842,6 +72038,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "number-list-generator",
+    language: "ar",
+  },
+  {
+    slug: "number-list-generator",
+    language: "de",
+  },
+  {
+    slug: "number-list-generator",
+    language: "en",
+  },
+  {
+    slug: "number-list-generator",
+    language: "es",
+  },
+  {
+    slug: "number-list-generator",
+    language: "fr",
+  },
+  {
+    slug: "number-list-generator",
+    language: "he",
+  },
+  {
+    slug: "number-list-generator",
+    language: "hi",
+  },
+  {
+    slug: "number-list-generator",
+    language: "id",
+  },
+  {
+    slug: "number-list-generator",
+    language: "it",
+  },
+  {
+    slug: "number-list-generator",
+    language: "ja",
+  },
+  {
+    slug: "number-list-generator",
+    language: "ko",
+  },
+  {
+    slug: "number-list-generator",
+    language: "ms",
+  },
+  {
+    slug: "number-list-generator",
+    language: "nl",
+  },
+  {
+    slug: "number-list-generator",
+    language: "no",
+  },
+  {
+    slug: "number-list-generator",
+    language: "pl",
+  },
+  {
+    slug: "number-list-generator",
+    language: "pt",
+  },
+  {
+    slug: "number-list-generator",
+    language: "ru",
+  },
+  {
+    slug: "number-list-generator",
+    language: "sv",
+  },
+  {
+    slug: "number-list-generator",
+    language: "th",
+  },
+  {
+    slug: "number-list-generator",
+    language: "tr",
+  },
+  {
+    slug: "number-list-generator",
+    language: "vi",
+  },
+  {
+    slug: "number-list-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "number-list-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "numbers-to-xlsx-converter",
     language: "ar",
   },
@@ -74611,6 +75899,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "pallet-calculator",
+    language: "zh-TW",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "ar",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "de",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "en",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "es",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "fr",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "he",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "hi",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "id",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "it",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "ja",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "ko",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "ms",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "nl",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "no",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "pl",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "pt",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "ru",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "sv",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "th",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "tr",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "vi",
+  },
+  {
+    slug: "pareto-chart-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "pareto-chart-maker",
     language: "zh-TW",
   },
   {
@@ -87307,6 +88687,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "remove-pdf-owner-password",
+    language: "zh-TW",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "ar",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "de",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "en",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "es",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "fr",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "he",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "hi",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "id",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "it",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "ja",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "ko",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "ms",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "nl",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "no",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "pl",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "pt",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "ru",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "sv",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "th",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "tr",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "vi",
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    language: "zh-CN",
+  },
+  {
+    slug: "remove-powerpoint-notes",
     language: "zh-TW",
   },
   {
@@ -104143,6 +105615,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "tuck-end-box-dieline-generator",
+    language: "zh-TW",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "ar",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "de",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "en",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "es",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "fr",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "he",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "hi",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "id",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "it",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "ja",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "ko",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "ms",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "nl",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "no",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "pl",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "pt",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "ru",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "sv",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "th",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "tr",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "vi",
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "tv-size-distance-calculator",
     language: "zh-TW",
   },
   {

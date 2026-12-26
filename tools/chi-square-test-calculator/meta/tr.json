@@ -1,0 +1,4 @@
+{
+  "name": "Ki-Kare Testi Hesaplayıcı",
+  "description": "Pearson ki-kare bağımsızlık testi için çapraz tablo yapıştırarak p değerini, serbestlik derecesini, beklenen frekansları ve Cramér V değerini bulun."
+}

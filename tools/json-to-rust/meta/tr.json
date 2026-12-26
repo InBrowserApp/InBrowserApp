@@ -1,0 +1,4 @@
+{
+  "name": "JSON’dan Rust Yapısına Dönüştürücü",
+  "description": "JSON nesnesi veya dizisinden Serde ile Rust yapıları oluşturun. İsteğe bağlı alanları ve iç içe türleri çıkarın, anahtarları koruyun ve .rs indirin."
+}

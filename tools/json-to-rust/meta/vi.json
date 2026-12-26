@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển JSON thành Rust Struct",
+  "description": "Tạo Rust struct với Serde từ đối tượng hoặc mảng JSON. Suy luận trường tùy chọn và kiểu lồng nhau, giữ khóa JSON và tải tệp .rs."
+}

@@ -1,0 +1,21 @@
+{
+  "input": "Altezza e peso",
+  "height": "Altezza",
+  "weight": "Peso",
+  "heightUnit": "Unità di altezza",
+  "weightUnit": "Unità di peso",
+  "feet": "Piedi",
+  "inches": "Pollici",
+  "result": "Superficie corporea stimata",
+  "note": "Per adulti. Non usare queste stime per scegliere o modificare una dose di farmaco.",
+  "empty": "Inserisci altezza e peso per confrontare le due formule.",
+  "heightError": "Inserisci un’altezza equivalente a 50–300 cm.",
+  "feetError": "Inserisci piedi interi e un’altezza equivalente a 50–300 cm.",
+  "inchesError": "Inserisci pollici da 0 incluso a meno di 12.",
+  "weightError": "Inserisci un peso equivalente a 10–700 kg.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "copy": "Copia risultato",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

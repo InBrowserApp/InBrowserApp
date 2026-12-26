@@ -193,6 +193,11 @@ export function JsonModelEditor<T>({
             failedLabel={m.failed}
           />
         </div>
+        {output?.unknown && (
+          <p role="status" className="text-sm text-muted-foreground">
+            {m.unknown}
+          </p>
+        )}
         {code ? (
           <pre
             dir="ltr"
@@ -222,11 +227,6 @@ export function JsonModelEditor<T>({
             </Button>
           )}
         </div>
-        {output?.unknown && (
-          <p role="status" className="text-sm text-muted-foreground">
-            {m.unknown}
-          </p>
-        )}
       </section>
     </div>
   )

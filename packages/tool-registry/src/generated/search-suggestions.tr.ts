@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aspect-ratio-calculator",
   },
   {
+    category: "math",
+    name: "Asfalt Tonajı Hesaplama",
+    slug: "asphalt-calculator",
+  },
+  {
     category: "video",
     name: "ASS ve SSA Altyazı Önizleme",
     slug: "ass-subtitle-preview",
@@ -658,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "math",
+    name: "Vücut Yüzey Alanı Hesaplayıcı (BSA)",
+    slug: "body-surface-area-calculator",
+  },
+  {
     category: "finance",
     name: "Tahvil Getirisi Hesaplama",
     slug: "bond-yield-calculator",
@@ -763,6 +773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "Kafein Yarı Ömrü Hesaplayıcı",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "Bileşik Yıllık Büyüme Oranı Hesaplayıcı",
     slug: "cagr-calculator",
@@ -793,6 +808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "CAMT.053 - CSV Dönüştürücü",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "science",
     name: "Kondansatör Kodu Hesaplayıcı",
     slug: "capacitor-code-calculator",
@@ -816,6 +836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Nakit Sayma Hesaplayıcı",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "Nakit Yakma Hızı ve Nakit Ömrü Hesaplama",
+    slug: "cash-runway-calculator",
   },
   {
     category: "ebook",
@@ -901,6 +926,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "Satranç Tahtası Düzenleyicisi (FEN ve PGN)",
     slug: "chess-board-editor",
+  },
+  {
+    category: "math",
+    name: "Ki-Kare Testi Hesaplayıcı",
+    slug: "chi-square-test-calculator",
   },
   {
     category: "text",
@@ -1204,6 +1234,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS Arka Plan Deseni Oluşturucu",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "CSS Kenar Yuvarlama Oluşturucu",
     slug: "css-border-radius-generator",
   },
@@ -1388,9 +1423,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Müşteri Kaybı Oranı Hesaplayıcı",
+    slug: "customer-churn-rate-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Levha Kesim Optimizasyonu",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Bisiklet Güç Bölgesi Hesaplayıcı",
+    slug: "cycling-power-zone-calculator",
   },
   {
     category: "web",
@@ -1834,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel Yorum Çıkarıcı",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel Tarih Seri Numarası Dönüştürücü",
     slug: "excel-date-converter",
   },
@@ -1983,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "find-and-replace-text",
   },
   {
+    category: "text",
+    name: "Listedeki Eksik Sayıları Bulma",
+    slug: "find-missing-numbers",
+  },
+  {
     category: "3d-cad",
     name: "Parmak Geçmeli Kutu Şablonu Oluşturucu",
     slug: "finger-joint-box-generator",
@@ -2081,6 +2136,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kesir Hesaplayıcı",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "Serbest Çalışan Ücret Hesaplayıcı",
+    slug: "freelance-rate-calculator",
   },
   {
     category: "finance",
@@ -3034,6 +3094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON’dan Rust Yapısına Dönüştürücü",
+    slug: "json-to-rust",
+  },
+  {
+    category: "json",
     name: "JSON’dan SQL INSERT’e Dönüştürücü",
     slug: "json-to-sql-insert-converter",
   },
@@ -3853,6 +3918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-line-generator",
   },
   {
+    category: "text",
+    name: "Sayı Listesi Oluşturucu",
+    slug: "number-list-generator",
+  },
+  {
     category: "spreadsheet",
     name: "Numbers’tan XLSX’e Dönüştürücü",
     slug: "numbers-to-xlsx-converter",
@@ -4056,6 +4126,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Palet Hesaplayıcı",
     slug: "pallet-calculator",
+  },
+  {
+    category: "diagram",
+    name: "Pareto Grafiği Oluşturucu",
+    slug: "pareto-chart-maker",
   },
   {
     category: "developer",
@@ -4746,6 +4821,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "PDF Sahip Parolasını Kaldır",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "document",
+    name: "PowerPoint Konuşmacı Notlarını Kaldır",
+    slug: "remove-powerpoint-notes",
   },
   {
     category: "finance",
@@ -5661,6 +5741,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Ters Kilitli Kutu Açınımı Oluşturucu",
     slug: "tuck-end-box-dieline-generator",
+  },
+  {
+    category: "device",
+    name: "TV Boyutu ve İzleme Mesafesi Hesaplayıcı",
+    slug: "tv-size-distance-calculator",
   },
   {
     category: "math",

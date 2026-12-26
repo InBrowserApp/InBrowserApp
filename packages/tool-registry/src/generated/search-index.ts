@@ -7662,6 +7662,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "asphalt-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "layers",
+    tags: [
+      "asphalt calculator",
+      "asphalt tonnage",
+      "hot mix asphalt",
+      "blacktop",
+      "tarmac",
+      "driveway paving",
+      "asphalt coverage",
+      "pounds per square yard",
+      "compacted thickness",
+      "material cost",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كمية الأسفلت",
+        description:
+          "قدّر كمية الأسفلت بالأطنان وتكلفة رصف طريق أو مدخل سيارة. أدخل وزن حمولة الشاحنة لمعرفة المساحة والطول اللذين يمكنك رصفهما بالسماكة المطلوبة بعد الدمك.",
+      },
+      de: {
+        name: "Asphaltrechner",
+        description:
+          "Berechne Asphaltbedarf und Materialkosten für Einfahrt oder Straße. Ermittle, für welche Fläche und Länge eine Lkw-Ladung nach Verdichtung reicht.",
+      },
+      en: {
+        name: "Asphalt Calculator",
+        description:
+          "Estimate asphalt tonnage and cost for a driveway or road. Enter a truckload weight to find the area and length you can pave at a given compacted thickness.",
+      },
+      es: {
+        name: "Calculadora de asfalto",
+        description:
+          "Calcula las toneladas de asfalto y el coste del material para un acceso o una carretera. Averigua qué superficie y longitud cubre una carga de mezcla.",
+      },
+      fr: {
+        name: "Calculateur d’enrobé bitumineux",
+        description:
+          "Estimez le tonnage et le coût de l’enrobé pour une allée ou une route. Calculez la surface et la longueur couvertes par un chargement après compactage.",
+      },
+      he: {
+        name: "מחשבון כמויות אספלט",
+        description:
+          "חשבו כמה טונות אספלט דרושות לסלילת כביש או שביל גישה ומה עלות החומר. הזינו את משקל האספלט במשאית כדי לראות איזה שטח ואורך אפשר לסלול בעובי הרצוי לאחר ההידוק.",
+      },
+      hi: {
+        name: "डामर की मात्रा का कैलकुलेटर",
+        description:
+          "सड़क या ड्राइववे के लिए डामर की मात्रा और लागत निकालें। ट्रक में लदे मिश्रण का वज़न भरें और तय मोटाई पर बनने वाली सड़क का क्षेत्रफल और लंबाई जानें।",
+      },
+      id: {
+        name: "Kalkulator Kebutuhan Aspal",
+        description:
+          "Hitung tonase campuran aspal dan biaya bahan dari luas atau panjang dan lebar jalan. Masukkan berat muatan truk dan tebal padat untuk mengetahui luas serta panjang jalan yang bisa diaspal.",
+      },
+      it: {
+        name: "Calcolo quantità di asfalto",
+        description:
+          "Stima quante tonnellate di asfalto servono e quanto costa il materiale. Calcola la superficie e la lunghezza che puoi asfaltare con un carico.",
+      },
+      ja: {
+        name: "アスファルト合材の必要量計算ツール",
+        description:
+          "舗装面積や道路の長さと幅から、アスファルト合材の必要トン数と材料費を見積もります。トラックの積載量と仕上がり厚から施工できる面積と延長も計算できます。",
+      },
+      ko: {
+        name: "아스콘 물량 계산기",
+        description:
+          "도로의 길이와 폭 또는 포장 면적으로 아스콘 소요량과 자재비를 계산하세요. 덤프트럭 한 대에 실린 중량과 다짐 후 두께로 포장 가능한 면적과 길이도 구할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Keperluan Asfalt",
+        description:
+          "Anggarkan berat campuran asfalt dalam tan dan kos bahan berdasarkan keluasan atau ukuran jalan. Masukkan berat muatan lori dan ketebalan selepas pemadatan untuk mengira keluasan dan panjang jalan yang boleh diturap.",
+      },
+      nl: {
+        name: "Asfaltcalculator",
+        description:
+          "Bereken hoeveel ton asfalt je nodig hebt en wat het materiaal kost. Bekijk welke oppervlakte en lengte je met één vracht kunt asfalteren.",
+      },
+      no: {
+        name: "Asfaltkalkulator",
+        description:
+          "Beregn mengden asfalt og materialkostnaden for en innkjørsel eller vei. Se hvor stort areal og hvor lang strekning du kan asfaltere med ett lass.",
+      },
+      pl: {
+        name: "Kalkulator asfaltu",
+        description:
+          "Oblicz tonaż i koszt asfaltu na drogę lub podjazd. Podaj masę ładunku, aby sprawdzić, na jaką powierzchnię i długość pasa wystarczy mieszanki.",
+      },
+      pt: {
+        name: "Calculadora de asfalto",
+        description:
+          "Estime a quantidade e o custo da massa asfáltica. Veja que área e extensão de via uma carga cobre para a espessura compactada escolhida.",
+      },
+      ru: {
+        name: "Калькулятор асфальта",
+        description:
+          "Узнайте, сколько тонн асфальта нужно для дороги или подъезда к дому и во сколько обойдётся смесь. По массе груза рассчитайте площадь и длину укладки.",
+      },
+      sv: {
+        name: "Asfaltkalkylator",
+        description:
+          "Beräkna asfaltbehov och materialkostnad för en uppfart eller väg. Se hur stor yta och hur lång sträcka ett lass räcker till efter packning.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณแอสฟัลต์คอนกรีต",
+        description:
+          "คำนวณปริมาณแอสฟัลต์คอนกรีตเป็นตันและค่าวัสดุจากพื้นที่หรือขนาดถนน ระบุน้ำหนักวัสดุหนึ่งเที่ยวและความหนาหลังบดอัดเพื่อหาพื้นที่และระยะทางที่ปูได้",
+      },
+      tr: {
+        name: "Asfalt Tonajı Hesaplama",
+        description:
+          "Yol veya araç girişi için asfalt tonajını ve maliyetini hesaplayın. Yükün ağırlığını girerek kaç metrekareye ve kaç metre yola yeteceğini öğrenin.",
+      },
+      vi: {
+        name: "Máy tính khối lượng bê tông nhựa",
+        description:
+          "Tính số tấn bê tông nhựa và chi phí vật liệu theo diện tích hoặc chiều dài và chiều rộng mặt đường. Nhập khối lượng một xe và chiều dày sau lu lèn để tính diện tích và chiều dài rải được.",
+      },
+      "zh-CN": {
+        name: "沥青混合料用量计算器",
+        description:
+          "按道路长宽或摊铺面积、压实厚度和密度估算沥青混合料吨数及材料费。也可输入一车料的净重，反算可铺面积和长度。",
+      },
+      "zh-TW": {
+        name: "瀝青混凝土用量計算機",
+        description:
+          "依道路長寬或鋪築面積、壓實厚度及密度估算瀝青混凝土噸數與材料費。也能輸入一車料的淨重，換算可鋪面積與長度。",
+      },
+    },
+  },
+  {
     slug: "ass-subtitle-preview",
     category: "video",
     secondaryCategories: ["text"],
@@ -17100,6 +17235,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "body-surface-area-calculator",
+    category: "math",
+    icon: "scale",
+    tags: [
+      "BSA calculator",
+      "body surface area",
+      "Mosteller formula",
+      "Du Bois formula",
+      "Dubois",
+      "height and weight",
+      "m²",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مساحة سطح الجسم (BSA)",
+        description:
+          "قدّر مساحة سطح جسم البالغ بالمتر المربع من الطول والوزن، وقارن معادلتي موستيلر ودوبوا.",
+      },
+      de: {
+        name: "Körperoberfläche berechnen (KOF)",
+        description:
+          "Schätze die Körperoberfläche von Erwachsenen in m² anhand von Größe und Gewicht. Vergleiche Mosteller und Du Bois mit metrischen, imperialen oder gemischten Einheiten.",
+      },
+      en: {
+        name: "Body Surface Area Calculator (BSA)",
+        description:
+          "Estimate adult body surface area in m² from height and weight. Compare Mosteller and Du Bois results using metric, imperial or mixed units.",
+      },
+      es: {
+        name: "Calculadora de superficie corporal (SC)",
+        description:
+          "Estima la superficie corporal adulta en m² según estatura y peso. Compara Mosteller y Du Bois con unidades métricas, imperiales o mixtas.",
+      },
+      fr: {
+        name: "Calculatrice de surface corporelle (SC)",
+        description:
+          "Estimez la surface corporelle adulte en m² selon taille et poids. Comparez Mosteller et Du Bois avec des unités métriques, impériales ou mixtes.",
+      },
+      he: {
+        name: "מחשבון שטח פני גוף (BSA)",
+        description:
+          "העריכו שטח פני גוף של מבוגרים במ״ר לפי גובה ומשקל והשוו תוצאות Mosteller ו־Du Bois.",
+      },
+      hi: {
+        name: "शरीर की सतह का क्षेत्रफल कैलकुलेटर (BSA)",
+        description:
+          "वयस्क की लंबाई और वजन से शरीर की सतह का क्षेत्रफल m² में निकालें। Mosteller और Du Bois के सूत्रों से मिले परिणामों की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Luas Permukaan Tubuh (BSA)",
+        description:
+          "Perkirakan luas permukaan tubuh orang dewasa dalam m² dari tinggi dan berat. Bandingkan hasil Mosteller dan Du Bois.",
+      },
+      it: {
+        name: "Calcolatrice superficie corporea (BSA)",
+        description:
+          "Stima la superficie corporea adulta in m² da altezza e peso. Confronta Mosteller e Du Bois con unità metriche, imperiali o miste.",
+      },
+      ja: {
+        name: "体表面積計算機（BSA）",
+        description:
+          "身長と体重から成人の体表面積をm²で推定。メートル法、ヤード・ポンド法、混合単位でMosteller式とDu Bois式を比較します。",
+      },
+      ko: {
+        name: "체표면적 계산기 (BSA)",
+        description:
+          "키와 몸무게로 성인의 체표면적을 m²로 추정합니다. 미터법, 야드파운드법 또는 혼합 단위로 Mosteller와 Du Bois 결과를 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Luas Permukaan Badan (BSA)",
+        description:
+          "Anggarkan luas permukaan badan orang dewasa dalam m² daripada tinggi dan berat. Bandingkan hasil Mosteller dan Du Bois.",
+      },
+      nl: {
+        name: "Lichaamsoppervlak berekenen (BSA)",
+        description:
+          "Schat het lichaamsoppervlak van volwassenen in m² op basis van lengte en gewicht. Vergelijk Mosteller en Du Bois met metrische, imperiale of gemengde eenheden.",
+      },
+      no: {
+        name: "Beregn kroppsoverflate (BSA)",
+        description:
+          "Beregn anslått kroppsoverflate i m² hos voksne ut fra høyde og vekt. Sammenlign Mosteller og Du Bois med metriske, britiske eller blandede enheter.",
+      },
+      pl: {
+        name: "Kalkulator powierzchni ciała (BSA)",
+        description:
+          "Oszacuj powierzchnię ciała dorosłej osoby w m² na podstawie wzrostu i masy. Porównaj wzory Mostellera i Du Bois w jednostkach metrycznych, imperialnych lub mieszanych.",
+      },
+      pt: {
+        name: "Calculadora de superfície corporal (SC)",
+        description:
+          "Estime a superfície corporal adulta em m² pela altura e peso. Compare Mosteller e Du Bois com unidades métricas, imperiais ou mistas.",
+      },
+      ru: {
+        name: "Калькулятор площади поверхности тела (ППТ)",
+        description:
+          "Оцените площадь поверхности тела взрослого в м² по росту и весу. Сравните формулы Мостеллера и Дюбуа в метрических, имперских или смешанных единицах.",
+      },
+      sv: {
+        name: "Beräkna kroppsyta (BSA)",
+        description:
+          "Uppskatta vuxnas kroppsyta i m² från längd och vikt. Jämför Mosteller och Du Bois med metriska, brittiska eller blandade enheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณพื้นที่ผิวกาย (BSA)",
+        description:
+          "ประมาณพื้นที่ผิวกายผู้ใหญ่เป็น m² จากส่วนสูงและน้ำหนัก เปรียบเทียบผล Mosteller และ Du Bois ด้วยหน่วยเมตริก อิมพีเรียล หรือแบบผสม",
+      },
+      tr: {
+        name: "Vücut Yüzey Alanı Hesaplayıcı (BSA)",
+        description:
+          "Yetişkinlerde boy ve kilodan vücut yüzey alanını m² cinsinden tahmin edin. Metrik, İngiliz veya karma birimlerle Mosteller ve Du Bois sonuçlarını karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính diện tích bề mặt cơ thể (BSA)",
+        description:
+          "Ước tính diện tích bề mặt cơ thể người lớn theo m² từ chiều cao và cân nặng. So sánh kết quả Mosteller và Du Bois với đơn vị mét, Anh hoặc kết hợp.",
+      },
+      "zh-CN": {
+        name: "体表面积计算器（BSA）",
+        description:
+          "根据身高和体重估算成人体表面积（m²），支持公制、英制或混合单位，比较 Mosteller 和 Du Bois 结果。",
+      },
+      "zh-TW": {
+        name: "體表面積計算機（BSA）",
+        description:
+          "根據身高和體重估算成人體表面積（m²），支援公制、英制或混合單位，比較 Mosteller 和 Du Bois 結果。",
+      },
+    },
+  },
+  {
     slug: "bond-yield-calculator",
     category: "finance",
     icon: "landmark",
@@ -19875,6 +20141,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "caffeine-half-life-calculator",
+    category: "math",
+    icon: "coffee",
+    tags: [
+      "caffeine half life",
+      "caffeine calculator",
+      "coffee",
+      "tea",
+      "energy drinks",
+      "caffeine intake",
+      "sleep",
+      "bedtime",
+      "caffeine remaining",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة عمر النصف للكافيين",
+        description:
+          "قدّر كمية الكافيين المتبقية عند النوم. أضف المشروبات واضبط كمياتها وأوقاتها لمعرفة مساهمة كل مشروب.",
+      },
+      de: {
+        name: "Koffein-Halbwertszeit-Rechner",
+        description:
+          "Schätze, wie viel Koffein zur Schlafenszeit übrig ist. Füge Kaffee, Tee oder Energydrinks hinzu und passe Mengen und Zeiten an.",
+      },
+      en: {
+        name: "Caffeine Half-Life Calculator",
+        description:
+          "Estimate how much caffeine remains at bedtime. Add coffee, tea or energy drinks, adjust the amounts and times, and see how much each drink contributes.",
+      },
+      es: {
+        name: "Calculadora de vida media de la cafeína",
+        description:
+          "Estima cuánta cafeína queda a la hora de dormir. Añade café, té o bebidas energéticas y ajusta cantidades y horarios.",
+      },
+      fr: {
+        name: "Calculateur de demi-vie de la caféine",
+        description:
+          "Estimez la caféine restante au coucher. Ajoutez café, thé ou boissons énergisantes et ajustez les quantités et les heures.",
+      },
+      he: {
+        name: "מחשבון זמן מחצית חיים של קפאין",
+        description:
+          "העריכו כמה קפאין נשאר בזמן השינה. הוסיפו משקאות, התאימו כמויות ושעות ובדקו את התרומה של כל משקה.",
+      },
+      hi: {
+        name: "कैफीन अर्ध-आयु कैलकुलेटर",
+        description:
+          "सोने के समय बची कैफीन का अनुमान लगाएँ। पेय, मात्रा और समय जोड़कर हर पेय का योगदान देखें।",
+      },
+      id: {
+        name: "Kalkulator Waktu Paruh Kafein",
+        description:
+          "Perkirakan sisa kafein saat tidur. Tambahkan minuman, sesuaikan jumlah dan waktunya, lalu lihat kontribusi setiap minuman.",
+      },
+      it: {
+        name: "Calcolatore dell’emivita della caffeina",
+        description:
+          "Stima quanta caffeina rimane all’ora di andare a letto. Aggiungi caffè, tè o bevande energetiche e modifica quantità e orari.",
+      },
+      ja: {
+        name: "カフェイン半減期計算ツール",
+        description:
+          "就寝時に残るカフェイン量を推定します。コーヒーやお茶、エナジードリンクを追加し、量と時間を調整して飲み物ごとの寄与を確認できます。",
+      },
+      ko: {
+        name: "카페인 반감기 계산기",
+        description:
+          "취침 시 남아 있는 카페인 양을 추정합니다. 커피, 차 또는 에너지 음료의 양과 시간을 조정해 음료별 잔량을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Separuh Hayat Kafein",
+        description:
+          "Anggarkan baki kafein pada waktu tidur. Tambahkan minuman, laraskan jumlah dan masa, lalu lihat sumbangan setiap minuman.",
+      },
+      nl: {
+        name: "Cafeïne-halfwaardetijdcalculator",
+        description:
+          "Schat hoeveel cafeïne bij bedtijd overblijft. Voeg koffie, thee of energiedrank toe en pas hoeveelheden en tijden aan.",
+      },
+      no: {
+        name: "Koffeins halveringstid-kalkulator",
+        description:
+          "Beregn omtrent hvor mye koffein som er igjen ved leggetid. Legg til kaffe, te eller energidrikk og juster mengder og tidspunkter.",
+      },
+      pl: {
+        name: "Kalkulator okresu półtrwania kofeiny",
+        description:
+          "Oszacuj ilość kofeiny pozostałą przed snem. Dodaj kawę, herbatę lub napoje energetyczne, dostosuj ilości i godziny oraz sprawdź udział każdego napoju.",
+      },
+      pt: {
+        name: "Calculadora de meia-vida da cafeína",
+        description:
+          "Estime quanta cafeína resta na hora de dormir. Adicione café, chá ou energéticos e ajuste as quantidades e os horários.",
+      },
+      ru: {
+        name: "Калькулятор периода полувыведения кофеина",
+        description:
+          "Оцените, сколько кофеина останется ко времени сна. Добавьте кофе, чай или энергетики, измените количество и время и посмотрите вклад каждого напитка.",
+      },
+      sv: {
+        name: "Kalkylator för koffeinets halveringstid",
+        description:
+          "Uppskatta hur mycket koffein som finns kvar vid läggdags. Lägg till kaffe, te eller energidryck och justera mängder och tider.",
+      },
+      th: {
+        name: "เครื่องคำนวณครึ่งชีวิตของคาเฟอีน",
+        description:
+          "ประมาณคาเฟอีนที่เหลือเมื่อถึงเวลานอน เพิ่มเครื่องดื่ม ปรับปริมาณและเวลา แล้วดูส่วนที่เหลือจากแต่ละแก้ว",
+      },
+      tr: {
+        name: "Kafein Yarı Ömrü Hesaplayıcı",
+        description:
+          "Yatma saatinde kalan kafein miktarını tahmin edin. Kahve, çay veya enerji içeceği ekleyip miktarları ve saatleri ayarlayın; her içeceğin katkısını görün.",
+      },
+      vi: {
+        name: "Công cụ tính thời gian bán thải caffeine",
+        description:
+          "Ước tính lượng caffeine còn lại khi đi ngủ. Thêm đồ uống, chỉnh lượng và thời gian để xem đóng góp của từng loại.",
+      },
+      "zh-CN": {
+        name: "咖啡因半衰期计算器",
+        description:
+          "估算睡前体内剩余的咖啡因。添加咖啡、茶或能量饮料，调整摄入量和时间，查看每杯的贡献。",
+      },
+      "zh-TW": {
+        name: "咖啡因半衰期計算機",
+        description:
+          "估算睡前體內剩餘的咖啡因。加入咖啡、茶或能量飲料，調整攝取量與時間，查看每杯的貢獻。",
+      },
+    },
+  },
+  {
     slug: "cagr-calculator",
     category: "finance",
     icon: "chart-no-axes-column-increasing",
@@ -20657,6 +21056,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "camt-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["finance"],
+    icon: "landmark",
+    tags: [
+      "CAMT.053",
+      "ISO 20022",
+      "CAMT to CSV",
+      "bank transactions",
+      "statement",
+      "XML bank statement",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "محول CAMT.053 إلى CSV",
+        description:
+          "حوّل كشوف الحساب البنكية ISO 20022 CAMT.053 XML إلى CSV لبرنامج Excel. عاين القيود بمبالغها الموقعة وعملاتها وتفاصيل الدفع دون رفع الملف.",
+      },
+      de: {
+        name: "CAMT.053 in CSV umwandeln",
+        description:
+          "XML-Kontoauszüge im Format CAMT.053 (ISO 20022) direkt im Browser in CSV für Excel umwandeln. Beträge mit Vorzeichen, Währungen und Verwendungszwecke prüfen.",
+      },
+      en: {
+        name: "CAMT.053 to CSV Converter",
+        description:
+          "Convert ISO 20022 CAMT.053 XML bank statements to CSV for Excel. Preview entries with signed amounts, currencies and payment details without uploading the file.",
+      },
+      es: {
+        name: "Conversor de CAMT.053 a CSV",
+        description:
+          "Convierte extractos bancarios ISO 20022 CAMT.053 en XML a CSV para Excel. Previsualiza apuntes con importes con signo, monedas y detalles de pago sin subir el archivo.",
+      },
+      fr: {
+        name: "Convertisseur CAMT.053 en CSV",
+        description:
+          "Convertissez vos relevés bancaires XML CAMT.053 (ISO 20022) en CSV pour Excel. Vérifiez les montants signés, devises et libellés sans envoyer de fichier.",
+      },
+      he: {
+        name: "ממיר CAMT.053 ל־CSV",
+        description:
+          "המירו דפי חשבון בנק מסוג ISO 20022 CAMT.053 XML ל־CSV עבור Excel. צפו ברשומות עם סכומים חתומים, מטבעות ופרטי תשלום בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "CAMT.053 से CSV कन्वर्टर",
+        description:
+          "ISO 20022 CAMT.053 XML बैंक स्टेटमेंट को Excel के लिए CSV में बदलें। फ़ाइल अपलोड किए बिना चिह्न सहित राशियाँ, मुद्राएँ और भुगतान विवरण देखें।",
+      },
+      id: {
+        name: "Konverter CAMT.053 ke CSV",
+        description:
+          "Konversi mutasi bank ISO 20022 CAMT.053 XML ke CSV untuk Excel. Pratinjau entri dengan jumlah bertanda, mata uang, dan rincian pembayaran tanpa mengunggah file.",
+      },
+      it: {
+        name: "Convertitore da CAMT.053 a CSV",
+        description:
+          "Converti estratti conto bancari ISO 20022 CAMT.053 in XML in CSV per Excel. Visualizza registrazioni con importi con segno, valute e dettagli di pagamento senza caricare il file.",
+      },
+      ja: {
+        name: "CAMT.053をCSVに変換",
+        description:
+          "ISO 20022 CAMT.053 XML銀行明細をExcel用CSVに変換。ファイルをアップロードせずに、符号付き金額、通貨、支払詳細をプレビューできます。",
+      },
+      ko: {
+        name: "CAMT.053을 CSV로 변환",
+        description:
+          "ISO 20022 CAMT.053 XML 은행 명세서를 Excel용 CSV로 변환하세요. 파일을 업로드하지 않고 부호가 있는 금액, 통화와 지급 상세를 미리 볼 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar CAMT.053 kepada CSV",
+        description:
+          "Tukar penyata bank ISO 20022 CAMT.053 XML kepada CSV untuk Excel. Pratonton entri dengan amaun bertanda, mata wang dan butiran pembayaran tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "CAMT.053 naar CSV",
+        description:
+          "Converteer ISO 20022 CAMT.053-rekeningafschriften in XML naar CSV voor Excel. Bekijk posten met bedragen inclusief teken, valuta en betalingsgegevens zonder het bestand te uploaden.",
+      },
+      no: {
+        name: "CAMT.053 til CSV",
+        description:
+          "Konverter ISO 20022 CAMT.053-kontoutskrifter i XML til CSV for Excel. Forhåndsvis poster med fortegn på beløp, valuta og betalingsinformasjon uten å laste opp filen.",
+      },
+      pl: {
+        name: "Konwerter CAMT.053 na CSV",
+        description:
+          "Konwertuj wyciągi bankowe ISO 20022 CAMT.053 XML do CSV dla Excela. Podejrzyj operacje z kwotami ze znakiem, walutami i szczegółami płatności bez wysyłania pliku.",
+      },
+      pt: {
+        name: "Conversor de CAMT.053 para CSV",
+        description:
+          "Converta extratos bancários ISO 20022 CAMT.053 em XML para CSV no Excel. Confira lançamentos com valores sinalizados, moedas e detalhes de pagamento sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Конвертер CAMT.053 в CSV",
+        description:
+          "Преобразуйте банковские выписки ISO 20022 CAMT.053 XML в CSV для Excel. Просматривайте операции с суммами со знаком, валютами и деталями платежа без отправки файла.",
+      },
+      sv: {
+        name: "CAMT.053 till CSV",
+        description:
+          "Konvertera ISO 20022 CAMT.053-kontoutdrag i XML till CSV för Excel. Förhandsgranska poster med belopp, valutor och betalningsinformation utan att ladda upp filen.",
+      },
+      th: {
+        name: "แปลง CAMT.053 เป็น CSV",
+        description:
+          "แปลงรายการเดินบัญชีธนาคาร ISO 20022 CAMT.053 XML เป็น CSV สำหรับ Excel ดูตัวอย่างจำนวนเงินพร้อมเครื่องหมาย สกุลเงิน และรายละเอียดการชำระเงินโดยไม่อัปโหลดไฟล์",
+      },
+      tr: {
+        name: "CAMT.053 - CSV Dönüştürücü",
+        description:
+          "ISO 20022 CAMT.053 XML banka hesap dökümlerini Excel için CSV biçimine dönüştürün. Dosyayı yüklemeden işaretli tutarları, para birimlerini ve ödeme ayrıntılarını önizleyin.",
+      },
+      vi: {
+        name: "Chuyển CAMT.053 sang CSV",
+        description:
+          "Chuyển sao kê ngân hàng ISO 20022 CAMT.053 XML sang CSV cho Excel. Xem trước các mục với số tiền có dấu, loại tiền và chi tiết thanh toán mà không tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "CAMT.053 转 CSV 转换器",
+        description:
+          "在浏览器中将 ISO 20022 CAMT.053 XML 银行对账单转换为可导入 Excel 的 CSV。预览收支金额、币种和付款详情，无需上传银行流水。",
+      },
+      "zh-TW": {
+        name: "CAMT.053 轉 CSV 轉換器",
+        description:
+          "將 ISO 20022 CAMT.053 XML 銀行帳單轉成適用於 Excel 的 CSV，無須上傳檔案即可預覽帶正負號的金額、幣別與付款明細。",
+      },
+    },
+  },
+  {
     slug: "capacitor-code-calculator",
     category: "science",
     secondaryCategories: ["developer"],
@@ -21312,6 +21843,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "現金清點計算機",
         description:
           "依面額清點紙鈔和硬幣，計算現金總額、核對收銀差額並複製明細。",
+      },
+    },
+  },
+  {
+    slug: "cash-runway-calculator",
+    category: "finance",
+    icon: "trending-down",
+    tags: [
+      "cash runway",
+      "startup runway",
+      "burn rate",
+      "net burn",
+      "cash flow",
+      "monthly spending",
+      "startup finance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مدة كفاية السيولة ومعدل حرق النقد",
+        description:
+          "قدّر عدد الأشهر التي تكفي فيها سيولة شركتك الناشئة. احسب صافي معدل حرق النقد شهريًا وحدّ الإنفاق الشهري الذي يتيح لك بلوغ المدة المستهدفة.",
+      },
+      de: {
+        name: "Rechner für Cash Runway und Burn Rate",
+        description:
+          "Wie lange reicht das Geld deines Start-ups? Berechne die monatliche Netto-Burn-Rate und das Ausgabenlimit für deine gewünschte Liquiditätsreichweite.",
+      },
+      en: {
+        name: "Cash Runway Calculator",
+        description:
+          "Estimate how long your startup’s cash will last. Calculate your monthly net burn rate and see how much you can spend each month to reach a target runway.",
+      },
+      es: {
+        name: "Calculadora de runway y burn rate",
+        description:
+          "Estima cuántos meses durará el efectivo de tu startup. Calcula el consumo neto mensual de efectivo y cuánto puedes gastar al mes para alcanzar tu objetivo.",
+      },
+      fr: {
+        name: "Calculateur de runway et de burn rate",
+        description:
+          "Estimez l’autonomie de trésorerie de votre startup en mois. Calculez votre burn rate net et le plafond mensuel de dépenses pour atteindre votre objectif.",
+      },
+      he: {
+        name: "מחשבון Runway וקצב שריפת מזומנים",
+        description:
+          "בדקו לכמה חודשים יספיק הכסף של הסטארטאפ. חשבו את קצב שריפת המזומנים נטו ואת תקרת ההוצאות החודשית שתאפשר לכם לעמוד ביעד.",
+      },
+      hi: {
+        name: "कैश रनवे और बर्न रेट कैलकुलेटर",
+        description:
+          "जानें कि स्टार्टअप की मौजूदा नकदी कितने महीने चलेगी। हर महीने का नेट बर्न और तय समय तक काम चलाने के लिए मासिक खर्च की सीमा निकालें।",
+      },
+      id: {
+        name: "Kalkulator Cash Runway dan Burn Rate",
+        description:
+          "Hitung berapa bulan kas startup Anda bisa bertahan. Cari tahu net burn per bulan dan batas pengeluaran bulanan agar kas cukup hingga target waktu Anda.",
+      },
+      it: {
+        name: "Calcolatore di runway e burn rate",
+        description:
+          "Stima quanto durerà la liquidità della tua startup. Calcola il burn rate netto mensile e quanto puoi spendere al mese per raggiungere il tuo obiettivo.",
+      },
+      ja: {
+        name: "ランウェイ・バーンレート計算機",
+        description:
+          "スタートアップの手元資金があと何カ月持つかを試算。毎月の入出金からネットバーンレートを求め、目標のランウェイを確保するための月間支出上限を計算します。",
+      },
+      ko: {
+        name: "런웨이·번레이트 계산기",
+        description:
+          "스타트업의 보유 현금으로 몇 개월을 운영할 수 있는지 추정하세요. 월 순현금 소진액과 목표 런웨이에 맞는 월 지출 한도를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Cash Runway dan Burn Rate",
+        description:
+          "Anggarkan berapa bulan tunai syarikat pemula anda boleh bertahan. Kira penggunaan tunai bersih bulanan dan had perbelanjaan untuk mencapai tempoh sasaran.",
+      },
+      nl: {
+        name: "Runway en burn rate berekenen",
+        description:
+          "Bereken hoelang je start-up met het beschikbare geld vooruit kan. Bekijk de netto burn rate en hoeveel je per maand kunt uitgeven om je doel te halen.",
+      },
+      no: {
+        name: "Beregn runway og burn rate",
+        description:
+          "Se hvor lenge pengene i oppstartsbedriften rekker. Beregn netto pengeforbruk per måned og finn ut hvor mye du kan bruke hver måned for å nå målet ditt.",
+      },
+      pl: {
+        name: "Kalkulator runway i burn rate",
+        description:
+          "Sprawdź, na ile miesięcy wystarczy gotówki w startupie. Oblicz miesięczne zużycie gotówki netto i limit wydatków na wybrany okres.",
+      },
+      pt: {
+        name: "Calculadora de runway e burn rate",
+        description:
+          "Estime por quantos meses o caixa da sua startup vai durar. Calcule a queima líquida mensal de caixa e veja quanto pode gastar por mês para atingir sua meta.",
+      },
+      ru: {
+        name: "Калькулятор runway и burn rate для стартапа",
+        description:
+          "Узнайте, на сколько месяцев стартапу хватит денег. Рассчитайте чистый отток средств за месяц и лимит расходов на нужный срок.",
+      },
+      sv: {
+        name: "Beräkna runway och burn rate",
+        description:
+          "Se hur länge pengarna räcker i ditt startupbolag. Beräkna hur mycket av kassan du förbrukar varje månad och hur mycket du kan spendera för att nå ditt mål.",
+      },
+      th: {
+        name: "เครื่องคำนวณ Cash Runway และ Burn Rate",
+        description:
+          "ประเมินว่าเงินสดของสตาร์ทอัพจะใช้ได้อีกกี่เดือน คำนวณเงินสดที่ใช้ไปสุทธิต่อเดือนและวงเงินที่ใช้จ่ายได้ตามระยะเวลาเป้าหมาย",
+      },
+      tr: {
+        name: "Nakit Yakma Hızı ve Nakit Ömrü Hesaplama",
+        description:
+          "Girişiminizin nakdinin kaç ay yeteceğini öğrenin. Aylık net nakit yakma hızını ve hedeflediğiniz süre için aylık harcama sınırını hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính Cash Runway và Burn Rate",
+        description:
+          "Ước tính số tháng công ty khởi nghiệp có thể hoạt động với tiền mặt hiện có. Tính mức đốt tiền ròng và hạn mức chi hằng tháng để đạt mục tiêu.",
+      },
+      "zh-CN": {
+        name: "现金跑道与烧钱率计算器",
+        description:
+          "估算创业公司的现金还能用几个月。根据每月实际收支计算净现金消耗，看看要维持目标月数，每月最多能花多少钱。",
+      },
+      "zh-TW": {
+        name: "現金續航力與燒錢率計算機",
+        description:
+          "估算新創公司的現金還能支撐幾個月。依每月實際收支計算現金淨消耗，並依目標月數算出每月支出上限。",
       },
     },
   },
@@ -23486,6 +24148,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "西洋棋棋盤編輯器（FEN / PGN）",
         description:
           "擺設西洋棋局面、匯入或複製 FEN，並重播或記錄對局。可直接編輯 PGN 文字，並將棋譜下載為 PGN 檔案。",
+      },
+    },
+  },
+  {
+    slug: "chi-square-test-calculator",
+    category: "math",
+    icon: "table-2",
+    tags: [
+      "chi-square test",
+      "chi squared",
+      "Pearson chi-square",
+      "χ²",
+      "contingency table",
+      "test of independence",
+      "Cramér's V",
+      "p-value",
+      "expected frequencies",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار كاي تربيع",
+        description:
+          "الصق جدول توافق لإجراء اختبار بيرسون للاستقلال والحصول على قيمة p ودرجات الحرية والتكرارات المتوقعة ومعامل V لكرامر.",
+      },
+      de: {
+        name: "Chi-Quadrat-Test-Rechner",
+        description:
+          "Fügen Sie eine Kontingenztabelle ein und führen Sie Pearsons Chi-Quadrat-Unabhängigkeitstest durch. Erhalten Sie p-Wert, Freiheitsgrade, erwartete Häufigkeiten und Cramérs V.",
+      },
+      en: {
+        name: "Chi-Square Test Calculator",
+        description:
+          "Paste a contingency table to run Pearson’s chi-square test of independence. Get the p-value, degrees of freedom, expected counts and Cramér’s V.",
+      },
+      es: {
+        name: "Calculadora de la prueba de chi-cuadrado",
+        description:
+          "Pega una tabla de contingencia para realizar la prueba de independencia chi-cuadrado de Pearson. Obtén el valor p, los grados de libertad, las frecuencias esperadas y la V de Cramér.",
+      },
+      fr: {
+        name: "Calculateur du test du khi carré",
+        description:
+          "Collez un tableau de contingence pour effectuer le test d’indépendance du khi carré de Pearson. Obtenez la valeur p, les degrés de liberté, les effectifs attendus et le V de Cramér.",
+      },
+      he: {
+        name: "מחשבון מבחן כי בריבוע",
+        description:
+          "הדביקו טבלת שכיחויות למבחן אי־תלות של פירסון וקבלו ערך p, דרגות חופש, שכיחויות צפויות ו־V של קרמר.",
+      },
+      hi: {
+        name: "काई-वर्ग परीक्षण कैलकुलेटर",
+        description:
+          "पियरसन का स्वतंत्रता काई-वर्ग परीक्षण करने के लिए आकस्मिकता तालिका पेस्ट करें और p-मूल्य, स्वतंत्रता की डिग्री, अपेक्षित आवृत्तियाँ और क्रैमर का V पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Uji Chi-Kuadrat",
+        description:
+          "Tempel tabel kontingensi untuk menjalankan uji independensi chi-kuadrat Pearson. Dapatkan nilai p, derajat kebebasan, frekuensi harapan, dan V Cramér.",
+      },
+      it: {
+        name: "Calcolatore del test chi quadrato",
+        description:
+          "Incolla una tabella di contingenza per eseguire il test di indipendenza chi quadrato di Pearson. Ottieni valore p, gradi di libertà, frequenze attese e V di Cramér.",
+      },
+      ja: {
+        name: "カイ二乗検定計算機",
+        description:
+          "分割表を貼り付けてPearsonのカイ二乗独立性検定を行い、p値、自由度、期待度数、CramérのVを求めます。",
+      },
+      ko: {
+        name: "카이제곱 검정 계산기",
+        description:
+          "분할표를 붙여 넣어 피어슨 카이제곱 독립성 검정을 수행하고 p값, 자유도, 기대도수와 크래머의 V를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Ujian Khi Kuasa Dua",
+        description:
+          "Tampalkan jadual kontingensi untuk menjalankan ujian kebebasan khi kuasa dua Pearson. Dapatkan nilai p, darjah kebebasan, kekerapan jangkaan dan V Cramér.",
+      },
+      nl: {
+        name: "Chi-kwadraattoets calculator",
+        description:
+          "Plak een kruistabel om Pearsons chi-kwadraattoets voor onafhankelijkheid uit te voeren. Bekijk de p-waarde, vrijheidsgraden, verwachte aantallen en Cramérs V.",
+      },
+      no: {
+        name: "Kjikvadrattest-kalkulator",
+        description:
+          "Lim inn en krysstabell for å utføre Pearsons kjikvadrattest for uavhengighet. Få p-verdi, frihetsgrader, forventede antall og Cramérs V.",
+      },
+      pl: {
+        name: "Kalkulator testu chi-kwadrat",
+        description:
+          "Wklej tabelę kontyngencji, aby wykonać test niezależności chi-kwadrat Pearsona i otrzymać wartość p, stopnie swobody, liczebności oczekiwane oraz V Craméra.",
+      },
+      pt: {
+        name: "Calculadora do teste qui-quadrado",
+        description:
+          "Cole uma tabela de contingência para realizar o teste de independência qui-quadrado de Pearson. Obtenha o valor p, os graus de liberdade, as frequências esperadas e o V de Cramér.",
+      },
+      ru: {
+        name: "Калькулятор критерия хи-квадрат",
+        description:
+          "Введите таблицу сопряжённости для критерия независимости Пирсона: получите p-значение, степени свободы, ожидаемые частоты и V Крамера.",
+      },
+      sv: {
+        name: "Kalkylator för chi-två-test",
+        description:
+          "Klistra in en korstabell för att utföra Pearsons chi-två-test för oberoende. Få p-värde, frihetsgrader, förväntade antal och Cramérs V.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบไคกำลังสอง",
+        description:
+          "วางตารางไขว้เพื่อทดสอบความเป็นอิสระด้วยไคกำลังสองของ Pearson พร้อมดูค่า p องศาอิสระ ความถี่คาดหมาย และ V ของ Cramér",
+      },
+      tr: {
+        name: "Ki-Kare Testi Hesaplayıcı",
+        description:
+          "Pearson ki-kare bağımsızlık testi için çapraz tablo yapıştırarak p değerini, serbestlik derecesini, beklenen frekansları ve Cramér V değerini bulun.",
+      },
+      vi: {
+        name: "Máy tính kiểm định Chi bình phương",
+        description:
+          "Dán bảng chéo để thực hiện kiểm định Chi bình phương Pearson về tính độc lập. Nhận giá trị p, bậc tự do, tần số kỳ vọng và V của Cramér.",
+      },
+      "zh-CN": {
+        name: "卡方检验计算器",
+        description:
+          "粘贴列联表，进行 Pearson 卡方独立性检验，获取 p 值、自由度、期望频数和 Cramér’s V。",
+      },
+      "zh-TW": {
+        name: "卡方檢定計算機",
+        description:
+          "貼上列聯表，進行 Pearson 卡方獨立性檢定，取得 p 值、自由度、期望次數和 Cramér’s V。",
       },
     },
   },
@@ -31294,6 +32089,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "css-background-pattern-generator",
+    category: "web",
+    icon: "grid-3x3",
+    tags: [
+      "CSS background pattern generator",
+      "repeating gradients",
+      "dot grid",
+      "diagonal stripes",
+      "checkerboard",
+      "graph paper",
+      "transparent background",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد أنماط خلفيات CSS",
+        description:
+          "أنشئ نقاطًا وشبكات وخطوطًا ورقع شطرنج متكررة باستخدام CSS فقط. اضبط التباعد والألوان، وعاين الخلفية الشفافة، ثم انسخ CSS.",
+      },
+      de: {
+        name: "CSS-Hintergrundmuster-Generator",
+        description:
+          "Erstelle wiederholte Punkte, Raster, Streifen und Schachbrettmuster mit reinem CSS. Passe Abstände und Farben an, prüfe einen transparenten Hintergrund und kopiere das CSS.",
+      },
+      en: {
+        name: "CSS Background Pattern Generator",
+        description:
+          "Create repeating dots, grids, stripes and checkerboards with pure CSS. Adjust spacing and colors, preview a transparent background and copy the CSS.",
+      },
+      es: {
+        name: "Generador de patrones de fondo CSS",
+        description:
+          "Crea puntos, cuadrículas, rayas y tableros de ajedrez repetidos con CSS puro. Ajusta espacios y colores, previsualiza un fondo transparente y copia el CSS.",
+      },
+      fr: {
+        name: "Générateur de motifs de fond CSS",
+        description:
+          "Créez des points, grilles, rayures et damiers répétitifs en CSS pur. Réglez les espacements et les couleurs, prévisualisez un fond transparent et copiez le CSS.",
+      },
+      he: {
+        name: "מחולל דפוסי רקע ב־CSS",
+        description:
+          "יצירת נקודות, רשתות, פסים ולוחות שחמט חוזרים ב־CSS בלבד. אפשר לכוון מרווחים וצבעים, להציג רקע שקוף ולהעתיק את ה־CSS.",
+      },
+      hi: {
+        name: "CSS बैकग्राउंड पैटर्न जनरेटर",
+        description:
+          "सिर्फ CSS से दोहराए जाने वाले डॉट, ग्रिड, धारियाँ और चेकबोर्ड बनाएँ। दूरी और रंग बदलें, पारदर्शी बैकग्राउंड का प्रीव्यू देखें और CSS कॉपी करें।",
+      },
+      id: {
+        name: "Generator Pola Latar CSS",
+        description:
+          "Buat titik, kisi, garis, dan papan catur berulang dengan CSS murni. Atur jarak dan warna, pratinjau latar transparan, lalu salin CSS.",
+      },
+      it: {
+        name: "Generatore di motivi di sfondo CSS",
+        description:
+          "Crea punti, griglie, righe e scacchi ripetuti con puro CSS. Regola spaziatura e colori, visualizza uno sfondo trasparente e copia il CSS.",
+      },
+      ja: {
+        name: "CSS 背景パターン生成ツール",
+        description:
+          "純粋な CSS で繰り返す水玉、格子、ストライプ、市松模様を作成。間隔や色を調整し、透明な背景をプレビューして CSS をコピーできます。",
+      },
+      ko: {
+        name: "CSS 배경 패턴 생성기",
+        description:
+          "순수 CSS로 반복되는 점, 격자, 줄무늬와 체크무늬를 만드세요. 간격과 색상을 조절하고 투명 배경을 미리 본 뒤 CSS를 복사하세요.",
+      },
+      ms: {
+        name: "Penjana Corak Latar CSS",
+        description:
+          "Cipta titik, grid, jalur dan papan dam berulang dengan CSS tulen. Laraskan jarak dan warna, pratonton latar telus dan salin CSS.",
+      },
+      nl: {
+        name: "CSS-patronen voor achtergronden",
+        description:
+          "Maak herhalende stippen, rasters, strepen en damborden met pure CSS. Pas afstanden en kleuren aan, bekijk een transparante achtergrond en kopieer de CSS.",
+      },
+      no: {
+        name: "Lag mønstre med CSS",
+        description:
+          "Lag gjentatte prikker, rutenett, striper og sjakkbrett med ren CSS. Juster avstand og farger, forhåndsvis en gjennomsiktig bakgrunn og kopier CSS-koden.",
+      },
+      pl: {
+        name: "Generator wzorów tła CSS",
+        description:
+          "Twórz powtarzające się kropki, siatki, paski i szachownice za pomocą samego CSS. Dostosuj odstępy i kolory, sprawdź przezroczyste tło i skopiuj CSS.",
+      },
+      pt: {
+        name: "Gerador de padrões de fundo CSS",
+        description:
+          "Crie pontos, grelhas, riscas e tabuleiros de xadrez repetidos em CSS puro. Ajuste o espaçamento e as cores, pré-visualize um fundo transparente e copie o CSS.",
+      },
+      ru: {
+        name: "Генератор фоновых узоров CSS",
+        description:
+          "Создавайте повторяющиеся точки, сетки, полосы и шахматные узоры средствами CSS. Настройте интервалы и цвета, просмотрите прозрачный фон и скопируйте CSS.",
+      },
+      sv: {
+        name: "Generator för CSS-bakgrundsmönster",
+        description:
+          "Skapa upprepade prickar, rutnät, ränder och schackrutor med ren CSS. Justera avstånd och färger, förhandsgranska en transparent bakgrund och kopiera CSS-koden.",
+      },
+      th: {
+        name: "เครื่องมือสร้างลวดลายพื้นหลัง CSS",
+        description:
+          "สร้างลายจุด ตาราง แถบ และกระดานหมากรุกแบบซ้ำด้วย CSS ล้วน ปรับระยะและสี ดูตัวอย่างพื้นหลังโปร่งใส แล้วคัดลอก CSS",
+      },
+      tr: {
+        name: "CSS Arka Plan Deseni Oluşturucu",
+        description:
+          "Yalnızca CSS ile tekrarlanan noktalar, ızgaralar, şeritler ve dama desenleri oluşturun. Aralıkları ve renkleri ayarlayın, şeffaf arka planı önizleyin ve CSS kodunu kopyalayın.",
+      },
+      vi: {
+        name: "Trình tạo họa tiết nền CSS",
+        description:
+          "Tạo các họa tiết chấm, lưới, sọc và bàn cờ lặp lại bằng CSS thuần. Điều chỉnh khoảng cách và màu sắc, xem trước nền trong suốt rồi sao chép CSS.",
+      },
+      "zh-CN": {
+        name: "CSS 背景图案生成器",
+        description:
+          "用纯 CSS 创建重复的圆点、网格、条纹和棋盘格。调整间距和颜色，预览透明背景并复制 CSS。",
+      },
+      "zh-TW": {
+        name: "CSS 背景圖案產生器",
+        description:
+          "使用純 CSS 建立重複的圓點、網格、條紋和棋盤格。調整間距與顏色，預覽透明背景並複製 CSS。",
+      },
+    },
+  },
+  {
     slug: "css-border-radius-generator",
     category: "web",
     icon: "radius",
@@ -36103,6 +37029,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "customer-churn-rate-calculator",
+    category: "finance",
+    icon: "users-round",
+    tags: [
+      "customer churn",
+      "customer retention rate",
+      "attrition",
+      "subscription cancellations",
+      "SaaS",
+      "membership",
+      "lost customers",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معدل فقدان العملاء",
+        description:
+          "احسب معدلي فقدان العملاء والاحتفاظ بهم من عدد العملاء المغادرين أو أعداد نهاية الفترة. اعرف عدد العملاء الأصليين الذين بقوا حتى لو زاد العدد الإجمالي.",
+      },
+      de: {
+        name: "Churn-Rate berechnen",
+        description:
+          "Berechne die Abwanderungsrate und die Kundenbindungsrate aus der Zahl verlorener Kunden oder dem Kundenbestand am Ende des Zeitraums. Sieh, wie viele ursprüngliche Kunden geblieben sind, auch wenn die Gesamtzahl gestiegen ist.",
+      },
+      en: {
+        name: "Customer Churn Rate Calculator",
+        description:
+          "Calculate customer churn and retention rates from losses in your starting group or end-of-period counts. See how many original customers stayed as membership changed.",
+      },
+      es: {
+        name: "Calculadora de tasa de abandono de clientes",
+        description:
+          "Calcula las tasas de abandono y retención a partir de los clientes perdidos o del recuento final. Descubre cuántos clientes iniciales permanecen aunque el total haya crecido.",
+      },
+      fr: {
+        name: "Calculateur de taux d’attrition client",
+        description:
+          "Calculez les taux d’attrition et de fidélisation à partir des clients perdus ou des effectifs finaux. Voyez combien de clients initiaux restent, même si le nombre total a augmenté.",
+      },
+      he: {
+        name: "מחשבון שיעור נטישת לקוחות",
+        description:
+          "חשבו שיעורי נטישה ושימור לפי מספר הלקוחות שעזבו או מספר הלקוחות בסוף התקופה. ראו כמה מהלקוחות המקוריים נשארו גם כשמספר הלקוחות הכולל גדל.",
+      },
+      hi: {
+        name: "ग्राहक छोड़ने की दर कैलकुलेटर",
+        description:
+          "छोड़ने वाले ग्राहकों या अवधि के अंत की संख्या से ग्राहक छोड़ने और बने रहने की दर निकालें। कुल संख्या बढ़ने पर भी देखें कि शुरुआती ग्राहकों में से कितने बने रहे।",
+      },
+      id: {
+        name: "Kalkulator Tingkat Churn Pelanggan",
+        description:
+          "Hitung tingkat churn dan retensi pelanggan dari jumlah pelanggan yang hilang atau jumlah akhir periode. Lihat berapa pelanggan awal yang bertahan meski jumlah total bertambah.",
+      },
+      it: {
+        name: "Calcolatore del tasso di abbandono clienti",
+        description:
+          "Calcola i tassi di abbandono e fidelizzazione dai clienti persi o dal totale finale. Scopri quanti clienti iniziali sono rimasti anche se il totale è cresciuto.",
+      },
+      ja: {
+        name: "顧客解約率計算ツール",
+        description:
+          "解約数または期間末の顧客数から解約率と継続率を計算します。顧客総数が増えた場合も、元の顧客が何人残ったか確認できます。",
+      },
+      ko: {
+        name: "고객 이탈률 계산기",
+        description:
+          "이탈 고객 수 또는 기간 말 고객 수로 이탈률과 유지율을 계산합니다. 전체 고객이 늘어도 기존 고객이 얼마나 남았는지 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kadar Kehilangan Pelanggan",
+        description:
+          "Kira kadar kehilangan dan pengekalan pelanggan daripada bilangan yang hilang atau bilangan pada akhir tempoh. Lihat berapa pelanggan asal yang kekal walaupun jumlah keseluruhan meningkat.",
+      },
+      nl: {
+        name: "Klantverloop berekenen",
+        description:
+          "Bereken het klantverloop en de retentie op basis van verloren klanten of het eindaantal. Zie hoeveel oorspronkelijke klanten bleven, ook als het totaal groeide.",
+      },
+      no: {
+        name: "Beregn kundefrafall",
+        description:
+          "Beregn kundefrafall og kundebevaring ut fra tapte kunder eller antallet ved periodens slutt. Se hvor mange opprinnelige kunder som ble, selv om totalen økte.",
+      },
+      pl: {
+        name: "Kalkulator wskaźnika utraty klientów",
+        description:
+          "Oblicz wskaźniki utraty i utrzymania klientów na podstawie liczby utraconych klientów lub stanu na koniec okresu. Sprawdź, ilu pierwotnych klientów zostało mimo wzrostu ich łącznej liczby.",
+      },
+      pt: {
+        name: "Calculadora de taxa de perda de clientes",
+        description:
+          "Calcule as taxas de perda e retenção com base em clientes perdidos ou no total final. Veja quantos clientes iniciais permaneceram, mesmo com o crescimento do total.",
+      },
+      ru: {
+        name: "Калькулятор оттока клиентов",
+        description:
+          "Рассчитайте отток и удержание клиентов по числу ушедших или по данным на конец периода. Узнайте, сколько первоначальных клиентов осталось, даже если общее число выросло.",
+      },
+      sv: {
+        name: "Beräkna kundbortfall",
+        description:
+          "Beräkna kundbortfall och kundretention utifrån förlorade kunder eller antalet vid periodens slut. Se hur många ursprungliga kunder som stannade även om totalen växte.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราการสูญเสียลูกค้า",
+        description:
+          "คำนวณอัตราการสูญเสียและการรักษาลูกค้าจากจำนวนที่สูญเสียหรือจำนวนปลายงวด ดูว่าลูกค้าเดิมเหลืออยู่เท่าใดแม้จำนวนลูกค้ารวมจะเพิ่มขึ้น",
+      },
+      tr: {
+        name: "Müşteri Kaybı Oranı Hesaplayıcı",
+        description:
+          "Ayrılan müşteri sayısından veya dönem sonu sayılarından müşteri kaybı ve elde tutma oranlarını hesaplayın. Toplam müşteri sayısı artsa bile başlangıçtaki müşterilerin kaçının kaldığını görün.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ lệ khách hàng rời bỏ",
+        description:
+          "Tính tỷ lệ rời bỏ và giữ chân từ số khách hàng đã mất hoặc số khách hàng cuối kỳ. Xem có bao nhiêu khách hàng ban đầu ở lại ngay cả khi tổng số tăng.",
+      },
+      "zh-CN": {
+        name: "客户流失率计算器",
+        description:
+          "根据流失人数或期末人数计算客户流失率和留存率。即使客户总数增长，也能查看原有客户的留存情况。",
+      },
+      "zh-TW": {
+        name: "客戶流失率計算器",
+        description:
+          "根據流失人數或期末人數計算客戶流失率與留存率。即使客戶總數成長，也能查看原有客戶的留存情況。",
+      },
+    },
+  },
+  {
     slug: "cut-list-optimizer",
     category: "3d-cad",
     secondaryCategories: ["diagram"],
@@ -36231,6 +37288,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "板材裁切最佳化",
         description:
           "規劃夾板、MDF 和櫃體板材的開料。輸入板材與零件尺寸，估算要買幾張板，並列印標有鋸縫、木紋方向及零件編號的裁切圖。",
+      },
+    },
+  },
+  {
+    slug: "cycling-power-zone-calculator",
+    category: "math",
+    icon: "bike",
+    tags: [
+      "cycling power zones",
+      "FTP calculator",
+      "functional threshold power",
+      "zone 2 watts",
+      "20 minute FTP test",
+      "Coggan",
+      "indoor cycling",
+      "power meter",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مناطق قدرة ركوب الدراجات",
+        description:
+          "اعرف قدرة المنطقة 2 وغيرها من مناطق التدريب بالواط من FTP أو اختبار 20 دقيقة. انسخ نطاقات كوجان إلى حاسوب الدراجة أو جهاز التدريب الداخلي.",
+      },
+      de: {
+        name: "Leistungszonen-Rechner fürs Radfahren",
+        description:
+          "Berechnen Sie Zone 2 und weitere Leistungsbereiche in Watt aus Ihrer FTP oder einem 20-Minuten-Test. Kopieren Sie die Trainingszonen für den Radcomputer.",
+      },
+      en: {
+        name: "Cycling Power Zone Calculator",
+        description:
+          "Find your Zone 2 watts and other cycling power zones from FTP or a 20-minute test. Copy your Coggan training ranges for a bike computer or indoor trainer.",
+      },
+      es: {
+        name: "Calculadora de zonas de potencia para ciclismo",
+        description:
+          "Calcula los vatios de la zona 2 y otras zonas de ciclismo a partir del FTP o una prueba de 20 minutos. Copia tus intervalos de Coggan al ciclocomputador o rodillo.",
+      },
+      fr: {
+        name: "Calculateur de zones de puissance à vélo",
+        description:
+          "Calculez votre zone 2 en watts et vos autres zones de puissance à partir de votre FTP ou d’un test de 20 minutes. Copiez les plages pour votre compteur vélo.",
+      },
+      he: {
+        name: "מחשבון אזורי הספק לרכיבה",
+        description:
+          "גלו את ההספק בוואט באזור 2 ובאזורי רכיבה נוספים לפי FTP או מבחן 20 דקות. העתיקו את טווחי האימון של קוגן למחשב האופניים או למאמן הביתי.",
+      },
+      hi: {
+        name: "साइकिलिंग पावर ज़ोन कैलकुलेटर",
+        description:
+          "FTP या 20 मिनट के टेस्ट से ज़ोन 2 और अन्य साइकिलिंग पावर ज़ोन वाट में पाएँ। बाइक कंप्यूटर या इनडोर ट्रेनर के लिए कॉगन ट्रेनिंग रेंज कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Zona Daya Bersepeda",
+        description:
+          "Temukan watt Zona 2 dan zona daya bersepeda lainnya dari FTP atau tes 20 menit. Salin rentang latihan Coggan untuk komputer sepeda atau pelatih dalam ruangan.",
+      },
+      it: {
+        name: "Calcolatore delle zone di potenza per ciclismo",
+        description:
+          "Calcola i watt della zona 2 e delle altre zone ciclistiche da FTP o test di 20 minuti. Copia gli intervalli di Coggan sul ciclocomputer o sui rulli.",
+      },
+      ja: {
+        name: "サイクリングパワーゾーン計算機",
+        description:
+          "FTPまたは20分テストからゾーン2などのパワー範囲を算出。Cogganのトレーニング範囲をコピーしてサイクルコンピューターや室内トレーナーで使えます。",
+      },
+      ko: {
+        name: "사이클링 파워 존 계산기",
+        description:
+          "FTP 또는 20분 테스트로 존 2 와트와 사이클링 파워 존을 확인하세요. Coggan 훈련 범위를 복사해 사이클 컴퓨터나 실내 트레이너에서 사용할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Zon Kuasa Berbasikal",
+        description:
+          "Cari watt Zon 2 dan zon kuasa berbasikal lain daripada FTP atau ujian 20 minit. Salin julat latihan Coggan untuk komputer basikal atau pelatih dalaman.",
+      },
+      nl: {
+        name: "Fietsvermogenszones berekenen",
+        description:
+          "Bereken je vermogen voor zone 2 en andere fietszones op basis van FTP of een 20-minutentest. Kopieer je Coggan-trainingszones naar je fietscomputer of fietstrainer.",
+      },
+      no: {
+        name: "Effektsonekalkulator for sykling",
+        description:
+          "Finn watt for sone 2 og andre effektsoner fra FTP eller en 20-minutterstest. Kopier Coggan-treningssonene til sykkelcomputeren eller rullen.",
+      },
+      pl: {
+        name: "Kalkulator kolarskich stref mocy",
+        description:
+          "Wyznacz moc w strefie 2 i pozostałe strefy kolarskie z FTP lub testu 20-minutowego. Skopiuj zakresy treningowe Coggana do licznika lub trenażera.",
+      },
+      pt: {
+        name: "Calculadora de zonas de potência para ciclismo",
+        description:
+          "Descubra os watts da zona 2 e de outras zonas de ciclismo a partir do FTP ou de um teste de 20 minutos. Copie as faixas de treino de Coggan para seu ciclocomputador ou rolo.",
+      },
+      ru: {
+        name: "Калькулятор зон мощности для велоспорта",
+        description:
+          "Определите мощность во 2-й и других зонах по FTP или 20-минутному тесту. Скопируйте тренировочные диапазоны Коггана для велокомпьютера или станка.",
+      },
+      sv: {
+        name: "Effektzonskalkylator för cykling",
+        description:
+          "Beräkna watt för zon 2 och andra effektzoner från FTP eller ett 20-minuterstest. Kopiera dina Coggan-zoner till cykeldatorn eller trainern.",
+      },
+      th: {
+        name: "เครื่องคำนวณโซนกำลังปั่นจักรยาน",
+        description:
+          "หากำลังโซน 2 และโซนกำลังปั่นจักรยานอื่นจาก FTP หรือการทดสอบ 20 นาที คัดลอกช่วงฝึกซ้อม Coggan ไปใช้กับคอมพิวเตอร์จักรยานหรือเทรนเนอร์ในร่ม",
+      },
+      tr: {
+        name: "Bisiklet Güç Bölgesi Hesaplayıcı",
+        description:
+          "FTP veya 20 dakikalık testten Bölge 2 ve diğer bisiklet güç bölgelerini watt cinsinden bulun. Coggan antrenman aralıklarını bisiklet bilgisayarına veya iç mekân antrenörüne kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tính vùng công suất đạp xe",
+        description:
+          "Tìm số watt Zone 2 và các vùng công suất đạp xe từ FTP hoặc bài kiểm tra 20 phút. Sao chép khoảng tập luyện Coggan cho máy tính xe đạp hoặc máy tập trong nhà.",
+      },
+      "zh-CN": {
+        name: "骑行功率区间计算器",
+        description:
+          "输入 FTP 或 20 分钟测试的平均功率，计算骑行二区耐力训练的瓦数范围和其他功率区间，复制分区表供码表或骑行台使用。",
+      },
+      "zh-TW": {
+        name: "自行車功率區間計算機",
+        description:
+          "根據 FTP 或 20 分鐘測試找出 Zone 2 瓦數及其他自行車功率區間。複製 Coggan 訓練範圍，供自行車碼表或室內訓練台使用。",
       },
     },
   },
@@ -47663,6 +48852,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "excel-comment-extractor",
+    category: "spreadsheet",
+    icon: "messages-square",
+    tags: [
+      "Excel comments",
+      "Excel notes",
+      "export comments to CSV",
+      "XLSX",
+      "XLSM",
+      "cell notes",
+      "threaded comments",
+      "replies",
+    ],
+    locales: {
+      ar: {
+        name: "مستخرج تعليقات Excel",
+        description:
+          "صدّر تعليقات Excel وردوده وملاحظات الخلايا إلى CSV. ابحث بالمؤلف أو النص أو الخلية ورشّح حسب الورقة دون رفع المصنف.",
+      },
+      de: {
+        name: "Excel-Kommentare exportieren",
+        description:
+          "Exportiere Excel-Kommentare, Antworten und Zellnotizen als CSV. Durchsuche Rückmeldungen nach Autor, Text oder Zelle und filtere nach Tabellenblatt, ohne die Arbeitsmappe hochzuladen.",
+      },
+      en: {
+        name: "Excel Comment Extractor",
+        description:
+          "Export Excel comments, replies and cell notes to CSV. Search feedback by author, text or cell and filter by worksheet without uploading your workbook.",
+      },
+      es: {
+        name: "Extraer comentarios de Excel",
+        description:
+          "Exporta comentarios, respuestas y notas de celda de Excel a CSV. Busca por autor, texto o celda y filtra por hoja sin subir el libro.",
+      },
+      fr: {
+        name: "Extraire les commentaires Excel",
+        description:
+          "Exportez commentaires, réponses et notes de cellule Excel en CSV. Recherchez par auteur, texte ou cellule et filtrez par feuille sans envoyer le classeur.",
+      },
+      he: {
+        name: "חילוץ תגובות והערות מ־Excel",
+        description:
+          "ייצאו תגובות, מענים והערות תאים של Excel ל־CSV. חפשו לפי מחבר, טקסט או תא וסננו לפי גיליון ללא העלאת החוברת.",
+      },
+      hi: {
+        name: "Excel टिप्पणी एक्सट्रैक्टर",
+        description:
+          "Excel टिप्पणियाँ, जवाब और सेल नोट CSV में निर्यात करें। वर्कबुक अपलोड किए बिना लेखक, पाठ या सेल से खोजें और वर्कशीट फ़िल्टर करें।",
+      },
+      id: {
+        name: "Ekstraktor Komentar Excel",
+        description:
+          "Ekspor komentar, balasan, dan catatan sel Excel ke CSV. Cari berdasarkan penulis, teks, atau sel dan filter lembar tanpa mengunggah buku kerja.",
+      },
+      it: {
+        name: "Estrarre commenti Excel",
+        description:
+          "Esporta commenti, risposte e note di cella Excel in CSV. Cerca per autore, testo o cella e filtra per foglio senza caricare la cartella.",
+      },
+      ja: {
+        name: "Excelコメント抽出",
+        description:
+          "Excelのコメント、返信、セルのメモをCSVに出力。ブックをアップロードせず、作成者、文章、セルで検索し、ワークシートで絞り込めます。",
+      },
+      ko: {
+        name: "Excel 댓글 추출기",
+        description:
+          "Excel 댓글, 답글과 셀 메모를 CSV로 내보냅니다. 통합 문서를 업로드하지 않고 작성자, 텍스트 또는 셀로 검색하고 워크시트별로 필터링하세요.",
+      },
+      ms: {
+        name: "Pengekstrak Komen Excel",
+        description:
+          "Eksport komen, balasan dan nota sel Excel ke CSV. Cari mengikut pengarang, teks atau sel dan tapis lembaran tanpa memuat naik buku kerja.",
+      },
+      nl: {
+        name: "Excel-opmerkingen exporteren",
+        description:
+          "Exporteer Excel-opmerkingen, antwoorden en celnotities naar CSV. Doorzoek feedback op auteur, tekst of cel en filter op werkblad zonder je werkmap te uploaden.",
+      },
+      no: {
+        name: "Eksporter Excel-kommentarer",
+        description:
+          "Eksporter Excel-kommentarer, svar og cellenotater til CSV. Søk etter forfatter, tekst eller celle og filtrer etter regneark uten å laste opp arbeidsboken.",
+      },
+      pl: {
+        name: "Eksport komentarzy Excel",
+        description:
+          "Eksportuj komentarze, odpowiedzi i notatki komórek Excela do CSV. Szukaj opinii według autora, tekstu lub komórki i filtruj arkusze bez przesyłania skoroszytu.",
+      },
+      pt: {
+        name: "Extrair comentários do Excel",
+        description:
+          "Exporte comentários, respostas e notas de célula do Excel em CSV. Pesquise por autor, texto ou célula e filtre por planilha sem enviar a pasta de trabalho.",
+      },
+      ru: {
+        name: "Извлечение комментариев Excel",
+        description:
+          "Экспортируйте комментарии, ответы и заметки ячеек Excel в CSV. Ищите отзывы по автору, тексту или ячейке и фильтруйте по листу без загрузки книги.",
+      },
+      sv: {
+        name: "Exportera Excel-kommentarer",
+        description:
+          "Exportera Excel-kommentarer, svar och cellanteckningar till CSV. Sök efter författare, text eller cell och filtrera efter kalkylblad utan att ladda upp arbetsboken.",
+      },
+      th: {
+        name: "เครื่องมือดึงความคิดเห็น Excel",
+        description:
+          "ส่งออกความคิดเห็น คำตอบ และบันทึกเซลล์ Excel เป็น CSV ค้นหาตามผู้เขียน ข้อความ หรือเซลล์ และกรองตามเวิร์กชีตโดยไม่อัปโหลดเวิร์กบุ๊ก",
+      },
+      tr: {
+        name: "Excel Yorum Çıkarıcı",
+        description:
+          "Excel yorumlarını, yanıtlarını ve hücre notlarını CSV dışa aktarın. Çalışma kitabını yüklemeden yazar, metin veya hücreye göre arayın ve sayfaya göre filtreleyin.",
+      },
+      vi: {
+        name: "Công cụ trích xuất nhận xét Excel",
+        description:
+          "Xuất nhận xét, câu trả lời và ghi chú ô trong Excel thành CSV. Tìm theo tác giả, văn bản hoặc ô và lọc theo trang tính mà không tải sổ làm việc lên.",
+      },
+      "zh-CN": {
+        name: "Excel 批注提取器",
+        description:
+          "将 Excel 批注、回复和单元格备注导出为 CSV。无需上传工作簿，即可按作者、文本或单元格搜索反馈并按工作表筛选。",
+      },
+      "zh-TW": {
+        name: "Excel 註解擷取器",
+        description:
+          "將 Excel 註解、回覆和儲存格備註匯出為 CSV。無須上傳活頁簿，即可依作者、文字或儲存格搜尋意見並依工作表篩選。",
+      },
+    },
+  },
+  {
     slug: "excel-date-converter",
     category: "spreadsheet",
     secondaryCategories: ["time"],
@@ -51581,6 +52902,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "find-missing-numbers",
+    category: "text",
+    icon: "list-ordered",
+    tags: [
+      "missing number finder",
+      "find missing numbers in a list",
+      "missing sequence numbers",
+      "number gaps",
+      "invoice numbers",
+      "missing IDs",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "البحث عن الأرقام المفقودة في قائمة",
+        description:
+          "الصق عمودًا أو قائمة مفصولة بفواصل لاكتشاف الفجوات في أرقام الفواتير أو المعرّفات المتسلسلة. حدّد النطاق المتوقع وانسخ الأرقام الناقصة منفردة أو في نطاقات.",
+      },
+      de: {
+        name: "Fehlende Zahlen in einer Liste finden",
+        description:
+          "Finde Lücken in Rechnungsnummern und anderen Nummernfolgen. Füge eine Spalte oder eine kommagetrennte Liste ein und kopiere fehlende Zahlen oder Bereiche.",
+      },
+      en: {
+        name: "Find Missing Numbers in a List",
+        description:
+          "Paste a column or comma-separated list to spot gaps in invoice numbers and other sequential IDs. Set the expected range and copy missing numbers or ranges.",
+      },
+      es: {
+        name: "Buscar números faltantes en una lista",
+        description:
+          "Pega una columna o una lista separada por comas para detectar saltos en números de factura o de serie. Define el intervalo y copia los números o rangos que faltan.",
+      },
+      fr: {
+        name: "Trouver les nombres manquants dans une liste",
+        description:
+          "Collez une colonne ou une liste de numéros de facture séparés par des virgules. Définissez les bornes et copiez les numéros manquants ou les plages de numéros.",
+      },
+      he: {
+        name: "איתור מספרים חסרים ברשימה",
+        description:
+          "הדביקו עמודה או רשימה מופרדת בפסיקים כדי לאתר פערים במספרי חשבוניות או במזהים רציפים. הגדירו טווח והעתיקו את המספרים החסרים בנפרד או כטווחים.",
+      },
+      hi: {
+        name: "सूची में छूटी हुई संख्याएँ खोजें",
+        description:
+          "इनवॉइस नंबर या अन्य क्रमिक आईडी में छूटे नंबर खोजने के लिए कोई कॉलम या कॉमा से अलग की गई सूची पेस्ट करें। सीमा तय करें और छूटे नंबर अलग-अलग या रेंज में कॉपी करें।",
+      },
+      id: {
+        name: "Cari Angka yang Hilang dalam Daftar",
+        description:
+          "Tempel kolom atau daftar yang dipisahkan koma untuk mencari nomor faktur atau ID berurutan yang terlewat. Tentukan rentang dan salin nomor atau rentang yang hilang.",
+      },
+      it: {
+        name: "Trova i numeri mancanti in un elenco",
+        description:
+          "Incolla una colonna o un elenco separato da virgole per trovare salti nei numeri di fattura o di serie. Imposta gli estremi e copia i numeri o gli intervalli mancanti.",
+      },
+      ja: {
+        name: "連番の欠番チェック",
+        description:
+          "Excelの列やカンマ区切りのリストを貼り付けて、請求書番号や連続したIDの抜けを見つけます。開始番号と終了番号を指定し、欠番を個別に、または範囲にまとめてコピーできます。",
+      },
+      ko: {
+        name: "목록에서 누락된 번호 찾기",
+        description:
+          "엑셀 열이나 쉼표로 구분한 목록을 붙여넣어 청구서 번호나 일련번호에서 빠진 번호를 찾으세요. 검사 범위를 지정하고 누락된 번호를 개별 값이나 구간으로 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Cari Nombor yang Hilang dalam Senarai",
+        description:
+          "Tampal lajur atau senarai yang dipisahkan dengan koma untuk mengesan jurang dalam nombor invois atau ID berturutan. Tetapkan julat dan salin nombor atau julat yang hilang.",
+      },
+      nl: {
+        name: "Ontbrekende getallen in een lijst vinden",
+        description:
+          "Plak een kolom of een lijst met komma’s om gaten in factuurnummers of andere nummerreeksen te vinden. Stel het bereik in en kopieer ontbrekende nummers of reeksen.",
+      },
+      no: {
+        name: "Finn manglende tall i en liste",
+        description:
+          "Lim inn en kolonne eller kommaseparert liste for å finne hull i fakturanumre og andre nummerserier. Velg intervallet og kopier manglende tall eller intervaller.",
+      },
+      pl: {
+        name: "Znajdź brakujące liczby na liście",
+        description:
+          "Wklej kolumnę lub listę oddzieloną przecinkami, aby znaleźć luki w numeracji faktur i kolejnych identyfikatorach. Ustaw zakres i skopiuj brakujące numery lub przedziały.",
+      },
+      pt: {
+        name: "Encontrar números faltantes em uma lista",
+        description:
+          "Cole uma coluna ou lista separada por vírgulas para detectar falhas na numeração de faturas ou IDs sequenciais. Defina os limites e copie os números ou intervalos que faltam.",
+      },
+      ru: {
+        name: "Поиск пропущенных чисел в списке",
+        description:
+          "Вставьте столбец или список через запятую, чтобы найти пропуски в нумерации счетов и других записях. Задайте границы и скопируйте пропущенные числа или диапазоны.",
+      },
+      sv: {
+        name: "Hitta saknade tal i en lista",
+        description:
+          "Klistra in en kolumn eller kommaseparerad lista för att hitta luckor bland fakturanummer och andra löpnummer. Ange intervallet och kopiera saknade tal eller intervall.",
+      },
+      th: {
+        name: "ค้นหาเลขที่ขาดหายไปในรายการ",
+        description:
+          "วางคอลัมน์หรือรายการที่คั่นด้วยจุลภาคเพื่อตรวจหาเลขใบแจ้งหนี้หรือเลขลำดับที่ขาดไป กำหนดช่วงที่ต้องการตรวจ แล้วคัดลอกเลขที่ขาดเป็นรายตัวหรือเป็นช่วง",
+      },
+      tr: {
+        name: "Listedeki Eksik Sayıları Bulma",
+        description:
+          "Fatura numaralarında veya sıralı kimliklerde atlanan sayıları bulmak için bir sütun veya virgülle ayrılmış liste yapıştırın. Sınırları belirleyip eksik sayıları ya da aralıkları kopyalayın.",
+      },
+      vi: {
+        name: "Tìm số còn thiếu trong danh sách",
+        description:
+          "Dán một cột hoặc danh sách cách nhau bằng dấu phẩy để tìm số hóa đơn hoặc mã số liên tiếp bị thiếu. Đặt phạm vi và sao chép từng số hoặc các khoảng số còn thiếu.",
+      },
+      "zh-CN": {
+        name: "查找列表中缺失的数字",
+        description:
+          "粘贴 Excel 列或用逗号分隔的数字列表，检查发票号码、流水号是否断号。可指定起止编号，复制所有缺失的数字或合并后的连续区间。",
+      },
+      "zh-TW": {
+        name: "找出清單中缺少的數字",
+        description:
+          "貼上 Excel 的一欄資料或以逗號分隔的數字清單，檢查發票號碼或流水號是否有跳號。可指定起訖號碼，逐一複製缺號或將連續缺號合併成區間。",
+      },
+    },
+  },
+  {
     slug: "finger-joint-box-generator",
     category: "3d-cad",
     icon: "box",
@@ -54187,6 +55639,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "分數計算機",
         description:
           "計算分數與帶分數的加減乘除或約分。查看精確結果、對應小數及計算步驟。",
+      },
+    },
+  },
+  {
+    slug: "freelance-rate-calculator",
+    category: "finance",
+    icon: "receipt-text",
+    tags: [
+      "freelance rate calculator",
+      "hourly rate",
+      "billable hours",
+      "project quote",
+      "consulting fees",
+      "contractor",
+      "take-home pay",
+      "self-employed",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة أجر المستقل",
+        description:
+          "احسب الأجر بالساعة وسعر المشروع اللازمين لبلوغ هدفك الصافي، مع المصاريف والوقت غير المدفوع ورسوم المنصة والضرائب التقديرية.",
+      },
+      de: {
+        name: "Stundensatz-Rechner für Freelancer",
+        description:
+          "Berechne Stundensatz und Projektpreis für dein gewünschtes Nettoeinkommen. Berücksichtige Betriebsausgaben, unbezahlte Zeit, Plattformgebühren und geschätzte Steuern.",
+      },
+      en: {
+        name: "Freelance Rate Calculator",
+        description:
+          "Find the hourly rate and project price needed to reach your take-home goal. Include business expenses, unpaid time, platform fees and estimated taxes.",
+      },
+      es: {
+        name: "Calculadora de tarifas para autónomos",
+        description:
+          "Calcula la tarifa por hora y el precio por proyecto necesarios para alcanzar tus ingresos netos deseados, incluyendo gastos, tiempo no facturable, comisiones e impuestos estimados.",
+      },
+      fr: {
+        name: "Calculateur de tarif freelance",
+        description:
+          "Calculez le tarif horaire et le prix de projet nécessaires pour atteindre votre revenu net souhaité, avec frais professionnels, temps non facturé, commissions et impôts estimés.",
+      },
+      he: {
+        name: "מחשבון תעריף לפרילנסר",
+        description:
+          "חשבו תעריף שעתי והצעת מחיר לפרויקט לפי יעד ההכנסה נטו, הוצאות, זמן לא מחויב, עמלות ומס משוער.",
+      },
+      hi: {
+        name: "फ्रीलांस दर कैलकुलेटर",
+        description:
+          "अपने हाथ में आने वाली आय के लक्ष्य के लिए प्रति घंटा दर और प्रोजेक्ट मूल्य निकालें। खर्च, बिना भुगतान का समय, प्लेटफ़ॉर्म शुल्क और अनुमानित कर जोड़ें।",
+      },
+      id: {
+        name: "Kalkulator Tarif Freelancer",
+        description:
+          "Hitung tarif per jam dan harga proyek untuk mencapai target pendapatan bersih. Sertakan biaya usaha, waktu tak dibayar, biaya platform, dan perkiraan pajak.",
+      },
+      it: {
+        name: "Calcolatore tariffa freelance",
+        description:
+          "Calcola la tariffa oraria e il prezzo del progetto per raggiungere il reddito netto desiderato, includendo spese, tempo non fatturabile, commissioni e imposte stimate.",
+      },
+      ja: {
+        name: "フリーランスの時間単価計算ツール",
+        description:
+          "手取り目標を達成するために必要な時給と案件の見積額を計算します。事業経費、請求できない時間、プラットフォーム手数料、概算税額を考慮します。",
+      },
+      ko: {
+        name: "프리랜서 단가 계산기",
+        description:
+          "목표 실수령액을 달성하는 데 필요한 시간당 단가과 프로젝트 견적을 계산합니다. 사업 경비, 청구할 수 없는 시간, 플랫폼 수수료와 예상 세금을 반영합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kadar Freelancer",
+        description:
+          "Kira kadar sejam dan harga projek untuk mencapai sasaran pendapatan bersih. Sertakan kos perniagaan, masa tidak dibayar, yuran platform dan anggaran cukai.",
+      },
+      nl: {
+        name: "Uurtarief berekenen voor freelancers",
+        description:
+          "Bereken het uurtarief en de projectprijs voor je gewenste netto-inkomen, inclusief zakelijke kosten, niet-declarabele tijd, platformkosten en geschatte belasting.",
+      },
+      no: {
+        name: "Timepriskalkulator for frilansere",
+        description:
+          "Beregn timepris og prosjektpris for ønsket nettoinntekt, inkludert driftsutgifter, ubetalt tid, plattformgebyrer og anslått skatt.",
+      },
+      pl: {
+        name: "Kalkulator stawki freelancera",
+        description:
+          "Oblicz stawkę godzinową i wycenę projektu potrzebne do osiągnięcia celu dochodu na rękę. Uwzględnij koszty, czas nieodpłatny, prowizje i szacowane podatki.",
+      },
+      pt: {
+        name: "Calculadora de preço para freelancer",
+        description:
+          "Calcule o valor por hora e o preço do projeto para atingir sua meta líquida, incluindo despesas, tempo não faturável, taxas de plataforma e impostos estimados.",
+      },
+      ru: {
+        name: "Калькулятор ставки фрилансера",
+        description:
+          "Рассчитайте почасовую ставку и стоимость проекта для желаемого дохода на руки с учётом расходов, неоплачиваемого времени, комиссий платформы и налогов.",
+      },
+      sv: {
+        name: "Timpriskalkylator för frilansare",
+        description:
+          "Beräkna timpris och projektpris för ditt önskade nettobelopp, med företagskostnader, obetald tid, plattformsavgifter och uppskattad skatt.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราค่าจ้างฟรีแลนซ์",
+        description:
+          "หาอัตราต่อชั่วโมงและราคาโครงการเพื่อให้ถึงเป้ารายได้สุทธิ รวมค่าใช้จ่ายธุรกิจ เวลาที่ไม่ได้รับเงิน ค่าธรรมเนียมแพลตฟอร์ม และภาษีโดยประมาณ",
+      },
+      tr: {
+        name: "Serbest Çalışan Ücret Hesaplayıcı",
+        description:
+          "Hedef net gelire ulaşmak için gereken saatlik ücreti ve proje teklifini hesaplayın. İş giderlerini, ücretlendirilmeyen zamanı, platform komisyonlarını ve tahmini vergileri dahil edin.",
+      },
+      vi: {
+        name: "Công cụ tính giá dịch vụ freelancer",
+        description:
+          "Tính mức giá theo giờ và giá dự án để đạt mục tiêu thu nhập thực nhận. Tính cả chi phí kinh doanh, thời gian không được trả, phí nền tảng và thuế ước tính.",
+      },
+      "zh-CN": {
+        name: "自由职业报价计算器",
+        description:
+          "计算实现到手收入目标所需的时薪和项目报价，计入经营费用、非计费时间、平台费用及预估税款。",
+      },
+      "zh-TW": {
+        name: "接案報價計算機",
+        description:
+          "計算達成實領收入目標所需的時薪和專案報價，納入營業費用、非計費時間、平台費及預估稅款。",
       },
     },
   },
@@ -78692,6 +80276,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "json-to-rust",
+    category: "json",
+    icon: "braces",
+    tags: [
+      "JSON to Rust",
+      "Serde",
+      "Rust struct generator",
+      "serde_json",
+      "Deserialize",
+      "Serialize",
+      "API response",
+      "Rust types",
+    ],
+    locales: {
+      ar: {
+        name: "محول JSON إلى بنى Rust",
+        description:
+          "أنشئ بنى Rust باستخدام Serde من JSON، واستنتج الحقول الاختيارية والأنواع المتداخلة مع الحفاظ على المفاتيح.",
+      },
+      de: {
+        name: "JSON in Rust-Strukturen",
+        description:
+          "Erzeuge Rust-Strukturen mit Serde aus einem JSON-Objekt oder Array. Leite optionale Felder und verschachtelte Typen ab, erhalte JSON-Schlüssel und lade eine .rs-Datei herunter.",
+      },
+      en: {
+        name: "JSON to Rust Struct Converter",
+        description:
+          "Generate Rust structs with Serde from a JSON object or array. Infer optional fields and nested types, preserve JSON keys and download a .rs file.",
+      },
+      es: {
+        name: "Convertir JSON a structs Rust",
+        description:
+          "Genera structs Rust con Serde desde un objeto o matriz JSON. Deduce campos opcionales y tipos anidados, conserva claves y descarga un archivo .rs.",
+      },
+      fr: {
+        name: "Convertir JSON en structures Rust",
+        description:
+          "Générez des structures Rust avec Serde depuis un objet ou tableau JSON. Déduisez champs facultatifs et types imbriqués, conservez les clés et téléchargez un fichier .rs.",
+      },
+      he: {
+        name: "ממיר JSON למבני Rust",
+        description:
+          "צרו מבני Rust עם Serde מ־JSON, הסיקו שדות אופציונליים וטיפוסים מקוננים ושמרו על המפתחות.",
+      },
+      hi: {
+        name: "JSON से Rust Struct कन्वर्टर",
+        description:
+          "JSON ऑब्जेक्ट या ऐरे से Serde सहित Rust struct बनाएँ। वैकल्पिक फ़ील्ड और नेस्टेड प्रकार अनुमानित कर कुंजियाँ सुरक्षित रखें।",
+      },
+      id: {
+        name: "Konverter JSON ke Rust Struct",
+        description:
+          "Buat struct Rust dengan Serde dari objek atau array JSON. Simpulkan bidang opsional dan tipe bertingkat serta pertahankan kunci.",
+      },
+      it: {
+        name: "Convertire JSON in struct Rust",
+        description:
+          "Genera struct Rust con Serde da un oggetto o array JSON. Deduce campi facoltativi e tipi annidati, conserva le chiavi e scarica un file .rs.",
+      },
+      ja: {
+        name: "JSONからRust構造体への変換",
+        description:
+          "JSONオブジェクトや配列からSerdeを使うRust構造体を生成。オプションフィールドとネストした型を推論し、JSONキーを保持して.rsファイルを保存します。",
+      },
+      ko: {
+        name: "JSON을 Rust 구조체로 변환",
+        description:
+          "JSON 객체나 배열에서 Serde를 사용하는 Rust 구조체를 생성합니다. 선택적 필드와 중첩 타입을 추론하고 JSON 키를 유지해 .rs 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar JSON kepada Rust Struct",
+        description:
+          "Jana struct Rust dengan Serde daripada objek atau tatasusunan JSON. Inferens medan pilihan dan jenis bersarang serta kekalkan kunci.",
+      },
+      nl: {
+        name: "JSON naar Rust-structs",
+        description:
+          "Genereer Rust-structs met Serde uit een JSON-object of array. Leid optionele velden en geneste typen af, behoud JSON-sleutels en download een .rs-bestand.",
+      },
+      no: {
+        name: "JSON til Rust-strukturer",
+        description:
+          "Generer Rust-strukturer med Serde fra et JSON-objekt eller en array. Utled valgfrie felt og nøstede typer, behold JSON-nøkler og last ned en .rs-fil.",
+      },
+      pl: {
+        name: "JSON na struktury Rust",
+        description:
+          "Generuj struktury Rust z Serde z obiektu lub tablicy JSON. Wnioskuj pola opcjonalne i zagnieżdżone typy, zachowaj klucze JSON i pobierz plik .rs.",
+      },
+      pt: {
+        name: "Converter JSON em structs Rust",
+        description:
+          "Gere structs Rust com Serde a partir de objeto ou array JSON. Infira campos opcionais e tipos aninhados, preserve chaves e baixe um arquivo .rs.",
+      },
+      ru: {
+        name: "JSON в структуры Rust",
+        description:
+          "Создавайте структуры Rust с Serde из объекта или массива JSON. Определяйте необязательные поля и вложенные типы, сохраняйте ключи JSON и скачивайте файл .rs.",
+      },
+      sv: {
+        name: "JSON till Rust-strukturer",
+        description:
+          "Generera Rust-strukturer med Serde från ett JSON-objekt eller en array. Härled valfria fält och nästlade typer, behåll JSON-nycklar och ladda ner en .rs-fil.",
+      },
+      th: {
+        name: "แปลง JSON เป็น Rust Struct",
+        description:
+          "สร้าง Rust struct ด้วย Serde จากออบเจ็กต์หรืออาร์เรย์ JSON อนุมานฟิลด์ทางเลือกและชนิดซ้อน รักษาคีย์ JSON และดาวน์โหลดไฟล์ .rs",
+      },
+      tr: {
+        name: "JSON’dan Rust Yapısına Dönüştürücü",
+        description:
+          "JSON nesnesi veya dizisinden Serde ile Rust yapıları oluşturun. İsteğe bağlı alanları ve iç içe türleri çıkarın, anahtarları koruyun ve .rs indirin.",
+      },
+      vi: {
+        name: "Chuyển JSON thành Rust Struct",
+        description:
+          "Tạo Rust struct với Serde từ đối tượng hoặc mảng JSON. Suy luận trường tùy chọn và kiểu lồng nhau, giữ khóa JSON và tải tệp .rs.",
+      },
+      "zh-CN": {
+        name: "JSON 转 Rust 结构体",
+        description:
+          "从 JSON 对象或数组生成使用 Serde 的 Rust 结构体，推断可选字段和嵌套类型，保留 JSON 键并下载 .rs 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 Rust 結構體",
+        description:
+          "從 JSON 物件或陣列產生使用 Serde 的 Rust 結構體，推斷選填欄位和巢狀型別，保留 JSON 鍵並下載 .rs 檔案。",
+      },
+    },
+  },
+  {
     slug: "json-to-sql-insert-converter",
     category: "json",
     secondaryCategories: ["developer"],
@@ -99997,6 +101713,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "number-list-generator",
+    category: "text",
+    icon: "list-ordered",
+    tags: [
+      "number list generator",
+      "sequential numbers",
+      "number range",
+      "serial numbers",
+      "leading zeros",
+      "number sequence",
+      "spreadsheet",
+      "prefix",
+      "suffix",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد قائمة الأرقام",
+        description:
+          "أنشئ قائمة أعداد صحيحة بترتيب تصاعدي أو تنازلي. حدد الخطوة واحتفظ بالأصفار البادئة وأضف بادئة أو لاحقة. انسخ القائمة أو نزّل ملف TXT.",
+      },
+      de: {
+        name: "Zahlenliste erstellen",
+        description:
+          "Erstelle eine auf- oder absteigende Liste ganzer Zahlen. Lege die Schrittweite fest, behalte führende Nullen und füge ein Präfix oder Suffix hinzu. Kopiere die Liste oder lade sie als TXT herunter.",
+      },
+      en: {
+        name: "Number List Generator",
+        description:
+          "Generate a list of integers in ascending or descending order. Set the step, keep leading zeros and add a prefix or suffix. Copy the list or download a TXT file.",
+      },
+      es: {
+        name: "Generador de lista de números",
+        description:
+          "Genera una lista de enteros en orden ascendente o descendente. Define el paso, conserva los ceros iniciales y añade un prefijo o sufijo. Copia la lista o descarga un archivo TXT.",
+      },
+      fr: {
+        name: "Générateur de liste de nombres",
+        description:
+          "Générez une liste d’entiers croissante ou décroissante. Définissez le pas, conservez les zéros initiaux et ajoutez un préfixe ou un suffixe. Copiez la liste ou téléchargez un fichier TXT.",
+      },
+      he: {
+        name: "מחולל רשימת מספרים",
+        description:
+          "יצירת רשימת מספרים שלמים בסדר עולה או יורד. הגדירו צעד, שמרו אפסים מובילים והוסיפו תחילית או סיומת. העתיקו את הרשימה או הורידו קובץ TXT.",
+      },
+      hi: {
+        name: "संख्या सूची जनरेटर",
+        description:
+          "पूर्णांकों की सूची बढ़ते या घटते क्रम में बनाएँ। अंतर तय करें, शुरुआती शून्य रखें और प्रीफ़िक्स या सफ़िक्स जोड़ें। सूची कॉपी करें या TXT फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Generator Daftar Angka",
+        description:
+          "Buat daftar bilangan bulat dalam urutan naik atau turun. Atur langkah, pertahankan nol di depan, dan tambahkan awalan atau akhiran. Salin daftar atau unduh berkas TXT.",
+      },
+      it: {
+        name: "Generatore di liste di numeri",
+        description:
+          "Genera una lista di numeri interi in ordine crescente o decrescente. Imposta il passo, mantieni gli zeri iniziali e aggiungi un prefisso o suffisso. Copia la lista o scarica un file TXT.",
+      },
+      ja: {
+        name: "数値リスト生成ツール",
+        description:
+          "整数のリストを昇順または降順に生成します。間隔の設定、先頭のゼロの保持、接頭辞や接尾辞の追加ができます。リストのコピーや TXT ファイルのダウンロードも可能です。",
+      },
+      ko: {
+        name: "숫자 목록 생성기",
+        description:
+          "정수를 오름차순 또는 내림차순 목록으로 생성합니다. 간격을 설정하고 앞의 0을 유지하며 접두사나 접미사를 추가하세요. 목록을 복사하거나 TXT 파일로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Senarai Nombor",
+        description:
+          "Jana senarai integer dalam tertib menaik atau menurun. Tetapkan langkah, kekalkan sifar di hadapan dan tambah awalan atau akhiran. Salin senarai atau muat turun fail TXT.",
+      },
+      nl: {
+        name: "Getallenlijst genereren",
+        description:
+          "Genereer een lijst met gehele getallen in oplopende of aflopende volgorde. Stel de stapgrootte in, behoud voorloopnullen en voeg een voor- of achtervoegsel toe. Kopieer de lijst of download een TXT-bestand.",
+      },
+      no: {
+        name: "Generer en talliste",
+        description:
+          "Generer en liste med heltall i stigende eller synkende rekkefølge. Angi trinn, behold innledende nuller og legg til prefiks eller suffiks. Kopier listen eller last ned en TXT-fil.",
+      },
+      pl: {
+        name: "Generator listy liczb",
+        description:
+          "Generuj listę liczb całkowitych rosnąco lub malejąco. Ustaw krok, zachowaj zera początkowe i dodaj prefiks lub sufiks. Skopiuj listę albo pobierz plik TXT.",
+      },
+      pt: {
+        name: "Gerador de lista de números",
+        description:
+          "Gere uma lista de números inteiros em ordem crescente ou decrescente. Defina o passo, mantenha zeros à esquerda e adicione um prefixo ou sufixo. Copie a lista ou baixe um arquivo TXT.",
+      },
+      ru: {
+        name: "Генератор списка чисел",
+        description:
+          "Создайте список целых чисел по возрастанию или убыванию. Задайте шаг, начальные нули, префикс и суффикс. Скопируйте список или скачайте TXT.",
+      },
+      sv: {
+        name: "Generera en tallista",
+        description:
+          "Generera en lista med heltal i stigande eller fallande ordning. Ange steg, behåll inledande nollor och lägg till prefix eller suffix. Kopiera listan eller ladda ner en TXT-fil.",
+      },
+      th: {
+        name: "เครื่องมือสร้างรายการตัวเลข",
+        description:
+          "สร้างรายการจำนวนเต็มเรียงจากน้อยไปมากหรือมากไปน้อย กำหนดช่วงเพิ่ม ลด เก็บเลขศูนย์นำหน้า และเติมข้อความนำหน้าหรือต่อท้าย คัดลอกรายการหรือดาวน์โหลดไฟล์ TXT",
+      },
+      tr: {
+        name: "Sayı Listesi Oluşturucu",
+        description:
+          "Tam sayılardan artan veya azalan bir liste oluşturun. Adımı belirleyin, baştaki sıfırları koruyun ve ön ek veya son ek ekleyin. Listeyi kopyalayın veya TXT dosyası indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo danh sách số",
+        description:
+          "Tạo danh sách số nguyên theo thứ tự tăng dần hoặc giảm dần. Đặt bước nhảy, giữ số 0 ở đầu và thêm tiền tố hoặc hậu tố. Sao chép danh sách hoặc tải tệp TXT.",
+      },
+      "zh-CN": {
+        name: "数字列表生成器",
+        description:
+          "按升序或降序生成整数列表。设置步长、保留前导零并添加前缀或后缀。复制列表或下载 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "數字清單產生器",
+        description:
+          "以遞增或遞減順序產生整數清單。設定間隔、保留前導零並加入前綴或後綴。複製清單或下載 TXT 檔案。",
+      },
+    },
+  },
+  {
     slug: "numbers-to-xlsx-converter",
     category: "spreadsheet",
     icon: "file-text",
@@ -105362,6 +107211,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "棧板裝箱計算機",
         description:
           "計算一個棧板可裝多少箱。預覽每層配置、比較旋轉排列，並計算每棧板箱數和運輸所需棧板數。",
+      },
+    },
+  },
+  {
+    slug: "pareto-chart-maker",
+    category: "diagram",
+    secondaryCategories: ["math", "spreadsheet"],
+    icon: "chart-bar",
+    tags: [
+      "Pareto chart maker",
+      "Pareto diagram",
+      "Pareto analysis",
+      "cumulative percentage",
+      "80/20 rule",
+      "quality control",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء مخطط باريتو",
+        description:
+          "الصق مجموع كل فئة لرسم أعمدة تنازلية ومنحنى النسبة المئوية التراكمية. حدّد الفئات التي تبلغ معًا 80% ونزّل المخطط بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Pareto-Diagramm erstellen",
+        description:
+          "Füge die Summen je Kategorie ein. Sieh an absteigenden Säulen und der kumulierten Prozentkurve, welche Kategorien 80 % erreichen. Download als PNG oder SVG.",
+      },
+      en: {
+        name: "Pareto Chart Maker",
+        description:
+          "Paste category totals to plot descending bars and a cumulative percentage line. See which categories reach 80% and download the chart as PNG or SVG.",
+      },
+      es: {
+        name: "Generador de diagramas de Pareto",
+        description:
+          "Pega los totales por categoría para crear barras en orden descendente y una línea de porcentaje acumulado. Identifica qué categorías suman el 80 % y descarga el gráfico en PNG o SVG.",
+      },
+      fr: {
+        name: "Générateur de diagrammes de Pareto",
+        description:
+          "Collez les totaux par catégorie pour tracer les barres décroissantes et la courbe des pourcentages cumulés. Repérez le seuil de 80 % et exportez en PNG ou SVG.",
+      },
+      he: {
+        name: "יצירת תרשים פארטו",
+        description:
+          "הדביקו סכומים לפי קטגוריה כדי להציג עמודות בסדר יורד וקו של אחוז מצטבר. בדקו אילו קטגוריות מגיעות יחד ל־80% והורידו את התרשים כקובץ PNG או SVG.",
+      },
+      hi: {
+        name: "परेटो चार्ट मेकर",
+        description:
+          "हर श्रेणी का कुल मान पेस्ट करें और घटते क्रम में स्तंभों के साथ संचयी प्रतिशत की रेखा देखें। जानें कि किन श्रेणियों से 80% पूरा होता है और PNG या SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Diagram Pareto",
+        description:
+          "Tempel total tiap kategori untuk membuat diagram batang menurun dan garis persentase kumulatif. Lihat kategori yang mencakup 80% lalu unduh PNG atau SVG.",
+      },
+      it: {
+        name: "Generatore di diagrammi di Pareto",
+        description:
+          "Incolla i totali per categoria per tracciare barre decrescenti e la curva delle percentuali cumulate. Scopri quali categorie raggiungono l’80% e scarica il grafico in PNG o SVG.",
+      },
+      ja: {
+        name: "パレート図作成ツール",
+        description:
+          "項目別の合計を貼り付けると、値の大きい順に並ぶ棒グラフと累積比率の折れ線を作成します。どの項目までで全体の80%に達するかを確認し、PNGやSVGで保存できます。",
+      },
+      ko: {
+        name: "파레토 차트 만들기",
+        description:
+          "항목별 합계를 붙여넣어 내림차순 막대와 누적 백분율 선을 그리세요. 어떤 항목까지 더하면 전체의 80%에 도달하는지 확인하고 PNG 또는 SVG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Carta Pareto",
+        description:
+          "Tampal jumlah mengikut kategori untuk memaparkan bar menurun dan garis peratusan terkumpul. Kenal pasti kategori yang mencapai 80% dan muat turun PNG atau SVG.",
+      },
+      nl: {
+        name: "Paretodiagram maken",
+        description:
+          "Plak de totalen per categorie en bekijk de aflopende kolommen en de lijn met cumulatieve percentages. Zie welke categorieën samen 80% halen en download een PNG of SVG.",
+      },
+      no: {
+        name: "Lag paretodiagram",
+        description:
+          "Lim inn summene per kategori for å vise synkende søyler og en kurve for kumulativ prosent. Se hvilke kategorier som til sammen når 80 %, og last ned som PNG eller SVG.",
+      },
+      pl: {
+        name: "Generator wykresów Pareto",
+        description:
+          "Wklej sumy dla kategorii, aby uzyskać malejące słupki i linię skumulowanego udziału procentowego. Sprawdź, które kategorie dają łącznie 80%, i pobierz PNG lub SVG.",
+      },
+      pt: {
+        name: "Gerador de gráfico de Pareto",
+        description:
+          "Cole os totais por categoria para gerar barras em ordem decrescente e a linha de porcentagem acumulada. Veja quais categorias atingem 80% e baixe o gráfico em PNG ou SVG.",
+      },
+      ru: {
+        name: "Построение диаграммы Парето",
+        description:
+          "Вставьте суммы по категориям, чтобы построить столбцы по убыванию и кривую накопленного процента. Узнайте, какие категории дают 80%, и скачайте PNG или SVG.",
+      },
+      sv: {
+        name: "Skapa paretodiagram",
+        description:
+          "Klistra in summor per kategori och se fallande staplar och en kurva för kumulativ procent. Se vilka kategorier som tillsammans når 80 % och ladda ner som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนภูมิพาเรโต",
+        description:
+          "วางยอดรวมแต่ละหมวดหมู่เพื่อสร้างแผนภูมิแท่งเรียงจากมากไปน้อยพร้อมเส้นร้อยละสะสม ดูว่าหมวดใดรวมกันได้ถึง 80% แล้วดาวน์โหลด PNG หรือ SVG",
+      },
+      tr: {
+        name: "Pareto Grafiği Oluşturucu",
+        description:
+          "Kategori toplamlarını yapıştırıp azalan sütunları ve birikimli yüzde çizgisini görün. Hangi kategorilerin toplamda %80’e ulaştığını bulun ve grafiği PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ vẽ biểu đồ Pareto",
+        description:
+          "Dán tổng theo nhóm để vẽ các cột giảm dần và đường phần trăm tích lũy. Xem những nhóm nào cộng lại đạt 80% rồi tải biểu đồ PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "在线帕累托图生成器",
+        description:
+          "粘贴各类别的合计值，自动绘制按数值降序排列的柱形图和累计百分比折线。找出累计占比达到 80% 的主要类别，下载 PNG 或 SVG 格式的排列图。",
+      },
+      "zh-TW": {
+        name: "線上柏拉圖產生器",
+        description:
+          "貼上各類別的合計值，自動繪製由大到小排列的直條圖與累積百分比折線。找出累積占比達 80% 的主要類別，下載 PNG 或 SVG 格式的柏拉圖。",
       },
     },
   },
@@ -123295,6 +125275,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "移除 PDF 擁有者密碼",
         description:
           "在本機移除 PDF 擁有者密碼限制，解除編輯、列印和複製權限。",
+      },
+    },
+  },
+  {
+    slug: "remove-powerpoint-notes",
+    category: "document",
+    icon: "eraser",
+    tags: [
+      "powerpoint",
+      "pptx",
+      "remove speaker notes",
+      "delete all notes",
+      "presentation",
+      "presenter notes",
+    ],
+    locales: {
+      ar: {
+        name: "إزالة ملاحظات المحاضر من PowerPoint",
+        description:
+          "احذف ملاحظات المحاضر من كل الشرائح، بما فيها المخفية. نزّل نسخة PPTX قابلة للتعديل دون رفع العرض.",
+      },
+      de: {
+        name: "Sprechernotizen aus PowerPoint entfernen",
+        description:
+          "Entferne Sprechernotizen von allen Folien, auch ausgeblendeten. Lade eine bearbeitbare PPTX-Kopie herunter, ohne die Präsentation hochzuladen.",
+      },
+      en: {
+        name: "Remove PowerPoint Notes",
+        description:
+          "Delete speaker notes from all slides, including hidden slides. Download an editable PPTX copy without uploading your presentation.",
+      },
+      es: {
+        name: "Eliminar notas del orador de PowerPoint",
+        description:
+          "Elimina las notas del orador de todas las diapositivas, incluidas las ocultas. Descarga una copia PPTX editable sin subir la presentación.",
+      },
+      fr: {
+        name: "Supprimer les notes du présentateur PowerPoint",
+        description:
+          "Supprimez les notes du présentateur de toutes les diapositives, même masquées. Téléchargez une copie PPTX modifiable sans envoyer votre présentation.",
+      },
+      he: {
+        name: "הסרת הערות דובר מ־PowerPoint",
+        description:
+          "הסירו הערות דובר מכל השקופיות, כולל נסתרות. הורידו עותק PPTX לעריכה ללא העלאת המצגת.",
+      },
+      hi: {
+        name: "PowerPoint से वक्ता नोट्स हटाएँ",
+        description:
+          "छिपी स्लाइड सहित सभी स्लाइड से वक्ता नोट्स हटाएँ। प्रस्तुति अपलोड किए बिना संपादन योग्य PPTX कॉपी डाउनलोड करें।",
+      },
+      id: {
+        name: "Hapus Catatan Pembicara dari PowerPoint",
+        description:
+          "Hapus catatan pembicara dari semua slide, termasuk slide tersembunyi. Unduh salinan PPTX yang dapat diedit tanpa mengunggah presentasi.",
+      },
+      it: {
+        name: "Rimuovi le note del relatore da PowerPoint",
+        description:
+          "Elimina le note del relatore da tutte le diapositive, incluse quelle nascoste. Scarica una copia PPTX modificabile senza caricare la presentazione.",
+      },
+      ja: {
+        name: "PowerPoint の発表者のノートを削除",
+        description:
+          "非表示スライドを含むすべてのスライドから発表者のノートを削除します。プレゼンテーションをアップロードせずに編集可能な PPTX のコピーをダウンロードできます。",
+      },
+      ko: {
+        name: "PowerPoint 발표자 노트 제거",
+        description:
+          "숨겨진 슬라이드를 포함한 모든 슬라이드에서 발표자 노트를 삭제합니다. 프레젠테이션을 업로드하지 않고 편집 가능한 PPTX 사본을 다운로드하세요.",
+      },
+      ms: {
+        name: "Buang Nota Penyampai daripada PowerPoint",
+        description:
+          "Buang nota penyampai daripada semua slaid, termasuk slaid tersembunyi. Muat turun salinan PPTX boleh diedit tanpa memuat naik pembentangan.",
+      },
+      nl: {
+        name: "Sprekersnotities uit PowerPoint verwijderen",
+        description:
+          "Verwijder sprekersnotities van alle dia’s, ook verborgen dia’s. Download een bewerkbare PPTX-kopie zonder je presentatie te uploaden.",
+      },
+      no: {
+        name: "Fjern foredragsnotater fra PowerPoint",
+        description:
+          "Fjern foredragsnotater fra alle lysbilder, også skjulte. Last ned en redigerbar PPTX-kopi uten å laste opp presentasjonen.",
+      },
+      pl: {
+        name: "Usuń notatki prelegenta z PowerPointa",
+        description:
+          "Usuń notatki prelegenta ze wszystkich slajdów, także ukrytych. Pobierz edytowalną kopię PPTX bez przesyłania prezentacji na serwer.",
+      },
+      pt: {
+        name: "Remover anotações do orador do PowerPoint",
+        description:
+          "Remova as anotações do orador de todos os slides, inclusive os ocultos. Baixe uma cópia PPTX editável sem enviar sua apresentação.",
+      },
+      ru: {
+        name: "Удалить заметки докладчика из PowerPoint",
+        description:
+          "Удалите заметки докладчика со всех слайдов, включая скрытые. Скачайте редактируемую копию PPTX без загрузки презентации на сервер.",
+      },
+      sv: {
+        name: "Ta bort stödanteckningar från PowerPoint",
+        description:
+          "Ta bort stödanteckningar från alla bilder, även dolda bilder. Ladda ner en redigerbar PPTX-kopia utan att ladda upp presentationen.",
+      },
+      th: {
+        name: "ลบบันทึกย่อผู้บรรยายจาก PowerPoint",
+        description:
+          "ลบบันทึกย่อผู้บรรยายจากทุกสไลด์ รวมสไลด์ที่ซ่อน ดาวน์โหลดสำเนา PPTX ที่แก้ไขได้โดยไม่ต้องอัปโหลดงานนำเสนอ",
+      },
+      tr: {
+        name: "PowerPoint Konuşmacı Notlarını Kaldır",
+        description:
+          "Gizli slaytlar dahil tüm slaytlardaki konuşmacı notlarını silin. Sunumunuzu yüklemeden düzenlenebilir bir PPTX kopyası indirin.",
+      },
+      vi: {
+        name: "Xóa ghi chú người thuyết trình khỏi PowerPoint",
+        description:
+          "Xóa ghi chú người thuyết trình khỏi mọi trang chiếu, kể cả trang ẩn. Tải bản PPTX có thể chỉnh sửa mà không tải bài trình chiếu lên.",
+      },
+      "zh-CN": {
+        name: "删除 PowerPoint 演讲者备注",
+        description:
+          "删除所有幻灯片（包括隐藏幻灯片）的演讲者备注。无需上传演示文稿即可下载可编辑的 PPTX 副本。",
+      },
+      "zh-TW": {
+        name: "移除 PowerPoint 演講者備忘稿",
+        description:
+          "刪除所有投影片（包括隱藏投影片）的演講者備忘稿。無須上傳簡報即可下載可編輯的 PPTX 副本。",
       },
     },
   },
@@ -147085,6 +149195,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "插舌盒刀模展開圖產生器",
         description:
           "輸入插舌紙盒的寬、深及高，預覽刀線與折線，並下載 1:1 PDF 範本製作紙樣。",
+      },
+    },
+  },
+  {
+    slug: "tv-size-distance-calculator",
+    category: "device",
+    secondaryCategories: ["math"],
+    icon: "monitor",
+    tags: [
+      "TV size calculator",
+      "TV viewing distance",
+      "how far to sit from TV",
+      "horizontal field of view",
+      "TV dimensions",
+      "home theater",
+      "16:9",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة حجم التلفزيون ومسافة المشاهدة",
+        description:
+          "اختر حجم التلفزيون المناسب لمسافة جلوسك أو احسب مسافة المشاهدة لشاشة بنسبة 16:9. قارن أبعاد الشاشة وزاوية المشاهدة الأفقية.",
+      },
+      de: {
+        name: "TV-Größe und Sitzabstand berechnen",
+        description:
+          "Welche TV-Größe passt zu deinem Sitzabstand? Berechne den Abstand zum 16:9-Fernseher und vergleiche Bildschirmmaße und horizontalen Blickwinkel.",
+      },
+      en: {
+        name: "TV Size & Viewing Distance Calculator",
+        description:
+          "Choose a TV size for your viewing distance or see how far to sit from a 16:9 TV. Compare screen dimensions and horizontal viewing angles.",
+      },
+      es: {
+        name: "Calculadora de tamaño de TV y distancia de visionado",
+        description:
+          "Elige el tamaño del televisor según la distancia al sofá. Calcula a qué distancia sentarte y compara las dimensiones de la pantalla 16:9 y el ángulo de visión.",
+      },
+      fr: {
+        name: "Calculateur de taille de TV et de distance de visionnage",
+        description:
+          "Quelle taille de TV choisir selon le recul du canapé ? Calculez la distance de visionnage, les dimensions de l’écran 16:9 et l’angle de vision horizontal.",
+      },
+      he: {
+        name: "מחשבון גודל טלוויזיה ומרחק צפייה",
+        description:
+          "בחרו גודל טלוויזיה לפי מרחק הישיבה או בדקו מאיזה מרחק לצפות במסך 16:9. השוו את ממדי המסך ואת זווית הצפייה האופקית.",
+      },
+      hi: {
+        name: "टीवी आकार और देखने की दूरी कैलकुलेटर",
+        description:
+          "सोफ़े की दूरी के हिसाब से टीवी का आकार चुनें या जानें कि 16:9 टीवी से कितनी दूर बैठें। स्क्रीन की चौड़ाई, ऊँचाई और क्षैतिज व्यूइंग एंगल की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Ukuran TV dan Jarak Pandang",
+        description:
+          "Temukan ukuran TV sesuai jarak sofa atau jarak duduk untuk TV 16:9. Bandingkan lebar layar dan sudut pandang horizontal.",
+      },
+      it: {
+        name: "Calcolatore delle dimensioni TV e della distanza di visione",
+        description:
+          "Scegli la dimensione del televisore in base alla distanza dal divano. Calcola la distanza di visione, le misure dello schermo 16:9 e l’angolo di visione orizzontale.",
+      },
+      ja: {
+        name: "テレビサイズ・視聴距離計算機",
+        description:
+          "ソファまでの距離に合うテレビサイズや、16:9 テレビの視聴距離を調べます。画面の幅と水平視野角を比較できます。",
+      },
+      ko: {
+        name: "TV 크기 및 시청 거리 계산기",
+        description:
+          "소파까지의 거리에 맞는 TV 크기나 16:9 TV의 시청 거리를 알아보세요. 화면 너비와 수평 시야각을 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Saiz TV dan Jarak Tontonan",
+        description:
+          "Cari saiz TV berdasarkan jarak sofa atau jarak duduk untuk TV 16:9. Bandingkan lebar skrin dan sudut pandangan mendatar.",
+      },
+      nl: {
+        name: "Calculator voor tv-formaat en kijkafstand",
+        description:
+          "Welk tv-formaat past bij je kijkafstand? Bereken hoe ver je van een 16:9-tv kunt zitten en vergelijk de schermafmetingen en de horizontale kijkhoek.",
+      },
+      no: {
+        name: "Kalkulator for TV-størrelse og seeravstand",
+        description:
+          "Finn en TV-størrelse som passer avstanden til sofaen, eller se hvor langt fra en 16:9-TV du kan sitte. Sammenlign skjermmål og horisontale synsvinkler.",
+      },
+      pl: {
+        name: "Kalkulator rozmiaru telewizora i odległości oglądania",
+        description:
+          "Dobierz rozmiar telewizora do odległości od kanapy lub sprawdź, jak daleko usiąść od ekranu 16:9. Porównaj wymiary ekranu i poziomy kąt widzenia.",
+      },
+      pt: {
+        name: "Calculadora de tamanho de TV e distância de visualização",
+        description:
+          "Escolha o tamanho da TV pela distância do sofá ou veja a que distância se sentar de uma TV 16:9. Compare as dimensões da tela e o ângulo de visão horizontal.",
+      },
+      ru: {
+        name: "Калькулятор диагонали телевизора и расстояния просмотра",
+        description:
+          "Подберите диагональ телевизора по расстоянию до дивана или узнайте, как далеко сидеть от экрана 16:9. Сравните размеры экрана и горизонтальный угол обзора.",
+      },
+      sv: {
+        name: "Kalkylator för tv-storlek och tittavstånd",
+        description:
+          "Vilken tv-storlek passar avståndet till soffan? Beräkna tittavståndet för en 16:9-tv och jämför skärmmått och horisontella synvinklar.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดทีวีและระยะห่างในการรับชม",
+        description:
+          "ค้นหาขนาดทีวีที่เหมาะกับระยะจากโซฟา หรือระยะนั่งชมทีวี 16:9 เปรียบเทียบความกว้างหน้าจอและมุมมองแนวนอน",
+      },
+      tr: {
+        name: "TV Boyutu ve İzleme Mesafesi Hesaplayıcı",
+        description:
+          "Oturma mesafenize uygun TV boyutunu seçin veya 16:9 bir TV için izleme mesafesini hesaplayın. Ekran ölçülerini ve yatay izleme açısını karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính kích thước TV và khoảng cách xem",
+        description:
+          "Tìm kích thước TV phù hợp với khoảng cách từ ghế sofa hoặc xem nên ngồi cách TV 16:9 bao xa. So sánh chiều rộng màn hình và góc nhìn ngang.",
+      },
+      "zh-CN": {
+        name: "电视尺寸与观看距离计算器",
+        description:
+          "沙发离电视 2.5 米，选多少英寸？输入观看距离估算适合的 16:9 电视尺寸，或按电视尺寸计算座位距离和屏幕宽高。两项都填可查看水平视角。",
+      },
+      "zh-TW": {
+        name: "電視尺寸與觀看距離計算機",
+        description:
+          "沙發離電視 2.5 公尺，該選幾吋？依觀看距離估算適合的 16:9 電視尺寸，或輸入電視尺寸計算座位距離與螢幕寬高。兩項都填可查看水平視角。",
       },
     },
   },

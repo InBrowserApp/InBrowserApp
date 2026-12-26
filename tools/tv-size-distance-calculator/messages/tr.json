@@ -1,0 +1,22 @@
+{
+  "setup": "TV ve oturma düzeni",
+  "distance": "İzleme mesafesi",
+  "unit": "Mesafe birimi",
+  "diagonal": "TV köşegen uzunluğu",
+  "sizes": "Yaygın TV boyutları",
+  "hint": "Gözlerinizden ekrana kadar ölçün. Değerlerden birini veya ikisini girin.",
+  "results": "İzleme rehberi",
+  "size": "Bu mesafeye uygun TV boyutu",
+  "seating": "Bu TV için oturma mesafesi",
+  "panel": "Ekran genişliği × yüksekliği",
+  "angle": "Yatay izleme açısı",
+  "reference": "Düz 16:9 ekran için. Aralık, günlük izleme için 30° ile daha sürükleyici bir görüntü için 40° arasındadır.",
+  "empty": "İzleme mesafesi veya TV boyutu girin.",
+  "positive": "Sıfırdan büyük bir sayı girin.",
+  "clear": "Temizle",
+  "example": "Örnek yükle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "inches": "İnç"
+}

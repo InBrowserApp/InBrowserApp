@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Choose presentation",
+  "changeFile": "Change presentation",
+  "dropHint": "or drop a .pptx file here",
+  "privacy": "Your presentation stays on this device.",
+  "hint": "Removes all notes pages, including blank ones. Your original file stays unchanged.",
+  "busy": "Removing speaker notes…",
+  "cancel": "Cancel",
+  "limit": "Choose a PPTX up to 256 MiB with fewer slides or embedded files.",
+  "failed": "Could not process this file. Choose a valid, unsigned .pptx without password protection or macros.",
+  "empty": "This presentation has no notes pages to remove.",
+  "removed": "Notes pages removed",
+  "before": "Original size",
+  "after": "New size",
+  "warning": "Check comments, hidden slides, metadata and embedded files before sharing. Even media used only in notes can remain in the file.",
+  "download": "Download PPTX without notes"
+}

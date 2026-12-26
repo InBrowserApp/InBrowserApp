@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Uji Chi-Kuadrat",
+  "description": "Tempel tabel kontingensi untuk menjalankan uji independensi chi-kuadrat Pearson. Dapatkan nilai p, derajat kebebasan, frekuensi harapan, dan V Cramér."
+}

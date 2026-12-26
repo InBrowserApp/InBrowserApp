@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aspect-ratio-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณปริมาณแอสฟัลต์คอนกรีต",
+    slug: "asphalt-calculator",
+  },
+  {
     category: "video",
     name: "ดูตัวอย่างคำบรรยาย ASS และ SSA",
     slug: "ass-subtitle-preview",
@@ -658,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณพื้นที่ผิวกาย (BSA)",
+    slug: "body-surface-area-calculator",
+  },
+  {
     category: "finance",
     name: "เครื่องคำนวณผลตอบแทนตราสารหนี้",
     slug: "bond-yield-calculator",
@@ -763,6 +773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณครึ่งชีวิตของคาเฟอีน",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "เครื่องคำนวณ CAGR",
     slug: "cagr-calculator",
@@ -793,6 +808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "แปลง CAMT.053 เป็น CSV",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "science",
     name: "เครื่องคำนวณรหัสตัวเก็บประจุ",
     slug: "capacitor-code-calculator",
@@ -816,6 +836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "เครื่องนับเงินสด",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "เครื่องคำนวณ Cash Runway และ Burn Rate",
+    slug: "cash-runway-calculator",
   },
   {
     category: "ebook",
@@ -901,6 +926,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "เครื่องมือแก้ไขกระดานหมากรุกสากล (FEN และ PGN)",
     slug: "chess-board-editor",
+  },
+  {
+    category: "math",
+    name: "เครื่องคำนวณการทดสอบไคกำลังสอง",
+    slug: "chi-square-test-calculator",
   },
   {
     category: "text",
@@ -1204,6 +1234,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "เครื่องมือสร้างลวดลายพื้นหลัง CSS",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "เครื่องสร้าง CSS มุมโค้ง",
     slug: "css-border-radius-generator",
   },
@@ -1388,9 +1423,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณอัตราการสูญเสียลูกค้า",
+    slug: "customer-churn-rate-calculator",
+  },
+  {
     category: "3d-cad",
     name: "เครื่องมือจัดผังตัดแผ่นไม้",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "เครื่องคำนวณโซนกำลังปั่นจักรยาน",
+    slug: "cycling-power-zone-calculator",
   },
   {
     category: "web",
@@ -1834,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "เครื่องมือดึงความคิดเห็น Excel",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "ตัวแปลงเลขลำดับวันที่ Excel",
     slug: "excel-date-converter",
   },
@@ -1983,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "find-and-replace-text",
   },
   {
+    category: "text",
+    name: "ค้นหาเลขที่ขาดหายไปในรายการ",
+    slug: "find-missing-numbers",
+  },
+  {
     category: "3d-cad",
     name: "เครื่องมือสร้างแบบกล่องเดือยนิ้ว",
     slug: "finger-joint-box-generator",
@@ -2081,6 +2136,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "เครื่องคำนวณเศษส่วน",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "เครื่องคำนวณอัตราค่าจ้างฟรีแลนซ์",
+    slug: "freelance-rate-calculator",
   },
   {
     category: "finance",
@@ -3034,6 +3094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "แปลง JSON เป็น Rust Struct",
+    slug: "json-to-rust",
+  },
+  {
+    category: "json",
     name: "แปลง JSON เป็น SQL INSERT",
     slug: "json-to-sql-insert-converter",
   },
@@ -3853,6 +3918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-line-generator",
   },
   {
+    category: "text",
+    name: "เครื่องมือสร้างรายการตัวเลข",
+    slug: "number-list-generator",
+  },
+  {
     category: "spreadsheet",
     name: "โปรแกรมแปลง Numbers เป็น XLSX",
     slug: "numbers-to-xlsx-converter",
@@ -4056,6 +4126,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "เครื่องคำนวณการจัดเรียงกล่องบนพาเลท",
     slug: "pallet-calculator",
+  },
+  {
+    category: "diagram",
+    name: "เครื่องมือสร้างแผนภูมิพาเรโต",
+    slug: "pareto-chart-maker",
   },
   {
     category: "developer",
@@ -4746,6 +4821,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "ลบข้อจำกัดรหัสผ่านเจ้าของ PDF",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "document",
+    name: "ลบบันทึกย่อผู้บรรยายจาก PowerPoint",
+    slug: "remove-powerpoint-notes",
   },
   {
     category: "finance",
@@ -5661,6 +5741,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "สร้างแบบไดคัทกล่องกระดาษฝาเสียบ",
     slug: "tuck-end-box-dieline-generator",
+  },
+  {
+    category: "device",
+    name: "เครื่องคำนวณขนาดทีวีและระยะห่างในการรับชม",
+    slug: "tv-size-distance-calculator",
   },
   {
     category: "math",

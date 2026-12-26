@@ -1,0 +1,22 @@
+{
+  "title": "Titre du graphique (facultatif)",
+  "data": "Catégories et valeurs",
+  "hint": "Saisissez une catégorie par ligne. Séparez le nom et la valeur par deux-points ou collez deux colonnes d’un tableur sans les en-têtes.",
+  "sampleTitle": "Motifs de retour",
+  "sample": "Article endommagé : 35\nMauvaise taille : 45\nAutres : 10\nRetard de livraison : 10",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "chart": "Diagramme de Pareto",
+  "total": "Total",
+  "category": "Catégorie",
+  "value": "Valeur",
+  "cumulative": "% cumulé",
+  "threshold": "Catégories nécessaires pour atteindre 80 %",
+  "png": "Télécharger le PNG",
+  "svg": "Télécharger le SVG",
+  "empty": "Saisissez une catégorie et une valeur pour tracer le diagramme.",
+  "invalid": "Vérifiez la ligne {line}. Indiquez un nom et une valeur positive ou nulle avec au plus 12 chiffres avant la virgule et 4 après, sans séparateur de milliers.",
+  "limit": "Maximum de 12 lignes, 30 caractères par catégorie, 45 pour le titre et 5 000 pour les données.",
+  "zero": "Saisissez au moins une valeur strictement positive.",
+  "failed": "Impossible de télécharger le diagramme. Réessayez."
+}

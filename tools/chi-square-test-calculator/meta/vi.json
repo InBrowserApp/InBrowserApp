@@ -1,0 +1,4 @@
+{
+  "name": "Máy tính kiểm định Chi bình phương",
+  "description": "Dán bảng chéo để thực hiện kiểm định Chi bình phương Pearson về tính độc lập. Nhận giá trị p, bậc tự do, tần số kỳ vọng và V của Cramér."
+}

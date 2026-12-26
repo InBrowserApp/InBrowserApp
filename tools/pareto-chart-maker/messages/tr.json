@@ -1,0 +1,22 @@
+{
+  "title": "Grafik başlığı (isteğe bağlı)",
+  "data": "Kategoriler ve değerler",
+  "hint": "Her satıra bir kategori girin. Adı ve değeri iki nokta üst üste ile ayırın veya elektronik tablodan başlıkları hariç tutarak iki sütun yapıştırın.",
+  "sampleTitle": "İade nedenleri",
+  "sample": "Hasarlı ürün: 35\nYanlış beden: 45\nDiğer: 10\nGeç teslimat: 10",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "chart": "Pareto grafiği",
+  "total": "Toplam",
+  "category": "Kategori",
+  "value": "Değer",
+  "cumulative": "Birikimli yüzde",
+  "threshold": "%80’e ulaşmak için gereken kategori sayısı",
+  "png": "PNG indir",
+  "svg": "SVG indir",
+  "empty": "Grafik oluşturmak için bir kategori ve değer girin.",
+  "invalid": "{line}. satırı kontrol edin. Bir ad ve sıfır veya daha büyük bir değer girin. Virgülden önce en fazla 12, sonra 4 basamak kullanın. Binlik ayırıcı kullanmayın.",
+  "limit": "En fazla 12 satır girebilirsiniz. Karakter sınırı her kategori için 30, başlık için 45 ve verilerin tamamı için 5.000’dir.",
+  "zero": "En az bir değer sıfırdan büyük olmalıdır.",
+  "failed": "Grafik indirilemedi. Tekrar deneyin."
+}

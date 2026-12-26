@@ -1,0 +1,22 @@
+{
+  "direct": "Khách hàng đã mất",
+  "balance": "Số khách hàng cuối kỳ",
+  "start": "Khách hàng đầu kỳ",
+  "lost": "Khách hàng đã mất",
+  "end": "Khách hàng cuối kỳ",
+  "added": "Trong đó có bao nhiêu khách hàng mới?",
+  "directHint": "Chỉ tính khách hàng hoạt động đầu kỳ nhưng không còn vào cuối kỳ.",
+  "balanceHint": "Tính cả khách quay lại mà không có ở đầu kỳ. Không tính người đã rời đi lần nữa trước cuối kỳ.",
+  "invalid": "Nhập số nguyên từ {min} đến {max}.",
+  "tooMany": "Số khách hàng đã mất không được vượt quá số đầu kỳ.",
+  "tooNew": "Số khách hàng mới không được vượt quá số cuối kỳ.",
+  "tooFew": "Kiểm tra số khách hàng mới. Số khách hàng ban đầu còn lại vượt quá số đầu kỳ.",
+  "churn": "Tỷ lệ rời bỏ",
+  "retention": "Tỷ lệ giữ chân",
+  "kept": "Khách hàng được giữ chân",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

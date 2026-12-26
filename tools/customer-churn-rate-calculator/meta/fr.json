@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de taux d’attrition client",
+  "description": "Calculez les taux d’attrition et de fidélisation à partir des clients perdus ou des effectifs finaux. Voyez combien de clients initiaux restent, même si le nombre total a augmenté."
+}

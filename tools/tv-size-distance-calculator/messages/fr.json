@@ -1,0 +1,22 @@
+{
+  "setup": "TV et emplacement",
+  "distance": "Distance de visionnage",
+  "unit": "Unité de distance",
+  "diagonal": "Diagonale de la TV",
+  "sizes": "Tailles de TV courantes",
+  "hint": "Mesurez la distance entre vos yeux et l’écran. Saisissez une valeur ou les deux.",
+  "results": "Guide de visionnage",
+  "size": "Taille de TV pour cette distance",
+  "seating": "Distance pour cette TV",
+  "panel": "Largeur × hauteur de l’écran",
+  "angle": "Angle de vision horizontal",
+  "reference": "Pour un écran plat 16:9. La plage va de 30° pour un usage quotidien à 40° pour une image plus immersive.",
+  "empty": "Saisissez une distance de visionnage ou une taille de TV.",
+  "positive": "Saisissez un nombre supérieur à zéro.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "inches": "Pouces"
+}

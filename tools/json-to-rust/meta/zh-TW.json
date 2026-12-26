@@ -1,0 +1,4 @@
+{
+  "name": "JSON 轉 Rust 結構體",
+  "description": "從 JSON 物件或陣列產生使用 Serde 的 Rust 結構體，推斷選填欄位和巢狀型別，保留 JSON 鍵並下載 .rs 檔案。"
+}

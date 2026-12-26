@@ -1,0 +1,22 @@
+{
+  "setup": "TV e seduta",
+  "distance": "Distanza di visione",
+  "unit": "Unità di distanza",
+  "diagonal": "Diagonale TV",
+  "sizes": "Dimensioni TV comuni",
+  "hint": "Misura la distanza dagli occhi allo schermo. Inserisci uno o entrambi i valori.",
+  "results": "Guida alla visione",
+  "size": "Dimensione TV a questa distanza",
+  "seating": "Distanza per questa TV",
+  "panel": "Larghezza × altezza dello schermo",
+  "angle": "Angolo di visione orizzontale",
+  "reference": "Per uno schermo piatto 16:9. L’intervallo va da 30° per la visione quotidiana a 40° per un’immagine più coinvolgente.",
+  "empty": "Inserisci una distanza di visione o una dimensione TV.",
+  "positive": "Inserisci un numero maggiore di zero.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "inches": "Pollici"
+}

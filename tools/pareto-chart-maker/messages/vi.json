@@ -1,0 +1,22 @@
+{
+  "title": "Tiêu đề biểu đồ (không bắt buộc)",
+  "data": "Danh mục và giá trị",
+  "hint": "Nhập mỗi danh mục trên một dòng. Ngăn cách tên và giá trị bằng dấu hai chấm hoặc dán hai cột từ bảng tính, bỏ qua hàng tiêu đề.",
+  "sampleTitle": "Lý do trả hàng",
+  "sample": "Hàng hư hỏng: 35\nSai kích cỡ: 45\nKhác: 10\nGiao hàng trễ: 10",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "chart": "Biểu đồ Pareto",
+  "total": "Tổng",
+  "category": "Danh mục",
+  "value": "Giá trị",
+  "cumulative": "% tích lũy",
+  "threshold": "Số danh mục cần để đạt 80%",
+  "png": "Tải PNG",
+  "svg": "Tải SVG",
+  "empty": "Nhập danh mục và giá trị để vẽ biểu đồ.",
+  "invalid": "Kiểm tra dòng {line}. Nhập tên và giá trị không âm với tối đa 12 chữ số trước dấu phẩy và 4 chữ số sau dấu phẩy. Không dùng dấu phân cách hàng nghìn.",
+  "limit": "Tối đa 12 dòng, 30 ký tự cho mỗi danh mục, 45 cho tiêu đề và 5.000 cho toàn bộ dữ liệu.",
+  "zero": "Nhập ít nhất một giá trị lớn hơn 0.",
+  "failed": "Không tải được biểu đồ. Vui lòng thử lại."
+}

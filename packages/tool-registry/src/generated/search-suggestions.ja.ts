@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aspect-ratio-calculator",
   },
   {
+    category: "math",
+    name: "アスファルト合材の必要量計算ツール",
+    slug: "asphalt-calculator",
+  },
+  {
     category: "video",
     name: "ASS・SSA 字幕プレビュー",
     slug: "ass-subtitle-preview",
@@ -658,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "math",
+    name: "体表面積計算機（BSA）",
+    slug: "body-surface-area-calculator",
+  },
+  {
     category: "finance",
     name: "債券利回り計算ツール",
     slug: "bond-yield-calculator",
@@ -763,6 +773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "カフェイン半減期計算ツール",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "CAGR計算機",
     slug: "cagr-calculator",
@@ -793,6 +808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "CAMT.053をCSVに変換",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "science",
     name: "コンデンサコード計算機",
     slug: "capacitor-code-calculator",
@@ -816,6 +836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "現金計算機",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "ランウェイ・バーンレート計算機",
+    slug: "cash-runway-calculator",
   },
   {
     category: "ebook",
@@ -901,6 +926,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "チェス盤面エディター（FEN / PGN）",
     slug: "chess-board-editor",
+  },
+  {
+    category: "math",
+    name: "カイ二乗検定計算機",
+    slug: "chi-square-test-calculator",
   },
   {
     category: "text",
@@ -1204,6 +1234,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS 背景パターン生成ツール",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "CSS角丸ジェネレーター",
     slug: "css-border-radius-generator",
   },
@@ -1388,9 +1423,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "顧客解約率計算ツール",
+    slug: "customer-churn-rate-calculator",
+  },
+  {
     category: "3d-cad",
     name: "板取り最適化ツール",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "サイクリングパワーゾーン計算機",
+    slug: "cycling-power-zone-calculator",
   },
   {
     category: "web",
@@ -1834,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excelコメント抽出",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel 日付シリアル値変換",
     slug: "excel-date-converter",
   },
@@ -1983,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "find-and-replace-text",
   },
   {
+    category: "text",
+    name: "連番の欠番チェック",
+    slug: "find-missing-numbers",
+  },
+  {
     category: "3d-cad",
     name: "指組みボックス生成ツール",
     slug: "finger-joint-box-generator",
@@ -2081,6 +2136,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "分数計算機",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "フリーランスの時間単価計算ツール",
+    slug: "freelance-rate-calculator",
   },
   {
     category: "finance",
@@ -3034,6 +3094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSONからRust構造体への変換",
+    slug: "json-to-rust",
+  },
+  {
+    category: "json",
     name: "JSONからSQL INSERTへの変換",
     slug: "json-to-sql-insert-converter",
   },
@@ -3853,6 +3918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-line-generator",
   },
   {
+    category: "text",
+    name: "数値リスト生成ツール",
+    slug: "number-list-generator",
+  },
+  {
     category: "spreadsheet",
     name: "NumbersからXLSXへの変換ツール",
     slug: "numbers-to-xlsx-converter",
@@ -4056,6 +4126,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "パレット積載計算機",
     slug: "pallet-calculator",
+  },
+  {
+    category: "diagram",
+    name: "パレート図作成ツール",
+    slug: "pareto-chart-maker",
   },
   {
     category: "developer",
@@ -4746,6 +4821,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "PDF 所有者パスワード制限解除ツール",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "document",
+    name: "PowerPoint の発表者のノートを削除",
+    slug: "remove-powerpoint-notes",
   },
   {
     category: "finance",
@@ -5661,6 +5741,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "キャラメル箱の展開図ジェネレーター",
     slug: "tuck-end-box-dieline-generator",
+  },
+  {
+    category: "device",
+    name: "テレビサイズ・視聴距離計算機",
+    slug: "tv-size-distance-calculator",
   },
   {
     category: "math",

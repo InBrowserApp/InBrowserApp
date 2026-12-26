@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de la prueba de chi-cuadrado",
+  "description": "Pega una tabla de contingencia para realizar la prueba de independencia chi-cuadrado de Pearson. Obtén el valor p, los grados de libertad, las frecuencias esperadas y la V de Cramér."
+}

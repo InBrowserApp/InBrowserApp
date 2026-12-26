@@ -1,0 +1,21 @@
+{
+  "input": "Tinggi dan berat",
+  "height": "Tinggi",
+  "weight": "Berat",
+  "heightUnit": "Unit tinggi",
+  "weightUnit": "Unit berat",
+  "feet": "Kaki",
+  "inches": "Inci",
+  "result": "Anggaran luas permukaan badan",
+  "note": "Untuk orang dewasa. Jangan gunakan anggaran ini untuk memilih atau mengubah dos ubat.",
+  "empty": "Masukkan tinggi dan berat untuk membandingkan kedua-dua formula.",
+  "heightError": "Masukkan tinggi bersamaan 50–300 cm.",
+  "feetError": "Masukkan bilangan kaki bulat dan tinggi bersamaan 50–300 cm.",
+  "inchesError": "Masukkan inci dari 0 hingga kurang daripada 12.",
+  "weightError": "Masukkan berat bersamaan 10–700 kg.",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin"
+}

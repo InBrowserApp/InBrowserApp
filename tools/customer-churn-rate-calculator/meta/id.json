@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Tingkat Churn Pelanggan",
+  "description": "Hitung tingkat churn dan retensi pelanggan dari jumlah pelanggan yang hilang atau jumlah akhir periode. Lihat berapa pelanggan awal yang bertahan meski jumlah total bertambah."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Chi-Square Test Calculator",
+  "description": "Paste a contingency table to run Pearson’s chi-square test of independence. Get the p-value, degrees of freedom, expected counts and Cramér’s V."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Extraire les commentaires Excel",
+  "description": "Exportez commentaires, réponses et notes de cellule Excel en CSV. Recherchez par auteur, texte ou cellule et filtrez par feuille sans envoyer le classeur."
+}

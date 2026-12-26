@@ -1,0 +1,4 @@
+{
+  "name": "Generator listy liczb",
+  "description": "Generuj listę liczb całkowitych rosnąco lub malejąco. Ustaw krok, zachowaj zera początkowe i dodaj prefiks lub sufiks. Skopiuj listę albo pobierz plik TXT."
+}

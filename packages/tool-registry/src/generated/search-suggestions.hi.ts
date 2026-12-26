@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aspect-ratio-calculator",
   },
   {
+    category: "math",
+    name: "डामर की मात्रा का कैलकुलेटर",
+    slug: "asphalt-calculator",
+  },
+  {
     category: "video",
     name: "ASS और SSA उपशीर्षक प्रीव्यू",
     slug: "ass-subtitle-preview",
@@ -658,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "math",
+    name: "शरीर की सतह का क्षेत्रफल कैलकुलेटर (BSA)",
+    slug: "body-surface-area-calculator",
+  },
+  {
     category: "finance",
     name: "बॉन्ड यील्ड कैलकुलेटर",
     slug: "bond-yield-calculator",
@@ -763,6 +773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "math",
+    name: "कैफीन अर्ध-आयु कैलकुलेटर",
+    slug: "caffeine-half-life-calculator",
+  },
+  {
     category: "finance",
     name: "CAGR कैलकुलेटर",
     slug: "cagr-calculator",
@@ -793,6 +808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "spreadsheet",
+    name: "CAMT.053 से CSV कन्वर्टर",
+    slug: "camt-to-csv-converter",
+  },
+  {
     category: "science",
     name: "संधारित्र कोड कैलकुलेटर",
     slug: "capacitor-code-calculator",
@@ -816,6 +836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "नकद गणना कैलकुलेटर",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "कैश रनवे और बर्न रेट कैलकुलेटर",
+    slug: "cash-runway-calculator",
   },
   {
     category: "ebook",
@@ -901,6 +926,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "शतरंज बोर्ड एडिटर (FEN और PGN)",
     slug: "chess-board-editor",
+  },
+  {
+    category: "math",
+    name: "काई-वर्ग परीक्षण कैलकुलेटर",
+    slug: "chi-square-test-calculator",
   },
   {
     category: "text",
@@ -1204,6 +1234,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS बैकग्राउंड पैटर्न जनरेटर",
+    slug: "css-background-pattern-generator",
+  },
+  {
+    category: "web",
     name: "CSS बॉर्डर रेडियस जनरेटर",
     slug: "css-border-radius-generator",
   },
@@ -1388,9 +1423,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "ग्राहक छोड़ने की दर कैलकुलेटर",
+    slug: "customer-churn-rate-calculator",
+  },
+  {
     category: "3d-cad",
     name: "शीट कटिंग प्लानर",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "साइकिलिंग पावर ज़ोन कैलकुलेटर",
+    slug: "cycling-power-zone-calculator",
   },
   {
     category: "web",
@@ -1834,6 +1879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel टिप्पणी एक्सट्रैक्टर",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel तारीख सीरियल नंबर कन्वर्टर",
     slug: "excel-date-converter",
   },
@@ -1983,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "find-and-replace-text",
   },
   {
+    category: "text",
+    name: "सूची में छूटी हुई संख्याएँ खोजें",
+    slug: "find-missing-numbers",
+  },
+  {
     category: "3d-cad",
     name: "फ़िंगर जॉइंट बॉक्स जनरेटर",
     slug: "finger-joint-box-generator",
@@ -2081,6 +2136,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "भिन्न कैलकुलेटर",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "फ्रीलांस दर कैलकुलेटर",
+    slug: "freelance-rate-calculator",
   },
   {
     category: "finance",
@@ -3034,6 +3094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON से Rust Struct कन्वर्टर",
+    slug: "json-to-rust",
+  },
+  {
+    category: "json",
     name: "JSON से SQL INSERT कन्वर्टर",
     slug: "json-to-sql-insert-converter",
   },
@@ -3853,6 +3918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-line-generator",
   },
   {
+    category: "text",
+    name: "संख्या सूची जनरेटर",
+    slug: "number-list-generator",
+  },
+  {
     category: "spreadsheet",
     name: "Numbers से XLSX कन्वर्टर",
     slug: "numbers-to-xlsx-converter",
@@ -4056,6 +4126,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "पैलेट कैलकुलेटर",
     slug: "pallet-calculator",
+  },
+  {
+    category: "diagram",
+    name: "परेटो चार्ट मेकर",
+    slug: "pareto-chart-maker",
   },
   {
     category: "developer",
@@ -4746,6 +4821,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "PDF स्वामी पासवर्ड हटाएं",
     slug: "remove-pdf-owner-password",
+  },
+  {
+    category: "document",
+    name: "PowerPoint से वक्ता नोट्स हटाएँ",
+    slug: "remove-powerpoint-notes",
   },
   {
     category: "finance",
@@ -5661,6 +5741,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "टक-एंड कार्टन डाईलाइन जनरेटर",
     slug: "tuck-end-box-dieline-generator",
+  },
+  {
+    category: "device",
+    name: "टीवी आकार और देखने की दूरी कैलकुलेटर",
+    slug: "tv-size-distance-calculator",
   },
   {
     category: "math",

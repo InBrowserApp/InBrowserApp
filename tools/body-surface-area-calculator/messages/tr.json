@@ -1,0 +1,21 @@
+{
+  "input": "Boy ve kilo",
+  "height": "Boy",
+  "weight": "Kilo",
+  "heightUnit": "Boy birimi",
+  "weightUnit": "Kilo birimi",
+  "feet": "Fit",
+  "inches": "İnç",
+  "result": "Tahmini vücut yüzey alanı",
+  "note": "Yetişkinler içindir. Bu tahminleri ilaç dozu seçmek veya değiştirmek için kullanmayın.",
+  "empty": "İki formülü karşılaştırmak için boy ve kilo girin.",
+  "heightError": "50–300 cm’ye eşdeğer boy girin.",
+  "feetError": "Tam fit ve 50–300 cm’ye eşdeğer boy girin.",
+  "inchesError": "0 dahil 12’den küçük inç girin.",
+  "weightError": "10–700 kg’a eşdeğer kilo girin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}
