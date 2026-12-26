@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di portata volumetrica per stampa 3D",
+  "description": "Calcola la portata in mm³/s da larghezza della linea, altezza dello strato e velocità di stampa. Inserisci il limite dell’hotend per trovare la velocità massima dello strato."
+}

@@ -1,0 +1,20 @@
+{
+  "width": "Linjebredde",
+  "height": "Laghøyde",
+  "speed": "Utskriftshastighet",
+  "limit": "Maksimal volumstrøm",
+  "shape": "Linjens tverrsnitt",
+  "rectangle": "Rektangulært",
+  "rounded": "Avrundede ender",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "flow": "Nødvendig volumstrøm",
+  "maximum": "Hastighet ved maks. volumstrøm",
+  "area": "Tverrsnittsareal",
+  "under": "Under grensen",
+  "equal": "Grensen er nådd",
+  "over": "Over grensen",
+  "hint": "Oppgi utskriftshastighet, maksimal volumstrøm eller begge deler. Bruk en grense som er testet med dysen, materialet og temperaturen du bruker.",
+  "invalid": "Skriv inn et positivt tall opptil {max} med høyst 6 desimaler.",
+  "narrow": "Med avrundede ender må linjen være minst like bred som laget er høyt."
+}

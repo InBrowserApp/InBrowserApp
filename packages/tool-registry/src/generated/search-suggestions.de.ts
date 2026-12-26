@@ -29,6 +29,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Volumenstrom-Rechner für den 3D-Druck",
+    slug: "3d-printing-flow-rate-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "Schnittansicht für 3D-Modelle",
     slug: "3d-section-viewer",
   },

@@ -1,0 +1,20 @@
+{
+  "width": "Chiều rộng đường in",
+  "height": "Chiều cao lớp",
+  "speed": "Tốc độ in",
+  "limit": "Giới hạn lưu lượng",
+  "shape": "Tiết diện đường in",
+  "rectangle": "Hình chữ nhật",
+  "rounded": "Hai đầu bo tròn",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "flow": "Lưu lượng cần thiết",
+  "maximum": "Tốc độ ở giới hạn lưu lượng",
+  "area": "Diện tích tiết diện",
+  "under": "Dưới giới hạn lưu lượng",
+  "equal": "Đạt giới hạn lưu lượng",
+  "over": "Vượt giới hạn lưu lượng",
+  "hint": "Nhập tốc độ in, giới hạn lưu lượng hoặc cả hai. Dùng giới hạn đã đo với đầu phun, vật liệu và nhiệt độ bạn sử dụng.",
+  "invalid": "Nhập số dương không quá {max} với tối đa 6 chữ số thập phân.",
+  "narrow": "Khi bo tròn hai đầu, chiều rộng đường in phải lớn hơn hoặc bằng chiều cao lớp."
+}

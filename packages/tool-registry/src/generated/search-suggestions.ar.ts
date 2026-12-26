@@ -29,6 +29,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "حاسبة التدفق الحجمي للطباعة ثلاثية الأبعاد",
+    slug: "3d-printing-flow-rate-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "عارض مقاطع النماذج ثلاثية الأبعاد",
     slug: "3d-section-viewer",
   },

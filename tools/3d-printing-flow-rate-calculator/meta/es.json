@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de flujo volumétrico para impresión 3D",
+  "description": "Calcula el flujo en mm³/s a partir del ancho de línea, la altura de capa y la velocidad de impresión. Indica el límite del hotend para hallar la velocidad máxima de esa capa."
+}

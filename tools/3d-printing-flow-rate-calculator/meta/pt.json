@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de vazão volumétrica para impressão 3D",
+  "description": "Calcule a vazão em mm³/s pela largura da linha, altura da camada e velocidade de impressão. Informe o limite de vazão do hotend para obter a velocidade máxima da camada."
+}

@@ -1,0 +1,20 @@
+{
+  "width": "Szerokość linii",
+  "height": "Wysokość warstwy",
+  "speed": "Prędkość druku",
+  "limit": "Limit przepływu",
+  "shape": "Przekrój linii",
+  "rectangle": "Prostokątny",
+  "rounded": "Zaokrąglone końce",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "flow": "Wymagany przepływ",
+  "maximum": "Prędkość przy limicie przepływu",
+  "area": "Pole przekroju",
+  "under": "Poniżej limitu przepływu",
+  "equal": "Osiągnięto limit przepływu",
+  "over": "Przekroczono limit przepływu",
+  "hint": "Podaj prędkość druku, limit przepływu lub obie wartości. Użyj limitu zmierzonego dla danej dyszy, materiału i temperatury.",
+  "invalid": "Podaj liczbę dodatnią nie większą niż {max}, z maksymalnie 6 miejscami po przecinku.",
+  "narrow": "Przy zaokrąglonych końcach szerokość linii nie może być mniejsza niż wysokość warstwy."
+}

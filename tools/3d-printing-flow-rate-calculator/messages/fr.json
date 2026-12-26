@@ -1,0 +1,20 @@
+{
+  "width": "Largeur de ligne",
+  "height": "Hauteur de couche",
+  "speed": "Vitesse d’impression",
+  "limit": "Débit maximal",
+  "shape": "Section de la ligne",
+  "rectangle": "Rectangulaire",
+  "rounded": "Bouts arrondis",
+  "clear": "Effacer",
+  "example": "Charger l’exemple",
+  "flow": "Débit requis",
+  "maximum": "Vitesse au débit maximal",
+  "area": "Aire de la section",
+  "under": "Débit inférieur au maximum",
+  "equal": "Débit maximal atteint",
+  "over": "Débit maximal dépassé",
+  "hint": "Indiquez la vitesse d’impression, le débit maximal ou les deux. Utilisez un débit maximal testé avec votre buse, votre matériau et votre température.",
+  "invalid": "Saisissez un nombre supérieur à zéro et inférieur ou égal à {max}, avec au plus 6 décimales.",
+  "narrow": "Avec des bouts arrondis, la largeur de ligne doit être au moins égale à la hauteur de couche."
+}

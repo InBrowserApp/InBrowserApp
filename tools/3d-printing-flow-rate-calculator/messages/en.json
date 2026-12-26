@@ -1,0 +1,20 @@
+{
+  "width": "Line width",
+  "height": "Layer height",
+  "speed": "Print speed",
+  "limit": "Flow limit",
+  "shape": "Line cross section",
+  "rectangle": "Rectangular",
+  "rounded": "Rounded ends",
+  "clear": "Clear",
+  "example": "Load example",
+  "flow": "Required flow",
+  "maximum": "Speed at the flow limit",
+  "area": "Cross-sectional area",
+  "under": "Below the flow limit",
+  "equal": "At the flow limit",
+  "over": "Above the flow limit",
+  "hint": "Enter a print speed, a flow limit or both. Use a limit tested with your nozzle, material and temperature.",
+  "invalid": "Enter a positive number up to {max} with up to 6 decimal places.",
+  "narrow": "For rounded ends, the line must be at least as wide as the layer is high."
+}

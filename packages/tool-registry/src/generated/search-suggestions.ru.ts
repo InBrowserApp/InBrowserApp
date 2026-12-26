@@ -29,6 +29,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Калькулятор объёмного расхода для 3D-печати",
+    slug: "3d-printing-flow-rate-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "Просмотр сечений 3D-модели",
     slug: "3d-section-viewer",
   },

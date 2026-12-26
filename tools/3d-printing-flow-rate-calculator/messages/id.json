@@ -1,0 +1,20 @@
+{
+  "width": "Lebar garis",
+  "height": "Tinggi lapisan",
+  "speed": "Kecepatan cetak",
+  "limit": "Batas aliran",
+  "shape": "Penampang garis",
+  "rectangle": "Persegi panjang",
+  "rounded": "Ujung membulat",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "flow": "Laju alir yang diperlukan",
+  "maximum": "Kecepatan pada batas aliran",
+  "area": "Luas penampang",
+  "under": "Di bawah batas aliran",
+  "equal": "Tepat di batas aliran",
+  "over": "Melebihi batas aliran",
+  "hint": "Masukkan kecepatan cetak, batas aliran, atau keduanya. Gunakan batas yang sudah diuji dengan nozel, bahan, dan suhu yang Anda pakai.",
+  "invalid": "Masukkan angka positif hingga {max} dengan maksimal 6 angka desimal.",
+  "narrow": "Untuk ujung membulat, lebar garis harus sama dengan atau lebih besar dari tinggi lapisan."
+}

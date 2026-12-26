@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Laju Alir Cetak 3D",
+  "description": "Hitung laju alir volumetrik dalam mm³/s dari lebar garis, tinggi lapisan, dan kecepatan cetak. Masukkan batas aliran hotend untuk mencari kecepatan maksimum lapisan tersebut."
+}

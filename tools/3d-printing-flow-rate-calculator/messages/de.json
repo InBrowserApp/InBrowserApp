@@ -1,0 +1,20 @@
+{
+  "width": "Linienbreite",
+  "height": "Schichthöhe",
+  "speed": "Drucktempo",
+  "limit": "Flusslimit",
+  "shape": "Linienquerschnitt",
+  "rectangle": "Rechteckig",
+  "rounded": "Abgerundet",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "flow": "Benötigter Volumenstrom",
+  "maximum": "Geschwindigkeit am Flusslimit",
+  "area": "Querschnittsfläche",
+  "under": "Unter dem Flusslimit",
+  "equal": "Flusslimit erreicht",
+  "over": "Flusslimit überschritten",
+  "hint": "Gib Druckgeschwindigkeit, Flusslimit oder beides ein. Verwende ein Limit, das du mit deiner Düse, deinem Material und deiner Temperatur getestet hast.",
+  "invalid": "Gib eine positive Zahl bis {max} mit höchstens 6 Nachkommastellen ein.",
+  "narrow": "Bei abgerundeten Enden muss die Linienbreite mindestens der Schichthöhe entsprechen."
+}

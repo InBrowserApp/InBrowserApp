@@ -669,6 +669,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "3d-printing-flow-rate-calculator",
+    category: "3d-cad",
+    icon: "gauge",
+    tags: [
+      "3D printing flow rate calculator",
+      "volumetric flow rate",
+      "maximum volumetric speed",
+      "hotend",
+      "layer height",
+      "extrusion width",
+      "FDM",
+      "mm³/s",
+      "print speed",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التدفق الحجمي للطباعة ثلاثية الأبعاد",
+        description:
+          "احسب التدفق الحجمي بوحدة مم³/ث من عرض الخط وارتفاع الطبقة وسرعة الطباعة. أدخل حد تدفق الطرف الساخن لمعرفة أقصى سرعة طباعة لهذه الطبقة.",
+      },
+      de: {
+        name: "Volumenstrom-Rechner für den 3D-Druck",
+        description:
+          "Berechne den Volumenstrom in mm³/s aus Linienbreite, Schichthöhe und Druckgeschwindigkeit. Mit dem Flusslimit deines Hotends erhältst du die maximale Druckgeschwindigkeit für diese Schicht.",
+      },
+      en: {
+        name: "3D Printing Flow Rate Calculator",
+        description:
+          "Calculate volumetric flow in mm³/s from line width, layer height and print speed. Enter your hotend’s flow limit to find the maximum speed for that layer.",
+      },
+      es: {
+        name: "Calculadora de flujo volumétrico para impresión 3D",
+        description:
+          "Calcula el flujo en mm³/s a partir del ancho de línea, la altura de capa y la velocidad de impresión. Indica el límite del hotend para hallar la velocidad máxima de esa capa.",
+      },
+      fr: {
+        name: "Calculateur de débit volumique en impression 3D",
+        description:
+          "Calculez le débit en mm³/s à partir de la largeur de ligne, de la hauteur de couche et de la vitesse d’impression. Le débit maximal de la tête chauffante donne la vitesse limite pour cette couche.",
+      },
+      he: {
+        name: "מחשבון ספיקה להדפסת תלת־ממד",
+        description:
+          "חשבו את הספיקה במ״מ³ לשנייה לפי רוחב הקו, גובה השכבה ומהירות ההדפסה. הזינו את מגבלת הספיקה של ההוטאנד כדי למצוא את המהירות המרבית לשכבה.",
+      },
+      hi: {
+        name: "3D प्रिंटिंग फ़्लो रेट कैलकुलेटर",
+        description:
+          "लाइन की चौड़ाई, लेयर की ऊँचाई और प्रिंट की गति से mm³/s में वॉल्यूमेट्रिक फ़्लो रेट निकालें। उस लेयर की अधिकतम गति जानने के लिए हॉटएंड की फ़्लो सीमा भरें।",
+      },
+      id: {
+        name: "Kalkulator Laju Alir Cetak 3D",
+        description:
+          "Hitung laju alir volumetrik dalam mm³/s dari lebar garis, tinggi lapisan, dan kecepatan cetak. Masukkan batas aliran hotend untuk mencari kecepatan maksimum lapisan tersebut.",
+      },
+      it: {
+        name: "Calcolatore di portata volumetrica per stampa 3D",
+        description:
+          "Calcola la portata in mm³/s da larghezza della linea, altezza dello strato e velocità di stampa. Inserisci il limite dell’hotend per trovare la velocità massima dello strato.",
+      },
+      ja: {
+        name: "3Dプリンターの体積流量計算ツール",
+        description:
+          "押出線幅、積層ピッチ、印刷速度から必要な体積流量（mm³/s）を計算します。ホットエンドの流量上限を入力すると、その層での最大印刷速度もわかります。",
+      },
+      ko: {
+        name: "3D 프린팅 체적 유량 계산기",
+        description:
+          "선 너비, 레이어 높이, 출력 속도로 필요한 체적 유량(mm³/s)을 계산하세요. 핫엔드의 유량 한계를 입력하면 해당 레이어의 최대 출력 속도도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kadar Aliran Cetakan 3D",
+        description:
+          "Kira kadar aliran isi padu dalam mm³/s daripada lebar garisan, tinggi lapisan dan kelajuan cetakan. Masukkan had aliran hotend untuk mencari kelajuan maksimum lapisan itu.",
+      },
+      nl: {
+        name: "Volumestroom berekenen voor 3D-printen",
+        description:
+          "Bereken de volumestroom in mm³/s uit de lijnbreedte, laaghoogte en printsnelheid. Vul de maximale volumestroom van je hotend in voor de hoogste printsnelheid voor die laag.",
+      },
+      no: {
+        name: "Beregn volumstrøm ved 3D-utskrift",
+        description:
+          "Beregn volumstrøm i mm³/s ut fra linjebredde, laghøyde og utskriftshastighet. Oppgi grensen for volumstrøm gjennom hotenden for å finne maksimal hastighet for laget.",
+      },
+      pl: {
+        name: "Kalkulator przepływu w druku 3D",
+        description:
+          "Oblicz przepływ objętościowy w mm³/s na podstawie szerokości linii, wysokości warstwy i prędkości druku. Podaj limit przepływu hotendu, aby poznać maksymalną prędkość dla tej warstwy.",
+      },
+      pt: {
+        name: "Calculadora de vazão volumétrica para impressão 3D",
+        description:
+          "Calcule a vazão em mm³/s pela largura da linha, altura da camada e velocidade de impressão. Informe o limite de vazão do hotend para obter a velocidade máxima da camada.",
+      },
+      ru: {
+        name: "Калькулятор объёмного расхода для 3D-печати",
+        description:
+          "Рассчитайте расход пластика в мм³/с по ширине линии, высоте слоя и скорости печати. Укажите предел расхода хотэнда, чтобы узнать максимальную скорость для этого слоя.",
+      },
+      sv: {
+        name: "Beräkna volymflöde vid 3D-utskrift",
+        description:
+          "Beräkna volymflödet i mm³/s utifrån linjebredd, lagerhöjd och utskriftshastighet. Ange flödesgränsen för din hotend för att få högsta hastighet för lagret.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราการไหลสำหรับการพิมพ์ 3 มิติ",
+        description:
+          "คำนวณอัตราการไหลเชิงปริมาตรเป็น mm³/s จากความกว้างเส้น ความสูงเลเยอร์ และความเร็วพิมพ์ ระบุขีดจำกัดการไหลของฮอตเอนด์เพื่อหาความเร็วสูงสุดของเลเยอร์นั้น",
+      },
+      tr: {
+        name: "3D Baskı Hacimsel Akış Hesaplayıcı",
+        description:
+          "Çizgi genişliği, katman yüksekliği ve baskı hızından hacimsel akışı mm³/s cinsinden hesaplayın. Katmanın en yüksek baskı hızını bulmak için hotend akış sınırını girin.",
+      },
+      vi: {
+        name: "Tính lưu lượng nhựa khi in 3D",
+        description:
+          "Tính lưu lượng thể tích theo mm³/s từ chiều rộng đường in, chiều cao lớp và tốc độ in. Nhập giới hạn lưu lượng của hotend để tìm tốc độ in tối đa cho lớp đó.",
+      },
+      "zh-CN": {
+        name: "3D 打印体积流量计算器",
+        description:
+          "根据线宽、层高和打印速度计算所需的体积流量（mm³/s）。输入热端的流量上限，即可估算该层的最高打印速度。",
+      },
+      "zh-TW": {
+        name: "3D 列印體積流量計算機",
+        description:
+          "依線寬、層高與列印速度計算所需的體積流量（mm³/s）。輸入熱端的流量上限，即可估算該層的最高列印速度。",
+      },
+    },
+  },
+  {
     slug: "3d-section-viewer",
     category: "3d-cad",
     icon: "scan-line",

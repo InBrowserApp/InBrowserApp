@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Kadar Aliran Cetakan 3D",
+  "description": "Kira kadar aliran isi padu dalam mm³/s daripada lebar garisan, tinggi lapisan dan kelajuan cetakan. Masukkan had aliran hotend untuk mencari kelajuan maksimum lapisan itu."
+}

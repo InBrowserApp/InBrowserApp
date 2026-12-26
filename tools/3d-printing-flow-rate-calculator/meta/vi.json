@@ -1,0 +1,4 @@
+{
+  "name": "Tính lưu lượng nhựa khi in 3D",
+  "description": "Tính lưu lượng thể tích theo mm³/s từ chiều rộng đường in, chiều cao lớp và tốc độ in. Nhập giới hạn lưu lượng của hotend để tìm tốc độ in tối đa cho lớp đó."
+}

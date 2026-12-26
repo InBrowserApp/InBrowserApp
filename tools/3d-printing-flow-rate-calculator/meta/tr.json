@@ -1,0 +1,4 @@
+{
+  "name": "3D Baskı Hacimsel Akış Hesaplayıcı",
+  "description": "Çizgi genişliği, katman yüksekliği ve baskı hızından hacimsel akışı mm³/s cinsinden hesaplayın. Katmanın en yüksek baskı hızını bulmak için hotend akış sınırını girin."
+}

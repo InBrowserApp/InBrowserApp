@@ -29,6 +29,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Volumestroom berekenen voor 3D-printen",
+    slug: "3d-printing-flow-rate-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "Doorsnedeviewer voor 3D-modellen",
     slug: "3d-section-viewer",
   },

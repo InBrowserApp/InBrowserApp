@@ -1,0 +1,20 @@
+{
+  "width": "Largura da linha",
+  "height": "Altura da camada",
+  "speed": "Velocidade de impressão",
+  "limit": "Vazão máxima",
+  "shape": "Seção da linha",
+  "rectangle": "Retangular",
+  "rounded": "Extremidades arredondadas",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "flow": "Vazão necessária",
+  "maximum": "Velocidade na vazão máxima",
+  "area": "Área da seção",
+  "under": "Abaixo da vazão máxima",
+  "equal": "Vazão máxima atingida",
+  "over": "Vazão máxima excedida",
+  "hint": "Informe a velocidade de impressão, a vazão máxima ou ambas. Use uma vazão máxima testada com seu bico, material e temperatura.",
+  "invalid": "Digite um número positivo até {max}, com no máximo 6 casas decimais.",
+  "narrow": "Com extremidades arredondadas, a largura da linha deve ser igual ou maior que a altura da camada."
+}

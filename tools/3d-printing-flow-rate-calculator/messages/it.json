@@ -1,0 +1,20 @@
+{
+  "width": "Larghezza linea",
+  "height": "Altezza strato",
+  "speed": "Velocità di stampa",
+  "limit": "Portata massima",
+  "shape": "Sezione della linea",
+  "rectangle": "Rettangolare",
+  "rounded": "Estremità arrotondate",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "flow": "Portata richiesta",
+  "maximum": "Velocità alla portata massima",
+  "area": "Area della sezione",
+  "under": "Sotto la portata massima",
+  "equal": "Portata massima raggiunta",
+  "over": "Portata massima superata",
+  "hint": "Inserisci la velocità di stampa, la portata massima o entrambe. Usa una portata massima verificata con il tuo ugello, materiale e temperatura.",
+  "invalid": "Inserisci un numero positivo fino a {max} con al massimo 6 decimali.",
+  "narrow": "Con le estremità arrotondate, la linea deve essere larga almeno quanto è alto lo strato."
+}

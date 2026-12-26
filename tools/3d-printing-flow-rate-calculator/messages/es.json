@@ -1,0 +1,20 @@
+{
+  "width": "Ancho de línea",
+  "height": "Altura de capa",
+  "speed": "Velocidad de impresión",
+  "limit": "Límite de flujo",
+  "shape": "Sección de la línea",
+  "rectangle": "Rectangular",
+  "rounded": "Extremos redondeados",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "flow": "Flujo necesario",
+  "maximum": "Velocidad al límite de flujo",
+  "area": "Área de la sección",
+  "under": "Por debajo del límite",
+  "equal": "En el límite de flujo",
+  "over": "Por encima del límite",
+  "hint": "Introduce la velocidad de impresión, el límite de flujo o ambos. Usa un límite probado con tu boquilla, material y temperatura.",
+  "invalid": "Introduce un número positivo de hasta {max} con un máximo de 6 decimales.",
+  "narrow": "Con extremos redondeados, el ancho de línea debe ser igual o superior a la altura de capa."
+}

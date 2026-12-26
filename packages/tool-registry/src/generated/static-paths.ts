@@ -462,6 +462,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "ar",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "de",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "en",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "es",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "fr",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "he",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "hi",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "id",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "it",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "ja",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "ko",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "ms",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "nl",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "no",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "pl",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "pt",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "ru",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "sv",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "th",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "tr",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "vi",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "3d-printing-flow-rate-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "3d-section-viewer",
     language: "ar",
   },
