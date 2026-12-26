@@ -5658,6 +5658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "सबटाइटल ट्रिमर",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "सबवूफर वायरिंग कैलकुलेटर",
     slug: "subwoofer-wiring-calculator",

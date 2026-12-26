@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Elegir archivo de subtítulos",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "o arrastra aquí un archivo SRT o WebVTT",
+  "privacy": "Solo se necesita el archivo de subtítulos. Permanece en tu dispositivo.",
+  "reading": "Leyendo subtítulos…",
+  "invalid": "Elige un archivo SRT o WebVTT independiente válido. Comprueba los tiempos y las líneas en blanco entre subtítulos.",
+  "encoding": "Guarda el archivo en UTF-8 o UTF-16 con marca de orden de bytes y vuelve a intentarlo.",
+  "start": "Inicio del fragmento",
+  "end": "Fin del fragmento",
+  "untilEnd": "Hasta el final",
+  "hint": "Introduce tiempos del vídeo original, por ejemplo 01:30.500 o 90.5 segundos.",
+  "badTime": "Introduce segundos o una marca de tiempo como 00:01:30.500.",
+  "order": "El final debe ser posterior al inicio.",
+  "empty": "Ningún subtítulo coincide con este fragmento. Comprueba el inicio y el final.",
+  "count": "Subtítulos del fragmento",
+  "preview": "Nuevos tiempos de los subtítulos",
+  "edges": "Se muestran los dos primeros y los dos últimos subtítulos.",
+  "clipped": "Algunos subtítulos atraviesan un corte. Sus tiempos se acortan y se conserva el texto completo.",
+  "download": "Descargar {format}",
+  "reset": "Restablecer tiempos"
+}

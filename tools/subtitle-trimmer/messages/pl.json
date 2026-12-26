@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Wybierz plik napisów",
+  "changeFile": "Zmień plik",
+  "dropHint": "lub upuść tutaj plik SRT albo WebVTT",
+  "privacy": "Potrzebny jest tylko plik napisów. Pozostaje on na Twoim urządzeniu.",
+  "reading": "Odczytywanie napisów…",
+  "invalid": "Wybierz poprawny plik SRT lub samodzielny plik WebVTT. Sprawdź znaczniki czasu i puste wiersze między napisami.",
+  "encoding": "Zapisz plik jako UTF-8 lub UTF-16 ze znacznikiem kolejności bajtów i spróbuj ponownie.",
+  "start": "Początek fragmentu",
+  "end": "Koniec fragmentu",
+  "untilEnd": "Do końca",
+  "hint": "Podaj czas z oryginalnego filmu, np. 01:30.500 lub 90.5 sekundy.",
+  "badTime": "Podaj sekundy lub znacznik czasu, np. 00:01:30.500.",
+  "order": "Koniec musi być późniejszy niż początek.",
+  "empty": "Żadne napisy nie nakładają się na ten fragment. Sprawdź czas początku i końca.",
+  "count": "Napisy we fragmencie",
+  "preview": "Nowe czasy napisów",
+  "edges": "Wyświetlane są dwa pierwsze i dwa ostatnie napisy.",
+  "clipped": "Niektóre napisy przekraczają punkt cięcia. Ich czas zostaje skrócony, a cały tekst zachowany.",
+  "download": "Pobierz {format}",
+  "reset": "Zresetuj czasy"
+}

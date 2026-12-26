@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Chọn tệp phụ đề",
+  "changeFile": "Đổi tệp",
+  "dropHint": "hoặc thả tệp SRT hay WebVTT vào đây",
+  "privacy": "Chỉ cần tệp phụ đề. Tệp được giữ trên thiết bị của bạn.",
+  "reading": "Đang đọc phụ đề…",
+  "invalid": "Chọn tệp SRT hoặc WebVTT độc lập hợp lệ. Kiểm tra dấu thời gian và dòng trống giữa các phụ đề.",
+  "encoding": "Lưu tệp dưới dạng UTF-8 hoặc UTF-16 có dấu thứ tự byte rồi thử lại.",
+  "start": "Điểm đầu đoạn",
+  "end": "Điểm cuối đoạn",
+  "untilEnd": "Đến hết",
+  "hint": "Nhập thời gian trên video gốc, ví dụ 01:30.500 hoặc 90.5 giây.",
+  "badTime": "Nhập số giây hoặc dấu thời gian như 00:01:30.500.",
+  "order": "Điểm cuối phải sau điểm đầu.",
+  "empty": "Không có phụ đề nào trùng với đoạn này. Hãy kiểm tra thời gian bắt đầu và kết thúc.",
+  "count": "Phụ đề trong đoạn",
+  "preview": "Thời gian phụ đề mới",
+  "edges": "Hiển thị hai phụ đề đầu và hai phụ đề cuối.",
+  "clipped": "Một số phụ đề vượt qua điểm cắt. Thời gian được rút ngắn và toàn bộ văn bản được giữ lại.",
+  "download": "Tải xuống {format}",
+  "reset": "Đặt lại thời gian"
+}

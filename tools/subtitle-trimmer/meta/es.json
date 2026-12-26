@@ -1,0 +1,4 @@
+{
+  "name": "Recortar subtítulos",
+  "description": "Recorta subtítulos SRT o WebVTT para un clip. Indica el inicio y el final en el vídeo original, revisa los tiempos y descarga el archivo ajustado."
+}

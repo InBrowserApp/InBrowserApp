@@ -5658,6 +5658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "자막 트리머",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "서브우퍼 배선 임피던스 계산기",
     slug: "subwoofer-wiring-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Ritaglia sottotitoli",
+  "description": "Ritaglia i sottotitoli SRT o WebVTT per una clip. Indica inizio e fine nel video originale, verifica i nuovi tempi e scarica il file."
+}

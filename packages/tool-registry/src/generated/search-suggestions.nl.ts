@@ -5658,6 +5658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "Ondertitels inkorten",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "Impedantie van subwoofers berekenen",
     slug: "subwoofer-wiring-calculator",

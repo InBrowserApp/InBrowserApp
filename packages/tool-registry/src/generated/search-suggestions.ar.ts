@@ -5658,6 +5658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "قص الترجمة",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "حاسبة توصيل الصب ووفر",
     slug: "subwoofer-wiring-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Subtitle Trimmer",
+  "description": "Trim an SRT or WebVTT file to match a video clip. Set the original start and end times, preview the shifted captions and download subtitles timed from zero."
+}

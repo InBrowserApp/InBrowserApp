@@ -5658,6 +5658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "Pemotong Subtitle",
+    slug: "subtitle-trimmer",
+  },
+  {
     category: "audio",
     name: "Kalkulator Impedansi Subwoofer",
     slug: "subwoofer-wiring-calculator",

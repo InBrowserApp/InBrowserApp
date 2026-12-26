@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Ondertitelbestand kiezen",
+  "changeFile": "Bestand wijzigen",
+  "dropHint": "of zet hier een SRT- of WebVTT-bestand neer",
+  "privacy": "Alleen het ondertitelbestand is nodig. Het blijft op je apparaat.",
+  "reading": "Ondertitels lezen…",
+  "invalid": "Kies een geldig SRT- of zelfstandig WebVTT-bestand. Controleer de tijdcodes en lege regels tussen ondertitels.",
+  "encoding": "Sla het bestand op als UTF-8 of UTF-16 met een bytevolgordemarkering en probeer het opnieuw.",
+  "start": "Begin van fragment",
+  "end": "Einde van fragment",
+  "untilEnd": "Tot het einde",
+  "hint": "Voer tijden uit de oorspronkelijke video in, zoals 01:30.500 of 90.5 seconden.",
+  "badTime": "Voer seconden of een tijdcode zoals 00:01:30.500 in.",
+  "order": "Het einde moet na het begin liggen.",
+  "empty": "Geen ondertitels overlappen dit fragment. Controleer de begin- en eindtijd.",
+  "count": "Ondertitels in fragment",
+  "preview": "Nieuwe ondertiteltijden",
+  "edges": "De eerste twee en laatste twee ondertitels worden getoond.",
+  "clipped": "Sommige ondertitels overlappen een knippunt. Hun tijden worden verkort en de volledige tekst blijft behouden.",
+  "download": "{format} downloaden",
+  "reset": "Tijden herstellen"
+}

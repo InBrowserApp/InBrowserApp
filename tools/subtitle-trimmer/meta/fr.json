@@ -1,0 +1,4 @@
+{
+  "name": "Découper les sous-titres",
+  "description": "Découpez des sous-titres SRT ou WebVTT pour un extrait vidéo. Indiquez le début et la fin, puis vérifiez les nouveaux temps avant le téléchargement."
+}

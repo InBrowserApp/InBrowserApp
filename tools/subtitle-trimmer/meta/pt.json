@@ -1,0 +1,4 @@
+{
+  "name": "Recortar legendas",
+  "description": "Recorte legendas SRT ou WebVTT para um trecho de vídeo. Defina o início e o fim no vídeo original, confira os novos tempos e baixe o arquivo."
+}

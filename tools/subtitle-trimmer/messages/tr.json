@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Altyazı dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "veya bir SRT ya da WebVTT dosyasını buraya bırakın",
+  "privacy": "Yalnızca altyazı dosyası gerekir. Dosya cihazınızda kalır.",
+  "reading": "Altyazılar okunuyor…",
+  "invalid": "Geçerli bir SRT veya bağımsız WebVTT dosyası seçin. Zaman damgalarını ve altyazılar arasındaki boş satırları kontrol edin.",
+  "encoding": "Dosyayı bayt sırası işaretiyle UTF-8 veya UTF-16 olarak kaydedip tekrar deneyin.",
+  "start": "Klip başlangıcı",
+  "end": "Klip bitişi",
+  "untilEnd": "Sonuna kadar",
+  "hint": "Orijinal videodaki zamanları girin; örneğin 01:30.500 veya 90.5 saniye.",
+  "badTime": "Saniye veya 00:01:30.500 gibi bir zaman damgası girin.",
+  "order": "Bitiş, başlangıçtan sonra olmalıdır.",
+  "empty": "Bu kliple örtüşen altyazı yok. Başlangıç ve bitiş zamanlarını kontrol edin.",
+  "count": "Klipteki altyazılar",
+  "preview": "Yeni altyazı zamanları",
+  "edges": "İlk iki ve son iki altyazı gösteriliyor.",
+  "clipped": "Bazı altyazılar kesim noktasını aşıyor. Süreleri kısaltılır ve metnin tamamı korunur.",
+  "download": "{format} indir",
+  "reset": "Zamanları sıfırla"
+}

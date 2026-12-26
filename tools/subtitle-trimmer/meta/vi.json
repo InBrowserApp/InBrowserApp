@@ -1,0 +1,4 @@
+{
+  "name": "Cắt phụ đề",
+  "description": "Cắt tệp SRT hoặc WebVTT cho khớp với đoạn video. Đặt thời điểm bắt đầu và kết thúc trên video gốc, xem trước phụ đề đã điều chỉnh và tải xuống phụ đề tính từ mốc 0."
+}

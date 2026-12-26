@@ -151565,6 +151565,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "subtitle-trimmer",
+    category: "video",
+    secondaryCategories: ["text"],
+    icon: "scissors",
+    tags: [
+      "subtitle trimmer",
+      "cut subtitles",
+      "trim SRT",
+      "clip subtitles",
+      "SRT cutter",
+      "WebVTT",
+      "VTT",
+      "captions",
+      "subtitle timing",
+    ],
+    locales: {
+      ar: {
+        name: "قص الترجمة",
+        description:
+          "قص ملف SRT أو WebVTT ليتوافق مع مقطع فيديو. حدد وقتي البداية والنهاية الأصليين، وعاين الترجمة بعد إزاحة توقيتها، ثم نزّلها بتوقيت يبدأ من الصفر.",
+      },
+      de: {
+        name: "Untertitel zuschneiden",
+        description:
+          "Schneide SRT- oder WebVTT-Untertitel passend zum Videoclip zu. Gib Start und Ende im Original an und prüfe die neuen Zeiten vor dem Download.",
+      },
+      en: {
+        name: "Subtitle Trimmer",
+        description:
+          "Trim an SRT or WebVTT file to match a video clip. Set the original start and end times, preview the shifted captions and download subtitles timed from zero.",
+      },
+      es: {
+        name: "Recortar subtítulos",
+        description:
+          "Recorta subtítulos SRT o WebVTT para un clip. Indica el inicio y el final en el vídeo original, revisa los tiempos y descarga el archivo ajustado.",
+      },
+      fr: {
+        name: "Découper les sous-titres",
+        description:
+          "Découpez des sous-titres SRT ou WebVTT pour un extrait vidéo. Indiquez le début et la fin, puis vérifiez les nouveaux temps avant le téléchargement.",
+      },
+      he: {
+        name: "חיתוך כתוביות",
+        description:
+          "חיתוך קובץ SRT או WebVTT להתאמה לקטע וידאו. הגדירו את זמני ההתחלה והסיום המקוריים, הציגו את הכתוביות בתזמון החדש והורידו אותן מתוזמנות מאפס.",
+      },
+      hi: {
+        name: "सबटाइटल ट्रिमर",
+        description:
+          "वीडियो क्लिप के अनुसार SRT या WebVTT फ़ाइल ट्रिम करें। मूल वीडियो के शुरू और अंत का समय सेट करें, बदले हुए समय वाले सबटाइटल देखें और शून्य से शुरू होने वाले सबटाइटल डाउनलोड करें।",
+      },
+      id: {
+        name: "Pemotong Subtitle",
+        description:
+          "Potong subtitle SRT atau WebVTT untuk klip video. Masukkan waktu mulai dan selesai pada video asli, periksa waktu baru, lalu unduh hasilnya.",
+      },
+      it: {
+        name: "Ritaglia sottotitoli",
+        description:
+          "Ritaglia i sottotitoli SRT o WebVTT per una clip. Indica inizio e fine nel video originale, verifica i nuovi tempi e scarica il file.",
+      },
+      ja: {
+        name: "字幕トリマー",
+        description:
+          "SRT または WebVTT ファイルを動画クリップに合わせてトリミングします。元動画の開始・終了時刻を指定し、調整後の字幕をプレビューして、ゼロから始まる字幕をダウンロードできます。",
+      },
+      ko: {
+        name: "자막 트리머",
+        description:
+          "SRT 또는 WebVTT 파일을 동영상 클립에 맞게 자릅니다. 원본의 시작과 종료 시간을 설정하고 조정된 자막을 미리 본 다음 0부터 시작하는 자막을 다운로드하세요.",
+      },
+      ms: {
+        name: "Pemotong Sarikata",
+        description:
+          "Potong sari kata SRT atau WebVTT untuk klip video. Masukkan masa mula dan tamat dalam video asal, semak masa baharu dan muat turun fail.",
+      },
+      nl: {
+        name: "Ondertitels inkorten",
+        description:
+          "Kort SRT- of WebVTT-ondertitels in voor een videofragment. Vul de begin- en eindtijd in en controleer de nieuwe tijden voordat je het bestand downloadt.",
+      },
+      no: {
+        name: "Klipp undertekster",
+        description:
+          "Tilpass SRT- eller WebVTT-undertekster til et videoklipp. Angi start og slutt i originalvideoen, sjekk de nye tidene og last ned filen.",
+      },
+      pl: {
+        name: "Przycinanie napisów",
+        description:
+          "Przytnij plik SRT lub WebVTT do fragmentu filmu. Ustaw początek i koniec na oryginalnej osi czasu, sprawdź przesunięte napisy i pobierz je z czasem liczonym od zera.",
+      },
+      pt: {
+        name: "Recortar legendas",
+        description:
+          "Recorte legendas SRT ou WebVTT para um trecho de vídeo. Defina o início e o fim no vídeo original, confira os novos tempos e baixe o arquivo.",
+      },
+      ru: {
+        name: "Обрезка субтитров",
+        description:
+          "Обрежьте файл SRT или WebVTT под видеофрагмент. Укажите начало и конец в исходном видео, проверьте сдвинутые субтитры и скачайте их с отсчётом времени от нуля.",
+      },
+      sv: {
+        name: "Klipp undertexter",
+        description:
+          "Klipp SRT- eller WebVTT-undertexter för ett videoklipp. Ange start och slut i originalvideon, kontrollera de nya tiderna och ladda ner filen.",
+      },
+      th: {
+        name: "เครื่องมือตัดคำบรรยาย",
+        description:
+          "ตัดไฟล์ SRT หรือ WebVTT ให้ตรงกับคลิปวิดีโอ กำหนดเวลาเริ่มและสิ้นสุดจากวิดีโอต้นฉบับ ดูตัวอย่างคำบรรยายที่ปรับเวลาแล้วและดาวน์โหลดไฟล์ที่เริ่มนับจากศูนย์",
+      },
+      tr: {
+        name: "Altyazı Kırpıcı",
+        description:
+          "SRT veya WebVTT altyazılarını video klibine göre kırpın. Orijinal videodaki başlangıç ve bitiş zamanlarını girin, yeni zamanları kontrol edip dosyayı indirin.",
+      },
+      vi: {
+        name: "Cắt phụ đề",
+        description:
+          "Cắt tệp SRT hoặc WebVTT cho khớp với đoạn video. Đặt thời điểm bắt đầu và kết thúc trên video gốc, xem trước phụ đề đã điều chỉnh và tải xuống phụ đề tính từ mốc 0.",
+      },
+      "zh-CN": {
+        name: "字幕裁剪工具",
+        description:
+          "裁剪 SRT 或 WebVTT 文件以匹配视频片段。设置原视频的起止时间，预览调整后的字幕并下载从零开始计时的字幕。",
+      },
+      "zh-TW": {
+        name: "字幕裁剪工具",
+        description:
+          "裁剪 SRT 或 WebVTT 檔案以符合影片片段。設定原影片的起訖時間，預覽調整後的字幕並下載從零開始計時的字幕。",
+      },
+    },
+    relatedGroups: ["video-subtitles"],
+    relatedTools: [
+      "video-trimmer",
+      "subtitle-drift-fixer",
+      "subtitle-converter",
+      "subtitle-checker",
+    ],
+  },
+  {
     slug: "subwoofer-wiring-calculator",
     category: "audio",
     secondaryCategories: ["science"],
@@ -327907,6 +328048,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "subtitle-converter",
       "bilingual-subtitle-merger",
       "mkv-track-extractor",
+    ],
+  },
+  "subtitle-trimmer": {
+    slug: "subtitle-trimmer",
+    category: "video",
+    secondaryCategories: ["text"],
+    icon: "scissors",
+    tags: [
+      "subtitle trimmer",
+      "cut subtitles",
+      "trim SRT",
+      "clip subtitles",
+      "SRT cutter",
+      "WebVTT",
+      "VTT",
+      "captions",
+      "subtitle timing",
+    ],
+    locales: {
+      ar: {
+        name: "قص الترجمة",
+        description:
+          "قص ملف SRT أو WebVTT ليتوافق مع مقطع فيديو. حدد وقتي البداية والنهاية الأصليين، وعاين الترجمة بعد إزاحة توقيتها، ثم نزّلها بتوقيت يبدأ من الصفر.",
+      },
+      de: {
+        name: "Untertitel zuschneiden",
+        description:
+          "Schneide SRT- oder WebVTT-Untertitel passend zum Videoclip zu. Gib Start und Ende im Original an und prüfe die neuen Zeiten vor dem Download.",
+      },
+      en: {
+        name: "Subtitle Trimmer",
+        description:
+          "Trim an SRT or WebVTT file to match a video clip. Set the original start and end times, preview the shifted captions and download subtitles timed from zero.",
+      },
+      es: {
+        name: "Recortar subtítulos",
+        description:
+          "Recorta subtítulos SRT o WebVTT para un clip. Indica el inicio y el final en el vídeo original, revisa los tiempos y descarga el archivo ajustado.",
+      },
+      fr: {
+        name: "Découper les sous-titres",
+        description:
+          "Découpez des sous-titres SRT ou WebVTT pour un extrait vidéo. Indiquez le début et la fin, puis vérifiez les nouveaux temps avant le téléchargement.",
+      },
+      he: {
+        name: "חיתוך כתוביות",
+        description:
+          "חיתוך קובץ SRT או WebVTT להתאמה לקטע וידאו. הגדירו את זמני ההתחלה והסיום המקוריים, הציגו את הכתוביות בתזמון החדש והורידו אותן מתוזמנות מאפס.",
+      },
+      hi: {
+        name: "सबटाइटल ट्रिमर",
+        description:
+          "वीडियो क्लिप के अनुसार SRT या WebVTT फ़ाइल ट्रिम करें। मूल वीडियो के शुरू और अंत का समय सेट करें, बदले हुए समय वाले सबटाइटल देखें और शून्य से शुरू होने वाले सबटाइटल डाउनलोड करें।",
+      },
+      id: {
+        name: "Pemotong Subtitle",
+        description:
+          "Potong subtitle SRT atau WebVTT untuk klip video. Masukkan waktu mulai dan selesai pada video asli, periksa waktu baru, lalu unduh hasilnya.",
+      },
+      it: {
+        name: "Ritaglia sottotitoli",
+        description:
+          "Ritaglia i sottotitoli SRT o WebVTT per una clip. Indica inizio e fine nel video originale, verifica i nuovi tempi e scarica il file.",
+      },
+      ja: {
+        name: "字幕トリマー",
+        description:
+          "SRT または WebVTT ファイルを動画クリップに合わせてトリミングします。元動画の開始・終了時刻を指定し、調整後の字幕をプレビューして、ゼロから始まる字幕をダウンロードできます。",
+      },
+      ko: {
+        name: "자막 트리머",
+        description:
+          "SRT 또는 WebVTT 파일을 동영상 클립에 맞게 자릅니다. 원본의 시작과 종료 시간을 설정하고 조정된 자막을 미리 본 다음 0부터 시작하는 자막을 다운로드하세요.",
+      },
+      ms: {
+        name: "Pemotong Sarikata",
+        description:
+          "Potong sari kata SRT atau WebVTT untuk klip video. Masukkan masa mula dan tamat dalam video asal, semak masa baharu dan muat turun fail.",
+      },
+      nl: {
+        name: "Ondertitels inkorten",
+        description:
+          "Kort SRT- of WebVTT-ondertitels in voor een videofragment. Vul de begin- en eindtijd in en controleer de nieuwe tijden voordat je het bestand downloadt.",
+      },
+      no: {
+        name: "Klipp undertekster",
+        description:
+          "Tilpass SRT- eller WebVTT-undertekster til et videoklipp. Angi start og slutt i originalvideoen, sjekk de nye tidene og last ned filen.",
+      },
+      pl: {
+        name: "Przycinanie napisów",
+        description:
+          "Przytnij plik SRT lub WebVTT do fragmentu filmu. Ustaw początek i koniec na oryginalnej osi czasu, sprawdź przesunięte napisy i pobierz je z czasem liczonym od zera.",
+      },
+      pt: {
+        name: "Recortar legendas",
+        description:
+          "Recorte legendas SRT ou WebVTT para um trecho de vídeo. Defina o início e o fim no vídeo original, confira os novos tempos e baixe o arquivo.",
+      },
+      ru: {
+        name: "Обрезка субтитров",
+        description:
+          "Обрежьте файл SRT или WebVTT под видеофрагмент. Укажите начало и конец в исходном видео, проверьте сдвинутые субтитры и скачайте их с отсчётом времени от нуля.",
+      },
+      sv: {
+        name: "Klipp undertexter",
+        description:
+          "Klipp SRT- eller WebVTT-undertexter för ett videoklipp. Ange start och slut i originalvideon, kontrollera de nya tiderna och ladda ner filen.",
+      },
+      th: {
+        name: "เครื่องมือตัดคำบรรยาย",
+        description:
+          "ตัดไฟล์ SRT หรือ WebVTT ให้ตรงกับคลิปวิดีโอ กำหนดเวลาเริ่มและสิ้นสุดจากวิดีโอต้นฉบับ ดูตัวอย่างคำบรรยายที่ปรับเวลาแล้วและดาวน์โหลดไฟล์ที่เริ่มนับจากศูนย์",
+      },
+      tr: {
+        name: "Altyazı Kırpıcı",
+        description:
+          "SRT veya WebVTT altyazılarını video klibine göre kırpın. Orijinal videodaki başlangıç ve bitiş zamanlarını girin, yeni zamanları kontrol edip dosyayı indirin.",
+      },
+      vi: {
+        name: "Cắt phụ đề",
+        description:
+          "Cắt tệp SRT hoặc WebVTT cho khớp với đoạn video. Đặt thời điểm bắt đầu và kết thúc trên video gốc, xem trước phụ đề đã điều chỉnh và tải xuống phụ đề tính từ mốc 0.",
+      },
+      "zh-CN": {
+        name: "字幕裁剪工具",
+        description:
+          "裁剪 SRT 或 WebVTT 文件以匹配视频片段。设置原视频的起止时间，预览调整后的字幕并下载从零开始计时的字幕。",
+      },
+      "zh-TW": {
+        name: "字幕裁剪工具",
+        description:
+          "裁剪 SRT 或 WebVTT 檔案以符合影片片段。設定原影片的起訖時間，預覽調整後的字幕並下載從零開始計時的字幕。",
+      },
+    },
+    relatedGroups: ["video-subtitles"],
+    relatedTools: [
+      "video-trimmer",
+      "subtitle-drift-fixer",
+      "subtitle-converter",
+      "subtitle-checker",
     ],
   },
   "subwoofer-wiring-calculator": {
