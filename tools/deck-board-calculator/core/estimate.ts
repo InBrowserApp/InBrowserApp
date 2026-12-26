@@ -7,7 +7,7 @@ const D = Decimal.clone({ precision: 60 })
 const mm = { m: 1000, ft: "304.8", mm: 1, in: "25.4" }
 const long = ["m", "ft"] as const
 const short = ["mm", "in"] as const
-export const units = {
+const units = {
   length: long,
   width: long,
   stock: long,
@@ -67,15 +67,37 @@ export function calculate(input: Input, lang: string) {
   const price = read("price")
   function converted(amount: Decimal, unit: Unit) {
     const n = amount.div(mm[unit])
-    return local(n.lt("0.01") ? n.toSignificantDigits(5) : n.toDecimalPlaces(6))
+    return n.lt("0.01") ? n.toSignificantDigits(5) : n.toDecimalPlaces(6)
   }
-  function value(key: Dimension, unit: Unit) {
-    if (input[key].unit === unit) return input[key].text
+  function reading(key: Dimension) {
     const amount = measures[key]
-    return amount ? converted(amount, unit) : ""
+    const [metric, imperial] = units[key]
+    const other = input[key].unit === metric ? imperial : metric
+    const display = amount && converted(amount, other)
+    const approximate = !!(
+      amount &&
+      display &&
+      !display.times(mm[other]).eq(amount)
+    )
+    return {
+      approximate,
+      exact:
+        amount && approximate && other === metric
+          ? local(amount.div(mm[metric])) + " " + metric
+          : undefined,
+      fields: units[key].map((unit) => ({
+        unit,
+        text:
+          unit === input[key].unit
+            ? input[key].text
+            : display
+              ? local(display)
+              : "",
+      })),
+    }
   }
   const wide = !!(face && gap?.gte(face))
-  const state = { invalid, wide, value }
+  const state = { invalid, wide, reading }
   if (
     !length ||
     !width ||
@@ -87,22 +109,29 @@ export function calculate(input: Input, lang: string) {
     wide
   )
     return { ...state, plans: undefined }
+  const pitch = face.plus(gap)
   const plan = (run: Decimal, span: Decimal) => {
-    const rows = span.plus(gap).div(face.plus(gap)).ceil()
+    const rows = span.plus(gap).div(pitch).ceil()
     // Only interior gaps consume width. Split the remaining face between the edges.
     const edge = rows.eq(1)
       ? span
-      : span
-          .minus(rows.minus(1).times(gap))
-          .minus(rows.minus(2).times(face))
-          .div(2)
+      : span.minus(gap).minus(rows.minus(2).times(pitch)).div(2)
     const total = rows.times(run)
     const pieces = run.div(stock).ceil()
     const base = rows.times(pieces)
     const spares = base.times(extra).div(100).ceil()
     const order = base.plus(spares)
     const pair = (amount: Decimal, pairUnits: readonly Unit[]) =>
-      pairUnits.map((unit) => converted(amount, unit) + " " + unit)
+      pairUnits.map(
+        (unit) =>
+          local(
+            unit === "m" || unit === "mm"
+              ? amount.div(mm[unit])
+              : converted(amount, unit)
+          ) +
+          " " +
+          unit
+      )
     return {
       // Beyond this density individual boards no longer fit the thumbnail.
       strips: rows.lte(48)
@@ -113,7 +142,7 @@ export function calculate(input: Input, lang: string) {
                 ? 0
                 : edge
                     .plus(gap)
-                    .plus(face.plus(gap).times(i - 1))
+                    .plus(pitch.times(i - 1))
                     .div(span)
                     .toNumber()
             return {
