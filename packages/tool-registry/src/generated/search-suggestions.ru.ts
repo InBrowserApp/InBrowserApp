@@ -3218,6 +3218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-crochet-chart-maker",
   },
   {
+    category: "math",
+    name: "Калькулятор плотности вязания спицами и крючком",
+    slug: "knitting-gauge-calculator",
+  },
+  {
     category: "text",
     name: "Конвертер корейского текста в латиницу",
     slug: "korean-romanization",

@@ -1,0 +1,21 @@
+{
+  "swatch": "Maschenprobe",
+  "hint": "Verwende durchgehend dieselbe Einheit, etwa cm oder Zoll. Du kannst Breite und Länge auch einzeln berechnen.",
+  "stitches": "Gezählte Maschen",
+  "width": "Gemessene Breite",
+  "rows": "Gezählte Reihen",
+  "height": "Gemessene Länge",
+  "target": "Maße des Stücks",
+  "goalWidth": "Gewünschte Breite",
+  "goalHeight": "Gewünschte Länge",
+  "repeat": "Maschen pro Rapport (optional)",
+  "repeatHint": "Wiederholt sich das Muster alle 4 Maschen, gib 4 ein. Ohne Rapport bleibt das Feld leer.",
+  "castOn": "Maschenzahl",
+  "rowCount": "Reihenzahl",
+  "actualWidth": "Erwartete Breite",
+  "actualHeight": "Erwartete Länge",
+  "positive": "Gib eine Zahl größer als null ein.",
+  "whole": "Gib eine positive ganze Zahl ein.",
+  "clear": "Leeren",
+  "example": "Beispiel laden"
+}

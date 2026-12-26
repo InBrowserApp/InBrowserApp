@@ -1,0 +1,21 @@
+{
+  "swatch": "Campione di tensione",
+  "hint": "Usa la stessa unità ovunque, per esempio cm o pollici. Puoi calcolare larghezza e lunghezza separatamente.",
+  "stitches": "Maglie contate",
+  "width": "Larghezza misurata",
+  "rows": "Ferri o righe contati",
+  "height": "Lunghezza misurata",
+  "target": "Dimensioni del lavoro",
+  "goalWidth": "Larghezza desiderata",
+  "goalHeight": "Lunghezza desiderata",
+  "repeat": "Multiplo di maglie (facoltativo)",
+  "repeatHint": "Per una ripetizione di 4 maglie, inserisci 4. Lascia vuoto per consentire qualsiasi numero.",
+  "castOn": "Numero di maglie",
+  "rowCount": "Numero di ferri o righe",
+  "actualWidth": "Larghezza stimata",
+  "actualHeight": "Lunghezza stimata",
+  "positive": "Inserisci un numero maggiore di zero.",
+  "whole": "Inserisci un numero intero positivo.",
+  "clear": "Cancella",
+  "example": "Carica esempio"
+}

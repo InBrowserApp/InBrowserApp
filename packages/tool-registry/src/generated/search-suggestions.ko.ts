@@ -3218,6 +3218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-crochet-chart-maker",
   },
   {
+    category: "math",
+    name: "뜨개질 게이지 계산기",
+    slug: "knitting-gauge-calculator",
+  },
+  {
     category: "text",
     name: "한글 로마자 변환기",
     slug: "korean-romanization",

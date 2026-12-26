@@ -3218,6 +3218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-crochet-chart-maker",
   },
   {
+    category: "math",
+    name: "Stekenverhouding berekenen voor breien en haken",
+    slug: "knitting-gauge-calculator",
+  },
+  {
     category: "text",
     name: "Koreaans naar Latijnse letters omzetten",
     slug: "korean-romanization",

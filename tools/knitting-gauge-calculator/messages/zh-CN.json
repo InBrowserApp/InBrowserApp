@@ -1,0 +1,21 @@
+{
+  "swatch": "编织小样",
+  "hint": "请统一使用厘米或英寸等长度单位。宽度和长度可以单独计算。",
+  "stitches": "横向针数",
+  "width": "实测宽度",
+  "rows": "纵向行数",
+  "height": "实测长度",
+  "target": "成品尺寸",
+  "goalWidth": "目标宽度",
+  "goalHeight": "目标长度",
+  "repeat": "每组花样的针数（可选）",
+  "repeatHint": "例如，每 4 针重复一次就填 4。针数不限时留空。",
+  "castOn": "所需针数",
+  "rowCount": "所需行数",
+  "actualWidth": "预计宽度",
+  "actualHeight": "预计长度",
+  "positive": "请输入大于零的数。",
+  "whole": "请输入正整数。",
+  "clear": "清空",
+  "example": "载入示例"
+}

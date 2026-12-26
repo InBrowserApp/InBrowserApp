@@ -1,0 +1,21 @@
+{
+  "swatch": "Mẫu thử mật độ",
+  "hint": "Dùng cùng một đơn vị, chẳng hạn cm hoặc inch. Bạn có thể tính riêng chiều rộng hoặc chiều dài.",
+  "stitches": "Số mũi đếm được",
+  "width": "Chiều rộng đo được",
+  "rows": "Số hàng đếm được",
+  "height": "Chiều dài đo được",
+  "target": "Kích thước sản phẩm",
+  "goalWidth": "Chiều rộng mong muốn",
+  "goalHeight": "Chiều dài mong muốn",
+  "repeat": "Số mũi trong một lần lặp hoa văn (không bắt buộc)",
+  "repeatHint": "Nếu hoa văn lặp lại mỗi 4 mũi, nhập 4. Để trống nếu số mũi không bị giới hạn.",
+  "castOn": "Số mũi",
+  "rowCount": "Số hàng",
+  "actualWidth": "Chiều rộng ước tính",
+  "actualHeight": "Chiều dài ước tính",
+  "positive": "Nhập số lớn hơn 0.",
+  "whole": "Nhập số nguyên dương.",
+  "clear": "Xóa",
+  "example": "Dùng ví dụ"
+}

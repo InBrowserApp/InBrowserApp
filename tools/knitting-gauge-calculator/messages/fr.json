@@ -1,0 +1,21 @@
+{
+  "swatch": "Échantillon",
+  "hint": "Gardez la même unité partout, en cm ou en pouces par exemple. Vous pouvez calculer la largeur ou la longueur séparément.",
+  "stitches": "Mailles comptées",
+  "width": "Largeur mesurée",
+  "rows": "Rangs comptés",
+  "height": "Longueur mesurée",
+  "target": "Dimensions de l’ouvrage",
+  "goalWidth": "Largeur souhaitée",
+  "goalHeight": "Longueur souhaitée",
+  "repeat": "Mailles par motif (facultatif)",
+  "repeatHint": "Pour un motif qui se répète toutes les 4 mailles, saisissez 4. Sinon, laissez vide si le nombre de mailles est libre.",
+  "castOn": "Nombre de mailles",
+  "rowCount": "Nombre de rangs",
+  "actualWidth": "Largeur estimée",
+  "actualHeight": "Longueur estimée",
+  "positive": "Saisissez un nombre supérieur à zéro.",
+  "whole": "Saisissez un entier positif non nul.",
+  "clear": "Effacer",
+  "example": "Charger l’exemple"
+}

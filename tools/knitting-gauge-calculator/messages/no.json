@@ -1,0 +1,21 @@
+{
+  "swatch": "Strikke- eller hekleprøve",
+  "hint": "Bruk samme enhet overalt, for eksempel cm eller tommer. Du kan beregne bredde og lengde hver for seg.",
+  "stitches": "Masker telt",
+  "width": "Målt bredde",
+  "rows": "Pinner eller rader telt",
+  "height": "Målt lengde",
+  "target": "Prosjektstørrelse",
+  "goalWidth": "Ønsket bredde",
+  "goalHeight": "Ønsket lengde",
+  "repeat": "Maskemultippel (valgfritt)",
+  "repeatHint": "For en rapport på 4 masker, oppgi 4. La feltet stå tomt for valgfritt maskeantall.",
+  "castOn": "Antall masker",
+  "rowCount": "Antall pinner eller rader",
+  "actualWidth": "Anslått bredde",
+  "actualHeight": "Anslått lengde",
+  "positive": "Oppgi et tall større enn null.",
+  "whole": "Oppgi et positivt heltall.",
+  "clear": "Tøm",
+  "example": "Last eksempel"
+}

@@ -3218,6 +3218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-crochet-chart-maker",
   },
   {
+    category: "math",
+    name: "Şiş ve tığ işi örgü ölçüsü hesaplayıcı",
+    slug: "knitting-gauge-calculator",
+  },
+  {
     category: "text",
     name: "Koreceyi Latin Harflerine Dönüştürme",
     slug: "korean-romanization",

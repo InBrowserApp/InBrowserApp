@@ -650,6 +650,7 @@
     "@tool/kml-to-csv-converter": "workspace:*",
     "@tool/kml-viewer": "workspace:*",
     "@tool/knitting-crochet-chart-maker": "workspace:*",
+    "@tool/knitting-gauge-calculator": "workspace:*",
     "@tool/korean-romanization": "workspace:*",
     "@tool/kra-viewer": "workspace:*",
     "@tool/ksuid-generator": "workspace:*",

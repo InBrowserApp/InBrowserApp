@@ -1,0 +1,21 @@
+{
+  "swatch": "Sampel gauge",
+  "hint": "Gunakan satuan yang sama, misalnya cm atau inci. Lebar dan panjang dapat dihitung secara terpisah.",
+  "stitches": "Jumlah tusuk yang dihitung",
+  "width": "Lebar yang diukur",
+  "rows": "Jumlah baris yang dihitung",
+  "height": "Panjang yang diukur",
+  "target": "Ukuran proyek",
+  "goalWidth": "Lebar yang diinginkan",
+  "goalHeight": "Panjang yang diinginkan",
+  "repeat": "Jumlah tusuk per pengulangan motif (opsional)",
+  "repeatHint": "Untuk motif berulang tiap 4 tusuk, masukkan 4. Kosongkan jika jumlah tusuk tidak dibatasi.",
+  "castOn": "Jumlah tusuk",
+  "rowCount": "Jumlah baris",
+  "actualWidth": "Perkiraan lebar",
+  "actualHeight": "Perkiraan panjang",
+  "positive": "Masukkan angka lebih besar dari nol.",
+  "whole": "Masukkan bilangan bulat positif.",
+  "clear": "Hapus",
+  "example": "Muat contoh"
+}

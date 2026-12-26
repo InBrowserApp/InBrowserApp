@@ -3218,6 +3218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-crochet-chart-maker",
   },
   {
+    category: "math",
+    name: "Kalkulator Gauge Kait dan Crochet",
+    slug: "knitting-gauge-calculator",
+  },
+  {
     category: "text",
     name: "Penukar Hangul kepada Huruf Rumi",
     slug: "korean-romanization",

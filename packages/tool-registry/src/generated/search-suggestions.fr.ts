@@ -3218,6 +3218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-crochet-chart-maker",
   },
   {
+    category: "math",
+    name: "Calculateur de mailles et de rangs pour le tricot et le crochet",
+    slug: "knitting-gauge-calculator",
+  },
+  {
     category: "text",
     name: "Convertisseur de coréen en alphabet latin",
     slug: "korean-romanization",

@@ -1,0 +1,21 @@
+{
+  "swatch": "編織密度",
+  "hint": "請全程使用相同單位，例如公分或英吋。寬度與長度可分別計算。",
+  "stitches": "量得的針數",
+  "width": "測量寬度",
+  "rows": "量得的行數",
+  "height": "測量長度",
+  "target": "作品尺寸",
+  "goalWidth": "目標寬度",
+  "goalHeight": "目標長度",
+  "repeat": "花樣循環針數（選填）",
+  "repeatHint": "例如每 4 針一個花樣，請輸入 4；針數不受限制則留白。",
+  "castOn": "針數",
+  "rowCount": "行數",
+  "actualWidth": "預估寬度",
+  "actualHeight": "預估長度",
+  "positive": "請輸入大於 0 的數字。",
+  "whole": "請輸入大於 0 的整數。",
+  "clear": "清除",
+  "example": "載入範例"
+}

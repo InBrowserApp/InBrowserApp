@@ -3218,6 +3218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-crochet-chart-maker",
   },
   {
+    category: "math",
+    name: "מחשבון צפיפות סריגה בשתי מסרגות ובמסרגה אחת",
+    slug: "knitting-gauge-calculator",
+  },
+  {
     category: "text",
     name: "ממיר מקוריאנית לאותיות לטיניות",
     slug: "korean-romanization",

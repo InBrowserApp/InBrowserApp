@@ -1,0 +1,21 @@
+{
+  "swatch": "Örgü ölçü örneği",
+  "hint": "Her yerde cm veya inç gibi aynı birimi kullanın. Genişliği ve uzunluğu ayrı ayrı hesaplayabilirsiniz.",
+  "stitches": "Sayılan ilmek",
+  "width": "Ölçülen genişlik",
+  "rows": "Sayılan sıra",
+  "height": "Ölçülen uzunluk",
+  "target": "Proje boyutu",
+  "goalWidth": "Hedef genişlik",
+  "goalHeight": "Hedef uzunluk",
+  "repeat": "İlmek katı (isteğe bağlı)",
+  "repeatHint": "4 ilmeklik tekrar için 4 girin. Herhangi bir ilmek sayısına izin vermek için boş bırakın.",
+  "castOn": "İlmek sayısı",
+  "rowCount": "Sıra sayısı",
+  "actualWidth": "Tahmini genişlik",
+  "actualHeight": "Tahmini uzunluk",
+  "positive": "Sıfırdan büyük bir sayı girin.",
+  "whole": "Pozitif bir tam sayı girin.",
+  "clear": "Temizle",
+  "example": "Örnek yükle"
+}

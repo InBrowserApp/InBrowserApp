@@ -1,0 +1,21 @@
+{
+  "swatch": "게이지",
+  "hint": "cm 등 같은 단위를 사용하세요. 너비와 길이는 각각 따로 계산할 수 있습니다.",
+  "stitches": "측정한 코수",
+  "width": "측정한 너비",
+  "rows": "측정한 단수",
+  "height": "측정한 길이",
+  "target": "완성 치수",
+  "goalWidth": "목표 너비",
+  "goalHeight": "목표 길이",
+  "repeat": "무늬 반복 코수 (선택)",
+  "repeatHint": "4코 반복 무늬라면 4를 입력하세요. 제한이 없으면 비워 두세요.",
+  "castOn": "코수",
+  "rowCount": "단수",
+  "actualWidth": "예상 너비",
+  "actualHeight": "예상 길이",
+  "positive": "0보다 큰 수를 입력하세요.",
+  "whole": "1 이상의 정수를 입력하세요.",
+  "clear": "지우기",
+  "example": "예시 불러오기"
+}

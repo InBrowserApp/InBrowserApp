@@ -3218,6 +3218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-crochet-chart-maker",
   },
   {
+    category: "math",
+    name: "Calcolatore del campione per maglia e uncinetto",
+    slug: "knitting-gauge-calculator",
+  },
+  {
     category: "text",
     name: "Convertitore dal coreano all’alfabeto latino",
     slug: "korean-romanization",
