@@ -1610,6 +1610,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "abc-inventory-analysis",
+    category: "finance",
+    icon: "list-ordered",
+    tags: [
+      "ABC inventory analysis",
+      "ABC classification",
+      "annual consumption value",
+      "SKU ranking",
+      "Pareto",
+      "inventory management",
+      "cycle counting",
+    ],
+    locales: {
+      ar: {
+        name: "تحليل ABC للمخزون",
+        description:
+          "صنّف الأصناف إلى A وB وC حسب قيمة الاستهلاك. الصق صفوف جدول بيانات واضبط النسب التراكمية المستهدفة وصدّر قائمة المخزون المرتبة بصيغة CSV.",
+      },
+      de: {
+        name: "ABC-Analyse für den Lagerbestand",
+        description:
+          "Klassifizieren Sie Artikel nach Verbrauchswert in A, B oder C. Fügen Sie Tabellenzeilen ein, passen Sie kumulierte Prozentgrenzen an und exportieren Sie die sortierte Bestandsliste als CSV.",
+      },
+      en: {
+        name: "ABC Inventory Analysis",
+        description:
+          "Classify SKUs as A, B or C by usage value. Paste spreadsheet rows, adjust cumulative percentage targets and export the ranked inventory list as CSV.",
+      },
+      es: {
+        name: "Análisis ABC de inventario",
+        description:
+          "Clasifica las referencias en A, B o C según su valor de consumo. Pega filas de una hoja de cálculo, ajusta los porcentajes acumulados y exporta la lista ordenada en CSV.",
+      },
+      fr: {
+        name: "Analyse ABC des stocks",
+        description:
+          "Classez les références en A, B ou C selon leur valeur de consommation. Collez des lignes de tableur, ajustez les seuils cumulés et exportez la liste classée au format CSV.",
+      },
+      he: {
+        name: "ניתוח ABC של המלאי",
+        description:
+          "סיווג מק״טים לקטגוריות A, B או C לפי ערך הצריכה. ניתן להדביק שורות מגיליון, לשנות יעדים מצטברים ולייצא את דירוג המלאי כקובץ CSV.",
+      },
+      hi: {
+        name: "ABC इन्वेंटरी विश्लेषण",
+        description:
+          "उपयोग मूल्य के आधार पर SKU को A, B या C में वर्गीकृत करें। स्प्रेडशीट पंक्तियाँ पेस्ट करें, संचयी प्रतिशत लक्ष्य बदलें और क्रमबद्ध सूची CSV में निर्यात करें।",
+      },
+      id: {
+        name: "Analisis ABC Persediaan",
+        description:
+          "Klasifikasikan SKU sebagai A, B, atau C berdasarkan nilai penggunaan. Tempel baris spreadsheet, sesuaikan target persentase kumulatif, dan ekspor peringkat persediaan sebagai CSV.",
+      },
+      it: {
+        name: "Analisi ABC delle scorte",
+        description:
+          "Classifica gli SKU in A, B o C in base al valore di consumo. Incolla le righe di un foglio di calcolo, regola le soglie cumulative ed esporta la lista ordinata in CSV.",
+      },
+      ja: {
+        name: "在庫管理の ABC 分析",
+        description:
+          "使用金額に基づいて SKU を A、B、C に分類します。表計算データを貼り付け、累積比率の目標を調整し、在庫ランキングを CSV で出力できます。",
+      },
+      ko: {
+        name: "ABC 재고 분석",
+        description:
+          "사용 금액에 따라 SKU를 A, B, C 등급으로 분류합니다. 스프레드시트 행을 붙여넣고 누적 비율 목표를 조정한 뒤 재고 순위를 CSV로 내보내세요.",
+      },
+      ms: {
+        name: "Analisis ABC Inventori",
+        description:
+          "Kelaskan SKU sebagai A, B atau C mengikut nilai penggunaan. Tampal baris hamparan, laraskan sasaran peratusan kumulatif dan eksport kedudukan inventori sebagai CSV.",
+      },
+      nl: {
+        name: "ABC-analyse van voorraad",
+        description:
+          "Deel SKU’s in als A, B of C op basis van verbruikswaarde. Plak spreadsheetrijen, pas cumulatieve procentdoelen aan en exporteer de gerangschikte voorraadlijst als CSV.",
+      },
+      no: {
+        name: "ABC-analyse av lager",
+        description:
+          "Klassifiser SKU-er som A, B eller C etter forbruksverdi. Lim inn regnearkrader, juster kumulative prosentmål og eksporter den rangerte lagerlisten som CSV.",
+      },
+      pl: {
+        name: "Analiza ABC zapasów",
+        description:
+          "Klasyfikuj SKU do klas A, B lub C według wartości zużycia. Wklej wiersze arkusza, dostosuj progi skumulowane i wyeksportuj ranking zapasów do CSV.",
+      },
+      pt: {
+        name: "Análise ABC de estoque",
+        description:
+          "Classifique SKUs como A, B ou C pelo valor de consumo. Cole linhas de uma planilha, ajuste os limites percentuais acumulados e exporte a lista ordenada em CSV.",
+      },
+      ru: {
+        name: "ABC-анализ запасов",
+        description:
+          "Распределяйте SKU по классам A, B и C по стоимости потребления. Вставьте строки таблицы, настройте накопленные пороги и выгрузите рейтинг запасов в CSV.",
+      },
+      sv: {
+        name: "ABC-analys av lager",
+        description:
+          "Klassificera artikelnummer som A, B eller C efter förbrukningsvärde. Klistra in kalkylbladsrader, justera kumulativa procentmål och exportera den rangordnade lagerlistan som CSV.",
+      },
+      th: {
+        name: "การวิเคราะห์สินค้าคงคลังแบบ ABC",
+        description:
+          "จัดประเภท SKU เป็น A, B หรือ C ตามมูลค่าการใช้ วางข้อมูลจากสเปรดชีต ปรับเป้าหมายเปอร์เซ็นต์สะสม และส่งออกอันดับสินค้าเป็น CSV",
+      },
+      tr: {
+        name: "ABC Stok Analizi",
+        description:
+          "SKU kayıtlarını kullanım değerine göre A, B veya C olarak sınıflandırın. Tablo satırlarını yapıştırın, kümülatif yüzde hedeflerini ayarlayın ve sıralı stok listesini CSV olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Phân tích ABC hàng tồn kho",
+        description:
+          "Phân loại SKU thành A, B hoặc C theo giá trị sử dụng. Dán các hàng từ bảng tính, điều chỉnh mục tiêu tỷ lệ lũy kế và xuất danh sách xếp hạng dưới dạng CSV.",
+      },
+      "zh-CN": {
+        name: "ABC 库存分析",
+        description:
+          "按耗用金额将 SKU 分为 A、B、C 类。粘贴电子表格数据，调整累计百分比目标，并将库存排名导出为 CSV。",
+      },
+      "zh-TW": {
+        name: "ABC 庫存分析",
+        description:
+          "依耗用金額將 SKU 分為 A、B、C 類。貼上試算表資料，調整累計百分比目標，並將庫存排名匯出為 CSV。",
+      },
+    },
+    relatedTools: [
+      "eoq-calculator",
+      "reorder-point-calculator",
+      "pareto-chart-maker",
+      "csv-editor",
+    ],
+  },
+  {
     slug: "abc-notation-previewer",
     category: "music",
     icon: "list-music",
@@ -178093,6 +178230,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "survey-sample-size-calculator",
       "probability-distribution-calculator",
       "percentage-calculator",
+    ],
+  },
+  "abc-inventory-analysis": {
+    slug: "abc-inventory-analysis",
+    category: "finance",
+    icon: "list-ordered",
+    tags: [
+      "ABC inventory analysis",
+      "ABC classification",
+      "annual consumption value",
+      "SKU ranking",
+      "Pareto",
+      "inventory management",
+      "cycle counting",
+    ],
+    locales: {
+      ar: {
+        name: "تحليل ABC للمخزون",
+        description:
+          "صنّف الأصناف إلى A وB وC حسب قيمة الاستهلاك. الصق صفوف جدول بيانات واضبط النسب التراكمية المستهدفة وصدّر قائمة المخزون المرتبة بصيغة CSV.",
+      },
+      de: {
+        name: "ABC-Analyse für den Lagerbestand",
+        description:
+          "Klassifizieren Sie Artikel nach Verbrauchswert in A, B oder C. Fügen Sie Tabellenzeilen ein, passen Sie kumulierte Prozentgrenzen an und exportieren Sie die sortierte Bestandsliste als CSV.",
+      },
+      en: {
+        name: "ABC Inventory Analysis",
+        description:
+          "Classify SKUs as A, B or C by usage value. Paste spreadsheet rows, adjust cumulative percentage targets and export the ranked inventory list as CSV.",
+      },
+      es: {
+        name: "Análisis ABC de inventario",
+        description:
+          "Clasifica las referencias en A, B o C según su valor de consumo. Pega filas de una hoja de cálculo, ajusta los porcentajes acumulados y exporta la lista ordenada en CSV.",
+      },
+      fr: {
+        name: "Analyse ABC des stocks",
+        description:
+          "Classez les références en A, B ou C selon leur valeur de consommation. Collez des lignes de tableur, ajustez les seuils cumulés et exportez la liste classée au format CSV.",
+      },
+      he: {
+        name: "ניתוח ABC של המלאי",
+        description:
+          "סיווג מק״טים לקטגוריות A, B או C לפי ערך הצריכה. ניתן להדביק שורות מגיליון, לשנות יעדים מצטברים ולייצא את דירוג המלאי כקובץ CSV.",
+      },
+      hi: {
+        name: "ABC इन्वेंटरी विश्लेषण",
+        description:
+          "उपयोग मूल्य के आधार पर SKU को A, B या C में वर्गीकृत करें। स्प्रेडशीट पंक्तियाँ पेस्ट करें, संचयी प्रतिशत लक्ष्य बदलें और क्रमबद्ध सूची CSV में निर्यात करें।",
+      },
+      id: {
+        name: "Analisis ABC Persediaan",
+        description:
+          "Klasifikasikan SKU sebagai A, B, atau C berdasarkan nilai penggunaan. Tempel baris spreadsheet, sesuaikan target persentase kumulatif, dan ekspor peringkat persediaan sebagai CSV.",
+      },
+      it: {
+        name: "Analisi ABC delle scorte",
+        description:
+          "Classifica gli SKU in A, B o C in base al valore di consumo. Incolla le righe di un foglio di calcolo, regola le soglie cumulative ed esporta la lista ordinata in CSV.",
+      },
+      ja: {
+        name: "在庫管理の ABC 分析",
+        description:
+          "使用金額に基づいて SKU を A、B、C に分類します。表計算データを貼り付け、累積比率の目標を調整し、在庫ランキングを CSV で出力できます。",
+      },
+      ko: {
+        name: "ABC 재고 분석",
+        description:
+          "사용 금액에 따라 SKU를 A, B, C 등급으로 분류합니다. 스프레드시트 행을 붙여넣고 누적 비율 목표를 조정한 뒤 재고 순위를 CSV로 내보내세요.",
+      },
+      ms: {
+        name: "Analisis ABC Inventori",
+        description:
+          "Kelaskan SKU sebagai A, B atau C mengikut nilai penggunaan. Tampal baris hamparan, laraskan sasaran peratusan kumulatif dan eksport kedudukan inventori sebagai CSV.",
+      },
+      nl: {
+        name: "ABC-analyse van voorraad",
+        description:
+          "Deel SKU’s in als A, B of C op basis van verbruikswaarde. Plak spreadsheetrijen, pas cumulatieve procentdoelen aan en exporteer de gerangschikte voorraadlijst als CSV.",
+      },
+      no: {
+        name: "ABC-analyse av lager",
+        description:
+          "Klassifiser SKU-er som A, B eller C etter forbruksverdi. Lim inn regnearkrader, juster kumulative prosentmål og eksporter den rangerte lagerlisten som CSV.",
+      },
+      pl: {
+        name: "Analiza ABC zapasów",
+        description:
+          "Klasyfikuj SKU do klas A, B lub C według wartości zużycia. Wklej wiersze arkusza, dostosuj progi skumulowane i wyeksportuj ranking zapasów do CSV.",
+      },
+      pt: {
+        name: "Análise ABC de estoque",
+        description:
+          "Classifique SKUs como A, B ou C pelo valor de consumo. Cole linhas de uma planilha, ajuste os limites percentuais acumulados e exporte a lista ordenada em CSV.",
+      },
+      ru: {
+        name: "ABC-анализ запасов",
+        description:
+          "Распределяйте SKU по классам A, B и C по стоимости потребления. Вставьте строки таблицы, настройте накопленные пороги и выгрузите рейтинг запасов в CSV.",
+      },
+      sv: {
+        name: "ABC-analys av lager",
+        description:
+          "Klassificera artikelnummer som A, B eller C efter förbrukningsvärde. Klistra in kalkylbladsrader, justera kumulativa procentmål och exportera den rangordnade lagerlistan som CSV.",
+      },
+      th: {
+        name: "การวิเคราะห์สินค้าคงคลังแบบ ABC",
+        description:
+          "จัดประเภท SKU เป็น A, B หรือ C ตามมูลค่าการใช้ วางข้อมูลจากสเปรดชีต ปรับเป้าหมายเปอร์เซ็นต์สะสม และส่งออกอันดับสินค้าเป็น CSV",
+      },
+      tr: {
+        name: "ABC Stok Analizi",
+        description:
+          "SKU kayıtlarını kullanım değerine göre A, B veya C olarak sınıflandırın. Tablo satırlarını yapıştırın, kümülatif yüzde hedeflerini ayarlayın ve sıralı stok listesini CSV olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Phân tích ABC hàng tồn kho",
+        description:
+          "Phân loại SKU thành A, B hoặc C theo giá trị sử dụng. Dán các hàng từ bảng tính, điều chỉnh mục tiêu tỷ lệ lũy kế và xuất danh sách xếp hạng dưới dạng CSV.",
+      },
+      "zh-CN": {
+        name: "ABC 库存分析",
+        description:
+          "按耗用金额将 SKU 分为 A、B、C 类。粘贴电子表格数据，调整累计百分比目标，并将库存排名导出为 CSV。",
+      },
+      "zh-TW": {
+        name: "ABC 庫存分析",
+        description:
+          "依耗用金額將 SKU 分為 A、B、C 類。貼上試算表資料，調整累計百分比目標，並將庫存排名匯出為 CSV。",
+      },
+    },
+    relatedTools: [
+      "eoq-calculator",
+      "reorder-point-calculator",
+      "pareto-chart-maker",
+      "csv-editor",
     ],
   },
   "abc-notation-previewer": {

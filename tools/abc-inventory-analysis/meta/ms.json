@@ -1,0 +1,4 @@
+{
+  "name": "Analisis ABC Inventori",
+  "description": "Kelaskan SKU sebagai A, B atau C mengikut nilai penggunaan. Tampal baris hamparan, laraskan sasaran peratusan kumulatif dan eksport kedudukan inventori sebagai CSV."
+}

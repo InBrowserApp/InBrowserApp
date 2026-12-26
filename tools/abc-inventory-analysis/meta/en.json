@@ -1,0 +1,4 @@
+{
+  "name": "ABC Inventory Analysis",
+  "description": "Classify SKUs as A, B or C by usage value. Paste spreadsheet rows, adjust cumulative percentage targets and export the ranked inventory list as CSV."
+}

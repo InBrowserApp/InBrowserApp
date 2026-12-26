@@ -1,0 +1,4 @@
+{
+  "name": "Analiza ABC zapasów",
+  "description": "Klasyfikuj SKU do klas A, B lub C według wartości zużycia. Wklej wiersze arkusza, dostosuj progi skumulowane i wyeksportuj ranking zapasów do CSV."
+}

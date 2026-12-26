@@ -1,0 +1,4 @@
+{
+  "name": "Analisis ABC Persediaan",
+  "description": "Klasifikasikan SKU sebagai A, B, atau C berdasarkan nilai penggunaan. Tempel baris spreadsheet, sesuaikan target persentase kumulatif, dan ekspor peringkat persediaan sebagai CSV."
+}

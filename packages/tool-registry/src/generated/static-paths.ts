@@ -1106,6 +1106,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "abc-inventory-analysis",
+    language: "ar",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "de",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "en",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "es",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "fr",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "he",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "hi",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "id",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "it",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "ja",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "ko",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "ms",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "nl",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "no",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "pl",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "pt",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "ru",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "sv",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "th",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "tr",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "vi",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "zh-CN",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "zh-TW",
+  },
+  {
     slug: "abc-notation-previewer",
     language: "ar",
   },

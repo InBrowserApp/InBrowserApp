@@ -1,0 +1,4 @@
+{
+  "name": "Phân tích ABC hàng tồn kho",
+  "description": "Phân loại SKU thành A, B hoặc C theo giá trị sử dụng. Dán các hàng từ bảng tính, điều chỉnh mục tiêu tỷ lệ lũy kế và xuất danh sách xếp hạng dưới dạng CSV."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "ABC-Analyse für den Lagerbestand",
+  "description": "Klassifizieren Sie Artikel nach Verbrauchswert in A, B oder C. Fügen Sie Tabellenzeilen ein, passen Sie kumulierte Prozentgrenzen an und exportieren Sie die sortierte Bestandsliste als CSV."
+}

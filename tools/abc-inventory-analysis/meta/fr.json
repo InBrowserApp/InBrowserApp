@@ -1,0 +1,4 @@
+{
+  "name": "Analyse ABC des stocks",
+  "description": "Classez les références en A, B ou C selon leur valeur de consommation. Collez des lignes de tableur, ajustez les seuils cumulés et exportez la liste classée au format CSV."
+}
