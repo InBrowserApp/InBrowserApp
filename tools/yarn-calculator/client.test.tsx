@@ -90,3 +90,30 @@ test("copies yardage in the selected label unit and resets the example", async (
   click(m.example)
   expect(screen.getByText("1,188 m")).toBeDefined()
 })
+
+test("shows why a small excess requires another whole skein", async () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Calculator lang="en" messages={m} />)
+  function change(label: string, value: string) {
+    fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  }
+  change(m.width, "9.5")
+  change(m.height, "9.8")
+  change(m.weight, "6.7")
+  change(m.wide, "119")
+  change(m.long, "138")
+  fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  await screen.findByText(m.copied)
+  for (const value of ["1,300.01 g", "14", "99.99 g"]) {
+    expect(screen.getByText(value)).toBeDefined()
+    expect(writeText).toHaveBeenCalledWith(expect.stringContaining(value))
+  }
+  change(m.wide, "9.5")
+  change(m.long, "9.8")
+  change(m.weight, "100")
+  change(m.extra, "0")
+  expect(screen.getByText("100 g")).toBeDefined()
+  expect(screen.getByText("1")).toBeDefined()
+  expect(screen.getByText("0 g")).toBeDefined()
+})

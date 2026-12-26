@@ -4,7 +4,7 @@ import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
-import type Decimal from "decimal.js"
+import Decimal from "decimal.js"
 import { calculate, example, type Field } from "./yarn"
 import type english from "./messages/en.json"
 export type Messages = typeof english
@@ -83,11 +83,15 @@ export default function YarnCalculator({
   }
   const format = new Intl.NumberFormat(lang, { maximumFractionDigits: 2 })
     .format
-  function measure(n: Decimal, suffix = "g") {
+  function measure(
+    n: Decimal,
+    suffix = "g",
+    rounding: Decimal.Rounding = Decimal.ROUND_HALF_UP
+  ) {
     const text =
       n.gt(0) && n.lt("0.01")
         ? "< " + format(0.01)
-        : format(n.toString() as `${number}`)
+        : format(n.toDecimalPlaces(2, rounding).toString() as `${number}`)
     return text + " " + suffix
   }
   const rows: [string, string][] = []
@@ -96,10 +100,13 @@ export default function YarnCalculator({
     if (result.distance) rows.push([m.distance, measure(result.distance, unit)])
     if (result.skeins)
       rows.push([m.skeins, format(result.skeins.toString() as `${number}`)])
-    if (result.left) rows.push([m.left, measure(result.left)])
+    if (result.left)
+      rows.push([m.left, measure(result.left, "g", Decimal.ROUND_FLOOR)])
   }
+  // Avoid showing an exact multiple of the skein weight when a little more is needed.
+  const planned = result ? measure(result.planned, "g", Decimal.ROUND_CEIL) : ""
   const copy = result
-    ? [[m.planned, measure(result.planned)], ...rows]
+    ? [[m.planned, planned], ...rows]
         .map(
           ([k, v]) =>
             k +
@@ -162,7 +169,7 @@ export default function YarnCalculator({
           {result ? (
             <>
               <strong className="text-3xl">
-                <bdi dir="ltr">{measure(result.planned)}</bdi>
+                <bdi dir="ltr">{planned}</bdi>
               </strong>
               {rows.length > 0 && (
                 <dl className="grid gap-3">
