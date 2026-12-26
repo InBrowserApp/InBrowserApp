@@ -32,7 +32,7 @@ test("exports decimal points even with localized input and preserves tiny steps"
   ).toContain("--step--8: 0.00003052rem;")
 })
 test("incomplete or invalid settings yield no CSS", () => {
-  expect(scale({ ...start, base: " " }, "en")).toEqual({ errors: {} })
+  expect(scale({ ...start, base: " " }, "en").css).toBeUndefined()
   expect(scale({ ...start, root: "0", base: "129", ratio: "1" }, "en")).toEqual(
     { errors: { root: "sizeError", base: "sizeError", ratio: "ratioError" } }
   )
@@ -76,4 +76,21 @@ test("caps the preview only, prevents stale copying and resets", () => {
   fireEvent.click(screen.getByText(m.reset))
   expect(screen.getByLabelText(m.base)).toHaveProperty("value", "16")
   expect(screen.getAllByText(m.example)).toHaveLength(7)
+})
+
+test("divides by the scale factor for smaller steps and preserves exact rem values", () => {
+  const { rows, css } = scale({ ...start, base: "12.25", ratio: "1.4" }, "en")
+  expect(rows?.find((row) => row.step === -1)).toEqual({
+    step: -1,
+    px: "8.75",
+    rem: "0.546875",
+  })
+  expect(css).toContain("--step--1: 0.546875rem;")
+})
+test("matches a localized preset by value, even with trailing zeroes", () => {
+  render(<TypeScaleCalculator lang="de" messages={m} />)
+  edit(m.ratio, "1,250")
+  expect(
+    screen.getByRole("button", { name: "1,25" }).getAttribute("aria-pressed")
+  ).toBe("true")
 })

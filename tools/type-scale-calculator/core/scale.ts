@@ -33,16 +33,17 @@ export function scale(settings: ReturnType<typeof defaults>, lang: string) {
   const base = read("base"),
     root = read("root"),
     ratio = read("ratio")
-  if (!base || !root || !ratio) return { errors }
+  if (!base || !root || !ratio) return { errors, ratio }
   const { above, below } = settings
   const rows = Array.from({ length: above + below + 1 }, (_, index) => {
     const step = above - index
-    const size = base.times(ratio.pow(step))
+    const factor = ratio.pow(Math.abs(step))
+    const size = step < 0 ? base.div(factor) : base.times(factor)
     const rem = size.div(root)
     return {
       step,
       px: size.toDP(4).toFixed(),
-      rem: rem.toDP(rem.lt(0.1) ? 8 : 5).toFixed(),
+      rem: rem.toDP(8).toFixed(),
     }
   })
   const css = [
@@ -50,5 +51,5 @@ export function scale(settings: ReturnType<typeof defaults>, lang: string) {
     ...rows.map(({ step, rem }) => `  --step-${step}: ${rem}rem;`),
     "}",
   ].join("\n")
-  return { errors, rows, css }
+  return { errors, ratio, rows, css }
 }

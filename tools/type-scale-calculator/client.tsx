@@ -28,7 +28,7 @@ export default function TypeScaleCalculator({
   const [settings, setSettings] = useState(() => defaults(lang))
   const [sample, setSample] = useState("")
   const [font, setFont] = useState<keyof typeof families>("sans")
-  const { rows, css, errors } = scale(settings, lang)
+  const { rows, css, errors, ratio: scaleRatio } = scale(settings, lang)
   function field(key: Field) {
     const error = errors[key]
     return (
@@ -93,7 +93,7 @@ export default function TypeScaleCalculator({
           >
             {[1.125, 1.2, 1.25, 1.333, 1.5, 1.618].map((value) => {
               const ratio = value.toLocaleString(lang)
-              const active = settings.ratio === ratio
+              const active = scaleRatio?.eq(value) ?? false
               return (
                 <Button
                   key={value}
