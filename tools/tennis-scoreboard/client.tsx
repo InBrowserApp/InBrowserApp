@@ -1,0 +1,281 @@
+import { useEffect, useState } from "react"
+import { Button } from "@workspace/ui/components/ui/button"
+import { Input } from "@workspace/ui/components/ui/input"
+import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
+import { useFullscreenDialog } from "@workspace/ui/lib/use-fullscreen-dialog"
+import {
+  ArrowLeftRight,
+  Maximize2,
+  Minimize2,
+  Plus,
+  TennisBall,
+  RotateCcw,
+  Undo2,
+} from "@workspace/ui/icons"
+import { initial, restore, other, type Player, type Match } from "./core/tennis"
+import { scoreDisplay } from "./score-display"
+import type english from "./messages/en.json"
+
+export type Messages = typeof english
+const storageKey = "tools:tennis-scoreboard"
+export default function TennisScoreboard({
+  messages: m,
+}: {
+  messages: Messages
+}) {
+  const [state, set] = useState<Match | null>(null)
+  const [previous, remember] = useState<Match | null>(null)
+  const [unavailable, setUnavailable] = useState(false)
+  const full = useFullscreenDialog()
+  useEffect(() => {
+    if (unavailable) return
+    function load() {
+      try {
+        set(restore(sessionStorage.getItem(storageKey)))
+        remember(null)
+      } catch {
+        setUnavailable(true)
+        set((current) => current ?? initial)
+      }
+    }
+    load()
+    function resume(event: PageTransitionEvent) {
+      if (event.persisted) load()
+    }
+    window.addEventListener("pageshow", resume)
+    return () => window.removeEventListener("pageshow", resume)
+  }, [unavailable])
+  useEffect(() => {
+    if (!state || unavailable) return
+    try {
+      sessionStorage.setItem(storageKey, JSON.stringify(state))
+    } catch {
+      setUnavailable(true)
+    }
+  }, [state, unavailable])
+
+  const board = state ?? initial
+  const { history, first, swapped } = board
+  const order: Player[] = swapped ? [1, 0] : [0, 1]
+  const {
+    sets,
+    winner,
+    server,
+    finished,
+    fallback,
+    name,
+    setName,
+    point,
+    status,
+    summary,
+  } = scoreDisplay(board, m)
+  function display(expanded: boolean) {
+    return (
+      <fieldset
+        disabled={!state}
+        className={
+          expanded ? "flex h-full min-w-0 flex-col gap-2" : "grid min-w-0 gap-3"
+        }
+        onKeyDownCapture={(e) => {
+          if (
+            e.repeat &&
+            (e.key === "Enter" || e.key === " ") &&
+            e.target instanceof HTMLButtonElement
+          )
+            e.preventDefault()
+        }}
+      >
+        <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
+          <span className="text-muted-foreground">{m.format}</span>
+          <strong className="text-base">{status}</strong>
+        </div>
+        <div
+          className={`grid flex-1 grid-cols-2 gap-2 sm:gap-4 ${expanded ? "portrait:[@media(min-height:44rem)]:grid-cols-1 portrait:[@media(min-height:44rem)]:grid-rows-2" : ""}`}
+        >
+          {order.map((i) => {
+            const value = point(i)
+            return (
+              <div
+                key={i}
+                className={`flex min-w-0 flex-col items-center gap-2 rounded-2xl border p-2 sm:[@media(min-height:28rem)]:p-4 ${i === 0 ? "border-blue-500/30 bg-blue-500/10 text-blue-800 dark:text-blue-200" : "border-orange-500/40 bg-orange-500/10 text-orange-900 dark:text-orange-200"}`}
+              >
+                {expanded ? (
+                  <bdi className="text-center text-xl font-semibold sm:text-3xl">
+                    {name(i)}
+                  </bdi>
+                ) : (
+                  <Input
+                    maxLength={32}
+                    dir="auto"
+                    aria-label={fallback[i]}
+                    autoComplete="off"
+                    placeholder={fallback[i]}
+                    className="h-11 text-center font-semibold placeholder:text-current md:text-xl"
+                    value={board.names[i]}
+                    onChange={(e) => {
+                      const names: Match["names"] = [...board.names]
+                      names[i] = e.target.value.trimStart()
+                      set({ ...board, names })
+                    }}
+                  />
+                )}
+                <span
+                  className={`flex items-center gap-1 text-sm font-semibold ${(winner ?? server) === i ? "" : "invisible"}`}
+                >
+                  <TennisBall className="size-4 shrink-0" />
+                  {finished ? m.winner : m.server}
+                </span>
+                <button
+                  type="button"
+                  className={`flex w-full flex-1 touch-manipulation flex-col items-center justify-center gap-2 rounded-xl font-semibold focus-visible:outline-2 focus-visible:outline-current enabled:hover:bg-background/40 enabled:active:bg-background/70 ${expanded ? "[container-type:size] min-h-24" : "[container-type:inline-size] min-h-36 sm:min-h-48"}`}
+                  disabled={finished}
+                  aria-label={
+                    (finished ? m.setsWon : m.point) +
+                    " · " +
+                    name(i) +
+                    " · " +
+                    value
+                  }
+                  onClick={() => {
+                    remember(null)
+                    set({ ...board, history: history + i })
+                  }}
+                >
+                  <bdi
+                    dir="ltr"
+                    className="leading-none tracking-tight tabular-nums"
+                    style={{
+                      fontSize: `min(${expanded ? "100cqh - 3rem" : "9rem"},${Math.min(76, 120 / value.length)}cqi)`,
+                    }}
+                  >
+                    {value}
+                  </bdi>
+                  <span
+                    className={`inline-flex items-center justify-center gap-1 rounded-xl px-3 py-1 text-sm text-white ${i === 0 ? "bg-blue-700" : "bg-orange-800"}`}
+                  >
+                    {!finished && <Plus className="size-4 shrink-0" />}
+                    {finished ? m.setsWon : m.point}
+                  </span>
+                </button>
+                <div className="flex w-full flex-wrap justify-center gap-x-3 gap-y-1 border-t pt-2 sm:gap-x-6">
+                  {sets.map(({ games, breaker }, n) => (
+                    <div
+                      key={n}
+                      className="grid justify-items-center text-center"
+                    >
+                      <span className="text-xs sm:text-sm">
+                        {setName(n + 1)}
+                      </span>
+                      <bdi
+                        dir="ltr"
+                        className="text-xl font-semibold tabular-nums sm:text-2xl"
+                      >
+                        {games[i]}
+                        {breaker && (
+                          <span className="text-xs"> ({breaker[i]})</span>
+                        )}
+                      </bdi>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )
+          })}
+        </div>
+        <span className="sr-only" role="status">
+          {summary}
+        </span>
+        <div
+          className={`items-stretch justify-center gap-2 ${expanded ? "flex flex-wrap" : "grid grid-cols-2 sm:flex sm:flex-wrap"} [&_button]:h-auto [&_button]:min-h-11 [&_button]:max-w-full [&_button]:whitespace-normal`}
+        >
+          {history ? (
+            <Button
+              variant="outline"
+              onClick={() => set({ ...board, history: history.slice(0, -1) })}
+            >
+              <Undo2 />
+              {m.undo}
+            </Button>
+          ) : (
+            <Button
+              variant="outline"
+              onClick={() => set({ ...board, first: other(first) })}
+            >
+              <TennisBall />
+              {m.switchServer}
+            </Button>
+          )}
+          <Button
+            variant="outline"
+            onClick={() => set({ ...board, swapped: !swapped })}
+          >
+            <ArrowLeftRight />
+            {m.swap}
+          </Button>
+          {expanded ? (
+            <Button variant="outline" onClick={full.close}>
+              <Minimize2 />
+              {m.close}
+            </Button>
+          ) : (
+            <>
+              <ToolCopyButton
+                key={summary}
+                value={summary}
+                size="default"
+                copyLabel={m.copy}
+                copiedLabel={m.copied}
+                failedLabel={m.failed}
+              />
+              <Button onClick={(e) => full.open(e.currentTarget)}>
+                <Maximize2 />
+                {m.open}
+              </Button>
+            </>
+          )}
+          {(history || previous) && (
+            <Button
+              className="col-span-2"
+              variant="ghost"
+              onClick={() => {
+                remember(previous ? null : board)
+                set({
+                  ...board,
+                  first: previous?.first ?? first,
+                  history: previous?.history ?? "",
+                })
+              }}
+            >
+              {previous ? <Undo2 /> : <RotateCcw />}
+              {previous ? m.restore : m.reset}
+            </Button>
+          )}
+        </div>
+      </fieldset>
+    )
+  }
+  return (
+    <div className="grid min-w-0 gap-3 [overflow-wrap:anywhere]">
+      <p className="text-sm text-muted-foreground">{m.hint}</p>
+      {display(false)}
+      {unavailable && (
+        <p role="alert" className="text-sm text-destructive">
+          {m.noStorage}
+        </p>
+      )}
+      <dialog
+        ref={full.dialog}
+        onCancel={full.cancel}
+        aria-label={m.board}
+        className="fixed inset-0 m-0 h-dvh max-h-none w-dvw max-w-none border-0 bg-background p-0 text-foreground"
+      >
+        <div
+          ref={full.surface}
+          className="size-full overflow-auto bg-background p-2 text-foreground sm:[@media(min-height:28rem)]:p-4"
+        >
+          {display(true)}
+        </div>
+      </dialog>
+    </div>
+  )
+}

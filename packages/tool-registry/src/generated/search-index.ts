@@ -151837,6 +151837,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "tennis-scoreboard",
+    category: "games",
+    icon: "tennis-ball",
+    tags: [
+      "tennis scoreboard",
+      "tennis score keeper",
+      "tennis scoring",
+      "tiebreak",
+      "deuce",
+      "singles",
+      "tennis counter",
+    ],
+    locales: {
+      ar: {
+        name: "لوحة نتائج التنس",
+        description:
+          "سجّل نقاط مباراة تنس فردي يفوز بها من يحسم مجموعتين من ثلاث. تابع الأشواط والمجموعات والتعادل والأفضلية وشوط كسر التعادل والمرسل التالي. تراجع عن نقطة أو اعرض النتيجة بملء الشاشة.",
+      },
+      de: {
+        name: "Tennis-Zähltafel",
+        description:
+          "Zähle per Fingertipp ein Tennis-Einzel auf zwei Gewinnsätze. Behalte Punkte, Spiele, Sätze, Einstand, Tiebreak und Aufschlag im Blick. Mit Punktkorrektur und Vollbild.",
+      },
+      en: {
+        name: "Tennis Scoreboard",
+        description:
+          "Tap to keep score in a best-of-three singles match. Track points, games, sets, deuce, tiebreaks and the next server. Undo a point or go full screen.",
+      },
+      es: {
+        name: "Marcador de tenis online",
+        description:
+          "Lleva el marcador de un partido individual al mejor de tres sets. Sigue puntos, juegos, iguales, desempates y turnos de saque. Deshaz un punto o usa la pantalla completa.",
+      },
+      fr: {
+        name: "Tableau de score de tennis",
+        description:
+          "Comptez les points d’un simple en deux sets gagnants. Suivez les jeux, les sets, les égalités, les jeux décisifs et le service. Annulez un point ou passez en plein écran.",
+      },
+      he: {
+        name: "לוח תוצאות לטניס",
+        description:
+          "עקבו בלחיצה אחר משחק יחידים בשיטת הטוב משלוש מערכות. צפו בנקודות, במשחקונים, בשוויון, בשובר השוויון ובתור ההגשה. אפשר לבטל נקודה ולעבור למסך מלא.",
+      },
+      hi: {
+        name: "टेनिस स्कोरबोर्ड",
+        description:
+          "तीन सेट में से दो जीतने वाले सिंगल्स मैच का स्कोर टैप करके रखें। पॉइंट, गेम, सेट, ड्यूस, टाईब्रेक और अगली सर्विस देखें। पिछला पॉइंट हटाएँ या फ़ुल स्क्रीन में देखें।",
+      },
+      id: {
+        name: "Papan Skor Tenis",
+        description:
+          "Catat skor tenis tunggal dengan dua kemenangan set dari maksimal tiga set. Pantau poin, gim, set, deuce, tiebreak, dan giliran servis. Batalkan poin atau gunakan layar penuh.",
+      },
+      it: {
+        name: "Segnapunti tennis online",
+        description:
+          "Tieni il punteggio del singolare al meglio dei tre set. Segui punti, giochi, parità, tie-break e turni di servizio. Annulla un punto o passa a schermo intero.",
+      },
+      ja: {
+        name: "テニススコアボード",
+        description:
+          "3 セットマッチ（2 セット先取）のシングルスをタップで記録。ポイント、ゲーム、セット、デュース、タイブレーク、次のサーバーを確認できます。得点の取り消しと全画面表示にも対応。",
+      },
+      ko: {
+        name: "테니스 점수판",
+        description:
+          "3세트 2선승제 단식 경기의 점수를 탭으로 기록하세요. 포인트, 게임, 세트, 듀스, 타이브레이크와 다음 서버를 확인하고 점수 취소나 전체 화면을 이용할 수 있습니다.",
+      },
+      ms: {
+        name: "Papan Skor Tenis",
+        description:
+          "Catat mata perlawanan perseorangan dengan dua kemenangan set daripada maksimum tiga set. Ikuti mata, permainan, set, deuce, pemecah seri dan giliran servis. Batalkan mata atau gunakan skrin penuh.",
+      },
+      nl: {
+        name: "Tennisscorebord",
+        description:
+          "Houd met één tik de stand bij in het enkelspel om twee gewonnen sets. Volg punten, games, sets, deuce, tiebreaks en de servicebeurt. Maak een punt ongedaan of gebruik volledig scherm.",
+      },
+      no: {
+        name: "Resultattavle for tennis",
+        description:
+          "Trykk for å føre poeng i en singlekamp best av tre sett. Følg poeng, game, sett, deuce, tiebreak og hvem som server. Angre et poeng eller bruk fullskjerm.",
+      },
+      pl: {
+        name: "Tablica wyników tenisa",
+        description:
+          "Zapisuj punkty w singlu do dwóch wygranych setów. Śledź gemy, sety, równowagi, tie-breaki i kolejność serwowania. Cofnij punkt lub włącz pełny ekran.",
+      },
+      pt: {
+        name: "Placar de tênis online",
+        description:
+          "Marque os pontos de uma partida de simples em melhor de três sets. Acompanhe games, sets, iguais, tie-breaks e quem saca. Desfaça um ponto ou use a tela cheia.",
+      },
+      ru: {
+        name: "Табло для большого тенниса",
+        description:
+          "Ведите счёт в одиночном матче до двух выигранных сетов. Следите за очками, геймами, сетами, тай-брейками и подачей. Отменяйте очки или включайте полноэкранный режим.",
+      },
+      sv: {
+        name: "Resultattavla för tennis",
+        description:
+          "Tryck för att räkna poäng i singel bäst av tre set. Följ poäng, game, set, lika, tiebreak och vem som servar. Ångra en poäng eller visa tavlan i helskärm.",
+      },
+      th: {
+        name: "กระดานคะแนนเทนนิส",
+        description:
+          "แตะเพื่อบันทึกคะแนนเทนนิสประเภทเดี่ยวแบบชนะ 2 ใน 3 เซต ติดตามแต้ม เกม เซต ดิวซ์ ไทเบรก และผู้เสิร์ฟคนถัดไป ย้อนแต้มล่าสุดหรือเปิดเต็มหน้าจอได้",
+      },
+      tr: {
+        name: "Tenis Skor Tablosu",
+        description:
+          "İki set kazananın galip geldiği tekler maçında dokunarak skor tutun. Puanları, oyunları, setleri, beraberliği, tie-break’i ve servis sırasını izleyin. Puanı geri alın veya tam ekranı açın.",
+      },
+      vi: {
+        name: "Bảng điểm quần vợt",
+        description:
+          "Chạm để ghi điểm trận tennis đơn thắng hai trong ba set. Theo dõi điểm, game, set, lợi đều, tie-break và lượt giao bóng. Hoàn tác điểm hoặc xem toàn màn hình.",
+      },
+      "zh-CN": {
+        name: "网球计分板",
+        description:
+          "轻点记录三盘两胜制网球单打比分。自动跟踪每分、局数、盘数、平分、占先、抢七和下一分发球方。支持撤销上一分、交换两侧和全屏显示。",
+      },
+      "zh-TW": {
+        name: "網球計分板",
+        description:
+          "輕點記錄三盤兩勝制網球單打比分。自動追蹤每一分、局數、盤數、平分、佔先、搶七與下一分發球方。支援復原上一分、交換兩側及全螢幕顯示。",
+      },
+    },
+  },
+  {
     slug: "test-email-address-generator",
     category: "random",
     icon: "mails",
