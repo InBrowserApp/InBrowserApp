@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณปริมาณน้ำที่เปลี่ยนในตู้ปลา",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "โปรแกรมดูไฟล์อาร์ไคฟ์",
     slug: "archive-viewer",

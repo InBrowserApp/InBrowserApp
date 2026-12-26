@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "Calcolatore per i cambi d’acqua in acquario",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "Visualizzatore di archivi",
     slug: "archive-viewer",
