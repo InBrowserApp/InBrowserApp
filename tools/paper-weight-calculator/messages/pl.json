@@ -1,0 +1,21 @@
+{
+  "size": "Format papieru",
+  "custom": "Własny rozmiar",
+  "unit": "Jednostka rozmiaru",
+  "width": "Szerokość",
+  "height": "Wysokość",
+  "gsm": "Gramatura papieru",
+  "sheets": "Liczba arkuszy",
+  "hint": "Policz fizyczne arkusze. Arkusz z nadrukiem dwustronnym liczy się raz.",
+  "reset": "Przywróć przykład",
+  "total": "Łączna waga papieru",
+  "single": "Waga arkusza",
+  "area": "Łączna powierzchnia",
+  "note": "Tylko papier. Dolicz osobno wagę tuszu, oprawy i opakowania.",
+  "empty": "Wpisz wymiary arkusza, gramaturę i liczbę arkuszy.",
+  "positive": "Wpisz liczbę większą od zera.",
+  "whole": "Wpisz dodatnią liczbę całkowitą.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

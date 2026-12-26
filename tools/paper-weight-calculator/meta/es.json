@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de peso del papel",
+  "description": "Calcula el peso de una hoja o pila a partir del tamaño, gramaje y número de hojas. Usa A4, US Letter o medidas personalizadas y obtén gramos, kg, onzas y libras."
+}

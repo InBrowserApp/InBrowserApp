@@ -1,0 +1,21 @@
+{
+  "size": "Paper size",
+  "custom": "Custom size",
+  "unit": "Size unit",
+  "width": "Width",
+  "height": "Height",
+  "gsm": "Paper grammage",
+  "sheets": "Number of sheets",
+  "hint": "Count physical sheets. Each double-sided sheet counts once.",
+  "reset": "Reset example",
+  "total": "Total paper weight",
+  "single": "Weight per sheet",
+  "area": "Total area",
+  "note": "Paper only. Allow extra weight for ink, binding and packaging.",
+  "empty": "Enter the sheet dimensions, grammage and quantity.",
+  "positive": "Enter a number greater than zero.",
+  "whole": "Enter a positive whole number.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

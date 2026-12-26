@@ -1,0 +1,21 @@
+{
+  "size": "Kağıt boyutu",
+  "custom": "Özel boyut",
+  "unit": "Boyut birimi",
+  "width": "Genişlik",
+  "height": "Yükseklik",
+  "gsm": "Kağıt gramajı",
+  "sheets": "Yaprak sayısı",
+  "hint": "Fiziksel yaprakları sayın. Çift taraflı bir yaprak bir kez sayılır.",
+  "reset": "Örneği sıfırla",
+  "total": "Toplam kağıt ağırlığı",
+  "single": "Yaprak başına ağırlık",
+  "area": "Toplam alan",
+  "note": "Yalnızca kağıt. Mürekkep, cilt ve ambalaj ağırlığını ayrıca ekleyin.",
+  "empty": "Yaprak boyutlarını, gramajı ve adedi girin.",
+  "positive": "Sıfırdan büyük bir sayı girin.",
+  "whole": "Pozitif bir tam sayı girin.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

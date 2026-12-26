@@ -4188,6 +4188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pallet-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Berat Kertas",
+    slug: "paper-weight-calculator",
+  },
+  {
     category: "diagram",
     name: "Pembuat Diagram Pareto",
     slug: "pareto-chart-maker",

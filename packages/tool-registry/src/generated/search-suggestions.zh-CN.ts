@@ -4188,6 +4188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pallet-calculator",
   },
   {
+    category: "math",
+    name: "纸张重量计算器",
+    slug: "paper-weight-calculator",
+  },
+  {
     category: "diagram",
     name: "在线帕累托图生成器",
     slug: "pareto-chart-maker",

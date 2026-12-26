@@ -1,0 +1,21 @@
+{
+  "size": "Papirformat",
+  "custom": "Egendefinert",
+  "unit": "Måleenhet",
+  "width": "Bredde",
+  "height": "Høyde",
+  "gsm": "Papirets gramvekt",
+  "sheets": "Antall ark",
+  "hint": "Tell fysiske ark. Et ark med trykk på begge sider telles én gang.",
+  "reset": "Tilbakestill eksempel",
+  "total": "Total papirvekt",
+  "single": "Vekt per ark",
+  "area": "Totalt areal",
+  "note": "Kun papir. Legg til vekt for blekk, innbinding og emballasje.",
+  "empty": "Oppgi arkmål, gramvekt og antall.",
+  "positive": "Oppgi et tall større enn null.",
+  "whole": "Oppgi et positivt heltall.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

@@ -1,0 +1,21 @@
+{
+  "size": "Ukuran kertas",
+  "custom": "Ukuran khusus",
+  "unit": "Satuan ukuran",
+  "width": "Lebar",
+  "height": "Tinggi",
+  "gsm": "Gramatur kertas",
+  "sheets": "Jumlah lembar",
+  "hint": "Hitung lembar fisik. Kertas yang dicetak dua sisi dihitung sekali.",
+  "reset": "Atur ulang contoh",
+  "total": "Total berat kertas",
+  "single": "Berat per lembar",
+  "area": "Luas total",
+  "note": "Hanya kertas. Tambahkan berat tinta, jilid, dan kemasan.",
+  "empty": "Masukkan dimensi, gramatur, dan jumlah lembar.",
+  "positive": "Masukkan angka lebih dari nol.",
+  "whole": "Masukkan bilangan bulat positif.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

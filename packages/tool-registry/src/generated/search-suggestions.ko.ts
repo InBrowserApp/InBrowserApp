@@ -4188,6 +4188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pallet-calculator",
   },
   {
+    category: "math",
+    name: "종이 무게 계산기",
+    slug: "paper-weight-calculator",
+  },
+  {
     category: "diagram",
     name: "파레토 차트 만들기",
     slug: "pareto-chart-maker",

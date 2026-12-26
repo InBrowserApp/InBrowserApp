@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de poids du papier",
+  "description": "Calculez le poids d’une feuille ou d’une pile selon le format, le grammage et le nombre de feuilles. Utilisez A4, US Letter ou des dimensions personnalisées et obtenez grammes, kg, onces et livres."
+}

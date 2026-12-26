@@ -77006,6 +77006,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "paper-weight-calculator",
+    language: "ar",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "de",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "en",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "es",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "fr",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "he",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "hi",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "id",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "it",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "ja",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "ko",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "ms",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "nl",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "no",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "pl",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "pt",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "ru",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "sv",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "th",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "tr",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "vi",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "paper-weight-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "pareto-chart-maker",
     language: "ar",
   },
