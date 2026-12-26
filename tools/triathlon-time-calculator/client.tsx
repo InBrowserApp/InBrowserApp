@@ -19,16 +19,14 @@ import {
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
-const example: Values = {
-  swim: "1500",
-  bike: "40",
-  run: "10",
+const example = (lang: string): Values => ({
+  ...distances("standard", lang),
   swimPace: "2:00",
   bikeSpeed: "30",
   runPace: "5:00",
   t1: "3:00",
   t2: "2:00",
-}
+})
 const blank: Values = {
   swim: "",
   bike: "",
@@ -40,7 +38,7 @@ const blank: Values = {
   t2: "",
 }
 const metric = { swimPace: 0, bikeSpeed: 0, runPace: 0 }
-const rates = ["swimPace", "bikeSpeed", "runPace"] as const
+const rateOf = { swim: "swimPace", bike: "bikeSpeed", run: "runPace" } as const
 const panel = "grid min-w-0 gap-4 rounded-xl border p-4 sm:p-5"
 const action = "h-auto min-h-10 max-w-full whitespace-normal"
 const select =
@@ -56,11 +54,12 @@ export default function TriathlonCalculator({
   const id = useId()
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
+  const [editing, setEditing] = useState<Field>()
   const [course, setCourse] = useState<Course | "custom">("standard")
-  const [input, set] = useState(example)
+  const [input, set] = useState(() => example(lang))
   const [choices, choose] = useState<Choices>(metric)
   const empty = Object.values(input).every((v) => !v.trim())
-  const { rows, errors } = calculate(input, choices, lang)
+  const { rows, errors } = calculate(input, choices, lang, editing)
   const isolate = (value: string) =>
     lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value
   function unit(key: Rate) {
@@ -69,8 +68,8 @@ export default function TriathlonCalculator({
   const copy = rows
     ? [
         m.finish + " · " + isolate(rows.at(-1)!.elapsed),
-        ...sports.map((s, i) => {
-          const k = rates[i]!
+        ...sports.map((s) => {
+          const k = rateOf[s]
           return (
             m[s] +
             " · " +
@@ -102,6 +101,8 @@ export default function TriathlonCalculator({
             className="h-11 min-w-0 tabular-nums md:text-base"
             dir="ltr"
             inputMode={timed ? "text" : "decimal"}
+            onFocus={() => setEditing(key)}
+            onBlur={() => setEditing(undefined)}
             autoComplete="off"
             aria-invalid={!!error}
             aria-describedby={
@@ -161,7 +162,7 @@ export default function TriathlonCalculator({
               className={action}
               type="button"
               onClick={() => {
-                set(empty ? example : blank)
+                set(empty ? example(lang) : blank)
                 setCourse(empty ? "standard" : "custom")
                 if (empty) choose(metric)
                 document.getElementById(id + "swim")?.focus()
@@ -199,7 +200,9 @@ export default function TriathlonCalculator({
         <p id={id + "hint"} className="text-sm text-muted-foreground">
           {m.hint}
         </p>
-        <div className="grid min-w-0 gap-2">{rates.map(field)}</div>
+        <div className="grid min-w-0 gap-2">
+          {sports.map((s) => field(rateOf[s]))}
+        </div>
         <div className="grid min-w-0 grid-cols-2 gap-2">
           {field("t1")}
           {field("t2")}

@@ -40,9 +40,15 @@ function clock(seconds: number) {
   ].join(":")
 }
 
-export function calculate(input: Values, choices: Choices, lang: string) {
+export function calculate(
+  input: Values,
+  choices: Choices,
+  lang: string,
+  editing?: Field
+) {
   const errors: Partial<Record<Field, Issue>> = {}
   function text(key: Field) {
+    if (input[key].length > 32) return null
     return input[key]
       .trim()
       .replace(/[０-９．，：]/g, (c) => c.normalize("NFKC"))
@@ -52,28 +58,26 @@ export function calculate(input: Values, choices: Choices, lang: string) {
   }
   function number(key: Sport | "bikeSpeed") {
     const raw = text(key)
-    if (!raw) return null
-    const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
+    if (raw === "") return null
+    const parsed =
+      raw && !/e/i.test(raw)
+        ? parseDecimalText(raw, lang, { allowGrouping: false })
+        : null
     const n =
-      parsed.kind === "valid" && !/e/i.test(raw) && raw.length <= 32
+      parsed?.kind === "valid" && !/\.\d{5}/.test(parsed.value)
         ? new D(parsed.value)
         : null
     const speed = key === "bikeSpeed"
-    if (
-      n &&
-      n.dp() <= 4 &&
-      n.gte(speed ? 0.1 : 0.0001) &&
-      n.lte(speed ? 200 : 10000)
-    )
-      return n
+    if (n && n.gte(speed ? 0.1 : 0.0001) && n.lte(speed ? 200 : 10000)) return n
     errors[key] = speed ? "speedError" : "distanceError"
     return null
   }
   function duration(key: "swimPace" | "runPace" | "t1" | "t2") {
     const raw = text(key)
-    if (!raw) return null
+    if (raw === "") return null
     const transition = key === "t1" || key === "t2"
-    const match = /^(\d{1,2}):([0-5]\d)$/.exec(raw)
+    if (raw && editing === key && /^\d{1,2}(?::[0-5]?)?$/.test(raw)) return null
+    const match = raw && /^(\d{1,2}):([0-5]\d)$/.exec(raw)
     if (match) {
       const seconds = Number(match[1]) * 60 + Number(match[2])
       if (transition || seconds > 0) return seconds

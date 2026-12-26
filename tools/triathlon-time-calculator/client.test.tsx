@@ -123,6 +123,30 @@ test("switches course, custom distance and pace units, then clears and resets", 
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByRole("status").textContent).toContain("2:45:00")
 })
+test("waits for a complete clock while typing and rejects oversized pastes", () => {
+  render(<TriathlonCalculator lang="en" messages={m} />)
+  const pace = screen.getByLabelText(m.runPace)
+  fireEvent.focus(pace)
+  for (const value of ["2", "2:", "2:0", "２：０"]) {
+    fireEvent.change(pace, { target: { value } })
+    expect(screen.queryByRole("alert")).toBeNull()
+    expect(screen.queryByRole("table")).toBeNull()
+  }
+  fireEvent.blur(pace)
+  expect(screen.getByRole("alert").textContent).toBe(m.paceError)
+  fireEvent.focus(pace)
+  fireEvent.change(pace, { target: { value: "2:60" } })
+  expect(screen.getByRole("alert").textContent).toBe(m.paceError)
+  expect(plan({ run: "1,00000", bikeSpeed: "30,00000" }, "de").errors).toEqual({
+    run: "distanceError",
+    bikeSpeed: "speedError",
+  })
+  const huge = "２".repeat(10000)
+  expect(plan({ bike: huge, t1: huge }).errors).toEqual({
+    bike: "distanceError",
+    t1: "transitionError",
+  })
+})
 test("copies a race plan with isolated clock values in RTL", async () => {
   const writeText = vi.fn()
   vi.stubGlobal("navigator", { clipboard: { writeText } })
