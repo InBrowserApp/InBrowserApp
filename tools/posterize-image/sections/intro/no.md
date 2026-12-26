@@ -4,8 +4,8 @@ Velg et PNG-, JPEG- eller WebP-bilde eller prøv eksemplet. Start med **4 nivåe
 
 ## Hvor mange farger får bildet?
 
-Verdiene for rødt, grønt og blått rundes hver for seg til nærmeste nivå. Med 4 nivåer kan hver kanal ha verdien 0, 85, 170 eller 255. Eksempel på en RGB-piksel: `(60, 150, 220)` → `(85, 170, 255)`. Det gir **opptil 64 RGB-kombinasjoner**. Det faktiske antallet avhenger av originalen.
+Verdiene for rødt, grønt og blått rundes hver for seg til nærmeste nivå. Med 4 nivåer kan hver kanal ha verdien 0, 85, 170 eller 255. Eksempel på en RGB-piksel: `(60, 150, 220)` → `(85, 170, 255)`. For ugjennomsiktige piksler gir 4 nivåer per kanal **opptil 64 RGB-farger** og 2 nivåer opptil 8.
 
-Selv 2 nivåer kan gi 8 farger. Prøv [dithering i svart-hvitt](../image-dithering/) for et prikkmønster. Vil du redigere banene, kan du [vektorisere bildet](../image-vectorizer/).
+Prøv [dithering i svart-hvitt](../image-dithering/) for et prikkmønster. Vil du redigere banene, kan du [vektorisere bildet](../image-vectorizer/).
 
-PNG-filen beholder pikselmålene og gjennomsiktigheten. Halvgjennomsiktige kanter kan se annerledes ut mot en ny bakgrunn.
+PNG-filen beholder pikselmålene og gjennomsiktigheten. For halvgjennomsiktige piksler kan avrunding i nettleseren endre RGB-verdiene litt. Alfaverdien forblir uendret.

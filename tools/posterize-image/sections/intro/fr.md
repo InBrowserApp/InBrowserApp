@@ -4,8 +4,8 @@ Choisissez une image PNG, JPEG ou WebP ou essayez l’exemple. Pour créer une a
 
 ## Combien de couleurs obtient-on ?
 
-La postérisation, aussi appelée isohélie, arrondit séparément le rouge, le vert et le bleu au niveau le plus proche. Avec 4 niveaux, chaque couche prend la valeur 0, 85, 170 ou 255. Exemple pour un pixel RVB : `(60, 150, 220)` → `(85, 170, 255)`. On obtient **jusqu’à 64 combinaisons RVB** selon l’image de départ.
+La postérisation, aussi appelée isohélie, arrondit séparément le rouge, le vert et le bleu au niveau le plus proche. Avec 4 niveaux, chaque couche prend la valeur 0, 85, 170 ou 255. Exemple pour un pixel RVB : `(60, 150, 220)` → `(85, 170, 255)`. Pour les pixels opaques, 4 niveaux par couche donnent **jusqu’à 64 couleurs RVB**, contre 8 au maximum avec 2 niveaux.
 
-Même avec 2 niveaux, la photo peut contenir 8 couleurs. Pour des points noirs et blancs, essayez le [tramage](../image-dithering/). Pour obtenir des tracés modifiables, [vectorisez le résultat](../image-vectorizer/).
+Pour des points noirs et blancs, essayez le [tramage](../image-dithering/). Pour obtenir des tracés modifiables, [vectorisez le résultat](../image-vectorizer/).
 
-Le PNG conserve les dimensions en pixels et la transparence de l’original. La couleur des contours translucides peut paraître différente sur un autre fond.
+Le PNG conserve les dimensions en pixels et la transparence de l’original. Sur les pixels semi-transparents, les arrondis du navigateur peuvent modifier légèrement les valeurs RVB sans toucher au canal alpha.

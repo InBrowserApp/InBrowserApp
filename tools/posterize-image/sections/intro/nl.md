@@ -4,8 +4,8 @@ Kies een PNG-, JPEG- of WebP-afbeelding of probeer het voorbeeld. Begin voor een
 
 ## Hoeveel kleuren krijg je?
 
-Rood, groen en blauw worden afzonderlijk afgerond naar het dichtstbijzijnde niveau. Bij 4 niveaus zijn de waarden 0, 85, 170 en 255 mogelijk. Voorbeeld van een RGB-pixel: `(60, 150, 220)` → `(85, 170, 255)`. Dat levert **maximaal 64 RGB-combinaties** op. Het werkelijke aantal hangt af van de foto.
+Rood, groen en blauw worden afzonderlijk afgerond naar het dichtstbijzijnde niveau. Bij 4 niveaus zijn de waarden 0, 85, 170 en 255 mogelijk. Voorbeeld van een RGB-pixel: `(60, 150, 220)` → `(85, 170, 255)`. Bij volledig dekkende pixels geven 4 niveaus per kanaal **maximaal 64 RGB-kleuren** en 2 niveaus maximaal 8.
 
-Ook bij 2 niveaus zijn er nog 8 kleuren mogelijk. Gebruik [zwart-witdithering](../image-dithering/) voor een patroon van stippen. Voor bewerkbare paden kun je het resultaat [vectoriseren](../image-vectorizer/).
+Gebruik [zwart-witdithering](../image-dithering/) voor een patroon van stippen. Voor bewerkbare paden kun je het resultaat [vectoriseren](../image-vectorizer/).
 
-De PNG behoudt de oorspronkelijke pixelafmetingen en transparantie. Halfdoorzichtige randen kunnen er op een andere achtergrond anders uitzien.
+De PNG behoudt de oorspronkelijke pixelafmetingen en transparantie. Bij halfdoorzichtige pixels kunnen de RGB-waarden door afronding in de browser iets veranderen. De alfawaarde blijft gelijk.

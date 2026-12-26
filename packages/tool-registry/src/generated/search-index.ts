@@ -112998,7 +112998,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       de: {
         name: "Tontrennung für Bilder",
         description:
-          "Vereinfache Farbverläufe zu klaren Flächen. Wähle die Tonwertstufen pro RGB-Kanal, vergleiche mit dem Original und speichere das PNG in Originalgröße mit Transparenz.",
+          "Vereinfache Farbverläufe zu klaren Flächen. Wähle die Stufen pro RGB-Kanal, vergleiche mit dem Original und speichere das PNG in Originalgröße mit Transparenz.",
       },
       en: {
         name: "Posterize Image",
@@ -113008,12 +113008,12 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       es: {
         name: "Posterizar una imagen",
         description:
-          "Convierte los degradados de una foto en zonas de color uniforme. Ajusta los niveles por canal RGB, compara con el original y descarga un PNG sin perder tamaño ni transparencia.",
+          "Convierte una foto en bloques de color. Ajusta los niveles por canal RGB, compara con el original y descarga el PNG sin perder tamaño ni transparencia.",
       },
       fr: {
         name: "Postériser une image",
         description:
-          "Transformez les dégradés d’une photo en aplats de couleur. Réglez les niveaux par couche RVB, comparez avec l’original et enregistrez le PNG à taille réelle avec sa transparence.",
+          "Transformez une photo en aplats de couleur. Réglez les niveaux par couche RVB, comparez avec l’original et gardez la taille et la transparence dans le PNG.",
       },
       he: {
         name: "פוסטריזציה של תמונה",
@@ -113033,7 +113033,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       it: {
         name: "Posterizzare un’immagine",
         description:
-          "Trasforma le sfumature di una foto in campiture di colore. Regola i livelli per canale RGB, confronta con l’originale e salva il PNG mantenendo dimensioni e trasparenza.",
+          "Trasforma le sfumature in campiture di colore. Regola i livelli RGB, confronta con l’originale e salva il PNG mantenendo dimensioni e trasparenza.",
       },
       ja: {
         name: "画像のポスタリゼーション",
@@ -113048,37 +113048,37 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ms: {
         name: "Kesan Poster pada Imej",
         description:
-          "Tukar peralihan warna foto kepada blok warna sekata. Laraskan aras setiap saluran RGB, bandingkan dengan foto asal dan muat turun PNG dengan saiz dan ketelusan asal.",
+          "Tukar foto kepada blok warna sekata. Laraskan aras setiap saluran RGB, bandingkan dengan foto asal dan muat turun PNG dengan saiz dan ketelusan asal.",
       },
       nl: {
         name: "Afbeelding posteriseren",
         description:
-          "Maak van kleurverlopen in een foto egale kleurvlakken. Kies het aantal niveaus per RGB-kanaal, vergelijk met het origineel en bewaar de PNG met behoud van formaat en transparantie.",
+          "Maak egale kleurvlakken in een foto. Kies de niveaus per RGB-kanaal, vergelijk met het origineel en bewaar de PNG met behoud van formaat en transparantie.",
       },
       no: {
         name: "Posteriser et bilde",
         description:
-          "Gjør fargeoverganger i et foto om til ensfargede felt. Juster nivåene per RGB-kanal, sammenlign med originalen og lagre en PNG med samme størrelse og gjennomsiktighet.",
+          "Gjør et foto om til fargefelt. Juster nivåene per RGB-kanal, sammenlign med originalen og lagre en PNG med samme størrelse og gjennomsiktighet.",
       },
       pl: {
         name: "Posteryzacja obrazu",
         description:
-          "Zamień przejścia tonalne na zdjęciu w jednolite plamy koloru. Ustaw poziomy dla kanałów RGB, porównaj z oryginałem i pobierz PNG z zachowaniem wymiarów i przezroczystości.",
+          "Zamień przejścia tonalne w plamy koloru. Ustaw poziomy kanałów RGB, porównaj z oryginałem i pobierz PNG z zachowaniem wymiarów i przezroczystości.",
       },
       pt: {
         name: "Posterizar imagem",
         description:
-          "Transforme os degradês de uma foto em blocos de cor. Ajuste os níveis por canal RGB, compare com o original e baixe o PNG com as dimensões e a transparência originais.",
+          "Transforme uma foto em blocos de cor. Ajuste os níveis por canal RGB, compare com o original e baixe o PNG com as dimensões e a transparência originais.",
       },
       ru: {
         name: "Постеризация изображения",
         description:
-          "Превратите плавные переходы на фото в однотонные области. Настройте число уровней на канал RGB, сравните с оригиналом и сохраните PNG без изменения размера и прозрачности.",
+          "Превратите градиенты в однотонные области. Задайте число уровней на канал RGB, сравните с оригиналом и сохраните PNG без изменения размера и прозрачности.",
       },
       sv: {
         name: "Färgreducera en bild",
         description:
-          "Gör om toningar i ett foto till enfärgade fält. Justera antalet nivåer per RGB-kanal, jämför med originalet och spara en PNG med samma storlek och genomskinlighet.",
+          "Skapa enfärgade fält i ett foto. Justera nivåerna per RGB-kanal, jämför med originalet och spara en PNG med samma storlek och genomskinlighet.",
       },
       th: {
         name: "ทำภาพให้เป็นสีแบบโปสเตอร์",
@@ -113088,7 +113088,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       tr: {
         name: "Görüntüyü Posterleştir",
         description:
-          "Fotoğraftaki renk geçişlerini düz renk alanlarına dönüştürün. RGB kanallarının düzey sayısını ayarlayın, orijinalle karşılaştırın ve PNG dosyasını boyutlarıyla saydamlığını koruyarak indirin.",
+          "Fotoğrafa poster efekti verin. RGB kanallarının düzeylerini ayarlayın ve orijinalle karşılaştırın. PNG dosyası boyutları ve saydamlığı korur.",
       },
       vi: {
         name: "Tạo hiệu ứng poster cho ảnh",

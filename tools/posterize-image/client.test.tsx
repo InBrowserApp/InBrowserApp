@@ -31,9 +31,10 @@ test("maps each RGB channel independently, preserving alpha and the source", () 
 
 test("every supported setting produces the requested number of ordered levels and keeps both endpoints", () => {
   const ramp = Array.from({ length: 256 }, (_, i) => [i, i, i, i]).flat()
-  const out = pixels(256, ramp)
+  const source = pixels(256, ramp)
   for (let levels = 2; levels <= 32; levels++) {
-    posterizeRows(pixels(256, ramp), levels)(out, 0)
+    const out = pixels(256, Array(ramp.length).fill(0))
+    posterizeRows(source, levels)(out, 0)
     const red = out.data.filter((_, i) => i % 4 === 0)
     expect([...new Set(red)]).toEqual(
       Array.from({ length: levels }, (_, i) =>

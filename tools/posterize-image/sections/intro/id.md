@@ -4,8 +4,8 @@ Pilih gambar PNG, JPEG, atau WebP atau coba contoh yang tersedia. Untuk poster a
 
 ## Berapa banyak warna yang dihasilkan?
 
-Nilai merah, hijau, dan biru masing-masing dibulatkan ke tingkat terdekat. Dengan 4 tingkat, setiap kanal dapat bernilai 0, 85, 170, atau 255. Contoh perubahan satu piksel RGB: `(60, 150, 220)` → `(85, 170, 255)`. Ada **hingga 64 kombinasi RGB**. Jumlah sebenarnya bergantung pada gambar asli.
+Nilai merah, hijau, dan biru masing-masing dibulatkan ke tingkat terdekat. Dengan 4 tingkat, setiap kanal dapat bernilai 0, 85, 170, atau 255. Contoh perubahan satu piksel RGB: `(60, 150, 220)` → `(85, 170, 255)`. Pada piksel yang sepenuhnya opak, 4 tingkat per kanal menghasilkan **hingga 64 warna RGB**, sedangkan 2 tingkat menghasilkan hingga 8 warna.
 
-Dengan 2 tingkat pun masih ada hingga 8 warna. Untuk membuat titik hitam dan putih, coba [dithering gambar](../image-dithering/). Untuk membuat jalur yang bisa diedit, gunakan [vektorisasi gambar](../image-vectorizer/).
+Untuk membuat titik hitam dan putih, coba [dithering gambar](../image-dithering/). Untuk membuat jalur yang bisa diedit, gunakan [vektorisasi gambar](../image-vectorizer/).
 
-PNG mempertahankan dimensi piksel dan transparansi asli. Warna tepi yang semitransparan bisa tampak berbeda pada latar baru.
+PNG mempertahankan dimensi piksel dan transparansi asli. Pembulatan oleh browser dapat sedikit mengubah nilai RGB piksel semitransparan tanpa mengubah nilai alfa.
