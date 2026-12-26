@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för ekonomisk orderkvantitet (EOQ)",
+  "description": "Beräkna ekonomisk orderkvantitet från årsbehov, orderkostnad och lagerhållningskostnad. Hitta billigaste order i hela leverantörsförpackningar och se årskostnader."
+}

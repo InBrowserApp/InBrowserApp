@@ -374,6 +374,7 @@
     "@tool/engine-displacement-calculator": "workspace:*",
     "@tool/env-converter": "workspace:*",
     "@tool/envelope-printer": "workspace:*",
+    "@tool/eoq-calculator": "workspace:*",
     "@tool/epsg-coordinate-transformer": "workspace:*",
     "@tool/epub-metadata-editor": "workspace:*",
     "@tool/epub-reader": "workspace:*",

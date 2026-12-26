@@ -1,0 +1,23 @@
+{
+  "demand": "Demanda anual (unidades)",
+  "ordering": "Coste fijo por pedido",
+  "holding": "Coste anual de almacenamiento por unidad",
+  "pack": "Unidades por paquete (opcional)",
+  "hint": "Usa una moneda. Deja vacío el tamaño del paquete para pedir unidades individuales.",
+  "reset": "Restablecer ejemplo",
+  "quantity": "Unidades por pedido",
+  "ideal": "EOQ teórica",
+  "packs": "Paquetes por pedido",
+  "orders": "Pedidos al año",
+  "average": "Existencias medias (unidades)",
+  "orderCost": "Coste anual de pedidos",
+  "holdCost": "Coste anual de almacenamiento",
+  "total": "Coste anual total",
+  "note": "Incluye costes de pedido y almacenamiento. Excluye compras.",
+  "empty": "Introduce la demanda anual y ambos costes.",
+  "positive": "Introduce un número mayor que cero.",
+  "whole": "Introduce un número entero positivo.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

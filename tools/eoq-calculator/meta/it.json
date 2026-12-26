@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore lotto economico di acquisto (EOQ)",
+  "description": "Calcola il lotto economico da domanda annua, costo d’ordine e costo di mantenimento. Trova la quantità meno costosa in confezioni intere e consulta i costi annuali."
+}

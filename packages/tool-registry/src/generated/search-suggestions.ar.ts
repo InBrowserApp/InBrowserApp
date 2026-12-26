@@ -1838,6 +1838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "finance",
+    name: "حاسبة كمية الطلب الاقتصادية (EOQ)",
+    slug: "eoq-calculator",
+  },
+  {
     category: "geo",
     name: "محوّل إحداثيات EPSG",
     slug: "epsg-coordinate-transformer",

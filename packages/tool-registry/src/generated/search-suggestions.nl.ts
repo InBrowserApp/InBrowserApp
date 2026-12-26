@@ -1838,6 +1838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "finance",
+    name: "Economische bestelhoeveelheid (EOQ) berekenen",
+    slug: "eoq-calculator",
+  },
+  {
     category: "geo",
     name: "EPSG-coördinaten transformeren",
     slug: "epsg-coordinate-transformer",

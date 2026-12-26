@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de quantité économique de commande (EOQ)",
+  "description": "Calculez la quantité économique à partir de la demande annuelle, du coût de commande et du coût de stockage. Trouvez la commande la moins chère en colis entiers et les coûts annuels."
+}

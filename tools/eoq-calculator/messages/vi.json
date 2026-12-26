@@ -1,0 +1,23 @@
+{
+  "demand": "Nhu cầu năm (đơn vị)",
+  "ordering": "Chi phí cố định mỗi đơn hàng",
+  "holding": "Chi phí lưu kho mỗi đơn vị mỗi năm",
+  "pack": "Số đơn vị mỗi gói (không bắt buộc)",
+  "hint": "Dùng cùng loại tiền. Để trống cỡ gói để đặt từng đơn vị.",
+  "reset": "Đặt lại ví dụ",
+  "quantity": "Số đơn vị mỗi đơn hàng",
+  "ideal": "EOQ lý thuyết",
+  "packs": "Số gói mỗi đơn hàng",
+  "orders": "Số đơn hàng mỗi năm",
+  "average": "Tồn kho trung bình (đơn vị)",
+  "orderCost": "Chi phí đặt hàng năm",
+  "holdCost": "Chi phí lưu kho năm",
+  "total": "Tổng chi phí năm",
+  "note": "Chi phí gồm đặt hàng và lưu kho, không gồm mua hàng.",
+  "empty": "Nhập nhu cầu năm và cả hai chi phí.",
+  "positive": "Nhập số lớn hơn 0.",
+  "whole": "Nhập số nguyên dương.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

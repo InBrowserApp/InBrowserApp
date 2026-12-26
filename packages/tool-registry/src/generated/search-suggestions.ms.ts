@@ -1838,6 +1838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "finance",
+    name: "Kalkulator Kuantiti Pesanan Ekonomi (EOQ)",
+    slug: "eoq-calculator",
+  },
+  {
     category: "geo",
     name: "Penukar Sistem Koordinat EPSG",
     slug: "epsg-coordinate-transformer",

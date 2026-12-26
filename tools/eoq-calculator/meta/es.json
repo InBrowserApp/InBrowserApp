@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de cantidad económica de pedido (EOQ)",
+  "description": "Calcula la cantidad económica a partir de demanda anual, coste de pedido y almacenamiento. Encuentra la opción más barata en paquetes completos y consulta los costes anuales."
+}

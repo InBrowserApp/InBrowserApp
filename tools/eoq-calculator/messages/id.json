@@ -1,0 +1,23 @@
+{
+  "demand": "Permintaan tahunan (unit)",
+  "ordering": "Biaya tetap per pesanan",
+  "holding": "Biaya penyimpanan per unit per tahun",
+  "pack": "Unit per kemasan (opsional)",
+  "hint": "Gunakan satu mata uang. Kosongkan ukuran kemasan untuk memesan satuan.",
+  "reset": "Atur ulang contoh",
+  "quantity": "Unit per pesanan",
+  "ideal": "EOQ teoretis",
+  "packs": "Kemasan per pesanan",
+  "orders": "Pesanan per tahun",
+  "average": "Stok rata-rata (unit)",
+  "orderCost": "Biaya pemesanan tahunan",
+  "holdCost": "Biaya penyimpanan tahunan",
+  "total": "Total biaya tahunan",
+  "note": "Biaya mencakup pemesanan dan penyimpanan, bukan pembelian.",
+  "empty": "Masukkan permintaan tahunan dan kedua biaya.",
+  "positive": "Masukkan angka lebih dari nol.",
+  "whole": "Masukkan bilangan bulat positif.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Economic Order Quantity (EOQ) Calculator",
+  "description": "Calculate EOQ from annual demand, ordering cost and holding cost. Find the lowest-cost order in whole supplier packs and see annual inventory costs."
+}

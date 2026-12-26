@@ -1838,6 +1838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "finance",
+    name: "Calculadora de lote econômico de compra (EOQ)",
+    slug: "eoq-calculator",
+  },
+  {
     category: "geo",
     name: "Transformador de coordenadas EPSG",
     slug: "epsg-coordinate-transformer",

@@ -1838,6 +1838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "finance",
+    name: "Kalkulator ekonomicznej wielkości zamówienia (EOQ)",
+    slug: "eoq-calculator",
+  },
+  {
     category: "geo",
     name: "Transformacja współrzędnych EPSG",
     slug: "epsg-coordinate-transformer",

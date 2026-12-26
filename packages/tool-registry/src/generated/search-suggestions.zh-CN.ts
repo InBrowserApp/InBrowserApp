@@ -1838,6 +1838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "finance",
+    name: "经济订货量（EOQ）计算器",
+    slug: "eoq-calculator",
+  },
+  {
     category: "geo",
     name: "EPSG 坐标转换器",
     slug: "epsg-coordinate-transformer",

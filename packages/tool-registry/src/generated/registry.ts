@@ -49301,6 +49301,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "eoq-calculator",
+    category: "finance",
+    icon: "layers",
+    tags: [
+      "EOQ calculator",
+      "economic order quantity",
+      "optimal order quantity",
+      "inventory management",
+      "holding cost",
+      "ordering cost",
+      "pack size",
+      "lot sizing",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كمية الطلب الاقتصادية (EOQ)",
+        description:
+          "احسب كمية الطلب الاقتصادية من الطلب السنوي وتكلفة الطلب والتخزين، وقارن عبوات المورد الكاملة وتكاليف المخزون السنوية.",
+      },
+      de: {
+        name: "Optimale Bestellmenge (EOQ) berechnen",
+        description:
+          "Berechne die optimale Bestellmenge aus Jahresbedarf, Bestellkosten und Lagerkosten. Finde die günstigste Menge in ganzen Lieferantenpackungen und prüfe die jährlichen Kosten.",
+      },
+      en: {
+        name: "Economic Order Quantity (EOQ) Calculator",
+        description:
+          "Calculate EOQ from annual demand, ordering cost and holding cost. Find the lowest-cost order in whole supplier packs and see annual inventory costs.",
+      },
+      es: {
+        name: "Calculadora de cantidad económica de pedido (EOQ)",
+        description:
+          "Calcula la cantidad económica a partir de demanda anual, coste de pedido y almacenamiento. Encuentra la opción más barata en paquetes completos y consulta los costes anuales.",
+      },
+      fr: {
+        name: "Calculateur de quantité économique de commande (EOQ)",
+        description:
+          "Calculez la quantité économique à partir de la demande annuelle, du coût de commande et du coût de stockage. Trouvez la commande la moins chère en colis entiers et les coûts annuels.",
+      },
+      he: {
+        name: "מחשבון כמות הזמנה כלכלית (EOQ)",
+        description:
+          "חשבו EOQ לפי ביקוש שנתי, עלות הזמנה ואחסון. מצאו את ההזמנה הזולה בחבילות ספק שלמות ואת עלויות המלאי השנתיות.",
+      },
+      hi: {
+        name: "आर्थिक ऑर्डर मात्रा (EOQ) कैलकुलेटर",
+        description:
+          "वार्षिक माँग, ऑर्डर लागत और भंडारण लागत से EOQ निकालें। सप्लायर के पूरे पैक में कम लागत वाला ऑर्डर देखें।",
+      },
+      id: {
+        name: "Kalkulator Kuantitas Pesanan Ekonomis (EOQ)",
+        description:
+          "Hitung EOQ dari permintaan tahunan, biaya pemesanan, dan biaya penyimpanan. Temukan pesanan termurah dalam kemasan pemasok utuh.",
+      },
+      it: {
+        name: "Calcolatore lotto economico di acquisto (EOQ)",
+        description:
+          "Calcola il lotto economico da domanda annua, costo d’ordine e costo di mantenimento. Trova la quantità meno costosa in confezioni intere e consulta i costi annuali.",
+      },
+      ja: {
+        name: "経済的発注量（EOQ）計算ツール",
+        description:
+          "年間需要、発注費用、保管費用から経済的発注量を計算します。仕入先の包装単位で発注する場合の最小費用の数量と年間在庫費用を確認できます。",
+      },
+      ko: {
+        name: "경제적 주문량(EOQ) 계산기",
+        description:
+          "연간 수요, 주문 비용과 보유 비용으로 경제적 주문량을 계산합니다. 공급업체의 포장 단위로 주문할 때 비용이 가장 낮은 수량과 연간 재고 비용을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kuantiti Pesanan Ekonomi (EOQ)",
+        description:
+          "Kira EOQ daripada permintaan tahunan, kos pesanan dan kos simpanan. Cari pesanan termurah dalam pek pembekal penuh.",
+      },
+      nl: {
+        name: "Economische bestelhoeveelheid (EOQ) berekenen",
+        description:
+          "Bereken de economische bestelhoeveelheid uit jaarvraag, bestelkosten en voorraadkosten. Vind de goedkoopste bestelling in hele leveranciersverpakkingen en bekijk de jaarkosten.",
+      },
+      no: {
+        name: "Kalkulator for økonomisk bestillingsmengde (EOQ)",
+        description:
+          "Beregn økonomisk bestillingsmengde fra årlig etterspørsel, bestillingskostnad og lagerkostnad. Finn rimeligste bestilling i hele leverandørpakker og se årlige kostnader.",
+      },
+      pl: {
+        name: "Kalkulator ekonomicznej wielkości zamówienia (EOQ)",
+        description:
+          "Oblicz EOQ na podstawie rocznego popytu oraz kosztów zamawiania i utrzymania zapasu. Znajdź najtańsze zamówienie w pełnych opakowaniach dostawcy i sprawdź roczne koszty zapasów.",
+      },
+      pt: {
+        name: "Calculadora de lote econômico de compra (EOQ)",
+        description:
+          "Calcule o lote econômico a partir da demanda anual, custo de pedido e custo de manutenção. Encontre a opção mais barata em pacotes inteiros e veja os custos anuais.",
+      },
+      ru: {
+        name: "Калькулятор экономичного размера заказа (EOQ)",
+        description:
+          "Рассчитайте EOQ по годовому спросу, стоимости оформления заказа и хранения. Найдите заказ с минимальными затратами в целых упаковках поставщика и оцените годовые затраты на запасы.",
+      },
+      sv: {
+        name: "Kalkylator för ekonomisk orderkvantitet (EOQ)",
+        description:
+          "Beräkna ekonomisk orderkvantitet från årsbehov, orderkostnad och lagerhållningskostnad. Hitta billigaste order i hela leverantörsförpackningar och se årskostnader.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณสั่งซื้อประหยัด (EOQ)",
+        description:
+          "คำนวณ EOQ จากความต้องการรายปี ต้นทุนสั่งซื้อและต้นทุนเก็บรักษา พร้อมหาจำนวนแพ็กเต็มที่ต้นทุนต่ำสุด",
+      },
+      tr: {
+        name: "Ekonomik Sipariş Miktarı (EOQ) Hesaplayıcı",
+        description:
+          "Yıllık talep, sipariş ve elde bulundurma maliyetlerinden EOQ hesaplayın. Tedarikçinin tam paketleriyle en düşük maliyetli siparişi ve yıllık stok maliyetlerini görün.",
+      },
+      vi: {
+        name: "Công cụ tính lượng đặt hàng kinh tế (EOQ)",
+        description:
+          "Tính EOQ từ nhu cầu năm, chi phí đặt hàng và lưu kho. Tìm lượng đặt theo gói nguyên của nhà cung cấp có chi phí thấp nhất.",
+      },
+      "zh-CN": {
+        name: "经济订货量（EOQ）计算器",
+        description:
+          "根据年需求量、订货成本和持有成本计算经济订货量。找出按供应商整包装订货时成本最低的数量，并查看年度库存成本。",
+      },
+      "zh-TW": {
+        name: "經濟訂購量（EOQ）計算機",
+        description:
+          "根據年需求量、訂購成本和持有成本計算經濟訂購量。找出依供應商整包裝訂購時成本最低的數量，並查看年度庫存成本。",
+      },
+    },
+    relatedTools: [
+      "reorder-point-calculator",
+      "unit-price-calculator",
+      "break-even-calculator",
+    ],
+  },
+  {
     slug: "epsg-coordinate-transformer",
     category: "geo",
     icon: "globe",
@@ -223848,6 +223985,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "mailing-label-printer",
       "printer-test-page-generator",
       "business-card-maker",
+    ],
+  },
+  "eoq-calculator": {
+    slug: "eoq-calculator",
+    category: "finance",
+    icon: "layers",
+    tags: [
+      "EOQ calculator",
+      "economic order quantity",
+      "optimal order quantity",
+      "inventory management",
+      "holding cost",
+      "ordering cost",
+      "pack size",
+      "lot sizing",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كمية الطلب الاقتصادية (EOQ)",
+        description:
+          "احسب كمية الطلب الاقتصادية من الطلب السنوي وتكلفة الطلب والتخزين، وقارن عبوات المورد الكاملة وتكاليف المخزون السنوية.",
+      },
+      de: {
+        name: "Optimale Bestellmenge (EOQ) berechnen",
+        description:
+          "Berechne die optimale Bestellmenge aus Jahresbedarf, Bestellkosten und Lagerkosten. Finde die günstigste Menge in ganzen Lieferantenpackungen und prüfe die jährlichen Kosten.",
+      },
+      en: {
+        name: "Economic Order Quantity (EOQ) Calculator",
+        description:
+          "Calculate EOQ from annual demand, ordering cost and holding cost. Find the lowest-cost order in whole supplier packs and see annual inventory costs.",
+      },
+      es: {
+        name: "Calculadora de cantidad económica de pedido (EOQ)",
+        description:
+          "Calcula la cantidad económica a partir de demanda anual, coste de pedido y almacenamiento. Encuentra la opción más barata en paquetes completos y consulta los costes anuales.",
+      },
+      fr: {
+        name: "Calculateur de quantité économique de commande (EOQ)",
+        description:
+          "Calculez la quantité économique à partir de la demande annuelle, du coût de commande et du coût de stockage. Trouvez la commande la moins chère en colis entiers et les coûts annuels.",
+      },
+      he: {
+        name: "מחשבון כמות הזמנה כלכלית (EOQ)",
+        description:
+          "חשבו EOQ לפי ביקוש שנתי, עלות הזמנה ואחסון. מצאו את ההזמנה הזולה בחבילות ספק שלמות ואת עלויות המלאי השנתיות.",
+      },
+      hi: {
+        name: "आर्थिक ऑर्डर मात्रा (EOQ) कैलकुलेटर",
+        description:
+          "वार्षिक माँग, ऑर्डर लागत और भंडारण लागत से EOQ निकालें। सप्लायर के पूरे पैक में कम लागत वाला ऑर्डर देखें।",
+      },
+      id: {
+        name: "Kalkulator Kuantitas Pesanan Ekonomis (EOQ)",
+        description:
+          "Hitung EOQ dari permintaan tahunan, biaya pemesanan, dan biaya penyimpanan. Temukan pesanan termurah dalam kemasan pemasok utuh.",
+      },
+      it: {
+        name: "Calcolatore lotto economico di acquisto (EOQ)",
+        description:
+          "Calcola il lotto economico da domanda annua, costo d’ordine e costo di mantenimento. Trova la quantità meno costosa in confezioni intere e consulta i costi annuali.",
+      },
+      ja: {
+        name: "経済的発注量（EOQ）計算ツール",
+        description:
+          "年間需要、発注費用、保管費用から経済的発注量を計算します。仕入先の包装単位で発注する場合の最小費用の数量と年間在庫費用を確認できます。",
+      },
+      ko: {
+        name: "경제적 주문량(EOQ) 계산기",
+        description:
+          "연간 수요, 주문 비용과 보유 비용으로 경제적 주문량을 계산합니다. 공급업체의 포장 단위로 주문할 때 비용이 가장 낮은 수량과 연간 재고 비용을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kuantiti Pesanan Ekonomi (EOQ)",
+        description:
+          "Kira EOQ daripada permintaan tahunan, kos pesanan dan kos simpanan. Cari pesanan termurah dalam pek pembekal penuh.",
+      },
+      nl: {
+        name: "Economische bestelhoeveelheid (EOQ) berekenen",
+        description:
+          "Bereken de economische bestelhoeveelheid uit jaarvraag, bestelkosten en voorraadkosten. Vind de goedkoopste bestelling in hele leveranciersverpakkingen en bekijk de jaarkosten.",
+      },
+      no: {
+        name: "Kalkulator for økonomisk bestillingsmengde (EOQ)",
+        description:
+          "Beregn økonomisk bestillingsmengde fra årlig etterspørsel, bestillingskostnad og lagerkostnad. Finn rimeligste bestilling i hele leverandørpakker og se årlige kostnader.",
+      },
+      pl: {
+        name: "Kalkulator ekonomicznej wielkości zamówienia (EOQ)",
+        description:
+          "Oblicz EOQ na podstawie rocznego popytu oraz kosztów zamawiania i utrzymania zapasu. Znajdź najtańsze zamówienie w pełnych opakowaniach dostawcy i sprawdź roczne koszty zapasów.",
+      },
+      pt: {
+        name: "Calculadora de lote econômico de compra (EOQ)",
+        description:
+          "Calcule o lote econômico a partir da demanda anual, custo de pedido e custo de manutenção. Encontre a opção mais barata em pacotes inteiros e veja os custos anuais.",
+      },
+      ru: {
+        name: "Калькулятор экономичного размера заказа (EOQ)",
+        description:
+          "Рассчитайте EOQ по годовому спросу, стоимости оформления заказа и хранения. Найдите заказ с минимальными затратами в целых упаковках поставщика и оцените годовые затраты на запасы.",
+      },
+      sv: {
+        name: "Kalkylator för ekonomisk orderkvantitet (EOQ)",
+        description:
+          "Beräkna ekonomisk orderkvantitet från årsbehov, orderkostnad och lagerhållningskostnad. Hitta billigaste order i hela leverantörsförpackningar och se årskostnader.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณสั่งซื้อประหยัด (EOQ)",
+        description:
+          "คำนวณ EOQ จากความต้องการรายปี ต้นทุนสั่งซื้อและต้นทุนเก็บรักษา พร้อมหาจำนวนแพ็กเต็มที่ต้นทุนต่ำสุด",
+      },
+      tr: {
+        name: "Ekonomik Sipariş Miktarı (EOQ) Hesaplayıcı",
+        description:
+          "Yıllık talep, sipariş ve elde bulundurma maliyetlerinden EOQ hesaplayın. Tedarikçinin tam paketleriyle en düşük maliyetli siparişi ve yıllık stok maliyetlerini görün.",
+      },
+      vi: {
+        name: "Công cụ tính lượng đặt hàng kinh tế (EOQ)",
+        description:
+          "Tính EOQ từ nhu cầu năm, chi phí đặt hàng và lưu kho. Tìm lượng đặt theo gói nguyên của nhà cung cấp có chi phí thấp nhất.",
+      },
+      "zh-CN": {
+        name: "经济订货量（EOQ）计算器",
+        description:
+          "根据年需求量、订货成本和持有成本计算经济订货量。找出按供应商整包装订货时成本最低的数量，并查看年度库存成本。",
+      },
+      "zh-TW": {
+        name: "經濟訂購量（EOQ）計算機",
+        description:
+          "根據年需求量、訂購成本和持有成本計算經濟訂購量。找出依供應商整包裝訂購時成本最低的數量，並查看年度庫存成本。",
+      },
+    },
+    relatedTools: [
+      "reorder-point-calculator",
+      "unit-price-calculator",
+      "break-even-calculator",
     ],
   },
   "epsg-coordinate-transformer": {

@@ -1,0 +1,4 @@
+{
+  "name": "Optimale Bestellmenge (EOQ) berechnen",
+  "description": "Berechne die optimale Bestellmenge aus Jahresbedarf, Bestellkosten und Lagerkosten. Finde die günstigste Menge in ganzen Lieferantenpackungen und prüfe die jährlichen Kosten."
+}

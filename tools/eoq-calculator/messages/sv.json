@@ -1,0 +1,23 @@
+{
+  "demand": "Årsbehov (enheter)",
+  "ordering": "Fast kostnad per order",
+  "holding": "Lagerhållningskostnad per enhet och år",
+  "pack": "Enheter per förpackning (valfritt)",
+  "hint": "Använd en valuta. Lämna förpackningsstorleken tom för att beställa enstaka enheter.",
+  "reset": "Återställ exempel",
+  "quantity": "Enheter per order",
+  "ideal": "Teoretisk EOQ",
+  "packs": "Förpackningar per order",
+  "orders": "Order per år",
+  "average": "Genomsnittligt lager (enheter)",
+  "orderCost": "Årlig orderkostnad",
+  "holdCost": "Årlig lagerhållningskostnad",
+  "total": "Total årskostnad",
+  "note": "Kostnaderna omfattar order och lagerhållning. Inköp ingår inte.",
+  "empty": "Ange årsbehov och båda kostnaderna.",
+  "positive": "Ange ett tal större än noll.",
+  "whole": "Ange ett positivt heltal.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

@@ -1838,6 +1838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "finance",
+    name: "Economic Order Quantity (EOQ) Calculator",
+    slug: "eoq-calculator",
+  },
+  {
     category: "geo",
     name: "EPSG Coordinate Transformer",
     slug: "epsg-coordinate-transformer",

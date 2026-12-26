@@ -1838,6 +1838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "finance",
+    name: "Kalkulator for økonomisk bestillingsmengde (EOQ)",
+    slug: "eoq-calculator",
+  },
+  {
     category: "geo",
     name: "EPSG-koordinattransformasjon",
     slug: "epsg-coordinate-transformer",
