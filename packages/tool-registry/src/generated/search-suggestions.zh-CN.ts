@@ -5553,6 +5553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "document",
+    name: "签到表生成器",
+    slug: "sign-in-sheet-generator",
+  },
+  {
     category: "pdf",
     name: "签署 PDF",
     slug: "sign-pdf",

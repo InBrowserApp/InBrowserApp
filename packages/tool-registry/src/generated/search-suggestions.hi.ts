@@ -5553,6 +5553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "document",
+    name: "उपस्थिति पत्रक बनाएँ",
+    slug: "sign-in-sheet-generator",
+  },
+  {
     category: "pdf",
     name: "PDF पर हस्ताक्षर करें",
     slug: "sign-pdf",

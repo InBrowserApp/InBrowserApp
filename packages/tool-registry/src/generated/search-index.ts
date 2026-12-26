@@ -144449,6 +144449,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "sign-in-sheet-generator",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "file-pen-line",
+    tags: [
+      "sign-in sheet",
+      "sign in sheet template",
+      "attendance sheet",
+      "meeting sign-in",
+      "visitor log",
+      "sign out sheet",
+      "event registration",
+      "printable PDF",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ ورقة الحضور",
+        description:
+          "أنشئ ورقة حضور قابلة للطباعة لاجتماع أو فصل أو فعالية. عدّل عناوين الأعمدة وحدد عدد الصفوف واطبعها أو احفظها بصيغة PDF على ورق A4 أو US Letter.",
+      },
+      de: {
+        name: "Anwesenheitsliste erstellen",
+        description:
+          "Erstellen Sie eine druckbare Anwesenheitsliste für ein Meeting, einen Kurs oder eine Veranstaltung. Passen Sie Spalten und Zeilenzahl an und drucken oder speichern Sie ein PDF in A4 oder US Letter.",
+      },
+      en: {
+        name: "Sign-In Sheet Generator",
+        description:
+          "Make a printable sign-in sheet for a meeting, class or event. Edit column headings, set the number of rows and print or save a PDF on A4 or US Letter.",
+      },
+      es: {
+        name: "Crear hoja de asistencia",
+        description:
+          "Crea una hoja de asistencia imprimible para una reunión, clase o evento. Edita las columnas y el número de filas e imprime o guarda un PDF en formato A4 o US Letter.",
+      },
+      fr: {
+        name: "Créer une feuille de présence",
+        description:
+          "Créez une feuille de présence imprimable pour une réunion, un cours ou un événement. Modifiez les colonnes et le nombre de lignes, puis imprimez ou enregistrez un PDF au format A4 ou US Letter.",
+      },
+      he: {
+        name: "יצירת גיליון נוכחות",
+        description:
+          "יצירת גיליון נוכחות להדפסה לפגישה, לשיעור או לאירוע. אפשר לערוך את כותרות העמודות, לקבוע את מספר השורות ולהדפיס או לשמור כקובץ PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "उपस्थिति पत्रक बनाएँ",
+        description:
+          "बैठक, कक्षा या कार्यक्रम के लिए प्रिंट करने योग्य उपस्थिति पत्रक बनाएँ। कॉलम के शीर्षक बदलें, पंक्तियों की संख्या तय करें और A4 या US Letter पर प्रिंट करें या PDF सहेजें।",
+      },
+      id: {
+        name: "Pembuat Daftar Hadir",
+        description:
+          "Buat daftar hadir siap cetak untuk rapat, kelas, atau acara. Ubah judul kolom, atur jumlah baris, lalu cetak atau simpan sebagai PDF pada kertas A4 atau US Letter.",
+      },
+      it: {
+        name: "Crea foglio presenze",
+        description:
+          "Crea un foglio presenze stampabile per una riunione, una lezione o un evento. Modifica le colonne e il numero di righe, poi stampa o salva un PDF in formato A4 o US Letter.",
+      },
+      ja: {
+        name: "受付名簿ジェネレーター",
+        description:
+          "会議、授業、イベント用の印刷できる受付名簿を作成します。列見出しと行数を設定し、A4 または US Letter で印刷、PDF 保存できます。",
+      },
+      ko: {
+        name: "서명부 생성기",
+        description:
+          "회의, 수업 또는 행사에 사용할 인쇄용 서명부를 만드세요. 열 제목과 행 수를 설정하고 A4 또는 US Letter로 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Senarai Kehadiran",
+        description:
+          "Buat senarai kehadiran untuk mesyuarat, kelas atau acara yang boleh dicetak. Edit tajuk lajur, tetapkan bilangan baris dan cetak atau simpan PDF pada kertas A4 atau US Letter.",
+      },
+      nl: {
+        name: "Presentielijst maken",
+        description:
+          "Maak een afdrukbare presentielijst voor een vergadering, les of evenement. Pas de kolommen en het aantal rijen aan en druk af of sla een pdf op in A4- of US Letter-formaat.",
+      },
+      no: {
+        name: "Lag oppmøteliste",
+        description:
+          "Lag en utskriftsklar oppmøteliste for et møte, en klasse eller et arrangement. Endre kolonneoverskrifter og antall rader, og skriv ut eller lagre en PDF i A4 eller US Letter.",
+      },
+      pl: {
+        name: "Generator listy obecności",
+        description:
+          "Utwórz listę obecności do wydruku na spotkanie, zajęcia lub wydarzenie. Zmień nagłówki kolumn, ustaw liczbę wierszy i wydrukuj listę albo zapisz PDF na papierze A4 lub US Letter.",
+      },
+      pt: {
+        name: "Criar folha de presenças",
+        description:
+          "Crie uma folha de presenças imprimível para uma reunião, aula ou evento. Edite as colunas e o número de linhas e imprima ou guarde um PDF em A4 ou US Letter.",
+      },
+      ru: {
+        name: "Создать лист регистрации",
+        description:
+          "Создайте лист регистрации для встречи, занятия или мероприятия. Измените заголовки столбцов, задайте число строк и распечатайте лист или сохраните PDF на бумаге A4 или US Letter.",
+      },
+      sv: {
+        name: "Skapa närvarolista",
+        description:
+          "Skapa en utskrivbar närvarolista för ett möte, en lektion eller ett evenemang. Ändra kolumnrubriker och antal rader och skriv ut eller spara en PDF i A4 eller US Letter.",
+      },
+      th: {
+        name: "เครื่องมือสร้างใบลงชื่อ",
+        description:
+          "สร้างใบลงชื่อสำหรับการประชุม ชั้นเรียน หรือกิจกรรมที่พร้อมพิมพ์ แก้ไขหัวคอลัมน์ กำหนดจำนวนแถว และพิมพ์หรือบันทึก PDF บนกระดาษ A4 หรือ US Letter",
+      },
+      tr: {
+        name: "İmza Listesi Oluşturucu",
+        description:
+          "Toplantı, ders veya etkinlik için yazdırılabilir bir imza listesi oluşturun. Sütun başlıklarını düzenleyin, satır sayısını belirleyin ve A4 veya US Letter üzerinde yazdırın ya da PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Công cụ tạo bảng điểm danh",
+        description:
+          "Tạo bảng điểm danh có thể in cho cuộc họp, lớp học hoặc sự kiện. Sửa tiêu đề cột, đặt số dòng và in hoặc lưu PDF trên khổ A4 hay US Letter.",
+      },
+      "zh-CN": {
+        name: "签到表生成器",
+        description:
+          "为会议、课程或活动制作可打印的签到表。编辑列标题、设置行数，并以 A4 或美式 Letter 纸张打印或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "簽到表產生器",
+        description:
+          "製作適用於會議、課程或活動的可列印簽到表。編輯欄位標題、設定列數，並以 A4 或美式 Letter 列印或儲存為 PDF。",
+      },
+    },
+  },
+  {
     slug: "sign-pdf",
     category: "pdf",
     icon: "signature",

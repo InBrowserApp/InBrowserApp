@@ -5553,6 +5553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "document",
+    name: "Skapa närvarolista",
+    slug: "sign-in-sheet-generator",
+  },
+  {
     category: "pdf",
     name: "Signera PDF",
     slug: "sign-pdf",

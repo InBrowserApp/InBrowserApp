@@ -1117,6 +1117,7 @@
     "@tool/sheet-music-editor": "workspace:*",
     "@tool/shopify-product-csv-validator": "workspace:*",
     "@tool/shot-list-editor": "workspace:*",
+    "@tool/sign-in-sheet-generator": "workspace:*",
     "@tool/sign-pdf": "workspace:*",
     "@tool/significant-figures-calculator": "workspace:*",
     "@tool/similar-photo-finder": "workspace:*",
