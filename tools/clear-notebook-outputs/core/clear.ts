@@ -83,16 +83,12 @@ export async function clearNotebook(file: File): Promise<Reply> {
       keys.add(key)
       if (key === "widgets" && scopes.length === 2 && path()[0] === "metadata")
         widgetStart = start
-      if (
-        scopes.length !== 3 ||
-        (key !== "outputs" && key !== "execution_count")
-      )
-        return
+      if (scopes.length !== 3 || key !== "outputs") return
       const [root, index] = path()
       if (root !== "cells" || typeof index !== "number") return
       const cell = cells[index]
       if (cell.cell_type !== "code") return
-      if (key === "outputs" && cell.outputs.length) {
+      if (cell.outputs.length) {
         outputs += cell.outputs.length
         outputStart = text.indexOf("[", start + length)
       }
