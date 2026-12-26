@@ -27,10 +27,8 @@ export default function ListCombinationGenerator({
   const [lists, setLists] = useState(sample.map((text, id) => ({ text, id })))
   const [separator, setSeparator] = useState("-")
   const filled = lists.some((list) => list.text)
-  const result = combine(
-    lists.map((list) => list.text),
-    separator
-  )
+  const inputs = lists.map((list) => list.text)
+  const result = combine(inputs, separator)
   const output = result?.output
   const label = (template: string, n: number) =>
     template.replace("{n}", n.toLocaleString(lang))
@@ -148,6 +146,7 @@ export default function ListCombinationGenerator({
           </h2>
           <div className="grid w-full min-w-0 grid-cols-2 gap-2 sm:flex sm:w-auto">
             <ToolCopyButton
+              key={output ? JSON.stringify([separator, ...inputs]) : ""}
               size="default"
               variant="default"
               className={button}

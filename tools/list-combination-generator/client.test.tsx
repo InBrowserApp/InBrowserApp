@@ -107,3 +107,22 @@ test("edits lists, focuses the added field and recovers from empty and oversized
   expect(screen.queryByRole("alert")).toBeNull()
   expect(screen.getByLabelText(m.separator)).toHaveProperty("value", "-")
 })
+
+test("clears copy feedback when the same number of rows changes", async () => {
+  const write = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
+  try {
+    render(<Client lang="en" messages={m} />)
+    click(m.copy)
+    await screen.findByRole("button", { name: m.copied })
+    fill("List 1", "Red\nBlue")
+    click(m.copy)
+    await screen.findByRole("button", { name: m.copied })
+    expect(write).toHaveBeenLastCalledWith(
+      "Red-S\nRed-M\nRed-L\nBlue-S\nBlue-M\nBlue-L"
+    )
+    fill(m.separator, "/")
+    expect(button(m.copy)).toBeTruthy()
+  } finally {
+    write.mockRestore()
+  }
+})
