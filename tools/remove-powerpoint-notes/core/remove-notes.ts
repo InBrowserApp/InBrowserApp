@@ -126,7 +126,7 @@ async function cleanManifest(entry: FileEntry, files: Map<string, FileEntry>) {
   return { xml, removed: pages.size, omit }
 }
 
-async function cleanReferences(entry: FileEntry) {
+async function cleanReferences(entry: FileEntry, omit: Set<string>) {
   const xml = await parse(entry)
   if (entry.filename === "docProps/app.xml") {
     const count = xml.getElementsByTagNameNS("*", "Notes").item(0)
@@ -135,7 +135,19 @@ async function cleanReferences(entry: FileEntry) {
     return xml
   }
   const links = officeLinks(xml, "notesSlide")
-  for (const link of links) link.parentNode!.removeChild(link)
+  for (const link of links) {
+    // Relationship targets are relative to the source part, not its _rels directory.
+    const source = entry.filename.replace(/(^|\/)_rels\//, "$1")
+    const target = link.getAttribute("Target")
+    if (
+      !target ||
+      !omit.has(
+        new URL(target, "https://pptx.invalid/" + source).pathname.slice(1)
+      )
+    )
+      throw new Error("Unaccounted notes page")
+    link.parentNode!.removeChild(link)
+  }
   return links.length ? xml : undefined
 }
 
@@ -182,7 +194,7 @@ export async function removeNotes(file: File): Promise<Reply> {
         path === manifest
           ? xml
           : path.endsWith(".rels") || path === "docProps/app.xml"
-            ? await cleanReferences(entry)
+            ? await cleanReferences(entry, omit)
             : undefined
       if (edited) {
         const body = new XMLSerializer().serializeToString(edited)

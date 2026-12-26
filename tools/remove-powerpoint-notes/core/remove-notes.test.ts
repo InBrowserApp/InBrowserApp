@@ -193,3 +193,18 @@ test("does not export a partial cleanup when a custom notes part uses a default 
   })
   expect(await removeNotes(file)).toBe("failed")
 })
+
+test("rejects partial cleanup when a notes link points to a retained part", async () => {
+  const file = await deck({
+    [rels]: link("notesSlide", "../custom/private.xml"),
+    "ppt/custom/private.xml": "<notes>private speaker script</notes>",
+  })
+  expect(await removeNotes(file)).toBe("failed")
+  expect(
+    await removeNotes(
+      await deck({
+        [rels]: link("notesSlide", "/" + notes),
+      })
+    )
+  ).toMatchObject({ removed: 1 })
+})
