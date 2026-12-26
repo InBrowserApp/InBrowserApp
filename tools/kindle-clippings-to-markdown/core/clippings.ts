@@ -12,11 +12,12 @@ function literal(text: string) {
           // Obsidian hides text between pairs of percent signs in reading view.
           if (token === "%%") return "\\%\\%"
           // Keep escapes for adjacent tags and citations out of the link.
-          if (
-            /^https?:/i.test(token) &&
-            /[<>[\]\\\x60]/.test(text.charAt(offset + token.length))
-          )
-            return "<" + token + ">"
+          if (/[<>[\]\\\x60]/.test(text.charAt(offset + token.length))) {
+            // Without an explicit scheme, keep the address as literal text.
+            return /^www\./i.test(token)
+              ? token.replace(".", "\\.")
+              : "<" + token + ">"
+          }
           return token
         }
       )

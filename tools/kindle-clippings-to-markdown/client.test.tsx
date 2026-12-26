@@ -130,6 +130,8 @@ test("leaves bare links intact and escapes underline headings and adjacent HTML"
 })
 
 test("keeps citations outside URLs and Obsidian comments visible", () => {
+  const cited = parse("A\n- Note\n\nwww.example.org/a_b[1]")!.books!
+  expect(markdown(cited, "").text).toContain("www\\.example.org/a_b\\[1\\]")
   const url = "https://example.org/a%20b"
   const { books } = parse("A\n- Note\n\n" + url + "[1] 50% %%visible%%")!
   expect(markdown(books!, "").text).toContain(
