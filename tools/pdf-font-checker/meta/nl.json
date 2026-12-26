@@ -1,0 +1,4 @@
+{
+  "name": "PDF-lettertypen controleren",
+  "description": "Controleer welke lettertypen in een PDF zijn ingesloten. Vind niet-ingesloten lettertypen per pagina, bekijk subsetprefixen en ToUnicode-tabellen en kopieer een rapport in je browser."
+}

@@ -4019,6 +4019,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Comprobar fuentes de PDF",
+    slug: "pdf-font-checker",
+  },
+  {
+    category: "pdf",
     name: "Rellenar formularios PDF",
     slug: "pdf-form-filler",
   },

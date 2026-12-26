@@ -4019,6 +4019,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Kiểm tra phông chữ PDF",
+    slug: "pdf-font-checker",
+  },
+  {
+    category: "pdf",
     name: "Điền biểu mẫu PDF",
     slug: "pdf-form-filler",
   },

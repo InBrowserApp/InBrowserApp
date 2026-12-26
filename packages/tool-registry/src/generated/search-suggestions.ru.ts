@@ -4019,6 +4019,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Проверка шрифтов PDF",
+    slug: "pdf-font-checker",
+  },
+  {
+    category: "pdf",
     name: "Заполнить PDF-форму",
     slug: "pdf-form-filler",
   },

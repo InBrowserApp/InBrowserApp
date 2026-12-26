@@ -73878,6 +73878,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pdf-font-checker",
+    language: "ar",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "de",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "en",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "es",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "fr",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "he",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "hi",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "id",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "it",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "ja",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "ko",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "ms",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "nl",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "no",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "pl",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "pt",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "ru",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "sv",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "th",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "tr",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "vi",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "zh-CN",
+  },
+  {
+    slug: "pdf-font-checker",
+    language: "zh-TW",
+  },
+  {
     slug: "pdf-form-filler",
     language: "ar",
   },

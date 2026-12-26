@@ -4019,6 +4019,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF 글꼴 검사기",
+    slug: "pdf-font-checker",
+  },
+  {
+    category: "pdf",
     name: "PDF 양식 채우기",
     slug: "pdf-form-filler",
   },

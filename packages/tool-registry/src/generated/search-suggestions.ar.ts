@@ -4019,6 +4019,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "فاحص خطوط PDF",
+    slug: "pdf-font-checker",
+  },
+  {
+    category: "pdf",
     name: "تعبئة نماذج PDF",
     slug: "pdf-form-filler",
   },

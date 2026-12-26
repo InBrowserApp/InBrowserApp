@@ -1,0 +1,4 @@
+{
+  "name": "Comprobar fuentes de PDF",
+  "description": "Comprueba qué fuentes están incrustadas en un PDF. Busca las fuentes no incrustadas por página, examina los prefijos de subconjunto y mapas ToUnicode y copia un informe en el navegador."
+}

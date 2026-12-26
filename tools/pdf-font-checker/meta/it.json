@@ -1,0 +1,4 @@
+{
+  "name": "Controllo font PDF",
+  "description": "Controlla quali font sono incorporati in un PDF. Trova i font non incorporati per pagina, esamina prefissi dei sottoinsiemi e mappe ToUnicode e copia un rapporto nel browser."
+}
