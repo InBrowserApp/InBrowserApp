@@ -69795,6 +69795,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "inclined-plane-calculator",
+    category: "science",
+    icon: "triangle",
+    tags: [
+      "inclined plane calculator",
+      "incline",
+      "ramp",
+      "friction",
+      "normal force",
+      "free body diagram",
+      "gravity",
+      "acceleration",
+      "physics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المستوى المائل",
+        description:
+          "اكتشف هل ينزلق جسم على منحدر. اضبط الزاوية والاحتكاك واعرض مخطط القوى والقوة العمودية والمحصلة والتسارع.",
+      },
+      de: {
+        name: "Schiefe-Ebene-Rechner",
+        description:
+          "Prüfe, ob ein Block eine schiefe Ebene hinabrutscht. Sieh Kräfte, Normalkraft und Beschleunigung bei Winkel und Reibung.",
+      },
+      en: {
+        name: "Inclined Plane Calculator",
+        description:
+          "Find out whether a block will slide down a ramp. Adjust the angle and friction to see a force diagram, normal force, net force and acceleration.",
+      },
+      es: {
+        name: "Calculadora de plano inclinado",
+        description:
+          "Comprueba si un bloque desliza por una rampa. Ajusta ángulo y fricción para ver fuerzas, fuerza normal, fuerza neta y aceleración.",
+      },
+      fr: {
+        name: "Calculatrice de plan incliné",
+        description:
+          "Déterminez si un bloc glisse sur une pente. Réglez angle et frottement pour voir les forces, la normale, la résultante et l’accélération.",
+      },
+      he: {
+        name: "מחשבון מישור משופע",
+        description:
+          "בדקו אם גוף יחליק במורד. שנו זווית וחיכוך לצפייה בתרשים כוחות, כוח נורמלי, כוח שקול ותאוצה.",
+      },
+      hi: {
+        name: "आनत तल कैलकुलेटर",
+        description:
+          "जानें ब्लॉक ढलान पर फिसलेगा या नहीं। कोण और घर्षण बदलकर बल आरेख, अभिलंब बल, परिणामी बल और त्वरण देखें।",
+      },
+      id: {
+        name: "Kalkulator Bidang Miring",
+        description:
+          "Cari tahu apakah balok meluncur menuruni bidang. Atur sudut dan gesekan untuk melihat diagram gaya, gaya normal, gaya netto, dan percepatan.",
+      },
+      it: {
+        name: "Calcolatrice piano inclinato",
+        description:
+          "Scopri se un blocco scivola su un piano. Regola angolo e attrito per vedere forze, forza normale, risultante e accelerazione.",
+      },
+      ja: {
+        name: "斜面計算機",
+        description:
+          "物体が斜面を滑り落ちるか確認します。角度と摩擦を調整し、力の図、垂直抗力、合力、加速度を表示します。",
+      },
+      ko: {
+        name: "빗면 계산기",
+        description:
+          "물체가 빗면을 미끄러져 내려가는지 확인합니다. 각도와 마찰을 조절해 힘 그림, 수직항력, 알짜힘과 가속도를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Satah Condong",
+        description:
+          "Ketahui sama ada blok menggelongsor menuruni cerun. Laraskan sudut dan geseran untuk melihat rajah daya, daya normal, daya paduan dan pecutan.",
+      },
+      nl: {
+        name: "Hellend vlak calculator",
+        description:
+          "Bekijk of een blok een helling afglijdt en zie krachten, normaalkracht en versnelling bij hoek en wrijving.",
+      },
+      no: {
+        name: "Skråplankalkulator",
+        description:
+          "Finn ut om en kloss glir ned et skråplan, og se krefter, normalkraft og akselerasjon ved valgt vinkel og friksjon.",
+      },
+      pl: {
+        name: "Kalkulator równi pochyłej",
+        description:
+          "Sprawdź, czy klocek zsunie się po równi, i zobacz siły, siłę nacisku oraz przyspieszenie.",
+      },
+      pt: {
+        name: "Calculadora de plano inclinado",
+        description:
+          "Descubra se um bloco desliza em uma rampa. Ajuste ângulo e atrito para ver forças, força normal, resultante e aceleração.",
+      },
+      ru: {
+        name: "Калькулятор наклонной плоскости",
+        description:
+          "Узнайте, соскользнёт ли брусок по наклонной плоскости, и посмотрите силы, нормальную реакцию и ускорение.",
+      },
+      sv: {
+        name: "Lutande plan-kalkylator",
+        description:
+          "Se om en kloss glider nedför ett lutande plan och granska krafter, normalkraft och acceleration.",
+      },
+      th: {
+        name: "เครื่องคำนวณพื้นเอียง",
+        description:
+          "ตรวจว่าบล็อกจะไถลลงทางลาดหรือไม่ ปรับมุมและแรงเสียดทานเพื่อดูแผนภาพแรง แรงปฏิกิริยาตั้งฉาก แรงลัพธ์และความเร่ง",
+      },
+      tr: {
+        name: "Eğik Düzlem Hesaplayıcı",
+        description:
+          "Bir bloğun eğik düzlemde kayıp kaymayacağını bulun. Açıyı ve sürtünmeyi ayarlayıp kuvvetleri, normal kuvveti, net kuvveti ve ivmeyi görün.",
+      },
+      vi: {
+        name: "Máy tính mặt phẳng nghiêng",
+        description:
+          "Xác định vật có trượt xuống dốc không. Điều chỉnh góc và ma sát để xem sơ đồ lực, phản lực pháp tuyến, hợp lực và gia tốc.",
+      },
+      "zh-CN": {
+        name: "斜面计算器",
+        description:
+          "判断物块是否沿斜面下滑。调整角度和摩擦系数，查看受力图、法向力、合力和加速度。",
+      },
+      "zh-TW": {
+        name: "斜面計算機",
+        description:
+          "判斷物塊是否沿斜面下滑。調整角度和摩擦係數，查看受力圖、正向力、合力和加速度。",
+      },
+    },
+  },
+  {
     slug: "inflation-calculator",
     category: "finance",
     icon: "coins",

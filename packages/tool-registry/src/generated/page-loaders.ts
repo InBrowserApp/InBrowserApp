@@ -666,6 +666,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "image-watermark": () => import("@tool/image-watermark/page"),
   "images-to-cbz-converter": () => import("@tool/images-to-cbz-converter/page"),
   "imei-validator": () => import("@tool/imei-validator/page"),
+  "inclined-plane-calculator": () =>
+    import("@tool/inclined-plane-calculator/page"),
   "inflation-calculator": () => import("@tool/inflation-calculator/page"),
   "intel-hex-to-bin": () => import("@tool/intel-hex-to-bin/page"),
   "interleave-pdf-pages": () => import("@tool/interleave-pdf-pages/page"),
