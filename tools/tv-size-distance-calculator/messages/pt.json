@@ -1,0 +1,22 @@
+{
+  "setup": "TV e assento",
+  "distance": "Distância de visualização",
+  "unit": "Unidade de distância",
+  "diagonal": "Diagonal da TV",
+  "sizes": "Tamanhos comuns de TV",
+  "hint": "Meça dos seus olhos até a tela. Insira um ou os dois valores.",
+  "results": "Guia de visualização",
+  "size": "Tamanho de TV para esta distância",
+  "seating": "Distância para esta TV",
+  "panel": "Largura × altura da tela",
+  "angle": "Ângulo de visão horizontal",
+  "reference": "Para uma tela plana 16:9. O intervalo vai de 30° para o uso diário a 40° para uma imagem mais imersiva.",
+  "empty": "Insira uma distância de visualização ou um tamanho de TV.",
+  "positive": "Insira um número maior que zero.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "inches": "Polegadas"
+}

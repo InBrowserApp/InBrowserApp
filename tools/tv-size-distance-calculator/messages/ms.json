@@ -1,0 +1,22 @@
+{
+  "setup": "TV dan tempat duduk",
+  "distance": "Jarak tontonan",
+  "unit": "Unit jarak",
+  "diagonal": "Pepenjuru TV",
+  "sizes": "Saiz TV lazim",
+  "hint": "Ukur jarak dari mata ke skrin. Masukkan salah satu atau kedua-dua nilai.",
+  "results": "Panduan tontonan",
+  "size": "Saiz TV pada jarak ini",
+  "seating": "Jarak duduk untuk TV ini",
+  "panel": "Lebar × tinggi skrin",
+  "angle": "Sudut pandangan mendatar",
+  "reference": "Untuk skrin rata 16:9. Julat ini merangkumi 30° untuk tontonan harian hingga 40° untuk pengalaman yang lebih mengasyikkan.",
+  "empty": "Masukkan jarak tontonan atau saiz TV.",
+  "positive": "Masukkan nombor yang lebih besar daripada sifar.",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "inches": "Inci"
+}

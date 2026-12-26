@@ -1,0 +1,22 @@
+{
+  "setup": "TV dan tempat duduk",
+  "distance": "Jarak pandang",
+  "unit": "Satuan jarak",
+  "diagonal": "Diagonal TV",
+  "sizes": "Ukuran TV umum",
+  "hint": "Ukur jarak dari mata ke layar. Masukkan salah satu atau kedua nilai.",
+  "results": "Panduan menonton",
+  "size": "Ukuran TV pada jarak ini",
+  "seating": "Jarak duduk untuk TV ini",
+  "panel": "Lebar × tinggi layar",
+  "angle": "Sudut pandang horizontal",
+  "reference": "Untuk layar datar 16:9. Rentang mencakup 30° untuk tontonan sehari-hari hingga 40° untuk pengalaman yang lebih imersif.",
+  "empty": "Masukkan jarak pandang atau ukuran TV.",
+  "positive": "Masukkan angka lebih besar dari nol.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "inches": "Inci"
+}

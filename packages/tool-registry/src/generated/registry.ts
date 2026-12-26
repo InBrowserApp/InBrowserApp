@@ -151543,6 +151543,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "tv-size-distance-calculator",
+    category: "device",
+    secondaryCategories: ["math"],
+    icon: "monitor",
+    tags: [
+      "TV size calculator",
+      "TV viewing distance",
+      "how far to sit from TV",
+      "horizontal field of view",
+      "TV dimensions",
+      "home theater",
+      "16:9",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة حجم التلفزيون ومسافة المشاهدة",
+        description:
+          "اختر حجم التلفزيون المناسب لمسافة جلوسك أو احسب مسافة المشاهدة لشاشة بنسبة 16:9. قارن أبعاد الشاشة وزاوية المشاهدة الأفقية.",
+      },
+      de: {
+        name: "TV-Größe und Sitzabstand berechnen",
+        description:
+          "Welche TV-Größe passt zu deinem Sitzabstand? Berechne den Abstand zum 16:9-Fernseher und vergleiche Bildschirmmaße und horizontalen Blickwinkel.",
+      },
+      en: {
+        name: "TV Size & Viewing Distance Calculator",
+        description:
+          "Choose a TV size for your viewing distance or see how far to sit from a 16:9 TV. Compare screen dimensions and horizontal viewing angles.",
+      },
+      es: {
+        name: "Calculadora de tamaño de TV y distancia de visionado",
+        description:
+          "Elige el tamaño del televisor según la distancia al sofá. Calcula a qué distancia sentarte y compara las dimensiones de la pantalla 16:9 y el ángulo de visión.",
+      },
+      fr: {
+        name: "Calculateur de taille de TV et de distance de visionnage",
+        description:
+          "Quelle taille de TV choisir selon le recul du canapé ? Calculez la distance de visionnage, les dimensions de l’écran 16:9 et l’angle de vision horizontal.",
+      },
+      he: {
+        name: "מחשבון גודל טלוויזיה ומרחק צפייה",
+        description:
+          "בחרו גודל טלוויזיה לפי מרחק הישיבה או בדקו מאיזה מרחק לצפות במסך 16:9. השוו את ממדי המסך ואת זווית הצפייה האופקית.",
+      },
+      hi: {
+        name: "टीवी आकार और देखने की दूरी कैलकुलेटर",
+        description:
+          "सोफ़े की दूरी के हिसाब से टीवी का आकार चुनें या जानें कि 16:9 टीवी से कितनी दूर बैठें। स्क्रीन की चौड़ाई, ऊँचाई और क्षैतिज व्यूइंग एंगल की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Ukuran TV dan Jarak Pandang",
+        description:
+          "Temukan ukuran TV sesuai jarak sofa atau jarak duduk untuk TV 16:9. Bandingkan lebar layar dan sudut pandang horizontal.",
+      },
+      it: {
+        name: "Calcolatore delle dimensioni TV e della distanza di visione",
+        description:
+          "Scegli la dimensione del televisore in base alla distanza dal divano. Calcola la distanza di visione, le misure dello schermo 16:9 e l’angolo di visione orizzontale.",
+      },
+      ja: {
+        name: "テレビサイズ・視聴距離計算機",
+        description:
+          "ソファまでの距離に合うテレビサイズや、16:9 テレビの視聴距離を調べます。画面の幅と水平視野角を比較できます。",
+      },
+      ko: {
+        name: "TV 크기 및 시청 거리 계산기",
+        description:
+          "소파까지의 거리에 맞는 TV 크기나 16:9 TV의 시청 거리를 알아보세요. 화면 너비와 수평 시야각을 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Saiz TV dan Jarak Tontonan",
+        description:
+          "Cari saiz TV berdasarkan jarak sofa atau jarak duduk untuk TV 16:9. Bandingkan lebar skrin dan sudut pandangan mendatar.",
+      },
+      nl: {
+        name: "Calculator voor tv-formaat en kijkafstand",
+        description:
+          "Welk tv-formaat past bij je kijkafstand? Bereken hoe ver je van een 16:9-tv kunt zitten en vergelijk de schermafmetingen en de horizontale kijkhoek.",
+      },
+      no: {
+        name: "Kalkulator for TV-størrelse og seeravstand",
+        description:
+          "Finn en TV-størrelse som passer avstanden til sofaen, eller se hvor langt fra en 16:9-TV du kan sitte. Sammenlign skjermmål og horisontale synsvinkler.",
+      },
+      pl: {
+        name: "Kalkulator rozmiaru telewizora i odległości oglądania",
+        description:
+          "Dobierz rozmiar telewizora do odległości od kanapy lub sprawdź, jak daleko usiąść od ekranu 16:9. Porównaj wymiary ekranu i poziomy kąt widzenia.",
+      },
+      pt: {
+        name: "Calculadora de tamanho de TV e distância de visualização",
+        description:
+          "Escolha o tamanho da TV pela distância do sofá ou veja a que distância se sentar de uma TV 16:9. Compare as dimensões da tela e o ângulo de visão horizontal.",
+      },
+      ru: {
+        name: "Калькулятор диагонали телевизора и расстояния просмотра",
+        description:
+          "Подберите диагональ телевизора по расстоянию до дивана или узнайте, как далеко сидеть от экрана 16:9. Сравните размеры экрана и горизонтальный угол обзора.",
+      },
+      sv: {
+        name: "Kalkylator för tv-storlek och tittavstånd",
+        description:
+          "Vilken tv-storlek passar avståndet till soffan? Beräkna tittavståndet för en 16:9-tv och jämför skärmmått och horisontella synvinklar.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดทีวีและระยะห่างในการรับชม",
+        description:
+          "ค้นหาขนาดทีวีที่เหมาะกับระยะจากโซฟา หรือระยะนั่งชมทีวี 16:9 เปรียบเทียบความกว้างหน้าจอและมุมมองแนวนอน",
+      },
+      tr: {
+        name: "TV Boyutu ve İzleme Mesafesi Hesaplayıcı",
+        description:
+          "Oturma mesafenize uygun TV boyutunu seçin veya 16:9 bir TV için izleme mesafesini hesaplayın. Ekran ölçülerini ve yatay izleme açısını karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính kích thước TV và khoảng cách xem",
+        description:
+          "Tìm kích thước TV phù hợp với khoảng cách từ ghế sofa hoặc xem nên ngồi cách TV 16:9 bao xa. So sánh chiều rộng màn hình và góc nhìn ngang.",
+      },
+      "zh-CN": {
+        name: "电视尺寸与观看距离计算器",
+        description:
+          "沙发离电视 2.5 米，选多少英寸？输入观看距离估算适合的 16:9 电视尺寸，或按电视尺寸计算座位距离和屏幕宽高。两项都填可查看水平视角。",
+      },
+      "zh-TW": {
+        name: "電視尺寸與觀看距離計算機",
+        description:
+          "沙發離電視 2.5 公尺，該選幾吋？依觀看距離估算適合的 16:9 電視尺寸，或輸入電視尺寸計算座位距離與螢幕寬高。兩項都填可查看水平視角。",
+      },
+    },
+    relatedGroups: ["display-tests"],
+    relatedTools: [
+      "screen-size-ppi-calculator",
+      "projector-throw-distance-calculator",
+      "room-layout-planner",
+      "aspect-ratio-calculator",
+    ],
+  },
+  {
     slug: "two-sample-t-test-calculator",
     category: "math",
     icon: "chart-bar",
@@ -319319,6 +319458,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "pdf-bleed-checker",
       "printer-test-page-generator",
       "pdf-viewer",
+    ],
+  },
+  "tv-size-distance-calculator": {
+    slug: "tv-size-distance-calculator",
+    category: "device",
+    secondaryCategories: ["math"],
+    icon: "monitor",
+    tags: [
+      "TV size calculator",
+      "TV viewing distance",
+      "how far to sit from TV",
+      "horizontal field of view",
+      "TV dimensions",
+      "home theater",
+      "16:9",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة حجم التلفزيون ومسافة المشاهدة",
+        description:
+          "اختر حجم التلفزيون المناسب لمسافة جلوسك أو احسب مسافة المشاهدة لشاشة بنسبة 16:9. قارن أبعاد الشاشة وزاوية المشاهدة الأفقية.",
+      },
+      de: {
+        name: "TV-Größe und Sitzabstand berechnen",
+        description:
+          "Welche TV-Größe passt zu deinem Sitzabstand? Berechne den Abstand zum 16:9-Fernseher und vergleiche Bildschirmmaße und horizontalen Blickwinkel.",
+      },
+      en: {
+        name: "TV Size & Viewing Distance Calculator",
+        description:
+          "Choose a TV size for your viewing distance or see how far to sit from a 16:9 TV. Compare screen dimensions and horizontal viewing angles.",
+      },
+      es: {
+        name: "Calculadora de tamaño de TV y distancia de visionado",
+        description:
+          "Elige el tamaño del televisor según la distancia al sofá. Calcula a qué distancia sentarte y compara las dimensiones de la pantalla 16:9 y el ángulo de visión.",
+      },
+      fr: {
+        name: "Calculateur de taille de TV et de distance de visionnage",
+        description:
+          "Quelle taille de TV choisir selon le recul du canapé ? Calculez la distance de visionnage, les dimensions de l’écran 16:9 et l’angle de vision horizontal.",
+      },
+      he: {
+        name: "מחשבון גודל טלוויזיה ומרחק צפייה",
+        description:
+          "בחרו גודל טלוויזיה לפי מרחק הישיבה או בדקו מאיזה מרחק לצפות במסך 16:9. השוו את ממדי המסך ואת זווית הצפייה האופקית.",
+      },
+      hi: {
+        name: "टीवी आकार और देखने की दूरी कैलकुलेटर",
+        description:
+          "सोफ़े की दूरी के हिसाब से टीवी का आकार चुनें या जानें कि 16:9 टीवी से कितनी दूर बैठें। स्क्रीन की चौड़ाई, ऊँचाई और क्षैतिज व्यूइंग एंगल की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Ukuran TV dan Jarak Pandang",
+        description:
+          "Temukan ukuran TV sesuai jarak sofa atau jarak duduk untuk TV 16:9. Bandingkan lebar layar dan sudut pandang horizontal.",
+      },
+      it: {
+        name: "Calcolatore delle dimensioni TV e della distanza di visione",
+        description:
+          "Scegli la dimensione del televisore in base alla distanza dal divano. Calcola la distanza di visione, le misure dello schermo 16:9 e l’angolo di visione orizzontale.",
+      },
+      ja: {
+        name: "テレビサイズ・視聴距離計算機",
+        description:
+          "ソファまでの距離に合うテレビサイズや、16:9 テレビの視聴距離を調べます。画面の幅と水平視野角を比較できます。",
+      },
+      ko: {
+        name: "TV 크기 및 시청 거리 계산기",
+        description:
+          "소파까지의 거리에 맞는 TV 크기나 16:9 TV의 시청 거리를 알아보세요. 화면 너비와 수평 시야각을 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Saiz TV dan Jarak Tontonan",
+        description:
+          "Cari saiz TV berdasarkan jarak sofa atau jarak duduk untuk TV 16:9. Bandingkan lebar skrin dan sudut pandangan mendatar.",
+      },
+      nl: {
+        name: "Calculator voor tv-formaat en kijkafstand",
+        description:
+          "Welk tv-formaat past bij je kijkafstand? Bereken hoe ver je van een 16:9-tv kunt zitten en vergelijk de schermafmetingen en de horizontale kijkhoek.",
+      },
+      no: {
+        name: "Kalkulator for TV-størrelse og seeravstand",
+        description:
+          "Finn en TV-størrelse som passer avstanden til sofaen, eller se hvor langt fra en 16:9-TV du kan sitte. Sammenlign skjermmål og horisontale synsvinkler.",
+      },
+      pl: {
+        name: "Kalkulator rozmiaru telewizora i odległości oglądania",
+        description:
+          "Dobierz rozmiar telewizora do odległości od kanapy lub sprawdź, jak daleko usiąść od ekranu 16:9. Porównaj wymiary ekranu i poziomy kąt widzenia.",
+      },
+      pt: {
+        name: "Calculadora de tamanho de TV e distância de visualização",
+        description:
+          "Escolha o tamanho da TV pela distância do sofá ou veja a que distância se sentar de uma TV 16:9. Compare as dimensões da tela e o ângulo de visão horizontal.",
+      },
+      ru: {
+        name: "Калькулятор диагонали телевизора и расстояния просмотра",
+        description:
+          "Подберите диагональ телевизора по расстоянию до дивана или узнайте, как далеко сидеть от экрана 16:9. Сравните размеры экрана и горизонтальный угол обзора.",
+      },
+      sv: {
+        name: "Kalkylator för tv-storlek och tittavstånd",
+        description:
+          "Vilken tv-storlek passar avståndet till soffan? Beräkna tittavståndet för en 16:9-tv och jämför skärmmått och horisontella synvinklar.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดทีวีและระยะห่างในการรับชม",
+        description:
+          "ค้นหาขนาดทีวีที่เหมาะกับระยะจากโซฟา หรือระยะนั่งชมทีวี 16:9 เปรียบเทียบความกว้างหน้าจอและมุมมองแนวนอน",
+      },
+      tr: {
+        name: "TV Boyutu ve İzleme Mesafesi Hesaplayıcı",
+        description:
+          "Oturma mesafenize uygun TV boyutunu seçin veya 16:9 bir TV için izleme mesafesini hesaplayın. Ekran ölçülerini ve yatay izleme açısını karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính kích thước TV và khoảng cách xem",
+        description:
+          "Tìm kích thước TV phù hợp với khoảng cách từ ghế sofa hoặc xem nên ngồi cách TV 16:9 bao xa. So sánh chiều rộng màn hình và góc nhìn ngang.",
+      },
+      "zh-CN": {
+        name: "电视尺寸与观看距离计算器",
+        description:
+          "沙发离电视 2.5 米，选多少英寸？输入观看距离估算适合的 16:9 电视尺寸，或按电视尺寸计算座位距离和屏幕宽高。两项都填可查看水平视角。",
+      },
+      "zh-TW": {
+        name: "電視尺寸與觀看距離計算機",
+        description:
+          "沙發離電視 2.5 公尺，該選幾吋？依觀看距離估算適合的 16:9 電視尺寸，或輸入電視尺寸計算座位距離與螢幕寬高。兩項都填可查看水平視角。",
+      },
+    },
+    relatedGroups: ["display-tests"],
+    relatedTools: [
+      "screen-size-ppi-calculator",
+      "projector-throw-distance-calculator",
+      "room-layout-planner",
+      "aspect-ratio-calculator",
     ],
   },
   "two-sample-t-test-calculator": {
