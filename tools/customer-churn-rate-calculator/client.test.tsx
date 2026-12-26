@@ -32,6 +32,15 @@ test("allows zero remaining customers and zero losses", () => {
 })
 
 test("parses local group separators and digits", () => {
+  for (const lang of ["fr", "no", "pl", "ru", "sv", "hi", "th"]) {
+    const start = (999999999).toLocaleString(lang).replace(/\s/g, " ")
+    expect(
+      calculate({ ...sample, start, lost: "1" }, false, lang).result
+    ).toBeDefined()
+  }
+  expect(
+    calculate({ ...sample, start: "1 00" }, false, "fr").errors.start
+  ).toBe("invalid")
   expect(
     calculate({ ...sample, start: "1.000", lost: "12" }, false, "de").result
       ?.churn
@@ -44,7 +53,7 @@ test("parses local group separators and digits", () => {
 
 test("distinguishes inconsistent counts from missing or malformed inputs", () => {
   expect(calculate({ ...sample, start: "0" }, false, "en").errors.start).toBe(
-    "zero"
+    "invalid"
   )
   expect(calculate({ ...sample, lost: "501" }, false, "en").errors.lost).toBe(
     "tooMany"
@@ -55,6 +64,9 @@ test("distinguishes inconsistent counts from missing or malformed inputs", () =>
   expect(calculate({ ...sample, added: "39" }, true, "en").errors.added).toBe(
     "tooFew"
   )
+  expect(calculate({ ...sample, start: "" }, true, "en")).toEqual({
+    errors: {},
+  })
   expect(calculate({ ...sample, added: "" }, true, "en")).toEqual({
     errors: {},
   })
@@ -71,6 +83,12 @@ test("preserves entries across modes, recovers from errors and clears both modes
     fireEvent.click(screen.getByRole("button", { name }))
   const change = (label: string, value: string) =>
     fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  change(m.lost, "-1")
+  screen.getByText("Enter a whole number from 0 to 999,999,999.")
+  change(m.start, "0")
+  screen.getByText("Enter a whole number from 1 to 999,999,999.")
+  expect(screen.queryByRole("button", { name: m.example })).toBeNull()
+  click(m.clear)
   click(m.example)
   change(m.lost, "55")
   screen.getByText("11%")

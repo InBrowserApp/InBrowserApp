@@ -1,27 +1,30 @@
 import { parseDecimalText } from "@workspace/localized-number"
 
 export type Inputs = Record<"start" | "lost" | "end" | "added", string>
-type ErrorKey = "invalid" | "zero" | "tooMany" | "tooNew" | "tooFew"
+export const maxCount = 999_999_999
+type ErrorKey = "invalid" | "tooMany" | "tooNew" | "tooFew"
 
 export function calculate(inputs: Inputs, balance: boolean, lang: string) {
   const errors: Partial<Record<keyof Inputs, ErrorKey>> = {}
+  const locale = lang === "th" ? "th-u-nu-thai" : lang
+  const group = new Intl.NumberFormat(lang)
+    .formatToParts(maxCount)
+    .find((part) => part.type === "group")!.value
   function read(key: keyof Inputs) {
+    const text = inputs[key]
     const parsed = parseDecimalText(
-      inputs[key],
-      lang === "th" ? "th-u-nu-thai" : lang
+      group.trim() ? text : text.replace(/[ \u00a0\u202f]/g, group),
+      locale
     )
     if (parsed.kind === "empty") return
-    if (
-      parsed.kind === "valid" &&
-      /^\d+$/.test(parsed.value) &&
-      Number(parsed.value) < 1e9
-    )
-      return Number(parsed.value)
+    if (parsed.kind === "valid" && /^\d+$/.test(parsed.value)) {
+      const count = Number(parsed.value)
+      if (count <= maxCount && (key !== "start" || count > 0)) return count
+    }
     errors[key] = "invalid"
     return undefined
   }
   const start = read("start")
-  if (start === 0) errors.start = "zero"
   let lost
   if (balance) {
     const end = read("end")

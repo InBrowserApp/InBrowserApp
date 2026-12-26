@@ -3,7 +3,7 @@ import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
-import { calculate, type Inputs } from "./churn"
+import { calculate, maxCount, type Inputs } from "./churn"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
@@ -22,8 +22,10 @@ export default function CustomerChurnCalculator({
   const id = useId()
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const [balance, setBalance] = useState(false)
+  const [selected, setSelected] = useState<"direct" | "balance">("direct")
+  const balance = selected === "balance"
   const [inputs, setInputs] = useState(empty)
+  const filled = Object.values(inputs).some(Boolean)
   const { errors, result } = calculate(inputs, balance, lang)
   const copy = result
     ? metrics.map((key) => m[key] + ": " + result[key]).join("\n")
@@ -58,7 +60,14 @@ export default function CustomerChurnCalculator({
             id={id + key + "Error"}
             className="text-sm text-destructive"
           >
-            {m[error]}
+            {error === "invalid"
+              ? m.invalid
+                  .replace(
+                    "{min}",
+                    (key === "start" ? 1 : 0).toLocaleString(lang)
+                  )
+                  .replace("{max}", maxCount.toLocaleString(lang))
+              : m[error]}
           </p>
         )}
       </div>
@@ -75,10 +84,10 @@ export default function CustomerChurnCalculator({
           {(["direct", "balance"] as const).map((mode) => (
             <Button
               key={mode}
-              aria-pressed={balance === (mode === "balance")}
-              variant={balance === (mode === "balance") ? "outline" : "ghost"}
+              aria-pressed={selected === mode}
+              variant={selected === mode ? "default" : "ghost"}
               className={action}
-              onClick={() => setBalance(mode === "balance")}
+              onClick={() => setSelected(mode)}
             >
               {m[mode]}
             </Button>
@@ -96,23 +105,13 @@ export default function CustomerChurnCalculator({
         <p id={id + "Hint"} className="text-sm text-muted-foreground">
           {balance ? m.balanceHint : m.directHint}
         </p>
-        <div className="flex flex-wrap gap-2">
-          <Button
-            className={action}
-            variant="outline"
-            onClick={() => setInputs(example)}
-          >
-            {m.example}
-          </Button>
-          <Button
-            className={action}
-            variant="ghost"
-            disabled={!Object.values(inputs).some(Boolean)}
-            onClick={() => setInputs(empty)}
-          >
-            {m.clear}
-          </Button>
-        </div>
+        <Button
+          className={action + " justify-self-start"}
+          variant="outline"
+          onClick={() => setInputs(filled ? empty : example)}
+        >
+          {filled ? m.clear : m.example}
+        </Button>
       </fieldset>
       <div className="grid min-w-0 gap-5 rounded-xl border bg-muted/30 p-5">
         <dl
@@ -120,29 +119,19 @@ export default function CustomerChurnCalculator({
           aria-atomic="true"
           className="grid min-w-0 gap-4 tabular-nums"
         >
-          {metrics.map((key) => (
+          <div className="grid gap-1 border-b pb-4">
+            <dt className="font-medium">{m.churn}</dt>
+            <dd className="text-3xl font-semibold">
+              <bdi>{result?.churn ?? "—"}</bdi>
+            </dd>
+          </div>
+          {metrics.slice(1).map((key) => (
             <div
               key={key}
-              className={
-                key === "churn"
-                  ? "grid gap-1 border-b pb-4"
-                  : "flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1"
-              }
+              className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1"
             >
-              <dt
-                className={
-                  key === "churn"
-                    ? "font-medium"
-                    : "text-sm text-muted-foreground"
-                }
-              >
-                {m[key]}
-              </dt>
-              <dd
-                className={
-                  key === "churn" ? "text-3xl font-semibold" : "font-medium"
-                }
-              >
+              <dt className="text-sm text-muted-foreground">{m[key]}</dt>
+              <dd className="font-medium">
                 <bdi>{result?.[key] ?? "—"}</bdi>
               </dd>
             </div>
@@ -152,7 +141,6 @@ export default function CustomerChurnCalculator({
           key={copy}
           size="default"
           className={action}
-          disabled={!ready}
           value={copy}
           copyLabel={m.copy}
           copiedLabel={m.copied}

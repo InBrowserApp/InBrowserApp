@@ -36802,7 +36802,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       en: {
         name: "Customer Churn Rate Calculator",
         description:
-          "Calculate customer churn and retention rates from cancellations or end-of-period counts. See how many original customers stayed even when total membership grew.",
+          "Calculate customer churn and retention rates from losses in your starting group or end-of-period counts. See how many original customers stayed as membership changed.",
       },
       es: {
         name: "Calculadora de tasa de abandono de clientes",
@@ -203889,7 +203889,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       en: {
         name: "Customer Churn Rate Calculator",
         description:
-          "Calculate customer churn and retention rates from cancellations or end-of-period counts. See how many original customers stayed even when total membership grew.",
+          "Calculate customer churn and retention rates from losses in your starting group or end-of-period counts. See how many original customers stayed as membership changed.",
       },
       es: {
         name: "Calculadora de tasa de abandono de clientes",
