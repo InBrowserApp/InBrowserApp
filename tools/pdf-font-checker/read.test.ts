@@ -139,7 +139,8 @@ test("limits pages, font names and repeated resource traversal", async () => {
   }
 })
 
-test("reports unreadable bytes without leaking parser details", async () => {
+test("worker handles unreadable files and distinguishes lowercase escapes from literal hashes", async () => {
+  const originalName = PDFName.of
   const worker = {
     postMessage: vi.fn(),
     onmessage: undefined as
@@ -151,7 +152,26 @@ test("reports unreadable bytes without leaking parser details", async () => {
     await import("./worker")
     await worker.onmessage!({ data: new File(["broken"], "bad.pdf") })
     expect(worker.postMessage).toHaveBeenCalledWith("failed")
+    const doc = await PDFDocument.create()
+    doc.addPage().node.set(
+      PDFName.of("Resources"),
+      doc.context.obj({
+        Font: {
+          A: { BaseFont: "ABCDEF_2bFont", Subtype: "Type1" },
+          B: { BaseFont: "ABCDEF_232bFont", Subtype: "Type1" },
+        },
+      })
+    )
+    // Insert raw escapes after serialization so pdf-lib cannot normalize the fixture.
+    const bytes = await doc.save({ useObjectStreams: false })
+    const raw = bytes.map((byte) => (byte === 0x5f ? 0x23 : byte))
+    await worker.onmessage!({ data: new File([raw], "names.pdf") })
+    expect(worker.postMessage).toHaveBeenLastCalledWith([
+      expect.objectContaining({ name: "ABCDEF+Font", subset: true }),
+      expect.objectContaining({ name: "ABCDEF#2bFont", subset: false }),
+    ])
   } finally {
+    PDFName.of = originalName
     vi.unstubAllGlobals()
   }
 })
