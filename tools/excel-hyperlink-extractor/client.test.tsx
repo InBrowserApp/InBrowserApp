@@ -1,5 +1,12 @@
 // @vitest-environment jsdom
-import { act, cleanup, fireEvent, render, screen } from "@testing-library/react"
+import {
+  act,
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+} from "@testing-library/react"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { afterEach, expect, test, vi } from "vitest"
 import Client from "./client"
@@ -110,4 +117,27 @@ test("copies only matching destinations and clears the confirmation after filter
   click(m.copyAll)
   await screen.findByText(m.copied)
   expect(writeText).toHaveBeenLastCalledWith("b")
+})
+
+test("keeps a single link directly copyable without duplicate bulk controls", async () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  const pick = setup()
+  pick()
+  TestWorker.latest.respond([
+    {
+      sheet: "Sheet1",
+      address: "C3",
+      target: "https://example.org",
+      label: "Guide",
+    },
+  ])
+  expect(screen.queryByRole("searchbox")).toBeNull()
+  expect(screen.queryByText(m.copyAll)).toBeNull()
+  click(m.copy + " Sheet1!C3")
+  await waitFor(() =>
+    expect(writeText).toHaveBeenCalledWith("https://example.org")
+  )
+  click(m.download)
+  expect(downloadBlob).toHaveBeenCalledOnce()
 })

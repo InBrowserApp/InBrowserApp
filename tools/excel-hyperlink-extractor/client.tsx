@@ -80,6 +80,7 @@ function List({
   lang,
   messages: m,
 }: Props & { rows: Link[]; name: string }) {
+  const multiple = rows.length > 1
   const [search, setSearch] = useState("")
   const [sheet, setSheet] = useState("")
   const [shown, setShown] = useState(batchSize)
@@ -105,12 +106,9 @@ function List({
       )
     const { csv } = csvPreview([
       [m.sheet, m.cell, m.target, m.label],
-      ...matches.map((r) => [
-        guard(r.sheet),
-        r.address,
-        guard(r.target),
-        guard(r.label),
-      ]),
+      ...matches.map(({ sheet, address, target, label }) =>
+        [sheet, address, target, label].map(guard)
+      ),
     ])
     const filename = fitDownloadName(
       (name.replace(/\.xls[xm]$/i, "") || "excel") + "-links.csv"
@@ -126,20 +124,22 @@ function List({
         <h2 className="font-medium" aria-live="polite">
           {m.count} ·{" "}
           <bdi dir="ltr">
-            {matches.length.toLocaleString(lang)} /{" "}
+            {multiple && matches.length.toLocaleString(lang) + " / "}
             {rows.length.toLocaleString(lang)}
           </bdi>
         </h2>
         <div className="flex flex-wrap gap-2">
-          <ToolCopyButton
-            key={JSON.stringify([sheet, search])}
-            disabled={!matches.length}
-            value={() => matches.map((r) => r.target).join("\n")}
-            copyLabel={m.copyAll}
-            copiedLabel={m.copied}
-            failedLabel={m.copyFailed}
-            className={button}
-          />
+          {multiple && (
+            <ToolCopyButton
+              key={JSON.stringify([sheet, search])}
+              disabled={!matches.length}
+              value={() => matches.map((r) => r.target).join("\n")}
+              copyLabel={m.copyAll}
+              copiedLabel={m.copied}
+              failedLabel={m.copyFailed}
+              className={button}
+            />
+          )}
           <Button
             className={button}
             disabled={!matches.length}
@@ -150,38 +150,40 @@ function List({
           </Button>
         </div>
       </div>
-      <div className="flex flex-col gap-3 sm:flex-row">
-        {sheets.length > 1 && (
-          <select
-            className="min-h-11 max-w-full min-w-0 rounded-md border border-input bg-background px-3 text-sm sm:max-w-2/5"
-            aria-label={m.sheet}
-            value={sheet}
+      {multiple && (
+        <div className="flex flex-col gap-3 sm:flex-row">
+          {sheets.length > 1 && (
+            <select
+              className="min-h-11 max-w-full min-w-0 rounded-md border border-input bg-background px-3 text-sm sm:max-w-2/5"
+              aria-label={m.sheet}
+              value={sheet}
+              onChange={(e) => {
+                setSheet(e.target.value)
+                setShown(batchSize)
+              }}
+            >
+              <option value="">{m.all}</option>
+              {sheets.map((s) => (
+                <option key={s} value={s}>
+                  {s}
+                </option>
+              ))}
+            </select>
+          )}
+          <Input
+            type="search"
+            dir="auto"
+            aria-label={m.search}
+            placeholder={m.search}
+            className="h-11 sm:flex-1"
+            value={search}
             onChange={(e) => {
-              setSheet(e.target.value)
+              setSearch(e.target.value)
               setShown(batchSize)
             }}
-          >
-            <option value="">{m.all}</option>
-            {sheets.map((s) => (
-              <option key={s} value={s}>
-                {s}
-              </option>
-            ))}
-          </select>
-        )}
-        <Input
-          type="search"
-          dir="auto"
-          aria-label={m.search}
-          placeholder={m.search}
-          className="h-11 sm:flex-1"
-          value={search}
-          onChange={(e) => {
-            setSearch(e.target.value)
-            setShown(batchSize)
-          }}
-        />
-      </div>
+          />
+        </div>
+      )}
       {!matches.length ? (
         <p role="status" className="text-sm text-muted-foreground">
           {m.none}
