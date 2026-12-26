@@ -8,7 +8,7 @@ Die Einpresstiefe ist der Abstand zwischen Felgenmitte und Anlagefläche an der 
 
 Beim Wechsel von 7,5 Zoll ET45 auf 8,5 Zoll ET35 verteilt sich ein Zoll zusätzliche Breite auf beide Seiten. Das sind jeweils 12,7 mm. Durch die um 10 mm kleinere ET rückt die Felge zugleich nach außen. Sie steht **22,7 mm weiter heraus** und lässt **2,7 mm weniger Platz zum Fahrwerk**.
 
-Multipliziere die Breitenänderung in Zoll mit 12,7. Ziehe davon die ET-Änderung (neu minus alt) ab, um den Versatz nach außen in Millimetern zu erhalten. Addierst du die ET-Änderung stattdessen, erhältst du den zusätzlichen Platzbedarf innen.
+Multipliziere die Breitenänderung in Zoll (neu minus alt) mit 12,7. Ziehe davon die ET-Änderung (neu minus alt) ab, um den Versatz nach außen in Millimetern zu erhalten. Addierst du die ET-Änderung stattdessen, erhältst du den zusätzlichen Platzbedarf innen.
 
 ## Passt die Felge auf mein Auto?
 

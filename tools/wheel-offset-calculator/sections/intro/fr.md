@@ -8,7 +8,7 @@ Le déport sépare le plan médian de la jante de sa face d’appui sur le moyeu
 
 Passer de 7,5 pouces ET45 à 8,5 pouces ET35 ajoute un pouce de largeur, soit 12,7 mm de chaque côté. La baisse du déport décale aussi la jante de 10 mm vers l’extérieur. Elle **ressort de 22,7 mm** et laisse **2,7 mm de moins côté suspension**.
 
-Multipliez la différence de largeur en pouces par 12,7. Soustrayez la variation de déport (nouveau moins ancien) pour obtenir le déplacement vers l’extérieur en millimètres. En ajoutant cette variation, vous obtenez l’empiètement supplémentaire côté suspension.
+Multipliez la différence de largeur en pouces (nouvelle largeur moins ancienne) par 12,7. Soustrayez la variation de déport (nouveau moins ancien) pour obtenir le déplacement vers l’extérieur en millimètres. En ajoutant cette variation, vous obtenez l’empiètement supplémentaire côté suspension.
 
 ## Comment vérifier la compatibilité ?
 

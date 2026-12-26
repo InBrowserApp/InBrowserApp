@@ -81,6 +81,20 @@ test("reads full-width ET markings and Thai digits without accepting full wheel 
     expect(span.right.toNumber()).toBe(105.25)
   }
   expect(
-    measure({ width: "７．５Ｊ", offset: "ＥＴ４５" }, "ja").errors.has("width")
+    measure({ width: "７．５Ｊ × １７", offset: "ＥＴ４５" }, "ja").errors.has(
+      "width"
+    )
   ).toBe(true)
+})
+test("accepts common rim markings without guessing the diameter or grouped widths", () => {
+  for (const [lang, width, offset] of [
+    ["de", "7.5J", "ET45"],
+    ["fr", "7,5 JJ", "45"],
+    ["ja", "７．５Ｊ", "ＥＴ＋４５"],
+    ["th", "๗.๕", "ET๔๕"],
+  ] as const) {
+    expect(measure({ width, offset }, lang).span?.right.toNumber()).toBe(50.25)
+  }
+  for (const width of ["7.5J × 17", "7.500J", "JJ"])
+    expect(measure({ width, offset: "45" }, "de").span).toBeNull()
 })

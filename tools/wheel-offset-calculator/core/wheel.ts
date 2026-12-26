@@ -10,15 +10,22 @@ export function measure(wheel: Wheel, lang: string) {
   const errors = new Set<keyof Wheel>()
   function read(key: keyof Wheel) {
     const text = wheel[key]
-      .replace(/[０-９．，＋－ＥＴｅｔ]/g, (c) => c.normalize("NFKC"))
       .trim()
+      .replace(/[０-９ＥＴＪｅｔｊ．，＋－]/g, (c) => c.normalize("NFKC"))
       .replace("−", "-")
     if (!text) return
-    const parsed = parseDecimalText(
-      key === "offset" ? text.replace(/^ET\s*/i, "") : text,
-      lang === "th" ? "th-u-nu-thai" : lang,
-      { allowGrouping: false }
-    )
+    const number =
+      key === "offset"
+        ? text.replace(/^ET\s*/i, "")
+        : text.replace(/J{1,2}$/i, "").trim()
+    // Rim markings commonly use a decimal point even in comma locales.
+    const locale =
+      key === "width" && /^\d+\.\d{1,2}$/.test(number)
+        ? "en"
+        : lang === "th"
+          ? "th-u-nu-thai"
+          : lang
+    const parsed = parseDecimalText(number, locale, { allowGrouping: false })
     if (
       parsed.kind === "valid" &&
       parsed.value.length <= 12 &&

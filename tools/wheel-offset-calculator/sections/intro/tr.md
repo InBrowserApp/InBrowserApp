@@ -8,7 +8,7 @@ Ofset, jantın orta çizgisi ile göbeğe temas eden montaj yüzeyi arasındaki 
 
 7,5 inç ET45’ten 8,5 inç ET35’e geçmek genişliği bir inç artırır. Bu artışın yarısı her iki tarafta 12,7 mm’dir. Ofsetin 10 mm azalması jantı dışarı taşır; böylece dış kenar **22,7 mm daha dışarıda** olur ve iç boşluk **2,7 mm azalır**.
 
-Herhangi bir çift için eski genişliği yenisinden çıkarın ve genişlik değişiminin yarısını mm cinsinden bulmak için 12,7 ile çarpın. Dışa doğru hareketi bulmak için ET değişimini (yeni eksi eski) çıkarın. Jantın süspansiyona doğru ne kadar ilerlediğini bulmak içinse ET değişimini çıkarın yerine ekleyin.
+Herhangi bir çift için eski genişliği yenisinden çıkarın ve genişlik değişiminin yarısını mm cinsinden bulmak için 12,7 ile çarpın. Dışa doğru hareketi bulmak için ET değişimini (yeni eksi eski) çıkarın. Jantın süspansiyona doğru ne kadar ilerlediğini bulmak içinse ET değişimini çıkarmak yerine ekleyin.
 
 ## Jantlar araca uyar mı?
 
