@@ -121491,6 +121491,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pipe-volume-calculator",
+    category: "science",
+    secondaryCategories: ["3d-cad"],
+    icon: "cylinder",
+    tags: [
+      "pipe volume calculator",
+      "pipe capacity",
+      "water in pipe",
+      "gallons per foot",
+      "liters per meter",
+      "inside diameter",
+      "pipe bore",
+      "plumbing",
+      "irrigation",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة حجم الأنابيب",
+        description:
+          "احسب كمية الماء التي يستوعبها الأنبوب من قطره وطوله. اجمع أحجام أنابيب مختلفة واعرض السعة الكلية باللتر والمتر المكعب والغالون.",
+      },
+      de: {
+        name: "Rohrvolumen berechnen",
+        description:
+          "Berechne anhand von Durchmesser und Länge, wie viel Wasser ein Rohr fasst. Kombiniere verschiedene Rohrgrößen und sieh die Gesamtkapazität in Litern, Kubikmetern und Gallonen.",
+      },
+      en: {
+        name: "Pipe Volume Calculator",
+        description:
+          "Find how much water a pipe holds from its diameter and length. Combine different pipe sizes and see total capacity in liters, cubic meters and gallons.",
+      },
+      es: {
+        name: "Calculadora de volumen de tubería",
+        description:
+          "Calcula cuánta agua cabe en una tubería a partir de su diámetro y longitud. Combina distintos tamaños y consulta la capacidad total en litros, metros cúbicos y galones.",
+      },
+      fr: {
+        name: "Calculateur de volume de tuyau",
+        description:
+          "Calculez la quantité d’eau contenue dans un tuyau à partir de son diamètre et de sa longueur. Combinez plusieurs dimensions et obtenez la capacité totale en litres, mètres cubes et gallons.",
+      },
+      he: {
+        name: "מחשבון נפח צינור",
+        description:
+          "חשבו כמה מים מכיל צינור לפי הקוטר והאורך. שלבו צינורות בגדלים שונים וקבלו קיבולת כוללת בליטרים, במטרים מעוקבים ובגלונים.",
+      },
+      hi: {
+        name: "पाइप आयतन कैलकुलेटर",
+        description:
+          "पाइप के व्यास और लंबाई से उसमें समाने वाले पानी की मात्रा निकालें। अलग-अलग आकार के पाइप जोड़कर कुल क्षमता लीटर, घन मीटर और गैलन में देखें।",
+      },
+      id: {
+        name: "Kalkulator Volume Pipa",
+        description:
+          "Hitung banyaknya air dalam pipa dari diameter dan panjangnya. Gabungkan pipa dengan ukuran berbeda dan lihat kapasitas total dalam liter, meter kubik, dan galon.",
+      },
+      it: {
+        name: "Calcolatore volume tubo",
+        description:
+          "Calcola quanta acqua contiene un tubo dal diametro e dalla lunghezza. Combina tubi di dimensioni diverse e visualizza la capacità totale in litri, metri cubi e galloni.",
+      },
+      ja: {
+        name: "配管容量計算機",
+        description:
+          "配管の直径と長さから水の容量を求めます。異なるサイズの配管を合計し、リットル、立方メートル、ガロンで確認できます。",
+      },
+      ko: {
+        name: "배관 용량 계산기",
+        description:
+          "배관의 지름과 길이로 담을 수 있는 물의 양을 구합니다. 크기가 다른 배관을 합산하고 총용량을 리터, 세제곱미터, 갤런으로 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Isi Padu Paip",
+        description:
+          "Kira jumlah air dalam paip daripada diameter dan panjangnya. Gabungkan paip berlainan saiz dan lihat kapasiti keseluruhan dalam liter, meter padu dan gelen.",
+      },
+      nl: {
+        name: "Leidinginhoud berekenen",
+        description:
+          "Bereken hoeveel water een leiding bevat op basis van diameter en lengte. Combineer verschillende leidingmaten en bekijk de totale inhoud in liters, kubieke meters en gallons.",
+      },
+      no: {
+        name: "Beregn rørvolum",
+        description:
+          "Beregn hvor mye vann et rør rommer ut fra diameter og lengde. Kombiner ulike rørstørrelser og se samlet volum i liter, kubikkmeter og gallon.",
+      },
+      pl: {
+        name: "Kalkulator objętości rury",
+        description:
+          "Oblicz, ile wody mieści rura o podanej średnicy i długości. Połącz rury o różnych wymiarach i sprawdź łączną pojemność w litrach, metrach sześciennych i galonach.",
+      },
+      pt: {
+        name: "Calculadora de volume de tubo",
+        description:
+          "Calcule quanta água cabe em um tubo a partir do diâmetro e do comprimento. Combine tubos de tamanhos diferentes e veja a capacidade total em litros, metros cúbicos e galões.",
+      },
+      ru: {
+        name: "Калькулятор объёма трубы",
+        description:
+          "Рассчитайте, сколько воды вмещает труба по диаметру и длине. Добавьте трубы разных размеров и узнайте общую вместимость в литрах, кубометрах и галлонах.",
+      },
+      sv: {
+        name: "Beräkna rörvolym",
+        description:
+          "Beräkna hur mycket vatten ett rör rymmer utifrån diameter och längd. Kombinera olika rörstorlekar och se total volym i liter, kubikmeter och gallon.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาตรท่อ",
+        description:
+          "หาปริมาณน้ำในท่อจากเส้นผ่านศูนย์กลางและความยาว รวมท่อหลายขนาดและดูความจุรวมเป็นลิตร ลูกบาศก์เมตร และแกลลอน",
+      },
+      tr: {
+        name: "Boru Hacmi Hesaplayıcı",
+        description:
+          "Boru çapı ve uzunluğundan ne kadar su aldığını hesaplayın. Farklı boyutlardaki boruları birleştirip toplam kapasiteyi litre, metreküp ve galon cinsinden görün.",
+      },
+      vi: {
+        name: "Công cụ tính thể tích ống",
+        description:
+          "Tính lượng nước chứa trong ống từ đường kính và chiều dài. Cộng các ống có kích thước khác nhau và xem tổng dung tích theo lít, mét khối và gallon.",
+      },
+      "zh-CN": {
+        name: "管道容积计算器",
+        description:
+          "根据管径和长度计算管道的容水量。合并不同尺寸的管道，以升、立方米和加仑查看总容量。",
+      },
+      "zh-TW": {
+        name: "管道容積計算機",
+        description:
+          "根據管徑和長度計算管道的容水量。合併不同尺寸的管道，以公升、立方公尺和加侖查看總容量。",
+      },
+    },
+  },
+  {
     slug: "pivot-table-generator",
     category: "spreadsheet",
     icon: "table-2",

@@ -1173,6 +1173,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pie-chart-maker": () => import("@tool/pie-chart-maker/page"),
   "pipe-flow-rate-calculator": () =>
     import("@tool/pipe-flow-rate-calculator/page"),
+  "pipe-volume-calculator": () => import("@tool/pipe-volume-calculator/page"),
   "pivot-table-generator": () => import("@tool/pivot-table-generator/page"),
   "pixel-art-editor": () => import("@tool/pixel-art-editor/page"),
   "pizza-dough-calculator": () => import("@tool/pizza-dough-calculator/page"),

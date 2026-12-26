@@ -4673,6 +4673,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pipe-flow-rate-calculator",
   },
   {
+    category: "science",
+    name: "配管容量計算機",
+    slug: "pipe-volume-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "ピボットテーブル作成",
     slug: "pivot-table-generator",

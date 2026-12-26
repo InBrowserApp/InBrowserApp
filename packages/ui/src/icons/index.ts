@@ -93,6 +93,7 @@ export {
   ContactRound,
   CreditCard,
   Cpu,
+  Cylinder,
   Database,
   Compass,
   Copy,

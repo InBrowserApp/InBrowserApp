@@ -4673,6 +4673,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pipe-flow-rate-calculator",
   },
   {
+    category: "science",
+    name: "حاسبة حجم الأنابيب",
+    slug: "pipe-volume-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "مولّد الجداول المحورية",
     slug: "pivot-table-generator",

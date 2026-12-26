@@ -941,6 +941,7 @@
     "@tool/piano-chord-finder": "workspace:*",
     "@tool/pie-chart-maker": "workspace:*",
     "@tool/pipe-flow-rate-calculator": "workspace:*",
+    "@tool/pipe-volume-calculator": "workspace:*",
     "@tool/pivot-table-generator": "workspace:*",
     "@tool/pixel-art-editor": "workspace:*",
     "@tool/pizza-dough-calculator": "workspace:*",
