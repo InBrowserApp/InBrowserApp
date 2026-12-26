@@ -1833,6 +1833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "finance",
+    name: "Optimale Bestellmenge (EOQ) berechnen",
+    slug: "eoq-calculator",
+  },
+  {
     category: "geo",
     name: "EPSG-Koordinatentransformation",
     slug: "epsg-coordinate-transformer",

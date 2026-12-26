@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính lượng đặt hàng kinh tế (EOQ)",
+  "description": "Tính EOQ từ nhu cầu năm, chi phí đặt hàng và lưu kho. Tìm lượng đặt theo gói nguyên của nhà cung cấp có chi phí thấp nhất."
+}

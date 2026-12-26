@@ -1833,6 +1833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณปริมาณสั่งซื้อประหยัด (EOQ)",
+    slug: "eoq-calculator",
+  },
+  {
     category: "geo",
     name: "เครื่องมือแปลงระบบพิกัด EPSG",
     slug: "epsg-coordinate-transformer",

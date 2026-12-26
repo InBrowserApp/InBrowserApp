@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator ekonomicznej wielkości zamówienia (EOQ)",
+  "description": "Oblicz EOQ na podstawie rocznego popytu oraz kosztów zamawiania i utrzymania zapasu. Znajdź najtańsze zamówienie w pełnych opakowaniach dostawcy i sprawdź roczne koszty zapasów."
+}

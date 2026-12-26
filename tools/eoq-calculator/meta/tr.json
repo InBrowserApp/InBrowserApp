@@ -1,0 +1,4 @@
+{
+  "name": "Ekonomik Sipariş Miktarı (EOQ) Hesaplayıcı",
+  "description": "Yıllık talep, sipariş ve elde bulundurma maliyetlerinden EOQ hesaplayın. Tedarikçinin tam paketleriyle en düşük maliyetli siparişi ve yıllık stok maliyetlerini görün."
+}

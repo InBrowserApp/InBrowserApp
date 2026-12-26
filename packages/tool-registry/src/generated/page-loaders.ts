@@ -474,6 +474,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/engine-displacement-calculator/page"),
   "env-converter": () => import("@tool/env-converter/page"),
   "envelope-printer": () => import("@tool/envelope-printer/page"),
+  "eoq-calculator": () => import("@tool/eoq-calculator/page"),
   "epsg-coordinate-transformer": () =>
     import("@tool/epsg-coordinate-transformer/page"),
   "epub-metadata-editor": () => import("@tool/epub-metadata-editor/page"),

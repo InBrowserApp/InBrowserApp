@@ -33674,6 +33674,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "eoq-calculator",
+    language: "ar",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "de",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "en",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "es",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "fr",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "he",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "hi",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "id",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "it",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "ja",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "ko",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "ms",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "nl",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "no",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "pl",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "pt",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "ru",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "sv",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "th",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "tr",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "vi",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "eoq-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "epsg-coordinate-transformer",
     language: "ar",
   },

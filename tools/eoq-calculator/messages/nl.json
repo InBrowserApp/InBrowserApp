@@ -1,0 +1,23 @@
+{
+  "demand": "Jaarvraag (eenheden)",
+  "ordering": "Vaste kosten per bestelling",
+  "holding": "Voorraadkosten per eenheid per jaar",
+  "pack": "Eenheden per verpakking (optioneel)",
+  "hint": "Gebruik één valuta. Laat de verpakkingsgrootte leeg om losse eenheden te bestellen.",
+  "reset": "Voorbeeld herstellen",
+  "quantity": "Eenheden per bestelling",
+  "ideal": "Theoretische EOQ",
+  "packs": "Verpakkingen per bestelling",
+  "orders": "Bestellingen per jaar",
+  "average": "Gemiddelde voorraad (eenheden)",
+  "orderCost": "Jaarlijkse bestelkosten",
+  "holdCost": "Jaarlijkse voorraadkosten",
+  "total": "Totale jaarkosten",
+  "note": "Kosten omvatten bestellen en voorraad houden. Inkoopkosten zijn uitgesloten.",
+  "empty": "Vul jaarvraag en beide kosten in.",
+  "positive": "Vul een getal groter dan nul in.",
+  "whole": "Vul een positief geheel getal in.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

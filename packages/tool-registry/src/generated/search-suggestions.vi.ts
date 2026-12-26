@@ -1833,6 +1833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "finance",
+    name: "Công cụ tính lượng đặt hàng kinh tế (EOQ)",
+    slug: "eoq-calculator",
+  },
+  {
     category: "geo",
     name: "Trình chuyển đổi tọa độ EPSG",
     slug: "epsg-coordinate-transformer",

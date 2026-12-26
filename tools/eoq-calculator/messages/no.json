@@ -1,0 +1,23 @@
+{
+  "demand": "Årlig etterspørsel (enheter)",
+  "ordering": "Fast kostnad per bestilling",
+  "holding": "Lagerkostnad per enhet per år",
+  "pack": "Enheter per pakke (valgfritt)",
+  "hint": "Bruk én valuta. La pakkestørrelsen stå tom for å bestille enkeltenheter.",
+  "reset": "Tilbakestill eksempel",
+  "quantity": "Enheter per bestilling",
+  "ideal": "Teoretisk EOQ",
+  "packs": "Pakker per bestilling",
+  "orders": "Bestillinger per år",
+  "average": "Gjennomsnittslager (enheter)",
+  "orderCost": "Årlig bestillingskostnad",
+  "holdCost": "Årlig lagerkostnad",
+  "total": "Samlet årlig kostnad",
+  "note": "Kostnadene dekker bestilling og lagerhold. Innkjøp er ikke inkludert.",
+  "empty": "Oppgi årlig etterspørsel og begge kostnadene.",
+  "positive": "Oppgi et tall større enn null.",
+  "whole": "Oppgi et positivt heltall.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

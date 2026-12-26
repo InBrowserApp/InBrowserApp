@@ -1,0 +1,23 @@
+{
+  "demand": "Demande annuelle (unités)",
+  "ordering": "Coût fixe par commande",
+  "holding": "Coût annuel de stockage par unité",
+  "pack": "Unités par colis (facultatif)",
+  "hint": "Utilisez une devise. Laissez la taille du colis vide pour commander à l’unité.",
+  "reset": "Rétablir l’exemple",
+  "quantity": "Unités par commande",
+  "ideal": "EOQ théorique",
+  "packs": "Colis par commande",
+  "orders": "Commandes par an",
+  "average": "Stock moyen (unités)",
+  "orderCost": "Coût annuel de commande",
+  "holdCost": "Coût annuel de stockage",
+  "total": "Coût annuel total",
+  "note": "Les coûts comprennent commande et stockage, hors achats.",
+  "empty": "Saisissez la demande annuelle et les deux coûts.",
+  "positive": "Saisissez un nombre supérieur à zéro.",
+  "whole": "Saisissez un entier positif.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

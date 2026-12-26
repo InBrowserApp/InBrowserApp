@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Kuantitas Pesanan Ekonomis (EOQ)",
+  "description": "Hitung EOQ dari permintaan tahunan, biaya pemesanan, dan biaya penyimpanan. Temukan pesanan termurah dalam kemasan pemasok utuh."
+}

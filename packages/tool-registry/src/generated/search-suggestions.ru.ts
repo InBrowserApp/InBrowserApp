@@ -1833,6 +1833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "finance",
+    name: "Калькулятор экономичного размера заказа (EOQ)",
+    slug: "eoq-calculator",
+  },
+  {
     category: "geo",
     name: "Преобразование координат по кодам EPSG",
     slug: "epsg-coordinate-transformer",

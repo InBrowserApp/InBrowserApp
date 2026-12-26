@@ -1,0 +1,23 @@
+{
+  "demand": "Roczny popyt (szt.)",
+  "ordering": "Stały koszt zamówienia",
+  "holding": "Roczny koszt utrzymania jednostki",
+  "pack": "Sztuk w opakowaniu (opcjonalnie)",
+  "hint": "Użyj jednej waluty. Puste pole opakowania oznacza zamawianie pojedynczych sztuk.",
+  "reset": "Przywróć przykład",
+  "quantity": "Sztuk w zamówieniu",
+  "ideal": "Teoretyczne EOQ",
+  "packs": "Opakowań w zamówieniu",
+  "orders": "Zamówień rocznie",
+  "average": "Średni zapas (szt.)",
+  "orderCost": "Roczny koszt zamawiania",
+  "holdCost": "Roczny koszt utrzymania zapasu",
+  "total": "Łączny koszt roczny",
+  "note": "Koszty obejmują zamawianie i utrzymanie zapasu. Koszty zakupu są wyłączone.",
+  "empty": "Wpisz roczny popyt i oba koszty.",
+  "positive": "Wpisz liczbę większą od zera.",
+  "whole": "Wpisz dodatnią liczbę całkowitą.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de lote econômico de compra (EOQ)",
+  "description": "Calcule o lote econômico a partir da demanda anual, custo de pedido e custo de manutenção. Encontre a opção mais barata em pacotes inteiros e veja os custos anuais."
+}

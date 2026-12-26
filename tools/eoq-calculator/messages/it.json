@@ -1,0 +1,23 @@
+{
+  "demand": "Domanda annuale (unità)",
+  "ordering": "Costo fisso per ordine",
+  "holding": "Costo annuo di mantenimento per unità",
+  "pack": "Unità per confezione (facoltativo)",
+  "hint": "Usa una valuta. Lascia vuota la confezione per ordinare singole unità.",
+  "reset": "Ripristina esempio",
+  "quantity": "Unità per ordine",
+  "ideal": "EOQ teorica",
+  "packs": "Confezioni per ordine",
+  "orders": "Ordini all’anno",
+  "average": "Scorta media (unità)",
+  "orderCost": "Costo annuo degli ordini",
+  "holdCost": "Costo annuo di mantenimento",
+  "total": "Costo annuo totale",
+  "note": "I costi comprendono ordini e mantenimento, esclusi gli acquisti.",
+  "empty": "Inserisci domanda annua ed entrambi i costi.",
+  "positive": "Inserisci un numero maggiore di zero.",
+  "whole": "Inserisci un numero intero positivo.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

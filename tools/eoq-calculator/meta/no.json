@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for økonomisk bestillingsmengde (EOQ)",
+  "description": "Beregn økonomisk bestillingsmengde fra årlig etterspørsel, bestillingskostnad og lagerkostnad. Finn rimeligste bestilling i hele leverandørpakker og se årlige kostnader."
+}

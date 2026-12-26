@@ -1,0 +1,4 @@
+{
+  "name": "Economische bestelhoeveelheid (EOQ) berekenen",
+  "description": "Bereken de economische bestelhoeveelheid uit jaarvraag, bestelkosten en voorraadkosten. Vind de goedkoopste bestelling in hele leveranciersverpakkingen en bekijk de jaarkosten."
+}

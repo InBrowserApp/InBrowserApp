@@ -1,0 +1,23 @@
+{
+  "demand": "Annual demand (units)",
+  "ordering": "Fixed cost per order",
+  "holding": "Holding cost per unit per year",
+  "pack": "Units per pack (optional)",
+  "hint": "Use one currency. Leave pack size blank to order individual units.",
+  "reset": "Reset example",
+  "quantity": "Units per order",
+  "ideal": "Theoretical EOQ",
+  "packs": "Packs per order",
+  "orders": "Orders per year",
+  "average": "Average stock (units)",
+  "orderCost": "Annual ordering cost",
+  "holdCost": "Annual holding cost",
+  "total": "Total annual cost",
+  "note": "Costs cover ordering and holding inventory. Purchases are excluded.",
+  "empty": "Enter annual demand and both costs.",
+  "positive": "Enter a number greater than zero.",
+  "whole": "Enter a positive whole number.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

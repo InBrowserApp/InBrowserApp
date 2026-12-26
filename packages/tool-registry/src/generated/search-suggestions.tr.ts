@@ -1833,6 +1833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "finance",
+    name: "Ekonomik Sipariş Miktarı (EOQ) Hesaplayıcı",
+    slug: "eoq-calculator",
+  },
+  {
     category: "geo",
     name: "EPSG Koordinat Dönüştürücü",
     slug: "epsg-coordinate-transformer",

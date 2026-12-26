@@ -1,0 +1,23 @@
+{
+  "demand": "Jahresbedarf (Einheiten)",
+  "ordering": "Fixkosten pro Bestellung",
+  "holding": "Lagerkosten je Einheit und Jahr",
+  "pack": "Einheiten pro Packung (optional)",
+  "hint": "Verwende eine Währung. Lass die Packungsgröße leer für einzelne Einheiten.",
+  "reset": "Beispiel zurücksetzen",
+  "quantity": "Einheiten pro Bestellung",
+  "ideal": "Theoretische EOQ",
+  "packs": "Packungen pro Bestellung",
+  "orders": "Bestellungen pro Jahr",
+  "average": "Durchschnittsbestand (Einheiten)",
+  "orderCost": "Jährliche Bestellkosten",
+  "holdCost": "Jährliche Lagerkosten",
+  "total": "Jährliche Gesamtkosten",
+  "note": "Die Kosten umfassen Bestellung und Lagerung. Einkaufskosten sind ausgeschlossen.",
+  "empty": "Gib Jahresbedarf und beide Kosten ein.",
+  "positive": "Gib eine Zahl größer als null ein.",
+  "whole": "Gib eine positive ganze Zahl ein.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

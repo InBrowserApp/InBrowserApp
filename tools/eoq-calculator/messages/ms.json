@@ -1,0 +1,23 @@
+{
+  "demand": "Permintaan tahunan (unit)",
+  "ordering": "Kos tetap setiap pesanan",
+  "holding": "Kos simpanan seunit setahun",
+  "pack": "Unit setiap pek (pilihan)",
+  "hint": "Gunakan satu mata wang. Biarkan saiz pek kosong untuk memesan unit individu.",
+  "reset": "Set semula contoh",
+  "quantity": "Unit setiap pesanan",
+  "ideal": "EOQ teori",
+  "packs": "Pek setiap pesanan",
+  "orders": "Pesanan setahun",
+  "average": "Stok purata (unit)",
+  "orderCost": "Kos pesanan tahunan",
+  "holdCost": "Kos simpanan tahunan",
+  "total": "Jumlah kos tahunan",
+  "note": "Kos meliputi pesanan dan simpanan, tidak termasuk pembelian.",
+  "empty": "Masukkan permintaan tahunan dan kedua-dua kos.",
+  "positive": "Masukkan nombor lebih daripada sifar.",
+  "whole": "Masukkan nombor bulat positif.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

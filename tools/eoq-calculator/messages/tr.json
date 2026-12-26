@@ -1,0 +1,23 @@
+{
+  "demand": "Yıllık talep (birim)",
+  "ordering": "Sipariş başına sabit maliyet",
+  "holding": "Birim başına yıllık elde bulundurma maliyeti",
+  "pack": "Paket başına birim (isteğe bağlı)",
+  "hint": "Tek para birimi kullanın. Tek tek sipariş için paket miktarını boş bırakın.",
+  "reset": "Örneği sıfırla",
+  "quantity": "Sipariş başına birim",
+  "ideal": "Teorik EOQ",
+  "packs": "Sipariş başına paket",
+  "orders": "Yıllık sipariş sayısı",
+  "average": "Ortalama stok (birim)",
+  "orderCost": "Yıllık sipariş maliyeti",
+  "holdCost": "Yıllık elde bulundurma maliyeti",
+  "total": "Toplam yıllık maliyet",
+  "note": "Maliyetler sipariş ve stok bulundurmayı kapsar. Satın alma maliyetleri hariçtir.",
+  "empty": "Yıllık talebi ve iki maliyeti girin.",
+  "positive": "Sıfırdan büyük bir sayı girin.",
+  "whole": "Pozitif bir tam sayı girin.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}
