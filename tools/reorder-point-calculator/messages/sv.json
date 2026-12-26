@@ -1,0 +1,22 @@
+{
+  "daily": "Genomsnittlig daglig efterfrågan",
+  "lead": "Ledtid i dagar",
+  "buffer": "Säkerhetslager",
+  "position": "Lagerposition",
+  "optional": "Valfritt",
+  "hint": "Använd samma enhet överallt. Lämna säkerhetslager tomt för noll.",
+  "positionHint": "I lager + beställt − restorder",
+  "positive": "Ange ett positivt tal med högst 9 heltalssiffror och 4 decimaler.",
+  "stockError": "Ange noll eller ett positivt heltal med högst 18 siffror.",
+  "positionError": "Ange ett heltal med högst 18 siffror. Negativa värden tillåts.",
+  "point": "Beställningspunkt",
+  "demand": "Efterfrågan under ledtiden",
+  "above": "Enheter över beställningspunkten",
+  "reached": "Beställningspunkten har nåtts. Kontrollera påfyllningen.",
+  "prompt": "Ange daglig efterfrågan och ledtid för att beräkna beställningspunkten.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

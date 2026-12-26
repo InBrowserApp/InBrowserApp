@@ -4808,6 +4808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rental-yield-calculator",
   },
   {
+    category: "finance",
+    name: "Bestelpunt berekenen",
+    slug: "reorder-point-calculator",
+  },
+  {
     category: "science",
     name: "Weerstandskleurcode calculator",
     slug: "resistor-color-code-calculator",

@@ -4808,6 +4808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rental-yield-calculator",
   },
   {
+    category: "finance",
+    name: "Công cụ tính điểm đặt hàng lại",
+    slug: "reorder-point-calculator",
+  },
+  {
     category: "science",
     name: "Máy tính mã màu điện trở",
     slug: "resistor-color-code-calculator",

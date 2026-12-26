@@ -4808,6 +4808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rental-yield-calculator",
   },
   {
+    category: "finance",
+    name: "Calculadora de ponto de pedido",
+    slug: "reorder-point-calculator",
+  },
+  {
     category: "science",
     name: "Calculadora de código de cores de resistores",
     slug: "resistor-color-code-calculator",

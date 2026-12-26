@@ -1,0 +1,4 @@
+{
+  "name": "Yeniden Sipariş Noktası Hesaplayıcı",
+  "description": "Günlük talep, tedarik süresi ve emniyet stokuna göre stokun ne zaman sipariş edileceğini bulun. Stok pozisyonunu yeniden sipariş noktasıyla tam birimler üzerinden karşılaştırın."
+}

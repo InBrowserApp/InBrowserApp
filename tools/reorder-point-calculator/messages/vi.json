@@ -1,0 +1,22 @@
+{
+  "daily": "Nhu cầu trung bình mỗi ngày",
+  "lead": "Thời gian chờ (ngày)",
+  "buffer": "Tồn kho an toàn",
+  "position": "Vị thế tồn kho",
+  "optional": "Không bắt buộc",
+  "hint": "Dùng cùng một đơn vị cho mọi giá trị. Để trống tồn kho an toàn nếu bằng 0.",
+  "positionHint": "Tồn kho hiện có + hàng đã đặt − đơn hàng chưa giao",
+  "positive": "Nhập số dương có tối đa 9 chữ số phần nguyên và 4 chữ số thập phân.",
+  "stockError": "Nhập 0 hoặc số nguyên dương có tối đa 18 chữ số.",
+  "positionError": "Nhập số nguyên có tối đa 18 chữ số. Có thể nhập số âm.",
+  "point": "Điểm đặt hàng lại",
+  "demand": "Nhu cầu trong thời gian chờ",
+  "above": "Số đơn vị vượt điểm đặt hàng lại",
+  "reached": "Đã đạt điểm đặt hàng lại. Hãy xem xét bổ sung hàng ngay.",
+  "prompt": "Nhập nhu cầu hàng ngày và thời gian chờ để tính điểm đặt hàng lại.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator punktu ponownego zamówienia",
+  "description": "Ustal moment zamówienia na podstawie dziennego popytu, czasu dostawy i zapasu bezpieczeństwa. Porównaj pozycję zapasu z punktem zamówienia w pełnych jednostkach."
+}

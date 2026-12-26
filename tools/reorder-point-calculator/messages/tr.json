@@ -1,0 +1,22 @@
+{
+  "daily": "Ortalama günlük talep",
+  "lead": "Gün olarak tedarik süresi",
+  "buffer": "Emniyet stoku",
+  "position": "Stok pozisyonu",
+  "optional": "İsteğe bağlı",
+  "hint": "Her yerde aynı birimi kullanın. Emniyet stoku boşsa sıfır kabul edilir.",
+  "positionHint": "Eldeki + siparişteki − karşılanmamış müşteri siparişleri",
+  "positive": "Tam kısmı en fazla 9, ondalık kısmı en fazla 4 basamaklı pozitif sayı girin.",
+  "stockError": "Sıfır veya en fazla 18 basamaklı pozitif tam sayı girin.",
+  "positionError": "En fazla 18 basamaklı bir tam sayı girin. Negatif değerlere izin verilir.",
+  "point": "Yeniden sipariş noktası",
+  "demand": "Tedarik süresindeki talep",
+  "above": "Sipariş noktasının üzerindeki birimler",
+  "reached": "Yeniden sipariş noktasına ulaşıldı. Stok yenilemeyi şimdi gözden geçirin.",
+  "prompt": "Hesaplama için günlük talebi ve tedarik süresini girin.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

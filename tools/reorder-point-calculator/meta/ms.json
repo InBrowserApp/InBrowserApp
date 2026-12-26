@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Titik Pesanan Semula",
+  "description": "Tentukan masa untuk membuat pesanan semula berdasarkan permintaan harian, masa menunggu pembekal dan stok keselamatan. Bandingkan kedudukan inventori dengan titik pesanan semula dalam unit bulat."
+}

@@ -88414,6 +88414,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "reorder-point-calculator",
+    language: "ar",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "de",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "en",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "es",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "fr",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "he",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "hi",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "id",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "it",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "ja",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "ko",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "ms",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "nl",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "no",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "pl",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "pt",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "ru",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "sv",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "th",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "tr",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "vi",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "reorder-point-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "resistor-color-code-calculator",
     language: "ar",
   },

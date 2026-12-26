@@ -1,0 +1,4 @@
+{
+  "name": "Beregn bestillingspunkt",
+  "description": "Finn ut når lageret bør fylles på ut fra daglig etterspørsel, leveringstid og sikkerhetslager. Sammenlign lagerposisjonen med bestillingspunktet i hele enheter."
+}

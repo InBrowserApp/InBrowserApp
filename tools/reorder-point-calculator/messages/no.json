@@ -1,0 +1,22 @@
+{
+  "daily": "Gjennomsnittlig daglig etterspørsel",
+  "lead": "Leveringstid i dager",
+  "buffer": "Sikkerhetslager",
+  "position": "Lagerposisjon",
+  "optional": "Valgfritt",
+  "hint": "Bruk samme enhet overalt. La sikkerhetslager stå tomt for null.",
+  "positionHint": "På lager + bestilt − restordrer",
+  "positive": "Skriv inn et positivt tall med opptil 9 sifre før og 4 etter kommaet.",
+  "stockError": "Skriv inn null eller et positivt heltall med opptil 18 sifre.",
+  "positionError": "Skriv inn et heltall med opptil 18 sifre. Negative verdier er tillatt.",
+  "point": "Bestillingspunkt",
+  "demand": "Etterspørsel i leveringstiden",
+  "above": "Enheter over bestillingspunktet",
+  "reached": "Bestillingspunktet er nådd. Vurder påfyll nå.",
+  "prompt": "Oppgi daglig etterspørsel og leveringstid for å beregne bestillingspunktet.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

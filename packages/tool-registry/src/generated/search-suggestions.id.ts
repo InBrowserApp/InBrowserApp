@@ -4808,6 +4808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rental-yield-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Titik Pemesanan Ulang",
+    slug: "reorder-point-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator Kode Warna Resistor",
     slug: "resistor-color-code-calculator",

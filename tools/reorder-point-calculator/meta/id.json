@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Titik Pemesanan Ulang",
+  "description": "Tentukan waktu pemesanan ulang berdasarkan permintaan harian, waktu tunggu pemasok, dan stok pengaman. Bandingkan posisi persediaan dengan titik pemesanan ulang dalam satuan bulat."
+}

@@ -1,0 +1,22 @@
+{
+  "daily": "Durchschnittlicher Tagesbedarf",
+  "lead": "Lieferzeit in Tagen",
+  "buffer": "Sicherheitsbestand",
+  "position": "Bestandsposition",
+  "optional": "Optional",
+  "hint": "Verwende überall dieselbe Einheit. Ein leerer Sicherheitsbestand entspricht null.",
+  "positionHint": "Lagerbestand + Bestellungen − Rückstände",
+  "positive": "Gib eine positive Zahl mit bis zu 9 Vorkomma- und 4 Nachkommastellen ein.",
+  "stockError": "Gib null oder eine positive ganze Zahl mit bis zu 18 Stellen ein.",
+  "positionError": "Gib eine ganze Zahl mit bis zu 18 Stellen ein. Negative Werte sind erlaubt.",
+  "point": "Meldebestand",
+  "demand": "Bedarf während der Lieferzeit",
+  "above": "Einheiten über dem Meldebestand",
+  "reached": "Meldebestand erreicht. Prüfe jetzt die Nachbestellung.",
+  "prompt": "Gib Tagesbedarf und Lieferzeit ein, um den Meldebestand zu berechnen.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

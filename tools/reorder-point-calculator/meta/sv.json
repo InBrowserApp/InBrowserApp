@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna beställningspunkt",
+  "description": "Beräkna när lagret ska fyllas på utifrån daglig efterfrågan, ledtid och säkerhetslager. Jämför lagerpositionen med beställningspunkten i hela enheter."
+}

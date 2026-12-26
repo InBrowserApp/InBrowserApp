@@ -1202,6 +1202,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "rent-affordability-calculator": () =>
     import("@tool/rent-affordability-calculator/page"),
   "rental-yield-calculator": () => import("@tool/rental-yield-calculator/page"),
+  "reorder-point-calculator": () =>
+    import("@tool/reorder-point-calculator/page"),
   "resistor-color-code-calculator": () =>
     import("@tool/resistor-color-code-calculator/page"),
   "resize-pdf-pages": () => import("@tool/resize-pdf-pages/page"),

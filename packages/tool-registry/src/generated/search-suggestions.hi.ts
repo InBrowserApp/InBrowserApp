@@ -4808,6 +4808,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rental-yield-calculator",
   },
   {
+    category: "finance",
+    name: "रीऑर्डर पॉइंट कैलकुलेटर",
+    slug: "reorder-point-calculator",
+  },
+  {
     category: "science",
     name: "प्रतिरोधक रंग कोड कैलकुलेटर",
     slug: "resistor-color-code-calculator",
