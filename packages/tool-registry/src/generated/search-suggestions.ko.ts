@@ -4713,6 +4713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-generator",
   },
   {
+    category: "finance",
+    name: "투자수익률(ROI) 계산기",
+    slug: "roi-calculator",
+  },
+  {
     category: "math",
     name: "아라비아 ↔ 로마 숫자 변환기",
     slug: "roman-numeral-converter",

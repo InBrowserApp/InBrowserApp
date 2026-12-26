@@ -1,0 +1,21 @@
+{
+  "initial": "Investissement initial",
+  "final": "Valeur finale ou produit de la vente",
+  "costs": "Coûts supplémentaires",
+  "income": "Revenus perçus",
+  "optional": "facultatif",
+  "hint": "Utilisez une seule devise. Saisissez les montants sans symbole monétaire ni séparateur de milliers.",
+  "positive": "Saisissez un montant supérieur à zéro avec deux décimales au maximum.",
+  "invalid": "Saisissez zéro ou un montant positif avec deux décimales au maximum.",
+  "empty": "Saisissez l’investissement initial et la valeur finale pour voir votre rendement.",
+  "roi": "Retour sur investissement (ROI)",
+  "profit": "Gain ou perte nette",
+  "totalCost": "Coût total",
+  "totalValue": "Recettes totales",
+  "breakEven": "Valeur finale minimale pour couvrir les coûts",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

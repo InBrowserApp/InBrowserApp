@@ -1,0 +1,21 @@
+{
+  "initial": "Startkapital",
+  "final": "Endwert oder Verkaufserlös",
+  "costs": "Zusätzliche Kosten",
+  "income": "Einnahmen",
+  "optional": "optional",
+  "hint": "Verwende eine Währung. Gib Beträge ohne Währungssymbole oder Tausendertrennzeichen ein.",
+  "positive": "Gib einen Betrag über null mit bis zu zwei Dezimalstellen ein.",
+  "invalid": "Gib null oder einen positiven Betrag mit bis zu zwei Dezimalstellen ein.",
+  "empty": "Gib Startkapital und Endwert ein, um deine Rendite zu sehen.",
+  "roi": "Kapitalrendite (ROI)",
+  "profit": "Nettogewinn oder Nettoverlust",
+  "totalCost": "Gesamtkosten",
+  "totalValue": "Gesamterlös",
+  "breakEven": "Mindestendwert zum Kostenausgleich",
+  "example": "Beispiel",
+  "clear": "Leeren",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

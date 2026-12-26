@@ -4713,6 +4713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-generator",
   },
   {
+    category: "finance",
+    name: "निवेश पर रिटर्न (ROI) कैलकुलेटर",
+    slug: "roi-calculator",
+  },
+  {
     category: "math",
     name: "अरबी ↔ रोमन अंक कनवर्टर",
     slug: "roman-numeral-converter",

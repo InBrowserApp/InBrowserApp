@@ -1,0 +1,21 @@
+{
+  "initial": "Begininvestering",
+  "final": "Eindwaarde of verkoopopbrengst",
+  "costs": "Extra kosten",
+  "income": "Ontvangen inkomsten",
+  "optional": "optioneel",
+  "hint": "Gebruik één valuta. Voer bedragen in zonder valutasymbolen of scheidingstekens voor duizendtallen.",
+  "positive": "Voer een bedrag groter dan nul in met maximaal twee decimalen.",
+  "invalid": "Voer nul of een positief bedrag in met maximaal twee decimalen.",
+  "empty": "Vul de begininvestering en eindwaarde in om je rendement te zien.",
+  "roi": "Rendement op investering (ROI)",
+  "profit": "Nettowinst of nettoverlies",
+  "totalCost": "Totale kosten",
+  "totalValue": "Totale opbrengst",
+  "breakEven": "Minimale eindwaarde om kosten terug te verdienen",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

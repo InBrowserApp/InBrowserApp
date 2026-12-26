@@ -4713,6 +4713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-generator",
   },
   {
+    category: "finance",
+    name: "Yatırım Getirisi (ROI) Hesaplama",
+    slug: "roi-calculator",
+  },
+  {
     category: "math",
     name: "Arap ↔ Roma Rakamları Dönüştürücü",
     slug: "roman-numeral-converter",

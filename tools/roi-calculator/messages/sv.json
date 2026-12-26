@@ -1,0 +1,21 @@
+{
+  "initial": "Ursprunglig investering",
+  "final": "Slutvärde eller försäljningsbelopp",
+  "costs": "Ytterligare kostnader",
+  "income": "Erhållna inkomster",
+  "optional": "valfritt",
+  "hint": "Använd en valuta. Ange belopp utan valutasymboler eller tusentalsavgränsare.",
+  "positive": "Ange ett belopp över noll med högst två decimaler.",
+  "invalid": "Ange noll eller ett positivt belopp med högst två decimaler.",
+  "empty": "Ange ursprunglig investering och slutvärde för att se avkastningen.",
+  "roi": "Avkastning på investering (ROI)",
+  "profit": "Nettovinst eller nettoförlust",
+  "totalCost": "Total kostnad",
+  "totalValue": "Totala intäkter",
+  "breakEven": "Lägsta slutvärde för att täcka kostnaderna",
+  "example": "Prova exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

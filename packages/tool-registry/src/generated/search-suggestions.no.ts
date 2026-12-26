@@ -4713,6 +4713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-generator",
   },
   {
+    category: "finance",
+    name: "Kalkulator for avkastning på investering (ROI)",
+    slug: "roi-calculator",
+  },
+  {
     category: "math",
     name: "Arabisk ↔ Romersk Konverterer",
     slug: "roman-numeral-converter",

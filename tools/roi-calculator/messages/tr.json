@@ -1,0 +1,21 @@
+{
+  "initial": "İlk yatırım",
+  "final": "Son değer veya satış geliri",
+  "costs": "Ek maliyetler",
+  "income": "Elde edilen gelir",
+  "optional": "isteğe bağlı",
+  "hint": "Tek bir para birimi kullanın. Tutarları para birimi simgesi veya binlik ayırıcı kullanmadan girin.",
+  "positive": "Sıfırdan büyük ve en fazla iki ondalık basamaklı bir tutar girin.",
+  "invalid": "Sıfır veya pozitif, en fazla iki ondalık basamaklı bir tutar girin.",
+  "empty": "Getiriyi görmek için ilk yatırımı ve son değeri girin.",
+  "roi": "Yatırım getirisi (ROI)",
+  "profit": "Net kâr veya zarar",
+  "totalCost": "Toplam maliyet",
+  "totalValue": "Toplam gelir",
+  "breakEven": "Başabaş için gereken en düşük son değer",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

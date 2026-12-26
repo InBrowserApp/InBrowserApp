@@ -4713,6 +4713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-generator",
   },
   {
+    category: "finance",
+    name: "Calculateur de retour sur investissement (ROI)",
+    slug: "roi-calculator",
+  },
+  {
     category: "math",
     name: "Convertisseur Arabe ↔ Romain",
     slug: "roman-numeral-converter",
