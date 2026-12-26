@@ -1658,6 +1658,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "add-grid-to-image",
+    language: "ar",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "de",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "en",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "es",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "fr",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "he",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "hi",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "id",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "it",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "ja",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "ko",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "ms",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "nl",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "no",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "pl",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "pt",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "ru",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "sv",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "th",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "tr",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "vi",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "zh-CN",
+  },
+  {
+    slug: "add-grid-to-image",
+    language: "zh-TW",
+  },
+  {
     slug: "add-line-numbers",
     language: "ar",
   },

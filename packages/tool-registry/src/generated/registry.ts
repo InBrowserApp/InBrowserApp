@@ -2418,6 +2418,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "add-grid-to-image",
+    category: "image",
+    icon: "grid-3x3",
+    tags: [
+      "add grid to image",
+      "grid drawing tool",
+      "photo grid overlay",
+      "drawing reference",
+      "rule of thirds",
+      "square grid",
+      "transparent grid",
+    ],
+    locales: {
+      ar: {
+        name: "إضافة شبكة إلى صورة",
+        description:
+          "أضف شبكة رسم مربعة أو صفوفًا وأعمدة مخصصة إلى صورة، واضبط لون الخط وعرضه وعتامته، ثم احفظ PNG.",
+      },
+      de: {
+        name: "Raster über Bild legen",
+        description:
+          "Lege ein quadratisches Zeichenraster oder eigene Zeilen und Spalten über ein Foto. Passe Linienfarbe, Breite und Deckkraft an.",
+      },
+      en: {
+        name: "Add Grid to Image",
+        description:
+          "Overlay a square drawing grid or custom rows and columns on a photo. Adjust line color, width and opacity. Save the full-size image or a transparent grid as PNG.",
+      },
+      es: {
+        name: "Añadir cuadrícula a imagen",
+        description:
+          "Superpón una cuadrícula de dibujo o filas y columnas a una foto. Ajusta color, ancho y opacidad y guarda la imagen o cuadrícula transparente en PNG.",
+      },
+      fr: {
+        name: "Ajouter une grille à une image",
+        description:
+          "Superposez une grille de dessin carrée ou des lignes et colonnes à une photo. Réglez couleur, largeur et opacité, puis enregistrez l’image ou la grille transparente en PNG.",
+      },
+      he: {
+        name: "הוספת רשת לתמונה",
+        description:
+          "הוסיפו רשת ריבועים או שורות ועמודות מותאמות לתמונה, התאימו צבע, רוחב ואטימות קווים ושמרו PNG.",
+      },
+      hi: {
+        name: "चित्र पर ग्रिड जोड़ें",
+        description:
+          "फ़ोटो पर वर्गाकार ड्रॉइंग ग्रिड या पंक्तियाँ और कॉलम जोड़ें। रेखा का रंग, चौड़ाई और अपारदर्शिता बदलें तथा PNG सहेजें।",
+      },
+      id: {
+        name: "Tambahkan Kisi ke Gambar",
+        description:
+          "Tambahkan kisi gambar persegi atau baris dan kolom khusus pada foto. Atur warna, lebar dan opasitas garis, lalu simpan PNG.",
+      },
+      it: {
+        name: "Aggiungere griglia a immagine",
+        description:
+          "Sovrapponi una griglia quadrata o righe e colonne a una foto. Regola colore, spessore e opacità e salva l’immagine o la griglia trasparente in PNG.",
+      },
+      ja: {
+        name: "画像にグリッドを追加",
+        description:
+          "写真に正方形の描画グリッドや指定した行・列を重ねます。線の色、幅、不透明度を調整し、元サイズの画像や透明なグリッドをPNGで保存できます。",
+      },
+      ko: {
+        name: "이미지에 격자 추가",
+        description:
+          "사진에 정사각형 그리기 격자나 지정한 행과 열을 겹칩니다. 선 색상, 너비와 불투명도를 조절하고 원본 크기 이미지 또는 투명 격자를 PNG로 저장하세요.",
+      },
+      ms: {
+        name: "Tambah Grid pada Imej",
+        description:
+          "Tambahkan grid lukisan segi empat sama atau baris dan lajur tersuai pada foto. Laraskan warna, lebar dan kelegapan garis, lalu simpan PNG.",
+      },
+      nl: {
+        name: "Raster op afbeelding plaatsen",
+        description:
+          "Plaats een vierkant tekenraster of eigen rijen en kolommen op een foto. Pas lijnkleur, breedte en dekking aan.",
+      },
+      no: {
+        name: "Legg rutenett på bilde",
+        description:
+          "Legg et kvadratisk tegnerutenett eller egne rader og kolonner over et bilde. Juster linjefarge, bredde og dekkevne.",
+      },
+      pl: {
+        name: "Dodaj siatkę do obrazu",
+        description:
+          "Nałóż kwadratową siatkę rysunkową lub własne wiersze i kolumny na zdjęcie. Dostosuj kolor, szerokość i krycie linii.",
+      },
+      pt: {
+        name: "Adicionar grade à imagem",
+        description:
+          "Sobreponha uma grade quadrada ou linhas e colunas a uma foto. Ajuste cor, espessura e opacidade e salve a imagem ou grade transparente em PNG.",
+      },
+      ru: {
+        name: "Добавить сетку на изображение",
+        description:
+          "Наложите квадратную сетку для рисования или заданные строки и столбцы на фото. Настройте цвет, ширину и непрозрачность линий.",
+      },
+      sv: {
+        name: "Lägg rutnät på bild",
+        description:
+          "Lägg ett kvadratiskt ritnät eller egna rader och kolumner över ett foto. Justera linjefärg, bredd och opacitet.",
+      },
+      th: {
+        name: "เพิ่มกริดบนภาพ",
+        description:
+          "วางกริดวาดภาพแบบช่องสี่เหลี่ยมจัตุรัสหรือกำหนดแถวและคอลัมน์บนภาพ ปรับสี ความหนา และความทึบของเส้น แล้วบันทึกภาพขนาดเต็มหรือกริดโปร่งใสเป็น PNG",
+      },
+      tr: {
+        name: "Görsele Izgara Ekle",
+        description:
+          "Fotoğrafa kare çizim ızgarası veya satır ve sütunlar ekleyin. Çizgi rengini, kalınlığını ve matlığını ayarlayıp görseli veya saydam ızgarayı PNG kaydedin.",
+      },
+      vi: {
+        name: "Thêm lưới vào ảnh",
+        description:
+          "Phủ lưới ô vuông để vẽ hoặc số hàng và cột tùy chỉnh lên ảnh. Chỉnh màu, độ rộng và độ mờ đục của đường, lưu ảnh đủ kích thước hoặc lưới trong suốt dạng PNG.",
+      },
+      "zh-CN": {
+        name: "图片加网格",
+        description:
+          "在照片上叠加方格绘画网格或自定义行列。调整线条颜色、宽度和不透明度，保存原尺寸图片或透明网格 PNG。",
+      },
+      "zh-TW": {
+        name: "圖片加格線",
+        description:
+          "在照片上疊加方格繪畫格線或自訂列欄。調整線條顏色、寬度和不透明度，儲存原尺寸圖片或透明格線 PNG。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: [
+      "graph-paper-generator",
+      "image-cropper",
+      "image-splitter",
+      "image-annotator",
+    ],
+  },
+  {
     slug: "add-line-numbers",
     category: "text",
     icon: "list-ordered",
@@ -163563,6 +163701,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "image-resizer",
       "transparent-image-trimmer",
       "circle-image-cropper",
+    ],
+  },
+  "add-grid-to-image": {
+    slug: "add-grid-to-image",
+    category: "image",
+    icon: "grid-3x3",
+    tags: [
+      "add grid to image",
+      "grid drawing tool",
+      "photo grid overlay",
+      "drawing reference",
+      "rule of thirds",
+      "square grid",
+      "transparent grid",
+    ],
+    locales: {
+      ar: {
+        name: "إضافة شبكة إلى صورة",
+        description:
+          "أضف شبكة رسم مربعة أو صفوفًا وأعمدة مخصصة إلى صورة، واضبط لون الخط وعرضه وعتامته، ثم احفظ PNG.",
+      },
+      de: {
+        name: "Raster über Bild legen",
+        description:
+          "Lege ein quadratisches Zeichenraster oder eigene Zeilen und Spalten über ein Foto. Passe Linienfarbe, Breite und Deckkraft an.",
+      },
+      en: {
+        name: "Add Grid to Image",
+        description:
+          "Overlay a square drawing grid or custom rows and columns on a photo. Adjust line color, width and opacity. Save the full-size image or a transparent grid as PNG.",
+      },
+      es: {
+        name: "Añadir cuadrícula a imagen",
+        description:
+          "Superpón una cuadrícula de dibujo o filas y columnas a una foto. Ajusta color, ancho y opacidad y guarda la imagen o cuadrícula transparente en PNG.",
+      },
+      fr: {
+        name: "Ajouter une grille à une image",
+        description:
+          "Superposez une grille de dessin carrée ou des lignes et colonnes à une photo. Réglez couleur, largeur et opacité, puis enregistrez l’image ou la grille transparente en PNG.",
+      },
+      he: {
+        name: "הוספת רשת לתמונה",
+        description:
+          "הוסיפו רשת ריבועים או שורות ועמודות מותאמות לתמונה, התאימו צבע, רוחב ואטימות קווים ושמרו PNG.",
+      },
+      hi: {
+        name: "चित्र पर ग्रिड जोड़ें",
+        description:
+          "फ़ोटो पर वर्गाकार ड्रॉइंग ग्रिड या पंक्तियाँ और कॉलम जोड़ें। रेखा का रंग, चौड़ाई और अपारदर्शिता बदलें तथा PNG सहेजें।",
+      },
+      id: {
+        name: "Tambahkan Kisi ke Gambar",
+        description:
+          "Tambahkan kisi gambar persegi atau baris dan kolom khusus pada foto. Atur warna, lebar dan opasitas garis, lalu simpan PNG.",
+      },
+      it: {
+        name: "Aggiungere griglia a immagine",
+        description:
+          "Sovrapponi una griglia quadrata o righe e colonne a una foto. Regola colore, spessore e opacità e salva l’immagine o la griglia trasparente in PNG.",
+      },
+      ja: {
+        name: "画像にグリッドを追加",
+        description:
+          "写真に正方形の描画グリッドや指定した行・列を重ねます。線の色、幅、不透明度を調整し、元サイズの画像や透明なグリッドをPNGで保存できます。",
+      },
+      ko: {
+        name: "이미지에 격자 추가",
+        description:
+          "사진에 정사각형 그리기 격자나 지정한 행과 열을 겹칩니다. 선 색상, 너비와 불투명도를 조절하고 원본 크기 이미지 또는 투명 격자를 PNG로 저장하세요.",
+      },
+      ms: {
+        name: "Tambah Grid pada Imej",
+        description:
+          "Tambahkan grid lukisan segi empat sama atau baris dan lajur tersuai pada foto. Laraskan warna, lebar dan kelegapan garis, lalu simpan PNG.",
+      },
+      nl: {
+        name: "Raster op afbeelding plaatsen",
+        description:
+          "Plaats een vierkant tekenraster of eigen rijen en kolommen op een foto. Pas lijnkleur, breedte en dekking aan.",
+      },
+      no: {
+        name: "Legg rutenett på bilde",
+        description:
+          "Legg et kvadratisk tegnerutenett eller egne rader og kolonner over et bilde. Juster linjefarge, bredde og dekkevne.",
+      },
+      pl: {
+        name: "Dodaj siatkę do obrazu",
+        description:
+          "Nałóż kwadratową siatkę rysunkową lub własne wiersze i kolumny na zdjęcie. Dostosuj kolor, szerokość i krycie linii.",
+      },
+      pt: {
+        name: "Adicionar grade à imagem",
+        description:
+          "Sobreponha uma grade quadrada ou linhas e colunas a uma foto. Ajuste cor, espessura e opacidade e salve a imagem ou grade transparente em PNG.",
+      },
+      ru: {
+        name: "Добавить сетку на изображение",
+        description:
+          "Наложите квадратную сетку для рисования или заданные строки и столбцы на фото. Настройте цвет, ширину и непрозрачность линий.",
+      },
+      sv: {
+        name: "Lägg rutnät på bild",
+        description:
+          "Lägg ett kvadratiskt ritnät eller egna rader och kolumner över ett foto. Justera linjefärg, bredd och opacitet.",
+      },
+      th: {
+        name: "เพิ่มกริดบนภาพ",
+        description:
+          "วางกริดวาดภาพแบบช่องสี่เหลี่ยมจัตุรัสหรือกำหนดแถวและคอลัมน์บนภาพ ปรับสี ความหนา และความทึบของเส้น แล้วบันทึกภาพขนาดเต็มหรือกริดโปร่งใสเป็น PNG",
+      },
+      tr: {
+        name: "Görsele Izgara Ekle",
+        description:
+          "Fotoğrafa kare çizim ızgarası veya satır ve sütunlar ekleyin. Çizgi rengini, kalınlığını ve matlığını ayarlayıp görseli veya saydam ızgarayı PNG kaydedin.",
+      },
+      vi: {
+        name: "Thêm lưới vào ảnh",
+        description:
+          "Phủ lưới ô vuông để vẽ hoặc số hàng và cột tùy chỉnh lên ảnh. Chỉnh màu, độ rộng và độ mờ đục của đường, lưu ảnh đủ kích thước hoặc lưới trong suốt dạng PNG.",
+      },
+      "zh-CN": {
+        name: "图片加网格",
+        description:
+          "在照片上叠加方格绘画网格或自定义行列。调整线条颜色、宽度和不透明度，保存原尺寸图片或透明网格 PNG。",
+      },
+      "zh-TW": {
+        name: "圖片加格線",
+        description:
+          "在照片上疊加方格繪畫格線或自訂列欄。調整線條顏色、寬度和不透明度，儲存原尺寸圖片或透明格線 PNG。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: [
+      "graph-paper-generator",
+      "image-cropper",
+      "image-splitter",
+      "image-annotator",
     ],
   },
   "add-line-numbers": {

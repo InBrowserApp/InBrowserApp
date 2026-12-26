@@ -93,6 +93,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-border-to-image",
   },
   {
+    category: "image",
+    name: "चित्र पर ग्रिड जोड़ें",
+    slug: "add-grid-to-image",
+  },
+  {
     category: "text",
     name: "टेक्स्ट में पंक्ति नंबर जोड़ें",
     slug: "add-line-numbers",

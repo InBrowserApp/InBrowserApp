@@ -93,6 +93,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-border-to-image",
   },
   {
+    category: "image",
+    name: "Görsele Izgara Ekle",
+    slug: "add-grid-to-image",
+  },
+  {
     category: "text",
     name: "Metne Satır Numarası Ekle",
     slug: "add-line-numbers",

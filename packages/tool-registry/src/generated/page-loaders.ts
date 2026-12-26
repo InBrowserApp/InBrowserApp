@@ -29,6 +29,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "acid-base-titration-curve": () =>
     import("@tool/acid-base-titration-curve/page"),
   "add-border-to-image": () => import("@tool/add-border-to-image/page"),
+  "add-grid-to-image": () => import("@tool/add-grid-to-image/page"),
   "add-line-numbers": () => import("@tool/add-line-numbers/page"),
   "add-prefix-suffix": () => import("@tool/add-prefix-suffix/page"),
   "adler32-hash-text-or-file": () =>

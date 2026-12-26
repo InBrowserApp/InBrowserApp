@@ -93,6 +93,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-border-to-image",
   },
   {
+    category: "image",
+    name: "Tambahkan Kisi ke Gambar",
+    slug: "add-grid-to-image",
+  },
+  {
     category: "text",
     name: "Tambahkan Nomor Baris ke Teks",
     slug: "add-line-numbers",

@@ -93,6 +93,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-border-to-image",
   },
   {
+    category: "image",
+    name: "圖片加格線",
+    slug: "add-grid-to-image",
+  },
+  {
     category: "text",
     name: "為文字加入行號",
     slug: "add-line-numbers",
