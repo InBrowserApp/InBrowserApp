@@ -14,7 +14,7 @@
   "notice": "Zapas uwzględnia krótkie szczyty. Wysokie poziomy odsłuchu mogą uszkodzić słuch.",
   "empty": "Wpisz czułość, impedancję i poziom docelowy.",
   "dbError": "Wpisz wartość od 0 do 200.",
-  "impedanceError": "Wpisz od 0,1 do 100 000 Ω.",
+  "impedanceError": "Wpisz od 0,1 do 100000 Ω.",
   "headroomError": "Wpisz od 0 do 60 dB.",
   "copy": "Kopiuj wyniki",
   "copied": "Skopiowano",

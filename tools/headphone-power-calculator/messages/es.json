@@ -14,7 +14,7 @@
   "notice": "El margen cubre picos breves. Los niveles altos pueden dañar la audición.",
   "empty": "Introduce sensibilidad, impedancia y nivel objetivo.",
   "dbError": "Introduce un valor de 0 a 200.",
-  "impedanceError": "Introduce de 0,1 a 100.000 Ω.",
+  "impedanceError": "Introduce de 0,1 a 100000 Ω.",
   "headroomError": "Introduce de 0 a 60 dB.",
   "copy": "Copiar resultados",
   "copied": "Copiado",

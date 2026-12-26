@@ -14,7 +14,7 @@
   "notice": "Die Reserve berücksichtigt kurze Spitzen. Hohe Hörpegel können das Gehör schädigen.",
   "empty": "Empfindlichkeit, Impedanz und Zielpegel eingeben.",
   "dbError": "Wert von 0 bis 200 eingeben.",
-  "impedanceError": "0,1 bis 100.000 Ω eingeben.",
+  "impedanceError": "0,1 bis 100000 Ω eingeben.",
   "headroomError": "0 bis 60 dB eingeben.",
   "copy": "Ergebnisse kopieren",
   "copied": "Kopiert",

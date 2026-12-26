@@ -14,7 +14,7 @@
   "notice": "余量用于短暂峰值。长时间高音量聆听可能损伤听力。",
   "empty": "请输入灵敏度、阻抗和目标声压级。",
   "dbError": "请输入 0 至 200 的数值。",
-  "impedanceError": "请输入 0.1 至 100,000 Ω。",
+  "impedanceError": "请输入 0.1 至 100000 Ω。",
   "headroomError": "请输入 0 至 60 dB。",
   "copy": "复制结果",
   "copied": "已复制",

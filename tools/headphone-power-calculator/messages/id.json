@@ -14,7 +14,7 @@
   "notice": "Headroom mengakomodasi puncak singkat. Level dengar tinggi dapat merusak pendengaran.",
   "empty": "Masukkan sensitivitas, impedansi, dan level target.",
   "dbError": "Masukkan nilai dari 0 hingga 200.",
-  "impedanceError": "Masukkan 0,1 hingga 100.000 Ω.",
+  "impedanceError": "Masukkan 0,1 hingga 100000 Ω.",
   "headroomError": "Masukkan 0 hingga 60 dB.",
   "copy": "Salin hasil",
   "copied": "Tersalin",

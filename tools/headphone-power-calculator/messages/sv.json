@@ -14,7 +14,7 @@
   "notice": "Marginalen täcker korta toppar. Höga ljudnivåer kan skada hörseln.",
   "empty": "Ange känslighet, impedans och önskad nivå.",
   "dbError": "Ange ett värde från 0 till 200.",
-  "impedanceError": "Ange 0,1 till 100 000 Ω.",
+  "impedanceError": "Ange 0,1 till 100000 Ω.",
   "headroomError": "Ange 0 till 60 dB.",
   "copy": "Kopiera resultat",
   "copied": "Kopierat",

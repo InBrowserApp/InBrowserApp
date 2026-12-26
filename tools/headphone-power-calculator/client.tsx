@@ -24,8 +24,12 @@ export default function HeadphonePowerCalculator({
   useEffect(() => setReady(true), [])
   const id = useId()
   const { result, invalid } = calculate(input, lang)
-  function quantity(n: number, unit: string) {
+  function quantity(n: number, unit: string, decimals?: number) {
     const size = Math.abs(n)
+    if (decimals !== undefined && size >= 0.01)
+      return (
+        n.toLocaleString(lang, { maximumFractionDigits: decimals }) + " " + unit
+      )
     return (
       n.toLocaleString(lang, {
         maximumSignificantDigits: 4,
@@ -43,16 +47,18 @@ export default function HeadphonePowerCalculator({
         [m.required, quantity(result.required, "mW")],
         [m.voltage, quantity(result.voltage, "V")],
         [m.current, quantity(result.current, "mA")],
-        [m.level, result.level.toLocaleString(lang) + " dB SPL"],
+        [m.level, quantity(result.level, "dB SPL", 3)],
         [
           m.equivalent,
-          result.equivalent.toLocaleString(lang, { maximumFractionDigits: 2 }) +
-            " " +
-            (input.reference === "dB/V" ? "dB/mW" : "dB/V"),
+          quantity(
+            result.equivalent,
+            input.reference === "dB/V" ? "dB/mW" : "dB/V",
+            2
+          ),
         ],
       ] as const)
     : []
-  const copy = rows
+  const copy = [[m.impedance, input.impedance.trim() + " Ω"] as const, ...rows]
     .map(
       ([label, value]) =>
         label +
@@ -75,6 +81,7 @@ export default function HeadphonePowerCalculator({
         <div className="flex gap-2">
           <Input
             className="h-11 min-w-0 tabular-nums md:text-base"
+            required={key !== "headroom"}
             name={key}
             id={id + key}
             autoComplete="off"

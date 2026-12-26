@@ -14,7 +14,7 @@
   "notice": "Il margine copre picchi brevi. Livelli elevati possono danneggiare l’udito.",
   "empty": "Inserisci sensibilità, impedenza e livello obiettivo.",
   "dbError": "Inserisci un valore da 0 a 200.",
-  "impedanceError": "Inserisci da 0,1 a 100.000 Ω.",
+  "impedanceError": "Inserisci da 0,1 a 100000 Ω.",
   "headroomError": "Inserisci da 0 a 60 dB.",
   "copy": "Copia risultati",
   "copied": "Copiato",

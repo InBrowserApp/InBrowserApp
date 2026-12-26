@@ -62,6 +62,7 @@ test("changes reference without rewriting the spec, copies and resets", () => {
   fireEvent.change(screen.getByRole("combobox"), { target: { value: "dB/V" } })
   expect(screen.getByText("31.25 mW")).toBeTruthy()
   fireEvent.click(screen.getByText(m.copy))
+  expect(writeText).toHaveBeenCalledWith(expect.stringContaining("32 Ω"))
   expect(writeText).toHaveBeenCalledWith(expect.stringContaining("85.05 dB/mW"))
   fireEvent.change(screen.getByLabelText(/Impedance/), {
     target: { value: "0" },
@@ -70,4 +71,17 @@ test("changes reference without rewriting the spec, copies and resets", () => {
   expect(screen.queryByText(m.copy)).toBeNull()
   fireEvent.click(screen.getByText(m.reset))
   expect(screen.getByText("1 mW")).toBeTruthy()
+})
+test("accepts ungrouped impedance limits in decimal-comma locales", () => {
+  expect(run({ impedance: "100000" }, "de").result?.voltage).toBe(10)
+  expect(run({ impedance: "0,1" }, "de").result?.voltage).toBe(0.01)
+  expect(run({ impedance: "100.000" }, "de").invalid.impedance).toBe(true)
+})
+test("retains the sign and magnitude for a small sensitivity difference", () => {
+  render(<Client lang="en" messages={m} />)
+  fireEvent.change(screen.getByRole("combobox"), { target: { value: "dB/V" } })
+  fireEvent.change(screen.getByLabelText(m.sensitivity), {
+    target: { value: "14.948" },
+  })
+  expect(screen.getByText("-0.0005002 dB/mW")).toBeTruthy()
 })

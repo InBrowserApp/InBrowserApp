@@ -14,7 +14,7 @@
   "notice": "Pay kısa süreli tepelere olanak sağlar. Yüksek dinleme seviyeleri işitmeye zarar verebilir.",
   "empty": "Hassasiyet, empedans ve hedef seviyeyi girin.",
   "dbError": "0 ile 200 arasında bir değer girin.",
-  "impedanceError": "0,1 ile 100.000 Ω arasında girin.",
+  "impedanceError": "0,1 ile 100000 Ω arasında girin.",
   "headroomError": "0 ile 60 dB arasında girin.",
   "copy": "Sonuçları kopyala",
   "copied": "Kopyalandı",

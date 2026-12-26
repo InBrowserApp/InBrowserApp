@@ -14,7 +14,7 @@
   "notice": "A margem cobre picos breves. Níveis altos podem prejudicar a audição.",
   "empty": "Informe sensibilidade, impedância e nível desejado.",
   "dbError": "Informe um valor de 0 a 200.",
-  "impedanceError": "Informe de 0,1 a 100.000 Ω.",
+  "impedanceError": "Informe de 0,1 a 100000 Ω.",
   "headroomError": "Informe de 0 a 60 dB.",
   "copy": "Copiar resultados",
   "copied": "Copiado",

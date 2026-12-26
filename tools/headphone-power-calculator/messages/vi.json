@@ -14,7 +14,7 @@
   "notice": "Dự phòng dành cho đỉnh ngắn. Nghe ở mức cao có thể gây hại thính giác.",
   "empty": "Nhập độ nhạy, trở kháng và mức mục tiêu.",
   "dbError": "Nhập giá trị từ 0 đến 200.",
-  "impedanceError": "Nhập từ 0,1 đến 100.000 Ω.",
+  "impedanceError": "Nhập từ 0,1 đến 100000 Ω.",
   "headroomError": "Nhập từ 0 đến 60 dB.",
   "copy": "Sao chép kết quả",
   "copied": "Đã sao chép",

@@ -14,7 +14,7 @@
   "notice": "La marge couvre les crêtes brèves. Les niveaux élevés peuvent endommager l’audition.",
   "empty": "Saisissez la sensibilité, l’impédance et le niveau cible.",
   "dbError": "Saisissez une valeur de 0 à 200.",
-  "impedanceError": "Saisissez de 0,1 à 100 000 Ω.",
+  "impedanceError": "Saisissez de 0,1 à 100000 Ω.",
   "headroomError": "Saisissez de 0 à 60 dB.",
   "copy": "Copier les résultats",
   "copied": "Copié",

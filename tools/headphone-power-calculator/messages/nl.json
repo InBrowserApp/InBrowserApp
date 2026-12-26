@@ -14,7 +14,7 @@
   "notice": "De reserve is voor korte pieken. Hoge luistervolumes kunnen gehoorschade veroorzaken.",
   "empty": "Vul gevoeligheid, impedantie en gewenst niveau in.",
   "dbError": "Vul een waarde van 0 tot 200 in.",
-  "impedanceError": "Vul 0,1 tot 100.000 Ω in.",
+  "impedanceError": "Vul 0,1 tot 100000 Ω in.",
   "headroomError": "Vul 0 tot 60 dB in.",
   "copy": "Resultaten kopiëren",
   "copied": "Gekopieerd",

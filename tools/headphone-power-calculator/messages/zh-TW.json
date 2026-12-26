@@ -14,7 +14,7 @@
   "notice": "餘裕供短暫峰值使用。長時間高音量聆聽可能損傷聽力。",
   "empty": "請輸入靈敏度、阻抗和目標聲壓級。",
   "dbError": "請輸入 0 至 200 的數值。",
-  "impedanceError": "請輸入 0.1 至 100,000 Ω。",
+  "impedanceError": "請輸入 0.1 至 100000 Ω。",
   "headroomError": "請輸入 0 至 60 dB。",
   "copy": "複製結果",
   "copied": "已複製",

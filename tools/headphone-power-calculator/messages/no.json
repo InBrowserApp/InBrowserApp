@@ -14,7 +14,7 @@
   "notice": "Marginen dekker korte topper. Høye lydnivåer kan skade hørselen.",
   "empty": "Oppgi følsomhet, impedans og ønsket nivå.",
   "dbError": "Oppgi en verdi fra 0 til 200.",
-  "impedanceError": "Oppgi 0,1 til 100 000 Ω.",
+  "impedanceError": "Oppgi 0,1 til 100000 Ω.",
   "headroomError": "Oppgi 0 til 60 dB.",
   "copy": "Kopier resultater",
   "copied": "Kopiert",
