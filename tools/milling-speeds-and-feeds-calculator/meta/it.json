@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di velocità e avanzamento di fresatura",
+  "description": "Calcola i giri del mandrino e la velocità di avanzamento dal diametro della fresa, dal numero di denti, dalla velocità di taglio e dall’avanzamento per dente. Cambia unità e considera i limiti della macchina CNC."
+}

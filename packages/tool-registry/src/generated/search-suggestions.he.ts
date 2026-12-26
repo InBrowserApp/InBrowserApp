@@ -3853,6 +3853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "3d-cad",
+    name: "מחשבון מהירות חיתוך והזנה לכרסום",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "חיפוש סוג MIME",
     slug: "mime-type-lookup",

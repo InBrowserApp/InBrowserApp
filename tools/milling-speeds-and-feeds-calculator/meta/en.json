@@ -1,0 +1,4 @@
+{
+  "name": "Milling Speeds and Feeds Calculator",
+  "description": "Calculate spindle RPM and feed rate from cutter diameter, flute count, cutting speed and chip load. Switch units and account for CNC machine limits."
+}

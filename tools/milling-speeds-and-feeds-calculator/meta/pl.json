@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator prędkości skrawania i posuwu frezowania",
+  "description": "Oblicz prędkość obrotową wrzeciona i posuw na podstawie średnicy frezu, liczby ostrzy, prędkości skrawania i posuwu na ząb. Zmieniaj jednostki i uwzględniaj ograniczenia maszyny CNC."
+}

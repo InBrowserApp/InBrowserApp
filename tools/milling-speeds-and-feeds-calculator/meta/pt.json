@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de velocidade e avanço de fresagem",
+  "description": "Calcule a rotação do spindle e a velocidade de avanço a partir do diâmetro da fresa, do número de dentes, da velocidade de corte e do avanço por dente. Altere as unidades e considere os limites da máquina CNC."
+}

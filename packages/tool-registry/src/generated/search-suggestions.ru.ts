@@ -3853,6 +3853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "3d-cad",
+    name: "Калькулятор скорости резания и подачи при фрезеровании",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "Поиск MIME Типов",
     slug: "mime-type-lookup",

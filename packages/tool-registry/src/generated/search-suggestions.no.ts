@@ -3853,6 +3853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "3d-cad",
+    name: "Kalkulator for skjærehastighet og mating ved fresing",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "MIME-typesøk",
     slug: "mime-type-lookup",

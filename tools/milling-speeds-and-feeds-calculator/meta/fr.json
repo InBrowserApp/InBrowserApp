@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de vitesse de coupe et d’avance en fraisage",
+  "description": "Calculez la vitesse de broche et l’avance à partir du diamètre de la fraise, du nombre de dents, de la vitesse de coupe et de l’avance par dent. Changez d’unité et tenez compte des limites de la machine CNC."
+}
