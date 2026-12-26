@@ -5419,6 +5419,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Koşu Yürüyüş Tempo Hesaplayıcı",
+    slug: "run-walk-pace-calculator",
+  },
+  {
+    category: "time",
     name: "Koşu Temposu Hesaplayıcı",
     slug: "running-pace-calculator",
   },

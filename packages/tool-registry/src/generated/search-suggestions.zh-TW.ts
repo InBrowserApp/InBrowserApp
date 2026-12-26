@@ -5419,6 +5419,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "跑走交替配速計算器",
+    slug: "run-walk-pace-calculator",
+  },
+  {
+    category: "time",
     name: "跑步配速計算機",
     slug: "running-pace-calculator",
   },

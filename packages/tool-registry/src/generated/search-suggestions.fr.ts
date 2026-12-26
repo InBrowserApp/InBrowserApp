@@ -5419,6 +5419,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Calculateur d’allure course-marche",
+    slug: "run-walk-pace-calculator",
+  },
+  {
+    category: "time",
     name: "Calculateur d’allure de course à pied",
     slug: "running-pace-calculator",
   },

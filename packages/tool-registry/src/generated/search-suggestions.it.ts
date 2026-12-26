@@ -5419,6 +5419,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Calcolatore del passo per corsa e camminata",
+    slug: "run-walk-pace-calculator",
+  },
+  {
+    category: "time",
     name: "Calcolatore del passo di corsa",
     slug: "running-pace-calculator",
   },

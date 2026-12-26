@@ -145285,6 +145285,148 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["twisty-puzzles"],
   },
   {
+    slug: "run-walk-pace-calculator",
+    category: "time",
+    secondaryCategories: ["games"],
+    icon: "footprints",
+    tags: [
+      "run walk calculator",
+      "run/walk pace",
+      "walk breaks",
+      "run walk run",
+      "Galloway method",
+      "interval running",
+      "5K",
+      "marathon",
+      "min/km",
+      "min/mile",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وتيرة الجري والمشي",
+        description:
+          "خطط لفترات الجري والمشي لمسافة 5 كم أو ماراثون أو مسافة مخصصة. أدخل الوتيرة ومدة كل فترة لتقدير وقت الإنهاء ومتوسط الوتيرة واستراحات المشي.",
+      },
+      de: {
+        name: "Lauf-Geh-Pace-Rechner",
+        description:
+          "Plane Lauf- und Gehintervalle für 5 km, einen Marathon oder eine eigene Strecke. Berechne Zielzeit, Durchschnittspace und Gehpausen.",
+      },
+      en: {
+        name: "Run Walk Pace Calculator",
+        description:
+          "Plan run/walk intervals for a 5K, marathon or custom distance. Enter each pace and interval to estimate finish time, average pace and walking breaks.",
+      },
+      es: {
+        name: "Calculadora de ritmo para correr y caminar",
+        description:
+          "Planifica intervalos de carrera y caminata para 5 km, un maratón o una distancia personalizada. Calcula el tiempo final, el ritmo medio y las pausas caminando.",
+      },
+      fr: {
+        name: "Calculateur d’allure course-marche",
+        description:
+          "Planifiez vos intervalles de course et de marche pour un 5 km, un marathon ou une distance personnalisée. Estimez le temps final, l’allure moyenne et les pauses marche.",
+      },
+      he: {
+        name: "מחשבון קצב ריצה והליכה",
+        description:
+          "תכננו מקטעי ריצה והליכה ל־5 ק״מ, למרתון או למרחק לבחירתכם. הזינו קצב ומשך לכל מקטע לקבלת זמן סיום משוער, קצב ממוצע והפסקות הליכה.",
+      },
+      hi: {
+        name: "दौड़ने और चलने की गति कैलकुलेटर",
+        description:
+          "5K, मैराथन या अपनी दूरी के लिए दौड़ने और चलने के अंतराल की योजना बनाएं। हर अंतराल की अवधि और गति दर्ज करके अनुमानित समाप्ति समय, औसत गति और चलने के ब्रेक जानें।",
+      },
+      id: {
+        name: "Kalkulator Pace Lari Jalan",
+        description:
+          "Rencanakan interval lari dan jalan untuk 5K, maraton, atau jarak pilihan. Masukkan pace dan durasi tiap interval untuk memperkirakan waktu finis, pace rata-rata, dan jumlah jeda jalan.",
+      },
+      it: {
+        name: "Calcolatore del passo per corsa e camminata",
+        description:
+          "Pianifica intervalli di corsa e camminata per 5 km, una maratona o una distanza personalizzata. Stima tempo finale, passo medio e pause camminando.",
+      },
+      ja: {
+        name: "ラン＆ウォーク ペース計算",
+        description:
+          "5km、マラソン、任意の距離に合わせてランとウォークの間隔を計画。各ペースと時間から完走時間、平均ペース、歩く回数を推定します。",
+      },
+      ko: {
+        name: "달리기 걷기 페이스 계산기",
+        description:
+          "5km, 마라톤 또는 원하는 거리의 달리기와 걷기 간격을 계획하세요. 각 페이스와 시간을 입력해 완주 시간, 평균 페이스와 걷기 횟수를 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pace Lari Jalan",
+        description:
+          "Rancang selang lari dan jalan untuk 5K, maraton atau jarak pilihan. Masukkan pace dan tempoh setiap selang untuk menganggarkan masa tamat, pace purata dan bilangan rehat berjalan.",
+      },
+      nl: {
+        name: "Tempo berekenen voor hardlopen en wandelen",
+        description:
+          "Plan hardloop- en wandelintervallen voor 5 km, een marathon of een eigen afstand. Bereken je eindtijd, gemiddelde tempo en wandelpauzes.",
+      },
+      no: {
+        name: "Tempokalkulator for løping og gange",
+        description:
+          "Planlegg løpe- og gåintervaller for 5 km, maraton eller en valgfri distanse. Beregn sluttid, gjennomsnittstempo og gåpauser.",
+      },
+      pl: {
+        name: "Kalkulator tempa biegu i marszu",
+        description:
+          "Zaplanuj interwały biegu i marszu na 5 km, maraton lub własny dystans. Podaj tempo i czas interwałów, aby oszacować czas ukończenia, średnie tempo i przerwy na marsz.",
+      },
+      pt: {
+        name: "Calculadora de ritmo de corrida e caminhada",
+        description:
+          "Planeje intervalos de corrida e caminhada para 5 km, uma maratona ou uma distância personalizada. Estime o tempo final, o ritmo médio e as pausas de caminhada.",
+      },
+      ru: {
+        name: "Калькулятор темпа бега и ходьбы",
+        description:
+          "Спланируйте интервалы бега и ходьбы на 5 км, марафон или другую дистанцию. Укажите темп и длительность интервалов, чтобы рассчитать время финиша, средний темп и перерывы на ходьбу.",
+      },
+      sv: {
+        name: "Tempokalkylator för löpning och gång",
+        description:
+          "Planera löp- och gångintervaller för 5 km, ett maraton eller en egen distans. Beräkna sluttid, snittempo och gångpauser.",
+      },
+      th: {
+        name: "เครื่องคำนวณเพซวิ่งสลับเดิน",
+        description:
+          "วางแผนช่วงวิ่งสลับเดินสำหรับ 5K มาราธอน หรือระยะที่กำหนด ป้อนเพซและเวลาของแต่ละช่วงเพื่อประมาณเวลาเข้าเส้นชัย เพซเฉลี่ย และจำนวนครั้งที่เดินพัก",
+      },
+      tr: {
+        name: "Koşu Yürüyüş Tempo Hesaplayıcı",
+        description:
+          "5K, maraton veya özel bir mesafe için koşu ve yürüyüş aralıkları planlayın. Bitiş süresini, ortalama tempoyu ve yürüyüş molalarını tahmin etmek için her aralığın temposunu ve süresini girin.",
+      },
+      vi: {
+        name: "Công cụ tính pace chạy xen kẽ đi bộ",
+        description:
+          "Lập kế hoạch chạy xen kẽ đi bộ cho 5K, marathon hoặc cự ly tùy chọn. Nhập pace và thời gian từng đoạn để ước tính thời gian về đích, pace trung bình và số lần đi bộ nghỉ.",
+      },
+      "zh-CN": {
+        name: "跑走交替配速计算器",
+        description:
+          "规划 5 公里、马拉松或自定义距离的跑走间隔。输入配速和间隔时间，估算完赛时间、平均配速和步行休息次数。",
+      },
+      "zh-TW": {
+        name: "跑走交替配速計算器",
+        description:
+          "規劃 5 公里、馬拉松或自訂距離的跑走間隔。輸入配速和間隔時間，估算完賽時間、平均配速及步行休息次數。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: [
+      "interval-timer",
+      "running-pace-calculator",
+      "race-time-predictor",
+      "stopwatch",
+    ],
+  },
+  {
     slug: "running-pace-calculator",
     category: "time",
     secondaryCategories: ["games"],
@@ -330780,6 +330922,148 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["twisty-puzzles"],
+  },
+  "run-walk-pace-calculator": {
+    slug: "run-walk-pace-calculator",
+    category: "time",
+    secondaryCategories: ["games"],
+    icon: "footprints",
+    tags: [
+      "run walk calculator",
+      "run/walk pace",
+      "walk breaks",
+      "run walk run",
+      "Galloway method",
+      "interval running",
+      "5K",
+      "marathon",
+      "min/km",
+      "min/mile",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وتيرة الجري والمشي",
+        description:
+          "خطط لفترات الجري والمشي لمسافة 5 كم أو ماراثون أو مسافة مخصصة. أدخل الوتيرة ومدة كل فترة لتقدير وقت الإنهاء ومتوسط الوتيرة واستراحات المشي.",
+      },
+      de: {
+        name: "Lauf-Geh-Pace-Rechner",
+        description:
+          "Plane Lauf- und Gehintervalle für 5 km, einen Marathon oder eine eigene Strecke. Berechne Zielzeit, Durchschnittspace und Gehpausen.",
+      },
+      en: {
+        name: "Run Walk Pace Calculator",
+        description:
+          "Plan run/walk intervals for a 5K, marathon or custom distance. Enter each pace and interval to estimate finish time, average pace and walking breaks.",
+      },
+      es: {
+        name: "Calculadora de ritmo para correr y caminar",
+        description:
+          "Planifica intervalos de carrera y caminata para 5 km, un maratón o una distancia personalizada. Calcula el tiempo final, el ritmo medio y las pausas caminando.",
+      },
+      fr: {
+        name: "Calculateur d’allure course-marche",
+        description:
+          "Planifiez vos intervalles de course et de marche pour un 5 km, un marathon ou une distance personnalisée. Estimez le temps final, l’allure moyenne et les pauses marche.",
+      },
+      he: {
+        name: "מחשבון קצב ריצה והליכה",
+        description:
+          "תכננו מקטעי ריצה והליכה ל־5 ק״מ, למרתון או למרחק לבחירתכם. הזינו קצב ומשך לכל מקטע לקבלת זמן סיום משוער, קצב ממוצע והפסקות הליכה.",
+      },
+      hi: {
+        name: "दौड़ने और चलने की गति कैलकुलेटर",
+        description:
+          "5K, मैराथन या अपनी दूरी के लिए दौड़ने और चलने के अंतराल की योजना बनाएं। हर अंतराल की अवधि और गति दर्ज करके अनुमानित समाप्ति समय, औसत गति और चलने के ब्रेक जानें।",
+      },
+      id: {
+        name: "Kalkulator Pace Lari Jalan",
+        description:
+          "Rencanakan interval lari dan jalan untuk 5K, maraton, atau jarak pilihan. Masukkan pace dan durasi tiap interval untuk memperkirakan waktu finis, pace rata-rata, dan jumlah jeda jalan.",
+      },
+      it: {
+        name: "Calcolatore del passo per corsa e camminata",
+        description:
+          "Pianifica intervalli di corsa e camminata per 5 km, una maratona o una distanza personalizzata. Stima tempo finale, passo medio e pause camminando.",
+      },
+      ja: {
+        name: "ラン＆ウォーク ペース計算",
+        description:
+          "5km、マラソン、任意の距離に合わせてランとウォークの間隔を計画。各ペースと時間から完走時間、平均ペース、歩く回数を推定します。",
+      },
+      ko: {
+        name: "달리기 걷기 페이스 계산기",
+        description:
+          "5km, 마라톤 또는 원하는 거리의 달리기와 걷기 간격을 계획하세요. 각 페이스와 시간을 입력해 완주 시간, 평균 페이스와 걷기 횟수를 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pace Lari Jalan",
+        description:
+          "Rancang selang lari dan jalan untuk 5K, maraton atau jarak pilihan. Masukkan pace dan tempoh setiap selang untuk menganggarkan masa tamat, pace purata dan bilangan rehat berjalan.",
+      },
+      nl: {
+        name: "Tempo berekenen voor hardlopen en wandelen",
+        description:
+          "Plan hardloop- en wandelintervallen voor 5 km, een marathon of een eigen afstand. Bereken je eindtijd, gemiddelde tempo en wandelpauzes.",
+      },
+      no: {
+        name: "Tempokalkulator for løping og gange",
+        description:
+          "Planlegg løpe- og gåintervaller for 5 km, maraton eller en valgfri distanse. Beregn sluttid, gjennomsnittstempo og gåpauser.",
+      },
+      pl: {
+        name: "Kalkulator tempa biegu i marszu",
+        description:
+          "Zaplanuj interwały biegu i marszu na 5 km, maraton lub własny dystans. Podaj tempo i czas interwałów, aby oszacować czas ukończenia, średnie tempo i przerwy na marsz.",
+      },
+      pt: {
+        name: "Calculadora de ritmo de corrida e caminhada",
+        description:
+          "Planeje intervalos de corrida e caminhada para 5 km, uma maratona ou uma distância personalizada. Estime o tempo final, o ritmo médio e as pausas de caminhada.",
+      },
+      ru: {
+        name: "Калькулятор темпа бега и ходьбы",
+        description:
+          "Спланируйте интервалы бега и ходьбы на 5 км, марафон или другую дистанцию. Укажите темп и длительность интервалов, чтобы рассчитать время финиша, средний темп и перерывы на ходьбу.",
+      },
+      sv: {
+        name: "Tempokalkylator för löpning och gång",
+        description:
+          "Planera löp- och gångintervaller för 5 km, ett maraton eller en egen distans. Beräkna sluttid, snittempo och gångpauser.",
+      },
+      th: {
+        name: "เครื่องคำนวณเพซวิ่งสลับเดิน",
+        description:
+          "วางแผนช่วงวิ่งสลับเดินสำหรับ 5K มาราธอน หรือระยะที่กำหนด ป้อนเพซและเวลาของแต่ละช่วงเพื่อประมาณเวลาเข้าเส้นชัย เพซเฉลี่ย และจำนวนครั้งที่เดินพัก",
+      },
+      tr: {
+        name: "Koşu Yürüyüş Tempo Hesaplayıcı",
+        description:
+          "5K, maraton veya özel bir mesafe için koşu ve yürüyüş aralıkları planlayın. Bitiş süresini, ortalama tempoyu ve yürüyüş molalarını tahmin etmek için her aralığın temposunu ve süresini girin.",
+      },
+      vi: {
+        name: "Công cụ tính pace chạy xen kẽ đi bộ",
+        description:
+          "Lập kế hoạch chạy xen kẽ đi bộ cho 5K, marathon hoặc cự ly tùy chọn. Nhập pace và thời gian từng đoạn để ước tính thời gian về đích, pace trung bình và số lần đi bộ nghỉ.",
+      },
+      "zh-CN": {
+        name: "跑走交替配速计算器",
+        description:
+          "规划 5 公里、马拉松或自定义距离的跑走间隔。输入配速和间隔时间，估算完赛时间、平均配速和步行休息次数。",
+      },
+      "zh-TW": {
+        name: "跑走交替配速計算器",
+        description:
+          "規劃 5 公里、馬拉松或自訂距離的跑走間隔。輸入配速和間隔時間，估算完賽時間、平均配速及步行休息次數。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: [
+      "interval-timer",
+      "running-pace-calculator",
+      "race-time-predictor",
+      "stopwatch",
+    ],
   },
   "running-pace-calculator": {
     slug: "running-pace-calculator",

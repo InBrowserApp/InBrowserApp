@@ -5419,6 +5419,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Kalkulator Pace Lari Jalan",
+    slug: "run-walk-pace-calculator",
+  },
+  {
+    category: "time",
     name: "Kalkulator Pace Lari",
     slug: "running-pace-calculator",
   },

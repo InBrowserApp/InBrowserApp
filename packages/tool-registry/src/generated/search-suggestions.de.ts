@@ -5419,6 +5419,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Lauf-Geh-Pace-Rechner",
+    slug: "run-walk-pace-calculator",
+  },
+  {
+    category: "time",
     name: "Pace-Rechner fürs Laufen",
     slug: "running-pace-calculator",
   },

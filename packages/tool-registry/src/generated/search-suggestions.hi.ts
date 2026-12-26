@@ -5419,6 +5419,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "दौड़ने और चलने की गति कैलकुलेटर",
+    slug: "run-walk-pace-calculator",
+  },
+  {
+    category: "time",
     name: "रनिंग पेस कैलकुलेटर",
     slug: "running-pace-calculator",
   },

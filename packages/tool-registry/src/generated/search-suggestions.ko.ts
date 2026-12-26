@@ -5419,6 +5419,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "달리기 걷기 페이스 계산기",
+    slug: "run-walk-pace-calculator",
+  },
+  {
+    category: "time",
     name: "러닝 페이스 계산기",
     slug: "running-pace-calculator",
   },

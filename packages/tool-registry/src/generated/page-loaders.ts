@@ -1371,6 +1371,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "rtf-viewer": () => import("@tool/rtf-viewer/page"),
   "rubiks-cube-algorithm-animator": () =>
     import("@tool/rubiks-cube-algorithm-animator/page"),
+  "run-walk-pace-calculator": () =>
+    import("@tool/run-walk-pace-calculator/page"),
   "running-pace-calculator": () => import("@tool/running-pace-calculator/page"),
   "s3-file-manager": () => import("@tool/s3-file-manager/page"),
   "safetensors-viewer": () => import("@tool/safetensors-viewer/page"),

@@ -5419,6 +5419,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Tempokalkulator for løping og gange",
+    slug: "run-walk-pace-calculator",
+  },
+  {
+    category: "time",
     name: "Løpekalkulator",
     slug: "running-pace-calculator",
   },
