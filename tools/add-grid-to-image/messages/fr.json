@@ -25,5 +25,6 @@
   "width": "Largeur des lignes",
   "opacity": "Opacité des lignes",
   "transparent": "Grille seule sur fond transparent",
-  "small": "Choisissez une image d’au moins 4 pixels de large et de haut."
+  "small": "Choisissez une image d’au moins 4 pixels de large et de haut.",
+  "limit": "Le fichier ne doit pas dépasser 64 Mio."
 }

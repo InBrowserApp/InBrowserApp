@@ -25,5 +25,6 @@
   "width": "Line width",
   "opacity": "Line opacity",
   "transparent": "Grid only on transparent background",
-  "small": "Choose an image at least 4 pixels wide and high."
+  "small": "Choose an image at least 4 pixels wide and high.",
+  "limit": "Files can be up to 64 MiB."
 }

@@ -62,9 +62,9 @@ afterEach(() => {
 
 function setup() {
   const { container } = render(<Editor messages={m} />)
-  return () =>
+  return (input = file) =>
     fireEvent.change(container.querySelector("input[type=file]")!, {
-      target: { files: [file] },
+      target: { files: [input] },
     })
 }
 
@@ -160,4 +160,31 @@ test("loads the sample and recovers from an unavailable canvas", async () => {
   await screen.findByText(m.saveError)
   fireEvent.click(screen.getByText(m.reset))
   expect(screen.queryByRole("alert")).toBeNull()
+})
+
+test("checks file size before decoding and keeps the download suffix on long names", async () => {
+  const upload = setup()
+  const large = new File([], "large.png")
+  Object.defineProperty(large, "size", { value: 64 * 1024 ** 2 + 1 })
+  upload(large)
+  screen.getByText(m.limit)
+  expect(load).not.toHaveBeenCalled()
+  upload(new File(["png"], "界".repeat(83) + ".png"))
+  fireEvent.click(await screen.findByText(m.download))
+  await waitFor(() =>
+    expect(downloadBlob).toHaveBeenCalledWith(
+      file,
+      "界".repeat(78) + "-grid.png"
+    )
+  )
+})
+test("skips a late example after the user picks a file", async () => {
+  const sample = Promise.withResolvers<Response>()
+  vi.stubGlobal("fetch", () => sample.promise)
+  const upload = setup()
+  fireEvent.click(screen.getByText(m.example))
+  upload()
+  await screen.findByText(m.download)
+  await act(async () => sample.resolve(new Response("sample")))
+  expect(load).toHaveBeenCalledOnce()
 })

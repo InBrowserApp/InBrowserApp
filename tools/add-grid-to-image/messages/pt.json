@@ -25,5 +25,6 @@
   "width": "Espessura da linha",
   "opacity": "Opacidade da linha",
   "transparent": "Somente grade em fundo transparente",
-  "small": "Escolha uma imagem com pelo menos 4 pixels de largura e altura."
+  "small": "Escolha uma imagem com pelo menos 4 pixels de largura e altura.",
+  "limit": "O arquivo pode ter até 64 MiB."
 }

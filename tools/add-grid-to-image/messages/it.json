@@ -25,5 +25,6 @@
   "width": "Spessore linee",
   "opacity": "Opacità linee",
   "transparent": "Solo griglia su sfondo trasparente",
-  "small": "Scegli un’immagine larga e alta almeno 4 pixel."
+  "small": "Scegli un’immagine larga e alta almeno 4 pixel.",
+  "limit": "Il file non può superare 64 MiB."
 }

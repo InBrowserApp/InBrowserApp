@@ -25,5 +25,6 @@
   "width": "Ancho de línea",
   "opacity": "Opacidad de línea",
   "transparent": "Solo cuadrícula sobre fondo transparente",
-  "small": "Elige una imagen de al menos 4 píxeles de ancho y alto."
+  "small": "Elige una imagen de al menos 4 píxeles de ancho y alto.",
+  "limit": "El archivo no debe superar los 64 MiB."
 }

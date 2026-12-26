@@ -25,5 +25,6 @@
   "width": "Lijnbreedte",
   "opacity": "Lijndekking",
   "transparent": "Alleen raster op transparante achtergrond",
-  "small": "Kies een afbeelding van minstens 4 pixels breed en hoog."
+  "small": "Kies een afbeelding van minstens 4 pixels breed en hoog.",
+  "limit": "Het bestand mag maximaal 64 MiB groot zijn."
 }

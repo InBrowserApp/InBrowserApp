@@ -25,5 +25,6 @@
   "width": "Szerokość linii",
   "opacity": "Krycie linii",
   "transparent": "Tylko siatka na przezroczystym tle",
-  "small": "Wybierz obraz o szerokości i wysokości co najmniej 4 pikseli."
+  "small": "Wybierz obraz o szerokości i wysokości co najmniej 4 pikseli.",
+  "limit": "Plik może mieć do 64 MiB."
 }

@@ -25,5 +25,6 @@
   "width": "Lebar garis",
   "opacity": "Kelegapan garis",
   "transparent": "Grid sahaja pada latar telus",
-  "small": "Pilih imej sekurang-kurangnya 4 piksel lebar dan tinggi."
+  "small": "Pilih imej sekurang-kurangnya 4 piksel lebar dan tinggi.",
+  "limit": "Saiz fail maksimum ialah 64 MiB."
 }

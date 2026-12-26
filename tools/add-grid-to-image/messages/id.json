@@ -25,5 +25,6 @@
   "width": "Lebar garis",
   "opacity": "Opasitas garis",
   "transparent": "Kisi saja pada latar transparan",
-  "small": "Pilih gambar dengan lebar dan tinggi minimal 4 piksel."
+  "small": "Pilih gambar dengan lebar dan tinggi minimal 4 piksel.",
+  "limit": "Ukuran file maksimal 64 MiB."
 }

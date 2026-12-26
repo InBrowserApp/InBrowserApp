@@ -25,5 +25,6 @@
   "width": "Linienbreite",
   "opacity": "Liniendeckkraft",
   "transparent": "Nur Raster auf transparentem Hintergrund",
-  "small": "Wähle ein Bild mit mindestens 4 Pixeln Breite und Höhe."
+  "small": "Wähle ein Bild mit mindestens 4 Pixeln Breite und Höhe.",
+  "limit": "Die Datei darf bis zu 64 MiB groß sein."
 }

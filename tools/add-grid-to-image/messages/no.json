@@ -25,5 +25,6 @@
   "width": "Linjebredde",
   "opacity": "Linjens dekkevne",
   "transparent": "Kun rutenett på gjennomsiktig bakgrunn",
-  "small": "Velg et bilde som er minst 4 piksler bredt og høyt."
+  "small": "Velg et bilde som er minst 4 piksler bredt og høyt.",
+  "limit": "Filen kan være opptil 64 MiB."
 }

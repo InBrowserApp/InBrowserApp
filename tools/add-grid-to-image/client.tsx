@@ -3,6 +3,7 @@ import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Download, ImageIcon, RotateCcw } from "@workspace/ui/icons"
+import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import {
   canvasBlob,
@@ -20,9 +21,9 @@ export default function AddGridToImage({
 }) {
   const sequence = useRef(0)
   const [image, setImage] = useState<Photo | null>(null)
-  const [status, setStatus] = useState<"loading" | "small" | "failed" | null>(
-    null
-  )
+  const [status, setStatus] = useState<
+    "loading" | "limit" | "small" | "failed" | null
+  >(null)
   useEffect(
     () => () => {
       sequence.current++
@@ -32,6 +33,10 @@ export default function AddGridToImage({
   useEffect(() => image?.cleanup, [image])
   async function open(file?: File) {
     const id = ++sequence.current
+    if (file && file.size > 64 * 1024 ** 2) {
+      setStatus("limit")
+      return
+    }
     setStatus("loading")
     try {
       let input = file
@@ -44,6 +49,7 @@ export default function AddGridToImage({
           type: "image/jpeg",
         })
       }
+      if (id !== sequence.current) return
       const photo = await loadStillPhotoSource(input, undefined, fits)
       if (id !== sequence.current || !fits(photo)) {
         photo.cleanup?.()
@@ -129,9 +135,13 @@ function Editor({ photo, m }: { photo: Photo; m: Messages }) {
     try {
       const blob = await canvasBlob(canvas.current!, "image/png", 1)
       if (!blob) throw new Error("PNG unavailable")
+      const suffix = "-grid.png"
       downloadBlob(
         blob,
-        (photo.name.replace(/\.[^.]+$/, "") || "image") + "-grid.png"
+        fitDownloadName(
+          photo.name.replace(/\.[^.]+$/, "") || "image",
+          suffix.length
+        ) + suffix
       )
       setState(null)
     } catch {
@@ -161,6 +171,7 @@ function Editor({ photo, m }: { photo: Photo; m: Messages }) {
         <input
           type="range"
           aria-label={m[key]}
+          aria-valuetext={suffix ? value + suffix : undefined}
           className="h-7 w-full min-w-0 cursor-pointer accent-primary"
           min={min}
           max={max}

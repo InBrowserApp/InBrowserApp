@@ -25,5 +25,6 @@
   "width": "Linjebredd",
   "opacity": "Linjens opacitet",
   "transparent": "Endast rutnät på transparent bakgrund",
-  "small": "Välj en bild som är minst 4 pixlar bred och hög."
+  "small": "Välj en bild som är minst 4 pixlar bred och hög.",
+  "limit": "Filen får vara högst 64 MiB."
 }

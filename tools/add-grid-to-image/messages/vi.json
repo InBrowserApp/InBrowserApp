@@ -25,5 +25,6 @@
   "width": "Độ rộng đường",
   "opacity": "Độ mờ đục đường",
   "transparent": "Chỉ lưới trên nền trong suốt",
-  "small": "Chọn ảnh rộng và cao ít nhất 4 pixel."
+  "small": "Chọn ảnh rộng và cao ít nhất 4 pixel.",
+  "limit": "Kích thước tệp tối đa là 64 MiB."
 }
