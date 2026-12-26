@@ -17,7 +17,7 @@ const xlsxMime =
 export function readXlsx(
   bytes: Uint8Array,
   options: Pick<ParsingOptions, "cellStyles" | "nodim"> = {},
-  preserveErrors = false
+  preserveErrors: boolean | "all" = false
 ) {
   if (bytes[0] === 0xd0 && bytes[1] === 0xcf) {
     const cfb = CFB.read(bytes, { type: "buffer" })
@@ -175,7 +175,8 @@ export function readXlsx(
         cell.w !== undefined &&
         (!preserveErrors || cell.v == null)
       ) {
-        cell.t = "s"
+        // Grouping also needs to distinguish newer errors from literal text.
+        if (preserveErrors !== "all") cell.t = "s"
         cell.v = cell.w
       }
     if (!Object.keys(sheet).some((address) => !address.startsWith("!")))

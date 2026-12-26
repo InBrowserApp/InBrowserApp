@@ -1,6 +1,6 @@
 import { expect, it } from "vitest"
 import { utils, read, write, type WorkSheet } from "xlsx"
-import { strFromU8, unzipSync } from "fflate"
+import { strFromU8, unzipSync, zipSync, strToU8 } from "fflate"
 import { load, group, archive, inspect } from "./split"
 
 const grid = utils.aoa_to_sheet
@@ -168,4 +168,27 @@ it("distinguishes text, surrounding spaces and formatted numbers in the preview"
     "1.00 (1.002)",
     JSON.stringify('"1"'),
   ])
+})
+
+it("keeps newer Excel errors separate from matching text before exporting their saved labels", async () => {
+  const files = unzipSync(
+    workbook(grid([["key"], ["#SPILL!"], ["#SPILL!"], ["#CALC!"]]))
+  )
+  const path = "xl/worksheets/sheet1.xml"
+  files[path] = strToU8(
+    strFromU8(files[path]!).replace(/(<c r="A[24]"[^>]*t=")str"/g, '$1e"')
+  )
+  const table = load(zipSync(files))[0]!
+  const groups = group(table, 0)!
+  expect(groups.map((g) => g.preview.value)).toEqual([
+    "#SPILL!",
+    '"#SPILL!"',
+    "#CALC!",
+  ])
+  const output = unzipSync(
+    new Uint8Array(await archive(table, groups)!.arrayBuffer())
+  )
+  const sheet = read(output[groups[0]!.preview.filename]!, { type: "array" })
+    .Sheets.Data!
+  expect(sheet.A2).toMatchObject({ t: "s", v: "#SPILL!" })
 })

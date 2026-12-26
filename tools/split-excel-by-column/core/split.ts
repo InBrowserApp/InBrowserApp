@@ -69,7 +69,7 @@ export function load(bytes: Uint8Array) {
         return false
       },
     })
-  const { book, sheets } = openWorkbook(bytes, { preserveErrors: true })
+  const { book, sheets } = openWorkbook(bytes, { preserveErrors: "all" })
   const date1904 = !!book.Workbook?.WBProps?.date1904
   return sheets
     .filter((s) => !s.hidden)
@@ -144,7 +144,8 @@ export function archive(table: Table, groups: Group[]) {
           const v = cell.v.replace(/_(?=x[0-9a-f]{4}_)/gi, "_x005F_")
           textBudget -= v.length
           if (textBudget < 0) return
-          data[address] = { ...cell, v }
+          // Newer errors have no numeric code the writer can export.
+          data[address] = { ...cell, t: "s", v }
         } else data[address] = cell
       }
     }

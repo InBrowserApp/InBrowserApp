@@ -107,6 +107,12 @@ export default function SplitExcelByColumn({
       failed()
     }
   }
+  const problem = error ? (
+    <Alert className="text-start" variant="destructive">
+      <AlertTitle>{m.error}</AlertTitle>
+      <AlertDescription>{error}</AlertDescription>
+    </Alert>
+  ) : null
   return (
     <DocumentWorkspace
       tool="split-excel-by-column"
@@ -130,12 +136,7 @@ export default function SplitExcelByColumn({
         </Empty>
       ) : null}
       <div className="min-h-0 overflow-auto group-data-focus/workspace:flex-1">
-        {error ? (
-          <Alert className="text-start" variant="destructive">
-            <AlertTitle>{m.error}</AlertTitle>
-            <AlertDescription>{error}</AlertDescription>
-          </Alert>
-        ) : null}
+        {!current && problem}
         {current && (
           <div className="grid min-w-0 grid-cols-1 gap-4 p-3 text-sm [overflow-wrap:anywhere] sm:p-4">
             <div className="grid grid-cols-1 items-end gap-3 sm:grid-cols-2">
@@ -171,6 +172,7 @@ export default function SplitExcelByColumn({
                 </select>
               </label>
             </div>
+            {problem}
             {current.issue ? (
               <p role="alert" className="text-destructive">
                 {m[current.issue]}
