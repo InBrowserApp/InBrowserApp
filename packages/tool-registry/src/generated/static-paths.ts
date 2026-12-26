@@ -58790,6 +58790,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "kml-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "kml-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "kml-viewer",
     language: "ar",
   },

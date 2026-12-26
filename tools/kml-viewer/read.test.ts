@@ -3,6 +3,7 @@
 import { createZip } from "@workspace/archive/write-zip"
 import { describe, expect, it } from "vitest"
 import { example } from "./example"
+import { KmlLimitError, readDocument } from "./document"
 import { openFile, readFeatures } from "./read"
 
 const kml = (name: string, text = example) => new File([text], name)
@@ -18,6 +19,16 @@ async function kmz(files: File[]) {
 }
 
 describe("KML viewer files", () => {
+  it("limits the main document size for both plain and archived KML when requested", async () => {
+    const file = kml("doc.kml")
+    for (const input of [file, await kmz([file])]) {
+      await expect(readDocument(input, file.size)).resolves.toBe(example)
+      await expect(readDocument(input, file.size - 1)).rejects.toThrow(
+        KmlLimitError
+      )
+    }
+  })
+
   it("reads placemarks, routes, polygons and attributes", async () => {
     const features = await openFile(kml("map.kml"))
     expect(features.map(({ geometry }) => geometry?.type)).toEqual([

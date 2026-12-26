@@ -3199,6 +3199,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "ตัวแปลง KML เป็น CSV",
+    slug: "kml-to-csv-converter",
+  },
+  {
+    category: "geo",
     name: "โปรแกรมดู KML และ KMZ",
     slug: "kml-viewer",
   },

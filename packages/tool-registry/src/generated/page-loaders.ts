@@ -794,6 +794,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/kinetic-energy-calculator/page"),
   "kml-geojson-converter": () => import("@tool/kml-geojson-converter/page"),
   "kml-kmz-converter": () => import("@tool/kml-kmz-converter/page"),
+  "kml-to-csv-converter": () => import("@tool/kml-to-csv-converter/page"),
   "kml-viewer": () => import("@tool/kml-viewer/page"),
   "knitting-crochet-chart-maker": () =>
     import("@tool/knitting-crochet-chart-maker/page"),

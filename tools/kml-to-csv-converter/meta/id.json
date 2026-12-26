@@ -1,0 +1,4 @@
+{
+  "name": "Konverter KML ke CSV",
+  "description": "Konversi file KML dan KMZ dari Google Earth ke CSV. Pratinjau penanda tempat, jalur, titik sudut poligon, dan trek, lalu unduh koordinat untuk Excel secara lokal."
+}

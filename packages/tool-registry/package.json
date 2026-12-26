@@ -646,6 +646,7 @@
     "@tool/kinetic-energy-calculator": "workspace:*",
     "@tool/kml-geojson-converter": "workspace:*",
     "@tool/kml-kmz-converter": "workspace:*",
+    "@tool/kml-to-csv-converter": "workspace:*",
     "@tool/kml-viewer": "workspace:*",
     "@tool/knitting-crochet-chart-maker": "workspace:*",
     "@tool/korean-romanization": "workspace:*",

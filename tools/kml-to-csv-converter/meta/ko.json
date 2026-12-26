@@ -1,0 +1,4 @@
+{
+  "name": "KML CSV 변환기",
+  "description": "Google 어스의 KML 및 KMZ 파일을 CSV로 변환합니다. 장소표시, 경로, 다각형 꼭짓점과 트랙을 로컬에서 미리 보고 Excel용 좌표를 다운로드하세요."
+}

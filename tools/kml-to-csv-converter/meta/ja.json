@@ -1,0 +1,4 @@
+{
+  "name": "KML CSV 変換",
+  "description": "Google Earth の KML・KMZ ファイルを CSV に変換します。目印、パス、ポリゴンの頂点、軌跡をローカルでプレビューし、Excel 用に座標をダウンロードできます。"
+}

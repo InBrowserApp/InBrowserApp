@@ -1,0 +1,4 @@
+{
+  "name": "KML 转 CSV 转换器",
+  "description": "将 Google Earth 的 KML 和 KMZ 文件转换为 CSV。在本地预览地标、路径、多边形顶点和轨迹，然后下载坐标供 Excel 使用。"
+}
