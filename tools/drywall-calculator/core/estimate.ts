@@ -46,14 +46,21 @@ const D = Decimal.clone({ precision: 96 })
 export function estimate(plan: Plan, room: boolean, lang: string) {
   const errors: Partial<Record<Field, ErrorKey>> = {}
   function read(key: Field) {
-    const text = plan[key].trim()
+    const text = plan[key]
+      .replace(/\p{Bidi_Control}/gu, "")
+      .trim()
+      .replace(/[０-９．，％]/g, (c) => c.normalize("NFKC"))
     const optional = key === "openings" || key === "waste" || key === "price"
     if (!text) return optional && key !== "price" ? new D(0) : undefined
-    const parsed = parseDecimalText(text, lang, { allowGrouping: false })
+    const parsed = parseDecimalText(
+      key === "waste" ? text.replace(/^[%٪]|[%٪]$/, "") : text,
+      lang === "th" ? "th-u-nu-thai" : lang,
+      { allowGrouping: false }
+    )
     if (
       parsed.kind !== "valid" ||
       /[eE]/.test(text) ||
-      parsed.value.replace(/\D/g, "").length > 12
+      text.replace(/\P{Nd}/gu, "").length > 12
     ) {
       errors[key] = "invalid"
       return
@@ -94,6 +101,11 @@ export function estimate(plan: Plan, room: boolean, lang: string) {
     errors,
     result: {
       count: show(count),
+      size: show(width) + " × " + show(length),
+      waste: waste.div(100).toNumber().toLocaleString(lang, {
+        style: "percent",
+        maximumFractionDigits: 12,
+      }),
       cost: price && show(count.times(price)),
       walls: walls && show(walls),
       ceilingArea: ceiling && show(ceiling),

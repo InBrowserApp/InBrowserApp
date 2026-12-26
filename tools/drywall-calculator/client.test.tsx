@@ -23,6 +23,8 @@ const plan: Plan = {
 test("includes the ceiling before waste and charges for whole sheets", () => {
   expect(estimate(plan, true, "en").result).toEqual({
     walls: "45",
+    size: "1.2 × 2.4",
+    waste: "10%",
     ceilingArea: "20",
     area: "63",
     target: "69.3",
@@ -100,6 +102,8 @@ test("adjusts the order, copies it and recovers from excessive deductions", () =
   screen.getByText("17")
   fireEvent.click(screen.getByRole("checkbox"))
   edit(m.price, "12")
+  edit(m.waste, "１０％")
+  edit(m.sheetWidth, "01.20")
   screen.getByText("300")
   click(m.copy)
   expect(writeText).toHaveBeenCalledWith(
@@ -108,6 +112,7 @@ test("adjusts the order, copies it and recovers from excessive deductions", () =
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining("Drywall sheet: 1.2 × 2.4 m")
   )
+  expect(writeText.mock.calls[0]?.[0]).toMatch(/Waste allowance: 10%$/)
   edit(m.openings, "45")
   expect(screen.getByRole("alert").textContent).toBe(m.tooLarge)
   expect(screen.getByRole("button", { name: m.copy })).toHaveProperty(
@@ -150,4 +155,29 @@ test("retains each unit system, accepts custom sizes and resets from net area", 
   click(m.clear)
   click(m.example)
   screen.getByText("11")
+})
+
+test("accepts local dimensions and pasted percentages without changing the estimate", () => {
+  expect(
+    estimate({ ...plan, area: "๖๙.๑๒", waste: "๐%" }, false, "th").result?.count
+  ).toBe("24")
+  expect(
+    estimate(
+      {
+        ...plan,
+        height: "2,5",
+        sheetWidth: "1,2",
+        sheetLength: "2,4",
+        waste: "%10",
+      },
+      true,
+      "tr"
+    ).result?.waste
+  ).toBe("%10")
+  expect(
+    estimate({ ...plan, area: ".123456789012" }, false, "en").result?.count
+  ).toBe("1")
+  expect(estimate({ ...plan, waste: "10%%" }, true, "en").errors.waste).toBe(
+    "invalid"
+  )
 })

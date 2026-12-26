@@ -65,8 +65,6 @@ export default function DrywallCalculator({
   }
   const { errors, result } = estimate(plan, room, lang)
   const surface = unit + "²"
-  const size =
-    plan.sheetWidth.trim() + " × " + plan.sheetLength.trim() + " " + unit
   const details = rows.flatMap((key) => {
     const value = result?.[key]
     if (!value) return []
@@ -78,13 +76,15 @@ export default function DrywallCalculator({
       },
     ]
   })
-  const copy = details
-    .map(({ key, value }) => m[key] + ": " + value)
-    .concat(
-      m.sheet + ": " + size,
-      m.waste + ": " + (plan.waste.trim() || "0") + "%"
-    )
-    .join("\n")
+  const copy = result
+    ? details
+        .map(({ key, value }) => m[key] + ": " + value)
+        .concat(
+          m.sheet + ": " + result.size + " " + unit,
+          m.waste + ": " + result.waste
+        )
+        .join("\n")
+    : ""
   function field(key: Field, suffix: string = unit) {
     const error = errors[key]
     return (
