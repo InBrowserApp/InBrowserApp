@@ -1,11 +1,16 @@
+const localDigits =
+  "٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹०१२३४५६७८९０１２３４５６７８９๐๑๒๓๔๕๖๗๘๙"
+
 export function checkRoutingNumber(input: string) {
-  const text = input.trim().replace(/[０-９]/g, (c) => c.normalize("NFKC"))
+  const text = input
+    .trim()
+    .replace(/[٠-٩۰-۹०-९０-９๐-๙]/g, (d) => String(localDigits.indexOf(d) % 10))
   if (!text) return { status: "empty" } as const
-  if (!/^\d(?:[\p{Zs}-]*\d)*$/u.test(text))
-    return { status: "characters" } as const
+  if (!/^\d[\d\p{Zs}-]*$/u.test(text)) return { status: "characters" } as const
   const digits = text.replace(/\D/g, "")
   if (digits.length !== 9)
     return { status: "length", length: digits.length } as const
+  if (text.endsWith("-")) return { status: "characters" } as const
   if (digits === "000000000") return { status: "zeros" } as const
   // ABA Routing Number Policy, section IV. Reserved and internal series are excluded.
   if (!/^(?:0\d|1[0-2]|2[1-9]|3[0-2]|6[1-9]|7[0-2]|80)/.test(digits))
