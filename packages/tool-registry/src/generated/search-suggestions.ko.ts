@@ -3989,6 +3989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "급여 인상 계산기",
+    slug: "pay-raise-calculator",
+  },
+  {
+    category: "finance",
     name: "투자 회수기간 계산기",
     slug: "payback-period-calculator",
   },

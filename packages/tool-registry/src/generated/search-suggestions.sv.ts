@@ -3989,6 +3989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkylator för löneökning",
+    slug: "pay-raise-calculator",
+  },
+  {
+    category: "finance",
     name: "Beräkna återbetalningstid",
     slug: "payback-period-calculator",
   },

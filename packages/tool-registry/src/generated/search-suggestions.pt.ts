@@ -3989,6 +3989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de aumento salarial",
+    slug: "pay-raise-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de payback simples e descontado",
     slug: "payback-period-calculator",
   },

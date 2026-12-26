@@ -73326,6 +73326,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pay-raise-calculator",
+    language: "ar",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "de",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "en",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "es",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "fr",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "he",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "hi",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "id",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "it",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "ja",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "ko",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "ms",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "nl",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "no",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "pl",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "pt",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "ru",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "sv",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "th",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "tr",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "vi",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "pay-raise-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "payback-period-calculator",
     language: "ar",
   },

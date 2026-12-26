@@ -3989,6 +3989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณเงินเดือนขึ้น",
+    slug: "pay-raise-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณระยะเวลาคืนทุน",
     slug: "payback-period-calculator",
   },

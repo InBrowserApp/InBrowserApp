@@ -3989,6 +3989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة زيادة الراتب",
+    slug: "pay-raise-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة فترة استرداد الاستثمار",
     slug: "payback-period-calculator",
   },

@@ -3989,6 +3989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Kenaikan Gaji",
+    slug: "pay-raise-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Tempoh Bayar Balik Modal",
     slug: "payback-period-calculator",
   },

@@ -3989,6 +3989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Калькулятор повышения зарплаты",
+    slug: "pay-raise-calculator",
+  },
+  {
+    category: "finance",
     name: "Калькулятор срока окупаемости инвестиций",
     slug: "payback-period-calculator",
   },

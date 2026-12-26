@@ -3989,6 +3989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון העלאת שכר",
+    slug: "pay-raise-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון תקופת החזר השקעה",
     slug: "payback-period-calculator",
   },

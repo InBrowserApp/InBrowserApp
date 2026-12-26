@@ -3989,6 +3989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Salarisverhoging berekenen",
+    slug: "pay-raise-calculator",
+  },
+  {
+    category: "finance",
     name: "Terugverdientijd berekenen",
     slug: "payback-period-calculator",
   },

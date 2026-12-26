@@ -3989,6 +3989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Maaş Zammı Hesaplama",
+    slug: "pay-raise-calculator",
+  },
+  {
+    category: "finance",
     name: "Yatırım Geri Ödeme Süresi Hesaplama",
     slug: "payback-period-calculator",
   },
