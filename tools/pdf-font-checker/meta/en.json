@@ -1,4 +1,4 @@
 {
   "name": "PDF Font Checker",
-  "description": "Check which fonts are embedded in a PDF. Find unembedded fonts by page, inspect subset names and ToUnicode maps, and copy a font report in your browser."
+  "description": "Check which fonts are embedded in a PDF. Find unembedded fonts by page, identify subsets and check for ToUnicode maps, and copy a font report in your browser."
 }

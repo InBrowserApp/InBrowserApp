@@ -87,12 +87,12 @@ function List({ rows, lang, messages: m }: Props & { rows: Font[] }) {
   const [shown, setShown] = useState(batchSize)
   const matches = useMemo(() => {
     const term = query.trim().toLowerCase()
+    if (!term) return rows
     return rows.filter((row) => row.name.toLowerCase().includes(term))
   }, [rows, query])
   const numbers = new Intl.NumberFormat(lang)
   function details(row: Font) {
     return [
-      m[row.status],
       row.type || m.unknown,
       m.subset + ": " + (row.subset ? m.yes : m.no),
       "ToUnicode: " + (row.unicode ? m.yes : m.no),
@@ -104,7 +104,8 @@ function List({ rows, lang, messages: m }: Props & { rows: Font[] }) {
         <h2 className="font-medium" aria-live="polite">
           {m.count} ·{" "}
           <bdi dir="ltr">
-            {numbers.format(matches.length)} / {numbers.format(rows.length)}
+            {query.trim() && numbers.format(matches.length) + " / "}
+            {numbers.format(rows.length)}
           </bdi>
         </h2>
         <ToolCopyButton
@@ -116,6 +117,7 @@ function List({ rows, lang, messages: m }: Props & { rows: Font[] }) {
               .map((row) =>
                 [
                   row.name,
+                  m[row.status],
                   ...details(row),
                   m.pages + ": " + pageList(row.pages),
                 ].join(" · ")
@@ -142,7 +144,6 @@ function List({ rows, lang, messages: m }: Props & { rows: Font[] }) {
       {matches.length === 0 && <p role="status">{m.none}</p>}
       <ul className="divide-y">
         {matches.slice(0, shown).map((row, i) => {
-          const [status, ...rest] = details(row)
           return (
             <li key={i} className="grid gap-1.5 py-3 text-sm">
               <div className="flex flex-wrap items-center justify-between gap-2">
@@ -156,11 +157,11 @@ function List({ rows, lang, messages: m }: Props & { rows: Font[] }) {
                       : "rounded-md bg-muted px-2 py-1 font-medium"
                   }
                 >
-                  {status}
+                  {m[row.status]}
                 </span>
               </div>
               <div className="flex flex-wrap gap-x-4 gap-y-1 text-muted-foreground">
-                {rest.map((text, j) => (
+                {details(row).map((text, j) => (
                   <bdi key={j}>{text}</bdi>
                 ))}
               </div>

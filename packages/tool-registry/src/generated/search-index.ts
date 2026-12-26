@@ -104300,117 +104300,117 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ar: {
         name: "فاحص خطوط PDF",
         description:
-          "تحقق من الخطوط المضمنة في PDF. اعثر على الخطوط غير المضمنة حسب الصفحة، وافحص أسماء المجموعات الفرعية وخرائط ToUnicode، وانسخ تقرير الخطوط في متصفحك.",
+          "تحقق من الخطوط المضمنة في PDF. اعثر على الخطوط غير المضمنة حسب الصفحة، وافحص أسماء المجموعات الفرعية وتحقق من وجود خرائط ToUnicode، وانسخ تقرير الخطوط في متصفحك.",
       },
       de: {
         name: "PDF-Schriftarten prüfen",
         description:
-          "Prüfe, welche Schriftarten in einem PDF eingebettet sind. Finde nicht eingebettete Schriften nach Seite, prüfe Untergruppenpräfixe und ToUnicode-Zuordnungen und kopiere einen Bericht im Browser.",
+          "Prüfe, welche Schriftarten in einem PDF eingebettet sind. Finde nicht eingebettete Schriften nach Seite, prüfe Untergruppenpräfixe und das Vorhandensein einer ToUnicode-Tabelle und kopiere einen Bericht im Browser.",
       },
       en: {
         name: "PDF Font Checker",
         description:
-          "Check which fonts are embedded in a PDF. Find unembedded fonts by page, inspect subset names and ToUnicode maps, and copy a font report in your browser.",
+          "Check which fonts are embedded in a PDF. Find unembedded fonts by page, identify subsets and check for ToUnicode maps, and copy a font report in your browser.",
       },
       es: {
         name: "Comprobar fuentes de PDF",
         description:
-          "Comprueba qué fuentes están incrustadas en un PDF. Busca las fuentes no incrustadas por página, examina los prefijos de subconjunto y mapas ToUnicode y copia un informe en el navegador.",
+          "Comprueba qué fuentes están incrustadas en un PDF. Busca las fuentes no incrustadas por página, examina los prefijos de subconjunto y comprueba si hay mapas ToUnicode y copia un informe en el navegador.",
       },
       fr: {
         name: "Vérifier les polices PDF",
         description:
-          "Vérifiez les polices incorporées dans un PDF. Repérez par page les polices non incorporées, examinez les préfixes de sous-ensemble et les tables ToUnicode, puis copiez un rapport dans votre navigateur.",
+          "Vérifiez les polices incorporées dans un PDF. Repérez par page les polices non incorporées, examinez les préfixes de sous-ensemble et vérifiez la présence de tables ToUnicode, puis copiez un rapport dans votre navigateur.",
       },
       he: {
         name: "בודק גופנים ב-PDF",
         description:
-          "בדקו אילו גופנים מוטמעים בקובץ PDF. מצאו גופנים שאינם מוטמעים לפי עמוד, בדקו שמות של תת־קבוצות ומפות ToUnicode והעתיקו דוח גופנים בדפדפן.",
+          "בדקו אילו גופנים מוטמעים בקובץ PDF. מצאו גופנים שאינם מוטמעים לפי עמוד, בדקו שמות של תת־קבוצות ואם קיימות מפות ToUnicode והעתיקו דוח גופנים בדפדפן.",
       },
       hi: {
         name: "PDF फ़ॉन्ट जाँच",
         description:
-          "देखें कि PDF में कौन से फ़ॉन्ट एम्बेड हैं। पेज के अनुसार गैर-एम्बेडेड फ़ॉन्ट खोजें, सबसेट नाम और ToUnicode मैप जाँचें और ब्राउज़र में फ़ॉन्ट रिपोर्ट कॉपी करें।",
+          "देखें कि PDF में कौन से फ़ॉन्ट एम्बेड हैं। पेज के अनुसार गैर-एम्बेडेड फ़ॉन्ट खोजें, सबसेट नाम देखें और जाँचें कि ToUnicode मैप मौजूद है या नहीं और ब्राउज़र में फ़ॉन्ट रिपोर्ट कॉपी करें।",
       },
       id: {
         name: "Pemeriksa Font PDF",
         description:
-          "Periksa font yang disematkan dalam PDF. Temukan font yang tidak disematkan menurut halaman, periksa nama subset dan peta ToUnicode, lalu salin laporan font di browser.",
+          "Periksa font yang disematkan dalam PDF. Temukan font yang tidak disematkan menurut halaman, periksa nama subset dan keberadaan peta ToUnicode, lalu salin laporan font di browser.",
       },
       it: {
         name: "Controllo font PDF",
         description:
-          "Controlla quali font sono incorporati in un PDF. Trova i font non incorporati per pagina, esamina prefissi dei sottoinsiemi e mappe ToUnicode e copia un rapporto nel browser.",
+          "Controlla quali font sono incorporati in un PDF. Trova i font non incorporati per pagina, esamina prefissi dei sottoinsiemi e verifica la presenza di mappe ToUnicode e copia un rapporto nel browser.",
       },
       ja: {
         name: "PDF フォントチェッカー",
         description:
-          "PDF に埋め込まれたフォントを確認します。未埋め込みのフォントをページごとに探し、サブセット名と ToUnicode マップを調べ、ブラウザーでレポートをコピーできます。",
+          "PDF に埋め込まれたフォントを確認します。未埋め込みのフォントをページごとに探し、サブセット名と ToUnicode マップの有無を確認し、ブラウザーでレポートをコピーできます。",
       },
       ko: {
         name: "PDF 글꼴 검사기",
         description:
-          "PDF에 어떤 글꼴이 포함되어 있는지 확인합니다. 페이지별로 포함되지 않은 글꼴을 찾고, 하위 집합 이름과 ToUnicode 맵을 살펴보고, 브라우저에서 글꼴 보고서를 복사하세요.",
+          "PDF에 어떤 글꼴이 포함되어 있는지 확인합니다. 페이지별로 포함되지 않은 글꼴을 찾고, 하위 집합 이름과 ToUnicode 맵 유무를 살펴보고, 브라우저에서 글꼴 보고서를 복사하세요.",
       },
       ms: {
         name: "Pemeriksa Fon PDF",
         description:
-          "Semak fon yang dibenamkan dalam PDF. Cari fon yang tidak dibenamkan mengikut halaman, periksa nama subset dan peta ToUnicode, serta salin laporan fon dalam pelayar.",
+          "Semak fon yang dibenamkan dalam PDF. Cari fon yang tidak dibenamkan mengikut halaman, periksa nama subset dan kewujudan peta ToUnicode, serta salin laporan fon dalam pelayar.",
       },
       nl: {
         name: "PDF-lettertypen controleren",
         description:
-          "Controleer welke lettertypen in een PDF zijn ingesloten. Vind niet-ingesloten lettertypen per pagina, bekijk subsetprefixen en ToUnicode-tabellen en kopieer een rapport in je browser.",
+          "Controleer welke lettertypen in een PDF zijn ingesloten. Vind niet-ingesloten lettertypen per pagina, bekijk subsetprefixen en controleer of er ToUnicode-tabellen zijn en kopieer een rapport in je browser.",
       },
       no: {
         name: "Kontroller skrifter i PDF",
         description:
-          "Kontroller hvilke skrifter som er innebygd i en PDF. Finn skrifter som ikke er innebygd, per side, undersøk delsettsprefikser og ToUnicode-tabeller, og kopier en rapport i nettleseren.",
+          "Kontroller hvilke skrifter som er innebygd i en PDF. Finn skrifter som ikke er innebygd, per side, undersøk delsettsprefikser og sjekk om det finnes ToUnicode-tabeller, og kopier en rapport i nettleseren.",
       },
       pl: {
         name: "Sprawdzanie fontów PDF",
         description:
-          "Sprawdź, które fonty są osadzone w pliku PDF. Znajdź nieosadzone fonty według stron, sprawdź nazwy podzbiorów i mapy ToUnicode oraz skopiuj raport w przeglądarce.",
+          "Sprawdź, które fonty są osadzone w pliku PDF. Znajdź nieosadzone fonty według stron, sprawdź nazwy podzbiorów i obecność map ToUnicode oraz skopiuj raport w przeglądarce.",
       },
       pt: {
         name: "Verificar fontes de PDF",
         description:
-          "Verifique quais fontes estão incorporadas em um PDF. Encontre fontes não incorporadas por página, examine prefixos de subconjunto e mapas ToUnicode e copie um relatório no navegador.",
+          "Verifique quais fontes estão incorporadas em um PDF. Encontre fontes não incorporadas por página, examine prefixos de subconjunto e verifique se há mapas ToUnicode e copie um relatório no navegador.",
       },
       ru: {
         name: "Проверка шрифтов PDF",
         description:
-          "Проверьте, какие шрифты встроены в PDF. Найдите невстроенные шрифты по страницам, изучите имена подмножеств и карты ToUnicode и скопируйте отчёт в браузере.",
+          "Проверьте, какие шрифты встроены в PDF. Найдите невстроенные шрифты по страницам, изучите имена подмножеств и проверьте наличие карт ToUnicode и скопируйте отчёт в браузере.",
       },
       sv: {
         name: "Kontrollera PDF-teckensnitt",
         description:
-          "Kontrollera vilka teckensnitt som är inbäddade i en PDF. Hitta teckensnitt som inte är inbäddade per sida, granska delmängdsprefix och ToUnicode-tabeller och kopiera en rapport i webbläsaren.",
+          "Kontrollera vilka teckensnitt som är inbäddade i en PDF. Hitta teckensnitt som inte är inbäddade per sida, granska delmängdsprefix och se om det finns ToUnicode-tabeller och kopiera en rapport i webbläsaren.",
       },
       th: {
         name: "เครื่องมือตรวจสอบฟอนต์ PDF",
         description:
-          "ตรวจสอบฟอนต์ที่ฝังใน PDF ค้นหาฟอนต์ที่ไม่ได้ฝังแยกตามหน้า ตรวจสอบชื่อชุดย่อยและแมป ToUnicode แล้วคัดลอกรายงานฟอนต์ในเบราว์เซอร์",
+          "ตรวจสอบฟอนต์ที่ฝังใน PDF ค้นหาฟอนต์ที่ไม่ได้ฝังแยกตามหน้า ดูชื่อชุดย่อยและตรวจสอบว่ามีแมป ToUnicode หรือไม่ แล้วคัดลอกรายงานฟอนต์ในเบราว์เซอร์",
       },
       tr: {
         name: "PDF Yazı Tipi Denetleyici",
         description:
-          "PDF dosyasına hangi yazı tiplerinin gömülü olduğunu kontrol edin. Gömülü olmayan yazı tiplerini sayfaya göre bulun, alt küme adlarını ve ToUnicode eşlemelerini inceleyin ve raporu tarayıcınızda kopyalayın.",
+          "PDF dosyasına hangi yazı tiplerinin gömülü olduğunu kontrol edin. Gömülü olmayan yazı tiplerini sayfaya göre bulun, alt küme adlarını inceleyin ve ToUnicode eşlemesi olup olmadığını kontrol edin ve raporu tarayıcınızda kopyalayın.",
       },
       vi: {
         name: "Kiểm tra phông chữ PDF",
         description:
-          "Kiểm tra phông chữ được nhúng trong PDF. Tìm phông chưa nhúng theo trang, xem tên tập con và bảng ánh xạ ToUnicode, rồi sao chép báo cáo ngay trong trình duyệt.",
+          "Kiểm tra phông chữ được nhúng trong PDF. Tìm phông chưa nhúng theo trang, xem tên tập con và kiểm tra xem có bảng ánh xạ ToUnicode hay không, rồi sao chép báo cáo ngay trong trình duyệt.",
       },
       "zh-CN": {
         name: "PDF 字体检查器",
         description:
-          "检查 PDF 中嵌入了哪些字体。按页查找未嵌入的字体，查看子集名称和 ToUnicode 映射，并在浏览器中复制字体报告。",
+          "检查 PDF 中嵌入了哪些字体。按页查找未嵌入的字体，查看子集前缀，检查是否包含 ToUnicode 映射，并在浏览器中复制字体报告。",
       },
       "zh-TW": {
         name: "PDF 字型檢查器",
         description:
-          "檢查 PDF 中嵌入了哪些字型。依頁面找出未嵌入的字型、查看子集名稱和 ToUnicode 對應，並在瀏覽器中複製字型報告。",
+          "檢查 PDF 中嵌入了哪些字型。依頁面找出未嵌入的字型、查看子集前綴並檢查是否有 ToUnicode 對應表，並在瀏覽器中複製字型報告。",
       },
     },
   },

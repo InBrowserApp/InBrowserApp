@@ -1,4 +1,4 @@
 {
   "name": "Sprawdzanie fontów PDF",
-  "description": "Sprawdź, które fonty są osadzone w pliku PDF. Znajdź nieosadzone fonty według stron, sprawdź nazwy podzbiorów i mapy ToUnicode oraz skopiuj raport w przeglądarce."
+  "description": "Sprawdź, które fonty są osadzone w pliku PDF. Znajdź nieosadzone fonty według stron, sprawdź nazwy podzbiorów i obecność map ToUnicode oraz skopiuj raport w przeglądarce."
 }

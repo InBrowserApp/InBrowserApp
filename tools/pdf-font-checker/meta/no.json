@@ -1,4 +1,4 @@
 {
   "name": "Kontroller skrifter i PDF",
-  "description": "Kontroller hvilke skrifter som er innebygd i en PDF. Finn skrifter som ikke er innebygd, per side, undersøk delsettsprefikser og ToUnicode-tabeller, og kopier en rapport i nettleseren."
+  "description": "Kontroller hvilke skrifter som er innebygd i en PDF. Finn skrifter som ikke er innebygd, per side, undersøk delsettsprefikser og sjekk om det finnes ToUnicode-tabeller, og kopier en rapport i nettleseren."
 }

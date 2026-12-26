@@ -1,4 +1,4 @@
 {
   "name": "PDF Yazı Tipi Denetleyici",
-  "description": "PDF dosyasına hangi yazı tiplerinin gömülü olduğunu kontrol edin. Gömülü olmayan yazı tiplerini sayfaya göre bulun, alt küme adlarını ve ToUnicode eşlemelerini inceleyin ve raporu tarayıcınızda kopyalayın."
+  "description": "PDF dosyasına hangi yazı tiplerinin gömülü olduğunu kontrol edin. Gömülü olmayan yazı tiplerini sayfaya göre bulun, alt küme adlarını inceleyin ve ToUnicode eşlemesi olup olmadığını kontrol edin ve raporu tarayıcınızda kopyalayın."
 }

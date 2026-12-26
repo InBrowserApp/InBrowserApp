@@ -1,4 +1,4 @@
 {
   "name": "PDF-Schriftarten prüfen",
-  "description": "Prüfe, welche Schriftarten in einem PDF eingebettet sind. Finde nicht eingebettete Schriften nach Seite, prüfe Untergruppenpräfixe und ToUnicode-Zuordnungen und kopiere einen Bericht im Browser."
+  "description": "Prüfe, welche Schriftarten in einem PDF eingebettet sind. Finde nicht eingebettete Schriften nach Seite, prüfe Untergruppenpräfixe und das Vorhandensein einer ToUnicode-Tabelle und kopiere einen Bericht im Browser."
 }

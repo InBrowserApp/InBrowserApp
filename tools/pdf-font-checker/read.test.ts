@@ -150,3 +150,32 @@ test("reports unreadable bytes without leaking parser details", async () => {
     vi.unstubAllGlobals()
   }
 })
+
+test("reads graphic state fonts, UTF-8 names and escaped legacy bytes", async () => {
+  const doc = await PDFDocument.create()
+  const c = doc.context
+  const font = c.register(
+    c.obj({ Subtype: "TrueType", BaseFont: "ABCDEF+#E5#AE#8B#E4#BD#93" })
+  )
+  const graphics = c.register(c.obj({ Font: [font, 16] }))
+  doc
+    .addPage()
+    .node.set(
+      PDFName.of("Resources"),
+      c.obj({ ExtGState: { G: graphics, Alpha: { ca: 1 } } })
+    )
+  doc.addPage().node.set(
+    PDFName.of("Resources"),
+    c.obj({
+      Font: { F: font, Legacy: { BaseFont: "Caf#E9", Subtype: "Type1" } },
+    })
+  )
+  expect(await inspect(await file(doc))).toEqual([
+    expect.objectContaining({
+      name: "ABCDEF+宋体",
+      subset: true,
+      pages: [1, 2],
+    }),
+    expect.objectContaining({ name: "Caf#E9", pages: [2] }),
+  ])
+})

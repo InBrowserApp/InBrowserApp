@@ -1,4 +1,4 @@
 {
   "name": "Verificar fontes de PDF",
-  "description": "Verifique quais fontes estão incorporadas em um PDF. Encontre fontes não incorporadas por página, examine prefixos de subconjunto e mapas ToUnicode e copie um relatório no navegador."
+  "description": "Verifique quais fontes estão incorporadas em um PDF. Encontre fontes não incorporadas por página, examine prefixos de subconjunto e verifique se há mapas ToUnicode e copie um relatório no navegador."
 }

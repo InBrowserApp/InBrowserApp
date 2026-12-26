@@ -12,11 +12,20 @@ export type Font = {
 }
 export type Reply = Font[] | "failed" | "limit" | "locked"
 
+const utf8 = new TextDecoder("utf-8", { fatal: true })
+
 function nameOf(dict: PDFDict, field: string) {
-  return dict
-    .lookupMaybe(key(field), PDFName)
-    ?.decodeText()
-    .replace(/[\p{Cc}\p{Cf}]/gu, " ")
+  const name = dict.lookupMaybe(key(field), PDFName)
+  if (!name) return
+  try {
+    return utf8
+      .decode(name.asBytes())
+      .replace(/[\p{Cc}\p{Cf}]/gu, " ")
+      .trim()
+  } catch {
+    // A PDF name can contain arbitrary bytes. Preserve legacy names as escapes.
+    return name.toString().slice(1)
+  }
 }
 
 function hasStream(dict: PDFDict, field: string) {
@@ -69,39 +78,48 @@ export async function inspect(file: File): Promise<Reply> {
     // A Form XObject can be shared or cyclic. Count each resource once per page.
     const pending = new Set([resources])
     for (const dict of pending) {
-      const entries = dict.lookupMaybe(key("Font"), PDFDict)
-      for (const [alias, ref] of entries?.entries() ?? []) {
-        if (--remaining < 0) return "limit"
-        const font = doc.context.lookup(ref, PDFDict)
-        let row = fonts.get(font)
-        if (!row) {
-          const name =
-            nameOf(font, "BaseFont") || nameOf(font, "Name") || alias.toString()
-          const type = nameOf(font, "Subtype") ?? ""
-          if (fonts.size >= 5000 || name.length > 512 || type.length > 64)
-            return "limit"
-          row = {
-            name,
-            type,
-            status: embedding(font, type),
-            subset: /^[A-Z]{6}\+./.test(name),
-            unicode: hasStream(font, "ToUnicode"),
-            pages: [],
+      for (const kind of ["Font", "ExtGState", "XObject"]) {
+        const entries = dict.lookupMaybe(key(kind), PDFDict)
+        for (const [alias, ref] of entries?.entries() ?? []) {
+          if (--remaining < 0) return "limit"
+          if (kind === "XObject") {
+            const object = doc.context.lookup(ref)
+            if (
+              object instanceof PDFStream &&
+              object.dict.lookup(key("Subtype")) === key("Form")
+            ) {
+              const nested = object.dict.lookupMaybe(key("Resources"), PDFDict)
+              if (nested) pending.add(nested)
+            }
+            continue
           }
-          fonts.set(font, row)
-        }
-        if (row.pages.at(-1) !== i + 1) row.pages.push(i + 1)
-      }
-      const objects = dict.lookupMaybe(key("XObject"), PDFDict)
-      for (const ref of objects?.values() ?? []) {
-        if (--remaining < 0) return "limit"
-        const object = doc.context.lookup(ref)
-        if (
-          object instanceof PDFStream &&
-          object.dict.lookup(key("Subtype")) === key("Form")
-        ) {
-          const nested = object.dict.lookupMaybe(key("Resources"), PDFDict)
-          if (nested) pending.add(nested)
+          const resource = doc.context.lookup(ref, PDFDict)
+          // Graphics states can select a font with a [font, size] pair.
+          const font =
+            kind === "Font"
+              ? resource
+              : resource.lookupMaybe(key("Font"), PDFArray)?.lookup(0, PDFDict)
+          if (!font) continue
+          let row = fonts.get(font)
+          if (!row) {
+            const name =
+              nameOf(font, "BaseFont") ||
+              nameOf(font, "Name") ||
+              alias.toString()
+            const type = nameOf(font, "Subtype") ?? ""
+            if (fonts.size >= 5000 || name.length > 512 || type.length > 64)
+              return "limit"
+            row = {
+              name,
+              type,
+              status: embedding(font, type),
+              subset: /^[A-Z]{6}\+./.test(name),
+              unicode: hasStream(font, "ToUnicode"),
+              pages: [],
+            }
+            fonts.set(font, row)
+          }
+          if (row.pages.at(-1) !== i + 1) row.pages.push(i + 1)
         }
       }
     }

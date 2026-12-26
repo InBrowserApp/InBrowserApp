@@ -1,4 +1,4 @@
 {
   "name": "Pemeriksa Fon PDF",
-  "description": "Semak fon yang dibenamkan dalam PDF. Cari fon yang tidak dibenamkan mengikut halaman, periksa nama subset dan peta ToUnicode, serta salin laporan fon dalam pelayar."
+  "description": "Semak fon yang dibenamkan dalam PDF. Cari fon yang tidak dibenamkan mengikut halaman, periksa nama subset dan kewujudan peta ToUnicode, serta salin laporan fon dalam pelayar."
 }

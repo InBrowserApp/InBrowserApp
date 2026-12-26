@@ -1,4 +1,4 @@
 {
   "name": "Kiểm tra phông chữ PDF",
-  "description": "Kiểm tra phông chữ được nhúng trong PDF. Tìm phông chưa nhúng theo trang, xem tên tập con và bảng ánh xạ ToUnicode, rồi sao chép báo cáo ngay trong trình duyệt."
+  "description": "Kiểm tra phông chữ được nhúng trong PDF. Tìm phông chưa nhúng theo trang, xem tên tập con và kiểm tra xem có bảng ánh xạ ToUnicode hay không, rồi sao chép báo cáo ngay trong trình duyệt."
 }
