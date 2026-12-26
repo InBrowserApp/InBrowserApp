@@ -4783,6 +4783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reaction-time-test",
   },
   {
+    category: "time",
+    name: "Kitap Okuma Planı Hesaplama",
+    slug: "reading-plan-calculator",
+  },
+  {
     category: "text",
     name: "Okuma Hızı Testi",
     slug: "reading-speed-test",

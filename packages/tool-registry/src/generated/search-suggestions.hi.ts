@@ -4783,6 +4783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reaction-time-test",
   },
   {
+    category: "time",
+    name: "पढ़ाई की योजना कैलकुलेटर",
+    slug: "reading-plan-calculator",
+  },
+  {
     category: "text",
     name: "पढ़ने की गति का परीक्षण",
     slug: "reading-speed-test",

@@ -1,0 +1,22 @@
+{
+  "first": "Halaman seterusnya untuk dibaca",
+  "last": "Halaman terakhir",
+  "start": "Tarikh mula",
+  "end": "Tarikh sasaran tamat",
+  "weekdays": "Hari membaca",
+  "reset": "Tetapkan semula",
+  "pageError": "Masukkan nombor halaman dalam nombor bulat dari 1 hingga 999999.",
+  "orderError": "Nombor halaman terakhir mestilah sama atau lebih besar daripada nombor halaman seterusnya.",
+  "dateError": "Pilih tarikh tamat pada atau selepas tarikh mula. Tempoh keseluruhan tidak boleh melebihi 3660 hari kalendar.",
+  "daysError": "Pilih sekurang-kurangnya satu hari dalam seminggu yang termasuk dalam julat tarikh ini.",
+  "prompt": "Masukkan kedua-dua nombor halaman serta tarikh mula dan tamat untuk melihat jadual.",
+  "daily": "Halaman setiap hari membaca",
+  "remaining": "Baki halaman",
+  "sessions": "Bilangan sesi membaca",
+  "date": "Tarikh",
+  "range": "Halaman untuk dibaca",
+  "count": "Bilangan halaman",
+  "copy": "Salin jadual",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

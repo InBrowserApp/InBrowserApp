@@ -4783,6 +4783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reaction-time-test",
   },
   {
+    category: "time",
+    name: "Lag en leseplan",
+    slug: "reading-plan-calculator",
+  },
+  {
     category: "text",
     name: "Test av lesehastighet",
     slug: "reading-speed-test",

@@ -87954,6 +87954,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "reading-plan-calculator",
+    language: "ar",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "de",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "en",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "es",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "fr",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "he",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "hi",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "id",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "it",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "ja",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "ko",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "ms",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "nl",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "no",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "pl",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "pt",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "ru",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "sv",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "th",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "tr",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "vi",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "reading-plan-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "reading-speed-test",
     language: "ar",
   },

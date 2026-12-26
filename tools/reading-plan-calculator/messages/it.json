@@ -1,0 +1,22 @@
+{
+  "first": "Prossima pagina da leggere",
+  "last": "Ultima pagina",
+  "start": "Data di inizio",
+  "end": "Scadenza",
+  "weekdays": "Giorni di lettura",
+  "reset": "Reimposta",
+  "pageError": "Inserisci numeri di pagina interi da 1 a 999999.",
+  "orderError": "Il numero dell’ultima pagina deve essere maggiore o uguale a quello della prossima pagina da leggere.",
+  "dateError": "La scadenza deve coincidere con la data di inizio o essere successiva. Il periodo non può superare 3660 giorni di calendario.",
+  "daysError": "Seleziona almeno un giorno della settimana che rientri nel periodo scelto.",
+  "prompt": "Inserisci entrambi i numeri di pagina e le due date per vedere il piano.",
+  "daily": "Pagine per giorno di lettura",
+  "remaining": "Pagine rimanenti",
+  "sessions": "Sessioni di lettura",
+  "date": "Data",
+  "range": "Pagine da leggere",
+  "count": "Pagine",
+  "copy": "Copia calendario",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

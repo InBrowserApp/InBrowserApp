@@ -1,0 +1,22 @@
+{
+  "first": "Next unread page",
+  "last": "Last page",
+  "start": "Start date",
+  "end": "Finish by",
+  "weekdays": "Reading days",
+  "reset": "Reset",
+  "pageError": "Enter whole page numbers from 1 to 999999.",
+  "orderError": "The last page must be at least the next unread page.",
+  "dateError": "Choose a deadline on or after the start date, within 3660 calendar days.",
+  "daysError": "Select at least one day of the week that falls within these dates.",
+  "prompt": "Enter both page numbers and dates to see your plan.",
+  "daily": "Pages per reading day",
+  "remaining": "Pages left",
+  "sessions": "Reading sessions",
+  "date": "Date",
+  "range": "Pages to read",
+  "count": "Pages",
+  "copy": "Copy schedule",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

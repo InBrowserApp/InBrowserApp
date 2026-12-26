@@ -1,0 +1,22 @@
+{
+  "first": "Próxima página por leer",
+  "last": "Última página",
+  "start": "Fecha de inicio",
+  "end": "Fecha límite",
+  "weekdays": "Días de lectura",
+  "reset": "Restablecer",
+  "pageError": "Introduce números de página enteros del 1 al 999999.",
+  "orderError": "El número de la última página debe ser mayor o igual que el de la próxima página por leer.",
+  "dateError": "La fecha límite debe coincidir con la fecha de inicio o ser posterior. El período no puede superar los 3660 días naturales.",
+  "daysError": "Selecciona al menos un día de la semana incluido en el período elegido.",
+  "prompt": "Introduce los dos números de página y ambas fechas para ver tu plan.",
+  "daily": "Páginas por día de lectura",
+  "remaining": "Páginas pendientes",
+  "sessions": "Sesiones de lectura",
+  "date": "Fecha",
+  "range": "Páginas por leer",
+  "count": "Páginas",
+  "copy": "Copiar calendario",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

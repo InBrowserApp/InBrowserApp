@@ -1,0 +1,22 @@
+{
+  "first": "Trang tiếp theo cần đọc",
+  "last": "Trang cuối cần đọc",
+  "start": "Ngày bắt đầu",
+  "end": "Hạn đọc xong",
+  "weekdays": "Ngày đọc trong tuần",
+  "reset": "Đặt lại",
+  "pageError": "Nhập số trang là số nguyên từ 1 đến 999999.",
+  "orderError": "Số thứ tự trang cuối không được nhỏ hơn số thứ tự trang tiếp theo cần đọc.",
+  "dateError": "Chọn hạn đọc xong từ ngày bắt đầu trở đi. Tổng thời gian không được quá 3660 ngày theo lịch.",
+  "daysError": "Chọn ít nhất một ngày trong tuần nằm trong khoảng thời gian này.",
+  "prompt": "Nhập trang bắt đầu, trang cuối và cả hai ngày để xem kế hoạch.",
+  "daily": "Số trang mỗi ngày đọc",
+  "remaining": "Số trang còn lại",
+  "sessions": "Số buổi đọc",
+  "date": "Ngày",
+  "range": "Các trang cần đọc",
+  "count": "Số trang",
+  "copy": "Sao chép lịch đọc",
+  "copied": "Đã sao chép",
+  "failed": "Không sao chép được"
+}
