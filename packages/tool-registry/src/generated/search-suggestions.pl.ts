@@ -6358,6 +6358,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator WACC",
+    slug: "wacc-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator stosunku obwodu talii do wzrostu",
     slug: "waist-to-height-ratio-calculator",

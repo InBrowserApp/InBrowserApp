@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de WACC",
+  "description": "Calcule o custo médio ponderado de capital (WACC) a partir do capital próprio, da dívida e das taxas aplicáveis. Veja os pesos das fontes, o custo da dívida após impostos e o WACC anual."
+}

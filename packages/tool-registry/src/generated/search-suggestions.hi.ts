@@ -6358,6 +6358,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "finance",
+    name: "पूंजी की भारित औसत लागत कैलकुलेटर (WACC)",
+    slug: "wacc-calculator",
+  },
+  {
     category: "math",
     name: "कमर और लंबाई के अनुपात का कैलकुलेटर",
     slug: "waist-to-height-ratio-calculator",

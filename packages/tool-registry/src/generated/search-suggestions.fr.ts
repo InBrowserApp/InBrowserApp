@@ -6358,6 +6358,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "finance",
+    name: "Calculateur de CMPC",
+    slug: "wacc-calculator",
+  },
+  {
     category: "math",
     name: "Calcul du rapport du tour de taille à la taille",
     slug: "waist-to-height-ratio-calculator",

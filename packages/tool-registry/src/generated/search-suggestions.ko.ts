@@ -6358,6 +6358,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "finance",
+    name: "가중평균자본비용 계산기",
+    slug: "wacc-calculator",
+  },
+  {
     category: "math",
     name: "키 대비 허리둘레 비율 계산기",
     slug: "waist-to-height-ratio-calculator",

@@ -6358,6 +6358,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "finance",
+    name: "Máy tính chi phí sử dụng vốn bình quân gia quyền",
+    slug: "wacc-calculator",
+  },
+  {
     category: "math",
     name: "Công cụ tính tỷ lệ vòng eo trên chiều cao",
     slug: "waist-to-height-ratio-calculator",

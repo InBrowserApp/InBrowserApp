@@ -6358,6 +6358,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "finance",
+    name: "WACC-kalkylator",
+    slug: "wacc-calculator",
+  },
+  {
     category: "math",
     name: "Beräkna midja-längdkvot",
     slug: "waist-to-height-ratio-calculator",

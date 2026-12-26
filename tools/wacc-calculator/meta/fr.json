@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de CMPC",
+  "description": "Calculez le coût moyen pondéré du capital (CMPC ou WACC) à partir des fonds propres, de la dette et des taux applicables. Consultez les pondérations, le coût de la dette après impôt et le CMPC annuel."
+}

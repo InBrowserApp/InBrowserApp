@@ -6358,6 +6358,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "finance",
+    name: "加權平均資金成本計算機",
+    slug: "wacc-calculator",
+  },
+  {
     category: "math",
     name: "腰高比計算器",
     slug: "waist-to-height-ratio-calculator",

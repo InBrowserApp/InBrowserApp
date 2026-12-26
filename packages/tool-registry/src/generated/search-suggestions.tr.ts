@@ -6358,6 +6358,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "finance",
+    name: "AOSM Hesaplayıcı",
+    slug: "wacc-calculator",
+  },
+  {
     category: "math",
     name: "Bel-Boy Oranı Hesaplama",
     slug: "waist-to-height-ratio-calculator",

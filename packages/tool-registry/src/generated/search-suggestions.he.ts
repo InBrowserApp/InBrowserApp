@@ -6358,6 +6358,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "finance",
+    name: "מחשבון עלות הון ממוצעת משוקללת WACC",
+    slug: "wacc-calculator",
+  },
+  {
     category: "math",
     name: "מחשבון יחס היקף מותניים לגובה",
     slug: "waist-to-height-ratio-calculator",

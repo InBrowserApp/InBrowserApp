@@ -6358,6 +6358,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณต้นทุนเงินทุนถัวเฉลี่ยถ่วงน้ำหนัก",
+    slug: "wacc-calculator",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณอัตราส่วนรอบเอวต่อส่วนสูง",
     slug: "waist-to-height-ratio-calculator",
