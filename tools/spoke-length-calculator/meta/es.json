@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de longitud de radios",
+  "description": "Calcula en milímetros la longitud de los radios izquierdo y derecho a partir del ERD de la llanta, las medidas de las bridas, el número de radios y el radiado."
+}

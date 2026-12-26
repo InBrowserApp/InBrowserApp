@@ -1,0 +1,4 @@
+{
+  "name": "Spaaklengte berekenen",
+  "description": "Bereken de linker en rechter spaaklengte in millimeters op basis van de ERD van de velg, naafflensmaten, het aantal spaken en het spaakpatroon."
+}

@@ -5733,6 +5733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "split-pdf-pages-in-half",
   },
   {
+    category: "science",
+    name: "Jant teli boyu hesaplayıcı",
+    slug: "spoke-length-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Excel ve Apple Numbers Veri Dışa Aktarıcı",
     slug: "spreadsheet-data-export",
