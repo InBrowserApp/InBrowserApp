@@ -5703,6 +5703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "split-pdf-pages-in-half",
   },
   {
+    category: "science",
+    name: "スポーク長計算機",
+    slug: "spoke-length-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Excel・Apple Numbersデータ出力",
     slug: "spreadsheet-data-export",

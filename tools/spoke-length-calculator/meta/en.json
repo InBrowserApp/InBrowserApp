@@ -1,0 +1,4 @@
+{
+  "name": "Spoke Length Calculator",
+  "description": "Calculate left and right bicycle spoke lengths in millimeters from rim ERD, hub flange dimensions, spoke count and lacing pattern."
+}

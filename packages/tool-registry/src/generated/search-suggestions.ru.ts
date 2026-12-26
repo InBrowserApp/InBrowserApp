@@ -5703,6 +5703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "split-pdf-pages-in-half",
   },
   {
+    category: "science",
+    name: "Калькулятор длины спиц",
+    slug: "spoke-length-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Экспорт данных Excel и Apple Numbers",
     slug: "spreadsheet-data-export",

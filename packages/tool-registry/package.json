@@ -1147,6 +1147,7 @@
     "@tool/speed-of-sound-calculator": "workspace:*",
     "@tool/spf-record-validator": "workspace:*",
     "@tool/split-pdf-pages-in-half": "workspace:*",
+    "@tool/spoke-length-calculator": "workspace:*",
     "@tool/spreadsheet-data-export": "workspace:*",
     "@tool/sprinkler-run-time-calculator": "workspace:*",
     "@tool/sprite-sheet-tool": "workspace:*",

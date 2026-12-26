@@ -5703,6 +5703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "split-pdf-pages-in-half",
   },
   {
+    category: "science",
+    name: "Spaaklengte berekenen",
+    slug: "spoke-length-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Excel- en Apple Numbers-gegevens exporteren",
     slug: "spreadsheet-data-export",

@@ -152954,6 +152954,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "spoke-length-calculator",
+    category: "science",
+    icon: "bike",
+    tags: [
+      "spoke length calculator",
+      "wheel building",
+      "bicycle spokes",
+      "rim ERD",
+      "hub flange",
+      "J-bend",
+      "spoke lacing",
+      "3 cross",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طول أسلاك العجلة",
+        description:
+          "احسب طول أسلاك الدراجة يمينًا ويسارًا بالمليمتر من قطر الطوق الفعال وأبعاد حافتي المحور وعدد الأسلاك ونمط تشبيكها.",
+      },
+      de: {
+        name: "Speichenlänge berechnen",
+        description:
+          "Berechne die linken und rechten Fahrradspeichenlängen in Millimetern aus Felgen-ERD, Nabenflanschmaßen, Speichenzahl und Einspeichmuster.",
+      },
+      en: {
+        name: "Spoke Length Calculator",
+        description:
+          "Calculate left and right bicycle spoke lengths in millimeters from rim ERD, hub flange dimensions, spoke count and lacing pattern.",
+      },
+      es: {
+        name: "Calculadora de longitud de radios",
+        description:
+          "Calcula en milímetros la longitud de los radios izquierdo y derecho a partir del ERD de la llanta, las medidas de las bridas, el número de radios y el radiado.",
+      },
+      fr: {
+        name: "Calculateur de longueur de rayons",
+        description:
+          "Calculez en millimètres les longueurs de rayons gauche et droite à partir de l’ERD de la jante, des dimensions des flasques, du nombre de rayons et du rayonnage.",
+      },
+      he: {
+        name: "מחשבון אורך שפיצים",
+        description:
+          "חישוב אורך השפיצים השמאליים והימניים במילימטרים לפי ERD של החישוק, מידות אוגני הנאבה, מספר השפיצים ותבנית השזירה.",
+      },
+      hi: {
+        name: "स्पोक लंबाई कैलकुलेटर",
+        description:
+          "रिम ERD, हब फ्लैंज के माप, स्पोक की संख्या और लेसिंग पैटर्न से साइकिल के बाएँ और दाएँ स्पोक की लंबाई मिलीमीटर में निकालें।",
+      },
+      id: {
+        name: "Kalkulator Panjang Jari-jari",
+        description:
+          "Hitung panjang jari-jari sepeda kiri dan kanan dalam milimeter dari ERD pelek, ukuran flens hub, jumlah jari-jari, dan pola anyaman.",
+      },
+      it: {
+        name: "Calcolatore lunghezza raggi",
+        description:
+          "Calcola in millimetri la lunghezza dei raggi sinistri e destri da ERD del cerchio, misure delle flange, numero di raggi e schema di incrocio.",
+      },
+      ja: {
+        name: "スポーク長計算機",
+        description:
+          "リムの ERD、ハブフランジの寸法、スポーク本数と組み方から左右のスポーク長をミリメートルで計算します。",
+      },
+      ko: {
+        name: "스포크 길이 계산기",
+        description:
+          "림 ERD, 허브 플랜지 치수, 스포크 수와 엮는 방식으로 자전거 좌우 스포크 길이를 밀리미터로 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Panjang Jejari",
+        description:
+          "Kira panjang jejari basikal kiri dan kanan dalam milimeter daripada ERD rim, ukuran bebibir hab, bilangan jejari dan corak susunan.",
+      },
+      nl: {
+        name: "Spaaklengte berekenen",
+        description:
+          "Bereken de linker en rechter spaaklengte in millimeters op basis van de ERD van de velg, naafflensmaten, het aantal spaken en het spaakpatroon.",
+      },
+      no: {
+        name: "Beregn eikelengde",
+        description:
+          "Beregn venstre og høyre eikelengde i millimeter fra felgens ERD, navflensenes mål, antall eiker og flettemønster.",
+      },
+      pl: {
+        name: "Kalkulator długości szprych",
+        description:
+          "Oblicz długość lewej i prawej szprychy rowerowej w milimetrach na podstawie ERD obręczy, wymiarów kołnierzy piasty, liczby szprych i sposobu zaplotu.",
+      },
+      pt: {
+        name: "Calculadora de comprimento de raios",
+        description:
+          "Calcule em milímetros os comprimentos dos raios esquerdo e direito a partir do ERD do aro, das medidas das flanges, do número de raios e do padrão de raiamento.",
+      },
+      ru: {
+        name: "Калькулятор длины спиц",
+        description:
+          "Рассчитайте длину левых и правых спиц велосипеда в миллиметрах по ERD обода, размерам фланцев втулки, числу спиц и схеме спицовки.",
+      },
+      sv: {
+        name: "Beräkna ekerlängd",
+        description:
+          "Beräkna vänster och höger ekerlängd i millimeter utifrån fälgens ERD, navflänsarnas mått, antal ekrar och ekringsmönster.",
+      },
+      th: {
+        name: "เครื่องคำนวณความยาวซี่ลวด",
+        description:
+          "คำนวณความยาวซี่ลวดจักรยานด้านซ้ายและขวาเป็นมิลลิเมตรจาก ERD ขอบล้อ ขนาดหน้าแปลนดุม จำนวนซี่ลวด และรูปแบบการสาน",
+      },
+      tr: {
+        name: "Jant teli boyu hesaplayıcı",
+        description:
+          "Jant ERD değeri, göbek flanşı ölçüleri, tel sayısı ve örme düzeninden bisikletin sol ve sağ tel boylarını milimetre cinsinden hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính chiều dài nan hoa",
+        description:
+          "Tính chiều dài nan hoa bên trái và phải bằng milimét từ ERD vành, kích thước mặt bích moay-ơ, số nan và kiểu đan.",
+      },
+      "zh-CN": {
+        name: "辐条长度计算器",
+        description:
+          "根据轮圈 ERD、花鼓法兰尺寸、辐条数量和编法，计算自行车左右辐条长度（毫米）。",
+      },
+      "zh-TW": {
+        name: "輻條長度計算器",
+        description:
+          "根據輪圈 ERD、花鼓法蘭尺寸、輻條數量與編法，計算自行車左右輻條長度（毫米）。",
+      },
+    },
+    relatedTools: [
+      "bike-gear-calculator",
+      "triangle-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "spreadsheet-data-export",
     category: "spreadsheet",
     secondaryCategories: ["json"],
@@ -336236,6 +336373,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "pdf-splitter",
       "pdf-page-organizer",
       "pdf-booklet-pages-per-sheet",
+    ],
+  },
+  "spoke-length-calculator": {
+    slug: "spoke-length-calculator",
+    category: "science",
+    icon: "bike",
+    tags: [
+      "spoke length calculator",
+      "wheel building",
+      "bicycle spokes",
+      "rim ERD",
+      "hub flange",
+      "J-bend",
+      "spoke lacing",
+      "3 cross",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طول أسلاك العجلة",
+        description:
+          "احسب طول أسلاك الدراجة يمينًا ويسارًا بالمليمتر من قطر الطوق الفعال وأبعاد حافتي المحور وعدد الأسلاك ونمط تشبيكها.",
+      },
+      de: {
+        name: "Speichenlänge berechnen",
+        description:
+          "Berechne die linken und rechten Fahrradspeichenlängen in Millimetern aus Felgen-ERD, Nabenflanschmaßen, Speichenzahl und Einspeichmuster.",
+      },
+      en: {
+        name: "Spoke Length Calculator",
+        description:
+          "Calculate left and right bicycle spoke lengths in millimeters from rim ERD, hub flange dimensions, spoke count and lacing pattern.",
+      },
+      es: {
+        name: "Calculadora de longitud de radios",
+        description:
+          "Calcula en milímetros la longitud de los radios izquierdo y derecho a partir del ERD de la llanta, las medidas de las bridas, el número de radios y el radiado.",
+      },
+      fr: {
+        name: "Calculateur de longueur de rayons",
+        description:
+          "Calculez en millimètres les longueurs de rayons gauche et droite à partir de l’ERD de la jante, des dimensions des flasques, du nombre de rayons et du rayonnage.",
+      },
+      he: {
+        name: "מחשבון אורך שפיצים",
+        description:
+          "חישוב אורך השפיצים השמאליים והימניים במילימטרים לפי ERD של החישוק, מידות אוגני הנאבה, מספר השפיצים ותבנית השזירה.",
+      },
+      hi: {
+        name: "स्पोक लंबाई कैलकुलेटर",
+        description:
+          "रिम ERD, हब फ्लैंज के माप, स्पोक की संख्या और लेसिंग पैटर्न से साइकिल के बाएँ और दाएँ स्पोक की लंबाई मिलीमीटर में निकालें।",
+      },
+      id: {
+        name: "Kalkulator Panjang Jari-jari",
+        description:
+          "Hitung panjang jari-jari sepeda kiri dan kanan dalam milimeter dari ERD pelek, ukuran flens hub, jumlah jari-jari, dan pola anyaman.",
+      },
+      it: {
+        name: "Calcolatore lunghezza raggi",
+        description:
+          "Calcola in millimetri la lunghezza dei raggi sinistri e destri da ERD del cerchio, misure delle flange, numero di raggi e schema di incrocio.",
+      },
+      ja: {
+        name: "スポーク長計算機",
+        description:
+          "リムの ERD、ハブフランジの寸法、スポーク本数と組み方から左右のスポーク長をミリメートルで計算します。",
+      },
+      ko: {
+        name: "스포크 길이 계산기",
+        description:
+          "림 ERD, 허브 플랜지 치수, 스포크 수와 엮는 방식으로 자전거 좌우 스포크 길이를 밀리미터로 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Panjang Jejari",
+        description:
+          "Kira panjang jejari basikal kiri dan kanan dalam milimeter daripada ERD rim, ukuran bebibir hab, bilangan jejari dan corak susunan.",
+      },
+      nl: {
+        name: "Spaaklengte berekenen",
+        description:
+          "Bereken de linker en rechter spaaklengte in millimeters op basis van de ERD van de velg, naafflensmaten, het aantal spaken en het spaakpatroon.",
+      },
+      no: {
+        name: "Beregn eikelengde",
+        description:
+          "Beregn venstre og høyre eikelengde i millimeter fra felgens ERD, navflensenes mål, antall eiker og flettemønster.",
+      },
+      pl: {
+        name: "Kalkulator długości szprych",
+        description:
+          "Oblicz długość lewej i prawej szprychy rowerowej w milimetrach na podstawie ERD obręczy, wymiarów kołnierzy piasty, liczby szprych i sposobu zaplotu.",
+      },
+      pt: {
+        name: "Calculadora de comprimento de raios",
+        description:
+          "Calcule em milímetros os comprimentos dos raios esquerdo e direito a partir do ERD do aro, das medidas das flanges, do número de raios e do padrão de raiamento.",
+      },
+      ru: {
+        name: "Калькулятор длины спиц",
+        description:
+          "Рассчитайте длину левых и правых спиц велосипеда в миллиметрах по ERD обода, размерам фланцев втулки, числу спиц и схеме спицовки.",
+      },
+      sv: {
+        name: "Beräkna ekerlängd",
+        description:
+          "Beräkna vänster och höger ekerlängd i millimeter utifrån fälgens ERD, navflänsarnas mått, antal ekrar och ekringsmönster.",
+      },
+      th: {
+        name: "เครื่องคำนวณความยาวซี่ลวด",
+        description:
+          "คำนวณความยาวซี่ลวดจักรยานด้านซ้ายและขวาเป็นมิลลิเมตรจาก ERD ขอบล้อ ขนาดหน้าแปลนดุม จำนวนซี่ลวด และรูปแบบการสาน",
+      },
+      tr: {
+        name: "Jant teli boyu hesaplayıcı",
+        description:
+          "Jant ERD değeri, göbek flanşı ölçüleri, tel sayısı ve örme düzeninden bisikletin sol ve sağ tel boylarını milimetre cinsinden hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính chiều dài nan hoa",
+        description:
+          "Tính chiều dài nan hoa bên trái và phải bằng milimét từ ERD vành, kích thước mặt bích moay-ơ, số nan và kiểu đan.",
+      },
+      "zh-CN": {
+        name: "辐条长度计算器",
+        description:
+          "根据轮圈 ERD、花鼓法兰尺寸、辐条数量和编法，计算自行车左右辐条长度（毫米）。",
+      },
+      "zh-TW": {
+        name: "輻條長度計算器",
+        description:
+          "根據輪圈 ERD、花鼓法蘭尺寸、輻條數量與編法，計算自行車左右輻條長度（毫米）。",
+      },
+    },
+    relatedTools: [
+      "bike-gear-calculator",
+      "triangle-calculator",
+      "unit-converter",
     ],
   },
   "spreadsheet-data-export": {

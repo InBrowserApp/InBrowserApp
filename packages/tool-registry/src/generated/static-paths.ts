@@ -104882,6 +104882,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "spoke-length-calculator",
+    language: "ar",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "de",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "en",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "es",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "fr",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "he",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "hi",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "id",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "it",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "ja",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "ko",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "ms",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "nl",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "no",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "pl",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "pt",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "ru",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "sv",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "th",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "tr",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "vi",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "spoke-length-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "spreadsheet-data-export",
     language: "ar",
   },

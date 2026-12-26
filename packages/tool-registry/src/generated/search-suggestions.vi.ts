@@ -5703,6 +5703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "split-pdf-pages-in-half",
   },
   {
+    category: "science",
+    name: "Máy tính chiều dài nan hoa",
+    slug: "spoke-length-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Công cụ xuất dữ liệu Excel và Apple Numbers",
     slug: "spreadsheet-data-export",
