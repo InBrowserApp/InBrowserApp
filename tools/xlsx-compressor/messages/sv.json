@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Välj en Excel-fil",
+  "changeFile": "Byt fil",
+  "dropHint": "Eller släpp den här",
+  "imageQuality": "Bildkvalitet",
+  "high": "Hög kvalitet",
+  "balanced": "Balanserad",
+  "small": "Mindre fil",
+  "compress": "Komprimera XLSX",
+  "working": "Komprimerar bilder…",
+  "progress": "Kontrollerar bild {done} av {total}",
+  "download": "Ladda ner komprimerad XLSX",
+  "originalSize": "Ursprunglig storlek",
+  "compressedSize": "Komprimerad storlek",
+  "sizeSaved": "Sparat utrymme",
+  "noPictures": "Arbetsboken innehåller inga JPEG- eller PNG-bilder.",
+  "noSavings": "Inställningen minskade inte filstorleken.",
+  "invalid": "Välj en okrypterad Excel-arbetsbok i .xlsx-format.",
+  "signed": "Arbetsboken har en digital signatur. Spara en osignerad kopia före komprimering.",
+  "failed": "Arbetsboken kunde inte komprimeras. Försök spara en ny kopia i Excel eller dela upp en stor arbetsbok i mindre filer."
+}

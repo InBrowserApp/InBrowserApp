@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choisir un fichier Excel",
+  "changeFile": "Changer de fichier",
+  "dropHint": "Ou déposez-le ici",
+  "imageQuality": "Qualité d’image",
+  "high": "Haute qualité",
+  "balanced": "Équilibrée",
+  "small": "Fichier plus petit",
+  "compress": "Compresser le XLSX",
+  "working": "Compression des images…",
+  "progress": "Vérification de l’image {done} sur {total}",
+  "download": "Télécharger le XLSX compressé",
+  "originalSize": "Taille d’origine",
+  "compressedSize": "Taille compressée",
+  "sizeSaved": "Taille économisée",
+  "noPictures": "Ce classeur ne contient aucune image JPEG ou PNG.",
+  "noSavings": "Ce réglage n’a pas réduit la taille du fichier.",
+  "invalid": "Choisissez un classeur Excel non chiffré au format .xlsx.",
+  "signed": "Ce classeur possède une signature numérique. Enregistrez une copie non signée avant de compresser.",
+  "failed": "Impossible de compresser ce classeur. Essayez d’en enregistrer une nouvelle copie dans Excel ou de diviser un classeur volumineux en fichiers plus petits."
+}

@@ -5974,6 +5974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Komprimer Excel (XLSX)",
+    slug: "xlsx-compressor",
+  },
+  {
+    category: "spreadsheet",
     name: "XLSX til ODS-konverterer",
     slug: "xlsx-to-ods-converter",
   },

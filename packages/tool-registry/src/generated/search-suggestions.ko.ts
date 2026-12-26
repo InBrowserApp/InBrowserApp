@@ -5974,6 +5974,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel(XLSX) 압축",
+    slug: "xlsx-compressor",
+  },
+  {
+    category: "spreadsheet",
     name: "XLSX → ODS 변환기",
     slug: "xlsx-to-ods-converter",
   },

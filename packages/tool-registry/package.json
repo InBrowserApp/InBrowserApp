@@ -1201,6 +1201,7 @@
     "@tool/xirr-calculator": "workspace:*",
     "@tool/xliff-po-translation-checker": "workspace:*",
     "@tool/xls-to-xlsx-converter": "workspace:*",
+    "@tool/xlsx-compressor": "workspace:*",
     "@tool/xlsx-to-ods-converter": "workspace:*",
     "@tool/xlsx-viewer": "workspace:*",
     "@tool/xml-schema-validator": "workspace:*",

@@ -1,0 +1,4 @@
+{
+  "name": "Comprimir Excel (XLSX)",
+  "description": "Reduce el tamaño de archivos Excel comprimiendo imágenes JPEG y PNG insertadas. Compara tamaños y descarga un XLSX más pequeño con las fórmulas, el formato y los gráficos intactos."
+}

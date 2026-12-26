@@ -211,3 +211,78 @@ it("compresses Word media while preserving other parts and rejecting renamed pre
     kind: "invalid",
   })
 })
+
+it("only replaces Excel media and preserves worksheet formulas and charts", async () => {
+  const manifest = declaration
+    .replace("ppt/presentation.xml", "xl/workbook.xml")
+    .replace("presentationml.presentation", "spreadsheetml.sheet")
+  const archive = await deck(
+    {
+      "xl/workbook.xml": "<workbook/>",
+      "xl/worksheets/sheet1.xml": "<worksheet><f>SUM(A1:A8)</f></worksheet>",
+      "xl/charts/chart1.xml": "<chart/>",
+      "xl/media/photo.JPG": "original picture".repeat(2000),
+      "xl/embeddings/other.png": "unchanged",
+      "docProps/thumbnail.jpeg": "preview",
+    },
+    manifest
+  )
+  const file = new File([archive], "Catalog.XLSX")
+  vi.mocked(optimizeImage).mockResolvedValueOnce(new Blob(["smaller"]))
+  const result = await compressOffice("xlsx", file, "balanced", vi.fn())
+  expect(result.kind).toBe("ready")
+  if (result.kind !== "ready") return
+  expect(result.output.type).toBe(
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+  )
+  expect(await unpack(result.output)).toEqual({
+    ...(await unpack(file)),
+    "xl/media/photo.JPG": "smaller",
+  })
+  expect(optimizeImage).toHaveBeenCalledTimes(1)
+  const renamed = new File([await deck()], "Fake.xlsx")
+  expect(await compressOffice("xlsx", renamed, "high", vi.fn())).toEqual({
+    kind: "invalid",
+  })
+})
+
+it("limits cumulative image expansion before decoding and excludes pass-through files", async () => {
+  const source = await deck({
+    "ppt/media/one.jpg": "photo",
+    "ppt/notes.xml": "notes",
+  })
+  const reader = new ZipReader(new BlobReader(source), { useWebWorkers: false })
+  const entries = await reader.getEntries()
+  const picture = entries.find((e) => e.filename.endsWith(".jpg"))!
+  const notes = entries.find((e) => e.filename.endsWith("notes.xml"))!
+  const enumerate = vi.spyOn(ZipReader.prototype, "getEntriesGenerator")
+  try {
+    enumerate.mockImplementationOnce(async function* () {
+      yield* entries
+      for (let i = 0; i < 9; i++)
+        yield {
+          ...picture,
+          filename: `ppt/media/${i}.jpg`,
+          uncompressedSize: 64 * 1024 ** 2,
+        }
+      return true
+    })
+    expect(await compressOffice("pptx", source, "small", vi.fn())).toEqual({
+      kind: "failed",
+    })
+    expect(optimizeImage).not.toHaveBeenCalled()
+    enumerate.mockImplementationOnce(async function* () {
+      for (const e of entries)
+        yield e === notes ? { ...e, uncompressedSize: 1024 ** 3 } : e
+      return true
+    })
+    vi.mocked(optimizeImage).mockResolvedValueOnce(null)
+    expect(await compressOffice("pptx", source, "small", vi.fn())).toEqual({
+      kind: "noSavings",
+    })
+    expect(optimizeImage).toHaveBeenCalledTimes(1)
+  } finally {
+    enumerate.mockRestore()
+    await reader.close()
+  }
+})

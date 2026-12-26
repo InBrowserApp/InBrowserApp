@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Excelファイルを選択",
+  "changeFile": "ファイルを変更",
+  "dropHint": "またはここにドロップ",
+  "imageQuality": "画像品質",
+  "high": "高品質",
+  "balanced": "バランス",
+  "small": "ファイルを小さく",
+  "compress": "XLSXを圧縮",
+  "working": "画像を圧縮中…",
+  "progress": "画像 {done} / {total} を確認中",
+  "download": "圧縮したXLSXをダウンロード",
+  "originalSize": "元のサイズ",
+  "compressedSize": "圧縮後のサイズ",
+  "sizeSaved": "削減サイズ",
+  "noPictures": "このブックにJPEGまたはPNG画像はありません。",
+  "noSavings": "この設定ではファイルサイズが小さくなりませんでした。",
+  "invalid": "暗号化されていない.xlsx形式のExcelブックを選んでください。",
+  "signed": "このブックには電子署名があります。圧縮前に署名のないコピーを保存してください。",
+  "failed": "このブックを圧縮できませんでした。Excelで新しいコピーを保存するか、大きなブックを複数の小さなファイルに分割してください。"
+}

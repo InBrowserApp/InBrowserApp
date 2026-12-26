@@ -1,0 +1,4 @@
+{
+  "name": "压缩 Excel（XLSX）",
+  "description": "压缩嵌入的 JPEG 和 PNG 图片以减小 Excel 文件大小。比较文件大小并下载更小的 XLSX，公式、格式和图表保持不变。"
+}

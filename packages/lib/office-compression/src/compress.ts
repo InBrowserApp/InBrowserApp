@@ -14,6 +14,7 @@ const namespace = "http://schemas.openxmlformats.org/package/2006/content-types"
 const mime = {
   pptx: "application/vnd.openxmlformats-officedocument.presentationml.presentation",
   docx: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  xlsx: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
 }
 
 function pictureType(path: string): PictureMime | undefined {
@@ -87,33 +88,43 @@ export async function compressOffice(
     return { kind: "invalid" }
   const reader = new ZipReader(new BlobReader(source), { useWebWorkers: false })
   try {
-    let entries: Entry[]
+    const entries: Entry[] = []
     try {
-      entries = await reader.getEntries()
-      if (entries.some((entry) => entry.encrypted)) return { kind: "invalid" }
+      for await (const entry of reader.getEntriesGenerator()) {
+        if (entry.encrypted) return { kind: "invalid" }
+        if (entries.length >= 50_000) return { kind: "failed" }
+        entries.push(entry)
+      }
       const kind = await packageKind(entries, format)
       if (kind !== "valid") return { kind }
     } catch {
       return { kind: "invalid" }
     }
+    const media = { docx: "word/media/", xlsx: "xl/media/", pptx: "" }[format]
     const pictures = entries.flatMap((entry) => {
-      if (format === "docx" && !entry.filename.startsWith("word/media/"))
-        return []
+      if (!entry.filename.startsWith(media)) return []
       const type = pictureType(entry.filename)
       return !entry.directory && type ? [{ entry, type }] : []
     })
     if (!pictures.length) return { kind: "noPictures" }
+    // Non-image parts are copied compressed, even for very large worksheets.
+    const eligible = pictures.filter(
+      ({ entry }) => entry.uncompressedSize <= 64 * 1024 ** 2
+    )
+    const total = eligible.reduce(
+      (sum, { entry }) => sum + entry.uncompressedSize,
+      0
+    )
+    if (total > 512 * 1024 ** 2) return { kind: "failed" }
     const replacements = new Map<string, Blob>()
-    for (const [index, { entry, type }] of pictures.entries()) {
-      if (entry.uncompressedSize <= 64 * 1024 ** 2) {
-        const original = await entry.getData(new BlobWriter(type), {
-          checkSignature: true,
-        })
-        const output = await optimizeImage(original, type, preset)
-        if (output && output.size < entry.compressedSize)
-          replacements.set(entry.filename, output)
-      }
-      progress(index + 1, pictures.length)
+    for (const [index, { entry, type }] of eligible.entries()) {
+      const original = await entry.getData(new BlobWriter(type), {
+        checkSignature: true,
+      })
+      const output = await optimizeImage(original, type, preset)
+      if (output && output.size < entry.compressedSize)
+        replacements.set(entry.filename, output)
+      progress(index + 1, eligible.length)
     }
     if (!replacements.size) return { kind: "noSavings" }
 

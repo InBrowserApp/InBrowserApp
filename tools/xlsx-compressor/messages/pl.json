@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Wybierz plik Excel",
+  "changeFile": "Zmień plik",
+  "dropHint": "Lub upuść go tutaj",
+  "imageQuality": "Jakość obrazu",
+  "high": "Wysoka jakość",
+  "balanced": "Zrównoważona",
+  "small": "Mniejszy plik",
+  "compress": "Kompresuj XLSX",
+  "working": "Kompresowanie obrazów…",
+  "progress": "Sprawdzanie obrazu {done} z {total}",
+  "download": "Pobierz skompresowany XLSX",
+  "originalSize": "Rozmiar oryginału",
+  "compressedSize": "Rozmiar po kompresji",
+  "sizeSaved": "Zaoszczędzone miejsce",
+  "noPictures": "W tym skoroszycie nie znaleziono obrazów JPEG ani PNG.",
+  "noSavings": "To ustawienie nie zmniejszyło rozmiaru pliku.",
+  "invalid": "Wybierz niezaszyfrowany skoroszyt Excel w formacie .xlsx.",
+  "signed": "Ten skoroszyt ma podpis cyfrowy. Przed kompresją zapisz niepodpisaną kopię.",
+  "failed": "Nie udało się skompresować skoroszytu. Spróbuj zapisać nową kopię w Excelu lub podzielić duży skoroszyt na mniejsze pliki."
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "選擇 Excel 檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "或將檔案拖放至此",
+  "imageQuality": "圖片品質",
+  "high": "高品質",
+  "balanced": "均衡",
+  "small": "較小檔案",
+  "compress": "壓縮 XLSX",
+  "working": "正在壓縮圖片…",
+  "progress": "正在檢查第 {done} 張圖片，共 {total} 張",
+  "download": "下載壓縮後的 XLSX",
+  "originalSize": "原始大小",
+  "compressedSize": "壓縮後大小",
+  "sizeSaved": "節省空間",
+  "noPictures": "此活頁簿中找不到 JPEG 或 PNG 圖片。",
+  "noSavings": "此設定未能縮小檔案。",
+  "invalid": "請選擇未加密的 .xlsx 格式 Excel 活頁簿。",
+  "signed": "此活頁簿含數位簽章，請先儲存未簽署的副本再壓縮。",
+  "failed": "無法壓縮此活頁簿。請嘗試在 Excel 中另存一份副本，或將較大的活頁簿拆分為較小的檔案。"
+}

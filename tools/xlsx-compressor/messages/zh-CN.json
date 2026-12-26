@@ -1,0 +1,21 @@
+{
+  "chooseFile": "选择 Excel 文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将文件拖到这里",
+  "imageQuality": "图片质量",
+  "high": "高质量",
+  "balanced": "均衡",
+  "small": "更小文件",
+  "compress": "压缩 XLSX",
+  "working": "正在压缩图片…",
+  "progress": "正在检查第 {done} 张图片，共 {total} 张",
+  "download": "下载压缩后的 XLSX",
+  "originalSize": "原始大小",
+  "compressedSize": "压缩后大小",
+  "sizeSaved": "节省空间",
+  "noPictures": "此工作簿中未找到 JPEG 或 PNG 图片。",
+  "noSavings": "此设置未能减小文件大小。",
+  "invalid": "请选择未加密的 .xlsx 格式 Excel 工作簿。",
+  "signed": "此工作簿含数字签名，请先保存未签名的副本再压缩。",
+  "failed": "无法压缩此工作簿。请尝试在 Excel 中另存一份副本，或将较大的工作簿拆分为较小的文件。"
+}

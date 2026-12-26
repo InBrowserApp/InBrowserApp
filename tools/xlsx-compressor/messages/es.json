@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Elegir archivo Excel",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "O arrástralo aquí",
+  "imageQuality": "Calidad de imagen",
+  "high": "Calidad alta",
+  "balanced": "Equilibrada",
+  "small": "Archivo más pequeño",
+  "compress": "Comprimir XLSX",
+  "working": "Comprimiendo imágenes…",
+  "progress": "Comprobando imagen {done} de {total}",
+  "download": "Descargar XLSX comprimido",
+  "originalSize": "Tamaño original",
+  "compressedSize": "Tamaño comprimido",
+  "sizeSaved": "Espacio ahorrado",
+  "noPictures": "Este libro no contiene imágenes JPEG o PNG.",
+  "noSavings": "Este ajuste no redujo el tamaño del archivo.",
+  "invalid": "Elige un libro de Excel sin cifrar en formato .xlsx.",
+  "signed": "Este libro tiene una firma digital. Guarda una copia sin firma antes de comprimir.",
+  "failed": "No se pudo comprimir el libro. Prueba a guardar una copia nueva en Excel o a dividir un libro grande en archivos más pequeños."
+}

@@ -159567,6 +159567,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["xlsx-viewer", "ods-to-xlsx-converter"],
   },
   {
+    slug: "xlsx-compressor",
+    category: "spreadsheet",
+    secondaryCategories: ["document"],
+    icon: "minimize-2",
+    tags: [
+      "compress Excel",
+      "xlsx compressor",
+      "reduce Excel file size",
+      "workbook",
+      "embedded images",
+      "JPEG",
+      "PNG",
+    ],
+    locales: {
+      ar: {
+        name: "ضغط Excel ‏(XLSX)",
+        description:
+          "قلّل حجم ملف Excel بضغط صور JPEG وPNG المضمنة. قارن الأحجام ونزّل ملف XLSX أصغر مع الحفاظ على الصيغ والتنسيق والمخططات.",
+      },
+      de: {
+        name: "Excel (XLSX) komprimieren",
+        description:
+          "Verkleinere Excel-Dateien durch Komprimieren eingebetteter JPEG- und PNG-Bilder. Vergleiche die Größen und lade eine kleinere XLSX-Datei mit unveränderten Formeln, Formatierungen und Diagrammen herunter.",
+      },
+      en: {
+        name: "Compress Excel (XLSX)",
+        description:
+          "Reduce Excel file size by compressing embedded JPEG and PNG images. Compare sizes and download a smaller XLSX with formulas, formatting and charts intact.",
+      },
+      es: {
+        name: "Comprimir Excel (XLSX)",
+        description:
+          "Reduce el tamaño de archivos Excel comprimiendo imágenes JPEG y PNG insertadas. Compara tamaños y descarga un XLSX más pequeño con las fórmulas, el formato y los gráficos intactos.",
+      },
+      fr: {
+        name: "Compresser Excel (XLSX)",
+        description:
+          "Réduisez la taille d’un fichier Excel en compressant les images JPEG et PNG intégrées. Comparez les tailles et téléchargez un XLSX plus léger en conservant formules, mises en forme et graphiques.",
+      },
+      he: {
+        name: "דחיסת Excel ‏(XLSX)",
+        description:
+          "הקטינו קובץ Excel באמצעות דחיסת תמונות JPEG ו־PNG מוטמעות. השוו גדלים והורידו XLSX קטן יותר תוך שמירה על נוסחאות, עיצוב ותרשימים.",
+      },
+      hi: {
+        name: "Excel (XLSX) कंप्रेस करें",
+        description:
+          "एम्बेड की गई JPEG और PNG तस्वीरें कंप्रेस करके Excel फ़ाइल छोटी करें। आकार की तुलना करें और फ़ॉर्मूले, फ़ॉर्मैटिंग व चार्ट सुरक्षित रखते हुए छोटा XLSX डाउनलोड करें।",
+      },
+      id: {
+        name: "Kompres Excel (XLSX)",
+        description:
+          "Perkecil file Excel dengan mengompresi gambar JPEG dan PNG yang disematkan. Bandingkan ukuran dan unduh XLSX yang lebih kecil dengan rumus, format, dan bagan tetap utuh.",
+      },
+      it: {
+        name: "Comprimi Excel (XLSX)",
+        description:
+          "Riduci le dimensioni dei file Excel comprimendo immagini JPEG e PNG incorporate. Confronta le dimensioni e scarica un XLSX più piccolo con formule, formattazione e grafici intatti.",
+      },
+      ja: {
+        name: "Excel（XLSX）を圧縮",
+        description:
+          "埋め込まれたJPEG・PNG画像を圧縮してExcelファイルを軽くします。サイズを比較して小さくなったXLSXをダウンロード。数式、書式、グラフはそのままです。",
+      },
+      ko: {
+        name: "Excel(XLSX) 압축",
+        description:
+          "포함된 JPEG와 PNG 이미지를 압축해 Excel 파일 크기를 줄이세요. 크기를 비교하고 더 작은 XLSX를 다운로드할 수 있으며 수식, 서식, 차트는 그대로 유지됩니다.",
+      },
+      ms: {
+        name: "Mampatkan Excel (XLSX)",
+        description:
+          "Kecilkan fail Excel dengan memampatkan imej JPEG dan PNG yang dibenamkan. Bandingkan saiz dan muat turun XLSX yang lebih kecil dengan formula, pemformatan dan carta dikekalkan.",
+      },
+      nl: {
+        name: "Excel (XLSX) comprimeren",
+        description:
+          "Verklein Excel-bestanden door ingesloten JPEG- en PNG-afbeeldingen te comprimeren. Vergelijk de groottes en download een kleinere XLSX met behoud van formules, opmaak en grafieken.",
+      },
+      no: {
+        name: "Komprimer Excel (XLSX)",
+        description:
+          "Reduser størrelsen på Excel-filer ved å komprimere innebygde JPEG- og PNG-bilder. Sammenlign størrelser og last ned en mindre XLSX med formler, formatering og diagrammer intakt.",
+      },
+      pl: {
+        name: "Kompresuj Excel (XLSX)",
+        description:
+          "Zmniejsz plik Excel przez kompresję osadzonych obrazów JPEG i PNG. Porównaj rozmiary i pobierz mniejszy XLSX z zachowanymi formułami, formatowaniem i wykresami.",
+      },
+      pt: {
+        name: "Comprimir Excel (XLSX)",
+        description:
+          "Reduza o tamanho de arquivos Excel comprimindo imagens JPEG e PNG incorporadas. Compare os tamanhos e baixe um XLSX menor com fórmulas, formatação e gráficos intactos.",
+      },
+      ru: {
+        name: "Сжать Excel (XLSX)",
+        description:
+          "Уменьшите размер файла Excel, сжав встроенные изображения JPEG и PNG. Сравните размеры и скачайте меньший XLSX с сохранением формул, форматирования и диаграмм.",
+      },
+      sv: {
+        name: "Komprimera Excel (XLSX)",
+        description:
+          "Minska Excel-filens storlek genom att komprimera inbäddade JPEG- och PNG-bilder. Jämför storlekar och ladda ner en mindre XLSX med formler, formatering och diagram intakta.",
+      },
+      th: {
+        name: "บีบอัด Excel (XLSX)",
+        description:
+          "ลดขนาดไฟล์ Excel ด้วยการบีบอัดภาพ JPEG และ PNG ที่ฝังอยู่ เปรียบเทียบขนาดและดาวน์โหลด XLSX ที่เล็กลง โดยคงสูตร การจัดรูปแบบ และแผนภูมิไว้",
+      },
+      tr: {
+        name: "Excel (XLSX) Sıkıştırma",
+        description:
+          "Gömülü JPEG ve PNG resimlerini sıkıştırarak Excel dosyasının boyutunu azaltın. Boyutları karşılaştırın ve formülleri, biçimlendirmeyi ve grafikleri korunmuş daha küçük bir XLSX indirin.",
+      },
+      vi: {
+        name: "Nén Excel (XLSX)",
+        description:
+          "Giảm dung lượng tệp Excel bằng cách nén ảnh JPEG và PNG được nhúng. So sánh kích thước và tải XLSX nhỏ hơn, giữ nguyên công thức, định dạng và biểu đồ.",
+      },
+      "zh-CN": {
+        name: "压缩 Excel（XLSX）",
+        description:
+          "压缩嵌入的 JPEG 和 PNG 图片以减小 Excel 文件大小。比较文件大小并下载更小的 XLSX，公式、格式和图表保持不变。",
+      },
+      "zh-TW": {
+        name: "壓縮 Excel（XLSX）",
+        description:
+          "壓縮內嵌的 JPEG 和 PNG 圖片，縮小 Excel 檔案。比較檔案大小並下載較小的 XLSX，公式、格式和圖表保持不變。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "xlsx-viewer",
+      "office-media-extractor",
+      "excel-workbook-splitter",
+      "image-size-compressor",
+    ],
+  },
+  {
     slug: "xlsx-to-ods-converter",
     category: "spreadsheet",
     icon: "file-text",
@@ -321409,6 +321548,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["spreadsheet-conversion"],
     relatedTools: ["xlsx-viewer", "ods-to-xlsx-converter"],
+  },
+  "xlsx-compressor": {
+    slug: "xlsx-compressor",
+    category: "spreadsheet",
+    secondaryCategories: ["document"],
+    icon: "minimize-2",
+    tags: [
+      "compress Excel",
+      "xlsx compressor",
+      "reduce Excel file size",
+      "workbook",
+      "embedded images",
+      "JPEG",
+      "PNG",
+    ],
+    locales: {
+      ar: {
+        name: "ضغط Excel ‏(XLSX)",
+        description:
+          "قلّل حجم ملف Excel بضغط صور JPEG وPNG المضمنة. قارن الأحجام ونزّل ملف XLSX أصغر مع الحفاظ على الصيغ والتنسيق والمخططات.",
+      },
+      de: {
+        name: "Excel (XLSX) komprimieren",
+        description:
+          "Verkleinere Excel-Dateien durch Komprimieren eingebetteter JPEG- und PNG-Bilder. Vergleiche die Größen und lade eine kleinere XLSX-Datei mit unveränderten Formeln, Formatierungen und Diagrammen herunter.",
+      },
+      en: {
+        name: "Compress Excel (XLSX)",
+        description:
+          "Reduce Excel file size by compressing embedded JPEG and PNG images. Compare sizes and download a smaller XLSX with formulas, formatting and charts intact.",
+      },
+      es: {
+        name: "Comprimir Excel (XLSX)",
+        description:
+          "Reduce el tamaño de archivos Excel comprimiendo imágenes JPEG y PNG insertadas. Compara tamaños y descarga un XLSX más pequeño con las fórmulas, el formato y los gráficos intactos.",
+      },
+      fr: {
+        name: "Compresser Excel (XLSX)",
+        description:
+          "Réduisez la taille d’un fichier Excel en compressant les images JPEG et PNG intégrées. Comparez les tailles et téléchargez un XLSX plus léger en conservant formules, mises en forme et graphiques.",
+      },
+      he: {
+        name: "דחיסת Excel ‏(XLSX)",
+        description:
+          "הקטינו קובץ Excel באמצעות דחיסת תמונות JPEG ו־PNG מוטמעות. השוו גדלים והורידו XLSX קטן יותר תוך שמירה על נוסחאות, עיצוב ותרשימים.",
+      },
+      hi: {
+        name: "Excel (XLSX) कंप्रेस करें",
+        description:
+          "एम्बेड की गई JPEG और PNG तस्वीरें कंप्रेस करके Excel फ़ाइल छोटी करें। आकार की तुलना करें और फ़ॉर्मूले, फ़ॉर्मैटिंग व चार्ट सुरक्षित रखते हुए छोटा XLSX डाउनलोड करें।",
+      },
+      id: {
+        name: "Kompres Excel (XLSX)",
+        description:
+          "Perkecil file Excel dengan mengompresi gambar JPEG dan PNG yang disematkan. Bandingkan ukuran dan unduh XLSX yang lebih kecil dengan rumus, format, dan bagan tetap utuh.",
+      },
+      it: {
+        name: "Comprimi Excel (XLSX)",
+        description:
+          "Riduci le dimensioni dei file Excel comprimendo immagini JPEG e PNG incorporate. Confronta le dimensioni e scarica un XLSX più piccolo con formule, formattazione e grafici intatti.",
+      },
+      ja: {
+        name: "Excel（XLSX）を圧縮",
+        description:
+          "埋め込まれたJPEG・PNG画像を圧縮してExcelファイルを軽くします。サイズを比較して小さくなったXLSXをダウンロード。数式、書式、グラフはそのままです。",
+      },
+      ko: {
+        name: "Excel(XLSX) 압축",
+        description:
+          "포함된 JPEG와 PNG 이미지를 압축해 Excel 파일 크기를 줄이세요. 크기를 비교하고 더 작은 XLSX를 다운로드할 수 있으며 수식, 서식, 차트는 그대로 유지됩니다.",
+      },
+      ms: {
+        name: "Mampatkan Excel (XLSX)",
+        description:
+          "Kecilkan fail Excel dengan memampatkan imej JPEG dan PNG yang dibenamkan. Bandingkan saiz dan muat turun XLSX yang lebih kecil dengan formula, pemformatan dan carta dikekalkan.",
+      },
+      nl: {
+        name: "Excel (XLSX) comprimeren",
+        description:
+          "Verklein Excel-bestanden door ingesloten JPEG- en PNG-afbeeldingen te comprimeren. Vergelijk de groottes en download een kleinere XLSX met behoud van formules, opmaak en grafieken.",
+      },
+      no: {
+        name: "Komprimer Excel (XLSX)",
+        description:
+          "Reduser størrelsen på Excel-filer ved å komprimere innebygde JPEG- og PNG-bilder. Sammenlign størrelser og last ned en mindre XLSX med formler, formatering og diagrammer intakt.",
+      },
+      pl: {
+        name: "Kompresuj Excel (XLSX)",
+        description:
+          "Zmniejsz plik Excel przez kompresję osadzonych obrazów JPEG i PNG. Porównaj rozmiary i pobierz mniejszy XLSX z zachowanymi formułami, formatowaniem i wykresami.",
+      },
+      pt: {
+        name: "Comprimir Excel (XLSX)",
+        description:
+          "Reduza o tamanho de arquivos Excel comprimindo imagens JPEG e PNG incorporadas. Compare os tamanhos e baixe um XLSX menor com fórmulas, formatação e gráficos intactos.",
+      },
+      ru: {
+        name: "Сжать Excel (XLSX)",
+        description:
+          "Уменьшите размер файла Excel, сжав встроенные изображения JPEG и PNG. Сравните размеры и скачайте меньший XLSX с сохранением формул, форматирования и диаграмм.",
+      },
+      sv: {
+        name: "Komprimera Excel (XLSX)",
+        description:
+          "Minska Excel-filens storlek genom att komprimera inbäddade JPEG- och PNG-bilder. Jämför storlekar och ladda ner en mindre XLSX med formler, formatering och diagram intakta.",
+      },
+      th: {
+        name: "บีบอัด Excel (XLSX)",
+        description:
+          "ลดขนาดไฟล์ Excel ด้วยการบีบอัดภาพ JPEG และ PNG ที่ฝังอยู่ เปรียบเทียบขนาดและดาวน์โหลด XLSX ที่เล็กลง โดยคงสูตร การจัดรูปแบบ และแผนภูมิไว้",
+      },
+      tr: {
+        name: "Excel (XLSX) Sıkıştırma",
+        description:
+          "Gömülü JPEG ve PNG resimlerini sıkıştırarak Excel dosyasının boyutunu azaltın. Boyutları karşılaştırın ve formülleri, biçimlendirmeyi ve grafikleri korunmuş daha küçük bir XLSX indirin.",
+      },
+      vi: {
+        name: "Nén Excel (XLSX)",
+        description:
+          "Giảm dung lượng tệp Excel bằng cách nén ảnh JPEG và PNG được nhúng. So sánh kích thước và tải XLSX nhỏ hơn, giữ nguyên công thức, định dạng và biểu đồ.",
+      },
+      "zh-CN": {
+        name: "压缩 Excel（XLSX）",
+        description:
+          "压缩嵌入的 JPEG 和 PNG 图片以减小 Excel 文件大小。比较文件大小并下载更小的 XLSX，公式、格式和图表保持不变。",
+      },
+      "zh-TW": {
+        name: "壓縮 Excel（XLSX）",
+        description:
+          "壓縮內嵌的 JPEG 和 PNG 圖片，縮小 Excel 檔案。比較檔案大小並下載較小的 XLSX，公式、格式和圖表保持不變。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "xlsx-viewer",
+      "office-media-extractor",
+      "excel-workbook-splitter",
+      "image-size-compressor",
+    ],
   },
   "xlsx-to-ods-converter": {
     slug: "xlsx-to-ods-converter",

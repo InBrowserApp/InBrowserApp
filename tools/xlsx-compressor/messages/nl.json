@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Kies een Excel-bestand",
+  "changeFile": "Ander bestand",
+  "dropHint": "Of sleep het hierheen",
+  "imageQuality": "Afbeeldingskwaliteit",
+  "high": "Hoge kwaliteit",
+  "balanced": "Evenwichtig",
+  "small": "Kleiner bestand",
+  "compress": "XLSX comprimeren",
+  "working": "Afbeeldingen comprimeren…",
+  "progress": "Afbeelding {done} van {total} controleren",
+  "download": "Gecomprimeerde XLSX downloaden",
+  "originalSize": "Oorspronkelijke grootte",
+  "compressedSize": "Gecomprimeerde grootte",
+  "sizeSaved": "Bespaarde grootte",
+  "noPictures": "Deze werkmap bevat geen JPEG- of PNG-afbeeldingen.",
+  "noSavings": "Deze instelling heeft het bestand niet kleiner gemaakt.",
+  "invalid": "Kies een onversleutelde Excel-werkmap in .xlsx-formaat.",
+  "signed": "Deze werkmap heeft een digitale handtekening. Sla vóór compressie een niet-ondertekende kopie op.",
+  "failed": "De werkmap kon niet worden gecomprimeerd. Sla een nieuwe kopie op in Excel of splits een grote werkmap op in kleinere bestanden."
+}

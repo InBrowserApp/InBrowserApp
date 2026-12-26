@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choose an Excel file",
+  "changeFile": "Change file",
+  "dropHint": "Or drop it here",
+  "imageQuality": "Image quality",
+  "high": "High quality",
+  "balanced": "Balanced",
+  "small": "Smaller file",
+  "compress": "Compress XLSX",
+  "working": "Compressing pictures…",
+  "progress": "Checking picture {done} of {total}",
+  "download": "Download compressed XLSX",
+  "originalSize": "Original size",
+  "compressedSize": "Compressed size",
+  "sizeSaved": "Size saved",
+  "noPictures": "No JPEG or PNG images were found in this workbook.",
+  "noSavings": "This setting did not reduce the file size.",
+  "invalid": "Choose an unencrypted Excel workbook in .xlsx format.",
+  "signed": "This workbook has a digital signature. Save an unsigned copy before compressing.",
+  "failed": "Could not compress this workbook. Try saving a new copy in Excel or splitting a large workbook into smaller files."
+}

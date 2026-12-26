@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Chọn tệp Excel",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Hoặc thả vào đây",
+  "imageQuality": "Chất lượng ảnh",
+  "high": "Chất lượng cao",
+  "balanced": "Cân bằng",
+  "small": "Tệp nhỏ hơn",
+  "compress": "Nén XLSX",
+  "working": "Đang nén ảnh…",
+  "progress": "Đang kiểm tra ảnh {done} trên {total}",
+  "download": "Tải XLSX đã nén",
+  "originalSize": "Kích thước gốc",
+  "compressedSize": "Kích thước sau nén",
+  "sizeSaved": "Dung lượng tiết kiệm",
+  "noPictures": "Không tìm thấy ảnh JPEG hoặc PNG trong sổ làm việc này.",
+  "noSavings": "Thiết lập này không làm giảm kích thước tệp.",
+  "invalid": "Chọn sổ làm việc Excel định dạng .xlsx không mã hóa.",
+  "signed": "Sổ làm việc có chữ ký số. Hãy lưu bản không ký trước khi nén.",
+  "failed": "Không thể nén sổ làm việc này. Hãy thử lưu bản sao mới trong Excel hoặc chia sổ làm việc lớn thành các tệp nhỏ hơn."
+}
