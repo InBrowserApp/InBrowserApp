@@ -21,21 +21,22 @@ function ranks(values: number[]) {
 
 // Shift before averaging to preserve small changes around a large offset.
 // Scaling each vector keeps squares away from overflow and underflow.
-function center(values: number[]) {
+function prepare(input: number[], method: Method) {
+  const values = method === "spearman" ? ranks(input) : input
   const origin = values[0]!
   const scale = Math.max(...values.map((x) => Math.abs(x - origin)))
   if (!scale) return null
   // Decimal subtraction avoids cancellation when measurements vary by
   // less than 0.1% of their baseline. The scale cancels from the ratio.
   const scaled =
-    Math.abs(origin) > scale * 1000
+    Math.abs(origin) > scale * 1000 && !values.every(Number.isSafeInteger)
       ? values.map((x) => new Decimal(x).minus(origin).toNumber() / scale)
       : values.map((x) => (x - origin) / scale)
   const mean = scaled.reduce((a, b) => a + b) / scaled.length
   return scaled.map((x) => x - mean)
 }
 
-function correlation(a: Column, b: Column, method: Method): Cell {
+function paired(a: Column, b: Column, method: Method): Cell {
   const x: number[] = [],
     y: number[] = []
   for (let i = 0; i < a.length; i++) {
@@ -46,8 +47,10 @@ function correlation(a: Column, b: Column, method: Method): Cell {
   }
   const n = x.length
   if (n < 2) return { n, r: null }
-  const u = center(method === "spearman" ? ranks(x) : x)
-  const v = center(method === "spearman" ? ranks(y) : y)
+  return correlation(prepare(x, method), prepare(y, method), n)
+}
+
+function correlation(u: number[] | null, v: number[] | null, n: number): Cell {
   if (!u || !v) return { n, r: null }
   let xx = 0,
     yy = 0,
@@ -61,6 +64,7 @@ function correlation(a: Column, b: Column, method: Method): Cell {
 }
 
 function numeric(text: string, lang: string) {
+  if (/^[+-]?\d{1,15}$/.test(text)) return Number(text)
   if (text.length > 512) return
   const parsed = parseDecimalText(text.replaceAll("−", "-"), lang, {
     allowGrouping: false,
@@ -88,24 +92,25 @@ export function analyze(
 ) {
   if (text.length > 200000) return { error: "limit" } as const
   if (!text.trim()) return { error: "empty" } as const
-  let rows: string[][]
+  let doc: ReturnType<typeof parseCsv>
   try {
     // Decimal commas can outnumber real delimiters in headerless spreadsheets.
     const separator = header ? undefined : text.match(/[\t;]/)?.[0]
-    rows = parseCsv(text, "", "utf-8", separator).rows.filter((row) =>
-      row.some((cell) => cell.trim())
-    )
+    doc = parseCsv(text, "", "utf-8", separator)
   } catch {
     return { error: "shape" } as const
   }
-  const first = rows[0] ?? []
+  const rows = Array.from(doc.rows.entries()).filter(([, row]) =>
+    row.some((cell) => cell.trim())
+  )
+  const first = rows[0]?.[1] ?? []
   const count = rows.length - Number(header)
   if (count > 2000) return { error: "limit" } as const
   if (
     count < 2 ||
     first.length < 2 ||
     first.length > 16 ||
-    rows.some((row) => row.length !== first.length)
+    rows.some(([, row]) => row.length !== first.length)
   )
     return { error: "shape" } as const
   const names = first.map((s, i) =>
@@ -123,19 +128,33 @@ export function analyze(
     return { error: "names" } as const
   const columns: Column[] = names.map(() => [])
   for (let i = Number(header); i < rows.length; i++) {
-    for (const [j, cell] of rows[i]!.entries()) {
+    const [index, cells] = rows[i]!
+    for (const [j, cell] of cells.entries()) {
       const value = cell.trim() ? numeric(cell, lang) : null
       if (value === undefined)
-        return { error: "invalid", row: i + 1, column: j + 1 } as const
+        return {
+          error: "invalid",
+          row: index + 1 + Number(!!doc.format.directive),
+          column: j + 1,
+        } as const
       columns[j]!.push(value)
     }
   }
+  // Complete columns share the same observations. Otherwise filter before ranking.
+  const ready = columns.map((column) =>
+    column.every((x) => x !== null) ? prepare(column, method) : undefined
+  )
   const matrix: Cell[][] = []
   for (const [i, a] of columns.entries()) {
     matrix.push(
-      columns.map((b, j) =>
-        j < i ? matrix[j]![i]! : correlation(a, b, method)
-      )
+      columns.map((b, j) => {
+        if (j < i) return matrix[j]![i]!
+        const u = ready[i],
+          v = ready[j]
+        return u === undefined || v === undefined
+          ? paired(a, b, method)
+          : correlation(u, v, count)
+      })
     )
   }
   return { names, matrix }
@@ -144,7 +163,10 @@ export function analyze(
 export function exportMatrix(names: string[], matrix: Cell[][], lang: string) {
   // Never interpret pasted column labels as spreadsheet formulas.
   const labels = names.map((name) =>
-    name.replace(/^(?=[\p{Z}\p{Cf}]*[=+@\-＝＋＠－'])/u, "'")
+    name.replace(
+      /(^|[;,|])(?=[\p{Default_Ignorable_Code_Point}\p{Zs}]*[=+@\-＝＋＠－'])/gu,
+      "$1'"
+    )
   )
   const format = new Intl.NumberFormat(lang, { maximumFractionDigits: 8 })
   function table(delimiter: string) {

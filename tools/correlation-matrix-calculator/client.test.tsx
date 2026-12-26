@@ -120,3 +120,20 @@ test("updates the matrix, clears stale actions and restores the example", async 
   click(m.example)
   expect(screen.getByRole("table")).toBeTruthy()
 })
+
+test("reports original row numbers and guards formulas after alternate delimiters", () => {
+  expect(parse("X,Y\n1,2\n\n3,error")).toEqual({
+    error: "invalid",
+    row: 4,
+    column: 2,
+  })
+  expect(parse("sep=;\nX;Y\n1;2\n3;bad")).toEqual({
+    error: "invalid",
+    row: 4,
+    column: 2,
+  })
+  const data = parse('X,"Y;=1+1;Z"\n1,2\n2,1')
+  const files = exportMatrix(data.names!, data.matrix!, "en")
+  expect(files.csv).toContain("Y;'=1+1;Z")
+  expect(files.copy).toContain("Y;'=1+1;Z")
+})
