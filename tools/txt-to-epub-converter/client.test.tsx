@@ -70,15 +70,33 @@ it("imports UTF-8 and protects an existing draft from invalid or oversized files
   }
   open(new File(["Hello 🌊"], "Journal.TXT"))
   await screen.findByDisplayValue("Journal")
-  for (const data of [
-    new Uint8Array([255]),
-    new Uint8Array([1]),
-    new Uint8Array(maxBytes + 1),
-  ]) {
+  fill(m.author, "Ada")
+  for (const [data, message] of [
+    [new Uint8Array([255]), m.readError],
+    [new Uint8Array([1]), m.readError],
+    ["   ", m.readError],
+    ["line\n".repeat(50001), m.limit],
+    [new Uint8Array(maxBytes + 1), m.limit],
+  ] as const) {
     open(new File([data], "input.txt"))
-    await screen.findByText(data.length > maxBytes ? m.limit : m.readError)
+    await screen.findByText(message)
+    expect(screen.getByDisplayValue("Ada")).toBeTruthy()
+    expect(screen.getByDisplayValue("Journal")).toBeTruthy()
     expect(screen.getByDisplayValue("Hello 🌊")).toBeTruthy()
     fill(m.source, "edited")
     fill(m.source, "Hello 🌊")
   }
+})
+
+it("keeps very long lines editable and can recover from excess chapter matches", () => {
+  render(<Client messages={m} lang="en" />)
+  const editor = screen.getByLabelText<HTMLTextAreaElement>(m.source)
+  fill(m.source, "a".repeat(70000))
+  expect(editor.getAttribute("wrap")).toBe("off")
+  fill(m.source, "Chapter 1\n".repeat(501))
+  expect(editor.getAttribute("wrap")).toBe("soft")
+  expect(screen.getByRole("alert").textContent).toBe(m.limit)
+  click(m.detect)
+  expect(screen.queryByRole("alert")).toBeNull()
+  expect(screen.getAllByRole("listitem")).toHaveLength(1)
 })

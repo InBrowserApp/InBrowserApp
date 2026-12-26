@@ -1,9 +1,10 @@
 export const maxBytes = 5 * 1024 * 1024
-export type Section = { heading: string; lines: string[] }
-export type Details = { title: string; author: string; language: string }
+const maxLines = 50000
+type Section = { heading: string; lines: string[] }
+type Details = { title: string; author: string; language: string }
 
 const numbered =
-  /^(?:chapter|chapitre|kapitel|capítulo|capitolo|hoofdstuk|kapittel|rozdział|глава|bölüm|chương|bab|บทที่|פרק|الفصل|अध्याय)\s+(?:\p{Nd}+|[ivxlcdm]+)(?=$|[\s.:–—-])/iu
+  /^(?:chapter|chapitre|kapitel|capítulo|capitolo|hoofdstuk|kapittel|rozdział|глава|bölüm|chương|bab|פרק|الفصل|अध्याय)\s+(?:\p{Nd}+|[ivxlcdm]+)(?=$|[\s.:–—-])/iu
 const eastAsian =
   /^(?:第\s*[\p{Nd}〇零一二三四五六七八九十百千万两兩廿]+\s*[章回節节]|제\s*\p{Nd}+\s*장|บทที่\s*\p{Nd}+)/u
 
@@ -15,15 +16,16 @@ export const invalidText =
 export function inspect(text: string, detect: boolean) {
   if (
     text.length > maxBytes ||
-    new TextEncoder().encode(text).length > maxBytes
+    (text.length > maxBytes / 3 &&
+      new TextEncoder().encode(text).length > maxBytes)
   )
     return "limit"
   if (invalidText.test(text)) return "readError"
+  const parts = text.split(/\r\n?|\n|\f/, maxLines + 1)
+  if (parts.length > maxLines) return "limit"
   const sections: Section[] = []
   let current: Section | undefined
-  let count = 0
-  for (const part of text.split(/\r\n?|\n|\f/, 50001)) {
-    if (++count > 50000) return "limit"
+  for (const part of parts) {
     const line = part.trim()
     const heading =
       detect &&

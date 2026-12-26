@@ -45,7 +45,7 @@ export default function Client({
   const title = details.title.trim() || m.untitled
   const preview = useMemo(() => inspect(text, detect), [text, detect])
   const sections = typeof preview === "string" ? [] : preview
-  const problem = typeof preview === "string" ? m[preview] : error
+  const problem = error || (typeof preview === "string" && m[preview])
   const languageOk = validLanguage(details.language)
   const importer = useTextFileImport(async (file) =>
     new TextDecoder("utf-8", { fatal: true }).decode(await file.arrayBuffer())
@@ -67,7 +67,10 @@ export default function Client({
     void importer.read(
       file,
       (source) => {
-        if (!source.trim() || invalidText.test(source)) setError(m.readError)
+        // An excessive chapter count can still be fixed by switching detection off.
+        const result = inspect(source, false)
+        if (typeof result === "string") setError(m[result])
+        else if (!result.length) setError(m.readError)
         else replace(source, file.name.replace(/\.txt$/i, ""))
         setBusy(null)
       },
@@ -125,11 +128,18 @@ export default function Client({
           />
         </div>
         <Textarea
-          dir="auto"
+          spellCheck={false}
+          wrap={
+            sections.some((section) =>
+              section.lines.some((line) => line.length > 65536)
+            )
+              ? "off"
+              : "soft"
+          }
           id={id}
           value={text}
           placeholder={m.paste}
-          className="field-sizing-fixed h-52 resize-y text-base lg:h-96"
+          className="field-sizing-fixed h-52 resize-y text-base [unicode-bidi:plaintext] lg:h-96"
           onChange={(e) => {
             setText(e.target.value)
             setError("")
@@ -171,7 +181,7 @@ export default function Client({
                   key === "title"
                     ? m.untitled
                     : key === "language"
-                      ? lang
+                      ? "und"
                       : undefined
                 }
                 aria-invalid={key === "language" && !languageOk}
