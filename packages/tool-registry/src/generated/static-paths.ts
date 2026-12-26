@@ -55938,6 +55938,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-to-rust",
+    language: "ar",
+  },
+  {
+    slug: "json-to-rust",
+    language: "de",
+  },
+  {
+    slug: "json-to-rust",
+    language: "en",
+  },
+  {
+    slug: "json-to-rust",
+    language: "es",
+  },
+  {
+    slug: "json-to-rust",
+    language: "fr",
+  },
+  {
+    slug: "json-to-rust",
+    language: "he",
+  },
+  {
+    slug: "json-to-rust",
+    language: "hi",
+  },
+  {
+    slug: "json-to-rust",
+    language: "id",
+  },
+  {
+    slug: "json-to-rust",
+    language: "it",
+  },
+  {
+    slug: "json-to-rust",
+    language: "ja",
+  },
+  {
+    slug: "json-to-rust",
+    language: "ko",
+  },
+  {
+    slug: "json-to-rust",
+    language: "ms",
+  },
+  {
+    slug: "json-to-rust",
+    language: "nl",
+  },
+  {
+    slug: "json-to-rust",
+    language: "no",
+  },
+  {
+    slug: "json-to-rust",
+    language: "pl",
+  },
+  {
+    slug: "json-to-rust",
+    language: "pt",
+  },
+  {
+    slug: "json-to-rust",
+    language: "ru",
+  },
+  {
+    slug: "json-to-rust",
+    language: "sv",
+  },
+  {
+    slug: "json-to-rust",
+    language: "th",
+  },
+  {
+    slug: "json-to-rust",
+    language: "tr",
+  },
+  {
+    slug: "json-to-rust",
+    language: "vi",
+  },
+  {
+    slug: "json-to-rust",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-to-rust",
+    language: "zh-TW",
+  },
+  {
     slug: "json-to-sql-insert-converter",
     language: "ar",
   },

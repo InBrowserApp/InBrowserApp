@@ -1,0 +1,4 @@
+{
+  "name": "Konverter JSON ke Rust Struct",
+  "description": "Buat struct Rust dengan Serde dari objek atau array JSON. Simpulkan bidang opsional dan tipe bertingkat serta pertahankan kunci."
+}

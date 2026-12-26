@@ -3044,6 +3044,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON na struktury Rust",
+    slug: "json-to-rust",
+  },
+  {
+    category: "json",
     name: "JSON na SQL INSERT",
     slug: "json-to-sql-insert-converter",
   },

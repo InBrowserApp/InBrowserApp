@@ -1,0 +1,4 @@
+{
+  "name": "JSON na struktury Rust",
+  "description": "Generuj struktury Rust z Serde z obiektu lub tablicy JSON. Wnioskuj pola opcjonalne i zagnieżdżone typy, zachowaj klucze JSON i pobierz plik .rs."
+}

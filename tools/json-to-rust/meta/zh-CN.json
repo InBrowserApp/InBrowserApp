@@ -1,0 +1,4 @@
+{
+  "name": "JSON 转 Rust 结构体",
+  "description": "从 JSON 对象或数组生成使用 Serde 的 Rust 结构体，推断可选字段和嵌套类型，保留 JSON 键并下载 .rs 文件。"
+}

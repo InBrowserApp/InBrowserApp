@@ -615,6 +615,7 @@
     "@tool/json-to-kotlin": "workspace:*",
     "@tool/json-to-markdown-table-converter": "workspace:*",
     "@tool/json-to-pydantic": "workspace:*",
+    "@tool/json-to-rust": "workspace:*",
     "@tool/json-to-sql-insert-converter": "workspace:*",
     "@tool/json-to-toml-converter": "workspace:*",
     "@tool/json-to-typescript-zod": "workspace:*",
