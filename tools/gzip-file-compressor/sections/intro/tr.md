@@ -1,6 +1,6 @@
 ## Bir dosya .gz olarak nasıl sıkıştırılır?
 
-Bir dosya seçin veya sayfaya bırakın. Sıkıştırma otomatik olarak başlar. Boyutları karşılaştırın ve sonucu indirin. Örneğin `access.log`, `access.log.gz` olur. Orijinal dosya değişmeden kalır.
+Bir dosya seçin veya kesik çizgili kutuya bırakın. Sıkıştırma otomatik olarak başlar. Boyutları karşılaştırın ve sonucu indirin. Örneğin `access.log`, `access.log.gz` olur. Orijinal dosya değişmeden kalır.
 
 Gzip kayıpsız sıkıştırma yapar. Dosya açıldığında satır sonları ve orijinal metin kodlaması da dahil olmak üzere her bayt geri yüklenir. İndirilen dosyanın adı orijinal uzantıyı korur, ancak bu araç kaynak dosya adını gzip başlığına yazmaz. Bir `.gz` dosyasını açmak için [Arşiv Görüntüleyici](/tr/tools/archive-viewer/) aracını kullanın veya terminalde `gunzip access.log.gz` komutunu çalıştırın.
 

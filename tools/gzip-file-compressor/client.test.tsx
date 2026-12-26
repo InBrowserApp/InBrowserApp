@@ -52,7 +52,7 @@ test.each([
   }
 )
 
-test("rejects multiple files, handles a read error and can cancel or replace work", async () => {
+test("recovers from a read error and preserves a valid result on multi-select", async () => {
   render(<GzipFileCompressor lang="en" messages={m} />)
   const file = new NativeFile(["ok"], "valid.txt")
   pick(file, file)
@@ -63,14 +63,13 @@ test("rejects multiple files, handles a read error and can cancel or replace wor
   })
   pick(bad)
   expect(screen.getByText(m.failed)).toBeTruthy()
-  pick(bad, file)
-  pick(file)
-  fireEvent.click(screen.getByText(m.cancel))
-  expect(screen.queryByText(m.compressing)).toBeNull()
   pick(new NativeFile([], "old"))
   pick(file)
   await screen.findByText("valid.txt.gz")
   expect(screen.queryByRole("alert")).toBeNull()
+  pick(bad, file)
+  expect(screen.getByRole("alert").textContent).toBe(m.multiple)
+  expect(screen.getByText("valid.txt.gz")).toBeTruthy()
 })
 
 test("explains when native gzip is unavailable", () => {
@@ -88,6 +87,7 @@ test("a late blob cannot restore a cleared download", async () => {
   render(<GzipFileCompressor lang="en" messages={m} />)
   pick(new NativeFile(["test"], "old.txt"))
   fireEvent.click(screen.getByText(m.cancel))
+  expect(screen.queryByText(m.compressing)).toBeNull()
   await act(async () => {
     finish(new Blob())
   })

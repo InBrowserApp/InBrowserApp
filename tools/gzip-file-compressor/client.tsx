@@ -60,14 +60,8 @@ export default function GzipFileCompressor({
   }
 
   if (supported === false) return <p role="alert">{m.unsupported}</p>
-  const bytes = new Intl.NumberFormat(lang, {
-    style: "unit",
-    unit: "byte",
-    unitDisplay: "long",
-  })
   const result = job?.result
-  const size = job?.file.size ?? 0
-  const diff = result ? result.size - size : 0
+  const filename = job ? job.file.name + ".gz" : ""
   const busy = job && !result && !job.failed
 
   return (
@@ -94,39 +88,18 @@ export default function GzipFileCompressor({
               {job.failed && <p className="text-destructive">{m.failed}</p>}
               {result && (
                 <>
-                  <bdi className="font-medium wrap-anywhere">
-                    {job.file.name}.gz
-                  </bdi>
+                  <bdi className="font-medium wrap-anywhere">{filename}</bdi>
                   <dl className="grid gap-3 sm:grid-cols-3">
-                    <div>
-                      <dt className="text-sm text-muted-foreground">
-                        {m.original}
-                      </dt>
-                      <dd className="font-medium tabular-nums">
-                        {bytes.format(size)}
-                      </dd>
-                    </div>
-                    <div>
-                      <dt className="text-sm text-muted-foreground">
-                        {m.compressed}
-                      </dt>
-                      <dd className="font-medium tabular-nums">
-                        {bytes.format(result.size)}
-                      </dd>
-                    </div>
-                    <div>
-                      <dt className="text-sm text-muted-foreground">
-                        {diff === 0 ? m.same : diff < 0 ? m.smaller : m.larger}
-                      </dt>
-                      <dd className="font-medium tabular-nums">
-                        {size
-                          ? (Math.abs(diff) / size).toLocaleString(lang, {
-                              style: "percent",
-                              maximumSignificantDigits: 3,
-                            })
-                          : bytes.format(diff)}
-                      </dd>
-                    </div>
+                    {sizeRows(job.file.size, result.size, lang, m).map(
+                      ([label, value]) => (
+                        <div key={label}>
+                          <dt className="text-sm text-muted-foreground">
+                            {label}
+                          </dt>
+                          <dd className="font-medium tabular-nums">{value}</dd>
+                        </div>
+                      )
+                    )}
                   </dl>
                 </>
               )}
@@ -135,7 +108,7 @@ export default function GzipFileCompressor({
               {result && (
                 <Button
                   className="min-h-11 sm:min-h-0"
-                  onClick={() => downloadBlob(result, job.file.name + ".gz")}
+                  onClick={() => downloadBlob(result, filename)}
                 >
                   <Download aria-hidden="true" />
                   {m.download}
@@ -154,4 +127,29 @@ export default function GzipFileCompressor({
       )}
     </div>
   )
+}
+
+function sizeRows(
+  original: number,
+  compressed: number,
+  lang: string,
+  m: Messages
+) {
+  const bytes = new Intl.NumberFormat(lang, {
+    style: "unit",
+    unit: "byte",
+    unitDisplay: "long",
+  })
+  const diff = compressed - original
+  const change = original
+    ? (Math.abs(diff) / original).toLocaleString(lang, {
+        style: "percent",
+        maximumSignificantDigits: 3,
+      })
+    : bytes.format(diff)
+  return [
+    [m.original, bytes.format(original)],
+    [m.compressed, bytes.format(compressed)],
+    [diff === 0 ? m.same : diff < 0 ? m.smaller : m.larger, change],
+  ] as const
 }

@@ -1,6 +1,6 @@
 ## Cách nén tệp thành .gz
 
-Chọn tệp hoặc thả tệp vào trang. Quá trình nén sẽ tự động bắt đầu. So sánh kích thước và tải kết quả xuống. Ví dụ, `access.log` trở thành `access.log.gz`. Tệp gốc không bị thay đổi.
+Chọn tệp hoặc thả tệp vào khung nét đứt. Quá trình nén sẽ tự động bắt đầu. So sánh kích thước và tải kết quả xuống. Ví dụ, `access.log` trở thành `access.log.gz`. Tệp gốc không bị thay đổi.
 
 Gzip là cách nén không mất dữ liệu. Khi giải nén, mọi byte đều được khôi phục, bao gồm ký tự kết thúc dòng và bảng mã văn bản gốc. Tên tệp tải xuống giữ nguyên phần mở rộng ban đầu, nhưng công cụ này không nhúng tên tệp nguồn vào phần đầu gzip. Để mở tệp `.gz`, hãy dùng [Trình xem tệp nén](/vi/tools/archive-viewer/) hoặc chạy `gunzip access.log.gz` trong terminal.
 

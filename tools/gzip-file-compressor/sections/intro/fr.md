@@ -1,6 +1,6 @@
 ## Comment compresser un fichier en .gz
 
-Choisissez un fichier ou déposez-le sur la page. La compression démarre automatiquement. Comparez les tailles et téléchargez le résultat. Par exemple, `access.log` devient `access.log.gz`. Le fichier d’origine reste intact.
+Choisissez un fichier ou déposez-le dans le cadre en pointillés. La compression démarre automatiquement. Comparez les tailles et téléchargez le résultat. Par exemple, `access.log` devient `access.log.gz`. Le fichier d’origine reste intact.
 
 Gzip est sans perte. La décompression restaure chaque octet, y compris les fins de ligne et l’encodage d’origine du texte. Le nom du téléchargement conserve l’extension d’origine, mais cet outil n’enregistre pas le nom du fichier source dans l’en-tête gzip. Pour ouvrir un fichier `.gz`, utilisez la [visionneuse d’archives](/fr/tools/archive-viewer/) ou exécutez `gunzip access.log.gz` dans un terminal.
 

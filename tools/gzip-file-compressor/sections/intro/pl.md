@@ -1,6 +1,6 @@
 ## Jak skompresować plik do .gz
 
-Wybierz plik lub upuść go na stronie. Kompresja rozpocznie się automatycznie. Porównaj rozmiary i pobierz wynik. Na przykład `access.log` zmieni się w `access.log.gz`. Oryginalny plik pozostanie bez zmian.
+Wybierz plik lub upuść go w polu z przerywaną ramką. Kompresja rozpocznie się automatycznie. Porównaj rozmiary i pobierz wynik. Na przykład `access.log` zmieni się w `access.log.gz`. Oryginalny plik pozostanie bez zmian.
 
 Gzip kompresuje bezstratnie. Dekompresja przywraca każdy bajt, w tym znaki końca wiersza i oryginalne kodowanie tekstu. Nazwa pobranego pliku zachowuje oryginalne rozszerzenie, ale to narzędzie nie zapisuje nazwy pliku źródłowego w nagłówku gzip. Aby otworzyć plik `.gz`, użyj [przeglądarki archiwów](/pl/tools/archive-viewer/) lub uruchom `gunzip access.log.gz` w terminalu.
 

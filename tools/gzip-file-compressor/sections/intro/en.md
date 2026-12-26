@@ -1,6 +1,6 @@
 ## How to compress a file to .gz
 
-Choose a file or drop it onto the page. Compression starts automatically. Compare the sizes and download the result. For example, `access.log` becomes `access.log.gz`. The original file stays untouched.
+Choose a file or drop it inside the dashed box. Compression starts automatically. Compare the sizes and download the result. For example, `access.log` becomes `access.log.gz`. The original file stays untouched.
 
 Gzip is lossless. Decompressing the file restores every byte, including line endings and the original text encoding. The download name keeps the original extension, but this tool does not embed the source filename in the gzip header. To open a `.gz` file, use [Archive Viewer](/tools/archive-viewer/) or run `gunzip access.log.gz` in a terminal.
 

@@ -1,6 +1,6 @@
 ## Slik komprimerer du en fil til .gz
 
-Velg en fil eller slipp den på siden. Komprimeringen starter automatisk. Sammenlign størrelsene og last ned resultatet. For eksempel blir `access.log` til `access.log.gz`. Originalfilen forblir uendret.
+Velg en fil eller slipp den i feltet med stiplet kant. Komprimeringen starter automatisk. Sammenlign størrelsene og last ned resultatet. For eksempel blir `access.log` til `access.log.gz`. Originalfilen forblir uendret.
 
 Gzip er tapsfri. Når filen pakkes ut, gjenopprettes hver byte, inkludert linjeslutt og den opprinnelige tekstkodingen. Navnet på den nedlastede filen beholder den opprinnelige filendelsen, men verktøyet lagrer ikke kildefilens navn i gzip-hodet. Åpne en `.gz`-fil med [arkivviseren](/no/tools/archive-viewer/) eller kjør `gunzip access.log.gz` i en terminal.
 

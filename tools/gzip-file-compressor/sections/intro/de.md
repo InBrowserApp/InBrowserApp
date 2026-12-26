@@ -1,6 +1,6 @@
 ## So komprimierst du eine Datei zu .gz
 
-Wähle eine Datei aus oder lege sie auf der Seite ab. Die Komprimierung beginnt automatisch. Vergleiche die Größen und lade das Ergebnis herunter. Aus `access.log` wird zum Beispiel `access.log.gz`. Die Originaldatei bleibt unverändert.
+Wähle eine Datei aus oder lege sie im gestrichelten Bereich ab. Die Komprimierung beginnt automatisch. Vergleiche die Größen und lade das Ergebnis herunter. Aus `access.log` wird zum Beispiel `access.log.gz`. Die Originaldatei bleibt unverändert.
 
 Gzip ist verlustfrei. Beim Dekomprimieren wird jedes Byte wiederhergestellt, einschließlich Zeilenenden und ursprünglicher Textkodierung. Der Downloadname behält die ursprüngliche Dateiendung, aber dieses Tool speichert den ursprünglichen Dateinamen nicht im Gzip-Header. Öffne eine `.gz`-Datei mit dem [Archivbetrachter](/de/tools/archive-viewer/) oder führe `gunzip access.log.gz` in einem Terminal aus.
 

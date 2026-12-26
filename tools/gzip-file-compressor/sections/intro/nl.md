@@ -1,6 +1,6 @@
 ## Een bestand comprimeren naar .gz
 
-Kies een bestand of zet het op de pagina neer. De compressie begint automatisch. Vergelijk de groottes en download het resultaat. Zo wordt `access.log` bijvoorbeeld `access.log.gz`. Het oorspronkelijke bestand blijft ongewijzigd.
+Kies een bestand of sleep het naar het vak met de stippellijn. De compressie begint automatisch. Vergelijk de groottes en download het resultaat. Zo wordt `access.log` bijvoorbeeld `access.log.gz`. Het oorspronkelijke bestand blijft ongewijzigd.
 
 Gzip is verliesvrij. Bij het decomprimeren wordt elke byte hersteld, inclusief regeleinden en de oorspronkelijke tekstcodering. De downloadnaam behoudt de oorspronkelijke extensie, maar deze tool slaat de naam van het bronbestand niet op in de gzip-header. Open een `.gz`-bestand met de [archiefviewer](/nl/tools/archive-viewer/) of voer `gunzip access.log.gz` uit in een terminal.
 

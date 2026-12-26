@@ -1,6 +1,6 @@
 ## Como compactar um arquivo em .gz
 
-Escolha um arquivo ou solte-o na página. A compactação começa automaticamente. Compare os tamanhos e baixe o resultado. Por exemplo, `access.log` torna-se `access.log.gz`. O arquivo original permanece intacto.
+Escolha um arquivo ou solte-o na área tracejada. A compactação começa automaticamente. Compare os tamanhos e baixe o resultado. Por exemplo, `access.log` torna-se `access.log.gz`. O arquivo original permanece intacto.
 
 Gzip não tem perda. Ao descompactar o arquivo, cada byte é restaurado, incluindo as terminações de linha e a codificação original do texto. O nome do download mantém a extensão original, mas esta ferramenta não inclui o nome do arquivo de origem no cabeçalho gzip. Para abrir um arquivo `.gz`, use o [visualizador de arquivos compactados](/pt/tools/archive-viewer/) ou execute `gunzip access.log.gz` em um terminal.
 

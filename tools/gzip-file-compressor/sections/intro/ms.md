@@ -1,6 +1,6 @@
 ## Cara memampatkan fail kepada .gz
 
-Pilih fail atau lepaskannya pada halaman ini. Pemampatan bermula secara automatik. Bandingkan saiz dan muat turun hasilnya. Contohnya, `access.log` menjadi `access.log.gz`. Fail asal tidak diubah.
+Pilih fail atau lepaskannya ke dalam kotak bergaris putus-putus. Pemampatan bermula secara automatik. Bandingkan saiz dan muat turun hasilnya. Contohnya, `access.log` menjadi `access.log.gz`. Fail asal tidak diubah.
 
 Gzip ialah pemampatan tanpa kehilangan data. Penyahmampatan memulihkan setiap bait, termasuk penamat baris dan pengekodan teks asal. Nama muat turun mengekalkan sambungan asal, tetapi alat ini tidak membenamkan nama fail sumber dalam pengepala gzip. Untuk membuka fail `.gz`, gunakan [Pemapar Arkib](/ms/tools/archive-viewer/) atau jalankan `gunzip access.log.gz` dalam terminal.
 
