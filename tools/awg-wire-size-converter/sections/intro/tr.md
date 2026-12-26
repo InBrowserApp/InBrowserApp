@@ -1,10 +1,10 @@
 ## 12 AWG kablo ne kadar kalındır?
 
-Tek telli **12 AWG** iletkenin çapı yaklaşık **2.053 mm** (0.08081 inç), kesit alanı ise **3.309 mm²** değerindedir. Her iki ölçüyü görmek için bir AWG ölçüsü seçin veya ölçüyü bulmak için çap ya da alan seçin. Tablo, nominal ölçüleri en kalından en inceye sıralar.
+Tek telli **12 AWG** iletkenin çapı yaklaşık **2,053 mm** (0,08081 inç), kesit alanı ise **3,309 mm²** değerindedir. Her iki ölçüyü görmek için bir AWG ölçüsü seçin veya ölçüyü bulmak için çap ya da alan seçin. Tablo, nominal ölçüleri en kalından en inceye sıralar.
 
-## 2.5 mm² kaç AWG eder?
+## 2,5 mm² kaç AWG eder?
 
-Alan olarak 2.5 girin. Alana göre en yakın ölçü, yaklaşık 2.624 mm² ile **13 AWG** değeridir. Buna karşılık 2.5 mm çapa en yakın ölçü **10 AWG** değeridir. Dönüştürücü, seçtiğiniz birimde mutlak farkı karşılaştırır. En yakın ölçü, girdiğiniz değerden küçük olabilir.
+Alan olarak 2,5 girin. Alana göre en yakın ölçü, yaklaşık 2,624 mm² ile **13 AWG** değeridir. Buna karşılık 2,5 mm çapa en yakın ölçü **10 AWG** değeridir. Dönüştürücü, seçtiğiniz birimde mutlak farkı karşılaştırır. En yakın ölçü, girdiğiniz değerden küçük olabilir.
 
 Amerikan kablo ölçüsü (AWG) numaraları, tel kalınlaştıkça azalır. n ölçü numarası için milimetre cinsinden çap `d = 0.127 × 92^((36 − n)/39)` olur. 1/0 ile 4/0 arasındaki ölçüler için sırasıyla 0, −1, −2 ve −3 kullanın. [Dairenin alanı](/tr/tools/circle-calculator/) `π × d² / 4` formülüyle bulunur.
 
