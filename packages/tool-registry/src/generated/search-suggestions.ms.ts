@@ -4858,6 +4858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "time",
+    name: "Kalkulator Pengumpulan Cuti Berbayar",
+    slug: "pto-accrual-calculator",
+  },
+  {
     category: "web",
     name: "Penukar px, rem dan em",
     slug: "px-rem-em-converter",

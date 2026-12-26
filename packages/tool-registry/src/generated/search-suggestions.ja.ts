@@ -4858,6 +4858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "time",
+    name: "有給休暇の累積計算機",
+    slug: "pto-accrual-calculator",
+  },
+  {
     category: "web",
     name: "px・rem・em 換算ツール",
     slug: "px-rem-em-converter",

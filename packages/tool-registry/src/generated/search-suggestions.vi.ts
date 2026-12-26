@@ -4858,6 +4858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "time",
+    name: "Công cụ tính tích lũy phép có lương",
+    slug: "pto-accrual-calculator",
+  },
+  {
     category: "web",
     name: "Công cụ chuyển đổi px, rem và em",
     slug: "px-rem-em-converter",

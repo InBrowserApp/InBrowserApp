@@ -4858,6 +4858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "time",
+    name: "Calcolatore maturazione ferie",
+    slug: "pto-accrual-calculator",
+  },
+  {
     category: "web",
     name: "Convertitore di PX, REM ed EM",
     slug: "px-rem-em-converter",

@@ -4858,6 +4858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "time",
+    name: "Kalkulator naliczania płatnego urlopu",
+    slug: "pto-accrual-calculator",
+  },
+  {
     category: "web",
     name: "Konwerter PX, REM i EM",
     slug: "px-rem-em-converter",

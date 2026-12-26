@@ -4858,6 +4858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "time",
+    name: "有薪休假餘額計算器",
+    slug: "pto-accrual-calculator",
+  },
+  {
     category: "web",
     name: "PX、REM 與 EM 單位換算器",
     slug: "px-rem-em-converter",

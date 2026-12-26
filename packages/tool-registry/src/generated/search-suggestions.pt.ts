@@ -4858,6 +4858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "time",
+    name: "Calculadora de acumulação de férias",
+    slug: "pto-accrual-calculator",
+  },
+  {
     category: "web",
     name: "Conversor de px, rem e em",
     slug: "px-rem-em-converter",

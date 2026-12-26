@@ -4858,6 +4858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "time",
+    name: "유급 휴가 적립 계산기",
+    slug: "pto-accrual-calculator",
+  },
+  {
     category: "web",
     name: "px, rem, em 단위 변환기",
     slug: "px-rem-em-converter",

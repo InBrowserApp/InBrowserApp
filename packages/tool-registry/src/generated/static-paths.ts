@@ -89334,6 +89334,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pto-accrual-calculator",
+    language: "ar",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "de",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "en",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "es",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "fr",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "he",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "hi",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "id",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "it",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "ja",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "ko",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "ms",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "nl",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "no",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "pl",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "pt",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "ru",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "sv",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "th",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "tr",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "vi",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "pto-accrual-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "px-rem-em-converter",
     language: "ar",
   },

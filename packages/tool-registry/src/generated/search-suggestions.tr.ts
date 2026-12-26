@@ -4858,6 +4858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pst-viewer",
   },
   {
+    category: "time",
+    name: "Ücretli İzin Birikim Hesaplayıcı",
+    slug: "pto-accrual-calculator",
+  },
+  {
     category: "web",
     name: "PX, REM ve EM Dönüştürücüsü",
     slug: "px-rem-em-converter",
