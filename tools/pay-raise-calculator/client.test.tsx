@@ -123,6 +123,10 @@ test("preserves each mode, hides stale reports and clears the comparison", async
     fireEvent.change(screen.getByRole("textbox", { name: label }), {
       target: { value },
     })
+  expect(screen.getByRole("textbox", { name: m.rate })).toHaveProperty(
+    "inputMode",
+    "text"
+  )
   click(m.example)
   click(m.copy)
   expect(writeText).toHaveBeenCalledWith(
@@ -133,6 +137,10 @@ test("preserves each mode, hides stale reports and clears the comparison", async
   await screen.findByText(m.copied)
   fireEvent.click(screen.getByRole("radio", { name: m.offer }))
   expect(screen.getByRole("status").textContent).toBe(m.empty)
+  expect(screen.getByRole("textbox", { name: m.offer })).toHaveProperty(
+    "inputMode",
+    "decimal"
+  )
   enter(m.offer, "54000")
   expect(screen.getByText("-10%")).toBeTruthy()
   fireEvent.click(screen.getByRole("radio", { name: m.rate }))
