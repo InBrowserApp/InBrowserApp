@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aspect-ratio-calculator",
   },
   {
+    category: "math",
+    name: "Asfaltkalkylator",
+    slug: "asphalt-calculator",
+  },
+  {
     category: "video",
     name: "Förhandsvisning av ASS- och SSA-undertexter",
     slug: "ass-subtitle-preview",

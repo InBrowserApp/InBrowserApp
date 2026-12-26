@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aspect-ratio-calculator",
   },
   {
+    category: "math",
+    name: "Calcolo quantità di asfalto",
+    slug: "asphalt-calculator",
+  },
+  {
     category: "video",
     name: "Anteprima sottotitoli ASS e SSA",
     slug: "ass-subtitle-preview",

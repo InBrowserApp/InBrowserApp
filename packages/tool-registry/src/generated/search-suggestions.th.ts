@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aspect-ratio-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณปริมาณแอสฟัลต์คอนกรีต",
+    slug: "asphalt-calculator",
+  },
+  {
     category: "video",
     name: "ดูตัวอย่างคำบรรยาย ASS และ SSA",
     slug: "ass-subtitle-preview",

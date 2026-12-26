@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aspect-ratio-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Keperluan Asfalt",
+    slug: "asphalt-calculator",
+  },
+  {
     category: "video",
     name: "Pratonton Sari Kata ASS & SSA",
     slug: "ass-subtitle-preview",
