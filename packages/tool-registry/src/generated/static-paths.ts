@@ -12054,6 +12054,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "body-surface-area-calculator",
+    language: "ar",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "de",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "en",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "es",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "fr",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "he",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "hi",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "id",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "it",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "ja",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "ko",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "ms",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "nl",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "no",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "pl",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "pt",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "ru",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "sv",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "th",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "tr",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "vi",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "body-surface-area-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bond-yield-calculator",
     language: "ar",
   },

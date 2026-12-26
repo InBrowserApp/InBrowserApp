@@ -1,0 +1,21 @@
+{
+  "input": "身高和体重",
+  "height": "身高",
+  "weight": "体重",
+  "heightUnit": "身高单位",
+  "weightUnit": "体重单位",
+  "feet": "英尺",
+  "inches": "英寸",
+  "result": "体表面积估算结果",
+  "note": "适用于成人。请勿根据估算值决定或调整用药剂量。",
+  "empty": "输入身高和体重以比较两个公式。",
+  "heightError": "请输入相当于 50–300 cm 的身高。",
+  "feetError": "请输入整数英尺和相当于 50–300 cm 的身高。",
+  "inchesError": "请输入大于等于 0 且小于 12 的英寸数。",
+  "weightError": "请输入相当于 10–700 kg 的体重。",
+  "clear": "清空",
+  "example": "加载示例",
+  "copy": "复制结果",
+  "copied": "已复制",
+  "failed": "无法复制"
+}

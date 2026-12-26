@@ -658,6 +658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор площади поверхности тела (ППТ)",
+    slug: "body-surface-area-calculator",
+  },
+  {
     category: "finance",
     name: "Калькулятор доходности облигаций",
     slug: "bond-yield-calculator",

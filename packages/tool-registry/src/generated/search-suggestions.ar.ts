@@ -658,6 +658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة مساحة سطح الجسم (BSA)",
+    slug: "body-surface-area-calculator",
+  },
+  {
     category: "finance",
     name: "حاسبة عائد السندات",
     slug: "bond-yield-calculator",

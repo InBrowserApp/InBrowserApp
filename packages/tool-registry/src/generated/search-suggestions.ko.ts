@@ -658,6 +658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "math",
+    name: "체표면적 계산기 (BSA)",
+    slug: "body-surface-area-calculator",
+  },
+  {
     category: "finance",
     name: "채권 수익률 계산기",
     slug: "bond-yield-calculator",

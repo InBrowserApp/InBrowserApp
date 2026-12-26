@@ -658,6 +658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Luas Permukaan Badan (BSA)",
+    slug: "body-surface-area-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator Hasil Bon",
     slug: "bond-yield-calculator",

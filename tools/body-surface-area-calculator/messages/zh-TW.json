@@ -1,0 +1,21 @@
+{
+  "input": "身高和體重",
+  "height": "身高",
+  "weight": "體重",
+  "heightUnit": "身高單位",
+  "weightUnit": "體重單位",
+  "feet": "英尺",
+  "inches": "英吋",
+  "result": "估計體表面積",
+  "note": "適用於成人。請勿使用這些估算值選擇或更改藥物劑量。",
+  "empty": "輸入身高和體重以比較兩個公式。",
+  "heightError": "請輸入相當於 50–300 cm 的身高。",
+  "feetError": "請輸入整數英尺和相當於 50–300 cm 的身高。",
+  "inchesError": "請輸入大於等於 0 且小於 12 的英吋數。",
+  "weightError": "請輸入相當於 10–700 kg 的體重。",
+  "clear": "清除",
+  "example": "載入範例",
+  "copy": "複製結果",
+  "copied": "已複製",
+  "failed": "無法複製"
+}

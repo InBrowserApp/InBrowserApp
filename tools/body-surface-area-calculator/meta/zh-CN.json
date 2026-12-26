@@ -1,0 +1,4 @@
+{
+  "name": "体表面积计算器（BSA）",
+  "description": "根据身高和体重估算成人体表面积（m²），支持公制、英制或混合单位，比较 Mosteller 和 Du Bois 结果。"
+}

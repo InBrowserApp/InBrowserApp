@@ -658,6 +658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de superfície corporal (SC)",
+    slug: "body-surface-area-calculator",
+  },
+  {
     category: "finance",
     name: "Calculadora de rendimento de títulos",
     slug: "bond-yield-calculator",

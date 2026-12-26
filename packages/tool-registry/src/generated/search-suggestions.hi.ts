@@ -658,6 +658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "body-fat-calculator",
   },
   {
+    category: "math",
+    name: "शरीर की सतह का क्षेत्रफल कैलकुलेटर (BSA)",
+    slug: "body-surface-area-calculator",
+  },
+  {
     category: "finance",
     name: "बॉन्ड यील्ड कैलकुलेटर",
     slug: "bond-yield-calculator",

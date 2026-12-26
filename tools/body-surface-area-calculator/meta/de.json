@@ -1,0 +1,4 @@
+{
+  "name": "Körperoberfläche berechnen (KOF)",
+  "description": "Schätze die Körperoberfläche von Erwachsenen in m² anhand von Größe und Gewicht. Vergleiche Mosteller und Du Bois mit metrischen, imperialen oder gemischten Einheiten."
+}
