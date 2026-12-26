@@ -16,7 +16,7 @@
   "below": "Sotto l’obiettivo",
   "none": "Con due decimali, nessuna rata mensile positiva consente di raggiungere l’obiettivo.",
   "note": "Il reddito necessario è arrotondato per eccesso e la rata massima per difetto a due decimali.",
-  "invalid": "Inserisci un importo con al massimo 12 cifre intere e 2 decimali, senza separatori delle migliaia.",
+  "invalid": "Inserisci un importo con al massimo 12 cifre intere e 2 decimali.",
   "positive": "Inserisci una rata maggiore di zero.",
   "targetError": "Inserisci un multiplo positivo con al massimo 3 cifre intere e 2 decimali.",
   "empty": "Inserisci NOI annuo, rata e obiettivo per vedere i risultati.",

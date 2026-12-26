@@ -16,7 +16,7 @@
   "below": "Dưới mục tiêu",
   "none": "Với hai chữ số thập phân, không có khoản trả hằng tháng nào lớn hơn 0 mà vẫn đạt mục tiêu.",
   "note": "Thu nhập cần có được làm tròn lên và mức trả tối đa được làm tròn xuống đến hai chữ số thập phân.",
-  "invalid": "Nhập số tiền có tối đa 12 chữ số trước dấu phẩy và 2 chữ số sau dấu phẩy, không dùng dấu phân cách hàng nghìn.",
+  "invalid": "Nhập số tiền có tối đa 12 chữ số trước dấu phẩy và 2 chữ số sau dấu phẩy.",
   "positive": "Nhập số tiền trả nợ lớn hơn 0.",
   "targetError": "Nhập hệ số dương có tối đa 3 chữ số trước dấu phẩy và 2 chữ số sau dấu phẩy.",
   "empty": "Nhập NOI hằng năm, khoản trả nợ và mục tiêu để xem kết quả.",

@@ -16,7 +16,7 @@
   "below": "Below the target",
   "none": "No positive monthly payment meets the target at two decimal places.",
   "note": "The income required rounds up and the payment limit rounds down to two decimal places.",
-  "invalid": "Enter an amount with up to 12 whole digits and 2 decimal places, without thousands separators.",
+  "invalid": "Enter an amount with up to 12 whole digits and 2 decimal places.",
   "positive": "Enter a payment greater than zero.",
   "targetError": "Enter a positive multiple with up to 3 whole digits and 2 decimal places.",
   "empty": "Enter annual NOI, a loan payment and a target to see the results.",

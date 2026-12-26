@@ -16,7 +16,7 @@
   "below": "Por debajo del objetivo",
   "none": "Con dos decimales, ninguna cuota mensual positiva alcanza el objetivo.",
   "note": "El ingreso requerido se redondea hacia arriba y la cuota máxima hacia abajo, ambos a dos decimales.",
-  "invalid": "Introduce un importe de hasta 12 cifras enteras y 2 decimales, sin separadores de miles.",
+  "invalid": "Introduce un importe de hasta 12 cifras enteras y 2 decimales.",
   "positive": "Introduce una cuota mayor que cero.",
   "targetError": "Introduce un múltiplo positivo de hasta 3 cifras enteras y 2 decimales.",
   "empty": "Introduce el NOI anual, la cuota y el objetivo para ver los resultados.",

@@ -16,7 +16,7 @@
   "below": "Di bawah target",
   "none": "Dengan dua angka desimal, tidak ada angsuran bulanan positif yang memenuhi target.",
   "note": "Pendapatan minimum dibulatkan ke atas dan batas angsuran ke bawah hingga dua angka desimal.",
-  "invalid": "Masukkan jumlah dengan maksimal 12 digit sebelum koma dan 2 sesudahnya, tanpa pemisah ribuan.",
+  "invalid": "Masukkan jumlah dengan maksimal 12 digit sebelum koma dan 2 sesudahnya.",
   "positive": "Masukkan angsuran lebih besar dari nol.",
   "targetError": "Masukkan rasio positif dengan maksimal 3 digit sebelum koma dan 2 sesudahnya.",
   "empty": "Masukkan NOI tahunan, angsuran, dan target untuk melihat hasil.",

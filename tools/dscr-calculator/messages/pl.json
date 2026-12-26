@@ -16,7 +16,7 @@
   "below": "Poniżej celu",
   "none": "Przy dwóch miejscach po przecinku żadna dodatnia rata miesięczna nie pozwala osiągnąć celu.",
   "note": "Wymagany dochód zaokrąglamy w górę, a limit raty w dół, do dwóch miejsc po przecinku.",
-  "invalid": "Wpisz kwotę z maksymalnie 12 cyframi przed przecinkiem i 2 po nim, bez separatorów tysięcy.",
+  "invalid": "Wpisz kwotę z maksymalnie 12 cyframi przed przecinkiem i 2 po nim.",
   "positive": "Podaj ratę większą od zera.",
   "targetError": "Podaj dodatni mnożnik z maksymalnie 3 cyframi przed przecinkiem i 2 po nim.",
   "empty": "Podaj roczny NOI, ratę i wartość docelową, aby zobaczyć wyniki.",

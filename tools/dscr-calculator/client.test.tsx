@@ -67,7 +67,7 @@ test("rounds the required income up and payment ceiling down", () => {
 
 test("rejects malformed or missing values and nonpositive debt", () => {
   expect(annual({ debt: "" })).toEqual({ errors: {} })
-  expect(annual({ debt: "-1", income: "1,000", target: "0" }).errors).toEqual({
+  expect(annual({ debt: "-1", income: "1,00", target: "0" }).errors).toEqual({
     debt: "positive",
     income: "invalid",
     target: "targetError",
@@ -106,4 +106,24 @@ test("recalculates on period change, clears stale copy actions and resets the ex
 test("supports right-to-left results", () => {
   render(<Calculator lang="he" messages={m} />)
   expect(screen.getByText("1.33×")).toBeTruthy()
+})
+
+test("accepts displayed amounts pasted back into either money field", () => {
+  for (const lang of ["en", "de", "fr", "hi", "ar"]) {
+    const values = example(lang)
+    const base = calculate(values, "monthly", lang).result!
+    const income = calculate(
+      { ...values, income: base.minimum },
+      "monthly",
+      lang
+    )
+    const payment = calculate(
+      { ...values, debt: base.maximum! },
+      "monthly",
+      lang
+    )
+    expect(income.result?.ratio).toBe(base.target)
+    expect(payment.result?.ratio).toBe(base.target)
+  }
+  expect(annual({ target: "0,001" }).errors.target).toBe("targetError")
 })

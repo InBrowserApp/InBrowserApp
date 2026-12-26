@@ -16,7 +16,7 @@
   "below": "Under målet",
   "none": "Ingen positive månedsbeløp med to desimaler oppfyller målet.",
   "note": "Inntektskravet rundes opp og betalingsgrensen ned til to desimaler.",
-  "invalid": "Oppgi et beløp med inntil 12 sifre før komma og 2 etter, uten tusenskilletegn.",
+  "invalid": "Oppgi et beløp med inntil 12 sifre før komma og 2 etter.",
   "positive": "Oppgi et betalingsbeløp større enn null.",
   "targetError": "Oppgi et positivt forholdstall med inntil 3 sifre før komma og 2 etter.",
   "empty": "Oppgi årlig NOI, lånebetaling og mål for å se resultatene.",

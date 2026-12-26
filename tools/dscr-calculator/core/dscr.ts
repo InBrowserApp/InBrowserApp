@@ -19,10 +19,10 @@ export function calculate(values: InputValues, period: Period, lang: string) {
     const raw = values[key].trim()
     if (!raw) return
     const parsed =
-      raw.length > 32 || /e/i.test(raw)
+      raw.length > 32
         ? null
         : parseDecimalText(raw.replaceAll("−", "-"), lang, {
-            allowGrouping: false,
+            allowGrouping: key !== "target",
           })
     if (
       parsed?.kind !== "valid" ||

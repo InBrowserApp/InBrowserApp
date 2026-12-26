@@ -16,7 +16,7 @@
   "below": "Under målet",
   "none": "Inget positivt månadsbelopp med två decimaler uppfyller målet.",
   "note": "Driftnettot som krävs avrundas uppåt och betalningsgränsen nedåt till två decimaler.",
-  "invalid": "Ange ett belopp med högst 12 siffror före kommatecknet och 2 efter, utan tusentalsavgränsare.",
+  "invalid": "Ange ett belopp med högst 12 siffror före kommatecknet och 2 efter.",
   "positive": "Ange en betalning större än noll.",
   "targetError": "Ange en positiv faktor med högst 3 siffror före kommatecknet och 2 efter.",
   "empty": "Ange årligt driftnetto, lånebetalning och mål för att se resultatet.",

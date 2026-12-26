@@ -16,7 +16,7 @@
   "below": "En dessous de la cible",
   "none": "À deux décimales, aucune mensualité positive ne permet d’atteindre la cible.",
   "note": "Le revenu requis est arrondi au supérieur et la mensualité maximale à l’inférieur, à deux décimales.",
-  "invalid": "Saisissez un montant avec au plus 12 chiffres avant la virgule et 2 après, sans séparateur de milliers.",
+  "invalid": "Saisissez un montant avec au plus 12 chiffres avant la virgule et 2 après.",
   "positive": "Saisissez une échéance supérieure à zéro.",
   "targetError": "Saisissez un multiple positif avec au plus 3 chiffres avant la virgule et 2 après.",
   "empty": "Saisissez le NOI annuel, l’échéance et la cible pour voir les résultats.",

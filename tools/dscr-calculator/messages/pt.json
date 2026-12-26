@@ -16,7 +16,7 @@
   "below": "Abaixo da meta",
   "none": "Com duas casas decimais, nenhuma prestação mensal positiva atende à meta.",
   "note": "A renda exigida é arredondada para cima e o limite da prestação para baixo, com duas casas decimais.",
-  "invalid": "Informe um valor com até 12 dígitos antes da vírgula e 2 depois, sem separadores de milhar.",
+  "invalid": "Informe um valor com até 12 dígitos antes da vírgula e 2 depois.",
   "positive": "Informe uma prestação maior que zero.",
   "targetError": "Informe um múltiplo positivo com até 3 dígitos antes da vírgula e 2 depois.",
   "empty": "Informe o NOI anual, a prestação e a meta para ver os resultados.",

@@ -16,7 +16,7 @@
   "below": "Di bawah sasaran",
   "none": "Tiada ansuran bulanan positif yang memenuhi sasaran pada dua tempat perpuluhan.",
   "note": "Pendapatan yang diperlukan dibundarkan ke atas dan had ansuran ke bawah hingga dua tempat perpuluhan.",
-  "invalid": "Masukkan amaun dengan maksimum 12 digit sebelum titik perpuluhan dan 2 selepasnya, tanpa pemisah ribu.",
+  "invalid": "Masukkan amaun dengan maksimum 12 digit sebelum titik perpuluhan dan 2 selepasnya.",
   "positive": "Masukkan bayaran melebihi sifar.",
   "targetError": "Masukkan gandaan positif dengan maksimum 3 digit sebelum titik perpuluhan dan 2 selepasnya.",
   "empty": "Masukkan NOI tahunan, bayaran pinjaman dan sasaran untuk melihat hasil.",

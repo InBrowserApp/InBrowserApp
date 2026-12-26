@@ -16,7 +16,7 @@
   "below": "Hedefin altında",
   "none": "İki ondalık basamakla hedefi karşılayan pozitif bir aylık taksit yok.",
   "note": "Gereken gelir yukarı, taksit sınırı aşağı yuvarlanarak iki ondalık basamakla gösterilir.",
-  "invalid": "Binlik ayırıcı kullanmadan virgülden önce en fazla 12, sonra 2 basamaklı bir tutar girin.",
+  "invalid": "Virgülden önce en fazla 12, sonra 2 basamaklı bir tutar girin.",
   "positive": "Sıfırdan büyük bir ödeme girin.",
   "targetError": "Virgülden önce en fazla 3, sonra 2 basamaklı pozitif bir oran girin.",
   "empty": "Sonuçları görmek için yıllık NOI, kredi ödemesi ve hedefi girin.",

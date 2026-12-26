@@ -16,7 +16,7 @@
   "below": "Unter dem Zielwert",
   "none": "Bei zwei Nachkommastellen erfüllt keine positive Monatsrate den Zielwert.",
   "note": "Der erforderliche Ertrag wird auf zwei Nachkommastellen aufgerundet, die maximale Rate abgerundet.",
-  "invalid": "Gib einen Betrag mit bis zu 12 Vor- und 2 Nachkommastellen ohne Tausendertrennzeichen ein.",
+  "invalid": "Gib einen Betrag mit bis zu 12 Vor- und 2 Nachkommastellen ein.",
   "positive": "Gib eine Rate größer als null ein.",
   "targetError": "Gib einen positiven Faktor mit bis zu 3 Vor- und 2 Nachkommastellen ein.",
   "empty": "Gib jährlichen NOI, Kreditrate und Zielwert ein, um die Ergebnisse zu sehen.",
