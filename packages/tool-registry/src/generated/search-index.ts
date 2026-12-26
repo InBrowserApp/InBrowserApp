@@ -130000,6 +130000,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "soil-calculator",
+    category: "math",
+    icon: "sprout",
+    tags: [
+      "soil calculator",
+      "raised garden bed",
+      "potting mix",
+      "topsoil",
+      "planter volume",
+      "bags of soil",
+      "cubic yards",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التربة",
+        description:
+          "احسب كمية التربة اللازمة لأحواض الزراعة المرتفعة والأصص المستديرة أو المتضيقة. اعرف الحجم باللتر والقدم المكعبة والياردة المكعبة، وعدد الأكياس الكاملة والمتبقي من التربة.",
+      },
+      de: {
+        name: "Erdenrechner",
+        description:
+          "Berechne die benötigte Erde für Hochbeete und runde oder konische Töpfe. Erhalte Liter, Kubikfuß, Kubikyard, ganze Säcke und die Restmenge.",
+      },
+      en: {
+        name: "Soil Calculator",
+        description:
+          "Calculate how much soil you need for raised beds and round or tapered pots. Get liters, cubic feet, cubic yards, whole bags to buy and leftover soil.",
+      },
+      es: {
+        name: "Calculadora de tierra",
+        description:
+          "Calcula la tierra necesaria para bancales elevados y macetas redondas o estrechas en la base. Obtén litros, pies y yardas cúbicos, sacos enteros y sobrante.",
+      },
+      fr: {
+        name: "Calculateur de terreau",
+        description:
+          "Calculez la quantité de terreau nécessaire pour des bacs rectangulaires et des pots ronds ou évasés : litres, pieds cubes, verges cubes, sacs entiers et surplus.",
+      },
+      he: {
+        name: "מחשבון אדמה",
+        description:
+          "חשבו כמה אדמה דרושה לערוגות מוגבהות ולעציצים עגולים או צרים בתחתית. קבלו נפח בליטרים, ברגל מעוקבת וביארד מעוקב, מספר שקים שלמים ועודף אדמה.",
+      },
+      hi: {
+        name: "मिट्टी कैलकुलेटर",
+        description:
+          "ऊँची क्यारियों और गोल या नीचे से संकरे गमलों के लिए ज़रूरी मिट्टी की मात्रा निकालें। लीटर, घन फुट, घन गज, खरीदने के लिए पूरे बैग और बची मिट्टी जानें।",
+      },
+      id: {
+        name: "Kalkulator Kebutuhan Tanah",
+        description:
+          "Hitung kebutuhan tanah untuk bedengan tinggi serta pot bulat atau mengecil ke bawah. Lihat liter, kaki kubik, yard kubik, jumlah kantong utuh, dan sisa tanah.",
+      },
+      it: {
+        name: "Calcolatore di terriccio",
+        description:
+          "Calcola il terriccio necessario per aiuole rialzate e vasi rotondi o svasati. Ottieni litri, piedi cubi, iarde cubiche, sacchi interi e terriccio avanzato.",
+      },
+      ja: {
+        name: "土の量計算機",
+        description:
+          "レイズドベッドや丸鉢・底すぼまりの鉢に必要な土の量を計算。リットル、立方フィート、立方ヤード、購入する袋数と余りを確認できます。",
+      },
+      ko: {
+        name: "흙 양 계산기",
+        description:
+          "텃밭 상자와 원형 또는 아래가 좁은 화분에 필요한 흙의 양을 계산합니다. 리터, 세제곱피트, 세제곱야드, 구매할 포대 수와 남는 양을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Tanah",
+        description:
+          "Kira jumlah tanah untuk batas tanaman bertingkat dan pasu bulat atau tirus. Lihat liter, kaki padu, ela padu, bilangan beg penuh dan baki tanah.",
+      },
+      nl: {
+        name: "Potgrondcalculator",
+        description:
+          "Bereken hoeveel grond je nodig hebt voor verhoogde bakken en ronde of taps toelopende potten. Bekijk liters, kubieke voet en yard, hele zakken en de rest.",
+      },
+      no: {
+        name: "Jordkalkulator",
+        description:
+          "Beregn hvor mye jord du trenger til plantekasser og runde eller avsmalnende potter. Se liter, kubikkfot, kubikkyard, hele sekker og jord til overs.",
+      },
+      pl: {
+        name: "Kalkulator ziemi",
+        description:
+          "Oblicz ilość ziemi do podwyższonych grządek oraz okrągłych lub zwężanych donic. Sprawdź wynik w litrach, stopach i jardach sześciennych, liczbę pełnych worków i ilość pozostałej ziemi.",
+      },
+      pt: {
+        name: "Calculadora de terra",
+        description:
+          "Calcule a terra necessária para canteiros elevados e vasos redondos ou afunilados. Obtenha litros, pés cúbicos, jardas cúbicas, sacos inteiros e sobra.",
+      },
+      ru: {
+        name: "Калькулятор грунта",
+        description:
+          "Рассчитайте количество грунта для высоких грядок и круглых или сужающихся к низу горшков. Узнайте объём в литрах, кубических футах и ярдах, число целых мешков и остаток грунта.",
+      },
+      sv: {
+        name: "Jordkalkylator",
+        description:
+          "Beräkna hur mycket jord som behövs till odlingslådor och runda eller avsmalnande krukor. Se liter, kubikfot, kubikyard, hela säckar och överbliven jord.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณดิน",
+        description:
+          "คำนวณปริมาณดินสำหรับแปลงยกสูงและกระถางกลมหรือทรงสอบ ดูผลเป็นลิตร ลูกบาศก์ฟุต ลูกบาศก์หลา จำนวนถุงเต็มที่ต้องซื้อ และดินที่เหลือ",
+      },
+      tr: {
+        name: "Toprak Hesaplama",
+        description:
+          "Yükseltilmiş bahçe yatakları ve yuvarlak veya tabana doğru daralan saksılar için gereken toprak miktarını hesaplayın. Litre, fit küp, yarda küp, alınacak tam torba sayısı ve artan toprağı görün.",
+      },
+      vi: {
+        name: "Công cụ tính lượng đất",
+        description:
+          "Tính lượng đất cho luống trồng và chậu tròn hoặc thuôn. Xem kết quả theo lít, foot khối, yard khối, số bao nguyên cần mua và lượng đất còn dư.",
+      },
+      "zh-CN": {
+        name: "土壤用量计算器",
+        description:
+          "计算高架种植床和圆形或锥形花盆需要多少土壤，查看升、立方英尺、立方码、需购买的整袋数及剩余量。",
+      },
+      "zh-TW": {
+        name: "土壤用量計算器",
+        description:
+          "計算高架種植床與圓形或錐形花盆所需的土壤，查看公升、立方英尺、立方碼、需購買的整袋數及剩餘量。",
+      },
+    },
+  },
+  {
     slug: "solar-panel-calculator",
     category: "science",
     icon: "sun",

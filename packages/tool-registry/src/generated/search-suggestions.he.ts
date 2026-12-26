@@ -5008,6 +5008,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "math",
+    name: "מחשבון אדמה",
+    slug: "soil-calculator",
+  },
+  {
     category: "science",
     name: "מחשבון פאנלים סולאריים",
     slug: "solar-panel-calculator",

@@ -92094,6 +92094,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "soil-calculator",
+    language: "ar",
+  },
+  {
+    slug: "soil-calculator",
+    language: "de",
+  },
+  {
+    slug: "soil-calculator",
+    language: "en",
+  },
+  {
+    slug: "soil-calculator",
+    language: "es",
+  },
+  {
+    slug: "soil-calculator",
+    language: "fr",
+  },
+  {
+    slug: "soil-calculator",
+    language: "he",
+  },
+  {
+    slug: "soil-calculator",
+    language: "hi",
+  },
+  {
+    slug: "soil-calculator",
+    language: "id",
+  },
+  {
+    slug: "soil-calculator",
+    language: "it",
+  },
+  {
+    slug: "soil-calculator",
+    language: "ja",
+  },
+  {
+    slug: "soil-calculator",
+    language: "ko",
+  },
+  {
+    slug: "soil-calculator",
+    language: "ms",
+  },
+  {
+    slug: "soil-calculator",
+    language: "nl",
+  },
+  {
+    slug: "soil-calculator",
+    language: "no",
+  },
+  {
+    slug: "soil-calculator",
+    language: "pl",
+  },
+  {
+    slug: "soil-calculator",
+    language: "pt",
+  },
+  {
+    slug: "soil-calculator",
+    language: "ru",
+  },
+  {
+    slug: "soil-calculator",
+    language: "sv",
+  },
+  {
+    slug: "soil-calculator",
+    language: "th",
+  },
+  {
+    slug: "soil-calculator",
+    language: "tr",
+  },
+  {
+    slug: "soil-calculator",
+    language: "vi",
+  },
+  {
+    slug: "soil-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "soil-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "solar-panel-calculator",
     language: "ar",
   },
