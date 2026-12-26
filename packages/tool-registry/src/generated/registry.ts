@@ -85341,6 +85341,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "list-combination-generator",
+    category: "text",
+    icon: "list-tree",
+    tags: [
+      "all combinations",
+      "cartesian product",
+      "combine lists",
+      "cross join",
+      "product variants",
+      "keyword combinations",
+      "test matrix",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد جميع التوليفات من قوائم",
+        description:
+          "أنشئ كل التوليفات الممكنة باختيار عنصر من كل قائمة. حدّد الفاصل بين العناصر وانسخ الصفوف أو نزّل ملف CSV بعمود لكل قائمة.",
+      },
+      de: {
+        name: "Alle Kombinationen aus Listen erzeugen",
+        description:
+          "Kombiniere je einen Eintrag aus zwei oder mehr Listen. Wähle ein Trennzeichen, kopiere alle Zeilen oder lade eine CSV mit einer Spalte pro Liste herunter.",
+      },
+      en: {
+        name: "List Combination Generator",
+        description:
+          "Generate all combinations from two or more lists. Join items with a custom separator, copy every row or download a CSV with one column per list.",
+      },
+      es: {
+        name: "Generador de combinaciones de listas",
+        description:
+          "Genera todas las combinaciones de dos o más listas. Elige un separador, copia las filas o descarga un CSV con una columna por lista.",
+      },
+      fr: {
+        name: "Générateur de combinaisons de listes",
+        description:
+          "Générez toutes les combinaisons de plusieurs listes. Choisissez un séparateur, copiez les lignes ou téléchargez un CSV avec une colonne par liste.",
+      },
+      he: {
+        name: "יצירת כל הצירופים מרשימות",
+        description:
+          "צרו את כל הצירופים משתי רשימות או יותר. בחרו תו מפריד, העתיקו את כל השורות או הורידו קובץ CSV עם עמודה לכל רשימה.",
+      },
+      hi: {
+        name: "सूचियों से सभी संयोजन बनाएँ",
+        description:
+          "दो या अधिक सूचियों से सभी संभावित संयोजन बनाएँ। आइटम के बीच का विभाजक चुनें, सभी पंक्तियाँ कॉपी करें या हर सूची के लिए अलग कॉलम वाली CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Generator Kombinasi dari Daftar",
+        description:
+          "Buat semua kombinasi dari dua daftar atau lebih. Pilih pemisah, salin semua baris, atau unduh CSV dengan satu kolom untuk setiap daftar.",
+      },
+      it: {
+        name: "Generatore di combinazioni tra liste",
+        description:
+          "Genera tutte le combinazioni di due o più liste. Scegli un separatore, copia le righe o scarica un CSV con una colonna per ogni lista.",
+      },
+      ja: {
+        name: "リストの全組み合わせ生成ツール",
+        description:
+          "複数のリストから項目を1つずつ選び、すべての組み合わせを生成します。区切り文字を指定して全行をコピーしたり、リストごとに列を分けてCSVで保存したりできます。",
+      },
+      ko: {
+        name: "목록 조합 생성기",
+        description:
+          "두 개 이상의 목록에서 항목을 하나씩 선택해 모든 조합을 만듭니다. 구분 기호를 지정해 모든 행을 복사하거나 목록별로 열을 나눈 CSV를 다운로드하세요.",
+      },
+      ms: {
+        name: "Penjana Gabungan Senarai",
+        description:
+          "Jana semua gabungan daripada dua senarai atau lebih. Pilih pemisah, salin semua baris atau muat turun CSV dengan satu lajur bagi setiap senarai.",
+      },
+      nl: {
+        name: "Alle combinaties van lijsten maken",
+        description:
+          "Maak alle combinaties van twee of meer lijsten. Kies een scheidingsteken, kopieer alle rijen of download een CSV met één kolom per lijst.",
+      },
+      no: {
+        name: "Lag alle kombinasjoner fra lister",
+        description:
+          "Lag alle kombinasjoner fra to eller flere lister. Velg skilletegn, kopier alle radene eller last ned en CSV-fil med én kolonne per liste.",
+      },
+      pl: {
+        name: "Generator kombinacji z list",
+        description:
+          "Utwórz wszystkie kombinacje elementów z co najmniej dwóch list. Wybierz separator, skopiuj wiersze lub pobierz CSV z osobną kolumną dla każdej listy.",
+      },
+      pt: {
+        name: "Gerador de combinações de listas",
+        description:
+          "Gere todas as combinações de duas ou mais listas. Escolha um separador, copie todas as linhas ou baixe um CSV com uma coluna por lista.",
+      },
+      ru: {
+        name: "Генератор комбинаций из списков",
+        description:
+          "Составьте все комбинации из двух или более списков. Выберите разделитель, скопируйте строки или скачайте CSV с отдельным столбцом для каждого списка.",
+      },
+      sv: {
+        name: "Skapa alla kombinationer från listor",
+        description:
+          "Skapa alla kombinationer från två eller fler listor. Välj avgränsare, kopiera raderna eller ladda ner en CSV-fil med en kolumn per lista.",
+      },
+      th: {
+        name: "เครื่องมือสร้างทุกชุดผสมจากรายการ",
+        description:
+          "จับคู่ข้อมูลจากสองรายการขึ้นไปให้ครบทุกชุด เลือกตัวคั่น คัดลอกทุกแถว หรือดาวน์โหลด CSV ที่แยกแต่ละรายการเป็นคอลัมน์",
+      },
+      tr: {
+        name: "Listelerden Kombinasyon Oluşturma",
+        description:
+          "İki veya daha fazla listeden tüm kombinasyonları oluşturun. Ayırıcıyı seçip satırları kopyalayın veya her listeyi ayrı bir sütunda içeren CSV dosyasını indirin.",
+      },
+      vi: {
+        name: "Tạo mọi tổ hợp từ các danh sách",
+        description:
+          "Tạo tất cả tổ hợp từ hai danh sách trở lên. Chọn dấu phân cách, sao chép các dòng hoặc tải tệp CSV với mỗi danh sách nằm trong một cột riêng.",
+      },
+      "zh-CN": {
+        name: "多列表组合生成器",
+        description:
+          "从两个或多个列表中各取一项，生成所有可能的组合。自定义分隔符，一键复制全部结果，或下载每个列表单独占一列的 CSV 文件。",
+      },
+      "zh-TW": {
+        name: "多清單組合產生器",
+        description:
+          "從兩份以上的清單各取一個項目，產生所有可能的組合。自訂分隔符號、複製全部結果，或下載每份清單各占一欄的 CSV 檔案。",
+      },
+    },
+    relatedTools: [
+      "comma-separated-list-converter",
+      "permutation-combination-calculator",
+      "csv-editor",
+      "list-comparer",
+    ],
+  },
+  {
     slug: "list-comparer",
     category: "text",
     icon: "file-text",
@@ -250772,6 +250909,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "staff-paper-generator",
       "chinese-handwriting-worksheet-generator",
       "printer-test-page-generator",
+    ],
+  },
+  "list-combination-generator": {
+    slug: "list-combination-generator",
+    category: "text",
+    icon: "list-tree",
+    tags: [
+      "all combinations",
+      "cartesian product",
+      "combine lists",
+      "cross join",
+      "product variants",
+      "keyword combinations",
+      "test matrix",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد جميع التوليفات من قوائم",
+        description:
+          "أنشئ كل التوليفات الممكنة باختيار عنصر من كل قائمة. حدّد الفاصل بين العناصر وانسخ الصفوف أو نزّل ملف CSV بعمود لكل قائمة.",
+      },
+      de: {
+        name: "Alle Kombinationen aus Listen erzeugen",
+        description:
+          "Kombiniere je einen Eintrag aus zwei oder mehr Listen. Wähle ein Trennzeichen, kopiere alle Zeilen oder lade eine CSV mit einer Spalte pro Liste herunter.",
+      },
+      en: {
+        name: "List Combination Generator",
+        description:
+          "Generate all combinations from two or more lists. Join items with a custom separator, copy every row or download a CSV with one column per list.",
+      },
+      es: {
+        name: "Generador de combinaciones de listas",
+        description:
+          "Genera todas las combinaciones de dos o más listas. Elige un separador, copia las filas o descarga un CSV con una columna por lista.",
+      },
+      fr: {
+        name: "Générateur de combinaisons de listes",
+        description:
+          "Générez toutes les combinaisons de plusieurs listes. Choisissez un séparateur, copiez les lignes ou téléchargez un CSV avec une colonne par liste.",
+      },
+      he: {
+        name: "יצירת כל הצירופים מרשימות",
+        description:
+          "צרו את כל הצירופים משתי רשימות או יותר. בחרו תו מפריד, העתיקו את כל השורות או הורידו קובץ CSV עם עמודה לכל רשימה.",
+      },
+      hi: {
+        name: "सूचियों से सभी संयोजन बनाएँ",
+        description:
+          "दो या अधिक सूचियों से सभी संभावित संयोजन बनाएँ। आइटम के बीच का विभाजक चुनें, सभी पंक्तियाँ कॉपी करें या हर सूची के लिए अलग कॉलम वाली CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Generator Kombinasi dari Daftar",
+        description:
+          "Buat semua kombinasi dari dua daftar atau lebih. Pilih pemisah, salin semua baris, atau unduh CSV dengan satu kolom untuk setiap daftar.",
+      },
+      it: {
+        name: "Generatore di combinazioni tra liste",
+        description:
+          "Genera tutte le combinazioni di due o più liste. Scegli un separatore, copia le righe o scarica un CSV con una colonna per ogni lista.",
+      },
+      ja: {
+        name: "リストの全組み合わせ生成ツール",
+        description:
+          "複数のリストから項目を1つずつ選び、すべての組み合わせを生成します。区切り文字を指定して全行をコピーしたり、リストごとに列を分けてCSVで保存したりできます。",
+      },
+      ko: {
+        name: "목록 조합 생성기",
+        description:
+          "두 개 이상의 목록에서 항목을 하나씩 선택해 모든 조합을 만듭니다. 구분 기호를 지정해 모든 행을 복사하거나 목록별로 열을 나눈 CSV를 다운로드하세요.",
+      },
+      ms: {
+        name: "Penjana Gabungan Senarai",
+        description:
+          "Jana semua gabungan daripada dua senarai atau lebih. Pilih pemisah, salin semua baris atau muat turun CSV dengan satu lajur bagi setiap senarai.",
+      },
+      nl: {
+        name: "Alle combinaties van lijsten maken",
+        description:
+          "Maak alle combinaties van twee of meer lijsten. Kies een scheidingsteken, kopieer alle rijen of download een CSV met één kolom per lijst.",
+      },
+      no: {
+        name: "Lag alle kombinasjoner fra lister",
+        description:
+          "Lag alle kombinasjoner fra to eller flere lister. Velg skilletegn, kopier alle radene eller last ned en CSV-fil med én kolonne per liste.",
+      },
+      pl: {
+        name: "Generator kombinacji z list",
+        description:
+          "Utwórz wszystkie kombinacje elementów z co najmniej dwóch list. Wybierz separator, skopiuj wiersze lub pobierz CSV z osobną kolumną dla każdej listy.",
+      },
+      pt: {
+        name: "Gerador de combinações de listas",
+        description:
+          "Gere todas as combinações de duas ou mais listas. Escolha um separador, copie todas as linhas ou baixe um CSV com uma coluna por lista.",
+      },
+      ru: {
+        name: "Генератор комбинаций из списков",
+        description:
+          "Составьте все комбинации из двух или более списков. Выберите разделитель, скопируйте строки или скачайте CSV с отдельным столбцом для каждого списка.",
+      },
+      sv: {
+        name: "Skapa alla kombinationer från listor",
+        description:
+          "Skapa alla kombinationer från två eller fler listor. Välj avgränsare, kopiera raderna eller ladda ner en CSV-fil med en kolumn per lista.",
+      },
+      th: {
+        name: "เครื่องมือสร้างทุกชุดผสมจากรายการ",
+        description:
+          "จับคู่ข้อมูลจากสองรายการขึ้นไปให้ครบทุกชุด เลือกตัวคั่น คัดลอกทุกแถว หรือดาวน์โหลด CSV ที่แยกแต่ละรายการเป็นคอลัมน์",
+      },
+      tr: {
+        name: "Listelerden Kombinasyon Oluşturma",
+        description:
+          "İki veya daha fazla listeden tüm kombinasyonları oluşturun. Ayırıcıyı seçip satırları kopyalayın veya her listeyi ayrı bir sütunda içeren CSV dosyasını indirin.",
+      },
+      vi: {
+        name: "Tạo mọi tổ hợp từ các danh sách",
+        description:
+          "Tạo tất cả tổ hợp từ hai danh sách trở lên. Chọn dấu phân cách, sao chép các dòng hoặc tải tệp CSV với mỗi danh sách nằm trong một cột riêng.",
+      },
+      "zh-CN": {
+        name: "多列表组合生成器",
+        description:
+          "从两个或多个列表中各取一项，生成所有可能的组合。自定义分隔符，一键复制全部结果，或下载每个列表单独占一列的 CSV 文件。",
+      },
+      "zh-TW": {
+        name: "多清單組合產生器",
+        description:
+          "從兩份以上的清單各取一個項目，產生所有可能的組合。自訂分隔符號、複製全部結果，或下載每份清單各占一欄的 CSV 檔案。",
+      },
+    },
+    relatedTools: [
+      "comma-separated-list-converter",
+      "permutation-combination-calculator",
+      "csv-editor",
+      "list-comparer",
     ],
   },
   "list-comparer": {

@@ -3199,6 +3199,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Generator Kombinasi dari Daftar",
+    slug: "list-combination-generator",
+  },
+  {
+    category: "text",
     name: "Pembanding Daftar",
     slug: "list-comparer",
   },

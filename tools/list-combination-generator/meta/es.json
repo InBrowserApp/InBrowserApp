@@ -1,0 +1,4 @@
+{
+  "name": "Generador de combinaciones de listas",
+  "description": "Genera todas las combinaciones de dos o más listas. Elige un separador, copia las filas o descarga un CSV con una columna por lista."
+}

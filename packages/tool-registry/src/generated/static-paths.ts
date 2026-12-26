@@ -58790,6 +58790,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "list-combination-generator",
+    language: "ar",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "de",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "en",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "es",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "fr",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "he",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "hi",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "id",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "it",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "ja",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "ko",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "ms",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "nl",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "no",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "pl",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "pt",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "ru",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "sv",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "th",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "tr",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "vi",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "list-combination-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "list-comparer",
     language: "ar",
   },

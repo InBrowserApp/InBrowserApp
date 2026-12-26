@@ -1,0 +1,19 @@
+{
+  "hint": "Voer één item per regel in. Lege regels en dubbele items binnen dezelfde lijst worden overgeslagen.",
+  "list": "Lijst {n}",
+  "remove": "Lijst {n} verwijderen",
+  "add": "Lijst toevoegen",
+  "clear": "Wissen",
+  "example": "Voorbeeld proberen",
+  "separator": "Scheidingsteken in tekst",
+  "none": "Geen scheidingsteken",
+  "count": "Combinaties",
+  "empty": "Vul in elke lijst minstens één item in om combinaties te zien.",
+  "preview": "Voorbeeldweergave",
+  "first": "De eerste {n} rijen worden getoond.",
+  "limit": "Gebruik minder of kortere items om te kopiëren of te downloaden. De limiet is {n} rijen of 4 miljoen tekens.",
+  "copy": "Alle rijen kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "download": "CSV downloaden"
+}

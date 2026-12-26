@@ -3199,6 +3199,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "목록 조합 생성기",
+    slug: "list-combination-generator",
+  },
+  {
+    category: "text",
     name: "목록 비교기",
     slug: "list-comparer",
   },

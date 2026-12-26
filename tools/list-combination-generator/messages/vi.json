@@ -1,0 +1,19 @@
+{
+  "hint": "Nhập mỗi mục trên một dòng. Dòng trống và các mục trùng trong cùng danh sách sẽ được bỏ qua.",
+  "list": "Danh sách {n}",
+  "remove": "Xóa danh sách {n}",
+  "add": "Thêm danh sách",
+  "clear": "Xóa hết",
+  "example": "Thử ví dụ",
+  "separator": "Dấu phân cách văn bản",
+  "none": "Không dùng dấu phân cách",
+  "count": "Số tổ hợp",
+  "empty": "Nhập ít nhất một mục vào mỗi danh sách để xem các tổ hợp.",
+  "preview": "Xem trước",
+  "first": "Hiển thị {n} dòng đầu tiên.",
+  "limit": "Giảm số lượng hoặc độ dài các mục để sao chép hoặc tải xuống. Giới hạn là {n} dòng hoặc 4 triệu ký tự.",
+  "copy": "Sao chép tất cả các dòng",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "download": "Tải CSV"
+}

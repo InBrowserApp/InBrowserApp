@@ -1,0 +1,19 @@
+{
+  "hint": "Masukkan satu item setiap baris. Baris kosong dan item berulang dalam senarai yang sama diabaikan.",
+  "list": "Senarai {n}",
+  "remove": "Buang senarai {n}",
+  "add": "Tambah senarai",
+  "clear": "Kosongkan",
+  "example": "Cuba contoh",
+  "separator": "Pemisah teks",
+  "none": "Tanpa pemisah",
+  "count": "Gabungan",
+  "empty": "Masukkan sekurang-kurangnya satu item dalam setiap senarai untuk melihat gabungan.",
+  "preview": "Pratonton",
+  "first": "Memaparkan {n} baris pertama.",
+  "limit": "Kurangkan bilangan atau panjang item untuk menyalin atau memuat turun. Hadnya ialah {n} baris atau 4 juta aksara.",
+  "copy": "Salin semua baris",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Muat turun CSV"
+}

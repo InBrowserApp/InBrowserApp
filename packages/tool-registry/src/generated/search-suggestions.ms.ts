@@ -3199,6 +3199,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Penjana Gabungan Senarai",
+    slug: "list-combination-generator",
+  },
+  {
+    category: "text",
     name: "Pembanding Senarai",
     slug: "list-comparer",
   },

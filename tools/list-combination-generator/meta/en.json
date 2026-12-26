@@ -1,0 +1,4 @@
+{
+  "name": "List Combination Generator",
+  "description": "Generate all combinations from two or more lists. Join items with a custom separator, copy every row or download a CSV with one column per list."
+}

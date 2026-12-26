@@ -3199,6 +3199,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "सूचियों से सभी संयोजन बनाएँ",
+    slug: "list-combination-generator",
+  },
+  {
+    category: "text",
     name: "सूची तुलना टूल",
     slug: "list-comparer",
   },

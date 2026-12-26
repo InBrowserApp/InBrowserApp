@@ -3199,6 +3199,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Tạo mọi tổ hợp từ các danh sách",
+    slug: "list-combination-generator",
+  },
+  {
+    category: "text",
     name: "Trình so sánh danh sách",
     slug: "list-comparer",
   },

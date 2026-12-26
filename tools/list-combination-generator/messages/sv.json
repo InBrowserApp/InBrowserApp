@@ -1,0 +1,19 @@
+{
+  "hint": "Skriv en post per rad. Tomma rader och dubbletter inom samma lista hoppas över.",
+  "list": "Lista {n}",
+  "remove": "Ta bort lista {n}",
+  "add": "Lägg till lista",
+  "clear": "Rensa",
+  "example": "Prova ett exempel",
+  "separator": "Avgränsare i text",
+  "none": "Ingen avgränsare",
+  "count": "Kombinationer",
+  "empty": "Ange minst en post i varje lista för att se kombinationerna.",
+  "preview": "Förhandsgranskning",
+  "first": "Visar de första {n} raderna.",
+  "limit": "Använd färre eller kortare poster för att kopiera eller ladda ner. Gränsen är {n} rader eller 4 miljoner tecken.",
+  "copy": "Kopiera alla rader",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "download": "Ladda ner CSV"
+}

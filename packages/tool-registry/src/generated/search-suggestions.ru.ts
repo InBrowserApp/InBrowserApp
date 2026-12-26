@@ -3199,6 +3199,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Генератор комбинаций из списков",
+    slug: "list-combination-generator",
+  },
+  {
+    category: "text",
     name: "Сравнение списков",
     slug: "list-comparer",
   },

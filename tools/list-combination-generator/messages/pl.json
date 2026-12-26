@@ -1,0 +1,19 @@
+{
+  "hint": "Wpisz jeden element w każdym wierszu. Puste wiersze i powtórzenia w obrębie listy są pomijane.",
+  "list": "Lista {n}",
+  "remove": "Usuń listę {n}",
+  "add": "Dodaj listę",
+  "clear": "Wyczyść",
+  "example": "Wypróbuj przykład",
+  "separator": "Separator tekstu",
+  "none": "Bez separatora",
+  "count": "Kombinacje",
+  "empty": "Wpisz co najmniej jeden element na każdej liście, aby zobaczyć kombinacje.",
+  "preview": "Podgląd",
+  "first": "Wyświetlono pierwsze {n} wierszy.",
+  "limit": "Aby skopiować lub pobrać wyniki, zmniejsz liczbę lub długość elementów. Limit to {n} wierszy lub 4 miliony znaków.",
+  "copy": "Kopiuj wszystko",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "download": "Pobierz CSV"
+}

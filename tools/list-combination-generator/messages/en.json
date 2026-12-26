@@ -1,0 +1,19 @@
+{
+  "hint": "Enter one item per line. Blank lines and duplicates within a list are skipped.",
+  "list": "List {n}",
+  "remove": "Remove list {n}",
+  "add": "Add list",
+  "clear": "Clear",
+  "example": "Try an example",
+  "separator": "Text separator",
+  "none": "No separator",
+  "count": "Combinations",
+  "empty": "Enter at least one item in each list to see combinations.",
+  "preview": "Preview",
+  "first": "Showing the first {n} rows.",
+  "limit": "Reduce the number or length of items to copy or download. The limit is {n} rows or 4 million characters.",
+  "copy": "Copy all rows",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "download": "Download CSV"
+}

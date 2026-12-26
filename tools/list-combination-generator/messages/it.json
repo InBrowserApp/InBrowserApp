@@ -1,0 +1,19 @@
+{
+  "hint": "Inserisci un elemento per riga. Le righe vuote e i duplicati nella stessa lista vengono ignorati.",
+  "list": "Lista {n}",
+  "remove": "Rimuovi lista {n}",
+  "add": "Aggiungi lista",
+  "clear": "Cancella",
+  "example": "Prova un esempio",
+  "separator": "Separatore di testo",
+  "none": "Nessun separatore",
+  "count": "Combinazioni",
+  "empty": "Inserisci almeno un elemento in ogni lista per vedere le combinazioni.",
+  "preview": "Anteprima",
+  "first": "Sono visibili le prime {n} righe.",
+  "limit": "Riduci il numero o la lunghezza degli elementi per copiare o scaricare. Il limite è di {n} righe o 4 milioni di caratteri.",
+  "copy": "Copia tutte le righe",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "download": "Scarica CSV"
+}
