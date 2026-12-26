@@ -63,10 +63,11 @@ export function Waterfall({
   const step = plot / rows.length
   const bar = Math.min(126, step * 0.71)
   const top = title ? 124 : 78
-  const bottom = top + 280
+  const plotHeight = 280
+  const bottom = top + plotHeight
   const height = bottom + 82
   const x = (i: number) => 42 + (i + 0.5) * step
-  const y = (f: number) => bottom - f * 280
+  const y = (f: number) => bottom - f * plotHeight
   return (
     <div style={{ minWidth: zoomed ? `max(${width}px, 135%)` : undefined }}>
       <svg
@@ -116,8 +117,9 @@ export function Waterfall({
           0
         </text>
         {rows.map((row, i) => {
-          const start = y(row.from),
-            end = y(row.to)
+          const center = x(i)
+          const start = y(row.from)
+          const end = y(row.to)
           const color =
             row.change === undefined
               ? colors.total
@@ -126,12 +128,12 @@ export function Waterfall({
                 : row.direction > 0
                   ? colors.increase
                   : "#475569"
-          const above = end <= start
+          const barHeight = Math.abs(start - end)
           return (
             <g key={i}>
               {i < rows.length - 1 && (
                 <line
-                  x1={x(i) + bar / 2}
+                  x1={center + bar / 2}
                   x2={x(i + 1) - bar / 2}
                   y1={end}
                   y2={end}
@@ -141,16 +143,16 @@ export function Waterfall({
                 />
               )}
               <rect
-                x={x(i) - bar / 2}
+                x={center - bar / 2}
                 y={Math.min(start, end)}
                 width={bar}
-                height={Math.abs(start - end)}
+                height={barHeight}
                 fill={color}
                 rx="2"
               />
-              {start === end && (
+              {barHeight < 1 && (
                 <path
-                  d={`M${x(i) - bar / 2} ${end}h${bar}`}
+                  d={`M${center - bar / 2} ${end}h${bar}`}
                   stroke={color}
                   strokeWidth={2}
                 />
@@ -163,12 +165,17 @@ export function Waterfall({
               >
                 <Fit
                   text={row.change ?? row.balance}
-                  x={x(i)}
-                  y={end + (above ? -9 : 23)}
+                  x={center}
+                  y={end + (row.direction >= 0 ? -9 : 23)}
                   width={step - 8}
                 />
               </g>
-              <Fit text={row.label} x={x(i)} y={bottom + 58} width={step - 8} />
+              <Fit
+                text={row.label}
+                x={center}
+                y={bottom + 58}
+                width={step - 8}
+              />
             </g>
           )
         })}

@@ -80,6 +80,10 @@ test("renders the opening, changes and subtotal, escapes XML and recovers after 
   expect(screen.getByRole("img").getAttribute("aria-label")).toBe(m.chart)
   expect(screen.getAllByRole("row")).toHaveLength(6)
   expect(screen.getByRole("img").querySelectorAll("path")).toHaveLength(1)
+  change(m.data, "A:1000000\nB:−1")
+  expect(screen.getAllByRole("cell", { name: "999999" })).toHaveLength(2)
+  const marker = screen.getByRole("img").querySelector("path")
+  expect(marker?.getAttribute("stroke")).toBe("#c2410c")
   change(m.title, "X".repeat(46))
   expect(screen.getByRole("alert").textContent).toBe(m.limit)
   expect(screen.getByLabelText(m.title).getAttribute("aria-describedby")).toBe(

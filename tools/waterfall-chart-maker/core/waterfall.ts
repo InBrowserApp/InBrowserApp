@@ -29,7 +29,9 @@ export function analyze(
       entries.push({ label, from: zero, to: balance })
       continue
     }
-    const parsed = parseDecimalText(amount, lang, { allowGrouping: false })
+    const parsed = parseDecimalText(amount.replace("−", "-"), lang, {
+      allowGrouping: false,
+    })
     if (
       parsed.kind !== "valid" ||
       !/^[+-]?\d{1,12}(?:\.\d{0,4})?$/.test(parsed.value)
@@ -45,8 +47,9 @@ export function analyze(
       change: entries.length ? value : undefined,
     })
   }
-  if (!entries.some((row) => row.change)) return { kind: "empty" } as const
-  if (entries.at(-1)!.change)
+  if (!entries.some((row) => row.change !== undefined))
+    return { kind: "empty" } as const
+  if (entries.at(-1)!.change !== undefined)
     entries.push({ label: totalLabel, from: zero, to: balance })
   const amounts = entries.map((e) => e.to)
   const min = Decimal.min(zero, ...amounts)
@@ -54,13 +57,10 @@ export function analyze(
   const span = max.minus(min)
   const ratio = (v: Decimal) =>
     span.isZero() ? 0.5 : v.minus(min).div(span).toNumber()
-  const format = new Intl.NumberFormat(lang, {
-    useGrouping: false,
-    maximumFractionDigits: 4,
-  })
+  const options = { useGrouping: false, maximumFractionDigits: 4 } as const
+  const format = new Intl.NumberFormat(lang, options)
   const signed = new Intl.NumberFormat(lang, {
-    useGrouping: false,
-    maximumFractionDigits: 4,
+    ...options,
     signDisplay: "exceptZero",
   })
   const number = (v: Decimal) => format.format(v.toFixed() as `${number}`)
@@ -70,7 +70,7 @@ export function analyze(
     to: ratio(to),
     balance: number(to),
     change: change && signed.format(change.toFixed() as `${number}`),
-    direction: change?.comparedTo(0) ?? 0,
+    direction: to.comparedTo(from),
   }))
   return {
     kind: "valid",
