@@ -8,7 +8,7 @@ Aby zrobić czapeczkę imprezową, ustaw średnicę górną na zero. W przypadku
 
 Pliki PDF i SVG zachowują rzeczywiste wymiary i margines 5 mm wokół szablonu. W oknie drukowania wybierz **Rozmiar rzeczywisty** lub 100%. Jeśli strona jest większa od papieru, użyj narzędzia [drukowanie PDF na wielu arkuszach](../pdf-tiler/), aby wydrukować arkusze z zakładką. Przed wycięciem sprawdź linijką długość tworzącej.
 
-Wytnij ciągły obrys i zwiń materiał tak, aby prosta krawędź dotarła do linii przerywanej. Przyklej zakładkę od spodu. Linia przerywana wskazuje miejsce łączenia. Nie przecinaj jej i zachowaj krzywiznę łączenia. Dla plotera tnącego usuń linię pomocniczą w edytorze lub ustaw szerokość zakładki na zero. Szablon zakłada cienki materiał. Osobno uwzględnij grubość, rozciąganie lub skurcz gliny.
+Wytnij ciągły obrys i zwiń materiał tak, aby prosta krawędź dotarła do linii przerywanej. Przyklej zakładkę od spodu. Linia przerywana wskazuje miejsce łączenia. Nie przecinaj ani nie zaginaj materiału wzdłuż tej linii. Dla plotera tnącego usuń linię pomocniczą w edytorze lub ustaw szerokość zakładki na zero. Szablon zakłada cienki materiał. Osobno uwzględnij grubość, rozciąganie lub skurcz gliny.
 
 ## Jak obliczane jest rozwinięcie
 

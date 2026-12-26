@@ -41,7 +41,7 @@ test("frustums can be inverted and neighboring diameters converge to a cylinder"
   expect(rect.width).toBeCloseTo(60 * Math.PI + 18, 9)
   expect(rect.height).toBe(85)
   expect(rect.cut).not.toContain(" C ")
-  const close = layout({ top: "59.9999999999" }).pattern!
+  const close = layout({ top: "59.999999999" }).pattern!
   expect(close.width).toBeCloseTo(rect.width, 7)
   expect(close.height).toBeCloseTo(rect.height, 7)
   expect(close.cut).not.toMatch(/NaN|Infinity/)
@@ -85,6 +85,18 @@ test("converts localized inputs without changing physical dimensions", () => {
     convert({ ...defaults, bottom: "2,54" }, "cm", "in", "de").bottom
   ).toBe("1")
 })
+test("switching units preserves exact tab limits and matching ends", () => {
+  const inches = convert(
+    { ...defaults, top: "60", height: "16" },
+    "mm",
+    "in",
+    "en"
+  )
+  expect(calculate(inches, "in", "en").errors.tab).toBe("wide")
+  const mm = convert(convert(defaults, "mm", "in", "en"), "in", "mm", "en")
+  expect(mm).toEqual(defaults)
+  expect(layout({ ...mm, bottom: "30" }).pattern!.angle).toBe(0)
+})
 test("PDF and SVG declare consistent physical page sizes with and without a tab", async () => {
   for (const tab of ["0", "8"]) {
     const p = layout({ tab }).pattern!
@@ -106,6 +118,10 @@ const edit = (name: string, value: string) =>
 test("updates the preview and removes export actions for bad input", () => {
   render(<Tool messages={m} lang="en" />)
   screen.getByText(m.join)
+  edit(m.bottom, "60.")
+  click("mm")
+  screen.getByDisplayValue("60.")
+  edit(m.bottom, "60")
   edit(m.top, "60")
   screen.getByText(m.wrap)
   click("cm")

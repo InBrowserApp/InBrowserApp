@@ -8,7 +8,7 @@ Parti şapkası için üst çapı sıfır yapın. Abajur veya seramik kalıbı i
 
 PDF ve SVG gerçek ölçüleri kullanır ve şablonun çevresinde 5 mm kenar boşluğu bırakır. Yazdırma penceresinde **Gerçek boyut** veya %100 seçin. Sayfa kâğıdınızdan büyükse örtüşen sayfalar yazdırmak için [PDF'yi Birden Fazla Yaprağa Yazdırma](../pdf-tiler/) aracını kullanın. Kesmeden önce ana doğruyu cetvelle kontrol edin.
 
-Düz dış çizgiyi kesin ve düz kenar kesikli kılavuza gelene kadar malzemeyi sarın. Payı alttan yapıştırın. Kesikli çizgi bir yerleştirme kılavuzudur. Bu çizgiyi kesmeyin ve birleşimin eğrisini koruyun. Kesim makinesi için kılavuzu düzenleyicide kaldırın veya pay genişliğini sıfır yapın. Şablon ince malzeme varsayar. Kalınlık, esneme veya kilin çekmesi için ayrıca pay bırakın.
+Düz dış çizgiyi kesin ve düz kenar kesikli kılavuza gelene kadar malzemeyi sarın. Payı alttan yapıştırın. Kesikli çizgi bir yerleştirme kılavuzudur. Malzemeyi bu çizgi boyunca kesmeyin veya katlamayın. Kesim makinesi için kılavuzu düzenleyicide kaldırın veya pay genişliğini sıfır yapın. Şablon ince malzeme varsayar. Kalınlık, esneme veya kilin çekmesi için ayrıca pay bırakın.
 
 ## Düz açınım nasıl hesaplanır
 

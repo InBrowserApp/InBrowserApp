@@ -8,7 +8,7 @@ Untuk topi pesta, atur diameter atas ke nol. Untuk kap lampu atau pola keramik, 
 
 PDF dan SVG menggunakan ukuran sebenarnya dengan margin 5 mm di sekeliling pola. Pilih **Ukuran sebenarnya** atau 100% pada dialog cetak. Jika halaman lebih besar daripada kertas, gunakan [Cetak PDF di Beberapa Lembar](../pdf-tiler/) untuk mencetak lembar yang saling bertumpuk. Periksa tinggi miring hasil cetak dengan penggaris sebelum memotong.
 
-Potong garis luar utuh dan gulung bahan hingga tepi lurus bertemu garis putus-putus. Rekatkan lidah di bawahnya. Garis putus-putus adalah panduan posisi. Jangan potong garis ini dan pertahankan lengkungan sambungan. Untuk mesin potong, hapus panduan di editor atau atur lebar lidah ke nol. Pola mengasumsikan bahan tipis. Perhitungkan ketebalan, peregangan, atau penyusutan tanah liat secara terpisah.
+Potong garis luar utuh dan gulung bahan hingga tepi lurus bertemu garis putus-putus. Rekatkan lidah di bawahnya. Garis putus-putus adalah panduan posisi. Jangan memotong atau melipat bahan di sepanjang garis ini. Untuk mesin potong, hapus panduan di editor atau atur lebar lidah ke nol. Pola mengasumsikan bahan tipis. Perhitungkan ketebalan, peregangan, atau penyusutan tanah liat secara terpisah.
 
 ## Cara menghitung pola datar
 

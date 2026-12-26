@@ -8,7 +8,7 @@ Per un cappellino da festa, imposta il diametro superiore su zero. Per un paralu
 
 PDF e SVG usano le dimensioni reali con un margine di 5 mm intorno alla sagoma. Seleziona **Dimensioni effettive** o 100% nella finestra di stampa. Se la pagina è più grande del foglio, usa [Stampa PDF su più fogli](../pdf-tiler/) per stampare fogli sovrapposti. Controlla con un righello la generatrice stampata prima di tagliare.
 
-Taglia il contorno continuo e arrotola il materiale fino a far coincidere il bordo dritto con la guida tratteggiata. Incolla la linguetta sotto il bordo. La linea tratteggiata è una guida di posizionamento. Non tagliarla e mantieni curva la giunzione. Per una macchina da taglio, rimuovi la guida nell’editor o imposta la larghezza della linguetta su zero. La sagoma presuppone un materiale sottile. Considera separatamente spessore, elasticità o ritiro dell’argilla.
+Taglia il contorno continuo e arrotola il materiale fino a far coincidere il bordo dritto con la guida tratteggiata. Incolla la linguetta sotto il bordo. La linea tratteggiata è una guida di posizionamento. Non tagliare né piegare il materiale lungo questa linea. Per una macchina da taglio, rimuovi la guida nell’editor o imposta la larghezza della linguetta su zero. La sagoma presuppone un materiale sottile. Considera separatamente spessore, elasticità o ritiro dell’argilla.
 
 ## Come si calcola lo sviluppo piano
 

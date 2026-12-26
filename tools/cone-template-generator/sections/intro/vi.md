@@ -8,7 +8,7 @@
 
 PDF và SVG dùng kích thước thực với lề 5 mm quanh rập. Chọn **Kích thước thực** hoặc 100% trong hộp thoại in. Nếu trang lớn hơn giấy, dùng [Chia PDF để in](../pdf-tiler/) để in các tờ có phần chồng lên nhau. Kiểm tra đường sinh đã in bằng thước trước khi cắt.
 
-Cắt theo đường viền liền và cuộn vật liệu cho đến khi mép thẳng gặp đường dẫn nét đứt. Dán tai ở phía dưới. Nét đứt là đường dẫn định vị. Đừng cắt đường này và hãy giữ đường nối cong. Với máy cắt, xóa đường dẫn trong trình chỉnh sửa hoặc đặt chiều rộng tai dán bằng không. Rập giả định vật liệu mỏng. Hãy tính riêng độ dày, độ giãn hoặc độ co của đất sét.
+Cắt theo đường viền liền và cuộn vật liệu cho đến khi mép thẳng gặp đường dẫn nét đứt. Dán tai ở phía dưới. Nét đứt là đường dẫn định vị. Không cắt hoặc gấp theo đường này. Với máy cắt, xóa đường dẫn trong trình chỉnh sửa hoặc đặt chiều rộng tai dán bằng không. Rập giả định vật liệu mỏng. Hãy tính riêng độ dày, độ giãn hoặc độ co của đất sét.
 
 ## Cách tính rập trải phẳng
 

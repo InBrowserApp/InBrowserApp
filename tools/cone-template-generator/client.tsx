@@ -56,6 +56,7 @@ export default function ConeTemplateGenerator({
               variant={u === unit ? "default" : "outline"}
               aria-pressed={u === unit}
               onClick={() => {
+                if (u === unit) return
                 setValues(convert(values, unit, u, lang))
                 setUnit(u)
               }}

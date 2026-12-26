@@ -2,7 +2,7 @@ import { parseDecimalText } from "@workspace/localized-number"
 
 export const defaults = { bottom: "60", top: "30", height: "75", tab: "8" }
 export type Values = typeof defaults
-export type Unit = "mm" | "cm" | "in"
+export type Unit = keyof typeof scales
 export const scales = { mm: 1, cm: 10, in: 25.4 }
 export type Field = keyof Values
 export const fields = Object.keys(defaults) as Field[]
@@ -17,10 +17,13 @@ export type Pattern = {
   wrap: number
 }
 
-function read(text: string, lang: string) {
+function millimeters(text: string, unit: Unit, lang: string) {
   const raw = text.trim().replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
   const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
-  return parsed.kind === "valid" && !/e/i.test(raw) ? Number(parsed.value) : NaN
+  if (parsed.kind !== "valid" || /e/i.test(raw)) return NaN
+  // Drop conversion noise below the exported path precision so equal ends
+  // stay equal after a round trip through inches.
+  return Number((Number(parsed.value) * scales[unit]).toPrecision(11))
 }
 
 export function convert(values: Values, from: Unit, to: Unit, lang: string) {
@@ -30,9 +33,8 @@ export function convert(values: Values, from: Unit, to: Unit, lang: string) {
   })
   const next = { ...values }
   for (const field of fields) {
-    const n = read(values[field], lang)
-    if (Number.isFinite(n))
-      next[field] = format.format((n * scales[from]) / scales[to])
+    const n = millimeters(values[field], from, lang)
+    if (Number.isFinite(n)) next[field] = format.format(n / scales[to])
   }
   return next
 }
@@ -42,12 +44,12 @@ export function calculate(values: Values, unit: Unit, lang: string) {
     Record<Field, "positive" | "nonnegative" | "range" | "wide" | "overlap">
   > = {}
   function length(field: Field) {
-    const n = read(values[field], lang) * scales[unit]
+    const n = millimeters(values[field], unit, lang)
     const optional = field === "top" || field === "tab"
     if (optional && !values[field].trim()) return 0
-    if (!Number.isFinite(n) || (n < 1 - 1e-10 && !(optional && n === 0)))
+    if (!Number.isFinite(n) || (n < 1 && !(optional && n === 0)))
       errors[field] = optional ? "nonnegative" : "positive"
-    else if (n > 5000 + 1e-7) errors[field] = "range"
+    else if (n > 5000) errors[field] = "range"
     return n
   }
   const bottom = length("bottom"),

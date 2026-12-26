@@ -8,7 +8,7 @@ For a party hat, set the top diameter to zero. For a lampshade or a pottery patt
 
 The PDF and SVG use the actual dimensions with a 5 mm margin around the pattern. Select **Actual size** or 100% in the print dialog. If the page is larger than your paper, use [PDF Tiler](../pdf-tiler/) to print overlapping sheets. Check the printed slant height with a ruler before cutting.
 
-Cut the solid outline and roll the material until the straight edge meets the dashed guide. Glue the tab underneath. The dashed line is a placement guide. Leave it uncut and keep the seam curved. For a cutting machine, remove the guide in your editor or set the tab width to zero. The pattern assumes thin material. Allow separately for thickness, stretch or clay shrinkage.
+Cut the solid outline and roll the material until the straight edge meets the dashed guide. Glue the tab underneath. The dashed line is a placement guide. Do not cut or crease along it. For a cutting machine, remove the guide in your editor or set the tab width to zero. The pattern assumes thin material. Allow separately for thickness, stretch or clay shrinkage.
 
 ## How the flat pattern is calculated
 

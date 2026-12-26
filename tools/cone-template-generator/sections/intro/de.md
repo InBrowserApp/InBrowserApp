@@ -8,7 +8,7 @@ Für einen Partyhut setze den oberen Durchmesser auf null. Für einen Lampenschi
 
 PDF und SVG verwenden die tatsächlichen Maße mit 5 mm Rand um die Vorlage. Wähle im Druckdialog **Originalgröße** oder 100 %. Ist die Seite größer als dein Papier, kannst du sie mit [PDF auf mehrere Blätter drucken](../pdf-tiler/) überlappend ausgeben. Kontrolliere vor dem Schneiden die gedruckte Mantellinie mit einem Lineal.
 
-Schneide an der durchgezogenen Außenlinie und rolle das Material, bis die gerade Kante auf der gestrichelten Markierung liegt. Klebe die Lasche darunter. Die gestrichelte Linie dient als Positionierungshilfe. Schneide sie nicht und halte die Naht gebogen. Entferne für einen Schneideplotter die Markierung im Editor oder setze die Laschenbreite auf null. Die Vorlage geht von dünnem Material aus. Berücksichtige Dicke, Dehnung oder Tonschwund zusätzlich.
+Schneide an der durchgezogenen Außenlinie und rolle das Material, bis die gerade Kante auf der gestrichelten Markierung liegt. Klebe die Lasche darunter. Die gestrichelte Linie dient als Positionierungshilfe. Schneide oder knicke das Material dort nicht. Entferne für einen Schneideplotter die Markierung im Editor oder setze die Laschenbreite auf null. Die Vorlage geht von dünnem Material aus. Berücksichtige Dicke, Dehnung oder Tonschwund zusätzlich.
 
 ## So wird die Abwicklung berechnet
 

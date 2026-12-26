@@ -8,7 +8,7 @@ Para un gorro de fiesta, pon el diámetro superior en cero. Para una pantalla de
 
 El PDF y el SVG usan las medidas reales con un margen de 5 mm alrededor de la plantilla. Selecciona **Tamaño real** o 100 % en el diálogo de impresión. Si la página es mayor que el papel, usa [Imprimir PDF en varias hojas](../pdf-tiler/) para imprimir hojas superpuestas. Comprueba la generatriz impresa con una regla antes de cortar.
 
-Corta el contorno continuo y enrolla el material hasta que el borde recto coincida con la guía discontinua. Pega la pestaña por debajo. La línea discontinua sirve para colocar el borde. No la cortes y mantén curva la unión. Para una máquina de corte, elimina la guía en tu editor o pon el ancho de la pestaña en cero. La plantilla supone un material fino. Ten en cuenta por separado el grosor, la elasticidad o la contracción de la arcilla.
+Corta el contorno continuo y enrolla el material hasta que el borde recto coincida con la guía discontinua. Pega la pestaña por debajo. La línea discontinua sirve para colocar el borde. No cortes ni dobles el material por esa línea. Para una máquina de corte, elimina la guía en tu editor o pon el ancho de la pestaña en cero. La plantilla supone un material fino. Ten en cuenta por separado el grosor, la elasticidad o la contracción de la arcilla.
 
 ## Cómo se calcula la plantilla plana
 

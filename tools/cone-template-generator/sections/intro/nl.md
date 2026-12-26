@@ -8,7 +8,7 @@ Stel de bovendiameter in op nul voor een feesthoedje. Voer voor een lampenkap of
 
 De PDF en SVG gebruiken de werkelijke afmetingen met een marge van 5 mm rond het sjabloon. Kies **Ware grootte** of 100% in het afdrukvenster. Is de pagina groter dan je papier, gebruik dan [PDF opdelen voor afdrukken](../pdf-tiler/) om overlappende vellen te printen. Controleer de geprinte schuine hoogte met een liniaal voordat je gaat snijden.
 
-Snijd langs de doorgetrokken buitenlijn en rol het materiaal tot de rechte rand de stippellijn raakt. Plak de strook eronder vast. De stippellijn is een plaatsingsmarkering. Snijd deze niet door en houd de naad gebogen. Verwijder de markering in je editor voor een snijmachine of stel de breedte van de plakstrook in op nul. Het sjabloon gaat uit van dun materiaal. Houd apart rekening met dikte, rek of krimp van klei.
+Snijd langs de doorgetrokken buitenlijn en rol het materiaal tot de rechte rand de stippellijn raakt. Plak de strook eronder vast. De stippellijn is een plaatsingsmarkering. Snijd of vouw het materiaal niet langs deze lijn. Verwijder de markering in je editor voor een snijmachine of stel de breedte van de plakstrook in op nul. Het sjabloon gaat uit van dun materiaal. Houd apart rekening met dikte, rek of krimp van klei.
 
 ## Zo wordt de uitslag berekend
 

@@ -8,7 +8,7 @@ Sett øvre diameter til null for en festhatt. Angi begge diametrene for å lage 
 
 PDF og SVG bruker de faktiske målene med 5 mm marg rundt malen. Velg **Faktisk størrelse** eller 100 % i utskriftsdialogen. Hvis siden er større enn papiret, kan du bruke [Skriv ut PDF på flere ark](../pdf-tiler/) til å skrive ut overlappende ark. Kontroller den utskrevne skrå høyden med en linjal før du skjærer.
 
-Skjær langs den heltrukne konturen og rull materialet til den rette kanten møter den stiplede markeringen. Lim fliken under kanten. Den stiplede linjen viser plasseringen. Ikke skjær i den, og hold skjøten buet. For en skjæremaskin kan du fjerne markeringen i redigeringsprogrammet eller sette flikbredden til null. Malen forutsetter tynt materiale. Ta separat hensyn til tykkelse, tøyning eller krymping av leire.
+Skjær langs den heltrukne konturen og rull materialet til den rette kanten møter den stiplede markeringen. Lim fliken under kanten. Den stiplede linjen viser plasseringen. Ikke skjær eller brett langs denne linjen. For en skjæremaskin kan du fjerne markeringen i redigeringsprogrammet eller sette flikbredden til null. Malen forutsetter tynt materiale. Ta separat hensyn til tykkelse, tøyning eller krymping av leire.
 
 ## Slik beregnes den utbrettede malen
 

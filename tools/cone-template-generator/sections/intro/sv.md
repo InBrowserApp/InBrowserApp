@@ -8,7 +8,7 @@ Ange noll som övre diameter för en partyhatt. Ange båda diametrarna för att 
 
 PDF och SVG använder de verkliga måtten med 5 mm marginal runt mallen. Välj **Verklig storlek** eller 100 % i utskriftsdialogen. Om sidan är större än papperet kan du använda [Skriv ut PDF på flera ark](../pdf-tiler/) för att skriva ut överlappande ark. Kontrollera den utskrivna sneda höjden med en linjal innan du skär.
 
-Skär längs den heldragna konturen och rulla materialet tills den raka kanten möter den streckade markeringen. Limma fast fliken under kanten. Den streckade linjen visar placeringen. Skär inte i den och håll fogen böjd. För en skärmaskin kan du ta bort markeringen i din editor eller ange noll som flikbredd. Mallen utgår från tunt material. Ta separat hänsyn till tjocklek, töjning eller lerans krympning.
+Skär längs den heldragna konturen och rulla materialet tills den raka kanten möter den streckade markeringen. Limma fast fliken under kanten. Den streckade linjen visar placeringen. Skär eller vik inte längs den linjen. För en skärmaskin kan du ta bort markeringen i din editor eller ange noll som flikbredd. Mallen utgår från tunt material. Ta separat hänsyn till tjocklek, töjning eller lerans krympning.
 
 ## Så beräknas den utbredda mallen
 

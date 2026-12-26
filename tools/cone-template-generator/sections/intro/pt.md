@@ -8,7 +8,7 @@ Para um chapéu de festa, defina o diâmetro superior como zero. Para uma cúpul
 
 O PDF e o SVG usam as medidas reais com uma margem de 5 mm ao redor do molde. Selecione **Tamanho real** ou 100% na janela de impressão. Se a página for maior que o papel, use [Imprimir PDF em várias folhas](../pdf-tiler/) para imprimir folhas sobrepostas. Confira a geratriz impressa com uma régua antes de cortar.
 
-Corte o contorno contínuo e enrole o material até que a borda reta encontre a guia tracejada. Cole a aba por baixo. A linha tracejada serve como guia de posicionamento. Não a corte e mantenha a união curva. Para uma máquina de corte, remova a guia no editor ou defina a largura da aba como zero. O molde pressupõe material fino. Considere separadamente a espessura, a elasticidade ou a retração da argila.
+Corte o contorno contínuo e enrole o material até que a borda reta encontre a guia tracejada. Cole a aba por baixo. A linha tracejada serve como guia de posicionamento. Não corte nem dobre o material ao longo dessa linha. Para uma máquina de corte, remova a guia no editor ou defina a largura da aba como zero. O molde pressupõe material fino. Considere separadamente a espessura, a elasticidade ou a retração da argila.
 
 ## Como o molde plano é calculado
 

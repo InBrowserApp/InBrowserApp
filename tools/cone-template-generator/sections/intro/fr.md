@@ -8,7 +8,7 @@ Pour un chapeau de fête, réglez le diamètre supérieur sur zéro. Pour un aba
 
 Le PDF et le SVG utilisent les dimensions réelles avec une marge de 5 mm autour du patron. Choisissez **Taille réelle** ou 100 % dans la fenêtre d’impression. Si la page dépasse le format du papier, utilisez [Impression PDF en mosaïque](../pdf-tiler/) pour imprimer des feuilles qui se chevauchent. Vérifiez la génératrice imprimée avec une règle avant de découper.
 
-Découpez le contour continu et roulez le matériau jusqu’à placer le bord droit sur le repère en pointillés. Collez la languette dessous. Les pointillés servent de repère de positionnement. Ne les découpez pas et gardez la jonction courbe. Pour une machine de découpe, supprimez le repère dans votre éditeur ou réglez la largeur de la languette sur zéro. Le patron suppose un matériau fin. Prévoyez séparément son épaisseur, son étirement ou le retrait de l’argile.
+Découpez le contour continu et roulez le matériau jusqu’à placer le bord droit sur le repère en pointillés. Collez la languette dessous. Les pointillés servent de repère de positionnement. Ne coupez pas et ne pliez pas le matériau le long de cette ligne. Pour une machine de découpe, supprimez le repère dans votre éditeur ou réglez la largeur de la languette sur zéro. Le patron suppose un matériau fin. Prévoyez séparément son épaisseur, son étirement ou le retrait de l’argile.
 
 ## Calcul du patron à plat
 

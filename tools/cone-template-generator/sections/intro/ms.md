@@ -8,7 +8,7 @@ Untuk topi parti, tetapkan diameter atas kepada sifar. Untuk tudung lampu atau p
 
 PDF dan SVG menggunakan saiz sebenar dengan margin 5 mm di sekeliling pola. Pilih **Saiz sebenar** atau 100% dalam dialog cetak. Jika halaman lebih besar daripada kertas, gunakan [Cetak PDF pada Beberapa Helaian](../pdf-tiler/) untuk mencetak helaian yang bertindih. Periksa tinggi condong yang dicetak dengan pembaris sebelum memotong.
 
-Potong garis luar penuh dan gulung bahan sehingga tepi lurus bertemu panduan putus-putus. Lekatkan lidah di bawahnya. Garis putus-putus ialah panduan kedudukan. Jangan potong garis itu dan kekalkan lengkungan sambungan. Untuk mesin pemotong, buang panduan dalam penyunting atau tetapkan lebar lidah kepada sifar. Pola ini mengandaikan bahan nipis. Ambil kira ketebalan, regangan atau pengecutan tanah liat secara berasingan.
+Potong garis luar penuh dan gulung bahan sehingga tepi lurus bertemu panduan putus-putus. Lekatkan lidah di bawahnya. Garis putus-putus ialah panduan kedudukan. Jangan potong atau lipat bahan di sepanjang garis itu. Untuk mesin pemotong, buang panduan dalam penyunting atau tetapkan lebar lidah kepada sifar. Pola ini mengandaikan bahan nipis. Ambil kira ketebalan, regangan atau pengecutan tanah liat secara berasingan.
 
 ## Cara pola rata dikira
 
