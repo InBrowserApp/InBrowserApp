@@ -1,10 +1,13 @@
 import { cleanup, render, fireEvent, screen } from "@testing-library/react"
-import { afterEach, expect, test } from "vitest"
+import { afterEach, expect, test, vi } from "vitest"
 import Calculator from "./client"
 import { calculate } from "./runway"
 import m from "./messages/en.json"
 
-afterEach(cleanup)
+afterEach(() => {
+  cleanup()
+  vi.unstubAllGlobals()
+})
 function run(
   cash: string,
   inflow: string,
@@ -81,4 +84,22 @@ test("updates only the target plan, recovers and clears", () => {
   click(m.clear)
   expect(screen.queryByText(m.copy)).toBeNull()
   expect(screen.getByText(m.prompt)).toBeDefined()
+})
+
+test("keeps the less-than sign with the amount in right-to-left summaries", async () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Calculator lang="he" messages={m} />)
+  for (const [label, value] of [
+    [m.cash, "0.01"],
+    [m.inflow, "0"],
+    [m.spend, "2"],
+  ] as const) {
+    fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  }
+  fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  await screen.findByText(m.copied)
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("\u2066< 0.01\u2069")
+  )
 })

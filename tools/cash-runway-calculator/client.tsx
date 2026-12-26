@@ -47,7 +47,11 @@ export default function CashRunwayCalculator({
   }
   const headline =
     result && (result.runway ?? (result.burn < 0 ? m.growing : m.steady))
-  const summary = [[m.runway, headline], ...rows]
+  const copiedRunway =
+    result?.runway && (lang === "ar" || lang === "he")
+      ? "\u2066" + result.runway + "\u2069"
+      : headline
+  const summary = [[m.runway, copiedRunway], ...rows]
     .map(([label, value]) => label + ": " + value)
     .join("\n")
   function field(key: keyof Inputs) {
