@@ -239,11 +239,11 @@ export default function TennisScoreboard({
               variant="ghost"
               onClick={() => {
                 remember(previous ? null : board)
-                set({
-                  ...board,
-                  first: previous?.first ?? first,
-                  history: previous?.history ?? "",
-                })
+                set(
+                  previous
+                    ? { ...previous, swapped }
+                    : { ...board, history: "" }
+                )
               }}
             >
               {previous ? <Undo2 /> : <RotateCcw />}

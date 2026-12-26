@@ -22,21 +22,23 @@ export function scoreDisplay(board: Match, m: typeof english) {
         : advantage !== null
           ? m.advantage + " · " + name(advantage)
           : setName(sets.length)
+  // Keep scores in player order when pasted into a right-to-left paragraph.
+  const rtl = /[\p{Script=Arabic}\p{Script=Hebrew}]/u.test(
+    m.format + name(0) + name(1)
+  )
+  const pair = (value: string) => (rtl ? `\u2066${value}\u2069` : value)
+  const player = (i: Player) => (rtl ? `\u2068${name(i)}\u2069` : name(i))
   const summary = [
-    name(0) + " – " + name(1),
-    ...sets.map(
-      ({ games, breaker }, i) =>
-        setName(i + 1) +
-        ": " +
-        games.join("–") +
-        (breaker ? " (" + breaker.join("–") + ")" : "")
-    ),
+    pair(player(0) + " – " + player(1)),
+    ...sets.map(({ games, breaker }, i) => {
+      const result =
+        games.join("–") + (breaker ? " (" + breaker.join("–") + ")" : "")
+      return setName(i + 1) + ": " + pair(result)
+    }),
     ...(finished
       ? [status]
       : [
-          point(0) +
-            "–" +
-            point(1) +
+          pair(point(0) + "–" + point(1)) +
             (tiebreak || deuce || advantage !== null ? " · " + status : ""),
           m.server + " · " + name(server),
         ]),

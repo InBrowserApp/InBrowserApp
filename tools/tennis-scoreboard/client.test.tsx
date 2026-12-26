@@ -9,6 +9,8 @@ import { afterEach, test, expect, vi } from "vitest"
 import Board from "./client"
 import { initial, restore, score } from "./core/tennis"
 import m from "./messages/en.json"
+import ar from "./messages/ar.json"
+import { scoreDisplay } from "./score-display"
 
 const key = "tools:tennis-scoreboard"
 const mount = () => render(<Board messages={m} />)
@@ -80,6 +82,9 @@ test("keeps player identities, serve and points through a swap, reset, undo and 
   expect(fireEvent.keyDown(add, { key: "Tab", repeat: true })).toBe(true)
   fireEvent.click(add)
   click(m.reset)
+  fireEvent.change(screen.getByRole("textbox", { name: m.first }), {
+    target: { value: "Pat" },
+  })
   click(m.swap)
   click(m.switchServer)
   click(m.restore)
@@ -135,3 +140,13 @@ test.each(["getItem", "setItem"])(
     expect(summary()).toContain("15–0")
   }
 )
+
+test("keeps names, sets and points in matching order in RTL summaries", () => {
+  const { summary: copy } = scoreDisplay(
+    { ...initial, names: ["Alex", "سامي"], history: split + breaker + "1" },
+    ar
+  )
+  expect(copy).toContain("\u2066\u2068Alex\u2069 – \u2068سامي\u2069\u2069")
+  expect(copy).toContain("\u20667–6 (8–6)\u2069")
+  expect(copy).toContain("\u20660–15\u2069")
+})
