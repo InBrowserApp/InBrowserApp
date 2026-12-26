@@ -14,6 +14,7 @@ import { openImage } from "./core/image"
 import type english from "./messages/en.json"
 type Messages = Omit<typeof english, "sharpened"> & { processed: string }
 type Filter = {
+  sample?: URL
   initial: number
   neutral?: number
   min?: number
@@ -52,10 +53,9 @@ export default function ImageEditor({
 
   async function open(file?: File) {
     const id = ++sequence.current
-    setImage(null)
     setStatus("loading")
     try {
-      const photo = await openImage(file)
+      const photo = await openImage(file, filter.sample)
       if (id !== sequence.current) return
       setImage({ ...photo, id, name: file?.name ?? m.sampleName })
       setStatus(null)
@@ -71,7 +71,7 @@ export default function ImageEditor({
         labels={m}
         icon={ImageIcon}
         accept="image/png,image/jpeg,image/webp,.png,.jpg,.jpeg,.webp"
-        formats="PNG · JPEG · WebP · ≤ 64 MiB"
+        formats="PNG · JPEG · WebP · ≤ 64 MiB · ≤ 12 MP · ≤ 8192×8192 px"
         onFile={open}
         example={{ label: m.example, onClick: () => open() }}
       />

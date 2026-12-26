@@ -1568,6 +1568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dockerfile-checker",
   },
   {
+    category: "image",
+    name: "文件掃描清理",
+    slug: "document-scan-cleaner",
+  },
+  {
     category: "document",
     name: "壓縮 Word（DOCX）",
     slug: "docx-compressor",

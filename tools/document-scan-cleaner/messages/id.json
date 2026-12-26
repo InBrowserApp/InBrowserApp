@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih gambar",
+  "changeFile": "Ganti gambar",
+  "dropHint": "atau letakkan gambar diam di sini",
+  "privacy": "Gambar tetap berada di browser ini.",
+  "example": "Coba contoh",
+  "loading": "Membaca gambar…",
+  "failed": "Pilih PNG, JPEG, atau WebP diam hingga 12 megapiksel, dengan setiap sisi maksimal 8192 piksel. File dapat berukuran hingga 64 MiB.",
+  "original": "Asli",
+  "actual": "Ukuran sebenarnya",
+  "fit": "Sesuaikan tampilan",
+  "reset": "Reset",
+  "download": "Unduh PNG",
+  "saving": "Menyiapkan PNG…",
+  "saveError": "Gambar tidak dapat dibuat. Coba file yang lebih kecil.",
+  "sampleName": "Contoh kuitansi",
+  "amount": "Sensitivitas teks",
+  "processing": "Membersihkan halaman…",
+  "processed": "Sudah dibersihkan",
+  "hint": "Naikkan sensitivitas untuk teks yang pudar. Turunkan jika muncul bintik pada kertas."
+}

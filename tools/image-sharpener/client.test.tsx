@@ -138,6 +138,18 @@ test("handles malformed and oversized images", async () => {
   await expect(openImage(file)).rejects.toThrow("Image too large")
   expect(source.cleanup).toHaveBeenCalled()
 })
+test("keeps the current edit when a replacement fails to load", async () => {
+  const open = setup()
+  open()
+  await ready()
+  const slider = screen.getByRole("slider")
+  fireEvent.change(slider, { target: { value: "180" } })
+  load.mockRejectedValueOnce(new Error())
+  open()
+  expect((await screen.findByRole("alert")).textContent).toBe(m.failed)
+  expect(screen.getByRole("slider")).toHaveProperty("value", "180")
+  await ready()
+})
 test("does not download a stale export after replacement", async () => {
   const deferred = Promise.withResolvers<Blob>()
   encode.mockReturnValueOnce(deferred.promise)

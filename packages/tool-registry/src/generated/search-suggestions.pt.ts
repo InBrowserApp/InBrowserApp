@@ -1568,6 +1568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dockerfile-checker",
   },
   {
+    category: "image",
+    name: "Limpar digitalização de documentos",
+    slug: "document-scan-cleaner",
+  },
+  {
     category: "document",
     name: "Comprimir Word (DOCX)",
     slug: "docx-compressor",

@@ -320,6 +320,7 @@
     "@tool/docker-compose-validator": "workspace:*",
     "@tool/docker-run-to-compose-converter": "workspace:*",
     "@tool/dockerfile-checker": "workspace:*",
+    "@tool/document-scan-cleaner": "workspace:*",
     "@tool/docx-compressor": "workspace:*",
     "@tool/docx-to-epub-converter": "workspace:*",
     "@tool/docx-to-markdown-converter": "workspace:*",

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Bild auswählen",
+  "changeFile": "Bild wechseln",
+  "dropHint": "oder ein Einzelbild hier ablegen",
+  "privacy": "Dein Bild bleibt in diesem Browser.",
+  "example": "Beispiel ausprobieren",
+  "loading": "Bild wird gelesen…",
+  "failed": "Wähle ein PNG-, JPEG- oder WebP-Einzelbild mit höchstens 12 Megapixeln und 8192 Pixeln pro Seite. Dateien dürfen bis zu 64 MiB groß sein.",
+  "original": "Original",
+  "actual": "Tatsächliche Größe",
+  "fit": "An Ansicht anpassen",
+  "reset": "Zurücksetzen",
+  "download": "PNG herunterladen",
+  "saving": "PNG wird vorbereitet…",
+  "saveError": "Bild konnte nicht erstellt werden. Versuche eine kleinere Datei.",
+  "sampleName": "Beispielbeleg",
+  "amount": "Textempfindlichkeit",
+  "processing": "Seite wird bereinigt…",
+  "processed": "Bereinigt",
+  "hint": "Erhöhe die Empfindlichkeit bei blassem Text. Verringere sie, wenn Punkte auf dem Papier erscheinen."
+}
