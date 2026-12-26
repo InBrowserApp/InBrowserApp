@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aspect-ratio-calculator",
   },
   {
+    category: "math",
+    name: "Máy tính khối lượng bê tông nhựa",
+    slug: "asphalt-calculator",
+  },
+  {
     category: "video",
     name: "Xem trước phụ đề ASS & SSA",
     slug: "ass-subtitle-preview",

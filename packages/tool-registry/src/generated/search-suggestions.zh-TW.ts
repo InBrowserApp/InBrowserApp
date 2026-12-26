@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aspect-ratio-calculator",
   },
   {
+    category: "math",
+    name: "瀝青混凝土用量計算機",
+    slug: "asphalt-calculator",
+  },
+  {
     category: "video",
     name: "ASS 與 SSA 字幕預覽",
     slug: "ass-subtitle-preview",

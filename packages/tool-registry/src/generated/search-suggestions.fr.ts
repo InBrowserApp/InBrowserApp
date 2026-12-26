@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aspect-ratio-calculator",
   },
   {
+    category: "math",
+    name: "Calculateur d’enrobé bitumineux",
+    slug: "asphalt-calculator",
+  },
+  {
     category: "video",
     name: "Aperçu de sous-titres ASS et SSA",
     slug: "ass-subtitle-preview",

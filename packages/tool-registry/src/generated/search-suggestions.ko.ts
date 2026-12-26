@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aspect-ratio-calculator",
   },
   {
+    category: "math",
+    name: "아스콘 물량 계산기",
+    slug: "asphalt-calculator",
+  },
+  {
     category: "video",
     name: "ASS 및 SSA 자막 미리보기",
     slug: "ass-subtitle-preview",

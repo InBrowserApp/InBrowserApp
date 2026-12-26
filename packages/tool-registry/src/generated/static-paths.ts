@@ -5430,6 +5430,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "asphalt-calculator",
+    language: "ar",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "de",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "en",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "es",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "fr",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "he",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "hi",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "id",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "it",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "ja",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "ko",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "ms",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "nl",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "no",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "pl",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "pt",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "ru",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "sv",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "th",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "tr",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "vi",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "asphalt-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "ass-subtitle-preview",
     language: "ar",
   },

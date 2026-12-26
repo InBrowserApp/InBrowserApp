@@ -7893,6 +7893,148 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "asphalt-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "layers",
+    tags: [
+      "asphalt calculator",
+      "asphalt tonnage",
+      "hot mix asphalt",
+      "blacktop",
+      "tarmac",
+      "driveway paving",
+      "asphalt coverage",
+      "pounds per square yard",
+      "compacted thickness",
+      "material cost",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كمية الأسفلت",
+        description:
+          "قدّر كمية الأسفلت بالأطنان وتكلفة رصف طريق أو مدخل سيارة. أدخل وزن حمولة الشاحنة لمعرفة المساحة والطول اللذين يمكنك رصفهما بالسماكة المطلوبة بعد الدمك.",
+      },
+      de: {
+        name: "Asphaltrechner",
+        description:
+          "Berechne Asphaltbedarf und Materialkosten für Einfahrt oder Straße. Ermittle, für welche Fläche und Länge eine Lkw-Ladung nach Verdichtung reicht.",
+      },
+      en: {
+        name: "Asphalt Calculator",
+        description:
+          "Estimate asphalt tonnage and cost for a driveway or road. Enter a truckload weight to find the area and length you can pave at a given compacted thickness.",
+      },
+      es: {
+        name: "Calculadora de asfalto",
+        description:
+          "Calcula las toneladas de asfalto y el coste del material para un acceso o una carretera. Averigua qué superficie y longitud cubre una carga de mezcla.",
+      },
+      fr: {
+        name: "Calculateur d’enrobé bitumineux",
+        description:
+          "Estimez le tonnage et le coût de l’enrobé pour une allée ou une route. Calculez la surface et la longueur couvertes par un chargement après compactage.",
+      },
+      he: {
+        name: "מחשבון כמויות אספלט",
+        description:
+          "חשבו כמה טונות אספלט דרושות לסלילת כביש או שביל גישה ומה עלות החומר. הזינו את משקל האספלט במשאית כדי לראות איזה שטח ואורך אפשר לסלול בעובי הרצוי לאחר ההידוק.",
+      },
+      hi: {
+        name: "डामर की मात्रा का कैलकुलेटर",
+        description:
+          "सड़क या ड्राइववे के लिए डामर की मात्रा और लागत निकालें। ट्रक में लदे मिश्रण का वज़न भरें और तय मोटाई पर बनने वाली सड़क का क्षेत्रफल और लंबाई जानें।",
+      },
+      id: {
+        name: "Kalkulator Kebutuhan Aspal",
+        description:
+          "Hitung tonase campuran aspal dan biaya bahan dari luas atau panjang dan lebar jalan. Masukkan berat muatan truk dan tebal padat untuk mengetahui luas serta panjang jalan yang bisa diaspal.",
+      },
+      it: {
+        name: "Calcolo quantità di asfalto",
+        description:
+          "Stima quante tonnellate di asfalto servono e quanto costa il materiale. Calcola la superficie e la lunghezza che puoi asfaltare con un carico.",
+      },
+      ja: {
+        name: "アスファルト合材の必要量計算ツール",
+        description:
+          "舗装面積や道路の長さと幅から、アスファルト合材の必要トン数と材料費を見積もります。トラックの積載量と仕上がり厚から施工できる面積と延長も計算できます。",
+      },
+      ko: {
+        name: "아스콘 물량 계산기",
+        description:
+          "도로의 길이와 폭 또는 포장 면적으로 아스콘 소요량과 자재비를 계산하세요. 덤프트럭 한 대에 실린 중량과 다짐 후 두께로 포장 가능한 면적과 길이도 구할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Keperluan Asfalt",
+        description:
+          "Anggarkan berat campuran asfalt dalam tan dan kos bahan berdasarkan keluasan atau ukuran jalan. Masukkan berat muatan lori dan ketebalan selepas pemadatan untuk mengira keluasan dan panjang jalan yang boleh diturap.",
+      },
+      nl: {
+        name: "Asfaltcalculator",
+        description:
+          "Bereken hoeveel ton asfalt je nodig hebt en wat het materiaal kost. Bekijk welke oppervlakte en lengte je met één vracht kunt asfalteren.",
+      },
+      no: {
+        name: "Asfaltkalkulator",
+        description:
+          "Beregn mengden asfalt og materialkostnaden for en innkjørsel eller vei. Se hvor stort areal og hvor lang strekning du kan asfaltere med ett lass.",
+      },
+      pl: {
+        name: "Kalkulator asfaltu",
+        description:
+          "Oblicz tonaż i koszt asfaltu na drogę lub podjazd. Podaj masę ładunku, aby sprawdzić, na jaką powierzchnię i długość pasa wystarczy mieszanki.",
+      },
+      pt: {
+        name: "Calculadora de asfalto",
+        description:
+          "Estime a quantidade e o custo da massa asfáltica. Veja que área e extensão de via uma carga cobre para a espessura compactada escolhida.",
+      },
+      ru: {
+        name: "Калькулятор асфальта",
+        description:
+          "Узнайте, сколько тонн асфальта нужно для дороги или подъезда к дому и во сколько обойдётся смесь. По массе груза рассчитайте площадь и длину укладки.",
+      },
+      sv: {
+        name: "Asfaltkalkylator",
+        description:
+          "Beräkna asfaltbehov och materialkostnad för en uppfart eller väg. Se hur stor yta och hur lång sträcka ett lass räcker till efter packning.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณแอสฟัลต์คอนกรีต",
+        description:
+          "คำนวณปริมาณแอสฟัลต์คอนกรีตเป็นตันและค่าวัสดุจากพื้นที่หรือขนาดถนน ระบุน้ำหนักวัสดุหนึ่งเที่ยวและความหนาหลังบดอัดเพื่อหาพื้นที่และระยะทางที่ปูได้",
+      },
+      tr: {
+        name: "Asfalt Tonajı Hesaplama",
+        description:
+          "Yol veya araç girişi için asfalt tonajını ve maliyetini hesaplayın. Yükün ağırlığını girerek kaç metrekareye ve kaç metre yola yeteceğini öğrenin.",
+      },
+      vi: {
+        name: "Máy tính khối lượng bê tông nhựa",
+        description:
+          "Tính số tấn bê tông nhựa và chi phí vật liệu theo diện tích hoặc chiều dài và chiều rộng mặt đường. Nhập khối lượng một xe và chiều dày sau lu lèn để tính diện tích và chiều dài rải được.",
+      },
+      "zh-CN": {
+        name: "沥青混合料用量计算器",
+        description:
+          "按道路长宽或摊铺面积、压实厚度和密度估算沥青混合料吨数及材料费。也可输入一车料的净重，反算可铺面积和长度。",
+      },
+      "zh-TW": {
+        name: "瀝青混凝土用量計算機",
+        description:
+          "依道路長寬或鋪築面積、壓實厚度及密度估算瀝青混凝土噸數與材料費。也能輸入一車料的淨重，換算可鋪面積與長度。",
+      },
+    },
+    relatedGroups: ["construction-materials"],
+    relatedTools: [
+      "gravel-calculator",
+      "area-calculator",
+      "concrete-calculator",
+      "density-calculator",
+    ],
+  },
+  {
     slug: "ass-subtitle-preview",
     category: "video",
     secondaryCategories: ["text"],
@@ -176222,6 +176364,148 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "image-cropper",
       "video-cropper",
       "screen-size-ppi-calculator",
+    ],
+  },
+  "asphalt-calculator": {
+    slug: "asphalt-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "layers",
+    tags: [
+      "asphalt calculator",
+      "asphalt tonnage",
+      "hot mix asphalt",
+      "blacktop",
+      "tarmac",
+      "driveway paving",
+      "asphalt coverage",
+      "pounds per square yard",
+      "compacted thickness",
+      "material cost",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كمية الأسفلت",
+        description:
+          "قدّر كمية الأسفلت بالأطنان وتكلفة رصف طريق أو مدخل سيارة. أدخل وزن حمولة الشاحنة لمعرفة المساحة والطول اللذين يمكنك رصفهما بالسماكة المطلوبة بعد الدمك.",
+      },
+      de: {
+        name: "Asphaltrechner",
+        description:
+          "Berechne Asphaltbedarf und Materialkosten für Einfahrt oder Straße. Ermittle, für welche Fläche und Länge eine Lkw-Ladung nach Verdichtung reicht.",
+      },
+      en: {
+        name: "Asphalt Calculator",
+        description:
+          "Estimate asphalt tonnage and cost for a driveway or road. Enter a truckload weight to find the area and length you can pave at a given compacted thickness.",
+      },
+      es: {
+        name: "Calculadora de asfalto",
+        description:
+          "Calcula las toneladas de asfalto y el coste del material para un acceso o una carretera. Averigua qué superficie y longitud cubre una carga de mezcla.",
+      },
+      fr: {
+        name: "Calculateur d’enrobé bitumineux",
+        description:
+          "Estimez le tonnage et le coût de l’enrobé pour une allée ou une route. Calculez la surface et la longueur couvertes par un chargement après compactage.",
+      },
+      he: {
+        name: "מחשבון כמויות אספלט",
+        description:
+          "חשבו כמה טונות אספלט דרושות לסלילת כביש או שביל גישה ומה עלות החומר. הזינו את משקל האספלט במשאית כדי לראות איזה שטח ואורך אפשר לסלול בעובי הרצוי לאחר ההידוק.",
+      },
+      hi: {
+        name: "डामर की मात्रा का कैलकुलेटर",
+        description:
+          "सड़क या ड्राइववे के लिए डामर की मात्रा और लागत निकालें। ट्रक में लदे मिश्रण का वज़न भरें और तय मोटाई पर बनने वाली सड़क का क्षेत्रफल और लंबाई जानें।",
+      },
+      id: {
+        name: "Kalkulator Kebutuhan Aspal",
+        description:
+          "Hitung tonase campuran aspal dan biaya bahan dari luas atau panjang dan lebar jalan. Masukkan berat muatan truk dan tebal padat untuk mengetahui luas serta panjang jalan yang bisa diaspal.",
+      },
+      it: {
+        name: "Calcolo quantità di asfalto",
+        description:
+          "Stima quante tonnellate di asfalto servono e quanto costa il materiale. Calcola la superficie e la lunghezza che puoi asfaltare con un carico.",
+      },
+      ja: {
+        name: "アスファルト合材の必要量計算ツール",
+        description:
+          "舗装面積や道路の長さと幅から、アスファルト合材の必要トン数と材料費を見積もります。トラックの積載量と仕上がり厚から施工できる面積と延長も計算できます。",
+      },
+      ko: {
+        name: "아스콘 물량 계산기",
+        description:
+          "도로의 길이와 폭 또는 포장 면적으로 아스콘 소요량과 자재비를 계산하세요. 덤프트럭 한 대에 실린 중량과 다짐 후 두께로 포장 가능한 면적과 길이도 구할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Keperluan Asfalt",
+        description:
+          "Anggarkan berat campuran asfalt dalam tan dan kos bahan berdasarkan keluasan atau ukuran jalan. Masukkan berat muatan lori dan ketebalan selepas pemadatan untuk mengira keluasan dan panjang jalan yang boleh diturap.",
+      },
+      nl: {
+        name: "Asfaltcalculator",
+        description:
+          "Bereken hoeveel ton asfalt je nodig hebt en wat het materiaal kost. Bekijk welke oppervlakte en lengte je met één vracht kunt asfalteren.",
+      },
+      no: {
+        name: "Asfaltkalkulator",
+        description:
+          "Beregn mengden asfalt og materialkostnaden for en innkjørsel eller vei. Se hvor stort areal og hvor lang strekning du kan asfaltere med ett lass.",
+      },
+      pl: {
+        name: "Kalkulator asfaltu",
+        description:
+          "Oblicz tonaż i koszt asfaltu na drogę lub podjazd. Podaj masę ładunku, aby sprawdzić, na jaką powierzchnię i długość pasa wystarczy mieszanki.",
+      },
+      pt: {
+        name: "Calculadora de asfalto",
+        description:
+          "Estime a quantidade e o custo da massa asfáltica. Veja que área e extensão de via uma carga cobre para a espessura compactada escolhida.",
+      },
+      ru: {
+        name: "Калькулятор асфальта",
+        description:
+          "Узнайте, сколько тонн асфальта нужно для дороги или подъезда к дому и во сколько обойдётся смесь. По массе груза рассчитайте площадь и длину укладки.",
+      },
+      sv: {
+        name: "Asfaltkalkylator",
+        description:
+          "Beräkna asfaltbehov och materialkostnad för en uppfart eller väg. Se hur stor yta och hur lång sträcka ett lass räcker till efter packning.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณแอสฟัลต์คอนกรีต",
+        description:
+          "คำนวณปริมาณแอสฟัลต์คอนกรีตเป็นตันและค่าวัสดุจากพื้นที่หรือขนาดถนน ระบุน้ำหนักวัสดุหนึ่งเที่ยวและความหนาหลังบดอัดเพื่อหาพื้นที่และระยะทางที่ปูได้",
+      },
+      tr: {
+        name: "Asfalt Tonajı Hesaplama",
+        description:
+          "Yol veya araç girişi için asfalt tonajını ve maliyetini hesaplayın. Yükün ağırlığını girerek kaç metrekareye ve kaç metre yola yeteceğini öğrenin.",
+      },
+      vi: {
+        name: "Máy tính khối lượng bê tông nhựa",
+        description:
+          "Tính số tấn bê tông nhựa và chi phí vật liệu theo diện tích hoặc chiều dài và chiều rộng mặt đường. Nhập khối lượng một xe và chiều dày sau lu lèn để tính diện tích và chiều dài rải được.",
+      },
+      "zh-CN": {
+        name: "沥青混合料用量计算器",
+        description:
+          "按道路长宽或摊铺面积、压实厚度和密度估算沥青混合料吨数及材料费。也可输入一车料的净重，反算可铺面积和长度。",
+      },
+      "zh-TW": {
+        name: "瀝青混凝土用量計算機",
+        description:
+          "依道路長寬或鋪築面積、壓實厚度及密度估算瀝青混凝土噸數與材料費。也能輸入一車料的淨重，換算可鋪面積與長度。",
+      },
+    },
+    relatedGroups: ["construction-materials"],
+    relatedTools: [
+      "gravel-calculator",
+      "area-calculator",
+      "concrete-calculator",
+      "density-calculator",
     ],
   },
   "ass-subtitle-preview": {

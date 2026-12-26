@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aspect-ratio-calculator",
   },
   {
+    category: "math",
+    name: "डामर की मात्रा का कैलकुलेटर",
+    slug: "asphalt-calculator",
+  },
+  {
     category: "video",
     name: "ASS और SSA उपशीर्षक प्रीव्यू",
     slug: "ass-subtitle-preview",
