@@ -161519,6 +161519,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "type-scale-calculator",
+    category: "web",
+    icon: "a-large-small",
+    tags: [
+      "type scale calculator",
+      "typography scale generator",
+      "modular scale",
+      "font size",
+      "CSS variables",
+      "rem",
+      "px",
+      "heading sizes",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تدرّج أحجام الخط",
+        description:
+          "أنشئ تدرّجًا لأحجام الخط من حجم أساسي ونسبة ثابتة. عاين نصك بكل حجم، وقارن القيم بوحدتي px وrem، وانسخ متغيّرات CSS لتصميمك.",
+      },
+      de: {
+        name: "Schriftgrößen-Rechner für Typografie",
+        description:
+          "Erstelle eine typografische Skala aus Basisgröße und Skalierungsfaktor. Sieh dir deinen Text in jeder Größe an, vergleiche px mit rem und kopiere die CSS-Variablen.",
+      },
+      en: {
+        name: "Type Scale Calculator",
+        description:
+          "Build a typography scale from a base font size and ratio. Preview your text at each size, compare px and rem, and copy CSS variables for your design.",
+      },
+      es: {
+        name: "Calculadora de escala tipográfica",
+        description:
+          "Crea una escala tipográfica a partir de un tamaño de fuente base y un factor de escala. Previsualiza el texto, compara px y rem y copia las variables CSS.",
+      },
+      fr: {
+        name: "Calculateur d’échelle typographique",
+        description:
+          "Créez une échelle typographique à partir d’une taille de base et d’un ratio. Prévisualisez votre texte à chaque taille, comparez les px et les rem et copiez les variables CSS.",
+      },
+      he: {
+        name: "מחשבון סולם גדלי גופן",
+        description:
+          "צרו סולם גדלים לפי גודל גופן בסיסי ויחס קבוע. צפו בטקסט בכל גודל, השוו בין ערכים ביחידות px ו־rem והעתיקו משתני CSS לעיצוב שלכם.",
+      },
+      hi: {
+        name: "फ़ॉन्ट साइज़ स्केल कैलकुलेटर",
+        description:
+          "बेस फ़ॉन्ट साइज़ और अनुपात से टाइपोग्राफ़ी स्केल बनाएँ। हर साइज़ में अपना टेक्स्ट देखें, px और rem की तुलना करें और CSS वेरिएबल कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Skala Tipografi",
+        description:
+          "Buat skala tipografi dari ukuran font dasar dan rasio. Pratinjau teks di setiap ukuran, bandingkan nilai px dan rem, lalu salin variabel CSS untuk desain Anda.",
+      },
+      it: {
+        name: "Calcolatore di scala tipografica",
+        description:
+          "Crea una scala tipografica a partire dalla dimensione di base del testo e da un rapporto. Visualizza il testo a ogni dimensione, confronta px e rem e copia le variabili CSS.",
+      },
+      ja: {
+        name: "タイプスケール計算ツール",
+        description:
+          "基準のフォントサイズと倍率から、Web デザイン用のタイプスケールを作成。各サイズでテキストをプレビューし、px と rem の値を比較して CSS 変数をコピーできます。",
+      },
+      ko: {
+        name: "타입 스케일 계산기",
+        description:
+          "기준 글자 크기와 배율로 웹 타이포그래피 스케일을 만드세요. 단계별로 문구를 미리 보고 px과 rem 값을 비교한 뒤 CSS 변수를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Skala Tipografi",
+        description:
+          "Bina skala tipografi berdasarkan saiz fon asas dan nisbah. Pratonton teks pada setiap saiz, bandingkan nilai px dan rem, kemudian salin pemboleh ubah CSS.",
+      },
+      nl: {
+        name: "Typografische schaal berekenen",
+        description:
+          "Maak een typografische schaal met een basislettergrootte en een schaalfactor. Bekijk je tekst in elk formaat, vergelijk px en rem en kopieer de CSS-variabelen.",
+      },
+      no: {
+        name: "Kalkulator for typografisk skala",
+        description:
+          "Lag en typografisk skala ut fra en grunnstørrelse og en skaleringsfaktor. Se teksten i hver størrelse, sammenlign px og rem og kopier CSS-variablene.",
+      },
+      pl: {
+        name: "Kalkulator skali typograficznej",
+        description:
+          "Utwórz skalę typograficzną na podstawie bazowego rozmiaru pisma i mnożnika. Zobacz tekst w każdym rozmiarze, porównaj px i rem i skopiuj zmienne CSS.",
+      },
+      pt: {
+        name: "Calculadora de escala tipográfica",
+        description:
+          "Crie uma escala tipográfica a partir do tamanho base da fonte e de uma razão. Veja seu texto em cada tamanho, compare px e rem e copie as variáveis CSS.",
+      },
+      ru: {
+        name: "Калькулятор типографической шкалы",
+        description:
+          "Постройте шкалу размеров шрифта по базовому размеру и коэффициенту. Оцените текст в каждом размере, сравните значения в px и rem и скопируйте CSS-переменные.",
+      },
+      sv: {
+        name: "Kalkylator för typografisk skala",
+        description:
+          "Skapa en typografisk skala utifrån en grundstorlek och en skalfaktor. Förhandsgranska texten i varje storlek, jämför px och rem och kopiera CSS-variablerna.",
+      },
+      th: {
+        name: "เครื่องคำนวณสเกลขนาดตัวอักษร",
+        description:
+          "กำหนดขนาดตัวอักษรเริ่มต้นและอัตราส่วนเพื่อสร้างชุดขนาดตัวอักษรสำหรับเว็บไซต์ ดูตัวอย่างข้อความทุกขนาด เปรียบเทียบค่า px กับ rem และคัดลอกตัวแปร CSS",
+      },
+      tr: {
+        name: "Tipografi Ölçeği Hesaplama",
+        description:
+          "Temel yazı boyutu ve ölçek oranıyla tipografik bir ölçek oluşturun. Metni her boyutta önizleyin, px ve rem değerlerini karşılaştırın ve CSS değişkenlerini kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tính thang cỡ chữ",
+        description:
+          "Tạo thang cỡ chữ từ cỡ chữ cơ sở và tỷ lệ giữa các bậc. Xem trước văn bản ở từng cỡ, so sánh giá trị px và rem rồi sao chép các biến CSS.",
+      },
+      "zh-CN": {
+        name: "字号比例计算器",
+        description:
+          "根据基准字号和缩放比例生成网页排版的字号阶梯。逐级预览同一段文字的显示效果，对照 px 和 rem 数值，一键复制 CSS 变量。",
+      },
+      "zh-TW": {
+        name: "字級比例計算機",
+        description:
+          "依基準字級與縮放比例建立網頁排版的字級階層。預覽同一段文字在各字級的效果，比較 px 和 rem 數值，並複製 CSS 變數。",
+      },
+    },
+  },
+  {
     slug: "typing-speed-test",
     category: "text",
     secondaryCategories: ["device"],

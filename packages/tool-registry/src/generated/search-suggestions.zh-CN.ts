@@ -6208,6 +6208,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "txt-to-epub-converter",
   },
   {
+    category: "web",
+    name: "字号比例计算器",
+    slug: "type-scale-calculator",
+  },
+  {
     category: "text",
     name: "打字速度测试",
     slug: "typing-speed-test",

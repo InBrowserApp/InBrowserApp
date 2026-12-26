@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de escala tipográfica",
+  "description": "Crea una escala tipográfica a partir de un tamaño de fuente base y un factor de escala. Previsualiza el texto, compara px y rem y copia las variables CSS."
+}

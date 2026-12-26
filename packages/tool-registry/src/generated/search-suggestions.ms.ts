@@ -6208,6 +6208,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "txt-to-epub-converter",
   },
   {
+    category: "web",
+    name: "Kalkulator Skala Tipografi",
+    slug: "type-scale-calculator",
+  },
+  {
     category: "text",
     name: "Ujian Kelajuan Menaip",
     slug: "typing-speed-test",

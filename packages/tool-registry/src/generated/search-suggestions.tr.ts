@@ -6208,6 +6208,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "txt-to-epub-converter",
   },
   {
+    category: "web",
+    name: "Tipografi Ölçeği Hesaplama",
+    slug: "type-scale-calculator",
+  },
+  {
     category: "text",
     name: "Yazma Hızı Testi",
     slug: "typing-speed-test",

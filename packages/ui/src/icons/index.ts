@@ -67,6 +67,7 @@ export {
   Coins,
   Dices,
   CaseSensitive,
+  ALargeSmall,
   Check,
   ChevronDown,
   HardDrive,

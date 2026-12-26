@@ -6208,6 +6208,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "txt-to-epub-converter",
   },
   {
+    category: "web",
+    name: "Kalkylator för typografisk skala",
+    slug: "type-scale-calculator",
+  },
+  {
     category: "text",
     name: "Testa skrivhastighet",
     slug: "typing-speed-test",
