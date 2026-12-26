@@ -21453,6 +21453,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "candle-wax-calculator",
+    category: "math",
+    icon: "droplets",
+    tags: [
+      "candle wax calculator",
+      "fragrance oil calculator",
+      "fragrance load",
+      "candle making",
+      "candle batch",
+      "soy wax",
+      "scented candles",
+      "fill weight",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة شمع الشموع والزيت العطري",
+        description:
+          "احسب وزن الشمع والزيت العطري لكل شمعة وللدفعة كاملة. أدخل وزن التعبئة الصافي واختر احتساب النسبة من وزن الشمع أو الخليط النهائي.",
+      },
+      de: {
+        name: "Wachs- und Duftölrechner für Kerzen",
+        description:
+          "Berechne die Menge an Wachs und Duftöl pro Kerze und für die ganze Charge. Wähle, ob sich der Duftölanteil auf das Wachs oder die fertige Mischung bezieht.",
+      },
+      en: {
+        name: "Candle Wax & Fragrance Calculator",
+        description:
+          "Calculate wax and fragrance oil weights per candle and for a full batch. Enter the net fill weight and choose a percentage of wax or of the finished blend.",
+      },
+      es: {
+        name: "Calculadora de cera y fragancia para velas",
+        description:
+          "Calcula los pesos de cera y aceite aromático por vela y para todo el lote. Introduce el peso neto de llenado y elige un porcentaje de la cera o de la mezcla final.",
+      },
+      fr: {
+        name: "Calculateur de cire et de parfum pour bougies",
+        description:
+          "Calculez les masses de cire et de parfum par bougie et pour toute la série. Choisissez un dosage basé sur la masse de cire ou sur celle du mélange fini.",
+      },
+      he: {
+        name: "מחשבון שעווה ושמן ריחני לנרות",
+        description:
+          "חשבו את משקל השעווה והשמן הריחני לכל נר ולכל הכמות. הזינו משקל מילוי נטו ובחרו אם האחוז מחושב ממשקל השעווה או מהתערובת הסופית.",
+      },
+      hi: {
+        name: "मोमबत्ती वैक्स और खुशबूदार तेल कैलकुलेटर",
+        description:
+          "हर मोमबत्ती और पूरे बैच के लिए वैक्स और खुशबूदार तेल का वजन निकालें। भराव का शुद्ध वजन डालें और प्रतिशत का आधार वैक्स या तैयार मिश्रण चुनें।",
+      },
+      id: {
+        name: "Kalkulator Wax dan Minyak Pewangi Lilin",
+        description:
+          "Hitung berat wax dan minyak pewangi untuk satu lilin dan seluruh batch. Pilih persentase berdasarkan berat wax atau campuran akhir.",
+      },
+      it: {
+        name: "Calcolatore di cera e fragranza per candele",
+        description:
+          "Calcola i pesi di cera e olio profumato per candela e per l’intero lotto. Inserisci il peso netto di riempimento e scegli una percentuale della cera o della miscela finale.",
+      },
+      ja: {
+        name: "キャンドルのワックス・香料計算機",
+        description:
+          "キャンドルの充填重量から、1個分と全体のワックス・香料の重量を計算。香料の割合はワックス重量または完成ブレンド重量を基準に選べます。",
+      },
+      ko: {
+        name: "캔들 왁스·향료 계산기",
+        description:
+          "캔들 1개와 전체 배치에 필요한 왁스와 프래그런스 오일의 무게를 계산하세요. 향료 비율의 기준으로 왁스 또는 완성 혼합물의 무게를 선택할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Lilin: Wax dan Minyak Pewangi",
+        description:
+          "Kira berat wax dan minyak pewangi bagi setiap lilin dan seluruh kelompok. Pilih peratus berdasarkan berat wax atau campuran siap.",
+      },
+      nl: {
+        name: "Calculator voor kaarsenwas en geurolie",
+        description:
+          "Bereken het gewicht van was en geurolie per kaars en voor een hele batch. Vul het netto vulgewicht in en kies een percentage van de was of het kant-en-klare mengsel.",
+      },
+      no: {
+        name: "Kalkulator for lysvoks og duftolje",
+        description:
+          "Beregn vekten av voks og duftolje per lys og for hele satsen. Oppgi netto fyllevekt og velg prosent av voksen eller den ferdige blandingen.",
+      },
+      pl: {
+        name: "Kalkulator wosku i olejku zapachowego do świec",
+        description:
+          "Oblicz masę wosku i olejku zapachowego na jedną świecę i całą partię. Podaj masę wypełnienia netto i wybierz procent masy wosku lub gotowej mieszanki.",
+      },
+      pt: {
+        name: "Calculadora de cera e essência para velas",
+        description:
+          "Calcule os pesos de cera e óleo aromático por vela e para o lote inteiro. Informe o peso líquido de enchimento e escolha uma porcentagem da cera ou da mistura final.",
+      },
+      ru: {
+        name: "Калькулятор воска и ароматизатора для свечей",
+        description:
+          "Рассчитайте вес воска и ароматической отдушки для одной свечи и всей партии. Укажите чистый вес наполнения и выберите, от чего считать процент: от воска или готовой смеси.",
+      },
+      sv: {
+        name: "Kalkylator för ljusvax och doftolja",
+        description:
+          "Beräkna vikten av vax och doftolja per ljus och för hela satsen. Ange fyllnadens nettovikt och välj procent av vaxet eller av den färdiga blandningen.",
+      },
+      th: {
+        name: "เครื่องคำนวณไขและน้ำหอมสำหรับเทียน",
+        description:
+          "คำนวณน้ำหนักไขและน้ำมันหอมสำหรับเทียนแต่ละเล่มและทั้งชุด เลือกคิดเปอร์เซ็นต์จากน้ำหนักไขหรือน้ำหนักส่วนผสมสำเร็จ",
+      },
+      tr: {
+        name: "Mum Wax ve Esans Hesaplama",
+        description:
+          "Mum başına ve tüm parti için wax ve esans ağırlığını hesaplayın. Net dolum ağırlığını girin; yüzdeyi wax veya hazır karışım ağırlığına göre seçin.",
+      },
+      vi: {
+        name: "Công cụ tính sáp và hương liệu làm nến",
+        description:
+          "Tính khối lượng sáp và dầu thơm cho từng cây nến và cả mẻ. Chọn tỷ lệ phần trăm theo khối lượng sáp hoặc hỗn hợp hoàn thành.",
+      },
+      "zh-CN": {
+        name: "蜡烛用蜡量与香精用量计算器",
+        description:
+          "输入蜡烛数量、每支的混合物重量和香精比例，计算单支及整批所需的蜡和香精用量。香精比例可按蜡重或蜡与香精的总重计算。",
+      },
+      "zh-TW": {
+        name: "蠟燭蠟量與香氛油計算機",
+        description:
+          "依每顆蠟燭的淨填充重量，計算單顆與整批所需的蠟和香氛油重量。香氛比例可選擇以蠟重或完成混合物重量為基準。",
+      },
+    },
+  },
+  {
     slug: "capacitor-code-calculator",
     category: "science",
     secondaryCategories: ["developer"],

@@ -823,6 +823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camt-to-csv-converter",
   },
   {
+    category: "math",
+    name: "मोमबत्ती वैक्स और खुशबूदार तेल कैलकुलेटर",
+    slug: "candle-wax-calculator",
+  },
+  {
     category: "science",
     name: "संधारित्र कोड कैलकुलेटर",
     slug: "capacitor-code-calculator",

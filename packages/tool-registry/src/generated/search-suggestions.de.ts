@@ -823,6 +823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camt-to-csv-converter",
   },
   {
+    category: "math",
+    name: "Wachs- und Duftölrechner für Kerzen",
+    slug: "candle-wax-calculator",
+  },
+  {
     category: "science",
     name: "Kondensatorcode-Rechner",
     slug: "capacitor-code-calculator",

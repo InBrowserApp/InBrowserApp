@@ -171,6 +171,7 @@
     "@tool/calories-burned-calculator": "workspace:*",
     "@tool/camera": "workspace:*",
     "@tool/camt-to-csv-converter": "workspace:*",
+    "@tool/candle-wax-calculator": "workspace:*",
     "@tool/capacitor-code-calculator": "workspace:*",
     "@tool/capo-chord-transposer": "workspace:*",
     "@tool/car-lease-calculator": "workspace:*",
