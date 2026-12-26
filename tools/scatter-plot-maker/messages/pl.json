@@ -1,0 +1,22 @@
+{
+  "title": "Tytuł wykresu (opcjonalnie)",
+  "data": "Dane X i Y",
+  "hint": "Wklej dwie kolumny z wartościami X i Y. Dodaj trzecią, aby pogrupować punkty. Oddziel kolumny tabulatorami, przecinkami lub średnikami.",
+  "sampleTitle": "Odległość i czas przejazdu",
+  "sample": "Odległość (km),Czas (min),Trasa\n1,6,A\n2,8,A\n3,12,A\n5,15,A\n6,21,A\n8,23,A\n9,28,A\n1,9,B\n2,14,B\n4,20,B\n5,24,B\n7,30,B\n8,36,B\n10,39,B",
+  "names": "Pierwszy wiersz zawiera nazwy kolumn",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "zero": "Uwzględnij zero na obu osiach",
+  "chart": "Wykres punktowy",
+  "count": "Liczba punktów na wykresie: {count}",
+  "png": "Pobierz PNG",
+  "svg": "Pobierz SVG",
+  "empty": "Wpisz co najmniej dwa wiersze współrzędnych, aby utworzyć wykres punktowy.",
+  "header": "Podaj dwie lub trzy nazwy kolumn. Jeśli pierwszy wiersz zawiera liczby, wyłącz opcję nazw kolumn.",
+  "invalid": "Sprawdź wiersz {row}. Podaj dwie liczby, a jeśli używasz grup, także nazwę grupy. Użyj maksymalnie 9 cyfr przed przecinkiem i 4 po nim. Pomiń separatory tysięcy.",
+  "groups": "Użyj maksymalnie czterech grup.",
+  "limit": "Wprowadź 2–500 wierszy danych. Limit znaków wynosi 24 na etykietę, 45 na tytuł i 50 000 na wszystkie dane.",
+  "format": "Sprawdź separatory i cudzysłowy w tabeli.",
+  "failed": "Nie udało się pobrać wykresu. Spróbuj użyć drugiego formatu."
+}

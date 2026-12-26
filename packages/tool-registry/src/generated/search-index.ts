@@ -143999,6 +143999,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "scatter-plot-maker",
+    category: "diagram",
+    secondaryCategories: ["math", "spreadsheet"],
+    icon: "chart-scatter",
+    tags: [
+      "scatter plot maker",
+      "scatterplot generator",
+      "XY graph",
+      "scatter chart",
+      "scatter diagram",
+      "plot points",
+      "grouped scatter plot",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء مخطط مبعثر",
+        description:
+          "ألصق قيم X وY من جدول بيانات أو ملف CSV لإنشاء مخطط مبعثر. سمِّ المحورين وقارن المجموعات باللون والشكل ثم نزّل الرسم بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Streudiagramm erstellen",
+        description:
+          "Erstelle ein Streudiagramm aus X- und Y-Werten einer Tabelle oder CSV-Datei. Beschrifte die Achsen, vergleiche Gruppen nach Farbe und Form und lade das Diagramm als PNG oder SVG herunter.",
+      },
+      en: {
+        name: "Scatter Plot Maker",
+        description:
+          "Paste X and Y values from a spreadsheet or CSV to make a scatter plot. Label the axes, compare groups by color and shape, and download a PNG or SVG.",
+      },
+      es: {
+        name: "Generador de gráficos de dispersión",
+        description:
+          "Pega valores X e Y de una hoja de cálculo o un CSV. Nombra los ejes, compara grupos por color y forma y descarga el gráfico de dispersión en PNG o SVG.",
+      },
+      fr: {
+        name: "Créer un nuage de points",
+        description:
+          "Collez les valeurs X et Y d’un tableur ou d’un fichier CSV. Nommez les axes, comparez les groupes par couleur et par forme et téléchargez le nuage de points en PNG ou SVG.",
+      },
+      he: {
+        name: "יצירת תרשים פיזור",
+        description:
+          "הדביקו ערכי X ו־Y מגיליון אלקטרוני או מקובץ CSV ליצירת תרשים פיזור. תנו שמות לצירים, השוו בין קבוצות לפי צבע וצורה והורידו את התרשים בפורמט PNG או SVG.",
+      },
+      hi: {
+        name: "स्कैटर प्लॉट मेकर",
+        description:
+          "स्प्रेडशीट या CSV से X और Y के मान पेस्ट करके स्कैटर प्लॉट बनाएँ। अक्षों के नाम लिखें, रंग और आकार से समूहों की तुलना करें और ग्राफ़ को PNG या SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Diagram Pencar",
+        description:
+          "Tempel nilai X dan Y dari spreadsheet atau CSV untuk membuat diagram pencar. Beri nama sumbu, bandingkan kelompok berdasarkan warna dan bentuk, lalu unduh PNG atau SVG.",
+      },
+      it: {
+        name: "Generatore di grafici a dispersione",
+        description:
+          "Incolla i valori X e Y da un foglio di calcolo o da un CSV. Assegna un nome agli assi, confronta i gruppi per colore e forma e scarica il grafico a dispersione in PNG o SVG.",
+      },
+      ja: {
+        name: "散布図作成ツール",
+        description:
+          "表計算ソフトや CSV から X 値と Y 値を貼り付けて散布図を作成。軸に名前を付け、点の色と形でグループを比較し、PNG または SVG でダウンロードできます。",
+      },
+      ko: {
+        name: "산점도 만들기",
+        description:
+          "스프레드시트나 CSV에서 X값과 Y값을 붙여 넣어 산점도를 만드세요. 축 이름을 지정하고 점의 색과 모양으로 그룹을 비교한 뒤 PNG 또는 SVG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Plot Serak",
+        description:
+          "Tampal nilai X dan Y daripada hamparan atau fail CSV untuk membuat plot serak. Labelkan paksi, bandingkan kumpulan mengikut warna dan bentuk, kemudian muat turun PNG atau SVG.",
+      },
+      nl: {
+        name: "Spreidingsdiagram maken",
+        description:
+          "Plak X- en Y-waarden uit een spreadsheet of CSV-bestand. Geef de assen een naam, vergelijk groepen op kleur en vorm en download het spreidingsdiagram als PNG of SVG.",
+      },
+      no: {
+        name: "Lag punktdiagram",
+        description:
+          "Lim inn X- og Y-verdier fra et regneark eller en CSV-fil. Gi aksene navn, sammenlign grupper med ulike farger og former og last ned punktdiagrammet som PNG eller SVG.",
+      },
+      pl: {
+        name: "Generator wykresów punktowych",
+        description:
+          "Wklej wartości X i Y z arkusza lub pliku CSV. Nazwij osie, porównaj grupy według koloru i kształtu punktów i pobierz wykres punktowy jako PNG lub SVG.",
+      },
+      pt: {
+        name: "Gerador de gráfico de dispersão",
+        description:
+          "Cole valores de X e Y de uma planilha ou de um CSV. Nomeie os eixos, compare grupos por cor e forma e baixe o gráfico de dispersão em PNG ou SVG.",
+      },
+      ru: {
+        name: "Построение диаграммы рассеяния",
+        description:
+          "Вставьте значения X и Y из таблицы или CSV, подпишите оси и сравните группы по цвету и форме точек. Скачайте диаграмму рассеяния в формате PNG или SVG.",
+      },
+      sv: {
+        name: "Skapa punktdiagram",
+        description:
+          "Klistra in X- och Y-värden från ett kalkylblad eller en CSV-fil. Namnge axlarna, jämför grupper med olika färger och former och ladda ner punktdiagrammet som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนภาพการกระจาย",
+        description:
+          "วางค่า X และ Y จากสเปรดชีตหรือไฟล์ CSV เพื่อสร้างแผนภาพการกระจาย ตั้งชื่อแกน เปรียบเทียบกลุ่มด้วยสีและรูปร่างของจุด แล้วดาวน์โหลดเป็น PNG หรือ SVG",
+      },
+      tr: {
+        name: "Dağılım Grafiği Oluşturucu",
+        description:
+          "Elektronik tablodan veya CSV dosyasından X ve Y değerlerini yapıştırın. Eksenlere ad verin, grupları renk ve şekle göre karşılaştırın ve grafiği PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ vẽ biểu đồ phân tán",
+        description:
+          "Dán giá trị X và Y từ bảng tính hoặc tệp CSV để vẽ biểu đồ phân tán. Đặt tên trục, so sánh các nhóm theo màu sắc và hình dạng của điểm rồi tải xuống dưới dạng PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "在线散点图生成器",
+        description:
+          "从 Excel 表格或 CSV 粘贴 X、Y 两列数值，在线生成散点图。可自定义坐标轴名称，用不同颜色和形状区分数据组，并下载 PNG 或 SVG 图片。",
+      },
+      "zh-TW": {
+        name: "線上散佈圖產生器",
+        description:
+          "從 Excel 試算表或 CSV 貼上 X、Y 兩欄數值，線上製作散佈圖。可自訂座標軸名稱，用不同顏色與形狀比較各組資料，並下載 PNG 或 SVG 圖檔。",
+      },
+    },
+  },
+  {
     slug: "scientific-calculator",
     category: "math",
     secondaryCategories: ["science"],

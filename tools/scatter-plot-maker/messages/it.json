@@ -1,0 +1,22 @@
+{
+  "title": "Titolo del grafico (facoltativo)",
+  "data": "Dati X e Y",
+  "hint": "Incolla due colonne per X e Y. Aggiungine una terza per raggruppare i punti. Separa le colonne con tabulazioni, virgole o punti e virgola.",
+  "sampleTitle": "Distanza e tempo di percorrenza",
+  "sample": "Distanza (km),Tempo (min),Percorso\n1,6,A\n2,8,A\n3,12,A\n5,15,A\n6,21,A\n8,23,A\n9,28,A\n1,9,B\n2,14,B\n4,20,B\n5,24,B\n7,30,B\n8,36,B\n10,39,B",
+  "names": "La prima riga contiene i nomi delle colonne",
+  "clear": "Cancella tutto",
+  "example": "Carica esempio",
+  "zero": "Includi lo zero su entrambi gli assi",
+  "chart": "Grafico a dispersione",
+  "count": "Punti tracciati: {count}",
+  "png": "Scarica PNG",
+  "svg": "Scarica SVG",
+  "empty": "Inserisci almeno due righe di coordinate per tracciare il grafico a dispersione.",
+  "header": "Indica due o tre nomi di colonna. Se la prima riga contiene numeri, disattiva l’opzione dei nomi di colonna.",
+  "invalid": "Controlla la riga {row}. Inserisci due numeri e, se usi i gruppi, il nome del gruppo. Usa al massimo 9 cifre intere e 4 decimali, senza separatori delle migliaia.",
+  "groups": "Usa al massimo quattro gruppi.",
+  "limit": "Usa da 2 a 500 righe di dati. Sono ammessi al massimo 24 caratteri per etichetta, 45 per il titolo e 50.000 per i dati.",
+  "format": "Controlla i separatori e le virgolette nella tabella.",
+  "failed": "Impossibile scaricare il grafico. Prova l’altro formato."
+}

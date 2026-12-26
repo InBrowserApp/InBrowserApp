@@ -1,0 +1,22 @@
+{
+  "title": "Diagramtitel (optioneel)",
+  "data": "X- en Y-waarden",
+  "hint": "Plak twee kolommen voor X en Y. Voeg een derde toe om de punten te groeperen. Scheid de kolommen met tabs, komma’s of puntkomma’s.",
+  "sampleTitle": "Afstand en reistijd",
+  "sample": "Afstand (km),Reistijd (min),Route\n1,6,A\n2,8,A\n3,12,A\n5,15,A\n6,21,A\n8,23,A\n9,28,A\n1,9,B\n2,14,B\n4,20,B\n5,24,B\n7,30,B\n8,36,B\n10,39,B",
+  "names": "De eerste rij bevat kolomnamen",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "zero": "Nul op beide assen opnemen",
+  "chart": "Spreidingsdiagram",
+  "count": "Getekende punten: {count}",
+  "png": "PNG downloaden",
+  "svg": "SVG downloaden",
+  "empty": "Vul minstens twee rijen met coördinaten in om een spreidingsdiagram te maken.",
+  "header": "Geef twee of drie kolomnamen op. Schakel de optie voor kolomnamen uit als de eerste rij getallen bevat.",
+  "invalid": "Controleer rij {row}. Vul twee getallen in en, als je groepen gebruikt, een groepsnaam. Gebruik maximaal 9 cijfers vóór en 4 na de komma, zonder scheidingstekens voor duizendtallen.",
+  "groups": "Gebruik maximaal vier groepen.",
+  "limit": "Gebruik 2–500 gegevensrijen met maximaal 24 tekens per label, 45 voor de titel en 50.000 voor alle gegevens.",
+  "format": "Controleer de scheidingstekens en aanhalingstekens in je tabel.",
+  "failed": "Het downloaden van het diagram is mislukt. Probeer het andere formaat."
+}

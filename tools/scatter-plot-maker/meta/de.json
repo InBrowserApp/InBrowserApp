@@ -1,0 +1,4 @@
+{
+  "name": "Streudiagramm erstellen",
+  "description": "Erstelle ein Streudiagramm aus X- und Y-Werten einer Tabelle oder CSV-Datei. Beschrifte die Achsen, vergleiche Gruppen nach Farbe und Form und lade das Diagramm als PNG oder SVG herunter."
+}

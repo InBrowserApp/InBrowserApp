@@ -1,0 +1,22 @@
+{
+  "title": "Tiêu đề biểu đồ (không bắt buộc)",
+  "data": "Dữ liệu X và Y",
+  "hint": "Dán hai cột X và Y. Thêm cột thứ ba để phân nhóm các điểm. Ngăn cách các cột bằng tab, dấu phẩy hoặc dấu chấm phẩy.",
+  "sampleTitle": "Quãng đường và thời gian di chuyển",
+  "sample": "Quãng đường (km),Thời gian (phút),Tuyến\n1,6,A\n2,8,A\n3,12,A\n5,15,A\n6,21,A\n8,23,A\n9,28,A\n1,9,B\n2,14,B\n4,20,B\n5,24,B\n7,30,B\n8,36,B\n10,39,B",
+  "names": "Hàng đầu tiên chứa tên cột",
+  "clear": "Xóa hết",
+  "example": "Tải ví dụ",
+  "zero": "Hiển thị số 0 trên cả hai trục",
+  "chart": "Biểu đồ phân tán",
+  "count": "Số điểm đã vẽ: {count}",
+  "png": "Tải PNG",
+  "svg": "Tải SVG",
+  "empty": "Nhập ít nhất hai hàng tọa độ để vẽ biểu đồ phân tán.",
+  "header": "Nhập hai hoặc ba tên cột. Nếu hàng đầu tiên chứa số, hãy tắt tùy chọn tên cột.",
+  "invalid": "Kiểm tra hàng {row}. Nhập hai số và tên nhóm nếu có phân nhóm. Mỗi số có tối đa 9 chữ số ở phần nguyên và 4 chữ số ở phần thập phân. Không dùng dấu phân cách hàng nghìn.",
+  "groups": "Dùng tối đa bốn nhóm.",
+  "limit": "Nhập 2–500 hàng dữ liệu, tối đa 24 ký tự cho mỗi nhãn, 45 cho tiêu đề và 50.000 cho toàn bộ dữ liệu.",
+  "format": "Kiểm tra dấu phân cách và dấu ngoặc kép trong bảng.",
+  "failed": "Không tải được biểu đồ. Hãy thử định dạng còn lại."
+}

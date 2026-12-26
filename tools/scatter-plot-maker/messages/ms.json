@@ -1,0 +1,22 @@
+{
+  "title": "Tajuk carta (pilihan)",
+  "data": "Data X dan Y",
+  "hint": "Tampal dua lajur untuk X dan Y. Tambah lajur ketiga untuk mengelaskan titik mengikut kumpulan. Pisahkan lajur dengan tab, koma atau koma bernoktah.",
+  "sampleTitle": "Jarak dan masa perjalanan",
+  "sample": "Jarak (km),Masa (min),Laluan\n1,6,A\n2,8,A\n3,12,A\n5,15,A\n6,21,A\n8,23,A\n9,28,A\n1,9,B\n2,14,B\n4,20,B\n5,24,B\n7,30,B\n8,36,B\n10,39,B",
+  "names": "Baris pertama mengandungi nama lajur",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "zero": "Sertakan sifar pada kedua-dua paksi",
+  "chart": "Plot serak",
+  "count": "Bilangan titik yang diplot: {count}",
+  "png": "Muat turun PNG",
+  "svg": "Muat turun SVG",
+  "empty": "Masukkan sekurang-kurangnya dua baris koordinat untuk menghasilkan plot serak.",
+  "header": "Masukkan dua atau tiga nama lajur. Jika baris pertama mengandungi nombor, matikan pilihan nama lajur.",
+  "invalid": "Semak baris {row}. Masukkan dua nombor dan nama kumpulan jika menggunakan kumpulan. Gunakan maksimum 9 digit sebelum titik perpuluhan dan 4 digit selepasnya tanpa pemisah ribu.",
+  "groups": "Gunakan maksimum empat kumpulan.",
+  "limit": "Gunakan 2–500 baris data dengan maksimum 24 aksara bagi setiap label, 45 untuk tajuk dan 50,000 untuk semua data.",
+  "format": "Semak pemisah dan tanda petik dalam jadual.",
+  "failed": "Carta tidak dapat dimuat turun. Cuba format lain."
+}

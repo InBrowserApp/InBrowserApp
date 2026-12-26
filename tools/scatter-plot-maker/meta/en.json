@@ -1,0 +1,4 @@
+{
+  "name": "Scatter Plot Maker",
+  "description": "Paste X and Y values from a spreadsheet or CSV to make a scatter plot. Label the axes, compare groups by color and shape, and download a PNG or SVG."
+}

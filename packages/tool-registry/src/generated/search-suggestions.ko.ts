@@ -5533,6 +5533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scale-calculator",
   },
   {
+    category: "diagram",
+    name: "산점도 만들기",
+    slug: "scatter-plot-maker",
+  },
+  {
     category: "math",
     name: "온라인 공학용 계산기",
     slug: "scientific-calculator",

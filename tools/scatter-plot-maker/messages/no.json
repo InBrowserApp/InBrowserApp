@@ -1,0 +1,22 @@
+{
+  "title": "Diagramtittel (valgfritt)",
+  "data": "X- og Y-verdier",
+  "hint": "Lim inn to kolonner for X og Y. Legg til en tredje for å gruppere punktene. Skill kolonnene med tabulator, komma eller semikolon.",
+  "sampleTitle": "Avstand og reisetid",
+  "sample": "Avstand (km),Tid (min),Rute\n1,6,A\n2,8,A\n3,12,A\n5,15,A\n6,21,A\n8,23,A\n9,28,A\n1,9,B\n2,14,B\n4,20,B\n5,24,B\n7,30,B\n8,36,B\n10,39,B",
+  "names": "Første rad inneholder kolonnenavn",
+  "clear": "Tøm",
+  "example": "Vis eksempel",
+  "zero": "Ta med null på begge aksene",
+  "chart": "Punktdiagram",
+  "count": "Punkter i diagrammet: {count}",
+  "png": "Last ned PNG",
+  "svg": "Last ned SVG",
+  "empty": "Skriv inn minst to rader med koordinater for å lage et punktdiagram.",
+  "header": "Oppgi to eller tre kolonnenavn. Slå av valget for kolonnenavn hvis første rad inneholder tall.",
+  "invalid": "Sjekk rad {row}. Oppgi to tall og et gruppenavn hvis du bruker grupper. Bruk høyst 9 sifre før og 4 etter kommaet, uten tusenskilletegn.",
+  "groups": "Bruk høyst fire grupper.",
+  "limit": "Bruk 2–500 datarader, høyst 24 tegn per etikett, 45 i tittelen og 50 000 i dataene.",
+  "format": "Sjekk skilletegn og anførselstegn i tabellen.",
+  "failed": "Kunne ikke laste ned diagrammet. Prøv det andre formatet."
+}

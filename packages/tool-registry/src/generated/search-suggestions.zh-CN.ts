@@ -5533,6 +5533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scale-calculator",
   },
   {
+    category: "diagram",
+    name: "在线散点图生成器",
+    slug: "scatter-plot-maker",
+  },
+  {
     category: "math",
     name: "在线科学计算器",
     slug: "scientific-calculator",

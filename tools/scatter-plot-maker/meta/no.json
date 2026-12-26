@@ -1,0 +1,4 @@
+{
+  "name": "Lag punktdiagram",
+  "description": "Lim inn X- og Y-verdier fra et regneark eller en CSV-fil. Gi aksene navn, sammenlign grupper med ulike farger og former og last ned punktdiagrammet som PNG eller SVG."
+}

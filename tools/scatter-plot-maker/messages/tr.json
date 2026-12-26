@@ -1,0 +1,22 @@
+{
+  "title": "Grafik başlığı (isteğe bağlı)",
+  "data": "X ve Y verileri",
+  "hint": "X ve Y için iki sütun yapıştırın. Noktaları gruplamak için üçüncü bir sütun ekleyin. Sütunları sekme, virgül veya noktalı virgülle ayırın.",
+  "sampleTitle": "Mesafe ve yolculuk süresi",
+  "sample": "Mesafe (km),Süre (dk),Güzergâh\n1,6,A\n2,8,A\n3,12,A\n5,15,A\n6,21,A\n8,23,A\n9,28,A\n1,9,B\n2,14,B\n4,20,B\n5,24,B\n7,30,B\n8,36,B\n10,39,B",
+  "names": "İlk satır sütun adlarını içeriyor",
+  "clear": "Temizle",
+  "example": "Örnek yükle",
+  "zero": "Her iki eksene de sıfırı dahil et",
+  "chart": "Dağılım grafiği",
+  "count": "Çizilen nokta sayısı: {count}",
+  "png": "PNG indir",
+  "svg": "SVG indir",
+  "empty": "Dağılım grafiği oluşturmak için en az iki satır koordinat girin.",
+  "header": "İki veya üç sütun adı girin. İlk satırda sayılar varsa sütun adları seçeneğini kapatın.",
+  "invalid": "{row}. satırı kontrol edin. İki sayı ve grup kullanıyorsanız grup adını girin. Tam kısımda en fazla 9, ondalık kısımda 4 rakam kullanın. Binlik ayırıcı eklemeyin.",
+  "groups": "En fazla dört grup kullanın.",
+  "limit": "2–500 satır veri girin. Her etiket için en fazla 24, başlık için 45 ve tüm veriler için 50.000 karakter kullanın.",
+  "format": "Tablodaki ayırıcıları ve tırnak işaretlerini kontrol edin.",
+  "failed": "Grafik indirilemedi. Diğer biçimi deneyin."
+}

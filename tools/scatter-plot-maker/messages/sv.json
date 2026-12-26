@@ -1,0 +1,22 @@
+{
+  "title": "Diagramrubrik (valfri)",
+  "data": "X- och Y-värden",
+  "hint": "Klistra in två kolumner för X och Y. Lägg till en tredje för att gruppera punkterna. Avgränsa kolumnerna med tabbar, kommatecken eller semikolon.",
+  "sampleTitle": "Avstånd och restid",
+  "sample": "Avstånd (km),Tid (min),Rutt\n1,6,A\n2,8,A\n3,12,A\n5,15,A\n6,21,A\n8,23,A\n9,28,A\n1,9,B\n2,14,B\n4,20,B\n5,24,B\n7,30,B\n8,36,B\n10,39,B",
+  "names": "Första raden innehåller kolumnnamn",
+  "clear": "Rensa",
+  "example": "Visa exempel",
+  "zero": "Ta med noll på båda axlarna",
+  "chart": "Punktdiagram",
+  "count": "Punkter i diagrammet: {count}",
+  "png": "Ladda ner PNG",
+  "svg": "Ladda ner SVG",
+  "empty": "Ange minst två rader med koordinater för att skapa ett punktdiagram.",
+  "header": "Ange två eller tre kolumnnamn. Avmarkera alternativet för kolumnnamn om första raden innehåller tal.",
+  "invalid": "Kontrollera rad {row}. Ange två tal och ett gruppnamn om du använder grupper. Använd högst 9 siffror före och 4 efter kommatecknet, utan tusentalsavgränsare.",
+  "groups": "Använd högst fyra grupper.",
+  "limit": "Använd 2–500 datarader, högst 24 tecken per etikett, 45 i rubriken och 50 000 i alla data.",
+  "format": "Kontrollera avgränsare och citattecken i tabellen.",
+  "failed": "Det gick inte att ladda ner diagrammet. Prova det andra formatet."
+}

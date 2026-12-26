@@ -5533,6 +5533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scale-calculator",
   },
   {
+    category: "diagram",
+    name: "Построение диаграммы рассеяния",
+    slug: "scatter-plot-maker",
+  },
+  {
     category: "math",
     name: "Научный калькулятор",
     slug: "scientific-calculator",

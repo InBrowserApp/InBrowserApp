@@ -5533,6 +5533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scale-calculator",
   },
   {
+    category: "diagram",
+    name: "Dağılım Grafiği Oluşturucu",
+    slug: "scatter-plot-maker",
+  },
+  {
     category: "math",
     name: "Bilimsel Hesap Makinesi",
     slug: "scientific-calculator",

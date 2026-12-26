@@ -1113,6 +1113,7 @@
     "@tool/sbom-diff": "workspace:*",
     "@tool/sbom-license-report": "workspace:*",
     "@tool/scale-calculator": "workspace:*",
+    "@tool/scatter-plot-maker": "workspace:*",
     "@tool/scientific-calculator": "workspace:*",
     "@tool/scientific-figure-panel-maker": "workspace:*",
     "@tool/scientific-notation-converter": "workspace:*",

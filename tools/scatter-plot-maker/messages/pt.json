@@ -1,0 +1,22 @@
+{
+  "title": "Título do gráfico (opcional)",
+  "data": "Dados de X e Y",
+  "hint": "Cole duas colunas para X e Y. Adicione uma terceira para agrupar os pontos. Separe as colunas com tabulações, vírgulas ou pontos e vírgulas.",
+  "sampleTitle": "Distância e tempo de viagem",
+  "sample": "Distância (km),Tempo (min),Rota\n1,6,A\n2,8,A\n3,12,A\n5,15,A\n6,21,A\n8,23,A\n9,28,A\n1,9,B\n2,14,B\n4,20,B\n5,24,B\n7,30,B\n8,36,B\n10,39,B",
+  "names": "A primeira linha contém os nomes das colunas",
+  "clear": "Limpar tudo",
+  "example": "Carregar exemplo",
+  "zero": "Incluir o zero nos dois eixos",
+  "chart": "Gráfico de dispersão",
+  "count": "Pontos traçados: {count}",
+  "png": "Baixar PNG",
+  "svg": "Baixar SVG",
+  "empty": "Insira pelo menos duas linhas de coordenadas para gerar o gráfico de dispersão.",
+  "header": "Informe dois ou três nomes de coluna. Se a primeira linha tiver números, desative a opção de nomes de coluna.",
+  "invalid": "Confira a linha {row}. Digite dois números e, se usar grupos, o nome do grupo. Use até 9 dígitos inteiros e 4 casas decimais, sem separadores de milhar.",
+  "groups": "Use no máximo quatro grupos.",
+  "limit": "Use de 2 a 500 linhas de dados, com até 24 caracteres por rótulo, 45 para o título e 50.000 para os dados.",
+  "format": "Confira os separadores e as aspas da tabela.",
+  "failed": "Não foi possível baixar o gráfico. Tente o outro formato."
+}

@@ -101754,6 +101754,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "scatter-plot-maker",
+    language: "ar",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "de",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "en",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "es",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "fr",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "he",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "hi",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "id",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "it",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "ja",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "ko",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "ms",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "nl",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "no",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "pl",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "pt",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "ru",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "sv",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "th",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "tr",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "vi",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "scatter-plot-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "scientific-calculator",
     language: "ar",
   },

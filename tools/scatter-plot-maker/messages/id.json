@@ -1,0 +1,22 @@
+{
+  "title": "Judul diagram (opsional)",
+  "data": "Data X dan Y",
+  "hint": "Tempel dua kolom untuk X dan Y. Tambahkan kolom ketiga untuk mengelompokkan titik. Pisahkan kolom dengan tab, koma, atau titik koma.",
+  "sampleTitle": "Jarak dan waktu tempuh",
+  "sample": "Jarak (km),Waktu (menit),Rute\n1,6,A\n2,8,A\n3,12,A\n5,15,A\n6,21,A\n8,23,A\n9,28,A\n1,9,B\n2,14,B\n4,20,B\n5,24,B\n7,30,B\n8,36,B\n10,39,B",
+  "names": "Baris pertama berisi nama kolom",
+  "clear": "Hapus semua",
+  "example": "Muat contoh",
+  "zero": "Sertakan nol di kedua sumbu",
+  "chart": "Diagram pencar",
+  "count": "Jumlah titik pada diagram: {count}",
+  "png": "Unduh PNG",
+  "svg": "Unduh SVG",
+  "empty": "Masukkan minimal dua baris koordinat untuk membuat diagram pencar.",
+  "header": "Masukkan dua atau tiga nama kolom. Jika baris pertama berisi angka, nonaktifkan opsi nama kolom.",
+  "invalid": "Periksa baris {row}. Masukkan dua angka dan nama kelompok jika menggunakan kelompok. Gunakan maksimal 9 digit sebelum tanda desimal dan 4 digit setelahnya, tanpa pemisah ribuan.",
+  "groups": "Gunakan maksimal empat kelompok.",
+  "limit": "Gunakan 2–500 baris data, maksimal 24 karakter per label, 45 untuk judul, dan 50.000 untuk seluruh data.",
+  "format": "Periksa pemisah dan tanda kutip dalam tabel.",
+  "failed": "Diagram tidak dapat diunduh. Coba format lain."
+}

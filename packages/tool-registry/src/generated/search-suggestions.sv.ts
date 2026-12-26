@@ -5533,6 +5533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scale-calculator",
   },
   {
+    category: "diagram",
+    name: "Skapa punktdiagram",
+    slug: "scatter-plot-maker",
+  },
+  {
     category: "math",
     name: "Funktionsräknare",
     slug: "scientific-calculator",

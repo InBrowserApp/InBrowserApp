@@ -5533,6 +5533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scale-calculator",
   },
   {
+    category: "diagram",
+    name: "Penjana Plot Serak",
+    slug: "scatter-plot-maker",
+  },
+  {
     category: "math",
     name: "Kalkulator Saintifik",
     slug: "scientific-calculator",
