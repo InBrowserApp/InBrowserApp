@@ -119285,9 +119285,9 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Anggarkan sewa mampu dibayar selepas utiliti dan yuran. Bandingkan iklan dengan pendapatan, perbelanjaan bulanan dan sasaran simpanan.",
       },
       nl: {
-        name: "Huur­budgetcalculator",
+        name: "Huurbudgetcalculator",
         description:
-          "Schat betaalbare huur na nutsvoorzieningen en kosten en vergelijk een woning met inkomen, uitgaven en spaardoel.",
+          "Bereken hoeveel huur je per maand kunt betalen na aftrek van vaste lasten en spaargeld. Bekijk of de huurprijs inclusief bijkomende kosten binnen je budget past.",
       },
       no: {
         name: "Husleiebudsjett",

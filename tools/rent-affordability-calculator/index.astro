@@ -28,7 +28,7 @@ const Intro = resolveLocale<AstroComponentFactory>(
 
 <ToolPageShell title={meta.name} description={meta.description}>
   <RentAffordabilityCalculator client:load lang={lang} messages={messages} />
-  <ToolArticle className="[overflow-wrap:anywhere] [&_code]:[direction:ltr] [&_code]:[unicode-bidi:isolate]">
+  <ToolArticle className="[overflow-wrap:anywhere]">
     <Intro />
   </ToolArticle>
 </ToolPageShell>

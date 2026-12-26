@@ -4594,7 +4594,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
-    name: "Huur­budgetcalculator",
+    name: "Huurbudgetcalculator",
     slug: "rent-affordability-calculator",
   },
   {
