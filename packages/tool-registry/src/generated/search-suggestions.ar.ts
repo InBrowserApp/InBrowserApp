@@ -6243,6 +6243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-hardness-converter",
   },
   {
+    category: "diagram",
+    name: "إنشاء مخطط انحداري (مخطط الشلال)",
+    slug: "waterfall-chart-maker",
+  },
+  {
     category: "science",
     name: "حاسبة تحويل الواط إلى أمبير",
     slug: "watts-to-amps-calculator",

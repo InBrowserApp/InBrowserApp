@@ -6243,6 +6243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-hardness-converter",
   },
   {
+    category: "diagram",
+    name: "瀑布图生成器",
+    slug: "waterfall-chart-maker",
+  },
+  {
     category: "science",
     name: "瓦特转安培计算器",
     slug: "watts-to-amps-calculator",

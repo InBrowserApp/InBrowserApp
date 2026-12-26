@@ -6243,6 +6243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-hardness-converter",
   },
   {
+    category: "diagram",
+    name: "Lag et fossefalldiagram",
+    slug: "waterfall-chart-maker",
+  },
+  {
     category: "science",
     name: "Omregning fra watt til ampere",
     slug: "watts-to-amps-calculator",

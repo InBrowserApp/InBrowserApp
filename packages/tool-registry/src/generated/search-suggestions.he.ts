@@ -6243,6 +6243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-hardness-converter",
   },
   {
+    category: "diagram",
+    name: "יצירת תרשים מפל מים",
+    slug: "waterfall-chart-maker",
+  },
+  {
     category: "science",
     name: "מחשבון המרה מוואט לאמפר",
     slug: "watts-to-amps-calculator",

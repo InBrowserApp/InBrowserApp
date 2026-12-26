@@ -1,0 +1,4 @@
+{
+  "name": "Créateur de graphiques en cascade",
+  "description": "Créez un graphique en cascade à partir d’un solde initial et de variations. Ajoutez des sous-totaux, vérifiez le solde et exportez le graphique en PNG ou SVG."
+}

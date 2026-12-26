@@ -6243,6 +6243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-hardness-converter",
   },
   {
+    category: "diagram",
+    name: "Gerador de gráfico de cascata",
+    slug: "waterfall-chart-maker",
+  },
+  {
     category: "science",
     name: "Calculadora de watts para amperes",
     slug: "watts-to-amps-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Generador de gráficos en cascada",
+  "description": "Crea un gráfico en cascada con el saldo inicial y las variaciones. Añade subtotales, revisa el saldo de cada paso y descarga el gráfico en PNG o SVG."
+}

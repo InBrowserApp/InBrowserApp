@@ -1,0 +1,4 @@
+{
+  "name": "Wasserfalldiagramm erstellen",
+  "description": "Erstelle ein Wasserfalldiagramm aus Anfangswert und Änderungen. Ergänze Zwischensummen, prüfe den Saldo und exportiere das Diagramm als PNG oder SVG."
+}

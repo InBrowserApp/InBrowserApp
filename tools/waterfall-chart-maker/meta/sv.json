@@ -1,0 +1,4 @@
+{
+  "name": "Skapa ett vattenfallsdiagram",
+  "description": "Skapa ett vattenfallsdiagram med ingående saldo och förändringar. Lägg till delsummor, följ saldot steg för steg och ladda ner diagrammet som PNG eller SVG."
+}
