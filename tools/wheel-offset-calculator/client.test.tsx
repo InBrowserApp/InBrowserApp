@@ -1,3 +1,4 @@
+import { renderToString } from "react-dom/server"
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test } from "vitest"
 import Client from "./client"
@@ -97,4 +98,23 @@ test("accepts common rim markings without guessing the diameter or grouped width
   }
   for (const width of ["7.5J × 17", "7.500J", "JJ"])
     expect(measure({ width, offset: "45" }, "de").span).toBeNull()
+})
+
+test("enables the example controls only when changes can update the comparison", () => {
+  const calculator = <Client lang="en" messages={m} />
+  const container = document.body.appendChild(document.createElement("div"))
+  container.innerHTML = renderToString(calculator)
+  expect(container.querySelectorAll("fieldset[disabled] input")).toHaveLength(4)
+  expect(container.querySelectorAll("fieldset[disabled] button")).toHaveLength(
+    2
+  )
+  render(calculator, { container, hydrate: true })
+  expect(container.querySelector("fieldset[disabled]")).toBeNull()
+  const [width, offset] = screen.getAllByRole("textbox")
+  fireEvent.change(width!, { target: { value: "8.5" } })
+  expect(screen.getAllByText("10 mm")).toHaveLength(2)
+  screen.getByText(m.more)
+  fireEvent.change(offset!, { target: { value: "35" } })
+  expect(width).toHaveProperty("value", "8.5")
+  expect(screen.getAllByText(m.same)).toHaveLength(2)
 })
