@@ -46,10 +46,9 @@ export function calculate(input: typeof blank, lang: string) {
   const degrees = angle?.toNumber()
   if (!mass || !angle || !muS || !muK || errors.kinetic)
     return { errors, degrees, result: null }
-  const theta = angle.mul(radians)
-  const sine = theta.sin()
-  // Preserve the exact balance at 45° and zero contact force at 90°.
-  const cosine = angle.eq(90) ? new D(0) : angle.eq(45) ? sine : theta.cos()
+  // Complementary angles preserve exact equality at 45° and zero contact at 90°.
+  const sine = angle.mul(radians).sin()
+  const cosine = new D(90).minus(angle).mul(radians).sin()
   const weight = mass.mul(gravity)
   const normal = weight.mul(cosine)
   const downhill = weight.mul(sine)

@@ -100,3 +100,37 @@ test("moves the diagram, copies forces, clears and restores the example", async 
     fireEvent.change(screen.getByLabelText(m.mass), { target: { value } })
   screen.getByText(m.slide)
 })
+
+test("keeps the unrounded threshold visible and preserves typed angles", async () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Client lang="en" messages={m} />)
+  const fields = screen.getAllByRole("textbox")
+  fireEvent.change(fields[2]!, { target: { value: "1" } })
+  screen.getByText("mg sin θ < μₛ N")
+  fireEvent.change(fields[1]!, { target: { value: "45" } })
+  screen.getByText("mg sin θ = μₛ N")
+  fireEvent.change(fields[1]!, { target: { value: "45.00000000001" } })
+  screen.getByText("mg sin θ > μₛ N")
+  expect(screen.getByRole("slider").getAttribute("aria-valuetext")).toBe(
+    "45.00000000001°"
+  )
+  fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  await waitFor(() =>
+    expect(writeText).toHaveBeenCalledWith(
+      expect.stringContaining("mg sin θ > μₛ N")
+    )
+  )
+})
+test("isolates copied formulas and units in right-to-left results", async () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Client lang="ar" messages={m} />)
+  fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  await waitFor(() =>
+    expect(writeText).toHaveBeenCalledWith(
+      expect.stringContaining("\u2066mg sin θ > μₛ N\u2069")
+    )
+  )
+  expect(writeText).toHaveBeenCalledWith(expect.stringContaining("m/s²\u2069"))
+})

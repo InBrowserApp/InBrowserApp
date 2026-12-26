@@ -32,6 +32,14 @@ export default function InclinedPlaneCalculator({
   const empty = Object.values(input).every((v) => !v.trim())
   const { errors, degrees, result } = calculate(input, lang)
   const status = result?.slides ? m.slide : m.rest
+  const comparison = result?.downhill.eq(result.maximum)
+    ? "="
+    : result?.slides
+      ? ">"
+      : "<"
+  const condition = `mg sin θ ${comparison} μₛ N`
+  const isolate = (text: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + text + "\u2069" : text
   const rows = result
     ? (
         [
@@ -61,9 +69,11 @@ export default function InclinedPlaneCalculator({
       })
     : []
   const copy = result
-    ? [status, ...rows.map(({ label, value }) => label + " — " + value)].join(
-        "\n"
-      )
+    ? [
+        status,
+        isolate(condition),
+        ...rows.map(({ label, value }) => label + " — " + isolate(value)),
+      ].join("\n")
     : ""
   function field(key: Field) {
     const error = errors[key]
@@ -133,7 +143,9 @@ export default function InclinedPlaneCalculator({
           max={90}
           step={0.1}
           value={degrees ?? 0}
-          aria-valuetext={local(degrees ?? 0) + "°"}
+          aria-valuetext={
+            degrees === undefined ? undefined : input.angle.trim() + "°"
+          }
           className="h-8 w-full cursor-pointer accent-foreground"
           onChange={(e) =>
             setInput({ ...input, angle: local(e.currentTarget.valueAsNumber) })
@@ -168,7 +180,13 @@ export default function InclinedPlaneCalculator({
           {result ? (
             <>
               <output className="rounded-lg bg-muted p-3 text-center text-lg font-semibold">
-                {status}
+                <span>{status}</span>
+                <span
+                  dir="ltr"
+                  className="block text-sm font-normal text-muted-foreground"
+                >
+                  {condition}
+                </span>
               </output>
               <dl className="divide-y">
                 {rows.map(({ key, label, value }) => (
