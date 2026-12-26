@@ -194,7 +194,13 @@ export async function removeNotes(file: File): Promise<Reply> {
     if (!types) return "failed"
     const { xml, removed, omit } = await cleanManifest(types, files)
     if (!(await validDeck(files, omit))) return "failed"
-    if (!removed) return "empty"
+    if (!removed) {
+      // A missing declaration does not guarantee that slides have no notes.
+      for (const [path, entry] of files) {
+        if (path.endsWith(".rels")) await cleanReferences(entry, omit)
+      }
+      return "empty"
+    }
 
     const writer = new ZipWriter(new BlobWriter(mime), { useWebWorkers: false })
     for (const [path, entry] of files) {

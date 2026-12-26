@@ -147,6 +147,7 @@ test("handles an empty slide list with no notes count", async () => {
     [app]: "<Properties/>",
     [presentationRels]: undefined,
     [notes]: undefined,
+    [rels]: undefined,
     [manifest]: types.replace(
       /<Override PartName="\/ppt\/notesSlides[^>]+>/,
       ""
@@ -156,6 +157,19 @@ test("handles an empty slide list with no notes count", async () => {
   expect(
     await removeNotes(await deck({ [app]: "<Properties/>" }))
   ).toMatchObject({ removed: 1 })
+})
+
+test("does not report an empty deck when a slide links to undeclared notes", async () => {
+  const file = await deck({
+    [manifest]: types.replace(
+      /<Override PartName="\/ppt\/notesSlides[^>]+>/,
+      ""
+    ),
+    [notes]: undefined,
+    [rels]: link("notesSlide", "../custom/private.xml"),
+    "ppt/custom/private.xml": "<notes>private script</notes>",
+  })
+  expect(await removeNotes(file)).toBe("failed")
 })
 
 test("rejects incomplete identifiers, missing part attributes and signature declarations", async () => {
