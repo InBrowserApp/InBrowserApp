@@ -10,7 +10,7 @@
   "example": "Voorbeeld laden",
   "clear": "Wissen",
   "invalid": "Vul positieve afmetingen onder 1.000.000 in met maximaal drie decimalen.",
-  "countError": "Vul een geheel getal van 1 tot en met 999.999.999 in.",
+  "countError": "Vul een geheel getal van 1 tot en met 999999999 in.",
   "limit": "Controleer de eenheden. De limiet is 1.000 dozen per as.",
   "empty": "Vul de afmetingen van de doos en pallet in.",
   "noFit": "Een rechtopstaande doos past niet. Controleer het grondvlak en de stapelhoogte.",

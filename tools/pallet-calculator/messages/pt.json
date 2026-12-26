@@ -10,7 +10,7 @@
   "example": "Carregar exemplo",
   "clear": "Limpar",
   "invalid": "Introduz dimensões positivas inferiores a 1 000 000 com até três casas decimais.",
-  "countError": "Introduz um número inteiro entre 1 e 999 999 999.",
+  "countError": "Introduz um número inteiro entre 1 e 999999999.",
   "limit": "Verifica as unidades. O limite é de 1 000 caixas por eixo.",
   "empty": "Introduz as dimensões da caixa e da palete.",
   "noFit": "Uma caixa na vertical não cabe. Verifica a base e a altura de empilhamento.",

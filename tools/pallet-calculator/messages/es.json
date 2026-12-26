@@ -10,7 +10,7 @@
   "example": "Cargar ejemplo",
   "clear": "Borrar",
   "invalid": "Introduce medidas positivas inferiores a 1.000.000 con hasta tres decimales.",
-  "countError": "Introduce un número entero entre 1 y 999.999.999.",
+  "countError": "Introduce un número entero entre 1 y 999999999.",
   "limit": "Comprueba las unidades. El límite es de 1.000 cajas por eje.",
   "empty": "Introduce las dimensiones de la caja y del palé.",
   "noFit": "No cabe una caja en posición vertical. Comprueba la base y la altura de apilado.",

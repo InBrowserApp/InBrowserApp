@@ -10,7 +10,7 @@
   "example": "Last eksempel",
   "clear": "Tøm",
   "invalid": "Oppgi positive mål under 1 000 000 med høyst tre desimaler.",
-  "countError": "Oppgi et heltall fra 1 til 999 999 999.",
+  "countError": "Oppgi et heltall fra 1 til 999999999.",
   "limit": "Kontroller enhetene. Grensen er 1 000 esker per akse.",
   "empty": "Oppgi målene på esken og pallen.",
   "noFit": "En stående eske får ikke plass. Kontroller grunnflaten og stablehøyden.",

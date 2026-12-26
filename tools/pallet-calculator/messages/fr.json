@@ -10,7 +10,7 @@
   "example": "Charger un exemple",
   "clear": "Effacer",
   "invalid": "Saisissez des dimensions positives inférieures à 1 000 000 avec trois décimales au maximum.",
-  "countError": "Saisissez un entier compris entre 1 et 999 999 999.",
+  "countError": "Saisissez un entier compris entre 1 et 999999999.",
   "limit": "Vérifiez les unités. La limite est de 1 000 cartons par axe.",
   "empty": "Saisissez les dimensions du carton et de la palette.",
   "noFit": "Un carton debout ne tient pas. Vérifiez la surface et la hauteur d’empilage.",

@@ -10,7 +10,7 @@
   "example": "Muatkan contoh",
   "clear": "Kosongkan",
   "invalid": "Masukkan dimensi positif di bawah 1,000,000 dengan sehingga tiga tempat perpuluhan.",
-  "countError": "Masukkan nombor bulat dari 1 hingga 999,999,999.",
+  "countError": "Masukkan nombor bulat dari 1 hingga 999999999.",
   "limit": "Semak unit. Hadnya ialah 1,000 kotak dalam setiap arah.",
   "empty": "Masukkan dimensi kotak dan palet untuk melihat jumlah kotak yang muat.",
   "noFit": "Satu kotak tegak pun tidak muat. Semak dimensi tapak dan ketinggian susunan.",

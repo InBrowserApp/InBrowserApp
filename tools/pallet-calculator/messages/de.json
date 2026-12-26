@@ -10,7 +10,7 @@
   "example": "Beispiel laden",
   "clear": "Zurücksetzen",
   "invalid": "Geben Sie positive Maße unter 1.000.000 mit höchstens drei Nachkommastellen ein.",
-  "countError": "Geben Sie eine ganze Zahl von 1 bis 999.999.999 ein.",
+  "countError": "Geben Sie eine ganze Zahl von 1 bis 999999999 ein.",
   "limit": "Prüfen Sie die Einheiten. Entlang jeder Achse sind höchstens 1.000 Kartons zulässig.",
   "empty": "Geben Sie die Maße von Karton und Palette ein.",
   "noFit": "Ein aufrechter Karton passt nicht. Prüfen Sie Grundfläche und Stapelhöhe.",

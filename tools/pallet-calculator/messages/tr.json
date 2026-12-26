@@ -10,7 +10,7 @@
   "example": "Örneği yükle",
   "clear": "Temizle",
   "invalid": "1.000.000 değerinden küçük, en fazla üç ondalık basamaklı pozitif ölçüler girin.",
-  "countError": "1 ile 999.999.999 arasında bir tam sayı girin.",
+  "countError": "1 ile 999999999 arasında bir tam sayı girin.",
   "limit": "Birimleri kontrol edin. Sınır, her eksende 1.000 kutudur.",
   "empty": "Kaç kutu sığacağını görmek için kutu ve palet ölçülerini girin.",
   "noFit": "Dik duran bir kutu bile sığmıyor. Taban alanını ve istifleme yüksekliğini kontrol edin.",

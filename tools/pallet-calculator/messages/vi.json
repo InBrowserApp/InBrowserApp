@@ -10,7 +10,7 @@
   "example": "Tải ví dụ",
   "clear": "Xóa",
   "invalid": "Nhập kích thước dương nhỏ hơn 1.000.000, tối đa ba chữ số thập phân.",
-  "countError": "Nhập số nguyên từ 1 đến 999.999.999.",
+  "countError": "Nhập số nguyên từ 1 đến 999999999.",
   "limit": "Kiểm tra đơn vị. Giới hạn là 1.000 thùng theo mỗi chiều.",
   "empty": "Nhập kích thước thùng và pallet để xem số thùng xếp được.",
   "noFit": "Không xếp vừa một thùng theo chiều đứng. Hãy kiểm tra kích thước đáy và chiều cao xếp hàng.",

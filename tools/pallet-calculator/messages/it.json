@@ -10,7 +10,7 @@
   "example": "Carica esempio",
   "clear": "Cancella",
   "invalid": "Inserisci dimensioni positive inferiori a 1.000.000 con massimo tre decimali.",
-  "countError": "Inserisci un numero intero da 1 a 999.999.999.",
+  "countError": "Inserisci un numero intero da 1 a 999999999.",
   "limit": "Controlla le unità. Il limite è di 1.000 scatole per asse.",
   "empty": "Inserisci le dimensioni della scatola e del pallet.",
   "noFit": "Una scatola in verticale non entra. Controlla la base e l’altezza di impilamento.",

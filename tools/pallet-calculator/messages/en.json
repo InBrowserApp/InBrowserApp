@@ -10,7 +10,7 @@
   "example": "Load example",
   "clear": "Clear",
   "invalid": "Enter positive dimensions below 1,000,000 with up to three decimal places.",
-  "countError": "Enter a whole number from 1 to 999,999,999.",
+  "countError": "Enter a whole number from 1 to 999999999.",
   "limit": "Check the units. The limit is 1,000 boxes along any axis.",
   "empty": "Enter the box and pallet dimensions to see how many boxes fit.",
   "noFit": "One upright box won’t fit. Check both the footprint and the stacking height.",
