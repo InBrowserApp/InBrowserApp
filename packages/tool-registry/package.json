@@ -314,6 +314,7 @@
     "@tool/dependency-tree-editor": "workspace:*",
     "@tool/depreciation-calculator": "workspace:*",
     "@tool/depth-of-field-simulator": "workspace:*",
+    "@tool/destination-point-calculator": "workspace:*",
     "@tool/device-information": "workspace:*",
     "@tool/dew-point-calculator": "workspace:*",
     "@tool/dice-roller": "workspace:*",

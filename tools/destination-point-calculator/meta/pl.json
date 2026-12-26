@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator punktu docelowego",
+  "description": "Wyznacz współrzędne GPS celu na podstawie szerokości i długości punktu startowego, namiaru i odległości. Wyznacz punkt na WGS 84 i skopiuj wynik lokalnie."
+}

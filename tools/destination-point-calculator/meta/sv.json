@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna destinationspunkt",
+  "description": "Hitta GPS-koordinater för ett mål från startens latitud och longitud, bäring och avstånd. Projicera en waypoint på WGS 84 och kopiera resultatet lokalt."
+}

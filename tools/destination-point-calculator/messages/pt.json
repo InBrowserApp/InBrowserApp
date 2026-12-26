@@ -1,0 +1,21 @@
+{
+  "from": "Ponto de partida",
+  "to": "Destino",
+  "hint": "Insira latitude e longitude em graus decimais. Use sinal de menos para sul ou oeste.",
+  "invalid": "Insira latitude de −90 a 90 e longitude de −180 a 180. Separe-as com vírgula ou ponto e vírgula.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "distance": "Distância na superfície",
+  "bearing": "Azimute inicial",
+  "unit": "Unidade de distância",
+  "north": "No sentido horário a partir do norte verdadeiro. Leste é 90°.",
+  "badAngle": "Insira um azimute de 0° a 360°.",
+  "badDistance": "Insira uma distância de zero a 40076 km (cerca de uma volta na Terra).",
+  "arrival": "Azimute final",
+  "next": "Usar como ponto de partida",
+  "empty": "Insira ponto de partida, azimute e distância para encontrar o destino.",
+  "copy": "Copiar coordenadas",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "grouped": "Digite um número sem separadores de milhar."
+}

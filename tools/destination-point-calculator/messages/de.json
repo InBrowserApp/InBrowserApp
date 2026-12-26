@@ -1,0 +1,21 @@
+{
+  "from": "Startpunkt",
+  "to": "Zielpunkt",
+  "hint": "Gib Breiten- und Längengrad in Dezimalgrad ein. Verwende ein Minuszeichen für Süd oder West.",
+  "invalid": "Gib den Breitengrad von −90 bis 90 und den Längengrad von −180 bis 180 ein. Trenne sie durch Komma oder Semikolon.",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "distance": "Entfernung auf der Oberfläche",
+  "bearing": "Anfangspeilung",
+  "unit": "Entfernungseinheit",
+  "north": "Im Uhrzeigersinn von geografisch Nord. Osten liegt bei 90°.",
+  "badAngle": "Gib eine Peilung von 0° bis 360° ein.",
+  "badDistance": "Gib eine Entfernung von null bis 40076 km ein (etwa eine Erdumrundung).",
+  "arrival": "Endpeilung",
+  "next": "Als Startpunkt verwenden",
+  "empty": "Gib Startpunkt, Peilung und Entfernung ein, um das Ziel zu finden.",
+  "copy": "Koordinaten kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "grouped": "Gib eine Zahl ohne Tausendertrennzeichen ein."
+}

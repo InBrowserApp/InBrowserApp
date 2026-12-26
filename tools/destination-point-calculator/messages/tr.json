@@ -1,0 +1,21 @@
+{
+  "from": "Başlangıç noktası",
+  "to": "Varış noktası",
+  "hint": "Enlem ve boylamı ondalık derece olarak girin. Güney veya batı için eksi işareti kullanın.",
+  "invalid": "−90 ile 90 arasında enlem ve −180 ile 180 arasında boylam girin. Virgül veya noktalı virgülle ayırın.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "distance": "Yüzey mesafesi",
+  "bearing": "Başlangıç kerterizi",
+  "unit": "Mesafe birimi",
+  "north": "Gerçek kuzeyden saat yönünde. Doğu 90°’dir.",
+  "badAngle": "0° ile 360° arasında kerteriz girin.",
+  "badDistance": "Sıfır ile 40076 km arasında mesafe girin (Dünya çevresinde yaklaşık bir tur).",
+  "arrival": "Son kerteriz",
+  "next": "Başlangıç noktası olarak kullan",
+  "empty": "Varış noktasını bulmak için başlangıç noktası, kerteriz ve mesafe girin.",
+  "copy": "Koordinatları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "grouped": "Binlik ayırıcı olmadan sayı girin."
+}

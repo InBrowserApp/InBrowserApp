@@ -1,0 +1,21 @@
+{
+  "from": "Điểm xuất phát",
+  "to": "Điểm đến",
+  "hint": "Nhập vĩ độ, kinh độ theo độ thập phân. Dùng dấu trừ cho nam hoặc tây.",
+  "invalid": "Nhập vĩ độ từ −90 đến 90 và kinh độ từ −180 đến 180, phân cách bằng dấu phẩy hoặc chấm phẩy.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "distance": "Khoảng cách trên bề mặt",
+  "bearing": "Phương vị ban đầu",
+  "unit": "Đơn vị khoảng cách",
+  "north": "Theo chiều kim đồng hồ từ hướng bắc thật. Hướng đông là 90°.",
+  "badAngle": "Nhập phương vị từ 0° đến 360°.",
+  "badDistance": "Nhập khoảng cách từ 0 đến 40076 km (khoảng một vòng Trái Đất).",
+  "arrival": "Phương vị cuối",
+  "next": "Dùng làm điểm xuất phát",
+  "empty": "Nhập điểm xuất phát, phương vị và khoảng cách để tìm điểm đến.",
+  "copy": "Sao chép tọa độ",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "grouped": "Nhập số không có dấu phân cách hàng nghìn."
+}

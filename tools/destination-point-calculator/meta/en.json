@@ -1,0 +1,4 @@
+{
+  "name": "Destination Point Calculator",
+  "description": "Calculate destination GPS coordinates from a starting latitude and longitude, bearing and distance. Copy the WGS 84 coordinates or use them for the next leg."
+}

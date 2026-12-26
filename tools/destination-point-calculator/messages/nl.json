@@ -1,0 +1,21 @@
+{
+  "from": "Startpunt",
+  "to": "Bestemming",
+  "hint": "Vul breedte- en lengtegraad in decimale graden in. Gebruik een minteken voor zuid of west.",
+  "invalid": "Vul breedtegraad van −90 tot 90 en lengtegraad van −180 tot 180 in. Scheid ze met een komma of puntkomma.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "distance": "Afstand over het oppervlak",
+  "bearing": "Beginpeiling",
+  "unit": "Afstandseenheid",
+  "north": "Met de klok mee vanaf het ware noorden. Oost is 90°.",
+  "badAngle": "Vul een peiling van 0° tot 360° in.",
+  "badDistance": "Vul een afstand van nul tot 40076 km in (ongeveer eenmaal rond de aarde).",
+  "arrival": "Eindpeiling",
+  "next": "Als startpunt gebruiken",
+  "empty": "Vul startpunt, peiling en afstand in om de bestemming te vinden.",
+  "copy": "Coördinaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "grouped": "Vul een getal in zonder duizendtalscheiding."
+}

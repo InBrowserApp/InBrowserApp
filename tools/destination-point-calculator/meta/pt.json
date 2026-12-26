@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de coordenadas de destino",
+  "description": "Calcule as coordenadas GPS de destino a partir do ponto de partida, do azimute e da distância. Copie o resultado ou use-o para iniciar o próximo trecho."
+}

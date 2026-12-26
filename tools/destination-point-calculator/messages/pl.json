@@ -1,0 +1,21 @@
+{
+  "from": "Punkt początkowy",
+  "to": "Punkt docelowy",
+  "hint": "Wpisz szerokość i długość w stopniach dziesiętnych. Użyj minusa dla południa lub zachodu.",
+  "invalid": "Wpisz szerokość od −90 do 90 i długość od −180 do 180. Oddziel je przecinkiem lub średnikiem.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "distance": "Odległość po powierzchni",
+  "bearing": "Namiar początkowy",
+  "unit": "Jednostka odległości",
+  "north": "Zgodnie z ruchem wskazówek zegara od północy geograficznej. Wschód to 90°.",
+  "badAngle": "Wpisz namiar od 0° do 360°.",
+  "badDistance": "Wpisz odległość od zera do 40076 km (około jednego okrążenia Ziemi).",
+  "arrival": "Namiar końcowy",
+  "next": "Użyj jako punktu początkowego",
+  "empty": "Wpisz punkt początkowy, namiar i odległość, aby znaleźć cel.",
+  "copy": "Kopiuj współrzędne",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się",
+  "grouped": "Wpisz liczbę bez separatorów tysięcy."
+}

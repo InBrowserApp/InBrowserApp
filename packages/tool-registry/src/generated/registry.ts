@@ -41262,6 +41262,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["photography-planning"],
   },
   {
+    slug: "destination-point-calculator",
+    category: "geo",
+    icon: "compass",
+    tags: [
+      "destination point calculator",
+      "bearing and distance",
+      "GPS coordinates",
+      "project waypoint",
+      "geocaching",
+      "forward geodesic",
+      "azimuth",
+      "latitude longitude",
+      "WGS 84",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نقطة الوجهة",
+        description:
+          "اعثر على إحداثيات الوجهة من خط العرض والطول والاتجاه والمسافة، وأسقط نقطة مرجعية على WGS 84.",
+      },
+      de: {
+        name: "Zielpunkt berechnen",
+        description:
+          "Finde GPS-Zielkoordinaten aus Startbreite und -länge, Peilung und Entfernung. Projiziere einen Wegpunkt auf WGS 84 und kopiere das Ergebnis lokal.",
+      },
+      en: {
+        name: "Destination Point Calculator",
+        description:
+          "Calculate destination GPS coordinates from a starting latitude and longitude, bearing and distance. Copy the WGS 84 coordinates or use them for the next leg.",
+      },
+      es: {
+        name: "Calculadora de coordenadas de destino",
+        description:
+          "Calcula las coordenadas GPS de destino con el punto de partida, el rumbo y la distancia. Copia el resultado o úsalo para iniciar el siguiente tramo.",
+      },
+      fr: {
+        name: "Calcul du point de destination",
+        description:
+          "Calculez les coordonnées GPS du point d’arrivée à partir des coordonnées de départ, de l’azimut et de la distance sur l’ellipsoïde WGS 84.",
+      },
+      he: {
+        name: "מחשבון נקודת יעד",
+        description:
+          "מצאו קואורדינטות יעד מקו רוחב ואורך התחלתי, אזימוט ומרחק. חשבו נקודת ציון על WGS 84.",
+      },
+      hi: {
+        name: "गंतव्य बिंदु कैलकुलेटर",
+        description:
+          "प्रारंभिक अक्षांश और देशांतर, दिक्मान और दूरी से GPS गंतव्य पाएँ। WGS 84 पर वेपॉइंट निकालें।",
+      },
+      id: {
+        name: "Kalkulator Titik Tujuan",
+        description:
+          "Temukan koordinat GPS tujuan dari lintang dan bujur awal, arah, dan jarak. Proyeksikan titik pada WGS 84.",
+      },
+      it: {
+        name: "Calcolo delle coordinate di destinazione",
+        description:
+          "Calcola le coordinate GPS di arrivo sulla base delle coordinate di partenza, dell’azimut e della distanza. Copia il risultato o usalo per la tappa successiva.",
+      },
+      ja: {
+        name: "目的地座標計算機",
+        description:
+          "出発点の緯度・経度、方位角、距離からGPS目的地座標を求めます。WGS 84上でウェイポイントを投影し、結果をローカルでコピーできます。",
+      },
+      ko: {
+        name: "목적지 좌표 계산기",
+        description:
+          "출발 위도와 경도, 방위각과 거리로 GPS 목적지 좌표를 구합니다. WGS 84에서 웨이포인트를 투영하고 결과를 기기에서 복사하세요.",
+      },
+      ms: {
+        name: "Kalkulator Titik Destinasi",
+        description:
+          "Cari koordinat GPS destinasi daripada latitud dan longitud mula, bearing dan jarak. Unjurkan titik laluan pada WGS 84.",
+      },
+      nl: {
+        name: "Doelcoördinaten berekenen",
+        description:
+          "Bereken de GPS-coördinaten van een bestemming op basis van het startpunt, de peiling en de afstand. Kopieer het resultaat of gebruik het als nieuw startpunt.",
+      },
+      no: {
+        name: "Beregn destinasjonspunkt",
+        description:
+          "Finn GPS-koordinater for et mål fra startbredde, lengdegrad, peiling og avstand. Projiser et veipunkt på WGS 84 og kopier resultatet lokalt.",
+      },
+      pl: {
+        name: "Kalkulator punktu docelowego",
+        description:
+          "Wyznacz współrzędne GPS celu na podstawie szerokości i długości punktu startowego, namiaru i odległości. Wyznacz punkt na WGS 84 i skopiuj wynik lokalnie.",
+      },
+      pt: {
+        name: "Calculadora de coordenadas de destino",
+        description:
+          "Calcule as coordenadas GPS de destino a partir do ponto de partida, do azimute e da distância. Copie o resultado ou use-o para iniciar o próximo trecho.",
+      },
+      ru: {
+        name: "Калькулятор точки назначения",
+        description:
+          "Найдите координаты GPS по широте и долготе начальной точки, направлению и расстоянию. Рассчитайте путевую точку на WGS 84 и скопируйте результат локально.",
+      },
+      sv: {
+        name: "Beräkna destinationspunkt",
+        description:
+          "Hitta GPS-koordinater för ett mål från startens latitud och longitud, bäring och avstånd. Projicera en waypoint på WGS 84 och kopiera resultatet lokalt.",
+      },
+      th: {
+        name: "เครื่องคำนวณพิกัดจุดหมาย",
+        description:
+          "หาพิกัด GPS จุดหมายจากละติจูด ลองจิจูด มุมทิศและระยะทางของจุดเริ่มต้น คำนวณจุดเวย์พอยต์บน WGS 84 และคัดลอกผลในเครื่อง",
+      },
+      tr: {
+        name: "Varış Noktası Hesaplayıcı",
+        description:
+          "Başlangıç enlem ve boylamı, kerteriz ve mesafeden varış GPS koordinatlarını bulun. WGS 84 üzerinde bir nokta hesaplayıp sonucu yerel kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính tọa độ điểm đến",
+        description:
+          "Tìm tọa độ GPS điểm đến từ vĩ độ, kinh độ xuất phát, phương vị và khoảng cách. Tính điểm tham chiếu trên WGS 84 và sao chép kết quả tại chỗ.",
+      },
+      "zh-CN": {
+        name: "目的地坐标计算器",
+        description:
+          "输入起点经纬度、方位角和距离，按 WGS 84 椭球计算终点 GPS 坐标和到达时的方位角。可复制坐标或用作下一段的起点。",
+      },
+      "zh-TW": {
+        name: "目的地座標計算機",
+        description:
+          "輸入起點經緯度、方位角和距離，依 WGS 84 橢球計算終點 GPS 座標和抵達時的方位角。可複製座標或用作下一段的起點。",
+      },
+    },
+    relatedGroups: ["coordinate-conversion"],
+    relatedTools: [
+      "latitude-longitude-distance-calculator",
+      "dms-coordinate-converter",
+      "epsg-coordinate-transformer",
+    ],
+  },
+  {
     slug: "device-information",
     category: "device",
     icon: "wrench",
@@ -216640,6 +216779,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["photography-planning"],
+  },
+  "destination-point-calculator": {
+    slug: "destination-point-calculator",
+    category: "geo",
+    icon: "compass",
+    tags: [
+      "destination point calculator",
+      "bearing and distance",
+      "GPS coordinates",
+      "project waypoint",
+      "geocaching",
+      "forward geodesic",
+      "azimuth",
+      "latitude longitude",
+      "WGS 84",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نقطة الوجهة",
+        description:
+          "اعثر على إحداثيات الوجهة من خط العرض والطول والاتجاه والمسافة، وأسقط نقطة مرجعية على WGS 84.",
+      },
+      de: {
+        name: "Zielpunkt berechnen",
+        description:
+          "Finde GPS-Zielkoordinaten aus Startbreite und -länge, Peilung und Entfernung. Projiziere einen Wegpunkt auf WGS 84 und kopiere das Ergebnis lokal.",
+      },
+      en: {
+        name: "Destination Point Calculator",
+        description:
+          "Calculate destination GPS coordinates from a starting latitude and longitude, bearing and distance. Copy the WGS 84 coordinates or use them for the next leg.",
+      },
+      es: {
+        name: "Calculadora de coordenadas de destino",
+        description:
+          "Calcula las coordenadas GPS de destino con el punto de partida, el rumbo y la distancia. Copia el resultado o úsalo para iniciar el siguiente tramo.",
+      },
+      fr: {
+        name: "Calcul du point de destination",
+        description:
+          "Calculez les coordonnées GPS du point d’arrivée à partir des coordonnées de départ, de l’azimut et de la distance sur l’ellipsoïde WGS 84.",
+      },
+      he: {
+        name: "מחשבון נקודת יעד",
+        description:
+          "מצאו קואורדינטות יעד מקו רוחב ואורך התחלתי, אזימוט ומרחק. חשבו נקודת ציון על WGS 84.",
+      },
+      hi: {
+        name: "गंतव्य बिंदु कैलकुलेटर",
+        description:
+          "प्रारंभिक अक्षांश और देशांतर, दिक्मान और दूरी से GPS गंतव्य पाएँ। WGS 84 पर वेपॉइंट निकालें।",
+      },
+      id: {
+        name: "Kalkulator Titik Tujuan",
+        description:
+          "Temukan koordinat GPS tujuan dari lintang dan bujur awal, arah, dan jarak. Proyeksikan titik pada WGS 84.",
+      },
+      it: {
+        name: "Calcolo delle coordinate di destinazione",
+        description:
+          "Calcola le coordinate GPS di arrivo sulla base delle coordinate di partenza, dell’azimut e della distanza. Copia il risultato o usalo per la tappa successiva.",
+      },
+      ja: {
+        name: "目的地座標計算機",
+        description:
+          "出発点の緯度・経度、方位角、距離からGPS目的地座標を求めます。WGS 84上でウェイポイントを投影し、結果をローカルでコピーできます。",
+      },
+      ko: {
+        name: "목적지 좌표 계산기",
+        description:
+          "출발 위도와 경도, 방위각과 거리로 GPS 목적지 좌표를 구합니다. WGS 84에서 웨이포인트를 투영하고 결과를 기기에서 복사하세요.",
+      },
+      ms: {
+        name: "Kalkulator Titik Destinasi",
+        description:
+          "Cari koordinat GPS destinasi daripada latitud dan longitud mula, bearing dan jarak. Unjurkan titik laluan pada WGS 84.",
+      },
+      nl: {
+        name: "Doelcoördinaten berekenen",
+        description:
+          "Bereken de GPS-coördinaten van een bestemming op basis van het startpunt, de peiling en de afstand. Kopieer het resultaat of gebruik het als nieuw startpunt.",
+      },
+      no: {
+        name: "Beregn destinasjonspunkt",
+        description:
+          "Finn GPS-koordinater for et mål fra startbredde, lengdegrad, peiling og avstand. Projiser et veipunkt på WGS 84 og kopier resultatet lokalt.",
+      },
+      pl: {
+        name: "Kalkulator punktu docelowego",
+        description:
+          "Wyznacz współrzędne GPS celu na podstawie szerokości i długości punktu startowego, namiaru i odległości. Wyznacz punkt na WGS 84 i skopiuj wynik lokalnie.",
+      },
+      pt: {
+        name: "Calculadora de coordenadas de destino",
+        description:
+          "Calcule as coordenadas GPS de destino a partir do ponto de partida, do azimute e da distância. Copie o resultado ou use-o para iniciar o próximo trecho.",
+      },
+      ru: {
+        name: "Калькулятор точки назначения",
+        description:
+          "Найдите координаты GPS по широте и долготе начальной точки, направлению и расстоянию. Рассчитайте путевую точку на WGS 84 и скопируйте результат локально.",
+      },
+      sv: {
+        name: "Beräkna destinationspunkt",
+        description:
+          "Hitta GPS-koordinater för ett mål från startens latitud och longitud, bäring och avstånd. Projicera en waypoint på WGS 84 och kopiera resultatet lokalt.",
+      },
+      th: {
+        name: "เครื่องคำนวณพิกัดจุดหมาย",
+        description:
+          "หาพิกัด GPS จุดหมายจากละติจูด ลองจิจูด มุมทิศและระยะทางของจุดเริ่มต้น คำนวณจุดเวย์พอยต์บน WGS 84 และคัดลอกผลในเครื่อง",
+      },
+      tr: {
+        name: "Varış Noktası Hesaplayıcı",
+        description:
+          "Başlangıç enlem ve boylamı, kerteriz ve mesafeden varış GPS koordinatlarını bulun. WGS 84 üzerinde bir nokta hesaplayıp sonucu yerel kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính tọa độ điểm đến",
+        description:
+          "Tìm tọa độ GPS điểm đến từ vĩ độ, kinh độ xuất phát, phương vị và khoảng cách. Tính điểm tham chiếu trên WGS 84 và sao chép kết quả tại chỗ.",
+      },
+      "zh-CN": {
+        name: "目的地坐标计算器",
+        description:
+          "输入起点经纬度、方位角和距离，按 WGS 84 椭球计算终点 GPS 坐标和到达时的方位角。可复制坐标或用作下一段的起点。",
+      },
+      "zh-TW": {
+        name: "目的地座標計算機",
+        description:
+          "輸入起點經緯度、方位角和距離，依 WGS 84 橢球計算終點 GPS 座標和抵達時的方位角。可複製座標或用作下一段的起點。",
+      },
+    },
+    relatedGroups: ["coordinate-conversion"],
+    relatedTools: [
+      "latitude-longitude-distance-calculator",
+      "dms-coordinate-converter",
+      "epsg-coordinate-transformer",
+    ],
   },
   "device-information": {
     slug: "device-information",

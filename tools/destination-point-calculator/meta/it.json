@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo delle coordinate di destinazione",
+  "description": "Calcola le coordinate GPS di arrivo sulla base delle coordinate di partenza, dell’azimut e della distanza. Copia il risultato o usalo per la tappa successiva."
+}

@@ -1,0 +1,21 @@
+{
+  "from": "Startpunkt",
+  "to": "Destination",
+  "hint": "Ange latitud och longitud i decimalgrader. Använd minustecken för syd eller väst.",
+  "invalid": "Ange latitud från −90 till 90 och longitud från −180 till 180. Separera dem med kommatecken eller semikolon.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "distance": "Avstånd längs ytan",
+  "bearing": "Startbäring",
+  "unit": "Avståndsenhet",
+  "north": "Medurs från geografisk nord. Öst är 90°.",
+  "badAngle": "Ange en bäring från 0° till 360°.",
+  "badDistance": "Ange ett avstånd från noll till 40076 km (ungefär ett varv runt jorden).",
+  "arrival": "Slutbäring",
+  "next": "Använd som startpunkt",
+  "empty": "Ange startpunkt, bäring och avstånd för att hitta målet.",
+  "copy": "Kopiera koordinater",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades",
+  "grouped": "Ange ett tal utan tusentalsavgränsare."
+}

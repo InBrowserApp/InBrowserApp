@@ -1,0 +1,4 @@
+{
+  "name": "Varış Noktası Hesaplayıcı",
+  "description": "Başlangıç enlem ve boylamı, kerteriz ve mesafeden varış GPS koordinatlarını bulun. WGS 84 üzerinde bir nokta hesaplayıp sonucu yerel kopyalayın."
+}

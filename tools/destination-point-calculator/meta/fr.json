@@ -1,0 +1,4 @@
+{
+  "name": "Calcul du point de destination",
+  "description": "Calculez les coordonnées GPS du point d’arrivée à partir des coordonnées de départ, de l’azimut et de la distance sur l’ellipsoïde WGS 84."
+}

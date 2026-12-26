@@ -1,0 +1,21 @@
+{
+  "from": "Punto di partenza",
+  "to": "Destinazione",
+  "hint": "Inserisci latitudine e longitudine in gradi decimali. Usa il segno meno per sud o ovest.",
+  "invalid": "Inserisci una latitudine da −90 a 90 e una longitudine da −180 a 180. Separale con una virgola o un punto e virgola.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "distance": "Distanza sulla superficie",
+  "bearing": "Azimut iniziale",
+  "unit": "Unità di distanza",
+  "north": "In senso orario dal nord vero. L’est è a 90°.",
+  "badAngle": "Inserisci un azimut da 0° a 360°.",
+  "badDistance": "Inserisci una distanza da zero a 40076 km (circa un giro della Terra).",
+  "arrival": "Azimut finale",
+  "next": "Usa come punto di partenza",
+  "empty": "Inserisci punto di partenza, azimut e distanza per trovare la destinazione.",
+  "copy": "Copia coordinate",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "grouped": "Inserisci un numero senza separatori delle migliaia."
+}
