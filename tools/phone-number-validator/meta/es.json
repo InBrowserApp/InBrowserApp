@@ -1,0 +1,4 @@
+{
+  "name": "Validador de números de teléfono",
+  "description": "Comprueba la longitud y los prefijos según los planes nacionales de numeración. Copia el formato E.164, internacional o nacional y un enlace tel, directamente en el navegador."
+}

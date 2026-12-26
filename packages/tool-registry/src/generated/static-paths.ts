@@ -87034,6 +87034,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "phone-number-validator",
+    language: "ar",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "de",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "en",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "es",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "fr",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "he",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "hi",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "id",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "it",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "ja",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "ko",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "ms",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "nl",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "no",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "pl",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "pt",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "ru",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "sv",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "th",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "tr",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "vi",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "zh-CN",
+  },
+  {
+    slug: "phone-number-validator",
+    language: "zh-TW",
+  },
+  {
     slug: "photo-collage-maker",
     language: "ar",
   },

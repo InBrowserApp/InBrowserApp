@@ -4733,6 +4733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "phone-number-extractor",
   },
   {
+    category: "text",
+    name: "Validator Nomor Telepon",
+    slug: "phone-number-validator",
+  },
+  {
     category: "image",
     name: "Pembuat Kolase Foto",
     slug: "photo-collage-maker",

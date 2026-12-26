@@ -1,0 +1,4 @@
+{
+  "name": "Trình kiểm tra số điện thoại",
+  "description": "Kiểm tra độ dài và tiền tố của số điện thoại theo kế hoạch đánh số quốc gia. Sao chép định dạng E.164, quốc tế hoặc quốc gia và liên kết điện thoại ngay trong trình duyệt."
+}
