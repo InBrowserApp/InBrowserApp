@@ -4753,6 +4753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "raid-calculator",
   },
   {
+    category: "math",
+    name: "Regenwasserertrag vom Dach berechnen",
+    slug: "rainwater-collection-calculator",
+  },
+  {
     category: "random",
     name: "Zufallskoordinaten-Generator",
     slug: "random-coordinate-generator",

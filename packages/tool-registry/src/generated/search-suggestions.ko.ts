@@ -4753,6 +4753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "raid-calculator",
   },
   {
+    category: "math",
+    name: "지붕 빗물 집수량 계산기",
+    slug: "rainwater-collection-calculator",
+  },
+  {
     category: "random",
     name: "무작위 좌표 생성기",
     slug: "random-coordinate-generator",

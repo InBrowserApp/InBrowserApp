@@ -4753,6 +4753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "raid-calculator",
   },
   {
+    category: "math",
+    name: "Rainwater Collection Calculator",
+    slug: "rainwater-collection-calculator",
+  },
+  {
     category: "random",
     name: "Random Coordinate Generator",
     slug: "random-coordinate-generator",

@@ -4753,6 +4753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "raid-calculator",
   },
   {
+    category: "math",
+    name: "Beregn hvor mye regnvann du kan samle opp",
+    slug: "rainwater-collection-calculator",
+  },
+  {
     category: "random",
     name: "Generator for tilfeldige koordinater",
     slug: "random-coordinate-generator",

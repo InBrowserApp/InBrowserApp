@@ -4753,6 +4753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "raid-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator ilości deszczówki z dachu",
+    slug: "rainwater-collection-calculator",
+  },
+  {
     category: "random",
     name: "Generator losowych współrzędnych",
     slug: "random-coordinate-generator",

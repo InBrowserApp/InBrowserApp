@@ -4753,6 +4753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "raid-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณปริมาณน้ำฝนที่เก็บได้จากหลังคา",
+    slug: "rainwater-collection-calculator",
+  },
+  {
     category: "random",
     name: "เครื่องมือสร้างพิกัดแบบสุ่ม",
     slug: "random-coordinate-generator",

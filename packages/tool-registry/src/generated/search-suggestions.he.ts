@@ -4753,6 +4753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "raid-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון איסוף מי גשמים מהגג",
+    slug: "rainwater-collection-calculator",
+  },
+  {
     category: "random",
     name: "מחולל קואורדינטות אקראיות",
     slug: "random-coordinate-generator",

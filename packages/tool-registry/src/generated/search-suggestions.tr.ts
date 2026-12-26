@@ -4753,6 +4753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "raid-calculator",
   },
   {
+    category: "math",
+    name: "Yağmur Suyu Hasadı Hesaplama",
+    slug: "rainwater-collection-calculator",
+  },
+  {
     category: "random",
     name: "Rastgele Koordinat Oluşturucu",
     slug: "random-coordinate-generator",
