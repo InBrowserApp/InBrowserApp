@@ -99,3 +99,24 @@ test("combines formula and inserted links in sheet order and reads cached labels
     ["B2", "Label"],
   ])
 })
+
+test("uses each saved label for shared literal targets and skips calculated targets", async () => {
+  const data = book(
+    `
+ <c r="A1" t="str"><f t="shared" si="0" ref="A1:A1048576">HYPERLINK("https://example.org",Catalog!B1)</f><v>First</v></c>
+ <c r="A2" t="str"><f t="shared" si="0"/><v>Second</v></c>
+ <c r="C2" t="str"><f>HYPERLINK("docs","Open " &amp; B2)</f><v>Open notes</v></c>
+ <c r="A3"><f>HYPERLINK("docs","Open") &amp; SUM(A1:A2)</f></c>
+ <c r="A4"><f>HYPERLINK(A3,B2)</f></c>
+ <c r="B5" t="str"><v>Header</v></c>`,
+    '<hyperlink ref="$b$5:C6" r:id="u"/>'
+  )
+  expect(
+    (await extract(data)).map((r) => [r.address, r.target, r.label])
+  ).toEqual([
+    ["A1", "https://example.org", "First"],
+    ["A2", "https://example.org", "Second"],
+    ["C2", "docs", "Open notes"],
+    ["$b$5:C6", "https://example.org/?x=1&y=2", "Header"],
+  ])
+})

@@ -7,7 +7,7 @@ import { Link2, Download, LoaderCircle } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
 import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
-import { writeCsv } from "@workspace/record-csv"
+import { csvPreview } from "@workspace/record-csv/preview"
 import type { Link } from "./read"
 import type { Messages } from "./types"
 
@@ -97,11 +97,10 @@ function List({
     )
   }, [sheet, search, rows])
   function download() {
-    const csv = writeCsv(
+    const { csv } = csvPreview([
       [m.sheet, m.cell, m.target, m.label],
-      matches.map((r) => [r.sheet, r.address, r.target, r.label]),
-      /^[\s\p{Cf}]*[=+@\-＝＋＠－]/u
-    )
+      ...matches.map((r) => [r.sheet, r.address, r.target, r.label]),
+    ])
     const filename = fitDownloadName(
       (name.replace(/\.xls[xm]$/i, "") || "excel") + "-links.csv"
     )
@@ -122,7 +121,9 @@ function List({
         </h2>
         <div className="flex flex-wrap gap-2">
           <ToolCopyButton
-            value={matches.map((r) => r.target).join("\n")}
+            key={JSON.stringify([sheet, search])}
+            disabled={!matches.length}
+            value={() => matches.map((r) => r.target).join("\n")}
             copyLabel={m.copyAll}
             copiedLabel={m.copied}
             failedLabel={m.copyFailed}

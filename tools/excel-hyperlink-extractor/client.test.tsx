@@ -45,7 +45,7 @@ test("exports every match as guarded text and resets pagination when filtering",
     sheet: "@rates",
     address: "B" + (i + 1),
     target: "=SUM(A1:A2)",
-    label: " +1",
+    label: i === 0 ? "Guide;=1+1" : " +1",
   }))
   TestWorker.latest.respond([
     ...rows,
@@ -69,8 +69,9 @@ test("exports every match as guarded text and resets pagination when filtering",
     reader.onload = () => resolve(String(reader.result))
     reader.readAsText(blob)
   })
+  expect(csv).toContain('"Guide;=1+1"')
   expect(csv.trimEnd().split("\n")).toHaveLength(52)
-  expect(csv).toContain(`"'@rates",B51,"'=SUM(A1:A2)","' +1"`)
+  expect(csv).toContain(`"'@rates","B51","'=SUM(A1:A2)","' +1"`)
   fireEvent.change(search, { target: { value: "b44" } })
   expect(screen.getAllByRole("listitem")).toHaveLength(1)
   fireEvent.change(search, { target: { value: "D9" } })
@@ -90,4 +91,23 @@ test("cancels work, ignores superseded results and recovers after read errors", 
   pick()
   TestWorker.latest.respond([])
   screen.getByText(m.empty)
+})
+test("copies only matching destinations and clears the confirmation after filtering", async () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  const pick = setup()
+  pick()
+  TestWorker.latest.respond([
+    { sheet: "A", address: "A1", target: "a", label: "manual" },
+    { sheet: "A", address: "A2", target: "b", label: "report" },
+  ])
+  click(m.copyAll)
+  await screen.findByText(m.copied)
+  expect(writeText).toHaveBeenCalledWith("a\nb")
+  fireEvent.change(screen.getByRole("searchbox"), {
+    target: { value: "report" },
+  })
+  click(m.copyAll)
+  await screen.findByText(m.copied)
+  expect(writeText).toHaveBeenLastCalledWith("b")
 })
