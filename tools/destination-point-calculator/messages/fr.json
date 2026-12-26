@@ -16,5 +16,6 @@
   "empty": "Saisissez un point de départ, un azimut et une distance pour trouver la destination.",
   "copy": "Copier les coordonnées",
   "copied": "Copié",
-  "failed": "Échec de la copie"
+  "failed": "Échec de la copie",
+  "grouped": "Saisissez un nombre sans séparateur de milliers."
 }

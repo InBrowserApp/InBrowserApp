@@ -16,5 +16,6 @@
   "empty": "Introduce un punto de partida, rumbo y distancia para hallar el destino.",
   "copy": "Copiar coordenadas",
   "copied": "Copiado",
-  "failed": "No se pudo copiar"
+  "failed": "No se pudo copiar",
+  "grouped": "Introduce un número sin separadores de miles."
 }

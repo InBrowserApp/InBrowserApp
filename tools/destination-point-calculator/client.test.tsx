@@ -11,7 +11,7 @@ const base: Values = {
   unit: "m",
 }
 function project(input: Partial<Values> = {}) {
-  return calculate({ ...base, ...input }).result
+  return calculate({ ...base, ...input }, "en").result
 }
 afterEach(() => {
   cleanup()
@@ -87,4 +87,24 @@ test("clears stale results, recovers from errors, and accepts localized digits",
   screen.getByText("0, 1")
   fill(2, "0")
   expect(screen.queryByText(m.arrival)).toBeNull()
+})
+
+test("rejects ambiguous grouping while preserving local decimals", () => {
+  for (const [lang, grouped, decimal] of [
+    ["en", "1,000", "1.000"],
+    ["de", "1.000", "1,000"],
+  ] as const) {
+    expect(
+      calculate({ ...base, distance: grouped, bearing: grouped }, lang).errors
+    ).toMatchObject({ distance: "grouped", bearing: "grouped" })
+    expect(calculate({ ...base, distance: decimal }, lang).result).toEqual(
+      project({ distance: "1" })
+    )
+  }
+  render(<Client lang="en" messages={m} />)
+  fill(2, "1,000")
+  screen.getByText(m.grouped)
+  expect(screen.queryByText(m.empty)).toBeNull()
+  fill(2, "10⁵")
+  screen.getByText(m.badDistance)
 })

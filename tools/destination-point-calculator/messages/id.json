@@ -16,5 +16,6 @@
   "empty": "Masukkan titik awal, arah, dan jarak untuk mencari tujuan.",
   "copy": "Salin koordinat",
   "copied": "Tersalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "grouped": "Masukkan angka tanpa pemisah ribuan."
 }

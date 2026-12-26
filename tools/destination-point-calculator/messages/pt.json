@@ -16,5 +16,6 @@
   "empty": "Insira ponto de partida, azimute e distância para encontrar o destino.",
   "copy": "Copiar coordenadas",
   "copied": "Copiado",
-  "failed": "Falha ao copiar"
+  "failed": "Falha ao copiar",
+  "grouped": "Digite um número sem separadores de milhar."
 }

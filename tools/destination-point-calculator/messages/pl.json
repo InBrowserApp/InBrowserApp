@@ -16,5 +16,6 @@
   "empty": "Wpisz punkt początkowy, namiar i odległość, aby znaleźć cel.",
   "copy": "Kopiuj współrzędne",
   "copied": "Skopiowano",
-  "failed": "Kopiowanie nie powiodło się"
+  "failed": "Kopiowanie nie powiodło się",
+  "grouped": "Wpisz liczbę bez separatorów tysięcy."
 }

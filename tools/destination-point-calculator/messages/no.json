@@ -16,5 +16,6 @@
   "empty": "Skriv inn startpunkt, peiling og avstand for å finne målet.",
   "copy": "Kopier koordinater",
   "copied": "Kopiert",
-  "failed": "Kopiering mislyktes"
+  "failed": "Kopiering mislyktes",
+  "grouped": "Skriv inn et tall uten tusenskilletegn."
 }

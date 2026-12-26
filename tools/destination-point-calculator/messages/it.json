@@ -16,5 +16,6 @@
   "empty": "Inserisci punto di partenza, azimut e distanza per trovare la destinazione.",
   "copy": "Copia coordinate",
   "copied": "Copiato",
-  "failed": "Copia non riuscita"
+  "failed": "Copia non riuscita",
+  "grouped": "Inserisci un numero senza separatori delle migliaia."
 }

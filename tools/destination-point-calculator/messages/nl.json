@@ -16,5 +16,6 @@
   "empty": "Vul startpunt, peiling en afstand in om de bestemming te vinden.",
   "copy": "Coördinaten kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "grouped": "Vul een getal in zonder duizendtalscheiding."
 }

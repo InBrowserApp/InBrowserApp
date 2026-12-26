@@ -23,6 +23,7 @@ test("reads decimal pairs in latitude-first order and rejects out-of-range coord
     expect(parsePair(normalizePair(p))).toEqual({ lat: -1.5, lon: 2 })
   for (const p of ["91,0", "0,-181", "1,2,3", "1;", "x", "0xA,2"])
     expect(parsePair(p)).toBe("invalid")
+  expect(parsePair(normalizePair("1⁰,2"))).toBe("invalid")
   expect(run("1,2", "")).toBeNull()
   expect(run("1,2", "3,200")).toBeNull()
 })

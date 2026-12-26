@@ -16,5 +16,6 @@
   "empty": "Masukkan titik mula, bearing dan jarak untuk mencari destinasi.",
   "copy": "Salin koordinat",
   "copied": "Disalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "grouped": "Masukkan nombor tanpa pemisah ribu."
 }

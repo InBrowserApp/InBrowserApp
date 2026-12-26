@@ -16,5 +16,6 @@
   "empty": "Enter a starting point, bearing and distance to find the destination.",
   "copy": "Copy coordinates",
   "copied": "Copied",
-  "failed": "Copy failed"
+  "failed": "Copy failed",
+  "grouped": "Enter a number without thousands separators."
 }

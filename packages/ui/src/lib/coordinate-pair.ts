@@ -3,7 +3,7 @@ import { normalizeDigits } from "@workspace/ui/lib/file-size-input"
 // Keep spaces while typing and prevent RTL digits from reordering the pair.
 export function normalizePair(raw: string) {
   return raw
-    .replace(/\S+/gu, normalizeDigits)
+    .replace(/[０-９．，；＋－٠-٩۰-۹]+/gu, normalizeDigits)
     .replace(/\p{Bidi_Control}/gu, "")
     .replace(/[−﹣]/g, "-")
     .replaceAll("٫", ".")

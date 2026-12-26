@@ -32,19 +32,15 @@ export default function DestinationPointCalculator({
   const first = useRef<HTMLInputElement>(null)
   const direction = useRef<HTMLInputElement>(null)
   const id = useId()
-  const { errors, result } = calculate(values)
+  const { errors, result } = calculate(values, lang)
   const empty = !values.from && !values.distance && !values.bearing
-  const messages = {
-    from: m.invalid,
-    bearing: m.badAngle,
-    distance: m.badDistance,
-  }
   const hints = { from: m.hint, bearing: m.north, distance: "" }
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-2">
       <fieldset disabled={!ready} className={panel}>
         {(["from", "bearing", "distance"] as const).map((k) => {
-          const note = errors[k] ? messages[k] : hints[k]
+          const error = errors[k]
+          const note = error ? m[error] : hints[k]
           return (
             <div key={k} className="grid min-w-0 gap-1.5">
               <label className="text-sm font-medium" htmlFor={id + k}>
@@ -68,7 +64,7 @@ export default function DestinationPointCalculator({
                   autoComplete="off"
                   spellCheck={false}
                   placeholder={example[k]}
-                  aria-invalid={errors[k]}
+                  aria-invalid={!!error}
                   aria-describedby={note ? id + k + "note" : undefined}
                   onChange={(e) =>
                     set({ ...values, [k]: normalizePair(e.target.value) })
@@ -92,10 +88,10 @@ export default function DestinationPointCalculator({
               </div>
               {note && (
                 <p
-                  role={errors[k] ? "alert" : undefined}
+                  role={error ? "alert" : undefined}
                   id={id + k + "note"}
                   className={
-                    errors[k]
+                    error
                       ? "text-sm text-destructive"
                       : "text-sm text-muted-foreground"
                   }
@@ -187,7 +183,9 @@ export default function DestinationPointCalculator({
             </div>
           </>
         ) : (
-          <p className="text-sm text-muted-foreground">{m.empty}</p>
+          !Object.values(errors).some(Boolean) && (
+            <p className="text-sm text-muted-foreground">{m.empty}</p>
+          )
         )}
       </section>
     </div>

@@ -16,5 +16,6 @@
   "empty": "Varış noktasını bulmak için başlangıç noktası, kerteriz ve mesafe girin.",
   "copy": "Koordinatları kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalama başarısız"
+  "failed": "Kopyalama başarısız",
+  "grouped": "Binlik ayırıcı olmadan sayı girin."
 }
