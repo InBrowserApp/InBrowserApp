@@ -2114,6 +2114,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Tarif Freelancer",
+    slug: "freelance-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Biaya BBM",
     slug: "fuel-cost-calculator",
   },

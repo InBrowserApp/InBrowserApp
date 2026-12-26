@@ -2114,6 +2114,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณอัตราค่าจ้างฟรีแลนซ์",
+    slug: "freelance-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "โปรแกรมคำนวณค่าน้ำมัน",
     slug: "fuel-cost-calculator",
   },

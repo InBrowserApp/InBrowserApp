@@ -2114,6 +2114,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "फ्रीलांस दर कैलकुलेटर",
+    slug: "freelance-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "ईंधन लागत कैलकुलेटर",
     slug: "fuel-cost-calculator",
   },

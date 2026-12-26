@@ -38826,6 +38826,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "freelance-rate-calculator",
+    language: "ar",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "de",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "en",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "es",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "fr",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "he",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "hi",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "id",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "it",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "ja",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "ko",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "ms",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "nl",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "no",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "pl",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "pt",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "ru",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "sv",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "th",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "tr",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "vi",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "freelance-rate-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "fuel-cost-calculator",
     language: "ar",
   },

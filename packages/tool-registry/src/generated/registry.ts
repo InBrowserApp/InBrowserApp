@@ -56621,6 +56621,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["numeric-calculations"],
   },
   {
+    slug: "freelance-rate-calculator",
+    category: "finance",
+    icon: "receipt-text",
+    tags: [
+      "freelance rate calculator",
+      "hourly rate",
+      "billable hours",
+      "project quote",
+      "consulting fees",
+      "contractor",
+      "take-home pay",
+      "self-employed",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة أجر المستقل",
+        description:
+          "احسب الأجر بالساعة وسعر المشروع اللازمين لبلوغ هدفك الصافي، مع المصاريف والوقت غير المدفوع ورسوم المنصة والضرائب التقديرية.",
+      },
+      de: {
+        name: "Stundensatz-Rechner für Freelancer",
+        description:
+          "Berechne Stundensatz und Projektpreis für dein gewünschtes Nettoeinkommen. Berücksichtige Betriebsausgaben, unbezahlte Zeit, Plattformgebühren und geschätzte Steuern.",
+      },
+      en: {
+        name: "Freelance Rate Calculator",
+        description:
+          "Find the hourly rate and project price needed to reach your take-home goal. Include business expenses, unpaid time, platform fees and estimated taxes.",
+      },
+      es: {
+        name: "Calculadora de tarifas para autónomos",
+        description:
+          "Calcula la tarifa por hora y el precio por proyecto necesarios para alcanzar tus ingresos netos deseados, incluyendo gastos, tiempo no facturable, comisiones e impuestos estimados.",
+      },
+      fr: {
+        name: "Calculateur de tarif freelance",
+        description:
+          "Calculez le tarif horaire et le prix de projet nécessaires pour atteindre votre revenu net souhaité, avec frais professionnels, temps non facturé, commissions et impôts estimés.",
+      },
+      he: {
+        name: "מחשבון תעריף לפרילנסר",
+        description:
+          "חשבו תעריף שעתי והצעת מחיר לפרויקט לפי יעד ההכנסה נטו, הוצאות, זמן לא מחויב, עמלות ומס משוער.",
+      },
+      hi: {
+        name: "फ्रीलांस दर कैलकुलेटर",
+        description:
+          "अपने हाथ में आने वाली आय के लक्ष्य के लिए प्रति घंटा दर और प्रोजेक्ट मूल्य निकालें। खर्च, बिना भुगतान का समय, प्लेटफ़ॉर्म शुल्क और अनुमानित कर जोड़ें।",
+      },
+      id: {
+        name: "Kalkulator Tarif Freelancer",
+        description:
+          "Hitung tarif per jam dan harga proyek untuk mencapai target pendapatan bersih. Sertakan biaya usaha, waktu tak dibayar, biaya platform, dan perkiraan pajak.",
+      },
+      it: {
+        name: "Calcolatore tariffa freelance",
+        description:
+          "Calcola la tariffa oraria e il prezzo del progetto per raggiungere il reddito netto desiderato, includendo spese, tempo non fatturabile, commissioni e imposte stimate.",
+      },
+      ja: {
+        name: "フリーランスの時間単価計算ツール",
+        description:
+          "手取り目標を達成するために必要な時給と案件の見積額を計算します。事業経費、請求できない時間、プラットフォーム手数料、概算税額を考慮します。",
+      },
+      ko: {
+        name: "프리랜서 단가 계산기",
+        description:
+          "목표 실수령액을 달성하는 데 필요한 시간당 단가과 프로젝트 견적을 계산합니다. 사업 경비, 청구할 수 없는 시간, 플랫폼 수수료와 예상 세금을 반영합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kadar Freelancer",
+        description:
+          "Kira kadar sejam dan harga projek untuk mencapai sasaran pendapatan bersih. Sertakan kos perniagaan, masa tidak dibayar, yuran platform dan anggaran cukai.",
+      },
+      nl: {
+        name: "Uurtarief berekenen voor freelancers",
+        description:
+          "Bereken het uurtarief en de projectprijs voor je gewenste netto-inkomen, inclusief zakelijke kosten, niet-declarabele tijd, platformkosten en geschatte belasting.",
+      },
+      no: {
+        name: "Timepriskalkulator for frilansere",
+        description:
+          "Beregn timepris og prosjektpris for ønsket nettoinntekt, inkludert driftsutgifter, ubetalt tid, plattformgebyrer og anslått skatt.",
+      },
+      pl: {
+        name: "Kalkulator stawki freelancera",
+        description:
+          "Oblicz stawkę godzinową i wycenę projektu potrzebne do osiągnięcia celu dochodu na rękę. Uwzględnij koszty, czas nieodpłatny, prowizje i szacowane podatki.",
+      },
+      pt: {
+        name: "Calculadora de preço para freelancer",
+        description:
+          "Calcule o valor por hora e o preço do projeto para atingir sua meta líquida, incluindo despesas, tempo não faturável, taxas de plataforma e impostos estimados.",
+      },
+      ru: {
+        name: "Калькулятор ставки фрилансера",
+        description:
+          "Рассчитайте почасовую ставку и стоимость проекта для желаемого дохода на руки с учётом расходов, неоплачиваемого времени, комиссий платформы и налогов.",
+      },
+      sv: {
+        name: "Timpriskalkylator för frilansare",
+        description:
+          "Beräkna timpris och projektpris för ditt önskade nettobelopp, med företagskostnader, obetald tid, plattformsavgifter och uppskattad skatt.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราค่าจ้างฟรีแลนซ์",
+        description:
+          "หาอัตราต่อชั่วโมงและราคาโครงการเพื่อให้ถึงเป้ารายได้สุทธิ รวมค่าใช้จ่ายธุรกิจ เวลาที่ไม่ได้รับเงิน ค่าธรรมเนียมแพลตฟอร์ม และภาษีโดยประมาณ",
+      },
+      tr: {
+        name: "Serbest Çalışan Ücret Hesaplayıcı",
+        description:
+          "Hedef net gelire ulaşmak için gereken saatlik ücreti ve proje teklifini hesaplayın. İş giderlerini, ücretlendirilmeyen zamanı, platform komisyonlarını ve tahmini vergileri dahil edin.",
+      },
+      vi: {
+        name: "Công cụ tính giá dịch vụ freelancer",
+        description:
+          "Tính mức giá theo giờ và giá dự án để đạt mục tiêu thu nhập thực nhận. Tính cả chi phí kinh doanh, thời gian không được trả, phí nền tảng và thuế ước tính.",
+      },
+      "zh-CN": {
+        name: "自由职业报价计算器",
+        description:
+          "计算实现到手收入目标所需的时薪和项目报价，计入经营费用、非计费时间、平台费用及预估税款。",
+      },
+      "zh-TW": {
+        name: "接案報價計算機",
+        description:
+          "計算達成實領收入目標所需的時薪和專案報價，納入營業費用、非計費時間、平台費及預估稅款。",
+      },
+    },
+    relatedGroups: ["pricing-calculations"],
+    relatedTools: [
+      "hourly-to-salary-calculator",
+      "work-hours-calculator",
+      "invoice-receipt-generator",
+      "monthly-budget-calculator",
+    ],
+  },
+  {
     slug: "fuel-cost-calculator",
     category: "finance",
     icon: "fuel",
@@ -225228,6 +225367,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["numeric-calculations"],
+  },
+  "freelance-rate-calculator": {
+    slug: "freelance-rate-calculator",
+    category: "finance",
+    icon: "receipt-text",
+    tags: [
+      "freelance rate calculator",
+      "hourly rate",
+      "billable hours",
+      "project quote",
+      "consulting fees",
+      "contractor",
+      "take-home pay",
+      "self-employed",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة أجر المستقل",
+        description:
+          "احسب الأجر بالساعة وسعر المشروع اللازمين لبلوغ هدفك الصافي، مع المصاريف والوقت غير المدفوع ورسوم المنصة والضرائب التقديرية.",
+      },
+      de: {
+        name: "Stundensatz-Rechner für Freelancer",
+        description:
+          "Berechne Stundensatz und Projektpreis für dein gewünschtes Nettoeinkommen. Berücksichtige Betriebsausgaben, unbezahlte Zeit, Plattformgebühren und geschätzte Steuern.",
+      },
+      en: {
+        name: "Freelance Rate Calculator",
+        description:
+          "Find the hourly rate and project price needed to reach your take-home goal. Include business expenses, unpaid time, platform fees and estimated taxes.",
+      },
+      es: {
+        name: "Calculadora de tarifas para autónomos",
+        description:
+          "Calcula la tarifa por hora y el precio por proyecto necesarios para alcanzar tus ingresos netos deseados, incluyendo gastos, tiempo no facturable, comisiones e impuestos estimados.",
+      },
+      fr: {
+        name: "Calculateur de tarif freelance",
+        description:
+          "Calculez le tarif horaire et le prix de projet nécessaires pour atteindre votre revenu net souhaité, avec frais professionnels, temps non facturé, commissions et impôts estimés.",
+      },
+      he: {
+        name: "מחשבון תעריף לפרילנסר",
+        description:
+          "חשבו תעריף שעתי והצעת מחיר לפרויקט לפי יעד ההכנסה נטו, הוצאות, זמן לא מחויב, עמלות ומס משוער.",
+      },
+      hi: {
+        name: "फ्रीलांस दर कैलकुलेटर",
+        description:
+          "अपने हाथ में आने वाली आय के लक्ष्य के लिए प्रति घंटा दर और प्रोजेक्ट मूल्य निकालें। खर्च, बिना भुगतान का समय, प्लेटफ़ॉर्म शुल्क और अनुमानित कर जोड़ें।",
+      },
+      id: {
+        name: "Kalkulator Tarif Freelancer",
+        description:
+          "Hitung tarif per jam dan harga proyek untuk mencapai target pendapatan bersih. Sertakan biaya usaha, waktu tak dibayar, biaya platform, dan perkiraan pajak.",
+      },
+      it: {
+        name: "Calcolatore tariffa freelance",
+        description:
+          "Calcola la tariffa oraria e il prezzo del progetto per raggiungere il reddito netto desiderato, includendo spese, tempo non fatturabile, commissioni e imposte stimate.",
+      },
+      ja: {
+        name: "フリーランスの時間単価計算ツール",
+        description:
+          "手取り目標を達成するために必要な時給と案件の見積額を計算します。事業経費、請求できない時間、プラットフォーム手数料、概算税額を考慮します。",
+      },
+      ko: {
+        name: "프리랜서 단가 계산기",
+        description:
+          "목표 실수령액을 달성하는 데 필요한 시간당 단가과 프로젝트 견적을 계산합니다. 사업 경비, 청구할 수 없는 시간, 플랫폼 수수료와 예상 세금을 반영합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kadar Freelancer",
+        description:
+          "Kira kadar sejam dan harga projek untuk mencapai sasaran pendapatan bersih. Sertakan kos perniagaan, masa tidak dibayar, yuran platform dan anggaran cukai.",
+      },
+      nl: {
+        name: "Uurtarief berekenen voor freelancers",
+        description:
+          "Bereken het uurtarief en de projectprijs voor je gewenste netto-inkomen, inclusief zakelijke kosten, niet-declarabele tijd, platformkosten en geschatte belasting.",
+      },
+      no: {
+        name: "Timepriskalkulator for frilansere",
+        description:
+          "Beregn timepris og prosjektpris for ønsket nettoinntekt, inkludert driftsutgifter, ubetalt tid, plattformgebyrer og anslått skatt.",
+      },
+      pl: {
+        name: "Kalkulator stawki freelancera",
+        description:
+          "Oblicz stawkę godzinową i wycenę projektu potrzebne do osiągnięcia celu dochodu na rękę. Uwzględnij koszty, czas nieodpłatny, prowizje i szacowane podatki.",
+      },
+      pt: {
+        name: "Calculadora de preço para freelancer",
+        description:
+          "Calcule o valor por hora e o preço do projeto para atingir sua meta líquida, incluindo despesas, tempo não faturável, taxas de plataforma e impostos estimados.",
+      },
+      ru: {
+        name: "Калькулятор ставки фрилансера",
+        description:
+          "Рассчитайте почасовую ставку и стоимость проекта для желаемого дохода на руки с учётом расходов, неоплачиваемого времени, комиссий платформы и налогов.",
+      },
+      sv: {
+        name: "Timpriskalkylator för frilansare",
+        description:
+          "Beräkna timpris och projektpris för ditt önskade nettobelopp, med företagskostnader, obetald tid, plattformsavgifter och uppskattad skatt.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราค่าจ้างฟรีแลนซ์",
+        description:
+          "หาอัตราต่อชั่วโมงและราคาโครงการเพื่อให้ถึงเป้ารายได้สุทธิ รวมค่าใช้จ่ายธุรกิจ เวลาที่ไม่ได้รับเงิน ค่าธรรมเนียมแพลตฟอร์ม และภาษีโดยประมาณ",
+      },
+      tr: {
+        name: "Serbest Çalışan Ücret Hesaplayıcı",
+        description:
+          "Hedef net gelire ulaşmak için gereken saatlik ücreti ve proje teklifini hesaplayın. İş giderlerini, ücretlendirilmeyen zamanı, platform komisyonlarını ve tahmini vergileri dahil edin.",
+      },
+      vi: {
+        name: "Công cụ tính giá dịch vụ freelancer",
+        description:
+          "Tính mức giá theo giờ và giá dự án để đạt mục tiêu thu nhập thực nhận. Tính cả chi phí kinh doanh, thời gian không được trả, phí nền tảng và thuế ước tính.",
+      },
+      "zh-CN": {
+        name: "自由职业报价计算器",
+        description:
+          "计算实现到手收入目标所需的时薪和项目报价，计入经营费用、非计费时间、平台费用及预估税款。",
+      },
+      "zh-TW": {
+        name: "接案報價計算機",
+        description:
+          "計算達成實領收入目標所需的時薪和專案報價，納入營業費用、非計費時間、平台費及預估稅款。",
+      },
+    },
+    relatedGroups: ["pricing-calculations"],
+    relatedTools: [
+      "hourly-to-salary-calculator",
+      "work-hours-calculator",
+      "invoice-receipt-generator",
+      "monthly-budget-calculator",
+    ],
   },
   "fuel-cost-calculator": {
     slug: "fuel-cost-calculator",

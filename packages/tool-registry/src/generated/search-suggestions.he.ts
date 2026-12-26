@@ -2114,6 +2114,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון תעריף לפרילנסר",
+    slug: "freelance-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון עלות דלק",
     slug: "fuel-cost-calculator",
   },

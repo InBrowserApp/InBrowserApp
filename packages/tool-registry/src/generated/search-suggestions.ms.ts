@@ -2114,6 +2114,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Kadar Freelancer",
+    slug: "freelance-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Kos Bahan Api",
     slug: "fuel-cost-calculator",
   },

@@ -2114,6 +2114,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Timpriskalkylator för frilansare",
+    slug: "freelance-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Beräkna bränslekostnad",
     slug: "fuel-cost-calculator",
   },

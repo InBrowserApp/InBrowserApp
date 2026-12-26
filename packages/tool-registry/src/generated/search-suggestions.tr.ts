@@ -2114,6 +2114,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Serbest Çalışan Ücret Hesaplayıcı",
+    slug: "freelance-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Yakıt Maliyeti Hesaplama",
     slug: "fuel-cost-calculator",
   },

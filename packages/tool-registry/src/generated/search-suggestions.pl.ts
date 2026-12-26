@@ -2114,6 +2114,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator stawki freelancera",
+    slug: "freelance-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator kosztów paliwa",
     slug: "fuel-cost-calculator",
   },
