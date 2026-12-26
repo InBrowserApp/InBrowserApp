@@ -24,6 +24,7 @@ test("keeps uniform widths and includes both outer gaps", () => {
 
 test("handles native digits, numeric order and exact values above Number precision", () => {
   expect(check("１０、९، ٧；۸;๑๒").preview).toBe("11")
+  expect(check("١؛٣").preview).toBe("2")
   expect(check("9007199254740992,9007199254740994").preview).toBe(
     "9007199254740993"
   )

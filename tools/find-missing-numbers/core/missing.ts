@@ -17,7 +17,7 @@ export function parseList(source: string) {
   const numbers = new Set<bigint>()
   let entries = 0
   let width = 0
-  for (const [token] of source.matchAll(/[^\s,;،，、；]+/g)) {
+  for (const [token] of source.matchAll(/[^\s,;،؛，、；]+/g)) {
     if (++entries > entryLimit) return { kind: "large" } as const
     const item = normalize(token)
     if (!integer.test(item)) return { kind: "invalid", entries } as const
