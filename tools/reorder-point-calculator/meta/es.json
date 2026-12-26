@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora del punto de pedido",
+  "description": "Calcula cuándo reponer existencias según la demanda diaria, el plazo de entrega y el stock de seguridad. Compara la posición de inventario con el punto de pedido en unidades enteras."
+}

@@ -1,0 +1,22 @@
+{
+  "daily": "Gemiddelde dagelijkse vraag",
+  "lead": "Levertijd in dagen",
+  "buffer": "Veiligheidsvoorraad",
+  "position": "Voorraadpositie",
+  "optional": "Optioneel",
+  "hint": "Gebruik dezelfde eenheid voor vraag en voorraad. Laat veiligheidsvoorraad leeg voor nul.",
+  "positionHint": "Aanwezige voorraad + besteld − achterstallige klantorders",
+  "positive": "Vul een positief getal in met maximaal 9 cijfers voor en 4 na de komma.",
+  "stockError": "Vul nul of een positief geheel getal van maximaal 18 cijfers in.",
+  "positionError": "Vul een geheel getal van maximaal 18 cijfers in. Negatieve waarden zijn toegestaan.",
+  "point": "Bestelpunt",
+  "demand": "Vraag tijdens de levertijd",
+  "above": "Eenheden boven het bestelpunt",
+  "reached": "Bestelpunt bereikt. Controleer de aanvulling.",
+  "prompt": "Vul de dagelijkse vraag en levertijd in om het bestelpunt te berekenen.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

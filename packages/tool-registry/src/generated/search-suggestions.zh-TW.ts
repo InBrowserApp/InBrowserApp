@@ -4863,6 +4863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rental-yield-calculator",
   },
   {
+    category: "finance",
+    name: "再訂購點計算器",
+    slug: "reorder-point-calculator",
+  },
+  {
     category: "science",
     name: "電阻色碼計算機",
     slug: "resistor-color-code-calculator",

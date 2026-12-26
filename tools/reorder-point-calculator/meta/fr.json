@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de point de commande",
+  "description": "Déterminez quand réapprovisionner selon la demande quotidienne, le délai fournisseur et le stock de sécurité. Comparez la position de stock au point de commande en unités entières."
+}

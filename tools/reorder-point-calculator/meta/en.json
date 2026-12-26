@@ -1,0 +1,4 @@
+{
+  "name": "Reorder Point Calculator",
+  "description": "Find when to reorder stock based on daily demand, supplier lead time and safety stock. Compare your inventory position with the reorder point in whole units."
+}

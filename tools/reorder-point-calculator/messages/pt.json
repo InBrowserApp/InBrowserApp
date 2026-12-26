@@ -1,0 +1,22 @@
+{
+  "daily": "Demanda média diária",
+  "lead": "Prazo de entrega em dias",
+  "buffer": "Estoque de segurança",
+  "position": "Posição de estoque",
+  "optional": "Opcional",
+  "hint": "Use a mesma unidade para a demanda e o estoque. Deixe o estoque de segurança vazio para usar zero.",
+  "positionHint": "Estoque disponível + pedidos de compra pendentes − pedidos de clientes pendentes",
+  "positive": "Digite um número positivo com até 9 dígitos inteiros e 4 casas decimais.",
+  "stockError": "Digite zero ou um inteiro positivo com até 18 dígitos.",
+  "positionError": "Digite um inteiro com até 18 dígitos. Valores negativos são permitidos.",
+  "point": "Ponto de pedido",
+  "demand": "Demanda durante o prazo de entrega",
+  "above": "Unidades acima do ponto de pedido",
+  "reached": "Ponto de pedido atingido. Verifique a reposição.",
+  "prompt": "Informe a demanda diária e o prazo de entrega para calcular o ponto de pedido.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

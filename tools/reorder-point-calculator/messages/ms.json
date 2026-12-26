@@ -1,0 +1,22 @@
+{
+  "daily": "Purata permintaan harian",
+  "lead": "Masa menunggu dalam hari",
+  "buffer": "Stok keselamatan",
+  "position": "Kedudukan inventori",
+  "optional": "Pilihan",
+  "hint": "Gunakan unit yang sama untuk permintaan dan stok. Biarkan stok keselamatan kosong untuk sifar.",
+  "positionHint": "Stok tersedia + pesanan kepada pembekal − pesanan pelanggan tertunggak",
+  "positive": "Masukkan nombor positif dengan maksimum 9 digit nombor bulat dan 4 tempat perpuluhan.",
+  "stockError": "Masukkan sifar atau nombor bulat positif dengan maksimum 18 digit.",
+  "positionError": "Masukkan nombor bulat dengan maksimum 18 digit. Nilai negatif dibenarkan.",
+  "point": "Titik pesanan semula",
+  "demand": "Permintaan sepanjang masa menunggu",
+  "above": "Unit melebihi titik pesanan semula",
+  "reached": "Titik pesanan semula telah dicapai. Semak penambahan stok sekarang.",
+  "prompt": "Masukkan permintaan harian dan masa menunggu untuk mengira titik pesanan semula.",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

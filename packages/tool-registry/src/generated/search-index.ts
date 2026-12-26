@@ -126334,6 +126334,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "reorder-point-calculator",
+    category: "finance",
+    icon: "box",
+    tags: [
+      "reorder point",
+      "ROP",
+      "safety stock",
+      "inventory management",
+      "lead time demand",
+      "restock",
+      "inventory position",
+      "replenishment",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نقطة إعادة الطلب",
+        description:
+          "حدد موعد إعادة طلب المخزون بناءً على الطلب اليومي ومدة التوريد ومخزون الأمان. قارن وضع المخزون بنقطة إعادة الطلب بوحدات صحيحة.",
+      },
+      de: {
+        name: "Meldebestand berechnen",
+        description:
+          "Berechne anhand von Tagesbedarf, Lieferzeit und Sicherheitsbestand, wann du nachbestellen solltest. Vergleiche die Bestandsposition mit dem Meldebestand in ganzen Einheiten.",
+      },
+      en: {
+        name: "Reorder Point Calculator",
+        description:
+          "Find when to reorder stock based on daily demand, supplier lead time and safety stock. Compare your inventory position with the reorder point in whole units.",
+      },
+      es: {
+        name: "Calculadora del punto de pedido",
+        description:
+          "Calcula cuándo reponer existencias según la demanda diaria, el plazo de entrega y el stock de seguridad. Compara la posición de inventario con el punto de pedido en unidades enteras.",
+      },
+      fr: {
+        name: "Calculateur de point de commande",
+        description:
+          "Déterminez quand réapprovisionner selon la demande quotidienne, le délai fournisseur et le stock de sécurité. Comparez la position de stock au point de commande en unités entières.",
+      },
+      he: {
+        name: "מחשבון נקודת הזמנה מחדש",
+        description:
+          "מצאו מתי להזמין מלאי לפי ביקוש יומי, זמן אספקה ומלאי ביטחון. השוו את מצב המלאי לנקודת ההזמנה ביחידות שלמות.",
+      },
+      hi: {
+        name: "रीऑर्डर पॉइंट कैलकुलेटर",
+        description:
+          "दैनिक मांग, आपूर्ति समय और सुरक्षा स्टॉक से तय करें कि स्टॉक दोबारा कब मंगाना है। पूर्ण इकाइयों में इन्वेंटरी स्थिति की रीऑर्डर पॉइंट से तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Titik Pemesanan Ulang",
+        description:
+          "Tentukan waktu pemesanan ulang berdasarkan permintaan harian, waktu tunggu pemasok, dan stok pengaman. Bandingkan posisi persediaan dengan titik pemesanan ulang dalam satuan bulat.",
+      },
+      it: {
+        name: "Calcolatore del punto di riordino",
+        description:
+          "Scopri quando riordinare in base alla domanda giornaliera, al tempo di consegna e alla scorta di sicurezza. Confronta la posizione di magazzino con il punto di riordino in unità intere.",
+      },
+      ja: {
+        name: "発注点計算機",
+        description:
+          "日々の需要、仕入先のリードタイム、安全在庫から発注時期を求め、在庫ポジションと発注点を整数単位で比較します。",
+      },
+      ko: {
+        name: "재주문점 계산기",
+        description:
+          "일일 수요, 공급업체 리드 타임과 안전 재고를 바탕으로 재주문 시점을 찾고 재고 포지션을 재주문점과 정수 단위로 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Titik Pesanan Semula",
+        description:
+          "Tentukan masa untuk membuat pesanan semula berdasarkan permintaan harian, masa menunggu pembekal dan stok keselamatan. Bandingkan kedudukan inventori dengan titik pesanan semula dalam unit bulat.",
+      },
+      nl: {
+        name: "Bestelpunt berekenen",
+        description:
+          "Bereken wanneer je voorraad moet bijbestellen op basis van dagelijkse vraag, levertijd en veiligheidsvoorraad. Vergelijk de voorraadpositie met het bestelpunt in hele eenheden.",
+      },
+      no: {
+        name: "Beregn bestillingspunkt",
+        description:
+          "Finn ut når lageret bør fylles på ut fra daglig etterspørsel, leveringstid og sikkerhetslager. Sammenlign lagerposisjonen med bestillingspunktet i hele enheter.",
+      },
+      pl: {
+        name: "Kalkulator punktu ponownego zamówienia",
+        description:
+          "Ustal moment zamówienia na podstawie dziennego popytu, czasu dostawy i zapasu bezpieczeństwa. Porównaj pozycję zapasu z punktem zamówienia w pełnych jednostkach.",
+      },
+      pt: {
+        name: "Calculadora de ponto de pedido",
+        description:
+          "Saiba quando repor o estoque com base na demanda diária, no prazo de entrega e no estoque de segurança. Compare a posição de estoque com o ponto de pedido em unidades inteiras.",
+      },
+      ru: {
+        name: "Калькулятор точки заказа",
+        description:
+          "Определите момент заказа по среднему дневному спросу, сроку поставки и страховому запасу. Сравните позицию запасов с точкой заказа в целых единицах.",
+      },
+      sv: {
+        name: "Beräkna beställningspunkt",
+        description:
+          "Beräkna när lagret ska fyllas på utifrån daglig efterfrågan, ledtid och säkerhetslager. Jämför lagerpositionen med beställningspunkten i hela enheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณจุดสั่งซื้อซ้ำ",
+        description:
+          "หาจังหวะสั่งซื้อซ้ำจากความต้องการรายวัน ระยะเวลารอสินค้าจากผู้ขาย และสต็อกสำรอง พร้อมเปรียบเทียบสถานะสินค้าคงคลังกับจุดสั่งซื้อซ้ำเป็นจำนวนเต็ม",
+      },
+      tr: {
+        name: "Yeniden Sipariş Noktası Hesaplayıcı",
+        description:
+          "Günlük talep, tedarik süresi ve emniyet stokuna göre stokun ne zaman sipariş edileceğini bulun. Stok pozisyonunu yeniden sipariş noktasıyla tam birimler üzerinden karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính điểm đặt hàng lại",
+        description:
+          "Xác định thời điểm đặt hàng lại dựa trên nhu cầu hàng ngày, thời gian chờ của nhà cung cấp và tồn kho an toàn. So sánh vị thế tồn kho với điểm đặt hàng lại theo đơn vị nguyên.",
+      },
+      "zh-CN": {
+        name: "再订货点计算器",
+        description:
+          "根据日需求量、供应商交货周期和安全库存确定何时补货，并以整数单位比较库存头寸与再订货点。",
+      },
+      "zh-TW": {
+        name: "再訂購點計算器",
+        description:
+          "根據每日需求、供應商交貨前置時間和安全庫存判斷何時補貨，並以整數單位比較庫存部位與再訂購點。",
+      },
+    },
+  },
+  {
     slug: "resistor-color-code-calculator",
     category: "science",
     secondaryCategories: ["developer"],

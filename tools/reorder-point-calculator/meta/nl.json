@@ -1,0 +1,4 @@
+{
+  "name": "Bestelpunt berekenen",
+  "description": "Bereken wanneer je voorraad moet bijbestellen op basis van dagelijkse vraag, levertijd en veiligheidsvoorraad. Vergelijk de voorraadpositie met het bestelpunt in hele eenheden."
+}

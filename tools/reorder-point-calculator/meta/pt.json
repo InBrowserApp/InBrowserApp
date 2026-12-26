@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de ponto de pedido",
+  "description": "Saiba quando repor o estoque com base na demanda diária, no prazo de entrega e no estoque de segurança. Compare a posição de estoque com o ponto de pedido em unidades inteiras."
+}

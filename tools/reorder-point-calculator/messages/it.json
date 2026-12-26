@@ -1,0 +1,22 @@
+{
+  "daily": "Domanda media giornaliera",
+  "lead": "Tempo di consegna in giorni",
+  "buffer": "Scorta di sicurezza",
+  "position": "Posizione di magazzino",
+  "optional": "Facoltativo",
+  "hint": "Usa la stessa unità per la domanda e le scorte. Lascia vuota la scorta di sicurezza per indicare zero.",
+  "positionHint": "Disponibilità + ordini in arrivo − ordini clienti inevasi",
+  "positive": "Inserisci un numero positivo con massimo 9 cifre intere e 4 decimali.",
+  "stockError": "Inserisci zero o un intero positivo di massimo 18 cifre.",
+  "positionError": "Inserisci un intero di massimo 18 cifre. Sono ammessi valori negativi.",
+  "point": "Punto di riordino",
+  "demand": "Domanda durante il tempo di consegna",
+  "above": "Unità sopra il punto di riordino",
+  "reached": "Punto di riordino raggiunto. Verifica il rifornimento.",
+  "prompt": "Inserisci domanda giornaliera e tempo di consegna per calcolare il punto di riordino.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

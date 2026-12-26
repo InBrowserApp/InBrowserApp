@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính điểm đặt hàng lại",
+  "description": "Xác định thời điểm đặt hàng lại dựa trên nhu cầu hàng ngày, thời gian chờ của nhà cung cấp và tồn kho an toàn. So sánh vị thế tồn kho với điểm đặt hàng lại theo đơn vị nguyên."
+}

@@ -1,0 +1,22 @@
+{
+  "daily": "Average daily demand",
+  "lead": "Lead time in days",
+  "buffer": "Safety stock",
+  "position": "Inventory position",
+  "optional": "Optional",
+  "hint": "Use the same unit for demand and stock, such as items or cases. Leave safety stock blank for zero.",
+  "positionHint": "On hand + on order − backorders",
+  "positive": "Enter a positive number with up to 9 whole digits and 4 decimal places.",
+  "stockError": "Enter zero or a positive whole number with up to 18 digits.",
+  "positionError": "Enter an integer with up to 18 digits. Negative values are allowed.",
+  "point": "Reorder point",
+  "demand": "Demand during lead time",
+  "above": "Units above the reorder point",
+  "reached": "Reorder point reached. Review replenishment now.",
+  "prompt": "Enter daily demand and lead time to calculate the reorder point.",
+  "example": "Load example",
+  "clear": "Clear",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}
