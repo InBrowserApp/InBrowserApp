@@ -1,0 +1,4 @@
+{
+  "name": "Podziel Excel według wartości w kolumnie",
+  "description": "Podziel arkusz Excel na osobne pliki XLSX według regionu, klienta lub innej wartości w kolumnie. Sprawdź liczbę wierszy i pobierz pliki w archiwum ZIP."
+}

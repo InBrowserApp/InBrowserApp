@@ -1,0 +1,4 @@
+{
+  "name": "Split Excel by Column Value",
+  "description": "Split one Excel sheet into separate XLSX files by region, customer or any column value. Preview row counts and download the grouped files as a ZIP."
+}

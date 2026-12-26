@@ -35,7 +35,7 @@ function snapshot(sheet: WorkSheet) {
 }
 export function openWorkbook(
   bytes: Uint8Array,
-  { preserveErrors = false } = {}
+  { preserveErrors = false }: { preserveErrors?: boolean | "all" } = {}
 ) {
   // A stale worksheet dimension would silently truncate the new workbook.
   const { book, info } = readXlsx(

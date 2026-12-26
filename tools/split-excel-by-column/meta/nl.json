@@ -1,0 +1,4 @@
+{
+  "name": "Excel splitsen op kolomwaarde",
+  "description": "Splits één Excel-werkblad in XLSX-bestanden op regio, klant of een andere kolomwaarde. Bekijk het aantal rijen en download de groepen als ZIP."
+}
