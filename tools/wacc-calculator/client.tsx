@@ -135,79 +135,77 @@ export default function WaccCalculator({
           })}
         </div>
       </fieldset>
-      <section className={panel + " bg-muted/30"}>
-        <div role="status" className="grid min-w-0 gap-4 tabular-nums">
-          <div className="grid gap-1">
-            <h2 className="font-medium">{m.annual}</h2>
-            {result ? (
-              <bdi
-                dir="ltr"
-                className="justify-self-start text-3xl font-semibold"
+      <section className={panel + " bg-muted/30 tabular-nums"}>
+        <div role="status" className="grid gap-1">
+          <h2 className="font-medium">{m.annual}</h2>
+          {result ? (
+            <bdi
+              dir="ltr"
+              className="justify-self-start text-3xl font-semibold"
+            >
+              {result.annual}
+            </bdi>
+          ) : (
+            !Object.keys(errors).length && (
+              <p className="text-sm text-muted-foreground">{m.prompt}</p>
+            )
+          )}
+        </div>
+        {result && (
+          <>
+            <div className="grid gap-2">
+              <div
+                aria-hidden="true"
+                className="h-2 overflow-hidden rounded-full bg-amber-600 dark:bg-amber-400"
               >
-                {result.annual}
-              </bdi>
-            ) : (
-              !Object.keys(errors).length && (
-                <p className="text-sm text-muted-foreground">{m.prompt}</p>
-              )
-            )}
-          </div>
-          {result && (
-            <>
-              <div className="grid gap-2">
                 <div
-                  aria-hidden="true"
-                  className="h-2 overflow-hidden rounded-full bg-amber-600 dark:bg-amber-400"
-                >
+                  className="h-full bg-sky-700 dark:bg-sky-400"
+                  style={{ width: result.share * 100 + "%" }}
+                />
+              </div>
+              <dl className="grid grid-cols-2 gap-3">
+                {weights.map((key) => (
                   <div
-                    className="h-full bg-sky-700 dark:bg-sky-400"
-                    style={{ width: result.share * 100 + "%" }}
-                  />
-                </div>
-                <dl className="grid grid-cols-2 gap-3">
-                  {weights.map((key) => (
+                    className="row-span-2 grid grid-rows-subgrid gap-1"
+                    key={key}
+                  >
+                    <dt className="flex items-baseline gap-1.5 text-sm text-muted-foreground">
+                      <span
+                        aria-hidden="true"
+                        className={
+                          "size-2 shrink-0 rounded-full " +
+                          (key === "equityWeight"
+                            ? "bg-sky-700 dark:bg-sky-400"
+                            : "bg-amber-600 dark:bg-amber-400")
+                        }
+                      />
+                      {m[key]}
+                    </dt>
+                    <dd className="font-medium">
+                      <bdi dir="ltr">{result[key]}</bdi>
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+            <dl className="divide-y text-sm">
+              {costs.map(
+                (key) =>
+                  result[key] !== null && (
                     <div
-                      className="row-span-2 grid grid-rows-subgrid gap-1"
+                      className="flex flex-wrap justify-between gap-x-2 gap-y-1 py-2"
                       key={key}
                     >
-                      <dt className="flex items-baseline gap-1.5 text-sm text-muted-foreground">
-                        <span
-                          aria-hidden="true"
-                          className={
-                            "size-2 shrink-0 rounded-full " +
-                            (key === "equityWeight"
-                              ? "bg-sky-700 dark:bg-sky-400"
-                              : "bg-amber-600 dark:bg-amber-400")
-                          }
-                        />
-                        {m[key]}
-                      </dt>
+                      <dt>{m[key]}</dt>
                       <dd className="font-medium">
                         <bdi dir="ltr">{result[key]}</bdi>
                       </dd>
                     </div>
-                  ))}
-                </dl>
-              </div>
-              <dl className="divide-y text-sm">
-                {costs.map(
-                  (key) =>
-                    result[key] !== null && (
-                      <div
-                        className="flex flex-wrap justify-between gap-x-2 gap-y-1 py-2"
-                        key={key}
-                      >
-                        <dt>{m[key]}</dt>
-                        <dd className="font-medium">
-                          <bdi dir="ltr">{result[key]}</bdi>
-                        </dd>
-                      </div>
-                    )
-                )}
-              </dl>
-            </>
-          )}
-        </div>
+                  )
+              )}
+            </dl>
+          </>
+        )}
         <ToolCopyButton
           key={copy}
           className={action + " justify-self-start"}

@@ -87,6 +87,11 @@ test("updates results, hides unused costs, recovers after errors and restores th
   expect(field("tax").value).toBe("")
   expect(screen.queryByText(m.afterTax)).toBeNull()
   expect(copy().disabled).toBe(false)
+  change("debt", "40")
+  expect(field("rd").value).toBe("x")
+  expect(field("tax").value).toBe("25")
+  expect(copy().disabled).toBe(true)
+  change("debt", "0")
   change("equity", "0")
   screen.getByText(m.zero)
   fireEvent.click(screen.getByText(m.clear))
@@ -108,4 +113,12 @@ test("copies isolated RTL values and skips debt assumptions for an all-equity fi
   expect(text).not.toContain(m.rd)
   expect(text).not.toContain(m.tax)
   expect(text).not.toContain(m.afterTax)
+})
+
+test("keeps displayed weights complementary at a rounding tie", () => {
+  expect(run({ equity: "1", debt: "127" }).result).toMatchObject({
+    equityWeight: "0.7813%",
+    debtWeight: "99.2187%",
+    annual: "3.7988%",
+  })
 })

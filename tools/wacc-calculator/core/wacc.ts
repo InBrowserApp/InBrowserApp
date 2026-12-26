@@ -59,20 +59,22 @@ export function calculate(input: Values, lang: string) {
     style: "percent",
     maximumFractionDigits: 4,
   })
-  function rate(n: bigint, denominator: bigint) {
-    return percent.format(Number(rounded(n, denominator)) / 1e6)
+  // Split the displayed 100% once. Keep exact amounts for both contributions.
+  const equityWeight = rounded(e * one, total)
+  function rate(n: bigint) {
+    return percent.format(Number(n) / 1e6)
   }
   return {
     errors,
     disabled,
     result: {
-      annual: rate(equity + debt, total * one),
-      equityWeight: rate(e * one, total),
-      debtWeight: rate(d * one, total),
-      afterTax: d === 0n ? null : rate(afterTax, one),
-      weightedEquity: rate(equity, total * one),
-      weightedDebt: rate(debt, total * one),
-      share: Number(e) / Number(total),
+      annual: rate(rounded(equity + debt, total * one)),
+      equityWeight: rate(equityWeight),
+      debtWeight: rate(one - equityWeight),
+      afterTax: d === 0n ? null : rate(rounded(afterTax, one)),
+      weightedEquity: rate(rounded(equity, total * one)),
+      weightedDebt: rate(rounded(debt, total * one)),
+      share: Number(equityWeight) / 1e6,
     },
   }
 }
