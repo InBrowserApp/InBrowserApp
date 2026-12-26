@@ -2708,6 +2708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "har-sanitizer",
   },
   {
+    category: "science",
+    name: "HbA1c Dönüştürücü",
+    slug: "hba1c-converter",
+  },
+  {
     category: "developer",
     name: "HDF5 Görüntüleyici",
     slug: "hdf5-viewer",

@@ -1,0 +1,4 @@
+{
+  "name": "HbA1c-omvandlare",
+  "description": "Omvandla HbA1c mellan NGSP-procent (%) och IFCC mmol/mol. Jämför provsvar och se uppskattat medelglukos (eAG) i mg/dL och mmol/L."
+}

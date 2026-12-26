@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển đổi HbA1c",
+  "description": "Chuyển đổi HbA1c giữa phần trăm NGSP (%) và IFCC mmol/mol. So sánh kết quả xét nghiệm và xem đường huyết trung bình ước tính (eAG) theo mg/dL và mmol/L."
+}

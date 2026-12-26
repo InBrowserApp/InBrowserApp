@@ -1,0 +1,13 @@
+{
+  "hint": "Nhập giá trị HbA1c trên kết quả xét nghiệm vào một trong hai ô.",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "average": "Đường huyết trung bình ước tính (eAG)",
+  "note": "Giá trị ước tính phản ánh khoảng 2–3 tháng, không phải đường huyết hiện tại hay lúc đói.",
+  "outside": "Công cụ chỉ hiển thị eAG khi HbA1c sau làm tròn nằm trong khoảng 5,0–12,0%.",
+  "percentError": "Nhập HbA1c từ 3 đến 20%. Kiểm tra đơn vị trên kết quả xét nghiệm.",
+  "ifccError": "Nhập HbA1c từ 9 đến 195 mmol/mol. Kiểm tra đơn vị trên kết quả xét nghiệm.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không thể sao chép"
+}

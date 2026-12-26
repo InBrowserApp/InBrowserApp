@@ -1,0 +1,4 @@
+{
+  "name": "HbA1c-omregner",
+  "description": "Regn om HbA1c mellom NGSP-prosent (%) og IFCC mmol/mol. Sammenlign prøvesvar og se estimert gjennomsnittlig glukose (eAG) i mg/dL og mmol/L."
+}

@@ -1,0 +1,13 @@
+{
+  "hint": "Saisissez la valeur d’HbA1c de votre analyse dans l’un des deux champs.",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "average": "Glycémie moyenne estimée (eAG)",
+  "note": "Cette estimation couvre environ 2 à 3 mois. Ce n’est pas une glycémie actuelle ni à jeun.",
+  "outside": "Cet outil affiche l’eAG uniquement lorsque l’HbA1c arrondi se situe entre 5,0 et 12,0 %.",
+  "percentError": "Saisissez un pourcentage d’HbA1c compris entre 3 et 20. Vérifiez l’unité sur votre compte rendu.",
+  "ifccError": "Saisissez une valeur d’HbA1c comprise entre 9 et 195 mmol/mol. Vérifiez l’unité sur votre compte rendu.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "copyFailed": "Impossible de copier"
+}

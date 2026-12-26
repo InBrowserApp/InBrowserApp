@@ -2708,6 +2708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "har-sanitizer",
   },
   {
+    category: "science",
+    name: "糖化血红蛋白（HbA1c）换算器",
+    slug: "hba1c-converter",
+  },
+  {
     category: "developer",
     name: "HDF5 查看器",
     slug: "hdf5-viewer",

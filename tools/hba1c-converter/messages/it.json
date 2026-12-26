@@ -1,0 +1,13 @@
+{
+  "hint": "Inserisci il valore HbA1c del referto in uno dei due campi.",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "average": "Glicemia media stimata (eAG)",
+  "note": "Questa stima copre circa 2–3 mesi. Non è una misurazione della glicemia attuale o a digiuno.",
+  "outside": "Lo strumento mostra l’eAG solo quando l’HbA1c arrotondata è compresa tra 5,0 e 12,0%.",
+  "percentError": "Inserisci una percentuale di HbA1c tra 3 e 20. Controlla l’unità nel referto.",
+  "ifccError": "Inserisci un valore di HbA1c tra 9 e 195 mmol/mol. Controlla l’unità nel referto.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "copyFailed": "Impossibile copiare"
+}

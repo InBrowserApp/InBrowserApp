@@ -1,0 +1,4 @@
+{
+  "name": "HbA1c換算",
+  "description": "HbA1cをNGSPの百分率（%）とIFCCのmmol/molの間で換算。検査結果を比較し、推算平均血糖値（eAG）をmg/dLとmmol/Lで確認できます。"
+}

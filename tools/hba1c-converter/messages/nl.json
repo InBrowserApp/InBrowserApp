@@ -1,0 +1,13 @@
+{
+  "hint": "Vul de HbA1c-waarde uit uw laboratoriumuitslag in een van de velden in.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "average": "Geschatte gemiddelde glucosewaarde (eAG)",
+  "note": "Deze schatting beslaat ongeveer 2–3 maanden. Het is geen actuele of nuchtere glucosewaarde.",
+  "outside": "Deze tool toont de eAG alleen als de afgeronde HbA1c tussen 5,0 en 12,0% ligt.",
+  "percentError": "Vul een HbA1c-percentage van 3 tot 20 in. Controleer de eenheid op uw uitslag.",
+  "ifccError": "Vul een HbA1c-waarde van 9 tot 195 mmol/mol in. Controleer de eenheid op uw uitslag.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}
