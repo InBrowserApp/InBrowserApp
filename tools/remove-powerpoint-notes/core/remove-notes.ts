@@ -90,12 +90,20 @@ async function cleanManifest(entry: FileEntry, files: Map<string, FileEntry>) {
   let presentation = false
   const pages = new Set<string>()
   const ns = "http://schemas.openxmlformats.org/package/2006/content-types"
-  for (const node of Array.from(xml.getElementsByTagNameNS(ns, "Override"))) {
-    const type = node.getAttribute("ContentType") ?? ""
+  for (const node of Array.from(xml.getElementsByTagNameNS(ns, "*"))) {
+    const type = node.getAttribute("ContentType")?.trim().toLowerCase() ?? ""
     const path = node.getAttribute("PartName")?.slice(1) ?? ""
     if (type.includes("digital-signature")) throw new Error("Signed package")
-    if (path === main && type === mime + ".main+xml") presentation = true
-    if (type.endsWith(".notesSlide+xml")) {
+    if (
+      node.localName === "Override" &&
+      path === main &&
+      type === mime + ".main+xml"
+    )
+      presentation = true
+    if (type.endsWith(".notesslide+xml")) {
+      // A default declaration can cover arbitrary parts outside ppt/notesSlides.
+      if (node.localName !== "Override")
+        throw new Error("Unsupported notes declaration")
       if (!/^ppt\/notesSlides\/[^/]+\.xml$/.test(path) || !files.has(path))
         throw new Error("Unsupported notes page")
       pages.add(path)

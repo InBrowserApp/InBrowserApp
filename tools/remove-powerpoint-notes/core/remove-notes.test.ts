@@ -176,3 +176,14 @@ test("limits oversized inputs and excessive ZIP entries before reading contents"
     entries.mockRestore()
   }
 })
+
+test("does not export a partial cleanup when a custom notes part uses a default type", async () => {
+  const extra =
+    '<Default Extension="notes" ContentType="application/vnd.openxmlformats-officedocument.presentationml.notesSlide+xml"/>'
+  const file = await deck({
+    [manifest]: types.replace("</Types>", extra + "</Types>"),
+    [rels]: link("notesSlide", "../custom/private.notes"),
+    "ppt/custom/private.notes": "<notes>private speaker script</notes>",
+  })
+  expect(await removeNotes(file)).toBe("failed")
+})
