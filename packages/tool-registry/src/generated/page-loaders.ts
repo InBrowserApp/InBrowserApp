@@ -650,6 +650,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "hid-report-viewer": () => import("@tool/hid-report-viewer/page"),
   "highwayhash-hash-text-or-file": () =>
     import("@tool/highwayhash-hash-text-or-file/page"),
+  "hiking-time-calculator": () => import("@tool/hiking-time-calculator/page"),
   "histogram-maker": () => import("@tool/histogram-maker/page"),
   "hmac-generator": () => import("@tool/hmac-generator/page"),
   "home-affordability-calculator": () =>

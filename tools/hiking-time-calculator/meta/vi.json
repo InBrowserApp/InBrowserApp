@@ -1,0 +1,4 @@
+{
+  "name": "Tính thời gian đi bộ đường dài",
+  "description": "Ước tính thời gian đi bộ đường dài theo quy tắc Naismith dựa trên quãng đường và tổng độ cao leo lên. Nhập thời gian nghỉ và giờ khởi hành để dự kiến giờ đến."
+}

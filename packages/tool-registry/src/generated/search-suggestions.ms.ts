@@ -2568,6 +2568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "highwayhash-hash-text-or-file",
   },
   {
+    category: "time",
+    name: "Kalkulator Masa Pendakian",
+    slug: "hiking-time-calculator",
+  },
+  {
     category: "math",
     name: "Penjana Histogram",
     slug: "histogram-maker",

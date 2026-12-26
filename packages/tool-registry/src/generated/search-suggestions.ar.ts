@@ -2568,6 +2568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "highwayhash-hash-text-or-file",
   },
   {
+    category: "time",
+    name: "حاسبة مدة المشي في المسارات الجبلية",
+    slug: "hiking-time-calculator",
+  },
+  {
     category: "math",
     name: "إنشاء مدرج تكراري",
     slug: "histogram-maker",
