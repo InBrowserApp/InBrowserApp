@@ -6,7 +6,7 @@
   "hint": "Rensar alla kodcellers utdata, körningsräknare och sparade widgettillstånd.",
   "busy": "Rensar utdata…",
   "cancel": "Avbryt",
-  "limit": "Välj en anteckningsbok på högst 64 MiB med färre än 100 000 celler.",
+  "limit": "Anteckningsboken är för stor eller komplex. Välj en anteckningsbok på högst 64 MiB med färre än 100 000 celler.",
   "failed": "Kunde inte läsa anteckningsboken. Välj en giltig UTF-8-.ipynb-fil i anteckningsboksformat 4.",
   "empty": "Anteckningsboken har redan inga utdata, körningsräknare eller sparade widgettillstånd.",
   "outputs": "Utdata borttagna",

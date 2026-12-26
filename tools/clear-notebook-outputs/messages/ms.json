@@ -6,7 +6,7 @@
   "hint": "Mengosongkan semua output sel kod, kiraan pelaksanaan dan keadaan widget tersimpan.",
   "busy": "Mengosongkan output…",
   "cancel": "Batal",
-  "limit": "Pilih buku nota sehingga 64 MiB dengan kurang daripada 100,000 sel.",
+  "limit": "Buku nota terlalu besar atau rumit. Pilih buku nota sehingga 64 MiB dengan kurang daripada 100,000 sel.",
   "failed": "Buku nota tidak dapat dibaca. Pilih fail .ipynb UTF-8 sah dalam format buku nota 4.",
   "empty": "Buku nota ini sudah tiada output, kiraan pelaksanaan atau keadaan widget tersimpan.",
   "outputs": "Output dibuang",

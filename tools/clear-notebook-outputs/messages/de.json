@@ -6,7 +6,7 @@
   "hint": "Entfernt alle Codezellen-Ausgaben, Ausführungszähler und gespeicherten Widget-Zustände.",
   "busy": "Ausgaben werden gelöscht…",
   "cancel": "Abbrechen",
-  "limit": "Wähle ein Notebook bis 64 MiB mit weniger als 100.000 Zellen.",
+  "limit": "Das Notebook ist zu groß oder zu komplex. Wähle ein Notebook bis 64 MiB mit weniger als 100.000 Zellen.",
   "failed": "Dieses Notebook konnte nicht gelesen werden. Wähle eine gültige UTF-8-.ipynb-Datei im Notebookformat 4.",
   "empty": "Dieses Notebook enthält bereits keine Ausgaben, Ausführungszähler oder gespeicherten Widget-Zustände.",
   "outputs": "Ausgaben entfernt",

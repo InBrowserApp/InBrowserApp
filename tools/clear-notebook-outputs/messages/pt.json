@@ -6,7 +6,7 @@
   "hint": "Limpa todas as saídas de células de código, contagens de execução e estado salvo de widgets.",
   "busy": "Limpando saídas…",
   "cancel": "Cancelar",
-  "limit": "Escolha um notebook de até 64 MiB com menos de 100.000 células.",
+  "limit": "O notebook é muito grande ou complexo. Escolha um notebook de até 64 MiB com menos de 100.000 células.",
   "failed": "Não foi possível ler o notebook. Escolha um arquivo .ipynb UTF-8 válido no formato 4.",
   "empty": "Este notebook já não tem saídas, contagens de execução ou estado salvo de widgets.",
   "outputs": "Saídas removidas",

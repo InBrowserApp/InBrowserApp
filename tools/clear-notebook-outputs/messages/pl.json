@@ -6,7 +6,7 @@
   "hint": "Usuwa wszystkie wyniki komórek kodu, liczniki wykonań i zapisany stan widżetów.",
   "busy": "Usuwanie wyników…",
   "cancel": "Anuluj",
-  "limit": "Wybierz notatnik o rozmiarze do 64 MiB i mniej niż 100 000 komórek.",
+  "limit": "Notatnik jest zbyt duży lub ma zbyt złożoną strukturę. Wybierz notatnik o rozmiarze do 64 MiB i mniej niż 100 000 komórek.",
   "failed": "Nie udało się odczytać notatnika. Wybierz prawidłowy plik .ipynb w UTF-8 i formacie notatnika 4.",
   "empty": "Ten notatnik nie zawiera już wyników, liczników wykonań ani zapisanego stanu widżetów.",
   "outputs": "Usunięte wyniki",

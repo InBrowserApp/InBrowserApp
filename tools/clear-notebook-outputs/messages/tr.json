@@ -6,7 +6,7 @@
   "hint": "Tüm kod hücresi çıktılarını, yürütme sayılarını ve kayıtlı widget durumunu temizler.",
   "busy": "Çıktılar temizleniyor…",
   "cancel": "İptal",
-  "limit": "En fazla 64 MiB ve 100.000’den az hücre içeren not defteri seçin.",
+  "limit": "Not defteri çok büyük veya karmaşık. En fazla 64 MiB ve 100.000’den az hücre içeren not defteri seçin.",
   "failed": "Not defteri okunamadı. Not defteri biçimi 4 olan geçerli UTF-8 .ipynb dosyası seçin.",
   "empty": "Bu not defterinde zaten çıktı, yürütme sayısı veya kayıtlı widget durumu yok.",
   "outputs": "Kaldırılan çıktılar",

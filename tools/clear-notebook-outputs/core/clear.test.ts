@@ -123,3 +123,16 @@ test("leaves unrelated fields with the same names intact", async () => {
     metadata: { custom: { outputs: [2] } },
   })
 })
+test("bounds dense output and deeply nested metadata before building a JSON tree", async () => {
+  const dense = JSON.stringify({
+    ...doc,
+    cells: [{ ...cell, outputs: [{ data: { "application/json": "dense" } }] }],
+  }).replace('"dense"', "[" + "0,".repeat(500000) + "0]")
+  expect(await clearNotebook(file(dense))).toBe("limit")
+  const deep = "[".repeat(130) + "0" + "]".repeat(130)
+  expect(
+    await clearNotebook(
+      file(JSON.stringify(doc).replace("{}", '{"nested":' + deep + "}"))
+    )
+  ).toBe("limit")
+})

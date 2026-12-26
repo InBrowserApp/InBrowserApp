@@ -1,4 +1,4 @@
-import { visit } from "jsonc-parser"
+import { createScanner, visit } from "jsonc-parser"
 import type { Reply } from "../types"
 
 function object(value: unknown): value is Record<string, unknown> {
@@ -23,11 +23,27 @@ function validCell(cell: unknown) {
   )
 }
 
+// A small file can expand into millions of objects before cell validation.
+function tooComplex(text: string) {
+  const scanner = createScanner(text, true)
+  let depth = 0
+  let tokens = 0
+  while (scanner.getPosition() < text.length) {
+    scanner.scan()
+    const char = text[scanner.getTokenOffset()]
+    if (char === "[" || char === "{") depth++
+    if (char === "]" || char === "}") depth--
+    if (depth > 128 || ++tokens > 1_000_000) return true
+  }
+  return false
+}
+
 export async function clearNotebook(file: File): Promise<Reply> {
   if (file.size > 64 * 1024 ** 2) return "limit"
   const text = new TextDecoder("utf-8", { fatal: true }).decode(
     await file.arrayBuffer()
   )
+  if (tooComplex(text)) return "limit"
   const doc: unknown = JSON.parse(text)
   if (
     !object(doc) ||

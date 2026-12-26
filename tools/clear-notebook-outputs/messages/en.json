@@ -6,7 +6,7 @@
   "hint": "Clears all code cell outputs, execution counts and saved widget state.",
   "busy": "Clearing outputs…",
   "cancel": "Cancel",
-  "limit": "Choose a notebook up to 64 MiB with fewer than 100,000 cells.",
+  "limit": "This notebook is too large or too complex. Choose a notebook up to 64 MiB with fewer than 100,000 cells.",
   "failed": "Could not read this notebook. Choose a valid UTF-8 .ipynb file in notebook format 4.",
   "empty": "This notebook already has no outputs, execution counts or saved widget state.",
   "outputs": "Outputs removed",

@@ -6,7 +6,7 @@
   "hint": "Fjerner alle utdata fra kodeceller, kjøretellere og lagret widgettilstand.",
   "busy": "Fjerner utdata…",
   "cancel": "Avbryt",
-  "limit": "Velg en notatbok på opptil 64 MiB med færre enn 100 000 celler.",
+  "limit": "Notatboken er for stor eller kompleks. Velg en notatbok på opptil 64 MiB med færre enn 100 000 celler.",
   "failed": "Kunne ikke lese notatboken. Velg en gyldig UTF-8-.ipynb-fil i notatbokformat 4.",
   "empty": "Notatboken har allerede ingen utdata, kjøretellere eller lagret widgettilstand.",
   "outputs": "Utdata fjernet",

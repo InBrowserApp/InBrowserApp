@@ -6,7 +6,7 @@
   "hint": "Wist alle uitvoer van codecellen, uitvoeringstellers en opgeslagen widgetstatus.",
   "busy": "Uitvoer wissen…",
   "cancel": "Annuleren",
-  "limit": "Kies een notebook van maximaal 64 MiB met minder dan 100.000 cellen.",
+  "limit": "Dit notebook is te groot of te complex. Kies een notebook van maximaal 64 MiB met minder dan 100.000 cellen.",
   "failed": "Dit notebook kon niet worden gelezen. Kies een geldig UTF-8-.ipynb-bestand in notebookformaat 4.",
   "empty": "Dit notebook bevat al geen uitvoer, uitvoeringstellers of opgeslagen widgetstatus.",
   "outputs": "Uitvoer verwijderd",

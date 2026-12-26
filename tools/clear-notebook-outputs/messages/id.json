@@ -6,7 +6,7 @@
   "hint": "Menghapus semua output sel kode, hitungan eksekusi, dan status widget tersimpan.",
   "busy": "Menghapus output…",
   "cancel": "Batal",
-  "limit": "Pilih notebook hingga 64 MiB dengan kurang dari 100.000 sel.",
+  "limit": "Notebook terlalu besar atau rumit. Pilih notebook hingga 64 MiB dengan kurang dari 100.000 sel.",
   "failed": "Notebook tidak dapat dibaca. Pilih file .ipynb UTF-8 valid dalam format notebook 4.",
   "empty": "Notebook ini sudah tidak memiliki output, hitungan eksekusi, atau status widget tersimpan.",
   "outputs": "Output dihapus",

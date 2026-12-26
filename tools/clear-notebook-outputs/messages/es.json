@@ -6,7 +6,7 @@
   "hint": "Borra todas las salidas de celdas de código, contadores de ejecución y estado guardado de widgets.",
   "busy": "Borrando salidas…",
   "cancel": "Cancelar",
-  "limit": "Elige un cuaderno de hasta 64 MiB y menos de 100.000 celdas.",
+  "limit": "El cuaderno es demasiado grande o complejo. Elige un cuaderno de hasta 64 MiB y menos de 100.000 celdas.",
   "failed": "No se pudo leer el cuaderno. Elige un archivo .ipynb UTF-8 válido en formato 4.",
   "empty": "Este cuaderno ya no tiene salidas, contadores de ejecución ni estado guardado de widgets.",
   "outputs": "Salidas eliminadas",

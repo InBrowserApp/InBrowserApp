@@ -6,7 +6,7 @@
   "hint": "Xóa mọi đầu ra ô mã, số lần thực thi và trạng thái widget đã lưu.",
   "busy": "Đang xóa đầu ra…",
   "cancel": "Hủy",
-  "limit": "Chọn notebook tối đa 64 MiB và dưới 100.000 ô.",
+  "limit": "Notebook quá lớn hoặc quá phức tạp. Chọn notebook tối đa 64 MiB và dưới 100.000 ô.",
   "failed": "Không thể đọc notebook. Chọn tệp .ipynb UTF-8 hợp lệ ở định dạng notebook 4.",
   "empty": "Notebook này đã không có đầu ra, số lần thực thi hoặc trạng thái widget đã lưu.",
   "outputs": "Đầu ra đã xóa",

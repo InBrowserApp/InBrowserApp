@@ -6,7 +6,7 @@
   "hint": "Cancella tutti gli output delle celle di codice, i conteggi di esecuzione e lo stato salvato dei widget.",
   "busy": "Cancellazione output…",
   "cancel": "Annulla",
-  "limit": "Scegli un notebook fino a 64 MiB con meno di 100.000 celle.",
+  "limit": "Il notebook è troppo grande o complesso. Scegli un notebook fino a 64 MiB con meno di 100.000 celle.",
   "failed": "Impossibile leggere il notebook. Scegli un file .ipynb UTF-8 valido in formato 4.",
   "empty": "Il notebook non contiene già output, conteggi di esecuzione o stato salvato dei widget.",
   "outputs": "Output rimossi",
