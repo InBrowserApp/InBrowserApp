@@ -1769,6 +1769,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Wyodrębnianie hiperłączy Excel",
+    slug: "excel-hyperlink-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Konwerter Excela na OFX",
     slug: "excel-to-ofx-converter",
   },

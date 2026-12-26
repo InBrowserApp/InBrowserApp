@@ -1,0 +1,4 @@
+{
+  "name": "Extraire les liens hypertextes d’Excel",
+  "description": "Extrayez les liens hypertextes de classeurs Excel avec adresses de cellule et texte. Recherchez dans XLSX ou XLSM, copiez les destinations et exportez en CSV."
+}

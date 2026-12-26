@@ -1769,6 +1769,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Extraire les liens hypertextes d’Excel",
+    slug: "excel-hyperlink-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Convertisseur Excel en OFX",
     slug: "excel-to-ofx-converter",
   },

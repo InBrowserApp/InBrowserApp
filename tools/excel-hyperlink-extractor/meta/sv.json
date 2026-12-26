@@ -1,0 +1,4 @@
+{
+  "name": "Extrahera hyperlänkar från Excel",
+  "description": "Extrahera hyperlänkar ur Excel-arbetsböcker med celladresser och länktext. Sök och exportera träffar till CSV."
+}

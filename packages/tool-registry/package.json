@@ -360,6 +360,7 @@
     "@tool/excel-column-converter": "workspace:*",
     "@tool/excel-date-converter": "workspace:*",
     "@tool/excel-formula-extractor": "workspace:*",
+    "@tool/excel-hyperlink-extractor": "workspace:*",
     "@tool/excel-to-ofx-converter": "workspace:*",
     "@tool/excel-workbook-splitter": "workspace:*",
     "@tool/exif-viewer": "workspace:*",

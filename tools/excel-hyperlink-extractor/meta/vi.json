@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ trích xuất siêu liên kết Excel",
+  "description": "Trích xuất siêu liên kết từ sổ làm việc Excel cùng địa chỉ ô và văn bản liên kết. Tìm trong trang tính XLSX hoặc XLSM, sao chép đích và xuất liên kết phù hợp thành CSV."
+}

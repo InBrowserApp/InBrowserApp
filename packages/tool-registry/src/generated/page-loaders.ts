@@ -450,6 +450,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "excel-column-converter": () => import("@tool/excel-column-converter/page"),
   "excel-date-converter": () => import("@tool/excel-date-converter/page"),
   "excel-formula-extractor": () => import("@tool/excel-formula-extractor/page"),
+  "excel-hyperlink-extractor": () =>
+    import("@tool/excel-hyperlink-extractor/page"),
   "excel-to-ofx-converter": () => import("@tool/excel-to-ofx-converter/page"),
   "excel-workbook-splitter": () => import("@tool/excel-workbook-splitter/page"),
   "exif-viewer": () => import("@tool/exif-viewer/page"),

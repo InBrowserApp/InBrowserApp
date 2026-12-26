@@ -1,0 +1,4 @@
+{
+  "name": "Excel-Hyperlinks extrahieren",
+  "description": "Extrahiere Hyperlinks aus Excel-Arbeitsmappen mit Zelladressen und Linktext. Suche und exportiere Treffer als CSV."
+}

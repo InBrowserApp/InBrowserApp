@@ -1,0 +1,4 @@
+{
+  "name": "Excel Hyperlink Extractor",
+  "description": "Extract hyperlinks from Excel workbooks with cell addresses and link text. Search XLSX or XLSM sheets, copy destinations and export matching links to CSV."
+}

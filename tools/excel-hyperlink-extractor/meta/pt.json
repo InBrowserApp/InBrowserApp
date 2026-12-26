@@ -1,0 +1,4 @@
+{
+  "name": "Extrair hiperlinks do Excel",
+  "description": "Extraia hiperlinks de pastas de trabalho Excel com endereços de células e texto. Pesquise em XLSX ou XLSM, copie destinos e exporte em CSV."
+}

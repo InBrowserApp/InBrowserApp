@@ -1,0 +1,4 @@
+{
+  "name": "Estrarre collegamenti ipertestuali da Excel",
+  "description": "Trova i collegamenti ipertestuali nei file XLSX o XLSM. Copia le destinazioni o esporta in CSV il foglio, la cella, il testo e la destinazione di ogni link."
+}
