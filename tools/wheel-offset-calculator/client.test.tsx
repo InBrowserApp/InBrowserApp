@@ -110,9 +110,11 @@ test("enables the example controls only when changes can update the comparison",
   )
   render(calculator, { container, hydrate: true })
   expect(container.querySelector("fieldset[disabled]")).toBeNull()
-  fireEvent.change(screen.getAllByRole("textbox")[0]!, {
-    target: { value: "8.5" },
-  })
+  const [width, offset] = screen.getAllByRole("textbox")
+  fireEvent.change(width!, { target: { value: "8.5" } })
   expect(screen.getAllByText("10 mm")).toHaveLength(2)
   screen.getByText(m.more)
+  fireEvent.change(offset!, { target: { value: "35" } })
+  expect(width).toHaveProperty("value", "8.5")
+  expect(screen.getAllByText(m.same)).toHaveLength(2)
 })
