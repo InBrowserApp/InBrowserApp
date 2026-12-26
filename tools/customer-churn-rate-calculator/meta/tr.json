@@ -1,0 +1,4 @@
+{
+  "name": "Müşteri Kaybı Oranı Hesaplayıcı",
+  "description": "Ayrılan müşteri sayısından veya dönem sonu sayılarından müşteri kaybı ve elde tutma oranlarını hesaplayın. Toplam müşteri sayısı artsa bile başlangıçtaki müşterilerin kaçının kaldığını görün."
+}

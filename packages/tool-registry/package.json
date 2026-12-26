@@ -281,6 +281,7 @@
     "@tool/cups-to-grams-converter": "workspace:*",
     "@tool/curl-converter": "workspace:*",
     "@tool/current-network-time": "workspace:*",
+    "@tool/customer-churn-rate-calculator": "workspace:*",
     "@tool/cut-list-optimizer": "workspace:*",
     "@tool/data-uri-to-file-converter": "workspace:*",
     "@tool/date-age-calculator": "workspace:*",

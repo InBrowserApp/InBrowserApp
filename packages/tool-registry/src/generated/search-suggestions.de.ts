@@ -1373,6 +1373,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Churn-Rate berechnen",
+    slug: "customer-churn-rate-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Zuschnittoptimierung für Platten",
     slug: "cut-list-optimizer",

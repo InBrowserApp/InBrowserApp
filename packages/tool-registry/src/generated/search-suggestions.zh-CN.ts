@@ -1373,6 +1373,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "客户流失率计算器",
+    slug: "customer-churn-rate-calculator",
+  },
+  {
     category: "3d-cad",
     name: "板材切割排样",
     slug: "cut-list-optimizer",

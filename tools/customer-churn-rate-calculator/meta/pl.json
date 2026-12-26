@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator wskaźnika utraty klientów",
+  "description": "Oblicz wskaźniki utraty i utrzymania klientów na podstawie liczby utraconych klientów lub stanu na koniec okresu. Sprawdź, ilu pierwotnych klientów zostało mimo wzrostu ich łącznej liczby."
+}

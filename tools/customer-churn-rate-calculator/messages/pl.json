@@ -1,0 +1,23 @@
+{
+  "direct": "Utraceni klienci",
+  "balance": "Stan na koniec okresu",
+  "start": "Klienci na początku",
+  "lost": "Utraceni klienci",
+  "end": "Klienci na koniec",
+  "added": "Ilu z nich to nowi klienci?",
+  "directHint": "Uwzględnij tylko klientów aktywnych na początku, których nie było na koniec.",
+  "balanceHint": "Uwzględnij powracających klientów, których nie było na początku. Pomiń tych, którzy ponownie odeszli przed końcem okresu.",
+  "invalid": "Wpisz liczbę całkowitą od 0 do 999 999 999.",
+  "zero": "Na początku musi być co najmniej jeden klient.",
+  "tooMany": "Liczba utraconych klientów nie może przekraczać liczby początkowej.",
+  "tooNew": "Liczba nowych klientów nie może przekraczać liczby klientów na koniec.",
+  "tooFew": "Sprawdź liczbę nowych klientów. Pozostało więcej pierwotnych klientów, niż było na początku.",
+  "churn": "Wskaźnik utraty klientów",
+  "retention": "Wskaźnik utrzymania klientów",
+  "kept": "Utrzymani klienci",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Churn-Rate berechnen",
+  "description": "Berechne die Abwanderungsrate und die Kundenbindungsrate aus der Zahl verlorener Kunden oder dem Kundenbestand am Ende des Zeitraums. Sieh, wie viele ursprüngliche Kunden geblieben sind, auch wenn die Gesamtzahl gestiegen ist."
+}

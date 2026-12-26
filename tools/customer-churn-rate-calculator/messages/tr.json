@@ -1,0 +1,23 @@
+{
+  "direct": "Kaybedilen müşteriler",
+  "balance": "Dönem sonu sayıları",
+  "start": "Başlangıçtaki müşteriler",
+  "lost": "Kaybedilen müşteriler",
+  "end": "Dönem sonundaki müşteriler",
+  "added": "Bunların kaçı yeni müşteri?",
+  "directHint": "Yalnızca başlangıçta aktif olup dönem sonunda bulunmayan müşterileri sayın.",
+  "balanceHint": "Başlangıçta bulunmayıp geri dönen müşterileri dahil edin. Dönem sonundan önce tekrar ayrılanları hariç tutun.",
+  "invalid": "0 ile 999.999.999 arasında bir tam sayı girin.",
+  "zero": "Başlangıçta en az bir müşteri olmalı.",
+  "tooMany": "Kaybedilen müşteri sayısı başlangıç sayısını aşamaz.",
+  "tooNew": "Yeni müşteri sayısı dönem sonundaki müşteri sayısını aşamaz.",
+  "tooFew": "Yeni müşteri sayısını kontrol edin. Kalan ilk müşteri sayısı başlangıçtakinden fazla.",
+  "churn": "Müşteri kaybı oranı",
+  "retention": "Müşteri elde tutma oranı",
+  "kept": "Elde tutulan müşteriler",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

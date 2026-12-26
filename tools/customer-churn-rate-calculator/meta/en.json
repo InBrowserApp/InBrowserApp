@@ -1,0 +1,4 @@
+{
+  "name": "Customer Churn Rate Calculator",
+  "description": "Calculate customer churn and retention rates from cancellations or end-of-period counts. See how many original customers stayed even when total membership grew."
+}

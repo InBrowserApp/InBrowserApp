@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de tasa de abandono de clientes",
+  "description": "Calcula las tasas de abandono y retención a partir de los clientes perdidos o del recuento final. Descubre cuántos clientes iniciales permanecen aunque el total haya crecido."
+}

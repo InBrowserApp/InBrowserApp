@@ -1,0 +1,4 @@
+{
+  "name": "Beregn kundefrafall",
+  "description": "Beregn kundefrafall og kundebevaring ut fra tapte kunder eller antallet ved periodens slutt. Se hvor mange opprinnelige kunder som ble, selv om totalen økte."
+}

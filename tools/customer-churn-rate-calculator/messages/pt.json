@@ -1,0 +1,23 @@
+{
+  "direct": "Clientes perdidos",
+  "balance": "Total final",
+  "start": "Clientes no início",
+  "lost": "Clientes perdidos",
+  "end": "Clientes no final",
+  "added": "Quantos eram novos?",
+  "directHint": "Conte apenas clientes ativos no início que estavam ausentes no final.",
+  "balanceHint": "Inclua clientes que voltaram e estavam ausentes no início. Exclua quem saiu novamente antes do final.",
+  "invalid": "Digite um número inteiro de 0 a 999.999.999.",
+  "zero": "Comece com pelo menos um cliente.",
+  "tooMany": "As perdas não podem superar o total inicial.",
+  "tooNew": "Novos clientes não podem superar o total final.",
+  "tooFew": "Confira o número de novos clientes. Restam mais clientes iniciais do que havia no começo.",
+  "churn": "Taxa de perda",
+  "retention": "Taxa de retenção",
+  "kept": "Clientes retidos",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

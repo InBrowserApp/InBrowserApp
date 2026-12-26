@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna kundbortfall",
+  "description": "Beräkna kundbortfall och kundretention utifrån förlorade kunder eller antalet vid periodens slut. Se hur många ursprungliga kunder som stannade även om totalen växte."
+}

@@ -1373,6 +1373,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Müşteri Kaybı Oranı Hesaplayıcı",
+    slug: "customer-churn-rate-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Levha Kesim Optimizasyonu",
     slug: "cut-list-optimizer",

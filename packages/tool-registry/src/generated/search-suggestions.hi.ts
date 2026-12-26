@@ -1373,6 +1373,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "ग्राहक छोड़ने की दर कैलकुलेटर",
+    slug: "customer-churn-rate-calculator",
+  },
+  {
     category: "3d-cad",
     name: "शीट कटिंग प्लानर",
     slug: "cut-list-optimizer",

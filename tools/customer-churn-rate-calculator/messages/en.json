@@ -1,0 +1,23 @@
+{
+  "direct": "Customers lost",
+  "balance": "Ending counts",
+  "start": "Customers at the start",
+  "lost": "Customers lost",
+  "end": "Customers at the end",
+  "added": "Of those, how many were new?",
+  "directHint": "Count only customers active at the start who were absent at the end.",
+  "balanceHint": "Include returning customers who were absent at the start. Exclude anyone who left again before the end.",
+  "invalid": "Enter a whole number from 0 to 999,999,999.",
+  "zero": "Start with at least one customer.",
+  "tooMany": "Losses cannot exceed the starting count.",
+  "tooNew": "New customers cannot exceed the ending count.",
+  "tooFew": "Check the new customer count. More original customers remain than you started with.",
+  "churn": "Churn rate",
+  "retention": "Retention rate",
+  "kept": "Customers retained",
+  "example": "Load example",
+  "clear": "Clear",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

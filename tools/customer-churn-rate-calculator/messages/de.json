@@ -1,0 +1,23 @@
+{
+  "direct": "Verlorene Kunden",
+  "balance": "Endbestände",
+  "start": "Kunden zu Beginn",
+  "lost": "Verlorene Kunden",
+  "end": "Kunden am Ende",
+  "added": "Wie viele davon waren neu?",
+  "directHint": "Zähle nur Kunden, die zu Beginn aktiv waren und am Ende fehlten.",
+  "balanceHint": "Zähle auch zurückgekehrte Kunden, die zu Beginn fehlten. Schließe alle aus, die vor dem Ende wieder gegangen sind.",
+  "invalid": "Gib eine ganze Zahl von 0 bis 999.999.999 ein.",
+  "zero": "Beginne mit mindestens einem Kunden.",
+  "tooMany": "Die Verluste dürfen den Anfangsbestand nicht überschreiten.",
+  "tooNew": "Neue Kunden dürfen den Endbestand nicht überschreiten.",
+  "tooFew": "Prüfe die Zahl der neuen Kunden. Es bleiben mehr ursprüngliche Kunden als zu Beginn vorhanden waren.",
+  "churn": "Abwanderungsrate",
+  "retention": "Bindungsrate",
+  "kept": "Gebliebene Kunden",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

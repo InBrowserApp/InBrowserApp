@@ -354,6 +354,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cups-to-grams-converter": () => import("@tool/cups-to-grams-converter/page"),
   "curl-converter": () => import("@tool/curl-converter/page"),
   "current-network-time": () => import("@tool/current-network-time/page"),
+  "customer-churn-rate-calculator": () =>
+    import("@tool/customer-churn-rate-calculator/page"),
   "cut-list-optimizer": () => import("@tool/cut-list-optimizer/page"),
   "data-uri-to-file-converter": () =>
     import("@tool/data-uri-to-file-converter/page"),
