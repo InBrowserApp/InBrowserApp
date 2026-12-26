@@ -15,12 +15,13 @@ export function convert(
   mapping: Mapping,
   kind: Kind
 ): Conversion<"badTime"> {
-  const data = readPoints(table, mapping)
+  const data = readPoints(table, mapping, (time) =>
+    gpxTimestamp(time) ? undefined : ("badTime" as const)
+  )
   if (!data.points) return data
   const tag = tags[kind]
   const points: string[] = []
-  for (const { lat, lon, name, ele, time, row } of data.points) {
-    if (time && !gpxTimestamp(time)) return { error: "badTime", row } as const
+  for (const { lat, lon, name, ele, time } of data.points) {
     // GPX 1.1 uses the half-open longitude interval [-180, 180).
     const longitude = /^0*180(?:\.0+)?$/.test(lon) ? "-180" : lon
     const body = [

@@ -1,5 +1,5 @@
 import { afterEach, expect, test, vi } from "vitest"
-import { cleanup, render, screen, fireEvent } from "@testing-library/react"
+import { act, cleanup, render, screen, fireEvent } from "@testing-library/react"
 import { parse } from "@workspace/record-csv/coordinates"
 import { convert, type Kind } from "./core/convert"
 import Client from "./client"
@@ -113,4 +113,33 @@ test("loads a UTF-8 file, exposes header and delimiter overrides, and prevents s
   screen.getByText(m.prompt)
   open("x".repeat(2 ** 21 + 1))
   await screen.findByText(m.readError)
+})
+
+test("blocks export while loading and ignores a file superseded by an edit", async () => {
+  const { container } = render(<Client lang="en" messages={m} />)
+  fireEvent.click(screen.getByText(m.example))
+  const file = new File(["1,2"], "new.csv")
+  let finish!: (value: ArrayBuffer) => void
+  const read = new Promise<ArrayBuffer>((resolve) => {
+    finish = resolve
+  })
+  vi.spyOn(file, "arrayBuffer").mockReturnValue(read)
+  fireEvent.change(container.querySelector("input[type=file]")!, {
+    target: { files: [file] },
+  })
+  expect(screen.queryByLabelText(m.preview)).toBeNull()
+  for (const action of [m.download, m.copy])
+    expect(
+      screen.getByRole("button", { name: action }).hasAttribute("disabled")
+    ).toBe(true)
+  fireEvent.change(screen.getByLabelText(m.source), {
+    target: { value: "3,4" },
+  })
+  await act(async () => {
+    finish(new TextEncoder().encode("1,2").buffer)
+    await read
+  })
+  expect(screen.getByLabelText<HTMLTextAreaElement>(m.preview).value).toContain(
+    ">4,3<"
+  )
 })

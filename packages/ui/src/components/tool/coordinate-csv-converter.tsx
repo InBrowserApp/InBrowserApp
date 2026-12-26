@@ -10,6 +10,7 @@ import { Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import {
   parse,
+  previewLimit,
   fields,
   type Mapping,
   type Conversion,
@@ -19,13 +20,8 @@ import {
 } from "@workspace/record-csv/coordinates"
 type InputLabels = "source" | "placeholder" | "hint" | "header" | "delimiter"
 type ColumnLabels = "column" | "skip" | keyof typeof separators
-type FileLabels =
-  | "open"
-  | "example"
-  | "clear"
-  | "readError"
-  | "limit"
-  | "invalid"
+type FileLabels = "open" | "example" | "clear" | "readError"
+type ParseErrors = "limit" | "invalid"
 type OutputLabels = "type" | "preview" | "points" | "partial" | "prompt"
 type Actions = "download" | "copy" | "copied" | "failed"
 type Labels = InputLabels | ColumnLabels | FileLabels | OutputLabels | Actions
@@ -53,7 +49,8 @@ export function CoordinateCsvConverter<Kind extends string, E extends string>({
   convert,
 }: {
   lang: string
-  messages: FieldLabels & Record<Labels | Kind | PointError | E, string>
+  messages: FieldLabels &
+    Record<Labels | ParseErrors | Kind | PointError | E, string>
   example: string
   format: keyof typeof mime
   kinds: readonly [Kind, ...Kind[]]
@@ -65,7 +62,7 @@ export function CoordinateCsvConverter<Kind extends string, E extends string>({
   const [delimiter, setDelimiter] = useState("")
   const [header, setHeader] = useState<boolean>()
   const [overrides, setOverrides] = useState<Partial<Mapping>>({})
-  const [failed, setFailed] = useState(false)
+  const [status, setStatus] = useState<"pending" | "failed">()
   const file = useTextFileImport(decode)
   const { table, error } = useMemo(
     () => parse(source, m, delimiter, header),
@@ -73,7 +70,7 @@ export function CoordinateCsvConverter<Kind extends string, E extends string>({
   )
   const mapping = table && { ...table.mapping, ...overrides }
   const result =
-    !failed && table && mapping ? convert(table, mapping, kind) : undefined
+    !status && table && mapping ? convert(table, mapping, kind) : undefined
   const xml = result?.xml ?? ""
   const issue = error
     ? m[error]
@@ -85,10 +82,13 @@ export function CoordinateCsvConverter<Kind extends string, E extends string>({
     setHeader(undefined)
     setDelimiter("")
   }
-  function replace(text: string) {
+  function edit(text: string) {
     file.cancel()
-    setFailed(false)
+    setStatus(undefined)
     setSource(text)
+  }
+  function replace(text: string) {
+    edit(text)
     resetColumns()
   }
   return (
@@ -102,7 +102,10 @@ export function CoordinateCsvConverter<Kind extends string, E extends string>({
             accept=".csv,.tsv,.txt"
             size="sm"
             label={m.open}
-            onFile={(f) => file.read(f, replace, () => setFailed(true))}
+            onFile={(f) => {
+              setStatus("pending")
+              void file.read(f, replace, () => setStatus("failed"))
+            }}
           />
           <Button
             type="button"
@@ -121,7 +124,7 @@ export function CoordinateCsvConverter<Kind extends string, E extends string>({
             {m.clear}
           </Button>
         </div>
-        {failed && (
+        {status === "failed" && (
           <p role="alert" className="text-sm text-destructive">
             {m.readError}
           </p>
@@ -142,13 +145,9 @@ export function CoordinateCsvConverter<Kind extends string, E extends string>({
             )
               resetColumns()
           }}
-          onChange={(e) => {
-            const text = e.target.value
-            if (!text) return replace("")
-            file.cancel()
-            setFailed(false)
-            setSource(text)
-          }}
+          onChange={(e) =>
+            e.target.value ? edit(e.target.value) : replace("")
+          }
         />
         <p className="text-sm text-muted-foreground">{m.hint}</p>
         <label className="flex min-w-0 flex-wrap items-center gap-2 text-sm font-medium">
@@ -266,7 +265,7 @@ export function CoordinateCsvConverter<Kind extends string, E extends string>({
             {issue || m.prompt}
           </p>
         )}
-        {result?.count && result.count > 5 && (
+        {result?.count && result.count > previewLimit && (
           <p className="text-sm text-muted-foreground">{m.partial}</p>
         )}
         <div className="flex flex-wrap gap-2">

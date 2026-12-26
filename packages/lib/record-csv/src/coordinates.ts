@@ -115,7 +115,11 @@ function inRange(value: string, max: number) {
   const magnitude = Math.abs(Number(whole))
   return magnitude < max || (magnitude === max && !/[1-9]/.test(fraction ?? ""))
 }
-export function readPoints(table: Table, mapping: Mapping) {
+export function readPoints<E extends string = never>(
+  table: Table,
+  mapping: Mapping,
+  validateTime?: (value: string) => E | undefined
+) {
   if (!table.rows.length) return { error: "empty" } as const
   const indexes = fields.map((key) => mapping[key]).filter((n) => n >= 0)
   if (
@@ -139,6 +143,8 @@ export function readPoints(table: Table, mapping: Mapping) {
       name = get("name")
     const ele = decimal(elevation)
     if (elevation && !ele) return { error: "badEle", row } as const
+    const error = time && validateTime?.(time)
+    if (error) return { error, row } as const
     points.push({
       lat,
       lon,
@@ -146,12 +152,12 @@ export function readPoints(table: Table, mapping: Mapping) {
       ele,
       time,
       description: get("description"),
-      row,
     })
   }
   return { points }
 }
 
+export const previewLimit = 5
 export function xmlPreview(
   lines: string[],
   render: (lines: string[]) => string
@@ -159,12 +165,15 @@ export function xmlPreview(
   const xml = render(lines)
   return {
     xml,
-    preview: lines.length > 5 ? render(lines.slice(0, 5)) : xml,
+    preview:
+      lines.length > previewLimit ? render(lines.slice(0, previewLimit)) : xml,
     count: lines.length,
   }
 }
 
-export type PointError = NonNullable<ReturnType<typeof readPoints>["error"]>
+export type PointError = NonNullable<
+  ReturnType<typeof readPoints<never>>["error"]
+>
 export type Conversion<E extends string> =
   | { xml: string; preview: string; count: number; error?: never; row?: never }
   | {
