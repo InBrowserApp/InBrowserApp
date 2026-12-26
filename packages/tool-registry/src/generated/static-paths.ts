@@ -21438,6 +21438,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "correlation-matrix-calculator",
+    language: "ar",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "de",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "en",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "es",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "fr",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "he",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "hi",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "id",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "it",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "ja",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "ko",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "ms",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "nl",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "no",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "pl",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "pt",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "ru",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "sv",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "th",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "tr",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "vi",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "correlation-matrix-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "countdown-to-date",
     language: "ar",
   },

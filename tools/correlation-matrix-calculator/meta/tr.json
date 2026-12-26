@@ -1,0 +1,4 @@
+{
+  "name": "Korelasyon Matrisi Hesaplama",
+  "description": "Pearson veya Spearman korelasyonlarını hesaplamak için elektronik tablo sütunlarını ya da CSV verilerini yapıştırın. Isı haritasını ve her çiftin örneklem büyüklüğünü inceleyip matrisi CSV olarak indirin."
+}

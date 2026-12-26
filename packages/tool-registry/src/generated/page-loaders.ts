@@ -305,6 +305,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cookie-parser": () => import("@tool/cookie-parser/page"),
   "coordinate-plane-generator": () =>
     import("@tool/coordinate-plane-generator/page"),
+  "correlation-matrix-calculator": () =>
+    import("@tool/correlation-matrix-calculator/page"),
   "countdown-to-date": () => import("@tool/countdown-to-date/page"),
   "cpc-cpa-calculator": () => import("@tool/cpc-cpa-calculator/page"),
   "cpm-calculator": () => import("@tool/cpm-calculator/page"),

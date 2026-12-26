@@ -240,6 +240,7 @@
     "@tool/confidence-interval-calculator": "workspace:*",
     "@tool/cookie-parser": "workspace:*",
     "@tool/coordinate-plane-generator": "workspace:*",
+    "@tool/correlation-matrix-calculator": "workspace:*",
     "@tool/countdown-to-date": "workspace:*",
     "@tool/cpc-cpa-calculator": "workspace:*",
     "@tool/cpm-calculator": "workspace:*",

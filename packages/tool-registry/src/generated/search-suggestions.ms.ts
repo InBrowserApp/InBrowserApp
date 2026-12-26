@@ -1168,6 +1168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "coordinate-plane-generator",
   },
   {
+    category: "math",
+    name: "Kalkulator Matriks Korelasi",
+    slug: "correlation-matrix-calculator",
+  },
+  {
     category: "time",
     name: "Kira Detik ke Tarikh",
     slug: "countdown-to-date",

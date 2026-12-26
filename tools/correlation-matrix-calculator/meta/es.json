@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de matriz de correlación",
+  "description": "Pega columnas de una hoja de cálculo o datos CSV para calcular correlaciones de Pearson o Spearman. Consulta el mapa de calor y el tamaño de cada muestra y exporta la matriz en CSV."
+}

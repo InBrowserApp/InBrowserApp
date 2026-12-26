@@ -1168,6 +1168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "coordinate-plane-generator",
   },
   {
+    category: "math",
+    name: "相関行列計算ツール",
+    slug: "correlation-matrix-calculator",
+  },
+  {
     category: "time",
     name: "日付までのカウントダウン",
     slug: "countdown-to-date",

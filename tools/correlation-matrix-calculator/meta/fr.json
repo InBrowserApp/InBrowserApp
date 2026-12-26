@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de matrice de corrélation",
+  "description": "Collez des colonnes de tableur ou des données CSV pour calculer les corrélations de Pearson ou de Spearman. Consultez la carte thermique et les effectifs par paire, puis exportez la matrice en CSV."
+}

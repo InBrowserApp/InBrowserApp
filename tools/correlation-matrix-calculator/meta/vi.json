@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính ma trận tương quan",
+  "description": "Dán các cột từ bảng tính hoặc dữ liệu CSV để tính hệ số tương quan Pearson hoặc Spearman. Xem bản đồ nhiệt và cỡ mẫu của từng cặp biến rồi xuất ma trận ra CSV."
+}

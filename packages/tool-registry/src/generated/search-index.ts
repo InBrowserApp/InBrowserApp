@@ -30414,6 +30414,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "correlation-matrix-calculator",
+    category: "math",
+    secondaryCategories: ["spreadsheet"],
+    icon: "grid-3x3",
+    tags: [
+      "correlation matrix",
+      "correlation coefficient",
+      "Pearson r",
+      "Spearman rank",
+      "correlation heatmap",
+      "pairwise correlation",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مصفوفة الارتباط",
+        description:
+          "ألصق أعمدة من جدول بيانات أو نص CSV لحساب معاملات ارتباط بيرسون أو سبيرمان. اعرض خريطة حرارية وحجم العينة لكل زوج من المتغيرات ونزّل المصفوفة بصيغة CSV.",
+      },
+      de: {
+        name: "Korrelationsmatrix berechnen",
+        description:
+          "Füge Tabellenspalten oder CSV-Daten ein und berechne Korrelationen nach Pearson oder Spearman. Sieh die Stichprobengröße je Paar in der Heatmap und lade die Matrix als CSV herunter.",
+      },
+      en: {
+        name: "Correlation Matrix Calculator",
+        description:
+          "Paste spreadsheet columns or CSV to calculate Pearson or Spearman correlations. See a heatmap with sample sizes for each pair and export the matrix as CSV.",
+      },
+      es: {
+        name: "Calculadora de matriz de correlación",
+        description:
+          "Pega columnas de una hoja de cálculo o datos CSV para calcular correlaciones de Pearson o Spearman. Consulta el mapa de calor y el tamaño de cada muestra y exporta la matriz en CSV.",
+      },
+      fr: {
+        name: "Calculateur de matrice de corrélation",
+        description:
+          "Collez des colonnes de tableur ou des données CSV pour calculer les corrélations de Pearson ou de Spearman. Consultez la carte thermique et les effectifs par paire, puis exportez la matrice en CSV.",
+      },
+      he: {
+        name: "מחשבון מטריצת מתאמים",
+        description:
+          "הדביקו עמודות מגיליון אלקטרוני או נתוני CSV לחישוב מתאמי פירסון או ספירמן. צפו במפת חום ובגודל המדגם לכל זוג משתנים וייצאו את המטריצה לקובץ CSV.",
+      },
+      hi: {
+        name: "सहसंबंध मैट्रिक्स कैलकुलेटर",
+        description:
+          "स्प्रेडशीट के कॉलम या CSV डेटा पेस्ट करके पियर्सन या स्पीयरमैन सहसंबंध निकालें। हीटमैप में हर जोड़ी के लिए प्रेक्षणों की संख्या देखें और मैट्रिक्स को CSV में डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Matriks Korelasi",
+        description:
+          "Tempel kolom dari lembar kerja atau data CSV untuk menghitung korelasi Pearson atau Spearman. Lihat peta panas dan ukuran sampel tiap pasangan, lalu ekspor matriks ke CSV.",
+      },
+      it: {
+        name: "Calcolatore della matrice di correlazione",
+        description:
+          "Incolla colonne di un foglio di calcolo o dati CSV per calcolare le correlazioni di Pearson o Spearman. Esamina la mappa di calore e il numero di osservazioni per coppia, poi esporta la matrice in CSV.",
+      },
+      ja: {
+        name: "相関行列計算ツール",
+        description:
+          "表計算ソフトの列や CSV データを貼り付けて、ピアソンの相関係数またはスピアマンの順位相関係数を計算。ヒートマップで変数の組み合わせごとの標本数を確認し、相関行列を CSV で保存できます。",
+      },
+      ko: {
+        name: "상관행렬 계산기",
+        description:
+          "스프레드시트 열이나 CSV 데이터를 붙여넣어 피어슨 또는 스피어만 상관계수를 계산하세요. 히트맵에서 변수 쌍별 표본 크기를 확인하고 상관행렬을 CSV로 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Matriks Korelasi",
+        description:
+          "Tampal lajur hamparan atau data CSV untuk mengira korelasi Pearson atau Spearman. Lihat peta haba dan saiz sampel bagi setiap pasangan, kemudian eksport matriks sebagai CSV.",
+      },
+      nl: {
+        name: "Correlatiematrix berekenen",
+        description:
+          "Plak kolommen uit een spreadsheet of CSV-gegevens en bereken correlaties volgens Pearson of Spearman. Bekijk de heatmap en de steekproefgrootte per paar en download de matrix als CSV.",
+      },
+      no: {
+        name: "Beregn korrelasjonsmatrise",
+        description:
+          "Lim inn regnearkkolonner eller CSV-data og beregn korrelasjoner med Pearson eller Spearman. Se varmekart og utvalgsstørrelse for hvert variabelpar, og last ned matrisen som CSV.",
+      },
+      pl: {
+        name: "Kalkulator macierzy korelacji",
+        description:
+          "Wklej kolumny arkusza lub dane CSV i oblicz korelacje Pearsona lub Spearmana. Sprawdź mapę cieplną i liczebność próby dla każdej pary, a następnie pobierz macierz w formacie CSV.",
+      },
+      pt: {
+        name: "Calculadora de matriz de correlação",
+        description:
+          "Cole colunas de uma planilha ou dados CSV para calcular correlações de Pearson ou Spearman. Veja o mapa de calor e o tamanho da amostra de cada par e exporte a matriz em CSV.",
+      },
+      ru: {
+        name: "Калькулятор корреляционной матрицы",
+        description:
+          "Вставьте столбцы таблицы или данные CSV, чтобы рассчитать корреляции Пирсона или Спирмена. Изучите тепловую карту и размер выборки для каждой пары и скачайте матрицу в CSV.",
+      },
+      sv: {
+        name: "Beräkna korrelationsmatris",
+        description:
+          "Klistra in kolumner från ett kalkylblad eller CSV-data för att beräkna korrelationer enligt Pearson eller Spearman. Se värmekartan och antalet observationer per par och ladda ner matrisen som CSV.",
+      },
+      th: {
+        name: "เครื่องคำนวณเมทริกซ์สหสัมพันธ์",
+        description:
+          "วางคอลัมน์จากสเปรดชีตหรือข้อมูล CSV เพื่อคำนวณสหสัมพันธ์แบบเพียร์สันหรือสเปียร์แมน ดูแผนที่ความร้อนและขนาดตัวอย่างของตัวแปรแต่ละคู่ แล้วดาวน์โหลดเมทริกซ์เป็น CSV",
+      },
+      tr: {
+        name: "Korelasyon Matrisi Hesaplama",
+        description:
+          "Pearson veya Spearman korelasyonlarını hesaplamak için elektronik tablo sütunlarını ya da CSV verilerini yapıştırın. Isı haritasını ve her çiftin örneklem büyüklüğünü inceleyip matrisi CSV olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ tính ma trận tương quan",
+        description:
+          "Dán các cột từ bảng tính hoặc dữ liệu CSV để tính hệ số tương quan Pearson hoặc Spearman. Xem bản đồ nhiệt và cỡ mẫu của từng cặp biến rồi xuất ma trận ra CSV.",
+      },
+      "zh-CN": {
+        name: "相关系数矩阵计算器",
+        description:
+          "粘贴电子表格列或 CSV 数据，计算皮尔逊相关系数或斯皮尔曼秩相关系数。通过热力图查看各对变量的相关性及有效样本量，并将相关矩阵导出为 CSV。",
+      },
+      "zh-TW": {
+        name: "相關係數矩陣計算機",
+        description:
+          "貼上試算表欄位或 CSV 資料，計算皮爾森相關係數或史皮爾曼等級相關係數。透過熱圖查看每對變數的相關程度與有效樣本數，並將相關矩陣匯出為 CSV。",
+      },
+    },
+  },
+  {
     slug: "countdown-to-date",
     category: "time",
     icon: "calendar-clock",

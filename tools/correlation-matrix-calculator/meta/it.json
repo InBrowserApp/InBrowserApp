@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore della matrice di correlazione",
+  "description": "Incolla colonne di un foglio di calcolo o dati CSV per calcolare le correlazioni di Pearson o Spearman. Esamina la mappa di calore e il numero di osservazioni per coppia, poi esporta la matrice in CSV."
+}
