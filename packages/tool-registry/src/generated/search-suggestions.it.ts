@@ -3833,6 +3833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "3d-cad",
+    name: "Calcolatore di velocità e avanzamento di fresatura",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "Ricerca Tipi MIME",
     slug: "mime-type-lookup",

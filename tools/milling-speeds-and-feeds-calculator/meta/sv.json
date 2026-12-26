@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för skärhastighet och matning vid fräsning",
+  "description": "Beräkna spindelvarvtal och matningshastighet utifrån fräsdiameter, antal tänder, skärhastighet och matning per tand. Byt enheter och ta hänsyn till CNC-maskinens gränser."
+}

@@ -773,6 +773,7 @@
     "@tool/midi-to-sheet-music": "workspace:*",
     "@tool/midi-to-wav-converter": "workspace:*",
     "@tool/midi-transposer": "workspace:*",
+    "@tool/milling-speeds-and-feeds-calculator": "workspace:*",
     "@tool/mime-type-lookup": "workspace:*",
     "@tool/mkv-to-mp4-converter": "workspace:*",
     "@tool/mkv-track-extractor": "workspace:*",

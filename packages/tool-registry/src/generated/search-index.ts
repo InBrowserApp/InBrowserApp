@@ -99547,6 +99547,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "milling-speeds-and-feeds-calculator",
+    category: "3d-cad",
+    secondaryCategories: ["science"],
+    icon: "gauge",
+    tags: [
+      "milling speeds and feeds calculator",
+      "CNC router",
+      "spindle RPM",
+      "feed rate",
+      "chip load",
+      "end mill",
+      "surface speed",
+      "SFM",
+      "IPM",
+      "machining",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة سرعات القطع والتغذية للتفريز",
+        description:
+          "احسب سرعة دوران المغزل ومعدل التغذية من قطر القاطع وعدد الأسنان وسرعة القطع والتغذية لكل سن. بدّل الوحدات وراعِ حدود ماكينة CNC.",
+      },
+      de: {
+        name: "Fräsdatenrechner für Drehzahl und Vorschub",
+        description:
+          "Berechnen Sie Spindeldrehzahl und Vorschub aus Fräserdurchmesser, Schneidenzahl, Schnittgeschwindigkeit und Vorschub pro Zahn. Wechseln Sie die Einheiten und berücksichtigen Sie die Grenzen der CNC-Maschine.",
+      },
+      en: {
+        name: "Milling Speeds and Feeds Calculator",
+        description:
+          "Calculate spindle RPM and feed rate from cutter diameter, flute count, cutting speed and chip load. Switch units and account for CNC machine limits.",
+      },
+      es: {
+        name: "Calculadora de velocidad y avance de fresado",
+        description:
+          "Calcula las revoluciones del husillo y la velocidad de avance a partir del diámetro de la fresa, el número de dientes, la velocidad de corte y el avance por diente. Cambia las unidades y considera los límites de la máquina CNC.",
+      },
+      fr: {
+        name: "Calculateur de vitesse de coupe et d’avance en fraisage",
+        description:
+          "Calculez la vitesse de broche et l’avance à partir du diamètre de la fraise, du nombre de dents, de la vitesse de coupe et de l’avance par dent. Changez d’unité et tenez compte des limites de la machine CNC.",
+      },
+      he: {
+        name: "מחשבון מהירות חיתוך והזנה לכרסום",
+        description:
+          "חישוב מהירות הציר וקצב ההזנה לפי קוטר הכלי, מספר השיניים, מהירות החיתוך וההזנה לשן. ניתן להחליף יחידות ולהביא בחשבון את מגבלות מכונת ה־CNC.",
+      },
+      hi: {
+        name: "मिलिंग स्पीड और फ़ीड कैलकुलेटर",
+        description:
+          "कटर व्यास, फ़्लूट की संख्या, कटिंग स्पीड और प्रति दाँत फ़ीड से स्पिंडल RPM और फ़ीड दर की गणना करें। इकाइयाँ बदलें और CNC मशीन की सीमाएँ ध्यान में रखें।",
+      },
+      id: {
+        name: "Kalkulator Kecepatan Potong dan Pemakanan Frais",
+        description:
+          "Hitung putaran spindel dan laju pemakanan dari diameter pahat, jumlah mata potong, kecepatan potong, dan pemakanan per gigi. Ganti satuan dan pertimbangkan batas mesin CNC.",
+      },
+      it: {
+        name: "Calcolatore di velocità e avanzamento di fresatura",
+        description:
+          "Calcola i giri del mandrino e la velocità di avanzamento dal diametro della fresa, dal numero di denti, dalla velocità di taglio e dall’avanzamento per dente. Cambia unità e considera i limiti della macchina CNC.",
+      },
+      ja: {
+        name: "フライス加工の切削速度・送り計算機",
+        description:
+          "工具径、刃数、切削速度、1刃当たりの送りから主軸回転速度と送り速度を計算します。単位の切り替えや CNC 機械の制限にも対応します。",
+      },
+      ko: {
+        name: "밀링 절삭 속도 및 이송 계산기",
+        description:
+          "공구 직경, 날 수, 절삭 속도와 날당 이송량으로 주축 회전수와 이송 속도를 계산합니다. 단위를 전환하고 CNC 기계의 한계를 고려할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kelajuan Pemotongan dan Suapan Pengilangan",
+        description:
+          "Kira kelajuan gelendong dan kadar suapan daripada diameter pemotong, bilangan mata, kelajuan pemotongan dan suapan setiap gigi. Tukar unit dan ambil kira had mesin CNC.",
+      },
+      nl: {
+        name: "Calculator voor freessnelheid en voeding",
+        description:
+          "Bereken het spiltoerental en de voedingssnelheid uit de freesdiameter, het aantal tanden, de snijsnelheid en de voeding per tand. Wissel van eenheid en houd rekening met de grenzen van de CNC-machine.",
+      },
+      no: {
+        name: "Kalkulator for skjærehastighet og mating ved fresing",
+        description:
+          "Beregn spindelturtall og matehastighet ut fra fresediameter, antall skjær, skjærehastighet og mating per tann. Bytt enheter og ta hensyn til CNC-maskinens begrensninger.",
+      },
+      pl: {
+        name: "Kalkulator prędkości skrawania i posuwu frezowania",
+        description:
+          "Oblicz prędkość obrotową wrzeciona i posuw na podstawie średnicy frezu, liczby ostrzy, prędkości skrawania i posuwu na ząb. Zmieniaj jednostki i uwzględniaj ograniczenia maszyny CNC.",
+      },
+      pt: {
+        name: "Calculadora de velocidade e avanço de fresagem",
+        description:
+          "Calcule a rotação do spindle e a velocidade de avanço a partir do diâmetro da fresa, do número de dentes, da velocidade de corte e do avanço por dente. Altere as unidades e considere os limites da máquina CNC.",
+      },
+      ru: {
+        name: "Калькулятор скорости резания и подачи при фрезеровании",
+        description:
+          "Рассчитайте частоту вращения шпинделя и подачу по диаметру фрезы, числу зубьев, скорости резания и подаче на зуб. Переключайте единицы и учитывайте ограничения станка с ЧПУ.",
+      },
+      sv: {
+        name: "Kalkylator för skärhastighet och matning vid fräsning",
+        description:
+          "Beräkna spindelvarvtal och matningshastighet utifrån fräsdiameter, antal tänder, skärhastighet och matning per tand. Byt enheter och ta hänsyn till CNC-maskinens gränser.",
+      },
+      th: {
+        name: "เครื่องคำนวณความเร็วตัดและอัตราป้อนงานกัด",
+        description:
+          "คำนวณความเร็วรอบสปินเดิลและอัตราป้อนจากเส้นผ่านศูนย์กลางดอกกัด จำนวนคมตัด ความเร็วตัด และระยะป้อนต่อฟัน พร้อมสลับหน่วยและคำนึงถึงขีดจำกัดของเครื่อง CNC",
+      },
+      tr: {
+        name: "Freze Kesme Hızı ve İlerleme Hesaplayıcı",
+        description:
+          "Kesici çapı, ağız sayısı, kesme hızı ve diş başına ilerlemeden iş mili devrini ve ilerleme hızını hesaplayın. Birimleri değiştirin ve CNC tezgâhı sınırlarını hesaba katın.",
+      },
+      vi: {
+        name: "Máy tính tốc độ cắt và lượng chạy dao phay",
+        description:
+          "Tính tốc độ trục chính và tốc độ chạy dao từ đường kính dao, số me, tốc độ cắt và lượng chạy dao mỗi răng. Chuyển đổi đơn vị và tính đến giới hạn máy CNC.",
+      },
+      "zh-CN": {
+        name: "铣削转速与进给计算器",
+        description:
+          "根据刀具直径、刃数、切削速度和每齿进给量计算主轴转速和进给速度。可切换单位并考虑 CNC 机床限制。",
+      },
+      "zh-TW": {
+        name: "銑削轉速與進給計算機",
+        description:
+          "根據刀具直徑、刃數、切削速度與每齒進給量計算主軸轉速和進給速度。可切換單位並考量 CNC 機台限制。",
+      },
+    },
+  },
+  {
     slug: "mime-type-lookup",
     category: "network",
     icon: "network",

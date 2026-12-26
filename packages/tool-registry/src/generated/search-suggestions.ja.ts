@@ -3833,6 +3833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "3d-cad",
+    name: "フライス加工の切削速度・送り計算機",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "MIME タイプ検索",
     slug: "mime-type-lookup",

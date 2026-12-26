@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de velocidad y avance de fresado",
+  "description": "Calcula las revoluciones del husillo y la velocidad de avance a partir del diámetro de la fresa, el número de dientes, la velocidad de corte y el avance por diente. Cambia las unidades y considera los límites de la máquina CNC."
+}

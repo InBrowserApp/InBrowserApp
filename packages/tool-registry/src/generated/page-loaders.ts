@@ -968,6 +968,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "midi-to-sheet-music": () => import("@tool/midi-to-sheet-music/page"),
   "midi-to-wav-converter": () => import("@tool/midi-to-wav-converter/page"),
   "midi-transposer": () => import("@tool/midi-transposer/page"),
+  "milling-speeds-and-feeds-calculator": () =>
+    import("@tool/milling-speeds-and-feeds-calculator/page"),
   "mime-type-lookup": () => import("@tool/mime-type-lookup/page"),
   "mkv-to-mp4-converter": () => import("@tool/mkv-to-mp4-converter/page"),
   "mkv-track-extractor": () => import("@tool/mkv-track-extractor/page"),

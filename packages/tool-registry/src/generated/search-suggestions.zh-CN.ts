@@ -3833,6 +3833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "3d-cad",
+    name: "铣削转速与进给计算器",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "MIME 类型查询",
     slug: "mime-type-lookup",

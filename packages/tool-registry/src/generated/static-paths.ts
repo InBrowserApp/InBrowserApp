@@ -70474,6 +70474,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "ar",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "de",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "en",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "es",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "fr",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "he",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "hi",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "id",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "it",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "ja",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "ko",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "ms",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "nl",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "no",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "pl",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "pt",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "ru",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "sv",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "th",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "tr",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "vi",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "milling-speeds-and-feeds-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "mime-type-lookup",
     language: "ar",
   },

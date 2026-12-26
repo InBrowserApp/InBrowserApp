@@ -1,0 +1,4 @@
+{
+  "name": "Calculator voor freessnelheid en voeding",
+  "description": "Bereken het spiltoerental en de voedingssnelheid uit de freesdiameter, het aantal tanden, de snijsnelheid en de voeding per tand. Wissel van eenheid en houd rekening met de grenzen van de CNC-machine."
+}

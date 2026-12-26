@@ -1,0 +1,4 @@
+{
+  "name": "Fräsdatenrechner für Drehzahl und Vorschub",
+  "description": "Berechnen Sie Spindeldrehzahl und Vorschub aus Fräserdurchmesser, Schneidenzahl, Schnittgeschwindigkeit und Vorschub pro Zahn. Wechseln Sie die Einheiten und berücksichtigen Sie die Grenzen der CNC-Maschine."
+}

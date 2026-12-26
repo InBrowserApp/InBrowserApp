@@ -3833,6 +3833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "3d-cad",
+    name: "Kalkulator Kelajuan Pemotongan dan Suapan Pengilangan",
+    slug: "milling-speeds-and-feeds-calculator",
+  },
+  {
     category: "network",
     name: "Carian Jenis MIME",
     slug: "mime-type-lookup",
