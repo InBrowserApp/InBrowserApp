@@ -1,10 +1,13 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
-import { afterEach, expect, test } from "vitest"
+import { afterEach, expect, test, vi } from "vitest"
 import Tool from "./client"
 import { calculate, example, type Field } from "./core/bend"
 import m from "./messages/en.json"
 
-afterEach(cleanup)
+afterEach(() => {
+  cleanup()
+  vi.unstubAllGlobals()
+})
 function bend(values: Partial<Record<Field, string>>) {
   const inputs = example("en")
   for (const key of Object.keys(values) as Field[])
@@ -67,12 +70,29 @@ test("preserves mixed source units and localized decimal text", () => {
   )
 })
 
-test("updates outputs and copied values, hides invalid geometry and resets", () => {
+const edit = (name: string, value: string) =>
+  fireEvent.change(screen.getByLabelText(name, { exact: false }), {
+    target: { value },
+  })
+const click = (name: string) =>
+  fireEvent.click(screen.getByRole("button", { name }))
+
+test("the displayed setback is usable as an outside leg in both units", () => {
   render(<Tool lang="en" messages={m} />)
-  const edit = (name: string, value: string) =>
-    fireEvent.change(screen.getByLabelText(name), { target: { value } })
-  const click = (name: string) =>
-    fireEvent.click(screen.getByRole("button", { name }))
+  for (const angle of ["60", "120"]) {
+    edit(m.angle, angle)
+    for (const unit of ["mm", "in"]) {
+      click(unit)
+      const shown = screen.getByText(m.setback).nextElementSibling!.textContent!
+      edit(m.a, shown.split(" ")[0]!)
+      expect(screen.queryByText(m.short)).toBeNull()
+      expect(screen.queryByText("—")).toBeNull()
+    }
+  }
+})
+
+test("updates outputs, hides invalid geometry and resets", () => {
+  render(<Tool lang="en" messages={m} />)
   screen.getByText("75.96903 mm")
   edit(m.b, "3")
   screen.getByText(m.short)
@@ -85,4 +105,19 @@ test("updates outputs and copied values, hides invalid geometry and resets", () 
   click(m.reset)
   screen.getByText("75.96903 mm")
   screen.getByRole("img", { name: m.diagram })
+})
+
+test("copy includes the displayed minimum and omits impossible flat lengths", async () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Tool lang="en" messages={m} />)
+  edit(m.angle, "60")
+  edit(m.a, "1")
+  screen.getByText("2.886752 mm")
+  click(m.copy)
+  await screen.findByText(m.copied)
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("Outside setback\t2.886752 mm")
+  )
+  expect(writeText).not.toHaveBeenCalledWith(expect.stringContaining(m.flat))
 })

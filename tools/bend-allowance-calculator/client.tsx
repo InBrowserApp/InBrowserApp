@@ -28,20 +28,14 @@ export default function BendAllowanceCalculator({
     const suffix = key === "factor" ? "" : key === "angle" ? "°" : unit
     return (
       <div className="row-span-3 grid min-w-0 grid-rows-subgrid gap-1.5">
-        <div className="self-end">
-          <label className="font-medium" htmlFor={id + key}>
-            {m[key]}
-          </label>{" "}
+        <label className="self-end font-medium" htmlFor={id + key}>
+          {m[key]}{" "}
           {suffix && (
-            <bdi
-              id={id + key + "unit"}
-              className="text-muted-foreground"
-              dir="ltr"
-            >
+            <bdi className="font-normal text-muted-foreground" dir="ltr">
               ({suffix})
             </bdi>
           )}
-        </div>
+        </label>
         <Input
           id={id + key}
           dir="ltr"
@@ -52,9 +46,7 @@ export default function BendAllowanceCalculator({
             setInputs({ ...inputs, [key]: { text: e.target.value, unit } })
           }
           aria-invalid={!!error}
-          aria-describedby={
-            error ? id + key + "err" : suffix ? id + key + "unit" : undefined
-          }
+          aria-describedby={error ? id + key + "err" : undefined}
         />
         {error && (
           <p className="text-destructive" role="alert" id={id + key + "err"}>
@@ -65,12 +57,14 @@ export default function BendAllowanceCalculator({
     )
   }
 
-  const fmt = new Intl.NumberFormat(lang, {
-    maximumSignificantDigits: 7,
-    useGrouping: false,
-  })
   function results() {
     if (!result) return null
+    const options = { maximumSignificantDigits: 7, useGrouping: false }
+    const fmt = new Intl.NumberFormat(lang, options)
+    // The setback doubles as the shortest acceptable leg. A copied value
+    // rounded down could otherwise fail the full-precision length check.
+    const minimumOptions = { ...options, roundingMode: "ceil" } as const
+    const minimum = new Intl.NumberFormat(lang, minimumOptions)
     const rows = (
       ["flat", "allowance", "deduction", "setback", "angle", "inside"] as const
     ).map((key) => {
@@ -78,7 +72,10 @@ export default function BendAllowanceCalculator({
       const suffix = key === "angle" || key === "inside" ? "°" : " " + unit
       return {
         key,
-        value: value === undefined ? "" : fmt.format(value) + suffix,
+        value:
+          value === undefined
+            ? ""
+            : (key === "setback" ? minimum : fmt).format(value) + suffix,
       }
     })
     const text = rows
