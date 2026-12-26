@@ -3123,6 +3123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณอัตราหมุนเวียนสินค้าคงเหลือ",
+    slug: "inventory-turnover-calculator",
+  },
+  {
     category: "image",
     name: "กลับสีภาพ",
     slug: "invert-image-colors",

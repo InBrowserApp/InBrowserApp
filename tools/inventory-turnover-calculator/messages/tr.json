@@ -1,0 +1,22 @@
+{
+  "period": "Raporlama dönemi",
+  "cost": "Satılan malın maliyeti (SMM)",
+  "days": "Dönemdeki gün sayısı",
+  "known": "Ortalama stok değerini doğrudan gir",
+  "start": "Dönem başı stok",
+  "end": "Dönem sonu stok",
+  "average": "Ortalama stok",
+  "hint": "Tüm tutarlar için aynı para birimini kullanın. Stokları maliyet değeriyle ve para birimi simgesi olmadan girin.",
+  "invalid": "En fazla 15 basamaklı, negatif olmayan bir tutar girin.",
+  "invalidDays": "En fazla 15 basamaklı, pozitif bir tam gün sayısı girin.",
+  "zero": "Ortalama stok sıfırdan büyük olmalıdır.",
+  "turnover": "Stok devir hızı",
+  "dio": "Stokta kalma süresi",
+  "noCost": "Satılan malın maliyeti sıfır olduğunda stokta kalma süresi hesaplanamaz.",
+  "empty": "Dönem için satılan malın maliyetini ve stok değerlerini girin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

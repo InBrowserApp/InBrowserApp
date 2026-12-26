@@ -1,0 +1,22 @@
+{
+  "period": "Periodo",
+  "cost": "Coste de ventas",
+  "days": "Días del periodo",
+  "known": "Introducir directamente el inventario medio",
+  "start": "Inventario inicial",
+  "end": "Inventario final",
+  "average": "Inventario medio",
+  "hint": "Usa la misma moneda para todos los importes. Introduce el inventario a coste, sin símbolos de moneda.",
+  "invalid": "Introduce un importe no negativo de hasta 15 dígitos.",
+  "invalidDays": "Introduce un número entero positivo de días de hasta 15 dígitos.",
+  "zero": "El inventario medio debe ser mayor que cero.",
+  "turnover": "Rotación de inventario",
+  "dio": "Días de inventario",
+  "noCost": "No se pueden calcular los días de inventario cuando el coste de ventas es cero.",
+  "empty": "Introduce el coste de ventas y los valores de inventario del periodo.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

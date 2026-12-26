@@ -1,0 +1,22 @@
+{
+  "period": "Okres sprawozdawczy",
+  "cost": "Koszt własny sprzedanych towarów (COGS)",
+  "days": "Liczba dni w okresie",
+  "known": "Wprowadź średni stan zapasów bezpośrednio",
+  "start": "Stan zapasów na początek",
+  "end": "Stan zapasów na koniec",
+  "average": "Średni stan zapasów",
+  "hint": "Użyj tej samej waluty dla wszystkich kwot. Wprowadź wartość zapasów według kosztu, bez symboli walut.",
+  "invalid": "Wprowadź nieujemną kwotę zawierającą maksymalnie 15 cyfr.",
+  "invalidDays": "Wprowadź dodatnią liczbę całkowitą dni zawierającą maksymalnie 15 cyfr.",
+  "zero": "Średni stan zapasów musi być większy od zera.",
+  "turnover": "Rotacja zapasów",
+  "dio": "Rotacja zapasów w dniach",
+  "noCost": "Nie można obliczyć rotacji zapasów w dniach, gdy koszt sprzedanych towarów wynosi zero.",
+  "empty": "Wprowadź koszt sprzedanych towarów i wartość zapasów za dany okres.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

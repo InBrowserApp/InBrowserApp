@@ -3123,6 +3123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "finance",
+    name: "재고자산회전율 계산기",
+    slug: "inventory-turnover-calculator",
+  },
+  {
     category: "image",
     name: "이미지 색상 반전",
     slug: "invert-image-colors",

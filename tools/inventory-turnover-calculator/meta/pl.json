@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator rotacji zapasów",
+  "description": "Oblicz wskaźnik rotacji zapasów i rotację w dniach dla miesiąca, kwartału lub roku na podstawie kosztu sprzedaży i wartości zapasów."
+}

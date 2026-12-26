@@ -1,0 +1,22 @@
+{
+  "period": "Reporting period",
+  "cost": "Cost of goods sold (COGS)",
+  "days": "Days in period",
+  "known": "Enter average inventory directly",
+  "start": "Beginning inventory",
+  "end": "Ending inventory",
+  "average": "Average inventory",
+  "hint": "Use the same currency for all amounts. Enter inventory at cost, without currency symbols.",
+  "invalid": "Enter a nonnegative amount with up to 15 digits.",
+  "invalidDays": "Enter a positive whole number of days with up to 15 digits.",
+  "zero": "Average inventory must be greater than zero.",
+  "turnover": "Inventory turnover",
+  "dio": "Days in inventory",
+  "noCost": "Days in inventory cannot be calculated when the cost of goods sold is zero.",
+  "empty": "Enter the cost of goods sold and inventory values for the period.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Couldn’t copy"
+}

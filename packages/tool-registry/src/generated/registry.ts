@@ -83805,6 +83805,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["timer", "stopwatch", "pomodoro-timer", "metronome"],
   },
   {
+    slug: "inventory-turnover-calculator",
+    category: "finance",
+    icon: "rotate-cw",
+    tags: [
+      "inventory turnover ratio",
+      "stock turnover",
+      "days inventory outstanding",
+      "days sales in inventory",
+      "DIO",
+      "DSI",
+      "average inventory",
+      "cost of goods sold",
+      "COGS",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معدل دوران المخزون",
+        description:
+          "احسب معدل دوران المخزون وأيام بقائه لشهر أو ربع سنة أو سنة باستخدام تكلفة البضاعة المباعة وقيم المخزون.",
+      },
+      de: {
+        name: "Lagerumschlag berechnen",
+        description:
+          "Berechnen Sie Lagerumschlag und Lagerdauer aus Wareneinsatz und Beständen für einen Monat, ein Quartal oder ein Jahr.",
+      },
+      en: {
+        name: "Inventory Turnover Calculator",
+        description:
+          "Calculate your inventory turnover ratio and days in inventory from cost of goods sold and stock values for a month, quarter or year.",
+      },
+      es: {
+        name: "Calculadora de rotación de inventario",
+        description:
+          "Calcula la rotación y los días de inventario a partir del coste de ventas y las existencias de un mes, trimestre o año.",
+      },
+      fr: {
+        name: "Calcul du taux de rotation des stocks",
+        description:
+          "Calculez le taux de rotation et la durée de stockage à partir du coût des marchandises vendues et des stocks sur un mois, un trimestre ou un an.",
+      },
+      he: {
+        name: "מחשבון מחזור מלאי",
+        description:
+          "חישוב יחס מחזור המלאי וימי המלאי לחודש, לרבעון או לשנה על סמך עלות המכר וערכי המלאי.",
+      },
+      hi: {
+        name: "इन्वेंटरी टर्नओवर कैलकुलेटर",
+        description:
+          "महीने, तिमाही या वर्ष के लिए बेची गई वस्तुओं की लागत और स्टॉक मूल्य से इन्वेंटरी टर्नओवर अनुपात और इन्वेंटरी रखने के दिन निकालें।",
+      },
+      id: {
+        name: "Kalkulator Perputaran Persediaan",
+        description:
+          "Hitung rasio perputaran persediaan dan hari persediaan dari harga pokok penjualan dan nilai persediaan untuk satu bulan, triwulan, atau tahun.",
+      },
+      it: {
+        name: "Calcolo della rotazione del magazzino",
+        description:
+          "Calcola la rotazione e i giorni di giacenza dal costo del venduto e dalle scorte di un mese, trimestre o anno.",
+      },
+      ja: {
+        name: "棚卸資産回転率計算機",
+        description:
+          "売上原価と在庫金額から、月・四半期・年間の棚卸資産回転率と在庫回転日数を計算します。",
+      },
+      ko: {
+        name: "재고자산회전율 계산기",
+        description:
+          "매출원가와 재고 금액으로 월, 분기 또는 연도의 재고자산회전율과 재고자산회전일수를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pusing Ganti Inventori",
+        description:
+          "Kira nisbah pusing ganti inventori dan hari inventori daripada kos barang dijual serta nilai stok bagi sebulan, suku tahun atau setahun.",
+      },
+      nl: {
+        name: "Omloopsnelheid voorraad berekenen",
+        description:
+          "Bereken de omloopsnelheid en voorraadduur met de inkoopwaarde van de omzet en de voorraadwaarden voor een maand, kwartaal of jaar.",
+      },
+      no: {
+        name: "Beregn lagerets omløpshastighet",
+        description:
+          "Beregn omløpshastighet og lagertid fra varekostnad og lagerverdier for en måned, et kvartal eller et år.",
+      },
+      pl: {
+        name: "Kalkulator rotacji zapasów",
+        description:
+          "Oblicz wskaźnik rotacji zapasów i rotację w dniach dla miesiąca, kwartału lub roku na podstawie kosztu sprzedaży i wartości zapasów.",
+      },
+      pt: {
+        name: "Calculadora de giro de estoque",
+        description:
+          "Calcule o giro e os dias de estoque a partir do custo das mercadorias vendidas e dos estoques de um mês, trimestre ou ano.",
+      },
+      ru: {
+        name: "Калькулятор оборачиваемости запасов",
+        description:
+          "Рассчитайте оборачиваемость и дни запасов за месяц, квартал или год по себестоимости продаж и стоимости запасов.",
+      },
+      sv: {
+        name: "Beräkna lagrets omsättningshastighet",
+        description:
+          "Beräkna lagrets omsättningshastighet och lagringstid utifrån varukostnad och lagervärden för en månad, ett kvartal eller ett år.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราหมุนเวียนสินค้าคงเหลือ",
+        description:
+          "คำนวณอัตราหมุนเวียนและระยะเวลาถือครองสินค้าคงเหลือจากต้นทุนขายและมูลค่าสินค้าคงเหลือรายเดือน รายไตรมาส หรือรายปี",
+      },
+      tr: {
+        name: "Stok Devir Hızı Hesaplama",
+        description:
+          "Bir ay, çeyrek veya yıl için satılan malın maliyeti ve stok değerlerinden stok devir hızını ve stokta kalma süresini hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính vòng quay hàng tồn kho",
+        description:
+          "Tính vòng quay và số ngày tồn kho từ giá vốn hàng bán và giá trị hàng tồn kho theo tháng, quý hoặc năm.",
+      },
+      "zh-CN": {
+        name: "存货周转率计算器",
+        description:
+          "根据销货成本和存货价值，计算月度、季度或年度的存货周转率和存货周转天数。",
+      },
+      "zh-TW": {
+        name: "存貨週轉率計算機",
+        description:
+          "根據銷貨成本與存貨價值，計算月份、季度或年度的存貨週轉率與存貨週轉天數。",
+      },
+    },
+    relatedTools: [
+      "abc-inventory-analysis",
+      "reorder-point-calculator",
+      "eoq-calculator",
+      "gross-margin-markup-calculator",
+    ],
+  },
+  {
     slug: "invert-image-colors",
     category: "image",
     icon: "blend",
@@ -270825,6 +270964,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["timers"],
     relatedTools: ["timer", "stopwatch", "pomodoro-timer", "metronome"],
+  },
+  "inventory-turnover-calculator": {
+    slug: "inventory-turnover-calculator",
+    category: "finance",
+    icon: "rotate-cw",
+    tags: [
+      "inventory turnover ratio",
+      "stock turnover",
+      "days inventory outstanding",
+      "days sales in inventory",
+      "DIO",
+      "DSI",
+      "average inventory",
+      "cost of goods sold",
+      "COGS",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معدل دوران المخزون",
+        description:
+          "احسب معدل دوران المخزون وأيام بقائه لشهر أو ربع سنة أو سنة باستخدام تكلفة البضاعة المباعة وقيم المخزون.",
+      },
+      de: {
+        name: "Lagerumschlag berechnen",
+        description:
+          "Berechnen Sie Lagerumschlag und Lagerdauer aus Wareneinsatz und Beständen für einen Monat, ein Quartal oder ein Jahr.",
+      },
+      en: {
+        name: "Inventory Turnover Calculator",
+        description:
+          "Calculate your inventory turnover ratio and days in inventory from cost of goods sold and stock values for a month, quarter or year.",
+      },
+      es: {
+        name: "Calculadora de rotación de inventario",
+        description:
+          "Calcula la rotación y los días de inventario a partir del coste de ventas y las existencias de un mes, trimestre o año.",
+      },
+      fr: {
+        name: "Calcul du taux de rotation des stocks",
+        description:
+          "Calculez le taux de rotation et la durée de stockage à partir du coût des marchandises vendues et des stocks sur un mois, un trimestre ou un an.",
+      },
+      he: {
+        name: "מחשבון מחזור מלאי",
+        description:
+          "חישוב יחס מחזור המלאי וימי המלאי לחודש, לרבעון או לשנה על סמך עלות המכר וערכי המלאי.",
+      },
+      hi: {
+        name: "इन्वेंटरी टर्नओवर कैलकुलेटर",
+        description:
+          "महीने, तिमाही या वर्ष के लिए बेची गई वस्तुओं की लागत और स्टॉक मूल्य से इन्वेंटरी टर्नओवर अनुपात और इन्वेंटरी रखने के दिन निकालें।",
+      },
+      id: {
+        name: "Kalkulator Perputaran Persediaan",
+        description:
+          "Hitung rasio perputaran persediaan dan hari persediaan dari harga pokok penjualan dan nilai persediaan untuk satu bulan, triwulan, atau tahun.",
+      },
+      it: {
+        name: "Calcolo della rotazione del magazzino",
+        description:
+          "Calcola la rotazione e i giorni di giacenza dal costo del venduto e dalle scorte di un mese, trimestre o anno.",
+      },
+      ja: {
+        name: "棚卸資産回転率計算機",
+        description:
+          "売上原価と在庫金額から、月・四半期・年間の棚卸資産回転率と在庫回転日数を計算します。",
+      },
+      ko: {
+        name: "재고자산회전율 계산기",
+        description:
+          "매출원가와 재고 금액으로 월, 분기 또는 연도의 재고자산회전율과 재고자산회전일수를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pusing Ganti Inventori",
+        description:
+          "Kira nisbah pusing ganti inventori dan hari inventori daripada kos barang dijual serta nilai stok bagi sebulan, suku tahun atau setahun.",
+      },
+      nl: {
+        name: "Omloopsnelheid voorraad berekenen",
+        description:
+          "Bereken de omloopsnelheid en voorraadduur met de inkoopwaarde van de omzet en de voorraadwaarden voor een maand, kwartaal of jaar.",
+      },
+      no: {
+        name: "Beregn lagerets omløpshastighet",
+        description:
+          "Beregn omløpshastighet og lagertid fra varekostnad og lagerverdier for en måned, et kvartal eller et år.",
+      },
+      pl: {
+        name: "Kalkulator rotacji zapasów",
+        description:
+          "Oblicz wskaźnik rotacji zapasów i rotację w dniach dla miesiąca, kwartału lub roku na podstawie kosztu sprzedaży i wartości zapasów.",
+      },
+      pt: {
+        name: "Calculadora de giro de estoque",
+        description:
+          "Calcule o giro e os dias de estoque a partir do custo das mercadorias vendidas e dos estoques de um mês, trimestre ou ano.",
+      },
+      ru: {
+        name: "Калькулятор оборачиваемости запасов",
+        description:
+          "Рассчитайте оборачиваемость и дни запасов за месяц, квартал или год по себестоимости продаж и стоимости запасов.",
+      },
+      sv: {
+        name: "Beräkna lagrets omsättningshastighet",
+        description:
+          "Beräkna lagrets omsättningshastighet och lagringstid utifrån varukostnad och lagervärden för en månad, ett kvartal eller ett år.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราหมุนเวียนสินค้าคงเหลือ",
+        description:
+          "คำนวณอัตราหมุนเวียนและระยะเวลาถือครองสินค้าคงเหลือจากต้นทุนขายและมูลค่าสินค้าคงเหลือรายเดือน รายไตรมาส หรือรายปี",
+      },
+      tr: {
+        name: "Stok Devir Hızı Hesaplama",
+        description:
+          "Bir ay, çeyrek veya yıl için satılan malın maliyeti ve stok değerlerinden stok devir hızını ve stokta kalma süresini hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính vòng quay hàng tồn kho",
+        description:
+          "Tính vòng quay và số ngày tồn kho từ giá vốn hàng bán và giá trị hàng tồn kho theo tháng, quý hoặc năm.",
+      },
+      "zh-CN": {
+        name: "存货周转率计算器",
+        description:
+          "根据销货成本和存货价值，计算月度、季度或年度的存货周转率和存货周转天数。",
+      },
+      "zh-TW": {
+        name: "存貨週轉率計算機",
+        description:
+          "根據銷貨成本與存貨價值，計算月份、季度或年度的存貨週轉率與存貨週轉天數。",
+      },
+    },
+    relatedTools: [
+      "abc-inventory-analysis",
+      "reorder-point-calculator",
+      "eoq-calculator",
+      "gross-margin-markup-calculator",
+    ],
   },
   "invert-image-colors": {
     slug: "invert-image-colors",

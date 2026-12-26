@@ -1,0 +1,4 @@
+{
+  "name": "Calcul du taux de rotation des stocks",
+  "description": "Calculez le taux de rotation et la durée de stockage à partir du coût des marchandises vendues et des stocks sur un mois, un trimestre ou un an."
+}

@@ -1,0 +1,22 @@
+{
+  "period": "Tempoh pelaporan",
+  "cost": "Kos barang dijual (COGS)",
+  "days": "Bilangan hari dalam tempoh",
+  "known": "Masukkan purata inventori secara langsung",
+  "start": "Inventori awal",
+  "end": "Inventori akhir",
+  "average": "Purata inventori",
+  "hint": "Gunakan mata wang yang sama untuk semua amaun. Masukkan inventori pada kos tanpa simbol mata wang.",
+  "invalid": "Masukkan amaun bukan negatif dengan maksimum 15 digit.",
+  "invalidDays": "Masukkan bilangan hari sebagai integer positif dengan maksimum 15 digit.",
+  "zero": "Purata inventori mestilah lebih besar daripada sifar.",
+  "turnover": "Pusing ganti inventori",
+  "dio": "Hari inventori",
+  "noCost": "Hari inventori tidak dapat dikira apabila kos barang dijual ialah sifar.",
+  "empty": "Masukkan kos barang dijual dan nilai inventori bagi tempoh tersebut.",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

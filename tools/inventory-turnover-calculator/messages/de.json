@@ -1,0 +1,22 @@
+{
+  "period": "Berichtszeitraum",
+  "cost": "Wareneinsatz",
+  "days": "Tage im Zeitraum",
+  "known": "Durchschnittsbestand direkt eingeben",
+  "start": "Anfangsbestand",
+  "end": "Endbestand",
+  "average": "Durchschnittsbestand",
+  "hint": "Verwenden Sie für alle Beträge dieselbe Währung. Geben Sie Bestände zu Anschaffungskosten ohne Währungssymbole ein.",
+  "invalid": "Geben Sie einen nicht negativen Betrag mit höchstens 15 Ziffern ein.",
+  "invalidDays": "Geben Sie eine positive ganze Anzahl von Tagen mit höchstens 15 Ziffern ein.",
+  "zero": "Der Durchschnittsbestand muss größer als null sein.",
+  "turnover": "Lagerumschlag",
+  "dio": "Lagerdauer in Tagen",
+  "noCost": "Bei einem Wareneinsatz von null lässt sich die Lagerdauer nicht berechnen.",
+  "empty": "Geben Sie den Wareneinsatz und die Bestände für den Zeitraum ein.",
+  "clear": "Löschen",
+  "example": "Beispiel laden",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

@@ -3123,6 +3123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "finance",
+    name: "इन्वेंटरी टर्नओवर कैलकुलेटर",
+    slug: "inventory-turnover-calculator",
+  },
+  {
     category: "image",
     name: "इमेज के रंग उलटें",
     slug: "invert-image-colors",

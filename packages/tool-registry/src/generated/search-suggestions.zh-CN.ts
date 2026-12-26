@@ -3123,6 +3123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interval-timer",
   },
   {
+    category: "finance",
+    name: "存货周转率计算器",
+    slug: "inventory-turnover-calculator",
+  },
+  {
     category: "image",
     name: "反转图片颜色",
     slug: "invert-image-colors",

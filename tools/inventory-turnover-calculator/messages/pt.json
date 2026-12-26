@@ -1,0 +1,22 @@
+{
+  "period": "Período",
+  "cost": "Custo das mercadorias vendidas (CMV)",
+  "days": "Dias no período",
+  "known": "Informar diretamente o estoque médio",
+  "start": "Estoque inicial",
+  "end": "Estoque final",
+  "average": "Estoque médio",
+  "hint": "Use a mesma moeda para todos os valores. Informe os estoques pelo custo, sem símbolos monetários.",
+  "invalid": "Informe um valor não negativo com até 15 dígitos.",
+  "invalidDays": "Informe um número inteiro positivo de dias com até 15 dígitos.",
+  "zero": "O estoque médio deve ser maior que zero.",
+  "turnover": "Giro de estoque",
+  "dio": "Dias em estoque",
+  "noCost": "Não é possível calcular os dias em estoque quando o custo das mercadorias vendidas é zero.",
+  "empty": "Informe o custo das mercadorias vendidas e os estoques do período.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar"
+}

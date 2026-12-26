@@ -631,6 +631,7 @@
     "@tool/interleave-pdf-pages": "workspace:*",
     "@tool/interval-ear-training": "workspace:*",
     "@tool/interval-timer": "workspace:*",
+    "@tool/inventory-turnover-calculator": "workspace:*",
     "@tool/invert-image-colors": "workspace:*",
     "@tool/invoice-receipt-generator": "workspace:*",
     "@tool/ios-provisioning-profile-viewer": "workspace:*",

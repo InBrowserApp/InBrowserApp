@@ -1,0 +1,22 @@
+{
+  "period": "Kỳ báo cáo",
+  "cost": "Giá vốn hàng bán (COGS)",
+  "days": "Số ngày trong kỳ",
+  "known": "Nhập trực tiếp hàng tồn kho bình quân",
+  "start": "Hàng tồn kho đầu kỳ",
+  "end": "Hàng tồn kho cuối kỳ",
+  "average": "Hàng tồn kho bình quân",
+  "hint": "Dùng cùng một loại tiền cho mọi khoản. Nhập hàng tồn kho theo giá vốn, không có ký hiệu tiền tệ.",
+  "invalid": "Nhập số tiền không âm, tối đa 15 chữ số.",
+  "invalidDays": "Nhập số ngày là số nguyên dương, tối đa 15 chữ số.",
+  "zero": "Hàng tồn kho bình quân phải lớn hơn 0.",
+  "turnover": "Vòng quay hàng tồn kho",
+  "dio": "Số ngày tồn kho",
+  "noCost": "Không thể tính số ngày tồn kho khi giá vốn hàng bán bằng 0.",
+  "empty": "Nhập giá vốn hàng bán và giá trị hàng tồn kho trong kỳ.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}
