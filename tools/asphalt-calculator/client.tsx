@@ -138,7 +138,7 @@ export default function AsphaltCalculator({
             dir="auto"
             aria-label={m[key] + " · " + m.unit}
             value={input.units[key]}
-            className="h-11 max-w-[55%] rounded-md border border-input bg-background px-2"
+            className="h-11 max-w-full shrink-0 rounded-md border border-input bg-background px-2"
             onChange={(e) =>
               setInput({
                 ...input,
@@ -217,7 +217,7 @@ export default function AsphaltCalculator({
         >
           {fields.map(field)}
         </div>
-        <div className={pair + " @min-[19rem]:grid-cols-2"}>
+        <div className={pair + " @min-[22rem]:grid-cols-2"}>
           {field("depth")}
           {field("density")}
         </div>
