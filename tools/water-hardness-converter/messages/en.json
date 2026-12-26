@@ -1,0 +1,12 @@
+{
+  "hint": "Enter the hardness in any field.",
+  "clear": "Clear",
+  "example": "Use example",
+  "mg": "As calcium carbonate",
+  "german": "German degrees",
+  "french": "French degrees",
+  "clark": "English degrees",
+  "grain": "Grains per US gallon",
+  "molar": "Calcium and magnesium",
+  "invalid": "Enter zero or a positive number without thousands separators."
+}

@@ -1,0 +1,12 @@
+{
+  "hint": "Inserisci la durezza in un campo qualsiasi.",
+  "clear": "Cancella",
+  "example": "Usa esempio",
+  "mg": "Come carbonato di calcio",
+  "german": "Gradi tedeschi",
+  "french": "Gradi francesi",
+  "clark": "Gradi inglesi",
+  "grain": "Grani per gallone statunitense",
+  "molar": "Calcio e magnesio",
+  "invalid": "Inserisci zero o un numero positivo senza separatori delle migliaia."
+}

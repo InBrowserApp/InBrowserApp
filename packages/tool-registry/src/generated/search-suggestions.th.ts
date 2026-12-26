@@ -5984,6 +5984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "เครื่องแปลงค่าความกระด้างของน้ำ",
+    slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
     name: "เครื่องคำนวณวัตต์เป็นแอมป์",
     slug: "watts-to-amps-calculator",
   },

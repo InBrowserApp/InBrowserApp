@@ -5984,6 +5984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Chuyển đổi độ cứng của nước",
+    slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
     name: "Công cụ đổi watt sang ampe",
     slug: "watts-to-amps-calculator",
   },

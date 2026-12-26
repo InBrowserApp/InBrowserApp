@@ -1,0 +1,12 @@
+{
+  "hint": "Saisissez la dureté de l’eau dans le champ de votre choix.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "mg": "En équivalent carbonate de calcium",
+  "german": "Degrés allemands",
+  "french": "Degrés français",
+  "clark": "Degrés anglais",
+  "grain": "Grains par gallon américain",
+  "molar": "Calcium et magnésium",
+  "invalid": "Saisissez zéro ou un nombre positif sans séparateur de milliers."
+}

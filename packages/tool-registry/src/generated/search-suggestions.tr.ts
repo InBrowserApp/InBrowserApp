@@ -5984,6 +5984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Su Sertliği Dönüştürücü",
+    slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
     name: "Watt Amper Çevirme Hesaplayıcısı",
     slug: "watts-to-amps-calculator",
   },

@@ -5984,6 +5984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "محول عسر الماء",
+    slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
     name: "حاسبة تحويل الواط إلى أمبير",
     slug: "watts-to-amps-calculator",
   },

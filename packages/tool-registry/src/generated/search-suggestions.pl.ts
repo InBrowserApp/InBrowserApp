@@ -5984,6 +5984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Przelicznik twardości wody",
+    slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
     name: "Kalkulator watów na ampery",
     slug: "watts-to-amps-calculator",
   },

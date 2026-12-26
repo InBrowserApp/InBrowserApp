@@ -5984,6 +5984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Penukar Keliatan Air",
+    slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
     name: "Kalkulator Watt kepada Ampere",
     slug: "watts-to-amps-calculator",
   },

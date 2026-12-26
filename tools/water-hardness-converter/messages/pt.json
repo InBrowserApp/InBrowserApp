@@ -1,0 +1,12 @@
+{
+  "hint": "Informe a dureza em qualquer campo.",
+  "clear": "Limpar",
+  "example": "Usar exemplo",
+  "mg": "Como carbonato de cálcio",
+  "german": "Graus alemães",
+  "french": "Graus franceses",
+  "clark": "Graus ingleses",
+  "grain": "Grains por galão americano",
+  "molar": "Cálcio e magnésio",
+  "invalid": "Informe zero ou um número positivo sem separadores de milhar."
+}

@@ -1,0 +1,12 @@
+{
+  "hint": "Oppgi hardheten i et valgfritt felt.",
+  "clear": "Tøm",
+  "example": "Bruk eksempel",
+  "mg": "Som kalsiumkarbonat",
+  "german": "Tyske grader",
+  "french": "Franske grader",
+  "clark": "Engelske grader",
+  "grain": "Grain per amerikansk gallon",
+  "molar": "Kalsium og magnesium",
+  "invalid": "Oppgi null eller et positivt tall uten tusenskilletegn."
+}

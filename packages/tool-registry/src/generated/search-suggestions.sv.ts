@@ -5984,6 +5984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Omvandlare för vattnets hårdhet",
+    slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
     name: "Omvandla watt till ampere",
     slug: "watts-to-amps-calculator",
   },

@@ -1,0 +1,12 @@
+{
+  "hint": "Su sertliğini herhangi bir alana girin.",
+  "clear": "Temizle",
+  "example": "Örneği kullan",
+  "mg": "Kalsiyum karbonat olarak",
+  "german": "Alman derecesi",
+  "french": "Fransız derecesi",
+  "clark": "İngiliz derecesi",
+  "grain": "ABD galonu başına grain",
+  "molar": "Kalsiyum ve magnezyum",
+  "invalid": "Binlik ayırıcı olmadan sıfır veya pozitif bir sayı girin."
+}
