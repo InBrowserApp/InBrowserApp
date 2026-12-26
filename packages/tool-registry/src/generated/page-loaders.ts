@@ -595,6 +595,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gcode-comparison": () => import("@tool/gcode-comparison/page"),
   "gcode-viewer": () => import("@tool/gcode-viewer/page"),
   "gear-ratio-calculator": () => import("@tool/gear-ratio-calculator/page"),
+  "geohash-encoder-decoder": () => import("@tool/geohash-encoder-decoder/page"),
   "geojson-geometry-editor": () => import("@tool/geojson-geometry-editor/page"),
   "geojson-reprojector": () => import("@tool/geojson-reprojector/page"),
   "geojson-simplifier": () => import("@tool/geojson-simplifier/page"),

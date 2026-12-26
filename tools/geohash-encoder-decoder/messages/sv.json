@@ -1,0 +1,21 @@
+{
+  "encode": "Koda",
+  "decode": "Avkoda",
+  "point": "Latitud, longitud",
+  "hint": "Använd decimalgrader och minustecken för söder eller väster. Skilj koordinaterna med semikolon om du använder decimaltecken som komma.",
+  "length": "Geohash-längd",
+  "code": "Geohash",
+  "alphabet": "Använd 1–12 tecken. Bokstäverna a, i, l och o ingår inte.",
+  "invalidPoint": "Ange latitud från −90 till 90 och longitud från −180 till 180, åtskilda med komma eller semikolon.",
+  "invalidCode": "Ange 1–12 siffror eller bokstäver ur Geohash-alfabetet.",
+  "center": "Cellens mittpunkt",
+  "southwest": "Sydvästra hörnet",
+  "northeast": "Nordöstra hörnet",
+  "size": "Ungefärlig bredd × höjd",
+  "empty": "Ange koordinater eller en Geohash för att se cellens detaljer.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

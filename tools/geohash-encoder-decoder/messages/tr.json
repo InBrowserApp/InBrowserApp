@@ -1,0 +1,21 @@
+{
+  "encode": "Kodla",
+  "decode": "Kodu çöz",
+  "point": "Enlem, boylam",
+  "hint": "Ondalık derece kullanın; güney veya batı için eksi işareti ekleyin. Ondalık virgül kullanıyorsanız koordinatları noktalı virgülle ayırın.",
+  "length": "Geohash uzunluğu",
+  "code": "Geohash",
+  "alphabet": "1–12 karakter kullanın. a, i, l ve o harfleri kullanılmaz.",
+  "invalidPoint": "−90 ile 90 arasında enlem ve −180 ile 180 arasında boylam girin; bunları virgül veya noktalı virgülle ayırın.",
+  "invalidCode": "Geohash alfabesinden 1–12 rakam veya harf girin.",
+  "center": "Hücre merkezi",
+  "southwest": "Güneybatı köşesi",
+  "northeast": "Kuzeydoğu köşesi",
+  "size": "Yaklaşık genişlik × yükseklik",
+  "empty": "Hücre ayrıntılarını görmek için koordinatları veya Geohash girin.",
+  "clear": "Temizle",
+  "example": "Örnek yükle",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

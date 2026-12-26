@@ -1,0 +1,21 @@
+{
+  "encode": "Kodieren",
+  "decode": "Dekodieren",
+  "point": "Breitengrad, Längengrad",
+  "hint": "Dezimalgrad verwenden; für Süden oder Westen ein Minuszeichen setzen. Bei Dezimalkommas die Koordinaten durch ein Semikolon trennen.",
+  "length": "Geohash-Länge",
+  "code": "Geohash",
+  "alphabet": "1–12 Zeichen verwenden. Die Buchstaben a, i, l und o sind ausgeschlossen.",
+  "invalidPoint": "Breitengrad von −90 bis 90 und Längengrad von −180 bis 180 eingeben, durch Komma oder Semikolon getrennt.",
+  "invalidCode": "1–12 Ziffern oder Buchstaben aus dem Geohash-Alphabet eingeben.",
+  "center": "Zellmittelpunkt",
+  "southwest": "Südwestecke",
+  "northeast": "Nordostecke",
+  "size": "Breite × Höhe (ca.)",
+  "empty": "Koordinaten oder einen Geohash eingeben, um die Zelldetails anzuzeigen.",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Encoder & Decoder Geohash",
+  "description": "Ubah lintang dan bujur menjadi Geohash atau dekode Geohash untuk memperoleh pusat dan batasnya. Bandingkan ukuran sel 1 hingga 12 karakter secara lokal di browser."
+}

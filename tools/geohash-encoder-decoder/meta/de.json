@@ -1,0 +1,4 @@
+{
+  "name": "Geohash kodieren und dekodieren",
+  "description": "Breiten- und Längengrad in einen Geohash umwandeln oder Mittelpunkt und Grenzen eines Geohashs dekodieren. Zellgrößen für 1 bis 12 Zeichen direkt im Browser vergleichen."
+}

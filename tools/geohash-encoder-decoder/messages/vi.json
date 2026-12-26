@@ -1,0 +1,21 @@
+{
+  "encode": "Mã hóa",
+  "decode": "Giải mã",
+  "point": "Vĩ độ, kinh độ",
+  "hint": "Dùng độ thập phân, với dấu trừ cho phía nam hoặc phía tây. Dùng dấu chấm phẩy giữa các tọa độ nếu dùng dấu phẩy thập phân.",
+  "length": "Độ dài Geohash",
+  "code": "Geohash",
+  "alphabet": "Dùng 1–12 ký tự. Các chữ a, i, l và o không được sử dụng.",
+  "invalidPoint": "Nhập vĩ độ từ −90 đến 90 và kinh độ từ −180 đến 180, cách nhau bằng dấu phẩy hoặc chấm phẩy.",
+  "invalidCode": "Nhập 1–12 chữ số hoặc chữ cái thuộc bảng ký tự Geohash.",
+  "center": "Tâm ô",
+  "southwest": "Góc tây nam",
+  "northeast": "Góc đông bắc",
+  "size": "Chiều rộng × chiều cao ước tính",
+  "empty": "Nhập tọa độ hoặc Geohash để xem thông tin ô.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

@@ -1,0 +1,21 @@
+{
+  "encode": "Kod",
+  "decode": "Dekod",
+  "point": "Breddegrad, lengdegrad",
+  "hint": "Bruk desimalgrader og minustegn for sør eller vest. Skill koordinatene med semikolon hvis du bruker desimalkomma.",
+  "length": "Geohash-lengde",
+  "code": "Geohash",
+  "alphabet": "Bruk 1–12 tegn. Bokstavene a, i, l og o er utelatt.",
+  "invalidPoint": "Skriv inn breddegrad fra −90 til 90 og lengdegrad fra −180 til 180, atskilt med komma eller semikolon.",
+  "invalidCode": "Skriv inn 1–12 sifre eller bokstaver fra Geohash-alfabetet.",
+  "center": "Cellens sentrum",
+  "southwest": "Sørvestre hjørne",
+  "northeast": "Nordøstre hjørne",
+  "size": "Omtrentlig bredde × høyde",
+  "empty": "Skriv inn koordinater eller en Geohash for å se celledetaljene.",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

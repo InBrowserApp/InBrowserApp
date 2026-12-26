@@ -42598,6 +42598,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "geohash-encoder-decoder",
+    language: "ar",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "de",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "en",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "es",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "fr",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "he",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "hi",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "id",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "it",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "ja",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "ko",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "ms",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "nl",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "no",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "pl",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "pt",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "ru",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "sv",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "th",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "tr",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "vi",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "zh-CN",
+  },
+  {
+    slug: "geohash-encoder-decoder",
+    language: "zh-TW",
+  },
+  {
     slug: "geojson-geometry-editor",
     language: "ar",
   },

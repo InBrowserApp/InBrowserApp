@@ -1,0 +1,21 @@
+{
+  "encode": "Coderen",
+  "decode": "Decoderen",
+  "point": "Breedtegraad, lengtegraad",
+  "hint": "Gebruik decimale graden en een minteken voor zuid of west. Scheid coördinaten met een puntkomma als je decimale komma’s gebruikt.",
+  "length": "Geohash-lengte",
+  "code": "Geohash",
+  "alphabet": "Gebruik 1–12 tekens. De letters a, i, l en o zijn uitgesloten.",
+  "invalidPoint": "Voer een breedtegraad van −90 tot 90 en een lengtegraad van −180 tot 180 in, gescheiden door een komma of puntkomma.",
+  "invalidCode": "Voer 1–12 cijfers of letters uit het Geohash-alfabet in.",
+  "center": "Middelpunt van de cel",
+  "southwest": "Zuidwesthoek",
+  "northeast": "Noordoosthoek",
+  "size": "Breedte × hoogte (ca.)",
+  "empty": "Voer coördinaten of een Geohash in om de celgegevens te zien.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

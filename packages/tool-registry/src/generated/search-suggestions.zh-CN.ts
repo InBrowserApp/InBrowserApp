@@ -2319,6 +2319,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Geohash 编码与解码",
+    slug: "geohash-encoder-decoder",
+  },
+  {
+    category: "geo",
     name: "GeoJSON 几何编辑器",
     slug: "geojson-geometry-editor",
   },

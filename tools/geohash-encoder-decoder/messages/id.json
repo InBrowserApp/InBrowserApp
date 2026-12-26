@@ -1,0 +1,21 @@
+{
+  "encode": "Enkode",
+  "decode": "Dekode",
+  "point": "Lintang, bujur",
+  "hint": "Gunakan derajat desimal, dengan tanda minus untuk lintang selatan atau bujur barat. Gunakan titik koma di antara koordinat jika Anda memakai koma desimal.",
+  "length": "Panjang Geohash",
+  "code": "Geohash",
+  "alphabet": "Gunakan 1–12 karakter. Huruf a, i, l, dan o tidak digunakan.",
+  "invalidPoint": "Masukkan lintang dari −90 hingga 90 dan bujur dari −180 hingga 180, dipisahkan koma atau titik koma.",
+  "invalidCode": "Masukkan 1–12 angka atau huruf dari alfabet Geohash.",
+  "center": "Pusat sel",
+  "southwest": "Sudut barat daya",
+  "northeast": "Sudut timur laut",
+  "size": "Perkiraan lebar × tinggi",
+  "empty": "Masukkan koordinat atau Geohash untuk melihat detail sel.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

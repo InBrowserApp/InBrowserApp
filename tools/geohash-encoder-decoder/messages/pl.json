@@ -1,0 +1,21 @@
+{
+  "encode": "Koduj",
+  "decode": "Dekoduj",
+  "point": "Szerokość, długość geograficzna",
+  "hint": "Wpisz stopnie dziesiętne, używając minusa dla południa lub zachodu. Jeśli używasz przecinka dziesiętnego, oddziel współrzędne średnikiem.",
+  "length": "Długość geohash",
+  "code": "Geohash",
+  "alphabet": "Od 1 do 12 znaków. Litery a, i, l oraz o są wykluczone.",
+  "invalidPoint": "Wpisz szerokość od −90 do 90 i długość od −180 do 180, oddzielone przecinkiem lub średnikiem.",
+  "invalidCode": "Wpisz od 1 do 12 cyfr lub liter z alfabetu geohash.",
+  "center": "Środek komórki",
+  "southwest": "Południowo-zachodni narożnik",
+  "northeast": "Północno-wschodni narożnik",
+  "size": "Przybliżona szerokość × wysokość",
+  "empty": "Wpisz współrzędne lub geohash, aby zobaczyć szczegóły komórki.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

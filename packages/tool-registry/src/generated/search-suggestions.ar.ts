@@ -2319,6 +2319,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "ترميز Geohash وفك ترميزه",
+    slug: "geohash-encoder-decoder",
+  },
+  {
+    category: "geo",
     name: "محرّر الأشكال الهندسية في GeoJSON",
     slug: "geojson-geometry-editor",
   },
