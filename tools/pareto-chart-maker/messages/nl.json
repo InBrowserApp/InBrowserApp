@@ -18,5 +18,5 @@
   "invalid": "Controleer regel {line}. Geef een naam en een getal vanaf nul op met maximaal 12 cijfers voor en 4 na de komma. Laat scheidingstekens voor duizendtallen weg.",
   "limit": "Maximaal 12 rijen, 30 tekens per categorie, 45 voor de titel en 5.000 voor de gegevens.",
   "zero": "Voer minstens één waarde groter dan nul in.",
-  "failed": "Kan geen PNG maken. Probeer de SVG te downloaden."
+  "failed": "Kan het diagram niet downloaden. Probeer het opnieuw."
 }

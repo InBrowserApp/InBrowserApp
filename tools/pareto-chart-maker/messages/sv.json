@@ -18,5 +18,5 @@
   "invalid": "Kontrollera rad {line}. Ange ett namn och ett värde som är noll eller större med högst 12 siffror före kommatecknet och 4 efter. Utelämna tusentalsavgränsare.",
   "limit": "Högst 12 rader, 30 tecken per kategori, 45 för rubriken och 5 000 för uppgifterna.",
   "zero": "Ange minst ett värde som är större än noll.",
-  "failed": "Det gick inte att skapa PNG-filen. Försök ladda ner SVG-filen."
+  "failed": "Det gick inte att ladda ner diagrammet. Försök igen."
 }

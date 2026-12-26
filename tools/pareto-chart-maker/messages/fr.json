@@ -18,5 +18,5 @@
   "invalid": "Vérifiez la ligne {line}. Indiquez un nom et une valeur positive ou nulle avec au plus 12 chiffres avant la virgule et 4 après, sans séparateur de milliers.",
   "limit": "Maximum de 12 lignes, 30 caractères par catégorie, 45 pour le titre et 5 000 pour les données.",
   "zero": "Saisissez au moins une valeur strictement positive.",
-  "failed": "Impossible de créer le PNG. Essayez de télécharger le SVG."
+  "failed": "Impossible de télécharger le diagramme. Réessayez."
 }

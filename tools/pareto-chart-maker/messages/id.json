@@ -18,5 +18,5 @@
   "invalid": "Periksa baris {line}. Masukkan nama dan nilai nonnegatif dengan maksimal 12 digit sebelum koma dan 4 sesudahnya, tanpa pemisah ribuan.",
   "limit": "Maksimal 12 baris, 30 karakter per kategori, 45 untuk judul, dan 5.000 untuk data.",
   "zero": "Masukkan setidaknya satu nilai yang lebih besar dari nol.",
-  "failed": "Gagal membuat PNG. Coba unduh SVG."
+  "failed": "Diagram gagal diunduh. Coba lagi."
 }

@@ -18,5 +18,5 @@
   "invalid": "Sjekk linje {line}. Oppgi et navn og en verdi på null eller mer med opptil 12 sifre før komma og 4 etter. Utelat tusenskilletegn.",
   "limit": "Maksimalt 12 rader, 30 tegn per kategori, 45 for tittelen og 5 000 for dataene.",
   "zero": "Oppgi minst én verdi som er større enn null.",
-  "failed": "Kunne ikke opprette PNG-filen. Prøv å laste ned SVG-filen."
+  "failed": "Kunne ikke laste ned diagrammet. Prøv igjen."
 }

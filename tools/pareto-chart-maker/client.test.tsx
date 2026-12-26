@@ -67,10 +67,14 @@ test("renders a cumulative series, escapes XML and recovers after an export fail
   expect(screen.getByText(m.empty)).toBeTruthy()
   click(m.example)
   change(m.data, "Category:1\nZ:1\nB:2\nA:1\nE:1\nD:0")
+  expect(screen.getByRole("img").getAttribute("aria-label")).toBe(m.chart)
   expect(screen.getAllByRole("row")).toHaveLength(7)
   expect(screen.getByRole("img").getAttribute("width")).toBe("748")
   change(m.title, "X".repeat(46))
   expect(screen.getByRole("alert").textContent).toBe(m.limit)
+  expect(screen.getByLabelText(m.title).getAttribute("aria-describedby")).toBe(
+    screen.getByRole("alert").id
+  )
   change(m.title, "")
   change(m.data, "A:wrong")
   expect(screen.getByRole("alert").textContent).toBe(

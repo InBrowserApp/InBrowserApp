@@ -21,13 +21,16 @@ export default function ParetoChartMaker({
   const id = useId()
   const [ready, setReady] = useState(false)
   const [text, setText] = useState(m.sample)
-  const [title, setTitle] = useState(m.sampleTitle)
+  const [customTitle, setTitle] = useState<string>()
+  const title = customTitle ?? (text === m.sample ? m.sampleTitle : "")
   const [status, setStatus] = useState<"saving" | "failed" | null>(null)
   const area = useRef<HTMLTextAreaElement>(null)
   const svg = useRef<SVGSVGElement>(null)
   const chart = analyze(text, title, lang)
   const empty = !text.trim()
   const titleError = chart.kind === "limit" && chart.field === "title"
+  const dataError =
+    !titleError && chart.kind !== "empty" && chart.kind !== "valid"
   const busy = status === "saving"
   useEffect(() => setReady(true), [])
   async function save(png: boolean) {
@@ -53,6 +56,7 @@ export default function ParetoChartMaker({
           id={id}
           value={title}
           aria-invalid={titleError}
+          aria-describedby={titleError ? id + "error" : undefined}
           dir="auto"
           className="h-11"
           onChange={(e) => setTitle(e.currentTarget.value)}
@@ -64,7 +68,7 @@ export default function ParetoChartMaker({
             size="sm"
             onClick={() => {
               setText(empty ? m.sample : "")
-              setTitle(empty ? m.sampleTitle : "")
+              setTitle(undefined)
               setStatus(null)
               area.current!.focus()
             }}
@@ -81,10 +85,8 @@ export default function ParetoChartMaker({
           placeholder={m.sample}
           className="max-h-80 min-h-36 leading-relaxed md:text-base"
           spellCheck={false}
-          aria-describedby={id + "hint"}
-          aria-invalid={
-            !titleError && chart.kind !== "empty" && chart.kind !== "valid"
-          }
+          aria-describedby={dataError ? id + "error" : id + "hint"}
+          aria-invalid={dataError}
           onChange={(e) => setText(e.currentTarget.value)}
         />
         <p id={id + "hint"} className="text-sm text-muted-foreground">
@@ -100,7 +102,11 @@ export default function ParetoChartMaker({
             {m.empty}
           </p>
         ) : (
-          <p role="alert" className="text-sm text-destructive">
+          <p
+            id={id + "error"}
+            role="alert"
+            className="text-sm text-destructive"
+          >
             {chart.kind === "invalid"
               ? m.invalid.replace("{line}", chart.line.toLocaleString(lang))
               : m[chart.kind]}
@@ -119,7 +125,7 @@ export default function ParetoChartMaker({
             />
           </div>
           <p
-            className="flex flex-wrap justify-between gap-2 text-sm font-medium"
+            className="grid grid-cols-[1fr_auto] items-center gap-2 text-sm font-medium"
             aria-live="polite"
           >
             {m.threshold}
@@ -146,15 +152,15 @@ export default function ParetoChartMaker({
           )}
           <div className="overflow-x-auto">
             <table className="w-full text-sm tabular-nums [&_td]:ps-2 [&_td]:whitespace-nowrap">
-              <thead>
+              <thead className="[overflow-wrap:normal]">
                 <tr className="border-b text-muted-foreground">
                   <th scope="col" className="w-2/5 min-w-24 py-2 text-start">
                     {m.category}
                   </th>
-                  <th scope="col" className="py-2 text-end">
+                  <th scope="col" className="py-2 ps-2 text-end">
                     {m.value}
                   </th>
-                  <th scope="col" className="py-2 text-end">
+                  <th scope="col" className="py-2 ps-2 text-end">
                     {m.cumulative}
                   </th>
                 </tr>

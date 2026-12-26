@@ -18,5 +18,5 @@
   "invalid": "Check line {line}. Use a name and a nonnegative value with up to 12 integer digits and 4 decimal places. Omit thousands separators.",
   "limit": "Use up to 12 rows, 30 characters per category, 45 for the title and 5,000 for the data.",
   "zero": "Enter at least one value greater than zero.",
-  "failed": "Could not create the PNG. Try downloading the SVG."
+  "failed": "Could not download the chart. Try again."
 }

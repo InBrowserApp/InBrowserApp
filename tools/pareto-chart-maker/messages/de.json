@@ -18,5 +18,5 @@
   "invalid": "Prüfe Zeile {line}. Gib einen Namen und einen nicht negativen Wert mit bis zu 12 Vor- und 4 Nachkommastellen ohne Tausendertrennzeichen ein.",
   "limit": "Maximal 12 Zeilen, 30 Zeichen pro Kategorie, 45 für den Titel und 5.000 für die Daten.",
   "zero": "Mindestens ein Wert muss größer als null sein.",
-  "failed": "PNG konnte nicht erstellt werden. Versuche, die SVG-Datei herunterzuladen."
+  "failed": "Das Diagramm konnte nicht heruntergeladen werden. Versuche es erneut."
 }

@@ -18,5 +18,5 @@
   "invalid": "Confira a linha {line}. Informe um nome e um valor não negativo com até 12 dígitos antes da vírgula e 4 depois, sem separadores de milhar.",
   "limit": "Máximo de 12 linhas, 30 caracteres por categoria, 45 para o título e 5.000 para os dados.",
   "zero": "Insira pelo menos um valor maior que zero.",
-  "failed": "Não foi possível gerar o PNG. Tente baixar o SVG."
+  "failed": "Não foi possível baixar o gráfico. Tente novamente."
 }

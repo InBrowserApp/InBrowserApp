@@ -44,20 +44,22 @@ export function analyze(text: string, title: string, lang: string) {
   let cumulative = new Decimal(0)
   const rows = data.map(({ label, value }) => {
     cumulative = cumulative.plus(value)
-    const ratio = cumulative.div(total)
+    const ratio = cumulative.div(total).toNumber()
+    const reached = cumulative.gte(target)
+    const labelPercent = percent.format(ratio)
     const share =
-      cumulative.lt(target) && ratio.gt("0.799")
-        ? "<" + percent.format(0.8)
-        : ratio.lt(1) && ratio.gt("0.999")
+      !reached && labelPercent === percent.format(0.8)
+        ? "<" + labelPercent
+        : cumulative.lt(total) && labelPercent === percent.format(1)
           ? ">" + percent.format(0.999)
-          : percent.format(ratio.toNumber())
+          : labelPercent
     return {
       label,
       amount: number(value),
       height: value.div(max).toNumber(),
-      cumulative: ratio.toNumber(),
+      cumulative: ratio,
       share,
-      reached: cumulative.gte(target),
+      reached,
     }
   })
   return {

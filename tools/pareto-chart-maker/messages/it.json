@@ -18,5 +18,5 @@
   "invalid": "Controlla la riga {line}. Inserisci un nome e un valore non negativo con al massimo 12 cifre intere e 4 decimali, senza separatori delle migliaia.",
   "limit": "Massimo 12 righe, 30 caratteri per categoria, 45 per il titolo e 5.000 per i dati.",
   "zero": "Inserisci almeno un valore maggiore di zero.",
-  "failed": "Impossibile creare il PNG. Prova a scaricare l’SVG."
+  "failed": "Impossibile scaricare il diagramma. Riprova."
 }

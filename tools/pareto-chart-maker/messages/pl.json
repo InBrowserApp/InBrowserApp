@@ -18,5 +18,5 @@
   "invalid": "Sprawdź wiersz {line}. Podaj nazwę i nieujemną wartość z maksymalnie 12 cyframi przed przecinkiem i 4 po nim, bez separatorów tysięcy.",
   "limit": "Maksymalnie 12 wierszy, 30 znaków na kategorię, 45 na tytuł i 5000 na dane.",
   "zero": "Podaj co najmniej jedną wartość większą od zera.",
-  "failed": "Nie udało się utworzyć pliku PNG. Spróbuj pobrać plik SVG."
+  "failed": "Nie udało się pobrać wykresu. Spróbuj ponownie."
 }

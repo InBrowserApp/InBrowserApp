@@ -18,5 +18,5 @@
   "invalid": "Semak baris {line}. Masukkan nama dan nilai bukan negatif dengan maksimum 12 digit sebelum titik perpuluhan dan 4 digit selepasnya, tanpa pemisah ribu.",
   "limit": "Maksimum 12 baris, 30 aksara bagi setiap kategori, 45 untuk tajuk dan 5,000 untuk data.",
   "zero": "Masukkan sekurang-kurangnya satu nilai yang melebihi sifar.",
-  "failed": "Fail PNG tidak dapat dihasilkan. Cuba muat turun SVG."
+  "failed": "Carta tidak dapat dimuat turun. Cuba lagi."
 }

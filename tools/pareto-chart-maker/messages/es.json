@@ -18,5 +18,5 @@
   "invalid": "Revisa la línea {line}. Indica un nombre y un valor no negativo con hasta 12 cifras enteras y 4 decimales, sin separadores de miles.",
   "limit": "Máximo de 12 filas, 30 caracteres por categoría, 45 para el título y 5000 para los datos.",
   "zero": "Introduce al menos un valor mayor que cero.",
-  "failed": "No se pudo generar el PNG. Prueba a descargar el SVG."
+  "failed": "No se pudo descargar el diagrama. Vuelve a intentarlo."
 }

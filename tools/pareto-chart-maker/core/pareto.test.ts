@@ -27,6 +27,9 @@ test("checks the threshold before rounding and preserves tiny positive remainder
     "100%",
   ])
   expect(chart.rows[3]!.height).toBe(0)
+  const near = analyze("A:7991\nB:2000\nC:9", "", "en")
+  if (near.kind !== "valid") throw Error(near.kind)
+  expect(near.rows.map((r) => r.share)).toEqual(["79.9%", "99.9%", "100%"])
 })
 
 test("accepts decimal commas in spreadsheet columns", () => {
