@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del filamento residuo",
+  "description": "Pesa la bobina per stimare quanti grammi e metri di filamento restano per la stampa 3D. Confronta il risultato con la stima dello slicer per sapere quanto avanza o manca."
+}

@@ -4793,6 +4793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "3d-cad",
+    name: "Remaining Filament Calculator",
+    slug: "remaining-filament-calculator",
+  },
+  {
     category: "text",
     name: "Remove Line Breaks",
     slug: "remove-line-breaks",

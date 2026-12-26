@@ -965,6 +965,7 @@
     "@tool/refinance-calculator": "workspace:*",
     "@tool/refresh-rate-test": "workspace:*",
     "@tool/regex-tester-replacer": "workspace:*",
+    "@tool/remaining-filament-calculator": "workspace:*",
     "@tool/remove-line-breaks": "workspace:*",
     "@tool/remove-pdf-annotations": "workspace:*",
     "@tool/remove-pdf-owner-password": "workspace:*",

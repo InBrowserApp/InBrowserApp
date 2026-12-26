@@ -1,0 +1,4 @@
+{
+  "name": "Restfilament berechnen",
+  "description": "Wiege deine 3D-Druck-Spule und berechne, wie viel Filament in Gramm und Metern übrig ist. Vergleiche den Vorrat mit dem Bedarf laut Slicer."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Remaining Filament Calculator",
+  "description": "Weigh a partial 3D printer spool to estimate remaining filament in grams and meters. Compare it with your slicer’s estimate to see how much is left or missing."
+}

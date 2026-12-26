@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna återstående filament",
+  "description": "Väg spolen till din 3D-skrivare och uppskatta hur många gram och meter filament som finns kvar. Jämför med slicerns beräkning för att se hur mycket som blir över eller saknas."
+}

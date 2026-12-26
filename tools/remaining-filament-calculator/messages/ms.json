@@ -1,0 +1,22 @@
+{
+  "gross": "Gelendong dengan filamen",
+  "tare": "Gelendong kosong",
+  "job": "Filamen yang diperlukan untuk cetakan ini (pilihan)",
+  "unit": "Unit keperluan filamen",
+  "material": "Bahan",
+  "custom": "Tersuai",
+  "density": "Ketumpatan",
+  "diameter": "Diameter filamen",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "remaining": "Baki filamen",
+  "length": "Anggaran panjang",
+  "extra": "Baki selepas cetakan",
+  "short": "Kekurangan",
+  "exact": "Cukup tepat tanpa lebihan",
+  "hint": "Ambil kira filamen untuk penyokong dan pembersihan muncung. Sediakan sedikit lebihan untuk menampung ralat pengukuran.",
+  "empty": "Masukkan kedua-dua berat untuk mengira baki filamen pada gelendong.",
+  "invalid": "Masukkan sifar atau nombor positif.",
+  "positive": "Masukkan nombor yang melebihi sifar.",
+  "lighter": "Gelendong kosong tidak boleh lebih berat daripada gelendong berisi filamen."
+}

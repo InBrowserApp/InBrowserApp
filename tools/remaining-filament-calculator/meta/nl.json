@@ -1,0 +1,4 @@
+{
+  "name": "Resterend filament berekenen",
+  "description": "Weeg de spoel van je 3D-printer en bereken hoeveel gram en meter filament je nog hebt. Vergelijk dit met de schatting van je slicer om te zien wat je overhoudt of tekortkomt."
+}

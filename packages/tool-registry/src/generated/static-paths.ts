@@ -88138,6 +88138,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "remaining-filament-calculator",
+    language: "ar",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "de",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "en",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "es",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "fr",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "he",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "hi",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "id",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "it",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "ja",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "ko",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "ms",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "nl",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "no",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "pl",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "pt",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "ru",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "sv",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "th",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "tr",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "vi",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "remaining-filament-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "remove-line-breaks",
     language: "ar",
   },

@@ -4793,6 +4793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "3d-cad",
+    name: "Công cụ tính lượng sợi in 3D còn lại",
+    slug: "remaining-filament-calculator",
+  },
+  {
     category: "text",
     name: "Xóa dấu ngắt dòng",
     slug: "remove-line-breaks",

@@ -1,0 +1,22 @@
+{
+  "gross": "Carretel com filamento",
+  "tare": "Carretel vazio",
+  "job": "Filamento necessário para a impressão (opcional)",
+  "unit": "Unidade do consumo previsto",
+  "material": "Material",
+  "custom": "Personalizado",
+  "density": "Densidade",
+  "diameter": "Diâmetro do filamento",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "remaining": "Filamento restante",
+  "length": "Comprimento estimado",
+  "extra": "Sobra após a impressão",
+  "short": "Quantidade que falta",
+  "exact": "Quantidade exata, sem margem",
+  "hint": "Inclua os suportes e a purga na estimativa. Deixe uma margem para erros de medição.",
+  "empty": "Informe os dois pesos para calcular quanto filamento resta no carretel.",
+  "invalid": "Digite zero ou um número positivo.",
+  "positive": "Digite um número maior que zero.",
+  "lighter": "O carretel vazio não pode pesar mais que o carretel com filamento."
+}

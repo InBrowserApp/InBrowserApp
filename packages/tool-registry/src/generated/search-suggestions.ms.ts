@@ -4793,6 +4793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "3d-cad",
+    name: "Kalkulator Baki Filamen",
+    slug: "remaining-filament-calculator",
+  },
+  {
     category: "text",
     name: "Buang Pemisah Baris",
     slug: "remove-line-breaks",

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator pozostałego filamentu",
+  "description": "Zważ szpulę do druku 3D i oszacuj, ile gramów i metrów filamentu zostało. Porównaj wynik z szacunkiem slicera, aby sprawdzić, ile zostanie lub zabraknie."
+}
