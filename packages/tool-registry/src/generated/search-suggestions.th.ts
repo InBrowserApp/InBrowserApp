@@ -5883,6 +5883,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "telling-time-worksheet-generator",
   },
   {
+    category: "games",
+    name: "กระดานคะแนนเทนนิส",
+    slug: "tennis-scoreboard",
+  },
+  {
     category: "random",
     name: "ตัวสร้างที่อยู่อีเมลทดสอบ",
     slug: "test-email-address-generator",

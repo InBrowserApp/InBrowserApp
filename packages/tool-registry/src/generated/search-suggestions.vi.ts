@@ -5883,6 +5883,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "telling-time-worksheet-generator",
   },
   {
+    category: "games",
+    name: "Bảng điểm quần vợt",
+    slug: "tennis-scoreboard",
+  },
+  {
     category: "random",
     name: "Trình tạo địa chỉ email kiểm thử",
     slug: "test-email-address-generator",

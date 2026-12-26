@@ -264,3 +264,4 @@ export {
 } from "lucide-react"
 
 export { GitHub } from "./github"
+export { TennisBall } from "./tennis-ball"

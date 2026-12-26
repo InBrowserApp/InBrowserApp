@@ -108194,6 +108194,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "tennis-scoreboard",
+    language: "ar",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "de",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "en",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "es",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "fr",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "he",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "hi",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "id",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "it",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "ja",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "ko",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "ms",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "nl",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "no",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "pl",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "pt",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "ru",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "sv",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "th",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "tr",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "vi",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "zh-CN",
+  },
+  {
+    slug: "tennis-scoreboard",
+    language: "zh-TW",
+  },
+  {
     slug: "test-email-address-generator",
     language: "ar",
   },
