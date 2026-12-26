@@ -1,7 +1,7 @@
 import { strToU8, zipSync } from "fflate"
 import { expect, it } from "vitest"
 import { compareFiles } from "./compare"
-import { readDocx } from "./read-docx"
+import { readDocx } from "@workspace/document-reader/docx-text"
 
 const wordNamespace =
   "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
@@ -37,7 +37,7 @@ it("uses body paragraphs and table cells in document order", async () => {
     </w:p>
     <w:tbl><w:tr><w:tc>${paragraph("First cell")}</w:tc><w:tc>${paragraph("Second cell")}</w:tc></w:tr></w:tbl>
   `)
-  await expect(readDocx(file)).resolves.toBe(
+  await expect(readDocx(file, "compare")).resolves.toBe(
     "Before\t& after\nNext\n‑inserted here chosen\nFirst cell\nSecond cell"
   )
 })
@@ -109,7 +109,7 @@ it("follows the document relationship to a renamed internal part", async () => {
     ),
   })
   await expect(
-    readDocx(new File([bytes.slice().buffer], "renamed.docx"))
+    readDocx(new File([bytes.slice().buffer], "renamed.docx"), "compare")
   ).resolves.toBe("Main text")
 })
 
@@ -140,4 +140,12 @@ it("distinguishes matching text, unreadable files, and documents without text", 
     kind: "invalid",
     name: "legacy.doc",
   })
+})
+
+it("does not apply text export limits to comparison", async () => {
+  const file = docx(paragraph("Large media"))
+  Object.defineProperty(file, "size", { value: 65 * 1024 * 1024 })
+  await expect(
+    compareFiles(file, docx(paragraph("Large media")))
+  ).resolves.toEqual({ kind: "same" })
 })

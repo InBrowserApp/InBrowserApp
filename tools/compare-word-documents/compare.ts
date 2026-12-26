@@ -1,5 +1,5 @@
 import { diffArrays, diffLines, diffWordsWithSpace, type Change } from "diff"
-import { readDocx } from "./read-docx"
+import { readDocx } from "@workspace/document-reader/docx-text"
 
 type ReadResult =
   | { kind: "text"; text: string }
@@ -12,7 +12,8 @@ export type Result =
 
 async function read(file: File): Promise<ReadResult> {
   try {
-    const text = await readDocx(file)
+    if (!/\.docx$/i.test(file.name)) return { kind: "invalid", name: file.name }
+    const text = await readDocx(file, "compare")
     return text.trim()
       ? { kind: "text", text }
       : { kind: "noText", name: file.name }

@@ -1,0 +1,4 @@
+{
+  "name": "Convertir DOCX a TXT",
+  "description": "Extrae texto sin formato de documentos Word en el navegador. Previsualiza párrafos y tablas, copia o descarga un TXT UTF-8 sin subir el documento."
+}

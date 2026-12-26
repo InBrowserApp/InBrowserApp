@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "docx-to-markdown-converter",
   },
   {
+    category: "document",
+    name: "ממיר DOCX ל־TXT",
+    slug: "docx-to-txt-converter",
+  },
+  {
     category: "network",
     name: "מחשבון זמן הורדת קבצים",
     slug: "download-time-calculator",

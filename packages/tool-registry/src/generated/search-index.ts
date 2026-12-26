@@ -43017,6 +43017,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "docx-to-txt-converter",
+    category: "document",
+    icon: "file-text",
+    tags: [
+      "DOCX to TXT",
+      "Word to text",
+      "plain text",
+      "Word text extractor",
+      "UTF-8",
+      "DOCM",
+      "DOTX",
+      "DOTM",
+    ],
+    locales: {
+      ar: {
+        name: "محول DOCX إلى TXT",
+        description:
+          "استخرج نصًا عاديًا من مستند Word في المتصفح، وعاين الفقرات ونص الجداول وانسخه أو نزّل TXT بترميز UTF-8.",
+      },
+      de: {
+        name: "DOCX in TXT umwandeln",
+        description:
+          "Extrahiere Klartext aus Word-Dokumenten im Browser. Prüfe Absätze und Tabellentext, kopiere das Ergebnis oder lade eine UTF-8-TXT-Datei herunter, ohne das Dokument hochzuladen.",
+      },
+      en: {
+        name: "DOCX to TXT Converter",
+        description:
+          "Extract plain text from Word documents in your browser. Preview paragraphs and table text, copy the result or download a UTF-8 TXT file without uploading your document.",
+      },
+      es: {
+        name: "Convertir DOCX a TXT",
+        description:
+          "Extrae texto sin formato de documentos Word en el navegador. Previsualiza párrafos y tablas, copia o descarga un TXT UTF-8 sin subir el documento.",
+      },
+      fr: {
+        name: "Convertir DOCX en TXT",
+        description:
+          "Extrayez le texte brut de documents Word dans votre navigateur. Prévisualisez paragraphes et tableaux, copiez ou téléchargez un TXT UTF-8 sans envoyer le document.",
+      },
+      he: {
+        name: "ממיר DOCX ל־TXT",
+        description:
+          "חלצו טקסט פשוט ממסמכי Word בדפדפן. צפו בפסקאות ובטקסט טבלאות, העתיקו או הורידו TXT בקידוד UTF-8.",
+      },
+      hi: {
+        name: "DOCX से TXT कन्वर्टर",
+        description:
+          "ब्राउज़र में Word दस्तावेज़ से सादा पाठ निकालें। पैराग्राफ और तालिका पाठ देखें, कॉपी करें या UTF-8 TXT डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter DOCX ke TXT",
+        description:
+          "Ekstrak teks biasa dari dokumen Word di browser. Pratinjau paragraf dan teks tabel, salin hasil atau unduh TXT UTF-8.",
+      },
+      it: {
+        name: "Convertire DOCX in TXT",
+        description:
+          "Estrai testo semplice da documenti Word nel browser. Visualizza paragrafi e testo delle tabelle, copia o scarica un TXT UTF-8 senza caricare il documento.",
+      },
+      ja: {
+        name: "DOCXからTXTへの変換",
+        description:
+          "Word文書からブラウザー内でプレーンテキストを抽出。段落や表の文字を確認し、コピーまたはUTF-8 TXTとして保存できます。",
+      },
+      ko: {
+        name: "DOCX를 TXT로 변환",
+        description:
+          "브라우저에서 Word 문서의 일반 텍스트를 추출합니다. 문단과 표 텍스트를 미리 보고 복사하거나 UTF-8 TXT를 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar DOCX kepada TXT",
+        description:
+          "Ekstrak teks biasa daripada dokumen Word dalam pelayar. Pratonton perenggan dan teks jadual, salin hasil atau muat turun TXT UTF-8.",
+      },
+      nl: {
+        name: "DOCX naar TXT converter",
+        description:
+          "Haal platte tekst uit Word-documenten in je browser. Bekijk alinea’s en tabeltekst, kopieer het resultaat of download een UTF-8 TXT-bestand zonder je document te uploaden.",
+      },
+      no: {
+        name: "DOCX til TXT",
+        description:
+          "Hent ut ren tekst fra Word-dokumenter i nettleseren. Forhåndsvis avsnitt og tabelltekst, kopier resultatet eller last ned en UTF-8 TXT-fil uten å laste opp dokumentet.",
+      },
+      pl: {
+        name: "Konwerter DOCX na TXT",
+        description:
+          "Wyodrębnij zwykły tekst z dokumentów Word w przeglądarce. Sprawdź akapity i tekst tabel, skopiuj wynik lub pobierz plik TXT w UTF-8 bez przesyłania dokumentu.",
+      },
+      pt: {
+        name: "Converter DOCX para TXT",
+        description:
+          "Extraia texto simples de documentos Word no navegador. Veja parágrafos e texto de tabelas, copie ou baixe TXT UTF-8 sem enviar o documento.",
+      },
+      ru: {
+        name: "Конвертер DOCX в TXT",
+        description:
+          "Извлекайте обычный текст из документов Word в браузере. Просмотрите абзацы и текст таблиц, скопируйте результат или скачайте TXT в UTF-8 без загрузки документа.",
+      },
+      sv: {
+        name: "DOCX till TXT",
+        description:
+          "Extrahera ren text från Word-dokument i webbläsaren. Förhandsgranska stycken och tabelltext, kopiera resultatet eller ladda ner en UTF-8 TXT-fil utan att ladda upp dokumentet.",
+      },
+      th: {
+        name: "แปลง DOCX เป็น TXT",
+        description:
+          "ดึงข้อความธรรมดาจากเอกสาร Word ในเบราว์เซอร์ ดูตัวอย่างย่อหน้าและข้อความตาราง คัดลอกผลหรือดาวน์โหลด TXT แบบ UTF-8 โดยไม่อัปโหลดเอกสาร",
+      },
+      tr: {
+        name: "DOCX’ten TXT’ye Dönüştürücü",
+        description:
+          "Word belgelerinden tarayıcıda düz metin çıkarın. Paragrafları ve tablo metnini önizleyin, belgeyi yüklemeden kopyalayın veya UTF-8 TXT indirin.",
+      },
+      vi: {
+        name: "Chuyển DOCX sang TXT",
+        description:
+          "Trích xuất văn bản thuần từ tài liệu Word trong trình duyệt. Xem trước đoạn văn và văn bản bảng, sao chép hoặc tải TXT UTF-8 mà không tải tài liệu lên.",
+      },
+      "zh-CN": {
+        name: "DOCX 转 TXT 转换器",
+        description:
+          "在浏览器中从 Word 文档提取纯文本。预览段落和表格文本，复制结果或下载 UTF-8 TXT，无需上传文档。",
+      },
+      "zh-TW": {
+        name: "DOCX 轉 TXT 轉換器",
+        description:
+          "在瀏覽器中從 Word 文件擷取純文字。預覽段落和表格文字，複製結果或下載 UTF-8 TXT，無須上傳文件。",
+      },
+    },
+  },
+  {
     slug: "download-time-calculator",
     category: "network",
     secondaryCategories: ["time"],

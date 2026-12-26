@@ -10,9 +10,8 @@
   "dependencies": {
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
-    "@xmldom/xmldom": "catalog:",
     "diff": "catalog:",
-    "fflate": "catalog:"
+    "@workspace/document-reader": "workspace:*"
   },
   "peerDependencies": {
     "astro": "catalog:",
@@ -21,6 +20,7 @@
   },
   "devDependencies": {
     "@testing-library/react": "catalog:",
-    "vitest": "catalog:"
+    "vitest": "catalog:",
+    "fflate": "catalog:"
   }
 }

@@ -1653,6 +1653,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "docx-to-markdown-converter",
   },
   {
+    category: "document",
+    name: "DOCX를 TXT로 변환",
+    slug: "docx-to-txt-converter",
+  },
+  {
     category: "network",
     name: "다운로드 시간 계산기",
     slug: "download-time-calculator",

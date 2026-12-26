@@ -1,0 +1,4 @@
+{
+  "name": "DOCX til TXT",
+  "description": "Hent ut ren tekst fra Word-dokumenter i nettleseren. Forhåndsvis avsnitt og tabelltekst, kopier resultatet eller last ned en UTF-8 TXT-fil uten å laste opp dokumentet."
+}

@@ -1,5 +1,10 @@
 import { DOMParser } from "@xmldom/xmldom"
-import { unzipSync } from "fflate"
+import {
+  Uint8ArrayReader,
+  ZipReader,
+  Uint8ArrayWriter,
+  type FileEntry,
+} from "@zip.js/zip.js"
 
 type XmlElement = NonNullable<
   ReturnType<DOMParser["parseFromString"]>["documentElement"]
@@ -18,6 +23,8 @@ const ignore = new Set([
   "pict",
   "object",
   "txbxContent",
+  "pPr",
+  "rPr",
 ])
 const documentPart = "word/document.xml"
 const relationshipsPart = "_rels/.rels"
@@ -76,19 +83,24 @@ function* walk(root: XmlElement, stopAt?: string) {
   }
 }
 
-function paragraphText(paragraph: XmlElement) {
+type Mode = "compare" | "text"
+
+function paragraphText(paragraph: XmlElement, mode: Mode) {
   const parts: string[] = []
-  for (const node of walk(paragraph)) {
+  // Plain text needs the ruby base without a second, phonetic reading.
+  for (const node of walk(paragraph, mode === "text" ? "rt" : undefined)) {
     switch (node.localName) {
       case "t":
         parts.push(node.textContent ?? "")
         break
+      case "ptab":
       case "tab":
         parts.push("\t")
         break
       case "br": {
         const kind = node.getAttributeNS(node.namespaceURI!, "type")
-        if (kind === "page" || kind === "column") break
+        // Ignore layout changes for comparisons, but keep words separated in TXT.
+        if (mode === "compare" && (kind === "page" || kind === "column")) break
         parts.push("\n")
         break
       }
@@ -112,11 +124,13 @@ function decode(bytes: Uint8Array) {
 }
 
 function parseXml(bytes: Uint8Array) {
+  const source = decode(bytes)
+  if (source.includes("<!DOCTYPE")) throw new Error("Invalid document type")
   return new DOMParser({
     onError: (_level, message) => {
       throw new Error(message)
     },
-  }).parseFromString(decode(bytes), "application/xml")
+  }).parseFromString(source, "application/xml")
 }
 
 function mainPart(relationships: Uint8Array) {
@@ -137,20 +151,48 @@ function mainPart(relationships: Uint8Array) {
   return part.pathname.slice(1)
 }
 
-export async function readDocx(file: File) {
-  if (!/\.docx$/i.test(file.name)) throw new Error("Expected DOCX")
-  const bytes = new Uint8Array(await file.arrayBuffer())
-  const parts = unzipSync(bytes, {
-    filter: ({ name }) => name === documentPart || name === relationshipsPart,
+const mib = 1024 * 1024
+
+// Read only the relationships and the document body, checking both ZIP checksums.
+async function readDocument(bytes: Uint8Array, mode: Mode) {
+  const zip = new ZipReader(new Uint8ArrayReader(bytes), {
+    useWebWorkers: false,
   })
-  const relationships = parts[relationshipsPart]
-  const path = relationships ? mainPart(relationships) : documentPart
-  const xml =
-    path === documentPart
-      ? parts[documentPart]
-      : unzipSync(bytes, {
-          filter: ({ name }) => name === path,
-        })[path]
+  const entries = new Map<string, FileEntry>()
+  async function readPart(path: string) {
+    const entry = entries.get(path)
+    if (!entry) return
+    if (mode === "text" && entry.uncompressedSize > 16 * mib)
+      throw new Error("resource")
+    return entry.getData(new Uint8ArrayWriter(), { checkSignature: true })
+  }
+  try {
+    let count = 0
+    for await (const entry of zip.getEntriesGenerator()) {
+      if (mode === "text" && ++count > 10000) throw new Error("resource")
+      if (entry.directory) continue
+      if (entries.has(entry.filename)) throw new Error("invalid")
+      entries.set(entry.filename, entry)
+    }
+    const relationships = await readPart(relationshipsPart)
+    return await readPart(
+      relationships ? mainPart(relationships) : documentPart
+    )
+  } finally {
+    await zip.close()
+  }
+}
+
+export async function readDocx(file: File, mode: Mode) {
+  if (mode === "text" && file.size > 64 * mib) throw new Error("resource")
+  const bytes = new Uint8Array(await file.arrayBuffer())
+  if (
+    [0xd0, 0xcf, 0x11, 0xe0, 0xa1, 0xb1, 0x1a, 0xe1].every(
+      (b, i) => bytes[i] === b
+    )
+  )
+    throw new Error("protected")
+  const xml = await readDocument(bytes, mode)
   if (!xml) throw new Error("Missing DOCX document part")
 
   const document = parseXml(xml)
@@ -164,9 +206,12 @@ export async function readDocx(file: File) {
   let separator = ""
   for (const element of walk(body, "p")) {
     if (element.localName !== "p") continue
-    text.push(separator, paragraphText(element))
+    text.push(separator, paragraphText(element, mode))
     const markProperties = wordChild(wordChild(element, "pPr"), "rPr")
-    separator = wordChild(markProperties, "del") ? "" : "\n"
+    separator =
+      wordChild(markProperties, "del") || wordChild(markProperties, "moveFrom")
+        ? ""
+        : "\n"
   }
   return text.join("")
 }

@@ -1,0 +1,4 @@
+{
+  "name": "DOCX till TXT",
+  "description": "Extrahera ren text från Word-dokument i webbläsaren. Förhandsgranska stycken och tabelltext, kopiera resultatet eller ladda ner en UTF-8 TXT-fil utan att ladda upp dokumentet."
+}

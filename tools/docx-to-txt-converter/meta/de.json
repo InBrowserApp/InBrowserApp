@@ -1,0 +1,4 @@
+{
+  "name": "DOCX in TXT umwandeln",
+  "description": "Extrahiere Klartext aus Word-Dokumenten im Browser. Prüfe Absätze und Tabellentext, kopiere das Ergebnis oder lade eine UTF-8-TXT-Datei herunter, ohne das Dokument hochzuladen."
+}

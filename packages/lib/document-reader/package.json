@@ -4,12 +4,15 @@
   "private": true,
   "type": "module",
   "exports": {
-    ".": "./src/index.ts"
+    ".": "./src/index.ts",
+    "./docx-text": "./src/docx-text.ts"
   },
   "devDependencies": {
     "vitest": "catalog:"
   },
   "dependencies": {
-    "fflate": "catalog:"
+    "fflate": "catalog:",
+    "@zip.js/zip.js": "catalog:",
+    "@xmldom/xmldom": "catalog:"
   }
 }
