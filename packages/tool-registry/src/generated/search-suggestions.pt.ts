@@ -818,6 +818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camt-to-csv-converter",
   },
   {
+    category: "math",
+    name: "Calculadora de cera e essência para velas",
+    slug: "candle-wax-calculator",
+  },
+  {
     category: "science",
     name: "Calculadora de código de capacitor",
     slug: "capacitor-code-calculator",

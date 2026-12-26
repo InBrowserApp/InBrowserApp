@@ -818,6 +818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camt-to-csv-converter",
   },
   {
+    category: "math",
+    name: "Kalkulator Lilin: Wax dan Minyak Pewangi",
+    slug: "candle-wax-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator Kod Kapasitor",
     slug: "capacitor-code-calculator",

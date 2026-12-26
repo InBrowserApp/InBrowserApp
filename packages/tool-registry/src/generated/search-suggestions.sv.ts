@@ -818,6 +818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camt-to-csv-converter",
   },
   {
+    category: "math",
+    name: "Kalkylator för ljusvax och doftolja",
+    slug: "candle-wax-calculator",
+  },
+  {
     category: "science",
     name: "Beräkna kondensatorkod",
     slug: "capacitor-code-calculator",

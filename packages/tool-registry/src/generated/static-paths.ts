@@ -14998,6 +14998,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "candle-wax-calculator",
+    language: "ar",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "de",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "en",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "es",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "fr",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "he",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "hi",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "id",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "it",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "ja",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "ko",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "ms",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "nl",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "no",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "pl",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "pt",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "ru",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "sv",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "th",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "tr",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "vi",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "candle-wax-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "capacitor-code-calculator",
     language: "ar",
   },

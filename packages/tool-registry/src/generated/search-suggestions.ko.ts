@@ -818,6 +818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camt-to-csv-converter",
   },
   {
+    category: "math",
+    name: "캔들 왁스·향료 계산기",
+    slug: "candle-wax-calculator",
+  },
+  {
     category: "science",
     name: "커패시터 코드 계산기",
     slug: "capacitor-code-calculator",

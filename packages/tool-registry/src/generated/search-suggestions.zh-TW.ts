@@ -818,6 +818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camt-to-csv-converter",
   },
   {
+    category: "math",
+    name: "蠟燭蠟量與香氛油計算機",
+    slug: "candle-wax-calculator",
+  },
+  {
     category: "science",
     name: "電容代碼計算機",
     slug: "capacitor-code-calculator",
