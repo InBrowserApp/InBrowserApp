@@ -18,12 +18,21 @@ const types = `<Types xmlns="http://schemas.openxmlformats.org/package/2006/cont
 <Override PartName="/${main}" ContentType="application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml"/>
 <Override PartName="/${notes}" ContentType="application/vnd.openxmlformats-officedocument.presentationml.notesSlide+xml"/>
 </Types>`
-async function deck(changes: Record<string, string> = {}) {
+const ns = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+const root = "_rels/.rels"
+const presentationRels = "ppt/_rels/presentation.xml.rels"
+const link = (kind: string, target: string, uri = ns) =>
+  `<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="ref" Type="${uri}/${kind}" Target="${target}"/></Relationships>`
+const presentation = (uri = ns) =>
+  `<p:presentation xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:r="${uri}"><p:sldIdLst><p:sldId id="256" r:id="ref"/></p:sldIdLst></p:presentation>`
+async function deck(changes: Record<string, string | undefined> = {}) {
   const writer = new ZipWriter(new BlobWriter(), { useWebWorkers: false })
   const parts = {
     [manifest]: types,
-    [main]: "<presentation/>",
-    "_rels/.rels": "<Relationships/>",
+    [main]: presentation(),
+    [root]: link("officeDocument", main),
+    [presentationRels]: link("slide", "slides/slide1.xml"),
+    "ppt/notesSlides/shared.png": "shared",
     [app]: "<Properties><Notes>1</Notes><Slides>1</Slides></Properties>",
     [notes]: "<notes>secret</notes>",
     "ppt/notesSlides/_rels/notesSlide1.xml.rels": "<Relationships/>",
@@ -34,7 +43,7 @@ async function deck(changes: Record<string, string> = {}) {
     ...changes,
   }
   for (const [path, data] of Object.entries(parts))
-    await writer.add(path, new TextReader(data))
+    if (data !== undefined) await writer.add(path, new TextReader(data))
   return new File([await writer.close()], "Slides.PPTX")
 }
 test("removes the notes page, its links and declaration but keeps the hidden slide, media and master", async () => {
@@ -52,7 +61,8 @@ test("removes the notes page, its links and declaration but keeps the hidden sli
       })
   }
   await reader.close()
-  expect(JSON.stringify(output)).not.toMatch(/secret|notesSlide/)
+  expect(JSON.stringify(output)).not.toMatch(/secret|notesSlide1|notesSlide\b/)
+  expect(output["ppt/notesSlides/shared.png"]).toBe("shared")
   expect(output[rels]).toContain("../media/image1.png")
   expect(output[app]).toContain("<Notes>0</Notes><Slides>1</Slides>")
   expect(output["ppt/media/image1.png"]).toBe("picture")
@@ -87,4 +97,29 @@ test("fails closed for malformed declarations and XML", async () => {
     expect(await removeNotes(await deck({ [manifest]: content }))).toBe(
       "failed"
     )
+})
+
+test("rejects broken document and slide links before offering a copy", async () => {
+  for (const change of [
+    { [root]: "<Relationships/>" },
+    { [root]: link("officeDocument", "other.xml") },
+    { [presentationRels]: undefined },
+    {
+      [presentationRels]: link("slide", "slides/slide1.xml").replace(
+        'Id="ref"',
+        'Id="other"'
+      ),
+    },
+    { "ppt/slides/slide1.xml": undefined },
+  ])
+    expect(await removeNotes(await deck(change))).toBe("failed")
+})
+test("accepts strict relationship namespaces and absolute targets", async () => {
+  const strict = "http://purl.oclc.org/ooxml/officeDocument/relationships"
+  const file = await deck({
+    [root]: link("officeDocument", "/" + main, strict),
+    [main]: presentation(strict),
+    [presentationRels]: link("slide", "/ppt/slides/slide1.xml", strict),
+  })
+  expect(await removeNotes(file)).toMatchObject({ removed: 1 })
 })

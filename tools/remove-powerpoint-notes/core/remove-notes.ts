@@ -15,7 +15,8 @@ const manifest = "[Content_Types].xml"
 const main = "ppt/presentation.xml"
 const mib = 1024 ** 2
 
-async function parse(entry: FileEntry) {
+async function parse(entry: FileEntry | undefined) {
+  if (!entry) throw new Error("Missing PPTX part")
   const bytes = await entry.getData(new Uint8ArrayWriter(), {
     checkSignature: true,
   })
@@ -28,6 +29,62 @@ async function parse(entry: FileEntry) {
   }).parseFromString(text, "application/xml")
 }
 
+const relationships =
+  "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+const strictRelationships =
+  "http://purl.oclc.org/ooxml/officeDocument/relationships"
+
+async function internalLinks(entry: FileEntry | undefined, kind: string) {
+  const xml = await parse(entry)
+  return Array.from(
+    xml.getElementsByTagNameNS(
+      "http://schemas.openxmlformats.org/package/2006/relationships",
+      "Relationship"
+    )
+  ).filter(
+    (node) =>
+      node.getAttribute("TargetMode") !== "External" &&
+      [relationships, strictRelationships].some(
+        (ns) => node.getAttribute("Type") === ns + "/" + kind
+      )
+  )
+}
+
+// Check the slide list without inflating slide contents or following external links.
+async function validDeck(files: Map<string, FileEntry>) {
+  const root = await internalLinks(files.get("_rels/.rels"), "officeDocument")
+  if (
+    root.length !== 1 ||
+    root[0]?.getAttribute("Target")?.replace(/^\//, "") !== main
+  )
+    return false
+  const deck = (await parse(files.get(main))).documentElement
+  if (deck?.localName !== "presentation") return false
+  const slides = Array.from(
+    deck.getElementsByTagNameNS(deck.namespaceURI, "sldId")
+  ).filter((node) => node.parentNode?.localName === "sldIdLst")
+  if (!slides.length) return true
+  const ids = new Set<string>()
+  for (const link of await internalLinks(
+    files.get("ppt/_rels/presentation.xml.rels"),
+    "slide"
+  )) {
+    const id = link.getAttribute("Id")
+    const target = link.getAttribute("Target")
+    if (!id || !target || ids.has(id)) return false
+    const path = target.startsWith("/") ? target.slice(1) : "ppt/" + target
+    if (!files.has(path)) return false
+    ids.add(id)
+  }
+  return slides.every((node) =>
+    ids.has(
+      node.getAttributeNS(relationships, "id") ??
+        node.getAttributeNS(strictRelationships, "id") ??
+        ""
+    )
+  )
+}
+
 async function cleanManifest(entry: FileEntry, files: Map<string, FileEntry>) {
   const xml = await parse(entry)
   let presentation = false
@@ -36,6 +93,7 @@ async function cleanManifest(entry: FileEntry, files: Map<string, FileEntry>) {
   for (const node of Array.from(xml.getElementsByTagNameNS(ns, "Override"))) {
     const type = node.getAttribute("ContentType") ?? ""
     const path = node.getAttribute("PartName")?.slice(1) ?? ""
+    if (type.includes("digital-signature")) throw new Error("Signed package")
     if (path === main && type === mime + ".main+xml") presentation = true
     if (type.endsWith(".notesSlide+xml")) {
       if (!/^ppt\/notesSlides\/[^/]+\.xml$/.test(path) || !files.has(path))
@@ -49,7 +107,12 @@ async function cleanManifest(entry: FileEntry, files: Map<string, FileEntry>) {
     if (/^ppt\/notesSlides\/[^/]+\.xml$/i.test(path) && !pages.has(path))
       throw new Error("Undeclared notes page")
   }
-  return { xml, removed: pages.size }
+  const omit = new Set(pages)
+  for (const path of pages)
+    omit.add(
+      path.replace("ppt/notesSlides/", "ppt/notesSlides/_rels/") + ".rels"
+    )
+  return { xml, removed: pages.size, omit }
 }
 
 async function cleanReferences(entry: FileEntry) {
@@ -98,20 +161,13 @@ export async function removeNotes(file: File): Promise<Reply> {
       files.set(path, entry)
     }
     const types = files.get(manifest)
-    const deck = files.get(main)
-    if (
-      !types ||
-      !deck ||
-      !files.has("_rels/.rels") ||
-      (await parse(deck)).documentElement?.localName !== "presentation"
-    )
-      return "failed"
-    const { xml, removed } = await cleanManifest(types, files)
+    if (!types || !(await validDeck(files))) return "failed"
+    const { xml, removed, omit } = await cleanManifest(types, files)
     if (!removed) return "empty"
 
     const writer = new ZipWriter(new BlobWriter(mime), { useWebWorkers: false })
     for (const [path, entry] of files) {
-      if (path.startsWith("ppt/notesSlides/")) continue
+      if (omit.has(path)) continue
       const edited =
         path === manifest
           ? xml
