@@ -124,3 +124,38 @@ test("edits a plan, copies assumptions and recovers from invalid input", async (
   expect(document.activeElement).toBe(screen.getByLabelText(m.spending))
   expect(screen.getByText(m.empty)).toBeTruthy()
 })
+
+test("accepts pasted local percentages only for rates", () => {
+  expect(plan({ rate: "5,00 %" }, "de").result?.months).toBe(143)
+  expect(plan({ withdrawal: "٤٪؜" }, "ar").result?.months).toBe(240)
+  expect(plan({ rate: "-%1", withdrawal: "%4,00" }, "tr").result?.months).toBe(
+    284
+  )
+  expect(plan({ rate: "５％", withdrawal: "４％" }, "ja").result?.months).toBe(
+    143
+  )
+  expect(plan({ rate: "5%%", deposit: "15%" }).errors).toEqual({
+    rate: "rateError",
+    deposit: "amountError",
+  })
+})
+
+test.each(["ar", "he"])(
+  "keeps signs with numbers when pasted into %s text",
+  async (lang) => {
+    const writeText = vi.fn().mockResolvedValue(undefined)
+    vi.stubGlobal("navigator", { clipboard: { writeText } })
+    render(<FireCalculator lang={lang} messages={m} />)
+    fireEvent.click(screen.getByRole("button", { name: m.example }))
+    fireEvent.change(screen.getByLabelText(m.rate), { target: { value: "-5" } })
+    fireEvent.change(screen.getByLabelText(m.saved), {
+      target: { value: "0.01" },
+    })
+    fireEvent.click(screen.getByRole("button", { name: m.copy }))
+    await screen.findByText(m.copied)
+    expect(writeText).toHaveBeenCalledWith(
+      expect.stringContaining("\u2066-5\u2069")
+    )
+    expect(writeText).toHaveBeenCalledWith(expect.stringContaining("\u2066<"))
+  }
+)

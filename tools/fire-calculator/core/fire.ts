@@ -60,16 +60,19 @@ export function calculate(input: Inputs, lang: string) {
   const errors: Partial<Record<Field, ErrorKey>> = {}
   const values: Partial<Record<Field, Decimal>> = {}
   for (const key of fields) {
-    const text = input[key].trim()
+    const text = input[key].replace(/\p{Bidi_Control}/gu, "").trim()
     if (!text) continue
+    const raw = text
+      .replace(/[０-９．，％＋－]/g, (c) => c.normalize("NFKC"))
+      .replace("−", "-")
+    const isRate = key === "rate" || key === "withdrawal"
     const parsed =
-      text.length > 32
+      raw.length > 32
         ? null
         : parseDecimalText(
-            text
-              .replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
-              .replaceAll("−", "-"),
-            lang === "th" ? "th-u-nu-thai" : lang
+            isRate ? raw.replace(/^([+-]?)[%٪]\s*|[%٪]$/, "$1") : raw,
+            lang === "th" ? "th-u-nu-thai" : lang,
+            { allowGrouping: !isRate }
           )
     const n =
       parsed?.kind === "valid" && /^[+-]?\d+(?:\.\d{0,2})?$/.test(parsed.value)

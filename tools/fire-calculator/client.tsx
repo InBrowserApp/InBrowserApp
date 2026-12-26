@@ -55,21 +55,26 @@ export default function FireCalculator({
       ? duration(result.months, lang)
       : m[result.months]
     : ""
-  const rows = result
+  const rows: [string, string][] = result
     ? [
         [m.target, result.target],
         [m.progress, result.progress],
         [m.gap, result.gap],
       ]
     : []
+  const isolate = (value: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value
   const copy = result
     ? [
-        [m.time, time],
-        ...rows,
-        ...fields.map((key) => [m[key], input[key].trim()]),
-      ]
-        .map(([label, value]) => label + " — " + value)
-        .join("\n")
+        m.time + " — " + time,
+        ...rows.map(([label, value]) => label + " — " + isolate(value)),
+        ...fields.map(
+          (key) =>
+            m[key] +
+            " — " +
+            isolate(input[key].replace(/\p{Bidi_Control}/gu, "").trim())
+        ),
+      ].join("\n")
     : ""
   function reset(next: Inputs) {
     setInput(next)
@@ -152,7 +157,6 @@ export default function FireCalculator({
             <ToolCopyButton
               key={copy}
               value={copy}
-              disabled={!ready || !copy}
               copyLabel={m.copy}
               copiedLabel={m.copied}
               failedLabel={m.failed}
