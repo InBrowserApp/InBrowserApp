@@ -89058,6 +89058,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-tape-measure",
+    language: "ar",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "de",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "en",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "es",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "fr",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "he",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "hi",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "id",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "it",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "ja",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "ko",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "ms",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "nl",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "no",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "pl",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "pt",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "ru",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "sv",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "th",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "tr",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "vi",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-tape-measure",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-weekly-schedule",
     language: "ar",
   },

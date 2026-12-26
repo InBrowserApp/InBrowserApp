@@ -4843,6 +4843,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "pdf",
+    name: "Templat Pita Ukur Siap Cetak",
+    slug: "printable-tape-measure",
+  },
+  {
     category: "time",
     name: "Jadwal Mingguan Siap Cetak",
     slug: "printable-weekly-schedule",

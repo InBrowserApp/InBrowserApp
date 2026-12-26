@@ -4843,6 +4843,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "pdf",
+    name: "Måttband att skriva ut",
+    slug: "printable-tape-measure",
+  },
+  {
     category: "time",
     name: "Veckoschema att skriva ut",
     slug: "printable-weekly-schedule",

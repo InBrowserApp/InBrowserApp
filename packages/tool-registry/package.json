@@ -975,6 +975,7 @@
     "@tool/print-size-calculator": "workspace:*",
     "@tool/printable-flashcard-maker": "workspace:*",
     "@tool/printable-monthly-calendar": "workspace:*",
+    "@tool/printable-tape-measure": "workspace:*",
     "@tool/printable-weekly-schedule": "workspace:*",
     "@tool/printable-yearly-calendar": "workspace:*",
     "@tool/printer-test-page-generator": "workspace:*",

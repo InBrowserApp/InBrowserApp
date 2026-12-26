@@ -1,0 +1,17 @@
+{
+  "settings": "Configurações da fita de papel",
+  "paper": "Tamanho do papel",
+  "letter": "Carta (EUA)",
+  "marks": "Menor divisão",
+  "length": "Comprimento após a montagem",
+  "strips": "Tiras",
+  "pages": "Páginas",
+  "download": "Baixar PDF",
+  "preparing": "Preparando o PDF…",
+  "failed": "Não foi possível criar o PDF. Tente novamente.",
+  "preview": "Prévia da página",
+  "previous": "Página anterior",
+  "next": "Próxima página",
+  "scale": "Imprima em tamanho real (100%). Meça a linha de controle de cada folha antes de recortar. A prévia se ajusta à tela.",
+  "join": "Recorte cada tira mantendo a aba com linhas diagonais. Cubra a aba com a tira seguinte e alinhe a borda esquerda dessa tira à linha tracejada."
+}

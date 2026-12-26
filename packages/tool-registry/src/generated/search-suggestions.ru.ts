@@ -4843,6 +4843,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "pdf",
+    name: "Сантиметровая лента для печати",
+    slug: "printable-tape-measure",
+  },
+  {
     category: "time",
     name: "Расписание на неделю для печати",
     slug: "printable-weekly-schedule",

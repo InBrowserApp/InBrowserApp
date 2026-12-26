@@ -125943,6 +125943,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "printable-tape-measure",
+    category: "pdf",
+    secondaryCategories: ["math"],
+    icon: "ruler",
+    tags: [
+      "printable tape measure",
+      "printable measuring tape",
+      "paper ruler",
+      "sewing tape measure",
+      "metric ruler",
+      "inch ruler",
+      "actual size PDF",
+    ],
+    locales: {
+      ar: {
+        name: "شريط قياس قابل للطباعة",
+        description:
+          "أنشئ ملف PDF لشريط قياس للخياطة والأشغال اليدوية على ورق A4 أو US Letter. اختر تدريج المليمتر أو كسور البوصة، واطبع بالحجم الفعلي ثم صِل الشرائط المرقّمة.",
+      },
+      de: {
+        name: "Maßband zum Ausdrucken",
+        description:
+          "Erstelle ein Maßband als PDF für A4 oder US Letter mit Millimeter- oder Zollteilung. Drucke es in Originalgröße und verbinde die Streifen zum Nähen oder Basteln.",
+      },
+      en: {
+        name: "Printable Tape Measure",
+        description:
+          "Make a measuring tape PDF for A4 or US Letter. Choose millimeter or fractional inch marks, print at actual size and join the numbered strips for sewing or crafts.",
+      },
+      es: {
+        name: "Cinta métrica para imprimir",
+        description:
+          "Crea una cinta métrica en PDF para A4 o Carta con divisiones en milímetros o fracciones de pulgada. Imprime a tamaño real y une las tiras para costura o manualidades.",
+      },
+      fr: {
+        name: "Mètre ruban à imprimer",
+        description:
+          "Créez un mètre ruban PDF sur A4 ou US Letter, gradué en millimètres ou en fractions de pouce. Imprimez à taille réelle et assemblez les bandes pour la couture ou le bricolage.",
+      },
+      he: {
+        name: "סרט מדידה להדפסה",
+        description:
+          "הכינו קובץ PDF של סרט מדידה לתפירה וליצירה על נייר A4 או US Letter. בחרו שנתות במילימטרים או בשברי אינץ׳, הדפיסו בגודל בפועל וחברו את הרצועות הממוספרות.",
+      },
+      hi: {
+        name: "प्रिंट करने वाला इंची टेप",
+        description:
+          "सिलाई और क्राफ़्ट के लिए A4 या US Letter पर मापने वाले टेप का PDF बनाएँ। मिलीमीटर या इंच के अंशों के निशान चुनें, असली आकार में प्रिंट करें और पट्टियाँ जोड़ें।",
+      },
+      id: {
+        name: "Templat Pita Ukur Siap Cetak",
+        description:
+          "Buat PDF pita ukur untuk kertas A4 atau US Letter. Pilih skala milimeter atau pecahan inci, cetak sesuai ukuran asli, lalu sambung potongan bernomor untuk menjahit atau membuat kerajinan.",
+      },
+      it: {
+        name: "Metro da sarta da stampare",
+        description:
+          "Crea un metro da sarta in PDF per fogli A4 o US Letter, con tacche in millimetri o frazioni di pollice. Stampa in dimensioni effettive e unisci le strisce numerate.",
+      },
+      ja: {
+        name: "印刷して使えるメジャー作成ツール",
+        description:
+          "A4または米国レターサイズで印刷できる紙メジャーのPDFを作成。ミリ単位またはインチの分数目盛りを選び、原寸で印刷して番号順につなぐと、裁縫や工作に使えます。",
+      },
+      ko: {
+        name: "인쇄용 종이 줄자 만들기",
+        description:
+          "A4 또는 미국 레터 용지에 인쇄할 줄자 PDF를 만드세요. 밀리미터 또는 인치 분수 눈금을 선택하고 실제 크기로 인쇄한 뒤 번호순으로 이어 붙여 재봉이나 공예에 활용하세요.",
+      },
+      ms: {
+        name: "Templat Pita Pengukur Boleh Cetak",
+        description:
+          "Sediakan PDF pita pengukur untuk kertas A4 atau US Letter. Pilih senggatan milimeter atau pecahan inci, cetak pada saiz sebenar dan sambungkan jalur bernombor untuk jahitan atau kraf.",
+      },
+      nl: {
+        name: "Meetlint om te printen",
+        description:
+          "Maak een meetlint als PDF voor A4 of US Letter met een schaal in millimeters of fracties van een inch. Print op ware grootte en verbind de stroken voor naaiwerk of knutselwerk.",
+      },
+      no: {
+        name: "Målebånd til utskrift",
+        description:
+          "Lag et målebånd som PDF for A4 eller US Letter med inndeling i millimeter eller brøkdeler av en tomme. Skriv ut i faktisk størrelse og skjøt remsene til søm og hobbyarbeid.",
+      },
+      pl: {
+        name: "Miarka krawiecka do wydruku",
+        description:
+          "Pobierz miarkę w PDF na papier A4 lub US Letter. Wybierz podziałkę w milimetrach lub ułamkach cala, wydrukuj w skali 100% i połącz paski do szycia lub prac ręcznych.",
+      },
+      pt: {
+        name: "Fita métrica para imprimir",
+        description:
+          "Crie um PDF de fita métrica em A4 ou Carta com divisões em milímetros ou frações de polegada. Imprima em tamanho real e una as tiras para costura ou artesanato.",
+      },
+      ru: {
+        name: "Сантиметровая лента для печати",
+        description:
+          "Скачайте PDF с измерительной лентой для шитья и рукоделия на A4 или US Letter. Выберите деления в миллиметрах или долях дюйма, распечатайте в масштабе 100% и склейте полоски.",
+      },
+      sv: {
+        name: "Måttband att skriva ut",
+        description:
+          "Skapa ett måttband som PDF för A4 eller US Letter med gradering i millimeter eller bråkdelar av en tum. Skriv ut i verklig storlek och foga ihop remsorna för sömnad eller pyssel.",
+      },
+      th: {
+        name: "แบบสายวัดกระดาษสำหรับพิมพ์",
+        description:
+          "สร้างไฟล์ PDF สายวัดสำหรับกระดาษ A4 หรือ US Letter เลือกขีดแบ่งเป็นมิลลิเมตรหรือเศษส่วนของนิ้ว พิมพ์ขนาดจริงแล้วต่อแถบตามหมายเลขเพื่อใช้ในงานตัดเย็บหรืองานฝีมือ",
+      },
+      tr: {
+        name: "Yazdırılabilir mezura",
+        description:
+          "Dikiş ve el işleri için A4 veya US Letter boyutunda mezura PDF'si hazırlayın. Milimetre veya inç kesirlerini seçin, gerçek boyutta yazdırıp şeritleri birleştirin.",
+      },
+      vi: {
+        name: "Mẫu thước dây để in",
+        description:
+          "Tạo tệp PDF thước dây cho giấy A4 hoặc US Letter. Chọn vạch chia theo milimét hoặc phân số inch, in đúng kích thước rồi ghép các dải theo số thứ tự để may vá và làm đồ thủ công.",
+      },
+      "zh-CN": {
+        name: "可打印软尺模板",
+        description:
+          "生成 A4 或美式 Letter 纸张的软尺 PDF。选择毫米或英寸分数刻度，按实际大小打印，再按编号拼接纸条，方便量体、裁剪和做手工。",
+      },
+      "zh-TW": {
+        name: "可列印的布尺範本",
+        description:
+          "製作適用於 A4 或美規 Letter 紙張的紙製布尺 PDF。選擇毫米或英吋分數刻度，依實際大小列印並按編號拼接，方便量身、裁縫及手作。",
+      },
+    },
+  },
+  {
     slug: "printable-weekly-schedule",
     category: "time",
     secondaryCategories: ["pdf"],

@@ -4843,6 +4843,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "pdf",
+    name: "Maßband zum Ausdrucken",
+    slug: "printable-tape-measure",
+  },
+  {
     category: "time",
     name: "Wochenplan zum Ausdrucken",
     slug: "printable-weekly-schedule",

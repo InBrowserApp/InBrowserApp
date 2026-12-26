@@ -4843,6 +4843,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "pdf",
+    name: "Mẫu thước dây để in",
+    slug: "printable-tape-measure",
+  },
+  {
     category: "time",
     name: "Thời gian biểu tuần để in",
     slug: "printable-weekly-schedule",

@@ -4843,6 +4843,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "pdf",
+    name: "प्रिंट करने वाला इंची टेप",
+    slug: "printable-tape-measure",
+  },
+  {
     category: "time",
     name: "प्रिंट करने योग्य साप्ताहिक समय-सारणी",
     slug: "printable-weekly-schedule",
