@@ -67,7 +67,7 @@ export default function TvSizeDistanceCalculator({
     unit === input.unit || !result.meters
       ? input.distance
       : (result.meters / units[unit]).toLocaleString(lang, {
-          maximumSignificantDigits: 8,
+          maximumSignificantDigits: 5,
           useGrouping: false,
         })
   const format = (value: number, digits = 1) =>
@@ -132,7 +132,9 @@ export default function TvSizeDistanceCalculator({
               })
             }
             aria-invalid={invalid}
-            aria-describedby={invalid ? id + key + "error" : id + key + "unit"}
+            aria-describedby={
+              id + key + "unit" + (invalid ? " " + id + key + "error" : "")
+            }
           />
           <span
             id={id + key + "unit"}
@@ -214,9 +216,7 @@ export default function TvSizeDistanceCalculator({
           <ToolCopyButton
             key={copy}
             value={copy}
-            disabled={
-              !ready || !copy || result.distanceError || result.diagonalError
-            }
+            disabled={!ready || result.distanceError || result.diagonalError}
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}
