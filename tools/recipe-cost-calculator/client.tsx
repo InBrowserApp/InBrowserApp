@@ -18,7 +18,6 @@ import {
   type Unit,
 } from "./core/cost"
 import { blank, example, unitLabel, type Messages } from "./ingredients"
-export type { Messages } from "./ingredients"
 
 const inputClass = "h-11 min-w-0 font-normal md:text-base"
 export default function RecipeCostCalculator({

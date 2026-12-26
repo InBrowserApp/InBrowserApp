@@ -61,6 +61,7 @@ test("a missing price or invalid quantity cannot produce a misleading total", ()
     expect(money(result.total)).toBe("—")
     expect(result.perServing).toBeNull()
   }
+  expect(cost({ price: "1,000" })).toBe("—")
   expect(cost({ size: "0" })).toBe("—")
   expect(cost({ used: "1/0" })).toBe("—")
   expect(calculate([base], "", "en").perServing).toBeNull()
@@ -76,6 +77,16 @@ test("edits and copies a recipe, then clears it and rebuilds from scratch", asyn
     fireEvent.change(screen.getAllByLabelText(label)[0]!, { target: { value } })
   expect(screen.getByRole("status").textContent).toContain("1.60")
   expect(screen.getByRole("status").textContent).toContain("0.40")
+  change(m.servings, "")
+  expect(screen.getByRole("alert").textContent).toBe(m.servingsError)
+  change(m.sizeUnit, "g")
+  expect((screen.getAllByLabelText(m.used)[0] as HTMLInputElement).value).toBe(
+    "250"
+  )
+  expect(
+    (screen.getAllByLabelText(m.usedUnit)[0] as HTMLSelectElement).value
+  ).toBe("g")
+  change(m.sizeUnit, "kg")
   change(m.name, "")
   change(m.servings, "2")
   click(m.copy)

@@ -30,25 +30,24 @@ export function compatible(unit: Unit): readonly Unit[] {
 }
 
 // Grams, milliliters and pieces. Use exact US customary measures.
+const factor = (amount: string) => parseRecipeQuantity(amount, "en")!
 const factors = {
-  g: "1",
-  kg: "1000",
-  oz: "28.349523125",
-  lb: "453.59237",
-  mL: "1",
-  L: "1000",
-  cup: "236.5882365",
-  tbsp: "14.78676478125",
-  tsp: "4.92892159375",
-  floz: "29.5735295625",
-  piece: "1",
+  g: factor("1"),
+  kg: factor("1000"),
+  oz: factor("28.349523125"),
+  lb: factor("453.59237"),
+  mL: factor("1"),
+  L: factor("1000"),
+  cup: factor("236.5882365"),
+  tbsp: factor("14.78676478125"),
+  tsp: factor("4.92892159375"),
+  floz: factor("29.5735295625"),
+  piece: factor("1"),
 }
 
 function amount(text: string, unit: Unit, lang: string) {
   const value = parseRecipeQuantity(text, lang)
-  return (
-    value && multiplyFractions(value, parseRecipeQuantity(factors[unit], "en")!)
-  )
+  return value && multiplyFractions(value, factors[unit])
 }
 
 function priceOf(row: Ingredient, lang: string) {
@@ -76,16 +75,14 @@ export function calculate(rows: Ingredient[], servings: string, lang: string) {
   const portions = parseRecipeQuantity(servings, lang)
   const valid = portions && portions.numerator % portions.denominator === 0n
   const lines = rows.map((row) => priceOf(row, lang))
-  const total = lines.every((line) => line.cost)
-    ? lines.reduce(
-        (sum, line) => addFractions(sum, line.cost!),
-        fraction(0n, 1n)
-      )
-    : null
+  const total = lines.reduce<Fraction | null>(
+    (sum, { cost }) => (sum && cost ? addFractions(sum, cost) : null),
+    fraction(0n, 1n)
+  )
   return {
     lines,
     total,
-    servingsError: !!servings.trim() && !valid,
+    servingsError: !valid,
     perServing: total && valid ? divideFractions(total, portions) : null,
   }
 }
