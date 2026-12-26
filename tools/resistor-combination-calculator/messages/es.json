@@ -1,0 +1,19 @@
+{
+  "target": "Resistencia objetivo",
+  "unit": "Unidad de resistencia",
+  "family": "Serie normalizada",
+  "range": "Objetivo y resistencias individuales de 1 Ω a 10 MΩ. Ambas resistencias pueden tener el mismo valor.",
+  "invalid": "Introduce un valor de 1 Ω a 10 MΩ sin separadores de miles.",
+  "matches": "Resultados más cercanos",
+  "single": "Una resistencia",
+  "series": "Dos en serie",
+  "parallel": "Dos en paralelo",
+  "error": "Error",
+  "note": "El error compara la resistencia nominal con el objetivo. No incluye las tolerancias de los componentes.",
+  "empty": "Introduce una resistencia objetivo para comparar combinaciones.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

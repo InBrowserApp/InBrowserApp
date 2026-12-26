@@ -1,0 +1,19 @@
+{
+  "target": "Résistance cible",
+  "unit": "Unité de résistance",
+  "family": "Série normalisée",
+  "range": "Valeur cible et résistances individuelles de 1 Ω à 10 MΩ. Les deux résistances peuvent avoir la même valeur.",
+  "invalid": "Saisissez une valeur de 1 Ω à 10 MΩ sans séparateur de milliers.",
+  "matches": "Meilleures correspondances",
+  "single": "Une résistance",
+  "series": "Deux en série",
+  "parallel": "Deux en parallèle",
+  "error": "Erreur",
+  "note": "L’erreur compare la résistance nominale à la cible. Elle ne tient pas compte des tolérances des composants.",
+  "empty": "Saisissez une résistance cible pour comparer les combinaisons.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

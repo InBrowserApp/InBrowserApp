@@ -1,0 +1,19 @@
+{
+  "target": "Gewenste weerstand",
+  "unit": "Weerstandseenheid",
+  "family": "Standaardreeks",
+  "range": "Doelwaarde en afzonderlijke weerstanden van 1 Ω tot 10 MΩ. Beide weerstanden mogen dezelfde waarde hebben.",
+  "invalid": "Voer een waarde van 1 Ω tot 10 MΩ in zonder scheidingstekens voor duizendtallen.",
+  "matches": "Beste overeenkomsten",
+  "single": "Eén weerstand",
+  "series": "Twee in serie",
+  "parallel": "Twee parallel",
+  "error": "Afwijking",
+  "note": "De afwijking vergelijkt de nominale weerstand met de doelwaarde. Componenttoleranties zijn niet meegerekend.",
+  "empty": "Voer een gewenste weerstand in om combinaties te vergelijken.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

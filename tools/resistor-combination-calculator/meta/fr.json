@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de combinaisons de résistances",
+  "description": "Trouvez la résistance normalisée ou la paire en série ou en parallèle la plus proche d’une valeur cible. Comparez les séries E6, E12, E24 et E96 et leur erreur en pourcentage."
+}

@@ -1,0 +1,19 @@
+{
+  "target": "Rintangan sasaran",
+  "unit": "Unit rintangan",
+  "family": "Siri perintang piawai",
+  "range": "Sasaran dan setiap perintang antara 1 Ω hingga 10 MΩ. Kedua-dua perintang boleh mempunyai nilai yang sama.",
+  "invalid": "Masukkan nilai antara 1 Ω hingga 10 MΩ tanpa pemisah ribuan.",
+  "matches": "Padanan terdekat",
+  "single": "Satu perintang",
+  "series": "Dua perintang bersiri",
+  "parallel": "Dua perintang selari",
+  "error": "Ralat",
+  "note": "Ralat membandingkan rintangan nominal dengan sasaran dan tidak termasuk toleransi komponen.",
+  "empty": "Masukkan rintangan sasaran untuk membandingkan gabungan.",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

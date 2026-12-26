@@ -1,0 +1,19 @@
+{
+  "target": "Điện trở mục tiêu",
+  "unit": "Đơn vị điện trở",
+  "family": "Dãy điện trở tiêu chuẩn",
+  "range": "Giá trị mục tiêu và từng điện trở nằm trong khoảng 1 Ω đến 10 MΩ. Hai điện trở có thể có cùng giá trị.",
+  "invalid": "Nhập giá trị từ 1 Ω đến 10 MΩ, không dùng dấu phân cách hàng nghìn.",
+  "matches": "Kết quả gần nhất",
+  "single": "Một điện trở",
+  "series": "Hai điện trở nối tiếp",
+  "parallel": "Hai điện trở song song",
+  "error": "Sai số",
+  "note": "Sai số so sánh điện trở danh định với giá trị mục tiêu, không tính dung sai linh kiện.",
+  "empty": "Nhập điện trở mục tiêu để so sánh các tổ hợp.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

@@ -1,0 +1,19 @@
+{
+  "target": "Resistansi target",
+  "unit": "Satuan resistansi",
+  "family": "Seri resistor standar",
+  "range": "Target dan masing-masing resistor dari 1 Ω hingga 10 MΩ. Kedua resistor boleh bernilai sama.",
+  "invalid": "Masukkan nilai dari 1 Ω hingga 10 MΩ tanpa pemisah ribuan.",
+  "matches": "Hasil terdekat",
+  "single": "Satu resistor",
+  "series": "Dua resistor seri",
+  "parallel": "Dua resistor paralel",
+  "error": "Kesalahan",
+  "note": "Kesalahan membandingkan resistansi nominal dengan target, tanpa memperhitungkan toleransi komponen.",
+  "empty": "Masukkan resistansi target untuk membandingkan kombinasi.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

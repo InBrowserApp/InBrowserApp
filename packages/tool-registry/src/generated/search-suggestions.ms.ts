@@ -5173,6 +5173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resistor-color-code-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Gabungan Perintang",
+    slug: "resistor-combination-calculator",
+  },
+  {
     category: "pdf",
     name: "Ubah Saiz Halaman PDF",
     slug: "resize-pdf-pages",

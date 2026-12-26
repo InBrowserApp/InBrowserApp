@@ -95130,6 +95130,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "resistor-combination-calculator",
+    language: "ar",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "de",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "en",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "es",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "fr",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "he",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "hi",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "id",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "it",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "ja",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "ko",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "ms",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "nl",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "no",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "pl",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "pt",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "ru",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "sv",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "th",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "tr",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "vi",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "resistor-combination-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "resize-pdf-pages",
     language: "ar",
   },

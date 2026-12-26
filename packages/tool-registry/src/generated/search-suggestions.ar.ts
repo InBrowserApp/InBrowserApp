@@ -5173,6 +5173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resistor-color-code-calculator",
   },
   {
+    category: "science",
+    name: "حاسبة تركيبات المقاومات",
+    slug: "resistor-combination-calculator",
+  },
+  {
     category: "pdf",
     name: "تغيير مقاس صفحات PDF",
     slug: "resize-pdf-pages",

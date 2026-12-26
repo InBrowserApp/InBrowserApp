@@ -138625,6 +138625,148 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["ohms-law-calculator", "dc-circuit-lab", "rc-rlc-bode-plot"],
   },
   {
+    slug: "resistor-combination-calculator",
+    category: "science",
+    secondaryCategories: ["developer"],
+    icon: "cpu",
+    tags: [
+      "resistor combination calculator",
+      "standard resistor values",
+      "series resistors",
+      "parallel resistors",
+      "nearest resistor",
+      "E6",
+      "E12",
+      "E24",
+      "E96",
+      "ohms",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تركيبات المقاومات",
+        description:
+          "اعثر على أقرب مقاومة قياسية أو زوج من المقاومات على التوالي أو التوازي لقيمة مستهدفة. قارن قيم E6 وE12 وE24 وE96 ونسبة الخطأ.",
+      },
+      de: {
+        name: "Widerstände kombinieren",
+        description:
+          "Finde den nächstliegenden Normwiderstand oder ein Paar in Reihen- oder Parallelschaltung für einen Zielwiderstand. Vergleiche E6, E12, E24 und E96 und sieh die prozentuale Abweichung.",
+      },
+      en: {
+        name: "Resistor Combination Calculator",
+        description:
+          "Find the closest standard resistor or pair in series or parallel for a target resistance. Compare E6, E12, E24 or E96 values and see the percentage error.",
+      },
+      es: {
+        name: "Calculadora de combinaciones de resistencias",
+        description:
+          "Encuentra la resistencia normalizada o el par en serie o en paralelo más cercano a un valor objetivo. Compara las series E6, E12, E24 y E96 y su error porcentual.",
+      },
+      fr: {
+        name: "Calculateur de combinaisons de résistances",
+        description:
+          "Trouvez la résistance normalisée ou la paire en série ou en parallèle la plus proche d’une valeur cible. Comparez les séries E6, E12, E24 et E96 et leur erreur en pourcentage.",
+      },
+      he: {
+        name: "מחשבון שילובי נגדים",
+        description:
+          "מצאו את הנגד התקני הקרוב ביותר או זוג נגדים בטור או במקביל להתנגדות הרצויה. השוו ערכי E6, E12, E24 ו־E96 ואת אחוז השגיאה.",
+      },
+      hi: {
+        name: "प्रतिरोधक संयोजन कैलकुलेटर",
+        description:
+          "लक्षित प्रतिरोध के लिए निकटतम मानक प्रतिरोधक या श्रेणी अथवा समानांतर में जुड़े प्रतिरोधकों की जोड़ी खोजें। E6, E12, E24 और E96 मानों और प्रतिशत त्रुटि की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Kombinasi Resistor",
+        description:
+          "Temukan resistor standar atau pasangan seri maupun paralel yang paling mendekati resistansi target. Bandingkan nilai E6, E12, E24, atau E96 beserta persentase kesalahannya.",
+      },
+      it: {
+        name: "Calcolatore di combinazioni di resistori",
+        description:
+          "Trova il resistore normalizzato o la coppia in serie o in parallelo più vicina alla resistenza desiderata. Confronta le serie E6, E12, E24 ed E96 e il relativo errore percentuale.",
+      },
+      ja: {
+        name: "抵抗の組み合わせ計算機",
+        description:
+          "目標抵抗値に最も近い標準抵抗、または直列・並列の抵抗の組み合わせを検索。E6、E12、E24、E96 系列の抵抗値と誤差率を比較できます。",
+      },
+      ko: {
+        name: "저항 조합 계산기",
+        description:
+          "목표 저항값에 가장 가까운 표준 저항 또는 직렬·병렬 저항 조합을 찾습니다. E6, E12, E24, E96 값을 비교하고 오차율을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Gabungan Perintang",
+        description:
+          "Cari perintang piawai atau pasangan siri atau selari yang paling hampir dengan rintangan sasaran. Bandingkan nilai E6, E12, E24 atau E96 serta peratus ralat.",
+      },
+      nl: {
+        name: "Weerstanden combineren",
+        description:
+          "Vind de dichtstbijzijnde standaardweerstand of combinatie in serie of parallel voor een gewenste weerstand. Vergelijk de E6-, E12-, E24- en E96-reeksen en bekijk de procentuele afwijking.",
+      },
+      no: {
+        name: "Kombiner motstander",
+        description:
+          "Finn nærmeste standardmotstand eller et par i serie eller parallell for en ønsket resistans. Sammenlign E6, E12, E24 og E96 og se prosentvis avvik.",
+      },
+      pl: {
+        name: "Kalkulator kombinacji rezystorów",
+        description:
+          "Znajdź najbliższy standardowy rezystor lub parę rezystorów połączonych szeregowo albo równolegle. Porównaj wartości E6, E12, E24 i E96 oraz błąd procentowy.",
+      },
+      pt: {
+        name: "Calculadora de combinações de resistores",
+        description:
+          "Encontre o resistor padronizado ou par em série ou em paralelo mais próximo da resistência desejada. Compare as séries E6, E12, E24 e E96 e veja o erro percentual.",
+      },
+      ru: {
+        name: "Калькулятор комбинаций резисторов",
+        description:
+          "Подберите ближайший стандартный резистор или пару последовательно или параллельно соединённых резисторов. Сравните номиналы E6, E12, E24 и E96 и процентную погрешность.",
+      },
+      sv: {
+        name: "Kalkylator för resistorkombinationer",
+        description:
+          "Hitta det närmaste standardmotståndet eller ett par i serie eller parallellt för ett önskat resistansvärde. Jämför E6, E12, E24 och E96 och se avvikelsen i procent.",
+      },
+      th: {
+        name: "เครื่องคำนวณการต่อรวมตัวต้านทาน",
+        description:
+          "ค้นหาตัวต้านทานมาตรฐานหรือตัวต้านทานสองตัวที่ต่ออนุกรมหรือขนานให้ใกล้เคียงค่าที่ต้องการที่สุด เปรียบเทียบค่า E6, E12, E24 และ E96 พร้อมเปอร์เซ็นต์ความคลาดเคลื่อน",
+      },
+      tr: {
+        name: "Direnç Kombinasyonu Hesaplayıcı",
+        description:
+          "Hedef direnç için en yakın standart direnci veya seri ya da paralel direnç çiftini bulun. E6, E12, E24 ve E96 değerlerini ve yüzde hatayı karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính tổ hợp điện trở",
+        description:
+          "Tìm điện trở tiêu chuẩn hoặc cặp điện trở nối tiếp, song song gần nhất với giá trị mục tiêu. So sánh các giá trị E6, E12, E24 hoặc E96 và sai số phần trăm.",
+      },
+      "zh-CN": {
+        name: "电阻组合计算器",
+        description:
+          "根据目标阻值查找最接近的标准电阻，或串联、并联电阻组合。比较 E6、E12、E24 和 E96 阻值及百分比误差。",
+      },
+      "zh-TW": {
+        name: "電阻組合計算機",
+        description:
+          "依目標阻值尋找最接近的標準電阻，或串聯、並聯電阻組合。比較 E6、E12、E24 和 E96 阻值及百分比誤差。",
+      },
+    },
+    relatedGroups: ["analog-circuits"],
+    relatedTools: [
+      "dc-circuit-lab",
+      "resistor-color-code-calculator",
+      "smd-resistor-code-calculator",
+      "voltage-divider-calculator",
+    ],
+  },
+  {
     slug: "resize-pdf-pages",
     category: "pdf",
     icon: "ruler",
@@ -320793,6 +320935,148 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["analog-circuits"],
     relatedTools: ["ohms-law-calculator", "dc-circuit-lab", "rc-rlc-bode-plot"],
+  },
+  "resistor-combination-calculator": {
+    slug: "resistor-combination-calculator",
+    category: "science",
+    secondaryCategories: ["developer"],
+    icon: "cpu",
+    tags: [
+      "resistor combination calculator",
+      "standard resistor values",
+      "series resistors",
+      "parallel resistors",
+      "nearest resistor",
+      "E6",
+      "E12",
+      "E24",
+      "E96",
+      "ohms",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تركيبات المقاومات",
+        description:
+          "اعثر على أقرب مقاومة قياسية أو زوج من المقاومات على التوالي أو التوازي لقيمة مستهدفة. قارن قيم E6 وE12 وE24 وE96 ونسبة الخطأ.",
+      },
+      de: {
+        name: "Widerstände kombinieren",
+        description:
+          "Finde den nächstliegenden Normwiderstand oder ein Paar in Reihen- oder Parallelschaltung für einen Zielwiderstand. Vergleiche E6, E12, E24 und E96 und sieh die prozentuale Abweichung.",
+      },
+      en: {
+        name: "Resistor Combination Calculator",
+        description:
+          "Find the closest standard resistor or pair in series or parallel for a target resistance. Compare E6, E12, E24 or E96 values and see the percentage error.",
+      },
+      es: {
+        name: "Calculadora de combinaciones de resistencias",
+        description:
+          "Encuentra la resistencia normalizada o el par en serie o en paralelo más cercano a un valor objetivo. Compara las series E6, E12, E24 y E96 y su error porcentual.",
+      },
+      fr: {
+        name: "Calculateur de combinaisons de résistances",
+        description:
+          "Trouvez la résistance normalisée ou la paire en série ou en parallèle la plus proche d’une valeur cible. Comparez les séries E6, E12, E24 et E96 et leur erreur en pourcentage.",
+      },
+      he: {
+        name: "מחשבון שילובי נגדים",
+        description:
+          "מצאו את הנגד התקני הקרוב ביותר או זוג נגדים בטור או במקביל להתנגדות הרצויה. השוו ערכי E6, E12, E24 ו־E96 ואת אחוז השגיאה.",
+      },
+      hi: {
+        name: "प्रतिरोधक संयोजन कैलकुलेटर",
+        description:
+          "लक्षित प्रतिरोध के लिए निकटतम मानक प्रतिरोधक या श्रेणी अथवा समानांतर में जुड़े प्रतिरोधकों की जोड़ी खोजें। E6, E12, E24 और E96 मानों और प्रतिशत त्रुटि की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Kombinasi Resistor",
+        description:
+          "Temukan resistor standar atau pasangan seri maupun paralel yang paling mendekati resistansi target. Bandingkan nilai E6, E12, E24, atau E96 beserta persentase kesalahannya.",
+      },
+      it: {
+        name: "Calcolatore di combinazioni di resistori",
+        description:
+          "Trova il resistore normalizzato o la coppia in serie o in parallelo più vicina alla resistenza desiderata. Confronta le serie E6, E12, E24 ed E96 e il relativo errore percentuale.",
+      },
+      ja: {
+        name: "抵抗の組み合わせ計算機",
+        description:
+          "目標抵抗値に最も近い標準抵抗、または直列・並列の抵抗の組み合わせを検索。E6、E12、E24、E96 系列の抵抗値と誤差率を比較できます。",
+      },
+      ko: {
+        name: "저항 조합 계산기",
+        description:
+          "목표 저항값에 가장 가까운 표준 저항 또는 직렬·병렬 저항 조합을 찾습니다. E6, E12, E24, E96 값을 비교하고 오차율을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Gabungan Perintang",
+        description:
+          "Cari perintang piawai atau pasangan siri atau selari yang paling hampir dengan rintangan sasaran. Bandingkan nilai E6, E12, E24 atau E96 serta peratus ralat.",
+      },
+      nl: {
+        name: "Weerstanden combineren",
+        description:
+          "Vind de dichtstbijzijnde standaardweerstand of combinatie in serie of parallel voor een gewenste weerstand. Vergelijk de E6-, E12-, E24- en E96-reeksen en bekijk de procentuele afwijking.",
+      },
+      no: {
+        name: "Kombiner motstander",
+        description:
+          "Finn nærmeste standardmotstand eller et par i serie eller parallell for en ønsket resistans. Sammenlign E6, E12, E24 og E96 og se prosentvis avvik.",
+      },
+      pl: {
+        name: "Kalkulator kombinacji rezystorów",
+        description:
+          "Znajdź najbliższy standardowy rezystor lub parę rezystorów połączonych szeregowo albo równolegle. Porównaj wartości E6, E12, E24 i E96 oraz błąd procentowy.",
+      },
+      pt: {
+        name: "Calculadora de combinações de resistores",
+        description:
+          "Encontre o resistor padronizado ou par em série ou em paralelo mais próximo da resistência desejada. Compare as séries E6, E12, E24 e E96 e veja o erro percentual.",
+      },
+      ru: {
+        name: "Калькулятор комбинаций резисторов",
+        description:
+          "Подберите ближайший стандартный резистор или пару последовательно или параллельно соединённых резисторов. Сравните номиналы E6, E12, E24 и E96 и процентную погрешность.",
+      },
+      sv: {
+        name: "Kalkylator för resistorkombinationer",
+        description:
+          "Hitta det närmaste standardmotståndet eller ett par i serie eller parallellt för ett önskat resistansvärde. Jämför E6, E12, E24 och E96 och se avvikelsen i procent.",
+      },
+      th: {
+        name: "เครื่องคำนวณการต่อรวมตัวต้านทาน",
+        description:
+          "ค้นหาตัวต้านทานมาตรฐานหรือตัวต้านทานสองตัวที่ต่ออนุกรมหรือขนานให้ใกล้เคียงค่าที่ต้องการที่สุด เปรียบเทียบค่า E6, E12, E24 และ E96 พร้อมเปอร์เซ็นต์ความคลาดเคลื่อน",
+      },
+      tr: {
+        name: "Direnç Kombinasyonu Hesaplayıcı",
+        description:
+          "Hedef direnç için en yakın standart direnci veya seri ya da paralel direnç çiftini bulun. E6, E12, E24 ve E96 değerlerini ve yüzde hatayı karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính tổ hợp điện trở",
+        description:
+          "Tìm điện trở tiêu chuẩn hoặc cặp điện trở nối tiếp, song song gần nhất với giá trị mục tiêu. So sánh các giá trị E6, E12, E24 hoặc E96 và sai số phần trăm.",
+      },
+      "zh-CN": {
+        name: "电阻组合计算器",
+        description:
+          "根据目标阻值查找最接近的标准电阻，或串联、并联电阻组合。比较 E6、E12、E24 和 E96 阻值及百分比误差。",
+      },
+      "zh-TW": {
+        name: "電阻組合計算機",
+        description:
+          "依目標阻值尋找最接近的標準電阻，或串聯、並聯電阻組合。比較 E6、E12、E24 和 E96 阻值及百分比誤差。",
+      },
+    },
+    relatedGroups: ["analog-circuits"],
+    relatedTools: [
+      "dc-circuit-lab",
+      "resistor-color-code-calculator",
+      "smd-resistor-code-calculator",
+      "voltage-divider-calculator",
+    ],
   },
   "resize-pdf-pages": {
     slug: "resize-pdf-pages",
