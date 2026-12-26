@@ -1,0 +1,4 @@
+{
+  "name": "JSONからJava POJOへの変換",
+  "description": "JSONからJacksonアノテーション、型付きリスト、ネストしたオブジェクトを持つJavaクラスを生成。APIレスポンスを貼り付け、コードをコピーまたは.javaファイルを保存できます。"
+}

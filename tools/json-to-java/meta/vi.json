@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển JSON thành Java POJO",
+  "description": "Tạo lớp Java từ JSON với annotation Jackson, danh sách có kiểu và đối tượng lồng nhau. Dán phản hồi API, sao chép mã hoặc tải tệp .java."
+}

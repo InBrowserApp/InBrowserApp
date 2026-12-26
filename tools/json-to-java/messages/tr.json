@@ -1,0 +1,20 @@
+{
+  "input": "JSON girdisi",
+  "paste": "Bir JSON nesnesi veya dizisi yapıştırın",
+  "sample": "Örneği kullan",
+  "clear": "Temizle",
+  "open": "JSON aç",
+  "output": "Java kodu",
+  "name": "Kök sınıf adı",
+  "copy": "Kodu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "download": ".java indir",
+  "empty": "Java sınıfları oluşturmak için JSON yapıştırın veya örneği yükleyin.",
+  "invalid": "JSON sözdizimini kontrol edin ve yinelenen veya boş anahtarları kaldırın.",
+  "root": "Bir JSON nesnesi veya dizisi kullanın.",
+  "badName": "A–Z ile başlayan, ayrılmış olmayan bir ad kullanın. En fazla 64 ASCII harfi, rakam veya alt çizgi girin.",
+  "limit": "Daha küçük örnek kullanın. Sınırlar 1 MiB, 32 düzey, 2.000 alan ve 200 sınıf içerir. Çok uzun sayıları ve aşırı büyük veya küçük üsleri de kontrol edin.",
+  "read": "Dosya okunamadı. Başka bir JSON dosyası deneyin.",
+  "unknown": "JsonNode ile işaretlenen alanları inceleyin. Örnek güvenli ve belirli bir tür belirlemiyor."
+}

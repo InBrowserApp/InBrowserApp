@@ -1,0 +1,4 @@
+{
+  "name": "JSON-zu-Java-POJO-Konverter",
+  "description": "Erzeuge Java-Klassen aus JSON mit Jackson-Annotationen, typisierten Listen und verschachtelten Objekten. Füge eine API-Antwort ein und kopiere den Code oder lade eine .java-Datei herunter."
+}

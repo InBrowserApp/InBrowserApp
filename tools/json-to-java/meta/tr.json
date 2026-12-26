@@ -1,0 +1,4 @@
+{
+  "name": "JSON’dan Java POJO’ya Dönüştürücü",
+  "description": "JSON’dan Jackson anotasyonları, türlenmiş listeler ve iç içe nesnelerle Java sınıfları oluşturun. API yanıtını yapıştırın, kodu kopyalayın veya .java indirin."
+}

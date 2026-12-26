@@ -1,0 +1,4 @@
+{
+  "name": "JSON till Java POJO-konverterare",
+  "description": "Generera Java-klasser från JSON med Jackson-annotationer, typade listor och nästlade objekt. Klistra in ett API-svar och kopiera koden eller ladda ner en .java-fil."
+}

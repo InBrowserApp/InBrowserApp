@@ -2979,6 +2979,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON til Java POJO-konverterer",
+    slug: "json-to-java",
+  },
+  {
+    category: "json",
     name: "Konverter JSON til Markdown-tabell",
     slug: "json-to-markdown-table-converter",
   },

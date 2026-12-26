@@ -736,6 +736,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "json-to-csv-converter": () => import("@tool/json-to-csv-converter/page"),
   "json-to-excel-converter": () => import("@tool/json-to-excel-converter/page"),
   "json-to-go-struct": () => import("@tool/json-to-go-struct/page"),
+  "json-to-java": () => import("@tool/json-to-java/page"),
   "json-to-markdown-table-converter": () =>
     import("@tool/json-to-markdown-table-converter/page"),
   "json-to-pydantic": () => import("@tool/json-to-pydantic/page"),

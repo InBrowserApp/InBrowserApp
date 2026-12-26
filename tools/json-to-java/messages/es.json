@@ -1,0 +1,20 @@
+{
+  "input": "Entrada JSON",
+  "paste": "Pega un objeto o matriz JSON",
+  "sample": "Usar ejemplo",
+  "clear": "Borrar",
+  "open": "Abrir JSON",
+  "output": "Código Java",
+  "name": "Nombre de clase raíz",
+  "copy": "Copiar código",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "download": "Descargar .java",
+  "empty": "Pega JSON o carga el ejemplo para generar clases Java.",
+  "invalid": "Revisa la sintaxis JSON y elimina las claves duplicadas o vacías.",
+  "root": "Usa un objeto o matriz JSON.",
+  "badName": "Usa un nombre no reservado que empiece con A–Z. Introduce hasta 64 letras ASCII, dígitos o guiones bajos.",
+  "limit": "Usa una muestra menor. Los límites incluyen 1 MiB, 32 niveles, 2.000 campos y 200 clases. Revisa también los números muy largos y los exponentes extremos.",
+  "read": "No se pudo leer el archivo. Prueba otro archivo JSON.",
+  "unknown": "Revisa los campos marcados con JsonNode. La muestra no establece un tipo específico seguro."
+}
