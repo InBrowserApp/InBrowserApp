@@ -6,7 +6,7 @@ Choose **Visitor sign-in and sign-out** for a reception desk. Visitors can write
 
 ## Prepare a sheet for your event
 
-Choose the template first. Switching templates replaces the column headings. Enter an event name as the title or leave it blank for the default title. You can rename a column or leave its heading empty. The date line stays blank for handwriting.
+Choose the template first. Each template keeps its edited headings while this tab is open. Enter an event name as the title or leave it blank for the default title. You can rename a column or leave its heading empty. The date line stays blank for handwriting.
 
 Set the total number of people you expect, including space for walk-ins. Each page has room for 20 entries. For example, 45 rows produce three pages numbered 1–20, 21–40 and 41–45. The last page keeps the same writing space per row. Use the arrows to check the pages before printing.
 

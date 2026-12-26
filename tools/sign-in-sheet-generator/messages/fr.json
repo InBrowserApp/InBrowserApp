@@ -26,5 +26,7 @@
   "previous": "Page précédente",
   "next": "Page suivante",
   "print": "Imprimer ou enregistrer en PDF",
-  "hint": "Chaque page contient jusqu’à 20 lignes. Sélectionnez le même format dans la fenêtre d’impression."
+  "hint": "Chaque page contient jusqu’à 20 lignes. Sélectionnez le même format dans la fenêtre d’impression.",
+  "zoomIn": "Agrandir",
+  "zoomOut": "Réduire"
 }

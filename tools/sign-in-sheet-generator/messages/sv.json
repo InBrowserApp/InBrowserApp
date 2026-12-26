@@ -26,5 +26,7 @@
   "previous": "Föregående sida",
   "next": "Nästa sida",
   "print": "Skriv ut eller spara som PDF",
-  "hint": "Varje sida rymmer upp till 20 rader. Välj samma pappersstorlek i utskriftsdialogen."
+  "hint": "Varje sida rymmer upp till 20 rader. Välj samma pappersstorlek i utskriftsdialogen.",
+  "zoomIn": "Zooma in",
+  "zoomOut": "Zooma ut"
 }

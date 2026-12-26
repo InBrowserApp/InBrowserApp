@@ -26,5 +26,7 @@
   "previous": "Previous page",
   "next": "Next page",
   "print": "Print or save as PDF",
-  "hint": "Each page holds up to 20 rows. Select the same paper size in the print dialog."
+  "hint": "Each page holds up to 20 rows. Select the same paper size in the print dialog.",
+  "zoomIn": "Zoom in",
+  "zoomOut": "Zoom out"
 }

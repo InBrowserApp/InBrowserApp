@@ -6,7 +6,7 @@ Para recepción, elige **Entrada y salida de visitantes**. Los visitantes pueden
 
 ## Prepara la hoja
 
-Elige primero la plantilla: al cambiarla se sustituyen los encabezados. Introduce el nombre del evento como título o deja el campo vacío para usar el predeterminado. Puedes cambiar el nombre de una columna o dejar su encabezado vacío. La línea de fecha queda en blanco para escribirla a mano.
+Elige primero la plantilla. Introduce el nombre del evento como título o deja el campo vacío para usar el predeterminado. Puedes cambiar el nombre de una columna o dejar su encabezado vacío. La línea de fecha queda en blanco para escribirla a mano.
 
 Indica el número de personas previsto y reserva espacio para quienes lleguen sin inscripción. Cada página admite 20 entradas. Por ejemplo, 45 filas generan tres páginas numeradas 1–20, 21–40 y 41–45. La última página conserva el mismo espacio de escritura por fila. Usa las flechas para revisar las páginas antes de imprimir.
 

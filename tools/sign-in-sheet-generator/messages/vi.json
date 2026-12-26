@@ -26,5 +26,7 @@
   "previous": "Trang trước",
   "next": "Trang sau",
   "print": "In hoặc lưu PDF",
-  "hint": "Mỗi trang có tối đa 20 dòng. Chọn cùng khổ giấy trong hộp thoại in."
+  "hint": "Mỗi trang có tối đa 20 dòng. Chọn cùng khổ giấy trong hộp thoại in.",
+  "zoomIn": "Phóng to",
+  "zoomOut": "Thu nhỏ"
 }

@@ -6,7 +6,7 @@ Pour un accueil, choisissez **Entrées et sorties des visiteurs**. Les visiteurs
 
 ## Préparer la feuille
 
-Choisissez d’abord le modèle : en changer remplace les en-têtes. Saisissez le nom de l’événement comme titre ou laissez le champ vide pour utiliser le titre par défaut. Vous pouvez renommer une colonne ou laisser son en-tête vide. La ligne de date reste vierge pour être remplie à la main.
+Choisissez d’abord le modèle. Saisissez le nom de l’événement comme titre ou laissez le champ vide pour utiliser le titre par défaut. Vous pouvez renommer une colonne ou laisser son en-tête vide. La ligne de date reste vierge pour être remplie à la main.
 
 Indiquez le nombre de personnes attendu, en prévoyant des places pour les arrivées sans inscription. Chaque page comporte 20 lignes. Par exemple, 45 lignes donnent trois pages numérotées 1–20, 21–40 et 41–45. Sur la dernière page, chaque ligne conserve le même espace d’écriture. Vérifiez les pages avec les flèches avant d’imprimer.
 

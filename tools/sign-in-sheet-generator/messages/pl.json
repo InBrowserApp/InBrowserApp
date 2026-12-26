@@ -26,5 +26,7 @@
   "previous": "Poprzednia strona",
   "next": "Następna strona",
   "print": "Drukuj lub zapisz jako PDF",
-  "hint": "Na każdej stronie mieści się do 20 wierszy. W oknie drukowania wybierz ten sam rozmiar papieru."
+  "hint": "Na każdej stronie mieści się do 20 wierszy. W oknie drukowania wybierz ten sam rozmiar papieru.",
+  "zoomIn": "Powiększ",
+  "zoomOut": "Pomniejsz"
 }

@@ -6,7 +6,7 @@ Kies voor een receptie **Aan- en afmelden bezoekers**. Bezoekers kunnen invullen
 
 ## De lijst voorbereiden
 
-Kies eerst het sjabloon. Als u wisselt, worden de kolomkoppen vervangen. Vul de naam van het evenement in als titel of laat het veld leeg voor de standaardtitel. U kunt een kolom hernoemen of de kop leeg laten. De datumregel blijft leeg om met de hand in te vullen.
+Kies eerst het sjabloon. Vul de naam van het evenement in als titel of laat het veld leeg voor de standaardtitel. U kunt een kolom hernoemen of de kop leeg laten. De datumregel blijft leeg om met de hand in te vullen.
 
 Stel het verwachte aantal personen in en houd rekening met onaangekondigde bezoekers. Elke pagina biedt plaats aan 20 vermeldingen. Zo leveren 45 rijen drie pagina’s op, genummerd 1–20, 21–40 en 41–45. Op de laatste pagina blijft de schrijfruimte per rij gelijk. Controleer de pagina’s met de pijlen voordat u afdrukt.
 

@@ -6,7 +6,7 @@ Pilih **Daftar masuk dan keluar pelawat** untuk kaunter penerimaan. Pelawat bole
 
 ## Sediakan helaian untuk acara anda
 
-Pilih templat terlebih dahulu. Menukar templat akan menggantikan tajuk lajur. Masukkan nama acara sebagai tajuk atau biarkan kosong untuk menggunakan tajuk lalai. Anda boleh menamakan semula lajur atau mengosongkan tajuknya. Ruang tarikh dibiarkan kosong untuk ditulis tangan.
+Pilih templat terlebih dahulu. Masukkan nama acara sebagai tajuk atau biarkan kosong untuk menggunakan tajuk lalai. Anda boleh menamakan semula lajur atau mengosongkan tajuknya. Ruang tarikh dibiarkan kosong untuk ditulis tangan.
 
 Tetapkan jumlah orang yang dijangka hadir, termasuk ruang untuk peserta yang hadir tanpa pendaftaran. Setiap halaman memuatkan 20 catatan. Contohnya, 45 baris menghasilkan tiga halaman bernombor 1–20, 21–40 dan 41–45. Halaman terakhir mengekalkan ruang menulis yang sama bagi setiap baris. Gunakan anak panah untuk menyemak halaman sebelum mencetak.
 

@@ -6,7 +6,7 @@ Chọn **Khách vào và ra** cho quầy lễ tân. Khách có thể ghi ngườ
 
 ## Chuẩn bị bảng cho sự kiện
 
-Trước tiên, hãy chọn mẫu. Khi đổi mẫu, các tiêu đề cột sẽ được thay thế. Nhập tên sự kiện làm tiêu đề hoặc để trống để dùng tiêu đề mặc định. Bạn có thể đổi tên cột hoặc để trống tiêu đề cột. Dòng ngày được để trống để viết tay.
+Trước tiên, hãy chọn mẫu. Nhập tên sự kiện làm tiêu đề hoặc để trống để dùng tiêu đề mặc định. Bạn có thể đổi tên cột hoặc để trống tiêu đề cột. Dòng ngày được để trống để viết tay.
 
 Đặt tổng số người dự kiến, bao gồm cả chỗ cho người đến trực tiếp. Mỗi trang có chỗ cho 20 người. Ví dụ, 45 dòng tạo thành ba trang đánh số 1–20, 21–40 và 41–45. Trang cuối vẫn giữ nguyên khoảng trống để viết trên mỗi dòng. Dùng các mũi tên để kiểm tra trang trước khi in.
 

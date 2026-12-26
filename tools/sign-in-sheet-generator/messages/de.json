@@ -26,5 +26,7 @@
   "previous": "Vorherige Seite",
   "next": "Nächste Seite",
   "print": "Drucken oder als PDF speichern",
-  "hint": "Jede Seite enthält bis zu 20 Zeilen. Wählen Sie im Druckdialog dasselbe Papierformat."
+  "hint": "Jede Seite enthält bis zu 20 Zeilen. Wählen Sie im Druckdialog dasselbe Papierformat.",
+  "zoomIn": "Vergrößern",
+  "zoomOut": "Verkleinern"
 }

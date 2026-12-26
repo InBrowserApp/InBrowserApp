@@ -26,5 +26,7 @@
   "previous": "Vorige pagina",
   "next": "Volgende pagina",
   "print": "Afdrukken of opslaan als pdf",
-  "hint": "Elke pagina bevat maximaal 20 rijen. Selecteer hetzelfde papierformaat in het afdrukvenster."
+  "hint": "Elke pagina bevat maximaal 20 rijen. Selecteer hetzelfde papierformaat in het afdrukvenster.",
+  "zoomIn": "Inzoomen",
+  "zoomOut": "Uitzoomen"
 }

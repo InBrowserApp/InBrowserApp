@@ -26,5 +26,7 @@
   "previous": "Página anterior",
   "next": "Página seguinte",
   "print": "Imprimir ou guardar em PDF",
-  "hint": "Cada página tem até 20 linhas. Selecione o mesmo tamanho de papel na janela de impressão."
+  "hint": "Cada página tem até 20 linhas. Selecione o mesmo tamanho de papel na janela de impressão.",
+  "zoomIn": "Aumentar zoom",
+  "zoomOut": "Diminuir zoom"
 }

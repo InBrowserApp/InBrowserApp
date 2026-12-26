@@ -6,7 +6,7 @@ Für den Empfang eignet sich **Besucher an- und abmelden**. Besuchende können e
 
 ## Liste vorbereiten
 
-Wählen Sie zuerst die Vorlage. Beim Wechsel werden die Spaltenüberschriften ersetzt. Geben Sie einen Veranstaltungsnamen als Titel ein oder lassen Sie das Feld für den Standardtitel leer. Sie können Spalten umbenennen oder Überschriften leer lassen. Die Datumszeile bleibt zum handschriftlichen Ausfüllen frei.
+Wählen Sie zuerst die Vorlage. Geben Sie einen Veranstaltungsnamen als Titel ein oder lassen Sie das Feld für den Standardtitel leer. Sie können Spalten umbenennen oder Überschriften leer lassen. Die Datumszeile bleibt zum handschriftlichen Ausfüllen frei.
 
 Planen Sie die erwartete Personenzahl und Platz für unangemeldete Gäste ein. Jede Seite bietet 20 Einträge. 45 Zeilen ergeben beispielsweise drei Seiten mit den Nummern 1–20, 21–40 und 41–45. Auf der letzten Seite bleibt pro Zeile genauso viel Schreibplatz. Prüfen Sie die Seiten vor dem Drucken mit den Pfeilen.
 

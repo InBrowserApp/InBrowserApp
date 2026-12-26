@@ -6,7 +6,7 @@ Pilih **Buku tamu masuk dan keluar** untuk meja penerima tamu. Pengunjung dapat 
 
 ## Siapkan lembar untuk acara Anda
 
-Pilih templat terlebih dahulu. Mengganti templat akan mengganti judul kolom. Masukkan nama acara sebagai judul atau biarkan kosong untuk menggunakan judul bawaan. Anda dapat mengganti nama kolom atau mengosongkan judulnya. Baris tanggal dibiarkan kosong untuk ditulis tangan.
+Pilih templat terlebih dahulu. Masukkan nama acara sebagai judul atau biarkan kosong untuk menggunakan judul bawaan. Anda dapat mengganti nama kolom atau mengosongkan judulnya. Baris tanggal dibiarkan kosong untuk ditulis tangan.
 
 Atur jumlah orang yang diperkirakan hadir, termasuk ruang untuk peserta yang datang langsung. Setiap halaman memuat 20 entri. Contohnya, 45 baris menghasilkan tiga halaman bernomor 1–20, 21–40, dan 41–45. Halaman terakhir tetap menyediakan ruang tulis yang sama per baris. Gunakan panah untuk memeriksa halaman sebelum mencetak.
 

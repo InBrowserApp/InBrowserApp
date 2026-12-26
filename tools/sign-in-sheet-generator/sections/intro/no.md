@@ -6,7 +6,7 @@ Velg **Besøkende inn og ut** for en resepsjon. Besøkende kan skrive hvem de be
 
 ## Gjør klar listen
 
-Velg mal først. Når du bytter mal, erstattes kolonneoverskriftene. Skriv inn arrangementsnavnet som tittel, eller la feltet stå tomt for standardtittelen. Du kan endre navnet på en kolonne eller la overskriften være tom. Datolinjen står tom for håndskrift.
+Velg mal først. Skriv inn arrangementsnavnet som tittel, eller la feltet stå tomt for standardtittelen. Du kan endre navnet på en kolonne eller la overskriften være tom. Datolinjen står tom for håndskrift.
 
 Angi forventet antall personer og ta med plass til dem som kommer uten påmelding. Hver side har plass til 20 oppføringer. For eksempel gir 45 rader tre sider nummerert 1–20, 21–40 og 41–45. På siste side er skriveplassen per rad like stor. Bruk pilene til å kontrollere sidene før utskrift.
 

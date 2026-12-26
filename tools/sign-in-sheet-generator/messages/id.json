@@ -26,5 +26,7 @@
   "previous": "Halaman sebelumnya",
   "next": "Halaman berikutnya",
   "print": "Cetak atau simpan PDF",
-  "hint": "Setiap halaman memuat hingga 20 baris. Pilih ukuran kertas yang sama di dialog cetak."
+  "hint": "Setiap halaman memuat hingga 20 baris. Pilih ukuran kertas yang sama di dialog cetak.",
+  "zoomIn": "Perbesar",
+  "zoomOut": "Perkecil"
 }

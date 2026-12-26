@@ -6,7 +6,7 @@ Para uma receção, escolha **Entrada e saída de visitantes**. Os visitantes po
 
 ## Prepare a folha
 
-Escolha primeiro o modelo: ao mudá-lo, os cabeçalhos são substituídos. Introduza o nome do evento como título ou deixe o campo vazio para usar o título predefinido. Pode alterar o nome de uma coluna ou deixar o cabeçalho vazio. A linha da data fica em branco para preenchimento à mão.
+Escolha primeiro o modelo. Introduza o nome do evento como título ou deixe o campo vazio para usar o título predefinido. Pode alterar o nome de uma coluna ou deixar o cabeçalho vazio. A linha da data fica em branco para preenchimento à mão.
 
 Defina o número esperado de pessoas, incluindo espaço para quem aparece sem inscrição. Cada página tem 20 linhas. Por exemplo, 45 linhas geram três páginas numeradas 1–20, 21–40 e 41–45. Na última página, cada linha mantém o mesmo espaço de escrita. Use as setas para verificar as páginas antes de imprimir.
 

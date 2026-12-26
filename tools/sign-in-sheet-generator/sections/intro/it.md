@@ -6,7 +6,7 @@ Per una reception scegli **Entrata e uscita visitatori**. I visitatori possono i
 
 ## Prepara il foglio
 
-Scegli prima il modello: cambiarlo sostituisce le intestazioni. Inserisci il nome dell’evento come titolo oppure lascia vuoto il campo per usare quello predefinito. Puoi rinominare una colonna o lasciare vuota l’intestazione. La riga della data resta vuota per la compilazione a mano.
+Scegli prima il modello. Inserisci il nome dell’evento come titolo oppure lascia vuoto il campo per usare quello predefinito. Puoi rinominare una colonna o lasciare vuota l’intestazione. La riga della data resta vuota per la compilazione a mano.
 
 Imposta il numero di persone previste, includendo spazio per chi arriva senza iscrizione. Ogni pagina contiene 20 righe. Ad esempio, 45 righe producono tre pagine numerate 1–20, 21–40 e 41–45. Nell’ultima pagina ogni riga mantiene lo stesso spazio per scrivere. Controlla le pagine con le frecce prima di stampare.
 

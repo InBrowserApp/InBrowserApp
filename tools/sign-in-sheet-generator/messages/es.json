@@ -26,5 +26,7 @@
   "previous": "Página anterior",
   "next": "Página siguiente",
   "print": "Imprimir o guardar como PDF",
-  "hint": "Cada página contiene hasta 20 filas. Selecciona el mismo tamaño de papel en el diálogo de impresión."
+  "hint": "Cada página contiene hasta 20 filas. Selecciona el mismo tamaño de papel en el diálogo de impresión.",
+  "zoomIn": "Acercar",
+  "zoomOut": "Alejar"
 }

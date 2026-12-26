@@ -26,5 +26,7 @@
   "previous": "Pagina precedente",
   "next": "Pagina successiva",
   "print": "Stampa o salva come PDF",
-  "hint": "Ogni pagina contiene fino a 20 righe. Seleziona lo stesso formato carta nella finestra di stampa."
+  "hint": "Ogni pagina contiene fino a 20 righe. Seleziona lo stesso formato carta nella finestra di stampa.",
+  "zoomIn": "Aumenta zoom",
+  "zoomOut": "Riduci zoom"
 }

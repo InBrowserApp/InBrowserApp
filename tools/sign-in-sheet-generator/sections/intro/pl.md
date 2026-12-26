@@ -6,7 +6,7 @@ Do recepcji wybierz **Wejścia i wyjścia gości**. Goście mogą wpisać, do ko
 
 ## Przygotuj listę na wydarzenie
 
-Najpierw wybierz szablon. Zmiana szablonu zastępuje nagłówki kolumn. Wpisz nazwę wydarzenia jako tytuł lub zostaw pole puste, aby użyć domyślnego tytułu. Możesz zmienić nazwę kolumny lub zostawić jej nagłówek pusty. Linia daty pozostaje pusta do odręcznego wypełnienia.
+Najpierw wybierz szablon. Wpisz nazwę wydarzenia jako tytuł lub zostaw pole puste, aby użyć domyślnego tytułu. Możesz zmienić nazwę kolumny lub zostawić jej nagłówek pusty. Linia daty pozostaje pusta do odręcznego wypełnienia.
 
 Ustaw przewidywaną liczbę osób, uwzględniając miejsce dla osób bez wcześniejszej rejestracji. Na stronie mieści się 20 wpisów. Na przykład 45 wierszy daje trzy strony ponumerowane 1–20, 21–40 i 41–45. Na ostatniej stronie każdy wiersz zachowuje tyle samo miejsca do pisania. Przed drukowaniem sprawdź strony za pomocą strzałek.
 

@@ -53,6 +53,7 @@ it("previews one page but prints all numbered rows with repeated custom headings
 it("switches formats and templates without losing the user title", () => {
   const { fill, pages } = setup()
   fill(m.title, "Open house")
+  fill("Column 2", "Team")
   fill(m.template, "visitor")
   fill(m.paper, "letter")
   expect(pages()[0]?.parentElement?.dataset.paper).toBe("letter")
@@ -62,6 +63,10 @@ it("switches formats and templates without losing the user title", () => {
   fill("Column 3", "")
   expect(pages()[0]?.textContent).toContain(m.email)
   expect(pages()[0]?.textContent).not.toContain(m.phone)
+  fill(m.template, "meeting")
+  expect(pages()[0]?.textContent).toContain("Team")
+  fireEvent.click(screen.getByRole("button", { name: m.zoomIn }))
+  fireEvent.click(screen.getByRole("button", { name: m.zoomOut }))
 })
 it("keeps invalid inputs editable while removing obsolete print pages", () => {
   const { rows, fill, pages, button } = setup()

@@ -26,5 +26,7 @@
   "previous": "Forrige side",
   "next": "Neste side",
   "print": "Skriv ut eller lagre som PDF",
-  "hint": "Hver side har plass til opptil 20 rader. Velg samme papirstørrelse i utskriftsdialogen."
+  "hint": "Hver side har plass til opptil 20 rader. Velg samme papirstørrelse i utskriftsdialogen.",
+  "zoomIn": "Zoom inn",
+  "zoomOut": "Zoom ut"
 }

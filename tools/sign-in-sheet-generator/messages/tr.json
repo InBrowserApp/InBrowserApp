@@ -26,5 +26,7 @@
   "previous": "Önceki sayfa",
   "next": "Sonraki sayfa",
   "print": "Yazdır veya PDF kaydet",
-  "hint": "Her sayfada en fazla 20 satır bulunur. Yazdırma penceresinde aynı kağıt boyutunu seçin."
+  "hint": "Her sayfada en fazla 20 satır bulunur. Yazdırma penceresinde aynı kağıt boyutunu seçin.",
+  "zoomIn": "Yakınlaştır",
+  "zoomOut": "Uzaklaştır"
 }
