@@ -4693,6 +4693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pipe-flow-rate-calculator",
   },
   {
+    category: "science",
+    name: "Calculateur de volume de tuyau",
+    slug: "pipe-volume-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Générateur de tableau croisé dynamique",
     slug: "pivot-table-generator",

@@ -86298,6 +86298,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pipe-volume-calculator",
+    language: "ar",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "de",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "en",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "es",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "fr",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "he",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "hi",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "id",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "it",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "ja",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "ko",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "ms",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "nl",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "no",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "pl",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "pt",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "ru",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "sv",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "th",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "tr",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "vi",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "pipe-volume-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "pivot-table-generator",
     language: "ar",
   },

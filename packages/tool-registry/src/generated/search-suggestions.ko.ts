@@ -4693,6 +4693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pipe-flow-rate-calculator",
   },
   {
+    category: "science",
+    name: "배관 용량 계산기",
+    slug: "pipe-volume-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "피벗 테이블 생성기",
     slug: "pivot-table-generator",

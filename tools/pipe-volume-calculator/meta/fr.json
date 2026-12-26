@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de volume de tuyau",
+  "description": "Calculez la quantité d’eau contenue dans un tuyau à partir de son diamètre et de sa longueur. Combinez plusieurs dimensions et obtenez la capacité totale en litres, mètres cubes et gallons."
+}
