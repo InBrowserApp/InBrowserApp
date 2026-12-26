@@ -62,5 +62,8 @@ export function calculate(input: Record<Field, string>, lang: string) {
           remaining,
           best: (attended + remaining) / (total + remaining),
         }
-  return { errors, result: { current: attended / total, rate, next, end } }
+  return {
+    errors,
+    result: { current: attended / total, target: rate / scale, next, end },
+  }
 }

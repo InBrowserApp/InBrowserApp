@@ -9,7 +9,7 @@
   "remainingError": "Ange ett heltal från 0 till 1000000.",
   "empty": "Ange hur många lektioner som hållits, hur många du har närvarat vid och kravet i procent.",
   "current": "Nuvarande närvaro",
-  "needed": "Lektioner i följd som krävs för att nå målet",
+  "needed": "Antal lektioner i rad du måste gå på för att nå målet",
   "allowed": "Lektioner i följd du kan missa utan att hamna under målet",
   "impossible": "Efter en frånvaro kan du inte längre nå 100 %.",
   "minimum": "Återstående lektioner du måste närvara vid",

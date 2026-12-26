@@ -12,7 +12,7 @@
   "needed": "Cours consécutifs à suivre pour atteindre l’objectif",
   "allowed": "Cours consécutifs que vous pouvez manquer sans passer sous l’objectif",
   "impossible": "Après une absence, vous ne pouvez plus atteindre 100 %.",
-  "minimum": "Cours restants à suivre",
+  "minimum": "Nombre minimum de cours à suivre parmi les cours restants",
   "shortfall": "Même en suivant tous les cours restants, vous n’atteindrez pas l’objectif.",
   "best": "Présence finale maximale",
   "reset": "Réinitialiser"

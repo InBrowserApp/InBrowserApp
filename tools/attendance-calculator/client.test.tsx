@@ -123,3 +123,22 @@ test("uses only the extra precision needed to distinguish a near miss", () => {
   change(m.attended, "0")
   screen.getByText("0%")
 })
+
+test("shows the margin above a target when it permits another absence", () => {
+  render(<Client lang="en" messages={m} />)
+  change(m.total, "1000000")
+  change(m.attended, "750001")
+  screen.getByText("75.0001%")
+  screen.getByText(m.allowed)
+  screen.getByText("1")
+})
+
+test("distinguishes a final shortfall at the largest schedule size", () => {
+  render(<Client lang="en" messages={m} />)
+  change(m.total, "999999")
+  change(m.attended, "999799")
+  change(m.target, "99.99")
+  change(m.remaining, "1000000")
+  screen.getByText(m.shortfall)
+  screen.getByText("99.989999995%")
+})

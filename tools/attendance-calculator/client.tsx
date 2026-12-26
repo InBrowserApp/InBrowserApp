@@ -18,14 +18,12 @@ export default function AttendanceCalculator({
   const id = useId()
   const [values, setValues] = useState(example)
   const { result, errors } = calculate(values, lang)
-  const { next, end } = result ?? {}
+  const { next, end, target = 1 } = result ?? {}
   const shortfall = end && end.minimum > end.remaining
-  const target = result ? result.rate / 10000 : 1
   const number = new Intl.NumberFormat(lang).format
   function percent(ratio: number) {
-    // Use only the extra digits needed to distinguish a near miss from
-    // reaching the target, perfect attendance or zero attendance.
-    const boundary = ratio < 0.00005 ? 0 : ratio < target ? target : 1
+    // Avoid rounding to zero, 100% or the target from either side.
+    const boundary = ratio < 0.00005 ? 0 : ratio >= 0.99995 ? 1 : target
     const format = (value: number, digits = 2) =>
       value.toLocaleString(lang, {
         style: "percent",

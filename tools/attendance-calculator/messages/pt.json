@@ -10,7 +10,7 @@
   "empty": "Informe as aulas realizadas, as frequentadas e a porcentagem exigida.",
   "current": "Frequência atual",
   "needed": "Aulas consecutivas necessárias para atingir a meta",
-  "allowed": "Aulas consecutivas que você pode faltar mantendo a meta",
+  "allowed": "Quantas aulas seguidas você pode perder sem ficar abaixo da meta",
   "impossible": "Após uma falta, não é mais possível atingir 100%.",
   "minimum": "Aulas restantes que você precisa frequentar",
   "shortfall": "Mesmo frequentando todas as aulas restantes, você não atingirá a meta.",
