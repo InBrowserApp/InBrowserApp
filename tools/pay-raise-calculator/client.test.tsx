@@ -74,7 +74,7 @@ test("accepts the signed Turkish percentage shown for a lower offer", () => {
   expect(compare("−%5").result?.rate).toBe("-%5")
   expect(compare("+%5").result?.rate).toBe("%5")
   expect(compare("－５％").result?.rate).toBe("-%5")
-  for (const rate of ["-%5%", "-%+5", "5%%", "-%100,01"])
+  for (const rate of ["-%5%", "-%+5", "%%5", "-%100,01"])
     expect(compare(rate).errors.get("rate")).toBe("rateError")
 })
 test("retains sub-cent changes and exact large amounts", () => {
