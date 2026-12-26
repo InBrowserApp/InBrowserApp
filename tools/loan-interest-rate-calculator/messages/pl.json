@@ -1,0 +1,22 @@
+{
+  "quote": "Dane kredytu",
+  "amount": "Kwota kredytu",
+  "payment": "Rata miesięczna",
+  "months": "Liczba miesięcy",
+  "hint": "Wpisz obie kwoty w tej samej walucie. Pomiń ubezpieczenie i opłaty.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "nominal": "Nominalna stopa roczna",
+  "effective": "Efektywna stopa roczna",
+  "monthly": "Miesięczna stopa procentowa",
+  "interest": "Łączne odsetki",
+  "total": "Łączna kwota spłaty",
+  "notice": "Obliczenie zakłada równe raty płatne na koniec miesiąca. RRSO podawana przez kredytodawcę może obejmować opłaty.",
+  "empty": "Wpisz wszystkie trzy wartości, aby obliczyć stopę.",
+  "moneyError": "Wpisz dodatnią kwotę do 1 000 000 000 000, z maksymalnie dwoma miejscami po przecinku. Pomiń separatory grup cyfr.",
+  "termError": "Wpisz liczbę całkowitą od 1 do 600.",
+  "shortfall": "Suma rat jest niższa od kwoty kredytu. Sprawdź okres, miesięczną ratę lub większą ratę końcową.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

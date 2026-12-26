@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del tasso di interesse del prestito",
+  "description": "Calcola il tasso di interesse da importo, rata mensile e durata. Confronta i tassi annui nominale ed effettivo e il totale degli interessi."
+}

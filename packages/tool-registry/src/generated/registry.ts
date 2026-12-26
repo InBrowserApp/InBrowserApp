@@ -90577,6 +90577,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "loan-interest-rate-calculator",
+    category: "finance",
+    icon: "badge-percent",
+    tags: [
+      "loan interest rate",
+      "reverse loan calculator",
+      "monthly payment",
+      "implied interest rate",
+      "nominal annual rate",
+      "effective annual rate",
+      "RATE function",
+      "car loan",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معدل فائدة القرض",
+        description:
+          "احسب معدل الفائدة من مبلغ القرض والقسط الشهري والمدة. قارن المعدل السنوي الاسمي والفعلي واطّلع على إجمالي الفائدة.",
+      },
+      de: {
+        name: "Kreditzinsrechner",
+        description:
+          "Berechnen Sie den Zinssatz aus Kreditbetrag, Monatsrate und Laufzeit. Vergleichen Sie nominalen und effektiven Jahreszins und sehen Sie die gesamten Zinsen.",
+      },
+      en: {
+        name: "Loan Interest Rate Calculator",
+        description:
+          "Find the interest rate from your loan amount, monthly payment and term. Compare nominal and effective annual rates and see total interest paid.",
+      },
+      es: {
+        name: "Calculadora de interés de préstamo",
+        description:
+          "Calcula el tipo de interés a partir del importe, la cuota mensual y el plazo. Compara las tasas anuales nominal y efectiva y consulta los intereses totales.",
+      },
+      fr: {
+        name: "Calculateur de taux d’intérêt d’emprunt",
+        description:
+          "Calculez le taux d’intérêt à partir du montant emprunté, de la mensualité et de la durée. Comparez les taux annuels nominal et effectif et le total des intérêts.",
+      },
+      he: {
+        name: "מחשבון ריבית הלוואה",
+        description:
+          "חשבו את שיעור הריבית לפי סכום ההלוואה, התשלום החודשי והתקופה. השוו ריבית שנתית נומינלית ואפקטיבית וראו את סך הריבית.",
+      },
+      hi: {
+        name: "लोन ब्याज दर कैलकुलेटर",
+        description:
+          "लोन की राशि, मासिक किस्त और अवधि से ब्याज दर निकालें। नाममात्र और प्रभावी वार्षिक दरों की तुलना करें और कुल ब्याज देखें।",
+      },
+      id: {
+        name: "Kalkulator Suku Bunga Pinjaman",
+        description:
+          "Hitung balik suku bunga dari jumlah pinjaman, angsuran bulanan, dan jangka waktu. Bandingkan bunga nominal dan efektif tahunan serta lihat total bunga.",
+      },
+      it: {
+        name: "Calcolatore del tasso di interesse del prestito",
+        description:
+          "Calcola il tasso di interesse da importo, rata mensile e durata. Confronta i tassi annui nominale ed effettivo e il totale degli interessi.",
+      },
+      ja: {
+        name: "ローン金利逆算ツール",
+        description:
+          "借入額、毎月の返済額、返済期間から金利を逆算。名目年利と実効年利を比較し、利息総額を確認できます。",
+      },
+      ko: {
+        name: "대출 금리 역산 계산기",
+        description:
+          "대출금, 월 상환액, 기간으로 금리를 역산하세요. 명목 연이율과 실효 연이율을 비교하고 총이자를 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kadar Faedah Pinjaman",
+        description:
+          "Kira kadar faedah daripada jumlah pinjaman, bayaran bulanan dan tempoh. Bandingkan kadar nominal dan efektif tahunan serta lihat jumlah faedah.",
+      },
+      nl: {
+        name: "Rente op lening berekenen",
+        description:
+          "Bereken de rente uit het leenbedrag, de maandelijkse betaling en de looptijd. Vergelijk de nominale en effectieve jaarrente en bekijk de totale rente.",
+      },
+      no: {
+        name: "Kalkulator for lånerente",
+        description:
+          "Finn renten ut fra lånebeløp, månedlig betaling og løpetid. Sammenlign nominell og effektiv årlig rente og se samlede renter.",
+      },
+      pl: {
+        name: "Kalkulator oprocentowania kredytu",
+        description:
+          "Oblicz oprocentowanie na podstawie kwoty kredytu, miesięcznej raty i okresu spłaty. Porównaj nominalną i efektywną stopę roczną oraz sprawdź łączne odsetki.",
+      },
+      pt: {
+        name: "Calculadora de taxa de juros de empréstimo",
+        description:
+          "Calcule a taxa de juros a partir do valor emprestado, da prestação mensal e do prazo. Compare as taxas anuais nominal e efetiva e veja os juros totais.",
+      },
+      ru: {
+        name: "Калькулятор процентной ставки по кредиту",
+        description:
+          "Рассчитайте ставку по сумме кредита, ежемесячному платежу и сроку. Сравните номинальную и эффективную годовые ставки и узнайте общую сумму процентов.",
+      },
+      sv: {
+        name: "Kalkylator för låneränta",
+        description:
+          "Beräkna räntan utifrån lånebelopp, månadsbetalning och löptid. Jämför nominell och effektiv årsränta och se den totala räntan.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราดอกเบี้ยเงินกู้",
+        description:
+          "คำนวณย้อนกลับหาอัตราดอกเบี้ยจากยอดกู้ ค่างวดรายเดือน และระยะเวลา เปรียบเทียบอัตราดอกเบี้ยรายปีแบบระบุและแบบแท้จริง พร้อมดูดอกเบี้ยรวม",
+      },
+      tr: {
+        name: "Kredi Faiz Oranı Hesaplama",
+        description:
+          "Kredi tutarı, aylık taksit ve vadeden faiz oranını hesaplayın. Nominal ve efektif yıllık oranları karşılaştırın, toplam faizi görün.",
+      },
+      vi: {
+        name: "Công cụ tính lãi suất khoản vay",
+        description:
+          "Tính ngược lãi suất từ số tiền vay, khoản trả hàng tháng và thời hạn. So sánh lãi suất danh nghĩa và hiệu dụng hàng năm, xem tổng tiền lãi.",
+      },
+      "zh-CN": {
+        name: "贷款利率反推计算器",
+        description:
+          "根据贷款金额、月供和期限反推利率，比较名义年利率和实际年利率，并查看利息总额。",
+      },
+      "zh-TW": {
+        name: "貸款利率計算機",
+        description:
+          "根據貸款金額、每月還款額和期數反推利率，比較名目年利率與有效年利率，並查看利息總額。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "loan-amortization-calculator",
+      "loan-comparison-calculator",
+      "auto-loan-calculator",
+      "apy-calculator",
+    ],
+  },
+  {
     slug: "loan-payoff-calculator",
     category: "finance",
     icon: "landmark",
@@ -263616,6 +263755,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "loan-payoff-calculator",
       "auto-loan-calculator",
       "monthly-budget-calculator",
+    ],
+  },
+  "loan-interest-rate-calculator": {
+    slug: "loan-interest-rate-calculator",
+    category: "finance",
+    icon: "badge-percent",
+    tags: [
+      "loan interest rate",
+      "reverse loan calculator",
+      "monthly payment",
+      "implied interest rate",
+      "nominal annual rate",
+      "effective annual rate",
+      "RATE function",
+      "car loan",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معدل فائدة القرض",
+        description:
+          "احسب معدل الفائدة من مبلغ القرض والقسط الشهري والمدة. قارن المعدل السنوي الاسمي والفعلي واطّلع على إجمالي الفائدة.",
+      },
+      de: {
+        name: "Kreditzinsrechner",
+        description:
+          "Berechnen Sie den Zinssatz aus Kreditbetrag, Monatsrate und Laufzeit. Vergleichen Sie nominalen und effektiven Jahreszins und sehen Sie die gesamten Zinsen.",
+      },
+      en: {
+        name: "Loan Interest Rate Calculator",
+        description:
+          "Find the interest rate from your loan amount, monthly payment and term. Compare nominal and effective annual rates and see total interest paid.",
+      },
+      es: {
+        name: "Calculadora de interés de préstamo",
+        description:
+          "Calcula el tipo de interés a partir del importe, la cuota mensual y el plazo. Compara las tasas anuales nominal y efectiva y consulta los intereses totales.",
+      },
+      fr: {
+        name: "Calculateur de taux d’intérêt d’emprunt",
+        description:
+          "Calculez le taux d’intérêt à partir du montant emprunté, de la mensualité et de la durée. Comparez les taux annuels nominal et effectif et le total des intérêts.",
+      },
+      he: {
+        name: "מחשבון ריבית הלוואה",
+        description:
+          "חשבו את שיעור הריבית לפי סכום ההלוואה, התשלום החודשי והתקופה. השוו ריבית שנתית נומינלית ואפקטיבית וראו את סך הריבית.",
+      },
+      hi: {
+        name: "लोन ब्याज दर कैलकुलेटर",
+        description:
+          "लोन की राशि, मासिक किस्त और अवधि से ब्याज दर निकालें। नाममात्र और प्रभावी वार्षिक दरों की तुलना करें और कुल ब्याज देखें।",
+      },
+      id: {
+        name: "Kalkulator Suku Bunga Pinjaman",
+        description:
+          "Hitung balik suku bunga dari jumlah pinjaman, angsuran bulanan, dan jangka waktu. Bandingkan bunga nominal dan efektif tahunan serta lihat total bunga.",
+      },
+      it: {
+        name: "Calcolatore del tasso di interesse del prestito",
+        description:
+          "Calcola il tasso di interesse da importo, rata mensile e durata. Confronta i tassi annui nominale ed effettivo e il totale degli interessi.",
+      },
+      ja: {
+        name: "ローン金利逆算ツール",
+        description:
+          "借入額、毎月の返済額、返済期間から金利を逆算。名目年利と実効年利を比較し、利息総額を確認できます。",
+      },
+      ko: {
+        name: "대출 금리 역산 계산기",
+        description:
+          "대출금, 월 상환액, 기간으로 금리를 역산하세요. 명목 연이율과 실효 연이율을 비교하고 총이자를 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kadar Faedah Pinjaman",
+        description:
+          "Kira kadar faedah daripada jumlah pinjaman, bayaran bulanan dan tempoh. Bandingkan kadar nominal dan efektif tahunan serta lihat jumlah faedah.",
+      },
+      nl: {
+        name: "Rente op lening berekenen",
+        description:
+          "Bereken de rente uit het leenbedrag, de maandelijkse betaling en de looptijd. Vergelijk de nominale en effectieve jaarrente en bekijk de totale rente.",
+      },
+      no: {
+        name: "Kalkulator for lånerente",
+        description:
+          "Finn renten ut fra lånebeløp, månedlig betaling og løpetid. Sammenlign nominell og effektiv årlig rente og se samlede renter.",
+      },
+      pl: {
+        name: "Kalkulator oprocentowania kredytu",
+        description:
+          "Oblicz oprocentowanie na podstawie kwoty kredytu, miesięcznej raty i okresu spłaty. Porównaj nominalną i efektywną stopę roczną oraz sprawdź łączne odsetki.",
+      },
+      pt: {
+        name: "Calculadora de taxa de juros de empréstimo",
+        description:
+          "Calcule a taxa de juros a partir do valor emprestado, da prestação mensal e do prazo. Compare as taxas anuais nominal e efetiva e veja os juros totais.",
+      },
+      ru: {
+        name: "Калькулятор процентной ставки по кредиту",
+        description:
+          "Рассчитайте ставку по сумме кредита, ежемесячному платежу и сроку. Сравните номинальную и эффективную годовые ставки и узнайте общую сумму процентов.",
+      },
+      sv: {
+        name: "Kalkylator för låneränta",
+        description:
+          "Beräkna räntan utifrån lånebelopp, månadsbetalning och löptid. Jämför nominell och effektiv årsränta och se den totala räntan.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราดอกเบี้ยเงินกู้",
+        description:
+          "คำนวณย้อนกลับหาอัตราดอกเบี้ยจากยอดกู้ ค่างวดรายเดือน และระยะเวลา เปรียบเทียบอัตราดอกเบี้ยรายปีแบบระบุและแบบแท้จริง พร้อมดูดอกเบี้ยรวม",
+      },
+      tr: {
+        name: "Kredi Faiz Oranı Hesaplama",
+        description:
+          "Kredi tutarı, aylık taksit ve vadeden faiz oranını hesaplayın. Nominal ve efektif yıllık oranları karşılaştırın, toplam faizi görün.",
+      },
+      vi: {
+        name: "Công cụ tính lãi suất khoản vay",
+        description:
+          "Tính ngược lãi suất từ số tiền vay, khoản trả hàng tháng và thời hạn. So sánh lãi suất danh nghĩa và hiệu dụng hàng năm, xem tổng tiền lãi.",
+      },
+      "zh-CN": {
+        name: "贷款利率反推计算器",
+        description:
+          "根据贷款金额、月供和期限反推利率，比较名义年利率和实际年利率，并查看利息总额。",
+      },
+      "zh-TW": {
+        name: "貸款利率計算機",
+        description:
+          "根據貸款金額、每月還款額和期數反推利率，比較名目年利率與有效年利率，並查看利息總額。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "loan-amortization-calculator",
+      "loan-comparison-calculator",
+      "auto-loan-calculator",
+      "apy-calculator",
     ],
   },
   "loan-payoff-calculator": {

@@ -3389,6 +3389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculateur de taux d’intérêt d’emprunt",
+    slug: "loan-interest-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculateur de remboursement anticipé de prêt",
     slug: "loan-payoff-calculator",
   },

@@ -3389,6 +3389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "贷款利率反推计算器",
+    slug: "loan-interest-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "贷款提前还款计算器",
     slug: "loan-payoff-calculator",
   },

@@ -3389,6 +3389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calcolatore del tasso di interesse del prestito",
+    slug: "loan-interest-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Calcolatore di estinzione del prestito",
     slug: "loan-payoff-calculator",
   },

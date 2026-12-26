@@ -1,0 +1,22 @@
+{
+  "quote": "Låneuppgifter",
+  "amount": "Lånebelopp",
+  "payment": "Månadsbetalning",
+  "months": "Antal månader",
+  "hint": "Använd samma valuta för båda beloppen. Ta inte med försäkring och avgifter.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "nominal": "Nominell årsränta",
+  "effective": "Effektiv årsränta",
+  "monthly": "Månadsränta",
+  "interest": "Total ränta",
+  "total": "Totalt återbetalt",
+  "notice": "Förutsätter lika stora betalningar i slutet av varje månad. Långivarens effektiva ränta kan inkludera avgifter.",
+  "empty": "Ange alla tre värdena för att beräkna räntan.",
+  "moneyError": "Ange ett positivt belopp upp till 1 000 000 000 000 med högst två decimaler. Använd inte tusentalsavgränsare.",
+  "termError": "Ange ett heltal från 1 till 600.",
+  "shortfall": "Summan av betalningarna är mindre än lånebeloppet. Kontrollera löptiden, månadsbetalningen eller en eventuell större slutbetalning.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

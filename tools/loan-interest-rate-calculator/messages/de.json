@@ -1,0 +1,22 @@
+{
+  "quote": "Kreditdaten",
+  "amount": "Kreditbetrag",
+  "payment": "Monatliche Rate",
+  "months": "Anzahl der Monate",
+  "hint": "Verwenden Sie für beide Beträge dieselbe Währung. Versicherungen und Gebühren ausschließen.",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "nominal": "Nominaler Jahreszins",
+  "effective": "Effektiver Jahreszins",
+  "monthly": "Monatlicher Zinssatz",
+  "interest": "Zinsen insgesamt",
+  "total": "Gesamtrückzahlung",
+  "notice": "Gleich hohe Zahlungen jeweils am Monatsende werden vorausgesetzt. Der effektive Jahreszins des Kreditgebers kann Gebühren enthalten.",
+  "empty": "Geben Sie alle drei Werte ein, um den Zinssatz zu berechnen.",
+  "moneyError": "Geben Sie einen positiven Betrag bis zu 1.000.000.000.000 mit höchstens zwei Dezimalstellen ein. Keine Tausendertrennzeichen verwenden.",
+  "termError": "Geben Sie eine ganze Zahl von 1 bis 600 ein.",
+  "shortfall": "Die Summe der Zahlungen ist kleiner als der Kreditbetrag. Prüfen Sie Laufzeit, Monatsrate und eine mögliche höhere Schlussrate.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

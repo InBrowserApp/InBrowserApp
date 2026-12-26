@@ -1,0 +1,22 @@
+{
+  "quote": "Rincian pinjaman",
+  "amount": "Jumlah pinjaman",
+  "payment": "Angsuran bulanan",
+  "months": "Jumlah bulan",
+  "hint": "Gunakan mata uang yang sama untuk kedua jumlah. Jangan sertakan asuransi dan biaya.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "nominal": "Suku bunga nominal tahunan",
+  "effective": "Suku bunga efektif tahunan",
+  "monthly": "Suku bunga bulanan",
+  "interest": "Total bunga",
+  "total": "Total pembayaran",
+  "notice": "Diasumsikan angsuran sama dibayar pada akhir setiap bulan. APR pemberi pinjaman dapat mencakup biaya.",
+  "empty": "Masukkan ketiga nilai untuk menghitung suku bunga.",
+  "moneyError": "Masukkan jumlah positif hingga 1 triliun dengan paling banyak dua angka desimal. Jangan gunakan pemisah ribuan.",
+  "termError": "Masukkan bilangan bulat dari 1 sampai 600.",
+  "shortfall": "Total pembayaran kurang dari jumlah pinjaman. Periksa jangka waktu, angsuran bulanan, atau pembayaran terakhir yang lebih besar.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

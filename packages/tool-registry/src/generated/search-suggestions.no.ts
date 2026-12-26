@@ -3389,6 +3389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator for lånerente",
+    slug: "loan-interest-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator for nedbetaling av lån",
     slug: "loan-payoff-calculator",
   },

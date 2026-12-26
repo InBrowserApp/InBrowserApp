@@ -3389,6 +3389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Kadar Faedah Pinjaman",
+    slug: "loan-interest-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Pelunasan Pinjaman",
     slug: "loan-payoff-calculator",
   },

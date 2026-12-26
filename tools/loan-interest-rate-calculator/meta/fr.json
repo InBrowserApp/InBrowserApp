@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de taux d’intérêt d’emprunt",
+  "description": "Calculez le taux d’intérêt à partir du montant emprunté, de la mensualité et de la durée. Comparez les taux annuels nominal et effectif et le total des intérêts."
+}

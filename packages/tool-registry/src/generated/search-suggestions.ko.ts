@@ -3389,6 +3389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "대출 금리 역산 계산기",
+    slug: "loan-interest-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "대출 완납 계산기",
     slug: "loan-payoff-calculator",
   },

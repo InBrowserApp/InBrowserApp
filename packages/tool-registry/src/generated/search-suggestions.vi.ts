@@ -3389,6 +3389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Công cụ tính lãi suất khoản vay",
+    slug: "loan-interest-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Máy tính thời gian trả hết khoản vay",
     slug: "loan-payoff-calculator",
   },

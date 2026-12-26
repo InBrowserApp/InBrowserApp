@@ -850,6 +850,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/loan-amortization-calculator/page"),
   "loan-comparison-calculator": () =>
     import("@tool/loan-comparison-calculator/page"),
+  "loan-interest-rate-calculator": () =>
+    import("@tool/loan-interest-rate-calculator/page"),
   "loan-payoff-calculator": () => import("@tool/loan-payoff-calculator/page"),
   "local-font-book": () => import("@tool/local-font-book/page"),
   "local-network-file-transfer": () =>

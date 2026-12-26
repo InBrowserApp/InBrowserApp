@@ -1,0 +1,22 @@
+{
+  "quote": "Låneopplysninger",
+  "amount": "Lånebeløp",
+  "payment": "Månedlig betaling",
+  "months": "Antall måneder",
+  "hint": "Bruk samme valuta for begge beløpene. Utelat forsikring og gebyrer.",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "nominal": "Nominell årlig rente",
+  "effective": "Effektiv årlig rente",
+  "monthly": "Månedlig rente",
+  "interest": "Samlede renter",
+  "total": "Totalt tilbakebetalt",
+  "notice": "Forutsetter like betalinger ved slutten av hver måned. Långiverens effektive rente kan inkludere gebyrer.",
+  "empty": "Fyll inn alle tre verdiene for å finne renten.",
+  "moneyError": "Skriv inn et positivt beløp på opptil 1 000 000 000 000 med høyst to desimaler. Ikke bruk tusenskilletegn.",
+  "termError": "Skriv inn et heltall fra 1 til 600.",
+  "shortfall": "Summen av betalingene er lavere enn lånebeløpet. Kontroller løpetid, månedsbeløp eller en eventuell større sluttbetaling.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

@@ -3389,6 +3389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Калькулятор процентной ставки по кредиту",
+    slug: "loan-interest-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Калькулятор досрочного погашения кредита",
     slug: "loan-payoff-calculator",
   },

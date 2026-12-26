@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator oprocentowania kredytu",
+  "description": "Oblicz oprocentowanie na podstawie kwoty kredytu, miesięcznej raty i okresu spłaty. Porównaj nominalną i efektywną stopę roczną oraz sprawdź łączne odsetki."
+}

@@ -1,0 +1,22 @@
+{
+  "quote": "Thông tin khoản vay",
+  "amount": "Số tiền vay",
+  "payment": "Khoản trả hàng tháng",
+  "months": "Số tháng",
+  "hint": "Dùng cùng loại tiền cho cả hai số tiền. Không tính bảo hiểm và phí.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "nominal": "Lãi suất danh nghĩa hàng năm",
+  "effective": "Lãi suất hiệu dụng hàng năm",
+  "monthly": "Lãi suất hàng tháng",
+  "interest": "Tổng tiền lãi",
+  "total": "Tổng tiền trả",
+  "notice": "Giả định trả đều vào cuối mỗi tháng. APR của bên cho vay có thể bao gồm phí.",
+  "empty": "Nhập cả ba giá trị để tính lãi suất.",
+  "moneyError": "Nhập số tiền lớn hơn 0 và không quá 1 nghìn tỷ, tối đa hai chữ số thập phân. Không dùng dấu phân cách hàng nghìn.",
+  "termError": "Nhập số nguyên từ 1 đến 600.",
+  "shortfall": "Tổng tiền trả thấp hơn số tiền vay. Kiểm tra thời hạn, khoản trả hàng tháng hoặc khoản trả cuối lớn hơn.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

@@ -3389,6 +3389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة معدل فائدة القرض",
+    slug: "loan-interest-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة السداد المبكر للقرض",
     slug: "loan-payoff-calculator",
   },
