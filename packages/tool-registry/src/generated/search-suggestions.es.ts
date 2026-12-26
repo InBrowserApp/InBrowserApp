@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "Ajustar texto por número de caracteres",
+    slug: "text-wrapper",
+  },
+  {
     category: "audio",
     name: "Editor de TextGrid",
     slug: "textgrid-editor",

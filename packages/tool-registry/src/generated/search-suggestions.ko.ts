@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "글자 수에 맞춰 줄바꿈",
+    slug: "text-wrapper",
+  },
+  {
     category: "audio",
     name: "TextGrid 편집기",
     slug: "textgrid-editor",

@@ -1,0 +1,4 @@
+{
+  "name": "Text Wrapper",
+  "description": "Insert line breaks at 72, 80 or any chosen number of characters per line. Wrap at word boundaries, reflow paragraphs and copy or download plain text."
+}

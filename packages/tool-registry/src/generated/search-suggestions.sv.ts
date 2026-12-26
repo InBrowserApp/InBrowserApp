@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "Radbryt text efter antal tecken",
+    slug: "text-wrapper",
+  },
+  {
     category: "audio",
     name: "TextGrid-redigerare",
     slug: "textgrid-editor",

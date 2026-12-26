@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "גלישת טקסט לפי מספר תווים",
+    slug: "text-wrapper",
+  },
+  {
     category: "audio",
     name: "עורך TextGrid",
     slug: "textgrid-editor",

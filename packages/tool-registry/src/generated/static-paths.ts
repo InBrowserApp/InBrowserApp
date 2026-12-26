@@ -105526,6 +105526,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "text-wrapper",
+    language: "ar",
+  },
+  {
+    slug: "text-wrapper",
+    language: "de",
+  },
+  {
+    slug: "text-wrapper",
+    language: "en",
+  },
+  {
+    slug: "text-wrapper",
+    language: "es",
+  },
+  {
+    slug: "text-wrapper",
+    language: "fr",
+  },
+  {
+    slug: "text-wrapper",
+    language: "he",
+  },
+  {
+    slug: "text-wrapper",
+    language: "hi",
+  },
+  {
+    slug: "text-wrapper",
+    language: "id",
+  },
+  {
+    slug: "text-wrapper",
+    language: "it",
+  },
+  {
+    slug: "text-wrapper",
+    language: "ja",
+  },
+  {
+    slug: "text-wrapper",
+    language: "ko",
+  },
+  {
+    slug: "text-wrapper",
+    language: "ms",
+  },
+  {
+    slug: "text-wrapper",
+    language: "nl",
+  },
+  {
+    slug: "text-wrapper",
+    language: "no",
+  },
+  {
+    slug: "text-wrapper",
+    language: "pl",
+  },
+  {
+    slug: "text-wrapper",
+    language: "pt",
+  },
+  {
+    slug: "text-wrapper",
+    language: "ru",
+  },
+  {
+    slug: "text-wrapper",
+    language: "sv",
+  },
+  {
+    slug: "text-wrapper",
+    language: "th",
+  },
+  {
+    slug: "text-wrapper",
+    language: "tr",
+  },
+  {
+    slug: "text-wrapper",
+    language: "vi",
+  },
+  {
+    slug: "text-wrapper",
+    language: "zh-CN",
+  },
+  {
+    slug: "text-wrapper",
+    language: "zh-TW",
+  },
+  {
     slug: "textgrid-editor",
     language: "ar",
   },

@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "Перенос строк по числу символов",
+    slug: "text-wrapper",
+  },
+  {
     category: "audio",
     name: "Редактор TextGrid",
     slug: "textgrid-editor",

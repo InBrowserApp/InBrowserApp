@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "指定文字数で改行するツール",
+    slug: "text-wrapper",
+  },
+  {
     category: "audio",
     name: "TextGridエディター",
     slug: "textgrid-editor",

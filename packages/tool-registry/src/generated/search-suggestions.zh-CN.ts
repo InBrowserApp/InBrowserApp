@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "按字数自动换行",
+    slug: "text-wrapper",
+  },
+  {
     category: "audio",
     name: "TextGrid 编辑器",
     slug: "textgrid-editor",
