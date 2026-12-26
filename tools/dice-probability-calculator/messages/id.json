@@ -1,0 +1,18 @@
+{
+  "count": "Jumlah dadu",
+  "sides": "Sisi per dadu",
+  "target": "Jumlah target",
+  "range": "Jumlah yang mungkin",
+  "invalid": "Masukkan bilangan bulat dari 0 hingga 9999.",
+  "exact": "Tepat",
+  "atLeast": "Setidaknya",
+  "atMost": "Paling banyak",
+  "distribution": "Distribusi jumlah",
+  "sum": "Jumlah",
+  "ways": "Hasil",
+  "probability": "Probabilitas",
+  "reset": "Reset",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,18 @@
+{
+  "count": "骰子數量",
+  "sides": "每顆骰子的面數",
+  "target": "目標點數總和",
+  "range": "可能的點數總和",
+  "invalid": "請輸入 0 到 9999 之間的整數。",
+  "exact": "恰好",
+  "atLeast": "至少",
+  "atMost": "至多",
+  "distribution": "點數總和分布",
+  "sum": "點數總和",
+  "ways": "結果數",
+  "probability": "機率",
+  "reset": "重設",
+  "copy": "複製結果",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

@@ -1,0 +1,18 @@
+{
+  "count": "Liczba kości",
+  "sides": "Ścian na kości",
+  "target": "Docelowa suma",
+  "range": "Możliwe sumy",
+  "invalid": "Wpisz liczbę całkowitą od 0 do 9999.",
+  "exact": "Dokładnie",
+  "atLeast": "Co najmniej",
+  "atMost": "Co najwyżej",
+  "distribution": "Rozkład sum",
+  "sum": "Suma",
+  "ways": "Wyniki",
+  "probability": "Prawdopodobieństwo",
+  "reset": "Resetuj",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

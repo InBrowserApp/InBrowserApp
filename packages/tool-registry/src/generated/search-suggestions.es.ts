@@ -1583,6 +1583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de probabilidad de dados",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "Lanzador de dados online",
     slug: "dice-roller",

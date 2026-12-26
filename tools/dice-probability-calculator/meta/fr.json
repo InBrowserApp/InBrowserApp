@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de probabilité des dés",
+  "description": "Calculez la probabilité d’obtenir exactement, au moins ou au plus une somme cible. Comparez les sommes grâce aux nombres exacts de résultats et à un graphique de distribution."
+}

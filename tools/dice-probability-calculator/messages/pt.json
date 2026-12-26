@@ -1,0 +1,18 @@
+{
+  "count": "Número de dados",
+  "sides": "Faces por dado",
+  "target": "Soma desejada",
+  "range": "Somas possíveis",
+  "invalid": "Insira um número inteiro de 0 a 9999.",
+  "exact": "Exatamente",
+  "atLeast": "Pelo menos",
+  "atMost": "No máximo",
+  "distribution": "Distribuição das somas",
+  "sum": "Soma",
+  "ways": "Resultados",
+  "probability": "Probabilidade",
+  "reset": "Redefinir",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar"
+}

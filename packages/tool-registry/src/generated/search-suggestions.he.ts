@@ -1583,6 +1583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון הסתברות להטלת קוביות",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "הטלת קוביות אונליין",
     slug: "dice-roller",

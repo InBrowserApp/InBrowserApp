@@ -323,6 +323,7 @@
     "@tool/destination-point-calculator": "workspace:*",
     "@tool/device-information": "workspace:*",
     "@tool/dew-point-calculator": "workspace:*",
+    "@tool/dice-probability-calculator": "workspace:*",
     "@tool/dice-roller": "workspace:*",
     "@tool/dicom-viewer": "workspace:*",
     "@tool/dimensional-weight-calculator": "workspace:*",

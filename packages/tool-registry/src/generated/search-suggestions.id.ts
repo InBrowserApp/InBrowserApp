@@ -1583,6 +1583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Probabilitas Dadu",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "Lempar Dadu Online",
     slug: "dice-roller",

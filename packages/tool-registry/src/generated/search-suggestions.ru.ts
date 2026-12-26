@@ -1583,6 +1583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор вероятности броска костей",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "Бросок кубиков онлайн",
     slug: "dice-roller",

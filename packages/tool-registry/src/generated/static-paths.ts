@@ -29074,6 +29074,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dice-probability-calculator",
+    language: "ar",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "de",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "en",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "es",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "fr",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "he",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "hi",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "id",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "it",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "ja",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "ko",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "ms",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "nl",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "no",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "pl",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "pt",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "ru",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "sv",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "th",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "tr",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "vi",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "dice-probability-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "dice-roller",
     language: "ar",
   },

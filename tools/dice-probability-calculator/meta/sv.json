@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna sannolikhet för tärningskast",
+  "description": "Beräkna sannolikheten att slå exakt, minst eller högst en målsumma. Jämför tärningssummor med exakta antal utfall och ett fördelningsdiagram."
+}

@@ -1583,6 +1583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dew-point-calculator",
   },
   {
+    category: "math",
+    name: "Zar Olasılığı Hesaplayıcı",
+    slug: "dice-probability-calculator",
+  },
+  {
     category: "random",
     name: "Online Zar Atma",
     slug: "dice-roller",

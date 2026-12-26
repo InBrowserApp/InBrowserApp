@@ -1,0 +1,4 @@
+{
+  "name": "Dice Probability Calculator",
+  "description": "Find the probability of rolling exactly, at least or at most a target sum. Compare dice totals with exact outcome counts and a distribution chart."
+}
