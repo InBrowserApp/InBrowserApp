@@ -38,5 +38,6 @@
   "none": "Tiada nilai yang tinggal. Sertakan nilai kosong atau ubah lajur yang dikekalkan.",
   "rows": "Baris output",
   "preview": "Memaparkan 20 baris pertama.",
-  "warning": "Apostrof ditambah sebelum kemungkinan formula apabila menyalin atau memuat turun."
+  "warning": "Apostrof ditambah sebelum kemungkinan formula apabila menyalin atau memuat turun.",
+  "exportCollision": "Selepas apostrof ditambah untuk menghalang pelaksanaan formula, beberapa nama lajur menjadi sama. Namakan semula lajur yang bercanggah."
 }

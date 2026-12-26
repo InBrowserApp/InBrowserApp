@@ -38,5 +38,6 @@
   "none": "Inga värden återstår. Ta med tomma värden eller ändra vilka kolumner som behålls.",
   "rows": "Resultatrader",
   "preview": "De första 20 raderna visas.",
-  "warning": "En apostrof läggs till före möjliga formler vid kopiering eller nedladdning."
+  "warning": "En apostrof läggs till före möjliga formler vid kopiering eller nedladdning.",
+  "exportCollision": "När apostrofer läggs till för att förhindra att formler körs blir vissa kolumnnamn identiska. Byt namn på de berörda kolumnerna."
 }

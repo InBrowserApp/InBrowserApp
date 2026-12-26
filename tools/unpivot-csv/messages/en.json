@@ -38,5 +38,6 @@
   "none": "No values remain. Include empty values or change the columns you keep.",
   "rows": "Output rows",
   "preview": "Showing the first 20 rows.",
-  "warning": "An apostrophe is added before potential formulas when copying or downloading."
+  "warning": "An apostrophe is added before potential formulas when copying or downloading.",
+  "exportCollision": "Some column names collide after adding apostrophes to prevent formula execution. Rename the conflicting columns."
 }

@@ -38,5 +38,6 @@
   "none": "Er blijven geen waarden over. Neem lege waarden op of wijzig de behouden kolommen.",
   "rows": "Uitvoerrijen",
   "preview": "De eerste 20 rijen worden weergegeven.",
-  "warning": "Bij kopiëren of downloaden wordt een apostrof voor mogelijke formules geplaatst."
+  "warning": "Bij kopiëren of downloaden wordt een apostrof voor mogelijke formules geplaatst.",
+  "exportCollision": "Na toevoeging van apostrofs om formules te blokkeren zijn sommige kolomnamen gelijk. Hernoem de conflicterende kolommen."
 }

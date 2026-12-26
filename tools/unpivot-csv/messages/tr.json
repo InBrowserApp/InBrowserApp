@@ -38,5 +38,6 @@
   "none": "Hiç değer kalmadı. Boş değerleri dahil edin veya korunan sütunları değiştirin.",
   "rows": "Çıktı satırları",
   "preview": "İlk 20 satır gösteriliyor.",
-  "warning": "Kopyalama veya indirme sırasında olası formüllerin önüne kesme işareti eklenir."
+  "warning": "Kopyalama veya indirme sırasında olası formüllerin önüne kesme işareti eklenir.",
+  "exportCollision": "Formüllerin çalışmasını önlemek için kesme işareti eklendiğinde bazı sütun adları aynı oluyor. Çakışan sütunları yeniden adlandırın."
 }

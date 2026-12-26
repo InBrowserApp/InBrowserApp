@@ -38,5 +38,6 @@
   "none": "No quedan valores. Incluye los valores vacíos o cambia las columnas que conservas.",
   "rows": "Filas de salida",
   "preview": "Se muestran las primeras 20 filas.",
-  "warning": "Se añade un apóstrofo delante de las posibles fórmulas al copiar o descargar."
+  "warning": "Se añade un apóstrofo delante de las posibles fórmulas al copiar o descargar.",
+  "exportCollision": "Al añadir apóstrofos para impedir la ejecución de fórmulas, algunos nombres de columna coinciden. Cambia el nombre de las columnas afectadas."
 }

@@ -55,7 +55,7 @@ test("checks header shape, output names and empty selections", () => {
     [[" "], ["1"]],
   ])
     expect(headers(data)).toBeNull()
-  expect(unpivot(records, [0], "=foo", "'=foo", false).error).toBe("collision")
+
   expect(unpivot(records, [0], "ID", "V", false).error).toBe("collision")
   expect(unpivot(records, [0], "K", "  ", false).error).toBe("collision")
   expect(unpivot(records, [0, 1, 2, 3], "K", "V", false).error).toBe("allKept")
@@ -71,6 +71,18 @@ test("checks header shape, output names and empty selections", () => {
       true
     ).error
   ).toBe("none")
+})
+test("keeps exported headers and attribute labels distinct within each group", () => {
+  const data = [
+    ["ID", "=foo", "'=foo"],
+    ["1", "2", "3"],
+  ]
+  expect(unpivot(data, [0], "K", "V", false).error).toBe("exportCollision")
+  expect(unpivot(data, [1, 2], "K", "V", false).error).toBe("exportCollision")
+  expect(unpivot(records, [0], "=foo", "'=foo", false).error).toBe(
+    "exportCollision"
+  )
+  expect(unpivot(data, [1], "K", "V", false).table).toHaveLength(3)
 })
 test("bounds expansion of long labels and repeated identifier columns", () => {
   const names = Array.from({ length: 100 }, (_, i) => String(i))

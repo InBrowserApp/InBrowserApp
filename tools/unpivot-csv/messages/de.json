@@ -38,5 +38,6 @@
   "none": "Es bleiben keine Werte übrig. Schließe leere Werte ein oder ändere die beibehaltenen Spalten.",
   "rows": "Ausgabezeilen",
   "preview": "Die ersten 20 Zeilen werden angezeigt.",
-  "warning": "Beim Kopieren oder Herunterladen wird möglichen Formeln ein Apostroph vorangestellt."
+  "warning": "Beim Kopieren oder Herunterladen wird möglichen Formeln ein Apostroph vorangestellt.",
+  "exportCollision": "Nach dem Hinzufügen von Apostrophen zum Schutz vor Formeln sind einige Spaltennamen doppelt. Benenne die betroffenen Spalten um."
 }

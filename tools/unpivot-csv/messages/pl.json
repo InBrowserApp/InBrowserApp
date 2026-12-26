@@ -38,5 +38,6 @@
   "none": "Nie pozostały żadne wartości. Uwzględnij puste wartości lub zmień zachowane kolumny.",
   "rows": "Wiersze wynikowe",
   "preview": "Wyświetlanie pierwszych 20 wierszy.",
-  "warning": "Podczas kopiowania lub pobierania przed potencjalnymi formułami dodawany jest apostrof."
+  "warning": "Podczas kopiowania lub pobierania przed potencjalnymi formułami dodawany jest apostrof.",
+  "exportCollision": "Po dodaniu apostrofów zapobiegających wykonywaniu formuł niektóre nazwy kolumn są takie same. Zmień nazwy kolidujących kolumn."
 }

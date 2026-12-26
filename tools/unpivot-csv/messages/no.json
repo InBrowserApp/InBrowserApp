@@ -38,5 +38,6 @@
   "none": "Ingen verdier gjenstår. Ta med tomme verdier eller endre kolonnene du beholder.",
   "rows": "Utdatarekker",
   "preview": "Viser de første 20 radene.",
-  "warning": "En apostrof legges til foran mulige formler ved kopiering eller nedlasting."
+  "warning": "En apostrof legges til foran mulige formler ved kopiering eller nedlasting.",
+  "exportCollision": "Når apostrofer legges til for å hindre kjøring av formler, blir noen kolonnenavn like. Gi de aktuelle kolonnene nye navn."
 }

@@ -38,5 +38,6 @@
   "none": "Không còn giá trị nào. Hãy bao gồm giá trị trống hoặc thay đổi các cột được giữ.",
   "rows": "Số hàng đầu ra",
   "preview": "Đang hiển thị 20 hàng đầu tiên.",
-  "warning": "Dấu nháy đơn được thêm trước các giá trị có thể là công thức khi sao chép hoặc tải xuống."
+  "warning": "Dấu nháy đơn được thêm trước các giá trị có thể là công thức khi sao chép hoặc tải xuống.",
+  "exportCollision": "Sau khi thêm dấu nháy đơn để ngăn công thức chạy, một số tên cột bị trùng. Hãy đổi tên các cột trùng nhau."
 }

@@ -38,5 +38,6 @@
   "none": "Non rimangono valori. Includi i valori vuoti o modifica le colonne mantenute.",
   "rows": "Righe risultanti",
   "preview": "Sono mostrate le prime 20 righe.",
-  "warning": "Durante la copia o il download viene aggiunto un apostrofo prima delle possibili formule."
+  "warning": "Durante la copia o il download viene aggiunto un apostrofo prima delle possibili formule.",
+  "exportCollision": "Dopo l’aggiunta degli apostrofi per impedire l’esecuzione di formule, alcuni nomi di colonna coincidono. Rinomina le colonne interessate."
 }

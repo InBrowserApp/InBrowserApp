@@ -38,5 +38,6 @@
   "none": "Tidak ada nilai yang tersisa. Sertakan nilai kosong atau ubah kolom yang dipertahankan.",
   "rows": "Baris hasil",
   "preview": "Menampilkan 20 baris pertama.",
-  "warning": "Apostrof ditambahkan di depan kemungkinan rumus saat menyalin atau mengunduh."
+  "warning": "Apostrof ditambahkan di depan kemungkinan rumus saat menyalin atau mengunduh.",
+  "exportCollision": "Setelah apostrof ditambahkan untuk mencegah eksekusi rumus, beberapa nama kolom menjadi sama. Ubah nama kolom yang bertabrakan."
 }

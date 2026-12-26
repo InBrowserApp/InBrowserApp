@@ -38,5 +38,6 @@
   "none": "Não restam valores. Inclua os valores vazios ou altere as colunas mantidas.",
   "rows": "Linhas de saída",
   "preview": "A mostrar as primeiras 20 linhas.",
-  "warning": "É adicionado um apóstrofo antes de possíveis fórmulas ao copiar ou descarregar."
+  "warning": "É adicionado um apóstrofo antes de possíveis fórmulas ao copiar ou descarregar.",
+  "exportCollision": "Após adicionar apóstrofos para impedir a execução de fórmulas, alguns nomes de coluna ficam duplicados. Renomeie as colunas em conflito."
 }

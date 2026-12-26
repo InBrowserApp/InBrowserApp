@@ -21,8 +21,12 @@ export function unpivot(
   const measures = names.map((_, i) => i).filter((i) => !keep.includes(i))
   if (!measures.length) return { error: "allKept" as const }
   const header = [...ids.map((i) => names[i]!), attribute.trim(), value.trim()]
-  if (!unique(header) || !unique(header.map(protect)))
-    return { error: "collision" as const }
+  if (!unique(header)) return { error: "collision" as const }
+  if (
+    !unique(header.map(protect)) ||
+    !unique(measures.map((i) => protect(names[i]!)))
+  )
+    return { error: "exportCollision" as const }
 
   const table = [header]
   let characters = header.join("").length

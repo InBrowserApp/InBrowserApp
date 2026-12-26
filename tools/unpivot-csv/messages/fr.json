@@ -38,5 +38,6 @@
   "none": "Aucune valeur ne subsiste. Incluez les valeurs vides ou modifiez les colonnes conservées.",
   "rows": "Lignes produites",
   "preview": "Affichage des 20 premières lignes.",
-  "warning": "Une apostrophe est ajoutée devant les formules potentielles lors de la copie ou du téléchargement."
+  "warning": "Une apostrophe est ajoutée devant les formules potentielles lors de la copie ou du téléchargement.",
+  "exportCollision": "Après l’ajout d’apostrophes pour empêcher l’exécution de formules, certains noms de colonnes sont identiques. Renommez les colonnes concernées."
 }
