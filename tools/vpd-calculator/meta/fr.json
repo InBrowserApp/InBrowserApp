@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de VPD",
+  "description": "Calculez le déficit de pression de vapeur (VPD) en kPa selon la température et l’humidité relative de l’air. Ajoutez la température de la feuille pour comparer les deux valeurs."
+}

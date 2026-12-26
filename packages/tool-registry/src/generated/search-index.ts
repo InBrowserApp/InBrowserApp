@@ -164953,6 +164953,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "vpd-calculator",
+    category: "science",
+    icon: "sprout",
+    tags: [
+      "VPD calculator",
+      "vapor pressure deficit",
+      "vapour pressure deficit",
+      "leaf VPD",
+      "air VPD",
+      "relative humidity",
+      "saturation vapor pressure",
+      "greenhouse",
+      "kPa",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة عجز ضغط البخار VPD",
+        description:
+          "احسب عجز ضغط البخار بالكيلوباسكال من حرارة الهواء والرطوبة النسبية. أضف حرارة الورقة لمقارنة عجز الورقة والهواء بالدرجة المئوية أو فهرنهايت.",
+      },
+      de: {
+        name: "VPD-Rechner",
+        description:
+          "Berechne das Dampfdruckdefizit (VPD) der Luft in kPa aus Temperatur und relativer Luftfeuchte. Gib die Blatttemperatur ein, um den Wert am Blatt zu vergleichen.",
+      },
+      en: {
+        name: "VPD Calculator",
+        description:
+          "Calculate vapor pressure deficit (VPD) in kPa from air temperature and relative humidity. Add a leaf temperature to compare leaf and air VPD in °C or °F.",
+      },
+      es: {
+        name: "Calculadora de VPD",
+        description:
+          "Calcula el déficit de presión de vapor (VPD) en kPa a partir de la temperatura del aire y la humedad relativa. Añade la temperatura de la hoja en °C o °F para comparar ambos valores.",
+      },
+      fr: {
+        name: "Calculateur de VPD",
+        description:
+          "Calculez le déficit de pression de vapeur (VPD) en kPa selon la température et l’humidité relative de l’air. Ajoutez la température de la feuille pour comparer les deux valeurs.",
+      },
+      he: {
+        name: "מחשבון גירעון לחץ אדים VPD",
+        description:
+          "חשבו גירעון לחץ אדים בקילו־פסקל מטמפרטורת האוויר והלחות היחסית. הוסיפו טמפרטורת עלה להשוואה בין העלה לאוויר במעלות צלזיוס או פרנהייט.",
+      },
+      hi: {
+        name: "VPD कैलकुलेटर",
+        description:
+          "हवा के तापमान और सापेक्ष आर्द्रता से वाष्प दाब घाटा (VPD) kPa में निकालें। पत्ती का तापमान जोड़कर °C या °F में पत्ती और हवा के VPD की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator VPD Tanaman",
+        description:
+          "Hitung defisit tekanan uap (VPD) dari suhu dan kelembapan relatif. Tambahkan suhu daun untuk membandingkan VPD dalam kPa.",
+      },
+      it: {
+        name: "Calcolatore VPD",
+        description:
+          "Calcola il deficit di pressione di vapore (VPD) in kPa da temperatura dell’aria e umidità relativa. Aggiungi la temperatura della foglia in °C o °F per confrontare i due valori.",
+      },
+      ja: {
+        name: "VPD（飽差）計算機",
+        description:
+          "気温と相対湿度からVPD（飽差）をkPaで計算。葉温を追加して気温基準と葉温基準の値を比較できます。",
+      },
+      ko: {
+        name: "VPD 증기압 부족분 계산기",
+        description:
+          "기온과 상대습도로 증기압 부족분(VPD)을 kPa로 계산하고, 잎 온도를 추가해 공기와 잎 기준 VPD를 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator VPD Tumbuhan",
+        description:
+          "Kira defisit tekanan wap (VPD) daripada suhu udara dan kelembapan relatif. Tambahkan suhu daun untuk membandingkan VPD dalam kPa.",
+      },
+      nl: {
+        name: "VPD-calculator",
+        description:
+          "Bereken het dampdruktekort (VPD) in kPa uit luchttemperatuur en relatieve luchtvochtigheid. Voeg een bladtemperatuur in °C of °F toe om blad- en lucht-VPD te vergelijken.",
+      },
+      no: {
+        name: "VPD-kalkulator",
+        description:
+          "Beregn damptrykkunderskudd (VPD) i kPa fra lufttemperatur og relativ luftfuktighet. Legg til bladtemperatur i °C eller °F for å sammenligne bladets og luftens VPD.",
+      },
+      pl: {
+        name: "Kalkulator VPD",
+        description:
+          "Oblicz deficyt ciśnienia pary wodnej (VPD) w kPa z temperatury powietrza i wilgotności względnej. Dodaj temperaturę liścia, aby porównać VPD liścia i powietrza w °C lub °F.",
+      },
+      pt: {
+        name: "Calculadora de VPD",
+        description:
+          "Calcule o déficit de pressão de vapor (VPD) em kPa a partir da temperatura do ar e da umidade relativa. Adicione a temperatura da folha em °C ou °F para comparar os valores.",
+      },
+      ru: {
+        name: "Калькулятор VPD",
+        description:
+          "Рассчитайте дефицит давления водяного пара (VPD) в кПа по температуре воздуха и относительной влажности. Добавьте температуру листа для сравнения VPD листа и воздуха в °C или °F.",
+      },
+      sv: {
+        name: "VPD-kalkylator",
+        description:
+          "Beräkna ångtrycksunderskott (VPD) i kPa från lufttemperatur och relativ luftfuktighet. Lägg till bladtemperatur i °C eller °F för att jämföra bladets och luftens VPD.",
+      },
+      th: {
+        name: "เครื่องคำนวณ VPD ความต่างความดันไอ",
+        description:
+          "คำนวณ VPD จากอุณหภูมิอากาศและความชื้นสัมพัทธ์ เพิ่มอุณหภูมิใบเพื่อเปรียบเทียบค่าในหน่วย kPa",
+      },
+      tr: {
+        name: "VPD Hesaplayıcı",
+        description:
+          "Hava sıcaklığı ve bağıl nemden buhar basıncı açığını (VPD) kPa cinsinden hesaplayın. Yaprak sıcaklığını ekleyerek hava ve yaprak VPD değerlerini °C veya °F ile karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính VPD cho cây trồng",
+        description:
+          "Tính độ thiếu hụt áp suất hơi VPD từ nhiệt độ và độ ẩm tương đối; thêm nhiệt độ lá để so sánh VPD theo kPa.",
+      },
+      "zh-CN": {
+        name: "VPD 水汽压差计算器",
+        description:
+          "输入气温和相对湿度，计算空气饱和水汽压差（VPD），单位为 kPa。还可输入实测叶温，对比叶片与空气的 VPD。支持摄氏度和华氏度。",
+      },
+      "zh-TW": {
+        name: "VPD 飽和水氣壓差計算機",
+        description:
+          "依氣溫與相對濕度計算 VPD（kPa）；加入葉溫後，可比較空氣與葉片 VPD，支援 °C 和 °F。",
+      },
+    },
+  },
+  {
     slug: "waist-to-height-ratio-calculator",
     category: "math",
     icon: "ruler",

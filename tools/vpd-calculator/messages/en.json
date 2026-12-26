@@ -1,0 +1,20 @@
+{
+  "readings": "Measurements",
+  "air": "Air temperature",
+  "unit": "Temperature unit",
+  "humidity": "Relative humidity",
+  "leaf": "Leaf temperature (optional)",
+  "temperatureError": "Enter a temperature from 0 to 60 °C or 32 to 140 °F.",
+  "humidityError": "Enter a percentage from 0 to 100.",
+  "clear": "Clear",
+  "example": "Load example",
+  "result": "Air VPD",
+  "actual": "Actual vapor pressure",
+  "difference": "Leaf VPD",
+  "hint": "Add a measured leaf temperature to compare leaf and air VPD.",
+  "condensation": "Moisture may condense on the leaf.",
+  "missing": "Enter air temperature and relative humidity to calculate VPD.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

@@ -1,0 +1,20 @@
+{
+  "readings": "測定値",
+  "air": "気温",
+  "unit": "温度の単位",
+  "humidity": "相対湿度",
+  "leaf": "葉温（任意）",
+  "temperatureError": "0～60 °Cまたは32～140 °Fの温度を入力してください。",
+  "humidityError": "0～100の割合を入力してください。",
+  "clear": "クリア",
+  "example": "入力例を表示",
+  "result": "気温基準のVPD",
+  "actual": "実際の水蒸気圧",
+  "difference": "葉温基準のVPD",
+  "hint": "測定した葉温を入力すると、葉温基準と気温基準のVPDを比較できます。",
+  "condensation": "葉に結露する可能性があります。",
+  "missing": "気温と相対湿度を入力してVPDを計算してください。",
+  "copy": "結果をコピー",
+  "copied": "コピーしました",
+  "failed": "コピーできませんでした"
+}

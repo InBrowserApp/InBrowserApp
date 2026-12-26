@@ -1,0 +1,20 @@
+{
+  "readings": "测量值",
+  "air": "气温",
+  "unit": "温度单位",
+  "humidity": "相对湿度",
+  "leaf": "叶温（选填）",
+  "temperatureError": "请输入 0 至 60 °C 或 32 至 140 °F 之间的温度。",
+  "humidityError": "请输入 0 到 100 之间的百分数。",
+  "clear": "清空",
+  "example": "载入示例",
+  "result": "空气 VPD",
+  "actual": "实际水汽压",
+  "difference": "叶片 VPD",
+  "hint": "输入实测叶温，即可对比叶片与空气的 VPD。",
+  "condensation": "叶面可能结露。",
+  "missing": "请输入气温和相对湿度以计算 VPD。",
+  "copy": "复制结果",
+  "copied": "已复制",
+  "failed": "复制失败"
+}

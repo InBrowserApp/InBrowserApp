@@ -6343,6 +6343,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "science",
+    name: "VPD 증기압 부족분 계산기",
+    slug: "vpd-calculator",
+  },
+  {
     category: "math",
     name: "키 대비 허리둘레 비율 계산기",
     slug: "waist-to-height-ratio-calculator",

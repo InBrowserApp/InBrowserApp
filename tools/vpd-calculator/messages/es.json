@@ -1,0 +1,20 @@
+{
+  "readings": "Mediciones",
+  "air": "Temperatura del aire",
+  "unit": "Unidad de temperatura",
+  "humidity": "Humedad relativa",
+  "leaf": "Temperatura de la hoja (opcional)",
+  "temperatureError": "Introduce una temperatura entre 0 y 60 °C o entre 32 y 140 °F.",
+  "humidityError": "Introduce un porcentaje entre 0 y 100.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "result": "VPD del aire",
+  "actual": "Presión de vapor real",
+  "difference": "VPD de la hoja",
+  "hint": "Añade una temperatura de hoja medida para comparar el VPD de la hoja y del aire.",
+  "condensation": "La humedad puede condensarse en la hoja.",
+  "missing": "Introduce la temperatura del aire y la humedad relativa para calcular el VPD.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

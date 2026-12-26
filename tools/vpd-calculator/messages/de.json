@@ -1,0 +1,20 @@
+{
+  "readings": "Messwerte",
+  "air": "Lufttemperatur",
+  "unit": "Temperatureinheit",
+  "humidity": "Relative Luftfeuchte",
+  "leaf": "Blatttemperatur (optional)",
+  "temperatureError": "Gib eine Temperatur von 0 bis 60 °C oder 32 bis 140 °F ein.",
+  "humidityError": "Gib einen Prozentwert von 0 bis 100 ein.",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "result": "VPD der Luft",
+  "actual": "Tatsächlicher Dampfdruck",
+  "difference": "VPD am Blatt",
+  "hint": "Gib die gemessene Blatttemperatur ein, um das VPD am Blatt mit dem der Luft zu vergleichen.",
+  "condensation": "Auf dem Blatt kann sich Tau bilden.",
+  "missing": "Gib Lufttemperatur und relative Luftfeuchte ein, um das VPD zu berechnen.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

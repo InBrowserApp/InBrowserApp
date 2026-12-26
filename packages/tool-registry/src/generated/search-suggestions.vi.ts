@@ -6343,6 +6343,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "science",
+    name: "Công cụ tính VPD cho cây trồng",
+    slug: "vpd-calculator",
+  },
+  {
     category: "math",
     name: "Công cụ tính tỷ lệ vòng eo trên chiều cao",
     slug: "waist-to-height-ratio-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "VPD-kalkulator",
+  "description": "Beregn damptrykkunderskudd (VPD) i kPa fra lufttemperatur og relativ luftfuktighet. Legg til bladtemperatur i °C eller °F for å sammenligne bladets og luftens VPD."
+}

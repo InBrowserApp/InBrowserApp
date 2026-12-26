@@ -1,0 +1,4 @@
+{
+  "name": "VPD-calculator",
+  "description": "Bereken het dampdruktekort (VPD) in kPa uit luchttemperatuur en relatieve luchtvochtigheid. Voeg een bladtemperatuur in °C of °F toe om blad- en lucht-VPD te vergelijken."
+}

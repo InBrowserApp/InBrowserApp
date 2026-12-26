@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator VPD",
+  "description": "Oblicz deficyt ciśnienia pary wodnej (VPD) w kPa z temperatury powietrza i wilgotności względnej. Dodaj temperaturę liścia, aby porównać VPD liścia i powietrza w °C lub °F."
+}

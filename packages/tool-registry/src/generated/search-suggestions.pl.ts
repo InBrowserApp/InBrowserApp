@@ -6343,6 +6343,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator VPD",
+    slug: "vpd-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator stosunku obwodu talii do wzrostu",
     slug: "waist-to-height-ratio-calculator",

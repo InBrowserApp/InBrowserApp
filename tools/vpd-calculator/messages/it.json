@@ -1,0 +1,20 @@
+{
+  "readings": "Misurazioni",
+  "air": "Temperatura dell’aria",
+  "unit": "Unità di temperatura",
+  "humidity": "Umidità relativa",
+  "leaf": "Temperatura della foglia (facoltativa)",
+  "temperatureError": "Inserisci una temperatura da 0 a 60 °C o da 32 a 140 °F.",
+  "humidityError": "Inserisci una percentuale da 0 a 100.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "result": "VPD dell’aria",
+  "actual": "Pressione di vapore effettiva",
+  "difference": "VPD della foglia",
+  "hint": "Aggiungi una temperatura fogliare misurata per confrontare il VPD della foglia e dell’aria.",
+  "condensation": "L’umidità può condensare sulla foglia.",
+  "missing": "Inserisci temperatura dell’aria e umidità relativa per calcolare il VPD.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

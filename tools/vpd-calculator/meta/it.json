@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore VPD",
+  "description": "Calcola il deficit di pressione di vapore (VPD) in kPa da temperatura dell’aria e umidità relativa. Aggiungi la temperatura della foglia in °C o °F per confrontare i due valori."
+}

@@ -6343,6 +6343,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volume-calculator",
   },
   {
+    category: "science",
+    name: "حاسبة عجز ضغط البخار VPD",
+    slug: "vpd-calculator",
+  },
+  {
     category: "math",
     name: "حاسبة نسبة محيط الخصر إلى الطول",
     slug: "waist-to-height-ratio-calculator",
