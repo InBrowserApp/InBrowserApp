@@ -171,6 +171,8 @@ test("previews the original without removing the chosen effect from export", asy
   encode.mockResolvedValueOnce(null)
   fireEvent.click(save)
   await screen.findByText(m.saveError)
+  for (const [canvas] of encode.mock.calls)
+    expect([canvas.width, canvas.height]).toEqual([0, 0])
   fireEvent.click(screen.getByText(m.reset))
   expect(gradient).toHaveBeenLastCalledWith(
     0.5,

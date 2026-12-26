@@ -109,7 +109,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "Ajouter une vignette à une photo",
+    name: "Ajouter un effet de vignettage à une photo",
     slug: "add-vignette-to-photo",
   },
   {

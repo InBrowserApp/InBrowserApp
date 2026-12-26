@@ -2784,9 +2784,9 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Oscurece o aclara los bordes de una foto con una viñeta suave. Mueve el centro, ajusta intensidad y tamaño y descarga un PNG a tamaño completo.",
       },
       fr: {
-        name: "Ajouter une vignette à une photo",
+        name: "Ajouter un effet de vignettage à une photo",
         description:
-          "Assombrissez ou éclaircissez les bords d’une photo avec une vignette douce. Déplacez le centre, réglez intensité et taille et téléchargez un PNG en taille réelle.",
+          "Assombrissez ou éclaircissez les bords de votre photo. Réglez le centre et l’intensité du vignettage, puis téléchargez le PNG au format d’origine.",
       },
       he: {
         name: "הוספת וינייטה לתמונה",

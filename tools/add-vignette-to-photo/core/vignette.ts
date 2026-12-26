@@ -1,3 +1,4 @@
+import { createCanvas, encodePng } from "@workspace/raster-image/png-tiles"
 import type { LoadedImageSource } from "@workspace/raster-image/browser-canvas"
 
 export const defaults = { light: false, strength: 55, size: 40, x: 50, y: 50 }
@@ -33,4 +34,18 @@ export function draw(
   ctx.fillStyle = gradient
   ctx.fillRect(0, 0, 1, 1)
   ctx.restore()
+}
+
+export async function renderPng(
+  photo: LoadedImageSource,
+  settings: typeof defaults
+) {
+  const { canvas, context } = createCanvas(photo)
+  try {
+    draw(context, photo, settings)
+    return await encodePng(canvas)
+  } finally {
+    canvas.width = 0
+    canvas.height = 0
+  }
 }

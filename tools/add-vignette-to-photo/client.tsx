@@ -8,8 +8,7 @@ import {
   loadStillPhotoSource,
   type LoadedImageSource,
 } from "@workspace/raster-image/browser-canvas"
-import { createCanvas, encodePng } from "@workspace/raster-image/png-tiles"
-import { defaults, fits, draw } from "./core/vignette"
+import { defaults, fits, draw, renderPng } from "./core/vignette"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 type Photo = LoadedImageSource & { name: string; id: number }
@@ -110,7 +109,7 @@ function Editor({
 }) {
   const canvas = useRef<HTMLCanvasElement>(null)
   const [settings, set] = useState(defaults)
-  const [original, compare] = useState(false)
+  const [adjusted, setAdjusted] = useState(true)
   const [failed, setFailed] = useState(false)
   const [state, setState] = useState<"saving" | "saveError" | null>(null)
   const { width, height } = photo
@@ -119,23 +118,21 @@ function Editor({
   const saving = state === "saving"
   useLayoutEffect(() => {
     try {
-      draw(canvas.current!.getContext("2d")!, photo, original ? null : settings)
+      draw(canvas.current!.getContext("2d")!, photo, adjusted ? settings : null)
       setFailed(false)
     } catch {
       setFailed(true)
     }
-  }, [photo, settings, original])
+  }, [photo, settings, adjusted])
   function edit(change: Partial<typeof defaults>) {
     set({ ...settings, ...change })
-    compare(false)
+    setAdjusted(true)
     setState(null)
   }
   async function save() {
     setState("saving")
     try {
-      const { canvas, context } = createCanvas(photo)
-      draw(context, photo, settings)
-      const blob = await encodePng(canvas)
+      const blob = await renderPng(photo, settings)
       const suffix = "-vignette.png"
       downloadBlob(
         blob,
@@ -156,7 +153,11 @@ function Editor({
     choose: (next: boolean) => void
   ) {
     return (
-      <div className="flex max-w-full gap-1 rounded-lg bg-muted p-1">
+      <div
+        role="group"
+        aria-label={first + " / " + second}
+        className="flex max-w-full gap-1 rounded-lg bg-muted p-1"
+      >
         {[first, second].map((label, i) => (
           <Button
             type="button"
@@ -176,7 +177,7 @@ function Editor({
     <div className="grid min-w-0 gap-4 md:grid-cols-[minmax(0,1fr)_minmax(17rem,32%)]">
       <div className="grid min-w-0 content-start gap-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          {choices(m.original, m.adjusted, !original, (v) => compare(!v))}
+          {choices(m.original, m.adjusted, adjusted, setAdjusted)}
           <bdi dir="ltr" className="text-sm text-muted-foreground">
             {width} × {height} px
           </bdi>
@@ -187,7 +188,7 @@ function Editor({
             width={Math.max(1, Math.round(width * scale))}
             height={Math.max(1, Math.round(height * scale))}
             role="img"
-            aria-label={original ? m.original : m.adjusted}
+            aria-label={adjusted ? m.adjusted : m.original}
             className="block h-auto max-h-[36svh] max-w-full cursor-crosshair md:max-h-[32rem]"
             onPointerUp={(e) => {
               if (saving || e.button !== 0) return
