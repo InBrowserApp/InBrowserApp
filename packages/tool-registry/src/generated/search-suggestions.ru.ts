@@ -683,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "Пустые схемы аккордов и грифа гитары",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "Обозреватель Bluetooth LE",
     slug: "bluetooth-le-explorer",

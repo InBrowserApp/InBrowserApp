@@ -683,6 +683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "Grilles d’accords et manches de guitare vierges",
+    slug: "blank-guitar-diagrams",
+  },
+  {
     category: "developer",
     name: "Explorateur Bluetooth LE",
     slug: "bluetooth-le-explorer",
