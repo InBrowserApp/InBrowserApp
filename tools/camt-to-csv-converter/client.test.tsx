@@ -162,3 +162,29 @@ test("falls back to remittance details or a dash for missing optional fields", a
   click(m.download)
   expect(vi.mocked(downloadBlob).mock.calls[0]![1]).toBe("transactions.csv")
 })
+test("uses each payment direction for names but exports the net entry amount once", () => {
+  const batch = example.replace(
+    "</TxDtls>",
+    `</TxDtls><TxDtls>
+ <CdtDbtInd>DBIT</CdtDbtInd>
+ <RltdPties><Dbtr><Nm>My Company</Nm></Dbtr><Cdtr><Nm>Supplier</Nm></Cdtr></RltdPties>
+ </TxDtls>`
+  )
+  const rows = parseStatement(batch)
+  if (typeof rows === "string") throw new Error(rows)
+  expect(rows).toHaveLength(2)
+  expect(rows[0]).toMatchObject({
+    party: "Maple Studio · Supplier",
+    amount: "1250.00",
+  })
+  expect(parseStatement(batch.replace("DBIT", "BAD"))).toBe("invalid")
+})
+test("guards formula prefixes after alternate separators without changing debits", async () => {
+  const rows = parseStatement(
+    example.replace("Supplies", "\u200b=1; +2;@a\t-3")
+  )
+  if (typeof rows === "string") throw new Error(rows)
+  const content = await csv(rows, m).text()
+  expect(content).toContain("'\u200b=1;' +2;'@a\t'-3")
+  expect(content).toContain(",-48.75,")
+})

@@ -69,11 +69,13 @@ export function parseStatement(xml: string): Entry[] | Problem {
       )
         return "invalid"
       const debit = direction === "DBIT"
-      const party = debit ? "Cdtr" : "Dbtr"
       const names: string[] = [],
         details: string[] = []
       for (const group of children(entry, "NtryDtls")) {
         for (const tx of children(group, "TxDtls")) {
+          const side = text(tx, "CdtDbtInd") || direction
+          if (side !== "CRDT" && side !== "DBIT") return "invalid"
+          const party = side === "DBIT" ? "Cdtr" : "Dbtr"
           names.push(
             text(tx, "RltdPties", party, "Pty", "Nm") ||
               text(tx, "RltdPties", party, "Nm")
@@ -112,10 +114,17 @@ export async function readCamt(file: File) {
   return typeof rows === "string" ? rows : { name: file.name, rows }
 }
 export function csv(rows: Entry[], labels: Record<Column, string>) {
+  // Other spreadsheet locales may split a field again at semicolons or tabs.
+  const guard = (value: string) =>
+    value.replace(
+      /(^|[;\t\r\n])(?=[\p{Default_Ignorable_Code_Point}\p{Zs}]*[=+@\-＝＋＠－])/gu,
+      "$1'"
+    )
   const body = writeCsv(
     columns.map((k) => labels[k]),
-    rows.map((row) => columns.map((k) => row[k])),
-    /^(?:[\t\r\n]|\s*[=+@＝＋＠－]|-(?!\d+(?:\.\d+)?$))/
+    rows.map((row) =>
+      columns.map((k) => (k === "amount" ? row[k] : guard(row[k])))
+    )
   )
   return new Blob(["\uFEFF", body], { type: "text/csv;charset=utf-8" })
 }
