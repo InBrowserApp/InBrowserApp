@@ -14630,6 +14630,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "capacitor-code-calculator",
+    language: "ar",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "de",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "en",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "es",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "fr",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "he",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "hi",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "id",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "it",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "ja",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "ko",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "ms",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "nl",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "no",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "pl",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "pt",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "ru",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "sv",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "th",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "tr",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "vi",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "capo-chord-transposer",
     language: "ar",
   },
@@ -55475,6 +55567,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "json-to-java",
+    language: "zh-TW",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "ar",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "de",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "en",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "es",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "fr",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "he",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "hi",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "id",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "it",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "ja",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "ko",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "ms",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "nl",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "no",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "pl",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "pt",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "ru",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "sv",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "th",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "tr",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "vi",
+  },
+  {
+    slug: "json-to-kotlin",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-to-kotlin",
     language: "zh-TW",
   },
   {

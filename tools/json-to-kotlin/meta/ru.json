@@ -1,0 +1,4 @@
+{
+  "name": "JSON в класс данных Kotlin",
+  "description": "Создавайте классы данных Kotlin для kotlinx.serialization из объекта или массива JSON: определяйте nullable-поля, сопоставляйте ключи и скачивайте файл .kt."
+}

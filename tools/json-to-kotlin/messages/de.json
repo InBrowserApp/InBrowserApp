@@ -1,0 +1,20 @@
+{
+  "input": "JSON-Eingabe",
+  "paste": "JSON-Objekt oder Array einfügen",
+  "sample": "Beispiel verwenden",
+  "clear": "Löschen",
+  "open": "JSON öffnen",
+  "output": "Kotlin-Code",
+  "name": "Name des Wurzeltyps",
+  "copy": "Code kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "download": ".kt herunterladen",
+  "empty": "Füge JSON ein oder lade das Beispiel, um Kotlin-Klassen zu erzeugen.",
+  "invalid": "Prüfe die JSON-Syntax und entferne doppelte Schlüssel.",
+  "root": "Verwende ein JSON-Objekt oder Array.",
+  "badName": "Verwende einen nicht reservierten Namen, der mit A–Z beginnt. Höchstens 64 ASCII-Buchstaben, Ziffern oder Unterstriche.",
+  "limit": "Verwende ein kleineres Beispiel. Die Grenzen umfassen 1 MiB, 32 Ebenen, 100 Felder pro Klasse und 200 Klassen.",
+  "read": "Datei konnte nicht gelesen werden. Versuche eine andere JSON-Datei.",
+  "unknown": "Prüfe mit JsonElement markierte Felder. Das Beispiel legt keinen sicheren konkreten Typ fest."
+}

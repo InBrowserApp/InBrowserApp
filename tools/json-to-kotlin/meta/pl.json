@@ -1,0 +1,4 @@
+{
+  "name": "JSON na klasy danych Kotlin",
+  "description": "Generuj klasy danych Kotlin dla kotlinx.serialization z obiektu lub tablicy JSON. Określaj pola dopuszczające null, mapuj klucze i pobierz plik .kt."
+}

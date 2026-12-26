@@ -1,0 +1,4 @@
+{
+  "name": "JSON’dan Kotlin Veri Sınıfına",
+  "description": "JSON nesnesinden veya dizisinden kotlinx.serialization için Kotlin veri sınıfları oluşturun; null alabilen alanları belirleyin, anahtarları eşleyin ve .kt dosyasını indirin."
+}

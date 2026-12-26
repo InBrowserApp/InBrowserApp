@@ -1,0 +1,4 @@
+{
+  "name": "JSON 转 Kotlin 数据类",
+  "description": "从 JSON 对象或数组生成适用于 kotlinx.serialization 的 Kotlin 数据类。推断可空字段，使用 @SerialName 映射键并下载 .kt 文件。"
+}

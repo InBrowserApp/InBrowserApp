@@ -20789,6 +20789,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "capacitor-code-calculator",
+    category: "science",
+    secondaryCategories: ["developer"],
+    icon: "cpu",
+    tags: [
+      "capacitor code calculator",
+      "ceramic capacitor markings",
+      "film capacitor",
+      "104 capacitor",
+      "473J",
+      "capacitance",
+      "capacitor tolerance",
+      "pF nF µF",
+      "three digit code",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة رموز المكثفات",
+        description:
+          "فك رموز المكثفات المكونة من ثلاثة أرقام مثل 104 و473J. اعرض السعة بوحدات pF وnF وµF، وتحقق من حدود السماحية أو اعثر على رمز قيمة معلومة.",
+      },
+      de: {
+        name: "Kondensatorcode-Rechner",
+        description:
+          "Dreistellige Kondensatorcodes wie 104 und 473J entschlüsseln. Kapazität in pF, nF und µF anzeigen, Toleranzgrenzen prüfen oder den Code zu einem Wert finden.",
+      },
+      en: {
+        name: "Capacitor Code Calculator",
+        description:
+          "Decode three-digit capacitor markings like 104 and 473J. See capacitance in pF, nF and µF, check tolerance limits or find the code for a known value.",
+      },
+      es: {
+        name: "Calculadora de códigos de condensador",
+        description:
+          "Descifra marcas de condensadores de tres cifras como 104 y 473J. Consulta la capacidad en pF, nF y µF, comprueba los límites de tolerancia o busca el código de un valor.",
+      },
+      fr: {
+        name: "Calculateur de codes de condensateur",
+        description:
+          "Décodez les marquages à trois chiffres comme 104 et 473J. Consultez la capacité en pF, nF et µF, vérifiez les limites de tolérance ou trouvez le code correspondant à une valeur.",
+      },
+      he: {
+        name: "מחשבון קודי קבלים",
+        description:
+          "פענוח סימוני קבלים בני שלוש ספרות כמו 104 ו־473J. הצגת הקיבול ב־pF, nF ו־µF, בדיקת גבולות הסבילות או מציאת קוד לערך ידוע.",
+      },
+      hi: {
+        name: "संधारित्र कोड कैलकुलेटर",
+        description:
+          "104 और 473J जैसे तीन अंकों के संधारित्र चिह्न पढ़ें। धारिता pF, nF और µF में देखें, सहनशीलता सीमा जाँचें या ज्ञात मान का कोड खोजें।",
+      },
+      id: {
+        name: "Kalkulator Kode Kapasitor",
+        description:
+          "Baca kode kapasitor tiga digit seperti 104 dan 473J. Lihat kapasitansi dalam pF, nF, dan µF, periksa rentang toleransi, atau cari kode dari nilai yang diketahui.",
+      },
+      it: {
+        name: "Calcolo codice condensatore",
+        description:
+          "Decodifica marcature a tre cifre come 104 e 473J. Visualizza la capacità in pF, nF e µF, controlla i limiti di tolleranza o trova il codice di un valore.",
+      },
+      ja: {
+        name: "コンデンサコード計算機",
+        description:
+          "104 や 473J などの3桁のコンデンサ表示を読み取ります。静電容量を pF、nF、µF で確認し、許容差の範囲や既知の容量に対応するコードを調べられます。",
+      },
+      ko: {
+        name: "커패시터 코드 계산기",
+        description:
+          "104와 473J 같은 세 자리 커패시터 표기를 해독합니다. 정전용량을 pF, nF, µF로 확인하고 허용 오차 범위 또는 알려진 값의 코드를 찾아보세요.",
+      },
+      ms: {
+        name: "Kalkulator Kod Kapasitor",
+        description:
+          "Nyahkod tanda kapasitor tiga digit seperti 104 dan 473J. Lihat kapasitans dalam pF, nF dan µF, semak julat toleransi atau cari kod bagi nilai yang diketahui.",
+      },
+      nl: {
+        name: "Condensatorcode berekenen",
+        description:
+          "Ontcijfer condensatormarkeringen met drie cijfers zoals 104 en 473J. Bekijk de capaciteit in pF, nF en µF, controleer de tolerantiegrenzen of zoek de code bij een waarde.",
+      },
+      no: {
+        name: "Beregn kondensatorkode",
+        description:
+          "Tolk tresifrede kondensatormerkinger som 104 og 473J. Se kapasitans i pF, nF og µF, kontroller toleransegrenser eller finn koden for en verdi.",
+      },
+      pl: {
+        name: "Kalkulator kodów kondensatorów",
+        description:
+          "Odczytuj trzycyfrowe oznaczenia kondensatorów, takie jak 104 i 473J. Sprawdź pojemność w pF, nF i µF, zakres tolerancji lub znajdź kod dla znanej wartości.",
+      },
+      pt: {
+        name: "Calculadora de código de capacitor",
+        description:
+          "Decodifique marcações de três dígitos como 104 e 473J. Veja a capacitância em pF, nF e µF, confira os limites de tolerância ou encontre o código de um valor.",
+      },
+      ru: {
+        name: "Калькулятор кодов конденсаторов",
+        description:
+          "Расшифруйте трёхзначную маркировку конденсаторов, например 104 и 473J. Узнайте ёмкость в pF, nF и µF, проверьте пределы допуска или найдите код по известному значению.",
+      },
+      sv: {
+        name: "Beräkna kondensatorkod",
+        description:
+          "Tolka tresiffriga kondensatormärkningar som 104 och 473J. Se kapacitans i pF, nF och µF, kontrollera toleransgränser eller hitta koden för ett värde.",
+      },
+      th: {
+        name: "เครื่องคำนวณรหัสตัวเก็บประจุ",
+        description:
+          "ถอดรหัสตัวเก็บประจุสามหลัก เช่น 104 และ 473J ดูค่าความจุในหน่วย pF, nF และ µF ตรวจสอบช่วงค่าคลาดเคลื่อน หรือหารหัสจากค่าที่ทราบ",
+      },
+      tr: {
+        name: "Kondansatör Kodu Hesaplayıcı",
+        description:
+          "104 ve 473J gibi üç haneli kondansatör işaretlerini çözün. Kapasitansı pF, nF ve µF cinsinden görün, tolerans sınırlarını kontrol edin veya bilinen bir değerin kodunu bulun.",
+      },
+      vi: {
+        name: "Công cụ tính mã tụ điện",
+        description:
+          "Giải mã ký hiệu tụ điện ba chữ số như 104 và 473J. Xem điện dung theo pF, nF và µF, kiểm tra khoảng dung sai hoặc tìm mã từ giá trị đã biết.",
+      },
+      "zh-CN": {
+        name: "电容代码计算器",
+        description:
+          "解读 104 和 473J 等三位电容标记。查看以 pF、nF 和 µF 表示的电容值，检查容差范围，或根据已知值查找代码。",
+      },
+      "zh-TW": {
+        name: "電容代碼計算機",
+        description:
+          "解讀 104 和 473J 等三位數電容標記。查看以 pF、nF 和 µF 表示的電容值、檢查容差範圍，或依已知值查找代碼。",
+      },
+    },
+  },
+  {
     slug: "capo-chord-transposer",
     category: "music",
     icon: "arrow-left-right",
@@ -78290,6 +78424,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "JSON 轉 Java POJO",
         description:
           "從 JSON 產生帶 Jackson 註解、具型別清單和巢狀物件的 Java 類別。貼上 API 回應、複製程式碼或下載 .java 檔案。",
+      },
+    },
+  },
+  {
+    slug: "json-to-kotlin",
+    category: "json",
+    icon: "braces",
+    tags: [
+      "JSON to Kotlin",
+      "Kotlin data class",
+      "kotlinx.serialization",
+      "SerialName",
+      "Android",
+      "API response",
+      "Kotlin model generator",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل JSON إلى فئة بيانات Kotlin",
+        description:
+          "أنشئ فئات بيانات Kotlin لمكتبة kotlinx.serialization من كائن أو مصفوفة JSON، مع استنتاج الحقول القابلة للقيمة null وتنزيل ملف ⁦.kt⁩.",
+      },
+      de: {
+        name: "JSON in Kotlin Data Classes",
+        description:
+          "Erzeuge Kotlin-Data-Classes für kotlinx.serialization aus einem JSON-Objekt oder Array. Nullable Felder ableiten, Schlüssel mit @SerialName zuordnen und eine .kt-Datei herunterladen.",
+      },
+      en: {
+        name: "JSON to Kotlin Data Class",
+        description:
+          "Generate Kotlin data classes for kotlinx.serialization from a JSON object or array. Infer nullable fields, map keys with @SerialName and download a .kt file.",
+      },
+      es: {
+        name: "JSON a clases de datos Kotlin",
+        description:
+          "Genera clases de datos Kotlin para kotlinx.serialization a partir de un objeto o matriz JSON. Deduce los campos que admiten null, asigna claves con @SerialName y descarga un archivo .kt.",
+      },
+      fr: {
+        name: "JSON vers classes de données Kotlin",
+        description:
+          "Générez des classes de données Kotlin pour kotlinx.serialization à partir d’un objet ou tableau JSON. Déduisez les champs nullables, associez les clés avec @SerialName et téléchargez un fichier .kt.",
+      },
+      he: {
+        name: "JSON למחלקת נתונים ב-Kotlin",
+        description:
+          "יצירת מחלקות נתונים של Kotlin עבור kotlinx.serialization מתוך אובייקט או מערך JSON, כולל שדות הניתנים ל-null, מיפוי מפתחות והורדת קובץ ⁦.kt⁩.",
+      },
+      hi: {
+        name: "JSON से Kotlin डेटा क्लास",
+        description:
+          "JSON ऑब्जेक्ट या ऐरे से kotlinx.serialization के लिए Kotlin डेटा क्लास बनाएँ। nullable फ़ील्ड पहचानें, कुंजियाँ मैप करें और .kt फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "JSON ke Data Class Kotlin",
+        description:
+          "Buat data class Kotlin untuk kotlinx.serialization dari objek atau array JSON. Simpulkan field yang dapat bernilai null, petakan kunci dengan @SerialName, dan unduh file .kt.",
+      },
+      it: {
+        name: "Da JSON a data class Kotlin",
+        description:
+          "Genera data class Kotlin per kotlinx.serialization da un oggetto o array JSON. Deduce i campi nullable, associa le chiavi con @SerialName e scarica un file .kt.",
+      },
+      ja: {
+        name: "JSONからKotlinデータクラスへ",
+        description:
+          "JSONオブジェクトまたは配列からkotlinx.serialization用のKotlinデータクラスを生成します。null許容フィールドを推定し、@SerialNameでキーを対応付けて.ktファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "JSON을 Kotlin 데이터 클래스로 변환",
+        description:
+          "JSON 객체나 배열에서 kotlinx.serialization용 Kotlin 데이터 클래스를 생성합니다. null 허용 필드를 추론하고 @SerialName으로 키를 매핑하며 .kt 파일을 다운로드합니다.",
+      },
+      ms: {
+        name: "JSON kepada Kelas Data Kotlin",
+        description:
+          "Jana kelas data Kotlin untuk kotlinx.serialization daripada objek atau tatasusunan JSON. Tentukan medan yang boleh bernilai null, petakan kunci dengan @SerialName dan muat turun fail .kt.",
+      },
+      nl: {
+        name: "JSON naar Kotlin-dataklassen",
+        description:
+          "Genereer Kotlin-dataklassen voor kotlinx.serialization uit een JSON-object of array. Leid nullable velden af, koppel sleutels met @SerialName en download een .kt-bestand.",
+      },
+      no: {
+        name: "JSON til Kotlin-dataklasser",
+        description:
+          "Generer Kotlin-dataklasser for kotlinx.serialization fra et JSON-objekt eller en array. Utled felter som kan være null, tilordne nøkler med @SerialName og last ned en .kt-fil.",
+      },
+      pl: {
+        name: "JSON na klasy danych Kotlin",
+        description:
+          "Generuj klasy danych Kotlin dla kotlinx.serialization z obiektu lub tablicy JSON. Określaj pola dopuszczające null, mapuj klucze i pobierz plik .kt.",
+      },
+      pt: {
+        name: "JSON para classes de dados Kotlin",
+        description:
+          "Gere classes de dados Kotlin para kotlinx.serialization a partir de um objeto ou array JSON. Infira campos anuláveis, associe chaves com @SerialName e baixe um arquivo .kt.",
+      },
+      ru: {
+        name: "JSON в класс данных Kotlin",
+        description:
+          "Создавайте классы данных Kotlin для kotlinx.serialization из объекта или массива JSON: определяйте nullable-поля, сопоставляйте ключи и скачивайте файл .kt.",
+      },
+      sv: {
+        name: "JSON till Kotlin-dataklasser",
+        description:
+          "Generera Kotlin-dataklasser för kotlinx.serialization från ett JSON-objekt eller en array. Härled fält som kan vara null, koppla nycklar med @SerialName och ladda ner en .kt-fil.",
+      },
+      th: {
+        name: "แปลง JSON เป็น Kotlin Data Class",
+        description:
+          "สร้าง Kotlin data class สำหรับ kotlinx.serialization จากออบเจ็กต์หรืออาร์เรย์ JSON อนุมานฟิลด์ที่รับค่า null จับคู่คีย์ด้วย @SerialName และดาวน์โหลดไฟล์ .kt",
+      },
+      tr: {
+        name: "JSON’dan Kotlin Veri Sınıfına",
+        description:
+          "JSON nesnesinden veya dizisinden kotlinx.serialization için Kotlin veri sınıfları oluşturun; null alabilen alanları belirleyin, anahtarları eşleyin ve .kt dosyasını indirin.",
+      },
+      vi: {
+        name: "JSON sang lớp dữ liệu Kotlin",
+        description:
+          "Tạo lớp dữ liệu Kotlin cho kotlinx.serialization từ đối tượng hoặc mảng JSON. Suy luận trường có thể null, ánh xạ khóa bằng @SerialName và tải tệp .kt.",
+      },
+      "zh-CN": {
+        name: "JSON 转 Kotlin 数据类",
+        description:
+          "从 JSON 对象或数组生成适用于 kotlinx.serialization 的 Kotlin 数据类。推断可空字段，使用 @SerialName 映射键并下载 .kt 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 Kotlin 資料類別",
+        description:
+          "從 JSON 物件或陣列產生適用於 kotlinx.serialization 的 Kotlin 資料類別。推斷可為 null 的欄位，使用 @SerialName 對應鍵並下載 .kt 檔案。",
       },
     },
   },

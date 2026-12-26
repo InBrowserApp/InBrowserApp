@@ -205,6 +205,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/calories-burned-calculator/page"),
   camera: () => import("@tool/camera/page"),
   "camt-to-csv-converter": () => import("@tool/camt-to-csv-converter/page"),
+  "capacitor-code-calculator": () =>
+    import("@tool/capacitor-code-calculator/page"),
   "capo-chord-transposer": () => import("@tool/capo-chord-transposer/page"),
   "car-lease-calculator": () => import("@tool/car-lease-calculator/page"),
   "case-converter": () => import("@tool/case-converter/page"),
@@ -745,6 +747,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "json-to-excel-converter": () => import("@tool/json-to-excel-converter/page"),
   "json-to-go-struct": () => import("@tool/json-to-go-struct/page"),
   "json-to-java": () => import("@tool/json-to-java/page"),
+  "json-to-kotlin": () => import("@tool/json-to-kotlin/page"),
   "json-to-markdown-table-converter": () =>
     import("@tool/json-to-markdown-table-converter/page"),
   "json-to-pydantic": () => import("@tool/json-to-pydantic/page"),

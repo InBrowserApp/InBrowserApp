@@ -1,0 +1,16 @@
+{
+  "input": "Kondensatorkode eller verdi",
+  "hint": "Skriv inn tre sifre, eventuelt fulgt av J, K, M eller Z. Ta med pF, nF eller µF for å finne en kode.",
+  "examples": "Eksempler",
+  "clear": "Tøm",
+  "empty": "Prøv 104 for å lese en merking eller 100 nF for å finne koden.",
+  "invalid": "Bruk tre sifre som begynner med 1–9, eventuelt fulgt av J, K, M eller Z, eller en positiv verdi med pF, nF eller µF.",
+  "inexact": "Ingen nøyaktig tresifret kode representerer denne verdien. Bruk høyst to gjeldende sifre, fra 0,1 pF til 990 µF.",
+  "code": "Kondensatorkode",
+  "value": "Nominell kapasitans",
+  "tolerance": "Toleranse",
+  "range": "Kapasitansområde",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

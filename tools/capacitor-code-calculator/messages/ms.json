@@ -1,0 +1,16 @@
+{
+  "input": "Kod atau nilai kapasitor",
+  "hint": "Masukkan tiga digit dan jika ada, J, K, M atau Z. Untuk mencari kod daripada nilai, sertakan pF, nF atau µF.",
+  "examples": "Contoh",
+  "clear": "Kosongkan",
+  "empty": "Masukkan 104 untuk membaca tanda atau 100 nF untuk mencari kodnya.",
+  "invalid": "Masukkan tiga digit bermula dengan 1–9, diikuti J, K, M atau Z jika ada, atau nilai positif dengan unit pF, nF atau µF.",
+  "inexact": "Tiada kod tiga digit yang tepat untuk nilai ini. Gunakan paling banyak dua angka bererti, dari 0.1 pF hingga 990 µF.",
+  "code": "Kod kapasitor",
+  "value": "Kapasitans nominal",
+  "tolerance": "Toleransi",
+  "range": "Julat kapasitans",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

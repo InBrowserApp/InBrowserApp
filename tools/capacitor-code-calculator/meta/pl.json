@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator kodów kondensatorów",
+  "description": "Odczytuj trzycyfrowe oznaczenia kondensatorów, takie jak 104 i 473J. Sprawdź pojemność w pF, nF i µF, zakres tolerancji lub znajdź kod dla znanej wartości."
+}

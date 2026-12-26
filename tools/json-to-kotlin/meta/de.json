@@ -1,0 +1,4 @@
+{
+  "name": "JSON in Kotlin Data Classes",
+  "description": "Erzeuge Kotlin-Data-Classes für kotlinx.serialization aus einem JSON-Objekt oder Array. Nullable Felder ableiten, Schlüssel mit @SerialName zuordnen und eine .kt-Datei herunterladen."
+}

@@ -1,0 +1,20 @@
+{
+  "input": "Dane JSON",
+  "paste": "Wklej obiekt lub tablicę JSON",
+  "sample": "Użyj przykładu",
+  "clear": "Wyczyść",
+  "open": "Otwórz JSON",
+  "output": "Kod Kotlin",
+  "name": "Nazwa typu głównego",
+  "copy": "Kopiuj kod",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "download": "Pobierz .kt",
+  "empty": "Wklej JSON lub załaduj przykład, aby wygenerować klasy Kotlin.",
+  "invalid": "Sprawdź składnię JSON i usuń zduplikowane klucze.",
+  "root": "Użyj obiektu lub tablicy JSON.",
+  "badName": "Użyj niezarezerwowanej nazwy zaczynającej się od A–Z, zawierającej do 64 liter ASCII, cyfr lub podkreślników.",
+  "limit": "Użyj mniejszego przykładu. Limity to 1 MiB, 32 poziomy, 100 pól na klasę i 200 klas.",
+  "read": "Nie udało się odczytać pliku. Wypróbuj inny plik JSON.",
+  "unknown": "Sprawdź pola oznaczone jako JsonElement. Przykład nie pozwala bezpiecznie ustalić bardziej szczegółowego typu."
+}

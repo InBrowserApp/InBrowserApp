@@ -1,0 +1,16 @@
+{
+  "input": "Kondensatorkod eller värde",
+  "hint": "Ange tre siffror med valfritt J, K, M eller Z. Ange pF, nF eller µF för att söka efter en kod.",
+  "examples": "Exempel",
+  "clear": "Rensa",
+  "empty": "Prova 104 för att läsa en märkning eller 100 nF för att hitta koden.",
+  "invalid": "Ange tre siffror som börjar med 1–9, eventuellt följda av J, K, M eller Z, eller ett positivt värde med pF, nF eller µF.",
+  "inexact": "Ingen exakt tresiffrig kod motsvarar värdet. Använd högst två värdesiffror, från 0,1 pF till 990 µF.",
+  "code": "Kondensatorkod",
+  "value": "Nominell kapacitans",
+  "tolerance": "Tolerans",
+  "range": "Kapacitansintervall",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

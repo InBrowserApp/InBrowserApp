@@ -798,6 +798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camt-to-csv-converter",
   },
   {
+    category: "science",
+    name: "電容代碼計算機",
+    slug: "capacitor-code-calculator",
+  },
+  {
     category: "music",
     name: "移調夾和弦換算",
     slug: "capo-chord-transposer",
@@ -3016,6 +3021,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON 轉 Java POJO",
     slug: "json-to-java",
+  },
+  {
+    category: "json",
+    name: "JSON 轉 Kotlin 資料類別",
+    slug: "json-to-kotlin",
   },
   {
     category: "json",

@@ -1,0 +1,16 @@
+{
+  "input": "Capacitor code or value",
+  "hint": "Enter three digits with an optional J, K, M or Z. For reverse lookup, include pF, nF or µF.",
+  "examples": "Examples",
+  "clear": "Clear",
+  "empty": "Try 104 to read a marking or 100 nF to find its code.",
+  "invalid": "Use three digits starting with 1–9, optionally followed by J, K, M or Z, or a positive value with pF, nF or µF.",
+  "inexact": "No exact three-digit code represents this value. Use two significant digits or fewer, from 0.1 pF to 990 µF.",
+  "code": "Capacitor code",
+  "value": "Nominal capacitance",
+  "tolerance": "Tolerance",
+  "range": "Capacitance range",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

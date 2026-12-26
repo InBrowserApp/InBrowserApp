@@ -1,0 +1,16 @@
+{
+  "input": "Mã hoặc giá trị tụ điện",
+  "hint": "Nhập ba chữ số, có thể kèm J, K, M hoặc Z. Để tìm mã từ giá trị, hãy thêm đơn vị pF, nF hoặc µF.",
+  "examples": "Ví dụ",
+  "clear": "Xóa",
+  "empty": "Nhập 104 để đọc ký hiệu hoặc 100 nF để tìm mã.",
+  "invalid": "Nhập ba chữ số bắt đầu bằng 1–9, có thể theo sau bởi J, K, M hoặc Z; hoặc nhập giá trị dương kèm đơn vị pF, nF hoặc µF.",
+  "inexact": "Không có mã ba chữ số biểu thị chính xác giá trị này. Hãy dùng giá trị từ 0,1 pF đến 990 µF với tối đa hai chữ số có nghĩa.",
+  "code": "Mã tụ điện",
+  "value": "Điện dung danh định",
+  "tolerance": "Dung sai",
+  "range": "Khoảng điện dung",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không sao chép được"
+}

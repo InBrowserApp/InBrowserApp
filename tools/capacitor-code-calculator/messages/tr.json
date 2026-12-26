@@ -1,0 +1,16 @@
+{
+  "input": "Kondansatör kodu veya değeri",
+  "hint": "Üç hane girin; isteğe bağlı olarak J, K, M veya Z ekleyin. Değerden kod bulmak için pF, nF veya µF birimini de yazın.",
+  "examples": "Örnekler",
+  "clear": "Temizle",
+  "empty": "Bir işareti okumak için 104 veya kodunu bulmak için 100 nF deneyin.",
+  "invalid": "1–9 ile başlayan üç hane ve isteğe bağlı olarak J, K, M veya Z girin ya da pF, nF veya µF birimiyle pozitif bir değer yazın.",
+  "inexact": "Bu değeri tam olarak gösteren üç haneli bir kod yok. 0,1 pF ile 990 µF arasında, en fazla iki anlamlı basamaklı bir değer kullanın.",
+  "code": "Kondansatör kodu",
+  "value": "Nominal kapasitans",
+  "tolerance": "Tolerans",
+  "range": "Kapasitans aralığı",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

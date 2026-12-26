@@ -1,0 +1,4 @@
+{
+  "name": "JSON till Kotlin-dataklasser",
+  "description": "Generera Kotlin-dataklasser för kotlinx.serialization från ett JSON-objekt eller en array. Härled fält som kan vara null, koppla nycklar med @SerialName och ladda ner en .kt-fil."
+}

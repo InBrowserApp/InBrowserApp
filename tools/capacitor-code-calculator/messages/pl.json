@@ -1,0 +1,16 @@
+{
+  "input": "Kod lub wartość kondensatora",
+  "hint": "Wpisz trzy cyfry, opcjonalnie z literą J, K, M lub Z. Aby znaleźć kod, podaj jednostkę pF, nF lub µF.",
+  "examples": "Przykłady",
+  "clear": "Wyczyść",
+  "empty": "Wpisz 104, aby odczytać oznaczenie, lub 100 nF, aby znaleźć kod.",
+  "invalid": "Wpisz trzy cyfry zaczynające się od 1–9, opcjonalnie z literą J, K, M lub Z, albo dodatnią wartość z jednostką pF, nF lub µF.",
+  "inexact": "Żaden trzycyfrowy kod nie odpowiada dokładnie tej wartości. Użyj najwyżej dwóch cyfr znaczących i wartości od 0,1 pF do 990 µF.",
+  "code": "Kod kondensatora",
+  "value": "Pojemność nominalna",
+  "tolerance": "Tolerancja",
+  "range": "Zakres pojemności",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

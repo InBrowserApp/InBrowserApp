@@ -798,6 +798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camt-to-csv-converter",
   },
   {
+    category: "science",
+    name: "커패시터 코드 계산기",
+    slug: "capacitor-code-calculator",
+  },
+  {
     category: "music",
     name: "기타 카포 코드 변환기",
     slug: "capo-chord-transposer",
@@ -3016,6 +3021,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON을 Java POJO로 변환",
     slug: "json-to-java",
+  },
+  {
+    category: "json",
+    name: "JSON을 Kotlin 데이터 클래스로 변환",
+    slug: "json-to-kotlin",
   },
   {
     category: "json",

@@ -1,0 +1,4 @@
+{
+  "name": "แปลง JSON เป็น Kotlin Data Class",
+  "description": "สร้าง Kotlin data class สำหรับ kotlinx.serialization จากออบเจ็กต์หรืออาร์เรย์ JSON อนุมานฟิลด์ที่รับค่า null จับคู่คีย์ด้วย @SerialName และดาวน์โหลดไฟล์ .kt"
+}

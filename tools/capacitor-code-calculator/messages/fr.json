@@ -1,0 +1,16 @@
+{
+  "input": "Code ou valeur du condensateur",
+  "hint": "Saisissez trois chiffres, suivis éventuellement de J, K, M ou Z. Pour trouver un code, indiquez pF, nF ou µF.",
+  "examples": "Exemples",
+  "clear": "Effacer",
+  "empty": "Essayez 104 pour lire un marquage ou 100 nF pour trouver son code.",
+  "invalid": "Saisissez trois chiffres commençant par 1–9, suivis éventuellement de J, K, M ou Z, ou une valeur positive avec pF, nF ou µF.",
+  "inexact": "Aucun code exact à trois chiffres ne représente cette valeur. Utilisez au plus deux chiffres significatifs, de 0,1 pF à 990 µF.",
+  "code": "Code du condensateur",
+  "value": "Capacité nominale",
+  "tolerance": "Tolérance",
+  "range": "Plage de capacité",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

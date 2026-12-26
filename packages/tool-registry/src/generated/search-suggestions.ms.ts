@@ -798,6 +798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camt-to-csv-converter",
   },
   {
+    category: "science",
+    name: "Kalkulator Kod Kapasitor",
+    slug: "capacitor-code-calculator",
+  },
+  {
     category: "music",
     name: "Penukar Kord Gitar Mengikut Capo",
     slug: "capo-chord-transposer",
@@ -3016,6 +3021,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Penukar JSON kepada Java POJO",
     slug: "json-to-java",
+  },
+  {
+    category: "json",
+    name: "JSON kepada Kelas Data Kotlin",
+    slug: "json-to-kotlin",
   },
   {
     category: "json",

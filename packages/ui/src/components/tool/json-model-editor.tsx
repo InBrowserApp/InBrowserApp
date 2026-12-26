@@ -1,4 +1,4 @@
-import { useRef, useId, useMemo, useState } from "react"
+import { useCallback, useRef, useId, useMemo, useState } from "react"
 import {
   ToolOpenTextFile,
   useTextFileImport,
@@ -68,6 +68,14 @@ export function JsonModelEditor<T>({
   )
   const [text, setText] = useState("")
   const [name, setName] = useState("Response")
+  // Read edits made while the tool's client script was loading.
+  const attachInput = useCallback((node: HTMLTextAreaElement | null) => {
+    input.current = node
+    if (node) setText(node.value)
+  }, [])
+  const attachName = useCallback((node: HTMLInputElement | null) => {
+    if (node) setName(node.value)
+  }, [])
   const [issue, setIssue] = useState<"limit" | "read" | "pending">()
   const parsed = useMemo(() => readSample(text), [text, readSample])
   const result = useMemo(() => generate(parsed, name), [parsed, name, generate])
@@ -115,7 +123,7 @@ export function JsonModelEditor<T>({
           />
         </div>
         <Textarea
-          ref={input}
+          ref={attachInput}
           id={id}
           dir="ltr"
           autoCapitalize="off"
@@ -144,6 +152,7 @@ export function JsonModelEditor<T>({
             <Input
               dir="ltr"
               className="h-11 w-40 max-w-full font-mono"
+              ref={attachName}
               value={name}
               spellCheck={false}
               onChange={(e) => setName(e.target.value)}

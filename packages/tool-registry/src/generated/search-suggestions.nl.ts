@@ -798,6 +798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camt-to-csv-converter",
   },
   {
+    category: "science",
+    name: "Condensatorcode berekenen",
+    slug: "capacitor-code-calculator",
+  },
+  {
     category: "music",
     name: "Akkoorden omrekenen met een capo",
     slug: "capo-chord-transposer",
@@ -3016,6 +3021,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON naar Java POJO-converter",
     slug: "json-to-java",
+  },
+  {
+    category: "json",
+    name: "JSON naar Kotlin-dataklassen",
+    slug: "json-to-kotlin",
   },
   {
     category: "json",

@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna kondensatorkod",
+  "description": "Tolka tresiffriga kondensatormärkningar som 104 och 473J. Se kapacitans i pF, nF och µF, kontrollera toleransgränser eller hitta koden för ett värde."
+}
