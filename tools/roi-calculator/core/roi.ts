@@ -48,14 +48,13 @@ export function calculate(inputs: Inputs, lang: string) {
     maximumFractionDigits: 2,
   })
   const show = (n: Decimal) => money.format(n.toFixed(2) as `${number}`)
-  // Preserve small returns that would otherwise display as zero.
-  const rounded = rate.toDP(4)
-  const small = !rate.isZero() && rounded.isZero()
+  // Keep two significant digits until two decimal places provide that precision.
+  const small = rate.abs().lt("0.001")
   const percent = new Intl.NumberFormat(lang, {
     style: "percent",
     ...(small ? { maximumSignificantDigits: 2 } : { maximumFractionDigits: 2 }),
   })
-  const display = small ? rate.toSD(2) : rounded
+  const display = small ? rate.toSD(2) : rate.toDP(4)
   const roi =
     (rate.eq(display) ? "" : "≈ ") +
     percent.format(display.toFixed() as `${number}`)

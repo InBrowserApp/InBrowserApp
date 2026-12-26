@@ -122479,7 +122479,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       "zh-CN": {
         name: "投资回报率（ROI）计算器",
         description:
-          "输入初始投资和期末价值，计算投资回报率、净盈亏和回本所需的最低售价。可计入手续费、股息和租金。",
+          "输入初始投资和期末价值，计算投资回报率、净盈亏和回本所需的最低期末价值。可计入手续费、股息和租金。",
       },
       "zh-TW": {
         name: "投資報酬率（ROI）計算機",

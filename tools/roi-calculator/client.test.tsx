@@ -41,6 +41,14 @@ test("resolves cents and small positive and negative returns", () => {
     roi({ initial: "9007199254740993.24", final: "9007199254740993.25" })
   ).toMatchObject({ profit: "0.01", totalCost: "9,007,199,254,740,993.24" })
 })
+test("keeps small gains and losses precise below a tenth of a percent", () => {
+  expect(roi({ initial: "200", final: "200.01" })?.roi).toBe("0.005%")
+  expect(roi({ initial: "200", final: "199.99" })?.roi).toBe("-0.005%")
+  expect(roi({ initial: "150", final: "150.01" })?.roi).toBe("≈ 0.0067%")
+  expect(roi({ initial: "100", final: "100.01" })?.roi).toBe("0.01%")
+  expect(roi({ final: "10001.25" })?.roi).toBe("≈ 0.013%")
+  expect(roi({ final: "10010" })?.roi).toBe("0.1%")
+})
 test("uses locale-specific amounts and rejects ambiguous or incomplete entries", () => {
   expect(roi({ initial: "20,50", final: "41" }, "de")?.profit).toBe("20,50")
   expect(roi({ initial: "２０．５０", final: "41" }, "ja")?.roi).toBe("100%")
