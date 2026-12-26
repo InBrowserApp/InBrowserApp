@@ -1,0 +1,23 @@
+{
+  "preview": "预览",
+  "title": "毛玻璃",
+  "choose": "选择背景",
+  "sample": "使用示例",
+  "loading": "加载中…",
+  "error": "请选择不超过 5000 万像素的有效静态 PNG、JPEG 或 WebP 图片。",
+  "fallback": "预览纯色回退效果",
+  "automatic": "浏览器或系统设置要求使用纯色预览。",
+  "settings": "玻璃效果",
+  "tint": "底色",
+  "light": "浅色",
+  "dark": "深色",
+  "blur": "背景模糊",
+  "opacity": "底色不透明度",
+  "saturation": "背景饱和度",
+  "border": "边框不透明度",
+  "radius": "圆角半径",
+  "reset": "重置",
+  "copy": "复制 CSS",
+  "copied": "已复制",
+  "failed": "复制失败"
+}

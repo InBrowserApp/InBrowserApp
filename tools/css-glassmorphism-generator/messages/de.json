@@ -1,0 +1,23 @@
+{
+  "preview": "Vorschau",
+  "title": "Milchglas",
+  "choose": "Hintergrund wählen",
+  "sample": "Beispiel verwenden",
+  "loading": "Wird geladen…",
+  "error": "Wähle ein gültiges PNG-, JPEG- oder WebP-Standbild mit bis zu 50 Megapixeln.",
+  "fallback": "Einfarbige Alternative anzeigen",
+  "automatic": "Deine Browser- oder Systemeinstellungen erfordern eine einfarbige Vorschau.",
+  "settings": "Glaseffekt",
+  "tint": "Farbton",
+  "light": "Hell",
+  "dark": "Dunkel",
+  "blur": "Hintergrundunschärfe",
+  "opacity": "Deckkraft des Farbtons",
+  "saturation": "Hintergrundsättigung",
+  "border": "Randdeckkraft",
+  "radius": "Eckenradius",
+  "reset": "Zurücksetzen",
+  "copy": "CSS kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

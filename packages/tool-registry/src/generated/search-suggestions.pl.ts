@@ -1174,6 +1174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Generator efektu matowego szkła CSS",
+    slug: "css-glassmorphism-generator",
+  },
+  {
+    category: "web",
     name: "Generator Gradientów CSS",
     slug: "css-gradient-generator",
   },

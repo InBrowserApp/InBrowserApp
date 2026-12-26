@@ -1,0 +1,23 @@
+{
+  "preview": "Önizleme",
+  "title": "Buzlu cam",
+  "choose": "Arka plan seç",
+  "sample": "Örneği kullan",
+  "loading": "Yükleniyor…",
+  "error": "En fazla 50 megapiksel boyutunda, geçerli ve hareketsiz bir PNG, JPEG veya WebP görseli seçin.",
+  "fallback": "Düz renkli yedeği önizle",
+  "settings": "Cam efekti",
+  "tint": "Renk tonu",
+  "light": "Açık",
+  "dark": "Koyu",
+  "blur": "Arka plan bulanıklığı",
+  "opacity": "Renk tonu opaklığı",
+  "saturation": "Arka plan doygunluğu",
+  "border": "Kenarlık opaklığı",
+  "radius": "Köşe yuvarlaklığı",
+  "reset": "Sıfırla",
+  "copy": "CSS kodunu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "automatic": "Tarayıcı veya sistem ayarlarınız düz renkli önizleme gerektiriyor."
+}

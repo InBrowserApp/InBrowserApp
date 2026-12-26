@@ -1174,6 +1174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Trình tạo hiệu ứng kính mờ CSS",
+    slug: "css-glassmorphism-generator",
+  },
+  {
+    category: "web",
     name: "Trình tạo Gradient CSS",
     slug: "css-gradient-generator",
   },

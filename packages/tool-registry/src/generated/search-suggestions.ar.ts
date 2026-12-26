@@ -1174,6 +1174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "مولّد تأثير الزجاج الضبابي بـ CSS",
+    slug: "css-glassmorphism-generator",
+  },
+  {
+    category: "web",
     name: "مولد تدرجات CSS",
     slug: "css-gradient-generator",
   },

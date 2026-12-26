@@ -30496,6 +30496,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "css-glassmorphism-generator",
+    category: "web",
+    icon: "layers",
+    tags: [
+      "CSS glassmorphism generator",
+      "frosted glass",
+      "backdrop-filter",
+      "blur",
+      "translucent card",
+      "background blur",
+      "CSS glass effect",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد تأثير الزجاج الضبابي بـ CSS",
+        description:
+          "أنشئ تأثير الزجاج الضبابي باستخدام backdrop-filter. اضبط التمويه والعتامة فوق صورتك، وعاين البديل المصمت وانسخ CSS.",
+      },
+      de: {
+        name: "CSS-Glassmorphism-Generator",
+        description:
+          "Erstelle einen Milchglaseffekt mit CSS backdrop-filter. Passe Unschärfe und Deckkraft über einem eigenen Bild an, prüfe die einfarbige Alternative und kopiere das CSS.",
+      },
+      en: {
+        name: "CSS Glassmorphism Generator",
+        description:
+          "Create a frosted glass effect with CSS backdrop-filter. Adjust blur and opacity over your own image, preview a solid fallback and copy the CSS class.",
+      },
+      es: {
+        name: "Generador de glassmorphism CSS",
+        description:
+          "Crea un efecto de vidrio esmerilado con backdrop-filter en CSS. Ajusta el desenfoque y la opacidad sobre tu imagen, previsualiza una alternativa sólida y copia el CSS.",
+      },
+      fr: {
+        name: "Générateur de glassmorphisme CSS",
+        description:
+          "Créez un effet de verre dépoli avec backdrop-filter en CSS. Réglez le flou et l’opacité sur votre image, prévisualisez le fond uni de remplacement et copiez le CSS.",
+      },
+      he: {
+        name: "מחולל אפקט זכוכית מטושטשת ב-CSS",
+        description:
+          "צרו אפקט זכוכית חלבית בעזרת backdrop-filter ב-CSS. כווננו טשטוש ואטימות מעל תמונה, צפו בחלופה אטומה והעתיקו את מחלקת ה-CSS.",
+      },
+      hi: {
+        name: "CSS ग्लासमॉर्फ़िज़्म जनरेटर",
+        description:
+          "CSS backdrop-filter से धुंधले काँच का प्रभाव बनाएँ। अपनी छवि पर धुंधलापन और अपारदर्शिता समायोजित करें, ठोस रंग का विकल्प देखें और CSS क्लास कॉपी करें।",
+      },
+      id: {
+        name: "Generator Glassmorphism CSS",
+        description:
+          "Buat efek kaca buram dengan CSS backdrop-filter. Atur blur dan opasitas di atas gambar sendiri, pratinjau tampilan warna solid, lalu salin kelas CSS.",
+      },
+      it: {
+        name: "Generatore CSS di glassmorphism",
+        description:
+          "Crea un effetto vetro smerigliato con backdrop-filter CSS. Regola sfocatura e opacità sulla tua immagine, visualizza il fondo pieno alternativo e copia il CSS.",
+      },
+      ja: {
+        name: "CSS すりガラス風ジェネレーター",
+        description:
+          "CSS の backdrop-filter ですりガラス風の効果を作成。画像上でぼかしと不透明度を調整し、単色の代替表示を確認して CSS クラスをコピーできます。",
+      },
+      ko: {
+        name: "CSS 글래스모피즘 생성기",
+        description:
+          "CSS backdrop-filter로 반투명 유리 효과를 만드세요. 이미지 위에서 흐림과 불투명도를 조절하고 단색 대체 화면을 미리 본 뒤 CSS 클래스를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Glassmorphism CSS",
+        description:
+          "Cipta kesan kaca kabur dengan CSS backdrop-filter. Laraskan kabur dan kelegapan pada imej sendiri, pratonton paparan warna padu dan salin kelas CSS.",
+      },
+      nl: {
+        name: "CSS-generator voor matglas",
+        description:
+          "Maak een matglaseffect met CSS backdrop-filter. Pas vervaging en dekking aan boven je eigen afbeelding, bekijk een effen alternatief en kopieer de CSS.",
+      },
+      no: {
+        name: "CSS-generator for glassmorfisme",
+        description:
+          "Lag en frostet glasseffekt med CSS backdrop-filter. Juster uskarphet og dekkevne over ditt eget bilde, forhåndsvis en heldekkende reserve og kopier CSS-koden.",
+      },
+      pl: {
+        name: "Generator efektu matowego szkła CSS",
+        description:
+          "Utwórz efekt matowego szkła za pomocą CSS backdrop-filter. Dostosuj rozmycie i krycie na własnym obrazie, sprawdź jednolite tło zastępcze i skopiuj klasę CSS.",
+      },
+      pt: {
+        name: "Gerador de glassmorphism CSS",
+        description:
+          "Crie um efeito de vidro fosco com backdrop-filter em CSS. Ajuste o desfoque e a opacidade sobre sua imagem, visualize o fundo sólido alternativo e copie o CSS.",
+      },
+      ru: {
+        name: "Генератор эффекта матового стекла CSS",
+        description:
+          "Создайте эффект матового стекла с помощью backdrop-filter в CSS. Настройте размытие и непрозрачность на своём изображении, проверьте сплошной фон и скопируйте CSS-класс.",
+      },
+      sv: {
+        name: "CSS-generator för glasmorfism",
+        description:
+          "Skapa en frostad glaseffekt med CSS backdrop-filter. Justera oskärpa och opacitet över en egen bild, förhandsgranska en heltäckande reserv och kopiera CSS-koden.",
+      },
+      th: {
+        name: "เครื่องมือสร้างเอฟเฟกต์กระจกฝ้าด้วย CSS",
+        description:
+          "สร้างเอฟเฟกต์กระจกฝ้าด้วย CSS backdrop-filter ปรับความเบลอและความทึบบนภาพของคุณ ดูตัวอย่างพื้นทึบสำรอง และคัดลอกคลาส CSS",
+      },
+      tr: {
+        name: "CSS Buzlu Cam Efekti Oluşturucu",
+        description:
+          "CSS backdrop-filter ile buzlu cam efekti oluşturun. Kendi görseliniz üzerinde bulanıklığı ve opaklığı ayarlayın, düz renkli yedeği önizleyin ve CSS sınıfını kopyalayın.",
+      },
+      vi: {
+        name: "Trình tạo hiệu ứng kính mờ CSS",
+        description:
+          "Tạo hiệu ứng kính mờ bằng CSS backdrop-filter. Điều chỉnh độ mờ và độ đục trên ảnh của bạn, xem trước nền đặc dự phòng và sao chép lớp CSS.",
+      },
+      "zh-CN": {
+        name: "CSS 毛玻璃效果生成器",
+        description:
+          "使用 CSS backdrop-filter 创建毛玻璃效果。在自己的图片上调整模糊和透明度，预览纯色回退效果并复制 CSS 类。",
+      },
+      "zh-TW": {
+        name: "CSS 毛玻璃效果產生器",
+        description:
+          "使用 CSS backdrop-filter 建立毛玻璃效果。在自己的圖片上調整模糊與不透明度，預覽純色替代效果並複製 CSS 類別。",
+      },
+    },
+  },
+  {
     slug: "css-gradient-generator",
     category: "web",
     icon: "image",

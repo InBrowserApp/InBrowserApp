@@ -1,0 +1,23 @@
+{
+  "preview": "Pratinjau",
+  "title": "Kaca buram",
+  "choose": "Pilih latar belakang",
+  "sample": "Gunakan contoh",
+  "loading": "Memuat…",
+  "error": "Pilih gambar PNG, JPEG, atau WebP statis yang valid hingga 50 megapiksel.",
+  "fallback": "Pratinjau warna solid",
+  "automatic": "Pengaturan browser atau sistem Anda mengharuskan pratinjau warna solid.",
+  "settings": "Efek kaca",
+  "tint": "Warna",
+  "light": "Terang",
+  "dark": "Gelap",
+  "blur": "Blur latar belakang",
+  "opacity": "Opasitas warna",
+  "saturation": "Saturasi latar belakang",
+  "border": "Opasitas bingkai",
+  "radius": "Radius sudut",
+  "reset": "Atur ulang",
+  "copy": "Salin CSS",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

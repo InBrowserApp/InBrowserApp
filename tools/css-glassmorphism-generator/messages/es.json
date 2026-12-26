@@ -1,0 +1,23 @@
+{
+  "preview": "Vista previa",
+  "title": "Vidrio esmerilado",
+  "choose": "Elegir fondo",
+  "sample": "Usar ejemplo",
+  "loading": "Cargando…",
+  "error": "Elige una imagen fija PNG, JPEG o WebP válida de hasta 50 megapíxeles.",
+  "fallback": "Ver alternativa sólida",
+  "automatic": "La configuración del navegador o del sistema requiere una vista previa sólida.",
+  "settings": "Efecto de vidrio",
+  "tint": "Tono",
+  "light": "Claro",
+  "dark": "Oscuro",
+  "blur": "Desenfoque del fondo",
+  "opacity": "Opacidad del tono",
+  "saturation": "Saturación del fondo",
+  "border": "Opacidad del borde",
+  "radius": "Radio de las esquinas",
+  "reset": "Restablecer",
+  "copy": "Copiar CSS",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

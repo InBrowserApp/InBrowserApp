@@ -1,0 +1,4 @@
+{
+  "name": "CSS Glassmorphism Generator",
+  "description": "Create a frosted glass effect with CSS backdrop-filter. Adjust blur and opacity over your own image, preview a solid fallback and copy the CSS class."
+}

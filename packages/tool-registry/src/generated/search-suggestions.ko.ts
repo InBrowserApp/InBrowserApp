@@ -1174,6 +1174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS 글래스모피즘 생성기",
+    slug: "css-glassmorphism-generator",
+  },
+  {
+    category: "web",
     name: "CSS 그라디언트 생성기",
     slug: "css-gradient-generator",
   },

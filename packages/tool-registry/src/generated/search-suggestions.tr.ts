@@ -1174,6 +1174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS Buzlu Cam Efekti Oluşturucu",
+    slug: "css-glassmorphism-generator",
+  },
+  {
+    category: "web",
     name: "CSS Gradyan Oluşturucu",
     slug: "css-gradient-generator",
   },

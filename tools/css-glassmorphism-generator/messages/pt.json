@@ -1,0 +1,23 @@
+{
+  "preview": "Prévia",
+  "title": "Vidro fosco",
+  "choose": "Escolher fundo",
+  "sample": "Usar exemplo",
+  "loading": "Carregando…",
+  "error": "Escolha uma imagem estática PNG, JPEG ou WebP válida de até 50 megapixels.",
+  "fallback": "Ver fundo sólido",
+  "automatic": "As configurações do navegador ou do sistema exigem uma prévia com fundo sólido.",
+  "settings": "Efeito de vidro",
+  "tint": "Tonalidade",
+  "light": "Clara",
+  "dark": "Escura",
+  "blur": "Desfoque do fundo",
+  "opacity": "Opacidade da tonalidade",
+  "saturation": "Saturação do fundo",
+  "border": "Opacidade da borda",
+  "radius": "Raio dos cantos",
+  "reset": "Redefinir",
+  "copy": "Copiar CSS",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

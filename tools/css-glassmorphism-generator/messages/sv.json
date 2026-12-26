@@ -1,0 +1,23 @@
+{
+  "preview": "Förhandsvisning",
+  "title": "Frostat glas",
+  "choose": "Välj bakgrund",
+  "sample": "Använd exempel",
+  "loading": "Läser in…",
+  "error": "Välj en giltig stillbild i PNG-, JPEG- eller WebP-format på högst 50 megapixlar.",
+  "fallback": "Visa heltäckande reserv",
+  "automatic": "Inställningarna i webbläsaren eller systemet kräver en heltäckande förhandsvisning.",
+  "settings": "Glaseffekt",
+  "tint": "Färgton",
+  "light": "Ljus",
+  "dark": "Mörk",
+  "blur": "Bakgrundsoskärpa",
+  "opacity": "Färgtonens opacitet",
+  "saturation": "Bakgrundens mättnad",
+  "border": "Kantens opacitet",
+  "radius": "Hörnradie",
+  "reset": "Återställ",
+  "copy": "Kopiera CSS",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}
