@@ -1,0 +1,18 @@
+{
+  "source": "Plain text",
+  "open": "Open TXT",
+  "paste": "Paste text here or open a UTF-8 TXT file.",
+  "example": "Load example",
+  "clear": "Clear",
+  "sample": "Meeting notes\n\n#1  Review the draft\n#2  Confirm the date\n\nNext meeting:\tMonday at 10:00",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "mono": "Use a monospaced font",
+  "hint": "Each line becomes a Word paragraph. Blank lines and tabs are kept.",
+  "download": "Download DOCX",
+  "working": "Creating document…",
+  "ready": "Your Word document is ready.",
+  "readError": "Open a nonempty UTF-8 text file without binary data or unsupported control characters.",
+  "limit": "Use up to 2 MiB of text, 20,000 lines and 50,000 tabs. Split larger files first.",
+  "failed": "Could not create the document. Try again with less text."
+}

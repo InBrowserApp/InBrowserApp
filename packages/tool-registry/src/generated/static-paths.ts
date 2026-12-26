@@ -108562,6 +108562,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "txt-to-docx-converter",
+    language: "ar",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "de",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "en",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "es",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "fr",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "he",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "hi",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "id",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "it",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "ja",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "ko",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "ms",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "nl",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "no",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "pl",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "pt",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "ru",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "sv",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "th",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "tr",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "vi",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "txt-to-docx-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "txt-to-epub-converter",
     language: "ar",
   },

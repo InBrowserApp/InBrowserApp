@@ -5903,6 +5903,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "two-sample-t-test-calculator",
   },
   {
+    category: "document",
+    name: "محول TXT إلى Word",
+    slug: "txt-to-docx-converter",
+  },
+  {
     category: "ebook",
     name: "محول TXT إلى EPUB",
     slug: "txt-to-epub-converter",

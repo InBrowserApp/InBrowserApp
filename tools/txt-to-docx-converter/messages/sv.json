@@ -1,0 +1,18 @@
+{
+  "source": "Oformaterad text",
+  "open": "Öppna TXT",
+  "paste": "Klistra in text här eller öppna en UTF-8-kodad TXT-fil.",
+  "example": "Läs in exempel",
+  "clear": "Rensa",
+  "sample": "Mötesanteckningar\n\n#1  Granska utkastet\n#2  Bekräfta datumet\n\nNästa möte:\tmåndag kl. 10.00",
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "mono": "Använd ett teckensnitt med fast bredd",
+  "hint": "Varje rad blir ett Word-stycke. Tomma rader och tabbar behålls.",
+  "download": "Ladda ner DOCX",
+  "working": "Skapar dokument…",
+  "ready": "Ditt Word-dokument är klart.",
+  "readError": "Öppna en UTF-8-kodad textfil som inte är tom och som saknar binärdata och styrtecken som inte stöds.",
+  "limit": "Använd högst 2 MiB text, 20 000 rader och 50 000 tabbar. Dela först upp större filer.",
+  "failed": "Det gick inte att skapa dokumentet. Försök igen med mindre text."
+}

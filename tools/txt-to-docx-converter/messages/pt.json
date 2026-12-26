@@ -1,0 +1,18 @@
+{
+  "source": "Texto simples",
+  "open": "Abrir TXT",
+  "paste": "Cole o texto aqui ou abra um arquivo TXT em UTF-8.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "sample": "Notas da reunião\n\n#1  Revisar o rascunho\n#2  Confirmar a data\n\nPróxima reunião:\tsegunda-feira às 10:00",
+  "paper": "Tamanho do papel",
+  "letter": "US Letter",
+  "mono": "Usar fonte monoespaçada",
+  "hint": "Cada linha se torna um parágrafo do Word. Linhas em branco e tabulações são preservadas.",
+  "download": "Baixar DOCX",
+  "working": "Criando documento…",
+  "ready": "Seu documento Word está pronto.",
+  "readError": "Abra um arquivo de texto UTF-8 não vazio, sem dados binários ou caracteres de controle não suportados.",
+  "limit": "Use no máximo 2 MiB de texto, 20.000 linhas e 50.000 tabulações. Divida arquivos maiores primeiro.",
+  "failed": "Não foi possível criar o documento. Tente novamente com menos texto."
+}

@@ -1187,6 +1187,7 @@
     "@tool/tuck-end-box-dieline-generator": "workspace:*",
     "@tool/tv-size-distance-calculator": "workspace:*",
     "@tool/two-sample-t-test-calculator": "workspace:*",
+    "@tool/txt-to-docx-converter": "workspace:*",
     "@tool/txt-to-epub-converter": "workspace:*",
     "@tool/typing-speed-test": "workspace:*",
     "@tool/typst-to-pdf-converter": "workspace:*",

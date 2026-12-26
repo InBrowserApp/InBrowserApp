@@ -1,0 +1,18 @@
+{
+  "source": "Teks biasa",
+  "open": "Buka TXT",
+  "paste": "Tempel teks di sini atau buka file TXT UTF-8.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "sample": "Catatan rapat\n\n#1  Tinjau draf\n#2  Pastikan tanggal\n\nRapat berikutnya:\tSenin pukul 10.00",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "mono": "Gunakan font monospace",
+  "hint": "Setiap baris menjadi paragraf Word. Baris kosong dan tab dipertahankan.",
+  "download": "Unduh DOCX",
+  "working": "Membuat dokumen…",
+  "ready": "Dokumen Word Anda siap.",
+  "readError": "Buka file teks UTF-8 yang tidak kosong dan tidak berisi data biner atau karakter kontrol yang tidak didukung.",
+  "limit": "Gunakan maksimal 2 MiB teks, 20.000 baris, dan 50.000 tab. Bagi file yang lebih besar terlebih dahulu.",
+  "failed": "Dokumen tidak dapat dibuat. Kurangi teks dan coba lagi."
+}

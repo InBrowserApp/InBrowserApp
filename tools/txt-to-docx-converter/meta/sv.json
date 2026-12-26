@@ -1,0 +1,4 @@
+{
+  "name": "TXT till Word-konverterare",
+  "description": "Konvertera en TXT-fil eller inklistrad text till ett redigerbart Word-dokument (.docx). Behåll radbrytningar, blanksteg och tabbar. Texten stannar i webbläsaren."
+}

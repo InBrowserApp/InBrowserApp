@@ -1,0 +1,18 @@
+{
+  "source": "Teks biasa",
+  "open": "Buka TXT",
+  "paste": "Tampal teks di sini atau buka fail TXT UTF-8.",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "sample": "Nota mesyuarat\n\n#1  Semak draf\n#2  Sahkan tarikh\n\nMesyuarat seterusnya:\tIsnin pada 10:00",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "mono": "Gunakan fon lebar tetap",
+  "hint": "Setiap baris menjadi satu perenggan Word. Baris kosong dan tab dikekalkan.",
+  "download": "Muat turun DOCX",
+  "working": "Sedang mencipta dokumen…",
+  "ready": "Dokumen Word anda sudah sedia.",
+  "readError": "Buka fail teks UTF-8 yang tidak kosong dan tidak mengandungi data binari atau aksara kawalan yang tidak disokong.",
+  "limit": "Gunakan sehingga 2 MiB teks, 20,000 baris dan 50,000 tab. Bahagikan fail yang lebih besar dahulu.",
+  "failed": "Dokumen tidak dapat dicipta. Kurangkan teks dan cuba lagi."
+}
