@@ -6083,6 +6083,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "إظهار أوراق Excel المخفية",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "تحويل Unicode",
     slug: "unicode-escape-unescape",

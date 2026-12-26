@@ -6083,6 +6083,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Excel-Arbeitsblätter einblenden",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Unicode-Escaping und -Unescaping",
     slug: "unicode-escape-unescape",

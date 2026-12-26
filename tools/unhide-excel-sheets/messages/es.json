@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Elegir libro",
+  "changeFile": "Cambiar libro",
+  "dropHint": "o arrastra aquí un archivo .xlsx",
+  "privacy": "Tu libro permanece en este dispositivo.",
+  "hint": "Comprueba las hojas ocultas antes de descargar una copia. El archivo original no cambia.",
+  "busy": "Comprobando hojas…",
+  "cancel": "Cancelar",
+  "limit": "Elige un XLSX de hasta 64 MiB con menos hojas o archivos incrustados.",
+  "failed": "Elige un libro .xlsx válido, sin firma, cifrado ni macros.",
+  "protected": "La estructura de este libro está protegida. Elige una copia sin protección.",
+  "empty": "Todas las hojas ya están visibles.",
+  "found": "Hojas ocultas",
+  "hidden": "Oculta",
+  "veryHidden": "Muy oculta",
+  "warning": "La copia muestra todas las hojas. Revisa los datos sensibles antes de compartirla.",
+  "download": "Descargar XLSX con todas las hojas visibles",
+  "clear": "Borrar"
+}

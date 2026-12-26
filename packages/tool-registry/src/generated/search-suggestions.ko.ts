@@ -6083,6 +6083,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Excel 시트 숨기기 취소",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Unicode 이스케이프 / 언이스케이프",
     slug: "unicode-escape-unescape",

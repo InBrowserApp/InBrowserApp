@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Velg arbeidsbok",
+  "changeFile": "Bytt arbeidsbok",
+  "dropHint": "eller slipp en .xlsx-fil her",
+  "privacy": "Arbeidsboken blir på denne enheten.",
+  "hint": "Kontroller hvilke ark som er skjult før du laster ned en kopi. Originalfilen forblir uendret.",
+  "busy": "Kontrollerer regneark…",
+  "cancel": "Avbryt",
+  "limit": "Velg en XLSX-fil på opptil 64 MiB med færre ark eller innebygde filer.",
+  "failed": "Velg en gyldig, usignert .xlsx-arbeidsbok uten kryptering eller makroer.",
+  "protected": "Strukturen i arbeidsboken er beskyttet. Velg en ubeskyttet kopi.",
+  "empty": "Alle ark er allerede synlige.",
+  "found": "Skjulte ark",
+  "hidden": "Skjult",
+  "veryHidden": "Svært skjult",
+  "warning": "Kopien gjør alle ark synlige. Sjekk sensitive data før du deler.",
+  "download": "Last ned XLSX med alle ark synlige",
+  "clear": "Tøm"
+}

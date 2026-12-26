@@ -6083,6 +6083,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Afficher les feuilles masquées d’Excel",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Échappement / Désechappement Unicode",
     slug: "unicode-escape-unescape",

@@ -6083,6 +6083,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Hiện trang tính Excel bị ẩn",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Mã hóa / giải mã escape Unicode",
     slug: "unicode-escape-unescape",

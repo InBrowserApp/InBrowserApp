@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Välj arbetsbok",
+  "changeFile": "Byt arbetsbok",
+  "dropHint": "eller släpp en .xlsx-fil här",
+  "privacy": "Arbetsboken stannar på den här enheten.",
+  "hint": "Kontrollera vilka blad som är dolda innan du laddar ner en kopia. Originalfilen ändras inte.",
+  "busy": "Kontrollerar kalkylblad…",
+  "cancel": "Avbryt",
+  "limit": "Välj en XLSX-fil på högst 64 MiB med färre blad eller inbäddade filer.",
+  "failed": "Välj en giltig, osignerad .xlsx-arbetsbok utan kryptering eller makron.",
+  "protected": "Arbetsbokens struktur är skyddad. Välj en oskyddad kopia.",
+  "empty": "Alla blad är redan synliga.",
+  "found": "Dolda blad",
+  "hidden": "Dolt",
+  "veryHidden": "Mycket dolt",
+  "warning": "Kopian gör alla blad synliga. Kontrollera känsliga uppgifter innan du delar.",
+  "download": "Ladda ner XLSX med alla blad synliga",
+  "clear": "Rensa"
+}

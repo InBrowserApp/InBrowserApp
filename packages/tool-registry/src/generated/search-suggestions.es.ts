@@ -6083,6 +6083,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Mostrar hojas ocultas de Excel",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Escape / Unescape Unicode",
     slug: "unicode-escape-unescape",

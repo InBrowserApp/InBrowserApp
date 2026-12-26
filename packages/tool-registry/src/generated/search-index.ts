@@ -158182,6 +158182,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "unhide-excel-sheets",
+    category: "spreadsheet",
+    icon: "eye",
+    tags: [
+      "unhide sheets",
+      "hidden worksheets",
+      "VeryHidden",
+      "Excel",
+      "XLSX",
+      "show all tabs",
+      "workbook",
+    ],
+    locales: {
+      ar: {
+        name: "إظهار أوراق Excel المخفية",
+        description:
+          "ابحث عن الأوراق المخفية وVeryHidden في مصنف XLSX، وراجع أسماءها ونزّل نسخة تظهر فيها جميع الأوراق دون رفع الملف.",
+      },
+      de: {
+        name: "Excel-Arbeitsblätter einblenden",
+        description:
+          "Finde ausgeblendete und VeryHidden-Blätter in einer XLSX-Arbeitsmappe. Prüfe die Namen und lade eine Kopie mit allen sichtbaren Blättern herunter, ohne die Datei hochzuladen.",
+      },
+      en: {
+        name: "Unhide Excel Sheets",
+        description:
+          "Find hidden and VeryHidden sheets in an XLSX workbook. Review the sheet names and download a copy with all sheets visible, without uploading your file.",
+      },
+      es: {
+        name: "Mostrar hojas ocultas de Excel",
+        description:
+          "Encuentra hojas ocultas y VeryHidden en un libro XLSX. Revisa sus nombres y descarga una copia con todas visibles sin subir el archivo.",
+      },
+      fr: {
+        name: "Afficher les feuilles masquées d’Excel",
+        description:
+          "Trouvez les feuilles masquées et VeryHidden d’un classeur XLSX. Vérifiez leurs noms et téléchargez une copie où toutes sont visibles sans envoyer le fichier.",
+      },
+      he: {
+        name: "הצגת גיליונות מוסתרים ב־Excel",
+        description:
+          "מצאו גיליונות מוסתרים ו־VeryHidden בחוברת XLSX, בדקו את שמותיהם והורידו עותק שכל גיליונותיו גלויים ללא העלאת הקובץ.",
+      },
+      hi: {
+        name: "Excel की छिपी शीट दिखाएँ",
+        description:
+          "XLSX वर्कबुक में छिपी और VeryHidden शीट खोजें। नाम जाँचें और फ़ाइल अपलोड किए बिना सभी शीट दिखाने वाली कॉपी डाउनलोड करें।",
+      },
+      id: {
+        name: "Tampilkan Lembar Excel yang Tersembunyi",
+        description:
+          "Temukan lembar tersembunyi dan VeryHidden dalam buku kerja XLSX. Periksa namanya dan unduh salinan dengan semua lembar terlihat tanpa mengunggah file.",
+      },
+      it: {
+        name: "Mostra fogli Excel nascosti",
+        description:
+          "Trova i fogli nascosti e VeryHidden in una cartella XLSX. Controlla i nomi e scarica una copia con tutti i fogli visibili senza caricare il file.",
+      },
+      ja: {
+        name: "Excel シートの再表示",
+        description:
+          "XLSX ブック内の非表示および VeryHidden のシートを探します。シート名を確認し、ファイルをアップロードせずにすべてのシートを表示したコピーをダウンロードできます。",
+      },
+      ko: {
+        name: "Excel 시트 숨기기 취소",
+        description:
+          "XLSX 통합 문서에서 숨김 및 VeryHidden 시트를 찾습니다. 시트 이름을 확인하고 파일을 업로드하지 않고 모든 시트가 표시된 사본을 다운로드하세요.",
+      },
+      ms: {
+        name: "Paparkan Helaian Excel Tersembunyi",
+        description:
+          "Cari helaian tersembunyi dan VeryHidden dalam buku kerja XLSX. Semak nama dan muat turun salinan dengan semua helaian kelihatan tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "Verborgen Excel-bladen zichtbaar maken",
+        description:
+          "Vind verborgen en VeryHidden-bladen in een XLSX-werkmap. Bekijk de namen en download een kopie met alle bladen zichtbaar zonder je bestand te uploaden.",
+      },
+      no: {
+        name: "Vis skjulte Excel-ark",
+        description:
+          "Finn skjulte og VeryHidden-ark i en XLSX-arbeidsbok. Kontroller navnene og last ned en kopi med alle ark synlige uten å laste opp filen.",
+      },
+      pl: {
+        name: "Odkryj arkusze Excela",
+        description:
+          "Znajdź ukryte arkusze oraz arkusze VeryHidden w skoroszycie XLSX. Sprawdź nazwy i pobierz kopię ze wszystkimi widocznymi arkuszami bez przesyłania pliku.",
+      },
+      pt: {
+        name: "Reexibir planilhas do Excel",
+        description:
+          "Encontre planilhas ocultas e VeryHidden em uma pasta XLSX. Confira os nomes e baixe uma cópia com todas visíveis sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Отобразить листы Excel",
+        description:
+          "Найдите скрытые листы и листы VeryHidden в книге XLSX. Проверьте имена листов и скачайте копию, в которой все листы видимы, не загружая файл на сервер.",
+      },
+      sv: {
+        name: "Visa dolda Excel-blad",
+        description:
+          "Hitta dolda och VeryHidden-blad i en XLSX-arbetsbok. Granska namnen och ladda ner en kopia med alla blad synliga utan att ladda upp filen.",
+      },
+      th: {
+        name: "แสดงแผ่นงาน Excel ที่ซ่อน",
+        description:
+          "ค้นหาแผ่นงานที่ซ่อนและ VeryHidden ในสมุดงาน XLSX ตรวจชื่อและดาวน์โหลดสำเนาที่แสดงทุกแผ่นงานโดยไม่อัปโหลดไฟล์",
+      },
+      tr: {
+        name: "Excel Sayfalarını Göster",
+        description:
+          "XLSX çalışma kitabındaki gizli ve VeryHidden sayfaları bulun. Sayfa adlarını inceleyin ve dosyanızı yüklemeden tüm sayfaları görünür bir kopya indirin.",
+      },
+      vi: {
+        name: "Hiện trang tính Excel bị ẩn",
+        description:
+          "Tìm trang tính ẩn và VeryHidden trong sổ XLSX. Xem tên và tải bản sao hiện tất cả trang tính mà không tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "取消隐藏 Excel 工作表",
+        description:
+          "查找 XLSX 工作簿中隐藏和 VeryHidden 的工作表。查看工作表名称，无需上传文件即可下载所有工作表均可见的副本。",
+      },
+      "zh-TW": {
+        name: "取消隱藏 Excel 工作表",
+        description:
+          "尋找 XLSX 活頁簿中隱藏和 VeryHidden 的工作表。查看工作表名稱，無須上傳檔案即可下載所有工作表均可見的副本。",
+      },
+    },
+  },
+  {
     slug: "unicode-escape-unescape",
     category: "web",
     icon: "globe",

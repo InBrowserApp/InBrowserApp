@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Wybierz skoroszyt",
+  "changeFile": "Zmień skoroszyt",
+  "dropHint": "lub upuść tutaj plik .xlsx",
+  "privacy": "Skoroszyt pozostaje na tym urządzeniu.",
+  "hint": "Sprawdź ukryte arkusze przed pobraniem kopii. Oryginalny plik pozostaje bez zmian.",
+  "busy": "Sprawdzanie arkuszy…",
+  "cancel": "Anuluj",
+  "limit": "Wybierz plik XLSX do 64 MiB z mniejszą liczbą arkuszy lub osadzonych plików.",
+  "failed": "Wybierz poprawny skoroszyt .xlsx bez podpisu, szyfrowania i makr.",
+  "protected": "Struktura tego skoroszytu jest chroniona. Wybierz niechronioną kopię.",
+  "empty": "Wszystkie arkusze są już widoczne.",
+  "found": "Ukryte arkusze",
+  "hidden": "Ukryty",
+  "veryHidden": "Bardzo ukryty",
+  "warning": "W kopii wszystkie arkusze będą widoczne. Przed udostępnieniem sprawdź poufne dane.",
+  "download": "Pobierz XLSX ze wszystkimi widocznymi arkuszami",
+  "clear": "Wyczyść"
+}

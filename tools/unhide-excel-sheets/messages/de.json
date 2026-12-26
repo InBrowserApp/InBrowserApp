@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Arbeitsmappe auswählen",
+  "changeFile": "Arbeitsmappe ändern",
+  "dropHint": "oder eine .xlsx-Datei hier ablegen",
+  "privacy": "Deine Arbeitsmappe bleibt auf diesem Gerät.",
+  "hint": "Prüfe vor dem Download, welche Blätter ausgeblendet sind. Das Original bleibt unverändert.",
+  "busy": "Arbeitsblätter werden geprüft…",
+  "cancel": "Abbrechen",
+  "limit": "Wähle eine XLSX-Datei bis 64 MiB mit weniger Blättern oder eingebetteten Dateien.",
+  "failed": "Wähle eine gültige, unsignierte .xlsx-Arbeitsmappe ohne Verschlüsselung oder Makros.",
+  "protected": "Die Struktur dieser Arbeitsmappe ist geschützt. Wähle eine ungeschützte Kopie.",
+  "empty": "Alle Blätter sind bereits sichtbar.",
+  "found": "Ausgeblendete Blätter",
+  "hidden": "Ausgeblendet",
+  "veryHidden": "Sehr ausgeblendet",
+  "warning": "Die Kopie macht alle Blätter sichtbar. Prüfe vor dem Teilen auf vertrauliche Daten.",
+  "download": "XLSX mit allen sichtbaren Blättern herunterladen",
+  "clear": "Leeren"
+}

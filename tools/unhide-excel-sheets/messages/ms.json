@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Pilih buku kerja",
+  "changeFile": "Tukar buku kerja",
+  "dropHint": "atau letakkan fail .xlsx di sini",
+  "privacy": "Buku kerja kekal pada peranti ini.",
+  "hint": "Semak helaian tersembunyi sebelum memuat turun salinan. Fail asal tidak berubah.",
+  "busy": "Menyemak lembaran kerja…",
+  "cancel": "Batal",
+  "limit": "Pilih XLSX sehingga 64 MiB dengan lebih sedikit helaian atau fail terbenam.",
+  "failed": "Pilih buku kerja .xlsx sah yang tidak ditandatangani, tanpa penyulitan atau makro.",
+  "protected": "Struktur buku kerja dilindungi. Pilih salinan tanpa perlindungan.",
+  "empty": "Semua helaian sudah kelihatan.",
+  "found": "Helaian tersembunyi",
+  "hidden": "Tersembunyi",
+  "veryHidden": "Sangat tersembunyi",
+  "warning": "Salinan memaparkan semua helaian. Semak data sensitif sebelum berkongsi.",
+  "download": "Muat turun XLSX dengan semua helaian kelihatan",
+  "clear": "Kosongkan"
+}

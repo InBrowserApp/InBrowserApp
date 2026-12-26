@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Çalışma kitabı seç",
+  "changeFile": "Çalışma kitabını değiştir",
+  "dropHint": "veya bir .xlsx dosyasını buraya bırakın",
+  "privacy": "Çalışma kitabınız bu cihazda kalır.",
+  "hint": "Kopyayı indirmeden önce gizli sayfaları kontrol edin. Özgün dosyanız değişmez.",
+  "busy": "Çalışma sayfaları kontrol ediliyor…",
+  "cancel": "İptal",
+  "limit": "En fazla 64 MiB boyutunda, daha az sayfa veya gömülü dosya içeren bir XLSX seçin.",
+  "failed": "İmzasız, şifrelenmemiş ve makro içermeyen geçerli bir .xlsx çalışma kitabı seçin.",
+  "protected": "Bu çalışma kitabının yapısı korunuyor. Korumasız bir kopya seçin.",
+  "empty": "Tüm sayfalar zaten görünür.",
+  "found": "Gizli sayfalar",
+  "hidden": "Gizli",
+  "veryHidden": "Çok gizli",
+  "warning": "Kopyada tüm sayfalar görünür olur. Paylaşmadan önce hassas verileri kontrol edin.",
+  "download": "Tüm sayfaları görünür XLSX indir",
+  "clear": "Temizle"
+}
