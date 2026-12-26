@@ -1,0 +1,4 @@
+{
+  "name": "Excel Comment Extractor",
+  "description": "Export Excel comments, replies and cell notes to CSV. Search feedback by author, text or cell and filter by worksheet without uploading your workbook."
+}

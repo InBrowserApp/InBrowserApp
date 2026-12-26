@@ -1819,6 +1819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "เครื่องมือดึงความคิดเห็น Excel",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "ตัวแปลงเลขลำดับวันที่ Excel",
     slug: "excel-date-converter",
   },

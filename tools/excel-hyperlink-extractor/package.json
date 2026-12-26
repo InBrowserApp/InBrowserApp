@@ -9,11 +9,8 @@
   },
   "dependencies": {
     "@workspace/spreadsheet-export": "workspace:*",
-    "@zip.js/zip.js": "catalog:",
-    "saxes": "catalog:",
     "@workspace/tool-sdk": "workspace:*",
-    "@workspace/ui": "workspace:*",
-    "@workspace/record-csv": "workspace:*"
+    "@workspace/ui": "workspace:*"
   },
   "peerDependencies": {
     "astro": "catalog:",

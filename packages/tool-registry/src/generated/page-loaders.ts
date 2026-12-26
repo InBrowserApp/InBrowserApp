@@ -463,6 +463,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "ev-charging-time-calculator": () =>
     import("@tool/ev-charging-time-calculator/page"),
   "excel-column-converter": () => import("@tool/excel-column-converter/page"),
+  "excel-comment-extractor": () => import("@tool/excel-comment-extractor/page"),
   "excel-date-converter": () => import("@tool/excel-date-converter/page"),
   "excel-formula-extractor": () => import("@tool/excel-formula-extractor/page"),
   "excel-hyperlink-extractor": () =>

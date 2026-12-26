@@ -47264,6 +47264,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "excel-comment-extractor",
+    category: "spreadsheet",
+    icon: "messages-square",
+    tags: [
+      "Excel comments",
+      "Excel notes",
+      "export comments to CSV",
+      "XLSX",
+      "XLSM",
+      "cell notes",
+      "threaded comments",
+      "replies",
+    ],
+    locales: {
+      ar: {
+        name: "مستخرج تعليقات Excel",
+        description:
+          "صدّر تعليقات Excel وردوده وملاحظات الخلايا إلى CSV. ابحث بالمؤلف أو النص أو الخلية ورشّح حسب الورقة دون رفع المصنف.",
+      },
+      de: {
+        name: "Excel-Kommentare exportieren",
+        description:
+          "Exportiere Excel-Kommentare, Antworten und Zellnotizen als CSV. Durchsuche Rückmeldungen nach Autor, Text oder Zelle und filtere nach Tabellenblatt, ohne die Arbeitsmappe hochzuladen.",
+      },
+      en: {
+        name: "Excel Comment Extractor",
+        description:
+          "Export Excel comments, replies and cell notes to CSV. Search feedback by author, text or cell and filter by worksheet without uploading your workbook.",
+      },
+      es: {
+        name: "Extraer comentarios de Excel",
+        description:
+          "Exporta comentarios, respuestas y notas de celda de Excel a CSV. Busca por autor, texto o celda y filtra por hoja sin subir el libro.",
+      },
+      fr: {
+        name: "Extraire les commentaires Excel",
+        description:
+          "Exportez commentaires, réponses et notes de cellule Excel en CSV. Recherchez par auteur, texte ou cellule et filtrez par feuille sans envoyer le classeur.",
+      },
+      he: {
+        name: "חילוץ תגובות והערות מ־Excel",
+        description:
+          "ייצאו תגובות, מענים והערות תאים של Excel ל־CSV. חפשו לפי מחבר, טקסט או תא וסננו לפי גיליון ללא העלאת החוברת.",
+      },
+      hi: {
+        name: "Excel टिप्पणी एक्सट्रैक्टर",
+        description:
+          "Excel टिप्पणियाँ, जवाब और सेल नोट CSV में निर्यात करें। वर्कबुक अपलोड किए बिना लेखक, पाठ या सेल से खोजें और वर्कशीट फ़िल्टर करें।",
+      },
+      id: {
+        name: "Ekstraktor Komentar Excel",
+        description:
+          "Ekspor komentar, balasan, dan catatan sel Excel ke CSV. Cari berdasarkan penulis, teks, atau sel dan filter lembar tanpa mengunggah buku kerja.",
+      },
+      it: {
+        name: "Estrarre commenti Excel",
+        description:
+          "Esporta commenti, risposte e note di cella Excel in CSV. Cerca per autore, testo o cella e filtra per foglio senza caricare la cartella.",
+      },
+      ja: {
+        name: "Excelコメント抽出",
+        description:
+          "Excelのコメント、返信、セルのメモをCSVに出力。ブックをアップロードせず、作成者、文章、セルで検索し、ワークシートで絞り込めます。",
+      },
+      ko: {
+        name: "Excel 댓글 추출기",
+        description:
+          "Excel 댓글, 답글과 셀 메모를 CSV로 내보냅니다. 통합 문서를 업로드하지 않고 작성자, 텍스트 또는 셀로 검색하고 워크시트별로 필터링하세요.",
+      },
+      ms: {
+        name: "Pengekstrak Komen Excel",
+        description:
+          "Eksport komen, balasan dan nota sel Excel ke CSV. Cari mengikut pengarang, teks atau sel dan tapis lembaran tanpa memuat naik buku kerja.",
+      },
+      nl: {
+        name: "Excel-opmerkingen exporteren",
+        description:
+          "Exporteer Excel-opmerkingen, antwoorden en celnotities naar CSV. Doorzoek feedback op auteur, tekst of cel en filter op werkblad zonder je werkmap te uploaden.",
+      },
+      no: {
+        name: "Eksporter Excel-kommentarer",
+        description:
+          "Eksporter Excel-kommentarer, svar og cellenotater til CSV. Søk etter forfatter, tekst eller celle og filtrer etter regneark uten å laste opp arbeidsboken.",
+      },
+      pl: {
+        name: "Eksport komentarzy Excel",
+        description:
+          "Eksportuj komentarze, odpowiedzi i notatki komórek Excela do CSV. Szukaj opinii według autora, tekstu lub komórki i filtruj arkusze bez przesyłania skoroszytu.",
+      },
+      pt: {
+        name: "Extrair comentários do Excel",
+        description:
+          "Exporte comentários, respostas e notas de célula do Excel em CSV. Pesquise por autor, texto ou célula e filtre por planilha sem enviar a pasta de trabalho.",
+      },
+      ru: {
+        name: "Извлечение комментариев Excel",
+        description:
+          "Экспортируйте комментарии, ответы и заметки ячеек Excel в CSV. Ищите отзывы по автору, тексту или ячейке и фильтруйте по листу без загрузки книги.",
+      },
+      sv: {
+        name: "Exportera Excel-kommentarer",
+        description:
+          "Exportera Excel-kommentarer, svar och cellanteckningar till CSV. Sök efter författare, text eller cell och filtrera efter kalkylblad utan att ladda upp arbetsboken.",
+      },
+      th: {
+        name: "เครื่องมือดึงความคิดเห็น Excel",
+        description:
+          "ส่งออกความคิดเห็น คำตอบ และบันทึกเซลล์ Excel เป็น CSV ค้นหาตามผู้เขียน ข้อความ หรือเซลล์ และกรองตามเวิร์กชีตโดยไม่อัปโหลดเวิร์กบุ๊ก",
+      },
+      tr: {
+        name: "Excel Yorum Çıkarıcı",
+        description:
+          "Excel yorumlarını, yanıtlarını ve hücre notlarını CSV dışa aktarın. Çalışma kitabını yüklemeden yazar, metin veya hücreye göre arayın ve sayfaya göre filtreleyin.",
+      },
+      vi: {
+        name: "Công cụ trích xuất nhận xét Excel",
+        description:
+          "Xuất nhận xét, câu trả lời và ghi chú ô trong Excel thành CSV. Tìm theo tác giả, văn bản hoặc ô và lọc theo trang tính mà không tải sổ làm việc lên.",
+      },
+      "zh-CN": {
+        name: "Excel 批注提取器",
+        description:
+          "将 Excel 批注、回复和单元格备注导出为 CSV。无需上传工作簿，即可按作者、文本或单元格搜索反馈并按工作表筛选。",
+      },
+      "zh-TW": {
+        name: "Excel 註解擷取器",
+        description:
+          "將 Excel 註解、回覆和儲存格備註匯出為 CSV。無須上傳活頁簿，即可依作者、文字或儲存格搜尋意見並依工作表篩選。",
+      },
+    },
+  },
+  {
     slug: "excel-date-converter",
     category: "spreadsheet",
     secondaryCategories: ["time"],

@@ -1819,6 +1819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Extraire les commentaires Excel",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Convertisseur de dates Excel et numéros de série",
     slug: "excel-date-converter",
   },

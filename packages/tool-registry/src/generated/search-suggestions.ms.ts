@@ -1819,6 +1819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Pengekstrak Komen Excel",
+    slug: "excel-comment-extractor",
+  },
+  {
+    category: "spreadsheet",
     name: "Penukar Nombor Siri Tarikh Excel",
     slug: "excel-date-converter",
   },

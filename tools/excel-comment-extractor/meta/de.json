@@ -1,0 +1,4 @@
+{
+  "name": "Excel-Kommentare exportieren",
+  "description": "Exportiere Excel-Kommentare, Antworten und Zellnotizen als CSV. Durchsuche Rückmeldungen nach Autor, Text oder Zelle und filtere nach Tabellenblatt, ohne die Arbeitsmappe hochzuladen."
+}

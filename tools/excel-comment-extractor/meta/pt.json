@@ -1,0 +1,4 @@
+{
+  "name": "Extrair comentários do Excel",
+  "description": "Exporte comentários, respostas e notas de célula do Excel em CSV. Pesquise por autor, texto ou célula e filtre por planilha sem enviar a pasta de trabalho."
+}
