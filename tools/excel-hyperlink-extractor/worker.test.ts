@@ -28,7 +28,7 @@ test("keeps linked ranges compact and reads hidden sheets, rich text and interna
   const rows = await extract(
     book(
       '<c r="A1" t="s"><v>0</v></c><c r="B1" t="inlineStr"><is><t>Go</t><rPh><t>reading</t></rPh></is></c>',
-      '<hyperlink ref="A1:A1048576" r:id="u" location="section"/><hyperlink ref="B1" location="Sheet2!A1"/><hyperlink ref="C1" display="File" r:id="u"/>',
+      '<hyperlink ref="A1:A1048576" r:id="u" location="section"/><hyperlink ref="B1" location="Price_x005F_x0041_!A1"/><hyperlink ref="C1" display="File" r:id="u"/>',
       {
         "xl/sharedStrings.xml":
           "<sst><si><r><t>Doc</t></r><r><t>s &amp; FAQ</t></r><rPh><t>phonetic</t></rPh></si></sst>",
@@ -42,7 +42,7 @@ test("keeps linked ranges compact and reads hidden sheets, rich text and interna
       target: "https://example.org/?x=1&y=2#section",
       label: "Docs & FAQ",
     },
-    { sheet: "A & B", address: "B1", target: "#Sheet2!A1", label: "Go" },
+    { sheet: "A & B", address: "B1", target: "#Price_x0041_!A1", label: "Go" },
     {
       sheet: "A & B",
       address: "C1",

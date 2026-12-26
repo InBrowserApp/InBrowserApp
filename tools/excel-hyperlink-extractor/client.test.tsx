@@ -11,8 +11,7 @@ import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { afterEach, expect, test, vi } from "vitest"
 import Client from "./client"
 import m from "./messages/en.json"
-import type { Link } from "./read"
-type Reply = Link[] | "failed"
+import type { Reply } from "./types"
 
 vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
 class TestWorker {
@@ -99,6 +98,9 @@ test("cancels work, ignores superseded results and recovers after read errors", 
   screen.getByText(m.busy)
   act(() => TestWorker.latest.onerror())
   screen.getByRole("alert")
+  pick()
+  TestWorker.latest.respond("limit")
+  screen.getByText(m.limit)
   pick()
   TestWorker.latest.respond([])
   screen.getByText(m.empty)

@@ -8,11 +8,9 @@ import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
 import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
 import { csvPreview } from "@workspace/record-csv/preview"
-import type { Link } from "./read"
-import type { Messages } from "./types"
+import type { Link, Messages, Reply } from "./types"
 
 type Props = { lang: string; messages: Messages }
-type Reply = Link[] | "failed" | "limit"
 const button = "h-auto min-h-11 max-w-full whitespace-normal"
 export default function Client({ lang, messages: m }: Props) {
   const [name, setName] = useState("")

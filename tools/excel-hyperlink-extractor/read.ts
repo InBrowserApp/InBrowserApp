@@ -7,12 +7,8 @@ import {
 } from "@zip.js/zip.js"
 import { SaxesParser, type SaxesTagNS } from "saxes"
 
-export type Link = {
-  sheet: string
-  address: string
-  target: string
-  label: string
-}
+import type { Link } from "./types"
+
 const MiB = 1024 ** 2
 function limit(tooLarge: boolean) {
   if (tooLarge) throw new Error("resource")
@@ -203,7 +199,7 @@ export async function extract(file: File) {
             const key = id(tag)
             const target = key ? targets.get(key) : ""
             if (target === undefined) return
-            const location = a.location?.value
+            const location = decode(a.location?.value ?? "")
             add(
               ref,
               target + (location ? "#" + location : ""),
