@@ -1183,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "coordinate-plane-generator",
   },
   {
+    category: "math",
+    name: "מחשבון מטריצת מתאמים",
+    slug: "correlation-matrix-calculator",
+  },
+  {
     category: "time",
     name: "ספירה לאחור לתאריך",
     slug: "countdown-to-date",

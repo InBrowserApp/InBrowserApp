@@ -1,0 +1,4 @@
+{
+  "name": "Correlatiematrix berekenen",
+  "description": "Plak kolommen uit een spreadsheet of CSV-gegevens en bereken correlaties volgens Pearson of Spearman. Bekijk de heatmap en de steekproefgrootte per paar en download de matrix als CSV."
+}

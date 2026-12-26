@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Matriks Korelasi",
+  "description": "Tampal lajur hamparan atau data CSV untuk mengira korelasi Pearson atau Spearman. Lihat peta haba dan saiz sampel bagi setiap pasangan, kemudian eksport matriks sebagai CSV."
+}

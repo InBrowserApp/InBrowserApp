@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Matriks Korelasi",
+  "description": "Tempel kolom dari lembar kerja atau data CSV untuk menghitung korelasi Pearson atau Spearman. Lihat peta panas dan ukuran sampel tiap pasangan, lalu ekspor matriks ke CSV."
+}

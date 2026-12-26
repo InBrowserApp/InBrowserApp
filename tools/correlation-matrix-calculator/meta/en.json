@@ -1,0 +1,4 @@
+{
+  "name": "Correlation Matrix Calculator",
+  "description": "Paste spreadsheet columns or CSV to calculate Pearson or Spearman correlations. See a heatmap with sample sizes for each pair and export the matrix as CSV."
+}

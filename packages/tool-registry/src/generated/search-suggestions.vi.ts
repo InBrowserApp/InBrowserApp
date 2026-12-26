@@ -1183,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "coordinate-plane-generator",
   },
   {
+    category: "math",
+    name: "Công cụ tính ma trận tương quan",
+    slug: "correlation-matrix-calculator",
+  },
+  {
     category: "time",
     name: "Đếm ngược đến một ngày",
     slug: "countdown-to-date",

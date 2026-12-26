@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator macierzy korelacji",
+  "description": "Wklej kolumny arkusza lub dane CSV i oblicz korelacje Pearsona lub Spearmana. Sprawdź mapę cieplną i liczebność próby dla każdej pary, a następnie pobierz macierz w formacie CSV."
+}

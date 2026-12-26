@@ -1,0 +1,4 @@
+{
+  "name": "Korrelationsmatrix berechnen",
+  "description": "Füge Tabellenspalten oder CSV-Daten ein und berechne Korrelationen nach Pearson oder Spearman. Sieh die Stichprobengröße je Paar in der Heatmap und lade die Matrix als CSV herunter."
+}

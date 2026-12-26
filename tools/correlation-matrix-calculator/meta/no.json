@@ -1,0 +1,4 @@
+{
+  "name": "Beregn korrelasjonsmatrise",
+  "description": "Lim inn regnearkkolonner eller CSV-data og beregn korrelasjoner med Pearson eller Spearman. Se varmekart og utvalgsstørrelse for hvert variabelpar, og last ned matrisen som CSV."
+}

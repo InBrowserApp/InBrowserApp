@@ -1183,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "coordinate-plane-generator",
   },
   {
+    category: "math",
+    name: "Calculateur de matrice de corrélation",
+    slug: "correlation-matrix-calculator",
+  },
+  {
     category: "time",
     name: "Compte à rebours jusqu’à une date",
     slug: "countdown-to-date",

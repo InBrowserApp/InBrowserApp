@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna korrelationsmatris",
+  "description": "Klistra in kolumner från ett kalkylblad eller CSV-data för att beräkna korrelationer enligt Pearson eller Spearman. Se värmekartan och antalet observationer per par och ladda ner matrisen som CSV."
+}
