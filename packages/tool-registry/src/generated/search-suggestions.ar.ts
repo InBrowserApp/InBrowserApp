@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cake-pan-converter",
   },
   {
+    category: "math",
+    name: "حاسبة السعرات الحرارية المحروقة",
+    slug: "calories-burned-calculator",
+  },
+  {
     category: "image",
     name: "الكاميرا",
     slug: "camera",

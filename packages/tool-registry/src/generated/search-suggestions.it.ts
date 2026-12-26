@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cake-pan-converter",
   },
   {
+    category: "math",
+    name: "Calcolatore calorie bruciate",
+    slug: "calories-burned-calculator",
+  },
+  {
     category: "image",
     name: "Fotocamera",
     slug: "camera",

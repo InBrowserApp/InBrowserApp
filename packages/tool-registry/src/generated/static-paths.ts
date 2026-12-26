@@ -13986,6 +13986,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "calories-burned-calculator",
+    language: "ar",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "de",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "en",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "es",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "fr",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "he",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "hi",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "id",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "it",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "ja",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "ko",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "ms",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "nl",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "no",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "pl",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "pt",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "ru",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "sv",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "th",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "tr",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "vi",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "calories-burned-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "camera",
     language: "ar",
   },

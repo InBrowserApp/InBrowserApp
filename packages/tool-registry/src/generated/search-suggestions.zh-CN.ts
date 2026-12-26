@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cake-pan-converter",
   },
   {
+    category: "math",
+    name: "运动热量消耗计算器",
+    slug: "calories-burned-calculator",
+  },
+  {
     category: "image",
     name: "摄像头",
     slug: "camera",
