@@ -10,4 +10,4 @@ Alat ini membaca pautan sel yang disisipkan dan formula langsung seperti `=HYPER
 
 Formula yang membina destinasi daripada sel lain tidak dinilai. Periksanya dalam [pengekstrak formula Excel](../excel-formula-extractor/). Pautan pada gambar dan bentuk tidak disertakan. Untuk alamat teks biasa, tampal sel ke dalam [pengekstrak URL](../url-extractor/).
 
-Pemprosesan kekal dalam pelayar ini. Semak destinasi sebelum menggunakannya. Medan CSV yang boleh ditafsir sebagai formula diawali apostrof.
+Pemprosesan kekal dalam pelayar ini. Semak destinasi sebelum menggunakannya. Untuk mengelakkan teks ditafsir sebagai formula, eksport CSV mungkin menambah tanda petik tunggal pada awal medan atau selepas pemisah, termasuk dalam alamat destinasi. Untuk mendapatkan alamat asal, salin alamat itu terus daripada senarai hasil.

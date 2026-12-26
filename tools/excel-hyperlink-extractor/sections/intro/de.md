@@ -10,4 +10,4 @@ Das Werkzeug liest eingefügte Zelllinks und direkte Formeln wie `=HYPERLINK("ht
 
 Formeln, die ein Ziel aus anderen Zellen erstellen, werden nicht ausgewertet. Prüfe sie im [Excel-Formelextraktor](../excel-formula-extractor/). Links auf Bildern und Formen sind ausgeschlossen. Für reine Textadressen füge die Zellen in den [URL-Extraktor](../url-extractor/) ein.
 
-Die Verarbeitung bleibt im Browser. Prüfe Ziele vor der Verwendung. CSV-Felder, die als Formeln interpretiert werden könnten, erhalten ein vorangestelltes Apostroph.
+Die Verarbeitung bleibt im Browser. Prüfe Ziele vor der Verwendung. Damit Text nicht als Formel erkannt wird, kann beim CSV-Export ein Apostroph am Feldanfang oder nach einem Trennzeichen eingefügt werden, auch mitten in einer Zieladresse. Kopiere die Originaladresse direkt aus den Ergebnissen.

@@ -10,4 +10,4 @@ Narzędzie odczytuje wstawione linki komórek i bezpośrednie formuły, takie ja
 
 Formuły budujące adres z innych komórek nie są obliczane. Sprawdź je w [narzędziu do formuł Excel](../excel-formula-extractor/). Linki na obrazach i kształtach są pomijane. Adresy będące zwykłym tekstem wklej do [narzędzia do wyodrębniania URL](../url-extractor/).
 
-Przetwarzanie odbywa się w przeglądarce. Sprawdź adresy przed użyciem. Pola CSV, które mogą zostać uznane za formuły, otrzymują na początku apostrof.
+Przetwarzanie odbywa się w przeglądarce. Sprawdź adresy przed użyciem. Aby arkusz nie potraktował tekstu jako formuły, podczas eksportu do CSV na początku pola lub po separatorze wewnątrz adresu może pojawić się apostrof. Aby zachować oryginalny adres, skopiuj go bezpośrednio z wyników.

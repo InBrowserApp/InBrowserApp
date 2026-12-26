@@ -10,4 +10,4 @@ La herramienta lee enlaces insertados en celdas y fórmulas directas como `=HYPE
 
 Las fórmulas que construyen un destino desde otras celdas no se evalúan. Examínalas en el [extractor de fórmulas de Excel](../excel-formula-extractor/). Se excluyen enlaces en imágenes y formas. Para direcciones en texto, pega las celdas en el [extractor de URL](../url-extractor/).
 
-El procesamiento permanece en este navegador. Revisa los destinos antes de usarlos. Los campos CSV que puedan interpretarse como fórmulas llevan un apóstrofo delante.
+El procesamiento permanece en este navegador. Revisa los destinos antes de usarlos. Para evitar que el texto se interprete como una fórmula, al exportar a CSV se puede añadir un apóstrofo al inicio de un campo o tras un separador, incluso dentro de una dirección de destino. Para obtener la dirección original, cópiala de los resultados.

@@ -10,4 +10,4 @@ A ferramenta lê links inseridos em células e fórmulas diretas como `=HYPERLIN
 
 Fórmulas que constroem destinos a partir de outras células não são avaliadas. Examine-as no [extrator de fórmulas do Excel](../excel-formula-extractor/). Links em imagens e formas são excluídos. Para endereços em texto simples, cole as células no [extrator de URLs](../url-extractor/).
 
-O processamento permanece neste navegador. Revise os destinos antes de usá-los. Campos CSV que possam ser interpretados como fórmulas recebem um apóstrofo no início.
+O processamento permanece neste navegador. Revise os destinos antes de usá-los. Para evitar que a planilha interprete texto como fórmula, a exportação em CSV pode inserir um apóstrofo no início de um campo ou após um separador dentro do endereço. Copie o destino para obter o endereço original.

@@ -10,4 +10,4 @@ Araç hücrelere eklenen bağlantıları ve tırnak içinde hedef içeren `=HYPE
 
 Diğer hücrelerden hedef oluşturan formüller değerlendirilmez. Bunları [Excel formül çıkarıcıda](../excel-formula-extractor/) inceleyin. Resim ve şekillerdeki bağlantılar hariçtir. Düz metin adresleri için hücreleri [URL çıkarıcıya](../url-extractor/) yapıştırın.
 
-İşlem bu tarayıcıda kalır. Kullanmadan önce hedefleri inceleyin. Formül olarak yorumlanabilecek CSV alanlarının başına kesme işareti eklenir.
+İşlem bu tarayıcıda kalır. Kullanmadan önce hedefleri inceleyin. Hesap tablosunun metni formül olarak yorumlamaması için CSV dosyasında alanın başına veya adres içindeki bir ayırıcıdan sonra tek tırnak eklenebilir. Özgün adresi almak için bağlantı hedefini kopyalayın.

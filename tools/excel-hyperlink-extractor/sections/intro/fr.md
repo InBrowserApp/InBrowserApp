@@ -10,4 +10,4 @@ L’outil lit les liens insérés dans les cellules et les formules directes com
 
 Les formules construisant une destination à partir d’autres cellules ne sont pas évaluées. Examinez-les dans l’[extracteur de formules Excel](../excel-formula-extractor/). Les liens sur les images et formes sont exclus. Pour les adresses en texte brut, collez les cellules dans l’[extracteur d’URL](../url-extractor/).
 
-Le traitement reste dans ce navigateur. Vérifiez les destinations avant utilisation. Les champs CSV pouvant être interprétés comme des formules sont précédés d’une apostrophe.
+Le traitement reste dans ce navigateur. Vérifiez les destinations avant utilisation. Pour éviter que le texte soit interprété comme une formule, l’export CSV peut ajouter une apostrophe en début de champ ou après un séparateur, même au sein d’une adresse de destination. Pour obtenir l’adresse d’origine, copiez-la depuis les résultats.

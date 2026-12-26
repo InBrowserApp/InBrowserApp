@@ -10,4 +10,4 @@ Lo strumento legge link inseriti nelle celle e formule dirette come `=HYPERLINK(
 
 Le formule che costruiscono una destinazione da altre celle non vengono valutate. Esaminale nell’[estrattore di formule Excel](../excel-formula-extractor/). I link su immagini e forme sono esclusi. Per indirizzi in testo semplice, incolla le celle nell’[estrattore URL](../url-extractor/).
 
-L’elaborazione rimane nel browser. Controlla le destinazioni prima di usarle. I campi CSV interpretabili come formule sono preceduti da un apostrofo.
+L’elaborazione rimane nel browser. Controlla le destinazioni prima di usarle. Per evitare che il testo venga interpretato come una formula, durante l’esportazione in CSV può essere aggiunto un apostrofo a inizio campo o dopo un separatore, anche all’interno di un indirizzo di destinazione. Per ottenere l’indirizzo originale, copialo dai risultati.

@@ -10,4 +10,4 @@ Alat membaca tautan sel yang disisipkan dan formula langsung seperti `=HYPERLINK
 
 Formula yang membangun tujuan dari sel lain tidak dievaluasi. Periksa di [ekstraktor formula Excel](../excel-formula-extractor/). Tautan pada gambar dan bentuk tidak disertakan. Untuk alamat teks biasa, tempel sel ke [ekstraktor URL](../url-extractor/).
 
-Pemrosesan tetap di browser ini. Tinjau tujuan sebelum digunakan. Bidang CSV yang dapat ditafsirkan sebagai formula diawali apostrof.
+Pemrosesan tetap di browser ini. Tinjau tujuan sebelum digunakan. Agar teks tidak dibaca sebagai rumus, ekspor CSV dapat menambahkan apostrof di awal kolom atau setelah pemisah, bahkan di dalam alamat tujuan. Untuk mendapatkan alamat asli, salin langsung dari hasil pencarian.

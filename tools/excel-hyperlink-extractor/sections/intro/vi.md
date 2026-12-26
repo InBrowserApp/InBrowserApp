@@ -10,4 +10,4 @@ Công cụ đọc liên kết ô đã chèn và công thức trực tiếp như 
 
 Các công thức tạo đích từ ô khác không được tính. Kiểm tra chúng bằng [công cụ trích xuất công thức Excel](../excel-formula-extractor/). Liên kết trên hình ảnh và hình dạng bị loại trừ. Với địa chỉ văn bản thuần, dán các ô vào [công cụ trích xuất URL](../url-extractor/).
 
-Việc xử lý diễn ra trong trình duyệt. Kiểm tra đích trước khi dùng. Các trường CSV có thể được hiểu là công thức sẽ được thêm dấu nháy đơn ở đầu.
+Việc xử lý diễn ra trong trình duyệt. Kiểm tra đích trước khi dùng. Để bảng tính không hiểu nhầm văn bản là công thức, khi xuất CSV, công cụ có thể thêm dấu nháy đơn ở đầu trường hoặc sau dấu phân cách trong địa chỉ. Hãy sao chép địa chỉ đích để giữ nguyên bản gốc.

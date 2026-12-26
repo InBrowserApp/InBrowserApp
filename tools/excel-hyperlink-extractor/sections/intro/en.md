@@ -10,4 +10,4 @@ The tool reads inserted cell links and direct formulas such as `=HYPERLINK("http
 
 Formulas that build a destination from other cells are not evaluated. Inspect them in the [Excel formula extractor](../excel-formula-extractor/). Links on pictures and shapes are excluded. For plain text addresses, paste the cells into the [URL extractor](../url-extractor/).
 
-Processing stays in this browser. Review destinations before using them. CSV fields that could be interpreted as formulas are prefixed with an apostrophe.
+Processing stays in this browser. Review destinations before using them. To prevent spreadsheets from treating text as a formula, CSV export may add an apostrophe at the start of a field or after a separator within an address. Copy the destination to keep the original address.

@@ -42,6 +42,14 @@ afterEach(() => {
   vi.unstubAllGlobals()
   vi.clearAllMocks()
 })
+function readCsv(blob: Blob) {
+  return new Promise<string>((resolve, reject) => {
+    const reader = new FileReader()
+    reader.onload = () => resolve(String(reader.result))
+    reader.onerror = () => reject(reader.error)
+    reader.readAsText(blob)
+  })
+}
 function click(name: string) {
   fireEvent.click(screen.getByRole("button", { name }))
 }
@@ -71,11 +79,7 @@ test("exports every match as guarded text and resets pagination when filtering",
   click(m.download)
   const [blob, name] = vi.mocked(downloadBlob).mock.calls[1]!
   expect(name).toBe("test-links.csv")
-  const reader = new FileReader()
-  const csv = await new Promise<string>((resolve) => {
-    reader.onload = () => resolve(String(reader.result))
-    reader.readAsText(blob)
-  })
+  const csv = await readCsv(blob)
   expect(csv).toContain(`"Guide;'=1+1;' +2;'@name"`)
   expect(csv.trimEnd().split("\n")).toHaveLength(52)
   expect(csv).toContain(`"'@rates","B51","'=SUM(A1:A2)","' +1"`)
@@ -128,7 +132,7 @@ test("keeps a single link directly copyable without duplicate bulk controls", as
     {
       sheet: "Sheet1",
       address: "C3",
-      target: "https://example.org",
+      target: "https://example.org/users;@alice",
       label: "Guide",
     },
   ])
@@ -136,9 +140,11 @@ test("keeps a single link directly copyable without duplicate bulk controls", as
   expect(screen.queryByText(m.copyAll)).toBeNull()
   click(m.copy + " Sheet1!C3")
   await waitFor(() =>
-    expect(writeText).toHaveBeenCalledWith("https://example.org")
+    expect(writeText).toHaveBeenCalledWith("https://example.org/users;@alice")
   )
   click(m.download)
+  const [blob] = vi.mocked(downloadBlob).mock.calls[0]!
+  expect(await readCsv(blob)).toContain("https://example.org/users;'@alice")
   expect(downloadBlob).toHaveBeenCalledExactlyOnceWith(
     expect.any(Blob),
     "表".repeat(78) + "-links.csv"

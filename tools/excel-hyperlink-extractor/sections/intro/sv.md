@@ -10,4 +10,4 @@ Verktyget läser infogade cellänkar och direkta formler som `=HYPERLINK("https:
 
 Formler som bygger ett mål från andra celler utvärderas inte. Granska dem i [Excel-formelextraheraren](../excel-formula-extractor/). Länkar på bilder och former ingår inte. För adresser i ren text, klistra in cellerna i [URL-extraheraren](../url-extractor/).
 
-Bearbetningen sker i webbläsaren. Granska mål före användning. CSV-fält som kan tolkas som formler får en inledande apostrof.
+Bearbetningen sker i webbläsaren. Granska mål före användning. För att kalkylbladet inte ska tolka text som en formel kan CSV-exporten lägga till en apostrof i början av ett fält eller efter ett avgränsningstecken i en adress. Kopiera länkmålet för att få den ursprungliga adressen.

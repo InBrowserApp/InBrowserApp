@@ -10,4 +10,4 @@ De tool leest ingevoegde cellinks en directe formules zoals `=HYPERLINK("https:/
 
 Formules die een bestemming uit andere cellen opbouwen worden niet geëvalueerd. Bekijk ze in de [Excel-formule-extractor](../excel-formula-extractor/). Links op afbeeldingen en vormen zijn uitgesloten. Plak cellen met gewone tekstadressen in de [URL-extractor](../url-extractor/).
 
-De verwerking gebeurt in je browser. Controleer bestemmingen vóór gebruik. CSV-velden die als formules kunnen worden opgevat krijgen een apostrof vooraan.
+De verwerking gebeurt in je browser. Controleer bestemmingen vóór gebruik. Om te voorkomen dat een spreadsheet tekst als formule leest, kan de CSV-export een apostrof toevoegen aan het begin van een veld of na een scheidingsteken in een adres. Kopieer de bestemming voor het oorspronkelijke adres.
