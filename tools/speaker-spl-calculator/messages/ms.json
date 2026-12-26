@@ -14,7 +14,7 @@
   "hint": "Gunakan kepekaan yang diukur pada 1 m dan padankan rujukan dengan spesifikasi.",
   "range": "Masukkan nombor dari 0 hingga 200.",
   "positive": "Masukkan nombor lebih daripada sifar.",
-  "empty": "Isi semua medan untuk melihat anggaran.",
+  "empty": "Masukkan butiran pembesar suara, jarak dan kuasa atau aras sasaran.",
   "reset": "Set semula contoh",
   "copy": "Salin hasil",
   "copied": "Disalin",

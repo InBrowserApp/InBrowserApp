@@ -14,7 +14,7 @@
   "hint": "Usa la sensibilidad medida a 1 m y la referencia de las especificaciones.",
   "range": "Introduce un número de 0 a 200.",
   "positive": "Introduce un número mayor que cero.",
-  "empty": "Completa todos los campos para ver las estimaciones.",
+  "empty": "Introduce los datos del altavoz, la distancia y la potencia o el nivel deseado.",
   "reset": "Restablecer ejemplo",
   "copy": "Copiar resultados",
   "copied": "Copiado",

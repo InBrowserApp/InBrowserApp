@@ -33,24 +33,31 @@ export default function SpeakerSPLCalculator({
       maximumFractionDigits: 2,
     })
   }
-  const rows = result
-    ? ([
-        ["level", db(result.level) + " dB SPL"],
-        [
-          "required",
-          result.required.toLocaleString(lang, {
-            maximumSignificantDigits: 4,
-            notation:
-              result.required < 0.0001 || result.required >= 1e8
-                ? "scientific"
-                : "standard",
-          }) + " W",
-        ],
-        ["change", db(result.change) + " dB"],
-        ["normalized", db(result.normalized) + " dB"],
-      ] as const)
-    : []
-  const copy = rows
+  const rows: [keyof Messages, string][] = []
+  const conditions: [keyof Messages, string][] = []
+  if (result) {
+    conditions.push(["distance", input.distance.trim() + " " + input.unit])
+    if (result.level !== undefined) {
+      conditions.push(["power", input.power.trim() + " W"])
+      rows.push(["level", db(result.level) + " dB SPL"])
+    }
+    if (result.required !== undefined) {
+      conditions.push(["target", input.target.trim() + " dB SPL"])
+      const watts = result.required.toLocaleString(lang, {
+        maximumSignificantDigits: 4,
+        notation:
+          result.required < 0.0001 || result.required >= 1e8
+            ? "scientific"
+            : "standard",
+      })
+      rows.push(["required", watts + " W"])
+    }
+    rows.push(
+      ["change", db(result.change) + " dB"],
+      ["normalized", db(result.normalized) + " dB"]
+    )
+  }
+  const copy = [...conditions, ...rows]
     .map(
       ([key, value]) =>
         m[key] +
@@ -75,7 +82,7 @@ export default function SpeakerSPLCalculator({
         <div className="flex gap-2">
           <Input
             className="h-11 min-w-0 tabular-nums md:text-base"
-            required
+            required={key !== "power" && key !== "target"}
             name={key}
             id={id + key}
             autoComplete="off"
@@ -148,9 +155,12 @@ export default function SpeakerSPLCalculator({
           {m.reset}
         </Button>
       </fieldset>
-      <section className={panel} hidden={Object.values(invalid).some(Boolean)}>
+      <section
+        className={panel}
+        hidden={!result && Object.values(invalid).some(Boolean)}
+      >
         <div className={bar}>
-          <h2 className="font-medium">{m.level}</h2>
+          <h2 className="font-medium">{m[rows[0]?.[0] ?? "level"]}</h2>
           {result && (
             <ToolCopyButton
               key={copy}

@@ -14,7 +14,7 @@
   "hint": "Använd känsligheten mätt vid 1 m och referensen i högtalarens specifikationer.",
   "range": "Ange ett tal från 0 till 200.",
   "positive": "Ange ett tal större än noll.",
-  "empty": "Fyll i alla fält för att se uppskattningarna.",
+  "empty": "Ange högtalardata, avstånd och antingen effekt eller önskad ljudnivå.",
   "reset": "Återställ exempel",
   "copy": "Kopiera resultat",
   "copied": "Kopierat",

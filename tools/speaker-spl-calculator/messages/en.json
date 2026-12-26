@@ -14,7 +14,7 @@
   "hint": "Use the sensitivity rating measured at 1 m. Match the reference to the speaker specifications.",
   "range": "Enter a number from 0 to 200.",
   "positive": "Enter a number greater than zero.",
-  "empty": "Fill in all fields to see the estimates.",
+  "empty": "Enter the speaker details, distance and either power or target level.",
   "reset": "Reset example",
   "copy": "Copy results",
   "copied": "Copied",

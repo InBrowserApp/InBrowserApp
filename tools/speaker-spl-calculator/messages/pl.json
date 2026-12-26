@@ -14,7 +14,7 @@
   "hint": "Użyj czułości zmierzonej przy 1 m i wybierz warunek zgodny ze specyfikacją głośnika.",
   "range": "Wpisz liczbę od 0 do 200.",
   "positive": "Wpisz liczbę większą od zera.",
-  "empty": "Wypełnij wszystkie pola, aby zobaczyć szacunki.",
+  "empty": "Podaj parametry głośnika, odległość i moc lub docelowy poziom dźwięku.",
   "reset": "Przywróć przykład",
   "copy": "Kopiuj wyniki",
   "copied": "Skopiowano",

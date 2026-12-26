@@ -14,7 +14,7 @@
   "hint": "Utilisez la sensibilité mesurée à 1 m et la référence indiquée dans les caractéristiques.",
   "range": "Saisissez un nombre de 0 à 200.",
   "positive": "Saisissez un nombre supérieur à zéro.",
-  "empty": "Remplissez tous les champs pour voir les estimations.",
+  "empty": "Indiquez les caractéristiques de l’enceinte, la distance et la puissance ou le niveau cible.",
   "reset": "Rétablir l’exemple",
   "copy": "Copier les résultats",
   "copied": "Copié",

@@ -14,7 +14,7 @@
   "hint": "Bruk følsomheten målt ved 1 m og referansen i høyttalerspesifikasjonene.",
   "range": "Oppgi et tall fra 0 til 200.",
   "positive": "Oppgi et tall større enn null.",
-  "empty": "Fyll ut alle feltene for å se anslagene.",
+  "empty": "Oppgi høyttalerdata, avstand og enten effekt eller ønsket lydnivå.",
   "reset": "Tilbakestill eksempel",
   "copy": "Kopier resultater",
   "copied": "Kopiert",

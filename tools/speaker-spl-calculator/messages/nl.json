@@ -14,7 +14,7 @@
   "hint": "Gebruik de gevoeligheid gemeten op 1 m en kies de referentie uit de specificaties.",
   "range": "Vul een getal van 0 tot 200 in.",
   "positive": "Vul een getal groter dan nul in.",
-  "empty": "Vul alle velden in om de schattingen te zien.",
+  "empty": "Vul de luidsprekergegevens, afstand en het vermogen of gewenste niveau in.",
   "reset": "Voorbeeld herstellen",
   "copy": "Resultaten kopiëren",
   "copied": "Gekopieerd",

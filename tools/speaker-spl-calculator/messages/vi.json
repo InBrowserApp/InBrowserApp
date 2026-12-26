@@ -14,7 +14,7 @@
   "hint": "Dùng độ nhạy đo tại 1 m và chọn mốc khớp thông số loa.",
   "range": "Nhập số từ 0 đến 200.",
   "positive": "Nhập số lớn hơn 0.",
-  "empty": "Điền tất cả các ô để xem ước tính.",
+  "empty": "Nhập thông số loa, khoảng cách và công suất hoặc mức âm mong muốn.",
   "reset": "Đặt lại ví dụ",
   "copy": "Sao chép kết quả",
   "copied": "Đã sao chép",

@@ -14,7 +14,7 @@
   "hint": "Gunakan sensitivitas yang diukur pada 1 m dan cocokkan acuannya dengan spesifikasi.",
   "range": "Masukkan angka dari 0 hingga 200.",
   "positive": "Masukkan angka lebih dari nol.",
-  "empty": "Isi semua kolom untuk melihat perkiraan.",
+  "empty": "Masukkan data speaker, jarak, lalu daya atau tingkat suara yang diinginkan.",
   "reset": "Atur ulang contoh",
   "copy": "Salin hasil",
   "copied": "Tersalin",

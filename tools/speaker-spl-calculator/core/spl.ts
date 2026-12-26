@@ -39,8 +39,7 @@ export function calculate(input: Inputs, lang: string) {
     sensitivity == null ||
     !impedance ||
     !distance ||
-    !power ||
-    target == null
+    (!power && target == null)
   )
     return { invalid }
 
@@ -49,7 +48,9 @@ export function calculate(input: Inputs, lang: string) {
     input.reference === "2.83 V" ? 2.83 ** 2 / impedance : 1
   const normalized = sensitivity - 10 * Math.log10(referencePower)
   const change = -20 * Math.log10(meters)
-  const level = normalized + 10 * Math.log10(power) + change
-  const required = meters ** 2 * 10 ** ((target - normalized) / 10)
+  const atOneWatt = normalized + change
+  const level = power ? atOneWatt + 10 * Math.log10(power) : undefined
+  const required =
+    target == null ? undefined : 10 ** ((target - atOneWatt) / 10)
   return { invalid, result: { level, required, change, normalized } }
 }

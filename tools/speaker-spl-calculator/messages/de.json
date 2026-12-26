@@ -14,7 +14,7 @@
   "hint": "Verwende die bei 1 m gemessene Empfindlichkeit und wähle die Referenz aus den Lautsprecherdaten.",
   "range": "Gib eine Zahl von 0 bis 200 ein.",
   "positive": "Gib eine Zahl größer als null ein.",
-  "empty": "Fülle alle Felder für die Schätzung aus.",
+  "empty": "Gib Lautsprecherdaten, Abstand und Leistung oder Zielpegel ein.",
   "reset": "Beispiel zurücksetzen",
   "copy": "Ergebnisse kopieren",
   "copied": "Kopiert",

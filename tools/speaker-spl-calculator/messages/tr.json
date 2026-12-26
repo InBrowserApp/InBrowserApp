@@ -14,7 +14,7 @@
   "hint": "1 m’de ölçülen hassasiyeti kullanın ve hoparlör özelliklerine uygun referansı seçin.",
   "range": "0 ile 200 arasında bir sayı girin.",
   "positive": "Sıfırdan büyük bir sayı girin.",
-  "empty": "Tahminleri görmek için tüm alanları doldurun.",
+  "empty": "Hoparlör bilgilerini, mesafeyi ve gücü veya hedef ses düzeyini girin.",
   "reset": "Örneği sıfırla",
   "copy": "Sonuçları kopyala",
   "copied": "Kopyalandı",
