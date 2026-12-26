@@ -58,7 +58,7 @@ test("rejects impossible schedules and distinguishes incomplete inputs", () => {
   expect(run({ last: "40" }).error).toBe("orderError")
   expect(run({ end: "2024-03-07" }).error).toBe("dateError")
   expect(run({ end: "2036-01-01" }).error).toBe("dateError")
-  expect(run({ start: "2024-02-30" }).error).toBe("dateError")
+  expect(run({ start: "2024-02-30" }).error).toBe("dateBounds")
   expect(run({ days: [] }).error).toBe("daysError")
   expect(run({ start: "2024-03-09", end: "2024-03-10" }).error).toBe(
     "daysError"
@@ -90,4 +90,23 @@ test("copies all selected dates, hides stale output and resets", async () => {
   expect(screen.queryByRole("table")).toBeNull()
   click(m.reset)
   expect(screen.getAllByRole("row")).toHaveLength(15)
+})
+
+test("invalid dates flag only the affected endpoint", () => {
+  expect(run({ start: "10000-01-01" })).toEqual({
+    error: "dateBounds",
+    start: true,
+    end: false,
+  })
+  expect(run({ end: "10000-01-01" })).toEqual({
+    error: "dateBounds",
+    start: false,
+    end: true,
+  })
+  render(<Calculator lang="en" messages={m} />)
+  const start = screen.getByLabelText(m.start)
+  const end = screen.getByLabelText(m.end)
+  fireEvent.change(start, { target: { value: "9999-12-31" } })
+  expect(start.getAttribute("aria-invalid")).toBe("false")
+  expect(end.getAttribute("aria-invalid")).toBe("true")
 })

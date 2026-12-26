@@ -50,11 +50,13 @@ export function plan(input: Inputs, lang: string) {
     return { error: "pageError", first: first === 0, last: last === 0 } as const
   if (first && last && first > last)
     return { error: "orderError", last: true } as const
+  if (!first || !last || !input.start || !input.end) return {}
   const start = parseISODateInput(input.start)
   const end = parseISODateInput(input.end)
-  if (!first || !last || !input.start || !input.end) return {}
-  const span = start && end ? calendarDayDifference(start, end) : 0
-  if (!start || !end || end < start || span >= 3660)
+  if (!start || !end)
+    return { error: "dateBounds", start: !start, end: !end } as const
+  const span = calendarDayDifference(start, end)
+  if (end < start || span >= 3660)
     return { error: "dateError", end: true } as const
 
   const pages = last - first + 1

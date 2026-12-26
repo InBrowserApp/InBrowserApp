@@ -42,7 +42,7 @@ export default function ReadingPlanCalculator({
   })
   function field(key: "first" | "last" | "start" | "end") {
     const isDate = key === "start" || key === "end"
-    const invalid = key !== "start" && state[key]
+    const invalid = state[key]
     return (
       <div className="grid min-w-0 gap-2">
         <Label htmlFor={id + key} className="block leading-snug">
@@ -122,7 +122,13 @@ export default function ReadingPlanCalculator({
             role="alert"
             className="text-sm text-destructive"
           >
-            {m[error]}
+            {error === "dateBounds" ? (
+              <bdi dir="ltr">
+                {MIN_ISO_DATE} – {MAX_ISO_DATE}
+              </bdi>
+            ) : (
+              m[error]
+            )}
           </p>
         )}
         <Button
