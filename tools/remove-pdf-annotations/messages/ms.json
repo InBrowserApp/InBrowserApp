@@ -10,7 +10,7 @@
   "failed": "PDF tidak dapat ditulis semula dengan selamat. Cuba salinan lain.",
   "encrypted": "Pilih PDF yang tidak disulitkan.",
   "signed": "Penyuntingan akan membatalkan tandatangan digital. Pilih salinan tanpa tandatangan.",
-  "redactions": "PDF mengandungi redaksi tertunda. Gunakannya dahulu dalam penyunting PDF.",
+  "redactions": "Ada bahagian PDF yang ditandakan untuk dihitamkan. Hitamkan bahagian tersebut dalam penyunting PDF dahulu untuk membuang kandungannya secara kekal.",
   "empty": "Tiada tanda semakan yang boleh dibuang. Tanda yang telah diratakan ke halaman kekal kelihatan.",
   "removed": "Anotasi dibuang",
   "pages": "Halaman diubah",

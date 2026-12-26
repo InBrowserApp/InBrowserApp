@@ -8,4 +8,4 @@ Misalnya, kalimat yang disorot dengan satu balasan dihitung sebagai dua anotasi.
 
 Catatan pindaian atau sorotan yang diratakan ke halaman adalah bagian dari halaman dan tetap terlihat. Tautan, bidang formulir, lampiran, dan metadata dokumen juga tetap ada. Anda dapat [menghapus metadata PDF](../pdf-metadata-remover/) secara terpisah.
 
-Tanda tangan yang digambar atau stempel dapat hilang. Menghapus persegi panjang dapat membuka teks sensitif di bawahnya. Gunakan [redaktor PDF](../pdf-redactor/) untuk menghapus konten rahasia. Demi keamanan, alat ini melewati file terenkripsi, PDF bertanda tangan digital, dan dokumen dengan redaksi yang belum diterapkan.
+Tanda tangan yang digambar atau stempel dapat hilang. Menghapus persegi panjang dapat membuka teks sensitif di bawahnya. Gunakan [Hitamkan PDF](../pdf-redactor/) untuk menghapus konten rahasia. Demi keamanan, alat ini melewati file terenkripsi, PDF bertanda tangan digital, dan dokumen dengan bagian yang baru ditandai untuk dihitamkan.

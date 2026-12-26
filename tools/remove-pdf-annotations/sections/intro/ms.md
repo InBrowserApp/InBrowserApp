@@ -8,4 +8,4 @@ Contohnya, ayat yang disorot dengan satu balasan dikira sebagai dua anotasi. Ked
 
 Nota yang diimbas atau sorotan yang diratakan ke halaman ialah sebahagian daripada halaman dan kekal kelihatan. Pautan, medan borang, lampiran dan metadata dokumen juga kekal. Anda boleh [membuang metadata PDF](../pdf-metadata-remover/) secara berasingan.
 
-Tandatangan yang dilukis atau cap boleh hilang. Membuang segi empat boleh mendedahkan teks sensitif di bawahnya. Gunakan [alat redaksi PDF](../pdf-redactor/) untuk memadam kandungan sulit. Demi keselamatan, alat ini melangkau fail disulitkan, PDF bertandatangan digital dan dokumen dengan redaksi yang belum digunakan.
+Tandatangan yang dilukis atau cap boleh hilang. Membuang segi empat boleh mendedahkan teks sensitif di bawahnya. Gunakan [Hitamkan PDF](../pdf-redactor/) untuk memadam kandungan sulit. Demi keselamatan, alat ini melangkau fail disulitkan, PDF bertandatangan digital dan dokumen yang mengandungi bahagian yang baru ditandakan untuk dihitamkan.

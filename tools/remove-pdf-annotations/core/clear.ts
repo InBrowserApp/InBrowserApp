@@ -33,37 +33,47 @@ export async function clearAnnotations(input: Uint8Array): Promise<Reply> {
     )
       return "signed"
   }
-  // Tagged PDFs may also reference notes from their structure tree.
+  // A popup can precede its note, with only one direction of the link present.
   const removed = new Set<PDFDict>()
-  let pages = 0
-  for (const page of pdf.getPages()) {
+  const pages = pdf.getPages()
+  let count = 0
+  for (const page of pages) {
     const annotations = page.node.Annots()
     if (!annotations) continue
-    const kept = pdf.context.obj([])
     for (let i = 0; i < annotations.size(); i++) {
       const annotation = annotations.lookup(i, PDFDict)
       const kind = subtype(annotation)
       if (kind === "Redact") return "redactions"
-      if (markup.has(kind)) {
+      if (markup.has(kind) && !removed.has(annotation)) {
+        count++
         removed.add(annotation)
-        continue
-      }
-      if (kind === "Popup") {
+        const popup = annotation.lookupMaybe(PDFName.of("Popup"), PDFDict)
+        if (popup && subtype(popup) === "Popup") removed.add(popup)
+      } else if (kind === "Popup") {
         const parent = annotation.lookupMaybe(PDFName.of("Parent"), PDFDict)
-        if (parent && markup.has(subtype(parent))) continue
+        if (parent && markup.has(subtype(parent))) removed.add(annotation)
       }
-      kept.push(annotations.get(i))
+    }
+  }
+  if (!count) return "empty"
+  let changedPages = 0
+  for (const page of pages) {
+    const annotations = page.node.Annots()
+    if (!annotations) continue
+    const kept = pdf.context.obj([])
+    for (let i = 0; i < annotations.size(); i++) {
+      if (!removed.has(annotations.lookup(i, PDFDict)))
+        kept.push(annotations.get(i))
     }
     if (kept.size() !== annotations.size()) {
-      pages++
+      changedPages++
       page.node.set(PDFName.of("Annots"), kept)
     }
   }
-  if (!removed.size) return "empty"
   const bytes = await savePdf(pdf, removed)
   return {
-    removed: removed.size,
-    pages,
+    removed: count,
+    pages: changedPages,
     blob: new Blob([Uint8Array.from(bytes)], { type: "application/pdf" }),
   }
 }

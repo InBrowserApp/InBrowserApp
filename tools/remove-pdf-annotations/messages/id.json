@@ -10,7 +10,7 @@
   "failed": "PDF tidak dapat ditulis ulang dengan aman. Coba salinan lain.",
   "encrypted": "Pilih PDF yang tidak terenkripsi.",
   "signed": "Pengeditan akan membatalkan tanda tangan digital. Pilih salinan tanpa tanda tangan.",
-  "redactions": "PDF berisi redaksi yang tertunda. Terapkan dahulu di editor PDF.",
+  "redactions": "Ada bagian PDF yang ditandai untuk dihitamkan. Terapkan penghitaman di editor PDF terlebih dahulu agar isinya terhapus secara permanen.",
   "empty": "Tidak ada tanda tinjauan yang dapat dihapus. Tanda yang sudah diratakan ke halaman tetap terlihat.",
   "removed": "Anotasi dihapus",
   "pages": "Halaman diubah",

@@ -10,7 +10,7 @@
   "failed": "Deze PDF kan niet veilig worden herschreven. Probeer een andere kopie.",
   "encrypted": "Kies een niet-versleutelde PDF.",
   "signed": "Bewerken maakt een digitale handtekening ongeldig. Kies een niet-ondertekende kopie.",
-  "redactions": "Deze PDF bevat nog toe te passen redactionele verwijderingen. Pas ze eerst toe in een PDF-editor.",
+  "redactions": "In deze PDF is tekst gemarkeerd om zwart te lakken. Pas het zwartlakken eerst toe in een PDF-editor om de tekst definitief te verwijderen.",
   "empty": "Geen verwijderbare beoordelingsmarkeringen gevonden. Markeringen die al met de pagina zijn samengevoegd blijven zichtbaar.",
   "removed": "Annotaties verwijderd",
   "pages": "Gewijzigde pagina’s",

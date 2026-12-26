@@ -106,10 +106,8 @@ export default function Client({
             <Download />
             {m.download}
           </Button>
+          <p className="text-sm text-muted-foreground">{m.warning}</p>
         </>
-      )}
-      {typeof reply === "object" && (
-        <p className="text-sm text-muted-foreground">{m.warning}</p>
       )}
     </div>
   )

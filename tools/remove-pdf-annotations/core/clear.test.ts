@@ -16,7 +16,10 @@ test("removes markup, replies and their popups while keeping links, attachments 
     return ref
   }
   const note = add("Highlight", { Contents: PDFString.of("private note") })
-  add("Text", { IRT: note })
+  const popup = add("Popup", {
+    Contents: PDFString.of("private note in popup"),
+  })
+  add("Text", { IRT: note, Popup: popup })
   add("Popup", { Parent: note })
   add("Link")
   add("Popup", { Parent: add("FileAttachment") })
@@ -25,12 +28,16 @@ test("removes markup, replies and their popups while keeping links, attachments 
   field.addToPage(page)
   pdf.addPage().node.addAnnot(context.register(context.obj({ Subtype: "Ink" })))
   pdf.addPage()
+  pdf
+    .addPage()
+    .node.addAnnot(context.register(context.obj({ Subtype: "Link" })))
   const result = await clearAnnotations(await pdf.save())
   if (typeof result === "string") throw new Error(result)
   expect(result).toMatchObject({ removed: 3, pages: 2 })
   const clean = await PDFDocument.load(await result.blob.arrayBuffer())
   expect(clean.getTitle()).toBe("Draft")
-  expect(clean.getPageCount()).toBe(3)
+  expect(clean.getPageCount()).toBe(4)
+  expect(clean.getPage(3).node.Annots()?.size()).toBe(1)
   expect(clean.getForm().getTextField("name").getText()).toBe("Ada")
   const annots = clean.getPage(0).node.Annots()!
   expect(
@@ -67,20 +74,27 @@ test.each([
   expect(await clearAnnotations(await pdf.save())).toBe(reason)
 })
 
-test("never returns a copy with a removed note still reachable from the structure tree", async () => {
-  const pdf = await PDFDocument.create()
-  const note = pdf.context.register(
-    pdf.context.obj({
-      Subtype: "Text",
-      Contents: PDFString.of("private feedback"),
-    })
-  )
-  pdf.addPage().node.addAnnot(note)
-  pdf.catalog.set(
-    PDFName.of("StructTreeRoot"),
-    pdf.context.obj({ K: { Type: "OBJR", Obj: note } })
-  )
-  await expect(clearAnnotations(await pdf.save())).rejects.toThrow(
-    "still referenced"
-  )
-})
+test.each(["note", "popup"])(
+  "refuses a removed %s still referenced by the structure tree",
+  async (target) => {
+    const pdf = await PDFDocument.create()
+    const popup = pdf.context.register(pdf.context.obj({ Subtype: "Popup" }))
+    const note = pdf.context.register(
+      pdf.context.obj({
+        Subtype: "Text",
+        Popup: popup,
+        Contents: PDFString.of("private feedback"),
+      })
+    )
+    pdf.addPage().node.addAnnot(note)
+    pdf.catalog.set(
+      PDFName.of("StructTreeRoot"),
+      pdf.context.obj({
+        K: { Type: "OBJR", Obj: target === "note" ? note : popup },
+      })
+    )
+    await expect(clearAnnotations(await pdf.save())).rejects.toThrow(
+      "still referenced"
+    )
+  }
+)

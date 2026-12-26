@@ -8,4 +8,4 @@ Een gemarkeerde zin met één reactie telt bijvoorbeeld als twee annotaties. Bei
 
 Een gescande notitie of een met de pagina samengevoegde markering maakt deel uit van de pagina en blijft zichtbaar. Links, formuliervelden, bijlagen en documentmetadata blijven ook behouden. Je kunt [PDF-metadata verwijderen](../pdf-metadata-remover/).
 
-Een getekende handtekening of stempel kan verdwijnen. Het verwijderen van een rechthoek kan vertrouwelijke tekst blootleggen. Gebruik de [PDF-redactietool](../pdf-redactor/) om vertrouwelijke inhoud te wissen. Voor de veiligheid slaat deze tool versleutelde bestanden, digitaal ondertekende PDF’s en documenten met nog toe te passen redactionele verwijderingen over.
+Een getekende handtekening of stempel kan verdwijnen. Het verwijderen van een rechthoek kan vertrouwelijke tekst blootleggen. Gebruik het [hulpmiddel voor het zwartlakken van PDF’s](../pdf-redactor/) om vertrouwelijke inhoud te wissen. De tool verwerkt geen versleutelde of digitaal ondertekende PDF’s. Pas het zwartlakken eerst toe als de tekst alleen nog maar gemarkeerd is.

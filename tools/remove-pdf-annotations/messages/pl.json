@@ -10,7 +10,7 @@
   "failed": "Nie można bezpiecznie zapisać tego pliku PDF. Spróbuj innej kopii.",
   "encrypted": "Wybierz niezaszyfrowany plik PDF.",
   "signed": "Edycja unieważniłaby podpis cyfrowy. Wybierz niepodpisaną kopię.",
-  "redactions": "Ten PDF zawiera niezastosowane redakcje. Najpierw zastosuj je w edytorze PDF.",
+  "redactions": "W tym pliku zaznaczono treści do zaczernienia. Najpierw zastosuj zaczernienie w edytorze PDF, aby trwale je usunąć.",
   "empty": "Nie znaleziono znaczników recenzji możliwych do usunięcia. Znaczniki scalone ze stroną pozostają widoczne.",
   "removed": "Usunięte adnotacje",
   "pages": "Zmienione strony",

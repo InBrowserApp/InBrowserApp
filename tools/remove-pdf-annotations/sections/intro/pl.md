@@ -8,4 +8,4 @@ Na przykład wyróżnione zdanie z jedną odpowiedzią liczy się jako dwie adno
 
 Zeskanowana notatka lub wyróżnienie scalone ze stroną stanowi jej część i pozostaje widoczne. Linki, pola formularzy, załączniki i metadane dokumentu również pozostają. Możesz osobno [usunąć metadane PDF](../pdf-metadata-remover/).
 
-Odręczny podpis lub pieczątka mogą zniknąć. Usunięcie prostokąta może odsłonić poufny tekst. Użyj [narzędzia do redakcji PDF](../pdf-redactor/), aby trwale usunąć poufne treści. Ze względów bezpieczeństwa narzędzie pomija zaszyfrowane pliki, cyfrowo podpisane PDF-y i dokumenty z niezastosowanymi redakcjami.
+Odręczny podpis lub pieczątka mogą zniknąć. Usunięcie prostokąta może odsłonić poufny tekst. Użyj [narzędzia do zaczerniania PDF](../pdf-redactor/), aby trwale usunąć poufne treści. Ze względów bezpieczeństwa narzędzie pomija zaszyfrowane pliki, cyfrowo podpisane PDF-y i dokumenty z treścią oznaczoną do zaczernienia, której jeszcze nie usunięto.
