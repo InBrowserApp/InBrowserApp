@@ -124901,7 +124901,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       de: {
         name: "Meldebestand berechnen",
         description:
-          "Berechne anhand von Tagesbedarf, Lieferzeit und Sicherheitsbestand, wann du nachbestellen solltest. Vergleiche den verfügbaren Bestand mit dem Meldebestand in ganzen Einheiten.",
+          "Berechne anhand von Tagesbedarf, Lieferzeit und Sicherheitsbestand, wann du nachbestellen solltest. Vergleiche die Bestandsposition mit dem Meldebestand in ganzen Einheiten.",
       },
       en: {
         name: "Reorder Point Calculator",

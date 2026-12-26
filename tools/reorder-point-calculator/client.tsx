@@ -76,7 +76,7 @@ export default function ReorderPointCalculator({
         />
         {error && (
           <p
-            role="alert"
+            aria-live="polite"
             className="text-sm text-destructive"
             id={id + key + "Error"}
           >

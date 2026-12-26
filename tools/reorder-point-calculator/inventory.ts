@@ -20,7 +20,7 @@ export function calculate(inputs: Inputs, lang: string) {
       group.trim() ? rawInput : rawInput.replace(/[ \u00a0\u202f]/g, group),
       locale
     )
-    if (parsed.kind === "empty") return
+    if (parsed.kind === "empty") return key === "buffer" ? new D(0) : undefined
     const positive = key === "daily" || key === "lead"
     if (parsed.kind === "valid") {
       const raw = parsed.value
@@ -42,9 +42,9 @@ export function calculate(inputs: Inputs, lang: string) {
   }
   const daily = read("daily"),
     lead = read("lead"),
-    buffer = read("buffer") ?? new D(0),
+    buffer = read("buffer"),
     position = read("position")
-  if (!daily || !lead || errors.buffer) return { errors }
+  if (!daily || !lead || !buffer) return { errors }
   const demand = daily.times(lead)
   const point = demand.plus(buffer).ceil()
   const display = (n: Decimal) => format.format(n.toFixed() as `${number}`)
