@@ -44,7 +44,19 @@ it("centers a wide image, adjusts its hotspot and downloads a CUR", async () => 
   vi.spyOn(preview, "getBoundingClientRect").mockReturnValue(
     new DOMRect(10, 20, 320, 320)
   )
-  fireEvent.pointerUp(preview, { clientX: 55, clientY: 45 })
+  fireEvent.pointerUp(preview, {
+    button: 2,
+    isPrimary: true,
+    clientX: 55,
+    clientY: 45,
+  })
+  expect([x!.value, y!.value]).toEqual(["16", "16"])
+  fireEvent.pointerUp(preview, {
+    button: 0,
+    isPrimary: true,
+    clientX: 55,
+    clientY: 45,
+  })
   expect([x!.value, y!.value]).toEqual(["4", "2"])
   fireEvent.click(screen.getByText("64"))
   expect([x!.value, y!.value]).toEqual(["9", "5"])

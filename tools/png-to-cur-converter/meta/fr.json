@@ -1,4 +1,4 @@
 {
   "name": "Convertisseur PNG en CUR",
-  "description": "Créez un pointeur de souris Windows personnalisé à partir d’un PNG. Définissez le point de clic, prévisualisez le pointeur et téléchargez un fichier .cur transparent sans envoyer votre image."
+  "description": "Créez un pointeur de souris Windows à partir d’un PNG. Définissez le point de clic, prévisualisez le pointeur et téléchargez un fichier .cur. La transparence du PNG est préservée, sans envoyer votre image."
 }

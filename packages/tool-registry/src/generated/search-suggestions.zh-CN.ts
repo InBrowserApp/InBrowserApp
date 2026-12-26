@@ -4549,7 +4549,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "PNG 转 CUR 转换器",
+    name: "PNG 转 CUR",
     slug: "png-to-cur-converter",
   },
   {

@@ -24,6 +24,11 @@ export default function PngToCurConverter({
   const [index, setIndex] = useState(1)
   const [point, setPoint] = useState(center)
   const frame = image?.frames[index]
+  const hotspot = frame && {
+    x: pixel(point.x, frame.size),
+    y: pixel(point.y, frame.size),
+  }
+
   async function open(file: File) {
     const id = ++revision.current
     setStatus("loading")
@@ -61,7 +66,7 @@ export default function PngToCurConverter({
           {m.error}
         </p>
       )}
-      {image && frame && (
+      {image && frame && hotspot && (
         <ToolPanelCard>
           <ToolPanelCardContent className="grid min-w-0 gap-6 md:grid-cols-2">
             <div className="grid content-start gap-3">
@@ -70,6 +75,7 @@ export default function PngToCurConverter({
               <div
                 className="relative mx-auto aspect-square w-full max-w-80 cursor-crosshair rounded-lg bg-muted bg-[conic-gradient(var(--color-border)_25%,transparent_0_50%,var(--color-border)_0_75%,transparent_0)] bg-size-[20px_20px] select-none"
                 onPointerUp={(e) => {
+                  if (e.button !== 0 || !e.isPrimary) return
                   const rect = e.currentTarget.getBoundingClientRect()
                   setPoint({
                     x: (e.clientX - rect.left) / rect.width,
@@ -88,12 +94,8 @@ export default function PngToCurConverter({
                   className="pointer-events-none absolute size-3 rounded-full border-2 border-white bg-red-600 ring-1 ring-black"
                   style={{
                     transform: "translate(-50%, -50%)",
-                    left:
-                      ((pixel(point.x, frame.size) + 0.5) / frame.size) * 100 +
-                      "%",
-                    top:
-                      ((pixel(point.y, frame.size) + 0.5) / frame.size) * 100 +
-                      "%",
+                    left: ((hotspot.x + 0.5) / frame.size) * 100 + "%",
+                    top: ((hotspot.y + 0.5) / frame.size) * 100 + "%",
                   }}
                 />
               </div>
@@ -126,7 +128,7 @@ export default function PngToCurConverter({
                       min="0"
                       max={frame.size - 1}
                       className="h-10 min-w-0 flex-1 accent-primary"
-                      value={pixel(point[axis], frame.size)}
+                      value={hotspot[axis]}
                       onChange={(e) =>
                         setPoint({
                           ...point,
@@ -134,8 +136,8 @@ export default function PngToCurConverter({
                         })
                       }
                     />
-                    <span className="w-6 tabular-nums">
-                      {pixel(point[axis], frame.size)}
+                    <span aria-hidden="true" className="w-6 tabular-nums">
+                      {hotspot[axis]}
                     </span>
                   </label>
                 ))}
@@ -150,18 +152,11 @@ export default function PngToCurConverter({
               <div
                 className="flex min-h-24 items-center justify-center gap-4 rounded-lg border border-dashed bg-muted/30 p-3 text-sm text-muted-foreground"
                 style={{
-                  cursor:
-                    'url("' +
-                    frame.url +
-                    '") ' +
-                    pixel(point.x, frame.size) +
-                    " " +
-                    pixel(point.y, frame.size) +
-                    ", auto",
+                  cursor: `url("${frame.url}") ${hotspot.x} ${hotspot.y}, auto`,
                 }}
               >
                 <img
-                  alt={m.actual}
+                  alt=""
                   src={frame.url}
                   className="shrink-0"
                   draggable={false}
@@ -180,8 +175,8 @@ export default function PngToCurConverter({
                   const bytes = encodeCursor(
                     frame.size,
                     frame.pixels,
-                    pixel(point.x, frame.size),
-                    pixel(point.y, frame.size)
+                    hotspot.x,
+                    hotspot.y
                   )
                   downloadBlob(
                     new Blob([bytes], { type: "image/x-icon" }),

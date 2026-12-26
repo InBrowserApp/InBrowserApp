@@ -1,4 +1,4 @@
 {
   "name": "PNG naar CUR converter",
-  "description": "Maak van een PNG een aangepaste Windows-muisaanwijzer. Stel het klikpunt in, bekijk de aanwijzer en download een transparant .cur-bestand zonder je afbeelding te uploaden."
+  "description": "Maak van een PNG een Windows-muisaanwijzer. Stel het klikpunt in, bekijk de aanwijzer en download een .cur-bestand. De transparantie van de PNG blijft behouden zonder je afbeelding te uploaden."
 }

@@ -1,4 +1,4 @@
 {
-  "name": "PNG 转 CUR 转换器",
-  "description": "将 PNG 制作为自定义 Windows 鼠标光标。设置点击热点、预览指针并下载透明的 .cur 文件，无需上传图像。"
+  "name": "PNG 转 CUR",
+  "description": "将 PNG 制作为自定义 Windows 鼠标光标。设置点击热点、预览指针并下载保留 PNG 透明度的 .cur 文件，无需上传图像。"
 }
