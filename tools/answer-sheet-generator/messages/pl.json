@@ -12,5 +12,6 @@
   "name": "Imię i nazwisko",
   "date": "Data",
   "preview": "Podgląd wydruku",
-  "manual": "Do sprawdzania ręcznego. Nie jest przeznaczona do skanerów optycznych."
+  "manual": "Do sprawdzania ręcznego. Nie jest przeznaczona do skanerów optycznych.",
+  "titleLimit": "Skróć tytuł do maksymalnie 80 znaków."
 }

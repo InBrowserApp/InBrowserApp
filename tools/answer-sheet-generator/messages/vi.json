@@ -12,5 +12,6 @@
   "name": "Họ tên",
   "date": "Ngày",
   "preview": "Xem trước khi in",
-  "manual": "Dùng để chấm thủ công, không dành cho máy quét quang học."
+  "manual": "Dùng để chấm thủ công, không dành cho máy quét quang học.",
+  "titleLimit": "Vui lòng rút ngắn tiêu đề còn tối đa 80 ký tự."
 }

@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react"
+import { useEffect, useId, useState } from "react"
 import { createPortal } from "react-dom"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -16,6 +16,7 @@ export default function AnswerSheetGenerator({
 }: {
   messages: Messages
 }) {
+  const id = useId()
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [questions, setQuestions] = useState("50")
@@ -24,15 +25,18 @@ export default function AnswerSheetGenerator({
   const [paper, setPaper] = useState("a4")
   const [duplicate, setDuplicate] = useState(false)
   const page = layout(questions, duplicate)
-  const canDuplicate = page !== null && page.count <= 25
+  const canDuplicate = page?.canDuplicate
 
-  const sheet = page && (
+  const heading = title.trim() || m.sheet
+  const length = Array.from(heading).length
+  const tooLong = length > 80
+  const sheet = page && !tooLong && (
     <div className="bubble-paper" data-paper={paper}>
       <div className="bubble-page">
         {Array.from({ length: page.two ? 2 : 1 }, (_, copy) => (
           <div className="bubble-copy" key={copy}>
-            <div className="bubble-heading" dir="auto">
-              {title.trim() || m.sheet}
+            <div className="bubble-heading" data-long={length > 48} dir="auto">
+              {heading}
             </div>
             <div className="bubble-fields">
               <span>{m.name}</span>
@@ -47,21 +51,23 @@ export default function AnswerSheetGenerator({
                 maxHeight: page.rows * 5.6 + "cqw",
               }}
             >
-              {Array.from({ length: page.count }, (_, i) => (
-                <div
-                  key={i}
-                  className="bubble-row"
-                  data-end={
-                    ((i % page.rows) + 1) % 5 === 0 &&
-                    i % page.rows !== page.rows - 1
-                  }
-                >
-                  <strong>{i + 1}</strong>
-                  {Array.from(options, (choice) => (
-                    <span key={choice}>{choice}</span>
-                  ))}
-                </div>
-              ))}
+              {Array.from({ length: page.count }, (_, i) => {
+                const row = (i % page.rows) + 1
+                return (
+                  <div
+                    key={i}
+                    className="bubble-row"
+                    data-end={
+                      row % 5 === 0 && row < page.rows && i + 1 < page.count
+                    }
+                  >
+                    <strong>{i + 1}</strong>
+                    {Array.from(options, (choice) => (
+                      <span key={choice}>{choice}</span>
+                    ))}
+                  </div>
+                )
+              })}
             </div>
           </div>
         ))}
@@ -79,11 +85,17 @@ export default function AnswerSheetGenerator({
           <Input
             className="h-11 font-normal"
             value={title}
-            maxLength={48}
+            aria-invalid={tooLong}
+            aria-describedby={tooLong ? id + "title" : undefined}
             placeholder={m.sheet}
             onChange={(e) => setTitle(e.target.value)}
           />
         </label>
+        {tooLong && (
+          <p id={id + "title"} role="alert" className="text-destructive">
+            {m.titleLimit}
+          </p>
+        )}
         <div className="grid grid-cols-2 gap-3">
           <label className="grid min-w-0 gap-2">
             {m.questions}
@@ -95,6 +107,7 @@ export default function AnswerSheetGenerator({
               value={questions}
               className="h-11 self-end font-normal"
               aria-invalid={!page}
+              aria-describedby={!page ? id + "count" : undefined}
               onChange={(e) => setQuestions(e.target.value)}
             />
           </label>
@@ -115,7 +128,11 @@ export default function AnswerSheetGenerator({
           </label>
         </div>
         {!page && (
-          <p role="alert" className="text-destructive">
+          <p
+            id={id + "count"}
+            role={questions ? "alert" : undefined}
+            className="text-destructive"
+          >
             {m.invalid}
           </p>
         )}
@@ -135,6 +152,7 @@ export default function AnswerSheetGenerator({
             <input
               type="checkbox"
               disabled={!canDuplicate}
+              aria-describedby={!canDuplicate ? id + "limit" : undefined}
               checked={page?.two ?? false}
               onChange={(e) => setDuplicate(e.target.checked)}
               className="size-4 shrink-0 accent-primary"
@@ -142,12 +160,14 @@ export default function AnswerSheetGenerator({
             {m.two}
           </label>
           {!canDuplicate && (
-            <p className="font-normal text-muted-foreground">{m.limit}</p>
+            <p id={id + "limit"} className="font-normal text-muted-foreground">
+              {m.limit}
+            </p>
           )}
         </div>
         <Button
           className="h-auto min-h-11 whitespace-normal"
-          disabled={!page || !ready}
+          disabled={!sheet || !ready}
           onClick={() => window.print()}
         >
           <Printer aria-hidden="true" />

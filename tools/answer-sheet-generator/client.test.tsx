@@ -61,3 +61,20 @@ it("prints a single matching page and keeps two-up sheets within the short quiz 
   expect(button).toHaveProperty("disabled", true)
   expect(page()).toBeNull()
 })
+
+it("keeps the version suffix and reports long titles without silently truncating", () => {
+  render(<Generator messages={m} />)
+  const input = screen.getByLabelText(m.title)
+  const version = "W".repeat(70) + " Version B"
+  fireEvent.change(input, { target: { value: version + "!" } })
+  expect(screen.getByRole("alert").textContent).toBe(m.titleLimit)
+  expect(screen.getByRole("button", { name: m.print })).toHaveProperty(
+    "disabled",
+    true
+  )
+  expect(document.querySelector(".bubble-print")).toBeNull()
+  fireEvent.change(input, { target: { value: version } })
+  expect(
+    document.querySelector(".bubble-print .bubble-heading")!.textContent
+  ).toBe(version)
+})

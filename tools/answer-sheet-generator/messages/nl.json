@@ -12,5 +12,6 @@
   "name": "Naam",
   "date": "Datum",
   "preview": "Afdrukvoorbeeld",
-  "manual": "Voor handmatige nakijking. Niet bedoeld voor optische scanners."
+  "manual": "Voor handmatige nakijking. Niet bedoeld voor optische scanners.",
+  "titleLimit": "Maak de titel maximaal 80 tekens lang."
 }

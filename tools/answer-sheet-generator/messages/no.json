@@ -12,5 +12,6 @@
   "name": "Navn",
   "date": "Dato",
   "preview": "Forhåndsvisning",
-  "manual": "For manuell retting. Ikke laget for optiske lesere."
+  "manual": "For manuell retting. Ikke laget for optiske lesere.",
+  "titleLimit": "Kort ned tittelen til høyst 80 tegn."
 }

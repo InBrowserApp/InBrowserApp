@@ -12,5 +12,6 @@
   "name": "Nama",
   "date": "Tanggal",
   "preview": "Pratinjau cetak",
-  "manual": "Untuk penilaian manual. Tidak dirancang untuk pemindai optik."
+  "manual": "Untuk penilaian manual. Tidak dirancang untuk pemindai optik.",
+  "titleLimit": "Persingkat judul menjadi maksimal 80 karakter."
 }

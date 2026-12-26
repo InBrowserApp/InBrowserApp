@@ -12,5 +12,6 @@
   "name": "Namn",
   "date": "Datum",
   "preview": "Förhandsgranska utskrift",
-  "manual": "För manuell rättning. Inte avsett för optiska läsare."
+  "manual": "För manuell rättning. Inte avsett för optiska läsare.",
+  "titleLimit": "Korta ned titeln till högst 80 tecken."
 }

@@ -12,5 +12,6 @@
   "name": "Nombre",
   "date": "Fecha",
   "preview": "Vista previa de impresión",
-  "manual": "Para corrección manual. No está diseñada para lectores ópticos."
+  "manual": "Para corrección manual. No está diseñada para lectores ópticos.",
+  "titleLimit": "Acorta el título a 80 caracteres como máximo."
 }

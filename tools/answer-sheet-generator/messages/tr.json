@@ -12,5 +12,6 @@
   "name": "Ad Soyad",
   "date": "Tarih",
   "preview": "Baskı önizleme",
-  "manual": "Elle değerlendirme içindir. Optik okuyucular için tasarlanmamıştır."
+  "manual": "Elle değerlendirme içindir. Optik okuyucular için tasarlanmamıştır.",
+  "titleLimit": "Başlığı en fazla 80 karakter olacak şekilde kısaltın."
 }

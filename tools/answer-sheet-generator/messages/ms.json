@@ -12,5 +12,6 @@
   "name": "Nama",
   "date": "Tarikh",
   "preview": "Pratonton cetakan",
-  "manual": "Untuk pemarkahan manual. Tidak direka untuk pengimbas optik."
+  "manual": "Untuk pemarkahan manual. Tidak direka untuk pengimbas optik.",
+  "titleLimit": "Pendekkan tajuk kepada 80 aksara atau kurang."
 }

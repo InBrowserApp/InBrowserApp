@@ -12,5 +12,6 @@
   "name": "Name",
   "date": "Datum",
   "preview": "Druckvorschau",
-  "manual": "Für die Auswertung von Hand. Nicht für optische Scanner geeignet."
+  "manual": "Für die Auswertung von Hand. Nicht für optische Scanner geeignet.",
+  "titleLimit": "Kürze den Titel auf höchstens 80 Zeichen."
 }
