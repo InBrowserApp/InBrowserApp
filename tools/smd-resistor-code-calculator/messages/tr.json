@@ -1,0 +1,16 @@
+{
+  "marking": "Direnç işareti",
+  "examples": "Örnekler",
+  "clear": "Temizle",
+  "empty": "Direnci görmek için bir kod girin veya örnek seçin.",
+  "invalid": "İşareti kontrol edin. 103, 1002, 4R7 veya 01C deneyin.",
+  "indexError": "EIA-96 kodunun ilk iki hanesi 01 ile 96 arasında olmalıdır.",
+  "three": "3 haneli kod",
+  "four": "4 haneli kod",
+  "decimal": "Ondalık ayırıcı olarak R",
+  "jumper": "Sıfır ohm köprü",
+  "ambiguous": "Bu işaretin iki olası okunuşu vardır. Muadil seçmeden önce üreticinin veri sayfasını kontrol edin.",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "SMD-Widerstandscode-Rechner",
+  "description": "Entschlüssele 3- und 4-stellige, R- und EIA-96-Aufdrucke auf SMD-Widerständen und lies den Widerstandswert in Ohm ab."
+}

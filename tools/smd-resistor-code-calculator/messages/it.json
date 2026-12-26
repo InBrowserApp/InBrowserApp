@@ -1,0 +1,16 @@
+{
+  "marking": "Marcatura della resistenza",
+  "examples": "Esempi",
+  "clear": "Cancella",
+  "empty": "Inserisci un codice o scegli un esempio per vedere la resistenza.",
+  "invalid": "Controlla la marcatura. Prova 103, 1002, 4R7 o 01C.",
+  "indexError": "Le prime due cifre di un codice EIA-96 devono essere da 01 a 96.",
+  "three": "Codice a 3 cifre",
+  "four": "Codice a 4 cifre",
+  "decimal": "R come separatore decimale",
+  "jumper": "Ponticello a zero ohm",
+  "ambiguous": "Questa marcatura ammette due letture. Controlla la scheda del produttore prima di scegliere un ricambio.",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

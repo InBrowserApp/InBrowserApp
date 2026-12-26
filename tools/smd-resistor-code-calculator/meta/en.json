@@ -1,0 +1,4 @@
+{
+  "name": "SMD Resistor Code Calculator",
+  "description": "Decode 3-digit, 4-digit, R and EIA-96 markings on surface-mount resistors. See the resistance in ohms and how to read codes like 103, 4R7 and 01C."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för SMD-motståndskoder",
+  "description": "Avkoda märkningar med 3 eller 4 siffror, R och EIA-96 på SMD-motstånd och se resistansen i ohm."
+}

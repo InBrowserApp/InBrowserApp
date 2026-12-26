@@ -1,0 +1,16 @@
+{
+  "marking": "Resistor marking",
+  "examples": "Examples",
+  "clear": "Clear",
+  "empty": "Enter a code or choose an example to see the resistance.",
+  "invalid": "Check the marking. Try 103, 1002, 4R7 or 01C.",
+  "indexError": "The first two digits of an EIA-96 code must be 01 to 96.",
+  "three": "3-digit code",
+  "four": "4-digit code",
+  "decimal": "R as decimal point",
+  "jumper": "Zero-ohm link",
+  "ambiguous": "This marking has two possible readings. Check the manufacturer’s data sheet before choosing a replacement.",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

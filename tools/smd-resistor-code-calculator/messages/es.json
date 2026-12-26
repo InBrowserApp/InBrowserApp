@@ -1,0 +1,16 @@
+{
+  "marking": "Marca de la resistencia",
+  "examples": "Ejemplos",
+  "clear": "Borrar",
+  "empty": "Introduce un código o elige un ejemplo para ver la resistencia.",
+  "invalid": "Comprueba la marca. Prueba 103, 1002, 4R7 o 01C.",
+  "indexError": "Los dos primeros dígitos de un código EIA-96 deben estar entre 01 y 96.",
+  "three": "Código de 3 dígitos",
+  "four": "Código de 4 dígitos",
+  "decimal": "R como separador decimal",
+  "jumper": "Puente de cero ohmios",
+  "ambiguous": "Esta marca admite dos lecturas. Consulta la ficha del fabricante antes de elegir un reemplazo.",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

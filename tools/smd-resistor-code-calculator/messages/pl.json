@@ -1,0 +1,16 @@
+{
+  "marking": "Oznaczenie rezystora",
+  "examples": "Przykłady",
+  "clear": "Wyczyść",
+  "empty": "Wpisz kod lub wybierz przykład, aby zobaczyć rezystancję.",
+  "invalid": "Sprawdź oznaczenie. Wypróbuj 103, 1002, 4R7 lub 01C.",
+  "indexError": "Pierwsze dwie cyfry kodu EIA-96 muszą mieścić się w zakresie od 01 do 96.",
+  "three": "Kod 3-cyfrowy",
+  "four": "Kod 4-cyfrowy",
+  "decimal": "R jako przecinek dziesiętny",
+  "jumper": "Zworka zeroomowa",
+  "ambiguous": "To oznaczenie można odczytać na dwa sposoby. Przed wyborem zamiennika sprawdź kartę katalogową producenta.",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

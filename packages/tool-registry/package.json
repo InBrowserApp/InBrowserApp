@@ -1023,6 +1023,7 @@
     "@tool/slope-calculator": "workspace:*",
     "@tool/slug-generator": "workspace:*",
     "@tool/sm3-hash-text-or-file": "workspace:*",
+    "@tool/smd-resistor-code-calculator": "workspace:*",
     "@tool/sms-character-counter": "workspace:*",
     "@tool/soil-calculator": "workspace:*",
     "@tool/solar-panel-calculator": "workspace:*",

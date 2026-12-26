@@ -5083,6 +5083,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
+    category: "science",
+    name: "SMD रेजिस्टर कोड कैलकुलेटर",
+    slug: "smd-resistor-code-calculator",
+  },
+  {
     category: "text",
     name: "SMS वर्ण काउंटर",
     slug: "sms-character-counter",

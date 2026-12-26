@@ -1,0 +1,16 @@
+{
+  "marking": "Kode resistor",
+  "examples": "Contoh",
+  "clear": "Hapus",
+  "empty": "Masukkan kode atau pilih contoh untuk melihat resistansi.",
+  "invalid": "Periksa kode. Coba 103, 1002, 4R7, atau 01C.",
+  "indexError": "Dua digit pertama kode EIA-96 harus antara 01 dan 96.",
+  "three": "Kode 3 digit",
+  "four": "Kode 4 digit",
+  "decimal": "R sebagai tanda desimal",
+  "jumper": "Penghubung nol ohm",
+  "ambiguous": "Kode ini memiliki dua kemungkinan. Periksa lembar data produsen sebelum memilih pengganti.",
+  "copy": "Salin",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

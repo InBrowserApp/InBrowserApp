@@ -1,0 +1,16 @@
+{
+  "marking": "Weerstandsmarkering",
+  "examples": "Voorbeelden",
+  "clear": "Wissen",
+  "empty": "Voer een code in of kies een voorbeeld om de weerstand te zien.",
+  "invalid": "Controleer de markering. Probeer 103, 1002, 4R7 of 01C.",
+  "indexError": "De eerste twee cijfers van een EIA-96-code moeten tussen 01 en 96 liggen.",
+  "three": "3-cijferige code",
+  "four": "4-cijferige code",
+  "decimal": "R als decimaalteken",
+  "jumper": "Nulohmbrug",
+  "ambiguous": "Deze markering heeft twee mogelijke betekenissen. Controleer het datablad van de fabrikant voordat je een vervanger kiest.",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}
