@@ -1,0 +1,21 @@
+{
+  "scope": "Brandpuntsafstand telescoop (mm)",
+  "eyepiece": "Brandpuntsafstand oculair (mm)",
+  "optional": "Optioneel",
+  "factor": "Factor barlowlens of reducer (×)",
+  "hint": "Laat leeg voor 1×. Vul 2 in voor een 2×-barlow of 0,63 voor een 0,63×-reducer.",
+  "aperture": "Opening telescoop (mm)",
+  "apparent": "Schijnbaar beeldveld oculair (°)",
+  "power": "Vergroting",
+  "pupil": "Uittreepupil",
+  "field": "Geschat werkelijk beeldveld",
+  "prompt": "Vul beide brandpuntsafstanden in om de vergroting te berekenen.",
+  "more": "Voeg de opening toe voor de uittreepupil of het schijnbare beeldveld van het oculair voor het werkelijke beeldveld.",
+  "invalid": "Vul een getal groter dan nul in.",
+  "angle": "Vul een hoek groter dan 0° en kleiner dan 180° in.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

@@ -1437,6 +1437,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "tally-counter": () => import("@tool/tally-counter/page"),
   "tank-volume-calculator": () => import("@tool/tank-volume-calculator/page"),
   "tcx-viewer": () => import("@tool/tcx-viewer/page"),
+  "telescope-magnification-calculator": () =>
+    import("@tool/telescope-magnification-calculator/page"),
   "telling-time-worksheet-generator": () =>
     import("@tool/telling-time-worksheet-generator/page"),
   "test-email-address-generator": () =>

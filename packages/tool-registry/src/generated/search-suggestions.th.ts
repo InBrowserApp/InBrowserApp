@@ -5683,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tcx-viewer",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณกำลังขยายกล้องโทรทรรศน์",
+    slug: "telescope-magnification-calculator",
+  },
+  {
     category: "math",
     name: "เครื่องสร้างใบงานการบอกเวลา",
     slug: "telling-time-worksheet-generator",

@@ -104514,6 +104514,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "telescope-magnification-calculator",
+    language: "ar",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "de",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "en",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "es",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "fr",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "he",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "hi",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "id",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "it",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "ja",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "ko",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "ms",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "nl",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "no",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "pl",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "pt",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "ru",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "sv",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "th",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "tr",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "vi",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "telescope-magnification-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "telling-time-worksheet-generator",
     language: "ar",
   },

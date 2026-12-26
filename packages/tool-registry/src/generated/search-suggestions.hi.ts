@@ -5683,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tcx-viewer",
   },
   {
+    category: "science",
+    name: "दूरबीन आवर्धन कैलकुलेटर",
+    slug: "telescope-magnification-calculator",
+  },
+  {
     category: "math",
     name: "घड़ी पढ़ने की वर्कशीट बनाएँ",
     slug: "telling-time-worksheet-generator",

@@ -5683,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tcx-viewer",
   },
   {
+    category: "science",
+    name: "망원경 배율 계산기",
+    slug: "telescope-magnification-calculator",
+  },
+  {
     category: "math",
     name: "시계 보기 학습지 만들기",
     slug: "telling-time-worksheet-generator",

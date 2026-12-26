@@ -1,0 +1,21 @@
+{
+  "scope": "Tiêu cự kính thiên văn (mm)",
+  "eyepiece": "Tiêu cự thị kính (mm)",
+  "optional": "Không bắt buộc",
+  "factor": "Hệ số Barlow hoặc bộ giảm tiêu cự (×)",
+  "hint": "Để trống để dùng 1×. Nhập 2 cho Barlow 2× hoặc 0,63 cho bộ giảm tiêu cự 0,63×.",
+  "aperture": "Khẩu độ kính thiên văn (mm)",
+  "apparent": "Thị trường biểu kiến của thị kính (°)",
+  "power": "Độ phóng đại",
+  "pupil": "Đồng tử ra",
+  "field": "Thị trường thực ước tính",
+  "prompt": "Nhập cả hai tiêu cự để tính độ phóng đại.",
+  "more": "Thêm khẩu độ để tính đồng tử ra hoặc thị trường biểu kiến của thị kính để ước tính thị trường thực.",
+  "invalid": "Nhập số lớn hơn không.",
+  "angle": "Nhập góc lớn hơn 0° và nhỏ hơn 180°.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

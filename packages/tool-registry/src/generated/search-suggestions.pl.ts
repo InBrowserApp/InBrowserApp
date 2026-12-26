@@ -5683,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tcx-viewer",
   },
   {
+    category: "science",
+    name: "Kalkulator powiększenia teleskopu",
+    slug: "telescope-magnification-calculator",
+  },
+  {
     category: "math",
     name: "Generator kart pracy do nauki zegara",
     slug: "telling-time-worksheet-generator",

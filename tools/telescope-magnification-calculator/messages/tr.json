@@ -1,0 +1,21 @@
+{
+  "scope": "Teleskop odak uzaklığı (mm)",
+  "eyepiece": "Göz merceği odak uzaklığı (mm)",
+  "optional": "İsteğe bağlı",
+  "factor": "Barlow veya düşürücü katsayısı (×)",
+  "hint": "1× için boş bırakın. 2× Barlow için 2 veya 0,63× düşürücü için 0,63 girin.",
+  "aperture": "Teleskop açıklığı (mm)",
+  "apparent": "Göz merceğinin görünen görüş alanı (°)",
+  "power": "Büyütme",
+  "pupil": "Çıkış göz bebeği",
+  "field": "Yaklaşık gerçek görüş alanı",
+  "prompt": "Büyütmeyi hesaplamak için iki odak uzaklığını da girin.",
+  "more": "Çıkış göz bebeği için açıklığı veya gerçek görüş alanı için göz merceğinin görünen görüş alanını ekleyin.",
+  "invalid": "Sıfırdan büyük bir sayı girin.",
+  "angle": "0° üzerinde ve 180° altında bir açı girin.",
+  "example": "Örnek yükle",
+  "clear": "Temizle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

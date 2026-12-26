@@ -5683,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tcx-viewer",
   },
   {
+    category: "science",
+    name: "Máy tính độ phóng đại kính thiên văn",
+    slug: "telescope-magnification-calculator",
+  },
+  {
     category: "math",
     name: "Công cụ tạo phiếu bài tập xem đồng hồ",
     slug: "telling-time-worksheet-generator",

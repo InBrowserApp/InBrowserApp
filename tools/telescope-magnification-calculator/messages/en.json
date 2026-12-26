@@ -1,0 +1,21 @@
+{
+  "scope": "Telescope focal length (mm)",
+  "eyepiece": "Eyepiece focal length (mm)",
+  "optional": "Optional",
+  "factor": "Barlow or reducer factor (×)",
+  "hint": "Leave blank for 1×. Enter 2 for a 2× Barlow or 0.63 for a 0.63× reducer.",
+  "aperture": "Telescope aperture (mm)",
+  "apparent": "Eyepiece apparent field (°)",
+  "power": "Magnification",
+  "pupil": "Exit pupil",
+  "field": "Approx. true field of view",
+  "prompt": "Enter both focal lengths to calculate magnification.",
+  "more": "Add the aperture for exit pupil or the eyepiece’s apparent field for the true field of view.",
+  "invalid": "Enter a number greater than zero.",
+  "angle": "Enter an angle greater than 0° and less than 180°.",
+  "example": "Load example",
+  "clear": "Clear",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Couldn’t copy"
+}

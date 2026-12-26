@@ -152139,6 +152139,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["activity-track-viewing"],
   },
   {
+    slug: "telescope-magnification-calculator",
+    category: "science",
+    icon: "telescope",
+    tags: [
+      "telescope magnification",
+      "eyepiece",
+      "focal length",
+      "Barlow lens",
+      "exit pupil",
+      "true field of view",
+      "astronomy",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تكبير التلسكوب",
+        description:
+          "احسب تكبير التلسكوب والعدسة العينية، وبؤبؤ الخروج ومجال الرؤية الحقيقي التقريبي مع عدسة بارلو أو مخفض البعد البؤري.",
+      },
+      de: {
+        name: "Vergrößerung am Teleskop berechnen",
+        description:
+          "Berechne die Vergrößerung von Teleskop und Okular sowie Austrittspupille und ungefähres tatsächliches Gesichtsfeld.",
+      },
+      en: {
+        name: "Telescope Magnification Calculator",
+        description:
+          "Find the magnification of a telescope and eyepiece. Add a Barlow lens or focal reducer, calculate exit pupil and estimate the true field of view.",
+      },
+      es: {
+        name: "Calculadora de aumentos para telescopio",
+        description:
+          "Calcula los aumentos de un telescopio y un ocular, la pupila de salida y el campo visual real aproximado.",
+      },
+      fr: {
+        name: "Calculateur de grossissement de télescope",
+        description:
+          "Calculez le grossissement d’un télescope et de son oculaire, la pupille de sortie et le champ réel approximatif.",
+      },
+      he: {
+        name: "מחשבון הגדלה לטלסקופ",
+        description:
+          "חשבו את הגדלת הטלסקופ והעינית, אישון היציאה ושדה הראייה האמיתי המשוער, עם עדשת בארלו או מקטין אורך מוקד.",
+      },
+      hi: {
+        name: "दूरबीन आवर्धन कैलकुलेटर",
+        description:
+          "दूरबीन और नेत्रिका का आवर्धन, निर्गम पुतली और अनुमानित वास्तविक दृश्य क्षेत्र निकालें। बार्लो लेंस या फोकल रिड्यूसर भी जोड़ें।",
+      },
+      id: {
+        name: "Kalkulator Perbesaran Teleskop",
+        description:
+          "Hitung perbesaran teleskop dan lensa okuler. Tambahkan lensa Barlow atau pereduksi fokus untuk menghitung pupil keluar dan memperkirakan medan pandang sebenarnya.",
+      },
+      it: {
+        name: "Calcolatore ingrandimento telescopio",
+        description:
+          "Calcola l’ingrandimento di telescopio e oculare, la pupilla d’uscita e il campo visivo reale approssimativo.",
+      },
+      ja: {
+        name: "望遠鏡の倍率計算",
+        description:
+          "望遠鏡と接眼レンズの倍率を計算します。バーローレンズやレデューサーを加え、ひとみ径と実視界も求められます。",
+      },
+      ko: {
+        name: "망원경 배율 계산기",
+        description:
+          "망원경과 접안렌즈의 배율을 계산합니다. 바로 렌즈나 리듀서를 추가해 사출동공과 실제 시야도 구할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pembesaran Teleskop",
+        description:
+          "Hitung pembesaran teleskop dan kanta mata. Tambahkan kanta Barlow atau pengurang fokus untuk mengira pupil keluar dan menganggarkan medan pandangan sebenar.",
+      },
+      nl: {
+        name: "Telescoopvergroting berekenen",
+        description:
+          "Bereken de vergroting van een telescoop en oculair, de uittreepupil en het geschatte werkelijke beeldveld.",
+      },
+      no: {
+        name: "Beregn teleskopets forstørrelse",
+        description:
+          "Beregn forstørrelsen for et teleskop og okular, utgangspupillen og det omtrentlige virkelige synsfeltet.",
+      },
+      pl: {
+        name: "Kalkulator powiększenia teleskopu",
+        description:
+          "Oblicz powiększenie teleskopu i okularu, źrenicę wyjściową oraz przybliżone rzeczywiste pole widzenia z soczewką Barlowa lub reduktorem ogniskowej.",
+      },
+      pt: {
+        name: "Calculadora de ampliação de telescópio",
+        description:
+          "Calcule a ampliação de um telescópio e ocular, a pupila de saída e o campo de visão real aproximado.",
+      },
+      ru: {
+        name: "Калькулятор увеличения телескопа",
+        description:
+          "Рассчитайте увеличение телескопа с окуляром, выходной зрачок и примерное истинное поле зрения с линзой Барлоу или редуктором фокуса.",
+      },
+      sv: {
+        name: "Beräkna teleskopets förstoring",
+        description:
+          "Beräkna förstoringen för ett teleskop och okular, utträdespupillen och det ungefärliga verkliga synfältet.",
+      },
+      th: {
+        name: "เครื่องคำนวณกำลังขยายกล้องโทรทรรศน์",
+        description:
+          "คำนวณกำลังขยายของกล้องโทรทรรศน์และเลนส์ใกล้ตา เพิ่มเลนส์บาร์โลว์หรือตัวลดความยาวโฟกัสเพื่อคำนวณรูม่านตาขาออกและประมาณลานภาพจริง",
+      },
+      tr: {
+        name: "Teleskop Büyütme Hesaplayıcısı",
+        description:
+          "Teleskop ve göz merceğinin büyütmesini, çıkış göz bebeğini ve yaklaşık gerçek görüş alanını hesaplayın; Barlow merceği veya odak düşürücü ekleyin.",
+      },
+      vi: {
+        name: "Máy tính độ phóng đại kính thiên văn",
+        description:
+          "Tính độ phóng đại của kính thiên văn và thị kính. Thêm thấu kính Barlow hoặc bộ giảm tiêu cự để tính đồng tử ra và ước tính thị trường thực.",
+      },
+      "zh-CN": {
+        name: "望远镜放大倍率计算器",
+        description:
+          "计算望远镜与目镜的放大倍率。加入巴罗镜或减焦镜，计算出瞳直径并估算真实视场。",
+      },
+      "zh-TW": {
+        name: "望遠鏡放大倍率計算器",
+        description:
+          "計算望遠鏡與目鏡的放大倍率。加入巴羅鏡或減焦鏡，計算出瞳直徑並估算真實視野。",
+      },
+    },
+    relatedTools: [
+      "moon-phase-calculator",
+      "ray-optics-simulator",
+      "sunrise-sunset-calculator",
+    ],
+  },
+  {
     slug: "telling-time-worksheet-generator",
     category: "math",
     secondaryCategories: ["time", "pdf"],
@@ -325992,6 +326128,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["activity-track-viewing"],
+  },
+  "telescope-magnification-calculator": {
+    slug: "telescope-magnification-calculator",
+    category: "science",
+    icon: "telescope",
+    tags: [
+      "telescope magnification",
+      "eyepiece",
+      "focal length",
+      "Barlow lens",
+      "exit pupil",
+      "true field of view",
+      "astronomy",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تكبير التلسكوب",
+        description:
+          "احسب تكبير التلسكوب والعدسة العينية، وبؤبؤ الخروج ومجال الرؤية الحقيقي التقريبي مع عدسة بارلو أو مخفض البعد البؤري.",
+      },
+      de: {
+        name: "Vergrößerung am Teleskop berechnen",
+        description:
+          "Berechne die Vergrößerung von Teleskop und Okular sowie Austrittspupille und ungefähres tatsächliches Gesichtsfeld.",
+      },
+      en: {
+        name: "Telescope Magnification Calculator",
+        description:
+          "Find the magnification of a telescope and eyepiece. Add a Barlow lens or focal reducer, calculate exit pupil and estimate the true field of view.",
+      },
+      es: {
+        name: "Calculadora de aumentos para telescopio",
+        description:
+          "Calcula los aumentos de un telescopio y un ocular, la pupila de salida y el campo visual real aproximado.",
+      },
+      fr: {
+        name: "Calculateur de grossissement de télescope",
+        description:
+          "Calculez le grossissement d’un télescope et de son oculaire, la pupille de sortie et le champ réel approximatif.",
+      },
+      he: {
+        name: "מחשבון הגדלה לטלסקופ",
+        description:
+          "חשבו את הגדלת הטלסקופ והעינית, אישון היציאה ושדה הראייה האמיתי המשוער, עם עדשת בארלו או מקטין אורך מוקד.",
+      },
+      hi: {
+        name: "दूरबीन आवर्धन कैलकुलेटर",
+        description:
+          "दूरबीन और नेत्रिका का आवर्धन, निर्गम पुतली और अनुमानित वास्तविक दृश्य क्षेत्र निकालें। बार्लो लेंस या फोकल रिड्यूसर भी जोड़ें।",
+      },
+      id: {
+        name: "Kalkulator Perbesaran Teleskop",
+        description:
+          "Hitung perbesaran teleskop dan lensa okuler. Tambahkan lensa Barlow atau pereduksi fokus untuk menghitung pupil keluar dan memperkirakan medan pandang sebenarnya.",
+      },
+      it: {
+        name: "Calcolatore ingrandimento telescopio",
+        description:
+          "Calcola l’ingrandimento di telescopio e oculare, la pupilla d’uscita e il campo visivo reale approssimativo.",
+      },
+      ja: {
+        name: "望遠鏡の倍率計算",
+        description:
+          "望遠鏡と接眼レンズの倍率を計算します。バーローレンズやレデューサーを加え、ひとみ径と実視界も求められます。",
+      },
+      ko: {
+        name: "망원경 배율 계산기",
+        description:
+          "망원경과 접안렌즈의 배율을 계산합니다. 바로 렌즈나 리듀서를 추가해 사출동공과 실제 시야도 구할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pembesaran Teleskop",
+        description:
+          "Hitung pembesaran teleskop dan kanta mata. Tambahkan kanta Barlow atau pengurang fokus untuk mengira pupil keluar dan menganggarkan medan pandangan sebenar.",
+      },
+      nl: {
+        name: "Telescoopvergroting berekenen",
+        description:
+          "Bereken de vergroting van een telescoop en oculair, de uittreepupil en het geschatte werkelijke beeldveld.",
+      },
+      no: {
+        name: "Beregn teleskopets forstørrelse",
+        description:
+          "Beregn forstørrelsen for et teleskop og okular, utgangspupillen og det omtrentlige virkelige synsfeltet.",
+      },
+      pl: {
+        name: "Kalkulator powiększenia teleskopu",
+        description:
+          "Oblicz powiększenie teleskopu i okularu, źrenicę wyjściową oraz przybliżone rzeczywiste pole widzenia z soczewką Barlowa lub reduktorem ogniskowej.",
+      },
+      pt: {
+        name: "Calculadora de ampliação de telescópio",
+        description:
+          "Calcule a ampliação de um telescópio e ocular, a pupila de saída e o campo de visão real aproximado.",
+      },
+      ru: {
+        name: "Калькулятор увеличения телескопа",
+        description:
+          "Рассчитайте увеличение телескопа с окуляром, выходной зрачок и примерное истинное поле зрения с линзой Барлоу или редуктором фокуса.",
+      },
+      sv: {
+        name: "Beräkna teleskopets förstoring",
+        description:
+          "Beräkna förstoringen för ett teleskop och okular, utträdespupillen och det ungefärliga verkliga synfältet.",
+      },
+      th: {
+        name: "เครื่องคำนวณกำลังขยายกล้องโทรทรรศน์",
+        description:
+          "คำนวณกำลังขยายของกล้องโทรทรรศน์และเลนส์ใกล้ตา เพิ่มเลนส์บาร์โลว์หรือตัวลดความยาวโฟกัสเพื่อคำนวณรูม่านตาขาออกและประมาณลานภาพจริง",
+      },
+      tr: {
+        name: "Teleskop Büyütme Hesaplayıcısı",
+        description:
+          "Teleskop ve göz merceğinin büyütmesini, çıkış göz bebeğini ve yaklaşık gerçek görüş alanını hesaplayın; Barlow merceği veya odak düşürücü ekleyin.",
+      },
+      vi: {
+        name: "Máy tính độ phóng đại kính thiên văn",
+        description:
+          "Tính độ phóng đại của kính thiên văn và thị kính. Thêm thấu kính Barlow hoặc bộ giảm tiêu cự để tính đồng tử ra và ước tính thị trường thực.",
+      },
+      "zh-CN": {
+        name: "望远镜放大倍率计算器",
+        description:
+          "计算望远镜与目镜的放大倍率。加入巴罗镜或减焦镜，计算出瞳直径并估算真实视场。",
+      },
+      "zh-TW": {
+        name: "望遠鏡放大倍率計算器",
+        description:
+          "計算望遠鏡與目鏡的放大倍率。加入巴羅鏡或減焦鏡，計算出瞳直徑並估算真實視野。",
+      },
+    },
+    relatedTools: [
+      "moon-phase-calculator",
+      "ray-optics-simulator",
+      "sunrise-sunset-calculator",
+    ],
   },
   "telling-time-worksheet-generator": {
     slug: "telling-time-worksheet-generator",
