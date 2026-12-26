@@ -128,3 +128,18 @@ test("leaves bare links intact and escapes underline headings and adjacent HTML"
     "## A\n\n- Note\n\n> <" + url + ">\\<div\\>  \n> \\==  \n> end  \n> \\--\n"
   )
 })
+
+test("keeps citations outside URLs and Obsidian comments visible", () => {
+  const url = "https://example.org/a%20b"
+  const { books } = parse("A\n- Note\n\n" + url + "[1] 50% %%visible%%")!
+  expect(markdown(books!, "").text).toContain(
+    "> <" + url + ">\\[1\\] 50% \\%\\%visible\\%\\%"
+  )
+})
+
+test("avoids accidental code blocks in indented notes", () => {
+  const { books } = parse("A\n- Note\n\nIntro\n\n    *first*\n\n\t<div>")!
+  const text = markdown(books!, "").text
+  expect(text).toContain("> &#32;   \\*first\\*")
+  expect(text).toContain("> &#9;\\<div\\>")
+})

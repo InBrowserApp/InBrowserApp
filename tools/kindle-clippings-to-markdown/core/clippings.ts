@@ -6,19 +6,24 @@ function literal(text: string) {
     text
       // Backslashes inside GFM autolinks become part of the destination.
       .replace(
-        /(?:https?:\/\/|www\.)[^\s<>\\[\]\x60]+|[\\*_\x60[\]<>#~|$&]/gi,
+        /(?:https?:\/\/|www\.)[^\s<>\\[\]\x60]+|%%|[\\*_\x60[\]<>#~|$&]/gi,
         (token, offset: number) => {
           if (token.length === 1) return "\\" + token
-          // An adjacent escaped tag would add its backslash to the link.
+          // Obsidian hides text between pairs of percent signs in reading view.
+          if (token === "%%") return "\\%\\%"
+          // Keep escapes for adjacent tags and citations out of the link.
           if (
             /^https?:/i.test(token) &&
-            /[<>]/.test(text.charAt(offset + token.length))
+            /[<>[\]\\\x60]/.test(text.charAt(offset + token.length))
           )
             return "<" + token + ">"
           return token
         }
       )
       .replace(/^([ \t]*)(\d{1,9})?([.)+=-])(?=\s|$|[-=])/gm, "$1$2\\$3")
+      // Indentation after a blank line would turn escaped prose into code.
+      .replace(/^ {4}/gm, "&#32;   ")
+      .replace(/^( {0,3})\t/gm, "$1&#9;")
   )
 }
 
