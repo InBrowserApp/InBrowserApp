@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "science",
+    name: "حاسبة رموز المكثفات",
+    slug: "capacitor-code-calculator",
+  },
+  {
     category: "music",
     name: "تحويل كوردات الغيتار بالكابو",
     slug: "capo-chord-transposer",

@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "science",
+    name: "Калькулятор кодов конденсаторов",
+    slug: "capacitor-code-calculator",
+  },
+  {
     category: "music",
     name: "Пересчёт аккордов для каподастра",
     slug: "capo-chord-transposer",

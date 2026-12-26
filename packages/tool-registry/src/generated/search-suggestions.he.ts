@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "science",
+    name: "מחשבון קודי קבלים",
+    slug: "capacitor-code-calculator",
+  },
+  {
     category: "music",
     name: "מחשבון אקורדים לקאפו",
     slug: "capo-chord-transposer",

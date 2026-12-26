@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "science",
+    name: "Kondensatorcode-Rechner",
+    slug: "capacitor-code-calculator",
+  },
+  {
     category: "music",
     name: "Gitarrenakkorde mit Kapodaster umrechnen",
     slug: "capo-chord-transposer",

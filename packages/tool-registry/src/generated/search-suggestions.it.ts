@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "science",
+    name: "Calcolo codice condensatore",
+    slug: "capacitor-code-calculator",
+  },
+  {
     category: "music",
     name: "Traspositore di accordi per capotasto",
     slug: "capo-chord-transposer",

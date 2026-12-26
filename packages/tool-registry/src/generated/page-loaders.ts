@@ -204,6 +204,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "calories-burned-calculator": () =>
     import("@tool/calories-burned-calculator/page"),
   camera: () => import("@tool/camera/page"),
+  "capacitor-code-calculator": () =>
+    import("@tool/capacitor-code-calculator/page"),
   "capo-chord-transposer": () => import("@tool/capo-chord-transposer/page"),
   "car-lease-calculator": () => import("@tool/car-lease-calculator/page"),
   "case-converter": () => import("@tool/case-converter/page"),

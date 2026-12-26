@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "science",
+    name: "커패시터 코드 계산기",
+    slug: "capacitor-code-calculator",
+  },
+  {
     category: "music",
     name: "기타 카포 코드 변환기",
     slug: "capo-chord-transposer",

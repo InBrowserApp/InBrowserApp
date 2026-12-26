@@ -1,0 +1,16 @@
+{
+  "input": "Kondensatorcode oder Wert",
+  "hint": "Drei Ziffern eingeben, optional gefolgt von J, K, M oder Z. Für die Rückwärtssuche pF, nF oder µF angeben.",
+  "examples": "Beispiele",
+  "clear": "Löschen",
+  "empty": "Mit 104 eine Markierung lesen oder mit 100 nF den Code finden.",
+  "invalid": "Drei Ziffern ab 1–9 eingeben, optional gefolgt von J, K, M oder Z, oder einen positiven Wert mit pF, nF oder µF.",
+  "inexact": "Für diesen Wert gibt es keinen exakten dreistelligen Code. Zwei oder weniger signifikante Ziffern verwenden, von 0,1 pF bis 990 µF.",
+  "code": "Kondensatorcode",
+  "value": "Nennkapazität",
+  "tolerance": "Toleranz",
+  "range": "Kapazitätsbereich",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

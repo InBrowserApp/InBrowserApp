@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณรหัสตัวเก็บประจุ",
+    slug: "capacitor-code-calculator",
+  },
+  {
     category: "music",
     name: "แปลงคอร์ดกีตาร์ตามตำแหน่งคาโป้",
     slug: "capo-chord-transposer",

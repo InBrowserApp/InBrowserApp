@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "science",
+    name: "Calculadora de código de capacitor",
+    slug: "capacitor-code-calculator",
+  },
+  {
     category: "music",
     name: "Transpositor de acordes com capotraste",
     slug: "capo-chord-transposer",

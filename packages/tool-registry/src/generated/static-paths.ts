@@ -14538,6 +14538,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "capacitor-code-calculator",
+    language: "ar",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "de",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "en",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "es",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "fr",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "he",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "hi",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "id",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "it",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "ja",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "ko",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "ms",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "nl",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "no",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "pl",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "pt",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "ru",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "sv",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "th",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "tr",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "vi",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "capacitor-code-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "capo-chord-transposer",
     language: "ar",
   },

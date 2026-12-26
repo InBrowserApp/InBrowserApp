@@ -793,6 +793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "camera",
   },
   {
+    category: "science",
+    name: "Công cụ tính mã tụ điện",
+    slug: "capacitor-code-calculator",
+  },
+  {
     category: "music",
     name: "Đổi hợp âm guitar theo capo",
     slug: "capo-chord-transposer",
