@@ -1,0 +1,21 @@
+{
+  "size": "Papierformaat",
+  "custom": "Aangepast formaat",
+  "unit": "Maateenheid",
+  "width": "Breedte",
+  "height": "Hoogte",
+  "gsm": "Gramsgewicht",
+  "sheets": "Aantal vellen",
+  "hint": "Tel fysieke vellen. Een dubbelzijdig bedrukt vel telt één keer.",
+  "reset": "Voorbeeld herstellen",
+  "total": "Totaal papiergewicht",
+  "single": "Gewicht per vel",
+  "area": "Totale oppervlakte",
+  "note": "Alleen papier. Tel inkt, binding en verpakking apart mee.",
+  "empty": "Vul afmetingen, gramsgewicht en aantal vellen in.",
+  "positive": "Vul een getal groter dan nul in.",
+  "whole": "Vul een positief geheel getal in.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

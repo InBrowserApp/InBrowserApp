@@ -839,6 +839,7 @@
     "@tool/overtime-pay-calculator": "workspace:*",
     "@tool/paint-calculator": "workspace:*",
     "@tool/pallet-calculator": "workspace:*",
+    "@tool/paper-weight-calculator": "workspace:*",
     "@tool/pareto-chart-maker": "workspace:*",
     "@tool/parquet-viewer": "workspace:*",
     "@tool/password-strength-checker": "workspace:*",

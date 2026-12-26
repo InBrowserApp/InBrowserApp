@@ -1,0 +1,21 @@
+{
+  "size": "Pappersformat",
+  "custom": "Eget format",
+  "unit": "Måttenhet",
+  "width": "Bredd",
+  "height": "Höjd",
+  "gsm": "Papperets ytvikt",
+  "sheets": "Antal ark",
+  "hint": "Räkna fysiska ark. Ett dubbelsidigt tryckt ark räknas en gång.",
+  "reset": "Återställ exempel",
+  "total": "Total pappersvikt",
+  "single": "Vikt per ark",
+  "area": "Total yta",
+  "note": "Endast papper. Lägg till vikt för bläck, bindning och emballage.",
+  "empty": "Ange arkmått, ytvikt och antal.",
+  "positive": "Ange ett tal större än noll.",
+  "whole": "Ange ett positivt heltal.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

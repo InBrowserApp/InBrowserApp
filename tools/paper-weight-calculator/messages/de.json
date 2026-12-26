@@ -1,0 +1,21 @@
+{
+  "size": "Papierformat",
+  "custom": "Eigenes Format",
+  "unit": "Maßeinheit",
+  "width": "Breite",
+  "height": "Höhe",
+  "gsm": "Grammatur",
+  "sheets": "Blattzahl",
+  "hint": "Zähle physische Blätter. Ein beidseitig bedrucktes Blatt zählt einmal.",
+  "reset": "Beispiel zurücksetzen",
+  "total": "Gesamtgewicht des Papiers",
+  "single": "Gewicht pro Blatt",
+  "area": "Gesamtfläche",
+  "note": "Nur Papier. Plane zusätzlich Gewicht für Druckfarbe, Bindung und Verpackung ein.",
+  "empty": "Gib Blattmaße, Grammatur und Anzahl ein.",
+  "positive": "Gib eine Zahl größer als null ein.",
+  "whole": "Gib eine positive ganze Zahl ein.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

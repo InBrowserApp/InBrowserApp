@@ -1,0 +1,21 @@
+{
+  "size": "Saiz kertas",
+  "custom": "Saiz tersuai",
+  "unit": "Unit saiz",
+  "width": "Lebar",
+  "height": "Tinggi",
+  "gsm": "Gramatur kertas",
+  "sheets": "Bilangan helaian",
+  "hint": "Kira helaian fizikal. Helaian bercetak dua muka dikira sekali.",
+  "reset": "Set semula contoh",
+  "total": "Jumlah berat kertas",
+  "single": "Berat setiap helaian",
+  "area": "Jumlah luas",
+  "note": "Kertas sahaja. Tambah berat dakwat, penjilidan dan pembungkusan.",
+  "empty": "Masukkan dimensi, gramatur dan bilangan helaian.",
+  "positive": "Masukkan nombor lebih daripada sifar.",
+  "whole": "Masukkan nombor bulat positif.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

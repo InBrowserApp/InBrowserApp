@@ -108144,6 +108144,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "paper-weight-calculator",
+    category: "math",
+    secondaryCategories: ["document"],
+    icon: "layers",
+    tags: [
+      "paper weight calculator",
+      "paper GSM",
+      "grammage",
+      "A4 sheet weight",
+      "ream weight",
+      "cardstock",
+      "printing",
+      "mailing",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وزن الورق",
+        description:
+          "احسب وزن ورقة أو رزمة من المقاس والوزن الغرامي وعدد الأوراق. اختر A4 أو US Letter أو أبعادًا مخصصة.",
+      },
+      de: {
+        name: "Papiergewicht berechnen",
+        description:
+          "Berechne das Gewicht eines Blatts oder Stapels aus Papierformat, Grammatur und Blattzahl. Nutze A4, US Letter oder eigene Maße und erhalte Gramm, kg, Unzen und Pfund.",
+      },
+      en: {
+        name: "Paper Weight Calculator",
+        description:
+          "Calculate the weight of one sheet or a whole stack from paper size, GSM and sheet count. Use A4, US Letter or custom dimensions and get grams, kg, ounces and pounds.",
+      },
+      es: {
+        name: "Calculadora de peso del papel",
+        description:
+          "Calcula el peso de una hoja o pila a partir del tamaño, gramaje y número de hojas. Usa A4, US Letter o medidas personalizadas y obtén gramos, kg, onzas y libras.",
+      },
+      fr: {
+        name: "Calculateur de poids du papier",
+        description:
+          "Calculez le poids d’une feuille ou d’une pile selon le format, le grammage et le nombre de feuilles. Utilisez A4, US Letter ou des dimensions personnalisées et obtenez grammes, kg, onces et livres.",
+      },
+      he: {
+        name: "מחשבון משקל נייר",
+        description:
+          "חשבו משקל דף או ערימה לפי גודל, משקל למ״ר ומספר דפים. בחרו A4, ‏US Letter או מידות מותאמות.",
+      },
+      hi: {
+        name: "कागज़ वजन कैलकुलेटर",
+        description:
+          "कागज़ के आकार, GSM और शीट संख्या से एक शीट या पूरी गड्डी का वजन निकालें। A4, US Letter या अपना आकार चुनें।",
+      },
+      id: {
+        name: "Kalkulator Berat Kertas",
+        description:
+          "Hitung berat selembar atau setumpuk kertas dari ukuran, GSM, dan jumlah lembar. Gunakan A4, US Letter, atau ukuran khusus.",
+      },
+      it: {
+        name: "Calcolatore peso carta",
+        description:
+          "Calcola il peso di un foglio o di una pila da formato, grammatura e numero di fogli. Usa A4, US Letter o misure personalizzate e ottieni grammi, kg, once e libbre.",
+      },
+      ja: {
+        name: "用紙重量計算ツール",
+        description:
+          "用紙サイズ、坪量、枚数から1枚または全体の重量を計算します。A4、US Letter、任意の寸法に対応し、g、kg、オンス、ポンドで表示します。",
+      },
+      ko: {
+        name: "종이 무게 계산기",
+        description:
+          "종이 크기, 평량과 장수로 한 장 또는 전체 무게를 계산합니다. A4, US Letter 또는 사용자 지정 크기를 사용하고 g, kg, 온스와 파운드로 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Berat Kertas",
+        description:
+          "Kira berat sekeping atau setimbun kertas daripada saiz, GSM dan bilangan helaian. Gunakan A4, US Letter atau saiz tersuai.",
+      },
+      nl: {
+        name: "Papiergewicht berekenen",
+        description:
+          "Bereken het gewicht van een vel of stapel uit formaat, gramsgewicht en aantal vellen. Gebruik A4, US Letter of eigen afmetingen en krijg gram, kg, ounces en ponden.",
+      },
+      no: {
+        name: "Papirvektkalkulator",
+        description:
+          "Beregn vekten av ett ark eller en bunke fra papirformat, gramvekt og antall ark. Bruk A4, US Letter eller egne mål og få gram, kg, unser og pund.",
+      },
+      pl: {
+        name: "Kalkulator wagi papieru",
+        description:
+          "Oblicz wagę jednego arkusza lub całego stosu na podstawie formatu, gramatury i liczby arkuszy. Wybierz A4, US Letter lub własny rozmiar i otrzymaj wynik w gramach, kilogramach, uncjach i funtach.",
+      },
+      pt: {
+        name: "Calculadora de peso do papel",
+        description:
+          "Calcule o peso de uma folha ou pilha pelo tamanho, gramatura e quantidade. Use A4, US Letter ou medidas personalizadas e obtenha gramas, kg, onças e libras.",
+      },
+      ru: {
+        name: "Калькулятор веса бумаги",
+        description:
+          "Рассчитайте вес одного листа или стопки по размеру, плотности GSM и количеству листов. Выберите A4, US Letter или свои размеры и получите результат в граммах, килограммах, унциях и фунтах.",
+      },
+      sv: {
+        name: "Kalkylator för pappersvikt",
+        description:
+          "Beräkna vikten av ett ark eller en bunt utifrån pappersformat, ytvikt och antal ark. Använd A4, US Letter eller egna mått och få gram, kg, uns och pund.",
+      },
+      th: {
+        name: "เครื่องคำนวณน้ำหนักกระดาษ",
+        description:
+          "คำนวณน้ำหนักกระดาษหนึ่งแผ่นหรือทั้งกองจากขนาด แกรม และจำนวนแผ่น เลือก A4, US Letter หรือขนาดกำหนดเอง",
+      },
+      tr: {
+        name: "Kağıt Ağırlığı Hesaplayıcı",
+        description:
+          "Kağıt boyutu, gramaj ve yaprak sayısından tek yaprağın veya tüm yığının ağırlığını hesaplayın. A4, US Letter ya da özel boyut seçip gram, kg, ons ve libre cinsinden sonuç alın.",
+      },
+      vi: {
+        name: "Công cụ tính khối lượng giấy",
+        description:
+          "Tính khối lượng một tờ hoặc cả xấp từ kích thước, định lượng GSM và số tờ. Chọn A4, US Letter hoặc kích thước tùy chỉnh.",
+      },
+      "zh-CN": {
+        name: "纸张重量计算器",
+        description:
+          "根据纸张尺寸、克重和张数计算单张或整叠重量。支持 A4、美式 Letter 或自定义尺寸，结果以克、千克、盎司和磅显示。",
+      },
+      "zh-TW": {
+        name: "紙張重量計算機",
+        description:
+          "根據紙張尺寸、磅重及張數計算單張或整疊重量。支援 A4、美式 Letter 或自訂尺寸，結果以公克、公斤、盎司和磅顯示。",
+      },
+    },
+  },
+  {
     slug: "pareto-chart-maker",
     category: "diagram",
     secondaryCategories: ["math", "spreadsheet"],

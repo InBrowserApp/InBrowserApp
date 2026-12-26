@@ -4163,6 +4163,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pallet-calculator",
   },
   {
+    category: "math",
+    name: "Papirvektkalkulator",
+    slug: "paper-weight-calculator",
+  },
+  {
     category: "diagram",
     name: "Lag paretodiagram",
     slug: "pareto-chart-maker",

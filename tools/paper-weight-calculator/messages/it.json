@@ -1,0 +1,21 @@
+{
+  "size": "Formato carta",
+  "custom": "Formato personalizzato",
+  "unit": "Unità di misura",
+  "width": "Larghezza",
+  "height": "Altezza",
+  "gsm": "Grammatura della carta",
+  "sheets": "Numero di fogli",
+  "hint": "Conta i fogli fisici. Un foglio stampato fronte-retro conta una volta.",
+  "reset": "Ripristina esempio",
+  "total": "Peso totale della carta",
+  "single": "Peso per foglio",
+  "area": "Superficie totale",
+  "note": "Solo carta. Aggiungi peso per inchiostro, rilegatura e imballaggio.",
+  "empty": "Inserisci dimensioni, grammatura e numero di fogli.",
+  "positive": "Inserisci un numero maggiore di zero.",
+  "whole": "Inserisci un numero intero positivo.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

@@ -1,0 +1,21 @@
+{
+  "size": "Khổ giấy",
+  "custom": "Kích thước tùy chỉnh",
+  "unit": "Đơn vị kích thước",
+  "width": "Chiều rộng",
+  "height": "Chiều cao",
+  "gsm": "Định lượng giấy",
+  "sheets": "Số tờ",
+  "hint": "Đếm tờ giấy thực tế. Một tờ in hai mặt chỉ tính một lần.",
+  "reset": "Đặt lại ví dụ",
+  "total": "Tổng khối lượng giấy",
+  "single": "Khối lượng mỗi tờ",
+  "area": "Tổng diện tích",
+  "note": "Chỉ tính giấy. Cộng thêm khối lượng mực, đóng gáy và bao bì.",
+  "empty": "Nhập kích thước tờ, định lượng và số lượng.",
+  "positive": "Nhập số lớn hơn 0.",
+  "whole": "Nhập số nguyên dương.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

@@ -1,0 +1,21 @@
+{
+  "size": "Tamanho do papel",
+  "custom": "Tamanho personalizado",
+  "unit": "Unidade de medida",
+  "width": "Largura",
+  "height": "Altura",
+  "gsm": "Gramatura do papel",
+  "sheets": "Número de folhas",
+  "hint": "Conte folhas físicas. Cada folha impressa frente e verso conta uma vez.",
+  "reset": "Restaurar exemplo",
+  "total": "Peso total do papel",
+  "single": "Peso por folha",
+  "area": "Área total",
+  "note": "Somente papel. Acrescente peso de tinta, encadernação e embalagem.",
+  "empty": "Informe dimensões, gramatura e quantidade de folhas.",
+  "positive": "Informe um número maior que zero.",
+  "whole": "Informe um número inteiro positivo.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

@@ -1,0 +1,21 @@
+{
+  "size": "Format du papier",
+  "custom": "Format personnalisé",
+  "unit": "Unité de dimensions",
+  "width": "Largeur",
+  "height": "Hauteur",
+  "gsm": "Grammage du papier",
+  "sheets": "Nombre de feuilles",
+  "hint": "Comptez les feuilles physiques. Une feuille imprimée recto verso compte une fois.",
+  "reset": "Rétablir l’exemple",
+  "total": "Poids total du papier",
+  "single": "Poids par feuille",
+  "area": "Surface totale",
+  "note": "Papier seul. Ajoutez le poids de l’encre, de la reliure et de l’emballage.",
+  "empty": "Saisissez les dimensions, le grammage et le nombre de feuilles.",
+  "positive": "Saisissez un nombre supérieur à zéro.",
+  "whole": "Saisissez un entier positif.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}
