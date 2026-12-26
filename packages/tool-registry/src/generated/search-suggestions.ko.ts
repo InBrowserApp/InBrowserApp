@@ -5078,6 +5078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rebar-calculator",
   },
   {
+    category: "finance",
+    name: "레시피 원가 계산기",
+    slug: "recipe-cost-calculator",
+  },
+  {
     category: "math",
     name: "레시피 분량 계산기",
     slug: "recipe-scaler",

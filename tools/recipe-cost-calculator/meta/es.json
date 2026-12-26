@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de costes de recetas",
+  "description": "Calcula el coste de los ingredientes, el coste total y el coste por ración a partir de los precios y las cantidades utilizadas. Combina unidades compatibles y copia el desglose."
+}

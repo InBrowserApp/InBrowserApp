@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del costo delle ricette",
+  "description": "Calcola il costo degli ingredienti, il costo totale e il costo per porzione dai prezzi di acquisto e dalle quantità utilizzate. Combina unità compatibili e copia il dettaglio."
+}

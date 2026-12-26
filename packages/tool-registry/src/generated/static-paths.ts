@@ -93382,6 +93382,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "recipe-cost-calculator",
+    language: "ar",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "de",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "en",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "es",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "fr",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "he",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "hi",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "id",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "it",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "ja",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "ko",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "ms",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "nl",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "no",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "pl",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "pt",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "ru",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "sv",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "th",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "tr",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "vi",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "recipe-cost-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "recipe-scaler",
     language: "ar",
   },
