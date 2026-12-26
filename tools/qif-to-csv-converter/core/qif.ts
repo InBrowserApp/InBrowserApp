@@ -1,6 +1,6 @@
 import { writeCsv } from "@workspace/record-csv"
 
-export const columns = [
+const columns = [
   "date",
   "payee",
   "amount",
