@@ -12,13 +12,14 @@ export type Inputs = {
   kitchen: boolean
 }
 
-export const example: Inputs = {
+export const defaults: Inputs = {
   area: "20",
   unit: "m²",
-  people: "3",
-  sun: "sunny",
+  people: "2",
+  sun: "normal",
   kitchen: false,
 }
+export const example: Inputs = { ...defaults, people: "3", sun: "sunny" }
 
 // ENERGY STAR room air conditioners, 8 ft ceiling. Each row starts a band.
 // https://www.energystar.gov/products/room_air_conditioners

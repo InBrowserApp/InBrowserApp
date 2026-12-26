@@ -10,7 +10,7 @@
   "kitchen": "Pomieszczenie jest kuchnią",
   "capacity": "Szacowana moc chłodnicza",
   "base": "Moc bazowa dla tej powierzchni",
-  "extra": "Osoby powyżej dwóch pierwszych",
+  "extra": "Dodatek od trzeciej osoby",
   "cooking": "Kuchnia",
   "note": "Dla jednego pomieszczenia o wysokości 8 stóp (2,44 m). Wartość w kW oznacza moc chłodniczą, a nie zużycie energii elektrycznej.",
   "empty": "Podaj powierzchnię podłogi i liczbę osób.",

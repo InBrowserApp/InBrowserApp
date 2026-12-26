@@ -10,7 +10,7 @@
   "kitchen": "Phòng là nhà bếp",
   "capacity": "Công suất làm lạnh ước tính",
   "base": "Công suất cơ bản theo diện tích",
-  "extra": "Số người vượt quá hai",
+  "extra": "Công suất cộng thêm từ người thứ ba",
   "cooking": "Nhà bếp",
   "note": "Áp dụng cho một phòng có trần cao 8 ft (2,44 m). Giá trị kW là công suất làm lạnh, không phải công suất điện tiêu thụ.",
   "empty": "Nhập diện tích sàn và số người.",

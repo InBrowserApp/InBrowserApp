@@ -4,7 +4,13 @@ import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { calculate, convertArea, example, type Unit } from "./core/capacity"
+import {
+  calculate,
+  convertArea,
+  defaults,
+  example,
+  type Unit,
+} from "./core/capacity"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
@@ -27,8 +33,8 @@ export default function AirConditionerBtuCalculator({
   const first = useRef<HTMLInputElement>(null)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const [input, set] = useState(example)
-  const [unit, setUnit] = useState<Unit>(example.unit)
+  const [input, set] = useState(defaults)
+  const [unit, setUnit] = useState<Unit>(defaults.unit)
   const { areaError, peopleError, result } = calculate(input, lang)
   const empty = !input.area.trim() && !input.people.trim()
   const area = unit === input.unit ? input.area : convertArea(input, lang)
@@ -73,11 +79,7 @@ export default function AirConditionerBtuCalculator({
             className={button}
             variant="outline"
             onClick={() => {
-              set(
-                empty
-                  ? example
-                  : { ...example, area: "", unit, people: "", sun: "normal" }
-              )
+              set(empty ? example : { ...defaults, area: "", unit, people: "" })
               if (empty) setUnit(example.unit)
               first.current?.focus()
             }}
