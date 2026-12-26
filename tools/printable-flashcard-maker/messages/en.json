@@ -1,0 +1,22 @@
+{
+  "list": "Questions and answers",
+  "hint": "One card per line. Separate the two sides with | or paste two spreadsheet columns without a header.",
+  "sample": "7 × 8 | 56\nCapital of Japan | Tokyo\nH₂O | Water\nDays in a week | 7",
+  "example": "Use example",
+  "clear": "Clear",
+  "paper": "Paper size",
+  "preview": "Sheet preview",
+  "sampleLabel": "Example sheet",
+  "front": "Fronts",
+  "back": "Backs",
+  "previous": "Previous sheet",
+  "next": "Next sheet",
+  "sheet": "Sheet {index} of {total}",
+  "cards": "Cards",
+  "print": "Print or save PDF",
+  "instructions": "Print double-sided at 100% and flip on the long edge. Cut along the dashed lines on the front.",
+  "mirror": "The columns switch places on the back to match each answer to its question.",
+  "limit": "Use up to 200 cards and 50,000 characters at a time.",
+  "invalid": "Check line {line}. Enter both sides of one card or paste exactly two columns.",
+  "long": "Shorten line {line} to 100 characters or fewer on each side."
+}

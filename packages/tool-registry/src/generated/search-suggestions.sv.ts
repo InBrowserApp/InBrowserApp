@@ -4458,6 +4458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "document",
+    name: "Skapa utskrivbara flashkort",
+    slug: "printable-flashcard-maker",
+  },
+  {
     category: "time",
     name: "Månadskalender att skriva ut",
     slug: "printable-monthly-calendar",

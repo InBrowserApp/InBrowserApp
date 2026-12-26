@@ -4458,6 +4458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "document",
+    name: "प्रिंट करने योग्य फ़्लैशकार्ड मेकर",
+    slug: "printable-flashcard-maker",
+  },
+  {
     category: "time",
     name: "प्रिंट करने योग्य मासिक कैलेंडर",
     slug: "printable-monthly-calendar",

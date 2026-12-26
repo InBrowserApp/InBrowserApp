@@ -1107,6 +1107,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "prime-factorization-calculator": () =>
     import("@tool/prime-factorization-calculator/page"),
   "print-size-calculator": () => import("@tool/print-size-calculator/page"),
+  "printable-flashcard-maker": () =>
+    import("@tool/printable-flashcard-maker/page"),
   "printable-monthly-calendar": () =>
     import("@tool/printable-monthly-calendar/page"),
   "printable-weekly-schedule": () =>

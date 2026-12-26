@@ -1,0 +1,22 @@
+{
+  "list": "Domande e risposte",
+  "hint": "Una carta per riga. Separa i due lati con | oppure incolla due colonne di un foglio di calcolo senza intestazione.",
+  "sample": "7 × 8 | 56\nCapitale del Giappone | Tokyo\nH₂O | Acqua\nGiorni in una settimana | 7",
+  "example": "Usa esempio",
+  "clear": "Cancella",
+  "paper": "Formato carta",
+  "preview": "Anteprima del foglio",
+  "sampleLabel": "Foglio di esempio",
+  "front": "Fronte",
+  "back": "Retro",
+  "previous": "Foglio precedente",
+  "next": "Foglio successivo",
+  "sheet": "Foglio {index} di {total}",
+  "cards": "Carte",
+  "print": "Stampa o salva PDF",
+  "instructions": "Stampa fronte-retro al 100% e gira sul lato lungo. Taglia lungo le linee tratteggiate sul fronte.",
+  "mirror": "Sul retro le colonne si scambiano per abbinare ogni risposta alla sua domanda.",
+  "limit": "Usa fino a 200 carte e 50.000 caratteri alla volta.",
+  "invalid": "Controlla la riga {line}. Inserisci entrambi i lati di una carta o incolla esattamente due colonne.",
+  "long": "Riduci la riga {line} a un massimo di 100 caratteri per lato."
+}

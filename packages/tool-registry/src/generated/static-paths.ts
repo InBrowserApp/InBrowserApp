@@ -81974,6 +81974,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-flashcard-maker",
+    language: "ar",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "de",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "en",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "es",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "fr",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "he",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "hi",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "id",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "it",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "ja",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "ko",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "ms",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "nl",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "no",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "pl",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "pt",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "ru",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "sv",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "th",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "tr",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "vi",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-flashcard-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-monthly-calendar",
     language: "ar",
   },

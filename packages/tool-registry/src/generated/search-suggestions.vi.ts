@@ -4458,6 +4458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "document",
+    name: "Công cụ tạo thẻ ghi nhớ để in",
+    slug: "printable-flashcard-maker",
+  },
+  {
     category: "time",
     name: "Lịch tháng có thể in",
     slug: "printable-monthly-calendar",

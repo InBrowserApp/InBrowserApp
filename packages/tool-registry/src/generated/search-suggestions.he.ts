@@ -4458,6 +4458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "document",
+    name: "יצירת כרטיסיות לימוד להדפסה",
+    slug: "printable-flashcard-maker",
+  },
+  {
     category: "time",
     name: "לוח שנה חודשי להדפסה",
     slug: "printable-monthly-calendar",

@@ -1,0 +1,22 @@
+{
+  "list": "Pytania i odpowiedzi",
+  "hint": "Jedna fiszka w wierszu. Oddziel strony znakiem | lub wklej dwie kolumny arkusza bez nagłówka.",
+  "sample": "7 × 8 | 56\nStolica Japonii | Tokio\nH₂O | Woda\nDni tygodnia | 7",
+  "example": "Użyj przykładu",
+  "clear": "Wyczyść",
+  "paper": "Rozmiar papieru",
+  "preview": "Podgląd arkusza",
+  "sampleLabel": "Przykładowy arkusz",
+  "front": "Przody",
+  "back": "Tyły",
+  "previous": "Poprzedni arkusz",
+  "next": "Następny arkusz",
+  "sheet": "Arkusz {index} z {total}",
+  "cards": "Fiszki",
+  "print": "Drukuj lub zapisz PDF",
+  "instructions": "Drukuj dwustronnie w skali 100%, z odwracaniem wzdłuż długiej krawędzi. Przetnij przód wzdłuż linii przerywanych.",
+  "mirror": "Kolumny na odwrocie zamieniają się miejscami, aby każda odpowiedź trafiła za właściwe pytanie.",
+  "limit": "Jednorazowo użyj do 200 fiszek i 50 000 znaków.",
+  "invalid": "Sprawdź wiersz {line}. Wpisz obie strony jednej fiszki lub wklej dokładnie dwie kolumny.",
+  "long": "Skróć każdą stronę w wierszu {line} do najwyżej 100 znaków."
+}

@@ -1,0 +1,22 @@
+{
+  "list": "Câu hỏi và câu trả lời",
+  "hint": "Mỗi dòng một thẻ. Ngăn cách hai mặt bằng | hoặc dán hai cột bảng tính không có hàng tiêu đề.",
+  "sample": "7 × 8 | 56\nThủ đô Nhật Bản | Tokyo\nH₂O | Nước\nSố ngày trong tuần | 7",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa",
+  "paper": "Khổ giấy",
+  "preview": "Xem trước tờ giấy",
+  "sampleLabel": "Tờ mẫu",
+  "front": "Mặt trước",
+  "back": "Mặt sau",
+  "previous": "Tờ trước",
+  "next": "Tờ tiếp theo",
+  "sheet": "Tờ {index} trên {total}",
+  "cards": "Thẻ",
+  "print": "In hoặc lưu PDF",
+  "instructions": "In hai mặt ở tỷ lệ 100% và lật theo cạnh dài. Cắt theo đường nét đứt ở mặt trước.",
+  "mirror": "Các cột ở mặt sau đổi vị trí để mỗi câu trả lời khớp với câu hỏi.",
+  "limit": "Dùng tối đa 200 thẻ và 50.000 ký tự mỗi lần.",
+  "invalid": "Kiểm tra dòng {line}. Nhập cả hai mặt của một thẻ hoặc dán đúng hai cột.",
+  "long": "Rút gọn mỗi mặt ở dòng {line} còn tối đa 100 ký tự."
+}

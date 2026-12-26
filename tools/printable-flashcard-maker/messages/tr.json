@@ -1,0 +1,22 @@
+{
+  "list": "Sorular ve yanıtlar",
+  "hint": "Her satıra bir kart yazın. İki yüzü | ile ayırın veya elektronik tablodan başlık satırı olmadan iki sütun yapıştırın.",
+  "sample": "7 × 8 | 56\nJaponya’nın başkenti | Tokyo\nH₂O | Su\nBir haftadaki gün sayısı | 7",
+  "example": "Örneği kullan",
+  "clear": "Temizle",
+  "paper": "Kağıt boyutu",
+  "preview": "Sayfa önizlemesi",
+  "sampleLabel": "Örnek sayfa",
+  "front": "Ön yüzler",
+  "back": "Arka yüzler",
+  "previous": "Önceki sayfa",
+  "next": "Sonraki sayfa",
+  "sheet": "Sayfa {index} / {total}",
+  "cards": "Kartlar",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "instructions": "%100 ölçekte, uzun kenardan çevirerek çift taraflı yazdırın. Ön yüzdeki kesikli çizgiler boyunca kesin.",
+  "mirror": "Her yanıtın kendi sorusuyla eşleşmesi için arka yüzde sütunların yerleri değişir.",
+  "limit": "Bir seferde en fazla 200 kart ve 50.000 karakter kullanın.",
+  "invalid": "{line}. satırı kontrol edin. Bir kartın iki yüzünü girin veya tam olarak iki sütun yapıştırın.",
+  "long": "{line}. satırdaki her yüzü en fazla 100 karaktere kısaltın."
+}
