@@ -732,6 +732,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "hwp-to-image-converter": () => import("@tool/hwp-to-image-converter/page"),
   "hwp-to-pdf-converter": () => import("@tool/hwp-to-pdf-converter/page"),
   "hwp-viewer": () => import("@tool/hwp-viewer/page"),
+  "hydrostatic-pressure-calculator": () =>
+    import("@tool/hydrostatic-pressure-calculator/page"),
   "iban-validator": () => import("@tool/iban-validator/page"),
   "ical-event-generator": () => import("@tool/ical-event-generator/page"),
   "ics-calendar-viewer": () => import("@tool/ics-calendar-viewer/page"),

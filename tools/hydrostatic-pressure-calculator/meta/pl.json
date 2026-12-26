@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator ciśnienia hydrostatycznego",
+  "description": "Oblicz ciśnienie wody na danej głębokości lub poziom cieczy na podstawie ciśnienia manometrycznego. Porównaj ciśnienie manometryczne i bezwzględne w kPa, bar i psi dla wody lub innej cieczy."
+}

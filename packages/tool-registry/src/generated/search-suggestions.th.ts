@@ -2863,6 +2863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hwp-viewer",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณความดันสถิตของของเหลว",
+    slug: "hydrostatic-pressure-calculator",
+  },
+  {
     category: "finance",
     name: "ตัวตรวจสอบ IBAN",
     slug: "iban-validator",

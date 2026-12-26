@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de pression hydrostatique",
+  "description": "Calculez la pression de l’eau en profondeur ou le niveau d’un liquide à partir d’une pression manométrique. Comparez les pressions manométrique et absolue en kPa, bar et psi pour l’eau ou un autre liquide."
+}

@@ -1,0 +1,20 @@
+{
+  "known": "Znana wielkość",
+  "depth": "Głębokość pionowa",
+  "gauge": "Ciśnienie manometryczne",
+  "absolute": "Ciśnienie bezwzględne",
+  "unit": "Jednostka wejściowa",
+  "density": "Gęstość cieczy",
+  "fresh": "Woda słodka",
+  "sea": "Woda morska",
+  "air": "Ciśnienie atmosferyczne",
+  "hint": "Użyj odległości pionowej poniżej swobodnej powierzchni. Ciecz musi pozostawać w spoczynku i mieć kontakt z atmosferą.",
+  "note": "Ciśnienie atmosferyczne wpływa tylko na ciśnienie bezwzględne.",
+  "reset": "Resetuj",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "empty": "Uzupełnij pomiary, aby zobaczyć wyniki.",
+  "positive": "Wpisz dodatnią liczbę dziesiętną o długości do 16 znaków.",
+  "nonnegative": "Wpisz zero lub dodatnią liczbę dziesiętną o długości do 16 znaków."
+}

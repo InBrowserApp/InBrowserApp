@@ -1,0 +1,20 @@
+{
+  "known": "Known quantity",
+  "depth": "Vertical depth",
+  "gauge": "Gauge pressure",
+  "absolute": "Absolute pressure",
+  "unit": "Input unit",
+  "density": "Liquid density",
+  "fresh": "Fresh water",
+  "sea": "Seawater",
+  "air": "Atmospheric pressure",
+  "hint": "Use the vertical distance below the free surface. The liquid must be at rest and open to the atmosphere.",
+  "note": "Atmospheric pressure affects only the absolute pressure.",
+  "reset": "Reset",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "empty": "Complete the measurements to see the results.",
+  "positive": "Enter a positive decimal number with up to 16 characters.",
+  "nonnegative": "Enter zero or a positive decimal number with up to 16 characters."
+}

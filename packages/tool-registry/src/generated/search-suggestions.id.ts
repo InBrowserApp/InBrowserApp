@@ -2863,6 +2863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hwp-viewer",
   },
   {
+    category: "science",
+    name: "Kalkulator Tekanan Hidrostatis",
+    slug: "hydrostatic-pressure-calculator",
+  },
+  {
     category: "finance",
     name: "Validator IBAN",
     slug: "iban-validator",

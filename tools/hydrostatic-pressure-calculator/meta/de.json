@@ -1,0 +1,4 @@
+{
+  "name": "Rechner für hydrostatischen Druck",
+  "description": "Berechnen Sie den Wasserdruck in einer Tiefe oder den Flüssigkeitsstand aus einem Überdruckmesswert. Vergleichen Sie Überdruck und Absolutdruck in kPa, bar und psi für Wasser oder andere Flüssigkeiten."
+}

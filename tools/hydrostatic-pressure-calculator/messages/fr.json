@@ -1,0 +1,20 @@
+{
+  "known": "Grandeur connue",
+  "depth": "Profondeur verticale",
+  "gauge": "Pression manométrique",
+  "absolute": "Pression absolue",
+  "unit": "Unité de saisie",
+  "density": "Masse volumique du liquide",
+  "fresh": "Eau douce",
+  "sea": "Eau de mer",
+  "air": "Pression atmosphérique",
+  "hint": "Utilisez la distance verticale sous la surface libre. Le liquide doit être au repos et ouvert à l’atmosphère.",
+  "note": "La pression atmosphérique ne modifie que la pression absolue.",
+  "reset": "Réinitialiser",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "empty": "Renseignez les mesures pour afficher les résultats.",
+  "positive": "Saisissez un nombre décimal positif de 16 caractères maximum.",
+  "nonnegative": "Saisissez zéro ou un nombre décimal positif de 16 caractères maximum."
+}
