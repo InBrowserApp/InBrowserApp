@@ -14,4 +14,4 @@ Trong ví dụ trên, 3 kg phân 20-5-10 còn cung cấp lượng lân và kali 
 
 Nếu mỗi bao nặng 2 kg, ví dụ trên cần mua hai bao. Cân **3 kg** để bón và giữ lại 1 kg cho lần sau. Số bao cần mua được tính từ khối lượng phân chưa làm tròn. Nếu đã có sẵn phân, bạn có thể để trống khối lượng mỗi bao.
 
-Với hệ đơn vị Mỹ, mục tiêu 0,5 lb đạm trên mỗi 1.000 ft² cho diện tích 3.000 ft² cần tổng cộng 1,5 lb đạm. Nếu dùng phân 15-0-10, hãy cân 10 lb phân. Dùng khối lượng tịnh của phân khô ghi trên bao bì. Để tính thể tích phân lỏng hoặc điều chỉnh máy rải phân, bạn cần thêm thông tin.
+Với hệ đơn vị Mỹ, mục tiêu 0,5 lb đạm trên mỗi 1000 ft² cho diện tích 3000 ft² cần tổng cộng 1,5 lb đạm. Nếu dùng phân 15-0-10, hãy cân 10 lb phân. Dùng khối lượng tịnh của phân khô ghi trên bao bì. Để tính thể tích phân lỏng hoặc điều chỉnh máy rải phân, bạn cần thêm thông tin.

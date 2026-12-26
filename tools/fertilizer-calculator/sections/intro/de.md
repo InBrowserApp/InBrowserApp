@@ -14,4 +14,4 @@ Die 3 kg Dünger 20-5-10 liefern auch 150 g P₂O₅ und 300 g K₂O. Wer den Be
 
 Bei 2 kg je Sack kaufst du im Beispiel zwei Säcke. Wiege **3 kg** ab und bewahre 1 kg für später auf. Die Sackzahl wird aus der ungerundeten Düngermenge berechnet. Hast du den Dünger bereits, lass das Sackgewicht leer.
 
-In US-Einheiten ergeben 0,5 lb Stickstoff je 1.000 ft² auf 3.000 ft² einen Bedarf von 1,5 lb Stickstoff. Wiege dafür 10 lb Dünger 15-0-10 ab. Verwende das auf dem Sack angegebene Gewicht des trockenen Produkts. Für Flüssigkeitsmengen und die Einstellung des Streuwagens brauchst du weitere Angaben.
+In US-Einheiten ergeben 0,5 lb Stickstoff je 1000 ft² auf 3000 ft² einen Bedarf von 1,5 lb Stickstoff. Wiege dafür 10 lb Dünger 15-0-10 ab. Verwende das auf dem Sack angegebene Gewicht des trockenen Produkts. Für Flüssigkeitsmengen und die Einstellung des Streuwagens brauchst du weitere Angaben.

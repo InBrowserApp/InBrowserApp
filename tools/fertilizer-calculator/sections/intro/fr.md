@@ -14,4 +14,4 @@ Les 3 kg de 20-5-10 apportent aussi 150 g de P₂O₅ et 300 g de K₂O. En couv
 
 Avec des sacs de 2 kg, il en faut deux dans cet exemple. Pesez **3 kg** et conservez le kilo restant. Le nombre de sacs est calculé à partir du poids non arrondi. Laissez le poids par sac vide si vous avez déjà l’engrais.
 
-En unités américaines, une dose de 0,5 lb d’azote pour 1 000 ft² sur 3 000 ft² exige 1,5 lb d’azote. Pesez 10 lb d’engrais 15-0-10. Utilisez le poids de produit sec indiqué sur le sac. Le calcul d’un volume de liquide et le réglage de l’épandeur demandent d’autres informations.
+En unités américaines, une dose de 0,5 lb d’azote pour 1000 ft² sur 3000 ft² exige 1,5 lb d’azote. Pesez 10 lb d’engrais 15-0-10. Utilisez le poids de produit sec indiqué sur le sac. Le calcul d’un volume de liquide et le réglage de l’épandeur demandent d’autres informations.

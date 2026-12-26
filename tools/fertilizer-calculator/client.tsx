@@ -25,7 +25,7 @@ export default function FertilizerCalculator({
   useEffect(() => setReady(true), [])
   const [input, setInput] = useState(example)
   const { invalid, missing, sum, measurement, result } = calculate(input, lang)
-  const gradeError = invalid.some((key) => nutrients.some((n) => n === key))
+  const gradeError = nutrients.some((n) => invalid.includes(n))
     ? m.percentage
     : sum
       ? m.sum

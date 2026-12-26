@@ -6,6 +6,12 @@ const D = Decimal.clone({ precision: 80 })
 const gramsPerPound = "453.59237"
 const sqmPerSqft = new D("0.09290304")
 const sqmPerThousand = sqmPerSqft.times(1000)
+// Display conversions only. Keep exact area and rate factors for the purchase.
+const metricPerUS = {
+  area: sqmPerSqft,
+  target: new D(gramsPerPound).div(sqmPerThousand),
+  bag: new D(gramsPerPound).div(1000),
+}
 export const nutrients = ["N", "P₂O₅", "K₂O"] as const
 export type Nutrient = (typeof nutrients)[number]
 export const units = {
@@ -31,9 +37,14 @@ export function calculate(input: Input, lang: string) {
     useGrouping: false,
     maximumFractionDigits: 20,
   })
-  const local = (n: Decimal) => fmt.format(n.toFixed() as `${number}`)
+  const tiny = new Intl.NumberFormat(lang, {
+    notation: "scientific",
+    maximumSignificantDigits: 4,
+  })
+  const local = (n: Decimal) =>
+    (n.gt(0) && n.lt("1e-12") ? tiny : fmt).format(n.toFixed() as `${number}`)
   const invalid: (Measure | Nutrient)[] = []
-  function read(key: Measure | Nutrient, text: string, percent = false) {
+  function read(key: Measure | Nutrient, text: string) {
     if (!text.trim()) return
     const parsed = parseDecimalText(text, lang, { allowGrouping: false })
     if (
@@ -41,7 +52,7 @@ export function calculate(input: Input, lang: string) {
       /^\d{1,9}(?:\.\d{0,6})?$/.test(parsed.value)
     ) {
       const value = new D(parsed.value)
-      if (percent ? value.lte(100) : value.gt(0)) return value
+      if (key in input.grade ? value.lte(100) : value.gt(0)) return value
     }
     invalid.push(key)
     return
@@ -49,7 +60,7 @@ export function calculate(input: Input, lang: string) {
   const area = read("area", input.area.text)
   const target = read("target", input.target.text)
   const bag = read("bag", input.bag.text)
-  const grade = nutrients.map((key) => read(key, input.grade[key], true))
+  const grade = nutrients.map((key) => read(key, input.grade[key]))
   const selected = grade[nutrients.indexOf(input.basis)]
   const sum = grade
     .reduce<Decimal>((total, n) => total.plus(n ?? 0), new D(0))
@@ -59,13 +70,8 @@ export function calculate(input: Input, lang: string) {
   function measurement(key: Measure) {
     const { text, us } = input[key]
     const n = readings[key]
-    const reverse =
-      key === "area"
-        ? sqmPerSqft
-        : key === "bag"
-          ? new D(gramsPerPound).div(1000)
-          : new D(gramsPerPound).div(sqmPerThousand)
-    const other = n && (us ? n.times(reverse) : n.div(reverse))
+    const factor = metricPerUS[key]
+    const other = n && (us ? n.times(factor) : n.div(factor))
     const display = other && rounded(other)
     return {
       approximate: !!(other && display && !other.eq(display)),

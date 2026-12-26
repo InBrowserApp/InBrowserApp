@@ -63,6 +63,15 @@ test("uses locale decimals and native digits and rejects incomplete grades", () 
     calculate({ ...example, grade: { ...grade, N: "" } }, "en").result
   ).toBeUndefined()
 })
+test("distinguishes trace amounts from a nutrient absent from the label", () => {
+  const x = result({
+    area: us("0.000001"),
+    target: metric("0.000001"),
+    grade: { N: "92.90304", "P₂O₅": "0.000001", "K₂O": "0" },
+  })
+  expect(x.rows[1]?.total[0]).toBe("1E-21 g")
+  expect(x.rows[2]?.total[0]).toBe("0 g")
+})
 afterEach(() => {
   cleanup()
   vi.unstubAllGlobals()

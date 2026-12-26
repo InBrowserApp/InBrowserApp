@@ -14,4 +14,4 @@ I eksemplet tilfører 3 kg av typen 20-5-10 også 150 g P₂O₅ og 300 g K₂O.
 
 Med 2 kg per sekk trenger du to sekker i eksemplet. Vei opp **3 kg** og spar den siste kiloen til senere. Antall sekker beregnes ut fra gjødselmengden før avrunding. La vekten per sekk stå tom hvis du allerede har gjødselen.
 
-I amerikanske enheter gir 0,5 lb nitrogen per 1 000 ft² på et areal på 3 000 ft² et behov på 1,5 lb nitrogen. Vei opp 10 lb gjødsel av typen 15-0-10. Bruk vekten av det tørre produktet som står på sekken. Væskevolum og innstilling av gjødselsprederen krever flere opplysninger.
+I amerikanske enheter gir 0,5 lb nitrogen per 1000 ft² på et areal på 3000 ft² et behov på 1,5 lb nitrogen. Vei opp 10 lb gjødsel av typen 15-0-10. Bruk vekten av det tørre produktet som står på sekken. Væskevolum og innstilling av gjødselsprederen krever flere opplysninger.

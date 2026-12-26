@@ -14,4 +14,4 @@ Pada contoh tadi, 3 kg pupuk 20-5-10 juga memasok hara setara 150 g P₂O₅ dan
 
 Jika berat setiap kemasan 2 kg, contoh tadi memerlukan dua kemasan. Timbang **3 kg** untuk digunakan dan simpan sisa 1 kg untuk pemupukan berikutnya. Jumlah kemasan dihitung dari berat pupuk sebelum pembulatan. Jika sudah memiliki pupuk, kosongkan kolom berat per kemasan.
 
-Dalam satuan AS, target 0,5 lb nitrogen per 1.000 ft² untuk lahan 3.000 ft² membutuhkan 1,5 lb nitrogen. Jika menggunakan pupuk 15-0-10, timbang 10 lb pupuk. Gunakan berat bersih pupuk kering yang tertulis pada kemasan. Volume pupuk cair dan pengaturan alat penebar memerlukan informasi tambahan.
+Dalam satuan AS, target 0,5 lb nitrogen per 1000 ft² untuk lahan 3000 ft² membutuhkan 1,5 lb nitrogen. Jika menggunakan pupuk 15-0-10, timbang 10 lb pupuk. Gunakan berat bersih pupuk kering yang tertulis pada kemasan. Volume pupuk cair dan pengaturan alat penebar memerlukan informasi tambahan.

@@ -14,4 +14,4 @@ In the example, 3 kg of 20-5-10 also supplies 150 g of P₂O₅ and 300 g of K�
 
 With 2 kg bags, the example requires two bags. Weigh out **3 kg** and keep the remaining 1 kg for later. The purchase count uses the unrounded product weight. Leave the bag weight blank if you already have the fertilizer.
 
-For US measurements, a target of 0.5 lb of nitrogen per 1,000 ft² over 3,000 ft² requires 1.5 lb of nitrogen. With a 15-0-10 product, weigh out 10 lb of fertilizer. Use the dry product weight on the bag. Liquid volume and spreader settings require separate information.
+For US measurements, a target of 0.5 lb of nitrogen per 1000 ft² over 3000 ft² requires 1.5 lb of nitrogen. With a 15-0-10 product, weigh out 10 lb of fertilizer. Use the dry product weight on the bag. Liquid volume and spreader settings require separate information.

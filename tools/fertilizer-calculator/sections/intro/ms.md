@@ -14,4 +14,4 @@ Dalam contoh tadi, 3 kg baja 20-5-10 turut membekalkan nutrien bersamaan 150 g P
 
 Jika berat setiap beg ialah 2 kg, anda perlu membeli dua beg dalam contoh tadi. Timbang **3 kg** untuk digunakan dan simpan baki 1 kg untuk kegunaan kemudian. Bilangan beg dikira berdasarkan berat baja sebelum pembundaran. Jika anda sudah mempunyai baja, biarkan medan berat setiap beg kosong.
 
-Dalam unit AS, sasaran 0.5 lb nitrogen bagi setiap 1,000 ft² untuk kawasan seluas 3,000 ft² memerlukan 1.5 lb nitrogen. Jika menggunakan baja 15-0-10, timbang 10 lb baja. Gunakan berat bersih baja kering pada beg. Isi padu baja cecair dan tetapan alat penabur memerlukan maklumat tambahan.
+Dalam unit AS, sasaran 0.5 lb nitrogen bagi setiap 1000 ft² untuk kawasan seluas 3000 ft² memerlukan 1.5 lb nitrogen. Jika menggunakan baja 15-0-10, timbang 10 lb baja. Gunakan berat bersih baja kering pada beg. Isi padu baja cecair dan tetapan alat penabur memerlukan maklumat tambahan.
