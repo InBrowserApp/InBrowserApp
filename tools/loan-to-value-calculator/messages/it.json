@@ -2,7 +2,7 @@
   "value": "Valore dell’immobile",
   "first": "Debito residuo del primo mutuo",
   "other": "Altri debiti garantiti (facoltativo)",
-  "target": "LTV combinato obiettivo (%)",
+  "target": "LTV combinato obiettivo (%, facoltativo)",
   "hint": "Usa una sola valuta. Includi solo i debiti garantiti da questo immobile. Per le linee di credito considera l’importo utilizzato ancora dovuto.",
   "ltv": "Rapporto prestito-valore (LTV)",
   "cltv": "LTV combinato (CLTV)",

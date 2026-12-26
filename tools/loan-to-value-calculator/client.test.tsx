@@ -80,6 +80,11 @@ test("validates the property, balances and target independently", () => {
   expect(plan({ other: "-1" }).result).toBeNull()
   expect(plan({ target: "-1" }).result?.equity).toBe("70,000.00")
 })
+test("disables grouping for targets and formats zero without a sign", () => {
+  expect(plan({ target: "0,080" }).errors.target).toBe("targetError")
+  expect(plan({ target: "0.080" }, "de").errors.target).toBe("targetError")
+  expect(plan({ target: "-0" }).result?.comparison?.target).toBe("0%")
+})
 test("shows exact target, copies, clears and restores a plan", async () => {
   const writeText = vi.fn()
   vi.stubGlobal("navigator", { clipboard: { writeText } })
@@ -87,6 +92,9 @@ test("shows exact target, copies, clears and restores a plan", async () => {
   const change = (label: string, value: string) =>
     fireEvent.change(screen.getByLabelText(label), { target: { value } })
   screen.getByText(m.repay)
+  change(m.other, "-2")
+  expect(screen.queryByText(m.prompt)).toBeNull()
+  screen.getByText(m.balanceError)
   change(m.other, "")
   screen.getByText(m.room)
   change(m.target, "75")

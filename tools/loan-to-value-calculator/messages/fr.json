@@ -2,7 +2,7 @@
   "value": "Valeur du bien",
   "first": "Solde de la première hypothèque",
   "other": "Autres soldes garantis (facultatif)",
-  "target": "LTV combiné cible (%)",
+  "target": "LTV combiné cible (%, facultatif)",
   "hint": "Utilisez une seule monnaie. Incluez uniquement les dettes garanties par ce bien. Pour une ligne de crédit, comptez le montant utilisé restant dû.",
   "ltv": "Ratio prêt-valeur (LTV)",
   "cltv": "LTV combiné (CLTV)",

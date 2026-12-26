@@ -2,7 +2,7 @@
   "value": "Nilai properti",
   "first": "Saldo KPR pertama",
   "other": "Saldo terjamin lain (opsional)",
-  "target": "Target LTV gabungan (%)",
+  "target": "Target LTV gabungan (%, opsional)",
   "hint": "Gunakan satu mata uang. Sertakan hanya utang yang dijamin properti ini. Untuk fasilitas kredit, hitung jumlah yang ditarik dan masih terutang.",
   "ltv": "Rasio pinjaman terhadap nilai (LTV)",
   "cltv": "LTV gabungan (CLTV)",

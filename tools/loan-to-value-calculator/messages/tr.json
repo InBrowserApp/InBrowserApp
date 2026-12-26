@@ -2,7 +2,7 @@
   "value": "Taşınmaz değeri",
   "first": "Birinci ipotek bakiyesi",
   "other": "Diğer teminatlı borçlar (isteğe bağlı)",
-  "target": "Hedef birleşik LTV (%)",
+  "target": "Hedef birleşik LTV (%, isteğe bağlı)",
   "hint": "Tek para birimi kullanın. Yalnızca bu taşınmazla teminat altına alınan borçları ekleyin. Kredi limitlerinde kullanılan ve hâlâ borçlu olunan tutarı sayın.",
   "ltv": "Kredi-değer oranı (LTV)",
   "cltv": "Birleşik LTV (CLTV)",

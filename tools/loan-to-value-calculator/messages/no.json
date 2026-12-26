@@ -2,7 +2,7 @@
   "value": "Boligverdi",
   "first": "Restgjeld på første pantelån",
   "other": "Annen sikret restgjeld (valgfritt)",
-  "target": "Mål for samlet belåningsgrad (%)",
+  "target": "Mål for samlet belåningsgrad (%, valgfritt)",
   "hint": "Bruk én valuta. Ta bare med gjeld sikret i denne boligen. For kredittrammer teller du beløpet som er trukket og fortsatt skyldes.",
   "ltv": "Belåningsgrad (LTV)",
   "cltv": "Samlet belåningsgrad (CLTV)",

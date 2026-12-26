@@ -2,7 +2,7 @@
   "value": "Bostadens värde",
   "first": "Kvarvarande första bolån",
   "other": "Övriga säkerställda skulder (valfritt)",
-  "target": "Mål för sammanlagd LTV (%)",
+  "target": "Mål för sammanlagd LTV (%, valfritt)",
   "hint": "Använd en valuta. Ta bara med skuld med bostaden som säkerhet. För kreditlinor räknas utnyttjat och fortfarande utestående belopp.",
   "ltv": "Belåningsgrad (LTV)",
   "cltv": "Sammanlagd belåningsgrad (CLTV)",

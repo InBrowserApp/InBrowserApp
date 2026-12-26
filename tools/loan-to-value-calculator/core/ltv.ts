@@ -16,7 +16,8 @@ export function calculate(input: Values, lang: string) {
       raw.length <= 32 && !/e/i.test(raw)
         ? parseDecimalText(
             raw.replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC")),
-            lang
+            lang,
+            { allowGrouping: key !== "target" }
           )
         : null
     if (parsed?.kind === "valid" && !/\.\d{3}/.test(parsed.value)) {
@@ -26,7 +27,7 @@ export function calculate(input: Values, lang: string) {
         n.lte(key === "target" ? 100 : 1e12) &&
         (key !== "value" || n.gt(0))
       )
-        return n
+        return n.abs()
     }
     errors[key] =
       key === "target"

@@ -2,7 +2,7 @@
   "value": "Immobilienwert",
   "first": "Restschuld der ersten Hypothek",
   "other": "Weitere besicherte Restschulden (optional)",
-  "target": "Zielwert für kombinierten LTV (%)",
+  "target": "Zielwert für kombinierten LTV (%, optional)",
   "hint": "Verwende eine Währung. Berücksichtige nur Schulden, die durch diese Immobilie besichert sind. Bei Kreditlinien zählt der abgerufene und noch offene Betrag.",
   "ltv": "Beleihungsauslauf (LTV)",
   "cltv": "Kombinierter Beleihungsauslauf (CLTV)",

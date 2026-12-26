@@ -2,7 +2,7 @@
   "value": "Giá trị tài sản",
   "first": "Dư nợ thế chấp thứ nhất",
   "other": "Dư nợ có bảo đảm khác (không bắt buộc)",
-  "target": "CLTV mục tiêu (%)",
+  "target": "CLTV mục tiêu (%, không bắt buộc)",
   "hint": "Dùng cùng một loại tiền và chỉ tính nợ được bảo đảm bằng tài sản này. Với hạn mức tín dụng, chỉ tính số đã rút và còn nợ.",
   "ltv": "Tỷ lệ khoản vay trên giá trị tài sản (LTV)",
   "cltv": "Tỷ lệ khoản vay gộp (CLTV)",

@@ -2,7 +2,7 @@
   "value": "Woningwaarde",
   "first": "Restschuld eerste hypotheek",
   "other": "Overige gedekte schulden (optioneel)",
-  "target": "Doel voor gecombineerde LTV (%)",
+  "target": "Doel voor gecombineerde LTV (%, optioneel)",
   "hint": "Gebruik één valuta. Neem alleen schuld mee die door deze woning is gedekt. Tel bij kredietlijnen het opgenomen en nog verschuldigde bedrag.",
   "ltv": "Loan-to-value (LTV)",
   "cltv": "Gecombineerde LTV (CLTV)",

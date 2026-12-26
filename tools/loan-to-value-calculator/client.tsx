@@ -129,7 +129,7 @@ export default function LoanToValueCalculator({
         </Button>
       </fieldset>
       <section className={panel + " bg-muted/30 tabular-nums"}>
-        <div role="status" className="grid min-w-0 gap-4">
+        <div role="status" aria-atomic="false" className="grid min-w-0 gap-4">
           {result ? (
             <>
               <dl className="flex min-w-0 flex-wrap gap-4">
@@ -149,7 +149,9 @@ export default function LoanToValueCalculator({
               {met && <p>{m.met}</p>}
             </>
           ) : (
-            <p className="text-sm text-muted-foreground">{m.prompt}</p>
+            !invalid && (
+              <p className="text-sm text-muted-foreground">{m.prompt}</p>
+            )
           )}
         </div>
         <ToolCopyButton

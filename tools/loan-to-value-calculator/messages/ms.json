@@ -2,7 +2,7 @@
   "value": "Nilai hartanah",
   "first": "Baki gadai janji pertama",
   "other": "Baki bercagar lain (pilihan)",
-  "target": "Sasaran LTV gabungan (%)",
+  "target": "Sasaran LTV gabungan (%, pilihan)",
   "hint": "Gunakan satu mata wang. Sertakan hanya hutang bercagar dengan hartanah ini. Bagi kemudahan kredit, kira amaun yang dikeluarkan dan masih terhutang.",
   "ltv": "Nisbah pinjaman kepada nilai (LTV)",
   "cltv": "LTV gabungan (CLTV)",

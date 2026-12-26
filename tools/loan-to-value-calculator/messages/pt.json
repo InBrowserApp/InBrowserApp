@@ -2,7 +2,7 @@
   "value": "Valor do imóvel",
   "first": "Saldo do primeiro financiamento",
   "other": "Outros saldos garantidos (opcional)",
-  "target": "LTV combinado desejado (%)",
+  "target": "LTV combinado desejado (%, opcional)",
   "hint": "Use uma única moeda. Inclua apenas dívidas garantidas por este imóvel. Em linhas de crédito, conte o valor utilizado que ainda é devido.",
   "ltv": "Relação empréstimo-valor (LTV)",
   "cltv": "LTV combinado (CLTV)",

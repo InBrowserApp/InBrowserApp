@@ -2,7 +2,7 @@
   "value": "Wartość nieruchomości",
   "first": "Saldo pierwszego kredytu hipotecznego",
   "other": "Pozostałe zabezpieczone salda (opcjonalnie)",
-  "target": "Docelowy łączny LTV (%)",
+  "target": "Docelowy łączny LTV (%, opcjonalnie)",
   "hint": "Użyj jednej waluty. Uwzględnij tylko dług zabezpieczony tą nieruchomością. Dla linii kredytowych policz kwotę wykorzystaną i nadal niespłaconą.",
   "ltv": "Wskaźnik LTV",
   "cltv": "Łączny LTV (CLTV)",

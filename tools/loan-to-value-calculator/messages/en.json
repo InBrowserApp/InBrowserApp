@@ -2,7 +2,7 @@
   "value": "Property value",
   "first": "First mortgage balance",
   "other": "Other secured balances (optional)",
-  "target": "Target combined LTV (%)",
+  "target": "Target combined LTV (%, optional)",
   "hint": "Use one currency. Include only debt secured by this property. For credit lines, count the amount drawn and still owed.",
   "ltv": "Loan-to-value (LTV)",
   "cltv": "Combined LTV (CLTV)",

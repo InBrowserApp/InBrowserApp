@@ -2,7 +2,7 @@
   "value": "Valor del inmueble",
   "first": "Saldo de la primera hipoteca",
   "other": "Otros saldos garantizados (opcional)",
-  "target": "LTV combinado objetivo (%)",
+  "target": "LTV combinado objetivo (%, opcional)",
   "hint": "Usa una sola moneda. Incluye solo deuda garantizada por este inmueble. En líneas de crédito, cuenta el importe dispuesto que aún se adeuda.",
   "ltv": "Relación préstamo-valor (LTV)",
   "cltv": "LTV combinado (CLTV)",
