@@ -56,18 +56,24 @@ export function calculate(input: Values, motion: Motion, lang: string) {
   const denominator = c.minus(source)
   const observed = f.times(c.plus(observer)).div(denominator)
   // Compute the shift directly so a small change survives even for a large carrier frequency.
-  const sum = source.plus(observer)
-  const shift = f.times(sum).div(denominator)
-  const change = sum.times(100).div(denominator)
+  const change = source.plus(observer).div(denominator)
+  const shift = f.times(change)
   return { errors, result: { observed, shift, change } }
 }
 
-export function format(value: Decimal, lang: string, signed: boolean) {
+export function format(
+  value: Decimal,
+  lang: string,
+  key: "observed" | "shift" | "change"
+) {
   const rounded = value.toSignificantDigits(8)
+  const percent = key === "change"
+  const exponent = rounded.e + (percent ? 2 : 0)
   return (rounded.isZero() ? 0 : rounded.toNumber()).toLocaleString(lang, {
+    style: percent ? "percent" : "decimal",
     maximumSignificantDigits: 8,
     useGrouping: false,
-    signDisplay: signed ? "exceptZero" : "auto",
-    notation: rounded.e < -4 || rounded.e >= 10 ? "scientific" : "standard",
+    signDisplay: key === "observed" ? "auto" : "exceptZero",
+    notation: exponent < -4 || exponent >= 10 ? "scientific" : "standard",
   })
 }

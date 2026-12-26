@@ -30,7 +30,7 @@ test("distinguishes moving sources and listeners", () => {
     "en"
   ).result!
   expect(listener.observed.toNumber()).toBeCloseTo((1000 * 373) / 343, 9)
-  expect(listener.change.toNumber()).toBeCloseTo(3000 / 343, 9)
+  expect(listener.change.toNumber()).toBeCloseTo(30 / 343, 9)
 })
 test("matches velocities across units and keeps small shifts", () => {
   const follow: Motion = {
@@ -50,9 +50,14 @@ test("matches velocities across units and keeps small shifts", () => {
     "en"
   ).result!
   expect(tiny.shift.isPositive()).toBe(true)
-  expect(format(tiny.shift, "en", true)).toMatch(/^\+2\.91545.*E-18$/)
-  expect(format(new Decimal("-0"), "en", true)).toBe("0")
-  expect(format(new Decimal("1e12"), "en", false)).toBe("1E12")
+  expect(format(tiny.shift, "en", "shift")).toMatch(/^\+2\.91545.*E-18$/)
+  expect(format(new Decimal("-0"), "en", "shift")).toBe("0")
+  expect(format(new Decimal("1e12"), "en", "observed")).toBe("1E12")
+})
+test("places percent signs according to the locale", () => {
+  const change = new Decimal("-0.11638391")
+  expect(format(change, "tr", "change")).toBe("-%11,638391")
+  expect(format(change, "fr", "change")).toBe("-11,638391\u00a0%")
 })
 test("checks each subsonic limit after conversion and accepts fullwidth text", () => {
   expect(
@@ -68,6 +73,13 @@ test("checks each subsonic limit after conversion and accepts fullwidth text", (
     "en"
   ).result!
   expect(near.observed.toString()).toBe("3.43e+21")
+  const quiet = calculate(
+    { ...inputs, source: "0", observer: "342.9999999999999999" },
+    { ...motion, observer: { unit: "m/s", away: true } },
+    "en"
+  ).result!
+  expect(format(quiet.change, "en", "change")).toBe("-100%")
+  expect(format(quiet.observed, "en", "observed")).toBe("2.9154519E-16")
   expect(
     calculate(
       { ...inputs, source: "３０" },
@@ -108,14 +120,14 @@ test("updates directions, speed units, errors and reset", async () => {
     fireEvent.change(el, { target: { value } })
   expect(status.textContent).toContain("1095.8466 Hz")
   const source = screen.getByLabelText(/Source speed \(/)
-  change(screen.getByLabelText(m.sourceDirection), "1")
+  change(screen.getByLabelText(m.sourceDirection), "away")
   expect(status.textContent).toContain("919.57105 Hz")
   change(screen.getByLabelText("Unit for Source speed"), "km/h")
   change(source, "108")
   expect(status.textContent).toContain("919.57105 Hz")
   change(screen.getByLabelText(/Listener speed \(/), "30")
   expect(status.textContent).toContain("1000 Hz")
-  change(screen.getByLabelText(m.observerDirection), "1")
+  change(screen.getByLabelText(m.observerDirection), "away")
   fireEvent.click(screen.getByText(m.copy))
   await screen.findByText(m.copied)
   expect(writeText).toHaveBeenCalledWith(

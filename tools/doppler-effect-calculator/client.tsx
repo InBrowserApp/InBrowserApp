@@ -45,9 +45,9 @@ export default function DopplerCalculator({
   const { errors, result } = calculate(input, motion, lang)
   const rows = result
     ? ([
-        ["observed", format(result.observed, lang, false) + " Hz"],
-        ["shift", format(result.shift, lang, true) + " Hz"],
-        ["change", format(result.change, lang, true) + "%"],
+        ["observed", format(result.observed, lang, "observed") + " Hz"],
+        ["shift", format(result.shift, lang, "shift") + " Hz"],
+        ["change", format(result.change, lang, "change")],
       ] as const)
     : []
   const copy = rows
@@ -61,14 +61,12 @@ export default function DopplerCalculator({
   function field(key: Field) {
     const actor = key === "source" || key === "observer" ? key : null
     const error = errors[key]
+    const unit = actor ? motion[actor].unit : key === "frequency" ? "Hz" : "m/s"
     return (
       <div className="grid min-w-0 gap-2">
         <Label htmlFor={id + key}>
           {m[key]}
-          <span className="sr-only">
-            {" "}
-            ({actor ? motion[actor].unit : key === "frequency" ? "Hz" : "m/s"})
-          </span>
+          <span className="sr-only"> ({unit})</span>
         </Label>
         <div className="flex min-w-0 items-center gap-2">
           <Input
@@ -92,7 +90,7 @@ export default function DopplerCalculator({
               className={select + " w-24 shrink-0"}
               dir="ltr"
               aria-label={m.unit.replace("{field}", m[actor])}
-              value={motion[actor].unit}
+              value={unit}
               onChange={(e) =>
                 setMotion({
                   ...motion,
@@ -106,7 +104,7 @@ export default function DopplerCalculator({
             </select>
           ) : (
             <bdi dir="ltr" className="w-24 shrink-0 px-3 text-sm">
-              {key === "frequency" ? "Hz" : "m/s"}
+              {unit}
             </bdi>
           )}
         </div>
@@ -116,16 +114,16 @@ export default function DopplerCalculator({
             aria-label={
               actor === "source" ? m.sourceDirection : m.observerDirection
             }
-            value={Number(motion[actor].away)}
+            value={motion[actor].away ? "away" : "toward"}
             onChange={(e) =>
               setMotion({
                 ...motion,
-                [actor]: { ...motion[actor], away: e.target.value === "1" },
+                [actor]: { ...motion[actor], away: e.target.value === "away" },
               })
             }
           >
             {directions[actor].map((k, i) => (
-              <option key={k} value={i}>
+              <option key={k} value={i ? "away" : "toward"}>
                 {m[k]}
               </option>
             ))}
