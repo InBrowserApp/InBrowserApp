@@ -1,10 +1,14 @@
-/// <reference lib="es2023.intl" />
 import { useId, useState, useRef, useEffect } from "react"
-import type Decimal from "decimal.js"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { calculate, measurements, fields, type Unit } from "./core/fabric"
+import {
+  format,
+  calculate,
+  measurements,
+  fields,
+  type Unit,
+} from "./core/fabric"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 const panel =
@@ -27,11 +31,6 @@ export default function CurtainCalculator({
   const { display, errors, result } = calculate(values, unit, lang)
   const [main, other] =
     unit === "cm" ? (["m", "yd"] as const) : (["yd", "m"] as const)
-  const number = new Intl.NumberFormat(lang, { maximumFractionDigits: 5 })
-    .format
-  function format(n: Decimal) {
-    return number(n.toFixed() as `${number}`)
-  }
   return (
     <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere] lg:grid-cols-2">
       <fieldset disabled={!ready} className={panel}>
@@ -81,6 +80,11 @@ export default function CurtainCalculator({
                   id={id + k}
                   ref={k === "track" ? first : undefined}
                   value={display[k]}
+                  placeholder={
+                    k === "allowance" || k === "repeat"
+                      ? (0).toLocaleString(lang)
+                      : undefined
+                  }
                   autoComplete="off"
                   inputMode="decimal"
                   dir="ltr"
@@ -124,10 +128,10 @@ export default function CurtainCalculator({
           <>
             <div className="flex flex-wrap items-baseline gap-3">
               <bdi dir="ltr" className="text-4xl font-semibold tabular-nums">
-                {format(result[main])} {main}
+                {format(result[main], lang)} {main}
               </bdi>
               <bdi dir="ltr" className="text-lg text-muted-foreground">
-                {format(result[other])} {other}
+                {format(result[other], lang)} {other}
               </bdi>
             </div>
             <dl className="grid gap-3">
@@ -136,7 +140,7 @@ export default function CurtainCalculator({
                   <dt className="text-sm">{m[k]}</dt>
                   <dd className="font-semibold tabular-nums">
                     <bdi dir="ltr">
-                      {format(result[k])}
+                      {format(result[k], lang)}
                       {k !== "pieces" && " " + unit}
                     </bdi>
                   </dd>

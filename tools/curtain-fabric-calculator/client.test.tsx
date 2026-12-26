@@ -83,3 +83,13 @@ test("recalculates while typing and restores measurements after changing units",
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText("7.5 m")).toBeTruthy()
 })
+test("shows optional zero defaults and preserves tiny measurements across unit changes", () => {
+  const v = measurements(true)
+  v.allowance.text = ""
+  expect(calculate(v, "cm", "en").result?.m.toString()).toBe("6.6")
+  v.width.text = "0.00001"
+  expect(calculate(v, "in", "en").display.width).toBe("0.00000394")
+  expect(calculate(v, "cm", "en").display.width).toBe("0.00001")
+  render(<Client messages={m} lang="en" />)
+  expect(screen.getAllByPlaceholderText("0")).toHaveLength(2)
+})
