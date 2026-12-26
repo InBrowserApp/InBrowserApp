@@ -33,14 +33,23 @@ export default function GroutCalculator({
   const weight = metric ? "kg" : "lb"
   const { result, errors } = estimate(plan, system, lang)
   const rows = [
-    [m.order, result && result.order + " × " + plan.bag.trim() + " " + weight],
+    [m.order, result && result.order + " × " + result.bag + " " + weight],
     [m.total, result && result.total + " " + weight],
     [m.base, result && result.base + " " + weight],
     [m.rate, result && result.rate + " " + weight + "/" + area],
     [m.coverage, result && result.coverage + " " + area],
   ] as const
   const copy = result
-    ? rows.map(([label, value]) => label + ": " + value).join("\n")
+    ? rows
+        .map(
+          ([label, value]) =>
+            label +
+            ": " +
+            (lang === "ar" || lang === "he"
+              ? "\u2066" + value + "\u2069"
+              : value)
+        )
+        .join("\n")
     : ""
   function field(key: Field, suffix: string) {
     const error = errors[key]

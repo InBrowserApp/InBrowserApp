@@ -73,21 +73,40 @@ export function estimate(plan: Plan, system: System, lang: string) {
     surface = surface.times("0.45359237")
   }
   const required = mass.times(area).times(waste.plus(100)).div(100)
-  const normal = new Intl.NumberFormat(lang, { maximumFractionDigits: 3 })
-  const small = new Intl.NumberFormat(lang, { maximumSignificantDigits: 3 })
+  const order = required.div(surface.times(bag)).ceil()
+  const total = required.div(surface)
+  const localized = new Intl.NumberFormat(lang, { maximumFractionDigits: 12 })
   function format(value: Decimal) {
-    return (value.lt(0.01) ? small : normal).format(
-      value.toFixed() as `${number}`
-    )
+    if (value.dp() > 12)
+      return value
+        .toNumber()
+        .toLocaleString(lang, { maximumSignificantDigits: 3 })
+    return localized.format(value.toFixed() as `${number}`)
   }
+  function rounded(value: Decimal) {
+    return value.lt(0.01) ? value.toSD(3) : value.toDP(3)
+  }
+
+  // If rounding would imply a different number of bags, show the exact boundary.
+  const capacity = bag.times(order)
+  const previous = capacity.minus(bag)
+  const displayed = total.eq(capacity) ? capacity : rounded(total)
+  const totalText = displayed.lte(previous)
+    ? "> " + format(previous)
+    : displayed.gt(capacity)
+      ? "≤ " + format(capacity)
+      : format(displayed)
   return {
     errors,
     result: {
-      order: format(required.div(surface.times(bag)).ceil()),
-      total: format(required.div(surface)),
-      base: format(mass.times(area).div(surface)),
-      rate: format(mass.div(surface)),
-      coverage: format(surface.times(bag).div(mass)),
+      order: format(order),
+      bag: format(bag),
+      total: totalText,
+      base: waste.isZero()
+        ? totalText
+        : format(rounded(mass.times(area).div(surface))),
+      rate: format(rounded(mass.div(surface))),
+      coverage: format(rounded(surface.times(bag).div(mass))),
     },
   }
 }

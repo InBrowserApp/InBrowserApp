@@ -13,6 +13,7 @@ function calc(changes: Partial<Record<Field, string>> = {}) {
 test("uses the product formula, then adds waste before rounding up", () => {
   expect(calc().result).toEqual({
     order: "2",
+    bag: "5",
     total: "5.28",
     base: "4.8",
     rate: "0.24",
@@ -28,6 +29,7 @@ test("uses the product formula, then adds waste before rounding up", () => {
 test("converts inch measurements and square feet to pounds while keeping the kg/L factor", () => {
   expect(estimate(example("us", "en"), "us", "en").result).toEqual({
     order: "2",
+    bag: "10",
     total: "10.73",
     base: "9.754",
     rate: "0.049",
@@ -76,4 +78,38 @@ test("retains each unit system, resets the selected example and prevents copying
   expect(screen.getByText("2 × 5 kg")).toBeTruthy()
   expect(screen.getByText("5.28 kg")).toBeTruthy()
   expect(button(m.copy)).toHaveProperty("disabled", false)
+})
+
+test("keeps displayed weights consistent with the exact bag count", () => {
+  expect(calc({ area: "18.94" }).result).toMatchObject({
+    total: "> 5",
+    order: "2",
+  })
+  expect(
+    calc({ area: "20.8324", waste: "0", bag: "4.9998" }).result
+  ).toMatchObject({
+    order: "1",
+    bag: "4.9998",
+    total: "≤ 4.9998",
+    base: "≤ 4.9998",
+  })
+  expect(calc({ area: "18.942", bag: "5.000688" }).result?.total).toBe(
+    "5.000688"
+  )
+  expect(calc({ bag: "\u202e12" }).result?.bag).toBe("12")
+  expect(calc({ joint: "0.0000000001", factor: "0.16" }).result?.rate).toBe(
+    "0.0000000000008"
+  )
+})
+
+test("shows the normalized bag weight in right-to-left layouts", () => {
+  render(<GroutCalculator lang="ar" messages={m} />)
+  fireEvent.change(screen.getByLabelText(/Weight per bag/), {
+    target: { value: "\u202e12" },
+  })
+  expect(
+    screen.getByText(
+      (1).toLocaleString("ar") + " × " + (12).toLocaleString("ar") + " kg"
+    )
+  ).toBeTruthy()
 })
