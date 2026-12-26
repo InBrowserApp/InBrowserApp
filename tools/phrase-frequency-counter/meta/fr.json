@@ -1,0 +1,4 @@
+{
+  "name": "Fréquence des mots et des expressions",
+  "description": "Repérez les répétitions dans un texte. Classez les groupes de un à cinq mots par fréquence, filtrez les résultats et exportez les occurrences et les pourcentages en CSV."
+}

@@ -86482,6 +86482,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "phrase-frequency-counter",
+    language: "ar",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "de",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "en",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "es",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "fr",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "he",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "hi",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "id",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "it",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "ja",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "ko",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "ms",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "nl",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "no",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "pl",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "pt",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "ru",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "sv",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "th",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "tr",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "vi",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "zh-CN",
+  },
+  {
+    slug: "phrase-frequency-counter",
+    language: "zh-TW",
+  },
+  {
     slug: "piano-chord-finder",
     language: "ar",
   },

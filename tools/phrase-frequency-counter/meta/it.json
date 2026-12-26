@@ -1,0 +1,4 @@
+{
+  "name": "Contatore di frequenza delle frasi",
+  "description": "Trova parole e frasi ripetute nel testo. Ordina sequenze da una a cinque parole per frequenza, filtra i risultati e scarica conteggi e percentuali in CSV."
+}

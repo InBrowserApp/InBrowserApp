@@ -1,0 +1,4 @@
+{
+  "name": "Wörter und Wortgruppen zählen",
+  "description": "Finde wiederkehrende Wörter und Wortgruppen im Text. Sortiere Folgen aus einem bis fünf Wörtern nach Häufigkeit und exportiere Anzahl und Anteil als CSV."
+}

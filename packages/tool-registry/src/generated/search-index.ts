@@ -122283,6 +122283,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "phrase-frequency-counter",
+    category: "text",
+    icon: "list-ordered",
+    tags: [
+      "phrase frequency counter",
+      "word frequency",
+      "repeated phrases",
+      "n-grams",
+      "bigrams",
+      "trigrams",
+      "word combinations",
+      "survey responses",
+      "text analysis",
+    ],
+    locales: {
+      ar: {
+        name: "عداد تكرار العبارات",
+        description:
+          "اعثر على الكلمات والعبارات المتكررة في النص الملصق. رتّب تسلسلات من كلمة إلى خمس كلمات حسب التكرار، وصفِّ النتائج ونزّل الأعداد والنسب بصيغة CSV.",
+      },
+      de: {
+        name: "Wörter und Wortgruppen zählen",
+        description:
+          "Finde wiederkehrende Wörter und Wortgruppen im Text. Sortiere Folgen aus einem bis fünf Wörtern nach Häufigkeit und exportiere Anzahl und Anteil als CSV.",
+      },
+      en: {
+        name: "Phrase Frequency Counter",
+        description:
+          "Find repeated words and phrases in pasted text. Rank sequences of one to five words by frequency, filter the results and download counts and percentages as CSV.",
+      },
+      es: {
+        name: "Contador de frecuencia de frases",
+        description:
+          "Encuentra palabras y frases repetidas en un texto. Ordena secuencias de una a cinco palabras por frecuencia, filtra los resultados y descarga recuentos y porcentajes en CSV.",
+      },
+      fr: {
+        name: "Fréquence des mots et des expressions",
+        description:
+          "Repérez les répétitions dans un texte. Classez les groupes de un à cinq mots par fréquence, filtrez les résultats et exportez les occurrences et les pourcentages en CSV.",
+      },
+      he: {
+        name: "מונה תדירות ביטויים",
+        description:
+          "מצאו מילים וביטויים חוזרים בטקסט מודבק. דרגו רצפים של מילה עד חמש מילים לפי תדירות, סננו תוצאות והורידו ספירות ואחוזים כ-CSV.",
+      },
+      hi: {
+        name: "वाक्यांश आवृत्ति काउंटर",
+        description:
+          "चिपकाए गए पाठ में दोहराए गए शब्द और वाक्यांश खोजें। एक से पाँच शब्दों के क्रम को आवृत्ति से क्रमबद्ध करें, परिणाम फ़िल्टर करें और गणना व प्रतिशत CSV में डाउनलोड करें।",
+      },
+      id: {
+        name: "Penghitung Frekuensi Frasa",
+        description:
+          "Temukan kata dan frasa berulang dalam teks, urutkan rangkaian satu hingga lima kata, filter, dan unduh jumlah serta persentase sebagai CSV.",
+      },
+      it: {
+        name: "Contatore di frequenza delle frasi",
+        description:
+          "Trova parole e frasi ripetute nel testo. Ordina sequenze da una a cinque parole per frequenza, filtra i risultati e scarica conteggi e percentuali in CSV.",
+      },
+      ja: {
+        name: "フレーズ出現頻度カウンター",
+        description:
+          "文章中の繰り返される単語やフレーズを1～5語で集計し、頻度順に表示。結果を絞り込み、件数と割合をCSVで保存できます。",
+      },
+      ko: {
+        name: "구문 빈도 카운터",
+        description:
+          "붙여 넣은 텍스트에서 1~5단어로 이루어진 반복 구문을 빈도순으로 확인하고 결과를 필터링하거나 CSV로 저장하세요.",
+      },
+      ms: {
+        name: "Pengira Kekerapan Frasa",
+        description:
+          "Cari perkataan dan frasa berulang dalam teks, susun urutan satu hingga lima perkataan, tapis dan muat turun bilangan serta peratusan sebagai CSV.",
+      },
+      nl: {
+        name: "Frasefrequentie tellen",
+        description:
+          "Vind herhaalde woorden en frases in tekst. Rangschik reeksen van één tot vijf woorden op frequentie, filter de resultaten en download aantallen en percentages als CSV.",
+      },
+      no: {
+        name: "Tell frasefrekvens",
+        description:
+          "Finn gjentatte ord og fraser i tekst. Ranger sekvenser på ett til fem ord etter frekvens, filtrer resultatene og last ned antall og prosenter som CSV.",
+      },
+      pl: {
+        name: "Licznik częstotliwości fraz",
+        description:
+          "Znajdź powtarzające się słowa i frazy we wklejonym tekście. Porządkuj ciągi od jednego do pięciu słów według częstotliwości, filtruj wyniki i pobierz liczby oraz udziały jako CSV.",
+      },
+      pt: {
+        name: "Contador de frequência de frases",
+        description:
+          "Encontre palavras e frases repetidas em um texto. Ordene sequências de uma a cinco palavras por frequência, filtre os resultados e baixe contagens e porcentagens em CSV.",
+      },
+      ru: {
+        name: "Счётчик частоты фраз",
+        description:
+          "Найдите повторяющиеся слова и фразы в тексте. Сортируйте последовательности из одного–пяти слов по частоте, фильтруйте результаты и скачивайте количества и доли в CSV.",
+      },
+      sv: {
+        name: "Räkna frasfrekvens",
+        description:
+          "Hitta upprepade ord och fraser i text. Rangordna sekvenser på ett till fem ord efter frekvens, filtrera resultaten och ladda ner antal och procent som CSV.",
+      },
+      th: {
+        name: "เครื่องนับความถี่วลี",
+        description:
+          "ค้นหาคำและวลีที่ซ้ำในข้อความ จัดอันดับลำดับ 1 ถึง 5 คำ กรองผล และดาวน์โหลดจำนวนกับเปอร์เซ็นต์เป็น CSV",
+      },
+      tr: {
+        name: "İfade Sıklığı Sayacı",
+        description:
+          "Yapıştırılan metindeki tekrar eden kelimeleri ve ifadeleri bulun. Bir ila beş kelimelik dizileri sıklığa göre sıralayın, sonuçları filtreleyin ve sayıları ve yüzdeleri CSV olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ đếm tần suất cụm từ",
+        description:
+          "Tìm từ và cụm từ lặp lại trong văn bản, xếp hạng chuỗi từ 1 đến 5 từ, lọc và tải số lần cùng tỷ lệ phần trăm dưới dạng CSV.",
+      },
+      "zh-CN": {
+        name: "短语频率统计器",
+        description:
+          "统计文本中的高频词和重复短语。按连续 1 至 5 个词分组，查看出现次数和占比，筛选结果并导出 CSV。",
+      },
+      "zh-TW": {
+        name: "詞組出現頻率計數器",
+        description:
+          "統計貼上文字中重複的 1 至 5 詞詞組，依頻率排序、篩選，並下載次數與百分比 CSV。",
+      },
+    },
+  },
+  {
     slug: "piano-chord-finder",
     category: "music",
     icon: "piano",

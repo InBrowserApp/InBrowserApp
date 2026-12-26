@@ -4703,6 +4703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "text",
+    name: "Pengira Kekerapan Frasa",
+    slug: "phrase-frequency-counter",
+  },
+  {
     category: "music",
     name: "Pencari Kord Piano",
     slug: "piano-chord-finder",

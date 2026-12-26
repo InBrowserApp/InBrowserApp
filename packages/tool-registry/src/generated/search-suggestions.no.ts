@@ -4703,6 +4703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "text",
+    name: "Tell frasefrekvens",
+    slug: "phrase-frequency-counter",
+  },
+  {
     category: "music",
     name: "Finn pianoakkorder",
     slug: "piano-chord-finder",

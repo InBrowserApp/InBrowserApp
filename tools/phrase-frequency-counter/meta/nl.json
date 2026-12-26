@@ -1,0 +1,4 @@
+{
+  "name": "Frasefrequentie tellen",
+  "description": "Vind herhaalde woorden en frases in tekst. Rangschik reeksen van één tot vijf woorden op frequentie, filter de resultaten en download aantallen en percentages als CSV."
+}

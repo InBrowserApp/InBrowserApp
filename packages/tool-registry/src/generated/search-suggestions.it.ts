@@ -4703,6 +4703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "text",
+    name: "Contatore di frequenza delle frasi",
+    slug: "phrase-frequency-counter",
+  },
+  {
     category: "music",
     name: "Trova accordi per pianoforte",
     slug: "piano-chord-finder",

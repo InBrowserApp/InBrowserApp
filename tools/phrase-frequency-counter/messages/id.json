@@ -1,0 +1,22 @@
+{
+  "input": "Teks untuk dianalisis",
+  "placeholder": "Tempel draf atau tulis setiap jawaban survei pada baris terpisah…",
+  "sample": "Pengiriman cepat dan layanan ramah.\nPengiriman cepat, kemasan bagus.\nLayanan ramah dan pengiriman cepat.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "size": "Kata per frasa",
+  "caseSensitive": "Bedakan huruf besar dan kecil",
+  "results": "Frekuensi frasa",
+  "filter": "Filter frasa",
+  "phrase": "Frasa",
+  "count": "Jumlah",
+  "share": "Persentase (%)",
+  "total": "Total kemunculan",
+  "matches": "Frasa yang cocok",
+  "download": "Unduh CSV",
+  "empty": "Tempel teks atau muat contoh untuk melihat frasa berulang.",
+  "short": "Tidak ada frasa dengan panjang ini. Coba kurangi jumlah kata.",
+  "none": "Tidak ada frasa yang cocok. Coba filter lain.",
+  "limit": "Gunakan maksimal 50.000 karakter. Bagi dokumen yang lebih panjang.",
+  "preview": "Menampilkan 50 kecocokan pertama. CSV berisi semua kecocokan."
+}

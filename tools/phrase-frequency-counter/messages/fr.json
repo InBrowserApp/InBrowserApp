@@ -1,0 +1,22 @@
+{
+  "input": "Texte à analyser",
+  "placeholder": "Collez un brouillon ou une réponse par ligne…",
+  "sample": "Livraison rapide et service attentionné.\nLivraison rapide, emballage soigné.\nService attentionné et livraison rapide.",
+  "example": "Charger l’exemple",
+  "clear": "Effacer",
+  "size": "Mots par groupe",
+  "caseSensitive": "Respecter la casse",
+  "results": "Fréquence des expressions",
+  "filter": "Filtrer les expressions",
+  "phrase": "Expression",
+  "count": "Occurrences",
+  "share": "Part (%)",
+  "total": "Total des occurrences",
+  "matches": "Expressions trouvées",
+  "download": "Télécharger le CSV",
+  "empty": "Collez du texte ou chargez l’exemple pour repérer les répétitions.",
+  "short": "Aucune expression de cette longueur. Réduisez le nombre de mots par groupe.",
+  "none": "Aucune expression trouvée. Modifiez le filtre.",
+  "limit": "Limite de 50 000 caractères. Divisez les textes plus longs en plusieurs parties.",
+  "preview": "Seuls les 50 premiers résultats sont affichés. Le CSV contient tous les résultats filtrés."
+}

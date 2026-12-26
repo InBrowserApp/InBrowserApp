@@ -1,0 +1,22 @@
+{
+  "input": "Text to analyze",
+  "placeholder": "Paste a draft or put each survey response on its own line…",
+  "sample": "Fast delivery and friendly service.\nFast delivery, great packaging.\nFriendly service and fast delivery.",
+  "example": "Load example",
+  "clear": "Clear",
+  "size": "Words per phrase",
+  "caseSensitive": "Match case",
+  "results": "Phrase frequencies",
+  "filter": "Filter phrases",
+  "phrase": "Phrase",
+  "count": "Count",
+  "share": "Share (%)",
+  "total": "Total occurrences",
+  "matches": "Matching phrases",
+  "download": "Download CSV",
+  "empty": "Paste text or load the example to see repeated phrases.",
+  "short": "No phrases of this length. Try fewer words per phrase.",
+  "none": "No matching phrases. Try a different filter.",
+  "limit": "Use up to 50,000 characters. Split longer documents into sections.",
+  "preview": "Showing the first 50 matches. The CSV includes all matches."
+}

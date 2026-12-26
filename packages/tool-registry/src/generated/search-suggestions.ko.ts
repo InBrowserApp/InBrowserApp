@@ -4703,6 +4703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "text",
+    name: "구문 빈도 카운터",
+    slug: "phrase-frequency-counter",
+  },
+  {
     category: "music",
     name: "피아노 코드 찾기",
     slug: "piano-chord-finder",

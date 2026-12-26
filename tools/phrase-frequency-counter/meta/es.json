@@ -1,0 +1,4 @@
+{
+  "name": "Contador de frecuencia de frases",
+  "description": "Encuentra palabras y frases repetidas en un texto. Ordena secuencias de una a cinco palabras por frecuencia, filtra los resultados y descarga recuentos y porcentajes en CSV."
+}

@@ -1,0 +1,22 @@
+{
+  "input": "Text zur Analyse",
+  "placeholder": "Entwurf einfügen oder pro Zeile eine Umfrageantwort eingeben…",
+  "sample": "Schnelle Lieferung und guter Service.\nSchnelle Lieferung, gute Verpackung.\nGuter Service und schnelle Lieferung.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "size": "Wörter pro Gruppe",
+  "caseSensitive": "Groß- und Kleinschreibung beachten",
+  "results": "Häufigkeiten",
+  "filter": "Wortgruppen filtern",
+  "phrase": "Wortgruppe",
+  "count": "Anzahl",
+  "share": "Anteil (%)",
+  "total": "Vorkommen insgesamt",
+  "matches": "Passende Wortgruppen",
+  "download": "CSV herunterladen",
+  "empty": "Füge Text ein oder lade das Beispiel, um Wiederholungen zu sehen.",
+  "short": "Keine Wortgruppen dieser Länge. Wähle weniger Wörter pro Gruppe.",
+  "none": "Keine Treffer. Ändere den Filter.",
+  "limit": "Maximal 50.000 Zeichen. Teile längere Texte in Abschnitte auf.",
+  "preview": "Die ersten 50 Treffer werden angezeigt. Die CSV enthält alle Treffer."
+}

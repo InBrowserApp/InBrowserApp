@@ -1,0 +1,22 @@
+{
+  "input": "Texto para analisar",
+  "placeholder": "Cole um rascunho ou coloque cada resposta da pesquisa em uma linha…",
+  "sample": "Entrega rápida e atendimento cordial.\nEntrega rápida, ótima embalagem.\nAtendimento cordial e entrega rápida.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "size": "Palavras por frase",
+  "caseSensitive": "Diferenciar maiúsculas",
+  "results": "Frequência de frases",
+  "filter": "Filtrar frases",
+  "phrase": "Frase",
+  "count": "Contagem",
+  "share": "Porcentagem (%)",
+  "total": "Total de ocorrências",
+  "matches": "Frases correspondentes",
+  "download": "Baixar CSV",
+  "empty": "Cole o texto ou carregue o exemplo para ver frases repetidas.",
+  "short": "Não há frases desse tamanho. Tente menos palavras por frase.",
+  "none": "Nenhuma frase correspondente. Tente outro filtro.",
+  "limit": "Use até 50.000 caracteres. Divida documentos maiores em seções.",
+  "preview": "Exibindo as primeiras 50 correspondências. O CSV inclui todas."
+}

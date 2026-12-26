@@ -1,0 +1,4 @@
+{
+  "name": "Phrase Frequency Counter",
+  "description": "Find repeated words and phrases in pasted text. Rank sequences of one to five words by frequency, filter the results and download counts and percentages as CSV."
+}

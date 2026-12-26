@@ -1,0 +1,22 @@
+{
+  "input": "Tekst om te analyseren",
+  "placeholder": "Plak een concept of zet elk enquêteantwoord op een eigen regel…",
+  "sample": "Snelle levering en vriendelijke service.\nSnelle levering, goede verpakking.\nVriendelijke service en snelle levering.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "size": "Woorden per frase",
+  "caseSensitive": "Hoofdlettergevoelig",
+  "results": "Frasefrequenties",
+  "filter": "Frases filteren",
+  "phrase": "Frase",
+  "count": "Aantal",
+  "share": "Aandeel (%)",
+  "total": "Totaal aantal voorkomens",
+  "matches": "Overeenkomende frases",
+  "download": "CSV downloaden",
+  "empty": "Plak tekst of laad het voorbeeld om herhaalde frases te zien.",
+  "short": "Geen frases van deze lengte. Probeer minder woorden per frase.",
+  "none": "Geen overeenkomende frases. Probeer een ander filter.",
+  "limit": "Gebruik maximaal 50.000 tekens. Verdeel langere documenten in delen.",
+  "preview": "De eerste 50 resultaten worden getoond. De CSV bevat alle resultaten."
+}
