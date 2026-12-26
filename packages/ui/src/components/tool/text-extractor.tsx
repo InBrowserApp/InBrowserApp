@@ -1,4 +1,11 @@
-import { useCallback, useId, useMemo, useRef, useState } from "react"
+import {
+  type ClipboardEvent,
+  useCallback,
+  useId,
+  useMemo,
+  useRef,
+  useState,
+} from "react"
 
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -38,6 +45,7 @@ export function TextExtractor({
   extract,
   filename,
   inputLimit,
+  onPaste,
   matchKey = (value) => value,
 }: Readonly<{
   lang: string
@@ -45,6 +53,10 @@ export function TextExtractor({
   extract: (input: string) => string[]
   filename: string
   inputLimit?: { length: number; message: string }
+  onPaste?: (
+    event: ClipboardEvent<HTMLTextAreaElement>,
+    setInput: (value: string) => void
+  ) => void
   matchKey?: (value: string) => string
 }>) {
   const id = useId()
@@ -126,7 +138,10 @@ export function TextExtractor({
           placeholder={m.placeholder}
           value={input}
           onChange={(event) => setInput(event.currentTarget.value)}
-          onPaste={() => list.current?.scrollTo(0, 0)}
+          onPaste={(event) => {
+            onPaste?.(event, setInput)
+            list.current?.scrollTo(0, 0)
+          }}
         />
         <Label className="min-h-9 cursor-pointer justify-self-start leading-snug">
           <Checkbox

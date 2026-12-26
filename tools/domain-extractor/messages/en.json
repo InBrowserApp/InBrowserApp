@@ -1,0 +1,19 @@
+{
+  "input": "URLs or hostnames",
+  "placeholder": "Paste one URL or hostname per line",
+  "example": "Try example",
+  "sample": "https://shop.example.co.uk/cart?id=42\nwww.example.co.uk\nhttps://docs.example.org:8443/start\nexample.org/about",
+  "clear": "Clear",
+  "unique": "Remove duplicates",
+  "keep": "Keep subdomains (including www)",
+  "output": "Domains",
+  "hosts": "Hostnames",
+  "empty": "Extracted names appear here",
+  "none": "No domains found. Enter one web address per line with a recognized suffix such as .com.",
+  "counts": "Found {total} · Listed {count}",
+  "copy": "Copy list",
+  "copied": "Copied",
+  "copyFailed": "Copy failed",
+  "download": "Download TXT",
+  "limit": "Split your list into batches of up to 1,000,000 characters."
+}

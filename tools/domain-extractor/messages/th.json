@@ -1,0 +1,19 @@
+{
+  "input": "URL หรือชื่อโฮสต์",
+  "placeholder": "วาง URL หรือชื่อโฮสต์หนึ่งรายการต่อบรรทัด",
+  "example": "ลองตัวอย่าง",
+  "sample": "https://shop.example.co.uk/cart?id=42\nwww.example.co.uk\nhttps://docs.example.org:8443/start\nexample.org/about",
+  "clear": "ล้าง",
+  "unique": "ลบรายการซ้ำ",
+  "keep": "เก็บโดเมนย่อย (รวม www)",
+  "output": "โดเมน",
+  "hosts": "ชื่อโฮสต์",
+  "empty": "ชื่อที่แยกได้จะแสดงที่นี่",
+  "none": "ไม่พบโดเมน โปรดป้อนที่อยู่เว็บหนึ่งรายการต่อบรรทัด โดยมีส่วนท้ายที่รู้จัก เช่น .com",
+  "counts": "พบ {total} รายการ · แสดง {count} รายการ",
+  "copy": "คัดลอกรายการ",
+  "copied": "คัดลอกแล้ว",
+  "copyFailed": "คัดลอกไม่สำเร็จ",
+  "download": "ดาวน์โหลด TXT",
+  "limit": "แบ่งรายการเป็นชุดละไม่เกิน 1,000,000 อักขระ"
+}

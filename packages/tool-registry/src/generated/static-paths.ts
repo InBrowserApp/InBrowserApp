@@ -32294,6 +32294,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "domain-extractor",
+    language: "ar",
+  },
+  {
+    slug: "domain-extractor",
+    language: "de",
+  },
+  {
+    slug: "domain-extractor",
+    language: "en",
+  },
+  {
+    slug: "domain-extractor",
+    language: "es",
+  },
+  {
+    slug: "domain-extractor",
+    language: "fr",
+  },
+  {
+    slug: "domain-extractor",
+    language: "he",
+  },
+  {
+    slug: "domain-extractor",
+    language: "hi",
+  },
+  {
+    slug: "domain-extractor",
+    language: "id",
+  },
+  {
+    slug: "domain-extractor",
+    language: "it",
+  },
+  {
+    slug: "domain-extractor",
+    language: "ja",
+  },
+  {
+    slug: "domain-extractor",
+    language: "ko",
+  },
+  {
+    slug: "domain-extractor",
+    language: "ms",
+  },
+  {
+    slug: "domain-extractor",
+    language: "nl",
+  },
+  {
+    slug: "domain-extractor",
+    language: "no",
+  },
+  {
+    slug: "domain-extractor",
+    language: "pl",
+  },
+  {
+    slug: "domain-extractor",
+    language: "pt",
+  },
+  {
+    slug: "domain-extractor",
+    language: "ru",
+  },
+  {
+    slug: "domain-extractor",
+    language: "sv",
+  },
+  {
+    slug: "domain-extractor",
+    language: "th",
+  },
+  {
+    slug: "domain-extractor",
+    language: "tr",
+  },
+  {
+    slug: "domain-extractor",
+    language: "vi",
+  },
+  {
+    slug: "domain-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "domain-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "download-time-calculator",
     language: "ar",
   },

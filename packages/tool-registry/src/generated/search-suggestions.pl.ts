@@ -1758,6 +1758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "docx-to-txt-converter",
   },
   {
+    category: "web",
+    name: "Wyodrębnianie domen",
+    slug: "domain-extractor",
+  },
+  {
     category: "network",
     name: "Kalkulator czasu pobierania pliku",
     slug: "download-time-calculator",

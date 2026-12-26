@@ -1,0 +1,19 @@
+{
+  "input": "URL atau nama host",
+  "placeholder": "Tempel satu URL atau nama host per baris",
+  "example": "Coba contoh",
+  "sample": "https://shop.example.co.uk/cart?id=42\nwww.example.co.uk\nhttps://docs.example.org:8443/start\nexample.org/about",
+  "clear": "Hapus",
+  "unique": "Hapus duplikat",
+  "keep": "Pertahankan subdomain (termasuk www)",
+  "output": "Domain",
+  "hosts": "Nama host",
+  "empty": "Nama yang diekstrak muncul di sini",
+  "none": "Domain tidak ditemukan. Masukkan satu alamat web per baris dengan akhiran yang dikenali seperti .com.",
+  "counts": "Ditemukan {total} · Ditampilkan {count}",
+  "copy": "Salin daftar",
+  "copied": "Tersalin",
+  "copyFailed": "Gagal menyalin",
+  "download": "Unduh TXT",
+  "limit": "Bagi daftar menjadi beberapa bagian, masing-masing hingga 1.000.000 karakter."
+}

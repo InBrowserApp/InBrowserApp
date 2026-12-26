@@ -1,0 +1,19 @@
+{
+  "input": "URL:er eller värdnamn",
+  "placeholder": "Klistra in en URL eller ett värdnamn per rad",
+  "example": "Prova exempel",
+  "sample": "https://shop.example.co.uk/cart?id=42\nwww.example.co.uk\nhttps://docs.example.org:8443/start\nexample.org/about",
+  "clear": "Rensa",
+  "unique": "Ta bort dubbletter",
+  "keep": "Behåll subdomäner (inklusive www)",
+  "output": "Domäner",
+  "hosts": "Värdnamn",
+  "empty": "Extraherade namn visas här",
+  "none": "Inga domäner hittades. Ange en webbadress per rad med en känd ändelse, till exempel .com.",
+  "counts": "Hittade: {total} · Visade: {count}",
+  "copy": "Kopiera lista",
+  "copied": "Kopierat",
+  "copyFailed": "Kopieringen misslyckades",
+  "download": "Ladda ner TXT",
+  "limit": "Dela upp listan i delar med högst 1 000 000 tecken."
+}

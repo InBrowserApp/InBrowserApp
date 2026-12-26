@@ -1,0 +1,4 @@
+{
+  "name": "Domänextraktor",
+  "description": "Extrahera domäner ur en lista med URL:er, även webbplatser under co.uk. Behåll subdomäner, ta bort dubbletter och kopiera eller ladda ner listan utan att öppna länkar."
+}

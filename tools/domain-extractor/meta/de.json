@@ -1,0 +1,4 @@
+{
+  "name": "Domain-Extraktor",
+  "description": "Domains aus einer URL-Liste extrahieren, auch unter co.uk. Subdomains bei Bedarf behalten, Duplikate entfernen und die Liste kopieren oder herunterladen, ohne Links zu öffnen."
+}

@@ -1,0 +1,19 @@
+{
+  "input": "כתובות URL או שמות מארח",
+  "placeholder": "יש להדביק כתובת URL או שם מארח אחד בכל שורה",
+  "example": "נסו דוגמה",
+  "sample": "https://shop.example.co.uk/cart?id=42\nwww.example.co.uk\nhttps://docs.example.org:8443/start\nexample.org/about",
+  "clear": "ניקוי",
+  "unique": "הסרת כפילויות",
+  "keep": "שמירת תת־דומיינים (כולל www)",
+  "output": "דומיינים",
+  "hosts": "שמות מארח",
+  "empty": "השמות שחולצו יופיעו כאן",
+  "none": "לא נמצאו דומיינים. יש להזין כתובת אינטרנט אחת בכל שורה עם סיומת מוכרת כגון .com.",
+  "counts": "נמצאו {total} · ברשימה {count}",
+  "copy": "העתקת הרשימה",
+  "copied": "הועתק",
+  "copyFailed": "ההעתקה נכשלה",
+  "download": "הורדת TXT",
+  "limit": "יש לחלק את הרשימה לקבוצות של עד 1,000,000 תווים."
+}
