@@ -13,7 +13,10 @@ export function calculate(
 ) {
   const errors: Partial<Record<Field, "invalid" | "range">> = {}
   function read(field: Field) {
-    const parsed = parseDecimalText(input[field], lang, {
+    const text = input[field].replace(/[０-９．，]/g, (c) =>
+      c.normalize("NFKC")
+    )
+    const parsed = parseDecimalText(text, lang, {
       allowGrouping: false,
     })
     if (parsed.kind === "empty") return
@@ -37,12 +40,18 @@ export function calculate(
 }
 
 export function dimensions(length: number, lang: string) {
+  // Compare at display precision so 12 inches and 1 foot use the same unit.
+  const digits = 5
+  const rounded = Number(length.toPrecision(digits))
   const fmt = new Intl.NumberFormat(lang, {
-    maximumSignificantDigits: 5,
+    maximumSignificantDigits: digits,
     useGrouping: false,
   })
   function show(unit: Unit) {
     return fmt.format(length / meters[unit]) + " " + unit
   }
-  return [show(length < 1 ? "cm" : "m"), show(length < meters.ft ? "in" : "ft")]
+  return [
+    show(rounded < 1 ? "cm" : "m"),
+    show(rounded < meters.ft ? "in" : "ft"),
+  ]
 }

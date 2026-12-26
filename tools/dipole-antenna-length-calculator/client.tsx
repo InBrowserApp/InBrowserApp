@@ -67,7 +67,7 @@ export default function DipoleCalculator({
   const fields: Field[] = retune
     ? ["target", "measured", "current"]
     : ["target"]
-  const empty = fields.every((key) => !input[key])
+  const empty = fields.every((key) => !input[key].trim())
   const { errors, leg, change } = calculate(input, unit, retune, lang)
   const note = retune ? m.tuneHint : m.hint
   const rows: [string, number][] = []
@@ -169,12 +169,15 @@ export default function DipoleCalculator({
             className={action}
             onClick={() => {
               if (empty) {
-                set({
-                  target: (7.2).toLocaleString(lang),
-                  measured: (7.1).toLocaleString(lang),
-                  current: "10",
-                })
-                setUnit("m")
+                const target = (7.2).toLocaleString(lang)
+                if (retune) {
+                  set({
+                    target,
+                    measured: (7.1).toLocaleString(lang),
+                    current: "10",
+                  })
+                  setUnit("m")
+                } else set({ ...input, target })
               } else set(blank)
               document.getElementById(id + "target")?.focus()
             }}
@@ -236,9 +239,11 @@ export default function DipoleCalculator({
               ))}
             </dl>
           ) : (
-            <p className="text-sm text-muted-foreground">
-              {retune ? m.incomplete : m.prompt}
-            </p>
+            !Object.keys(errors).length && (
+              <p className="text-sm text-muted-foreground">
+                {retune ? m.incomplete : m.prompt}
+              </p>
+            )
           )}
         </div>
         {leg && <p className="text-sm text-muted-foreground">{note}</p>}

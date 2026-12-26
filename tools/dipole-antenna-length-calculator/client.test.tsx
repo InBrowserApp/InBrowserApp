@@ -21,6 +21,8 @@ test("corrects one leg from measured fundamental resonance in either direction",
     for (const measured of ["6", "7.2", "8"]) {
       const x = calculate({ ...example, current, measured }, unit, true, "en")
       expect(x.leg).toBeCloseTo((0.3048 * Number(measured)) / 7.2, 14)
+      if (measured === "7.2")
+        expect(dimensions(x.leg!, "en")[1]).toBe("1\u00a0ft")
       expect(x.change).toBeCloseTo(x.leg! - 0.3048, 14)
     }
   }
@@ -57,6 +59,10 @@ test("updates dimensions, adjustment and copy state and recovers from errors", (
   expect(copy().disabled).toBe(false)
   screen.getByText("32.5 ft")
   fireEvent.click(screen.getByLabelText(m.retune))
+  screen.getByText(m.incomplete)
+  expect(copy().disabled).toBe(true)
+  fireEvent.click(screen.getByText(m.clear))
+  fireEvent.click(screen.getByText(m.example))
   screen.getByText(m.trim)
   screen.getByText("13.889 cm")
   const change = (key: keyof typeof m, value: string) =>
@@ -68,8 +74,22 @@ test("updates dimensions, adjustment and copy state and recovers from errors", (
   screen.getByText(m.add)
   change("target", "-1")
   screen.getByRole("alert")
+  expect(screen.queryByText(m.incomplete)).toBeNull()
   expect(copy().disabled).toBe(true)
   fireEvent.click(screen.getByText(m.clear))
   screen.getByText(m.incomplete)
   expect(screen.getByLabelText(m.target)).toBe(document.activeElement)
+})
+
+test("accepts full-width frequencies without interpreting grouping as a decimal", () => {
+  expect(
+    calculate({ ...example, target: "７．２" }, "m", false, "ja").leg
+  ).toBeCloseTo(9.906)
+  expect(
+    calculate({ ...example, target: "１４５" }, "m", false, "zh-CN").leg
+  ).toBeCloseTo((234 * 0.3048) / 145)
+  expect(
+    calculate({ ...example, target: "７，２００" }, "m", false, "en").errors
+      .target
+  ).toBe("invalid")
 })
