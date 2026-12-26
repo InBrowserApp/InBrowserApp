@@ -1,0 +1,19 @@
+{
+  "source": "Tekst źródłowy",
+  "paste": "Wklej wiadomość, szkic lub opis commita",
+  "sample": "Warsztaty rozpoczną się w sobotę o dziesiątej. Zabierz ze sobą notes i długopis. Zapewnimy wszystkie materiały na zajęcia popołudniowe.\n\nPo przyjeździe\nzgłoś się do recepcji.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "width": "Znaki w wierszu",
+  "reflow": "Łącz wiersze akapitu spacjami",
+  "split": "Dziel słowa dłuższe niż limit",
+  "result": "Zawinięty tekst",
+  "preview": "Tutaj pojawi się tekst z wstawionymi podziałami wierszy",
+  "count": "Wiersze: {lines} · Najdłuższy: {longest}",
+  "invalid": "Wpisz liczbę całkowitą od 1 do 10000.",
+  "tooLong": "Limit wynosi 100 000 jednostek kodowych UTF-16.",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "download": "Pobierz TXT"
+}

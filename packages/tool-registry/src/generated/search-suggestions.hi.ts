@@ -5693,6 +5693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "अक्षरों की संख्या के अनुसार टेक्स्ट रैप करें",
+    slug: "text-wrapper",
+  },
+  {
     category: "audio",
     name: "TextGrid संपादक",
     slug: "textgrid-editor",

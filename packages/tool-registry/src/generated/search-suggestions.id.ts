@@ -5693,6 +5693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "Atur Panjang Baris Teks",
+    slug: "text-wrapper",
+  },
+  {
     category: "audio",
     name: "Editor TextGrid",
     slug: "textgrid-editor",

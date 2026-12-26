@@ -1,0 +1,19 @@
+{
+  "source": "Texte original",
+  "paste": "Collez un message, un brouillon ou une description de commit",
+  "sample": "L’atelier commence samedi à dix heures. Pensez à apporter un carnet et un stylo. Nous fournirons tout le matériel pour les activités de l’après-midi.\n\nRetrouvez-nous à l’accueil\ndès votre arrivée.",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "width": "Caractères par ligne",
+  "reflow": "Relier les lignes de chaque paragraphe par des espaces",
+  "split": "Couper les mots qui dépassent la limite",
+  "result": "Texte mis en lignes",
+  "preview": "Le texte avec les sauts de ligne insérés apparaîtra ici",
+  "count": "Lignes : {lines} · Plus longue : {longest}",
+  "invalid": "Saisissez un nombre entier de 1 à 10000.",
+  "tooLong": "Limite de 100 000 unités de code UTF-16.",
+  "copy": "Copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "download": "Télécharger le TXT"
+}

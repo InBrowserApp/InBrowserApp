@@ -1,0 +1,19 @@
+{
+  "source": "Oorspronkelijke tekst",
+  "paste": "Plak een bericht, concept of commitbeschrijving",
+  "sample": "De workshop begint zaterdag om tien uur. Neem een notitieboekje en een pen mee. Wij zorgen voor alle materialen voor het middagprogramma.\n\nMeld je bij aankomst\nbij de receptie.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "width": "Tekens per regel",
+  "reflow": "Regels in een alinea samenvoegen met spaties",
+  "split": "Woorden langer dan de limiet splitsen",
+  "result": "Tekst met regeleinden",
+  "preview": "Hier verschijnt de tekst met vaste regeleinden",
+  "count": "Regels: {lines} · Langste regel: {longest}",
+  "invalid": "Voer een geheel getal van 1 tot en met 10000 in.",
+  "tooLong": "Gebruik maximaal 100.000 UTF-16-code-eenheden.",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "download": "TXT downloaden"
+}

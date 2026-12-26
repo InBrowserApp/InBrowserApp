@@ -5693,6 +5693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "Testo a capo per numero di caratteri",
+    slug: "text-wrapper",
+  },
+  {
     category: "audio",
     name: "Editor TextGrid",
     slug: "textgrid-editor",

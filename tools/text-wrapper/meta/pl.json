@@ -1,0 +1,4 @@
+{
+  "name": "Zawijanie tekstu według liczby znaków",
+  "description": "Wstaw podziały wierszy z limitem 72, 80 lub innej liczby znaków. Zawijaj tekst między słowami, sformatuj akapity na nowo i skopiuj lub pobierz tekst."
+}

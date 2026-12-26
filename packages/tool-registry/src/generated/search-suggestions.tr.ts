@@ -5693,6 +5693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "Karakter Sayısına Göre Satır Kaydırma",
+    slug: "text-wrapper",
+  },
+  {
     category: "audio",
     name: "TextGrid Düzenleyici",
     slug: "textgrid-editor",

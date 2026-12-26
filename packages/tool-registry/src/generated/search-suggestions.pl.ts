@@ -5693,6 +5693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "Zawijanie tekstu według liczby znaków",
+    slug: "text-wrapper",
+  },
+  {
     category: "audio",
     name: "Edytor TextGrid",
     slug: "textgrid-editor",

@@ -1440,6 +1440,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "text-to-binary-converter": () =>
     import("@tool/text-to-binary-converter/page"),
   "text-to-pdf-converter": () => import("@tool/text-to-pdf-converter/page"),
+  "text-wrapper": () => import("@tool/text-wrapper/page"),
   "textgrid-editor": () => import("@tool/textgrid-editor/page"),
   "tiff-merger-splitter": () => import("@tool/tiff-merger-splitter/page"),
   "tile-layout-planner": () => import("@tool/tile-layout-planner/page"),

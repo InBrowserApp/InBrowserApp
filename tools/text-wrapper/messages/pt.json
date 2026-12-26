@@ -1,0 +1,19 @@
+{
+  "source": "Texto original",
+  "paste": "Cole uma mensagem, um rascunho ou a descrição de um commit",
+  "sample": "A oficina começa no sábado às dez da manhã. Traga um caderno e uma caneta. Vamos fornecer todo o material para as atividades da tarde.\n\nProcure nossa equipe na recepção\nquando chegar.",
+  "example": "Testar exemplo",
+  "clear": "Limpar",
+  "width": "Caracteres por linha",
+  "reflow": "Unir com espaços as linhas de cada parágrafo",
+  "split": "Dividir palavras que excedam o limite",
+  "result": "Texto com quebras de linha",
+  "preview": "O texto com as quebras de linha inseridas aparecerá aqui",
+  "count": "Linhas: {lines} · Mais longa: {longest}",
+  "invalid": "Digite um número inteiro de 1 a 10000.",
+  "tooLong": "Use no máximo 100.000 unidades de código UTF-16.",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "download": "Baixar TXT"
+}

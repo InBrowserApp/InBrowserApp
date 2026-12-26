@@ -1,0 +1,19 @@
+{
+  "source": "Teks asli",
+  "paste": "Tempel pesan, draf, atau deskripsi commit",
+  "sample": "Lokakarya dimulai hari Sabtu pukul sepuluh pagi. Bawalah buku catatan dan pena. Kami menyediakan semua bahan untuk sesi siang.\n\nTemui kami di meja penerima tamu\nsaat Anda tiba.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "width": "Karakter per baris",
+  "reflow": "Gabungkan baris dalam paragraf dengan spasi",
+  "split": "Pecah kata yang melebihi batas",
+  "result": "Teks setelah diatur",
+  "preview": "Teks dengan pemisah baris akan muncul di sini",
+  "count": "Baris: {lines} · Terpanjang: {longest}",
+  "invalid": "Masukkan bilangan bulat dari 1 hingga 10000.",
+  "tooLong": "Gunakan maksimal 100.000 unit kode UTF-16.",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Unduh TXT"
+}

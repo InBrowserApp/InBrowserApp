@@ -1,0 +1,19 @@
+{
+  "source": "Texto original",
+  "paste": "Pega un mensaje, un borrador o la descripción de un commit",
+  "sample": "El taller empieza el sábado a las diez. Trae un cuaderno y un bolígrafo. Nosotros pondremos todos los materiales para la sesión de la tarde.\n\nTe esperamos en recepción\ncuando llegues.",
+  "example": "Probar ejemplo",
+  "clear": "Borrar",
+  "width": "Caracteres por línea",
+  "reflow": "Unir con espacios las líneas de cada párrafo",
+  "split": "Dividir las palabras que superen el límite",
+  "result": "Texto ajustado",
+  "preview": "Aquí aparecerá el texto con los saltos de línea insertados",
+  "count": "Líneas: {lines} · Más larga: {longest}",
+  "invalid": "Introduce un número entero entre 1 y 10000.",
+  "tooLong": "Usa como máximo 100 000 unidades de código UTF-16.",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "download": "Descargar TXT"
+}

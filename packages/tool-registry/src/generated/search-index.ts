@@ -147974,6 +147974,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "text-wrapper",
+    category: "text",
+    icon: "text-wrap",
+    tags: [
+      "text wrapper",
+      "word wrap",
+      "hard wrap",
+      "insert line breaks",
+      "characters per line",
+      "reflow paragraphs",
+      "72 characters",
+      "80 characters",
+    ],
+    locales: {
+      ar: {
+        name: "التفاف النص حسب عدد الأحرف",
+        description:
+          "أضف فواصل أسطر عند 72 أو 80 حرفًا أو أي عدد تختاره. قسّم النص بين الكلمات وأعد تنسيق الفقرات ثم انسخ النص أو نزّله بصيغة TXT.",
+      },
+      de: {
+        name: "Text nach Zeichenanzahl umbrechen",
+        description:
+          "Füge feste Zeilenumbrüche bei 72, 80 oder einer eigenen Zeichenanzahl ein. Brich an Wortgrenzen um, formatiere Absätze neu und kopiere oder speichere den Text.",
+      },
+      en: {
+        name: "Text Wrapper",
+        description:
+          "Insert line breaks at 72, 80 or any chosen number of characters per line. Wrap at word boundaries, reflow paragraphs and copy or download plain text.",
+      },
+      es: {
+        name: "Ajustar texto por número de caracteres",
+        description:
+          "Inserta saltos de línea cada 72, 80 o el número de caracteres que elijas. Ajusta las líneas entre palabras, reorganiza los párrafos y copia o descarga el texto.",
+      },
+      fr: {
+        name: "Retour à la ligne après un nombre de caractères",
+        description:
+          "Insérez des sauts de ligne à 72, 80 caractères ou à la limite de votre choix. Coupez entre les mots, reformatez les paragraphes et copiez ou téléchargez le texte.",
+      },
+      he: {
+        name: "גלישת טקסט לפי מספר תווים",
+        description:
+          "הוסיפו מעברי שורה אחרי 72 או 80 תווים או לפי מגבלה לבחירתכם. שברו שורות בין מילים, סדרו מחדש פסקאות והעתיקו או הורידו את הטקסט.",
+      },
+      hi: {
+        name: "अक्षरों की संख्या के अनुसार टेक्स्ट रैप करें",
+        description:
+          "हर लाइन में 72, 80 या अपनी पसंद की संख्या में अक्षर रखें। शब्दों के बीच लाइन ब्रेक लगाएँ, पैराग्राफ़ की लाइनें दोबारा व्यवस्थित करें और टेक्स्ट कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Atur Panjang Baris Teks",
+        description:
+          "Sisipkan pemisah baris dengan batas 72, 80, atau jumlah karakter pilihan Anda. Pindah baris di antara kata, atur ulang paragraf, lalu salin atau unduh teks.",
+      },
+      it: {
+        name: "Testo a capo per numero di caratteri",
+        description:
+          "Inserisci interruzioni di riga a 72, 80 o al numero di caratteri che preferisci. Vai a capo tra le parole, riformatta i paragrafi e copia o scarica il testo.",
+      },
+      ja: {
+        name: "指定文字数で改行するツール",
+        description:
+          "1 行を 72 文字、80 文字など好きな文字数に設定してテキストに改行を挿入。単語の区切りで折り返したり段落内の改行を整えたりして、結果をコピーまたは TXT で保存できます。",
+      },
+      ko: {
+        name: "글자 수에 맞춰 줄바꿈",
+        description:
+          "한 줄을 72자, 80자 또는 원하는 글자 수로 제한하고 줄바꿈을 삽입하세요. 단어 사이에서 줄을 바꾸고 문단을 다시 정리한 뒤 텍스트를 복사하거나 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Tetapkan Panjang Baris Teks",
+        description:
+          "Sisipkan pemisah baris pada had 72, 80 atau bilangan aksara pilihan anda. Mulakan baris baharu antara perkataan, susun semula perenggan dan salin atau muat turun teks.",
+      },
+      nl: {
+        name: "Tekst afbreken op aantal tekens",
+        description:
+          "Voeg vaste regeleinden toe bij 72, 80 of een zelfgekozen aantal tekens per regel. Breek af tussen woorden, deel alinea’s opnieuw in en kopieer of download de tekst.",
+      },
+      no: {
+        name: "Bryt tekst etter antall tegn",
+        description:
+          "Sett inn faste linjeskift ved 72, 80 eller et valgfritt antall tegn per linje. Bryt mellom ord, tilpass avsnitt og kopier eller last ned teksten.",
+      },
+      pl: {
+        name: "Zawijanie tekstu według liczby znaków",
+        description:
+          "Wstaw podziały wierszy z limitem 72, 80 lub innej liczby znaków. Zawijaj tekst między słowami, sformatuj akapity na nowo i skopiuj lub pobierz tekst.",
+      },
+      pt: {
+        name: "Quebra de linha por número de caracteres",
+        description:
+          "Insira quebras de linha com limite de 72, 80 ou outro número de caracteres. Quebre entre palavras, reformate os parágrafos e copie ou baixe o texto.",
+      },
+      ru: {
+        name: "Перенос строк по числу символов",
+        description:
+          "Задайте 72, 80 или другое число символов в строке. Вставьте переносы между словами, заново разбейте абзацы на строки и скопируйте или скачайте текст.",
+      },
+      sv: {
+        name: "Radbryt text efter antal tecken",
+        description:
+          "Infoga fasta radbrytningar vid 72, 80 eller valfritt antal tecken per rad. Bryt mellan ord, formatera om stycken och kopiera eller ladda ner texten.",
+      },
+      th: {
+        name: "ตัดบรรทัดตามจำนวนตัวอักษร",
+        description:
+          "ขึ้นบรรทัดใหม่ที่ 72 หรือ 80 ตัวอักษรต่อบรรทัด หรือตั้งจำนวนเอง ตัดบรรทัดระหว่างคำ จัดบรรทัดในย่อหน้าใหม่ แล้วคัดลอกหรือดาวน์โหลดข้อความ",
+      },
+      tr: {
+        name: "Karakter Sayısına Göre Satır Kaydırma",
+        description:
+          "Satır başına 72, 80 veya seçtiğiniz sayıda karakter sınırıyla satır sonları ekleyin. Kelimeler arasında satırları bölün, paragrafları düzenleyin ve metni kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Ngắt dòng theo số ký tự",
+        description:
+          "Chèn dấu ngắt dòng theo giới hạn 72, 80 hoặc số ký tự tùy chọn mỗi dòng. Ngắt giữa các từ, dàn lại đoạn văn rồi sao chép hoặc tải văn bản xuống.",
+      },
+      "zh-CN": {
+        name: "按字数自动换行",
+        description:
+          "按每行 72、80 或自定义字符数插入换行符，优先在单词之间换行。可合并段落内的旧换行后重新排版，复制结果或下载 TXT 纯文本。",
+      },
+      "zh-TW": {
+        name: "依字數自動換行",
+        description:
+          "設定每行 72、80 或自訂字元數，優先在單字之間插入換行符號。可合併段落內的舊換行後重新排版，複製結果或下載 TXT 純文字檔。",
+      },
+    },
+  },
+  {
     slug: "textgrid-editor",
     category: "audio",
     icon: "audio-lines",

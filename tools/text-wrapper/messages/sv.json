@@ -1,0 +1,19 @@
+{
+  "source": "Ursprunglig text",
+  "paste": "Klistra in ett meddelande, ett utkast eller en commitbeskrivning",
+  "sample": "Kursen börjar klockan tio på lördag. Ta med ett anteckningsblock och en penna. Vi ordnar allt material till eftermiddagspasset.\n\nMöt oss i receptionen\nnär du kommer.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "width": "Tecken per rad",
+  "reflow": "Slå ihop rader inom stycken med mellanslag",
+  "split": "Dela ord som är längre än gränsen",
+  "result": "Radbruten text",
+  "preview": "Här visas texten med fasta radbrytningar",
+  "count": "Rader: {lines} · Längsta rad: {longest}",
+  "invalid": "Ange ett heltal från 1 till 10000.",
+  "tooLong": "Använd högst 100 000 UTF-16-kodenheter.",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "download": "Ladda ner TXT"
+}

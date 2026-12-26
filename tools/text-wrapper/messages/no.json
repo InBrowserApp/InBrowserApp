@@ -1,0 +1,19 @@
+{
+  "source": "Opprinnelig tekst",
+  "paste": "Lim inn en melding, et utkast eller en commit-beskrivelse",
+  "sample": "Kurset starter klokken ti på lørdag. Ta med en notatbok og en penn. Vi sørger for alt utstyret dere trenger til økten på ettermiddagen.\n\nMøt oss i resepsjonen\nnår du kommer.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "width": "Tegn per linje",
+  "reflow": "Slå sammen linjer i avsnitt med mellomrom",
+  "split": "Del ord som er lengre enn grensen",
+  "result": "Tekst med linjeskift",
+  "preview": "Teksten med faste linjeskift vises her",
+  "count": "Linjer: {lines} · Lengste linje: {longest}",
+  "invalid": "Skriv inn et heltall fra 1 til 10000.",
+  "tooLong": "Bruk maksimalt 100 000 UTF-16-kodeenheter.",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "download": "Last ned TXT"
+}

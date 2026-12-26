@@ -5693,6 +5693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "Tekst afbreken op aantal tekens",
+    slug: "text-wrapper",
+  },
+  {
     category: "audio",
     name: "TextGrid-editor",
     slug: "textgrid-editor",

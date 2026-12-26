@@ -1,0 +1,19 @@
+{
+  "source": "Original text",
+  "paste": "Paste a message, draft or commit description",
+  "sample": "The workshop starts at ten on Saturday. Please bring a notebook and a pen. We will provide all the materials for the afternoon session.\n\nMeet us at the front desk\nwhen you arrive.",
+  "example": "Try example",
+  "clear": "Clear",
+  "width": "Characters per line",
+  "reflow": "Join lines within paragraphs with spaces",
+  "split": "Split words longer than the limit",
+  "result": "Wrapped text",
+  "preview": "Lines with hard breaks will appear here",
+  "count": "Lines: {lines} · Longest: {longest}",
+  "invalid": "Enter a whole number from 1 to 10000.",
+  "tooLong": "Use up to 100,000 UTF-16 code units.",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "download": "Download TXT"
+}

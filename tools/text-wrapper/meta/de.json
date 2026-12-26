@@ -1,0 +1,4 @@
+{
+  "name": "Text nach Zeichenanzahl umbrechen",
+  "description": "Füge feste Zeilenumbrüche bei 72, 80 oder einer eigenen Zeichenanzahl ein. Brich an Wortgrenzen um, formatiere Absätze neu und kopiere oder speichere den Text."
+}

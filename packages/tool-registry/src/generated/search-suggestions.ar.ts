@@ -5693,6 +5693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "التفاف النص حسب عدد الأحرف",
+    slug: "text-wrapper",
+  },
+  {
     category: "audio",
     name: "محرّر TextGrid",
     slug: "textgrid-editor",

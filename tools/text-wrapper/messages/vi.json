@@ -1,0 +1,19 @@
+{
+  "source": "Văn bản gốc",
+  "paste": "Dán tin nhắn, bản nháp hoặc mô tả commit",
+  "sample": "Buổi thực hành bắt đầu lúc mười giờ sáng thứ Bảy. Bạn nhớ mang theo sổ và bút. Chúng tôi sẽ chuẩn bị mọi vật liệu cần thiết cho buổi chiều.\n\nKhi đến nơi,\nbạn hãy gặp chúng tôi ở quầy lễ tân.",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "width": "Số ký tự mỗi dòng",
+  "reflow": "Nối các dòng trong đoạn bằng dấu cách",
+  "split": "Tách từ dài quá giới hạn",
+  "result": "Văn bản đã ngắt dòng",
+  "preview": "Văn bản có dấu ngắt dòng sẽ xuất hiện ở đây",
+  "count": "Số dòng: {lines} · Dòng dài nhất: {longest}",
+  "invalid": "Nhập số nguyên từ 1 đến 10000.",
+  "tooLong": "Tối đa 100.000 đơn vị mã UTF-16.",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Không sao chép được",
+  "download": "Tải TXT"
+}

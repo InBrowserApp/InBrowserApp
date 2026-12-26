@@ -1,0 +1,19 @@
+{
+  "source": "Özgün metin",
+  "paste": "Bir ileti, taslak veya commit açıklaması yapıştırın",
+  "sample": "Atölye cumartesi günü saat onda başlayacak. Lütfen bir defter ve kalem getirin. Öğleden sonraki etkinlik için tüm malzemeleri biz sağlayacağız.\n\nGeldiğinizde bizi\ndanışma masasında bulabilirsiniz.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "width": "Satır başına karakter",
+  "reflow": "Paragraf içindeki satırları boşlukla birleştir",
+  "split": "Sınırı aşan kelimeleri böl",
+  "result": "Satırlara ayrılmış metin",
+  "preview": "Satır sonları eklenmiş metin burada görünecek",
+  "count": "Satır: {lines} · En uzun satır: {longest}",
+  "invalid": "1 ile 10000 arasında bir tam sayı girin.",
+  "tooLong": "En fazla 100.000 UTF-16 kod birimi kullanın.",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "download": "TXT indir"
+}

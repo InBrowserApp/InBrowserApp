@@ -1,0 +1,19 @@
+{
+  "source": "Teks asal",
+  "paste": "Tampal mesej, draf atau penerangan komit",
+  "sample": "Bengkel bermula pada hari Sabtu pukul sepuluh pagi. Sila bawa buku nota dan pen. Kami akan menyediakan semua bahan untuk sesi petang.\n\nJumpa kami di kaunter pendaftaran\napabila anda tiba.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "width": "Aksara setiap baris",
+  "reflow": "Gabungkan baris dalam perenggan dengan ruang",
+  "split": "Pisahkan perkataan yang melebihi had",
+  "result": "Teks selepas pemformatan",
+  "preview": "Teks dengan pemisah baris akan dipaparkan di sini",
+  "count": "Baris: {lines} · Terpanjang: {longest}",
+  "invalid": "Masukkan nombor bulat dari 1 hingga 10000.",
+  "tooLong": "Gunakan maksimum 100,000 unit kod UTF-16.",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Muat turun TXT"
+}

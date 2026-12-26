@@ -5693,6 +5693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "Retour à la ligne après un nombre de caractères",
+    slug: "text-wrapper",
+  },
+  {
     category: "audio",
     name: "Éditeur TextGrid",
     slug: "textgrid-editor",

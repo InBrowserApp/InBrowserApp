@@ -5693,6 +5693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "ตัดบรรทัดตามจำนวนตัวอักษร",
+    slug: "text-wrapper",
+  },
+  {
     category: "audio",
     name: "เครื่องมือแก้ไข TextGrid",
     slug: "textgrid-editor",

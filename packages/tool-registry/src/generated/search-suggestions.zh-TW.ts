@@ -5693,6 +5693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "依字數自動換行",
+    slug: "text-wrapper",
+  },
+  {
     category: "audio",
     name: "TextGrid 編輯器",
     slug: "textgrid-editor",
