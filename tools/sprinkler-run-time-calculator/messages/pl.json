@@ -1,0 +1,23 @@
+{
+  "test": "Test zraszaczy",
+  "duration": "Czas testu (minuty)",
+  "depths": "Głębokość wody w każdym pojemniku",
+  "hint": "We wszystkich wartościach użyj mm albo cali. Oddziel odczyty spacjami lub nowymi wierszami. Uwzględnij zera.",
+  "target": "Docelowa głębokość wody",
+  "cycles": "Cykle podlewania",
+  "results": "Łączny czas pracy",
+  "each": "Na cykl",
+  "count": "Liczba zmierzonych pojemników",
+  "average": "Średnia głębokość",
+  "range": "Od najniższej do najwyższej",
+  "rate": "Głębokość na godzinę",
+  "units": "Głębokości mają jednostkę danych wejściowych. Czas pracy nie obejmuje przerw.",
+  "dry": "Co najmniej jeden pojemnik pozostał suchy. Sprawdź pokrycie zraszaczy przed wydłużeniem czasu.",
+  "zero": "Wszystkie pojemniki są suche. Sprawdź zraszacze i powtórz test.",
+  "invalid": "Sprawdź wiersz {line}. Wpisz zero lub dodatnią głębokość dla każdego pojemnika.",
+  "positive": "Wpisz liczbę większą od zera.",
+  "whole": "Wpisz liczbę całkowitą nie mniejszą niż 1.",
+  "empty": "Wpisz czas testu, odczyty pojemników i docelową głębokość wody.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść"
+}

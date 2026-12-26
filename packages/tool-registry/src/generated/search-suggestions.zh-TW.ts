@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aba-routing-number-validator",
   },
   {
+    category: "finance",
+    name: "ABC 庫存分析",
+    slug: "abc-inventory-analysis",
+  },
+  {
     category: "music",
     name: "ABC 記譜預覽器",
     slug: "abc-notation-previewer",
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cbz-to-pdf-converter",
   },
   {
+    category: "video",
+    name: "監視錄影儲存空間計算機",
+    slug: "cctv-storage-calculator",
+  },
+  {
     category: "network",
     name: "X.509 憑證與公開金鑰解析器",
     slug: "certificate-public-key-parser",
@@ -1381,6 +1391,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "CSV 轉 JSON 轉換器",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "geo",
+    name: "CSV 轉 KML 轉換器",
+    slug: "csv-to-kml-converter",
   },
   {
     category: "spreadsheet",
@@ -5496,6 +5511,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Excel 與 Apple Numbers 資料匯出工具",
     slug: "spreadsheet-data-export",
+  },
+  {
+    category: "math",
+    name: "灑水器運轉時間計算機",
+    slug: "sprinkler-run-time-calculator",
   },
   {
     category: "image",

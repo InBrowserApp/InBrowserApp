@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aba-routing-number-validator",
   },
   {
+    category: "finance",
+    name: "在庫管理の ABC 分析",
+    slug: "abc-inventory-analysis",
+  },
+  {
     category: "music",
     name: "ABC 記譜プレビューアー",
     slug: "abc-notation-previewer",
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cbz-to-pdf-converter",
   },
   {
+    category: "video",
+    name: "防犯カメラ録画容量計算ツール",
+    slug: "cctv-storage-calculator",
+  },
+  {
     category: "network",
     name: "X.509証明書・公開鍵パーサー",
     slug: "certificate-public-key-parser",
@@ -1381,6 +1391,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "CSV → JSON 変換",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "geo",
+    name: "CSVからKMLへの変換",
+    slug: "csv-to-kml-converter",
   },
   {
     category: "spreadsheet",
@@ -5496,6 +5511,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Excel・Apple Numbersデータ出力",
     slug: "spreadsheet-data-export",
+  },
+  {
+    category: "math",
+    name: "スプリンクラー運転時間計算機",
+    slug: "sprinkler-run-time-calculator",
   },
   {
     category: "image",

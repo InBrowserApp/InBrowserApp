@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aba-routing-number-validator",
   },
   {
+    category: "finance",
+    name: "ABC इन्वेंटरी विश्लेषण",
+    slug: "abc-inventory-analysis",
+  },
+  {
     category: "music",
     name: "ABC नोटेशन प्रीव्यूअर",
     slug: "abc-notation-previewer",
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cbz-to-pdf-converter",
   },
   {
+    category: "video",
+    name: "CCTV स्टोरेज कैलकुलेटर",
+    slug: "cctv-storage-calculator",
+  },
+  {
     category: "network",
     name: "X.509 Certificate और Public Key Parser",
     slug: "certificate-public-key-parser",
@@ -1381,6 +1391,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "CSV → JSON परिवर्तक",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "geo",
+    name: "CSV से KML कन्वर्टर",
+    slug: "csv-to-kml-converter",
   },
   {
     category: "spreadsheet",
@@ -5496,6 +5511,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Excel और Apple Numbers डेटा एक्सपोर्टर",
     slug: "spreadsheet-data-export",
+  },
+  {
+    category: "math",
+    name: "स्प्रिंकलर चलाने का समय कैलकुलेटर",
+    slug: "sprinkler-run-time-calculator",
   },
   {
     category: "image",

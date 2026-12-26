@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo dello spazio per la videosorveglianza",
+  "description": "Stima lo spazio richiesto dalle telecamere e i giorni di registrazione disponibili su NVR o DVR usando bitrate medio e ore giornaliere."
+}

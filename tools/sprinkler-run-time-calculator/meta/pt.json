@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de tempo de irrigação",
+  "description": "Calcule o tempo de irrigação com um teste de recipientes, os minutos por ciclo e a precipitação em mm ou polegadas por hora."
+}

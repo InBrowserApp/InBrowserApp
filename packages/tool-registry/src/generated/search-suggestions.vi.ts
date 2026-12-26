@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aba-routing-number-validator",
   },
   {
+    category: "finance",
+    name: "Phân tích ABC hàng tồn kho",
+    slug: "abc-inventory-analysis",
+  },
+  {
     category: "music",
     name: "Trình xem trước ký âm ABC",
     slug: "abc-notation-previewer",
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cbz-to-pdf-converter",
   },
   {
+    category: "video",
+    name: "Công cụ tính dung lượng lưu trữ CCTV",
+    slug: "cctv-storage-calculator",
+  },
+  {
     category: "network",
     name: "Trình phân tích chứng chỉ X.509 & khóa công khai",
     slug: "certificate-public-key-parser",
@@ -1381,6 +1391,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Trình chuyển CSV → JSON",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "geo",
+    name: "Chuyển CSV sang KML",
+    slug: "csv-to-kml-converter",
   },
   {
     category: "spreadsheet",
@@ -5496,6 +5511,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Công cụ xuất dữ liệu Excel và Apple Numbers",
     slug: "spreadsheet-data-export",
+  },
+  {
+    category: "math",
+    name: "Công cụ tính thời gian tưới phun",
+    slug: "sprinkler-run-time-calculator",
   },
   {
     category: "image",

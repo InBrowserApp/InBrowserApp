@@ -1,0 +1,21 @@
+{
+  "cameras": "Número de cámaras",
+  "rate": "Tasa de bits media por cámara (Mbps)",
+  "hours": "Horas de grabación al día",
+  "days": "Días de conservación",
+  "capacity": "Almacenamiento utilizable (TB, opcional)",
+  "hint": "Usa 24 horas para grabación continua. Para eventos de movimiento, introduce las horas medias realmente grabadas al día.",
+  "reset": "Restablecer ejemplo",
+  "required": "Almacenamiento necesario (TB)",
+  "combined": "Tasa de bits combinada (Mbps)",
+  "daily": "Almacenamiento diario (GB)",
+  "retention": "Días de grabación disponibles",
+  "note": "Las estimaciones usan unidades decimales. Reserva espacio adicional para tasas variables y sobrecarga del grabador.",
+  "empty": "Introduce cámaras, tasa de bits, horas y días.",
+  "positive": "Introduce un número mayor que cero.",
+  "whole": "Introduce un número entero positivo.",
+  "hoursError": "Introduce más de 0 y como máximo 24 horas.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

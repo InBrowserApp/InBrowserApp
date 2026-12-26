@@ -1,6 +1,7 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test } from "vitest"
-import { parse, convert, type Kind } from "./core/convert"
+import { parse } from "@workspace/record-csv/coordinates"
+import { convert, type Kind } from "./core/convert"
 import Converter from "./client"
 import m from "./messages/en.json"
 afterEach(cleanup)
@@ -65,6 +66,10 @@ test("rejects partial exports and reports the first bad record", () => {
     expect(run("lat,lon,ele,time\n1,2,,\n" + record)).toEqual({ error, row: 3 })
   }
   expect(run("lat,lon\n\n0,181")).toEqual({ error: "badLon", row: 3 })
+  expect(run("lat,lon,time\n1,2,bad\n91,3,")).toEqual({
+    error: "badTime",
+    row: 2,
+  })
   expect(run("lat,lon").error).toBe("empty")
   const t = parse("a,b\n1,2", m, ",", true).table!
   for (const [latitude, longitude] of [

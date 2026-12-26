@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aba-routing-number-validator",
   },
   {
+    category: "finance",
+    name: "ABC-analyse av lager",
+    slug: "abc-inventory-analysis",
+  },
+  {
     category: "music",
     name: "Forhåndsviser for ABC-notasjon",
     slug: "abc-notation-previewer",
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cbz-to-pdf-converter",
   },
   {
+    category: "video",
+    name: "Lagringskalkulator for overvåkingskameraer",
+    slug: "cctv-storage-calculator",
+  },
+  {
     category: "network",
     name: "Parser for X.509-sertifikater og offentlige nøkler",
     slug: "certificate-public-key-parser",
@@ -1381,6 +1391,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "CSV → JSON-omformer",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "geo",
+    name: "CSV til KML",
+    slug: "csv-to-kml-converter",
   },
   {
     category: "spreadsheet",
@@ -5496,6 +5511,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Eksporter data fra Excel og Apple Numbers",
     slug: "spreadsheet-data-export",
+  },
+  {
+    category: "math",
+    name: "Kalkulator for vannsprederens driftstid",
+    slug: "sprinkler-run-time-calculator",
   },
   {
     category: "image",

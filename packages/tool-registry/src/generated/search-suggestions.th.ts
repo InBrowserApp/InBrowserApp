@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aba-routing-number-validator",
   },
   {
+    category: "finance",
+    name: "การวิเคราะห์สินค้าคงคลังแบบ ABC",
+    slug: "abc-inventory-analysis",
+  },
+  {
     category: "music",
     name: "โปรแกรมดูตัวอย่างโน้ต ABC",
     slug: "abc-notation-previewer",
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cbz-to-pdf-converter",
   },
   {
+    category: "video",
+    name: "เครื่องคำนวณพื้นที่เก็บข้อมูลกล้องวงจรปิด",
+    slug: "cctv-storage-calculator",
+  },
+  {
     category: "network",
     name: "ตัวแยกวิเคราะห์ใบรับรอง X.509 และกุญแจสาธารณะ",
     slug: "certificate-public-key-parser",
@@ -1381,6 +1391,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "ตัวแปลง CSV → JSON",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "geo",
+    name: "แปลง CSV เป็น KML",
+    slug: "csv-to-kml-converter",
   },
   {
     category: "spreadsheet",
@@ -5496,6 +5511,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "ส่งออกข้อมูล Excel และ Apple Numbers",
     slug: "spreadsheet-data-export",
+  },
+  {
+    category: "math",
+    name: "เครื่องคำนวณเวลาสปริงเกลอร์",
+    slug: "sprinkler-run-time-calculator",
   },
   {
     category: "image",

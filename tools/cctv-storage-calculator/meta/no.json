@@ -1,0 +1,4 @@
+{
+  "name": "Lagringskalkulator for overvåkingskameraer",
+  "description": "Beregn anslått lagringsbehov for kameraer og hvor mange dager opptak som får plass på en NVR eller DVR, ut fra gjennomsnittlig bithastighet og opptakstid per dag."
+}

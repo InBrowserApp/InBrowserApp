@@ -1,0 +1,23 @@
+{
+  "test": "Sprinkler test",
+  "duration": "Test time (minutes)",
+  "depths": "Water depth in each cup",
+  "hint": "Use mm or inches throughout. Separate readings with spaces or line breaks. Include zeros.",
+  "target": "Depth to apply",
+  "cycles": "Watering cycles",
+  "results": "Total run time",
+  "each": "Per cycle",
+  "count": "Cups measured",
+  "average": "Average depth",
+  "range": "Lowest to highest",
+  "rate": "Depth per hour",
+  "units": "Depths use your input unit. Run time excludes pauses.",
+  "dry": "At least one cup stayed dry. Check sprinkler coverage before increasing the time.",
+  "zero": "All cups are dry. Check the sprinklers and repeat the test.",
+  "invalid": "Check line {line}. Enter zero or a positive depth for each cup.",
+  "positive": "Enter a number greater than zero.",
+  "whole": "Enter a whole number of at least 1.",
+  "empty": "Enter the test time, cup readings and desired water depth.",
+  "example": "Load example",
+  "clear": "Clear"
+}

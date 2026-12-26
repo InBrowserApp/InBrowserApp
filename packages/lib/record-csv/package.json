@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "exports": {
+    "./coordinates": "./src/coordinates.ts",
     "./preview": "./src/preview.ts",
     ".": "./src/index.ts",
     "./record-endings": "./src/record-endings.ts",

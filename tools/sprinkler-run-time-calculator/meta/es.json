@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de tiempo de riego",
+  "description": "Calcula el tiempo de riego con una prueba de recipientes, los minutos por ciclo y la precipitación en mm o pulgadas por hora."
+}

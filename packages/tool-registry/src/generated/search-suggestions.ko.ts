@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aba-routing-number-validator",
   },
   {
+    category: "finance",
+    name: "ABC 재고 분석",
+    slug: "abc-inventory-analysis",
+  },
+  {
     category: "music",
     name: "ABC 기보법 미리보기",
     slug: "abc-notation-previewer",
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cbz-to-pdf-converter",
   },
   {
+    category: "video",
+    name: "CCTV 저장 용량 계산기",
+    slug: "cctv-storage-calculator",
+  },
+  {
     category: "network",
     name: "X.509 인증서 및 공개 키 파서",
     slug: "certificate-public-key-parser",
@@ -1381,6 +1391,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "CSV → JSON 변환기",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "geo",
+    name: "CSV를 KML로 변환",
+    slug: "csv-to-kml-converter",
   },
   {
     category: "spreadsheet",
@@ -5496,6 +5511,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Excel 및 Apple Numbers 데이터 내보내기",
     slug: "spreadsheet-data-export",
+  },
+  {
+    category: "math",
+    name: "스프링클러 작동 시간 계산기",
+    slug: "sprinkler-run-time-calculator",
   },
   {
     category: "image",

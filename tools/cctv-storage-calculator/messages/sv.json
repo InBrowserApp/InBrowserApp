@@ -1,0 +1,21 @@
+{
+  "cameras": "Antal kameror",
+  "rate": "Genomsnittlig bithastighet per kamera (Mbps)",
+  "hours": "Inspelningstimmar per dag",
+  "days": "Antal dagar att spara",
+  "capacity": "Användbar lagring (TB, valfritt)",
+  "hint": "Använd 24 timmar för kontinuerlig inspelning. För rörelsehändelser anger du genomsnittligt antal timmar som faktiskt spelas in per dag.",
+  "reset": "Återställ exempel",
+  "required": "Lagring som behövs (TB)",
+  "combined": "Sammanlagd bithastighet (Mbps)",
+  "daily": "Lagring per dag (GB)",
+  "retention": "Lagringstid (dagar)",
+  "note": "Uppskattningarna använder decimala lagringsenheter. Avsätt extra utrymme för variabel bithastighet och inspelarens overhead.",
+  "empty": "Ange antal kameror, bithastighet, timmar och dagar.",
+  "positive": "Ange ett tal större än noll.",
+  "whole": "Ange ett positivt heltal.",
+  "hoursError": "Ange mer än 0 och högst 24 timmar.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

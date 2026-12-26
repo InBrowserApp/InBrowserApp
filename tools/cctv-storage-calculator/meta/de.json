@@ -1,0 +1,4 @@
+{
+  "name": "Speicherrechner für Überwachungskameras",
+  "description": "Schätze den Speicherbedarf deiner Überwachungskameras und die Aufbewahrungsdauer auf einem NVR oder DVR anhand mittlerer Bitrate und täglicher Aufnahmezeit."
+}

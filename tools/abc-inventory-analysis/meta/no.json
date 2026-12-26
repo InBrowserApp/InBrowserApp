@@ -1,0 +1,4 @@
+{
+  "name": "ABC-analyse av lager",
+  "description": "Klassifiser SKU-er som A, B eller C etter forbruksverdi. Lim inn regnearkrader, juster kumulative prosentmål og eksporter den rangerte lagerlisten som CSV."
+}

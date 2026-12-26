@@ -35,7 +35,7 @@ const Intro = resolveLocale<AstroComponentFactory>(
 <style is:global>
   /* Chromium can spend seconds traversing closed disclosures when selecting
      thousands of lines. Skip their contents only on this tool page. */
-  body:has([data-gpx-editor]) details:not([open])::details-content {
+  body:has([data-coordinate-csv-editor]) details:not([open])::details-content {
     display: none;
   }
 </style>

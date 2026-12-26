@@ -1,0 +1,21 @@
+{
+  "cameras": "Số camera",
+  "rate": "Bitrate trung bình mỗi camera (Mbps)",
+  "hours": "Giờ ghi mỗi ngày",
+  "days": "Số ngày giữ bản ghi",
+  "capacity": "Dung lượng sử dụng được (TB, tùy chọn)",
+  "hint": "Dùng 24 giờ để ghi liên tục. Với sự kiện chuyển động, nhập số giờ thực ghi trung bình mỗi ngày.",
+  "reset": "Đặt lại ví dụ",
+  "required": "Dung lượng cần (TB)",
+  "combined": "Bitrate tổng (Mbps)",
+  "daily": "Dung lượng mỗi ngày (GB)",
+  "retention": "Số ngày lưu được",
+  "note": "Ước tính dùng đơn vị thập phân. Dự phòng cho bitrate thay đổi và phần dung lượng đầu ghi sử dụng.",
+  "empty": "Nhập số camera, bitrate, giờ và ngày.",
+  "positive": "Nhập số lớn hơn 0.",
+  "whole": "Nhập số nguyên dương.",
+  "hoursError": "Nhập số giờ lớn hơn 0 và tối đa 24.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

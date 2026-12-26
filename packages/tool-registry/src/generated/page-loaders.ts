@@ -21,6 +21,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/ab-test-significance-calculator/page"),
   "aba-routing-number-validator": () =>
     import("@tool/aba-routing-number-validator/page"),
+  "abc-inventory-analysis": () => import("@tool/abc-inventory-analysis/page"),
   "abc-notation-previewer": () => import("@tool/abc-notation-previewer/page"),
   "abc-notation-to-image-converter": () =>
     import("@tool/abc-notation-to-image-converter/page"),
@@ -236,6 +237,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cbz-reader": () => import("@tool/cbz-reader/page"),
   "cbz-to-epub-converter": () => import("@tool/cbz-to-epub-converter/page"),
   "cbz-to-pdf-converter": () => import("@tool/cbz-to-pdf-converter/page"),
+  "cctv-storage-calculator": () => import("@tool/cctv-storage-calculator/page"),
   "certificate-public-key-parser": () =>
     import("@tool/certificate-public-key-parser/page"),
   "chd-to-bin-cue-converter": () =>
@@ -363,6 +365,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "csv-to-html-table-converter": () =>
     import("@tool/csv-to-html-table-converter/page"),
   "csv-to-json-converter": () => import("@tool/csv-to-json-converter/page"),
+  "csv-to-kml-converter": () => import("@tool/csv-to-kml-converter/page"),
   "csv-to-ofx-converter": () => import("@tool/csv-to-ofx-converter/page"),
   "csv-to-parquet-converter": () =>
     import("@tool/csv-to-parquet-converter/page"),
@@ -1396,6 +1399,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "spf-record-validator": () => import("@tool/spf-record-validator/page"),
   "split-pdf-pages-in-half": () => import("@tool/split-pdf-pages-in-half/page"),
   "spreadsheet-data-export": () => import("@tool/spreadsheet-data-export/page"),
+  "sprinkler-run-time-calculator": () =>
+    import("@tool/sprinkler-run-time-calculator/page"),
   "sprite-sheet-tool": () => import("@tool/sprite-sheet-tool/page"),
   "sql-formatter-and-linter": () =>
     import("@tool/sql-formatter-and-linter/page"),

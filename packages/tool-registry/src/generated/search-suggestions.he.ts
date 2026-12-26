@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aba-routing-number-validator",
   },
   {
+    category: "finance",
+    name: "ניתוח ABC של המלאי",
+    slug: "abc-inventory-analysis",
+  },
+  {
     category: "music",
     name: "תצוגה מקדימה של תיווי ABC",
     slug: "abc-notation-previewer",
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cbz-to-pdf-converter",
   },
   {
+    category: "video",
+    name: "מחשבון אחסון למצלמות אבטחה",
+    slug: "cctv-storage-calculator",
+  },
+  {
     category: "network",
     name: "מנתח אישורי X.509 ומפתחות ציבוריים",
     slug: "certificate-public-key-parser",
@@ -1381,6 +1391,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "ממיר CSV → JSON",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "geo",
+    name: "ממיר CSV ל־KML",
+    slug: "csv-to-kml-converter",
   },
   {
     category: "spreadsheet",
@@ -5496,6 +5511,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "ייצוא נתונים מ־Excel ו־Apple Numbers",
     slug: "spreadsheet-data-export",
+  },
+  {
+    category: "math",
+    name: "מחשבון זמן הפעלת ממטרות",
+    slug: "sprinkler-run-time-calculator",
   },
   {
     category: "image",

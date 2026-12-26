@@ -1,0 +1,21 @@
+{
+  "cameras": "Kamera sayısı",
+  "rate": "Kamera başına ortalama bit hızı (Mbps)",
+  "hours": "Günlük kayıt saati",
+  "days": "Kayıt saklama süresi (gün)",
+  "capacity": "Kullanılabilir depolama (TB, isteğe bağlı)",
+  "hint": "Sürekli kayıt için 24 saat girin. Hareket olayları için her gün gerçekte kaydedilen ortalama saatleri girin.",
+  "reset": "Örneği sıfırla",
+  "required": "Gerekli depolama (TB)",
+  "combined": "Toplam bit hızı (Mbps)",
+  "daily": "Günlük depolama (GB)",
+  "retention": "Kayıt saklama süresi (gün)",
+  "note": "Tahminlerde ondalık depolama birimleri kullanılır. Değişken bit hızı ve kayıt cihazı ek yükü için ek alan bırakın.",
+  "empty": "Kamera sayısını, bit hızını, saati ve günü girin.",
+  "positive": "Sıfırdan büyük bir sayı girin.",
+  "whole": "Pozitif bir tam sayı girin.",
+  "hoursError": "0’dan büyük ve en fazla 24 saat girin.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

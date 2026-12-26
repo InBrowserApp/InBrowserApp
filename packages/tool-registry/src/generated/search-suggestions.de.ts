@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aba-routing-number-validator",
   },
   {
+    category: "finance",
+    name: "ABC-Analyse für den Lagerbestand",
+    slug: "abc-inventory-analysis",
+  },
+  {
     category: "music",
     name: "Vorschau für ABC-Notation",
     slug: "abc-notation-previewer",
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cbz-to-pdf-converter",
   },
   {
+    category: "video",
+    name: "Speicherrechner für Überwachungskameras",
+    slug: "cctv-storage-calculator",
+  },
+  {
     category: "network",
     name: "Parser für X.509-Zertifikate und öffentliche Schlüssel",
     slug: "certificate-public-key-parser",
@@ -1381,6 +1391,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "CSV → JSON Konverter",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "geo",
+    name: "CSV in KML umwandeln",
+    slug: "csv-to-kml-converter",
   },
   {
     category: "spreadsheet",
@@ -5496,6 +5511,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Daten aus Excel und Apple Numbers exportieren",
     slug: "spreadsheet-data-export",
+  },
+  {
+    category: "math",
+    name: "Beregnungsdauer-Rechner",
+    slug: "sprinkler-run-time-calculator",
   },
   {
     category: "image",

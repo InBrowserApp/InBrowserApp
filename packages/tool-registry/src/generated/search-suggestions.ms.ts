@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aba-routing-number-validator",
   },
   {
+    category: "finance",
+    name: "Analisis ABC Inventori",
+    slug: "abc-inventory-analysis",
+  },
+  {
     category: "music",
     name: "Pratonton Notasi ABC",
     slug: "abc-notation-previewer",
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cbz-to-pdf-converter",
   },
   {
+    category: "video",
+    name: "Kalkulator Storan CCTV",
+    slug: "cctv-storage-calculator",
+  },
+  {
     category: "network",
     name: "Penghurai Sijil X.509 & Kunci Awam",
     slug: "certificate-public-key-parser",
@@ -1381,6 +1391,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Penukar CSV → JSON",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "geo",
+    name: "Penukar CSV kepada KML",
+    slug: "csv-to-kml-converter",
   },
   {
     category: "spreadsheet",
@@ -5496,6 +5511,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Pengeksport Data Excel dan Apple Numbers",
     slug: "spreadsheet-data-export",
+  },
+  {
+    category: "math",
+    name: "Kalkulator Tempoh Siraman",
+    slug: "sprinkler-run-time-calculator",
   },
   {
     category: "image",

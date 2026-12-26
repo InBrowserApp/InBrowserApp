@@ -1198,6 +1198,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "abc-inventory-analysis",
+    language: "ar",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "de",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "en",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "es",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "fr",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "he",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "hi",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "id",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "it",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "ja",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "ko",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "ms",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "nl",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "no",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "pl",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "pt",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "ru",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "sv",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "th",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "tr",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "vi",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "zh-CN",
+  },
+  {
+    slug: "abc-inventory-analysis",
+    language: "zh-TW",
+  },
+  {
     slug: "abc-notation-previewer",
     language: "ar",
   },
@@ -16838,6 +16930,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cctv-storage-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "de",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "en",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "es",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "he",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "id",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "it",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "no",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "th",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cctv-storage-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "certificate-public-key-parser",
     language: "ar",
   },
@@ -25391,6 +25575,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "csv-to-json-converter",
+    language: "zh-TW",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "ar",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "de",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "en",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "es",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "fr",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "he",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "hi",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "id",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "it",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "ja",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "ko",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "ms",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "nl",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "no",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "pl",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "pt",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "ru",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "sv",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "th",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "tr",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "vi",
+  },
+  {
+    slug: "csv-to-kml-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-to-kml-converter",
     language: "zh-TW",
   },
   {
@@ -101107,6 +101383,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "spreadsheet-data-export",
+    language: "zh-TW",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "ar",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "de",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "en",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "es",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "fr",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "he",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "hi",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "id",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "it",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "ja",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "ko",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "ms",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "nl",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "no",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "pl",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "pt",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "ru",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "sv",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "th",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "tr",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "vi",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
     language: "zh-TW",
   },
   {

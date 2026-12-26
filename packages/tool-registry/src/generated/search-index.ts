@@ -1705,6 +1705,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "abc-inventory-analysis",
+    category: "finance",
+    icon: "list-ordered",
+    tags: [
+      "ABC inventory analysis",
+      "ABC classification",
+      "annual consumption value",
+      "SKU ranking",
+      "Pareto",
+      "inventory management",
+      "cycle counting",
+    ],
+    locales: {
+      ar: {
+        name: "تحليل ABC للمخزون",
+        description:
+          "صنّف الأصناف إلى A وB وC حسب قيمة الاستهلاك. الصق صفوف جدول بيانات واضبط النسب التراكمية المستهدفة وصدّر قائمة المخزون المرتبة بصيغة CSV.",
+      },
+      de: {
+        name: "ABC-Analyse für den Lagerbestand",
+        description:
+          "Klassifizieren Sie Artikel nach Verbrauchswert in A, B oder C. Fügen Sie Tabellenzeilen ein, passen Sie kumulierte Prozentgrenzen an und exportieren Sie die sortierte Bestandsliste als CSV.",
+      },
+      en: {
+        name: "ABC Inventory Analysis",
+        description:
+          "Classify SKUs as A, B or C by usage value. Paste spreadsheet rows, adjust cumulative percentage targets and export the ranked inventory list as CSV.",
+      },
+      es: {
+        name: "Análisis ABC de inventario",
+        description:
+          "Clasifica las referencias en A, B o C según su valor de consumo. Pega filas de una hoja de cálculo, ajusta los porcentajes acumulados y exporta la lista ordenada en CSV.",
+      },
+      fr: {
+        name: "Analyse ABC des stocks",
+        description:
+          "Classez les références en A, B ou C selon leur valeur de consommation. Collez des lignes de tableur, ajustez les seuils cumulés et exportez la liste classée au format CSV.",
+      },
+      he: {
+        name: "ניתוח ABC של המלאי",
+        description:
+          "סיווג מק״טים לקטגוריות A, B או C לפי ערך הצריכה. ניתן להדביק שורות מגיליון, לשנות יעדים מצטברים ולייצא את דירוג המלאי כקובץ CSV.",
+      },
+      hi: {
+        name: "ABC इन्वेंटरी विश्लेषण",
+        description:
+          "उपयोग मूल्य के आधार पर SKU को A, B या C में वर्गीकृत करें। स्प्रेडशीट पंक्तियाँ पेस्ट करें, संचयी प्रतिशत लक्ष्य बदलें और क्रमबद्ध सूची CSV में निर्यात करें।",
+      },
+      id: {
+        name: "Analisis ABC Persediaan",
+        description:
+          "Klasifikasikan SKU sebagai A, B, atau C berdasarkan nilai penggunaan. Tempel baris spreadsheet, sesuaikan target persentase kumulatif, dan ekspor peringkat persediaan sebagai CSV.",
+      },
+      it: {
+        name: "Analisi ABC delle scorte",
+        description:
+          "Classifica gli SKU in A, B o C in base al valore di consumo. Incolla le righe di un foglio di calcolo, regola le soglie cumulative ed esporta la lista ordinata in CSV.",
+      },
+      ja: {
+        name: "在庫管理の ABC 分析",
+        description:
+          "使用金額に基づいて SKU を A、B、C に分類します。表計算データを貼り付け、累積比率の目標を調整し、在庫ランキングを CSV で出力できます。",
+      },
+      ko: {
+        name: "ABC 재고 분석",
+        description:
+          "사용 금액에 따라 SKU를 A, B, C 등급으로 분류합니다. 스프레드시트 행을 붙여넣고 누적 비율 목표를 조정한 뒤 재고 순위를 CSV로 내보내세요.",
+      },
+      ms: {
+        name: "Analisis ABC Inventori",
+        description:
+          "Kelaskan SKU sebagai A, B atau C mengikut nilai penggunaan. Tampal baris hamparan, laraskan sasaran peratusan kumulatif dan eksport kedudukan inventori sebagai CSV.",
+      },
+      nl: {
+        name: "ABC-analyse van voorraad",
+        description:
+          "Deel SKU’s in als A, B of C op basis van verbruikswaarde. Plak spreadsheetrijen, pas cumulatieve procentdoelen aan en exporteer de gerangschikte voorraadlijst als CSV.",
+      },
+      no: {
+        name: "ABC-analyse av lager",
+        description:
+          "Klassifiser SKU-er som A, B eller C etter forbruksverdi. Lim inn regnearkrader, juster kumulative prosentmål og eksporter den rangerte lagerlisten som CSV.",
+      },
+      pl: {
+        name: "Analiza ABC zapasów",
+        description:
+          "Klasyfikuj SKU do klas A, B lub C według wartości zużycia. Wklej wiersze arkusza, dostosuj progi skumulowane i wyeksportuj ranking zapasów do CSV.",
+      },
+      pt: {
+        name: "Análise ABC de estoque",
+        description:
+          "Classifique SKUs como A, B ou C pelo valor de consumo. Cole linhas de uma planilha, ajuste os limites percentuais acumulados e exporte a lista ordenada em CSV.",
+      },
+      ru: {
+        name: "ABC-анализ запасов",
+        description:
+          "Распределяйте SKU по классам A, B и C по стоимости потребления. Вставьте строки таблицы, настройте накопленные пороги и выгрузите рейтинг запасов в CSV.",
+      },
+      sv: {
+        name: "ABC-analys av lager",
+        description:
+          "Klassificera artikelnummer som A, B eller C efter förbrukningsvärde. Klistra in kalkylbladsrader, justera kumulativa procentmål och exportera den rangordnade lagerlistan som CSV.",
+      },
+      th: {
+        name: "การวิเคราะห์สินค้าคงคลังแบบ ABC",
+        description:
+          "จัดประเภท SKU เป็น A, B หรือ C ตามมูลค่าการใช้ วางข้อมูลจากสเปรดชีต ปรับเป้าหมายเปอร์เซ็นต์สะสม และส่งออกอันดับสินค้าเป็น CSV",
+      },
+      tr: {
+        name: "ABC Stok Analizi",
+        description:
+          "SKU kayıtlarını kullanım değerine göre A, B veya C olarak sınıflandırın. Tablo satırlarını yapıştırın, kümülatif yüzde hedeflerini ayarlayın ve sıralı stok listesini CSV olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Phân tích ABC hàng tồn kho",
+        description:
+          "Phân loại SKU thành A, B hoặc C theo giá trị sử dụng. Dán các hàng từ bảng tính, điều chỉnh mục tiêu tỷ lệ lũy kế và xuất danh sách xếp hạng dưới dạng CSV.",
+      },
+      "zh-CN": {
+        name: "ABC 库存分析",
+        description:
+          "按耗用金额将 SKU 分为 A、B、C 类。粘贴电子表格数据，调整累计百分比目标，并将库存排名导出为 CSV。",
+      },
+      "zh-TW": {
+        name: "ABC 庫存分析",
+        description:
+          "依耗用金額將 SKU 分為 A、B、C 類。貼上試算表資料，調整累計百分比目標，並將庫存排名匯出為 CSV。",
+      },
+    },
+  },
+  {
     slug: "abc-notation-previewer",
     category: "music",
     icon: "list-music",
@@ -23902,6 +24033,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "cctv-storage-calculator",
+    category: "video",
+    icon: "hard-drive",
+    tags: [
+      "CCTV",
+      "NVR",
+      "DVR",
+      "surveillance",
+      "IP camera",
+      "hard drive",
+      "retention",
+      "recording storage",
+      "security camera",
+      "bitrate",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تخزين كاميرات المراقبة",
+        description:
+          "قدّر مساحة التخزين المطلوبة وعدد أيام التسجيل التي تسعها وحدة NVR أو DVR من متوسط معدل البت وساعات التسجيل.",
+      },
+      de: {
+        name: "Speicherrechner für Überwachungskameras",
+        description:
+          "Schätze den Speicherbedarf deiner Überwachungskameras und die Aufbewahrungsdauer auf einem NVR oder DVR anhand mittlerer Bitrate und täglicher Aufnahmezeit.",
+      },
+      en: {
+        name: "CCTV Storage Calculator",
+        description:
+          "Estimate how much storage your security cameras need and how many days of footage fit on an NVR or DVR. Use average bitrate and daily recording hours.",
+      },
+      es: {
+        name: "Calculadora de almacenamiento CCTV",
+        description:
+          "Estima el almacenamiento necesario para cámaras de seguridad y los días de vídeo que caben en un NVR o DVR según la tasa de bits media y las horas diarias.",
+      },
+      fr: {
+        name: "Calculateur de stockage pour la vidéosurveillance",
+        description:
+          "Estimez le stockage nécessaire aux caméras et la durée d’enregistrement sur NVR ou DVR selon le débit moyen et les heures enregistrées par jour.",
+      },
+      he: {
+        name: "מחשבון אחסון למצלמות אבטחה",
+        description:
+          "העריכו את נפח האחסון הדרוש ואת מספר ימי ההקלטה שייכנסו ל־NVR או DVR לפי קצב סיביות ושעות הקלטה.",
+      },
+      hi: {
+        name: "CCTV स्टोरेज कैलकुलेटर",
+        description:
+          "औसत बिटरेट और दैनिक रिकॉर्डिंग घंटों से कैमरों की स्टोरेज और NVR या DVR में समाने वाले दिनों का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator Penyimpanan CCTV",
+        description:
+          "Perkirakan penyimpanan kamera dan jumlah hari rekaman yang muat di NVR atau DVR berdasarkan bitrate rata-rata dan jam rekam harian.",
+      },
+      it: {
+        name: "Calcolo dello spazio per la videosorveglianza",
+        description:
+          "Stima lo spazio richiesto dalle telecamere e i giorni di registrazione disponibili su NVR o DVR usando bitrate medio e ore giornaliere.",
+      },
+      ja: {
+        name: "防犯カメラ録画容量計算ツール",
+        description:
+          "平均ビットレートと1日の録画時間から、防犯カメラに必要な容量とNVR・DVRに保存できる日数を推定します。",
+      },
+      ko: {
+        name: "CCTV 저장 용량 계산기",
+        description:
+          "평균 비트레이트와 하루 녹화 시간으로 보안 카메라에 필요한 저장 공간과 NVR 또는 DVR에 영상을 보관할 수 있는 일수를 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator Storan CCTV",
+        description:
+          "Anggarkan storan kamera keselamatan dan bilangan hari rakaman yang muat pada NVR atau DVR berdasarkan kadar bit purata dan jam rakaman harian.",
+      },
+      nl: {
+        name: "Opslagcalculator voor bewakingscamera’s",
+        description:
+          "Schat hoeveel opslag bewakingscamera’s nodig hebben en hoeveel dagen beeld op een NVR of DVR passen met de gemiddelde bitrate en dagelijkse opnameduur.",
+      },
+      no: {
+        name: "Lagringskalkulator for overvåkingskameraer",
+        description:
+          "Beregn anslått lagringsbehov for kameraer og hvor mange dager opptak som får plass på en NVR eller DVR, ut fra gjennomsnittlig bithastighet og opptakstid per dag.",
+      },
+      pl: {
+        name: "Kalkulator pojemności dysku do monitoringu",
+        description:
+          "Oszacuj miejsce potrzebne kamerom oraz liczbę dni nagrań mieszczących się w NVR lub DVR na podstawie średniego bitrate i godzin nagrywania dziennie.",
+      },
+      pt: {
+        name: "Calculadora de armazenamento para câmeras de segurança",
+        description:
+          "Estime o armazenamento necessário para câmeras e quantos dias de gravação cabem em um NVR ou DVR usando a taxa média de bits e as horas diárias.",
+      },
+      ru: {
+        name: "Калькулятор объёма архива видеонаблюдения",
+        description:
+          "Оцените необходимый объём хранения для камер и срок записи на NVR или DVR по среднему битрейту и числу часов записи в день.",
+      },
+      sv: {
+        name: "Lagringskalkylator för övervakningskameror",
+        description:
+          "Uppskatta kamerornas lagringsbehov och hur många dagars inspelning som ryms på en NVR eller DVR med genomsnittlig bithastighet och daglig inspelningstid.",
+      },
+      th: {
+        name: "เครื่องคำนวณพื้นที่เก็บข้อมูลกล้องวงจรปิด",
+        description:
+          "ประมาณพื้นที่จัดเก็บและจำนวนวันที่ NVR หรือ DVR เก็บภาพได้จากบิตเรตเฉลี่ยและชั่วโมงบันทึกต่อวัน",
+      },
+      tr: {
+        name: "Güvenlik Kamerası Depolama Hesaplayıcı",
+        description:
+          "Ortalama bit hızı ve günlük kayıt süresinden güvenlik kameralarının ihtiyaç duyduğu alanı ve NVR veya DVR üzerinde kaç günlük görüntü saklanacağını tahmin edin.",
+      },
+      vi: {
+        name: "Công cụ tính dung lượng lưu trữ CCTV",
+        description:
+          "Ước tính dung lượng cho camera an ninh và số ngày lưu trên NVR hoặc DVR từ bitrate trung bình và giờ ghi mỗi ngày.",
+      },
+      "zh-CN": {
+        name: "监控录像存储计算器",
+        description:
+          "根据平均码率和每日录像时长，估算安防摄像头所需存储空间以及 NVR 或 DVR 能保存多少天录像。",
+      },
+      "zh-TW": {
+        name: "監視錄影儲存空間計算機",
+        description:
+          "根據平均位元率和每日錄影時數，估算監視攝影機所需儲存空間，以及 NVR 或 DVR 可保存多少天的影像。",
+      },
+    },
+  },
+  {
     slug: "certificate-public-key-parser",
     category: "network",
     secondaryCategories: ["crypto"],
@@ -36001,6 +36266,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "CSV 轉 JSON 轉換器",
         description:
           "將 CSV 轉為 JSON。貼上 CSV 或匯入檔案；調整選項（表頭、分隔符、裁剪 等），預覽、複製並下載。",
+      },
+    },
+  },
+  {
+    slug: "csv-to-kml-converter",
+    category: "geo",
+    secondaryCategories: ["spreadsheet"],
+    icon: "map",
+    tags: [
+      "CSV to KML",
+      "Google Earth",
+      "spreadsheet coordinates",
+      "latitude",
+      "longitude",
+      "placemarks",
+      "path",
+      "LineString",
+      "TSV",
+    ],
+    locales: {
+      ar: {
+        name: "محول CSV إلى KML",
+        description:
+          "حوّل إحداثيات CSV أو الجدول إلى KML لبرنامج Google Earth مع أسماء وأوصاف وارتفاع ومسار اختياري.",
+      },
+      de: {
+        name: "CSV in KML umwandeln",
+        description:
+          "Wandle CSV- oder Tabellenkoordinaten in Google-Earth-KML um. Erstelle Ortsmarkierungen mit Namen, Beschreibungen und Höhe und verbinde sie optional mit einem Pfad.",
+      },
+      en: {
+        name: "CSV to KML Converter",
+        description:
+          "Convert CSV or pasted spreadsheet coordinates to Google Earth KML. Create placemarks with names, descriptions and altitude, and optionally connect them with a path.",
+      },
+      es: {
+        name: "Convertir CSV a KML",
+        description:
+          "Convierte coordenadas CSV o de hojas de cálculo a KML de Google Earth. Crea marcas con nombres, descripciones y altitud y conéctalas opcionalmente.",
+      },
+      fr: {
+        name: "Convertir CSV en KML",
+        description:
+          "Convertissez des coordonnées CSV ou de tableur en KML Google Earth. Créez des repères avec noms, descriptions et altitude et reliez-les éventuellement.",
+      },
+      he: {
+        name: "ממיר CSV ל־KML",
+        description:
+          "המירו קואורדינטות CSV או גיליון ל־KML עבור Google Earth עם שמות, תיאורים, גובה ומסלול אופציונלי.",
+      },
+      hi: {
+        name: "CSV से KML कन्वर्टर",
+        description:
+          "CSV या स्प्रेडशीट निर्देशांक को नाम, विवरण, ऊँचाई और वैकल्पिक पथ सहित Google Earth KML में बदलें।",
+      },
+      id: {
+        name: "Konverter CSV ke KML",
+        description:
+          "Konversi koordinat CSV atau spreadsheet menjadi KML Google Earth dengan nama, deskripsi, ketinggian, dan jalur opsional.",
+      },
+      it: {
+        name: "Convertire CSV in KML",
+        description:
+          "Converti coordinate CSV o di fogli di calcolo in KML Google Earth. Crea segnaposto con nomi, descrizioni e altitudine e collegali facoltativamente.",
+      },
+      ja: {
+        name: "CSVからKMLへの変換",
+        description:
+          "CSVや表計算から貼り付けた座標をGoogle Earth KMLに変換。名前、説明、高度付きの目印を作成し、必要に応じてパスで結びます。",
+      },
+      ko: {
+        name: "CSV를 KML로 변환",
+        description:
+          "CSV 또는 붙여 넣은 스프레드시트 좌표를 Google Earth KML로 변환합니다. 이름, 설명과 고도가 있는 위치표시를 만들고 경로로 연결할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar CSV kepada KML",
+        description:
+          "Tukar koordinat CSV atau hamparan kepada KML Google Earth dengan nama, perihalan, ketinggian dan laluan pilihan.",
+      },
+      nl: {
+        name: "CSV naar KML converter",
+        description:
+          "Converteer CSV- of spreadsheetcoördinaten naar Google Earth KML. Maak plaatsmarkeringen met namen, beschrijvingen en hoogte en verbind ze eventueel met een pad.",
+      },
+      no: {
+        name: "CSV til KML",
+        description:
+          "Konverter CSV- eller regnearkkoordinater til Google Earth KML. Lag stedsmerker med navn, beskrivelser og høyde, og koble dem eventuelt med en bane.",
+      },
+      pl: {
+        name: "Konwerter CSV na KML",
+        description:
+          "Konwertuj współrzędne z CSV lub arkusza do KML Google Earth. Twórz znaczniki z nazwami, opisami i wysokością oraz opcjonalnie połącz je ścieżką.",
+      },
+      pt: {
+        name: "Converter CSV para KML",
+        description:
+          "Converta coordenadas CSV ou de planilha em KML do Google Earth. Crie marcadores com nomes, descrições e altitude e conecte-os opcionalmente.",
+      },
+      ru: {
+        name: "Конвертер CSV в KML",
+        description:
+          "Преобразуйте координаты из CSV или таблицы в KML для Google Earth. Создавайте метки с названиями, описаниями и высотой и при желании соединяйте их линией.",
+      },
+      sv: {
+        name: "CSV till KML",
+        description:
+          "Konvertera CSV- eller kalkylbladskoordinater till Google Earth KML. Skapa platsmarkeringar med namn, beskrivningar och höjd och koppla dem vid behov med en bana.",
+      },
+      th: {
+        name: "แปลง CSV เป็น KML",
+        description:
+          "แปลง CSV หรือพิกัดที่วางจากสเปรดชีตเป็น KML สำหรับ Google Earth สร้างหมุดพร้อมชื่อ คำอธิบายและความสูง และเลือกเชื่อมด้วยเส้นทาง",
+      },
+      tr: {
+        name: "CSV’den KML’ye Dönüştürücü",
+        description:
+          "CSV veya elektronik tablo koordinatlarını Google Earth KML’ye dönüştürün. Ad, açıklama ve yükseklikli yer işaretleri oluşturup isteğe bağlı yolla birleştirin.",
+      },
+      vi: {
+        name: "Chuyển CSV sang KML",
+        description:
+          "Chuyển CSV hoặc tọa độ dán từ bảng tính thành KML cho Google Earth. Tạo dấu địa điểm có tên, mô tả, độ cao và tùy chọn nối bằng đường đi.",
+      },
+      "zh-CN": {
+        name: "CSV 转 KML 转换器",
+        description:
+          "将 CSV 或粘贴的电子表格坐标转换为 Google Earth KML。创建带名称、描述和海拔的地标，并可用路径连接。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 KML 轉換器",
+        description:
+          "將 CSV 或貼上的試算表座標轉換為 Google Earth KML。建立含名稱、描述和海拔的地標，並可用路徑連接。",
       },
     },
   },
@@ -142947,6 +143346,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "Excel 與 Apple Numbers 資料匯出工具",
         description:
           "將 Excel 工作表或 Apple Numbers 表格轉成 CSV、TSV、JSON 或 Markdown。預覽單一範圍，或將每個表格分別匯出為 CSV 並打包成 ZIP。",
+      },
+    },
+  },
+  {
+    slug: "sprinkler-run-time-calculator",
+    category: "math",
+    icon: "sprout",
+    tags: [
+      "sprinkler run time",
+      "lawn watering",
+      "irrigation",
+      "catch cup test",
+      "catch can test",
+      "precipitation rate",
+      "cycle and soak",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مدة تشغيل المرشات",
+        description:
+          "احسب مدة الري والدقائق لكل دورة ومعدل تطبيق الماء بالملليمتر أو البوصة في الساعة باستخدام اختبار الأكواب.",
+      },
+      de: {
+        name: "Beregnungsdauer-Rechner",
+        description:
+          "Berechne anhand eines Auffangbechertests die Beregnungsdauer, Minuten pro Zyklus und Niederschlagsrate in mm oder Zoll pro Stunde.",
+      },
+      en: {
+        name: "Sprinkler Run Time Calculator",
+        description:
+          "Find how long to run your sprinklers from a catch cup test. Calculate the watering time, minutes per cycle and application rate in mm or inches per hour.",
+      },
+      es: {
+        name: "Calculadora de tiempo de riego",
+        description:
+          "Calcula el tiempo de riego con una prueba de recipientes, los minutos por ciclo y la precipitación en mm o pulgadas por hora.",
+      },
+      fr: {
+        name: "Calculateur de durée d’arrosage",
+        description:
+          "Calculez la durée d’arrosage à partir d’un test avec des récipients : durée par cycle et hauteur appliquée en mm ou pouces par heure.",
+      },
+      he: {
+        name: "מחשבון זמן הפעלת ממטרות",
+        description:
+          "חשבו זמן השקיה, דקות למחזור וקצב השקיה במ״מ או באינץ׳ לשעה על סמך בדיקת כוסות.",
+      },
+      hi: {
+        name: "स्प्रिंकलर चलाने का समय कैलकुलेटर",
+        description:
+          "कप परीक्षण से सिंचाई का समय, हर चक्र के मिनट और प्रति घंटे mm या इंच में पानी देने की दर निकालें।",
+      },
+      id: {
+        name: "Kalkulator Durasi Penyiraman",
+        description:
+          "Hitung berapa lama sprinkler perlu menyala berdasarkan uji gelas penampung. Lihat waktu per siklus dan laju penyiraman dalam mm atau inci per jam.",
+      },
+      it: {
+        name: "Calcolatore del tempo di irrigazione",
+        description:
+          "Calcola la durata dell’irrigazione con una prova di raccolta, i minuti per ciclo e la precipitazione in mm o pollici all’ora.",
+      },
+      ja: {
+        name: "スプリンクラー運転時間計算機",
+        description:
+          "受水カップの測定から散水時間、各回の時間、1時間あたりの散水量を計算します。",
+      },
+      ko: {
+        name: "스프링클러 작동 시간 계산기",
+        description:
+          "물받이 컵 측정으로 총 급수 시간, 회당 시간과 시간당 급수 깊이를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Tempoh Siraman",
+        description:
+          "Kira tempoh operasi pemercik berdasarkan ujian cawan tadahan. Semak tempoh setiap kitaran dan kadar siraman dalam mm atau inci sejam.",
+      },
+      nl: {
+        name: "Beregeningstijd berekenen",
+        description:
+          "Bereken de beregeningstijd met een opvangbekertest, de minuten per cyclus en de neerslag in mm of inch per uur.",
+      },
+      no: {
+        name: "Kalkulator for vannsprederens driftstid",
+        description:
+          "Beregn vanningstid, minutter per syklus og tilførsel i mm eller tommer per time med en oppsamlingstest.",
+      },
+      pl: {
+        name: "Kalkulator czasu pracy zraszaczy",
+        description:
+          "Na podstawie pomiaru w pojemnikach oblicz czas podlewania, minuty na cykl i intensywność w mm lub calach na godzinę.",
+      },
+      pt: {
+        name: "Calculadora de tempo de irrigação",
+        description:
+          "Calcule o tempo de irrigação com um teste de recipientes, os minutos por ciclo e a precipitação em mm ou polegadas por hora.",
+      },
+      ru: {
+        name: "Калькулятор времени работы дождевателей",
+        description:
+          "Рассчитайте время полива, минуты на цикл и интенсивность в мм или дюймах в час по результатам измерения в ёмкостях.",
+      },
+      sv: {
+        name: "Kalkylator för bevattningstid",
+        description:
+          "Beräkna sprinklarnas gångtid med ett uppsamlingstest, minuter per cykel och vattenmängd i mm eller tum per timme.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาสปริงเกลอร์",
+        description: "คำนวณเวลารดน้ำ เวลาต่อรอบ และอัตราน้ำจากการทดสอบด้วยถ้วยรองน้ำ",
+      },
+      tr: {
+        name: "Yağmurlama Çalışma Süresi Hesaplayıcı",
+        description:
+          "Kap testiyle sulama süresini, döngü başına dakikayı ve saatlik uygulama miktarını mm veya inç cinsinden hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính thời gian tưới phun",
+        description:
+          "Tính tổng thời gian, thời gian mỗi chu kỳ và tốc độ tưới từ phép thử cốc hứng nước.",
+      },
+      "zh-CN": {
+        name: "喷灌时长计算器",
+        description:
+          "输入草坪或花园的接水杯测试读数和目标灌水深度，计算喷灌强度、总喷灌时间和每轮运行时长。水深可统一使用毫米或英寸。",
+      },
+      "zh-TW": {
+        name: "灑水器運轉時間計算機",
+        description:
+          "根據接水杯測試計算灑水時間、每次運轉時間及每小時灌水深度。",
       },
     },
   },

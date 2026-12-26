@@ -1,0 +1,21 @@
+{
+  "cameras": "Bilangan kamera",
+  "rate": "Kadar bit purata setiap kamera (Mbps)",
+  "hours": "Jam rakaman sehari",
+  "days": "Hari menyimpan rakaman",
+  "capacity": "Storan boleh guna (TB, pilihan)",
+  "hint": "Gunakan 24 jam untuk rakaman berterusan. Untuk gerakan, masukkan purata jam yang benar-benar dirakam sehari.",
+  "reset": "Set semula contoh",
+  "required": "Storan diperlukan (TB)",
+  "combined": "Kadar bit gabungan (Mbps)",
+  "daily": "Storan sehari (GB)",
+  "retention": "Tempoh simpanan (hari)",
+  "note": "Anggaran menggunakan unit perpuluhan. Sediakan ruang tambahan untuk kadar bit berubah dan overhed perakam.",
+  "empty": "Masukkan bilangan kamera, kadar bit, jam dan hari.",
+  "positive": "Masukkan nombor lebih daripada sifar.",
+  "whole": "Masukkan nombor bulat positif.",
+  "hoursError": "Masukkan lebih daripada 0 hingga 24 jam.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

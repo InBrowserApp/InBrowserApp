@@ -1,0 +1,4 @@
+{
+  "name": "Opslagcalculator voor bewakingscamera’s",
+  "description": "Schat hoeveel opslag bewakingscamera’s nodig hebben en hoeveel dagen beeld op een NVR of DVR passen met de gemiddelde bitrate en dagelijkse opnameduur."
+}

@@ -1,0 +1,23 @@
+{
+  "test": "Teste dos aspersores",
+  "duration": "Duração do teste (minutos)",
+  "depths": "Altura da água em cada recipiente",
+  "hint": "Use sempre mm ou polegadas. Separe as medições por espaços ou quebras de linha. Inclua os zeros.",
+  "target": "Altura desejada",
+  "cycles": "Ciclos de irrigação",
+  "results": "Tempo total",
+  "each": "Por ciclo",
+  "count": "Recipientes medidos",
+  "average": "Altura média",
+  "range": "Do menor ao maior",
+  "rate": "Altura por hora",
+  "units": "As alturas usam a unidade informada. O tempo não inclui pausas.",
+  "dry": "Pelo menos um recipiente ficou seco. Verifique a cobertura antes de aumentar o tempo.",
+  "zero": "Todos os recipientes estão secos. Verifique os aspersores e repita o teste.",
+  "invalid": "Confira a linha {line}. Informe zero ou uma altura positiva para cada recipiente.",
+  "positive": "Informe um número maior que zero.",
+  "whole": "Informe um número inteiro de pelo menos 1.",
+  "empty": "Informe a duração do teste, as medições e a altura desejada.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar"
+}

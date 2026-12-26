@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter CSV na KML",
+  "description": "Konwertuj współrzędne z CSV lub arkusza do KML Google Earth. Twórz znaczniki z nazwami, opisami i wysokością oraz opcjonalnie połącz je ścieżką."
+}

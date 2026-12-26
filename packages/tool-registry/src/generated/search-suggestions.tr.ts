@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aba-routing-number-validator",
   },
   {
+    category: "finance",
+    name: "ABC Stok Analizi",
+    slug: "abc-inventory-analysis",
+  },
+  {
     category: "music",
     name: "ABC Nota Önizleyicisi",
     slug: "abc-notation-previewer",
@@ -918,6 +923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cbz-to-pdf-converter",
   },
   {
+    category: "video",
+    name: "Güvenlik Kamerası Depolama Hesaplayıcı",
+    slug: "cctv-storage-calculator",
+  },
+  {
     category: "network",
     name: "X.509 Sertifika ve Genel Anahtar Ayrıştırıcı",
     slug: "certificate-public-key-parser",
@@ -1381,6 +1391,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "CSV → JSON Dönüştürücü",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "geo",
+    name: "CSV’den KML’ye Dönüştürücü",
+    slug: "csv-to-kml-converter",
   },
   {
     category: "spreadsheet",
@@ -5496,6 +5511,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "spreadsheet",
     name: "Excel ve Apple Numbers Veri Dışa Aktarıcı",
     slug: "spreadsheet-data-export",
+  },
+  {
+    category: "math",
+    name: "Yağmurlama Çalışma Süresi Hesaplayıcı",
+    slug: "sprinkler-run-time-calculator",
   },
   {
     category: "image",

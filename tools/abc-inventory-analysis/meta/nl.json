@@ -1,0 +1,4 @@
+{
+  "name": "ABC-analyse van voorraad",
+  "description": "Deel SKU’s in als A, B of C op basis van verbruikswaarde. Plak spreadsheetrijen, pas cumulatieve procentdoelen aan en exporteer de gerangschikte voorraadlijst als CSV."
+}
