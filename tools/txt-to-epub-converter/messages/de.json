@@ -1,0 +1,23 @@
+{
+  "source": "Klartext",
+  "open": "TXT öffnen",
+  "paste": "Geschichte, Notizen oder Entwurf einfügen…",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "title": "Buchtitel",
+  "author": "Autor",
+  "language": "Sprachcode",
+  "untitled": "Unbenanntes Buch",
+  "detect": "Nummerierte Kapitel erkennen",
+  "join": "Zeilen innerhalb von Absätzen verbinden",
+  "contents": "Inhaltsverzeichnis",
+  "empty": "Text hinzufügen, um das Inhaltsverzeichnis anzuzeigen.",
+  "download": "EPUB herunterladen",
+  "working": "EPUB wird erstellt…",
+  "readError": "Datei konnte nicht gelesen werden. Öffne eine UTF-8-Klartextdatei.",
+  "limit": "Verwende höchstens 5 MiB Text, 50.000 Zeilen und 500 Kapitel.",
+  "badLanguage": "Verwende einen Sprachcode wie en oder fr-CA oder lasse das Feld leer.",
+  "failed": "Das Buch konnte nicht erstellt werden. Prüfe den Text und versuche es erneut.",
+  "sampleTitle": "Die letzte Fähre",
+  "sample": "Kapitel 1 — Der Pier\n\nIch fand einen Messingschlüssel\nunter dem Fahrkartenschalter.\n\nKapitel 2 — Die Überfahrt\n\nAuf halber Strecke über die Bucht fragte der Kapitän, ob jemand seinen Schlüssel gesehen hatte."
+}

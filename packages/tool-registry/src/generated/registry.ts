@@ -152371,6 +152371,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "txt-to-epub-converter",
+    category: "ebook",
+    secondaryCategories: ["document"],
+    icon: "book-open",
+    tags: [
+      "TXT to EPUB",
+      "plain text",
+      "text to ebook",
+      "EPUB 3",
+      "novel",
+      "chapter detection",
+      "table of contents",
+    ],
+    locales: {
+      ar: {
+        name: "محول TXT إلى EPUB",
+        description:
+          "حوّل النص العادي إلى كتاب EPUB يتكيف مع الشاشة. افتح ملف TXT أو الصق مسودة، وعاين الفصول المرقمة، واضبط فواصل الأسطر، ونزّل الكتاب على جهازك.",
+      },
+      de: {
+        name: "TXT-zu-EPUB-Konverter",
+        description:
+          "Wandle Klartext in ein anpassbares EPUB-Buch um. Öffne eine TXT-Datei oder füge einen Entwurf ein, prüfe nummerierte Kapitel, passe Zeilenumbrüche an und lade das E-Book lokal herunter.",
+      },
+      en: {
+        name: "TXT to EPUB Converter",
+        description:
+          "Turn plain text into a reflowable EPUB book. Open a TXT file or paste a draft, preview numbered chapters, adjust line breaks and download the ebook locally.",
+      },
+      es: {
+        name: "Convertidor de TXT a EPUB",
+        description:
+          "Convierte texto sin formato en un libro EPUB adaptable. Abre un archivo TXT o pega un borrador, previsualiza los capítulos numerados, ajusta los saltos de línea y descarga el libro localmente.",
+      },
+      fr: {
+        name: "Convertisseur TXT en EPUB",
+        description:
+          "Transformez du texte brut en livre EPUB adaptable. Ouvrez un fichier TXT ou collez un brouillon, prévisualisez les chapitres numérotés, ajustez les retours à la ligne et téléchargez le livre localement.",
+      },
+      he: {
+        name: "ממיר TXT ל-EPUB",
+        description:
+          "המרת טקסט פשוט לספר EPUB שמתאים את עצמו לתצוגה. אפשר לפתוח קובץ TXT או להדביק טיוטה, להציג פרקים ממוספרים, להתאים מעברי שורה ולהוריד את הספר למכשיר.",
+      },
+      hi: {
+        name: "TXT से EPUB कन्वर्टर",
+        description:
+          "सादे टेक्स्ट से स्क्रीन के अनुसार ढलने वाली EPUB पुस्तक बनाएँ। TXT फ़ाइल खोलें या मसौदा पेस्ट करें, क्रमांकित अध्यायों का प्रीव्यू देखें, पंक्ति विराम बदलें और ईबुक अपने डिवाइस पर डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter TXT ke EPUB",
+        description:
+          "Ubah teks biasa menjadi buku EPUB yang tata letaknya menyesuaikan layar. Buka file TXT atau tempel draf, tinjau bab bernomor, atur pemisah baris, dan unduh ebook ke perangkat.",
+      },
+      it: {
+        name: "Convertitore da TXT a EPUB",
+        description:
+          "Trasforma testo semplice in un libro EPUB adattabile. Apri un file TXT o incolla una bozza, visualizza i capitoli numerati, regola le interruzioni di riga e scarica il libro localmente.",
+      },
+      ja: {
+        name: "TXT EPUB変換",
+        description:
+          "プレーンテキストをリフロー型のEPUB電子書籍に変換します。TXTファイルを開くか下書きを貼り付け、番号付きの章を確認し、改行を調整して端末にダウンロードできます。",
+      },
+      ko: {
+        name: "TXT EPUB 변환기",
+        description:
+          "일반 텍스트를 화면에 맞춰 재배치되는 EPUB 전자책으로 변환합니다. TXT 파일을 열거나 초안을 붙여 넣고, 번호가 있는 장을 미리 보고 줄바꿈을 조정한 뒤 기기에 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar TXT kepada EPUB",
+        description:
+          "Tukar teks biasa kepada buku EPUB yang susun aturnya boleh mengalir semula. Buka fail TXT atau tampal draf, pratonton bab bernombor, laraskan pemisah baris dan muat turun ebook ke peranti.",
+      },
+      nl: {
+        name: "TXT naar EPUB converter",
+        description:
+          "Zet platte tekst om in een EPUB-boek met aanpasbare tekst. Open een TXT-bestand of plak een concept, bekijk genummerde hoofdstukken, pas regeleinden aan en download het e-book lokaal.",
+      },
+      no: {
+        name: "TXT til EPUB-konverterer",
+        description:
+          "Gjør ren tekst om til en EPUB-bok med tilpassbar tekstflyt. Åpne en TXT-fil eller lim inn et utkast, forhåndsvis nummererte kapitler, juster linjeskift og last ned e-boken lokalt.",
+      },
+      pl: {
+        name: "Konwerter TXT do EPUB",
+        description:
+          "Zmień zwykły tekst w książkę EPUB dopasowującą się do ekranu. Otwórz plik TXT lub wklej szkic, sprawdź numerowane rozdziały, dostosuj podział wierszy i pobierz ebook na urządzenie.",
+      },
+      pt: {
+        name: "Conversor de TXT para EPUB",
+        description:
+          "Transforme texto simples em um livro EPUB de layout adaptável. Abra um arquivo TXT ou cole um rascunho, pré-visualize capítulos numerados, ajuste as quebras de linha e baixe o livro localmente.",
+      },
+      ru: {
+        name: "Конвертер TXT в EPUB",
+        description:
+          "Превратите обычный текст в книгу EPUB с адаптивной вёрсткой. Откройте файл TXT или вставьте черновик, проверьте нумерованные главы, настройте переносы строк и скачайте книгу на устройство.",
+      },
+      sv: {
+        name: "TXT till EPUB-konverterare",
+        description:
+          "Gör om oformaterad text till en EPUB-bok med anpassningsbart textflöde. Öppna en TXT-fil eller klistra in ett utkast, förhandsgranska numrerade kapitel, justera radbrytningar och ladda ner e-boken lokalt.",
+      },
+      th: {
+        name: "แปลง TXT เป็น EPUB",
+        description:
+          "แปลงข้อความธรรมดาเป็นหนังสือ EPUB ที่ปรับการจัดหน้าได้ เปิดไฟล์ TXT หรือวางฉบับร่าง ดูตัวอย่างบทที่มีหมายเลข ปรับการขึ้นบรรทัด และดาวน์โหลดหนังสือลงอุปกรณ์",
+      },
+      tr: {
+        name: "TXT'den EPUB'a Dönüştürücü",
+        description:
+          "Düz metni ekrana uyum sağlayan bir EPUB kitabına dönüştürün. TXT dosyası açın veya taslak yapıştırın, numaralı bölümleri önizleyin, satır sonlarını ayarlayın ve e-kitabı cihazınıza indirin.",
+      },
+      vi: {
+        name: "Chuyển đổi TXT sang EPUB",
+        description:
+          "Chuyển văn bản thuần thành sách EPUB có bố cục linh hoạt. Mở tệp TXT hoặc dán bản nháp, xem trước các chương đánh số, điều chỉnh ngắt dòng và tải sách về thiết bị.",
+      },
+      "zh-CN": {
+        name: "TXT 转 EPUB 转换器",
+        description:
+          "将纯文本转换为可重排的 EPUB 电子书。打开 TXT 文件或粘贴草稿，预览带编号的章节、调整换行，然后在本地下载电子书。",
+      },
+      "zh-TW": {
+        name: "TXT 轉 EPUB 轉換器",
+        description:
+          "將純文字轉換為可重新排版的 EPUB 電子書。開啟 TXT 檔案或貼上草稿，預覽編號章節、調整換行，然後在本機下載電子書。",
+      },
+    },
+    relatedGroups: ["epub-reading"],
+    relatedTools: [
+      "epub-reader",
+      "markdown-html-to-epub-converter",
+      "epub-metadata-editor",
+      "text-encoding-converter",
+    ],
+  },
+  {
     slug: "typing-speed-test",
     category: "text",
     secondaryCategories: ["device"],
@@ -320839,6 +320978,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedTools: [
       "standard-deviation-percentile-calculator",
       "confidence-interval-calculator",
+    ],
+  },
+  "txt-to-epub-converter": {
+    slug: "txt-to-epub-converter",
+    category: "ebook",
+    secondaryCategories: ["document"],
+    icon: "book-open",
+    tags: [
+      "TXT to EPUB",
+      "plain text",
+      "text to ebook",
+      "EPUB 3",
+      "novel",
+      "chapter detection",
+      "table of contents",
+    ],
+    locales: {
+      ar: {
+        name: "محول TXT إلى EPUB",
+        description:
+          "حوّل النص العادي إلى كتاب EPUB يتكيف مع الشاشة. افتح ملف TXT أو الصق مسودة، وعاين الفصول المرقمة، واضبط فواصل الأسطر، ونزّل الكتاب على جهازك.",
+      },
+      de: {
+        name: "TXT-zu-EPUB-Konverter",
+        description:
+          "Wandle Klartext in ein anpassbares EPUB-Buch um. Öffne eine TXT-Datei oder füge einen Entwurf ein, prüfe nummerierte Kapitel, passe Zeilenumbrüche an und lade das E-Book lokal herunter.",
+      },
+      en: {
+        name: "TXT to EPUB Converter",
+        description:
+          "Turn plain text into a reflowable EPUB book. Open a TXT file or paste a draft, preview numbered chapters, adjust line breaks and download the ebook locally.",
+      },
+      es: {
+        name: "Convertidor de TXT a EPUB",
+        description:
+          "Convierte texto sin formato en un libro EPUB adaptable. Abre un archivo TXT o pega un borrador, previsualiza los capítulos numerados, ajusta los saltos de línea y descarga el libro localmente.",
+      },
+      fr: {
+        name: "Convertisseur TXT en EPUB",
+        description:
+          "Transformez du texte brut en livre EPUB adaptable. Ouvrez un fichier TXT ou collez un brouillon, prévisualisez les chapitres numérotés, ajustez les retours à la ligne et téléchargez le livre localement.",
+      },
+      he: {
+        name: "ממיר TXT ל-EPUB",
+        description:
+          "המרת טקסט פשוט לספר EPUB שמתאים את עצמו לתצוגה. אפשר לפתוח קובץ TXT או להדביק טיוטה, להציג פרקים ממוספרים, להתאים מעברי שורה ולהוריד את הספר למכשיר.",
+      },
+      hi: {
+        name: "TXT से EPUB कन्वर्टर",
+        description:
+          "सादे टेक्स्ट से स्क्रीन के अनुसार ढलने वाली EPUB पुस्तक बनाएँ। TXT फ़ाइल खोलें या मसौदा पेस्ट करें, क्रमांकित अध्यायों का प्रीव्यू देखें, पंक्ति विराम बदलें और ईबुक अपने डिवाइस पर डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter TXT ke EPUB",
+        description:
+          "Ubah teks biasa menjadi buku EPUB yang tata letaknya menyesuaikan layar. Buka file TXT atau tempel draf, tinjau bab bernomor, atur pemisah baris, dan unduh ebook ke perangkat.",
+      },
+      it: {
+        name: "Convertitore da TXT a EPUB",
+        description:
+          "Trasforma testo semplice in un libro EPUB adattabile. Apri un file TXT o incolla una bozza, visualizza i capitoli numerati, regola le interruzioni di riga e scarica il libro localmente.",
+      },
+      ja: {
+        name: "TXT EPUB変換",
+        description:
+          "プレーンテキストをリフロー型のEPUB電子書籍に変換します。TXTファイルを開くか下書きを貼り付け、番号付きの章を確認し、改行を調整して端末にダウンロードできます。",
+      },
+      ko: {
+        name: "TXT EPUB 변환기",
+        description:
+          "일반 텍스트를 화면에 맞춰 재배치되는 EPUB 전자책으로 변환합니다. TXT 파일을 열거나 초안을 붙여 넣고, 번호가 있는 장을 미리 보고 줄바꿈을 조정한 뒤 기기에 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar TXT kepada EPUB",
+        description:
+          "Tukar teks biasa kepada buku EPUB yang susun aturnya boleh mengalir semula. Buka fail TXT atau tampal draf, pratonton bab bernombor, laraskan pemisah baris dan muat turun ebook ke peranti.",
+      },
+      nl: {
+        name: "TXT naar EPUB converter",
+        description:
+          "Zet platte tekst om in een EPUB-boek met aanpasbare tekst. Open een TXT-bestand of plak een concept, bekijk genummerde hoofdstukken, pas regeleinden aan en download het e-book lokaal.",
+      },
+      no: {
+        name: "TXT til EPUB-konverterer",
+        description:
+          "Gjør ren tekst om til en EPUB-bok med tilpassbar tekstflyt. Åpne en TXT-fil eller lim inn et utkast, forhåndsvis nummererte kapitler, juster linjeskift og last ned e-boken lokalt.",
+      },
+      pl: {
+        name: "Konwerter TXT do EPUB",
+        description:
+          "Zmień zwykły tekst w książkę EPUB dopasowującą się do ekranu. Otwórz plik TXT lub wklej szkic, sprawdź numerowane rozdziały, dostosuj podział wierszy i pobierz ebook na urządzenie.",
+      },
+      pt: {
+        name: "Conversor de TXT para EPUB",
+        description:
+          "Transforme texto simples em um livro EPUB de layout adaptável. Abra um arquivo TXT ou cole um rascunho, pré-visualize capítulos numerados, ajuste as quebras de linha e baixe o livro localmente.",
+      },
+      ru: {
+        name: "Конвертер TXT в EPUB",
+        description:
+          "Превратите обычный текст в книгу EPUB с адаптивной вёрсткой. Откройте файл TXT или вставьте черновик, проверьте нумерованные главы, настройте переносы строк и скачайте книгу на устройство.",
+      },
+      sv: {
+        name: "TXT till EPUB-konverterare",
+        description:
+          "Gör om oformaterad text till en EPUB-bok med anpassningsbart textflöde. Öppna en TXT-fil eller klistra in ett utkast, förhandsgranska numrerade kapitel, justera radbrytningar och ladda ner e-boken lokalt.",
+      },
+      th: {
+        name: "แปลง TXT เป็น EPUB",
+        description:
+          "แปลงข้อความธรรมดาเป็นหนังสือ EPUB ที่ปรับการจัดหน้าได้ เปิดไฟล์ TXT หรือวางฉบับร่าง ดูตัวอย่างบทที่มีหมายเลข ปรับการขึ้นบรรทัด และดาวน์โหลดหนังสือลงอุปกรณ์",
+      },
+      tr: {
+        name: "TXT'den EPUB'a Dönüştürücü",
+        description:
+          "Düz metni ekrana uyum sağlayan bir EPUB kitabına dönüştürün. TXT dosyası açın veya taslak yapıştırın, numaralı bölümleri önizleyin, satır sonlarını ayarlayın ve e-kitabı cihazınıza indirin.",
+      },
+      vi: {
+        name: "Chuyển đổi TXT sang EPUB",
+        description:
+          "Chuyển văn bản thuần thành sách EPUB có bố cục linh hoạt. Mở tệp TXT hoặc dán bản nháp, xem trước các chương đánh số, điều chỉnh ngắt dòng và tải sách về thiết bị.",
+      },
+      "zh-CN": {
+        name: "TXT 转 EPUB 转换器",
+        description:
+          "将纯文本转换为可重排的 EPUB 电子书。打开 TXT 文件或粘贴草稿，预览带编号的章节、调整换行，然后在本地下载电子书。",
+      },
+      "zh-TW": {
+        name: "TXT 轉 EPUB 轉換器",
+        description:
+          "將純文字轉換為可重新排版的 EPUB 電子書。開啟 TXT 檔案或貼上草稿，預覽編號章節、調整換行，然後在本機下載電子書。",
+      },
+    },
+    relatedGroups: ["epub-reading"],
+    relatedTools: [
+      "epub-reader",
+      "markdown-html-to-epub-converter",
+      "epub-metadata-editor",
+      "text-encoding-converter",
     ],
   },
   "typing-speed-test": {

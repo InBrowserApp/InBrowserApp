@@ -1,0 +1,23 @@
+{
+  "source": "Texte brut",
+  "open": "Ouvrir un TXT",
+  "paste": "Collez une histoire, des notes ou un brouillon…",
+  "example": "Essayer l’exemple",
+  "clear": "Effacer",
+  "title": "Titre du livre",
+  "author": "Auteur",
+  "language": "Code de langue",
+  "untitled": "Livre sans titre",
+  "detect": "Détecter les chapitres numérotés",
+  "join": "Joindre les lignes dans les paragraphes",
+  "contents": "Table des matières",
+  "empty": "Ajoutez du texte pour prévisualiser la table des matières.",
+  "download": "Télécharger l’EPUB",
+  "working": "Création de l’EPUB…",
+  "readError": "Impossible de lire ce fichier. Ouvrez un fichier texte brut UTF-8.",
+  "limit": "Utilisez au maximum 5 Mio de texte, 50 000 lignes et 500 chapitres.",
+  "badLanguage": "Utilisez un code de langue comme en ou fr-CA, ou laissez le champ vide.",
+  "failed": "Impossible de créer le livre. Vérifiez votre texte et réessayez.",
+  "sampleTitle": "Le dernier ferry",
+  "sample": "Chapitre 1 — La jetée\n\nJ’ai trouvé une clé en laiton\nsous le guichet.\n\nChapitre 2 — La traversée\n\nAu milieu de la baie, le capitaine demanda si quelqu’un avait vu sa clé."
+}

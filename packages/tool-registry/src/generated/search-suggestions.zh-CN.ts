@@ -5698,6 +5698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "two-sample-t-test-calculator",
   },
   {
+    category: "ebook",
+    name: "TXT 转 EPUB 转换器",
+    slug: "txt-to-epub-converter",
+  },
+  {
     category: "text",
     name: "打字速度测试",
     slug: "typing-speed-test",

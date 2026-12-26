@@ -1,0 +1,23 @@
+{
+  "source": "Plain text",
+  "open": "Open TXT",
+  "paste": "Paste a story, notes or a draft…",
+  "example": "Try example",
+  "clear": "Clear",
+  "title": "Book title",
+  "author": "Author",
+  "language": "Language code",
+  "untitled": "Untitled book",
+  "detect": "Detect numbered chapters",
+  "join": "Join lines within paragraphs",
+  "contents": "Table of contents",
+  "empty": "Add text to preview the table of contents.",
+  "download": "Download EPUB",
+  "working": "Creating EPUB…",
+  "readError": "Could not read this file. Open a UTF-8 plain text file.",
+  "limit": "Use up to 5 MiB of text, 50,000 lines and 500 chapters.",
+  "badLanguage": "Use a language code such as en or fr-CA, or leave it blank.",
+  "failed": "Could not create the book. Check your text and try again.",
+  "sampleTitle": "The Last Ferry",
+  "sample": "Chapter 1 — The pier\n\nI found a brass key\nunder the ticket window.\n\nChapter 2 — The crossing\n\nHalfway across the bay, the captain asked if anyone had seen his key."
+}

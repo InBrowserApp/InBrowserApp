@@ -1,0 +1,23 @@
+{
+  "source": "Düz metin",
+  "open": "TXT aç",
+  "paste": "Bir hikâye, not veya taslak yapıştırın…",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "title": "Kitap adı",
+  "author": "Yazar",
+  "language": "Dil kodu",
+  "untitled": "Adsız kitap",
+  "detect": "Numaralı bölümleri algıla",
+  "join": "Paragraflardaki satırları birleştir",
+  "contents": "İçindekiler",
+  "empty": "İçindekileri önizlemek için metin ekleyin.",
+  "download": "EPUB indir",
+  "working": "EPUB oluşturuluyor…",
+  "readError": "Dosya okunamadı. UTF-8 kodlamalı bir düz metin dosyası açın.",
+  "limit": "En fazla 5 MiB metin, 50.000 satır ve 500 bölüm kullanın.",
+  "badLanguage": "en veya fr-CA gibi bir dil kodu kullanın ya da boş bırakın.",
+  "failed": "Kitap oluşturulamadı. Metninizi kontrol edip tekrar deneyin.",
+  "sampleTitle": "Son Feribot",
+  "sample": "Bölüm 1 — İskele\n\nBilet gişesinin altında\npirinç bir anahtar buldum.\n\nBölüm 2 — Geçiş\n\nKörfezin ortasına geldiğimizde kaptan, anahtarını gören olup olmadığını sordu."
+}

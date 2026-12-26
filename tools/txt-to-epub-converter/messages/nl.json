@@ -1,0 +1,23 @@
+{
+  "source": "Platte tekst",
+  "open": "TXT openen",
+  "paste": "Plak een verhaal, notities of een concept…",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "title": "Boektitel",
+  "author": "Auteur",
+  "language": "Taalcode",
+  "untitled": "Naamloos boek",
+  "detect": "Genummerde hoofdstukken herkennen",
+  "join": "Regels binnen alinea’s samenvoegen",
+  "contents": "Inhoudsopgave",
+  "empty": "Voeg tekst toe om de inhoudsopgave te bekijken.",
+  "download": "EPUB downloaden",
+  "working": "EPUB maken…",
+  "readError": "Kan dit bestand niet lezen. Open een UTF-8-bestand met platte tekst.",
+  "limit": "Gebruik maximaal 5 MiB tekst, 50.000 regels en 500 hoofdstukken.",
+  "badLanguage": "Gebruik een taalcode zoals en of fr-CA, of laat het veld leeg.",
+  "failed": "Kan het boek niet maken. Controleer de tekst en probeer het opnieuw.",
+  "sampleTitle": "De laatste veerboot",
+  "sample": "Hoofdstuk 1 — De pier\n\nIk vond een koperen sleutel\nonder het kaartjesloket.\n\nHoofdstuk 2 — De overtocht\n\nHalverwege de baai vroeg de kapitein of iemand zijn sleutel had gezien."
+}

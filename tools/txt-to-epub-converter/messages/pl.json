@@ -1,0 +1,23 @@
+{
+  "source": "Zwykły tekst",
+  "open": "Otwórz TXT",
+  "paste": "Wklej opowiadanie, notatki lub szkic…",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "title": "Tytuł książki",
+  "author": "Autor",
+  "language": "Kod języka",
+  "untitled": "Książka bez tytułu",
+  "detect": "Wykrywaj numerowane rozdziały",
+  "join": "Łącz wiersze w akapitach",
+  "contents": "Spis treści",
+  "empty": "Dodaj tekst, aby zobaczyć podgląd spisu treści.",
+  "download": "Pobierz EPUB",
+  "working": "Tworzenie EPUB…",
+  "readError": "Nie udało się odczytać pliku. Otwórz plik tekstowy w kodowaniu UTF-8.",
+  "limit": "Użyj tekstu o rozmiarze do 5 MiB, maksymalnie 50 000 wierszy i 500 rozdziałów.",
+  "badLanguage": "Użyj kodu języka, np. en lub fr-CA, albo pozostaw pole puste.",
+  "failed": "Nie udało się utworzyć książki. Sprawdź tekst i spróbuj ponownie.",
+  "sampleTitle": "Ostatni prom",
+  "sample": "Rozdział 1 — Molo\n\nZnalazłem mosiężny klucz\npod okienkiem kasy biletowej.\n\nRozdział 2 — Przeprawa\n\nW połowie drogi przez zatokę kapitan zapytał, czy ktoś widział jego klucz."
+}

@@ -1,0 +1,23 @@
+{
+  "source": "Teks biasa",
+  "open": "Buka TXT",
+  "paste": "Tempel cerita, catatan, atau draf…",
+  "example": "Coba contoh",
+  "clear": "Bersihkan",
+  "title": "Judul buku",
+  "author": "Penulis",
+  "language": "Kode bahasa",
+  "untitled": "Buku tanpa judul",
+  "detect": "Deteksi bab bernomor",
+  "join": "Gabungkan baris dalam paragraf",
+  "contents": "Daftar isi",
+  "empty": "Tambahkan teks untuk melihat pratinjau daftar isi.",
+  "download": "Unduh EPUB",
+  "working": "Membuat EPUB…",
+  "readError": "Tidak dapat membaca file ini. Buka file teks biasa UTF-8.",
+  "limit": "Gunakan teks hingga 5 MiB, 50.000 baris, dan 500 bab.",
+  "badLanguage": "Gunakan kode bahasa seperti en atau fr-CA, atau kosongkan.",
+  "failed": "Tidak dapat membuat buku. Periksa teks dan coba lagi.",
+  "sampleTitle": "Feri Terakhir",
+  "sample": "Bab 1 — Dermaga\n\nAku menemukan kunci kuningan\ndi bawah loket tiket.\n\nBab 2 — Penyeberangan\n\nDi tengah teluk, kapten bertanya apakah ada yang melihat kuncinya."
+}
