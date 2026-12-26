@@ -1793,6 +1793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "docx-to-txt-converter",
   },
   {
+    category: "science",
+    name: "ドップラー効果計算機",
+    slug: "doppler-effect-calculator",
+  },
+  {
     category: "network",
     name: "ダウンロード時間計算ツール",
     slug: "download-time-calculator",
