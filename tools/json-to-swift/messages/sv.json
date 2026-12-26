@@ -11,7 +11,7 @@
   "failed": "Kopieringen misslyckades",
   "download": "Ladda ner .swift",
   "empty": "Klistra in JSON eller ladda exemplet för att generera Swift-strukturer.",
-  "invalid": "Kontrollera JSON-syntaxen och ta bort dubbla eller Unicode-ekvivalenta nycklar.",
+  "invalid": "Kontrollera JSON-syntaxen och ta bort dubbla eller Unicode-ekvivalenta nycklar. Använd heltal inom intervallet för Int64 eller UInt64 och decimaltal inom intervallet för Double.",
   "root": "Använd ett JSON-objekt eller en array.",
   "badName": "Använd ett icke-reserverat namn som börjar med A–Z. Högst 64 ASCII-bokstäver, siffror eller understreck.",
   "limit": "Använd ett mindre exempel. Gränserna omfattar 1 MiB, 32 nivåer, 2 000 fält och 200 strukturer.",

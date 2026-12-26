@@ -11,7 +11,7 @@
   "failed": "Kopiering mislyktes",
   "download": "Last ned .swift",
   "empty": "Lim inn JSON eller last eksemplet for å generere Swift-strukturer.",
-  "invalid": "Kontroller JSON-syntaksen og fjern dupliserte eller Unicode-ekvivalente nøkler.",
+  "invalid": "Kontroller JSON-syntaksen og fjern dupliserte eller Unicode-ekvivalente nøkler. Bruk heltall innenfor området til Int64 eller UInt64 og desimaltall innenfor området til Double.",
   "root": "Bruk et JSON-objekt eller en array.",
   "badName": "Bruk et ikke-reservert navn som starter med A–Z. Høyst 64 ASCII-bokstaver, sifre eller understreker.",
   "limit": "Bruk et mindre eksempel. Grensene omfatter 1 MiB, 32 nivåer, 2 000 felt og 200 strukturer.",

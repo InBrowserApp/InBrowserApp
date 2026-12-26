@@ -7,21 +7,24 @@ import {
   type Result,
 } from "@workspace/json-model"
 export { maxBytes } from "@workspace/json-model"
-type Numeric = "Int64" | "wide" | "UInt64" | "Double" | "JSONValue"
+type Numeric = "Int64" | "wide" | "UInt64" | "Double"
 type Value = Shape<Numeric>
 function numberType(token: string): Numeric {
   if (/[.eE]/.test(token)) {
     const n = Number(token)
-    return Number.isFinite(n) &&
-      (n !== 0 || !/[1-9]/.test(token.split(/[eE]/)[0]!))
-      ? "Double"
-      : "JSONValue"
+    if (
+      !Number.isFinite(n) ||
+      (n === 0 && /[1-9]/.test(token.split(/[eE]/)[0]!))
+    )
+      throw new SyntaxError()
+    return "Double"
   }
-  if (token.length > 20) return "JSONValue"
+  if (token.length > 20) throw new SyntaxError()
   if (Number.isSafeInteger(Number(token))) return "Int64"
   const n = BigInt(token)
   if (BigInt.asIntN(64, n) === n) return "wide"
-  return BigInt.asUintN(64, n) === n ? "UInt64" : "JSONValue"
+  if (BigInt.asUintN(64, n) === n) return "UInt64"
+  throw new SyntaxError()
 }
 export function readSample(text: string) {
   return read(text, numberType)
@@ -48,6 +51,20 @@ function rawKey(key: string) {
     ) +
     '"'
   )
+}
+
+// Swift compares String keys by canonical equivalence, including in dictionaries.
+function checkKeys(fields: Map<string, unknown>) {
+  if (
+    new Set(Array.from(fields.keys(), (key) => key.normalize())).size !==
+    fields.size
+  )
+    throw new SyntaxError()
+}
+
+function checkFallback(value: Value) {
+  if (value instanceof Map) checkKeys(value)
+  if (value instanceof Map || Array.isArray(value)) value.forEach(checkFallback)
 }
 
 export function generate(
@@ -79,18 +96,16 @@ export function generate(
       else if (known.every((v) => v === "Int64" || v === "Double"))
         type = "Double"
     }
-    if (type === "JSONValue") unknown = true
+    if (type === "JSONValue") {
+      known.forEach(checkFallback)
+      unknown = true
+    }
     return type + (known.length < values.length ? "?" : "")
   }
   function model(records: Map<string, Value>[], type: string) {
     const fields = group(records)
     if (models.size - reserved.size > 200) throw new RangeError()
-    // Swift compares String raw values by canonical equivalence.
-    if (
-      new Set(Array.from(fields.keys(), (k) => k.normalize())).size !==
-      fields.size
-    )
-      throw new SyntaxError()
+    checkKeys(fields)
     const used = new Map<string, number>()
     const lines: string[] = []
     const keys: string[] = []

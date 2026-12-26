@@ -11,7 +11,7 @@
   "failed": "No se pudo copiar",
   "download": "Descargar .swift",
   "empty": "Pega JSON o carga el ejemplo para generar estructuras Swift.",
-  "invalid": "Revisa la sintaxis JSON y elimina las claves duplicadas o equivalentes en Unicode.",
+  "invalid": "Revisa la sintaxis JSON y elimina las claves duplicadas o equivalentes en Unicode. Usa enteros dentro del rango de Int64 o UInt64 y decimales dentro del rango de Double.",
   "root": "Usa un objeto o matriz JSON.",
   "badName": "Usa un nombre no reservado que empiece con A–Z. Introduce hasta 64 letras ASCII, dígitos o guiones bajos.",
   "limit": "Usa una muestra menor. Los límites incluyen 1 MiB, 32 niveles, 2.000 campos y 200 estructuras.",

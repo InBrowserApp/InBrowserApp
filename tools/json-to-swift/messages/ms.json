@@ -11,7 +11,7 @@
   "failed": "Gagal menyalin",
   "download": "Muat turun .swift",
   "empty": "Tampal JSON atau muatkan contoh untuk menjana struct Swift.",
-  "invalid": "Semak sintaks JSON dan buang kunci pendua atau yang setara dalam Unicode.",
+  "invalid": "Semak sintaks JSON dan buang kunci pendua atau yang setara dalam Unicode. Gunakan integer dalam julat Int64 atau UInt64 dan perpuluhan dalam julat Double.",
   "root": "Gunakan objek atau tatasusunan JSON.",
   "badName": "Gunakan nama yang bukan kata terpelihara dan bermula dengan A–Z. Masukkan sehingga 64 huruf ASCII, digit atau garis bawah.",
   "limit": "Gunakan contoh yang lebih kecil. Had termasuk 1 MiB, 32 aras, 2,000 medan dan 200 struct.",

@@ -11,7 +11,7 @@
   "failed": "Kopieren fehlgeschlagen",
   "download": ".swift herunterladen",
   "empty": "Füge JSON ein oder lade das Beispiel, um Swift-Structs zu erzeugen.",
-  "invalid": "Prüfe die JSON-Syntax und entferne doppelte oder Unicode-äquivalente Schlüssel.",
+  "invalid": "Prüfe die JSON-Syntax und entferne doppelte oder Unicode-äquivalente Schlüssel. Verwende Ganzzahlen im Bereich von Int64 oder UInt64 und Dezimalzahlen im Bereich von Double.",
   "root": "Verwende ein JSON-Objekt oder Array.",
   "badName": "Verwende einen nicht reservierten Namen, der mit A–Z beginnt. Höchstens 64 ASCII-Buchstaben, Ziffern oder Unterstriche.",
   "limit": "Verwende ein kleineres Beispiel. Die Grenzen umfassen 1 MiB, 32 Ebenen, 2.000 Felder und 200 Structs.",

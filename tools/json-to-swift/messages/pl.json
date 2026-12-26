@@ -11,7 +11,7 @@
   "failed": "Nie udało się skopiować",
   "download": "Pobierz .swift",
   "empty": "Wklej JSON lub wczytaj przykład, aby wygenerować struktury Swift.",
-  "invalid": "Sprawdź składnię JSON i usuń klucze zduplikowane lub równoważne w Unicode.",
+  "invalid": "Sprawdź składnię JSON i usuń klucze zduplikowane lub równoważne w Unicode. Użyj liczb całkowitych z zakresu Int64 lub UInt64 oraz liczb dziesiętnych z zakresu Double.",
   "root": "Użyj obiektu lub tablicy JSON.",
   "badName": "Użyj niezarezerwowanej nazwy zaczynającej się od A–Z, zawierającej do 64 liter ASCII, cyfr lub podkreślników.",
   "limit": "Użyj mniejszego przykładu. Limity obejmują 1 MiB, 32 poziomy, 2000 pól i 200 struktur.",

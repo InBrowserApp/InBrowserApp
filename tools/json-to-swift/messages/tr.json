@@ -11,7 +11,7 @@
   "failed": "Kopyalanamadı",
   "download": ".swift indir",
   "empty": "Swift yapıları oluşturmak için JSON yapıştırın veya örneği yükleyin.",
-  "invalid": "JSON söz dizimini kontrol edin ve yinelenen veya Unicode açısından eşdeğer anahtarları kaldırın.",
+  "invalid": "JSON söz dizimini kontrol edin ve yinelenen veya Unicode açısından eşdeğer anahtarları kaldırın. Int64 veya UInt64 aralığında tam sayılar ve Double aralığında ondalık sayılar kullanın.",
   "root": "Bir JSON nesnesi veya dizisi kullanın.",
   "badName": "A–Z ile başlayan, ayrılmış olmayan bir ad kullanın. En fazla 64 ASCII harfi, rakam veya alt çizgi girin.",
   "limit": "Daha küçük bir örnek kullanın. Sınırlar 1 MiB, 32 düzey, 2.000 alan ve 200 yapı içerir.",

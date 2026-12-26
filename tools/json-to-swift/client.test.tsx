@@ -62,7 +62,7 @@ it("quotes Swift interpolation, supplementary scalars and control characters", (
 
 it("handles signed, unsigned and mixed numbers without rounding wide integers into Double", () => {
   const { code, unknown } = output(
-    '{"min":-9223372036854775808,"max":18446744073709551615,"huge":123456789012345678901,"price":[1,2.5],"wide":[9223372036854775807,2.5],"small":1e-500,"zero":0e123,"big":1e309,"items":[],"mixed":[1,true],"x":{},"n":null}'
+    '{"min":-9223372036854775808,"max":18446744073709551615,"price":[1,2.5],"wide":[9223372036854775807,2.5],"zero":0e123,"items":[],"mixed":[1,true],"x":{},"n":null}'
   )
   expect(unknown).toBe(true)
   for (const s of [
@@ -74,12 +74,26 @@ it("handles signed, unsigned and mixed numbers without rounding wide integers in
     "enum JSONValue: Codable",
   ])
     expect(code).toContain(s)
-  for (const k of ["huge", "big", "small", "x"])
-    expect(code).toContain("let " + k + ": JSONValue")
+  expect(code).toContain("let x: JSONValue")
   for (const k of ["wide", "mixed", "items"])
     expect(code).toContain("let " + k + ": [JSONValue]")
-  expect(output("[18446744073709551616]").unknown).toBe(true)
   expect(output("{}").code).toContain("typealias Response = JSONValue")
+})
+
+it("rejects out-of-range numbers and overlapping keys even in mixed arrays", () => {
+  expect(output('[true,{"é":1},{"e\\u0301":2}]').unknown).toBe(true)
+  for (const value of [
+    "18446744073709551616",
+    "-9223372036854775809",
+    "123456789012345678901",
+    "1e-500",
+    "1e309",
+    '{"items":[{"é":1,"e\\u0301":2}]}',
+  ]) {
+    expect(generate(readSample("[true," + value + "]"), "Response")).toEqual({
+      error: "invalid",
+    })
+  }
 })
 
 it("rejects ambiguous Swift keys, reserved names and excessive generated models", () => {
