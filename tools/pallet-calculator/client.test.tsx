@@ -110,3 +110,9 @@ test("isolates row arithmetic in right-to-left clipboard text", async () => {
   await screen.findByText(m.copied)
   expect(writeText.mock.calls[0]?.[0]).toContain("\u20661 × 2 + 1 × 4\u2069")
 })
+
+test("prefers one orientation when rotating some rows adds no capacity", () => {
+  const { plan } = calc({ boxLength: "30", boxWidth: "20", deckWidth: "100" })
+  expect(plan?.total).toBe(20)
+  expect(plan?.bands).toMatchObject([{ rows: 5, across: 4 }])
+})

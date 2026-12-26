@@ -17,13 +17,14 @@ export const blank = Object.fromEntries(
 ) as Inputs
 
 function layout(length: number, width: number, w: number, h: number) {
-  let total = 0
-  let bestRows = 0,
-    bestExtra = 0
   // For a fixed number of rows of one orientation, fill the rest with turned rows.
   const across = Math.floor(length / w)
   const turned = Math.floor(length / h)
   const maxRows = across ? Math.floor(width / h) : 0
+  // Keep a uniform layout unless turning rows actually fits more boxes.
+  let bestRows = maxRows
+  let bestExtra = 0
+  let total = maxRows * across
   for (let rows = 0; rows <= maxRows; rows++) {
     const extra = Math.floor((width - rows * h) / w)
     const count = rows * across + extra * turned
