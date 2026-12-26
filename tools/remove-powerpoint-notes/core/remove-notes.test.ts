@@ -3,6 +3,7 @@ import {
   BlobWriter,
   TextReader,
   TextWriter,
+  Uint8ArrayReader,
   ZipReader,
   ZipWriter,
   type FileEntry,
@@ -26,7 +27,9 @@ const link = (kind: string, target: string, uri = ns) =>
   `<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="ref" Type="${uri}/${kind}" Target="${target}"/></Relationships>`
 const presentation = (uri = ns) =>
   `<p:presentation xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:r="${uri}"><p:sldIdLst><p:sldId id="256" r:id="ref"/></p:sldIdLst></p:presentation>`
-async function deck(changes: Record<string, string | undefined> = {}) {
+async function deck(
+  changes: Record<string, string | Uint8Array | undefined> = {}
+) {
   const writer = new ZipWriter(new BlobWriter(), { useWebWorkers: false })
   await writer.add("ppt/", undefined, { directory: true })
   const parts = {
@@ -45,7 +48,13 @@ async function deck(changes: Record<string, string | undefined> = {}) {
     ...changes,
   }
   for (const [path, data] of Object.entries(parts))
-    if (data !== undefined) await writer.add(path, new TextReader(data))
+    if (data !== undefined)
+      await writer.add(
+        path,
+        typeof data === "string"
+          ? new TextReader(data)
+          : new Uint8ArrayReader(data)
+      )
   return new File([await writer.close()], "Slides.PPTX")
 }
 test("removes the notes page, its links and declaration but keeps the hidden slide, media and master", async () => {
@@ -207,4 +216,44 @@ test("rejects partial cleanup when a notes link points to a retained part", asyn
       })
     )
   ).toMatchObject({ removed: 1 })
+})
+
+test("resolves relative part references and rejects unrelated origins", async () => {
+  const file = await deck({
+    [root]: link("officeDocument", "./ppt/presentation.xml"),
+    [presentationRels]: link("slide", "./slides/slide1.xml"),
+  })
+  expect(await removeNotes(file)).toMatchObject({ removed: 1 })
+  const external = link("slide", "https://example.org/ppt/slides/slide1.xml")
+  expect(await removeNotes(await deck({ [presentationRels]: external }))).toBe(
+    "failed"
+  )
+})
+
+test("rewrites UTF-16 XML parts as readable UTF-8", async () => {
+  function utf16(xml: string, littleEndian: boolean) {
+    const text = '\uFEFF<?xml version="1.0" encoding="UTF-16"?>' + xml
+    const bytes = new Uint8Array(text.length * 2)
+    const view = new DataView(bytes.buffer)
+    for (let i = 0; i < text.length; i++)
+      view.setUint16(i * 2, text.charCodeAt(i), littleEndian)
+    return bytes
+  }
+  const file = await deck({
+    [manifest]: utf16(types, true),
+    [rels]: utf16(link("notesSlide", "../notesSlides/notesSlide1.xml"), false),
+  })
+  const reply = await removeNotes(file)
+  if (typeof reply === "string") throw new Error(reply)
+  const reader = new ZipReader(new BlobReader(reply.blob), {
+    useWebWorkers: false,
+  })
+  for await (const entry of reader.getEntriesGenerator()) {
+    if (!entry.directory && [manifest, rels].includes(entry.filename)) {
+      const text = await entry.getData(new TextWriter())
+      expect(text).not.toMatch(/UTF-16|notesSlide/i)
+    }
+  }
+  await reader.close()
+  expect(await removeNotes(new File([reply.blob], "copy.pptx"))).toBe("empty")
 })

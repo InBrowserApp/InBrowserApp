@@ -22,7 +22,13 @@ async function parse(entry: FileEntry | undefined) {
   const bytes = await entry.getData(new Uint8ArrayWriter(), {
     checkSignature: true,
   })
-  const text = new TextDecoder("utf-8", { fatal: true }).decode(bytes)
+  const encoding =
+    bytes[0] === 0xff && bytes[1] === 0xfe
+      ? "utf-16le"
+      : bytes[0] === 0xfe && bytes[1] === 0xff
+        ? "utf-16be"
+        : "utf-8"
+  const text = new TextDecoder(encoding, { fatal: true }).decode(bytes)
   if (text.includes("<!DOCTYPE")) throw new Error("Unexpected DTD")
   return new DOMParser({
     onError: (_level, message) => {
@@ -55,12 +61,20 @@ async function internalLinks(entry: FileEntry | undefined, kind: string) {
   )
 }
 
+function resolvePart(target: string, owner = "") {
+  const origin = "https://pptx.invalid"
+  const url = new URL(target, origin + "/" + owner)
+  if (url.origin !== origin || url.search || url.hash)
+    throw new Error("Invalid part reference")
+  return decodeURIComponent(url.pathname.slice(1))
+}
+
 // Check the slide list without inflating slide contents or following external links.
 async function validDeck(files: Map<string, FileEntry>, omit: Set<string>) {
   const root = await internalLinks(files.get("_rels/.rels"), "officeDocument")
   if (
     root.length !== 1 ||
-    root[0]?.getAttribute("Target")?.replace(/^\//, "") !== main
+    resolvePart(root[0]?.getAttribute("Target") ?? "") !== main
   )
     return false
   const deck = (await parse(files.get(main))).documentElement
@@ -77,7 +91,7 @@ async function validDeck(files: Map<string, FileEntry>, omit: Set<string>) {
     const id = link.getAttribute("Id")
     const target = link.getAttribute("Target")
     if (!id || !target || ids.has(id)) return false
-    const path = target.startsWith("/") ? target.slice(1) : "ppt/" + target
+    const path = resolvePart(target, main)
     if (omit.has(path) || !files.has(path)) return false
     ids.add(id)
   }
@@ -139,12 +153,7 @@ async function cleanReferences(entry: FileEntry, omit: Set<string>) {
     // Relationship targets are relative to the source part, not its _rels directory.
     const source = entry.filename.replace(/(^|\/)_rels\//, "$1")
     const target = link.getAttribute("Target")
-    if (
-      !target ||
-      !omit.has(
-        new URL(target, "https://pptx.invalid/" + source).pathname.slice(1)
-      )
-    )
+    if (!target || !omit.has(resolvePart(target, source)))
       throw new Error("Unaccounted notes page")
     link.parentNode!.removeChild(link)
   }
@@ -197,6 +206,9 @@ export async function removeNotes(file: File): Promise<Reply> {
             ? await cleanReferences(entry, omit)
             : undefined
       if (edited) {
+        // Blob encodes text as UTF-8, the default for XML without a declaration.
+        if (edited.firstChild?.nodeName === "xml")
+          edited.removeChild(edited.firstChild)
         const body = new XMLSerializer().serializeToString(edited)
         await writer.add(path, new BlobReader(new Blob([body])), {
           dataDescriptor: false,
