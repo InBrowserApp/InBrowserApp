@@ -1,0 +1,4 @@
+{
+  "name": "Mostrar hojas ocultas de Excel",
+  "description": "Encuentra hojas ocultas y VeryHidden en un libro XLSX. Revisa sus nombres y descarga una copia con todas visibles sin subir el archivo."
+}

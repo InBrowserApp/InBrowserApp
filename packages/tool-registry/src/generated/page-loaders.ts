@@ -1529,6 +1529,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "typst-to-pdf-converter": () => import("@tool/typst-to-pdf-converter/page"),
   "typst-viewer": () => import("@tool/typst-viewer/page"),
   "ulid-generator": () => import("@tool/ulid-generator/page"),
+  "unhide-excel-sheets": () => import("@tool/unhide-excel-sheets/page"),
   "unicode-escape-unescape": () => import("@tool/unicode-escape-unescape/page"),
   "unicode-invisible-character-checker": () =>
     import("@tool/unicode-invisible-character-checker/page"),

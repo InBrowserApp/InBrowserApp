@@ -6043,6 +6043,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Отобразить листы Excel",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Unicode экранирование / деэкранирование",
     slug: "unicode-escape-unescape",

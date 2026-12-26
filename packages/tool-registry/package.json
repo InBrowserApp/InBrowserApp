@@ -1215,6 +1215,7 @@
     "@tool/typst-to-pdf-converter": "workspace:*",
     "@tool/typst-viewer": "workspace:*",
     "@tool/ulid-generator": "workspace:*",
+    "@tool/unhide-excel-sheets": "workspace:*",
     "@tool/unicode-escape-unescape": "workspace:*",
     "@tool/unicode-invisible-character-checker": "workspace:*",
     "@tool/unicode-normalizer": "workspace:*",

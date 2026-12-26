@@ -6043,6 +6043,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Paparkan Helaian Excel Tersembunyi",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Pelepasan / Nyahlepasan Unicode",
     slug: "unicode-escape-unescape",

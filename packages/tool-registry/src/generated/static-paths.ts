@@ -111138,6 +111138,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "unhide-excel-sheets",
+    language: "ar",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "de",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "en",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "es",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "fr",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "he",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "hi",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "id",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "it",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "ja",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "ko",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "ms",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "nl",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "no",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "pl",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "pt",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "ru",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "sv",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "th",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "tr",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "vi",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "zh-CN",
+  },
+  {
+    slug: "unhide-excel-sheets",
+    language: "zh-TW",
+  },
+  {
     slug: "unicode-escape-unescape",
     language: "ar",
   },

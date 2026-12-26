@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Werkmap kiezen",
+  "changeFile": "Werkmap wijzigen",
+  "dropHint": "of zet hier een .xlsx-bestand neer",
+  "privacy": "Je werkmap blijft op dit apparaat.",
+  "hint": "Controleer welke bladen verborgen zijn voordat je een kopie downloadt. Het origineel blijft ongewijzigd.",
+  "busy": "Werkbladen controleren…",
+  "cancel": "Annuleren",
+  "limit": "Kies een XLSX van maximaal 64 MiB met minder bladen of ingesloten bestanden.",
+  "failed": "Kies een geldige, niet-ondertekende .xlsx-werkmap zonder versleuteling of macro’s.",
+  "protected": "De structuur van deze werkmap is beveiligd. Kies een onbeveiligde kopie.",
+  "empty": "Alle bladen zijn al zichtbaar.",
+  "found": "Verborgen bladen",
+  "hidden": "Verborgen",
+  "veryHidden": "Zeer verborgen",
+  "warning": "De kopie maakt alle bladen zichtbaar. Controleer gevoelige gegevens voordat je deelt.",
+  "download": "XLSX met alle bladen zichtbaar downloaden",
+  "clear": "Wissen"
+}

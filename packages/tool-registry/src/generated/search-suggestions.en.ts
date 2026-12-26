@@ -6043,6 +6043,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ulid-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Unhide Excel Sheets",
+    slug: "unhide-excel-sheets",
+  },
+  {
     category: "web",
     name: "Unicode Escape / Unescape",
     slug: "unicode-escape-unescape",

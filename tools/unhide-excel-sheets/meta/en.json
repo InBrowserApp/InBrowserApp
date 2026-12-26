@@ -1,0 +1,4 @@
+{
+  "name": "Unhide Excel Sheets",
+  "description": "Find hidden and VeryHidden sheets in an XLSX workbook. Review the sheet names and download a copy with all sheets visible, without uploading your file."
+}

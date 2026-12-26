@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Scegli cartella di lavoro",
+  "changeFile": "Cambia cartella di lavoro",
+  "dropHint": "oppure trascina qui un file .xlsx",
+  "privacy": "La cartella di lavoro rimane su questo dispositivo.",
+  "hint": "Controlla i fogli nascosti prima di scaricare una copia. Il file originale resta invariato.",
+  "busy": "Controllo dei fogli…",
+  "cancel": "Annulla",
+  "limit": "Scegli un file XLSX fino a 64 MiB con meno fogli o file incorporati.",
+  "failed": "Scegli una cartella .xlsx valida, non firmata, senza crittografia o macro.",
+  "protected": "La struttura della cartella è protetta. Scegli una copia non protetta.",
+  "empty": "Tutti i fogli sono già visibili.",
+  "found": "Fogli nascosti",
+  "hidden": "Nascosto",
+  "veryHidden": "Molto nascosto",
+  "warning": "La copia rende visibili tutti i fogli. Controlla i dati sensibili prima di condividerla.",
+  "download": "Scarica XLSX con tutti i fogli visibili",
+  "clear": "Cancella"
+}
