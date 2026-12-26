@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de escore z",
+  "description": "Converta um escore bruto em escore z e percentil normal, ou calcule o escore a partir de um percentil. Informe a média e o desvio padrão para ver o escore em uma curva em sino."
+}

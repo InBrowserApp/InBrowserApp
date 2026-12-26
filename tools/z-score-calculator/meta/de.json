@@ -1,0 +1,4 @@
+{
+  "name": "Z-Wert-Rechner",
+  "description": "Wandle einen Rohwert in einen Z-Wert und ein Perzentil der Normalverteilung um oder berechne einen Rohwert aus einem Perzentil. Gib Mittelwert und Standardabweichung ein, um den Wert auf einer Glockenkurve zu sehen."
+}

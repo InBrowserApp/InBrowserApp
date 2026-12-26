@@ -6088,6 +6088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yaml-to-toml-converter",
   },
   {
+    category: "math",
+    name: "Kalkulator wyniku Z",
+    slug: "z-score-calculator",
+  },
+  {
     category: "developer",
     name: "Kreator ZIP",
     slug: "zip-creator",

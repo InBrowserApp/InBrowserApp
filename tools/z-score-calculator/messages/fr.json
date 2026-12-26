@@ -1,0 +1,21 @@
+{
+  "known": "Valeur connue",
+  "raw": "Score brut",
+  "z": "Score z",
+  "percentile": "Percentile",
+  "mean": "Moyenne",
+  "sd": "Écart type",
+  "result": "Scores équivalents",
+  "curve": "Loi normale centrée réduite",
+  "note": "La zone ombrée estime le pourcentage inférieur ou égal à ce score selon une loi normale.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "empty": "Saisissez la valeur connue, la moyenne et l’écart type.",
+  "invalid": "Saisissez un nombre sans séparateur de milliers.",
+  "positive": "Saisissez un écart type supérieur à zéro.",
+  "percentError": "Saisissez un percentile supérieur à 0 et inférieur à 100.",
+  "range": "Ces valeurs dépassent la plage numérique prise en charge.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

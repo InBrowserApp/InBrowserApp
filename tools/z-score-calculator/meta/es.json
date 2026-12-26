@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de puntuación z",
+  "description": "Convierte una puntuación directa en una puntuación z y un percentil normal, o calcula la puntuación a partir de un percentil. Introduce la media y la desviación estándar para verla en una curva de campana."
+}

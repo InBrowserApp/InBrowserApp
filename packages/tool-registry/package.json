@@ -1224,6 +1224,7 @@
     "@tool/xxhash-xxh64-hash-text-or-file": "workspace:*",
     "@tool/yaml-to-json-converter": "workspace:*",
     "@tool/yaml-to-toml-converter": "workspace:*",
+    "@tool/z-score-calculator": "workspace:*",
     "@tool/zip-creator": "workspace:*",
     "@tool/zip-file-recovery": "workspace:*",
     "@tool/zpl-viewer": "workspace:*",

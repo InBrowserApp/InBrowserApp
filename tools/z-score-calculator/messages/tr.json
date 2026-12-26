@@ -1,0 +1,21 @@
+{
+  "known": "Bilinen değer",
+  "raw": "Ham skor",
+  "z": "Z skoru",
+  "percentile": "Yüzdelik dilim",
+  "mean": "Ortalama",
+  "sd": "Standart sapma",
+  "result": "Eşdeğer skorlar",
+  "curve": "Standart normal dağılım",
+  "note": "Gölgeli alan, normal dağılımda bu skora eşit veya daha düşük değerlerin yaklaşık yüzdesini gösterir.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "empty": "Bilinen değeri, ortalamayı ve standart sapmayı girin.",
+  "invalid": "Binlik ayırıcı kullanmadan bir sayı girin.",
+  "positive": "Sıfırdan büyük bir standart sapma girin.",
+  "percentError": "0’dan büyük ve 100’den küçük bir yüzdelik dilim girin.",
+  "range": "Bu değerler desteklenen sayısal aralığın dışında.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

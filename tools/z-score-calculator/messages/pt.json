@@ -1,0 +1,21 @@
+{
+  "known": "Valor conhecido",
+  "raw": "Escore bruto",
+  "z": "Escore z",
+  "percentile": "Percentil",
+  "mean": "Média",
+  "sd": "Desvio padrão",
+  "result": "Escores equivalentes",
+  "curve": "Distribuição normal padrão",
+  "note": "A área sombreada estima a porcentagem igual ou inferior a este escore em uma distribuição normal.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "empty": "Informe o valor conhecido, a média e o desvio padrão.",
+  "invalid": "Informe um número sem separadores de milhar.",
+  "positive": "Informe um desvio padrão maior que zero.",
+  "percentError": "Informe um percentil maior que 0 e menor que 100.",
+  "range": "Esses valores estão fora do intervalo numérico aceito.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

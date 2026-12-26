@@ -1,0 +1,21 @@
+{
+  "known": "Nilai diketahui",
+  "raw": "Skor mentah",
+  "z": "Skor Z",
+  "percentile": "Persentil",
+  "mean": "Min",
+  "sd": "Sisihan piawai",
+  "result": "Skor setara",
+  "curve": "Taburan normal piawai",
+  "note": "Kawasan berlorek menganggarkan peratusan pada atau di bawah skor ini dalam taburan normal.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "empty": "Masukkan nilai diketahui, min dan sisihan piawai.",
+  "invalid": "Masukkan nombor tanpa pemisah ribu.",
+  "positive": "Masukkan sisihan piawai yang lebih besar daripada sifar.",
+  "percentError": "Masukkan persentil lebih daripada 0 dan kurang daripada 100.",
+  "range": "Nilai ini di luar julat nombor yang disokong.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

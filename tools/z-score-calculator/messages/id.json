@@ -1,0 +1,21 @@
+{
+  "known": "Nilai diketahui",
+  "raw": "Skor mentah",
+  "z": "Skor Z",
+  "percentile": "Persentil",
+  "mean": "Rata-rata",
+  "sd": "Simpangan baku",
+  "result": "Skor setara",
+  "curve": "Distribusi normal baku",
+  "note": "Area berarsir memperkirakan persentase pada atau di bawah skor ini dalam distribusi normal.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "empty": "Masukkan nilai yang diketahui, rata-rata, dan simpangan baku.",
+  "invalid": "Masukkan angka tanpa pemisah ribuan.",
+  "positive": "Masukkan simpangan baku yang lebih besar dari nol.",
+  "percentError": "Masukkan persentil lebih dari 0 dan kurang dari 100.",
+  "range": "Nilai ini berada di luar rentang angka yang didukung.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

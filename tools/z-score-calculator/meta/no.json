@@ -1,0 +1,4 @@
+{
+  "name": "Z-verdi-kalkulator",
+  "description": "Gjør om en råverdi til en z-verdi og en persentil i normalfordelingen, eller regn bakover fra en persentil. Oppgi gjennomsnitt og standardavvik for å se verdien på en klokkekurve."
+}

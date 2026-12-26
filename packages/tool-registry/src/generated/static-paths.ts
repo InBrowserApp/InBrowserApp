@@ -111966,6 +111966,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "z-score-calculator",
+    language: "ar",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "de",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "en",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "es",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "fr",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "he",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "hi",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "id",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "it",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "ja",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "ko",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "ms",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "nl",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "no",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "pl",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "pt",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "ru",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "sv",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "th",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "tr",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "vi",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "z-score-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "zip-creator",
     language: "ar",
   },
