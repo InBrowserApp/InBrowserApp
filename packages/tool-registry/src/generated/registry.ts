@@ -3245,6 +3245,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "add-outline-to-image",
+    category: "image",
+    icon: "layers",
+    tags: [
+      "outline image",
+      "add outline to PNG",
+      "sticker outline",
+      "white outline",
+      "stroke",
+      "transparent background",
+      "cutout",
+      "logo",
+    ],
+    locales: {
+      ar: {
+        name: "إضافة مخطط حول الصورة",
+        description:
+          "أضف مخططًا أبيض أو ملونًا حول صورة PNG أو WebP شفافة. اضبط عرض المخطط وعاين تأثير الملصق ونزّل PNG شفافًا محليًا.",
+      },
+      de: {
+        name: "Bild mit Kontur versehen",
+        description:
+          "Füge einem transparenten PNG oder WebP eine weiße oder farbige Kontur hinzu. Passe die Breite an, prüfe den Sticker-Effekt und lade lokal ein transparentes PNG herunter.",
+      },
+      en: {
+        name: "Add Outline to Image",
+        description:
+          "Add a white or colored outline around a transparent PNG or WebP. Adjust the stroke width, preview the sticker effect and download a transparent PNG locally.",
+      },
+      es: {
+        name: "Añadir contorno a una imagen",
+        description:
+          "Añade un contorno blanco o de color a un PNG o WebP transparente. Ajusta el grosor, previsualiza el efecto de pegatina y descarga un PNG transparente en tu dispositivo.",
+      },
+      fr: {
+        name: "Ajouter un contour à une image",
+        description:
+          "Ajoutez un contour blanc ou coloré à un PNG ou WebP transparent. Ajustez son épaisseur, prévisualisez l’effet autocollant et téléchargez un PNG transparent en local.",
+      },
+      he: {
+        name: "הוספת קו מתאר לתמונה",
+        description:
+          "הוסיפו קו מתאר לבן או צבעוני סביב תמונת PNG או WebP שקופה. התאימו את רוחב הקו, צפו באפקט המדבקה והורידו PNG שקוף למכשיר.",
+      },
+      hi: {
+        name: "छवि में आउटलाइन जोड़ें",
+        description:
+          "पारदर्शी PNG या WebP में सफेद या रंगीन आउटलाइन जोड़ें। स्ट्रोक की चौड़ाई बदलें, स्टिकर जैसा प्रभाव देखें और पारदर्शी PNG अपने डिवाइस पर डाउनलोड करें।",
+      },
+      id: {
+        name: "Tambahkan Garis Luar pada Gambar",
+        description:
+          "Tambahkan garis luar putih atau berwarna di sekitar PNG atau WebP transparan. Atur ketebalan, pratinjau efek stiker, dan unduh PNG transparan secara lokal.",
+      },
+      it: {
+        name: "Aggiungere un contorno a un’immagine",
+        description:
+          "Aggiungi un contorno bianco o colorato a un PNG o WebP trasparente. Regola lo spessore, visualizza l’effetto adesivo e scarica un PNG trasparente sul tuo dispositivo.",
+      },
+      ja: {
+        name: "画像に縁取りを追加",
+        description:
+          "透明な PNG や WebP に白または好きな色の縁取りを追加。幅を調整し、ステッカー風の仕上がりをプレビューして、透明 PNG をローカルに保存できます。",
+      },
+      ko: {
+        name: "이미지에 외곽선 추가",
+        description:
+          "투명 PNG 또는 WebP의 모양을 따라 흰색이나 원하는 색의 외곽선을 추가하세요. 두께를 조절하고 스티커 효과를 미리 본 뒤 투명 PNG를 기기에 다운로드합니다.",
+      },
+      ms: {
+        name: "Tambah Garis Luar pada Imej",
+        description:
+          "Tambah garis luar putih atau berwarna di sekeliling PNG atau WebP lutsinar. Laraskan lebar, pratonton kesan pelekat dan muat turun PNG lutsinar secara setempat.",
+      },
+      nl: {
+        name: "Omtrek aan afbeelding toevoegen",
+        description:
+          "Voeg een witte of gekleurde omtrek toe aan een transparante PNG of WebP. Pas de lijndikte aan, bekijk het stickereffect en download lokaal een transparante PNG.",
+      },
+      no: {
+        name: "Legg til omriss på bilde",
+        description:
+          "Legg til et hvitt eller farget omriss rundt en gjennomsiktig PNG eller WebP. Juster tykkelsen, forhåndsvis klistremerkeeffekten og last ned en gjennomsiktig PNG lokalt.",
+      },
+      pl: {
+        name: "Dodaj kontur do obrazu",
+        description:
+          "Dodaj biały lub kolorowy kontur wokół przezroczystego obrazu PNG lub WebP. Dostosuj szerokość, zobacz efekt naklejki i pobierz przezroczysty PNG na urządzenie.",
+      },
+      pt: {
+        name: "Adicionar contorno a uma imagem",
+        description:
+          "Adicione um contorno branco ou colorido a um PNG ou WebP transparente. Ajuste a espessura, visualize o efeito de autocolante e transfira um PNG transparente para o dispositivo.",
+      },
+      ru: {
+        name: "Добавить обводку к изображению",
+        description:
+          "Добавьте белую или цветную обводку вокруг прозрачного PNG или WebP. Настройте ширину, оцените эффект наклейки и скачайте прозрачный PNG на устройство.",
+      },
+      sv: {
+        name: "Lägg till kontur på bild",
+        description:
+          "Lägg till en vit eller färgad kontur runt en transparent PNG eller WebP. Justera tjockleken, förhandsgranska klistermärkeseffekten och ladda ner en transparent PNG lokalt.",
+      },
+      th: {
+        name: "เพิ่มเส้นขอบรอบรูปภาพ",
+        description:
+          "เพิ่มเส้นขอบสีขาวหรือสีอื่นรอบรูปทรงใน PNG หรือ WebP พื้นหลังโปร่งใส ปรับความหนา ดูตัวอย่างเอฟเฟกต์สติกเกอร์ และดาวน์โหลด PNG โปร่งใสลงเครื่อง",
+      },
+      tr: {
+        name: "Resme dış çizgi ekle",
+        description:
+          "Şeffaf PNG veya WebP etrafına beyaz ya da renkli dış çizgi ekleyin. Çizgi genişliğini ayarlayın, çıkartma efektini önizleyin ve şeffaf PNG dosyasını cihazınıza indirin.",
+      },
+      vi: {
+        name: "Thêm đường viền cho hình ảnh",
+        description:
+          "Thêm đường viền trắng hoặc có màu quanh hình PNG hay WebP trong suốt. Điều chỉnh độ dày, xem trước hiệu ứng sticker và tải PNG trong suốt về máy.",
+      },
+      "zh-CN": {
+        name: "为图片添加描边",
+        description:
+          "为透明 PNG 或 WebP 添加白色或彩色描边。调整描边宽度，预览贴纸效果，并在本地下载透明 PNG。",
+      },
+      "zh-TW": {
+        name: "為圖片加上描邊",
+        description:
+          "為透明 PNG 或 WebP 加上白色或彩色描邊。調整描邊寬度、預覽貼紙效果，並在本機下載透明 PNG。",
+      },
+    },
+    relatedTools: [
+      "image-background-remover",
+      "transparent-image-trimmer",
+      "add-border-to-image",
+      "image-resizer",
+    ],
+  },
+  {
     slug: "add-prefix-suffix",
     category: "text",
     icon: "braces",
@@ -187360,6 +187498,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "text-line-filter",
       "text-line-sorter",
       "text-log-viewer",
+    ],
+  },
+  "add-outline-to-image": {
+    slug: "add-outline-to-image",
+    category: "image",
+    icon: "layers",
+    tags: [
+      "outline image",
+      "add outline to PNG",
+      "sticker outline",
+      "white outline",
+      "stroke",
+      "transparent background",
+      "cutout",
+      "logo",
+    ],
+    locales: {
+      ar: {
+        name: "إضافة مخطط حول الصورة",
+        description:
+          "أضف مخططًا أبيض أو ملونًا حول صورة PNG أو WebP شفافة. اضبط عرض المخطط وعاين تأثير الملصق ونزّل PNG شفافًا محليًا.",
+      },
+      de: {
+        name: "Bild mit Kontur versehen",
+        description:
+          "Füge einem transparenten PNG oder WebP eine weiße oder farbige Kontur hinzu. Passe die Breite an, prüfe den Sticker-Effekt und lade lokal ein transparentes PNG herunter.",
+      },
+      en: {
+        name: "Add Outline to Image",
+        description:
+          "Add a white or colored outline around a transparent PNG or WebP. Adjust the stroke width, preview the sticker effect and download a transparent PNG locally.",
+      },
+      es: {
+        name: "Añadir contorno a una imagen",
+        description:
+          "Añade un contorno blanco o de color a un PNG o WebP transparente. Ajusta el grosor, previsualiza el efecto de pegatina y descarga un PNG transparente en tu dispositivo.",
+      },
+      fr: {
+        name: "Ajouter un contour à une image",
+        description:
+          "Ajoutez un contour blanc ou coloré à un PNG ou WebP transparent. Ajustez son épaisseur, prévisualisez l’effet autocollant et téléchargez un PNG transparent en local.",
+      },
+      he: {
+        name: "הוספת קו מתאר לתמונה",
+        description:
+          "הוסיפו קו מתאר לבן או צבעוני סביב תמונת PNG או WebP שקופה. התאימו את רוחב הקו, צפו באפקט המדבקה והורידו PNG שקוף למכשיר.",
+      },
+      hi: {
+        name: "छवि में आउटलाइन जोड़ें",
+        description:
+          "पारदर्शी PNG या WebP में सफेद या रंगीन आउटलाइन जोड़ें। स्ट्रोक की चौड़ाई बदलें, स्टिकर जैसा प्रभाव देखें और पारदर्शी PNG अपने डिवाइस पर डाउनलोड करें।",
+      },
+      id: {
+        name: "Tambahkan Garis Luar pada Gambar",
+        description:
+          "Tambahkan garis luar putih atau berwarna di sekitar PNG atau WebP transparan. Atur ketebalan, pratinjau efek stiker, dan unduh PNG transparan secara lokal.",
+      },
+      it: {
+        name: "Aggiungere un contorno a un’immagine",
+        description:
+          "Aggiungi un contorno bianco o colorato a un PNG o WebP trasparente. Regola lo spessore, visualizza l’effetto adesivo e scarica un PNG trasparente sul tuo dispositivo.",
+      },
+      ja: {
+        name: "画像に縁取りを追加",
+        description:
+          "透明な PNG や WebP に白または好きな色の縁取りを追加。幅を調整し、ステッカー風の仕上がりをプレビューして、透明 PNG をローカルに保存できます。",
+      },
+      ko: {
+        name: "이미지에 외곽선 추가",
+        description:
+          "투명 PNG 또는 WebP의 모양을 따라 흰색이나 원하는 색의 외곽선을 추가하세요. 두께를 조절하고 스티커 효과를 미리 본 뒤 투명 PNG를 기기에 다운로드합니다.",
+      },
+      ms: {
+        name: "Tambah Garis Luar pada Imej",
+        description:
+          "Tambah garis luar putih atau berwarna di sekeliling PNG atau WebP lutsinar. Laraskan lebar, pratonton kesan pelekat dan muat turun PNG lutsinar secara setempat.",
+      },
+      nl: {
+        name: "Omtrek aan afbeelding toevoegen",
+        description:
+          "Voeg een witte of gekleurde omtrek toe aan een transparante PNG of WebP. Pas de lijndikte aan, bekijk het stickereffect en download lokaal een transparante PNG.",
+      },
+      no: {
+        name: "Legg til omriss på bilde",
+        description:
+          "Legg til et hvitt eller farget omriss rundt en gjennomsiktig PNG eller WebP. Juster tykkelsen, forhåndsvis klistremerkeeffekten og last ned en gjennomsiktig PNG lokalt.",
+      },
+      pl: {
+        name: "Dodaj kontur do obrazu",
+        description:
+          "Dodaj biały lub kolorowy kontur wokół przezroczystego obrazu PNG lub WebP. Dostosuj szerokość, zobacz efekt naklejki i pobierz przezroczysty PNG na urządzenie.",
+      },
+      pt: {
+        name: "Adicionar contorno a uma imagem",
+        description:
+          "Adicione um contorno branco ou colorido a um PNG ou WebP transparente. Ajuste a espessura, visualize o efeito de autocolante e transfira um PNG transparente para o dispositivo.",
+      },
+      ru: {
+        name: "Добавить обводку к изображению",
+        description:
+          "Добавьте белую или цветную обводку вокруг прозрачного PNG или WebP. Настройте ширину, оцените эффект наклейки и скачайте прозрачный PNG на устройство.",
+      },
+      sv: {
+        name: "Lägg till kontur på bild",
+        description:
+          "Lägg till en vit eller färgad kontur runt en transparent PNG eller WebP. Justera tjockleken, förhandsgranska klistermärkeseffekten och ladda ner en transparent PNG lokalt.",
+      },
+      th: {
+        name: "เพิ่มเส้นขอบรอบรูปภาพ",
+        description:
+          "เพิ่มเส้นขอบสีขาวหรือสีอื่นรอบรูปทรงใน PNG หรือ WebP พื้นหลังโปร่งใส ปรับความหนา ดูตัวอย่างเอฟเฟกต์สติกเกอร์ และดาวน์โหลด PNG โปร่งใสลงเครื่อง",
+      },
+      tr: {
+        name: "Resme dış çizgi ekle",
+        description:
+          "Şeffaf PNG veya WebP etrafına beyaz ya da renkli dış çizgi ekleyin. Çizgi genişliğini ayarlayın, çıkartma efektini önizleyin ve şeffaf PNG dosyasını cihazınıza indirin.",
+      },
+      vi: {
+        name: "Thêm đường viền cho hình ảnh",
+        description:
+          "Thêm đường viền trắng hoặc có màu quanh hình PNG hay WebP trong suốt. Điều chỉnh độ dày, xem trước hiệu ứng sticker và tải PNG trong suốt về máy.",
+      },
+      "zh-CN": {
+        name: "为图片添加描边",
+        description:
+          "为透明 PNG 或 WebP 添加白色或彩色描边。调整描边宽度，预览贴纸效果，并在本地下载透明 PNG。",
+      },
+      "zh-TW": {
+        name: "為圖片加上描邊",
+        description:
+          "為透明 PNG 或 WebP 加上白色或彩色描邊。調整描邊寬度、預覽貼紙效果，並在本機下載透明 PNG。",
+      },
+    },
+    relatedTools: [
+      "image-background-remover",
+      "transparent-image-trimmer",
+      "add-border-to-image",
+      "image-resizer",
     ],
   },
   "add-prefix-suffix": {

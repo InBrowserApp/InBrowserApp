@@ -123,6 +123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-line-numbers",
   },
   {
+    category: "image",
+    name: "Thêm đường viền cho hình ảnh",
+    slug: "add-outline-to-image",
+  },
+  {
     category: "text",
     name: "Thêm tiền tố và hậu tố cho từng dòng",
     slug: "add-prefix-suffix",

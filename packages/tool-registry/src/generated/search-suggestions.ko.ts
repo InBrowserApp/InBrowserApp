@@ -123,6 +123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "add-line-numbers",
   },
   {
+    category: "image",
+    name: "이미지에 외곽선 추가",
+    slug: "add-outline-to-image",
+  },
+  {
     category: "text",
     name: "각 줄에 접두사와 접미사 추가",
     slug: "add-prefix-suffix",
