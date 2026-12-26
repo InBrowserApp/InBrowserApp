@@ -2223,6 +2223,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "diagram",
+    name: "Generador de gráficos de embudo",
+    slug: "funnel-chart-maker",
+  },
+  {
     category: "image",
     name: "Creador de patrones de cuentas termofusibles",
     slug: "fuse-bead-pattern-maker",

@@ -2223,6 +2223,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "diagram",
+    name: "Huni grafiği oluşturucu",
+    slug: "funnel-chart-maker",
+  },
+  {
     category: "image",
     name: "Ütü Boncuğu Deseni Oluştur",
     slug: "fuse-bead-pattern-maker",

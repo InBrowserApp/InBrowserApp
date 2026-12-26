@@ -2223,6 +2223,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "diagram",
+    name: "Kreator wykresów lejkowych",
+    slug: "funnel-chart-maker",
+  },
+  {
     category: "image",
     name: "Kreator wzorów z koralików do prasowania",
     slug: "fuse-bead-pattern-maker",

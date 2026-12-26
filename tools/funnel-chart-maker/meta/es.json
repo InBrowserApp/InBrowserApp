@@ -1,0 +1,4 @@
+{
+  "name": "Generador de gráficos de embudo",
+  "description": "Crea un embudo de conversión con el número de personas por etapa. Detecta dónde pierdes más usuarios, compara tasas de abandono y descarga el gráfico en PNG o SVG."
+}

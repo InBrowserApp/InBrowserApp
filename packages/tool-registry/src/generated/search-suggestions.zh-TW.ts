@@ -2223,6 +2223,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "diagram",
+    name: "漏斗圖產生器",
+    slug: "funnel-chart-maker",
+  },
+  {
     category: "image",
     name: "拼豆圖紙產生器",
     slug: "fuse-bead-pattern-maker",

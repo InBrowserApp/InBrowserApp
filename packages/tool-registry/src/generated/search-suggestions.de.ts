@@ -2223,6 +2223,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "diagram",
+    name: "Trichterdiagramm erstellen",
+    slug: "funnel-chart-maker",
+  },
+  {
     category: "image",
     name: "Bügelperlen-Vorlagen erstellen",
     slug: "fuse-bead-pattern-maker",

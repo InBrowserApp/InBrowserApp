@@ -2223,6 +2223,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "diagram",
+    name: "Создание воронки конверсии онлайн",
+    slug: "funnel-chart-maker",
+  },
+  {
     category: "image",
     name: "Редактор схем для термомозаики",
     slug: "fuse-bead-pattern-maker",
