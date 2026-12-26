@@ -1,0 +1,4 @@
+{
+  "name": "JSON till Swift Codable",
+  "description": "Generera Swift Codable-strukturer från ett JSON-objekt eller en array. Koppla nycklar med CodingKeys, härled valfria egenskaper och kopiera koden eller ladda ner en .swift-fil."
+}

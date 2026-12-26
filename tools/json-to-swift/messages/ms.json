@@ -1,0 +1,20 @@
+{
+  "input": "Input JSON",
+  "paste": "Tampal objek atau tatasusunan JSON",
+  "sample": "Gunakan contoh",
+  "clear": "Kosongkan",
+  "open": "Buka JSON",
+  "output": "Kod Swift",
+  "name": "Nama jenis akar",
+  "copy": "Salin kod",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Muat turun .swift",
+  "empty": "Tampal JSON atau muatkan contoh untuk menjana struct Swift.",
+  "invalid": "Semak sintaks JSON dan buang kunci pendua atau yang setara dalam Unicode.",
+  "root": "Gunakan objek atau tatasusunan JSON.",
+  "badName": "Gunakan nama yang bukan kata terpelihara dan bermula dengan A–Z. Masukkan sehingga 64 huruf ASCII, digit atau garis bawah.",
+  "limit": "Gunakan contoh yang lebih kecil. Had termasuk 1 MiB, 32 aras, 2,000 medan dan 200 struct.",
+  "read": "Fail tidak dapat dibaca. Cuba fail JSON yang lain.",
+  "unknown": "Semak medan yang ditandakan JSONValue. Contoh tidak mencukupi untuk menentukan jenis khusus yang selamat."
+}

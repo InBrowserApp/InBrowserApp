@@ -1,0 +1,4 @@
+{
+  "name": "JSON เป็น Swift Codable",
+  "description": "สร้าง struct ของ Swift Codable จากออบเจ็กต์หรืออาร์เรย์ JSON จับคู่คีย์ด้วย CodingKeys อนุมานพร็อพเพอร์ตีแบบ optional และคัดลอกโค้ดหรือดาวน์โหลดไฟล์ .swift"
+}

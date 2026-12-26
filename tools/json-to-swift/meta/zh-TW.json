@@ -1,0 +1,4 @@
+{
+  "name": "JSON 轉 Swift Codable",
+  "description": "從 JSON 物件或陣列產生 Swift Codable 結構體。使用 CodingKeys 對應鍵、推斷可選屬性，並複製程式碼或下載 .swift 檔案。"
+}

@@ -87069,6 +87069,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "json-to-swift",
+    category: "json",
+    icon: "braces",
+    tags: [
+      "JSON to Swift",
+      "Codable",
+      "struct",
+      "CodingKeys",
+      "JSONDecoder",
+      "iOS",
+      "Xcode",
+      "API response",
+    ],
+    locales: {
+      ar: {
+        name: "JSON إلى Swift Codable",
+        description:
+          "أنشئ هياكل Swift Codable من كائن JSON أو مصفوفة. طابق المفاتيح باستخدام CodingKeys واستنتج الخصائص الاختيارية وانسخ الشيفرة أو نزّل ملف ‎.swift.",
+      },
+      de: {
+        name: "JSON zu Swift Codable",
+        description:
+          "Erzeuge Swift-Codable-Structs aus einem JSON-Objekt oder Array. Ordne Schlüssel mit CodingKeys zu, leite optionale Eigenschaften ab und kopiere den Code oder lade eine .swift-Datei herunter.",
+      },
+      en: {
+        name: "JSON to Swift Codable",
+        description:
+          "Generate Swift Codable structs from a JSON object or array. Map keys with CodingKeys, infer optional properties and copy the code or download a .swift file.",
+      },
+      es: {
+        name: "JSON a Swift Codable",
+        description:
+          "Genera estructuras Swift Codable a partir de un objeto o matriz JSON. Asigna claves con CodingKeys, infiere propiedades opcionales y copia el código o descarga un archivo .swift.",
+      },
+      fr: {
+        name: "JSON vers Swift Codable",
+        description:
+          "Générez des structures Swift Codable à partir d’un objet ou tableau JSON. Associez les clés avec CodingKeys, déduisez les propriétés facultatives et copiez le code ou téléchargez un fichier .swift.",
+      },
+      he: {
+        name: "JSON ל־Swift Codable",
+        description:
+          "יצירת מבני Swift Codable מאובייקט או ממערך JSON. מיפוי מפתחות באמצעות CodingKeys, הסקת מאפיינים אופציונליים והעתקת הקוד או הורדת קובץ ‎.swift.",
+      },
+      hi: {
+        name: "JSON से Swift Codable",
+        description:
+          "JSON ऑब्जेक्ट या ऐरे से Swift Codable स्ट्रक्चर बनाएँ। CodingKeys से कुंजियाँ मैप करें, वैकल्पिक प्रॉपर्टी का अनुमान लगाएँ और कोड कॉपी करें या .swift फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "JSON ke Swift Codable",
+        description:
+          "Buat struct Swift Codable dari objek atau array JSON. Petakan kunci dengan CodingKeys, inferensikan properti opsional, lalu salin kode atau unduh berkas .swift.",
+      },
+      it: {
+        name: "Da JSON a Swift Codable",
+        description:
+          "Genera struct Swift Codable da un oggetto o array JSON. Associa le chiavi con CodingKeys, deduci le proprietà opzionali e copia il codice o scarica un file .swift.",
+      },
+      ja: {
+        name: "JSONからSwift Codableへ",
+        description:
+          "JSONオブジェクトまたは配列からSwiftのCodable構造体を生成します。CodingKeysでキーを対応付け、オプショナルなプロパティを推定し、コードのコピーや.swiftファイルのダウンロードができます。",
+      },
+      ko: {
+        name: "JSON을 Swift Codable로",
+        description:
+          "JSON 객체나 배열에서 Swift Codable 구조체를 생성합니다. CodingKeys로 키를 매핑하고 옵셔널 속성을 추론하여 코드를 복사하거나 .swift 파일로 다운로드합니다.",
+      },
+      ms: {
+        name: "JSON kepada Swift Codable",
+        description:
+          "Jana struct Swift Codable daripada objek atau tatasusunan JSON. Petakan kunci dengan CodingKeys, simpulkan sifat pilihan dan salin kod atau muat turun fail .swift.",
+      },
+      nl: {
+        name: "JSON naar Swift Codable",
+        description:
+          "Genereer Swift Codable-structs uit een JSON-object of array. Koppel sleutels met CodingKeys, leid optionele eigenschappen af en kopieer de code of download een .swift-bestand.",
+      },
+      no: {
+        name: "JSON til Swift Codable",
+        description:
+          "Generer Swift Codable-strukturer fra et JSON-objekt eller en array. Tilordne nøkler med CodingKeys, utled valgfrie egenskaper og kopier koden eller last ned en .swift-fil.",
+      },
+      pl: {
+        name: "JSON do Swift Codable",
+        description:
+          "Generuj struktury Swift Codable z obiektu lub tablicy JSON. Mapuj klucze za pomocą CodingKeys, wykrywaj opcjonalne właściwości i kopiuj kod lub pobierz plik .swift.",
+      },
+      pt: {
+        name: "JSON para Swift Codable",
+        description:
+          "Gere estruturas Swift Codable a partir de um objeto ou array JSON. Mapeie chaves com CodingKeys, infira propriedades opcionais e copie o código ou baixe um arquivo .swift.",
+      },
+      ru: {
+        name: "JSON в Swift Codable",
+        description:
+          "Создавайте структуры Swift Codable из объекта или массива JSON. Сопоставляйте ключи с помощью CodingKeys, определяйте необязательные свойства и копируйте код или скачивайте файл .swift.",
+      },
+      sv: {
+        name: "JSON till Swift Codable",
+        description:
+          "Generera Swift Codable-strukturer från ett JSON-objekt eller en array. Koppla nycklar med CodingKeys, härled valfria egenskaper och kopiera koden eller ladda ner en .swift-fil.",
+      },
+      th: {
+        name: "JSON เป็น Swift Codable",
+        description:
+          "สร้าง struct ของ Swift Codable จากออบเจ็กต์หรืออาร์เรย์ JSON จับคู่คีย์ด้วย CodingKeys อนุมานพร็อพเพอร์ตีแบบ optional และคัดลอกโค้ดหรือดาวน์โหลดไฟล์ .swift",
+      },
+      tr: {
+        name: "JSON’dan Swift Codable’a",
+        description:
+          "Bir JSON nesnesinden veya dizisinden Swift Codable yapıları oluşturun. CodingKeys ile anahtarları eşleyin, isteğe bağlı özellikleri çıkarın ve kodu kopyalayın veya .swift dosyası indirin.",
+      },
+      vi: {
+        name: "JSON sang Swift Codable",
+        description:
+          "Tạo struct Swift Codable từ đối tượng hoặc mảng JSON. Ánh xạ khóa bằng CodingKeys, suy luận thuộc tính tùy chọn và sao chép mã hoặc tải tệp .swift.",
+      },
+      "zh-CN": {
+        name: "JSON 转 Swift Codable",
+        description:
+          "从 JSON 对象或数组生成 Swift Codable 结构体。使用 CodingKeys 映射键、推断可选属性，并复制代码或下载 .swift 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 Swift Codable",
+        description:
+          "從 JSON 物件或陣列產生 Swift Codable 結構體。使用 CodingKeys 對應鍵、推斷可選屬性，並複製程式碼或下載 .swift 檔案。",
+      },
+    },
+    relatedTools: [
+      "json-to-kotlin",
+      "json-to-dart",
+      "json-to-typescript-zod",
+      "json-schema-generator",
+    ],
+  },
+  {
     slug: "json-to-toml-converter",
     category: "json",
     icon: "file-json-2",
@@ -266180,6 +266318,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "json-flattener",
       "sql-formatter-and-linter",
       "json-formatter",
+    ],
+  },
+  "json-to-swift": {
+    slug: "json-to-swift",
+    category: "json",
+    icon: "braces",
+    tags: [
+      "JSON to Swift",
+      "Codable",
+      "struct",
+      "CodingKeys",
+      "JSONDecoder",
+      "iOS",
+      "Xcode",
+      "API response",
+    ],
+    locales: {
+      ar: {
+        name: "JSON إلى Swift Codable",
+        description:
+          "أنشئ هياكل Swift Codable من كائن JSON أو مصفوفة. طابق المفاتيح باستخدام CodingKeys واستنتج الخصائص الاختيارية وانسخ الشيفرة أو نزّل ملف ‎.swift.",
+      },
+      de: {
+        name: "JSON zu Swift Codable",
+        description:
+          "Erzeuge Swift-Codable-Structs aus einem JSON-Objekt oder Array. Ordne Schlüssel mit CodingKeys zu, leite optionale Eigenschaften ab und kopiere den Code oder lade eine .swift-Datei herunter.",
+      },
+      en: {
+        name: "JSON to Swift Codable",
+        description:
+          "Generate Swift Codable structs from a JSON object or array. Map keys with CodingKeys, infer optional properties and copy the code or download a .swift file.",
+      },
+      es: {
+        name: "JSON a Swift Codable",
+        description:
+          "Genera estructuras Swift Codable a partir de un objeto o matriz JSON. Asigna claves con CodingKeys, infiere propiedades opcionales y copia el código o descarga un archivo .swift.",
+      },
+      fr: {
+        name: "JSON vers Swift Codable",
+        description:
+          "Générez des structures Swift Codable à partir d’un objet ou tableau JSON. Associez les clés avec CodingKeys, déduisez les propriétés facultatives et copiez le code ou téléchargez un fichier .swift.",
+      },
+      he: {
+        name: "JSON ל־Swift Codable",
+        description:
+          "יצירת מבני Swift Codable מאובייקט או ממערך JSON. מיפוי מפתחות באמצעות CodingKeys, הסקת מאפיינים אופציונליים והעתקת הקוד או הורדת קובץ ‎.swift.",
+      },
+      hi: {
+        name: "JSON से Swift Codable",
+        description:
+          "JSON ऑब्जेक्ट या ऐरे से Swift Codable स्ट्रक्चर बनाएँ। CodingKeys से कुंजियाँ मैप करें, वैकल्पिक प्रॉपर्टी का अनुमान लगाएँ और कोड कॉपी करें या .swift फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "JSON ke Swift Codable",
+        description:
+          "Buat struct Swift Codable dari objek atau array JSON. Petakan kunci dengan CodingKeys, inferensikan properti opsional, lalu salin kode atau unduh berkas .swift.",
+      },
+      it: {
+        name: "Da JSON a Swift Codable",
+        description:
+          "Genera struct Swift Codable da un oggetto o array JSON. Associa le chiavi con CodingKeys, deduci le proprietà opzionali e copia il codice o scarica un file .swift.",
+      },
+      ja: {
+        name: "JSONからSwift Codableへ",
+        description:
+          "JSONオブジェクトまたは配列からSwiftのCodable構造体を生成します。CodingKeysでキーを対応付け、オプショナルなプロパティを推定し、コードのコピーや.swiftファイルのダウンロードができます。",
+      },
+      ko: {
+        name: "JSON을 Swift Codable로",
+        description:
+          "JSON 객체나 배열에서 Swift Codable 구조체를 생성합니다. CodingKeys로 키를 매핑하고 옵셔널 속성을 추론하여 코드를 복사하거나 .swift 파일로 다운로드합니다.",
+      },
+      ms: {
+        name: "JSON kepada Swift Codable",
+        description:
+          "Jana struct Swift Codable daripada objek atau tatasusunan JSON. Petakan kunci dengan CodingKeys, simpulkan sifat pilihan dan salin kod atau muat turun fail .swift.",
+      },
+      nl: {
+        name: "JSON naar Swift Codable",
+        description:
+          "Genereer Swift Codable-structs uit een JSON-object of array. Koppel sleutels met CodingKeys, leid optionele eigenschappen af en kopieer de code of download een .swift-bestand.",
+      },
+      no: {
+        name: "JSON til Swift Codable",
+        description:
+          "Generer Swift Codable-strukturer fra et JSON-objekt eller en array. Tilordne nøkler med CodingKeys, utled valgfrie egenskaper og kopier koden eller last ned en .swift-fil.",
+      },
+      pl: {
+        name: "JSON do Swift Codable",
+        description:
+          "Generuj struktury Swift Codable z obiektu lub tablicy JSON. Mapuj klucze za pomocą CodingKeys, wykrywaj opcjonalne właściwości i kopiuj kod lub pobierz plik .swift.",
+      },
+      pt: {
+        name: "JSON para Swift Codable",
+        description:
+          "Gere estruturas Swift Codable a partir de um objeto ou array JSON. Mapeie chaves com CodingKeys, infira propriedades opcionais e copie o código ou baixe um arquivo .swift.",
+      },
+      ru: {
+        name: "JSON в Swift Codable",
+        description:
+          "Создавайте структуры Swift Codable из объекта или массива JSON. Сопоставляйте ключи с помощью CodingKeys, определяйте необязательные свойства и копируйте код или скачивайте файл .swift.",
+      },
+      sv: {
+        name: "JSON till Swift Codable",
+        description:
+          "Generera Swift Codable-strukturer från ett JSON-objekt eller en array. Koppla nycklar med CodingKeys, härled valfria egenskaper och kopiera koden eller ladda ner en .swift-fil.",
+      },
+      th: {
+        name: "JSON เป็น Swift Codable",
+        description:
+          "สร้าง struct ของ Swift Codable จากออบเจ็กต์หรืออาร์เรย์ JSON จับคู่คีย์ด้วย CodingKeys อนุมานพร็อพเพอร์ตีแบบ optional และคัดลอกโค้ดหรือดาวน์โหลดไฟล์ .swift",
+      },
+      tr: {
+        name: "JSON’dan Swift Codable’a",
+        description:
+          "Bir JSON nesnesinden veya dizisinden Swift Codable yapıları oluşturun. CodingKeys ile anahtarları eşleyin, isteğe bağlı özellikleri çıkarın ve kodu kopyalayın veya .swift dosyası indirin.",
+      },
+      vi: {
+        name: "JSON sang Swift Codable",
+        description:
+          "Tạo struct Swift Codable từ đối tượng hoặc mảng JSON. Ánh xạ khóa bằng CodingKeys, suy luận thuộc tính tùy chọn và sao chép mã hoặc tải tệp .swift.",
+      },
+      "zh-CN": {
+        name: "JSON 转 Swift Codable",
+        description:
+          "从 JSON 对象或数组生成 Swift Codable 结构体。使用 CodingKeys 映射键、推断可选属性，并复制代码或下载 .swift 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 Swift Codable",
+        description:
+          "從 JSON 物件或陣列產生 Swift Codable 結構體。使用 CodingKeys 對應鍵、推斷可選屬性，並複製程式碼或下載 .swift 檔案。",
+      },
+    },
+    relatedTools: [
+      "json-to-kotlin",
+      "json-to-dart",
+      "json-to-typescript-zod",
+      "json-schema-generator",
     ],
   },
   "json-to-toml-converter": {

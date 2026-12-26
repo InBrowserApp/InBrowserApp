@@ -1,0 +1,4 @@
+{
+  "name": "JSON ke Swift Codable",
+  "description": "Buat struct Swift Codable dari objek atau array JSON. Petakan kunci dengan CodingKeys, inferensikan properti opsional, lalu salin kode atau unduh berkas .swift."
+}

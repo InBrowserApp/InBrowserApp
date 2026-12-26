@@ -1,0 +1,20 @@
+{
+  "input": "JSON-invoer",
+  "paste": "Plak een JSON-object of array",
+  "sample": "Voorbeeld gebruiken",
+  "clear": "Wissen",
+  "open": "JSON openen",
+  "output": "Swift-code",
+  "name": "Naam hoofdtype",
+  "copy": "Code kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "download": ".swift downloaden",
+  "empty": "Plak JSON of laad het voorbeeld om Swift-structs te genereren.",
+  "invalid": "Controleer de JSON-syntaxis en verwijder dubbele of Unicode-equivalente sleutels.",
+  "root": "Gebruik een JSON-object of array.",
+  "badName": "Gebruik een niet-gereserveerde naam die begint met A–Z. Maximaal 64 ASCII-letters, cijfers of underscores.",
+  "limit": "Gebruik een kleiner voorbeeld. Limieten: 1 MiB, 32 niveaus, 2.000 velden en 200 structs.",
+  "read": "Bestand kon niet worden gelezen. Probeer een ander JSON-bestand.",
+  "unknown": "Controleer velden met JSONValue. Het voorbeeld bepaalt geen veilig specifiek type."
+}

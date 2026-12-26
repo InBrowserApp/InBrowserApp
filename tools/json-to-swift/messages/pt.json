@@ -1,0 +1,20 @@
+{
+  "input": "Entrada JSON",
+  "paste": "Cole um objeto ou array JSON",
+  "sample": "Usar exemplo",
+  "clear": "Limpar",
+  "open": "Abrir JSON",
+  "output": "Código Swift",
+  "name": "Nome do tipo raiz",
+  "copy": "Copiar código",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "download": "Baixar .swift",
+  "empty": "Cole JSON ou carregue o exemplo para gerar estruturas Swift.",
+  "invalid": "Verifique a sintaxe JSON e remova chaves duplicadas ou equivalentes em Unicode.",
+  "root": "Use um objeto ou array JSON.",
+  "badName": "Use um nome não reservado começando com A–Z, com até 64 letras ASCII, dígitos ou sublinhados.",
+  "limit": "Use uma amostra menor. Os limites incluem 1 MiB, 32 níveis, 2.000 campos e 200 estruturas.",
+  "read": "Não foi possível ler o arquivo. Tente outro arquivo JSON.",
+  "unknown": "Revise os campos marcados como JSONValue. A amostra não estabelece um tipo específico seguro."
+}
