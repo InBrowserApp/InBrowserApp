@@ -13,6 +13,31 @@ export type Field =
   | "waste"
   | "price"
 export type Plan = Record<Field, string> & { ceiling: boolean }
+export const blank: Plan = {
+  length: "",
+  width: "",
+  height: "",
+  openings: "",
+  area: "",
+  sheetWidth: "",
+  sheetLength: "",
+  waste: "",
+  price: "",
+  ceiling: false,
+}
+export const sizes = {
+  m: [
+    [1.2, 2.4],
+    [1.2, 2.5],
+    [1.2, 3],
+  ],
+  ft: [
+    [4, 8],
+    [4, 10],
+    [4, 12],
+  ],
+} as const
+
 type ErrorKey = "invalid" | "positive" | "nonnegative" | "tooLarge"
 
 // Keep decimal products exact through the final whole-sheet threshold.

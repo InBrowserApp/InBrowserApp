@@ -1,38 +1,14 @@
-import { useId, useState } from "react"
+import { useEffect, useId, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Checkbox } from "@workspace/ui/components/ui/checkbox"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { estimate, type Field, type Plan } from "./core/estimate"
+import { blank, sizes, estimate, type Field, type Plan } from "./core/estimate"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
-const blank: Plan = {
-  length: "",
-  width: "",
-  height: "",
-  openings: "",
-  area: "",
-  sheetWidth: "",
-  sheetLength: "",
-  waste: "",
-  price: "",
-  ceiling: false,
-}
-const sizes = {
-  m: [
-    [1.2, 2.4],
-    [1.2, 2.5],
-    [1.2, 3],
-  ],
-  ft: [
-    [4, 8],
-    [4, 10],
-    [4, 12],
-  ],
-} as const
 const pair =
   "grid grid-cols-2 gap-x-3 gap-y-1.5 [&>div]:row-span-3 [&>div]:grid-rows-subgrid"
 const action = "h-auto min-h-10 max-w-full whitespace-normal"
@@ -58,7 +34,10 @@ export default function DrywallCalculator({
 }) {
   const id = useId()
   const [unit, setUnit] = useState<"m" | "ft">("m")
-  const [room, setRoom] = useState(true)
+  const [mode, setMode] = useState<"room" | "area">("room")
+  const room = mode === "room"
+  const [ready, setReady] = useState(false)
+  useEffect(() => setReady(true), [])
   function sheet([width, length]: readonly [number, number]) {
     return {
       sheetWidth: width.toLocaleString(lang),
@@ -72,9 +51,8 @@ export default function DrywallCalculator({
             length: "5",
             width: "4",
             height: (2.5).toLocaleString(lang),
-            openings: "2",
           }
-        : { length: "16", width: "12", height: "8", openings: "21" }
+        : { length: "16", width: "12", height: "8" }
     return { ...blank, ...roomSize, waste: "10", ...sheet(sizes[u][0]) }
   }
   const [plans, setPlans] = useState(() => ({
@@ -149,19 +127,40 @@ export default function DrywallCalculator({
       </div>
     )
   }
-  const cleared = Object.values(plan).every((v) => !v)
+  const { length, width, height, openings, ceiling, area, ...board } = plan
+  const measurements = { length, width, height, openings, ceiling }
+  const cleared =
+    !Object.values(board).some(Boolean) &&
+    !(room ? Object.values(measurements).some(Boolean) : area)
+  function resetVisible() {
+    const next = cleared ? example(unit) : blank
+    if (room) update({ ...next, area })
+    else
+      update({
+        ...next,
+        ...measurements,
+        area: cleared ? (unit === "m" ? "43" : "320") : "",
+      })
+  }
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-2">
-      <section className="grid min-w-0 gap-3 rounded-xl border p-4 sm:p-5">
+      <fieldset
+        disabled={!ready}
+        className="grid min-w-0 gap-3 rounded-xl border p-4 sm:p-5"
+      >
         <div className={bar}>
-          <div className={group} role="group" aria-label={m.mode}>
+          <div
+            className="inline-grid max-w-full grid-cols-2 gap-1 rounded-lg bg-muted p-1"
+            role="group"
+            aria-label={m.mode}
+          >
             {(["room", "area"] as const).map((k) => (
               <Button
-                className={action}
+                className={action + " min-w-0 px-2"}
                 key={k}
-                variant={room === (k === "room") ? "default" : "ghost"}
-                aria-pressed={room === (k === "room")}
-                onClick={() => setRoom(k === "room")}
+                variant={mode === k ? "default" : "ghost"}
+                aria-pressed={mode === k}
+                onClick={() => setMode(k)}
               >
                 {m[k]}
               </Button>
@@ -230,15 +229,12 @@ export default function DrywallCalculator({
         <Button
           variant="ghost"
           className={action + " justify-self-start"}
-          onClick={() => {
-            if (cleared) setRoom(true)
-            update(cleared ? example(unit) : blank)
-          }}
+          onClick={resetVisible}
         >
           {cleared ? <BookOpen /> : <Eraser />}
           {cleared ? m.example : m.clear}
         </Button>
-      </section>
+      </fieldset>
       <section className="grid min-w-0 gap-4 rounded-xl border bg-muted/30 p-4 sm:p-5">
         <div className={bar}>
           <h2 className="font-medium">{m.estimate}</h2>
@@ -246,18 +242,22 @@ export default function DrywallCalculator({
             key={copy}
             className={action}
             value={copy}
-            disabled={!result}
+            disabled={!ready || !result}
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}
           />
         </div>
-        <div aria-live="polite" aria-atomic="true">
+        <div>
           {result ? (
             <dl className="grid gap-3 tabular-nums">
               {details.map(({ key, value }) => (
                 <div
                   key={key}
+                  aria-live={
+                    key === "count" || key === "cost" ? "polite" : undefined
+                  }
+                  aria-atomic="true"
                   className={
                     bar +
                     (key === "count"
