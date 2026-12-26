@@ -1,4 +1,4 @@
-export const paperSizes = { a4: [297, 210], letter: [279.4, 215.9] } as const
+const paperSizes = { a4: [297, 210], letter: [279.4, 215.9] } as const
 export const marks = {
   mm: { name: "1 mm", unit: "cm", divisions: 10 },
   half: { name: "5 mm", unit: "cm", divisions: 2 },
