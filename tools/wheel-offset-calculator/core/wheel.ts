@@ -9,11 +9,14 @@ const D = Decimal.clone({ precision: 32 })
 export function measure(wheel: Wheel, lang: string) {
   const errors = new Set<keyof Wheel>()
   function read(key: keyof Wheel) {
-    const text = wheel[key].trim().replace("−", "-")
+    const text = wheel[key]
+      .replace(/[０-９．，＋－ＥＴｅｔ]/g, (c) => c.normalize("NFKC"))
+      .trim()
+      .replace("−", "-")
     if (!text) return
     const parsed = parseDecimalText(
       key === "offset" ? text.replace(/^ET\s*/i, "") : text,
-      lang,
+      lang === "th" ? "th-u-nu-thai" : lang,
       { allowGrouping: false }
     )
     if (

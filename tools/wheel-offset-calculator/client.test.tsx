@@ -70,3 +70,17 @@ test("uses localized decimals and exact coincident edges", () => {
   for (const width of ["-2", "1e4", "1234567890123"])
     expect(measure({ width, offset: "0" }, "en").errors.has("width")).toBe(true)
 })
+
+test("reads full-width ET markings and Thai digits without accepting full wheel specs", () => {
+  for (const [lang, width, offset] of [
+    ["ja", "７．５", "ＥＴ－１０"],
+    ["th", "๗.๕", "ET-๑๐"],
+  ] as const) {
+    const span = measure({ width, offset }, lang).span!
+    expect(span.left.toNumber()).toBe(-85.25)
+    expect(span.right.toNumber()).toBe(105.25)
+  }
+  expect(
+    measure({ width: "７．５Ｊ", offset: "ＥＴ４５" }, "ja").errors.has("width")
+  ).toBe(true)
+})
