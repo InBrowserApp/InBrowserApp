@@ -3848,6 +3848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "Kalkulator Penggantian Biaya Jarak Tempuh",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "network",
     name: "Pencarian Tipe MIME",
     slug: "mime-type-lookup",

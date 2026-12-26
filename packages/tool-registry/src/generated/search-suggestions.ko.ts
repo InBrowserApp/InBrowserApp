@@ -3848,6 +3848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "주행거리 비용 정산 계산기",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "network",
     name: "MIME 타입 조회",
     slug: "mime-type-lookup",

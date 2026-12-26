@@ -3848,6 +3848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "Mileage Reimbursement Calculator",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "network",
     name: "MIME Type Lookup",
     slug: "mime-type-lookup",

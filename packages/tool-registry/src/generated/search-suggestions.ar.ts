@@ -3848,6 +3848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "حاسبة تعويض المسافات المقطوعة",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "network",
     name: "البحث عن أنواع MIME",
     slug: "mime-type-lookup",

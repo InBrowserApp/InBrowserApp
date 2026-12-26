@@ -3848,6 +3848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "Công cụ tính hoàn trả chi phí theo quãng đường",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "network",
     name: "Tra Cứu Loại MIME",
     slug: "mime-type-lookup",

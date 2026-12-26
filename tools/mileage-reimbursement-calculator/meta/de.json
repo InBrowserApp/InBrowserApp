@@ -1,0 +1,4 @@
+{
+  "name": "Kilometergeld-Rechner",
+  "description": "Berechne die Fahrtkostenerstattung für eine oder mehrere Geschäftsfahrten anhand deines Satzes pro Meile oder Kilometer. Berücksichtige Hin- und Rückfahrten und lade ein detailliertes Fahrtenprotokoll als CSV herunter."
+}

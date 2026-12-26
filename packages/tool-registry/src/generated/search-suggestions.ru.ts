@@ -3848,6 +3848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "Калькулятор компенсации за пробег",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "network",
     name: "Поиск MIME Типов",
     slug: "mime-type-lookup",

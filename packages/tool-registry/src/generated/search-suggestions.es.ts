@@ -3848,6 +3848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "Calculadora de reembolso por kilometraje",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "network",
     name: "Consulta de Tipos MIME",
     slug: "mime-type-lookup",

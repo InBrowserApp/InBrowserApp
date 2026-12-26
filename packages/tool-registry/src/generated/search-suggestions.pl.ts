@@ -3848,6 +3848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "midi-transposer",
   },
   {
+    category: "finance",
+    name: "Kalkulator zwrotu kosztów przejazdu",
+    slug: "mileage-reimbursement-calculator",
+  },
+  {
     category: "network",
     name: "Wyszukiwanie Typów MIME",
     slug: "mime-type-lookup",
