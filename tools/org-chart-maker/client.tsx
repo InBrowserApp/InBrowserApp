@@ -82,7 +82,13 @@ export default function OrgChartMaker({ messages: m }: { messages: Messages }) {
           value={text}
           placeholder={m.sample}
           className="field-sizing-fixed h-52 resize-y font-mono leading-relaxed [tab-size:4] md:text-base lg:h-72"
-          onPaste={() => setActual(undefined)}
+          onPaste={({ currentTarget }) => {
+            const { selectionStart, selectionEnd, value } = currentTarget
+            if (selectionEnd - selectionStart !== value.length) return
+            setActual(undefined)
+            const view = svg.current?.parentElement
+            if (view) view.scrollTop = 0
+          }}
           onChange={(e) => edit(e.target.value)}
           aria-invalid={invalid}
           aria-describedby={invalid ? id + "error" : id + "hint"}
