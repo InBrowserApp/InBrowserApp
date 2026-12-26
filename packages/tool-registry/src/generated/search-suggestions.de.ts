@@ -5143,6 +5143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "solution-concentration-calculator",
   },
   {
+    category: "math",
+    name: "Sauerteig-Fütterungsrechner",
+    slug: "sourdough-starter-calculator",
+  },
+  {
     category: "science",
     name: "Rechner für spezifische Wärmekapazität",
     slug: "specific-heat-calculator",

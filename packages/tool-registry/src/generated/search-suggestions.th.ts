@@ -5143,6 +5143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "solution-concentration-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณการเลี้ยงหัวเชื้อซาวร์โดว์",
+    slug: "sourdough-starter-calculator",
+  },
+  {
     category: "science",
     name: "เครื่องคำนวณความจุความร้อนจำเพาะ",
     slug: "specific-heat-calculator",

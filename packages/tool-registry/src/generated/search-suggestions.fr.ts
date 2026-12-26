@@ -5143,6 +5143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "solution-concentration-calculator",
   },
   {
+    category: "math",
+    name: "Calculateur de rafraîchi du levain",
+    slug: "sourdough-starter-calculator",
+  },
+  {
     category: "science",
     name: "Calculatrice de capacité thermique massique",
     slug: "specific-heat-calculator",

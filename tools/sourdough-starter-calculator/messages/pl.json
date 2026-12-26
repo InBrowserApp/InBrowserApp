@@ -1,0 +1,23 @@
+{
+  "target": "Potrzebuję określonej ilości",
+  "seed": "Mam zakwas do użycia",
+  "recipe": "Do przepisu (g)",
+  "reserve": "Do zachowania (g)",
+  "available": "Zakwas do użycia (g)",
+  "ratio": "Proporcja dokarmiania według wagi",
+  "starter": "Zakwas",
+  "flour": "Mąka",
+  "water": "Woda",
+  "total": "Łącznie po wymieszaniu",
+  "weigh": "Odważ",
+  "hint": "Użyj gramów. Jeśli potrzebujesz tylko porcji do przepisu, pozostaw pole na zachowanie puste.",
+  "positive": "Wpisz liczbę większą od zera, z maksymalnie dwoma miejscami po przecinku.",
+  "nonnegative": "Wpisz liczbę nie mniejszą od zera, z maksymalnie dwoma miejscami po przecinku.",
+  "tooLong": "Wpisz maksymalnie 12 cyfr przed separatorem dziesiętnym.",
+  "empty": "Wpisz wagi i wszystkie trzy części proporcji.",
+  "rounded": "Przybliżone wagi oznaczono ≈. Zaokrąglenie może sprawić, że suma będzie się nieznacznie różnić od wyniku.",
+  "copy": "Kopiuj wagi",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się",
+  "reset": "Resetuj"
+}

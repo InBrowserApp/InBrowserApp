@@ -5143,6 +5143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "solution-concentration-calculator",
   },
   {
+    category: "math",
+    name: "Ekşi Maya Besleme Hesaplayıcı",
+    slug: "sourdough-starter-calculator",
+  },
+  {
     category: "science",
     name: "Özgül Isı Hesaplayıcı",
     slug: "specific-heat-calculator",

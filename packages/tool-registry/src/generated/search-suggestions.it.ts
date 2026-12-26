@@ -5143,6 +5143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "solution-concentration-calculator",
   },
   {
+    category: "math",
+    name: "Calcolatore per rinfrescare il lievito madre",
+    slug: "sourdough-starter-calculator",
+  },
+  {
     category: "science",
     name: "Calcolatore del calore specifico",
     slug: "specific-heat-calculator",

@@ -1,0 +1,23 @@
+{
+  "target": "Saya butuh jumlah tertentu",
+  "seed": "Saya punya starter untuk digunakan",
+  "recipe": "Untuk resep (g)",
+  "reserve": "Untuk disimpan (g)",
+  "available": "Starter yang digunakan (g)",
+  "ratio": "Rasio pemberian makan berdasarkan berat",
+  "starter": "Starter",
+  "flour": "Tepung",
+  "water": "Air",
+  "total": "Total setelah dicampur",
+  "weigh": "Timbang",
+  "hint": "Gunakan gram. Kosongkan jumlah simpan jika hanya memerlukan bagian resep.",
+  "positive": "Masukkan angka lebih dari nol dengan maksimal dua desimal.",
+  "nonnegative": "Masukkan nol atau lebih dengan maksimal dua desimal.",
+  "tooLong": "Gunakan maksimal 12 digit sebelum tanda desimal.",
+  "empty": "Masukkan berat dan ketiga bagian rasio.",
+  "rounded": "Berat perkiraan ditandai ≈. Pembulatan dapat membuat jumlahnya sedikit berbeda dari total.",
+  "copy": "Salin berat",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "reset": "Atur ulang"
+}

@@ -5143,6 +5143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "solution-concentration-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון האכלת מחמצת",
+    slug: "sourdough-starter-calculator",
+  },
+  {
     category: "science",
     name: "מחשבון קיבול חום סגולי",
     slug: "specific-heat-calculator",

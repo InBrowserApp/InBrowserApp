@@ -137461,6 +137461,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["molar-mass-calculator"],
   },
   {
+    slug: "sourdough-starter-calculator",
+    category: "math",
+    icon: "wheat",
+    tags: [
+      "sourdough starter",
+      "feeding ratio",
+      "levain",
+      "starter build",
+      "bread",
+      "baking",
+      "flour",
+      "water",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تغذية بادئ العجين المخمر",
+        description:
+          "احسب كمية البادئ والدقيق والماء للوصفة مع جزء تحتفظ به. استخدم نسبة `1:1:1` أو `1:2:2` أو نسبة مخصصة بالوزن.",
+      },
+      de: {
+        name: "Sauerteig-Fütterungsrechner",
+        description:
+          "Berechne Anstellgut, Mehl und Wasser für dein Rezept und eine Reserve. Verwende 1:1:1, 1:2:2 oder ein eigenes Fütterungsverhältnis nach Gewicht.",
+      },
+      en: {
+        name: "Sourdough Starter Feeding Calculator",
+        description:
+          "Calculate how much starter, flour and water to mix for a recipe, including a portion to keep. Use 1:1:1, 1:2:2 or a custom feeding ratio by weight.",
+      },
+      es: {
+        name: "Calculadora de alimentación de masa madre",
+        description:
+          "Calcula la masa madre, harina y agua para una receta y una reserva. Usa 1:1:1, 1:2:2 o una proporción personalizada en peso.",
+      },
+      fr: {
+        name: "Calculateur de rafraîchi du levain",
+        description:
+          "Calculez le levain, la farine et l’eau nécessaires à une recette et à une réserve. Utilisez 1:1:1, 1:2:2 ou un ratio personnalisé en poids.",
+      },
+      he: {
+        name: "מחשבון האכלת מחמצת",
+        description:
+          "חשבו כמה מחמצת, קמח ומים לערבב למתכון ולשמירה. השתמשו ביחס `1:1:1`, `1:2:2` או ביחס משקלי מותאם.",
+      },
+      hi: {
+        name: "सॉरडो स्टार्टर फीडिंग कैलकुलेटर",
+        description:
+          "रेसिपी और बचाकर रखने के लिए स्टार्टर, आटा और पानी की मात्रा निकालें। वजन के अनुसार 1:1:1, 1:2:2 या अपना अनुपात चुनें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Starter Sourdough",
+        description:
+          "Hitung starter, tepung, dan air untuk resep serta bagian yang disimpan. Gunakan rasio berat 1:1:1, 1:2:2, atau rasio sendiri.",
+      },
+      it: {
+        name: "Calcolatore per rinfrescare il lievito madre",
+        description:
+          "Calcola lievito madre, farina e acqua per la ricetta e una scorta. Usa 1:1:1, 1:2:2 o un rapporto personalizzato in peso.",
+      },
+      ja: {
+        name: "サワードウ種の継ぎ足し計算ツール",
+        description:
+          "レシピに使う分と保存分に必要な種、粉、水の重量を計算します。1:1:1、1:2:2、または任意の継ぎ足し比率を使えます。",
+      },
+      ko: {
+        name: "사워도우 스타터 먹이주기 계산기",
+        description:
+          "레시피에 쓸 양과 보관할 양에 필요한 스타터, 밀가루, 물의 무게를 계산합니다. 1:1:1, 1:2:2 또는 직접 정한 무게 비율을 사용하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Starter Sourdough",
+        description:
+          "Kira starter, tepung dan air untuk resipi serta bahagian simpanan. Gunakan nisbah berat 1:1:1, 1:2:2 atau nisbah tersuai.",
+      },
+      nl: {
+        name: "Rekenhulp voor het voeden van zuurdesemstarter",
+        description:
+          "Bereken hoeveel starter, bloem en water je nodig hebt voor een recept en een reserve. Gebruik 1:1:1, 1:2:2 of een eigen verhouding op gewicht.",
+      },
+      no: {
+        name: "Kalkulator for mating av surdeigsstarter",
+        description:
+          "Beregn starter, mel og vann til en oppskrift og en reserve. Bruk 1:1:1, 1:2:2 eller et eget mateforhold etter vekt.",
+      },
+      pl: {
+        name: "Kalkulator dokarmiania zakwasu",
+        description:
+          "Oblicz ilość zakwasu, mąki i wody do przepisu oraz porcję do zachowania. Użyj proporcji wagowej 1:1:1, 1:2:2 lub własnej.",
+      },
+      pt: {
+        name: "Calculadora de alimentação de fermento natural",
+        description:
+          "Calcule fermento, farinha e água para uma receita e uma reserva. Use 1:1:1, 1:2:2 ou uma proporção personalizada por peso.",
+      },
+      ru: {
+        name: "Калькулятор кормления закваски",
+        description:
+          "Рассчитайте количество закваски, муки и воды для рецепта с учётом остатка. Используйте соотношение по весу 1:1:1, 1:2:2 или своё.",
+      },
+      sv: {
+        name: "Kalkylator för matning av surdegsgrund",
+        description:
+          "Beräkna surdegsgrund, mjöl och vatten till ett recept och en reserv. Använd 1:1:1, 1:2:2 eller ett eget matningsförhållande efter vikt.",
+      },
+      th: {
+        name: "เครื่องคำนวณการเลี้ยงหัวเชื้อซาวร์โดว์",
+        description:
+          "คำนวณหัวเชื้อ แป้ง และน้ำสำหรับสูตร รวมส่วนที่เก็บไว้ ใช้อัตราส่วนตามน้ำหนัก 1:1:1, 1:2:2 หรือกำหนดเอง",
+      },
+      tr: {
+        name: "Ekşi Maya Besleme Hesaplayıcı",
+        description:
+          "Tarif ve saklanacak pay için gereken maya, un ve su miktarlarını hesaplayın. Ağırlıkça 1:1:1, 1:2:2 veya özel bir besleme oranı kullanın.",
+      },
+      vi: {
+        name: "Công cụ tính lượng nuôi men chua",
+        description:
+          "Tính lượng men cái, bột và nước cho công thức, gồm cả phần giữ lại. Dùng tỷ lệ theo khối lượng 1:1:1, 1:2:2 hoặc tự chọn.",
+      },
+      "zh-CN": {
+        name: "天然酵种喂养计算器",
+        description:
+          "按重量计算配方所需的酵种、面粉和水，包括留存部分。可使用 1:1:1、1:2:2 或自定义喂养比例。",
+      },
+      "zh-TW": {
+        name: "天然酵種餵養計算機",
+        description:
+          "依重量計算配方所需的酵種、麵粉和水，包括留存部分。可使用 1:1:1、1:2:2 或自訂餵養比例。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "bakers-percentage-calculator",
+      "recipe-scaler",
+      "ratio-calculator",
+      "cups-to-grams-converter",
+    ],
+  },
+  {
     slug: "specific-heat-calculator",
     category: "science",
     icon: "flask-conical",
@@ -303442,6 +303581,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["chemical-solutions"],
     relatedTools: ["molar-mass-calculator"],
+  },
+  "sourdough-starter-calculator": {
+    slug: "sourdough-starter-calculator",
+    category: "math",
+    icon: "wheat",
+    tags: [
+      "sourdough starter",
+      "feeding ratio",
+      "levain",
+      "starter build",
+      "bread",
+      "baking",
+      "flour",
+      "water",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تغذية بادئ العجين المخمر",
+        description:
+          "احسب كمية البادئ والدقيق والماء للوصفة مع جزء تحتفظ به. استخدم نسبة `1:1:1` أو `1:2:2` أو نسبة مخصصة بالوزن.",
+      },
+      de: {
+        name: "Sauerteig-Fütterungsrechner",
+        description:
+          "Berechne Anstellgut, Mehl und Wasser für dein Rezept und eine Reserve. Verwende 1:1:1, 1:2:2 oder ein eigenes Fütterungsverhältnis nach Gewicht.",
+      },
+      en: {
+        name: "Sourdough Starter Feeding Calculator",
+        description:
+          "Calculate how much starter, flour and water to mix for a recipe, including a portion to keep. Use 1:1:1, 1:2:2 or a custom feeding ratio by weight.",
+      },
+      es: {
+        name: "Calculadora de alimentación de masa madre",
+        description:
+          "Calcula la masa madre, harina y agua para una receta y una reserva. Usa 1:1:1, 1:2:2 o una proporción personalizada en peso.",
+      },
+      fr: {
+        name: "Calculateur de rafraîchi du levain",
+        description:
+          "Calculez le levain, la farine et l’eau nécessaires à une recette et à une réserve. Utilisez 1:1:1, 1:2:2 ou un ratio personnalisé en poids.",
+      },
+      he: {
+        name: "מחשבון האכלת מחמצת",
+        description:
+          "חשבו כמה מחמצת, קמח ומים לערבב למתכון ולשמירה. השתמשו ביחס `1:1:1`, `1:2:2` או ביחס משקלי מותאם.",
+      },
+      hi: {
+        name: "सॉरडो स्टार्टर फीडिंग कैलकुलेटर",
+        description:
+          "रेसिपी और बचाकर रखने के लिए स्टार्टर, आटा और पानी की मात्रा निकालें। वजन के अनुसार 1:1:1, 1:2:2 या अपना अनुपात चुनें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Starter Sourdough",
+        description:
+          "Hitung starter, tepung, dan air untuk resep serta bagian yang disimpan. Gunakan rasio berat 1:1:1, 1:2:2, atau rasio sendiri.",
+      },
+      it: {
+        name: "Calcolatore per rinfrescare il lievito madre",
+        description:
+          "Calcola lievito madre, farina e acqua per la ricetta e una scorta. Usa 1:1:1, 1:2:2 o un rapporto personalizzato in peso.",
+      },
+      ja: {
+        name: "サワードウ種の継ぎ足し計算ツール",
+        description:
+          "レシピに使う分と保存分に必要な種、粉、水の重量を計算します。1:1:1、1:2:2、または任意の継ぎ足し比率を使えます。",
+      },
+      ko: {
+        name: "사워도우 스타터 먹이주기 계산기",
+        description:
+          "레시피에 쓸 양과 보관할 양에 필요한 스타터, 밀가루, 물의 무게를 계산합니다. 1:1:1, 1:2:2 또는 직접 정한 무게 비율을 사용하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Starter Sourdough",
+        description:
+          "Kira starter, tepung dan air untuk resipi serta bahagian simpanan. Gunakan nisbah berat 1:1:1, 1:2:2 atau nisbah tersuai.",
+      },
+      nl: {
+        name: "Rekenhulp voor het voeden van zuurdesemstarter",
+        description:
+          "Bereken hoeveel starter, bloem en water je nodig hebt voor een recept en een reserve. Gebruik 1:1:1, 1:2:2 of een eigen verhouding op gewicht.",
+      },
+      no: {
+        name: "Kalkulator for mating av surdeigsstarter",
+        description:
+          "Beregn starter, mel og vann til en oppskrift og en reserve. Bruk 1:1:1, 1:2:2 eller et eget mateforhold etter vekt.",
+      },
+      pl: {
+        name: "Kalkulator dokarmiania zakwasu",
+        description:
+          "Oblicz ilość zakwasu, mąki i wody do przepisu oraz porcję do zachowania. Użyj proporcji wagowej 1:1:1, 1:2:2 lub własnej.",
+      },
+      pt: {
+        name: "Calculadora de alimentação de fermento natural",
+        description:
+          "Calcule fermento, farinha e água para uma receita e uma reserva. Use 1:1:1, 1:2:2 ou uma proporção personalizada por peso.",
+      },
+      ru: {
+        name: "Калькулятор кормления закваски",
+        description:
+          "Рассчитайте количество закваски, муки и воды для рецепта с учётом остатка. Используйте соотношение по весу 1:1:1, 1:2:2 или своё.",
+      },
+      sv: {
+        name: "Kalkylator för matning av surdegsgrund",
+        description:
+          "Beräkna surdegsgrund, mjöl och vatten till ett recept och en reserv. Använd 1:1:1, 1:2:2 eller ett eget matningsförhållande efter vikt.",
+      },
+      th: {
+        name: "เครื่องคำนวณการเลี้ยงหัวเชื้อซาวร์โดว์",
+        description:
+          "คำนวณหัวเชื้อ แป้ง และน้ำสำหรับสูตร รวมส่วนที่เก็บไว้ ใช้อัตราส่วนตามน้ำหนัก 1:1:1, 1:2:2 หรือกำหนดเอง",
+      },
+      tr: {
+        name: "Ekşi Maya Besleme Hesaplayıcı",
+        description:
+          "Tarif ve saklanacak pay için gereken maya, un ve su miktarlarını hesaplayın. Ağırlıkça 1:1:1, 1:2:2 veya özel bir besleme oranı kullanın.",
+      },
+      vi: {
+        name: "Công cụ tính lượng nuôi men chua",
+        description:
+          "Tính lượng men cái, bột và nước cho công thức, gồm cả phần giữ lại. Dùng tỷ lệ theo khối lượng 1:1:1, 1:2:2 hoặc tự chọn.",
+      },
+      "zh-CN": {
+        name: "天然酵种喂养计算器",
+        description:
+          "按重量计算配方所需的酵种、面粉和水，包括留存部分。可使用 1:1:1、1:2:2 或自定义喂养比例。",
+      },
+      "zh-TW": {
+        name: "天然酵種餵養計算機",
+        description:
+          "依重量計算配方所需的酵種、麵粉和水，包括留存部分。可使用 1:1:1、1:2:2 或自訂餵養比例。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "bakers-percentage-calculator",
+      "recipe-scaler",
+      "ratio-calculator",
+      "cups-to-grams-converter",
+    ],
   },
   "specific-heat-calculator": {
     slug: "specific-heat-calculator",

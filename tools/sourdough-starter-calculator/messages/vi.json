@@ -1,0 +1,23 @@
+{
+  "target": "Tôi cần một lượng cụ thể",
+  "seed": "Tôi có men cái để dùng",
+  "recipe": "Cho công thức (g)",
+  "reserve": "Để giữ lại (g)",
+  "available": "Men cái đem dùng (g)",
+  "ratio": "Tỷ lệ nuôi theo khối lượng",
+  "starter": "Men cái",
+  "flour": "Bột",
+  "water": "Nước",
+  "total": "Tổng sau khi trộn",
+  "weigh": "Cân",
+  "hint": "Dùng gam. Để trống lượng giữ lại nếu chỉ cần phần cho công thức.",
+  "positive": "Nhập số lớn hơn 0 với tối đa hai chữ số thập phân.",
+  "nonnegative": "Nhập số từ 0 trở lên với tối đa hai chữ số thập phân.",
+  "tooLong": "Nhập tối đa 12 chữ số trước dấu thập phân.",
+  "empty": "Nhập khối lượng và cả ba phần của tỷ lệ.",
+  "rounded": "≈ đánh dấu khối lượng gần đúng. Việc làm tròn có thể khiến tổng hơi khác.",
+  "copy": "Sao chép khối lượng",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "reset": "Đặt lại"
+}

@@ -1,0 +1,23 @@
+{
+  "target": "Belirli bir miktara ihtiyacım var",
+  "seed": "Kullanacağım maya var",
+  "recipe": "Tarif için (g)",
+  "reserve": "Saklanacak (g)",
+  "available": "Kullanılacak maya (g)",
+  "ratio": "Ağırlıkça besleme oranı",
+  "starter": "Maya",
+  "flour": "Un",
+  "water": "Su",
+  "total": "Karışım sonrası toplam",
+  "weigh": "Tartılacak miktarlar",
+  "hint": "Gram kullanın. Yalnızca tarif miktarı gerekiyorsa saklanacak miktarı boş bırakın.",
+  "positive": "Sıfırdan büyük, en fazla iki ondalık basamaklı bir sayı girin.",
+  "nonnegative": "Sıfır veya daha büyük, en fazla iki ondalık basamaklı bir sayı girin.",
+  "tooLong": "Ondalık ayırıcıdan önce en fazla 12 basamak kullanın.",
+  "empty": "Ağırlıkları ve oranın üç bileşenini girin.",
+  "rounded": "Yaklaşık ağırlıklar ≈ ile gösterilir. Yuvarlama nedeniyle bileşenlerin toplamı sonuçtan biraz farklı olabilir.",
+  "copy": "Ağırlıkları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "reset": "Sıfırla"
+}

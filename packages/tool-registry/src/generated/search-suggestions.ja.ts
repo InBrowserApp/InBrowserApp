@@ -5143,6 +5143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "solution-concentration-calculator",
   },
   {
+    category: "math",
+    name: "サワードウ種の継ぎ足し計算ツール",
+    slug: "sourdough-starter-calculator",
+  },
+  {
     category: "science",
     name: "比熱容量計算機",
     slug: "specific-heat-calculator",

@@ -1,0 +1,23 @@
+{
+  "target": "I need a specific amount",
+  "seed": "I have starter to use",
+  "recipe": "For the recipe (g)",
+  "reserve": "To keep (g)",
+  "available": "Starter to use (g)",
+  "ratio": "Feeding ratio by weight",
+  "starter": "Starter",
+  "flour": "Flour",
+  "water": "Water",
+  "total": "Total after mixing",
+  "weigh": "Weigh out",
+  "hint": "Use grams. Leave the amount to keep blank if you need only the recipe portion.",
+  "positive": "Enter a number greater than zero with up to two decimal places.",
+  "nonnegative": "Enter zero or more with up to two decimal places.",
+  "tooLong": "Use at most 12 digits before the decimal separator.",
+  "empty": "Enter the weights and all three parts of the ratio.",
+  "rounded": "Approximate weights are marked with ≈. Rounding can make the sum differ slightly from the total.",
+  "copy": "Copy weights",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "reset": "Reset"
+}

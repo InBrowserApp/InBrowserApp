@@ -5143,6 +5143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "solution-concentration-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de alimentação de fermento natural",
+    slug: "sourdough-starter-calculator",
+  },
+  {
     category: "science",
     name: "Calculadora de calor específico",
     slug: "specific-heat-calculator",
