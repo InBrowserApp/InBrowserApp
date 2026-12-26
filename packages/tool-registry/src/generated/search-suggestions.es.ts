@@ -5163,6 +5163,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "saml-response-viewer",
   },
   {
+    category: "diagram",
+    name: "Generador de diagramas de Sankey",
+    slug: "sankey-diagram-maker",
+  },
+  {
     category: "finance",
     name: "Calculadora de objetivo de ahorro",
     slug: "savings-goal-calculator",

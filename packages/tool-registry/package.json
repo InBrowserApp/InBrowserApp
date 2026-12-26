@@ -1039,6 +1039,7 @@
     "@tool/sales-commission-calculator": "workspace:*",
     "@tool/sales-tax-calculator": "workspace:*",
     "@tool/saml-response-viewer": "workspace:*",
+    "@tool/sankey-diagram-maker": "workspace:*",
     "@tool/savings-goal-calculator": "workspace:*",
     "@tool/savings-withdrawal-calculator": "workspace:*",
     "@tool/sbom-diff": "workspace:*",

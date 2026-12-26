@@ -1,0 +1,4 @@
+{
+  "name": "Generador de diagramas de Sankey",
+  "description": "Crea un diagrama de Sankey con datos de una hoja de cálculo. Compara las entradas y salidas de cada nodo y descarga el diagrama en PNG o SVG."
+}

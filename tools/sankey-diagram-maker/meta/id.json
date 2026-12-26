@@ -1,0 +1,4 @@
+{
+  "name": "Pembuat Diagram Sankey",
+  "description": "Tempel data aliran dari lembar kerja untuk membuat diagram Sankey. Bandingkan aliran masuk dan keluar di setiap simpul, lalu unduh diagram dalam format PNG atau SVG."
+}

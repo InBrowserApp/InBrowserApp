@@ -1,0 +1,4 @@
+{
+  "name": "Créateur de diagrammes de Sankey",
+  "description": "Créez un diagramme de Sankey à partir d’un tableur. Comparez les flux entrants et sortants de chaque nœud et téléchargez le diagramme en PNG ou SVG."
+}

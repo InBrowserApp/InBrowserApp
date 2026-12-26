@@ -94946,6 +94946,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sankey-diagram-maker",
+    language: "ar",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "de",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "en",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "es",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "fr",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "he",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "hi",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "id",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "it",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "ja",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "ko",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "ms",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "nl",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "no",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "pl",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "pt",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "ru",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "sv",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "th",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "tr",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "vi",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "sankey-diagram-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "savings-goal-calculator",
     language: "ar",
   },

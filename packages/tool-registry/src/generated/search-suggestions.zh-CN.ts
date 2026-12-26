@@ -5163,6 +5163,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "saml-response-viewer",
   },
   {
+    category: "diagram",
+    name: "桑基图生成器",
+    slug: "sankey-diagram-maker",
+  },
+  {
     category: "finance",
     name: "储蓄目标计算器",
     slug: "savings-goal-calculator",
