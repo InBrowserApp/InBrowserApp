@@ -1,0 +1,4 @@
+{
+  "name": "Lagringskalkylator för övervakningskameror",
+  "description": "Uppskatta kamerornas lagringsbehov och hur många dagars inspelning som ryms på en NVR eller DVR med genomsnittlig bithastighet och daglig inspelningstid."
+}

@@ -908,6 +908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cbz-to-pdf-converter",
   },
   {
+    category: "video",
+    name: "Kalkulator pojemności dysku do monitoringu",
+    slug: "cctv-storage-calculator",
+  },
+  {
     category: "network",
     name: "Parser certyfikatów X.509 i kluczy publicznych",
     slug: "certificate-public-key-parser",

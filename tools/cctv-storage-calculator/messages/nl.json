@@ -1,0 +1,21 @@
+{
+  "cameras": "Aantal camera’s",
+  "rate": "Gemiddelde bitrate per camera (Mbps)",
+  "hours": "Opname-uren per dag",
+  "days": "Bewaartermijn in dagen",
+  "capacity": "Bruikbare opslag (TB, optioneel)",
+  "hint": "Gebruik 24 uur voor continu opnemen. Vul bij bewegingsopname het gemiddelde aantal daadwerkelijk opgenomen uren per dag in.",
+  "reset": "Voorbeeld herstellen",
+  "required": "Benodigde opslag (TB)",
+  "combined": "Gezamenlijke bitrate (Mbps)",
+  "daily": "Opslag per dag (GB)",
+  "retention": "Bewaartijd (dagen)",
+  "note": "Schattingen gebruiken decimale opslageenheden. Reserveer extra ruimte voor variabele bitrates en overhead van de recorder.",
+  "empty": "Vul camera’s, bitrate, uren en dagen in.",
+  "positive": "Vul een getal groter dan nul in.",
+  "whole": "Vul een positief geheel getal in.",
+  "hoursError": "Vul meer dan 0 en maximaal 24 uur in.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

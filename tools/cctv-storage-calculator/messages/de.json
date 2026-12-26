@@ -1,0 +1,21 @@
+{
+  "cameras": "Anzahl der Kameras",
+  "rate": "Mittlere Bitrate pro Kamera (Mbps)",
+  "hours": "Aufnahmestunden pro Tag",
+  "days": "Aufbewahrungstage",
+  "capacity": "Nutzbarer Speicher (TB, optional)",
+  "hint": "Für Daueraufnahme 24 Stunden eingeben. Bei Bewegungserkennung die durchschnittlich tatsächlich aufgezeichneten Stunden pro Tag eingeben.",
+  "reset": "Beispiel zurücksetzen",
+  "required": "Benötigter Speicher (TB)",
+  "combined": "Gesamte Bitrate (Mbps)",
+  "daily": "Speicher pro Tag (GB)",
+  "retention": "Speicherdauer (Tage)",
+  "note": "Schätzungen verwenden dezimale Speichereinheiten. Plane zusätzlichen Platz für variable Bitraten und Rekorder-Overhead ein.",
+  "empty": "Gib Kameraanzahl, Bitrate, Stunden und Tage ein.",
+  "positive": "Gib eine Zahl größer als null ein.",
+  "whole": "Gib eine positive ganze Zahl ein.",
+  "hoursError": "Gib mehr als 0 und höchstens 24 Stunden ein.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

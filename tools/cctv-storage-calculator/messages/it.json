@@ -1,0 +1,21 @@
+{
+  "cameras": "Numero di telecamere",
+  "rate": "Bitrate medio per telecamera (Mbps)",
+  "hours": "Ore di registrazione al giorno",
+  "days": "Giorni di conservazione",
+  "capacity": "Spazio utilizzabile (TB, facoltativo)",
+  "hint": "Usa 24 ore per la registrazione continua. Per eventi di movimento inserisci la media delle ore effettivamente registrate al giorno.",
+  "reset": "Ripristina esempio",
+  "required": "Spazio necessario (TB)",
+  "combined": "Bitrate complessivo (Mbps)",
+  "daily": "Spazio al giorno (GB)",
+  "retention": "Giorni di registrazione disponibili",
+  "note": "Le stime usano unità decimali. Prevedi spazio aggiuntivo per bitrate variabile e overhead del registratore.",
+  "empty": "Inserisci numero di telecamere, bitrate, ore e giorni.",
+  "positive": "Inserisci un numero maggiore di zero.",
+  "whole": "Inserisci un numero intero positivo.",
+  "hoursError": "Inserisci più di 0 e al massimo 24 ore.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

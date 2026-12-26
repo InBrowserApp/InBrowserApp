@@ -23636,6 +23636,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "cctv-storage-calculator",
+    category: "video",
+    icon: "hard-drive",
+    tags: [
+      "CCTV",
+      "NVR",
+      "DVR",
+      "surveillance",
+      "IP camera",
+      "hard drive",
+      "retention",
+      "recording storage",
+      "security camera",
+      "bitrate",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تخزين كاميرات المراقبة",
+        description:
+          "قدّر مساحة التخزين المطلوبة وعدد أيام التسجيل التي تسعها وحدة NVR أو DVR من متوسط معدل البت وساعات التسجيل.",
+      },
+      de: {
+        name: "Speicherrechner für Überwachungskameras",
+        description:
+          "Schätze den Speicherbedarf deiner Überwachungskameras und die Aufbewahrungsdauer auf einem NVR oder DVR anhand mittlerer Bitrate und täglicher Aufnahmezeit.",
+      },
+      en: {
+        name: "CCTV Storage Calculator",
+        description:
+          "Estimate how much storage your security cameras need and how many days of footage fit on an NVR or DVR. Use average bitrate and daily recording hours.",
+      },
+      es: {
+        name: "Calculadora de almacenamiento CCTV",
+        description:
+          "Estima el almacenamiento necesario para cámaras de seguridad y los días de vídeo que caben en un NVR o DVR según la tasa de bits media y las horas diarias.",
+      },
+      fr: {
+        name: "Calculateur de stockage pour la vidéosurveillance",
+        description:
+          "Estimez le stockage nécessaire aux caméras et la durée d’enregistrement sur NVR ou DVR selon le débit moyen et les heures enregistrées par jour.",
+      },
+      he: {
+        name: "מחשבון אחסון למצלמות אבטחה",
+        description:
+          "העריכו את נפח האחסון הדרוש ואת מספר ימי ההקלטה שייכנסו ל־NVR או DVR לפי קצב סיביות ושעות הקלטה.",
+      },
+      hi: {
+        name: "CCTV स्टोरेज कैलकुलेटर",
+        description:
+          "औसत बिटरेट और दैनिक रिकॉर्डिंग घंटों से कैमरों की स्टोरेज और NVR या DVR में समाने वाले दिनों का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator Penyimpanan CCTV",
+        description:
+          "Perkirakan penyimpanan kamera dan jumlah hari rekaman yang muat di NVR atau DVR berdasarkan bitrate rata-rata dan jam rekam harian.",
+      },
+      it: {
+        name: "Calcolo dello spazio per la videosorveglianza",
+        description:
+          "Stima lo spazio richiesto dalle telecamere e i giorni di registrazione disponibili su NVR o DVR usando bitrate medio e ore giornaliere.",
+      },
+      ja: {
+        name: "防犯カメラ録画容量計算ツール",
+        description:
+          "平均ビットレートと1日の録画時間から、防犯カメラに必要な容量とNVR・DVRに保存できる日数を推定します。",
+      },
+      ko: {
+        name: "CCTV 저장 용량 계산기",
+        description:
+          "평균 비트레이트와 하루 녹화 시간으로 보안 카메라에 필요한 저장 공간과 NVR 또는 DVR에 영상을 보관할 수 있는 일수를 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator Storan CCTV",
+        description:
+          "Anggarkan storan kamera keselamatan dan bilangan hari rakaman yang muat pada NVR atau DVR berdasarkan kadar bit purata dan jam rakaman harian.",
+      },
+      nl: {
+        name: "Opslagcalculator voor bewakingscamera’s",
+        description:
+          "Schat hoeveel opslag bewakingscamera’s nodig hebben en hoeveel dagen beeld op een NVR of DVR passen met de gemiddelde bitrate en dagelijkse opnameduur.",
+      },
+      no: {
+        name: "Lagringskalkulator for overvåkingskameraer",
+        description:
+          "Beregn anslått lagringsbehov for kameraer og hvor mange dager opptak som får plass på en NVR eller DVR, ut fra gjennomsnittlig bithastighet og opptakstid per dag.",
+      },
+      pl: {
+        name: "Kalkulator pojemności dysku do monitoringu",
+        description:
+          "Oszacuj miejsce potrzebne kamerom oraz liczbę dni nagrań mieszczących się w NVR lub DVR na podstawie średniego bitrate i godzin nagrywania dziennie.",
+      },
+      pt: {
+        name: "Calculadora de armazenamento para câmeras de segurança",
+        description:
+          "Estime o armazenamento necessário para câmeras e quantos dias de gravação cabem em um NVR ou DVR usando a taxa média de bits e as horas diárias.",
+      },
+      ru: {
+        name: "Калькулятор объёма архива видеонаблюдения",
+        description:
+          "Оцените необходимый объём хранения для камер и срок записи на NVR или DVR по среднему битрейту и числу часов записи в день.",
+      },
+      sv: {
+        name: "Lagringskalkylator för övervakningskameror",
+        description:
+          "Uppskatta kamerornas lagringsbehov och hur många dagars inspelning som ryms på en NVR eller DVR med genomsnittlig bithastighet och daglig inspelningstid.",
+      },
+      th: {
+        name: "เครื่องคำนวณพื้นที่เก็บข้อมูลกล้องวงจรปิด",
+        description:
+          "ประมาณพื้นที่จัดเก็บและจำนวนวันที่ NVR หรือ DVR เก็บภาพได้จากบิตเรตเฉลี่ยและชั่วโมงบันทึกต่อวัน",
+      },
+      tr: {
+        name: "Güvenlik Kamerası Depolama Hesaplayıcı",
+        description:
+          "Ortalama bit hızı ve günlük kayıt süresinden güvenlik kameralarının ihtiyaç duyduğu alanı ve NVR veya DVR üzerinde kaç günlük görüntü saklanacağını tahmin edin.",
+      },
+      vi: {
+        name: "Công cụ tính dung lượng lưu trữ CCTV",
+        description:
+          "Ước tính dung lượng cho camera an ninh và số ngày lưu trên NVR hoặc DVR từ bitrate trung bình và giờ ghi mỗi ngày.",
+      },
+      "zh-CN": {
+        name: "监控录像存储计算器",
+        description:
+          "根据平均码率和每日录像时长，估算安防摄像头所需存储空间以及 NVR 或 DVR 能保存多少天录像。",
+      },
+      "zh-TW": {
+        name: "監視錄影儲存空間計算機",
+        description:
+          "根據平均位元率和每日錄影時數，估算監視攝影機所需儲存空間，以及 NVR 或 DVR 可保存多少天的影像。",
+      },
+    },
+  },
+  {
     slug: "certificate-public-key-parser",
     category: "network",
     secondaryCategories: ["crypto"],

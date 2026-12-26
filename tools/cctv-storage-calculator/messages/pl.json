@@ -1,0 +1,21 @@
+{
+  "cameras": "Liczba kamer",
+  "rate": "Średni bitrate na kamerę (Mbps)",
+  "hours": "Godziny nagrywania dziennie",
+  "days": "Liczba dni przechowywania",
+  "capacity": "Dostępna pamięć (TB, opcjonalnie)",
+  "hint": "Dla nagrywania ciągłego wpisz 24 godziny. Dla nagrywania po wykryciu ruchu wpisz średni faktyczny czas nagrywania dziennie.",
+  "reset": "Przywróć przykład",
+  "required": "Potrzebna pamięć (TB)",
+  "combined": "Łączny bitrate (Mbps)",
+  "daily": "Pamięć na dzień (GB)",
+  "retention": "Czas przechowywania (dni)",
+  "note": "Szacunki używają dziesiętnych jednostek pamięci. Zostaw zapas na zmienny bitrate i narzut rejestratora.",
+  "empty": "Wpisz liczbę kamer, bitrate, godziny i dni.",
+  "positive": "Wpisz liczbę większą od zera.",
+  "whole": "Wpisz dodatnią liczbę całkowitą.",
+  "hoursError": "Wpisz więcej niż 0 i maksymalnie 24 godziny.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

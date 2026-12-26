@@ -1,0 +1,21 @@
+{
+  "cameras": "Nombre de caméras",
+  "rate": "Débit moyen par caméra (Mbps)",
+  "hours": "Heures enregistrées par jour",
+  "days": "Jours de conservation",
+  "capacity": "Stockage utilisable (To, facultatif)",
+  "hint": "Utilisez 24 heures pour un enregistrement continu. Pour les événements, indiquez les heures réellement enregistrées en moyenne par jour.",
+  "reset": "Rétablir l’exemple",
+  "required": "Stockage nécessaire (To)",
+  "combined": "Débit total (Mbps)",
+  "daily": "Stockage par jour (Go)",
+  "retention": "Durée de conservation (jours)",
+  "note": "Les estimations utilisent des unités décimales. Prévoyez de l’espace pour les débits variables et les données système de l’enregistreur.",
+  "empty": "Saisissez le nombre de caméras, le débit, les heures et les jours.",
+  "positive": "Saisissez un nombre supérieur à zéro.",
+  "whole": "Saisissez un entier positif.",
+  "hoursError": "Saisissez plus de 0 et au maximum 24 heures.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

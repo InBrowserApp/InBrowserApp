@@ -908,6 +908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cbz-to-pdf-converter",
   },
   {
+    category: "video",
+    name: "CCTV 저장 용량 계산기",
+    slug: "cctv-storage-calculator",
+  },
+  {
     category: "network",
     name: "X.509 인증서 및 공개 키 파서",
     slug: "certificate-public-key-parser",

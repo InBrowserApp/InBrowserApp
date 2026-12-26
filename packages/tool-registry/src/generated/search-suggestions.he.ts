@@ -908,6 +908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cbz-to-pdf-converter",
   },
   {
+    category: "video",
+    name: "מחשבון אחסון למצלמות אבטחה",
+    slug: "cctv-storage-calculator",
+  },
+  {
     category: "network",
     name: "מנתח אישורי X.509 ומפתחות ציבוריים",
     slug: "certificate-public-key-parser",

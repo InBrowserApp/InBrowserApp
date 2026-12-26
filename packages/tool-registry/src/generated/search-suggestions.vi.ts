@@ -908,6 +908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cbz-to-pdf-converter",
   },
   {
+    category: "video",
+    name: "Công cụ tính dung lượng lưu trữ CCTV",
+    slug: "cctv-storage-calculator",
+  },
+  {
     category: "network",
     name: "Trình phân tích chứng chỉ X.509 & khóa công khai",
     slug: "certificate-public-key-parser",

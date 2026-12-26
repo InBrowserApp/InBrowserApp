@@ -908,6 +908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cbz-to-pdf-converter",
   },
   {
+    category: "video",
+    name: "Calcolo dello spazio per la videosorveglianza",
+    slug: "cctv-storage-calculator",
+  },
+  {
     category: "network",
     name: "Parser di certificati X.509 e chiavi pubbliche",
     slug: "certificate-public-key-parser",

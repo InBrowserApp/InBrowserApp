@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de almacenamiento CCTV",
+  "description": "Estima el almacenamiento necesario para cámaras de seguridad y los días de vídeo que caben en un NVR o DVR según la tasa de bits media y las horas diarias."
+}

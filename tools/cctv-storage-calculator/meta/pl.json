@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator pojemności dysku do monitoringu",
+  "description": "Oszacuj miejsce potrzebne kamerom oraz liczbę dni nagrań mieszczących się w NVR lub DVR na podstawie średniego bitrate i godzin nagrywania dziennie."
+}

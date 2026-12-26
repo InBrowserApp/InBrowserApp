@@ -232,6 +232,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cbz-reader": () => import("@tool/cbz-reader/page"),
   "cbz-to-epub-converter": () => import("@tool/cbz-to-epub-converter/page"),
   "cbz-to-pdf-converter": () => import("@tool/cbz-to-pdf-converter/page"),
+  "cctv-storage-calculator": () => import("@tool/cctv-storage-calculator/page"),
   "certificate-public-key-parser": () =>
     import("@tool/certificate-public-key-parser/page"),
   "chd-to-bin-cue-converter": () =>
