@@ -1,4 +1,4 @@
-import { useId, useState } from "react"
+import { useEffect, useId, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
@@ -100,6 +100,8 @@ export default function Timer555({
   messages: Messages
 }) {
   const id = useId()
+  const [ready, setReady] = useState(false)
+  useEffect(() => setReady(true), [])
   const [mode, setMode] = useState<Mode>("astable")
   const [values, setValues] = useState(example)
   const [scales, setScales] = useState(defaults)
@@ -126,7 +128,10 @@ export default function Timer555({
   }
   return (
     <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere] md:grid-cols-2">
-      <div className="grid min-w-0 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5">
+      <fieldset
+        disabled={!ready}
+        className="grid min-w-0 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5"
+      >
         <div className="grid grid-cols-2 gap-1 rounded-lg bg-muted p-1">
           {(["astable", "monostable"] as const).map((k) => (
             <Button
@@ -197,7 +202,7 @@ export default function Timer555({
         >
           {m.reset}
         </Button>
-      </div>
+      </fieldset>
       <div
         role="status"
         className="grid min-w-0 content-center gap-5 rounded-xl border bg-muted/30 p-4 tabular-nums sm:p-5"
