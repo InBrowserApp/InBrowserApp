@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Sensitivitas speaker",
+  "reference": "Acuan sensitivitas pada 1 m",
+  "impedance": "Impedansi nominal",
+  "distance": "Jarak dengar",
+  "unit": "Satuan jarak",
+  "power": "Daya amplifier",
+  "target": "Level suara target",
+  "level": "SPL di posisi dengar",
+  "required": "Daya untuk target SPL",
+  "change": "Perubahan level dari 1 m",
+  "normalized": "Sensitivitas pada 1 W, 1 m",
+  "note": "Perkiraan untuk satu speaker di medan bebas. Pantulan ruang dan batas speaker dapat mengubah level sebenarnya.",
+  "hint": "Gunakan sensitivitas yang diukur pada 1 m dan cocokkan acuannya dengan spesifikasi.",
+  "range": "Masukkan angka dari 0 hingga 200.",
+  "positive": "Masukkan angka lebih dari nol.",
+  "empty": "Isi semua kolom untuk melihat perkiraan.",
+  "reset": "Atur ulang contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

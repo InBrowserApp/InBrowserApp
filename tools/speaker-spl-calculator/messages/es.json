@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Sensibilidad del altavoz",
+  "reference": "Referencia de sensibilidad a 1 m",
+  "impedance": "Impedancia nominal",
+  "distance": "Distancia de escucha",
+  "unit": "Unidad de distancia",
+  "power": "Potencia del amplificador",
+  "target": "Nivel sonoro objetivo",
+  "level": "SPL en el punto de escucha",
+  "required": "Potencia para el SPL objetivo",
+  "change": "Cambio de nivel desde 1 m",
+  "normalized": "Sensibilidad a 1 W, 1 m",
+  "note": "Estimación para un altavoz en campo libre. Las reflexiones y los límites del altavoz pueden cambiar el nivel real.",
+  "hint": "Usa la sensibilidad medida a 1 m y la referencia de las especificaciones.",
+  "range": "Introduce un número de 0 a 200.",
+  "positive": "Introduce un número mayor que cero.",
+  "empty": "Completa todos los campos para ver las estimaciones.",
+  "reset": "Restablecer ejemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

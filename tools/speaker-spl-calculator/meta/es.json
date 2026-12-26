@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora SPL para altavoces",
+  "description": "Estima el nivel de presión sonora en el punto de escucha y la potencia necesaria para un nivel objetivo usando la sensibilidad a 1 W o 2,83 V y la distancia."
+}

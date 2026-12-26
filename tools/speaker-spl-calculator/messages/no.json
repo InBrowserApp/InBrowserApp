@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Høyttalerfølsomhet",
+  "reference": "Følsomhetsreferanse ved 1 m",
+  "impedance": "Nominell impedans",
+  "distance": "Lytteavstand",
+  "unit": "Avstandsenhet",
+  "power": "Forsterkereffekt",
+  "target": "Ønsket lydnivå",
+  "level": "SPL ved lytteplassen",
+  "required": "Effekt for ønsket SPL",
+  "change": "Nivåendring fra 1 m",
+  "normalized": "Følsomhet ved 1 W, 1 m",
+  "note": "Anslag for én høyttaler i fritt felt. Romrefleksjoner og høyttalerens begrensninger kan endre faktisk nivå.",
+  "hint": "Bruk følsomheten målt ved 1 m og referansen i høyttalerspesifikasjonene.",
+  "range": "Oppgi et tall fra 0 til 200.",
+  "positive": "Oppgi et tall større enn null.",
+  "empty": "Fyll ut alle feltene for å se anslagene.",
+  "reset": "Tilbakestill eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

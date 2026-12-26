@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Lautsprecherempfindlichkeit",
+  "reference": "Empfindlichkeitsreferenz bei 1 m",
+  "impedance": "Nennimpedanz",
+  "distance": "Hörabstand",
+  "unit": "Abstandseinheit",
+  "power": "Verstärkerleistung",
+  "target": "Ziel-Schallpegel",
+  "level": "Schalldruckpegel am Hörplatz",
+  "required": "Leistung für Zielpegel",
+  "change": "Pegeländerung ab 1 m",
+  "normalized": "Empfindlichkeit bei 1 W, 1 m",
+  "note": "Schätzung für einen Lautsprecher im Freifeld. Raumreflexionen und Lautsprechergrenzen können den tatsächlichen Pegel verändern.",
+  "hint": "Verwende die bei 1 m gemessene Empfindlichkeit und wähle die Referenz aus den Lautsprecherdaten.",
+  "range": "Gib eine Zahl von 0 bis 200 ein.",
+  "positive": "Gib eine Zahl größer als null ein.",
+  "empty": "Fülle alle Felder für die Schätzung aus.",
+  "reset": "Beispiel zurücksetzen",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

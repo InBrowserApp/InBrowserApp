@@ -146432,6 +146432,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "speaker-spl-calculator",
+    category: "audio",
+    secondaryCategories: ["science"],
+    icon: "volume-2",
+    tags: [
+      "speaker sensitivity",
+      "SPL",
+      "amplifier power",
+      "dB SPL",
+      "loudspeaker",
+      "listening distance",
+      "watts",
+      "2.83 V",
+      "home theater",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مستوى ضغط صوت السماعة",
+        description:
+          "قدّر مستوى ضغط الصوت عند موضع الاستماع وقدرة المضخم اللازمة للمستوى المستهدف من حساسية السماعة والمسافة.",
+      },
+      de: {
+        name: "Lautsprecher-Schalldruckrechner",
+        description:
+          "Schätze den Schalldruckpegel am Hörplatz und die Verstärkerleistung für einen Zielpegel anhand der Empfindlichkeit bei 1 W oder 2,83 V und der Entfernung.",
+      },
+      en: {
+        name: "Speaker SPL Calculator",
+        description:
+          "Estimate sound pressure level at your listening position and the amplifier power needed for a target SPL. Use speaker sensitivity at 1 W or 2.83 V and distance.",
+      },
+      es: {
+        name: "Calculadora SPL para altavoces",
+        description:
+          "Estima el nivel de presión sonora en el punto de escucha y la potencia necesaria para un nivel objetivo usando la sensibilidad a 1 W o 2,83 V y la distancia.",
+      },
+      fr: {
+        name: "Calculateur SPL pour enceinte",
+        description:
+          "Estimez le niveau de pression acoustique au point d’écoute et la puissance nécessaire pour un niveau cible selon la sensibilité à 1 W ou 2,83 V et la distance.",
+      },
+      he: {
+        name: "מחשבון SPL לרמקול",
+        description:
+          "העריכו את רמת לחץ הקול במיקום ההאזנה ואת הספק המגבר הדרוש ליעד לפי רגישות ומרחק.",
+      },
+      hi: {
+        name: "स्पीकर SPL कैलकुलेटर",
+        description:
+          "स्पीकर संवेदनशीलता और दूरी से सुनने की जगह पर ध्वनि दबाव स्तर और लक्ष्य SPL के लिए एम्पलीफायर पावर का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator SPL Speaker",
+        description:
+          "Perkirakan tingkat tekanan suara di posisi dengar dan daya amplifier untuk target SPL dari sensitivitas speaker dan jarak.",
+      },
+      it: {
+        name: "Calcolatore SPL per diffusori",
+        description:
+          "Stima il livello di pressione sonora nel punto d’ascolto e la potenza necessaria per un livello obiettivo usando sensibilità a 1 W o 2,83 V e distanza.",
+      },
+      ja: {
+        name: "スピーカー音圧レベル計算ツール",
+        description:
+          "1 Wまたは2.83 Vでのスピーカー感度と距離から、リスニング位置の音圧レベルと目標音圧に必要なアンプ出力を推定します。",
+      },
+      ko: {
+        name: "스피커 음압 레벨 계산기",
+        description:
+          "1 W 또는 2.83 V 기준 스피커 감도와 거리를 이용해 청취 위치의 음압 레벨과 목표 SPL에 필요한 앰프 출력을 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator SPL Pembesar Suara",
+        description:
+          "Anggarkan aras tekanan bunyi di tempat mendengar dan kuasa penguat untuk sasaran SPL daripada kepekaan dan jarak.",
+      },
+      nl: {
+        name: "Luidspreker-SPL berekenen",
+        description:
+          "Schat het geluidsdrukniveau op de luisterplek en het versterkervermogen voor een gewenst niveau uit gevoeligheid bij 1 W of 2,83 V en afstand.",
+      },
+      no: {
+        name: "SPL-kalkulator for høyttalere",
+        description:
+          "Beregn anslått lydtrykknivå ved lytteplassen og forsterkereffekt for et ønsket nivå ut fra følsomhet ved 1 W eller 2,83 V og avstand.",
+      },
+      pl: {
+        name: "Kalkulator SPL głośnika",
+        description:
+          "Oszacuj poziom ciśnienia akustycznego w miejscu odsłuchu i moc wzmacniacza dla docelowego SPL na podstawie czułości głośnika przy 1 W lub 2,83 V i odległości.",
+      },
+      pt: {
+        name: "Calculadora SPL para alto-falantes",
+        description:
+          "Estime o nível de pressão sonora na posição de escuta e a potência necessária para um nível desejado usando sensibilidade a 1 W ou 2,83 V e distância.",
+      },
+      ru: {
+        name: "Калькулятор звукового давления динамика",
+        description:
+          "Оцените уровень звукового давления в точке прослушивания и мощность усилителя для целевого SPL по чувствительности динамика при 1 W или 2,83 V и расстоянию.",
+      },
+      sv: {
+        name: "SPL-kalkylator för högtalare",
+        description:
+          "Uppskatta ljudtrycksnivån vid lyssningsplatsen och förstärkareffekten för en målnivå utifrån känslighet vid 1 W eller 2,83 V och avstånd.",
+      },
+      th: {
+        name: "เครื่องคำนวณ SPL ลำโพง",
+        description:
+          "ประมาณระดับความดันเสียงที่ตำแหน่งฟังและกำลังแอมป์ที่ต้องใช้จากความไวลำโพงและระยะทาง",
+      },
+      tr: {
+        name: "Hoparlör SPL Hesaplayıcı",
+        description:
+          "1 W veya 2,83 V değerindeki hoparlör hassasiyeti ve mesafeden dinleme konumundaki ses basınç seviyesini ve hedef SPL için gereken amfi gücünü tahmin edin.",
+      },
+      vi: {
+        name: "Công cụ tính SPL loa",
+        description:
+          "Ước tính mức áp suất âm tại vị trí nghe và công suất ampli cho SPL mục tiêu từ độ nhạy loa và khoảng cách.",
+      },
+      "zh-CN": {
+        name: "扬声器声压级计算器",
+        description:
+          "根据 1 W 或 2.83 V 灵敏度和距离，估算聆听位置的声压级及达到目标声压级所需的放大器功率。",
+      },
+      "zh-TW": {
+        name: "喇叭聲壓級計算機",
+        description:
+          "根據 1 W 或 2.83 V 靈敏度和距離，估算聆聽位置的聲壓級及達到目標聲壓級所需的擴大機功率。",
+      },
+    },
+    relatedTools: [
+      "decibel-calculator",
+      "headphone-power-calculator",
+      "speed-of-sound-calculator",
+    ],
+  },
+  {
     slug: "specific-heat-calculator",
     category: "science",
     icon: "flask-conical",
@@ -322638,6 +322777,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "recipe-scaler",
       "ratio-calculator",
       "cups-to-grams-converter",
+    ],
+  },
+  "speaker-spl-calculator": {
+    slug: "speaker-spl-calculator",
+    category: "audio",
+    secondaryCategories: ["science"],
+    icon: "volume-2",
+    tags: [
+      "speaker sensitivity",
+      "SPL",
+      "amplifier power",
+      "dB SPL",
+      "loudspeaker",
+      "listening distance",
+      "watts",
+      "2.83 V",
+      "home theater",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مستوى ضغط صوت السماعة",
+        description:
+          "قدّر مستوى ضغط الصوت عند موضع الاستماع وقدرة المضخم اللازمة للمستوى المستهدف من حساسية السماعة والمسافة.",
+      },
+      de: {
+        name: "Lautsprecher-Schalldruckrechner",
+        description:
+          "Schätze den Schalldruckpegel am Hörplatz und die Verstärkerleistung für einen Zielpegel anhand der Empfindlichkeit bei 1 W oder 2,83 V und der Entfernung.",
+      },
+      en: {
+        name: "Speaker SPL Calculator",
+        description:
+          "Estimate sound pressure level at your listening position and the amplifier power needed for a target SPL. Use speaker sensitivity at 1 W or 2.83 V and distance.",
+      },
+      es: {
+        name: "Calculadora SPL para altavoces",
+        description:
+          "Estima el nivel de presión sonora en el punto de escucha y la potencia necesaria para un nivel objetivo usando la sensibilidad a 1 W o 2,83 V y la distancia.",
+      },
+      fr: {
+        name: "Calculateur SPL pour enceinte",
+        description:
+          "Estimez le niveau de pression acoustique au point d’écoute et la puissance nécessaire pour un niveau cible selon la sensibilité à 1 W ou 2,83 V et la distance.",
+      },
+      he: {
+        name: "מחשבון SPL לרמקול",
+        description:
+          "העריכו את רמת לחץ הקול במיקום ההאזנה ואת הספק המגבר הדרוש ליעד לפי רגישות ומרחק.",
+      },
+      hi: {
+        name: "स्पीकर SPL कैलकुलेटर",
+        description:
+          "स्पीकर संवेदनशीलता और दूरी से सुनने की जगह पर ध्वनि दबाव स्तर और लक्ष्य SPL के लिए एम्पलीफायर पावर का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator SPL Speaker",
+        description:
+          "Perkirakan tingkat tekanan suara di posisi dengar dan daya amplifier untuk target SPL dari sensitivitas speaker dan jarak.",
+      },
+      it: {
+        name: "Calcolatore SPL per diffusori",
+        description:
+          "Stima il livello di pressione sonora nel punto d’ascolto e la potenza necessaria per un livello obiettivo usando sensibilità a 1 W o 2,83 V e distanza.",
+      },
+      ja: {
+        name: "スピーカー音圧レベル計算ツール",
+        description:
+          "1 Wまたは2.83 Vでのスピーカー感度と距離から、リスニング位置の音圧レベルと目標音圧に必要なアンプ出力を推定します。",
+      },
+      ko: {
+        name: "스피커 음압 레벨 계산기",
+        description:
+          "1 W 또는 2.83 V 기준 스피커 감도와 거리를 이용해 청취 위치의 음압 레벨과 목표 SPL에 필요한 앰프 출력을 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator SPL Pembesar Suara",
+        description:
+          "Anggarkan aras tekanan bunyi di tempat mendengar dan kuasa penguat untuk sasaran SPL daripada kepekaan dan jarak.",
+      },
+      nl: {
+        name: "Luidspreker-SPL berekenen",
+        description:
+          "Schat het geluidsdrukniveau op de luisterplek en het versterkervermogen voor een gewenst niveau uit gevoeligheid bij 1 W of 2,83 V en afstand.",
+      },
+      no: {
+        name: "SPL-kalkulator for høyttalere",
+        description:
+          "Beregn anslått lydtrykknivå ved lytteplassen og forsterkereffekt for et ønsket nivå ut fra følsomhet ved 1 W eller 2,83 V og avstand.",
+      },
+      pl: {
+        name: "Kalkulator SPL głośnika",
+        description:
+          "Oszacuj poziom ciśnienia akustycznego w miejscu odsłuchu i moc wzmacniacza dla docelowego SPL na podstawie czułości głośnika przy 1 W lub 2,83 V i odległości.",
+      },
+      pt: {
+        name: "Calculadora SPL para alto-falantes",
+        description:
+          "Estime o nível de pressão sonora na posição de escuta e a potência necessária para um nível desejado usando sensibilidade a 1 W ou 2,83 V e distância.",
+      },
+      ru: {
+        name: "Калькулятор звукового давления динамика",
+        description:
+          "Оцените уровень звукового давления в точке прослушивания и мощность усилителя для целевого SPL по чувствительности динамика при 1 W или 2,83 V и расстоянию.",
+      },
+      sv: {
+        name: "SPL-kalkylator för högtalare",
+        description:
+          "Uppskatta ljudtrycksnivån vid lyssningsplatsen och förstärkareffekten för en målnivå utifrån känslighet vid 1 W eller 2,83 V och avstånd.",
+      },
+      th: {
+        name: "เครื่องคำนวณ SPL ลำโพง",
+        description:
+          "ประมาณระดับความดันเสียงที่ตำแหน่งฟังและกำลังแอมป์ที่ต้องใช้จากความไวลำโพงและระยะทาง",
+      },
+      tr: {
+        name: "Hoparlör SPL Hesaplayıcı",
+        description:
+          "1 W veya 2,83 V değerindeki hoparlör hassasiyeti ve mesafeden dinleme konumundaki ses basınç seviyesini ve hedef SPL için gereken amfi gücünü tahmin edin.",
+      },
+      vi: {
+        name: "Công cụ tính SPL loa",
+        description:
+          "Ước tính mức áp suất âm tại vị trí nghe và công suất ampli cho SPL mục tiêu từ độ nhạy loa và khoảng cách.",
+      },
+      "zh-CN": {
+        name: "扬声器声压级计算器",
+        description:
+          "根据 1 W 或 2.83 V 灵敏度和距离，估算聆听位置的声压级及达到目标声压级所需的放大器功率。",
+      },
+      "zh-TW": {
+        name: "喇叭聲壓級計算機",
+        description:
+          "根據 1 W 或 2.83 V 靈敏度和距離，估算聆聽位置的聲壓級及達到目標聲壓級所需的擴大機功率。",
+      },
+    },
+    relatedTools: [
+      "decibel-calculator",
+      "headphone-power-calculator",
+      "speed-of-sound-calculator",
     ],
   },
   "specific-heat-calculator": {

@@ -1,0 +1,4 @@
+{
+  "name": "Speaker SPL Calculator",
+  "description": "Estimate sound pressure level at your listening position and the amplifier power needed for a target SPL. Use speaker sensitivity at 1 W or 2.83 V and distance."
+}

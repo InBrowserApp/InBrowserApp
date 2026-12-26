@@ -5468,6 +5468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sourdough-starter-calculator",
   },
   {
+    category: "audio",
+    name: "Lautsprecher-Schalldruckrechner",
+    slug: "speaker-spl-calculator",
+  },
+  {
     category: "science",
     name: "Rechner für spezifische Wärmekapazität",
     slug: "specific-heat-calculator",

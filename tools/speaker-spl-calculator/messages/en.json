@@ -1,0 +1,22 @@
+{
+  "sensitivity": "Speaker sensitivity",
+  "reference": "Sensitivity reference at 1 m",
+  "impedance": "Nominal impedance",
+  "distance": "Listening distance",
+  "unit": "Distance unit",
+  "power": "Amplifier power",
+  "target": "Target sound level",
+  "level": "SPL at the listening position",
+  "required": "Power for target SPL",
+  "change": "Level change from 1 m",
+  "normalized": "Sensitivity at 1 W, 1 m",
+  "note": "Estimate for one speaker in a free field. Room reflections and speaker limits can change the actual level.",
+  "hint": "Use the sensitivity rating measured at 1 m. Match the reference to the speaker specifications.",
+  "range": "Enter a number from 0 to 200.",
+  "positive": "Enter a number greater than zero.",
+  "empty": "Fill in all fields to see the estimates.",
+  "reset": "Reset example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

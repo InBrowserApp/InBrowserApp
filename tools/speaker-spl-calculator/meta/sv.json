@@ -1,0 +1,4 @@
+{
+  "name": "SPL-kalkylator för högtalare",
+  "description": "Uppskatta ljudtrycksnivån vid lyssningsplatsen och förstärkareffekten för en målnivå utifrån känslighet vid 1 W eller 2,83 V och avstånd."
+}

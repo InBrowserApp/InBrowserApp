@@ -1,0 +1,4 @@
+{
+  "name": "SPL-kalkulator for høyttalere",
+  "description": "Beregn anslått lydtrykknivå ved lytteplassen og forsterkereffekt for et ønsket nivå ut fra følsomhet ved 1 W eller 2,83 V og avstand."
+}

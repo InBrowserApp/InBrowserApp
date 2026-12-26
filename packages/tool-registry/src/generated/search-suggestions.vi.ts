@@ -5468,6 +5468,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sourdough-starter-calculator",
   },
   {
+    category: "audio",
+    name: "Công cụ tính SPL loa",
+    slug: "speaker-spl-calculator",
+  },
+  {
     category: "science",
     name: "Máy tính nhiệt dung riêng",
     slug: "specific-heat-calculator",
