@@ -22,7 +22,7 @@ export default function SmdResistorCodeCalculator({
     .trim()
     .replace(/[０-９Ａ-Ｚａ-ｚ]/g, (c) => c.normalize("NFKC"))
     .toUpperCase()
-  const result = code ? decode(code) : null
+  const result = decode(code)
   function choose(mark: string) {
     setText(mark)
     input.current!.value = mark

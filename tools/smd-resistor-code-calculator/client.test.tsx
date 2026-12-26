@@ -31,17 +31,7 @@ test("shows both readings only when a trailing R changes the value", () => {
 })
 test("rejects unsupported markings without dropping extra characters", () => {
   for (const s of ["00A", "97C"]) expect(decode(s)).toBe("indexError")
-  for (const s of [
-    "001",
-    "R",
-    "12",
-    "R0R",
-    "4.7",
-    "-12",
-    "12345",
-    "01Q",
-    "0R000",
-  ])
+  for (const s of ["001", "R0R", "4.7", "-12", "12345", "01Q", "0R000"])
     expect(decode(s)).toBe("invalid")
 })
 test("formats localized scaled values and equivalent ohms without float noise", () => {
@@ -72,6 +62,11 @@ test("pastes a code, selects an alternative reading, copies and clears", async (
   expect(screen.getByText(m.empty)).toBeTruthy()
   enter(" ４ｒ７ ")
   expect(screen.getByText("4.7 Ω")).toBeTruthy()
+  enter("12")
+  expect(screen.getByText(m.empty)).toBeTruthy()
+  expect(input.getAttribute("aria-invalid")).toBe("false")
+  enter("R")
+  expect(screen.getByText(m.empty)).toBeTruthy()
   enter("97A")
   expect(screen.getByText(m.indexError)).toBeTruthy()
   expect(screen.queryByText("4.7 Ω")).toBeNull()

@@ -19,8 +19,12 @@ type Reading = {
   factors?: [number, number]
 }
 
-export function decode(code: string): Reading[] | "invalid" | "indexError" {
-  if (/^0{1,4}$/.test(code)) return [{ kind: "jumper", ohms: 0 }]
+export function decode(
+  code: string
+): Reading[] | null | "invalid" | "indexError" {
+  if (code.length > 4) return "invalid"
+  if (/^0+$/.test(code)) return [{ kind: "jumper", ohms: 0 }]
+  if (/^\d{0,2}$/.test(code) || code === "R") return null
   if (/^\d{3,4}$/.test(code)) {
     const digits = Number(code.slice(0, -1))
     if (!digits) return "invalid"
@@ -35,7 +39,7 @@ export function decode(code: string): Reading[] | "invalid" | "indexError" {
   }
 
   const readings: Reading[] = []
-  if (/^\d*R\d*$/.test(code) && code.length >= 2 && code.length <= 4) {
+  if (/^\d*R\d*$/.test(code)) {
     readings.push({ kind: "decimal", ohms: Number(code.replace("R", ".")) })
   }
   if (/^\d{2}[A-Z]$/.test(code)) {
