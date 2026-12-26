@@ -25,6 +25,7 @@ type Line = { x1: number; y1: number; x2: number; y2: number; weight: number }
 type Point = { x: number; y: number }
 type Label = Point & { text: string }
 export const labelSize = 3
+export const dotRadius = 0.7
 
 // Positions in millimeters from the top-left corner of a portrait page.
 export function layout({
@@ -45,10 +46,11 @@ export function layout({
   const stringGap = compact ? 5 : 7.5
   const across = (strings - 1) * stringGap
   const along = chord ? (stringGap + 0.5) * frets : available - 16
+  const w = chord ? across : along
+  const h = chord ? along : across
+  const step = along / frets
   const columns = chord ? Math.floor(available / (across + 14)) : 1
-  const rows = Math.floor(
-    (height - 2 * margin) / ((chord ? along : across) + 23)
-  )
+  const rows = Math.floor((height - 2 * margin) / (h + 23))
   const lines: Line[] = []
   const labels: Label[] = []
   const dots: Point[] = []
@@ -60,10 +62,9 @@ export function layout({
     const cx = margin + (((i % columns) + 0.5) * available) / columns
     const cy =
       margin + ((Math.floor(i / columns) + 0.5) * (height - 2 * margin)) / rows
-    const w = chord ? across : along
-    const h = chord ? along : across
     const x = cx - w / 2
     const y = cy - h / 2 + 3
+    const labelX = left ? x + w + 4 : x - 4
     line(x, y - 12, x + w, y - 12, 0.16)
     for (let s = 0; s < strings; s++) {
       const text = String(s + 1)
@@ -74,12 +75,10 @@ export function layout({
       } else {
         const sy = y + s * stringGap
         line(x, sy, x + w, sy)
-        if (numbers)
-          labels.push({ x: left ? x + w + 4 : x - 4, y: sy + 1, text })
+        if (numbers) labels.push({ x: labelX, y: sy + 1, text })
       }
     }
 
-    const step = along / frets
     for (let f = 0; f <= frets; f++) {
       const weight = f === 0 && start === 1 ? 1 : 0.22
       if (chord) line(x, y + f * step, x + w, y + f * step, weight)
@@ -92,7 +91,7 @@ export function layout({
       const text = String(fret)
       if (chord) {
         labels.push({
-          x: left ? x + w + 4 : x - 4,
+          x: labelX,
           y: y + (f + 0.5) * step + 1,
           text,
         })

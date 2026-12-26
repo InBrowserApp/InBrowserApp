@@ -1,5 +1,5 @@
 import { PDFDocument, PrintScaling, StandardFonts, grayscale } from "pdf-lib"
-import { labelSize, type Sheet } from "./layout"
+import { dotRadius, labelSize, type Sheet } from "./layout"
 
 const pt = 72 / 25.4
 export async function createWorksheet(sheet: Sheet, title: string) {
@@ -20,7 +20,7 @@ export async function createWorksheet(sheet: Sheet, title: string) {
     })
   }
   for (const { x, y } of dots) {
-    page.drawCircle({ ...point(x, y), size: 0.7 * pt, color: ink })
+    page.drawCircle({ ...point(x, y), size: dotRadius * pt, color: ink })
   }
   const size = labelSize * pt
   for (const { text, x, y } of labels) {

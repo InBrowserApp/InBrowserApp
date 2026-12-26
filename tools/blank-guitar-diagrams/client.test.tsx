@@ -139,7 +139,7 @@ test("remembers the preferred range when switching diagram types, then downloads
   expect(button(m.preparing).closest("fieldset")?.disabled).toBe(true)
   await waitFor(() => expect(downloadBlob).toHaveBeenCalledTimes(1))
   const [blob, name] = vi.mocked(downloadBlob).mock.calls[0]!
-  expect(name).toBe("guitar-neck-7s-24f-left-letter.pdf")
+  expect(name).toBe("guitar-neck-7s-frets-1-24-left-letter.pdf")
   expect(blob.type).toBe("application/pdf")
   const doc = await PDFDocument.load(await blob.arrayBuffer())
   expect(doc.getPage(0).getSize()).toEqual({
@@ -147,7 +147,7 @@ test("remembers the preferred range when switching diagram types, then downloads
     height: expect.closeTo(792),
   })
 })
-test("supports an unmarked neck with or without string numbers", () => {
+test("supports an unmarked neck with or without string numbers", async () => {
   render(<Client messages={m} title="Guitar" />)
   select(m.style, "neck")
   expect(screen.getByText(m.neckGuide)).toBeTruthy()
@@ -158,6 +158,13 @@ test("supports an unmarked neck with or without string numbers", () => {
   expect(image.textContent).toContain("123456")
   toggle(m.numbers)
   expect(image.textContent).toBe("")
+  fireEvent.click(button(m.download))
+  await waitFor(() =>
+    expect(downloadBlob).toHaveBeenCalledWith(
+      expect.any(Blob),
+      "guitar-neck-6s-12f-unmarked-right-a4.pdf"
+    )
+  )
 })
 test("keeps options after failure and lets the user retry", async () => {
   vi.mocked(downloadBlob).mockImplementationOnce(() => {
@@ -171,7 +178,7 @@ test("keeps options after failure and lets the user retry", async () => {
   await waitFor(() =>
     expect(downloadBlob).toHaveBeenLastCalledWith(
       expect.any(Blob),
-      "guitar-chords-8s-5f-right-a4.pdf"
+      "guitar-chords-8s-frets-1-5-right-a4.pdf"
     )
   )
   expect(screen.queryByRole("alert")).toBeNull()

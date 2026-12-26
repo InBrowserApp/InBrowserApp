@@ -3,7 +3,14 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { initial, labelSize, layout, spans, type Settings } from "./core/layout"
+import {
+  dotRadius,
+  initial,
+  labelSize,
+  layout,
+  spans,
+  type Settings,
+} from "./core/layout"
 import type English from "./messages/en.json"
 
 export default function BlankGuitarDiagrams({
@@ -81,9 +88,12 @@ export default function BlankGuitarDiagrams({
     try {
       const { createWorksheet } = await import("./core/pdf")
       const bytes = await createWorksheet(page, title)
+      const range = start
+        ? `frets-${start}-${start + frets - 1}`
+        : `${frets}f-unmarked`
       downloadBlob(
         new Blob([bytes], { type: "application/pdf" }),
-        `guitar-${style}-${strings}s-${frets}f-${left ? "left" : "right"}-${paper}.pdf`
+        `guitar-${style}-${strings}s-${range}-${left ? "left" : "right"}-${paper}.pdf`
       )
       setStatus("ready")
     } catch {
@@ -164,7 +174,7 @@ export default function BlankGuitarDiagrams({
             <line key={i} {...line} stroke="#525252" strokeWidth={weight} />
           ))}
           {page.dots.map(({ x, y }, i) => (
-            <circle key={i} cx={x} cy={y} r={0.7} />
+            <circle key={i} cx={x} cy={y} r={dotRadius} />
           ))}
           {page.labels.map(({ x, y, text }, i) => (
             <text
