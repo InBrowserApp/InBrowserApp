@@ -52,6 +52,16 @@ test.each([
   }
 )
 
+test("keeps both suffixes on long UTF-8 names and displays the actual download name", async () => {
+  render(<GzipFileCompressor lang="en" messages={m} />)
+  pick(new NativeFile(["log"], "数".repeat(83) + ".csv"))
+  fireEvent.click(await screen.findByText(m.download))
+  const [, name] = vi.mocked(downloadBlob).mock.calls[0]!
+  expect(Buffer.byteLength(name + ".crdownload")).toBeLessThanOrEqual(255)
+  expect(name).toMatch(/^数+\.csv\.gz$/)
+  expect(screen.getByText(name)).toBeTruthy()
+})
+
 test("recovers from a read error and preserves a valid result on multi-select", async () => {
   render(<GzipFileCompressor lang="en" messages={m} />)
   const file = new NativeFile(["ok"], "valid.txt")

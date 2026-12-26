@@ -6,6 +6,7 @@ import {
 } from "@workspace/ui/components/tool/tool-panel-card"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Download } from "@workspace/ui/icons"
+import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import type en from "./messages/en.json"
 
@@ -61,13 +62,16 @@ export default function GzipFileCompressor({
 
   if (supported === false) return <p role="alert">{m.unsupported}</p>
   const result = job?.result
-  const filename = job ? job.file.name + ".gz" : ""
+  const filename = job
+    ? fitDownloadName(job.file.name, ".gz".length) + ".gz"
+    : ""
   const busy = job && !result && !job.failed
 
   return (
     <div className="grid gap-4">
       <fieldset disabled={!supported} className="min-w-0">
         <FileDropPicker
+          compactName
           name={job?.file.name ?? ""}
           accept=""
           formats={m.formats}
