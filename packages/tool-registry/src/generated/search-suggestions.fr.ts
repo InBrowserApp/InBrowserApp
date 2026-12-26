@@ -2763,6 +2763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "home-affordability-calculator",
   },
   {
+    category: "finance",
+    name: "Calcul du produit net de la vente immobilière",
+    slug: "home-sale-proceeds-calculator",
+  },
+  {
     category: "science",
     name: "Calcul de la puissance moteur",
     slug: "horsepower-calculator",

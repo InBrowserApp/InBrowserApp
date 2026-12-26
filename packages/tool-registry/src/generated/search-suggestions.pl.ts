@@ -2763,6 +2763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "home-affordability-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator kwoty netto ze sprzedaży mieszkania",
+    slug: "home-sale-proceeds-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator mocy silnika",
     slug: "horsepower-calculator",

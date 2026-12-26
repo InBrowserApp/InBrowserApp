@@ -2763,6 +2763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "home-affordability-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Hasil Jual Rumah",
+    slug: "home-sale-proceeds-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator Kuasa Kuda",
     slug: "horsepower-calculator",

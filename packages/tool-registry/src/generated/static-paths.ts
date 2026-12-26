@@ -50786,6 +50786,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "home-sale-proceeds-calculator",
+    language: "ar",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "de",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "en",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "es",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "fr",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "he",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "hi",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "id",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "it",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "ja",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "ko",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "ms",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "nl",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "no",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "pl",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "pt",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "ru",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "sv",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "th",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "tr",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "vi",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "home-sale-proceeds-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "horsepower-calculator",
     language: "ar",
   },

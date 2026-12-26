@@ -2763,6 +2763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "home-affordability-calculator",
   },
   {
+    category: "finance",
+    name: "Nettoerlös beim Hausverkauf berechnen",
+    slug: "home-sale-proceeds-calculator",
+  },
+  {
     category: "science",
     name: "PS-Rechner",
     slug: "horsepower-calculator",

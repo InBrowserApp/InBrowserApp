@@ -2763,6 +2763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "home-affordability-calculator",
   },
   {
+    category: "finance",
+    name: "Hva får jeg igjen etter boligsalg?",
+    slug: "home-sale-proceeds-calculator",
+  },
+  {
     category: "science",
     name: "Hestekraftkalkulator",
     slug: "horsepower-calculator",

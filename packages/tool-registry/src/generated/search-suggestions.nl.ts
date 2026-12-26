@@ -2763,6 +2763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "home-affordability-calculator",
   },
   {
+    category: "finance",
+    name: "Netto-opbrengst van je huis berekenen",
+    slug: "home-sale-proceeds-calculator",
+  },
+  {
     category: "science",
     name: "Vermogen in pk berekenen",
     slug: "horsepower-calculator",

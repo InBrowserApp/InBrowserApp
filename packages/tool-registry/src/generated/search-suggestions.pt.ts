@@ -2763,6 +2763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "home-affordability-calculator",
   },
   {
+    category: "finance",
+    name: "Valor líquido da venda do imóvel",
+    slug: "home-sale-proceeds-calculator",
+  },
+  {
     category: "science",
     name: "Calculadora de potência do motor",
     slug: "horsepower-calculator",
