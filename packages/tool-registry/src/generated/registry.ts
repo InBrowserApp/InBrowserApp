@@ -7553,7 +7553,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Kira peratus kehadiran dan lihat berapa kelas yang perlu dihadiri atau boleh ditinggalkan. Masukkan kelas berbaki untuk menyemak sasaran.",
       },
       nl: {
-        name: "Aanwezigheidscalculator",
+        name: "Aanwezigheid berekenen",
         description:
           "Bereken je aanwezigheidspercentage en hoeveel lessen je moet volgen of mag missen. Vul de resterende lessen in om te zien of je je doel kunt halen.",
       },
@@ -170637,7 +170637,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Kira peratus kehadiran dan lihat berapa kelas yang perlu dihadiri atau boleh ditinggalkan. Masukkan kelas berbaki untuk menyemak sasaran.",
       },
       nl: {
-        name: "Aanwezigheidscalculator",
+        name: "Aanwezigheid berekenen",
         description:
           "Bereken je aanwezigheidspercentage en hoeveel lessen je moet volgen of mag missen. Vul de resterende lessen in om te zien of je je doel kunt halen.",
       },

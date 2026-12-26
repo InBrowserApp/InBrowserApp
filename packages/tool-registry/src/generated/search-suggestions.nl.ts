@@ -284,7 +284,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Aanwezigheidscalculator",
+    name: "Aanwezigheid berekenen",
     slug: "attendance-calculator",
   },
   {
