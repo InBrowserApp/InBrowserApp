@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Penggantian Air Akuarium",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "Penampil Arsip",
     slug: "archive-viewer",

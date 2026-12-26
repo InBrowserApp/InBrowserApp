@@ -263,6 +263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "apy-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator for vannbytte i akvarium",
+    slug: "aquarium-water-change-calculator",
+  },
+  {
     category: "developer",
     name: "Arkivviser",
     slug: "archive-viewer",

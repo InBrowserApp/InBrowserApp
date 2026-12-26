@@ -59,6 +59,7 @@
     "@tool/apng-to-gif-converter": "workspace:*",
     "@tool/app-icon-generator": "workspace:*",
     "@tool/apy-calculator": "workspace:*",
+    "@tool/aquarium-water-change-calculator": "workspace:*",
     "@tool/archive-viewer": "workspace:*",
     "@tool/area-calculator": "workspace:*",
     "@tool/argon2-hash-password": "workspace:*",

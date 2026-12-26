@@ -6777,6 +6777,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "aquarium-water-change-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "aquarium water change calculator",
+      "fish tank",
+      "partial water changes",
+      "nitrate dilution",
+      "replacement water",
+      "freshwater aquarium",
+      "reef tank",
+      "gallons",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تغيير مياه حوض السمك",
+        description:
+          "احسب كمية المياه التي ستغيّرها باللتر أو الغالون. اعرف كم يتبقى من مياه الحوض الأصلية بعد تكرار التغيير وكيف قد يتغيّر تركيز النترات.",
+      },
+      de: {
+        name: "Wasserwechsel im Aquarium berechnen",
+        description:
+          "Berechne die Wechselmenge in Litern oder Gallonen. Sieh, wie viel vom ursprünglichen Wasser nach mehreren Wechseln bleibt und wie sich der Nitratwert verändert.",
+      },
+      en: {
+        name: "Aquarium Water Change Calculator",
+        description:
+          "Find how many liters or gallons to replace in a fish tank, how much original water remains after repeated changes and how nitrate levels may change.",
+      },
+      es: {
+        name: "Calculadora de cambios de agua del acuario",
+        description:
+          "Calcula cuántos litros o galones cambiar, cuánta agua original queda tras varios cambios y cómo puede variar la concentración de nitratos del acuario.",
+      },
+      fr: {
+        name: "Calculateur de changement d’eau d’aquarium",
+        description:
+          "Calculez le volume à changer en litres ou en gallons, la part d’eau initiale restante après plusieurs changements et l’évolution estimée du taux de nitrates.",
+      },
+      he: {
+        name: "מחשבון החלפת מים באקווריום",
+        description:
+          "חשבו כמה ליטרים או גלונים להחליף באקווריום. בדקו כמה מהמים המקוריים יישארו אחרי כמה החלפות ואיך ריכוז הניטראט עשוי להשתנות.",
+      },
+      hi: {
+        name: "एक्वेरियम का पानी बदलने का कैलकुलेटर",
+        description:
+          "जानें कि फ़िश टैंक में कितने लीटर या गैलन पानी बदलना है, कई बार बदलने पर कितना पुराना पानी बचेगा और नाइट्रेट का स्तर कैसे बदल सकता है।",
+      },
+      id: {
+        name: "Kalkulator Penggantian Air Akuarium",
+        description:
+          "Hitung berapa liter atau galon air akuarium yang perlu diganti, sisa air awal setelah beberapa kali penggantian, dan perkiraan perubahan kadar nitrat.",
+      },
+      it: {
+        name: "Calcolatore per i cambi d’acqua in acquario",
+        description:
+          "Calcola quanti litri o galloni cambiare, quanta acqua iniziale rimane dopo più cambi e come può variare la concentrazione di nitrati in acquario.",
+      },
+      ja: {
+        name: "水槽の水換え量計算機",
+        description:
+          "水槽の水換えに必要な水量をリットルまたはガロンで計算。水換えを繰り返した後に残る元の水量と硝酸塩濃度の変化も見積もれます。",
+      },
+      ko: {
+        name: "어항 환수량 계산기",
+        description:
+          "어항에서 한 번에 갈아 줄 물의 양을 리터나 갤런으로 계산하세요. 여러 차례 환수한 뒤 남는 기존 물의 양과 질산염 농도 변화도 예상할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Penukaran Air Akuarium",
+        description:
+          "Kira jumlah air akuarium yang perlu ditukar dalam liter atau gelen, baki air asal selepas beberapa kali penukaran dan anggaran perubahan paras nitrat.",
+      },
+      nl: {
+        name: "Waterverversing aquarium berekenen",
+        description:
+          "Bereken hoeveel liter of gallon je per keer ververst, hoeveel van het oorspronkelijke water overblijft en hoe het nitraatgehalte kan veranderen.",
+      },
+      no: {
+        name: "Kalkulator for vannbytte i akvarium",
+        description:
+          "Beregn hvor mange liter eller gallon du skal skifte, hvor mye av det opprinnelige vannet som er igjen etter flere bytter og hvordan nitratnivået kan endre seg.",
+      },
+      pl: {
+        name: "Kalkulator podmian wody w akwarium",
+        description:
+          "Oblicz, ile litrów lub galonów wody podmienić w akwarium. Sprawdź, ile pierwotnej wody pozostanie po kolejnych podmianach i jak zmieni się stężenie azotanów.",
+      },
+      pt: {
+        name: "Calculadora de troca parcial de água do aquário",
+        description:
+          "Calcule quantos litros ou galões trocar, quanto da água original sobra após várias trocas e como a concentração de nitrato pode variar no aquário.",
+      },
+      ru: {
+        name: "Калькулятор подмен воды в аквариуме",
+        description:
+          "Рассчитайте объём подмены в литрах или галлонах. Узнайте, сколько исходной воды останется после нескольких подмен и как может измениться концентрация нитратов.",
+      },
+      sv: {
+        name: "Vattenbyteskalkylator för akvarium",
+        description:
+          "Beräkna hur många liter eller gallon du ska byta, hur mycket av det ursprungliga vattnet som är kvar efter flera byten och hur nitrathalten kan ändras.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณน้ำที่เปลี่ยนในตู้ปลา",
+        description:
+          "คำนวณว่าต้องเปลี่ยนน้ำในตู้ปลากี่ลิตรหรือกี่แกลลอน ดูปริมาณน้ำเดิมที่เหลือหลังเปลี่ยนหลายครั้งและประมาณการเปลี่ยนแปลงของระดับไนเตรต",
+      },
+      tr: {
+        name: "Akvaryum Su Değişimi Hesaplama",
+        description:
+          "Akvaryumda kaç litre veya galon su değiştirmeniz gerektiğini hesaplayın. Birkaç değişimden sonra ne kadar eski su kalacağını ve nitrat düzeyinin nasıl değişebileceğini görün.",
+      },
+      vi: {
+        name: "Tính lượng nước cần thay cho bể cá",
+        description:
+          "Tính số lít hoặc gallon nước cần thay, lượng nước ban đầu còn lại sau nhiều lần thay và mức thay đổi dự kiến của nồng độ nitrat trong bể cá.",
+      },
+      "zh-CN": {
+        name: "鱼缸换水量计算器",
+        description:
+          "计算鱼缸每次要换多少升或加仑的水，查看多次换水后还剩多少原缸水，并估算硝酸盐浓度的变化。",
+      },
+      "zh-TW": {
+        name: "魚缸換水量計算機",
+        description:
+          "計算魚缸每次要換幾公升或幾加侖的水，查看多次換水後還剩多少原缸水，並估算硝酸鹽濃度的變化。",
+      },
+    },
+  },
+  {
     slug: "archive-viewer",
     category: "developer",
     icon: "archive",
