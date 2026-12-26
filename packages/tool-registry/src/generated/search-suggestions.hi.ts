@@ -1658,6 +1658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "djvu-viewer",
   },
   {
+    category: "science",
+    name: "दैनिक प्रकाश समाकलन (DLI) कैलकुलेटर",
+    slug: "dli-calculator",
+  },
+  {
     category: "network",
     name: "DMARC रिकॉर्ड जेनरेटर",
     slug: "dmarc-record-generator",

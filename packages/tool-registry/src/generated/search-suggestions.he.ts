@@ -1658,6 +1658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "djvu-viewer",
   },
   {
+    category: "science",
+    name: "מחשבון כמות אור יומית לצמחים (DLI)",
+    slug: "dli-calculator",
+  },
+  {
     category: "network",
     name: "מחולל רשומות DMARC",
     slug: "dmarc-record-generator",

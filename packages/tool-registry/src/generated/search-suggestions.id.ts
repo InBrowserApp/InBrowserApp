@@ -1658,6 +1658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "djvu-viewer",
   },
   {
+    category: "science",
+    name: "Kalkulator Integral Cahaya Harian (DLI)",
+    slug: "dli-calculator",
+  },
+  {
     category: "network",
     name: "Pembuat Record DMARC",
     slug: "dmarc-record-generator",

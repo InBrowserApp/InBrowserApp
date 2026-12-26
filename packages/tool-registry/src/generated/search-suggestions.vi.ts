@@ -1658,6 +1658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "djvu-viewer",
   },
   {
+    category: "science",
+    name: "Tính tổng lượng ánh sáng hằng ngày (DLI)",
+    slug: "dli-calculator",
+  },
+  {
     category: "network",
     name: "Trình tạo bản ghi DMARC",
     slug: "dmarc-record-generator",

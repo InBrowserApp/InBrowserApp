@@ -30454,6 +30454,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dli-calculator",
+    language: "ar",
+  },
+  {
+    slug: "dli-calculator",
+    language: "de",
+  },
+  {
+    slug: "dli-calculator",
+    language: "en",
+  },
+  {
+    slug: "dli-calculator",
+    language: "es",
+  },
+  {
+    slug: "dli-calculator",
+    language: "fr",
+  },
+  {
+    slug: "dli-calculator",
+    language: "he",
+  },
+  {
+    slug: "dli-calculator",
+    language: "hi",
+  },
+  {
+    slug: "dli-calculator",
+    language: "id",
+  },
+  {
+    slug: "dli-calculator",
+    language: "it",
+  },
+  {
+    slug: "dli-calculator",
+    language: "ja",
+  },
+  {
+    slug: "dli-calculator",
+    language: "ko",
+  },
+  {
+    slug: "dli-calculator",
+    language: "ms",
+  },
+  {
+    slug: "dli-calculator",
+    language: "nl",
+  },
+  {
+    slug: "dli-calculator",
+    language: "no",
+  },
+  {
+    slug: "dli-calculator",
+    language: "pl",
+  },
+  {
+    slug: "dli-calculator",
+    language: "pt",
+  },
+  {
+    slug: "dli-calculator",
+    language: "ru",
+  },
+  {
+    slug: "dli-calculator",
+    language: "sv",
+  },
+  {
+    slug: "dli-calculator",
+    language: "th",
+  },
+  {
+    slug: "dli-calculator",
+    language: "tr",
+  },
+  {
+    slug: "dli-calculator",
+    language: "vi",
+  },
+  {
+    slug: "dli-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "dli-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "dmarc-record-generator",
     language: "ar",
   },

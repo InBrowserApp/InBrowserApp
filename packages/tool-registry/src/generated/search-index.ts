@@ -43197,6 +43197,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "dli-calculator",
+    category: "science",
+    icon: "sprout",
+    tags: [
+      "DLI calculator",
+      "daily light integral",
+      "PPFD to DLI",
+      "grow light",
+      "photoperiod",
+      "PAR",
+      "supplemental lighting",
+      "greenhouse",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التكامل الضوئي اليومي (DLI)",
+        description:
+          "احسب التكامل الضوئي اليومي من قيمة PPFD وساعات تشغيل مصباح النمو. أضف ضوء الشمس لمعرفة مدة الإضاءة أو قيمة PPFD اللازمة لبلوغ هدفك.",
+      },
+      de: {
+        name: "DLI-Rechner für Pflanzenbeleuchtung",
+        description:
+          "Berechne das tägliche Lichtintegral aus PPFD und Beleuchtungsdauer. Beziehe Sonnenlicht ein und ermittle die nötige Dauer oder PPFD für deinen Zielwert.",
+      },
+      en: {
+        name: "DLI Calculator",
+        description:
+          "Calculate daily light integral (DLI) from PPFD and grow light hours. Include sunlight and find the hours or PPFD needed to reach your target.",
+      },
+      es: {
+        name: "Calculadora de integral de luz diaria (DLI)",
+        description:
+          "Calcula la DLI con la PPFD y las horas de luz de cultivo. Suma el aporte solar para saber qué duración o PPFD necesitas para alcanzar tu objetivo.",
+      },
+      fr: {
+        name: "Calculateur d’intégrale lumineuse journalière (DLI)",
+        description:
+          "Calculez la DLI à partir de la PPFD et des heures d’éclairage. Ajoutez la lumière solaire pour trouver la durée ou la PPFD nécessaire à votre objectif.",
+      },
+      he: {
+        name: "מחשבון כמות אור יומית לצמחים (DLI)",
+        description:
+          "חשבו את ה־DLI לפי ה־PPFD של מנורת הגידול ושעות ההפעלה. הוסיפו את אור השמש ובדקו כמה זמן תאורה או איזו עוצמת PPFD דרושים להשגת היעד.",
+      },
+      hi: {
+        name: "दैनिक प्रकाश समाकलन (DLI) कैलकुलेटर",
+        description:
+          "ग्रो लाइट के PPFD और रोज़ लाइट जलने के घंटों से DLI निकालें। धूप का योगदान जोड़कर जानें कि लक्ष्य तक पहुँचने के लिए कितने समय तक लाइट जलानी होगी या कितना PPFD चाहिए।",
+      },
+      id: {
+        name: "Kalkulator Integral Cahaya Harian (DLI)",
+        description:
+          "Hitung DLI dari PPFD lampu tanaman dan lama penyinaran per hari. Tambahkan cahaya matahari untuk mengetahui durasi atau PPFD yang diperlukan agar target DLI tercapai.",
+      },
+      it: {
+        name: "Calcolatore dell’integrale di luce giornaliera (DLI)",
+        description:
+          "Calcola il DLI da PPFD e ore di illuminazione. Aggiungi la luce solare per trovare la durata o la PPFD necessaria a raggiungere il tuo obiettivo.",
+      },
+      ja: {
+        name: "日積算光量（DLI）計算機",
+        description:
+          "植物育成ライトのPPFDと1日の点灯時間から日積算光量を計算。太陽光の分を加えて、目標DLIに必要な点灯時間やPPFDも求められます。",
+      },
+      ko: {
+        name: "일적산광량(DLI) 계산기",
+        description:
+          "식물등의 PPFD와 하루 점등 시간으로 일적산광량을 계산하세요. 자연광을 더해 목표 DLI에 필요한 점등 시간이나 PPFD도 구할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Integral Cahaya Harian (DLI)",
+        description:
+          "Kira DLI daripada PPFD lampu tanaman dan tempoh pencahayaan harian. Tambahkan cahaya matahari untuk mencari tempoh atau PPFD yang diperlukan bagi mencapai sasaran DLI.",
+      },
+      nl: {
+        name: "DLI berekenen voor groeilampen",
+        description:
+          "Bereken de dagelijkse lichtsom uit de PPFD en de brandduur van je groeilamp. Tel zonlicht mee en bepaal de brandduur of PPFD die je nodig hebt voor je doel.",
+      },
+      no: {
+        name: "DLI-kalkulator for vekstlys",
+        description:
+          "Beregn daglig lysmengde fra PPFD og antall lystimer. Ta med sollyset og finn belysningstiden eller PPFD-verdien du trenger for å nå DLI-målet.",
+      },
+      pl: {
+        name: "Kalkulator dziennej całki światła (DLI)",
+        description:
+          "Przelicz PPFD i czas świecenia lampy na DLI. Uwzględnij światło słoneczne i sprawdź, jak długo doświetlać rośliny lub jakie PPFD ustawić, aby osiągnąć cel.",
+      },
+      pt: {
+        name: "Calculadora de integral de luz diária (DLI)",
+        description:
+          "Calcule a DLI com a PPFD e as horas de iluminação. Some a luz solar e veja a duração ou a PPFD necessária para atingir sua meta.",
+      },
+      ru: {
+        name: "Калькулятор суточной световой дозы (DLI)",
+        description:
+          "Рассчитайте DLI по PPFD фитолампы и времени её работы. Учтите солнечный свет и узнайте, сколько часов досветки или какое значение PPFD потребуется для вашей цели.",
+      },
+      sv: {
+        name: "DLI-kalkylator för växtbelysning",
+        description:
+          "Beräkna den dagliga ljusmängden utifrån PPFD och belysningstid. Räkna med solljuset och se vilken tid eller PPFD som krävs för att nå ditt DLI-mål.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณแสงสะสมรายวัน (DLI)",
+        description:
+          "คำนวณ DLI จากค่า PPFD และจำนวนชั่วโมงที่เปิดไฟปลูกพืชต่อวัน รวมแสงแดดเพื่อหาเวลาเปิดไฟหรือค่า PPFD ที่ต้องใช้ให้ถึงเป้าหมาย",
+      },
+      tr: {
+        name: "Günlük Işık İntegrali (DLI) Hesaplama",
+        description:
+          "PPFD ve günlük aydınlatma süresinden DLI değerini hesaplayın. Güneş ışığını da ekleyerek hedef DLI için gereken süreyi veya PPFD değerini bulun.",
+      },
+      vi: {
+        name: "Tính tổng lượng ánh sáng hằng ngày (DLI)",
+        description:
+          "Tính DLI từ PPFD và số giờ bật đèn trồng cây mỗi ngày. Cộng thêm ánh sáng mặt trời để biết thời gian chiếu sáng hoặc PPFD cần thiết để đạt DLI mục tiêu.",
+      },
+      "zh-CN": {
+        name: "日光积分（DLI）计算器",
+        description:
+          "根据植物补光灯的 PPFD 和每天开灯时长计算日光积分。计入自然光后，可反推达到目标 DLI 所需的补光时长或 PPFD。",
+      },
+      "zh-TW": {
+        name: "每日光照積分（DLI）計算機",
+        description:
+          "用植物燈的 PPFD 和每天開燈時數計算每日光照積分。加上自然光後，還能推算達到目標 DLI 所需的補光時間或 PPFD。",
+      },
+    },
+  },
+  {
     slug: "dmarc-record-generator",
     category: "network",
     icon: "file-check",

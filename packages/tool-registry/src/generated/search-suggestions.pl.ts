@@ -1658,6 +1658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "djvu-viewer",
   },
   {
+    category: "science",
+    name: "Kalkulator dziennej całki światła (DLI)",
+    slug: "dli-calculator",
+  },
+  {
     category: "network",
     name: "Generator rekordów DMARC",
     slug: "dmarc-record-generator",

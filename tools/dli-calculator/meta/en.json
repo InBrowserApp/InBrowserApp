@@ -1,0 +1,4 @@
+{
+  "name": "DLI Calculator",
+  "description": "Calculate daily light integral (DLI) from PPFD and grow light hours. Include sunlight and find the hours or PPFD needed to reach your target."
+}

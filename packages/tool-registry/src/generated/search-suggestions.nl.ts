@@ -1658,6 +1658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "djvu-viewer",
   },
   {
+    category: "science",
+    name: "DLI berekenen voor groeilampen",
+    slug: "dli-calculator",
+  },
+  {
     category: "network",
     name: "DMARC-recordgenerator",
     slug: "dmarc-record-generator",

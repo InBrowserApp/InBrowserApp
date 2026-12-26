@@ -1658,6 +1658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "djvu-viewer",
   },
   {
+    category: "science",
+    name: "DLI-Rechner für Pflanzenbeleuchtung",
+    slug: "dli-calculator",
+  },
+  {
     category: "network",
     name: "DMARC-Eintragsgenerator",
     slug: "dmarc-record-generator",

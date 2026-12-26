@@ -1,0 +1,4 @@
+{
+  "name": "Günlük Işık İntegrali (DLI) Hesaplama",
+  "description": "PPFD ve günlük aydınlatma süresinden DLI değerini hesaplayın. Güneş ışığını da ekleyerek hedef DLI için gereken süreyi veya PPFD değerini bulun."
+}

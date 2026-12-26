@@ -1658,6 +1658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "djvu-viewer",
   },
   {
+    category: "science",
+    name: "حاسبة التكامل الضوئي اليومي (DLI)",
+    slug: "dli-calculator",
+  },
+  {
     category: "network",
     name: "مولّد سجلات DMARC",
     slug: "dmarc-record-generator",
