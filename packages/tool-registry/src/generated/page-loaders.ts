@@ -187,6 +187,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/body-surface-area-calculator/page"),
   "bolt-circle-calculator": () => import("@tool/bolt-circle-calculator/page"),
   "bond-yield-calculator": () => import("@tool/bond-yield-calculator/page"),
+  "bookmarks-html-generator": () =>
+    import("@tool/bookmarks-html-generator/page"),
   "borehole-log-generator": () => import("@tool/borehole-log-generator/page"),
   "bowling-score-calculator": () =>
     import("@tool/bowling-score-calculator/page"),

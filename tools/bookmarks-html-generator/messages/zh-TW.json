@@ -1,0 +1,22 @@
+{
+  "input": "網址或試算表資料",
+  "open": "開啟檔案",
+  "example": "試用範例",
+  "clear": "清除",
+  "hint": "每行輸入一個網址，或貼上含有 URL 欄的表格。Title 和 Folder 可省略。",
+  "preview": "書籤預覽",
+  "empty": "書籤和資料夾會顯示在這裡。",
+  "accepted": "書籤",
+  "skipped": "已略過",
+  "invalid": "請檢查這些記錄是否缺少網址、網址無效、欄位過多或資料夾路徑超過 20 層。",
+  "format": "請使用完整的 HTTP 或 HTTPS 網址清單，或檢查表頭及引號。請包含 URL 欄。",
+  "large": "最多支援 1 MiB 和 10,000 筆記錄。",
+  "reading": "正在讀取檔案…",
+  "failed": "無法讀取檔案。請選擇 UTF-8 編碼的 TXT、CSV 或 TSV 檔案。",
+  "download": "下載 bookmarks.html",
+  "more": "顯示前 50 個書籤。檔案包含所有有效項目。",
+  "privacy": "連結保留在您的裝置上，產生器不會造訪這些連結。",
+  "sampleFolder": "Reading",
+  "sampleSubfolder": "Reference",
+  "back": "返回編輯器"
+}

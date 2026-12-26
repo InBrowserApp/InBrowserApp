@@ -19146,6 +19146,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "bookmarks-html-generator",
+    category: "web",
+    secondaryCategories: ["spreadsheet"],
+    icon: "bookmark",
+    tags: [
+      "bookmarks HTML generator",
+      "CSV to bookmarks",
+      "URL list to bookmarks",
+      "import favorites",
+      "Netscape bookmarks",
+      "Chrome",
+      "Firefox",
+      "Edge",
+      "TSV",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ ملف HTML للإشارات المرجعية",
+        description:
+          "حوّل قائمة URL أو ملف CSV أو TSV إلى ملف HTML لاستيراد الإشارات المرجعية إلى Chrome أو Edge أو Firefox. عاين العناوين والمجلدات المتداخلة قبل التنزيل.",
+      },
+      de: {
+        name: "Lesezeichen-HTML-Generator",
+        description:
+          "Eine URL-Liste, CSV- oder TSV-Datei in eine HTML-Datei zum Importieren von Lesezeichen in Chrome, Edge oder Firefox umwandeln. Titel und verschachtelte Ordner vor dem Download prüfen.",
+      },
+      en: {
+        name: "Bookmarks HTML Generator",
+        description:
+          "Convert a URL list, CSV or TSV into an HTML file for importing bookmarks into Chrome, Edge or Firefox. Preview titles and nested folders before downloading.",
+      },
+      es: {
+        name: "Generador HTML de marcadores",
+        description:
+          "Convierte una lista de URL, un CSV o un TSV en un archivo HTML para importar marcadores en Chrome, Edge o Firefox. Revisa títulos y carpetas anidadas antes de descargar.",
+      },
+      fr: {
+        name: "Générateur HTML de favoris",
+        description:
+          "Convertissez une liste d’URL, un fichier CSV ou TSV en fichier HTML pour importer des favoris dans Chrome, Edge ou Firefox. Vérifiez les titres et les dossiers imbriqués avant le téléchargement.",
+      },
+      he: {
+        name: "מחולל HTML לסימניות",
+        description:
+          "המרת רשימת כתובות URL או קובץ CSV או TSV לקובץ HTML לייבוא סימניות ל-Chrome, ל-Edge או ל-Firefox. אפשר לבדוק כותרות ותיקיות מקוננות לפני ההורדה.",
+      },
+      hi: {
+        name: "बुकमार्क HTML जनरेटर",
+        description:
+          "URL सूची, CSV या TSV को Chrome, Edge या Firefox में बुकमार्क आयात करने के लिए HTML फ़ाइल में बदलें। डाउनलोड से पहले शीर्षक और नेस्ट किए हुए फ़ोल्डर देखें।",
+      },
+      id: {
+        name: "Generator HTML Bookmark",
+        description:
+          "Ubah daftar URL, CSV, atau TSV menjadi file HTML untuk mengimpor bookmark ke Chrome, Edge, atau Firefox. Pratinjau judul dan folder bertingkat sebelum mengunduh.",
+      },
+      it: {
+        name: "Generatore HTML di segnalibri",
+        description:
+          "Converti un elenco di URL, un CSV o un TSV in un file HTML per importare segnalibri in Chrome, Edge o Firefox. Controlla titoli e cartelle annidate prima del download.",
+      },
+      ja: {
+        name: "ブックマーク HTML ジェネレーター",
+        description:
+          "URL リスト、CSV、TSV を Chrome、Edge、Firefox にブックマークをインポートするための HTML ファイルに変換します。ダウンロード前にタイトルと階層フォルダーを確認できます。",
+      },
+      ko: {
+        name: "북마크 HTML 생성기",
+        description:
+          "URL 목록, CSV 또는 TSV를 Chrome, Edge 또는 Firefox로 북마크를 가져올 수 있는 HTML 파일로 변환합니다. 다운로드 전에 제목과 중첩 폴더를 미리 확인하세요.",
+      },
+      ms: {
+        name: "Penjana HTML Penanda Halaman",
+        description:
+          "Tukar senarai URL, CSV atau TSV kepada fail HTML untuk mengimport penanda halaman ke Chrome, Edge atau Firefox. Pratonton tajuk dan folder bersarang sebelum memuat turun.",
+      },
+      nl: {
+        name: "Bladwijzers HTML-generator",
+        description:
+          "Zet een URL-lijst, CSV of TSV om naar een HTML-bestand om bladwijzers in Chrome, Edge of Firefox te importeren. Bekijk titels en geneste mappen vóór het downloaden.",
+      },
+      no: {
+        name: "HTML-generator for bokmerker",
+        description:
+          "Gjør en URL-liste, CSV- eller TSV-fil om til en HTML-fil for import av bokmerker i Chrome, Edge eller Firefox. Se gjennom titler og undermapper før nedlasting.",
+      },
+      pl: {
+        name: "Generator zakładek HTML",
+        description:
+          "Zamień listę URL, plik CSV lub TSV na plik HTML do importu zakładek w Chrome, Edge lub Firefox. Przed pobraniem sprawdź tytuły i zagnieżdżone foldery.",
+      },
+      pt: {
+        name: "Gerador de HTML de favoritos",
+        description:
+          "Converta uma lista de URLs, CSV ou TSV em um arquivo HTML para importar favoritos no Chrome, Edge ou Firefox. Confira títulos e pastas aninhadas antes de baixar.",
+      },
+      ru: {
+        name: "Генератор HTML закладок",
+        description:
+          "Преобразуйте список URL, CSV или TSV в HTML-файл для импорта закладок в Chrome, Edge или Firefox. Перед скачиванием проверьте названия и вложенные папки.",
+      },
+      sv: {
+        name: "HTML-generator för bokmärken",
+        description:
+          "Konvertera en URL-lista, CSV eller TSV till en HTML-fil för att importera bokmärken i Chrome, Edge eller Firefox. Granska titlar och undermappar före nedladdning.",
+      },
+      th: {
+        name: "เครื่องมือสร้าง HTML บุ๊กมาร์ก",
+        description:
+          "แปลงรายการ URL, CSV หรือ TSV เป็นไฟล์ HTML เพื่อนำเข้าบุ๊กมาร์กใน Chrome, Edge หรือ Firefox ดูตัวอย่างชื่อและโฟลเดอร์ซ้อนก่อนดาวน์โหลด",
+      },
+      tr: {
+        name: "Yer İşaretleri HTML Oluşturucu",
+        description:
+          "URL listesini, CSV veya TSV dosyasını Chrome, Edge ya da Firefox’a yer işareti aktarmak için HTML dosyasına dönüştürün. İndirmeden önce başlıkları ve iç içe klasörleri inceleyin.",
+      },
+      vi: {
+        name: "Trình tạo HTML dấu trang",
+        description:
+          "Chuyển danh sách URL, CSV hoặc TSV thành tệp HTML để nhập dấu trang vào Chrome, Edge hoặc Firefox. Xem trước tiêu đề và thư mục lồng nhau trước khi tải xuống.",
+      },
+      "zh-CN": {
+        name: "书签 HTML 生成器",
+        description:
+          "将网址列表、CSV 或 TSV 转换为 HTML 文件，以便导入 Chrome、Edge 或 Firefox。下载前可预览标题和嵌套文件夹。",
+      },
+      "zh-TW": {
+        name: "書籤 HTML 產生器",
+        description:
+          "將網址清單、CSV 或 TSV 轉換為 HTML 檔案，匯入 Chrome、Edge 或 Firefox。下載前可預覽標題與巢狀資料夾。",
+      },
+    },
+    relatedGroups: ["urls"],
+    relatedTools: [
+      "html-link-extractor",
+      "url-extractor",
+      "csv-editor",
+      "url-tracking-cleaner",
+    ],
+  },
+  {
     slug: "borehole-log-generator",
     category: "geo",
     icon: "layers",
@@ -202287,6 +202428,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "npv-calculator",
       "dividend-yield-calculator",
       "apy-calculator",
+    ],
+  },
+  "bookmarks-html-generator": {
+    slug: "bookmarks-html-generator",
+    category: "web",
+    secondaryCategories: ["spreadsheet"],
+    icon: "bookmark",
+    tags: [
+      "bookmarks HTML generator",
+      "CSV to bookmarks",
+      "URL list to bookmarks",
+      "import favorites",
+      "Netscape bookmarks",
+      "Chrome",
+      "Firefox",
+      "Edge",
+      "TSV",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ ملف HTML للإشارات المرجعية",
+        description:
+          "حوّل قائمة URL أو ملف CSV أو TSV إلى ملف HTML لاستيراد الإشارات المرجعية إلى Chrome أو Edge أو Firefox. عاين العناوين والمجلدات المتداخلة قبل التنزيل.",
+      },
+      de: {
+        name: "Lesezeichen-HTML-Generator",
+        description:
+          "Eine URL-Liste, CSV- oder TSV-Datei in eine HTML-Datei zum Importieren von Lesezeichen in Chrome, Edge oder Firefox umwandeln. Titel und verschachtelte Ordner vor dem Download prüfen.",
+      },
+      en: {
+        name: "Bookmarks HTML Generator",
+        description:
+          "Convert a URL list, CSV or TSV into an HTML file for importing bookmarks into Chrome, Edge or Firefox. Preview titles and nested folders before downloading.",
+      },
+      es: {
+        name: "Generador HTML de marcadores",
+        description:
+          "Convierte una lista de URL, un CSV o un TSV en un archivo HTML para importar marcadores en Chrome, Edge o Firefox. Revisa títulos y carpetas anidadas antes de descargar.",
+      },
+      fr: {
+        name: "Générateur HTML de favoris",
+        description:
+          "Convertissez une liste d’URL, un fichier CSV ou TSV en fichier HTML pour importer des favoris dans Chrome, Edge ou Firefox. Vérifiez les titres et les dossiers imbriqués avant le téléchargement.",
+      },
+      he: {
+        name: "מחולל HTML לסימניות",
+        description:
+          "המרת רשימת כתובות URL או קובץ CSV או TSV לקובץ HTML לייבוא סימניות ל-Chrome, ל-Edge או ל-Firefox. אפשר לבדוק כותרות ותיקיות מקוננות לפני ההורדה.",
+      },
+      hi: {
+        name: "बुकमार्क HTML जनरेटर",
+        description:
+          "URL सूची, CSV या TSV को Chrome, Edge या Firefox में बुकमार्क आयात करने के लिए HTML फ़ाइल में बदलें। डाउनलोड से पहले शीर्षक और नेस्ट किए हुए फ़ोल्डर देखें।",
+      },
+      id: {
+        name: "Generator HTML Bookmark",
+        description:
+          "Ubah daftar URL, CSV, atau TSV menjadi file HTML untuk mengimpor bookmark ke Chrome, Edge, atau Firefox. Pratinjau judul dan folder bertingkat sebelum mengunduh.",
+      },
+      it: {
+        name: "Generatore HTML di segnalibri",
+        description:
+          "Converti un elenco di URL, un CSV o un TSV in un file HTML per importare segnalibri in Chrome, Edge o Firefox. Controlla titoli e cartelle annidate prima del download.",
+      },
+      ja: {
+        name: "ブックマーク HTML ジェネレーター",
+        description:
+          "URL リスト、CSV、TSV を Chrome、Edge、Firefox にブックマークをインポートするための HTML ファイルに変換します。ダウンロード前にタイトルと階層フォルダーを確認できます。",
+      },
+      ko: {
+        name: "북마크 HTML 생성기",
+        description:
+          "URL 목록, CSV 또는 TSV를 Chrome, Edge 또는 Firefox로 북마크를 가져올 수 있는 HTML 파일로 변환합니다. 다운로드 전에 제목과 중첩 폴더를 미리 확인하세요.",
+      },
+      ms: {
+        name: "Penjana HTML Penanda Halaman",
+        description:
+          "Tukar senarai URL, CSV atau TSV kepada fail HTML untuk mengimport penanda halaman ke Chrome, Edge atau Firefox. Pratonton tajuk dan folder bersarang sebelum memuat turun.",
+      },
+      nl: {
+        name: "Bladwijzers HTML-generator",
+        description:
+          "Zet een URL-lijst, CSV of TSV om naar een HTML-bestand om bladwijzers in Chrome, Edge of Firefox te importeren. Bekijk titels en geneste mappen vóór het downloaden.",
+      },
+      no: {
+        name: "HTML-generator for bokmerker",
+        description:
+          "Gjør en URL-liste, CSV- eller TSV-fil om til en HTML-fil for import av bokmerker i Chrome, Edge eller Firefox. Se gjennom titler og undermapper før nedlasting.",
+      },
+      pl: {
+        name: "Generator zakładek HTML",
+        description:
+          "Zamień listę URL, plik CSV lub TSV na plik HTML do importu zakładek w Chrome, Edge lub Firefox. Przed pobraniem sprawdź tytuły i zagnieżdżone foldery.",
+      },
+      pt: {
+        name: "Gerador de HTML de favoritos",
+        description:
+          "Converta uma lista de URLs, CSV ou TSV em um arquivo HTML para importar favoritos no Chrome, Edge ou Firefox. Confira títulos e pastas aninhadas antes de baixar.",
+      },
+      ru: {
+        name: "Генератор HTML закладок",
+        description:
+          "Преобразуйте список URL, CSV или TSV в HTML-файл для импорта закладок в Chrome, Edge или Firefox. Перед скачиванием проверьте названия и вложенные папки.",
+      },
+      sv: {
+        name: "HTML-generator för bokmärken",
+        description:
+          "Konvertera en URL-lista, CSV eller TSV till en HTML-fil för att importera bokmärken i Chrome, Edge eller Firefox. Granska titlar och undermappar före nedladdning.",
+      },
+      th: {
+        name: "เครื่องมือสร้าง HTML บุ๊กมาร์ก",
+        description:
+          "แปลงรายการ URL, CSV หรือ TSV เป็นไฟล์ HTML เพื่อนำเข้าบุ๊กมาร์กใน Chrome, Edge หรือ Firefox ดูตัวอย่างชื่อและโฟลเดอร์ซ้อนก่อนดาวน์โหลด",
+      },
+      tr: {
+        name: "Yer İşaretleri HTML Oluşturucu",
+        description:
+          "URL listesini, CSV veya TSV dosyasını Chrome, Edge ya da Firefox’a yer işareti aktarmak için HTML dosyasına dönüştürün. İndirmeden önce başlıkları ve iç içe klasörleri inceleyin.",
+      },
+      vi: {
+        name: "Trình tạo HTML dấu trang",
+        description:
+          "Chuyển danh sách URL, CSV hoặc TSV thành tệp HTML để nhập dấu trang vào Chrome, Edge hoặc Firefox. Xem trước tiêu đề và thư mục lồng nhau trước khi tải xuống.",
+      },
+      "zh-CN": {
+        name: "书签 HTML 生成器",
+        description:
+          "将网址列表、CSV 或 TSV 转换为 HTML 文件，以便导入 Chrome、Edge 或 Firefox。下载前可预览标题和嵌套文件夹。",
+      },
+      "zh-TW": {
+        name: "書籤 HTML 產生器",
+        description:
+          "將網址清單、CSV 或 TSV 轉換為 HTML 檔案，匯入 Chrome、Edge 或 Firefox。下載前可預覽標題與巢狀資料夾。",
+      },
+    },
+    relatedGroups: ["urls"],
+    relatedTools: [
+      "html-link-extractor",
+      "url-extractor",
+      "csv-editor",
+      "url-tracking-cleaner",
     ],
   },
   "borehole-log-generator": {

@@ -149,6 +149,7 @@
     "@tool/body-surface-area-calculator": "workspace:*",
     "@tool/bolt-circle-calculator": "workspace:*",
     "@tool/bond-yield-calculator": "workspace:*",
+    "@tool/bookmarks-html-generator": "workspace:*",
     "@tool/borehole-log-generator": "workspace:*",
     "@tool/bowling-score-calculator": "workspace:*",
     "@tool/box-plot-maker": "workspace:*",

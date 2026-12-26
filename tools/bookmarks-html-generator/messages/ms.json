@@ -1,0 +1,22 @@
+{
+  "input": "URL atau data hamparan",
+  "open": "Buka fail",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "hint": "Masukkan satu alamat web setiap baris atau tampal jadual yang mempunyai lajur URL. Title dan Folder adalah pilihan.",
+  "preview": "Pratonton penanda halaman",
+  "empty": "Penanda halaman dan folder anda akan muncul di sini.",
+  "accepted": "Penanda halaman",
+  "skipped": "Dilangkau",
+  "invalid": "Semak rekod ini untuk alamat web yang tiada atau tidak sah, lajur tambahan atau laluan folder yang melebihi 20 peringkat.",
+  "format": "Gunakan senarai alamat HTTP atau HTTPS yang lengkap, atau semak pengepala jadual dan tanda petikan. Sertakan lajur URL.",
+  "large": "Gunakan sehingga 1 MiB dan 10,000 rekod.",
+  "reading": "Membaca fail…",
+  "failed": "Fail tidak dapat dibaca. Pilih fail TXT, CSV atau TSV berkod UTF-8.",
+  "download": "Muat turun bookmarks.html",
+  "more": "Memaparkan 50 penanda halaman pertama. Fail mengandungi semua entri yang sah.",
+  "privacy": "Pautan kekal pada peranti anda. Penjana tidak melawatinya.",
+  "sampleFolder": "Reading",
+  "sampleSubfolder": "Reference",
+  "back": "Kembali ke penyunting"
+}

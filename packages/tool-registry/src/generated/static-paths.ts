@@ -13066,6 +13066,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bookmarks-html-generator",
+    language: "ar",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "de",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "en",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "es",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "fr",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "he",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "hi",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "id",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "it",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "ja",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "ko",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "ms",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "nl",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "no",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "pl",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "pt",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "ru",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "sv",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "th",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "tr",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "vi",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "bookmarks-html-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "borehole-log-generator",
     language: "ar",
   },

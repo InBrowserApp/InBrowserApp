@@ -1,0 +1,22 @@
+{
+  "input": "URL’ler veya tablo verileri",
+  "open": "Dosya aç",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "hint": "Her satıra bir web adresi girin veya URL sütunu içeren bir tablo yapıştırın. Title ve Folder isteğe bağlıdır.",
+  "preview": "Yer işareti önizlemesi",
+  "empty": "Yer işaretleriniz ve klasörleriniz burada görünür.",
+  "accepted": "Yer işaretleri",
+  "skipped": "Atlanan",
+  "invalid": "Bu kayıt numaralarında eksik veya geçersiz web adresi, fazla sütun veya 20 düzeyden daha derin klasör yolu olup olmadığını kontrol edin.",
+  "format": "Tam HTTP veya HTTPS adreslerinden oluşan bir liste kullanın ya da tablo başlığını ve tırnak işaretlerini kontrol edin. URL sütunu ekleyin.",
+  "large": "En fazla 1 MiB ve 10.000 kayıt kullanın.",
+  "reading": "Dosya okunuyor…",
+  "failed": "Dosya okunamadı. UTF-8 kodlu TXT, CSV veya TSV dosyası seçin.",
+  "download": "bookmarks.html dosyasını indir",
+  "more": "İlk 50 yer işareti gösteriliyor. Dosya tüm geçerli kayıtları içerir.",
+  "privacy": "Bağlantılar cihazınızda kalır. Oluşturucu bağlantıları ziyaret etmez.",
+  "sampleFolder": "Reading",
+  "sampleSubfolder": "Reference",
+  "back": "Düzenleyiciye dön"
+}

@@ -1,0 +1,22 @@
+{
+  "input": "URLs or spreadsheet data",
+  "open": "Open file",
+  "example": "Try example",
+  "clear": "Clear",
+  "hint": "Enter one web address per line or paste a table with a URL column. Title and Folder are optional.",
+  "preview": "Bookmark preview",
+  "empty": "Your bookmarks and folders will appear here.",
+  "accepted": "Bookmarks",
+  "skipped": "Skipped",
+  "invalid": "Check these record numbers for a missing or invalid web address, extra columns or a folder path deeper than 20 levels.",
+  "format": "Use a list of full HTTP or HTTPS addresses, or check the table header and quotation marks. Include a URL column.",
+  "large": "Use up to 1 MiB and 10,000 records.",
+  "reading": "Reading file…",
+  "failed": "Could not read the file. Choose a UTF-8 TXT, CSV or TSV file.",
+  "download": "Download bookmarks.html",
+  "more": "Showing the first 50 bookmarks. The file includes all valid entries.",
+  "privacy": "Links stay on your device. The generator does not visit them.",
+  "sampleFolder": "Reading",
+  "sampleSubfolder": "Reference",
+  "back": "Back to editor"
+}
