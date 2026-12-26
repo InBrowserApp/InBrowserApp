@@ -86,6 +86,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "aspect-ratio-calculator": () => import("@tool/aspect-ratio-calculator/page"),
   "asphalt-calculator": () => import("@tool/asphalt-calculator/page"),
   "ass-subtitle-preview": () => import("@tool/ass-subtitle-preview/page"),
+  "astrophotography-exposure-calculator": () =>
+    import("@tool/astrophotography-exposure-calculator/page"),
   "attendance-calculator": () => import("@tool/attendance-calculator/page"),
   "audio-converter": () => import("@tool/audio-converter/page"),
   "audio-equalizer": () => import("@tool/audio-equalizer/page"),

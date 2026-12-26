@@ -313,6 +313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ass-subtitle-preview",
   },
   {
+    category: "image",
+    name: "Belichtungszeit für Sternfotos berechnen",
+    slug: "astrophotography-exposure-calculator",
+  },
+  {
     category: "math",
     name: "Anwesenheitsrechner",
     slug: "attendance-calculator",

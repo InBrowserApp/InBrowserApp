@@ -5706,6 +5706,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "astrophotography-exposure-calculator",
+    language: "ar",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "de",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "en",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "es",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "fr",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "he",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "hi",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "id",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "it",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "ja",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "ko",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "ms",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "nl",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "no",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "pl",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "pt",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "ru",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "sv",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "th",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "tr",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "vi",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "astrophotography-exposure-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "attendance-calculator",
     language: "ar",
   },

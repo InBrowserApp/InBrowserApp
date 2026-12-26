@@ -1,0 +1,21 @@
+{
+  "camera": "Camera en objectief",
+  "focal": "Werkelijke brandpuntsafstand",
+  "aperture": "Diafragma (f-getal)",
+  "method": "Pixelgrootte invoeren via",
+  "sensor": "Sensorafmetingen",
+  "direct": "Bekende pixelgrootte",
+  "width": "Sensorbreedte",
+  "pixels": "Beeldbreedte",
+  "pitch": "Pixelgrootte",
+  "full": "Fullframe",
+  "hint": "Gebruik de beeldbreedte in pixels bij volledige resolutie. Voorinstellingen vullen alleen een typische sensorbreedte in.",
+  "estimate": "Geschatte NPF-belichting",
+  "setting": "Voorgestelde sluitertijd",
+  "faster": "Gebruik een sluitertijd korter dan 1/8000 s.",
+  "note": "Voor een vast statief zonder volgmontage. Controleer een testopname op 100% en verkort de belichting als sterren uitgerekt lijken.",
+  "positive": "Vul een getal groter dan nul in.",
+  "whole": "Vul een positief geheel getal in.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden"
+}

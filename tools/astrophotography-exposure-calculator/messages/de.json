@@ -1,0 +1,21 @@
+{
+  "camera": "Kamera und Objektiv",
+  "focal": "Tatsächliche Brennweite",
+  "aperture": "Blendenzahl",
+  "method": "Pixelabstand ermitteln",
+  "sensor": "Über die Sensorgröße",
+  "direct": "Pixelabstand bekannt",
+  "width": "Sensorbreite",
+  "pixels": "Bildbreite",
+  "pitch": "Pixelabstand",
+  "full": "Vollformat",
+  "hint": "Gib die Bildbreite in Pixeln bei voller Auflösung ein. Die Voreinstellungen ändern nur die Sensorbreite und verwenden typische Werte.",
+  "estimate": "Belichtungszeit nach NPF",
+  "setting": "Empfohlene Verschlusszeit",
+  "faster": "Wähle eine kürzere Zeit als 1/8000 s.",
+  "note": "Für ein festes Stativ ohne Nachführung. Prüfe eine Testaufnahme bei 100 % und verkürze die Belichtungszeit, wenn die Sterne länglich erscheinen.",
+  "positive": "Gib eine Zahl größer als null ein.",
+  "whole": "Gib eine positive ganze Zahl ein.",
+  "clear": "Leeren",
+  "example": "Beispiel laden"
+}

@@ -1,0 +1,21 @@
+{
+  "camera": "Aparat i obiektyw",
+  "focal": "Rzeczywista ogniskowa",
+  "aperture": "Przysłona (liczba f)",
+  "method": "Wprowadzanie rozmiaru piksela",
+  "sensor": "Wymiary matrycy",
+  "direct": "Znany rozmiar piksela",
+  "width": "Szerokość matrycy",
+  "pixels": "Szerokość obrazu",
+  "pitch": "Rozmiar piksela",
+  "full": "Pełna klatka",
+  "hint": "Podaj szerokość obrazu w pikselach w pełnej rozdzielczości. Gotowe ustawienia określają tylko typową szerokość matrycy.",
+  "estimate": "Szacowany czas według NPF",
+  "setting": "Sugerowany czas migawki",
+  "faster": "Użyj czasu krótszego niż 1/8000 s.",
+  "note": "Dla nieruchomego statywu bez śledzenia. Sprawdź zdjęcie próbne w powiększeniu 100% i skróć czas, jeśli gwiazdy są wydłużone.",
+  "positive": "Podaj liczbę większą od zera.",
+  "whole": "Podaj dodatnią liczbę całkowitą.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład"
+}

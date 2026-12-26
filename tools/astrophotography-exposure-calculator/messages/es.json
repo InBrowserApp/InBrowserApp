@@ -1,0 +1,21 @@
+{
+  "camera": "Cámara y objetivo",
+  "focal": "Distancia focal real",
+  "aperture": "Apertura (número f)",
+  "method": "Introducir tamaño de píxel",
+  "sensor": "Dimensiones del sensor",
+  "direct": "Tamaño de píxel conocido",
+  "width": "Ancho del sensor",
+  "pixels": "Ancho de imagen",
+  "pitch": "Tamaño de píxel",
+  "full": "Formato completo",
+  "hint": "Usa el ancho en píxeles de la imagen a resolución completa. Los ajustes predefinidos solo establecen un ancho de sensor típico.",
+  "estimate": "Exposición NPF estimada",
+  "setting": "Tiempo de obturación sugerido",
+  "faster": "Usa un tiempo de obturación inferior a 1/8000 s.",
+  "note": "Para trípode fijo sin seguimiento. Revisa una foto de prueba al 100% y reduce la exposición si las estrellas parecen alargadas.",
+  "positive": "Introduce un número mayor que cero.",
+  "whole": "Introduce un número entero positivo.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo"
+}

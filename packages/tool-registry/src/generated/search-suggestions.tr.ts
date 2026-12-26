@@ -313,6 +313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ass-subtitle-preview",
   },
   {
+    category: "image",
+    name: "Astrofotoğrafçılık Pozlama Hesaplayıcı",
+    slug: "astrophotography-exposure-calculator",
+  },
+  {
     category: "math",
     name: "Ders Devam Oranı Hesaplama",
     slug: "attendance-calculator",

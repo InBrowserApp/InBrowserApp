@@ -313,6 +313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ass-subtitle-preview",
   },
   {
+    category: "image",
+    name: "حاسبة التعريض للتصوير الفلكي",
+    slug: "astrophotography-exposure-calculator",
+  },
+  {
     category: "math",
     name: "حاسبة نسبة الحضور",
     slug: "attendance-calculator",

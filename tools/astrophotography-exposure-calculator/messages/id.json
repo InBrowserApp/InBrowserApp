@@ -1,0 +1,21 @@
+{
+  "camera": "Kamera dan lensa",
+  "focal": "Panjang fokus aktual",
+  "aperture": "Apertur (angka f)",
+  "method": "Masukan jarak piksel",
+  "sensor": "Dimensi sensor",
+  "direct": "Jarak piksel diketahui",
+  "width": "Lebar sensor",
+  "pixels": "Lebar gambar dalam piksel",
+  "pitch": "Jarak piksel",
+  "full": "Full-frame",
+  "hint": "Gunakan lebar gambar resolusi penuh dalam piksel. Prasetel hanya mengatur lebar sensor yang umum.",
+  "estimate": "Perkiraan eksposur NPF",
+  "setting": "Pengaturan rana yang disarankan",
+  "faster": "Gunakan waktu rana lebih singkat dari 1/8000 detik.",
+  "note": "Untuk tripod tetap tanpa pelacakan. Periksa foto uji pada 100% dan persingkat eksposur jika bintang tampak memanjang.",
+  "positive": "Masukkan angka lebih besar dari nol.",
+  "whole": "Masukkan bilangan bulat positif.",
+  "clear": "Hapus",
+  "example": "Muat contoh"
+}

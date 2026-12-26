@@ -313,6 +313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ass-subtitle-preview",
   },
   {
+    category: "image",
+    name: "เครื่องคำนวณเวลาเปิดรับแสงถ่ายดาว",
+    slug: "astrophotography-exposure-calculator",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณอัตราเข้าเรียน",
     slug: "attendance-calculator",

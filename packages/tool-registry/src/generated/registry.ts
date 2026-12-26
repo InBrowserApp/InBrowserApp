@@ -8312,6 +8312,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "astrophotography-exposure-calculator",
+    category: "image",
+    icon: "moon",
+    tags: [
+      "astrophotography exposure calculator",
+      "NPF rule",
+      "500 rule",
+      "Milky Way",
+      "star trails",
+      "shutter speed",
+      "night sky",
+      "pixel pitch",
+      "untracked astrophotography",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التعريض للتصوير الفلكي",
+        description:
+          "قدّر سرعة الغالق لتصوير النجوم ودرب التبانة على حامل ثابت باستخدام قاعدة NPF المبسطة والبعد البؤري وفتحة العدسة وحجم البكسل للحد من آثار النجوم.",
+      },
+      de: {
+        name: "Belichtungszeit für Sternfotos berechnen",
+        description:
+          "Berechne mit der vereinfachten NPF-Regel die Belichtungszeit für Sterne und Milchstraße ohne Nachführung. Brennweite, Blende und Pixelabstand bestimmen den Richtwert.",
+      },
+      en: {
+        name: "Astrophotography Exposure Calculator",
+        description:
+          "Estimate shutter time for stars and the Milky Way on a fixed tripod. Use the simplified NPF rule with focal length, aperture and pixel pitch to limit star trails.",
+      },
+      es: {
+        name: "Exposición para astrofotografía",
+        description:
+          "Estima el tiempo de obturación para estrellas y la Vía Láctea con trípode fijo. Usa la regla NPF simplificada con distancia focal, apertura y tamaño de píxel para limitar las trazas.",
+      },
+      fr: {
+        name: "Temps de pose en astrophotographie",
+        description:
+          "Estimez le temps de pose pour les étoiles et la Voie lactée sur trépied fixe. La règle NPF simplifiée tient compte de la focale, de l’ouverture et du pas des pixels.",
+      },
+      he: {
+        name: "מחשבון חשיפה לצילום אסטרונומי",
+        description:
+          "העריכו זמן חשיפה לכוכבים ולשביל החלב על חצובה קבועה בעזרת כלל NPF המפושט, אורך המוקד, הצמצם וגודל הפיקסל, לצמצום מריחת כוכבים.",
+      },
+      hi: {
+        name: "एस्ट्रोफोटोग्राफी एक्सपोज़र कैलकुलेटर",
+        description:
+          "स्थिर ट्राइपॉड से तारों और आकाशगंगा की तस्वीर के लिए शटर समय का अनुमान लगाएं। तारों की लकीरें कम करने के लिए फोकल लंबाई, अपर्चर और पिक्सल आकार के साथ सरल NPF नियम इस्तेमाल करें।",
+      },
+      id: {
+        name: "Kalkulator Waktu Eksposur Astrofotografi",
+        description:
+          "Perkirakan waktu rana untuk memotret bintang dan Bima Sakti dengan tripod tetap menggunakan aturan NPF sederhana, panjang fokus, apertur, dan jarak piksel.",
+      },
+      it: {
+        name: "Esposizione per astrofotografia",
+        description:
+          "Stima il tempo di scatto per stelle e Via Lattea su treppiede fisso. Usa la regola NPF semplificata con focale, apertura e dimensione dei pixel per limitare le scie.",
+      },
+      ja: {
+        name: "星空撮影の露出時間計算機",
+        description:
+          "固定三脚で星や天の川を撮影する際のシャッター時間を推定。焦点距離、F値、画素ピッチから簡易NPFルールで星の流れを抑える目安を計算します。",
+      },
+      ko: {
+        name: "천체사진 노출 시간 계산기",
+        description:
+          "고정 삼각대에서 별과 은하수를 촬영할 때의 셔터 시간을 추정합니다. 실제 초점거리, 조리개, 픽셀 피치를 간이 NPF 공식에 적용합니다.",
+      },
+      ms: {
+        name: "Kalkulator Masa Dedahan Astrofotografi",
+        description:
+          "Anggarkan masa pengatup untuk merakam bintang dan Bima Sakti dengan tripod tetap menggunakan aturan NPF ringkas, jarak fokus, apertur dan jarak piksel.",
+      },
+      nl: {
+        name: "Belichting voor astrofotografie",
+        description:
+          "Schat de sluitertijd voor sterren en de Melkweg op een vast statief. Gebruik de vereenvoudigde NPF-regel met brandpuntsafstand, diafragma en pixelgrootte om stersporen te beperken.",
+      },
+      no: {
+        name: "Eksponering for astrofoto",
+        description:
+          "Anslå lukkertid for stjerner og Melkeveien på fast stativ. Bruk den forenklede NPF-regelen med brennvidde, blender og pikselstørrelse for å begrense stjernespor.",
+      },
+      pl: {
+        name: "Kalkulator czasu naświetlania gwiazd",
+        description:
+          "Oszacuj czas naświetlania gwiazd i Drogi Mlecznej ze statywu. Uproszczona reguła NPF uwzględnia ogniskową, przysłonę i rozmiar piksela, aby ograniczyć smugi gwiazd.",
+      },
+      pt: {
+        name: "Exposição para astrofotografia",
+        description:
+          "Estime o tempo de obturação para estrelas e Via Láctea em tripé fixo. Use a regra NPF simplificada com distância focal, abertura e tamanho do pixel para limitar rastros.",
+      },
+      ru: {
+        name: "Калькулятор выдержки для астрофотографии",
+        description:
+          "Оцените выдержку для съёмки звёзд и Млечного Пути с неподвижного штатива. Упрощённое правило NPF учитывает фокусное расстояние, диафрагму и размер пикселя, чтобы уменьшить смазывание звёзд.",
+      },
+      sv: {
+        name: "Exponering för astrofoto",
+        description:
+          "Uppskatta slutartiden för stjärnor och Vintergatan på fast stativ. Använd den förenklade NPF-regeln med brännvidd, bländare och pixelstorlek för att begränsa stjärnspår.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาเปิดรับแสงถ่ายดาว",
+        description:
+          "ประมาณเวลาชัตเตอร์สำหรับถ่ายดาวและทางช้างเผือกด้วยขาตั้งกล้อง ใช้กฎ NPF แบบย่อจากทางยาวโฟกัส รูรับแสง และระยะพิกเซล",
+      },
+      tr: {
+        name: "Astrofotoğrafçılık Pozlama Hesaplayıcı",
+        description:
+          "Sabit tripodla yıldız ve Samanyolu çekimi için enstantane süresini tahmin edin. Yıldız izlerini sınırlamak için odak uzaklığı, diyafram ve piksel boyutuyla basitleştirilmiş NPF kuralını kullanın.",
+      },
+      vi: {
+        name: "Công cụ tính thời gian phơi sáng chụp sao",
+        description:
+          "Ước tính thời gian màn trập khi chụp sao và Dải Ngân Hà bằng chân máy cố định theo quy tắc NPF rút gọn với tiêu cự, khẩu độ và kích thước điểm ảnh.",
+      },
+      "zh-CN": {
+        name: "星空摄影曝光时间计算器",
+        description:
+          "用简化 NPF 法则估算固定三脚架拍摄星空和银河的曝光时间。输入焦距、光圈和像素间距，查看减少星点拖线的快门档位。",
+      },
+      "zh-TW": {
+        name: "星空攝影曝光時間計算機",
+        description:
+          "估算固定三腳架拍攝星星與銀河的快門時間。以實際焦距、光圈和像素間距，使用簡化 NPF 法則估算星點不明顯拖線的曝光時間。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
+    relatedTools: [
+      "focal-length-simulator",
+      "exposure-triangle-practice",
+      "time-lapse-calculator",
+    ],
+  },
+  {
     slug: "attendance-calculator",
     category: "math",
     icon: "calendar-days",
@@ -184240,6 +184379,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "subtitle-converter",
       "subtitle-drift-fixer",
       "subtitle-checker",
+    ],
+  },
+  "astrophotography-exposure-calculator": {
+    slug: "astrophotography-exposure-calculator",
+    category: "image",
+    icon: "moon",
+    tags: [
+      "astrophotography exposure calculator",
+      "NPF rule",
+      "500 rule",
+      "Milky Way",
+      "star trails",
+      "shutter speed",
+      "night sky",
+      "pixel pitch",
+      "untracked astrophotography",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التعريض للتصوير الفلكي",
+        description:
+          "قدّر سرعة الغالق لتصوير النجوم ودرب التبانة على حامل ثابت باستخدام قاعدة NPF المبسطة والبعد البؤري وفتحة العدسة وحجم البكسل للحد من آثار النجوم.",
+      },
+      de: {
+        name: "Belichtungszeit für Sternfotos berechnen",
+        description:
+          "Berechne mit der vereinfachten NPF-Regel die Belichtungszeit für Sterne und Milchstraße ohne Nachführung. Brennweite, Blende und Pixelabstand bestimmen den Richtwert.",
+      },
+      en: {
+        name: "Astrophotography Exposure Calculator",
+        description:
+          "Estimate shutter time for stars and the Milky Way on a fixed tripod. Use the simplified NPF rule with focal length, aperture and pixel pitch to limit star trails.",
+      },
+      es: {
+        name: "Exposición para astrofotografía",
+        description:
+          "Estima el tiempo de obturación para estrellas y la Vía Láctea con trípode fijo. Usa la regla NPF simplificada con distancia focal, apertura y tamaño de píxel para limitar las trazas.",
+      },
+      fr: {
+        name: "Temps de pose en astrophotographie",
+        description:
+          "Estimez le temps de pose pour les étoiles et la Voie lactée sur trépied fixe. La règle NPF simplifiée tient compte de la focale, de l’ouverture et du pas des pixels.",
+      },
+      he: {
+        name: "מחשבון חשיפה לצילום אסטרונומי",
+        description:
+          "העריכו זמן חשיפה לכוכבים ולשביל החלב על חצובה קבועה בעזרת כלל NPF המפושט, אורך המוקד, הצמצם וגודל הפיקסל, לצמצום מריחת כוכבים.",
+      },
+      hi: {
+        name: "एस्ट्रोफोटोग्राफी एक्सपोज़र कैलकुलेटर",
+        description:
+          "स्थिर ट्राइपॉड से तारों और आकाशगंगा की तस्वीर के लिए शटर समय का अनुमान लगाएं। तारों की लकीरें कम करने के लिए फोकल लंबाई, अपर्चर और पिक्सल आकार के साथ सरल NPF नियम इस्तेमाल करें।",
+      },
+      id: {
+        name: "Kalkulator Waktu Eksposur Astrofotografi",
+        description:
+          "Perkirakan waktu rana untuk memotret bintang dan Bima Sakti dengan tripod tetap menggunakan aturan NPF sederhana, panjang fokus, apertur, dan jarak piksel.",
+      },
+      it: {
+        name: "Esposizione per astrofotografia",
+        description:
+          "Stima il tempo di scatto per stelle e Via Lattea su treppiede fisso. Usa la regola NPF semplificata con focale, apertura e dimensione dei pixel per limitare le scie.",
+      },
+      ja: {
+        name: "星空撮影の露出時間計算機",
+        description:
+          "固定三脚で星や天の川を撮影する際のシャッター時間を推定。焦点距離、F値、画素ピッチから簡易NPFルールで星の流れを抑える目安を計算します。",
+      },
+      ko: {
+        name: "천체사진 노출 시간 계산기",
+        description:
+          "고정 삼각대에서 별과 은하수를 촬영할 때의 셔터 시간을 추정합니다. 실제 초점거리, 조리개, 픽셀 피치를 간이 NPF 공식에 적용합니다.",
+      },
+      ms: {
+        name: "Kalkulator Masa Dedahan Astrofotografi",
+        description:
+          "Anggarkan masa pengatup untuk merakam bintang dan Bima Sakti dengan tripod tetap menggunakan aturan NPF ringkas, jarak fokus, apertur dan jarak piksel.",
+      },
+      nl: {
+        name: "Belichting voor astrofotografie",
+        description:
+          "Schat de sluitertijd voor sterren en de Melkweg op een vast statief. Gebruik de vereenvoudigde NPF-regel met brandpuntsafstand, diafragma en pixelgrootte om stersporen te beperken.",
+      },
+      no: {
+        name: "Eksponering for astrofoto",
+        description:
+          "Anslå lukkertid for stjerner og Melkeveien på fast stativ. Bruk den forenklede NPF-regelen med brennvidde, blender og pikselstørrelse for å begrense stjernespor.",
+      },
+      pl: {
+        name: "Kalkulator czasu naświetlania gwiazd",
+        description:
+          "Oszacuj czas naświetlania gwiazd i Drogi Mlecznej ze statywu. Uproszczona reguła NPF uwzględnia ogniskową, przysłonę i rozmiar piksela, aby ograniczyć smugi gwiazd.",
+      },
+      pt: {
+        name: "Exposição para astrofotografia",
+        description:
+          "Estime o tempo de obturação para estrelas e Via Láctea em tripé fixo. Use a regra NPF simplificada com distância focal, abertura e tamanho do pixel para limitar rastros.",
+      },
+      ru: {
+        name: "Калькулятор выдержки для астрофотографии",
+        description:
+          "Оцените выдержку для съёмки звёзд и Млечного Пути с неподвижного штатива. Упрощённое правило NPF учитывает фокусное расстояние, диафрагму и размер пикселя, чтобы уменьшить смазывание звёзд.",
+      },
+      sv: {
+        name: "Exponering för astrofoto",
+        description:
+          "Uppskatta slutartiden för stjärnor och Vintergatan på fast stativ. Använd den förenklade NPF-regeln med brännvidd, bländare och pixelstorlek för att begränsa stjärnspår.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาเปิดรับแสงถ่ายดาว",
+        description:
+          "ประมาณเวลาชัตเตอร์สำหรับถ่ายดาวและทางช้างเผือกด้วยขาตั้งกล้อง ใช้กฎ NPF แบบย่อจากทางยาวโฟกัส รูรับแสง และระยะพิกเซล",
+      },
+      tr: {
+        name: "Astrofotoğrafçılık Pozlama Hesaplayıcı",
+        description:
+          "Sabit tripodla yıldız ve Samanyolu çekimi için enstantane süresini tahmin edin. Yıldız izlerini sınırlamak için odak uzaklığı, diyafram ve piksel boyutuyla basitleştirilmiş NPF kuralını kullanın.",
+      },
+      vi: {
+        name: "Công cụ tính thời gian phơi sáng chụp sao",
+        description:
+          "Ước tính thời gian màn trập khi chụp sao và Dải Ngân Hà bằng chân máy cố định theo quy tắc NPF rút gọn với tiêu cự, khẩu độ và kích thước điểm ảnh.",
+      },
+      "zh-CN": {
+        name: "星空摄影曝光时间计算器",
+        description:
+          "用简化 NPF 法则估算固定三脚架拍摄星空和银河的曝光时间。输入焦距、光圈和像素间距，查看减少星点拖线的快门档位。",
+      },
+      "zh-TW": {
+        name: "星空攝影曝光時間計算機",
+        description:
+          "估算固定三腳架拍攝星星與銀河的快門時間。以實際焦距、光圈和像素間距，使用簡化 NPF 法則估算星點不明顯拖線的曝光時間。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
+    relatedTools: [
+      "focal-length-simulator",
+      "exposure-triangle-practice",
+      "time-lapse-calculator",
     ],
   },
   "attendance-calculator": {

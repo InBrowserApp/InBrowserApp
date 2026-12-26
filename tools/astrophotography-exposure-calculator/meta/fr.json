@@ -1,0 +1,4 @@
+{
+  "name": "Temps de pose en astrophotographie",
+  "description": "Estimez le temps de pose pour les étoiles et la Voie lactée sur trépied fixe. La règle NPF simplifiée tient compte de la focale, de l’ouverture et du pas des pixels."
+}

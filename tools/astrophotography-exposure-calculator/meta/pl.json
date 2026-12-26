@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator czasu naświetlania gwiazd",
+  "description": "Oszacuj czas naświetlania gwiazd i Drogi Mlecznej ze statywu. Uproszczona reguła NPF uwzględnia ogniskową, przysłonę i rozmiar piksela, aby ograniczyć smugi gwiazd."
+}

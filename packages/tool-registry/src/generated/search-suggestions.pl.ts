@@ -313,6 +313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ass-subtitle-preview",
   },
   {
+    category: "image",
+    name: "Kalkulator czasu naświetlania gwiazd",
+    slug: "astrophotography-exposure-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator frekwencji",
     slug: "attendance-calculator",

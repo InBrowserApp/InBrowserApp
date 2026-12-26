@@ -69,6 +69,7 @@
     "@tool/aspect-ratio-calculator": "workspace:*",
     "@tool/asphalt-calculator": "workspace:*",
     "@tool/ass-subtitle-preview": "workspace:*",
+    "@tool/astrophotography-exposure-calculator": "workspace:*",
     "@tool/attendance-calculator": "workspace:*",
     "@tool/audio-converter": "workspace:*",
     "@tool/audio-equalizer": "workspace:*",

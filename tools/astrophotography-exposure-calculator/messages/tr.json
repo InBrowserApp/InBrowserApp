@@ -1,0 +1,21 @@
+{
+  "camera": "Kamera ve objektif",
+  "focal": "Gerçek odak uzaklığı",
+  "aperture": "Diyafram (f sayısı)",
+  "method": "Piksel boyutu girişi",
+  "sensor": "Sensör boyutları",
+  "direct": "Bilinen piksel boyutu",
+  "width": "Sensör genişliği",
+  "pixels": "Görüntü genişliği",
+  "pitch": "Piksel boyutu",
+  "full": "Tam kare",
+  "hint": "Tam çözünürlüklü görüntünün piksel cinsinden genişliğini kullanın. Hazır seçenekler yalnızca tipik sensör genişliğini ayarlar.",
+  "estimate": "NPF pozlama tahmini",
+  "setting": "Önerilen enstantane",
+  "faster": "1/8000 saniyeden kısa bir enstantane kullanın.",
+  "note": "Takipsiz sabit tripod içindir. Deneme çekimini %100 büyütmede kontrol edin; yıldızlar uzamış görünüyorsa pozlama süresini kısaltın.",
+  "positive": "Sıfırdan büyük bir sayı girin.",
+  "whole": "Pozitif bir tam sayı girin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle"
+}

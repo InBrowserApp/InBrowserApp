@@ -1,0 +1,21 @@
+{
+  "camera": "Kamera og objektiv",
+  "focal": "Faktisk brennvidde",
+  "aperture": "Blender (f-tall)",
+  "method": "Oppgi pikselstørrelse via",
+  "sensor": "Sensormål",
+  "direct": "Kjent pikselstørrelse",
+  "width": "Sensorbredde",
+  "pixels": "Bildebredde",
+  "pitch": "Pikselstørrelse",
+  "full": "Fullformat",
+  "hint": "Bruk bildebredde i piksler ved full oppløsning. Forvalgene setter bare en typisk sensorbredde.",
+  "estimate": "Anslått NPF-tid",
+  "setting": "Foreslått lukkertid",
+  "faster": "Bruk en lukkertid kortere enn 1/8000 s.",
+  "note": "For fast stativ uten følging. Sjekk et prøvebilde i 100 % og kort ned tiden hvis stjernene ser avlange ut.",
+  "positive": "Oppgi et tall større enn null.",
+  "whole": "Oppgi et positivt heltall.",
+  "clear": "Tøm",
+  "example": "Last eksempel"
+}

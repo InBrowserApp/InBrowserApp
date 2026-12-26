@@ -1,0 +1,4 @@
+{
+  "name": "Belichtungszeit für Sternfotos berechnen",
+  "description": "Berechne mit der vereinfachten NPF-Regel die Belichtungszeit für Sterne und Milchstraße ohne Nachführung. Brennweite, Blende und Pixelabstand bestimmen den Richtwert."
+}

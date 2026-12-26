@@ -1,0 +1,21 @@
+{
+  "camera": "Fotocamera e obiettivo",
+  "focal": "Lunghezza focale effettiva",
+  "aperture": "Apertura (numero f)",
+  "method": "Inserimento dimensione pixel",
+  "sensor": "Dimensioni del sensore",
+  "direct": "Dimensione pixel nota",
+  "width": "Larghezza del sensore",
+  "pixels": "Larghezza immagine",
+  "pitch": "Dimensione pixel",
+  "full": "Full frame",
+  "hint": "Usa la larghezza in pixel dell’immagine a piena risoluzione. Le preimpostazioni indicano solo una larghezza tipica del sensore.",
+  "estimate": "Esposizione NPF stimata",
+  "setting": "Tempo di scatto suggerito",
+  "faster": "Usa un tempo di scatto inferiore a 1/8000 s.",
+  "note": "Per treppiede fisso senza inseguimento. Controlla uno scatto di prova al 100% e riduci l’esposizione se le stelle appaiono allungate.",
+  "positive": "Inserisci un numero maggiore di zero.",
+  "whole": "Inserisci un numero intero positivo.",
+  "clear": "Cancella",
+  "example": "Carica esempio"
+}
