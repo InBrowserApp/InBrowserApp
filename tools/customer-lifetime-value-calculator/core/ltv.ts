@@ -5,28 +5,34 @@ const D = Decimal.clone({ precision: 64 })
 export const example = { monthly: "50", churn: "5", margin: "80", cac: "200" }
 export type Inputs = typeof example
 
-function read(raw: string, lang: string) {
-  const text = raw.trim().replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
-  if (!text) return undefined
-  if (text.length > 20 || /e/i.test(text)) return null
-  const parsed = parseDecimalText(text, lang)
-  if (parsed.kind !== "valid") return null
-  return new D(parsed.value)
-}
-
 export function calculate(input: Inputs, lang: string) {
-  const monthly = read(input.monthly, lang)
-  const churn = read(input.churn, lang)
-  const margin = read(input.margin, lang)
-  const cac = read(input.cac, lang)
-  const invalid = {
-    monthly: monthly === null || !!monthly?.lte(0),
-    churn: churn === null || !!churn?.lte(0) || !!churn?.gt(100),
-    margin: margin === null || !!margin?.lt(0) || !!margin?.gt(100),
-    cac: cac === null || !!cac?.lte(0),
+  function read(key: keyof Inputs) {
+    const raw = input[key]
+      .trim()
+      .replace(/[０-９．，％]/g, (c) => c.normalize("NFKC"))
+    if (!raw) return undefined
+    if (raw.length > 20 || /e/i.test(raw)) return null
+    const percent = key === "margin" || key === "churn"
+    const parsed = parseDecimalText(
+      percent ? raw.replace(/^[%٪]|[%٪]$/, "") : raw,
+      lang
+    )
+    if (parsed.kind !== "valid") return null
+    const value = new D(parsed.value)
+    if (percent && value.gt(100)) return null
+    return (key === "margin" ? value.gte(0) : value.gt(0)) ? value : null
   }
-  if (!monthly || !churn || !margin || Object.values(invalid).some(Boolean))
-    return { invalid }
+  const monthly = read("monthly")
+  const churn = read("churn")
+  const margin = read("margin")
+  const cac = read("cac")
+  const invalid = {
+    monthly: monthly === null,
+    churn: churn === null,
+    margin: margin === null,
+    cac: cac === null,
+  }
+  if (!monthly || !churn || !margin) return { invalid }
   // Both percentages are entered in points, so their factors of 100 cancel.
   const gross = monthly.mul(margin)
   return {

@@ -46,9 +46,21 @@ test("rejects invalid values and waits for required data", () => {
     ]) {
       const r = calculate({ ...example, [key]: value }, "en")
       expect(r.invalid[key]).toBe(true)
-      expect(r.result).toBeUndefined()
+      if (key === "cac") {
+        expect(r.result?.ltv.toNumber()).toBe(800)
+        expect(r.result?.ratio).toBeUndefined()
+      } else expect(r.result).toBeUndefined()
     }
   }
   expect(estimate({ churn: "101" })).toBeUndefined()
   expect(estimate({ margin: "100.1" })).toBeUndefined()
+})
+
+test("accepts pasted percent signs only on rates", () => {
+  expect(
+    estimate({ churn: "7,5 %", margin: "６０％" }, "de").ltv.toNumber()
+  ).toBe(400)
+  expect(estimate({ churn: "%5", margin: "80٪" }).ltv.toNumber()).toBe(800)
+  expect(estimate({ monthly: "5%" })).toBeUndefined()
+  expect(estimate({ margin: "5%%" })).toBeUndefined()
 })

@@ -9,8 +9,8 @@ Usa un grupo de clientes de pago y una moneda. Divide los ingresos recurrentes m
 Supongamos que un plan genera 50 por cliente al mes, la cancelación mensual es del 5 % y el margen bruto del 80 %.
 
 - **Meses pagados esperados** = `1 ÷ 0,05 = 20`. Se supone que cada cliente paga el primer mes y tiene la misma probabilidad de irse después de cada mes.
-- **Ingresos de vida** = `50 × 20 = 1.000` por cliente.
-- **Beneficio bruto de vida** = `1.000 × 0,80 = 800` antes del coste de adquisición.
+- **Ingresos totales por cliente** = `50 × 20 = 1.000`.
+- **Beneficio bruto por cliente** = `1.000 × 0,80 = 800` antes del coste de adquisición.
 
 ## Comparar LTV con coste de adquisición
 

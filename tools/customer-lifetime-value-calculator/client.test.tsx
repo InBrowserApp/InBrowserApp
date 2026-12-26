@@ -10,6 +10,10 @@ test("clears the optional ratio, validates churn and restores the example", () =
     fireEvent.change(screen.getByLabelText(label), { target: { value } })
   }
   screen.getByText("4 : 1")
+  change(m.cac, "0")
+  screen.getByText(m.positive)
+  screen.getByText("800.00")
+  expect(screen.queryByText(m.ratio)).toBeNull()
   change(m.cac, "")
   expect(screen.queryByText(m.ratio)).toBeNull()
   screen.getByText("800.00")

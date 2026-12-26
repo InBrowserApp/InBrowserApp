@@ -107,7 +107,10 @@ export default function LifetimeValueCalculator({
           {m.reset}
         </Button>
       </fieldset>
-      <section className={panel} hidden={Object.values(invalid).some(Boolean)}>
+      <section
+        className={panel}
+        hidden={invalid.monthly || invalid.churn || invalid.margin}
+      >
         <div className={bar}>
           <h2 className="font-medium">{m.ltv}</h2>
           {result && (
