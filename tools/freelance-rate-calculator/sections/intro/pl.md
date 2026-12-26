@@ -15,6 +15,6 @@ Licz tylko godziny, które możesz zafakturować. Jeśli pracujesz 40 godzin tyg
 
 Wpisz godziny na całe zlecenie, w tym spotkania i poprawki. Projekt trwający 12 godzin przy stawce 80 kosztuje **960**. Kalkulator zaokrągla stawkę w górę do dwóch miejsc przed pomnożeniem przez godziny, a następnie zaokrągla wycenę w górę. Roczne szacunki używają niezaokrąglonego celu. Koszty konkretnego projektu dodaj osobno.
 
-Model zakłada stałą prowizję od przychodu i jedną efektywną stawkę podatku od zysku po prowizjach i kosztach. Lokalne zasady, odliczenia i progi podatkowe są różne. VAT lub podatek od sprzedaży rozlicz osobno.
+Model zakłada prowizję w wysokości stałego procentu przychodu i jedną efektywną stawkę podatku od zysku po prowizjach i kosztach. Lokalne zasady, odliczenia i progi podatkowe są różne. VAT lub podatek od sprzedaży rozlicz osobno.
 
 Porównaj wynagrodzenie pracownika za pomocą [kalkulatora stawki godzinowej i rocznej](/pl/tools/hourly-to-salary-calculator/), sprawdź [czas pracy](/pl/tools/work-hours-calculator/) lub [utwórz fakturę](/pl/tools/invoice-receipt-generator/).

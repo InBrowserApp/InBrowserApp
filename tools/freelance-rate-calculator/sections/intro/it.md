@@ -15,6 +15,6 @@ Conta solo le ore fatturabili. Se lavori 40 ore a settimana e ne dedichi 15 a pr
 
 Inserisci le ore dell’intero lavoro, comprese riunioni e revisioni. Un progetto di 12 ore a 80 all’ora costa **960**. Il calcolatore arrotonda la tariffa per eccesso a due decimali prima di moltiplicarla per le ore, poi arrotonda il preventivo per eccesso. Le stime annuali usano l’obiettivo non arrotondato. Aggiungi a parte i costi specifici del progetto.
 
-Il modello presume una commissione fissa sul fatturato e un’unica aliquota effettiva sul profitto dopo commissioni e spese. Norme, deduzioni e scaglioni locali variano. Tieni separata l’IVA o l’imposta sulle vendite.
+Il modello presume una commissione pari a una percentuale fissa del fatturato e un’unica aliquota effettiva sul profitto dopo commissioni e spese. Norme, deduzioni e scaglioni locali variano. Tieni separata l’IVA o l’imposta sulle vendite.
 
 Confronta gli stipendi con il [calcolatore da compenso orario a stipendio](/it/tools/hourly-to-salary-calculator/), controlla le [ore di lavoro](/it/tools/work-hours-calculator/) o [crea una fattura](/it/tools/invoice-receipt-generator/).

@@ -15,6 +15,6 @@ Only count hours you can invoice. If you work 40 hours a week and spend 15 on pr
 
 Enter the hours for the whole job, including meetings and revisions. A 12-hour project at 80 per hour comes to **960**. The calculator rounds the hourly rate up to two decimal places before multiplying by project hours, then rounds the quote up. Annual estimates use the unrounded target. Add any project-specific costs separately.
 
-The model assumes a flat fee on revenue and a single effective tax rate on profit after fees and expenses. Local rules, deductions and tax brackets vary. Keep VAT or sales tax separate.
+The model assumes a platform fee set as a fixed percentage of revenue and a single effective tax rate on profit after fees and expenses. Local rules, deductions and tax brackets vary. Keep VAT or sales tax separate.
 
 Compare employee pay with the [hourly to salary calculator](/tools/hourly-to-salary-calculator/), check your [work hours](/tools/work-hours-calculator/) or [create an invoice](/tools/invoice-receipt-generator/).

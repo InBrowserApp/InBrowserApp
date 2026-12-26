@@ -15,6 +15,6 @@ Conte apenas horas que pode faturar. Se trabalha 40 horas por semana e dedica 15
 
 Informe as horas de todo o trabalho, inclusive reuniões e revisões. Um projeto de 12 horas a 80 por hora custa **960**. A calculadora arredonda o valor por hora para cima a duas casas decimais antes de multiplicar pelas horas, e depois arredonda o orçamento para cima. As estimativas anuais usam a meta sem arredondar. Acrescente custos específicos do projeto separadamente.
 
-O modelo supõe uma taxa fixa sobre o faturamento e uma única alíquota efetiva sobre o lucro após taxas e despesas. Regras, deduções e faixas locais variam. Mantenha IVA ou imposto sobre vendas separado.
+O modelo supõe uma taxa de plataforma equivalente a um percentual fixo do faturamento e uma única alíquota efetiva sobre o lucro após taxas e despesas. Regras, deduções e faixas locais variam. Mantenha IVA ou imposto sobre vendas separado.
 
 Compare salários com a [calculadora de salário por hora](/pt/tools/hourly-to-salary-calculator/), confira suas [horas de trabalho](/pt/tools/work-hours-calculator/) ou [crie uma fatura](/pt/tools/invoice-receipt-generator/).

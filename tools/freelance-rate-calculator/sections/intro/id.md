@@ -15,6 +15,6 @@ Hitung hanya jam yang dapat ditagihkan. Jika bekerja 40 jam seminggu dan 15 jam 
 
 Masukkan jam seluruh pekerjaan, termasuk rapat dan revisi. Proyek 12 jam dengan tarif 80 per jam menjadi **960**. Kalkulator membulatkan tarif per jam ke atas sampai dua desimal sebelum mengalikannya dengan jam proyek, lalu membulatkan penawaran ke atas. Perkiraan tahunan memakai target sebelum pembulatan. Tambahkan biaya khusus proyek secara terpisah.
 
-Model mengasumsikan biaya tetap atas pendapatan dan satu tarif pajak efektif atas laba setelah biaya. Aturan, pengurangan, dan lapisan pajak setempat berbeda. Pisahkan PPN atau pajak penjualan.
+Model mengasumsikan biaya platform berupa persentase tetap dari pendapatan dan satu tarif pajak efektif atas laba setelah biaya. Aturan, pengurangan, dan lapisan pajak setempat berbeda. Pisahkan PPN atau pajak penjualan.
 
 Bandingkan gaji karyawan dengan [kalkulator upah per jam ke gaji](/id/tools/hourly-to-salary-calculator/), periksa [jam kerja](/id/tools/work-hours-calculator/), atau [buat faktur](/id/tools/invoice-receipt-generator/).

@@ -15,6 +15,6 @@ Yalnızca faturalandırabileceğiniz saatleri sayın. Haftada 40 saat çalışı
 
 Toplantı ve revizyonlar dahil tüm işin saatlerini girin. Saatte 80 üzerinden 12 saatlik proje **960** tutar. Hesaplayıcı önce saatlik ücreti iki ondalığa yukarı yuvarlar, proje saatleriyle çarpar ve teklifi yukarı yuvarlar. Yıllık tahminlerde yuvarlanmamış hedef kullanılır. Projeye özgü giderleri ayrıca ekleyin.
 
-Model, gelir üzerinden sabit bir komisyon ve komisyonlar ile giderlerden sonraki kâr üzerinden tek bir efektif vergi oranı varsayar. Yerel kurallar, indirimler ve vergi dilimleri değişir. KDV veya satış vergisini ayrı tutun.
+Model, gelir üzerinden sabit oranlı bir komisyon ve komisyonlar ile giderlerden sonraki kâr üzerinden tek bir efektif vergi oranı varsayar. Yerel kurallar, indirimler ve vergi dilimleri değişir. KDV veya satış vergisini ayrı tutun.
 
 Çalışan ücretini [saatlik ücret ve maaş hesaplayıcısıyla](/tr/tools/hourly-to-salary-calculator/) karşılaştırın, [çalışma saatlerinizi](/tr/tools/work-hours-calculator/) kontrol edin veya [fatura oluşturun](/tr/tools/invoice-receipt-generator/).

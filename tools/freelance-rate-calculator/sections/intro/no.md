@@ -15,6 +15,6 @@ Tell bare timer du kan fakturere. Jobber du 40 timer i uken og bruker 15 på til
 
 Oppgi timer for hele oppdraget, inkludert møter og revisjoner. Et prosjekt på 12 timer til 80 per time blir **960**. Kalkulatoren runder timeprisen opp til to desimaler før den multipliseres med prosjekttimene, og runder deretter prosjektprisen opp. Årsanslag bruker det uavrundede målet. Legg til prosjektspesifikke kostnader separat.
 
-Modellen antar et fast gebyr på omsetningen og én effektiv skattesats på overskudd etter gebyrer og utgifter. Lokale regler, fradrag og skattetrinn varierer. Hold merverdiavgift og salgsavgift utenfor.
+Modellen antar et gebyr som utgjør en fast prosentandel av omsetningen og én effektiv skattesats på overskudd etter gebyrer og utgifter. Lokale regler, fradrag og skattetrinn varierer. Hold merverdiavgift og salgsavgift utenfor.
 
 Sammenlign lønn med [time-til-årslønnskalkulatoren](/no/tools/hourly-to-salary-calculator/), sjekk [arbeidstiden](/no/tools/work-hours-calculator/) eller [lag en faktura](/no/tools/invoice-receipt-generator/).

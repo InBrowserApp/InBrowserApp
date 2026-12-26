@@ -87,7 +87,7 @@ test("blocks invalid and incomplete estimates", () => {
   expect(bad.result).toBeUndefined()
   for (const key of ["target", "hours", "weeks"])
     expect(quote({ [key]: "" }).result).toBeUndefined()
-  for (const key of ["tax", "fee", "cost", "project"])
+  for (const key of ["tax", "fee", "cost"])
     expect(quote({ [key]: "1.123" }).result).toBeUndefined()
 })
 afterEach(() => {
@@ -101,6 +101,10 @@ test("updates, copies, clears stale values and restores the example", async () =
   const fill = (label: string, value: string) =>
     fireEvent.change(screen.getByLabelText(label), { target: { value } })
   screen.getByText("960.00")
+  fill(m.project, "-1")
+  screen.getByText(m.positive)
+  screen.getByText("80.00")
+  expect(screen.queryByText(m.quote)).toBeNull()
   fill(m.project, "")
   expect(screen.queryByText(m.quote)).toBeNull()
   fill(m.hours, "20")
@@ -117,4 +121,14 @@ test("updates, copies, clears stale values and restores the example", async () =
   expect(screen.queryByText(m.copy)).toBeNull()
   fireEvent.click(screen.getByText(m.reset))
   screen.getByText("80.00")
+})
+
+test("rounds annual platform fees once at a half-cent boundary", () => {
+  const { result } = quote({
+    target: "50020.67",
+    cost: "0",
+    tax: "12",
+    fee: "13.2",
+  })
+  expect(result?.fees).toBe("8,644.13")
 })

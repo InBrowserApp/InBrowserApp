@@ -15,6 +15,6 @@ Kira hanya jam yang boleh dibilkan. Jika bekerja 40 jam seminggu dan menggunakan
 
 Masukkan jam seluruh kerja termasuk mesyuarat dan semakan. Projek 12 jam pada 80 sejam berjumlah **960**. Kalkulator membundarkan kadar ke atas kepada dua perpuluhan sebelum didarab dengan jam, kemudian membundarkan sebut harga ke atas. Anggaran tahunan menggunakan sasaran sebelum pembundaran. Tambah kos khusus projek secara berasingan.
 
-Model mengandaikan yuran tetap atas hasil dan satu kadar cukai efektif atas keuntungan selepas yuran dan perbelanjaan. Peraturan, potongan dan kurungan cukai tempatan berbeza. Asingkan VAT atau cukai jualan.
+Model mengandaikan yuran platform sebagai peratusan tetap daripada hasil dan satu kadar cukai efektif atas keuntungan selepas yuran dan perbelanjaan. Peraturan, potongan dan kurungan cukai tempatan berbeza. Asingkan VAT atau cukai jualan.
 
 Bandingkan gaji pekerja dengan [kalkulator sejam kepada gaji](/ms/tools/hourly-to-salary-calculator/), semak [jam kerja](/ms/tools/work-hours-calculator/) atau [buat invois](/ms/tools/invoice-receipt-generator/).

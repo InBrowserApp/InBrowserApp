@@ -15,6 +15,6 @@ Chỉ tính số giờ có thể xuất hóa đơn. Nếu làm 40 giờ mỗi tu
 
 Nhập giờ cho toàn bộ công việc, gồm họp và chỉnh sửa. Dự án 12 giờ với giá 80 mỗi giờ thành **960**. Công cụ làm tròn mức giá theo giờ lên hai chữ số thập phân trước khi nhân với giờ dự án, rồi làm tròn báo giá lên. Ước tính năm dùng mục tiêu chưa làm tròn. Cộng riêng chi phí đặc thù của dự án.
 
-Mô hình giả định phí cố định trên doanh thu và một mức thuế hiệu dụng trên lợi nhuận sau phí và chi phí. Quy định, khoản khấu trừ và bậc thuế địa phương khác nhau. Tách riêng VAT hoặc thuế bán hàng.
+Mô hình giả định phí nền tảng bằng một tỷ lệ phần trăm cố định trên doanh thu và một mức thuế hiệu dụng trên lợi nhuận sau phí và chi phí. Quy định, khoản khấu trừ và bậc thuế địa phương khác nhau. Tách riêng VAT hoặc thuế bán hàng.
 
 So sánh lương nhân viên bằng [công cụ đổi lương giờ sang lương năm](/vi/tools/hourly-to-salary-calculator/), kiểm tra [giờ làm việc](/vi/tools/work-hours-calculator/) hoặc [tạo hóa đơn](/vi/tools/invoice-receipt-generator/).

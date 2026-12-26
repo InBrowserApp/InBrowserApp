@@ -31,10 +31,12 @@ export default function FreelanceRateCalculator({
   useEffect(() => setReady(true), [])
   const id = useId()
   const { errors, result } = calculate(input, lang)
-  const rows = outputs.filter((key) => result?.[key])
+  const rows = outputs.flatMap((key) => {
+    const value = result?.[key]
+    return value ? [{ key, value }] : []
+  })
   const copy = rows
-    .map((key) => {
-      const value = result![key]
+    .map(({ key, value }) => {
       return (
         m[key] +
         " · " +
@@ -110,7 +112,7 @@ export default function FreelanceRateCalculator({
           </Button>
         </div>
       </fieldset>
-      <section hidden={errors.size > 0} className={panel}>
+      <section hidden={!result && errors.size > 0} className={panel}>
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="font-medium">{m.rate}</h2>
           {result && (
@@ -131,7 +133,7 @@ export default function FreelanceRateCalculator({
                 <bdi dir="ltr">{result.rate}</bdi>
               </strong>
               <dl className="mt-4 divide-y border-t">
-                {rows.slice(1).map((key) => (
+                {rows.slice(1).map(({ key, value }) => (
                   <div
                     className="flex flex-wrap items-baseline justify-between gap-x-3 py-2.5"
                     key={key}
@@ -145,7 +147,7 @@ export default function FreelanceRateCalculator({
                           : "font-medium tabular-nums"
                       }
                     >
-                      {result[key]}
+                      {value}
                     </dd>
                   </div>
                 ))}

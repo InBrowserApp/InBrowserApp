@@ -15,6 +15,6 @@ Comptez uniquement les heures facturables. Si vous travaillez 40 heures par sema
 
 Saisissez les heures de toute la mission, réunions et révisions comprises. Un projet de 12 heures à 80 par heure coûte **960**. Le calculateur arrondit le tarif horaire au centime supérieur avant de le multiplier par les heures, puis arrondit le devis au centime supérieur. Les estimations annuelles utilisent l’objectif non arrondi. Ajoutez séparément les frais propres au projet.
 
-Le modèle suppose une commission fixe sur le chiffre d’affaires et un taux effectif unique sur le bénéfice après commissions et frais. Les règles, déductions et tranches locales varient. Traitez la TVA et les taxes sur les ventes séparément.
+Le modèle suppose une commission égale à un pourcentage fixe du chiffre d’affaires et un taux effectif unique sur le bénéfice après commissions et frais. Les règles, déductions et tranches locales varient. Traitez la TVA et les taxes sur les ventes séparément.
 
 Comparez les salaires avec le [calculateur de salaire horaire](/fr/tools/hourly-to-salary-calculator/), vérifiez vos [heures de travail](/fr/tools/work-hours-calculator/) ou [créez une facture](/fr/tools/invoice-receipt-generator/).

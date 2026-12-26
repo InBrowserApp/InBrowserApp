@@ -15,6 +15,6 @@ Räkna bara timmar du kan fakturera. Om du arbetar 40 timmar i veckan och lägge
 
 Ange timmarna för hela uppdraget, inklusive möten och ändringar. Ett projekt på 12 timmar till 80 per timme kostar **960**. Kalkylatorn avrundar timpriset uppåt till två decimaler innan det multipliceras med projekttimmarna och avrundar sedan offerten uppåt. Årsuppskattningar använder det oavrundade målet. Lägg till projektspecifika kostnader separat.
 
-Modellen antar en fast avgift på omsättningen och en effektiv skattesats på vinsten efter avgifter och kostnader. Lokala regler, avdrag och skatteskikt varierar. Håll moms och försäljningsskatt åtskilda.
+Modellen antar en avgift som motsvarar en fast procentandel av omsättningen och en effektiv skattesats på vinsten efter avgifter och kostnader. Lokala regler, avdrag och skatteskikt varierar. Håll moms och försäljningsskatt åtskilda.
 
 Jämför anställningslön med [timlönskalkylatorn](/sv/tools/hourly-to-salary-calculator/), kontrollera dina [arbetstimmar](/sv/tools/work-hours-calculator/) eller [skapa en faktura](/sv/tools/invoice-receipt-generator/).
