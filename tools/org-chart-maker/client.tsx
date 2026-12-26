@@ -1,4 +1,11 @@
-import { useEffect, useLayoutEffect, useId, useRef, useState } from "react"
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useId,
+  useRef,
+  useState,
+} from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
@@ -30,11 +37,12 @@ export default function OrgChartMaker({ messages: m }: { messages: Messages }) {
   // Very wide trees shrink to a thin line on mobile.
   const actual = sizeOverride ?? (chart?.width ?? 0) > 2400
   const rootX = chart?.rootX
-  useLayoutEffect(() => {
+  const centerRoot = useCallback(() => {
     const view = svg.current?.parentElement
     if (view && actual && rootX !== undefined)
       view.scrollLeft = rootX - view.clientWidth / 2
   }, [actual, rootX])
+  useLayoutEffect(centerRoot, [centerRoot])
   function edit(value: string) {
     setText(value)
     setStatus(undefined)
@@ -86,6 +94,7 @@ export default function OrgChartMaker({ messages: m }: { messages: Messages }) {
             const { selectionStart, selectionEnd, value } = currentTarget
             if (selectionEnd - selectionStart !== value.length) return
             setActual(undefined)
+            centerRoot()
             const view = svg.current?.parentElement
             if (view) view.scrollTop = 0
           }}

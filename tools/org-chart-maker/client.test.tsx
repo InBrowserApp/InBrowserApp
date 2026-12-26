@@ -119,6 +119,12 @@ test("restores an editable chart, disables stale exports and cleans up PNG URLs"
   fireEvent.paste(input)
   expect(view.scrollTop).toBe(0)
   edit(wide)
+  const centered = view.scrollLeft
+  expect(centered).toBeGreaterThan(0)
+  view.scrollLeft = 0
+  input.select()
+  fireEvent.paste(input)
+  expect(view.scrollLeft).toBe(centered)
   click(m.fit)
   click(m.size)
   expect(
