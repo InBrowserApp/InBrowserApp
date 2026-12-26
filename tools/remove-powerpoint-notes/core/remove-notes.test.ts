@@ -118,6 +118,7 @@ test("rejects broken document and slide links before offering a copy", async () 
   for (const change of [
     { [root]: "<Relationships/>" },
     { [root]: link("officeDocument", "other.xml") },
+    { [root]: link("officeDocument", "").replace(' Target=""', "") },
     { [presentationRels]: undefined },
     { [presentationRels]: link("slide", "/" + notes) },
     {
