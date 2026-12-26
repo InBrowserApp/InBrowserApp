@@ -2786,7 +2786,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       fr: {
         name: "Ajouter un effet de vignettage à une photo",
         description:
-          "Assombrissez ou éclaircissez les bords de votre photo. Réglez le centre et l’intensité du vignettage, puis téléchargez le PNG au format d’origine.",
+          "Assombrissez ou éclaircissez les bords de votre photo. Réglez le centre et l’intensité du vignettage, puis téléchargez le PNG aux dimensions d’origine.",
       },
       he: {
         name: "הוספת וינייטה לתמונה",
