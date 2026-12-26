@@ -1,0 +1,21 @@
+{
+  "scope": "Brennweite des Teleskops (mm)",
+  "eyepiece": "Brennweite des Okulars (mm)",
+  "optional": "Optional",
+  "factor": "Faktor der Barlowlinse oder des Reduzierers (×)",
+  "hint": "Für 1× leer lassen. Für eine 2×-Barlowlinse 2, für einen 0,63×-Reduzierer 0,63 eingeben.",
+  "aperture": "Öffnung des Teleskops (mm)",
+  "apparent": "Scheinbares Gesichtsfeld des Okulars (°)",
+  "power": "Vergrößerung",
+  "pupil": "Austrittspupille",
+  "field": "Ungefähres tatsächliches Gesichtsfeld",
+  "prompt": "Beide Brennweiten eingeben, um die Vergrößerung zu berechnen.",
+  "more": "Für die Austrittspupille die Öffnung oder für das tatsächliche Gesichtsfeld das scheinbare Gesichtsfeld des Okulars ergänzen.",
+  "invalid": "Eine Zahl größer als null eingeben.",
+  "angle": "Einen Winkel größer als 0° und kleiner als 180° eingeben.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "Teleskopets brennvidde (mm)",
+  "eyepiece": "Okularets brennvidde (mm)",
+  "optional": "Valgfritt",
+  "factor": "Faktor for barlowlinse eller fokalreduksjon (×)",
+  "hint": "La feltet stå tomt for 1×. Skriv 2 for en 2×-barlow eller 0,63 for en 0,63×-reduksjon.",
+  "aperture": "Teleskopets åpning (mm)",
+  "apparent": "Okularets tilsynelatende synsfelt (°)",
+  "power": "Forstørrelse",
+  "pupil": "Utgangspupill",
+  "field": "Omtrentlig virkelig synsfelt",
+  "prompt": "Skriv inn begge brennviddene for å beregne forstørrelsen.",
+  "more": "Legg til åpningen for utgangspupillen eller okularets tilsynelatende synsfelt for det virkelige synsfeltet.",
+  "invalid": "Skriv inn et tall større enn null.",
+  "angle": "Skriv inn en vinkel større enn 0° og mindre enn 180°.",
+  "example": "Last eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

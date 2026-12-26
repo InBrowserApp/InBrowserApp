@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tcx-viewer",
   },
   {
+    category: "science",
+    name: "Calculadora de aumentos para telescopio",
+    slug: "telescope-magnification-calculator",
+  },
+  {
     category: "math",
     name: "Generador de fichas para aprender las horas",
     slug: "telling-time-worksheet-generator",

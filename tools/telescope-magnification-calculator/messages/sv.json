@@ -1,0 +1,21 @@
+{
+  "scope": "Teleskopets brännvidd (mm)",
+  "eyepiece": "Okularets brännvidd (mm)",
+  "optional": "Valfritt",
+  "factor": "Faktor för barlowlins eller fokalreducerare (×)",
+  "hint": "Lämna tomt för 1×. Ange 2 för en 2×-barlow eller 0,63 för en 0,63×-reducerare.",
+  "aperture": "Teleskopets öppning (mm)",
+  "apparent": "Okularets skenbara synfält (°)",
+  "power": "Förstoring",
+  "pupil": "Utträdespupill",
+  "field": "Ungefärligt verkligt synfält",
+  "prompt": "Ange båda brännvidderna för att beräkna förstoringen.",
+  "more": "Ange öppningen för utträdespupillen eller okularets skenbara synfält för det verkliga synfältet.",
+  "invalid": "Ange ett tal större än noll.",
+  "angle": "Ange en vinkel större än 0° och mindre än 180°.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

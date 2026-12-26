@@ -1,0 +1,21 @@
+{
+  "scope": "Distância focal do telescópio (mm)",
+  "eyepiece": "Distância focal da ocular (mm)",
+  "optional": "Opcional",
+  "factor": "Fator da Barlow ou do redutor (×)",
+  "hint": "Deixe em branco para 1×. Insira 2 para uma Barlow de 2× ou 0,63 para um redutor de 0,63×.",
+  "aperture": "Abertura do telescópio (mm)",
+  "apparent": "Campo aparente da ocular (°)",
+  "power": "Ampliação",
+  "pupil": "Pupila de saída",
+  "field": "Campo de visão real aprox.",
+  "prompt": "Insira as duas distâncias focais para calcular a ampliação.",
+  "more": "Adicione a abertura para obter a pupila de saída ou o campo aparente da ocular para obter o campo real.",
+  "invalid": "Insira um número maior que zero.",
+  "angle": "Insira um ângulo maior que 0° e menor que 180°.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar"
+}

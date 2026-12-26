@@ -1,0 +1,21 @@
+{
+  "scope": "Ogniskowa teleskopu (mm)",
+  "eyepiece": "Ogniskowa okularu (mm)",
+  "optional": "Opcjonalnie",
+  "factor": "Współczynnik soczewki Barlowa lub reduktora (×)",
+  "hint": "Pozostaw puste dla 1×. Wpisz 2 dla soczewki Barlowa 2× lub 0,63 dla reduktora 0,63×.",
+  "aperture": "Apertura teleskopu (mm)",
+  "apparent": "Pozorne pole widzenia okularu (°)",
+  "power": "Powiększenie",
+  "pupil": "Źrenica wyjściowa",
+  "field": "Przybliżone rzeczywiste pole widzenia",
+  "prompt": "Wpisz obie ogniskowe, aby obliczyć powiększenie.",
+  "more": "Podaj aperturę, aby obliczyć źrenicę wyjściową, lub pozorne pole okularu, aby oszacować rzeczywiste pole widzenia.",
+  "invalid": "Wpisz liczbę większą od zera.",
+  "angle": "Wpisz kąt większy od 0° i mniejszy od 180°.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "Focale du télescope (mm)",
+  "eyepiece": "Focale de l’oculaire (mm)",
+  "optional": "Facultatif",
+  "factor": "Facteur de Barlow ou de réducteur (×)",
+  "hint": "Laissez vide pour 1×. Saisissez 2 pour une Barlow 2× ou 0,63 pour un réducteur 0,63×.",
+  "aperture": "Ouverture du télescope (mm)",
+  "apparent": "Champ apparent de l’oculaire (°)",
+  "power": "Grossissement",
+  "pupil": "Pupille de sortie",
+  "field": "Champ réel approximatif",
+  "prompt": "Saisissez les deux focales pour calculer le grossissement.",
+  "more": "Ajoutez l’ouverture pour la pupille de sortie ou le champ apparent de l’oculaire pour le champ réel.",
+  "invalid": "Saisissez un nombre supérieur à zéro.",
+  "angle": "Saisissez un angle supérieur à 0° et inférieur à 180°.",
+  "example": "Charger l’exemple",
+  "clear": "Effacer",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

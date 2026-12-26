@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tcx-viewer",
   },
   {
+    category: "science",
+    name: "望遠鏡放大倍率計算器",
+    slug: "telescope-magnification-calculator",
+  },
+  {
     category: "math",
     name: "認識時鐘練習題產生器",
     slug: "telling-time-worksheet-generator",

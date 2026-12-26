@@ -1,0 +1,21 @@
+{
+  "scope": "Lunghezza focale del telescopio (mm)",
+  "eyepiece": "Lunghezza focale dell’oculare (mm)",
+  "optional": "Facoltativo",
+  "factor": "Fattore della Barlow o del riduttore (×)",
+  "hint": "Lascia vuoto per 1×. Inserisci 2 per una Barlow 2× o 0,63 per un riduttore 0,63×.",
+  "aperture": "Apertura del telescopio (mm)",
+  "apparent": "Campo apparente dell’oculare (°)",
+  "power": "Ingrandimento",
+  "pupil": "Pupilla d’uscita",
+  "field": "Campo visivo reale appross.",
+  "prompt": "Inserisci entrambe le lunghezze focali per calcolare l’ingrandimento.",
+  "more": "Aggiungi l’apertura per la pupilla d’uscita o il campo apparente dell’oculare per il campo reale.",
+  "invalid": "Inserisci un numero maggiore di zero.",
+  "angle": "Inserisci un angolo maggiore di 0° e minore di 180°.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

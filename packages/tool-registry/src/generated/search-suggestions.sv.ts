@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tcx-viewer",
   },
   {
+    category: "science",
+    name: "Beräkna teleskopets förstoring",
+    slug: "telescope-magnification-calculator",
+  },
+  {
     category: "math",
     name: "Skapa arbetsblad om klockan",
     slug: "telling-time-worksheet-generator",

@@ -1,0 +1,21 @@
+{
+  "scope": "Panjang fokus teleskop (mm)",
+  "eyepiece": "Panjang fokus kanta mata (mm)",
+  "optional": "Pilihan",
+  "factor": "Faktor Barlow atau pengurang (×)",
+  "hint": "Biarkan kosong untuk 1×. Masukkan 2 untuk Barlow 2× atau 0.63 untuk pengurang 0.63×.",
+  "aperture": "Apertur teleskop (mm)",
+  "apparent": "Medan pandangan ketara kanta mata (°)",
+  "power": "Pembesaran",
+  "pupil": "Pupil keluar",
+  "field": "Anggaran medan pandangan sebenar",
+  "prompt": "Masukkan kedua-dua panjang fokus untuk mengira pembesaran.",
+  "more": "Tambahkan apertur untuk pupil keluar atau medan pandangan ketara untuk medan pandangan sebenar.",
+  "invalid": "Masukkan nombor yang lebih besar daripada sifar.",
+  "angle": "Masukkan sudut lebih besar daripada 0° dan kurang daripada 180°.",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin"
+}

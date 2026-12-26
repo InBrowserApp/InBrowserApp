@@ -1,0 +1,21 @@
+{
+  "scope": "Panjang fokus teleskop (mm)",
+  "eyepiece": "Panjang fokus lensa okuler (mm)",
+  "optional": "Opsional",
+  "factor": "Faktor Barlow atau pereduksi (×)",
+  "hint": "Kosongkan untuk 1×. Masukkan 2 untuk Barlow 2× atau 0,63 untuk pereduksi 0,63×.",
+  "aperture": "Apertur teleskop (mm)",
+  "apparent": "Medan pandang semu okuler (°)",
+  "power": "Perbesaran",
+  "pupil": "Pupil keluar",
+  "field": "Perkiraan medan pandang sebenarnya",
+  "prompt": "Masukkan kedua panjang fokus untuk menghitung perbesaran.",
+  "more": "Tambahkan apertur untuk pupil keluar atau medan pandang semu okuler untuk medan pandang sebenarnya.",
+  "invalid": "Masukkan angka lebih besar dari nol.",
+  "angle": "Masukkan sudut lebih besar dari 0° dan kurang dari 180°.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

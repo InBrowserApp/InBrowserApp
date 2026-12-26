@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tcx-viewer",
   },
   {
+    category: "science",
+    name: "Teleskop Büyütme Hesaplayıcısı",
+    slug: "telescope-magnification-calculator",
+  },
+  {
     category: "math",
     name: "Saat Okuma Çalışma Kâğıdı Oluşturucu",
     slug: "telling-time-worksheet-generator",
