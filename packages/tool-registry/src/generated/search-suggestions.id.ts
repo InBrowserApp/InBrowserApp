@@ -2203,6 +2203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "image",
+    name: "Kalkulator Guide Number Flash",
+    slug: "flash-guide-number-calculator",
+  },
+  {
     category: "text",
     name: "Pembuat Kartu Belajar",
     slug: "flashcard-maker",

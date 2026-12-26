@@ -447,6 +447,7 @@
     "@tool/fit-to-csv-converter": "workspace:*",
     "@tool/fit-viewer": "workspace:*",
     "@tool/fits-viewer": "workspace:*",
+    "@tool/flash-guide-number-calculator": "workspace:*",
     "@tool/flashcard-maker": "workspace:*",
     "@tool/flip-a-coin": "workspace:*",
     "@tool/flip-video": "workspace:*",

@@ -2203,6 +2203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "image",
+    name: "Kalkulator Nombor Panduan Denyar",
+    slug: "flash-guide-number-calculator",
+  },
+  {
     category: "text",
     name: "Penjana Kad Imbas",
     slug: "flashcard-maker",

@@ -40482,6 +40482,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "flash-guide-number-calculator",
+    language: "ar",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "de",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "en",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "es",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "fr",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "he",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "hi",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "id",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "it",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "ja",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "ko",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "ms",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "nl",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "no",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "pl",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "pt",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "ru",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "sv",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "th",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "tr",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "vi",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "flash-guide-number-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "flashcard-maker",
     language: "ar",
   },

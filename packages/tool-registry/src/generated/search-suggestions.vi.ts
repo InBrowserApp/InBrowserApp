@@ -2203,6 +2203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "image",
+    name: "Tính khoảng cách và khẩu độ theo GN đèn flash",
+    slug: "flash-guide-number-calculator",
+  },
+  {
     category: "text",
     name: "Công cụ tạo thẻ ghi nhớ",
     slug: "flashcard-maker",

@@ -2203,6 +2203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "image",
+    name: "Flaş Kılavuz Numarası Hesaplama",
+    slug: "flash-guide-number-calculator",
+  },
+  {
     category: "text",
     name: "Çalışma Kartı Oluşturucu",
     slug: "flashcard-maker",

@@ -2203,6 +2203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "image",
+    name: "Ledtalskalkylator för blixt",
+    slug: "flash-guide-number-calculator",
+  },
+  {
     category: "text",
     name: "Skapa flashkort",
     slug: "flashcard-maker",

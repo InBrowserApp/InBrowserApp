@@ -2203,6 +2203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "image",
+    name: "Richtgetalcalculator voor flitsers",
+    slug: "flash-guide-number-calculator",
+  },
+  {
     category: "text",
     name: "Flashcards maken",
     slug: "flashcard-maker",

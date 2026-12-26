@@ -2203,6 +2203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "image",
+    name: "플래시 가이드 넘버 계산기",
+    slug: "flash-guide-number-calculator",
+  },
+  {
     category: "text",
     name: "플래시카드 만들기",
     slug: "flashcard-maker",

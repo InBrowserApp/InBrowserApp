@@ -2203,6 +2203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "image",
+    name: "Calculadora del número guía del flash",
+    slug: "flash-guide-number-calculator",
+  },
+  {
     category: "text",
     name: "Creador de fichas de estudio",
     slug: "flashcard-maker",

@@ -2203,6 +2203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "image",
+    name: "حاسبة الرقم الدليلي للفلاش",
+    slug: "flash-guide-number-calculator",
+  },
+  {
     category: "text",
     name: "إنشاء بطاقات تعليمية",
     slug: "flashcard-maker",

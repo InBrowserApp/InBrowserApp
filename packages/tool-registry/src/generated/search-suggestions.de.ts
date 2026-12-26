@@ -2203,6 +2203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "image",
+    name: "Leitzahlrechner für manuelles Blitzen",
+    slug: "flash-guide-number-calculator",
+  },
+  {
     category: "text",
     name: "Karteikarten erstellen",
     slug: "flashcard-maker",

@@ -2203,6 +2203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "image",
+    name: "ストロボのガイドナンバー計算機",
+    slug: "flash-guide-number-calculator",
+  },
+  {
     category: "text",
     name: "フラッシュカード作成ツール",
     slug: "flashcard-maker",
