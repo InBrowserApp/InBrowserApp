@@ -1764,7 +1764,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
-    name: "Estrarre collegamenti Excel",
+    name: "Estrarre collegamenti ipertestuali da Excel",
     slug: "excel-hyperlink-extractor",
   },
   {

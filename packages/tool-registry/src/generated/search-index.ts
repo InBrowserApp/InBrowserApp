@@ -45847,7 +45847,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Extrae hipervínculos de libros de Excel con direcciones de celda y texto. Busca en XLSX o XLSM, copia destinos y exporta coincidencias en CSV.",
       },
       fr: {
-        name: "Extraire les liens Excel",
+        name: "Extraire les liens hypertextes d’Excel",
         description:
           "Extrayez les liens hypertextes de classeurs Excel avec adresses de cellule et texte. Recherchez dans XLSX ou XLSM, copiez les destinations et exportez en CSV.",
       },
@@ -45867,9 +45867,9 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Ekstrak hyperlink dari buku kerja Excel beserta alamat sel dan teks tautan. Cari XLSX atau XLSM, salin tujuan, dan ekspor CSV.",
       },
       it: {
-        name: "Estrarre collegamenti Excel",
+        name: "Estrarre collegamenti ipertestuali da Excel",
         description:
-          "Estrai collegamenti da cartelle Excel con indirizzi di cella e testo. Cerca in XLSX o XLSM, copia destinazioni ed esporta corrispondenze in CSV.",
+          "Trova i collegamenti ipertestuali nei file XLSX o XLSM. Copia le destinazioni o esporta in CSV il foglio, la cella, il testo e la destinazione di ogni link.",
       },
       ja: {
         name: "Excelハイパーリンク抽出",

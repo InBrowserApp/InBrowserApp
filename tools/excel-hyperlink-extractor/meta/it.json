@@ -1,4 +1,4 @@
 {
-  "name": "Estrarre collegamenti Excel",
-  "description": "Estrai collegamenti da cartelle Excel con indirizzi di cella e testo. Cerca in XLSX o XLSM, copia destinazioni ed esporta corrispondenze in CSV."
+  "name": "Estrarre collegamenti ipertestuali da Excel",
+  "description": "Trova i collegamenti ipertestuali nei file XLSX o XLSM. Copia le destinazioni o esporta in CSV il foglio, la cella, il testo e la destinazione di ogni link."
 }

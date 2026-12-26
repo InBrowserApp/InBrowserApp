@@ -1764,7 +1764,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
-    name: "Extraire les liens Excel",
+    name: "Extraire les liens hypertextes d’Excel",
     slug: "excel-hyperlink-extractor",
   },
   {
