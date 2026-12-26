@@ -5028,6 +5028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-generator",
   },
   {
+    category: "web",
+    name: "robots.txt 테스터",
+    slug: "robots-txt-tester",
+  },
+  {
     category: "finance",
     name: "투자수익률(ROI) 계산기",
     slug: "roi-calculator",

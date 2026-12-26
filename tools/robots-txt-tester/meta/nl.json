@@ -1,0 +1,4 @@
+{
+  "name": "robots.txt-tester",
+  "description": "Test een URL of pad met je robots.txt-bestand. Bekijk of een user-agent mag crawlen en welke regel geldt, met het regelnummer. Zonder verzoeken aan de site."
+}

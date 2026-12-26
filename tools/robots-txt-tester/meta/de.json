@@ -1,0 +1,4 @@
+{
+  "name": "robots.txt-Tester",
+  "description": "Teste eine URL oder einen Pfad anhand deiner robots.txt-Datei. Sieh, ob ein User-Agent crawlen darf und welche Regel mit welcher Zeilennummer gilt. Ohne Website-Anfragen."
+}

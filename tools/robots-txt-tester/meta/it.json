@@ -1,0 +1,4 @@
+{
+  "name": "Tester robots.txt",
+  "description": "Verifica un URL o un percorso rispetto al tuo file robots.txt. Scopri se la scansione è consentita per uno user agent e quale regola prevale, con il numero di riga. Nessuna richiesta al sito."
+}

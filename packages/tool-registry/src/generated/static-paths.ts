@@ -92462,6 +92462,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "robots-txt-tester",
+    language: "ar",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "de",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "en",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "es",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "fr",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "he",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "hi",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "id",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "it",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "ja",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "ko",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "ms",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "nl",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "no",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "pl",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "pt",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "ru",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "sv",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "th",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "tr",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "vi",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "zh-CN",
+  },
+  {
+    slug: "robots-txt-tester",
+    language: "zh-TW",
+  },
+  {
     slug: "roi-calculator",
     language: "ar",
   },

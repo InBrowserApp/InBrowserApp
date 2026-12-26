@@ -5028,6 +5028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-generator",
   },
   {
+    category: "web",
+    name: "robots.txt-testare",
+    slug: "robots-txt-tester",
+  },
+  {
     category: "finance",
     name: "Kalkylator för avkastning på investering (ROI)",
     slug: "roi-calculator",

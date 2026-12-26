@@ -1,0 +1,4 @@
+{
+  "name": "robots.txt Tester",
+  "description": "Test a URL or path against your robots.txt file. See whether crawling is allowed for a user agent and which rule wins, with the line number. No site requests."
+}

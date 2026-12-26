@@ -130676,6 +130676,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "robots-txt-tester",
+    category: "web",
+    icon: "search",
+    tags: [
+      "robots.txt tester",
+      "robots.txt checker",
+      "Googlebot",
+      "crawler",
+      "SEO",
+      "user-agent",
+      "allow",
+      "disallow",
+    ],
+    locales: {
+      ar: {
+        name: "اختبار robots.txt",
+        description:
+          "اختبر عنوان URL أو مسارًا مقابل ملف robots.txt لمعرفة ما إذا كان الزحف مسموحًا لبرنامج زحف والقاعدة الفائزة ورقم سطرها، دون إرسال طلبات إلى الموقع.",
+      },
+      de: {
+        name: "robots.txt-Tester",
+        description:
+          "Teste eine URL oder einen Pfad anhand deiner robots.txt-Datei. Sieh, ob ein User-Agent crawlen darf und welche Regel mit welcher Zeilennummer gilt. Ohne Website-Anfragen.",
+      },
+      en: {
+        name: "robots.txt Tester",
+        description:
+          "Test a URL or path against your robots.txt file. See whether crawling is allowed for a user agent and which rule wins, with the line number. No site requests.",
+      },
+      es: {
+        name: "Comprobador de robots.txt",
+        description:
+          "Comprueba una URL o ruta con tu archivo robots.txt. Consulta si un agente de usuario puede rastrearla y qué regla se aplica, con su número de línea. Sin solicitudes al sitio.",
+      },
+      fr: {
+        name: "Testeur robots.txt",
+        description:
+          "Testez une URL ou un chemin avec votre fichier robots.txt. Vérifiez si un agent utilisateur est autorisé à explorer la page et quelle règle s’applique, avec son numéro de ligne. Aucune requête au site.",
+      },
+      he: {
+        name: "בדיקת robots.txt",
+        description:
+          "בדיקת כתובת URL או נתיב מול קובץ robots.txt: האם הזחילה מותרת לסורק, איזה כלל קובע ומה מספר השורה שלו. ללא בקשות לאתר.",
+      },
+      hi: {
+        name: "robots.txt टेस्टर",
+        description:
+          "अपनी robots.txt फ़ाइल के विरुद्ध URL या पाथ जाँचें। देखें कि किसी क्रॉलर के लिए क्रॉलिंग की अनुमति है या नहीं और कौन-सा नियम किस लाइन पर लागू होता है। साइट को कोई अनुरोध नहीं भेजा जाता।",
+      },
+      id: {
+        name: "Penguji robots.txt",
+        description:
+          "Uji URL atau jalur terhadap file robots.txt. Lihat apakah crawling diizinkan untuk agen pengguna dan aturan yang berlaku beserta nomor barisnya. Tanpa mengirim permintaan ke situs.",
+      },
+      it: {
+        name: "Tester robots.txt",
+        description:
+          "Verifica un URL o un percorso rispetto al tuo file robots.txt. Scopri se la scansione è consentita per uno user agent e quale regola prevale, con il numero di riga. Nessuna richiesta al sito.",
+      },
+      ja: {
+        name: "robots.txt テスター",
+        description:
+          "robots.txt のルールに対して URL やパスをテスト。指定したユーザー エージェントのクロール可否と適用されるルール、行番号を確認できます。サイトへのリクエストは発生しません。",
+      },
+      ko: {
+        name: "robots.txt 테스터",
+        description:
+          "robots.txt 파일에 대해 URL 또는 경로를 테스트하세요. 사용자 에이전트의 크롤링 허용 여부와 적용되는 규칙 및 줄 번호를 확인합니다. 사이트에 요청을 보내지 않습니다.",
+      },
+      ms: {
+        name: "Penguji robots.txt",
+        description:
+          "Uji URL atau laluan terhadap fail robots.txt. Lihat sama ada perangkakan dibenarkan untuk ejen pengguna serta peraturan yang digunakan dan nombor barisnya. Tiada permintaan dihantar ke laman.",
+      },
+      nl: {
+        name: "robots.txt-tester",
+        description:
+          "Test een URL of pad met je robots.txt-bestand. Bekijk of een user-agent mag crawlen en welke regel geldt, met het regelnummer. Zonder verzoeken aan de site.",
+      },
+      no: {
+        name: "robots.txt-tester",
+        description:
+          "Test en URL eller bane mot robots.txt-filen din. Se om gjennomsøking er tillatt for en brukeragent, og hvilken regel som gjelder, med linjenummer. Ingen forespørsler til nettstedet.",
+      },
+      pl: {
+        name: "Tester robots.txt",
+        description:
+          "Sprawdź adres URL lub ścieżkę względem pliku robots.txt. Zobacz, czy robot może skanować stronę oraz która reguła i linia o tym decydują. Bez wysyłania żądań do witryny.",
+      },
+      pt: {
+        name: "Testador de robots.txt",
+        description:
+          "Teste um URL ou caminho com o seu arquivo robots.txt. Veja se o rastreamento é permitido para um agente de usuário e qual regra prevalece, com o número da linha. Sem solicitações ao site.",
+      },
+      ru: {
+        name: "Проверка robots.txt",
+        description:
+          "Проверьте URL или путь по файлу robots.txt: разрешено ли сканирование роботу, какое правило действует и на какой оно строке. Запросы к сайту не отправляются.",
+      },
+      sv: {
+        name: "robots.txt-testare",
+        description:
+          "Testa en webbadress eller sökväg mot din robots.txt-fil. Se om genomsökning är tillåten för en användaragent och vilken regel som gäller, med radnummer. Inga förfrågningar skickas till webbplatsen.",
+      },
+      th: {
+        name: "เครื่องมือทดสอบ robots.txt",
+        description:
+          "ทดสอบ URL หรือเส้นทางกับไฟล์ robots.txt เพื่อดูว่าอนุญาตให้ User-agent รวบรวมข้อมูลหรือไม่ และกฎใดมีผลพร้อมหมายเลขบรรทัด โดยไม่ส่งคำขอไปยังเว็บไซต์",
+      },
+      tr: {
+        name: "robots.txt Test Aracı",
+        description:
+          "Bir URL veya yolu robots.txt dosyanızla test edin. Bir tarayıcı için taramaya izin verilip verilmediğini ve geçerli kuralı satır numarasıyla görün. Siteye istek gönderilmez.",
+      },
+      vi: {
+        name: "Công cụ kiểm tra robots.txt",
+        description:
+          "Kiểm tra URL hoặc đường dẫn theo tệp robots.txt. Xem tác nhân người dùng có được phép thu thập dữ liệu không, quy tắc nào có hiệu lực và số dòng tương ứng. Không gửi yêu cầu tới trang web.",
+      },
+      "zh-CN": {
+        name: "robots.txt 测试工具",
+        description:
+          "针对 robots.txt 文件测试网址或路径，查看指定用户代理是否允许抓取、哪条规则生效及其行号。无需请求网站。",
+      },
+      "zh-TW": {
+        name: "robots.txt 測試工具",
+        description:
+          "使用 robots.txt 檔案測試網址或路徑，查看指定使用者代理程式是否允許檢索、哪條規則生效及其行號。無須向網站發出請求。",
+      },
+    },
+  },
+  {
     slug: "roi-calculator",
     category: "finance",
     icon: "chart-line",

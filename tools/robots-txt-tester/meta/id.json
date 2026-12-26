@@ -1,0 +1,4 @@
+{
+  "name": "Penguji robots.txt",
+  "description": "Uji URL atau jalur terhadap file robots.txt. Lihat apakah crawling diizinkan untuk agen pengguna dan aturan yang berlaku beserta nomor barisnya. Tanpa mengirim permintaan ke situs."
+}

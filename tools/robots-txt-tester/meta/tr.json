@@ -1,0 +1,4 @@
+{
+  "name": "robots.txt Test Aracı",
+  "description": "Bir URL veya yolu robots.txt dosyanızla test edin. Bir tarayıcı için taramaya izin verilip verilmediğini ve geçerli kuralı satır numarasıyla görün. Siteye istek gönderilmez."
+}

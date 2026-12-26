@@ -1,0 +1,4 @@
+{
+  "name": "robots.txt-testare",
+  "description": "Testa en webbadress eller sökväg mot din robots.txt-fil. Se om genomsökning är tillåten för en användaragent och vilken regel som gäller, med radnummer. Inga förfrågningar skickas till webbplatsen."
+}

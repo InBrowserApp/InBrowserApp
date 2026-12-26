@@ -1012,6 +1012,7 @@
     "@tool/ripemd320-hash-text-or-file": "workspace:*",
     "@tool/roas-calculator": "workspace:*",
     "@tool/robots-txt-generator": "workspace:*",
+    "@tool/robots-txt-tester": "workspace:*",
     "@tool/roi-calculator": "workspace:*",
     "@tool/roman-numeral-converter": "workspace:*",
     "@tool/roof-pitch-calculator": "workspace:*",
