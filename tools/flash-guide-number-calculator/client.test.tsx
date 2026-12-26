@@ -95,3 +95,30 @@ test("switches the known input and copies all eight power settings", async () =>
     screen.getByText("8 m", { selector: "td:last-child bdi" })
   ).toBeDefined()
 })
+
+test("output units never reinterpret a saved flash distance", async () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Calculator lang="en" messages={m} />)
+  const click = (name: string) =>
+    fireEvent.click(screen.getByRole("button", { name }))
+  click(m.aperture)
+  fireEvent.change(screen.getByLabelText(m.distance), {
+    target: { value: "5" },
+  })
+  click(m.distance)
+  fireEvent.change(screen.getByLabelText(m.distanceUnit), {
+    target: { value: "ft" },
+  })
+  expect(screen.getByText("26.25 ft")).toBeDefined()
+  click(m.aperture)
+  expect(screen.getByDisplayValue("5")).toBeDefined()
+  expect(screen.getByText("f/6.4")).toBeDefined()
+  click(m.copy)
+  await screen.findByText(m.copied)
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("Flash distance: 5 m")
+  )
+  click(m.distance)
+  expect(screen.getByText("26.25 ft")).toBeDefined()
+})

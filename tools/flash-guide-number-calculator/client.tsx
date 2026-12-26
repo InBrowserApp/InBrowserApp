@@ -10,6 +10,7 @@ import type english from "./messages/en.json"
 export type Messages = typeof english
 const panel = "grid min-w-0 gap-4 rounded-xl border p-4 sm:p-5"
 const action = "h-auto min-h-10 max-w-full whitespace-normal"
+const initial = { ...defaults, outputUnit: defaults.distanceUnit }
 export default function FlashGuideNumberCalculator({
   lang,
   messages: m,
@@ -19,17 +20,23 @@ export default function FlashGuideNumberCalculator({
 }) {
   const id = useId()
   const [input, set] = useState(example)
-  const [settings, change] = useState(defaults)
+  const [settings, change] = useState(initial)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const { find, gnUnit, distanceUnit } = settings
-  const { errors, known, rows } = calculate(input, settings, lang)
-  function unit(key: "gnUnit" | "distanceUnit") {
+  const { find, gnUnit } = settings
+  const distanceUnit =
+    find === "distance" ? settings.outputUnit : settings.distanceUnit
+  const { errors, known, rows } = calculate(
+    input,
+    { find, gnUnit, distanceUnit },
+    lang
+  )
+  function unit(key: "gnUnit" | "distanceUnit" | "outputUnit") {
     return (
       <select
         className="h-11 w-20 shrink-0 rounded-lg border border-input bg-background px-2 text-base focus-visible:ring-3 focus-visible:ring-ring/50 dark:scheme-dark"
         dir="ltr"
-        aria-label={m[key]}
+        aria-label={key === "gnUnit" ? m.gnUnit : m.distanceUnit}
         value={settings[key]}
         disabled={!ready}
         onChange={(e) => change({ ...settings, [key]: e.target.value })}
@@ -140,7 +147,7 @@ export default function FlashGuideNumberCalculator({
             className={action}
             onClick={() => {
               set(example)
-              change(defaults)
+              change(initial)
             }}
           >
             {m.example}
@@ -158,7 +165,7 @@ export default function FlashGuideNumberCalculator({
       <section className={panel + " bg-muted/30"}>
         <div className="flex items-center justify-between gap-2">
           <h2 className="font-medium">{m.title}</h2>
-          {find === "distance" && unit("distanceUnit")}
+          {find === "distance" && unit("outputUnit")}
         </div>
         {data ? (
           <>
