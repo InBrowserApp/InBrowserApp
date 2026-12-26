@@ -5518,6 +5518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "document",
+    name: "Penjana Senarai Kehadiran",
+    slug: "sign-in-sheet-generator",
+  },
+  {
     category: "pdf",
     name: "Tandatangani PDF",
     slug: "sign-pdf",

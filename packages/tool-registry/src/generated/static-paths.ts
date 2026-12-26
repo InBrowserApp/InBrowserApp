@@ -101478,6 +101478,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sign-in-sheet-generator",
+    language: "ar",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "de",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "en",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "es",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "fr",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "he",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "hi",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "id",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "it",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "ja",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "ko",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "ms",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "nl",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "no",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "pl",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "pt",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "ru",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "sv",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "th",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "tr",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "vi",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "sign-in-sheet-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "sign-pdf",
     language: "ar",
   },

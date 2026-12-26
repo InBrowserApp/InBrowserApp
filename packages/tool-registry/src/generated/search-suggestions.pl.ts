@@ -5518,6 +5518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "document",
+    name: "Generator listy obecności",
+    slug: "sign-in-sheet-generator",
+  },
+  {
     category: "pdf",
     name: "Podpisz PDF",
     slug: "sign-pdf",
