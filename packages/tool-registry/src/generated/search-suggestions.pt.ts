@@ -1498,6 +1498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "customer-churn-rate-calculator",
   },
   {
+    category: "finance",
+    name: "Calculadora de valor do tempo de vida do cliente (SaaS)",
+    slug: "customer-lifetime-value-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Otimizador de corte de chapas",
     slug: "cut-list-optimizer",

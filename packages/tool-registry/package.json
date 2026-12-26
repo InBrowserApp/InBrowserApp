@@ -306,6 +306,7 @@
     "@tool/curl-converter": "workspace:*",
     "@tool/current-network-time": "workspace:*",
     "@tool/customer-churn-rate-calculator": "workspace:*",
+    "@tool/customer-lifetime-value-calculator": "workspace:*",
     "@tool/cut-list-optimizer": "workspace:*",
     "@tool/cycling-power-zone-calculator": "workspace:*",
     "@tool/darts-scorer": "workspace:*",

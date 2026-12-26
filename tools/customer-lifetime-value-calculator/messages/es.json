@@ -1,0 +1,19 @@
+{
+  "monthly": "Ingresos mensuales por cliente",
+  "churn": "Cancelación mensual de clientes (%)",
+  "margin": "Margen bruto (%)",
+  "cac": "Coste de adquisición de clientes (opcional)",
+  "hint": "Usa la misma moneda para ingresos y adquisición.",
+  "ltv": "Beneficio bruto de vida (LTV)",
+  "months": "Meses pagados esperados",
+  "revenue": "Ingresos de vida",
+  "ratio": "Relación LTV/CAC",
+  "positive": "Introduce un importe mayor que cero.",
+  "churnError": "Introduce una tasa superior al 0 % y hasta el 100 %. Con cancelación cero no hay una vida finita.",
+  "marginError": "Introduce un porcentaje de 0 a 100.",
+  "reset": "Restablecer ejemplo",
+  "missing": "Introduce ingresos mensuales, cancelación y margen bruto.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

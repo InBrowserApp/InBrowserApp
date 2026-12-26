@@ -1,0 +1,19 @@
+{
+  "monthly": "Miesięczny przychód na klienta",
+  "churn": "Miesięczny churn klientów (%)",
+  "margin": "Marża brutto (%)",
+  "cac": "Koszt pozyskania klienta (opcjonalnie)",
+  "hint": "Użyj tej samej waluty dla przychodu i kosztu pozyskania.",
+  "ltv": "Zysk brutto w cyklu życia (LTV)",
+  "months": "Oczekiwana liczba płatnych miesięcy",
+  "revenue": "Przychód w cyklu życia",
+  "ratio": "Wskaźnik LTV/CAC",
+  "positive": "Wpisz kwotę większą od zera.",
+  "churnError": "Wpisz wskaźnik większy niż 0% i nie większy niż 100%. Zerowy churn nie daje skończonego czasu życia.",
+  "marginError": "Wpisz wartość procentową od 0 do 100.",
+  "reset": "Przywróć przykład",
+  "missing": "Wpisz miesięczny przychód, churn i marżę brutto, aby oszacować wartość życiową.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

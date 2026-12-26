@@ -1498,6 +1498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "customer-churn-rate-calculator",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณมูลค่าตลอดอายุลูกค้า (SaaS)",
+    slug: "customer-lifetime-value-calculator",
+  },
+  {
     category: "3d-cad",
     name: "เครื่องมือจัดผังตัดแผ่นไม้",
     slug: "cut-list-optimizer",

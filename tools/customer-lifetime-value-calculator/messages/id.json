@@ -1,0 +1,19 @@
+{
+  "monthly": "Pendapatan bulanan per pelanggan",
+  "churn": "Churn pelanggan bulanan (%)",
+  "margin": "Margin kotor (%)",
+  "cac": "Biaya akuisisi pelanggan (opsional)",
+  "hint": "Gunakan mata uang yang sama untuk pendapatan dan biaya akuisisi.",
+  "ltv": "Laba kotor seumur pelanggan (LTV)",
+  "months": "Perkiraan bulan berbayar",
+  "revenue": "Pendapatan seumur pelanggan",
+  "ratio": "Rasio LTV/CAC",
+  "positive": "Masukkan jumlah lebih dari nol.",
+  "churnError": "Masukkan tingkat di atas 0% hingga 100%. Churn nol tidak menghasilkan umur terbatas.",
+  "marginError": "Masukkan persentase dari 0 hingga 100.",
+  "reset": "Atur ulang contoh",
+  "missing": "Masukkan pendapatan bulanan, churn, dan margin kotor.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

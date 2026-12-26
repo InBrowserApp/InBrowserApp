@@ -392,6 +392,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "current-network-time": () => import("@tool/current-network-time/page"),
   "customer-churn-rate-calculator": () =>
     import("@tool/customer-churn-rate-calculator/page"),
+  "customer-lifetime-value-calculator": () =>
+    import("@tool/customer-lifetime-value-calculator/page"),
   "cut-list-optimizer": () => import("@tool/cut-list-optimizer/page"),
   "cycling-power-zone-calculator": () =>
     import("@tool/cycling-power-zone-calculator/page"),

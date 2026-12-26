@@ -1,0 +1,19 @@
+{
+  "monthly": "Månadsintäkt per kund",
+  "churn": "Månatligt kundbortfall (%)",
+  "margin": "Bruttomarginal (%)",
+  "cac": "Kundanskaffningskostnad (valfritt)",
+  "hint": "Använd samma valuta för intäkt och anskaffningskostnad.",
+  "ltv": "Bruttovinst under kundtiden (LTV)",
+  "months": "Förväntade betalda månader",
+  "revenue": "Intäkt under kundtiden",
+  "ratio": "LTV/CAC-kvot",
+  "positive": "Ange ett belopp större än noll.",
+  "churnError": "Ange en andel över 0 % och högst 100 %. Noll bortfall ger ingen ändlig livstid.",
+  "marginError": "Ange en procentsats från 0 till 100.",
+  "reset": "Återställ exempel",
+  "missing": "Ange månadsintäkt, kundbortfall och bruttomarginal.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

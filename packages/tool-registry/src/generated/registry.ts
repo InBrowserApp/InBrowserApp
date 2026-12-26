@@ -40236,6 +40236,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "customer-lifetime-value-calculator",
+    category: "finance",
+    icon: "coins",
+    tags: [
+      "customer lifetime value",
+      "CLV",
+      "LTV to CAC ratio",
+      "SaaS",
+      "subscription revenue",
+      "gross profit",
+      "monthly churn",
+      "ARPA",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة القيمة الدائمة للعميل للاشتراكات",
+        description:
+          "قدّر القيمة الدائمة للعميل والأشهر المدفوعة والإيرادات من معدل تسرب العملاء الشهري وهامش الربح الإجمالي، وأضف تكلفة الاكتساب لمقارنة LTV/CAC.",
+      },
+      de: {
+        name: "Customer-Lifetime-Value-Rechner (SaaS)",
+        description:
+          "Schätze Kundenwert, bezahlte Monate und Lebenszeitumsatz aus monatlicher Abwanderung und Bruttomarge. Ergänze Akquisekosten für das LTV/CAC-Verhältnis.",
+      },
+      en: {
+        name: "Customer Lifetime Value Calculator (SaaS)",
+        description:
+          "Estimate customer lifetime value (LTV), paid months and lifetime revenue from monthly churn and gross margin. Add acquisition cost to see your LTV/CAC ratio.",
+      },
+      es: {
+        name: "Calculadora de valor de vida del cliente (SaaS)",
+        description:
+          "Estima el valor de vida, los meses pagados y los ingresos por cliente a partir de la cancelación mensual y el margen bruto. Añade el coste de adquisición para ver LTV/CAC.",
+      },
+      fr: {
+        name: "Calculateur de valeur vie client (SaaS)",
+        description:
+          "Estimez la valeur vie, les mois payés et le chiffre d’affaires par client à partir du churn mensuel et de la marge brute. Ajoutez le coût d’acquisition pour obtenir le ratio LTV/CAC.",
+      },
+      he: {
+        name: "מחשבון ערך חיי לקוח למנויים",
+        description:
+          "העריכו ערך חיי לקוח, חודשי תשלום והכנסה לפי נטישה חודשית ושיעור רווח גולמי. הוסיפו עלות רכישה להשוואת LTV/CAC.",
+      },
+      hi: {
+        name: "ग्राहक जीवनकाल मूल्य कैलकुलेटर (SaaS)",
+        description:
+          "मासिक ग्राहक छोड़ने की दर और सकल मार्जिन से ग्राहक जीवनकाल मूल्य, भुगतान वाले महीने और आय का अनुमान लगाएँ। CAC जोड़कर LTV/CAC देखें।",
+      },
+      id: {
+        name: "Kalkulator Nilai Umur Pelanggan (SaaS)",
+        description:
+          "Perkirakan nilai umur pelanggan, bulan berbayar, dan pendapatan dari churn bulanan dan margin kotor. Tambahkan biaya akuisisi untuk rasio LTV/CAC.",
+      },
+      it: {
+        name: "Calcolatore del valore del cliente nel tempo (SaaS)",
+        description:
+          "Stima valore del cliente, mesi pagati e ricavi complessivi da churn mensile e margine lordo. Aggiungi il costo di acquisizione per vedere il rapporto LTV/CAC.",
+      },
+      ja: {
+        name: "顧客生涯価値計算ツール（SaaS）",
+        description:
+          "月次解約率と粗利益率から顧客生涯価値（LTV）、有料継続月数、生涯売上を推定します。顧客獲得コストを加えるとLTV/CAC比も確認できます。",
+      },
+      ko: {
+        name: "고객 생애 가치 계산기 (SaaS)",
+        description:
+          "월 고객 이탈률과 매출총이익률로 고객 생애 가치(LTV), 유료 개월 수와 생애 매출을 추정합니다. 고객 획득 비용을 추가해 LTV/CAC 비율을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nilai Sepanjang Hayat Pelanggan (SaaS)",
+        description:
+          "Anggarkan nilai pelanggan, bulan berbayar dan hasil sepanjang hayat daripada kadar pelanggan keluar bulanan dan margin kasar. Tambah kos pemerolehan untuk nisbah LTV/CAC.",
+      },
+      nl: {
+        name: "Customer lifetime value berekenen (SaaS)",
+        description:
+          "Schat klantwaarde, betaalde maanden en omzet over de klantrelatie uit maandelijkse churn en brutomarge. Voeg acquisitiekosten toe voor de LTV/CAC-verhouding.",
+      },
+      no: {
+        name: "Kundens livstidsverdi-kalkulator (SaaS)",
+        description:
+          "Beregn anslått kundeverdi, betalte måneder og inntekt over kundeforholdet fra månedlig kundefrafall og bruttomargin. Legg til anskaffelseskostnad for LTV/CAC.",
+      },
+      pl: {
+        name: "Kalkulator wartości życiowej klienta (SaaS)",
+        description:
+          "Oszacuj wartość życiową klienta (LTV), liczbę płatnych miesięcy i przychód na podstawie miesięcznego churnu i marży brutto. Dodaj koszt pozyskania, aby zobaczyć wskaźnik LTV/CAC.",
+      },
+      pt: {
+        name: "Calculadora de valor do tempo de vida do cliente (SaaS)",
+        description:
+          "Estime o LTV, os meses pagos e a receita por cliente a partir do churn mensal e da margem bruta. Adicione o custo de aquisição para ver a relação LTV/CAC.",
+      },
+      ru: {
+        name: "Калькулятор пожизненной ценности клиента (SaaS)",
+        description:
+          "Оцените пожизненную ценность клиента (LTV), месяцы оплаты и выручку по месячному оттоку и валовой марже. Добавьте стоимость привлечения, чтобы узнать отношение LTV/CAC.",
+      },
+      sv: {
+        name: "Kundlivstidsvärde-kalkylator (SaaS)",
+        description:
+          "Uppskatta kundens livstidsvärde, betalda månader och livstidsintäkt från månatligt kundbortfall och bruttomarginal. Lägg till anskaffningskostnad för LTV/CAC.",
+      },
+      th: {
+        name: "เครื่องคำนวณมูลค่าตลอดอายุลูกค้า (SaaS)",
+        description:
+          "ประมาณมูลค่าตลอดอายุลูกค้า จำนวนเดือนที่ชำระ และรายได้จากอัตราลูกค้ายกเลิกรายเดือนและอัตรากำไรขั้นต้น เพิ่มต้นทุนหาลูกค้าเพื่อดู LTV/CAC",
+      },
+      tr: {
+        name: "Müşteri Yaşam Boyu Değeri Hesaplayıcı (SaaS)",
+        description:
+          "Aylık müşteri kaybı ve brüt kâr marjından müşteri yaşam boyu değerini (LTV), ücretli ayları ve yaşam boyu geliri tahmin edin. LTV/CAC oranını görmek için müşteri edinme maliyetini ekleyin.",
+      },
+      vi: {
+        name: "Công cụ tính giá trị vòng đời khách hàng (SaaS)",
+        description:
+          "Ước tính giá trị vòng đời, số tháng trả phí và doanh thu từ tỷ lệ rời bỏ hằng tháng và biên lợi nhuận gộp. Thêm chi phí thu hút để xem LTV/CAC.",
+      },
+      "zh-CN": {
+        name: "客户终身价值计算器（SaaS）",
+        description:
+          "根据月客户流失率和毛利率估算客户终身价值（LTV）、付费月数及终身收入。添加获客成本可查看 LTV/CAC 比率。",
+      },
+      "zh-TW": {
+        name: "客戶終身價值計算機（SaaS）",
+        description:
+          "根據每月客戶流失率和毛利率估算客戶終身價值（LTV）、付費月數及終身收入。加入獲客成本可查看 LTV/CAC 比率。",
+      },
+    },
+    relatedTools: [
+      "customer-churn-rate-calculator",
+      "gross-margin-markup-calculator",
+      "cpc-cpa-calculator",
+      "roas-calculator",
+    ],
+  },
+  {
     slug: "cut-list-optimizer",
     category: "3d-cad",
     secondaryCategories: ["diagram"],
@@ -221290,6 +221428,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "cpc-cpa-calculator",
       "roas-calculator",
       "weighted-average-calculator",
+    ],
+  },
+  "customer-lifetime-value-calculator": {
+    slug: "customer-lifetime-value-calculator",
+    category: "finance",
+    icon: "coins",
+    tags: [
+      "customer lifetime value",
+      "CLV",
+      "LTV to CAC ratio",
+      "SaaS",
+      "subscription revenue",
+      "gross profit",
+      "monthly churn",
+      "ARPA",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة القيمة الدائمة للعميل للاشتراكات",
+        description:
+          "قدّر القيمة الدائمة للعميل والأشهر المدفوعة والإيرادات من معدل تسرب العملاء الشهري وهامش الربح الإجمالي، وأضف تكلفة الاكتساب لمقارنة LTV/CAC.",
+      },
+      de: {
+        name: "Customer-Lifetime-Value-Rechner (SaaS)",
+        description:
+          "Schätze Kundenwert, bezahlte Monate und Lebenszeitumsatz aus monatlicher Abwanderung und Bruttomarge. Ergänze Akquisekosten für das LTV/CAC-Verhältnis.",
+      },
+      en: {
+        name: "Customer Lifetime Value Calculator (SaaS)",
+        description:
+          "Estimate customer lifetime value (LTV), paid months and lifetime revenue from monthly churn and gross margin. Add acquisition cost to see your LTV/CAC ratio.",
+      },
+      es: {
+        name: "Calculadora de valor de vida del cliente (SaaS)",
+        description:
+          "Estima el valor de vida, los meses pagados y los ingresos por cliente a partir de la cancelación mensual y el margen bruto. Añade el coste de adquisición para ver LTV/CAC.",
+      },
+      fr: {
+        name: "Calculateur de valeur vie client (SaaS)",
+        description:
+          "Estimez la valeur vie, les mois payés et le chiffre d’affaires par client à partir du churn mensuel et de la marge brute. Ajoutez le coût d’acquisition pour obtenir le ratio LTV/CAC.",
+      },
+      he: {
+        name: "מחשבון ערך חיי לקוח למנויים",
+        description:
+          "העריכו ערך חיי לקוח, חודשי תשלום והכנסה לפי נטישה חודשית ושיעור רווח גולמי. הוסיפו עלות רכישה להשוואת LTV/CAC.",
+      },
+      hi: {
+        name: "ग्राहक जीवनकाल मूल्य कैलकुलेटर (SaaS)",
+        description:
+          "मासिक ग्राहक छोड़ने की दर और सकल मार्जिन से ग्राहक जीवनकाल मूल्य, भुगतान वाले महीने और आय का अनुमान लगाएँ। CAC जोड़कर LTV/CAC देखें।",
+      },
+      id: {
+        name: "Kalkulator Nilai Umur Pelanggan (SaaS)",
+        description:
+          "Perkirakan nilai umur pelanggan, bulan berbayar, dan pendapatan dari churn bulanan dan margin kotor. Tambahkan biaya akuisisi untuk rasio LTV/CAC.",
+      },
+      it: {
+        name: "Calcolatore del valore del cliente nel tempo (SaaS)",
+        description:
+          "Stima valore del cliente, mesi pagati e ricavi complessivi da churn mensile e margine lordo. Aggiungi il costo di acquisizione per vedere il rapporto LTV/CAC.",
+      },
+      ja: {
+        name: "顧客生涯価値計算ツール（SaaS）",
+        description:
+          "月次解約率と粗利益率から顧客生涯価値（LTV）、有料継続月数、生涯売上を推定します。顧客獲得コストを加えるとLTV/CAC比も確認できます。",
+      },
+      ko: {
+        name: "고객 생애 가치 계산기 (SaaS)",
+        description:
+          "월 고객 이탈률과 매출총이익률로 고객 생애 가치(LTV), 유료 개월 수와 생애 매출을 추정합니다. 고객 획득 비용을 추가해 LTV/CAC 비율을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nilai Sepanjang Hayat Pelanggan (SaaS)",
+        description:
+          "Anggarkan nilai pelanggan, bulan berbayar dan hasil sepanjang hayat daripada kadar pelanggan keluar bulanan dan margin kasar. Tambah kos pemerolehan untuk nisbah LTV/CAC.",
+      },
+      nl: {
+        name: "Customer lifetime value berekenen (SaaS)",
+        description:
+          "Schat klantwaarde, betaalde maanden en omzet over de klantrelatie uit maandelijkse churn en brutomarge. Voeg acquisitiekosten toe voor de LTV/CAC-verhouding.",
+      },
+      no: {
+        name: "Kundens livstidsverdi-kalkulator (SaaS)",
+        description:
+          "Beregn anslått kundeverdi, betalte måneder og inntekt over kundeforholdet fra månedlig kundefrafall og bruttomargin. Legg til anskaffelseskostnad for LTV/CAC.",
+      },
+      pl: {
+        name: "Kalkulator wartości życiowej klienta (SaaS)",
+        description:
+          "Oszacuj wartość życiową klienta (LTV), liczbę płatnych miesięcy i przychód na podstawie miesięcznego churnu i marży brutto. Dodaj koszt pozyskania, aby zobaczyć wskaźnik LTV/CAC.",
+      },
+      pt: {
+        name: "Calculadora de valor do tempo de vida do cliente (SaaS)",
+        description:
+          "Estime o LTV, os meses pagos e a receita por cliente a partir do churn mensal e da margem bruta. Adicione o custo de aquisição para ver a relação LTV/CAC.",
+      },
+      ru: {
+        name: "Калькулятор пожизненной ценности клиента (SaaS)",
+        description:
+          "Оцените пожизненную ценность клиента (LTV), месяцы оплаты и выручку по месячному оттоку и валовой марже. Добавьте стоимость привлечения, чтобы узнать отношение LTV/CAC.",
+      },
+      sv: {
+        name: "Kundlivstidsvärde-kalkylator (SaaS)",
+        description:
+          "Uppskatta kundens livstidsvärde, betalda månader och livstidsintäkt från månatligt kundbortfall och bruttomarginal. Lägg till anskaffningskostnad för LTV/CAC.",
+      },
+      th: {
+        name: "เครื่องคำนวณมูลค่าตลอดอายุลูกค้า (SaaS)",
+        description:
+          "ประมาณมูลค่าตลอดอายุลูกค้า จำนวนเดือนที่ชำระ และรายได้จากอัตราลูกค้ายกเลิกรายเดือนและอัตรากำไรขั้นต้น เพิ่มต้นทุนหาลูกค้าเพื่อดู LTV/CAC",
+      },
+      tr: {
+        name: "Müşteri Yaşam Boyu Değeri Hesaplayıcı (SaaS)",
+        description:
+          "Aylık müşteri kaybı ve brüt kâr marjından müşteri yaşam boyu değerini (LTV), ücretli ayları ve yaşam boyu geliri tahmin edin. LTV/CAC oranını görmek için müşteri edinme maliyetini ekleyin.",
+      },
+      vi: {
+        name: "Công cụ tính giá trị vòng đời khách hàng (SaaS)",
+        description:
+          "Ước tính giá trị vòng đời, số tháng trả phí và doanh thu từ tỷ lệ rời bỏ hằng tháng và biên lợi nhuận gộp. Thêm chi phí thu hút để xem LTV/CAC.",
+      },
+      "zh-CN": {
+        name: "客户终身价值计算器（SaaS）",
+        description:
+          "根据月客户流失率和毛利率估算客户终身价值（LTV）、付费月数及终身收入。添加获客成本可查看 LTV/CAC 比率。",
+      },
+      "zh-TW": {
+        name: "客戶終身價值計算機（SaaS）",
+        description:
+          "根據每月客戶流失率和毛利率估算客戶終身價值（LTV）、付費月數及終身收入。加入獲客成本可查看 LTV/CAC 比率。",
+      },
+    },
+    relatedTools: [
+      "customer-churn-rate-calculator",
+      "gross-margin-markup-calculator",
+      "cpc-cpa-calculator",
+      "roas-calculator",
     ],
   },
   "cut-list-optimizer": {
