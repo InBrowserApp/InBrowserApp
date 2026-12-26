@@ -8,7 +8,7 @@ Untuk batas **panjang 2 m dan lebar 1.2 m**, dengan jarak tanaman 30 cm dan jara
 - Bahagikan 120 cm dengan 40 cm untuk mendapat **3 baris**.
 - Darabkan 6 dengan 3 untuk mendapat **18 tanaman**.
 
-Tukar panjang dan lebar supaya baris melintasi batas. Kini setiap lima baris mengandungi empat tanaman, menjadikan **20 tanaman** dalam kawasan yang sama. Biarkan jarak baris kosong untuk grid segi empat sama.
+Tukar panjang dan lebar supaya baris melintasi batas. Kini terdapat lima baris dengan empat tanaman setiap baris, jadi jumlahnya **20 tanaman** dalam kawasan yang sama. Biarkan jarak baris kosong untuk grid segi empat sama.
 
 ## Di manakah tanaman pertama patut diletakkan?
 
