@@ -6,7 +6,7 @@ import { example } from "../example"
 
 test("keeps account boundaries, split details, original dates and signed amounts", async () => {
   const text =
-    "!Option:AutoSwitch\r!Type:Cat\rNTravel\r^\r" +
+    "!Option:AutoSwitch\r!Type:Cat\rNTravel\r^\r!Clear:AutoSwitch\r" +
     example.replaceAll("\n", "\r\n") +
     "\n!Account\nNCard\n^\n!Type:CCard\nD03/04'25\nU-1.234,56\nP=1+2\nM@abc\nL[Cash]\nN123\nCX\nAOne\nATwo\n^"
   const rows = parseQif(text)
@@ -99,4 +99,17 @@ test("limits account names to the following section even when lists intervene", 
       { account: "" },
     ])
   }
+})
+
+test("account directories cannot label transactions before or after AutoSwitch ends", () => {
+  const directory = "!Option:AutoSwitch\n!Account\nNChecking\n^\nNCard\n^\n"
+  const bank = "!Type:Bank\nD1\nT42\n^\n"
+  for (const boundary of ["", "!Clear:AutoSwitch\n"]) {
+    expect(parseQif(directory + boundary + bank)).toMatchObject([
+      { account: "" },
+    ])
+  }
+  expect(
+    parseQif(directory + "!Clear:AutoSwitch\n!Account\nNNew\n^\n" + bank)
+  ).toMatchObject([{ account: "New" }])
 })

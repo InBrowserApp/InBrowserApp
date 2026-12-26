@@ -31,6 +31,7 @@ export function parseQif(text: string): Transaction[] | Problem {
   const rows: Transaction[] = []
   let section = ""
   let account = ""
+  let accountList = false
   let expanded = 0
   let record = new Map<string, string>()
   let address: string[] = []
@@ -42,8 +43,14 @@ export function parseQif(text: string): Transaction[] | Problem {
     if (line.length > 32767) return "limit"
     if (line.startsWith("!")) {
       if (record.size || address.length || splits.length) return "invalid"
-      if (/^!(?:option|clear):/i.test(line)) continue
       const header = line.toLowerCase()
+      // AutoSwitch lists define available accounts, not transaction ownership.
+      if (header === "!option:autoswitch" || header === "!clear:autoswitch") {
+        accountList = header === "!option:autoswitch"
+        account = ""
+        section = ""
+        continue
+      }
       if (header === "!account") {
         account = ""
         section = "account"
@@ -62,7 +69,7 @@ export function parseQif(text: string): Transaction[] | Problem {
     if (!section) return "invalid"
     if (line === "^") {
       if (section === "account") {
-        account = record.get("N") ?? ""
+        account = accountList ? "" : (record.get("N") ?? "")
       } else {
         const date = record.get("D")
         const amount = record.get("T") || record.get("U")
