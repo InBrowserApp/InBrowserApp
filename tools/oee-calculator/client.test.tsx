@@ -91,3 +91,30 @@ test("copies the shift results and clears stale values before restoring the samp
   click(m.example)
   expect(screen.getByText("76%")).toBeDefined()
 })
+
+test("distinguishes one reject in 30,000 from a perfect shift on screen and in copies", async () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Calculator lang="en" messages={m} />)
+  for (const [label, value] of [
+    [m.planned, "500"],
+    [m.stop, "0"],
+    [m.cycle, "1"],
+    [m.total, "30000"],
+    [m.rejects, "1"],
+  ] as const) {
+    fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  }
+  expect(screen.getAllByText("99.997%")).toHaveLength(2)
+  expect(screen.getAllByText("100%")).toHaveLength(2)
+  fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  await screen.findByText(m.copied)
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("Overall equipment effectiveness: 99.997%")
+  )
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("Quality: 99.997%")
+  )
+  fireEvent.change(screen.getByLabelText(m.rejects), { target: { value: "0" } })
+  expect(screen.getAllByText("100%")).toHaveLength(4)
+})

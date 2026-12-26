@@ -80,7 +80,12 @@ export default function OEECalculator({
     return new Intl.NumberFormat(lang, {
       style,
       unit: "minute",
-      maximumFractionDigits: Math.max(2, -value.e),
+      // A nonzero loss must remain visible even just below 100%.
+      maximumFractionDigits: Math.max(
+        2,
+        -value.e,
+        style === "percent" ? -value.minus(1).e - 2 : 0
+      ),
     }).format(value.toString() as `${number}`)
   }
   const factors = ["availability", "performance", "quality"] as const
