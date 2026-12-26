@@ -1,0 +1,4 @@
+{
+  "name": "Tính hiệu suất thiết bị tổng thể (OEE)",
+  "description": "Tính OEE, tỷ lệ sẵn sàng, hiệu suất và tỷ lệ chất lượng từ dữ liệu ca sản xuất. So sánh thời gian tổn thất do dừng máy, giảm tốc độ và sản phẩm lỗi theo phút."
+}

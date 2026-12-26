@@ -4163,6 +4163,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "odt-viewer",
   },
   {
+    category: "math",
+    name: "設備綜合效率（OEE）計算機",
+    slug: "oee-calculator",
+  },
+  {
     category: "document",
     name: "OFD 發票資訊擷取",
     slug: "ofd-invoice-extractor",

@@ -4163,6 +4163,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "odt-viewer",
   },
   {
+    category: "math",
+    name: "설비종합효율(OEE) 계산기",
+    slug: "oee-calculator",
+  },
+  {
     category: "document",
     name: "OFD 파피아오(중국 세금계산서) 정보 추출",
     slug: "ofd-invoice-extractor",

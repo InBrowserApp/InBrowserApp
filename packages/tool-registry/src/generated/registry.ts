@@ -111379,6 +111379,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["odt-to-pdf-converter"],
   },
   {
+    slug: "oee-calculator",
+    category: "math",
+    icon: "cog",
+    tags: [
+      "OEE calculator",
+      "overall equipment effectiveness",
+      "manufacturing",
+      "downtime",
+      "ideal cycle time",
+      "availability",
+      "performance",
+      "quality loss",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الفعالية الإجمالية للمعدات (OEE)",
+        description:
+          "احسب الفعالية الإجمالية للمعدات والتوافر والأداء والجودة من بيانات الوردية. قارن بالدقائق خسائر التوقف وانخفاض السرعة وعيوب الإنتاج.",
+      },
+      de: {
+        name: "OEE-Rechner",
+        description:
+          "Berechne die Gesamtanlageneffektivität (OEE) aus Schichtdaten. Vergleiche die Zeitverluste durch Stillstand, geringere Geschwindigkeit und fehlerhafte Teile.",
+      },
+      en: {
+        name: "OEE Calculator",
+        description:
+          "Calculate overall equipment effectiveness (OEE), availability, performance and quality from shift data. Compare downtime, speed and quality losses in minutes.",
+      },
+      es: {
+        name: "Calculadora de OEE",
+        description:
+          "Calcula el OEE, la disponibilidad, el rendimiento y la calidad por turno. Compara los minutos perdidos por paradas, menor velocidad y defectos.",
+      },
+      fr: {
+        name: "Calculateur de TRS (OEE)",
+        description:
+          "Calculez le taux de rendement synthétique par poste. Comparez en minutes les pertes dues aux arrêts, aux ralentissements et aux défauts.",
+      },
+      he: {
+        name: "מחשבון יעילות ציוד כוללת (OEE)",
+        description:
+          "חשבו את יעילות הציוד הכוללת, הזמינות, הביצועים והאיכות לפי נתוני המשמרת. השוו כמה דקות אבדו בגלל עצירות, ירידה במהירות ופגמים.",
+      },
+      hi: {
+        name: "OEE कैलकुलेटर",
+        description:
+          "शिफ़्ट के आँकड़ों से समग्र उपकरण प्रभावशीलता (OEE), उपलब्धता, प्रदर्शन और गुणवत्ता निकालें। मशीन रुकने, गति घटने और खराब उत्पादों से हुए नुकसान की तुलना मिनटों में करें।",
+      },
+      id: {
+        name: "Kalkulator OEE",
+        description:
+          "Hitung efektivitas peralatan secara keseluruhan (OEE), ketersediaan, kinerja, dan kualitas per sif. Bandingkan kerugian akibat mesin berhenti, penurunan kecepatan, dan cacat dalam menit.",
+      },
+      it: {
+        name: "Calcolatore OEE",
+        description:
+          "Calcola l’OEE, disponibilità, prestazioni e qualità per turno. Confronta i minuti persi per fermi, rallentamenti e difetti.",
+      },
+      ja: {
+        name: "設備総合効率（OEE）計算機",
+        description:
+          "シフトの実績から設備総合効率（OEE）、時間稼働率、性能稼働率、良品率を計算。停止、速度低下、不良によるロスを分単位で比較できます。",
+      },
+      ko: {
+        name: "설비종합효율(OEE) 계산기",
+        description:
+          "교대조별 생산 실적으로 설비종합효율(OEE), 시간가동률, 성능가동률, 양품률을 계산하세요. 정지, 속도 저하, 불량에 따른 손실을 분 단위로 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator OEE",
+        description:
+          "Kira keberkesanan keseluruhan peralatan (OEE), ketersediaan, prestasi dan kualiti mengikut syif. Bandingkan kehilangan masa akibat mesin berhenti, kelajuan berkurang dan kecacatan dalam minit.",
+      },
+      nl: {
+        name: "OEE-calculator",
+        description:
+          "Bereken de OEE, beschikbaarheid, prestatie en kwaliteit per ploegendienst. Vergelijk de tijd die je verliest door stilstand, lagere snelheid en afkeur.",
+      },
+      no: {
+        name: "OEE-kalkulator",
+        description:
+          "Beregn total utstyrseffektivitet, tilgjengelighet, ytelse og kvalitet for et skift. Sammenlign tap i minutter på grunn av stopp, lavere hastighet og feil.",
+      },
+      pl: {
+        name: "Kalkulator OEE",
+        description:
+          "Oblicz całkowitą efektywność wyposażenia (OEE), dostępność, wydajność i jakość na podstawie danych ze zmiany. Porównaj straty czasu z powodu przestojów, spadku prędkości i wad.",
+      },
+      pt: {
+        name: "Calculadora de OEE",
+        description:
+          "Calcule o OEE, a disponibilidade, a performance e a qualidade por turno. Compare as perdas por paradas, velocidade e defeitos em minutos.",
+      },
+      ru: {
+        name: "Калькулятор OEE",
+        description:
+          "Рассчитайте общую эффективность оборудования (OEE), доступность, производительность и качество за смену. Сравните потери от простоев, снижения скорости и брака в минутах.",
+      },
+      sv: {
+        name: "TAK- och OEE-kalkylator",
+        description:
+          "Beräkna TAK (OEE), tillgänglighet, anläggningsutnyttjande och kvalitet för ett skift. Jämför förluster på grund av stopp, lägre takt och fel i minuter.",
+      },
+      th: {
+        name: "เครื่องคำนวณ OEE",
+        description:
+          "คำนวณประสิทธิผลโดยรวมของเครื่องจักร (OEE) อัตราการเดินเครื่อง ประสิทธิภาพการเดินเครื่อง และอัตราคุณภาพจากข้อมูลรายกะ เปรียบเทียบเวลาสูญเสียเป็นนาที",
+      },
+      tr: {
+        name: "OEE Hesaplama",
+        description:
+          "Vardiya verileriyle toplam ekipman etkinliğini (OEE), kullanılabilirliği, performansı ve kaliteyi hesaplayın. Duruş, hız ve kalite kayıplarını dakika bazında karşılaştırın.",
+      },
+      vi: {
+        name: "Tính hiệu suất thiết bị tổng thể (OEE)",
+        description:
+          "Tính OEE, tỷ lệ sẵn sàng, hiệu suất và tỷ lệ chất lượng từ dữ liệu ca sản xuất. So sánh thời gian tổn thất do dừng máy, giảm tốc độ và sản phẩm lỗi theo phút.",
+      },
+      "zh-CN": {
+        name: "设备综合效率（OEE）计算器",
+        description:
+          "根据班次数据计算设备综合效率（OEE）、时间开动率、性能开动率和合格品率，按分钟比较停机、降速和质量损失。",
+      },
+      "zh-TW": {
+        name: "設備綜合效率（OEE）計算機",
+        description:
+          "依班別資料計算設備綜合效率（OEE）、時間稼動率、性能稼動率和良率，以分鐘比較停機、降速和品質損失。",
+      },
+    },
+    relatedTools: [
+      "work-hours-calculator",
+      "weighted-average-calculator",
+      "pareto-chart-maker",
+      "rotating-shift-schedule-generator",
+    ],
+  },
+  {
     slug: "ofd-invoice-extractor",
     category: "document",
     secondaryCategories: ["finance"],
@@ -291047,6 +291185,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["odt"],
     relatedTools: ["odt-to-pdf-converter"],
+  },
+  "oee-calculator": {
+    slug: "oee-calculator",
+    category: "math",
+    icon: "cog",
+    tags: [
+      "OEE calculator",
+      "overall equipment effectiveness",
+      "manufacturing",
+      "downtime",
+      "ideal cycle time",
+      "availability",
+      "performance",
+      "quality loss",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الفعالية الإجمالية للمعدات (OEE)",
+        description:
+          "احسب الفعالية الإجمالية للمعدات والتوافر والأداء والجودة من بيانات الوردية. قارن بالدقائق خسائر التوقف وانخفاض السرعة وعيوب الإنتاج.",
+      },
+      de: {
+        name: "OEE-Rechner",
+        description:
+          "Berechne die Gesamtanlageneffektivität (OEE) aus Schichtdaten. Vergleiche die Zeitverluste durch Stillstand, geringere Geschwindigkeit und fehlerhafte Teile.",
+      },
+      en: {
+        name: "OEE Calculator",
+        description:
+          "Calculate overall equipment effectiveness (OEE), availability, performance and quality from shift data. Compare downtime, speed and quality losses in minutes.",
+      },
+      es: {
+        name: "Calculadora de OEE",
+        description:
+          "Calcula el OEE, la disponibilidad, el rendimiento y la calidad por turno. Compara los minutos perdidos por paradas, menor velocidad y defectos.",
+      },
+      fr: {
+        name: "Calculateur de TRS (OEE)",
+        description:
+          "Calculez le taux de rendement synthétique par poste. Comparez en minutes les pertes dues aux arrêts, aux ralentissements et aux défauts.",
+      },
+      he: {
+        name: "מחשבון יעילות ציוד כוללת (OEE)",
+        description:
+          "חשבו את יעילות הציוד הכוללת, הזמינות, הביצועים והאיכות לפי נתוני המשמרת. השוו כמה דקות אבדו בגלל עצירות, ירידה במהירות ופגמים.",
+      },
+      hi: {
+        name: "OEE कैलकुलेटर",
+        description:
+          "शिफ़्ट के आँकड़ों से समग्र उपकरण प्रभावशीलता (OEE), उपलब्धता, प्रदर्शन और गुणवत्ता निकालें। मशीन रुकने, गति घटने और खराब उत्पादों से हुए नुकसान की तुलना मिनटों में करें।",
+      },
+      id: {
+        name: "Kalkulator OEE",
+        description:
+          "Hitung efektivitas peralatan secara keseluruhan (OEE), ketersediaan, kinerja, dan kualitas per sif. Bandingkan kerugian akibat mesin berhenti, penurunan kecepatan, dan cacat dalam menit.",
+      },
+      it: {
+        name: "Calcolatore OEE",
+        description:
+          "Calcola l’OEE, disponibilità, prestazioni e qualità per turno. Confronta i minuti persi per fermi, rallentamenti e difetti.",
+      },
+      ja: {
+        name: "設備総合効率（OEE）計算機",
+        description:
+          "シフトの実績から設備総合効率（OEE）、時間稼働率、性能稼働率、良品率を計算。停止、速度低下、不良によるロスを分単位で比較できます。",
+      },
+      ko: {
+        name: "설비종합효율(OEE) 계산기",
+        description:
+          "교대조별 생산 실적으로 설비종합효율(OEE), 시간가동률, 성능가동률, 양품률을 계산하세요. 정지, 속도 저하, 불량에 따른 손실을 분 단위로 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator OEE",
+        description:
+          "Kira keberkesanan keseluruhan peralatan (OEE), ketersediaan, prestasi dan kualiti mengikut syif. Bandingkan kehilangan masa akibat mesin berhenti, kelajuan berkurang dan kecacatan dalam minit.",
+      },
+      nl: {
+        name: "OEE-calculator",
+        description:
+          "Bereken de OEE, beschikbaarheid, prestatie en kwaliteit per ploegendienst. Vergelijk de tijd die je verliest door stilstand, lagere snelheid en afkeur.",
+      },
+      no: {
+        name: "OEE-kalkulator",
+        description:
+          "Beregn total utstyrseffektivitet, tilgjengelighet, ytelse og kvalitet for et skift. Sammenlign tap i minutter på grunn av stopp, lavere hastighet og feil.",
+      },
+      pl: {
+        name: "Kalkulator OEE",
+        description:
+          "Oblicz całkowitą efektywność wyposażenia (OEE), dostępność, wydajność i jakość na podstawie danych ze zmiany. Porównaj straty czasu z powodu przestojów, spadku prędkości i wad.",
+      },
+      pt: {
+        name: "Calculadora de OEE",
+        description:
+          "Calcule o OEE, a disponibilidade, a performance e a qualidade por turno. Compare as perdas por paradas, velocidade e defeitos em minutos.",
+      },
+      ru: {
+        name: "Калькулятор OEE",
+        description:
+          "Рассчитайте общую эффективность оборудования (OEE), доступность, производительность и качество за смену. Сравните потери от простоев, снижения скорости и брака в минутах.",
+      },
+      sv: {
+        name: "TAK- och OEE-kalkylator",
+        description:
+          "Beräkna TAK (OEE), tillgänglighet, anläggningsutnyttjande och kvalitet för ett skift. Jämför förluster på grund av stopp, lägre takt och fel i minuter.",
+      },
+      th: {
+        name: "เครื่องคำนวณ OEE",
+        description:
+          "คำนวณประสิทธิผลโดยรวมของเครื่องจักร (OEE) อัตราการเดินเครื่อง ประสิทธิภาพการเดินเครื่อง และอัตราคุณภาพจากข้อมูลรายกะ เปรียบเทียบเวลาสูญเสียเป็นนาที",
+      },
+      tr: {
+        name: "OEE Hesaplama",
+        description:
+          "Vardiya verileriyle toplam ekipman etkinliğini (OEE), kullanılabilirliği, performansı ve kaliteyi hesaplayın. Duruş, hız ve kalite kayıplarını dakika bazında karşılaştırın.",
+      },
+      vi: {
+        name: "Tính hiệu suất thiết bị tổng thể (OEE)",
+        description:
+          "Tính OEE, tỷ lệ sẵn sàng, hiệu suất và tỷ lệ chất lượng từ dữ liệu ca sản xuất. So sánh thời gian tổn thất do dừng máy, giảm tốc độ và sản phẩm lỗi theo phút.",
+      },
+      "zh-CN": {
+        name: "设备综合效率（OEE）计算器",
+        description:
+          "根据班次数据计算设备综合效率（OEE）、时间开动率、性能开动率和合格品率，按分钟比较停机、降速和质量损失。",
+      },
+      "zh-TW": {
+        name: "設備綜合效率（OEE）計算機",
+        description:
+          "依班別資料計算設備綜合效率（OEE）、時間稼動率、性能稼動率和良率，以分鐘比較停機、降速和品質損失。",
+      },
+    },
+    relatedTools: [
+      "work-hours-calculator",
+      "weighted-average-calculator",
+      "pareto-chart-maker",
+      "rotating-shift-schedule-generator",
+    ],
   },
   "ofd-invoice-extractor": {
     slug: "ofd-invoice-extractor",

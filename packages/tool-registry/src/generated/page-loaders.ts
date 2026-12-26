@@ -1051,6 +1051,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "odt-docx-converter": () => import("@tool/odt-docx-converter/page"),
   "odt-to-pdf-converter": () => import("@tool/odt-to-pdf-converter/page"),
   "odt-viewer": () => import("@tool/odt-viewer/page"),
+  "oee-calculator": () => import("@tool/oee-calculator/page"),
   "ofd-invoice-extractor": () => import("@tool/ofd-invoice-extractor/page"),
   "ofd-to-pdf-converter": () => import("@tool/ofd-to-pdf-converter/page"),
   "ofd-viewer": () => import("@tool/ofd-viewer/page"),
