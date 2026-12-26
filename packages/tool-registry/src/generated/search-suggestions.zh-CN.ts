@@ -1723,6 +1723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "env-converter",
   },
   {
+    category: "document",
+    name: "信封打印工具",
+    slug: "envelope-printer",
+  },
+  {
     category: "geo",
     name: "EPSG 坐标转换器",
     slug: "epsg-coordinate-transformer",

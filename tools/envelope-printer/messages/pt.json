@@ -1,0 +1,14 @@
+{
+  "addresses": "Endereços",
+  "to": "Endereço do destinatário",
+  "from": "Endereço do remetente (opcional)",
+  "placeholder": "Nome completo\nRua e número\nCidade e código postal",
+  "size": "Tamanho do envelope",
+  "font": "Tamanho da letra do endereço de destino",
+  "preview": "Pré-visualização de impressão",
+  "print": "Imprimir envelope",
+  "hint": "Selecione o tamanho do envelope e imprima em 100%, sem margens. Desative cabeçalhos e rodapés.",
+  "overflow": "O endereço não cabe. Encurte as linhas longas ou escolha um envelope maior.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo"
+}

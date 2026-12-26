@@ -1723,6 +1723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "env-converter",
   },
   {
+    category: "document",
+    name: "Pencetak Amplop",
+    slug: "envelope-printer",
+  },
+  {
     category: "geo",
     name: "Transformasi Koordinat EPSG",
     slug: "epsg-coordinate-transformer",

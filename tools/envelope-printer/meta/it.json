@@ -1,0 +1,4 @@
+{
+  "name": "Stampa buste",
+  "description": "Stampa gli indirizzi del destinatario e del mittente su buste DL, C5, C6 o US #10. Controlla l’anteprima, regola la dimensione del testo e stampa o salva un PDF nel browser."
+}

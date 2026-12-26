@@ -1,0 +1,14 @@
+{
+  "addresses": "Adresy",
+  "to": "Adres odbiorcy",
+  "from": "Adres nadawcy (opcjonalnie)",
+  "placeholder": "Imię i nazwisko\nUlica i numer domu\nKod pocztowy i miejscowość",
+  "size": "Rozmiar koperty",
+  "font": "Rozmiar tekstu adresu odbiorcy",
+  "preview": "Podgląd wydruku",
+  "print": "Drukuj kopertę",
+  "hint": "Wybierz odpowiedni rozmiar koperty i drukuj w skali 100%, bez marginesów. Wyłącz nagłówki i stopki.",
+  "overflow": "Adres się nie mieści. Skróć długie wiersze lub wybierz większą kopertę.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład"
+}

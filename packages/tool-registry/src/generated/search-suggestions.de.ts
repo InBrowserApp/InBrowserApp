@@ -1723,6 +1723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "env-converter",
   },
   {
+    category: "document",
+    name: "Briefumschläge bedrucken",
+    slug: "envelope-printer",
+  },
+  {
     category: "geo",
     name: "EPSG-Koordinatentransformation",
     slug: "epsg-coordinate-transformer",

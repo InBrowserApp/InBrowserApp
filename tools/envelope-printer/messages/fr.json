@@ -1,0 +1,14 @@
+{
+  "addresses": "Adresses",
+  "to": "Adresse du destinataire",
+  "from": "Adresse de l’expéditeur (facultatif)",
+  "placeholder": "Nom complet\nNuméro et rue\nCode postal et ville",
+  "size": "Format de l’enveloppe",
+  "font": "Taille du texte de l’adresse de destination",
+  "preview": "Aperçu avant impression",
+  "print": "Imprimer l’enveloppe",
+  "hint": "Choisissez le format correspondant et imprimez à 100 % sans marges. Désactivez les en-têtes et pieds de page.",
+  "overflow": "Cette adresse ne tient pas. Raccourcissez les lignes longues ou choisissez une enveloppe plus grande.",
+  "clear": "Effacer",
+  "example": "Charger un exemple"
+}

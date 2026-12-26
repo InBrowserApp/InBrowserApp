@@ -1723,6 +1723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "env-converter",
   },
   {
+    category: "document",
+    name: "הדפסת כתובות על מעטפות",
+    slug: "envelope-printer",
+  },
+  {
     category: "geo",
     name: "ממיר קואורדינטות EPSG",
     slug: "epsg-coordinate-transformer",

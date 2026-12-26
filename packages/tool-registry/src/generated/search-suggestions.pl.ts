@@ -1723,6 +1723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "env-converter",
   },
   {
+    category: "document",
+    name: "Drukowanie adresów na kopertach",
+    slug: "envelope-printer",
+  },
+  {
     category: "geo",
     name: "Transformacja współrzędnych EPSG",
     slug: "epsg-coordinate-transformer",

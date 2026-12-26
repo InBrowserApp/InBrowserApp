@@ -1,0 +1,14 @@
+{
+  "addresses": "Adressen",
+  "to": "Empfängeradresse",
+  "from": "Absenderadresse (optional)",
+  "placeholder": "Vollständiger Name\nStraße und Hausnummer\nPostleitzahl und Ort",
+  "size": "Umschlagformat",
+  "font": "Schriftgröße der Empfängeradresse",
+  "preview": "Druckvorschau",
+  "print": "Umschlag drucken",
+  "hint": "Wähle das passende Umschlagformat und drucke mit 100 % ohne Ränder. Schalte Kopf- und Fußzeilen aus.",
+  "overflow": "Diese Adresse passt nicht. Kürze lange Zeilen oder wähle einen größeren Umschlag.",
+  "clear": "Leeren",
+  "example": "Beispiel laden"
+}

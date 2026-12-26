@@ -1723,6 +1723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "env-converter",
   },
   {
+    category: "document",
+    name: "طباعة العناوين على المغلفات",
+    slug: "envelope-printer",
+  },
+  {
     category: "geo",
     name: "محوّل إحداثيات EPSG",
     slug: "epsg-coordinate-transformer",

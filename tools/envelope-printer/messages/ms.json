@@ -1,0 +1,14 @@
+{
+  "addresses": "Alamat",
+  "to": "Alamat penerima",
+  "from": "Alamat pengirim (pilihan)",
+  "placeholder": "Nama penuh\nAlamat jalan\nBandar dan poskod",
+  "size": "Saiz sampul surat",
+  "font": "Saiz teks penerima",
+  "preview": "Pratonton cetakan",
+  "print": "Cetak sampul surat",
+  "hint": "Pilih saiz sampul surat yang sepadan dan cetak pada 100% tanpa margin. Matikan pengepala dan pengaki.",
+  "overflow": "Alamat tidak muat. Pendekkan baris yang panjang atau pilih sampul surat yang lebih besar.",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh"
+}

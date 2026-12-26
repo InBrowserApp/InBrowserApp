@@ -1723,6 +1723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "env-converter",
   },
   {
+    category: "document",
+    name: "Zarf üzerine adres yazdırma",
+    slug: "envelope-printer",
+  },
+  {
     category: "geo",
     name: "EPSG Koordinat Dönüştürücü",
     slug: "epsg-coordinate-transformer",

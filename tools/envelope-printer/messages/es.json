@@ -1,0 +1,14 @@
+{
+  "addresses": "Direcciones",
+  "to": "Dirección del destinatario",
+  "from": "Dirección del remitente (opcional)",
+  "placeholder": "Nombre completo\nCalle y número\nCódigo postal y ciudad",
+  "size": "Tamaño del sobre",
+  "font": "Tamaño de letra de la dirección de destino",
+  "preview": "Vista previa de impresión",
+  "print": "Imprimir sobre",
+  "hint": "Selecciona el tamaño del sobre e imprime al 100 % sin márgenes. Desactiva los encabezados y pies de página.",
+  "overflow": "La dirección no cabe. Acorta las líneas largas o elige un sobre más grande.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo"
+}
