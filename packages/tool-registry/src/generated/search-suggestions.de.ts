@@ -4229,7 +4229,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Einfaktorielle ANOVA-Rechner",
+    name: "Rechner für einfaktorielle ANOVA",
     slug: "one-way-anova-calculator",
   },
   {

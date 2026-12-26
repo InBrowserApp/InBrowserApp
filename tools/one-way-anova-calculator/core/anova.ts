@@ -62,7 +62,11 @@ export function analyze(text: string, lang: string) {
     between += count * delta * delta
     return {
       count,
-      mean: sum.div(count).toNumber(),
+      // Allow four extra places for division by up to 10,000 and six for rounding.
+      mean: sum
+        .div(count)
+        .toDecimalPlaces(sum.dp() + 10)
+        .toFixed(),
       sd: Math.sqrt(ss / (count - 1)),
     }
   })

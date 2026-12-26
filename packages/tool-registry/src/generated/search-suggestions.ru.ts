@@ -4229,7 +4229,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Калькулятор однофакторного ANOVA",
+    name: "Однофакторный дисперсионный анализ (ANOVA)",
     slug: "one-way-anova-calculator",
   },
   {

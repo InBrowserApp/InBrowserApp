@@ -1,4 +1,5 @@
-import { afterEach, expect, it } from "vitest"
+import { example } from "./core/anova"
+import { afterEach, expect, it, vi } from "vitest"
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import Client from "./client"
 import m from "./messages/en.json"
@@ -31,4 +32,26 @@ it("shows the sample, clears stale tables and guides input", () => {
   expect(status.textContent).toContain("< 1E-12")
   fireEvent.click(screen.getByText(m.clear))
   expect(status.textContent).toBe(m.empty)
+})
+
+it("retains distinct large group means in the results and copied table", async () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  try {
+    render(<Client lang="en" messages={m} />)
+    const base = 10n ** 30n
+    const input = example.replace(/\d/g, (d) => String(base + BigInt(d)))
+    fireEvent.change(screen.getByLabelText(m.input), {
+      target: { value: input },
+    })
+    fireEvent.click(screen.getByText(m.copy))
+    await screen.findByText(m.copied)
+    for (const delta of [2n, 4n, 6n]) {
+      const mean = (base + delta).toLocaleString("en")
+      screen.getByText(mean)
+      expect(writeText).toHaveBeenCalledWith(expect.stringContaining(mean))
+    }
+  } finally {
+    vi.unstubAllGlobals()
+  }
 })

@@ -113184,7 +113184,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "قارن متوسطات المجموعات المستقلة بتحليل التباين أحادي الاتجاه. الصق الأعمدة للحصول على إحصائية F والقيمة الاحتمالية ومربع إيتا وجدول ANOVA وملخصات المجموعات.",
       },
       de: {
-        name: "Einfaktorielle ANOVA-Rechner",
+        name: "Rechner für einfaktorielle ANOVA",
         description:
           "Vergleichen Sie unabhängige Gruppenmittelwerte mit einer einfaktoriellen ANOVA. Fügen Sie Spalten ein, um F-Wert, p-Wert, Eta-Quadrat, ANOVA-Tabelle und Gruppenzusammenfassungen zu erhalten.",
       },
@@ -113259,7 +113259,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Compare médias de grupos independentes com uma ANOVA de um fator. Cole colunas para obter a estatística F, o valor p, eta quadrado, a tabela ANOVA e resumos dos grupos.",
       },
       ru: {
-        name: "Калькулятор однофакторного ANOVA",
+        name: "Однофакторный дисперсионный анализ (ANOVA)",
         description:
           "Сравните средние независимых групп с помощью однофакторного дисперсионного анализа. Вставьте столбцы, чтобы получить статистику F, p-значение, эта-квадрат, таблицу ANOVA и сводки по группам.",
       },
@@ -294102,7 +294102,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "قارن متوسطات المجموعات المستقلة بتحليل التباين أحادي الاتجاه. الصق الأعمدة للحصول على إحصائية F والقيمة الاحتمالية ومربع إيتا وجدول ANOVA وملخصات المجموعات.",
       },
       de: {
-        name: "Einfaktorielle ANOVA-Rechner",
+        name: "Rechner für einfaktorielle ANOVA",
         description:
           "Vergleichen Sie unabhängige Gruppenmittelwerte mit einer einfaktoriellen ANOVA. Fügen Sie Spalten ein, um F-Wert, p-Wert, Eta-Quadrat, ANOVA-Tabelle und Gruppenzusammenfassungen zu erhalten.",
       },
@@ -294177,7 +294177,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Compare médias de grupos independentes com uma ANOVA de um fator. Cole colunas para obter a estatística F, o valor p, eta quadrado, a tabela ANOVA e resumos dos grupos.",
       },
       ru: {
-        name: "Калькулятор однофакторного ANOVA",
+        name: "Однофакторный дисперсионный анализ (ANOVA)",
         description:
           "Сравните средние независимых групп с помощью однофакторного дисперсионного анализа. Вставьте столбцы, чтобы получить статистику F, p-значение, эта-квадрат, таблицу ANOVA и сводки по группам.",
       },

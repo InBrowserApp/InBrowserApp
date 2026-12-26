@@ -1,3 +1,4 @@
+/// <reference lib="es2023.intl" />
 import { useId, useRef, useState, useCallback } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -174,6 +175,7 @@ function report(
   m: Messages,
   lang: string
 ) {
+  const means = new Intl.NumberFormat(lang, { maximumFractionDigits: 41 })
   const format = new Intl.NumberFormat(lang, { maximumSignificantDigits: 6 })
   const scientific = new Intl.NumberFormat(lang, {
     notation: "scientific",
@@ -212,7 +214,7 @@ function report(
       rows: r.summary.map(({ count, mean, sd }, i) => [
         show(i + 1),
         show(count),
-        mean.toLocaleString(lang, { maximumSignificantDigits: 15 }),
+        means.format(mean as `${number}`),
         show(sd),
       ]),
     },

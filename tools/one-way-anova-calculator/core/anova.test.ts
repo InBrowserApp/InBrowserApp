@@ -19,9 +19,9 @@ it("preserves gaps and unequal group sizes when pasting from a localized spreads
   const result = analyze("１,５\t2,5\t\r\n\n\t4,5\t7,5\n3,5\t3,5\t9,5", "de")
   expect(result).toMatchObject({
     summary: [
-      { count: 2, mean: 2.5, sd: Math.SQRT2 },
-      { count: 3, mean: 3.5, sd: 1 },
-      { count: 2, mean: 8.5, sd: Math.SQRT2 },
+      { count: 2, mean: "2.5", sd: Math.SQRT2 },
+      { count: 3, mean: "3.5", sd: 1 },
+      { count: 2, mean: "8.5", sd: Math.SQRT2 },
     ],
     df1: 2,
     df2: 4,
