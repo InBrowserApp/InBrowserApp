@@ -2,7 +2,7 @@
   "batch": "Rincian batch",
   "count": "Jumlah lilin",
   "fill": "Berat isi per lilin",
-  "hint": "Gunakan satuan berat gram atau ons (oz), tanpa wadah. Hasil menggunakan satuan yang sama.",
+  "hint": "Gunakan satuan berat gram atau ounce (oz), tanpa wadah. Hasil menggunakan satuan yang sama.",
   "rate": "Minyak pewangi (%)",
   "basis": "Dasar persentase",
   "waxBasis": "Berat wax",

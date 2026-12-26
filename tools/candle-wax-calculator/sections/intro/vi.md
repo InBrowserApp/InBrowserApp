@@ -2,7 +2,7 @@
 
 Dùng tổng khối lượng sáp và dầu thơm trong một cây nến hoàn thành. Ví dụ, nếu hũ đã rót nến nặng 320 g, còn hũ rỗng và các bộ phận khác nặng 140 g, hãy nhập **180 g**. Dung tích hũ tính bằng mililit hoặc ounce chất lỏng là thể tích; không thể suy ra khối lượng phần nến nếu không biết khối lượng riêng của hỗn hợp.
 
-Nhân khối lượng phần nến trong mỗi hũ với số lượng. Sáu cây nến, mỗi cây 180 g, cần **1.080 g** hỗn hợp hoàn thành. Công cụ giả định chỉ có sáp và dầu thơm, đồng thời tính cả mẻ trước khi làm tròn. Khi cân chung, hãy dùng cột cả mẻ.
+Nhân khối lượng hỗn hợp mỗi cây nến với số lượng nến. Sáu cây nến, mỗi cây 180 g, cần **1.080 g** hỗn hợp hoàn thành. Công cụ giả định chỉ có sáp và dầu thơm, đồng thời tính cả mẻ trước khi làm tròn. Khi cân chung, hãy dùng cột cả mẻ.
 
 ## Tỷ lệ hương tính theo sáp hay tổng khối lượng?
 

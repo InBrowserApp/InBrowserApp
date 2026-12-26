@@ -1,7 +1,7 @@
 {
   "batch": "Thông tin mẻ nến",
   "count": "Số lượng nến",
-  "fill": "Khối lượng phần nến trong mỗi hũ",
+  "fill": "Khối lượng hỗn hợp mỗi cây nến",
   "hint": "Dùng đơn vị khối lượng gam hoặc ounce, không tính hũ. Kết quả dùng cùng đơn vị.",
   "rate": "Dầu thơm (%)",
   "basis": "Cơ sở tính phần trăm",
