@@ -43,6 +43,22 @@ test("accepts localized digits and rejects fractional counts or nonpositive rati
   })
   expect(run({ capacity: "1,000" }).result).toBeUndefined()
 })
+test("changing capacity units can add digits without invalidating the value", () => {
+  const capacity = "123456789012345678901234"
+  const pack = run({ capacity, unit: "Ah" })
+  expect(pack.otherCapacity).toBe(capacity + "000")
+  const back = run({ capacity: pack.otherCapacity })
+  expect(back.otherCapacity).toBe(capacity)
+  expect(back.result).toEqual(pack.result)
+  const tiny = run({ capacity: "0." + "0".repeat(21) + "1" })
+  expect(tiny.result).toBeDefined()
+  expect(run({ capacity: tiny.otherCapacity, unit: "Ah" }).result).toEqual(
+    tiny.result
+  )
+  expect(run({ capacity: "9".repeat(30), unit: "Ah" }).errors.capacity).toBe(
+    "positive"
+  )
+})
 test("converts capacity in place, hides invalid or oversized diagrams, and resets", () => {
   const { container } = render(<Tool lang="en" messages={messages} />)
   const group = screen.getByLabelText(messages.series)
@@ -51,6 +67,7 @@ test("converts capacity in place, hides invalid or oversized diagrams, and reset
     fireEvent.change(target, { target: { value } })
   const cells = () => container.querySelectorAll("span.rounded-full").length
   expect(cells()).toBe(30)
+  change(unit, "Ah")
   change(unit, "Ah")
   expect(screen.getByLabelText<HTMLInputElement>(messages.capacity).value).toBe(
     "3"

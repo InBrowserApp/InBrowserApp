@@ -110,7 +110,10 @@ export default function BatteryPackCalculator({
                       onChange={(e) =>
                         set({
                           ...input,
-                          capacity: otherCapacity,
+                          capacity:
+                            e.target.value === input.unit
+                              ? input.capacity
+                              : otherCapacity,
                           unit: e.target.value as InputValues["unit"],
                         })
                       }
@@ -173,7 +176,7 @@ export default function BatteryPackCalculator({
                 ))}
               </div>
             )}
-            <dl className="divide-y">
+            <dl aria-live="polite" aria-atomic="true" className="divide-y">
               {ratings.map((key) => (
                 <div key={key} className={bar + " py-2"}>
                   <dt className="text-sm text-muted-foreground">{m[key]}</dt>

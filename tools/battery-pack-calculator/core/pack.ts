@@ -13,12 +13,17 @@ export function calculate(input: InputValues, lang: string) {
       .replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
     if (!raw) return
     const parsed =
-      raw.length <= 24 && !/e/i.test(raw)
+      raw.length <= (key === "capacity" ? 32 : 24) && !/e/i.test(raw)
         ? parseDecimalText(raw, lang === "th" ? "th-u-nu-thai" : lang, {
             allowGrouping: false,
           })
         : null
-    const n = parsed?.kind === "valid" ? new D(parsed.value) : null
+    let n = parsed?.kind === "valid" ? new D(parsed.value) : null
+    // Bound capacity in Ah so switching units never invalidates a displayed value.
+    if (n && key === "capacity") {
+      if (input.unit === "mAh") n = n.div(1000)
+      if (n.toFixed().length > 28) n = null
+    }
     const count = key === "series" || key === "parallel"
     if (n?.gt(0) && (!count || n.isInteger())) return n
     errors[key] = count ? "whole" : "positive"
@@ -36,12 +41,12 @@ export function calculate(input: InputValues, lang: string) {
     return format(n.toFixed() as `${number}`)
   }
   const otherCapacity = capacity
-    ? display(capacity.mul(input.unit === "mAh" ? "0.001" : 1000))
+    ? display(input.unit === "mAh" ? capacity : capacity.mul(1000))
     : input.capacity
   const state = { errors, otherCapacity }
   if (!voltage || !capacity || !s || !p) return { ...state, result: undefined }
   const volts = voltage.mul(s)
-  const ah = capacity.mul(p).div(input.unit === "mAh" ? 1000 : 1)
+  const ah = capacity.mul(p)
   return {
     ...state,
     result: {
