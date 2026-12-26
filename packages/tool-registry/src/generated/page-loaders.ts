@@ -141,6 +141,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/bcrypt-hash-password-verifier/page"),
   "bibliography-converter": () => import("@tool/bibliography-converter/page"),
   "bic-swift-validator": () => import("@tool/bic-swift-validator/page"),
+  "bike-gear-calculator": () => import("@tool/bike-gear-calculator/page"),
   "bilingual-subtitle-merger": () =>
     import("@tool/bilingual-subtitle-merger/page"),
   "bill-splitter": () => import("@tool/bill-splitter/page"),

@@ -116,6 +116,7 @@
     "@tool/bcrypt-hash-password-verifier": "workspace:*",
     "@tool/bibliography-converter": "workspace:*",
     "@tool/bic-swift-validator": "workspace:*",
+    "@tool/bike-gear-calculator": "workspace:*",
     "@tool/bilingual-subtitle-merger": "workspace:*",
     "@tool/bill-splitter": "workspace:*",
     "@tool/bin-cue-player": "workspace:*",
