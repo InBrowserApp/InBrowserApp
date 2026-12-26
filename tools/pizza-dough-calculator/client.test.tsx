@@ -97,6 +97,7 @@ test("preserves diameter edits while toggling and restores defaults on reset", (
   )
   edit(/New diameter/, "-1")
   expect(screen.getByRole("alert").textContent).toBe(m.positive)
+  expect(screen.queryByText(m.note)).toBeNull()
   fireEvent.click(toggle)
   expect(screen.getByText("4 × 250 g")).toBeTruthy()
   fireEvent.click(toggle)
@@ -117,4 +118,10 @@ test("copies complete quantities in reading order on RTL pages", async () => {
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining("\u20664 × 250 g\u2069")
   )
+})
+
+test("normalizes negative zero and rounds half a hundredth up", () => {
+  expect(
+    calc({ ball: "250.005", oil: "-0", yeast: "-0.00" }).result
+  ).toMatchObject({ ball: "250.01", total: "1,000.02", oil: "0", yeast: "0" })
 })

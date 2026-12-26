@@ -69,13 +69,12 @@ export function calculate(plan: Plan, resize: boolean, lang: string) {
   const denominator = area.times(
     hydration.plus(salt).plus(yeast).plus(oil).plus(100)
   )
-  const format = new Intl.NumberFormat(lang, { maximumFractionDigits: 12 })
+  const format = new Intl.NumberFormat(lang, { maximumFractionDigits: 2 })
+  const small = new Intl.NumberFormat(lang, { maximumSignificantDigits: 3 })
   function grams(weight: Decimal) {
-    if (weight.lt(0.1))
-      return weight
-        .toNumber()
-        .toLocaleString(lang, { maximumSignificantDigits: 3 })
-    return format.format(weight.toDP(2).toFixed() as `${number}`)
+    return (weight.lt(0.1) ? small : format).format(
+      weight.toFixed() as `${number}`
+    )
   }
   const ingredient = (percent: Decimal | number) =>
     grams(batch.times(percent).div(denominator))

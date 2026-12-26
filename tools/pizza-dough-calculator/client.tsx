@@ -166,9 +166,11 @@ export default function PizzaDoughCalculator({
           copiedLabel={m.copied}
           failedLabel={m.failed}
         />
-        <p className="text-sm text-muted-foreground">
-          {result || Object.keys(errors).length ? m.note : m.prompt}
-        </p>
+        {!Object.keys(errors).length && (
+          <p className="text-sm text-muted-foreground">
+            {result ? m.note : m.prompt}
+          </p>
+        )}
       </div>
     </div>
   )
