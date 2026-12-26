@@ -5959,6 +5959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "जल कठोरता कन्वर्टर",
+    slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
     name: "वाट से एम्पीयर कैलकुलेटर",
     slug: "watts-to-amps-calculator",
   },

@@ -154771,6 +154771,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "water-hardness-converter",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "water hardness converter",
+      "ppm to dH",
+      "grains per gallon",
+      "gpg",
+      "CaCO3",
+      "mmol/L",
+      "water softener",
+      "dishwasher",
+      "general hardness",
+    ],
+    locales: {
+      ar: {
+        name: "محول عسر الماء",
+        description:
+          "حوّل عسر الماء بين mg/L كمكافئ CaCO₃ وppm و°dH و°fH و°Clark والحبات لكل جالون أمريكي وmmol/L. طابق تقرير الماء مع جدول غسالة الصحون أو منقي الماء.",
+      },
+      de: {
+        name: "Wasserhärte umrechnen",
+        description:
+          "Wasserhärte zwischen °dH, °fH, °Clark, mmol/L, mg/L CaCO₃, ppm und US gpg umrechnen. So finden Sie den passenden Wert für Spülmaschine oder Enthärtungsanlage.",
+      },
+      en: {
+        name: "Water Hardness Converter",
+        description:
+          "Convert water hardness between mg/L as CaCO₃, ppm, °dH, °fH, °Clark, US grains per gallon and mmol/L. Match a water report to your dishwasher or softener chart.",
+      },
+      es: {
+        name: "Conversor de dureza del agua",
+        description:
+          "Convierte la dureza del agua entre mg/L como CaCO₃, ppm, °dH, °fH, °Clark, granos por galón estadounidense y mmol/L. Compara un análisis de agua con la tabla del lavavajillas o descalcificador.",
+      },
+      fr: {
+        name: "Convertisseur de dureté de l’eau",
+        description:
+          "Convertissez le titre hydrotimétrique (TH) en degrés français, allemands ou anglais, mg/L de CaCO₃, ppm, gpg US ou mmol/L pour régler votre lave-vaisselle.",
+      },
+      he: {
+        name: "ממיר קשיות מים",
+        description:
+          "המירו קשיות מים בין mg/L כשווה ערך ל־CaCO₃, ‏ppm, ‏°dH, ‏°fH, ‏°Clark, גרגירים לגלון אמריקאי ו־mmol/L. התאימו את דוח המים לטבלת מדיח הכלים או מרכך המים.",
+      },
+      hi: {
+        name: "जल कठोरता कन्वर्टर",
+        description:
+          "पानी की कठोरता को CaCO₃ के रूप में mg/L, ppm, °dH, °fH, °Clark, प्रति अमेरिकी गैलन ग्रेन और mmol/L में बदलें। पानी की रिपोर्ट को डिशवॉशर या सॉफ़्टनर चार्ट से मिलाएँ।",
+      },
+      id: {
+        name: "Konverter Kesadahan Air",
+        description:
+          "Konversi kesadahan air antara mg/L sebagai CaCO₃, ppm, °dH, °fH, °Clark, grain per galon AS, dan mmol/L. Cocokkan laporan air dengan tabel pengaturan mesin pencuci piring atau pelunak air.",
+      },
+      it: {
+        name: "Convertitore della durezza dell’acqua",
+        description:
+          "Converti la durezza dell’acqua tra mg/L come CaCO₃, ppm, °dH, °fH, °Clark, grani per gallone statunitense e mmol/L. Confronta l’analisi dell’acqua con la tabella della lavastoviglie o dell’addolcitore.",
+      },
+      ja: {
+        name: "水の硬度変換",
+        description:
+          "水の硬度を炭酸カルシウム換算のmg/L、ppm、°dH、°fH、°Clark、米ガロンあたりグレイン、mmol/Lの間で変換します。水質検査結果を食洗機や軟水器の設定表と照合できます。",
+      },
+      ko: {
+        name: "물 경도 변환기",
+        description:
+          "물의 경도를 CaCO₃ 환산 mg/L, ppm, °dH, °fH, °Clark, 미국 갤런당 그레인 및 mmol/L로 변환하세요. 수질 검사 결과를 식기세척기나 연수기 설정표와 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Keliatan Air",
+        description:
+          "Tukar keliatan air antara mg/L sebagai CaCO₃, ppm, °dH, °fH, °Clark, grain setiap gelen AS dan mmol/L. Padankan laporan air dengan carta mesin pencuci pinggan atau pelembut air.",
+      },
+      nl: {
+        name: "Waterhardheid omrekenen",
+        description:
+          "Reken waterhardheid om tussen mg/L als CaCO₃, ppm, °dH, °fH, °Clark, grains per Amerikaanse gallon en mmol/L. Vergelijk een wateranalyse met de tabel van je vaatwasser of ontharder.",
+      },
+      no: {
+        name: "Omregner for vannets hardhet",
+        description:
+          "Regn om vannhardhet mellom mg/L som CaCO₃, ppm, °dH, °fH, °Clark, grain per amerikansk gallon og mmol/L. Sammenlign vannanalysen med tabellen for oppvaskmaskin eller avherder.",
+      },
+      pl: {
+        name: "Przelicznik twardości wody",
+        description:
+          "Przelicz twardość wody między mg/L jako CaCO₃, ppm, °dH, °fH, °Clark, granami na galon amerykański i mmol/L. Dopasuj wynik badania do tabeli zmywarki lub zmiękczacza.",
+      },
+      pt: {
+        name: "Conversor de dureza da água",
+        description:
+          "Converta a dureza da água entre mg/L como CaCO₃, ppm, °dH, °fH, °Clark, grains por galão americano e mmol/L. Compare uma análise de água com a tabela da lava-louças ou do abrandador.",
+      },
+      ru: {
+        name: "Конвертер жёсткости воды",
+        description:
+          "Переводите жёсткость воды между mg/L в пересчёте на CaCO₃, ppm, °dH, °fH, °Clark, гранами на американский галлон и mmol/L. Сопоставьте анализ воды с таблицей посудомоечной машины или умягчителя.",
+      },
+      sv: {
+        name: "Omvandlare för vattnets hårdhet",
+        description:
+          "Omvandla vattnets hårdhet mellan mg/L som CaCO₃, ppm, °dH, °fH, °Clark, grain per amerikansk gallon och mmol/L. Jämför vattenanalysen med tabellen för diskmaskin eller avhärdare.",
+      },
+      th: {
+        name: "เครื่องแปลงค่าความกระด้างของน้ำ",
+        description:
+          "แปลงความกระด้างของน้ำระหว่าง mg/L เทียบเท่า CaCO₃, ppm, °dH, °fH, °Clark, เกรนต่อแกลลอนสหรัฐ และ mmol/L เพื่อเทียบผลตรวจน้ำกับตารางตั้งค่าเครื่องล้างจานหรือเครื่องทำน้ำอ่อน",
+      },
+      tr: {
+        name: "Su Sertliği Dönüştürücü",
+        description:
+          "Su sertliğini CaCO₃ olarak mg/L, ppm, °dH, °fH, °Clark, ABD galonu başına grain ve mmol/L arasında dönüştürün. Su raporunuzu bulaşık makinesi veya yumuşatıcı tablosuyla karşılaştırın.",
+      },
+      vi: {
+        name: "Chuyển đổi độ cứng của nước",
+        description:
+          "Chuyển đổi độ cứng của nước giữa mg/L theo CaCO₃, ppm, °dH, °fH, °Clark, grain trên gallon Mỹ và mmol/L. Đối chiếu kết quả nước với bảng cài đặt máy rửa bát hoặc máy làm mềm nước.",
+      },
+      "zh-CN": {
+        name: "水硬度换算器",
+        description:
+          "在 mg/L（以碳酸钙计）、ppm、德国度、法国度、英国度、美制 gpg 和 mmol/L 之间换算水的总硬度，方便对照洗碗机或软水机说明书设置硬度。",
+      },
+      "zh-TW": {
+        name: "水硬度換算器",
+        description:
+          "換算水硬度的 CaCO₃ 當量 mg/L、ppm、°dH、°fH、°Clark、每美制加侖格令及 mmol/L，將水質報告與洗碗機或軟水器設定表比對。",
+      },
+    },
+  },
+  {
     slug: "watts-to-amps-calculator",
     category: "science",
     icon: "zap",

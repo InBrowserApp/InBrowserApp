@@ -5959,6 +5959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Convertitore della durezza dell’acqua",
+    slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
     name: "Calcolatore da watt ad ampere",
     slug: "watts-to-amps-calculator",
   },

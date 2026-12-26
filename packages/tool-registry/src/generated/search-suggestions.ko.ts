@@ -5959,6 +5959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "물 경도 변환기",
+    slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
     name: "와트 암페어 변환 계산기",
     slug: "watts-to-amps-calculator",
   },

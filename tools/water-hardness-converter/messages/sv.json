@@ -1,0 +1,12 @@
+{
+  "hint": "Ange hårdheten i valfritt fält.",
+  "clear": "Rensa",
+  "example": "Använd exempel",
+  "mg": "Som kalciumkarbonat",
+  "german": "Tyska grader",
+  "french": "Franska grader",
+  "clark": "Engelska grader",
+  "grain": "Grain per amerikansk gallon",
+  "molar": "Kalcium och magnesium",
+  "invalid": "Ange noll eller ett positivt tal utan tusentalsavgränsare."
+}

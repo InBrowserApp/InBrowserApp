@@ -109574,6 +109574,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "water-hardness-converter",
+    language: "ar",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "de",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "en",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "es",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "fr",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "he",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "hi",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "id",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "it",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "ja",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "ko",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "ms",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "nl",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "no",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "pl",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "pt",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "ru",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "sv",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "th",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "tr",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "vi",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "water-hardness-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "watts-to-amps-calculator",
     language: "ar",
   },

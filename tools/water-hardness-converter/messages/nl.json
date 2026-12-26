@@ -1,0 +1,12 @@
+{
+  "hint": "Vul de hardheid in een willekeurig veld in.",
+  "clear": "Wissen",
+  "example": "Voorbeeld gebruiken",
+  "mg": "Als calciumcarbonaat",
+  "german": "Duitse graden",
+  "french": "Franse graden",
+  "clark": "Engelse graden",
+  "grain": "Grains per Amerikaanse gallon",
+  "molar": "Calcium en magnesium",
+  "invalid": "Vul nul of een positief getal in zonder scheidingstekens voor duizendtallen."
+}

@@ -1198,6 +1198,7 @@
     "@tool/wallpaper-calculator": "workspace:*",
     "@tool/warc-viewer": "workspace:*",
     "@tool/water-boiling-point-calculator": "workspace:*",
+    "@tool/water-hardness-converter": "workspace:*",
     "@tool/watts-to-amps-calculator": "workspace:*",
     "@tool/wavelength-calculator": "workspace:*",
     "@tool/webarchive-to-html-converter": "workspace:*",

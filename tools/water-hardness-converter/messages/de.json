@@ -1,0 +1,12 @@
+{
+  "hint": "Tragen Sie die Wasserhärte in ein beliebiges Feld ein.",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "mg": "Als Calciumcarbonat",
+  "german": "Grad deutscher Härte",
+  "french": "Grad französischer Härte",
+  "clark": "Grad englischer Härte",
+  "grain": "Grain pro US-Gallone",
+  "molar": "Calcium und Magnesium",
+  "invalid": "Geben Sie null oder eine positive Zahl ohne Tausendertrennzeichen ein."
+}

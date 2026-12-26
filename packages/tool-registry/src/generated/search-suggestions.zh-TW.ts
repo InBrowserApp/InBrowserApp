@@ -5959,6 +5959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "水硬度換算器",
+    slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
     name: "瓦特轉安培計算機",
     slug: "watts-to-amps-calculator",
   },

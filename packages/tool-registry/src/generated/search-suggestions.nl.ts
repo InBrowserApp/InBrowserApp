@@ -5959,6 +5959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Waterhardheid omrekenen",
+    slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
     name: "Watt naar ampère omrekenen",
     slug: "watts-to-amps-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Przelicznik twardości wody",
+  "description": "Przelicz twardość wody między mg/L jako CaCO₃, ppm, °dH, °fH, °Clark, granami na galon amerykański i mmol/L. Dopasuj wynik badania do tabeli zmywarki lub zmiękczacza."
+}

@@ -1490,6 +1490,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "warc-viewer": () => import("@tool/warc-viewer/page"),
   "water-boiling-point-calculator": () =>
     import("@tool/water-boiling-point-calculator/page"),
+  "water-hardness-converter": () =>
+    import("@tool/water-hardness-converter/page"),
   "watts-to-amps-calculator": () =>
     import("@tool/watts-to-amps-calculator/page"),
   "wavelength-calculator": () => import("@tool/wavelength-calculator/page"),

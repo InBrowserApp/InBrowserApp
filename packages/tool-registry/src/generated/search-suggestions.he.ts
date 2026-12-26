@@ -5959,6 +5959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "ממיר קשיות מים",
+    slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
     name: "מחשבון המרה מוואט לאמפר",
     slug: "watts-to-amps-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de dureza del agua",
+  "description": "Convierte la dureza del agua entre mg/L como CaCO₃, ppm, °dH, °fH, °Clark, granos por galón estadounidense y mmol/L. Compara un análisis de agua con la tabla del lavavajillas o descalcificador."
+}

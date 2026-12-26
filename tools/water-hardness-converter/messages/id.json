@@ -1,0 +1,12 @@
+{
+  "hint": "Masukkan kesadahan di salah satu kolom.",
+  "clear": "Hapus",
+  "example": "Gunakan contoh",
+  "mg": "Sebagai kalsium karbonat",
+  "german": "Derajat Jerman",
+  "french": "Derajat Prancis",
+  "clark": "Derajat Inggris",
+  "grain": "Grain per galon AS",
+  "molar": "Kalsium dan magnesium",
+  "invalid": "Masukkan nol atau angka positif tanpa pemisah ribuan."
+}

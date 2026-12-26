@@ -5959,6 +5959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Omregner for vannets hardhet",
+    slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
     name: "Omregning fra watt til ampere",
     slug: "watts-to-amps-calculator",
   },

@@ -1,0 +1,12 @@
+{
+  "hint": "Wpisz twardość wody w dowolnym polu.",
+  "clear": "Wyczyść",
+  "example": "Użyj przykładu",
+  "mg": "W przeliczeniu na węglan wapnia",
+  "german": "Stopnie niemieckie",
+  "french": "Stopnie francuskie",
+  "clark": "Stopnie angielskie",
+  "grain": "Grany na galon amerykański",
+  "molar": "Wapń i magnez",
+  "invalid": "Wpisz zero lub liczbę dodatnią bez separatorów tysięcy."
+}

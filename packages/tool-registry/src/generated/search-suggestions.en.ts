@@ -5959,6 +5959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Water Hardness Converter",
+    slug: "water-hardness-converter",
+  },
+  {
+    category: "science",
     name: "Watts to Amps Calculator",
     slug: "watts-to-amps-calculator",
   },
