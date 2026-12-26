@@ -1,0 +1,4 @@
+{
+  "name": "Generer en talliste",
+  "description": "Generer en liste med heltall i stigende eller synkende rekkefølge. Angi trinn, behold innledende nuller og legg til prefiks eller suffiks. Kopier listen eller last ned en TXT-fil."
+}

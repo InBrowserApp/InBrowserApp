@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de liste de nombres",
+  "description": "Générez une liste d’entiers croissante ou décroissante. Définissez le pas, conservez les zéros initiaux et ajoutez un préfixe ou un suffixe. Copiez la liste ou téléchargez un fichier TXT."
+}

@@ -778,6 +778,7 @@
     "@tool/npv-calculator": "workspace:*",
     "@tool/number-base-converter": "workspace:*",
     "@tool/number-line-generator": "workspace:*",
+    "@tool/number-list-generator": "workspace:*",
     "@tool/numbers-to-xlsx-converter": "workspace:*",
     "@tool/numpy-viewer": "workspace:*",
     "@tool/obj-to-stl-converter": "workspace:*",

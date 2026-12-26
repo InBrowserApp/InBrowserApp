@@ -1,0 +1,4 @@
+{
+  "name": "Number List Generator",
+  "description": "Generate a list of integers in ascending or descending order. Set the step, keep leading zeros and add a prefix or suffix. Copy the list or download a TXT file."
+}

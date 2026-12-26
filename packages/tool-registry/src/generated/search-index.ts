@@ -100128,6 +100128,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "number-list-generator",
+    category: "text",
+    icon: "list-ordered",
+    tags: [
+      "number list generator",
+      "sequential numbers",
+      "number range",
+      "serial numbers",
+      "leading zeros",
+      "number sequence",
+      "spreadsheet",
+      "prefix",
+      "suffix",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد قائمة الأرقام",
+        description:
+          "أنشئ قائمة أعداد صحيحة بترتيب تصاعدي أو تنازلي. حدد الخطوة واحتفظ بالأصفار البادئة وأضف بادئة أو لاحقة. انسخ القائمة أو نزّل ملف TXT.",
+      },
+      de: {
+        name: "Zahlenliste erstellen",
+        description:
+          "Erstelle eine auf- oder absteigende Liste ganzer Zahlen. Lege die Schrittweite fest, behalte führende Nullen und füge ein Präfix oder Suffix hinzu. Kopiere die Liste oder lade sie als TXT herunter.",
+      },
+      en: {
+        name: "Number List Generator",
+        description:
+          "Generate a list of integers in ascending or descending order. Set the step, keep leading zeros and add a prefix or suffix. Copy the list or download a TXT file.",
+      },
+      es: {
+        name: "Generador de lista de números",
+        description:
+          "Genera una lista de enteros en orden ascendente o descendente. Define el paso, conserva los ceros iniciales y añade un prefijo o sufijo. Copia la lista o descarga un archivo TXT.",
+      },
+      fr: {
+        name: "Générateur de liste de nombres",
+        description:
+          "Générez une liste d’entiers croissante ou décroissante. Définissez le pas, conservez les zéros initiaux et ajoutez un préfixe ou un suffixe. Copiez la liste ou téléchargez un fichier TXT.",
+      },
+      he: {
+        name: "מחולל רשימת מספרים",
+        description:
+          "יצירת רשימת מספרים שלמים בסדר עולה או יורד. הגדירו צעד, שמרו אפסים מובילים והוסיפו תחילית או סיומת. העתיקו את הרשימה או הורידו קובץ TXT.",
+      },
+      hi: {
+        name: "संख्या सूची जनरेटर",
+        description:
+          "पूर्ण संख्याओं की सूची बढ़ते या घटते क्रम में बनाएँ। अंतर तय करें, शुरुआती शून्य रखें और प्रीफ़िक्स या सफ़िक्स जोड़ें। सूची कॉपी करें या TXT फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Generator Daftar Angka",
+        description:
+          "Buat daftar bilangan bulat dalam urutan naik atau turun. Atur langkah, pertahankan nol di depan, dan tambahkan awalan atau akhiran. Salin daftar atau unduh berkas TXT.",
+      },
+      it: {
+        name: "Generatore di liste di numeri",
+        description:
+          "Genera una lista di numeri interi in ordine crescente o decrescente. Imposta il passo, mantieni gli zeri iniziali e aggiungi un prefisso o suffisso. Copia la lista o scarica un file TXT.",
+      },
+      ja: {
+        name: "数値リスト生成ツール",
+        description:
+          "整数のリストを昇順または降順に生成します。間隔の設定、先頭のゼロの保持、接頭辞や接尾辞の追加ができます。リストのコピーや TXT ファイルのダウンロードも可能です。",
+      },
+      ko: {
+        name: "숫자 목록 생성기",
+        description:
+          "정수를 오름차순 또는 내림차순 목록으로 생성합니다. 간격을 설정하고 앞의 0을 유지하며 접두사나 접미사를 추가하세요. 목록을 복사하거나 TXT 파일로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Senarai Nombor",
+        description:
+          "Jana senarai integer dalam tertib menaik atau menurun. Tetapkan langkah, kekalkan sifar di hadapan dan tambah awalan atau akhiran. Salin senarai atau muat turun fail TXT.",
+      },
+      nl: {
+        name: "Getallenlijst genereren",
+        description:
+          "Genereer een lijst met gehele getallen in oplopende of aflopende volgorde. Stel de stapgrootte in, behoud voorloopnullen en voeg een voor- of achtervoegsel toe. Kopieer de lijst of download een TXT-bestand.",
+      },
+      no: {
+        name: "Generer en talliste",
+        description:
+          "Generer en liste med heltall i stigende eller synkende rekkefølge. Angi trinn, behold innledende nuller og legg til prefiks eller suffiks. Kopier listen eller last ned en TXT-fil.",
+      },
+      pl: {
+        name: "Generator listy liczb",
+        description:
+          "Generuj listę liczb całkowitych rosnąco lub malejąco. Ustaw krok, zachowaj zera początkowe i dodaj prefiks lub sufiks. Skopiuj listę albo pobierz plik TXT.",
+      },
+      pt: {
+        name: "Gerador de lista de números",
+        description:
+          "Gere uma lista de números inteiros em ordem crescente ou decrescente. Defina o passo, mantenha zeros à esquerda e adicione um prefixo ou sufixo. Copie a lista ou baixe um arquivo TXT.",
+      },
+      ru: {
+        name: "Генератор списка чисел",
+        description:
+          "Создайте список целых чисел по возрастанию или убыванию. Задайте шаг, начальные нули, префикс и суффикс. Скопируйте список или скачайте TXT.",
+      },
+      sv: {
+        name: "Generera en tallista",
+        description:
+          "Generera en lista med heltal i stigande eller fallande ordning. Ange steg, behåll inledande nollor och lägg till prefix eller suffix. Kopiera listan eller ladda ner en TXT-fil.",
+      },
+      th: {
+        name: "เครื่องมือสร้างรายการตัวเลข",
+        description:
+          "สร้างรายการจำนวนเต็มเรียงจากน้อยไปมากหรือมากไปน้อย กำหนดช่วงเพิ่ม ลด เก็บเลขศูนย์นำหน้า และเติมข้อความนำหน้าหรือต่อท้าย คัดลอกรายการหรือดาวน์โหลดไฟล์ TXT",
+      },
+      tr: {
+        name: "Sayı Listesi Oluşturucu",
+        description:
+          "Tam sayılardan artan veya azalan bir liste oluşturun. Adımı belirleyin, baştaki sıfırları koruyun ve ön ek veya son ek ekleyin. Listeyi kopyalayın veya TXT dosyası indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo danh sách số",
+        description:
+          "Tạo danh sách số nguyên theo thứ tự tăng dần hoặc giảm dần. Đặt bước nhảy, giữ số 0 ở đầu và thêm tiền tố hoặc hậu tố. Sao chép danh sách hoặc tải tệp TXT.",
+      },
+      "zh-CN": {
+        name: "数字列表生成器",
+        description:
+          "按升序或降序生成整数列表。设置步长、保留前导零并添加前缀或后缀。复制列表或下载 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "數字清單產生器",
+        description:
+          "以遞增或遞減順序產生整數清單。設定間隔、保留前導零並加入前綴或後綴。複製清單或下載 TXT 檔案。",
+      },
+    },
+  },
+  {
     slug: "numbers-to-xlsx-converter",
     category: "spreadsheet",
     icon: "file-text",

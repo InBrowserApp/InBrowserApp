@@ -1,0 +1,4 @@
+{
+  "name": "Generera en tallista",
+  "description": "Generera en lista med heltal i stigande eller fallande ordning. Ange steg, behåll inledande nollor och lägg till prefix eller suffix. Kopiera listan eller ladda ner en TXT-fil."
+}
