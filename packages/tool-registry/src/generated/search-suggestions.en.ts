@@ -4259,6 +4259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Paired t-Test Calculator",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Pallet Calculator",
     slug: "pallet-calculator",
   },

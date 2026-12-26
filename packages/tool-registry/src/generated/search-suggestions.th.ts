@@ -4259,6 +4259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณการทดสอบ t แบบจับคู่",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณการจัดเรียงกล่องบนพาเลท",
     slug: "pallet-calculator",
   },

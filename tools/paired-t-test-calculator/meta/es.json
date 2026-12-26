@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de prueba t pareada",
+  "description": "Pega dos columnas de mediciones antes y después para realizar una prueba t pareada. Obtén el cambio medio, el intervalo de confianza del 95 %, el estadístico t y el valor p bilateral."
+}

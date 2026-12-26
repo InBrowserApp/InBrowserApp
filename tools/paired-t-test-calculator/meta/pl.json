@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator testu t dla prób zależnych",
+  "description": "Wklej dwie kolumny pomiarów przed i po, aby wykonać test t dla prób zależnych. Otrzymasz średnią zmianę, 95% przedział ufności, statystykę t i dwustronną wartość p."
+}

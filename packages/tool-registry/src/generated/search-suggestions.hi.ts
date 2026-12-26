@@ -4259,6 +4259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "युग्मित t-परीक्षण कैलकुलेटर",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "पैलेट कैलकुलेटर",
     slug: "pallet-calculator",
   },

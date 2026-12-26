@@ -78294,6 +78294,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "paired-t-test-calculator",
+    language: "ar",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "de",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "en",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "es",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "fr",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "he",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "hi",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "id",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "it",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "ja",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "ko",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "ms",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "nl",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "no",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "pl",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "pt",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "ru",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "sv",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "th",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "tr",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "vi",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "paired-t-test-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "pallet-calculator",
     language: "ar",
   },

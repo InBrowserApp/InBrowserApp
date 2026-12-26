@@ -4259,6 +4259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "대응표본 t 검정 계산기",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "팔레트 적재 계산기",
     slug: "pallet-calculator",
   },

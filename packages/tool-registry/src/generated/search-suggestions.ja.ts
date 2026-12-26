@@ -4259,6 +4259,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "対応のある t 検定計算機",
+    slug: "paired-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "パレット積載計算機",
     slug: "pallet-calculator",
   },

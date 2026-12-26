@@ -110660,6 +110660,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "paired-t-test-calculator",
+    category: "math",
+    icon: "chart-line",
+    tags: [
+      "paired t-test",
+      "paired samples t test",
+      "dependent samples",
+      "matched pairs",
+      "before and after",
+      "mean difference",
+      "p-value",
+      "confidence interval",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار t للعينات المترابطة",
+        description:
+          "الصق عمودين من القياسات قبل وبعد لإجراء اختبار t للعينات المترابطة. احصل على متوسط التغير وفاصل الثقة 95% وإحصائية t وقيمة p ثنائية الطرف.",
+      },
+      de: {
+        name: "Rechner für gepaarte t-Tests",
+        description:
+          "Füge zwei Spalten mit Vorher- und Nachher-Messwerten ein, um einen gepaarten t-Test durchzuführen. Erhalte die mittlere Veränderung, das 95-%-Konfidenzintervall, die t-Statistik und den zweiseitigen p-Wert.",
+      },
+      en: {
+        name: "Paired t-Test Calculator",
+        description:
+          "Paste two columns of before and after measurements to run a paired t-test. Get the mean change, 95% confidence interval, t statistic and two-sided p-value.",
+      },
+      es: {
+        name: "Calculadora de prueba t pareada",
+        description:
+          "Pega dos columnas de mediciones antes y después para realizar una prueba t pareada. Obtén el cambio medio, el intervalo de confianza del 95 %, el estadístico t y el valor p bilateral.",
+      },
+      fr: {
+        name: "Calculateur de test t apparié",
+        description:
+          "Collez deux colonnes de mesures avant et après pour effectuer un test t apparié. Obtenez la variation moyenne, son intervalle de confiance à 95 %, la statistique t et la valeur p bilatérale.",
+      },
+      he: {
+        name: "מחשבון מבחן t למדגמים מזווגים",
+        description:
+          "הדביקו שתי עמודות של מדידות לפני ואחרי כדי לבצע מבחן t למדגמים מזווגים. קבלו את השינוי הממוצע, רווח סמך של 95%, סטטיסטי t וערך p דו־צדדי.",
+      },
+      hi: {
+        name: "युग्मित t-परीक्षण कैलकुलेटर",
+        description:
+          "युग्मित t-परीक्षण के लिए पहले और बाद के मापों के दो कॉलम पेस्ट करें। औसत परिवर्तन, 95% विश्वास अंतराल, t सांख्यिकी और दो-पक्षीय p-मान पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Uji t Berpasangan",
+        description:
+          "Tempel dua kolom pengukuran sebelum dan sesudah untuk menjalankan uji t berpasangan. Dapatkan perubahan rata-rata, interval kepercayaan 95%, statistik t, dan nilai p dua sisi.",
+      },
+      it: {
+        name: "Calcolatore del test t per dati appaiati",
+        description:
+          "Incolla due colonne di misurazioni prima e dopo per eseguire un test t per dati appaiati. Ottieni la variazione media, l’intervallo di confidenza al 95%, la statistica t e il valore p bilaterale.",
+      },
+      ja: {
+        name: "対応のある t 検定計算機",
+        description:
+          "前後の測定値を2列で貼り付け、対応のある t 検定を行います。平均変化、95%信頼区間、t 統計量、両側 p 値を求めます。",
+      },
+      ko: {
+        name: "대응표본 t 검정 계산기",
+        description:
+          "전후 측정값 두 열을 붙여 넣어 대응표본 t 검정을 수행합니다. 평균 변화, 95% 신뢰구간, t 통계량 및 양측 p값을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Ujian t Berpasangan",
+        description:
+          "Tampalkan dua lajur ukuran sebelum dan selepas untuk menjalankan ujian t berpasangan. Dapatkan perubahan min, selang keyakinan 95%, statistik t dan nilai p dua hala.",
+      },
+      nl: {
+        name: "Gepaarde t-toets calculator",
+        description:
+          "Plak twee kolommen met metingen van voor en na om een gepaarde t-toets uit te voeren. Bekijk de gemiddelde verandering, het 95%-betrouwbaarheidsinterval, de t-waarde en de tweezijdige p-waarde.",
+      },
+      no: {
+        name: "Kalkulator for paret t-test",
+        description:
+          "Lim inn to kolonner med målinger før og etter for å utføre en paret t-test. Få gjennomsnittlig endring, 95 % konfidensintervall, t-verdi og tosidig p-verdi.",
+      },
+      pl: {
+        name: "Kalkulator testu t dla prób zależnych",
+        description:
+          "Wklej dwie kolumny pomiarów przed i po, aby wykonać test t dla prób zależnych. Otrzymasz średnią zmianę, 95% przedział ufności, statystykę t i dwustronną wartość p.",
+      },
+      pt: {
+        name: "Calculadora de teste t emparelhado",
+        description:
+          "Cole duas colunas de medições antes e depois para realizar um teste t emparelhado. Obtenha a variação média, o intervalo de confiança de 95%, a estatística t e o valor p bilateral.",
+      },
+      ru: {
+        name: "Калькулятор парного t-критерия",
+        description:
+          "Вставьте два столбца измерений до и после, чтобы выполнить парный t-тест. Получите среднее изменение, 95%-й доверительный интервал, t-статистику и двустороннее p-значение.",
+      },
+      sv: {
+        name: "Kalkylator för parat t-test",
+        description:
+          "Klistra in två kolumner med mätvärden före och efter för att utföra ett parat t-test. Få medelförändringen, 95 % konfidensintervall, t-värde och tvåsidigt p-värde.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบ t แบบจับคู่",
+        description:
+          "วางข้อมูลการวัดก่อนและหลังสองคอลัมน์เพื่อทดสอบ t แบบจับคู่ พร้อมดูการเปลี่ยนแปลงเฉลี่ย ช่วงความเชื่อมั่น 95% สถิติ t และค่า p แบบสองด้าน",
+      },
+      tr: {
+        name: "Eşleştirilmiş t Testi Hesaplayıcı",
+        description:
+          "Eşleştirilmiş t testi yapmak için önce ve sonra ölçümlerini iki sütun halinde yapıştırın. Ortalama değişimi, %95 güven aralığını, t istatistiğini ve iki yönlü p değerini alın.",
+      },
+      vi: {
+        name: "Máy tính kiểm định t cặp",
+        description:
+          "Dán hai cột số đo trước và sau để chạy kiểm định t cặp. Nhận thay đổi trung bình, khoảng tin cậy 95%, thống kê t và giá trị p hai phía.",
+      },
+      "zh-CN": {
+        name: "配对 t 检验计算器",
+        description:
+          "粘贴前后测量值的两列数据，进行配对 t 检验。获取平均变化、95% 置信区间、t 统计量和双侧 p 值。",
+      },
+      "zh-TW": {
+        name: "成對 t 檢定計算機",
+        description:
+          "貼上前後測量值的兩欄資料，進行成對 t 檢定。取得平均變化、95% 信賴區間、t 統計量和雙尾 p 值。",
+      },
+    },
+  },
+  {
     slug: "pallet-calculator",
     category: "math",
     icon: "layers",
