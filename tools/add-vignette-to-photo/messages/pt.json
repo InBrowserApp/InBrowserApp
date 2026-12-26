@@ -17,7 +17,7 @@
   "dark": "Bordas escuras",
   "light": "Bordas claras",
   "strength": "Intensidade",
-  "size": "Área livre",
+  "size": "Área sem efeito",
   "x": "Centro horizontal",
   "y": "Centro vertical",
   "hint": "Selecione um ponto na foto para mover o centro.",

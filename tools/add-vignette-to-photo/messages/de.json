@@ -17,7 +17,7 @@
   "dark": "Dunkle Ränder",
   "light": "Helle Ränder",
   "strength": "Stärke",
-  "size": "Freier Bereich",
+  "size": "Bereich ohne Effekt",
   "x": "Horizontales Zentrum",
   "y": "Vertikales Zentrum",
   "hint": "Wähle einen Punkt auf dem Foto, um das Zentrum zu verschieben.",
