@@ -3303,6 +3303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "line-graph-maker",
   },
   {
+    category: "3d-cad",
+    name: "Tối ưu danh sách cắt theo chiều dài",
+    slug: "linear-cut-list-optimizer",
+  },
+  {
     category: "math",
     name: "Máy tính nội suy tuyến tính",
     slug: "linear-interpolation-calculator",

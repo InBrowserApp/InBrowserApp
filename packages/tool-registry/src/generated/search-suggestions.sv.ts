@@ -3303,6 +3303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "line-graph-maker",
   },
   {
+    category: "3d-cad",
+    name: "Optimering av kaplista",
+    slug: "linear-cut-list-optimizer",
+  },
+  {
     category: "math",
     name: "Kalkylator för linjär interpolation",
     slug: "linear-interpolation-calculator",

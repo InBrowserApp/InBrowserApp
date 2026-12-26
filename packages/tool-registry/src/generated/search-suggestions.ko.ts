@@ -3303,6 +3303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "line-graph-maker",
   },
   {
+    category: "3d-cad",
+    name: "길이 재단 최적화",
+    slug: "linear-cut-list-optimizer",
+  },
+  {
     category: "math",
     name: "선형 보간 계산기",
     slug: "linear-interpolation-calculator",

@@ -3303,6 +3303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "line-graph-maker",
   },
   {
+    category: "3d-cad",
+    name: "Pengoptimal daftar potong linear",
+    slug: "linear-cut-list-optimizer",
+  },
+  {
     category: "math",
     name: "Kalkulator Interpolasi Linear",
     slug: "linear-interpolation-calculator",

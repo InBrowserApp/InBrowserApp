@@ -3303,6 +3303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "line-graph-maker",
   },
   {
+    category: "3d-cad",
+    name: "Boy Kesim Optimizasyonu",
+    slug: "linear-cut-list-optimizer",
+  },
+  {
     category: "math",
     name: "Doğrusal İnterpolasyon Hesaplayıcı",
     slug: "linear-interpolation-calculator",
