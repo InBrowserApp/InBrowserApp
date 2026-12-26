@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter TCX na CSV",
+  "description": "Konwertuj treningi i trasy TCX do CSV w przeglądarce. Eksportuj zapisane czasy, tętno, kadencję, prędkość i moc do Excela z opcjonalnymi współrzędnymi GPS."
+}

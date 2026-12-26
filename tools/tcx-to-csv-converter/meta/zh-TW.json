@@ -1,0 +1,4 @@
+{
+  "name": "TCX 轉 CSV 轉換器",
+  "description": "在瀏覽器中將 TCX 運動紀錄和路線轉為 CSV。匯出時間、心率、踏頻、速度和功率供 Excel 使用，也可選擇包含 GPS 座標。"
+}

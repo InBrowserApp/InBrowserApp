@@ -1,0 +1,4 @@
+{
+  "name": "TCX til CSV",
+  "description": "Konverter TCX-treningsøkter og løyper til CSV i nettleseren. Eksporter registrerte tider, puls, frekvens, fart og effekt til Excel, med valgfrie GPS-koordinater."
+}

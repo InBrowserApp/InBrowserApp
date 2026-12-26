@@ -1,0 +1,4 @@
+{
+  "name": "TCX till CSV",
+  "description": "Konvertera TCX-träningspass och banor till CSV i webbläsaren. Exportera registrerade tider, puls, kadens, hastighet och effekt till Excel med valfria GPS-koordinater."
+}

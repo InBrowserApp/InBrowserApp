@@ -6078,6 +6078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tank-volume-calculator",
   },
   {
+    category: "spreadsheet",
+    name: "TCX till CSV",
+    slug: "tcx-to-csv-converter",
+  },
+  {
     category: "geo",
     name: "TCX-visare med GPX-export",
     slug: "tcx-viewer",

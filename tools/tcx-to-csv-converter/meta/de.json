@@ -1,0 +1,4 @@
+{
+  "name": "TCX in CSV umwandeln",
+  "description": "Wandle TCX-Trainings und Strecken im Browser in CSV um. Exportiere aufgezeichnete Zeiten, Herzfrequenz, Kadenz, Geschwindigkeit und Leistung für Excel mit optionalen GPS-Koordinaten."
+}

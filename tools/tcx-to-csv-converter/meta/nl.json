@@ -1,0 +1,4 @@
+{
+  "name": "TCX naar CSV converter",
+  "description": "Converteer TCX-trainingen en parcoursen naar CSV in je browser. Exporteer tijden, hartslag, cadans, snelheid en vermogen voor Excel, met optionele GPS-coördinaten."
+}
