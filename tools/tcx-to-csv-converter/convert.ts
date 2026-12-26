@@ -33,12 +33,13 @@ const measurements = new Map<string, Key>([
   ["Extensions/TPX/Watts", "power"],
   ["Extensions/TPX/RunCadence", "runCadence"],
 ])
-function read(point: Point, path: string, value: string) {
+function read(point: Point, path: string, value: string, legacy: boolean) {
   if (path === "Time") {
     point.time = gpxTimestamp(value)
     return
   }
-  const key = measurements.get(path)
+  const key =
+    legacy && path === "HeartRateBpm" ? "heart" : measurements.get(path)
   if (!key || !/^[+-]?(?:\d+\.?\d*|\.\d+)(?:[Ee][+-]?\d+)?$/.test(value)) return
   const n = Number(value)
   if (
@@ -46,6 +47,15 @@ function read(point: Point, path: string, value: string) {
     (key !== "altitude" && key !== "latitude" && key !== "longitude" && n < 0)
   )
     return
+  if (
+    key === "heart" &&
+    (!Number.isInteger(n) || n > 255 || (!legacy && n === 0))
+  )
+    return
+  if (key === "power" && (!Number.isInteger(n) || n > 65535)) return
+  if (key === "cadence" && (!Number.isInteger(n) || n > (legacy ? 255 : 254)))
+    return
+  if (key === "runCadence" && (!Number.isInteger(n) || n > 254)) return
   point[key] = n
 }
 const lapPaths = new Set([
@@ -53,6 +63,9 @@ const lapPaths = new Set([
   "Activities/MultiSportSession/FirstSport/Activity/Lap",
   "Activities/MultiSportSession/NextSport/Activity/Lap",
   "Activities/MultiSportSession/NextSport/Transition",
+  "History/MultiSport/MultiSportSession/FirstSport/Run/Lap",
+  "History/MultiSport/MultiSportSession/NextSport/Run/Lap",
+  "History/MultiSport/MultiSportSession/NextSport/Transition",
   "History/Running/Run/Lap",
   "History/Biking/Run/Lap",
   "History/Other/Run/Lap",
@@ -68,6 +81,16 @@ export async function convert(file: File) {
   const rows: Point[] = []
   const stack: string[] = []
   let namespace = ""
+  let legacy = false
+  // v1 groups runs and courses in nested folders.
+  function path(end: number) {
+    const parts = stack.slice(1, end)
+    return (
+      legacy
+        ? parts.filter((name) => name !== "Folder" && name !== "CourseFolder")
+        : parts
+    ).join("/")
+  }
   let lap = 0,
     track = 0,
     trackDepth = 0
@@ -93,6 +116,7 @@ export async function convert(file: File) {
       )
         throw new Error("Expected TCX")
       namespace = uri
+      legacy = uri.endsWith("/v1")
     }
     if (stack.length >= 64) throw new Error("Too deeply nested")
     const extension =
@@ -107,9 +131,9 @@ export async function convert(file: File) {
     text = point ? "" : undefined
     if (point) return
     if (name === "Lap" || name === "Transition") {
-      if (lapPaths.has(stack.slice(1).join("/"))) lap++
+      if (lapPaths.has(path(stack.length))) lap++
     } else if (name === "Track") {
-      const parent = stack.slice(1, -1).join("/")
+      const parent = path(-1)
       if (parent === "Courses/Course" || lapPaths.has(parent)) {
         track++
         trackDepth = stack.length
@@ -141,7 +165,7 @@ export async function convert(file: File) {
         rows.push(point)
         point = undefined
       } else if (text !== undefined)
-        read(point, stack.slice(trackDepth + 1).join("/"), text.trim())
+        read(point, stack.slice(trackDepth + 1).join("/"), text.trim(), legacy)
     }
     if (stack.length === trackDepth) trackDepth = 0
     stack.pop()

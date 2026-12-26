@@ -86,3 +86,35 @@ test("bounds both input bytes and trackpoint count", async () => {
   expect(await read(new Uint8Array(32 * 1024 * 1024 + 1))).toBe("limit")
   expect(await read(course("<Trackpoint/>".repeat(200001)))).toBe("limit")
 })
+test("reads v1 folders, multisport runs and scalar heart rate", async () => {
+  const sample = track("<HeartRateBpm>142</HeartRateBpm><Cadence>255</Cadence>")
+  const run = `<Run><Lap>${sample}</Lap></Run>`
+  const x =
+    await read(`<TrainingCenterDatabase xmlns="http://www.garmin.com/xmlschemas/TrainingCenterDatabase/v1">
+ <History><Running><Folder><Folder>${run}</Folder></Folder></Running>
+ <MultiSport><Folder><MultiSportSession><FirstSport>${run}</FirstSport>
+ <NextSport><Transition>${sample}</Transition>${run}</NextSport>
+ </MultiSportSession></Folder></MultiSport></History>
+ <Courses><CourseFolder><Folder><Course>${sample}</Course></Folder></CourseFolder></Courses>
+ </TrainingCenterDatabase>`)
+  if (typeof x === "string") throw Error(x)
+  expect(x.preview.map((r) => r.lap)).toEqual([1, 2, 3, 4, undefined])
+  expect(x.preview.every((r) => r.heart === 142 && r.cadence === 255)).toBe(
+    true
+  )
+})
+test("leaves out-of-range and fractional whole sensor values blank in v2", async () => {
+  const point = (heart: number, cadence: number, power: number) =>
+    `<Trackpoint><HeartRateBpm><Value>${heart}</Value></HeartRateBpm><Cadence>${cadence}</Cadence><Extensions><TPX><RunCadence>${cadence}</RunCadence><Watts>${power}</Watts></TPX></Extensions></Trackpoint>`
+  const x = await read(
+    course(point(255, 254, 65535) + point(0, 255, 65536) + point(256, 1.5, 0.5))
+  )
+  if (typeof x === "string") throw Error(x)
+  expect(
+    x.preview.map((r) => [r.heart, r.cadence, r.runCadence, r.power])
+  ).toEqual([
+    [255, 254, 254, 65535],
+    Array(4).fill(undefined),
+    Array(4).fill(undefined),
+  ])
+})

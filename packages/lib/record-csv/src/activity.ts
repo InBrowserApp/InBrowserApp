@@ -42,14 +42,14 @@ export function activityCsv<Key extends string>(
   const columns = (Object.keys(headers) as Key[]).filter((k) =>
     rows.some((r) => r[k] !== undefined)
   )
-  const hasData = (keys: Key[]) => keys.some((k) => !indices.includes(k))
-  if (!hasData(columns)) return "empty"
   const basic = columns.filter((k) => k !== "latitude" && k !== "longitude")
+  const hasGps = columns.length > basic.length
+  const hasBasic = basic.some((k) => !indices.includes(k))
+  if (!hasGps && !hasBasic) return "empty"
   return {
     count: rows.length,
     preview: rows.slice(0, 8),
-    basic: hasData(basic) ? csv(headers, rows, basic) : undefined,
-    gps:
-      columns.length > basic.length ? csv(headers, rows, columns) : undefined,
+    basic: hasBasic ? csv(headers, rows, basic) : undefined,
+    gps: hasGps ? csv(headers, rows, columns) : undefined,
   }
 }
