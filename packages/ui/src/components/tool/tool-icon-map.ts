@@ -6,6 +6,7 @@ import { imageIcons } from "./image-icon-map"
 import { chartIcons } from "./chart-icon-map"
 import {
   Atom,
+  Sprout,
   Axis3D,
   Cog,
   AtSign,
@@ -157,6 +158,7 @@ export const iconMap: Record<string, import("lucide-react").LucideIcon> = {
   ...buildingIcons,
   ...documentIcons,
   atom: Atom,
+  sprout: Sprout,
   "axis-3d": Axis3D,
   cog: Cog,
   "at-sign": AtSign,

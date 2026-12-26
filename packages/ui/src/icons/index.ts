@@ -1,5 +1,6 @@
 export {
   Activity,
+  Sprout,
   Dumbbell,
   Telescope,
   Crop,
