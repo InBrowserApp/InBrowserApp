@@ -12,6 +12,7 @@
   "output": "Extracted numbers",
   "empty": "One number per line",
   "none": "No numbers found.",
+  "preview": "Only the first 2,000 results are shown. Copy and download include the full list.",
   "limit": "Use up to 100,000 characters at a time.",
   "counts": "Found {total} · Listed {count}",
   "copy": "Copy numbers",

@@ -17,5 +17,6 @@
   "copy": "Kopiera tal",
   "copied": "Kopierat",
   "copyFailed": "Kopieringen misslyckades",
-  "download": "Ladda ner TXT"
+  "download": "Ladda ner TXT",
+  "preview": "Bara de första 2 000 resultaten visas. Hela listan följer med när du kopierar eller laddar ner."
 }

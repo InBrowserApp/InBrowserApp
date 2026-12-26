@@ -17,5 +17,6 @@
   "copy": "複製數字",
   "copied": "已複製",
   "copyFailed": "複製失敗",
-  "download": "下載 TXT"
+  "download": "下載 TXT",
+  "preview": "只顯示前 2,000 筆結果。複製或下載時會包含完整清單。"
 }

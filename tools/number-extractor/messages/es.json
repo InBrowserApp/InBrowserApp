@@ -17,5 +17,6 @@
   "copy": "Copiar números",
   "copied": "Copiado",
   "copyFailed": "No se pudo copiar",
-  "download": "Descargar TXT"
+  "download": "Descargar TXT",
+  "preview": "Solo se muestran los primeros 2000 resultados. Al copiar o descargar, obtienes la lista completa."
 }

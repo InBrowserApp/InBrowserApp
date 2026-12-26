@@ -17,5 +17,6 @@
   "copy": "Sao chép số",
   "copied": "Đã sao chép",
   "copyFailed": "Sao chép thất bại",
-  "download": "Tải TXT"
+  "download": "Tải TXT",
+  "preview": "Chỉ hiển thị 2.000 kết quả đầu tiên. Khi sao chép hoặc tải xuống, bạn sẽ nhận được toàn bộ danh sách."
 }

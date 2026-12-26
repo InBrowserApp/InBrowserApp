@@ -2,7 +2,7 @@
 // and avoid precision loss for IDs too long for a JavaScript number.
 function decimals(decimal: string, group: string) {
   const digits = String.raw`\p{Nd}`
-  const boundary = String.raw`(?<![\p{L}\p{Nd}])`
+  const boundary = String.raw`(?<![\p{L}\p{Nd}]\p{M}*)`
   const sign = `(?:${boundary}[+−-])?`
   const integer = `(?:${digits}{1,3}(?:${group}${digits}{3})+(?!${digits})|${digits}+)`
   const fraction = `${decimal}${digits}+`

@@ -39,7 +39,12 @@ export default function NumberExtractor({
       </div>
       <TextExtractor
         lang={lang}
-        messages={m}
+        messages={
+          format === "comma"
+            ? { ...m, sample: m.sample.replace("-3.50", "-3,50") }
+            : m
+        }
+        previewLimit={{ length: 2000, message: m.preview }}
         inputLimit={{ length: 100000, message: m.limit }}
         defaultUnique={false}
         extract={extractors[format]}

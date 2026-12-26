@@ -17,5 +17,6 @@
   "copy": "숫자 복사",
   "copied": "복사됨",
   "copyFailed": "복사 실패",
-  "download": "TXT 다운로드"
+  "download": "TXT 다운로드",
+  "preview": "처음 2,000개 결과만 표시됩니다. 복사하거나 다운로드하면 전체 목록이 포함됩니다."
 }

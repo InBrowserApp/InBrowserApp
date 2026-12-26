@@ -107,3 +107,43 @@ test("clears results on oversized input or no matches and recovers on edit", () 
   fireEvent.click(button(m.clear))
   expect(field(m.input).value).toBe("")
 })
+
+test("recognizes a letter with combining marks before an ID separator", () => {
+  for (const extract of [extractors.point, extractors.comma]) {
+    expect(extract("café-12 cafe\u0301-12 राशि-12 ◀️-12")).toEqual([
+      "12",
+      "12",
+      "12",
+      "-12",
+    ])
+  }
+})
+
+test("uses a decimal comma in a fresh example without changing existing input", () => {
+  render(<NumberExtractor lang="en" messages={m} />)
+  fireEvent.click(screen.getByText(m.comma))
+  fireEvent.click(button(m.example))
+  expect(field(m.output).value).toBe("007\n12\n-3,50\n007")
+  fireEvent.click(screen.getByText(m.point))
+  expect(field(m.input).value).toContain("-3,50")
+})
+
+test("caps the preview but copies and downloads every match", async () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<NumberExtractor lang="en" messages={m} />)
+  fireEvent.change(field(m.input), {
+    target: { value: "7 ".repeat(2000) + "9" },
+  })
+  expect(field(m.output).value.split("\n")).toHaveLength(2000)
+  expect(screen.getByText(m.preview)).toBeTruthy()
+  fireEvent.click(button(m.copy))
+  await screen.findByText(m.copied)
+  const full = "7\n".repeat(2000) + "9"
+  expect(writeText).toHaveBeenCalledWith(full)
+  fireEvent.click(button(m.download))
+  expect(await vi.mocked(downloadBlob).mock.calls[0]![0].text()).toBe(full)
+  fireEvent.click(screen.getByRole("checkbox", { name: m.unique }))
+  expect(screen.queryByText(m.preview)).toBeNull()
+  expect(field(m.output).value).toBe("7\n9")
+})

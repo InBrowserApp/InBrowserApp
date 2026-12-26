@@ -17,5 +17,6 @@
   "copy": "Sayıları kopyala",
   "copied": "Kopyalandı",
   "copyFailed": "Kopyalama başarısız",
-  "download": "TXT indir"
+  "download": "TXT indir",
+  "preview": "Yalnızca ilk 2.000 sonuç gösterilir. Kopyaladığınızda veya indirdiğinizde listenin tamamını alırsınız."
 }
