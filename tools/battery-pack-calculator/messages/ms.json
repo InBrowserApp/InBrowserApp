@@ -1,0 +1,21 @@
+{
+  "settings": "Sel dan konfigurasi",
+  "voltage": "Voltan nominal sel",
+  "capacity": "Kapasiti setiap sel",
+  "unit": "Unit kapasiti",
+  "series": "Kumpulan bersiri (S)",
+  "parallel": "Sel selari setiap kumpulan (P)",
+  "pack": "Pek bateri",
+  "count": "Jumlah sel",
+  "volts": "Voltan nominal",
+  "ah": "Kapasiti pek",
+  "wh": "Tenaga nominal",
+  "positive": "Masukkan nombor lebih besar daripada sifar.",
+  "whole": "Masukkan nombor bulat positif.",
+  "empty": "Masukkan keempat-empat nilai untuk melihat kadar pek.",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

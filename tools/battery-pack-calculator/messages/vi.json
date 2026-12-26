@@ -1,0 +1,21 @@
+{
+  "settings": "Cell pin và cấu hình",
+  "voltage": "Điện áp danh định mỗi cell",
+  "capacity": "Dung lượng mỗi cell",
+  "unit": "Đơn vị dung lượng",
+  "series": "Số nhóm nối tiếp (S)",
+  "parallel": "Số cell song song mỗi nhóm (P)",
+  "pack": "Bộ pin",
+  "count": "Tổng số cell",
+  "volts": "Điện áp danh định",
+  "ah": "Dung lượng bộ pin",
+  "wh": "Năng lượng danh định",
+  "positive": "Nhập số lớn hơn 0.",
+  "whole": "Nhập số nguyên dương.",
+  "empty": "Nhập cả bốn giá trị để xem thông số bộ pin.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

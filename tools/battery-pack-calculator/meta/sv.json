@@ -1,0 +1,4 @@
+{
+  "name": "Batteripaketkalkylator",
+  "description": "Beräkna batteripaketets spänning, kapacitet i Ah, energi i Wh och antal celler utifrån serie- och parallellkoppling. Jämför konfigurationer med cellkapacitet i mAh eller Ah."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Battery Pack Calculator",
+  "description": "Calculate battery pack voltage, capacity in Ah, energy in Wh and cell count from series and parallel connections. Compare configurations using cell ratings in mAh or Ah."
+}

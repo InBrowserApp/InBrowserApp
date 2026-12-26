@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator pakietu akumulatorów",
+  "description": "Oblicz napięcie pakietu, pojemność w Ah, energię w Wh i liczbę ogniw z połączeń szeregowych i równoległych. Porównaj konfiguracje na podstawie parametrów ogniwa w mAh lub Ah."
+}

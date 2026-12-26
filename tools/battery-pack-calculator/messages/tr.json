@@ -1,0 +1,21 @@
+{
+  "settings": "Hücreler ve yapılandırma",
+  "voltage": "Nominal hücre voltajı",
+  "capacity": "Hücre başına kapasite",
+  "unit": "Kapasite birimi",
+  "series": "Seri bağlı grup sayısı (S)",
+  "parallel": "Grup başına paralel hücre sayısı (P)",
+  "pack": "Batarya paketi",
+  "count": "Toplam hücre",
+  "volts": "Nominal voltaj",
+  "ah": "Paket kapasitesi",
+  "wh": "Nominal enerji",
+  "positive": "Sıfırdan büyük bir sayı girin.",
+  "whole": "Pozitif bir tam sayı girin.",
+  "empty": "Paket değerlerini görmek için dört değerin tümünü girin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

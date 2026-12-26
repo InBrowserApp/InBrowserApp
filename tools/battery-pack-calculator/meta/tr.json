@@ -1,0 +1,4 @@
+{
+  "name": "Batarya Paketi Hesaplayıcı",
+  "description": "Seri ve paralel bağlantılardan batarya paketi voltajını, Ah cinsinden kapasitesini, Wh cinsinden enerjisini ve hücre sayısını hesaplayın. mAh veya Ah hücre değerleriyle yapılandırmaları karşılaştırın."
+}

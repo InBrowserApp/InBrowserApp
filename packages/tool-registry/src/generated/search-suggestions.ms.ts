@@ -529,6 +529,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Pek Bateri",
+    slug: "battery-pack-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Tempoh Bateri",
     slug: "battery-runtime-calculator",
   },

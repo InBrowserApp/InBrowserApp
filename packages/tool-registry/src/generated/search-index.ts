@@ -13709,6 +13709,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "battery-pack-calculator",
+    category: "science",
+    icon: "battery-medium",
+    tags: [
+      "battery pack calculator",
+      "series parallel battery calculator",
+      "18650",
+      "21700",
+      "LiFePO4",
+      "10S3P",
+      "cell count",
+      "battery capacity",
+      "mAh",
+      "watt hours",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة حزمة البطارية",
+        description:
+          "احسب جهد حزمة البطارية وسعتها بوحدة Ah وطاقتها بوحدة Wh وعدد خلاياها من توصيلات التوالي والتوازي. قارن التكوينات باستخدام سعة الخلية بوحدة mAh أو Ah.",
+      },
+      de: {
+        name: "Akkupack-Rechner",
+        description:
+          "Berechnen Sie Spannung, Kapazität in Ah, Energie in Wh und Zellenzahl eines Akkupacks aus Reihen- und Parallelschaltung. Vergleichen Sie Varianten wie 10S3P und 5S6P.",
+      },
+      en: {
+        name: "Battery Pack Calculator",
+        description:
+          "Calculate battery pack voltage, capacity in Ah, energy in Wh and cell count from series and parallel connections. Compare configurations using cell ratings in mAh or Ah.",
+      },
+      es: {
+        name: "Calculadora de paquetes de baterías",
+        description:
+          "Calcula tensión, capacidad en Ah, energía en Wh y número de celdas de un paquete de baterías a partir de conexiones en serie y paralelo. Compara configuraciones con capacidades en mAh o Ah.",
+      },
+      fr: {
+        name: "Calculateur de pack batterie",
+        description:
+          "Calculez la tension, la capacité en Ah, l’énergie en Wh et le nombre de cellules d’un pack batterie. Comparez les montages en série et en parallèle.",
+      },
+      he: {
+        name: "מחשבון מארז סוללה",
+        description:
+          "חשבו את מתח מארז הסוללה, הקיבולת ב־Ah, האנרגיה ב־Wh ומספר התאים לפי חיבור בטור ובמקביל. השוו תצורות לפי נתוני תא ב־mAh או Ah.",
+      },
+      hi: {
+        name: "बैटरी पैक कैलकुलेटर",
+        description:
+          "सीरीज़ और समानांतर कनेक्शन से बैटरी पैक का वोल्टेज, Ah में क्षमता, Wh में ऊर्जा और सेल की संख्या निकालें। mAh या Ah में सेल रेटिंग से संयोजनों की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Paket Baterai",
+        description:
+          "Hitung tegangan, kapasitas Ah, energi Wh, dan jumlah sel paket baterai berdasarkan sambungan seri dan paralel. Bandingkan konfigurasi menggunakan kapasitas sel dalam mAh atau Ah.",
+      },
+      it: {
+        name: "Calcolatore pacco batteria",
+        description:
+          "Calcola tensione, capacità in Ah, energia in Wh e numero di celle di un pacco batteria da collegamenti in serie e parallelo. Confronta configurazioni con capacità delle celle in mAh o Ah.",
+      },
+      ja: {
+        name: "バッテリーパック計算機",
+        description:
+          "セルの直列・並列構成からバッテリーパックの電圧、容量（Ah）、エネルギー（Wh）、セル数を計算。セル容量をmAhまたはAhで入力して構成を比較できます。",
+      },
+      ko: {
+        name: "배터리 팩 계산기",
+        description:
+          "셀의 직렬 및 병렬 연결을 바탕으로 배터리 팩의 전압, 용량(Ah), 에너지(Wh), 셀 수를 계산하세요. 셀 용량을 mAh 또는 Ah로 입력해 구성을 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pek Bateri",
+        description:
+          "Kira voltan, kapasiti Ah, tenaga Wh dan jumlah sel pek bateri berdasarkan sambungan bersiri dan selari. Bandingkan konfigurasi menggunakan kapasiti sel dalam mAh atau Ah.",
+      },
+      nl: {
+        name: "Accupakketcalculator",
+        description:
+          "Bereken spanning, capaciteit in Ah, energie in Wh en aantal cellen van een accupakket op basis van serie- en parallelschakelingen. Vergelijk configuraties met celcapaciteit in mAh of Ah.",
+      },
+      no: {
+        name: "Batteripakkekalkulator",
+        description:
+          "Beregn batteripakkens spenning, kapasitet i Ah, energi i Wh og antall celler fra serie- og parallellkoblinger. Sammenlign konfigurasjoner med cellekapasitet i mAh eller Ah.",
+      },
+      pl: {
+        name: "Kalkulator pakietu akumulatorów",
+        description:
+          "Oblicz napięcie pakietu, pojemność w Ah, energię w Wh i liczbę ogniw z połączeń szeregowych i równoległych. Porównaj konfiguracje na podstawie parametrów ogniwa w mAh lub Ah.",
+      },
+      pt: {
+        name: "Calculadora de pacote de baterias",
+        description:
+          "Calcule tensão, capacidade em Ah, energia em Wh e quantidade de células de um pacote de baterias a partir de ligações em série e paralelo. Compare configurações usando capacidades em mAh ou Ah.",
+      },
+      ru: {
+        name: "Калькулятор аккумуляторной сборки",
+        description:
+          "Рассчитайте напряжение сборки, ёмкость в Ah, энергию в Wh и число элементов при последовательном и параллельном соединении. Сравните конфигурации по ёмкости элемента в mAh или Ah.",
+      },
+      sv: {
+        name: "Batteripaketkalkylator",
+        description:
+          "Beräkna batteripaketets spänning, kapacitet i Ah, energi i Wh och antal celler utifrån serie- och parallellkoppling. Jämför konfigurationer med cellkapacitet i mAh eller Ah.",
+      },
+      th: {
+        name: "เครื่องคำนวณชุดแบตเตอรี่",
+        description:
+          "คำนวณแรงดัน ความจุ Ah พลังงาน Wh และจำนวนเซลล์ของชุดแบตเตอรี่จากการต่ออนุกรมและขนาน เปรียบเทียบรูปแบบโดยใช้ความจุเซลล์หน่วย mAh หรือ Ah",
+      },
+      tr: {
+        name: "Batarya Paketi Hesaplayıcı",
+        description:
+          "Seri ve paralel bağlantılardan batarya paketi voltajını, Ah cinsinden kapasitesini, Wh cinsinden enerjisini ve hücre sayısını hesaplayın. mAh veya Ah hücre değerleriyle yapılandırmaları karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính bộ pin",
+        description:
+          "Tính điện áp, dung lượng Ah, năng lượng Wh và số cell của bộ pin từ cấu hình nối tiếp và song song. So sánh cấu hình với dung lượng cell tính bằng mAh hoặc Ah.",
+      },
+      "zh-CN": {
+        name: "电池组串并联计算器",
+        description:
+          "输入单节电芯的标称电压、容量和串并联数量，计算电池组的总节数、电压、容量（Ah）和能量（Wh），对比 10S3P 等不同配置。",
+      },
+      "zh-TW": {
+        name: "電池組計算機",
+        description:
+          "依電芯串聯與並聯配置計算電池組電壓、容量（Ah）、能量（Wh）及電芯數。使用 mAh 或 Ah 的電芯額定容量比較不同配置。",
+      },
+    },
+  },
+  {
     slug: "battery-runtime-calculator",
     category: "science",
     secondaryCategories: ["time"],

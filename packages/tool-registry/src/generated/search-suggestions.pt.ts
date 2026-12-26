@@ -529,6 +529,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calculadora de pacote de baterias",
+    slug: "battery-pack-calculator",
+  },
+  {
+    category: "science",
     name: "Calculadora de autonomia de bateria",
     slug: "battery-runtime-calculator",
   },

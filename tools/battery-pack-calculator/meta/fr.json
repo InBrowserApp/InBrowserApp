@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de pack batterie",
+  "description": "Calculez la tension, la capacité en Ah, l’énergie en Wh et le nombre de cellules d’un pack batterie. Comparez les montages en série et en parallèle."
+}

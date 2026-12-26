@@ -1,0 +1,21 @@
+{
+  "settings": "Células e configuração",
+  "voltage": "Tensão nominal da célula",
+  "capacity": "Capacidade por célula",
+  "unit": "Unidade de capacidade",
+  "series": "Grupos em série (S)",
+  "parallel": "Células por grupo (P)",
+  "pack": "Pacote de baterias",
+  "count": "Total de células",
+  "volts": "Tensão nominal",
+  "ah": "Capacidade do pacote",
+  "wh": "Energia nominal",
+  "positive": "Informe um número maior que zero.",
+  "whole": "Informe um número inteiro positivo.",
+  "empty": "Informe os quatro valores para ver as especificações do pacote.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

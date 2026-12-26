@@ -529,6 +529,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Công cụ tính bộ pin",
+    slug: "battery-pack-calculator",
+  },
+  {
+    category: "science",
     name: "Máy tính thời gian dùng pin",
     slug: "battery-runtime-calculator",
   },

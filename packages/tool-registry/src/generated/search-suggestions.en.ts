@@ -529,6 +529,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Battery Pack Calculator",
+    slug: "battery-pack-calculator",
+  },
+  {
+    category: "science",
     name: "Battery Runtime Calculator",
     slug: "battery-runtime-calculator",
   },

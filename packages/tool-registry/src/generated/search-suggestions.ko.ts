@@ -529,6 +529,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "배터리 팩 계산기",
+    slug: "battery-pack-calculator",
+  },
+  {
+    category: "science",
     name: "배터리 사용 시간 계산기",
     slug: "battery-runtime-calculator",
   },

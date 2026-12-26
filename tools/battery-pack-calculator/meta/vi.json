@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính bộ pin",
+  "description": "Tính điện áp, dung lượng Ah, năng lượng Wh và số cell của bộ pin từ cấu hình nối tiếp và song song. So sánh cấu hình với dung lượng cell tính bằng mAh hoặc Ah."
+}

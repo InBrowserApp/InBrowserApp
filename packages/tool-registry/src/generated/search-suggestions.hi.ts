@@ -529,6 +529,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "बैटरी पैक कैलकुलेटर",
+    slug: "battery-pack-calculator",
+  },
+  {
+    category: "science",
     name: "बैटरी रनटाइम कैलकुलेटर",
     slug: "battery-runtime-calculator",
   },
