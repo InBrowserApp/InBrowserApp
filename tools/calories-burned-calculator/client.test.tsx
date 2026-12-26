@@ -101,3 +101,13 @@ test("isolates values and units in right-to-left clipboard text", () => {
     expect.stringContaining("\u206680 kg\u2069")
   )
 })
+test("accepts a converted weight when pasted back and offers a 10 km/h run", () => {
+  const converted = calc({ weight: "1", unit: "lb" })
+  expect(converted.displayed).toBe("0.45359237")
+  expect(calc({ weight: converted.displayed }).result).toEqual(converted.result)
+  render(<Calculator lang="en" messages={m} />)
+  screen.getByRole("option", { name: /Running.*9.7–10.1 km/ })
+  change(m.activity, "runTen")
+  screen.getByText("9.3 MET")
+  expect(screen.getByText("390.6").textContent).toBe("390.6 kcal")
+})

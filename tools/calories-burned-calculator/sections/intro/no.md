@@ -8,7 +8,7 @@ Velg aktiviteten som passer best til innsatsen din, og oppgi vekt og antall minu
 
 En metabolsk ekvivalent (MET) uttrykker energikostnaden ved en aktivitet sammenlignet med et standard hvilenivå. Forvalgene kommer fra [Adult Compendium of Physical Activities 2024](https://pacompendium.com/adult-compendium/) for voksne fra 19 til 59 år. For en annen aktivitet kan du slå opp MET-verdien og velge **Egen MET-verdi**.
 
-Beregningen antar 3,5 mL oksygen per kilo per minutt i hvile og omtrent 5 kcal per liter oksygen. Med vekt i kilo er formelen `kcal = MET × 3,5 × vekt × minutter / 200`. Eksempelet med [rask gange](https://pacompendium.com/walking/) bruker 4,8 MET: `4,8 × 3,5 × 80 × 30 / 200 = 201,6 kcal`. For aktive kalorier erstattes MET med MET minus én.
+Beregningen antar 3,5 mL oksygen per kilo per minutt i hvile og omtrent 5 kcal per liter oksygen. Med vekt i kilo er formelen `kcal = MET × 3,5 × vekt × minutter / 200`. Eksempelet med [rask gange](https://pacompendium.com/walking/) bruker 4,8 MET: `4,8 × 3,5 × 80 × 30 / 200 = 201,6 kcal`. For aktive kalorier erstattes MET med MET minus én. Siden hver verdi avrundes for seg, kan summen av de to delene avvike fra totalen med 0,1 kcal.
 
 ## Hvorfor viser klokken min et annet tall?
 

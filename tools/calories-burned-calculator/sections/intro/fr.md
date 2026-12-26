@@ -8,7 +8,7 @@ Choisissez l’activité qui correspond le mieux à votre effort, puis saisissez
 
 Un équivalent métabolique (MET) exprime le coût énergétique d’une activité par rapport à un niveau de repos standard. Les valeurs proposées proviennent du [Adult Compendium of Physical Activities 2024](https://pacompendium.com/adult-compendium/) pour les adultes de 19 à 59 ans. Pour une autre activité, cherchez sa valeur MET et choisissez **Valeur MET personnalisée**.
 
-L’estimation suppose au repos 3,5 mL d’oxygène par kilogramme et par minute et environ 5 kcal par litre d’oxygène. Avec le poids en kilogrammes, la formule est `kcal = MET × 3,5 × poids × minutes / 200`. L’exemple de [marche rapide](https://pacompendium.com/walking/) utilise 4,8 MET : `4,8 × 3,5 × 80 × 30 / 200 = 201,6 kcal`. Pour les calories actives, remplacez MET par MET moins un.
+L’estimation suppose au repos 3,5 mL d’oxygène par kilogramme et par minute et environ 5 kcal par litre d’oxygène. Avec le poids en kilogrammes, la formule est `kcal = MET × 3,5 × poids × minutes / 200`. L’exemple de [marche rapide](https://pacompendium.com/walking/) utilise 4,8 MET : `4,8 × 3,5 × 80 × 30 / 200 = 201,6 kcal`. Pour les calories actives, remplacez MET par MET moins un. Chaque valeur étant arrondie séparément, la somme des deux composantes peut différer du total de 0,1 kcal.
 
 ## Pourquoi ma montre affiche-t-elle un autre résultat ?
 

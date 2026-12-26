@@ -8,7 +8,7 @@ Eforunuza en uygun aktiviteyi seçin; kilonuzu ve egzersiz süresini dakika cins
 
 Metabolik eşdeğer (MET), bir aktivitenin enerji maliyetini standart dinlenme düzeyine göre ifade eder. Hazır değerler, 19–59 yaş arası yetişkinler için [2024 Yetişkin Fiziksel Aktivite Özeti](https://pacompendium.com/adult-compendium/) kaynağını kullanır. Başka bir aktivite için MET değerini bulup **Özel MET değeri** seçeneğini kullanın.
 
-Tahminde dinlenme sırasında kilogram başına dakikada 3,5 mL oksijen ve litre oksijen başına yaklaşık 5 kcal varsayılır. Ağırlık kilogram cinsindeyken formül `kcal = MET × 3.5 × ağırlık × dakika / 200` şeklindedir. [Tempolu yürüyüş](https://pacompendium.com/walking/) örneğinde 4,8 MET kullanılır: `4.8 × 3.5 × 80 × 30 / 200 = 201.6 kcal`. Aktif kaloriyi hesaplamak için MET yerine MET eksi bir kullanın.
+Tahminde dinlenme sırasında kilogram başına dakikada 3,5 mL oksijen ve litre oksijen başına yaklaşık 5 kcal varsayılır. Ağırlık kilogram cinsindeyken formül `kcal = MET × 3.5 × ağırlık × dakika / 200` şeklindedir. [Tempolu yürüyüş](https://pacompendium.com/walking/) örneğinde 4,8 MET kullanılır: `4.8 × 3.5 × 80 × 30 / 200 = 201.6 kcal`. Aktif kaloriyi hesaplamak için MET yerine MET eksi bir kullanın. Her değer ayrı ayrı yuvarlandığından iki değerin toplamı gösterilen toplamdan 0,1 kcal farklı olabilir.
 
 ## Saatim neden farklı bir sayı gösteriyor?
 

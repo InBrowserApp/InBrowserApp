@@ -8,7 +8,7 @@ Wybierz aktywność najlepiej odpowiadającą wysiłkowi, a następnie podaj mas
 
 Równoważnik metaboliczny (MET) wyraża wydatek energetyczny aktywności względem standardowego poziomu spoczynkowego. Gotowe wartości pochodzą z [kompendium aktywności fizycznych dla dorosłych z 2024 roku](https://pacompendium.com/adult-compendium/) dla osób w wieku 19–59 lat. Dla innej aktywności znajdź jej wartość MET i wybierz **Własna wartość MET**.
 
-Szacunek zakłada 3,5 ml tlenu na kilogram na minutę w spoczynku oraz około 5 kcal na litr tlenu. Dla masy w kilogramach wzór to `kcal = MET × 3.5 × masa ciała × czas w minutach / 200`. W przykładzie [szybkiego marszu](https://pacompendium.com/walking/) przyjęto 4,8 MET, więc `4.8 × 3.5 × 80 × 30 / 200 = 201.6 kcal`. Aby obliczyć kalorie aktywne, zastąp MET wartością MET minus jeden.
+Szacunek zakłada 3,5 ml tlenu na kilogram na minutę w spoczynku oraz około 5 kcal na litr tlenu. Dla masy w kilogramach wzór to `kcal = MET × 3.5 × masa ciała × czas w minutach / 200`. W przykładzie [szybkiego marszu](https://pacompendium.com/walking/) przyjęto 4,8 MET, więc `4.8 × 3.5 × 80 × 30 / 200 = 201.6 kcal`. Aby obliczyć kalorie aktywne, zastąp MET wartością MET minus jeden. Każda wartość jest zaokrąglana osobno, dlatego suma obu części może się różnić od całości o 0,1 kcal.
 
 ## Dlaczego zegarek pokazuje inny wynik?
 

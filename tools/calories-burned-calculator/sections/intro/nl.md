@@ -8,7 +8,7 @@ Kies de activiteit die het best bij je inspanning past en vul je gewicht en het 
 
 Een metabool equivalent (MET) geeft het energieverbruik van een activiteit weer ten opzichte van een standaard rustniveau. De standaardwaarden komen uit het [Adult Compendium of Physical Activities 2024](https://pacompendium.com/adult-compendium/) voor volwassenen van 19–59 jaar. Zoek voor een andere activiteit de MET-waarde op en kies **Eigen MET-waarde**.
 
-De schatting gaat uit van 3,5 mL zuurstof per kilogram per minuut in rust en ongeveer 5 kcal per liter zuurstof. Met het gewicht in kilogram is de formule `kcal = MET × 3,5 × gewicht × minuten / 200`. Het voorbeeld van [stevig wandelen](https://pacompendium.com/walking/) gebruikt 4,8 MET: `4,8 × 3,5 × 80 × 30 / 200 = 201,6 kcal`. Voor actieve calorieën vervang je MET door MET min één.
+De schatting gaat uit van 3,5 mL zuurstof per kilogram per minuut in rust en ongeveer 5 kcal per liter zuurstof. Met het gewicht in kilogram is de formule `kcal = MET × 3,5 × gewicht × minuten / 200`. Het voorbeeld van [stevig wandelen](https://pacompendium.com/walking/) gebruikt 4,8 MET: `4,8 × 3,5 × 80 × 30 / 200 = 201,6 kcal`. Voor actieve calorieën vervang je MET door MET min één. Doordat elk getal apart wordt afgerond, kan de som van beide delen 0,1 kcal afwijken van het totaal.
 
 ## Waarom geeft mijn horloge een ander getal aan?
 

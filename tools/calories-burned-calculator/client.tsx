@@ -43,13 +43,16 @@ export default function CaloriesBurnedCalculator({
   const { activity, duration, custom } = input
   const { errors, result, displayed } = estimate(input, lang, unit)
   const empty = !displayed && !duration && !(activity === "custom" && custom)
+  const label = (k: Activity) => m[k === "runTen" ? "run" : k]
   const range = speed(activity, lang)
   const met = activities[activity]?.toLocaleString(lang) ?? custom.trim()
   const isolate = (text: string) =>
     lang === "ar" || lang === "he" ? "\u2066" + text + "\u2069" : text
   const copy = result
     ? [
-        m[activity] + " · " + isolate(met + " MET"),
+        label(activity) +
+          " · " +
+          isolate([met + " MET", range].filter(Boolean).join(" · ")),
         m.weight + ": " + isolate(displayed.trim() + " " + unit),
         m.duration + ": " + duration.trim(),
         ...outputs.map((k) => m[k] + ": " + isolate(result[k] + " kcal")),
@@ -139,7 +142,7 @@ export default function CaloriesBurnedCalculator({
         <div className="grid min-w-0 gap-1.5">
           <Label htmlFor={id + "activity"}>{m.activity}</Label>
           <div className="relative flex min-h-11 items-center justify-between gap-2 rounded-lg border border-input px-3 py-2 focus-within:ring-2 focus-within:ring-ring">
-            <span aria-hidden="true">{m[activity]}</span>
+            <span aria-hidden="true">{label(activity)}</span>
             <ChevronDown
               aria-hidden="true"
               className="size-4 shrink-0 text-muted-foreground"
@@ -147,6 +150,9 @@ export default function CaloriesBurnedCalculator({
             <select
               id={id + "activity"}
               className="absolute inset-0 size-full min-w-0 cursor-pointer text-base opacity-0"
+              aria-describedby={
+                activity === "custom" ? undefined : id + "-intensity"
+              }
               value={activity}
               onChange={(e) =>
                 setInput({ ...input, activity: e.target.value as Activity })
@@ -154,13 +160,16 @@ export default function CaloriesBurnedCalculator({
             >
               {keys.map((k) => (
                 <option key={k} value={k}>
-                  {m[k]}
+                  {[label(k), speed(k, lang)].filter(Boolean).join(" · ")}
                 </option>
               ))}
             </select>
           </div>
           {activity !== "custom" && (
-            <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted-foreground">
+            <p
+              id={id + "-intensity"}
+              className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted-foreground"
+            >
               <bdi dir="ltr" className="font-medium text-foreground">
                 {met} MET
               </bdi>
@@ -179,7 +188,7 @@ export default function CaloriesBurnedCalculator({
             key={copy}
             className={action}
             value={copy}
-            disabled={!ready || !copy}
+            disabled={!ready}
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}

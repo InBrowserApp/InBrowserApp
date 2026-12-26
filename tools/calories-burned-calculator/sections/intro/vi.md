@@ -8,7 +8,7 @@ Chọn hoạt động phù hợp nhất với mức gắng sức, rồi nhập c
 
 Đơn vị chuyển hóa tương đương (MET) biểu thị năng lượng tiêu hao khi hoạt động so với mức nghỉ tiêu chuẩn. Các mức có sẵn dùng [Danh mục hoạt động thể chất người lớn 2024](https://pacompendium.com/adult-compendium/) cho người từ 19–59 tuổi. Với hoạt động khác, hãy tra giá trị MET và chọn **Giá trị MET tùy chỉnh**.
 
-Ước tính giả định mức tiêu thụ oxy khi nghỉ là 3,5 mL mỗi kg mỗi phút và khoảng 5 kcal mỗi lít oxy. Với cân nặng tính bằng kg, công thức là `kcal = MET × 3.5 × cân nặng × số phút / 200`. Ví dụ [đi bộ nhanh](https://pacompendium.com/walking/) dùng 4,8 MET, nên `4.8 × 3.5 × 80 × 30 / 200 = 201.6 kcal`. Để tính calo hoạt động, thay MET bằng MET trừ một.
+Ước tính giả định mức tiêu thụ oxy khi nghỉ là 3,5 mL mỗi kg mỗi phút và khoảng 5 kcal mỗi lít oxy. Với cân nặng tính bằng kg, công thức là `kcal = MET × 3.5 × cân nặng × số phút / 200`. Ví dụ [đi bộ nhanh](https://pacompendium.com/walking/) dùng 4,8 MET, nên `4.8 × 3.5 × 80 × 30 / 200 = 201.6 kcal`. Để tính calo hoạt động, thay MET bằng MET trừ một. Vì từng giá trị được làm tròn riêng, tổng hai thành phần có thể lệch 0,1 kcal so với tổng hiển thị.
 
 ## Tại sao đồng hồ hiển thị số khác?
 

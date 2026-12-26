@@ -8,7 +8,7 @@ Escolha a atividade mais próxima do seu esforço e informe seu peso e os minuto
 
 Um equivalente metabólico (MET) expressa o custo energético de uma atividade em relação a um nível padrão de repouso. Os valores predefinidos vêm do [Adult Compendium of Physical Activities de 2024](https://pacompendium.com/adult-compendium/) para adultos de 19 a 59 anos. Para outra atividade, consulte seu valor e escolha **Valor MET personalizado**.
 
-A estimativa considera, em repouso, 3,5 mL de oxigênio por quilograma por minuto e cerca de 5 kcal por litro de oxigênio. Com o peso em quilogramas, a fórmula é `kcal = MET × 3,5 × peso × minutos / 200`. O exemplo de [caminhada rápida](https://pacompendium.com/walking/) usa 4,8 MET: `4,8 × 3,5 × 80 × 30 / 200 = 201,6 kcal`. Para calorias ativas, substitua MET por MET menos um.
+A estimativa considera, em repouso, 3,5 mL de oxigênio por quilograma por minuto e cerca de 5 kcal por litro de oxigênio. Com o peso em quilogramas, a fórmula é `kcal = MET × 3,5 × peso × minutos / 200`. O exemplo de [caminhada rápida](https://pacompendium.com/walking/) usa 4,8 MET: `4,8 × 3,5 × 80 × 30 / 200 = 201,6 kcal`. Para calorias ativas, substitua MET por MET menos um. Como cada valor é arredondado separadamente, a soma das duas parcelas pode diferir do total em 0,1 kcal.
 
 ## Por que meu relógio mostra outro valor?
 

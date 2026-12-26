@@ -8,7 +8,7 @@ Wähle die Aktivität, die deiner Belastung am besten entspricht, und gib Gewich
 
 Ein metabolisches Äquivalent (MET) beschreibt den Energieaufwand einer Aktivität im Verhältnis zu einem standardisierten Ruhewert. Die Vorgaben stammen aus dem [Adult Compendium of Physical Activities 2024](https://pacompendium.com/adult-compendium/) für Erwachsene von 19 bis 59 Jahren. Für andere Aktivitäten kannst du den MET-Wert nachschlagen und **Eigener MET-Wert** wählen.
 
-Die Schätzung setzt in Ruhe 3,5 mL Sauerstoff pro Kilogramm und Minute sowie etwa 5 kcal pro Liter Sauerstoff voraus. Bei Gewicht in Kilogramm lautet die Formel `kcal = MET × 3,5 × Gewicht × Minuten / 200`. Das Beispiel für [zügiges Gehen](https://pacompendium.com/walking/) verwendet 4,8 MET: `4,8 × 3,5 × 80 × 30 / 200 = 201,6 kcal`. Für aktive Kalorien wird MET durch MET minus eins ersetzt.
+Die Schätzung setzt in Ruhe 3,5 mL Sauerstoff pro Kilogramm und Minute sowie etwa 5 kcal pro Liter Sauerstoff voraus. Bei Gewicht in Kilogramm lautet die Formel `kcal = MET × 3,5 × Gewicht × Minuten / 200`. Das Beispiel für [zügiges Gehen](https://pacompendium.com/walking/) verwendet 4,8 MET: `4,8 × 3,5 × 80 × 30 / 200 = 201,6 kcal`. Für aktive Kalorien wird MET durch MET minus eins ersetzt. Durch das separate Runden kann die Summe der beiden Anteile um 0,1 kcal vom Gesamtwert abweichen.
 
 ## Warum zeigt meine Uhr einen anderen Wert?
 

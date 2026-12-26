@@ -8,7 +8,7 @@ Pilih aktivitas yang paling sesuai dengan intensitas Anda, lalu masukkan berat b
 
 Metabolic equivalent (MET) menyatakan energi aktivitas relatif terhadap tingkat istirahat standar. Pilihan bawaan menggunakan [Kompendium Aktivitas Fisik Dewasa 2024](https://pacompendium.com/adult-compendium/) untuk orang dewasa usia 19–59 tahun. Untuk aktivitas lain, cari nilai MET dan pilih **Nilai MET khusus**.
 
-Perkiraan mengasumsikan 3,5 mL oksigen per kilogram per menit saat istirahat dan sekitar 5 kcal per liter oksigen. Dengan berat dalam kilogram, rumusnya `kcal = MET × 3.5 × berat badan × menit / 200`. Contoh [jalan cepat](https://pacompendium.com/walking/) menggunakan 4,8 MET, sehingga `4.8 × 3.5 × 80 × 30 / 200 = 201.6 kcal`. Untuk kalori aktif, ganti MET dengan MET dikurangi satu.
+Perkiraan mengasumsikan 3,5 mL oksigen per kilogram per menit saat istirahat dan sekitar 5 kcal per liter oksigen. Dengan berat dalam kilogram, rumusnya `kcal = MET × 3.5 × berat badan × menit / 200`. Contoh [jalan cepat](https://pacompendium.com/walking/) menggunakan 4,8 MET, sehingga `4.8 × 3.5 × 80 × 30 / 200 = 201.6 kcal`. Untuk kalori aktif, ganti MET dengan MET dikurangi satu. Karena setiap nilai dibulatkan terpisah, jumlah keduanya bisa berbeda 0,1 kkal dari total yang ditampilkan.
 
 ## Mengapa jam tangan saya menunjukkan angka berbeda?
 

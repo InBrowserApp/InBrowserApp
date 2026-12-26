@@ -8,7 +8,7 @@ Select the activity that best matches your effort, then enter your weight and mi
 
 A metabolic equivalent (MET) expresses the energy cost of an activity relative to a standard resting level. The presets use the [2024 Adult Compendium of Physical Activities](https://pacompendium.com/adult-compendium/) for adults aged 19–59. For another activity, look up its MET value and choose **Custom MET value**.
 
-The estimate assumes 3.5 mL of oxygen per kilogram per minute at rest and about 5 kcal per liter of oxygen. With weight in kilograms, the formula is `kcal = MET × 3.5 × weight × minutes / 200`. The [brisk walking](https://pacompendium.com/walking/) example uses 4.8 MET, so `4.8 × 3.5 × 80 × 30 / 200 = 201.6 kcal`. For active calories, replace MET with MET minus one.
+The estimate assumes 3.5 mL of oxygen per kilogram per minute at rest and about 5 kcal per liter of oxygen. With weight in kilograms, the formula is `kcal = MET × 3.5 × weight × minutes / 200`. The [brisk walking](https://pacompendium.com/walking/) example uses 4.8 MET, so `4.8 × 3.5 × 80 × 30 / 200 = 201.6 kcal`. For active calories, replace MET with MET minus one. Rounding each value separately can make the two parts differ from the total by 0.1 kcal.
 
 ## Why does my watch show a different number?
 

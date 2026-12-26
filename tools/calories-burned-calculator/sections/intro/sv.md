@@ -8,7 +8,7 @@ Välj aktiviteten som bäst motsvarar din ansträngning och ange vikt och antal 
 
 En metabol ekvivalent (MET) anger en aktivitets energikostnad i förhållande till en standardiserad vilonivå. Förvalen kommer från [Adult Compendium of Physical Activities 2024](https://pacompendium.com/adult-compendium/) för vuxna 19–59 år. För en annan aktivitet kan du slå upp MET-värdet och välja **Eget MET-värde**.
 
-Beräkningen antar 3,5 mL syre per kilogram och minut i vila och cirka 5 kcal per liter syre. Med vikten i kilogram är formeln `kcal = MET × 3,5 × vikt × minuter / 200`. Exemplet med [rask promenad](https://pacompendium.com/walking/) använder 4,8 MET: `4,8 × 3,5 × 80 × 30 / 200 = 201,6 kcal`. För aktiva kalorier ersätts MET med MET minus ett.
+Beräkningen antar 3,5 mL syre per kilogram och minut i vila och cirka 5 kcal per liter syre. Med vikten i kilogram är formeln `kcal = MET × 3,5 × vikt × minuter / 200`. Exemplet med [rask promenad](https://pacompendium.com/walking/) använder 4,8 MET: `4,8 × 3,5 × 80 × 30 / 200 = 201,6 kcal`. För aktiva kalorier ersätts MET med MET minus ett. Eftersom varje värde avrundas för sig kan summan av delarna skilja sig från totalen med 0,1 kcal.
 
 ## Varför visar min klocka ett annat värde?
 
