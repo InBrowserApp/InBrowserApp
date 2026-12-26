@@ -86,6 +86,11 @@ test("updates the comparison, copies it and clears private inputs", async () => 
     fireEvent.change(screen.getByLabelText(label), { target: { value } })
   click(m.example)
   screen.getByText("1,200.00")
+  const live = screen.getByText(m.over).parentElement!
+  expect(live.getAttribute("aria-live")).toBe("polite")
+  fill(m.listing, "1100")
+  expect(live.textContent).toContain(m.under)
+  fill(m.listing, "1250")
   click(m.copy)
   await waitFor(() =>
     expect(writeText).toHaveBeenCalledWith(
@@ -100,4 +105,19 @@ test("updates the comparison, copies it and clears private inputs", async () => 
   click(m.clear)
   screen.getByText(m.empty)
   expect(document.activeElement).toBe(screen.getByLabelText(m.gross))
+})
+
+test("rejects ambiguous pasted groups and formats negative zero consistently", () => {
+  expect(solve({ gross: "60,000", period: "annual" }, "de").errors.gross).toBe(
+    "invalid"
+  )
+  expect(solve({ gross: "5.000" }).errors.gross).toBe("invalid")
+  expect(solve({ share: "30.000" }).errors.share).toBe("rateError")
+  const r = solve({
+    net: "-0",
+    gross: "-0.00",
+    extras: "-0",
+    listing: "-0",
+  }).result
+  expect(r?.rows.map((row) => row.value)).toEqual(Array(6).fill("0.00"))
 })

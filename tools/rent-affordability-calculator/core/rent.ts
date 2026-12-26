@@ -44,16 +44,19 @@ export function calculate(input: typeof blank, lang: string) {
       raw.length > 32 || /[eE]/.test(raw)
         ? null
         : parseDecimalText(raw, lang, { allowGrouping: false })
-    const n = parsed?.kind === "valid" ? new Decimal(parsed.value) : null
+    // Validate the typed precision before Decimal discards trailing zeros.
+    const n =
+      parsed?.kind === "valid" && !/\.\d{3}/.test(parsed.value)
+        ? new Decimal(parsed.value)
+        : null
     if (
       !n ||
-      n.dp() > 2 ||
       (field === "share" ? n.lte(0) || n.gt(100) : n.lt(0) || n.gt(1e12))
     ) {
       errors[field] = field === "share" ? "rateError" : "invalid"
       return
     }
-    return n
+    return n.abs() // Normalize signed zero after rejecting negative amounts.
   }
   const gross = read("gross"),
     share = read("share")
@@ -89,9 +92,8 @@ export function calculate(input: typeof blank, lang: string) {
   add("extras", extras)
   if (room.lt(0)) add("gap", room.neg())
   if (listing) {
-    const cost = listing.plus(extras)
-    add("total", cost)
-    const diff = budget.minus(cost)
+    add("total", listing.plus(extras))
+    const diff = room.minus(listing)
     add(diff.lt(0) ? "over" : diff.gt(0) ? "under" : "exact", diff.abs())
   }
   return { errors, result: { limit: money(Decimal.max(0, room)), rows } }

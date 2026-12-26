@@ -142,21 +142,29 @@ export default function RentAffordabilityCalculator({
                 {result.limit}
               </output>
               <dl className="divide-y">
-                {result.rows.map(({ key, value }) => (
-                  <div
-                    key={key}
-                    className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 py-2.5"
-                  >
-                    <dt className="text-sm text-muted-foreground">{m[key]}</dt>
-                    <dd
-                      dir="ltr"
-                      className="min-w-0 font-medium tabular-nums data-[negative=true]:text-destructive"
-                      data-negative={key === "over" || key === "gap"}
+                {result.rows.map(({ key, value }) => {
+                  const comparison =
+                    key === "over" || key === "under" || key === "exact"
+                  return (
+                    <div
+                      key={comparison ? "comparison" : key}
+                      aria-live={comparison ? "polite" : undefined}
+                      aria-atomic={comparison || undefined}
+                      className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 py-2.5"
                     >
-                      {value}
-                    </dd>
-                  </div>
-                ))}
+                      <dt className="text-sm text-muted-foreground">
+                        {m[key]}
+                      </dt>
+                      <dd
+                        dir="ltr"
+                        className="min-w-0 font-medium tabular-nums data-[negative=true]:text-destructive"
+                        data-negative={key === "over" || key === "gap"}
+                      >
+                        {value}
+                      </dd>
+                    </div>
+                  )
+                })}
               </dl>
             </>
           ) : (
