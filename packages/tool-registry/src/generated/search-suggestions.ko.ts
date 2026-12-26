@@ -4278,6 +4278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "math",
+    name: "식물 간격 계산기",
+    slug: "plant-spacing-calculator",
+  },
+  {
     category: "time",
     name: "배속 재생 시간 계산기",
     slug: "playback-speed-calculator",

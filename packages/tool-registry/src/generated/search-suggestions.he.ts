@@ -4278,6 +4278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "math",
+    name: "מחשבון מרווחי שתילה",
+    slug: "plant-spacing-calculator",
+  },
+  {
     category: "time",
     name: "מחשבון זמן צפייה והאזנה לפי מהירות",
     slug: "playback-speed-calculator",

@@ -4278,6 +4278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "math",
+    name: "Bitki Aralığı Hesaplayıcı",
+    slug: "plant-spacing-calculator",
+  },
+  {
     category: "time",
     name: "Oynatma Süresi Hesaplayıcı",
     slug: "playback-speed-calculator",

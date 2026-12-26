@@ -4278,6 +4278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "math",
+    name: "Pflanzabstand-Rechner",
+    slug: "plant-spacing-calculator",
+  },
+  {
     category: "time",
     name: "Wiedergabezeit berechnen",
     slug: "playback-speed-calculator",

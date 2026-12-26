@@ -4278,6 +4278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "math",
+    name: "पौधों की दूरी कैलकुलेटर",
+    slug: "plant-spacing-calculator",
+  },
+  {
     category: "time",
     name: "प्लेबैक स्पीड कैलकुलेटर",
     slug: "playback-speed-calculator",

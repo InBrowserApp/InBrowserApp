@@ -1062,6 +1062,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "place-card-maker": () => import("@tool/place-card-maker/page"),
   "placeholder-image-generator": () =>
     import("@tool/placeholder-image-generator/page"),
+  "plant-spacing-calculator": () =>
+    import("@tool/plant-spacing-calculator/page"),
   "playback-speed-calculator": () =>
     import("@tool/playback-speed-calculator/page"),
   "plot-digitizer": () => import("@tool/plot-digitizer/page"),

@@ -111034,6 +111034,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "plant-spacing-calculator",
+    category: "math",
+    icon: "sprout",
+    tags: [
+      "plant spacing calculator",
+      "plants per row",
+      "row spacing",
+      "raised bed layout",
+      "garden planner",
+      "plant population",
+      "planting distance",
+      "vegetable garden",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المسافة بين النباتات",
+        description:
+          "احسب عدد النباتات التي تتسع لها مساحة الزراعة. أدخل المسافات بين النباتات والصفوف لرؤية مخطط الزراعة وعدد النباتات في الصف وموضع أول شتلة.",
+      },
+      de: {
+        name: "Pflanzabstand-Rechner",
+        description:
+          "Berechne, wie viele Pflanzen in ein Beet passen. Gib Pflanz- und Reihenabstand ein, um einen Pflanzplan, die Pflanzen pro Reihe und die Position der ersten Jungpflanze zu sehen.",
+      },
+      en: {
+        name: "Plant Spacing Calculator",
+        description:
+          "Find how many plants fit in a garden bed. Enter plant and row spacing to see a planting diagram, plants per row and where to place the first seedling.",
+      },
+      es: {
+        name: "Calculadora de distancia entre plantas",
+        description:
+          "Calcula cuántas plantas caben en un bancal. Introduce las distancias entre plantas y filas para ver el plano, las plantas por fila y dónde colocar la primera plántula.",
+      },
+      fr: {
+        name: "Calculateur d’espacement des plants",
+        description:
+          "Calculez combien de plants tiennent dans une planche de culture. Indiquez les espacements pour voir le plan, le nombre de plants par rang et la position du premier plant.",
+      },
+      he: {
+        name: "מחשבון מרווחי שתילה",
+        description:
+          "חשבו כמה צמחים נכנסים לערוגה. הזינו מרווחים בין צמחים ובין שורות כדי לראות תוכנית שתילה, מספר צמחים בשורה ומיקום השתיל הראשון.",
+      },
+      hi: {
+        name: "पौधों की दूरी कैलकुलेटर",
+        description:
+          "जानें कि क्यारी में कितने पौधे समाएँगे। पौधों और कतारों की दूरी दर्ज करके रोपण चित्र, प्रति कतार पौधे और पहले पौधे की जगह देखें।",
+      },
+      id: {
+        name: "Kalkulator Jarak Tanam",
+        description:
+          "Hitung jumlah tanaman yang muat di bedengan. Masukkan jarak tanaman dan baris untuk melihat diagram, jumlah tanaman per baris, dan posisi bibit pertama.",
+      },
+      it: {
+        name: "Calcolatore della distanza tra piante",
+        description:
+          "Calcola quante piante entrano in un’aiuola. Inserisci le distanze tra piante e file per vedere lo schema, le piante per fila e dove collocare la prima piantina.",
+      },
+      ja: {
+        name: "株間計算機",
+        description:
+          "花壇に植えられる株数を計算します。株間と条間を入力すると、配置図、1列の株数、最初の苗の位置がわかります。",
+      },
+      ko: {
+        name: "식물 간격 계산기",
+        description:
+          "화단에 심을 수 있는 식물 수를 계산합니다. 포기 간격과 줄 간격을 입력해 배치도, 줄당 포기 수와 첫 모종의 위치를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Jarak Tanaman",
+        description:
+          "Hitung jumlah tanaman yang muat di batas. Masukkan jarak tanaman dan baris untuk melihat rajah, bilangan tanaman setiap baris dan kedudukan anak pokok pertama.",
+      },
+      nl: {
+        name: "Plantafstand calculator",
+        description:
+          "Bereken hoeveel planten in een bed passen. Vul de plant- en rijafstand in voor een plantplan, het aantal planten per rij en de plaats van de eerste jonge plant.",
+      },
+      no: {
+        name: "Beregn planteavstand",
+        description:
+          "Beregn hvor mange planter som får plass i et bed. Oppgi plante- og radavstand for å se en planteplan, antall planter per rad og hvor den første planten skal stå.",
+      },
+      pl: {
+        name: "Kalkulator rozstawu roślin",
+        description:
+          "Sprawdź, ile roślin zmieści się na grządce. Podaj odstępy między roślinami i rzędami, aby zobaczyć plan sadzenia, liczbę roślin w rzędzie i miejsce pierwszej sadzonki.",
+      },
+      pt: {
+        name: "Calculadora de espaçamento entre plantas",
+        description:
+          "Calcule quantas plantas cabem em um canteiro. Informe os espaçamentos entre plantas e linhas para ver o plano, as plantas por linha e onde colocar a primeira muda.",
+      },
+      ru: {
+        name: "Калькулятор расстояния между растениями",
+        description:
+          "Узнайте, сколько растений поместится на грядке. Укажите расстояния между растениями и рядами, чтобы увидеть схему посадки, число растений в ряду и место первого саженца.",
+      },
+      sv: {
+        name: "Beräkna plantavstånd",
+        description:
+          "Beräkna hur många plantor som får plats i en odlingsbädd. Ange plant- och radavstånd för att se en planteringsplan, antal plantor per rad och var den första plantan ska placeras.",
+      },
+      th: {
+        name: "เครื่องคำนวณระยะปลูก",
+        description:
+          "คำนวณจำนวนต้นที่ปลูกได้ในแปลง ระบุระยะระหว่างต้นและแถวเพื่อดูผัง จำนวนต้นต่อแถว และตำแหน่งต้นกล้าแรก",
+      },
+      tr: {
+        name: "Bitki Aralığı Hesaplayıcı",
+        description:
+          "Bir bahçe yatağına kaç bitki sığacağını bulun. Dikim planını, sıra başına bitki sayısını ve ilk fidenin yerini görmek için bitki ve sıra mesafelerini girin.",
+      },
+      vi: {
+        name: "Công cụ tính khoảng cách trồng cây",
+        description:
+          "Tính số cây có thể trồng trong luống. Nhập khoảng cách cây và hàng để xem sơ đồ, số cây mỗi hàng và vị trí cây con đầu tiên.",
+      },
+      "zh-CN": {
+        name: "植物株距计算器",
+        description:
+          "计算种植床可容纳多少株植物。输入株距和行距，查看种植示意图、每行株数和第一株幼苗的位置。",
+      },
+      "zh-TW": {
+        name: "植物株距計算機",
+        description:
+          "計算種植床可容納多少株植物。輸入株距和行距，查看種植示意圖、每行株數和第一株幼苗的位置。",
+      },
+    },
+  },
+  {
     slug: "playback-speed-calculator",
     category: "time",
     secondaryCategories: ["video", "audio"],

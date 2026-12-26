@@ -4278,6 +4278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "math",
+    name: "Калькулятор расстояния между растениями",
+    slug: "plant-spacing-calculator",
+  },
+  {
     category: "time",
     name: "Калькулятор времени воспроизведения",
     slug: "playback-speed-calculator",

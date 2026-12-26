@@ -4278,6 +4278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "math",
+    name: "Kalkulator Jarak Tanam",
+    slug: "plant-spacing-calculator",
+  },
+  {
     category: "time",
     name: "Kalkulator Kecepatan Pemutaran",
     slug: "playback-speed-calculator",
