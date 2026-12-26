@@ -7,7 +7,7 @@
   "unit": "Unit",
   "hint": "Use the same currency for both prices. Changing units keeps the numbers you entered.",
   "positive": "Enter a number greater than zero.",
-  "nonnegative": "Enter a price of zero or more.",
+  "nonnegative": "Enter zero or a positive price such as 0.25.",
   "title": "Annual comparison",
   "prompt": "Fill in all five values to compare energy costs.",
   "evLess": "EV savings per year",

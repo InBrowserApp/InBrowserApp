@@ -7,7 +7,7 @@
   "unit": "Unidad",
   "hint": "Usa la misma moneda para ambos precios. Al cambiar de unidad se conservan los números introducidos.",
   "positive": "Introduce un número mayor que cero.",
-  "nonnegative": "Introduce un precio igual o superior a cero.",
+  "nonnegative": "Introduce 0 o un precio positivo, por ejemplo 0,25.",
   "title": "Comparación anual",
   "prompt": "Introduce los cinco valores para comparar el gasto en energía.",
   "evLess": "Ahorro anual con el eléctrico",

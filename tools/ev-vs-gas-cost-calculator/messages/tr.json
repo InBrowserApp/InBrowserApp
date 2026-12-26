@@ -7,7 +7,7 @@
   "unit": "Birim",
   "hint": "İki fiyatı da aynı para biriminde girin. Birimi değiştirdiğinizde girdiğiniz sayılar değişmez.",
   "positive": "Sıfırdan büyük bir sayı girin.",
-  "nonnegative": "Fiyat olarak sıfır veya pozitif bir değer girin.",
+  "nonnegative": "0 veya 0,25 gibi pozitif bir fiyat girin.",
   "title": "Yıllık karşılaştırma",
   "prompt": "Enerji maliyetlerini karşılaştırmak için beş alanı da doldurun.",
   "evLess": "Elektrikli araçla yıllık tasarruf",

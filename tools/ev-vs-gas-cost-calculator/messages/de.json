@@ -7,7 +7,7 @@
   "unit": "Einheit",
   "hint": "Verwende für beide Preise dieselbe Währung. Beim Einheitenwechsel bleiben die eingegebenen Zahlen gleich.",
   "positive": "Gib eine Zahl größer als null ein.",
-  "nonnegative": "Gib einen Preis ab null ein.",
+  "nonnegative": "Gib 0 oder einen positiven Preis wie 0,25 ein.",
   "title": "Jahresvergleich",
   "prompt": "Fülle alle fünf Felder aus, um die Energiekosten zu vergleichen.",
   "evLess": "Jährliche Ersparnis mit dem E-Auto",

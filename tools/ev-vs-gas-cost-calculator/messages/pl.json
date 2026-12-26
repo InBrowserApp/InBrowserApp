@@ -7,7 +7,7 @@
   "unit": "Jednostka",
   "hint": "Podaj obie ceny w tej samej walucie. Zmiana jednostek nie zmienia wpisanych liczb.",
   "positive": "Wpisz liczbę większą od zera.",
-  "nonnegative": "Wpisz cenę nie mniejszą niż 0.",
+  "nonnegative": "Wpisz 0 lub dodatnią cenę, np. 0,25.",
   "title": "Porównanie roczne",
   "prompt": "Wypełnij wszystkie pięć pól, aby porównać koszty energii.",
   "evLess": "Roczne oszczędności przy jeździe elektrykiem",

@@ -7,7 +7,7 @@
   "unit": "Eenheid",
   "hint": "Gebruik voor beide prijzen dezelfde valuta. Bij een andere eenheid blijven de ingevoerde getallen gelijk.",
   "positive": "Vul een getal groter dan nul in.",
-  "nonnegative": "Vul een prijs van nul of hoger in.",
+  "nonnegative": "Vul 0 of een positieve prijs in, bijvoorbeeld 0,25.",
   "title": "Vergelijking per jaar",
   "prompt": "Vul alle vijf de waarden in om de energiekosten te vergelijken.",
   "evLess": "Jaarlijkse besparing met de elektrische auto",

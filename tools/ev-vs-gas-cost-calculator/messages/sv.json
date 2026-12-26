@@ -7,7 +7,7 @@
   "unit": "Enhet",
   "hint": "Använd samma valuta för båda priserna. Siffrorna du angett ändras inte när du byter enhet.",
   "positive": "Ange ett tal större än noll.",
-  "nonnegative": "Ange ett pris på noll eller mer.",
+  "nonnegative": "Ange 0 eller ett positivt pris, till exempel 0,25.",
   "title": "Jämförelse per år",
   "prompt": "Fyll i alla fem värden för att jämföra energikostnaderna.",
   "evLess": "Besparing per år med elbil",

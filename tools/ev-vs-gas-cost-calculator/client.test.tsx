@@ -133,3 +133,22 @@ test("copies the cheaper alternative, reacts to units, clears stale results and 
   click(m.example)
   expect(screen.getByText("1,005.00")).toBeDefined()
 })
+
+test("does not multiply pasted three-decimal prices by 1000 across locales", () => {
+  for (const [lang, wrong, correct, annual] of [
+    ["en", "0,250", "0.250", "15,000"],
+    ["de", "0.250", "0,250", "15.000"],
+  ] as const) {
+    expect(run({ rate: wrong, price: wrong }, {}, lang).errors).toEqual({
+      rate: "nonnegative",
+      price: "nonnegative",
+    })
+    expect(
+      run(
+        { distance: annual, rate: correct },
+        {},
+        lang
+      ).result?.charging.toNumber()
+    ).toBe(675)
+  }
+})

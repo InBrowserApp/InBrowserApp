@@ -72,7 +72,8 @@ export function calculate(input: Inputs, u: Units, lang: string) {
   function read(key: keyof Inputs) {
     const p = parseDecimalText(
       input[key].replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
-      lang === "th" ? "th-u-nu-thai" : lang
+      lang === "th" ? "th-u-nu-thai" : lang,
+      { allowGrouping: key === "distance" }
     )
     if (p.kind === "empty") return undefined
     const price = key === "price" || key === "rate"

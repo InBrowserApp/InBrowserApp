@@ -7,7 +7,7 @@
   "unit": "Unité",
   "hint": "Utilisez la même devise pour les deux prix. Changer d’unité conserve les chiffres saisis.",
   "positive": "Saisissez un nombre supérieur à zéro.",
-  "nonnegative": "Saisissez un prix positif ou nul.",
+  "nonnegative": "Saisissez 0 ou un prix positif, par exemple 0,25.",
   "title": "Comparaison annuelle",
   "prompt": "Renseignez les cinq valeurs pour comparer les coûts de l’énergie.",
   "evLess": "Économies annuelles en électrique",

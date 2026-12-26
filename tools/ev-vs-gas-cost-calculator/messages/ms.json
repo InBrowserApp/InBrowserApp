@@ -7,7 +7,7 @@
   "unit": "Unit",
   "hint": "Gunakan mata wang yang sama untuk kedua-dua harga. Menukar unit tidak mengubah angka yang dimasukkan.",
   "positive": "Masukkan nombor yang lebih besar daripada sifar.",
-  "nonnegative": "Masukkan harga sifar atau lebih.",
+  "nonnegative": "Masukkan 0 atau harga positif seperti 0.25.",
   "title": "Perbandingan kos tahunan",
   "prompt": "Isi kelima-lima ruangan untuk membandingkan kos tenaga.",
   "evLess": "Penjimatan setahun dengan EV",

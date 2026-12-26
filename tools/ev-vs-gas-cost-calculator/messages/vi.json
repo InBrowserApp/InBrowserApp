@@ -7,7 +7,7 @@
   "unit": "Đơn vị",
   "hint": "Dùng cùng một loại tiền cho cả hai đơn giá. Khi đổi đơn vị, các số đã nhập vẫn giữ nguyên.",
   "positive": "Nhập số lớn hơn 0.",
-  "nonnegative": "Nhập đơn giá từ 0 trở lên.",
+  "nonnegative": "Nhập 0 hoặc mức giá dương, ví dụ 0,25.",
   "title": "So sánh chi phí hằng năm",
   "prompt": "Nhập đủ 5 giá trị để so sánh tiền sạc và tiền xăng.",
   "evLess": "Tiết kiệm mỗi năm khi đi xe điện",
