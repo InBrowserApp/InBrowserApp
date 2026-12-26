@@ -15,7 +15,7 @@ export default function Client({
   lang: string
   messages: Messages
 }) {
-  const [file, setFile] = useState<File>()
+  const [filename, setFilename] = useState("")
   const [reply, setReply] = useState<Reply>()
   const task = useWorkerTask<File, Reply>(
     () =>
@@ -24,28 +24,28 @@ export default function Client({
   function clear() {
     task.cancel()
     setReply(undefined)
-    setFile(undefined)
+    setFilename("")
   }
   function open(selected: File) {
-    setFile(selected)
+    setFilename(selected.name)
     setReply(undefined)
     task.run(selected, setReply, () => setReply("failed"))
   }
   return (
     <div
       className="grid min-w-0 gap-4 [overflow-wrap:anywhere]"
-      data-suppress-language-suggestion={!!file || undefined}
+      data-suppress-language-suggestion={!!filename || undefined}
     >
       <FileDropPicker
         compactName
-        name={file?.name ?? ""}
+        name={filename}
         onFile={open}
         accept=".xlsx"
         formats="XLSX · 64 MiB"
         labels={m}
         icon={Eye}
       />
-      {!file ? (
+      {!filename ? (
         <p className="text-center text-sm text-muted-foreground">{m.hint}</p>
       ) : !reply ? (
         <div className="flex flex-wrap items-center justify-center gap-3">
@@ -94,7 +94,7 @@ export default function Client({
                 downloadBlob(
                   reply.blob,
                   fitDownloadName(
-                    file.name.replace(/\.xlsx$/i, ""),
+                    filename.replace(/\.xlsx$/i, ""),
                     suffix.length
                   ) + suffix
                 )

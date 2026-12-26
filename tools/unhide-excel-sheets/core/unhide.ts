@@ -46,17 +46,35 @@ async function links(entry: FileEntry | undefined) {
 
 async function inspect(files: Map<string, FileEntry>) {
   const types = await parse(files.get(manifest))
-  const overrides = Array.from(
-    types.getElementsByTagNameNS(
-      "http://schemas.openxmlformats.org/package/2006/content-types",
-      "Override"
+  if (
+    types.documentElement!.namespaceURI !==
+      "http://schemas.openxmlformats.org/package/2006/content-types" ||
+    types.documentElement!.localName !== "Types"
+  )
+    return "failed"
+  const contentTypes = new Map<string, string>()
+  for (const node of Array.from(types.documentElement!.children)) {
+    const type = node.getAttribute("ContentType")
+    if (
+      !type ||
+      /digital-signature|macroEnabled|vbaProject|macrosheet/i.test(type)
+    )
+      return "failed"
+    const part = node.getAttribute("PartName")
+    if (part) {
+      if (contentTypes.has(part)) return "failed"
+      contentTypes.set(part, type)
+    }
+  }
+  if (contentTypes.get("/" + main) !== mime + ".main+xml") return "failed"
+  const rootLinks = await links(files.get(root))
+  if (
+    rootLinks.some((node) =>
+      node.getAttribute("Type")?.endsWith("/digital-signature/origin")
     )
   )
-  const book = overrides.find(
-    (node) => node.getAttribute("PartName") === "/" + main
-  )
-  if (book?.getAttribute("ContentType") !== mime + ".main+xml") return "failed"
-  const roots = (await links(files.get(root))).filter((node) =>
+    return "failed"
+  const roots = rootLinks.filter((node) =>
     [office, strict].some(
       (ns) => node.getAttribute("Type") === ns + "/officeDocument"
     )
@@ -77,8 +95,11 @@ async function inspect(files: Map<string, FileEntry>) {
       ns !== "http://purl.oclc.org/ooxml/spreadsheetml/main")
   )
     return "failed"
-  for (const node of Array.from(
-    workbook.getElementsByTagNameNS(ns, "workbookProtection")
+  const children = Array.from(workbook.children).filter(
+    (node) => node.namespaceURI === ns
+  )
+  for (const node of children.filter(
+    (node) => node.localName === "workbookProtection"
   )) {
     const lock = node.getAttribute("lockStructure")
     if (lock !== null && !["0", "false"].includes(lock.trim()))
@@ -91,34 +112,44 @@ async function inspect(files: Map<string, FileEntry>) {
     const path = link.getAttribute("Target")
     const type = link.getAttribute("Type")
     if (!id || !path || link.getAttribute("TargetMode") === "External") continue
-    if (
-      ![office, strict].some(
-        (prefix) =>
-          type === prefix + "/worksheet" || type === prefix + "/chartsheet"
-      )
+    const kind = ["worksheet", "chartsheet"].find((kind) =>
+      [office, strict].some((prefix) => type === prefix + "/" + kind)
     )
-      continue
+    if (!kind) continue
     const url = new URL(path, "https://xlsx.invalid/" + main)
-    if (url.origin !== "https://xlsx.invalid" || targets.has(id))
+    const part = decodeURIComponent(url.pathname)
+    if (
+      url.origin !== "https://xlsx.invalid" ||
+      targets.has(id) ||
+      contentTypes.get(part) !==
+        "application/vnd.openxmlformats-officedocument.spreadsheetml." +
+          kind +
+          "+xml"
+    )
       return "failed"
-    targets.set(id, decodeURIComponent(url.pathname.slice(1)))
+    targets.set(id, part.slice(1))
   }
-  const groups = Array.from(
-    workbook.getElementsByTagNameNS(ns, "sheets")
-  ).filter((n) => n.parentNode === workbook)
+  const groups = children.filter((node) => node.localName === "sheets")
   if (groups.length !== 1) return "failed"
   const sheets: HiddenSheet[] = []
   const used = new Set<string>()
-  for (const node of Array.from(
-    groups[0]!.getElementsByTagNameNS(ns, "sheet")
-  )) {
+  const names = new Set<string>()
+  for (const node of Array.from(groups[0]!.children)) {
+    if (node.namespaceURI !== ns || node.localName !== "sheet") return "failed"
     const name = node.getAttribute("name")
     const id =
       node.getAttributeNS(office, "id") || node.getAttributeNS(strict, "id")
     const state = node.getAttribute("state")
     const target = id && targets.get(id)
-    if (!name || !target || used.has(target) || !files.has(target))
+    if (
+      !name ||
+      names.has(name.toLowerCase()) ||
+      !target ||
+      used.has(target) ||
+      !files.has(target)
+    )
       return "failed"
+    names.add(name.toLowerCase())
     used.add(target)
     if (state === "hidden" || state === "veryHidden") {
       sheets.push({ name, state })

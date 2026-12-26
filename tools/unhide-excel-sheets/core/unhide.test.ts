@@ -17,7 +17,7 @@ const manifest = "[Content_Types].xml"
 const ns = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
 const bookNS = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
 const types =
-  '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/></Types>'
+  '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/worksheets/sheet2.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/chartsheets/sheet3.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.chartsheet+xml"/></Types>'
 const sheet = (name: string, id: string, state = "") =>
   `<sheet name="${name}" r:id="${id}" ${state ? 'state="' + state + '"' : ""}/>`
 const list =
@@ -101,6 +101,13 @@ test("respects workbook structure protection", async () => {
 test("rejects invalid package structure and broken references", async () => {
   for (const changes of [
     { [main]: undefined },
+    { [manifest]: "<Types/>" },
+    { [manifest]: types.replace("/xl/workbook.xml", "/xl/other.xml") },
+    {
+      [manifest]: types
+        .replace("Types xmlns", "Wrong xmlns")
+        .replace("</Types>", "</Wrong>"),
+    },
     { [main]: "<!DOCTYPE workbook>" + book() },
     { [main]: "<invalid>" },
     { [main]: "<workbook/>" },
@@ -151,4 +158,41 @@ test("limits file and metadata size before parsing XML", async () => {
   expect(
     await unhide(await archive({ [main]: " ".repeat(4 * 1024 ** 2 + 1) }))
   ).toBe("limit")
+})
+
+test("rejects signatures outside the usual directory and conflicting manifests", async () => {
+  for (const tag of [
+    '<Default Extension="sigs" ContentType="application/vnd.openxmlformats-package.digital-signature-origin"/>',
+    '<Override PartName="/custom/signature.xml" ContentType="application/vnd.openxmlformats-package.digital-signature-xmlsignature+xml"/>',
+    '<Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/xml"/>',
+  ]) {
+    expect(
+      await unhide(
+        await archive({
+          [manifest]: types.replace("</Types>", tag + "</Types>"),
+        })
+      )
+    ).toBe("failed")
+  }
+  const signed = links(
+    link("book", "officeDocument", main) +
+      '<Relationship Id="signature" Type="http://schemas.openxmlformats.org/package/2006/relationships/digital-signature/origin" Target="custom/origin.sigs"/>'
+  )
+  expect(await unhide(await archive({ [root]: signed }))).toBe("failed")
+})
+test("checks sheet types, direct children and case-insensitive sheet names", async () => {
+  const wrong = targets.replace("/xl/worksheets/sheet2.xml", "/xl/styles.xml")
+  expect(
+    await unhide(
+      await archive({ [rels]: links(wrong), "xl/styles.xml": "<styleSheet/>" })
+    )
+  ).toBe("failed")
+  expect(
+    await unhide(await archive({ [main]: book().replace("Archive", "MAIN") }))
+  ).toBe("failed")
+  expect(
+    await unhide(
+      await archive({ [main]: book("<nested>" + list + "</nested>") })
+    )
+  ).toBe("failed")
 })
