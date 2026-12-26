@@ -6,10 +6,10 @@ import { Download, ImageIcon, RotateCcw } from "@workspace/ui/icons"
 import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import {
-  canvasBlob,
   loadStillPhotoSource,
   type LoadedImageSource,
 } from "@workspace/raster-image/browser-canvas"
+import { encodePng } from "@workspace/raster-image/png-tiles"
 import { defaults, fits, layout, maxCells, hex, type Mode } from "./core/grid"
 import type english from "./messages/en.json"
 export type Messages = typeof english
@@ -129,8 +129,7 @@ function Editor({ photo, m, loading }: EditorProps) {
   async function save() {
     setState("saving")
     try {
-      const blob = await canvasBlob(canvas.current!, "image/png", 1)
-      if (!blob) throw new Error("PNG unavailable")
+      const blob = await encodePng(canvas.current!)
       const suffix = settings.transparent ? "-grid-only.png" : "-grid.png"
       downloadBlob(
         blob,
@@ -188,7 +187,7 @@ function Editor({ photo, m, loading }: EditorProps) {
           <span className="text-muted-foreground">
             {m.original}{" "}
             <bdi dir="ltr">
-              {photo.width} × {photo.height} px
+              {width} × {height} px
             </bdi>
           </span>
           <bdi dir="ltr" className="font-medium">
