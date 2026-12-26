@@ -67,6 +67,7 @@ test("copies a comparison, removes invalid figures and resets", async () => {
   render(<Calculator lang="en" messages={m} />)
   const click = (name: string) =>
     fireEvent.click(screen.getByRole("button", { name }))
+  click(m.example)
   click(m.copy)
   await screen.findByText(m.copied)
   expect(writeText).toHaveBeenCalledWith(
@@ -86,4 +87,18 @@ test("copies a comparison, removes invalid figures and resets", async () => {
   expect(screen.getByText(m.prompt)).toBeDefined()
   click(m.example)
   expect(screen.getByText("5,760")).toBeDefined()
+})
+
+test("starts with one meeting and accepts short durations without a comparison", () => {
+  render(<Calculator lang="en" messages={m} />)
+  expect(screen.getByText("360")).toBeDefined()
+  for (const minutes of ["15", "30"]) {
+    fireEvent.change(screen.getByLabelText(m.minutes), {
+      target: { value: minutes },
+    })
+    expect(screen.queryByRole("alert")).toBeNull()
+    expect(screen.queryByText(m.seriesCost)).toBeNull()
+    expect(screen.queryByText(m.comparison)).toBeNull()
+  }
+  expect(screen.getByText("240")).toBeDefined()
 })

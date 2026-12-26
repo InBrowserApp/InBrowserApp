@@ -19,7 +19,7 @@ export default function MeetingCostCalculator({
   messages: Messages
 }) {
   const id = useId()
-  const [input, set] = useState(example)
+  const [input, set] = useState({ ...example, meetings: "", shorter: "" })
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const { errors, result } = calculate(input, lang)
