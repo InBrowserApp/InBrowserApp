@@ -2134,6 +2134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة أجر المستقل",
+    slug: "freelance-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة تكلفة الوقود",
     slug: "fuel-cost-calculator",
   },

@@ -2134,6 +2134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "프리랜서 단가 계산기",
+    slug: "freelance-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "기름값 계산기",
     slug: "fuel-cost-calculator",
   },

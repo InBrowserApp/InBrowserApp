@@ -2134,6 +2134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Uurtarief berekenen voor freelancers",
+    slug: "freelance-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Brandstofkosten berekenen",
     slug: "fuel-cost-calculator",
   },

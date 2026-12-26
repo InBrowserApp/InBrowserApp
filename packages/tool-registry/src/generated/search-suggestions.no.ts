@@ -2134,6 +2134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Timepriskalkulator for frilansere",
+    slug: "freelance-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Drivstoffkalkulator",
     slug: "fuel-cost-calculator",
   },

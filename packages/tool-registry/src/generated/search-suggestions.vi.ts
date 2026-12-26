@@ -2134,6 +2134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Công cụ tính giá dịch vụ freelancer",
+    slug: "freelance-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Tính chi phí xăng dầu",
     slug: "fuel-cost-calculator",
   },

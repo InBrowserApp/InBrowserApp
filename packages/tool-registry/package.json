@@ -433,6 +433,7 @@
     "@tool/force-calculator": "workspace:*",
     "@tool/fourier-waveform-synthesizer": "workspace:*",
     "@tool/fraction-calculator": "workspace:*",
+    "@tool/freelance-rate-calculator": "workspace:*",
     "@tool/fuel-cost-calculator": "workspace:*",
     "@tool/fuel-economy-calculator": "workspace:*",
     "@tool/fuse-bead-pattern-maker": "workspace:*",

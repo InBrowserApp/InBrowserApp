@@ -2134,6 +2134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de tarifas para autónomos",
+    slug: "freelance-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de gasto de combustible",
     slug: "fuel-cost-calculator",
   },

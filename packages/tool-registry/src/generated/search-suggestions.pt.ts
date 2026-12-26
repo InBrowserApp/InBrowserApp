@@ -2134,6 +2134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de preço para freelancer",
+    slug: "freelance-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de gasto com combustível",
     slug: "fuel-cost-calculator",
   },

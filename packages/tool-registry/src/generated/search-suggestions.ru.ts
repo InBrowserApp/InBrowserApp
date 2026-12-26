@@ -2134,6 +2134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Калькулятор ставки фрилансера",
+    slug: "freelance-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Калькулятор расхода и стоимости топлива",
     slug: "fuel-cost-calculator",
   },

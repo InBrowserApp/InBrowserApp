@@ -545,6 +545,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "fourier-waveform-synthesizer": () =>
     import("@tool/fourier-waveform-synthesizer/page"),
   "fraction-calculator": () => import("@tool/fraction-calculator/page"),
+  "freelance-rate-calculator": () =>
+    import("@tool/freelance-rate-calculator/page"),
   "fuel-cost-calculator": () => import("@tool/fuel-cost-calculator/page"),
   "fuel-economy-calculator": () => import("@tool/fuel-economy-calculator/page"),
   "fuse-bead-pattern-maker": () => import("@tool/fuse-bead-pattern-maker/page"),

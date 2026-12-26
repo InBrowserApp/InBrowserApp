@@ -2134,6 +2134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Stundensatz-Rechner für Freelancer",
+    slug: "freelance-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "Spritkostenrechner",
     slug: "fuel-cost-calculator",
   },

@@ -2134,6 +2134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "フリーランスの時間単価計算ツール",
+    slug: "freelance-rate-calculator",
+  },
+  {
+    category: "finance",
     name: "ガソリン代計算ツール",
     slug: "fuel-cost-calculator",
   },
