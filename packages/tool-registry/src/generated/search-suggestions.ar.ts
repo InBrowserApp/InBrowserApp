@@ -2198,6 +2198,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "diagram",
+    name: "إنشاء مخطط قمعي لمسار التحويل",
+    slug: "funnel-chart-maker",
+  },
+  {
     category: "image",
     name: "منشئ أنماط خرز الكي",
     slug: "fuse-bead-pattern-maker",

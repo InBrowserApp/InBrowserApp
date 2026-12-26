@@ -2198,6 +2198,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "diagram",
+    name: "Tạo biểu đồ phễu chuyển đổi",
+    slug: "funnel-chart-maker",
+  },
+  {
     category: "image",
     name: "Công cụ tạo mẫu hạt nhựa ủi",
     slug: "fuse-bead-pattern-maker",

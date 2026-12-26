@@ -1,0 +1,4 @@
+{
+  "name": "Tạo biểu đồ phễu chuyển đổi",
+  "description": "Dán số người ở từng bước để tạo biểu đồ phễu. Tìm bước mất nhiều người nhất, so sánh tỷ lệ rời bỏ và tải biểu đồ dưới dạng PNG hoặc SVG."
+}

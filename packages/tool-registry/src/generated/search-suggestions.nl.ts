@@ -2198,6 +2198,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "diagram",
+    name: "Trechterdiagram maken",
+    slug: "funnel-chart-maker",
+  },
+  {
     category: "image",
     name: "Strijkkralenpatroon maken",
     slug: "fuse-bead-pattern-maker",

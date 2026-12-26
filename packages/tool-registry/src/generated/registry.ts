@@ -58972,6 +58972,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["fuel-cost-calculator", "unit-converter"],
   },
   {
+    slug: "funnel-chart-maker",
+    category: "diagram",
+    secondaryCategories: ["spreadsheet"],
+    icon: "chart-bar",
+    tags: [
+      "funnel chart maker",
+      "conversion funnel calculator",
+      "sales funnel",
+      "step conversion",
+      "drop-off rate",
+      "marketing analytics",
+      "Excel",
+      "PNG",
+      "SVG",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء مخطط قمعي لمسار التحويل",
+        description:
+          "الصق عدد الأشخاص في كل مرحلة لإنشاء مخطط قمعي. حدّد أين تفقد أكبر عدد من الزوّار، وقارن معدّلات التخلّي، ونزّل المخطط بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Trichterdiagramm erstellen",
+        description:
+          "Erstelle einen Conversion-Funnel aus den Nutzerzahlen je Schritt. Vergleiche Abbrüche und Abbruchraten und lade das Diagramm als PNG oder SVG herunter.",
+      },
+      en: {
+        name: "Funnel Chart Maker",
+        description:
+          "Paste stage counts to make a conversion funnel chart. Find where you lose the most people, compare drop-off rates and download a PNG or SVG.",
+      },
+      es: {
+        name: "Generador de gráficos de embudo",
+        description:
+          "Crea un embudo de conversión con el número de personas por etapa. Detecta dónde pierdes más usuarios, compara tasas de abandono y descarga el gráfico en PNG o SVG.",
+      },
+      fr: {
+        name: "Créateur de graphiques en entonnoir",
+        description:
+          "Créez un entonnoir de conversion à partir des effectifs par étape. Comparez le nombre et le taux d’abandons, puis téléchargez le graphique en PNG ou SVG.",
+      },
+      he: {
+        name: "יצירת תרשים משפך המרות",
+        description:
+          "הדביקו את מספר המשתמשים בכל שלב ליצירת תרשים משפך. גלו באיזה שלב עזבו הכי הרבה אנשים, השוו שיעורי נטישה והורידו את התרשים כקובץ PNG או SVG.",
+      },
+      hi: {
+        name: "फ़नल चार्ट मेकर",
+        description:
+          "हर चरण में लोगों की संख्या पेस्ट करके कन्वर्ज़न फ़नल बनाएँ। देखें कि सबसे ज़्यादा लोग कहाँ छूटे, छोड़ने की दर की तुलना करें और PNG या SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Grafik Funnel",
+        description:
+          "Tempel jumlah orang di setiap tahap untuk membuat grafik funnel konversi. Temukan tahap dengan kehilangan pengunjung terbanyak, bandingkan tingkat drop-off, lalu unduh PNG atau SVG.",
+      },
+      it: {
+        name: "Generatore di grafici a imbuto",
+        description:
+          "Crea un funnel di conversione con il numero di persone per fase. Scopri dove perdi più utenti, confronta i tassi di abbandono e scarica il grafico in PNG o SVG.",
+      },
+      ja: {
+        name: "ファネルチャート作成ツール",
+        description:
+          "各ステップの人数を貼り付けてファネルチャートを作成。ステップ別の転換率と離脱率を比較し、離脱者数が最も多い箇所を特定できます。PNG・SVGで保存可能。",
+      },
+      ko: {
+        name: "퍼널 차트 만들기",
+        description:
+          "단계별 인원수를 붙여 넣어 전환 퍼널 차트를 만드세요. 이탈 인원이 가장 많은 구간을 찾고 단계별 이탈률을 비교한 뒤 PNG 또는 SVG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Carta Corong",
+        description:
+          "Tampal bilangan orang pada setiap peringkat untuk menghasilkan carta corong penukaran. Kenal pasti peringkat dengan keciciran paling ramai, bandingkan kadar keciciran dan muat turun PNG atau SVG.",
+      },
+      nl: {
+        name: "Trechterdiagram maken",
+        description:
+          "Maak een conversietrechter met aantallen per stap. Bekijk waar de meeste mensen afhaken, vergelijk uitvalpercentages en download het diagram als PNG of SVG.",
+      },
+      no: {
+        name: "Lag et traktdiagram",
+        description:
+          "Lag en konverteringstrakt med antall personer per trinn. Se hvor flest faller fra, sammenlign frafallsprosenter og last ned diagrammet som PNG eller SVG.",
+      },
+      pl: {
+        name: "Kreator wykresów lejkowych",
+        description:
+          "Wklej liczby osób na kolejnych etapach i utwórz lejek konwersji. Sprawdź, gdzie tracisz najwięcej osób, porównaj wskaźniki porzuceń i pobierz PNG lub SVG.",
+      },
+      pt: {
+        name: "Gerador de gráfico de funil",
+        description:
+          "Crie um funil de conversão com o número de pessoas por etapa. Veja onde há mais desistências, compare taxas de abandono e baixe o gráfico em PNG ou SVG.",
+      },
+      ru: {
+        name: "Создание воронки конверсии онлайн",
+        description:
+          "Вставьте число пользователей на каждом этапе, чтобы построить воронку конверсии. Сравните доли ушедших пользователей и скачайте диаграмму в PNG или SVG.",
+      },
+      sv: {
+        name: "Skapa ett trattdiagram",
+        description:
+          "Skapa en konverteringstratt med antal personer per steg. Se var flest hoppar av, jämför andelen avhopp och ladda ner diagrammet som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนภูมิกรวย",
+        description:
+          "วางจำนวนคนในแต่ละขั้นเพื่อสร้างแผนภูมิกรวยวิเคราะห์คอนเวอร์ชัน ดูว่าขั้นตอนไหนเสียลูกค้ามากที่สุด เปรียบเทียบอัตราการออก แล้วดาวน์โหลด PNG หรือ SVG",
+      },
+      tr: {
+        name: "Huni grafiği oluşturucu",
+        description:
+          "Kişi sayılarını yapıştırarak dönüşüm hunisi oluşturun. Aşamalardaki kayıpları ve vazgeçme oranlarını karşılaştırın, grafiği PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Tạo biểu đồ phễu chuyển đổi",
+        description:
+          "Dán số người ở từng bước để tạo biểu đồ phễu. Tìm bước mất nhiều người nhất, so sánh tỷ lệ rời bỏ và tải biểu đồ dưới dạng PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "漏斗图生成器",
+        description:
+          "粘贴各阶段人数，生成转化漏斗图。对比每一步的转化率和流失率，找出流失人数最多的环节，并下载 PNG 或 SVG 图片。",
+      },
+      "zh-TW": {
+        name: "漏斗圖產生器",
+        description:
+          "貼上各階段人數，製作轉換漏斗圖。比較各步驟的轉換率與流失率，找出流失人數最多的環節，並下載 PNG 或 SVG 圖檔。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "sankey-diagram-maker",
+      "bar-chart-maker",
+      "customer-churn-rate-calculator",
+      "csv-editor",
+    ],
+  },
+  {
     slug: "fuse-bead-pattern-maker",
     category: "image",
     icon: "layout-grid",
@@ -234350,6 +234491,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["unit-conversion"],
     relatedTools: ["fuel-cost-calculator", "unit-converter"],
+  },
+  "funnel-chart-maker": {
+    slug: "funnel-chart-maker",
+    category: "diagram",
+    secondaryCategories: ["spreadsheet"],
+    icon: "chart-bar",
+    tags: [
+      "funnel chart maker",
+      "conversion funnel calculator",
+      "sales funnel",
+      "step conversion",
+      "drop-off rate",
+      "marketing analytics",
+      "Excel",
+      "PNG",
+      "SVG",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء مخطط قمعي لمسار التحويل",
+        description:
+          "الصق عدد الأشخاص في كل مرحلة لإنشاء مخطط قمعي. حدّد أين تفقد أكبر عدد من الزوّار، وقارن معدّلات التخلّي، ونزّل المخطط بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Trichterdiagramm erstellen",
+        description:
+          "Erstelle einen Conversion-Funnel aus den Nutzerzahlen je Schritt. Vergleiche Abbrüche und Abbruchraten und lade das Diagramm als PNG oder SVG herunter.",
+      },
+      en: {
+        name: "Funnel Chart Maker",
+        description:
+          "Paste stage counts to make a conversion funnel chart. Find where you lose the most people, compare drop-off rates and download a PNG or SVG.",
+      },
+      es: {
+        name: "Generador de gráficos de embudo",
+        description:
+          "Crea un embudo de conversión con el número de personas por etapa. Detecta dónde pierdes más usuarios, compara tasas de abandono y descarga el gráfico en PNG o SVG.",
+      },
+      fr: {
+        name: "Créateur de graphiques en entonnoir",
+        description:
+          "Créez un entonnoir de conversion à partir des effectifs par étape. Comparez le nombre et le taux d’abandons, puis téléchargez le graphique en PNG ou SVG.",
+      },
+      he: {
+        name: "יצירת תרשים משפך המרות",
+        description:
+          "הדביקו את מספר המשתמשים בכל שלב ליצירת תרשים משפך. גלו באיזה שלב עזבו הכי הרבה אנשים, השוו שיעורי נטישה והורידו את התרשים כקובץ PNG או SVG.",
+      },
+      hi: {
+        name: "फ़नल चार्ट मेकर",
+        description:
+          "हर चरण में लोगों की संख्या पेस्ट करके कन्वर्ज़न फ़नल बनाएँ। देखें कि सबसे ज़्यादा लोग कहाँ छूटे, छोड़ने की दर की तुलना करें और PNG या SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Grafik Funnel",
+        description:
+          "Tempel jumlah orang di setiap tahap untuk membuat grafik funnel konversi. Temukan tahap dengan kehilangan pengunjung terbanyak, bandingkan tingkat drop-off, lalu unduh PNG atau SVG.",
+      },
+      it: {
+        name: "Generatore di grafici a imbuto",
+        description:
+          "Crea un funnel di conversione con il numero di persone per fase. Scopri dove perdi più utenti, confronta i tassi di abbandono e scarica il grafico in PNG o SVG.",
+      },
+      ja: {
+        name: "ファネルチャート作成ツール",
+        description:
+          "各ステップの人数を貼り付けてファネルチャートを作成。ステップ別の転換率と離脱率を比較し、離脱者数が最も多い箇所を特定できます。PNG・SVGで保存可能。",
+      },
+      ko: {
+        name: "퍼널 차트 만들기",
+        description:
+          "단계별 인원수를 붙여 넣어 전환 퍼널 차트를 만드세요. 이탈 인원이 가장 많은 구간을 찾고 단계별 이탈률을 비교한 뒤 PNG 또는 SVG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Carta Corong",
+        description:
+          "Tampal bilangan orang pada setiap peringkat untuk menghasilkan carta corong penukaran. Kenal pasti peringkat dengan keciciran paling ramai, bandingkan kadar keciciran dan muat turun PNG atau SVG.",
+      },
+      nl: {
+        name: "Trechterdiagram maken",
+        description:
+          "Maak een conversietrechter met aantallen per stap. Bekijk waar de meeste mensen afhaken, vergelijk uitvalpercentages en download het diagram als PNG of SVG.",
+      },
+      no: {
+        name: "Lag et traktdiagram",
+        description:
+          "Lag en konverteringstrakt med antall personer per trinn. Se hvor flest faller fra, sammenlign frafallsprosenter og last ned diagrammet som PNG eller SVG.",
+      },
+      pl: {
+        name: "Kreator wykresów lejkowych",
+        description:
+          "Wklej liczby osób na kolejnych etapach i utwórz lejek konwersji. Sprawdź, gdzie tracisz najwięcej osób, porównaj wskaźniki porzuceń i pobierz PNG lub SVG.",
+      },
+      pt: {
+        name: "Gerador de gráfico de funil",
+        description:
+          "Crie um funil de conversão com o número de pessoas por etapa. Veja onde há mais desistências, compare taxas de abandono e baixe o gráfico em PNG ou SVG.",
+      },
+      ru: {
+        name: "Создание воронки конверсии онлайн",
+        description:
+          "Вставьте число пользователей на каждом этапе, чтобы построить воронку конверсии. Сравните доли ушедших пользователей и скачайте диаграмму в PNG или SVG.",
+      },
+      sv: {
+        name: "Skapa ett trattdiagram",
+        description:
+          "Skapa en konverteringstratt med antal personer per steg. Se var flest hoppar av, jämför andelen avhopp och ladda ner diagrammet som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนภูมิกรวย",
+        description:
+          "วางจำนวนคนในแต่ละขั้นเพื่อสร้างแผนภูมิกรวยวิเคราะห์คอนเวอร์ชัน ดูว่าขั้นตอนไหนเสียลูกค้ามากที่สุด เปรียบเทียบอัตราการออก แล้วดาวน์โหลด PNG หรือ SVG",
+      },
+      tr: {
+        name: "Huni grafiği oluşturucu",
+        description:
+          "Kişi sayılarını yapıştırarak dönüşüm hunisi oluşturun. Aşamalardaki kayıpları ve vazgeçme oranlarını karşılaştırın, grafiği PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Tạo biểu đồ phễu chuyển đổi",
+        description:
+          "Dán số người ở từng bước để tạo biểu đồ phễu. Tìm bước mất nhiều người nhất, so sánh tỷ lệ rời bỏ và tải biểu đồ dưới dạng PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "漏斗图生成器",
+        description:
+          "粘贴各阶段人数，生成转化漏斗图。对比每一步的转化率和流失率，找出流失人数最多的环节，并下载 PNG 或 SVG 图片。",
+      },
+      "zh-TW": {
+        name: "漏斗圖產生器",
+        description:
+          "貼上各階段人數，製作轉換漏斗圖。比較各步驟的轉換率與流失率，找出流失人數最多的環節，並下載 PNG 或 SVG 圖檔。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "sankey-diagram-maker",
+      "bar-chart-maker",
+      "customer-churn-rate-calculator",
+      "csv-editor",
+    ],
   },
   "fuse-bead-pattern-maker": {
     slug: "fuse-bead-pattern-maker",

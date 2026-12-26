@@ -40390,6 +40390,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "funnel-chart-maker",
+    language: "ar",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "de",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "en",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "es",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "fr",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "he",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "hi",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "id",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "it",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "ja",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "ko",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "ms",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "nl",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "no",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "pl",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "pt",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "ru",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "sv",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "th",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "tr",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "vi",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "funnel-chart-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "fuse-bead-pattern-maker",
     language: "ar",
   },

@@ -563,6 +563,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "fret-calculator": () => import("@tool/fret-calculator/page"),
   "fuel-cost-calculator": () => import("@tool/fuel-cost-calculator/page"),
   "fuel-economy-calculator": () => import("@tool/fuel-economy-calculator/page"),
+  "funnel-chart-maker": () => import("@tool/funnel-chart-maker/page"),
   "fuse-bead-pattern-maker": () => import("@tool/fuse-bead-pattern-maker/page"),
   "gamepad-tester": () => import("@tool/gamepad-tester/page"),
   "gantt-chart-maker": () => import("@tool/gantt-chart-maker/page"),
