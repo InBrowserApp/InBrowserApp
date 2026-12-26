@@ -47,7 +47,9 @@ test("changes units using the match and removes stale results on invalid input",
   screen.getByText("12 AWG")
   change("AWG", "36")
   change(m.from, "inch")
-  expect((screen.getByLabelText("in") as HTMLInputElement).value).toBe("0.005")
+  const inches = screen.getByLabelText("in") as HTMLInputElement
+  expect(inches.getAttribute("aria-description")).toBe(m.inch)
+  expect(inches.value).toBe("0.005")
   change("in", "")
   screen.getByText(m.empty)
   change("in", "-1")

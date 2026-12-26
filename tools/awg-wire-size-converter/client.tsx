@@ -109,6 +109,7 @@ export default function AwgWireSizeConverter({
               maxLength={32}
               value={value}
               onChange={(e) => setDraft({ unit: from, raw: e.target.value })}
+              aria-description={m[from]}
               aria-invalid={error}
               aria-describedby={error ? id + "-feedback" : undefined}
             />
