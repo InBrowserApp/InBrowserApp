@@ -1968,6 +1968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "finger-joint-box-generator",
   },
   {
+    category: "finance",
+    name: "FIRE 계산기",
+    slug: "fire-calculator",
+  },
+  {
     category: "geo",
     name: "FIT 뷰어 및 GPX 변환기",
     slug: "fit-viewer",
