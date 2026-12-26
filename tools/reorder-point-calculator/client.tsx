@@ -74,15 +74,13 @@ export default function ReorderPointCalculator({
           value={inputs[key]}
           onChange={(e) => setInputs({ ...inputs, [key]: e.target.value })}
         />
-        {error && (
-          <p
-            aria-live="polite"
-            className="text-sm text-destructive"
-            id={id + key + "Error"}
-          >
-            {m[error]}
-          </p>
-        )}
+        <p
+          aria-live="polite"
+          className="text-sm text-destructive empty:sr-only"
+          id={id + key + "Error"}
+        >
+          {error && m[error]}
+        </p>
       </div>
     )
   }

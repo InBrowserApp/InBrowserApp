@@ -95,8 +95,11 @@ test("copies the equality warning and clears stale comparisons", async () => {
     "Reorder point: 83\nDemand during lead time: 62.5\nSafety stock: 20\nInventory position: 83\n" +
       m.reached
   )
+  const error = screen
+    .getByLabelText(/Inventory position/)
+    .parentElement!.querySelector('[aria-live="polite"]')
   change("1.1")
-  screen.getByText(m.positionError)
+  expect(screen.getByText(m.positionError)).toBe(error)
   expect(screen.queryByText(m.reached)).toBeNull()
   change("")
   screen.getByText("83")
