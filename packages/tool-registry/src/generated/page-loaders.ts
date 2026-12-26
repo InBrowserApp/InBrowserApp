@@ -440,6 +440,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "eml-to-mbox-converter": () => import("@tool/eml-to-mbox-converter/page"),
   "emoji-picker": () => import("@tool/emoji-picker/page"),
   "env-converter": () => import("@tool/env-converter/page"),
+  "envelope-printer": () => import("@tool/envelope-printer/page"),
   "epsg-coordinate-transformer": () =>
     import("@tool/epsg-coordinate-transformer/page"),
   "epub-metadata-editor": () => import("@tool/epub-metadata-editor/page"),

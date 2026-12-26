@@ -1,0 +1,14 @@
+{
+  "addresses": "Alamat",
+  "to": "Alamat penerima",
+  "from": "Alamat pengirim (opsional)",
+  "placeholder": "Nama lengkap\nAlamat jalan\nKota dan kode pos",
+  "size": "Ukuran amplop",
+  "font": "Ukuran teks penerima",
+  "preview": "Pratinjau cetak",
+  "print": "Cetak amplop",
+  "hint": "Pilih ukuran amplop yang sesuai dan cetak pada 100% tanpa margin. Nonaktifkan header dan footer.",
+  "overflow": "Alamat tidak muat. Persingkat baris yang panjang atau pilih amplop yang lebih besar.",
+  "clear": "Hapus",
+  "example": "Muat contoh"
+}

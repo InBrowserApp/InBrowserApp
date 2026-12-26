@@ -1718,6 +1718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "env-converter",
   },
   {
+    category: "document",
+    name: "Pencetak Sampul Surat",
+    slug: "envelope-printer",
+  },
+  {
     category: "geo",
     name: "Penukar Sistem Koordinat EPSG",
     slug: "epsg-coordinate-transformer",

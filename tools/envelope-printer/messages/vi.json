@@ -1,0 +1,14 @@
+{
+  "addresses": "Địa chỉ",
+  "to": "Địa chỉ người nhận",
+  "from": "Địa chỉ người gửi (không bắt buộc)",
+  "placeholder": "Họ và tên\nĐịa chỉ đường phố\nThành phố và mã bưu chính",
+  "size": "Kích thước phong bì",
+  "font": "Cỡ chữ địa chỉ người nhận",
+  "preview": "Xem trước khi in",
+  "print": "In phong bì",
+  "hint": "Chọn đúng kích thước phong bì và in ở tỷ lệ 100%, không có lề. Tắt đầu trang và chân trang.",
+  "overflow": "Địa chỉ không vừa. Hãy rút ngắn dòng dài hoặc chọn phong bì lớn hơn.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ"
+}

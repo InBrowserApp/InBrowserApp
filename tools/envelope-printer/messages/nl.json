@@ -1,0 +1,14 @@
+{
+  "addresses": "Adressen",
+  "to": "Adres van de ontvanger",
+  "from": "Adres van de afzender (optioneel)",
+  "placeholder": "Volledige naam\nStraat en huisnummer\nPostcode en plaats",
+  "size": "Envelopformaat",
+  "font": "Lettergrootte van het bezorgadres",
+  "preview": "Afdrukvoorbeeld",
+  "print": "Envelop afdrukken",
+  "hint": "Kies het juiste envelopformaat en print op 100% zonder marges. Schakel kop- en voetteksten uit.",
+  "overflow": "Dit adres past niet. Maak lange regels korter of kies een grotere envelop.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden"
+}

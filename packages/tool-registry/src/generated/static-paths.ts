@@ -31558,6 +31558,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "envelope-printer",
+    language: "ar",
+  },
+  {
+    slug: "envelope-printer",
+    language: "de",
+  },
+  {
+    slug: "envelope-printer",
+    language: "en",
+  },
+  {
+    slug: "envelope-printer",
+    language: "es",
+  },
+  {
+    slug: "envelope-printer",
+    language: "fr",
+  },
+  {
+    slug: "envelope-printer",
+    language: "he",
+  },
+  {
+    slug: "envelope-printer",
+    language: "hi",
+  },
+  {
+    slug: "envelope-printer",
+    language: "id",
+  },
+  {
+    slug: "envelope-printer",
+    language: "it",
+  },
+  {
+    slug: "envelope-printer",
+    language: "ja",
+  },
+  {
+    slug: "envelope-printer",
+    language: "ko",
+  },
+  {
+    slug: "envelope-printer",
+    language: "ms",
+  },
+  {
+    slug: "envelope-printer",
+    language: "nl",
+  },
+  {
+    slug: "envelope-printer",
+    language: "no",
+  },
+  {
+    slug: "envelope-printer",
+    language: "pl",
+  },
+  {
+    slug: "envelope-printer",
+    language: "pt",
+  },
+  {
+    slug: "envelope-printer",
+    language: "ru",
+  },
+  {
+    slug: "envelope-printer",
+    language: "sv",
+  },
+  {
+    slug: "envelope-printer",
+    language: "th",
+  },
+  {
+    slug: "envelope-printer",
+    language: "tr",
+  },
+  {
+    slug: "envelope-printer",
+    language: "vi",
+  },
+  {
+    slug: "envelope-printer",
+    language: "zh-CN",
+  },
+  {
+    slug: "envelope-printer",
+    language: "zh-TW",
+  },
+  {
     slug: "epsg-coordinate-transformer",
     language: "ar",
   },

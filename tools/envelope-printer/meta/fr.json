@@ -1,0 +1,4 @@
+{
+  "name": "Imprimer une enveloppe",
+  "description": "Imprimez les adresses du destinataire et de l’expéditeur sur une enveloppe DL, C5, C6 ou US #10. Vérifiez l’aperçu, ajustez la taille du texte et imprimez ou enregistrez un PDF dans le navigateur."
+}

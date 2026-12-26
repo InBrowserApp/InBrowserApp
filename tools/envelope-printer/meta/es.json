@@ -1,0 +1,4 @@
+{
+  "name": "Imprimir sobres",
+  "description": "Imprime direcciones de destinatario y remitente en sobres DL, C5, C6 o US #10. Comprueba la vista previa, ajusta el tamaño del texto e imprime o guarda un PDF en el navegador."
+}

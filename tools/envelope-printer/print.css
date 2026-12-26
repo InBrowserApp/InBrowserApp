@@ -1,0 +1,79 @@
+.envelope-face {
+  position: relative;
+  container-type: inline-size;
+  color: black;
+  background: white;
+  font-family: Arial, sans-serif;
+  font-weight: normal;
+  letter-spacing: normal;
+}
+.envelope-face [data-field] {
+  position: absolute;
+  white-space: pre;
+  overflow: hidden;
+  text-align: start;
+  line-height: 1.25;
+}
+.envelope-face [data-field="from"] {
+  left: 6%;
+  top: 10%;
+  width: 56%;
+  height: 26%;
+}
+.envelope-face [data-field="to"] {
+  left: 28%;
+  top: 45%;
+  width: 64%;
+  height: 38%;
+}
+.envelope-preview .envelope-face {
+  box-shadow: 0 1px 5px #0002;
+}
+.envelope-preview .envelope-face::after {
+  content: "";
+  position: absolute;
+  top: 10%;
+  right: 6%;
+  width: 11%;
+  height: 23%;
+  border: 1px dashed #cbd5e1;
+}
+.envelope-preview[data-empty="true"] [data-field] {
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0 0.95em,
+    #d1d5db 0.95em 1.08em,
+    transparent 1.08em 1.25em
+  );
+  height: 3.75em;
+}
+.envelope-preview [data-overflow="true"] {
+  outline: 2px solid #dc2626;
+}
+@media screen {
+  .envelope-print {
+    position: fixed;
+    inset: 0 0 auto auto;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    visibility: hidden;
+  }
+}
+@media print {
+  body:has(> .envelope-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+    page: addressed-envelope;
+  }
+  body:has(> .envelope-print) > :not(.envelope-print),
+  .envelope-print[data-valid="false"] {
+    display: none !important;
+  }
+  .envelope-print .envelope-face {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+}

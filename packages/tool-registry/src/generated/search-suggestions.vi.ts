@@ -1718,6 +1718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "env-converter",
   },
   {
+    category: "document",
+    name: "In phong bì",
+    slug: "envelope-printer",
+  },
+  {
     category: "geo",
     name: "Trình chuyển đổi tọa độ EPSG",
     slug: "epsg-coordinate-transformer",

@@ -1,0 +1,14 @@
+{
+  "addresses": "Adresler",
+  "to": "Alıcı adresi",
+  "from": "Gönderen adresi (isteğe bağlı)",
+  "placeholder": "Ad ve soyad\nSokak ve bina adresi\nİlçe, il ve posta kodu",
+  "size": "Zarf boyutu",
+  "font": "Alıcı adresinin yazı boyutu",
+  "preview": "Baskı önizlemesi",
+  "print": "Zarfı yazdır",
+  "hint": "Uygun zarf boyutunu seçin ve kenar boşluğu olmadan %100 ölçekte yazdırın. Üst ve alt bilgileri kapatın.",
+  "overflow": "Bu adres sığmıyor. Uzun satırları kısaltın veya daha büyük bir zarf seçin.",
+  "clear": "Temizle",
+  "example": "Örnek yükle"
+}

@@ -44676,6 +44676,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "envelope-printer",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "mail",
+    tags: [
+      "envelope printer",
+      "print on envelopes",
+      "address template",
+      "return address",
+      "DL",
+      "C5",
+      "C6",
+      "US #10",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "طباعة العناوين على المغلفات",
+        description:
+          "اطبع عنوان المستلم وعنوان المرسل على مغلف DL أو C5 أو C6 أو US #10. عاين التخطيط واضبط حجم النص واطبع أو احفظ ملف PDF في المتصفح.",
+      },
+      de: {
+        name: "Briefumschläge bedrucken",
+        description:
+          "Empfänger- und Absenderadressen auf DL-, C5-, C6- oder US-#10-Umschläge drucken. Vorschau prüfen, Textgröße anpassen und im Browser drucken oder als PDF speichern.",
+      },
+      en: {
+        name: "Envelope Printer",
+        description:
+          "Print delivery and return addresses on a DL, C5, C6 or US #10 envelope. Preview the layout, adjust text size and print or save a PDF in your browser.",
+      },
+      es: {
+        name: "Imprimir sobres",
+        description:
+          "Imprime direcciones de destinatario y remitente en sobres DL, C5, C6 o US #10. Comprueba la vista previa, ajusta el tamaño del texto e imprime o guarda un PDF en el navegador.",
+      },
+      fr: {
+        name: "Imprimer une enveloppe",
+        description:
+          "Imprimez les adresses du destinataire et de l’expéditeur sur une enveloppe DL, C5, C6 ou US #10. Vérifiez l’aperçu, ajustez la taille du texte et imprimez ou enregistrez un PDF dans le navigateur.",
+      },
+      he: {
+        name: "הדפסת כתובות על מעטפות",
+        description:
+          "הדפיסו כתובת נמען וכתובת שולח על מעטפה בגודל DL, C5, C6 או US #10. צפו בפריסה, שנו את גודל הטקסט והדפיסו או שמרו כ-PDF בדפדפן.",
+      },
+      hi: {
+        name: "लिफाफे पर पता प्रिंट करें",
+        description:
+          "DL, C5, C6 या US #10 लिफाफे पर प्राप्तकर्ता और प्रेषक का पता प्रिंट करें। लेआउट का प्रीव्यू देखें, टेक्स्ट का आकार बदलें और ब्राउज़र में प्रिंट करें या PDF सेव करें।",
+      },
+      id: {
+        name: "Pencetak Amplop",
+        description:
+          "Cetak alamat penerima dan pengirim pada amplop DL, C5, C6, atau US #10. Lihat pratinjau, sesuaikan ukuran teks, lalu cetak atau simpan PDF di browser.",
+      },
+      it: {
+        name: "Stampa buste",
+        description:
+          "Stampa gli indirizzi del destinatario e del mittente su buste DL, C5, C6 o US #10. Controlla l’anteprima, regola la dimensione del testo e stampa o salva un PDF nel browser.",
+      },
+      ja: {
+        name: "封筒印刷",
+        description:
+          "DL、C5、C6、US #10 の封筒に宛先と差出人の住所を印刷します。レイアウトを確認し、文字サイズを調整してブラウザーで印刷または PDF に保存できます。",
+      },
+      ko: {
+        name: "봉투 인쇄",
+        description:
+          "DL, C5, C6 또는 미국 #10 봉투에 받는 사람과 보내는 사람의 주소를 인쇄하세요. 배치를 미리 보고 글자 크기를 조절한 후 브라우저에서 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Pencetak Sampul Surat",
+        description:
+          "Cetak alamat penerima dan pengirim pada sampul surat DL, C5, C6 atau US #10. Pratonton susun atur, laraskan saiz teks dan cetak atau simpan PDF dalam pelayar.",
+      },
+      nl: {
+        name: "Envelop bedrukken",
+        description:
+          "Print het adres van de ontvanger en afzender op een DL-, C5-, C6- of US #10-envelop. Bekijk het voorbeeld, pas de tekstgrootte aan en print of bewaar een pdf in je browser.",
+      },
+      no: {
+        name: "Skriv ut konvolutter",
+        description:
+          "Skriv ut mottaker- og avsenderadresser på konvolutter i DL, C5, C6 eller US #10. Sjekk forhåndsvisningen, juster tekststørrelsen og skriv ut eller lagre en PDF i nettleseren.",
+      },
+      pl: {
+        name: "Drukowanie adresów na kopertach",
+        description:
+          "Wydrukuj adres odbiorcy i nadawcy na kopercie DL, C5, C6 lub US #10. Sprawdź podgląd, zmień rozmiar tekstu i wydrukuj kopertę lub zapisz PDF w przeglądarce.",
+      },
+      pt: {
+        name: "Imprimir envelopes",
+        description:
+          "Imprima endereços de destinatário e remetente em envelopes DL, C5, C6 ou US #10. Confira a pré-visualização, ajuste o tamanho do texto e imprima ou salve um PDF no navegador.",
+      },
+      ru: {
+        name: "Печать адресов на конверте",
+        description:
+          "Напечатайте адрес получателя и обратный адрес на конверте DL, C5, C6 или US #10. Проверьте макет, измените размер текста и напечатайте конверт или сохраните PDF в браузере.",
+      },
+      sv: {
+        name: "Skriv ut kuvert",
+        description:
+          "Skriv ut mottagar- och avsändaradresser på kuvert i DL, C5, C6 eller US #10. Kontrollera förhandsgranskningen, ändra textstorleken och skriv ut eller spara en PDF i webbläsaren.",
+      },
+      th: {
+        name: "พิมพ์ซองจดหมาย",
+        description:
+          "พิมพ์ที่อยู่ผู้รับและผู้ส่งบนซอง DL, C5, C6 หรือ US #10 ดูตัวอย่าง ปรับขนาดข้อความ แล้วพิมพ์หรือบันทึก PDF ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Zarf üzerine adres yazdırma",
+        description:
+          "DL, C5, C6 veya US #10 zarfa alıcı ve gönderen adreslerini yazdırın. Yerleşimi önizleyin, metin boyutunu ayarlayın ve tarayıcınızda yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "In phong bì",
+        description:
+          "In địa chỉ người nhận và người gửi trên phong bì DL, C5, C6 hoặc US #10. Xem trước bố cục, điều chỉnh cỡ chữ rồi in hoặc lưu PDF ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "信封打印工具",
+        description:
+          "在 DL、C5、C6 或美式 #10 信封上打印收件和寄件地址。预览布局、调整文字大小，并在浏览器中打印或保存 PDF。",
+      },
+      "zh-TW": {
+        name: "信封列印工具",
+        description:
+          "在 DL、C5、C6 或美式 #10 信封上列印收件與寄件地址。預覽版面、調整文字大小，並在瀏覽器中列印或儲存 PDF。",
+      },
+    },
+  },
+  {
     slug: "epsg-coordinate-transformer",
     category: "geo",
     icon: "globe",

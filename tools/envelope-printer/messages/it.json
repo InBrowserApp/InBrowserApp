@@ -1,0 +1,14 @@
+{
+  "addresses": "Indirizzi",
+  "to": "Indirizzo del destinatario",
+  "from": "Indirizzo del mittente (facoltativo)",
+  "placeholder": "Nome e cognome\nVia e numero civico\nCAP e città",
+  "size": "Formato della busta",
+  "font": "Dimensione del testo dell’indirizzo di destinazione",
+  "preview": "Anteprima di stampa",
+  "print": "Stampa busta",
+  "hint": "Seleziona il formato della busta e stampa al 100% senza margini. Disattiva intestazioni e piè di pagina.",
+  "overflow": "L’indirizzo non entra. Accorcia le righe lunghe o scegli una busta più grande.",
+  "clear": "Cancella",
+  "example": "Carica esempio"
+}

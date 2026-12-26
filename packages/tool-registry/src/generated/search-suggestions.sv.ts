@@ -1718,6 +1718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "env-converter",
   },
   {
+    category: "document",
+    name: "Skriv ut kuvert",
+    slug: "envelope-printer",
+  },
+  {
     category: "geo",
     name: "EPSG-koordinattransformerare",
     slug: "epsg-coordinate-transformer",

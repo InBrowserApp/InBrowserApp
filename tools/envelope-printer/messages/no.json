@@ -1,0 +1,14 @@
+{
+  "addresses": "Adresser",
+  "to": "Mottakeradresse",
+  "from": "Avsenderadresse (valgfritt)",
+  "placeholder": "Fullt navn\nGateadresse\nPostnummer og poststed",
+  "size": "Konvoluttformat",
+  "font": "Skriftstørrelse for mottakeradressen",
+  "preview": "Forhåndsvisning",
+  "print": "Skriv ut konvolutt",
+  "hint": "Velg riktig konvoluttformat og skriv ut i 100 % uten marger. Slå av topp- og bunntekst.",
+  "overflow": "Adressen får ikke plass. Forkort lange linjer eller velg en større konvolutt.",
+  "clear": "Tøm",
+  "example": "Last inn eksempel"
+}

@@ -1,0 +1,14 @@
+{
+  "addresses": "Adresser",
+  "to": "Mottagaradress",
+  "from": "Avsändaradress (valfritt)",
+  "placeholder": "Fullständigt namn\nGatuadress\nPostnummer och ort",
+  "size": "Kuvertformat",
+  "font": "Textstorlek för mottagaradressen",
+  "preview": "Förhandsgranskning",
+  "print": "Skriv ut kuvert",
+  "hint": "Välj rätt kuvertformat och skriv ut i 100 % utan marginaler. Stäng av sidhuvuden och sidfötter.",
+  "overflow": "Adressen får inte plats. Korta ner långa rader eller välj ett större kuvert.",
+  "clear": "Rensa",
+  "example": "Ladda exempel"
+}

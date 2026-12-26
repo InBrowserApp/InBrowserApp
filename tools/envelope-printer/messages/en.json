@@ -1,0 +1,14 @@
+{
+  "addresses": "Addresses",
+  "to": "Delivery address",
+  "from": "Return address (optional)",
+  "placeholder": "Full name\nStreet address\nCity and postal code",
+  "size": "Envelope size",
+  "font": "Delivery address font size",
+  "preview": "Print preview",
+  "print": "Print envelope",
+  "hint": "Select the matching envelope size and print at 100% with no margins. Turn off headers and footers.",
+  "overflow": "This address doesn’t fit. Shorten long lines or choose a larger envelope.",
+  "clear": "Clear",
+  "example": "Load example"
+}

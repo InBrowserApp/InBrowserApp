@@ -1718,6 +1718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "env-converter",
   },
   {
+    category: "document",
+    name: "लिफाफे पर पता प्रिंट करें",
+    slug: "envelope-printer",
+  },
+  {
     category: "geo",
     name: "EPSG निर्देशांक कन्वर्टर",
     slug: "epsg-coordinate-transformer",

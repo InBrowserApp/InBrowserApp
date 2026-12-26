@@ -1718,6 +1718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "env-converter",
   },
   {
+    category: "document",
+    name: "Envelop bedrukken",
+    slug: "envelope-printer",
+  },
+  {
     category: "geo",
     name: "EPSG-coördinaten transformeren",
     slug: "epsg-coordinate-transformer",
