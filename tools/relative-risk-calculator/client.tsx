@@ -21,6 +21,10 @@ export default function RelativeRiskCalculator({
   })
   function show(value: number, maximumSignificantDigits = 6) {
     if (Number.isNaN(value)) return "—"
+    // Keep the side of 1 visible for ratios and confidence limits.
+    const distance = Math.abs(value - 1)
+    if (distance > 0 && distance < 1e-5)
+      maximumSignificantDigits = 5 - Math.floor(Math.log10(distance))
     const magnitude = Math.abs(value)
     return value.toLocaleString(lang, {
       maximumSignificantDigits,
@@ -30,8 +34,8 @@ export default function RelativeRiskCalculator({
           : "standard",
     })
   }
-  function bounds([low, high]: readonly [number, number]) {
-    return show(low) + " – " + show(high)
+  function bounds(interval?: readonly [number, number]) {
+    return interval ? show(interval[0]) + " – " + show(interval[1]) : "—"
   }
   function summarize(cells: string[]) {
     const { counts, error, invalid } = parseCounts(cells, 100_000_000)
@@ -42,9 +46,9 @@ export default function RelativeRiskCalculator({
     return {
       stats: [
         [m.rr, show(result.rr)],
-        [m.rrInterval, intervals ? bounds(intervals.rr) : "—"],
+        [m.rrInterval, bounds(intervals?.rr)],
         [m.odds, show(result.odds)],
-        [m.oddsInterval, intervals ? bounds(intervals.odds) : "—"],
+        [m.oddsInterval, bounds(intervals?.odds)],
         [m.riskA, percent.format(result.riskA)],
         [m.riskB, percent.format(result.riskB)],
         [m.difference, show(result.difference, 9)],
@@ -53,7 +57,7 @@ export default function RelativeRiskCalculator({
         ? m.zero
         : small
           ? m.orientation + " " + m.small
-          : m.orientation,
+          : undefined,
     }
   }
   return (

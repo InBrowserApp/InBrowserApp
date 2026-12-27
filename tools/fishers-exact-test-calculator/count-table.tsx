@@ -159,11 +159,7 @@ export function CountTable({
                         value={cells[i]}
                         inputMode="numeric"
                         autoComplete="off"
-                        className={
-                          cells[i]!.length > 6
-                            ? "h-11 px-0 text-center text-xs tabular-nums sm:text-sm"
-                            : "h-11 px-1 text-center tabular-nums"
-                        }
+                        className={`h-11 text-center tabular-nums ${cells[i]!.length > 6 ? "px-0 text-xs sm:text-sm" : "px-1"}`}
                         aria-label={group + " · " + label}
                         aria-invalid={
                           !!issue && (invalid === undefined || invalid === i)

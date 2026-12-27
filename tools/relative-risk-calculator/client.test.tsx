@@ -63,6 +63,17 @@ it("shows ratios, intervals and group rates in the direction A over B", () => {
   expect(value(m.odds)).toContain("E-16")
   expect(value(m.difference)).toBe("-99.999996")
 })
+it("preserves which side of 1 a ratio and its confidence limits fall on", () => {
+  render(<Tool lang="en" messages={m} />)
+  paste("843 787\n787 843")
+  expect(value(m.rrInterval)).toMatch(/^1\.00000308/)
+  paste("49999995 5\n49999985 15")
+  expect(Number(value(m.rr))).toBeGreaterThan(1)
+  expect(parseFloat(value(m.rrInterval)!)).toBeGreaterThan(1)
+  paste("49999985 15\n49999995 5")
+  expect(Number(value(m.rr))).toBeLessThan(1)
+  expect(Number(value(m.rrInterval)!.split(" – ")[1])).toBeLessThan(1)
+})
 it("distinguishes zero, infinite and undefined ratios without adding observations", () => {
   render(<Tool lang="en" messages={m} />)
   paste("0 10\n1 2")
