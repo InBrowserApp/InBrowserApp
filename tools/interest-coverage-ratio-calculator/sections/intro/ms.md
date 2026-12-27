@@ -6,7 +6,7 @@ Gunakan EBIT selepas susut nilai dan pelunasan. Jika anda mempunyai EBITDA, tola
 
 ## Berapa banyak pendapatan boleh menurun?
 
-Dengan EBIT 150,000 dan belanja faedah 30,000, liputan ialah **5×**. Pada sasaran 3×, syarikat memerlukan EBIT 90,000. Pendapatan boleh menurun 60,000 sebelum mencapai sasaran jika belanja faedah kekal sama. Pada EBIT 75,000, liputan ialah 2.5× dan kekurangannya 15,000.
+Dengan EBIT 150000 dan belanja faedah 30000, liputan ialah **5×**. Pada sasaran 3×, syarikat memerlukan EBIT 90000. Pendapatan boleh menurun 60000 sebelum mencapai sasaran jika belanja faedah kekal sama. Pada EBIT 75000, liputan ialah 2.5× dan kekurangannya 15000.
 
 ## Apakah makna nisbah rendah?
 

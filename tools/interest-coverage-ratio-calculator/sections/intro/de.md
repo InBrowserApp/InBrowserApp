@@ -6,7 +6,7 @@ Verwende EBIT nach Abschreibungen und Amortisationen. Wenn EBITDA vorliegt, zieh
 
 ## Wie weit könnte das Ergebnis fallen?
 
-Bei 150.000 EBIT und 30.000 Zinsaufwand beträgt die Deckung **5×**. Bei einem Ziel von 3× benötigt das Unternehmen 90.000 EBIT. Das Ergebnis könnte um 60.000 fallen, bevor es das Ziel erreicht, sofern der Zinsaufwand gleich bleibt. Bei 75.000 EBIT beträgt die Deckung 2,5× und der Fehlbetrag 15.000.
+Bei 150000 EBIT und 30000 Zinsaufwand beträgt die Deckung **5×**. Bei einem Ziel von 3× benötigt das Unternehmen 90000 EBIT. Das Ergebnis könnte um 60000 fallen, bevor es das Ziel erreicht, sofern der Zinsaufwand gleich bleibt. Bei 75000 EBIT beträgt die Deckung 2,5× und der Fehlbetrag 15000.
 
 ## Was bedeutet eine niedrige Kennzahl?
 

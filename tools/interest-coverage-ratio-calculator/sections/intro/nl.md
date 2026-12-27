@@ -6,7 +6,7 @@ Gebruik EBIT na afschrijvingen en amortisatie. Heb je EBITDA, trek dan eerst bei
 
 ## Hoeveel kan de winst dalen?
 
-Bij EBIT van 150.000 en rentelasten van 30.000 is de dekking **5×**. Bij een doel van 3× heeft het bedrijf 90.000 EBIT nodig. De winst kan 60.000 dalen voordat het doel wordt bereikt als de rentelasten gelijk blijven. Bij 75.000 EBIT is de dekking 2,5× en het tekort 15.000.
+Bij EBIT van 150000 en rentelasten van 30000 is de dekking **5×**. Bij een doel van 3× heeft het bedrijf 90000 EBIT nodig. De winst kan 60000 dalen voordat het doel wordt bereikt als de rentelasten gelijk blijven. Bij 75000 EBIT is de dekking 2,5× en het tekort 15000.
 
 ## Wat betekent een lage ratio?
 

@@ -6,7 +6,7 @@ Usa l’EBIT dopo deprezzamenti e ammortamenti. Se hai l’EBITDA, sottrai prima
 
 ## Di quanto possono diminuire gli utili?
 
-Con EBIT di 150.000 e interessi di 30.000, la copertura è **5×**. Con un obiettivo di 3×, l’impresa necessita di 90.000 di EBIT. Gli utili potrebbero diminuire di 60.000 prima di raggiungere l’obiettivo se gli interessi rimanessero invariati. Con EBIT di 75.000, la copertura sarebbe 2,5× e il deficit 15.000.
+Con EBIT di 150000 e interessi di 30000, la copertura è **5×**. Con un obiettivo di 3×, l’impresa necessita di 90000 di EBIT. Gli utili potrebbero diminuire di 60000 prima di raggiungere l’obiettivo se gli interessi rimanessero invariati. Con EBIT di 75000, la copertura sarebbe 2,5× e il deficit 15000.
 
 ## Cosa significa un indice basso?
 

@@ -6,7 +6,7 @@ Usa el EBIT después de depreciación y amortización. Si tienes EBITDA, resta p
 
 ## ¿Cuánto podrían caer los beneficios?
 
-Con un EBIT de 150.000 y gastos por intereses de 30.000, la cobertura es **5×**. Con un objetivo de 3×, la empresa necesita 90.000 de EBIT. Los beneficios podrían caer 60.000 antes de alcanzar ese objetivo si los intereses no cambian. Con un EBIT de 75.000, la cobertura sería 2,5× y el déficit 15.000.
+Con un EBIT de 150000 y gastos por intereses de 30000, la cobertura es **5×**. Con un objetivo de 3×, la empresa necesita 90000 de EBIT. Los beneficios podrían caer 60000 antes de alcanzar ese objetivo si los intereses no cambian. Con un EBIT de 75000, la cobertura sería 2,5× y el déficit 15000.
 
 ## ¿Qué significa una relación baja?
 

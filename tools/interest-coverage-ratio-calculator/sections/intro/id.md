@@ -6,7 +6,7 @@ Gunakan EBIT setelah depresiasi dan amortisasi. Jika memiliki EBITDA, kurangi ke
 
 ## Berapa besar laba dapat turun?
 
-Dengan EBIT 150.000 dan beban bunga 30.000, cakupannya **5×**. Pada target 3×, perusahaan memerlukan EBIT 90.000. Laba dapat turun 60.000 sebelum mencapai target jika beban bunga tetap sama. Pada EBIT 75.000, cakupan menjadi 2,5× dan kekurangannya 15.000.
+Dengan EBIT 150000 dan beban bunga 30000, cakupannya **5×**. Pada target 3×, perusahaan memerlukan EBIT 90000. Laba dapat turun 60000 sebelum mencapai target jika beban bunga tetap sama. Pada EBIT 75000, cakupan menjadi 2,5× dan kekurangannya 15000.
 
 ## Apa arti rasio rendah?
 

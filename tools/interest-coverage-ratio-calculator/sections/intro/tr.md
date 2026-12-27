@@ -6,7 +6,7 @@ Amortisman ve itfa sonrası FVÖK kullanın. FAVÖK varsa önce bu iki gideri ç
 
 ## Kâr ne kadar düşebilir?
 
-FVÖK 150.000 ve faiz gideri 30.000 ise karşılama **5×** olur. 3× hedefinde şirketin 90.000 FVÖK’e ihtiyacı vardır. Faiz gideri değişmezse kâr hedefe ulaşmadan önce 60.000 düşebilir. FVÖK 75.000 olursa karşılama 2,5× ve açık 15.000 olur.
+FVÖK 150000 ve faiz gideri 30000 ise karşılama **5×** olur. 3× hedefinde şirketin 90000 FVÖK’e ihtiyacı vardır. Faiz gideri değişmezse kâr hedefe ulaşmadan önce 60000 düşebilir. FVÖK 75000 olursa karşılama 2,5× ve açık 15000 olur.
 
 ## Düşük oran ne anlama gelir?
 

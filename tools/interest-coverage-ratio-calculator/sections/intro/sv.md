@@ -6,7 +6,7 @@ Använd EBIT efter av- och nedskrivningar. Om du har EBITDA, dra först av båda
 
 ## Hur mycket kan resultatet falla?
 
-Med EBIT på 150 000 och räntekostnad på 30 000 är täckningen **5×**. Vid ett mål på 3× behöver företaget 90 000 i EBIT. Resultatet kan falla med 60 000 innan målet nås om räntekostnaden är oförändrad. Vid EBIT på 75 000 är täckningen 2,5× och underskottet 15 000.
+Med EBIT på 150000 och räntekostnad på 30000 är täckningen **5×**. Vid ett mål på 3× behöver företaget 90000 i EBIT. Resultatet kan falla med 60000 innan målet nås om räntekostnaden är oförändrad. Vid EBIT på 75000 är täckningen 2,5× och underskottet 15000.
 
 ## Vad betyder ett lågt nyckeltal?
 

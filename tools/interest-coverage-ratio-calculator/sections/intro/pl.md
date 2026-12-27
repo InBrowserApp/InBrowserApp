@@ -6,7 +6,7 @@ Użyj EBIT po amortyzacji i odpisach. Jeśli masz EBITDA, najpierw odejmij oba k
 
 ## O ile może spaść wynik?
 
-Przy EBIT 150 000 i kosztach odsetek 30 000 pokrycie wynosi **5×**. Dla celu 3× firma potrzebuje EBIT 90 000. Wynik może spaść o 60 000 przed osiągnięciem celu, jeśli koszt odsetek się nie zmieni. Przy EBIT 75 000 pokrycie wynosi 2,5×, a niedobór 15 000.
+Przy EBIT 150000 i kosztach odsetek 30000 pokrycie wynosi **5×**. Dla celu 3× firma potrzebuje EBIT 90000. Wynik może spaść o 60000 przed osiągnięciem celu, jeśli koszt odsetek się nie zmieni. Przy EBIT 75000 pokrycie wynosi 2,5×, a niedobór 15000.
 
 ## Co oznacza niski wskaźnik?
 

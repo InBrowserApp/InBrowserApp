@@ -6,7 +6,7 @@ Use o EBIT após depreciação e amortização. Se tiver o EBITDA, subtraia prim
 
 ## Quanto o lucro poderia cair?
 
-Com EBIT de 150.000 e despesas com juros de 30.000, a cobertura é **5×**. Para uma meta de 3×, a empresa precisa de 90.000 de EBIT. O lucro poderia cair 60.000 antes de atingir a meta se os juros permanecessem iguais. Com EBIT de 75.000, a cobertura seria 2,5× e o déficit, 15.000.
+Com EBIT de 150000 e despesas com juros de 30000, a cobertura é **5×**. Para uma meta de 3×, a empresa precisa de 90000 de EBIT. O lucro poderia cair 60000 antes de atingir a meta se os juros permanecessem iguais. Com EBIT de 75000, a cobertura seria 2,5× e o déficit, 15000.
 
 ## O que significa um índice baixo?
 

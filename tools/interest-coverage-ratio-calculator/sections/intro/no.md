@@ -6,7 +6,7 @@ Bruk EBIT etter avskrivninger og amortiseringer. Har du EBITDA, trekk først fra
 
 ## Hvor mye kan resultatet falle?
 
-Med EBIT på 150 000 og rentekostnad på 30 000 er dekningen **5×**. Ved et mål på 3× trenger selskapet 90 000 i EBIT. Resultatet kan falle med 60 000 før målet nås hvis rentekostnaden er uendret. Ved EBIT på 75 000 er dekningen 2,5× og underskuddet 15 000.
+Med EBIT på 150000 og rentekostnad på 30000 er dekningen **5×**. Ved et mål på 3× trenger selskapet 90000 i EBIT. Resultatet kan falle med 60000 før målet nås hvis rentekostnaden er uendret. Ved EBIT på 75000 er dekningen 2,5× og underskuddet 15000.
 
 ## Hva betyr et lavt forholdstall?
 

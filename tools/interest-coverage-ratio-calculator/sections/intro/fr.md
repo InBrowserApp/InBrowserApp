@@ -6,7 +6,7 @@ Utilisez l’EBIT après dépréciations et amortissements. Si vous disposez de 
 
 ## De combien le résultat peut-il baisser ?
 
-Avec un EBIT de 150 000 et des charges d’intérêts de 30 000, la couverture est de **5×**. Pour un objectif de 3×, l’entreprise a besoin de 90 000 d’EBIT. Le résultat pourrait baisser de 60 000 avant d’atteindre cet objectif si les intérêts restaient constants. Avec un EBIT de 75 000, la couverture serait de 2,5× et le manque de 15 000.
+Avec un EBIT de 150000 et des charges d’intérêts de 30000, la couverture est de **5×**. Pour un objectif de 3×, l’entreprise a besoin de 90000 d’EBIT. Le résultat pourrait baisser de 60000 avant d’atteindre cet objectif si les intérêts restaient constants. Avec un EBIT de 75000, la couverture serait de 2,5× et le manque de 15000.
 
 ## Que signifie un ratio faible ?
 

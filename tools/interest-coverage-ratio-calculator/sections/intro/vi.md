@@ -6,7 +6,7 @@ Dùng EBIT sau khi trừ khấu hao và phân bổ. Nếu có EBITDA, hãy trừ
 
 ## Lợi nhuận có thể giảm bao nhiêu?
 
-Với EBIT 150.000 và chi phí lãi vay 30.000, hệ số là **5 lần**. Ở mục tiêu 3 lần, doanh nghiệp cần EBIT 90.000. Nếu chi phí lãi vay không đổi, lợi nhuận có thể giảm 60.000 trước khi chạm mục tiêu. Với EBIT 75.000, hệ số là 2,5 lần và thiếu hụt 15.000.
+Với EBIT 150000 và chi phí lãi vay 30000, hệ số là **5 lần**. Ở mục tiêu 3 lần, doanh nghiệp cần EBIT 90000. Nếu chi phí lãi vay không đổi, lợi nhuận có thể giảm 60000 trước khi chạm mục tiêu. Với EBIT 75000, hệ số là 2,5 lần và thiếu hụt 15000.
 
 ## Tỷ số thấp có nghĩa gì?
 

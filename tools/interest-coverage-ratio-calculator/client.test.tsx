@@ -69,3 +69,16 @@ test.each(["en", "he"])(
     expect(writeText.mock.calls[0]![0]).not.toContain(m.required)
   }
 )
+
+test("rounding respects full coverage and the entered target", () => {
+  function ratio(ebit: string, target = "", interest = "100000") {
+    return calculate({ ebit, interest, target }, "en").result!.ratio
+  }
+  expect(ratio("99999")).toBe("<1×")
+  expect(ratio("100001")).toBe(">1×")
+  expect(ratio("89999", "3", "30000")).toBe("<3×")
+  expect(ratio("90001", "3", "30000")).toBe(">3×")
+  expect(ratio("250001", "2.50001")).toBe("2.50001×")
+  expect(ratio("250002", "2.50001")).toBe(">2.50001×")
+  expect(ratio("0.123456", "0.0000012346")).toBe("<0.0000012346×")
+})

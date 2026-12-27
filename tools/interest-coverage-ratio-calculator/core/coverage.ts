@@ -42,16 +42,34 @@ export function calculate(input: typeof blank, lang: string) {
     interest = read("interest"),
     target = read("target")
   if (!ebit || !interest) return { errors }
+  const standard = new Intl.NumberFormat(lang, { maximumFractionDigits: 4 })
   function format(n: Decimal) {
+    if (n.isZero() || n.abs().gte("0.0001"))
+      return standard.format(n.toFixed() as `${number}`)
     return new Intl.NumberFormat(lang, {
       maximumFractionDigits: 4,
-      notation: !n.isZero() && n.abs().lt("0.0001") ? "scientific" : "standard",
+      notation: "scientific",
     }).format(n.toFixed() as `${number}`)
+  }
+  function coverage(value: Decimal) {
+    // Avoid rounding a shortfall or surplus into an apparent exact match.
+    const rounded = value.abs().lt("0.0001")
+      ? value.toSignificantDigits(5)
+      : value.toDecimalPlaces(4)
+    for (const limit of [target, new D(1)]) {
+      if (!limit || rounded.cmp(limit) === value.cmp(limit)) continue
+      const mark = value.eq(limit) ? "" : value.lt(limit) ? "<" : ">"
+      const exact = new Intl.NumberFormat(lang, {
+        maximumSignificantDigits: 15,
+      })
+      return mark + exact.format(limit.toFixed() as `${number}`) + "×"
+    }
+    return format(value) + "×"
   }
   const required = target?.times(interest)
   const difference = required && ebit.minus(required)
   const result = {
-    ratio: format(ebit.div(interest)) + "×",
+    ratio: coverage(ebit.div(interest)),
     required: required && format(required),
     surplus: difference?.gt(0) ? format(difference) : undefined,
     shortfall: difference?.lt(0) ? format(difference.abs()) : undefined,
