@@ -94578,6 +94578,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pe-ratio-calculator",
+    language: "ar",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "de",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "en",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "es",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "fr",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "he",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "hi",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "id",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "it",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "ja",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "ko",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "ms",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "nl",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "no",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "pl",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "pt",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "ru",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "sv",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "th",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "tr",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "vi",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "pe-ratio-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "percent-error-calculator",
     language: "ar",
   },

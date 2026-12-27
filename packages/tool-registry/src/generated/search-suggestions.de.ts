@@ -5143,6 +5143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "KGV berechnen",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "Prozentualen Fehler berechnen",
     slug: "percent-error-calculator",

@@ -1,0 +1,21 @@
+{
+  "inputs": "Aandelenkoers en winst",
+  "price": "Huidige aandelenkoers",
+  "past": "Winst per aandeel afgelopen 12 maanden",
+  "future": "Geschatte winst per aandeel komende 12 maanden",
+  "hint": "Vul één of beide winsten per aandeel (EPS) in dezelfde valuta als de koers in. Gebruik een minteken voor verlies.",
+  "invalid": "Voer maximaal 15 cijfers in zonder scheidingstekens voor duizendtallen.",
+  "positive": "De aandelenkoers moet groter zijn dan nul.",
+  "results": "Waardering",
+  "trailing": "Historische K/W",
+  "forward": "Verwachte K/W",
+  "yield": "Winstrendement",
+  "zero": "Bij nul winst is de K/W niet gedefinieerd.",
+  "loss": "Bij verlies is de K/W niet geschikt voor vergelijking.",
+  "empty": "Vul een aandelenkoers en minstens één EPS in.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

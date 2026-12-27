@@ -5143,6 +5143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "本益比計算機",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "百分比誤差計算機",
     slug: "percent-error-calculator",

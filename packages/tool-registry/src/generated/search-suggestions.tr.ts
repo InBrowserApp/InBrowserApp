@@ -5143,6 +5143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "F/K Oranı Hesaplayıcı",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "Yüzde Hata Hesaplama",
     slug: "percent-error-calculator",

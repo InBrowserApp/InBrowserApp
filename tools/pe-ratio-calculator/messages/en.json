@@ -1,0 +1,21 @@
+{
+  "inputs": "Share price and earnings",
+  "price": "Current share price",
+  "past": "EPS for the last 12 months",
+  "future": "Estimated EPS for the next 12 months",
+  "hint": "Enter one or both earnings per share (EPS) figures in the same currency as the price. Use a minus sign for a loss.",
+  "invalid": "Enter up to 15 digits without thousands separators.",
+  "positive": "Share price must be greater than zero.",
+  "results": "Valuation",
+  "trailing": "Trailing P/E",
+  "forward": "Forward P/E",
+  "yield": "Earnings yield",
+  "zero": "P/E is undefined when earnings are zero.",
+  "loss": "A loss makes the P/E multiple unsuitable for comparison.",
+  "empty": "Enter a share price and at least one EPS figure.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

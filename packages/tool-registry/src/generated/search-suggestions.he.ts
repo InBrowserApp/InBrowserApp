@@ -5143,6 +5143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "מחשבון מכפיל רווח",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "מחשבון שגיאה באחוזים",
     slug: "percent-error-calculator",

@@ -5143,6 +5143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "Kalkulator Rasio P/E",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator Persentase Galat",
     slug: "percent-error-calculator",

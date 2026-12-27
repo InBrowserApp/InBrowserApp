@@ -5143,6 +5143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "Kalkulator wskaźnika C/Z",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator błędu procentowego",
     slug: "percent-error-calculator",

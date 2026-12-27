@@ -1,0 +1,21 @@
+{
+  "inputs": "Precio y beneficio por acción",
+  "price": "Precio actual de la acción",
+  "past": "BPA de los últimos 12 meses",
+  "future": "BPA estimado para los próximos 12 meses",
+  "hint": "Introduce una o ambas cifras de beneficio por acción (BPA) en la misma moneda que el precio. Usa el signo menos para pérdidas.",
+  "invalid": "Introduce hasta 15 dígitos sin separadores de miles.",
+  "positive": "El precio de la acción debe ser mayor que cero.",
+  "results": "Valoración",
+  "trailing": "PER histórico",
+  "forward": "PER estimado",
+  "yield": "Rentabilidad de los beneficios",
+  "zero": "El PER no está definido cuando el beneficio es cero.",
+  "loss": "Una pérdida hace que el múltiplo PER no sea adecuado para comparar.",
+  "empty": "Introduce el precio de la acción y al menos una cifra de BPA.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

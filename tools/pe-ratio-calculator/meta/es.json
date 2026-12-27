@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora del PER",
+  "description": "Calcula la relación precio-beneficio (PER) y la rentabilidad de los beneficios a partir del precio y el beneficio por acción. Compara el PER histórico y el estimado."
+}

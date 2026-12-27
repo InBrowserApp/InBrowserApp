@@ -1,0 +1,21 @@
+{
+  "inputs": "Harga saham dan laba",
+  "price": "Harga saham saat ini",
+  "past": "EPS 12 bulan terakhir",
+  "future": "Estimasi EPS 12 bulan mendatang",
+  "hint": "Masukkan satu atau kedua laba per saham (EPS) dalam mata uang yang sama dengan harga. Gunakan tanda minus untuk rugi.",
+  "invalid": "Masukkan hingga 15 digit tanpa pemisah ribuan.",
+  "positive": "Harga saham harus lebih besar dari nol.",
+  "results": "Valuasi",
+  "trailing": "P/E historis",
+  "forward": "P/E proyeksi",
+  "yield": "Imbal hasil laba",
+  "zero": "P/E tidak terdefinisi jika laba nol.",
+  "loss": "Kerugian membuat kelipatan P/E tidak cocok untuk perbandingan.",
+  "empty": "Masukkan harga saham dan setidaknya satu angka EPS.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}
