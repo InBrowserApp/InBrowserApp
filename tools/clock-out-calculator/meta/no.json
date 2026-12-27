@@ -1,0 +1,4 @@
+{
+  "name": "Beregn sluttid for arbeidsdagen",
+  "description": "Beregn når du kan gå etter 8 arbeidstimer eller en arbeidsuke på 40 timer. Ta med ubetalte pauser og timer du allerede har jobbet, også når vakten slutter etter midnatt."
+}

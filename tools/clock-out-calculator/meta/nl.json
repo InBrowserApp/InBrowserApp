@@ -1,0 +1,4 @@
+{
+  "name": "Eindtijd werk berekenen",
+  "description": "Bereken hoe laat je klaar bent na 8 werkuren of een werkweek van 40 uur. Houd rekening met onbetaalde pauzes en al gewerkte uren, ook als je dienst na middernacht eindigt."
+}

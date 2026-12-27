@@ -1268,6 +1268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "click-speed-test",
   },
   {
+    category: "time",
+    name: "מחשבון שעת סיום עבודה",
+    slug: "clock-out-calculator",
+  },
+  {
     category: "developer",
     name: "מזעור קוד HTML, CSS ו-JavaScript",
     slug: "code-minifier",
