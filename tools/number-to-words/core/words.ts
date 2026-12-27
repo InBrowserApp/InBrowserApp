@@ -58,8 +58,8 @@ function cardinal(digits: string, british: boolean) {
 export function convert(input: string, lang: string) {
   const text = input.trim()
   if (!text) return { error: "empty" } as const
-  if (text.length > maxIntegerDigits + maxFractionDigits + 2)
-    return { error: "limit" } as const
+  // Allow room for direction marks around localized signs before parsing.
+  if (text.length > 64) return { error: "limit" } as const
   const parsed = parseDecimalText(
     text
       .replace("−", "-")

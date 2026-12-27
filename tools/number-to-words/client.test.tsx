@@ -5,12 +5,13 @@ import m from "./messages/en.json"
 afterEach(cleanup)
 it("replaces the example, hides stale checks and recovers after invalid input", () => {
   render(<Client lang="de" messages={m} />)
-  const input = screen.getByLabelText(m.input)
+  const input = screen.getByLabelText<HTMLInputElement>(m.input)
   const change = (value: string) =>
     fireEvent.change(input, { target: { value } })
   expect(screen.getByText(m.empty)).toBeTruthy()
   fireEvent.click(screen.getByText(m.example))
   expect(document.activeElement).toBe(input)
+  expect([input.selectionStart, input.selectionEnd]).toEqual([0, 7])
   expect(screen.getByRole("status").textContent).toBe(
     "one thousand two hundred forty-five point five zero"
   )
@@ -24,7 +25,8 @@ it("replaces the example, hides stale checks and recovers after invalid input", 
   change("1.000,00")
   expect(input.getAttribute("aria-invalid")).toBe("true")
   expect(screen.queryByText(m.us)).toBeNull()
-  change("1,01")
+  change("1,\u202e01")
+  expect(input.value).toBe("1,01")
   expect(screen.getByText("one dollar and one cent")).toBeTruthy()
   fireEvent.click(screen.getByText(m.clear))
   expect(screen.getByText(m.empty)).toBeTruthy()

@@ -53,9 +53,17 @@ it("uses local decimal marks and singular money units without rounding", () => {
 it("rejects ambiguous separators, exponents and out-of-range strings", () => {
   for (const v of ["1,234", "3e7", "4.5.6", "$10", "0x21"])
     expect(convert(v, "en").error).toBe("invalid")
-  for (const v of ["1".repeat(22), "0." + "0".repeat(21), "1".repeat(44)])
+  for (const v of ["1".repeat(22), "0." + "0".repeat(21), "1".repeat(65)])
     expect(convert(v, "en").error).toBe("limit")
   expect(
     convert("+" + "9".repeat(21) + "." + "9".repeat(20), "en").error
   ).toBeUndefined()
+})
+
+it("accepts direction marks on full-length signed decimals", () => {
+  const number = "-123456789012345678901.01234567890123456789"
+  const expected = convert(number, "en")
+  expect(expected.us).toContain("minus one hundred")
+  expect(convert("\u200e" + number, "he")).toEqual(expected)
+  expect(convert("\u061c" + number.replace(".", "٫"), "ar")).toEqual(expected)
 })

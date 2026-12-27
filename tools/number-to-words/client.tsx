@@ -1,4 +1,5 @@
 import { useId, useRef, useState } from "react"
+import { flushSync } from "react-dom"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -29,9 +30,7 @@ export default function NumberToWords({
   const [text, setText] = useState("")
   const result = convert(text, lang)
   const error =
-    result.error && result.error !== "empty"
-      ? m[result.error].replace("{example}", example)
-      : null
+    result.error && result.error !== "empty" ? m[result.error] : null
   return (
     <div className="grid min-w-0 grid-cols-1 gap-4">
       <div className={panel}>
@@ -44,8 +43,9 @@ export default function NumberToWords({
             size="sm"
             className={action}
             onClick={() => {
-              setText(text ? "" : example)
+              flushSync(() => setText(text ? "" : example))
               input.current!.focus()
+              if (!text) input.current!.select()
             }}
           >
             {text ? <Eraser /> : <BookOpen />}
@@ -62,7 +62,9 @@ export default function NumberToWords({
           spellCheck={false}
           className="h-11 tabular-nums md:text-base"
           value={text}
-          onChange={(e) => setText(e.target.value)}
+          onChange={(e) =>
+            setText(e.target.value.replace(/\p{Bidi_Control}/gu, ""))
+          }
           aria-invalid={!!error}
           aria-describedby={id + "-hint"}
         />
@@ -73,7 +75,7 @@ export default function NumberToWords({
             error ? "text-sm text-destructive" : "text-sm text-muted-foreground"
           }
         >
-          {error || m.hint.replace("{example}", example)}
+          {(error || m.hint).replace("{example}", example)}
         </p>
       </div>
       <div role="status" className="sr-only" lang="en">
