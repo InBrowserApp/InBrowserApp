@@ -2353,6 +2353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "ממיר רוחב קבוע ל־CSV",
+    slug: "fixed-width-to-csv-converter",
+  },
+  {
     category: "image",
     name: "מחשבון מספר מנחה לפלאש",
     slug: "flash-guide-number-calculator",

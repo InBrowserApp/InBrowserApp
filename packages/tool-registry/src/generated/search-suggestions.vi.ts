@@ -2353,6 +2353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "Công cụ đổi dữ liệu độ rộng cố định sang CSV",
+    slug: "fixed-width-to-csv-converter",
+  },
+  {
     category: "image",
     name: "Tính khoảng cách và khẩu độ theo GN đèn flash",
     slug: "flash-guide-number-calculator",

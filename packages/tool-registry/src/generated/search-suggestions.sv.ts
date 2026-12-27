@@ -2353,6 +2353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "Omvandla fast bredd till CSV",
+    slug: "fixed-width-to-csv-converter",
+  },
+  {
     category: "image",
     name: "Ledtalskalkylator för blixt",
     slug: "flash-guide-number-calculator",

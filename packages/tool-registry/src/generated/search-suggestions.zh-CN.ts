@@ -2353,6 +2353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "固定宽度转 CSV 转换器",
+    slug: "fixed-width-to-csv-converter",
+  },
+  {
     category: "image",
     name: "闪光指数（GN）计算器",
     slug: "flash-guide-number-calculator",

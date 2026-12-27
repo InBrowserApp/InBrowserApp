@@ -2353,6 +2353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "फिक्स्ड विड्थ से CSV कन्वर्टर",
+    slug: "fixed-width-to-csv-converter",
+  },
+  {
     category: "image",
     name: "फ़्लैश गाइड नंबर कैलकुलेटर",
     slug: "flash-guide-number-calculator",

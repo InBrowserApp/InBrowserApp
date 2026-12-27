@@ -2353,6 +2353,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "Vaste breedte naar CSV converteren",
+    slug: "fixed-width-to-csv-converter",
+  },
+  {
     category: "image",
     name: "Richtgetalcalculator voor flitsers",
     slug: "flash-guide-number-calculator",

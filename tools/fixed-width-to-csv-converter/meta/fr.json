@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur de largeur fixe en CSV",
+  "description": "Convertissez des fichiers texte à largeur fixe en CSV dans le navigateur. Définissez les largeurs, retirez le remplissage et vérifiez les lignes courtes avant téléchargement."
+}

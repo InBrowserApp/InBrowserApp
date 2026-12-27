@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da larghezza fissa a CSV",
+  "description": "Converti file di testo a larghezza fissa in CSV nel browser. Imposta le larghezze, rimuovi il riempimento e controlla righe brevi e anteprima prima del download."
+}
