@@ -88,11 +88,17 @@ export default function PowerBankCalculator({
     )
   }
   function battery(key: Battery) {
-    if (input[`${key}Unit`] === "Wh") return field(key)
+    const needsVoltage = input[`${key}Unit`] === "mAh"
     return (
-      <div className="grid gap-3 sm:grid-cols-[3fr_2fr] md:grid-cols-1 lg:grid-cols-[3fr_2fr] [&>div]:row-span-3 [&>div]:grid-rows-subgrid">
+      <div
+        className={
+          needsVoltage
+            ? "grid gap-3 sm:grid-cols-[3fr_2fr] md:grid-cols-1 lg:grid-cols-[3fr_2fr] [&>div]:row-span-3 [&>div]:grid-rows-subgrid"
+            : undefined
+        }
+      >
         {field(key)}
-        {field(`${key}V`)}
+        {needsVoltage && field(`${key}V`)}
       </div>
     )
   }
@@ -123,13 +129,19 @@ export default function PowerBankCalculator({
   if (result && minimum) rows.push([m.minimum, capacity])
   const primary = result ? format(result.full) : capacity
   const title = result || !minimum ? m.full : m.minimum
-  const copy = [
-    [m.device, input[activeKey("device", input)] + " " + input.deviceUnit],
-    [m.efficiency, input.efficiency],
-    ...(minimum ? [[m.target, input.target]] : []),
-    [title, primary],
-    ...rows,
-  ]
+  const inputs: [string, string][] = []
+  for (const key of ["bank", "device"] as const) {
+    const unit = input[`${key}Unit`]
+    if (key === "device" || result)
+      inputs.push([m[key], input[activeKey(key, input)].trim() + " " + unit])
+    if (unit === "mAh") {
+      const voltage = `${key}V` as const
+      inputs.push([m[voltage], input[voltage].trim()])
+    }
+  }
+  inputs.push([m.efficiency, input.efficiency.trim()])
+  if (minimum) inputs.push([m.target, input.target.trim()])
+  const copy = [...inputs, [title, primary], ...rows]
     .map(
       ([k, v]) =>
         k +

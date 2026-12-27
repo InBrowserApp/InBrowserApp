@@ -86,7 +86,10 @@ test("keeps charge counts below the next full battery and copies the estimate", 
   expect(screen.getByText("92.2%")).toBeDefined()
   click(m.example)
   expect(screen.getByText("10,406 mAh")).toBeDefined()
+  const unit = screen.getByLabelText(m.bank + " · " + m.unit)
+  unit.focus()
   change(m.bank + " · " + m.unit, "Wh")
+  expect(document.activeElement).toBe(unit)
   expect(screen.queryByLabelText(m.bankV)).toBeNull()
   change(m.bank, "19.2499")
   expect(screen.getByText("> 99.9%")).toBeDefined()
@@ -95,8 +98,19 @@ test("keeps charge counts below the next full battery and copies the estimate", 
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining("Estimated full charges: 0")
   )
+  const summary = writeText.mock.calls[0]![0]
+  expect(summary).toContain(m.bank + ": 19.2499 Wh")
+  expect(summary).not.toContain(m.bankV)
+  expect(summary).toContain(m.deviceV + ": 3.85")
   change(m.bank + " · " + m.unit, "mAh")
   expect(screen.getByDisplayValue("10000")).toBeDefined()
+  change(m.bank, "")
+  click(m.copy)
+  await screen.findByText(m.copied)
+  expect(writeText).toHaveBeenLastCalledWith(
+    expect.stringContaining(m.bankV + ": 3.7")
+  )
+
   click(m.clear)
   expect(screen.queryByText(m.copy)).toBeNull()
 })
