@@ -123,6 +123,12 @@ test("copies the full schedule and hides stale exports until corrections are mad
   const fill = (name: string, value: string) =>
     fireEvent.change(screen.getByLabelText(name), { target: { value } })
   click(m.example)
+  const topics = screen.getByLabelText<HTMLTextAreaElement>(m.topics)
+  expect(document.activeElement).toBe(topics)
+  expect([topics.selectionStart, topics.selectionEnd]).toEqual([
+    0,
+    m.sample.length,
+  ])
   fill(m.start, "2028-04-01")
   click(m.copy)
   await screen.findByText(m.copied)
@@ -135,6 +141,7 @@ test("copies the full schedule and hides stale exports until corrections are mad
   fill(m.pace, "1")
   expect(screen.getByText(m.download)).toBeDefined()
   click(m.clear)
+  expect(document.activeElement).toBe(topics)
   expect(screen.getByText(m.prompt)).toBeDefined()
 })
 

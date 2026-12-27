@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState } from "react"
+import { flushSync } from "react-dom"
 import {
   MAX_ISO_DATE,
   toISODate,
@@ -34,6 +35,7 @@ export default function SpacedRepetitionScheduleGenerator({
   const [input, set] = useState(initial)
   const [ready, setReady] = useState(false)
   const [failed, setFailed] = useState(false)
+  const topicsRef = useRef<HTMLTextAreaElement>(null)
   const examRef = useRef<HTMLInputElement>(null)
   const [partialExam, setPartialExam] = useState(false)
   useEffect(() => {
@@ -46,6 +48,7 @@ export default function SpacedRepetitionScheduleGenerator({
   }
   function reset() {
     if (examRef.current) examRef.current.value = ""
+    topicsRef.current?.focus()
     setPartialExam(false)
     update({ ...initial, start: toLocalISODate(new Date()) })
   }
@@ -85,6 +88,7 @@ export default function SpacedRepetitionScheduleGenerator({
         {k === "topics" ? (
           <Textarea
             {...props}
+            ref={topicsRef}
             dir="auto"
             placeholder={m.sample}
             className="field-sizing-fixed h-32 resize-y md:text-base"
@@ -140,7 +144,11 @@ export default function SpacedRepetitionScheduleGenerator({
             <Button
               variant="outline"
               className={action}
-              onClick={() => update({ topics: m.sample })}
+              onClick={() => {
+                flushSync(() => update({ topics: m.sample }))
+                topicsRef.current?.focus()
+                topicsRef.current?.select()
+              }}
             >
               {m.example}
             </Button>
