@@ -1,0 +1,4 @@
+{
+  "name": "GPX Timestamp Generator",
+  "description": "Add timestamps to a GPX track from a UTC start time and average speed or duration. Preview the estimated finish and download a timed GPX copy locally."
+}

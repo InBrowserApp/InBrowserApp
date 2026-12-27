@@ -2834,6 +2834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Generator znaczników czasu GPX",
+    slug: "gpx-timestamp-generator",
+  },
+  {
+    category: "geo",
     name: "Konwerter GPX na CSV",
     slug: "gpx-to-csv-converter",
   },

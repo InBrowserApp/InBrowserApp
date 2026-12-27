@@ -2834,6 +2834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "เครื่องสร้างเวลาสำหรับ GPX",
+    slug: "gpx-timestamp-generator",
+  },
+  {
+    category: "geo",
     name: "ตัวแปลง GPX เป็น CSV",
     slug: "gpx-to-csv-converter",
   },

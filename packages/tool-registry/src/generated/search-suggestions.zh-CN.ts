@@ -2834,6 +2834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX 时间戳生成器",
+    slug: "gpx-timestamp-generator",
+  },
+  {
+    category: "geo",
     name: "GPX 转 CSV 转换器",
     slug: "gpx-to-csv-converter",
   },

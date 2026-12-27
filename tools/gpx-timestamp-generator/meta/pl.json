@@ -1,0 +1,4 @@
+{
+  "name": "Generator znaczników czasu GPX",
+  "description": "Dodaj znaczniki czasu do śladu GPX na podstawie startu UTC i średniej prędkości lub czasu trwania. Sprawdź szacowany koniec i pobierz lokalnie kopię GPX z czasem."
+}

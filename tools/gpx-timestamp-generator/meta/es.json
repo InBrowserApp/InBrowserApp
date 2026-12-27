@@ -1,0 +1,4 @@
+{
+  "name": "Generador de marcas de tiempo GPX",
+  "description": "Añade marcas de tiempo a un trayecto GPX a partir de una hora de inicio UTC y una velocidad media o duración. Consulta la llegada estimada y descarga una copia local."
+}

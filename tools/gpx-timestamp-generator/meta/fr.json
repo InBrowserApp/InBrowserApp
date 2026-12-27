@@ -1,0 +1,4 @@
+{
+  "name": "Générateur d’horodatages GPX",
+  "description": "Ajoutez des horodatages à une trace GPX à partir d’un départ UTC et d’une vitesse moyenne ou durée. Prévisualisez l’arrivée estimée et téléchargez une copie horodatée localement."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Skapa tidsstämplar för GPX",
+  "description": "Lägg till tidsstämplar i ett GPX-spår från starttid i UTC och medelhastighet eller varaktighet. Förhandsgranska uppskattat slut och ladda ner en tidsatt GPX-kopia lokalt."
+}

@@ -2834,6 +2834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPXタイムスタンプ生成ツール",
+    slug: "gpx-timestamp-generator",
+  },
+  {
+    category: "geo",
     name: "GPX から CSV への変換",
     slug: "gpx-to-csv-converter",
   },

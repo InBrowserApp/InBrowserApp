@@ -1,0 +1,4 @@
+{
+  "name": "GPX-Zeitstempel erzeugen",
+  "description": "Füge einem GPX-Track Zeitstempel aus einer UTC-Startzeit und Durchschnittsgeschwindigkeit oder Dauer hinzu. Prüfe die geschätzte Ankunft und lade lokal eine GPX-Kopie mit Zeiten herunter."
+}

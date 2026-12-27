@@ -1,0 +1,4 @@
+{
+  "name": "Lag tidsstempler for GPX",
+  "description": "Legg til tidsstempler i et GPX-spor fra starttid i UTC og gjennomsnittsfart eller varighet. Se anslått sluttid og last ned en tidsatt GPX-kopi lokalt."
+}
