@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính số bước trên mỗi mm",
+  "description": "Tính số bước động cơ bước trên mỗi milimét và rotation_distance của Klipper cho trục máy in 3D hoặc CNC. Dùng bước đai và số răng puli hoặc kích thước vít me."
+}

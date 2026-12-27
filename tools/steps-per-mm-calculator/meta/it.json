@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore passi per mm",
+  "description": "Calcola i passi del motore per millimetro e rotation_distance di Klipper per un asse di stampante 3D o CNC usando cinghia e puleggia oppure le dimensioni della vite."
+}
