@@ -1,0 +1,22 @@
+{
+  "spend": "Totale verkoop- en marketingkosten",
+  "customers": "Nieuwe betalende klanten",
+  "hint": "Gebruik kosten en nieuwe klanten uit dezelfde acquisitieperiode. Gebruik één valuta.",
+  "optional": "CAC terugverdienen (optioneel)",
+  "mrr": "Maandelijkse terugkerende omzet van nieuwe klanten",
+  "margin": "Brutomarge (%)",
+  "amountError": "Vul nul of een positief bedrag in.",
+  "countError": "Vul een geheel getal groter dan nul in.",
+  "marginError": "Vul een percentage van 0 tot 100 in.",
+  "cac": "Kosten per nieuwe klant (CAC)",
+  "profit": "Maandelijkse brutowinst per nieuwe klant",
+  "months": "Terugverdientijd CAC (maanden)",
+  "none": "Zonder brutowinst kunnen de acquisitiekosten niet worden terugverdiend.",
+  "prompt": "Vul acquisitiekosten en het aantal nieuwe betalende klanten in.",
+  "more": "Voeg maandelijkse omzet en brutomarge toe voor de terugverdientijd.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

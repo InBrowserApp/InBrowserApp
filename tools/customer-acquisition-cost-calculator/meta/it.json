@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del costo di acquisizione clienti",
+  "description": "Calcola il CAC dai costi di vendita e marketing e dai nuovi clienti paganti. Stima il tempo di recupero con i nuovi ricavi mensili ricorrenti e il margine lordo."
+}

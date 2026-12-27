@@ -452,6 +452,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/current-ratio-calculator/page"),
   "curtain-fabric-calculator": () =>
     import("@tool/curtain-fabric-calculator/page"),
+  "customer-acquisition-cost-calculator": () =>
+    import("@tool/customer-acquisition-cost-calculator/page"),
   "customer-churn-rate-calculator": () =>
     import("@tool/customer-churn-rate-calculator/page"),
   "customer-lifetime-value-calculator": () =>

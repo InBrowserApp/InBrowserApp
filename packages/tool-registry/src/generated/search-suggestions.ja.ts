@@ -1684,6 +1684,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "顧客獲得単価（CAC）計算機",
+    slug: "customer-acquisition-cost-calculator",
+  },
+  {
+    category: "finance",
     name: "顧客解約率計算ツール",
     slug: "customer-churn-rate-calculator",
   },

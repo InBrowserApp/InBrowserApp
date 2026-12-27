@@ -1,0 +1,22 @@
+{
+  "spend": "Costi totali di vendita e marketing",
+  "customers": "Nuovi clienti paganti",
+  "hint": "Usa costi e nuovi clienti dello stesso periodo di acquisizione. Usa una sola valuta.",
+  "optional": "Recupero del CAC (facoltativo)",
+  "mrr": "Ricavi mensili ricorrenti dei nuovi clienti",
+  "margin": "Margine lordo (%)",
+  "amountError": "Inserisci zero o un importo positivo.",
+  "countError": "Inserisci un numero intero maggiore di zero.",
+  "marginError": "Inserisci una percentuale da 0 a 100.",
+  "cac": "Costo per nuovo cliente (CAC)",
+  "profit": "Utile lordo mensile per nuovo cliente",
+  "months": "Tempo di recupero del CAC (mesi)",
+  "none": "Senza utile lordo, il costo di acquisizione non può essere recuperato.",
+  "prompt": "Inserisci i costi di acquisizione e il numero di nuovi clienti paganti.",
+  "more": "Aggiungi ricavi mensili e margine lordo per stimare il recupero.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

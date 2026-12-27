@@ -1684,6 +1684,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "ग्राहक प्राप्ति लागत कैलकुलेटर",
+    slug: "customer-acquisition-cost-calculator",
+  },
+  {
+    category: "finance",
     name: "ग्राहक छोड़ने की दर कैलकुलेटर",
     slug: "customer-churn-rate-calculator",
   },

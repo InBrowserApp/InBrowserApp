@@ -1,0 +1,22 @@
+{
+  "spend": "Costes totales de ventas y marketing",
+  "customers": "Nuevos clientes de pago",
+  "hint": "Usa los costes y nuevos clientes del mismo periodo de adquisición. Mantén una sola moneda.",
+  "optional": "Recuperación del CAC (opcional)",
+  "mrr": "Ingresos recurrentes mensuales de nuevos clientes",
+  "margin": "Margen bruto (%)",
+  "amountError": "Introduce cero o un importe positivo.",
+  "countError": "Introduce un número entero mayor que cero.",
+  "marginError": "Introduce un porcentaje entre 0 y 100.",
+  "cac": "Coste por nuevo cliente (CAC)",
+  "profit": "Beneficio bruto mensual por nuevo cliente",
+  "months": "Plazo de recuperación del CAC (meses)",
+  "none": "Sin beneficio bruto no se puede recuperar el coste de adquisición.",
+  "prompt": "Introduce los costes de adquisición y el número de nuevos clientes de pago.",
+  "more": "Añade ingresos mensuales y margen bruto para estimar el plazo.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Error al copiar"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator kosztu pozyskania klienta",
+  "description": "Oblicz CAC na podstawie kosztów sprzedaży i marketingu oraz liczby nowych płacących klientów. Użyj nowego miesięcznego przychodu cyklicznego i marży brutto, aby oszacować okres zwrotu CAC."
+}

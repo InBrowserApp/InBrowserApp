@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna kostnad per ny kund",
+  "description": "Beräkna CAC utifrån utgifter för försäljning och marknadsföring samt antalet nya betalande kunder. Uppskatta återbetalningstiden med ny MRR och bruttomarginal."
+}

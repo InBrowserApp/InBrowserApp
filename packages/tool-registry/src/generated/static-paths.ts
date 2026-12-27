@@ -30914,6 +30914,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "customer-acquisition-cost-calculator",
+    language: "ar",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "de",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "en",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "es",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "fr",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "he",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "hi",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "id",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "it",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "ja",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "ko",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "ms",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "nl",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "no",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "pl",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "pt",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "ru",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "sv",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "th",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "tr",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "vi",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "customer-acquisition-cost-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "customer-churn-rate-calculator",
     language: "ar",
   },

@@ -1,0 +1,22 @@
+{
+  "spend": "Tổng chi phí bán hàng và tiếp thị",
+  "customers": "Khách hàng trả phí mới",
+  "hint": "Dùng chi phí và số khách hàng mới trong cùng kỳ thu hút. Sử dụng cùng một loại tiền cho mọi khoản.",
+  "optional": "Hoàn vốn CAC (tùy chọn)",
+  "mrr": "Doanh thu định kỳ hàng tháng từ khách hàng mới",
+  "margin": "Biên lợi nhuận gộp (%)",
+  "amountError": "Nhập số tiền bằng 0 hoặc dương.",
+  "countError": "Nhập số nguyên lớn hơn 0.",
+  "marginError": "Nhập tỷ lệ từ 0 đến 100.",
+  "cac": "Chi phí cho mỗi khách hàng mới (CAC)",
+  "profit": "Lợi nhuận gộp hàng tháng trên mỗi khách hàng mới",
+  "months": "Thời gian hoàn vốn CAC (tháng)",
+  "none": "Không có lợi nhuận gộp thì không thể thu hồi chi phí thu hút.",
+  "prompt": "Nhập chi phí thu hút và số khách hàng trả phí mới.",
+  "more": "Nhập cả doanh thu hàng tháng và biên lợi nhuận gộp để ước tính thời gian hoàn vốn.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

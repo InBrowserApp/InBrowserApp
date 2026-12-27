@@ -1684,6 +1684,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณต้นทุนการได้มาซึ่งลูกค้า",
+    slug: "customer-acquisition-cost-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณอัตราการสูญเสียลูกค้า",
     slug: "customer-churn-rate-calculator",
   },
