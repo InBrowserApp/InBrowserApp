@@ -18,4 +18,4 @@ Faktorn är en kubisk approximation baserad på vattnets densitet. Kalkylatorn t
 
 Kyl ett varmt prov före mätningen. Mät helst nära kalibreringstemperaturen och använd tillverkarens tabell om den finns. Ta bort bubblor som fastnat på hydrometern. Temperaturkorrigering kan inte rätta till en flottör som fastnat eller ett felkalibrerat instrument.
 
-Korrigera ursprunglig densitet och slutdensitet var för sig och kopiera värdena till [alkoholkalkylatorn](/sv/tools/abv-calculator/). Korrigera inte värden som redan har korrigerats. Beräkningen gäller en flytande brygghydrometer med SG-skala. En refraktometeravläsning i grader Brix eller en alkoholmetermätning kräver en annan metod.
+Korrigera ursprunglig densitet och slutdensitet var för sig och kopiera värdena till [alkoholkalkylatorn](/sv/tools/abv-calculator/). Korrigera inte värden som redan har korrigerats. Beräkningen gäller en flytande brygghydrometer med SG-skala. En refraktometer uppskattar sockerhalten utifrån brytningsindex. En alkoholmeter är kalibrerad för blandningar av etanol och vatten. Ingen av dessa avläsningar är ett SG-värde, så en annan metod krävs.

@@ -184,7 +184,11 @@ export default function HydrometerTemperatureCorrection({
               </div>
             </>
           ) : (
-            <p className="text-sm text-muted-foreground">{m.empty}</p>
+            <p className="text-sm text-muted-foreground">
+              {state.error || state.sample.error || state.calibration.error
+                ? "—"
+                : m.empty}
+            </p>
           )}
         </div>
         <p className="text-sm text-muted-foreground">{m.note}</p>

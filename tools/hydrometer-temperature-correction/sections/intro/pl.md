@@ -8,7 +8,7 @@ Wpisz zmierzone SG jako `1,050` lub `1050`. Dla próbki o temperaturze **30 °C*
 
 Ciepła brzeczka zwykle rozszerza się i ma mniejszą gęstość, dlatego areometr zanurza się głębiej. Kalkulator szacuje odczyt w temperaturze kalibracji za pomocą typowej poprawki piwowarskiej. Przelicza temperatury na stopnie Fahrenheita i mnoży zmierzone SG przez stosunek dwóch współczynników temperatury.
 
-`SG × f(sample) / f(calibration)`
+`SG × f(próbka) / f(kalibracja)`
 
 `f(T) = 1,00130346 − 0,000134722124 T + 0,00000204052596 T² − 0,00000000232820948 T³`
 
@@ -18,4 +18,4 @@ Współczynnik jest przybliżeniem sześciennym opartym na gęstości wody. Kalk
 
 Przed pomiarem ostudź gorącą próbkę. Aby uzyskać najlepszy wynik, mierz blisko temperatury kalibracji i korzystaj z tabeli producenta, jeśli jest dostępna. Usuń pęcherzyki przylegające do areometru. Poprawka temperatury nie naprawi zablokowanego pływaka ani źle skalibrowanego przyrządu.
 
-Skoryguj osobno gęstość początkową i końcową, a następnie skopiuj wyniki do [kalkulatora alkoholu](/pl/tools/abv-calculator/). Pomiń odczyty już skorygowane. Obliczenie dotyczy pływającego areometru piwowarskiego ze skalą SG. Refraktometr w stopniach Brixa lub alkoholomierz wymaga innej metody.
+Skoryguj osobno gęstość początkową i końcową, a następnie skopiuj wyniki do [kalkulatora alkoholu](/pl/tools/abv-calculator/). Pomiń odczyty już skorygowane. Obliczenie dotyczy pływającego areometru piwowarskiego ze skalą SG. Refraktometr w stopniach Brixa lub alkoholomierz wymaga innej metody. Refraktometr szacuje zawartość cukru w stopniach Brixa na podstawie współczynnika załamania światła, a alkoholomierz jest kalibrowany dla mieszaniny etanolu i wody. Żaden z tych odczytów nie jest SG, więc wymaga innej metody.

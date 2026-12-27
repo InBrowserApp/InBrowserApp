@@ -18,4 +18,4 @@ O fator é uma aproximação cúbica baseada na densidade da água. A calculador
 
 Resfrie uma amostra quente antes de medir. Para melhores resultados, meça perto da temperatura de calibração e use a tabela do fabricante quando disponível. Remova as bolhas presas ao densímetro. A correção de temperatura não resolve um flutuador preso nem um instrumento mal calibrado.
 
-Corrija separadamente as densidades inicial e final e copie cada valor para a [calculadora de teor alcoólico](/pt/tools/abv-calculator/). Não corrija novamente leituras já corrigidas. Este cálculo vale para um densímetro flutuante de cerveja com escala SG. Uma leitura de refratômetro em graus Brix ou de alcoômetro exige outro método.
+Corrija separadamente as densidades inicial e final e copie cada valor para a [calculadora de teor alcoólico](/pt/tools/abv-calculator/). Não corrija novamente leituras já corrigidas. Este cálculo vale para um densímetro flutuante de cerveja com escala SG. Um refratômetro estima o teor de açúcar pelo índice de refração. Um alcoômetro é calibrado para misturas de etanol e água. Nenhuma dessas leituras é um valor de SG, portanto exige outro método.

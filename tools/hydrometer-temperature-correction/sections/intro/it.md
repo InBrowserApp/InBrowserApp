@@ -18,4 +18,4 @@ Il fattore è un’approssimazione cubica basata sulla densità dell’acqua. Il
 
 Raffredda un campione caldo prima della misurazione. Per risultati migliori, misura vicino alla temperatura di calibrazione e usa la tabella del produttore se disponibile. Rimuovi le bolle aderenti al densimetro. La correzione della temperatura non risolve problemi di galleggiamento o di calibrazione dello strumento.
 
-Correggi separatamente le densità iniziale e finale, poi copia i valori nel [calcolatore ABV](/it/tools/abv-calculator/). Non correggere di nuovo letture già corrette. Il calcolo vale per un densimetro galleggiante per birra con scala SG. Una lettura del rifrattometro in gradi Brix o di un alcolometro richiede un metodo diverso.
+Correggi separatamente le densità iniziale e finale, poi copia i valori nel [calcolatore ABV](/it/tools/abv-calculator/). Non correggere di nuovo letture già corrette. Il calcolo vale per un densimetro galleggiante per birra con scala SG. Un rifrattometro stima il contenuto di zucchero dall’indice di rifrazione. Un alcolometro è calibrato per miscele di etanolo e acqua. Nessuna delle due letture è un valore SG, quindi serve un metodo diverso.

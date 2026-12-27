@@ -18,4 +18,4 @@ The factor is a cubic approximation based on water density. The calculator cover
 
 Cool a hot sample before measuring. For best results, measure close to the calibration temperature and use the manufacturer’s table when available. Remove bubbles that cling to the hydrometer. Temperature correction cannot fix a sticking float or a miscalibrated instrument.
 
-Correct the original and final gravity readings separately, then copy each value into the [ABV calculator](/tools/abv-calculator/). Skip readings that have already been corrected. This calculation is for a floating brewing hydrometer with an SG scale. A refractometer reading in degrees Brix or an alcoholmeter reading requires a different method.
+Correct the original and final gravity readings separately, then copy each value into the [ABV calculator](/tools/abv-calculator/). Skip readings that have already been corrected. This calculation is for a floating brewing hydrometer with an SG scale. A refractometer estimates sugar content in degrees Brix from the refractive index. An alcoholmeter is calibrated for mixtures of ethanol and water. Neither scale gives a specific gravity reading to enter here.

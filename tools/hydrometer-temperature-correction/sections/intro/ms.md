@@ -8,7 +8,7 @@ Masukkan SG yang diukur sebagai `1.050` atau `1050`. Bagi sampel pada **30 °C**
 
 Wort yang hangat biasanya mengembang dan menjadi kurang tumpat, menyebabkan hidrometer tenggelam lebih dalam. Kalkulator menganggarkan bacaan pada suhu penentukuran menggunakan pembetulan pembancuhan yang lazim. Suhu ditukar kepada Fahrenheit dan SG yang diukur didarab dengan nisbah dua faktor suhu.
 
-`SG × f(sample) / f(calibration)`
+`SG × f(sampel) / f(penentukuran)`
 
 `f(T) = 1.00130346 − 0.000134722124 T + 0.00000204052596 T² − 0.00000000232820948 T³`
 
@@ -18,4 +18,4 @@ Faktor itu ialah penghampiran kubik berdasarkan ketumpatan air. Julat kalkulator
 
 Sejukkan sampel panas sebelum mengukur. Untuk hasil terbaik, ukur hampir dengan suhu penentukuran dan gunakan jadual pengeluar jika ada. Buang gelembung yang melekat pada hidrometer. Pembetulan suhu tidak dapat membaiki pelampung yang tersekat atau alat yang salah ditentukur.
 
-Betulkan graviti awal dan akhir secara berasingan, kemudian salin setiap nilai ke [kalkulator ABV](/ms/tools/abv-calculator/). Langkau bacaan yang sudah dibetulkan. Pengiraan ini untuk hidrometer apung pembancuhan dengan skala SG. Bacaan Brix refraktometer atau bacaan alkoholmeter memerlukan kaedah lain.
+Betulkan graviti awal dan akhir secara berasingan, kemudian salin setiap nilai ke [kalkulator ABV](/ms/tools/abv-calculator/). Langkau bacaan yang sudah dibetulkan. Pengiraan ini untuk hidrometer apung pembancuhan dengan skala SG. Bacaan Brix refraktometer atau bacaan alkoholmeter memerlukan kaedah lain. Refraktometer menganggarkan kandungan gula daripada indeks biasan, manakala alkoholmeter ditentukur untuk campuran etanol dan air. Kedua-dua bacaannya bukan SG dan tidak boleh digunakan terus dalam pengiraan ini.

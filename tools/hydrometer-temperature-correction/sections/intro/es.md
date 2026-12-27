@@ -18,4 +18,4 @@ El factor es una aproximación cúbica basada en la densidad del agua. La calcul
 
 Enfría una muestra caliente antes de medirla. Para mejores resultados, mide cerca de la temperatura de calibración y usa la tabla del fabricante si está disponible. Elimina las burbujas adheridas al densímetro. La corrección de temperatura no soluciona un flotador atascado ni un instrumento mal calibrado.
 
-Corrige por separado las densidades inicial y final y copia cada valor en la [calculadora de ABV](/es/tools/abv-calculator/). No vuelvas a corregir lecturas ya corregidas. Este cálculo sirve para un densímetro flotante de cerveza con escala SG. Un refractómetro en grados Brix o un alcoholímetro requiere otro método.
+Corrige por separado las densidades inicial y final y copia cada valor en la [calculadora de ABV](/es/tools/abv-calculator/). No vuelvas a corregir lecturas ya corregidas. Este cálculo sirve para un densímetro flotante de cerveza con escala SG. Un refractómetro estima el contenido de azúcar a partir del índice de refracción. Un alcoholímetro está calibrado para mezclas de etanol y agua. Ninguna de estas lecturas es un valor SG, por lo que requiere otro método.
