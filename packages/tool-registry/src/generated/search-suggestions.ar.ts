@@ -5239,6 +5239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "حاسبة هبوط الضغط في الأنابيب",
+    slug: "pipe-pressure-drop-calculator",
+  },
+  {
+    category: "science",
     name: "حاسبة حجم الأنابيب",
     slug: "pipe-volume-calculator",
   },

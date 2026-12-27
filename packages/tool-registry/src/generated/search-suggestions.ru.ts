@@ -5239,6 +5239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Калькулятор потерь давления в трубе",
+    slug: "pipe-pressure-drop-calculator",
+  },
+  {
+    category: "science",
     name: "Калькулятор объёма трубы",
     slug: "pipe-volume-calculator",
   },

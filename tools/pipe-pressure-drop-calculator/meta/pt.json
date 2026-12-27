@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de queda de pressão em tubulação",
+  "description": "Calcule queda de pressão e perda de carga em tubo reto com Darcy–Weisbach. Informe vazão, diâmetro interno, comprimento e rugosidade para obter kPa, bar e psi."
+}

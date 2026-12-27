@@ -5239,6 +5239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calcul des pertes de charge en conduite",
+    slug: "pipe-pressure-drop-calculator",
+  },
+  {
+    category: "science",
     name: "Calculateur de volume de tuyau",
     slug: "pipe-volume-calculator",
   },

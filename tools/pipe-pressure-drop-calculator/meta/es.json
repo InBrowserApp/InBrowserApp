@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de caída de presión en tuberías",
+  "description": "Calcula caída de presión y pérdida de carga en una tubería recta con Darcy–Weisbach. Introduce caudal, diámetro interior, longitud y rugosidad para obtener kPa, bar y psi."
+}

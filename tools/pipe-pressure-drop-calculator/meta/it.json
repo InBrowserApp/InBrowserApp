@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore perdita di pressione nei tubi",
+  "description": "Calcola caduta di pressione e perdita di carico in un tubo rettilineo con Darcy–Weisbach. Inserisci portata, diametro interno, lunghezza e rugosità per ottenere kPa, bar e psi."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Drukverlies in leidingen berekenen",
+  "description": "Bereken drukverlies en hoogteverlies in een rechte leiding met Darcy–Weisbach. Vul debiet, binnendiameter, lengte en ruwheid in voor kPa, bar en psi."
+}

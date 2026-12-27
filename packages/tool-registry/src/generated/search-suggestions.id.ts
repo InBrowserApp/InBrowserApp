@@ -5239,6 +5239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Penurunan Tekanan Pipa",
+    slug: "pipe-pressure-drop-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Volume Pipa",
     slug: "pipe-volume-calculator",
   },

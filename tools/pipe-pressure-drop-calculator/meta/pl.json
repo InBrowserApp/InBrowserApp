@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator spadku ciśnienia w rurze",
+  "description": "Oblicz spadek ciśnienia i stratę wysokości ciśnienia w prostej rurze równaniem Darcy’ego–Weisbacha na podstawie przepływu, średnicy wewnętrznej, długości i chropowatości."
+}

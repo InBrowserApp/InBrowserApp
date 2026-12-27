@@ -1,0 +1,4 @@
+{
+  "name": "Pipe Pressure Drop Calculator",
+  "description": "Calculate pressure drop and head loss in a straight pipe with Darcy–Weisbach. Enter liquid flow, inside diameter, length and roughness to get kPa, bar and psi."
+}

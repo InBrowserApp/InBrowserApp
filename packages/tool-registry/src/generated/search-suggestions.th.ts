@@ -5239,6 +5239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "เครื่องคำนวณความดันตกในท่อ",
+    slug: "pipe-pressure-drop-calculator",
+  },
+  {
+    category: "science",
     name: "เครื่องคำนวณปริมาตรท่อ",
     slug: "pipe-volume-calculator",
   },

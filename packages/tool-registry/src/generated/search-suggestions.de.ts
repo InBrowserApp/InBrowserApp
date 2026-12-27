@@ -5239,6 +5239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Druckverlust in Rohrleitungen berechnen",
+    slug: "pipe-pressure-drop-calculator",
+  },
+  {
+    category: "science",
     name: "Rohrvolumen berechnen",
     slug: "pipe-volume-calculator",
   },

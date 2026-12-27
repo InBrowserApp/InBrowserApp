@@ -1054,6 +1054,7 @@
     "@tool/picture-spacing-calculator": "workspace:*",
     "@tool/pie-chart-maker": "workspace:*",
     "@tool/pipe-flow-rate-calculator": "workspace:*",
+    "@tool/pipe-pressure-drop-calculator": "workspace:*",
     "@tool/pipe-volume-calculator": "workspace:*",
     "@tool/pivot-table-generator": "workspace:*",
     "@tool/pixel-art-editor": "workspace:*",

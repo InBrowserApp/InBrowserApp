@@ -5239,6 +5239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "מחשבון מפל לחץ בצינור",
+    slug: "pipe-pressure-drop-calculator",
+  },
+  {
+    category: "science",
     name: "מחשבון נפח צינור",
     slug: "pipe-volume-calculator",
   },

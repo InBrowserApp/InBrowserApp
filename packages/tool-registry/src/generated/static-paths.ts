@@ -96326,6 +96326,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pipe-pressure-drop-calculator",
+    language: "ar",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "de",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "en",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "es",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "fr",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "he",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "hi",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "id",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "it",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "ja",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "ko",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "ms",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "nl",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "no",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "pl",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "pt",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "ru",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "sv",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "th",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "tr",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "vi",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "pipe-pressure-drop-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "pipe-volume-calculator",
     language: "ar",
   },

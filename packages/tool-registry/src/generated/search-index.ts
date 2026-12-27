@@ -136461,6 +136461,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pipe-pressure-drop-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "pipe pressure drop",
+      "head loss",
+      "pipe friction",
+      "Darcy-Weisbach",
+      "Colebrook",
+      "pressure loss",
+      "friction factor",
+      "water flow",
+      "Reynolds number",
+      "psi",
+      "kPa",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة هبوط الضغط في الأنابيب",
+        description:
+          "احسب هبوط الضغط وفقد الارتفاع في أنبوب مستقيم بمعادلة دارسي–وايزباخ من تدفق السائل والقطر الداخلي والطول والخشونة.",
+      },
+      de: {
+        name: "Druckverlust in Rohrleitungen berechnen",
+        description:
+          "Druckverlust und Verlusthöhe nach Darcy-Weisbach aus Volumenstrom, Innendurchmesser, Rohrlänge und Rauheit berechnen. Ergebnisse in kPa, bar und psi.",
+      },
+      en: {
+        name: "Pipe Pressure Drop Calculator",
+        description:
+          "Calculate pressure drop and head loss in a straight pipe with Darcy–Weisbach. Enter liquid flow, inside diameter, length and roughness to get kPa, bar and psi.",
+      },
+      es: {
+        name: "Calculadora de caída de presión en tuberías",
+        description:
+          "Calcula caída de presión y pérdida de carga en una tubería recta con Darcy–Weisbach. Introduce caudal, diámetro interior, longitud y rugosidad para obtener kPa, bar y psi.",
+      },
+      fr: {
+        name: "Calcul des pertes de charge en conduite",
+        description:
+          "Calculez la chute de pression en kPa, bar et psi dans un tuyau droit avec la formule de Darcy-Weisbach à partir du débit, du diamètre, de la longueur et de la rugosité.",
+      },
+      he: {
+        name: "מחשבון מפל לחץ בצינור",
+        description:
+          "חישוב מפל לחץ ואיבוד עומד בצינור ישר לפי דארסי–וייסבאך מספיקת נוזל, קוטר פנימי, אורך וחספוס.",
+      },
+      hi: {
+        name: "पाइप दबाव गिरावट कैलकुलेटर",
+        description:
+          "डार्सी–वाइसबाख से सीधे पाइप में तरल प्रवाह, भीतरी व्यास, लंबाई और खुरदरापन लेकर दबाव और हेड हानि निकालें।",
+      },
+      id: {
+        name: "Kalkulator Penurunan Tekanan Pipa",
+        description:
+          "Hitung penurunan tekanan dan kehilangan tinggi tekan pada pipa lurus dengan Darcy–Weisbach.",
+      },
+      it: {
+        name: "Calcolatore perdita di pressione nei tubi",
+        description:
+          "Calcola caduta di pressione e perdita di carico in un tubo rettilineo con Darcy–Weisbach. Inserisci portata, diametro interno, lunghezza e rugosità per ottenere kPa, bar e psi.",
+      },
+      ja: {
+        name: "配管圧力損失計算機",
+        description:
+          "Darcy–Weisbach式で直管の圧力損失と損失水頭を計算。流量、内径、長さ、粗さからkPa・bar・psiを求めます。",
+      },
+      ko: {
+        name: "배관 압력 손실 계산기",
+        description:
+          "Darcy–Weisbach 식으로 직관의 압력 강하와 수두 손실을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Penurunan Tekanan Paip",
+        description:
+          "Kira penurunan tekanan dan kehilangan turus dalam paip lurus menggunakan Darcy–Weisbach.",
+      },
+      nl: {
+        name: "Drukverlies in leidingen berekenen",
+        description:
+          "Bereken drukverlies en hoogteverlies in een rechte leiding met Darcy–Weisbach. Vul debiet, binnendiameter, lengte en ruwheid in voor kPa, bar en psi.",
+      },
+      no: {
+        name: "Kalkulator for trykkfall i rør",
+        description:
+          "Beregn trykkfall og trykktapshøyde i et rett rør med Darcy–Weisbach.",
+      },
+      pl: {
+        name: "Kalkulator spadku ciśnienia w rurze",
+        description:
+          "Oblicz spadek ciśnienia i stratę wysokości ciśnienia w prostej rurze równaniem Darcy’ego–Weisbacha na podstawie przepływu, średnicy wewnętrznej, długości i chropowatości.",
+      },
+      pt: {
+        name: "Calculadora de queda de pressão em tubulação",
+        description:
+          "Calcule queda de pressão e perda de carga em tubo reto com Darcy–Weisbach. Informe vazão, diâmetro interno, comprimento e rugosidade para obter kPa, bar e psi.",
+      },
+      ru: {
+        name: "Калькулятор потерь давления в трубе",
+        description:
+          "Рассчитайте падение давления и потерю напора в прямой трубе по формуле Дарси — Вейсбаха по расходу, внутреннему диаметру, длине и шероховатости.",
+      },
+      sv: {
+        name: "Kalkylator för tryckfall i rör",
+        description:
+          "Beräkna tryckfall och tryckhöjdsförlust i ett rakt rör med Darcy–Weisbach.",
+      },
+      th: {
+        name: "เครื่องคำนวณความดันตกในท่อ",
+        description:
+          "คำนวณความดันตกและการสูญเสียเฮดในท่อตรงด้วยสมการ Darcy–Weisbach จากอัตราการไหล ขนาด และความขรุขระ",
+      },
+      tr: {
+        name: "Boru Basınç Kaybı Hesaplayıcı",
+        description:
+          "Darcy–Weisbach ile düz boruda basınç ve yük kaybını sıvı debisi, iç çap, uzunluk ve pürüzlülükten hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính tổn thất áp suất đường ống",
+        description:
+          "Tính độ sụt áp và tổn thất cột áp trong ống thẳng theo Darcy–Weisbach từ lưu lượng, đường kính trong và độ nhám.",
+      },
+      "zh-CN": {
+        name: "管道压降计算器",
+        description:
+          "用达西–魏斯巴赫公式计算直管中的沿程压力损失和水头损失。输入液体流量、管道内径、长度和粗糙度，查看以 kPa、bar 和 psi 表示的压降。",
+      },
+      "zh-TW": {
+        name: "管道壓力損失計算機",
+        description:
+          "使用 Darcy–Weisbach 方程計算直管壓降與水頭損失，輸入流量、內徑、長度及粗糙度。",
+      },
+    },
+  },
+  {
     slug: "pipe-volume-calculator",
     category: "science",
     secondaryCategories: ["3d-cad"],

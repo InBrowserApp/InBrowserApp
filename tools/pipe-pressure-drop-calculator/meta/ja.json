@@ -1,0 +1,4 @@
+{
+  "name": "配管圧力損失計算機",
+  "description": "Darcy–Weisbach式で直管の圧力損失と損失水頭を計算。流量、内径、長さ、粗さからkPa・bar・psiを求めます。"
+}
