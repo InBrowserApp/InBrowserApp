@@ -51,7 +51,7 @@ export function Timeline({
       {items.map(({ at, time, previous, tasks }) => (
         <li
           key={at}
-          className="grid break-inside-avoid grid-cols-[4.4rem_minmax(0,1fr)] items-start gap-2 py-3 text-sm sm:grid-cols-[5rem_minmax(0,1fr)] sm:gap-4"
+          className="grid grid-cols-[4.4rem_minmax(0,1fr)] items-start gap-2 py-3 text-sm sm:grid-cols-[5rem_minmax(0,1fr)] sm:gap-4"
         >
           <div className="grid gap-1">
             <bdi dir="ltr" className="text-lg font-semibold tabular-nums">

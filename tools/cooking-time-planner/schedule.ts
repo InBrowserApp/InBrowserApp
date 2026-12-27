@@ -44,7 +44,7 @@ export function schedule(
   lang: string,
   m: Messages
 ) {
-  const serve = Number(time.slice(0, 2)) * 60 + Number(time.slice(3))
+  const serve = Number(time.slice(0, 2)) * 60 + Number(time.slice(3, 5))
   const errors: Record<
     number,
     { message: ErrorCode; fields: readonly Stage[] }
@@ -70,27 +70,12 @@ export function schedule(
     else {
       const dish =
         d.name.trim() || m.dish.replace("{n}", (i + 1).toLocaleString(lang))
-      if (prep)
-        steps.push({
-          at: serve - total,
-          minutes: prep,
-          action: "startPrep",
-          dish,
-        })
-      if (cook)
-        steps.push({
-          at: serve - rest - cook,
-          minutes: cook,
-          action: d.oven ? "startOven" : "startCook",
-          dish,
-        })
-      if (rest)
-        steps.push({
-          at: serve - rest,
-          minutes: rest,
-          action: "startRest",
-          dish,
-        })
+      function add(at: number, minutes: number, action: Step["action"]) {
+        if (minutes) steps.push({ at, minutes, action, dish })
+      }
+      add(serve - total, prep, "startPrep")
+      add(serve - rest - cook, cook, d.oven ? "startOven" : "startCook")
+      add(serve - rest, rest, "startRest")
     }
   })
   if (!time || Object.keys(errors).length || !steps.length) return { errors }

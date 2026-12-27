@@ -32,9 +32,9 @@ export default function CookingTimePlanner({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const id = useId()
-  const next = useRef(2)
   const [time, setTime] = useState(dinner)
   const [dishes, setDishes] = useState(() => sample(m))
+  const next = useRef(dishes.length)
   const { groups, errors } = schedule(time, dishes, lang, m)
   const empty = dishes.every(unused)
   function focus(n: number) {

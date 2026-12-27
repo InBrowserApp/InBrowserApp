@@ -29,6 +29,14 @@ test("works backwards and keeps both actions at 18:20", () => {
   expect(groups.get(1110)).toEqual([])
   expect([...groups.values()].flat().some((s) => s.overlap)).toBe(false)
 })
+test("accepts a native time value with seconds at minute precision", () => {
+  expect(plan(sample(m), "18:30:00")).toEqual(plan())
+  render(<Planner lang="en" messages={m} />)
+  fireEvent.change(screen.getByLabelText(m.time), {
+    target: { value: "12:30:00" },
+  })
+  expect(screen.getByText("11:20")).toBeDefined()
+})
 test("handles midnight, a full day and unnamed dishes with only one stage", () => {
   const groups = plan(
     [dish(3, { prep: "１４４０" }), blank(9), dish(12, { cook: "30" })],
