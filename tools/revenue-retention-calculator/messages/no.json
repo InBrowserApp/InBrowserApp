@@ -13,7 +13,7 @@
   "grr": "Brutto inntektsbevaring (GRR)",
   "gross": "Beholdte inntekter før mersalg",
   "end": "Sluttinntekter fra opprinnelige kunder",
-  "excluded": "Utelatte inntekter fra nye kunder",
+  "excluded": "Utelatte inntekter fra kunder uten inntekter ved start",
   "prompt": "Oppgi gjentakende inntekter fra kunder som var aktive ved start.",
   "amount": "Oppgi et beløp på minst null uten tusenskilletegn, med høyst 12 sifre før komma og 6 etter.",
   "positive": "Inntektene ved start må være større enn null.",

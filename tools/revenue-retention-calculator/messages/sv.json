@@ -13,7 +13,7 @@
   "grr": "Bruttointäktsretention (GRR)",
   "gross": "Behållna intäkter före merförsäljning",
   "end": "Intäkter från ursprungliga kunder vid periodens slut",
-  "excluded": "Undantagna intäkter från nya kunder",
+  "excluded": "Undantagna intäkter från kunder utan startintäkter",
   "prompt": "Ange återkommande intäkter från kunder som var aktiva vid periodens början.",
   "amount": "Ange ett belopp på minst noll utan tusentalsavgränsare, med högst 12 heltalssiffror och 6 decimaler.",
   "positive": "Intäkterna vid periodens början måste vara större än noll.",

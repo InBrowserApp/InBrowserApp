@@ -13,7 +13,7 @@
   "grr": "Retention lorda dei ricavi (GRR)",
   "gross": "Ricavi mantenuti prima degli incrementi",
   "end": "Ricavi finali dei clienti iniziali",
-  "excluded": "Ricavi esclusi dei nuovi clienti",
+  "excluded": "Ricavi esclusi dei clienti senza ricavi iniziali",
   "prompt": "Inserisci i ricavi ricorrenti dei clienti attivi a inizio periodo.",
   "amount": "Usa un importo non negativo senza separatori delle migliaia, con al massimo 12 cifre intere e 6 decimali.",
   "positive": "I ricavi iniziali devono essere maggiori di zero.",

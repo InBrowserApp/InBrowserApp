@@ -13,7 +13,7 @@
   "grr": "Bruto-omzetretentie (GRR)",
   "gross": "Behouden omzet vóór uitbreiding",
   "end": "Eindomzet van de oorspronkelijke klanten",
-  "excluded": "Uitgesloten omzet van nieuwe klanten",
+  "excluded": "Uitgesloten omzet van klanten zonder beginomzet",
   "prompt": "Vul de terugkerende omzet in van klanten die bij aanvang actief waren.",
   "amount": "Vul een bedrag van nul of meer in zonder scheidingstekens voor duizendtallen, met maximaal 12 cijfers voor en 6 na de komma.",
   "positive": "De beginomzet moet groter zijn dan nul.",

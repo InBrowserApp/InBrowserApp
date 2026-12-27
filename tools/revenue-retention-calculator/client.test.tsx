@@ -8,7 +8,7 @@ afterEach(() => {
   cleanup()
   vi.unstubAllGlobals()
 })
-test("excludes new revenue and reconciles snapshot changes with totals", () => {
+test("excludes revenue from accounts starting at zero and reconciles snapshot changes with totals", () => {
   const a = calculate(sample, "en").result!
   const b = calculate(example, "en").result!
   expect(a.excluded?.toNumber()).toBe(900)
@@ -34,6 +34,7 @@ test("preserves decimal amounts and distinguishes complete churn from zero openi
 test("reports raw line numbers, extra columns and missing cells", () => {
   for (const row of [
     "1",
+    "\t",
     "12\t",
     "\t12",
     "5 3 1",
@@ -55,7 +56,7 @@ test("parses native and localized decimal values", () => {
   for (const [lang, pair] of [
     ["de", "10,5 21"],
     ["ar", "١٠٫٥ ٢١"],
-    ["ja", "１０．５ ２１"],
+    ["ja", "１０．５　２１"],
     ["th", "๑๐.๕ ๒๑"],
   ] as const)
     expect(calculate(pair, lang).result?.nrr.toNumber()).toBe(2)
@@ -77,13 +78,32 @@ test("copies only summary amounts and preserves each mode across edits", async (
   click(m.copy)
   await screen.findByText(m.copied)
   expect(writeText).toHaveBeenCalledWith(
-    expect.stringContaining("Excluded revenue from new customers: 900")
+    expect.stringContaining(
+      "Excluded revenue from accounts starting at zero: 900"
+    )
   )
   expect(writeText.mock.calls[0]![0]).not.toContain("6500")
   fill(m.pairs, "10 10\n3")
   expect(screen.getByRole("alert").textContent).toContain("Line 2")
   expect(screen.queryByText(m.copy)).toBeNull()
+  expect(screen.queryByText(m.prompt)).toBeNull()
   click(m.clear)
   click(m.totals)
   expect(screen.getByDisplayValue("20000")).toBeDefined()
+})
+
+test("distinguishes small gains and losses from exactly full retention", () => {
+  render(<Calculator lang="en" messages={m} />)
+  fireEvent.click(screen.getByRole("button", { name: m.accounts }))
+  const pairs = screen.getByLabelText(m.pairs)
+  for (const [end, rate] of [
+    ["0.01", "< 0.01%"],
+    ["9999.99", "< 100%"],
+    ["10000", "100%"],
+    ["10000.01", "> 100%"],
+    ["10000.5", "100.01%"],
+  ] as const) {
+    fireEvent.change(pairs, { target: { value: "10000 " + end } })
+    expect(screen.getByText(m.nrr).nextElementSibling?.textContent).toBe(rate)
+  }
 })

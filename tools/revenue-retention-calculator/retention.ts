@@ -81,9 +81,11 @@ export function calculate(
     excluded = zero
   let count = 0
   for (const [i, row] of input.split(/\r\n?|\n/).entries()) {
-    if (!row.trim()) continue
+    if (!row.trim() && !row.includes("\t")) continue
     if (++count > 5000) return { error: "limit" }
-    const cells = row.includes("\t") ? row.split("\t") : row.trim().split(/ +/)
+    const cells = row.includes("\t")
+      ? row.split("\t", 3)
+      : row.trim().split(/[ 　]+/, 3)
     const a = amount(cells[0]!, lang)
     const b = amount(cells[1] ?? "", lang)
     if (cells.length !== 2 || !a || !b) return { error: "invalid", line: i + 1 }

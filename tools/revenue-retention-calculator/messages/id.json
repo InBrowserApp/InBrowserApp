@@ -13,7 +13,7 @@
   "grr": "Retensi pendapatan kotor (GRR)",
   "gross": "Pendapatan yang bertahan sebelum ekspansi",
   "end": "Pendapatan akhir dari pelanggan awal",
-  "excluded": "Pendapatan pelanggan baru yang dikecualikan",
+  "excluded": "Pendapatan yang dikecualikan (akun dengan pendapatan awal nol)",
   "prompt": "Masukkan pendapatan berulang dari pelanggan yang aktif di awal periode.",
   "amount": "Masukkan nominal nol atau positif tanpa pemisah ribuan, maksimal 12 digit sebelum dan 6 digit setelah tanda desimal.",
   "positive": "Pendapatan awal harus lebih besar dari nol.",

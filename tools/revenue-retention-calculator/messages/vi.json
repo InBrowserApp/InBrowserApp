@@ -13,7 +13,7 @@
   "grr": "Tỷ lệ giữ chân doanh thu gộp (GRR)",
   "gross": "Doanh thu giữ lại trước khi tính phần tăng thêm",
   "end": "Doanh thu cuối kỳ từ nhóm khách hàng ban đầu",
-  "excluded": "Doanh thu khách hàng mới đã loại trừ",
+  "excluded": "Doanh thu bị loại trừ từ tài khoản có doanh thu đầu kỳ bằng 0",
   "prompt": "Nhập doanh thu định kỳ của khách hàng đang hoạt động vào đầu kỳ.",
   "amount": "Nhập số tiền không âm, tối đa 12 chữ số phần nguyên và 6 chữ số thập phân, không dùng dấu phân cách hàng nghìn.",
   "positive": "Doanh thu đầu kỳ phải lớn hơn 0.",

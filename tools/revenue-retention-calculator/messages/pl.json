@@ -13,7 +13,7 @@
   "grr": "Retencja przychodów brutto (GRR)",
   "gross": "Zachowane przychody bez wzrostów",
   "end": "Przychody na koniec okresu od klientów z początku okresu",
-  "excluded": "Pominięte przychody od nowych klientów",
+  "excluded": "Pominięta kwota dla kont bez przychodu na początku okresu",
   "prompt": "Podaj przychody cykliczne od klientów aktywnych na początku okresu.",
   "amount": "Wpisz kwotę nieujemną bez separatorów tysięcy, do 12 cyfr przed przecinkiem i 6 po nim.",
   "positive": "Przychody początkowe muszą być większe od zera.",

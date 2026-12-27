@@ -13,7 +13,7 @@
   "grr": "Retención bruta de ingresos (GRR)",
   "gross": "Ingresos retenidos antes de ampliaciones",
   "end": "Ingresos finales de los clientes iniciales",
-  "excluded": "Ingresos excluidos de nuevos clientes",
+  "excluded": "Ingresos excluidos de cuentas sin ingresos iniciales",
   "prompt": "Indica los ingresos recurrentes de los clientes activos al inicio.",
   "amount": "Usa un importe no negativo sin separadores de miles, con hasta 12 cifras enteras y 6 decimales.",
   "positive": "Los ingresos iniciales deben ser mayores que cero.",

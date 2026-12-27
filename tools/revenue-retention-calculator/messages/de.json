@@ -13,7 +13,7 @@
   "grr": "Gross Revenue Retention (GRR)",
   "gross": "Erhaltener Umsatz vor Erweiterungen",
   "end": "Endumsatz der ursprünglichen Kundengruppe",
-  "excluded": "Ausgeschlossener Neukundenumsatz",
+  "excluded": "Ausgeschlossener Umsatz aus Konten ohne Anfangsumsatz",
   "prompt": "Gib den wiederkehrenden Umsatz der zu Beginn aktiven Kunden ein.",
   "amount": "Gib einen nicht negativen Betrag ohne Tausendertrennzeichen mit höchstens 12 Vor- und 6 Nachkommastellen ein.",
   "positive": "Der Anfangsumsatz muss größer als null sein.",

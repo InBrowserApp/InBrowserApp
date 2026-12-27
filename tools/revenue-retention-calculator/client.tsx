@@ -43,8 +43,8 @@ export default function RevenueRetentionCalculator({
   }
   const rates = r
     ? ([
-        ["nrr", rate(r.nrr)],
-        ["grr", rate(r.grr)],
+        [m.nrr, rate(r.nrr)],
+        [m.grr, rate(r.grr)],
       ] as const)
     : []
   const rows: [string, string][] = []
@@ -61,7 +61,7 @@ export default function RevenueRetentionCalculator({
       const n = r[key]
       if (n) rows.push([m[key], money(n.toFixed() as `${number}`)])
     }
-  const copy = [...rates.map(([key, v]) => [m[key], v]), ...rows]
+  const copy = [...rates, ...rows]
     .map(([label, v]) => label + ": " + v)
     .join("\n")
   return (
@@ -154,53 +154,55 @@ export default function RevenueRetentionCalculator({
           </Button>
         </div>
       </fieldset>
-      <section className={panel + " bg-muted/30 tabular-nums"}>
-        <div role="status">
-          {r ? (
-            <dl className="flex flex-wrap gap-4">
-              {rates.map(([key, v]) => (
-                <div
-                  key={key}
-                  className="flex min-w-0 grow basis-36 flex-col justify-between gap-1"
-                >
-                  <dt className="text-sm text-muted-foreground">{m[key]}</dt>
-                  <dd className="text-3xl font-semibold">
-                    <bdi dir="ltr">{v}</bdi>
-                  </dd>
-                </div>
-              ))}
-            </dl>
-          ) : (
-            <p className="text-sm text-muted-foreground">{m.prompt}</p>
+      {!error && (
+        <section className={panel + " bg-muted/30 tabular-nums"}>
+          <div role="status">
+            {r ? (
+              <dl className="flex flex-wrap gap-4">
+                {rates.map(([label, v]) => (
+                  <div
+                    key={label}
+                    className="flex min-w-0 grow basis-36 flex-col justify-between gap-1"
+                  >
+                    <dt className="text-sm text-muted-foreground">{label}</dt>
+                    <dd className="text-3xl font-semibold">
+                      <bdi dir="ltr">{v}</bdi>
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            ) : (
+              <p className="text-sm text-muted-foreground">{m.prompt}</p>
+            )}
+          </div>
+          {r && (
+            <>
+              <dl className="grid gap-3 border-t pt-4">
+                {rows.map(([label, v]) => (
+                  <div
+                    key={label}
+                    className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1"
+                  >
+                    <dt className="text-sm text-muted-foreground">{label}</dt>
+                    <dd className="font-medium">
+                      <bdi dir="ltr">{v}</bdi>
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+              <ToolCopyButton
+                key={copy}
+                className={button + " justify-self-start"}
+                value={copy}
+                variant="default"
+                copyLabel={m.copy}
+                copiedLabel={m.copied}
+                failedLabel={m.failed}
+              />
+            </>
           )}
-        </div>
-        {r && (
-          <>
-            <dl className="grid gap-3 border-t pt-4">
-              {rows.map(([label, v]) => (
-                <div
-                  key={label}
-                  className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1"
-                >
-                  <dt className="text-sm text-muted-foreground">{label}</dt>
-                  <dd className="font-medium">
-                    <bdi dir="ltr">{v}</bdi>
-                  </dd>
-                </div>
-              ))}
-            </dl>
-            <ToolCopyButton
-              key={copy}
-              className={button + " justify-self-start"}
-              value={copy}
-              variant="default"
-              copyLabel={m.copy}
-              copiedLabel={m.copied}
-              failedLabel={m.failed}
-            />
-          </>
-        )}
-      </section>
+        </section>
+      )}
     </div>
   )
 }

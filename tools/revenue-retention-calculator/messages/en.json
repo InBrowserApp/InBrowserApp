@@ -13,7 +13,7 @@
   "grr": "Gross revenue retention (GRR)",
   "gross": "Retained before expansion",
   "end": "Ending revenue from original customers",
-  "excluded": "Excluded revenue from new customers",
+  "excluded": "Excluded revenue from accounts starting at zero",
   "prompt": "Enter recurring revenue for customers active at the start.",
   "amount": "Use a nonnegative amount with up to 12 digits before the decimal point and 6 after, without grouping.",
   "positive": "Starting revenue must be greater than zero.",

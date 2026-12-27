@@ -13,7 +13,7 @@
   "grr": "Retenção bruta de receita (GRR)",
   "gross": "Receita retida antes da expansão",
   "end": "Receita final dos clientes iniciais",
-  "excluded": "Receita excluída de novos clientes",
+  "excluded": "Receita excluída de contas sem receita inicial",
   "prompt": "Informe a receita recorrente dos clientes ativos no início.",
   "amount": "Use um valor não negativo sem separador de milhar, com até 12 dígitos inteiros e 6 casas decimais.",
   "positive": "A receita inicial deve ser maior que zero.",

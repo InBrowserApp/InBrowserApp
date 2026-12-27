@@ -13,7 +13,7 @@
   "grr": "Brüt gelir elde tutma oranı (GRR)",
   "gross": "Ek gelir hariç korunan tutar",
   "end": "İlk müşteri grubunun dönem sonu geliri",
-  "excluded": "Hesap dışı kalan yeni müşteri geliri",
+  "excluded": "Başlangıç geliri sıfır olan hesapların dışlanan tutarı",
   "prompt": "Dönem başında aktif olan müşterilerden elde edilen tekrarlayan geliri girin.",
   "amount": "Binlik ayırıcı kullanmadan sıfır veya pozitif bir tutar girin. Virgülden önce en fazla 12, sonra 6 basamak kullanın.",
   "positive": "Başlangıç geliri sıfırdan büyük olmalıdır.",
