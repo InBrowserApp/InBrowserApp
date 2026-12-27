@@ -1,0 +1,4 @@
+{
+  "name": "Leiterbahnbreiten-Rechner",
+  "description": "Leiterbahnbreite in mm und mil oder Strom in Ampere abschätzen. Außen- und Innenlagen anhand von Kupferdicke, Temperaturanstieg und IPC-2221 vergleichen."
+}

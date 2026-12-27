@@ -4878,6 +4878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pcb-bom-cpl-checker",
   },
   {
+    category: "science",
+    name: "Калькулятор ширины дорожки PCB",
+    slug: "pcb-trace-width-calculator",
+  },
+  {
     category: "pdf",
     name: "Пакетная нумерация Бейтса для PDF",
     slug: "pdf-bates-numbering",

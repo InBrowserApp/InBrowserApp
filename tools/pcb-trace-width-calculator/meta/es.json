@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de ancho de pista PCB",
+  "description": "Calcula el ancho de pista en mm y mil o la corriente en amperios. Compara capas externas e internas con el espesor de cobre, el aumento de temperatura y la fórmula IPC-2221."
+}

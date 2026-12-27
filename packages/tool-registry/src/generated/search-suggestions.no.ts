@@ -4878,6 +4878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pcb-bom-cpl-checker",
   },
   {
+    category: "science",
+    name: "Beregn banebredde på kretskort",
+    slug: "pcb-trace-width-calculator",
+  },
+  {
     category: "pdf",
     name: "Bates-nummerering for flere PDF-er",
     slug: "pdf-bates-numbering",

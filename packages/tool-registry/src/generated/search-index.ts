@@ -127067,6 +127067,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pcb-trace-width-calculator",
+    category: "science",
+    secondaryCategories: ["3d-cad"],
+    icon: "layers",
+    tags: [
+      "PCB trace width calculator",
+      "PCB track width",
+      "trace current capacity",
+      "IPC-2221",
+      "copper thickness",
+      "outer layer",
+      "inner layer",
+      "temperature rise",
+      "mil to mm",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة عرض مسار PCB",
+        description:
+          "قدّر عرض مسار لوحة الدوائر المطبوعة بالملليمتر وmil أو التيار بالأمبير. قارن الطبقات الخارجية والداخلية باستخدام سمك النحاس وارتفاع الحرارة وصيغة IPC-2221.",
+      },
+      de: {
+        name: "Leiterbahnbreiten-Rechner",
+        description:
+          "Leiterbahnbreite in mm und mil oder Strom in Ampere abschätzen. Außen- und Innenlagen anhand von Kupferdicke, Temperaturanstieg und IPC-2221 vergleichen.",
+      },
+      en: {
+        name: "PCB Trace Width Calculator",
+        description:
+          "Estimate PCB trace width in mm and mil or current in amps. Compare outer and inner layers using copper thickness, temperature rise and the IPC-2221 formula.",
+      },
+      es: {
+        name: "Calculadora de ancho de pista PCB",
+        description:
+          "Calcula el ancho de pista en mm y mil o la corriente en amperios. Compara capas externas e internas con el espesor de cobre, el aumento de temperatura y la fórmula IPC-2221.",
+      },
+      fr: {
+        name: "Calculateur de largeur de piste PCB",
+        description:
+          "Estimez la largeur de piste en mm et mil ou le courant en ampères. Comparez les couches externes et internes selon l’épaisseur de cuivre, l’élévation de température et la formule IPC-2221.",
+      },
+      he: {
+        name: "מחשבון רוחב מוליך PCB",
+        description:
+          "הערכת רוחב מוליך במעגל מודפס במ״מ ובמיל או זרם באמפר. השוו בין שכבות חיצוניות ופנימיות לפי עובי הנחושת, עליית הטמפרטורה ונוסחת IPC-2221.",
+      },
+      hi: {
+        name: "PCB ट्रेस चौड़ाई कैलकुलेटर",
+        description:
+          "तांबे की मोटाई और तापमान वृद्धि से IPC-2221 सूत्र द्वारा PCB ट्रेस की चौड़ाई या धारा का अनुमान लगाएं और बाहरी व भीतरी परतों की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Lebar Jalur PCB",
+        description:
+          "Perkirakan lebar jalur PCB atau arus dengan rumus IPC-2221 berdasarkan ketebalan tembaga dan kenaikan suhu, lalu bandingkan lapisan luar dan dalam.",
+      },
+      it: {
+        name: "Calcolatore larghezza piste PCB",
+        description:
+          "Stima la larghezza delle piste in mm e mil o la corrente in ampere. Confronta strati esterni e interni usando spessore del rame, aumento di temperatura e formula IPC-2221.",
+      },
+      ja: {
+        name: "PCB 配線幅計算機",
+        description:
+          "銅厚と温度上昇から IPC-2221 式で PCB 配線幅または電流を推定し、外層と内層を比較します。",
+      },
+      ko: {
+        name: "PCB 배선 폭 계산기",
+        description:
+          "구리 두께와 온도 상승을 이용해 IPC-2221 공식으로 PCB 배선 폭 또는 전류를 추정하고 외층과 내층을 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Lebar Jejak PCB",
+        description:
+          "Anggarkan lebar jejak PCB atau arus menggunakan formula IPC-2221 berdasarkan ketebalan kuprum dan kenaikan suhu, kemudian bandingkan lapisan luar dan dalam.",
+      },
+      nl: {
+        name: "PCB-spoorbreedte berekenen",
+        description:
+          "Schat de spoorbreedte in mm en mil of de stroom in ampère. Vergelijk buiten- en binnenlagen met de koperdikte, temperatuurstijging en IPC-2221-formule.",
+      },
+      no: {
+        name: "Beregn banebredde på kretskort",
+        description:
+          "Beregn anslått banebredde i mm og mil eller strøm i ampere. Sammenlign ytre og indre lag med kobbertykkelse, temperaturøkning og IPC-2221-formelen.",
+      },
+      pl: {
+        name: "Kalkulator szerokości ścieżki PCB",
+        description:
+          "Oszacuj szerokość ścieżki PCB w mm i milach lub prąd w amperach. Porównaj warstwy zewnętrzne i wewnętrzne na podstawie grubości miedzi, przyrostu temperatury i wzoru IPC-2221.",
+      },
+      pt: {
+        name: "Calculadora de largura de pista PCB",
+        description:
+          "Estime a largura da pista em mm e mil ou a corrente em amperes. Compare camadas externas e internas usando a espessura do cobre, a elevação de temperatura e a fórmula IPC-2221.",
+      },
+      ru: {
+        name: "Калькулятор ширины дорожки PCB",
+        description:
+          "Оцените ширину дорожки PCB в мм и милах или ток в амперах. Сравните внешние и внутренние слои с учётом толщины меди, повышения температуры и формулы IPC-2221.",
+      },
+      sv: {
+        name: "Kalkylator för ledarbredd på kretskort",
+        description:
+          "Uppskatta ledarbredd i mm och mil eller ström i ampere. Jämför yttre och inre lager med koppartjocklek, temperaturökning och IPC-2221-formeln.",
+      },
+      th: {
+        name: "เครื่องคำนวณความกว้างลายวงจร PCB",
+        description:
+          "ประมาณความกว้างลายวงจร PCB หรือกระแสด้วยสูตร IPC-2221 จากความหนาทองแดงและอุณหภูมิที่เพิ่มขึ้น พร้อมเปรียบเทียบชั้นนอกและชั้นใน",
+      },
+      tr: {
+        name: "PCB İz Genişliği Hesaplayıcı",
+        description:
+          "PCB iz genişliğini mm ve mil cinsinden veya akımı amper cinsinden tahmin edin. Bakır kalınlığı, sıcaklık artışı ve IPC-2221 formülüyle dış ve iç katmanları karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính chiều rộng đường mạch PCB",
+        description:
+          "Ước tính chiều rộng đường mạch PCB hoặc dòng điện theo công thức IPC-2221 từ độ dày đồng và độ tăng nhiệt, rồi so sánh lớp ngoài và lớp trong.",
+      },
+      "zh-CN": {
+        name: "PCB 走线宽度计算器",
+        description:
+          "根据铜厚和温升，使用 IPC-2221 公式估算 PCB 走线宽度或电流，并比较外层与内层。",
+      },
+      "zh-TW": {
+        name: "PCB 走線寬度計算器",
+        description:
+          "依銅厚和溫升，以 IPC-2221 公式估算 PCB 走線寬度或電流，並比較外層與內層。",
+      },
+    },
+  },
+  {
     slug: "pdf-bates-numbering",
     category: "pdf",
     icon: "hash",

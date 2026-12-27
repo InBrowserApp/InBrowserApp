@@ -4878,6 +4878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pcb-bom-cpl-checker",
   },
   {
+    category: "science",
+    name: "حاسبة عرض مسار PCB",
+    slug: "pcb-trace-width-calculator",
+  },
+  {
     category: "pdf",
     name: "ترقيم بيتس (Bates) المتسلسل لملفات PDF",
     slug: "pdf-bates-numbering",

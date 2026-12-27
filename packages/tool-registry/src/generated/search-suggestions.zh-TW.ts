@@ -4878,6 +4878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pcb-bom-cpl-checker",
   },
   {
+    category: "science",
+    name: "PCB 走線寬度計算器",
+    slug: "pcb-trace-width-calculator",
+  },
+  {
     category: "pdf",
     name: "批次新增 PDF 貝茲編號",
     slug: "pdf-bates-numbering",

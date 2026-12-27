@@ -4878,6 +4878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pcb-bom-cpl-checker",
   },
   {
+    category: "science",
+    name: "PCB 배선 폭 계산기",
+    slug: "pcb-trace-width-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF Bates 번호 일괄 매기기",
     slug: "pdf-bates-numbering",

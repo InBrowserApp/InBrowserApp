@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de largura de pista PCB",
+  "description": "Estime a largura da pista em mm e mil ou a corrente em amperes. Compare camadas externas e internas usando a espessura do cobre, a elevação de temperatura e a fórmula IPC-2221."
+}

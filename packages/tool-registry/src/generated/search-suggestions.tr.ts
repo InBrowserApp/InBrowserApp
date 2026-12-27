@@ -4878,6 +4878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pcb-bom-cpl-checker",
   },
   {
+    category: "science",
+    name: "PCB İz Genişliği Hesaplayıcı",
+    slug: "pcb-trace-width-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF’lere Toplu Bates Numarası Ekleme",
     slug: "pdf-bates-numbering",

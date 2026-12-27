@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Lebar Jalur PCB",
+  "description": "Perkirakan lebar jalur PCB atau arus dengan rumus IPC-2221 berdasarkan ketebalan tembaga dan kenaikan suhu, lalu bandingkan lapisan luar dan dalam."
+}

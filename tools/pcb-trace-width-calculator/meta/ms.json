@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Lebar Jejak PCB",
+  "description": "Anggarkan lebar jejak PCB atau arus menggunakan formula IPC-2221 berdasarkan ketebalan kuprum dan kenaikan suhu, kemudian bandingkan lapisan luar dan dalam."
+}
