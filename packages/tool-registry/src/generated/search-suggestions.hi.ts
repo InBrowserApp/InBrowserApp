@@ -5219,6 +5219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "प्रिंट करने योग्य 3D आकृतियों के जाल",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "प्रिंट करने योग्य गोल टेम्पलेट",
     slug: "printable-circle-templates",
   },

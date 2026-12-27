@@ -5219,6 +5219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "פריסות של גופים גאומטריים להדפסה",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "שבלונות עיגולים להדפסה",
     slug: "printable-circle-templates",
   },

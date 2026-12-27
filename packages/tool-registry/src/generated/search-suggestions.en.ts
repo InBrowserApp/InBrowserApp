@@ -5219,6 +5219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Printable 3D Shape Nets",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "Printable Circle Templates",
     slug: "printable-circle-templates",
   },

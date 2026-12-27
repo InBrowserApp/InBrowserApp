@@ -95958,6 +95958,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-3d-shape-nets",
+    language: "ar",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "de",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "en",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "es",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "fr",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "he",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "hi",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "id",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "it",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "ja",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "ko",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "ms",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "nl",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "no",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "pl",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "pt",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "ru",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "sv",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "th",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "tr",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "vi",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-3d-shape-nets",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-circle-templates",
     language: "ar",
   },

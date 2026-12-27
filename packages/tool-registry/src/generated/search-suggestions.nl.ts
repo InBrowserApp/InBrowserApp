@@ -5219,6 +5219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Bouwplaten van ruimtelijke figuren om te printen",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "Cirkelsjablonen om te printen",
     slug: "printable-circle-templates",
   },

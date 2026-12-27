@@ -5219,6 +5219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "شبكات المجسمات الهندسية للطباعة",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "قوالب دوائر جاهزة للطباعة",
     slug: "printable-circle-templates",
   },

@@ -5219,6 +5219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Desarrollos de cuerpos geométricos para imprimir",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "Plantillas de círculos para imprimir",
     slug: "printable-circle-templates",
   },

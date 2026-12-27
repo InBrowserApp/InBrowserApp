@@ -5219,6 +5219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Yazdırılabilir geometrik cisim açınımları",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "Yazdırılabilir daire şablonları",
     slug: "printable-circle-templates",
   },

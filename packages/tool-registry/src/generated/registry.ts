@@ -140124,6 +140124,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "printable-3d-shape-nets",
+    category: "pdf",
+    secondaryCategories: ["math"],
+    icon: "box",
+    tags: [
+      "3D shape nets",
+      "cube net",
+      "tetrahedron",
+      "octahedron",
+      "square pyramid",
+      "triangular prism",
+      "polyhedra",
+      "paper models",
+      "glue tabs",
+    ],
+    locales: {
+      ar: {
+        name: "شبكات المجسمات الهندسية للطباعة",
+        description:
+          "اصنع من الورق مكعبًا أو رباعي وجوه أو ثماني وجوه أو هرمًا رباعيًّا أو منشورًا ثلاثيًّا. نزّل ملف PDF بمقاس A4 أو US Letter مع خطوط للطي وألسنة لصق اختيارية.",
+      },
+      de: {
+        name: "Körpernetze zum Ausdrucken",
+        description:
+          "Bastle Würfel, Tetraeder, Oktaeder, quadratische Pyramiden oder Dreiecksprismen aus Papier. Lade das PDF für A4 oder US Letter mit Faltlinien und optionalen Klebelaschen herunter.",
+      },
+      en: {
+        name: "Printable 3D Shape Nets",
+        description:
+          "Make paper models of a cube, tetrahedron, octahedron, square pyramid or triangular prism. Download an A4 or US Letter PDF with fold lines and optional glue tabs.",
+      },
+      es: {
+        name: "Desarrollos de cuerpos geométricos para imprimir",
+        description:
+          "Arma un cubo, un tetraedro, un octaedro, una pirámide de base cuadrada o un prisma triangular de papel. Descarga el PDF en A4 o Carta con líneas de doblez y pestañas opcionales.",
+      },
+      fr: {
+        name: "Patrons de solides à imprimer",
+        description:
+          "Fabriquez en papier un cube, un tétraèdre, un octaèdre, une pyramide à base carrée ou un prisme triangulaire. Téléchargez le PDF A4 ou US Letter avec lignes de pliage et languettes de collage en option.",
+      },
+      he: {
+        name: "פריסות של גופים גאומטריים להדפסה",
+        description:
+          "בנו מנייר קובייה, ארבעון, תמניון, פירמידה בעלת בסיס ריבועי או מנסרה משולשת. הורידו קובץ PDF לנייר A4 או US Letter עם קווי קיפול ולשוניות הדבקה לבחירתכם.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य 3D आकृतियों के जाल",
+        description:
+          "कागज़ से घन, सम चतुष्फलक, सम अष्टफलक, वर्गाकार आधार वाला पिरामिड या त्रिभुजाकार प्रिज़्म बनाएँ। मोड़ की रेखाओं वाला A4 या US Letter PDF डाउनलोड करें और चाहें तो चिपकाने की पट्टियाँ जोड़ें।",
+      },
+      id: {
+        name: "Jaring-Jaring Bangun Ruang Siap Cetak",
+        description:
+          "Buat model kertas kubus, tetrahedron, oktahedron, limas persegi, atau prisma segitiga. Unduh PDF A4 atau US Letter dengan garis lipat dan pilihan untuk menambahkan lidah lem.",
+      },
+      it: {
+        name: "Sviluppi dei solidi da stampare",
+        description:
+          "Costruisci un cubo, un tetraedro, un ottaedro, una piramide a base quadrata o un prisma triangolare di carta. Scarica il PDF in formato A4 o US Letter con linee di piega e linguette opzionali.",
+      },
+      ja: {
+        name: "印刷用の立体展開図作成ツール",
+        description:
+          "立方体・正四面体・正八面体・四角すい・三角柱の紙模型を作れます。折り線入りの展開図をA4または米国レターのPDFでダウンロード。のりしろの有無も選べます。",
+      },
+      ko: {
+        name: "인쇄용 입체도형 전개도 만들기",
+        description:
+          "정육면체, 정사면체, 정팔면체, 사각뿔, 삼각기둥 종이 모형을 만드세요. 접는 선이 있는 전개도에 풀칠할 부분을 추가하고 A4 또는 미국 레터 크기의 PDF로 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Bentangan Bentuk 3D untuk Dicetak",
+        description:
+          "Bina model kertas kubus, tetrahedron, oktahedron, piramid tapak segi empat sama atau prisma segi tiga. Muat turun PDF A4 atau US Letter dengan garis lipatan dan pilihan lidah gam.",
+      },
+      nl: {
+        name: "Bouwplaten van ruimtelijke figuren om te printen",
+        description:
+          "Maak een kubus, viervlak, achtvlak, piramide met vierkant grondvlak of driehoekig prisma van papier. Download de uitslag als PDF voor A4 of US Letter met vouwlijnen en optionele plakstroken.",
+      },
+      no: {
+        name: "Brettemaler for romfigurer til utskrift",
+        description:
+          "Lag en kube, et tetraeder, et oktaeder, en pyramide med kvadratisk grunnflate eller et trekantet prisme av papir. Last ned en PDF for A4 eller US Letter med brettelinjer og valgfrie limfliker.",
+      },
+      pl: {
+        name: "Siatki brył do wydruku",
+        description:
+          "Złóż z papieru sześcian, czworościan, ośmiościan, ostrosłup o podstawie kwadratu lub graniastosłup trójkątny. Pobierz PDF A4 lub US Letter z liniami zgięcia i opcjonalnymi zakładkami.",
+      },
+      pt: {
+        name: "Planificações de sólidos geométricos para imprimir",
+        description:
+          "Monte um cubo, tetraedro, octaedro, pirâmide de base quadrada ou prisma triangular de papel. Baixe o PDF em A4 ou Carta com linhas de dobra e abas de colagem opcionais.",
+      },
+      ru: {
+        name: "Развёртки геометрических тел для печати",
+        description:
+          "Соберите из бумаги куб, тетраэдр, октаэдр, четырёхугольную пирамиду или треугольную призму. Скачайте PDF для A4 или US Letter с линиями сгиба и клапанами по желанию.",
+      },
+      sv: {
+        name: "Vikmallar för geometriska kroppar att skriva ut",
+        description:
+          "Bygg en kub, tetraeder, oktaeder, pyramid med kvadratisk bas eller ett triangulärt prisma av papper. Ladda ner en PDF för A4 eller US Letter med viklinjer och valfria limflikar.",
+      },
+      th: {
+        name: "รูปคลี่เรขาคณิตสามมิติสำหรับพิมพ์",
+        description:
+          "ทำโมเดลกระดาษทรงลูกบาศก์ ทรงสี่หน้า ทรงแปดหน้า พีระมิดฐานสี่เหลี่ยมจัตุรัส หรือปริซึมสามเหลี่ยม ดาวน์โหลด PDF ขนาด A4 หรือ US Letter พร้อมเส้นพับและเลือกเพิ่มแถบทากาวได้",
+      },
+      tr: {
+        name: "Yazdırılabilir geometrik cisim açınımları",
+        description:
+          "Kâğıttan küp, düzgün dörtyüzlü, düzgün sekizyüzlü, kare piramit veya üçgen prizma yapın. Katlama çizgili A4 ya da US Letter PDF'sine yapıştırma payları ekleyebilirsiniz.",
+      },
+      vi: {
+        name: "Mẫu hình khai triển khối đa diện để in",
+        description:
+          "Làm mô hình giấy của hình lập phương, tứ diện đều, bát diện đều, hình chóp đáy vuông hoặc lăng trụ tam giác. Tải PDF khổ A4 hoặc US Letter có đường gấp và tùy chọn thêm tai dán.",
+      },
+      "zh-CN": {
+        name: "可打印立体图形展开图",
+        description:
+          "制作正方体、正四面体、正八面体、四棱锥或三棱柱纸模型。下载带折线的 A4 或美式 Letter 尺寸 PDF，可选添加粘贴片。",
+      },
+      "zh-TW": {
+        name: "可列印的立體圖形展開圖",
+        description:
+          "製作正方體、正四面體、正八面體、四角錐或三角柱紙模型。下載附有摺線的 A4 或美規 Letter 尺寸 PDF，也可加上黏貼片。",
+      },
+    },
+    relatedTools: [
+      "cone-template-generator",
+      "printable-protractor",
+      "printable-circle-templates",
+      "dynamic-geometry",
+    ],
+  },
+  {
     slug: "printable-circle-templates",
     category: "pdf",
     secondaryCategories: ["math"],
@@ -337812,6 +337952,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "image-resizer",
       "aspect-ratio-calculator",
       "image-cropper",
+    ],
+  },
+  "printable-3d-shape-nets": {
+    slug: "printable-3d-shape-nets",
+    category: "pdf",
+    secondaryCategories: ["math"],
+    icon: "box",
+    tags: [
+      "3D shape nets",
+      "cube net",
+      "tetrahedron",
+      "octahedron",
+      "square pyramid",
+      "triangular prism",
+      "polyhedra",
+      "paper models",
+      "glue tabs",
+    ],
+    locales: {
+      ar: {
+        name: "شبكات المجسمات الهندسية للطباعة",
+        description:
+          "اصنع من الورق مكعبًا أو رباعي وجوه أو ثماني وجوه أو هرمًا رباعيًّا أو منشورًا ثلاثيًّا. نزّل ملف PDF بمقاس A4 أو US Letter مع خطوط للطي وألسنة لصق اختيارية.",
+      },
+      de: {
+        name: "Körpernetze zum Ausdrucken",
+        description:
+          "Bastle Würfel, Tetraeder, Oktaeder, quadratische Pyramiden oder Dreiecksprismen aus Papier. Lade das PDF für A4 oder US Letter mit Faltlinien und optionalen Klebelaschen herunter.",
+      },
+      en: {
+        name: "Printable 3D Shape Nets",
+        description:
+          "Make paper models of a cube, tetrahedron, octahedron, square pyramid or triangular prism. Download an A4 or US Letter PDF with fold lines and optional glue tabs.",
+      },
+      es: {
+        name: "Desarrollos de cuerpos geométricos para imprimir",
+        description:
+          "Arma un cubo, un tetraedro, un octaedro, una pirámide de base cuadrada o un prisma triangular de papel. Descarga el PDF en A4 o Carta con líneas de doblez y pestañas opcionales.",
+      },
+      fr: {
+        name: "Patrons de solides à imprimer",
+        description:
+          "Fabriquez en papier un cube, un tétraèdre, un octaèdre, une pyramide à base carrée ou un prisme triangulaire. Téléchargez le PDF A4 ou US Letter avec lignes de pliage et languettes de collage en option.",
+      },
+      he: {
+        name: "פריסות של גופים גאומטריים להדפסה",
+        description:
+          "בנו מנייר קובייה, ארבעון, תמניון, פירמידה בעלת בסיס ריבועי או מנסרה משולשת. הורידו קובץ PDF לנייר A4 או US Letter עם קווי קיפול ולשוניות הדבקה לבחירתכם.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य 3D आकृतियों के जाल",
+        description:
+          "कागज़ से घन, सम चतुष्फलक, सम अष्टफलक, वर्गाकार आधार वाला पिरामिड या त्रिभुजाकार प्रिज़्म बनाएँ। मोड़ की रेखाओं वाला A4 या US Letter PDF डाउनलोड करें और चाहें तो चिपकाने की पट्टियाँ जोड़ें।",
+      },
+      id: {
+        name: "Jaring-Jaring Bangun Ruang Siap Cetak",
+        description:
+          "Buat model kertas kubus, tetrahedron, oktahedron, limas persegi, atau prisma segitiga. Unduh PDF A4 atau US Letter dengan garis lipat dan pilihan untuk menambahkan lidah lem.",
+      },
+      it: {
+        name: "Sviluppi dei solidi da stampare",
+        description:
+          "Costruisci un cubo, un tetraedro, un ottaedro, una piramide a base quadrata o un prisma triangolare di carta. Scarica il PDF in formato A4 o US Letter con linee di piega e linguette opzionali.",
+      },
+      ja: {
+        name: "印刷用の立体展開図作成ツール",
+        description:
+          "立方体・正四面体・正八面体・四角すい・三角柱の紙模型を作れます。折り線入りの展開図をA4または米国レターのPDFでダウンロード。のりしろの有無も選べます。",
+      },
+      ko: {
+        name: "인쇄용 입체도형 전개도 만들기",
+        description:
+          "정육면체, 정사면체, 정팔면체, 사각뿔, 삼각기둥 종이 모형을 만드세요. 접는 선이 있는 전개도에 풀칠할 부분을 추가하고 A4 또는 미국 레터 크기의 PDF로 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Bentangan Bentuk 3D untuk Dicetak",
+        description:
+          "Bina model kertas kubus, tetrahedron, oktahedron, piramid tapak segi empat sama atau prisma segi tiga. Muat turun PDF A4 atau US Letter dengan garis lipatan dan pilihan lidah gam.",
+      },
+      nl: {
+        name: "Bouwplaten van ruimtelijke figuren om te printen",
+        description:
+          "Maak een kubus, viervlak, achtvlak, piramide met vierkant grondvlak of driehoekig prisma van papier. Download de uitslag als PDF voor A4 of US Letter met vouwlijnen en optionele plakstroken.",
+      },
+      no: {
+        name: "Brettemaler for romfigurer til utskrift",
+        description:
+          "Lag en kube, et tetraeder, et oktaeder, en pyramide med kvadratisk grunnflate eller et trekantet prisme av papir. Last ned en PDF for A4 eller US Letter med brettelinjer og valgfrie limfliker.",
+      },
+      pl: {
+        name: "Siatki brył do wydruku",
+        description:
+          "Złóż z papieru sześcian, czworościan, ośmiościan, ostrosłup o podstawie kwadratu lub graniastosłup trójkątny. Pobierz PDF A4 lub US Letter z liniami zgięcia i opcjonalnymi zakładkami.",
+      },
+      pt: {
+        name: "Planificações de sólidos geométricos para imprimir",
+        description:
+          "Monte um cubo, tetraedro, octaedro, pirâmide de base quadrada ou prisma triangular de papel. Baixe o PDF em A4 ou Carta com linhas de dobra e abas de colagem opcionais.",
+      },
+      ru: {
+        name: "Развёртки геометрических тел для печати",
+        description:
+          "Соберите из бумаги куб, тетраэдр, октаэдр, четырёхугольную пирамиду или треугольную призму. Скачайте PDF для A4 или US Letter с линиями сгиба и клапанами по желанию.",
+      },
+      sv: {
+        name: "Vikmallar för geometriska kroppar att skriva ut",
+        description:
+          "Bygg en kub, tetraeder, oktaeder, pyramid med kvadratisk bas eller ett triangulärt prisma av papper. Ladda ner en PDF för A4 eller US Letter med viklinjer och valfria limflikar.",
+      },
+      th: {
+        name: "รูปคลี่เรขาคณิตสามมิติสำหรับพิมพ์",
+        description:
+          "ทำโมเดลกระดาษทรงลูกบาศก์ ทรงสี่หน้า ทรงแปดหน้า พีระมิดฐานสี่เหลี่ยมจัตุรัส หรือปริซึมสามเหลี่ยม ดาวน์โหลด PDF ขนาด A4 หรือ US Letter พร้อมเส้นพับและเลือกเพิ่มแถบทากาวได้",
+      },
+      tr: {
+        name: "Yazdırılabilir geometrik cisim açınımları",
+        description:
+          "Kâğıttan küp, düzgün dörtyüzlü, düzgün sekizyüzlü, kare piramit veya üçgen prizma yapın. Katlama çizgili A4 ya da US Letter PDF'sine yapıştırma payları ekleyebilirsiniz.",
+      },
+      vi: {
+        name: "Mẫu hình khai triển khối đa diện để in",
+        description:
+          "Làm mô hình giấy của hình lập phương, tứ diện đều, bát diện đều, hình chóp đáy vuông hoặc lăng trụ tam giác. Tải PDF khổ A4 hoặc US Letter có đường gấp và tùy chọn thêm tai dán.",
+      },
+      "zh-CN": {
+        name: "可打印立体图形展开图",
+        description:
+          "制作正方体、正四面体、正八面体、四棱锥或三棱柱纸模型。下载带折线的 A4 或美式 Letter 尺寸 PDF，可选添加粘贴片。",
+      },
+      "zh-TW": {
+        name: "可列印的立體圖形展開圖",
+        description:
+          "製作正方體、正四面體、正八面體、四角錐或三角柱紙模型。下載附有摺線的 A4 或美規 Letter 尺寸 PDF，也可加上黏貼片。",
+      },
+    },
+    relatedTools: [
+      "cone-template-generator",
+      "printable-protractor",
+      "printable-circle-templates",
+      "dynamic-geometry",
     ],
   },
   "printable-circle-templates": {

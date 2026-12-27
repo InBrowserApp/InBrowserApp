@@ -5219,6 +5219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Mẫu hình khai triển khối đa diện để in",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "Mẫu hình tròn để in",
     slug: "printable-circle-templates",
   },

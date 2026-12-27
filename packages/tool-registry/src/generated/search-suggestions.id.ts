@@ -5219,6 +5219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Jaring-Jaring Bangun Ruang Siap Cetak",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "Templat Lingkaran Siap Cetak",
     slug: "printable-circle-templates",
   },

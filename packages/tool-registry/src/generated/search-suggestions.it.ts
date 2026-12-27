@@ -5219,6 +5219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Sviluppi dei solidi da stampare",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "Sagome di cerchi da stampare",
     slug: "printable-circle-templates",
   },

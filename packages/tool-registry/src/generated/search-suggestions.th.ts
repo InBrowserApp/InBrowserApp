@@ -5219,6 +5219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "รูปคลี่เรขาคณิตสามมิติสำหรับพิมพ์",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "แม่แบบวงกลมสำหรับพิมพ์",
     slug: "printable-circle-templates",
   },
