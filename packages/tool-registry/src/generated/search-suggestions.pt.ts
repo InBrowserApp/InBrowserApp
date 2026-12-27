@@ -3868,6 +3868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-to-pdf-converter",
   },
   {
+    category: "developer",
+    name: "Conversor de Markdown para Slack mrkdwn",
+    slug: "markdown-to-slack",
+  },
+  {
     category: "text",
     name: "Conversor de Markdown para texto simples",
     slug: "markdown-to-text-converter",

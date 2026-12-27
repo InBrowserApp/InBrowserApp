@@ -1,0 +1,20 @@
+{
+  "input": "Markdown",
+  "placeholder": "Incolla qui il testo Markdown",
+  "example": "Esempio",
+  "sample": "# Programma della gita\n\nCi vediamo **venerdì** al [museo](https://example.org/map).\n\n- [x] Prenotare i biglietti\n- [ ] Preparare il pranzo al sacco",
+  "clear": "Cancella",
+  "output": "Risultato Slack",
+  "section": "Sezione JSON",
+  "empty": "Qui apparirà il testo convertito",
+  "none": "Nessun testo del messaggio trovato.",
+  "working": "Conversione in corso…",
+  "error": "Impossibile convertire il testo Markdown. Prova con una sezione più breve.",
+  "large": "Usa al massimo 50.000 caratteri Markdown.",
+  "length": "Caratteri mrkdwn",
+  "over": "Una sezione ammette 3.000 caratteri. Accorcia il messaggio o passa a mrkdwn per copiare il testo completo.",
+  "hint": "Per app e webhook Slack. Non viene inviato nulla a Slack.",
+  "copy": "Copia testo",
+  "copied": "Copiato",
+  "copyFailed": "Impossibile copiare"
+}

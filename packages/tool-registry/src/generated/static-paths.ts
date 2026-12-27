@@ -71118,6 +71118,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "markdown-to-slack",
+    language: "ar",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "de",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "en",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "es",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "fr",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "he",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "hi",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "id",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "it",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "ja",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "ko",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "ms",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "nl",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "no",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "pl",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "pt",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "ru",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "sv",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "th",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "tr",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "vi",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "zh-CN",
+  },
+  {
+    slug: "markdown-to-slack",
+    language: "zh-TW",
+  },
+  {
     slug: "markdown-to-text-converter",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera Markdown till Slack mrkdwn",
+  "description": "Konvertera Markdown-länkar, listor, rubriker och kod till Slack mrkdwn för appar och webhooks. Kopiera texten eller en Block Kit-sektion som JSON och kontrollera längden."
+}

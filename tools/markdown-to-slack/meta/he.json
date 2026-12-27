@@ -1,0 +1,4 @@
+{
+  "name": "ממיר Markdown ל־Slack mrkdwn",
+  "description": "המרת קישורים, רשימות, כותרות וקוד מ־Markdown ל־Slack mrkdwn עבור אפליקציות ו־webhooks. אפשר להעתיק את הטקסט או מקטע Block Kit כ־JSON ולבדוק את אורכו."
+}

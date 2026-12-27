@@ -1,0 +1,4 @@
+{
+  "name": "Penukar Markdown kepada Slack mrkdwn",
+  "description": "Tukar pautan, senarai, tajuk dan kod Markdown kepada Slack mrkdwn untuk aplikasi dan webhook. Salin teks atau JSON Block Kit section dan semak panjangnya."
+}

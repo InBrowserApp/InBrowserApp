@@ -1,0 +1,20 @@
+{
+  "input": "Markdown",
+  "example": "تجربة مثال",
+  "sample": "# خطة الرحلة\n\nنلتقي يوم **الجمعة** أمام [المتحف](https://example.org/map).\n\n- [x] حجز التذاكر\n- [ ] تجهيز وجبة الغداء",
+  "clear": "مسح",
+  "working": "جارٍ التحويل…",
+  "error": "تعذّر تحويل نص Markdown. جرّب تحويل جزء أقصر.",
+  "copy": "نسخ النص",
+  "copied": "تم النسخ",
+  "copyFailed": "تعذّر النسخ",
+  "placeholder": "ألصق Markdown هنا",
+  "output": "مخرجات Slack",
+  "section": "قسم JSON",
+  "empty": "سيظهر النص المحوّل هنا",
+  "none": "لم يُعثر على نص رسالة.",
+  "large": "استخدم 50,000 محرف Markdown كحد أقصى.",
+  "length": "محارف mrkdwn",
+  "over": "يسمح القسم بـ 3,000 محرف. اختصر الرسالة أو اختر mrkdwn لنسخ النص كاملًا.",
+  "hint": "لتطبيقات Slack وwebhooks. لا يُرسل أي شيء إلى Slack."
+}

@@ -1,0 +1,20 @@
+{
+  "input": "Markdown",
+  "placeholder": "貼上 Markdown",
+  "example": "試用範例",
+  "sample": "# 出遊計畫\n\n集合時間是**星期五**，地點在[博物館](https://example.org/map)。\n\n- [x] 訂門票\n- [ ] 準備午餐",
+  "clear": "清除",
+  "output": "Slack 輸出",
+  "section": "Section JSON",
+  "empty": "轉換後的文字會顯示在這裡",
+  "none": "找不到訊息文字。",
+  "working": "正在轉換…",
+  "error": "無法轉換這段 Markdown。請選取較短的段落再試一次。",
+  "large": "Markdown 最多允許 50,000 個字元。",
+  "length": "mrkdwn 字元數",
+  "over": "section 最多允許 3,000 個字元。請縮短訊息，或切換至 mrkdwn 以複製完整文字。",
+  "hint": "適用於 Slack 應用程式與 Webhook。不會傳送任何內容至 Slack。",
+  "copy": "複製文字",
+  "copied": "已複製",
+  "copyFailed": "無法複製"
+}

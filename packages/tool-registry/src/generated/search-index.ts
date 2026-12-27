@@ -100568,6 +100568,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "markdown-to-slack",
+    category: "developer",
+    secondaryCategories: ["text"],
+    icon: "messages-square",
+    tags: [
+      "Markdown to Slack",
+      "Slack mrkdwn",
+      "Block Kit",
+      "section block JSON",
+      "Slack webhook",
+      "GitHub release notes",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل Markdown إلى Slack mrkdwn",
+        description:
+          "حوّل روابط Markdown وقوائمه وعناوينه وشيفرته إلى Slack mrkdwn للتطبيقات وwebhooks. انسخ النص أو قسم Block Kit بصيغة JSON وتحقق من طوله.",
+      },
+      de: {
+        name: "Markdown in Slack mrkdwn umwandeln",
+        description:
+          "Wandle Markdown-Links, Listen, Überschriften und Code für Apps und Webhooks in Slack mrkdwn um. Kopiere den Text oder einen Block Kit-Abschnitt als JSON und prüfe seine Länge.",
+      },
+      en: {
+        name: "Markdown to Slack mrkdwn Converter",
+        description:
+          "Convert Markdown links, lists, headings and code to Slack mrkdwn for apps and webhooks. Copy the text or a Block Kit section as JSON and check its length.",
+      },
+      es: {
+        name: "Convertidor de Markdown a Slack mrkdwn",
+        description:
+          "Convierte enlaces, listas, títulos y código Markdown a Slack mrkdwn para aplicaciones y webhooks. Copia el texto o una sección de Block Kit como JSON y comprueba su longitud.",
+      },
+      fr: {
+        name: "Convertisseur Markdown vers Slack mrkdwn",
+        description:
+          "Convertissez les liens, listes, titres et blocs de code Markdown en Slack mrkdwn pour les applications et webhooks. Copiez le texte ou une section Block Kit en JSON et vérifiez sa longueur.",
+      },
+      he: {
+        name: "ממיר Markdown ל־Slack mrkdwn",
+        description:
+          "המרת קישורים, רשימות, כותרות וקוד מ־Markdown ל־Slack mrkdwn עבור אפליקציות ו־webhooks. אפשר להעתיק את הטקסט או מקטע Block Kit כ־JSON ולבדוק את אורכו.",
+      },
+      hi: {
+        name: "Markdown से Slack mrkdwn कन्वर्टर",
+        description:
+          "ऐप और webhook के लिए Markdown लिंक, सूचियाँ, शीर्षक और कोड को Slack mrkdwn में बदलें। टेक्स्ट या Block Kit सेक्शन को JSON के रूप में कॉपी करें और उसकी लंबाई जाँचें।",
+      },
+      id: {
+        name: "Konverter Markdown ke Slack mrkdwn",
+        description:
+          "Konversi tautan, daftar, judul, dan kode Markdown ke Slack mrkdwn untuk aplikasi dan webhook. Salin teks atau JSON Block Kit section dan periksa panjangnya.",
+      },
+      it: {
+        name: "Convertitore da Markdown a Slack mrkdwn",
+        description:
+          "Converti link, elenchi, titoli e codice Markdown in Slack mrkdwn per app e webhook. Copia il testo o una sezione Block Kit come JSON e controllane la lunghezza.",
+      },
+      ja: {
+        name: "Markdown から Slack mrkdwn への変換",
+        description:
+          "Markdown のリンク、リスト、見出し、コードをアプリや Webhook 向けの Slack mrkdwn に変換します。テキストまたは Block Kit section の JSON をコピーし、長さを確認できます。",
+      },
+      ko: {
+        name: "Markdown을 Slack mrkdwn으로 변환",
+        description:
+          "Markdown 링크, 목록, 제목과 코드를 앱과 Webhook용 Slack mrkdwn으로 변환합니다. 텍스트 또는 Block Kit section JSON을 복사하고 길이를 확인하세요.",
+      },
+      ms: {
+        name: "Penukar Markdown kepada Slack mrkdwn",
+        description:
+          "Tukar pautan, senarai, tajuk dan kod Markdown kepada Slack mrkdwn untuk aplikasi dan webhook. Salin teks atau JSON Block Kit section dan semak panjangnya.",
+      },
+      nl: {
+        name: "Markdown naar Slack mrkdwn converteren",
+        description:
+          "Zet Markdown-links, lijsten, koppen en code om naar Slack mrkdwn voor apps en webhooks. Kopieer de tekst of een Block Kit-sectie als JSON en controleer de lengte.",
+      },
+      no: {
+        name: "Markdown til Slack mrkdwn-konverterer",
+        description:
+          "Konverter Markdown-lenker, lister, overskrifter og kode til Slack mrkdwn for apper og webhooks. Kopier teksten eller en Block Kit-seksjon som JSON og sjekk lengden.",
+      },
+      pl: {
+        name: "Konwerter Markdown na Slack mrkdwn",
+        description:
+          "Konwertuj linki, listy, nagłówki i kod Markdown na Slack mrkdwn dla aplikacji i webhooków. Skopiuj tekst lub sekcję Block Kit jako JSON i sprawdź długość.",
+      },
+      pt: {
+        name: "Conversor de Markdown para Slack mrkdwn",
+        description:
+          "Converta links, listas, títulos e código Markdown em Slack mrkdwn para apps e webhooks. Copie o texto ou uma seção do Block Kit como JSON e confira o comprimento.",
+      },
+      ru: {
+        name: "Конвертер Markdown в Slack mrkdwn",
+        description:
+          "Преобразуйте ссылки, списки, заголовки и код Markdown в Slack mrkdwn для приложений и вебхуков. Скопируйте текст или секцию Block Kit в формате JSON и проверьте длину.",
+      },
+      sv: {
+        name: "Konvertera Markdown till Slack mrkdwn",
+        description:
+          "Konvertera Markdown-länkar, listor, rubriker och kod till Slack mrkdwn för appar och webhooks. Kopiera texten eller en Block Kit-sektion som JSON och kontrollera längden.",
+      },
+      th: {
+        name: "ตัวแปลง Markdown เป็น Slack mrkdwn",
+        description:
+          "แปลงลิงก์ รายการ หัวข้อ และโค้ด Markdown เป็น Slack mrkdwn สำหรับแอปและ webhook คัดลอกข้อความหรือ JSON ของ Block Kit section และตรวจสอบความยาว",
+      },
+      tr: {
+        name: "Markdown’dan Slack mrkdwn’a dönüştürücü",
+        description:
+          "Markdown bağlantılarını, listelerini, başlıklarını ve kodunu uygulamalar ve webhook’lar için Slack mrkdwn biçimine dönüştürün. Metni veya Block Kit bölümünü JSON olarak kopyalayın ve uzunluğunu kontrol edin.",
+      },
+      vi: {
+        name: "Chuyển Markdown sang Slack mrkdwn",
+        description:
+          "Chuyển liên kết, danh sách, tiêu đề và mã Markdown sang Slack mrkdwn cho ứng dụng và webhook. Sao chép văn bản hoặc JSON của một Block Kit section và kiểm tra độ dài.",
+      },
+      "zh-CN": {
+        name: "Markdown 转 Slack mrkdwn 转换器",
+        description:
+          "将 Markdown 链接、列表、标题和代码转换为适用于应用和 Webhook 的 Slack mrkdwn。复制文本或 Block Kit section 的 JSON，并检查长度。",
+      },
+      "zh-TW": {
+        name: "Markdown 轉 Slack mrkdwn 轉換器",
+        description:
+          "將 Markdown 連結、清單、標題和程式碼轉換為適用於應用程式與 Webhook 的 Slack mrkdwn。複製文字或 Block Kit section 的 JSON，並檢查長度。",
+      },
+    },
+  },
+  {
     slug: "markdown-to-text-converter",
     category: "text",
     secondaryCategories: ["document"],

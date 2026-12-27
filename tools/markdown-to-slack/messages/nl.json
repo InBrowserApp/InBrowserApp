@@ -1,0 +1,20 @@
+{
+  "input": "Markdown",
+  "placeholder": "Plak hier Markdown",
+  "example": "Voorbeeld laden",
+  "sample": "# Dagje uit\n\nWe spreken **vrijdag** af bij het [museum](https://example.org/map).\n\n- [x] Kaartjes boeken\n- [ ] Lunch inpakken",
+  "clear": "Wissen",
+  "output": "Slack-uitvoer",
+  "section": "Sectie-JSON",
+  "empty": "Hier verschijnt de omgezette tekst",
+  "none": "Geen berichttekst gevonden.",
+  "working": "Bezig met omzetten…",
+  "error": "De Markdown kon niet worden omgezet. Probeer een korter stuk tekst.",
+  "large": "Gebruik maximaal 50.000 Markdown-tekens.",
+  "length": "mrkdwn-tekens",
+  "over": "Een sectie staat 3.000 tekens toe. Kort het bericht in of kies mrkdwn om de volledige tekst te kopiëren.",
+  "hint": "Voor Slack-apps en webhooks. Er wordt niets naar Slack verzonden.",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}
