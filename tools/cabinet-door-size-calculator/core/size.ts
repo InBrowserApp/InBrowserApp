@@ -2,8 +2,7 @@ import {
   addFractions,
   subtractFractions,
   multiplyFractions,
-  parseUnsignedQuantity,
-  reduceFraction,
+  parseRecipeQuantity as measurement,
   formatRecipeQuantity,
   fraction,
   type Fraction,
@@ -21,14 +20,6 @@ export const example = {
   },
 }
 export type Field = keyof typeof example.mm
-
-function measurement(text: string, lang: string) {
-  if (text.length > 24) return
-  const parsed = parseUnsignedQuantity(text, lang)
-  if (parsed.kind === "valid" && parsed.value.numerator > 0n)
-    return reduceFraction(parsed.value)
-  return undefined
-}
 
 export function calculate(
   input: Record<Field, string>,
@@ -56,8 +47,18 @@ export function calculate(
   const both = multiplyFractions(allowance, fraction(2n, 1n))
   const span = subtractFractions(adjust(width, both), gap)
   const h = adjust(height, both)
-  if (span.numerator <= 0n || h.numerator <= 0n)
-    return { error: "tooSmall" } as const
+  const narrow = span.numerator <= 0n
+  const short = h.numerator <= 0n
+  if (narrow || short)
+    return {
+      error: "tooSmall",
+      invalid: [
+        narrow && "width",
+        short && "height",
+        inset && "clearance",
+        narrow && pair && "gap",
+      ],
+    } as const
   return {
     width: pair ? multiplyFractions(span, fraction(1n, 2n)) : span,
     height: h,

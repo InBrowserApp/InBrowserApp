@@ -15,7 +15,15 @@ test("keeps separate unit inputs, hides irrelevant gaps and recovers from an inv
   choose(m.inset)
   screen.getByText("297 × 716 mm")
   fill(m.gap, "600")
-  screen.getByText(m.tooSmall)
+  const error = screen.getByText(m.tooSmall)
+  for (const name of [m.width, m.gap, m.clearance]) {
+    const input = screen.getByLabelText(name)
+    expect(input.getAttribute("aria-invalid")).toBe("true")
+    expect(input.getAttribute("aria-describedby")).toBe(error.parentElement!.id)
+  }
+  expect(screen.getByLabelText(m.height).getAttribute("aria-invalid")).toBe(
+    "false"
+  )
   expect(screen.queryByText(m.copy)).toBeNull()
   choose(m.single)
   screen.getByText("596 × 716 mm")

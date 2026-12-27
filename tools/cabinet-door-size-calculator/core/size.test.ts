@@ -1,5 +1,5 @@
 import { expect, test } from "vitest"
-import { fraction } from "@workspace/fraction-math"
+import { fraction, recipeQuantityLimit } from "@workspace/fraction-math"
 import { calculate, dimensions, example } from "./size"
 
 test("subtracts one center gap before splitting the finished span", () => {
@@ -38,7 +38,7 @@ test("handles mixed numbers and localized decimals exactly", () => {
 })
 test("rejects missing measurements, zero gaps and unusable clearances", () => {
   for (const patch of [
-    { width: "1".repeat(25) },
+    { width: "1".repeat(recipeQuantityLimit + 1) },
     { height: "" },
     { clearance: "-1" },
     { gap: "0" },
@@ -53,4 +53,11 @@ test("rejects missing measurements, zero gaps and unusable clearances", () => {
       "tooSmall"
     )
   }
+})
+
+test("associates errors only with the dimensions that do not fit", () => {
+  const narrow = calculate({ ...example.inch, gap: "25" }, true, false, "en")
+  expect(narrow.invalid?.filter(Boolean)).toEqual(["width", "gap"])
+  const short = calculate({ ...example.mm, height: "4" }, false, true, "en")
+  expect(short.invalid?.filter(Boolean)).toEqual(["height", "clearance"])
 })

@@ -138,7 +138,7 @@ export default function CabinetDoorSizeCalculator({
     : dimensions(result.width, result.height, unit, lang)
   const message = useId()
   function field(k: Field) {
-    const bad = result.invalid?.includes(k)
+    const bad = result.invalid?.some((field) => field === k)
     return (
       <label
         key={k}
@@ -170,7 +170,15 @@ export default function CabinetDoorSizeCalculator({
       </label>
     )
   }
-  const qty = pair ? 2 : 1
+  const quantity = m.quantity + " · " + (pair ? 2 : 1)
+  const copyText = values
+    ? [
+        inset ? m.inset : m.overlay,
+        quantity,
+        m.order,
+        "\u2066" + values.size + "\u2069",
+      ].join("\n")
+    : ""
   return (
     <div
       data-tool="cabinet-door-size-calculator"
@@ -239,25 +247,18 @@ export default function CabinetDoorSizeCalculator({
               >
                 {values.other}
               </bdi>
-              <span className="mt-2 text-sm font-medium">
-                {m.quantity} · {qty}
-              </span>
+              <span className="mt-2 text-sm font-medium">{quantity}</span>
             </div>
           ) : (
             <p className="text-sm text-destructive">{m[result.error!]}</p>
           )}
         </div>
-        {values && (
+        {copyText && (
           <ToolCopyButton
-            key={values.size + qty + inset}
+            key={copyText}
             className={button}
             variant="default"
-            value={[
-              inset ? m.inset : m.overlay,
-              m.quantity + " · " + qty,
-              m.order,
-              "\u2066" + values.size + "\u2069",
-            ].join("\n")}
+            value={copyText}
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}
