@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choisir un fichier de favoris",
+  "changeFile": "Changer de fichier",
+  "dropHint": "Déposez ici le fichier HTML de vos favoris",
+  "privacy": "Le fichier reste dans votre navigateur. Aucun lien ni aucune icône ne sont chargés.",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "download": "Télécharger le CSV",
+  "busy": "Lecture des favoris…",
+  "error": "Fichier illisible. Exportez les favoris en HTML avec l’encodage UTF-8 et réessayez.",
+  "large": "Le fichier dépasse 20 Mio ou la liste avec les chemins est trop volumineuse. Essayez un export plus petit.",
+  "empty": "Aucun favori compatible. Choisissez un export HTML de votre navigateur contenant des liens HTTP ou HTTPS.",
+  "total": "Favoris",
+  "skipped": "Liens ignorés",
+  "preview": "L’aperçu affiche les 50 premiers favoris. Le CSV contient tous les favoris retenus.",
+  "folder": "Dossier",
+  "title": "Titre",
+  "added": "Date d’ajout (UTC)",
+  "sampleFolder": "À lire",
+  "sampleChild": "Standards du Web"
+}

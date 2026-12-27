@@ -1,0 +1,4 @@
+{
+  "name": "書籤轉 CSV 工具",
+  "description": "將 Chrome、Edge 或 Firefox 的書籤 HTML 轉成 CSV，保留標題、網址、巢狀資料夾路徑及加入日期，並在本機預覽。"
+}

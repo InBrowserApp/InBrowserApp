@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Yer imleri dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Yer imleri HTML dosyasını buraya bırakın",
+  "privacy": "Dosyanız bu tarayıcıda kalır. Bağlantılar ve simgeler açılmaz.",
+  "example": "Örneği deneyin",
+  "clear": "Temizle",
+  "download": "CSV indir",
+  "busy": "Yer imleri okunuyor…",
+  "error": "Dosya okunamadı. Yer imlerini UTF-8 HTML olarak dışa aktarıp tekrar deneyin.",
+  "large": "Dosya 20 MiB sınırını aşıyor veya genişletilmiş liste çok büyük. Daha küçük bir dışa aktarma deneyin.",
+  "empty": "Desteklenen web yer imi bulunamadı. HTTP veya HTTPS bağlantıları içeren bir tarayıcı yer imleri HTML dışa aktarımı seçin.",
+  "total": "Yer imleri",
+  "skipped": "Atlanan bağlantılar",
+  "preview": "İlk 50 yer imi gösteriliyor. CSV kabul edilen tüm yer imlerini içerir.",
+  "folder": "Klasör",
+  "title": "Başlık",
+  "added": "Eklenme tarihi (UTC)",
+  "sampleFolder": "Okuma",
+  "sampleChild": "Web standartları"
+}

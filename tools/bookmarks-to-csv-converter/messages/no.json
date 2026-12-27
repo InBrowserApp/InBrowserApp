@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Velg bokmerkefil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Slipp en HTML-fil med bokmerker her",
+  "privacy": "Filen blir i nettleseren. Lenker og ikoner åpnes aldri.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "download": "Last ned CSV",
+  "busy": "Leser bokmerker…",
+  "error": "Kunne ikke lese filen. Eksporter bokmerkene som UTF-8-HTML og prøv igjen.",
+  "large": "Filen overstiger 20 MiB eller den utvidede listen er for stor. Prøv en mindre eksport.",
+  "empty": "Fant ingen støttede nettbokmerker. Velg en HTML-eksport fra nettleseren med HTTP- eller HTTPS-lenker.",
+  "total": "Bokmerker",
+  "skipped": "Lenker hoppet over",
+  "preview": "Viser de første 50 bokmerkene. CSV-filen inneholder alle godkjente bokmerker.",
+  "folder": "Mappe",
+  "title": "Tittel",
+  "added": "Lagt til (UTC)",
+  "sampleFolder": "Lesing",
+  "sampleChild": "Nettstandarder"
+}

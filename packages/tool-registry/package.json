@@ -155,6 +155,7 @@
     "@tool/bolt-circle-calculator": "workspace:*",
     "@tool/bond-yield-calculator": "workspace:*",
     "@tool/bookmarks-html-generator": "workspace:*",
+    "@tool/bookmarks-to-csv-converter": "workspace:*",
     "@tool/borehole-log-generator": "workspace:*",
     "@tool/bowling-score-calculator": "workspace:*",
     "@tool/box-plot-maker": "workspace:*",

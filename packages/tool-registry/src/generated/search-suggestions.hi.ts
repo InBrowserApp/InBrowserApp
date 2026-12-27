@@ -743,6 +743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bookmarks-html-generator",
   },
   {
+    category: "web",
+    name: "बुकमार्क से CSV कन्वर्टर",
+    slug: "bookmarks-to-csv-converter",
+  },
+  {
     category: "geo",
     name: "बोरहोल लॉग जनरेटर",
     slug: "borehole-log-generator",

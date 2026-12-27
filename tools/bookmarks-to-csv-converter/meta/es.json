@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de marcadores a CSV",
+  "description": "Convierte un archivo HTML de marcadores de Chrome, Edge o Firefox a CSV. Conserva títulos, URL, rutas de carpetas anidadas y fechas de adición. Previsualiza el resultado localmente antes de descargar."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "북마크 CSV 변환기",
+  "description": "Chrome, Edge, Firefox의 북마크 HTML을 CSV로 변환하고 제목, URL, 중첩 폴더 경로와 추가 날짜를 기기에서 미리 확인하세요."
+}

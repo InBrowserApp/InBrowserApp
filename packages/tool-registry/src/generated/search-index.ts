@@ -19356,6 +19356,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "bookmarks-to-csv-converter",
+    category: "web",
+    secondaryCategories: ["spreadsheet"],
+    icon: "bookmark",
+    tags: [
+      "bookmarks to CSV",
+      "favorites to Excel",
+      "Chrome bookmarks",
+      "Firefox bookmarks",
+      "Edge favorites",
+      "Netscape bookmarks HTML",
+      "folder paths",
+    ],
+    locales: {
+      ar: {
+        name: "محول الإشارات المرجعية إلى CSV",
+        description:
+          "حوّل ملف HTML للإشارات المرجعية من Chrome أو Edge أو Firefox إلى CSV مع الاحتفاظ بالعناوين والروابط ومسارات المجلدات المتداخلة وتواريخ الإضافة. عاين النتائج محليًا قبل التنزيل.",
+      },
+      de: {
+        name: "Lesezeichen in CSV umwandeln",
+        description:
+          "Wandle HTML-Lesezeichen aus Chrome, Edge oder Firefox in CSV um. Prüfe Titel, URLs, Ordnerpfade und das Hinzufügedatum vor dem Download direkt im Browser.",
+      },
+      en: {
+        name: "Bookmarks to CSV Converter",
+        description:
+          "Convert a Chrome, Edge or Firefox bookmarks HTML file to CSV. Keep titles, URLs, nested folder paths and dates added. Preview the results locally before downloading.",
+      },
+      es: {
+        name: "Conversor de marcadores a CSV",
+        description:
+          "Convierte un archivo HTML de marcadores de Chrome, Edge o Firefox a CSV. Conserva títulos, URL, rutas de carpetas anidadas y fechas de adición. Previsualiza el resultado localmente antes de descargar.",
+      },
+      fr: {
+        name: "Convertir des favoris en CSV",
+        description:
+          "Transformez les favoris HTML de Chrome, Edge ou Firefox en CSV. Vérifiez les titres, URL, chemins des dossiers et dates d’ajout dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר סימניות ל-CSV",
+        description:
+          "המרת קובץ HTML של סימניות Chrome, Edge או Firefox ל-CSV, תוך שמירת כותרות, כתובות, נתיבי תיקיות ותאריכי הוספה. אפשר לצפות בתוצאה מקומית לפני ההורדה.",
+      },
+      hi: {
+        name: "बुकमार्क से CSV कन्वर्टर",
+        description:
+          "Chrome, Edge या Firefox की बुकमार्क HTML फ़ाइल को CSV में बदलें। शीर्षक, URL, नेस्टेड फ़ोल्डर पथ और जोड़ने की तारीखें रखें। डाउनलोड से पहले स्थानीय पूर्वावलोकन देखें।",
+      },
+      id: {
+        name: "Konverter Bookmark ke CSV",
+        description:
+          "Ubah HTML bookmark Chrome, Edge, atau Firefox menjadi CSV dengan judul, URL, jalur folder bertingkat, dan tanggal ditambahkan.",
+      },
+      it: {
+        name: "Convertitore segnalibri in CSV",
+        description:
+          "Converti un file HTML di segnalibri di Chrome, Edge o Firefox in CSV. Conserva titoli, URL, percorsi di cartelle annidate e date di aggiunta. Controlla l’anteprima locale prima del download.",
+      },
+      ja: {
+        name: "ブックマークCSV変換ツール",
+        description:
+          "Chrome、Edge、FirefoxのブックマークHTMLをCSVに変換。タイトル、URL、階層フォルダー、追加日を端末内で確認できます。",
+      },
+      ko: {
+        name: "북마크 CSV 변환기",
+        description:
+          "Chrome, Edge, Firefox의 북마크 HTML을 CSV로 변환하고 제목, URL, 중첩 폴더 경로와 추가 날짜를 기기에서 미리 확인하세요.",
+      },
+      ms: {
+        name: "Penukar Penanda Halaman kepada CSV",
+        description:
+          "Tukarkan HTML penanda halaman Chrome, Edge atau Firefox kepada CSV dengan tajuk, URL, laluan folder bersarang dan tarikh ditambah.",
+      },
+      nl: {
+        name: "Bladwijzers naar CSV",
+        description:
+          "Converteer een HTML-bestand met bladwijzers uit Chrome, Edge of Firefox naar CSV. Behoud titels, URL’s, geneste mappaden en datums. Bekijk het resultaat lokaal vóór het downloaden.",
+      },
+      no: {
+        name: "Bokmerker til CSV",
+        description:
+          "Konverter en HTML-fil med bokmerker fra Chrome, Edge eller Firefox til CSV. Behold titler, URL-er, undermapper og datoer. Forhåndsvis lokalt før nedlasting.",
+      },
+      pl: {
+        name: "Konwerter zakładek na CSV",
+        description:
+          "Przekształć plik HTML zakładek Chrome, Edge lub Firefoksa w CSV. Zachowaj tytuły, adresy URL, ścieżki folderów i daty dodania. Przed pobraniem sprawdź wynik lokalnie.",
+      },
+      pt: {
+        name: "Conversor de favoritos para CSV",
+        description:
+          "Converta um arquivo HTML de favoritos do Chrome, Edge ou Firefox em CSV. Mantenha títulos, URLs, caminhos de pastas aninhadas e datas de adição. Confira a prévia localmente antes de baixar.",
+      },
+      ru: {
+        name: "Конвертер закладок в CSV",
+        description:
+          "Преобразуйте HTML-файл закладок Chrome, Edge или Firefox в CSV, сохранив названия, URL, вложенные папки и даты добавления. Просмотрите результат локально перед скачиванием.",
+      },
+      sv: {
+        name: "Bokmärken till CSV",
+        description:
+          "Konvertera en HTML-fil med bokmärken från Chrome, Edge eller Firefox till CSV. Behåll titlar, URL:er, undermappar och datum. Förhandsgranska lokalt före nedladdning.",
+      },
+      th: {
+        name: "แปลงบุ๊กมาร์กเป็น CSV",
+        description:
+          "แปลงไฟล์ HTML บุ๊กมาร์กจาก Chrome, Edge หรือ Firefox เป็น CSV โดยเก็บชื่อ URL เส้นทางโฟลเดอร์และวันที่เพิ่ม",
+      },
+      tr: {
+        name: "Yer İmlerini CSV’ye Dönüştür",
+        description:
+          "Chrome, Edge veya Firefox yer imleri HTML dosyasını CSV’ye dönüştürün. Başlıkları, URL’leri, iç içe klasör yollarını ve eklenme tarihlerini koruyun; indirmeden önce yerel olarak önizleyin.",
+      },
+      vi: {
+        name: "Chuyển dấu trang sang CSV",
+        description:
+          "Chuyển tệp HTML dấu trang của Chrome, Edge hoặc Firefox sang CSV, giữ tiêu đề, URL, đường dẫn thư mục lồng nhau và ngày thêm.",
+      },
+      "zh-CN": {
+        name: "浏览器书签转 CSV",
+        description:
+          "将 Chrome、Edge 或 Firefox 导出的书签 HTML 文件转换为 CSV 表格，保留标题、网址、多级文件夹路径和添加时间。在浏览器本地预览并下载。",
+      },
+      "zh-TW": {
+        name: "書籤轉 CSV 工具",
+        description:
+          "將 Chrome、Edge 或 Firefox 的書籤 HTML 轉成 CSV，保留標題、網址、巢狀資料夾路徑及加入日期，並在本機預覽。",
+      },
+    },
+  },
+  {
     slug: "borehole-log-generator",
     category: "geo",
     icon: "layers",

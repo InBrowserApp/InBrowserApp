@@ -743,6 +743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bookmarks-html-generator",
   },
   {
+    category: "web",
+    name: "書籤轉 CSV 工具",
+    slug: "bookmarks-to-csv-converter",
+  },
+  {
     category: "geo",
     name: "鑽孔柱狀圖產生器",
     slug: "borehole-log-generator",

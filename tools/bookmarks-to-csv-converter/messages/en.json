@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choose bookmarks file",
+  "changeFile": "Change file",
+  "dropHint": "Drop a bookmarks HTML file here",
+  "privacy": "Your file stays in this browser. Links and icons are never opened.",
+  "example": "Try an example",
+  "clear": "Clear",
+  "download": "Download CSV",
+  "busy": "Reading bookmarks…",
+  "error": "Could not read this file. Export your bookmarks as UTF-8 HTML and try again.",
+  "large": "The file exceeds 20 MiB or the expanded list is too large. Try a smaller export.",
+  "empty": "No supported web bookmarks found. Choose a browser bookmarks HTML export with HTTP or HTTPS links.",
+  "total": "Bookmarks",
+  "skipped": "Skipped links",
+  "preview": "Showing the first 50 bookmarks. The CSV includes all accepted bookmarks.",
+  "folder": "Folder",
+  "title": "Title",
+  "added": "Date added (UTC)",
+  "sampleFolder": "Reading",
+  "sampleChild": "Web standards"
+}

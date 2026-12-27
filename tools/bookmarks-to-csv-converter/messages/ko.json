@@ -1,0 +1,21 @@
+{
+  "chooseFile": "북마크 파일 선택",
+  "changeFile": "파일 변경",
+  "dropHint": "북마크 HTML 파일을 여기에 놓으세요",
+  "privacy": "파일은 이 브라우저에 남습니다. 링크와 아이콘은 열지 않습니다.",
+  "example": "예시 사용",
+  "clear": "지우기",
+  "download": "CSV 다운로드",
+  "busy": "북마크 읽는 중…",
+  "error": "파일을 읽을 수 없습니다. 북마크를 UTF-8 HTML로 내보낸 후 다시 시도하세요.",
+  "large": "파일이 20 MiB를 초과하거나 확장된 목록이 너무 큽니다. 더 작은 파일을 사용하세요.",
+  "empty": "지원되는 웹 북마크가 없습니다. HTTP 또는 HTTPS 링크가 있는 북마크 HTML 내보내기 파일을 선택하세요.",
+  "total": "북마크",
+  "skipped": "건너뛴 링크",
+  "preview": "처음 50개를 표시합니다. CSV에는 허용된 모든 북마크가 포함됩니다.",
+  "folder": "폴더",
+  "title": "제목",
+  "added": "추가 날짜 (UTC)",
+  "sampleFolder": "읽을거리",
+  "sampleChild": "웹 표준"
+}
