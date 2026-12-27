@@ -1,3 +1,4 @@
+import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { useRef, useState, useMemo } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
@@ -17,7 +18,7 @@ function CoverageList({
   lang,
   messages: m,
 }: Props & { report: Report }) {
-  const [gaps, setGaps] = useState(false)
+  const [filter, setFilter] = useState<"all" | "gaps">("all")
   const [query, setQuery] = useState("")
   const [page, setPage] = useState(0)
   const format = new Intl.NumberFormat(lang).format
@@ -32,14 +33,14 @@ function CoverageList({
     return value
   }
   const search = query.trim().toLowerCase()
-  const matches = useMemo(
-    () =>
-      report.files.filter(
-        (file) =>
-          (!gaps || file.missed) && file.path.toLowerCase().includes(search)
-      ),
-    [report, search, gaps]
-  )
+  const matches = useMemo(() => {
+    if (!search && filter === "all") return report.files
+    return report.files.filter(
+      (file) =>
+        (filter === "all" || file.missed) &&
+        (!search || file.path.toLowerCase().includes(search))
+    )
+  }, [report, search, filter])
   const list = useRef<HTMLUListElement>(null)
   function goToPage(next: number) {
     setPage(next)
@@ -74,10 +75,10 @@ function CoverageList({
           <Button
             key={key}
             className={action}
-            variant={(key === "gaps") === gaps ? "default" : "outline"}
-            aria-pressed={(key === "gaps") === gaps}
+            variant={filter === key ? "default" : "outline"}
+            aria-pressed={filter === key}
             onClick={() => {
-              setGaps(key === "gaps")
+              setFilter(key)
               setPage(0)
             }}
           >
@@ -135,15 +136,24 @@ function CoverageList({
                 <div className="grid grid-cols-1 items-center gap-x-3 gap-y-2 sm:grid-cols-[minmax(0,1fr)_auto]">
                   <div className="grid min-w-0 gap-1">
                     <span className="text-muted-foreground">{m.missed}</span>
-                    <bdi dir="ltr" className="justify-self-start font-mono">
-                      {file.missed.length > 240
-                        ? file.missed.slice(0, 240).replace(/, [^,]*$/, "…")
-                        : file.missed}
-                    </bdi>
+                    {file.missed.length > 240 ? (
+                      <Textarea
+                        readOnly
+                        dir="ltr"
+                        aria-label={m.missed + " · " + file.path}
+                        className="field-sizing-fixed h-28 font-mono"
+                        value={file.missed}
+                      />
+                    ) : (
+                      <bdi dir="ltr" className="justify-self-start font-mono">
+                        {file.missed}
+                      </bdi>
+                    )}
                   </div>
                   <ToolCopyButton
                     className={action}
                     value={file.missed}
+                    ariaLabel={m.copy + " · " + file.path}
                     copyLabel={m.copy}
                     copiedLabel={m.copied}
                     failedLabel={m.copyFailed}

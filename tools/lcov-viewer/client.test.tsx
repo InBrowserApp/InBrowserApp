@@ -18,7 +18,7 @@ test("merges repeated lines by exact path, compacts only adjacent misses and che
   const first =
     "# test\r\n  \r\nTN:one\r\nSF:C:\\a.ts\r\nVER:1\r\nDA:10,0,abc\r\nDA:6,0\r\nDA:5,0\r\nDA:2,1\r\nLF:4\r\nend_of_record\r\n"
   const second =
-    "KF:C:\\a.ts\nVER:1\nDA:10,1,abc\nDA:2,0\nDA:12,0\nend_of_record"
+    "KF:C:\\a.ts\nVER:1\nDA:10,1,abc\nDA:2,0\nDA:12,0\nMCDC:10,2,f,0,0,enable\nMCF:2\nMCH:1\nend_of_record"
   expect(await parse(first + second + "\nSF:unused\nend_of_record")).toEqual({
     covered: 2,
     total: 5,
@@ -33,11 +33,11 @@ test("rejects bad records, missing line data and oversized input", async () => {
   for (const bad of [
     "x",
     "SF: ",
-    "SF:x",
-    "SF:x\nSF:y",
-    "SF:x\nDA:1,-1",
-    "SF:x\nDA:0,1",
-    "SF:x\nDA:9999999999999999,1",
+    "SF:x\nDA:1,0",
+    "SF:x\nSF:y\nend_of_record",
+    "SF:x\nDA:1,-1\nend_of_record",
+    "SF:x\nDA:0,1\nend_of_record",
+    "SF:x\nDA:9999999999999999,1\nend_of_record",
   ]) {
     expect(await parse(bad)).toEqual({ error: "invalid" })
   }
@@ -68,7 +68,9 @@ test("filters, copies, pages, replaces and clears reports", async () => {
   fireEvent.click(screen.getByText(m.gaps))
   expect(screen.queryByText("src/format.ts")).toBeNull()
   expect(screen.getByText("8 / 12")).toBeTruthy()
-  fireEvent.click(screen.getAllByText(m.copy)[0]!)
+  fireEvent.click(
+    screen.getByRole("button", { name: m.copy + " · src/cart.ts" })
+  )
   await screen.findByText(m.copied)
   expect(writeText).toHaveBeenCalledWith("5-6, 9")
   const search = (value: string) =>
@@ -89,7 +91,11 @@ test("filters, copies, pages, replaces and clears reports", async () => {
   load("SF:a\n" + many(0) + "end_of_record\nSF:b\n" + many(1) + "end_of_record")
   await screen.findByText(/>0%/)
   expect(screen.getByText(/<100%/)).toBeTruthy()
-  expect(screen.getByText(/…$/)).toBeTruthy()
+  expect(
+    screen.getByRole<HTMLTextAreaElement>("textbox", {
+      name: m.missed + " · a",
+    }).value
+  ).toMatch(/40001$/)
   load(files(51))
   await screen.findByText("file0")
   const list = screen.getByRole("list")

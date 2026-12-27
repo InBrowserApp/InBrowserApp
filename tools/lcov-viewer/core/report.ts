@@ -70,7 +70,7 @@ export async function readReport(file: File): Promise<Result> {
       }
       source.hits.set(n, Number(match[2]) > 0 || source.hits.get(n) === true)
     } else if (
-      !/^(?:FN|FNL|FNA|FNDA|FNF|FNH|BRDA|BRF|BRH|MCDC|MCDCF|MCDCH|LF|LH):/.test(
+      !/^(?:FN|FNL|FNA|FNDA|FNF|FNH|BRDA|BRF|BRH|MCDC|MCF|MCH|LF|LH):/.test(
         line
       )
     )
