@@ -18,5 +18,5 @@
   "format": "Çıktı boyutu",
   "size": "Fotoğraf boyutu",
   "blur": "Arka plan bulanıklığı",
-  "same": "Fotoğraf çerçeveyi dolduruyor. Arka planı görmek için fotoğrafı küçültün."
+  "same": "Fotoğraf çerçeveyi dolduruyor. Kenarlarda arka planı görmek için fotoğrafı küçültün."
 }

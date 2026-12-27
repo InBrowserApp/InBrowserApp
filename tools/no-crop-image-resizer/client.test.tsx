@@ -24,6 +24,7 @@ vi.mock("@workspace/raster-image/browser-canvas", () => ({
 }))
 vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
 
+const put = vi.fn()
 const file = new File(["png"], "photo.png", { type: "image/png" })
 const source = {
   image: document.createElement("canvas"),
@@ -42,7 +43,7 @@ beforeEach(() => {
         canvas: this,
         fillRect: vi.fn(),
         drawImage: vi.fn(),
-        putImageData: vi.fn(),
+        putImageData: put,
         getImageData: () => ({ data: new Uint8ClampedArray(4) }),
       } as unknown as CanvasRenderingContext2D
     }
@@ -163,4 +164,18 @@ test("ignores a stale decode failure after another file has loaded", async () =>
   await screen.findByText(m.download)
   await act(async () => pending.reject(new Error("stale")))
   expect(screen.queryByRole("alert")).toBeNull()
+})
+test("reuses the backdrop only while its frame and blur stay the same", async () => {
+  setup()()
+  await screen.findByText(m.download)
+  fireEvent.change(screen.getByRole("slider", { name: m.size }), {
+    target: { value: 80 },
+  })
+  expect(put).toHaveBeenCalledOnce()
+  fireEvent.change(screen.getByRole("slider", { name: m.blur }), {
+    target: { value: 64 },
+  })
+  expect(put).toHaveBeenCalledTimes(2)
+  fireEvent.change(screen.getByRole("combobox"), { target: { value: "1" } })
+  expect(put).toHaveBeenCalledTimes(3)
 })

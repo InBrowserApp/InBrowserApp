@@ -18,5 +18,5 @@
   "format": "Taille de sortie",
   "size": "Taille de la photo",
   "blur": "Flou de l’arrière-plan",
-  "same": "La photo remplit ce cadre. Réduisez sa taille pour voir l’arrière-plan."
+  "same": "La photo remplit ce cadre. Réduisez sa taille pour voir l’arrière-plan sur les bords."
 }

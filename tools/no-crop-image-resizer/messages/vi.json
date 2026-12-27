@@ -18,5 +18,5 @@
   "format": "Kích thước đầu ra",
   "size": "Kích thước ảnh",
   "blur": "Độ mờ nền",
-  "same": "Ảnh đã lấp đầy khung. Giảm kích thước ảnh để thấy nền."
+  "same": "Ảnh đã lấp đầy khung. Giảm kích thước ảnh để thấy nền ở các cạnh."
 }

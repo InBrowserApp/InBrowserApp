@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState } from "react"
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Download, ImageIcon, RotateCcw } from "@workspace/ui/icons"
@@ -9,7 +9,7 @@ import {
   loadStillPhotoSource,
   type LoadedImageSource,
 } from "@workspace/raster-image/browser-canvas"
-import { defaults, fits, draw, formats, placement } from "./core/frame"
+import { defaults, fits, makeBackdrop, formats, placement } from "./core/frame"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 type Photo = LoadedImageSource & { name: string; id: number }
@@ -113,18 +113,37 @@ function Editor({
   const [failed, setFailed] = useState(false)
   const [state, setState] = useState<"saving" | "saveError" | null>(null)
   const saving = state === "saving"
-  const { width, height } = formats[settings.format]!
+  const frame = formats[settings.format]!
+  const { width, height } = frame
+  const cache = useRef<ReturnType<typeof makeBackdrop>>(undefined)
   const percent = new Intl.NumberFormat(lang, { style: "percent" })
-  const foreground = placement(photo, { width, height }, settings.size)
+  const foreground = useMemo(
+    () => placement(photo, frame, settings.size),
+    [photo, frame, settings.size]
+  )
   const same = foreground.width === width && foreground.height === height
   useLayoutEffect(() => {
     try {
-      draw(canvas.current!.getContext("2d")!, photo, settings)
+      const ctx = canvas.current!.getContext("2d")!
+      if (
+        cache.current?.frame !== frame ||
+        cache.current.blur !== settings.blur
+      )
+        cache.current = makeBackdrop(photo, frame, settings.blur)
+      ctx.imageSmoothingQuality = "high"
+      ctx.drawImage(cache.current.backdrop, 0, 0, width, height)
+      ctx.drawImage(
+        photo.image,
+        foreground.x,
+        foreground.y,
+        foreground.width,
+        foreground.height
+      )
       setFailed(false)
     } catch {
       setFailed(true)
     }
-  }, [photo, settings])
+  }, [photo, settings, foreground, frame, width, height])
   function edit(change: Partial<typeof settings>) {
     setSettings({ ...settings, ...change })
     setState(null)

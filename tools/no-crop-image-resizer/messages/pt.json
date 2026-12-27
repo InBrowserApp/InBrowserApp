@@ -18,5 +18,5 @@
   "format": "Tamanho de saída",
   "size": "Tamanho da foto",
   "blur": "Desfoque do fundo",
-  "same": "A foto preenche este quadro. Reduza o tamanho da foto para ver o fundo."
+  "same": "A foto preenche este quadro. Reduza o tamanho da foto para ver o fundo nas margens."
 }

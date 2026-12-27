@@ -18,5 +18,5 @@
   "format": "Output size",
   "size": "Photo size",
   "blur": "Background blur",
-  "same": "The photo fills this frame. Reduce the photo size to see the background."
+  "same": "The photo fills this frame. Reduce the photo size to see the background around the edges."
 }

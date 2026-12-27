@@ -18,5 +18,5 @@
   "format": "Utdataformat",
   "size": "Bildestørrelse",
   "blur": "Bakgrunnsuskarphet",
-  "same": "Bildet fyller rammen. Reduser bildestørrelsen for å se bakgrunnen."
+  "same": "Bildet fyller rammen. Reduser bildestørrelsen for å se bakgrunnen langs kantene."
 }

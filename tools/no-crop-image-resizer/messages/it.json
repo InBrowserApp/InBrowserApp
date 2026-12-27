@@ -18,5 +18,5 @@
   "format": "Dimensioni di output",
   "size": "Dimensioni della foto",
   "blur": "Sfocatura dello sfondo",
-  "same": "La foto riempie questa cornice. Riducine le dimensioni per vedere lo sfondo."
+  "same": "La foto riempie questa cornice. Riducine le dimensioni per vedere lo sfondo ai bordi."
 }

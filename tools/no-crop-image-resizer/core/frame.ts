@@ -1,4 +1,4 @@
-import { blurPixels } from "@tool/image-redactor/blur"
+import { blurPixels, createBoxBlur } from "@tool/image-redactor/blur"
 import type { LoadedImageSource } from "@workspace/raster-image/browser-canvas"
 
 export const formats = [
@@ -28,12 +28,12 @@ export function placement(photo: Size, frame: Size, size: number) {
   }
 }
 
-export function draw(
-  ctx: CanvasRenderingContext2D,
+export function makeBackdrop(
   photo: LoadedImageSource,
-  settings: typeof defaults
+  frame: Size,
+  blur: number
 ) {
-  const { width, height } = ctx.canvas
+  const { width, height } = frame
   // Blur a smaller backdrop twice for soft edges without relying on Canvas filter support.
   const backdrop = document.createElement("canvas")
   const w = Math.round(width / 4)
@@ -58,12 +58,9 @@ export function draw(
     h
   )
   const pixels = bg.getImageData(0, 0, w, h)
-  const radius = settings.blur / 4
+  const radius = blur / 4
   const soft = blurPixels(pixels.data, w, h, radius)
-  pixels.data.set(blurPixels(soft, w, h, radius))
+  createBoxBlur(soft, w, h, radius)(pixels.data)
   bg.putImageData(pixels, 0, 0)
-  ctx.imageSmoothingQuality = "high"
-  ctx.drawImage(backdrop, 0, 0, width, height)
-  const box = placement(photo, ctx.canvas, settings.size)
-  ctx.drawImage(photo.image, box.x, box.y, box.width, box.height)
+  return { frame, blur, backdrop }
 }

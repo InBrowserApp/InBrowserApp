@@ -18,5 +18,5 @@
   "format": "Rozmiar wyjściowy",
   "size": "Rozmiar zdjęcia",
   "blur": "Rozmycie tła",
-  "same": "Zdjęcie wypełnia ramkę. Zmniejsz je, aby zobaczyć tło."
+  "same": "Zdjęcie wypełnia ramkę. Zmniejsz je, aby zobaczyć tło przy krawędziach."
 }

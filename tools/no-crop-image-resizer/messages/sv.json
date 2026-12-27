@@ -18,5 +18,5 @@
   "format": "Utdataformat",
   "size": "Fotostorlek",
   "blur": "Bakgrundsoskärpa",
-  "same": "Fotot fyller ramen. Minska fotostorleken för att se bakgrunden."
+  "same": "Fotot fyller ramen. Minska fotostorleken för att se bakgrunden längs kanterna."
 }
