@@ -2,7 +2,7 @@ import { defineTool } from "@workspace/tool-sdk"
 export const tool = defineTool({
   category: "text",
   secondaryCategories: ["developer"],
-  icon: "space",
+  icon: "indent-increase",
   relatedGroups: ["text-cleanup"],
   tags: [
     "tabs to spaces",

@@ -184176,7 +184176,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     slug: "tabs-to-spaces-converter",
     category: "text",
     secondaryCategories: ["developer"],
-    icon: "space",
+    icon: "indent-increase",
     tags: [
       "tabs to spaces",
       "spaces to tabs",
@@ -395050,7 +395050,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     slug: "tabs-to-spaces-converter",
     category: "text",
     secondaryCategories: ["developer"],
-    icon: "space",
+    icon: "indent-increase",
     tags: [
       "tabs to spaces",
       "spaces to tabs",

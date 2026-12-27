@@ -41,13 +41,15 @@ test("shortens runs while preserving ordinary word spaces and incomplete stops",
 })
 test("switches direction and scope, downloads real tabs, and recovers from oversize input", async () => {
   render(<Converter lang="en" messages={m} />)
-  const input = screen.getByLabelText(m.source)
+  const input = screen.getByLabelText(m.source) as HTMLTextAreaElement
   const output = screen.getByLabelText(m.result) as HTMLTextAreaElement
   const edit = (el: HTMLElement, value: string) =>
     fireEvent.change(el, { target: { value } })
   const click = (name: string) =>
     fireEvent.click(screen.getByRole("button", { name }))
   click(m.example)
+  expect(input.selectionStart).toBe(0)
+  expect(input.selectionEnd).toBe(input.value.length)
   expect(output.value).toContain("        log()")
   click(m.clear)
   expect(document.activeElement).toBe(input)

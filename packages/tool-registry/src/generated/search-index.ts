@@ -178343,7 +178343,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     slug: "tabs-to-spaces-converter",
     category: "text",
     secondaryCategories: ["developer"],
-    icon: "space",
+    icon: "indent-increase",
     tags: [
       "tabs to spaces",
       "spaces to tabs",

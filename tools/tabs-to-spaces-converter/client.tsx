@@ -1,4 +1,5 @@
 import { useLayoutEffect, useId, useRef, useState } from "react"
+import { flushSync } from "react-dom"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Card, CardContent } from "@workspace/ui/components/ui/card"
@@ -12,7 +13,7 @@ import type english from "./messages/en.json"
 export type Messages = typeof english
 const example = "if (ready) {\n\tstart()\n\tif (debug) {\n\t\tlog()\n\t}\n}"
 const editor =
-  "field-sizing-fixed font-mono h-40 resize-y md:h-60 md:text-base whitespace-pre overflow-auto"
+  "field-sizing-fixed font-mono h-40 resize-y md:h-60 md:text-base whitespace-pre placeholder:whitespace-pre-wrap overflow-auto"
 const header = "flex flex-wrap items-center justify-between gap-2"
 const action = "h-auto min-h-11 max-w-full whitespace-normal"
 const panel = "grid min-w-0 content-start gap-3"
@@ -105,14 +106,12 @@ export default function TabsToSpacesConverter({
               size="sm"
               className={action}
               onClick={() => {
-                setText(
-                  text
-                    ? ""
-                    : expand
-                      ? example
-                      : example.replaceAll("\t", " ".repeat(width))
-                )
+                const sample = expand
+                  ? example
+                  : example.replaceAll("\t", " ".repeat(width))
+                flushSync(() => setText(text ? "" : sample))
                 source.current!.focus()
+                if (!text) source.current!.select()
               }}
             >
               {text ? <Eraser /> : <FileText />}
@@ -163,8 +162,7 @@ export default function TabsToSpacesConverter({
           />
           <div className={header}>
             <p role="status" className="text-sm text-muted-foreground">
-              {text &&
-                !tooLong &&
+              {result &&
                 (count
                   ? (expand ? m.removed : m.added).replace(
                       "{count}",
