@@ -2,6 +2,11 @@ import { readWorkbookFile } from "@workspace/spreadsheet-export/read-workbook"
 import { cellValue } from "@workspace/spreadsheet-export/values"
 import { parseRange } from "@workspace/spreadsheet-export/range"
 import type { Row, Sheet } from "./contacts"
+
+function orderedValues<T>(map: Map<number, T>) {
+  return [...map.keys()].sort((a, b) => a - b).map((i) => map.get(i)!)
+}
+
 export async function readSheets(file: File) {
   if (file.size > 32 * 1024 ** 2) throw new Error("resource")
   const book = /\.xls$/i.test(file.name)
@@ -41,15 +46,14 @@ export async function readSheets(file: File) {
       columns.set(c, column)
       if (!rows.has(r)) rows.set(r, {})
       rows.get(r)![column] = value
+      if (rows.size > 20001 || columns.size > 256) throw new Error("resource")
     }
     if (!rows.size) continue
-    if (rows.size > 20001 || columns.size > 256) throw new Error("resource")
-    const ordered = (a: number, b: number) => a - b
     sheets.push({
       name,
       missing,
-      columns: [...columns.keys()].sort(ordered).map((i) => columns.get(i)!),
-      rows: [...rows.keys()].sort(ordered).map((i) => rows.get(i)!),
+      columns: orderedValues(columns),
+      rows: orderedValues(rows),
     })
   }
   return sheets

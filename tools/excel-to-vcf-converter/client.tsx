@@ -134,9 +134,7 @@ function MappingPanel({
   filename,
 }: Props & { sheet: Sheet; filename: string }) {
   const [mapping, setMapping] = useState(() => suggest(sheet, m))
-  const [header, setHeader] = useState(
-    sheet.rows.length > 1 || Object.keys(mapping).length > 0
-  )
+  const [header, setHeader] = useState(Object.keys(mapping).length > 0)
   const { contacts, skipped, scientific } = convert(sheet.rows, mapping, header)
   function download() {
     const blob = new Blob([writeVcards(contacts)], {
@@ -217,20 +215,48 @@ function MappingPanel({
             <ul className="divide-y">
               {contacts.slice(0, 5).map((c, i) => (
                 <li className="grid min-w-0 gap-1 py-2 text-sm" key={i}>
-                  <bdi className="line-clamp-2 font-medium">{c.fullName}</bdi>
-                  <div className="flex flex-wrap gap-x-3 text-muted-foreground">
-                    {[c.phone, c.email, c.company].map((v, j) =>
-                      v && v !== c.fullName ? (
-                        <bdi
-                          className="line-clamp-2"
-                          dir={j < 2 ? "ltr" : "auto"}
-                          key={j}
-                        >
-                          {v}
-                        </bdi>
-                      ) : null
-                    )}
-                  </div>
+                  <details>
+                    <summary className="cursor-pointer font-medium">
+                      <bdi className="inline-block max-w-full truncate align-middle">
+                        {c.fullName}
+                      </bdi>
+                      <span className="flex flex-wrap gap-x-3 font-normal text-muted-foreground">
+                        {[c.phone, c.email, c.company].map((v, j) =>
+                          v && v !== c.fullName ? (
+                            <bdi
+                              className="line-clamp-2"
+                              dir={j < 2 ? "ltr" : "auto"}
+                              key={j}
+                            >
+                              {v}
+                            </bdi>
+                          ) : null
+                        )}
+                      </span>
+                    </summary>
+                    <dl className="mt-2 grid grid-cols-[2fr_3fr] gap-2">
+                      {fields.map(
+                        (key) =>
+                          c[key] && (
+                            <div className="contents" key={key}>
+                              <dt className="text-muted-foreground">
+                                {m[key]}
+                              </dt>
+                              <dd
+                                className="min-w-0 whitespace-pre-wrap"
+                                dir={
+                                  key === "phone" || key === "email"
+                                    ? "ltr"
+                                    : "auto"
+                                }
+                              >
+                                {c[key]}
+                              </dd>
+                            </div>
+                          )
+                      )}
+                    </dl>
+                  </details>
                 </li>
               ))}
             </ul>

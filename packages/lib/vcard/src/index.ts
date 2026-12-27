@@ -21,18 +21,18 @@ export function contactName(contact: Contact): string {
 
 const bytes = new TextEncoder()
 
+const buffer = new Uint8Array(75)
+const continuation = buffer.subarray(1)
+
 function fold(line: string): string {
-  if (bytes.encode(line).length <= 75) return line
-  let size = 0
-  let output = ""
-  for (const character of line) {
-    const length = bytes.encode(character).length
-    if (size + length > 75) {
-      output += "\r\n "
-      size = 1
-    }
-    output += character
-    size += length
+  // encodeInto stops at a complete character. The continuation space costs one byte.
+  let { read } = bytes.encodeInto(line, buffer)
+  if (read === line.length) return line
+  let output = line.slice(0, read)
+  while (read < line.length) {
+    const chunk = bytes.encodeInto(line.slice(read), continuation)
+    output += "\r\n " + line.slice(read, read + chunk.read)
+    read += chunk.read
   }
   return output
 }

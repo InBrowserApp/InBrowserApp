@@ -59,9 +59,9 @@ test("uses the first matching column, supports remapping, and exports vCard text
   pick()
   screen.getByText(m.busy)
   TestWorker.latest.respond([sheet])
-  screen.getByText("0123")
+  screen.getByText("0123", { selector: "bdi" })
   choose(m.phone, "F")
-  screen.getByText("+12125550123")
+  screen.getByText("+12125550123", { selector: "bdi" })
   click(m.download)
   const [blob, name] = vi.mocked(downloadBlob).mock.calls[0]!
   expect(name).toBe("test.vcf")
@@ -98,16 +98,17 @@ test("switches sheets, includes headerless data and blocks scientific phone stri
   choose(m.sheet, "1")
   screen.getByText(m.missing)
   choose(m.phone, "B")
-  fireEvent.click(screen.getByRole("checkbox"))
   screen.getByText(m.scientific)
   expect(
     screen.getByRole<HTMLButtonElement>("button", { name: m.download }).disabled
   ).toBe(true)
+  fireEvent.click(screen.getByRole("checkbox"))
+  expect(screen.queryByText(m.scientific)).toBeNull()
 })
 test("clears the example and handles empty, failed and replaced reads", () => {
   const pick = setup()
   click(m.example)
-  screen.getByText("Alex Rivera")
+  screen.getByText("Alex Rivera", { selector: "bdi" })
   click(m.clear)
   pick()
   const old = TestWorker.latest

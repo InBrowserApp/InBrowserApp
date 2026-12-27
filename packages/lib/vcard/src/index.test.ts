@@ -56,3 +56,17 @@ test("folds by UTF-8 byte length without splitting emoji or Han characters", () 
   }
   expect(result.replace(/\r\n /g, "")).toContain(`\r\nFN:${name}\r\n`)
 })
+
+test("reserves one byte for a continuation space even at an exact 75-byte boundary", () => {
+  const note = "a".repeat(70) + "李".repeat(25) + "😀".repeat(18)
+  const result = writeVcards([{ fullName: "Alex", notes: note }])
+  expect(result).toContain(
+    "NOTE:" +
+      "a".repeat(70) +
+      "\r\n " +
+      "李".repeat(24) +
+      "\r\n 李" +
+      "😀".repeat(17) +
+      "\r\n 😀"
+  )
+})
