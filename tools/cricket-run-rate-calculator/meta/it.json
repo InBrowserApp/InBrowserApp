@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del run rate nel cricket",
+  "description": "Calcola il run rate attuale e quello richiesto dal punteggio e dagli over giocati. Controlla le corse mancanti, i lanci residui e la proiezione per T20 e ODI."
+}

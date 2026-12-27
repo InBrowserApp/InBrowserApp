@@ -1338,6 +1338,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "credit-card-validator",
   },
   {
+    category: "games",
+    name: "Krikette sayı ortalaması hesaplama",
+    slug: "cricket-run-rate-calculator",
+  },
+  {
     category: "time",
     name: "Kritik yol hesaplayıcı (CPM)",
     slug: "critical-path-calculator",

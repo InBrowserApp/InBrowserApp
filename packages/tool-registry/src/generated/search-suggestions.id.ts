@@ -1338,6 +1338,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "credit-card-validator",
   },
   {
+    category: "games",
+    name: "Kalkulator Run Rate Kriket",
+    slug: "cricket-run-rate-calculator",
+  },
+  {
     category: "time",
     name: "Kalkulator Jalur Kritis",
     slug: "critical-path-calculator",

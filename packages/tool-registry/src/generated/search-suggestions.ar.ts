@@ -1338,6 +1338,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "credit-card-validator",
   },
   {
+    category: "games",
+    name: "حاسبة معدل التسجيل في الكريكيت",
+    slug: "cricket-run-rate-calculator",
+  },
+  {
     category: "time",
     name: "حاسبة المسار الحرج (CPM)",
     slug: "critical-path-calculator",

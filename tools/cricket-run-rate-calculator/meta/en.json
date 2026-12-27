@@ -1,0 +1,4 @@
+{
+  "name": "Cricket Run Rate Calculator",
+  "description": "Calculate current and required run rates in cricket from the score and overs bowled. Check runs needed, balls remaining or a projected total for T20 and ODI matches."
+}
