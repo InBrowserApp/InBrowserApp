@@ -1,0 +1,21 @@
+{
+  "solve": "Berechnen",
+  "length": "Riemenlänge",
+  "distance": "Achsabstand",
+  "unit": "Einheit",
+  "a": "Teilkreisdurchmesser A",
+  "b": "Teilkreisdurchmesser B",
+  "hint": "Teilkreisabmessungen für einen offenen Riementrieb ohne Spannrolle verwenden.",
+  "span": "Freie Trumlänge",
+  "wrapA": "Umschlingungswinkel A",
+  "wrapB": "Umschlingungswinkel B",
+  "example": "Beispiel laden",
+  "clear": "Löschen",
+  "positive": "Eine positive Zahl ohne Gruppierungstrennzeichen eingeben.",
+  "overlap": "Der Achsabstand muss größer als die halbe Summe der Durchmesser sein.",
+  "short": "Dieser Riemen ist zu kurz, um die Scheiben getrennt zu halten.",
+  "empty": "Beide Durchmesser und die bekannte Größe eingeben, um den Riemenverlauf zu sehen.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

@@ -15967,6 +15967,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "belt-length-calculator",
+    category: "science",
+    icon: "cog",
+    tags: [
+      "belt length calculator",
+      "pulley center distance",
+      "timing belt",
+      "V-belt",
+      "pitch diameter",
+      "wrap angle",
+      "belt drive",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طول السير",
+        description:
+          "احسب طول السير لبكرتين أو المسافة بين المحورين لسير قياسي. اعرض زوايا الالتفاف والأجزاء المستقيمة في رسم بمقياس.",
+      },
+      de: {
+        name: "Riemenlängenrechner",
+        description:
+          "Berechnen Sie die Riemenlänge für zwei Riemenscheiben oder den Achsabstand für einen Standardriemen. Eine maßstäbliche Zeichnung zeigt Umschlingungswinkel und freie Trumlängen.",
+      },
+      en: {
+        name: "Belt Length Calculator",
+        description:
+          "Find the belt length for two pulleys or calculate shaft spacing for a standard belt. See wrap angles and straight spans in a scaled diagram.",
+      },
+      es: {
+        name: "Calculadora de longitud de correa",
+        description:
+          "Calcula la longitud de la correa para dos poleas o la distancia entre ejes para una correa estándar. Consulta los ángulos de contacto y los tramos rectos en un diagrama a escala.",
+      },
+      fr: {
+        name: "Calculateur de longueur de courroie",
+        description:
+          "Calculez la longueur de courroie pour deux poulies ou l’entraxe pour une courroie standard. Visualisez les angles d’enroulement et les brins droits sur un schéma à l’échelle.",
+      },
+      he: {
+        name: "מחשבון אורך רצועה",
+        description:
+          "חשבו את אורך הרצועה לשתי גלגלות או את המרחק בין הצירים לרצועה תקנית. הציגו זוויות חביקה וקטעים ישרים בתרשים בקנה מידה.",
+      },
+      hi: {
+        name: "बेल्ट लंबाई कैलकुलेटर",
+        description:
+          "दो पुलियों के लिए बेल्ट की लंबाई या मानक बेल्ट के लिए शाफ्ट की दूरी निकालें। पैमाने वाले आरेख में संपर्क कोण और सीधे हिस्से देखें।",
+      },
+      id: {
+        name: "Kalkulator Panjang Sabuk",
+        description:
+          "Hitung panjang sabuk untuk dua puli atau jarak poros untuk sabuk standar. Lihat sudut lilit dan bagian lurus pada diagram berskala.",
+      },
+      it: {
+        name: "Calcolatore lunghezza cinghia",
+        description:
+          "Calcola la lunghezza della cinghia per due pulegge o l’interasse per una cinghia standard. Visualizza gli angoli di avvolgimento e i tratti rettilinei in un diagramma in scala.",
+      },
+      ja: {
+        name: "ベルト長計算機",
+        description:
+          "2つのプーリーからベルト長を求めるか、規格ベルトから軸間距離を計算します。縮尺図で巻き付け角と直線部分を確認できます。",
+      },
+      ko: {
+        name: "벨트 길이 계산기",
+        description:
+          "두 풀리의 벨트 길이 또는 규격 벨트에 맞는 축간 거리를 계산합니다. 축척 도면에서 감김각과 직선 구간을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Panjang Tali Sawat",
+        description:
+          "Kira panjang tali sawat untuk dua takal atau jarak aci bagi tali sawat standard. Lihat sudut lilitan dan bahagian lurus dalam rajah berskala.",
+      },
+      nl: {
+        name: "Riemlengtecalculator",
+        description:
+          "Bereken de riemlengte voor twee riemschijven of de hartafstand voor een standaardriem. Bekijk omspannen hoeken en rechte riemdelen in een tekening op schaal.",
+      },
+      no: {
+        name: "Remlengdekalkulator",
+        description:
+          "Beregn remlengden for to remskiver eller akselavstanden for en standardrem. Se omslutningsvinkler og rette remstrekk i en tegning i målestokk.",
+      },
+      pl: {
+        name: "Kalkulator długości pasa",
+        description:
+          "Oblicz długość pasa dla dwóch kół pasowych lub rozstaw wałów dla pasa standardowego. Zobacz kąty opasania i odcinki proste na rysunku w skali.",
+      },
+      pt: {
+        name: "Calculadora de comprimento de correia",
+        description:
+          "Calcule o comprimento da correia para duas polias ou a distância entre eixos para uma correia padrão. Veja os ângulos de contacto e os trechos retos num diagrama à escala.",
+      },
+      ru: {
+        name: "Калькулятор длины ремня",
+        description:
+          "Рассчитайте длину ремня для двух шкивов или расстояние между валами для стандартного ремня. Углы обхвата и прямые участки показаны на масштабной схеме.",
+      },
+      sv: {
+        name: "Remlängdsräknare",
+        description:
+          "Beräkna remlängden för två remskivor eller axelavståndet för en standardrem. Se omslutningsvinklar och raka remsträckor i ett skalenligt diagram.",
+      },
+      th: {
+        name: "เครื่องคำนวณความยาวสายพาน",
+        description:
+          "คำนวณความยาวสายพานสำหรับพูลเลย์สองตัว หรือหาระยะห่างเพลาสำหรับสายพานมาตรฐาน ดูมุมโอบและช่วงตรงในแผนภาพตามสัดส่วน",
+      },
+      tr: {
+        name: "Kayış Uzunluğu Hesaplayıcı",
+        description:
+          "İki kasnak için kayış uzunluğunu veya standart bir kayış için mil aralığını hesaplayın. Sarma açılarını ve düz kayış kollarını ölçekli çizimde görün.",
+      },
+      vi: {
+        name: "Công cụ tính chiều dài dây đai",
+        description:
+          "Tính chiều dài dây đai cho hai puli hoặc khoảng cách trục cho dây đai tiêu chuẩn. Xem góc ôm và đoạn thẳng trên sơ đồ theo tỷ lệ.",
+      },
+      "zh-CN": {
+        name: "皮带长度计算器",
+        description:
+          "根据两个带轮计算皮带长度，或根据标准皮带计算轴间距。在比例图中查看包角和直线段。",
+      },
+      "zh-TW": {
+        name: "皮帶長度計算器",
+        description:
+          "根據兩個皮帶輪計算皮帶長度，或根據標準皮帶計算軸間距。在比例圖中查看包角和直線段。",
+      },
+    },
+  },
+  {
     slug: "bend-allowance-calculator",
     category: "3d-cad",
     secondaryCategories: ["science"],

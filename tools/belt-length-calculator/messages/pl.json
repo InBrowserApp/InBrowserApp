@@ -1,0 +1,21 @@
+{
+  "solve": "Oblicz",
+  "length": "Długość pasa",
+  "distance": "Rozstaw osi",
+  "unit": "Jednostka",
+  "a": "Średnica podziałowa A",
+  "b": "Średnica podziałowa B",
+  "hint": "Użyj wymiarów podziałowych dla pasa otwartego bez rolki napinającej.",
+  "span": "Odcinek prosty",
+  "wrapA": "Kąt opasania A",
+  "wrapB": "Kąt opasania B",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "positive": "Wpisz liczbę dodatnią bez separatorów grup cyfr.",
+  "overlap": "Rozstaw osi musi być większy niż połowa sumy średnic.",
+  "short": "Pas jest zbyt krótki, aby koła się nie stykały.",
+  "empty": "Wpisz obie średnice i znany wymiar, aby zobaczyć przebieg pasa.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

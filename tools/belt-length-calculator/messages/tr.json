@@ -1,0 +1,21 @@
+{
+  "solve": "Hesapla",
+  "length": "Kayış uzunluğu",
+  "distance": "Eksenler arası mesafe",
+  "unit": "Birim",
+  "a": "Taksimat çapı A",
+  "b": "Taksimat çapı B",
+  "hint": "Gergi kasnağı olmayan açık kayış için taksimat ölçülerini kullanın.",
+  "span": "Düz kayış kolu",
+  "wrapA": "Sarma açısı A",
+  "wrapB": "Sarma açısı B",
+  "example": "Örnek yükle",
+  "clear": "Temizle",
+  "positive": "Basamak grubu ayırıcıları olmadan pozitif bir sayı girin.",
+  "overlap": "Eksenler arası mesafe, çapların toplamının yarısından büyük olmalıdır.",
+  "short": "Bu kayış kasnakları ayrı tutmak için çok kısa.",
+  "empty": "Kayış yolunu görmek için iki çapı ve bilinen ölçüyü girin.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

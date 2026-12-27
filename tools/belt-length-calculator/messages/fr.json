@@ -1,0 +1,21 @@
+{
+  "solve": "Calculer",
+  "length": "Longueur de courroie",
+  "distance": "Entraxe",
+  "unit": "Unité",
+  "a": "Diamètre primitif A",
+  "b": "Diamètre primitif B",
+  "hint": "Utilisez les dimensions primitives pour une courroie ouverte sans galet tendeur.",
+  "span": "Brin droit",
+  "wrapA": "Angle d’enroulement A",
+  "wrapB": "Angle d’enroulement B",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "positive": "Saisissez un nombre positif sans séparateur de milliers.",
+  "overlap": "L’entraxe doit dépasser la moitié de la somme des diamètres.",
+  "short": "Cette courroie est trop courte pour maintenir les poulies séparées.",
+  "empty": "Saisissez les deux diamètres et la dimension connue pour voir le trajet de la courroie.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}
