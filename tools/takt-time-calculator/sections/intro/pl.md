@@ -10,7 +10,7 @@ Po 30 minutach przerw z ośmiogodzinnej zmiany pozostaje 450 minut produkcji, cz
 
 ## Czas taktu a czas cyklu
 
-Czas taktu wyznacza tempo docelowe. Rzeczywisty czas cyklu mierzy średni odstęp między dobrymi jednostkami opuszczającymi linię. W procesie wsadowym podziel czas między partiami przez liczbę dobrych jednostek w partii. Jeśli popyt obejmuje wszystkie równoległe stanowiska, użyj ich łącznej wydajności.
+Czas taktu wyznacza tempo docelowe. Rzeczywisty czas cyklu mierzy średni odstęp między dobrymi jednostkami opuszczającymi linię. Jeśli popyt obejmuje wszystkie równoległe stanowiska, użyj ich łącznej wydajności.
 
 Przy 50 sekundach na jednostkę ta sama zmiana może ukończyć **540 jednostek**. Pozostałe 60 jednostek wymaga **dodatkowych 50 minut** w tym tempie. Zdolność produkcyjna jest zaokrąglana w dół do pełnych jednostek. Nawet jeśli liczba pełnych jednostek odpowiada zamówieniu, może pozostać trochę czasu przed ukończeniem następnej.
 

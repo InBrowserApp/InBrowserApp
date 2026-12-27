@@ -10,7 +10,7 @@ Sekiz saatlik vardiyada 30 dakikalık molalardan sonra 450 dakika veya 27000 san
 
 ## Takt süresi ve çevrim süresi
 
-Takt süresi hedef hızı belirler. Gerçek çevrim süresi, hattan çıkan sağlam birimler arasındaki ortalama aralığı ölçer. Parti üretiminde partiler arasındaki süreyi partideki sağlam birim sayısına bölün. Talep paralel istasyonların tümünü kapsıyorsa toplam çıktılarını kullanın.
+Takt süresi hedef hızı belirler. Gerçek çevrim süresi, hattan çıkan sağlam birimler arasındaki ortalama aralığı ölçer. Talep paralel istasyonların tümünü kapsıyorsa toplam çıktılarını kullanın.
 
 Birim başına 50 saniyede aynı vardiya **540 birim** tamamlayabilir. Kalan 60 birim bu hızda **50 dakika daha** gerektirir. Kapasite tam birime aşağı yuvarlanır. Tam birim sayısı siparişe eşit olsa bile sonraki birimin tamamlanmasına kadar biraz süre kalabilir.
 

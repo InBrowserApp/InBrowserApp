@@ -10,7 +10,7 @@ Setelah istirahat 30 menit, sif delapan jam memiliki 450 menit produksi atau 270
 
 ## Waktu takt dan waktu siklus
 
-Waktu takt menetapkan laju target. Waktu siklus aktual mengukur interval rata-rata antara unit baik yang keluar dari lini. Dalam proses batch, bagi waktu antarbatch dengan jumlah unit baik per batch. Gunakan hasil gabungan stasiun paralel jika permintaan mencakup semuanya.
+Waktu takt menetapkan laju target. Waktu siklus aktual mengukur interval rata-rata antara unit baik yang keluar dari lini. Gunakan hasil gabungan stasiun paralel jika permintaan mencakup semuanya.
 
 Pada 50 detik per unit, sif yang sama dapat menyelesaikan **540 unit**. Sisa 60 unit memerlukan **50 menit lagi** pada laju tersebut. Kapasitas dibulatkan ke bawah menjadi unit utuh. Sekalipun jumlah unit utuh sama dengan pesanan, sedikit waktu dapat tersisa sebelum unit berikutnya selesai.
 

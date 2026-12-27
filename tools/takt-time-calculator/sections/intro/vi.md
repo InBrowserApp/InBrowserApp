@@ -10,7 +10,7 @@ Sau 30 phút nghỉ, ca tám giờ có 450 phút sản xuất, tức 27000 giây
 
 ## Thời gian takt và thời gian chu kỳ
 
-Thời gian takt đặt ra nhịp mục tiêu. Thời gian chu kỳ thực tế đo khoảng cách trung bình giữa các sản phẩm đạt chất lượng rời dây chuyền. Với quy trình theo lô, chia thời gian giữa các lô cho số sản phẩm đạt chất lượng mỗi lô. Dùng sản lượng gộp của các trạm song song khi nhu cầu bao gồm tất cả các trạm.
+Thời gian takt đặt ra nhịp mục tiêu. Thời gian chu kỳ thực tế đo khoảng cách trung bình giữa các sản phẩm đạt chất lượng rời dây chuyền. Dùng sản lượng gộp của các trạm song song khi nhu cầu bao gồm tất cả các trạm.
 
 Ở mức 50 giây mỗi sản phẩm, cùng ca đó có thể hoàn thành **540 sản phẩm**. 60 sản phẩm còn lại cần thêm **50 phút** ở nhịp này. Công suất được làm tròn xuống thành số sản phẩm hoàn chỉnh. Ngay cả khi số sản phẩm hoàn chỉnh bằng đơn hàng, vẫn có thể còn chút thời gian trước khi hoàn thành sản phẩm tiếp theo.
 

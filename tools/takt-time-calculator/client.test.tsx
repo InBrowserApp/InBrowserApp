@@ -36,6 +36,36 @@ test("uses whole units without rounding the target first", () => {
   )
   expect(format(solve({ demand: "610" }).takt, "de")).toBe("44,262295")
 })
+test("reusing either displayed takt meets the order and preserves actual cycle precision", async () => {
+  render(<Client lang="en" messages={m} />)
+  const fill = (name: string, value: string) =>
+    fireEvent.change(screen.getByLabelText(name), { target: { value } })
+  fill(m.demand, "611")
+  const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
+  try {
+    fill(m.cycle, "44.1898527005")
+    fireEvent.click(screen.getByRole("button", { name: m.copy }))
+    await screen.findByText(m.copied)
+    expect(copy).toHaveBeenCalledWith(
+      expect.stringContaining("44.189852 s · 0.73649754 min")
+    )
+    expect(copy).toHaveBeenCalledWith(
+      expect.stringContaining("44.1898527005 s")
+    )
+    for (const [unit, text] of [
+      ["s", "44.189852"],
+      ["min", "0.73649754"],
+    ] as const) {
+      fireEvent.change(screen.getAllByRole("combobox")[1]!, {
+        target: { value: unit },
+      })
+      fill(m.cycle, screen.getByText(text).textContent!)
+      expect(screen.getByText(m.exact)).toBeTruthy()
+    }
+  } finally {
+    copy.mockRestore()
+  }
+})
 test("rejects invalid demand, breaks, unsupported formats and nonpositive time", () => {
   for (const demand of ["-1", "0", "5.1", "abc", "1e2", "1".repeat(25)])
     expect(calculate({ ...example, demand }, "en").errors.demand).toBe("whole")

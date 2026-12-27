@@ -10,7 +10,7 @@ Efter 30 minuters rast återstår 450 produktionsminuter eller 27000 sekunder. F
 
 ## Takttid och cykeltid
 
-Takttiden anger det tempo som krävs. Den faktiska cykeltiden mäter det genomsnittliga intervallet mellan godkända enheter som lämnar linjen. Vid batchproduktion delar du tiden mellan batcher med antalet godkända enheter per batch. Använd den sammanlagda produktionen från parallella stationer när behovet gäller dem alla.
+Takttiden anger det tempo som krävs. Den faktiska cykeltiden mäter det genomsnittliga intervallet mellan godkända enheter som lämnar linjen. Använd den sammanlagda produktionen från parallella stationer när behovet gäller dem alla.
 
 Vid 50 sekunder per enhet kan samma skift färdigställa **540 enheter**. De återstående 60 enheterna kräver **ytterligare 50 minuter** i det tempot. Kapaciteten avrundas nedåt till hela enheter. Även om antalet hela enheter motsvarar ordern kan lite tid återstå innan nästa enhet hinner bli klar.
 

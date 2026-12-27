@@ -4,7 +4,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { calculate, example, format, type Field } from "./core/takt"
+import { calculate, example, format, target, type Field } from "./core/takt"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
@@ -22,15 +22,9 @@ export default function TaktTimeCalculator({
   const id = useId()
   const [input, setInput] = useState(example)
   const { errors, result } = calculate(input, lang)
-  function field(key: Field) {
+  function field(key: Field, hint?: string) {
     const error = errors[key]
-    const help = error
-      ? m[error]
-      : key === "breaks"
-        ? m.breakHint
-        : key === "cycle"
-          ? m.cycleHint
-          : ""
+    const help = error ? m[error] : hint
     const unit =
       key === "shift" ? "shiftUnit" : key === "cycle" ? "cycleUnit" : null
     return (
@@ -88,8 +82,8 @@ export default function TaktTimeCalculator({
         </p>
       )
     const { takt, available, demand, rate, comparison: c } = result
-    const seconds = format(takt, lang)
-    const minutes = format(takt.div(60), lang)
+    const seconds = target(takt, lang)
+    const minutes = target(takt.div(60), lang)
     const rows = [
       [m.available, format(available, lang) + " min"],
       [m.demand, format(demand, lang)],
@@ -114,7 +108,16 @@ export default function TaktTimeCalculator({
     const copy = [
       [m.takt, seconds + " s · " + minutes + " min"],
       ...rows,
-      ...(c ? [[m.cycle, format(c.cycle, lang) + " s"]] : []),
+      ...(c
+        ? [
+            [
+              m.cycle,
+              input.cycle.trim().replace(/\p{Bidi_Control}/gu, "") +
+                " " +
+                input.cycleUnit,
+            ],
+          ]
+        : []),
       ...details,
     ]
       .map((row) => row.join(" · "))
@@ -170,9 +173,9 @@ export default function TaktTimeCalculator({
     <div className="grid min-w-0 items-start gap-4 lg:grid-cols-2">
       <section className={panel}>
         {field("shift")}
-        {field("breaks")}
+        {field("breaks", m.breakHint)}
         {field("demand")}
-        {field("cycle")}
+        {field("cycle", m.cycleHint)}
         <div className="flex flex-wrap gap-2">
           <Button
             variant="outline"

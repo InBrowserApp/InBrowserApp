@@ -10,7 +10,7 @@ Após 30 minutos de pausa, restam 450 minutos de produção ou 27000 segundos. P
 
 ## Tempo takt e tempo de ciclo
 
-O tempo takt define o ritmo necessário. O tempo de ciclo real mede o intervalo médio entre unidades boas que saem da linha. Em um processo por lotes, divida o tempo entre lotes pelo número de unidades boas por lote. Use a produção combinada de estações paralelas quando a demanda abranger todas elas.
+O tempo takt define o ritmo necessário. O tempo de ciclo real mede o intervalo médio entre unidades boas que saem da linha. Use a produção combinada de estações paralelas quando a demanda abranger todas elas.
 
 A 50 segundos por unidade, o mesmo turno consegue concluir **540 unidades**. As 60 unidades restantes exigem **mais 50 minutos** nesse ritmo. A capacidade é arredondada para baixo até unidades inteiras. Mesmo que o número de unidades inteiras corresponda ao pedido, pode restar algum tempo antes de concluir a próxima unidade.
 

@@ -10,7 +10,7 @@ Après 30 minutes de pause, il reste 450 minutes de production, soit 27000 secon
 
 ## Temps takt et temps de cycle
 
-Le temps takt fixe la cadence nécessaire. Le temps de cycle réel mesure l’intervalle moyen entre les unités conformes sortant de la ligne. Pour un procédé par lots, divisez le temps entre deux lots par le nombre d’unités conformes par lot. Utilisez la production combinée des postes parallèles si la demande les couvre tous.
+Le temps takt fixe la cadence nécessaire. Le temps de cycle réel mesure l’intervalle moyen entre les unités conformes sortant de la ligne. Utilisez la production combinée des postes parallèles si la demande les couvre tous.
 
 À 50 secondes par unité, le même poste peut finir **540 unités**. Les 60 unités restantes nécessitent **50 minutes supplémentaires** à cette cadence. La capacité est arrondie au nombre entier inférieur. Même si le nombre d’unités entières correspond à la commande, il peut rester un peu de temps avant de pouvoir finir l’unité suivante.
 

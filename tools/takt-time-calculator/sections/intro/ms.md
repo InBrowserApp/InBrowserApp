@@ -10,7 +10,7 @@ Selepas rehat 30 minit, syif lapan jam mempunyai 450 minit pengeluaran atau 2700
 
 ## Masa takt dan masa kitaran
 
-Masa takt menetapkan kadar sasaran. Masa kitaran sebenar mengukur selang purata antara unit baik yang keluar dari barisan. Untuk proses kelompok, bahagikan masa antara kelompok dengan bilangan unit baik setiap kelompok. Gunakan keluaran gabungan stesen selari jika permintaan merangkumi semuanya.
+Masa takt menetapkan kadar sasaran. Masa kitaran sebenar mengukur selang purata antara unit baik yang keluar dari barisan. Gunakan keluaran gabungan stesen selari jika permintaan merangkumi semuanya.
 
 Pada 50 saat seunit, syif yang sama boleh menyiapkan **540 unit**. Baki 60 unit memerlukan **50 minit lagi** pada kadar itu. Kapasiti dibundarkan ke bawah kepada unit lengkap. Walaupun bilangan unit lengkap sama dengan pesanan, sedikit masa mungkin masih berbaki sebelum unit seterusnya siap.
 

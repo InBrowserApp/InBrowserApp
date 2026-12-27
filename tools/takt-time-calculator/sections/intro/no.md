@@ -10,7 +10,7 @@ Etter 30 minutter med pauser gjenstår 450 produksjonsminutter eller 27000 sekun
 
 ## Takttid og syklustid
 
-Takttiden angir tempoet som kreves. Faktisk syklustid måler gjennomsnittlig intervall mellom godkjente enheter som forlater linjen. Ved batchproduksjon deler du tiden mellom batcher på antallet godkjente enheter per batch. Bruk samlet produksjon fra parallelle stasjoner når behovet gjelder dem alle.
+Takttiden angir tempoet som kreves. Faktisk syklustid måler gjennomsnittlig intervall mellom godkjente enheter som forlater linjen. Bruk samlet produksjon fra parallelle stasjoner når behovet gjelder dem alle.
 
 Med 50 sekunder per enhet kan samme skift fullføre **540 enheter**. De resterende 60 enhetene krever **50 minutter ekstra** i dette tempoet. Kapasiteten rundes ned til hele enheter. Selv om antallet hele enheter tilsvarer ordren, kan det være litt tid igjen før neste enhet kan fullføres.
 

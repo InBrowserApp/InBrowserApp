@@ -10,7 +10,7 @@ Nach 30 Minuten Pause bleiben 450 Produktionsminuten oder 27000 Sekunden. Bei ei
 
 ## Taktzeit und Zykluszeit
 
-Die Taktzeit gibt das erforderliche Tempo vor. Die tatsächliche Zykluszeit misst den durchschnittlichen Abstand zwischen fehlerfreien Einheiten am Ende der Linie. Teile bei Chargenprozessen die Zeit zwischen Chargen durch die Zahl fehlerfreier Einheiten pro Charge. Verwende die gemeinsame Leistung paralleler Stationen, wenn der Bedarf für alle gilt.
+Die Taktzeit gibt das erforderliche Tempo vor. Die tatsächliche Zykluszeit misst den durchschnittlichen Abstand zwischen fehlerfreien Einheiten am Ende der Linie. Verwende die gemeinsame Leistung paralleler Stationen, wenn der Bedarf für alle gilt.
 
 Bei 50 Sekunden pro Einheit schafft dieselbe Schicht **540 Einheiten**. Die übrigen 60 Einheiten benötigen bei diesem Tempo **50 weitere Minuten**. Die Kapazität wird auf ganze Einheiten abgerundet. Selbst wenn die Zahl ganzer Einheiten dem Auftrag entspricht, kann noch etwas Zeit verbleiben, bevor die nächste Einheit fertig wäre.
 

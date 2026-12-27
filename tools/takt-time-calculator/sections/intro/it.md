@@ -10,7 +10,7 @@ Dopo 30 minuti di pausa restano 450 minuti di produzione, pari a 27000 secondi. 
 
 ## Takt time e tempo ciclo
 
-Il takt time stabilisce il ritmo richiesto. Il tempo ciclo effettivo misura l’intervallo medio tra le unità conformi in uscita dalla linea. Per un processo a lotti, dividi il tempo tra i lotti per il numero di unità conformi per lotto. Usa la produzione complessiva delle postazioni parallele quando la domanda le riguarda tutte.
+Il takt time stabilisce il ritmo richiesto. Il tempo ciclo effettivo misura l’intervallo medio tra le unità conformi in uscita dalla linea. Usa la produzione complessiva delle postazioni parallele quando la domanda le riguarda tutte.
 
 A 50 secondi per unità, lo stesso turno può completare **540 unità**. Le 60 unità rimanenti richiedono **altri 50 minuti** a quel ritmo. La capacità viene arrotondata per difetto alle unità intere. Anche se il numero di unità intere corrisponde all’ordine, può restare un po’ di tempo prima di completare l’unità successiva.
 

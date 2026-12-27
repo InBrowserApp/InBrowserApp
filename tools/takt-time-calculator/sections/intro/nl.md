@@ -10,7 +10,7 @@ Na 30 minuten pauze blijven 450 productieminuten of 27000 seconden over. Voor ee
 
 ## Takttijd en cyclustijd
 
-De takttijd bepaalt het benodigde tempo. De werkelijke cyclustijd meet het gemiddelde interval tussen goedgekeurde eenheden die de lijn verlaten. Deel bij een batchproces de tijd tussen batches door het aantal goedgekeurde eenheden per batch. Gebruik de gezamenlijke productie van parallelle stations als de vraag voor alle stations geldt.
+De takttijd bepaalt het benodigde tempo. De werkelijke cyclustijd meet het gemiddelde interval tussen goedgekeurde eenheden die de lijn verlaten. Gebruik de gezamenlijke productie van parallelle stations als de vraag voor alle stations geldt.
 
 Bij 50 seconden per eenheid kan dezelfde ploeg **540 eenheden** afronden. De resterende 60 eenheden vergen bij dat tempo **50 minuten extra**. De capaciteit wordt naar beneden afgerond op hele eenheden. Ook als het aantal hele eenheden gelijk is aan de order, kan er nog wat tijd overblijven voordat de volgende eenheid klaar is.
 

@@ -21,6 +21,11 @@ export function format(value: Decimal, lang: string) {
     .toLocaleString(lang, { useGrouping: false, maximumSignificantDigits: 8 })
 }
 
+// Rounding a maximum cycle time up can leave the shift one unit short.
+export function target(value: Decimal, lang: string) {
+  return format(value.toSignificantDigits(8, Decimal.ROUND_DOWN), lang)
+}
+
 export function calculate(input: typeof example, lang: string) {
   const errors: Partial<Record<Field, "positive" | "whole" | "breakError">> = {}
   function read(key: Field) {
@@ -59,7 +64,6 @@ export function calculate(input: typeof example, lang: string) {
   const compare = (secondsPerUnit: Decimal) => {
     const capacity = seconds.divToInt(secondsPerUnit)
     return {
-      cycle: secondsPerUnit,
       capacity,
       gap: capacity.minus(demand),
       remaining: seconds.minus(secondsPerUnit.times(demand)).div(60),

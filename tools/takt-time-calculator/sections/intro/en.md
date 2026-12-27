@@ -10,7 +10,7 @@ After 30 minutes of breaks, an eight-hour shift has 450 production minutes, or 2
 
 ## Takt time vs. cycle time
 
-Takt time sets the target pace. Actual cycle time measures the average interval between good units leaving the line. For a batch process, divide the time between batches by the number of good units per batch. Use the combined output of parallel stations when the demand covers all of them.
+Takt time sets the target pace. Actual cycle time measures the average interval between good units leaving the line. Use the combined output of parallel stations when the demand covers all of them.
 
 At 50 seconds per unit, the same shift can finish **540 units**. The remaining 60 units require **50 more minutes** at that pace. Capacity rounds down to complete units. Even if the whole-unit count matches the order, a little time may remain before the next unit could be completed.
 
