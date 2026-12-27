@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "حاسبة الدفع وكمية الحركة",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "حاسبة المستوى المائل",
     slug: "inclined-plane-calculator",
   },

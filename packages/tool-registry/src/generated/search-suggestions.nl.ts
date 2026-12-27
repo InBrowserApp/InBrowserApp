@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Impuls en krachtstoot berekenen",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Hellend vlak calculator",
     slug: "inclined-plane-calculator",
   },

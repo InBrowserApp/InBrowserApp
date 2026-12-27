@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "冲量与动量计算器",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "斜面计算器",
     slug: "inclined-plane-calculator",
   },

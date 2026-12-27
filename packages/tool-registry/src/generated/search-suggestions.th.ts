@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "เครื่องคำนวณการดลและโมเมนตัม",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "เครื่องคำนวณพื้นเอียง",
     slug: "inclined-plane-calculator",
   },

@@ -92710,6 +92710,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "impulse-and-momentum-calculator",
+    category: "science",
+    icon: "arrow-left-right",
+    tags: [
+      "impulse",
+      "linear momentum",
+      "change in momentum",
+      "impulse momentum theorem",
+      "average force",
+      "collision",
+      "physics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الدفع وكمية الحركة",
+        description:
+          "احسب الدفع من الكتلة والسرعات الموقّعة أو من متوسط القوة والزمن. احسب كمية الحركة الابتدائية والنهائية ومتوسط القوة أثناء الارتداد.",
+      },
+      de: {
+        name: "Kraftstoß und Impuls berechnen",
+        description:
+          "Berechne den Kraftstoß aus Masse und vorzeichenbehafteten Geschwindigkeiten oder aus mittlerer Kraft und Zeit. Bestimme Anfangs- und Endimpuls sowie mittlere Kraft beim Rückprall.",
+      },
+      en: {
+        name: "Impulse and Momentum Calculator",
+        description:
+          "Find impulse from mass and signed velocities or from average force and time. Calculate initial and final momentum and the average force during a rebound.",
+      },
+      es: {
+        name: "Calculadora de impulso y cantidad de movimiento",
+        description:
+          "Calcula el impulso a partir de la masa y las velocidades con signo o de la fuerza media y el tiempo. Obtén la cantidad de movimiento inicial y final y la fuerza media en un rebote.",
+      },
+      fr: {
+        name: "Calculateur d’impulsion et de quantité de mouvement",
+        description:
+          "Calculez l’impulsion à partir de la masse et des vitesses signées ou de la force moyenne et du temps. Obtenez les quantités de mouvement initiale et finale et la force moyenne lors d’un rebond.",
+      },
+      he: {
+        name: "מחשבון מתקף ותנע",
+        description:
+          "חישוב מתקף ממסה ומהירויות עם סימן או מכוח ממוצע וזמן. חשבו תנע התחלתי וסופי וכוח ממוצע בעת ניתור.",
+      },
+      hi: {
+        name: "आवेग और संवेग कैलकुलेटर",
+        description:
+          "द्रव्यमान और चिह्न सहित वेगों या औसत बल और समय से आवेग निकालें। प्रारंभिक और अंतिम संवेग तथा वापस उछलने का औसत बल निकालें।",
+      },
+      id: {
+        name: "Kalkulator Impuls dan Momentum",
+        description:
+          "Hitung impuls dari massa dan kecepatan bertanda atau dari gaya rata-rata dan waktu. Hitung momentum awal dan akhir serta gaya rata-rata saat memantul.",
+      },
+      it: {
+        name: "Calcolatore di impulso e quantità di moto",
+        description:
+          "Calcola l’impulso da massa e velocità con segno o da forza media e tempo. Trova quantità di moto iniziale e finale e forza media durante un rimbalzo.",
+      },
+      ja: {
+        name: "力積と運動量の計算機",
+        description:
+          "質量と符号付き速度、または平均力と時間から力積を求めます。衝突前後の運動量や反発中の平均力も計算できます。",
+      },
+      ko: {
+        name: "충격량과 운동량 계산기",
+        description:
+          "질량과 부호가 있는 속도 또는 평균 힘과 시간으로 충격량을 구하세요. 충돌 전후 운동량과 반발 중 평균 힘을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Impuls dan Momentum",
+        description:
+          "Cari impuls daripada jisim dan halaju bertanda atau daya purata dan masa. Kira momentum awal dan akhir serta daya purata semasa lantunan.",
+      },
+      nl: {
+        name: "Impuls en krachtstoot berekenen",
+        description:
+          "Bereken krachtstoot uit massa en snelheden met teken of uit gemiddelde kracht en tijd. Bereken begin- en eindimpuls en de gemiddelde kracht bij een terugkaatsing.",
+      },
+      no: {
+        name: "Impuls og bevegelsesmengde",
+        description:
+          "Finn kraftimpuls fra masse og hastigheter med fortegn eller fra gjennomsnittskraft og tid. Beregn bevegelsesmengde før og etter samt gjennomsnittskraft ved tilbakesprett.",
+      },
+      pl: {
+        name: "Kalkulator impulsu i pędu",
+        description:
+          "Oblicz impuls siły z masy i prędkości ze znakami lub ze średniej siły i czasu. Znajdź pęd początkowy i końcowy oraz średnią siłę odbicia.",
+      },
+      pt: {
+        name: "Calculadora de impulso e quantidade de movimento",
+        description:
+          "Calcule o impulso pela massa e velocidades com sinal ou pela força média e tempo. Encontre as quantidades de movimento inicial e final e a força média em um rebote.",
+      },
+      ru: {
+        name: "Калькулятор импульса и количества движения",
+        description:
+          "Найдите импульс силы по массе и скоростям со знаками или по средней силе и времени. Рассчитайте начальный и конечный импульс тела и среднюю силу при отскоке.",
+      },
+      sv: {
+        name: "Impuls och rörelsemängd",
+        description:
+          "Beräkna impuls från massa och hastigheter med tecken eller från medelkraft och tid. Beräkna rörelsemängd före och efter samt medelkraft vid studs.",
+      },
+      th: {
+        name: "เครื่องคำนวณการดลและโมเมนตัม",
+        description:
+          "หาการดลจากมวลและความเร็วที่มีทิศทาง หรือจากแรงเฉลี่ยและเวลา คำนวณโมเมนตัมต้นและปลายรวมถึงแรงเฉลี่ยขณะกระดอน",
+      },
+      tr: {
+        name: "İtme ve Momentum Hesaplayıcı",
+        description:
+          "Kütle ve işaretli hızlardan veya ortalama kuvvet ve süreden itmeyi bulun. İlk ve son momentumu ve bir sekme sırasında ortalama kuvveti hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính xung lượng và động lượng",
+        description:
+          "Tìm xung lượng từ khối lượng và vận tốc có dấu hoặc từ lực trung bình và thời gian. Tính động lượng đầu, cuối và lực trung bình khi bật lại.",
+      },
+      "zh-CN": {
+        name: "冲量与动量计算器",
+        description:
+          "根据质量和带方向的速度，或平均力与时间计算冲量。计算初末动量及反弹期间的平均力。",
+      },
+      "zh-TW": {
+        name: "衝量與動量計算機",
+        description:
+          "根據質量和帶方向的速度，或平均力與時間計算衝量。計算初末動量及反彈期間的平均力。",
+      },
+    },
+  },
+  {
     slug: "inclined-plane-calculator",
     category: "science",
     icon: "triangle",

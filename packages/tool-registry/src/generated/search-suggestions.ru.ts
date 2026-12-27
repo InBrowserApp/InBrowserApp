@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Калькулятор импульса и количества движения",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Калькулятор наклонной плоскости",
     slug: "inclined-plane-calculator",
   },
