@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "उत्प्लावन बल कैलकुलेटर",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "वीडियो में सबटाइटल स्थायी रूप से जोड़ें",
     slug: "burn-subtitles-into-video",

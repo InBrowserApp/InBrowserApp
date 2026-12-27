@@ -25196,6 +25196,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "buoyancy-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "buoyancy",
+      "buoyant force",
+      "Archimedes principle",
+      "water displacement",
+      "float or sink",
+      "submerged volume",
+      "fluid density",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قوة الطفو",
+        description:
+          "احسب قوة الطفو في المياه العذبة أو مياه البحر أو مائع تختاره. أضف الكتلة لمعرفة ما إذا كان الجسم يطفو ونسبة حجمه المغمورة.",
+      },
+      de: {
+        name: "Auftrieb berechnen",
+        description:
+          "Berechne die Auftriebskraft in Süßwasser, Meerwasser oder einem eigenen Fluid. Ergänze die Masse und sieh, ob ein Körper schwimmt und welcher Volumenanteil eintaucht.",
+      },
+      en: {
+        name: "Buoyancy Calculator",
+        description:
+          "Calculate buoyant force in fresh water, seawater or a custom fluid. Add mass to see if an object floats and what percentage of its volume stays submerged.",
+      },
+      es: {
+        name: "Calculadora de empuje de Arquímedes",
+        description:
+          "Calcula el empuje en agua dulce, agua de mar u otro fluido. Añade la masa para saber si un objeto flota y qué porcentaje de su volumen queda sumergido.",
+      },
+      fr: {
+        name: "Calculateur de poussée d’Archimède",
+        description:
+          "Calculez la poussée d’Archimède dans l’eau douce, l’eau de mer ou un autre fluide. Ajoutez la masse pour savoir si un objet flotte et quelle part de son volume reste immergée.",
+      },
+      he: {
+        name: "מחשבון כוח ציפה",
+        description:
+          "חישוב כוח ציפה במים מתוקים, במי ים או בנוזל מותאם. הוסיפו מסה כדי לבדוק אם הגוף צף ומה אחוז הנפח השקוע.",
+      },
+      hi: {
+        name: "उत्प्लावन बल कैलकुलेटर",
+        description:
+          "मीठे पानी, समुद्री पानी या चुने हुए द्रव में उत्प्लावन बल निकालें। द्रव्यमान जोड़कर देखें कि वस्तु तैरेगी और उसका कितना प्रतिशत आयतन डूबेगा।",
+      },
+      id: {
+        name: "Kalkulator Gaya Apung",
+        description:
+          "Hitung gaya apung dalam air tawar, air laut, atau fluida khusus. Tambahkan massa untuk melihat apakah benda mengapung dan persentase volume yang terendam.",
+      },
+      it: {
+        name: "Calcolatore della spinta di Archimede",
+        description:
+          "Calcola la spinta di Archimede in acqua dolce, acqua di mare o un fluido personalizzato. Aggiungi la massa per vedere se un oggetto galleggia e quale percentuale del volume resta immersa.",
+      },
+      ja: {
+        name: "浮力計算機",
+        description:
+          "淡水、海水、または任意の流体中の浮力を計算します。質量を入力すると、浮くかどうかと水面下の体積割合も確認できます。",
+      },
+      ko: {
+        name: "부력 계산기",
+        description:
+          "민물, 바닷물 또는 직접 지정한 유체의 부력을 계산하세요. 질량을 추가하면 물체가 뜨는지와 잠긴 부피의 비율을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Daya Apungan",
+        description:
+          "Kira daya apungan dalam air tawar, air laut atau bendalir tersuai. Tambah jisim untuk melihat sama ada objek terapung dan peratus isipadu yang tenggelam.",
+      },
+      nl: {
+        name: "Opwaartse kracht berekenen",
+        description:
+          "Bereken opwaartse kracht in zoet water, zeewater of een eigen vloeistof. Voeg massa toe om te zien of een voorwerp drijft en welk volumepercentage onder water blijft.",
+      },
+      no: {
+        name: "Beregn oppdrift",
+        description:
+          "Beregn oppdriftskraft i ferskvann, sjøvann eller en egendefinert væske. Legg til masse for å se om et objekt flyter og hvor stor andel av volumet som er under vann.",
+      },
+      pl: {
+        name: "Kalkulator siły wyporu",
+        description:
+          "Oblicz siłę wyporu w wodzie słodkiej, morskiej lub własnym płynie. Dodaj masę, aby sprawdzić pływanie i procent objętości pod powierzchnią.",
+      },
+      pt: {
+        name: "Calculadora de empuxo",
+        description:
+          "Calcule o empuxo em água doce, água do mar ou outro fluido. Adicione a massa para saber se um objeto flutua e qual porcentagem do volume fica submersa.",
+      },
+      ru: {
+        name: "Калькулятор силы Архимеда",
+        description:
+          "Рассчитайте выталкивающую силу в пресной, морской воде или другой жидкости. Добавьте массу, чтобы узнать, всплывёт ли тело и какая доля объёма будет под водой.",
+      },
+      sv: {
+        name: "Beräkna lyftkraft i vätskor",
+        description:
+          "Beräkna lyftkraft i sötvatten, havsvatten eller en egen vätska. Lägg till massa för att se om ett föremål flyter och hur stor andel av volymen som är under ytan.",
+      },
+      th: {
+        name: "เครื่องคำนวณแรงลอยตัว",
+        description:
+          "คำนวณแรงลอยตัวในน้ำจืด น้ำทะเล หรือของไหลที่กำหนดเอง เพิ่มมวลเพื่อดูว่าวัตถุลอยหรือไม่และมีปริมาตรจมอยู่กี่เปอร์เซ็นต์",
+      },
+      tr: {
+        name: "Kaldırma Kuvveti Hesaplayıcı",
+        description:
+          "Tatlı suda, deniz suyunda veya özel bir akışkanda kaldırma kuvvetini hesaplayın. Cismin yüzüp yüzmediğini ve hacminin yüzde kaçının battığını görmek için kütleyi ekleyin.",
+      },
+      vi: {
+        name: "Máy tính lực đẩy Ác-si-mét",
+        description:
+          "Tính lực đẩy trong nước ngọt, nước biển hoặc chất lưu tùy chọn. Thêm khối lượng để xem vật có nổi không và tỷ lệ thể tích chìm.",
+      },
+      "zh-CN": {
+        name: "浮力计算器",
+        description:
+          "计算淡水、海水或自定义流体中的浮力。输入质量后可判断物体是否漂浮，以及浸没体积的百分比。",
+      },
+      "zh-TW": {
+        name: "浮力計算機",
+        description:
+          "計算淡水、海水或自訂流體中的浮力。輸入質量後可判斷物體是否漂浮，以及浸沒體積的百分比。",
+      },
+    },
+    relatedTools: [
+      "density-calculator",
+      "hydrostatic-pressure-calculator",
+      "volume-calculator",
+      "force-calculator",
+    ],
+  },
+  {
     slug: "burn-subtitles-into-video",
     category: "video",
     icon: "captions",
@@ -242566,6 +242703,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "bulk-barcode-label-generator",
       "bulk-barcode-scanner",
       "qr-code-reader",
+    ],
+  },
+  "buoyancy-calculator": {
+    slug: "buoyancy-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "buoyancy",
+      "buoyant force",
+      "Archimedes principle",
+      "water displacement",
+      "float or sink",
+      "submerged volume",
+      "fluid density",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قوة الطفو",
+        description:
+          "احسب قوة الطفو في المياه العذبة أو مياه البحر أو مائع تختاره. أضف الكتلة لمعرفة ما إذا كان الجسم يطفو ونسبة حجمه المغمورة.",
+      },
+      de: {
+        name: "Auftrieb berechnen",
+        description:
+          "Berechne die Auftriebskraft in Süßwasser, Meerwasser oder einem eigenen Fluid. Ergänze die Masse und sieh, ob ein Körper schwimmt und welcher Volumenanteil eintaucht.",
+      },
+      en: {
+        name: "Buoyancy Calculator",
+        description:
+          "Calculate buoyant force in fresh water, seawater or a custom fluid. Add mass to see if an object floats and what percentage of its volume stays submerged.",
+      },
+      es: {
+        name: "Calculadora de empuje de Arquímedes",
+        description:
+          "Calcula el empuje en agua dulce, agua de mar u otro fluido. Añade la masa para saber si un objeto flota y qué porcentaje de su volumen queda sumergido.",
+      },
+      fr: {
+        name: "Calculateur de poussée d’Archimède",
+        description:
+          "Calculez la poussée d’Archimède dans l’eau douce, l’eau de mer ou un autre fluide. Ajoutez la masse pour savoir si un objet flotte et quelle part de son volume reste immergée.",
+      },
+      he: {
+        name: "מחשבון כוח ציפה",
+        description:
+          "חישוב כוח ציפה במים מתוקים, במי ים או בנוזל מותאם. הוסיפו מסה כדי לבדוק אם הגוף צף ומה אחוז הנפח השקוע.",
+      },
+      hi: {
+        name: "उत्प्लावन बल कैलकुलेटर",
+        description:
+          "मीठे पानी, समुद्री पानी या चुने हुए द्रव में उत्प्लावन बल निकालें। द्रव्यमान जोड़कर देखें कि वस्तु तैरेगी और उसका कितना प्रतिशत आयतन डूबेगा।",
+      },
+      id: {
+        name: "Kalkulator Gaya Apung",
+        description:
+          "Hitung gaya apung dalam air tawar, air laut, atau fluida khusus. Tambahkan massa untuk melihat apakah benda mengapung dan persentase volume yang terendam.",
+      },
+      it: {
+        name: "Calcolatore della spinta di Archimede",
+        description:
+          "Calcola la spinta di Archimede in acqua dolce, acqua di mare o un fluido personalizzato. Aggiungi la massa per vedere se un oggetto galleggia e quale percentuale del volume resta immersa.",
+      },
+      ja: {
+        name: "浮力計算機",
+        description:
+          "淡水、海水、または任意の流体中の浮力を計算します。質量を入力すると、浮くかどうかと水面下の体積割合も確認できます。",
+      },
+      ko: {
+        name: "부력 계산기",
+        description:
+          "민물, 바닷물 또는 직접 지정한 유체의 부력을 계산하세요. 질량을 추가하면 물체가 뜨는지와 잠긴 부피의 비율을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Daya Apungan",
+        description:
+          "Kira daya apungan dalam air tawar, air laut atau bendalir tersuai. Tambah jisim untuk melihat sama ada objek terapung dan peratus isipadu yang tenggelam.",
+      },
+      nl: {
+        name: "Opwaartse kracht berekenen",
+        description:
+          "Bereken opwaartse kracht in zoet water, zeewater of een eigen vloeistof. Voeg massa toe om te zien of een voorwerp drijft en welk volumepercentage onder water blijft.",
+      },
+      no: {
+        name: "Beregn oppdrift",
+        description:
+          "Beregn oppdriftskraft i ferskvann, sjøvann eller en egendefinert væske. Legg til masse for å se om et objekt flyter og hvor stor andel av volumet som er under vann.",
+      },
+      pl: {
+        name: "Kalkulator siły wyporu",
+        description:
+          "Oblicz siłę wyporu w wodzie słodkiej, morskiej lub własnym płynie. Dodaj masę, aby sprawdzić pływanie i procent objętości pod powierzchnią.",
+      },
+      pt: {
+        name: "Calculadora de empuxo",
+        description:
+          "Calcule o empuxo em água doce, água do mar ou outro fluido. Adicione a massa para saber se um objeto flutua e qual porcentagem do volume fica submersa.",
+      },
+      ru: {
+        name: "Калькулятор силы Архимеда",
+        description:
+          "Рассчитайте выталкивающую силу в пресной, морской воде или другой жидкости. Добавьте массу, чтобы узнать, всплывёт ли тело и какая доля объёма будет под водой.",
+      },
+      sv: {
+        name: "Beräkna lyftkraft i vätskor",
+        description:
+          "Beräkna lyftkraft i sötvatten, havsvatten eller en egen vätska. Lägg till massa för att se om ett föremål flyter och hur stor andel av volymen som är under ytan.",
+      },
+      th: {
+        name: "เครื่องคำนวณแรงลอยตัว",
+        description:
+          "คำนวณแรงลอยตัวในน้ำจืด น้ำทะเล หรือของไหลที่กำหนดเอง เพิ่มมวลเพื่อดูว่าวัตถุลอยหรือไม่และมีปริมาตรจมอยู่กี่เปอร์เซ็นต์",
+      },
+      tr: {
+        name: "Kaldırma Kuvveti Hesaplayıcı",
+        description:
+          "Tatlı suda, deniz suyunda veya özel bir akışkanda kaldırma kuvvetini hesaplayın. Cismin yüzüp yüzmediğini ve hacminin yüzde kaçının battığını görmek için kütleyi ekleyin.",
+      },
+      vi: {
+        name: "Máy tính lực đẩy Ác-si-mét",
+        description:
+          "Tính lực đẩy trong nước ngọt, nước biển hoặc chất lưu tùy chọn. Thêm khối lượng để xem vật có nổi không và tỷ lệ thể tích chìm.",
+      },
+      "zh-CN": {
+        name: "浮力计算器",
+        description:
+          "计算淡水、海水或自定义流体中的浮力。输入质量后可判断物体是否漂浮，以及浸没体积的百分比。",
+      },
+      "zh-TW": {
+        name: "浮力計算機",
+        description:
+          "計算淡水、海水或自訂流體中的浮力。輸入質量後可判斷物體是否漂浮，以及浸沒體積的百分比。",
+      },
+    },
+    relatedTools: [
+      "density-calculator",
+      "hydrostatic-pressure-calculator",
+      "volume-calculator",
+      "force-calculator",
     ],
   },
   "burn-subtitles-into-video": {

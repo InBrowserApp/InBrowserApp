@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "מחשבון כוח ציפה",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "הטמעת כתוביות בווידאו",
     slug: "burn-subtitles-into-video",

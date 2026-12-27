@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "Calculadora de empuje de Arquímedes",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "Incrustar subtítulos en un vídeo",
     slug: "burn-subtitles-into-video",

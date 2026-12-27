@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "Kalkulator siły wyporu",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "Wypalanie napisów w wideo",
     slug: "burn-subtitles-into-video",

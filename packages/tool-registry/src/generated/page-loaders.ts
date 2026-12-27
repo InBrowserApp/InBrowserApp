@@ -250,6 +250,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/bulk-barcode-label-generator/page"),
   "bulk-barcode-scanner": () => import("@tool/bulk-barcode-scanner/page"),
   "bulk-qr-code-generator": () => import("@tool/bulk-qr-code-generator/page"),
+  "buoyancy-calculator": () => import("@tool/buoyancy-calculator/page"),
   "burn-subtitles-into-video": () =>
     import("@tool/burn-subtitles-into-video/page"),
   "business-card-maker": () => import("@tool/business-card-maker/page"),
