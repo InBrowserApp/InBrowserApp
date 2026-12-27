@@ -1,0 +1,4 @@
+{
+  "name": "HAR till CSV-konverterare",
+  "description": "Konvertera en HAR-fil till CSV för Excel eller Google Sheets. Exportera en rad per begäran med värd, sökväg, status, tidsfaser och byteantal i webbläsaren."
+}

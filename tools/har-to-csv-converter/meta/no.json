@@ -1,0 +1,4 @@
+{
+  "name": "HAR til CSV-konverterer",
+  "description": "Konverter en HAR-fil til CSV for Excel eller Google Sheets. Eksporter én rad per forespørsel med vert, bane, status, tidsfaser og byteantall i nettleseren."
+}

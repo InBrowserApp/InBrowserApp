@@ -1,0 +1,4 @@
+{
+  "name": "HAR naar CSV-converter",
+  "description": "Converteer een HAR-bestand naar CSV voor Excel of Google Sheets. Exporteer in je browser één rij per verzoek met host, pad, status, tijdfasen en aantallen bytes."
+}

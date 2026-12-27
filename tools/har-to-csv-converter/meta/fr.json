@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur HAR en CSV",
+  "description": "Convertissez un fichier HAR en CSV pour Excel ou Google Sheets. Retrouvez pour chaque requête l’hôte, le chemin, le statut HTTP, la durée de chaque phase et les tailles en octets."
+}

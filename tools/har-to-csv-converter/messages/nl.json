@@ -1,0 +1,22 @@
+{
+  "chooseFile": "HAR-bestand kiezen",
+  "changeFile": "Bestand wijzigen",
+  "dropHint": "Zet hier een netwerkopname neer",
+  "privacy": "Je opname blijft in deze browser.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "download": "CSV downloaden",
+  "busy": "Verzoeken lezen…",
+  "error": "Kan dit bestand niet lezen. Kies een HAR-export in UTF-8.",
+  "large": "Het bestand is groter dan 20 MiB of bevat meer dan 20000 verzoeken. Exporteer een kortere opname.",
+  "invalid": "Ongeldige HAR-gegevens. Exporteer de opname opnieuw via het netwerkpaneel.",
+  "empty": "Geen verzoeken gevonden. Neem een paginalading op en exporteer deze opnieuw.",
+  "total": "Verzoeken",
+  "columns": "Kolommen",
+  "preview": "Het voorbeeld toont vier velden van de eerste 10 verzoeken. Het CSV-bestand bevat alle verzoeken.",
+  "notice": "Query’s, headers en inhoud worden weggelaten. Controleer hosts en paden op gevoelige gegevens voordat je deelt.",
+  "method": "Methode",
+  "address": "Host en pad",
+  "status": "Status",
+  "duration": "Duur (ms)"
+}

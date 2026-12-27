@@ -1,0 +1,4 @@
+{
+  "name": "HAR-zu-CSV-Konverter",
+  "description": "Eine HAR-Datei für Excel oder Google Sheets in CSV umwandeln. Pro Anfrage eine Zeile mit Host, Pfad, Status, Zeitphasen und Bytezahlen im Browser exportieren."
+}

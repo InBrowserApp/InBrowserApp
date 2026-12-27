@@ -1,0 +1,4 @@
+{
+  "name": "HAR 转 CSV 转换器",
+  "description": "将 HAR 文件转换为适用于 Excel 或 Google Sheets 的 CSV。在浏览器中为每个请求导出一行，包括主机、路径、状态、各阶段耗时和字节数。"
+}

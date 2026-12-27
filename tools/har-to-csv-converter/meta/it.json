@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da HAR a CSV",
+  "description": "Converti un file HAR in CSV per Excel o Google Sheets. Esporta nel browser una riga per richiesta con host, percorso, stato, fasi temporali e quantità di byte."
+}

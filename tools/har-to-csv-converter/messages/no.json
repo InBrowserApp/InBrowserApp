@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Velg HAR-fil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Slipp et nettverksopptak her",
+  "privacy": "Opptaket blir i denne nettleseren.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "download": "Last ned CSV",
+  "busy": "Leser forespørsler…",
+  "error": "Kan ikke lese filen. Velg en HAR-eksport i UTF-8.",
+  "large": "Filen overstiger 20 MiB eller 20000 forespørsler. Eksporter et kortere opptak.",
+  "invalid": "Ugyldige HAR-data. Eksporter opptaket på nytt fra nettverkspanelet.",
+  "empty": "Fant ingen forespørsler. Ta opp en sidelasting og eksporter den på nytt.",
+  "total": "Forespørsler",
+  "columns": "Kolonner",
+  "preview": "Forhåndsvisningen viser fire felt for de første 10 forespørslene. CSV-filen inneholder alle forespørslene.",
+  "notice": "Spørringer, headere og innhold utelates. Se etter sensitive data i verter og baner før du deler.",
+  "method": "Metode",
+  "address": "Vert og bane",
+  "status": "Status",
+  "duration": "Varighet (ms)"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter HAR na CSV",
+  "description": "Konwertuj plik HAR na CSV do programu Excel lub Arkuszy Google. Wyeksportuj w przeglądarce jeden wiersz na żądanie z hostem, ścieżką, statusem, czasami faz i rozmiarami w bajtach."
+}

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Scegli file HAR",
+  "changeFile": "Cambia file",
+  "dropHint": "Trascina qui una registrazione di rete",
+  "privacy": "La registrazione rimane in questo browser.",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "download": "Scarica CSV",
+  "busy": "Lettura delle richieste…",
+  "error": "Impossibile leggere il file. Scegli un’esportazione HAR in UTF-8.",
+  "large": "Il file supera 20 MiB o 20000 richieste. Esporta una registrazione più breve.",
+  "invalid": "Dati HAR non validi. Esporta di nuovo la registrazione dal pannello Rete.",
+  "empty": "Nessuna richiesta trovata. Registra il caricamento di una pagina ed esportalo di nuovo.",
+  "total": "Richieste",
+  "columns": "Colonne",
+  "preview": "L’anteprima mostra quattro campi per le prime 10 richieste. Il CSV include tutte le richieste.",
+  "notice": "Query, intestazioni e corpi sono omessi. Controlla host e percorsi per individuare dati sensibili prima della condivisione.",
+  "method": "Metodo",
+  "address": "Host e percorso",
+  "status": "Stato",
+  "duration": "Durata (ms)"
+}

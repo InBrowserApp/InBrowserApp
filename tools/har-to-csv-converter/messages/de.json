@@ -1,0 +1,22 @@
+{
+  "chooseFile": "HAR-Datei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Netzwerkaufzeichnung hier ablegen",
+  "privacy": "Die Aufzeichnung bleibt in diesem Browser.",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "download": "CSV herunterladen",
+  "busy": "Anfragen werden gelesen…",
+  "error": "Datei kann nicht gelesen werden. Wähle einen HAR-Export in UTF-8.",
+  "large": "Die Datei überschreitet 20 MiB oder 20000 Anfragen. Exportiere eine kürzere Aufzeichnung.",
+  "invalid": "Ungültige HAR-Daten. Exportiere die Aufzeichnung erneut über den Netzwerkbereich.",
+  "empty": "Keine Anfragen gefunden. Zeichne einen Seitenaufruf auf und exportiere ihn erneut.",
+  "total": "Anfragen",
+  "columns": "Spalten",
+  "preview": "Die Vorschau zeigt vier Felder der ersten 10 Anfragen. Die CSV-Datei enthält alle Anfragen.",
+  "notice": "Abfragen, Header und Inhalte werden ausgelassen. Prüfe Hosts und Pfade vor dem Teilen auf sensible Daten.",
+  "method": "Methode",
+  "address": "Host und Pfad",
+  "status": "Status",
+  "duration": "Dauer (ms)"
+}
