@@ -6418,6 +6418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "image",
+    name: "יוצר טקסטורה רציפה",
+    slug: "seamless-texture-maker",
+  },
+  {
     category: "random",
     name: "הגרלת הגמד והענק",
     slug: "secret-santa-generator",

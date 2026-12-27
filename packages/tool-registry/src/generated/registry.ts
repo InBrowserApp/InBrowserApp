@@ -172937,6 +172937,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["pbkdf2-key-derivation"],
   },
   {
+    slug: "seamless-texture-maker",
+    category: "image",
+    secondaryCategories: ["3d-cad"],
+    icon: "grid-3x3",
+    tags: [
+      "seamless texture maker",
+      "tileable image",
+      "repeating pattern",
+      "texture checker",
+      "seamless background",
+      "edge blending",
+      "3D texture",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد خامات بلا فواصل",
+        description:
+          "أنشئ خامة قابلة للتكرار من صورة بمزج الحواف المتقابلة. قارن التكرار في معاينة ⁨3 × 3⁩ ونزّل بلاطة PNG واحدة للخلفيات أو خامات ثلاثية الأبعاد.",
+      },
+      de: {
+        name: "Nahtlose Textur erstellen",
+        description:
+          "Erstelle eine kachelbare Textur aus einem Foto, indem gegenüberliegende Ränder überblendet werden. Vergleiche Wiederholungen in einer 3 × 3 Vorschau und lade eine PNG-Kachel für Hintergründe oder 3D-Materialien herunter.",
+      },
+      en: {
+        name: "Seamless Texture Maker",
+        description:
+          "Make a tileable texture from a photo by blending opposite edges. Compare repeats in a 3 × 3 preview and download one PNG tile for backgrounds or 3D materials.",
+      },
+      es: {
+        name: "Creador de texturas sin costuras",
+        description:
+          "Crea una textura repetible a partir de una foto mediante la mezcla de bordes opuestos. Compara las repeticiones en una vista previa de 3 × 3 y descarga una tesela PNG para fondos o materiales 3D.",
+      },
+      fr: {
+        name: "Créateur de texture raccordable",
+        description:
+          "Créez une texture répétable à partir d’une photo en fusionnant les bords opposés. Comparez les répétitions dans un aperçu 3 × 3 et téléchargez une tuile PNG pour les arrière-plans ou les matériaux 3D.",
+      },
+      he: {
+        name: "יוצר טקסטורה רציפה",
+        description:
+          "יוצרים טקסטורה חוזרת מתמונה באמצעות מיזוג קצוות נגדיים. משווים חזרות בתצוגה מקדימה של ⁨3 × 3⁩ ומורידים אריח PNG אחד לרקע או לחומר תלת־ממדי.",
+      },
+      hi: {
+        name: "सीमलेस टेक्सचर मेकर",
+        description:
+          "विपरीत किनारों को मिलाकर फोटो से दोहराया जा सकने वाला टेक्सचर बनाएं। 3 × 3 प्रीव्यू में दोहराव देखें और बैकग्राउंड या 3D मटीरियल के लिए एक PNG टाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Tekstur Tanpa Sambungan",
+        description:
+          "Buat tekstur yang dapat diulang dari foto dengan membaurkan sisi yang berlawanan. Bandingkan pengulangan dalam pratinjau 3 × 3 dan unduh satu ubin PNG untuk latar belakang atau material 3D.",
+      },
+      it: {
+        name: "Crea texture senza giunzioni",
+        description:
+          "Crea una texture ripetibile da una foto sfumando i bordi opposti. Confronta le ripetizioni in un’anteprima 3 × 3 e scarica una tessera PNG per sfondi o materiali 3D.",
+      },
+      ja: {
+        name: "シームレステクスチャ作成",
+        description:
+          "向かい合う辺をブレンドして写真から繰り返し可能なテクスチャを作成します。3 × 3 のプレビューで繰り返しを確認し、背景や 3D マテリアル用の PNG タイルをダウンロードできます。",
+      },
+      ko: {
+        name: "이음새 없는 텍스처 만들기",
+        description:
+          "마주 보는 가장자리를 혼합해 사진을 반복 가능한 텍스처로 만듭니다. 3 × 3 미리보기에서 반복을 비교하고 배경이나 3D 재질에 사용할 PNG 타일 하나를 다운로드하세요.",
+      },
+      ms: {
+        name: "Pembuat Tekstur Lancar",
+        description:
+          "Hasilkan tekstur boleh ulang daripada foto dengan mengadun tepi yang bertentangan. Bandingkan ulangan dalam pratonton 3 × 3 dan muat turun satu jubin PNG untuk latar atau bahan 3D.",
+      },
+      nl: {
+        name: "Naadloze textuur maken",
+        description:
+          "Maak een herhaalbare textuur van een foto door tegenoverliggende randen te mengen. Vergelijk herhalingen in een voorbeeld van 3 × 3 en download één PNG-tegel voor achtergronden of 3D-materialen.",
+      },
+      no: {
+        name: "Lag sømløs tekstur",
+        description:
+          "Lag en repeterbar tekstur fra et bilde ved å blande motsatte kanter. Sammenlign gjentakelser i en forhåndsvisning på 3 × 3 og last ned én PNG-rute til bakgrunner eller 3D-materialer.",
+      },
+      pl: {
+        name: "Generator tekstur bez szwów",
+        description:
+          "Utwórz teksturę do powtarzania ze zdjęcia przez połączenie przeciwległych krawędzi. Porównaj powtórzenia w podglądzie 3 × 3 i pobierz jeden kafelek PNG do tła lub materiału 3D.",
+      },
+      pt: {
+        name: "Criador de texturas sem emendas",
+        description:
+          "Crie uma textura repetível a partir de uma foto misturando bordas opostas. Compare as repetições em uma prévia 3 × 3 e baixe um bloco PNG para fundos ou materiais 3D.",
+      },
+      ru: {
+        name: "Создание бесшовной текстуры",
+        description:
+          "Создайте бесшовную текстуру из фотографии, смешав противоположные края. Сравните повторение 3 × 3 и скачайте один PNG-фрагмент для фона или 3D-материала.",
+      },
+      sv: {
+        name: "Skapa sömlös textur",
+        description:
+          "Skapa en upprepningsbar textur från ett foto genom att blanda motstående kanter. Jämför upprepningar i en förhandsvisning på 3 × 3 och ladda ner en PNG-ruta för bakgrunder eller 3D-material.",
+      },
+      th: {
+        name: "เครื่องมือสร้างพื้นผิวไร้รอยต่อ",
+        description:
+          "สร้างพื้นผิวที่เรียงซ้ำได้จากภาพถ่ายโดยผสมขอบด้านตรงข้าม เปรียบเทียบการเรียงซ้ำในภาพตัวอย่าง 3 × 3 และดาวน์โหลดไทล์ PNG หนึ่งภาพสำหรับพื้นหลังหรือวัสดุ 3D",
+      },
+      tr: {
+        name: "Dikişsiz Doku Oluşturucu",
+        description:
+          "Karşılıklı kenarları harmanlayarak bir fotoğraftan tekrarlanabilir doku oluşturun. 3 × 3 önizlemede tekrarları karşılaştırın ve arka planlar veya 3B malzemeler için tek bir PNG döşemesi indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo họa tiết liền mạch",
+        description:
+          "Tạo họa tiết có thể lát từ ảnh bằng cách hòa trộn các cạnh đối diện. So sánh phần lặp trong bản xem trước 3 × 3 và tải một ô PNG cho nền hoặc vật liệu 3D.",
+      },
+      "zh-CN": {
+        name: "无缝纹理制作工具",
+        description:
+          "通过混合相对边缘，将照片制作成可平铺纹理。在 3 × 3 预览中比较重复效果，并下载一个 PNG 图块用于背景或 3D 材质。",
+      },
+      "zh-TW": {
+        name: "無縫紋理製作工具",
+        description:
+          "透過混合相對邊緣，將照片製作成可平鋪紋理。在 3 × 3 預覽中比較重複效果，並下載一個 PNG 圖塊用於背景或 3D 材質。",
+      },
+    },
+    relatedTools: [
+      "normal-map-generator",
+      "image-cropper",
+      "image-resizer",
+      "css-background-pattern-generator",
+    ],
+  },
+  {
     slug: "secret-santa-generator",
     category: "random",
     secondaryCategories: ["games"],
@@ -388931,6 +389069,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["password-key-derivation"],
     relatedTools: ["pbkdf2-key-derivation"],
+  },
+  "seamless-texture-maker": {
+    slug: "seamless-texture-maker",
+    category: "image",
+    secondaryCategories: ["3d-cad"],
+    icon: "grid-3x3",
+    tags: [
+      "seamless texture maker",
+      "tileable image",
+      "repeating pattern",
+      "texture checker",
+      "seamless background",
+      "edge blending",
+      "3D texture",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد خامات بلا فواصل",
+        description:
+          "أنشئ خامة قابلة للتكرار من صورة بمزج الحواف المتقابلة. قارن التكرار في معاينة ⁨3 × 3⁩ ونزّل بلاطة PNG واحدة للخلفيات أو خامات ثلاثية الأبعاد.",
+      },
+      de: {
+        name: "Nahtlose Textur erstellen",
+        description:
+          "Erstelle eine kachelbare Textur aus einem Foto, indem gegenüberliegende Ränder überblendet werden. Vergleiche Wiederholungen in einer 3 × 3 Vorschau und lade eine PNG-Kachel für Hintergründe oder 3D-Materialien herunter.",
+      },
+      en: {
+        name: "Seamless Texture Maker",
+        description:
+          "Make a tileable texture from a photo by blending opposite edges. Compare repeats in a 3 × 3 preview and download one PNG tile for backgrounds or 3D materials.",
+      },
+      es: {
+        name: "Creador de texturas sin costuras",
+        description:
+          "Crea una textura repetible a partir de una foto mediante la mezcla de bordes opuestos. Compara las repeticiones en una vista previa de 3 × 3 y descarga una tesela PNG para fondos o materiales 3D.",
+      },
+      fr: {
+        name: "Créateur de texture raccordable",
+        description:
+          "Créez une texture répétable à partir d’une photo en fusionnant les bords opposés. Comparez les répétitions dans un aperçu 3 × 3 et téléchargez une tuile PNG pour les arrière-plans ou les matériaux 3D.",
+      },
+      he: {
+        name: "יוצר טקסטורה רציפה",
+        description:
+          "יוצרים טקסטורה חוזרת מתמונה באמצעות מיזוג קצוות נגדיים. משווים חזרות בתצוגה מקדימה של ⁨3 × 3⁩ ומורידים אריח PNG אחד לרקע או לחומר תלת־ממדי.",
+      },
+      hi: {
+        name: "सीमलेस टेक्सचर मेकर",
+        description:
+          "विपरीत किनारों को मिलाकर फोटो से दोहराया जा सकने वाला टेक्सचर बनाएं। 3 × 3 प्रीव्यू में दोहराव देखें और बैकग्राउंड या 3D मटीरियल के लिए एक PNG टाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Tekstur Tanpa Sambungan",
+        description:
+          "Buat tekstur yang dapat diulang dari foto dengan membaurkan sisi yang berlawanan. Bandingkan pengulangan dalam pratinjau 3 × 3 dan unduh satu ubin PNG untuk latar belakang atau material 3D.",
+      },
+      it: {
+        name: "Crea texture senza giunzioni",
+        description:
+          "Crea una texture ripetibile da una foto sfumando i bordi opposti. Confronta le ripetizioni in un’anteprima 3 × 3 e scarica una tessera PNG per sfondi o materiali 3D.",
+      },
+      ja: {
+        name: "シームレステクスチャ作成",
+        description:
+          "向かい合う辺をブレンドして写真から繰り返し可能なテクスチャを作成します。3 × 3 のプレビューで繰り返しを確認し、背景や 3D マテリアル用の PNG タイルをダウンロードできます。",
+      },
+      ko: {
+        name: "이음새 없는 텍스처 만들기",
+        description:
+          "마주 보는 가장자리를 혼합해 사진을 반복 가능한 텍스처로 만듭니다. 3 × 3 미리보기에서 반복을 비교하고 배경이나 3D 재질에 사용할 PNG 타일 하나를 다운로드하세요.",
+      },
+      ms: {
+        name: "Pembuat Tekstur Lancar",
+        description:
+          "Hasilkan tekstur boleh ulang daripada foto dengan mengadun tepi yang bertentangan. Bandingkan ulangan dalam pratonton 3 × 3 dan muat turun satu jubin PNG untuk latar atau bahan 3D.",
+      },
+      nl: {
+        name: "Naadloze textuur maken",
+        description:
+          "Maak een herhaalbare textuur van een foto door tegenoverliggende randen te mengen. Vergelijk herhalingen in een voorbeeld van 3 × 3 en download één PNG-tegel voor achtergronden of 3D-materialen.",
+      },
+      no: {
+        name: "Lag sømløs tekstur",
+        description:
+          "Lag en repeterbar tekstur fra et bilde ved å blande motsatte kanter. Sammenlign gjentakelser i en forhåndsvisning på 3 × 3 og last ned én PNG-rute til bakgrunner eller 3D-materialer.",
+      },
+      pl: {
+        name: "Generator tekstur bez szwów",
+        description:
+          "Utwórz teksturę do powtarzania ze zdjęcia przez połączenie przeciwległych krawędzi. Porównaj powtórzenia w podglądzie 3 × 3 i pobierz jeden kafelek PNG do tła lub materiału 3D.",
+      },
+      pt: {
+        name: "Criador de texturas sem emendas",
+        description:
+          "Crie uma textura repetível a partir de uma foto misturando bordas opostas. Compare as repetições em uma prévia 3 × 3 e baixe um bloco PNG para fundos ou materiais 3D.",
+      },
+      ru: {
+        name: "Создание бесшовной текстуры",
+        description:
+          "Создайте бесшовную текстуру из фотографии, смешав противоположные края. Сравните повторение 3 × 3 и скачайте один PNG-фрагмент для фона или 3D-материала.",
+      },
+      sv: {
+        name: "Skapa sömlös textur",
+        description:
+          "Skapa en upprepningsbar textur från ett foto genom att blanda motstående kanter. Jämför upprepningar i en förhandsvisning på 3 × 3 och ladda ner en PNG-ruta för bakgrunder eller 3D-material.",
+      },
+      th: {
+        name: "เครื่องมือสร้างพื้นผิวไร้รอยต่อ",
+        description:
+          "สร้างพื้นผิวที่เรียงซ้ำได้จากภาพถ่ายโดยผสมขอบด้านตรงข้าม เปรียบเทียบการเรียงซ้ำในภาพตัวอย่าง 3 × 3 และดาวน์โหลดไทล์ PNG หนึ่งภาพสำหรับพื้นหลังหรือวัสดุ 3D",
+      },
+      tr: {
+        name: "Dikişsiz Doku Oluşturucu",
+        description:
+          "Karşılıklı kenarları harmanlayarak bir fotoğraftan tekrarlanabilir doku oluşturun. 3 × 3 önizlemede tekrarları karşılaştırın ve arka planlar veya 3B malzemeler için tek bir PNG döşemesi indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo họa tiết liền mạch",
+        description:
+          "Tạo họa tiết có thể lát từ ảnh bằng cách hòa trộn các cạnh đối diện. So sánh phần lặp trong bản xem trước 3 × 3 và tải một ô PNG cho nền hoặc vật liệu 3D.",
+      },
+      "zh-CN": {
+        name: "无缝纹理制作工具",
+        description:
+          "通过混合相对边缘，将照片制作成可平铺纹理。在 3 × 3 预览中比较重复效果，并下载一个 PNG 图块用于背景或 3D 材质。",
+      },
+      "zh-TW": {
+        name: "無縫紋理製作工具",
+        description:
+          "透過混合相對邊緣，將照片製作成可平鋪紋理。在 3 × 3 預覽中比較重複效果，並下載一個 PNG 圖塊用於背景或 3D 材質。",
+      },
+    },
+    relatedTools: [
+      "normal-map-generator",
+      "image-cropper",
+      "image-resizer",
+      "css-background-pattern-generator",
+    ],
   },
   "secret-santa-generator": {
     slug: "secret-santa-generator",

@@ -6418,6 +6418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "image",
+    name: "Công cụ tạo họa tiết liền mạch",
+    slug: "seamless-texture-maker",
+  },
+  {
     category: "random",
     name: "Công cụ bốc thăm Secret Santa",
     slug: "secret-santa-generator",

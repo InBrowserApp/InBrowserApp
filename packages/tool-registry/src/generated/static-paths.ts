@@ -118038,6 +118038,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "seamless-texture-maker",
+    language: "ar",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "de",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "en",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "es",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "fr",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "he",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "hi",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "id",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "it",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "ja",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "ko",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "ms",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "nl",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "no",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "pl",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "pt",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "ru",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "sv",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "th",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "tr",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "vi",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "secret-santa-generator",
     language: "ar",
   },

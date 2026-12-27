@@ -1,0 +1,4 @@
+{
+  "name": "Creador de texturas sin costuras",
+  "description": "Crea una textura repetible a partir de una foto mediante la mezcla de bordes opuestos. Compara las repeticiones en una vista previa de 3 × 3 y descarga una tesela PNG para fondos o materiales 3D."
+}
