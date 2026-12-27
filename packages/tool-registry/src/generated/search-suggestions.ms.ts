@@ -4293,6 +4293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mortgage-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Bayaran Awal Sebahagian Pinjaman Rumah",
+    slug: "mortgage-recast-calculator",
+  },
+  {
     category: "device",
     name: "Penguji tetikus",
     slug: "mouse-tester",

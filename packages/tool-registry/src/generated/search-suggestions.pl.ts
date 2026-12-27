@@ -4293,6 +4293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mortgage-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator nadpłaty kredytu hipotecznego",
+    slug: "mortgage-recast-calculator",
+  },
+  {
     category: "device",
     name: "Tester myszy",
     slug: "mouse-tester",

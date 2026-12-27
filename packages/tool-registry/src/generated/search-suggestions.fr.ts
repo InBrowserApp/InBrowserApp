@@ -4293,6 +4293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mortgage-calculator",
   },
   {
+    category: "finance",
+    name: "Calculateur de remboursement anticipé immobilier",
+    slug: "mortgage-recast-calculator",
+  },
+  {
     category: "device",
     name: "Testeur de souris",
     slug: "mouse-tester",

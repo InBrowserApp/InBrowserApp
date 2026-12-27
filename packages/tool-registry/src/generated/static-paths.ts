@@ -78938,6 +78938,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mortgage-recast-calculator",
+    language: "ar",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "de",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "en",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "es",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "fr",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "he",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "hi",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "id",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "it",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "ja",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "ko",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "ms",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "nl",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "no",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "pl",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "pt",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "ru",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "sv",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "th",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "tr",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "vi",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "mortgage-recast-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "mouse-tester",
     language: "ar",
   },

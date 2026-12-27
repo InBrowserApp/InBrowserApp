@@ -4293,6 +4293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mortgage-calculator",
   },
   {
+    category: "finance",
+    name: "Mortgage Recast Calculator",
+    slug: "mortgage-recast-calculator",
+  },
+  {
     category: "device",
     name: "Mouse Tester",
     slug: "mouse-tester",

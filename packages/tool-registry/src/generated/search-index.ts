@@ -111698,6 +111698,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "mortgage-recast-calculator",
+    category: "finance",
+    icon: "house",
+    tags: [
+      "mortgage recast",
+      "recast calculator",
+      "mortgage reamortization",
+      "lump sum mortgage payment",
+      "reduce monthly payment",
+      "principal curtailment",
+      "partial prepayment",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة السداد المبكر للرهن العقاري",
+        description:
+          "قدّر دفعتك بعد سداد مبلغ مقطوع. قارن بين تخفيض القسط وتسريع السداد مع احتساب الفائدة المتبقية ورسوم إعادة الحساب.",
+      },
+      de: {
+        name: "Hypotheken-Sondertilgungsrechner",
+        description:
+          "Berechnen Sie die neue Kreditrate nach einer Sondertilgung. Vergleichen Sie niedrigere Monatsraten mit einer kürzeren Laufzeit, einschließlich Restzinsen und Gebühren.",
+      },
+      en: {
+        name: "Mortgage Recast Calculator",
+        description:
+          "Estimate your new mortgage payment after a lump sum. Compare lower monthly payments with paying off sooner, including remaining interest and the recast fee.",
+      },
+      es: {
+        name: "Calculadora de amortización anticipada de hipoteca",
+        description:
+          "Estima tu nueva cuota tras una amortización parcial. Compara reducir la cuota mensual con acortar el plazo, incluidos intereses y comisión.",
+      },
+      fr: {
+        name: "Calculateur de remboursement anticipé immobilier",
+        description:
+          "Estimez votre nouvelle mensualité après un remboursement anticipé partiel. Comparez la baisse des mensualités et la réduction de durée, frais et intérêts restants compris.",
+      },
+      he: {
+        name: "מחשבון פירעון מוקדם של משכנתה",
+        description:
+          "העריכו את ההחזר לאחר פירעון חד־פעמי. השוו בין הקטנת ההחזר לקיצור תקופת הפירעון, כולל ריבית ועמלה.",
+      },
+      hi: {
+        name: "होम लोन आंशिक पूर्व भुगतान कैलकुलेटर",
+        description:
+          "एकमुश्त भुगतान के बाद नई किस्त का अनुमान लगाएँ। कम मासिक किस्त और जल्दी कर्ज चुकाने की तुलना ब्याज और शुल्क सहित करें।",
+      },
+      id: {
+        name: "Kalkulator Pelunasan Sebagian KPR",
+        description:
+          "Perkirakan cicilan setelah pembayaran sebagian pokok dan bandingkan cicilan lebih rendah dengan pelunasan lebih cepat.",
+      },
+      it: {
+        name: "Calcolatore di estinzione parziale del mutuo",
+        description:
+          "Stima la nuova rata dopo un rimborso parziale anticipato. Confronta la riduzione della rata con quella della durata, inclusi interessi residui e costi.",
+      },
+      ja: {
+        name: "住宅ローン繰上返済計算機",
+        description:
+          "一部繰上返済後の毎月の返済額を試算。返済額軽減型と期間短縮型の残りの利息や手数料を比較します。",
+      },
+      ko: {
+        name: "주택담보대출 중도상환 계산기",
+        description:
+          "목돈을 원금에 상환한 후 월 상환액을 추정하고 월 납입액 감소와 조기 완납의 이자 및 수수료를 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Bayaran Awal Sebahagian Pinjaman Rumah",
+        description:
+          "Anggarkan ansuran selepas bayaran sekali gus kepada pokok dan bandingkan ansuran lebih rendah dengan penyelesaian lebih awal.",
+      },
+      nl: {
+        name: "Hypotheek extra aflossen berekenen",
+        description:
+          "Bereken uw nieuwe maandlast na een extra aflossing. Vergelijk lagere maandlasten met een kortere looptijd, inclusief resterende rente en kosten.",
+      },
+      no: {
+        name: "Kalkulator for ekstra nedbetaling av boliglån",
+        description:
+          "Beregn ny månedsbetaling etter en ekstra innbetaling. Sammenlign lavere månedsbetaling med kortere nedbetalingstid, inkludert gjenstående renter og gebyr.",
+      },
+      pl: {
+        name: "Kalkulator nadpłaty kredytu hipotecznego",
+        description:
+          "Oszacuj ratę po jednorazowej nadpłacie. Porównaj obniżenie raty ze skróceniem spłaty, uwzględniając odsetki i opłatę.",
+      },
+      pt: {
+        name: "Calculadora de amortização antecipada do crédito à habitação",
+        description:
+          "Estime a nova prestação após uma amortização parcial. Compare a redução da prestação com a redução do prazo, incluindo juros restantes e comissão.",
+      },
+      ru: {
+        name: "Калькулятор досрочного погашения ипотеки",
+        description:
+          "Оцените платёж после частичного досрочного погашения. Сравните уменьшение платежа и срока с учётом процентов и комиссии.",
+      },
+      sv: {
+        name: "Kalkylator för extra amortering på bolån",
+        description:
+          "Beräkna din nya månadsbetalning efter en extra amortering. Jämför lägre månadsbetalning med kortare återbetalningstid, inklusive återstående ränta och avgift.",
+      },
+      th: {
+        name: "เครื่องคำนวณโปะสินเชื่อบ้าน",
+        description:
+          "ประมาณค่างวดหลังจ่ายเงินก้อนเพื่อลดเงินต้น เปรียบเทียบการลดค่างวดกับการปิดหนี้เร็วขึ้น รวมดอกเบี้ยและค่าธรรมเนียม",
+      },
+      tr: {
+        name: "Konut Kredisi Ara Ödeme Hesaplayıcı",
+        description:
+          "Toplu ödeme sonrası taksidinizi tahmin edin. Kalan faiz ve yeniden hesaplama ücretini de hesaba katarak taksit düşürme ile erken bitirmeyi karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính trả trước khoản vay mua nhà",
+        description:
+          "Ước tính khoản trả hằng tháng sau khi trả trước một phần gốc và so sánh giảm tiền trả với trả hết sớm hơn.",
+      },
+      "zh-CN": {
+        name: "房贷提前还款计算器",
+        description:
+          "估算一次性偿还本金后的新月供，比较降低月供和提前还清的剩余利息及费用。",
+      },
+      "zh-TW": {
+        name: "房貸提前還款計算機",
+        description:
+          "估算一次償還本金後的新月付金，比較降低月付金與提早還清的剩餘利息和費用。",
+      },
+    },
+  },
+  {
     slug: "mouse-tester",
     category: "device",
     icon: "mouse",

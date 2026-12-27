@@ -4293,6 +4293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mortgage-calculator",
   },
   {
+    category: "finance",
+    name: "Calcolatore di estinzione parziale del mutuo",
+    slug: "mortgage-recast-calculator",
+  },
+  {
     category: "device",
     name: "Test del mouse",
     slug: "mouse-tester",

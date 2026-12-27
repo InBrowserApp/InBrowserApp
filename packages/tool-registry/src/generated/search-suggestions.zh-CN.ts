@@ -4293,6 +4293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mortgage-calculator",
   },
   {
+    category: "finance",
+    name: "房贷提前还款计算器",
+    slug: "mortgage-recast-calculator",
+  },
+  {
     category: "device",
     name: "鼠标测试器",
     slug: "mouse-tester",
