@@ -1584,6 +1584,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Tạo hiệu ứng tải bằng CSS",
+    slug: "css-spinner-generator",
+  },
+  {
+    category: "web",
     name: "Trình tạo bóng chữ CSS",
     slug: "css-text-shadow-generator",
   },

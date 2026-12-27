@@ -1,0 +1,4 @@
+{
+  "name": "Generador de indicadores de carga en CSS",
+  "description": "Crea un indicador de carga CSS con anillo, puntos o barras. Previsualiza el tamaño, el color y la velocidad y copia HTML y CSS con texto de estado y compatibilidad con movimiento reducido."
+}

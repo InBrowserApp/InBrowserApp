@@ -431,6 +431,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "css-grid-generator": () => import("@tool/css-grid-generator/page"),
   "css-specificity-calculator": () =>
     import("@tool/css-specificity-calculator/page"),
+  "css-spinner-generator": () => import("@tool/css-spinner-generator/page"),
   "css-text-shadow-generator": () =>
     import("@tool/css-text-shadow-generator/page"),
   "css-transform-generator": () => import("@tool/css-transform-generator/page"),

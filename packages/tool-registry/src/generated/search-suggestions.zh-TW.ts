@@ -1584,6 +1584,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS 載入動畫產生器",
+    slug: "css-spinner-generator",
+  },
+  {
+    category: "web",
     name: "CSS 文字陰影產生器",
     slug: "css-text-shadow-generator",
   },

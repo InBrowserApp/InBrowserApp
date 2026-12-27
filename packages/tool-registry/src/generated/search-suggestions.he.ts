@@ -1584,6 +1584,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "מחולל מחוון טעינה ב־CSS",
+    slug: "css-spinner-generator",
+  },
+  {
+    category: "web",
     name: "מחולל צל טקסט ב-CSS",
     slug: "css-text-shadow-generator",
   },

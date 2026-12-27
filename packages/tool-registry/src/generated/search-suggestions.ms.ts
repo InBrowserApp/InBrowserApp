@@ -1584,6 +1584,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Penjana Spinner CSS",
+    slug: "css-spinner-generator",
+  },
+  {
+    category: "web",
     name: "Penjana Bayang Teks CSS",
     slug: "css-text-shadow-generator",
   },

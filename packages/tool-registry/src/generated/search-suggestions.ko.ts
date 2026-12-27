@@ -1584,6 +1584,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS 스피너 생성기",
+    slug: "css-spinner-generator",
+  },
+  {
+    category: "web",
     name: "CSS 텍스트 그림자 생성기",
     slug: "css-text-shadow-generator",
   },

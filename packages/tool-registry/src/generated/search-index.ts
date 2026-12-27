@@ -41332,6 +41332,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "css-spinner-generator",
+    category: "web",
+    icon: "loader-circle",
+    tags: [
+      "CSS spinner generator",
+      "CSS loader",
+      "loading animation",
+      "loading dots",
+      "loading bars",
+      "HTML spinner",
+      "pure CSS",
+      "reduced motion",
+      "status indicator",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد مؤشر تحميل CSS",
+        description:
+          "أنشئ مؤشر تحميل CSS على شكل حلقة أو نقاط أو أشرطة. عاين الحجم واللون والسرعة، ثم انسخ HTML وCSS مع نص الحالة ودعم تقليل الحركة.",
+      },
+      de: {
+        name: "CSS-Ladeindikator-Generator",
+        description:
+          "Erstelle einen CSS-Ladeindikator als Ring, Punkte oder Balken. Prüfe Größe, Farbe und Tempo und kopiere HTML und CSS mit Statustext und Unterstützung für reduzierte Bewegung.",
+      },
+      en: {
+        name: "CSS Spinner Generator",
+        description:
+          "Create a CSS loading spinner with a ring, dots or bars. Preview size, color and speed, then copy HTML and CSS with status text and reduced motion support.",
+      },
+      es: {
+        name: "Generador de indicadores de carga en CSS",
+        description:
+          "Crea un indicador de carga CSS con anillo, puntos o barras. Previsualiza el tamaño, el color y la velocidad y copia HTML y CSS con texto de estado y compatibilidad con movimiento reducido.",
+      },
+      fr: {
+        name: "Générateur d’indicateurs de chargement CSS",
+        description:
+          "Créez un indicateur de chargement CSS en anneau, points ou barres. Prévisualisez sa taille, sa couleur et sa vitesse, puis copiez le HTML et le CSS avec un texte d’état et une prise en charge des mouvements réduits.",
+      },
+      he: {
+        name: "מחולל מחוון טעינה ב־CSS",
+        description:
+          "יצירת מחוון טעינה ב־CSS בצורת טבעת, נקודות או פסים. אפשר לצפות בגודל, בצבע ובמהירות ולהעתיק HTML ו־CSS עם טקסט מצב ותמיכה בהפחתת תנועה.",
+      },
+      hi: {
+        name: "CSS लोडिंग संकेतक जनरेटर",
+        description:
+          "रिंग, बिंदुओं या पट्टियों वाला CSS लोडिंग संकेतक बनाएँ। आकार, रंग और गति का प्रीव्यू देखें, फिर स्थिति टेक्स्ट और कम गति के समर्थन वाला HTML और CSS कॉपी करें।",
+      },
+      id: {
+        name: "Pembuat Spinner CSS",
+        description:
+          "Buat spinner pemuatan CSS berbentuk cincin, titik, atau batang. Pratinjau ukuran, warna, dan kecepatan, lalu salin HTML dan CSS dengan teks status serta dukungan pengurangan gerakan.",
+      },
+      it: {
+        name: "Generatore di indicatori di caricamento CSS",
+        description:
+          "Crea un indicatore di caricamento CSS con anello, punti o barre. Controlla dimensione, colore e velocità, poi copia HTML e CSS con testo di stato e supporto per il movimento ridotto.",
+      },
+      ja: {
+        name: "CSS スピナー生成",
+        description:
+          "リング、ドット、バーの CSS ローディング表示を作成。サイズ、色、速度を確認し、状態テキストと動きの軽減に対応した HTML と CSS をコピーできます。",
+      },
+      ko: {
+        name: "CSS 스피너 생성기",
+        description:
+          "원형, 점 또는 막대 CSS 로딩 표시를 만듭니다. 크기, 색상, 속도를 미리 보고 상태 텍스트와 모션 줄이기를 지원하는 HTML과 CSS를 복사하세요.",
+      },
+      ms: {
+        name: "Penjana Spinner CSS",
+        description:
+          "Cipta spinner pemuatan CSS berbentuk cincin, titik atau bar. Pratonton saiz, warna dan kelajuan, kemudian salin HTML dan CSS dengan teks status serta sokongan gerakan dikurangkan.",
+      },
+      nl: {
+        name: "CSS-laadindicator maken",
+        description:
+          "Maak een CSS-laadindicator met een ring, stippen of balken. Bekijk grootte, kleur en snelheid en kopieer HTML en CSS met statustekst en ondersteuning voor minder beweging.",
+      },
+      no: {
+        name: "Lag en lasteindikator i CSS",
+        description:
+          "Lag en CSS-lasteindikator med ring, prikker eller stolper. Forhåndsvis størrelse, farge og hastighet, og kopier HTML og CSS med statustekst og støtte for redusert bevegelse.",
+      },
+      pl: {
+        name: "Generator wskaźnika ładowania CSS",
+        description:
+          "Utwórz wskaźnik ładowania CSS w formie pierścienia, kropek lub pasków. Sprawdź rozmiar, kolor i szybkość, a następnie skopiuj HTML i CSS z tekstem stanu i obsługą ograniczenia ruchu.",
+      },
+      pt: {
+        name: "Gerador de indicadores de carregamento em CSS",
+        description:
+          "Crie um indicador de carregamento CSS com anel, pontos ou barras. Confira tamanho, cor e velocidade e copie HTML e CSS com texto de status e suporte a movimento reduzido.",
+      },
+      ru: {
+        name: "Генератор индикатора загрузки CSS",
+        description:
+          "Создайте индикатор загрузки CSS в виде кольца, точек или полос. Настройте размер, цвет и скорость, затем скопируйте HTML и CSS с текстом состояния и поддержкой уменьшения движения.",
+      },
+      sv: {
+        name: "Skapa en laddningsindikator i CSS",
+        description:
+          "Skapa en laddningsindikator i CSS med ring, prickar eller staplar. Förhandsgranska storlek, färg och hastighet och kopiera HTML och CSS med statustext och stöd för minskad rörelse.",
+      },
+      th: {
+        name: "เครื่องมือสร้าง CSS Spinner",
+        description:
+          "สร้างตัวแสดงการโหลดด้วย CSS แบบวงแหวน จุด หรือแท่ง ดูตัวอย่างขนาด สี และความเร็ว แล้วคัดลอก HTML และ CSS ที่มีข้อความสถานะและรองรับการลดการเคลื่อนไหว",
+      },
+      tr: {
+        name: "CSS Yükleme Göstergesi Oluşturucu",
+        description:
+          "Halka, nokta veya çubuklardan oluşan bir CSS yükleme göstergesi oluşturun. Boyutu, rengi ve hızı önizleyin, durum metni ve azaltılmış hareket desteği içeren HTML ve CSS kodunu kopyalayın.",
+      },
+      vi: {
+        name: "Tạo hiệu ứng tải bằng CSS",
+        description:
+          "Tạo biểu tượng tải CSS dạng vòng, chấm hoặc thanh. Xem trước kích thước, màu và tốc độ, rồi sao chép HTML và CSS có văn bản trạng thái và hỗ trợ giảm chuyển động.",
+      },
+      "zh-CN": {
+        name: "CSS 加载动画生成器",
+        description:
+          "创建环形、圆点或条形 CSS 加载动画。预览大小、颜色和速度，复制带状态文本和减少动态效果支持的 HTML 与 CSS。",
+      },
+      "zh-TW": {
+        name: "CSS 載入動畫產生器",
+        description:
+          "建立圓環、圓點或長條 CSS 載入動畫。預覽大小、顏色與速度，複製含狀態文字和減少動態效果支援的 HTML 與 CSS。",
+      },
+    },
+  },
+  {
     slug: "css-text-shadow-generator",
     category: "web",
     icon: "text",

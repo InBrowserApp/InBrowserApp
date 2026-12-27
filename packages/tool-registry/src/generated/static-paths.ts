@@ -29074,6 +29074,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "css-spinner-generator",
+    language: "ar",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "de",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "en",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "es",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "fr",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "he",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "hi",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "id",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "it",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "ja",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "ko",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "ms",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "nl",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "no",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "pl",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "pt",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "ru",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "sv",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "th",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "tr",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "vi",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "css-spinner-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "css-text-shadow-generator",
     language: "ar",
   },
