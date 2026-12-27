@@ -5999,6 +5999,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Công cụ tạo mệnh đề SQL IN",
+    slug: "sql-in-clause-generator",
+  },
+  {
+    category: "developer",
     name: "Chuyển SQLite sang tệp SQL",
     slug: "sqlite-to-sql",
   },

@@ -1,0 +1,22 @@
+{
+  "input": "Én verdi per linje",
+  "example": "Prøv eksempel",
+  "clear": "Tøm",
+  "kind": "Verditype",
+  "text": "Tekst",
+  "integer": "Heltall",
+  "operator": "Operator",
+  "trim": "Fjern ytre mellomrom",
+  "unique": "Fjern duplikater",
+  "multiline": "Én SQL-verdi per linje",
+  "result": "SQL-klausul",
+  "count": "Verdier",
+  "hint": "Lim inn en kolonne uten overskrift. Tomme linjer hoppes over. Komma beholdes i verdiene.",
+  "dialect": "For SQLite og PostgreSQL med standard strengliteraler. Lim inn etter et kolonnenavn.",
+  "invalid": "Linje {line} er ikke et heltall. Bruk sifre med valgfritt fortegn eller velg tekst.",
+  "nul": "Fjern nullbyten på linje {line}.",
+  "limit": "Bruk opptil 1 000 linjer og 100 000 tegn.",
+  "copy": "Kopier SQL",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

@@ -5999,6 +5999,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Penjana Klausa SQL IN",
+    slug: "sql-in-clause-generator",
+  },
+  {
+    category: "developer",
     name: "Eksport SQLite ke SQL",
     slug: "sqlite-to-sql",
   },

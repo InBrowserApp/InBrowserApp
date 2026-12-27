@@ -1,0 +1,22 @@
+{
+  "input": "Um valor por linha",
+  "example": "Experimentar exemplo",
+  "clear": "Limpar",
+  "kind": "Tipo de valor",
+  "text": "Texto",
+  "integer": "Inteiros",
+  "operator": "Operador",
+  "trim": "Remover espaços externos",
+  "unique": "Remover duplicados",
+  "multiline": "Um valor SQL por linha",
+  "result": "Cláusula SQL",
+  "count": "Valores",
+  "hint": "Cole uma coluna sem cabeçalho. Linhas vazias são ignoradas. Vírgulas permanecem nos valores.",
+  "dialect": "Para SQLite e PostgreSQL com literais de string padrão. Cole após o nome da coluna.",
+  "invalid": "A linha {line} não é um inteiro. Use dígitos com sinal opcional ou escolha texto.",
+  "nul": "Remova o byte nulo na linha {line}.",
+  "limit": "Use até 1.000 linhas e 100.000 caracteres.",
+  "copy": "Copiar SQL",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

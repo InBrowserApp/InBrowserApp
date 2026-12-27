@@ -1,0 +1,4 @@
+{
+  "name": "SQL IN-clausule maken",
+  "description": "Maak een SQL IN- of NOT IN-lijst uit een kolom met ID’s of namen. Escape apostrofs, behoud voorloopnullen of valideer gehele getallen voor SQLite en PostgreSQL."
+}

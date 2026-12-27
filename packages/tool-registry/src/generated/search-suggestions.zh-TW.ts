@@ -5999,6 +5999,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "SQL IN 子句產生器",
+    slug: "sql-in-clause-generator",
+  },
+  {
+    category: "developer",
     name: "SQLite 轉 SQL",
     slug: "sqlite-to-sql",
   },

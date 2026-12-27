@@ -5999,6 +5999,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Generator för SQL IN-villkor",
+    slug: "sql-in-clause-generator",
+  },
+  {
+    category: "developer",
     name: "SQLite till SQL-dump",
     slug: "sqlite-to-sql",
   },

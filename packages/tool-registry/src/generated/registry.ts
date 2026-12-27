@@ -161115,6 +161115,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["sqlite-to-sql", "sqlite-viewer"],
   },
   {
+    slug: "sql-in-clause-generator",
+    category: "developer",
+    secondaryCategories: ["spreadsheet"],
+    icon: "database",
+    tags: [
+      "SQL IN clause",
+      "SQL WHERE IN",
+      "SQL NOT IN",
+      "Excel column to SQL",
+      "quote SQL list",
+      "SQL string literals",
+      "SQLite",
+      "PostgreSQL",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ عبارة SQL IN",
+        description:
+          "الصق عمود معرّفات أو أسماء لإنشاء قائمة SQL IN أو NOT IN مع تهريب علامات الاقتباس أو التحقق من الأعداد الصحيحة.",
+      },
+      de: {
+        name: "SQL-IN-Klausel erstellen",
+        description:
+          "Erstelle aus einer Spalte mit IDs oder Namen eine SQL-Liste mit IN oder NOT IN. Apostrophe werden maskiert, führende Nullen erhalten oder Ganzzahlen für SQLite und PostgreSQL geprüft.",
+      },
+      en: {
+        name: "SQL IN Clause Generator",
+        description:
+          "Paste a column of IDs or names to build a SQL IN or NOT IN list. Escape apostrophes, preserve leading zeros or validate integers for SQLite and PostgreSQL.",
+      },
+      es: {
+        name: "Generador de cláusulas SQL IN",
+        description:
+          "Crea una lista SQL IN o NOT IN pegando una columna de identificadores o nombres. Escapa apóstrofos, conserva ceros iniciales o valida enteros para SQLite y PostgreSQL.",
+      },
+      fr: {
+        name: "Générateur de clause SQL IN",
+        description:
+          "Créez une liste SQL IN ou NOT IN à partir d’une colonne d’identifiants ou de noms. Échappez les apostrophes, conservez les zéros initiaux ou validez les entiers pour SQLite et PostgreSQL.",
+      },
+      he: {
+        name: "מחולל פסוקית SQL IN",
+        description:
+          "הדביקו עמודת מזהים או שמות ליצירת רשימת SQL IN או NOT IN עם טיפול בגרשיים או אימות מספרים שלמים.",
+      },
+      hi: {
+        name: "SQL IN क्लॉज़ जनरेटर",
+        description:
+          "SQL IN या NOT IN सूची बनाने के लिए IDs या नामों का कॉलम चिपकाएँ। अपॉस्ट्रफ़ एस्केप करें या पूर्णांकों की जाँच करें।",
+      },
+      id: {
+        name: "Pembuat Klausa SQL IN",
+        description:
+          "Tempel kolom ID atau nama untuk membuat daftar SQL IN atau NOT IN dengan tanda petik yang di-escape atau validasi bilangan bulat.",
+      },
+      it: {
+        name: "Generatore di clausole SQL IN",
+        description:
+          "Crea un elenco SQL IN o NOT IN da una colonna di ID o nomi. Esegui l’escape degli apostrofi, conserva gli zeri iniziali o valida interi per SQLite e PostgreSQL.",
+      },
+      ja: {
+        name: "SQL IN句生成ツール",
+        description:
+          "IDや名前の列を貼り付けてSQLのINまたはNOT INリストを作成します。アポストロフィのエスケープ、先頭のゼロの保持、SQLiteとPostgreSQL向けの整数検証に対応します。",
+      },
+      ko: {
+        name: "SQL IN 절 생성기",
+        description:
+          "ID 또는 이름 열을 붙여 넣어 SQL IN 또는 NOT IN 목록을 만듭니다. SQLite와 PostgreSQL용으로 작은따옴표를 이스케이프하고 앞의 0을 유지하거나 정수를 검증할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Klausa SQL IN",
+        description:
+          "Tampal lajur ID atau nama untuk membina senarai SQL IN atau NOT IN dengan pelolosan apostrof atau pengesahan integer.",
+      },
+      nl: {
+        name: "SQL IN-clausule maken",
+        description:
+          "Maak een SQL IN- of NOT IN-lijst uit een kolom met ID’s of namen. Escape apostrofs, behoud voorloopnullen of valideer gehele getallen voor SQLite en PostgreSQL.",
+      },
+      no: {
+        name: "SQL IN-klausulgenerator",
+        description:
+          "Lag en SQL IN- eller NOT IN-liste fra en kolonne med ID-er eller navn. Escape apostrofer, behold innledende nuller eller valider heltall for SQLite og PostgreSQL.",
+      },
+      pl: {
+        name: "Generator klauzuli SQL IN",
+        description:
+          "Wklej kolumnę identyfikatorów lub nazw, aby utworzyć listę SQL IN albo NOT IN. Escapuj apostrofy, zachowaj zera wiodące lub sprawdź liczby całkowite dla SQLite i PostgreSQL.",
+      },
+      pt: {
+        name: "Gerador de cláusula SQL IN",
+        description:
+          "Crie uma lista SQL IN ou NOT IN a partir de uma coluna de IDs ou nomes. Escape apóstrofos, preserve zeros iniciais ou valide inteiros para SQLite e PostgreSQL.",
+      },
+      ru: {
+        name: "Генератор предложения SQL IN",
+        description:
+          "Вставьте столбец идентификаторов или имён, чтобы создать список SQL IN или NOT IN. Экранируйте апострофы, сохраняйте начальные нули или проверяйте целые числа для SQLite и PostgreSQL.",
+      },
+      sv: {
+        name: "Generator för SQL IN-villkor",
+        description:
+          "Skapa en SQL IN- eller NOT IN-lista från en kolumn med ID:n eller namn. Hantera apostrofer, behåll inledande nollor eller validera heltal för SQLite och PostgreSQL.",
+      },
+      th: {
+        name: "เครื่องสร้างเงื่อนไข SQL IN",
+        description:
+          "วางคอลัมน์รหัสหรือชื่อเพื่อสร้างรายการ SQL IN หรือ NOT IN พร้อมจัดการอัญประกาศเดี่ยวหรือตรวจจำนวนเต็ม",
+      },
+      tr: {
+        name: "SQL IN Yan Tümcesi Oluşturucu",
+        description:
+          "SQL IN veya NOT IN listesi oluşturmak için kimlik ya da ad sütununu yapıştırın. SQLite ve PostgreSQL için kesme işaretlerini kaçırın, baştaki sıfırları koruyun veya tam sayıları doğrulayın.",
+      },
+      vi: {
+        name: "Công cụ tạo mệnh đề SQL IN",
+        description:
+          "Dán cột mã hoặc tên để tạo danh sách SQL IN hay NOT IN, xử lý dấu nháy đơn hoặc kiểm tra số nguyên.",
+      },
+      "zh-CN": {
+        name: "SQL IN 子句生成器",
+        description:
+          "粘贴一列 ID 或名称，生成 SQL IN 或 NOT IN 列表。支持转义撇号、保留前导零或验证 SQLite 和 PostgreSQL 的整数。",
+      },
+      "zh-TW": {
+        name: "SQL IN 子句產生器",
+        description:
+          "貼上一欄 ID 或名稱，產生 SQL IN 或 NOT IN 清單。支援跳脫單引號、保留前導零或驗證 SQLite 和 PostgreSQL 的整數。",
+      },
+    },
+    relatedGroups: ["sql-workflow"],
+    relatedTools: [
+      "sql-formatter-and-linter",
+      "comma-separated-list-converter",
+      "csv-to-sql-insert-converter",
+      "sqlite-viewer",
+    ],
+  },
+  {
     slug: "sqlite-to-sql",
     category: "developer",
     icon: "database",
@@ -353399,6 +353539,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["sql-workflow", "code-formatting"],
     relatedTools: ["sqlite-to-sql", "sqlite-viewer"],
+  },
+  "sql-in-clause-generator": {
+    slug: "sql-in-clause-generator",
+    category: "developer",
+    secondaryCategories: ["spreadsheet"],
+    icon: "database",
+    tags: [
+      "SQL IN clause",
+      "SQL WHERE IN",
+      "SQL NOT IN",
+      "Excel column to SQL",
+      "quote SQL list",
+      "SQL string literals",
+      "SQLite",
+      "PostgreSQL",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ عبارة SQL IN",
+        description:
+          "الصق عمود معرّفات أو أسماء لإنشاء قائمة SQL IN أو NOT IN مع تهريب علامات الاقتباس أو التحقق من الأعداد الصحيحة.",
+      },
+      de: {
+        name: "SQL-IN-Klausel erstellen",
+        description:
+          "Erstelle aus einer Spalte mit IDs oder Namen eine SQL-Liste mit IN oder NOT IN. Apostrophe werden maskiert, führende Nullen erhalten oder Ganzzahlen für SQLite und PostgreSQL geprüft.",
+      },
+      en: {
+        name: "SQL IN Clause Generator",
+        description:
+          "Paste a column of IDs or names to build a SQL IN or NOT IN list. Escape apostrophes, preserve leading zeros or validate integers for SQLite and PostgreSQL.",
+      },
+      es: {
+        name: "Generador de cláusulas SQL IN",
+        description:
+          "Crea una lista SQL IN o NOT IN pegando una columna de identificadores o nombres. Escapa apóstrofos, conserva ceros iniciales o valida enteros para SQLite y PostgreSQL.",
+      },
+      fr: {
+        name: "Générateur de clause SQL IN",
+        description:
+          "Créez une liste SQL IN ou NOT IN à partir d’une colonne d’identifiants ou de noms. Échappez les apostrophes, conservez les zéros initiaux ou validez les entiers pour SQLite et PostgreSQL.",
+      },
+      he: {
+        name: "מחולל פסוקית SQL IN",
+        description:
+          "הדביקו עמודת מזהים או שמות ליצירת רשימת SQL IN או NOT IN עם טיפול בגרשיים או אימות מספרים שלמים.",
+      },
+      hi: {
+        name: "SQL IN क्लॉज़ जनरेटर",
+        description:
+          "SQL IN या NOT IN सूची बनाने के लिए IDs या नामों का कॉलम चिपकाएँ। अपॉस्ट्रफ़ एस्केप करें या पूर्णांकों की जाँच करें।",
+      },
+      id: {
+        name: "Pembuat Klausa SQL IN",
+        description:
+          "Tempel kolom ID atau nama untuk membuat daftar SQL IN atau NOT IN dengan tanda petik yang di-escape atau validasi bilangan bulat.",
+      },
+      it: {
+        name: "Generatore di clausole SQL IN",
+        description:
+          "Crea un elenco SQL IN o NOT IN da una colonna di ID o nomi. Esegui l’escape degli apostrofi, conserva gli zeri iniziali o valida interi per SQLite e PostgreSQL.",
+      },
+      ja: {
+        name: "SQL IN句生成ツール",
+        description:
+          "IDや名前の列を貼り付けてSQLのINまたはNOT INリストを作成します。アポストロフィのエスケープ、先頭のゼロの保持、SQLiteとPostgreSQL向けの整数検証に対応します。",
+      },
+      ko: {
+        name: "SQL IN 절 생성기",
+        description:
+          "ID 또는 이름 열을 붙여 넣어 SQL IN 또는 NOT IN 목록을 만듭니다. SQLite와 PostgreSQL용으로 작은따옴표를 이스케이프하고 앞의 0을 유지하거나 정수를 검증할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Klausa SQL IN",
+        description:
+          "Tampal lajur ID atau nama untuk membina senarai SQL IN atau NOT IN dengan pelolosan apostrof atau pengesahan integer.",
+      },
+      nl: {
+        name: "SQL IN-clausule maken",
+        description:
+          "Maak een SQL IN- of NOT IN-lijst uit een kolom met ID’s of namen. Escape apostrofs, behoud voorloopnullen of valideer gehele getallen voor SQLite en PostgreSQL.",
+      },
+      no: {
+        name: "SQL IN-klausulgenerator",
+        description:
+          "Lag en SQL IN- eller NOT IN-liste fra en kolonne med ID-er eller navn. Escape apostrofer, behold innledende nuller eller valider heltall for SQLite og PostgreSQL.",
+      },
+      pl: {
+        name: "Generator klauzuli SQL IN",
+        description:
+          "Wklej kolumnę identyfikatorów lub nazw, aby utworzyć listę SQL IN albo NOT IN. Escapuj apostrofy, zachowaj zera wiodące lub sprawdź liczby całkowite dla SQLite i PostgreSQL.",
+      },
+      pt: {
+        name: "Gerador de cláusula SQL IN",
+        description:
+          "Crie uma lista SQL IN ou NOT IN a partir de uma coluna de IDs ou nomes. Escape apóstrofos, preserve zeros iniciais ou valide inteiros para SQLite e PostgreSQL.",
+      },
+      ru: {
+        name: "Генератор предложения SQL IN",
+        description:
+          "Вставьте столбец идентификаторов или имён, чтобы создать список SQL IN или NOT IN. Экранируйте апострофы, сохраняйте начальные нули или проверяйте целые числа для SQLite и PostgreSQL.",
+      },
+      sv: {
+        name: "Generator för SQL IN-villkor",
+        description:
+          "Skapa en SQL IN- eller NOT IN-lista från en kolumn med ID:n eller namn. Hantera apostrofer, behåll inledande nollor eller validera heltal för SQLite och PostgreSQL.",
+      },
+      th: {
+        name: "เครื่องสร้างเงื่อนไข SQL IN",
+        description:
+          "วางคอลัมน์รหัสหรือชื่อเพื่อสร้างรายการ SQL IN หรือ NOT IN พร้อมจัดการอัญประกาศเดี่ยวหรือตรวจจำนวนเต็ม",
+      },
+      tr: {
+        name: "SQL IN Yan Tümcesi Oluşturucu",
+        description:
+          "SQL IN veya NOT IN listesi oluşturmak için kimlik ya da ad sütununu yapıştırın. SQLite ve PostgreSQL için kesme işaretlerini kaçırın, baştaki sıfırları koruyun veya tam sayıları doğrulayın.",
+      },
+      vi: {
+        name: "Công cụ tạo mệnh đề SQL IN",
+        description:
+          "Dán cột mã hoặc tên để tạo danh sách SQL IN hay NOT IN, xử lý dấu nháy đơn hoặc kiểm tra số nguyên.",
+      },
+      "zh-CN": {
+        name: "SQL IN 子句生成器",
+        description:
+          "粘贴一列 ID 或名称，生成 SQL IN 或 NOT IN 列表。支持转义撇号、保留前导零或验证 SQLite 和 PostgreSQL 的整数。",
+      },
+      "zh-TW": {
+        name: "SQL IN 子句產生器",
+        description:
+          "貼上一欄 ID 或名稱，產生 SQL IN 或 NOT IN 清單。支援跳脫單引號、保留前導零或驗證 SQLite 和 PostgreSQL 的整數。",
+      },
+    },
+    relatedGroups: ["sql-workflow"],
+    relatedTools: [
+      "sql-formatter-and-linter",
+      "comma-separated-list-converter",
+      "csv-to-sql-insert-converter",
+      "sqlite-viewer",
+    ],
   },
   "sqlite-to-sql": {
     slug: "sqlite-to-sql",

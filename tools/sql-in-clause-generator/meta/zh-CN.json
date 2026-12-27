@@ -1,0 +1,4 @@
+{
+  "name": "SQL IN 子句生成器",
+  "description": "粘贴一列 ID 或名称，生成 SQL IN 或 NOT IN 列表。支持转义撇号、保留前导零或验证 SQLite 和 PostgreSQL 的整数。"
+}

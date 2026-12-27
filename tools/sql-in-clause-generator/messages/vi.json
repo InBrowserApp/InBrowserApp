@@ -1,0 +1,22 @@
+{
+  "input": "Mỗi dòng một giá trị",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "kind": "Loại giá trị",
+  "text": "Văn bản",
+  "integer": "Số nguyên",
+  "operator": "Toán tử",
+  "trim": "Cắt khoảng trắng hai đầu",
+  "unique": "Xóa giá trị trùng",
+  "multiline": "Mỗi dòng một giá trị SQL",
+  "result": "Mệnh đề SQL",
+  "count": "Giá trị",
+  "hint": "Dán cột không có tiêu đề. Bỏ qua dòng trống và giữ dấu phẩy trong giá trị.",
+  "dialect": "Dùng cho SQLite và PostgreSQL với chuỗi ký tự chuẩn. Dán sau tên cột.",
+  "invalid": "Dòng {line} không phải số nguyên. Dùng chữ số với dấu tùy chọn hoặc chọn văn bản.",
+  "nul": "Xóa byte không ở dòng {line}.",
+  "limit": "Tối đa 1.000 dòng và 100.000 ký tự.",
+  "copy": "Sao chép SQL",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

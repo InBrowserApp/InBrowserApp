@@ -1,0 +1,22 @@
+{
+  "input": "Jedna wartość w wierszu",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "kind": "Typ wartości",
+  "text": "Tekst",
+  "integer": "Liczby całkowite",
+  "operator": "Operator",
+  "trim": "Usuń spacje na brzegach",
+  "unique": "Usuń duplikaty",
+  "multiline": "Jedna wartość SQL w wierszu",
+  "result": "Klauzula SQL",
+  "count": "Wartości",
+  "hint": "Wklej kolumnę bez nagłówka. Puste wiersze są pomijane, a przecinki pozostają w wartościach.",
+  "dialect": "Dla SQLite i PostgreSQL ze standardowymi literałami tekstowymi. Wklej po nazwie kolumny.",
+  "invalid": "Wiersz {line} nie jest liczbą całkowitą. Użyj cyfr z opcjonalnym znakiem lub przełącz na tekst.",
+  "nul": "Usuń bajt zerowy w wierszu {line}.",
+  "limit": "Użyj maksymalnie 1 000 wierszy i 100 000 znaków.",
+  "copy": "Kopiuj SQL",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

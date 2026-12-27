@@ -1,0 +1,22 @@
+{
+  "input": "Une valeur par ligne",
+  "example": "Essayer l’exemple",
+  "clear": "Effacer",
+  "kind": "Type de valeur",
+  "text": "Texte",
+  "integer": "Entiers",
+  "operator": "Opérateur",
+  "trim": "Supprimer les espaces extérieurs",
+  "unique": "Supprimer les doublons",
+  "multiline": "Une valeur SQL par ligne",
+  "result": "Clause SQL",
+  "count": "Valeurs",
+  "hint": "Collez une colonne sans en-tête. Les lignes vides sont ignorées. Les virgules restent dans les valeurs.",
+  "dialect": "Pour SQLite et PostgreSQL avec des littéraux de chaîne standard. Collez après un nom de colonne.",
+  "invalid": "La ligne {line} n’est pas un entier. Utilisez des chiffres avec signe facultatif ou passez en texte.",
+  "nul": "Supprimez l’octet nul de la ligne {line}.",
+  "limit": "Utilisez au maximum 1 000 lignes et 100 000 caractères.",
+  "copy": "Copier le SQL",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

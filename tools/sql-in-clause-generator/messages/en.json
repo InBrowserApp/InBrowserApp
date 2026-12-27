@@ -1,0 +1,22 @@
+{
+  "input": "One value per line",
+  "example": "Try example",
+  "clear": "Clear",
+  "kind": "Value type",
+  "text": "Text",
+  "integer": "Integers",
+  "operator": "Operator",
+  "trim": "Trim surrounding spaces",
+  "unique": "Remove duplicates",
+  "multiline": "One SQL value per line",
+  "result": "SQL clause",
+  "count": "Values",
+  "hint": "Paste a column without its header. Blank lines are skipped. Commas stay inside values.",
+  "dialect": "For SQLite and PostgreSQL with standard string literals. Paste after a column name.",
+  "invalid": "Line {line} is not an integer. Use digits with an optional sign or switch to text.",
+  "nul": "Remove the zero byte on line {line}.",
+  "limit": "Use up to 1,000 lines and 100,000 characters.",
+  "copy": "Copy SQL",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}
