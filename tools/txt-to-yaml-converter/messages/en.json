@@ -1,0 +1,22 @@
+{
+  "input": "Plain text",
+  "open": "Open TXT",
+  "paste": "Paste a list or a block of text…",
+  "example": "Try example",
+  "clear": "Clear",
+  "mode": "YAML format",
+  "list": "One item per line",
+  "block": "Single string",
+  "listHint": "Blank lines are skipped. Spaces in each item are preserved.",
+  "blockHint": "Keep the entire text as one value, including blank lines.",
+  "output": "YAML",
+  "empty": "Your YAML will appear here.",
+  "copy": "Copy YAML",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "download": "Download YAML",
+  "readError": "Open a UTF-8 plain text file without binary data.",
+  "limit": "Use at most 256 KiB of text and 10,000 lines.",
+  "reading": "Reading file…",
+  "privacy": "Your text stays in this browser."
+}
