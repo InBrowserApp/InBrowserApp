@@ -5953,6 +5953,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "video",
+    name: "Calcolatore dell’angolo di otturazione",
+    slug: "shutter-angle-calculator",
+  },
+  {
     category: "document",
     name: "Crea foglio presenze",
     slug: "sign-in-sheet-generator",

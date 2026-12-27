@@ -1,0 +1,22 @@
+{
+  "settings": "Tetapan kamera",
+  "rate": "Kadar bingkai rakaman",
+  "custom": "Tersuai",
+  "known": "Tetapan yang diketahui",
+  "angle": "Sudut pengatup",
+  "speed": "Kelajuan pengatup",
+  "time": "Masa dedahan",
+  "duration": "Tempoh bingkai",
+  "hint": "Masukkan pecahan atau saat, seperti 1/50 atau 0.02.",
+  "ntsc": "Pratetap ini menggunakan {rate} fps.",
+  "rateError": "Masukkan kadar bingkai dari 1 hingga 100000 fps tanpa pemisah ribu.",
+  "angleError": "Masukkan sudut melebihi 0° hingga 360°.",
+  "speedError": "Masukkan masa dedahan positif dalam saat, seperti 1/50.",
+  "long": "Dedahan melebihi satu bingkai. Gunakan kelajuan pengatup lebih tinggi atau kurangkan kadar bingkai.",
+  "empty": "Lengkapkan tetapan untuk melihat hasil.",
+  "comparison": "Sudut sama pada kadar bingkai lain",
+  "reset": "Set semula",
+  "copy": "Salin tetapan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

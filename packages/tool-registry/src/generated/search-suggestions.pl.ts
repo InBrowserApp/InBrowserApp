@@ -5953,6 +5953,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "video",
+    name: "Kalkulator kąta migawki",
+    slug: "shutter-angle-calculator",
+  },
+  {
     category: "document",
     name: "Generator listy obecności",
     slug: "sign-in-sheet-generator",

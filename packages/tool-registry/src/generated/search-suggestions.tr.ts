@@ -5953,6 +5953,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "video",
+    name: "Enstantane Açısı Hesaplayıcı",
+    slug: "shutter-angle-calculator",
+  },
+  {
     category: "document",
     name: "İmza Listesi Oluşturucu",
     slug: "sign-in-sheet-generator",

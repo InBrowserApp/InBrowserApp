@@ -1,0 +1,4 @@
+{
+  "name": "Slutarvinkelräknare",
+  "description": "Omvandla slutarvinkel till slutartid eller beräkna vinkeln från exponeringstid och bildfrekvens. Jämför inställningar för 24, 25, 30, 60 fps och mer."
+}

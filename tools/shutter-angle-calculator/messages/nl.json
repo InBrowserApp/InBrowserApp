@@ -1,0 +1,22 @@
+{
+  "settings": "Camera-instellingen",
+  "rate": "Opnamebeeldsnelheid",
+  "custom": "Aangepast",
+  "known": "Bekende instelling",
+  "angle": "Sluiterhoek",
+  "speed": "Sluitertijd",
+  "time": "Belichtingstijd",
+  "duration": "Beeldduur",
+  "hint": "Vul een breuk of seconden in, bijvoorbeeld 1/50 of 0,02.",
+  "ntsc": "Deze voorinstelling gebruikt {rate} fps.",
+  "rateError": "Vul een beeldsnelheid van 1 tot 100.000 fps in zonder scheidingstekens.",
+  "angleError": "Vul een hoek groter dan 0° en maximaal 360° in.",
+  "speedError": "Vul een positieve belichtingstijd in seconden in, bijvoorbeeld 1/50.",
+  "long": "De belichting duurt langer dan één beeld. Gebruik een kortere sluitertijd of lagere beeldsnelheid.",
+  "empty": "Vul de instellingen in om het resultaat te zien.",
+  "comparison": "Dezelfde hoek bij andere beeldsnelheden",
+  "reset": "Resetten",
+  "copy": "Instellingen kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

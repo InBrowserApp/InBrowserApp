@@ -109482,6 +109482,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "shutter-angle-calculator",
+    language: "ar",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "de",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "en",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "es",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "fr",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "he",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "hi",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "id",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "it",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "ja",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "ko",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "ms",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "nl",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "no",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "pl",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "pt",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "ru",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "sv",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "th",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "tr",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "vi",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "shutter-angle-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "sign-in-sheet-generator",
     language: "ar",
   },

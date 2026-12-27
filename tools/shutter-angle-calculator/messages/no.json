@@ -1,0 +1,22 @@
+{
+  "settings": "Kamerainnstillinger",
+  "rate": "Bildefrekvens ved opptak",
+  "custom": "Egendefinert",
+  "known": "Kjent innstilling",
+  "angle": "Lukkervinkel",
+  "speed": "Lukkertid",
+  "time": "Eksponeringstid",
+  "duration": "Bildevarighet",
+  "hint": "Skriv inn en brøk eller sekunder, for eksempel 1/50 eller 0,02.",
+  "ntsc": "Denne forhåndsinnstillingen bruker {rate} bilder/s.",
+  "rateError": "Skriv inn en bildefrekvens fra 1 til 100 000 bilder/s uten tusenskilletegn.",
+  "angleError": "Skriv inn en vinkel større enn 0° og høyst 360°.",
+  "speedError": "Skriv inn en positiv eksponeringstid i sekunder, for eksempel 1/50.",
+  "long": "Eksponeringen er lengre enn ett bilde. Bruk kortere lukkertid eller lavere bildefrekvens.",
+  "empty": "Fullfør innstillingene for å se resultatet.",
+  "comparison": "Samme vinkel ved andre bildefrekvenser",
+  "reset": "Nullstill",
+  "copy": "Kopier innstillinger",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}
