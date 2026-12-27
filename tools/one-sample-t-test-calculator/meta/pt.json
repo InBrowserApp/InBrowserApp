@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora do teste t para uma amostra",
+  "description": "Compare a média de uma amostra com um valor de referência usando dados brutos ou estatísticas resumidas. Obtenha o valor p unilateral ou bilateral, a estatística t e o intervalo de confiança de 95% para a média."
+}

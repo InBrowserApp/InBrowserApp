@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Ujian t Satu Sampel",
+  "description": "Uji min sampel terhadap nilai sasaran menggunakan data mentah atau statistik ringkasan. Dapatkan nilai p satu atau dua hujung, statistik t dan selang keyakinan 95% bagi min."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "One-Sample t-Test Calculator",
+  "description": "Test a sample mean against a target using raw data or summary statistics. Get a one- or two-tailed p-value, t statistic and 95% confidence interval for the mean."
+}

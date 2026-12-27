@@ -89334,6 +89334,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "one-sample-t-test-calculator",
+    language: "ar",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "de",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "en",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "es",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "fr",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "he",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "hi",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "id",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "it",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "ja",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "ko",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "ms",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "nl",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "no",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "pl",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "pt",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "ru",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "sv",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "th",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "tr",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "vi",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "one-sample-t-test-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "one-way-anova-calculator",
     language: "ar",
   },

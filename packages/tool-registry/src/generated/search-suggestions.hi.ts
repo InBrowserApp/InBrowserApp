@@ -4859,6 +4859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "एक नमूने के लिए t-परीक्षण कैलकुलेटर",
+    slug: "one-sample-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "एकतरफ़ा ANOVA कैलकुलेटर",
     slug: "one-way-anova-calculator",
   },

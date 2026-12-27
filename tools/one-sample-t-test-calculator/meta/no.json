@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for t-test for ett utvalg",
+  "description": "Test et utvalgsgjennomsnitt mot en målverdi med rådata eller oppsummerende statistikk. Få en ensidig eller tosidig p-verdi, t-statistikk og 95 % konfidensintervall for gjennomsnittet."
+}

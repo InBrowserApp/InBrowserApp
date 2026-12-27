@@ -4859,6 +4859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "단일표본 t 검정 계산기",
+    slug: "one-sample-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "일원분산분석 계산기",
     slug: "one-way-anova-calculator",
   },

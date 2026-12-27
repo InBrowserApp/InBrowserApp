@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de test t pour un échantillon",
+  "description": "Comparez une moyenne d’échantillon à une valeur cible à partir de données brutes ou de statistiques résumées. Obtenez une valeur p unilatérale ou bilatérale, la statistique t et un intervalle de confiance à 95 % pour la moyenne."
+}

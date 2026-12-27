@@ -4859,6 +4859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Tek Örneklem t-Testi Hesaplayıcı",
+    slug: "one-sample-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Tek Yönlü ANOVA Hesaplayıcı",
     slug: "one-way-anova-calculator",
   },

@@ -126578,6 +126578,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "one-sample-t-test-calculator",
+    category: "math",
+    icon: "goal",
+    tags: [
+      "one-sample t-test",
+      "single sample t test",
+      "Student's t-test",
+      "hypothesized mean",
+      "summary statistics",
+      "one-tailed test",
+      "two-tailed test",
+      "p-value",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار t لعينة واحدة",
+        description:
+          "اختبر متوسط عينة مقابل قيمة مستهدفة باستخدام البيانات الخام أو الإحصاءات الموجزة. احصل على قيمة p أحادية أو ثنائية الطرف وإحصاء t وفاصل ثقة 95% للمتوسط.",
+      },
+      de: {
+        name: "t-Test für eine Stichprobe",
+        description:
+          "Prüfen Sie einen Stichprobenmittelwert anhand eines Zielwerts mit Rohdaten oder zusammenfassenden Statistiken. Erhalten Sie einen ein- oder zweiseitigen p-Wert, die t-Statistik und ein 95%-Konfidenzintervall für den Mittelwert.",
+      },
+      en: {
+        name: "One-Sample t-Test Calculator",
+        description:
+          "Test a sample mean against a target using raw data or summary statistics. Get a one- or two-tailed p-value, t statistic and 95% confidence interval for the mean.",
+      },
+      es: {
+        name: "Calculadora de prueba t para una muestra",
+        description:
+          "Contrasta la media de una muestra con un valor objetivo usando datos originales o estadísticas resumidas. Obtén el valor p unilateral o bilateral, el estadístico t y el intervalo de confianza del 95 % para la media.",
+      },
+      fr: {
+        name: "Calculateur de test t pour un échantillon",
+        description:
+          "Comparez une moyenne d’échantillon à une valeur cible à partir de données brutes ou de statistiques résumées. Obtenez une valeur p unilatérale ou bilatérale, la statistique t et un intervalle de confiance à 95 % pour la moyenne.",
+      },
+      he: {
+        name: "מחשבון מבחן t למדגם יחיד",
+        description:
+          "בדקו ממוצע מדגם מול ערך יעד באמצעות נתונים גולמיים או סטטיסטיקה מסכמת. קבלו ערך p חד־צדדי או דו־צדדי, סטטיסטי t ורווח סמך של 95% לממוצע.",
+      },
+      hi: {
+        name: "एक नमूने के लिए t-परीक्षण कैलकुलेटर",
+        description:
+          "कच्चे डेटा या सारांश आँकड़ों से नमूने के माध्य की लक्ष्य से तुलना करें। एक या दो पूँछ वाला p-मान, t सांख्यिकी और माध्य का 95% विश्वास अंतराल पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Uji t Satu Sampel",
+        description:
+          "Uji rata-rata sampel terhadap nilai target menggunakan data mentah atau statistik ringkasan. Dapatkan nilai p satu atau dua sisi, statistik t, dan interval kepercayaan 95% untuk rata-rata.",
+      },
+      it: {
+        name: "Calcolatore del test t a un campione",
+        description:
+          "Confronta la media di un campione con un valore obiettivo usando dati grezzi o statistiche riassuntive. Ottieni il valore p a una o due code, la statistica t e l’intervallo di confidenza al 95% della media.",
+      },
+      ja: {
+        name: "1標本t検定計算機",
+        description:
+          "生データまたは要約統計量を使い、標本平均を目標値と比較します。片側または両側のp値、t統計量、平均の95%信頼区間を求めます。",
+      },
+      ko: {
+        name: "단일표본 t 검정 계산기",
+        description:
+          "원자료 또는 요약 통계량으로 표본평균을 목표값과 비교합니다. 단측 또는 양측 p값, t 통계량과 평균의 95% 신뢰구간을 구합니다.",
+      },
+      ms: {
+        name: "Kalkulator Ujian t Satu Sampel",
+        description:
+          "Uji min sampel terhadap nilai sasaran menggunakan data mentah atau statistik ringkasan. Dapatkan nilai p satu atau dua hujung, statistik t dan selang keyakinan 95% bagi min.",
+      },
+      nl: {
+        name: "t-toets voor één steekproef calculator",
+        description:
+          "Toets een steekproefgemiddelde aan een doelwaarde met ruwe gegevens of samenvattende statistieken. Bereken de een- of tweezijdige p-waarde, t-waarde en het 95%-betrouwbaarheidsinterval voor het gemiddelde.",
+      },
+      no: {
+        name: "Kalkulator for t-test for ett utvalg",
+        description:
+          "Test et utvalgsgjennomsnitt mot en målverdi med rådata eller oppsummerende statistikk. Få en ensidig eller tosidig p-verdi, t-statistikk og 95 % konfidensintervall for gjennomsnittet.",
+      },
+      pl: {
+        name: "Kalkulator testu t dla jednej próby",
+        description:
+          "Porównaj średnią próby z wartością docelową na podstawie danych lub statystyk opisowych. Oblicz jednostronną lub dwustronną wartość p, statystykę t i 95% przedział ufności dla średniej.",
+      },
+      pt: {
+        name: "Calculadora do teste t para uma amostra",
+        description:
+          "Compare a média de uma amostra com um valor de referência usando dados brutos ou estatísticas resumidas. Obtenha o valor p unilateral ou bilateral, a estatística t e o intervalo de confiança de 95% para a média.",
+      },
+      ru: {
+        name: "Калькулятор одновыборочного t-теста",
+        description:
+          "Сравните среднее выборки с заданным значением по исходным данным или сводной статистике. Получите одно- или двустороннее p-значение, статистику t и 95% доверительный интервал для среднего.",
+      },
+      sv: {
+        name: "Kalkylator för t-test för ett stickprov",
+        description:
+          "Testa ett stickprovsmedelvärde mot ett målvärde med rådata eller sammanfattande statistik. Få ett ensidigt eller tvåsidigt p-värde, t-statistika och 95 % konfidensintervall för medelvärdet.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบ t แบบกลุ่มตัวอย่างเดียว",
+        description:
+          "ทดสอบค่าเฉลี่ยตัวอย่างเทียบกับค่าเป้าหมายด้วยข้อมูลดิบหรือสถิติสรุป พร้อมค่า p แบบทางเดียวหรือสองทาง สถิติ t และช่วงความเชื่อมั่น 95% ของค่าเฉลี่ย",
+      },
+      tr: {
+        name: "Tek Örneklem t-Testi Hesaplayıcı",
+        description:
+          "Ham veri veya özet istatistiklerle örneklem ortalamasını hedefle karşılaştırın. Tek veya çift yönlü p-değerini, t istatistiğini ve ortalama için %95 güven aralığını hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính kiểm định t một mẫu",
+        description:
+          "Kiểm định trung bình mẫu so với giá trị mục tiêu bằng dữ liệu thô hoặc thống kê tóm tắt. Nhận giá trị p một hoặc hai phía, thống kê t và khoảng tin cậy 95% cho trung bình.",
+      },
+      "zh-CN": {
+        name: "单样本 t 检验计算器",
+        description:
+          "使用原始数据或汇总统计量，将样本均值与目标值进行检验。获取单侧或双侧 p 值、t 统计量及均值的 95% 置信区间。",
+      },
+      "zh-TW": {
+        name: "單一樣本 t 檢定計算機",
+        description:
+          "使用原始資料或摘要統計量，檢定樣本平均數與目標值的差異。取得單尾或雙尾 p 值、t 統計量及平均數的 95% 信賴區間。",
+      },
+    },
+  },
+  {
     slug: "one-way-anova-calculator",
     category: "math",
     icon: "chart-no-axes-column-increasing",

@@ -4859,6 +4859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Ujian t Satu Sampel",
+    slug: "one-sample-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator ANOVA Sehala",
     slug: "one-way-anova-calculator",
   },

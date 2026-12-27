@@ -4859,6 +4859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "单样本 t 检验计算器",
+    slug: "one-sample-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "单因素方差分析计算器",
     slug: "one-way-anova-calculator",
   },

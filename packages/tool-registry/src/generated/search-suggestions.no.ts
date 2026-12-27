@@ -4859,6 +4859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator for t-test for ett utvalg",
+    slug: "one-sample-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator for enveis ANOVA",
     slug: "one-way-anova-calculator",
   },

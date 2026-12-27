@@ -4859,6 +4859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora de prueba t para una muestra",
+    slug: "one-sample-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Calculadora ANOVA de un factor",
     slug: "one-way-anova-calculator",
   },

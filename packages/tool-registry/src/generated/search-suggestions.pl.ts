@@ -4859,6 +4859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator testu t dla jednej próby",
+    slug: "one-sample-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator jednoczynnikowej ANOVA",
     slug: "one-way-anova-calculator",
   },

@@ -4859,6 +4859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון מבחן t למדגם יחיד",
+    slug: "one-sample-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון ניתוח שונות חד־כיווני",
     slug: "one-way-anova-calculator",
   },

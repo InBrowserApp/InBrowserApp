@@ -4859,6 +4859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة اختبار t لعينة واحدة",
+    slug: "one-sample-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة تحليل التباين أحادي الاتجاه",
     slug: "one-way-anova-calculator",
   },

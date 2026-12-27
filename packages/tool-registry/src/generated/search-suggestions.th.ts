@@ -4859,6 +4859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณการทดสอบ t แบบกลุ่มตัวอย่างเดียว",
+    slug: "one-sample-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณ ANOVA ทางเดียว",
     slug: "one-way-anova-calculator",
   },

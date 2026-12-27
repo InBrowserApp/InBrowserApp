@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Uji t Satu Sampel",
+  "description": "Uji rata-rata sampel terhadap nilai target menggunakan data mentah atau statistik ringkasan. Dapatkan nilai p satu atau dua sisi, statistik t, dan interval kepercayaan 95% untuk rata-rata."
+}
