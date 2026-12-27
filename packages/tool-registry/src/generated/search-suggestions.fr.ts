@@ -4963,6 +4963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "polygon-area-perimeter-calculator",
   },
   {
+    category: "geo",
+    name: "Encodeur et décodeur de polylignes",
+    slug: "polyline-encoder-decoder",
+  },
+  {
     category: "time",
     name: "Minuteur Pomodoro",
     slug: "pomodoro-timer",

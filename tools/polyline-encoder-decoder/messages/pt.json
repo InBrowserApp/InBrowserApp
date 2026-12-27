@@ -1,0 +1,22 @@
+{
+  "decode": "Decodificar",
+  "encode": "Codificar",
+  "precision": "Casas decimais",
+  "code": "Polilinha codificada",
+  "coords": "Latitude, longitude",
+  "paste": "Cole a polilinha sem aspas.",
+  "rows": "Um par por linha, com a latitude primeiro.",
+  "example": "Testar um exemplo",
+  "clear": "Limpar",
+  "invalid": "Verifique se há caracteres ausentes ou escapes adicionais na polilinha e confirme a precisão.",
+  "line": "Linha {n}: informe uma latitude de −90 a 90 e uma longitude de −180 a 180, por exemplo 38.5, -120.2.",
+  "limit": "Use no máximo 10.000 pontos e 500.000 caracteres.",
+  "points": "Pontos",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "map": "Visualização da rota offline",
+  "fit": "Ajustar à rota",
+  "zoomIn": "Aumentar zoom",
+  "zoomOut": "Diminuir zoom"
+}

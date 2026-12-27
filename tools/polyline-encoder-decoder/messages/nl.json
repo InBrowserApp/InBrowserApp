@@ -1,0 +1,22 @@
+{
+  "decode": "Decoderen",
+  "encode": "Coderen",
+  "precision": "Decimalen",
+  "code": "Gecodeerde polyline",
+  "coords": "Breedtegraad, lengtegraad",
+  "paste": "Plak de ruwe polyline zonder aanhalingstekens.",
+  "rows": "Eén paar per regel, breedtegraad eerst.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "invalid": "Controleer de polyline op ontbrekende tekens of extra escapes en controleer de precisie.",
+  "line": "Regel {n}: voer een breedtegraad van −90 tot 90 en een lengtegraad van −180 tot 180 in, bijvoorbeeld 38.5, -120.2.",
+  "limit": "Gebruik maximaal 10.000 punten en 500.000 tekens.",
+  "points": "Punten",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "map": "Offline routevoorbeeld",
+  "fit": "Route passend maken",
+  "zoomIn": "Inzoomen",
+  "zoomOut": "Uitzoomen"
+}

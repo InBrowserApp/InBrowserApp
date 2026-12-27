@@ -1,0 +1,22 @@
+{
+  "decode": "Giải mã",
+  "encode": "Mã hóa",
+  "precision": "Số chữ số thập phân",
+  "code": "Đường đa tuyến đã mã hóa",
+  "coords": "Vĩ độ, kinh độ",
+  "paste": "Dán đường đa tuyến gốc, không có dấu ngoặc kép.",
+  "rows": "Mỗi dòng một cặp, vĩ độ trước.",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "invalid": "Kiểm tra xem đường đa tuyến có thiếu ký tự hoặc thừa ký tự thoát không, và kiểm tra độ chính xác.",
+  "line": "Dòng {n}: nhập vĩ độ từ −90 đến 90 và kinh độ từ −180 đến 180, ví dụ 38.5, -120.2.",
+  "limit": "Sử dụng tối đa 10,000 điểm và 500,000 ký tự.",
+  "points": "Điểm",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "map": "Xem trước tuyến đường ngoại tuyến",
+  "fit": "Hiển thị toàn bộ tuyến",
+  "zoomIn": "Phóng to",
+  "zoomOut": "Thu nhỏ"
+}

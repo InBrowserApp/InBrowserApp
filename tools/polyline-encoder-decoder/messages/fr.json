@@ -1,0 +1,22 @@
+{
+  "decode": "Décoder",
+  "encode": "Encoder",
+  "precision": "Décimales",
+  "code": "Polyligne encodée",
+  "coords": "Latitude, longitude",
+  "paste": "Collez la polyligne brute sans guillemets.",
+  "rows": "Une paire par ligne, latitude en premier.",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "invalid": "Vérifiez les caractères manquants ou les échappements supplémentaires dans la polyligne, ainsi que la précision.",
+  "line": "Ligne {n} : saisissez une latitude de −90 à 90 et une longitude de −180 à 180, par exemple 38.5, -120.2.",
+  "limit": "Utilisez au maximum 10 000 points et 500 000 caractères.",
+  "points": "Points",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "map": "Aperçu du parcours hors ligne",
+  "fit": "Ajuster au parcours",
+  "zoomIn": "Zoom avant",
+  "zoomOut": "Zoom arrière"
+}

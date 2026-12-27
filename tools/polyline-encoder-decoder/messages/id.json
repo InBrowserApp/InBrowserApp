@@ -1,0 +1,22 @@
+{
+  "decode": "Dekode",
+  "encode": "Enkode",
+  "precision": "Angka desimal",
+  "code": "Polyline terenkode",
+  "coords": "Lintang, bujur",
+  "paste": "Tempel polyline asli tanpa tanda kutip.",
+  "rows": "Satu pasangan per baris, lintang terlebih dahulu.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "invalid": "Periksa apakah ada karakter yang hilang atau escape berlebih pada polyline, lalu periksa presisinya.",
+  "line": "Baris {n}: masukkan lintang dari −90 hingga 90 dan bujur dari −180 hingga 180, misalnya 38.5, -120.2.",
+  "limit": "Gunakan maksimal 10,000 titik dan 500,000 karakter.",
+  "points": "Titik",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "map": "Pratinjau rute offline",
+  "fit": "Tampilkan seluruh rute",
+  "zoomIn": "Perbesar",
+  "zoomOut": "Perkecil"
+}

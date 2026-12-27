@@ -1,0 +1,4 @@
+{
+  "name": "Kodowanie i dekodowanie polilinii",
+  "description": "Dekoduj polilinię Google Maps do współrzędnych geograficznych lub zakoduj listę współrzędnych. Podejrzyj trasę offline z dokładnością do 5 lub 6 miejsc po przecinku (polyline6)."
+}

@@ -91266,6 +91266,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "polyline-encoder-decoder",
+    language: "ar",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "de",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "en",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "es",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "fr",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "he",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "hi",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "id",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "it",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "ja",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "ko",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "ms",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "nl",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "no",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "pl",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "pt",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "ru",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "sv",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "th",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "tr",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "vi",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "zh-CN",
+  },
+  {
+    slug: "polyline-encoder-decoder",
+    language: "zh-TW",
+  },
+  {
     slug: "pomodoro-timer",
     language: "ar",
   },

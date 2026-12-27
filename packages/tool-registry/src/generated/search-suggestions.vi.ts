@@ -4963,6 +4963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "polygon-area-perimeter-calculator",
   },
   {
+    category: "geo",
+    name: "Mã hóa và giải mã đường đa tuyến",
+    slug: "polyline-encoder-decoder",
+  },
+  {
     category: "time",
     name: "Đồng hồ Pomodoro",
     slug: "pomodoro-timer",

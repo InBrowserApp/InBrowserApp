@@ -1,0 +1,22 @@
+{
+  "decode": "Kodu çöz",
+  "encode": "Kodla",
+  "precision": "Ondalık basamak",
+  "code": "Kodlanmış çoklu çizgi",
+  "coords": "Enlem, boylam",
+  "paste": "Çoklu çizgiyi tırnak işaretleri olmadan yapıştırın.",
+  "rows": "Her satıra bir çift yazın, önce enlem gelsin.",
+  "example": "Örneği deneyin",
+  "clear": "Temizle",
+  "invalid": "Çoklu çizgide eksik karakter veya fazla kaçış karakteri olup olmadığını ve hassasiyeti kontrol edin.",
+  "line": "Satır {n}: −90 ile 90 arasında enlem ve −180 ile 180 arasında boylam girin; örneğin 38.5, -120.2.",
+  "limit": "En fazla 10,000 nokta ve 500,000 karakter kullanın.",
+  "points": "Noktalar",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "map": "Çevrimdışı rota önizlemesi",
+  "fit": "Rotayı görünüm alanına sığdır",
+  "zoomIn": "Yakınlaştır",
+  "zoomOut": "Uzaklaştır"
+}

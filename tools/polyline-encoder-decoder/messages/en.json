@@ -1,0 +1,22 @@
+{
+  "decode": "Decode",
+  "encode": "Encode",
+  "precision": "Decimal places",
+  "code": "Encoded polyline",
+  "coords": "Latitude, longitude",
+  "paste": "Paste the raw polyline without quotes.",
+  "rows": "One pair per line, latitude first.",
+  "example": "Try an example",
+  "clear": "Clear",
+  "invalid": "Check the polyline for missing characters or extra escapes, and verify the precision.",
+  "line": "Line {n}: enter latitude from −90 to 90 and longitude from −180 to 180, for example 38.5, -120.2.",
+  "limit": "Use at most 10,000 points and 500,000 characters.",
+  "points": "Points",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "map": "Offline route preview",
+  "fit": "Fit route",
+  "zoomIn": "Zoom in",
+  "zoomOut": "Zoom out"
+}

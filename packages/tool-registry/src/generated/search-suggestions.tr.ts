@@ -4963,6 +4963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "polygon-area-perimeter-calculator",
   },
   {
+    category: "geo",
+    name: "Çoklu Çizgi Kodlayıcı ve Kod Çözücü",
+    slug: "polyline-encoder-decoder",
+  },
+  {
     category: "time",
     name: "Pomodoro Sayacı",
     slug: "pomodoro-timer",

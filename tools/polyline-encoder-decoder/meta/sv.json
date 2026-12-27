@@ -1,0 +1,4 @@
+{
+  "name": "Kodare och avkodare för polylinjer",
+  "description": "Avkoda en Google Maps-polylinje till latitud och longitud eller koda en lista med koordinater. Förhandsgranska rutten offline med 5 eller 6 decimaler (polyline6)."
+}

@@ -60,6 +60,8 @@ function OfflineMap({
   highlight,
   labels,
   preserveView = false,
+  minZoom = 1,
+  wrapLand = false,
   onPosition,
   vertices,
   streetMap,
@@ -72,6 +74,8 @@ function OfflineMap({
   highlight?: readonly [number, number]
   labels?: ReadonlyMap<number, string>
   preserveView?: boolean
+  minZoom?: number
+  wrapLand?: boolean
   onPosition?: (position: MapPosition) => void
   vertices?: MapVertices
   streetMap?: boolean
@@ -97,7 +101,7 @@ function OfflineMap({
           // A new file can remove the map before Leaflet’s zoom transition finishes.
           zoomAnimation: false,
           attributionControl: true,
-          minZoom: 1,
+          minZoom,
           maxZoom: 20,
           scrollWheelZoom: false,
         })
@@ -107,18 +111,24 @@ function OfflineMap({
       leaflet.control.scale({ imperial: false }).addTo(map)
       // Keep the offline land behind street tiles and the trip overlays.
       map.createPane("offline-land").style.zIndex = "150"
-      leaflet
-        .geoJSON(worldLand, {
-          pane: "offline-land",
-          style: {
-            interactive: false,
-            color: "var(--offline-map-border)",
-            fillColor: "var(--offline-map-land)",
-            weight: 1,
-            fillOpacity: 1,
-          },
-        })
-        .addTo(map)
+      // The offline polygons cover a single world. Unwrapped paths can extend
+      // past either date-line edge, where Leaflet would normally repeat tiles.
+      for (const offset of wrapLand ? [-360, 0, 360] : [0]) {
+        leaflet
+          .geoJSON(worldLand, {
+            coordsToLatLng: (coords) =>
+              leaflet.latLng(coords[1]!, coords[0]! + offset),
+            pane: "offline-land",
+            style: {
+              interactive: false,
+              color: "var(--offline-map-border)",
+              fillColor: "var(--offline-map-land)",
+              weight: 1,
+              fillOpacity: 1,
+            },
+          })
+          .addTo(map)
+      }
       resize = new ResizeObserver(() => map?.invalidateSize({ pan: false }))
       resize.observe(element)
       setState({ leaflet, map })
@@ -129,7 +139,7 @@ function OfflineMap({
       resize?.disconnect()
       map?.remove()
     }
-  }, [])
+  }, [minZoom, wrapLand])
 
   useEffect(() => {
     if (!state) return

@@ -1,0 +1,4 @@
+{
+  "name": "Polyline-codering en -decodering",
+  "description": "Decodeer een Google Maps-polyline naar breedte- en lengtegraad of codeer een lijst met coördinaten. Bekijk de route offline met 5 of 6 decimalen (polyline6)."
+}

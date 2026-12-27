@@ -1,0 +1,4 @@
+{
+  "name": "Encodeur et décodeur de polylignes",
+  "description": "Décodez une polyligne Google Maps en latitude et longitude ou encodez des coordonnées. Prévisualisez le parcours hors ligne avec 5 ou 6 décimales (polyline6)."
+}

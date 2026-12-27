@@ -1,0 +1,22 @@
+{
+  "decode": "Avkoda",
+  "encode": "Koda",
+  "precision": "Decimaler",
+  "code": "Kodad polylinje",
+  "coords": "Latitud, longitud",
+  "paste": "Klistra in den råa polylinjen utan citattecken.",
+  "rows": "Ett par per rad, latitud först.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "invalid": "Kontrollera om polylinjen saknar tecken eller har extra escape-sekvenser och kontrollera precisionen.",
+  "line": "Rad {n}: ange latitud från −90 till 90 och longitud från −180 till 180, till exempel 38.5, -120.2.",
+  "limit": "Använd högst 10 000 punkter och 500 000 tecken.",
+  "points": "Punkter",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "map": "Förhandsgranskning av rutt offline",
+  "fit": "Anpassa till rutten",
+  "zoomIn": "Zooma in",
+  "zoomOut": "Zooma ut"
+}

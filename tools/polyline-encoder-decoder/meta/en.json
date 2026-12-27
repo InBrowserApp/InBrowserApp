@@ -1,0 +1,4 @@
+{
+  "name": "Polyline Encoder & Decoder",
+  "description": "Decode a Google Maps polyline to latitude and longitude or encode a list of coordinates. Preview the route offline with 5 or 6 decimal places (polyline6)."
+}
