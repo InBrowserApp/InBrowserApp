@@ -1,0 +1,20 @@
+{
+  "input": "Markdown",
+  "example": "Örneği dene",
+  "sample": "# Gezi planı\n\nBu **cuma** buluşma noktamız [müze](https://example.org/map).\n\n- [x] Biletleri ayırt\n- [ ] Öğle yemeğini hazırla",
+  "clear": "Temizle",
+  "working": "Dönüştürülüyor…",
+  "error": "Markdown metni dönüştürülemedi. Daha kısa bir bölüm deneyin.",
+  "copy": "Metni kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "placeholder": "Markdown metnini buraya yapıştırın",
+  "output": "Slack çıktısı",
+  "section": "Bölüm JSON",
+  "empty": "Dönüştürülen metin burada görünür",
+  "none": "Mesaj metni bulunamadı.",
+  "large": "En fazla 50.000 Markdown karakteri kullanın.",
+  "length": "mrkdwn karakteri",
+  "over": "Bir bölüm en fazla 3.000 karakter alır. Mesajı kısaltın veya metnin tamamını kopyalamak için mrkdwn seçin.",
+  "hint": "Slack uygulamaları ve webhook’lar içindir. Slack’e hiçbir şey gönderilmez."
+}

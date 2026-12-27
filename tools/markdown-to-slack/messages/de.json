@@ -1,0 +1,20 @@
+{
+  "input": "Markdown",
+  "placeholder": "Markdown hier einfügen",
+  "example": "Beispiel laden",
+  "sample": "# Ausflugsplan\n\nWir treffen uns am **Freitag** vor dem [Museum](https://example.org/map).\n\n- [x] Eintrittskarten buchen\n- [ ] Proviant einpacken",
+  "clear": "Leeren",
+  "output": "Slack-Ausgabe",
+  "section": "Abschnitt als JSON",
+  "empty": "Hier erscheint der umgewandelte Text",
+  "none": "Kein Nachrichtentext gefunden.",
+  "working": "Wird umgewandelt…",
+  "error": "Der Markdown-Text konnte nicht umgewandelt werden. Versuche es mit einem kürzeren Abschnitt.",
+  "large": "Verwende höchstens 50.000 Zeichen Markdown.",
+  "length": "mrkdwn-Zeichen",
+  "over": "Ein Abschnitt erlaubt 3.000 Zeichen. Kürze die Nachricht oder wechsle zu mrkdwn, um den vollständigen Text zu kopieren.",
+  "hint": "Für Slack-Apps und Webhooks. Es wird nichts an Slack gesendet.",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

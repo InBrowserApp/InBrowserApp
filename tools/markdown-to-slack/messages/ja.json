@@ -1,0 +1,20 @@
+{
+  "input": "Markdown",
+  "placeholder": "Markdownを貼り付けてください",
+  "example": "例を試す",
+  "sample": "# 旅行の計画\n\n集合は**金曜日**、場所は[博物館](https://example.org/map)です。\n\n- [x] チケットを予約する\n- [ ] お弁当を用意する",
+  "clear": "クリア",
+  "output": "Slack 出力",
+  "section": "Section JSON",
+  "empty": "変換されたテキストがここに表示されます",
+  "none": "メッセージのテキストが見つかりません。",
+  "working": "変換中…",
+  "error": "Markdownを変換できませんでした。短く区切ってもう一度お試しください。",
+  "large": "Markdown は 50,000 文字以内にしてください。",
+  "length": "mrkdwn の文字数",
+  "over": "section は 3,000 文字までです。メッセージを短くするか、mrkdwn に切り替えて全文をコピーしてください。",
+  "hint": "Slack アプリと Webhook 向けです。Slack に内容は送信されません。",
+  "copy": "コピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーできませんでした"
+}

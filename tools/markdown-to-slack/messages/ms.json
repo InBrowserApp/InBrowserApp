@@ -1,0 +1,20 @@
+{
+  "input": "Markdown",
+  "placeholder": "Tampal Markdown di sini",
+  "example": "Cuba contoh",
+  "sample": "# Rancangan lawatan\n\nKita jumpa pada hari **Jumaat** di [muzium](https://example.org/map).\n\n- [x] Tempah tiket\n- [ ] Sediakan bekal makan tengah hari",
+  "clear": "Kosongkan",
+  "output": "Output Slack",
+  "section": "Section JSON",
+  "empty": "Teks yang ditukar akan dipaparkan di sini",
+  "none": "Tiada teks mesej ditemui.",
+  "working": "Sedang menukar…",
+  "error": "Markdown ini tidak dapat ditukar. Cuba bahagian yang lebih pendek.",
+  "large": "Gunakan maksimum 50,000 aksara Markdown.",
+  "length": "Aksara mrkdwn",
+  "over": "Satu section membenarkan maksimum 3,000 aksara. Pendekkan mesej atau beralih kepada mrkdwn untuk menyalin seluruh teks.",
+  "hint": "Untuk aplikasi Slack dan webhook. Tiada apa-apa dihantar ke Slack.",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin"
+}

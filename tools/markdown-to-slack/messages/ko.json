@@ -1,0 +1,20 @@
+{
+  "input": "Markdown",
+  "placeholder": "Markdown을 붙여 넣으세요",
+  "example": "예제 사용",
+  "sample": "# 여행 계획\n\n모임은 **금요일**에 [박물관](https://example.org/map)에서 열립니다.\n\n- [x] 입장권 예매하기\n- [ ] 도시락 챙기기",
+  "clear": "지우기",
+  "output": "Slack 출력",
+  "section": "Section JSON",
+  "empty": "변환된 텍스트가 여기에 표시됩니다",
+  "none": "메시지 텍스트가 없습니다.",
+  "working": "변환 중…",
+  "error": "Markdown을 변환할 수 없습니다. 더 짧게 나누어 다시 시도하세요.",
+  "large": "Markdown은 최대 50,000자까지 입력하세요.",
+  "length": "mrkdwn 글자 수",
+  "over": "section에는 최대 3,000자까지 허용됩니다. 메시지를 줄이거나 mrkdwn으로 전환해 전체 텍스트를 복사하세요.",
+  "hint": "Slack 앱과 Webhook용입니다. Slack으로 아무것도 전송하지 않습니다.",
+  "copy": "텍스트 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사 실패"
+}

@@ -1,0 +1,20 @@
+{
+  "input": "Markdown",
+  "placeholder": "粘贴 Markdown",
+  "example": "试用示例",
+  "sample": "# 出游计划\n\n集合时间是**周五**，地点在[博物馆](https://example.org/map)。\n\n- [x] 订门票\n- [ ] 准备午餐",
+  "clear": "清空",
+  "output": "Slack 输出",
+  "section": "Section JSON",
+  "empty": "转换后的文本将显示在这里",
+  "none": "未找到消息文本。",
+  "working": "正在转换…",
+  "error": "无法转换这段 Markdown。请截取较短的一段重试。",
+  "large": "Markdown 最多允许 50,000 个字符。",
+  "length": "mrkdwn 字符数",
+  "over": "section 最多允许 3,000 个字符。请缩短消息，或切换到 mrkdwn 以复制完整文本。",
+  "hint": "适用于 Slack 应用和 Webhook。不会向 Slack 发送任何内容。",
+  "copy": "复制文本",
+  "copied": "已复制",
+  "copyFailed": "复制失败"
+}

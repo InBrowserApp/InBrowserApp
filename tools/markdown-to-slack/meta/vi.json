@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển Markdown sang Slack mrkdwn",
+  "description": "Chuyển liên kết, danh sách, tiêu đề và mã Markdown sang Slack mrkdwn cho ứng dụng và webhook. Sao chép văn bản hoặc JSON của một Block Kit section và kiểm tra độ dài."
+}

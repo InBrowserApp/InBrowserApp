@@ -1,0 +1,20 @@
+{
+  "input": "Markdown",
+  "example": "Przykład",
+  "sample": "# Plan wycieczki\n\nSpotkajmy się w **piątek** przed [muzeum](https://example.org/map).\n\n- [x] Zarezerwować bilety\n- [ ] Spakować drugie śniadanie",
+  "clear": "Wyczyść",
+  "working": "Konwertowanie…",
+  "error": "Nie udało się przekonwertować tekstu Markdown. Spróbuj wkleić krótszy fragment.",
+  "copy": "Kopiuj tekst",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "placeholder": "Wklej tutaj Markdown",
+  "output": "Wynik Slack",
+  "section": "Sekcja JSON",
+  "empty": "Tutaj pojawi się przekonwertowany tekst",
+  "none": "Nie znaleziono tekstu wiadomości.",
+  "large": "Użyj najwyżej 50 000 znaków Markdown.",
+  "length": "Znaki mrkdwn",
+  "over": "Sekcja mieści 3000 znaków. Skróć wiadomość lub wybierz mrkdwn, aby skopiować cały tekst.",
+  "hint": "Do aplikacji Slack i webhooków. Nic nie jest wysyłane do Slacka."
+}

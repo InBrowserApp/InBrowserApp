@@ -1,0 +1,20 @@
+{
+  "input": "Markdown",
+  "placeholder": "Dán Markdown vào đây",
+  "example": "Thử ví dụ",
+  "sample": "# Kế hoạch đi chơi\n\nHẹn gặp nhau vào **thứ Sáu** tại [bảo tàng](https://example.org/map).\n\n- [x] Đặt vé\n- [ ] Chuẩn bị cơm trưa mang theo",
+  "clear": "Xóa",
+  "output": "Đầu ra Slack",
+  "section": "Section JSON",
+  "empty": "Văn bản đã chuyển đổi sẽ hiện ở đây",
+  "none": "Không tìm thấy văn bản tin nhắn.",
+  "working": "Đang xử lý…",
+  "error": "Không chuyển đổi được nội dung Markdown này. Hãy thử một đoạn ngắn hơn.",
+  "large": "Chỉ dùng tối đa 50.000 ký tự Markdown.",
+  "length": "Số ký tự mrkdwn",
+  "over": "Một section cho phép tối đa 3.000 ký tự. Hãy rút ngắn tin nhắn hoặc chuyển sang mrkdwn để sao chép toàn bộ văn bản.",
+  "hint": "Dành cho ứng dụng Slack và webhook. Không có nội dung nào được gửi đến Slack.",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "copyFailed": "Lỗi sao chép"
+}

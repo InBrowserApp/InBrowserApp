@@ -1,0 +1,20 @@
+{
+  "input": "Markdown",
+  "placeholder": "Tempel Markdown di sini",
+  "example": "Coba contoh",
+  "sample": "# Rencana perjalanan\n\nKita bertemu hari **Jumat** di [museum](https://example.org/map).\n\n- [x] Pesan tiket\n- [ ] Siapkan bekal makan siang",
+  "clear": "Kosongkan",
+  "output": "Hasil Slack",
+  "section": "Section JSON",
+  "empty": "Teks hasil konversi akan muncul di sini",
+  "none": "Tidak ada teks pesan.",
+  "working": "Mengonversi…",
+  "error": "Markdown ini tidak bisa dikonversi. Coba bagian yang lebih pendek.",
+  "large": "Gunakan maksimal 50.000 karakter Markdown.",
+  "length": "Karakter mrkdwn",
+  "over": "Satu section mengizinkan maksimal 3.000 karakter. Persingkat pesan atau beralih ke mrkdwn untuk menyalin seluruh teks.",
+  "hint": "Untuk aplikasi Slack dan webhook. Tidak ada yang dikirim ke Slack.",
+  "copy": "Salin teks",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}

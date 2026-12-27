@@ -1,0 +1,4 @@
+{
+  "name": "Markdown 轉 Slack mrkdwn 轉換器",
+  "description": "將 Markdown 連結、清單、標題和程式碼轉換為適用於應用程式與 Webhook 的 Slack mrkdwn。複製文字或 Block Kit section 的 JSON，並檢查長度。"
+}

@@ -3893,6 +3893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-to-pdf-converter",
   },
   {
+    category: "developer",
+    name: "ตัวแปลง Markdown เป็น Slack mrkdwn",
+    slug: "markdown-to-slack",
+  },
+  {
     category: "text",
     name: "โปรแกรมแปลง Markdown เป็นข้อความธรรมดา",
     slug: "markdown-to-text-converter",
