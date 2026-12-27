@@ -2858,6 +2858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "half-life-calculator",
   },
   {
+    category: "math",
+    name: "Tính kích thước cắt vải ghép khối HST",
+    slug: "half-square-triangle-calculator",
+  },
+  {
     category: "image",
     name: "Tạo ảnh chấm halftone",
     slug: "halftone-image-generator",

@@ -2858,6 +2858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "half-life-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة مربعات المثلثين للباتشورك (HST)",
+    slug: "half-square-triangle-calculator",
+  },
+  {
     category: "image",
     name: "تحويل الصور إلى نقاط هافتون",
     slug: "halftone-image-generator",

@@ -2858,6 +2858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "half-life-calculator",
   },
   {
+    category: "math",
+    name: "Calculateur de carrés bicolores HST",
+    slug: "half-square-triangle-calculator",
+  },
+  {
     category: "image",
     name: "Générateur de trame de demi-teintes",
     slug: "halftone-image-generator",

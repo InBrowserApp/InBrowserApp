@@ -52534,6 +52534,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "half-square-triangle-calculator",
+    language: "ar",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "de",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "en",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "es",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "fr",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "he",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "hi",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "id",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "it",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "ja",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "ko",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "ms",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "nl",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "no",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "pl",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "pt",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "ru",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "sv",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "th",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "tr",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "vi",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "halftone-image-generator",
     language: "ar",
   },

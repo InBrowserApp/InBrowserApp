@@ -2858,6 +2858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "half-life-calculator",
   },
   {
+    category: "math",
+    name: "Kırkyama HST blok hesaplayıcı",
+    slug: "half-square-triangle-calculator",
+  },
+  {
     category: "image",
     name: "Yarım Ton Görüntü Oluşturucu",
     slug: "halftone-image-generator",

@@ -74586,6 +74586,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "half-square-triangle-calculator",
+    category: "math",
+    icon: "scissors",
+    tags: [
+      "half-square triangle calculator",
+      "HST",
+      "magic 8",
+      "quilting",
+      "patchwork",
+      "cutting chart",
+      "seam allowance",
+      "trim size",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مربعات المثلثين للباتشورك (HST)",
+        description:
+          "احسب مقاس المربعات وعددها من كل قماش لخياطة وحدات HST. قارن بين صنع وحدتين أو أربع أو ثمانٍ دفعة واحدة، وراجع مخططات القص ومقاس التشذيب والوحدات الزائدة.",
+      },
+      de: {
+        name: "HST-Rechner für Half Square Triangles",
+        description:
+          "Berechne Größe und Anzahl der Ausgangsquadrate je Stoff für deinen Quilt. Vergleiche 2, 4 oder 8 HSTs pro Durchgang mit Schnittbildern, Trimmmaß und Überschuss.",
+      },
+      en: {
+        name: "Half-Square Triangle Calculator",
+        description:
+          "Find the starting square size and fabric counts for quilt HSTs. Compare two, four or eight at a time, with cutting diagrams, trim sizes and spare units.",
+      },
+      es: {
+        name: "Calculadora de bloques HST para patchwork",
+        description:
+          "Calcula el tamaño y la cantidad de cuadrados de cada tela para tus bloques HST. Compara los métodos de 2, 4 u 8 a la vez con esquemas de corte, medidas de ajuste y bloques sobrantes.",
+      },
+      fr: {
+        name: "Calculateur de carrés bicolores HST",
+        description:
+          "Calculez la taille et le nombre de carrés à couper par tissu pour vos HST en patchwork. Comparez les méthodes par 2, 4 ou 8 avec schémas de coupe, taille de recoupe et surplus.",
+      },
+      he: {
+        name: "מחשבון ריבועי טלאים משני משולשים (HST)",
+        description:
+          "חשבו את גודל הריבועים ומספרם מכל בד להכנת יחידות HST. השוו בין הכנת 2, 4 או 8 יחידות בבת אחת ובדקו תרשימי גזירה, מידות ליישור קצוות וכמות עודפת.",
+      },
+      hi: {
+        name: "हाफ़ स्क्वायर ट्रायंगल (HST) कैलकुलेटर",
+        description:
+          "पैचवर्क रजाई के HST ब्लॉक के लिए हर कपड़े से काटे जाने वाले वर्गों का माप और संख्या निकालें। एक बार में 2, 4 या 8 ब्लॉक बनाने के तरीके, छँटाई का माप और बचे ब्लॉक देखें।",
+      },
+      id: {
+        name: "Kalkulator Half-Square Triangle (HST)",
+        description:
+          "Hitung ukuran persegi awal dan jumlah potongan tiap kain untuk blok HST. Bandingkan cara membuat 2, 4, atau 8 blok sekaligus, lengkap dengan diagram potong, ukuran setelah dirapikan, dan sisa blok.",
+      },
+      it: {
+        name: "Calcolatore per blocchi HST da patchwork",
+        description:
+          "Calcola la misura e il numero di quadrati da tagliare per ogni tessuto. Confronta i metodi per ottenere 2, 4 o 8 HST alla volta con schemi di taglio, misure di rifilatura e blocchi in più.",
+      },
+      ja: {
+        name: "ハーフスクエアトライアングル（HST）計算ツール",
+        description:
+          "キルトのHSTに必要な正方形の裁ち寸法と布ごとの枚数を計算。2枚、4枚、8枚ずつ作る方法を比較し、裁断図や切りそろえる寸法、余る枚数を確認できます。",
+      },
+      ko: {
+        name: "하프 스퀘어 트라이앵글(HST) 계산기",
+        description:
+          "퀼트용 HST를 만들 때 처음 재단할 정사각형 크기와 원단별 수량을 계산하세요. 한 번에 2개, 4개, 8개씩 만드는 방법과 재단도, 다듬을 크기, 남는 수량을 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Half-Square Triangle (HST)",
+        description:
+          "Kira saiz potongan awal dan bilangan kepingan setiap kain untuk blok HST. Bandingkan cara membuat 2, 4 atau 8 blok sekali gus, lihat rajah potongan, saiz selepas dikemas dan baki blok.",
+      },
+      nl: {
+        name: "HST-calculator voor Half Square Triangles",
+        description:
+          "Bereken de maat en het aantal vierkanten per stof voor je quilt. Vergelijk 2, 4 of 8 HST’s tegelijk met snijschema’s, de maat voor het bijsnijden en het aantal extra blokjes.",
+      },
+      no: {
+        name: "HST-kalkulator for Half Square Triangles",
+        description:
+          "Beregn størrelsen og antallet kvadrater du skal skjære av hvert stoff. Sammenlign 2, 4 eller 8 HST-blokker om gangen med skjæretegninger, mål for renskjæring og antall til overs.",
+      },
+      pl: {
+        name: "Kalkulator bloków HST do patchworku",
+        description:
+          "Oblicz rozmiar i liczbę kwadratów na bloki HST. Porównaj szycie po 2, 4 lub 8 bloków, schematy cięcia, wymiary po wyrównaniu i liczbę bloków na zapas.",
+      },
+      pt: {
+        name: "Calculadora de blocos HST para patchwork",
+        description:
+          "Calcule o tamanho e a quantidade de quadrados de cada tecido. Compare os métodos para fazer 2, 4 ou 8 HSTs de uma vez, com esquemas de corte, medidas de refilo e blocos extras.",
+      },
+      ru: {
+        name: "Калькулятор блоков HST для пэчворка",
+        description:
+          "Рассчитайте размер и количество квадратов для блоков HST. Сравните схемы раскроя по 2, 4 или 8 блоков за раз, размеры для подрезки и число запасных блоков.",
+      },
+      sv: {
+        name: "HST-kalkylator för Half Square Triangles",
+        description:
+          "Beräkna storlek och antal kvadrater att skära ut av varje tyg. Jämför 2, 4 eller 8 HST-block åt gången med skärscheman, mått för renskärning och antal block som blir över.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดผ้าสำหรับบล็อก HST",
+        description:
+          "คำนวณขนาดผ้าสี่เหลี่ยมจัตุรัสที่ต้องตัดและจำนวนชิ้นของผ้าแต่ละลาย เปรียบเทียบวิธีทำบล็อก HST ครั้งละ 2, 4 หรือ 8 บล็อก พร้อมแผนภาพการตัด ขนาดหลังเล็ม และจำนวนบล็อกที่เหลือ",
+      },
+      tr: {
+        name: "Kırkyama HST blok hesaplayıcı",
+        description:
+          "İki üçgenden oluşan kare bloklar için kesilecek karelerin boyutunu ve sayısını hesaplayın. 2, 4 ve 8 blokluk kesim şemalarını, düzeltme ölçülerini ve artan blokları karşılaştırın.",
+      },
+      vi: {
+        name: "Tính kích thước cắt vải ghép khối HST",
+        description:
+          "Tính cạnh hình vuông ban đầu và số mảnh cần cắt cho từng loại vải. So sánh cách may 2, 4 hoặc 8 khối HST mỗi lần, xem sơ đồ cắt, kích thước sau khi xén và số khối dư.",
+      },
+      "zh-CN": {
+        name: "半方三角拼块（HST）裁剪计算器",
+        description:
+          "计算拼布用双色半方三角拼块的起始方布尺寸和每种布料的裁片数。比较一次做 2、4 或 8 块的方法，查看裁剪图、修方尺寸和多余块数。",
+      },
+      "zh-TW": {
+        name: "半方三角布塊（HST）裁剪計算機",
+        description:
+          "計算製作半方三角布塊所需的方布尺寸與每款布的裁片數。比較一次做 2、4 或 8 塊的方式，查看裁剪圖、修方尺寸和多出的布塊數。",
+      },
+    },
+  },
+  {
     slug: "halftone-image-generator",
     category: "image",
     icon: "circle-dot",

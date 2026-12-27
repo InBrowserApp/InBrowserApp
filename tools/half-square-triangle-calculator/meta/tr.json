@@ -1,0 +1,4 @@
+{
+  "name": "Kırkyama HST blok hesaplayıcı",
+  "description": "İki üçgenden oluşan kare bloklar için kesilecek karelerin boyutunu ve sayısını hesaplayın. 2, 4 ve 8 blokluk kesim şemalarını, düzeltme ölçülerini ve artan blokları karşılaştırın."
+}

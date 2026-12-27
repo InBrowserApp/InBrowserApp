@@ -2858,6 +2858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "half-life-calculator",
   },
   {
+    category: "math",
+    name: "半方三角拼块（HST）裁剪计算器",
+    slug: "half-square-triangle-calculator",
+  },
+  {
     category: "image",
     name: "半调网点图片生成器",
     slug: "halftone-image-generator",
