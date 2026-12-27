@@ -1,0 +1,4 @@
+{
+  "name": "Friedman 檢定計算機",
+  "description": "使用 Friedman 檢定比較三個以上的相關樣本。貼上重複測量資料，取得經同秩校正的 Q、近似 p 值、Kendall 一致性係數 W 及平均秩。"
+}

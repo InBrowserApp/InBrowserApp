@@ -1,0 +1,4 @@
+{
+  "name": "Friedman Test Calculator",
+  "description": "Compare three or more related samples with the Friedman test. Paste repeated measurements to get tie-corrected Q, an approximate p-value, Kendall’s W and mean ranks."
+}

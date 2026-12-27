@@ -2593,6 +2593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fret-calculator",
   },
   {
+    category: "math",
+    name: "Friedman Testi Hesaplayıcı",
+    slug: "friedman-test-calculator",
+  },
+  {
     category: "finance",
     name: "Yakıt Maliyeti Hesaplama",
     slug: "fuel-cost-calculator",

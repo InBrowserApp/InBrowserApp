@@ -1,0 +1,4 @@
+{
+  "name": "Friedman-Test-Rechner",
+  "description": "Vergleichen Sie drei oder mehr verbundene Stichproben mit dem Friedman-Test. Fügen Sie wiederholte Messungen ein, um bindungskorrigiertes Q, einen approximativen p-Wert, Kendalls W und mittlere Ränge zu erhalten."
+}

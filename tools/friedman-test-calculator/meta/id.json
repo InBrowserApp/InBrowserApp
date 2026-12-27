@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Uji Friedman",
+  "description": "Bandingkan tiga atau lebih sampel berhubungan dengan uji Friedman. Tempel pengukuran berulang untuk memperoleh Q terkoreksi nilai sama, nilai p pendekatan, W Kendall, dan peringkat rata-rata."
+}

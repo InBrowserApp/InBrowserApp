@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Ujian Friedman",
+  "description": "Bandingkan tiga atau lebih sampel berkaitan dengan ujian Friedman. Tampal ukuran berulang untuk mendapatkan Q yang dibetulkan bagi nilai sama, nilai p anggaran, W Kendall dan min pangkat."
+}

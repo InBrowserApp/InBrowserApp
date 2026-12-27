@@ -1,0 +1,4 @@
+{
+  "name": "Friedmantoets-calculator",
+  "description": "Vergelijk drie of meer afhankelijke steekproeven met de Friedmantoets. Plak herhaalde metingen voor Q met correctie voor gelijke waarden, een benaderde p-waarde, Kendalls W en gemiddelde rangen."
+}

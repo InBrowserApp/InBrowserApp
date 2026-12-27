@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del test di Friedman",
+  "description": "Confronta tre o più campioni appaiati con il test di Friedman. Incolla misure ripetute per ottenere Q corretto per i pari merito, un valore p approssimato, W di Kendall e ranghi medi."
+}

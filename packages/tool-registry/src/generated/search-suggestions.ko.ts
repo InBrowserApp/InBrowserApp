@@ -2593,6 +2593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fret-calculator",
   },
   {
+    category: "math",
+    name: "프리드먼 검정 계산기",
+    slug: "friedman-test-calculator",
+  },
+  {
     category: "finance",
     name: "기름값 계산기",
     slug: "fuel-cost-calculator",

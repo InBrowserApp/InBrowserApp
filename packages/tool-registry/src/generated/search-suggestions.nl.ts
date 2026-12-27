@@ -2593,6 +2593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fret-calculator",
   },
   {
+    category: "math",
+    name: "Friedmantoets-calculator",
+    slug: "friedman-test-calculator",
+  },
+  {
     category: "finance",
     name: "Brandstofkosten berekenen",
     slug: "fuel-cost-calculator",

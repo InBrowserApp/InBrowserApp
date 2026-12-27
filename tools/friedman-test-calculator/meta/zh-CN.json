@@ -1,0 +1,4 @@
+{
+  "name": "Friedman 检验计算器",
+  "description": "使用 Friedman 检验比较三个或更多相关样本。粘贴重复测量数据，获取经并列秩校正的 Q、近似 p 值、Kendall 协调系数 W 和平均秩。"
+}
