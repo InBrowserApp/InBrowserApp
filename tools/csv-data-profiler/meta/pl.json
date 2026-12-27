@@ -1,0 +1,4 @@
+{
+  "name": "Profilowanie danych CSV",
+  "description": "Sprawdź kolumny CSV i TSV pod kątem pustych komórek, różnych wartości i wartości występujących raz. Przejrzyj najczęstsze wartości i pobierz podsumowanie kolumn."
+}

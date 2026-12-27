@@ -1454,6 +1454,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV-Datenprofil",
+    slug: "csv-data-profiler",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV-Trennzeichen ändern",
     slug: "csv-delimiter-converter",
   },

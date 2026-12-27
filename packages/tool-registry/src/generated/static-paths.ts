@@ -26682,6 +26682,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "csv-data-profiler",
+    language: "ar",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "de",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "en",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "es",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "fr",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "he",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "hi",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "id",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "it",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "ja",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "ko",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "ms",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "nl",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "no",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "pl",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "pt",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "ru",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "sv",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "th",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "tr",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "vi",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-data-profiler",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-delimiter-converter",
     language: "ar",
   },

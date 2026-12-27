@@ -1454,6 +1454,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV 데이터 프로파일러",
+    slug: "csv-data-profiler",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV 구분 기호 변환기",
     slug: "csv-delimiter-converter",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "CSV-dataprofil",
+  "description": "Kontrollera tomma celler, olika värden och värden som bara förekommer en gång i CSV- och TSV-kolumner. Granska de vanligaste värdena och ladda ner en sammanfattning."
+}

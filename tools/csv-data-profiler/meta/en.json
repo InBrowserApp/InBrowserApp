@@ -1,0 +1,4 @@
+{
+  "name": "CSV Data Profiler",
+  "description": "Check CSV and TSV columns for empty cells, distinct values and values seen only once. Inspect the most frequent entries and download a column summary."
+}

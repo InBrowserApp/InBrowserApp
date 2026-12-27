@@ -1,0 +1,4 @@
+{
+  "name": "Perfil de dados CSV",
+  "description": "Verifique células vazias, valores distintos e valores que aparecem apenas uma vez em colunas CSV e TSV. Consulte os mais frequentes e baixe um resumo."
+}

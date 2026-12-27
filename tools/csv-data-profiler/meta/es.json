@@ -1,0 +1,4 @@
+{
+  "name": "Perfilador de datos CSV",
+  "description": "Comprueba celdas vacías, valores distintos y valores que aparecen una sola vez en columnas CSV y TSV. Consulta los más frecuentes y descarga un resumen."
+}

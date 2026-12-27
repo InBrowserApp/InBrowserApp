@@ -1454,6 +1454,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV 資料分析工具",
+    slug: "csv-data-profiler",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV 分隔符號轉換器",
     slug: "csv-delimiter-converter",
   },

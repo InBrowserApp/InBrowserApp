@@ -1,0 +1,4 @@
+{
+  "name": "CSV Veri Profili",
+  "description": "CSV ve TSV sütunlarında boş hücreleri, farklı değerleri ve bir kez görülen değerleri kontrol edin. En sık değerleri inceleyin ve sütun özetini indirin."
+}

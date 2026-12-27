@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ phân tích dữ liệu CSV",
+  "description": "Kiểm tra ô trống, giá trị khác nhau và giá trị chỉ xuất hiện một lần trong các cột CSV và TSV. Xem giá trị phổ biến nhất và tải bản tóm tắt cột."
+}

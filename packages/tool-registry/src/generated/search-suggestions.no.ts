@@ -1454,6 +1454,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV-dataprofilering",
+    slug: "csv-data-profiler",
+  },
+  {
+    category: "spreadsheet",
     name: "Endre skilletegn i CSV-filer",
     slug: "csv-delimiter-converter",
   },

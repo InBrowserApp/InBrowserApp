@@ -37879,6 +37879,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "csv-data-profiler",
+    category: "spreadsheet",
+    icon: "chart-bar",
+    tags: [
+      "CSV data profiler",
+      "data quality",
+      "column statistics",
+      "missing values",
+      "distinct values",
+      "unique values",
+      "frequency table",
+      "TSV",
+    ],
+    locales: {
+      ar: {
+        name: "تحليل بيانات CSV",
+        description:
+          "تحقق من أعمدة CSV وTSV بحثًا عن الخلايا الفارغة والقيم المختلفة والقيم التي تظهر مرة واحدة. افحص القيم الأكثر تكرارًا ونزّل ملخص الأعمدة.",
+      },
+      de: {
+        name: "CSV-Datenprofil",
+        description:
+          "Prüfe CSV- und TSV-Spalten auf leere Zellen, unterschiedliche und nur einmal vorkommende Werte. Sieh häufige Einträge an und lade eine Spaltenübersicht herunter.",
+      },
+      en: {
+        name: "CSV Data Profiler",
+        description:
+          "Check CSV and TSV columns for empty cells, distinct values and values seen only once. Inspect the most frequent entries and download a column summary.",
+      },
+      es: {
+        name: "Perfilador de datos CSV",
+        description:
+          "Comprueba celdas vacías, valores distintos y valores que aparecen una sola vez en columnas CSV y TSV. Consulta los más frecuentes y descarga un resumen.",
+      },
+      fr: {
+        name: "Profilage de données CSV",
+        description:
+          "Vérifiez les cellules vides, les valeurs distinctes et celles présentes une seule fois dans les colonnes CSV et TSV. Consultez les valeurs fréquentes et téléchargez un résumé.",
+      },
+      he: {
+        name: "פרופיל נתוני CSV",
+        description:
+          "בדקו עמודות CSV ו־TSV לאיתור תאים ריקים, ערכים שונים וערכים שמופיעים פעם אחת. בדקו את הערכים השכיחים והורידו סיכום עמודות.",
+      },
+      hi: {
+        name: "CSV डेटा प्रोफ़ाइलर",
+        description:
+          "CSV और TSV कॉलम में खाली सेल, अलग-अलग मान और केवल एक बार आने वाले मान जाँचें। सबसे अधिक आने वाले मान देखें और कॉलम सारांश डाउनलोड करें।",
+      },
+      id: {
+        name: "Pemprofil Data CSV",
+        description:
+          "Periksa sel kosong, nilai berbeda, dan nilai yang hanya muncul sekali di kolom CSV dan TSV. Lihat nilai paling sering dan unduh ringkasan kolom.",
+      },
+      it: {
+        name: "Profilazione dati CSV",
+        description:
+          "Controlla celle vuote, valori distinti e valori presenti una sola volta nelle colonne CSV e TSV. Esamina i più frequenti e scarica un riepilogo.",
+      },
+      ja: {
+        name: "CSVデータプロファイラー",
+        description:
+          "CSVやTSVの列について、空のセル、異なる値、1回だけ現れる値を確認します。頻出値を調べ、列の要約をダウンロードできます。",
+      },
+      ko: {
+        name: "CSV 데이터 프로파일러",
+        description:
+          "CSV와 TSV 열의 빈 셀, 서로 다른 값, 한 번만 나타나는 값을 확인합니다. 가장 빈번한 값을 살펴보고 열 요약을 다운로드하세요.",
+      },
+      ms: {
+        name: "Pemprofil Data CSV",
+        description:
+          "Semak sel kosong, nilai berbeza dan nilai yang muncul sekali sahaja dalam lajur CSV dan TSV. Lihat nilai paling kerap dan muat turun ringkasan lajur.",
+      },
+      nl: {
+        name: "CSV-gegevensprofiel",
+        description:
+          "Controleer CSV- en TSV-kolommen op lege cellen, verschillende waarden en waarden die eenmaal voorkomen. Bekijk de meest voorkomende waarden en download een overzicht.",
+      },
+      no: {
+        name: "CSV-dataprofilering",
+        description:
+          "Kontroller CSV- og TSV-kolonner for tomme celler, forskjellige verdier og verdier som forekommer én gang. Se de vanligste verdiene og last ned et kolonnesammendrag.",
+      },
+      pl: {
+        name: "Profilowanie danych CSV",
+        description:
+          "Sprawdź kolumny CSV i TSV pod kątem pustych komórek, różnych wartości i wartości występujących raz. Przejrzyj najczęstsze wartości i pobierz podsumowanie kolumn.",
+      },
+      pt: {
+        name: "Perfil de dados CSV",
+        description:
+          "Verifique células vazias, valores distintos e valores que aparecem apenas uma vez em colunas CSV e TSV. Consulte os mais frequentes e baixe um resumo.",
+      },
+      ru: {
+        name: "Профиль данных CSV",
+        description:
+          "Проверьте столбцы CSV и TSV на пустые ячейки, разные значения и значения, встречающиеся один раз. Изучите частые значения и скачайте сводку.",
+      },
+      sv: {
+        name: "CSV-dataprofil",
+        description:
+          "Kontrollera tomma celler, olika värden och värden som bara förekommer en gång i CSV- och TSV-kolumner. Granska de vanligaste värdena och ladda ner en sammanfattning.",
+      },
+      th: {
+        name: "เครื่องมือวิเคราะห์ข้อมูล CSV",
+        description:
+          "ตรวจสอบเซลล์ว่าง ค่าที่แตกต่างกัน และค่าที่ปรากฏเพียงครั้งเดียวในคอลัมน์ CSV และ TSV ดูค่าที่พบบ่อยและดาวน์โหลดสรุปคอลัมน์",
+      },
+      tr: {
+        name: "CSV Veri Profili",
+        description:
+          "CSV ve TSV sütunlarında boş hücreleri, farklı değerleri ve bir kez görülen değerleri kontrol edin. En sık değerleri inceleyin ve sütun özetini indirin.",
+      },
+      vi: {
+        name: "Công cụ phân tích dữ liệu CSV",
+        description:
+          "Kiểm tra ô trống, giá trị khác nhau và giá trị chỉ xuất hiện một lần trong các cột CSV và TSV. Xem giá trị phổ biến nhất và tải bản tóm tắt cột.",
+      },
+      "zh-CN": {
+        name: "CSV 数据分析器",
+        description:
+          "检查 CSV 和 TSV 各列的空单元格、不同值及仅出现一次的值。查看最常见的值并下载列摘要。",
+      },
+      "zh-TW": {
+        name: "CSV 資料分析工具",
+        description:
+          "檢查 CSV 和 TSV 各欄的空白儲存格、相異值及只出現一次的值。查看最常見的值並下載欄位摘要。",
+      },
+    },
+  },
+  {
     slug: "csv-delimiter-converter",
     category: "spreadsheet",
     icon: "columns-2",

@@ -1454,6 +1454,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "เครื่องมือวิเคราะห์ข้อมูล CSV",
+    slug: "csv-data-profiler",
+  },
+  {
+    category: "spreadsheet",
     name: "เครื่องมือเปลี่ยนตัวคั่น CSV",
     slug: "csv-delimiter-converter",
   },

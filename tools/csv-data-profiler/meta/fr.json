@@ -1,0 +1,4 @@
+{
+  "name": "Profilage de données CSV",
+  "description": "Vérifiez les cellules vides, les valeurs distinctes et celles présentes une seule fois dans les colonnes CSV et TSV. Consultez les valeurs fréquentes et téléchargez un résumé."
+}
