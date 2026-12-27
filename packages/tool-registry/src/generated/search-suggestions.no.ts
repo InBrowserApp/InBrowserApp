@@ -1019,7 +1019,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Massepunktkalkulator",
+    name: "Massesenterkalkulator",
     slug: "center-of-mass-calculator",
   },
   {

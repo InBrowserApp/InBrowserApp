@@ -26633,7 +26633,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Bereken het massamiddelpunt en de totale massa van een systeem in 1D, 2D of 3D. Plak massa’s en coördinaten uit een spreadsheet en bekijk het balanspunt in een grafiek.",
       },
       no: {
-        name: "Massepunktkalkulator",
+        name: "Massesenterkalkulator",
         description:
           "Beregn massesenter og total masse for et system i 1D, 2D eller 3D. Lim inn masser og koordinater fra et regneark og se balansepunktet i et diagram.",
       },
