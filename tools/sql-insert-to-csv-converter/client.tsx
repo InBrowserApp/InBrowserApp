@@ -56,6 +56,7 @@ export default function SqlInsertToCsvConverter({
     setRequest({ ...request, ...change })
   }
   const result = state?.kind === "success" ? state : null
+  const invalid = state && state.kind !== "success"
   const clipped = result && result.text.length > previewLimit
   return (
     <fieldset
@@ -86,7 +87,10 @@ export default function SqlInsertToCsvConverter({
               update(source ? { source: "" } : { ...initial, source: example })
               queueMicrotask(() => {
                 field.current?.focus()
-                if (!source) field.current?.select()
+                if (!source && field.current) {
+                  field.current.select()
+                  field.current.scrollLeft = 0
+                }
               })
             }}
           >
@@ -97,6 +101,8 @@ export default function SqlInsertToCsvConverter({
         {typeof source === "string" ? (
           <Textarea
             aria-labelledby={id + "source"}
+            aria-invalid={invalid}
+            aria-describedby={invalid ? id + "error" : undefined}
             className={area}
             dir="ltr"
             value={source}
@@ -153,8 +159,12 @@ export default function SqlInsertToCsvConverter({
             </label>
           ))}
         </div>
-        {state && state.kind !== "success" && (
-          <p role="alert" className="text-sm text-destructive">
+        {invalid && (
+          <p
+            id={id + "error"}
+            role="alert"
+            className="text-sm text-destructive"
+          >
             {"line" in state
               ? m[state.kind].replace("{line}", state.line.toLocaleString(lang))
               : m[state.kind]}

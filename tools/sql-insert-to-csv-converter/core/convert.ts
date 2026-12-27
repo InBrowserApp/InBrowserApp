@@ -1,5 +1,8 @@
+import { guardCsvDelimiters } from "@workspace/record-csv/preview"
 import { serializeCsvRow } from "@workspace/record-csv/table"
 import { maxBytes, tooLarge } from "./limits"
+
+const maxCells = 500_000
 
 export type Request = {
   source: string | File
@@ -54,16 +57,24 @@ export async function convert({
     pos = trivia.lastIndex
   }
   function problem(kind: "syntax" | "mismatch" = "syntax", at = pos): Result {
-    return { kind, line: sql.slice(0, at).split(/\r\n?|\n/).length }
+    let line = 1
+    for (let i = 0; i < at; i++) {
+      if (sql[i] === "\n" || (sql[i] === "\r" && sql[i + 1] !== "\n")) line++
+    }
+    return { kind, line }
   }
   function identifier() {
     return take(/[a-z_][a-z0-9_$]*|"(?:""|[^"])+"|`(?:``|[^`])+`/iy)
   }
   let warning = false
   function safe(text: string) {
-    if (!/^\s*[=+\-@＝＋－＠]/u.test(text)) return text
+    const guarded = guardCsvDelimiters(text)
+    const prefix =
+      /^[\p{Default_Ignorable_Code_Point}\s]*[=+\-@＝＋－＠]/u.test(text)
+    if (!prefix && guarded === text) return text
     warning = true
-    return protect ? "'" + text : text
+    if (!protect) return text
+    return prefix ? "'" + guarded : guarded
   }
   function literal() {
     const number = take(
@@ -103,6 +114,7 @@ export async function convert({
         const name = identifier()
         if (!name) return problem()
         names.push(name)
+        if (names.length > maxCells) return { kind: "limit" }
       } while (take(/,/y))
       if (!take(/\)/y)) return problem()
     }
@@ -112,14 +124,16 @@ export async function convert({
       signature = current
       columns = names.length
       if (columns) {
-        const headers = names.map((name) =>
-          name.startsWith('"') || name.startsWith("`")
-            ? name.slice(1, -1).replaceAll(name[0]!.repeat(2), name[0]!)
-            : name
-        )
+        const headers = names
+          .map((name) =>
+            name.startsWith('"') || name.startsWith("`")
+              ? name.slice(1, -1).replaceAll(name[0]!.repeat(2), name[0]!)
+              : name
+          )
+          .map(safe)
         if (new Set(headers).size !== columns)
           return problem("mismatch", statement)
-        records.push(serializeCsvRow(headers.map(safe), ","))
+        records.push(serializeCsvRow(headers, ","))
       }
     } else if (signature !== current) return problem("mismatch", statement)
 
@@ -131,7 +145,7 @@ export async function convert({
         const value = literal()
         if (value === undefined) return problem()
         row.push(value)
-        if (rows * columns + row.length > 500000) return { kind: "limit" }
+        if (rows * columns + row.length > maxCells) return { kind: "limit" }
       } while (take(/,/y))
       if (!take(/\)/y)) return problem()
       columns ||= row.length

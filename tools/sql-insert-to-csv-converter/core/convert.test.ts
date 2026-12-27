@@ -5,11 +5,11 @@ const run = (source: string | File, protect = true, nulls = false) =>
 test("reads multi-row statements, comments, quoted identifiers and preserves literal numbers", async () => {
   const sql =
     '-- seed\r\nINSERT INTO public."a.b" (id, "a""b", `c``d`) VALUES (0012, \'O\'\'Neil\',NULL),\n(9007199254740993123,\'Lee, Ana\',-2.4e+09);\ninsert into public."a.b" (id,"a""b",`c``d`) values (true, false, \'line\nbreak; --\')'
-  expect(await run(sql)).toEqual({
+  expect(await run(sql, false)).toEqual({
     kind: "success",
     rows: 3,
     columns: 3,
-    warning: false,
+    warning: true,
     text: 'id,"a""b",c`d\r\n0012,O\'Neil,\r\n9007199254740993123,"Lee, Ana",-2.4e+09\r\ntrue,false,"line\nbreak; --"',
   })
 })
@@ -87,7 +87,34 @@ test("bounds UTF-8 and cell counts and handles file inputs", async () => {
   for (const source of [
     large,
     file(large),
+    "INSERT INTO t (" + "a,".repeat(500000) + "a) VALUES (1)",
     "INSERT INTO t VALUES (" + "0,".repeat(500000) + "1)",
   ])
     expect(await run(source)).toEqual({ kind: "limit" })
+})
+
+test("guards hidden prefixes and alternate spreadsheet delimiters only when enabled", async () => {
+  const sql = "INSERT INTO t VALUES ('\u200b=1','a;=2;b','x\t+3')"
+  expect(await run(sql)).toMatchObject({
+    warning: true,
+    text: "'\u200b=1,\"a;'=2;b\",\"x\t'+3\"",
+  })
+  expect(await run(sql, false)).toMatchObject({
+    warning: true,
+    text: "\u200b=1,\"a;=2;b\",\"x\t+3\"",
+  })
+  expect(await run("INSERT INTO t VALUES ('a;=2;b')")).toMatchObject({
+    warning: true,
+  })
+})
+test("counts mixed line endings in errors", async () => {
+  expect(await run("-- test\r-- two\r\n\nselect 1")).toEqual({
+    kind: "syntax",
+    line: 4,
+  })
+})
+test("checks exported column names after formula protection", async () => {
+  const sql = `INSERT INTO t ("=x", "'=x") VALUES (1,2)`
+  expect(await run(sql)).toEqual({ kind: "mismatch", line: 1 })
+  expect(await run(sql, false)).toMatchObject({ text: "=x,'=x\r\n1,2" })
 })
