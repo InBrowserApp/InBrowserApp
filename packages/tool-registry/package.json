@@ -1329,6 +1329,7 @@
     "@tool/smd-resistor-code-calculator": "workspace:*",
     "@tool/sms-backup-to-csv-converter": "workspace:*",
     "@tool/sms-character-counter": "workspace:*",
+    "@tool/snells-law-calculator": "workspace:*",
     "@tool/soil-calculator": "workspace:*",
     "@tool/solar-panel-calculator": "workspace:*",
     "@tool/solution-concentration-calculator": "workspace:*",

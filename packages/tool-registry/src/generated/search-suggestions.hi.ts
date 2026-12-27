@@ -6613,6 +6613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "स्नेल के नियम का कैलकुलेटर",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "मिट्टी कैलकुलेटर",
     slug: "soil-calculator",

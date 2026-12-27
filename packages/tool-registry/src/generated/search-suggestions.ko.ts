@@ -6613,6 +6613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "스넬의 법칙 계산기",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "흙 양 계산기",
     slug: "soil-calculator",

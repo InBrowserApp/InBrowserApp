@@ -1726,6 +1726,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "sms-backup-to-csv-converter": () =>
     import("@tool/sms-backup-to-csv-converter/page"),
   "sms-character-counter": () => import("@tool/sms-character-counter/page"),
+  "snells-law-calculator": () => import("@tool/snells-law-calculator/page"),
   "soil-calculator": () => import("@tool/soil-calculator/page"),
   "solar-panel-calculator": () => import("@tool/solar-panel-calculator/page"),
   "solution-concentration-calculator": () =>

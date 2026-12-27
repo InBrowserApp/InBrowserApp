@@ -121626,6 +121626,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "snells-law-calculator",
+    language: "ar",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "de",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "en",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "es",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "fr",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "he",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "hi",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "id",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "it",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "ja",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "ko",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "ms",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "nl",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "no",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "pl",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "pt",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "ru",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "sv",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "th",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "tr",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "vi",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "soil-calculator",
     language: "ar",
   },

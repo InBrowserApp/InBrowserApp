@@ -6613,6 +6613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "Calculateur de la loi de Snell-Descartes",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "Calculateur de terreau",
     slug: "soil-calculator",

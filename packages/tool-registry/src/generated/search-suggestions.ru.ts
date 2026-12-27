@@ -6613,6 +6613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "Калькулятор закона Снеллиуса",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "Калькулятор грунта",
     slug: "soil-calculator",
