@@ -3793,6 +3793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-randomizer",
   },
   {
+    category: "text",
+    name: "Генератор регулярного выражения из списка",
+    slug: "list-to-regex",
+  },
+  {
     category: "3d-cad",
     name: "Литофания из фото",
     slug: "lithophane-maker",

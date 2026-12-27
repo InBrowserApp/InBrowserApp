@@ -3793,6 +3793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-randomizer",
   },
   {
+    category: "text",
+    name: "列表转正则表达式",
+    slug: "list-to-regex",
+  },
+  {
     category: "3d-cad",
     name: "透光浮雕生成器",
     slug: "lithophane-maker",

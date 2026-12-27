@@ -1,0 +1,4 @@
+{
+  "name": "List to Regex Generator",
+  "description": "Turn a list of words, URLs or IDs into one regular expression. Escape special characters, remove duplicates and match whole values, substrings, prefixes or suffixes."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Generator wyrażeń regularnych z listy",
+  "description": "Zamień listę słów, adresów URL lub identyfikatorów w jedno wyrażenie regularne. Generator usuwa duplikaty i traktuje znaki specjalne dosłownie."
+}

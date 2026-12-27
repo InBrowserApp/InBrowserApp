@@ -1,0 +1,4 @@
+{
+  "name": "Regex aus einer Liste erstellen",
+  "description": "Wörter, URLs oder IDs in einen regulären Ausdruck umwandeln. Sonderzeichen werden automatisch maskiert und doppelte Einträge entfernt."
+}

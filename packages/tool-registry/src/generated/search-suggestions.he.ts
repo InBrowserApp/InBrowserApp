@@ -3793,6 +3793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-randomizer",
   },
   {
+    category: "text",
+    name: "מחולל ביטוי רגולרי מרשימה",
+    slug: "list-to-regex",
+  },
+  {
     category: "3d-cad",
     name: "יצירת ליטופן מתמונה",
     slug: "lithophane-maker",

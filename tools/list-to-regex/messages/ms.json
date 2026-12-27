@@ -1,0 +1,20 @@
+{
+  "input": "Senarai",
+  "paste": "Tampal satu nilai setiap baris",
+  "output": "Ungkapan nalar",
+  "empty": "Masukkan senarai atau muatkan contoh untuk menjana corak.",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "mode": "Padanan",
+  "exact": "Nilai penuh",
+  "contains": "Mengandungi",
+  "starts": "Bermula dengan",
+  "ends": "Berakhir dengan",
+  "trim": "Buang ruang di sekitar setiap nilai",
+  "count": "Nilai unik: {count}",
+  "length": "Panjang corak: {length}",
+  "limit": "Gunakan senarai yang lebih pendek. Had input ialah 100,000 unit kod UTF-16.",
+  "copy": "Salin regex",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,20 @@
+{
+  "input": "Liste",
+  "paste": "Lim inn én verdi per linje",
+  "output": "Regulært uttrykk",
+  "empty": "Skriv inn en liste eller last inn eksemplet for å lage et mønster.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "mode": "Treff",
+  "exact": "Hele verdien",
+  "contains": "Inneholder",
+  "starts": "Starter med",
+  "ends": "Slutter med",
+  "trim": "Fjern mellomrom rundt hver verdi",
+  "count": "Unike verdier: {count}",
+  "length": "Mønsterlengde: {length}",
+  "limit": "Bruk en kortere liste. Grensen er 100 000 UTF-16-kodeenheter.",
+  "copy": "Kopier regex",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di regex da elenco",
+  "description": "Trasforma parole, URL o ID in una sola espressione regolare. Il generatore rimuove i duplicati e gestisce i caratteri speciali in automatico."
+}

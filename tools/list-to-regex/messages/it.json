@@ -1,0 +1,20 @@
+{
+  "input": "Elenco",
+  "paste": "Incolla un valore per riga",
+  "output": "Espressione regolare",
+  "empty": "Inserisci un elenco o carica l’esempio per generare un pattern.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "mode": "Corrispondenza",
+  "exact": "Valore intero",
+  "contains": "Contiene",
+  "starts": "Inizia con",
+  "ends": "Termina con",
+  "trim": "Rimuovi gli spazi attorno a ogni valore",
+  "count": "Valori univoci: {count}",
+  "length": "Lunghezza del pattern: {length}",
+  "limit": "Usa un elenco più corto. Il limite di input è di 100.000 unità di codice UTF-16.",
+  "copy": "Copia regex",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

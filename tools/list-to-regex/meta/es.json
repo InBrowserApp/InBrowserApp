@@ -1,0 +1,4 @@
+{
+  "name": "Generador de regex a partir de listas",
+  "description": "Convierte una lista de palabras, URL o identificadores en una expresión regular. El generador elimina duplicados y escapa los caracteres especiales."
+}

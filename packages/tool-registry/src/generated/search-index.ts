@@ -98709,6 +98709,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "list-to-regex",
+    category: "text",
+    icon: "braces",
+    tags: [
+      "list to regex",
+      "regex generator",
+      "escape regex",
+      "regular expression",
+      "alternation",
+      "literal text",
+      "keyword list",
+      "URL filter",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد تعبير نمطي من قائمة",
+        description:
+          "حوّل قائمة كلمات أو روابط أو معرّفات إلى تعبير نمطي واحد. تُحذف التكرارات تلقائيًا وتُطابق الرموز الخاصة كما كُتبت.",
+      },
+      de: {
+        name: "Regex aus einer Liste erstellen",
+        description:
+          "Wörter, URLs oder IDs in einen regulären Ausdruck umwandeln. Sonderzeichen werden automatisch maskiert und doppelte Einträge entfernt.",
+      },
+      en: {
+        name: "List to Regex Generator",
+        description:
+          "Turn a list of words, URLs or IDs into one regular expression. Escape special characters, remove duplicates and match whole values, substrings, prefixes or suffixes.",
+      },
+      es: {
+        name: "Generador de regex a partir de listas",
+        description:
+          "Convierte una lista de palabras, URL o identificadores en una expresión regular. El generador elimina duplicados y escapa los caracteres especiales.",
+      },
+      fr: {
+        name: "Générateur de regex à partir d’une liste",
+        description:
+          "Créez une expression régulière à partir de mots, d’URL ou d’identifiants. Les doublons sont supprimés et les caractères spéciaux échappés.",
+      },
+      he: {
+        name: "מחולל ביטוי רגולרי מרשימה",
+        description:
+          "הפכו רשימת מילים, כתובות URL או מזהים לביטוי רגולרי אחד. כפילויות מוסרות אוטומטית ותווים מיוחדים מותאמים כלשונם.",
+      },
+      hi: {
+        name: "सूची से रेगुलर एक्सप्रेशन जनरेटर",
+        description:
+          "शब्दों, URL या ID की सूची को एक रेगुलर एक्सप्रेशन में बदलें। विशेष वर्णों को एस्केप करें, डुप्लिकेट हटाएँ और पूरे मान, उनके हिस्से, उपसर्ग या प्रत्यय मिलाएँ।",
+      },
+      id: {
+        name: "Pembuat Regex dari Daftar",
+        description:
+          "Ubah daftar kata, URL, atau ID menjadi satu ekspresi reguler. Escape karakter khusus, hapus duplikat, dan cocokkan nilai utuh, substring, awalan, atau akhiran.",
+      },
+      it: {
+        name: "Generatore di regex da elenco",
+        description:
+          "Trasforma parole, URL o ID in una sola espressione regolare. Il generatore rimuove i duplicati e gestisce i caratteri speciali in automatico.",
+      },
+      ja: {
+        name: "リストから正規表現を生成",
+        description:
+          "単語、URL、ID のリストを一つの正規表現に変換します。特殊文字のエスケープと重複の除去を行い、値全体、部分文字列、接頭辞、接尾辞を照合できます。",
+      },
+      ko: {
+        name: "목록을 정규 표현식으로 변환",
+        description:
+          "단어, URL 또는 ID 목록을 하나의 정규 표현식으로 변환합니다. 특수 문자를 이스케이프하고 중복을 제거하여 전체 값, 부분 문자열, 접두사 또는 접미사를 찾습니다.",
+      },
+      ms: {
+        name: "Penjana Regex daripada Senarai",
+        description:
+          "Tukar senarai perkataan, URL atau ID kepada satu ungkapan nalar. Lepaskan aksara khas, buang pendua dan padankan nilai penuh, subrentetan, awalan atau akhiran.",
+      },
+      nl: {
+        name: "Regex maken van een lijst",
+        description:
+          "Zet woorden, URL’s of ID’s om in één reguliere expressie. Dubbele regels verdwijnen en speciale tekens worden automatisch geëscapet.",
+      },
+      no: {
+        name: "Lag et regulært uttrykk fra en liste",
+        description:
+          "Lag ett regulært uttrykk fra ord, nettadresser eller ID-er. Velg treff på hele verdien, en del av teksten, starten eller slutten.",
+      },
+      pl: {
+        name: "Generator wyrażeń regularnych z listy",
+        description:
+          "Zamień listę słów, adresów URL lub identyfikatorów w jedno wyrażenie regularne. Generator usuwa duplikaty i traktuje znaki specjalne dosłownie.",
+      },
+      pt: {
+        name: "Gerador de regex a partir de lista",
+        description:
+          "Converta palavras, URLs ou IDs em uma expressão regular. O gerador remove duplicatas e trata os caracteres especiais como texto literal.",
+      },
+      ru: {
+        name: "Генератор регулярного выражения из списка",
+        description:
+          "Создайте регулярное выражение из списка слов, URL или идентификаторов. Генератор удаляет повторы и экранирует специальные символы.",
+      },
+      sv: {
+        name: "Skapa ett reguljärt uttryck från en lista",
+        description:
+          "Skapa ett reguljärt uttryck från ord, webbadresser eller ID:n. Matcha hela värdet, en del av texten, början eller slutet.",
+      },
+      th: {
+        name: "สร้างนิพจน์ปรกติจากรายการ",
+        description:
+          "แปลงรายการคำ URL หรือ ID เป็นนิพจน์ปรกติเดียว พร้อมหลีกอักขระพิเศษ ลบรายการซ้ำ และจับคู่ทั้งค่า สตริงย่อย คำนำหน้า หรือคำลงท้าย",
+      },
+      tr: {
+        name: "Listeden Düzenli İfade Oluşturucu",
+        description:
+          "Kelime, URL veya kimlik listesini tek bir düzenli ifadeye dönüştürün. Tekrarlar kaldırılır ve özel karakterler olduğu gibi eşleştirilir.",
+      },
+      vi: {
+        name: "Tạo biểu thức chính quy từ danh sách",
+        description:
+          "Chuyển danh sách từ, URL hoặc ID thành một biểu thức chính quy. Thoát ký tự đặc biệt, xóa mục trùng và khớp toàn bộ giá trị, chuỗi con, tiền tố hoặc hậu tố.",
+      },
+      "zh-CN": {
+        name: "列表转正则表达式",
+        description:
+          "粘贴一列关键词、网址或 ID，自动去重并转义特殊字符。生成可直接复制的正则表达式，支持完全匹配、包含、前缀和后缀匹配。",
+      },
+      "zh-TW": {
+        name: "清單轉正規表示式",
+        description:
+          "貼上一欄關鍵字、網址或 ID，自動移除重複項目並跳脫特殊字元。可選擇完全符合、包含、開頭或結尾，再複製正規表示式。",
+      },
+    },
+  },
+  {
     slug: "lithophane-maker",
     category: "3d-cad",
     icon: "layers",

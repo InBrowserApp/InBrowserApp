@@ -1,0 +1,20 @@
+{
+  "input": "Lista",
+  "paste": "Pega un valor por línea",
+  "output": "Expresión regular",
+  "empty": "Introduce una lista o carga el ejemplo para generar un patrón.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "mode": "Coincidencia",
+  "exact": "Valor completo",
+  "contains": "Contiene",
+  "starts": "Empieza por",
+  "ends": "Termina en",
+  "trim": "Eliminar espacios alrededor de cada valor",
+  "count": "Valores únicos: {count}",
+  "length": "Longitud del patrón: {length}",
+  "limit": "Usa una lista más corta. El límite de entrada es de 100.000 unidades de código UTF-16.",
+  "copy": "Copiar regex",
+  "copied": "Copiado",
+  "failed": "Error al copiar"
+}

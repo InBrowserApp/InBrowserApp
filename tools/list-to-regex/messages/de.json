@@ -1,0 +1,20 @@
+{
+  "input": "Liste",
+  "paste": "Einen Wert pro Zeile einfügen",
+  "output": "Regulärer Ausdruck",
+  "empty": "Geben Sie eine Liste ein oder laden Sie das Beispiel, um ein Muster zu erstellen.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "mode": "Übereinstimmung",
+  "exact": "Vollständiger Wert",
+  "contains": "Enthält",
+  "starts": "Beginnt mit",
+  "ends": "Endet mit",
+  "trim": "Leerzeichen um jeden Wert entfernen",
+  "count": "Eindeutige Werte: {count}",
+  "length": "Musterlänge: {length}",
+  "limit": "Verwenden Sie eine kürzere Liste. Die Eingabe ist auf 100.000 UTF-16-Codeeinheiten begrenzt.",
+  "copy": "Regex kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

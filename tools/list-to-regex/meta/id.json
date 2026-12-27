@@ -1,0 +1,4 @@
+{
+  "name": "Pembuat Regex dari Daftar",
+  "description": "Ubah daftar kata, URL, atau ID menjadi satu ekspresi reguler. Escape karakter khusus, hapus duplikat, dan cocokkan nilai utuh, substring, awalan, atau akhiran."
+}

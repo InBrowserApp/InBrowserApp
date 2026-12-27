@@ -1,0 +1,20 @@
+{
+  "input": "Lista",
+  "paste": "Wklej jedną wartość w każdym wierszu",
+  "output": "Wyrażenie regularne",
+  "empty": "Wpisz listę lub wczytaj przykład, aby wygenerować wzorzec.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "mode": "Dopasowanie",
+  "exact": "Cała wartość",
+  "contains": "Zawiera",
+  "starts": "Zaczyna się od",
+  "ends": "Kończy się na",
+  "trim": "Usuń spacje wokół każdej wartości",
+  "count": "Unikalne wartości: {count}",
+  "length": "Długość wzorca: {length}",
+  "limit": "Użyj krótszej listy. Limit danych wejściowych to 100 000 jednostek kodowych UTF-16.",
+  "copy": "Kopiuj wyrażenie",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}
