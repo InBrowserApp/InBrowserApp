@@ -4869,6 +4869,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "1標本t検定計算機",
+    slug: "one-sample-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "一元配置分散分析計算機",
     slug: "one-way-anova-calculator",
   },

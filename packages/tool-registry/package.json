@@ -980,6 +980,7 @@
     "@tool/ofx-to-excel": "workspace:*",
     "@tool/ohms-law-calculator": "workspace:*",
     "@tool/one-rep-max-calculator": "workspace:*",
+    "@tool/one-sample-t-test-calculator": "workspace:*",
     "@tool/one-way-anova-calculator": "workspace:*",
     "@tool/online-alarm-clock": "workspace:*",
     "@tool/online-chess-clock": "workspace:*",

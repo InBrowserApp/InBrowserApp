@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de prueba t para una muestra",
+  "description": "Contrasta la media de una muestra con un valor objetivo usando datos originales o estadísticas resumidas. Obtén el valor p unilateral o bilateral, el estadístico t y el intervalo de confianza del 95 % para la media."
+}

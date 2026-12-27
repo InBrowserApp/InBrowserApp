@@ -1265,6 +1265,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "ofx-to-excel": () => import("@tool/ofx-to-excel/page"),
   "ohms-law-calculator": () => import("@tool/ohms-law-calculator/page"),
   "one-rep-max-calculator": () => import("@tool/one-rep-max-calculator/page"),
+  "one-sample-t-test-calculator": () =>
+    import("@tool/one-sample-t-test-calculator/page"),
   "one-way-anova-calculator": () =>
     import("@tool/one-way-anova-calculator/page"),
   "online-alarm-clock": () => import("@tool/online-alarm-clock/page"),

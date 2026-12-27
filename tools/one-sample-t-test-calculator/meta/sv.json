@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för t-test för ett stickprov",
+  "description": "Testa ett stickprovsmedelvärde mot ett målvärde med rådata eller sammanfattande statistik. Få ett ensidigt eller tvåsidigt p-värde, t-statistika och 95 % konfidensintervall för medelvärdet."
+}

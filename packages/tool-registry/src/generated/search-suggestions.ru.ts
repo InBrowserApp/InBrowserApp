@@ -4869,6 +4869,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор одновыборочного t-теста",
+    slug: "one-sample-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Однофакторный дисперсионный анализ (ANOVA)",
     slug: "one-way-anova-calculator",
   },

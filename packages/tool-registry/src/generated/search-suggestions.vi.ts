@@ -4869,6 +4869,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Máy tính kiểm định t một mẫu",
+    slug: "one-sample-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Máy tính ANOVA một yếu tố",
     slug: "one-way-anova-calculator",
   },

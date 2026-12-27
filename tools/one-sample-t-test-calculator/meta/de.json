@@ -1,0 +1,4 @@
+{
+  "name": "t-Test für eine Stichprobe",
+  "description": "Prüfen Sie einen Stichprobenmittelwert anhand eines Zielwerts mit Rohdaten oder zusammenfassenden Statistiken. Erhalten Sie einen ein- oder zweiseitigen p-Wert, die t-Statistik und ein 95%-Konfidenzintervall für den Mittelwert."
+}

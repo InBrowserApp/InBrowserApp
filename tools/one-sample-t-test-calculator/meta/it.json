@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del test t a un campione",
+  "description": "Confronta la media di un campione con un valore obiettivo usando dati grezzi o statistiche riassuntive. Ottieni il valore p a una o due code, la statistica t e l’intervallo di confidenza al 95% della media."
+}

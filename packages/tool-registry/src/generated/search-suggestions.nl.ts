@@ -4869,6 +4869,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "t-toets voor één steekproef calculator",
+    slug: "one-sample-t-test-calculator",
+  },
+  {
+    category: "math",
     name: "Eenweg-ANOVA-calculator",
     slug: "one-way-anova-calculator",
   },
