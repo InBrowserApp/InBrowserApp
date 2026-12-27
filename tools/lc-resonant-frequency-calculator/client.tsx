@@ -51,7 +51,7 @@ export default function LcResonantFrequencyCalculator({
     limits.cTolerance,
     lang
   )
-  const empty = known.every((k) => !input[k])
+  const empty = known.every((k) => !input[k].trim())
   const formula = formulas[target]
   function percent(value: number) {
     return "±" + (value / 100).toLocaleString(lang, { style: "percent" })
@@ -156,7 +156,7 @@ export default function LcResonantFrequencyCalculator({
         <div className="grid min-w-0 grid-cols-2 gap-3">
           {toleranceKeys.map((k) => (
             <div className="flex min-w-0 flex-col justify-end gap-2" key={k}>
-              <Label className="leading-snug" htmlFor={id + k}>
+              <Label className="leading-snug text-balance" htmlFor={id + k}>
                 {m[k]}
               </Label>
               <select
@@ -203,7 +203,11 @@ export default function LcResonantFrequencyCalculator({
           />
         </div>
         <div className={row}>
-          <output className="text-3xl font-semibold tabular-nums" dir="ltr">
+          <output
+            aria-label={m[target] + " (" + selected[target] + ")"}
+            className="text-3xl font-semibold tabular-nums"
+            dir="ltr"
+          >
             {result?.value ?? "—"}
           </output>
           {unit(target)}
