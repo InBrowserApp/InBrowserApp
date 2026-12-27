@@ -1,0 +1,4 @@
+{
+  "name": "Google Keep do Markdown",
+  "description": "Konwertuj notatki Google Keep z archiwum ZIP Takeout lub plików JSON na Markdown. Zachowaj listy kontrolne, etykiety i daty, a następnie pobierz notatki i dostępne multimedia do Obsidian."
+}

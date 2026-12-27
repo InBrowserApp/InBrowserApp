@@ -1,0 +1,4 @@
+{
+  "name": "Google Keep을 Markdown으로 변환",
+  "description": "Takeout ZIP 또는 JSON 파일의 Google Keep 메모를 Markdown으로 변환합니다. 체크리스트, 라벨, 날짜를 유지하고 메모와 사용 가능한 미디어를 Obsidian용으로 다운로드합니다."
+}

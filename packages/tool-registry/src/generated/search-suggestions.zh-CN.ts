@@ -2713,6 +2713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "document",
+    name: "Google Keep 转 Markdown",
+    slug: "google-keep-to-markdown",
+  },
+  {
     category: "web",
     name: "Google Shopping 商品 Feed 验证工具",
     slug: "google-shopping-feed-validator",

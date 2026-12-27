@@ -549,6 +549,7 @@
     "@tool/gltf-to-glb-converter": "workspace:*",
     "@tool/gltf-viewer": "workspace:*",
     "@tool/go-sgf-editor": "workspace:*",
+    "@tool/google-keep-to-markdown": "workspace:*",
     "@tool/google-shopping-feed-validator": "workspace:*",
     "@tool/gpa-calculator": "workspace:*",
     "@tool/gpu-information": "workspace:*",

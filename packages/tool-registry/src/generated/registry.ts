@@ -73077,6 +73077,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["game-position-editors"],
   },
   {
+    slug: "google-keep-to-markdown",
+    category: "document",
+    secondaryCategories: ["text"],
+    icon: "list-todo",
+    tags: [
+      "Google Keep to Markdown",
+      "Google Takeout",
+      "Keep JSON",
+      "Google Keep export",
+      "Obsidian",
+      "checklists",
+      "note migration",
+      "Markdown ZIP",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل Google Keep إلى Markdown",
+        description:
+          "حوّل ملاحظات Google Keep من ملف Takeout ZIP أو ملفات JSON إلى Markdown. احتفظ بقوائم التحقق والتصنيفات والتواريخ ثم نزّل الملاحظات والوسائط المتاحة لاستخدامها في Obsidian.",
+      },
+      de: {
+        name: "Google Keep in Markdown",
+        description:
+          "Google-Keep-Notizen aus einem Takeout-ZIP oder JSON-Dateien in Markdown umwandeln. Checklisten, Labels und Daten erhalten und Notizen sowie verfügbare Medien für Obsidian herunterladen.",
+      },
+      en: {
+        name: "Google Keep to Markdown",
+        description:
+          "Convert Google Keep notes from a Takeout ZIP or JSON files to Markdown. Keep checklists, labels and dates, then download notes and available media for Obsidian.",
+      },
+      es: {
+        name: "Google Keep a Markdown",
+        description:
+          "Convierte notas de Google Keep desde un ZIP de Takeout o archivos JSON a Markdown. Conserva listas, etiquetas y fechas y descarga las notas y los archivos multimedia disponibles para Obsidian.",
+      },
+      fr: {
+        name: "Google Keep vers Markdown",
+        description:
+          "Convertissez les notes Google Keep d’un ZIP Takeout ou de fichiers JSON en Markdown. Conservez les listes, libellés et dates, puis téléchargez les notes et médias disponibles pour Obsidian.",
+      },
+      he: {
+        name: "המרת Google Keep ל-Markdown",
+        description:
+          "המרת הערות Google Keep מקובץ ZIP של Takeout או מקובצי JSON ל-Markdown. ניתן לשמור רשימות תיוג, תוויות ותאריכים ולהוריד הערות ומדיה זמינה לשימוש ב-Obsidian.",
+      },
+      hi: {
+        name: "Google Keep से Markdown",
+        description:
+          "Takeout ZIP या JSON फ़ाइलों से Google Keep नोट को Markdown में बदलें। चेकलिस्ट, लेबल और तारीखें रखें और Obsidian के लिए नोट व उपलब्ध मीडिया डाउनलोड करें।",
+      },
+      id: {
+        name: "Google Keep ke Markdown",
+        description:
+          "Ubah catatan Google Keep dari ZIP Takeout atau file JSON menjadi Markdown. Pertahankan daftar centang, label, dan tanggal, lalu unduh catatan dan media yang tersedia untuk Obsidian.",
+      },
+      it: {
+        name: "Da Google Keep a Markdown",
+        description:
+          "Converti le note di Google Keep da uno ZIP di Takeout o da file JSON in Markdown. Conserva elenchi, etichette e date e scarica note e contenuti multimediali disponibili per Obsidian.",
+      },
+      ja: {
+        name: "Google Keep を Markdown に変換",
+        description:
+          "Takeout の ZIP または JSON ファイルから Google Keep のメモを Markdown に変換します。チェックリスト、ラベル、日付を保持し、メモと利用可能なメディアを Obsidian 用にダウンロードできます。",
+      },
+      ko: {
+        name: "Google Keep을 Markdown으로 변환",
+        description:
+          "Takeout ZIP 또는 JSON 파일의 Google Keep 메모를 Markdown으로 변환합니다. 체크리스트, 라벨, 날짜를 유지하고 메모와 사용 가능한 미디어를 Obsidian용으로 다운로드합니다.",
+      },
+      ms: {
+        name: "Google Keep ke Markdown",
+        description:
+          "Tukar nota Google Keep daripada ZIP Takeout atau fail JSON kepada Markdown. Kekalkan senarai semak, label dan tarikh, kemudian muat turun nota dan media yang tersedia untuk Obsidian.",
+      },
+      nl: {
+        name: "Google Keep naar Markdown",
+        description:
+          "Converteer Google Keep-notities uit een Takeout-ZIP of JSON-bestanden naar Markdown. Behoud checklists, labels en datums en download notities en beschikbare media voor Obsidian.",
+      },
+      no: {
+        name: "Google Keep til Markdown",
+        description:
+          "Konverter Google Keep-notater fra en Takeout-ZIP eller JSON-filer til Markdown. Behold sjekklister, etiketter og datoer og last ned notater og tilgjengelige mediefiler for Obsidian.",
+      },
+      pl: {
+        name: "Google Keep do Markdown",
+        description:
+          "Konwertuj notatki Google Keep z archiwum ZIP Takeout lub plików JSON na Markdown. Zachowaj listy kontrolne, etykiety i daty, a następnie pobierz notatki i dostępne multimedia do Obsidian.",
+      },
+      pt: {
+        name: "Google Keep para Markdown",
+        description:
+          "Converta notas do Google Keep de um ZIP do Takeout ou de ficheiros JSON para Markdown. Preserve listas, etiquetas e datas e descarregue notas e multimédia disponível para o Obsidian.",
+      },
+      ru: {
+        name: "Google Keep в Markdown",
+        description:
+          "Преобразуйте заметки Google Keep из ZIP-архива Takeout или файлов JSON в Markdown. Сохраните списки, ярлыки и даты, затем скачайте заметки и доступные медиафайлы для Obsidian.",
+      },
+      sv: {
+        name: "Google Keep till Markdown",
+        description:
+          "Konvertera Google Keep-anteckningar från en Takeout-ZIP eller JSON-filer till Markdown. Behåll checklistor, etiketter och datum och ladda ned anteckningar och tillgängliga mediefiler för Obsidian.",
+      },
+      th: {
+        name: "Google Keep เป็น Markdown",
+        description:
+          "แปลงโน้ต Google Keep จาก ZIP ของ Takeout หรือไฟล์ JSON เป็น Markdown โดยเก็บรายการตรวจสอบ ป้ายกำกับ และวันที่ แล้วดาวน์โหลดโน้ตและสื่อที่มีเพื่อใช้ใน Obsidian",
+      },
+      tr: {
+        name: "Google Keep’ten Markdown’a",
+        description:
+          "Google Keep notlarını Takeout ZIP veya JSON dosyalarından Markdown’a dönüştürün. Kontrol listelerini, etiketleri ve tarihleri koruyun, ardından notları ve kullanılabilir medyayı Obsidian için indirin.",
+      },
+      vi: {
+        name: "Google Keep sang Markdown",
+        description:
+          "Chuyển ghi chú Google Keep từ ZIP Takeout hoặc tệp JSON sang Markdown. Giữ danh sách kiểm, nhãn và ngày, rồi tải ghi chú cùng phương tiện có sẵn để dùng trong Obsidian.",
+      },
+      "zh-CN": {
+        name: "Google Keep 转 Markdown",
+        description:
+          "将 Takeout ZIP 或 JSON 文件中的 Google Keep 笔记转换为 Markdown，保留清单、标签和日期，并下载笔记及可用媒体供 Obsidian 使用。",
+      },
+      "zh-TW": {
+        name: "Google Keep 轉 Markdown",
+        description:
+          "將 Takeout ZIP 或 JSON 檔案中的 Google Keep 筆記轉換為 Markdown，保留清單、標籤和日期，並下載筆記及可用媒體供 Obsidian 使用。",
+      },
+    },
+    relatedTools: [
+      "markdown-previewer",
+      "markdown-local-link-checker",
+      "archive-viewer",
+      "chatgpt-to-markdown",
+    ],
+  },
+  {
     slug: "google-shopping-feed-validator",
     category: "web",
     secondaryCategories: ["json"],
@@ -273403,6 +273542,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["game-position-editors"],
+  },
+  "google-keep-to-markdown": {
+    slug: "google-keep-to-markdown",
+    category: "document",
+    secondaryCategories: ["text"],
+    icon: "list-todo",
+    tags: [
+      "Google Keep to Markdown",
+      "Google Takeout",
+      "Keep JSON",
+      "Google Keep export",
+      "Obsidian",
+      "checklists",
+      "note migration",
+      "Markdown ZIP",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل Google Keep إلى Markdown",
+        description:
+          "حوّل ملاحظات Google Keep من ملف Takeout ZIP أو ملفات JSON إلى Markdown. احتفظ بقوائم التحقق والتصنيفات والتواريخ ثم نزّل الملاحظات والوسائط المتاحة لاستخدامها في Obsidian.",
+      },
+      de: {
+        name: "Google Keep in Markdown",
+        description:
+          "Google-Keep-Notizen aus einem Takeout-ZIP oder JSON-Dateien in Markdown umwandeln. Checklisten, Labels und Daten erhalten und Notizen sowie verfügbare Medien für Obsidian herunterladen.",
+      },
+      en: {
+        name: "Google Keep to Markdown",
+        description:
+          "Convert Google Keep notes from a Takeout ZIP or JSON files to Markdown. Keep checklists, labels and dates, then download notes and available media for Obsidian.",
+      },
+      es: {
+        name: "Google Keep a Markdown",
+        description:
+          "Convierte notas de Google Keep desde un ZIP de Takeout o archivos JSON a Markdown. Conserva listas, etiquetas y fechas y descarga las notas y los archivos multimedia disponibles para Obsidian.",
+      },
+      fr: {
+        name: "Google Keep vers Markdown",
+        description:
+          "Convertissez les notes Google Keep d’un ZIP Takeout ou de fichiers JSON en Markdown. Conservez les listes, libellés et dates, puis téléchargez les notes et médias disponibles pour Obsidian.",
+      },
+      he: {
+        name: "המרת Google Keep ל-Markdown",
+        description:
+          "המרת הערות Google Keep מקובץ ZIP של Takeout או מקובצי JSON ל-Markdown. ניתן לשמור רשימות תיוג, תוויות ותאריכים ולהוריד הערות ומדיה זמינה לשימוש ב-Obsidian.",
+      },
+      hi: {
+        name: "Google Keep से Markdown",
+        description:
+          "Takeout ZIP या JSON फ़ाइलों से Google Keep नोट को Markdown में बदलें। चेकलिस्ट, लेबल और तारीखें रखें और Obsidian के लिए नोट व उपलब्ध मीडिया डाउनलोड करें।",
+      },
+      id: {
+        name: "Google Keep ke Markdown",
+        description:
+          "Ubah catatan Google Keep dari ZIP Takeout atau file JSON menjadi Markdown. Pertahankan daftar centang, label, dan tanggal, lalu unduh catatan dan media yang tersedia untuk Obsidian.",
+      },
+      it: {
+        name: "Da Google Keep a Markdown",
+        description:
+          "Converti le note di Google Keep da uno ZIP di Takeout o da file JSON in Markdown. Conserva elenchi, etichette e date e scarica note e contenuti multimediali disponibili per Obsidian.",
+      },
+      ja: {
+        name: "Google Keep を Markdown に変換",
+        description:
+          "Takeout の ZIP または JSON ファイルから Google Keep のメモを Markdown に変換します。チェックリスト、ラベル、日付を保持し、メモと利用可能なメディアを Obsidian 用にダウンロードできます。",
+      },
+      ko: {
+        name: "Google Keep을 Markdown으로 변환",
+        description:
+          "Takeout ZIP 또는 JSON 파일의 Google Keep 메모를 Markdown으로 변환합니다. 체크리스트, 라벨, 날짜를 유지하고 메모와 사용 가능한 미디어를 Obsidian용으로 다운로드합니다.",
+      },
+      ms: {
+        name: "Google Keep ke Markdown",
+        description:
+          "Tukar nota Google Keep daripada ZIP Takeout atau fail JSON kepada Markdown. Kekalkan senarai semak, label dan tarikh, kemudian muat turun nota dan media yang tersedia untuk Obsidian.",
+      },
+      nl: {
+        name: "Google Keep naar Markdown",
+        description:
+          "Converteer Google Keep-notities uit een Takeout-ZIP of JSON-bestanden naar Markdown. Behoud checklists, labels en datums en download notities en beschikbare media voor Obsidian.",
+      },
+      no: {
+        name: "Google Keep til Markdown",
+        description:
+          "Konverter Google Keep-notater fra en Takeout-ZIP eller JSON-filer til Markdown. Behold sjekklister, etiketter og datoer og last ned notater og tilgjengelige mediefiler for Obsidian.",
+      },
+      pl: {
+        name: "Google Keep do Markdown",
+        description:
+          "Konwertuj notatki Google Keep z archiwum ZIP Takeout lub plików JSON na Markdown. Zachowaj listy kontrolne, etykiety i daty, a następnie pobierz notatki i dostępne multimedia do Obsidian.",
+      },
+      pt: {
+        name: "Google Keep para Markdown",
+        description:
+          "Converta notas do Google Keep de um ZIP do Takeout ou de ficheiros JSON para Markdown. Preserve listas, etiquetas e datas e descarregue notas e multimédia disponível para o Obsidian.",
+      },
+      ru: {
+        name: "Google Keep в Markdown",
+        description:
+          "Преобразуйте заметки Google Keep из ZIP-архива Takeout или файлов JSON в Markdown. Сохраните списки, ярлыки и даты, затем скачайте заметки и доступные медиафайлы для Obsidian.",
+      },
+      sv: {
+        name: "Google Keep till Markdown",
+        description:
+          "Konvertera Google Keep-anteckningar från en Takeout-ZIP eller JSON-filer till Markdown. Behåll checklistor, etiketter och datum och ladda ned anteckningar och tillgängliga mediefiler för Obsidian.",
+      },
+      th: {
+        name: "Google Keep เป็น Markdown",
+        description:
+          "แปลงโน้ต Google Keep จาก ZIP ของ Takeout หรือไฟล์ JSON เป็น Markdown โดยเก็บรายการตรวจสอบ ป้ายกำกับ และวันที่ แล้วดาวน์โหลดโน้ตและสื่อที่มีเพื่อใช้ใน Obsidian",
+      },
+      tr: {
+        name: "Google Keep’ten Markdown’a",
+        description:
+          "Google Keep notlarını Takeout ZIP veya JSON dosyalarından Markdown’a dönüştürün. Kontrol listelerini, etiketleri ve tarihleri koruyun, ardından notları ve kullanılabilir medyayı Obsidian için indirin.",
+      },
+      vi: {
+        name: "Google Keep sang Markdown",
+        description:
+          "Chuyển ghi chú Google Keep từ ZIP Takeout hoặc tệp JSON sang Markdown. Giữ danh sách kiểm, nhãn và ngày, rồi tải ghi chú cùng phương tiện có sẵn để dùng trong Obsidian.",
+      },
+      "zh-CN": {
+        name: "Google Keep 转 Markdown",
+        description:
+          "将 Takeout ZIP 或 JSON 文件中的 Google Keep 笔记转换为 Markdown，保留清单、标签和日期，并下载笔记及可用媒体供 Obsidian 使用。",
+      },
+      "zh-TW": {
+        name: "Google Keep 轉 Markdown",
+        description:
+          "將 Takeout ZIP 或 JSON 檔案中的 Google Keep 筆記轉換為 Markdown，保留清單、標籤和日期，並下載筆記及可用媒體供 Obsidian 使用。",
+      },
+    },
+    relatedTools: [
+      "markdown-previewer",
+      "markdown-local-link-checker",
+      "archive-viewer",
+      "chatgpt-to-markdown",
+    ],
   },
   "google-shopping-feed-validator": {
     slug: "google-shopping-feed-validator",
