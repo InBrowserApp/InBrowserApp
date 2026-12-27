@@ -97,11 +97,11 @@ test("guards hidden prefixes and alternate spreadsheet delimiters only when enab
   const sql = "INSERT INTO t VALUES ('\u200b=1','a;=2;b','x\t+3')"
   expect(await run(sql)).toMatchObject({
     warning: true,
-    text: "'\u200b=1,\"a;'=2;b\",\"x\t'+3\"",
+    text: `'\u200b=1,"a;'=2;b","x\t'+3"`,
   })
   expect(await run(sql, false)).toMatchObject({
     warning: true,
-    text: "\u200b=1,\"a;=2;b\",\"x\t+3\"",
+    text: `\u200b=1,"a;=2;b","x\t+3"`,
   })
   expect(await run("INSERT INTO t VALUES ('a;=2;b')")).toMatchObject({
     warning: true,
