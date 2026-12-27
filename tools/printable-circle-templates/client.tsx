@@ -202,21 +202,19 @@ export default function PrintableCircleTemplates({
                   )}
                 </g>
               ))}
-              <rect
-                vectorEffect="non-scaling-stroke"
-                x={10}
-                y={sheet.squareY}
-                width={20}
-                height={20}
-              />
+              <rect vectorEffect="non-scaling-stroke" {...sheet.square} />
             </g>
             <g fontFamily="Arial, sans-serif" fontSize={3.5} fill="black">
-              <text x={20} y={sheet.height - 14.8} textAnchor="middle">
-                20 mm
-              </text>
-              <text x={36} y={sheet.height - 14.8}>
-                {"Ø " + sheet.diameter + " mm"}
-              </text>
+              {sheet.labels.map(({ text, x, centered }) => (
+                <text
+                  key={text}
+                  x={x}
+                  y={sheet.baseline}
+                  textAnchor={centered ? "middle" : "start"}
+                >
+                  {text}
+                </text>
+              ))}
             </g>
           </svg>
         </section>

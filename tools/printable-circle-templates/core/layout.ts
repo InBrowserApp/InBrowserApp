@@ -15,11 +15,15 @@ export const initial: Settings = {
   center: false,
 }
 
+const margin = 6
+const squareSide = 20
+const footer = squareSide + 4
+
 export function layout(settings: Settings, lang: string) {
   const { paper, unit, value, center } = settings
   const [width, height] =
     paper === "a4" ? ([210, 297] as const) : ([215.9, 279.4] as const)
-  const max = width - 12
+  const max = width - 2 * margin
   const raw = value.trim().replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
   const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
   if (parsed.kind !== "valid" || !/^\d{1,3}(?:\.\d{0,4})?$/.test(parsed.value))
@@ -34,7 +38,7 @@ export function layout(settings: Settings, lang: string) {
   const available = Math.round(max * scale)
   if (d < 5 * scale || d > available)
     return { error: "range", max, converted } as const
-  const space = Math.round((height - 36) * scale)
+  const space = Math.round((height - 2 * margin - footer) * scale)
   const step = d + 3 * scale
   const single = settings.layout === "single"
   const columns = single ? 1 : 1 + Math.floor((available - d) / step)
@@ -46,7 +50,7 @@ export function layout(settings: Settings, lang: string) {
   const startX = (width - ((columns - 1) * step + offset) / scale) / 2
   const startY = single
     ? height / 2
-    : (height - 24 - ((rows - 1) * pitch) / scale) / 2
+    : (height - footer - ((rows - 1) * pitch) / scale) / 2
   const circles: { x: number; y: number }[] = []
   for (let row = 0; row < rows; row++) {
     const odd = stagger && row % 2 === 1
@@ -61,9 +65,33 @@ export function layout(settings: Settings, lang: string) {
   const cross = center
     ? "M-" + arm + " 0H" + arm + " M0 -" + arm + "V" + arm
     : ""
+  const square = {
+    x: 10,
+    y: height - margin - squareSide,
+    width: squareSide,
+    height: squareSide,
+  }
+  const labels = [
+    { text: squareSide + " mm", x: square.x + squareSide / 2, centered: true },
+    {
+      text: "Ø " + diameter + " mm",
+      x: square.x + squareSide + 6,
+      centered: false,
+    },
+  ]
+  const baseline = square.y + squareSide / 2 + 1.2
   return {
     converted,
-    sheet: { width, height, diameter, circles, cross, squareY: height - 26 },
+    sheet: {
+      width,
+      height,
+      diameter,
+      circles,
+      cross,
+      square,
+      labels,
+      baseline,
+    },
   }
 }
 

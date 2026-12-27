@@ -29,6 +29,10 @@ test("fits exact and staggered rows with space for cutting and the check square"
   expect(plain.diameter).toBe(50.8)
   const shifted = sheet("５０，８", "staggered", "de")
   expect(shifted.circles).toHaveLength(15)
+  expect(shifted.circles[0]!.x).toBeCloseTo(
+    shifted.width - shifted.circles[5]!.x,
+    12
+  )
   expect(shifted.circles[3]!.x - shifted.circles[0]!.x).toBeCloseTo(26.9, 12)
   expect(sheet("64", "grid").circles).toHaveLength(9)
   expect(sheet("64.0001", "grid").circles).toHaveLength(6)

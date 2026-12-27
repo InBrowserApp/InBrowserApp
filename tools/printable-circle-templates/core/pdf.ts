@@ -31,7 +31,8 @@ export async function createCircles(sheet: Sheet, title: string) {
   const pdf = await PDFDocument.create()
   pdf.setTitle(title)
   pdf.catalog.getOrCreateViewerPreferences().setPrintScaling(PrintScaling.None)
-  const { width, height, diameter, circles, cross, squareY } = sheet
+  const { width, height, diameter, circles, cross, square, labels, baseline } =
+    sheet
   const page = pdf.addPage([width * pt, height * pt])
   const path = outline(diameter / 2) + " " + cross
   const ink = grayscale(0)
@@ -45,26 +46,22 @@ export async function createCircles(sheet: Sheet, title: string) {
     })
   }
   page.drawRectangle({
-    x: 10 * pt,
-    y: (height - squareY - 20) * pt,
-    width: 20 * pt,
-    height: 20 * pt,
+    x: square.x * pt,
+    y: (height - square.y - square.height) * pt,
+    width: square.width * pt,
+    height: square.height * pt,
     borderWidth: stroke * pt,
     borderColor: ink,
   })
   const font = await pdf.embedFont(StandardFonts.Helvetica)
   const size = 3.5 * pt
-  page.drawText("20 mm", {
-    font,
-    size,
-    x: 20 * pt - font.widthOfTextAtSize("20 mm", size) / 2,
-    y: 14.8 * pt,
-  })
-  page.drawText("Ø " + diameter + " mm", {
-    font,
-    size,
-    x: 36 * pt,
-    y: 14.8 * pt,
-  })
+  for (const { text, x, centered } of labels) {
+    page.drawText(text, {
+      font,
+      size,
+      x: x * pt - (centered ? font.widthOfTextAtSize(text, size) / 2 : 0),
+      y: (height - baseline) * pt,
+    })
+  }
   return (await pdf.save()).slice()
 }
