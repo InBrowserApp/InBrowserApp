@@ -21,7 +21,9 @@ export default function RemoveEmojis({ messages: m }: { messages: Messages }) {
   const [space, setSpace] = useState(false)
   const result = removeEmojis(text, space)
   const copyable = !!result.trim()
-  const status = copyable ? null : m.removed
+  const hasText = !!text.trim()
+  const status =
+    hasText && (text === result ? m.unchanged : copyable ? null : m.removed)
   return (
     <Card>
       <CardContent className="grid gap-5 md:grid-cols-2">
@@ -83,14 +85,14 @@ export default function RemoveEmojis({ messages: m }: { messages: Messages }) {
             readOnly
             spellCheck={false}
             className={editor}
-            placeholder={text.trim() ? "" : m.empty}
+            placeholder={hasText ? "" : m.empty}
             value={result}
           />
           <p
             role="status"
             className="flex min-h-9 items-center text-sm text-muted-foreground empty:sr-only"
           >
-            {text.trim() && (text === result ? m.unchanged : status)}
+            {status}
           </p>
         </div>
       </CardContent>

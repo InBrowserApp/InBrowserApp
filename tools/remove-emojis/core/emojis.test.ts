@@ -16,3 +16,8 @@ it("adds one optional gap only between words, preserving surrounding whitespace"
   )
   expect(removeEmojis("𐐀❤️𐐀 👨‍💻! 1️⃣", true)).toBe("𐐀 𐐀 ! ")
 })
+
+it("keeps explicitly text-style symbols and adds no space after them", () => {
+  expect(removeEmojis("♥\uFE0E😀X", true)).toBe("♥\uFE0EX")
+  expect(removeEmojis("A👩\u200D⚕\uFE0EB", true)).toBe("A⚕\uFE0EB")
+})
