@@ -12,9 +12,8 @@ import {
   type DateInput,
   type Input,
 } from "./stays"
-import { Estimate } from "./result"
-import type english from "./messages/en.json"
-export type Messages = typeof english
+import { Estimate, type Messages } from "./result"
+
 const panel = "grid min-w-0 gap-4 rounded-xl border p-4 sm:p-5"
 const action = "h-auto min-h-11 max-w-full whitespace-normal"
 const hint = "text-sm text-muted-foreground"

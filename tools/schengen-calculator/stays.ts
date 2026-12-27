@@ -8,7 +8,7 @@ export const minStart = "2013-10-18"
 export const maxStart = "9998-12-31"
 // Native date controls report an empty value for incomplete as well as empty dates.
 export type DateInput = string | null
-export type Stay = { entry: DateInput; exit: DateInput }
+type Stay = { entry: DateInput; exit: DateInput }
 export type Input = {
   start: DateInput
   end: DateInput
@@ -24,7 +24,7 @@ export const example: Input = {
   end: "2027-06-01",
   stays: [{ id: 0, entry: "2027-01-01", exit: "2027-03-01" }],
 }
-export type Issue =
+type Issue =
   | "dateError"
   | "startError"
   | "pairError"

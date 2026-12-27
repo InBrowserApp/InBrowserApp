@@ -1,7 +1,9 @@
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { TriangleAlert } from "@workspace/ui/icons"
 import type { calculate } from "./stays"
-import type { Messages } from "./client"
+import type english from "./messages/en.json"
+
+export type Messages = typeof english
 
 export function Estimate({
   result: r,
