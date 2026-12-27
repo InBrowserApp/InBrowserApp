@@ -33,6 +33,6 @@
   "scheduled": "Regulärer Termin",
   "payday": "Zahltag",
   "csv": "CSV herunterladen",
-  "ics": "Zum Kalender hinzufügen (.ics)",
-  "failed": "Kalender konnte nicht erstellt werden. Versuche es erneut oder lade die CSV-Datei herunter."
+  "ics": "Kalender laden (ICS)",
+  "failed": "Download der Datei fehlgeschlagen. Versuche es erneut."
 }

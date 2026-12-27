@@ -15,6 +15,7 @@ export type Input = {
   year: string
   frequency: (typeof frequencies)[number]
   anchor: string
+  day: number
   first: number
   second: number
   weekend: (typeof weekends)[number]
@@ -23,6 +24,7 @@ export const initial: Input = {
   year: "",
   frequency: "biweekly",
   anchor: "",
+  day: 31,
   first: 15,
   second: 31,
   weekend: "keep",
@@ -70,7 +72,7 @@ export function calculate(input: Input) {
       if (calendarDayDifference(anchor, d) % interval === 0) add(d)
     }
   } else {
-    const days = frequency === "twice" ? [first, second] : [first]
+    const days = frequency === "twice" ? [first, second] : [input.day]
     for (let month = -1; month <= 12; month++) {
       const last = new Date(Date.UTC(year, month + 1, 0)).getUTCDate()
       for (const day of days)
@@ -95,6 +97,7 @@ export async function calendar(payments: Payment[], m: Messages) {
   return writeCalendar(
     payments.map(({ scheduled, date }) => ({
       title: m.payday,
+      transparent: true,
       start: { value: toISODate(date), zone: "" },
       description: m.scheduled + " · " + toISODate(scheduled),
       location: "",

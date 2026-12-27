@@ -33,6 +33,6 @@
   "scheduled": "Planlanan tarih",
   "payday": "Maaş günü",
   "csv": "CSV indir",
-  "ics": "Takvime ekle (.ics)",
-  "failed": "Takvim oluşturulamadı. Tekrar deneyin veya CSV dosyasını indirin."
+  "ics": "Takvimi indir (ICS)",
+  "failed": "Dosya indirilemedi. Lütfen tekrar deneyin."
 }

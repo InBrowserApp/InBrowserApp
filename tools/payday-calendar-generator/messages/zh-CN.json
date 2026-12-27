@@ -33,6 +33,6 @@
   "scheduled": "原定日期",
   "payday": "发薪日",
   "csv": "下载 CSV",
-  "ics": "添加到日历（.ics）",
-  "failed": "无法创建日历，请重试或下载 CSV。"
+  "ics": "下载日历（ICS）",
+  "failed": "文件下载失败，请重试。"
 }

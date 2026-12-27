@@ -33,6 +33,6 @@
   "scheduled": "Geplande datum",
   "payday": "Betaaldag",
   "csv": "CSV downloaden",
-  "ics": "Aan agenda toevoegen (.ics)",
-  "failed": "De kalender kon niet worden gemaakt. Probeer het opnieuw of download het CSV-bestand."
+  "ics": "Kalender downloaden (ICS)",
+  "failed": "Downloaden van het bestand is mislukt. Probeer het opnieuw."
 }

@@ -33,6 +33,6 @@
   "scheduled": "Tarikh asal",
   "payday": "Hari gaji",
   "csv": "Muat turun CSV",
-  "ics": "Tambah ke kalendar (.ics)",
-  "failed": "Kalendar tidak dapat dijana. Cuba lagi atau muat turun CSV."
+  "ics": "Muat turun kalendar (ICS)",
+  "failed": "Fail gagal dimuat turun. Sila cuba lagi."
 }

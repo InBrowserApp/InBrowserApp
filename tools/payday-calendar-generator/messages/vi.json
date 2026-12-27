@@ -33,6 +33,6 @@
   "scheduled": "Ngày theo lịch gốc",
   "payday": "Ngày nhận lương",
   "csv": "Tải CSV",
-  "ics": "Thêm vào lịch (.ics)",
-  "failed": "Không thể tạo tệp lịch. Hãy thử lại hoặc tải CSV."
+  "ics": "Tải lịch xuống (ICS)",
+  "failed": "Không thể tải tệp xuống. Vui lòng thử lại."
 }

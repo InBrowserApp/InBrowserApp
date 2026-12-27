@@ -33,6 +33,6 @@
   "scheduled": "Ordinarie datum",
   "payday": "Lönedag",
   "csv": "Ladda ner CSV",
-  "ics": "Lägg till i kalendern (.ics)",
-  "failed": "Det gick inte att skapa kalendern. Försök igen eller ladda ner CSV-filen."
+  "ics": "Ladda ner kalender (ICS)",
+  "failed": "Det gick inte att ladda ner filen. Försök igen."
 }

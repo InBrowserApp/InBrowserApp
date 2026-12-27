@@ -45,12 +45,12 @@ export default function PaydayCalendarGenerator({
   const anchored = frequency === "weekly" || frequency === "biweekly"
   const { plan, errors } = calculate(input)
   const number = new Intl.NumberFormat(lang, { useGrouping: false }).format
-  function daySelect(k: "first" | "second") {
+  function daySelect(k: "day" | "first" | "second") {
     const error = k === "second" && !!errors.second
     return (
       <div className={field}>
         <label className={label} htmlFor={id + k}>
-          {frequency === "monthly" ? m.day : m[k]}
+          {m[k]}
         </label>
         <select
           className={inputClass}
@@ -60,7 +60,7 @@ export default function PaydayCalendarGenerator({
           aria-describedby={error ? id + "order" : id + "short"}
           onChange={(e) => update({ [k]: Number(e.currentTarget.value) })}
         >
-          {Array.from({ length: 31 }, (_, i) => (
+          {Array.from({ length: k === "first" ? 30 : 31 }, (_, i) => (
             <option key={i} value={i + 1}>
               {i === 30 ? m.last : number(i + 1)}
             </option>
@@ -168,7 +168,7 @@ export default function PaydayCalendarGenerator({
         ) : (
           <div className={field}>
             <div className="grid auto-cols-fr gap-2 min-[440px]:grid-flow-col [&_label]:self-end [&>div]:row-span-2 [&>div]:grid-rows-subgrid">
-              {daySelect("first")}
+              {daySelect(frequency === "monthly" ? "day" : "first")}
               {frequency === "twice" && daySelect("second")}
             </div>
             {errors.second && (

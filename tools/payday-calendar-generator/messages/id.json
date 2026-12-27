@@ -33,6 +33,6 @@
   "scheduled": "Jadwal awal",
   "payday": "Hari gajian",
   "csv": "Unduh CSV",
-  "ics": "Tambahkan ke kalender (.ics)",
-  "failed": "Kalender gagal dibuat. Coba lagi atau unduh CSV."
+  "ics": "Unduh kalender (ICS)",
+  "failed": "File gagal diunduh. Silakan coba lagi."
 }

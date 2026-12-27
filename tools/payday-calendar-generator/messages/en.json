@@ -33,6 +33,6 @@
   "scheduled": "Scheduled date",
   "payday": "Payday",
   "csv": "Download CSV",
-  "ics": "Add to calendar (.ics)",
-  "failed": "Could not create the calendar. Try again or download the CSV."
+  "ics": "Download calendar (ICS)",
+  "failed": "Could not download the file. Please try again."
 }

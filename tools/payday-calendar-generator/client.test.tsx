@@ -54,7 +54,7 @@ test("adjusts before grouping and brings an adjacent year's payments into view",
   const early = plan({
     year: "2021",
     frequency: "monthly",
-    first: 1,
+    day: 1,
     weekend: "before",
   })
   expect(early.payments).toHaveLength(13)
@@ -66,7 +66,7 @@ test("adjusts before grouping and brings an adjacent year's payments into view",
   const late = plan({
     year: "2024",
     frequency: "monthly",
-    first: 31,
+    day: 31,
     weekend: "after",
   })
   expect(toISODate(late.payments[0]!.scheduled)).toBe("2023-12-31")
@@ -103,7 +103,7 @@ test("clamps each short month independently and keeps coincident payments", () =
     plan({
       year: "2100",
       frequency: "monthly",
-      first: 30,
+      day: 30,
     }).months[1]![0]!.date.getUTCDate()
   ).toBe(28)
 })
@@ -134,7 +134,9 @@ test("exports scheduled and adjusted dates and individual all-day events", async
   const rows = readCsvRows(csv(payments, m))
   expect(rows[0]).toEqual([m.scheduled, m.payday])
   expect(rows.at(-1)).toEqual(["2023-01-01", "2022-12-30"])
-  const events = readCalendar(await calendar(payments, m))
+  const data = await calendar(payments, m)
+  expect(data.match(/^TRANSP:TRANSPARENT$/gm)).toHaveLength(payments.length)
+  const events = readCalendar(data)
   expect(events.map((e) => e.start?.value)).toEqual(
     rows.slice(1).map((row) => row[1])
   )
@@ -160,4 +162,21 @@ test("changes frequencies, recovers from invalid dates and resets the calendar",
   fireEvent.click(screen.getByText(m.reset))
   expect(screen.queryByRole("table")).toBeNull()
   expect(screen.getByText(m.prompt)).toBeDefined()
+})
+
+test("keeps month end separate from the first of two monthly paydays", () => {
+  render(<Calculator lang="en" messages={m} />)
+  const change = (name: string, value: string) =>
+    fireEvent.change(screen.getByLabelText(name), { target: { value } })
+  change(m.frequency, "monthly")
+  expect(screen.getByLabelText<HTMLSelectElement>(m.day).value).toBe("31")
+  change(m.frequency, "twice")
+  const first = screen.getByLabelText<HTMLSelectElement>(m.first)
+  expect(first.value).toBe("15")
+  expect(first.querySelector('option[value="31"]')).toBeNull()
+  change(m.first, "10")
+  change(m.frequency, "monthly")
+  expect(screen.getByLabelText<HTMLSelectElement>(m.day).value).toBe("31")
+  change(m.frequency, "twice")
+  expect(screen.getByLabelText<HTMLSelectElement>(m.first).value).toBe("10")
 })

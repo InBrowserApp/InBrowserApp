@@ -33,6 +33,6 @@
   "scheduled": "Planlagt dato",
   "payday": "Lønningsdag",
   "csv": "Last ned CSV",
-  "ics": "Legg til i kalenderen (.ics)",
-  "failed": "Kunne ikke opprette kalenderen. Prøv igjen eller last ned CSV-filen."
+  "ics": "Last ned kalender (ICS)",
+  "failed": "Kunne ikke laste ned filen. Prøv igjen."
 }

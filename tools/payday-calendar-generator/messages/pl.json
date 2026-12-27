@@ -33,6 +33,6 @@
   "scheduled": "Planowana data",
   "payday": "Dzień wypłaty",
   "csv": "Pobierz CSV",
-  "ics": "Dodaj do kalendarza (.ics)",
-  "failed": "Nie udało się utworzyć kalendarza. Spróbuj ponownie lub pobierz plik CSV."
+  "ics": "Pobierz kalendarz (ICS)",
+  "failed": "Nie udało się pobrać pliku. Spróbuj ponownie."
 }

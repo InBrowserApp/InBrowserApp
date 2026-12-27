@@ -33,6 +33,6 @@
   "scheduled": "Data prevista",
   "payday": "Dia de pagamento",
   "csv": "Baixar CSV",
-  "ics": "Adicionar à agenda (.ics)",
-  "failed": "Não foi possível criar o calendário. Tente novamente ou baixe o CSV."
+  "ics": "Baixar calendário (ICS)",
+  "failed": "Não foi possível baixar o arquivo. Tente novamente."
 }

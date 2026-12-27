@@ -52,7 +52,7 @@ function addTimeZones(
 }
 
 export function writeCalendar(
-  events: CalendarEvent[],
+  events: (CalendarEvent & { transparent?: boolean })[],
   now = new Date()
 ): string {
   const calendar = new ICAL.Component("vcalendar")
@@ -85,6 +85,8 @@ export function writeCalendar(
       )
     )
     component.addPropertyWithValue("dtstamp", timestamp)
+    if (event.transparent)
+      component.addPropertyWithValue("transp", "TRANSPARENT")
     date("dtstart", event.start)
     if (event.duration) {
       component.addPropertyWithValue(
