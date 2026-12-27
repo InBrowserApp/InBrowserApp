@@ -18,14 +18,6 @@ const panel = "grid min-w-0 gap-4 rounded-xl border p-4 sm:p-5"
 const action = "h-auto min-h-10 max-w-full whitespace-normal"
 const initial: Selection = { radius: "m", speed: "m/s", mass: "kg" }
 const fields = ["radius", "speed", "mass"] as const
-const metrics = [
-  "force",
-  "acceleration",
-  "linear",
-  "angular",
-  "rpm",
-  "period",
-] as const
 const labels = {
   force: "N",
   acceleration: "m/s²",
@@ -34,6 +26,8 @@ const labels = {
   rpm: "rpm",
   period: "s",
 }
+
+const metrics = Object.keys(labels) as (keyof typeof labels)[]
 
 export default function CentripetalForceCalculator({
   lang,
@@ -49,27 +43,22 @@ export default function CentripetalForceCalculator({
   const [input, setInput] = useState(defaults)
   const [unit, setUnit] = useState(initial)
   const { result, errors, limit } = calculate(input, unit, lang)
-  function display(k: (typeof metrics)[number]) {
-    if (!result || result[k] === undefined) return "—"
-    const value = result[k]
-    const s = format(value, lang) + " " + labels[k]
-    return k === "acceleration"
-      ? s + " (" + format(result.gravity, lang) + " g)"
-      : s
-  }
-  const copy = result
-    ? metrics
-        .filter((k) => result[k] !== undefined)
-        .map((k) => {
-          const s = display(k)
-          return (
-            m[k] +
-            " · " +
-            (lang === "ar" || lang === "he" ? "\u2066" + s + "\u2069" : s)
-          )
-        })
-        .join("\n")
-    : ""
+  const rows = metrics.map((k) => {
+    if (!result || result[k] === undefined) return { k, text: "" }
+    let text = format(result[k], lang) + " " + labels[k]
+    if (k === "acceleration")
+      text += " (" + format(result.gravity, lang) + " g)"
+    return { k, text }
+  })
+  const copy = rows
+    .filter((row) => row.text)
+    .map(
+      ({ k, text }) =>
+        m[k] +
+        " · " +
+        (lang === "ar" || lang === "he" ? "\u2066" + text + "\u2069" : text)
+    )
+    .join("\n")
   function field(k: Field) {
     return (
       <div className="grid min-w-0 gap-1.5" key={k}>
@@ -140,20 +129,20 @@ export default function CentripetalForceCalculator({
         </Button>
       </fieldset>
       <section className={panel + " bg-muted/30"}>
-        <div
-          role="status"
-          aria-atomic="false"
-          className="grid min-w-0 gap-4 tabular-nums"
-        >
+        <div className="grid min-w-0 gap-4 tabular-nums">
           <dl className="grid min-w-0 gap-3">
-            {metrics.map((k) => (
+            {rows.map(({ k, text }) => (
               <div
                 key={k}
+                aria-live={
+                  k === "force" || k === "acceleration" ? "polite" : undefined
+                }
+                aria-atomic="true"
                 className="flex flex-wrap items-center justify-between gap-2 border-b pb-3"
               >
                 <dt className="text-sm font-medium">{m[k]}</dt>
                 <dd>
-                  {k === "force" && result && result.force === undefined ? (
+                  {k === "force" && result && !text ? (
                     <span className="text-sm text-muted-foreground">
                       {m.addMass}
                     </span>
@@ -166,7 +155,7 @@ export default function CentripetalForceCalculator({
                           : "text-lg font-medium"
                       }
                     >
-                      {display(k)}
+                      {text || "—"}
                     </bdi>
                   )}
                 </dd>
@@ -174,7 +163,9 @@ export default function CentripetalForceCalculator({
             ))}
           </dl>
           {limit ? (
-            <p className="text-sm text-destructive">{m.limit}</p>
+            <p role="alert" className="text-sm text-destructive">
+              {m.limit}
+            </p>
           ) : (
             !result &&
             !Object.keys(errors).length && (

@@ -27,6 +27,9 @@ export function format(n: number, lang: string) {
 
 export function calculate(input: Inputs, unit: Selection, lang: string) {
   const errors: Partial<Record<Field, boolean>> = {}
+  // Bound full-width normalization before processing a large paste.
+  if (Object.values(input).some((raw) => raw.length > 1024))
+    return { errors, limit: true }
   function read(key: Field) {
     const parsed = parseDecimalText(
       input[key].replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC")),
@@ -49,10 +52,9 @@ export function calculate(input: Inputs, unit: Selection, lang: string) {
   const angular = rotation ? speed : speed / radius
   const linear = rotation ? speed * radius : speed
   const acceleration = linear * angular
-  const force =
-    m === undefined ? undefined : m * units.mass[unit.mass] * acceleration
+  const mass = m === undefined ? undefined : m * units.mass[unit.mass]
   const result = {
-    force,
+    force: mass === undefined ? undefined : mass * acceleration,
     acceleration,
     gravity: acceleration / 9.80665,
     linear,
@@ -61,7 +63,7 @@ export function calculate(input: Inputs, unit: Selection, lang: string) {
     period: turn / angular,
   }
   if (
-    [radius, ...Object.values(result)].some(
+    [radius, mass, ...Object.values(result)].some(
       (n) => n !== undefined && (!Number.isFinite(n) || n < 2 ** -1022)
     )
   )

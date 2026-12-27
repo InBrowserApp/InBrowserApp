@@ -94,3 +94,14 @@ test("isolates RTL clipboard measurements and omits missing force", async () => 
   expect(writeText.mock.calls[0]![0]).toContain("\u20663 m/s\u2069")
   expect(writeText.mock.calls[0]![0]).not.toContain(m.force)
 })
+
+test("guards lost precision during mass conversion and oversized pastes", () => {
+  expect(
+    calculate(
+      { radius: "1", speed: "1e150", mass: "3e-321" },
+      { radius: "m", speed: "m/s", mass: "g" },
+      "en"
+    ).limit
+  ).toBe(true)
+  expect(solve("３".repeat(500000)).limit).toBe(true)
+})
