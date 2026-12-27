@@ -1,0 +1,22 @@
+{
+  "input": "Texto sin formato",
+  "open": "Abrir TXT",
+  "paste": "Pega una lista o un bloque de texto…",
+  "example": "Probar ejemplo",
+  "clear": "Borrar",
+  "mode": "Formato YAML",
+  "list": "Un elemento por línea",
+  "block": "Una sola cadena",
+  "listHint": "Se omiten las líneas vacías. Se conservan los espacios de cada elemento.",
+  "blockHint": "Conserva todo el texto como un solo valor, incluidas las líneas vacías.",
+  "output": "YAML",
+  "empty": "Tu YAML aparecerá aquí.",
+  "copy": "Copiar YAML",
+  "copied": "Copiado",
+  "failed": "Error al copiar",
+  "download": "Descargar YAML",
+  "readError": "Abre un archivo de texto sin formato UTF-8 que no contenga datos binarios.",
+  "limit": "Usa como máximo 256 KiB de texto y 10.000 líneas.",
+  "reading": "Leyendo archivo…",
+  "privacy": "Tu texto permanece en este navegador."
+}

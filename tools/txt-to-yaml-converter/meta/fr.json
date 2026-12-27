@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur TXT en YAML",
+  "description": "Transformez du texte brut en liste YAML ou en une seule chaîne multiligne. Collez des lignes ou ouvrez un fichier TXT UTF-8, prévisualisez le YAML, puis copiez-le ou téléchargez-le localement."
+}

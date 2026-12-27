@@ -1,0 +1,22 @@
+{
+  "input": "Ren tekst",
+  "open": "Åpne TXT",
+  "paste": "Lim inn en liste eller tekstblokk…",
+  "example": "Prøv eksempel",
+  "clear": "Tøm",
+  "mode": "YAML-format",
+  "list": "Ett element per linje",
+  "block": "Én tekststreng",
+  "listHint": "Tomme linjer hoppes over. Mellomrom i hvert element beholdes.",
+  "blockHint": "Behold hele teksten som én verdi, inkludert tomme linjer.",
+  "output": "YAML",
+  "empty": "YAML-resultatet vises her.",
+  "copy": "Kopier YAML",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "download": "Last ned YAML",
+  "readError": "Åpne en UTF-8-kodet ren tekstfil uten binærdata.",
+  "limit": "Bruk høyst 256 KiB tekst og 10 000 linjer.",
+  "reading": "Leser fil…",
+  "privacy": "Teksten forblir i denne nettleseren."
+}

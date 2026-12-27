@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de TXT a YAML",
+  "description": "Convierte texto sin formato en una lista YAML o en una sola cadena multilínea. Pega líneas o abre un archivo TXT UTF-8, previsualiza el YAML y cópialo o descárgalo localmente."
+}

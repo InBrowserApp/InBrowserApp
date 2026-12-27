@@ -1,0 +1,22 @@
+{
+  "input": "Klartext",
+  "open": "TXT öffnen",
+  "paste": "Liste oder Textblock einfügen…",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "mode": "YAML-Format",
+  "list": "Ein Eintrag pro Zeile",
+  "block": "Eine Zeichenfolge",
+  "listHint": "Leere Zeilen werden übersprungen. Leerzeichen in jedem Eintrag bleiben erhalten.",
+  "blockHint": "Den gesamten Text einschließlich leerer Zeilen als einen Wert beibehalten.",
+  "output": "YAML",
+  "empty": "Dein YAML erscheint hier.",
+  "copy": "YAML kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "download": "YAML herunterladen",
+  "readError": "Öffne eine UTF-8-Klartextdatei ohne Binärdaten.",
+  "limit": "Verwende höchstens 256 KiB Text und 10.000 Zeilen.",
+  "reading": "Datei wird gelesen…",
+  "privacy": "Dein Text bleibt in diesem Browser."
+}

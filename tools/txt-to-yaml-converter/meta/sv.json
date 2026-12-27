@@ -1,0 +1,4 @@
+{
+  "name": "TXT till YAML-konverterare",
+  "description": "Omvandla ren text till en YAML-lista eller en enda sträng över flera rader. Klistra in rader eller öppna en UTF-8-kodad TXT-fil, förhandsgranska YAML och kopiera eller ladda ned den lokalt."
+}

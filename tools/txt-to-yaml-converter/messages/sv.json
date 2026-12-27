@@ -1,0 +1,22 @@
+{
+  "input": "Ren text",
+  "open": "Öppna TXT",
+  "paste": "Klistra in en lista eller ett textblock…",
+  "example": "Prova exempel",
+  "clear": "Rensa",
+  "mode": "YAML-format",
+  "list": "Ett objekt per rad",
+  "block": "En enda sträng",
+  "listHint": "Tomma rader hoppas över. Mellanslag i varje objekt bevaras.",
+  "blockHint": "Behåll hela texten som ett enda värde, inklusive tomma rader.",
+  "output": "YAML",
+  "empty": "Din YAML visas här.",
+  "copy": "Kopiera YAML",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "download": "Ladda ned YAML",
+  "readError": "Öppna en UTF-8-kodad ren textfil utan binärdata.",
+  "limit": "Använd högst 256 KiB text och 10 000 rader.",
+  "reading": "Läser fil…",
+  "privacy": "Din text stannar i den här webbläsaren."
+}
