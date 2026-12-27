@@ -26,11 +26,11 @@ test("works in outs and changes only ERA when the league basis changes", () => {
 test("distinguishes missing data, explicit zeroes, and undefined ratios", () => {
   expect(calculate({ ...blank, ip: ".1", er: "1" }, 9, "en").result).toEqual({
     era: "27.00",
-    whip: "—",
-    k9: "—",
-    bb9: "—",
-    h9: "—",
-    ratio: "—",
+    whip: undefined,
+    k9: undefined,
+    bb9: undefined,
+    h9: undefined,
+    ratio: undefined,
   })
   expect(
     calculate(
@@ -41,25 +41,29 @@ test("distinguishes missing data, explicit zeroes, and undefined ratios", () => 
   ).toMatchObject({
     outs: "24",
     zeroWalks: true,
-    result: { era: "1.13", whip: "0.000", ratio: "—" },
+    result: { era: "1.13", whip: "0.000", ratio: undefined },
   })
   expect(calculate({ ...blank, ip: "1", bb: "0" }, 9, "en").zeroWalks).toBe(
     false
   )
   expect(calculate({ ...blank, ip: "1", h: "0" }, 9, "en").result?.whip).toBe(
-    "—"
+    undefined
   )
   expect(
     calculate({ ...blank, ip: "16", bb: "1", h: "0" }, 9, "en").result?.whip
   ).toBe("0.063")
 })
 test("rejects impossible outs and non-integer counts", () => {
-  expect(calculate(blank, 9, "en").error).toBe("missing")
-  expect(calculate({ ...example, ip: "0.0" }, 9, "en").error).toBe("noOuts")
+  for (const ip of ["", "0.0"]) {
+    const { result } = calculate({ ...blank, ip, bb: "2", k: "7" }, 9, "en")
+    expect(result?.ratio).toBe("3.50")
+    expect(result?.k9).toBeUndefined()
+  }
+
   for (const ip of ["3.", "2.00", "1.2.1", "1.3", "-2", "2.a", "٢.٢", "1/3"]) {
-    expect(calculate({ ...example, ip }, 9, "en").error).toBe("badIP")
+    expect(calculate({ ...example, ip }, 9, "en").invalid).toEqual(["ip"])
   }
   expect(
     calculate({ ...example, h: "10000000", k: "1.5" }, 9, "en")
-  ).toMatchObject({ error: "badCount", invalid: ["h", "k"] })
+  ).toMatchObject({ invalid: ["h", "k"] })
 })

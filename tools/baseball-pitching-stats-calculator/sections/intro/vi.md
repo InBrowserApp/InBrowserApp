@@ -14,4 +14,6 @@ Với **WHIP**, cộng walk (BB) và hit cho phép (H), rồi chia cho số hi�
 
 K/9, BB/9 và H/9 lần lượt cho biết strikeout, walk và hit cho phép mỗi chín hiệp, bất kể thiết lập ERA. Bảy strikeout trong 17 out cho **11.12 K/9**. K/BB là strikeout chia cho walk, nên bảy strikeout và hai walk cho 3.50. Dấu gạch ngang nghĩa là thiếu số liệu hoặc số chia bằng 0.
 
+Các tỷ lệ chỉ được làm tròn ở bước cuối. WHIP hiển thị ba chữ số thập phân, các chỉ số còn lại hiển thị hai chữ số, với giá trị nằm chính giữa được làm tròn lên (1.125 → 1.13). K/BB chỉ cần K và BB, kể cả khi IP để trống hoặc bằng 0.
+
 Dùng [máy tính thống kê đánh bóng](/vi/tools/baseball-batting-stats-calculator/) cho số liệu của người đánh bóng hoặc [bảng điểm trực tuyến](/vi/tools/online-scoreboard/) để ghi điểm trong trận.

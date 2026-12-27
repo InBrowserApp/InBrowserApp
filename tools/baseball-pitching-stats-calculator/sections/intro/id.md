@@ -14,4 +14,6 @@ Untuk **WHIP**, jumlahkan walk (BB) dan hit yang diberikan (H), lalu bagi dengan
 
 K/9, BB/9 dan H/9 menunjukkan strikeout, walk dan hit yang diberikan per sembilan inning terlepas dari pengaturan ERA. Tujuh strikeout dalam 17 out menghasilkan **11.12 K/9**. K/BB membagi strikeout dengan walk, sehingga tujuh strikeout dan dua walk menghasilkan 3.50. Tanda pisah berarti angka belum diisi atau pembaginya nol.
 
+Angka dibulatkan hanya pada akhir perhitungan. WHIP ditampilkan hingga tiga angka desimal dan yang lain hingga dua angka desimal, dengan nilai tepat di tengah dibulatkan ke atas (1.125 → 1.13). K/BB hanya memerlukan K dan BB, meskipun IP kosong atau nol.
+
 Gunakan [kalkulator statistik batting](/id/tools/baseball-batting-stats-calculator/) untuk catatan pemukul atau [papan skor online](/id/tools/online-scoreboard/) untuk mencatat skor pertandingan.

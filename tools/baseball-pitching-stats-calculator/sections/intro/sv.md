@@ -14,4 +14,6 @@ För **WHIP** adderar du walks (BB) och tillåtna hits (H) och dividerar med pit
 
 K/9, BB/9 och H/9 visar strikeouts, walks och tillåtna hits per nio innings oavsett ERA-inställning. Sju strikeouts på 17 outs ger **11.12 K/9**. K/BB dividerar strikeouts med walks, så sju strikeouts och två walks ger 3.50. Ett streck betyder att ett antal saknas eller att divisorn är noll.
 
+Avrunda först i slutet. WHIP avrundas till tre decimaler och övriga värden till två. Vid exakt halva avrundas värdet uppåt, till exempel 1.125 till 1.13. K/BB kräver bara K och BB, även om IP är tomt eller noll.
+
 Använd [kalkylatorn för slagstatistik](/sv/tools/baseball-batting-stats-calculator/) för slagmännen eller [resultattavlan online](/sv/tools/online-scoreboard/) för att hålla reda på poängen under matchen.

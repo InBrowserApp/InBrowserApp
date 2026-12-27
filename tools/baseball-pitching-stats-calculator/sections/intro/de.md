@@ -14,4 +14,6 @@ Für den **WHIP** addiere Walks (BB) und zugelassene Hits (H) und teile durch di
 
 K/9, BB/9 und H/9 zeigen Strikeouts, Walks und zugelassene Hits pro neun Innings, unabhängig von der ERA-Einstellung. Sieben Strikeouts in 17 Outs ergeben **11.12 K/9**. K/BB teilt Strikeouts durch Walks, sieben Strikeouts und zwei Walks ergeben also 3.50. Ein Strich zeigt einen fehlenden Wert oder einen Divisor von null an.
 
+Runde erst am Ende. WHIP wird auf drei Dezimalstellen gerundet, die übrigen Werte auf zwei. Bei Gleichstand wird aufgerundet, etwa 1.125 auf 1.13. Für K/BB sind nur K und BB nötig, auch wenn IP leer oder null ist.
+
 Nutze den [Batting-Statistik-Rechner](/de/tools/baseball-batting-stats-calculator/) für die Schlagseite des Spielberichts oder die [Online-Anzeigetafel](/de/tools/online-scoreboard/) für den Spielstand während eines Spiels.

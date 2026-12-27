@@ -14,4 +14,6 @@ Pour le **WHIP**, additionnez les buts sur balles (BB) et les coups sûrs accord
 
 K/9, BB/9 et H/9 indiquent les retraits sur des prises, les buts sur balles et les coups sûrs accordés par neuf manches, quelle que soit la base de l’ERA. Sept retraits sur des prises en 17 retraits donnent **11.12 K/9**. K/BB divise les retraits sur des prises par les buts sur balles. Sept et deux donnent 3.50. Un tiret indique une donnée manquante ou un diviseur nul.
 
+Arrondissez uniquement à la fin. Le WHIP est arrondi à trois décimales et les autres taux à deux. En cas d’égalité, arrondissez au supérieur, par exemple 1.125 devient 1.13. K/BB ne nécessite que K et BB, même si IP est vide ou nul.
+
 Utilisez le [calculateur de statistiques au bâton](/fr/tools/baseball-batting-stats-calculator/) pour les frappeurs ou le [tableau de score en ligne](/fr/tools/online-scoreboard/) pour suivre le score pendant un match.

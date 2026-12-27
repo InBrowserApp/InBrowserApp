@@ -14,4 +14,6 @@ Para el **WHIP**, suma las bases por bolas (BB) y los hits permitidos (H), y div
 
 K/9, BB/9 y H/9 indican ponches, bases por bolas y hits permitidos por nueve entradas, independientemente de la base del ERA. Siete ponches en 17 outs dan **11.12 K/9**. K/BB divide ponches por bases por bolas, por lo que siete ponches y dos bases por bolas dan 3.50. Un guion indica que falta un dato o que el divisor es cero.
 
+Redondea solo al final. El WHIP se redondea a tres decimales y las demás tasas a dos. En caso de empate se redondea hacia arriba, por ejemplo 1.125 pasa a 1.13. K/BB solo necesita K y BB, aunque IP esté vacío o sea cero.
+
 Usa la [calculadora de estadísticas de bateo](/es/tools/baseball-batting-stats-calculator/) para la parte ofensiva de la planilla o el [marcador en línea](/es/tools/online-scoreboard/) para llevar la cuenta durante un partido.

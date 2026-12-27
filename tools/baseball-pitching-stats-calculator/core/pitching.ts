@@ -41,7 +41,7 @@ function rate(
   multiplier: bigint,
   places = 2
 ) {
-  if (count === undefined || !divisor) return "—"
+  if (count === undefined || !divisor) return undefined
   const scaled = count * multiplier * 10n ** BigInt(places)
   const digits = String((scaled + divisor / 2n) / divisor).padStart(
     places + 1,
@@ -66,17 +66,11 @@ export function calculate(input: typeof blank, basis: number, lang: string) {
     h = read("h"),
     bb = read("bb"),
     k = read("k")
-  if (invalid.length)
-    return {
-      invalid,
-      error: invalid.includes("ip") ? "badIP" : "badCount",
-    } as const
-  if (outs === undefined) return { invalid, error: "missing" } as const
-  if (outs === 0n) return { invalid: ["ip"], error: "noOuts" } as const
+  if (invalid.length) return { invalid }
   const runners = bb === undefined || h === undefined ? undefined : bb + h
   return {
     invalid,
-    outs: String(outs),
+    outs: outs?.toString(),
     zeroWalks: bb === 0n && k !== undefined,
     result: {
       era: rate(er, outs, 3n * BigInt(basis)),

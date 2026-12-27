@@ -14,4 +14,6 @@ Dla **WHIP** dodaj bazy za darmo (BB) i hity oddane przez miotacza (H), a nastę
 
 K/9, BB/9 i H/9 oznaczają strikeouty, bazy za darmo i hity oddane przez miotacza na dziewięć inningów niezależnie od ustawienia ERA. Siedem strikeoutów w 17 autach daje **11.12 K/9**. K/BB dzieli strikeouty przez bazy za darmo, więc siedem strikeoutów i dwie bazy za darmo dają 3.50. Myślnik oznacza brak wartości lub zerowy dzielnik.
 
+Wskaźniki zaokrągla się dopiero na końcu. WHIP do trzech miejsc po przecinku, a pozostałe do dwóch. Wartości w połowie zaokrągla się w górę, na przykład 1.125 → 1.13. Do K/BB potrzebne są tylko K i BB, nawet gdy IP jest puste lub wynosi zero.
+
 Statystyki pałkarzy obliczysz w [kalkulatorze statystyk odbijającego](/pl/tools/baseball-batting-stats-calculator/), a wynik meczu zapiszesz na [tablicy wyników online](/pl/tools/online-scoreboard/).

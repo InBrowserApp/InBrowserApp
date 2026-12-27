@@ -14,4 +14,6 @@ For **WHIP**, add walks (BB) and hits allowed (H), then divide by innings pitche
 
 K/9, BB/9 and H/9 show strikeouts, walks and hits allowed per nine innings regardless of the ERA setting. Seven strikeouts in 17 outs give **11.12 K/9**. K/BB divides strikeouts by walks, so seven strikeouts and two walks give 3.50. A dash means a count is missing or the divisor is zero.
 
+You can calculate K/BB from strikeouts and walks alone, even with zero outs or a blank IP field. Rates are rounded only at the end, to three decimal places for WHIP and two for the other stats. Halfway values round up, so `1.125` becomes `1.13` for ERA.
+
 Use the [batting stats calculator](/tools/baseball-batting-stats-calculator/) for the hitters’ side of the box score, or the [online scoreboard](/tools/online-scoreboard/) to keep score during a game.

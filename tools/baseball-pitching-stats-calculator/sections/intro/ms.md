@@ -14,4 +14,6 @@ Untuk **WHIP**, tambah walk (BB) dan pukulan dibenarkan (H), kemudian bahagikan 
 
 K/9, BB/9 dan H/9 menunjukkan strikeout, walk dan pukulan dibenarkan bagi setiap sembilan inning tanpa mengira tetapan ERA. Tujuh strikeout dalam 17 out memberikan **11.12 K/9**. K/BB membahagikan strikeout dengan walk, jadi tujuh strikeout dan dua walk memberikan 3.50. Tanda sengkang bermaksud kiraan tiada atau pembahagi ialah sifar.
 
+Bundarkan kadar hanya pada akhir pengiraan. WHIP dibundarkan kepada tiga tempat perpuluhan dan yang lain kepada dua. Nilai tepat di tengah dibundarkan ke atas, contohnya 1.125 → 1.13. K/BB hanya memerlukan K dan BB walaupun IP kosong atau sifar.
+
 Gunakan [kalkulator statistik pemukul](/ms/tools/baseball-batting-stats-calculator/) untuk bahagian pemukul atau [papan skor dalam talian](/ms/tools/online-scoreboard/) untuk mencatat skor semasa perlawanan.

@@ -14,4 +14,6 @@ Para o **WHIP**, some as bases por bolas (BB) e os hits cedidos (H), depois divi
 
 K/9, BB/9 e H/9 mostram strikeouts, bases por bolas e hits cedidos por nove entradas, independentemente da base do ERA. Sete strikeouts em 17 eliminações resultam em **11.12 K/9**. K/BB divide strikeouts por bases por bolas, então sete strikeouts e duas bases por bolas resultam em 3.50. Um traço indica dado ausente ou divisor igual a zero.
 
+Arredonde apenas no final. O WHIP é arredondado para três casas decimais e as demais taxas para duas. Em caso de empate, arredonde para cima, por exemplo 1.125 passa a 1.13. K/BB precisa apenas de K e BB, mesmo que IP esteja vazio ou seja zero.
+
 Use a [calculadora de estatísticas de rebatida](/pt/tools/baseball-batting-stats-calculator/) para os rebatedores ou o [placar online](/pt/tools/online-scoreboard/) para acompanhar a pontuação durante o jogo.

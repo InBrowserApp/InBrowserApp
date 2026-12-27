@@ -14,4 +14,6 @@ Tel voor **WHIP** vier wijd (BB) en tegengekregen honkslagen (H) op en deel door
 
 K/9, BB/9 en H/9 tonen strikeouts, vier wijd en tegengekregen honkslagen per negen innings, ongeacht de ERA-instelling. Zeven strikeouts in 17 nullen geven **11.12 K/9**. K/BB deelt strikeouts door vier wijd, dus zeven strikeouts en twee keer vier wijd geven 3.50. Een streepje betekent dat een getal ontbreekt of de deler nul is.
 
+Rond pas aan het einde af. WHIP krijgt drie decimalen en de overige gemiddelden twee. Bij een exact midden wordt naar boven afgerond, bijvoorbeeld 1.125 naar 1.13. Voor K/BB zijn alleen K en BB nodig, ook als IP leeg of nul is.
+
 Gebruik de [calculator voor slagstatistieken](/nl/tools/baseball-batting-stats-calculator/) voor de slagmensen of het [online scorebord](/nl/tools/online-scoreboard/) om tijdens de wedstrijd de stand bij te houden.

@@ -1,3 +1,4 @@
+import { flushSync } from "react-dom"
 import { useId, useRef, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -30,14 +31,10 @@ export default function BaseballPitchingStatsCalculator({
   const [input, setInput] = useState(blank)
   const [basis, setBasis] = useState(9)
   const empty = fields.every((k) => !input[k])
-  const { result, error, invalid, outs, zeroWalks } = calculate(
-    input,
-    basis,
-    lang
-  )
+  const { result, invalid, outs, zeroWalks } = calculate(input, basis, lang)
   const lines = result
     ? rates
-        .filter((k) => result[k] !== "—")
+        .filter((k) => result[k] !== undefined)
         .map((k) => codes[k] + " " + result[k])
     : []
   const copy = lines.length
@@ -46,12 +43,12 @@ export default function BaseballPitchingStatsCalculator({
           .filter((k) => input[k].trim())
           .map((k) => codes[k] + " " + input[k].trim())
           .join(" · "),
-        ...(input.er.trim() ? [m.basis + " " + basis] : []),
+        ...(result?.era ? [m.basis + " " + basis] : []),
         lines.join(" · "),
       ].join("\n")
     : ""
   function field(k: Field) {
-    const bad = invalid.some((key) => key === k)
+    const bad = invalid.includes(k)
     return (
       <label
         key={k}
@@ -72,7 +69,7 @@ export default function BaseballPitchingStatsCalculator({
           value={input[k]}
           placeholder={k === "ip" ? "5.2" : undefined}
           aria-invalid={bad}
-          aria-describedby={bad ? id : k === "ip" ? id + "ip" : id + "counts"}
+          aria-describedby={id + (k === "ip" ? "ip" : "counts")}
           onChange={(e) => setInput({ ...input, [k]: e.target.value })}
         />
       </label>
@@ -91,8 +88,9 @@ export default function BaseballPitchingStatsCalculator({
             size="sm"
             className={button}
             onClick={() => {
-              setInput(empty ? example : blank)
+              flushSync(() => setInput(empty ? example : blank))
               first.current?.focus()
+              first.current?.select()
             }}
           >
             {empty ? <BookOpen /> : <Eraser />}
@@ -113,22 +111,31 @@ export default function BaseballPitchingStatsCalculator({
               ))}
             </select>
           </label>
-          <p
-            id={id + "ip"}
+          <div
             className="col-span-2 text-sm text-muted-foreground"
+            id={id + "ip"}
           >
-            {m.notation}
-          </p>
+            {invalid.includes("ip") ? (
+              <p role="alert" className="text-destructive">
+                {m.badIP}
+              </p>
+            ) : outs === "0" ? (
+              <p role="alert">{m.noOuts}</p>
+            ) : (
+              m.notation
+            )}
+          </div>
           {fields.slice(1).map(field)}
         </div>
-        <p id={id + "counts"} className="text-sm text-muted-foreground">
-          {m.hint}
-        </p>
-        {error && error !== "missing" && (
-          <p role="alert" id={id} className="text-sm text-destructive">
-            {m[error]}
-          </p>
-        )}
+        <div id={id + "counts"} className="text-sm text-muted-foreground">
+          {invalid.some((k) => k !== "ip") ? (
+            <p role="alert" className="text-destructive">
+              {m.badCount}
+            </p>
+          ) : (
+            m.hint
+          )}
+        </div>
       </div>
       <div className={panel}>
         <h2 className="font-medium">{m.rates}</h2>
@@ -137,7 +144,7 @@ export default function BaseballPitchingStatsCalculator({
             <p className="text-sm">
               {m.outs} · <strong>{outs}</strong>
             </p>
-          ) : error === "missing" ? (
+          ) : !invalid.length ? (
             <p className="text-sm text-muted-foreground">{m.missing}</p>
           ) : null}
           <dl className="grid grid-cols-2 gap-4">

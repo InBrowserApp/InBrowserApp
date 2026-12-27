@@ -14,4 +14,6 @@ Per il **WHIP**, somma le basi su ball (BB) e le valide concesse (H), poi dividi
 
 K/9, BB/9 e H/9 indicano strikeout, basi su ball e valide concesse ogni nove inning, indipendentemente dalla base ERA. Sette strikeout in 17 eliminati danno **11.12 K/9**. K/BB divide gli strikeout per le basi su ball, quindi sette strikeout e due basi danno 3.50. Un trattino indica un dato mancante o un divisore pari a zero.
 
+Arrotonda solo alla fine. Il WHIP viene arrotondato a tre decimali e le altre medie a due. In caso di parità si arrotonda per eccesso, ad esempio 1.125 diventa 1.13. Per K/BB servono solo K e BB, anche se IP è vuoto o zero.
+
 Usa il [calcolatore delle statistiche di battuta](/it/tools/baseball-batting-stats-calculator/) per i battitori oppure il [tabellone online](/it/tools/online-scoreboard/) per segnare il punteggio durante una partita.

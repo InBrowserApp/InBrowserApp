@@ -14,4 +14,6 @@ Maçları birleştirirken önce autları toplayın. Örneğin `5.2` ve `1.2` top
 
 K/9, BB/9 ve H/9, ERA ayarından bağımsız olarak dokuz devre başına strikeout, walk ve izin verilen vuruş sayısını gösterir. 17 autta yedi strikeout **11.12 K/9** verir. K/BB, strikeout sayısını walk sayısına böler, dolayısıyla yedi strikeout ve iki walk için sonuç 3.50 olur. Çizgi, bir sayının eksik olduğunu veya bölenin sıfır olduğunu gösterir.
 
+Oranları yalnızca en sonda yuvarlayın. WHIP üç, diğerleri iki ondalık basamağa yuvarlanır. Tam ortadaki değerler yukarı yuvarlanır, örneğin 1.125 → 1.13. IP boş veya sıfır olsa bile K/BB için yalnızca K ve BB gerekir.
+
 Vurucular için [vuruş istatistikleri hesaplayıcısını](/tr/tools/baseball-batting-stats-calculator/), maç sırasında skor tutmak için [çevrim içi skor tabelasını](/tr/tools/online-scoreboard/) kullanın.
