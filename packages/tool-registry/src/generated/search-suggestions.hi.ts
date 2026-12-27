@@ -3473,6 +3473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "jmespath-tester",
   },
   {
+    category: "finance",
+    name: "जॉब ऑफ़र तुलना कैलकुलेटर",
+    slug: "job-offer-comparison-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "कॉलम के आधार पर CSV फ़ाइलें जोड़ें",
     slug: "join-csv-files",

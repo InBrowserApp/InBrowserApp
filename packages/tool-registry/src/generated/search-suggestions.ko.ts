@@ -3473,6 +3473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "jmespath-tester",
   },
   {
+    category: "finance",
+    name: "이직 연봉 비교 계산기",
+    slug: "job-offer-comparison-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "열을 기준으로 CSV 파일 결합",
     slug: "join-csv-files",

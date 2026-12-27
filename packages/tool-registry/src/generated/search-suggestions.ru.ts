@@ -3473,6 +3473,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "jmespath-tester",
   },
   {
+    category: "finance",
+    name: "Калькулятор сравнения предложений о работе",
+    slug: "job-offer-comparison-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Объединение файлов CSV по столбцу",
     slug: "join-csv-files",
