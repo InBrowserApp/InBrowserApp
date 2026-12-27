@@ -1384,6 +1384,7 @@
     "@tool/white-balance": "workspace:*",
     "@tool/white-noise-generator": "workspace:*",
     "@tool/wind-chill-calculator": "workspace:*",
+    "@tool/wind-rose-generator": "workspace:*",
     "@tool/wkt-geojson-converter": "workspace:*",
     "@tool/word-cloud-generator": "workspace:*",
     "@tool/word-comment-extractor": "workspace:*",

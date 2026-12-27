@@ -1,0 +1,4 @@
+{
+  "name": "Créer une rose des vents",
+  "description": "Tracez une rose des vents à partir des directions et vitesses observées. Regroupez les relevés en 8 ou 16 secteurs, comptez les calmes et exportez le graphique ou le tableau des fréquences au format CSV."
+}

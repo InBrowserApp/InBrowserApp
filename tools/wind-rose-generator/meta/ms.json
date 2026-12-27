@@ -1,0 +1,4 @@
+{
+  "name": "Pembuat Mawar Angin",
+  "description": "Plot arah dan kelajuan angin daripada data cuaca. Bahagikan bacaan kepada 8 atau 16 sektor, kira kejadian angin tenang dan muat turun mawar angin atau jadual kekerapan CSV."
+}

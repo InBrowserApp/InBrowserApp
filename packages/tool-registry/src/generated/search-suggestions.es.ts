@@ -6888,6 +6888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wind-chill-calculator",
   },
   {
+    category: "diagram",
+    name: "Crear una rosa de los vientos",
+    slug: "wind-rose-generator",
+  },
+  {
     category: "geo",
     name: "Convertidor WKT ↔ GeoJSON",
     slug: "wkt-geojson-converter",

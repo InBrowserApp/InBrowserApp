@@ -1,0 +1,4 @@
+{
+  "name": "Wind Rose Generator",
+  "description": "Plot wind direction and speed from weather observations. Group readings into 8 or 16 sectors, count calms and export a wind rose or CSV frequency table."
+}

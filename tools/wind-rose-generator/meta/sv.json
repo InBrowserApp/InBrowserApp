@@ -1,0 +1,4 @@
+{
+  "name": "Skapa en vindros",
+  "description": "Skapa en vindros från mätningar av vindriktning och vindhastighet. Gruppera mätningarna i 8 eller 16 sektorer, räkna vindstilla tillfällen och exportera diagrammet eller en frekvenstabell i CSV-format."
+}

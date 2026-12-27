@@ -1,0 +1,4 @@
+{
+  "name": "Crear una rosa de los vientos",
+  "description": "Genera una rosa de los vientos con datos de dirección y velocidad. Agrupa las observaciones en 8 o 16 sectores, cuenta las calmas y exporta el gráfico o la tabla de frecuencias en CSV."
+}

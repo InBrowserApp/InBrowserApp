@@ -1,0 +1,4 @@
+{
+  "name": "Windrose erstellen",
+  "description": "Erstelle eine Windrose aus Windrichtungen und Windgeschwindigkeiten. Gruppiere die Messungen in 8 oder 16 Sektoren, erfasse Windstille und exportiere die Grafik oder die Häufigkeitstabelle als CSV."
+}
