@@ -2464,6 +2464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "जलाऊ लकड़ी का आयतन कैलकुलेटर",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "फिशर सटीक परीक्षण कैलकुलेटर",
     slug: "fishers-exact-test-calculator",
   },

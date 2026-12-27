@@ -2464,6 +2464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "木柴堆疊體積計算機",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "Fisher 精確檢定計算器",
     slug: "fishers-exact-test-calculator",
   },

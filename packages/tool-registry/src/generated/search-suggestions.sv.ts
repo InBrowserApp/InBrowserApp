@@ -2464,6 +2464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beräkna vedvolym",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkylator för Fishers exakta test",
     slug: "fishers-exact-test-calculator",
   },

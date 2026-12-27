@@ -2464,6 +2464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Cord Kayu Bakar",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Uji Eksak Fisher",
     slug: "fishers-exact-test-calculator",
   },

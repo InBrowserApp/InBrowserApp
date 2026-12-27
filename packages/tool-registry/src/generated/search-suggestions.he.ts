@@ -2464,6 +2464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון קורד לעצי הסקה",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון המבחן המדויק של פישר",
     slug: "fishers-exact-test-calculator",
   },

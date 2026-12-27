@@ -2464,6 +2464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор объёма дров",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "Калькулятор точного критерия Фишера",
     slug: "fishers-exact-test-calculator",
   },

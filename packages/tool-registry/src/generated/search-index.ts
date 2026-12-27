@@ -64302,6 +64302,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "firewood-cord-calculator",
+    category: "math",
+    icon: "layers",
+    tags: [
+      "firewood",
+      "cord of wood",
+      "face cord",
+      "rick",
+      "stacked wood",
+      "wood pile",
+      "price per cord",
+      "cubic feet",
+      "cubic meters",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كورد الحطب",
+        description:
+          "قِس كومة الحطب بالكورد الكامل والقدم المكعب والمتر المكعب. أدخل طول القطعة وعدد الصفوف للتحقق من التسليم أو مقارنة الأسعار لكل كورد.",
+      },
+      de: {
+        name: "Brennholzrechner",
+        description:
+          "Berechne das Volumen deines Holzstapels in Raummetern, Kubikfuß und nordamerikanischen Cords. Vergleiche die Preise pro Raummeter und Cord.",
+      },
+      en: {
+        name: "Firewood Cord Calculator",
+        description:
+          "Measure a stack of firewood in full cords, cubic feet and cubic meters. Enter the log length and number of rows to check a delivery or compare prices per cord.",
+      },
+      es: {
+        name: "Calculadora de cordones de leña",
+        description:
+          "Calcula el volumen de leña apilada en cordones norteamericanos, pies cúbicos y metros cúbicos y compara precios.",
+      },
+      fr: {
+        name: "Calculateur de cordes de bois",
+        description:
+          "Calculez le volume de bois empilé en cordes nord-américaines, pieds cubes et mètres cubes et comparez les prix.",
+      },
+      he: {
+        name: "מחשבון קורד לעצי הסקה",
+        description:
+          "מדדו ערימת עצי הסקה בקורד מלא, ברגל מעוקבת ובמטר מעוקב. הזינו את אורך הגזירים ואת מספר השורות כדי לבדוק משלוח או להשוות מחירים לקורד.",
+      },
+      hi: {
+        name: "जलाऊ लकड़ी का आयतन कैलकुलेटर",
+        description:
+          "करीने से रखी गई जलाऊ लकड़ी का आयतन पूर्ण कॉर्ड, घन फीट और घन मीटर में निकालें। लकड़ी की लंबाई और पंक्तियों की संख्या से डिलीवरी या प्रति कॉर्ड कीमत की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Cord Kayu Bakar",
+        description:
+          "Hitung volume tumpukan kayu bakar dalam cord penuh, kaki kubik, dan meter kubik. Masukkan panjang kayu dan jumlah baris untuk memeriksa kiriman atau membandingkan harga per cord.",
+      },
+      it: {
+        name: "Calcolatore di corde di legna",
+        description:
+          "Calcola il volume della legna accatastata in corde nordamericane, piedi cubi e metri cubi e confronta i prezzi.",
+      },
+      ja: {
+        name: "薪の体積計算ツール",
+        description:
+          "積み重ねた薪の体積をフルコード、立方フィート、立方メートルで計算します。薪の長さと列数を入力して、納品量やコードあたりの価格を比較できます。",
+      },
+      ko: {
+        name: "장작 부피 계산기",
+        description:
+          "쌓은 장작의 부피를 풀 코드, 세제곱피트, 세제곱미터로 계산합니다. 장작 길이와 열 수를 입력해 배송량이나 코드당 가격을 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kord Kayu Api",
+        description:
+          "Ukur timbunan kayu api dalam kord penuh, kaki padu dan meter padu. Masukkan panjang kayu dan bilangan baris untuk menyemak penghantaran atau membandingkan harga setiap kord.",
+      },
+      nl: {
+        name: "Volume van haardhout berekenen",
+        description:
+          "Bereken het gestapelde volume brandhout in Noord-Amerikaanse cords, kubieke voet en kubieke meter en vergelijk prijzen.",
+      },
+      no: {
+        name: "Beregn vedvolum",
+        description:
+          "Beregn volumet av stablet ved i nordamerikanske cords, kubikkfot og kubikkmeter og sammenlign priser.",
+      },
+      pl: {
+        name: "Kalkulator objętości drewna opałowego",
+        description:
+          "Zmierz stos drewna w pełnych kordach, stopach sześciennych i metrach sześciennych. Podaj długość polan i liczbę rzędów, aby sprawdzić dostawę lub porównać ceny za kord.",
+      },
+      pt: {
+        name: "Calculadora de cordas de lenha",
+        description:
+          "Calcule o volume de lenha empilhada em cordas norte-americanas, pés cúbicos e metros cúbicos e compare preços.",
+      },
+      ru: {
+        name: "Калькулятор объёма дров",
+        description:
+          "Измерьте поленницу в полных кордах, кубических футах и кубических метрах. Укажите длину поленьев и число рядов, чтобы проверить доставку или сравнить цены за корд.",
+      },
+      sv: {
+        name: "Beräkna vedvolym",
+        description:
+          "Beräkna volymen staplad ved i nordamerikanska cords, kubikfot och kubikmeter och jämför priser.",
+      },
+      th: {
+        name: "เครื่องคำนวณคอร์ดฟืน",
+        description:
+          "คำนวณปริมาตรฟืนที่เรียงเป็นกองในหน่วยคอร์ดเต็ม ลูกบาศก์ฟุต และลูกบาศก์เมตร ป้อนความยาวฟืนและจำนวนแถวเพื่อตรวจสอบปริมาณที่ส่งหรือเปรียบเทียบราคาต่อคอร์ด",
+      },
+      tr: {
+        name: "Yakacak Odun Hacmi Hesaplama",
+        description:
+          "Odun yığınını tam kord, fit küp ve metreküp cinsinden ölçün. Teslimatı kontrol etmek veya kord başına fiyatları karşılaştırmak için odun uzunluğunu ve sıra sayısını girin.",
+      },
+      vi: {
+        name: "Tính thể tích củi xếp chồng",
+        description:
+          "Tính thể tích củi xếp theo cord đầy, feet khối và mét khối. Nhập chiều dài thanh củi và số hàng để kiểm tra lượng giao hoặc so sánh giá mỗi cord.",
+      },
+      "zh-CN": {
+        name: "木柴堆积体积计算器",
+        description:
+          "输入柴堆长度、平均高度、单根木柴长度和排数，按立方米、立方英尺和北美薪柴单位 cord 核对到货量，并折算每立方米和每 cord 的价格。",
+      },
+      "zh-TW": {
+        name: "木柴堆疊體積計算機",
+        description:
+          "輸入柴堆長度、平均高度、單根木柴長度和排數，以立方公尺、立方英尺和北美薪柴單位 cord 核對到貨量，並換算每立方公尺和每 cord 的價格。",
+      },
+    },
+  },
+  {
     slug: "fishers-exact-test-calculator",
     category: "math",
     icon: "table-2",

@@ -2464,6 +2464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Yakacak Odun Hacmi Hesaplama",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "Fisher Kesin Testi Hesaplayıcı",
     slug: "fishers-exact-test-calculator",
   },

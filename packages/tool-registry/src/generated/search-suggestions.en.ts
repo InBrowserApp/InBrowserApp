@@ -2464,6 +2464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Firewood Cord Calculator",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "Fisher’s Exact Test Calculator",
     slug: "fishers-exact-test-calculator",
   },
