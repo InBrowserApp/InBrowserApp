@@ -5168,6 +5168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "pdf",
+    name: "قوالب دوائر جاهزة للطباعة",
+    slug: "printable-circle-templates",
+  },
+  {
     category: "document",
     name: "إنشاء بطاقات تعليمية قابلة للطباعة",
     slug: "printable-flashcard-maker",

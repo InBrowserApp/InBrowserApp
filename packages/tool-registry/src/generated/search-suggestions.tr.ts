@@ -5168,6 +5168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "pdf",
+    name: "Yazdırılabilir daire şablonları",
+    slug: "printable-circle-templates",
+  },
+  {
     category: "document",
     name: "Yazdırılabilir Çalışma Kartı Oluşturucu",
     slug: "printable-flashcard-maker",

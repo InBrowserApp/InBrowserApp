@@ -5168,6 +5168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "pdf",
+    name: "Cirkelsjablonen om te printen",
+    slug: "printable-circle-templates",
+  },
+  {
     category: "document",
     name: "Afdrukbare flashcards maken",
     slug: "printable-flashcard-maker",

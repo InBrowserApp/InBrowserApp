@@ -5168,6 +5168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "pdf",
+    name: "인쇄용 원형 도안 만들기",
+    slug: "printable-circle-templates",
+  },
+  {
     category: "document",
     name: "인쇄용 플래시카드 만들기",
     slug: "printable-flashcard-maker",

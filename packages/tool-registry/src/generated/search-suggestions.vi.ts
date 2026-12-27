@@ -5168,6 +5168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "pdf",
+    name: "Mẫu hình tròn để in",
+    slug: "printable-circle-templates",
+  },
+  {
     category: "document",
     name: "Công cụ tạo thẻ ghi nhớ để in",
     slug: "printable-flashcard-maker",

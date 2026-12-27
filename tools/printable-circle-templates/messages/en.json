@@ -1,0 +1,19 @@
+{
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "diameter": "Diameter",
+  "hint": "Edit either value. The PDF uses the last value you entered. The conversion is rounded for display.",
+  "invalid": "Enter a diameter with up to 4 decimal places and no thousands separators.",
+  "range": "Choose a diameter from 5 to {max} mm for this paper size.",
+  "layout": "Layout",
+  "single": "One circle",
+  "grid": "Straight rows",
+  "staggered": "Staggered rows",
+  "center": "Mark each center with a cross",
+  "count": "Circles on the page",
+  "preview": "Page preview",
+  "download": "Download PDF",
+  "preparing": "Preparing PDF…",
+  "failed": "Could not create the PDF. Try again.",
+  "check": "Print at actual size (100%). Check that the square measures 20 mm on both sides before cutting."
+}

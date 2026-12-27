@@ -134542,6 +134542,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "printable-circle-templates",
+    category: "pdf",
+    secondaryCategories: ["math"],
+    icon: "drafting-compass",
+    tags: [
+      "printable circle templates",
+      "circle stencil",
+      "circle outlines",
+      "circle cutouts",
+      "craft patterns",
+      "actual size",
+      "diameter",
+    ],
+    locales: {
+      ar: {
+        name: "قوالب دوائر جاهزة للطباعة",
+        description:
+          "أدخل القطر بالبوصة أو المليمتر لإنشاء قالب دائرة أو ورقة دوائر للقص. أضف علامات المركز إذا أردت، ثم عاين الصفحة ونزّل ملف PDF بمقاس A4 أو US Letter.",
+      },
+      de: {
+        name: "Kreisvorlagen zum Ausdrucken",
+        description:
+          "Gib den Durchmesser in Zoll oder Millimetern ein und erstelle eine Kreisschablone oder mehrere Kreise zum Ausschneiden. Prüfe die Vorschau und lade das PDF für A4 oder US Letter mit optionalen Mittelpunktmarkierungen herunter.",
+      },
+      en: {
+        name: "Printable Circle Templates",
+        description:
+          "Enter a diameter in inches or millimeters to make a circle stencil or a sheet of cutouts. Preview and download an A4 or US Letter PDF with optional center marks.",
+      },
+      es: {
+        name: "Plantillas de círculos para imprimir",
+        description:
+          "Indica el diámetro en pulgadas o milímetros para crear una plantilla o una hoja de círculos para recortar. Previsualiza y descarga el PDF en A4 o Carta con o sin marcas de centro.",
+      },
+      fr: {
+        name: "Gabarits de cercles à imprimer",
+        description:
+          "Indiquez le diamètre en pouces ou en millimètres pour créer un gabarit ou une planche de cercles à découper. Prévisualisez et téléchargez le PDF au format A4 ou US Letter, avec ou sans repères de centre.",
+      },
+      he: {
+        name: "שבלונות עיגולים להדפסה",
+        description:
+          "הזינו קוטר באינצ׳ים או במילימטרים ליצירת שבלונה או דף עיגולים לגזירה. אפשר לסמן את המרכזים, לצפות בתצוגה מקדימה ולהוריד קובץ PDF לנייר A4 או US Letter.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य गोल टेम्पलेट",
+        description:
+          "इंच या मिमी में व्यास भरकर गोल स्टेंसिल या कटआउट की शीट बनाएँ। चाहें तो केंद्र पर निशान लगाएँ, प्रीव्यू देखें और A4 या US Letter का PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Templat Lingkaran Siap Cetak",
+        description:
+          "Masukkan diameter dalam inci atau milimeter untuk membuat pola jiplak atau selembar pola lingkaran siap gunting. Tambahkan tanda pusat bila perlu, lihat pratinjau, lalu unduh PDF A4 atau US Letter.",
+      },
+      it: {
+        name: "Sagome di cerchi da stampare",
+        description:
+          "Inserisci il diametro in pollici o millimetri per creare una sagoma o un foglio di cerchi da ritagliare. Guarda l’anteprima e scarica il PDF in formato A4 o US Letter, con o senza centri segnati.",
+      },
+      ja: {
+        name: "印刷用の円形型紙作成ツール",
+        description:
+          "直径をインチまたはミリで指定して、なぞり描き用の丸い型紙や切り抜き用の円を作成。中心に印を付けて、A4・米国レターサイズのPDFをプレビュー、ダウンロードできます。",
+      },
+      ko: {
+        name: "인쇄용 원형 도안 만들기",
+        description:
+          "지름을 인치나 밀리미터로 입력해 따라 그릴 원형 본이나 한 장에 여러 개를 오릴 수 있는 도안을 만드세요. 중심 표시를 추가하고 A4 또는 미국 레터 크기의 PDF를 미리 본 뒤 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Templat Bulatan Boleh Cetak",
+        description:
+          "Masukkan diameter dalam inci atau milimeter untuk membuat acuan tekap atau helaian bulatan untuk digunting. Tambah tanda pusat jika perlu, lihat pratonton dan muat turun PDF A4 atau US Letter.",
+      },
+      nl: {
+        name: "Cirkelsjablonen om te printen",
+        description:
+          "Vul de diameter in inches of millimeters in voor een sjabloon of een vel met cirkels om uit te knippen. Bekijk het voorbeeld en download de PDF voor A4 of US Letter, met of zonder gemarkeerde middelpunten.",
+      },
+      no: {
+        name: "Sirkelmaler til utskrift",
+        description:
+          "Oppgi diameteren i tommer eller millimeter for å lage en sirkelmal eller et ark med sirkler til å klippe ut. Se forhåndsvisningen og last ned en PDF i A4 eller US Letter med eller uten markert sentrum.",
+      },
+      pl: {
+        name: "Szablony kół do wydruku",
+        description:
+          "Podaj średnicę w calach lub milimetrach, aby utworzyć szablon koła lub arkusz kół do wycięcia. Dodaj znaczniki środka, sprawdź podgląd i pobierz PDF na A4 lub US Letter.",
+      },
+      pt: {
+        name: "Moldes de círculos para imprimir",
+        description:
+          "Digite o diâmetro em polegadas ou milímetros para criar um molde ou uma folha de círculos para recortar. Veja a prévia e baixe o PDF em A4 ou Carta, com ou sem marcação do centro.",
+      },
+      ru: {
+        name: "Шаблоны кругов для печати",
+        description:
+          "Задайте диаметр в дюймах или миллиметрах и создайте трафарет или лист кругов для вырезания. При желании отметьте центры, проверьте макет и скачайте PDF для A4 или US Letter.",
+      },
+      sv: {
+        name: "Cirkelmallar att skriva ut",
+        description:
+          "Ange diametern i tum eller millimeter för att skapa en mall eller ett ark med cirklar att klippa ut. Förhandsgranska och ladda ner en PDF för A4 eller US Letter med eller utan mittmarkeringar.",
+      },
+      th: {
+        name: "แม่แบบวงกลมสำหรับพิมพ์",
+        description:
+          "ป้อนเส้นผ่านศูนย์กลางเป็นนิ้วหรือมิลลิเมตรเพื่อทำแม่แบบสำหรับวาดตามหรือจัดวงกลมเต็มแผ่นสำหรับตัด เลือกทำเครื่องหมายจุดศูนย์กลาง ดูตัวอย่างแล้วดาวน์โหลด PDF ขนาด A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir daire şablonları",
+        description:
+          "Çapı inç veya milimetre olarak girip daire şablonu ya da kesim sayfası hazırlayın. İsterseniz merkezleri işaretleyin, önizleyip A4 veya US Letter PDF’sini indirin.",
+      },
+      vi: {
+        name: "Mẫu hình tròn để in",
+        description:
+          "Nhập đường kính theo inch hoặc milimét để tạo khuôn vẽ hay một trang hình tròn để cắt. Thêm dấu tâm nếu cần, xem trước và tải PDF khổ A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印圆形模板",
+        description:
+          "用英寸或毫米输入直径，制作单个描摹用的圆形模板或整页圆形剪纸图样。可添加圆心标记，预览并下载 A4 或美式 Letter 尺寸的 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印的圓形範本",
+        description:
+          "以英吋或毫米輸入直徑，製作描圖用的圓形紙型或排滿整頁的圓形剪貼素材。可加上圓心記號，預覽並下載 A4 或美規 Letter 尺寸的 PDF。",
+      },
+    },
+  },
+  {
     slug: "printable-flashcard-maker",
     category: "document",
     secondaryCategories: ["pdf"],

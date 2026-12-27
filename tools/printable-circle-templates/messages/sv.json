@@ -1,0 +1,19 @@
+{
+  "paper": "Pappersformat",
+  "letter": "US Letter",
+  "diameter": "Diameter",
+  "hint": "Du kan ändra båda fälten. PDF-filen använder det senast angivna värdet. Det omräknade värdet avrundas bara på skärmen.",
+  "invalid": "Ange en diameter med högst 4 decimaler och utan tusentalsavgränsare.",
+  "range": "Välj en diameter från 5 till {max} mm för det här pappersformatet.",
+  "layout": "Placering",
+  "single": "En cirkel",
+  "grid": "Raka rader",
+  "staggered": "Förskjutna rader",
+  "center": "Markera varje mittpunkt med ett kryss",
+  "count": "Cirklar på sidan",
+  "preview": "Förhandsvisning",
+  "download": "Ladda ner PDF",
+  "preparing": "Förbereder PDF…",
+  "failed": "Det gick inte att skapa PDF-filen. Försök igen.",
+  "check": "Skriv ut i verklig storlek (100 %). Kontrollera att kontrollrutan är 20 mm bred och 20 mm hög innan du klipper."
+}

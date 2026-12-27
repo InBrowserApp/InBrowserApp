@@ -5168,6 +5168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "pdf",
+    name: "Sirkelmaler til utskrift",
+    slug: "printable-circle-templates",
+  },
+  {
     category: "document",
     name: "Lag puggekort til utskrift",
     slug: "printable-flashcard-maker",

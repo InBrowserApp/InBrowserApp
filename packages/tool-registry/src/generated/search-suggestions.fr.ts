@@ -5168,6 +5168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "pdf",
+    name: "Gabarits de cercles à imprimer",
+    slug: "printable-circle-templates",
+  },
+  {
     category: "document",
     name: "Créateur de cartes mémo à imprimer",
     slug: "printable-flashcard-maker",

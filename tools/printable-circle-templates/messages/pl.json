@@ -1,0 +1,19 @@
+{
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "diameter": "Średnica",
+  "hint": "Zmień dowolną z dwóch wartości. PDF korzysta z ostatniej wpisanej wartości. Wynik przeliczenia jest zaokrąglony tylko na ekranie.",
+  "invalid": "Podaj średnicę z maksymalnie 4 miejscami po przecinku, bez separatorów tysięcy.",
+  "range": "Dla tego formatu papieru wybierz średnicę od 5 do {max} mm.",
+  "layout": "Układ",
+  "single": "Jedno koło",
+  "grid": "Równe rzędy",
+  "staggered": "Rzędy z przesunięciem",
+  "center": "Zaznacz środek każdego koła krzyżykiem",
+  "count": "Liczba kół na stronie",
+  "preview": "Podgląd strony",
+  "download": "Pobierz PDF",
+  "preparing": "Przygotowywanie PDF…",
+  "failed": "Nie udało się utworzyć pliku PDF. Spróbuj ponownie.",
+  "check": "Drukuj w rozmiarze rzeczywistym (100%). Przed wycięciem sprawdź, czy kwadrat ma 20 mm szerokości i 20 mm wysokości."
+}

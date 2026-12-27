@@ -5168,6 +5168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "pdf",
+    name: "Templat Bulatan Boleh Cetak",
+    slug: "printable-circle-templates",
+  },
+  {
     category: "document",
     name: "Penjana Kad Imbas Boleh Cetak",
     slug: "printable-flashcard-maker",

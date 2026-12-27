@@ -5168,6 +5168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "pdf",
+    name: "Szablony kół do wydruku",
+    slug: "printable-circle-templates",
+  },
+  {
     category: "document",
     name: "Generator fiszek do druku",
     slug: "printable-flashcard-maker",

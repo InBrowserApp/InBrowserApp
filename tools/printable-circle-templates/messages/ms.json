@@ -1,0 +1,19 @@
+{
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "diameter": "Diameter",
+  "hint": "Isi salah satu ruangan. PDF menggunakan nilai terakhir yang anda masukkan. Nilai penukaran dibundarkan untuk paparan sahaja.",
+  "invalid": "Masukkan diameter dengan maksimum 4 tempat perpuluhan tanpa pemisah ribu.",
+  "range": "Pilih diameter dari 5 hingga {max} mm untuk saiz kertas ini.",
+  "layout": "Susun atur",
+  "single": "Satu bulatan",
+  "grid": "Baris sejajar",
+  "staggered": "Baris berselang-seli",
+  "center": "Tandakan setiap pusat dengan tanda tambah",
+  "count": "Bulatan setiap halaman",
+  "preview": "Pratonton halaman",
+  "download": "Muat turun PDF",
+  "preparing": "Menyediakan PDF…",
+  "failed": "PDF tidak dapat dijana. Cuba lagi.",
+  "check": "Cetak pada saiz sebenar (100%). Sebelum menggunting, pastikan lebar dan tinggi segi empat sama semakan masing-masing 20 mm."
+}

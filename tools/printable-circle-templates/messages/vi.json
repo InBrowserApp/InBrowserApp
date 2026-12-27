@@ -1,0 +1,19 @@
+{
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "diameter": "Đường kính",
+  "hint": "Bạn có thể sửa một trong hai ô. PDF dùng giá trị nhập sau cùng. Kết quả quy đổi chỉ được làm tròn khi hiển thị.",
+  "invalid": "Nhập đường kính có tối đa 4 chữ số thập phân, không dùng dấu phân cách hàng nghìn.",
+  "range": "Chọn đường kính từ 5 đến {max} mm cho khổ giấy này.",
+  "layout": "Bố cục",
+  "single": "Một hình tròn",
+  "grid": "Xếp thẳng hàng",
+  "staggered": "Xếp so le",
+  "center": "Đánh dấu tâm mỗi hình bằng dấu cộng",
+  "count": "Số hình tròn mỗi trang",
+  "preview": "Xem trước trang",
+  "download": "Tải PDF",
+  "preparing": "Đang chuẩn bị PDF…",
+  "failed": "Không thể tạo PDF. Vui lòng thử lại.",
+  "check": "In đúng kích thước thực (100%). Trước khi cắt, kiểm tra để chiều rộng và chiều cao của ô vuông đều bằng 20 mm."
+}

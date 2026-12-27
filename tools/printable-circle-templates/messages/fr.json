@@ -1,0 +1,19 @@
+{
+  "paper": "Format du papier",
+  "letter": "US Letter",
+  "diameter": "Diamètre",
+  "hint": "Vous pouvez modifier l’une ou l’autre valeur. Le PDF utilise la dernière valeur saisie. La conversion est arrondie uniquement à l’écran.",
+  "invalid": "Saisissez un diamètre avec au plus 4 décimales, sans séparateur de milliers.",
+  "range": "Pour ce format de papier, choisissez un diamètre de 5 à {max} mm.",
+  "layout": "Disposition",
+  "single": "Un cercle",
+  "grid": "Rangées alignées",
+  "staggered": "En quinconce",
+  "center": "Marquer chaque centre d’une croix",
+  "count": "Cercles sur la page",
+  "preview": "Aperçu de la page",
+  "download": "Télécharger le PDF",
+  "preparing": "Préparation du PDF…",
+  "failed": "Impossible de créer le PDF. Réessayez.",
+  "check": "Imprimez à taille réelle (100 %). Avant de découper, vérifiez que le carré de contrôle mesure 20 mm de large et 20 mm de haut."
+}

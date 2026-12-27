@@ -5168,6 +5168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "pdf",
+    name: "Printable Circle Templates",
+    slug: "printable-circle-templates",
+  },
+  {
     category: "document",
     name: "Printable Flashcard Maker",
     slug: "printable-flashcard-maker",

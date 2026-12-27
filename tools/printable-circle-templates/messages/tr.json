@@ -1,0 +1,19 @@
+{
+  "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "diameter": "Çap",
+  "hint": "İki değerden birini düzenleyin. PDF için son girdiğiniz değer kullanılır. Dönüşüm sonucu yalnızca ekranda yuvarlanır.",
+  "invalid": "Çapı binlik ayırıcı kullanmadan en fazla 4 ondalık basamakla girin.",
+  "range": "Bu kâğıt boyutu için 5 ile {max} mm arasında bir çap seçin.",
+  "layout": "Yerleşim",
+  "single": "Tek daire",
+  "grid": "Düz sıralar",
+  "staggered": "Şaşırtmalı sıralar",
+  "center": "Her dairenin merkezini artıyla işaretle",
+  "count": "Sayfadaki daire sayısı",
+  "preview": "Sayfa önizlemesi",
+  "download": "PDF indir",
+  "preparing": "PDF hazırlanıyor…",
+  "failed": "PDF oluşturulamadı. Tekrar deneyin.",
+  "check": "Gerçek boyutta (%100) yazdırın. Kesmeden önce karenin eninin ve boyunun 20 mm olduğunu kontrol edin."
+}

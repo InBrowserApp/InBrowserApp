@@ -5168,6 +5168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "pdf",
+    name: "แม่แบบวงกลมสำหรับพิมพ์",
+    slug: "printable-circle-templates",
+  },
+  {
     category: "document",
     name: "เครื่องมือสร้างแฟลชการ์ดสำหรับพิมพ์",
     slug: "printable-flashcard-maker",

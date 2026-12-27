@@ -5168,6 +5168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "pdf",
+    name: "可列印的圓形範本",
+    slug: "printable-circle-templates",
+  },
+  {
     category: "document",
     name: "可列印單字卡製作工具",
     slug: "printable-flashcard-maker",

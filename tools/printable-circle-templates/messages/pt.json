@@ -1,0 +1,19 @@
+{
+  "paper": "Tamanho do papel",
+  "letter": "Carta (EUA)",
+  "diameter": "Diâmetro",
+  "hint": "Você pode editar qualquer um dos campos. O PDF usa o último valor digitado. A conversão só é arredondada na tela.",
+  "invalid": "Informe um diâmetro com até 4 casas decimais e sem separadores de milhares.",
+  "range": "Para este tamanho de papel, escolha um diâmetro de 5 a {max} mm.",
+  "layout": "Disposição",
+  "single": "Um círculo",
+  "grid": "Fileiras alinhadas",
+  "staggered": "Fileiras deslocadas",
+  "center": "Marcar cada centro com uma cruz",
+  "count": "Círculos na página",
+  "preview": "Prévia da página",
+  "download": "Baixar PDF",
+  "preparing": "Preparando o PDF…",
+  "failed": "Não foi possível criar o PDF. Tente novamente.",
+  "check": "Imprima em tamanho real (100%). Antes de recortar, confira se o quadrado de controle tem 20 mm de largura e 20 mm de altura."
+}

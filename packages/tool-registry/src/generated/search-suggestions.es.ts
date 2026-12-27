@@ -5168,6 +5168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "pdf",
+    name: "Plantillas de círculos para imprimir",
+    slug: "printable-circle-templates",
+  },
+  {
     category: "document",
     name: "Creador de fichas de estudio para imprimir",
     slug: "printable-flashcard-maker",

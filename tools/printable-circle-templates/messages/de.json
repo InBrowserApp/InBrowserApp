@@ -1,0 +1,19 @@
+{
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "diameter": "Durchmesser",
+  "hint": "Du kannst beide Felder bearbeiten. Für das PDF zählt die letzte Eingabe. Der umgerechnete Wert wird nur für die Anzeige gerundet.",
+  "invalid": "Gib den Durchmesser mit höchstens 4 Nachkommastellen und ohne Tausendertrennzeichen ein.",
+  "range": "Wähle für dieses Papierformat einen Durchmesser von 5 bis {max} mm.",
+  "layout": "Anordnung",
+  "single": "Ein Kreis",
+  "grid": "Gerade Reihen",
+  "staggered": "Versetzte Reihen",
+  "center": "Jeden Mittelpunkt mit einem Kreuz markieren",
+  "count": "Kreise auf der Seite",
+  "preview": "Seitenvorschau",
+  "download": "PDF herunterladen",
+  "preparing": "PDF wird erstellt…",
+  "failed": "Das PDF konnte nicht erstellt werden. Versuche es erneut.",
+  "check": "Drucke in Originalgröße (100 %). Prüfe vor dem Ausschneiden, ob das Kontrollquadrat 20 mm breit und 20 mm hoch ist."
+}
