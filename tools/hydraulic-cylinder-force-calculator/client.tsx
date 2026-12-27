@@ -1,3 +1,5 @@
+/// <reference lib="es2023.intl" />
+import type Decimal from "decimal.js"
 import { useEffect, useState, useRef, useId } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -29,8 +31,13 @@ export default function HydraulicCylinderCalculator({
     notation: "scientific",
     maximumSignificantDigits: 4,
   }).format
-  const number = (n: number) =>
-    n >= 1e9 || (n > 0 && n < 0.01) ? scientific(n) : format(n)
+  const small = new Intl.NumberFormat(lang, { maximumSignificantDigits: 4 })
+    .format
+  function number(n: Decimal) {
+    const text = n.toFixed() as `${number}`
+    if (n.gte(1e9) || (n.gt(0) && n.lt("0.0001"))) return scientific(text)
+    return n.lt(1) ? small(text) : format(text)
+  }
   const example: Inputs = {
     bore: { value: format(100), unit: "mm" },
     rod: { value: format(50), unit: "mm" },
@@ -45,9 +52,9 @@ export default function HydraulicCylinderCalculator({
       const d = result[key]
       return {
         key,
-        kn: number(d.kn.toNumber()) + " kN",
-        lbf: number(d.lbf.toNumber()) + " lbf",
-        area: number(d.area.toNumber()) + " " + input.bore.unit + "²",
+        kn: number(d.kn) + " kN",
+        lbf: number(d.lbf) + " lbf",
+        area: number(d.area) + " " + input.bore.unit + "²",
       }
     })
   const isolate = (text: string) =>
@@ -220,7 +227,10 @@ export default function HydraulicCylinderCalculator({
                     <bdi dir="ltr">{d.lbf}</bdi>
                   </div>
                   <p className="text-sm text-muted-foreground">
-                    {m.area} <bdi dir="ltr">{d.area}</bdi>
+                    {m.area}{" "}
+                    <bdi dir="ltr" className="inline-block max-w-full">
+                      {d.area}
+                    </bdi>
                   </p>
                 </div>
               </div>

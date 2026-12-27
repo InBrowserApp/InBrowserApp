@@ -24,7 +24,11 @@ export function calculate(input: Inputs, lang: string) {
     if (!raw) return
     const factor: Record<string, Decimal.Value> = units[key]
     if (raw.length <= 16 && !/e/i.test(raw)) {
-      const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
+      const parsed = parseDecimalText(
+        lang === "ar" ? raw.replace(".", "٫") : raw,
+        lang,
+        { allowGrouping: false }
+      )
       if (parsed.kind === "valid") {
         const n = new D(parsed.value)
         if (n.gt(0) || (key === "pressure" && n.isZero()))
@@ -40,8 +44,8 @@ export function calculate(input: Inputs, lang: string) {
   if (bore && rod && rod.gte(bore)) errors.rod = "order"
   if (!bore || !rod || !pressure || errors.rod) return { errors }
   // Pressure in MPa times area in mm² gives newtons.
-  function direction(area: Decimal) {
-    const force = area.times(pressure!)
+  const direction = (area: Decimal) => {
+    const force = area.times(pressure)
     return {
       area: input.bore.unit === "in" ? area.div(inchArea) : area,
       kn: force.div(1000),

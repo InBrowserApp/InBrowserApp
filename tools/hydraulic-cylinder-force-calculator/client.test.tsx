@@ -45,7 +45,7 @@ test("recalculates area and force, hides stale results and restores the example"
   expect(screen.getAllByText("0 kN")).toHaveLength(2)
   change(m.pressure, "-1")
   expect(screen.getByText(m.nonnegative)).toBeTruthy()
-  change(m.pressure, "0.0001")
+  change(m.pressure, "0.000001")
   expect(screen.getByRole("status").textContent).toContain("E-")
   change(m.rod, "100")
   expect(screen.getByText(m.order)).toBeTruthy()
@@ -63,4 +63,18 @@ test("shows both directions in RTL locales", () => {
   render(<Client lang="he" messages={m} />)
   expect(screen.getByText(m.push)).toBeTruthy()
   expect(screen.getByText(m.pull)).toBeTruthy()
+})
+
+test("keeps small forces distinct and reads Arabic digits with a keyboard decimal point", () => {
+  render(<Client lang="en" messages={m} />)
+  for (const [label, value] of [
+    [m.bore, "14"],
+    [m.rod, "8"],
+    [m.pressure, "1.5"],
+  ] as const)
+    fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  expect(screen.getByText("0.02309 kN")).toBeTruthy()
+  expect(screen.getByText("0.01555 kN")).toBeTruthy()
+  const r = calculate({ ...imperial, rod: { value: "٥٠.٨", unit: "mm" } }, "ar")
+  expect(r.result!.ratio).toBe(0.5)
 })
