@@ -44091,6 +44091,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["business-days-calculator", "duration-calculator"],
   },
   {
+    slug: "date-list-generator",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "date list",
+      "date range",
+      "sequential dates",
+      "date sequence",
+      "weekdays",
+      "weekends",
+      "spreadsheet",
+      "calendar",
+      "ISO 8601",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ قائمة التواريخ",
+        description:
+          "أنشئ قائمة بالتواريخ بين تاريخين حسب اليوم أو الأسبوع أو الشهر. صفِّ أيام الأسبوع أو عطلة نهاية الأسبوع، وأضف أسماء الأيام وانسخ القائمة إلى جدول بيانات أو نزّلها كنص.",
+      },
+      de: {
+        name: "Datumsliste erstellen",
+        description:
+          "Datumsangaben zwischen zwei Daten täglich, wöchentlich oder monatlich auflisten. Nach Wochentagen oder Wochenende filtern, Wochentage hinzufügen und die Liste kopieren oder als Text herunterladen.",
+      },
+      en: {
+        name: "Date List Generator",
+        description:
+          "List dates between two dates by day, week or month. Filter for weekdays or weekends, add day names and copy the list into a spreadsheet or download it as text.",
+      },
+      es: {
+        name: "Generador de listas de fechas",
+        description:
+          "Enumera fechas entre dos fechas por día, semana o mes. Filtra días laborables o fines de semana, añade el día de la semana y copia la lista o descárgala como texto.",
+      },
+      fr: {
+        name: "Générateur de liste de dates",
+        description:
+          "Listez les dates entre deux bornes par jour, semaine ou mois. Filtrez les jours ouvrés ou les week-ends, ajoutez les jours de la semaine et copiez la liste ou téléchargez-la en texte.",
+      },
+      he: {
+        name: "מחולל רשימת תאריכים",
+        description:
+          "יצירת רשימת תאריכים בין שני תאריכים לפי יום, שבוע או חודש. אפשר לסנן ימי חול או סופי שבוע, להוסיף שמות ימים ולהעתיק לגיליון או להוריד כטקסט.",
+      },
+      hi: {
+        name: "तारीख सूची जनरेटर",
+        description:
+          "दो तारीखों के बीच दिन, सप्ताह या महीने के हिसाब से तारीखों की सूची बनाएँ। कार्यदिवस या सप्ताहांत चुनें, दिनों के नाम जोड़ें और सूची को स्प्रेडशीट में कॉपी करें या टेक्स्ट में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Daftar Tanggal",
+        description:
+          "Daftarkan tanggal di antara dua tanggal menurut hari, minggu, atau bulan. Filter hari kerja atau akhir pekan, tambahkan nama hari, lalu salin ke spreadsheet atau unduh sebagai teks.",
+      },
+      it: {
+        name: "Generatore di elenchi di date",
+        description:
+          "Elenca le date tra due estremi per giorno, settimana o mese. Filtra i giorni feriali o il fine settimana, aggiungi i giorni della settimana e copia o scarica l’elenco come testo.",
+      },
+      ja: {
+        name: "日付リスト作成",
+        description:
+          "2つの日付の間の日付を日・週・月単位で一覧にします。平日や週末で絞り込み、曜日を追加して、スプレッドシートにコピーしたりテキストでダウンロードしたりできます。",
+      },
+      ko: {
+        name: "날짜 목록 생성기",
+        description:
+          "두 날짜 사이의 날짜를 일, 주 또는 월 단위로 나열합니다. 평일이나 주말을 선택하고 요일을 추가해 스프레드시트에 복사하거나 텍스트로 다운로드하세요.",
+      },
+      ms: {
+        name: "Penjana Senarai Tarikh",
+        description:
+          "Senaraikan tarikh antara dua tarikh mengikut hari, minggu atau bulan. Tapis hari bekerja atau hujung minggu, tambah nama hari dan salin ke hamparan atau muat turun sebagai teks.",
+      },
+      nl: {
+        name: "Datumlijst maken",
+        description:
+          "Maak een lijst met datums tussen twee datums per dag, week of maand. Filter op werkdagen of weekenden, voeg weekdagen toe en kopieer de lijst of download deze als tekst.",
+      },
+      no: {
+        name: "Datolistegenerator",
+        description:
+          "List opp datoer mellom to datoer per dag, uke eller måned. Filtrer på hverdager eller helger, legg til ukedager og kopier listen eller last den ned som tekst.",
+      },
+      pl: {
+        name: "Generator listy dat",
+        description:
+          "Utwórz listę dat między dwiema datami według dni, tygodni lub miesięcy. Filtruj dni robocze lub weekendy, dodaj nazwy dni i skopiuj listę do arkusza albo pobierz jako tekst.",
+      },
+      pt: {
+        name: "Gerador de lista de datas",
+        description:
+          "Liste datas entre duas datas por dia, semana ou mês. Filtre dias úteis ou fins de semana, adicione os dias da semana e copie a lista ou descarregue-a em texto.",
+      },
+      ru: {
+        name: "Генератор списка дат",
+        description:
+          "Создайте список дат между двумя датами с шагом в днях, неделях или месяцах. Выберите будни или выходные, добавьте названия дней и скопируйте список в таблицу или скачайте его как текст.",
+      },
+      sv: {
+        name: "Datumlistegenerator",
+        description:
+          "Lista datum mellan två datum per dag, vecka eller månad. Filtrera på vardagar eller helger, lägg till veckodagar och kopiera listan eller ladda ner den som text.",
+      },
+      th: {
+        name: "เครื่องมือสร้างรายการวันที่",
+        description:
+          "แสดงวันที่ระหว่างสองวันเป็นรายวัน รายสัปดาห์ หรือรายเดือน กรองวันธรรมดาหรือวันสุดสัปดาห์ เพิ่มชื่อวัน แล้วคัดลอกลงสเปรดชีตหรือดาวน์โหลดเป็นข้อความ",
+      },
+      tr: {
+        name: "Tarih Listesi Oluşturucu",
+        description:
+          "İki tarih arasındaki tarihleri gün, hafta veya aya göre listeleyin. Hafta içini veya hafta sonunu filtreleyin, gün adlarını ekleyin ve listeyi bir e-tabloya kopyalayın ya da metin olarak indirin.",
+      },
+      vi: {
+        name: "Tạo danh sách ngày",
+        description:
+          "Liệt kê các ngày giữa hai ngày theo ngày, tuần hoặc tháng. Lọc ngày trong tuần hoặc cuối tuần, thêm tên thứ và sao chép vào bảng tính hoặc tải xuống dạng văn bản.",
+      },
+      "zh-CN": {
+        name: "日期列表生成器",
+        description:
+          "按天、周或月列出两个日期之间的日期。筛选工作日或周末，添加星期名称，然后复制到电子表格或下载为文本。",
+      },
+      "zh-TW": {
+        name: "日期清單產生器",
+        description:
+          "按天、週或月列出兩個日期之間的日期。篩選平日或週末、新增星期名稱，然後複製到試算表或下載為文字。",
+      },
+    },
+    relatedGroups: ["date-calculations"],
+    relatedTools: [
+      "business-days-calculator",
+      "random-date-generator",
+      "number-list-generator",
+      "rrule-tester",
+    ],
+  },
+  {
     slug: "day-of-year-calculator",
     category: "time",
     icon: "calendar-days",
@@ -240532,6 +240672,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["date-calculations"],
     relatedTools: ["business-days-calculator", "duration-calculator"],
+  },
+  "date-list-generator": {
+    slug: "date-list-generator",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "date list",
+      "date range",
+      "sequential dates",
+      "date sequence",
+      "weekdays",
+      "weekends",
+      "spreadsheet",
+      "calendar",
+      "ISO 8601",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ قائمة التواريخ",
+        description:
+          "أنشئ قائمة بالتواريخ بين تاريخين حسب اليوم أو الأسبوع أو الشهر. صفِّ أيام الأسبوع أو عطلة نهاية الأسبوع، وأضف أسماء الأيام وانسخ القائمة إلى جدول بيانات أو نزّلها كنص.",
+      },
+      de: {
+        name: "Datumsliste erstellen",
+        description:
+          "Datumsangaben zwischen zwei Daten täglich, wöchentlich oder monatlich auflisten. Nach Wochentagen oder Wochenende filtern, Wochentage hinzufügen und die Liste kopieren oder als Text herunterladen.",
+      },
+      en: {
+        name: "Date List Generator",
+        description:
+          "List dates between two dates by day, week or month. Filter for weekdays or weekends, add day names and copy the list into a spreadsheet or download it as text.",
+      },
+      es: {
+        name: "Generador de listas de fechas",
+        description:
+          "Enumera fechas entre dos fechas por día, semana o mes. Filtra días laborables o fines de semana, añade el día de la semana y copia la lista o descárgala como texto.",
+      },
+      fr: {
+        name: "Générateur de liste de dates",
+        description:
+          "Listez les dates entre deux bornes par jour, semaine ou mois. Filtrez les jours ouvrés ou les week-ends, ajoutez les jours de la semaine et copiez la liste ou téléchargez-la en texte.",
+      },
+      he: {
+        name: "מחולל רשימת תאריכים",
+        description:
+          "יצירת רשימת תאריכים בין שני תאריכים לפי יום, שבוע או חודש. אפשר לסנן ימי חול או סופי שבוע, להוסיף שמות ימים ולהעתיק לגיליון או להוריד כטקסט.",
+      },
+      hi: {
+        name: "तारीख सूची जनरेटर",
+        description:
+          "दो तारीखों के बीच दिन, सप्ताह या महीने के हिसाब से तारीखों की सूची बनाएँ। कार्यदिवस या सप्ताहांत चुनें, दिनों के नाम जोड़ें और सूची को स्प्रेडशीट में कॉपी करें या टेक्स्ट में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Daftar Tanggal",
+        description:
+          "Daftarkan tanggal di antara dua tanggal menurut hari, minggu, atau bulan. Filter hari kerja atau akhir pekan, tambahkan nama hari, lalu salin ke spreadsheet atau unduh sebagai teks.",
+      },
+      it: {
+        name: "Generatore di elenchi di date",
+        description:
+          "Elenca le date tra due estremi per giorno, settimana o mese. Filtra i giorni feriali o il fine settimana, aggiungi i giorni della settimana e copia o scarica l’elenco come testo.",
+      },
+      ja: {
+        name: "日付リスト作成",
+        description:
+          "2つの日付の間の日付を日・週・月単位で一覧にします。平日や週末で絞り込み、曜日を追加して、スプレッドシートにコピーしたりテキストでダウンロードしたりできます。",
+      },
+      ko: {
+        name: "날짜 목록 생성기",
+        description:
+          "두 날짜 사이의 날짜를 일, 주 또는 월 단위로 나열합니다. 평일이나 주말을 선택하고 요일을 추가해 스프레드시트에 복사하거나 텍스트로 다운로드하세요.",
+      },
+      ms: {
+        name: "Penjana Senarai Tarikh",
+        description:
+          "Senaraikan tarikh antara dua tarikh mengikut hari, minggu atau bulan. Tapis hari bekerja atau hujung minggu, tambah nama hari dan salin ke hamparan atau muat turun sebagai teks.",
+      },
+      nl: {
+        name: "Datumlijst maken",
+        description:
+          "Maak een lijst met datums tussen twee datums per dag, week of maand. Filter op werkdagen of weekenden, voeg weekdagen toe en kopieer de lijst of download deze als tekst.",
+      },
+      no: {
+        name: "Datolistegenerator",
+        description:
+          "List opp datoer mellom to datoer per dag, uke eller måned. Filtrer på hverdager eller helger, legg til ukedager og kopier listen eller last den ned som tekst.",
+      },
+      pl: {
+        name: "Generator listy dat",
+        description:
+          "Utwórz listę dat między dwiema datami według dni, tygodni lub miesięcy. Filtruj dni robocze lub weekendy, dodaj nazwy dni i skopiuj listę do arkusza albo pobierz jako tekst.",
+      },
+      pt: {
+        name: "Gerador de lista de datas",
+        description:
+          "Liste datas entre duas datas por dia, semana ou mês. Filtre dias úteis ou fins de semana, adicione os dias da semana e copie a lista ou descarregue-a em texto.",
+      },
+      ru: {
+        name: "Генератор списка дат",
+        description:
+          "Создайте список дат между двумя датами с шагом в днях, неделях или месяцах. Выберите будни или выходные, добавьте названия дней и скопируйте список в таблицу или скачайте его как текст.",
+      },
+      sv: {
+        name: "Datumlistegenerator",
+        description:
+          "Lista datum mellan två datum per dag, vecka eller månad. Filtrera på vardagar eller helger, lägg till veckodagar och kopiera listan eller ladda ner den som text.",
+      },
+      th: {
+        name: "เครื่องมือสร้างรายการวันที่",
+        description:
+          "แสดงวันที่ระหว่างสองวันเป็นรายวัน รายสัปดาห์ หรือรายเดือน กรองวันธรรมดาหรือวันสุดสัปดาห์ เพิ่มชื่อวัน แล้วคัดลอกลงสเปรดชีตหรือดาวน์โหลดเป็นข้อความ",
+      },
+      tr: {
+        name: "Tarih Listesi Oluşturucu",
+        description:
+          "İki tarih arasındaki tarihleri gün, hafta veya aya göre listeleyin. Hafta içini veya hafta sonunu filtreleyin, gün adlarını ekleyin ve listeyi bir e-tabloya kopyalayın ya da metin olarak indirin.",
+      },
+      vi: {
+        name: "Tạo danh sách ngày",
+        description:
+          "Liệt kê các ngày giữa hai ngày theo ngày, tuần hoặc tháng. Lọc ngày trong tuần hoặc cuối tuần, thêm tên thứ và sao chép vào bảng tính hoặc tải xuống dạng văn bản.",
+      },
+      "zh-CN": {
+        name: "日期列表生成器",
+        description:
+          "按天、周或月列出两个日期之间的日期。筛选工作日或周末，添加星期名称，然后复制到电子表格或下载为文本。",
+      },
+      "zh-TW": {
+        name: "日期清單產生器",
+        description:
+          "按天、週或月列出兩個日期之間的日期。篩選平日或週末、新增星期名稱，然後複製到試算表或下載為文字。",
+      },
+    },
+    relatedGroups: ["date-calculations"],
+    relatedTools: [
+      "business-days-calculator",
+      "random-date-generator",
+      "number-list-generator",
+      "rrule-tester",
+    ],
   },
   "day-of-year-calculator": {
     slug: "day-of-year-calculator",

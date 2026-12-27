@@ -1,0 +1,4 @@
+{
+  "name": "Generador de listas de fechas",
+  "description": "Enumera fechas entre dos fechas por día, semana o mes. Filtra días laborables o fines de semana, añade el día de la semana y copia la lista o descárgala como texto."
+}

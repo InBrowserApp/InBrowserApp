@@ -1639,6 +1639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "तारीख सूची जनरेटर",
+    slug: "date-list-generator",
+  },
+  {
+    category: "time",
     name: "साल का दिन कैलकुलेटर",
     slug: "day-of-year-calculator",
   },

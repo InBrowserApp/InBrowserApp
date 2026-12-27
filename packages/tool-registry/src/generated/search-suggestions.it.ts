@@ -1639,6 +1639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Generatore di elenchi di date",
+    slug: "date-list-generator",
+  },
+  {
+    category: "time",
     name: "Calcolatore del giorno dell’anno",
     slug: "day-of-year-calculator",
   },

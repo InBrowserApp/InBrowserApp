@@ -1639,6 +1639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "מחולל רשימת תאריכים",
+    slug: "date-list-generator",
+  },
+  {
+    category: "time",
     name: "מחשבון יום בשנה",
     slug: "day-of-year-calculator",
   },

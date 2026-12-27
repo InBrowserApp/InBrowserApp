@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di elenchi di date",
+  "description": "Elenca le date tra due estremi per giorno, settimana o mese. Filtra i giorni feriali o il fine settimana, aggiungi i giorni della settimana e copia o scarica l’elenco come testo."
+}

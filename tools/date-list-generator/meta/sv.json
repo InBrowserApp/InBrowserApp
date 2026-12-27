@@ -1,0 +1,4 @@
+{
+  "name": "Datumlistegenerator",
+  "description": "Lista datum mellan två datum per dag, vecka eller månad. Filtrera på vardagar eller helger, lägg till veckodagar och kopiera listan eller ladda ner den som text."
+}

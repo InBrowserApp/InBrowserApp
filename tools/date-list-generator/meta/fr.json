@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de liste de dates",
+  "description": "Listez les dates entre deux bornes par jour, semaine ou mois. Filtrez les jours ouvrés ou les week-ends, ajoutez les jours de la semaine et copiez la liste ou téléchargez-la en texte."
+}

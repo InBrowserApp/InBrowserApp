@@ -30086,6 +30086,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "date-list-generator",
+    language: "ar",
+  },
+  {
+    slug: "date-list-generator",
+    language: "de",
+  },
+  {
+    slug: "date-list-generator",
+    language: "en",
+  },
+  {
+    slug: "date-list-generator",
+    language: "es",
+  },
+  {
+    slug: "date-list-generator",
+    language: "fr",
+  },
+  {
+    slug: "date-list-generator",
+    language: "he",
+  },
+  {
+    slug: "date-list-generator",
+    language: "hi",
+  },
+  {
+    slug: "date-list-generator",
+    language: "id",
+  },
+  {
+    slug: "date-list-generator",
+    language: "it",
+  },
+  {
+    slug: "date-list-generator",
+    language: "ja",
+  },
+  {
+    slug: "date-list-generator",
+    language: "ko",
+  },
+  {
+    slug: "date-list-generator",
+    language: "ms",
+  },
+  {
+    slug: "date-list-generator",
+    language: "nl",
+  },
+  {
+    slug: "date-list-generator",
+    language: "no",
+  },
+  {
+    slug: "date-list-generator",
+    language: "pl",
+  },
+  {
+    slug: "date-list-generator",
+    language: "pt",
+  },
+  {
+    slug: "date-list-generator",
+    language: "ru",
+  },
+  {
+    slug: "date-list-generator",
+    language: "sv",
+  },
+  {
+    slug: "date-list-generator",
+    language: "th",
+  },
+  {
+    slug: "date-list-generator",
+    language: "tr",
+  },
+  {
+    slug: "date-list-generator",
+    language: "vi",
+  },
+  {
+    slug: "date-list-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "date-list-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "day-of-year-calculator",
     language: "ar",
   },
