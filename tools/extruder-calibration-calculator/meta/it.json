@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore calibrazione estrusore",
+  "description": "Calcola gli E-step per mm Marlin o la distanza di rotazione Klipper dal movimento misurato del filamento. Usa due letture di un segno o inserisci la lunghezza effettiva."
+}

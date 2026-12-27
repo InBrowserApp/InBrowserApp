@@ -1,0 +1,4 @@
+{
+  "name": "Ekstrüder Kalibrasyon Hesaplayıcı",
+  "description": "Ölçülen filament hareketinden Marlin mm başına E-adımlarını veya Klipper dönüş mesafesini hesaplayın. İki işaret ölçümü kullanın veya gerçek uzunluğu doğrudan girin."
+}

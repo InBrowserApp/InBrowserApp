@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ hiệu chuẩn bộ đùn",
+  "description": "Tính E-steps mỗi mm của Marlin hoặc rotation distance của Klipper từ quãng đường sợi đo được bằng hai số đo hoặc chiều dài thực tế."
+}

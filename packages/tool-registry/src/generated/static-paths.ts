@@ -41678,6 +41678,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "extruder-calibration-calculator",
+    language: "ar",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "de",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "en",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "es",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "fr",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "he",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "hi",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "id",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "it",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "ja",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "ko",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "ms",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "nl",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "no",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "pl",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "pt",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "ru",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "sv",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "th",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "tr",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "vi",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "extruder-calibration-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "fancy-text-generator",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Extruder-Kalibrierungsrechner",
+  "description": "Berechne Marlin E-Steps pro mm oder Klipper rotation_distance aus dem gemessenen Filamentvorschub. Verwende zwei Markierungsmessungen oder gib die tatsächliche Länge direkt ein."
+}

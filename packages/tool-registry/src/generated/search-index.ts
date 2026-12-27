@@ -59181,6 +59181,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "extruder-calibration-calculator",
+    category: "3d-cad",
+    icon: "cog",
+    tags: [
+      "extruder calibration",
+      "E-steps calculator",
+      "esteps per mm",
+      "Klipper rotation distance",
+      "Marlin M92",
+      "3D printer",
+      "extrusion calibration",
+      "filament feed",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معايرة الباثق",
+        description:
+          "احسب خطوات Marlin لكل مم أو مسافة دوران Klipper من حركة الخيط المقاسة باستخدام قراءتين للعلامة أو الطول الفعلي.",
+      },
+      de: {
+        name: "Extruder-Kalibrierungsrechner",
+        description:
+          "Berechne Marlin E-Steps pro mm oder Klipper rotation_distance aus dem gemessenen Filamentvorschub. Verwende zwei Markierungsmessungen oder gib die tatsächliche Länge direkt ein.",
+      },
+      en: {
+        name: "Extruder Calibration Calculator",
+        description:
+          "Calculate Marlin E-steps per mm or Klipper rotation distance from measured filament travel. Use two mark readings or enter the actual length directly.",
+      },
+      es: {
+        name: "Calculadora de calibración del extrusor",
+        description:
+          "Calcula los pasos E por mm de Marlin o la distancia de rotación de Klipper a partir del avance medido del filamento. Usa dos medidas de una marca o introduce la longitud real.",
+      },
+      fr: {
+        name: "Calculateur de calibration de l’extrudeur",
+        description:
+          "Calculez les E-steps par mm de Marlin ou la distance de rotation Klipper à partir du déplacement mesuré du filament. Utilisez deux mesures d’un repère ou la longueur réelle.",
+      },
+      he: {
+        name: "מחשבון כיול אקסטרודר",
+        description:
+          "חשבו צעדי E למ״מ ב־Marlin או מרחק סיבוב ב־Klipper לפי תנועת הפילמנט שנמדדה בשתי קריאות או כאורך ישיר.",
+      },
+      hi: {
+        name: "एक्सट्रूडर कैलिब्रेशन कैलकुलेटर",
+        description:
+          "मापी गई फिलामेंट चाल से Marlin E-steps प्रति mm या Klipper rotation distance निकालें। दो चिह्न रीडिंग या वास्तविक लंबाई लें।",
+      },
+      id: {
+        name: "Kalkulator Kalibrasi Ekstruder",
+        description:
+          "Hitung E-steps Marlin per mm atau rotation distance Klipper dari gerak filamen terukur melalui dua bacaan tanda atau panjang aktual.",
+      },
+      it: {
+        name: "Calcolatore calibrazione estrusore",
+        description:
+          "Calcola gli E-step per mm Marlin o la distanza di rotazione Klipper dal movimento misurato del filamento. Usa due letture di un segno o inserisci la lunghezza effettiva.",
+      },
+      ja: {
+        name: "エクストルーダー校正計算ツール",
+        description:
+          "フィラメントの実測送り量から、Marlinの1 mmあたりEステップ数またはKlipperのrotation distanceを計算します。印の2回の測定値または実際の長さを直接入力できます。",
+      },
+      ko: {
+        name: "익스트루더 보정 계산기",
+        description:
+          "측정한 필라멘트 이동량으로 Marlin의 mm당 E 스텝 또는 Klipper 회전 거리를 계산합니다. 두 번의 표시 측정값을 사용하거나 실제 길이를 직접 입력하세요.",
+      },
+      ms: {
+        name: "Kalkulator Penentukuran Penyemperit",
+        description:
+          "Kira E-steps Marlin setiap mm atau rotation distance Klipper daripada pergerakan filamen yang diukur menggunakan dua bacaan tanda atau panjang sebenar.",
+      },
+      nl: {
+        name: "Extruderkalibratie berekenen",
+        description:
+          "Bereken Marlin E-steps per mm of Klipper rotation_distance uit gemeten filamenttransport. Gebruik twee metingen van een markering of vul de werkelijke lengte direct in.",
+      },
+      no: {
+        name: "Kalkulator for ekstruderkalibrering",
+        description:
+          "Beregn Marlin E-steps per mm eller Klipper rotation_distance fra målt filamentmating. Bruk to målinger av et merke eller oppgi faktisk lengde direkte.",
+      },
+      pl: {
+        name: "Kalkulator kalibracji ekstrudera",
+        description:
+          "Oblicz E-steps na mm w Marlin lub odległość obrotu w Klipper na podstawie zmierzonego przesuwu filamentu. Użyj dwóch pomiarów znacznika lub wpisz rzeczywistą długość.",
+      },
+      pt: {
+        name: "Calculadora de calibração do extrusor",
+        description:
+          "Calcule os E-steps por mm do Marlin ou a distância de rotação do Klipper pelo deslocamento medido do filamento. Use duas leituras de uma marca ou informe o comprimento real.",
+      },
+      ru: {
+        name: "Калькулятор калибровки экструдера",
+        description:
+          "Рассчитайте E-steps на мм для Marlin или расстояние вращения Klipper по измеренной подаче филамента. Используйте два замера метки или введите фактическую длину.",
+      },
+      sv: {
+        name: "Kalkylator för extruderkalibrering",
+        description:
+          "Beräkna Marlin E-steps per mm eller Klipper rotation_distance från uppmätt filamentmatning. Använd två mätningar av ett märke eller ange faktisk längd direkt.",
+      },
+      th: {
+        name: "เครื่องคำนวณปรับเทียบเอ็กซ์ทรูเดอร์",
+        description:
+          "คำนวณ E-steps ต่อ mm ของ Marlin หรือ rotation distance ของ Klipper จากระยะเส้นพลาสติกที่วัดด้วยสองค่าหรือป้อนระยะจริง",
+      },
+      tr: {
+        name: "Ekstrüder Kalibrasyon Hesaplayıcı",
+        description:
+          "Ölçülen filament hareketinden Marlin mm başına E-adımlarını veya Klipper dönüş mesafesini hesaplayın. İki işaret ölçümü kullanın veya gerçek uzunluğu doğrudan girin.",
+      },
+      vi: {
+        name: "Công cụ hiệu chuẩn bộ đùn",
+        description:
+          "Tính E-steps mỗi mm của Marlin hoặc rotation distance của Klipper từ quãng đường sợi đo được bằng hai số đo hoặc chiều dài thực tế.",
+      },
+      "zh-CN": {
+        name: "挤出机校准计算器",
+        description:
+          "根据实测耗材进给长度计算 Marlin 每毫米 E 步数或 Klipper 旋转距离。可使用两次标记读数或直接输入实际长度。",
+      },
+      "zh-TW": {
+        name: "擠出機校正計算機",
+        description:
+          "根據實測耗材進料長度計算 Marlin 每毫米 E 步數或 Klipper 旋轉距離。可使用兩次標記讀數或直接輸入實際長度。",
+      },
+    },
+  },
+  {
     slug: "fancy-text-generator",
     category: "text",
     icon: "sparkles",

@@ -600,6 +600,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/exposure-triangle-practice/page"),
   "extract-pdf-attachments": () => import("@tool/extract-pdf-attachments/page"),
   "extract-pdf-tables": () => import("@tool/extract-pdf-tables/page"),
+  "extruder-calibration-calculator": () =>
+    import("@tool/extruder-calibration-calculator/page"),
   "fancy-text-generator": () => import("@tool/fancy-text-generator/page"),
   "fatturapa-xml-viewer": () => import("@tool/fatturapa-xml-viewer/page"),
   "favicon-assets-generator": () =>

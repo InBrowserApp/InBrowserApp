@@ -2268,6 +2268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "extract-pdf-tables",
   },
   {
+    category: "3d-cad",
+    name: "挤出机校准计算器",
+    slug: "extruder-calibration-calculator",
+  },
+  {
     category: "text",
     name: "花体字生成器",
     slug: "fancy-text-generator",

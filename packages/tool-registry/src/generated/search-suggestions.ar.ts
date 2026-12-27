@@ -2268,6 +2268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "extract-pdf-tables",
   },
   {
+    category: "3d-cad",
+    name: "حاسبة معايرة الباثق",
+    slug: "extruder-calibration-calculator",
+  },
+  {
     category: "text",
     name: "مولّد النص المزخرف",
     slug: "fancy-text-generator",

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de calibración del extrusor",
+  "description": "Calcula los pasos E por mm de Marlin o la distancia de rotación de Klipper a partir del avance medido del filamento. Usa dos medidas de una marca o introduce la longitud real."
+}

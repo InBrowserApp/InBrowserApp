@@ -2268,6 +2268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "extract-pdf-tables",
   },
   {
+    category: "3d-cad",
+    name: "एक्सट्रूडर कैलिब्रेशन कैलकुलेटर",
+    slug: "extruder-calibration-calculator",
+  },
+  {
     category: "text",
     name: "फैंसी टेक्स्ट जनरेटर",
     slug: "fancy-text-generator",
