@@ -60,7 +60,7 @@ test("handles decimal commas and full-width digits and rejects invalid AC inputs
       "de"
     ).result?.value
   ).toBe("3,14159265")
-  for (const frequency of ["0", "-3", "4x", "1e4", "1234567890123456"]) {
+  for (const frequency of ["0", "-3", "4x", "1e999", "1234567890123456"]) {
     expect(
       calculate(
         "capacitance",
@@ -80,6 +80,49 @@ test("handles decimal commas and full-width digits and rejects invalid AC inputs
       "en"
     ).result
   ).toBeUndefined()
+})
+test("accepts grouped examples and reuses scientific results for inverse calculations", () => {
+  for (const lang of ["fr", "sv", "pl", "no", "ru"]) {
+    const reactance = "1 591,55"
+    expect(
+      calculate(
+        "capacitance",
+        "frequency",
+        { ...example, reactance },
+        defaults,
+        lang
+      ).result?.value
+    ).toBe("0,999999642")
+    expect(
+      calculate(
+        "capacitance",
+        "frequency",
+        { ...example, reactance: "1 59,55" },
+        defaults,
+        lang
+      ).invalid
+    ).toEqual(["reactance"])
+  }
+  const selected = { ...defaults, capacitance: "pF" }
+  for (const lang of ["en", "sv", "ar", "fr"]) {
+    const reactance = calculate(
+      "capacitance",
+      "reactance",
+      { ...example, frequency: "1E-7" },
+      selected,
+      lang
+    ).result!.value
+    expect(reactance).toBe("1.59154943E13")
+    expect(
+      calculate(
+        "capacitance",
+        "frequency",
+        { ...example, reactance },
+        selected,
+        lang
+      ).result?.value
+    ).toBe("1E-7")
+  }
 })
 test("keeps input units independent of result units and clears stale results", async () => {
   const write = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()

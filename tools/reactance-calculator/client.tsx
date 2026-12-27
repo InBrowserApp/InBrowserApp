@@ -48,20 +48,15 @@ export default function ReactanceCalculator({
   const empty = known.every((k) => !input[k])
   const capacitor = component === "capacitance"
   const phase = capacitor ? m.leads : m.lags
+  function copyLine(k: Field, value: string) {
+    return m[k] + " · \u2066" + value + " " + selected[k] + "\u2069"
+  }
   const copy = result
     ? [
         capacitor ? m.capacitor : m.inductor,
-        ...known.map(
-          (k) =>
-            m[k] + " · \u2066" + input[k].trim() + " " + chosen[k] + "\u2069"
-        ),
+        ...known.map((k) => copyLine(k, input[k].trim())),
         result.formula,
-        m[target] +
-          " · \u2066" +
-          result.value +
-          " " +
-          outputs[target] +
-          "\u2069",
+        copyLine(target, result.value),
         result.impedance,
         phase,
       ].join("\n")

@@ -27,10 +27,12 @@ export const defaults: Values = {
 
 function format(value: Decimal, lang: string) {
   const rounded = value.toSignificantDigits(9)
+  // The shared parser accepts ungrouped E notation in every locale.
+  if (rounded.e < -5 || rounded.e >= 10)
+    return rounded.toExponential().replace(/e\+?/, "E")
   return rounded.toNumber().toLocaleString(lang, {
     maximumSignificantDigits: 9,
     useGrouping: false,
-    notation: rounded.e < -5 || rounded.e >= 10 ? "scientific" : "standard",
   })
 }
 
@@ -46,15 +48,20 @@ export function calculate(
   const known = fields.filter((k) => k !== target)
   const invalid: Field[] = []
   const factor = (k: Field) => units[k][selected[k]]!
+  const group = new Intl.NumberFormat(lang)
+    .formatToParts(100000)
+    .find((p) => p.type === "group")!.value
   function read(k: Field) {
     const text = input[k]
       .trim()
       .replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
-    const parsed = parseDecimalText(text, lang)
+    const parsed = parseDecimalText(
+      group.trim() ? text : text.replace(/[ \u00a0\u202f]/g, group),
+      lang
+    )
     if (parsed.kind === "empty") return
     if (
       parsed.kind === "valid" &&
-      !/e/i.test(parsed.value) &&
       parsed.value.replace(/\D/g, "").length <= 15
     ) {
       const value = new D(parsed.value)
