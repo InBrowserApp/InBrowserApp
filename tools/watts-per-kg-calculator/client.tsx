@@ -35,7 +35,6 @@ export default function WattsPerKgCalculator({
     unit,
     lang
   )
-  const invalid = Object.values(errors).some(Boolean)
   const rows: [string, string][] = []
   if (ratio) rows.push([m.ratio, format(ratio, lang) + " W/kg"])
   if (required) rows.push([m.required, format(required, lang) + " W"])
@@ -44,21 +43,17 @@ export default function WattsPerKgCalculator({
       gap.isZero() ? m.met : gap.gt(0) ? m.below : m.above,
       format(gap.abs(), lang) + " W",
     ])
-  const summary =
-    !invalid && rows.length
-      ? [
-          m.weight + ": " + input.weight.trim() + " " + input.unit,
-          ...(ratio ? [m.power + ": " + input.power.trim() + " W"] : []),
-          ...(required
-            ? [input.target.trim() + " W/kg → " + format(required, lang) + " W"]
-            : []),
-          ...rows
-            .filter(([key]) => key !== m.required)
-            .map(([key, value]) => key + ": " + value),
-        ].join("\n")
-      : ""
+  const summary = rows.length
+    ? [
+        m.weight + ": " + displayWeight.trim() + " " + unit,
+        ...(ratio ? [m.power + ": " + input.power.trim() + " W"] : []),
+        ...(required ? [input.target.trim() + " W/kg"] : []),
+        ...rows.map(([label, value]) => label + ": " + value),
+      ].join("\n")
+    : ""
   function field(key: "weight" | "power" | "target", hint?: string) {
     const name = id + key
+    const sample = key === "target" ? 3.5 : key === "power" ? 250.5 : 75.5
     return (
       <div className="grid min-w-0 gap-1.5">
         <label htmlFor={name} className="text-sm font-medium">
@@ -82,7 +77,7 @@ export default function WattsPerKgCalculator({
             onChange={(e) =>
               setInput({
                 ...input,
-                [key]: e.target.value,
+                [key]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
                 unit: key === "weight" ? unit : input.unit,
               })
             }
@@ -109,7 +104,8 @@ export default function WattsPerKgCalculator({
             role="alert"
             className="text-sm text-destructive"
           >
-            {m[`${key}Error`]}
+            <span>{m[`${key}Error`]}</span>{" "}
+            <bdi dir="ltr">({sample.toLocaleString(lang)})</bdi>
           </p>
         ) : (
           hint && (

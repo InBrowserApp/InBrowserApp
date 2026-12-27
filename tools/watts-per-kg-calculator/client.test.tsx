@@ -31,7 +31,8 @@ test("supports localized decimals, rejects invalid fields independently", () => 
   )
   expect(r.ratio?.isZero()).toBe(true)
   expect(r.required?.toString()).toBe("262.5")
-  for (const bad of ["-1", "2e7", "12345678901234567", "oops"]) {
+  const tiny = "0.00000000000000001"
+  for (const bad of ["-1", "2e7", "12345678901234567", tiny, "oops"]) {
     expect(
       calculate(
         { weight: bad, unit: "lb", power: bad, target: bad },
@@ -65,9 +66,13 @@ test("converts only the displayed weight and handles both directions", () => {
   shown("262.5 W")
   edit(m.target, "0")
   shown(m.targetError)
+  edit(m.target, "3.500000000000000")
+  shown("262.5 W")
   edit(m.target, "")
   edit(m.power, "300")
   shown("4 W/kg")
+  edit(m.target, "bad")
+  expect(button(m.copy)).toHaveProperty("disabled", false)
   edit(m.weight, "0")
   shown(m.weightError)
   edit(m.power, "-20")

@@ -13,15 +13,16 @@ export type Inputs = {
 
 function read(raw: string, lang: string, zero = false) {
   const text = raw.trim()
-  if (text.length > 16 || /e/i.test(text)) return
+  if (/e/i.test(text)) return
   const parsed = parseDecimalText(text, lang, { allowGrouping: false })
   if (parsed.kind !== "valid") return
   const value = new D(parsed.value)
+  if (value.precision(true) > 16 || value.decimalPlaces() > 16) return
   return value.gt(0) || (zero && value.isZero()) ? value.abs() : undefined
 }
 
-export function format(n: Decimal, lang: string, places = 2) {
-  const rounded = n.toDecimalPlaces(places).toSignificantDigits(15)
+export function format(n: Decimal, lang: string) {
+  const rounded = n.toDecimalPlaces(2).toSignificantDigits(15)
   const value =
     !n.isZero() && rounded.isZero() ? n.toSignificantDigits(3) : rounded
   const text = value
