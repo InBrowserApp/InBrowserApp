@@ -6,7 +6,7 @@ Użyj częstotliwości nagrania liczonych klatek. Film nagrany przy 120 fps i od
 
 ## Oblicz wysokość z czasu lotu
 
-Jeśli mata kontaktowa pokazuje 500 ms, wybierz czas lotu i wpisz tę wartość w milisekundach. Dla czasu `t` w sekundach, grawitacji `g = 9.80665 m/s²` oraz równego czasu wznoszenia i opadania pionowa prędkość wybicia to `gt/2`. Wzniesienie środka masy od wybicia do szczytu to `h = gt²/8`. Całą trajektorię pokazuje [ruch pocisku](../projectile-motion-calculator/).
+Jeśli mata kontaktowa pokazuje 500 ms, wybierz czas lotu i wpisz tę wartość w milisekundach. Dla czasu `t` w sekundach, grawitacji `g = 9,80665 m/s²` oraz równego czasu wznoszenia i opadania pionowa prędkość wybicia to `gt/2`. Wzniesienie środka masy od wybicia do szczytu to `h = gt²/8`. Całą trajektorię pokazuje [ruch pocisku](../projectile-motion-calculator/).
 
 Lądowanie ze środkiem masy niżej niż przy wybiciu może zawyżyć wynik. Porównuj wyskoki w podobnych warunkach. Ląduj naturalnie i bezpiecznie.
 

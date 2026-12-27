@@ -6,7 +6,7 @@ Use a taxa de captura dos quadros contados. Um vídeo gravado a 120 fps e reprod
 
 ## Calcule a altura pelo tempo de voo
 
-Se um tapete de contato indicar 500 ms, selecione tempo de voo e insira esse valor em milissegundos. Com o tempo `t` em segundos, a gravidade `g = 9.80665 m/s²` e tempos iguais de subida e descida, a velocidade vertical na decolagem é `gt/2`. A elevação do centro de massa da decolagem até o ponto mais alto é `h = gt²/8`. Consulte o [movimento de projéteis](../projectile-motion-calculator/) para ver a trajetória completa.
+Se um tapete de contato indicar 500 ms, selecione tempo de voo e insira esse valor em milissegundos. Com o tempo `t` em segundos, a gravidade `g = 9,80665 m/s²` e tempos iguais de subida e descida, a velocidade vertical na decolagem é `gt/2`. A elevação do centro de massa da decolagem até o ponto mais alto é `h = gt²/8`. Consulte o [movimento de projéteis](../projectile-motion-calculator/) para ver a trajetória completa.
 
 Aterrissar com o centro de massa mais baixo que na decolagem pode superestimar o resultado. Compare saltos registrados em condições semelhantes. Aterrisse de forma natural e segura.
 

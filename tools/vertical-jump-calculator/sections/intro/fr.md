@@ -6,7 +6,7 @@ Utilisez la fréquence de capture des images comptées. Un clip enregistré à 1
 
 ## Calculer la hauteur à partir du temps de vol
 
-Si un tapis de contact indique 500 ms, choisissez le temps de vol et saisissez cette valeur en millisecondes. Avec le temps `t` en secondes, la pesanteur `g = 9.80665 m/s²` et des durées de montée et de descente égales, la vitesse verticale au décollage est `gt/2`. L’élévation du centre de masse entre le décollage et le sommet est `h = gt²/8`. Consultez le [mouvement d’un projectile](../projectile-motion-calculator/) pour la trajectoire complète.
+Si un tapis de contact indique 500 ms, choisissez le temps de vol et saisissez cette valeur en millisecondes. Avec le temps `t` en secondes, la pesanteur `g = 9,80665 m/s²` et des durées de montée et de descente égales, la vitesse verticale au décollage est `gt/2`. L’élévation du centre de masse entre le décollage et le sommet est `h = gt²/8`. Consultez le [mouvement d’un projectile](../projectile-motion-calculator/) pour la trajectoire complète.
 
 Atterrir avec un centre de masse plus bas qu’au décollage peut surestimer le résultat. Comparez des sauts enregistrés dans des conditions similaires. Atterrissez naturellement et en sécurité.
 

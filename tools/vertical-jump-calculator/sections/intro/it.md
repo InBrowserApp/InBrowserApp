@@ -6,7 +6,7 @@ Usa la frequenza di acquisizione dei fotogrammi contati. Un filmato registrato a
 
 ## Calcolare l’altezza dal tempo di volo
 
-Se una pedana di contatto indica 500 ms, seleziona il tempo di volo e inserisci quel valore in millisecondi. Con il tempo `t` in secondi, la gravità `g = 9.80665 m/s²` e tempi di salita e discesa uguali, la velocità verticale allo stacco è `gt/2`. L’innalzamento del centro di massa dallo stacco al punto più alto è `h = gt²/8`. Consulta il [moto del proiettile](../projectile-motion-calculator/) per la traiettoria completa.
+Se una pedana di contatto indica 500 ms, seleziona il tempo di volo e inserisci quel valore in millisecondi. Con il tempo `t` in secondi, la gravità `g = 9,80665 m/s²` e tempi di salita e discesa uguali, la velocità verticale allo stacco è `gt/2`. L’innalzamento del centro di massa dallo stacco al punto più alto è `h = gt²/8`. Consulta il [moto del proiettile](../projectile-motion-calculator/) per la traiettoria completa.
 
 Atterrare con il centro di massa più basso rispetto allo stacco può sovrastimare il risultato. Confronta salti registrati in condizioni simili. Atterra in modo naturale e sicuro.
 

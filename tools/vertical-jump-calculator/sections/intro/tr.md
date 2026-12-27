@@ -6,7 +6,7 @@ Saydığınız karelerin çekim hızını kullanın. 120 fps’de kaydedilip 30 
 
 ## Havada kalma süresinden yüksekliği hesaplayın
 
-Bir temas matı 500 ms gösteriyorsa havada kalma süresini seçip değeri milisaniye cinsinden girin. Saniye cinsinden süre `t`, yerçekimi `g = 9.80665 m/s²` ve eşit yükseliş ve iniş süreleriyle dikey kalkış hızı `gt/2` olur. Kütle merkezinin kalkıştan en yüksek noktaya yükselişi `h = gt²/8` olur. Tam yörünge için [eğik atışa](../projectile-motion-calculator/) bakın.
+Bir temas matı 500 ms gösteriyorsa havada kalma süresini seçip değeri milisaniye cinsinden girin. Saniye cinsinden süre `t`, yerçekimi `g = 9,80665 m/s²` ve eşit yükseliş ve iniş süreleriyle dikey kalkış hızı `gt/2` olur. Kütle merkezinin kalkıştan en yüksek noktaya yükselişi `h = gt²/8` olur. Tam yörünge için [eğik atışa](../projectile-motion-calculator/) bakın.
 
 Kütle merkezinin inişte kalkıştakinden daha alçakta olması tahmini şişirebilir. Benzer koşullarda kaydedilmiş sıçramaları karşılaştırın. Doğal ve güvenli şekilde inin.
 

@@ -6,7 +6,7 @@ Gebruik de opnamesnelheid van de getelde frames. Een clip opgenomen bij 120 fps 
 
 ## Hoogte uit vliegtijd berekenen
 
-Geeft een contactmat 500 ms aan, kies dan vliegtijd en vul die waarde in milliseconden in. Met tijd `t` in seconden, zwaartekracht `g = 9.80665 m/s²` en gelijke stijg- en daaltijd is de verticale afzetsnelheid `gt/2`. De stijging van het zwaartepunt van afzet tot hoogste punt is `h = gt²/8`. Zie [worpbeweging](../projectile-motion-calculator/) voor de volledige baan.
+Geeft een contactmat 500 ms aan, kies dan vliegtijd en vul die waarde in milliseconden in. Met tijd `t` in seconden, zwaartekracht `g = 9,80665 m/s²` en gelijke stijg- en daaltijd is de verticale afzetsnelheid `gt/2`. De stijging van het zwaartepunt van afzet tot hoogste punt is `h = gt²/8`. Zie [worpbeweging](../projectile-motion-calculator/) voor de volledige baan.
 
 Landen met een lager zwaartepunt dan bij de afzet kan de schatting verhogen. Vergelijk sprongen onder vergelijkbare omstandigheden. Land natuurlijk en veilig.
 

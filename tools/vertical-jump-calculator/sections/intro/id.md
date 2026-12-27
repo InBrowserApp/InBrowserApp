@@ -6,7 +6,7 @@ Gunakan laju perekaman untuk frame yang dihitung. Klip yang direkam pada 120 fps
 
 ## Hitung tinggi dari waktu melayang
 
-Jika matras kontak menunjukkan 500 ms, pilih waktu melayang dan masukkan nilainya dalam milidetik. Dengan waktu `t` dalam detik, gravitasi `g = 9.80665 m/s²`, serta waktu naik dan turun yang sama, kecepatan vertikal saat lepas adalah `gt/2`. Kenaikan pusat massa dari lepas hingga puncak adalah `h = gt²/8`. Lihat [gerak peluru](../projectile-motion-calculator/) untuk lintasan lengkap.
+Jika matras kontak menunjukkan 500 ms, pilih waktu melayang dan masukkan nilainya dalam milidetik. Dengan waktu `t` dalam detik, gravitasi `g = 9,80665 m/s²`, serta waktu naik dan turun yang sama, kecepatan vertikal saat lepas adalah `gt/2`. Kenaikan pusat massa dari lepas hingga puncak adalah `h = gt²/8`. Lihat [gerak peluru](../projectile-motion-calculator/) untuk lintasan lengkap.
 
 Mendarat dengan pusat massa lebih rendah daripada saat lepas dapat memperbesar perkiraan. Bandingkan lompatan yang direkam dalam kondisi serupa. Mendaratlah secara alami dan aman.
 

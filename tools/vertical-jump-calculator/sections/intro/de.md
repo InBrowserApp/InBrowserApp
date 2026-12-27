@@ -6,7 +6,7 @@ Verwende die Aufnahmerate der gezählten Bilder. Ein mit 120 fps aufgenommener u
 
 ## Höhe aus der Flugzeit berechnen
 
-Meldet eine Kontaktmatte 500 ms, wähle Flugzeit und gib diesen Wert in Millisekunden ein. Mit Zeit `t` in Sekunden, Schwerebeschleunigung `g = 9.80665 m/s²` und gleicher Auf- und Abstiegszeit ist die vertikale Absprunggeschwindigkeit `gt/2`. Der Anstieg des Schwerpunkts vom Absprung bis zum Scheitelpunkt ist `h = gt²/8`. Siehe [Wurfbewegung](../projectile-motion-calculator/) für die gesamte Flugbahn.
+Meldet eine Kontaktmatte 500 ms, wähle Flugzeit und gib diesen Wert in Millisekunden ein. Mit Zeit `t` in Sekunden, Schwerebeschleunigung `g = 9,80665 m/s²` und gleicher Auf- und Abstiegszeit ist die vertikale Absprunggeschwindigkeit `gt/2`. Der Anstieg des Schwerpunkts vom Absprung bis zum Scheitelpunkt ist `h = gt²/8`. Siehe [Wurfbewegung](../projectile-motion-calculator/) für die gesamte Flugbahn.
 
 Eine Landung mit tieferem Schwerpunkt als beim Absprung kann die Schätzung erhöhen. Vergleiche Sprünge unter ähnlichen Bedingungen. Lande natürlich und sicher.
 

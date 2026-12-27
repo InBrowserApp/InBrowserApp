@@ -6,7 +6,7 @@ Bruk opptaksfrekvensen for bildene du telte. Et klipp tatt opp med 120 fps og sp
 
 ## Beregn høyde fra svevetid
 
-Hvis en kontaktmatte viser 500 ms, velg svevetid og skriv inn verdien i millisekunder. Med tiden `t` i sekunder, tyngdeakselerasjon `g = 9.80665 m/s²` og lik opp- og nedstigningstid er vertikal satsfart `gt/2`. Tyngdepunktets stigning fra sats til toppunkt er `h = gt²/8`. Se [skrått kast](../projectile-motion-calculator/) for hele banen.
+Hvis en kontaktmatte viser 500 ms, velg svevetid og skriv inn verdien i millisekunder. Med tiden `t` i sekunder, tyngdeakselerasjon `g = 9,80665 m/s²` og lik opp- og nedstigningstid er vertikal satsfart `gt/2`. Tyngdepunktets stigning fra sats til toppunkt er `h = gt²/8`. Se [skrått kast](../projectile-motion-calculator/) for hele banen.
 
 Landing med lavere tyngdepunkt enn ved sats kan øke anslaget. Sammenlign hopp under like forhold. Land naturlig og trygt.
 

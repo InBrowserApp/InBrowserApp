@@ -6,7 +6,7 @@ Usa la frecuencia de captura de los fotogramas contados. Un clip grabado a 120 f
 
 ## Calcular la altura a partir del tiempo de vuelo
 
-Si una plataforma de contacto indica 500 ms, selecciona tiempo de vuelo e introduce ese valor en milisegundos. Con tiempo `t` en segundos, gravedad `g = 9.80665 m/s²` y tiempos iguales de subida y bajada, la velocidad vertical de despegue es `gt/2`. La elevación del centro de masas desde el despegue hasta el punto más alto es `h = gt²/8`. Consulta el [movimiento de proyectiles](../projectile-motion-calculator/) para ver la trayectoria completa.
+Si una plataforma de contacto indica 500 ms, selecciona tiempo de vuelo e introduce ese valor en milisegundos. Con tiempo `t` en segundos, gravedad `g = 9,80665 m/s²` y tiempos iguales de subida y bajada, la velocidad vertical de despegue es `gt/2`. La elevación del centro de masas desde el despegue hasta el punto más alto es `h = gt²/8`. Consulta el [movimiento de proyectiles](../projectile-motion-calculator/) para ver la trayectoria completa.
 
 Aterrizar con el centro de masas más bajo que al despegar puede inflar la estimación. Compara saltos grabados en condiciones similares. Aterriza de forma natural y segura.
 

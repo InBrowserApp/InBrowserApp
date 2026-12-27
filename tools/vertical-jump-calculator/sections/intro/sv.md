@@ -6,7 +6,7 @@ Använd inspelningsfrekvensen för rutorna du räknade. Ett klipp inspelat med 1
 
 ## Beräkna höjd från flygtid
 
-Om en kontaktmatta visar 500 ms, välj flygtid och ange värdet i millisekunder. Med tiden `t` i sekunder, tyngdacceleration `g = 9.80665 m/s²` och lika lång upp- och nedfärd är den vertikala starthastigheten `gt/2`. Tyngdpunktens stigning från upphopp till topp är `h = gt²/8`. Se [kaströrelse](../projectile-motion-calculator/) för hela banan.
+Om en kontaktmatta visar 500 ms, välj flygtid och ange värdet i millisekunder. Med tiden `t` i sekunder, tyngdacceleration `g = 9,80665 m/s²` och lika lång upp- och nedfärd är den vertikala starthastigheten `gt/2`. Tyngdpunktens stigning från upphopp till topp är `h = gt²/8`. Se [kaströrelse](../projectile-motion-calculator/) för hela banan.
 
 Landning med lägre tyngdpunkt än vid upphopp kan höja uppskattningen. Jämför hopp under liknande förhållanden. Landa naturligt och säkert.
 

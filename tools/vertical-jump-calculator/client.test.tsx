@@ -31,7 +31,11 @@ test("reach difference in cm and inches without inferring timing", () => {
   expect(solve("reach").result?.cm).toBe(55)
   expect(
     solve("reach", { unit: "in", standing: "90", jump: "110" }).result
-  ).toMatchObject({ cm: 50.8, inches: 20, seconds: undefined })
+  ).toMatchObject({
+    cm: expect.closeTo(50.8, 10),
+    inches: expect.closeTo(20, 10),
+    seconds: undefined,
+  })
 })
 test("only checks active measurements, handles empty and extreme values", () => {
   for (const start of [
@@ -68,11 +72,19 @@ test("switches methods without losing measurements and resets focus", () => {
   screen.getByText(/44.13 cm/)
   change(m.method, "time")
   change(m.timeUnit, "s")
-  change(m.time, "0.5")
+  expect(screen.getByLabelText(m.time + " (s)")).toHaveProperty("value", "0.5")
+  change(m.timeUnit, "ms")
+  expect(screen.getByLabelText(m.time + " (ms)")).toHaveProperty("value", "500")
   screen.getByText("30.65 cm · 12.07 in")
   change(m.method, "reach")
   change(m.unit, "in")
-  screen.getByText("139.7 cm · 55 in")
+  screen.getByText("55 cm · 21.65 in")
+  change(m.unit, "cm")
+  expect(screen.getByLabelText(m.standing + " (cm)")).toHaveProperty(
+    "value",
+    "230"
+  )
+  expect(screen.getByLabelText(m.jump + " (cm)")).toHaveProperty("value", "285")
   change(m.method, "frames")
   screen.getByText(/44.13 cm/)
   fireEvent.click(screen.getByText(m.reset))
@@ -98,4 +110,21 @@ test("isolates RTL measurements on copy", async () => {
   fireEvent.click(screen.getByText(m.copy))
   await screen.findByText(m.copied)
   expect(writeText.mock.calls[0]![0]).toContain("\u206629.63–31.68 cm\u2069")
+})
+
+test("keeps reach precision and leaves unfinished fields editable", () => {
+  render(<Client lang="fr" messages={m} />)
+  change(m.method, "reach")
+  change(m.standing + " (cm)", "225,75")
+  change(m.jump + " (cm)", "")
+  change(m.unit, "in")
+  expect(screen.getByLabelText(m.jump + " (in)")).toHaveProperty("value", "")
+  change(m.jump + " (in)", "100")
+  screen.getByText(/28,25 cm/)
+  change(m.unit, "cm")
+  expect(screen.getByLabelText(m.standing + " (cm)")).toHaveProperty(
+    "value",
+    "225,75"
+  )
+  expect(screen.getByLabelText(m.jump + " (cm)")).toHaveProperty("value", "254")
 })

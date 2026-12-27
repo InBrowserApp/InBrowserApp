@@ -6,6 +6,8 @@ import { Label } from "@workspace/ui/components/ui/label"
 import { RotateCcw } from "@workspace/ui/icons"
 import {
   calculate,
+  changeUnit,
+  displayInput,
   fields,
   initial,
   type Method,
@@ -45,21 +47,17 @@ export default function VerticalJumpCalculator({
       label: m.height,
       text: r ? fmt(r.cm) + " cm · " + fmt(r.inches) + " in" : "",
     },
-    ...(method === "reach"
-      ? []
-      : [
-          { label: m.time, text: r?.seconds ? fmt(r.seconds, 4) + " s" : "" },
-          { label: m.speed, text: r?.speed ? fmt(r.speed, 3) + " m/s" : "" },
-        ]),
-    ...(method === "frames"
-      ? [
-          {
-            label: m.range,
-            text: r?.range ? r.range.map((n) => fmt(n)).join("–") + " cm" : "",
-          },
-        ]
-      : []),
   ]
+  if (method !== "reach")
+    rows.push(
+      { label: m.time, text: r?.seconds ? fmt(r.seconds, 4) + " s" : "" },
+      { label: m.speed, text: r?.speed ? fmt(r.speed, 3) + " m/s" : "" }
+    )
+  if (method === "frames")
+    rows.push({
+      label: m.range,
+      text: r?.range ? r.range.map((n) => fmt(n)).join("–") + " cm" : "",
+    })
   const copy = r
     ? [
         m[method],
@@ -78,7 +76,7 @@ export default function VerticalJumpCalculator({
         className={selectClass + " w-20"}
         aria-label={m[k]}
         value={input[k]}
-        onChange={(e) => setInput({ ...input, [k]: e.target.value })}
+        onChange={(e) => setInput(changeUnit(input, k, e.target.value, lang))}
       >
         {(k === "unit" ? ["cm", "in"] : ["ms", "s"]).map((u) => (
           <option key={u}>{u}</option>
@@ -92,6 +90,7 @@ export default function VerticalJumpCalculator({
       <div key={k} className="grid min-w-0 gap-1.5">
         <Label htmlFor={id + k}>
           {m[k]}
+          {k === "time" && <span className="sr-only"> ({input.timeUnit})</span>}
           {method === "reach" && " (" + input.unit + ")"}
         </Label>
         <div className="flex min-w-0 gap-2">
@@ -106,7 +105,7 @@ export default function VerticalJumpCalculator({
             aria-describedby={
               error ? id + k + "error" : k === "fps" ? id + "hint" : undefined
             }
-            value={input[k]}
+            value={displayInput(input, k, lang)}
             onChange={(e) =>
               setInput({
                 ...input,

@@ -6,7 +6,7 @@ Dùng tốc độ ghi của các khung hình đã đếm. Video quay 120 fps và
 
 ## Tính chiều cao từ thời gian bay
 
-Nếu thảm tiếp xúc báo 500 ms, chọn thời gian bay và nhập giá trị theo mili giây. Với thời gian `t` tính bằng giây, gia tốc trọng trường `g = 9.80665 m/s²` và thời gian lên xuống bằng nhau, vận tốc thẳng đứng khi bật là `gt/2`. Độ cao trọng tâm tăng từ lúc bật đến đỉnh là `h = gt²/8`. Xem toàn bộ quỹ đạo tại [chuyển động ném](../projectile-motion-calculator/).
+Nếu thảm tiếp xúc báo 500 ms, chọn thời gian bay và nhập giá trị theo mili giây. Với thời gian `t` tính bằng giây, gia tốc trọng trường `g = 9,80665 m/s²` và thời gian lên xuống bằng nhau, vận tốc thẳng đứng khi bật là `gt/2`. Độ cao trọng tâm tăng từ lúc bật đến đỉnh là `h = gt²/8`. Xem toàn bộ quỹ đạo tại [chuyển động ném](../projectile-motion-calculator/).
 
 Tiếp đất với trọng tâm thấp hơn lúc bật có thể làm ước tính cao hơn thực tế. Hãy so sánh các lần nhảy ghi trong điều kiện tương tự, tiếp đất tự nhiên và an toàn.
 
