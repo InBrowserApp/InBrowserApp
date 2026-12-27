@@ -1,0 +1,13 @@
+{
+  "original": "Halaman asli",
+  "target": "Kertas tujuan",
+  "swap": "Tukar ukuran",
+  "scale": "Skala cetak agar muat",
+  "scaled": "Halaman berskala",
+  "compare": "Bandingkan ukuran",
+  "preview": "Pratinjau hasil",
+  "hint": "Mengasumsikan cetak tanpa tepi. Bulatkan ke bawah jika printer hanya menerima persentase bulat.",
+  "copy": "Salin perbandingan",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

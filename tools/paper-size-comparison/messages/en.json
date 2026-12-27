@@ -1,0 +1,13 @@
+{
+  "original": "Original page",
+  "target": "Target paper",
+  "swap": "Swap sizes",
+  "scale": "Print scale to fit",
+  "scaled": "Scaled page",
+  "compare": "Compare sizes",
+  "preview": "Preview fit",
+  "hint": "Assumes edge-to-edge printing. Round down if your printer accepts only whole percentages.",
+  "copy": "Copy comparison",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

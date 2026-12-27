@@ -89978,6 +89978,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "paper-size-comparison",
+    language: "ar",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "de",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "en",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "es",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "fr",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "he",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "hi",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "id",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "it",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "ja",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "ko",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "ms",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "nl",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "no",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "pl",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "pt",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "ru",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "sv",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "th",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "tr",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "vi",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "zh-CN",
+  },
+  {
+    slug: "paper-size-comparison",
+    language: "zh-TW",
+  },
+  {
     slug: "paper-weight-calculator",
     language: "ar",
   },

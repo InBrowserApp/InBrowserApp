@@ -1,0 +1,13 @@
+{
+  "original": "Originalside",
+  "target": "Målark",
+  "swap": "Bytt størrelser",
+  "scale": "Utskriftsskala",
+  "scaled": "Skalert side",
+  "compare": "Sammenlign",
+  "preview": "Forhåndsvis",
+  "hint": "Forutsetter utskrift uten kant. Rund ned hvis skriveren bare godtar hele prosent.",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

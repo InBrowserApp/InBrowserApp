@@ -1263,6 +1263,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "paired-t-test-calculator": () =>
     import("@tool/paired-t-test-calculator/page"),
   "pallet-calculator": () => import("@tool/pallet-calculator/page"),
+  "paper-size-comparison": () => import("@tool/paper-size-comparison/page"),
   "paper-weight-calculator": () => import("@tool/paper-weight-calculator/page"),
   "pareto-chart-maker": () => import("@tool/pareto-chart-maker/page"),
   "parquet-viewer": () => import("@tool/parquet-viewer/page"),

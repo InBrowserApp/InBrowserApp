@@ -4893,6 +4893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pallet-calculator",
   },
   {
+    category: "document",
+    name: "용지 크기 비교",
+    slug: "paper-size-comparison",
+  },
+  {
     category: "math",
     name: "종이 무게 계산기",
     slug: "paper-weight-calculator",

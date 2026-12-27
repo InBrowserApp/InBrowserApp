@@ -1,0 +1,13 @@
+{
+  "original": "Trang gốc",
+  "target": "Giấy đích",
+  "swap": "Đổi khổ giấy",
+  "scale": "Tỷ lệ in vừa giấy",
+  "scaled": "Trang sau thu phóng",
+  "compare": "So sánh kích thước",
+  "preview": "Xem trước",
+  "hint": "Giả định in tràn mép. Nếu máy in chỉ nhận tỷ lệ nguyên, hãy làm tròn xuống.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}
