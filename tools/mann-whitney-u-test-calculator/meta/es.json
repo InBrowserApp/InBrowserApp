@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de la prueba U de Mann–Whitney",
+  "description": "Pega dos muestras independientes para calcular U de Mann–Whitney, valores p unilaterales y bilateral y correlación biserial de rangos. Admite empates y pruebas exactas de permutación."
+}

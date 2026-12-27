@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator testu U Manna–Whitneya",
+  "description": "Wklej dwie niezależne próby, aby obliczyć U Manna–Whitneya, jedno- i dwustronne wartości p oraz korelację rangowo-dwuseryjną. Uwzględnia rangi wiązane i dokładne testy permutacyjne."
+}

@@ -1,0 +1,23 @@
+{
+  "groups": "Échantillons indépendants",
+  "a": "Groupe A",
+  "b": "Groupe B",
+  "clear": "Tout effacer",
+  "example": "Charger un exemple",
+  "hint": "Séparez les valeurs par des espaces, des sauts de ligne ou des points-virgules. N’utilisez pas de séparateur de milliers.",
+  "invalid": "Vérifiez le nombre à la position {n}.",
+  "size": "Saisissez de 2 à 5 000 valeurs par groupe.",
+  "empty": "Saisissez les deux échantillons pour comparer leurs rangs.",
+  "equal": "Toutes les valeurs sont égales. Il n’y a aucune variation à comparer.",
+  "p": "Valeur p bilatérale",
+  "greater": "Valeur p unilatérale (A > B)",
+  "less": "Valeur p unilatérale (A < B)",
+  "effect": "Corrélation bisérielle de rang",
+  "counts": "Tailles des échantillons (A / B)",
+  "exact": "Test de permutation exact",
+  "approx": "Approximation normale avec corrections des ex æquo et de continuité",
+  "caution": "Avec un petit groupe ou de nombreux ex æquo, l’approximation peut être peu fiable.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

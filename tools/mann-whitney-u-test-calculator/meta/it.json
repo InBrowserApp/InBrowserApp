@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del test U di Mann–Whitney",
+  "description": "Incolla due campioni indipendenti per calcolare U di Mann–Whitney, valori p a una e due code e correlazione rango-biseriale. Gestisce i valori a pari merito e i test di permutazione esatti."
+}

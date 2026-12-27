@@ -1,0 +1,23 @@
+{
+  "groups": "Sampel bebas",
+  "a": "Kumpulan A",
+  "b": "Kumpulan B",
+  "clear": "Kosongkan kedua-duanya",
+  "example": "Muatkan contoh",
+  "hint": "Pisahkan nilai dengan ruang, baris baharu atau koma bertitik. Jangan gunakan pemisah ribu.",
+  "invalid": "Semak nombor pada kedudukan {n}.",
+  "size": "Masukkan 2 hingga 5,000 nilai bagi setiap kumpulan.",
+  "empty": "Masukkan kedua-dua sampel untuk membandingkan pangkatnya.",
+  "equal": "Semua nilai sama. Tiada variasi untuk dibandingkan.",
+  "p": "Nilai p dua hala",
+  "greater": "Nilai p satu hala (A > B)",
+  "less": "Nilai p satu hala (A < B)",
+  "effect": "Korelasi bisiri pangkat",
+  "counts": "Saiz sampel (A / B)",
+  "exact": "Ujian permutasi tepat",
+  "approx": "Penghampiran normal dengan pembetulan nilai sama dan kesinambungan",
+  "caution": "Jika satu kumpulan kecil atau banyak nilai sama, penghampiran mungkin tidak boleh dipercayai.",
+  "copy": "Salin keputusan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

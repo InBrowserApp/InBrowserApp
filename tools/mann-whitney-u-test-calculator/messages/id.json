@@ -1,0 +1,23 @@
+{
+  "groups": "Sampel independen",
+  "a": "Kelompok A",
+  "b": "Kelompok B",
+  "clear": "Hapus keduanya",
+  "example": "Muat contoh",
+  "hint": "Pisahkan nilai dengan spasi, baris baru, atau titik koma. Jangan gunakan pemisah ribuan.",
+  "invalid": "Periksa angka pada posisi {n}.",
+  "size": "Masukkan 2 hingga 5.000 nilai per kelompok.",
+  "empty": "Masukkan kedua sampel untuk membandingkan peringkatnya.",
+  "equal": "Semua nilai sama. Tidak ada variasi untuk dibandingkan.",
+  "p": "Nilai p dua sisi",
+  "greater": "Nilai p satu sisi (A > B)",
+  "less": "Nilai p satu sisi (A < B)",
+  "effect": "Korelasi biserial peringkat",
+  "counts": "Ukuran sampel (A / B)",
+  "exact": "Uji permutasi eksak",
+  "approx": "Pendekatan normal dengan koreksi nilai sama dan kontinuitas",
+  "caution": "Jika satu kelompok kecil atau banyak nilai sama, pendekatan ini mungkin tidak andal.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

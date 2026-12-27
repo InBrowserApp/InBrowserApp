@@ -1,0 +1,4 @@
+{
+  "name": "Mann–Whitney-U-Test Rechner",
+  "description": "Zwei unabhängige Stichproben einfügen und Mann–Whitney-U, ein- und zweiseitige p-Werte sowie die rangbiseriale Korrelation berechnen. Berücksichtigt Bindungen und exakte Permutationstests."
+}

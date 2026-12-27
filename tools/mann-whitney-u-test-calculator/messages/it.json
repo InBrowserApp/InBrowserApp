@@ -1,0 +1,23 @@
+{
+  "groups": "Campioni indipendenti",
+  "a": "Gruppo A",
+  "b": "Gruppo B",
+  "clear": "Cancella entrambi",
+  "example": "Carica esempio",
+  "hint": "Separa i valori con spazi, interruzioni di riga o punti e virgola. Non usare separatori delle migliaia.",
+  "invalid": "Controlla il numero alla posizione {n}.",
+  "size": "Inserisci da 2 a 5.000 valori per gruppo.",
+  "empty": "Inserisci entrambi i campioni per confrontarne i ranghi.",
+  "equal": "Tutti i valori sono uguali. Non c’è variazione da confrontare.",
+  "p": "Valore p a due code",
+  "greater": "Valore p a una coda (A > B)",
+  "less": "Valore p a una coda (A < B)",
+  "effect": "Correlazione rango-biseriale",
+  "counts": "Numerosità dei campioni (A / B)",
+  "exact": "Test di permutazione esatto",
+  "approx": "Approssimazione normale con correzioni per pari merito e continuità",
+  "caution": "Con un gruppo piccolo o molti pari merito, l’approssimazione può essere poco affidabile.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

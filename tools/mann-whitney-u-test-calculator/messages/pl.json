@@ -1,0 +1,23 @@
+{
+  "groups": "Niezależne próby",
+  "a": "Grupa A",
+  "b": "Grupa B",
+  "clear": "Wyczyść obie",
+  "example": "Wczytaj przykład",
+  "hint": "Oddziel wartości spacjami, nowymi wierszami lub średnikami. Nie używaj separatorów tysięcy.",
+  "invalid": "Sprawdź liczbę na pozycji {n}.",
+  "size": "Wprowadź od 2 do 5000 wartości w każdej grupie.",
+  "empty": "Wprowadź obie próby, aby porównać ich rangi.",
+  "equal": "Wszystkie wartości są równe. Brak zmienności do porównania.",
+  "p": "Dwustronna wartość p",
+  "greater": "Jednostronna wartość p (A > B)",
+  "less": "Jednostronna wartość p (A < B)",
+  "effect": "Korelacja rangowo-dwuseryjna",
+  "counts": "Liczebności prób (A / B)",
+  "exact": "Dokładny test permutacyjny",
+  "approx": "Aproksymacja normalna z poprawkami na rangi wiązane i ciągłość",
+  "caution": "Przy małej grupie lub wielu rangach wiązanych przybliżenie może być niewiarygodne.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

@@ -1,0 +1,23 @@
+{
+  "groups": "Mẫu độc lập",
+  "a": "Nhóm A",
+  "b": "Nhóm B",
+  "clear": "Xóa cả hai",
+  "example": "Tải ví dụ",
+  "hint": "Phân cách các giá trị bằng dấu cách, xuống dòng hoặc dấu chấm phẩy. Không dùng dấu phân cách hàng nghìn.",
+  "invalid": "Kiểm tra số ở vị trí {n}.",
+  "size": "Nhập từ 2 đến 5.000 giá trị cho mỗi nhóm.",
+  "empty": "Nhập cả hai mẫu để so sánh thứ hạng.",
+  "equal": "Mọi giá trị đều bằng nhau, không có biến thiên để so sánh.",
+  "p": "Giá trị p hai phía",
+  "greater": "Giá trị p một phía (A > B)",
+  "less": "Giá trị p một phía (A < B)",
+  "effect": "Tương quan nhị phân theo hạng",
+  "counts": "Cỡ mẫu (A / B)",
+  "exact": "Kiểm định hoán vị chính xác",
+  "approx": "Xấp xỉ chuẩn có hiệu chỉnh hạng bằng nhau và tính liên tục",
+  "caution": "Khi một nhóm nhỏ hoặc có nhiều giá trị bằng nhau, phép xấp xỉ có thể không đáng tin cậy.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

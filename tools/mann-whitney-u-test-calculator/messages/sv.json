@@ -1,0 +1,23 @@
+{
+  "groups": "Oberoende stickprov",
+  "a": "Grupp A",
+  "b": "Grupp B",
+  "clear": "Rensa båda",
+  "example": "Ladda exempel",
+  "hint": "Separera värden med mellanslag, radbrytningar eller semikolon. Använd inte tusentalsavgränsare.",
+  "invalid": "Kontrollera talet på plats {n}.",
+  "size": "Ange 2 till 5 000 värden per grupp.",
+  "empty": "Ange båda stickproven för att jämföra deras rangordningar.",
+  "equal": "Alla värden är lika. Det finns ingen variation att jämföra.",
+  "p": "Tvåsidigt p-värde",
+  "greater": "Ensidigt p-värde (A > B)",
+  "less": "Ensidigt p-värde (A < B)",
+  "effect": "Rangbiserial korrelation",
+  "counts": "Stickprovsstorlekar (A / B)",
+  "exact": "Exakt permutationstest",
+  "approx": "Normalapproximation med korrektion för lika värden och kontinuitet",
+  "caution": "Med en liten grupp eller många lika värden kan approximationen vara opålitlig.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

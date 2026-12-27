@@ -69554,6 +69554,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mann-whitney-u-test-calculator",
+    language: "ar",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "de",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "en",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "es",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "fr",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "he",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "hi",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "id",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "it",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "ja",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "ko",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "ms",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "nl",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "no",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "pl",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "pt",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "ru",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "sv",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "th",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "tr",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "vi",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "mann-whitney-u-test-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "markdown-html-to-epub-converter",
     language: "ar",
   },

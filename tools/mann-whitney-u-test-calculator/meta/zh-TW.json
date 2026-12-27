@@ -1,0 +1,4 @@
+{
+  "name": "Mann–Whitney U 檢定計算機",
+  "description": "輸入兩組獨立樣本，計算 Mann–Whitney U、單尾與雙尾 p 值及等級雙列相關係數。支援同值與精確置換檢定。"
+}

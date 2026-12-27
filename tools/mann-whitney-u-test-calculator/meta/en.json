@@ -1,0 +1,4 @@
+{
+  "name": "Mann–Whitney U Test Calculator",
+  "description": "Paste two independent samples to calculate Mann–Whitney U, one- and two-sided p-values and rank-biserial correlation. Handles ties and exact permutation tests."
+}

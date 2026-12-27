@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for Mann–Whitneys U-test",
+  "description": "Lim inn to uavhengige utvalg for å beregne Mann–Whitneys U, ensidige og tosidige p-verdier og rangbiserial korrelasjon. Håndterer like verdier og eksakte permutasjonstester."
+}

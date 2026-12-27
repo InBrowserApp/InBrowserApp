@@ -1,0 +1,4 @@
+{
+  "name": "Mann–Whitney U 检验计算器",
+  "description": "输入两组独立样本，计算 Mann–Whitney U、单侧和双侧 p 值及秩双列相关系数。自动处理并列秩，小样本采用精确置换检验。"
+}

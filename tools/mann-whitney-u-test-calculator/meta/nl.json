@@ -1,0 +1,4 @@
+{
+  "name": "Mann–Whitney-U-toets calculator",
+  "description": "Plak twee onafhankelijke steekproeven om Mann–Whitney-U, een- en tweezijdige p-waarden en rang-biseriële correlatie te berekenen. Ondersteunt gelijke waarden en exacte permutatietoetsen."
+}

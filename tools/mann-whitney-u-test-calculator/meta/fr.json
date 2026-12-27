@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur du test U de Mann–Whitney",
+  "description": "Collez deux échantillons indépendants pour calculer U de Mann–Whitney, les valeurs p unilatérales et bilatérale et la corrélation bisérielle de rang. Prend en charge les ex æquo et les tests de permutation exacts."
+}

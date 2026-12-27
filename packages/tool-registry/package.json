@@ -763,6 +763,7 @@
     "@tool/magnet-link-viewer": "workspace:*",
     "@tool/mailing-label-printer": "workspace:*",
     "@tool/mailto-link-generator": "workspace:*",
+    "@tool/mann-whitney-u-test-calculator": "workspace:*",
     "@tool/markdown-html-to-epub-converter": "workspace:*",
     "@tool/markdown-local-link-checker": "workspace:*",
     "@tool/markdown-previewer": "workspace:*",

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Uji Mann–Whitney U",
+  "description": "Masukkan dua sampel independen untuk menghitung Mann–Whitney U, nilai p satu dan dua sisi, serta korelasi biserial peringkat. Mendukung nilai sama dan uji permutasi eksak."
+}

@@ -1,0 +1,23 @@
+{
+  "groups": "Onafhankelijke steekproeven",
+  "a": "Groep A",
+  "b": "Groep B",
+  "clear": "Beide wissen",
+  "example": "Voorbeeld laden",
+  "hint": "Scheid waarden met spaties, regeleinden of puntkomma’s. Gebruik geen scheidingstekens voor duizendtallen.",
+  "invalid": "Controleer het getal op positie {n}.",
+  "size": "Voer 2 tot 5.000 waarden per groep in.",
+  "empty": "Voer beide steekproeven in om hun rangen te vergelijken.",
+  "equal": "Alle waarden zijn gelijk. Er is geen variatie om te vergelijken.",
+  "p": "Tweezijdige p-waarde",
+  "greater": "Eenzijdige p-waarde (A > B)",
+  "less": "Eenzijdige p-waarde (A < B)",
+  "effect": "Rang-biseriële correlatie",
+  "counts": "Steekproefgroottes (A / B)",
+  "exact": "Exacte permutatietoets",
+  "approx": "Normale benadering met correcties voor gelijke waarden en continuïteit",
+  "caution": "Bij een kleine groep of veel gelijke waarden kan de benadering onbetrouwbaar zijn.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

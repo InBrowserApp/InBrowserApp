@@ -1,0 +1,23 @@
+{
+  "groups": "Unabhängige Stichproben",
+  "a": "Gruppe A",
+  "b": "Gruppe B",
+  "clear": "Beide leeren",
+  "example": "Beispiel laden",
+  "hint": "Werte durch Leerzeichen, Zeilenumbrüche oder Semikolons trennen. Keine Tausendertrennzeichen verwenden.",
+  "invalid": "Prüfen Sie die Zahl an Position {n}.",
+  "size": "Geben Sie pro Gruppe 2 bis 5.000 Werte ein.",
+  "empty": "Geben Sie beide Stichproben ein, um ihre Ränge zu vergleichen.",
+  "equal": "Alle Werte sind gleich. Es gibt keine Variation zum Vergleichen.",
+  "p": "Zweiseitiger p-Wert",
+  "greater": "Einseitiger p-Wert (A > B)",
+  "less": "Einseitiger p-Wert (A < B)",
+  "effect": "Rangbiseriale Korrelation",
+  "counts": "Stichprobenumfänge (A / B)",
+  "exact": "Exakter Permutationstest",
+  "approx": "Normalapproximation mit Bindungs- und Stetigkeitskorrektur",
+  "caution": "Bei einer kleinen Gruppe oder vielen Bindungen kann die Approximation unzuverlässig sein.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}
