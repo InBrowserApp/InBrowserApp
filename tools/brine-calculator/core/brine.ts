@@ -7,10 +7,11 @@ export const weights = { g: 1, kg: 1000, oz: 28.349523125, lb: 453.59237 }
 export const waterUnits = {
   mL: 1,
   L: 1000,
-  ...weights,
+  "US fl oz": 29.5735295625,
   "US cup": 236.5882365,
   "US qt": 946.352946,
   "US gal": 3785.411784,
+  ...weights,
 }
 export const example = { water: "400", vegetables: "600", percent: "2" }
 
@@ -28,8 +29,14 @@ export function calculate(
       .replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
     if (!text) return
     if (text.length <= 64) {
+      const raw =
+        key === "percent"
+          ? text
+              .replace(/[\u061c\u200e\u200f]/g, "")
+              .replace(/^[%٪％]|[%٪％]$/, "")
+          : text
       const parsed = parseDecimalText(
-        lang === "ar" ? text.replace(".", "٫") : text,
+        lang === "ar" ? raw.replace(".", "٫") : raw,
         lang,
         { allowGrouping: false }
       )

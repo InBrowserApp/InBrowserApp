@@ -40,10 +40,11 @@ export default function BrineCalculator({
     vegetableUnit,
     lang
   )
-  const empty =
-    !values.percent &&
-    !(basis !== "dry" && values.water) &&
-    !(basis !== "waterOnly" && values.vegetables)
+  const fields: (keyof typeof example)[] = []
+  if (basis !== "dry") fields.push("water")
+  if (basis !== "waterOnly") fields.push("vegetables")
+  fields.push("percent")
+  const empty = fields.every((key) => !values[key].trim())
   function reset() {
     if (empty) {
       setValues(example)
@@ -69,27 +70,29 @@ export default function BrineCalculator({
   const formula = result
     ? format(result.base) + " g × " + format(result.percent) + "% ≈ " + grams
     : ""
+  const isolate = (text: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + text + "\u2069" : text
   const copy = [
     m[basis],
-    m.result + " · " + grams + " / " + ounces,
-    formula,
+    m.result + " · " + isolate(grams + " / " + ounces),
+    isolate(formula),
   ].join("\n")
   function field(key: keyof typeof example) {
     const error = errors[key]
     const water = key === "water"
+    const unit = key === "percent" ? "%" : water ? waterUnit : vegetableUnit
     return (
-      <div className="grid min-w-0 gap-1.5">
+      <div key={key} className="grid min-w-0 gap-1.5">
+        <span className="sr-only" id={id + key + "unit"}>
+          {unit}
+        </span>
         <label className="text-sm font-medium" htmlFor={id + key}>
           {m[key]}
         </label>
         <div className="flex items-center gap-2">
           <Input
             id={id + key}
-            ref={
-              water || (basis === "dry" && key === "vegetables")
-                ? first
-                : undefined
-            }
+            ref={key === fields[0] ? first : undefined}
             className="h-11 min-w-0 md:text-base"
             dir="ltr"
             inputMode="decimal"
@@ -98,16 +101,24 @@ export default function BrineCalculator({
             onChange={(e) => setValues({ ...values, [key]: e.target.value })}
             onFocus={(e) => e.currentTarget.select()}
             aria-invalid={!!error}
-            aria-describedby={error ? id + key + "error" : undefined}
+            aria-describedby={
+              id + key + "unit" + (error ? " " + id + key + "error" : "")
+            }
           />
           {key === "percent" ? (
-            <span className="px-3">%</span>
+            <span
+              className={
+                /[%٪％]/.test(values.percent) ? "invisible px-3" : "px-3"
+              }
+            >
+              %
+            </span>
           ) : (
             <select
               dir="ltr"
               className="h-11 w-28 shrink-0 rounded-lg border border-input bg-background px-2 dark:scheme-dark"
               aria-label={water ? m.waterUnit : m.vegetableUnit}
-              value={water ? waterUnit : vegetableUnit}
+              value={unit}
               onChange={(e) =>
                 water
                   ? setWaterUnit(e.target.value as keyof typeof waterUnits)
@@ -120,6 +131,11 @@ export default function BrineCalculator({
             </select>
           )}
         </div>
+        {water && (unit === "oz" || unit === "US fl oz") && (
+          <bdi className="text-sm text-muted-foreground" dir="ltr">
+            1 oz ≈ {number(28.35)} g · 1 US fl oz ≈ {number(29.57)} mL
+          </bdi>
+        )}
         {error && (
           <p
             id={id + key + "error"}
@@ -160,9 +176,7 @@ export default function BrineCalculator({
             </label>
           ))}
         </fieldset>
-        {basis !== "dry" && field("water")}
-        {basis !== "waterOnly" && field("vegetables")}
-        {field("percent")}
+        {fields.map(field)}
       </fieldset>
       <section className={panel}>
         <div className={row}>
@@ -198,7 +212,9 @@ export default function BrineCalculator({
               </div>
             </>
           ) : (
-            <p className="text-sm text-muted-foreground">{m.empty}</p>
+            <p className="text-sm text-muted-foreground">
+              {Object.keys(errors).length ? "—" : m.empty}
+            </p>
           )}
         </div>
         <p className="text-sm text-muted-foreground">{m.note}</p>
