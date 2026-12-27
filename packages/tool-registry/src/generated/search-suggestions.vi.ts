@@ -7424,6 +7424,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Công cụ tính khoảng cách phào chỉ tường",
+    slug: "wall-paneling-calculator",
+  },
+  {
+    category: "math",
     name: "Công cụ tính thanh đứng khung tường",
     slug: "wall-stud-calculator",
   },

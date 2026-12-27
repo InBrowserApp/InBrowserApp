@@ -7424,6 +7424,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "壁面モールディングの割り付け計算",
+    slug: "wall-paneling-calculator",
+  },
+  {
+    category: "math",
     name: "壁の間柱本数計算機",
     slug: "wall-stud-calculator",
   },

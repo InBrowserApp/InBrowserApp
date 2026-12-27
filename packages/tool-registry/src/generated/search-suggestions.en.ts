@@ -7424,6 +7424,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Wall Paneling Calculator",
+    slug: "wall-paneling-calculator",
+  },
+  {
+    category: "math",
     name: "Wall Stud Calculator",
     slug: "wall-stud-calculator",
   },

@@ -7424,6 +7424,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор раскладки молдингов на стене",
+    slug: "wall-paneling-calculator",
+  },
+  {
+    category: "math",
     name: "Калькулятор стоек каркасной стены",
     slug: "wall-stud-calculator",
   },

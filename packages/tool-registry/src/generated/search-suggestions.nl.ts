@@ -7424,6 +7424,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Lambrisering met lijsten berekenen",
+    slug: "wall-paneling-calculator",
+  },
+  {
+    category: "math",
     name: "Wandstijlen berekenen",
     slug: "wall-stud-calculator",
   },

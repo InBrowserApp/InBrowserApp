@@ -7424,6 +7424,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calcolatore per boiserie a riquadri",
+    slug: "wall-paneling-calculator",
+  },
+  {
+    category: "math",
     name: "Calcolatore montanti per pareti",
     slug: "wall-stud-calculator",
   },

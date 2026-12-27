@@ -7424,6 +7424,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Duvar Çıtası Hesaplama",
+    slug: "wall-paneling-calculator",
+  },
+  {
+    category: "math",
     name: "Duvar Dikmesi Hesaplayıcı",
     slug: "wall-stud-calculator",
   },

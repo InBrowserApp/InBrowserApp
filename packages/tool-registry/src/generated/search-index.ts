@@ -193582,6 +193582,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "wall-paneling-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "layout-grid",
+    tags: [
+      "wall paneling calculator",
+      "wall panelling calculator",
+      "wainscoting calculator",
+      "board and batten spacing",
+      "accent wall grid",
+      "rails and stiles",
+      "trim cut list",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة توزيع براويز الحائط",
+        description:
+          "خطّط لتوزيع شرائط الزينة بفتحات متساوية على الحائط كله أو جزئه السفلي. عاين التصميم ونزّل قائمة القص ومواضع التركيب بالمليمتر والبوصة.",
+      },
+      de: {
+        name: "Wandvertäfelung berechnen",
+        description:
+          "Plane eine Wandvertäfelung aus Leisten mit gleich großen Feldern. Prüfe die Vorschau und lade die Zuschnittliste und Anrissmaße in Millimetern und Zoll herunter.",
+      },
+      en: {
+        name: "Wall Paneling Calculator",
+        description:
+          "Plan a decorative wall grid or wainscoting with equal openings. Preview the layout and download rail and stile cuts and marks in millimeters and inches.",
+      },
+      es: {
+        name: "Calculadora de molduras para paredes",
+        description:
+          "Distribuye molduras en la pared para formar recuadros iguales. Revisa el diseño y descarga la lista de cortes y las marcas de montaje en milímetros y pulgadas.",
+      },
+      fr: {
+        name: "Calculateur de soubassement mural en moulures",
+        description:
+          "Planifiez des cadres muraux de mêmes dimensions avec des montants et des traverses. Vérifiez l’aperçu et téléchargez la fiche de débit et les repères en millimètres et en pouces.",
+      },
+      he: {
+        name: "מחשבון פריסת פסי קיר דקורטיביים",
+        description:
+          "תכננו מסגרות דקורטיביות עם מרווחים שווים על כל הקיר או בחלקו התחתון. צפו בפריסה והורידו רשימת חיתוך ומידות לסימון במילימטרים ובאינצ׳ים.",
+      },
+      hi: {
+        name: "वॉल पैनलिंग कैलकुलेटर",
+        description:
+          "पूरी दीवार या उसके निचले हिस्से पर बराबर खाने बनाने के लिए सजावटी पट्टियों की जगह तय करें। लेआउट देखें और कटाई व निशान लगाने के माप मिलीमीटर और इंच में डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Jarak Lis Dinding",
+        description:
+          "Atur jarak lis agar setiap kotak panel dinding atau wainscoting sama besar. Lihat pratinjau dan unduh daftar potong beserta posisi lis tegak dan mendatar dalam mm dan inci.",
+      },
+      it: {
+        name: "Calcolatore per boiserie a riquadri",
+        description:
+          "Progetta una boiserie con riquadri uguali. Controlla l’anteprima e scarica la lista di taglio e le quote di posa di montanti e traversi in millimetri e pollici.",
+      },
+      ja: {
+        name: "壁面モールディングの割り付け計算",
+        description:
+          "腰壁や壁面の飾り枠を均等に割り付けます。正面図を確認し、縦材と横材のカット寸法と墨出し位置を mm とインチでダウンロードできます。",
+      },
+      ko: {
+        name: "웨인스코팅 몰딩 간격 계산기",
+        description:
+          "벽면 몰딩과 웨인스코팅의 칸을 균등하게 나눠 보세요. 배치도를 확인하고 가로재와 세로재의 재단 치수와 표시 위치를 mm와 인치로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Jarak Panel Dinding",
+        description:
+          "Bahagikan bingkai hiasan dinding atau wainscoting kepada petak yang sama saiz. Lihat susun atur dan muat turun senarai potongan serta tanda kedudukan jalur dalam mm dan inci.",
+      },
+      nl: {
+        name: "Lambrisering met lijsten berekenen",
+        description:
+          "Ontwerp een wand met sierlijsten en even grote vakken. Bekijk de indeling en download de zaaglijst en aftekenmaten voor regels en stijlen in millimeters en inches.",
+      },
+      no: {
+        name: "Beregn brystpanel med lister",
+        description:
+          "Planlegg en listevegg eller et brystpanel med like store felt. Se inndelingen og last ned kappeliste og oppmerkingsmål i millimeter og tommer.",
+      },
+      pl: {
+        name: "Kalkulator rozstawu listew ściennych",
+        description:
+          "Zaplanuj dekoracyjną kratownicę z listew lub lamperię z równymi polami. Zobacz układ i pobierz listę cięcia oraz wymiary do trasowania w milimetrach i calach.",
+      },
+      pt: {
+        name: "Calculadora de boiserie para parede",
+        description:
+          "Planeje uma parede com molduras de boiserie e vãos iguais. Confira a prévia e baixe a lista de cortes e as marcações de montagem em milímetros e polegadas.",
+      },
+      ru: {
+        name: "Калькулятор раскладки молдингов на стене",
+        description:
+          "Рассчитайте расположение декоративных планок с одинаковыми просветами на всей стене или в нижней её части. Посмотрите схему и скачайте размеры для раскроя и разметки в миллиметрах и дюймах.",
+      },
+      sv: {
+        name: "Beräkna bröstpanel med lister",
+        description:
+          "Planera en listvägg eller bröstpanel med lika stora fält. Förhandsgranska indelningen och ladda ner kaplista och utsättningsmått i millimeter och tum.",
+      },
+      th: {
+        name: "เครื่องคำนวณระยะคิ้วบัวผนัง",
+        description:
+          "แบ่งช่องกรอบคิ้วบัวตกแต่งผนังหรือผนังกรุครึ่งล่างให้เท่ากัน ดูแบบและดาวน์โหลดรายการตัดพร้อมตำแหน่งติดตั้งคิ้วแนวนอนและแนวตั้งเป็นมิลลิเมตรและนิ้ว",
+      },
+      tr: {
+        name: "Duvar Çıtası Hesaplama",
+        description:
+          "Duvarın tamamı veya alt bölümü için eşit gözlü dekoratif çıta düzeni oluşturun. Yerleşimi inceleyin, kesim ve işaretleme ölçülerini milimetre ve inç olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ tính khoảng cách phào chỉ tường",
+        description:
+          "Chia đều các ô phào chỉ trên tường hoặc phần ốp chân tường. Xem trước bố cục và tải bảng cắt kèm vị trí lấy dấu cho thanh ngang và thanh dọc theo mm và inch.",
+      },
+      "zh-CN": {
+        name: "墙面装饰线条分格计算器",
+        description:
+          "为护墙板或背景墙设计均匀的矩形分格。预览排布，下载横条和竖条的下料尺寸与定位数据，支持毫米和英寸。",
+      },
+      "zh-TW": {
+        name: "牆面線板分格計算機",
+        description:
+          "規劃護牆板或造型牆的等距格框。預覽配置，下載橫向與直向線板的裁切尺寸和定位資料，支援毫米及英吋。",
+      },
+    },
+  },
+  {
     slug: "wall-stud-calculator",
     category: "math",
     secondaryCategories: ["3d-cad"],

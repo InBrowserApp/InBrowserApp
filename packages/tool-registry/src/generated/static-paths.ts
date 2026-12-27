@@ -136530,6 +136530,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "wall-paneling-calculator",
+    language: "ar",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "de",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "en",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "es",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "fr",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "he",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "hi",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "id",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "it",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "ja",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "ko",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "ms",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "nl",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "no",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "pl",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "pt",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "ru",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "sv",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "th",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "tr",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "vi",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "wall-paneling-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "wall-stud-calculator",
     language: "ar",
   },
