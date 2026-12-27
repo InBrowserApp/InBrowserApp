@@ -2,27 +2,21 @@ import { writeCsv } from "@workspace/record-csv"
 import type { Agreement } from "./core/agreement"
 import type { Messages } from "./client"
 
+function pairHeaders(m: Messages, direction: string) {
+  return [m.line, "A", "B", m.average, direction]
+}
+
+function pairValues(p: Agreement["points"][number]) {
+  return [p.a, p.b, p.mean, p.difference]
+}
+
 export function csv(result: Agreement, m: Messages, direction: string) {
   const { points, bias, sd, lower, upper } = result
   const contents = writeCsv(
-    [
-      m.line,
-      "A",
-      "B",
-      m.average,
-      direction,
-      m.bias,
-      m.sd,
-      m.lower,
-      m.upper,
-      m.outside,
-    ],
+    [...pairHeaders(m, direction), m.bias, m.sd, m.lower, m.upper, m.outside],
     points.map((p) => [
       p.line,
-      p.a,
-      p.b,
-      p.mean,
-      p.difference,
+      ...pairValues(p),
       bias,
       sd,
       lower,
@@ -106,7 +100,7 @@ export function Results({
             >
               <thead className="sticky top-0 bg-muted [&_th:last-child]:whitespace-nowrap">
                 <tr>
-                  {[m.line, "A", "B", m.average, direction].map((h) => (
+                  {pairHeaders(m, direction).map((h) => (
                     <th key={h} scope="col">
                       <bdi dir="auto">{h}</bdi>
                     </th>
@@ -117,7 +111,7 @@ export function Results({
                 {outside.map((p) => (
                   <tr key={p.line}>
                     <th scope="row">{number(p.line)}</th>
-                    {[p.a, p.b, p.mean, p.difference].map((v, i) => (
+                    {pairValues(p).map((v, i) => (
                       <td key={i}>
                         <bdi dir="ltr">{number(v)}</bdi>
                       </td>

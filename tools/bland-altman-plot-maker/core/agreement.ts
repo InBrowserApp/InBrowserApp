@@ -64,15 +64,21 @@ export function analyze(text: string, lang: string, reverse: boolean) {
   const numerator = n * squares - sum * sum
   const bias = Number(sum) / (points.length * scale)
   const sd = Math.sqrt(Number(numerator) / Number(n * (n - 1n))) / scale
-  const lower = bias - 1.96 * sd
-  const upper = bias + 1.96 * sd
+  let lower = bias - 1.96 * sd
+  let upper = bias + 1.96 * sd
   // Compare (d - bias)² > (49/25)² s² in integer units. Points exactly
   // on a limit stay inside, even with large readings and a tiny spread.
   const threshold = 49n * 49n * n * numerator
   for (const point of points) {
     const distance = 25n * (n * BigInt(point.difference) - sum)
-    point.outside = distance * distance * (n - 1n) > threshold
+    const squared = distance * distance * (n - 1n)
+    point.outside = squared > threshold
     point.difference /= scale
+    // Preserve exact equality when the CSV is compared in a spreadsheet.
+    if (squared === threshold) {
+      if (distance > 0n) upper = point.difference
+      else lower = point.difference
+    }
   }
   return {
     points,

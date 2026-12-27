@@ -97,6 +97,20 @@ test("shows coincident limits without duplicate lines and renders dense data", (
   expect(svg.querySelectorAll("circle title")).toHaveLength(102)
   expect(screen.getByRole("rowheader").textContent).toBe("102")
 })
+test("exports identical values for a difference exactly on either limit", async () => {
+  renderPlot()
+  edit(0, "-0.06 0\n-0.06 0\n0.06 0\n0.19 0\n0.22 0\n0.24 0\n0.67 0")
+  for (const [direction, limit, value] of [
+    ["A − B", 8, "0.67"],
+    ["B − A", 7, "-0.67"],
+  ] as const) {
+    fireEvent.click(screen.getByLabelText(direction))
+    click(m.csv)
+    const [blob] = vi.mocked(downloadBlob).mock.calls.at(-1)!
+    const row = readCsvRows(await blob.text()).at(-1)!
+    expect([row[4], row[limit], row[9]]).toEqual([value, value, "0"])
+  }
+})
 test("recovers from download failures and exports all signed data, even rows within limits", async () => {
   const svg = renderPlot()
   click(m.zoomIn)

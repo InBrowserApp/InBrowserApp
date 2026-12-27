@@ -18,6 +18,8 @@ import { Plot } from "./chart"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
+const directions = ["A − B", "B − A"] as const
+
 const card =
   "grid min-w-0 content-start gap-3 rounded-xl border bg-card p-4 sm:p-5"
 
@@ -31,7 +33,9 @@ export default function BlandAltmanPlotMaker({
   const id = useId()
   const svg = useRef<SVGSVGElement>(null)
   const [text, setText] = useState(example)
-  const [reverse, setReverse] = useState(false)
+  const [direction, setDirection] = useState<(typeof directions)[number]>(
+    directions[0]
+  )
   const input = useRef<HTMLTextAreaElement>(null)
   const [title, setTitle] = useState("")
   const [zoomed, setZoomed] = useState(false)
@@ -40,10 +44,9 @@ export default function BlandAltmanPlotMaker({
   )
   useEffect(() => setStatus("ready"), [])
   const result = useMemo(
-    () => analyze(text, lang, reverse),
-    [text, lang, reverse]
+    () => analyze(text, lang, direction === directions[1]),
+    [text, lang, direction]
   )
-  const direction = reverse ? "B − A" : "A − B"
   const zoomLabel = zoomed ? m.zoomOut : m.zoomIn
   const empty = result.error === "empty"
   async function save(format: "png" | "svg" | "csv", plot: Agreement) {
@@ -115,19 +118,19 @@ export default function BlandAltmanPlotMaker({
         )}
         <fieldset className="flex flex-wrap gap-x-6">
           <legend className="text-sm font-medium">{m.direction}</legend>
-          {[false, true].map((value) => (
+          {directions.map((value) => (
             <label
-              key={String(value)}
+              key={value}
               className="flex min-h-11 items-center gap-2 text-sm"
             >
               <input
                 type="radio"
                 className="size-4 shrink-0 accent-primary"
                 name={id + "direction"}
-                checked={reverse === value}
-                onChange={() => setReverse(value)}
+                checked={direction === value}
+                onChange={() => setDirection(value)}
               />
-              <bdi dir="ltr">{value ? "B − A" : "A − B"}</bdi>
+              <bdi dir="ltr">{value}</bdi>
             </label>
           ))}
         </fieldset>
