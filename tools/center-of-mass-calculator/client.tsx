@@ -13,8 +13,9 @@ const panel = "grid min-w-0 content-start gap-3 rounded-xl border p-4 sm:p-5"
 const example = "2\t0\t0\n1\t6\t0\n3\t0\t4"
 function Plot({ rows, center }: { rows: Decimal[][]; center: Decimal[] }) {
   const one = center.length === 1
+  const zero = new Decimal(0)
   const xs = rows.map((r) => r[1]!)
-  const ys = rows.map((r) => r[2] ?? new Decimal(0))
+  const ys = rows.map((r) => r[2] ?? zero)
   const left = Decimal.min(...xs),
     bottom = Decimal.min(...ys)
   // Translate before converting to pixels to keep nearby points distinct at large offsets.
@@ -22,10 +23,12 @@ function Plot({ rows, center }: { rows: Decimal[][]; center: Decimal[] }) {
     height = Decimal.max(...ys).minus(bottom)
   const scale = Decimal.max(width.div(260), height.div(136))
   const factor = scale.isZero() ? new Decimal(1) : scale.pow(-1)
+  const halfWidth = width.div(2),
+    halfHeight = height.div(2)
   const x = (v: Decimal) =>
-    160 + v.minus(left).minus(width.div(2)).times(factor).toNumber()
+    160 + v.minus(left).minus(halfWidth).times(factor).toNumber()
   const y = (v: Decimal) =>
-    90 - v.minus(bottom).minus(height.div(2)).times(factor).toNumber()
+    90 - v.minus(bottom).minus(halfHeight).times(factor).toNumber()
   const cx = x(center[0]!),
     cy = one ? 90 : y(center[1]!)
   return (
@@ -54,11 +57,11 @@ function Plot({ rows, center }: { rows: Decimal[][]; center: Decimal[] }) {
           </text>
         )}
       </g>
-      {rows.map((_, i) => (
+      {rows.map((row, i) => (
         <circle
           key={i}
-          cx={x(xs[i]!)}
-          cy={y(ys[i]!)}
+          cx={x(row[1]!)}
+          cy={y(row[2] ?? zero)}
           r="5"
           className="fill-primary/55"
         />
@@ -92,9 +95,9 @@ export default function CenterOfMassCalculator({
         : null
   const data = analysis.kind === "valid" ? analysis : null
   const coordinates = data?.center.map(
-    (v, i) => "xyz"[i] + " = " + format(v, lang)
+    (v, i) => "xyz"[i] + " = " + format(v, lang, data.rows, i + 1)
   )
-  const total = data ? format(data.total, lang) : "—"
+  const total = data ? format(data.total, lang, data.rows, 0) : "—"
   const copy = coordinates
     ? [...coordinates, m.total + "  " + total].join("\n")
     : ""

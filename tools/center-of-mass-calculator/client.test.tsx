@@ -8,7 +8,9 @@ afterEach(cleanup)
 function result(input: string, lang = "en") {
   const data = calculate(input, lang)
   if (data.kind !== "valid") throw Error(data.kind)
-  return [data.total, ...data.center].map((n) => format(n, lang))
+  return [data.total, ...data.center].map((n, i) =>
+    format(n, lang, data.rows, i)
+  )
 }
 test("computes 1D, 2D and 3D centers from signed positions", () => {
   expect(result("2 -3\n1 6")).toEqual(["3", "0"])
@@ -71,4 +73,20 @@ test("shows the center, plots all points, projects 3D and removes stale output",
   expect(screen.getByText(m.large)).toBeTruthy()
   fireEvent.click(screen.getByText(m.clear))
   expect((area as HTMLTextAreaElement).value).toBe("")
+})
+
+test("preserves close positions at large offsets and allows mixed delimiters", () => {
+  expect(result("1 100000000000000.1\t2\n1\t100000000000000.3 4")).toEqual([
+    "2",
+    "100000000000000.2",
+    "3",
+  ])
+  expect(result("1 9007199254740992\n1 9007199254740993")).toEqual([
+    "2",
+    "9007199254740992.5",
+  ])
+  expect(result("1 0.1234567890123456789012345")).toEqual([
+    "1",
+    "0.1234567890123456789012345",
+  ])
 })
