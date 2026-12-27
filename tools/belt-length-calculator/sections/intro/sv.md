@@ -2,7 +2,7 @@
 
 För att byta en rem mäter du avståndet mellan axlarnas centrum och tar reda på varje remskivas delningsdiameter. Ange diametrarna i valfri ordning. Om motorfästet är justerbart väljer du **Axelavstånd** och anger delningslängden för en standardrem för att hitta rätt avstånd.
 
-Kontrollera tillverkarens mått. Delningslinjen går inne i remmen, så en mätning runt utsidan ger en annan längd. För en kuggrem multiplicerar du antalet kuggar med delningen. En rem med 260 kuggar och 5 mm delning har en delningslängd på 1 300 mm. För en kilrem bör du kontrollera om katalogen anger innerlängd, ytterlängd eller delningslängd.
+Kontrollera tillverkarens mått. Delningslinjen går inne i remmen, så en mätning runt utsidan ger en annan längd. För en kuggrem multiplicerar du antalet kuggar med delningen. En rem med 260 kuggar och 5 mm delning har en delningslängd på 1300 mm. För en kilrem bör du kontrollera om katalogen anger innerlängd, ytterlängd eller delningslängd.
 
 ## Så beräknas remlängden
 
@@ -12,7 +12,7 @@ För radierna R och r (R ≥ r) och axelavståndet C är `α = asin((R − r) / 
 
 `L = 2C × cos(α) + R × (π + 2α) + r × (π − 2α)`
 
-För remskivor på 100 mm och 200 mm med 400 mm mellan axlarna är varje rak remsträcka cirka 396,86 mm. Remlängden är cirka **1 277,50 mm**. Med två lika stora diametrar D förenklas formeln till `L = 2C + πD`.
+För remskivor på 100 mm och 200 mm med 400 mm mellan axlarna är varje rak remsträcka cirka 396,86 mm. Remlängden är cirka **1277,50 mm**. Med två lika stora diametrar D förenklas formeln till `L = 2C + πD`.
 
 ## Innan du beställer en rem
 

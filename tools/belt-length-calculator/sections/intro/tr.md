@@ -2,7 +2,7 @@
 
 Kayışı değiştirmek için mil merkezleri arasındaki mesafeyi ölçün ve her kasnağın taksimat çapını öğrenin. Çapları istediğiniz sırayla girin. Motor bağlantısı ayarlanabiliyorsa **Eksenler arası mesafe** seçeneğini seçin ve gereken mesafeyi bulmak için standart bir kayışın taksimat uzunluğunu girin.
 
-Üreticinin ölçülerini kontrol edin. Taksimat çizgisi kayışın içinden geçtiği için dış yüzeyden yapılan ölçüm farklı bir uzunluk verir. Triger kayışında diş sayısını diş adımıyla çarpın. 260 dişli ve 5 mm adımlı bir kayışın taksimat uzunluğu 1.300 mm olur. V kayışında katalogda iç uzunluğun, dış uzunluğun veya taksimat uzunluğunun verildiğini kontrol edin.
+Üreticinin ölçülerini kontrol edin. Taksimat çizgisi kayışın içinden geçtiği için dış yüzeyden yapılan ölçüm farklı bir uzunluk verir. Triger kayışında diş sayısını diş adımıyla çarpın. 260 dişli ve 5 mm adımlı bir kayışın taksimat uzunluğu 1300 mm olur. V kayışında katalogda iç uzunluğun, dış uzunluğun veya taksimat uzunluğunun verildiğini kontrol edin.
 
 ## Kayış uzunluğu nasıl hesaplanır
 
@@ -12,7 +12,7 @@ R ve r yarıçapları için R ≥ r ve eksenler arası mesafe C iken radyan cins
 
 `L = 2C × cos(α) + R × (π + 2α) + r × (π − 2α)`
 
-Çapları 100 mm ve 200 mm olan kasnakların merkezleri arasında 400 mm varsa her düz kol yaklaşık 396,86 mm ölçülür. Kayış uzunluğu yaklaşık **1.277,50 mm** olur. İki çap D değerine eşitse formül `L = 2C + πD` biçimine sadeleşir.
+Çapları 100 mm ve 200 mm olan kasnakların merkezleri arasında 400 mm varsa her düz kol yaklaşık 396,86 mm ölçülür. Kayış uzunluğu yaklaşık **1277,50 mm** olur. İki çap D değerine eşitse formül `L = 2C + πD` biçimine sadeleşir.
 
 ## Kayış siparişinden önce
 

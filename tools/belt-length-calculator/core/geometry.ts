@@ -1,5 +1,7 @@
 import { parseDecimalText } from "@workspace/localized-number"
 
+export const minInput = 1e-6
+export const maxInput = 1e9
 export type Unit = "mm" | "in"
 export type Target = "length" | "distance"
 type Field = "a" | "b" | Target
@@ -48,7 +50,7 @@ export function calculate(
     if (!raw) return NaN
     const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
     const n = parsed.kind === "valid" ? Number(parsed.value) : NaN
-    if (!(n >= 1e-6 && n <= 1e9)) {
+    if (!(n >= minInput && n <= maxInput)) {
       errors[key] = "positive"
       return NaN
     }

@@ -2,7 +2,7 @@
 
 Para sustituir una correa, mide la distancia entre los centros de los ejes y consulta el diámetro primitivo de cada polea. Introduce los diámetros en cualquier orden. Si el soporte del motor es ajustable, selecciona **Distancia entre ejes** e introduce la longitud primitiva de una correa comercial para hallar la separación necesaria.
 
-Consulta las dimensiones del fabricante. La línea primitiva pasa por el interior de la correa, por lo que medir el contorno exterior da una longitud diferente. En una correa dentada, multiplica el número de dientes por el paso. Una correa de 260 dientes y 5 mm de paso tiene una longitud primitiva de 1.300 mm. En una correa trapezoidal, comprueba si el catálogo indica la longitud interior, exterior o primitiva.
+Consulta las dimensiones del fabricante. La línea primitiva pasa por el interior de la correa, por lo que medir el contorno exterior da una longitud diferente. En una correa dentada, multiplica el número de dientes por el paso. Una correa de 260 dientes y 5 mm de paso tiene una longitud primitiva de 1300 mm. En una correa trapezoidal, comprueba si el catálogo indica la longitud interior, exterior o primitiva.
 
 ## Cómo se calcula la longitud de la correa
 
@@ -12,7 +12,7 @@ Con radios R y r (R ≥ r) y distancia entre ejes C, sea `α = asin((R − r) / 
 
 `L = 2C × cos(α) + R × (π + 2α) + r × (π − 2α)`
 
-Para poleas de 100 mm y 200 mm separadas 400 mm entre centros, cada tramo recto mide unos 396,86 mm. La longitud de la correa es de unos **1.277,50 mm**. Con dos diámetros iguales D, la fórmula se simplifica a `L = 2C + πD`.
+Para poleas de 100 mm y 200 mm separadas 400 mm entre centros, cada tramo recto mide unos 396,86 mm. La longitud de la correa es de unos **1277,50 mm**. Con dos diámetros iguales D, la fórmula se simplifica a `L = 2C + πD`.
 
 ## Antes de pedir una correa
 

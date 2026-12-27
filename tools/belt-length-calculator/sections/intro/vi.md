@@ -2,7 +2,7 @@
 
 Để thay dây đai, đo khoảng cách giữa tâm hai trục và tra đường kính vòng chia của từng puli. Có thể nhập đường kính theo bất kỳ thứ tự nào. Với giá đỡ động cơ điều chỉnh được, chọn **Khoảng cách tâm** và nhập chiều dài vòng chia của dây đai tiêu chuẩn để tìm khoảng cách cần thiết.
 
-Kiểm tra kích thước của nhà sản xuất. Đường chia nằm bên trong dây đai nên chiều dài đo quanh mặt ngoài sẽ khác. Với dây đai răng, nhân số răng với bước răng. Dây đai 260 răng có bước 5 mm có chiều dài vòng chia 1.300 mm. Với đai thang, kiểm tra xem danh mục ghi chiều dài trong, ngoài hay vòng chia.
+Kiểm tra kích thước của nhà sản xuất. Đường chia nằm bên trong dây đai nên chiều dài đo quanh mặt ngoài sẽ khác. Với dây đai răng, nhân số răng với bước răng. Dây đai 260 răng có bước 5 mm có chiều dài vòng chia 1300 mm. Với đai thang, kiểm tra xem danh mục ghi chiều dài trong, ngoài hay vòng chia.
 
 ## Cách tính chiều dài dây đai
 
@@ -12,7 +12,7 @@ Với bán kính R và r（R ≥ r）và khoảng cách tâm C, đặt `α = asi
 
 `L = 2C × cos(α) + R × (π + 2α) + r × (π − 2α)`
 
-Với puli 100 mm và 200 mm cách tâm 400 mm, mỗi đoạn thẳng dài khoảng 396,86 mm. Chiều dài dây đai khoảng **1.277,50 mm**. Khi hai đường kính đều bằng D, công thức rút gọn thành `L = 2C + πD`.
+Với puli 100 mm và 200 mm cách tâm 400 mm, mỗi đoạn thẳng dài khoảng 396,86 mm. Chiều dài dây đai khoảng **1277,50 mm**. Khi hai đường kính đều bằng D, công thức rút gọn thành `L = 2C + πD`.
 
 ## Trước khi đặt mua dây đai
 

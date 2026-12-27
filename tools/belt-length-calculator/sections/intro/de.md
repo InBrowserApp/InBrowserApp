@@ -2,7 +2,7 @@
 
 Messen Sie zum Austausch eines Riemens den Abstand der Wellenmitten und ermitteln Sie die Teilkreisdurchmesser beider Scheiben. Die Reihenfolge der Durchmesser ist beliebig. Wählen Sie bei einem verstellbaren Motorhalter **Achsabstand** und geben Sie die Teilungslänge eines Standardriemens ein, um den nötigen Abstand zu ermitteln.
 
-Prüfen Sie die Herstellerangaben. Die Teilungslinie verläuft im Inneren des Riemens, daher ergibt eine Messung am Außenumfang eine andere Länge. Multiplizieren Sie bei einem Zahnriemen die Zähnezahl mit der Zahnteilung. Ein Riemen mit 260 Zähnen und 5 mm Teilung hat eine Teilungslänge von 1.300 mm. Prüfen Sie bei einem Keilriemen, ob der Katalog Innen-, Außen- oder Teilungslänge angibt.
+Prüfen Sie die Herstellerangaben. Die Teilungslinie verläuft im Inneren des Riemens, daher ergibt eine Messung am Außenumfang eine andere Länge. Multiplizieren Sie bei einem Zahnriemen die Zähnezahl mit der Zahnteilung. Ein Riemen mit 260 Zähnen und 5 mm Teilung hat eine Teilungslänge von 1300 mm. Prüfen Sie bei einem Keilriemen, ob der Katalog Innen-, Außen- oder Teilungslänge angibt.
 
 ## So wird die Riemenlänge berechnet
 
@@ -12,7 +12,7 @@ Bei den Radien R und r (R ≥ r) und dem Achsabstand C sei `α = asin((R − r) 
 
 `L = 2C × cos(α) + R × (π + 2α) + r × (π − 2α)`
 
-Bei Scheiben mit 100 mm und 200 mm Durchmesser und 400 mm Achsabstand beträgt jede freie Trumlänge etwa 396,86 mm. Die Riemenlänge beträgt etwa **1.277,50 mm**. Bei zwei gleichen Durchmessern D vereinfacht sich die Formel zu `L = 2C + πD`.
+Bei Scheiben mit 100 mm und 200 mm Durchmesser und 400 mm Achsabstand beträgt jede freie Trumlänge etwa 396,86 mm. Die Riemenlänge beträgt etwa **1277,50 mm**. Bei zwei gleichen Durchmessern D vereinfacht sich die Formel zu `L = 2C + πD`.
 
 ## Vor der Bestellung eines Riemens
 

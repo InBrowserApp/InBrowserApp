@@ -2,7 +2,7 @@
 
 Per sostituire una cinghia, misura la distanza tra i centri degli alberi e cerca il diametro primitivo di ciascuna puleggia. Inserisci i diametri in qualsiasi ordine. Se il supporto del motore è regolabile, seleziona **Interasse** e inserisci la lunghezza primitiva di una cinghia standard per trovare la distanza necessaria.
 
-Controlla le dimensioni del produttore. La linea primitiva passa all’interno della cinghia, quindi una misura sulla superficie esterna dà una lunghezza diversa. Per una cinghia dentata, moltiplica il numero di denti per il passo. Una cinghia con 260 denti e passo di 5 mm ha una lunghezza primitiva di 1.300 mm. Per una cinghia trapezoidale, verifica se il catalogo indica la lunghezza interna, esterna o primitiva.
+Controlla le dimensioni del produttore. La linea primitiva passa all’interno della cinghia, quindi una misura sulla superficie esterna dà una lunghezza diversa. Per una cinghia dentata, moltiplica il numero di denti per il passo. Una cinghia con 260 denti e passo di 5 mm ha una lunghezza primitiva di 1300 mm. Per una cinghia trapezoidale, verifica se il catalogo indica la lunghezza interna, esterna o primitiva.
 
 ## Come si calcola la lunghezza della cinghia
 
@@ -12,7 +12,7 @@ Con raggi R e r (R ≥ r) e interasse C, sia `α = asin((R − r) / C)` in radia
 
 `L = 2C × cos(α) + R × (π + 2α) + r × (π − 2α)`
 
-Per pulegge da 100 mm e 200 mm con interasse di 400 mm, ogni tratto rettilineo misura circa 396,86 mm. La lunghezza della cinghia è circa **1.277,50 mm**. Con due diametri uguali D, la formula diventa `L = 2C + πD`.
+Per pulegge da 100 mm e 200 mm con interasse di 400 mm, ogni tratto rettilineo misura circa 396,86 mm. La lunghezza della cinghia è circa **1277,50 mm**. Con due diametri uguali D, la formula diventa `L = 2C + πD`.
 
 ## Prima di ordinare una cinghia
 

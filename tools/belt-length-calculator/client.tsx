@@ -6,6 +6,8 @@ import { Label } from "@workspace/ui/components/ui/label"
 import {
   calculate,
   example,
+  minInput,
+  maxInput,
   type Inputs,
   type Target,
   type Unit,
@@ -23,6 +25,10 @@ function Diagram({
   cos,
   distance: c,
 }: NonNullable<ReturnType<typeof calculate>["result"]>) {
+  const xA = r * k
+  const yA = r * cos
+  const xB = c + s * k
+  const yB = s * cos
   const radius = Math.max(r, s)
   const pad = (r + s + c) * 0.04
   const height = radius + pad
@@ -62,7 +68,10 @@ function Diagram({
         </g>
       ))}
       <path
-        d={`M${r * k} ${-r * cos} L${c + s * k} ${-s * cos} A${s} ${s} 0 ${k < 0 ? 1 : 0} 1 ${c + s * k} ${s * cos} L${r * k} ${r * cos} A${r} ${r} 0 ${k > 0 ? 1 : 0} 1 ${r * k} ${-r * cos}Z`}
+        d={`M${xA} ${-yA} L${xB} ${-yB}
+            A${s} ${s} 0 ${k < 0 ? 1 : 0} 1 ${xB} ${yB}
+            L${xA} ${yA}
+            A${r} ${r} 0 ${k > 0 ? 1 : 0} 1 ${xA} ${-yA}Z`}
         fill="none"
         className="stroke-blue-600 dark:stroke-blue-400"
         strokeWidth="3"
@@ -86,6 +95,7 @@ export default function BeltLengthCalculator({
   const [target, setTarget] = useState<Target>("length")
   const [input, setInput] = useState(() => example())
   const { errors, result, display } = calculate(input, target, unit, lang)
+  const invalid = Object.keys(errors).length > 0
   const fmt = (n: number) =>
     n.toLocaleString(lang, { maximumSignificantDigits: 8, useGrouping: false })
   const rows = result
@@ -127,7 +137,7 @@ export default function BeltLengthCalculator({
             {m[error]}{" "}
             {error === "positive" && (
               <bdi dir="ltr">
-                {fmt(1e-6)} – {fmt(1e9)}
+                {fmt(minInput)} – {fmt(maxInput)}
               </bdi>
             )}
           </p>
@@ -196,7 +206,7 @@ export default function BeltLengthCalculator({
           </Button>
         </div>
       </fieldset>
-      <div className={panel}>
+      <div className={invalid ? "sr-only" : panel}>
         <div role="status" className="grid min-w-0 gap-4 tabular-nums">
           {result ? (
             <>
@@ -221,7 +231,7 @@ export default function BeltLengthCalculator({
                 ))}
               </dl>
             </>
-          ) : (
+          ) : invalid ? null : (
             <p className="text-sm text-muted-foreground">{m.empty}</p>
           )}
         </div>

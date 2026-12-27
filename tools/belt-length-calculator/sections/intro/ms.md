@@ -2,7 +2,7 @@
 
 Untuk menggantikan tali sawat, ukur jarak antara pusat aci dan cari diameter pic setiap takal. Masukkan diameter dalam sebarang urutan. Bagi tapak motor boleh laras, pilih **Jarak pusat** dan masukkan panjang pic tali sawat standard untuk mendapatkan jarak yang diperlukan.
 
-Semak dimensi pengeluar. Garis pic berada di dalam tali sawat, jadi ukuran pada permukaan luar memberikan panjang yang berbeza. Bagi tali sawat pemasaan, darabkan bilangan gigi dengan pic gigi. Tali sawat dengan 260 gigi dan pic 5 mm mempunyai panjang pic 1,300 mm. Bagi tali sawat V, semak sama ada katalog menyenaraikan panjang dalam, luar atau pic.
+Semak dimensi pengeluar. Garis pic berada di dalam tali sawat, jadi ukuran pada permukaan luar memberikan panjang yang berbeza. Bagi tali sawat pemasaan, darabkan bilangan gigi dengan pic gigi. Tali sawat dengan 260 gigi dan pic 5 mm mempunyai panjang pic 1300 mm. Bagi tali sawat V, semak sama ada katalog menyenaraikan panjang dalam, luar atau pic.
 
 ## Cara panjang tali sawat dikira
 
@@ -12,7 +12,7 @@ Dengan jejari R dan r（R ≥ r）dan jarak pusat C, tetapkan `α = asin((R − 
 
 `L = 2C × cos(α) + R × (π + 2α) + r × (π − 2α)`
 
-Bagi takal 100 mm dan 200 mm dengan jarak pusat 400 mm, setiap bahagian lurus kira-kira 396.86 mm. Panjang tali sawat kira-kira **1,277.50 mm**. Jika kedua-dua diameter ialah D, formula menjadi `L = 2C + πD`.
+Bagi takal 100 mm dan 200 mm dengan jarak pusat 400 mm, setiap bahagian lurus kira-kira 396.86 mm. Panjang tali sawat kira-kira **1277.50 mm**. Jika kedua-dua diameter ialah D, formula menjadi `L = 2C + πD`.
 
 ## Sebelum memesan tali sawat
 

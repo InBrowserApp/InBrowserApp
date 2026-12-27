@@ -2,7 +2,7 @@
 
 Meet voor het vervangen van een riem de afstand tussen de asmiddelpunten en zoek de steekdiameter van elke riemschijf op. Voer de diameters in willekeurige volgorde in. Kies bij een verstelbare motorsteun **Hartafstand** en voer de steeklengte van een standaardriem in om de benodigde afstand te vinden.
 
-Controleer de maten van de fabrikant. De steeklijn loopt binnen in de riem, waardoor een meting langs de buitenkant een andere lengte oplevert. Vermenigvuldig bij een tandriem het aantal tanden met de tandsteek. Een riem met 260 tanden en een steek van 5 mm heeft een steeklengte van 1.300 mm. Controleer bij een V-snaar of de catalogus de binnen-, buiten- of steeklengte vermeldt.
+Controleer de maten van de fabrikant. De steeklijn loopt binnen in de riem, waardoor een meting langs de buitenkant een andere lengte oplevert. Vermenigvuldig bij een tandriem het aantal tanden met de tandsteek. Een riem met 260 tanden en een steek van 5 mm heeft een steeklengte van 1300 mm. Controleer bij een V-snaar of de catalogus de binnen-, buiten- of steeklengte vermeldt.
 
 ## Zo wordt de riemlengte berekend
 
@@ -12,7 +12,7 @@ Neem voor de stralen R en r (R ≥ r) en hartafstand C de hoek `α = asin((R −
 
 `L = 2C × cos(α) + R × (π + 2α) + r × (π − 2α)`
 
-Bij schijven van 100 mm en 200 mm met een hartafstand van 400 mm is elk recht riemdeel ongeveer 396,86 mm lang. De riemlengte is ongeveer **1.277,50 mm**. Bij twee gelijke diameters D wordt de formule `L = 2C + πD`.
+Bij schijven van 100 mm en 200 mm met een hartafstand van 400 mm is elk recht riemdeel ongeveer 396,86 mm lang. De riemlengte is ongeveer **1277,50 mm**. Bij twee gelijke diameters D wordt de formule `L = 2C + πD`.
 
 ## Voordat je een riem bestelt
 

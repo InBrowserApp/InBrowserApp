@@ -103,6 +103,7 @@ test("changes the known dimension and clears obsolete output", () => {
   const length = screen.getByLabelText("Belt length (mm)")
   fireEvent.change(length, { target: { value: "700" } })
   expect(screen.getByRole("alert").textContent?.trim()).toBe(m.short)
+  expect(status.textContent).toBe("")
   expect(screen.queryByText(m.copy)).toBeNull()
   fireEvent.change(length, { target: { value: "0" } })
   expect(screen.getByRole("alert").textContent).toContain(m.positive)
