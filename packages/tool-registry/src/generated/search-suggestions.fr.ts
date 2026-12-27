@@ -1418,6 +1418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crossword-maker",
   },
   {
+    category: "math",
+    name: "Calculateur d’angles pour corniches de plafond",
+    slug: "crown-molding-angle-calculator",
+  },
+  {
     category: "science",
     name: "Visionneuse 3D de mailles cristallines cubiques",
     slug: "crystal-unit-cell-viewer",

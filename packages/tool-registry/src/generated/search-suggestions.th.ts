@@ -1418,6 +1418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crossword-maker",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณมุมตัดบัวฝ้าเพดาน",
+    slug: "crown-molding-angle-calculator",
+  },
+  {
     category: "science",
     name: "โปรแกรมดูเซลล์หน่วยผลึกลูกบาศก์",
     slug: "crystal-unit-cell-viewer",

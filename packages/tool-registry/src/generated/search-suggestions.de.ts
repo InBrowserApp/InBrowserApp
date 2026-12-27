@@ -1418,6 +1418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crossword-maker",
   },
   {
+    category: "math",
+    name: "Gehrungsrechner für Deckenleisten",
+    slug: "crown-molding-angle-calculator",
+  },
+  {
     category: "science",
     name: "3D-Betrachter für kubische Elementarzellen",
     slug: "crystal-unit-cell-viewer",

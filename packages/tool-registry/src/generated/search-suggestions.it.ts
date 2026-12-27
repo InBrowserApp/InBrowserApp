@@ -1418,6 +1418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crossword-maker",
   },
   {
+    category: "math",
+    name: "Calcolatore degli angoli per cornici a soffitto",
+    slug: "crown-molding-angle-calculator",
+  },
+  {
     category: "science",
     name: "Visualizzatore di celle elementari cubiche",
     slug: "crystal-unit-cell-viewer",

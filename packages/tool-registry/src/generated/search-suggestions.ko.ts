@@ -1418,6 +1418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crossword-maker",
   },
   {
+    category: "math",
+    name: "천장 몰딩 절단 각도 계산기",
+    slug: "crown-molding-angle-calculator",
+  },
+  {
     category: "science",
     name: "입방 결정 단위 격자 뷰어",
     slug: "crystal-unit-cell-viewer",

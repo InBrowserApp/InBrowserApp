@@ -1418,6 +1418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crossword-maker",
   },
   {
+    category: "math",
+    name: "Crown Molding Angle Calculator",
+    slug: "crown-molding-angle-calculator",
+  },
+  {
     category: "science",
     name: "Cubic Crystal Unit Cell Viewer",
     slug: "crystal-unit-cell-viewer",
