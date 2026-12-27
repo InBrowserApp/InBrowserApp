@@ -77,6 +77,7 @@ export default function FirewoodCordCalculator({
   const id = useId()
   const first = useRef<HTMLInputElement>(null)
   const [values, setValues] = useState(example)
+  const [editing, setEditing] = useState<string>()
   const [units, setUnits] = useState(defaultUnits)
   const { errors, result } = calculate(values, units, lang)
   const empty =
@@ -85,6 +86,10 @@ export default function FirewoodCordCalculator({
     values.rows === "1"
   const fields = [...dimensions, "rows", "price"] as const
   const results = ["cords", "feet", "meters", "perCord", "perMeter"] as const
+  const rows = results.flatMap((key) => {
+    const value = result?.[key]
+    return value ? [{ key, value }] : []
+  })
   const isolate = (v: string) =>
     lang === "ar" || lang === "he" ? "\u2066" + v + "\u2069" : v
   const copy =
@@ -101,9 +106,7 @@ export default function FirewoodCordCalculator({
                     (k === "price" || k === "rows" ? "" : " " + units[k])
                 )
             ),
-          ...results
-            .filter((k) => result[k])
-            .map((k) => m[k] + " · " + isolate(result[k]!)),
+          ...rows.map(({ key, value }) => m[key] + " · " + isolate(value)),
         ].join("\n")
       : ""
   return (
@@ -116,7 +119,8 @@ export default function FirewoodCordCalculator({
         <div className="grid grid-cols-2 gap-3">
           {fields.map((k) => {
             const dimension = k !== "price" && k !== "rows"
-            const error = errors[k]
+            const error =
+              editing === k && errors[k] === "positive" ? undefined : errors[k]
             return (
               <div
                 key={k}
@@ -142,6 +146,8 @@ export default function FirewoodCordCalculator({
                     dir="ltr"
                     inputMode={k === "rows" ? "numeric" : "decimal"}
                     autoComplete="off"
+                    onFocus={() => setEditing(k)}
+                    onBlur={() => setEditing(undefined)}
                     className="h-11 min-w-0 tabular-nums md:text-base"
                     aria-invalid={!!error}
                     aria-describedby={error ? id + k + "Error" : undefined}
@@ -214,20 +220,17 @@ export default function FirewoodCordCalculator({
         <div aria-live="polite">
           {result ? (
             <dl className="grid min-w-0 divide-y">
-              {results.map(
-                (k) =>
-                  result[k] && (
-                    <div
-                      key={k}
-                      className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 py-2"
-                    >
-                      <dt className="font-medium">{m[k]}</dt>
-                      <dd className="ms-auto text-end text-lg font-semibold tabular-nums">
-                        <bdi dir="ltr">{result[k]}</bdi>
-                      </dd>
-                    </div>
-                  )
-              )}
+              {rows.map(({ key, value }) => (
+                <div
+                  key={key}
+                  className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 py-2"
+                >
+                  <dt className="font-medium">{m[key]}</dt>
+                  <dd className="ms-auto text-end text-lg font-semibold tabular-nums">
+                    <bdi dir="ltr">{value}</bdi>
+                  </dd>
+                </div>
+              ))}
             </dl>
           ) : (
             <p className="text-muted-foreground">{m.prompt}</p>

@@ -115,3 +115,16 @@ test("isolates units in right-to-left clipboard text", async () => {
     )
   )
 })
+test("allows typing a sub-unit length and reports zero on blur", () => {
+  render(<FirewoodCordCalculator messages={m} lang="en" />)
+  const length = screen.getAllByRole("textbox")[0]!
+  fireEvent.focus(length)
+  fireEvent.change(length, { target: { value: "0" } })
+  expect(screen.queryByRole("alert")).toBeNull()
+  expect(screen.getByText(m.prompt)).toBeDefined()
+  fireEvent.change(length, { target: { value: "0.4" } })
+  expect(screen.getByText("0.0167")).toBeDefined()
+  fireEvent.change(length, { target: { value: "0" } })
+  fireEvent.blur(length)
+  expect(screen.getByRole("alert").textContent).toBe(m.positive)
+})
