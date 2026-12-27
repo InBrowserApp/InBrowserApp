@@ -1,0 +1,4 @@
+{
+  "name": "Spotify lyssningsstatistik",
+  "description": "Öppna JSON-filer eller en ZIP med din streaminghistorik från Spotify och se lyssningstid och främsta artister och låtar per år. Analysera aktuell eller utökad historik lokalt utan att logga in."
+}

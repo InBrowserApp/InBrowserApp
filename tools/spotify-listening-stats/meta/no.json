@@ -1,0 +1,4 @@
+{
+  "name": "Spotify lyttestatistikk",
+  "description": "Åpne JSON-filer eller en ZIP med strømmehistorikk fra Spotify for å se lyttetid og mest spilte artister og låter per år. Analyser nyere eller utvidet historikk lokalt uten å logge inn."
+}

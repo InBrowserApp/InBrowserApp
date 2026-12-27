@@ -117946,6 +117946,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "spotify-listening-stats",
+    language: "ar",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "de",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "en",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "es",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "fr",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "he",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "hi",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "id",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "it",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "ja",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "ko",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "ms",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "nl",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "no",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "pl",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "pt",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "ru",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "sv",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "th",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "tr",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "vi",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "zh-CN",
+  },
+  {
+    slug: "spotify-listening-stats",
+    language: "zh-TW",
+  },
+  {
     slug: "spreadsheet-data-export",
     language: "ar",
   },

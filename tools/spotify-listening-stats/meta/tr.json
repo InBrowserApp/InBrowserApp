@@ -1,0 +1,4 @@
+{
+  "name": "Spotify Dinleme İstatistikleri",
+  "description": "Spotify dinleme geçmişi JSON dosyalarını veya bir ZIP arşivini açarak yıllara göre dinleme süresini, en çok dinlenen sanatçıları ve şarkıları görün. Yakın veya genişletilmiş geçmişinizi oturum açmadan yerel olarak analiz edin."
+}

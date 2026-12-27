@@ -172637,6 +172637,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "spotify-listening-stats",
+    category: "audio",
+    secondaryCategories: ["json"],
+    icon: "headphones",
+    tags: [
+      "Spotify stats",
+      "Spotify listening history",
+      "Spotify streaming history",
+      "extended streaming history",
+      "Spotify Wrapped",
+      "Spotify minutes",
+      "most played songs",
+      "top artists",
+    ],
+    locales: {
+      ar: {
+        name: "إحصاءات الاستماع على Spotify",
+        description:
+          "افتح ملفات JSON لسجل الاستماع في Spotify أو ملف ZIP للاطلاع على وقت الاستماع وأبرز الفنانين والأغاني حسب السنة. حلّل السجل الحديث أو الممتد محليًا دون تسجيل الدخول.",
+      },
+      de: {
+        name: "Spotify Hörstatistiken",
+        description:
+          "Öffne JSON-Dateien oder ein ZIP mit deinem Spotify Streaming-Verlauf und sieh Hörzeit, Top-Künstler und Titel nach Jahr. Analysiere den aktuellen oder erweiterten Verlauf lokal ohne Anmeldung.",
+      },
+      en: {
+        name: "Spotify Listening Stats",
+        description:
+          "Open Spotify streaming history JSON files or a ZIP to see listening time, top artists and songs by year. Analyze recent or extended history locally without signing in.",
+      },
+      es: {
+        name: "Estadísticas de escucha de Spotify",
+        description:
+          "Abre archivos JSON o un ZIP del historial de streaming de Spotify para ver el tiempo de escucha y los artistas y canciones principales por año. Analiza el historial reciente o ampliado localmente sin iniciar sesión.",
+      },
+      fr: {
+        name: "Statistiques d’écoute Spotify",
+        description:
+          "Ouvrez les fichiers JSON ou un ZIP de votre historique de streaming Spotify pour voir le temps d’écoute et les artistes et titres les plus écoutés par année. Analysez l’historique récent ou étendu localement sans connexion.",
+      },
+      he: {
+        name: "סטטיסטיקות האזנה ב-Spotify",
+        description:
+          "פתיחת קובצי JSON של היסטוריית ההאזנה ב-Spotify או קובץ ZIP להצגת זמן ההאזנה והאמנים והשירים המובילים לפי שנה. אפשר לנתח היסטוריה אחרונה או מורחבת באופן מקומי ללא התחברות.",
+      },
+      hi: {
+        name: "Spotify सुनने के आँकड़े",
+        description:
+          "Spotify स्ट्रीमिंग इतिहास की JSON फ़ाइलें या ZIP खोलकर साल के अनुसार सुनने का समय, शीर्ष कलाकार और गाने देखें। बिना साइन इन किए हाल का या विस्तृत इतिहास अपने डिवाइस पर विश्लेषित करें।",
+      },
+      id: {
+        name: "Statistik Mendengarkan Spotify",
+        description:
+          "Buka file JSON riwayat streaming Spotify atau ZIP untuk melihat waktu mendengarkan, artis dan lagu teratas per tahun. Analisis riwayat terbaru atau lengkap secara lokal tanpa masuk.",
+      },
+      it: {
+        name: "Statistiche di ascolto Spotify",
+        description:
+          "Apri i file JSON o uno ZIP della cronologia dello streaming Spotify per vedere il tempo di ascolto e i principali artisti e brani per anno. Analizza la cronologia recente o estesa localmente senza accedere.",
+      },
+      ja: {
+        name: "Spotify 再生統計",
+        description:
+          "Spotify の再生履歴 JSON ファイルや ZIP を開き、年ごとの再生時間や人気のアーティスト、曲を確認できます。ログインせずに最近または拡張履歴をローカルで分析します。",
+      },
+      ko: {
+        name: "Spotify 청취 통계",
+        description:
+          "Spotify 스트리밍 기록 JSON 파일이나 ZIP을 열어 연도별 청취 시간과 인기 아티스트 및 곡을 확인하세요. 로그인 없이 최근 또는 확장 기록을 로컬에서 분석합니다.",
+      },
+      ms: {
+        name: "Statistik Pendengaran Spotify",
+        description:
+          "Buka fail JSON sejarah penstriman Spotify atau ZIP untuk melihat masa mendengar, artis dan lagu teratas mengikut tahun. Analisis sejarah terkini atau lanjutan secara setempat tanpa log masuk.",
+      },
+      nl: {
+        name: "Spotify luisterstatistieken",
+        description:
+          "Open JSON-bestanden of een ZIP van je Spotify streaminggeschiedenis en bekijk luistertijd en populairste artiesten en nummers per jaar. Analyseer recente of uitgebreide geschiedenis lokaal zonder in te loggen.",
+      },
+      no: {
+        name: "Spotify lyttestatistikk",
+        description:
+          "Åpne JSON-filer eller en ZIP med strømmehistorikk fra Spotify for å se lyttetid og mest spilte artister og låter per år. Analyser nyere eller utvidet historikk lokalt uten å logge inn.",
+      },
+      pl: {
+        name: "Statystyki słuchania Spotify",
+        description:
+          "Otwórz pliki JSON historii odtwarzania Spotify lub archiwum ZIP, aby zobaczyć czas słuchania oraz najpopularniejszych wykonawców i utwory w poszczególnych latach. Analizuj ostatnią lub rozszerzoną historię lokalnie bez logowania.",
+      },
+      pt: {
+        name: "Estatísticas de audição do Spotify",
+        description:
+          "Abra arquivos JSON ou um ZIP do histórico de streaming do Spotify para ver o tempo de audição e os principais artistas e músicas por ano. Analise o histórico recente ou completo localmente sem entrar na conta.",
+      },
+      ru: {
+        name: "Статистика прослушиваний Spotify",
+        description:
+          "Откройте файлы JSON с историей прослушиваний Spotify или архив ZIP, чтобы узнать время прослушивания и увидеть любимых исполнителей и треки по годам. Анализируйте недавнюю или расширенную историю локально без входа в аккаунт.",
+      },
+      sv: {
+        name: "Spotify lyssningsstatistik",
+        description:
+          "Öppna JSON-filer eller en ZIP med din streaminghistorik från Spotify och se lyssningstid och främsta artister och låtar per år. Analysera aktuell eller utökad historik lokalt utan att logga in.",
+      },
+      th: {
+        name: "สถิติการฟัง Spotify",
+        description:
+          "เปิดไฟล์ JSON ประวัติการสตรีม Spotify หรือ ZIP เพื่อดูเวลาฟัง ศิลปินและเพลงยอดนิยมแยกตามปี วิเคราะห์ประวัติล่าสุดหรือประวัติย้อนหลังในเครื่องโดยไม่ต้องลงชื่อเข้าใช้",
+      },
+      tr: {
+        name: "Spotify Dinleme İstatistikleri",
+        description:
+          "Spotify dinleme geçmişi JSON dosyalarını veya bir ZIP arşivini açarak yıllara göre dinleme süresini, en çok dinlenen sanatçıları ve şarkıları görün. Yakın veya genişletilmiş geçmişinizi oturum açmadan yerel olarak analiz edin.",
+      },
+      vi: {
+        name: "Thống kê nghe Spotify",
+        description:
+          "Mở tệp JSON lịch sử phát Spotify hoặc ZIP để xem thời gian nghe, nghệ sĩ và bài hát hàng đầu theo năm. Phân tích lịch sử gần đây hoặc mở rộng ngay trên máy mà không cần đăng nhập.",
+      },
+      "zh-CN": {
+        name: "Spotify 收听统计",
+        description:
+          "打开 Spotify 播放历史 JSON 文件或 ZIP，按年份查看收听时长、热门艺人和歌曲。无需登录，在本地分析近期或扩展历史。",
+      },
+      "zh-TW": {
+        name: "Spotify 收聽統計",
+        description:
+          "開啟 Spotify 播放紀錄 JSON 檔案或 ZIP，依年份查看收聽時間、熱門藝人和歌曲。無需登入，即可在本機分析近期或延伸紀錄。",
+      },
+    },
+    relatedTools: [
+      "m3u-to-csv-converter",
+      "json-to-csv-converter",
+      "goodreads-reading-stats",
+    ],
+  },
+  {
     slug: "spreadsheet-data-export",
     category: "spreadsheet",
     secondaryCategories: ["json"],
@@ -378514,6 +378652,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "bike-gear-calculator",
       "triangle-calculator",
       "unit-converter",
+    ],
+  },
+  "spotify-listening-stats": {
+    slug: "spotify-listening-stats",
+    category: "audio",
+    secondaryCategories: ["json"],
+    icon: "headphones",
+    tags: [
+      "Spotify stats",
+      "Spotify listening history",
+      "Spotify streaming history",
+      "extended streaming history",
+      "Spotify Wrapped",
+      "Spotify minutes",
+      "most played songs",
+      "top artists",
+    ],
+    locales: {
+      ar: {
+        name: "إحصاءات الاستماع على Spotify",
+        description:
+          "افتح ملفات JSON لسجل الاستماع في Spotify أو ملف ZIP للاطلاع على وقت الاستماع وأبرز الفنانين والأغاني حسب السنة. حلّل السجل الحديث أو الممتد محليًا دون تسجيل الدخول.",
+      },
+      de: {
+        name: "Spotify Hörstatistiken",
+        description:
+          "Öffne JSON-Dateien oder ein ZIP mit deinem Spotify Streaming-Verlauf und sieh Hörzeit, Top-Künstler und Titel nach Jahr. Analysiere den aktuellen oder erweiterten Verlauf lokal ohne Anmeldung.",
+      },
+      en: {
+        name: "Spotify Listening Stats",
+        description:
+          "Open Spotify streaming history JSON files or a ZIP to see listening time, top artists and songs by year. Analyze recent or extended history locally without signing in.",
+      },
+      es: {
+        name: "Estadísticas de escucha de Spotify",
+        description:
+          "Abre archivos JSON o un ZIP del historial de streaming de Spotify para ver el tiempo de escucha y los artistas y canciones principales por año. Analiza el historial reciente o ampliado localmente sin iniciar sesión.",
+      },
+      fr: {
+        name: "Statistiques d’écoute Spotify",
+        description:
+          "Ouvrez les fichiers JSON ou un ZIP de votre historique de streaming Spotify pour voir le temps d’écoute et les artistes et titres les plus écoutés par année. Analysez l’historique récent ou étendu localement sans connexion.",
+      },
+      he: {
+        name: "סטטיסטיקות האזנה ב-Spotify",
+        description:
+          "פתיחת קובצי JSON של היסטוריית ההאזנה ב-Spotify או קובץ ZIP להצגת זמן ההאזנה והאמנים והשירים המובילים לפי שנה. אפשר לנתח היסטוריה אחרונה או מורחבת באופן מקומי ללא התחברות.",
+      },
+      hi: {
+        name: "Spotify सुनने के आँकड़े",
+        description:
+          "Spotify स्ट्रीमिंग इतिहास की JSON फ़ाइलें या ZIP खोलकर साल के अनुसार सुनने का समय, शीर्ष कलाकार और गाने देखें। बिना साइन इन किए हाल का या विस्तृत इतिहास अपने डिवाइस पर विश्लेषित करें।",
+      },
+      id: {
+        name: "Statistik Mendengarkan Spotify",
+        description:
+          "Buka file JSON riwayat streaming Spotify atau ZIP untuk melihat waktu mendengarkan, artis dan lagu teratas per tahun. Analisis riwayat terbaru atau lengkap secara lokal tanpa masuk.",
+      },
+      it: {
+        name: "Statistiche di ascolto Spotify",
+        description:
+          "Apri i file JSON o uno ZIP della cronologia dello streaming Spotify per vedere il tempo di ascolto e i principali artisti e brani per anno. Analizza la cronologia recente o estesa localmente senza accedere.",
+      },
+      ja: {
+        name: "Spotify 再生統計",
+        description:
+          "Spotify の再生履歴 JSON ファイルや ZIP を開き、年ごとの再生時間や人気のアーティスト、曲を確認できます。ログインせずに最近または拡張履歴をローカルで分析します。",
+      },
+      ko: {
+        name: "Spotify 청취 통계",
+        description:
+          "Spotify 스트리밍 기록 JSON 파일이나 ZIP을 열어 연도별 청취 시간과 인기 아티스트 및 곡을 확인하세요. 로그인 없이 최근 또는 확장 기록을 로컬에서 분석합니다.",
+      },
+      ms: {
+        name: "Statistik Pendengaran Spotify",
+        description:
+          "Buka fail JSON sejarah penstriman Spotify atau ZIP untuk melihat masa mendengar, artis dan lagu teratas mengikut tahun. Analisis sejarah terkini atau lanjutan secara setempat tanpa log masuk.",
+      },
+      nl: {
+        name: "Spotify luisterstatistieken",
+        description:
+          "Open JSON-bestanden of een ZIP van je Spotify streaminggeschiedenis en bekijk luistertijd en populairste artiesten en nummers per jaar. Analyseer recente of uitgebreide geschiedenis lokaal zonder in te loggen.",
+      },
+      no: {
+        name: "Spotify lyttestatistikk",
+        description:
+          "Åpne JSON-filer eller en ZIP med strømmehistorikk fra Spotify for å se lyttetid og mest spilte artister og låter per år. Analyser nyere eller utvidet historikk lokalt uten å logge inn.",
+      },
+      pl: {
+        name: "Statystyki słuchania Spotify",
+        description:
+          "Otwórz pliki JSON historii odtwarzania Spotify lub archiwum ZIP, aby zobaczyć czas słuchania oraz najpopularniejszych wykonawców i utwory w poszczególnych latach. Analizuj ostatnią lub rozszerzoną historię lokalnie bez logowania.",
+      },
+      pt: {
+        name: "Estatísticas de audição do Spotify",
+        description:
+          "Abra arquivos JSON ou um ZIP do histórico de streaming do Spotify para ver o tempo de audição e os principais artistas e músicas por ano. Analise o histórico recente ou completo localmente sem entrar na conta.",
+      },
+      ru: {
+        name: "Статистика прослушиваний Spotify",
+        description:
+          "Откройте файлы JSON с историей прослушиваний Spotify или архив ZIP, чтобы узнать время прослушивания и увидеть любимых исполнителей и треки по годам. Анализируйте недавнюю или расширенную историю локально без входа в аккаунт.",
+      },
+      sv: {
+        name: "Spotify lyssningsstatistik",
+        description:
+          "Öppna JSON-filer eller en ZIP med din streaminghistorik från Spotify och se lyssningstid och främsta artister och låtar per år. Analysera aktuell eller utökad historik lokalt utan att logga in.",
+      },
+      th: {
+        name: "สถิติการฟัง Spotify",
+        description:
+          "เปิดไฟล์ JSON ประวัติการสตรีม Spotify หรือ ZIP เพื่อดูเวลาฟัง ศิลปินและเพลงยอดนิยมแยกตามปี วิเคราะห์ประวัติล่าสุดหรือประวัติย้อนหลังในเครื่องโดยไม่ต้องลงชื่อเข้าใช้",
+      },
+      tr: {
+        name: "Spotify Dinleme İstatistikleri",
+        description:
+          "Spotify dinleme geçmişi JSON dosyalarını veya bir ZIP arşivini açarak yıllara göre dinleme süresini, en çok dinlenen sanatçıları ve şarkıları görün. Yakın veya genişletilmiş geçmişinizi oturum açmadan yerel olarak analiz edin.",
+      },
+      vi: {
+        name: "Thống kê nghe Spotify",
+        description:
+          "Mở tệp JSON lịch sử phát Spotify hoặc ZIP để xem thời gian nghe, nghệ sĩ và bài hát hàng đầu theo năm. Phân tích lịch sử gần đây hoặc mở rộng ngay trên máy mà không cần đăng nhập.",
+      },
+      "zh-CN": {
+        name: "Spotify 收听统计",
+        description:
+          "打开 Spotify 播放历史 JSON 文件或 ZIP，按年份查看收听时长、热门艺人和歌曲。无需登录，在本地分析近期或扩展历史。",
+      },
+      "zh-TW": {
+        name: "Spotify 收聽統計",
+        description:
+          "開啟 Spotify 播放紀錄 JSON 檔案或 ZIP，依年份查看收聽時間、熱門藝人和歌曲。無需登入，即可在本機分析近期或延伸紀錄。",
+      },
+    },
+    relatedTools: [
+      "m3u-to-csv-converter",
+      "json-to-csv-converter",
+      "goodreads-reading-stats",
     ],
   },
   "spreadsheet-data-export": {

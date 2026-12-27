@@ -6413,6 +6413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spoke-length-calculator",
   },
   {
+    category: "audio",
+    name: "Spotify Hörstatistiken",
+    slug: "spotify-listening-stats",
+  },
+  {
     category: "spreadsheet",
     name: "Daten aus Excel und Apple Numbers exportieren",
     slug: "spreadsheet-data-export",

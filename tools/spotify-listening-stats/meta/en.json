@@ -1,0 +1,4 @@
+{
+  "name": "Spotify Listening Stats",
+  "description": "Open Spotify streaming history JSON files or a ZIP to see listening time, top artists and songs by year. Analyze recent or extended history locally without signing in."
+}
