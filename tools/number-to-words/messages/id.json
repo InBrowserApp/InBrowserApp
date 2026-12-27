@@ -1,0 +1,17 @@
+{
+  "input": "Angka",
+  "hint": "Gunakan pemisah desimal seperti pada {example}. Jangan masukkan simbol mata uang atau pemisah ribuan.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "us": "Bahasa Inggris Amerika",
+  "uk": "Bahasa Inggris Britania",
+  "usd": "Dolar AS dalam kata",
+  "check": "Baris jumlah cek AS",
+  "empty": "Masukkan angka untuk melihat penulisannya dalam bahasa Inggris.",
+  "invalid": "Masukkan angka seperti {example} tanpa pemisah kelompok atau notasi eksponen.",
+  "limit": "Gunakan maksimal 21 digit sebelum pemisah desimal dan 20 digit setelahnya.",
+  "money": "Untuk jumlah dolar dan cek, masukkan nilai tidak negatif tanpa pecahan kurang dari satu sen.",
+  "copy": "Salin",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

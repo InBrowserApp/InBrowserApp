@@ -1,0 +1,17 @@
+{
+  "input": "Liczba",
+  "hint": "Użyj separatora dziesiętnego widocznego w przykładzie {example}. Pomiń symbole walut i separatory tysięcy.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "us": "Angielski amerykański",
+  "uk": "Angielski brytyjski",
+  "usd": "Dolary amerykańskie słownie",
+  "check": "Kwota na czeku amerykańskim",
+  "empty": "Wpisz liczbę, aby zobaczyć jej zapis słowny po angielsku.",
+  "invalid": "Wpisz liczbę taką jak {example}, bez separatorów grup i wykładników.",
+  "limit": "Użyj najwyżej 21 cyfr przed separatorem dziesiętnym i 20 po nim.",
+  "money": "Dla kwot w dolarach i czeków wpisz wartość nieujemną bez ułamków centa.",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

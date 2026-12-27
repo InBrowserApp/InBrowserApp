@@ -1,0 +1,17 @@
+{
+  "input": "Tall",
+  "hint": "Bruk desimalskilletegnet vist i {example}. Utelat valutasymboler og tusenskilletegn.",
+  "example": "Last eksempel",
+  "clear": "Tøm",
+  "us": "Amerikansk engelsk",
+  "uk": "Britisk engelsk",
+  "usd": "Amerikanske dollar med ord",
+  "check": "Amerikansk sjekklinje",
+  "empty": "Skriv inn et tall for å se det skrevet på engelsk.",
+  "invalid": "Skriv inn et tall som {example}, uten gruppering eller eksponenter.",
+  "limit": "Bruk opptil 21 sifre før desimalskilletegnet og 20 etter.",
+  "money": "For dollarbeløp og sjekker, skriv inn en ikke-negativ verdi uten brøkdeler av en cent.",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

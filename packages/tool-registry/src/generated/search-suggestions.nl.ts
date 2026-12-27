@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-list-generator",
   },
   {
+    category: "math",
+    name: "Getallen naar Engelse woorden omzetten",
+    slug: "number-to-words",
+  },
+  {
     category: "spreadsheet",
     name: "Numbers-naar-XLSX-converter",
     slug: "numbers-to-xlsx-converter",

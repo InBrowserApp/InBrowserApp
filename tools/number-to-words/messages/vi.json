@@ -1,0 +1,17 @@
+{
+  "input": "Số",
+  "hint": "Dùng dấu thập phân như trong {example}. Không nhập ký hiệu tiền tệ hay dấu phân tách hàng nghìn.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "us": "Tiếng Anh Mỹ",
+  "uk": "Tiếng Anh Anh",
+  "usd": "Đô la Mỹ bằng chữ",
+  "check": "Dòng số tiền trên séc Mỹ",
+  "empty": "Nhập số để xem cách viết bằng tiếng Anh.",
+  "invalid": "Nhập số như {example}, không dùng dấu phân nhóm hoặc ký hiệu số mũ.",
+  "limit": "Nhập tối đa 21 chữ số trước và 20 chữ số sau dấu thập phân.",
+  "money": "Với số tiền đô la và séc, hãy nhập giá trị không âm và không có phần nhỏ hơn một cent.",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Không sao chép được"
+}

@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-list-generator",
   },
   {
+    category: "math",
+    name: "Chuyển số thành chữ tiếng Anh",
+    slug: "number-to-words",
+  },
+  {
     category: "spreadsheet",
     name: "Trình chuyển đổi Numbers sang XLSX",
     slug: "numbers-to-xlsx-converter",

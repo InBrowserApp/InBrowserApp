@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-list-generator",
   },
   {
+    category: "math",
+    name: "แปลงตัวเลขเป็นคำภาษาอังกฤษ",
+    slug: "number-to-words",
+  },
+  {
     category: "spreadsheet",
     name: "โปรแกรมแปลง Numbers เป็น XLSX",
     slug: "numbers-to-xlsx-converter",

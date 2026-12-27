@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-list-generator",
   },
   {
+    category: "math",
+    name: "Écrire les nombres en lettres en anglais",
+    slug: "number-to-words",
+  },
+  {
     category: "spreadsheet",
     name: "Convertisseur Numbers en XLSX",
     slug: "numbers-to-xlsx-converter",

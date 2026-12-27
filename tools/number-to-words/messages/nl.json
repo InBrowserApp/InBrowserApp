@@ -1,0 +1,17 @@
+{
+  "input": "Getal",
+  "hint": "Gebruik het decimaalteken in {example}. Laat valutasymbolen en scheidingstekens voor duizendtallen weg.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "us": "Amerikaans Engels",
+  "uk": "Brits Engels",
+  "usd": "Amerikaanse dollars voluit",
+  "check": "Amerikaanse chequeregel",
+  "empty": "Voer een getal in om het uitgeschreven in het Engels te zien.",
+  "invalid": "Voer een getal zoals {example} in, zonder groepering of exponenten.",
+  "limit": "Gebruik maximaal 21 cijfers vóór en 20 cijfers na het decimaalteken.",
+  "money": "Voer voor dollarbedragen en cheques een niet-negatieve waarde zonder fracties van een cent in.",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

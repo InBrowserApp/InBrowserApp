@@ -897,6 +897,7 @@
     "@tool/number-extractor": "workspace:*",
     "@tool/number-line-generator": "workspace:*",
     "@tool/number-list-generator": "workspace:*",
+    "@tool/number-to-words": "workspace:*",
     "@tool/numbers-to-xlsx-converter": "workspace:*",
     "@tool/numpy-viewer": "workspace:*",
     "@tool/obj-to-stl-converter": "workspace:*",

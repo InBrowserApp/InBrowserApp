@@ -1,0 +1,17 @@
+{
+  "input": "Numero",
+  "hint": "Usa il separatore decimale mostrato in {example}. Ometti i simboli di valuta e i separatori delle migliaia.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "us": "Inglese americano",
+  "uk": "Inglese britannico",
+  "usd": "Dollari statunitensi in lettere",
+  "check": "Riga assegno statunitense",
+  "empty": "Inserisci un numero per vederlo scritto in inglese.",
+  "invalid": "Inserisci un numero come {example}, senza separatori delle migliaia né esponenti.",
+  "limit": "Usa fino a 21 cifre prima del separatore decimale e 20 dopo.",
+  "money": "Per importi in dollari e assegni, inserisci un valore non negativo senza frazioni di centesimo.",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

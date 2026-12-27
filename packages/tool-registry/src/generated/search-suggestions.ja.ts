@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-list-generator",
   },
   {
+    category: "math",
+    name: "数字の英語表記変換",
+    slug: "number-to-words",
+  },
+  {
     category: "spreadsheet",
     name: "NumbersからXLSXへの変換ツール",
     slug: "numbers-to-xlsx-converter",

@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-list-generator",
   },
   {
+    category: "math",
+    name: "संख्या को अंग्रेज़ी शब्दों में बदलें",
+    slug: "number-to-words",
+  },
+  {
     category: "spreadsheet",
     name: "Numbers से XLSX कन्वर्टर",
     slug: "numbers-to-xlsx-converter",

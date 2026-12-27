@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-list-generator",
   },
   {
+    category: "math",
+    name: "המרת מספרים למילים באנגלית",
+    slug: "number-to-words",
+  },
+  {
     category: "spreadsheet",
     name: "ממיר Numbers ל-XLSX",
     slug: "numbers-to-xlsx-converter",
