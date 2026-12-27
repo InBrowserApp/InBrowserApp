@@ -1,9 +1,9 @@
 import { test, expect } from "vitest"
-import { calculate, readTime, clock } from "./pace"
+import { calculate, readTime, clockFormatter } from "./pace"
 
 test("normalizes local decimal times and requires valid stopwatch fields", () => {
   function read(minutes: string, seconds: string, lang = "en") {
-    return readTime({ minutes, seconds }, lang)
+    return readTime({ minutes, seconds }, lang).ticks
   }
   expect(read(" ", "")).toBeNull()
   expect(read("6", "")).toBe(36000)
@@ -26,10 +26,11 @@ test("normalizes local decimal times and requires valid stopwatch fields", () =>
 })
 
 test("uses the slope between time trials and rounds each repeat independently", () => {
+  const clock = clockFormatter("en")
   const result = calculate(40000, 19000)!
   expect(result.pace).toBe(10500)
   expect(result.speed).toBeCloseTo(200 / 210)
-  expect(result.targets.map((t) => clock(t.ticks, "en"))).toEqual([
+  expect(result.targets.map((t) => clock(t.ticks))).toEqual([
     "0:26.25",
     "0:52.5",
     "3:30",
@@ -38,10 +39,10 @@ test("uses the slope between time trials and rounds each repeat independently", 
   const half = calculate(40001, 19000)!
   expect(half.pace).toBe(10501)
   expect(half.targets.map((t) => t.ticks)).toEqual([2625, 5250, 21001, 42002])
-  expect(clock(half.pace, "fr")).toBe("1:45,01")
-  expect(clock(calculate(43999, 20000)!.pace, "en")).toBe("2:00")
-  expect(clock(calculate(30999, 1900)!.pace, "en")).toBe("2:25.5")
-  expect(clock(calculate(3, 1)!.targets[0]!.ticks, "en")).toBe("< 0:00.01")
+  expect(clockFormatter("fr")(half.pace)).toBe("1:45,01")
+  expect(clock(calculate(43999, 20000)!.pace)).toBe("2:00")
+  expect(clock(calculate(30999, 1900)!.pace)).toBe("2:25.5")
+  expect(clock(calculate(3, 1)!.targets[0]!.ticks)).toBe("< 0:00.01")
   expect(calculate(38000, 19000)).toBeNull()
   expect(calculate(18000, 19000)).toBeNull()
 })

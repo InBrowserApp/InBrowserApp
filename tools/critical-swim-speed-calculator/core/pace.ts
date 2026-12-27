@@ -3,7 +3,7 @@ import { parseDecimalText } from "@workspace/localized-number"
 export type Time = { minutes: string; seconds: string }
 
 export function readTime({ minutes, seconds }: Time, lang: string) {
-  if (!minutes.trim() && !seconds.trim()) return null
+  if (!minutes.trim() && !seconds.trim()) return { ticks: null }
   function read(raw: string, pattern: RegExp) {
     const parsed = parseDecimalText(
       raw.trim().replace(/[０-９．，]/g, (c) => c.normalize("NFKC")) || "0",
@@ -16,8 +16,10 @@ export function readTime({ minutes, seconds }: Time, lang: string) {
   }
   const m = read(minutes, /^\d+$/)
   const s = read(seconds, /^\d+(?:\.\d{0,2})?$/)
-  if (!(m <= 999 && s < 60)) return NaN
-  return m * 6000 + Math.round(s * 100) || NaN
+  const zero = m === 0 && s === 0
+  const invalid = { minutes: zero || !(m <= 999), seconds: zero || !(s < 60) }
+  if (invalid.minutes || invalid.seconds) return { ticks: NaN, invalid }
+  return { ticks: m * 6000 + Math.round(s * 100) }
 }
 
 // All clock values are in hundredths. Round only at the requested distance.
@@ -34,12 +36,14 @@ export function calculate(long: number, short: number) {
   }
 }
 
-export function clock(ticks: number, lang: string) {
+export function clockFormatter(lang: string) {
   const seconds = new Intl.NumberFormat(lang, {
     minimumIntegerDigits: 2,
     maximumFractionDigits: 2,
     numberingSystem: "latn",
   }).format
-  if (!ticks) return "< 0:" + seconds(0.01)
-  return Math.floor(ticks / 6000) + ":" + seconds((ticks % 6000) / 100)
+  return (ticks: number) => {
+    if (!ticks) return "< 0:" + seconds(0.01)
+    return Math.floor(ticks / 6000) + ":" + seconds((ticks % 6000) / 100)
+  }
 }

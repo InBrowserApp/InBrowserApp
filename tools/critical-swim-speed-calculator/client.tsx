@@ -2,7 +2,7 @@ import { useEffect, useId, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
-import { calculate, clock, readTime } from "./core/pace"
+import { calculate, clockFormatter, readTime } from "./core/pace"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 const blank = { minutes: "", seconds: "" }
@@ -30,39 +30,22 @@ export default function CriticalSwimSpeedCalculator({
   const [unit, setUnit] = useState("m")
   const long = readTime(times[400], lang)
   const short = readTime(times[200], lang)
-  const result = long && short ? calculate(long, short) : null
+  const result =
+    long.ticks && short.ticks ? calculate(long.ticks, short.ticks) : null
   const error =
-    Number.isNaN(long) || Number.isNaN(short)
+    long.invalid || short.invalid
       ? "invalid"
-      : long && short && !result
+      : long.ticks && short.ticks && !result
         ? "check"
         : ""
-  const pace = result ? clock(result.pace, lang) : ""
-  const speed = result
-    ? new Intl.NumberFormat(lang, { maximumFractionDigits: 3 }).format(
-        result.speed
-      ) +
-      " " +
-      unit +
-      "/s"
-    : ""
-  const targets = result?.targets.map(({ distance, ticks }) => ({
-    name: distance + " " + unit,
-    value: clock(ticks, lang),
-  }))
-  const copy = targets
-    ? [
-        m.pace + ": " + pace + " / 100 " + unit,
-        m.speed + ": " + speed,
-        m.targets,
-        ...targets.map(({ name, value }) => name + ": " + value),
-      ].join("\n")
-    : ""
+  const output = result && formatResult(result, lang, unit, m)
 
-  function trial(distance: 400 | 200, value: number | null) {
-    const invalid = Number.isNaN(value) || error === "check"
+  function trial(distance: 400 | 200, time: ReturnType<typeof readTime>) {
     return (
-      <fieldset className="min-w-0">
+      <fieldset
+        className="min-w-0"
+        aria-describedby={error === "check" ? id : undefined}
+      >
         <legend className="mb-2 font-medium">
           <bdi dir="ltr">
             {distance} {unit}
@@ -82,8 +65,8 @@ export default function CriticalSwimSpeedCalculator({
                 autoComplete="off"
                 placeholder="0"
                 value={times[distance][key]}
-                aria-invalid={invalid}
-                aria-describedby={invalid ? id : undefined}
+                aria-invalid={time.invalid?.[key]}
+                aria-describedby={time.invalid?.[key] ? id : undefined}
                 onChange={(e) =>
                   setTimes({
                     ...times,
@@ -115,7 +98,9 @@ export default function CriticalSwimSpeedCalculator({
               className={action}
               size="sm"
               variant="ghost"
-              disabled={long === null && short === null}
+              disabled={
+                !Object.values(times).some((t) => t.minutes || t.seconds)
+              }
               onClick={() => setTimes(empty)}
             >
               {m.clear}
@@ -150,21 +135,21 @@ export default function CriticalSwimSpeedCalculator({
             dir="ltr"
           >
             <span className="text-4xl font-semibold tabular-nums">
-              {pace || "—"}
+              {output?.pace ?? "—"}
             </span>
             <span className="text-muted-foreground">/ 100 {unit}</span>
           </div>
-          {targets ? (
+          {output ? (
             <>
               <div className={bar + " text-sm"}>
                 <span className="text-muted-foreground">{m.speed}</span>
                 <bdi dir="ltr" className="font-medium tabular-nums">
-                  {speed}
+                  {output.speed}
                 </bdi>
               </div>
               <h3 className="border-t pt-4 font-medium">{m.targets}</h3>
               <dl className="grid gap-3">
-                {targets.map(({ name, value }) => (
+                {output.targets.map(({ name, value }) => (
                   <div key={name} className={bar}>
                     <dt className="text-sm text-muted-foreground">
                       <bdi dir="ltr">{name}</bdi>
@@ -180,17 +165,47 @@ export default function CriticalSwimSpeedCalculator({
             !error && <p className="text-sm text-muted-foreground">{m.empty}</p>
           )}
         </div>
-        <ToolCopyButton
-          key={copy}
-          value={copy}
-          variant="default"
-          size="default"
-          className={action}
-          copyLabel={m.copy}
-          copiedLabel={m.copied}
-          failedLabel={m.failed}
-        />
+        {output && (
+          <ToolCopyButton
+            key={output.copy}
+            value={output.copy}
+            variant="default"
+            size="default"
+            className={action}
+            copyLabel={m.copy}
+            copiedLabel={m.copied}
+            failedLabel={m.failed}
+          />
+        )}
       </section>
     </div>
   )
+}
+
+function formatResult(
+  result: NonNullable<ReturnType<typeof calculate>>,
+  lang: string,
+  unit: string,
+  m: Messages
+) {
+  const clock = clockFormatter(lang)
+  const pace = clock(result.pace)
+  const speed =
+    result.speed.toLocaleString(lang, { maximumFractionDigits: 3 }) +
+    " " +
+    unit +
+    "/s"
+  const targets = result.targets.map(({ distance, ticks }) => ({
+    name: distance + " " + unit,
+    value: clock(ticks),
+  }))
+  const ltr = (value: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value
+  const copy = [
+    m.pace + ": " + ltr(pace + " / 100 " + unit),
+    m.speed + ": " + ltr(speed),
+    m.targets,
+    ...targets.map(({ name, value }) => ltr(name + ": " + value)),
+  ].join("\n")
+  return { pace, speed, targets, copy }
 }
