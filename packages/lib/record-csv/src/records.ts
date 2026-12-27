@@ -1,6 +1,5 @@
 import { parseCsv } from "./table"
-
-export { separators } from "./grid"
+import { delimiters } from "./separators"
 
 // Keep physical blank lines separate from quoted empty cells. Ask the caller
 // to choose when several delimiters produce consistent columns.
@@ -29,7 +28,7 @@ export function readRecords(
       !source.includes('"') &&
       columns > 1
     ) {
-      for (const candidate of [",", ";", "|", "\t"]) {
+      for (const candidate of delimiters) {
         if (candidate === format.delimiter) continue
         const width = records[0]!.join("").split(candidate).length
         if (

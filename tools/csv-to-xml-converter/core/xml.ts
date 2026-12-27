@@ -1,5 +1,5 @@
 import { readRecords } from "@workspace/record-csv/records"
-export { separators } from "@workspace/record-csv/records"
+export { separators } from "@workspace/record-csv/separators"
 
 export const limit = 256 * 1024
 const encoder = new TextEncoder()

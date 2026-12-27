@@ -49,6 +49,7 @@ test("downloads complete JSONL and suppresses stale results after errors", async
   ).toBe(true)
   fireEvent.click(screen.getByLabelText(m.header))
   fireEvent.change(screen.getByRole("combobox"), { target: { value: ";" } })
+  expect(screen.getByRole("option", { name: m.auto })).toBeTruthy()
   expect(output()).toBe('{"column1":"a","column2":"b"}\n')
   edit(m.input, "a;b\nx")
   expect(screen.getByRole("alert").textContent).toContain("Record 2")
@@ -102,4 +103,12 @@ test("bounds large pastes while retaining the full source for conversion", async
   )
   click(m.clear)
   expect(input.readOnly).toBe(false)
+})
+
+test("describes both the locked preview and correction for large invalid inputs", () => {
+  render(<Tool messages={m} lang="en" />)
+  const input = screen.getByLabelText(m.input)
+  edit(m.input, "a,a\n" + "1,2\n".repeat(5000))
+  const ids = [screen.getByText(m.inputPreview).id, screen.getByText(m.keys).id]
+  expect(input.getAttribute("aria-describedby")).toBe(ids.join(" "))
 })

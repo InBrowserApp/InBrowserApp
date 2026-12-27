@@ -32,5 +32,5 @@
   "close": "Đóng",
   "working": "Đang chuyển đổi…",
   "conversionError": "Không chuyển đổi được dữ liệu. Hãy thử dùng tệp nhỏ hơn.",
-  "inputPreview": "Chỉ hiển thị phần đầu. Toàn bộ dữ liệu đầu vào sẽ được chuyển đổi. Xóa để thay thế."
+  "inputPreview": "Bản xem trước chỉ đọc của phần đầu. Xóa hoặc mở tệp để thay thế toàn bộ dữ liệu đầu vào."
 }

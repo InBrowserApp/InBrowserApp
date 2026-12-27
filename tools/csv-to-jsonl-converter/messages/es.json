@@ -32,5 +32,5 @@
   "close": "Cerrar",
   "working": "Convirtiendo…",
   "conversionError": "No se pudieron convertir los datos. Prueba con un archivo más pequeño.",
-  "inputPreview": "Solo se muestra el comienzo. Se convierte toda la entrada. Bórrala para sustituirla."
+  "inputPreview": "Vista previa de solo lectura del comienzo. Borra o abre un archivo para sustituir toda la entrada."
 }

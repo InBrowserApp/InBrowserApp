@@ -32,5 +32,5 @@
   "close": "Dismiss",
   "working": "Converting…",
   "conversionError": "Could not convert the data. Try a smaller file.",
-  "inputPreview": "Only the beginning is shown. All input is converted. Clear to replace it."
+  "inputPreview": "Read-only preview of the first part. Clear or open a file to replace the entire input."
 }

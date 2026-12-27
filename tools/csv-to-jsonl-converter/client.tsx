@@ -8,7 +8,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Sparkles, Eraser, Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { separators } from "@workspace/record-csv/records"
+import { separators } from "@workspace/record-csv/separators"
 import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
 import type { convert } from "./core/jsonl"
 import { limit } from "./limit"
@@ -41,10 +41,11 @@ export default function CsvToJsonlConverter({
   const id = useId()
   const [input, setInput] = useState(initial)
   const { source, delimiter, header, infer } = input
-  const [status, setStatus] = useState<
-    "working" | "large" | "fileError" | "conversionError"
-  >()
-  const [parsed, setParsed] = useState<Result>(null)
+  const [outcome, setOutcome] = useState<
+    Result | "working" | "large" | "fileError" | "conversionError"
+  >(null)
+  const status = typeof outcome === "string" ? outcome : undefined
+  const parsed = typeof outcome === "string" ? null : outcome
   const task = useTextFileImport(decode)
   const worker = useWorkerTask<Parameters<typeof convert>, Result>(
     () =>
@@ -69,30 +70,24 @@ export default function CsvToJsonlConverter({
     setInput(next)
     if (!next.source || next.source.length > limit) {
       worker.cancel()
-      setParsed(next.source ? { error: "large" } : null)
-      setStatus(undefined)
+      setOutcome(next.source ? { error: "large" } : null)
       return
     }
-    setParsed(null)
-    setStatus("working")
+    setOutcome("working")
     worker.run(
       [next.source, next.delimiter, next.header, next.infer],
-      (reply) => {
-        setParsed(reply)
-        setStatus(undefined)
-      },
-      () => setStatus("conversionError")
+      setOutcome,
+      () => setOutcome("conversionError")
     )
   }
   function open(file: File) {
     worker.cancel()
     task.cancel()
-    setParsed(null)
     if (file.size > limit) {
-      setStatus("large")
+      setOutcome("large")
       return
     }
-    setStatus("working")
+    setOutcome("working")
     void task.read(
       file,
       (text) =>
@@ -100,7 +95,7 @@ export default function CsvToJsonlConverter({
           source: text,
           delimiter: /\.tsv$/i.test(file.name) ? "\t" : "",
         }),
-      () => setStatus("fileError")
+      () => setOutcome("fileError")
     )
   }
   function download(text: string) {
@@ -168,10 +163,12 @@ export default function CsvToJsonlConverter({
           }}
           aria-invalid={!!error}
           aria-describedby={
-            error ? id + "error" : partial ? id + "partial" : undefined
+            [partial && id + "partial", error && id + "error"]
+              .filter(Boolean)
+              .join(" ") || undefined
           }
         />
-        {partial && !error && (
+        {partial && (
           <p id={id + "partial"} className="text-sm text-muted-foreground">
             {m.inputPreview}
           </p>
@@ -208,7 +205,7 @@ export default function CsvToJsonlConverter({
               {Object.entries(separators).map(([key, value]) => (
                 <option key={key} value={value}>
                   {m[key as keyof typeof separators]}
-                  {!value && detected ? " · " + m[detected] : ""}
+                  {!delimiter && !value && detected ? " · " + m[detected] : ""}
                 </option>
               ))}
             </select>

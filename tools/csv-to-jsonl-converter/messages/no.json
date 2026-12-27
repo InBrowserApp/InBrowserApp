@@ -32,5 +32,5 @@
   "close": "Lukk",
   "working": "Konverterer …",
   "conversionError": "Kunne ikke konvertere dataene. Prøv med en mindre fil.",
-  "inputPreview": "Bare begynnelsen vises. Hele inndataen konverteres. Tøm for å erstatte den."
+  "inputPreview": "Skrivebeskyttet forhåndsvisning av begynnelsen. Tøm eller åpne en fil for å erstatte alle inndata."
 }

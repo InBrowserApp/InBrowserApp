@@ -32,5 +32,5 @@
   "close": "Zamknij",
   "working": "Konwertowanie…",
   "conversionError": "Nie udało się przekonwertować danych. Spróbuj użyć mniejszego pliku.",
-  "inputPreview": "Widoczny jest tylko początek. Całe wejście zostanie przekonwertowane. Wyczyść je, aby je zastąpić."
+  "inputPreview": "Podgląd początku tylko do odczytu. Wyczyść dane lub otwórz plik, aby zastąpić całą zawartość."
 }

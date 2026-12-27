@@ -1,12 +1,6 @@
 import { parseCsv } from "./table"
 
-export const separators = {
-  auto: "",
-  comma: ",",
-  tab: "\t",
-  semicolon: ";",
-  pipe: "|",
-}
+export { separators } from "./separators"
 export const limit = 64 * 1024
 export function overLimit(text: string) {
   return text.length > limit || new TextEncoder().encode(text).length > limit

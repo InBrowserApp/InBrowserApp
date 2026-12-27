@@ -32,5 +32,5 @@
   "close": "Tutup",
   "working": "Mengonversi…",
   "conversionError": "Data tidak dapat dikonversi. Coba gunakan file yang lebih kecil.",
-  "inputPreview": "Hanya bagian awal yang ditampilkan. Semua input dikonversi. Hapus untuk menggantinya."
+  "inputPreview": "Pratinjau bagian awal yang hanya dapat dibaca. Hapus atau buka file untuk mengganti seluruh input."
 }

@@ -32,5 +32,5 @@
   "close": "Stäng",
   "working": "Omvandlar …",
   "conversionError": "Det gick inte att omvandla innehållet. Försök med en mindre fil.",
-  "inputPreview": "Bara början visas. Hela indata konverteras. Rensa för att ersätta den."
+  "inputPreview": "Skrivskyddad förhandsgranskning av början. Rensa eller öppna en fil för att ersätta alla indata."
 }

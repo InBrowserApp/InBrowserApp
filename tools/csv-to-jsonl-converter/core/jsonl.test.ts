@@ -69,3 +69,15 @@ it("bounds UTF-8 input and repeated key expansion", () => {
       ?.error
   ).toBe("big")
 })
+
+it("detects spreadsheet columns after leading blank lines", () => {
+  for (const d of [";", "\t"])
+    expect(
+      convert(
+        "\ufeff" + "\r\n".repeat(25) + "a" + d + "b\n1" + d + "2",
+        "",
+        true,
+        true
+      )
+    ).toEqual({ columns: 2, rows: 1, delimiter: d, text: '{"a":1,"b":2}\n' })
+})

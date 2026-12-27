@@ -32,5 +32,5 @@
   "close": "Sluiten",
   "working": "Bezig met omzetten…",
   "conversionError": "Het omzetten is mislukt. Probeer het met een kleiner bestand.",
-  "inputPreview": "Alleen het begin wordt getoond. Alle invoer wordt geconverteerd. Wis om deze te vervangen."
+  "inputPreview": "Alleen-lezen voorvertoning van het begin. Wis of open een bestand om alle invoer te vervangen."
 }

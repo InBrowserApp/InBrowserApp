@@ -32,5 +32,5 @@
   "close": "Tutup",
   "working": "Sedang menukar…",
   "conversionError": "Data tidak dapat ditukar. Cuba gunakan fail yang lebih kecil.",
-  "inputPreview": "Hanya bahagian awal dipaparkan. Semua input ditukar. Kosongkan untuk menggantikannya."
+  "inputPreview": "Pratonton baca sahaja bagi bahagian awal. Kosongkan atau buka fail untuk menggantikan semua input."
 }

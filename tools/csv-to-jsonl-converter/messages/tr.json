@@ -32,5 +32,5 @@
   "close": "Kapat",
   "working": "Dönüştürülüyor…",
   "conversionError": "Veriler dönüştürülemedi. Daha küçük bir dosyayla deneyin.",
-  "inputPreview": "Yalnızca başlangıç gösteriliyor. Tüm girdi dönüştürülür. Değiştirmek için temizleyin."
+  "inputPreview": "Başlangıcın salt okunur önizlemesi. Tüm girdiyi değiştirmek için temizleyin veya bir dosya açın."
 }

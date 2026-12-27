@@ -32,5 +32,5 @@
   "close": "Schließen",
   "working": "Wird umgewandelt …",
   "conversionError": "Die Daten konnten nicht umgewandelt werden. Versuche es mit einer kleineren Datei.",
-  "inputPreview": "Nur der Anfang wird angezeigt. Die gesamte Eingabe wird umgewandelt. Zum Ersetzen löschen."
+  "inputPreview": "Schreibgeschützte Vorschau des Anfangs. Löschen oder eine Datei öffnen, um die gesamte Eingabe zu ersetzen."
 }
