@@ -93,3 +93,35 @@ test("switches solve direction and units, blocks stale results, copies and reset
   change(m.frequency, "0.01")
   expect(screen.getAllByRole("definition")[0]!.textContent).toContain("E")
 })
+
+test("unit changes preserve entered values and zero-length tuning limits", () => {
+  const limit = {
+    ...example,
+    volume: "141.375",
+    diameter: "10.98",
+    frequency: "50",
+  }
+  expect(calculate(limit, "en").impossible).toBe(true)
+  expect(
+    calculate({ ...limit, diameter: "10.98000001" }, "en").result!.length
+  ).toBeGreaterThan(0)
+
+  render(<Calculator lang="en" messages={m} />)
+  const change = (name: string, value: string) =>
+    fireEvent.change(screen.getByLabelText(name), { target: { value } })
+  const volumeUnit = m.volume + " · " + m.unit
+  change(m.volume, "35")
+  change(volumeUnit, "ft³")
+  change(volumeUnit, "L")
+  expect((screen.getByLabelText(m.volume) as HTMLInputElement).value).toBe("35")
+  change(m.volume, "47.125")
+  change(m.diameter, "5.2704")
+  change(m.frequency, "60")
+  screen.getByText(m.impossible)
+  change(volumeUnit, "ft³")
+  change(m.diameter + " · " + m.unit, "in")
+  screen.getByText(m.impossible)
+  change(m.diameter + " · " + m.unit, "cm")
+  screen.getByDisplayValue("5.2704")
+  screen.getByText(m.impossible)
+})

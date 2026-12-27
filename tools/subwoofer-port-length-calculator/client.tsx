@@ -12,9 +12,16 @@ import {
   units,
   type Field,
   type Target,
+  type Measurement,
 } from "./core/port"
 import type english from "./messages/en.json"
 export type Messages = typeof english
+
+const initialUnits = {
+  volume: example.volumeUnit,
+  diameter: example.diameterUnit,
+  length: example.lengthUnit,
+}
 
 const panel =
   "grid min-w-0 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5"
@@ -33,6 +40,15 @@ export default function SubwooferPortLengthCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [input, setInput] = useState(example)
+  const [displayUnits, setDisplayUnits] = useState(initialUnits)
+  function display(key: Measurement) {
+    const from = input[`${key}Unit`]
+    const to = displayUnits[key]
+    const factors: Record<string, number> = units[key]
+    return from === to
+      ? input[key]
+      : convert(input[key], factors[from]!, factors[to]!, lang)
+  }
   const { invalid, impossible, result } = calculate(input, lang)
   const { target } = input
   const forward = target === "length"
@@ -51,9 +67,7 @@ export default function SubwooferPortLengthCalculator({
   }
   function field(key: Field) {
     const error = invalid[key]
-    const values = key === "frequency" || key === "count" ? null : units[key]
-    const unit =
-      key === "frequency" ? "Hz" : key === "count" ? null : input[`${key}Unit`]
+    const measurement = key === "frequency" || key === "count" ? null : key
     return (
       <div className={label}>
         <label htmlFor={id + key}>{m[key]}</label>
@@ -64,9 +78,15 @@ export default function SubwooferPortLengthCalculator({
             dir="ltr"
             inputMode={key === "count" ? "numeric" : "decimal"}
             autoComplete="off"
-            value={input[key]}
+            value={measurement ? display(measurement) : input[key]}
             onChange={(event) =>
-              setInput({ ...input, [key]: event.target.value })
+              setInput({
+                ...input,
+                [key]: event.target.value,
+                ...(measurement && {
+                  [measurement + "Unit"]: displayUnits[measurement],
+                }),
+              })
             }
             aria-invalid={!!error}
             aria-describedby={
@@ -77,33 +97,25 @@ export default function SubwooferPortLengthCalculator({
                   : undefined
             }
           />
-          {values && unit ? (
+          {measurement ? (
             <select
               dir="ltr"
               className={select + " w-24 shrink-0 font-normal"}
               aria-label={m[key] + " · " + m.unit}
-              value={unit}
-              onChange={(event) => {
-                const next = event.target.value
-                const factors: Record<string, number> = values
-                setInput({
-                  ...input,
-                  [key + "Unit"]: next,
-                  [key]: convert(
-                    input[key],
-                    factors[unit]!,
-                    factors[next]!,
-                    lang
-                  ),
+              value={displayUnits[measurement]}
+              onChange={(event) =>
+                setDisplayUnits({
+                  ...displayUnits,
+                  [measurement]: event.target.value,
                 })
-              }}
+              }
             >
-              {Object.keys(values).map((u) => (
+              {Object.keys(units[measurement]).map((u) => (
                 <option key={u}>{u}</option>
               ))}
             </select>
           ) : (
-            unit && <bdi className="shrink-0">{unit}</bdi>
+            key === "frequency" && <bdi className="shrink-0">Hz</bdi>
           )}
         </div>
         {error && (
@@ -133,7 +145,7 @@ export default function SubwooferPortLengthCalculator({
     return x.toLocaleString(lang, options) + " " + unit
   }
   const lengths = (cm: number) =>
-    measure(cm, "cm") + " · " + measure(cm / 2.54, "in")
+    measure(cm, "cm") + " · " + measure(cm / units.length.in, "in")
   const rows: [keyof Messages, string][] = []
   if (result) {
     const length = lengths(result.length)
@@ -145,22 +157,24 @@ export default function SubwooferPortLengthCalculator({
         "area",
         measure(result.area, "cm²") +
           " · " +
-          measure(result.area / 2.54 ** 2, "in²"),
+          measure(result.area / units.length.in ** 2, "in²"),
       ],
       ["correction", lengths(result.correction)]
     )
   }
   const copy = result
-    ? [
-        ...rows,
-        ["volume", input.volume + " " + input.volumeUnit],
-        ["diameter", input.diameter + " " + input.diameterUnit],
-        ["count", input.count],
-        ["ends", m[input.ends]],
-      ]
+    ? (
+        [
+          ...rows,
+          ["volume", display("volume") + " " + displayUnits.volume],
+          ["diameter", display("diameter") + " " + displayUnits.diameter],
+          ["count", input.count],
+          ["ends", m[input.ends]],
+        ] satisfies [keyof Messages, string][]
+      )
         .map(
           ([key, value]) =>
-            m[key as keyof Messages] +
+            m[key] +
             ": " +
             (lang === "ar" || lang === "he"
               ? "\u2068" + value + "\u2069"
@@ -178,7 +192,14 @@ export default function SubwooferPortLengthCalculator({
           <label className="text-sm font-medium" htmlFor={id}>
             {m.solve}
           </label>
-          <Button variant="ghost" size="sm" onClick={() => setInput(example)}>
+          <Button
+            variant="ghost"
+            size="sm"
+            onClick={() => {
+              setInput(example)
+              setDisplayUnits(initialUnits)
+            }}
+          >
             <RotateCcw />
             {m.reset}
           </Button>

@@ -1,10 +1,11 @@
 import { parseDecimalText } from "@workspace/localized-number"
 
 export const ends = { one: 0.732, free: 0.614, both: 0.85 }
+const linear = { cm: 1, mm: 0.1, in: 2.54 }
 export const units = {
   volume: { L: 1, "ft³": 28.316846592 },
-  diameter: { cm: 1, mm: 0.1, in: 2.54 },
-  length: { cm: 1, mm: 0.1, in: 2.54 },
+  diameter: linear,
+  length: linear,
 }
 export type Target = "frequency" | "length"
 export type Measurement = keyof typeof units
@@ -79,7 +80,9 @@ export function calculate(input: Inputs, lang: string) {
   const length = forward
     ? factor / known ** 2 - correction
     : known * units.length[input.lengthUnit]
-  if (length <= 0) return { invalid, impossible: true }
+  // At the zero-length limit, subtraction can leave a few rounding bits.
+  if (forward && length <= 8 * Number.EPSILON * correction)
+    return { invalid, impossible: true }
   const frequency = forward ? known : Math.sqrt(factor / (length + correction))
   const area = count * Math.PI * (diameter / 2) ** 2
   return { invalid, result: { frequency, length, area, correction } }
