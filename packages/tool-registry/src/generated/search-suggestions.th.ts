@@ -5589,6 +5589,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณความยาวม้วน",
+    slug: "roll-length-calculator",
+  },
+  {
+    category: "math",
     name: "ตัวแปลงอารบิก ↔ โรมัน",
     slug: "roman-numeral-converter",
   },

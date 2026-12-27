@@ -5589,6 +5589,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "롤 길이 계산기",
+    slug: "roll-length-calculator",
+  },
+  {
+    category: "math",
     name: "아라비아 ↔ 로마 숫자 변환기",
     slug: "roman-numeral-converter",
   },

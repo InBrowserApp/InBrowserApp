@@ -5589,6 +5589,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Panjang Gulungan",
+    slug: "roll-length-calculator",
+  },
+  {
+    category: "math",
     name: "Konverter Arab ↔ Romawi",
     slug: "roman-numeral-converter",
   },

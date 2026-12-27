@@ -1,0 +1,19 @@
+{
+  "solve": "Oblicz",
+  "length": "Długość rolki",
+  "outer": "Średnica rolki",
+  "core": "Średnica tulei",
+  "thickness": "Grubość materiału",
+  "unit": "Jednostka",
+  "hint": "Zmierz średnicę zewnętrzną tulei. Wpisz 0 dla rolki bez tulei.",
+  "build": "Grubość promieniowa nawoju",
+  "positive": "Wpisz liczbę większą od zera.",
+  "nonnegative": "Wpisz zero lub liczbę dodatnią.",
+  "smaller": "Średnica rolki musi być co najmniej równa średnicy tulei.",
+  "emptyRoll": "Aby obliczyć grubość, średnica rolki musi być większa od średnicy tulei.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

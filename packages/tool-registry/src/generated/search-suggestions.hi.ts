@@ -5589,6 +5589,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "रोल लंबाई कैलकुलेटर",
+    slug: "roll-length-calculator",
+  },
+  {
+    category: "math",
     name: "अरबी ↔ रोमन अंक कनवर्टर",
     slug: "roman-numeral-converter",
   },

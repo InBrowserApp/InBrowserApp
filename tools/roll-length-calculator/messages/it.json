@@ -1,0 +1,19 @@
+{
+  "solve": "Calcola",
+  "length": "Lunghezza del rotolo",
+  "outer": "Diametro del rotolo",
+  "core": "Diametro dell’anima",
+  "thickness": "Spessore del materiale",
+  "unit": "Unità",
+  "hint": "Misura fino all’esterno dell’anima. Usa 0 per un rotolo senza anima.",
+  "build": "Spessore radiale avvolto",
+  "positive": "Inserisci un numero maggiore di zero.",
+  "nonnegative": "Inserisci zero o un numero positivo.",
+  "smaller": "Il diametro del rotolo deve essere almeno pari a quello dell’anima.",
+  "emptyRoll": "Per calcolare lo spessore, il diametro del rotolo deve superare quello dell’anima.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

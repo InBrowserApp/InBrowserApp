@@ -1,0 +1,19 @@
+{
+  "solve": "Calcular",
+  "length": "Longitud del rollo",
+  "outer": "Diámetro del rollo",
+  "core": "Diámetro del núcleo",
+  "thickness": "Grosor del material",
+  "unit": "Unidad",
+  "hint": "Mide hasta el exterior del núcleo. Usa 0 para un rollo sin núcleo.",
+  "build": "Espesor radial del material enrollado",
+  "positive": "Introduce un número mayor que cero.",
+  "nonnegative": "Introduce cero o un número positivo.",
+  "smaller": "El diámetro del rollo debe ser al menos igual al del núcleo.",
+  "emptyRoll": "Para calcular el grosor, el diámetro del rollo debe ser mayor que el del núcleo.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

@@ -5589,6 +5589,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון אורך גליל",
+    slug: "roll-length-calculator",
+  },
+  {
+    category: "math",
     name: "ממיר ערבי ↔ רומי",
     slug: "roman-numeral-converter",
   },

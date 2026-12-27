@@ -1,0 +1,19 @@
+{
+  "solve": "Calculer",
+  "length": "Longueur du rouleau",
+  "outer": "Diamètre du rouleau",
+  "core": "Diamètre du mandrin",
+  "thickness": "Épaisseur du matériau",
+  "unit": "Unité",
+  "hint": "Mesurez jusqu’à l’extérieur du mandrin. Saisissez 0 pour un rouleau sans mandrin.",
+  "build": "Épaisseur radiale enroulée",
+  "positive": "Saisissez un nombre supérieur à zéro.",
+  "nonnegative": "Saisissez zéro ou un nombre positif.",
+  "smaller": "Le diamètre du rouleau doit être au moins égal à celui du mandrin.",
+  "emptyRoll": "Pour calculer l’épaisseur, le diamètre du rouleau doit dépasser celui du mandrin.",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

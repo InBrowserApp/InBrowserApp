@@ -1,0 +1,19 @@
+{
+  "solve": "Kira",
+  "length": "Panjang gulungan",
+  "outer": "Diameter gulungan",
+  "core": "Diameter teras",
+  "thickness": "Ketebalan bahan",
+  "unit": "Unit",
+  "hint": "Ukur hingga ke bahagian luar teras. Masukkan 0 jika tiada teras.",
+  "build": "Ketebalan jejarian gulungan",
+  "positive": "Masukkan nombor yang lebih besar daripada sifar.",
+  "nonnegative": "Masukkan sifar atau nombor positif.",
+  "smaller": "Diameter gulungan mesti sekurang-kurangnya sama dengan diameter teras.",
+  "emptyRoll": "Untuk mencari ketebalan, diameter gulungan mesti melebihi diameter teras.",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

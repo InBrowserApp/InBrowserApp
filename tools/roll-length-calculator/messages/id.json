@@ -1,0 +1,19 @@
+{
+  "solve": "Hitung",
+  "length": "Panjang gulungan",
+  "outer": "Diameter gulungan",
+  "core": "Diameter inti",
+  "thickness": "Ketebalan bahan",
+  "unit": "Satuan",
+  "hint": "Ukur hingga sisi luar inti. Masukkan 0 jika tidak ada inti.",
+  "build": "Ketebalan radial gulungan",
+  "positive": "Masukkan angka lebih dari nol.",
+  "nonnegative": "Masukkan nol atau angka positif.",
+  "smaller": "Diameter gulungan harus setidaknya sebesar diameter inti.",
+  "emptyRoll": "Untuk mencari ketebalan, diameter gulungan harus lebih besar dari diameter inti.",
+  "example": "Muat contoh",
+  "clear": "Bersihkan",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}
