@@ -6,7 +6,7 @@ Check the leaf unit before reading a new plot. With a unit of 0.1, `3 | 2` means
 
 ## When should I split the stems?
 
-Split a long row into leaves from 0 to 4 and leaves from 5 to 9. For negative values, the larger digits come first because −19 is smaller than −12. An empty row means that no observation fell in that range. For a broad overview of data with many gaps, try a [histogram](../histogram-maker/).
+Split a long row into leaves from 0 to 4 and leaves from 5 to 9. Read the leaves from the stem outwards. For negative values, the larger digits come first because −19 is smaller than −12. An empty row means that no observation fell in that range. For a broad overview of data with many gaps, try a [histogram](../histogram-maker/).
 
 ## How can I compare two samples?
 

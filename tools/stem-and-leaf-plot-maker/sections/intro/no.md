@@ -6,7 +6,7 @@ Sjekk bladenheten før du leser et nytt diagram. Med en enhet på 0,1 betyr `3 |
 
 ## Når bør jeg dele stammene?
 
-Del en lang rad i to, én for bladene fra 0 til 4 og én for bladene fra 5 til 9. For negative verdier kommer de største sifrene først fordi −19 er mindre enn −12. En tom rad betyr at ingen observasjoner ligger i det intervallet. Et [histogram](../histogram-maker/) kan gi bedre oversikt når mange intervaller er tomme.
+Del en lang rad i to, én for bladene fra 0 til 4 og én for bladene fra 5 til 9. Les bladene fra stammen og utover. For negative verdier kommer de største sifrene først fordi −19 er mindre enn −12. En tom rad betyr at ingen observasjoner ligger i det intervallet. Et [histogram](../histogram-maker/) kan gi bedre oversikt når mange intervaller er tomme.
 
 ## Hvordan sammenligner jeg to utvalg?
 

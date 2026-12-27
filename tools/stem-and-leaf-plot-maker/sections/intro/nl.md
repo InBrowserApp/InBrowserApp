@@ -6,7 +6,7 @@ Kijk eerst naar de eenheid van de bladeren. Bij een eenheid van 0,1 betekent `3 
 
 ## Wanneer splits ik de stelen?
 
-Splits een lange rij in bladeren van 0 tot en met 4 en bladeren van 5 tot en met 9. Bij negatieve waarden komen de grotere cijfers eerst, want −19 is kleiner dan −12. Een lege rij betekent dat er geen waarnemingen in dat interval vallen. Probeer voor een overzicht van gegevens met veel lege intervallen een [histogram](../histogram-maker/).
+Splits een lange rij in bladeren van 0 tot en met 4 en bladeren van 5 tot en met 9. Lees de bladeren van de steel naar buiten. Bij negatieve waarden komen de grotere cijfers eerst, want −19 is kleiner dan −12. Een lege rij betekent dat er geen waarnemingen in dat interval vallen. Probeer voor een overzicht van gegevens met veel lege intervallen een [histogram](../histogram-maker/).
 
 ## Hoe vergelijk ik twee steekproeven?
 

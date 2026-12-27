@@ -6,7 +6,7 @@ Prüfe zuerst die Blatteinheit. Bei einer Einheit von 0,1 bedeutet `3 | 2` den W
 
 ## Wann sollte ich die Stämme teilen?
 
-Teile lange Zeilen in Blätter von 0 bis 4 und von 5 bis 9 auf. Bei negativen Werten stehen die größeren Ziffern zuerst, weil −19 kleiner als −12 ist. Eine leere Zeile bedeutet, dass kein Wert in diesen Bereich fällt. Bei vielen Lücken bietet ein [Histogramm](../histogram-maker/) einen guten Überblick.
+Teile lange Zeilen in Blätter von 0 bis 4 und von 5 bis 9 auf. Lies die Blätter vom Stamm nach außen. Bei negativen Werten stehen die größeren Ziffern zuerst, weil −19 kleiner als −12 ist. Eine leere Zeile bedeutet, dass kein Wert in diesen Bereich fällt. Bei vielen Lücken bietet ein [Histogramm](../histogram-maker/) einen guten Überblick.
 
 ## Wie vergleiche ich zwei Stichproben?
 

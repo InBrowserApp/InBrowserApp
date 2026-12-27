@@ -6,7 +6,7 @@ Controlla l’unità delle foglie prima di leggere il diagramma. Con un’unità
 
 ## Quando conviene dividere i rami?
 
-Se una riga è troppo lunga, separa le foglie da 0 a 4 da quelle da 5 a 9. Per i valori negativi le cifre maggiori vengono prima perché −19 è minore di −12. Una riga vuota indica che nessuna osservazione rientra in quell’intervallo. Se ci sono molti intervalli vuoti, prova un [istogramma](../histogram-maker/) per avere una visione d’insieme.
+Se una riga è troppo lunga, separa le foglie da 0 a 4 da quelle da 5 a 9. Leggi le foglie dal ramo verso l’esterno. Per i valori negativi le cifre maggiori vengono prima perché −19 è minore di −12. Una riga vuota indica che nessuna osservazione rientra in quell’intervallo. Se ci sono molti intervalli vuoti, prova un [istogramma](../histogram-maker/) per avere una visione d’insieme.
 
 ## Come confronto due campioni?
 

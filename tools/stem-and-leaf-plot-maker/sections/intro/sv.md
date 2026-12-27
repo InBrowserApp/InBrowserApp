@@ -6,7 +6,7 @@ Kontrollera bladenheten innan du läser ett nytt diagram. Med enheten 0,1 betyde
 
 ## När ska jag dela upp stammarna?
 
-Dela upp en lång rad i två rader, en för blad från 0 till 4 och en för blad från 5 till 9. För negativa värden kommer de större siffrorna först eftersom −19 är mindre än −12. En tom rad betyder att inga observationer ligger i det intervallet. Om många intervall är tomma kan ett [histogram](../histogram-maker/) ge bättre överblick.
+Dela upp en lång rad i två rader, en för blad från 0 till 4 och en för blad från 5 till 9. Läs bladen från stammen och utåt. För negativa värden kommer de större siffrorna först eftersom −19 är mindre än −12. En tom rad betyder att inga observationer ligger i det intervallet. Om många intervall är tomma kan ett [histogram](../histogram-maker/) ge bättre överblick.
 
 ## Hur jämför jag två stickprov?
 

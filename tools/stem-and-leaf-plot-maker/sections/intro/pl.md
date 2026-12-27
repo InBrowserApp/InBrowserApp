@@ -6,7 +6,7 @@ Najpierw sprawdź jednostkę liścia. Przy jednostce 0,1 zapis `3 | 2` oznacza 3
 
 ## Kiedy warto podzielić łodygi?
 
-Długi wiersz podziel na dwa, osobno dla liści od 0 do 4 i od 5 do 9. Dla wartości ujemnych większe cyfry występują najpierw, ponieważ `−19` jest mniejsze od `−12`. Pusty wiersz oznacza, że w tym przedziale nie było obserwacji. Gdy w danych jest wiele luk, ogólny obraz rozkładu łatwiej zobaczyć na [histogramie](../histogram-maker/).
+Długi wiersz podziel na dwa, osobno dla liści od 0 do 4 i od 5 do 9. Liście odczytuj od łodygi na zewnątrz. Dla wartości ujemnych większe cyfry występują najpierw, ponieważ `−19` jest mniejsze od `−12`. Pusty wiersz oznacza, że w tym przedziale nie było obserwacji. Gdy w danych jest wiele luk, ogólny obraz rozkładu łatwiej zobaczyć na [histogramie](../histogram-maker/).
 
 ## Jak porównać dwie próby?
 

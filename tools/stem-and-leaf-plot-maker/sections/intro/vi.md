@@ -6,7 +6,7 @@ Hãy xem đơn vị lá trước khi đọc biểu đồ. Nếu đơn vị là 0
 
 ## Khi nào nên tách thân thành hai hàng?
 
-Nếu hàng quá dài, hãy tách các lá của cùng một thân thành hai hàng từ 0 đến 4 và từ 5 đến 9. Với số âm, chữ số lớn hơn đứng trước vì −19 nhỏ hơn −12. Hàng trống cho biết không có quan sát nào trong khoảng đó. Nếu có nhiều khoảng trống, hãy dùng [biểu đồ tần số](../histogram-maker/) để xem tổng quan phân bố.
+Nếu hàng quá dài, hãy tách các lá của cùng một thân thành hai hàng từ 0 đến 4 và từ 5 đến 9. Đọc các lá từ thân ra ngoài. Với số âm, chữ số lớn hơn đứng trước vì −19 nhỏ hơn −12. Hàng trống cho biết không có quan sát nào trong khoảng đó. Nếu có nhiều khoảng trống, hãy dùng [biểu đồ tần số](../histogram-maker/) để xem tổng quan phân bố.
 
 ## So sánh hai mẫu như thế nào?
 

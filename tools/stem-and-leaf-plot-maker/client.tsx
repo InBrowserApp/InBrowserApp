@@ -25,7 +25,7 @@ export default function StemAndLeafPlotMaker({
   useEffect(() => setReady(true), [])
   const a = parseSample(text.a, lang)
   const b = parseSample(text.b, lang)
-  const empty = !text.a.trim() && !text.b.trim()
+  const empty = !text.a && !text.b
   const plot =
     a.kind === "valid" && a.values.length && b.kind === "valid"
       ? makePlot(a.values, b.values, split)

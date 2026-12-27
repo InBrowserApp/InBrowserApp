@@ -6,7 +6,7 @@ Comprueba la unidad de las hojas antes de leer el diagrama. Con una unidad de 0,
 
 ## ¿Cuándo conviene dividir los tallos?
 
-Si una fila es muy larga, separa las hojas de 0 a 4 de las de 5 a 9. Para valores negativos, las cifras mayores van primero porque −19 es menor que −12. Una fila vacía indica que no hay observaciones en ese intervalo. Si hay muchos intervalos vacíos, prueba un [histograma](../histogram-maker/) para obtener una visión general.
+Si una fila es muy larga, separa las hojas de 0 a 4 de las de 5 a 9. Lee las hojas desde el tallo hacia fuera. Para valores negativos, las cifras mayores van primero porque −19 es menor que −12. Una fila vacía indica que no hay observaciones en ese intervalo. Si hay muchos intervalos vacíos, prueba un [histograma](../histogram-maker/) para obtener una visión general.
 
 ## ¿Cómo comparo dos muestras?
 

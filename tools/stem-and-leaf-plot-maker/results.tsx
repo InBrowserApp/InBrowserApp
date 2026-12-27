@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useLayoutEffect, useRef, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Download } from "@workspace/ui/icons"
@@ -37,6 +37,10 @@ export function Results({
   m: Messages
 }) {
   const { a, b, key, unit, rows } = plot
+  const region = useRef<HTMLDivElement>(null)
+  useLayoutEffect(() => {
+    region.current!.scrollTop = 0
+  }, [resultKey])
   const format = new Intl.NumberFormat(lang, {
     useGrouping: false,
     maximumFractionDigits: 4,
@@ -89,6 +93,7 @@ export function Results({
         // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling through long plots.
         tabIndex={0}
         role="region"
+        ref={region}
         aria-label={title}
         dir="ltr"
       >

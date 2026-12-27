@@ -6,7 +6,7 @@ Confira a unidade das folhas antes de ler um novo diagrama. Com a unidade de 0,1
 
 ## Quando devo dividir os ramos?
 
-Se uma linha estiver muito longa, separe as folhas de 0 a 4 das folhas de 5 a 9. Para valores negativos, os dígitos maiores vêm primeiro porque −19 é menor que −12. Uma linha vazia indica que nenhuma observação está naquele intervalo. Se houver muitos intervalos vazios, experimente um [histograma](../histogram-maker/) para ter uma visão geral.
+Se uma linha estiver muito longa, separe as folhas de 0 a 4 das folhas de 5 a 9. Leia as folhas do ramo para fora. Para valores negativos, os dígitos maiores vêm primeiro porque −19 é menor que −12. Uma linha vazia indica que nenhuma observação está naquele intervalo. Se houver muitos intervalos vazios, experimente um [histograma](../histogram-maker/) para ter uma visão geral.
 
 ## Como comparar duas amostras?
 

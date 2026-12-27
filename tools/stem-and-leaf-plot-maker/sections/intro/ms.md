@@ -6,7 +6,7 @@ Semak unit daun sebelum membaca plot. Jika unitnya 0.1, `3 | 2` bermaksud 3.2. K
 
 ## Bilakah batang perlu dipecahkan kepada dua baris?
 
-Jika baris terlalu panjang, asingkan daun pada batang yang sama kepada dua baris, iaitu 0 hingga 4 dan 5 hingga 9. Bagi nombor negatif, digit yang lebih besar didahulukan kerana −19 lebih kecil daripada −12. Baris kosong bermakna tiada cerapan dalam julat itu. Jika banyak julat kosong, gunakan [histogram](../histogram-maker/) untuk melihat taburan data secara keseluruhan.
+Jika baris terlalu panjang, asingkan daun pada batang yang sama kepada dua baris, iaitu 0 hingga 4 dan 5 hingga 9. Baca daun dari batang ke arah luar. Bagi nombor negatif, digit yang lebih besar didahulukan kerana −19 lebih kecil daripada −12. Baris kosong bermakna tiada cerapan dalam julat itu. Jika banyak julat kosong, gunakan [histogram](../histogram-maker/) untuk melihat taburan data secara keseluruhan.
 
 ## Bagaimanakah cara membandingkan dua sampel?
 

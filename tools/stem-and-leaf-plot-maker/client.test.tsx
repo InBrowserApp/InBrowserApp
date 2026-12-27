@@ -185,3 +185,22 @@ test("exports a single sample and clears failure feedback when editing the plot"
   expect(text).toContain("Stem | Leaves\n\n−0 | 4\n 0 | 0 4")
   expect(text).not.toContain(m.b)
 })
+
+test("returns to the first stem when either sample or the split setting changes", () => {
+  render(<Plotter lang="en" messages={m} />)
+  const region = () => screen.getByRole("region")
+  for (const change of [
+    () => edit(m.a, "12 21 32"),
+    () => edit(m.b, "10 20"),
+    () => fireEvent.click(screen.getByLabelText(m.split)),
+  ]) {
+    region().scrollTop = 120
+    change()
+    expect(region().scrollTop).toBe(0)
+  }
+  click(m.clear)
+  edit(m.a, " ".repeat(12001))
+  screen.getByText(m.limit)
+  click(m.clear)
+  expect(input(m.a).value).toBe("")
+})

@@ -6,7 +6,7 @@ Yeni bir grafiği okurken önce yaprak birimine bakın. Birim 0,1 ise `3 | 2` g�
 
 ## Dalları ne zaman bölmeliyim?
 
-Uzun bir satırı 0 ile 4 arasındaki yapraklar ve 5 ile 9 arasındaki yapraklar için ikiye ayırın. Negatif değerlerde büyük rakamlar önce gelir çünkü `−19` sayısı `−12` sayısından küçüktür. Boş satır, o aralıkta gözlem olmadığını gösterir. Aralarda çok sayıda boşluk varsa dağılımı genel hatlarıyla görmek için [histogram](../histogram-maker/) kullanabilirsiniz.
+Uzun bir satırı 0 ile 4 arasındaki yapraklar ve 5 ile 9 arasındaki yapraklar için ikiye ayırın. Yaprakları daldan dışa doğru okuyun. Negatif değerlerde büyük rakamlar önce gelir çünkü `−19` sayısı `−12` sayısından küçüktür. Boş satır, o aralıkta gözlem olmadığını gösterir. Aralarda çok sayıda boşluk varsa dağılımı genel hatlarıyla görmek için [histogram](../histogram-maker/) kullanabilirsiniz.
 
 ## İki örneklemi nasıl karşılaştırırım?
 

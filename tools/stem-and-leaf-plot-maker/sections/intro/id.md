@@ -6,7 +6,7 @@ Periksa satuan daun sebelum membaca diagram. Jika satuannya 0,1, maka `3 | 2` be
 
 ## Kapan batang perlu dibagi menjadi dua baris?
 
-Jika baris terlalu panjang, pisahkan daun pada batang yang sama menjadi dua baris, yaitu 0 sampai 4 dan 5 sampai 9. Untuk bilangan negatif, digit yang lebih besar muncul lebih dulu karena −19 lebih kecil daripada −12. Baris kosong berarti tidak ada pengamatan dalam rentang itu. Jika banyak rentang kosong, coba gunakan [histogram](../histogram-maker/) untuk melihat gambaran umum sebaran data.
+Jika baris terlalu panjang, pisahkan daun pada batang yang sama menjadi dua baris, yaitu 0 sampai 4 dan 5 sampai 9. Baca daun dari batang ke arah luar. Untuk bilangan negatif, digit yang lebih besar muncul lebih dulu karena −19 lebih kecil daripada −12. Baris kosong berarti tidak ada pengamatan dalam rentang itu. Jika banyak rentang kosong, coba gunakan [histogram](../histogram-maker/) untuk melihat gambaran umum sebaran data.
 
 ## Bagaimana cara membandingkan dua sampel?
 
