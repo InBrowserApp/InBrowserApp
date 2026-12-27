@@ -49,7 +49,7 @@ export function initial(lang: string, example: boolean): Plan {
           face(3, "opening", 4, 5, 5),
         ]
       : [],
-    waste: (example ? 10 : 0).toLocaleString(lang),
+    waste: example ? (10).toLocaleString(lang) : "",
     pack: example ? measure(200) : { text: "", unit: "ft" },
   }
 }
@@ -102,9 +102,8 @@ export function estimate(plan: Plan, unit: Unit, lang: string) {
           .div(kind === "gable" ? 2 : 1)
       )
   }
-  const waste = parse(plan.waste, lang)
-  if (plan.waste.trim() && (!waste || waste.lt(0) || waste.gt(100)))
-    errors.waste = "percent"
+  const waste = parse(plan.waste.trim() || "0", lang)
+  if (!waste || waste.lt(0) || waste.gt(100)) errors.waste = "percent"
   const pack = measure("pack", plan.pack, area)
   const state = { errors, display, excess: false, result: undefined }
   if (!complete || !waste || Object.keys(errors).length) return state

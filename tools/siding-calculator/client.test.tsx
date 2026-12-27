@@ -40,7 +40,7 @@ test("does not silently drop incomplete rows or invalid settings", () => {
     )
   }
   face.quantity = "２"
-  for (const v of ["", "abc", "101", "-1"]) {
+  for (const v of ["abc", "101", "-1"]) {
     p.waste = v
     expect(estimate(p, "ft", "fr").result).toBeUndefined()
   }
@@ -64,7 +64,7 @@ test("converts units, validates inputs and focuses newly added rows", async () =
     fireEvent.change(screen.getByLabelText(name), { target: { value } })
   expect(screen.getByText("1,100 ft²")).toBeTruthy()
   edit(m.unit, "m")
-  expect(screen.getByText("102.19 m²")).toBeTruthy()
+  expect(screen.getByText("102.1934 m²")).toBeTruthy()
   edit(m.pack + " (m²)", "")
   expect(screen.queryByText(m.packs)).toBeNull()
   edit(m.waste + " (%)", "120")
@@ -86,6 +86,8 @@ test("converts units, validates inputs and focuses newly added rows", async () =
   edit(m.pack + " (m²)", "1")
   expect(screen.getByText(m.packs)).toBeTruthy()
   click(m.remove + " · " + m.wall + " 1")
+  expect(screen.queryByText(m.example)).toBeNull()
+  click(m.clear)
   click(m.example)
   expect(screen.getByText("1,100 ft²")).toBeTruthy()
   edit(m.opening + " 1 · " + m.quantity, "60")
@@ -98,4 +100,29 @@ test("accepts Arabic digits with a keyboard decimal point", () => {
   const p = initial("ar", true)
   p.waste = "١٠.٥"
   expect(estimate(p, "ft", "ar").result!.order.toNumber()).toBe(1105)
+})
+
+test("preserves a fraction of a square above one pack in the copied order", () => {
+  const p = initial("en", true)
+  p.faces = p.faces.slice(0, 1)
+  p.faces[0]!.width.text = "10.001"
+  p.faces[0]!.quantity = "1"
+  p.pack.text = "100"
+  p.waste = ""
+  const result = estimate(p, "ft", "en").result!
+  expect(result.packs!.toNumber()).toBe(2)
+  const { copy } = summary(result, "ft²", "en", m)
+  expect(copy).toContain("1.0001")
+  expect(copy).toContain("100.01 ft²")
+})
+test("focuses the next measurement after deleting a row", async () => {
+  render(<Client lang="en" messages={m} />)
+  fireEvent.click(
+    screen.getByRole("button", { name: m.remove + " · " + m.wall + " 1" })
+  )
+  await waitFor(() =>
+    expect(document.activeElement).toBe(
+      screen.getByLabelText(m.wall + " 1 · " + m.width + " (ft)")
+    )
+  )
 })

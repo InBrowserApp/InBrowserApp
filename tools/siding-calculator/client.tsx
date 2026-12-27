@@ -29,13 +29,14 @@ export default function SidingCalculator({
   messages: Messages
 }) {
   const id = useId()
-  const next = useRef(4)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [unit, setUnit] = useState<Unit>("ft")
   const [plan, setPlan] = useState(() => initial(lang, true))
   const { errors, display, result, excess } = estimate(plan, unit, lang)
-  const empty = !plan.faces.length
+  const next = useRef(plan.faces.length)
+  const empty =
+    !plan.faces.length && !plan.waste.trim() && !plan.pack.text.trim()
   const area = unit + "²"
   function focus(key: string) {
     requestAnimationFrame(() => document.getElementById(id + key)?.focus())
@@ -135,7 +136,9 @@ export default function SidingCalculator({
                 <Button
                   id={id + kind}
                   variant="ghost"
-                  className={action + " max-sm:w-11 max-sm:border"}
+                  className={
+                    action + " max-sm:w-11 max-sm:border max-sm:border-input"
+                  }
                   aria-label={m.add + " · " + m[kind]}
                   onClick={() => add(kind)}
                 >
@@ -189,7 +192,8 @@ export default function SidingCalculator({
                                 ...plan,
                                 faces: plan.faces.filter((f) => f !== face),
                               })
-                              focus(kind)
+                              const neighbor = faces[i + 1] ?? faces[i - 1]
+                              focus(neighbor ? neighbor.id + "width" : kind)
                             }}
                           >
                             <Trash2 />
@@ -274,9 +278,11 @@ export default function SidingCalculator({
             >
               {excess
                 ? m.excess
-                : empty || !plan.faces.some((f) => f.kind !== "opening")
-                  ? m.empty
-                  : m.incomplete}
+                : Object.keys(errors).length
+                  ? "—"
+                  : !plan.faces.some((f) => f.kind !== "opening")
+                    ? m.empty
+                    : m.incomplete}
             </p>
           )}
         </div>

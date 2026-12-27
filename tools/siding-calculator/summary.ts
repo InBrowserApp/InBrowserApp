@@ -1,4 +1,5 @@
 /// <reference lib="es2023.intl" />
+import Decimal from "decimal.js"
 import type { estimate } from "./core/siding"
 import type { Messages } from "./client"
 export function summary(
@@ -14,12 +15,21 @@ export function summary(
     ).flatMap((key) => {
       const n = result[key]
       if (!n) return []
+      // Keep purchase quantities just above a boundary above it on screen too.
+      const purchase = key === "order" || key === "squares"
+      const digits = purchase ? 4 : 2
+      const small = n.gt(0) && n.lt(0.01)
+      const shown = purchase
+        ? small
+          ? n.toSignificantDigits(4, Decimal.ROUND_CEIL)
+          : n.toDecimalPlaces(digits, Decimal.ROUND_CEIL)
+        : n
       const value = new Intl.NumberFormat(
         lang,
-        n.gt(0) && n.lt(0.01)
-          ? { maximumSignificantDigits: 3 }
-          : { maximumFractionDigits: 2 }
-      ).format(n.toFixed() as `${number}`)
+        small
+          ? { maximumSignificantDigits: 4 }
+          : { maximumFractionDigits: digits }
+      ).format(shown.toFixed() as `${number}`)
       return [
         {
           key,
