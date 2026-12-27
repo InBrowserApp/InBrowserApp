@@ -22,9 +22,10 @@ function decode(text: string) {
 }
 
 function toJson(source: string): Result {
-  if (source.trimStart().startsWith("{")) return { error: "switch" }
+  const start = source.trimStart()
+  if (start.startsWith("{")) return { error: "switch" }
   let query = source.split("#", 1)[0]!
-  if (/^https?:\/\//i.test(source.trimStart())) {
+  if (/^[a-z][a-z0-9+.-]*:\/\//i.test(start)) {
     try {
       query = new URL(source).search
     } catch {

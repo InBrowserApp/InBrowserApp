@@ -1,4 +1,4 @@
-import { useId, useRef, useState } from "react"
+import { useCallback, useId, useRef, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
@@ -22,7 +22,11 @@ export default function QueryStringToJson({
   const input = useRef<HTMLTextAreaElement>(null)
   const [source, setSource] = useState("")
   const [reverse, setReverse] = useState(false)
-  const { text, error } = convert(source, reverse)
+  const attach = useCallback((node: HTMLTextAreaElement | null) => {
+    input.current = node
+    if (node) setSource(node.value)
+  }, [])
+  const { text = "", error } = convert(source, reverse)
   const example = reverse ? jsonSample : sample
   const from = reverse ? m.json : m.query
   const to = reverse ? m.query : m.json
@@ -47,7 +51,7 @@ export default function QueryStringToJson({
           </Button>
         </div>
         <Textarea
-          ref={input}
+          ref={attach}
           id={id}
           value={source}
           onChange={(e) => setSource(e.target.value)}
@@ -89,7 +93,7 @@ export default function QueryStringToJson({
           </label>
           <ToolCopyButton
             key={text}
-            value={text ?? ""}
+            value={text}
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}
@@ -100,7 +104,7 @@ export default function QueryStringToJson({
           id={id + "out"}
           readOnly
           dir="ltr"
-          value={text ?? ""}
+          value={text}
           spellCheck={false}
           className={editor}
           placeholder={error ? "" : m.empty}
