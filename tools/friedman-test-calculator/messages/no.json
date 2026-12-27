@@ -11,7 +11,7 @@
   "incomplete": "Kontroller rad {row}. Hver rad må ha like mange målinger, uten tomme celler.",
   "constant": "Alle målingene er like innen hver rad. Testen er ikke definert.",
   "limit": "Bruk høyst 20 kolonner, 10 000 verdier, 32 tegn per tall og 256 000 tegn totalt.",
-  "small": "Med 10 eller færre rader eller færre enn 7 betingelser kan tilnærmingen for p-verdien være upålitelig. Vurder en permutasjonstest.",
+  "small": "Med høyst 10 rader med ulike verdier eller færre enn 7 betingelser kan tilnærmingen for p-verdien være upålitelig. Vurder en permutasjonstest.",
   "p": "Tilnærmet p-verdi",
   "q": "Friedmans Q",
   "df": "Frihetsgrader",

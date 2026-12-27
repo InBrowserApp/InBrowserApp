@@ -11,7 +11,7 @@
   "incomplete": "Controlla la riga {row}. Ogni riga deve avere lo stesso numero di misure, senza celle vuote.",
   "constant": "Tutte le misure sono pari merito in ogni riga. Il test non è definito.",
   "limit": "Usa al massimo 20 colonne, 10.000 valori, 32 caratteri per numero e 256.000 caratteri in totale.",
-  "small": "Con 10 righe o meno o meno di 7 condizioni, l’approssimazione del valore p potrebbe essere poco affidabile. Considera un test di permutazione.",
+  "small": "Con al massimo 10 righe con valori diversi o meno di 7 condizioni, l’approssimazione del valore p potrebbe essere poco affidabile. Considera un test di permutazione.",
   "p": "Valore p approssimato",
   "q": "Q di Friedman",
   "df": "Gradi di libertà",

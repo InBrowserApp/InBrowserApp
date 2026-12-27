@@ -32,7 +32,7 @@ export default function KruskalWallisTestCalculator({
         example={example}
         issue={issue}
       />
-      <RankTestResults messages={m} output={output} countLabel={m.count}>
+      <RankTestResults messages={m} output={output}>
         <p className="text-sm text-muted-foreground">
           {issue ? "—" : result.error === "few" ? m.few : m.empty}
         </p>

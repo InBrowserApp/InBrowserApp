@@ -10,6 +10,7 @@ export function analyze(text: string, lang: string) {
   if (text.length > 256000) return limit
   let n = 0
   let ties = 0
+  let tiedRows = 0
   const sums: number[] = []
   for (const [index, line] of text.split(/\r\n?|\n/).entries()) {
     if (!line.trim() && !line.includes("\t")) continue
@@ -34,6 +35,7 @@ export function analyze(text: string, lang: string) {
       while (end < ordered.length && ordered[i]!.value.eq(ordered[end]!.value))
         end++
       const size = end - i
+      if (size === ordered.length) tiedRows++
       ties += size ** 3 - size
       const rank = (i + 1 + end) / 2
       for (; i < end; i++) sums[ordered[i]!.column]! += rank
@@ -51,5 +53,5 @@ export function analyze(text: string, lang: string) {
   const q = (12 * df * spread) / variation
   const w = q / (n * df)
   const p = pchisq(q, df, undefined, false)
-  return { sums, n, p, q, df, w, small: n <= 10 || k < 7 }
+  return { sums, n, p, q, df, w, small: n - tiedRows <= 10 || k < 7 }
 }

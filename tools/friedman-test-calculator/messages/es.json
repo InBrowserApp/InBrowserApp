@@ -11,7 +11,7 @@
   "incomplete": "Revisa la fila {row}. Cada fila debe tener el mismo número de mediciones, sin celdas vacías.",
   "constant": "Todas las mediciones están empatadas dentro de cada fila. La prueba no está definida.",
   "limit": "Usa como máximo 20 columnas, 10.000 valores, 32 caracteres por número y 256.000 caracteres en total.",
-  "small": "Con 10 filas o menos o menos de 7 condiciones, la aproximación del valor p puede no ser fiable. Considera una prueba de permutación.",
+  "small": "Con como máximo 10 filas con valores distintos o menos de 7 condiciones, la aproximación del valor p puede no ser fiable. Considera una prueba de permutación.",
   "p": "Valor p aproximado",
   "q": "Q de Friedman",
   "df": "Grados de libertad",

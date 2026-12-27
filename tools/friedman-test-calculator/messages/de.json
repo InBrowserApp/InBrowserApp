@@ -11,7 +11,7 @@
   "incomplete": "Zeile {row} prüfen. Jede Zeile benötigt gleich viele Messungen, ohne leere Zellen.",
   "constant": "In jeder Zeile sind alle Messwerte gleich. Der Test ist nicht definiert.",
   "limit": "Höchstens 20 Spalten, 10.000 Werte, 32 Zeichen pro Zahl und insgesamt 256.000 Zeichen verwenden.",
-  "small": "Bei höchstens 10 Zeilen oder weniger als 7 Bedingungen kann die p-Wert-Approximation unzuverlässig sein. Ein Permutationstest kommt infrage.",
+  "small": "Bei höchstens 10 Zeilen mit unterschiedlichen Werten oder weniger als 7 Bedingungen kann die p-Wert-Approximation unzuverlässig sein. Ein Permutationstest kommt infrage.",
   "p": "Approximativer p-Wert",
   "q": "Friedman-Q",
   "df": "Freiheitsgrade",

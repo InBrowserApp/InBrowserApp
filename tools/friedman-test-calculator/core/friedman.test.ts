@@ -47,3 +47,18 @@ it("bounds work and warns for either small dimension", () => {
   expect(analyze(line.repeat(10), "en")).toMatchObject({ small: true })
   expect(analyze(line.repeat(11), "en")).toMatchObject({ small: false })
 })
+
+it("counts fully tied rows for W but excludes them from the sample size warning", () => {
+  const varied = "1 2 3 4 5 6 7\n"
+  const tied = "0 0 0 0 0 0 0\n"
+  expect(analyze(tied.repeat(10) + varied, "en")).toMatchObject({
+    n: 11,
+    q: 6,
+    w: 1 / 11,
+    small: true,
+  })
+  expect(analyze(varied.repeat(10) + tied, "en")).toMatchObject({ small: true })
+  expect(analyze(varied.repeat(11) + tied, "en")).toMatchObject({
+    small: false,
+  })
+})

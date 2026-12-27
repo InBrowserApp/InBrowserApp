@@ -11,7 +11,7 @@
   "incomplete": "Sprawdź wiersz {row}. Każdy wiersz musi mieć tyle samo pomiarów, bez pustych komórek.",
   "constant": "W każdym wierszu wszystkie pomiary są równe. Test jest niezdefiniowany.",
   "limit": "Użyj maksymalnie 20 kolumn, 10 000 wartości, 32 znaków na liczbę i 256 000 znaków łącznie.",
-  "small": "Przy 10 lub mniej wierszach albo mniej niż 7 warunkach przybliżenie wartości p może być niewiarygodne. Rozważ test permutacyjny.",
+  "small": "Przy 10 lub mniej wierszach z różnymi wartościami albo mniej niż 7 warunkach przybliżenie wartości p może być niewiarygodne. Rozważ test permutacyjny.",
   "p": "Przybliżona wartość p",
   "q": "Q Friedmana",
   "df": "Stopnie swobody",

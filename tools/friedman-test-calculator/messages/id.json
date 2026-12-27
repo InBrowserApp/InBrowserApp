@@ -11,7 +11,7 @@
   "incomplete": "Periksa baris {row}. Setiap baris harus memiliki jumlah pengukuran yang sama tanpa sel kosong.",
   "constant": "Semua pengukuran sama dalam setiap baris. Uji tidak terdefinisi.",
   "limit": "Gunakan maksimal 20 kolom, 10.000 nilai, 32 karakter per angka, dan total 256.000 karakter.",
-  "small": "Jika baris tidak lebih dari 10 atau kondisi kurang dari 7, pendekatan nilai p mungkin tidak andal. Pertimbangkan uji permutasi.",
+  "small": "Jika jumlah baris dengan nilai yang berbeda tidak lebih dari 10 atau kondisi kurang dari 7, pendekatan nilai p mungkin tidak andal. Pertimbangkan uji permutasi.",
   "p": "Nilai p pendekatan",
   "q": "Q Friedman",
   "df": "Derajat kebebasan",

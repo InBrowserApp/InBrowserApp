@@ -11,7 +11,7 @@
   "incomplete": "Vérifiez la ligne {row}. Chaque ligne doit contenir le même nombre de mesures, sans cellule vide.",
   "constant": "Toutes les mesures sont ex æquo dans chaque ligne. Le test n’est pas défini.",
   "limit": "Utilisez au maximum 20 colonnes, 10 000 valeurs, 32 caractères par nombre et 256 000 caractères au total.",
-  "small": "Avec 10 lignes ou moins ou moins de 7 conditions, l’approximation de la valeur p peut être peu fiable. Envisagez un test de permutation.",
+  "small": "Avec au plus 10 lignes contenant des valeurs différentes ou moins de 7 conditions, l’approximation de la valeur p peut être peu fiable. Envisagez un test de permutation.",
   "p": "Valeur p approximative",
   "q": "Q de Friedman",
   "df": "Degrés de liberté",

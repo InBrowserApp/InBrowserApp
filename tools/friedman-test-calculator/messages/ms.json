@@ -11,7 +11,7 @@
   "incomplete": "Semak baris {row}. Setiap baris mesti mempunyai bilangan ukuran yang sama tanpa sel kosong.",
   "constant": "Semua ukuran dalam setiap baris adalah sama. Ujian tidak ditakrifkan.",
   "limit": "Gunakan sehingga 20 lajur, 10,000 nilai, 32 aksara setiap nombor dan 256,000 aksara keseluruhannya.",
-  "small": "Jika terdapat 10 baris atau kurang atau kurang daripada 7 keadaan, anggaran nilai p mungkin tidak boleh dipercayai. Pertimbangkan ujian permutasi.",
+  "small": "Jika terdapat paling banyak 10 baris dengan nilai berbeza atau kurang daripada 7 keadaan, anggaran nilai p mungkin tidak boleh dipercayai. Pertimbangkan ujian permutasi.",
   "p": "Nilai p anggaran",
   "q": "Q Friedman",
   "df": "Darjah kebebasan",

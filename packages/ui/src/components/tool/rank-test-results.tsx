@@ -6,11 +6,11 @@ const panel = "flex min-w-0 flex-col gap-3 rounded-xl border bg-card p-4 sm:p-5"
 export function RankTestResults({
   messages: m,
   output,
-  countLabel,
   children,
 }: {
   messages: {
     title: string
+    count: string
     method: string
     summary: string
     copy: string
@@ -23,7 +23,6 @@ export function RankTestResults({
     head: string[]
     rows: string[][]
   } | null
-  countLabel?: string
   children: ReactNode
 }) {
   const copy =
@@ -96,11 +95,7 @@ export function RankTestResults({
                     aria-label={label}
                     className="px-1 py-1.5 text-end first:text-start sm:px-1.5 lg:px-2"
                   >
-                    {label === countLabel ? (
-                      <abbr title={label}>n</abbr>
-                    ) : (
-                      label
-                    )}
+                    {label === m.count ? <abbr title={label}>n</abbr> : label}
                   </th>
                 ))}
               </tr>

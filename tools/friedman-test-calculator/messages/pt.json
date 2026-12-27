@@ -11,7 +11,7 @@
   "incomplete": "Verifique a linha {row}. Cada linha deve ter o mesmo número de medições, sem células vazias.",
   "constant": "Todas as medições estão empatadas em cada linha. O teste não está definido.",
   "limit": "Use no máximo 20 colunas, 10.000 valores, 32 caracteres por número e 256.000 caracteres no total.",
-  "small": "Com 10 linhas ou menos ou menos de 7 condições, a aproximação do valor p pode não ser fiável. Considere um teste de permutação.",
+  "small": "Com no máximo 10 linhas com valores diferentes ou menos de 7 condições, a aproximação do valor p pode não ser fiável. Considere um teste de permutação.",
   "p": "Valor p aproximado",
   "q": "Q de Friedman",
   "df": "Graus de liberdade",

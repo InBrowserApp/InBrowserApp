@@ -11,7 +11,7 @@
   "incomplete": "Kontrollera rad {row}. Varje rad måste ha samma antal mätningar, utan tomma celler.",
   "constant": "Alla mätningar är lika inom varje rad. Testet är inte definierat.",
   "limit": "Använd högst 20 kolumner, 10 000 värden, 32 tecken per tal och totalt 256 000 tecken.",
-  "small": "Med 10 eller färre rader eller färre än 7 villkor kan approximationen av p-värdet vara opålitlig. Överväg ett permutationstest.",
+  "small": "Med högst 10 rader med olika värden eller färre än 7 villkor kan approximationen av p-värdet vara opålitlig. Överväg ett permutationstest.",
   "p": "Approximativt p-värde",
   "q": "Friedmans Q",
   "df": "Frihetsgrader",
