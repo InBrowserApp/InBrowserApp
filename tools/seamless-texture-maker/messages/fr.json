@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choisir une image",
+  "changeFile": "Changer d’image",
+  "dropHint": "ou déposez une image fixe ici",
+  "privacy": "Votre image reste dans ce navigateur.",
+  "example": "Essayer un exemple",
+  "loading": "Lecture de l’image…",
+  "failed": "Choisissez une image fixe PNG, JPEG ou WebP de 64 Mio et 12 mégapixels maximum, dont chaque côté mesure entre 8 et 8192 pixels.",
+  "original": "Original",
+  "reset": "Réinitialiser",
+  "download": "Télécharger la tuile PNG",
+  "saving": "Préparation du PNG…",
+  "saveError": "Impossible de créer le PNG. Essayez une image plus petite.",
+  "sampleName": "Pierre bleue",
+  "previewError": "Impossible d’afficher l’aperçu. Essayez une image plus petite.",
+  "preview": "Aperçu",
+  "repeat": "Répétée",
+  "single": "Tuile unique",
+  "overlap": "Chevauchement des bords",
+  "size": "Taille de la tuile PNG",
+  "hint": "Un chevauchement plus important adoucit les transitions et réduit la taille de la tuile. Une seule tuile est enregistrée."
+}

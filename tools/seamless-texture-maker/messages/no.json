@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Velg et bilde",
+  "changeFile": "Bytt bilde",
+  "dropHint": "eller slipp et stillbilde her",
+  "privacy": "Bildet ditt blir i denne nettleseren.",
+  "example": "Prøv et eksempel",
+  "loading": "Leser bildet…",
+  "failed": "Velg et stillbilde i PNG, JPEG eller WebP på opptil 64 MiB og 12 megapiksler, med sider mellom 8 og 8192 piksler.",
+  "original": "Original",
+  "reset": "Tilbakestill",
+  "download": "Last ned PNG-rute",
+  "saving": "Klargjør PNG…",
+  "saveError": "Kunne ikke opprette PNG-filen. Prøv et mindre bilde.",
+  "sampleName": "Blå stein",
+  "previewError": "Kunne ikke vise forhåndsvisningen. Prøv et mindre bilde.",
+  "preview": "Forhåndsvisning",
+  "repeat": "Gjentatt",
+  "single": "Enkeltrute",
+  "overlap": "Kantoverlapping",
+  "size": "Størrelse på PNG-ruten",
+  "hint": "Mer overlapping gjør overgangene mykere og reduserer størrelsen på ruten. Bare én rute lagres."
+}

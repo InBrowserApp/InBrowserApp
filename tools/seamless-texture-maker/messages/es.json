@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Elegir una imagen",
+  "changeFile": "Cambiar imagen",
+  "dropHint": "o suelta aquí una imagen fija",
+  "privacy": "Tu imagen permanece en este navegador.",
+  "example": "Probar un ejemplo",
+  "loading": "Leyendo imagen…",
+  "failed": "Elige una imagen fija PNG, JPEG o WebP de hasta 64 MiB y 12 megapíxeles, con cada lado entre 8 y 8192 píxeles.",
+  "original": "Original",
+  "reset": "Restablecer",
+  "download": "Descargar tesela PNG",
+  "saving": "Preparando PNG…",
+  "saveError": "No se pudo crear el PNG. Prueba con una imagen más pequeña.",
+  "sampleName": "Piedra azul",
+  "previewError": "No se pudo mostrar la vista previa. Prueba con una imagen más pequeña.",
+  "preview": "Vista previa",
+  "repeat": "En mosaico",
+  "single": "Una tesela",
+  "overlap": "Solapamiento de bordes",
+  "size": "Tamaño de la tesela PNG",
+  "hint": "Un mayor solapamiento suaviza las transiciones y reduce el tamaño de la tesela. Solo se guarda una tesela."
+}

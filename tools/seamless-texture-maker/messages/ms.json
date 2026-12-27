@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih imej",
+  "changeFile": "Tukar imej",
+  "dropHint": "atau letakkan imej pegun di sini",
+  "privacy": "Imej anda kekal dalam pelayar ini.",
+  "example": "Cuba contoh",
+  "loading": "Membaca imej…",
+  "failed": "Pilih imej pegun PNG, JPEG atau WebP sehingga 64 MiB dan 12 megapiksel. Setiap sisi mestilah antara 8 hingga 8192 piksel.",
+  "original": "Asal",
+  "reset": "Tetapkan semula",
+  "download": "Muat turun jubin PNG",
+  "saving": "Menyediakan PNG…",
+  "saveError": "PNG tidak dapat dihasilkan. Cuba imej yang lebih kecil.",
+  "sampleName": "Batu biru",
+  "previewError": "Pratonton tidak dapat dipaparkan. Cuba imej yang lebih kecil.",
+  "preview": "Pratonton",
+  "repeat": "Berjubin",
+  "single": "Satu jubin",
+  "overlap": "Pertindihan tepi",
+  "size": "Saiz jubin PNG",
+  "hint": "Pertindihan yang lebih besar melembutkan peralihan dan mengurangkan saiz jubin. Hanya satu jubin disimpan."
+}

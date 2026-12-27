@@ -1,0 +1,22 @@
+{
+  "chooseFile": "选择图像",
+  "changeFile": "更换图像",
+  "dropHint": "或将静态图像拖到此处",
+  "privacy": "图像保留在此浏览器中。",
+  "example": "试用示例",
+  "loading": "正在读取图像…",
+  "failed": "请选择不超过 64 MiB 和 1200 万像素的静态 PNG、JPEG 或 WebP 图像，每边长度须在 8 到 8192 像素之间。",
+  "original": "原图",
+  "reset": "重置",
+  "download": "下载 PNG 图块",
+  "saving": "正在准备 PNG…",
+  "saveError": "无法创建 PNG。请尝试较小的图像。",
+  "sampleName": "蓝色石材",
+  "previewError": "无法显示预览。请尝试较小的图像。",
+  "preview": "预览",
+  "repeat": "平铺",
+  "single": "单个图块",
+  "overlap": "边缘重叠",
+  "size": "PNG 图块尺寸",
+  "hint": "增加重叠可柔化过渡并减小图块尺寸。只保存一个图块。"
+}

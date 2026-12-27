@@ -6388,6 +6388,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "image",
+    name: "Nahtlose Textur erstellen",
+    slug: "seamless-texture-maker",
+  },
+  {
     category: "random",
     name: "Wichtelgenerator",
     slug: "secret-santa-generator",

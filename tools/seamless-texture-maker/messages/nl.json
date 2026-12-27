@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Kies een afbeelding",
+  "changeFile": "Afbeelding wijzigen",
+  "dropHint": "of zet hier een stilstaande afbeelding neer",
+  "privacy": "Je afbeelding blijft in deze browser.",
+  "example": "Probeer een voorbeeld",
+  "loading": "Afbeelding lezen…",
+  "failed": "Kies een stilstaande PNG-, JPEG- of WebP-afbeelding van maximaal 64 MiB en 12 megapixels, met zijden tussen 8 en 8192 pixels.",
+  "original": "Origineel",
+  "reset": "Herstellen",
+  "download": "PNG-tegel downloaden",
+  "saving": "PNG voorbereiden…",
+  "saveError": "De PNG kon niet worden gemaakt. Probeer een kleinere afbeelding.",
+  "sampleName": "Blauwe steen",
+  "previewError": "Het voorbeeld kon niet worden weergegeven. Probeer een kleinere afbeelding.",
+  "preview": "Voorbeeld",
+  "repeat": "Getegeld",
+  "single": "Enkele tegel",
+  "overlap": "Overlap van randen",
+  "size": "Grootte van PNG-tegel",
+  "hint": "Meer overlap verzacht overgangen en verkleint de tegel. Er wordt slechts één tegel opgeslagen."
+}

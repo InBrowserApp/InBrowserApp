@@ -6388,6 +6388,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "image",
+    name: "مولّد خامات بلا فواصل",
+    slug: "seamless-texture-maker",
+  },
+  {
     category: "random",
     name: "قرعة سانتا السري",
     slug: "secret-santa-generator",

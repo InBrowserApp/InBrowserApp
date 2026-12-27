@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Välj en bild",
+  "changeFile": "Byt bild",
+  "dropHint": "eller släpp en stillbild här",
+  "privacy": "Bilden stannar i den här webbläsaren.",
+  "example": "Prova ett exempel",
+  "loading": "Läser bilden…",
+  "failed": "Välj en stillbild i PNG, JPEG eller WebP på högst 64 MiB och 12 megapixlar, med sidor mellan 8 och 8192 pixlar.",
+  "original": "Original",
+  "reset": "Återställ",
+  "download": "Ladda ner PNG-ruta",
+  "saving": "Förbereder PNG…",
+  "saveError": "Det gick inte att skapa PNG-filen. Prova en mindre bild.",
+  "sampleName": "Blå sten",
+  "previewError": "Det gick inte att visa förhandsvisningen. Prova en mindre bild.",
+  "preview": "Förhandsvisning",
+  "repeat": "Upprepad",
+  "single": "En ruta",
+  "overlap": "Kantöverlappning",
+  "size": "PNG-rutans storlek",
+  "hint": "Mer överlappning mjukar upp övergångar och minskar rutans storlek. Endast en ruta sparas."
+}

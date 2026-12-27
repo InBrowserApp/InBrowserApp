@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choose an image",
+  "changeFile": "Change image",
+  "dropHint": "or drop a still image here",
+  "privacy": "Your image stays in this browser.",
+  "example": "Try an example",
+  "loading": "Reading image…",
+  "failed": "Choose a still PNG, JPEG or WebP up to 64 MiB and 12 megapixels, with each side between 8 and 8192 pixels.",
+  "original": "Original",
+  "reset": "Reset",
+  "download": "Download PNG tile",
+  "saving": "Preparing PNG…",
+  "saveError": "Could not create the PNG. Try a smaller image.",
+  "sampleName": "Blue stone",
+  "previewError": "Could not display the preview. Try a smaller image.",
+  "preview": "Preview",
+  "repeat": "Tiled",
+  "single": "Single tile",
+  "overlap": "Edge overlap",
+  "size": "PNG tile size",
+  "hint": "More overlap softens transitions and reduces the tile size. Only one tile is saved."
+}

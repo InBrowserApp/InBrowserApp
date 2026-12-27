@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih gambar",
+  "changeFile": "Ganti gambar",
+  "dropHint": "atau letakkan gambar diam di sini",
+  "privacy": "Gambar Anda tetap berada di browser ini.",
+  "example": "Coba contoh",
+  "loading": "Membaca gambar…",
+  "failed": "Pilih gambar diam PNG, JPEG, atau WebP berukuran maksimal 64 MiB dan 12 megapiksel, dengan setiap sisi antara 8 dan 8192 piksel.",
+  "original": "Asli",
+  "reset": "Reset",
+  "download": "Unduh ubin PNG",
+  "saving": "Menyiapkan PNG…",
+  "saveError": "PNG tidak dapat dibuat. Coba gambar yang lebih kecil.",
+  "sampleName": "Batu biru",
+  "previewError": "Pratinjau tidak dapat ditampilkan. Coba gambar yang lebih kecil.",
+  "preview": "Pratinjau",
+  "repeat": "Berulang",
+  "single": "Satu ubin",
+  "overlap": "Tumpang tindih tepi",
+  "size": "Ukuran ubin PNG",
+  "hint": "Tumpang tindih yang lebih besar menghaluskan peralihan dan memperkecil ukuran ubin. Hanya satu ubin yang disimpan."
+}

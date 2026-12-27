@@ -1,0 +1,22 @@
+{
+  "chooseFile": "이미지 선택",
+  "changeFile": "이미지 변경",
+  "dropHint": "또는 정지 이미지를 여기에 놓기",
+  "privacy": "이미지는 이 브라우저에 유지됩니다.",
+  "example": "예제 사용",
+  "loading": "이미지를 읽는 중…",
+  "failed": "64 MiB 및 1200만 화소 이하이고 각 변이 8~8192픽셀인 정지 PNG, JPEG 또는 WebP 이미지를 선택하세요.",
+  "original": "원본",
+  "reset": "초기화",
+  "download": "PNG 타일 다운로드",
+  "saving": "PNG 준비 중…",
+  "saveError": "PNG를 만들 수 없습니다. 더 작은 이미지를 사용해 보세요.",
+  "sampleName": "푸른 돌",
+  "previewError": "미리보기를 표시할 수 없습니다. 더 작은 이미지를 사용해 보세요.",
+  "preview": "미리보기",
+  "repeat": "타일 반복",
+  "single": "단일 타일",
+  "overlap": "가장자리 겹침",
+  "size": "PNG 타일 크기",
+  "hint": "겹침을 늘리면 경계가 부드러워지고 타일 크기가 작아집니다. 타일 하나만 저장됩니다."
+}

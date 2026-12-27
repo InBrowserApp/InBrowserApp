@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Görsel seç",
+  "changeFile": "Görseli değiştir",
+  "dropHint": "veya buraya hareketsiz bir görsel bırakın",
+  "privacy": "Görseliniz bu tarayıcıda kalır.",
+  "example": "Bir örnek deneyin",
+  "loading": "Görsel okunuyor…",
+  "failed": "En fazla 64 MiB ve 12 megapiksel boyutunda hareketsiz bir PNG, JPEG veya WebP seçin. Her kenar 8 ile 8192 piksel arasında olmalıdır.",
+  "original": "Orijinal",
+  "reset": "Sıfırla",
+  "download": "PNG döşemesini indir",
+  "saving": "PNG hazırlanıyor…",
+  "saveError": "PNG oluşturulamadı. Daha küçük bir görsel deneyin.",
+  "sampleName": "Mavi taş",
+  "previewError": "Önizleme gösterilemedi. Daha küçük bir görsel deneyin.",
+  "preview": "Önizleme",
+  "repeat": "Döşenmiş",
+  "single": "Tek döşeme",
+  "overlap": "Kenar örtüşmesi",
+  "size": "PNG döşeme boyutu",
+  "hint": "Daha fazla örtüşme geçişleri yumuşatır ve döşeme boyutunu küçültür. Yalnızca bir döşeme kaydedilir."
+}

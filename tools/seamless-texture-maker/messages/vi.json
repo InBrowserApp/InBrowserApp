@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Chọn ảnh",
+  "changeFile": "Đổi ảnh",
+  "dropHint": "hoặc thả ảnh tĩnh vào đây",
+  "privacy": "Ảnh của bạn được giữ trong trình duyệt này.",
+  "example": "Thử ảnh mẫu",
+  "loading": "Đang đọc ảnh…",
+  "failed": "Chọn ảnh tĩnh PNG, JPEG hoặc WebP tối đa 64 MiB và 12 megapixel, với mỗi cạnh từ 8 đến 8192 pixel.",
+  "original": "Ảnh gốc",
+  "reset": "Đặt lại",
+  "download": "Tải ô PNG",
+  "saving": "Đang chuẩn bị PNG…",
+  "saveError": "Không thể tạo PNG. Hãy thử ảnh nhỏ hơn.",
+  "sampleName": "Đá xanh",
+  "previewError": "Không thể hiển thị bản xem trước. Hãy thử ảnh nhỏ hơn.",
+  "preview": "Xem trước",
+  "repeat": "Lát ô",
+  "single": "Một ô",
+  "overlap": "Phần chồng mép",
+  "size": "Kích thước ô PNG",
+  "hint": "Tăng phần chồng giúp chuyển tiếp mềm hơn và làm ô nhỏ hơn. Chỉ một ô được lưu."
+}
