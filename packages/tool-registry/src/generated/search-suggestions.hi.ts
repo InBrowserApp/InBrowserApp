@@ -4458,6 +4458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
+    category: "finance",
+    name: "ऑप्शन लाभ कैलकुलेटर",
+    slug: "options-profit-calculator",
+  },
+  {
     category: "science",
     name: "कक्षक आरेख बनाने का अभ्यास",
     slug: "orbital-diagram-practice",

@@ -115968,6 +115968,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "options-profit-calculator",
+    category: "finance",
+    icon: "chart-candlestick",
+    tags: [
+      "options profit calculator",
+      "call option",
+      "put option",
+      "options payoff diagram",
+      "break-even price",
+      "short call",
+      "long put",
+      "expiration profit and loss",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة أرباح الخيارات",
+        description:
+          "احسب ربح خيار الشراء أو البيع عند انتهاء الصلاحية لمركز شراء أو بيع. اعرض مخطط العائد وسعر التعادل وأقصى ربح وخسارة.",
+      },
+      de: {
+        name: "Gewinnrechner für Optionen",
+        description:
+          "Berechnen Sie Gewinn und Verlust von Calls und Puts bei Verfall. Prüfen Sie die Gewinnschwelle, den maximalen Gewinn und Verlust sowie das Auszahlungsdiagramm.",
+      },
+      en: {
+        name: "Options Profit Calculator",
+        description:
+          "Calculate call or put profit at expiration for a long or short position. See the payoff chart, break-even stock price, maximum gain and maximum loss.",
+      },
+      es: {
+        name: "Calculadora de ganancias con opciones",
+        description:
+          "Calcula la ganancia al vencimiento de una posición compradora o vendedora en una opción call o put. Consulta el gráfico, el punto de equilibrio, la ganancia máxima y la pérdida máxima.",
+      },
+      fr: {
+        name: "Calculateur de profit sur options",
+        description:
+          "Calculez le profit à l’échéance d’une position acheteuse ou vendeuse sur un call ou un put. Consultez le graphique, le seuil de rentabilité, le gain et la perte maximums.",
+      },
+      he: {
+        name: "מחשבון רווח מאופציות",
+        description:
+          "חשבו רווח מאופציית רכש או מכר בפקיעה בפוזיציית קנייה או מכירה. צפו בגרף הרווח וההפסד, במחיר האיזון ובמרב הרווח וההפסד.",
+      },
+      hi: {
+        name: "ऑप्शन लाभ कैलकुलेटर",
+        description:
+          "लॉन्ग या शॉर्ट पोज़िशन के लिए समाप्ति पर कॉल या पुट का लाभ निकालें। भुगतान चार्ट, ब्रेक-ईवन शेयर मूल्य, अधिकतम लाभ और हानि देखें।",
+      },
+      id: {
+        name: "Kalkulator Laba Rugi Opsi",
+        description:
+          "Hitung laba rugi saat kedaluwarsa untuk posisi beli atau jual opsi call maupun put. Lihat grafik hasil, harga saham impas, laba maksimum, dan rugi maksimum.",
+      },
+      it: {
+        name: "Calcolatore di profitto delle opzioni",
+        description:
+          "Calcola il profitto alla scadenza di una posizione lunga o corta su una call o una put. Visualizza il grafico, il prezzo di pareggio, il guadagno e la perdita massimi.",
+      },
+      ja: {
+        name: "オプション損益計算機",
+        description:
+          "コールまたはプットの買い・売りについて満期時の損益を計算し、損益グラフ、損益分岐株価、最大利益と最大損失を確認できます。",
+      },
+      ko: {
+        name: "옵션 손익 계산기",
+        description:
+          "콜 또는 풋 옵션의 매수·매도 포지션에 대한 만기 손익을 계산하고 손익 차트, 손익분기 주가, 최대 이익과 최대 손실을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Untung Rugi Opsyen",
+        description:
+          "Kira untung rugi pada tamat tempoh bagi posisi beli atau jual opsyen call atau put. Lihat carta untung rugi, harga saham pulang modal, untung maksimum dan rugi maksimum.",
+      },
+      nl: {
+        name: "Winst op opties berekenen",
+        description:
+          "Bereken de winst bij expiratie van een gekochte of verkochte call- of putoptie. Bekijk de grafiek, de break-evenkoers, maximale winst en maximaal verlies.",
+      },
+      no: {
+        name: "Kalkulator for opsjonsgevinst",
+        description:
+          "Beregn gevinst ved forfall for en kjøpt eller solgt kjøps- eller salgsopsjon. Se grafen, aksjekursen ved nullresultat, maksimal gevinst og maksimalt tap.",
+      },
+      pl: {
+        name: "Kalkulator zysku z opcji",
+        description:
+          "Oblicz zysk z opcji kupna lub sprzedaży w dniu wygaśnięcia dla pozycji długiej lub krótkiej. Zobacz wykres wyniku, próg rentowności oraz maksymalny zysk i stratę.",
+      },
+      pt: {
+        name: "Calculadora de lucro com opções",
+        description:
+          "Calcule o lucro no vencimento de uma posição comprada ou vendida em uma call ou put. Veja o gráfico, o preço de equilíbrio, o ganho máximo e a perda máxima.",
+      },
+      ru: {
+        name: "Калькулятор прибыли по опционам",
+        description:
+          "Рассчитайте прибыль по опциону колл или пут на дату истечения для длинной или короткой позиции. Посмотрите график результата, цену безубыточности, максимальную прибыль и убыток.",
+      },
+      sv: {
+        name: "Kalkylator för optionsvinst",
+        description:
+          "Beräkna vinsten vid förfall för en köpt eller såld köp- eller säljoption. Se diagrammet, aktiekursen vid nollresultat, maximal vinst och maximal förlust.",
+      },
+      th: {
+        name: "เครื่องคำนวณกำไรขาดทุนออปชัน",
+        description:
+          "คำนวณกำไรขาดทุน ณ วันหมดอายุสำหรับสถานะซื้อหรือขายคอลหรือพุต ดูกราฟกำไรขาดทุน ราคาหุ้นจุดคุ้มทุน กำไรสูงสุดและขาดทุนสูงสุด",
+      },
+      tr: {
+        name: "Opsiyon Kâr Hesaplayıcı",
+        description:
+          "Alım veya satım opsiyonunda uzun ya da kısa pozisyonun vade sonundaki kârını hesaplayın. Getiri grafiğini, başa baş hisse fiyatını, azami kâr ve zararı görün.",
+      },
+      vi: {
+        name: "Máy tính lợi nhuận quyền chọn",
+        description:
+          "Tính lãi lỗ khi đáo hạn cho vị thế mua hoặc bán quyền chọn mua hay quyền chọn bán. Xem biểu đồ lãi lỗ, giá cổ phiếu hòa vốn, lãi tối đa và lỗ tối đa.",
+      },
+      "zh-CN": {
+        name: "期权盈亏计算器",
+        description:
+          "计算买入或卖出看涨、看跌期权在到期时的盈亏，查看盈亏图、盈亏平衡股价、最大收益和最大亏损。",
+      },
+      "zh-TW": {
+        name: "選擇權損益計算機",
+        description:
+          "計算買入或賣出買權、賣權到期時的損益，查看損益圖、損益兩平股價、最大獲利及最大損失。",
+      },
+    },
+  },
+  {
     slug: "orbital-diagram-practice",
     category: "science",
     icon: "atom",

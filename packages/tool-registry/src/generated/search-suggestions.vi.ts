@@ -4458,6 +4458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
+    category: "finance",
+    name: "Máy tính lợi nhuận quyền chọn",
+    slug: "options-profit-calculator",
+  },
+  {
     category: "science",
     name: "Luyện tập điền electron vào ô orbital",
     slug: "orbital-diagram-practice",

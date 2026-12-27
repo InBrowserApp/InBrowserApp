@@ -81974,6 +81974,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "options-profit-calculator",
+    language: "ar",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "de",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "en",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "es",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "fr",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "he",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "hi",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "id",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "it",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "ja",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "ko",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "ms",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "nl",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "no",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "pl",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "pt",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "ru",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "sv",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "th",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "tr",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "vi",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "options-profit-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "orbital-diagram-practice",
     language: "ar",
   },

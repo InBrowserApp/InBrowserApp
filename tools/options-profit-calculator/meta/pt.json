@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de lucro com opções",
+  "description": "Calcule o lucro no vencimento de uma posição comprada ou vendida em uma call ou put. Veja o gráfico, o preço de equilíbrio, o ganho máximo e a perda máxima."
+}

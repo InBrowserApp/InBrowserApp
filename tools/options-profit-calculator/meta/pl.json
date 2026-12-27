@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator zysku z opcji",
+  "description": "Oblicz zysk z opcji kupna lub sprzedaży w dniu wygaśnięcia dla pozycji długiej lub krótkiej. Zobacz wykres wyniku, próg rentowności oraz maksymalny zysk i stratę."
+}

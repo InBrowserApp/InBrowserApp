@@ -4458,6 +4458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
+    category: "finance",
+    name: "Kalkulator Laba Rugi Opsi",
+    slug: "options-profit-calculator",
+  },
+  {
     category: "science",
     name: "Latihan Diagram Orbital",
     slug: "orbital-diagram-practice",

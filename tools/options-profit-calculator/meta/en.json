@@ -1,0 +1,4 @@
+{
+  "name": "Options Profit Calculator",
+  "description": "Calculate call or put profit at expiration for a long or short position. See the payoff chart, break-even stock price, maximum gain and maximum loss."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di profitto delle opzioni",
+  "description": "Calcola il profitto alla scadenza di una posizione lunga o corta su una call o una put. Visualizza il grafico, il prezzo di pareggio, il guadagno e la perdita massimi."
+}

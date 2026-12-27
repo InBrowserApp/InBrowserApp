@@ -4458,6 +4458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
+    category: "finance",
+    name: "Calculadora de ganancias con opciones",
+    slug: "options-profit-calculator",
+  },
+  {
     category: "science",
     name: "Ejercicios de diagramas de orbitales",
     slug: "orbital-diagram-practice",

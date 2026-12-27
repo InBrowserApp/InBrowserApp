@@ -4458,6 +4458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณกำไรขาดทุนออปชัน",
+    slug: "options-profit-calculator",
+  },
+  {
     category: "science",
     name: "แบบฝึกจัดเรียงอิเล็กตรอนในออร์บิทัล",
     slug: "orbital-diagram-practice",

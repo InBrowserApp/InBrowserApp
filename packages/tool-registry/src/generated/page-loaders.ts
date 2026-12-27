@@ -1131,6 +1131,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "openpgp-signature-verifier": () =>
     import("@tool/openpgp-signature-verifier/page"),
   "opml-editor": () => import("@tool/opml-editor/page"),
+  "options-profit-calculator": () =>
+    import("@tool/options-profit-calculator/page"),
   "orbital-diagram-practice": () =>
     import("@tool/orbital-diagram-practice/page"),
   "org-chart-maker": () => import("@tool/org-chart-maker/page"),
