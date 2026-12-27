@@ -8,6 +8,8 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Download, Eraser, Sparkles } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
+
+type ConversionError = "invalidJson" | "root" | "number" | "large"
 type Messages = Record<
   | "input"
   | "inputHint"
@@ -21,17 +23,12 @@ type Messages = Record<
   | "failed"
   | "download"
   | "hint"
-  | "invalidJson"
-  | "root"
-  | "number"
-  | "large"
+  | ConversionError
   | "reading"
   | "fileError",
   string
 >
-type Result =
-  | { code: string }
-  | { error: "invalidJson" | "root" | "number" | "large" }
+type Result = { code: string } | { error: ConversionError }
 
 const panel =
   "grid min-w-0 grid-cols-1 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5"

@@ -4,7 +4,8 @@
   "private": true,
   "type": "module",
   "exports": {
-    ".": "./src/index.ts"
+    ".": "./src/index.ts",
+    "./literal": "./src/literal.ts"
   },
   "dependencies": {
     "jsonc-parser": "catalog:"
