@@ -1,0 +1,21 @@
+{
+  "inputs": "Aksjekurs og resultat",
+  "price": "Gjeldende aksjekurs",
+  "past": "Resultat per aksje siste 12 måneder",
+  "future": "Anslått resultat per aksje neste 12 måneder",
+  "hint": "Skriv inn ett eller begge resultatene per aksje (EPS) i samme valuta som kursen. Bruk minustegn for tap.",
+  "invalid": "Skriv inn et tall med opptil 15 sifre.",
+  "positive": "Aksjekursen må være større enn null.",
+  "results": "Verdsettelse",
+  "trailing": "Historisk P/E",
+  "forward": "Forventet P/E",
+  "yield": "Inntjeningsavkastning",
+  "zero": "P/E er udefinert når resultatet er null.",
+  "loss": "Ved tap er P/E lite egnet til sammenligning.",
+  "empty": "Skriv inn aksjekurs og minst ett EPS-tall.",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

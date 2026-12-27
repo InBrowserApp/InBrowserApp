@@ -5128,6 +5128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "Calculadora del PER",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "Calculadora de error porcentual",
     slug: "percent-error-calculator",

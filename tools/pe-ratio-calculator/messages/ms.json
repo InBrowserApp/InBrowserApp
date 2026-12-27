@@ -1,0 +1,21 @@
+{
+  "inputs": "Harga saham dan pendapatan",
+  "price": "Harga saham semasa",
+  "past": "EPS 12 bulan lalu",
+  "future": "Anggaran EPS 12 bulan akan datang",
+  "hint": "Masukkan satu atau kedua-dua angka pendapatan sesaham (EPS) dalam mata wang yang sama dengan harga. Gunakan tanda negatif untuk kerugian.",
+  "invalid": "Masukkan nombor sehingga 15 digit.",
+  "positive": "Harga saham mesti lebih besar daripada sifar.",
+  "results": "Penilaian",
+  "trailing": "P/E terdahulu",
+  "forward": "P/E hadapan",
+  "yield": "Hasil pendapatan",
+  "zero": "P/E tidak ditakrifkan apabila pendapatan sifar.",
+  "loss": "Kerugian menjadikan gandaan P/E tidak sesuai untuk perbandingan.",
+  "empty": "Masukkan harga saham dan sekurang-kurangnya satu angka EPS.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

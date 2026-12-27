@@ -5128,6 +5128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "P/E Ratio Calculator",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "Percent Error Calculator",
     slug: "percent-error-calculator",

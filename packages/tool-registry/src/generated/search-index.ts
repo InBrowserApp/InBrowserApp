@@ -133558,6 +133558,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pe-ratio-calculator",
+    category: "finance",
+    icon: "chart-candlestick",
+    tags: [
+      "P/E ratio",
+      "PE ratio",
+      "price to earnings ratio",
+      "earnings per share",
+      "EPS",
+      "earnings yield",
+      "forward PE",
+      "trailing PE",
+      "stock valuation",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مكرر الربحية",
+        description:
+          "احسب مكرر الربحية وعائد الأرباح من سعر السهم وربحية السهم، وقارن المكرر التاريخي والمستقبلي باستخدام الأرباح المعلنة والمتوقعة.",
+      },
+      de: {
+        name: "KGV berechnen",
+        description:
+          "Berechne Kurs-Gewinn-Verhältnis und Gewinnrendite aus Aktienkurs und Gewinn je Aktie. Vergleiche rückblickendes und erwartetes KGV anhand gemeldeter und prognostizierter Gewinne.",
+      },
+      en: {
+        name: "P/E Ratio Calculator",
+        description:
+          "Calculate the price-to-earnings ratio and earnings yield from share price and EPS. Compare trailing and forward P/E using reported and forecast earnings.",
+      },
+      es: {
+        name: "Calculadora del PER",
+        description:
+          "Calcula la relación precio-beneficio (PER) y la rentabilidad de los beneficios a partir del precio y el beneficio por acción. Compara el PER histórico y el estimado.",
+      },
+      fr: {
+        name: "Calculateur de PER",
+        description:
+          "Calculez le ratio cours/bénéfice (PER) et le rendement des bénéfices à partir du cours et du bénéfice par action. Comparez les PER historique et prévisionnel.",
+      },
+      he: {
+        name: "מחשבון מכפיל רווח",
+        description:
+          "חישוב מכפיל רווח ותשואת רווח לפי מחיר המניה והרווח למניה, והשוואת מכפיל היסטורי וחזוי לפי רווחים מדווחים ותחזיות.",
+      },
+      hi: {
+        name: "पी/ई अनुपात कैलकुलेटर",
+        description:
+          "शेयर की कीमत और प्रति शेयर आय से पी/ई अनुपात और आय प्रतिफल निकालें। घोषित और अनुमानित आय से पिछला और अग्रिम पी/ई तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Rasio P/E",
+        description:
+          "Hitung rasio harga terhadap laba dan imbal hasil laba dari harga saham dan EPS. Bandingkan P/E historis dan proyeksi menggunakan laba yang dilaporkan dan diperkirakan.",
+      },
+      it: {
+        name: "Calcolatore del rapporto P/E",
+        description:
+          "Calcola il rapporto prezzo/utili (P/E) e il rendimento degli utili dal prezzo dell’azione e dall’utile per azione. Confronta P/E storico e prospettico.",
+      },
+      ja: {
+        name: "PER（株価収益率）計算機",
+        description:
+          "株価と1株当たり利益からPERと益回りを計算。実績利益と予想利益を使い、実績PERと予想PERを比較できます。",
+      },
+      ko: {
+        name: "주가수익비율(PER) 계산기",
+        description:
+          "주가와 주당순이익으로 PER과 이익수익률을 계산하고 발표 실적과 예상 실적을 사용해 후행 PER과 선행 PER을 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah P/E",
+        description:
+          "Kira nisbah harga kepada pendapatan dan hasil pendapatan daripada harga saham dan EPS. Bandingkan P/E terdahulu dan hadapan menggunakan pendapatan dilaporkan dan ramalan.",
+      },
+      nl: {
+        name: "K/W-verhouding berekenen",
+        description:
+          "Bereken de koers-winstverhouding en winstrendement uit aandelenkoers en winst per aandeel. Vergelijk historische en verwachte K/W met gerapporteerde en geraamde winst.",
+      },
+      no: {
+        name: "P/E-kalkulator",
+        description:
+          "Beregn pris/fortjeneste og inntjeningsavkastning fra aksjekurs og resultat per aksje. Sammenlign historisk og forventet P/E med rapportert og anslått resultat.",
+      },
+      pl: {
+        name: "Kalkulator wskaźnika C/Z",
+        description:
+          "Oblicz wskaźnik ceny do zysku i rentowność zysku z ceny akcji i zysku na akcję. Porównaj historyczny i prognozowany C/Z na podstawie wyników.",
+      },
+      pt: {
+        name: "Calculadora de P/L",
+        description:
+          "Calcule a relação preço/lucro (P/L) e o rendimento dos lucros pelo preço da ação e lucro por ação. Compare o P/L histórico e o projetado.",
+      },
+      ru: {
+        name: "Калькулятор P/E",
+        description:
+          "Рассчитайте отношение цены к прибыли и доходность прибыли по цене акции и прибыли на акцию. Сравните исторический и прогнозный P/E по опубликованной и ожидаемой прибыли.",
+      },
+      sv: {
+        name: "P/E-tal-kalkylator",
+        description:
+          "Beräkna P/E-tal och vinstavkastning från aktiekurs och vinst per aktie. Jämför historiskt och framåtblickande P/E med rapporterad och prognostiserad vinst.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วน P/E",
+        description:
+          "คำนวณอัตราส่วนราคาต่อกำไรและอัตราผลตอบแทนกำไรจากราคาหุ้นและ EPS เปรียบเทียบ P/E ย้อนหลังและคาดการณ์จากกำไรที่รายงานและประมาณการ",
+      },
+      tr: {
+        name: "F/K Oranı Hesaplayıcı",
+        description:
+          "Hisse fiyatı ve hisse başına kârdan fiyat/kazanç oranını ve kazanç getirisini hesaplayın. Geçmiş ve ileriye dönük F/K oranlarını karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính tỷ số P/E",
+        description:
+          "Tính tỷ số giá trên lợi nhuận và tỷ suất lợi nhuận từ giá cổ phiếu và EPS. So sánh P/E quá khứ và dự phóng bằng lợi nhuận đã công bố và ước tính.",
+      },
+      "zh-CN": {
+        name: "市盈率计算器",
+        description:
+          "根据股价和每股收益计算市盈率和盈利收益率，并使用已公布及预测收益比较滚动市盈率与预期市盈率。",
+      },
+      "zh-TW": {
+        name: "本益比計算機",
+        description:
+          "根據股價與每股盈餘計算本益比和盈餘殖利率，並使用已公布及預估盈餘比較近四季本益比與預估本益比。",
+      },
+    },
+  },
+  {
     slug: "percent-error-calculator",
     category: "science",
     secondaryCategories: ["math"],

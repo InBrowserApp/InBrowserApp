@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del rapporto P/E",
+  "description": "Calcola il rapporto prezzo/utili (P/E) e il rendimento degli utili dal prezzo dell’azione e dall’utile per azione. Confronta P/E storico e prospettico."
+}

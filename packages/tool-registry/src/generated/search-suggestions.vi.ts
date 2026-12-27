@@ -5128,6 +5128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "Máy tính tỷ số P/E",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "Máy tính sai số phần trăm",
     slug: "percent-error-calculator",

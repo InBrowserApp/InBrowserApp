@@ -5128,6 +5128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณอัตราส่วน P/E",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "เครื่องคำนวณเปอร์เซ็นต์ความคลาดเคลื่อน",
     slug: "percent-error-calculator",

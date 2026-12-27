@@ -5128,6 +5128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "K/W-verhouding berekenen",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "Procentuele afwijking berekenen",
     slug: "percent-error-calculator",

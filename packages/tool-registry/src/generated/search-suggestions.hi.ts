@@ -5128,6 +5128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "पी/ई अनुपात कैलकुलेटर",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "प्रतिशत त्रुटि कैलकुलेटर",
     slug: "percent-error-calculator",

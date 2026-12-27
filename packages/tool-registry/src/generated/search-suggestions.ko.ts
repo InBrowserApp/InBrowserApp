@@ -5128,6 +5128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "주가수익비율(PER) 계산기",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "백분율 오차 계산기",
     slug: "percent-error-calculator",

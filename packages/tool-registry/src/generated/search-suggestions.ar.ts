@@ -5128,6 +5128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "حاسبة مكرر الربحية",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "حاسبة الخطأ المئوي",
     slug: "percent-error-calculator",

@@ -1032,6 +1032,7 @@
     "@tool/pdf-to-tiff-converter": "workspace:*",
     "@tool/pdf-viewer": "workspace:*",
     "@tool/pdf-watermark": "workspace:*",
+    "@tool/pe-ratio-calculator": "workspace:*",
     "@tool/percent-error-calculator": "workspace:*",
     "@tool/percentage-calculator": "workspace:*",
     "@tool/percentage-change-calculator": "workspace:*",

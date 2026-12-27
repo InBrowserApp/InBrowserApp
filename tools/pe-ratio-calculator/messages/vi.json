@@ -1,0 +1,21 @@
+{
+  "inputs": "Giá cổ phiếu và lợi nhuận",
+  "price": "Giá cổ phiếu hiện tại",
+  "past": "EPS 12 tháng qua",
+  "future": "EPS ước tính 12 tháng tới",
+  "hint": "Nhập một hoặc cả hai giá trị lợi nhuận trên mỗi cổ phiếu (EPS) cùng loại tiền với giá. Dùng dấu âm khi lỗ.",
+  "invalid": "Nhập số có tối đa 15 chữ số.",
+  "positive": "Giá cổ phiếu phải lớn hơn 0.",
+  "results": "Định giá",
+  "trailing": "P/E quá khứ",
+  "forward": "P/E dự phóng",
+  "yield": "Tỷ suất lợi nhuận trên giá",
+  "zero": "P/E không xác định khi lợi nhuận bằng 0.",
+  "loss": "Khi lỗ, hệ số P/E không phù hợp để so sánh.",
+  "empty": "Nhập giá cổ phiếu và ít nhất một giá trị EPS.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

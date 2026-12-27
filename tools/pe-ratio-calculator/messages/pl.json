@@ -1,0 +1,21 @@
+{
+  "inputs": "Cena akcji i zysk",
+  "price": "Bieżąca cena akcji",
+  "past": "Zysk na akcję za ostatnie 12 miesięcy",
+  "future": "Szacowany zysk na akcję na kolejne 12 miesięcy",
+  "hint": "Wpisz jeden lub oba zyski na akcję (EPS) w walucie ceny. Dla straty użyj minusa.",
+  "invalid": "Wpisz liczbę do 15 cyfr.",
+  "positive": "Cena akcji musi być większa od zera.",
+  "results": "Wycena",
+  "trailing": "Historyczny C/Z",
+  "forward": "Prognozowany C/Z",
+  "yield": "Rentowność zysku",
+  "zero": "Przy zerowym zysku C/Z jest niezdefiniowany.",
+  "loss": "Strata sprawia, że C/Z nie nadaje się do porównań.",
+  "empty": "Wpisz cenę akcji i co najmniej jedną wartość EPS.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}
