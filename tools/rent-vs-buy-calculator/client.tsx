@@ -40,6 +40,8 @@ export default function RentVsBuyCalculator({
   const blank = Object.values(input).every((v) => !v.trim())
   const { errors, cash, result } = calculate(input, lang)
   function field(k: Field, optional = false) {
+    // Some mobile decimal keyboards omit the minus sign.
+    const signed = ["rentGrowth", "otherGrowth", "growth", "return"].includes(k)
     const error = errors[k]
     const help = error ? m[error] : k === "other" ? m.otherHint : undefined
     return (
@@ -52,7 +54,13 @@ export default function RentVsBuyCalculator({
             ref={k === "rent" ? first : undefined}
             id={id + k}
             className="h-11 min-w-0 tabular-nums md:text-base"
-            inputMode={k === "term" || k === "stay" ? "numeric" : "decimal"}
+            inputMode={
+              signed
+                ? "text"
+                : k === "term" || k === "stay"
+                  ? "numeric"
+                  : "decimal"
+            }
             dir="ltr"
             autoComplete="off"
             placeholder={optional ? "0" : undefined}

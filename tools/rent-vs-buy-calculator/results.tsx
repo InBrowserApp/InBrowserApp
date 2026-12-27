@@ -49,6 +49,14 @@ export function Results({
     [m.net, money(final.net)],
     [m.ownerSavings, money(final.ownerSavings)],
   ] as const
+  const sections = [
+    [m.monthly, monthRows],
+    [year, endRows],
+  ] as const
+  const yearRows = years.map(
+    (y) =>
+      [y.year.toLocaleString(lang), money(y.renting), money(y.buying)] as const
+  )
   const heading = m.result + " · " + year
   const copy = [
     heading,
@@ -61,19 +69,14 @@ export function Results({
     ...(Object.keys(input) as Field[])
       .filter((k) => !cash || (k !== "rate" && k !== "term"))
       .map((k) => m[k] + " — " + (input[k].trim() || "0")),
-    "",
-    m.monthly,
-    ...monthRows.map((r) => r.join(" — ")),
-    "",
-    heading,
-    ...endRows.map((r) => r.join(" — ")),
+    ...sections.flatMap(([title, rows]) => [
+      "",
+      title,
+      ...rows.map((row) => row.join(" — ")),
+    ]),
     "",
     [m.year, m.renting, m.buying].join("\t"),
-    ...years.map((y) =>
-      [y.year.toLocaleString(lang), money(y.renting), money(y.buying)].join(
-        "\t"
-      )
-    ),
+    ...yearRows.map((row) => row.join("\t")),
   ].join("\n")
 
   return (
@@ -109,12 +112,7 @@ export function Results({
         </dl>
       </div>
       <p className="text-sm text-muted-foreground">{m.method}</p>
-      {(
-        [
-          [m.monthly, monthRows],
-          [year, endRows],
-        ] as const
-      ).map(([title, rows]) => (
+      {sections.map(([title, rows]) => (
         <div key={title} className="grid gap-3 border-t pt-4">
           <h3 className="font-medium">{title}</h3>
           <dl className={pair}>
@@ -145,16 +143,16 @@ export function Results({
             </tr>
           </thead>
           <tbody>
-            {years.map((y) => (
-              <tr className="border-t" key={y.year}>
+            {yearRows.map(([n, renting, buying]) => (
+              <tr className="border-t" key={n}>
                 <th scope="row" className="py-2 text-start font-medium">
-                  {y.year.toLocaleString(lang)}
+                  {n}
                 </th>
                 <td className="px-1">
-                  <bdi dir="ltr">{money(y.renting)}</bdi>
+                  <bdi dir="ltr">{renting}</bdi>
                 </td>
                 <td>
-                  <bdi dir="ltr">{money(y.buying)}</bdi>
+                  <bdi dir="ltr">{buying}</bdi>
                 </td>
               </tr>
             ))}

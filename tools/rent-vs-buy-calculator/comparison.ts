@@ -33,7 +33,10 @@ type Issue =
 export function calculate(input: InputValues, lang: string) {
   const errors: Partial<Record<Field, Issue>> = {}
   function read(k: Field) {
-    const raw = input[k].trim().replaceAll("−", "-").normalize("NFKC")
+    const raw = input[k]
+      .trim()
+      .replaceAll("−", "-")
+      .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC"))
     if (!raw) return zero
     const parsed =
       raw.length > 32 || /[Ee]/.test(raw)

@@ -120,6 +120,17 @@ test("allows negative equity and localized price changes with a fixed rate loan"
   expect(result?.final.net.isNegative()).toBe(true)
   expect(result?.first).toBeUndefined()
 })
+test("preserves full-width input without turning footnotes into digits", () => {
+  const pasted = calculate({ ...example, rate: "6¹", rent: "1800²" }, "en")
+  expect(pasted.errors).toEqual({ rate: "invalid", rent: "invalid" })
+  expect(pasted.result).toBeUndefined()
+  const fullWidth = calculate(
+    { ...example, rate: "６．０", growth: "－３" },
+    "ja"
+  )
+  expect(fullWidth.result?.payment.toNumber()).toBe(1438.92)
+  expect(fullWidth.result?.years[0]?.sale.toNumber()).toBe(291000)
+})
 test("rejects invalid fields and withholds incomplete projections", () => {
   const { errors, result } = calculate(
     {
