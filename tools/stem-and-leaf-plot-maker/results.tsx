@@ -29,12 +29,13 @@ export function Results({
   plot,
   lang,
   m,
+  resultKey,
 }: {
+  resultKey: string
   plot: Plot
   lang: string
   m: Messages
 }) {
-  const [failed, setFailed] = useState<string | null>(null)
   const { a, b, key, unit, rows } = plot
   const format = new Intl.NumberFormat(lang, {
     useGrouping: false,
@@ -45,35 +46,26 @@ export function Results({
   const notes = [b && m.read, rows.includes(null) && m.gap].filter(Boolean)
   const samples = [{ name: m.a, stats: a }]
   if (b) samples.push({ name: m.b, stats: b })
-  // Keep the order of the columns and equation in bidirectional text editors.
-  const rtl = lang === "ar" || lang === "he"
-  const label = (name: string) => (rtl ? "\u2068" + name + "\u2069" : name)
-  const header = b ? [m.b, m.stem, m.a] : [m.stem, m.leaves]
-  const exported = [
-    title,
-    (rtl ? "\u200e" : "") + header.map(label).join(" | "),
-    "",
-    ...lines(plot).map((line) => (rtl ? "\u200e" + line : line)),
-    "",
-    m.unit + " = " + format(unit),
-    m.key + "   " + (rtl ? "\u2066" + formula + "\u2069" : formula),
-    ...notes,
-    ...samples.flatMap(({ name, stats }) => [
+  function exportText() {
+    // Keep the order of the columns and equation in bidirectional text editors.
+    const rtl = lang === "ar" || lang === "he"
+    const label = (name: string) => (rtl ? "\u2068" + name + "\u2069" : name)
+    const header = b ? [m.b, m.stem, m.a] : [m.stem, m.leaves]
+    return [
+      title,
+      (rtl ? "\u200e" : "") + header.map(label).join(" | "),
       "",
-      name,
-      ...statistics.map((k) => m[k] + "  " + format(stats[k])),
-    ]),
-  ].join("\n")
-  function download() {
-    try {
-      downloadBlob(
-        new Blob([exported], { type: "text/plain;charset=utf-8" }),
-        "stem-and-leaf.txt"
-      )
-      setFailed(null)
-    } catch {
-      setFailed(exported)
-    }
+      ...lines(plot).map((line) => (rtl ? "\u200e" + line : line)),
+      "",
+      m.unit + " = " + format(unit),
+      m.key + "   " + (rtl ? "\u2066" + formula + "\u2069" : formula),
+      ...notes,
+      ...samples.flatMap(({ name, stats }) => [
+        "",
+        name,
+        ...statistics.map((k) => m[k] + "  " + format(stats[k])),
+      ]),
+    ].join("\n")
   }
   return (
     <section className="grid min-w-0 gap-3 rounded-xl border bg-card p-4 sm:p-5">
@@ -174,24 +166,7 @@ export function Results({
       {notes.length > 0 && (
         <p className="text-sm text-muted-foreground">{notes.join(" ")}</p>
       )}
-      <div className="flex flex-wrap gap-2">
-        <ToolCopyButton
-          key={exported}
-          value={exported}
-          copyLabel={m.copy}
-          copiedLabel={m.copied}
-          failedLabel={m.failed}
-        />
-        <Button size="sm" variant="outline" onClick={download}>
-          <Download />
-          {m.download}
-        </Button>
-      </div>
-      {failed === exported && (
-        <p role="alert" className="text-sm text-destructive">
-          {m.downloadError}
-        </p>
-      )}
+      <ExportActions key={resultKey} m={m} exportText={exportText} />
       <div className="grid gap-4 sm:grid-cols-2">
         {samples.map(({ name, stats }) => (
           <div
@@ -216,5 +191,47 @@ export function Results({
         ))}
       </div>
     </section>
+  )
+}
+
+function ExportActions({
+  m,
+  exportText,
+}: {
+  m: Messages
+  exportText: () => string
+}) {
+  const [failed, setFailed] = useState(false)
+  function download() {
+    try {
+      downloadBlob(
+        new Blob([exportText()], { type: "text/plain;charset=utf-8" }),
+        "stem-and-leaf.txt"
+      )
+      setFailed(false)
+    } catch {
+      setFailed(true)
+    }
+  }
+  return (
+    <>
+      <div className="flex flex-wrap gap-2">
+        <ToolCopyButton
+          value={exportText}
+          copyLabel={m.copy}
+          copiedLabel={m.copied}
+          failedLabel={m.failed}
+        />
+        <Button size="sm" variant="outline" onClick={download}>
+          <Download />
+          {m.download}
+        </Button>
+      </div>
+      {failed && (
+        <p role="alert" className="text-sm text-destructive">
+          {m.downloadError}
+        </p>
+      )}
+    </>
   )
 }

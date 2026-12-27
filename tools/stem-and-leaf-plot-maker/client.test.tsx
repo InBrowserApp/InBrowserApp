@@ -26,6 +26,9 @@ test("reads localized lists and distinguishes decimals from list separators", ()
   expect(values("−3.02;\n+.5，1, 2\t−0")).toEqual([-3020, 0, 500, 1000, 2000])
   expect(values("3,20 3,2;0,001", "de")).toEqual([1, 3200, 3200])
   expect(values("١٫٣؛٢،٠", "ar")).toEqual([0, 1300, 2000])
+  expect(values("１２，２３", "ja")).toEqual([12000, 23000])
+  expect(values("－１２．３　＋５", "zh-CN")).toEqual([-12300, 5000])
+  expect(parseSample("1²", "ja").kind).toBe("invalid")
   expect(values("१२;६.५", "hi")).toEqual([6500, 12000])
   for (const token of [
     "1e2",
@@ -166,4 +169,19 @@ test("isolates the key and keeps the shared stem between both samples in RTL tex
   const text = await vi.mocked(downloadBlob).mock.calls[0]![0].text()
   expect(text).toContain("\u200e8 | −999999999 | 9")
   expect(text).toContain("\u2066−999999999 | 9 = ")
+})
+
+test("exports a single sample and clears failure feedback when editing the plot", async () => {
+  render(<Plotter lang="en" messages={m} />)
+  vi.mocked(downloadBlob).mockImplementationOnce(() => {
+    throw Error("blocked")
+  })
+  click(m.download)
+  expect(screen.getByRole("alert").textContent).toBe(m.downloadError)
+  edit(m.a, "-4 0 4")
+  expect(screen.queryByRole("alert")).toBeNull()
+  click(m.download)
+  const text = await vi.mocked(downloadBlob).mock.calls[1]![0].text()
+  expect(text).toContain("Stem | Leaves\n\n−0 | 4\n 0 | 0 4")
+  expect(text).not.toContain(m.b)
 })

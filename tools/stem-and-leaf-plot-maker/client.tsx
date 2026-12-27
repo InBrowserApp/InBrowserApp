@@ -117,7 +117,14 @@ export default function StemAndLeafPlotMaker({
           {m.split}
         </Label>
       </div>
-      {plot && <Results plot={plot} lang={lang} m={m} />}
+      {plot && (
+        <Results
+          resultKey={JSON.stringify([text, split])}
+          plot={plot}
+          lang={lang}
+          m={m}
+        />
+      )}
     </fieldset>
   )
 }

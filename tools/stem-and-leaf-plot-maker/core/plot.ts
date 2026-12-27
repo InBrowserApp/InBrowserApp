@@ -1,4 +1,4 @@
-import { parseDecimalText } from "@workspace/localized-number"
+import { readCell } from "@workspace/localized-number/cells"
 
 export const example = "23 28 31 32 32 37 40 46 49 55"
 
@@ -17,15 +17,10 @@ export function parseSample(text: string, lang: string) {
   if (tokens.length > 500) return { kind: "limit" } as const
   const values: number[] = []
   for (const token of tokens) {
-    const parsed = parseDecimalText(token.replaceAll("−", "-"), lang, {
-      allowGrouping: false,
-    })
-    if (
-      parsed.kind !== "valid" ||
-      !/^[+-]?\d{1,7}(?:\.\d{0,3})?$/.test(parsed.value)
-    )
+    const parsed = readCell(token, lang)
+    if (!parsed || !/^[+-]?\d{1,7}(?:\.\d{0,3})?$/.test(parsed))
       return { kind: "invalid", position: values.length + 1 } as const
-    values.push(Math.round(Number(parsed.value) * 1000) || 0)
+    values.push(Math.round(Number(parsed) * 1000) || 0)
   }
   return { kind: "valid", values: values.sort((a, b) => a - b) } as const
 }
@@ -94,7 +89,7 @@ export function makePlot(a: number[], b: number[], split: boolean) {
     append(code)
     previous = code
   }
-  const value = a.find((n) => n !== 0) ?? b.find((n) => n !== 0) ?? 0
+  const value = all.find((n) => n !== 0) ?? 0
   const n = value / scale
   return {
     rows,
