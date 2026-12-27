@@ -901,6 +901,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/iso-week-number-calculator/page"),
   "isz-to-iso-converter": () => import("@tool/isz-to-iso-converter/page"),
   "jmespath-tester": () => import("@tool/jmespath-tester/page"),
+  "job-offer-comparison-calculator": () =>
+    import("@tool/job-offer-comparison-calculator/page"),
   "join-csv-files": () => import("@tool/join-csv-files/page"),
   "json-diff-path": () => import("@tool/json-diff-path/page"),
   "json-file-splitter": () => import("@tool/json-file-splitter/page"),

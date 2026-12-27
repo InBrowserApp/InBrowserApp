@@ -3498,6 +3498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "jmespath-tester",
   },
   {
+    category: "finance",
+    name: "工作 Offer 薪資比較計算機",
+    slug: "job-offer-comparison-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "依欄位合併 CSV 檔案",
     slug: "join-csv-files",

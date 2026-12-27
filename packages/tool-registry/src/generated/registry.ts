@@ -94012,6 +94012,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["jsonpath-tester", "json-formatter"],
   },
   {
+    slug: "job-offer-comparison-calculator",
+    category: "finance",
+    icon: "scale",
+    tags: [
+      "job offer comparison",
+      "compare job offers",
+      "total compensation",
+      "salary comparison",
+      "salary negotiation",
+      "employee benefits",
+      "signing bonus",
+      "annual compensation",
+      "counteroffer",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مقارنة عروض العمل",
+        description:
+          "قارن بين عرضَي عمل حسب الراتب والمكافآت والأسهم والمزايا والتكاليف. اعرف قيمة كل عرض في السنة الأولى والسنوات التالية والراتب الأساسي اللازم لمعادلة العرض الآخر.",
+      },
+      de: {
+        name: "Jobangebote vergleichen",
+        description:
+          "Vergleiche zwei Jobangebote mit Boni, Beteiligungen, Zusatzleistungen und Kosten. Sieh, welches ab dem zweiten Jahr mehr bringt und welches Grundgehalt gleichzieht.",
+      },
+      en: {
+        name: "Job Offer Comparison Calculator",
+        description:
+          "Compare two job offers side by side. Include bonuses, equity, benefits and work costs to see first-year and ongoing value and the base salary needed to match.",
+      },
+      es: {
+        name: "Comparador de ofertas de trabajo",
+        description:
+          "Compara dos ofertas con bonus, acciones, beneficios y gastos. Calcula el valor del primer año y de los siguientes y el sueldo base que iguala ambas ofertas.",
+      },
+      fr: {
+        name: "Comparateur d’offres d’emploi",
+        description:
+          "Comparez deux offres avec primes, actions, avantages et frais. Mesurez leur valeur la première année puis les suivantes et le salaire de base à négocier.",
+      },
+      he: {
+        name: "מחשבון להשוואת הצעות עבודה",
+        description:
+          "השוו שתי הצעות עבודה לפי שכר, בונוסים, מניות, הטבות והוצאות. בדקו את השווי בשנה הראשונה ובשנים הבאות ואת שכר הבסיס הדרוש להשוואת ההצעות.",
+      },
+      hi: {
+        name: "जॉब ऑफ़र तुलना कैलकुलेटर",
+        description:
+          "दो जॉब ऑफ़र में बोनस, इक्विटी, सुविधाओं और काम के खर्चों की तुलना करें। पहले साल और उसके बाद हर साल का कुल मूल्य जानें और देखें कि बराबरी के लिए कितनी बेस सैलरी चाहिए।",
+      },
+      id: {
+        name: "Kalkulator Perbandingan Tawaran Kerja",
+        description:
+          "Bandingkan dua tawaran kerja dengan memperhitungkan bonus, saham, tunjangan, dan biaya kerja. Lihat nilai tahun pertama, nilai tahunan berikutnya, dan gaji pokok agar keduanya setara.",
+      },
+      it: {
+        name: "Confronto tra offerte di lavoro",
+        description:
+          "Confronta due offerte con bonus, azioni, benefit e spese. Calcola il valore del primo anno e dei successivi e lo stipendio base che rende equivalenti le offerte.",
+      },
+      ja: {
+        name: "内定先の年収比較ツール",
+        description:
+          "2社の内定条件を並べて比較。賞与、株式報酬、福利厚生、仕事の自己負担額から初年度と2年目以降の待遇を比べ、同等の待遇に必要な基本給を計算します。",
+      },
+      ko: {
+        name: "이직 연봉 비교 계산기",
+        description:
+          "두 회사의 연봉 제안을 나란히 비교하세요. 보너스, 주식 보상, 복리후생과 업무 비용을 반영해 첫해와 이후의 연간 보상 가치, 같은 조건을 맞추는 데 필요한 기본급을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Perbandingan Tawaran Kerja",
+        description:
+          "Bandingkan dua tawaran kerja dengan mengambil kira bonus, ekuiti, faedah dan kos bekerja. Lihat nilai tahun pertama, nilai tahunan seterusnya dan gaji asas untuk menyamai tawaran lain.",
+      },
+      nl: {
+        name: "Baanaanbiedingen vergelijken",
+        description:
+          "Vergelijk twee banen met bonussen, aandelen, extra voorwaarden en kosten. Bekijk de waarde in het eerste jaar en daarna en het basissalaris dat het verschil opheft.",
+      },
+      no: {
+        name: "Sammenlign jobbtilbud",
+        description:
+          "Sammenlign to jobbtilbud med bonus, aksjer, goder og kostnader. Se verdien det første året og senere, og hvilken grunnlønn som trengs for å utligne forskjellen.",
+      },
+      pl: {
+        name: "Kalkulator porównania ofert pracy",
+        description:
+          "Porównaj dwie oferty pracy z premiami, akcjami, benefitami i kosztami. Sprawdź ich wartość w pierwszym roku i kolejnych latach oraz pensję potrzebną do wyrównania ofert.",
+      },
+      pt: {
+        name: "Comparador de propostas de emprego",
+        description:
+          "Compare duas propostas com bônus, ações, benefícios e despesas. Veja o valor no primeiro ano e nos seguintes e o salário base que iguala as propostas.",
+      },
+      ru: {
+        name: "Калькулятор сравнения предложений о работе",
+        description:
+          "Сравните два предложения о работе с учётом премий, акций, льгот и расходов. Оцените выгоду в первый год и в последующие годы и узнайте, какой оклад уравняет предложения.",
+      },
+      sv: {
+        name: "Jämför jobberbjudanden",
+        description:
+          "Jämför två jobb med bonus, aktier, förmåner och kostnader. Se värdet första året och därefter samt vilken grundlön som krävs för att nå samma nivå.",
+      },
+      th: {
+        name: "เครื่องคำนวณเปรียบเทียบข้อเสนองาน",
+        description:
+          "เปรียบเทียบข้อเสนองานสองแห่งโดยรวมโบนัส หุ้น สวัสดิการ และค่าใช้จ่ายในการทำงาน ดูมูลค่าปีแรกและปีต่อ ๆ ไป พร้อมฐานเงินเดือนที่ต้องได้เพื่อให้ผลตอบแทนเท่ากัน",
+      },
+      tr: {
+        name: "İş teklifi karşılaştırma hesaplayıcısı",
+        description:
+          "İki iş teklifini primler, hisseler, yan haklar ve masraflarla birlikte karşılaştırın. İlk yıl ve sonraki yılların değerini ve teklifleri eşitleyen taban maaşı hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ so sánh hai lời mời làm việc",
+        description:
+          "So sánh lương, thưởng, cổ phần, phúc lợi và chi phí đi làm của hai công việc. Xem giá trị năm đầu, các năm sau và mức lương cơ bản cần có để hai bên ngang nhau.",
+      },
+      "zh-CN": {
+        name: "工作 Offer 薪酬对比计算器",
+        description:
+          "并排比较两份工作 Offer。计入奖金、股权、福利和工作开销，查看首年及后续每年的薪酬价值，算出两份工作待遇相当所需的基本年薪。",
+      },
+      "zh-TW": {
+        name: "工作 Offer 薪資比較計算機",
+        description:
+          "並排比較兩份工作 Offer。計入獎金、股權、福利和工作支出，查看首年與往後每年的待遇差異，算出兩份工作待遇相當所需的全年底薪。",
+      },
+    },
+    relatedTools: [
+      "hourly-to-salary-calculator",
+      "pay-raise-calculator",
+      "monthly-budget-calculator",
+      "fuel-cost-calculator",
+    ],
+  },
+  {
     slug: "join-csv-files",
     category: "spreadsheet",
     icon: "merge",
@@ -298088,6 +298227,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["json-query", "json-inspection"],
     relatedTools: ["jsonpath-tester", "json-formatter"],
+  },
+  "job-offer-comparison-calculator": {
+    slug: "job-offer-comparison-calculator",
+    category: "finance",
+    icon: "scale",
+    tags: [
+      "job offer comparison",
+      "compare job offers",
+      "total compensation",
+      "salary comparison",
+      "salary negotiation",
+      "employee benefits",
+      "signing bonus",
+      "annual compensation",
+      "counteroffer",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مقارنة عروض العمل",
+        description:
+          "قارن بين عرضَي عمل حسب الراتب والمكافآت والأسهم والمزايا والتكاليف. اعرف قيمة كل عرض في السنة الأولى والسنوات التالية والراتب الأساسي اللازم لمعادلة العرض الآخر.",
+      },
+      de: {
+        name: "Jobangebote vergleichen",
+        description:
+          "Vergleiche zwei Jobangebote mit Boni, Beteiligungen, Zusatzleistungen und Kosten. Sieh, welches ab dem zweiten Jahr mehr bringt und welches Grundgehalt gleichzieht.",
+      },
+      en: {
+        name: "Job Offer Comparison Calculator",
+        description:
+          "Compare two job offers side by side. Include bonuses, equity, benefits and work costs to see first-year and ongoing value and the base salary needed to match.",
+      },
+      es: {
+        name: "Comparador de ofertas de trabajo",
+        description:
+          "Compara dos ofertas con bonus, acciones, beneficios y gastos. Calcula el valor del primer año y de los siguientes y el sueldo base que iguala ambas ofertas.",
+      },
+      fr: {
+        name: "Comparateur d’offres d’emploi",
+        description:
+          "Comparez deux offres avec primes, actions, avantages et frais. Mesurez leur valeur la première année puis les suivantes et le salaire de base à négocier.",
+      },
+      he: {
+        name: "מחשבון להשוואת הצעות עבודה",
+        description:
+          "השוו שתי הצעות עבודה לפי שכר, בונוסים, מניות, הטבות והוצאות. בדקו את השווי בשנה הראשונה ובשנים הבאות ואת שכר הבסיס הדרוש להשוואת ההצעות.",
+      },
+      hi: {
+        name: "जॉब ऑफ़र तुलना कैलकुलेटर",
+        description:
+          "दो जॉब ऑफ़र में बोनस, इक्विटी, सुविधाओं और काम के खर्चों की तुलना करें। पहले साल और उसके बाद हर साल का कुल मूल्य जानें और देखें कि बराबरी के लिए कितनी बेस सैलरी चाहिए।",
+      },
+      id: {
+        name: "Kalkulator Perbandingan Tawaran Kerja",
+        description:
+          "Bandingkan dua tawaran kerja dengan memperhitungkan bonus, saham, tunjangan, dan biaya kerja. Lihat nilai tahun pertama, nilai tahunan berikutnya, dan gaji pokok agar keduanya setara.",
+      },
+      it: {
+        name: "Confronto tra offerte di lavoro",
+        description:
+          "Confronta due offerte con bonus, azioni, benefit e spese. Calcola il valore del primo anno e dei successivi e lo stipendio base che rende equivalenti le offerte.",
+      },
+      ja: {
+        name: "内定先の年収比較ツール",
+        description:
+          "2社の内定条件を並べて比較。賞与、株式報酬、福利厚生、仕事の自己負担額から初年度と2年目以降の待遇を比べ、同等の待遇に必要な基本給を計算します。",
+      },
+      ko: {
+        name: "이직 연봉 비교 계산기",
+        description:
+          "두 회사의 연봉 제안을 나란히 비교하세요. 보너스, 주식 보상, 복리후생과 업무 비용을 반영해 첫해와 이후의 연간 보상 가치, 같은 조건을 맞추는 데 필요한 기본급을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Perbandingan Tawaran Kerja",
+        description:
+          "Bandingkan dua tawaran kerja dengan mengambil kira bonus, ekuiti, faedah dan kos bekerja. Lihat nilai tahun pertama, nilai tahunan seterusnya dan gaji asas untuk menyamai tawaran lain.",
+      },
+      nl: {
+        name: "Baanaanbiedingen vergelijken",
+        description:
+          "Vergelijk twee banen met bonussen, aandelen, extra voorwaarden en kosten. Bekijk de waarde in het eerste jaar en daarna en het basissalaris dat het verschil opheft.",
+      },
+      no: {
+        name: "Sammenlign jobbtilbud",
+        description:
+          "Sammenlign to jobbtilbud med bonus, aksjer, goder og kostnader. Se verdien det første året og senere, og hvilken grunnlønn som trengs for å utligne forskjellen.",
+      },
+      pl: {
+        name: "Kalkulator porównania ofert pracy",
+        description:
+          "Porównaj dwie oferty pracy z premiami, akcjami, benefitami i kosztami. Sprawdź ich wartość w pierwszym roku i kolejnych latach oraz pensję potrzebną do wyrównania ofert.",
+      },
+      pt: {
+        name: "Comparador de propostas de emprego",
+        description:
+          "Compare duas propostas com bônus, ações, benefícios e despesas. Veja o valor no primeiro ano e nos seguintes e o salário base que iguala as propostas.",
+      },
+      ru: {
+        name: "Калькулятор сравнения предложений о работе",
+        description:
+          "Сравните два предложения о работе с учётом премий, акций, льгот и расходов. Оцените выгоду в первый год и в последующие годы и узнайте, какой оклад уравняет предложения.",
+      },
+      sv: {
+        name: "Jämför jobberbjudanden",
+        description:
+          "Jämför två jobb med bonus, aktier, förmåner och kostnader. Se värdet första året och därefter samt vilken grundlön som krävs för att nå samma nivå.",
+      },
+      th: {
+        name: "เครื่องคำนวณเปรียบเทียบข้อเสนองาน",
+        description:
+          "เปรียบเทียบข้อเสนองานสองแห่งโดยรวมโบนัส หุ้น สวัสดิการ และค่าใช้จ่ายในการทำงาน ดูมูลค่าปีแรกและปีต่อ ๆ ไป พร้อมฐานเงินเดือนที่ต้องได้เพื่อให้ผลตอบแทนเท่ากัน",
+      },
+      tr: {
+        name: "İş teklifi karşılaştırma hesaplayıcısı",
+        description:
+          "İki iş teklifini primler, hisseler, yan haklar ve masraflarla birlikte karşılaştırın. İlk yıl ve sonraki yılların değerini ve teklifleri eşitleyen taban maaşı hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ so sánh hai lời mời làm việc",
+        description:
+          "So sánh lương, thưởng, cổ phần, phúc lợi và chi phí đi làm của hai công việc. Xem giá trị năm đầu, các năm sau và mức lương cơ bản cần có để hai bên ngang nhau.",
+      },
+      "zh-CN": {
+        name: "工作 Offer 薪酬对比计算器",
+        description:
+          "并排比较两份工作 Offer。计入奖金、股权、福利和工作开销，查看首年及后续每年的薪酬价值，算出两份工作待遇相当所需的基本年薪。",
+      },
+      "zh-TW": {
+        name: "工作 Offer 薪資比較計算機",
+        description:
+          "並排比較兩份工作 Offer。計入獎金、股權、福利和工作支出，查看首年與往後每年的待遇差異，算出兩份工作待遇相當所需的全年底薪。",
+      },
+    },
+    relatedTools: [
+      "hourly-to-salary-calculator",
+      "pay-raise-calculator",
+      "monthly-budget-calculator",
+      "fuel-cost-calculator",
+    ],
   },
   "join-csv-files": {
     slug: "join-csv-files",

@@ -64310,6 +64310,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "job-offer-comparison-calculator",
+    language: "ar",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "de",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "en",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "es",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "fr",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "he",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "hi",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "id",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "it",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "ja",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "ko",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "ms",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "nl",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "no",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "pl",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "pt",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "ru",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "sv",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "th",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "tr",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "vi",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "job-offer-comparison-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "join-csv-files",
     language: "ar",
   },
