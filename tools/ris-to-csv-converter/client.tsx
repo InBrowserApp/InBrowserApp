@@ -120,7 +120,7 @@ ER  -`,
                         <th
                           key={h}
                           scope="col"
-                          className="p-2 text-start font-medium"
+                          className="p-2 text-start font-medium sm:first:w-[14%] sm:last:w-1/5"
                         >
                           {h}
                         </th>
@@ -144,11 +144,8 @@ ER  -`,
                             >
                               {headers[j]}
                             </span>
-                            <bdi
-                              className="line-clamp-3"
-                              title={cell.slice(0, 512)}
-                            >
-                              {cell.slice(0, 512) || "—"}
+                            <bdi className="line-clamp-3" title={cell}>
+                              {cell || "—"}
                             </bdi>
                           </td>
                         ))}

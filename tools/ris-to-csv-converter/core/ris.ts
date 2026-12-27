@@ -41,12 +41,18 @@ export async function convert(file: File): Promise<Result> {
     columns: headers.length,
     preview: records
       .slice(0, 10)
-      .map((r) => [
-        r.TY,
-        cell(r.TI ?? r.T1),
-        cell(r.AU ?? r.A1),
-        cell(r.PY ?? r.Y1 ?? r.DA),
-      ]),
+      .map((r) =>
+        [
+          r.TY,
+          cell(r.TI ?? r.T1),
+          cell(r.AU ?? r.A1),
+          cell(r.PY ?? r.Y1 ?? r.DA),
+        ].map((value) =>
+          value.length > 512
+            ? value.slice(0, 511).replace(/[\uD800-\uDBFF]$/, "") + "…"
+            : value
+        )
+      ),
     file: new Blob(["\ufeff", csv], { type: "text/csv;charset=utf-8" }),
   }
 }

@@ -25,12 +25,32 @@ test("keeps source tags, author order, continuations and protects formula prefix
   )
   expect(csv).toContain("BOOK,,,,,,Maps,2022")
 })
+test("keeps wrapped values with their tags even when the first line is empty", async () => {
+  const r = await convert(
+    file(
+      "TY  - JOUR\nTI  - Maps\nAB  - \n    First\u2028second\nKW  - one\nKW  -\n  two\nER  -"
+    )
+  )
+  if ("error" in r) throw Error(r.error)
+  expect(r.preview[0]).toEqual(["JOUR", "Maps", "", ""])
+  expect(await r.file.text()).toContain("JOUR,Maps,First\u2028second,one | two")
+})
+test("limits only the preview of long fields", async () => {
+  const title = "研究".repeat(500)
+  const r = await convert(file(`TY  - JOUR\nTI  -\nT1  - ${title}\nER  -`))
+  if ("error" in r) throw Error(r.error)
+  expect(r.preview[0]![1]).toBe(title.slice(0, 511) + "…")
+  expect(await r.file.text()).toContain(title)
+})
 test("rejects invalid UTF-8, broken boundaries and excessive tables", async () => {
   for (const text of [
     "",
     journal + "\nTY  - JOUR",
+    "  ",
     "ER  -",
     "TI  - orphan",
+    "TY  -\nER  -",
+    "TY  - JOUR\nER  - extra\nER  -",
     "TY  - BOOK\nTY  - JOUR\nER  -",
   ])
     expect(await convert(file(text))).toEqual({ error: "invalid" })
@@ -43,13 +63,13 @@ test("rejects invalid UTF-8, broken boundaries and excessive tables", async () =
       file(
         "TY  - GEN\n" +
           Array.from(
-            { length: 510 },
+            { length: 100 },
             (_, i) =>
               String.fromCharCode(65 + Math.floor(i / 26), 65 + (i % 26)) +
               "  - test\n"
           ).join("") +
           "ER  -\n" +
-          "TY  - GEN\nER  -\n".repeat(2000)
+          "TY  - GEN\nER  -\n".repeat(10000)
       )
     )
   ).toEqual({ error: "large" })
