@@ -4888,6 +4888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pizza-dough-calculator",
   },
   {
+    category: "math",
+    name: "聚會披薩份量計算機",
+    slug: "pizza-party-calculator",
+  },
+  {
     category: "document",
     name: "可列印席位卡製作工具",
     slug: "place-card-maker",

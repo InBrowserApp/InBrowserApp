@@ -131117,6 +131117,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "pizza-party-calculator",
+    category: "math",
+    icon: "pizza",
+    tags: [
+      "pizza party calculator",
+      "how many pizzas to order",
+      "slices per person",
+      "pizza for a group",
+      "pizza cost",
+      "party food",
+      "pizza slices",
+      "party planning",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كمية البيتزا للحفلات",
+        description:
+          "احسب عدد حبات البيتزا التي تحتاج إليها للكبار والأطفال. حدّد عدد الشرائح لكل شخص وفي كل حبة لمعرفة الشرائح الزائدة والتكلفة الإجمالية ومتوسط التكلفة للفرد.",
+      },
+      de: {
+        name: "Wie viele Pizzen bestellen?",
+        description:
+          "Berechne die Pizzamenge für Erwachsene und Kinder. Passe die Stückzahl pro Person und Pizza an und sieh, wie viele Stücke übrig bleiben und was es pro Gast kostet.",
+      },
+      en: {
+        name: "Pizza Party Calculator",
+        description:
+          "Find how many pizzas to order for adults and kids. Adjust slices per person and per pizza, check spare slices and estimate the total cost and cost per guest.",
+      },
+      es: {
+        name: "¿Cuántas pizzas pedir?",
+        description:
+          "Calcula cuántas pizzas pedir para adultos y niños. Ajusta las porciones por persona y por pizza para estimar cuántas sobrarán y el coste por invitado.",
+      },
+      fr: {
+        name: "Combien de pizzas commander ?",
+        description:
+          "Calculez combien de pizzas commander pour adultes et enfants. Ajustez les parts par personne et par pizza pour estimer les restes et le coût par invité.",
+      },
+      he: {
+        name: "מחשבון פיצות למסיבה",
+        description:
+          "חשבו כמה מגשי פיצה להזמין למבוגרים ולילדים. התאימו את מספר המשולשים לאדם ולמגש ובדקו כמה יישארו, כמה יעלה הכול ומה העלות לאורח.",
+      },
+      hi: {
+        name: "पिज़्ज़ा पार्टी कैलकुलेटर",
+        description:
+          "जानें कि बड़ों और बच्चों के लिए कितने पिज़्ज़ा मँगाएँ। हर व्यक्ति और हर पिज़्ज़ा के स्लाइस की संख्या बदलकर देखें कि कितने स्लाइस बचेंगे, कुल खर्च और प्रति मेहमान खर्च कितना होगा।",
+      },
+      id: {
+        name: "Kalkulator Pesanan Pizza",
+        description:
+          "Hitung berapa loyang pizza yang perlu dipesan untuk orang dewasa dan anak-anak. Sesuaikan jumlah potong per orang dan per loyang, lalu cek sisa, total biaya, dan biaya per orang.",
+      },
+      it: {
+        name: "Quante pizze ordinare?",
+        description:
+          "Calcola quante pizze ordinare per adulti e bambini. Regola le fette per persona e per pizza e scopri quante ne avanzeranno e quanto spenderai a testa.",
+      },
+      ja: {
+        name: "ピザの注文枚数計算機",
+        description:
+          "大人と子どもの人数から、パーティーに必要なピザの枚数を計算。1人分のピース数と1枚のカット数を調整して、余るピース数や合計金額、1人あたりの費用を確認できます。",
+      },
+      ko: {
+        name: "피자 주문 수량 계산기",
+        description:
+          "어른과 어린이 인원에 맞춰 피자를 몇 판 주문할지 계산하세요. 한 사람당 먹을 조각 수와 한 판의 조각 수를 조정해 남는 조각 수, 총비용, 1인당 비용을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Tempahan Piza",
+        description:
+          "Kira berapa biji piza perlu ditempah untuk orang dewasa dan kanak-kanak. Laraskan bilangan potong seorang dan setiap piza untuk melihat baki, jumlah kos dan kos setiap tetamu.",
+      },
+      nl: {
+        name: "Hoeveel pizza’s bestellen?",
+        description:
+          "Bereken hoeveel pizza’s je nodig hebt voor volwassenen en kinderen. Pas het aantal punten per persoon en per pizza aan en bekijk de kosten per gast.",
+      },
+      no: {
+        name: "Hvor mange pizzaer trenger du?",
+        description:
+          "Beregn antall pizzaer til voksne og barn. Juster antall stykker per person og per pizza, og se hva som blir til overs og hva det koster per gjest.",
+      },
+      pl: {
+        name: "Kalkulator pizzy na imprezę",
+        description:
+          "Sprawdź, ile pizz zamówić dla dorosłych i dzieci. Ustaw liczbę kawałków na osobę i na pizzę, oblicz zapas, koszt zamówienia i cenę na osobę.",
+      },
+      pt: {
+        name: "Quantas pizzas pedir?",
+        description:
+          "Calcule quantas pizzas pedir para adultos e crianças. Ajuste as fatias por pessoa e por pizza para estimar as sobras, o custo total e o valor por convidado.",
+      },
+      ru: {
+        name: "Сколько пицц заказать на компанию",
+        description:
+          "Рассчитайте количество пицц для взрослых и детей. Укажите число кусочков на человека и в одной пицце, чтобы узнать запас, общую стоимость и расходы на гостя.",
+      },
+      sv: {
+        name: "Hur många pizzor behövs?",
+        description:
+          "Räkna ut hur många pizzor du ska beställa till vuxna och barn. Justera antal bitar per person och pizza och se vad som blir över och vad det kostar per gäst.",
+      },
+      th: {
+        name: "คำนวณจำนวนพิซซ่าสำหรับปาร์ตี้",
+        description:
+          "คำนวณว่าควรสั่งพิซซ่ากี่ถาดสำหรับผู้ใหญ่และเด็ก ปรับจำนวนชิ้นต่อคนและต่อถาด ดูจำนวนชิ้นที่เหลือ พร้อมประมาณราคารวมและค่าใช้จ่ายเฉลี่ยต่อคน",
+      },
+      tr: {
+        name: "Pizza Siparişi Hesaplama",
+        description:
+          "Yetişkinler ve çocuklar için kaç pizza sipariş edeceğinizi hesaplayın. Kişi ve pizza başına dilim sayısını ayarlayın, artan dilimleri ve kişi başı maliyeti görün.",
+      },
+      vi: {
+        name: "Tính số bánh pizza cần đặt",
+        description:
+          "Tính số bánh pizza cần đặt cho người lớn và trẻ em. Điều chỉnh số miếng mỗi người và mỗi bánh để xem số miếng dư, tổng chi phí và chi phí trung bình mỗi người.",
+      },
+      "zh-CN": {
+        name: "披萨订购量计算器",
+        description:
+          "按大人和孩子的人数估算聚会要订几张披萨。调整每人吃几片、每张切几片，查看会多出几片，并估算总价和人均费用。",
+      },
+      "zh-TW": {
+        name: "聚會披薩份量計算機",
+        description:
+          "依大人和小孩的人數估算聚會要訂幾個披薩。調整每人吃幾片、每個披薩切幾片，查看會多出幾片，並試算總價和每人平均費用。",
+      },
+    },
+    relatedTools: [
+      "pizza-dough-calculator",
+      "bill-splitter",
+      "recipe-scaler",
+      "tip-calculator",
+    ],
+  },
+  {
     slug: "place-card-maker",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -321464,6 +321602,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "recipe-scaler",
       "cake-pan-converter",
       "unit-converter",
+    ],
+  },
+  "pizza-party-calculator": {
+    slug: "pizza-party-calculator",
+    category: "math",
+    icon: "pizza",
+    tags: [
+      "pizza party calculator",
+      "how many pizzas to order",
+      "slices per person",
+      "pizza for a group",
+      "pizza cost",
+      "party food",
+      "pizza slices",
+      "party planning",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كمية البيتزا للحفلات",
+        description:
+          "احسب عدد حبات البيتزا التي تحتاج إليها للكبار والأطفال. حدّد عدد الشرائح لكل شخص وفي كل حبة لمعرفة الشرائح الزائدة والتكلفة الإجمالية ومتوسط التكلفة للفرد.",
+      },
+      de: {
+        name: "Wie viele Pizzen bestellen?",
+        description:
+          "Berechne die Pizzamenge für Erwachsene und Kinder. Passe die Stückzahl pro Person und Pizza an und sieh, wie viele Stücke übrig bleiben und was es pro Gast kostet.",
+      },
+      en: {
+        name: "Pizza Party Calculator",
+        description:
+          "Find how many pizzas to order for adults and kids. Adjust slices per person and per pizza, check spare slices and estimate the total cost and cost per guest.",
+      },
+      es: {
+        name: "¿Cuántas pizzas pedir?",
+        description:
+          "Calcula cuántas pizzas pedir para adultos y niños. Ajusta las porciones por persona y por pizza para estimar cuántas sobrarán y el coste por invitado.",
+      },
+      fr: {
+        name: "Combien de pizzas commander ?",
+        description:
+          "Calculez combien de pizzas commander pour adultes et enfants. Ajustez les parts par personne et par pizza pour estimer les restes et le coût par invité.",
+      },
+      he: {
+        name: "מחשבון פיצות למסיבה",
+        description:
+          "חשבו כמה מגשי פיצה להזמין למבוגרים ולילדים. התאימו את מספר המשולשים לאדם ולמגש ובדקו כמה יישארו, כמה יעלה הכול ומה העלות לאורח.",
+      },
+      hi: {
+        name: "पिज़्ज़ा पार्टी कैलकुलेटर",
+        description:
+          "जानें कि बड़ों और बच्चों के लिए कितने पिज़्ज़ा मँगाएँ। हर व्यक्ति और हर पिज़्ज़ा के स्लाइस की संख्या बदलकर देखें कि कितने स्लाइस बचेंगे, कुल खर्च और प्रति मेहमान खर्च कितना होगा।",
+      },
+      id: {
+        name: "Kalkulator Pesanan Pizza",
+        description:
+          "Hitung berapa loyang pizza yang perlu dipesan untuk orang dewasa dan anak-anak. Sesuaikan jumlah potong per orang dan per loyang, lalu cek sisa, total biaya, dan biaya per orang.",
+      },
+      it: {
+        name: "Quante pizze ordinare?",
+        description:
+          "Calcola quante pizze ordinare per adulti e bambini. Regola le fette per persona e per pizza e scopri quante ne avanzeranno e quanto spenderai a testa.",
+      },
+      ja: {
+        name: "ピザの注文枚数計算機",
+        description:
+          "大人と子どもの人数から、パーティーに必要なピザの枚数を計算。1人分のピース数と1枚のカット数を調整して、余るピース数や合計金額、1人あたりの費用を確認できます。",
+      },
+      ko: {
+        name: "피자 주문 수량 계산기",
+        description:
+          "어른과 어린이 인원에 맞춰 피자를 몇 판 주문할지 계산하세요. 한 사람당 먹을 조각 수와 한 판의 조각 수를 조정해 남는 조각 수, 총비용, 1인당 비용을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Tempahan Piza",
+        description:
+          "Kira berapa biji piza perlu ditempah untuk orang dewasa dan kanak-kanak. Laraskan bilangan potong seorang dan setiap piza untuk melihat baki, jumlah kos dan kos setiap tetamu.",
+      },
+      nl: {
+        name: "Hoeveel pizza’s bestellen?",
+        description:
+          "Bereken hoeveel pizza’s je nodig hebt voor volwassenen en kinderen. Pas het aantal punten per persoon en per pizza aan en bekijk de kosten per gast.",
+      },
+      no: {
+        name: "Hvor mange pizzaer trenger du?",
+        description:
+          "Beregn antall pizzaer til voksne og barn. Juster antall stykker per person og per pizza, og se hva som blir til overs og hva det koster per gjest.",
+      },
+      pl: {
+        name: "Kalkulator pizzy na imprezę",
+        description:
+          "Sprawdź, ile pizz zamówić dla dorosłych i dzieci. Ustaw liczbę kawałków na osobę i na pizzę, oblicz zapas, koszt zamówienia i cenę na osobę.",
+      },
+      pt: {
+        name: "Quantas pizzas pedir?",
+        description:
+          "Calcule quantas pizzas pedir para adultos e crianças. Ajuste as fatias por pessoa e por pizza para estimar as sobras, o custo total e o valor por convidado.",
+      },
+      ru: {
+        name: "Сколько пицц заказать на компанию",
+        description:
+          "Рассчитайте количество пицц для взрослых и детей. Укажите число кусочков на человека и в одной пицце, чтобы узнать запас, общую стоимость и расходы на гостя.",
+      },
+      sv: {
+        name: "Hur många pizzor behövs?",
+        description:
+          "Räkna ut hur många pizzor du ska beställa till vuxna och barn. Justera antal bitar per person och pizza och se vad som blir över och vad det kostar per gäst.",
+      },
+      th: {
+        name: "คำนวณจำนวนพิซซ่าสำหรับปาร์ตี้",
+        description:
+          "คำนวณว่าควรสั่งพิซซ่ากี่ถาดสำหรับผู้ใหญ่และเด็ก ปรับจำนวนชิ้นต่อคนและต่อถาด ดูจำนวนชิ้นที่เหลือ พร้อมประมาณราคารวมและค่าใช้จ่ายเฉลี่ยต่อคน",
+      },
+      tr: {
+        name: "Pizza Siparişi Hesaplama",
+        description:
+          "Yetişkinler ve çocuklar için kaç pizza sipariş edeceğinizi hesaplayın. Kişi ve pizza başına dilim sayısını ayarlayın, artan dilimleri ve kişi başı maliyeti görün.",
+      },
+      vi: {
+        name: "Tính số bánh pizza cần đặt",
+        description:
+          "Tính số bánh pizza cần đặt cho người lớn và trẻ em. Điều chỉnh số miếng mỗi người và mỗi bánh để xem số miếng dư, tổng chi phí và chi phí trung bình mỗi người.",
+      },
+      "zh-CN": {
+        name: "披萨订购量计算器",
+        description:
+          "按大人和孩子的人数估算聚会要订几张披萨。调整每人吃几片、每张切几片，查看会多出几片，并估算总价和人均费用。",
+      },
+      "zh-TW": {
+        name: "聚會披薩份量計算機",
+        description:
+          "依大人和小孩的人數估算聚會要訂幾個披薩。調整每人吃幾片、每個披薩切幾片，查看會多出幾片，並試算總價和每人平均費用。",
+      },
+    },
+    relatedTools: [
+      "pizza-dough-calculator",
+      "bill-splitter",
+      "recipe-scaler",
+      "tip-calculator",
     ],
   },
   "place-card-maker": {

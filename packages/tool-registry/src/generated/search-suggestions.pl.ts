@@ -4888,6 +4888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pizza-dough-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator pizzy na imprezę",
+    slug: "pizza-party-calculator",
+  },
+  {
     category: "document",
     name: "Kreator winietek do druku",
     slug: "place-card-maker",

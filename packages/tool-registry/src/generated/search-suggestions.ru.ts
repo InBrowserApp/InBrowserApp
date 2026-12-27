@@ -4888,6 +4888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pizza-dough-calculator",
   },
   {
+    category: "math",
+    name: "Сколько пицц заказать на компанию",
+    slug: "pizza-party-calculator",
+  },
+  {
     category: "document",
     name: "Создание рассадочных карточек для печати",
     slug: "place-card-maker",

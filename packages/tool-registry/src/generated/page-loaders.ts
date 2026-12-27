@@ -1240,6 +1240,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pivot-table-generator": () => import("@tool/pivot-table-generator/page"),
   "pixel-art-editor": () => import("@tool/pixel-art-editor/page"),
   "pizza-dough-calculator": () => import("@tool/pizza-dough-calculator/page"),
+  "pizza-party-calculator": () => import("@tool/pizza-party-calculator/page"),
   "place-card-maker": () => import("@tool/place-card-maker/page"),
   "placeholder-image-generator": () =>
     import("@tool/placeholder-image-generator/page"),

@@ -4888,6 +4888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pizza-dough-calculator",
   },
   {
+    category: "math",
+    name: "Pizza Party Calculator",
+    slug: "pizza-party-calculator",
+  },
+  {
     category: "document",
     name: "Printable Place Card Maker",
     slug: "place-card-maker",
