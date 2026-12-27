@@ -136806,6 +136806,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "welding-heat-input-calculator",
+    language: "ar",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "de",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "en",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "es",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "fr",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "he",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "hi",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "id",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "it",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "ja",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "ko",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "ms",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "nl",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "no",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "pl",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "pt",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "ru",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "sv",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "th",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "tr",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "vi",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "welding-heat-input-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "wet-bulb-calculator",
     language: "ar",
   },

@@ -7439,6 +7439,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Warmte-inbreng bij lassen berekenen",
+    slug: "welding-heat-input-calculator",
+  },
+  {
+    category: "science",
     name: "Natteboltemperatuur berekenen",
     slug: "wet-bulb-calculator",
   },

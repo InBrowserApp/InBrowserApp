@@ -7439,6 +7439,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calcolatore apporto termico di saldatura",
+    slug: "welding-heat-input-calculator",
+  },
+  {
+    category: "science",
     name: "Calcolatore della temperatura a bulbo umido",
     slug: "wet-bulb-calculator",
   },

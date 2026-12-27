@@ -7439,6 +7439,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkylator för svetsens värmetillförsel",
+    slug: "welding-heat-input-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkylator för våttemperatur",
     slug: "wet-bulb-calculator",
   },

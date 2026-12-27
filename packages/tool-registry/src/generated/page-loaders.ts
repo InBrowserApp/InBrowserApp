@@ -1922,6 +1922,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "weekly-meal-planner": () => import("@tool/weekly-meal-planner/page"),
   "weighted-average-calculator": () =>
     import("@tool/weighted-average-calculator/page"),
+  "welding-heat-input-calculator": () =>
+    import("@tool/welding-heat-input-calculator/page"),
   "wet-bulb-calculator": () => import("@tool/wet-bulb-calculator/page"),
   "wgs84-gcj02-converter": () => import("@tool/wgs84-gcj02-converter/page"),
   "whatsapp-chat-viewer": () => import("@tool/whatsapp-chat-viewer/page"),

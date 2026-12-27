@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de aporte térmico de soldagem",
+  "description": "Calcule energia do arco e aporte térmico líquido em kJ/mm e kJ/in a partir de tensão, corrente, eficiência e velocidade de deslocamento ou comprimento da solda e tempo de arco."
+}

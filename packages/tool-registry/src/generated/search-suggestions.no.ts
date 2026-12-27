@@ -7439,6 +7439,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator for varmetilførsel ved sveising",
+    slug: "welding-heat-input-calculator",
+  },
+  {
+    category: "science",
     name: "Våttemperaturkalkulator",
     slug: "wet-bulb-calculator",
   },

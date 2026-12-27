@@ -1494,6 +1494,7 @@
     "@tool/wedding-seating-chart-maker": "workspace:*",
     "@tool/weekly-meal-planner": "workspace:*",
     "@tool/weighted-average-calculator": "workspace:*",
+    "@tool/welding-heat-input-calculator": "workspace:*",
     "@tool/wet-bulb-calculator": "workspace:*",
     "@tool/wgs84-gcj02-converter": "workspace:*",
     "@tool/whatsapp-chat-viewer": "workspace:*",

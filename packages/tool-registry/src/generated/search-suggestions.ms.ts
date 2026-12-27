@@ -7439,6 +7439,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Input Haba Kimpalan",
+    slug: "welding-heat-input-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Suhu Bebuli Basah",
     slug: "wet-bulb-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Wärmeeinbringung beim Schweißen berechnen",
+  "description": "Streckenenergie und Wärmeeinbringung in kJ/mm und kJ/in aus Spannung, Strom, Wirkungsgrad und Schweißgeschwindigkeit oder Nahtlänge und Zeit berechnen."
+}
