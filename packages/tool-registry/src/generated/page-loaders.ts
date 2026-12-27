@@ -501,6 +501,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "dscr-calculator": () => import("@tool/dscr-calculator/page"),
   "duct-velocity-calculator": () =>
     import("@tool/duct-velocity-calculator/page"),
+  "duotone-image-generator": () => import("@tool/duotone-image-generator/page"),
   "duplicate-file-finder": () => import("@tool/duplicate-file-finder/page"),
   "duration-calculator": () => import("@tool/duration-calculator/page"),
   "dwg-to-dxf-converter": () => import("@tool/dwg-to-dxf-converter/page"),

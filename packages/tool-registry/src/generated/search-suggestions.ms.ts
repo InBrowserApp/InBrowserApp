@@ -1883,6 +1883,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "duct-velocity-calculator",
   },
   {
+    category: "image",
+    name: "Penjana Imej Duotona",
+    slug: "duotone-image-generator",
+  },
+  {
     category: "developer",
     name: "Pencari Fail Pendua",
     slug: "duplicate-file-finder",

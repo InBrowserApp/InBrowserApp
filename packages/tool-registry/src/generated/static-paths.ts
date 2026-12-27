@@ -34594,6 +34594,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "duotone-image-generator",
+    language: "ar",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "de",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "en",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "es",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "fr",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "he",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "hi",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "id",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "it",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "ja",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "ko",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "ms",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "nl",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "no",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "pl",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "pt",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "ru",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "sv",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "th",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "tr",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "vi",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "duotone-image-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "duplicate-file-finder",
     language: "ar",
   },
