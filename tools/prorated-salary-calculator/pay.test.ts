@@ -4,6 +4,7 @@ const normal = [0, 1, 2, 3, 4]
 const april = monthDays("2026-04")
 test("reads localized amounts in integer cents", () => {
   expect(readSalary("1.234,50", "de")).toBe(123450)
+  expect(readSalary("３，３００．５０", "en")).toBe(330050)
   expect(readSalary(".05", "en")).toBe(5)
   expect(readSalary("", "en")).toBeNull()
   for (const raw of [

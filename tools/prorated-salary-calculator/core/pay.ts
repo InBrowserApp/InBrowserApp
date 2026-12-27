@@ -1,7 +1,7 @@
 import { parseISODateInput } from "@workspace/calendar-date"
 import { parseDecimalText } from "@workspace/localized-number"
 export function readSalary(raw: string, lang: string) {
-  const text = raw.trim()
+  const text = raw.trim().replace(/[０-９．，＋]/g, (c) => c.normalize("NFKC"))
   if (!text) return null
   if (text.length > 32) return NaN
   const parsed = parseDecimalText(text, lang)

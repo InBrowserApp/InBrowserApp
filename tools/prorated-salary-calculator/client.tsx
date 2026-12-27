@@ -68,7 +68,11 @@ export default function ProratedSalaryCalculator({
     range,
     m.salary + " · " + money((cents ?? 0) / 100),
     m.days,
-    ...rows.map((r) => m[r.key] + " · " + r.count + " · " + r.pay),
+    ...rows.map((r) => {
+      const count =
+        lang === "ar" || lang === "he" ? "\u2066" + r.count + "\u2069" : r.count
+      return m[r.key] + " · " + count + " · " + r.pay
+    }),
   ].join("\n")
   function resetDates() {
     setFirst(1)
@@ -89,7 +93,6 @@ export default function ProratedSalaryCalculator({
             const n = Number(e.target.value)
             if (key === "first") setFirst(n)
             else setLast(n)
-            setUnpaid(unpaid.filter((d) => (key === "first" ? d >= n : d <= n)))
           }}
         >
           {days.map(({ day }) => (
@@ -109,6 +112,7 @@ export default function ProratedSalaryCalculator({
             {m.salary}
             <Input
               name="salary"
+              required
               dir="ltr"
               inputMode="decimal"
               className="h-11 min-w-0 md:text-base"
@@ -125,6 +129,7 @@ export default function ProratedSalaryCalculator({
             {m.month}
             <Input
               name="month"
+              required
               type="month"
               min="0001-01"
               max="9999-12"
