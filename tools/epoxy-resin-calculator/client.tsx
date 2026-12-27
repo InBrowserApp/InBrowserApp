@@ -1,4 +1,4 @@
-import { useId, useState } from "react"
+import { useEffect, useId, useState } from "react"
 import type { Decimal } from "decimal.js"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -27,6 +27,8 @@ export default function EpoxyResinCalculator({
   messages: Messages
 }) {
   const id = useId()
+  const [ready, setReady] = useState(false)
+  useEffect(() => setReady(true), [])
   const [input, setInput] = useState(example)
   const { mode, selected, values } = input
   const weight = mode === "weight"
@@ -36,28 +38,29 @@ export default function EpoxyResinCalculator({
     maximumSignificantDigits: 6,
     useGrouping: false,
   }).format
-  function amounts(d: Decimal) {
-    return [
-      n(d.toNumber()) + (weight ? " g" : " mL"),
-      n(d.div(weight ? ounces.weight : ounces.volume).toNumber()) +
+  function row(key: "net" | "total" | "resin" | "hardener", d: Decimal) {
+    return {
+      key,
+      primary: n(d.toNumber()) + (weight ? " g" : " mL"),
+      secondary:
+        n(d.div(weight ? ounces.weight : ounces.volume).toNumber()) +
         (weight ? " oz" : " US fl oz"),
-    ]
+    }
   }
+  const totals = total ? [row("total", total)] : []
+  if (total && net && !net.eq(total)) totals.push(row("net", net))
+  const parts = split
+    ? [row("resin", split.resin), row("hardener", split.hardener)]
+    : []
   const ratio = values.resin.trim() + " : " + values.hardener.trim()
   const summary =
     total && split
       ? [
           basis,
           "\u2066" + ratio + "\u2069",
-          ...(
-            [
-              ["total", total],
-              ["resin", split.resin],
-              ["hardener", split.hardener],
-            ] as const
-          ).map(
-            ([key, d]) =>
-              m[key] + "\n\u2066" + amounts(d).join(" · ") + "\u2069"
+          ...[...totals, ...parts].map(
+            ({ key, primary, secondary }) =>
+              m[key] + "\n\u2066" + primary + " · " + secondary + "\u2069"
           ),
           m.note,
         ].join("\n")
@@ -76,7 +79,8 @@ export default function EpoxyResinCalculator({
           <Input
             id={id + key}
             className="h-11 md:text-base"
-            required
+            required={key !== "extra"}
+            placeholder={key === "extra" ? "0" : undefined}
             dir="ltr"
             inputMode="decimal"
             autoComplete="off"
@@ -84,7 +88,10 @@ export default function EpoxyResinCalculator({
             onChange={(e) =>
               setInput({
                 ...input,
-                values: { ...values, [key]: e.target.value },
+                values: {
+                  ...values,
+                  [key]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+                },
               })
             }
             aria-invalid={!!error}
@@ -121,10 +128,9 @@ export default function EpoxyResinCalculator({
       </div>
     )
   }
-  function amount(key: "net" | "total" | "resin" | "hardener", d: Decimal) {
-    const [primary, secondary] = amounts(d)
+  function amount({ key, primary, secondary }: ReturnType<typeof row>) {
     return (
-      <div>
+      <div key={key}>
         <dt className="text-sm text-muted-foreground">{m[key]}</dt>
         <dd className="flex flex-wrap items-baseline gap-x-2">
           <bdi
@@ -144,7 +150,7 @@ export default function EpoxyResinCalculator({
   }
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-2">
-      <div className={panel}>
+      <fieldset disabled={!ready} className={panel}>
         <div className="grid gap-1.5">
           <label htmlFor={id + "mode"} className="text-sm font-medium">
             {m.mode}
@@ -201,15 +207,10 @@ export default function EpoxyResinCalculator({
           <RotateCcw aria-hidden />
           {m.reset}
         </Button>
-      </div>
+      </fieldset>
       <div className={panel + " bg-muted/30"}>
         <div role="status" className="grid gap-4 tabular-nums">
-          {total && (
-            <dl className="grid gap-3">
-              {amount("total", total)}
-              {net && !net.eq(total) && amount("net", net)}
-            </dl>
-          )}
+          {total && <dl className="grid gap-3">{totals.map(amount)}</dl>}
           {split ? (
             <div className="grid gap-3 border-t pt-4">
               <h2 className="font-semibold">
@@ -218,10 +219,7 @@ export default function EpoxyResinCalculator({
                   {ratio}
                 </bdi>
               </h2>
-              <dl className="grid gap-3">
-                {amount("resin", split.resin)}
-                {amount("hardener", split.hardener)}
-              </dl>
+              <dl className="grid gap-3">{parts.map(amount)}</dl>
             </div>
           ) : (
             <p className="text-sm text-muted-foreground">{m.empty}</p>

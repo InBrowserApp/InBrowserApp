@@ -1,3 +1,4 @@
+import { renderToString } from "react-dom/server"
 import { fireEvent, render, screen } from "@testing-library/react"
 import { test, expect } from "vitest"
 import Client from "./client"
@@ -108,6 +109,11 @@ test("clears ratios on a change of basis and restores the example", () => {
     fireEvent.change(screen.getByLabelText(label), { target: { value } })
   screen.getByText("200 mL")
   expect(screen.queryByText(m.net)).toBeNull()
+  change(m.resin, "\u202E2")
+  expect(screen.getByLabelText(m.resin)).toHaveProperty("value", "2")
+  screen.getByText("2 : 1")
+  change(m.extra + " (%)", "")
+  screen.getByText("300 mL")
   change(m.mode, "weight")
   expect(screen.getByLabelText(m.resin)).toHaveProperty("value", "")
   change(m.amount, "150")
@@ -119,4 +125,10 @@ test("clears ratios on a change of basis and restores the example", () => {
   fireEvent.click(screen.getByText(m.reset))
   screen.getByText("200 mL")
   expect(screen.queryByText(m.net)).toBeNull()
+})
+
+test("locks the sample until interactive calculations are ready", () => {
+  const host = document.createElement("div")
+  host.innerHTML = renderToString(<Client lang="en" messages={m} />)
+  expect(host.querySelector("fieldset")?.disabled).toBe(true)
 })

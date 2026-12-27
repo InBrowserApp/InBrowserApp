@@ -2,6 +2,7 @@ import { Decimal } from "decimal.js"
 import { parseDecimalText } from "@workspace/localized-number"
 
 const D = Decimal.clone({ precision: 48 })
+const pi = D.acos(-1)
 const lengths = { mm: 0.1, cm: 1, m: 100, in: 2.54, ft: 30.48 }
 export const ounces = { volume: 29.5735295625, weight: 28.349523125 }
 export const units = {
@@ -48,7 +49,7 @@ export function calculate(
     const text = values[key]
       .trim()
       .replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
-    if (!text) return
+    if (!text) return key === "extra" ? new D(0) : undefined
     const parsed = parseDecimalText(text, lang, { allowGrouping: false })
     if (parsed.kind === "valid" && text.length <= 24 && !/e/i.test(text)) {
       const n = new D(parsed.value)
@@ -62,8 +63,7 @@ export function calculate(
     return read(key)?.mul(factors[selected[key]]!)
   }
   function area() {
-    if (mode === "round")
-      return measurement("diameter")?.div(2).pow(2).mul(D.acos(-1))
+    if (mode === "round") return measurement("diameter")?.div(2).pow(2).mul(pi)
     const l = measurement("length"),
       w = measurement("width")
     return l && w && l.mul(w)
