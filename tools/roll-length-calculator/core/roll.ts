@@ -24,13 +24,13 @@ export const units = {
   thickness: ["µm", "mm", "mil", "in"],
   length: ["m", "ft", "yd"],
 } as const
-export type Inputs = Record<Field, { text: string; unit: Unit }>
-export const example: Inputs = {
+export type Inputs = Record<Field, { text: string; unit: Unit } | Decimal>
+export const example = {
   outer: { text: "120", unit: "mm" },
   core: { text: "40", unit: "mm" },
   thickness: { text: "100", unit: "µm" },
   length: { text: "100", unit: "m" },
-}
+} satisfies Inputs
 export const initialUnits: Record<Field, Unit> = {
   outer: "mm",
   core: "mm",
@@ -50,6 +50,15 @@ export function format(mm: Decimal, unit: Unit, lang: string, digits = 8) {
   })
 }
 
+function parseMeasurement(raw: string, unit: Unit, lang: string) {
+  if (raw.length > 32) return
+  const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
+  if (parsed.kind !== "valid") return
+  const value = new D(parsed.value)
+  if (value.e < -12 || value.e > 12 || value.lt(0)) return
+  return value.mul(factors[unit])
+}
+
 export function calculate(
   input: Inputs,
   target: Target,
@@ -62,28 +71,29 @@ export function calculate(
   const display: Partial<Record<Field, string>> = {}
   function read(key: Field) {
     if (key === target) return
-    const { text, unit } = input[key]
-    display[key] = text
-    const raw = text.trim().replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
-    if (!raw) return
-    const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
-    const value =
-      parsed.kind === "valid" && raw.length <= 32 ? new D(parsed.value) : null
+    const source = input[key]
     const positive =
       key === "thickness" || (key === "length" && target === "thickness")
-    if (
-      !value ||
-      value.e > 12 ||
-      value.e < -12 ||
-      value.lt(0) ||
-      (positive && value.isZero())
-    ) {
+    // Keep calculated millimetres until the user edits the displayed value.
+    let mm
+    if (Decimal.isDecimal(source)) {
+      mm = source
+      display[key] = format(mm, selected[key], lang, 12)
+    } else {
+      const { text, unit } = source
+      display[key] = text
+      const raw = text
+        .trim()
+        .replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
+      if (!raw) return
+      mm = parseMeasurement(raw, unit, lang)
+      if (mm && unit !== selected[key])
+        display[key] = format(mm, selected[key], lang, 12)
+    }
+    if (!mm || (positive && mm.isZero())) {
       errors[key] = positive ? "positive" : "nonnegative"
       return
     }
-    const mm = value.mul(factors[unit])
-    if (unit !== selected[key])
-      display[key] = format(mm, selected[key], lang, 12)
     return mm
   }
   const core = read("core")

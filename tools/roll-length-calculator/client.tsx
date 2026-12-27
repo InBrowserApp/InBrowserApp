@@ -95,7 +95,7 @@ export default function RollLengthCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [target, setTarget] = useState<Target>("length")
-  const [input, setInput] = useState(example)
+  const [input, setInput] = useState<Inputs>(example)
   const [selected, setSelected] = useState(initialUnits)
   const { display, errors, result } = calculate(input, target, selected, lang)
   const rows = result
@@ -109,14 +109,7 @@ export default function RollLengthCalculator({
   const copy =
     m[target] + " · " + rows.join(" / ") + "\n" + m.build + " · " + build
   function changeTarget(next: Target) {
-    if (result)
-      setInput({
-        ...input,
-        [target]: {
-          text: format(result[target], selected[target], lang, 12),
-          unit: selected[target],
-        },
-      })
+    if (result) setInput({ ...input, [target]: result[target] })
     setTarget(next)
   }
   function reset(clear: boolean) {
@@ -163,7 +156,13 @@ export default function RollLengthCalculator({
                     value={display[key]}
                     className="h-11 min-w-0 tabular-nums md:text-base"
                     aria-invalid={!!error}
-                    aria-describedby={error ? id + key + "error" : undefined}
+                    aria-describedby={
+                      error
+                        ? id + key + "error"
+                        : key === "core"
+                          ? id + "hint"
+                          : undefined
+                    }
                     onChange={(e) =>
                       setInput({
                         ...input,
@@ -189,6 +188,11 @@ export default function RollLengthCalculator({
                     ))}
                   </select>
                 </div>
+                {key === "core" && (
+                  <p id={id + "hint"} className="text-sm text-muted-foreground">
+                    {m.hint}
+                  </p>
+                )}
                 {error && (
                   <p
                     className="text-sm text-destructive"
@@ -201,7 +205,6 @@ export default function RollLengthCalculator({
               </div>
             )
           })}
-        <p className="text-sm text-muted-foreground">{m.hint}</p>
         <div className="flex flex-wrap gap-2">
           <Button
             className={button}
@@ -224,7 +227,7 @@ export default function RollLengthCalculator({
           {result && result.outer.gt(0) && (
             <Diagram ratio={result.core.div(result.outer).toNumber()} />
           )}
-          <div className="grid gap-1">
+          <div className="order-first grid gap-1 md:order-none">
             <span className="text-sm text-muted-foreground">
               {m[target]}
               {target === "outer" && " (D)"}

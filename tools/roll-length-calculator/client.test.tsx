@@ -107,3 +107,19 @@ test("accepts a calculated exponent when switching targets in Swedish", () => {
   )
   expect(after.result!.thickness.toNumber()).toBeCloseTo(0.1, 10)
 })
+
+test("reuses exact calculated values beyond the editable range", () => {
+  render(<Client lang="en" messages={m} />)
+  const change = (label: string, value: string) =>
+    fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  change("Roll diameter (D)", "1000000000")
+  change(m.solve, "thickness")
+  expect(screen.getByRole("status").textContent).toContain("100 µm")
+  change("Roll diameter (D)", "40")
+  change(m.solve, "length")
+  change(m.solve, "thickness")
+  expect(screen.getAllByRole("alert")).toHaveLength(2)
+  const length = mm("0.00000001")
+  const outer = solve({ length }, "outer").result!.outer
+  expect(solve({ outer }).result!.length.toNumber()).toBeCloseTo(1e-8, 18)
+})
