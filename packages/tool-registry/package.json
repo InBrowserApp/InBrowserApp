@@ -1048,6 +1048,7 @@
     "@tool/pto-accrual-calculator": "workspace:*",
     "@tool/px-rem-em-converter": "workspace:*",
     "@tool/qif-to-csv-converter": "workspace:*",
+    "@tool/qq-plot-maker": "workspace:*",
     "@tool/qr-code-generator": "workspace:*",
     "@tool/qr-code-reader": "workspace:*",
     "@tool/quadratic-equation-solver": "workspace:*",

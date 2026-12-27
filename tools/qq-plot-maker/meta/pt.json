@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de gráfico Q-Q",
+  "description": "Compare uma amostra com a distribuição normal ou duas amostras de tamanhos diferentes. Confira os pares de quantis e os valores de referência e baixe o gráfico Q-Q ou os dados em CSV."
+}

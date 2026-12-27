@@ -139801,6 +139801,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "qq-plot-maker",
+    category: "diagram",
+    secondaryCategories: ["math", "spreadsheet"],
+    icon: "chart-scatter",
+    tags: [
+      "Q-Q plot maker",
+      "quantile-quantile plot",
+      "normal probability plot",
+      "normal QQ plot",
+      "two-sample QQ plot",
+      "normality check",
+      "residuals",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء مخطط Q-Q",
+        description:
+          "أنشئ مخطط Q-Q لمقارنة عيّنة بالتوزيع الطبيعي أو للمقارنة بين عيّنتين مختلفتي الحجم. راجع أزواج القيم التجزيئية والقيم المرجعية ونزّل الرسم أو بيانات CSV.",
+      },
+      de: {
+        name: "Q-Q-Plot erstellen",
+        description:
+          "Vergleiche eine Stichprobe mit der Normalverteilung oder zwei unterschiedlich große Stichproben. Prüfe Quantilpaare und Referenzwerte und lade den Q-Q-Plot oder die CSV-Datei herunter.",
+      },
+      en: {
+        name: "Q-Q Plot Maker",
+        description:
+          "Make a normal Q-Q plot or compare two samples of different sizes. Inspect paired quantiles and reference values, then download the plot or CSV data.",
+      },
+      es: {
+        name: "Crear un gráfico Q-Q",
+        description:
+          "Compara una muestra con la distribución normal o dos muestras de distinto tamaño. Consulta los pares de cuantiles y los valores de referencia y descarga el gráfico Q-Q o los datos en CSV.",
+      },
+      fr: {
+        name: "Créer un diagramme Q-Q",
+        description:
+          "Comparez un échantillon à la loi normale ou deux échantillons de tailles différentes. Examinez les paires de quantiles et les valeurs de référence, puis téléchargez le diagramme Q-Q ou les données CSV.",
+      },
+      he: {
+        name: "יצירת תרשים Q-Q",
+        description:
+          "צרו תרשים Q-Q להשוואת מדגם להתפלגות נורמלית או להשוואת שני מדגמים בגדלים שונים. בדקו זוגות קוונטילים וערכי ייחוס והורידו את התרשים או נתוני CSV.",
+      },
+      hi: {
+        name: "Q-Q प्लॉट मेकर",
+        description:
+          "नॉर्मल Q-Q प्लॉट बनाएँ या अलग-अलग आकार के दो नमूनों की तुलना करें। क्वांटाइल के जोड़े और संदर्भ मान देखें, फिर ग्राफ़ या CSV डेटा डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Q-Q Plot",
+        description:
+          "Buat Q-Q plot normal atau bandingkan dua sampel yang berbeda ukuran. Periksa pasangan kuantil dan nilai acuan, lalu unduh grafik atau data CSV.",
+      },
+      it: {
+        name: "Crea un grafico Q-Q",
+        description:
+          "Confronta un campione con la distribuzione normale o due campioni di dimensioni diverse. Esamina le coppie di quantili e i valori di riferimento e scarica il grafico Q-Q o i dati in CSV.",
+      },
+      ja: {
+        name: "Q-Qプロット作成ツール",
+        description:
+          "正規Q-Qプロットを作成したり、データ数の異なる2標本を比較したりできます。分位点の組と基準値を確認し、グラフやCSVデータをダウンロードできます。",
+      },
+      ko: {
+        name: "Q-Q 플롯 만들기",
+        description:
+          "정규 Q-Q 플롯을 그리거나 크기가 다른 두 표본을 비교하세요. 분위수 쌍과 기준값을 확인하고 그래프나 CSV 데이터를 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Plot Q-Q",
+        description:
+          "Hasilkan plot Q-Q normal atau bandingkan dua sampel berlainan saiz. Semak pasangan kuantil dan nilai rujukan, kemudian muat turun graf atau data CSV.",
+      },
+      nl: {
+        name: "Q-Q-plot maken",
+        description:
+          "Vergelijk een steekproef met de normale verdeling of twee steekproeven van verschillende grootte. Bekijk de kwantielparen en referentiewaarden en download de Q-Q-plot of de gegevens als CSV.",
+      },
+      no: {
+        name: "Lag et Q-Q-plott",
+        description:
+          "Sammenlign et utvalg med normalfordelingen eller to utvalg av ulik størrelse. Se kvantilpar og referanseverdier, og last ned Q-Q-plottet eller dataene som CSV.",
+      },
+      pl: {
+        name: "Kreator wykresów Q-Q",
+        description:
+          "Utwórz wykres Q-Q dla rozkładu normalnego lub porównaj dwie próby o różnej liczebności. Sprawdź pary kwantyli i wartości odniesienia. Pobierz wykres lub dane CSV.",
+      },
+      pt: {
+        name: "Gerador de gráfico Q-Q",
+        description:
+          "Compare uma amostra com a distribuição normal ou duas amostras de tamanhos diferentes. Confira os pares de quantis e os valores de referência e baixe o gráfico Q-Q ou os dados em CSV.",
+      },
+      ru: {
+        name: "Построение графика Q-Q онлайн",
+        description:
+          "Постройте график Q-Q для нормального распределения или сравните две выборки разного объёма. Проверьте пары квантилей и скачайте график или данные в CSV.",
+      },
+      sv: {
+        name: "Skapa ett Q-Q-diagram",
+        description:
+          "Jämför ett stickprov med normalfördelningen eller två stickprov av olika storlek. Granska kvantilpar och referensvärden och ladda ner Q-Q-diagrammet eller data i CSV-format.",
+      },
+      th: {
+        name: "เครื่องมือสร้างกราฟ Q-Q",
+        description:
+          "วาดกราฟ Q-Q เทียบกับการแจกแจงปกติหรือเปรียบเทียบตัวอย่างสองกลุ่มที่มีขนาดต่างกัน ตรวจสอบคู่ควอนไทล์และค่าอ้างอิง แล้วดาวน์โหลดกราฟหรือข้อมูล CSV",
+      },
+      tr: {
+        name: "Q-Q grafiği oluşturucu",
+        description:
+          "Normal Q-Q grafiği oluşturun veya farklı büyüklükteki iki örneklemi karşılaştırın. Kantil çiftlerini ve referans değerlerini inceleyip grafiği ya da CSV verilerini indirin.",
+      },
+      vi: {
+        name: "Vẽ biểu đồ Q-Q",
+        description:
+          "Vẽ biểu đồ Q-Q chuẩn hoặc so sánh hai mẫu khác kích thước. Kiểm tra các cặp phân vị và giá trị tham chiếu rồi tải biểu đồ hoặc dữ liệu CSV.",
+      },
+      "zh-CN": {
+        name: "Q-Q 图生成器",
+        description:
+          "绘制正态 Q-Q 图，或比较样本量不同的两组数据。查看配对分位数和参考值，下载图表或导出 CSV 数据。",
+      },
+      "zh-TW": {
+        name: "Q-Q 圖產生器",
+        description:
+          "繪製常態 Q-Q 圖，或比較樣本數不同的兩組資料。查看成對的分位數與參考值，下載圖表或匯出 CSV 資料。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "histogram-maker",
+      "box-plot-maker",
+      "standard-deviation-percentile-calculator",
+      "z-score-calculator",
+    ],
+  },
+  {
     slug: "qr-code-generator",
     category: "image",
     icon: "image",
@@ -332222,6 +332361,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "csv-editor",
       "csv-to-xlsx-converter",
       "csv-to-ofx-converter",
+    ],
+  },
+  "qq-plot-maker": {
+    slug: "qq-plot-maker",
+    category: "diagram",
+    secondaryCategories: ["math", "spreadsheet"],
+    icon: "chart-scatter",
+    tags: [
+      "Q-Q plot maker",
+      "quantile-quantile plot",
+      "normal probability plot",
+      "normal QQ plot",
+      "two-sample QQ plot",
+      "normality check",
+      "residuals",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء مخطط Q-Q",
+        description:
+          "أنشئ مخطط Q-Q لمقارنة عيّنة بالتوزيع الطبيعي أو للمقارنة بين عيّنتين مختلفتي الحجم. راجع أزواج القيم التجزيئية والقيم المرجعية ونزّل الرسم أو بيانات CSV.",
+      },
+      de: {
+        name: "Q-Q-Plot erstellen",
+        description:
+          "Vergleiche eine Stichprobe mit der Normalverteilung oder zwei unterschiedlich große Stichproben. Prüfe Quantilpaare und Referenzwerte und lade den Q-Q-Plot oder die CSV-Datei herunter.",
+      },
+      en: {
+        name: "Q-Q Plot Maker",
+        description:
+          "Make a normal Q-Q plot or compare two samples of different sizes. Inspect paired quantiles and reference values, then download the plot or CSV data.",
+      },
+      es: {
+        name: "Crear un gráfico Q-Q",
+        description:
+          "Compara una muestra con la distribución normal o dos muestras de distinto tamaño. Consulta los pares de cuantiles y los valores de referencia y descarga el gráfico Q-Q o los datos en CSV.",
+      },
+      fr: {
+        name: "Créer un diagramme Q-Q",
+        description:
+          "Comparez un échantillon à la loi normale ou deux échantillons de tailles différentes. Examinez les paires de quantiles et les valeurs de référence, puis téléchargez le diagramme Q-Q ou les données CSV.",
+      },
+      he: {
+        name: "יצירת תרשים Q-Q",
+        description:
+          "צרו תרשים Q-Q להשוואת מדגם להתפלגות נורמלית או להשוואת שני מדגמים בגדלים שונים. בדקו זוגות קוונטילים וערכי ייחוס והורידו את התרשים או נתוני CSV.",
+      },
+      hi: {
+        name: "Q-Q प्लॉट मेकर",
+        description:
+          "नॉर्मल Q-Q प्लॉट बनाएँ या अलग-अलग आकार के दो नमूनों की तुलना करें। क्वांटाइल के जोड़े और संदर्भ मान देखें, फिर ग्राफ़ या CSV डेटा डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Q-Q Plot",
+        description:
+          "Buat Q-Q plot normal atau bandingkan dua sampel yang berbeda ukuran. Periksa pasangan kuantil dan nilai acuan, lalu unduh grafik atau data CSV.",
+      },
+      it: {
+        name: "Crea un grafico Q-Q",
+        description:
+          "Confronta un campione con la distribuzione normale o due campioni di dimensioni diverse. Esamina le coppie di quantili e i valori di riferimento e scarica il grafico Q-Q o i dati in CSV.",
+      },
+      ja: {
+        name: "Q-Qプロット作成ツール",
+        description:
+          "正規Q-Qプロットを作成したり、データ数の異なる2標本を比較したりできます。分位点の組と基準値を確認し、グラフやCSVデータをダウンロードできます。",
+      },
+      ko: {
+        name: "Q-Q 플롯 만들기",
+        description:
+          "정규 Q-Q 플롯을 그리거나 크기가 다른 두 표본을 비교하세요. 분위수 쌍과 기준값을 확인하고 그래프나 CSV 데이터를 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Plot Q-Q",
+        description:
+          "Hasilkan plot Q-Q normal atau bandingkan dua sampel berlainan saiz. Semak pasangan kuantil dan nilai rujukan, kemudian muat turun graf atau data CSV.",
+      },
+      nl: {
+        name: "Q-Q-plot maken",
+        description:
+          "Vergelijk een steekproef met de normale verdeling of twee steekproeven van verschillende grootte. Bekijk de kwantielparen en referentiewaarden en download de Q-Q-plot of de gegevens als CSV.",
+      },
+      no: {
+        name: "Lag et Q-Q-plott",
+        description:
+          "Sammenlign et utvalg med normalfordelingen eller to utvalg av ulik størrelse. Se kvantilpar og referanseverdier, og last ned Q-Q-plottet eller dataene som CSV.",
+      },
+      pl: {
+        name: "Kreator wykresów Q-Q",
+        description:
+          "Utwórz wykres Q-Q dla rozkładu normalnego lub porównaj dwie próby o różnej liczebności. Sprawdź pary kwantyli i wartości odniesienia. Pobierz wykres lub dane CSV.",
+      },
+      pt: {
+        name: "Gerador de gráfico Q-Q",
+        description:
+          "Compare uma amostra com a distribuição normal ou duas amostras de tamanhos diferentes. Confira os pares de quantis e os valores de referência e baixe o gráfico Q-Q ou os dados em CSV.",
+      },
+      ru: {
+        name: "Построение графика Q-Q онлайн",
+        description:
+          "Постройте график Q-Q для нормального распределения или сравните две выборки разного объёма. Проверьте пары квантилей и скачайте график или данные в CSV.",
+      },
+      sv: {
+        name: "Skapa ett Q-Q-diagram",
+        description:
+          "Jämför ett stickprov med normalfördelningen eller två stickprov av olika storlek. Granska kvantilpar och referensvärden och ladda ner Q-Q-diagrammet eller data i CSV-format.",
+      },
+      th: {
+        name: "เครื่องมือสร้างกราฟ Q-Q",
+        description:
+          "วาดกราฟ Q-Q เทียบกับการแจกแจงปกติหรือเปรียบเทียบตัวอย่างสองกลุ่มที่มีขนาดต่างกัน ตรวจสอบคู่ควอนไทล์และค่าอ้างอิง แล้วดาวน์โหลดกราฟหรือข้อมูล CSV",
+      },
+      tr: {
+        name: "Q-Q grafiği oluşturucu",
+        description:
+          "Normal Q-Q grafiği oluşturun veya farklı büyüklükteki iki örneklemi karşılaştırın. Kantil çiftlerini ve referans değerlerini inceleyip grafiği ya da CSV verilerini indirin.",
+      },
+      vi: {
+        name: "Vẽ biểu đồ Q-Q",
+        description:
+          "Vẽ biểu đồ Q-Q chuẩn hoặc so sánh hai mẫu khác kích thước. Kiểm tra các cặp phân vị và giá trị tham chiếu rồi tải biểu đồ hoặc dữ liệu CSV.",
+      },
+      "zh-CN": {
+        name: "Q-Q 图生成器",
+        description:
+          "绘制正态 Q-Q 图，或比较样本量不同的两组数据。查看配对分位数和参考值，下载图表或导出 CSV 数据。",
+      },
+      "zh-TW": {
+        name: "Q-Q 圖產生器",
+        description:
+          "繪製常態 Q-Q 圖，或比較樣本數不同的兩組資料。查看成對的分位數與參考值，下載圖表或匯出 CSV 資料。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "histogram-maker",
+      "box-plot-maker",
+      "standard-deviation-percentile-calculator",
+      "z-score-calculator",
     ],
   },
   "qr-code-generator": {
