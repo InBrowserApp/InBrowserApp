@@ -1,0 +1,19 @@
+{
+  "solve": "Đại lượng cần tính",
+  "frequency": "Tần số cộng hưởng",
+  "inductance": "Điện cảm",
+  "capacitance": "Điện dung",
+  "unit": "Đơn vị của {field}",
+  "lTolerance": "Dung sai cuộn cảm",
+  "cTolerance": "Dung sai tụ điện",
+  "range": "Dải tần số cộng hưởng",
+  "minimum": "Nhỏ nhất",
+  "maximum": "Lớn nhất",
+  "invalid": "Nhập số lớn hơn 0 và có tối đa 15 chữ số.",
+  "empty": "Nhập cả hai giá trị đã biết để tính kết quả.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép phép tính",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

@@ -3919,6 +3919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "เครื่องคำนวณความถี่เรโซแนนซ์ LC",
+    slug: "lc-resonant-frequency-calculator",
+  },
+  {
+    category: "science",
     name: "เครื่องคำนวณตัวต้านทาน LED",
     slug: "led-resistor-calculator",
   },

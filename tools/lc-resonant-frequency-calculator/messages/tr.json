@@ -1,0 +1,19 @@
+{
+  "solve": "Hesapla",
+  "frequency": "Rezonans frekansı",
+  "inductance": "Endüktans",
+  "capacitance": "Kapasitans",
+  "unit": "{field} birimi",
+  "lTolerance": "Bobin toleransı",
+  "cTolerance": "Kondansatör toleransı",
+  "range": "Rezonans frekansı aralığı",
+  "minimum": "En düşük",
+  "maximum": "En yüksek",
+  "invalid": "Sıfırdan büyük ve en fazla 15 basamaklı bir sayı girin.",
+  "empty": "Sonucu hesaplamak için bilinen iki değeri girin.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "copy": "Hesaplamayı kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

@@ -3919,6 +3919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Beregn LC-resonansfrekvens",
+    slug: "lc-resonant-frequency-calculator",
+  },
+  {
+    category: "science",
     name: "Beregn motstand for LED",
     slug: "led-resistor-calculator",
   },

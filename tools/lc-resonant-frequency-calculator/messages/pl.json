@@ -1,0 +1,19 @@
+{
+  "solve": "Oblicz",
+  "frequency": "Częstotliwość rezonansowa",
+  "inductance": "Indukcyjność",
+  "capacitance": "Pojemność",
+  "unit": "Jednostka: {field}",
+  "lTolerance": "Tolerancja cewki",
+  "cTolerance": "Tolerancja kondensatora",
+  "range": "Zakres częstotliwości rezonansowej",
+  "minimum": "Minimum",
+  "maximum": "Maksimum",
+  "invalid": "Wpisz liczbę większą od zera, zawierającą najwyżej 15 cyfr.",
+  "empty": "Wpisz obie znane wartości, aby obliczyć wynik.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj obliczenie",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

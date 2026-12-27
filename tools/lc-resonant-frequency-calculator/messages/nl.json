@@ -1,0 +1,19 @@
+{
+  "solve": "Berekenen",
+  "frequency": "Resonantiefrequentie",
+  "inductance": "Inductantie",
+  "capacitance": "Capaciteit",
+  "unit": "Eenheid voor {field}",
+  "lTolerance": "Tolerantie van de spoel",
+  "cTolerance": "Tolerantie van de condensator",
+  "range": "Bereik van de resonantiefrequentie",
+  "minimum": "Minimum",
+  "maximum": "Maximum",
+  "invalid": "Voer een getal groter dan nul met maximaal 15 cijfers in.",
+  "empty": "Voer beide bekende waarden in om het resultaat te berekenen.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "copy": "Berekening kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

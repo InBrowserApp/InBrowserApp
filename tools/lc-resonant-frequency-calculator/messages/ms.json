@@ -1,0 +1,19 @@
+{
+  "solve": "Kira",
+  "frequency": "Frekuensi resonans",
+  "inductance": "Induktans",
+  "capacitance": "Kapasitans",
+  "unit": "Unit untuk {field}",
+  "lTolerance": "Toleransi induktor",
+  "cTolerance": "Toleransi kapasitor",
+  "range": "Julat frekuensi resonans",
+  "minimum": "Minimum",
+  "maximum": "Maksimum",
+  "invalid": "Masukkan nombor lebih besar daripada sifar dengan maksimum 15 digit.",
+  "empty": "Masukkan kedua-dua nilai yang diketahui untuk mengira hasil.",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin pengiraan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

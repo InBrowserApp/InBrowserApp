@@ -3919,6 +3919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator częstotliwości rezonansowej LC",
+    slug: "lc-resonant-frequency-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator rezystora LED",
     slug: "led-resistor-calculator",
   },

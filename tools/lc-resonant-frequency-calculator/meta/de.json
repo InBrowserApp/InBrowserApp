@@ -1,0 +1,4 @@
+{
+  "name": "LC-Resonanzfrequenz berechnen",
+  "description": "Berechnen Sie die Resonanzfrequenz eines LC-Schwingkreises oder die Induktivität bzw. Kapazität für eine gewünschte Frequenz. Prüfen Sie den Einfluss der Bauteiltoleranzen."
+}

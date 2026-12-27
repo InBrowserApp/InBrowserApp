@@ -3919,6 +3919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Frekuensi Resonans LC",
+    slug: "lc-resonant-frequency-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Perintang LED",
     slug: "led-resistor-calculator",
   },

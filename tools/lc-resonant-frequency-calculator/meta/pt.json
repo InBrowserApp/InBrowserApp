@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de frequência de ressonância LC",
+  "description": "Calcule a frequência de ressonância LC ou a indutância ou capacitância para uma frequência desejada. Confira o efeito das tolerâncias dos componentes."
+}

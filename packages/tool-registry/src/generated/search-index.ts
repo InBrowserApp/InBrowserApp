@@ -102042,6 +102042,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "lc-resonant-frequency-calculator",
+    category: "science",
+    secondaryCategories: ["developer"],
+    icon: "radio",
+    tags: [
+      "LC resonance",
+      "resonant frequency",
+      "LC tank circuit",
+      "tuned circuit",
+      "inductance",
+      "capacitance",
+      "component tolerance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تردد الرنين لدائرة LC",
+        description:
+          "احسب تردد رنين دائرة LC أو أوجد المحاثة أو السعة اللازمة لتردد محدد. تعرّف على تأثير تفاوت المكونات في نطاق الضبط.",
+      },
+      de: {
+        name: "LC-Resonanzfrequenz berechnen",
+        description:
+          "Berechnen Sie die Resonanzfrequenz eines LC-Schwingkreises oder die Induktivität bzw. Kapazität für eine gewünschte Frequenz. Prüfen Sie den Einfluss der Bauteiltoleranzen.",
+      },
+      en: {
+        name: "LC Resonant Frequency Calculator",
+        description:
+          "Calculate LC resonant frequency or find the inductance or capacitance for a target frequency. Check how component tolerances shift the tuning range.",
+      },
+      es: {
+        name: "Calculadora de frecuencia de resonancia LC",
+        description:
+          "Calcula la frecuencia de resonancia LC o la inductancia o capacitancia para una frecuencia objetivo. Comprueba el efecto de las tolerancias de los componentes.",
+      },
+      fr: {
+        name: "Calculateur de fréquence de résonance LC",
+        description:
+          "Calculez la fréquence de résonance LC ou trouvez l’inductance ou la capacité pour une fréquence cible. Évaluez l’effet des tolérances des composants.",
+      },
+      he: {
+        name: "מחשבון תדר תהודה למעגל LC",
+        description:
+          "חישוב תדר התהודה של מעגל LC או מציאת ההשראות או הקיבול לתדר רצוי. בדקו כיצד טולרנס הרכיבים משפיע על טווח הכוונון.",
+      },
+      hi: {
+        name: "LC अनुनाद आवृत्ति कैलकुलेटर",
+        description:
+          "LC अनुनाद आवृत्ति निकालें या लक्ष्य आवृत्ति के लिए प्रेरकत्व या धारिता खोजें। देखें कि घटकों की टॉलरेंस ट्यूनिंग की सीमा को कैसे बदलती है।",
+      },
+      id: {
+        name: "Kalkulator Frekuensi Resonansi LC",
+        description:
+          "Hitung frekuensi resonansi LC atau cari induktansi maupun kapasitansi untuk frekuensi target. Lihat pengaruh toleransi komponen pada rentang penalaan.",
+      },
+      it: {
+        name: "Calcolatore della frequenza di risonanza LC",
+        description:
+          "Calcola la frequenza di risonanza LC oppure l’induttanza o la capacità per una frequenza obiettivo. Verifica l’effetto delle tolleranze dei componenti.",
+      },
+      ja: {
+        name: "LC共振周波数計算機",
+        description:
+          "LC共振周波数や、目標周波数に必要なインダクタンス・静電容量を計算し、部品の許容差による周波数範囲を確認できます。",
+      },
+      ko: {
+        name: "LC 공진 주파수 계산기",
+        description:
+          "LC 공진 주파수 또는 목표 주파수에 필요한 인덕턴스와 정전용량을 계산하고 부품 허용오차에 따른 주파수 범위를 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Frekuensi Resonans LC",
+        description:
+          "Kira frekuensi resonans LC atau cari induktans atau kapasitans untuk frekuensi sasaran. Lihat kesan toleransi komponen pada julat penalaan.",
+      },
+      nl: {
+        name: "LC-resonantiefrequentie berekenen",
+        description:
+          "Bereken de LC-resonantiefrequentie of de inductantie of capaciteit voor een gewenste frequentie. Bekijk de invloed van componenttoleranties.",
+      },
+      no: {
+        name: "Beregn LC-resonansfrekvens",
+        description:
+          "Beregn resonansfrekvensen i en LC-krets eller induktansen eller kapasitansen for en ønsket frekvens. Se hvordan komponenttoleransene påvirker området.",
+      },
+      pl: {
+        name: "Kalkulator częstotliwości rezonansowej LC",
+        description:
+          "Oblicz częstotliwość rezonansową LC albo wyznacz indukcyjność lub pojemność dla zadanej częstotliwości. Sprawdź wpływ tolerancji elementów na zakres strojenia.",
+      },
+      pt: {
+        name: "Calculadora de frequência de ressonância LC",
+        description:
+          "Calcule a frequência de ressonância LC ou a indutância ou capacitância para uma frequência desejada. Confira o efeito das tolerâncias dos componentes.",
+      },
+      ru: {
+        name: "Калькулятор резонансной частоты LC-контура",
+        description:
+          "Рассчитайте резонансную частоту LC-контура или найдите индуктивность либо ёмкость для заданной частоты. Узнайте, как допуски компонентов влияют на диапазон настройки.",
+      },
+      sv: {
+        name: "Beräkna LC-resonansfrekvens",
+        description:
+          "Beräkna resonansfrekvensen i en LC-krets eller induktansen eller kapacitansen för en önskad frekvens. Se hur komponenternas toleranser påverkar området.",
+      },
+      th: {
+        name: "เครื่องคำนวณความถี่เรโซแนนซ์ LC",
+        description:
+          "คำนวณความถี่เรโซแนนซ์ LC หรือหาค่าความเหนี่ยวนำและความจุสำหรับความถี่เป้าหมาย พร้อมดูผลของค่าความคลาดเคลื่อนต่อช่วงการจูน",
+      },
+      tr: {
+        name: "LC Rezonans Frekansı Hesaplayıcı",
+        description:
+          "LC rezonans frekansını hesaplayın veya hedef frekans için endüktans ya da kapasitansı bulun. Bileşen toleranslarının ayar aralığını nasıl değiştirdiğini görün.",
+      },
+      vi: {
+        name: "Máy tính tần số cộng hưởng LC",
+        description:
+          "Tính tần số cộng hưởng LC hoặc tìm điện cảm hay điện dung cho tần số mục tiêu. Xem dung sai linh kiện làm thay đổi dải điều chỉnh như thế nào.",
+      },
+      "zh-CN": {
+        name: "LC谐振频率计算器",
+        description:
+          "计算LC谐振频率，或根据目标频率求电感、电容，并查看元件容差对调谐范围的影响。",
+      },
+      "zh-TW": {
+        name: "LC諧振頻率計算機",
+        description:
+          "計算LC諧振頻率，或依目標頻率求電感、電容，並查看元件容差對調諧範圍的影響。",
+      },
+    },
+  },
+  {
     slug: "led-resistor-calculator",
     category: "science",
     secondaryCategories: ["developer"],

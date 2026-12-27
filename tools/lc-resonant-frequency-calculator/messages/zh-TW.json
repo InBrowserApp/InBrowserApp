@@ -1,0 +1,19 @@
+{
+  "solve": "計算",
+  "frequency": "諧振頻率",
+  "inductance": "電感",
+  "capacitance": "電容",
+  "unit": "{field}的單位",
+  "lTolerance": "電感容差",
+  "cTolerance": "電容容差",
+  "range": "諧振頻率範圍",
+  "minimum": "最小值",
+  "maximum": "最大值",
+  "invalid": "請輸入大於零且最多為15位數字的數值。",
+  "empty": "請輸入兩個已知值以計算結果。",
+  "example": "載入範例",
+  "clear": "清除",
+  "copy": "複製計算結果",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

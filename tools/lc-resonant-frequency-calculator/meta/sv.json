@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna LC-resonansfrekvens",
+  "description": "Beräkna resonansfrekvensen i en LC-krets eller induktansen eller kapacitansen för en önskad frekvens. Se hur komponenternas toleranser påverkar området."
+}

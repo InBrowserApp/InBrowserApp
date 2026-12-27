@@ -3919,6 +3919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "LC-Resonanzfrequenz berechnen",
+    slug: "lc-resonant-frequency-calculator",
+  },
+  {
+    category: "science",
     name: "LED-Vorwiderstand berechnen",
     slug: "led-resistor-calculator",
   },

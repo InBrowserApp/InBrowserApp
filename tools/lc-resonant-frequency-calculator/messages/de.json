@@ -1,0 +1,19 @@
+{
+  "solve": "Berechnen",
+  "frequency": "Resonanzfrequenz",
+  "inductance": "Induktivität",
+  "capacitance": "Kapazität",
+  "unit": "Einheit für {field}",
+  "lTolerance": "Toleranz der Spule",
+  "cTolerance": "Toleranz des Kondensators",
+  "range": "Resonanzfrequenzbereich",
+  "minimum": "Minimum",
+  "maximum": "Maximum",
+  "invalid": "Geben Sie eine Zahl größer als null mit höchstens 15 Ziffern ein.",
+  "empty": "Geben Sie beide bekannten Werte ein, um das Ergebnis zu berechnen.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "copy": "Berechnung kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

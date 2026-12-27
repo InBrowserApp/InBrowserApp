@@ -1,0 +1,19 @@
+{
+  "solve": "Hitung",
+  "frequency": "Frekuensi resonansi",
+  "inductance": "Induktansi",
+  "capacitance": "Kapasitansi",
+  "unit": "Satuan untuk {field}",
+  "lTolerance": "Toleransi induktor",
+  "cTolerance": "Toleransi kapasitor",
+  "range": "Rentang frekuensi resonansi",
+  "minimum": "Minimum",
+  "maximum": "Maksimum",
+  "invalid": "Masukkan angka lebih besar dari nol dengan maksimal 15 digit.",
+  "empty": "Masukkan kedua nilai yang diketahui untuk menghitung hasil.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "copy": "Salin perhitungan",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

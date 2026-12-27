@@ -72038,6 +72038,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "lc-resonant-frequency-calculator",
+    language: "ar",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "de",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "en",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "es",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "fr",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "he",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "hi",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "id",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "it",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "ja",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "ko",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "ms",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "nl",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "no",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "pl",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "pt",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "ru",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "sv",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "th",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "tr",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "vi",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "lc-resonant-frequency-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "led-resistor-calculator",
     language: "ar",
   },
