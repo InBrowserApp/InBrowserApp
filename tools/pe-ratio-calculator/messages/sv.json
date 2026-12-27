@@ -4,7 +4,7 @@
   "past": "Vinst per aktie senaste 12 månaderna",
   "future": "Beräknad vinst per aktie nästa 12 månader",
   "hint": "Ange ett eller båda värdena för vinst per aktie (EPS) i samma valuta som kursen. Använd minustecken för förlust.",
-  "invalid": "Ange ett tal med högst 15 siffror.",
+  "invalid": "Ange högst 15 siffror utan tusentalsavgränsare.",
   "positive": "Aktiekursen måste vara större än noll.",
   "results": "Värdering",
   "trailing": "Historiskt P/E",

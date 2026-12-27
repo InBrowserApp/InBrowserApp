@@ -4,7 +4,7 @@
   "past": "Winst per aandeel afgelopen 12 maanden",
   "future": "Geschatte winst per aandeel komende 12 maanden",
   "hint": "Vul één of beide winsten per aandeel (EPS) in dezelfde valuta als de koers in. Gebruik een minteken voor verlies.",
-  "invalid": "Vul een getal met maximaal 15 cijfers in.",
+  "invalid": "Voer maximaal 15 cijfers in zonder scheidingstekens voor duizendtallen.",
   "positive": "De aandelenkoers moet groter zijn dan nul.",
   "results": "Waardering",
   "trailing": "Historische K/W",

@@ -4,7 +4,7 @@
   "past": "LPA dos últimos 12 meses",
   "future": "LPA estimado para os próximos 12 meses",
   "hint": "Insira um ou ambos os valores de lucro por ação (LPA) na mesma moeda do preço. Use sinal de menos para prejuízo.",
-  "invalid": "Insira um número com até 15 dígitos.",
+  "invalid": "Insira até 15 dígitos sem separadores de milhar.",
   "positive": "O preço da ação deve ser maior que zero.",
   "results": "Avaliação",
   "trailing": "P/L histórico",

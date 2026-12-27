@@ -4,7 +4,7 @@
   "past": "BPA des 12 derniers mois",
   "future": "BPA estimé des 12 prochains mois",
   "hint": "Saisissez un ou les deux bénéfices par action (BPA) dans la même devise que le cours. Utilisez un signe moins pour une perte.",
-  "invalid": "Saisissez un nombre de 15 chiffres maximum.",
+  "invalid": "Saisissez jusqu’à 15 chiffres sans séparateur de milliers.",
   "positive": "Le cours de l’action doit être supérieur à zéro.",
   "results": "Valorisation",
   "trailing": "PER historique",

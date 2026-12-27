@@ -4,7 +4,7 @@
   "past": "Zysk na akcję za ostatnie 12 miesięcy",
   "future": "Szacowany zysk na akcję na kolejne 12 miesięcy",
   "hint": "Wpisz jeden lub oba zyski na akcję (EPS) w walucie ceny. Dla straty użyj minusa.",
-  "invalid": "Wpisz liczbę do 15 cyfr.",
+  "invalid": "Wpisz maksymalnie 15 cyfr bez separatorów tysięcy.",
   "positive": "Cena akcji musi być większa od zera.",
   "results": "Wycena",
   "trailing": "Historyczny C/Z",

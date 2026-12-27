@@ -4,7 +4,7 @@
   "past": "EPS 12 bulan terakhir",
   "future": "Estimasi EPS 12 bulan mendatang",
   "hint": "Masukkan satu atau kedua laba per saham (EPS) dalam mata uang yang sama dengan harga. Gunakan tanda minus untuk rugi.",
-  "invalid": "Masukkan angka maksimal 15 digit.",
+  "invalid": "Masukkan hingga 15 digit tanpa pemisah ribuan.",
   "positive": "Harga saham harus lebih besar dari nol.",
   "results": "Valuasi",
   "trailing": "P/E historis",

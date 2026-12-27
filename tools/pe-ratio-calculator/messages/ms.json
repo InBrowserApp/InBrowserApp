@@ -4,7 +4,7 @@
   "past": "EPS 12 bulan lalu",
   "future": "Anggaran EPS 12 bulan akan datang",
   "hint": "Masukkan satu atau kedua-dua angka pendapatan sesaham (EPS) dalam mata wang yang sama dengan harga. Gunakan tanda negatif untuk kerugian.",
-  "invalid": "Masukkan nombor sehingga 15 digit.",
+  "invalid": "Masukkan sehingga 15 digit tanpa pemisah ribuan.",
   "positive": "Harga saham mesti lebih besar daripada sifar.",
   "results": "Penilaian",
   "trailing": "P/E terdahulu",

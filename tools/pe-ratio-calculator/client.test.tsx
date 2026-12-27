@@ -12,8 +12,8 @@ function solve(p: Partial<typeof blank> = {}, lang = "en") {
 }
 test("divides the same price by reported and forecast EPS", () => {
   expect(solve().result).toEqual({
-    past: { multiple: "20×", yield: "5%", note: null },
-    future: { multiple: "15×", yield: "6.6667%", note: null },
+    past: { multiple: "20×", yield: "5%" },
+    future: { multiple: "15×", yield: "6.6667%" },
   })
 })
 test("allows just one period but needs a price and an EPS", () => {
@@ -24,8 +24,8 @@ test("allows just one period but needs a price and an EPS", () => {
 })
 test("reports losses and zero separately while retaining the signed yield", () => {
   expect(solve({ past: "−3", future: "-0" }).result).toEqual({
-    past: { multiple: null, note: "loss", yield: "-5%" },
-    future: { multiple: null, note: "zero", yield: "0%" },
+    past: { note: "loss", yield: "-5%" },
+    future: { note: "zero", yield: "0%" },
   })
 })
 test("rejects invalid numbers, nonpositive prices and ambiguous grouping", () => {
@@ -34,8 +34,8 @@ test("rejects invalid numbers, nonpositive prices and ambiguous grouping", () =>
     past: "invalid",
     future: "invalid",
   })
-  expect(solve({ past: "1,234" }).result).toBeUndefined()
-  expect(solve({ future: "9".repeat(16) }).result).toBeUndefined()
+  expect(solve({ past: "1,234" }).result?.past).toBeUndefined()
+  expect(solve({ future: "9".repeat(16) }).result?.future).toBeUndefined()
 })
 test("uses local decimals and keeps tiny ratios distinct from zero", () => {
   expect(
@@ -77,3 +77,15 @@ test.each(["en", "he"])(
     expect(text).not.toContain(m.forward)
   }
 )
+
+test("preserves valid earnings but prevents copying incomplete results", () => {
+  expect(solve({ past: "９".repeat(500000) }).errors.past).toBe("invalid")
+  render(<Client lang="en" messages={m} />)
+  fireEvent.click(screen.getByText(m.example))
+  fireEvent.change(screen.getByLabelText(m.future), {
+    target: { value: "1,000" },
+  })
+  screen.getByText(m.invalid)
+  screen.getByText("20×")
+  expect(screen.getByText(m.copy).closest("button")?.disabled).toBe(true)
+})

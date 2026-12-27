@@ -4,7 +4,7 @@
   "past": "Gewinn je Aktie der letzten 12 Monate",
   "future": "Geschätzter Gewinn je Aktie der nächsten 12 Monate",
   "hint": "Gib einen oder beide Gewinne je Aktie (EPS) in derselben Währung wie den Kurs ein. Verwende ein Minuszeichen für Verlust.",
-  "invalid": "Gib eine Zahl mit höchstens 15 Ziffern ein.",
+  "invalid": "Gib höchstens 15 Ziffern ohne Tausendertrennzeichen ein.",
   "positive": "Der Aktienkurs muss größer als null sein.",
   "results": "Bewertung",
   "trailing": "Rückblickendes KGV",

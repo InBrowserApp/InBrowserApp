@@ -33,22 +33,23 @@ export default function PeCalculator({
   const isolate = (s: string) =>
     lang === "ar" || lang === "he" ? "\u2066" + s + "\u2069" : s
   const names = { past: m.trailing, future: m.forward }
-  const copy = result
-    ? [
-        m.price + " · " + isolate(input.price.trim()),
-        ...periods.flatMap((k) => {
-          const row = result[k]
-          if (!row) return []
-          return [
-            m[k] + " · " + isolate(input[k].trim()),
-            names[k] +
-              " · " +
-              (row.note ? m[row.note] : isolate(row.multiple!)),
-            m.yield + " · " + isolate(row.yield),
-          ]
-        }),
-      ].join("\n")
-    : ""
+  const copy =
+    result && !errors.past && !errors.future
+      ? [
+          m.price + " · " + isolate(input.price.trim()),
+          ...periods.flatMap((k) => {
+            const row = result[k]
+            if (!row) return []
+            return [
+              m[k] + " · " + isolate(input[k].trim()),
+              names[k] +
+                " · " +
+                (row.note ? m[row.note] : isolate(row.multiple)),
+              m.yield + " · " + isolate(row.yield),
+            ]
+          }),
+        ].join("\n")
+      : ""
   function field(key: Field) {
     const error = errors[key]
     return (

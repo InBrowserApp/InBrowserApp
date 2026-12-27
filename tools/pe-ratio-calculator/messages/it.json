@@ -4,7 +4,7 @@
   "past": "Utile per azione degli ultimi 12 mesi",
   "future": "Utile per azione stimato per i prossimi 12 mesi",
   "hint": "Inserisci uno o entrambi gli utili per azione (EPS) nella stessa valuta del prezzo. Usa il segno meno per una perdita.",
-  "invalid": "Inserisci un numero di massimo 15 cifre.",
+  "invalid": "Inserisci fino a 15 cifre senza separatori delle migliaia.",
   "positive": "Il prezzo dell’azione deve essere maggiore di zero.",
   "results": "Valutazione",
   "trailing": "P/E storico",

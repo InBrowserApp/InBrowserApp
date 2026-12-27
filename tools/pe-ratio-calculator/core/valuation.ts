@@ -13,15 +13,18 @@ export function calculate(input: typeof blank, lang: string) {
   function read(key: Field) {
     const raw = input[key].trim()
     if (!raw) return
-    const parsed = parseDecimalText(
-      raw
-        .replaceAll("−", "-")
-        .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC")),
-      lang,
-      { allowGrouping: false }
-    )
+    const parsed =
+      raw.length > 48
+        ? null
+        : parseDecimalText(
+            raw
+              .replaceAll("−", "-")
+              .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC")),
+            lang,
+            { allowGrouping: false }
+          )
     if (
-      parsed.kind !== "valid" ||
+      parsed?.kind !== "valid" ||
       /e/i.test(raw) ||
       raw.replace(/\P{Nd}/gu, "").length > 15
     ) {
@@ -38,8 +41,7 @@ export function calculate(input: typeof blank, lang: string) {
   const price = read("price"),
     past = read("past"),
     future = read("future")
-  if (!price || (!past && !future) || errors.past || errors.future)
-    return { errors }
+  if (!price || (!past && !future)) return { errors }
   function format(n: Decimal, style: "decimal" | "percent") {
     return new Intl.NumberFormat(lang, {
       style,
@@ -50,16 +52,17 @@ export function calculate(input: typeof blank, lang: string) {
           : "standard",
     }).format(n.toFixed() as `${number}`)
   }
-  function measure(eps: Decimal | undefined) {
+  const measure = (eps: Decimal | undefined) => {
     if (!eps) return
+    const yieldText = format(eps.div(price), "percent")
+    if (eps.gt(0))
+      return {
+        multiple: format(price.div(eps), "decimal") + "×",
+        yield: yieldText,
+      }
     return {
-      multiple: eps.gt(0) ? format(price!.div(eps), "decimal") + "×" : null,
-      note: eps.gt(0)
-        ? null
-        : eps.isZero()
-          ? ("zero" as const)
-          : ("loss" as const),
-      yield: format(eps.div(price!), "percent"),
+      note: eps.isZero() ? ("zero" as const) : ("loss" as const),
+      yield: yieldText,
     }
   }
   return { errors, result: { past: measure(past), future: measure(future) } }

@@ -4,7 +4,7 @@
   "past": "EPS 12 tháng qua",
   "future": "EPS ước tính 12 tháng tới",
   "hint": "Nhập một hoặc cả hai giá trị lợi nhuận trên mỗi cổ phiếu (EPS) cùng loại tiền với giá. Dùng dấu âm khi lỗ.",
-  "invalid": "Nhập số có tối đa 15 chữ số.",
+  "invalid": "Nhập tối đa 15 chữ số, không dùng dấu phân cách hàng nghìn.",
   "positive": "Giá cổ phiếu phải lớn hơn 0.",
   "results": "Định giá",
   "trailing": "P/E quá khứ",

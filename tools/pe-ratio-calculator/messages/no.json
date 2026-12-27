@@ -4,7 +4,7 @@
   "past": "Resultat per aksje siste 12 måneder",
   "future": "Anslått resultat per aksje neste 12 måneder",
   "hint": "Skriv inn ett eller begge resultatene per aksje (EPS) i samme valuta som kursen. Bruk minustegn for tap.",
-  "invalid": "Skriv inn et tall med opptil 15 sifre.",
+  "invalid": "Skriv inn opptil 15 sifre uten tusenskilletegn.",
   "positive": "Aksjekursen må være større enn null.",
   "results": "Verdsettelse",
   "trailing": "Historisk P/E",
