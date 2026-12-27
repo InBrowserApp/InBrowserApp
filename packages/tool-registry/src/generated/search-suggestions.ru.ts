@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "Калькулятор силы Архимеда",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "Вшить субтитры в видео",
     slug: "burn-subtitles-into-video",

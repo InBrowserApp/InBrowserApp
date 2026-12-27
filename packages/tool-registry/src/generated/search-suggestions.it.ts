@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "Calcolatore della spinta di Archimede",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "Imprimi sottotitoli nel video",
     slug: "burn-subtitles-into-video",

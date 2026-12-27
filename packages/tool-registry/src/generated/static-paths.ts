@@ -17114,6 +17114,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "buoyancy-calculator",
+    language: "ar",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "de",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "en",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "es",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "fr",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "he",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "hi",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "id",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "it",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "ja",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "ko",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "ms",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "nl",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "no",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "pl",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "pt",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "ru",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "sv",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "th",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "tr",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "vi",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "burn-subtitles-into-video",
     language: "ar",
   },

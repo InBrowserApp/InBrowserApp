@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "Kalkulator Daya Apungan",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "Benamkan sari kata dalam video",
     slug: "burn-subtitles-into-video",

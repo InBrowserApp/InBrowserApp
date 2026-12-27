@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "Beregn oppdrift",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "Brenn inn undertekster i video",
     slug: "burn-subtitles-into-video",

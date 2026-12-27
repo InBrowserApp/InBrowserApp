@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "Calculadora de empuxo",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "Incorporar legendas no vídeo",
     slug: "burn-subtitles-into-video",

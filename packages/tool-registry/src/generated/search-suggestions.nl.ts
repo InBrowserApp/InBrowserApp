@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "Opwaartse kracht berekenen",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "Ondertitels in video branden",
     slug: "burn-subtitles-into-video",
