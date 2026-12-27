@@ -6663,6 +6663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-optimizer",
   },
   {
+    category: "web",
+    name: "מחשבון אורך נתיב SVG",
+    slug: "svg-path-length-calculator",
+  },
+  {
     category: "image",
     name: "מחולל ספרייטים של SVG",
     slug: "svg-sprite-generator",

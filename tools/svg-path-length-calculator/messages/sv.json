@@ -1,0 +1,23 @@
+{
+  "data": "SVG-bandata (d)",
+  "hint": "Klistra bara in värdet för d-attributet utan citattecken eller SVG-taggar.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "length": "Total längd",
+  "units": "SVG-användarenheter",
+  "bounds": "Begränsningsruta",
+  "width": "Bredd",
+  "height": "Höjd",
+  "preview": "Förhandsvisning av bana",
+  "position": "Position längs banan",
+  "distance": "Avstånd",
+  "point": "Punkt (x, y)",
+  "copyLength": "Kopiera längd",
+  "copyPoint": "Kopiera koordinater",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera",
+  "empty": "Ange bandata för att se förhandsvisning och mått.",
+  "invalid": "Kontrollera bandata. Börja med M eller m och slutför varje kommando.",
+  "limit": "Använd högst 50 000 tecken och tal mellan −10 000 000 och 10 000 000.",
+  "zero": "Banan har ingen mätbar längd. Lägg till en linje eller kurva."
+}

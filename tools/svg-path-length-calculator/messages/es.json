@@ -1,0 +1,23 @@
+{
+  "data": "Datos del trazado SVG (d)",
+  "hint": "Pega solo el valor del atributo d, sin comillas ni etiquetas SVG.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "length": "Longitud total",
+  "units": "Unidades de usuario SVG",
+  "bounds": "Cuadro delimitador",
+  "width": "Ancho",
+  "height": "Alto",
+  "preview": "Vista previa del trazado",
+  "position": "Posición en el trazado",
+  "distance": "Distancia",
+  "point": "Punto (x, y)",
+  "copyLength": "Copiar longitud",
+  "copyPoint": "Copiar coordenadas",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "empty": "Introduce datos de trazado para ver la vista previa y las medidas.",
+  "invalid": "Comprueba los datos. Empieza con M o m y completa cada comando.",
+  "limit": "Usa hasta 50.000 caracteres y números entre −10.000.000 y 10.000.000.",
+  "zero": "El trazado no tiene longitud medible. Añade una línea o curva."
+}

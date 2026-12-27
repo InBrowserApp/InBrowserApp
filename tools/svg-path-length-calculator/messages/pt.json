@@ -1,0 +1,23 @@
+{
+  "data": "Dados do caminho SVG (d)",
+  "hint": "Cole apenas o valor do atributo d, sem aspas ou tags SVG.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "length": "Comprimento total",
+  "units": "Unidades de usuário SVG",
+  "bounds": "Caixa delimitadora",
+  "width": "Largura",
+  "height": "Altura",
+  "preview": "Prévia do caminho",
+  "position": "Posição no caminho",
+  "distance": "Distância",
+  "point": "Ponto (x, y)",
+  "copyLength": "Copiar comprimento",
+  "copyPoint": "Copiar coordenadas",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "empty": "Informe os dados do caminho para ver a prévia e as medidas.",
+  "invalid": "Confira os dados. Comece com M ou m e complete cada comando.",
+  "limit": "Use no máximo 50.000 caracteres e números entre −10.000.000 e 10.000.000.",
+  "zero": "O caminho não tem comprimento mensurável. Adicione uma linha ou curva."
+}

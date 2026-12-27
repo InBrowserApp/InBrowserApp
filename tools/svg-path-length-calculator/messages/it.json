@@ -1,0 +1,23 @@
+{
+  "data": "Dati tracciato SVG (d)",
+  "hint": "Incolla solo il valore dell’attributo d, senza virgolette o tag SVG.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "length": "Lunghezza totale",
+  "units": "Unità utente SVG",
+  "bounds": "Riquadro di delimitazione",
+  "width": "Larghezza",
+  "height": "Altezza",
+  "preview": "Anteprima tracciato",
+  "position": "Posizione sul tracciato",
+  "distance": "Distanza",
+  "point": "Punto (x, y)",
+  "copyLength": "Copia lunghezza",
+  "copyPoint": "Copia coordinate",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "empty": "Inserisci i dati del tracciato per vedere anteprima e misure.",
+  "invalid": "Controlla i dati. Inizia con M o m e completa ogni comando.",
+  "limit": "Usa al massimo 50.000 caratteri e numeri tra −10.000.000 e 10.000.000.",
+  "zero": "Il tracciato non ha lunghezza misurabile. Aggiungi una linea o curva."
+}

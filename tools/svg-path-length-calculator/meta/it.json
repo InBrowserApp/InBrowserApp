@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore lunghezza tracciato SVG",
+  "description": "Misura lunghezza e riquadro di delimitazione dei dati di un tracciato SVG. Visualizza l’anteprima e trova le coordinate a ogni percentuale intera della lunghezza."
+}

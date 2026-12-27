@@ -122546,6 +122546,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "svg-path-length-calculator",
+    language: "ar",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "de",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "en",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "es",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "fr",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "he",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "hi",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "id",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "it",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "ja",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "ko",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "ms",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "nl",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "no",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "pl",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "pt",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "ru",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "sv",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "th",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "tr",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "vi",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "svg-path-length-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "svg-sprite-generator",
     language: "ar",
   },

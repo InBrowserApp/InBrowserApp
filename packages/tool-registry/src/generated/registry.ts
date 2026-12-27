@@ -179414,6 +179414,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["svg-viewer", "svg-to-image-converter"],
   },
   {
+    slug: "svg-path-length-calculator",
+    category: "web",
+    secondaryCategories: ["image"],
+    icon: "route",
+    tags: [
+      "SVG path length",
+      "SVG path visualizer",
+      "path data",
+      "getTotalLength",
+      "getPointAtLength",
+      "stroke-dasharray",
+      "stroke-dashoffset",
+      "bounding box",
+      "Bézier curve",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طول مسار SVG",
+        description:
+          "الصق بيانات مسار SVG لقياس طوله ومربع حدوده ومعاينته ومعرفة إحداثيات نقطة عند نسبة صحيحة من طوله.",
+      },
+      de: {
+        name: "SVG-Pfadlänge berechnen",
+        description:
+          "Miss Länge und Begrenzungsrahmen aus SVG-Pfaddaten. Sieh den Pfad in der Vorschau und finde Koordinaten bei jedem ganzzahligen Prozentsatz seiner Länge.",
+      },
+      en: {
+        name: "SVG Path Length Calculator",
+        description:
+          "Paste SVG path data to measure its length and bounding box. Preview the path and find the coordinates at any whole percentage of its length.",
+      },
+      es: {
+        name: "Calculadora de longitud de trazado SVG",
+        description:
+          "Mide la longitud y el cuadro delimitador de datos de trazado SVG. Previsualiza el trazado y encuentra coordenadas en cualquier porcentaje entero de su longitud.",
+      },
+      fr: {
+        name: "Calculateur de longueur de tracé SVG",
+        description:
+          "Mesurez la longueur et la boîte englobante de données de tracé SVG. Prévisualisez le tracé et trouvez les coordonnées à chaque pourcentage entier de sa longueur.",
+      },
+      he: {
+        name: "מחשבון אורך נתיב SVG",
+        description:
+          "הדביקו נתוני נתיב SVG למדידת אורכו ותיבת הגבולות שלו. צפו בנתיב ומצאו קואורדינטות באחוזים שלמים מאורכו.",
+      },
+      hi: {
+        name: "SVG पाथ लंबाई कैलकुलेटर",
+        description:
+          "SVG पाथ डेटा चिपकाकर लंबाई और बाउंडिंग बॉक्स मापें। प्रीव्यू देखें और लंबाई के पूर्ण प्रतिशत पर निर्देशांक पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Panjang Jalur SVG",
+        description:
+          "Tempel data jalur SVG untuk mengukur panjang dan kotak pembatas. Tinjau jalur dan cari koordinat pada persentase bulat panjangnya.",
+      },
+      it: {
+        name: "Calcolatore lunghezza tracciato SVG",
+        description:
+          "Misura lunghezza e riquadro di delimitazione dei dati di un tracciato SVG. Visualizza l’anteprima e trova le coordinate a ogni percentuale intera della lunghezza.",
+      },
+      ja: {
+        name: "SVGパス長計算ツール",
+        description:
+          "SVGパスデータを貼り付けて長さとバウンディングボックスを測定します。パスをプレビューし、長さの任意の整数パーセント位置の座標を求めます。",
+      },
+      ko: {
+        name: "SVG 경로 길이 계산기",
+        description:
+          "SVG 경로 데이터를 붙여 넣어 길이와 경계 상자를 측정합니다. 경로를 미리 보고 길이의 정수 백분율 위치에서 좌표를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Panjang Laluan SVG",
+        description:
+          "Tampal data laluan SVG untuk mengukur panjang dan kotak sempadan. Pratonton laluan dan cari koordinat pada peratus penuh panjangnya.",
+      },
+      nl: {
+        name: "SVG-padlengte berekenen",
+        description:
+          "Meet de lengte en begrenzende rechthoek van SVG-padgegevens. Bekijk het pad en vind coördinaten bij elk heel percentage van de lengte.",
+      },
+      no: {
+        name: "Kalkulator for SVG-banelengde",
+        description:
+          "Mål lengde og avgrensningsboks fra SVG-banedata. Forhåndsvis banen og finn koordinater ved enhver hel prosent av lengden.",
+      },
+      pl: {
+        name: "Kalkulator długości ścieżki SVG",
+        description:
+          "Wklej dane ścieżki SVG, aby zmierzyć jej długość i obwiednię. Wyświetl podgląd i znajdź współrzędne dla dowolnego całkowitego procentu długości.",
+      },
+      pt: {
+        name: "Calculadora de comprimento de caminho SVG",
+        description:
+          "Meça o comprimento e a caixa delimitadora de dados de caminho SVG. Visualize o caminho e encontre coordenadas em qualquer porcentagem inteira do comprimento.",
+      },
+      ru: {
+        name: "Калькулятор длины SVG-пути",
+        description:
+          "Вставьте данные SVG-пути, чтобы измерить его длину и ограничивающую рамку. Просмотрите путь и найдите координаты на любом целом проценте его длины.",
+      },
+      sv: {
+        name: "Kalkylator för SVG-banlängd",
+        description:
+          "Mät längd och begränsningsruta från SVG-bandata. Förhandsvisa banan och hitta koordinater vid varje heltalsprocent av längden.",
+      },
+      th: {
+        name: "เครื่องคำนวณความยาวพาธ SVG",
+        description:
+          "วางข้อมูลพาธ SVG เพื่อวัดความยาวและกรอบขอบเขต ดูตัวอย่างและหาพิกัดที่เปอร์เซ็นต์จำนวนเต็มของความยาว",
+      },
+      tr: {
+        name: "SVG Yol Uzunluğu Hesaplayıcı",
+        description:
+          "Uzunluğunu ve sınırlayıcı kutusunu ölçmek için SVG yol verilerini yapıştırın. Yolu önizleyin ve uzunluğunun herhangi bir tam yüzdesindeki koordinatları bulun.",
+      },
+      vi: {
+        name: "Công cụ tính độ dài đường dẫn SVG",
+        description:
+          "Dán dữ liệu đường dẫn SVG để đo độ dài và hộp giới hạn, xem trước và tìm tọa độ tại phần trăm nguyên của độ dài.",
+      },
+      "zh-CN": {
+        name: "SVG 路径长度计算器",
+        description:
+          "粘贴 SVG 路径数据以测量长度和边界框。预览路径并查找其长度上任意整数百分比处的坐标。",
+      },
+      "zh-TW": {
+        name: "SVG 路徑長度計算機",
+        description:
+          "貼上 SVG 路徑資料以測量長度和邊界框。預覽路徑並尋找其長度上任意整數百分比處的座標。",
+      },
+    },
+    relatedGroups: ["svg-processing", "css-effects"],
+    relatedTools: ["svg-viewer", "svg-optimizer", "css-animation-generator"],
+  },
+  {
     slug: "svg-sprite-generator",
     category: "image",
     icon: "layers",
@@ -386264,6 +386400,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["svg-processing"],
     relatedTools: ["svg-viewer", "svg-to-image-converter"],
+  },
+  "svg-path-length-calculator": {
+    slug: "svg-path-length-calculator",
+    category: "web",
+    secondaryCategories: ["image"],
+    icon: "route",
+    tags: [
+      "SVG path length",
+      "SVG path visualizer",
+      "path data",
+      "getTotalLength",
+      "getPointAtLength",
+      "stroke-dasharray",
+      "stroke-dashoffset",
+      "bounding box",
+      "Bézier curve",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طول مسار SVG",
+        description:
+          "الصق بيانات مسار SVG لقياس طوله ومربع حدوده ومعاينته ومعرفة إحداثيات نقطة عند نسبة صحيحة من طوله.",
+      },
+      de: {
+        name: "SVG-Pfadlänge berechnen",
+        description:
+          "Miss Länge und Begrenzungsrahmen aus SVG-Pfaddaten. Sieh den Pfad in der Vorschau und finde Koordinaten bei jedem ganzzahligen Prozentsatz seiner Länge.",
+      },
+      en: {
+        name: "SVG Path Length Calculator",
+        description:
+          "Paste SVG path data to measure its length and bounding box. Preview the path and find the coordinates at any whole percentage of its length.",
+      },
+      es: {
+        name: "Calculadora de longitud de trazado SVG",
+        description:
+          "Mide la longitud y el cuadro delimitador de datos de trazado SVG. Previsualiza el trazado y encuentra coordenadas en cualquier porcentaje entero de su longitud.",
+      },
+      fr: {
+        name: "Calculateur de longueur de tracé SVG",
+        description:
+          "Mesurez la longueur et la boîte englobante de données de tracé SVG. Prévisualisez le tracé et trouvez les coordonnées à chaque pourcentage entier de sa longueur.",
+      },
+      he: {
+        name: "מחשבון אורך נתיב SVG",
+        description:
+          "הדביקו נתוני נתיב SVG למדידת אורכו ותיבת הגבולות שלו. צפו בנתיב ומצאו קואורדינטות באחוזים שלמים מאורכו.",
+      },
+      hi: {
+        name: "SVG पाथ लंबाई कैलकुलेटर",
+        description:
+          "SVG पाथ डेटा चिपकाकर लंबाई और बाउंडिंग बॉक्स मापें। प्रीव्यू देखें और लंबाई के पूर्ण प्रतिशत पर निर्देशांक पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Panjang Jalur SVG",
+        description:
+          "Tempel data jalur SVG untuk mengukur panjang dan kotak pembatas. Tinjau jalur dan cari koordinat pada persentase bulat panjangnya.",
+      },
+      it: {
+        name: "Calcolatore lunghezza tracciato SVG",
+        description:
+          "Misura lunghezza e riquadro di delimitazione dei dati di un tracciato SVG. Visualizza l’anteprima e trova le coordinate a ogni percentuale intera della lunghezza.",
+      },
+      ja: {
+        name: "SVGパス長計算ツール",
+        description:
+          "SVGパスデータを貼り付けて長さとバウンディングボックスを測定します。パスをプレビューし、長さの任意の整数パーセント位置の座標を求めます。",
+      },
+      ko: {
+        name: "SVG 경로 길이 계산기",
+        description:
+          "SVG 경로 데이터를 붙여 넣어 길이와 경계 상자를 측정합니다. 경로를 미리 보고 길이의 정수 백분율 위치에서 좌표를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Panjang Laluan SVG",
+        description:
+          "Tampal data laluan SVG untuk mengukur panjang dan kotak sempadan. Pratonton laluan dan cari koordinat pada peratus penuh panjangnya.",
+      },
+      nl: {
+        name: "SVG-padlengte berekenen",
+        description:
+          "Meet de lengte en begrenzende rechthoek van SVG-padgegevens. Bekijk het pad en vind coördinaten bij elk heel percentage van de lengte.",
+      },
+      no: {
+        name: "Kalkulator for SVG-banelengde",
+        description:
+          "Mål lengde og avgrensningsboks fra SVG-banedata. Forhåndsvis banen og finn koordinater ved enhver hel prosent av lengden.",
+      },
+      pl: {
+        name: "Kalkulator długości ścieżki SVG",
+        description:
+          "Wklej dane ścieżki SVG, aby zmierzyć jej długość i obwiednię. Wyświetl podgląd i znajdź współrzędne dla dowolnego całkowitego procentu długości.",
+      },
+      pt: {
+        name: "Calculadora de comprimento de caminho SVG",
+        description:
+          "Meça o comprimento e a caixa delimitadora de dados de caminho SVG. Visualize o caminho e encontre coordenadas em qualquer porcentagem inteira do comprimento.",
+      },
+      ru: {
+        name: "Калькулятор длины SVG-пути",
+        description:
+          "Вставьте данные SVG-пути, чтобы измерить его длину и ограничивающую рамку. Просмотрите путь и найдите координаты на любом целом проценте его длины.",
+      },
+      sv: {
+        name: "Kalkylator för SVG-banlängd",
+        description:
+          "Mät längd och begränsningsruta från SVG-bandata. Förhandsvisa banan och hitta koordinater vid varje heltalsprocent av längden.",
+      },
+      th: {
+        name: "เครื่องคำนวณความยาวพาธ SVG",
+        description:
+          "วางข้อมูลพาธ SVG เพื่อวัดความยาวและกรอบขอบเขต ดูตัวอย่างและหาพิกัดที่เปอร์เซ็นต์จำนวนเต็มของความยาว",
+      },
+      tr: {
+        name: "SVG Yol Uzunluğu Hesaplayıcı",
+        description:
+          "Uzunluğunu ve sınırlayıcı kutusunu ölçmek için SVG yol verilerini yapıştırın. Yolu önizleyin ve uzunluğunun herhangi bir tam yüzdesindeki koordinatları bulun.",
+      },
+      vi: {
+        name: "Công cụ tính độ dài đường dẫn SVG",
+        description:
+          "Dán dữ liệu đường dẫn SVG để đo độ dài và hộp giới hạn, xem trước và tìm tọa độ tại phần trăm nguyên của độ dài.",
+      },
+      "zh-CN": {
+        name: "SVG 路径长度计算器",
+        description:
+          "粘贴 SVG 路径数据以测量长度和边界框。预览路径并查找其长度上任意整数百分比处的坐标。",
+      },
+      "zh-TW": {
+        name: "SVG 路徑長度計算機",
+        description:
+          "貼上 SVG 路徑資料以測量長度和邊界框。預覽路徑並尋找其長度上任意整數百分比處的座標。",
+      },
+    },
+    relatedGroups: ["svg-processing", "css-effects"],
+    relatedTools: ["svg-viewer", "svg-optimizer", "css-animation-generator"],
   },
   "svg-sprite-generator": {
     slug: "svg-sprite-generator",

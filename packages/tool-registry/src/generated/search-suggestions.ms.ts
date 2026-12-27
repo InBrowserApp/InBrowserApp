@@ -6663,6 +6663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-optimizer",
   },
   {
+    category: "web",
+    name: "Kalkulator Panjang Laluan SVG",
+    slug: "svg-path-length-calculator",
+  },
+  {
     category: "image",
     name: "Penjana Sprite SVG",
     slug: "svg-sprite-generator",

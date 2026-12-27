@@ -1,0 +1,23 @@
+{
+  "data": "SVG-padgegevens (d)",
+  "hint": "Plak alleen de waarde van het d-attribuut zonder aanhalingstekens of SVG-tags.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "length": "Totale lengte",
+  "units": "SVG-gebruikerseenheden",
+  "bounds": "Begrenzende rechthoek",
+  "width": "Breedte",
+  "height": "Hoogte",
+  "preview": "Padvoorbeeld",
+  "position": "Positie op pad",
+  "distance": "Afstand",
+  "point": "Punt (x, y)",
+  "copyLength": "Lengte kopiëren",
+  "copyPoint": "Coördinaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "empty": "Vul padgegevens in voor voorbeeld en metingen.",
+  "invalid": "Controleer de padgegevens. Begin met M of m en maak elke opdracht af.",
+  "limit": "Gebruik maximaal 50.000 tekens en getallen tussen −10.000.000 en 10.000.000.",
+  "zero": "Het pad heeft geen meetbare lengte. Voeg een lijn of curve toe."
+}
