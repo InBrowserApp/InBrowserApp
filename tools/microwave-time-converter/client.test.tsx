@@ -1,9 +1,12 @@
 import { fireEvent, screen, render, cleanup } from "@testing-library/react"
-import { afterEach, expect, test } from "vitest"
+import { afterEach, expect, test, vi } from "vitest"
 import { calculate, type Inputs } from "./core/time"
 import Tool from "./client"
 import m from "./messages/en.json"
-afterEach(cleanup)
+afterEach(() => {
+  cleanup()
+  vi.restoreAllMocks()
+})
 const input = { minutes: "3", seconds: "", package: "800", oven: "1000" }
 const estimate = (changes: Partial<Inputs>, lang = "en") =>
   calculate({ ...input, ...changes }, lang)
@@ -67,4 +70,14 @@ test("accepts seconds alone, recovers from invalid inputs and clears results", (
   expect(status()).toBe(m.empty)
   fireEvent.click(screen.getByText(m.example))
   expect(status()).toContain("2:24")
+})
+
+test("keeps each time next to its wattage when pasted into RTL text", async () => {
+  const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
+  render(<Tool lang="ar" messages={m} />)
+  fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  await screen.findByText(m.copied)
+  expect(copy).toHaveBeenCalledWith(
+    expect.stringContaining("\u20663:00 @ 800 W → 2:24 @ 1000 W\u2069")
+  )
 })

@@ -26,14 +26,16 @@ export default function MicrowaveTimeConverter({
   const [input, setInput] = useState<Inputs>(example)
   const { errors, zero, result } = calculate(input, lang)
   const clear = Object.values(input).some(Boolean)
-  const copy = result
-    ? [
-        m.result,
-        `${result.original} @ ${result.from} W → ${result.time} @ ${result.to} W`,
-        m.units,
-        m.note,
-      ].join("\n")
-    : ""
+  let copy = ""
+  if (result) {
+    const times = `${result.original} @ ${result.from} W → ${result.time} @ ${result.to} W`
+    copy = [
+      m.result,
+      lang === "ar" || lang === "he" ? "\u2066" + times + "\u2069" : times,
+      m.units,
+      m.note,
+    ].join("\n")
+  }
   function field(key: keyof Inputs) {
     const watts = key === "package" || key === "oven"
     const error = errors[key]
@@ -134,7 +136,7 @@ export default function MicrowaveTimeConverter({
               <>
                 <strong
                   dir="ltr"
-                  className="text-4xl font-semibold tabular-nums sm:text-5xl"
+                  className={`font-semibold tabular-nums sm:text-5xl ${result.time.length > 9 ? "text-2xl" : "text-4xl"}`}
                 >
                   {result.time}
                 </strong>

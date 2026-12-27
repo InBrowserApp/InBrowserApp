@@ -11,7 +11,7 @@
   "chart": "Stessa fase di riscaldamento ad altre potenze",
   "power": "Potenza",
   "time": "Tempo",
-  "empty": "Inserisci un tempo e entrambe le potenze.",
+  "empty": "Inserisci il tempo e le due potenze.",
   "invalid": "Usa numeri interi da 0 a 9999.",
   "watts": "Inserisci un numero intero da 1 a 9999 W.",
   "zero": "Inserisci almeno un secondo di riscaldamento.",
