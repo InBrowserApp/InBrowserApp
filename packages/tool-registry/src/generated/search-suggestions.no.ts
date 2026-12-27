@@ -4268,6 +4268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "msg-emlx-to-eml-converter",
   },
   {
+    category: "spreadsheet",
+    name: "MT940 til CSV",
+    slug: "mt940-to-csv-converter",
+  },
+  {
     category: "math",
     name: "Gangetabell",
     slug: "multiplication-chart",

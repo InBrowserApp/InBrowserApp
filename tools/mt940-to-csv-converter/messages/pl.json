@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Wybierz plik MT940",
+  "changeFile": "Zastąp plik",
+  "dropHint": "Upuść tutaj wyciąg bankowy",
+  "privacy": "Wyciąg pozostaje w tej przeglądarce.",
+  "example": "Wypróbuj przykładowy wyciąg",
+  "clear": "Wyczyść",
+  "download": "Pobierz CSV",
+  "busy": "Odczytywanie transakcji…",
+  "error": "Nie udało się odczytać pliku. Spróbuj tekstowego eksportu MT940.",
+  "large": "Wybierz plik do 8 MiB z maksymalnie 50 000 transakcji.",
+  "invalid": "Sprawdź format MT940. Każdy wyciąg wymaga rachunku, salda otwarcia i zamknięcia oraz poprawnych wierszy transakcji.",
+  "empty": "Nie znaleziono transakcji. Wybierz wyciąg z wpisami :61:.",
+  "legacy": "Odczytano jako Windows-1252. Przed użyciem CSV sprawdź znaki diakrytyczne i specjalne.",
+  "total": "Transakcje",
+  "preview": "Podgląd pierwszych 10 transakcji. CSV zawiera wszystkie transakcje i ich referencje.",
+  "date": "Data waluty (YYMMDD)",
+  "account": "Rachunek",
+  "amount": "Kwota",
+  "details": "Szczegóły",
+  "samplePayment": "Materiały biurowe",
+  "sampleRefund": "Zwrot od dostawcy"
+}

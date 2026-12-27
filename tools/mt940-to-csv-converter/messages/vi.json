@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Chọn tệp MT940",
+  "changeFile": "Thay tệp",
+  "dropHint": "Thả sao kê ngân hàng vào đây",
+  "privacy": "Sao kê chỉ nằm trong trình duyệt này.",
+  "example": "Dùng sao kê mẫu",
+  "clear": "Xóa",
+  "download": "Tải CSV",
+  "busy": "Đang đọc giao dịch…",
+  "error": "Không thể đọc tệp. Hãy thử bản xuất MT940 văn bản thuần.",
+  "large": "Chọn tệp tối đa 8 MiB và 50.000 giao dịch.",
+  "invalid": "Kiểm tra định dạng MT940. Mỗi sao kê cần tài khoản, số dư đầu và cuối cùng dòng giao dịch hợp lệ.",
+  "empty": "Không tìm thấy giao dịch. Chọn sao kê có mục :61:.",
+  "legacy": "Đã đọc theo Windows-1252. Kiểm tra dấu và ký tự đặc biệt trước khi dùng CSV.",
+  "total": "Giao dịch",
+  "preview": "Xem trước 10 giao dịch đầu. CSV gồm mọi giao dịch và tham chiếu.",
+  "date": "Ngày hiệu lực (YYMMDD)",
+  "account": "Tài khoản",
+  "amount": "Số tiền",
+  "details": "Chi tiết",
+  "samplePayment": "Văn phòng phẩm",
+  "sampleRefund": "Hoàn tiền từ nhà cung cấp"
+}

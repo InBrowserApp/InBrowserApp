@@ -1,0 +1,23 @@
+{
+  "chooseFile": "MT940 dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Banka ekstresini buraya bırakın",
+  "privacy": "Banka ekstreniz bu tarayıcıda kalır.",
+  "example": "Örnek ekstreyi deneyin",
+  "clear": "Temizle",
+  "download": "CSV indir",
+  "busy": "İşlemler okunuyor…",
+  "error": "Dosya okunamadı. Düz metin MT940 dışa aktarımı deneyin.",
+  "large": "En fazla 8 MiB ve 50.000 işlem içeren bir dosya seçin.",
+  "invalid": "MT940 biçimini kontrol edin. Her ekstre hesap, açılış ve kapanış bakiyeleri ve geçerli işlem satırları gerektirir.",
+  "empty": "İşlem bulunamadı. :61: etiketli girişler içeren bir ekstre seçin.",
+  "legacy": "Windows-1252 olarak okundu. CSV’yi kullanmadan önce aksanları ve özel karakterleri kontrol edin.",
+  "total": "İşlemler",
+  "preview": "İlk 10 işlemin önizlemesi. CSV tüm işlemleri ve referanslarını içerir.",
+  "date": "Valör tarihi (YYMMDD)",
+  "account": "Hesap",
+  "amount": "Tutar",
+  "details": "Ayrıntılar",
+  "samplePayment": "Ofis malzemeleri",
+  "sampleRefund": "Tedarikçi iadesi"
+}

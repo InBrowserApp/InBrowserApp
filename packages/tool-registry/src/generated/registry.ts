@@ -114474,6 +114474,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["email-viewer", "email-attachment-extractor"],
   },
   {
+    slug: "mt940-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["finance"],
+    icon: "landmark",
+    tags: [
+      "MT940",
+      "MT940 to CSV",
+      "SWIFT bank statement",
+      "STA file",
+      "MT940 Excel",
+      "bank transactions",
+      "statement conversion",
+    ],
+    locales: {
+      ar: {
+        name: "محول MT940 إلى CSV",
+        description:
+          "حوّل كشوف SWIFT MT940 البنكية إلى CSV لبرنامج Excel. عاين المعاملات بمبالغها الموقعة وعملاتها وحساباتها ومراجعها. يبقى الملف في متصفحك.",
+      },
+      de: {
+        name: "MT940 in CSV umwandeln",
+        description:
+          "Wandle SWIFT-MT940-Kontoauszüge in CSV für Excel um. Prüfe Buchungen mit Vorzeichen, Währungen, Konten und Referenzen. Die Datei bleibt in deinem Browser.",
+      },
+      en: {
+        name: "MT940 to CSV Converter",
+        description:
+          "Convert SWIFT MT940 bank statements to CSV for Excel. Preview transactions with signed amounts, currencies, accounts and references. Your file stays in your browser.",
+      },
+      es: {
+        name: "Conversor de MT940 a CSV",
+        description:
+          "Convierte extractos bancarios SWIFT MT940 a CSV para Excel. Previsualiza transacciones con importes con signo, monedas, cuentas y referencias. El archivo permanece en tu navegador.",
+      },
+      fr: {
+        name: "Convertir un relevé MT940 en CSV",
+        description:
+          "Convertissez vos relevés bancaires SWIFT MT940 en CSV pour Excel. Vérifiez montants signés, devises, comptes et références dans votre navigateur, sans envoyer le fichier.",
+      },
+      he: {
+        name: "ממיר MT940 ל-CSV",
+        description:
+          "המרת דפי חשבון SWIFT MT940 ל-CSV עבור Excel. הצגת עסקאות עם סכומים מסומנים, מטבעות, חשבונות ואסמכתאות. הקובץ נשאר בדפדפן.",
+      },
+      hi: {
+        name: "MT940 से CSV कन्वर्टर",
+        description:
+          "SWIFT MT940 बैंक स्टेटमेंट को Excel के लिए CSV में बदलें। चिह्नित रकम, मुद्राएँ, खाते और संदर्भ सहित लेनदेन देखें। फ़ाइल आपके ब्राउज़र में रहती है।",
+      },
+      id: {
+        name: "Konverter MT940 ke CSV",
+        description:
+          "Ubah rekening koran SWIFT MT940 menjadi CSV dan pratinjau transaksi dengan jumlah bertanda, mata uang, rekening, serta referensi.",
+      },
+      it: {
+        name: "Convertitore MT940 in CSV",
+        description:
+          "Converti estratti conto bancari SWIFT MT940 in CSV per Excel. Visualizza transazioni con importi con segno, valute, conti e riferimenti. Il file rimane nel browser.",
+      },
+      ja: {
+        name: "MT940からCSVへの変換ツール",
+        description:
+          "SWIFT MT940銀行明細をCSVに変換。符号付き金額、通貨、口座、参照番号を確認できます。ファイルはブラウザー内に留まります。",
+      },
+      ko: {
+        name: "MT940 CSV 변환기",
+        description:
+          "SWIFT MT940 은행 명세서를 CSV로 변환하고 부호가 있는 금액, 통화, 계좌 및 참조 정보를 미리 봅니다.",
+      },
+      ms: {
+        name: "Penukar MT940 kepada CSV",
+        description:
+          "Tukarkan penyata bank SWIFT MT940 kepada CSV dan pratonton transaksi dengan amaun bertanda, mata wang, akaun dan rujukan.",
+      },
+      nl: {
+        name: "MT940 naar CSV",
+        description:
+          "Converteer SWIFT MT940-rekeningafschriften naar CSV voor Excel. Bekijk transacties met bedragen inclusief teken, valuta, rekeningen en referenties. Het bestand blijft in je browser.",
+      },
+      no: {
+        name: "MT940 til CSV",
+        description:
+          "Konverter SWIFT MT940-kontoutskrifter til CSV for Excel. Forhåndsvis transaksjoner med fortegn på beløp, valutaer, kontoer og referanser. Filen blir i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter MT940 na CSV",
+        description:
+          "Przekształć wyciągi bankowe SWIFT MT940 w CSV dla Excela. Sprawdź transakcje z kwotami ze znakiem, walutami, rachunkami i referencjami. Plik pozostaje w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de MT940 para CSV",
+        description:
+          "Converta extratos bancários SWIFT MT940 em CSV para Excel. Confira transações com valores sinalizados, moedas, contas e referências. O arquivo permanece no navegador.",
+      },
+      ru: {
+        name: "Конвертер MT940 в CSV",
+        description:
+          "Преобразуйте банковские выписки SWIFT MT940 в CSV для Excel. Просмотрите операции со знаками сумм, валютами, счетами и референсами. Файл остаётся в браузере.",
+      },
+      sv: {
+        name: "MT940 till CSV",
+        description:
+          "Konvertera SWIFT MT940-kontoutdrag till CSV för Excel. Förhandsgranska transaktioner med belopp inklusive tecken, valutor, konton och referenser. Filen stannar i webbläsaren.",
+      },
+      th: {
+        name: "แปลง MT940 เป็น CSV",
+        description:
+          "แปลงรายการเดินบัญชี SWIFT MT940 เป็น CSV พร้อมดูตัวอย่างรายการ ยอดเงินมีเครื่องหมาย สกุลเงิน บัญชีและข้อมูลอ้างอิง",
+      },
+      tr: {
+        name: "MT940’tan CSV’ye Dönüştürücü",
+        description:
+          "SWIFT MT940 banka ekstrelerini Excel için CSV’ye dönüştürün. İşaretli tutarları, para birimlerini, hesapları ve referansları önizleyin. Dosyanız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Chuyển MT940 sang CSV",
+        description:
+          "Chuyển sao kê ngân hàng SWIFT MT940 sang CSV, xem trước giao dịch với số tiền có dấu, loại tiền, tài khoản và tham chiếu.",
+      },
+      "zh-CN": {
+        name: "MT940 银行对账单转 CSV",
+        description:
+          "将 SWIFT MT940 银行对账单转换为 Excel 可导入的 CSV 文件。预览每笔交易的收支金额、币种、账户和摘要，所有数据均在浏览器本地处理。",
+      },
+      "zh-TW": {
+        name: "MT940 轉 CSV 工具",
+        description:
+          "將 SWIFT MT940 銀行對帳單轉成 CSV，預覽帶正負號金額、幣別、帳戶及參考資料；檔案留在瀏覽器中。",
+      },
+    },
+    relatedGroups: ["bank-statement-conversion"],
+    relatedTools: [
+      "camt-to-csv-converter",
+      "ofx-to-excel",
+      "qif-to-csv-converter",
+      "csv-to-xlsx-converter",
+    ],
+  },
+  {
     slug: "multiplication-chart",
     category: "math",
     secondaryCategories: ["pdf"],
@@ -311193,6 +311332,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["email-files"],
     relatedTools: ["email-viewer", "email-attachment-extractor"],
+  },
+  "mt940-to-csv-converter": {
+    slug: "mt940-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["finance"],
+    icon: "landmark",
+    tags: [
+      "MT940",
+      "MT940 to CSV",
+      "SWIFT bank statement",
+      "STA file",
+      "MT940 Excel",
+      "bank transactions",
+      "statement conversion",
+    ],
+    locales: {
+      ar: {
+        name: "محول MT940 إلى CSV",
+        description:
+          "حوّل كشوف SWIFT MT940 البنكية إلى CSV لبرنامج Excel. عاين المعاملات بمبالغها الموقعة وعملاتها وحساباتها ومراجعها. يبقى الملف في متصفحك.",
+      },
+      de: {
+        name: "MT940 in CSV umwandeln",
+        description:
+          "Wandle SWIFT-MT940-Kontoauszüge in CSV für Excel um. Prüfe Buchungen mit Vorzeichen, Währungen, Konten und Referenzen. Die Datei bleibt in deinem Browser.",
+      },
+      en: {
+        name: "MT940 to CSV Converter",
+        description:
+          "Convert SWIFT MT940 bank statements to CSV for Excel. Preview transactions with signed amounts, currencies, accounts and references. Your file stays in your browser.",
+      },
+      es: {
+        name: "Conversor de MT940 a CSV",
+        description:
+          "Convierte extractos bancarios SWIFT MT940 a CSV para Excel. Previsualiza transacciones con importes con signo, monedas, cuentas y referencias. El archivo permanece en tu navegador.",
+      },
+      fr: {
+        name: "Convertir un relevé MT940 en CSV",
+        description:
+          "Convertissez vos relevés bancaires SWIFT MT940 en CSV pour Excel. Vérifiez montants signés, devises, comptes et références dans votre navigateur, sans envoyer le fichier.",
+      },
+      he: {
+        name: "ממיר MT940 ל-CSV",
+        description:
+          "המרת דפי חשבון SWIFT MT940 ל-CSV עבור Excel. הצגת עסקאות עם סכומים מסומנים, מטבעות, חשבונות ואסמכתאות. הקובץ נשאר בדפדפן.",
+      },
+      hi: {
+        name: "MT940 से CSV कन्वर्टर",
+        description:
+          "SWIFT MT940 बैंक स्टेटमेंट को Excel के लिए CSV में बदलें। चिह्नित रकम, मुद्राएँ, खाते और संदर्भ सहित लेनदेन देखें। फ़ाइल आपके ब्राउज़र में रहती है।",
+      },
+      id: {
+        name: "Konverter MT940 ke CSV",
+        description:
+          "Ubah rekening koran SWIFT MT940 menjadi CSV dan pratinjau transaksi dengan jumlah bertanda, mata uang, rekening, serta referensi.",
+      },
+      it: {
+        name: "Convertitore MT940 in CSV",
+        description:
+          "Converti estratti conto bancari SWIFT MT940 in CSV per Excel. Visualizza transazioni con importi con segno, valute, conti e riferimenti. Il file rimane nel browser.",
+      },
+      ja: {
+        name: "MT940からCSVへの変換ツール",
+        description:
+          "SWIFT MT940銀行明細をCSVに変換。符号付き金額、通貨、口座、参照番号を確認できます。ファイルはブラウザー内に留まります。",
+      },
+      ko: {
+        name: "MT940 CSV 변환기",
+        description:
+          "SWIFT MT940 은행 명세서를 CSV로 변환하고 부호가 있는 금액, 통화, 계좌 및 참조 정보를 미리 봅니다.",
+      },
+      ms: {
+        name: "Penukar MT940 kepada CSV",
+        description:
+          "Tukarkan penyata bank SWIFT MT940 kepada CSV dan pratonton transaksi dengan amaun bertanda, mata wang, akaun dan rujukan.",
+      },
+      nl: {
+        name: "MT940 naar CSV",
+        description:
+          "Converteer SWIFT MT940-rekeningafschriften naar CSV voor Excel. Bekijk transacties met bedragen inclusief teken, valuta, rekeningen en referenties. Het bestand blijft in je browser.",
+      },
+      no: {
+        name: "MT940 til CSV",
+        description:
+          "Konverter SWIFT MT940-kontoutskrifter til CSV for Excel. Forhåndsvis transaksjoner med fortegn på beløp, valutaer, kontoer og referanser. Filen blir i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter MT940 na CSV",
+        description:
+          "Przekształć wyciągi bankowe SWIFT MT940 w CSV dla Excela. Sprawdź transakcje z kwotami ze znakiem, walutami, rachunkami i referencjami. Plik pozostaje w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de MT940 para CSV",
+        description:
+          "Converta extratos bancários SWIFT MT940 em CSV para Excel. Confira transações com valores sinalizados, moedas, contas e referências. O arquivo permanece no navegador.",
+      },
+      ru: {
+        name: "Конвертер MT940 в CSV",
+        description:
+          "Преобразуйте банковские выписки SWIFT MT940 в CSV для Excel. Просмотрите операции со знаками сумм, валютами, счетами и референсами. Файл остаётся в браузере.",
+      },
+      sv: {
+        name: "MT940 till CSV",
+        description:
+          "Konvertera SWIFT MT940-kontoutdrag till CSV för Excel. Förhandsgranska transaktioner med belopp inklusive tecken, valutor, konton och referenser. Filen stannar i webbläsaren.",
+      },
+      th: {
+        name: "แปลง MT940 เป็น CSV",
+        description:
+          "แปลงรายการเดินบัญชี SWIFT MT940 เป็น CSV พร้อมดูตัวอย่างรายการ ยอดเงินมีเครื่องหมาย สกุลเงิน บัญชีและข้อมูลอ้างอิง",
+      },
+      tr: {
+        name: "MT940’tan CSV’ye Dönüştürücü",
+        description:
+          "SWIFT MT940 banka ekstrelerini Excel için CSV’ye dönüştürün. İşaretli tutarları, para birimlerini, hesapları ve referansları önizleyin. Dosyanız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Chuyển MT940 sang CSV",
+        description:
+          "Chuyển sao kê ngân hàng SWIFT MT940 sang CSV, xem trước giao dịch với số tiền có dấu, loại tiền, tài khoản và tham chiếu.",
+      },
+      "zh-CN": {
+        name: "MT940 银行对账单转 CSV",
+        description:
+          "将 SWIFT MT940 银行对账单转换为 Excel 可导入的 CSV 文件。预览每笔交易的收支金额、币种、账户和摘要，所有数据均在浏览器本地处理。",
+      },
+      "zh-TW": {
+        name: "MT940 轉 CSV 工具",
+        description:
+          "將 SWIFT MT940 銀行對帳單轉成 CSV，預覽帶正負號金額、幣別、帳戶及參考資料；檔案留在瀏覽器中。",
+      },
+    },
+    relatedGroups: ["bank-statement-conversion"],
+    relatedTools: [
+      "camt-to-csv-converter",
+      "ofx-to-excel",
+      "qif-to-csv-converter",
+      "csv-to-xlsx-converter",
+    ],
   },
   "multiplication-chart": {
     slug: "multiplication-chart",

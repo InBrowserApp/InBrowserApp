@@ -1,0 +1,23 @@
+{
+  "chooseFile": "選擇 MT940 檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "將銀行對帳單拖放至此",
+  "privacy": "銀行對帳單留在此瀏覽器中。",
+  "example": "試用範例對帳單",
+  "clear": "清除",
+  "download": "下載 CSV",
+  "busy": "正在讀取交易…",
+  "error": "無法讀取檔案，請試用純文字 MT940 匯出檔。",
+  "large": "請選擇不超過 8 MiB 且交易不超過 50,000 筆的檔案。",
+  "invalid": "請檢查 MT940 格式；每份對帳單都需要帳戶、期初及期末餘額和有效交易行。",
+  "empty": "找不到交易，請選擇含 :61: 項目的對帳單。",
+  "legacy": "已以 Windows-1252 讀取。使用 CSV 前請核對重音與特殊字元。",
+  "total": "交易",
+  "preview": "預覽前 10 筆交易；CSV 包含所有交易及其參考資料。",
+  "date": "起息日（YYMMDD）",
+  "account": "帳戶",
+  "amount": "金額",
+  "details": "詳細資料",
+  "samplePayment": "辦公用品",
+  "sampleRefund": "供應商退款"
+}

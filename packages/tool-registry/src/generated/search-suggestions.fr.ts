@@ -4268,6 +4268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "msg-emlx-to-eml-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Convertir un relevé MT940 en CSV",
+    slug: "mt940-to-csv-converter",
+  },
+  {
     category: "math",
     name: "Table de multiplication",
     slug: "multiplication-chart",

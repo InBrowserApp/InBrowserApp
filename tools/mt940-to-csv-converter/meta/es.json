@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de MT940 a CSV",
+  "description": "Convierte extractos bancarios SWIFT MT940 a CSV para Excel. Previsualiza transacciones con importes con signo, monedas, cuentas y referencias. El archivo permanece en tu navegador."
+}

@@ -78478,6 +78478,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mt940-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "mt940-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "multiplication-chart",
     language: "ar",
   },

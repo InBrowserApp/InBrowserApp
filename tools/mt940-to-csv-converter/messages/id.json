@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Pilih file MT940",
+  "changeFile": "Ganti file",
+  "dropHint": "Jatuhkan rekening koran di sini",
+  "privacy": "Rekening koran tetap di browser ini.",
+  "example": "Coba contoh rekening koran",
+  "clear": "Hapus",
+  "download": "Unduh CSV",
+  "busy": "Membaca transaksi…",
+  "error": "File tidak dapat dibaca. Coba ekspor MT940 teks biasa.",
+  "large": "Pilih file hingga 8 MiB dengan maksimal 50.000 transaksi.",
+  "invalid": "Periksa format MT940. Setiap rekening koran memerlukan rekening, saldo awal dan akhir, serta baris transaksi valid.",
+  "empty": "Tidak ada transaksi. Pilih rekening koran dengan entri :61:.",
+  "legacy": "Dibaca sebagai Windows-1252. Periksa aksen dan karakter khusus sebelum menggunakan CSV.",
+  "total": "Transaksi",
+  "preview": "Pratinjau 10 transaksi pertama. CSV mencakup semua transaksi dan referensinya.",
+  "date": "Tanggal valuta (YYMMDD)",
+  "account": "Rekening",
+  "amount": "Jumlah",
+  "details": "Rincian",
+  "samplePayment": "Perlengkapan kantor",
+  "sampleRefund": "Pengembalian pemasok"
+}

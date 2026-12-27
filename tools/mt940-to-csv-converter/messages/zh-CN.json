@@ -1,0 +1,23 @@
+{
+  "chooseFile": "选择 MT940 文件",
+  "changeFile": "更换文件",
+  "dropHint": "将银行对账单拖到这里",
+  "privacy": "对账单仅在当前浏览器中处理。",
+  "example": "试用示例对账单",
+  "clear": "清空",
+  "download": "下载 CSV",
+  "busy": "正在读取交易…",
+  "error": "无法读取文件，请尝试导出纯文本格式的 MT940 对账单。",
+  "large": "请选择不超过 8 MiB 且交易笔数不超过 50,000 的文件。",
+  "invalid": "请检查 MT940 格式。每份对账单都需要账户、期初和期末余额，以及格式正确的交易明细。",
+  "empty": "未找到交易。请选择包含 :61: 交易记录的对账单。",
+  "legacy": "文件已按 Windows-1252 编码读取。使用 CSV 前请核对姓名和特殊字符。",
+  "total": "交易笔数",
+  "preview": "仅预览前 10 笔交易，CSV 包含全部交易及其参考信息。",
+  "date": "起息日（YYMMDD）",
+  "account": "账户",
+  "amount": "金额",
+  "details": "交易摘要",
+  "samplePayment": "办公用品",
+  "sampleRefund": "供应商退款"
+}

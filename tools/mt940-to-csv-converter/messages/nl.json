@@ -1,0 +1,23 @@
+{
+  "chooseFile": "MT940-bestand kiezen",
+  "changeFile": "Bestand vervangen",
+  "dropHint": "Zet hier een rekeningafschrift neer",
+  "privacy": "Je rekeningafschrift blijft in deze browser.",
+  "example": "Voorbeeldoverzicht proberen",
+  "clear": "Wissen",
+  "download": "CSV downloaden",
+  "busy": "Transacties lezen…",
+  "error": "Kan dit bestand niet lezen. Probeer een MT940-export als platte tekst.",
+  "large": "Kies een bestand van maximaal 8 MiB met hoogstens 50.000 transacties.",
+  "invalid": "Controleer het MT940-formaat. Elk afschrift heeft een rekening, begin- en eindsaldo en geldige transactieregels nodig.",
+  "empty": "Geen transacties gevonden. Kies een afschrift met posten gemarkeerd als :61:.",
+  "legacy": "Gelezen als Windows-1252. Controleer accenten en speciale tekens voordat je de CSV gebruikt.",
+  "total": "Transacties",
+  "preview": "Voorvertoning van de eerste 10 transacties. De CSV bevat alle transacties en hun referenties.",
+  "date": "Valutadatum (YYMMDD)",
+  "account": "Rekening",
+  "amount": "Bedrag",
+  "details": "Details",
+  "samplePayment": "Kantoorbenodigdheden",
+  "sampleRefund": "Terugbetaling leverancier"
+}

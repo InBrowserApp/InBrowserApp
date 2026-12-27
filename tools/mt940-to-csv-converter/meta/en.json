@@ -1,0 +1,4 @@
+{
+  "name": "MT940 to CSV Converter",
+  "description": "Convert SWIFT MT940 bank statements to CSV for Excel. Preview transactions with signed amounts, currencies, accounts and references. Your file stays in your browser."
+}
