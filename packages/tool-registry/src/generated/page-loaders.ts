@@ -1415,6 +1415,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "raid-calculator": () => import("@tool/raid-calculator/page"),
   "rainwater-collection-calculator": () =>
     import("@tool/rainwater-collection-calculator/page"),
+  "ramp-calculator": () => import("@tool/ramp-calculator/page"),
   "random-coordinate-generator": () =>
     import("@tool/random-coordinate-generator/page"),
   "random-date-generator": () => import("@tool/random-date-generator/page"),

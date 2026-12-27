@@ -5503,6 +5503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rainwater-collection-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة طول المنحدر وميله",
+    slug: "ramp-calculator",
+  },
+  {
     category: "random",
     name: "مولّد إحداثيات عشوائية",
     slug: "random-coordinate-generator",

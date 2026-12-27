@@ -1,0 +1,22 @@
+{
+  "rise": "Beda tinggi",
+  "known": "Ukuran yang diketahui",
+  "ratio": "Rasio (1:n)",
+  "grade": "Kemiringan (%)",
+  "angle": "Sudut kemiringan",
+  "run": "Jarak horizontal",
+  "length": "Panjang miring",
+  "unit": "Satuan",
+  "output": "Satuan hasil",
+  "diagram": "Tampak samping ramp",
+  "hint": "Untuk 1:12, masukkan 12. Setiap kenaikan 1 cm membutuhkan jarak horizontal 12 cm.",
+  "note": "Satu bentang lurus tanpa bordes. Periksa ketentuan setempat secara terpisah.",
+  "positive": "Masukkan angka lebih dari nol.",
+  "angleError": "Masukkan sudut lebih dari 0° dan kurang dari 90°.",
+  "lengthError": "Panjang miring harus melebihi beda tinggi.",
+  "missing": "Masukkan beda tinggi dan satu ukuran lain untuk melihat hasil.",
+  "reset": "Atur ulang contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,22 @@
+{
+  "rise": "Höjdskillnad",
+  "known": "Känt mått",
+  "ratio": "Lutning (1:n)",
+  "grade": "Lutning i %",
+  "angle": "Lutningsvinkel",
+  "run": "Horisontellt avstånd",
+  "length": "Sned längd",
+  "unit": "Enhet",
+  "output": "Resultatenhet",
+  "diagram": "Rampen från sidan",
+  "hint": "Ange 12 för lutningen 1:12. Varje cm i höjdled kräver 12 cm horisontellt.",
+  "note": "Ett rakt ramplopp utan vilplan. Kontrollera lokala krav separat.",
+  "positive": "Ange ett tal större än noll.",
+  "angleError": "Ange en vinkel större än 0° och mindre än 90°.",
+  "lengthError": "Den sneda längden måste vara större än höjdskillnaden.",
+  "missing": "Ange höjdskillnaden och ett mått till för att se resultatet.",
+  "reset": "Återställ exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

@@ -5503,6 +5503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rainwater-collection-calculator",
   },
   {
+    category: "math",
+    name: "Beregn rampelengde og stigning",
+    slug: "ramp-calculator",
+  },
+  {
     category: "random",
     name: "Generator for tilfeldige koordinater",
     slug: "random-coordinate-generator",

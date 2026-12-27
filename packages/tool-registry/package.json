@@ -1107,6 +1107,7 @@
     "@tool/raffle-ticket-generator": "workspace:*",
     "@tool/raid-calculator": "workspace:*",
     "@tool/rainwater-collection-calculator": "workspace:*",
+    "@tool/ramp-calculator": "workspace:*",
     "@tool/random-coordinate-generator": "workspace:*",
     "@tool/random-date-generator": "workspace:*",
     "@tool/random-isbn-generator": "workspace:*",

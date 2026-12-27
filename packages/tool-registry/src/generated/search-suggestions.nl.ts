@@ -5503,6 +5503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rainwater-collection-calculator",
   },
   {
+    category: "math",
+    name: "Lengte en helling van een hellingbaan berekenen",
+    slug: "ramp-calculator",
+  },
+  {
     category: "random",
     name: "Generator voor willekeurige coördinaten",
     slug: "random-coordinate-generator",

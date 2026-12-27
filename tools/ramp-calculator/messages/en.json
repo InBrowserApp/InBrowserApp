@@ -1,0 +1,22 @@
+{
+  "rise": "Vertical rise",
+  "known": "Known measurement",
+  "ratio": "Slope ratio (rise : run)",
+  "grade": "Percent grade",
+  "angle": "Angle from horizontal",
+  "run": "Horizontal run",
+  "length": "Sloped length",
+  "unit": "Unit",
+  "output": "Result unit",
+  "diagram": "Ramp side view",
+  "hint": "For a 1:12 slope, enter 12. Each unit of rise takes 12 units of horizontal space.",
+  "note": "One straight ramp, excluding landings. Check local requirements separately.",
+  "positive": "Enter a number greater than zero.",
+  "angleError": "Enter an angle greater than 0° and less than 90°.",
+  "lengthError": "The sloped length must be greater than the rise.",
+  "missing": "Enter the rise and one other measurement to see the results.",
+  "reset": "Reset example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

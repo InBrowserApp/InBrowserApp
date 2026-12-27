@@ -1,0 +1,22 @@
+{
+  "rise": "Kot farkı",
+  "known": "Bilinen ölçü",
+  "ratio": "Eğim oranı (1:n)",
+  "grade": "Eğim (%)",
+  "angle": "Yatayla yapılan açı",
+  "run": "Yatay mesafe",
+  "length": "Eğik uzunluk",
+  "unit": "Birim",
+  "output": "Sonuç birimi",
+  "diagram": "Rampanın yandan görünümü",
+  "hint": "1:12 eğim için 12 girin. Her 1 cm yükselme için yatayda 12 cm gerekir.",
+  "note": "Sahanlıklar hariç tek bir düz rampa kolu. Yerel gereklilikleri ayrıca kontrol edin.",
+  "positive": "Sıfırdan büyük bir sayı girin.",
+  "angleError": "0°’den büyük ve 90°’den küçük bir açı girin.",
+  "lengthError": "Eğik uzunluk kot farkından büyük olmalıdır.",
+  "missing": "Sonuçları görmek için kot farkını ve bir ölçü daha girin.",
+  "reset": "Örneği sıfırla",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

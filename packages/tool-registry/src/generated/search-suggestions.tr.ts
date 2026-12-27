@@ -5503,6 +5503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rainwater-collection-calculator",
   },
   {
+    category: "math",
+    name: "Rampa Uzunluğu ve Eğim Hesaplama",
+    slug: "ramp-calculator",
+  },
+  {
     category: "random",
     name: "Rastgele Koordinat Oluşturucu",
     slug: "random-coordinate-generator",

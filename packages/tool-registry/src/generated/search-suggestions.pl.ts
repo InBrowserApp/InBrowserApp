@@ -5503,6 +5503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rainwater-collection-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator długości i nachylenia podjazdu",
+    slug: "ramp-calculator",
+  },
+  {
     category: "random",
     name: "Generator losowych współrzędnych",
     slug: "random-coordinate-generator",

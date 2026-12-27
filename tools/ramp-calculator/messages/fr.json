@@ -1,0 +1,22 @@
+{
+  "rise": "Dénivelé",
+  "known": "Mesure connue",
+  "ratio": "Rapport (1:n)",
+  "grade": "Pente en %",
+  "angle": "Angle de pente",
+  "run": "Distance horizontale",
+  "length": "Longueur inclinée",
+  "unit": "Unité",
+  "output": "Unité du résultat",
+  "diagram": "Vue de profil de la rampe",
+  "hint": "Pour 1:12, saisissez 12. Chaque cm de dénivelé demande 12 cm à l’horizontale.",
+  "note": "Une seule pente droite, hors paliers. Vérifiez séparément les règles locales.",
+  "positive": "Saisissez un nombre supérieur à zéro.",
+  "angleError": "Saisissez un angle supérieur à 0° et inférieur à 90°.",
+  "lengthError": "La longueur inclinée doit dépasser le dénivelé.",
+  "missing": "Indiquez le dénivelé et une autre mesure pour voir les résultats.",
+  "reset": "Rétablir l’exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

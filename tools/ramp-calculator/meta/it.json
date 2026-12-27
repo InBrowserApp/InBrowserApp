@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo della lunghezza e della pendenza di una rampa",
+  "description": "Calcola l’ingombro orizzontale e la lunghezza inclinata da dislivello e pendenza. Dalla proiezione orizzontale o dalla lunghezza ricava la pendenza in rapporto, percentuale e gradi."
+}

@@ -5503,6 +5503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rainwater-collection-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณความยาวและความลาดชันทางลาด",
+    slug: "ramp-calculator",
+  },
+  {
     category: "random",
     name: "เครื่องมือสร้างพิกัดแบบสุ่ม",
     slug: "random-coordinate-generator",

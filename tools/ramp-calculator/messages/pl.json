@@ -1,0 +1,22 @@
+{
+  "rise": "Różnica wysokości",
+  "known": "Znany wymiar",
+  "ratio": "Nachylenie (1:n)",
+  "grade": "Nachylenie w %",
+  "angle": "Kąt nachylenia",
+  "run": "Długość w poziomie",
+  "length": "Długość po skosie",
+  "unit": "Jednostka",
+  "output": "Jednostka wyniku",
+  "diagram": "Widok pochylni z boku",
+  "hint": "Dla 1:12 wpisz 12. Na każdy cm wysokości przypada 12 cm w poziomie.",
+  "note": "Jeden prosty bieg bez spoczników. Sprawdź osobno lokalne przepisy.",
+  "positive": "Wpisz liczbę większą od zera.",
+  "angleError": "Podaj kąt większy od 0° i mniejszy od 90°.",
+  "lengthError": "Długość po skosie musi być większa niż różnica wysokości.",
+  "missing": "Podaj różnicę wysokości i jeszcze jeden wymiar, aby zobaczyć wyniki.",
+  "reset": "Przywróć przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

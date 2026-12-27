@@ -5503,6 +5503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rainwater-collection-calculator",
   },
   {
+    category: "math",
+    name: "坡道长度与坡度计算器",
+    slug: "ramp-calculator",
+  },
+  {
     category: "random",
     name: "随机坐标生成器",
     slug: "random-coordinate-generator",

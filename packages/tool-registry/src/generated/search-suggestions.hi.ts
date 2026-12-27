@@ -5503,6 +5503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rainwater-collection-calculator",
   },
   {
+    category: "math",
+    name: "रैंप की लंबाई और ढलान का कैलकुलेटर",
+    slug: "ramp-calculator",
+  },
+  {
     category: "random",
     name: "रैंडम निर्देशांक जनरेटर",
     slug: "random-coordinate-generator",

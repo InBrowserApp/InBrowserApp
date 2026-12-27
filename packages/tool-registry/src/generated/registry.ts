@@ -147947,6 +147947,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "ramp-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "triangle-right",
+    tags: [
+      "ramp calculator",
+      "ramp length",
+      "wheelchair ramp slope",
+      "ramp gradient",
+      "rise and run",
+      "slope ratio",
+      "percent grade",
+      "loading ramp",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طول المنحدر وميله",
+        description:
+          "احسب المسافة الأفقية وطول سطح المنحدر من فرق الارتفاع والميل، أو أدخل المسافة الأفقية أو الطول المائل لمعرفة نسبة الميل ومئويته وزاويته.",
+      },
+      de: {
+        name: "Rampenlänge und Steigung berechnen",
+        description:
+          "Berechne aus Höhe und Steigung den Platzbedarf und die schräge Rampenlänge. Ermittle aus der waagerechten Strecke oder Rampenlänge die Steigung als Verhältnis, Prozent und Winkel.",
+      },
+      en: {
+        name: "Ramp Length and Slope Calculator",
+        description:
+          "Find the horizontal space and sloped length of a ramp from its rise and slope. Enter a measured run or length to get the slope as a ratio, percent and angle.",
+      },
+      es: {
+        name: "Calculadora de longitud y pendiente de rampas",
+        description:
+          "Calcula la distancia horizontal y la longitud inclinada a partir del desnivel y la pendiente. Con una de las dos distancias, obtén la pendiente en proporción, porcentaje y grados.",
+      },
+      fr: {
+        name: "Calcul de la longueur et de la pente d’une rampe",
+        description:
+          "Calculez l’emprise au sol et la longueur inclinée d’une rampe à partir du dénivelé et de la pente. Retrouvez la pente en rapport, en pourcentage et en degrés à partir de vos mesures.",
+      },
+      he: {
+        name: "מחשבון אורך ושיפוע של רמפה",
+        description:
+          "חשבו את המרחק האופקי ואת אורך הרמפה לפי הפרש הגובה והשיפוע. הזינו מרחק אופקי או אורך משופע כדי לקבל את השיפוע כיחס, באחוזים ובמעלות.",
+      },
+      hi: {
+        name: "रैंप की लंबाई और ढलान का कैलकुलेटर",
+        description:
+          "ऊँचाई और ढलान से रैंप के लिए ज़रूरी क्षैतिज दूरी और तिरछी लंबाई निकालें। क्षैतिज दूरी या तिरछी लंबाई मापकर ढलान का अनुपात, प्रतिशत और कोण जानें।",
+      },
+      id: {
+        name: "Kalkulator Panjang dan Kemiringan Ramp",
+        description:
+          "Hitung jarak horizontal dan panjang bidang miring dari beda tinggi dan kemiringan ramp. Gunakan jarak atau panjang terukur untuk mencari rasio, persentase, dan sudut kemiringan.",
+      },
+      it: {
+        name: "Calcolo della lunghezza e della pendenza di una rampa",
+        description:
+          "Calcola l’ingombro orizzontale e la lunghezza inclinata da dislivello e pendenza. Dalla proiezione orizzontale o dalla lunghezza ricava la pendenza in rapporto, percentuale e gradi.",
+      },
+      ja: {
+        name: "スロープの長さ・勾配計算",
+        description:
+          "段差の高さと勾配から、スロープの設置に必要な水平距離と斜面の長さを計算。実測した水平距離や斜面長から勾配比、勾配率、角度も求められます。",
+      },
+      ko: {
+        name: "경사로 길이 및 기울기 계산기",
+        description:
+          "높이 차와 기울기로 경사로 설치에 필요한 수평 거리와 경사면 길이를 계산하세요. 측정한 수평 거리나 경사면 길이를 입력하면 기울기를 비율, 백분율, 각도로 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Panjang dan Kecerunan Tanjakan",
+        description:
+          "Kira jarak mendatar dan panjang permukaan condong daripada beza ketinggian dan kecerunan. Gunakan ukuran jarak atau panjang untuk mencari nisbah, peratus dan sudut kecerunan.",
+      },
+      nl: {
+        name: "Lengte en helling van een hellingbaan berekenen",
+        description:
+          "Bereken de horizontale ruimte en schuine lengte uit het hoogteverschil en de helling. Bepaal met een gemeten afstand de helling als verhouding, percentage en hoek.",
+      },
+      no: {
+        name: "Beregn rampelengde og stigning",
+        description:
+          "Finn horisontal avstand og skrå lengde ut fra høydeforskjell og stigning. Bruk målt avstand eller rampelengde for å finne stigningsforhold, prosent og vinkel.",
+      },
+      pl: {
+        name: "Kalkulator długości i nachylenia podjazdu",
+        description:
+          "Oblicz długość pochylni w poziomie i po skosie z różnicy wysokości i nachylenia. Podaj zmierzoną długość, aby uzyskać nachylenie jako stosunek, procent i kąt.",
+      },
+      pt: {
+        name: "Calculadora de comprimento e inclinação de rampas",
+        description:
+          "Calcule a projeção horizontal e o comprimento inclinado da rampa pelo desnível e pela inclinação. Use uma das medidas para obter a inclinação em razão, porcentagem e graus.",
+      },
+      ru: {
+        name: "Калькулятор длины и уклона пандуса",
+        description:
+          "Рассчитайте горизонтальную проекцию и длину пандуса по перепаду высот и уклону. По измеренной длине или проекции узнайте уклон в виде отношения, в процентах и градусах.",
+      },
+      sv: {
+        name: "Beräkna rampens längd och lutning",
+        description:
+          "Beräkna horisontellt avstånd och rampens sneda längd utifrån höjdskillnad och lutning. Ange ett uppmätt avstånd för att få lutningen som förhållande, procent och vinkel.",
+      },
+      th: {
+        name: "เครื่องคำนวณความยาวและความลาดชันทางลาด",
+        description:
+          "คำนวณระยะแนวราบและความยาวตามทางลาดจากความต่างระดับและความลาดชัน หรือใช้ระยะที่วัดได้เพื่อหาความลาดชันเป็นอัตราส่วน เปอร์เซ็นต์ และองศา",
+      },
+      tr: {
+        name: "Rampa Uzunluğu ve Eğim Hesaplama",
+        description:
+          "Kot farkı ve eğimden yatay mesafeyi ve rampanın eğik uzunluğunu hesaplayın. Ölçülen yatay mesafe veya rampa boyuyla eğimi oran, yüzde ve açı olarak bulun.",
+      },
+      vi: {
+        name: "Tính chiều dài và độ dốc đường dốc",
+        description:
+          "Tính khoảng cách ngang và chiều dài mặt dốc từ chênh lệch độ cao và độ dốc. Dùng khoảng cách ngang hoặc chiều dài đo được để tìm tỷ lệ dốc, phần trăm và góc nghiêng.",
+      },
+      "zh-CN": {
+        name: "坡道长度与坡度计算器",
+        description:
+          "根据高差和坡度计算坡道所需的水平距离与坡面实际长度。也可输入实测水平距离或坡面长度，反算坡比、坡度百分比和倾角。",
+      },
+      "zh-TW": {
+        name: "坡道長度與坡度計算機",
+        description:
+          "依高差與坡度計算坡道所需的水平距離及坡面實際長度。也可輸入量得的水平距離或坡面長度，反推坡度比、坡度百分比與傾斜角。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "stair-calculator",
+      "right-triangle-calculator",
+      "unit-converter",
+      "roof-pitch-calculator",
+    ],
+  },
+  {
     slug: "random-coordinate-generator",
     category: "random",
     icon: "map",
@@ -349656,6 +349796,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "area-calculator",
       "roof-pitch-calculator",
       "unit-converter",
+    ],
+  },
+  "ramp-calculator": {
+    slug: "ramp-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "triangle-right",
+    tags: [
+      "ramp calculator",
+      "ramp length",
+      "wheelchair ramp slope",
+      "ramp gradient",
+      "rise and run",
+      "slope ratio",
+      "percent grade",
+      "loading ramp",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طول المنحدر وميله",
+        description:
+          "احسب المسافة الأفقية وطول سطح المنحدر من فرق الارتفاع والميل، أو أدخل المسافة الأفقية أو الطول المائل لمعرفة نسبة الميل ومئويته وزاويته.",
+      },
+      de: {
+        name: "Rampenlänge und Steigung berechnen",
+        description:
+          "Berechne aus Höhe und Steigung den Platzbedarf und die schräge Rampenlänge. Ermittle aus der waagerechten Strecke oder Rampenlänge die Steigung als Verhältnis, Prozent und Winkel.",
+      },
+      en: {
+        name: "Ramp Length and Slope Calculator",
+        description:
+          "Find the horizontal space and sloped length of a ramp from its rise and slope. Enter a measured run or length to get the slope as a ratio, percent and angle.",
+      },
+      es: {
+        name: "Calculadora de longitud y pendiente de rampas",
+        description:
+          "Calcula la distancia horizontal y la longitud inclinada a partir del desnivel y la pendiente. Con una de las dos distancias, obtén la pendiente en proporción, porcentaje y grados.",
+      },
+      fr: {
+        name: "Calcul de la longueur et de la pente d’une rampe",
+        description:
+          "Calculez l’emprise au sol et la longueur inclinée d’une rampe à partir du dénivelé et de la pente. Retrouvez la pente en rapport, en pourcentage et en degrés à partir de vos mesures.",
+      },
+      he: {
+        name: "מחשבון אורך ושיפוע של רמפה",
+        description:
+          "חשבו את המרחק האופקי ואת אורך הרמפה לפי הפרש הגובה והשיפוע. הזינו מרחק אופקי או אורך משופע כדי לקבל את השיפוע כיחס, באחוזים ובמעלות.",
+      },
+      hi: {
+        name: "रैंप की लंबाई और ढलान का कैलकुलेटर",
+        description:
+          "ऊँचाई और ढलान से रैंप के लिए ज़रूरी क्षैतिज दूरी और तिरछी लंबाई निकालें। क्षैतिज दूरी या तिरछी लंबाई मापकर ढलान का अनुपात, प्रतिशत और कोण जानें।",
+      },
+      id: {
+        name: "Kalkulator Panjang dan Kemiringan Ramp",
+        description:
+          "Hitung jarak horizontal dan panjang bidang miring dari beda tinggi dan kemiringan ramp. Gunakan jarak atau panjang terukur untuk mencari rasio, persentase, dan sudut kemiringan.",
+      },
+      it: {
+        name: "Calcolo della lunghezza e della pendenza di una rampa",
+        description:
+          "Calcola l’ingombro orizzontale e la lunghezza inclinata da dislivello e pendenza. Dalla proiezione orizzontale o dalla lunghezza ricava la pendenza in rapporto, percentuale e gradi.",
+      },
+      ja: {
+        name: "スロープの長さ・勾配計算",
+        description:
+          "段差の高さと勾配から、スロープの設置に必要な水平距離と斜面の長さを計算。実測した水平距離や斜面長から勾配比、勾配率、角度も求められます。",
+      },
+      ko: {
+        name: "경사로 길이 및 기울기 계산기",
+        description:
+          "높이 차와 기울기로 경사로 설치에 필요한 수평 거리와 경사면 길이를 계산하세요. 측정한 수평 거리나 경사면 길이를 입력하면 기울기를 비율, 백분율, 각도로 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Panjang dan Kecerunan Tanjakan",
+        description:
+          "Kira jarak mendatar dan panjang permukaan condong daripada beza ketinggian dan kecerunan. Gunakan ukuran jarak atau panjang untuk mencari nisbah, peratus dan sudut kecerunan.",
+      },
+      nl: {
+        name: "Lengte en helling van een hellingbaan berekenen",
+        description:
+          "Bereken de horizontale ruimte en schuine lengte uit het hoogteverschil en de helling. Bepaal met een gemeten afstand de helling als verhouding, percentage en hoek.",
+      },
+      no: {
+        name: "Beregn rampelengde og stigning",
+        description:
+          "Finn horisontal avstand og skrå lengde ut fra høydeforskjell og stigning. Bruk målt avstand eller rampelengde for å finne stigningsforhold, prosent og vinkel.",
+      },
+      pl: {
+        name: "Kalkulator długości i nachylenia podjazdu",
+        description:
+          "Oblicz długość pochylni w poziomie i po skosie z różnicy wysokości i nachylenia. Podaj zmierzoną długość, aby uzyskać nachylenie jako stosunek, procent i kąt.",
+      },
+      pt: {
+        name: "Calculadora de comprimento e inclinação de rampas",
+        description:
+          "Calcule a projeção horizontal e o comprimento inclinado da rampa pelo desnível e pela inclinação. Use uma das medidas para obter a inclinação em razão, porcentagem e graus.",
+      },
+      ru: {
+        name: "Калькулятор длины и уклона пандуса",
+        description:
+          "Рассчитайте горизонтальную проекцию и длину пандуса по перепаду высот и уклону. По измеренной длине или проекции узнайте уклон в виде отношения, в процентах и градусах.",
+      },
+      sv: {
+        name: "Beräkna rampens längd och lutning",
+        description:
+          "Beräkna horisontellt avstånd och rampens sneda längd utifrån höjdskillnad och lutning. Ange ett uppmätt avstånd för att få lutningen som förhållande, procent och vinkel.",
+      },
+      th: {
+        name: "เครื่องคำนวณความยาวและความลาดชันทางลาด",
+        description:
+          "คำนวณระยะแนวราบและความยาวตามทางลาดจากความต่างระดับและความลาดชัน หรือใช้ระยะที่วัดได้เพื่อหาความลาดชันเป็นอัตราส่วน เปอร์เซ็นต์ และองศา",
+      },
+      tr: {
+        name: "Rampa Uzunluğu ve Eğim Hesaplama",
+        description:
+          "Kot farkı ve eğimden yatay mesafeyi ve rampanın eğik uzunluğunu hesaplayın. Ölçülen yatay mesafe veya rampa boyuyla eğimi oran, yüzde ve açı olarak bulun.",
+      },
+      vi: {
+        name: "Tính chiều dài và độ dốc đường dốc",
+        description:
+          "Tính khoảng cách ngang và chiều dài mặt dốc từ chênh lệch độ cao và độ dốc. Dùng khoảng cách ngang hoặc chiều dài đo được để tìm tỷ lệ dốc, phần trăm và góc nghiêng.",
+      },
+      "zh-CN": {
+        name: "坡道长度与坡度计算器",
+        description:
+          "根据高差和坡度计算坡道所需的水平距离与坡面实际长度。也可输入实测水平距离或坡面长度，反算坡比、坡度百分比和倾角。",
+      },
+      "zh-TW": {
+        name: "坡道長度與坡度計算機",
+        description:
+          "依高差與坡度計算坡道所需的水平距離及坡面實際長度。也可輸入量得的水平距離或坡面長度，反推坡度比、坡度百分比與傾斜角。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "stair-calculator",
+      "right-triangle-calculator",
+      "unit-converter",
+      "roof-pitch-calculator",
     ],
   },
   "random-coordinate-generator": {

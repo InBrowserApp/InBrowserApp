@@ -1,0 +1,22 @@
+{
+  "rise": "Dislivello",
+  "known": "Misura nota",
+  "ratio": "Rapporto (1:n)",
+  "grade": "Pendenza in %",
+  "angle": "Angolo di pendenza",
+  "run": "Distanza orizzontale",
+  "length": "Lunghezza inclinata",
+  "unit": "Unità",
+  "output": "Unità del risultato",
+  "diagram": "Vista laterale della rampa",
+  "hint": "Per 1:12 inserisci 12. Ogni cm di dislivello richiede 12 cm in orizzontale.",
+  "note": "Un tratto rettilineo senza pianerottoli. Verifica a parte le norme locali.",
+  "positive": "Inserisci un numero maggiore di zero.",
+  "angleError": "Inserisci un angolo maggiore di 0° e minore di 90°.",
+  "lengthError": "La lunghezza inclinata deve superare il dislivello.",
+  "missing": "Inserisci il dislivello e un’altra misura per vedere i risultati.",
+  "reset": "Ripristina esempio",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}
