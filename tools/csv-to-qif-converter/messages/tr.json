@@ -14,5 +14,7 @@
   "duplicate": "Her alan için farklı bir sütun seçin.",
   "reserved": "Kategoriler QIF aktarım veya sınıf simgeleri içeriyor. Köşeli parantezleri, eğik çizgileri ve dikey çizgileri kaldırın veya Kategori için Yok seçin.",
   "limit": "En fazla 8 MiB boyutunda ve 50.000 veri satırı içeren bir dosya kullanın.",
-  "rows": "Düzeltilmesi gereken satırlar ({count})"
+  "rows": "Düzeltilmesi gereken satırlar ({count})",
+  "split": "Borç ve alacak sütunları",
+  "both": "Hem para çıkışı hem de para girişi sütunlarını seçin. Tek sütun için tek tutar düzenine geçin."
 }

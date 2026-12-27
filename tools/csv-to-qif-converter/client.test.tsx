@@ -4,7 +4,7 @@ import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { messagesFor } from "@tool/csv-to-ofx-converter/copy"
 import { tableFor } from "@tool/csv-to-ofx-converter/data"
 import Tool from "./client"
-import { prepare } from "./core/qif"
+import { prepare, tableError } from "./core/qif"
 import q from "./messages/en.json"
 
 vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
@@ -65,7 +65,7 @@ test("blocks skipped, misaligned and reserved fields instead of silently losing 
   screen.getByText(q.reserved)
   open("Date,Payee,Amount\n2026-01-01,Shop,1,234")
   await screen.findByText(q.width)
-  expect(download().disabled).toBe(true)
+  expect(screen.queryByText(q.download)).toBeNull()
   open("When,What,Value\n2026-01-01,Shop,4")
   await screen.findByText(m.mappingNeeded)
   change(m.date, "0")
@@ -101,5 +101,22 @@ test("bounds nonempty data rows and requires transactions", () => {
   }
   expect(prepare(statement, options)).toBeNull()
   table.entries = Array(50001).fill(["2026-04-01", "1"])
-  expect(prepare(statement, options)).toBe("limit")
+  expect(tableError(table)).toBe("limit")
+})
+
+test("requires both debit and credit mappings when a bank labels only one column conventionally", async () => {
+  const { shared: m, open } = await setup()
+  open("Date,Debit,Credit USD\n2026-01-01,10,0\n2026-01-02,0,250")
+  await screen.findByText(q.both)
+  expect(download().disabled).toBe(true)
+  change(m.in, "2")
+  fireEvent.click(download())
+  expect(await vi.mocked(downloadBlob).mock.calls[0]![0].text()).toContain(
+    "T250.00"
+  )
+  change(m.out, "-1")
+  screen.getByText(q.both)
+  open("Date,Amount\n2026-01-01,12$50")
+  await screen.findByText(q.invalid)
+  expect(download().disabled).toBe(true)
 })

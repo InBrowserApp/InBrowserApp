@@ -14,5 +14,7 @@
   "duplicate": "Pilih kolom yang berbeda untuk setiap bidang.",
   "reserved": "Kategori berisi simbol transfer atau kelas QIF. Hapus tanda kurung siku, garis miring, dan garis tegak, atau atur Kategori ke Tidak ada.",
   "limit": "Gunakan file hingga 8 MiB dengan maksimal 50.000 baris data.",
-  "rows": "Baris yang perlu diperbaiki ({count})"
+  "rows": "Baris yang perlu diperbaiki ({count})",
+  "split": "Kolom uang keluar dan masuk",
+  "both": "Pilih kolom uang keluar dan uang masuk. Jika hanya ada satu kolom, beralihlah ke tata letak jumlah tunggal."
 }

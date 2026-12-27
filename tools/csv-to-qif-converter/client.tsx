@@ -1,13 +1,13 @@
 import { useMemo, useState } from "react"
 import type { Messages as Shared } from "@tool/csv-to-ofx-converter/copy"
 import Workspace from "@tool/csv-to-ofx-converter/workspace"
-import { Field, Select } from "@tool/csv-to-ofx-converter/fields"
+import { ColumnSelect, Field, Select } from "@tool/csv-to-ofx-converter/fields"
 import {
   Preview,
   type StatementOutput,
 } from "@tool/csv-to-ofx-converter/preview"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { prepare, type Options } from "./core/qif"
+import { prepare, tableError, type Options } from "./core/qif"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 type Props = { lang: string; messages: Messages; shared: Shared }
@@ -21,6 +21,7 @@ export default function CsvToQifConverter({
     ...shared,
     description: q.payee,
     rowsSkipped: q.rows,
+    split: q.split,
     download: q.download,
     dateOrder: q.inputDate,
     readError: shared.readError + " " + q.limit,
@@ -35,9 +36,20 @@ export default function CsvToQifConverter({
         const { readCsv } = await import("@tool/csv-to-ofx-converter/csv")
         return readCsv(await file.arrayBuffer(), lang)
       }}
-      renderOutput={(statement) => (
-        <QifOutput lang={lang} messages={q} shared={m} statement={statement} />
-      )}
+      adapter={{
+        validate: (table) => {
+          const error = tableError(table)
+          return error ? q[error] : null
+        },
+        render: (statement) => (
+          <QifOutput
+            lang={lang}
+            messages={q}
+            shared={m}
+            statement={statement}
+          />
+        ),
+      }}
     />
   )
 }
@@ -94,21 +106,14 @@ function QifOutput({
             </Select>
           </Field>
           {(["memo", "category"] as const).map((key) => (
-            <Field label={q[key]} key={key}>
-              <Select
-                value={options[key]}
-                onChange={(e) =>
-                  setOptions({ ...options, [key]: Number(e.target.value) })
-                }
-              >
-                <option value={-1}>{m.none}</option>
-                {statement.table.headers.map((label, i) => (
-                  <option key={i} value={i}>
-                    {label || "#" + (i + 1)}
-                  </option>
-                ))}
-              </Select>
-            </Field>
+            <ColumnSelect
+              label={q[key]}
+              key={key}
+              headers={statement.table.headers}
+              placeholder={m.none}
+              value={options[key]}
+              onChange={(index) => setOptions({ ...options, [key]: index })}
+            />
           ))}
         </div>
         {typeof output === "string" && (
@@ -131,7 +136,9 @@ function QifOutput({
       <Preview
         m={m}
         lang={lang}
-        result={statement.result}
+        result={
+          output === "both" || output === "duplicate" ? null : statement.result
+        }
         currency=""
         blocked={!file}
         download={() => {

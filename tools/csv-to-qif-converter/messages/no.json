@@ -14,5 +14,7 @@
   "duplicate": "Velg en egen kolonne for hvert felt.",
   "reserved": "Kategoriene inneholder QIF-symboler for overføring eller klasse. Fjern hakeparenteser, skråstreker og loddrette streker, eller sett kategori til Ingen.",
   "limit": "Bruk en fil på høyst 8 MiB og 50 000 datarader.",
-  "rows": "Rader som må rettes ({count})"
+  "rows": "Rader som må rettes ({count})",
+  "split": "Kolonner for uttak og innskudd",
+  "both": "Velg både kolonnen for penger ut og kolonnen for penger inn. Bytt til oppsettet med én beløpskolonne hvis du bare har én kolonne."
 }

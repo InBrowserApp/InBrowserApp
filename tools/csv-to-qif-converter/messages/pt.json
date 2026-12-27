@@ -14,5 +14,7 @@
   "duplicate": "Escolha uma coluna diferente para cada campo.",
   "reserved": "As categorias contêm símbolos QIF de transferência ou classe. Remova colchetes, barras e barras verticais ou defina Categoria como Nenhuma.",
   "limit": "Use um arquivo de até 8 MiB e 50.000 linhas de dados.",
-  "rows": "Linhas a corrigir ({count})"
+  "rows": "Linhas a corrigir ({count})",
+  "split": "Colunas de débitos e créditos",
+  "both": "Escolha as colunas de saídas e entradas. Para usar apenas uma coluna, mude para a opção de coluna única de valores."
 }

@@ -18,6 +18,16 @@ function text(value: unknown) {
     .trim()
 }
 
+export function tableError(table: StatementOutput["table"]) {
+  let count = 0
+  for (const row of table.entries) {
+    if (!row.some((cell) => String(cell).trim())) continue
+    if (++count > 50000) return "limit"
+    if (row.length !== table.headers.length) return "width"
+  }
+  return null
+}
+
 export function prepare(
   { table, mapping, result, header }: StatementOutput,
   options: Options
@@ -33,13 +43,13 @@ export function prepare(
       : [mapping.in, mapping.out]),
   ].filter((i) => i >= 0)
   if (new Set(columns).size !== columns.length) return "duplicate"
-  let count = 0
-  for (const row of table.entries) {
-    if (!row.some((cell) => String(cell).trim())) continue
-    if (++count > 50000) return "limit"
-    if (row.length !== table.headers.length) return "width"
-    if (/[[\]/|]/.test(String(row[category]))) return "reserved"
-  }
+  if (mapping.layout === "split" && (mapping.in < 0 || mapping.out < 0))
+    return "both"
+  if (
+    category >= 0 &&
+    table.entries.some((row) => /[[\]/|]/.test(String(row[category])))
+  )
+    return "reserved"
   if (!result) return null
   if (result.skipped.length) return "invalid"
   const transactions = result.transactions

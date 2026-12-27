@@ -14,5 +14,7 @@
   "duplicate": "Pilih lajur yang berbeza untuk setiap medan.",
   "reserved": "Kategori mengandungi simbol pindahan atau kelas QIF. Buang kurungan siku, garis miring dan garis tegak, atau tetapkan Kategori kepada Tiada.",
   "limit": "Gunakan fail sehingga 8 MiB dengan maksimum 50,000 baris data.",
-  "rows": "Baris yang perlu dibetulkan ({count})"
+  "rows": "Baris yang perlu dibetulkan ({count})",
+  "split": "Lajur wang keluar dan masuk",
+  "both": "Pilih kedua-dua lajur wang keluar dan wang masuk. Jika hanya ada satu lajur, tukar kepada susun atur amaun tunggal."
 }

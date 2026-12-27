@@ -14,5 +14,7 @@
   "duplicate": "Kies voor elk veld een andere kolom.",
   "reserved": "Categorieën bevatten QIF-symbolen voor overboekingen of klassen. Verwijder vierkante haken, schuine en verticale strepen of stel Categorie in op Geen.",
   "limit": "Gebruik een bestand van maximaal 8 MiB met hoogstens 50.000 gegevensrijen.",
-  "rows": "Te corrigeren rijen ({count})"
+  "rows": "Te corrigeren rijen ({count})",
+  "split": "Kolommen voor af- en bijschrijvingen",
+  "both": "Kies zowel de kolom voor afschrijvingen als die voor bijschrijvingen. Schakel voor één kolom over naar één bedragkolom."
 }

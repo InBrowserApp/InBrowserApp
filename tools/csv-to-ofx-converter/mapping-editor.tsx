@@ -8,8 +8,8 @@ import { detectDateOrder } from "./core/date"
 import { writeOfx } from "./core/ofx"
 import type { Account } from "./core/ofx"
 import { convertRows, hasMapping } from "./core/transactions"
-import { Field, OptionalInput, Select } from "./fields"
-import { Preview, type RenderOutput } from "./preview"
+import { ColumnSelect, Field, OptionalInput, Select } from "./fields"
+import { Preview, type StatementAdapter } from "./preview"
 
 const currencies = new Set(Intl.supportedValuesOf("currency"))
 
@@ -24,7 +24,7 @@ export function MappingEditor({
   m,
   settings,
   setSettings,
-  renderOutput,
+  adapter,
 }: {
   lang: string
   m: Messages
@@ -32,7 +32,7 @@ export function MappingEditor({
   date1904?: boolean
   header: number
   table: ReturnType<typeof tableFor>
-  renderOutput?: RenderOutput
+  adapter?: StatementAdapter
   settings: Settings
   setSettings: (settings: Settings) => void
 }) {
@@ -76,21 +76,13 @@ export function MappingEditor({
       ? m.invalidBalance
       : ""
   const column = (key: keyof Omit<Mapping, "layout">, optional = false) => (
-    <Field label={m[key]}>
-      <Select
-        value={mapping[key]}
-        onChange={(event) =>
-          setMapping({ ...mapping, [key]: Number(event.target.value) })
-        }
-      >
-        <option value={-1}>{optional ? m.none : m.select}</option>
-        {table.headers.map((label, index) => (
-          <option key={index} value={index}>
-            {label || "#" + (index + 1)}
-          </option>
-        ))}
-      </Select>
-    </Field>
+    <ColumnSelect
+      label={m[key]}
+      headers={table.headers}
+      placeholder={optional ? m.none : m.select}
+      value={mapping[key]}
+      onChange={(index) => setMapping({ ...mapping, [key]: index })}
+    />
   )
   const update = <K extends keyof Settings>(key: K, value: Settings[K]) =>
     setSettings({ ...settings, [key]: value })
@@ -134,8 +126,8 @@ export function MappingEditor({
             column("amount")
           ) : (
             <div className="grid grid-cols-2 gap-3 sm:col-span-2 xl:col-span-1">
-              {column("out", true)}
-              {column("in", true)}
+              {column("out", !adapter)}
+              {column("in", !adapter)}
             </div>
           )}
           <Field label={m.dateOrder}>
@@ -170,7 +162,7 @@ export function MappingEditor({
               {m.flip}
             </label>
           )}
-          {!renderOutput && (
+          {!adapter && (
             <OptionalInput
               label={m.currency}
               value={settings.currency}
@@ -183,7 +175,7 @@ export function MappingEditor({
             />
           )}
         </div>
-        {!renderOutput && (
+        {!adapter && (
           <details className="group border-t pt-3">
             <summary className="flex cursor-pointer list-none items-center gap-1.5 text-sm font-medium [&::-webkit-details-marker]:hidden">
               {m.account}
@@ -231,14 +223,14 @@ export function MappingEditor({
             </div>
           </details>
         )}
-        {!renderOutput && accountError && (
+        {!adapter && accountError && (
           <p role="status" className="text-sm text-destructive">
             {accountError}
           </p>
         )}
       </section>
-      {renderOutput ? (
-        renderOutput({ name, header, table, mapping, result })
+      {adapter ? (
+        adapter.render({ name, header, table, mapping, result })
       ) : (
         <Preview
           m={m}

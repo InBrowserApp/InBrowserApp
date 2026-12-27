@@ -14,5 +14,7 @@
   "duplicate": "Scegli una colonna diversa per ogni campo.",
   "reserved": "Le categorie contengono simboli QIF per trasferimenti o classi. Rimuovi parentesi quadre, barre oblique e barre verticali oppure imposta Categoria su Nessuna.",
   "limit": "Usa un file di massimo 8 MiB e 50.000 righe di dati.",
-  "rows": "Righe da correggere ({count})"
+  "rows": "Righe da correggere ({count})",
+  "split": "Colonne addebiti e accrediti",
+  "both": "Scegli sia la colonna delle uscite sia quella delle entrate. Se hai una sola colonna, passa alla colonna unica degli importi."
 }

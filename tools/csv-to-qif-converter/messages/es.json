@@ -14,5 +14,7 @@
   "duplicate": "Elige una columna distinta para cada campo.",
   "reserved": "Las categorías contienen símbolos QIF de transferencia o clase. Elimina corchetes, barras y barras verticales, o selecciona Ninguna en Categoría.",
   "limit": "Usa un archivo de hasta 8 MiB y 50.000 filas de datos.",
-  "rows": "Filas que corregir ({count})"
+  "rows": "Filas que corregir ({count})",
+  "split": "Columnas de cargos y abonos",
+  "both": "Elige tanto la columna de salidas como la de entradas. Si solo tienes una columna, cambia a una columna de importes."
 }

@@ -6,7 +6,7 @@ import {
   List,
   TriangleAlert,
 } from "@workspace/ui/icons"
-import type { ReactNode } from "react"
+import { useState, type ReactNode } from "react"
 import type { Mapping, tableFor } from "./core/data"
 import type { Messages } from "./copy"
 import { formatAmount } from "./core/amount"
@@ -19,7 +19,10 @@ export type StatementOutput = {
   mapping: Mapping
   result: ReturnType<typeof convertRows> | null
 }
-export type RenderOutput = (statement: StatementOutput) => ReactNode
+export type StatementAdapter = {
+  validate: (table: StatementOutput["table"]) => string | null
+  render: (statement: StatementOutput) => ReactNode
+}
 
 const previewSize = 12
 
@@ -38,6 +41,7 @@ export function Preview({
   download: () => void
   blocked: boolean
 }) {
+  const [showRows, setShowRows] = useState(false)
   const count = new Intl.NumberFormat(lang)
   const dateFormat = new Intl.DateTimeFormat(lang, {
     dateStyle: "medium",
@@ -163,7 +167,10 @@ export function Preview({
         </p>
       )}
       {result && result.skipped.length > 0 && (
-        <details className="rounded-lg border px-3 py-2 text-sm">
+        <details
+          onToggle={(e) => setShowRows(e.currentTarget.open)}
+          className="rounded-lg border px-3 py-2 text-sm"
+        >
           <summary className="cursor-pointer font-medium">
             <TriangleAlert
               aria-hidden="true"
@@ -174,13 +181,18 @@ export function Preview({
               count.format(result.skipped.length)
             )}
           </summary>
-          <ul className="mt-2 max-h-40 space-y-1 overflow-auto text-muted-foreground">
-            {result.skipped.map(({ row, reason }) => (
-              <li key={row}>
-                {m.row.replace("{number}", count.format(row))} · {m[reason]}
-              </li>
-            ))}
-          </ul>
+          {showRows && (
+            <p className="mt-2 max-h-40 overflow-auto whitespace-pre-line text-muted-foreground">
+              {result.skipped
+                .map(
+                  ({ row, reason }) =>
+                    m.row.replace("{number}", count.format(row)) +
+                    " · " +
+                    m[reason]
+                )
+                .join("\n")}
+            </p>
+          )}
         </details>
       )}
       <div className="flex justify-end">

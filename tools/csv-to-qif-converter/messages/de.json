@@ -14,5 +14,7 @@
   "duplicate": "Wähle für jedes Feld eine andere Spalte.",
   "reserved": "Kategorien enthalten QIF-Symbole für Umbuchungen oder Klassen. Entferne Klammern, Schrägstriche und senkrechte Striche oder setze Kategorie auf Keine.",
   "limit": "Verwende eine Datei mit höchstens 8 MiB und 50.000 Datenzeilen.",
-  "rows": "Zu korrigierende Zeilen ({count})"
+  "rows": "Zu korrigierende Zeilen ({count})",
+  "split": "Soll- und Habenspalten",
+  "both": "Wähle sowohl die Spalte für Geldausgänge als auch die für Geldeingänge. Für nur eine Spalte wechsle zur einzelnen Betragsspalte."
 }

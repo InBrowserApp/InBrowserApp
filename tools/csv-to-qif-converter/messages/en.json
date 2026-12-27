@@ -14,5 +14,7 @@
   "duplicate": "Choose a different column for each field.",
   "reserved": "Categories contain QIF transfer or class symbols. Remove brackets, slashes and vertical bars, or set Category to None.",
   "limit": "Use a file up to 8 MiB with at most 50,000 data rows.",
-  "rows": "Rows to fix ({count})"
+  "rows": "Rows to fix ({count})",
+  "split": "Debit and credit columns",
+  "both": "Choose both money out and money in columns. For just one column, switch to the single amount layout."
 }

@@ -28,7 +28,7 @@ export function Select({ children, ...props }: ComponentProps<"select">) {
       </select>
       <ChevronDown
         aria-hidden="true"
-        className="pointer-events-none absolute inset-e-2.5 top-1/2 size-4 -translate-y-1/2 text-muted-foreground"
+        className="inset-e-2.5 pointer-events-none absolute top-1/2 size-4 -translate-y-1/2 text-muted-foreground"
       />
     </span>
   )
@@ -41,6 +41,36 @@ export function OptionalInput({
   return (
     <Field label={label}>
       <Input dir="ltr" {...props} />
+    </Field>
+  )
+}
+
+export function ColumnSelect({
+  label,
+  headers,
+  placeholder,
+  value,
+  onChange,
+}: {
+  label: string
+  headers: string[]
+  placeholder: string
+  value: number
+  onChange: (index: number) => void
+}) {
+  return (
+    <Field label={label}>
+      <Select
+        value={value}
+        onChange={(event) => onChange(Number(event.target.value))}
+      >
+        <option value={-1}>{placeholder}</option>
+        {headers.map((name, i) => (
+          <option key={i} value={i}>
+            {name || "#" + (i + 1)}
+          </option>
+        ))}
+      </Select>
     </Field>
   )
 }

@@ -14,5 +14,7 @@
   "duplicate": "Choisissez une colonne différente pour chaque champ.",
   "reserved": "Des catégories contiennent des symboles QIF de transfert ou de classe. Supprimez les crochets, barres obliques et barres verticales, ou réglez Catégorie sur Aucune.",
   "limit": "Utilisez un fichier de 8 Mio maximum contenant au plus 50 000 lignes de données.",
-  "rows": "Lignes à corriger ({count})"
+  "rows": "Lignes à corriger ({count})",
+  "split": "Débit et crédit séparés",
+  "both": "Choisissez les colonnes des sorties et des entrées. Pour une seule colonne, choisissez une colonne de montants unique."
 }

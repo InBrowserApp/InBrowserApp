@@ -14,5 +14,7 @@
   "duplicate": "Wybierz inną kolumnę dla każdego pola.",
   "reserved": "Kategorie zawierają symbole transferu lub klasy QIF. Usuń nawiasy kwadratowe, ukośniki i pionowe kreski albo ustaw kategorię na Brak.",
   "limit": "Użyj pliku do 8 MiB, zawierającego najwyżej 50 000 wierszy danych.",
-  "rows": "Wiersze do poprawy ({count})"
+  "rows": "Wiersze do poprawy ({count})",
+  "split": "Kolumny wydatków i wpływów",
+  "both": "Wybierz obie kolumny: wydatków i wpływów. Jeśli masz tylko jedną kolumnę, wybierz układ z jedną kolumną kwot."
 }
