@@ -10766,6 +10766,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "baseball-pitching-stats-calculator",
+    language: "ar",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "de",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "en",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "es",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "fr",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "he",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "hi",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "id",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "it",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "ja",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "ko",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "ms",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "nl",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "no",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "pl",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "pt",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "ru",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "sv",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "th",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "tr",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "vi",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "baseball-pitching-stats-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "basic-auth-decoder",
     language: "ar",
   },

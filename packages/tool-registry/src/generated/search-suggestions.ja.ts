@@ -588,6 +588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "baseball-batting-stats-calculator",
   },
   {
+    category: "games",
+    name: "野球投手成績計算機",
+    slug: "baseball-pitching-stats-calculator",
+  },
+  {
     category: "web",
     name: "Basic Auth デコーダー",
     slug: "basic-auth-decoder",

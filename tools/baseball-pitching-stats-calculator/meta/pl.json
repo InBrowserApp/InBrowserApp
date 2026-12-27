@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator statystyk miotacza",
+  "description": "Oblicz ERA, WHIP, K/9 i inne statystyki miotacza na podstawie protokołu meczu baseballowego lub softballowego. Wpisz niepełne inningi, np. 5.2, i wybierz podstawę ERA wynoszącą 9, 7 lub 6 inningów."
+}

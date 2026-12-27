@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for pitchingstatistikk i baseball",
+  "description": "Beregn ERA, WHIP, K/9 og annen pitchingstatistikk fra kampskjemaet i baseball eller softball. Oppgi deler av innings som 5.2 og velg 9, 7 eller 6 innings som grunnlag for ERA."
+}
