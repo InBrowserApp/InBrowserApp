@@ -5573,6 +5573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rowing-pace-calculator",
   },
   {
+    category: "science",
+    name: "Калькулятор скорости по оборотам",
+    slug: "rpm-to-speed-calculator",
+  },
+  {
     category: "time",
     name: "Проверка RRULE",
     slug: "rrule-tester",

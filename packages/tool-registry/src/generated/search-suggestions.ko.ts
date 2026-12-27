@@ -5573,6 +5573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rowing-pace-calculator",
   },
   {
+    category: "science",
+    name: "엔진 회전수·속도 계산기",
+    slug: "rpm-to-speed-calculator",
+  },
+  {
     category: "time",
     name: "RRULE 테스터",
     slug: "rrule-tester",

@@ -5573,6 +5573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rowing-pace-calculator",
   },
   {
+    category: "science",
+    name: "Snelheid uit toerental berekenen",
+    slug: "rpm-to-speed-calculator",
+  },
+  {
     category: "time",
     name: "RRULE-tester",
     slug: "rrule-tester",

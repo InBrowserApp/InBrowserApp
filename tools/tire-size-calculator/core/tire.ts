@@ -18,7 +18,7 @@ const dimensions = [
 ] as const
 const D = Decimal.clone({ precision: 48 })
 const pi = D.acos(-1)
-function tire(text: string) {
+export function tire(text: string) {
   const code = normalizeDigits(text).replace(/[०-९๐-๙]/g, (d) =>
     String("०१२३४५६७८९๐๑๒๓๔๕๖๗๘๙".indexOf(d) % 10)
   )

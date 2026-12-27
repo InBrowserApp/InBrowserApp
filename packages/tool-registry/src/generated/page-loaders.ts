@@ -1422,6 +1422,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/rotating-shift-schedule-generator/page"),
   "rounding-calculator": () => import("@tool/rounding-calculator/page"),
   "rowing-pace-calculator": () => import("@tool/rowing-pace-calculator/page"),
+  "rpm-to-speed-calculator": () => import("@tool/rpm-to-speed-calculator/page"),
   "rrule-tester": () => import("@tool/rrule-tester/page"),
   "rtf-to-docx-converter": () => import("@tool/rtf-to-docx-converter/page"),
   "rtf-to-pdf-converter": () => import("@tool/rtf-to-pdf-converter/page"),

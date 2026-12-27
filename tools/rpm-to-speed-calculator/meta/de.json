@@ -1,0 +1,4 @@
+{
+  "name": "Drehzahl-Geschwindigkeitsrechner",
+  "description": "Vergleiche Geschwindigkeit in km/h und mph bei einer Motordrehzahl oder berechne die Reisedrehzahl je Gang aus Reifengröße, Gangübersetzungen und Achsübersetzung."
+}

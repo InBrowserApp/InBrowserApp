@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de vitesse selon le régime moteur",
+  "description": "Comparez la vitesse en km/h et en mph à un régime donné, ou calculez le régime à vitesse constante pour chaque rapport selon les pneus et la transmission."
+}
