@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de bordes para quilts",
+  "description": "Planifica bordes de esquinas rectas desde el centro del quilt hacia fuera. Calcula el ancho de las tiras y la tela necesaria y descarga la lista de cortes por pares con márgenes de costura."
+}

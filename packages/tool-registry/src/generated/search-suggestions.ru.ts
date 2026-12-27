@@ -5668,6 +5668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-binding-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор каймы для квилта",
+    slug: "quilt-border-calculator",
+  },
+  {
     category: "image",
     name: "Конструктор раскладки лоскутного одеяла",
     slug: "quilt-layout-designer",

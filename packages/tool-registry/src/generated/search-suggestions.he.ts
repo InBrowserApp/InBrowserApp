@@ -5668,6 +5668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-binding-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון מסגרות לשמיכת טלאים",
+    slug: "quilt-border-calculator",
+  },
+  {
     category: "image",
     name: "כלי לתכנון פריסת שמיכת טלאים",
     slug: "quilt-layout-designer",

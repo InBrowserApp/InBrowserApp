@@ -104238,6 +104238,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "quilt-border-calculator",
+    language: "ar",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "de",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "en",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "es",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "fr",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "he",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "hi",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "id",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "it",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "ja",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "ko",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "ms",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "nl",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "no",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "pl",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "pt",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "ru",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "sv",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "th",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "tr",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "vi",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "quilt-border-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "quilt-layout-designer",
     language: "ar",
   },

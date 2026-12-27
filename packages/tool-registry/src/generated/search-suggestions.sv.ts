@@ -5668,6 +5668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-binding-calculator",
   },
   {
+    category: "math",
+    name: "Beräkna bårder till en quilt",
+    slug: "quilt-border-calculator",
+  },
+  {
     category: "image",
     name: "Quiltplanerare",
     slug: "quilt-layout-designer",

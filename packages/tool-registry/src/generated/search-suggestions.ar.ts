@@ -5668,6 +5668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-binding-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة إطارات اللحاف المرقّع",
+    slug: "quilt-border-calculator",
+  },
+  {
     category: "image",
     name: "أداة تصميم مخطط لحاف الباتشورك",
     slug: "quilt-layout-designer",

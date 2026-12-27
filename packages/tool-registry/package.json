@@ -1140,6 +1140,7 @@
     "@tool/query-string-to-json": "workspace:*",
     "@tool/quilt-backing-calculator": "workspace:*",
     "@tool/quilt-binding-calculator": "workspace:*",
+    "@tool/quilt-border-calculator": "workspace:*",
     "@tool/quilt-layout-designer": "workspace:*",
     "@tool/quote-image-maker": "workspace:*",
     "@tool/race-time-predictor": "workspace:*",

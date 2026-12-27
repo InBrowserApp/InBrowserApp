@@ -5668,6 +5668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-binding-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Bingkai Quilt",
+    slug: "quilt-border-calculator",
+  },
+  {
     category: "image",
     name: "Perancang Tata Letak Selimut Perca",
     slug: "quilt-layout-designer",

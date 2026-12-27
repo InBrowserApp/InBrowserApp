@@ -5668,6 +5668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-binding-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณผ้ากรอบควิลต์",
+    slug: "quilt-border-calculator",
+  },
+  {
     category: "image",
     name: "ออกแบบลายผ้าควิลต์แบบผ้าต่อ",
     slug: "quilt-layout-designer",

@@ -5668,6 +5668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-binding-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Bingkai Kuilt",
+    slug: "quilt-border-calculator",
+  },
+  {
     category: "image",
     name: "Pereka Susun Atur Kuilt Tampal Cantum",
     slug: "quilt-layout-designer",

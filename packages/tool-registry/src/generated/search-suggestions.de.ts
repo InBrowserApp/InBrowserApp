@@ -5668,6 +5668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-binding-calculator",
   },
   {
+    category: "math",
+    name: "Quiltumrandung berechnen",
+    slug: "quilt-border-calculator",
+  },
+  {
     category: "image",
     name: "Quilt-Layout-Designer",
     slug: "quilt-layout-designer",

@@ -5668,6 +5668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-binding-calculator",
   },
   {
+    category: "math",
+    name: "퀼트 보더 계산기",
+    slug: "quilt-border-calculator",
+  },
+  {
     category: "image",
     name: "퀼트 배치 디자이너",
     slug: "quilt-layout-designer",
