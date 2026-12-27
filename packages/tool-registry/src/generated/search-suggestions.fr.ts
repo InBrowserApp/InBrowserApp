@@ -703,6 +703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "diagram",
+    name: "Créer un graphique de Bland–Altman",
+    slug: "bland-altman-plot-maker",
+  },
+  {
     category: "music",
     name: "Grilles d’accords et manches de guitare vierges",
     slug: "blank-guitar-diagrams",

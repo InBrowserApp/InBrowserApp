@@ -703,6 +703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "diagram",
+    name: "Vẽ biểu đồ Bland–Altman",
+    slug: "bland-altman-plot-maker",
+  },
+  {
     category: "music",
     name: "Mẫu sơ đồ hợp âm và cần đàn guitar để trống",
     slug: "blank-guitar-diagrams",

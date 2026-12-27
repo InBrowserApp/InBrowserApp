@@ -1,0 +1,4 @@
+{
+  "name": "Pembuat Plot Bland–Altman",
+  "description": "Tempel pasangan hasil pengukuran untuk memplot selisih terhadap rata-rata. Hitung bias dan batas kesepakatan 95%, cari pasangan di luar batas, lalu ekspor PNG, SVG, atau CSV."
+}

@@ -703,6 +703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "diagram",
+    name: "Pembuat Plot Bland–Altman",
+    slug: "bland-altman-plot-maker",
+  },
+  {
     category: "music",
     name: "Diagram Kunci Gitar dan Fretboard Kosong",
     slug: "blank-guitar-diagrams",

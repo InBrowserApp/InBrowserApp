@@ -703,6 +703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "diagram",
+    name: "יצירת תרשים בלנד–אלטמן",
+    slug: "bland-altman-plot-maker",
+  },
+  {
     category: "music",
     name: "תרשימי אקורדים וצוואר גיטרה ריקים להדפסה",
     slug: "blank-guitar-diagrams",

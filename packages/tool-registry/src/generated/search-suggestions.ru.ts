@@ -703,6 +703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "diagram",
+    name: "Построение графика Бланда — Альтмана",
+    slug: "bland-altman-plot-maker",
+  },
+  {
     category: "music",
     name: "Пустые схемы аккордов и грифа гитары",
     slug: "blank-guitar-diagrams",

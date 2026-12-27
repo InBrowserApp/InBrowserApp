@@ -18298,6 +18298,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "bland-altman-plot-maker",
+    category: "diagram",
+    secondaryCategories: ["math", "spreadsheet"],
+    icon: "chart-scatter",
+    tags: [
+      "Bland-Altman plot",
+      "limits of agreement",
+      "mean difference plot",
+      "Tukey mean-difference plot",
+      "method comparison",
+      "paired measurements",
+      "measurement bias",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء مخطط بلاند–ألتمان",
+        description:
+          "الصق أزواج القياسات لرسم الفروق مقابل المتوسطات. احسب التحيّز وحدود التوافق 95%، وحدّد الأزواج خارج الحدود ونزّل النتائج بصيغة PNG أو SVG أو CSV.",
+      },
+      de: {
+        name: "Bland–Altman-Diagramm erstellen",
+        description:
+          "Vergleiche zwei Messmethoden anhand gepaarter Messwerte. Berechne Bias und 95-%-Übereinstimmungsgrenzen, finde Punkte außerhalb der Grenzen und exportiere PNG, SVG oder CSV.",
+      },
+      en: {
+        name: "Bland–Altman Plot Maker",
+        description:
+          "Paste paired measurements to plot differences against means. Calculate bias and 95% limits of agreement, find pairs outside the limits and export PNG, SVG or CSV.",
+      },
+      es: {
+        name: "Crear un gráfico de Bland–Altman",
+        description:
+          "Representa las diferencias frente a las medias de mediciones pareadas. Calcula el sesgo y los límites de concordancia del 95 %, identifica los pares fuera de los límites y exporta en PNG, SVG o CSV.",
+      },
+      fr: {
+        name: "Créer un graphique de Bland–Altman",
+        description:
+          "Tracez les différences en fonction des moyennes de mesures appariées. Calculez le biais et les limites d’accord à 95 %, repérez les points hors limites et exportez en PNG, SVG ou CSV.",
+      },
+      he: {
+        name: "יצירת תרשים בלנד–אלטמן",
+        description:
+          "הדביקו זוגות מדידות להצגת ההפרשים מול הממוצעים. חשבו את ההטיה ואת גבולות ההסכמה של 95%, אתרו זוגות מחוץ לגבולות והורידו קובץ PNG, SVG או CSV.",
+      },
+      hi: {
+        name: "ब्लैंड–ऑल्टमैन प्लॉट मेकर",
+        description:
+          "मापों के जोड़े पेस्ट करके औसत और अंतर का ग्राफ़ बनाएँ। बायस और सहमति की 95% सीमाएँ निकालें, सीमा से बाहर के जोड़े देखें और PNG, SVG या CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Plot Bland–Altman",
+        description:
+          "Tempel pasangan hasil pengukuran untuk memplot selisih terhadap rata-rata. Hitung bias dan batas kesepakatan 95%, cari pasangan di luar batas, lalu ekspor PNG, SVG, atau CSV.",
+      },
+      it: {
+        name: "Crea un grafico di Bland–Altman",
+        description:
+          "Rappresenta le differenze in funzione delle medie di misure appaiate. Calcola il bias e i limiti di concordanza al 95%, trova le coppie fuori dai limiti ed esporta in PNG, SVG o CSV.",
+      },
+      ja: {
+        name: "Bland–Altmanプロット作成ツール",
+        description:
+          "対になった測定値を貼り付け、平均と差の散布図を作成。バイアスと95%一致限界を求め、限界外のペアを確認してPNG・SVG・CSVで保存できます。",
+      },
+      ko: {
+        name: "Bland–Altman 그래프 만들기",
+        description:
+          "짝지은 측정값을 붙여넣어 평균과 차이의 산점도를 그리세요. 편향과 95% 일치한계를 계산하고 한계를 벗어난 쌍을 확인한 뒤 PNG, SVG 또는 CSV로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Plot Bland–Altman",
+        description:
+          "Tampal bacaan berpasangan untuk memplot beza melawan min. Kira bias dan had persetujuan 95%, kenal pasti pasangan di luar had dan eksport PNG, SVG atau CSV.",
+      },
+      nl: {
+        name: "Bland–Altman-plot maken",
+        description:
+          "Zet de verschillen tussen gepaarde metingen uit tegen de gemiddelden. Bereken de bias en de 95%-overeenstemmingsgrenzen, vind paren buiten de grenzen en exporteer als PNG, SVG of CSV.",
+      },
+      no: {
+        name: "Lag et Bland–Altman-plott",
+        description:
+          "Plott differansene mot gjennomsnittene for parvise målinger. Beregn gjennomsnittlig differanse og 95 % samsvarsgrenser, finn par utenfor grensene og eksporter som PNG, SVG eller CSV.",
+      },
+      pl: {
+        name: "Kreator wykresów Blanda–Altmana",
+        description:
+          "Wklej pary pomiarów i wykreśl różnice względem średnich. Oblicz obciążenie i 95% granice zgodności, znajdź pary poza granicami i pobierz PNG, SVG lub CSV.",
+      },
+      pt: {
+        name: "Gerador de gráfico de Bland–Altman",
+        description:
+          "Compare as diferenças e as médias de medidas pareadas. Calcule o viés e os limites de concordância de 95%, identifique pares fora dos limites e exporte em PNG, SVG ou CSV.",
+      },
+      ru: {
+        name: "Построение графика Бланда — Альтмана",
+        description:
+          "Постройте график разностей парных измерений по их средним. Рассчитайте смещение и 95%-е пределы согласия, найдите пары за пределами и скачайте PNG, SVG или CSV.",
+      },
+      sv: {
+        name: "Skapa ett Bland–Altman-diagram",
+        description:
+          "Visa skillnaderna mellan parade mätvärden mot parens medelvärden. Beräkna bias och 95 % överensstämmelsegränser, hitta par utanför gränserna och exportera som PNG, SVG eller CSV.",
+      },
+      th: {
+        name: "เครื่องมือสร้างกราฟ Bland–Altman",
+        description:
+          "วางผลการวัดเป็นคู่เพื่อพล็อตผลต่างเทียบกับค่าเฉลี่ย คำนวณค่าอคติและขีดจำกัดความสอดคล้อง 95% ตรวจหาคู่ที่อยู่นอกขีดจำกัด แล้วส่งออกเป็น PNG, SVG หรือ CSV",
+      },
+      tr: {
+        name: "Bland–Altman grafiği oluşturucu",
+        description:
+          "Eşleştirilmiş ölçümleri yapıştırıp farkları ortalamalara karşı çizin. Yanlılığı ve %95 uyum sınırlarını hesaplayın, sınır dışındaki çiftleri bulun ve PNG, SVG veya CSV indirin.",
+      },
+      vi: {
+        name: "Vẽ biểu đồ Bland–Altman",
+        description:
+          "Dán các cặp số đo để vẽ biểu đồ chênh lệch theo trung bình. Tính độ chệch và giới hạn đồng thuận 95%, tìm các cặp ngoài giới hạn rồi xuất PNG, SVG hoặc CSV.",
+      },
+      "zh-CN": {
+        name: "Bland–Altman 一致性图生成器",
+        description:
+          "粘贴配对测量数据，绘制差值与均值的散点图。计算偏倚和 95% 一致性界限，找出超出界限的数据对，导出 PNG、SVG 或 CSV。",
+      },
+      "zh-TW": {
+        name: "Bland–Altman 一致性圖產生器",
+        description:
+          "貼上成對測量值，繪製差值與平均值的散佈圖。計算偏差與 95% 一致性界限，找出超出界限的資料對，匯出 PNG、SVG 或 CSV。",
+      },
+    },
+  },
+  {
     slug: "blank-guitar-diagrams",
     category: "music",
     secondaryCategories: ["pdf"],

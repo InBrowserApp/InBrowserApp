@@ -1,0 +1,4 @@
+{
+  "name": "Crea un grafico di Bland–Altman",
+  "description": "Rappresenta le differenze in funzione delle medie di misure appaiate. Calcola il bias e i limiti di concordanza al 95%, trova le coppie fuori dai limiti ed esporta in PNG, SVG o CSV."
+}

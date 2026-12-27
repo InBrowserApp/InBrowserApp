@@ -1,0 +1,4 @@
+{
+  "name": "Kreator wykresów Blanda–Altmana",
+  "description": "Wklej pary pomiarów i wykreśl różnice względem średnich. Oblicz obciążenie i 95% granice zgodności, znajdź pary poza granicami i pobierz PNG, SVG lub CSV."
+}

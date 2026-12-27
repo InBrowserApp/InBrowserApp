@@ -1,0 +1,4 @@
+{
+  "name": "Bland–Altman-Diagramm erstellen",
+  "description": "Vergleiche zwei Messmethoden anhand gepaarter Messwerte. Berechne Bias und 95-%-Übereinstimmungsgrenzen, finde Punkte außerhalb der Grenzen und exportiere PNG, SVG oder CSV."
+}

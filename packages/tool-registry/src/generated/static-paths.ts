@@ -12882,6 +12882,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bland-altman-plot-maker",
+    language: "ar",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "de",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "en",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "es",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "fr",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "he",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "hi",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "id",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "it",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "ja",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "ko",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "ms",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "nl",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "no",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "pl",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "pt",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "ru",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "sv",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "th",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "tr",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "vi",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "bland-altman-plot-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "blank-guitar-diagrams",
     language: "ar",
   },

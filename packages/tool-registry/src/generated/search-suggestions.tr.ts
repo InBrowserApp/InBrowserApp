@@ -703,6 +703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "diagram",
+    name: "Bland–Altman grafiği oluşturucu",
+    slug: "bland-altman-plot-maker",
+  },
+  {
     category: "music",
     name: "Boş gitar akor ve klavye şemaları",
     slug: "blank-guitar-diagrams",

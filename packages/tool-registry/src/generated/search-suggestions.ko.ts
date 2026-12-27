@@ -703,6 +703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "diagram",
+    name: "Bland–Altman 그래프 만들기",
+    slug: "bland-altman-plot-maker",
+  },
+  {
     category: "music",
     name: "빈 기타 코드표와 지판 그림",
     slug: "blank-guitar-diagrams",

@@ -1,0 +1,4 @@
+{
+  "name": "Bland–Altman grafiği oluşturucu",
+  "description": "Eşleştirilmiş ölçümleri yapıştırıp farkları ortalamalara karşı çizin. Yanlılığı ve %95 uyum sınırlarını hesaplayın, sınır dışındaki çiftleri bulun ve PNG, SVG veya CSV indirin."
+}

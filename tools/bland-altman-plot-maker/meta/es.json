@@ -1,0 +1,4 @@
+{
+  "name": "Crear un gráfico de Bland–Altman",
+  "description": "Representa las diferencias frente a las medias de mediciones pareadas. Calcula el sesgo y los límites de concordancia del 95 %, identifica los pares fuera de los límites y exporta en PNG, SVG o CSV."
+}
