@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Beregn kostnad per ny kunde",
+    slug: "customer-acquisition-cost-calculator",
+  },
+  {
+    category: "finance",
     name: "Beregn kundefrafall",
     slug: "customer-churn-rate-calculator",
   },

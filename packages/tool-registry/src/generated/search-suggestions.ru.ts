@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Калькулятор стоимости привлечения клиента",
+    slug: "customer-acquisition-cost-calculator",
+  },
+  {
+    category: "finance",
     name: "Калькулятор оттока клиентов",
     slug: "customer-churn-rate-calculator",
   },

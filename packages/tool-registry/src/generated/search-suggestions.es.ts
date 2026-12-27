@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de coste de adquisición de clientes",
+    slug: "customer-acquisition-cost-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de tasa de abandono de clientes",
     slug: "customer-churn-rate-calculator",
   },

@@ -43401,6 +43401,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "customer-acquisition-cost-calculator",
+    category: "finance",
+    icon: "users-round",
+    tags: [
+      "CAC",
+      "customer acquisition cost",
+      "CAC payback period",
+      "sales and marketing",
+      "SaaS",
+      "new MRR",
+      "gross profit",
+      "cost per customer",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تكلفة اكتساب العميل",
+        description:
+          "احسب تكلفة اكتساب العميل من تكاليف المبيعات والتسويق وعدد العملاء الجدد المدفوعين. استخدم الإيرادات الشهرية المتكررة الجديدة وهامش الربح الإجمالي لتقدير فترة استرداد التكلفة.",
+      },
+      de: {
+        name: "CAC-Rechner",
+        description:
+          "Berechne die Kosten pro Neukunde aus den Ausgaben für Vertrieb und Marketing. Schätze mit dem neuen monatlichen Umsatz und der Bruttomarge, wann sich die Kosten amortisieren.",
+      },
+      en: {
+        name: "Customer Acquisition Cost Calculator",
+        description:
+          "Calculate CAC from sales and marketing costs and new paying customers. Use new monthly recurring revenue and gross margin to estimate the CAC payback period.",
+      },
+      es: {
+        name: "Calculadora de coste de adquisición de clientes",
+        description:
+          "Calcula el CAC con los costes de ventas y marketing y los nuevos clientes de pago. Estima el plazo de recuperación con los nuevos ingresos recurrentes mensuales y el margen bruto.",
+      },
+      fr: {
+        name: "Calculateur de coût d’acquisition client",
+        description:
+          "Calculez le CAC à partir des coûts commerciaux et marketing et du nombre de nouveaux clients payants. Estimez son délai de récupération avec le revenu mensuel récurrent et la marge brute.",
+      },
+      he: {
+        name: "מחשבון עלות רכישת לקוח",
+        description:
+          "חשבו את עלות רכישת הלקוח לפי הוצאות מכירה ושיווק ומספר הלקוחות המשלמים החדשים. השתמשו בהכנסה החודשית החוזרת החדשה ובשיעור הרווח הגולמי להערכת תקופת ההחזר.",
+      },
+      hi: {
+        name: "ग्राहक प्राप्ति लागत कैलकुलेटर",
+        description:
+          "बिक्री और मार्केटिंग खर्च तथा नए भुगतान करने वाले ग्राहकों से CAC निकालें। CAC की लागत वसूली अवधि का अनुमान लगाने के लिए नई मासिक आवर्ती आय और सकल मार्जिन का उपयोग करें।",
+      },
+      id: {
+        name: "Kalkulator Biaya Akuisisi Pelanggan",
+        description:
+          "Hitung CAC dari biaya penjualan dan pemasaran serta jumlah pelanggan baru yang membayar. Gunakan pendapatan berulang bulanan baru dan margin kotor untuk memperkirakan periode balik modal CAC.",
+      },
+      it: {
+        name: "Calcolatore del costo di acquisizione clienti",
+        description:
+          "Calcola il CAC dai costi di vendita e marketing e dai nuovi clienti paganti. Stima il tempo di recupero con i nuovi ricavi mensili ricorrenti e il margine lordo.",
+      },
+      ja: {
+        name: "顧客獲得単価（CAC）計算機",
+        description:
+          "営業・マーケティング費用と新規有料顧客数から CAC を計算します。新規月次経常収益と粗利益率から回収期間も推定できます。",
+      },
+      ko: {
+        name: "고객 획득 비용 계산기",
+        description:
+          "영업 및 마케팅 비용과 신규 유료 고객 수로 CAC를 계산합니다. 신규 월 반복 매출과 매출총이익률로 CAC 회수 기간을 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kos Pemerolehan Pelanggan",
+        description:
+          "Kira CAC daripada kos jualan dan pemasaran serta pelanggan baharu yang membayar. Gunakan hasil berulang bulanan baharu dan margin kasar untuk menganggarkan tempoh pulangan CAC.",
+      },
+      nl: {
+        name: "Klantacquisitiekosten berekenen",
+        description:
+          "Bereken de CAC uit verkoop- en marketingkosten en nieuwe betalende klanten. Schat de terugverdientijd met nieuwe maandelijkse terugkerende omzet en brutomarge.",
+      },
+      no: {
+        name: "Beregn kostnad per ny kunde",
+        description:
+          "Beregn CAC ut fra utgifter til salg og markedsføring og antall nye betalende kunder. Anslå tilbakebetalingstiden med ny MRR og bruttomargin.",
+      },
+      pl: {
+        name: "Kalkulator kosztu pozyskania klienta",
+        description:
+          "Oblicz CAC na podstawie kosztów sprzedaży i marketingu oraz liczby nowych płacących klientów. Użyj nowego miesięcznego przychodu cyklicznego i marży brutto, aby oszacować okres zwrotu CAC.",
+      },
+      pt: {
+        name: "Calculadora de custo de aquisição de clientes",
+        description:
+          "Calcule o CAC a partir dos custos de vendas e marketing e dos novos clientes pagantes. Estime o prazo de recuperação com a nova receita recorrente mensal e a margem bruta.",
+      },
+      ru: {
+        name: "Калькулятор стоимости привлечения клиента",
+        description:
+          "Рассчитайте CAC по затратам на продажи и маркетинг и числу новых платящих клиентов. Укажите новую ежемесячную регулярную выручку и валовую маржу для оценки срока окупаемости CAC.",
+      },
+      sv: {
+        name: "Beräkna kostnad per ny kund",
+        description:
+          "Beräkna CAC utifrån utgifter för försäljning och marknadsföring samt antalet nya betalande kunder. Uppskatta återbetalningstiden med ny MRR och bruttomarginal.",
+      },
+      th: {
+        name: "เครื่องคำนวณต้นทุนการได้มาซึ่งลูกค้า",
+        description:
+          "คำนวณ CAC จากค่าใช้จ่ายด้านการขายและการตลาดและจำนวนลูกค้าใหม่ที่ชำระเงิน ใช้รายได้ประจำรายเดือนใหม่และอัตรากำไรขั้นต้นเพื่อประมาณระยะเวลาคืนทุน CAC",
+      },
+      tr: {
+        name: "Müşteri Edinme Maliyeti Hesaplayıcı",
+        description:
+          "Satış ve pazarlama maliyetleri ile yeni ödeme yapan müşteri sayısından CAC hesaplayın. CAC geri ödeme süresini tahmin etmek için yeni aylık yinelenen gelir ve brüt kâr marjını kullanın.",
+      },
+      vi: {
+        name: "Công cụ tính chi phí thu hút khách hàng",
+        description:
+          "Tính CAC từ chi phí bán hàng, tiếp thị và số khách hàng trả phí mới. Dùng doanh thu định kỳ hàng tháng mới và biên lợi nhuận gộp để ước tính thời gian hoàn vốn CAC.",
+      },
+      "zh-CN": {
+        name: "获客成本计算器",
+        description:
+          "根据销售和营销费用及新增付费客户数计算获客成本（CAC），再用新客户每月带来的经常性收入和毛利率估算回本期。",
+      },
+      "zh-TW": {
+        name: "客戶獲取成本計算機",
+        description:
+          "根據銷售與行銷費用及新增付費客戶數計算 CAC，再用新客戶帶來的每月經常性收入和毛利率估算回本期。",
+      },
+    },
+  },
+  {
     slug: "customer-churn-rate-calculator",
     category: "finance",
     icon: "users-round",

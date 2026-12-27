@@ -1,0 +1,22 @@
+{
+  "spend": "Total sales and marketing costs",
+  "customers": "New paying customers",
+  "hint": "Use costs and new customers from the same acquisition period. Keep all amounts in one currency.",
+  "optional": "CAC payback (optional)",
+  "mrr": "Monthly recurring revenue from new customers",
+  "margin": "Gross margin (%)",
+  "amountError": "Enter zero or a positive amount.",
+  "countError": "Enter a whole number greater than zero.",
+  "marginError": "Enter a percentage from 0 to 100.",
+  "cac": "Cost per new customer (CAC)",
+  "profit": "Monthly gross profit per new customer",
+  "months": "CAC payback period (months)",
+  "none": "With no gross profit, the acquisition cost cannot be recovered.",
+  "prompt": "Enter acquisition costs and the number of new paying customers.",
+  "more": "Add both monthly revenue and gross margin to estimate payback.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

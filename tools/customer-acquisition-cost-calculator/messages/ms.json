@@ -1,0 +1,22 @@
+{
+  "spend": "Jumlah kos jualan dan pemasaran",
+  "customers": "Pelanggan baharu yang membayar",
+  "hint": "Gunakan kos dan pelanggan baharu daripada tempoh pemerolehan yang sama. Gunakan satu mata wang untuk semua amaun.",
+  "optional": "Pulangan CAC (pilihan)",
+  "mrr": "Hasil berulang bulanan pelanggan baharu",
+  "margin": "Margin kasar (%)",
+  "amountError": "Masukkan sifar atau amaun positif.",
+  "countError": "Masukkan nombor bulat yang lebih besar daripada sifar.",
+  "marginError": "Masukkan peratusan antara 0 hingga 100.",
+  "cac": "Kos bagi setiap pelanggan baharu (CAC)",
+  "profit": "Untung kasar bulanan per pelanggan baharu",
+  "months": "Tempoh pulangan CAC (bulan)",
+  "none": "Tanpa untung kasar, kos pemerolehan tidak dapat dipulihkan.",
+  "prompt": "Masukkan kos pemerolehan dan bilangan pelanggan baharu yang membayar.",
+  "more": "Masukkan hasil bulanan dan margin kasar untuk menganggarkan tempoh pulangan.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

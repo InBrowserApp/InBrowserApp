@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de coste de adquisición de clientes",
+  "description": "Calcula el CAC con los costes de ventas y marketing y los nuevos clientes de pago. Estima el plazo de recuperación con los nuevos ingresos recurrentes mensuales y el margen bruto."
+}

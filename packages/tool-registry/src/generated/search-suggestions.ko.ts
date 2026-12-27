@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "고객 획득 비용 계산기",
+    slug: "customer-acquisition-cost-calculator",
+  },
+  {
+    category: "finance",
     name: "고객 이탈률 계산기",
     slug: "customer-churn-rate-calculator",
   },

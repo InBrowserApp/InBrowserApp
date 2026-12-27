@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Kos Pemerolehan Pelanggan",
+    slug: "customer-acquisition-cost-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Kadar Kehilangan Pelanggan",
     slug: "customer-churn-rate-calculator",
   },

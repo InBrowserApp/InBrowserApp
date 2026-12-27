@@ -1,0 +1,22 @@
+{
+  "spend": "Toplam satış ve pazarlama maliyetleri",
+  "customers": "Yeni ödeme yapan müşteriler",
+  "hint": "Aynı edinme dönemine ait maliyetleri ve yeni müşterileri kullanın. Tüm tutarları aynı para biriminde girin.",
+  "optional": "CAC geri ödemesi (isteğe bağlı)",
+  "mrr": "Yeni müşterilerden aylık yinelenen gelir",
+  "margin": "Brüt kâr marjı (%)",
+  "amountError": "Sıfır veya pozitif bir tutar girin.",
+  "countError": "Sıfırdan büyük bir tam sayı girin.",
+  "marginError": "0 ile 100 arasında bir yüzde girin.",
+  "cac": "Müşteri edinme maliyeti (CAC)",
+  "profit": "Yeni müşteri başına aylık brüt kâr",
+  "months": "CAC geri ödeme süresi (ay)",
+  "none": "Brüt kâr yoksa edinme maliyeti geri kazanılamaz.",
+  "prompt": "Edinme maliyetlerini ve yeni ödeme yapan müşteri sayısını girin.",
+  "more": "Geri ödemeyi tahmin etmek için aylık geliri ve brüt kâr marjını ekleyin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

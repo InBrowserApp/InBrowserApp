@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة تكلفة اكتساب العميل",
+    slug: "customer-acquisition-cost-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة معدل فقدان العملاء",
     slug: "customer-churn-rate-calculator",
   },

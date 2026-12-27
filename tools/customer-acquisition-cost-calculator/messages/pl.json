@@ -1,0 +1,22 @@
+{
+  "spend": "Łączne koszty sprzedaży i marketingu",
+  "customers": "Nowi płacący klienci",
+  "hint": "Użyj kosztów i liczby nowych klientów z tego samego okresu pozyskania. Wszystkie kwoty podaj w jednej walucie.",
+  "optional": "Zwrot CAC (opcjonalnie)",
+  "mrr": "Miesięczny przychód cykliczny od nowych klientów",
+  "margin": "Marża brutto (%)",
+  "amountError": "Wpisz zero lub kwotę dodatnią.",
+  "countError": "Wpisz liczbę całkowitą większą od zera.",
+  "marginError": "Wpisz wartość procentową od 0 do 100.",
+  "cac": "Koszt pozyskania klienta (CAC)",
+  "profit": "Miesięczny zysk brutto na nowego klienta",
+  "months": "Okres zwrotu CAC (miesiące)",
+  "none": "Bez zysku brutto koszt pozyskania nie może się zwrócić.",
+  "prompt": "Podaj koszty pozyskania i liczbę nowych płacących klientów.",
+  "more": "Dodaj miesięczny przychód i marżę brutto, aby oszacować zwrot.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

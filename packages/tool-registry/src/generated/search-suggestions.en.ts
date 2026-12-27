@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Customer Acquisition Cost Calculator",
+    slug: "customer-acquisition-cost-calculator",
+  },
+  {
+    category: "finance",
     name: "Customer Churn Rate Calculator",
     slug: "customer-churn-rate-calculator",
   },

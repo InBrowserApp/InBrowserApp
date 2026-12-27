@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון עלות רכישת לקוח",
+    slug: "customer-acquisition-cost-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון שיעור נטישת לקוחות",
     slug: "customer-churn-rate-calculator",
   },

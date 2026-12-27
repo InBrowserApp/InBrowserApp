@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Công cụ tính chi phí thu hút khách hàng",
+    slug: "customer-acquisition-cost-calculator",
+  },
+  {
+    category: "finance",
     name: "Công cụ tính tỷ lệ khách hàng rời bỏ",
     slug: "customer-churn-rate-calculator",
   },

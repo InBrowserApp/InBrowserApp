@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Müşteri Edinme Maliyeti Hesaplayıcı",
+    slug: "customer-acquisition-cost-calculator",
+  },
+  {
+    category: "finance",
     name: "Müşteri Kaybı Oranı Hesaplayıcı",
     slug: "customer-churn-rate-calculator",
   },

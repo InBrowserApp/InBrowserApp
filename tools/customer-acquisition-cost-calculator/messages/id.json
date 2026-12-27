@@ -1,0 +1,22 @@
+{
+  "spend": "Total biaya penjualan dan pemasaran",
+  "customers": "Pelanggan baru yang membayar",
+  "hint": "Gunakan biaya dan pelanggan baru dari periode akuisisi yang sama. Gunakan satu mata uang untuk semua jumlah.",
+  "optional": "Balik modal CAC (opsional)",
+  "mrr": "Pendapatan berulang bulanan dari pelanggan baru",
+  "margin": "Margin kotor (%)",
+  "amountError": "Masukkan nol atau jumlah positif.",
+  "countError": "Masukkan bilangan bulat lebih dari nol.",
+  "marginError": "Masukkan persentase dari 0 hingga 100.",
+  "cac": "Biaya per pelanggan baru (CAC)",
+  "profit": "Laba kotor bulanan per pelanggan baru",
+  "months": "Periode balik modal CAC (bulan)",
+  "none": "Tanpa laba kotor, biaya akuisisi tidak dapat dipulihkan.",
+  "prompt": "Masukkan biaya akuisisi dan jumlah pelanggan baru yang membayar.",
+  "more": "Masukkan pendapatan bulanan dan margin kotor untuk memperkirakan balik modal.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

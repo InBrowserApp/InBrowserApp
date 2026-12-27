@@ -1664,6 +1664,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Biaya Akuisisi Pelanggan",
+    slug: "customer-acquisition-cost-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Tingkat Churn Pelanggan",
     slug: "customer-churn-rate-calculator",
   },
