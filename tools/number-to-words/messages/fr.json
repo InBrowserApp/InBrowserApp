@@ -1,0 +1,17 @@
+{
+  "input": "Nombre",
+  "hint": "Utilisez le séparateur décimal indiqué dans {example}. Omettez les symboles monétaires et les séparateurs de milliers.",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "us": "Anglais américain",
+  "uk": "Anglais britannique",
+  "usd": "Dollars américains en lettres",
+  "check": "Ligne de chèque américain",
+  "empty": "Saisissez un nombre pour le voir écrit en anglais.",
+  "invalid": "Saisissez un nombre comme {example}, sans séparateur de milliers ni exposant.",
+  "limit": "Utilisez au plus 21 chiffres avant le séparateur décimal et 20 après.",
+  "money": "Pour les dollars et les chèques, saisissez une valeur positive ou nulle, sans fraction de cent.",
+  "copy": "Copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

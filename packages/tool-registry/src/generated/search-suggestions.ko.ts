@@ -4413,6 +4413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-list-generator",
   },
   {
+    category: "math",
+    name: "숫자 영어 표기 변환기",
+    slug: "number-to-words",
+  },
+  {
     category: "spreadsheet",
     name: "Numbers → XLSX 변환기",
     slug: "numbers-to-xlsx-converter",

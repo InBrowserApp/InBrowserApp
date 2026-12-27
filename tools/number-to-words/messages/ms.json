@@ -1,0 +1,17 @@
+{
+  "input": "Nombor",
+  "hint": "Gunakan pemisah perpuluhan seperti dalam {example}. Jangan masukkan simbol mata wang atau pemisah ribu.",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "us": "Bahasa Inggeris Amerika",
+  "uk": "Bahasa Inggeris British",
+  "usd": "Dolar AS dalam perkataan",
+  "check": "Baris jumlah cek AS",
+  "empty": "Masukkan nombor untuk melihat ejaannya dalam bahasa Inggeris.",
+  "invalid": "Masukkan nombor seperti {example} tanpa pemisah kumpulan atau tatatanda eksponen.",
+  "limit": "Gunakan hingga 21 digit sebelum pemisah perpuluhan dan 20 digit selepasnya.",
+  "money": "Untuk jumlah dolar dan cek, masukkan nilai bukan negatif tanpa pecahan kurang daripada satu sen.",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

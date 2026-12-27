@@ -1130,6 +1130,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "number-extractor": () => import("@tool/number-extractor/page"),
   "number-line-generator": () => import("@tool/number-line-generator/page"),
   "number-list-generator": () => import("@tool/number-list-generator/page"),
+  "number-to-words": () => import("@tool/number-to-words/page"),
   "numbers-to-xlsx-converter": () =>
     import("@tool/numbers-to-xlsx-converter/page"),
   "numpy-viewer": () => import("@tool/numpy-viewer/page"),

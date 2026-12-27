@@ -4413,6 +4413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-list-generator",
   },
   {
+    category: "math",
+    name: "Tall til engelske ord",
+    slug: "number-to-words",
+  },
+  {
     category: "spreadsheet",
     name: "Numbers til XLSX-konverterer",
     slug: "numbers-to-xlsx-converter",

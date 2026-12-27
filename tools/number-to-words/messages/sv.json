@@ -1,0 +1,17 @@
+{
+  "input": "Tal",
+  "hint": "Använd decimaltecknet som visas i {example}. Utelämna valutasymboler och tusentalsavgränsare.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "us": "Amerikansk engelska",
+  "uk": "Brittisk engelska",
+  "usd": "Amerikanska dollar med ord",
+  "check": "Amerikansk checkrad",
+  "empty": "Ange ett tal för att se det skrivet på engelska.",
+  "invalid": "Ange ett tal som {example} utan gruppering eller exponenter.",
+  "limit": "Använd högst 21 siffror före decimaltecknet och 20 efter.",
+  "money": "För dollarbelopp och checkar, ange ett icke-negativt värde utan bråkdelar av en cent.",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

@@ -1,0 +1,17 @@
+{
+  "input": "Sayı",
+  "hint": "{example} örneğinde gösterilen ondalık ayırıcıyı kullanın. Para birimi simgelerini ve binlik ayırıcıları kullanmayın.",
+  "example": "Örnek yükle",
+  "clear": "Temizle",
+  "us": "Amerikan İngilizcesi",
+  "uk": "İngiliz İngilizcesi",
+  "usd": "ABD doları yazıyla",
+  "check": "ABD çeki tutar satırı",
+  "empty": "İngilizce yazılışını görmek için bir sayı girin.",
+  "invalid": "{example} gibi bir sayıyı gruplama ayırıcıları veya üs kullanmadan girin.",
+  "limit": "Ondalık ayırıcıdan önce en fazla 21, sonra 20 rakam kullanın.",
+  "money": "Dolar tutarları ve çekler için sentin kesirlerini içermeyen, negatif olmayan bir değer girin.",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

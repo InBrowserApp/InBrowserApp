@@ -1,0 +1,17 @@
+{
+  "input": "Number",
+  "hint": "Use the decimal separator shown in {example}. Omit currency symbols and thousands separators.",
+  "example": "Load example",
+  "clear": "Clear",
+  "us": "American English",
+  "uk": "British English",
+  "usd": "US dollars in words",
+  "check": "US check line",
+  "empty": "Enter a number to see it written in English.",
+  "invalid": "Enter a number like {example} without grouping or exponents.",
+  "limit": "Use up to 21 digits before the decimal separator and 20 after it.",
+  "money": "For dollar amounts and checks, enter a nonnegative value with no fractions of a cent.",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

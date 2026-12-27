@@ -4413,6 +4413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "number-list-generator",
   },
   {
+    category: "math",
+    name: "数字转英文",
+    slug: "number-to-words",
+  },
+  {
     category: "spreadsheet",
     name: "Numbers 转 XLSX 转换器",
     slug: "numbers-to-xlsx-converter",

@@ -1,0 +1,17 @@
+{
+  "input": "Número",
+  "hint": "Usa el separador decimal mostrado en {example}. Omite símbolos de moneda y separadores de miles.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "us": "Inglés americano",
+  "uk": "Inglés británico",
+  "usd": "Dólares estadounidenses en palabras",
+  "check": "Línea de cheque estadounidense",
+  "empty": "Introduce un número para verlo escrito en inglés.",
+  "invalid": "Introduce un número como {example}, sin separadores de miles ni exponentes.",
+  "limit": "Usa hasta 21 dígitos antes del separador decimal y 20 después.",
+  "money": "Para importes en dólares y cheques, introduce un valor no negativo sin fracciones de centavo.",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

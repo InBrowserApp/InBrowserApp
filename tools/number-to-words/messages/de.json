@@ -1,0 +1,17 @@
+{
+  "input": "Zahl",
+  "hint": "Verwenden Sie das in {example} gezeigte Dezimaltrennzeichen. Lassen Sie Währungssymbole und Tausendertrennzeichen weg.",
+  "example": "Beispiel laden",
+  "clear": "Löschen",
+  "us": "Amerikanisches Englisch",
+  "uk": "Britisches Englisch",
+  "usd": "US-Dollar in Worten",
+  "check": "US-Scheckzeile",
+  "empty": "Geben Sie eine Zahl ein, um sie auf Englisch ausgeschrieben zu sehen.",
+  "invalid": "Geben Sie eine Zahl wie {example} ohne Gruppierung oder Exponenten ein.",
+  "limit": "Verwenden Sie höchstens 21 Stellen vor und 20 Stellen nach dem Dezimaltrennzeichen.",
+  "money": "Geben Sie für Dollarbeträge und Schecks einen nicht negativen Wert ohne Centbruchteile ein.",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

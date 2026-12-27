@@ -114836,6 +114836,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "number-to-words",
+    category: "math",
+    icon: "languages",
+    tags: [
+      "number to words",
+      "English numbers",
+      "amount in words",
+      "US check writing",
+      "dollars and cents",
+      "British English",
+      "spell numbers",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل الأرقام إلى كلمات بالإنجليزية",
+        description:
+          "اكتب الأعداد والأعداد العشرية بالإنجليزية الأمريكية والبريطانية. انسخ مبلغاً بالدولار الأمريكي بالكلمات أو مبلغ شيك مع السنتات على هيئة كسر.",
+      },
+      de: {
+        name: "Zahlen auf Englisch ausschreiben",
+        description:
+          "Zahlen und Dezimalzahlen in amerikanischem und britischem Englisch ausschreiben. US-Dollarbeträge in Worten oder mit Cent als Bruch für einen US-Scheck kopieren.",
+      },
+      en: {
+        name: "Number to Words Converter",
+        description:
+          "Write numbers and decimals in American and British English. Copy a US dollar amount in words or a check amount with cents as a fraction.",
+      },
+      es: {
+        name: "Convertidor de números a palabras en inglés",
+        description:
+          "Escribe números y decimales en inglés americano y británico. Copia importes en dólares estadounidenses en palabras o como importe de cheque con los centavos en fracción.",
+      },
+      fr: {
+        name: "Écrire les nombres en lettres en anglais",
+        description:
+          "Écrivez des nombres entiers et décimaux en anglais américain ou britannique. Copiez le montant en dollars en toutes lettres ou avec les cents en fraction pour un chèque américain.",
+      },
+      he: {
+        name: "המרת מספרים למילים באנגלית",
+        description:
+          "כתיבת מספרים ומספרים עשרוניים באנגלית אמריקאית ובריטית. אפשר להעתיק סכום בדולרים במילים או סכום להמחאה אמריקאית עם הסנטים כשבר.",
+      },
+      hi: {
+        name: "संख्या को अंग्रेज़ी शब्दों में बदलें",
+        description:
+          "संख्याओं और दशमलवों को अमेरिकी और ब्रिटिश अंग्रेज़ी में लिखें। अमेरिकी डॉलर की राशि शब्दों में या चेक की राशि सेंट के भिन्न सहित कॉपी करें।",
+      },
+      id: {
+        name: "Pengubah Angka ke Kata Bahasa Inggris",
+        description:
+          "Tulis bilangan dan desimal dalam bahasa Inggris Amerika dan Inggris Britania. Salin jumlah dolar AS dalam kata atau jumlah pada cek AS dengan sen sebagai pecahan.",
+      },
+      it: {
+        name: "Convertitore di numeri in parole inglesi",
+        description:
+          "Scrivi numeri e decimali in inglese americano e britannico. Copia importi in dollari statunitensi in lettere o come importo per assegno con i centesimi in frazione.",
+      },
+      ja: {
+        name: "数字の英語表記変換",
+        description:
+          "整数や小数をアメリカ英語とイギリス英語で表記します。米ドル金額の英語表記や、セントを分数で表した米国小切手の金額をコピーできます。",
+      },
+      ko: {
+        name: "숫자 영어 표기 변환기",
+        description:
+          "정수와 소수를 미국식 및 영국식 영어로 표기합니다. 미국 달러 금액의 영어 표기나 센트를 분수로 나타낸 미국 수표 금액을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Nombor kepada Perkataan Bahasa Inggeris",
+        description:
+          "Tulis nombor dan perpuluhan dalam bahasa Inggeris Amerika dan British. Salin jumlah dolar AS dalam perkataan atau jumlah cek AS dengan sen sebagai pecahan.",
+      },
+      nl: {
+        name: "Getallen naar Engelse woorden omzetten",
+        description:
+          "Schrijf getallen en decimalen uit in Amerikaans en Brits Engels. Kopieer een bedrag in Amerikaanse dollars voluit of als cheque met centen als breuk.",
+      },
+      no: {
+        name: "Tall til engelske ord",
+        description:
+          "Skriv tall og desimaltall med amerikansk og britisk engelsk. Kopier et beløp i amerikanske dollar med ord eller som et sjekkbeløp med cent som brøk.",
+      },
+      pl: {
+        name: "Liczby słownie po angielsku",
+        description:
+          "Zapisuj liczby i ułamki dziesiętne słownie po angielsku w wersji amerykańskiej i brytyjskiej. Skopiuj kwotę w dolarach słownie lub kwotę na czek z centami jako ułamkiem.",
+      },
+      pt: {
+        name: "Conversor de números para palavras em inglês",
+        description:
+          "Escreva números e decimais em inglês americano e britânico. Copie valores em dólares americanos por extenso ou como valor de cheque com os centavos em fração.",
+      },
+      ru: {
+        name: "Число прописью на английском",
+        description:
+          "Записывайте целые и десятичные числа прописью на американском и британском английском. Скопируйте сумму в долларах США прописью или сумму для чека с центами в виде дроби.",
+      },
+      sv: {
+        name: "Tal till engelska ord",
+        description:
+          "Skriv tal och decimaltal på amerikansk och brittisk engelska. Kopiera ett belopp i amerikanska dollar med ord eller som ett checkbelopp med cent som bråk.",
+      },
+      th: {
+        name: "แปลงตัวเลขเป็นคำภาษาอังกฤษ",
+        description:
+          "เขียนจำนวนเต็มและทศนิยมเป็นภาษาอังกฤษแบบอเมริกันและบริติช คัดลอกจำนวนเงินดอลลาร์สหรัฐเป็นคำ หรือจำนวนเงินบนเช็คสหรัฐที่เขียนเซนต์เป็นเศษส่วน",
+      },
+      tr: {
+        name: "Sayıları İngilizce Yazıya Çevirme",
+        description:
+          "Sayıları ve ondalık sayıları Amerikan ve İngiliz İngilizcesinde yazıyla yazın. ABD doları tutarını yazıyla veya çek tutarını sentler kesir olarak gösterilecek şekilde kopyalayın.",
+      },
+      vi: {
+        name: "Chuyển số thành chữ tiếng Anh",
+        description:
+          "Viết số và số thập phân bằng tiếng Anh Mỹ và Anh. Sao chép số tiền đô la Mỹ bằng chữ hoặc dòng số tiền trên séc với phần cent dạng phân số.",
+      },
+      "zh-CN": {
+        name: "数字转英文",
+        description:
+          "输入整数或小数，对照美式和英式英语的写法。可直接复制美元金额的英文写法，或用于填写美国支票的金额格式。",
+      },
+      "zh-TW": {
+        name: "數字轉英文",
+        description:
+          "輸入整數或小數，比較美式與英式英文的寫法。可直接複製美元金額的英文寫法，或用於填寫美國支票的金額格式。",
+      },
+    },
+  },
+  {
     slug: "numbers-to-xlsx-converter",
     category: "spreadsheet",
     icon: "file-text",

@@ -81146,6 +81146,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "number-to-words",
+    language: "ar",
+  },
+  {
+    slug: "number-to-words",
+    language: "de",
+  },
+  {
+    slug: "number-to-words",
+    language: "en",
+  },
+  {
+    slug: "number-to-words",
+    language: "es",
+  },
+  {
+    slug: "number-to-words",
+    language: "fr",
+  },
+  {
+    slug: "number-to-words",
+    language: "he",
+  },
+  {
+    slug: "number-to-words",
+    language: "hi",
+  },
+  {
+    slug: "number-to-words",
+    language: "id",
+  },
+  {
+    slug: "number-to-words",
+    language: "it",
+  },
+  {
+    slug: "number-to-words",
+    language: "ja",
+  },
+  {
+    slug: "number-to-words",
+    language: "ko",
+  },
+  {
+    slug: "number-to-words",
+    language: "ms",
+  },
+  {
+    slug: "number-to-words",
+    language: "nl",
+  },
+  {
+    slug: "number-to-words",
+    language: "no",
+  },
+  {
+    slug: "number-to-words",
+    language: "pl",
+  },
+  {
+    slug: "number-to-words",
+    language: "pt",
+  },
+  {
+    slug: "number-to-words",
+    language: "ru",
+  },
+  {
+    slug: "number-to-words",
+    language: "sv",
+  },
+  {
+    slug: "number-to-words",
+    language: "th",
+  },
+  {
+    slug: "number-to-words",
+    language: "tr",
+  },
+  {
+    slug: "number-to-words",
+    language: "vi",
+  },
+  {
+    slug: "number-to-words",
+    language: "zh-CN",
+  },
+  {
+    slug: "number-to-words",
+    language: "zh-TW",
+  },
+  {
     slug: "numbers-to-xlsx-converter",
     language: "ar",
   },
