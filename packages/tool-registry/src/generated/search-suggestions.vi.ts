@@ -1564,6 +1564,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Công cụ che cột CSV",
+    slug: "csv-column-redactor",
+  },
+  {
+    category: "spreadsheet",
     name: "Công cụ phân tích dữ liệu CSV",
     slug: "csv-data-profiler",
   },

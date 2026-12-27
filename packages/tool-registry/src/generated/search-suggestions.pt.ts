@@ -1564,6 +1564,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Ocultar colunas CSV",
+    slug: "csv-column-redactor",
+  },
+  {
+    category: "spreadsheet",
     name: "Perfil de dados CSV",
     slug: "csv-data-profiler",
   },

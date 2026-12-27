@@ -1,0 +1,4 @@
+{
+  "name": "CSV-Spalten schwärzen",
+  "description": "Sensible Spalten in CSV- und TSV-Dateien maskieren oder entfernen und wiederkehrende Werte durch gleichbleibende IDs ersetzen. Tabelle lokal im Browser prüfen und exportieren."
+}

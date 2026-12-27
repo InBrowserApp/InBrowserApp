@@ -1,0 +1,4 @@
+{
+  "name": "Skjul CSV-kolonner",
+  "description": "Masker eller fjern sensitive kolonner i CSV- og TSV-filer eller erstatt gjentatte verdier med konsekvente ID-er. Forhåndsvis og eksporter tabellen lokalt i nettleseren."
+}

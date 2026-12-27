@@ -1,0 +1,4 @@
+{
+  "name": "Ocultar colunas CSV",
+  "description": "Oculte ou remova colunas sensíveis em arquivos CSV e TSV ou substitua valores repetidos por IDs consistentes. Visualize e exporte a tabela localmente no navegador."
+}

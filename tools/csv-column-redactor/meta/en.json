@@ -1,0 +1,4 @@
+{
+  "name": "CSV Column Redactor",
+  "description": "Mask or remove sensitive columns in CSV and TSV files, or replace repeated values with consistent IDs. Preview and export the edited table locally in your browser."
+}

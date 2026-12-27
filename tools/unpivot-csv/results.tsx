@@ -10,8 +10,13 @@ export function Results({
   m,
   table,
   summary,
+  filename = "unpivoted.csv",
 }: {
-  m: Messages
+  filename?: string
+  m: Pick<
+    Messages,
+    "copy" | "copied" | "failed" | "download" | "preview" | "warning"
+  >
   table: string[][]
   summary: string
 }) {
@@ -35,7 +40,7 @@ export function Results({
             onClick={() =>
               downloadBlob(
                 new Blob(["\uFEFF", csv], { type: "text/csv;charset=utf-8" }),
-                "unpivoted.csv"
+                filename
               )
             }
           >

@@ -1,0 +1,4 @@
+{
+  "name": "Dölj CSV-kolumner",
+  "description": "Maskera eller ta bort känsliga kolumner i CSV- och TSV-filer eller ersätt upprepade värden med konsekventa ID:n. Förhandsgranska och exportera tabellen lokalt i webbläsaren."
+}
