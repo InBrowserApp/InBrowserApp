@@ -5693,6 +5693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-binding-calculator",
   },
   {
+    category: "math",
+    name: "Công cụ tính vải may khung chăn ghép",
+    slug: "quilt-border-calculator",
+  },
+  {
     category: "image",
     name: "Thiết kế bố cục chăn ghép vải",
     slug: "quilt-layout-designer",

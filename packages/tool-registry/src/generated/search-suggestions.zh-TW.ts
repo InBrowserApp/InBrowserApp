@@ -5693,6 +5693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-binding-calculator",
   },
   {
+    category: "math",
+    name: "拼布被邊框計算器",
+    slug: "quilt-border-calculator",
+  },
+  {
     category: "image",
     name: "拼布被面設計器",
     slug: "quilt-layout-designer",

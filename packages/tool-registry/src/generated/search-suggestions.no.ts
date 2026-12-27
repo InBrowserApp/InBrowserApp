@@ -5693,6 +5693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-binding-calculator",
   },
   {
+    category: "math",
+    name: "Beregn rammer til quilt",
+    slug: "quilt-border-calculator",
+  },
+  {
     category: "image",
     name: "Lappeteppeplanlegger",
     slug: "quilt-layout-designer",

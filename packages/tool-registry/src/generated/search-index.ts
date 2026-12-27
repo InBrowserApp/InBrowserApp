@@ -148430,6 +148430,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "quilt-border-calculator",
+    category: "math",
+    icon: "scissors",
+    tags: [
+      "quilt border calculator",
+      "border strips",
+      "patchwork",
+      "fabric yardage",
+      "width of fabric",
+      "WOF",
+      "seam allowance",
+      "square corners",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة إطارات اللحاف المرقّع",
+        description:
+          "خطّط لإطارات اللحاف ذات الزوايا القائمة من الوسط إلى الخارج. احسب عرض الشرائط وأطوال كل زوج وكمية القماش، ونزّل قائمة القص شاملة بدلات الخياطة.",
+      },
+      de: {
+        name: "Quiltumrandung berechnen",
+        description:
+          "Plane die Ränder deines Quilts mit rechtwinkligen Ecken von innen nach außen. Berechne Streifenbreiten, Zuschnittpaare und Stoffbedarf und lade die Zuschnittliste mit Nahtzugaben herunter.",
+      },
+      en: {
+        name: "Quilt Border Calculator",
+        description:
+          "Plan square-corner quilt borders from the center out. Get strip widths, paired cuts, fabric yardage and a downloadable cutting list with seam allowances.",
+      },
+      es: {
+        name: "Calculadora de bordes para quilts",
+        description:
+          "Planifica bordes de esquinas rectas desde el centro del quilt hacia fuera. Calcula el ancho de las tiras y la tela necesaria y descarga la lista de cortes por pares con márgenes de costura.",
+      },
+      fr: {
+        name: "Calculateur de bordures de quilt",
+        description:
+          "Préparez les bordures à angles droits de votre quilt du centre vers l’extérieur. Calculez la largeur des bandes et le métrage, puis téléchargez la liste de coupe par paires, marges comprises.",
+      },
+      he: {
+        name: "מחשבון מסגרות לשמיכת טלאים",
+        description:
+          "תכננו מסגרות עם פינות ישרות לשמיכת טלאים מהמרכז החוצה. חשבו את רוחב הרצועות, אורך כל זוג וכמות הבד והורידו רשימת גזירה הכוללת קצבאות תפר.",
+      },
+      hi: {
+        name: "क्विल्ट बॉर्डर कैलकुलेटर",
+        description:
+          "रज़ाई के बीच से बाहर की ओर सीधे कोनों वाले बॉर्डर की योजना बनाएँ। पट्टियों की चौड़ाई, हर जोड़ी की लंबाई और कपड़े की मात्रा निकालें। सिलाई के मार्जिन समेत कटाई की सूची डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Bingkai Quilt",
+        description:
+          "Rencanakan bingkai quilt bersudut siku-siku dari dalam ke luar. Hitung lebar potongan, panjang tiap pasang sisi, dan kebutuhan kain. Unduh daftar potong lengkap dengan kampuh.",
+      },
+      it: {
+        name: "Calcolatore dei bordi per quilt",
+        description:
+          "Progetta i bordi ad angolo retto dal centro del quilt verso l’esterno. Calcola la larghezza delle strisce e il tessuto necessario e scarica la lista di taglio a coppie con i margini di cucitura.",
+      },
+      ja: {
+        name: "キルトのボーダー用尺計算",
+        description:
+          "キルトの四隅を直角に接ぐボーダーを内側から順に設計。裁ち幅、向かい合う2辺の寸法、必要な用尺を計算し、縫い代込みの裁断表をダウンロードできます。",
+      },
+      ko: {
+        name: "퀼트 보더 계산기",
+        description:
+          "모서리를 직각으로 잇는 퀼트 보더를 안쪽부터 설계하세요. 재단 폭과 마주 보는 두 변의 길이, 원단 소요량을 계산하고 시접이 포함된 재단표를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Bingkai Kuilt",
+        description:
+          "Rancang bingkai kuilt bersudut tepat dari dalam ke luar. Kira lebar potongan jalur, panjang setiap pasangan sisi dan keperluan kain. Muat turun senarai potongan termasuk basi kelim.",
+      },
+      nl: {
+        name: "Quiltranden berekenen",
+        description:
+          "Plan quiltranden met rechte hoeken van binnen naar buiten. Bereken de strookbreedtes en de benodigde stof en download de snijlijst met de maten per paar inclusief naadtoeslag.",
+      },
+      no: {
+        name: "Beregn rammer til quilt",
+        description:
+          "Planlegg quiltrammer med rette hjørner fra midten og utover. Beregn stripebredder og stoffbehov, og last ned en skjæreliste med mål for hvert par og sømmonn inkludert.",
+      },
+      pl: {
+        name: "Kalkulator bordiur do quiltu",
+        description:
+          "Zaplanuj kolejne bordiury quiltu z prostymi narożnikami. Oblicz szerokość pasków, długości par i zużycie tkaniny. Pobierz listę krojenia z zapasami na szwy.",
+      },
+      pt: {
+        name: "Calculadora de bordas para quilt",
+        description:
+          "Planeje bordas com cantos retos do centro do quilt para fora. Calcule a largura das faixas e a quantidade de tecido e baixe a lista de cortes em pares com margens de costura.",
+      },
+      ru: {
+        name: "Калькулятор каймы для квилта",
+        description:
+          "Рассчитайте кайму квилта с прямыми углами от центра к краям. Узнайте ширину полос, длину парных деталей и расход ткани. Скачайте список деталей с припусками на швы.",
+      },
+      sv: {
+        name: "Beräkna bårder till en quilt",
+        description:
+          "Planera quiltbårder med räta hörn från mitten och utåt. Beräkna remsornas bredd och tygåtgången och ladda ner en skärlista med mått per par inklusive sömsmån.",
+      },
+      th: {
+        name: "เครื่องคำนวณผ้ากรอบควิลต์",
+        description:
+          "วางแผนเย็บกรอบควิลต์แบบมุมฉากจากชั้นในออกไป คำนวณความกว้างแถบผ้า ความยาวของแต่ละคู่ และจำนวนผ้าที่ต้องซื้อ พร้อมดาวน์โหลดรายการตัดที่รวมเผื่อตะเข็บแล้ว",
+      },
+      tr: {
+        name: "Kırkyama Yorgan Bordürü Hesaplama",
+        description:
+          "Dik köşeli yorgan bordürlerini içten dışa planlayın. Şerit enlerini, her çiftin kesim boyunu ve kumaş metrajını hesaplayın. Dikiş paylarını içeren kesim listesini indirin.",
+      },
+      vi: {
+        name: "Công cụ tính vải may khung chăn ghép",
+        description:
+          "Lên kế hoạch may khung góc vuông cho chăn ghép vải từ trong ra ngoài. Tính khổ dải, chiều dài từng cặp cạnh và lượng vải cần mua, tải bảng cắt đã tính phần chừa may.",
+      },
+      "zh-CN": {
+        name: "拼布被边框计算器",
+        description:
+          "从内到外规划直角拼接的拼布被边框。计算布条裁宽、各对边的裁剪尺寸和购布量，下载含缝份的裁剪清单。",
+      },
+      "zh-TW": {
+        name: "拼布被邊框計算器",
+        description:
+          "由內而外規劃直角拼接的拼布被邊框，試算布條裁切寬度、各組對邊尺寸及購布碼數，並下載含縫份的裁切清單。",
+      },
+    },
+  },
+  {
     slug: "quilt-layout-designer",
     category: "image",
     icon: "layout-grid",

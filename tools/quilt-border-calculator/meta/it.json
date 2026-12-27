@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore dei bordi per quilt",
+  "description": "Progetta i bordi ad angolo retto dal centro del quilt verso l’esterno. Calcola la larghezza delle strisce e il tessuto necessario e scarica la lista di taglio a coppie con i margini di cucitura."
+}

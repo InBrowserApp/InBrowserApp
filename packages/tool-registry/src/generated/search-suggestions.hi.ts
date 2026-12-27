@@ -5693,6 +5693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-binding-calculator",
   },
   {
+    category: "math",
+    name: "क्विल्ट बॉर्डर कैलकुलेटर",
+    slug: "quilt-border-calculator",
+  },
+  {
     category: "image",
     name: "पैचवर्क रजाई लेआउट डिज़ाइनर",
     slug: "quilt-layout-designer",

@@ -5693,6 +5693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-binding-calculator",
   },
   {
+    category: "math",
+    name: "Kırkyama Yorgan Bordürü Hesaplama",
+    slug: "quilt-border-calculator",
+  },
+  {
     category: "image",
     name: "Kırkyama yorgan düzeni tasarım aracı",
     slug: "quilt-layout-designer",
