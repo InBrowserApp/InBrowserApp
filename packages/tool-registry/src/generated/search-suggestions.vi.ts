@@ -4348,6 +4348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "microsoft-word-viewer",
   },
   {
+    category: "math",
+    name: "Chuyển đổi thời gian lò vi sóng",
+    slug: "microwave-time-converter",
+  },
+  {
     category: "music",
     name: "Ghép tệp MIDI và tách rãnh",
     slug: "midi-merger-splitter",

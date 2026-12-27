@@ -4348,6 +4348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "microsoft-word-viewer",
   },
   {
+    category: "math",
+    name: "Mikrodalga Süre Dönüştürücü",
+    slug: "microwave-time-converter",
+  },
+  {
     category: "music",
     name: "MIDI Birleştirme ve İz Ayırma",
     slug: "midi-merger-splitter",

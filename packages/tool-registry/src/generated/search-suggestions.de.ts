@@ -4348,6 +4348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "microsoft-word-viewer",
   },
   {
+    category: "math",
+    name: "Mikrowellenzeit umrechnen",
+    slug: "microwave-time-converter",
+  },
+  {
     category: "music",
     name: "MIDI-Dateien zusammenfügen und aufteilen",
     slug: "midi-merger-splitter",

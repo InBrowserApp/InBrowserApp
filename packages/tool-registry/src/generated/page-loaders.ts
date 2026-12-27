@@ -1128,6 +1128,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "microsoft-word-to-pdf-converter": () =>
     import("@tool/microsoft-word-to-pdf-converter/page"),
   "microsoft-word-viewer": () => import("@tool/microsoft-word-viewer/page"),
+  "microwave-time-converter": () =>
+    import("@tool/microwave-time-converter/page"),
   "midi-merger-splitter": () => import("@tool/midi-merger-splitter/page"),
   "midi-monitor": () => import("@tool/midi-monitor/page"),
   "midi-player": () => import("@tool/midi-player/page"),

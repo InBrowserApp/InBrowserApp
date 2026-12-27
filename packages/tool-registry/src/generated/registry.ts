@@ -116825,6 +116825,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "microwave-time-converter",
+    category: "math",
+    secondaryCategories: ["time"],
+    icon: "microwave",
+    tags: [
+      "microwave time converter",
+      "microwave wattage calculator",
+      "cooking time",
+      "microwave conversion chart",
+      "800W to 1000W",
+      "microwave power",
+    ],
+    locales: {
+      ar: {
+        name: "محول وقت الميكروويف",
+        description:
+          "حوّل أوقات التسخين بين قدرات الميكروويف المختلفة واحصل على تقدير وجدول سريع.",
+      },
+      de: {
+        name: "Mikrowellenzeit umrechnen",
+        description:
+          "Rechne Mikrowellenzeiten zwischen Wattzahlen um. Gib Zeit und Leistung auf der Packung ein und sieh die geschätzte Zeit für deine Mikrowelle samt Tabelle.",
+      },
+      en: {
+        name: "Microwave Time Converter",
+        description:
+          "Convert microwave cooking times between wattages. Enter the package time and watts, then see the estimated minutes and seconds for your microwave and a quick chart.",
+      },
+      es: {
+        name: "Conversor de tiempo para microondas",
+        description:
+          "Convierte tiempos de cocción entre potencias. Introduce el tiempo y los vatios del envase para ver una estimación para tu microondas y una tabla.",
+      },
+      fr: {
+        name: "Convertisseur de temps au micro-ondes",
+        description:
+          "Convertissez les temps de cuisson selon la puissance. Saisissez le temps et les watts indiqués sur l’emballage pour obtenir une estimation et un tableau.",
+      },
+      he: {
+        name: "ממיר זמני מיקרוגל",
+        description:
+          "המירו זמני חימום בין הספקי מיקרוגל וקבלו זמן משוער וטבלה מהירה.",
+      },
+      hi: {
+        name: "माइक्रोवेव समय कन्वर्टर",
+        description:
+          "अलग-अलग माइक्रोवेव पावर के बीच गर्म करने का समय बदलें और अनुमान व तालिका देखें।",
+      },
+      id: {
+        name: "Konverter Waktu Microwave",
+        description:
+          "Masukkan waktu dan daya pada kemasan untuk memperkirakan waktu bagi microwave Anda dan melihat tabel perbandingan.",
+      },
+      it: {
+        name: "Convertitore tempi microonde",
+        description:
+          "Converti i tempi di cottura tra diverse potenze. Inserisci tempo e watt della confezione per ottenere una stima per il tuo microonde e una tabella.",
+      },
+      ja: {
+        name: "電子レンジ加熱時間換算",
+        description:
+          "パッケージの加熱時間とワット数を入力すると、お使いの電子レンジでの目安時間と換算表を確認できます。",
+      },
+      ko: {
+        name: "전자레인지 조리 시간 변환기",
+        description:
+          "포장지의 시간과 출력을 입력해 전자레인지 출력에 맞는 예상 가열 시간과 비교표를 확인하세요.",
+      },
+      ms: {
+        name: "Penukar Masa Ketuhar Gelombang Mikro",
+        description:
+          "Masukkan masa dan kuasa pada bungkusan untuk menganggarkan masa bagi ketuhar anda dan melihat jadual perbandingan.",
+      },
+      nl: {
+        name: "Magnetrontijd omrekenen",
+        description:
+          "Reken magnetrontijden om tussen wattages. Vul de tijd en het wattage van de verpakking in voor een schatting voor jouw magnetron en een tabel.",
+      },
+      no: {
+        name: "Omregner for mikrobølgetid",
+        description:
+          "Regn om oppvarmingstid mellom ulike effekter og få et estimat og en hurtigtabell.",
+      },
+      pl: {
+        name: "Przelicznik czasu w mikrofalówce",
+        description:
+          "Przelicz czas podgrzewania dla różnych mocy kuchenki mikrofalowej i sprawdź tabelę.",
+      },
+      pt: {
+        name: "Conversor de tempo para micro-ondas",
+        description:
+          "Converta tempos de aquecimento entre potências. Insira o tempo e os watts da embalagem para ver uma estimativa para o seu micro-ondas e uma tabela.",
+      },
+      ru: {
+        name: "Конвертер времени для микроволновки",
+        description:
+          "Пересчитайте время нагрева для другой мощности микроволновой печи и посмотрите таблицу.",
+      },
+      sv: {
+        name: "Omvandla mikrovågstid",
+        description:
+          "Räkna om tillagningstider mellan olika effekter. Ange tiden och watttalet på förpackningen för att se en uppskattning för din mikro och en tabell.",
+      },
+      th: {
+        name: "ตัวแปลงเวลาอุ่นไมโครเวฟ",
+        description:
+          "ป้อนเวลาและกำลังไฟบนบรรจุภัณฑ์เพื่อประมาณเวลาสำหรับไมโครเวฟของคุณและดูตารางเปรียบเทียบ",
+      },
+      tr: {
+        name: "Mikrodalga Süre Dönüştürücü",
+        description:
+          "Mikrodalga ısıtma süresini farklı güçler arasında dönüştürün ve tahmini süre ile tabloyu görün.",
+      },
+      vi: {
+        name: "Chuyển đổi thời gian lò vi sóng",
+        description:
+          "Nhập thời gian và công suất trên bao bì để ước tính thời gian cho lò vi sóng của bạn và xem bảng đối chiếu.",
+      },
+      "zh-CN": {
+        name: "微波炉加热时间换算器",
+        description:
+          "根据不同功率换算微波加热时间。输入包装上的时间和功率，查看适合自家微波炉的预估时间及对照表。",
+      },
+      "zh-TW": {
+        name: "微波爐加熱時間換算器",
+        description:
+          "依不同功率換算微波加熱時間。輸入包裝上的時間和功率，查看自家微波爐的預估時間與對照表。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: [
+      "oven-temperature-converter",
+      "timer",
+      "recipe-scaler",
+      "watts-to-amps-calculator",
+    ],
+  },
+  {
     slug: "midi-merger-splitter",
     category: "music",
     icon: "merge",
@@ -325752,6 +325890,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "microsoft-word-to-pdf-converter",
       "docx-to-markdown-converter",
       "docx-to-epub-converter",
+    ],
+  },
+  "microwave-time-converter": {
+    slug: "microwave-time-converter",
+    category: "math",
+    secondaryCategories: ["time"],
+    icon: "microwave",
+    tags: [
+      "microwave time converter",
+      "microwave wattage calculator",
+      "cooking time",
+      "microwave conversion chart",
+      "800W to 1000W",
+      "microwave power",
+    ],
+    locales: {
+      ar: {
+        name: "محول وقت الميكروويف",
+        description:
+          "حوّل أوقات التسخين بين قدرات الميكروويف المختلفة واحصل على تقدير وجدول سريع.",
+      },
+      de: {
+        name: "Mikrowellenzeit umrechnen",
+        description:
+          "Rechne Mikrowellenzeiten zwischen Wattzahlen um. Gib Zeit und Leistung auf der Packung ein und sieh die geschätzte Zeit für deine Mikrowelle samt Tabelle.",
+      },
+      en: {
+        name: "Microwave Time Converter",
+        description:
+          "Convert microwave cooking times between wattages. Enter the package time and watts, then see the estimated minutes and seconds for your microwave and a quick chart.",
+      },
+      es: {
+        name: "Conversor de tiempo para microondas",
+        description:
+          "Convierte tiempos de cocción entre potencias. Introduce el tiempo y los vatios del envase para ver una estimación para tu microondas y una tabla.",
+      },
+      fr: {
+        name: "Convertisseur de temps au micro-ondes",
+        description:
+          "Convertissez les temps de cuisson selon la puissance. Saisissez le temps et les watts indiqués sur l’emballage pour obtenir une estimation et un tableau.",
+      },
+      he: {
+        name: "ממיר זמני מיקרוגל",
+        description:
+          "המירו זמני חימום בין הספקי מיקרוגל וקבלו זמן משוער וטבלה מהירה.",
+      },
+      hi: {
+        name: "माइक्रोवेव समय कन्वर्टर",
+        description:
+          "अलग-अलग माइक्रोवेव पावर के बीच गर्म करने का समय बदलें और अनुमान व तालिका देखें।",
+      },
+      id: {
+        name: "Konverter Waktu Microwave",
+        description:
+          "Masukkan waktu dan daya pada kemasan untuk memperkirakan waktu bagi microwave Anda dan melihat tabel perbandingan.",
+      },
+      it: {
+        name: "Convertitore tempi microonde",
+        description:
+          "Converti i tempi di cottura tra diverse potenze. Inserisci tempo e watt della confezione per ottenere una stima per il tuo microonde e una tabella.",
+      },
+      ja: {
+        name: "電子レンジ加熱時間換算",
+        description:
+          "パッケージの加熱時間とワット数を入力すると、お使いの電子レンジでの目安時間と換算表を確認できます。",
+      },
+      ko: {
+        name: "전자레인지 조리 시간 변환기",
+        description:
+          "포장지의 시간과 출력을 입력해 전자레인지 출력에 맞는 예상 가열 시간과 비교표를 확인하세요.",
+      },
+      ms: {
+        name: "Penukar Masa Ketuhar Gelombang Mikro",
+        description:
+          "Masukkan masa dan kuasa pada bungkusan untuk menganggarkan masa bagi ketuhar anda dan melihat jadual perbandingan.",
+      },
+      nl: {
+        name: "Magnetrontijd omrekenen",
+        description:
+          "Reken magnetrontijden om tussen wattages. Vul de tijd en het wattage van de verpakking in voor een schatting voor jouw magnetron en een tabel.",
+      },
+      no: {
+        name: "Omregner for mikrobølgetid",
+        description:
+          "Regn om oppvarmingstid mellom ulike effekter og få et estimat og en hurtigtabell.",
+      },
+      pl: {
+        name: "Przelicznik czasu w mikrofalówce",
+        description:
+          "Przelicz czas podgrzewania dla różnych mocy kuchenki mikrofalowej i sprawdź tabelę.",
+      },
+      pt: {
+        name: "Conversor de tempo para micro-ondas",
+        description:
+          "Converta tempos de aquecimento entre potências. Insira o tempo e os watts da embalagem para ver uma estimativa para o seu micro-ondas e uma tabela.",
+      },
+      ru: {
+        name: "Конвертер времени для микроволновки",
+        description:
+          "Пересчитайте время нагрева для другой мощности микроволновой печи и посмотрите таблицу.",
+      },
+      sv: {
+        name: "Omvandla mikrovågstid",
+        description:
+          "Räkna om tillagningstider mellan olika effekter. Ange tiden och watttalet på förpackningen för att se en uppskattning för din mikro och en tabell.",
+      },
+      th: {
+        name: "ตัวแปลงเวลาอุ่นไมโครเวฟ",
+        description:
+          "ป้อนเวลาและกำลังไฟบนบรรจุภัณฑ์เพื่อประมาณเวลาสำหรับไมโครเวฟของคุณและดูตารางเปรียบเทียบ",
+      },
+      tr: {
+        name: "Mikrodalga Süre Dönüştürücü",
+        description:
+          "Mikrodalga ısıtma süresini farklı güçler arasında dönüştürün ve tahmini süre ile tabloyu görün.",
+      },
+      vi: {
+        name: "Chuyển đổi thời gian lò vi sóng",
+        description:
+          "Nhập thời gian và công suất trên bao bì để ước tính thời gian cho lò vi sóng của bạn và xem bảng đối chiếu.",
+      },
+      "zh-CN": {
+        name: "微波炉加热时间换算器",
+        description:
+          "根据不同功率换算微波加热时间。输入包装上的时间和功率，查看适合自家微波炉的预估时间及对照表。",
+      },
+      "zh-TW": {
+        name: "微波爐加熱時間換算器",
+        description:
+          "依不同功率換算微波加熱時間。輸入包裝上的時間和功率，查看自家微波爐的預估時間與對照表。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: [
+      "oven-temperature-converter",
+      "timer",
+      "recipe-scaler",
+      "watts-to-amps-calculator",
     ],
   },
   "midi-merger-splitter": {

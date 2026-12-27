@@ -4348,6 +4348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "microsoft-word-viewer",
   },
   {
+    category: "math",
+    name: "Конвертер времени для микроволновки",
+    slug: "microwave-time-converter",
+  },
+  {
     category: "music",
     name: "Объединение MIDI и разделение на дорожки",
     slug: "midi-merger-splitter",

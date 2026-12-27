@@ -4348,6 +4348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "microsoft-word-viewer",
   },
   {
+    category: "math",
+    name: "Magnetrontijd omrekenen",
+    slug: "microwave-time-converter",
+  },
+  {
     category: "music",
     name: "MIDI-bestanden samenvoegen en sporen splitsen",
     slug: "midi-merger-splitter",

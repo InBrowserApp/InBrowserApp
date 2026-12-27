@@ -4348,6 +4348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "microsoft-word-viewer",
   },
   {
+    category: "math",
+    name: "微波爐加熱時間換算器",
+    slug: "microwave-time-converter",
+  },
+  {
     category: "music",
     name: "MIDI 合併與音軌拆分",
     slug: "midi-merger-splitter",
