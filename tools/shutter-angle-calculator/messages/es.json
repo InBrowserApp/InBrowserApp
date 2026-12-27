@@ -1,0 +1,22 @@
+{
+  "settings": "Ajustes de cámara",
+  "rate": "Frecuencia de captura",
+  "custom": "Personalizada",
+  "known": "Ajuste conocido",
+  "angle": "Ángulo de obturación",
+  "speed": "Velocidad de obturación",
+  "time": "Tiempo de exposición",
+  "duration": "Duración del fotograma",
+  "hint": "Introduce una fracción o segundos, por ejemplo 1/50 o 0,02.",
+  "ntsc": "Este ajuste usa {rate} fps.",
+  "rateError": "Introduce una frecuencia de 1 a 100 000 fps sin separadores de miles.",
+  "angleError": "Introduce un ángulo mayor que 0° y de hasta 360°.",
+  "speedError": "Introduce un tiempo de exposición positivo en segundos, por ejemplo 1/50.",
+  "long": "La exposición supera un fotograma. Usa una velocidad de obturación más rápida o reduce la frecuencia.",
+  "empty": "Completa los ajustes para ver el resultado.",
+  "comparison": "Mismo ángulo a otras frecuencias",
+  "reset": "Restablecer",
+  "copy": "Copiar ajustes",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

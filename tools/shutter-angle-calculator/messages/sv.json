@@ -1,0 +1,22 @@
+{
+  "settings": "Kamerainställningar",
+  "rate": "Inspelningsfrekvens",
+  "custom": "Anpassad",
+  "known": "Känd inställning",
+  "angle": "Slutarvinkel",
+  "speed": "Slutartid",
+  "time": "Exponeringstid",
+  "duration": "Bildrutans längd",
+  "hint": "Ange ett bråk eller sekunder, till exempel 1/50 eller 0,02.",
+  "ntsc": "Förinställningen använder {rate} fps.",
+  "rateError": "Ange en bildfrekvens från 1 till 100 000 fps utan tusentalsavgränsare.",
+  "angleError": "Ange en vinkel större än 0° och högst 360°.",
+  "speedError": "Ange en positiv exponeringstid i sekunder, till exempel 1/50.",
+  "long": "Exponeringen överstiger en bildruta. Använd en kortare slutartid eller lägre bildfrekvens.",
+  "empty": "Fyll i inställningarna för att se resultatet.",
+  "comparison": "Samma vinkel vid andra bildfrekvenser",
+  "reset": "Återställ",
+  "copy": "Kopiera inställningar",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

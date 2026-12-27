@@ -1,0 +1,22 @@
+{
+  "settings": "Impostazioni della fotocamera",
+  "rate": "Frequenza di ripresa",
+  "custom": "Personalizzata",
+  "known": "Impostazione nota",
+  "angle": "Angolo di otturazione",
+  "speed": "Velocità dell’otturatore",
+  "time": "Tempo di esposizione",
+  "duration": "Durata del fotogramma",
+  "hint": "Inserisci una frazione o i secondi, ad esempio 1/50 o 0,02.",
+  "ntsc": "Questo preset usa {rate} fps.",
+  "rateError": "Inserisci una frequenza da 1 a 100.000 fps senza separatori delle migliaia.",
+  "angleError": "Inserisci un angolo maggiore di 0° e non superiore a 360°.",
+  "speedError": "Inserisci un tempo di esposizione positivo in secondi, ad esempio 1/50.",
+  "long": "L’esposizione supera la durata di un fotogramma. Usa una velocità dell’otturatore più rapida o riduci la frequenza.",
+  "empty": "Completa le impostazioni per vedere il risultato.",
+  "comparison": "Stesso angolo ad altre frequenze",
+  "reset": "Reimposta",
+  "copy": "Copia impostazioni",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

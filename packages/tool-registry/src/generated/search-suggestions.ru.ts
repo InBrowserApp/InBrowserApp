@@ -5983,6 +5983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "video",
+    name: "Калькулятор угла затвора",
+    slug: "shutter-angle-calculator",
+  },
+  {
     category: "document",
     name: "Создать лист регистрации",
     slug: "sign-in-sheet-generator",

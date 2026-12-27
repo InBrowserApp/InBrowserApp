@@ -1,0 +1,22 @@
+{
+  "settings": "Réglages de la caméra",
+  "rate": "Cadence de prise de vue",
+  "custom": "Personnalisée",
+  "known": "Réglage connu",
+  "angle": "Angle d’obturation",
+  "speed": "Vitesse d’obturation",
+  "time": "Temps de pose",
+  "duration": "Durée d’une image",
+  "hint": "Saisissez une fraction ou des secondes, par exemple 1/50 ou 0,02.",
+  "ntsc": "Ce préréglage utilise {rate} i/s.",
+  "rateError": "Saisissez une cadence de 1 à 100 000 i/s sans séparateur de milliers.",
+  "angleError": "Saisissez un angle supérieur à 0° et inférieur ou égal à 360°.",
+  "speedError": "Saisissez un temps de pose positif en secondes, par exemple 1/50.",
+  "long": "L’exposition dépasse la durée d’une image. Utilisez une vitesse d’obturation plus rapide ou réduisez la cadence.",
+  "empty": "Renseignez les réglages pour voir le résultat.",
+  "comparison": "Même angle à d’autres cadences",
+  "reset": "Réinitialiser",
+  "copy": "Copier les réglages",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

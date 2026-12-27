@@ -5983,6 +5983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "video",
+    name: "Calculadora de ángulo de obturación",
+    slug: "shutter-angle-calculator",
+  },
+  {
     category: "document",
     name: "Crear hoja de asistencia",
     slug: "sign-in-sheet-generator",

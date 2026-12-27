@@ -1537,6 +1537,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "shopify-product-csv-validator": () =>
     import("@tool/shopify-product-csv-validator/page"),
   "shot-list-editor": () => import("@tool/shot-list-editor/page"),
+  "shutter-angle-calculator": () =>
+    import("@tool/shutter-angle-calculator/page"),
   "sign-in-sheet-generator": () => import("@tool/sign-in-sheet-generator/page"),
   "sign-pdf": () => import("@tool/sign-pdf/page"),
   "significant-figures-calculator": () =>

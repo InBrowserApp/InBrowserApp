@@ -160794,6 +160794,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["storyboard-editor", "csv-editor"],
   },
   {
+    slug: "shutter-angle-calculator",
+    category: "video",
+    icon: "film",
+    tags: [
+      "shutter angle calculator",
+      "shutter speed to angle",
+      "180 degree shutter rule",
+      "frame rate",
+      "cinematography",
+      "motion blur",
+      "FPS",
+      "exposure time",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة زاوية الغالق",
+        description:
+          "حوّل زاوية الغالق إلى سرعة الغالق أو احسب الزاوية من زمن التعريض ومعدل الإطارات. قارن إعدادات 24 و25 و30 و60 إطارًا/ثانية وغيرها.",
+      },
+      de: {
+        name: "Verschlusswinkel-Rechner",
+        description:
+          "Verschlusswinkel und Verschlusszeit anhand der Bildrate umrechnen. Einstellungen für 24, 25, 30, 60 fps und mehr vergleichen.",
+      },
+      en: {
+        name: "Shutter Angle Calculator",
+        description:
+          "Convert shutter angle to shutter speed or find the angle from exposure time and frame rate. Compare settings for 24, 25, 30, 60 fps and more.",
+      },
+      es: {
+        name: "Calculadora de ángulo de obturación",
+        description:
+          "Convierte el ángulo de obturación en velocidad de obturación o calcula el ángulo a partir del tiempo de exposición y la frecuencia de fotogramas. Compara ajustes a 24, 25, 30, 60 fps y más.",
+      },
+      fr: {
+        name: "Calculateur d’angle d’obturation",
+        description:
+          "Convertissez l’angle d’obturation en vitesse d’obturation ou calculez l’angle à partir du temps de pose et de la cadence. Comparez les réglages à 24, 25, 30, 60 i/s et plus.",
+      },
+      he: {
+        name: "מחשבון זווית תריס",
+        description:
+          "המרת זווית תריס למהירות תריס או חישוב הזווית לפי זמן החשיפה וקצב הפריימים. השוואת הגדרות עבור 24, 25, 30, 60 פריימים לשנייה ועוד.",
+      },
+      hi: {
+        name: "शटर कोण कैलकुलेटर",
+        description:
+          "शटर कोण को शटर स्पीड में बदलें या एक्सपोज़र समय और फ्रेम दर से कोण निकालें। 24, 25, 30, 60 fps और अन्य सेटिंग की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Sudut Rana",
+        description:
+          "Konversi sudut rana ke kecepatan rana atau hitung sudut dari waktu pencahayaan dan laju bingkai. Bandingkan pengaturan 24, 25, 30, 60 fps, dan lainnya.",
+      },
+      it: {
+        name: "Calcolatore dell’angolo di otturazione",
+        description:
+          "Converti l’angolo in velocità di otturazione o calcola l’angolo dal tempo di esposizione e dalla frequenza dei fotogrammi. Confronta le impostazioni a 24, 25, 30, 60 fps e oltre.",
+      },
+      ja: {
+        name: "シャッター角度計算機",
+        description:
+          "シャッター角度をシャッタースピードに換算、または露光時間とフレームレートから角度を計算。24、25、30、60 fps などの設定を比較できます。",
+      },
+      ko: {
+        name: "셔터 각도 계산기",
+        description:
+          "셔터 각도를 셔터 속도로 변환하거나 노출 시간과 프레임 레이트로 각도를 구하세요. 24, 25, 30, 60 fps 등의 설정을 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Sudut Pengatup",
+        description:
+          "Tukar sudut pengatup kepada kelajuan pengatup atau cari sudut daripada masa dedahan dan kadar bingkai. Bandingkan tetapan 24, 25, 30, 60 fps dan banyak lagi.",
+      },
+      nl: {
+        name: "Sluiterhoekcalculator",
+        description:
+          "Reken sluiterhoek en sluitertijd om met de beeldsnelheid. Vergelijk instellingen voor 24, 25, 30, 60 fps en meer.",
+      },
+      no: {
+        name: "Lukkervinkelkalkulator",
+        description:
+          "Konverter lukkervinkel til lukkertid, eller finn vinkelen fra eksponeringstid og bildefrekvens. Sammenlign innstillinger for 24, 25, 30, 60 bilder/s og mer.",
+      },
+      pl: {
+        name: "Kalkulator kąta migawki",
+        description:
+          "Przelicz kąt migawki na czas otwarcia migawki lub oblicz kąt na podstawie czasu ekspozycji i liczby klatek. Porównaj ustawienia dla 24, 25, 30, 60 kl./s i innych wartości.",
+      },
+      pt: {
+        name: "Calculadora de ângulo do obturador",
+        description:
+          "Converta o ângulo em velocidade do obturador ou calcule o ângulo a partir do tempo de exposição e da taxa de quadros. Compare ajustes a 24, 25, 30, 60 fps e mais.",
+      },
+      ru: {
+        name: "Калькулятор угла затвора",
+        description:
+          "Переведите угол затвора в выдержку или найдите угол по времени экспозиции и частоте кадров. Сравните настройки для 24, 25, 30, 60 кадров/с и других частот.",
+      },
+      sv: {
+        name: "Slutarvinkelräknare",
+        description:
+          "Omvandla slutarvinkel till slutartid eller beräkna vinkeln från exponeringstid och bildfrekvens. Jämför inställningar för 24, 25, 30, 60 fps och mer.",
+      },
+      th: {
+        name: "เครื่องคำนวณมุมชัตเตอร์",
+        description:
+          "แปลงมุมชัตเตอร์เป็นความเร็วชัตเตอร์ หรือหามุมจากเวลาเปิดรับแสงและอัตราเฟรม เปรียบเทียบค่าที่ 24, 25, 30, 60 fps และอื่น ๆ",
+      },
+      tr: {
+        name: "Enstantane Açısı Hesaplayıcı",
+        description:
+          "Enstantane açısını enstantane hızına dönüştürün veya pozlama süresi ve kare hızından açıyı bulun. 24, 25, 30, 60 fps ve diğer ayarları karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính góc màn trập",
+        description:
+          "Chuyển góc màn trập sang tốc độ màn trập hoặc tính góc từ thời gian phơi sáng và tốc độ khung hình. So sánh các mức 24, 25, 30, 60 fps và hơn nữa.",
+      },
+      "zh-CN": {
+        name: "快门角度计算器",
+        description:
+          "将快门角度转换为快门速度，或根据曝光时间和帧率计算角度。比较 24、25、30、60 fps 等设置。",
+      },
+      "zh-TW": {
+        name: "快門角度計算機",
+        description:
+          "將快門角度換算為快門速度，或依曝光時間與影格率求出角度。比較 24、25、30、60 fps 等設定。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
+    relatedTools: [
+      "timecode-calculator",
+      "nd-filter-calculator",
+      "shot-list-editor",
+      "video-bitrate-calculator",
+    ],
+  },
+  {
     slug: "sign-in-sheet-generator",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -357929,6 +358068,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["photography-planning"],
     relatedTools: ["storyboard-editor", "csv-editor"],
+  },
+  "shutter-angle-calculator": {
+    slug: "shutter-angle-calculator",
+    category: "video",
+    icon: "film",
+    tags: [
+      "shutter angle calculator",
+      "shutter speed to angle",
+      "180 degree shutter rule",
+      "frame rate",
+      "cinematography",
+      "motion blur",
+      "FPS",
+      "exposure time",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة زاوية الغالق",
+        description:
+          "حوّل زاوية الغالق إلى سرعة الغالق أو احسب الزاوية من زمن التعريض ومعدل الإطارات. قارن إعدادات 24 و25 و30 و60 إطارًا/ثانية وغيرها.",
+      },
+      de: {
+        name: "Verschlusswinkel-Rechner",
+        description:
+          "Verschlusswinkel und Verschlusszeit anhand der Bildrate umrechnen. Einstellungen für 24, 25, 30, 60 fps und mehr vergleichen.",
+      },
+      en: {
+        name: "Shutter Angle Calculator",
+        description:
+          "Convert shutter angle to shutter speed or find the angle from exposure time and frame rate. Compare settings for 24, 25, 30, 60 fps and more.",
+      },
+      es: {
+        name: "Calculadora de ángulo de obturación",
+        description:
+          "Convierte el ángulo de obturación en velocidad de obturación o calcula el ángulo a partir del tiempo de exposición y la frecuencia de fotogramas. Compara ajustes a 24, 25, 30, 60 fps y más.",
+      },
+      fr: {
+        name: "Calculateur d’angle d’obturation",
+        description:
+          "Convertissez l’angle d’obturation en vitesse d’obturation ou calculez l’angle à partir du temps de pose et de la cadence. Comparez les réglages à 24, 25, 30, 60 i/s et plus.",
+      },
+      he: {
+        name: "מחשבון זווית תריס",
+        description:
+          "המרת זווית תריס למהירות תריס או חישוב הזווית לפי זמן החשיפה וקצב הפריימים. השוואת הגדרות עבור 24, 25, 30, 60 פריימים לשנייה ועוד.",
+      },
+      hi: {
+        name: "शटर कोण कैलकुलेटर",
+        description:
+          "शटर कोण को शटर स्पीड में बदलें या एक्सपोज़र समय और फ्रेम दर से कोण निकालें। 24, 25, 30, 60 fps और अन्य सेटिंग की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Sudut Rana",
+        description:
+          "Konversi sudut rana ke kecepatan rana atau hitung sudut dari waktu pencahayaan dan laju bingkai. Bandingkan pengaturan 24, 25, 30, 60 fps, dan lainnya.",
+      },
+      it: {
+        name: "Calcolatore dell’angolo di otturazione",
+        description:
+          "Converti l’angolo in velocità di otturazione o calcola l’angolo dal tempo di esposizione e dalla frequenza dei fotogrammi. Confronta le impostazioni a 24, 25, 30, 60 fps e oltre.",
+      },
+      ja: {
+        name: "シャッター角度計算機",
+        description:
+          "シャッター角度をシャッタースピードに換算、または露光時間とフレームレートから角度を計算。24、25、30、60 fps などの設定を比較できます。",
+      },
+      ko: {
+        name: "셔터 각도 계산기",
+        description:
+          "셔터 각도를 셔터 속도로 변환하거나 노출 시간과 프레임 레이트로 각도를 구하세요. 24, 25, 30, 60 fps 등의 설정을 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Sudut Pengatup",
+        description:
+          "Tukar sudut pengatup kepada kelajuan pengatup atau cari sudut daripada masa dedahan dan kadar bingkai. Bandingkan tetapan 24, 25, 30, 60 fps dan banyak lagi.",
+      },
+      nl: {
+        name: "Sluiterhoekcalculator",
+        description:
+          "Reken sluiterhoek en sluitertijd om met de beeldsnelheid. Vergelijk instellingen voor 24, 25, 30, 60 fps en meer.",
+      },
+      no: {
+        name: "Lukkervinkelkalkulator",
+        description:
+          "Konverter lukkervinkel til lukkertid, eller finn vinkelen fra eksponeringstid og bildefrekvens. Sammenlign innstillinger for 24, 25, 30, 60 bilder/s og mer.",
+      },
+      pl: {
+        name: "Kalkulator kąta migawki",
+        description:
+          "Przelicz kąt migawki na czas otwarcia migawki lub oblicz kąt na podstawie czasu ekspozycji i liczby klatek. Porównaj ustawienia dla 24, 25, 30, 60 kl./s i innych wartości.",
+      },
+      pt: {
+        name: "Calculadora de ângulo do obturador",
+        description:
+          "Converta o ângulo em velocidade do obturador ou calcule o ângulo a partir do tempo de exposição e da taxa de quadros. Compare ajustes a 24, 25, 30, 60 fps e mais.",
+      },
+      ru: {
+        name: "Калькулятор угла затвора",
+        description:
+          "Переведите угол затвора в выдержку или найдите угол по времени экспозиции и частоте кадров. Сравните настройки для 24, 25, 30, 60 кадров/с и других частот.",
+      },
+      sv: {
+        name: "Slutarvinkelräknare",
+        description:
+          "Omvandla slutarvinkel till slutartid eller beräkna vinkeln från exponeringstid och bildfrekvens. Jämför inställningar för 24, 25, 30, 60 fps och mer.",
+      },
+      th: {
+        name: "เครื่องคำนวณมุมชัตเตอร์",
+        description:
+          "แปลงมุมชัตเตอร์เป็นความเร็วชัตเตอร์ หรือหามุมจากเวลาเปิดรับแสงและอัตราเฟรม เปรียบเทียบค่าที่ 24, 25, 30, 60 fps และอื่น ๆ",
+      },
+      tr: {
+        name: "Enstantane Açısı Hesaplayıcı",
+        description:
+          "Enstantane açısını enstantane hızına dönüştürün veya pozlama süresi ve kare hızından açıyı bulun. 24, 25, 30, 60 fps ve diğer ayarları karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính góc màn trập",
+        description:
+          "Chuyển góc màn trập sang tốc độ màn trập hoặc tính góc từ thời gian phơi sáng và tốc độ khung hình. So sánh các mức 24, 25, 30, 60 fps và hơn nữa.",
+      },
+      "zh-CN": {
+        name: "快门角度计算器",
+        description:
+          "将快门角度转换为快门速度，或根据曝光时间和帧率计算角度。比较 24、25、30、60 fps 等设置。",
+      },
+      "zh-TW": {
+        name: "快門角度計算機",
+        description:
+          "將快門角度換算為快門速度，或依曝光時間與影格率求出角度。比較 24、25、30、60 fps 等設定。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
+    relatedTools: [
+      "timecode-calculator",
+      "nd-filter-calculator",
+      "shot-list-editor",
+      "video-bitrate-calculator",
+    ],
   },
   "sign-in-sheet-generator": {
     slug: "sign-in-sheet-generator",

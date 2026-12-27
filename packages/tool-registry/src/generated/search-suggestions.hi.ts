@@ -5983,6 +5983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "video",
+    name: "शटर कोण कैलकुलेटर",
+    slug: "shutter-angle-calculator",
+  },
+  {
     category: "document",
     name: "उपस्थिति पत्रक बनाएँ",
     slug: "sign-in-sheet-generator",

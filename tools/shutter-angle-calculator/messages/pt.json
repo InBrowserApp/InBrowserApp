@@ -1,0 +1,22 @@
+{
+  "settings": "Configurações da câmera",
+  "rate": "Taxa de quadros de captura",
+  "custom": "Personalizada",
+  "known": "Configuração conhecida",
+  "angle": "Ângulo do obturador",
+  "speed": "Velocidade do obturador",
+  "time": "Tempo de exposição",
+  "duration": "Duração do quadro",
+  "hint": "Digite uma fração ou segundos, como 1/50 ou 0,02.",
+  "ntsc": "Esta predefinição usa {rate} fps.",
+  "rateError": "Digite uma taxa de 1 a 100.000 fps sem separadores de milhar.",
+  "angleError": "Digite um ângulo maior que 0° e de até 360°.",
+  "speedError": "Digite um tempo de exposição positivo em segundos, como 1/50.",
+  "long": "A exposição excede um quadro. Use uma velocidade do obturador mais rápida ou reduza a taxa de quadros.",
+  "empty": "Preencha as configurações para ver o resultado.",
+  "comparison": "Mesmo ângulo em outras taxas de quadros",
+  "reset": "Redefinir",
+  "copy": "Copiar configurações",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

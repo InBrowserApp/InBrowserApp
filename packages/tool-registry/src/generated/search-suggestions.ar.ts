@@ -5983,6 +5983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "video",
+    name: "حاسبة زاوية الغالق",
+    slug: "shutter-angle-calculator",
+  },
+  {
     category: "document",
     name: "منشئ ورقة الحضور",
     slug: "sign-in-sheet-generator",

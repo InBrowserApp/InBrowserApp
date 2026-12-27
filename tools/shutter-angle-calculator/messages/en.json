@@ -1,0 +1,22 @@
+{
+  "settings": "Camera settings",
+  "rate": "Capture frame rate",
+  "custom": "Custom",
+  "known": "Known setting",
+  "angle": "Shutter angle",
+  "speed": "Shutter speed",
+  "time": "Exposure time",
+  "duration": "Frame duration",
+  "hint": "Enter a fraction or seconds, such as 1/50 or 0.02.",
+  "ntsc": "This preset uses {rate} fps.",
+  "rateError": "Enter a frame rate from 1 to 100,000 fps without grouping separators.",
+  "angleError": "Enter an angle greater than 0° and up to 360°.",
+  "speedError": "Enter a positive exposure time in seconds, such as 1/50.",
+  "long": "Exposure exceeds one frame. Use a faster shutter speed or lower the frame rate.",
+  "empty": "Complete the settings to see the result.",
+  "comparison": "Same angle at other frame rates",
+  "reset": "Reset",
+  "copy": "Copy settings",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

@@ -1,0 +1,22 @@
+{
+  "settings": "Kamera ayarları",
+  "rate": "Kayıt kare hızı",
+  "custom": "Özel",
+  "known": "Bilinen ayar",
+  "angle": "Enstantane açısı",
+  "speed": "Enstantane hızı",
+  "time": "Pozlama süresi",
+  "duration": "Kare süresi",
+  "hint": "1/50 veya 0,02 gibi bir kesir ya da saniye değeri girin.",
+  "ntsc": "Bu hazır ayar {rate} fps kullanır.",
+  "rateError": "Gruplama ayırıcıları olmadan 1 ile 100.000 fps arasında bir kare hızı girin.",
+  "angleError": "0° değerinden büyük ve en fazla 360° olan bir açı girin.",
+  "speedError": "1/50 gibi pozitif bir pozlama süresi girin.",
+  "long": "Pozlama bir kare süresini aşıyor. Daha yüksek bir enstantane hızı kullanın veya kare hızını düşürün.",
+  "empty": "Sonucu görmek için ayarları tamamlayın.",
+  "comparison": "Diğer kare hızlarında aynı açı",
+  "reset": "Sıfırla",
+  "copy": "Ayarları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

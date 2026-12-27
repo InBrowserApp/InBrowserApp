@@ -5983,6 +5983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "video",
+    name: "Kalkulator Sudut Pengatup",
+    slug: "shutter-angle-calculator",
+  },
+  {
     category: "document",
     name: "Penjana Senarai Kehadiran",
     slug: "sign-in-sheet-generator",

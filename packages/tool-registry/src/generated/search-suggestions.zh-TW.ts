@@ -5983,6 +5983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "video",
+    name: "快門角度計算機",
+    slug: "shutter-angle-calculator",
+  },
+  {
     category: "document",
     name: "簽到表產生器",
     slug: "sign-in-sheet-generator",

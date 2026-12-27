@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de ángulo de obturación",
+  "description": "Convierte el ángulo de obturación en velocidad de obturación o calcula el ángulo a partir del tiempo de exposición y la frecuencia de fotogramas. Compara ajustes a 24, 25, 30, 60 fps y más."
+}

@@ -1,0 +1,22 @@
+{
+  "settings": "Pengaturan kamera",
+  "rate": "Laju bingkai perekaman",
+  "custom": "Kustom",
+  "known": "Pengaturan yang diketahui",
+  "angle": "Sudut rana",
+  "speed": "Kecepatan rana",
+  "time": "Waktu pencahayaan",
+  "duration": "Durasi bingkai",
+  "hint": "Masukkan pecahan atau detik, seperti 1/50 atau 0,02.",
+  "ntsc": "Prasetel ini menggunakan {rate} fps.",
+  "rateError": "Masukkan laju bingkai 1 hingga 100000 fps tanpa pemisah ribuan.",
+  "angleError": "Masukkan sudut lebih dari 0° hingga 360°.",
+  "speedError": "Masukkan waktu pencahayaan positif dalam detik, seperti 1/50.",
+  "long": "Pencahayaan melebihi satu bingkai. Gunakan kecepatan rana lebih tinggi atau turunkan laju bingkai.",
+  "empty": "Lengkapi pengaturan untuk melihat hasil.",
+  "comparison": "Sudut yang sama pada laju bingkai lain",
+  "reset": "Atur ulang",
+  "copy": "Salin pengaturan",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

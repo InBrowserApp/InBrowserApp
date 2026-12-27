@@ -1,0 +1,22 @@
+{
+  "settings": "Ustawienia kamery",
+  "rate": "Liczba klatek podczas nagrywania",
+  "custom": "Własna",
+  "known": "Znany parametr",
+  "angle": "Kąt migawki",
+  "speed": "Czas otwarcia migawki",
+  "time": "Czas ekspozycji",
+  "duration": "Czas trwania klatki",
+  "hint": "Wpisz ułamek lub liczbę sekund, np. 1/50 lub 0,02.",
+  "ntsc": "To ustawienie używa {rate} kl./s.",
+  "rateError": "Wpisz liczbę klatek od 1 do 100 000 kl./s bez separatorów grup.",
+  "angleError": "Wpisz kąt większy od 0° i nie większy niż 360°.",
+  "speedError": "Wpisz dodatni czas ekspozycji w sekundach, np. 1/50.",
+  "long": "Ekspozycja trwa dłużej niż jedna klatka. Skróć czas otwarcia migawki lub zmniejsz liczbę klatek.",
+  "empty": "Uzupełnij ustawienia, aby zobaczyć wynik.",
+  "comparison": "Ten sam kąt przy innej liczbie klatek",
+  "reset": "Resetuj",
+  "copy": "Kopiuj ustawienia",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

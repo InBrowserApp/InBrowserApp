@@ -5983,6 +5983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shot-list-editor",
   },
   {
+    category: "video",
+    name: "셔터 각도 계산기",
+    slug: "shutter-angle-calculator",
+  },
+  {
     category: "document",
     name: "서명부 생성기",
     slug: "sign-in-sheet-generator",

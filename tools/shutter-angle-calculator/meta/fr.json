@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur d’angle d’obturation",
+  "description": "Convertissez l’angle d’obturation en vitesse d’obturation ou calculez l’angle à partir du temps de pose et de la cadence. Comparez les réglages à 24, 25, 30, 60 i/s et plus."
+}
