@@ -74,10 +74,13 @@ export default function BaseballBattingStatsCalculator({
   const copy = result
     ? [
         "AVG/OBP/SLG: " + line,
-        ...results.map((k) => codes[k] + ": " + result[k]),
+        "OPS: " + result.ops,
+        "1B: " + result.singles,
+        "TB: " + result.tb,
         fields
           .map((k) => codes[k] + " " + (input[k].trim() || "0"))
           .join(" · "),
+        ...(result.avg === "—" ? [m.undefined] : []),
       ].join("\n")
     : ""
   return (

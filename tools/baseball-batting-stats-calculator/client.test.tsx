@@ -40,6 +40,11 @@ test("a walk alone has an OBP, but no batting average or slugging", () => {
     slg: "—",
     ops: "—",
   })
+  expect(solve({ ab: "0", h: "0", sf: "1" }).result).toMatchObject({
+    avg: "—",
+    obp: ".000",
+    ops: "—",
+  })
   expect(solve({ ab: "0", h: "0" }).result!.obp).toBe("—")
   expect(solve({ ab: "1", h: "0" }).result!.avg).toBe(".000")
 })
@@ -70,4 +75,8 @@ test("loads an example, copies stats, recovers and clears", () => {
   edit("At-bats (AB)", "0")
   edit("Hits (H)", "0")
   screen.getByText(m.undefined)
+  click(m.copy)
+  expect(writeText).toHaveBeenLastCalledWith(
+    expect.stringContaining(m.undefined)
+  )
 })

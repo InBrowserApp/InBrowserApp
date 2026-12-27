@@ -35,12 +35,8 @@ export const example: Counts = {
 // Standard baseball notation omits a leading zero. Round only once, even for OPS.
 function rate(n: bigint, d: bigint) {
   if (!d) return "—"
-  const thousandths = (1000n * n + d / 2n) / d
-  return (
-    (thousandths >= 1000n ? String(thousandths / 1000n) : "") +
-    "." +
-    String(thousandths % 1000n).padStart(3, "0")
-  )
+  const digits = String((1000n * n + d / 2n) / d).padStart(3, "0")
+  return digits.slice(0, -3) + "." + digits.slice(-3)
 }
 export function calculate(input: Counts, lang: string) {
   const invalid: Field[] = []
