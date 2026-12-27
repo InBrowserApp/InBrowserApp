@@ -14,6 +14,6 @@ Your ownership fell by 21.6 percentage points. Relative to your original 60%, th
 
 ## How the calculation works
 
-Divide the new investment by the post-money valuation to find the fraction issued to new investors. Multiply each existing stake by one minus that fraction. The round figures show ownership immediately after closing. The final split accounts for all later rounds.
+Divide the new investment by the post-money valuation to find the fraction issued to new investors. Subtract that fraction from one, then multiply each existing stake by the result. For the first round above, `60% × (1 − 20%) = 48%`. The round figures show ownership immediately after closing. The final split accounts for all later rounds.
 
 This model assumes a single price per share in each round. It excludes option pool increases, SAFE and convertible note conversions, secondary sales and purchases by existing holders. Ownership alone does not determine exit proceeds when liquidation preferences apply. To estimate how long the new cash might last, use the [cash runway calculator](../cash-runway-calculator/).

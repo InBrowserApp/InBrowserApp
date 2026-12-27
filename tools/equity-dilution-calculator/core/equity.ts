@@ -12,7 +12,10 @@ export const example: Scenario = {
   ],
 }
 
-const D = Decimal.clone({ precision: 56 })
+// Each 24-character input contributes up to 24 whole and 23 fractional
+// digits to a sum. Allow a carry per round and room for the starting stake.
+export const maxRounds = 10
+const D = Decimal.clone({ precision: 48 * maxRounds + 32 })
 function read(raw: string, lang: string) {
   const text = raw.trim().replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
   if (!text) return
@@ -28,8 +31,9 @@ export function calculate(input: Scenario, lang: string) {
   const start = read(input.start, lang)
   if (start === null || start?.gt(100))
     return { rows, field: "start", error: "invalidStart" as const }
-  let remaining = new D(1)
-  const investors: Decimal[] = []
+  let retained = new D(1)
+  let total = new D(1)
+  const weights: Decimal[] = []
   let missing = !start
   for (const [index, round] of input.rounds.entries()) {
     const value = read(round.value, lang)
@@ -49,25 +53,27 @@ export function calculate(input: Scenario, lang: string) {
       return { rows, field: "value" + index, error: "invalidPost" as const }
     if (missing || !start) continue
     const post = pre.plus(raise)
-    const kept = pre.div(post)
-    const issued = raise.div(post).times(100)
-    remaining = remaining.times(kept)
-    // Each subsequent round dilutes all earlier investors at the same rate.
-    for (const [i, stake] of investors.entries())
-      investors[i] = stake.times(kept)
-    investors.push(issued)
-    rows.push({ issued, after: start.times(remaining) })
+    // Keep a common denominator. Rounding recurring ratios between rounds
+    // can change the last displayed digit, even for an exact decimal tie.
+    for (const [i, weight] of weights.entries()) weights[i] = weight.times(pre)
+    weights.push(raise.times(total))
+    retained = retained.times(pre)
+    total = total.times(post)
+    rows.push({
+      issued: raise.times(100).div(post),
+      after: start.times(retained).div(total),
+    })
   }
   if (missing || !start) return { rows }
-  const final = start.times(remaining)
+  const lost = total.minus(retained)
   return {
     rows,
     result: {
-      final,
-      drop: start.minus(final),
-      dilution: new D(1).minus(remaining).times(100),
-      other: new D(100).minus(start).times(remaining),
-      investors,
+      final: start.times(retained).div(total),
+      drop: start.times(lost).div(total),
+      dilution: lost.times(100).div(total),
+      other: new D(100).minus(start).times(retained).div(total),
+      investors: weights.map((weight) => weight.times(100).div(total)),
     },
   }
 }

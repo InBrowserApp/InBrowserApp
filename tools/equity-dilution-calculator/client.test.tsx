@@ -96,3 +96,22 @@ test("keeps earlier stakes visible but stops at the first incomplete round", () 
     expect(result).toBeUndefined()
   }
 })
+
+test("rounds exact ties only after combining every round", () => {
+  for (const [start, value, raise, post, next, expected] of [
+    ["0.0015", "4", "1", "24", "7", "0.0009%"],
+    ["0.000216", "2", "1", "36", "11", "0.0001%"],
+  ] as const) {
+    const { result } = calculate(
+      {
+        start,
+        rounds: [
+          { basis: "pre", value, raise },
+          { basis: "post", value: post, raise: next },
+        ],
+      },
+      "en"
+    )
+    expect(format(result!.final, "en")).toBe(expected)
+  }
+})

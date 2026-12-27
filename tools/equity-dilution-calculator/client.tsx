@@ -4,7 +4,14 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { BookOpen, Eraser, Plus, Trash2 } from "@workspace/ui/icons"
-import { blank, example, calculate, format, type Round } from "./core/equity"
+import {
+  maxRounds,
+  blank,
+  example,
+  calculate,
+  format,
+  type Round,
+} from "./core/equity"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
@@ -26,11 +33,19 @@ export default function EquityDilutionCalculator({
   const percent = (v: Parameters<typeof format>[0]) => format(v, lang)
   const split =
     result &&
-    ([
-      [m.you, result.final],
-      [m.other, result.other],
-      ...result.investors.map((v, i) => [numbered(m.investors, i), v] as const),
-    ] as const)
+    (
+      [
+        [m.you, result.final],
+        [m.other, result.other],
+        ...result.investors.map(
+          (v, i) => [numbered(m.investors, i), v] as const
+        ),
+      ] as const
+    ).map(([label, stake]) => ({
+      label,
+      value: percent(stake),
+      width: stake.toNumber() + "%",
+    }))
   const points =
     result &&
     m.points.replace(
@@ -55,7 +70,7 @@ export default function EquityDilutionCalculator({
       line(m.dilution, percent(result.dilution)),
       m.drop + " · " + points,
       m.split,
-      ...split.map(([label, value]) => line(label, percent(value))),
+      ...split.map(({ label, value }) => line(label, value)),
       m.note,
     ].join("\n")
   function change(i: number, patch: Partial<Round>) {
@@ -181,7 +196,7 @@ export default function EquityDilutionCalculator({
           <Button
             className={action}
             variant="outline"
-            disabled={rounds.length >= 10}
+            disabled={rounds.length >= maxRounds}
             onClick={() => setInput({ ...input, rounds: [...rounds, blank] })}
           >
             <Plus data-icon="inline-start" />
@@ -227,9 +242,9 @@ export default function EquityDilutionCalculator({
               {stat(m.dilution, percent(result.dilution))}
               {stat(m.drop, points)}
               <h3 className="mt-2 border-t pt-4 font-semibold">{m.split}</h3>
-              {split.map(([label, value], i) => (
+              {split.map(({ label, value, width }, i) => (
                 <div className="grid gap-1.5" key={label}>
-                  {stat(label, percent(value))}
+                  {stat(label, value)}
                   <div
                     aria-hidden="true"
                     className="h-2 overflow-hidden rounded-full bg-muted"
@@ -239,7 +254,7 @@ export default function EquityDilutionCalculator({
                         "h-full rounded-full " +
                         (i === 0 ? "bg-primary" : "bg-sky-600 dark:bg-sky-400")
                       }
-                      style={{ width: value.toNumber() + "%" }}
+                      style={{ width }}
                     />
                   </div>
                 </div>
