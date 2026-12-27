@@ -1629,6 +1629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Tarih Listesi Oluşturucu",
+    slug: "date-list-generator",
+  },
+  {
+    category: "time",
     name: "Yılın Kaçıncı Günü Hesaplama",
     slug: "day-of-year-calculator",
   },

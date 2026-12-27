@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de lista de datas",
+  "description": "Liste datas entre duas datas por dia, semana ou mês. Filtre dias úteis ou fins de semana, adicione os dias da semana e copie a lista ou descarregue-a em texto."
+}

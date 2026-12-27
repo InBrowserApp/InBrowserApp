@@ -1,0 +1,4 @@
+{
+  "name": "Date List Generator",
+  "description": "List dates between two dates by day, week or month. Filter for weekdays or weekends, add day names and copy the list into a spreadsheet or download it as text."
+}

@@ -1629,6 +1629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Tạo danh sách ngày",
+    slug: "date-list-generator",
+  },
+  {
+    category: "time",
     name: "Công cụ tính ngày thứ mấy trong năm",
     slug: "day-of-year-calculator",
   },

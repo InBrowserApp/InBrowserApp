@@ -1,0 +1,4 @@
+{
+  "name": "Datolistegenerator",
+  "description": "List opp datoer mellom to datoer per dag, uke eller måned. Filtrer på hverdager eller helger, legg til ukedager og kopier listen eller last den ned som tekst."
+}
