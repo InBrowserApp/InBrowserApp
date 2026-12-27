@@ -703,6 +703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "diagram",
+    name: "إنشاء مخطط بلاند–ألتمان",
+    slug: "bland-altman-plot-maker",
+  },
+  {
     category: "music",
     name: "مخططات فارغة لكوردات الغيتار ولوحة الأصابع",
     slug: "blank-guitar-diagrams",

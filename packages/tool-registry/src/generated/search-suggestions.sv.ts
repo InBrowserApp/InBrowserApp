@@ -703,6 +703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "diagram",
+    name: "Skapa ett Bland–Altman-diagram",
+    slug: "bland-altman-plot-maker",
+  },
+  {
     category: "music",
     name: "Tomma ackorddiagram och greppbrädor för gitarr",
     slug: "blank-guitar-diagrams",

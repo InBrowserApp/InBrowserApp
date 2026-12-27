@@ -1,0 +1,4 @@
+{
+  "name": "Skapa ett Bland–Altman-diagram",
+  "description": "Visa skillnaderna mellan parade mätvärden mot parens medelvärden. Beräkna bias och 95 % överensstämmelsegränser, hitta par utanför gränserna och exportera som PNG, SVG eller CSV."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Bland–Altman-plot maken",
+  "description": "Zet de verschillen tussen gepaarde metingen uit tegen de gemiddelden. Bereken de bias en de 95%-overeenstemmingsgrenzen, vind paren buiten de grenzen en exporteer als PNG, SVG of CSV."
+}

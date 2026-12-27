@@ -1,0 +1,4 @@
+{
+  "name": "Vẽ biểu đồ Bland–Altman",
+  "description": "Dán các cặp số đo để vẽ biểu đồ chênh lệch theo trung bình. Tính độ chệch và giới hạn đồng thuận 95%, tìm các cặp ngoài giới hạn rồi xuất PNG, SVG hoặc CSV."
+}

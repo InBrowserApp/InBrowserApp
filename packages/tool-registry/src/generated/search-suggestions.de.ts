@@ -703,6 +703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "diagram",
+    name: "Bland–Altman-Diagramm erstellen",
+    slug: "bland-altman-plot-maker",
+  },
+  {
     category: "music",
     name: "Leere Akkord- und Griffbrettdiagramme für Gitarre",
     slug: "blank-guitar-diagrams",

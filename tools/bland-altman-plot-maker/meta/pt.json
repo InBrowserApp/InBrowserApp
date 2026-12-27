@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de gráfico de Bland–Altman",
+  "description": "Compare as diferenças e as médias de medidas pareadas. Calcule o viés e os limites de concordância de 95%, identifique pares fora dos limites e exporte em PNG, SVG ou CSV."
+}

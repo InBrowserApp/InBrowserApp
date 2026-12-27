@@ -1,0 +1,4 @@
+{
+  "name": "Penjana Plot Bland–Altman",
+  "description": "Tampal bacaan berpasangan untuk memplot beza melawan min. Kira bias dan had persetujuan 95%, kenal pasti pasangan di luar had dan eksport PNG, SVG atau CSV."
+}

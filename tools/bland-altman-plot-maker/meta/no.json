@@ -1,0 +1,4 @@
+{
+  "name": "Lag et Bland–Altman-plott",
+  "description": "Plott differansene mot gjennomsnittene for parvise målinger. Beregn gjennomsnittlig differanse og 95 % samsvarsgrenser, finn par utenfor grensene og eksporter som PNG, SVG eller CSV."
+}

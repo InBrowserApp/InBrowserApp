@@ -1,0 +1,4 @@
+{
+  "name": "Bland–Altman Plot Maker",
+  "description": "Paste paired measurements to plot differences against means. Calculate bias and 95% limits of agreement, find pairs outside the limits and export PNG, SVG or CSV."
+}

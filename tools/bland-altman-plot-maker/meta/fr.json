@@ -1,0 +1,4 @@
+{
+  "name": "Créer un graphique de Bland–Altman",
+  "description": "Tracez les différences en fonction des moyennes de mesures appariées. Calculez le biais et les limites d’accord à 95 %, repérez les points hors limites et exportez en PNG, SVG ou CSV."
+}

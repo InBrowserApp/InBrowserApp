@@ -703,6 +703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "diagram",
+    name: "Bland–Altman 一致性圖產生器",
+    slug: "bland-altman-plot-maker",
+  },
+  {
     category: "music",
     name: "空白吉他和弦圖與指板圖",
     slug: "blank-guitar-diagrams",

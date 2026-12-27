@@ -703,6 +703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "diagram",
+    name: "ब्लैंड–ऑल्टमैन प्लॉट मेकर",
+    slug: "bland-altman-plot-maker",
+  },
+  {
     category: "music",
     name: "गिटार के खाली कॉर्ड और फ़्रेटबोर्ड डायग्राम",
     slug: "blank-guitar-diagrams",

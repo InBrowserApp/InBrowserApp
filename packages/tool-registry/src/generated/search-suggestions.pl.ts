@@ -703,6 +703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blake3-hash-text-or-file",
   },
   {
+    category: "diagram",
+    name: "Kreator wykresów Blanda–Altmana",
+    slug: "bland-altman-plot-maker",
+  },
+  {
     category: "music",
     name: "Puste diagramy akordów i gryfu gitary",
     slug: "blank-guitar-diagrams",
