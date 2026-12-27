@@ -6,7 +6,7 @@ HAR (HTTP Archive) menyimpan permintaan jaringan sebagai JSON bersarang. Setiap 
 
 ## Temukan permintaan yang lambat atau besar
 
-Urutkan `duration_ms` dari terbesar ke terkecil atau kelompokkan baris berdasarkan `host` untuk melihat layanan dengan lalu lintas terbanyak. Misalnya, jika permintaan memakan 850 ms dan `wait_ms` bernilai 700, sebagian besar waktu digunakan untuk menunggu respons dimulai.
+Urutkan `duration_ms` dari terbesar ke terkecil untuk menemukan permintaan paling lambat. Untuk membandingkan lalu lintas, jumlahkan nilai `transfer_bytes` yang tersedia untuk setiap `host`. Misalnya, jika permintaan memakan 850 ms dan `wait_ms` bernilai 700, sebagian besar waktu digunakan untuk menunggu respons dimulai.
 
 - **Waktu**. Kolom fase menggunakan milidetik. Waktu TLS di `ssl_ms` termasuk dalam `connect_ms`, sehingga menjumlahkan keduanya menghitungnya dua kali. Permintaan dapat tumpang tindih, sehingga menjumlahkan durasinya dapat melebihkan waktu pemuatan halaman.
 - **Ukuran**. `body_bytes` mengukur isi respons yang tercatat dan `content_bytes` ukurannya setelah didekode. `transfer_bytes` tersedia jika browser mencatat `_transferSize`. Pengukuran yang hilang dan nilai pengganti negatif dibiarkan kosong. Nol tetap nol.

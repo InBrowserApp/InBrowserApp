@@ -6,7 +6,7 @@ HAR (HTTP Archive), ağ isteklerini iç içe JSON olarak saklar. `log.entries` i
 
 ## Yavaş veya büyük istekleri bulun
 
-En çok trafiğe neden olan hizmetleri görmek için `duration_ms` değerini büyükten küçüğe sıralayın veya satırları `host` alanına göre gruplayın. Örneğin bir istek 850 ms sürdüyse ve `wait_ms` değeri 700 ise sürenin çoğu yanıtın başlamasını bekleyerek geçmiştir.
+En yavaş istekleri bulmak için `duration_ms` değerlerini büyükten küçüğe sıralayın. Trafiği karşılaştırmak için her `host` için kaydedilen `transfer_bytes` değerlerini toplayın. Örneğin bir istek 850 ms sürdüyse ve `wait_ms` değeri 700 ise sürenin çoğu yanıtın başlamasını bekleyerek geçmiştir.
 
 - **Zamanlama**. Aşama sütunları milisaniye kullanır. `ssl_ms` içindeki TLS süresi `connect_ms` değerine dahildir. İkisini toplamak bu süreyi iki kez sayar. İstekler çakışabilir, bu yüzden sürelerin toplamı sayfa yükleme süresinden fazla olabilir.
 - **Boyut**. `body_bytes` kaydedilen yanıt gövdesinin, `content_bytes` ise kodu çözülmüş içeriğin boyutunu ölçer. Tarayıcı `_transferSize` değerini kaydettiyse `transfer_bytes` kullanılabilir. Eksik ölçümler ve negatif yer tutucu değerler boş bırakılır. Sıfır değişmez.

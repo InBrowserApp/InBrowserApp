@@ -6,7 +6,7 @@ Un fichier HAR (HTTP Archive) stocke les requêtes réseau sous forme de JSON im
 
 ## Trouver les requêtes lentes ou volumineuses
 
-Triez `duration_ms` par ordre décroissant ou regroupez les lignes par `host` pour repérer les services qui génèrent le plus de trafic. Par exemple, si une requête a duré 850 ms et que `wait_ms` valait 700, l’essentiel du temps correspond à l’attente du début de la réponse.
+Triez `duration_ms` par ordre décroissant pour repérer les requêtes les plus lentes. Pour comparer le trafic, additionnez les valeurs disponibles de `transfer_bytes` pour chaque `host`. Par exemple, si une requête a duré 850 ms et que `wait_ms` valait 700, l’essentiel du temps correspond à l’attente du début de la réponse.
 
 - **Durées**. Les colonnes de phase utilisent des millisecondes. La durée TLS dans `ssl_ms` est comprise dans `connect_ms`. Additionner les deux la compte deux fois. Les requêtes peuvent se chevaucher, donc leur somme peut surestimer le temps de chargement.
 - **Taille**. `body_bytes` mesure le corps de réponse enregistré et `content_bytes` sa taille décodée. `transfer_bytes` est disponible si le navigateur a enregistré `_transferSize`. Les mesures absentes et les valeurs négatives de remplacement restent vides. Zéro reste zéro.

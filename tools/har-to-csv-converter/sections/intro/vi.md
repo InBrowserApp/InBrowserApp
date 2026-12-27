@@ -6,7 +6,7 @@ HAR (HTTP Archive) lưu các yêu cầu mạng dưới dạng JSON lồng nhau. 
 
 ## Tìm yêu cầu chậm hoặc có dung lượng lớn
 
-Sắp xếp `duration_ms` từ lớn đến nhỏ hoặc nhóm các dòng theo `host` để xem dịch vụ nào chiếm nhiều lưu lượng nhất. Ví dụ, nếu một yêu cầu mất 850 ms và `wait_ms` là 700, phần lớn thời gian được dùng để chờ phản hồi bắt đầu.
+Sắp xếp `duration_ms` theo thứ tự giảm dần để tìm các yêu cầu chậm nhất. Để so sánh lưu lượng, hãy cộng các giá trị `transfer_bytes` đã ghi nhận theo từng `host`. Ví dụ, nếu một yêu cầu mất 850 ms và `wait_ms` là 700, phần lớn thời gian được dùng để chờ phản hồi bắt đầu.
 
 - **Thời gian**. Các cột giai đoạn dùng đơn vị mili giây. Thời gian TLS trong `ssl_ms` đã nằm trong `connect_ms`, nên cộng cả hai sẽ tính trùng. Các yêu cầu có thể chồng lấp, vì vậy cộng thời lượng có thể làm thời gian tải trang cao hơn thực tế.
 - **Dung lượng**. `body_bytes` đo nội dung phản hồi được ghi lại và `content_bytes` là dung lượng sau giải mã. `transfer_bytes` có sẵn khi trình duyệt ghi `_transferSize`. Các phép đo thiếu và giá trị giữ chỗ âm được để trống. Giá trị không vẫn là không.

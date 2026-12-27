@@ -6,7 +6,7 @@ En HAR-fil (HTTP Archive) lagrar nätverksbegäranden som nästlad JSON. Varje o
 
 ## Hitta långsamma eller stora begäranden
 
-Sortera `duration_ms` från störst till minst eller gruppera rader efter `host` för att se vilka tjänster som står för mest trafik. Om en begäran till exempel tog 850 ms och `wait_ms` var 700 gick största delen av tiden åt till att vänta på att svaret skulle börja.
+Sortera `duration_ms` i fallande ordning för att hitta de långsammaste begärandena. Jämför datatrafiken genom att summera de tillgängliga värdena i `transfer_bytes` per `host`. Om en begäran till exempel tog 850 ms och `wait_ms` var 700 gick största delen av tiden åt till att vänta på att svaret skulle börja.
 
 - **Tider**. Faskolumnerna använder millisekunder. TLS-tiden i `ssl_ms` ingår i `connect_ms`. Om båda adderas räknas den två gånger. Begäranden kan överlappa, så summan av deras varaktigheter kan överskatta sidans laddningstid.
 - **Storlek**. `body_bytes` mäter den inspelade svarskroppen och `content_bytes` dess avkodade storlek. `transfer_bytes` finns när webbläsaren har registrerat `_transferSize`. Saknade mätningar och negativa platshållare lämnas tomma. Noll förblir noll.

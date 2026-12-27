@@ -6,7 +6,7 @@ Een HAR-bestand (HTTP Archive) slaat netwerkverzoeken op als geneste JSON. Elk i
 
 ## Trage of grote verzoeken vinden
 
-Sorteer `duration_ms` van hoog naar laag of groepeer rijen op `host` om te zien welke diensten het meeste verkeer veroorzaken. Als een verzoek bijvoorbeeld 850 ms duurde en `wait_ms` 700 was, ging de meeste tijd op aan het wachten tot het antwoord begon.
+Sorteer `duration_ms` van hoog naar laag om de traagste verzoeken te vinden. Vergelijk het dataverkeer door de beschikbare waarden van `transfer_bytes` per `host` op te tellen. Als een verzoek bijvoorbeeld 850 ms duurde en `wait_ms` 700 was, ging de meeste tijd op aan het wachten tot het antwoord begon.
 
 - **Tijdmeting**. De fasekolommen gebruiken milliseconden. De TLS-tijd in `ssl_ms` is inbegrepen in `connect_ms`. Als je beide optelt, tel je die tijd dubbel. Verzoeken kunnen overlappen, waardoor de som van hun duur de laadtijd kan overschatten.
 - **Grootte**. `body_bytes` meet de opgenomen antwoordinhoud en `content_bytes` de gedecodeerde grootte. `transfer_bytes` is beschikbaar als de browser `_transferSize` heeft vastgelegd. Ontbrekende metingen en negatieve plaatsaanduidingen blijven leeg. Nul blijft nul.

@@ -6,7 +6,7 @@ A HAR (HTTP Archive) stores network requests as nested JSON. Each item in `log.e
 
 ## Find slow or large requests
 
-Sort `duration_ms` from largest to smallest or group rows by `host` to see which services account for the most traffic. For example, if a request took 850 ms and `wait_ms` was 700, most of its time was spent waiting for the response to start.
+Sort `duration_ms` in descending order to find the slowest requests. To compare traffic, sum the available `transfer_bytes` values for each `host` and sort the totals from largest to smallest. For example, if a request took 850 ms and `wait_ms` was 700, most of its time was spent waiting for the response to start.
 
 - **Timing**. The phase columns use milliseconds. TLS time in `ssl_ms` is included in `connect_ms`. Adding both counts it twice. Requests may overlap, so summing their durations can overstate page load time.
 - **Size**. `body_bytes` measures the recorded response body and `content_bytes` its decoded size. `transfer_bytes` is available when the browser recorded `_transferSize`. Missing measurements and negative placeholders are blank. Zero stays zero.

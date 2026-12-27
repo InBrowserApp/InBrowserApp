@@ -151,7 +151,7 @@ export default function HarToCsv({
                         {row.map((cell, j) => (
                           <td
                             key={j}
-                            className="min-w-0 align-top [overflow-wrap:anywhere] sm:p-2"
+                            className="min-w-0 align-top [overflow-wrap:anywhere] sm:p-2 rtl:text-right"
                           >
                             <span
                               aria-hidden="true"

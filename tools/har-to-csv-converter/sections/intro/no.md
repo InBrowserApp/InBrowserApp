@@ -6,7 +6,7 @@ En HAR-fil (HTTP Archive) lagrer nettverksforespørsler som nøstet JSON. Hvert 
 
 ## Finn trege eller store forespørsler
 
-Sorter `duration_ms` fra størst til minst eller grupper rader etter `host` for å se hvilke tjenester som står for mest trafikk. Hvis en forespørsel for eksempel tok 850 ms og `wait_ms` var 700, gikk mesteparten av tiden med til å vente på at svaret skulle begynne.
+Sorter `duration_ms` i synkende rekkefølge for å finne de tregeste forespørslene. Sammenlign datatrafikken ved å summere de tilgjengelige verdiene i `transfer_bytes` for hver `host`. Hvis en forespørsel for eksempel tok 850 ms og `wait_ms` var 700, gikk mesteparten av tiden med til å vente på at svaret skulle begynne.
 
 - **Tider**. Fasekolonnene bruker millisekunder. TLS-tiden i `ssl_ms` er inkludert i `connect_ms`. Legger du sammen begge, telles den to ganger. Forespørsler kan overlappe, så summen av varighetene kan overvurdere lastetiden.
 - **Størrelse**. `body_bytes` måler den registrerte svarkroppen og `content_bytes` den dekodede størrelsen. `transfer_bytes` er tilgjengelig når nettleseren har registrert `_transferSize`. Manglende målinger og negative plassholdere står tomme. Null forblir null.

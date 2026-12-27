@@ -6,7 +6,7 @@ HAR (HTTP Archive) przechowuje żądania sieciowe jako zagnieżdżony JSON. Każ
 
 ## Znajdź wolne lub duże żądania
 
-Posortuj `duration_ms` malejąco lub pogrupuj wiersze według `host`, aby zobaczyć, które usługi generują najwięcej ruchu. Na przykład jeśli żądanie trwało 850 ms, a `wait_ms` wynosiło 700, większość czasu upłynęła w oczekiwaniu na początek odpowiedzi.
+Posortuj `duration_ms` malejąco, aby znaleźć najwolniejsze żądania. Aby porównać ruch, zsumuj dostępne wartości `transfer_bytes` dla każdej wartości `host`. Na przykład jeśli żądanie trwało 850 ms, a `wait_ms` wynosiło 700, większość czasu upłynęła w oczekiwaniu na początek odpowiedzi.
 
 - **Czas**. Kolumny faz używają milisekund. Czas TLS w `ssl_ms` jest zawarty w `connect_ms`. Dodanie obu wartości liczy go dwukrotnie. Żądania mogą się nakładać, więc suma ich czasów może zawyżyć czas ładowania strony.
 - **Rozmiar**. `body_bytes` oznacza zarejestrowany rozmiar treści odpowiedzi, a `content_bytes` jej rozmiar po dekodowaniu. `transfer_bytes` jest dostępne, jeśli przeglądarka zapisała `_transferSize`. Brakujące pomiary i ujemne wartości zastępcze są puste. Zero pozostaje zerem.

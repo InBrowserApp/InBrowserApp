@@ -6,7 +6,7 @@ Um HAR (HTTP Archive) armazena solicitações de rede como JSON aninhado. Cada i
 
 ## Encontrar solicitações lentas ou grandes
 
-Ordene `duration_ms` do maior para o menor ou agrupe as linhas por `host` para ver quais serviços geram mais tráfego. Por exemplo, se uma solicitação levou 850 ms e `wait_ms` foi 700, a maior parte do tempo foi gasta aguardando o início da resposta.
+Ordene `duration_ms` do maior para o menor para identificar as solicitações mais lentas. Para comparar o tráfego, some os valores disponíveis de `transfer_bytes` por `host`. Por exemplo, se uma solicitação levou 850 ms e `wait_ms` foi 700, a maior parte do tempo foi gasta aguardando o início da resposta.
 
 - **Tempos**. As colunas de fase usam milissegundos. O tempo TLS em `ssl_ms` está incluído em `connect_ms`. Somar os dois o conta duas vezes. As solicitações podem se sobrepor, então somar suas durações pode superestimar o tempo de carregamento.
 - **Tamanho**. `body_bytes` mede o corpo da resposta registrado e `content_bytes` seu tamanho decodificado. `transfer_bytes` fica disponível quando o navegador registrou `_transferSize`. Medições ausentes e valores negativos de substituição ficam em branco. Zero continua zero.

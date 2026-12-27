@@ -6,7 +6,7 @@ HAR (HTTP Archive) menyimpan permintaan rangkaian sebagai JSON bersarang. Setiap
 
 ## Cari permintaan yang perlahan atau besar
 
-Isih `duration_ms` dari terbesar ke terkecil atau kumpulkan baris mengikut `host` untuk melihat perkhidmatan yang menggunakan trafik paling banyak. Contohnya, jika permintaan mengambil 850 ms dan `wait_ms` ialah 700, kebanyakan masa digunakan untuk menunggu respons bermula.
+Isih `duration_ms` mengikut tertib menurun untuk mencari permintaan paling perlahan. Untuk membandingkan trafik, jumlahkan nilai `transfer_bytes` yang tersedia bagi setiap `host`. Contohnya, jika permintaan mengambil 850 ms dan `wait_ms` ialah 700, kebanyakan masa digunakan untuk menunggu respons bermula.
 
 - **Masa**. Lajur fasa menggunakan milisaat. Masa TLS dalam `ssl_ms` termasuk dalam `connect_ms`, jadi menambah kedua-duanya akan mengiranya dua kali. Permintaan boleh bertindih, jadi jumlah tempohnya mungkin melebihkan masa pemuatan halaman.
 - **Saiz**. `body_bytes` mengukur badan respons yang direkodkan dan `content_bytes` saiznya selepas dinyahkod. `transfer_bytes` tersedia apabila pelayar merekodkan `_transferSize`. Pengukuran yang tiada dan pemegang tempat negatif dibiarkan kosong. Sifar kekal sifar.

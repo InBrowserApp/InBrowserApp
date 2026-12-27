@@ -33,6 +33,11 @@ function measure(value: unknown) {
 function text(value: unknown) {
   return typeof value === "string" ? guardCsvDelimiters(value) : ""
 }
+function previewCell(value: string) {
+  return value.length > 512
+    ? value.slice(0, 511).replace(/[\uD800-\uDBFF]$/, "") + "…"
+    : value
+}
 function address(raw: string) {
   // Never fall back to the original URL. It can contain credentials or inline data.
   try {
@@ -97,11 +102,7 @@ export async function convert(file: File): Promise<Result> {
     ])
     if (preview.length < 10)
       preview.push(
-        [method, host + path, String(status), String(duration)].map((value) =>
-          value.length > 512
-            ? value.slice(0, 511).replace(/[\uD800-\uDBFF]$/, "") + "…"
-            : value
-        )
+        [method, host + path, String(status), String(duration)].map(previewCell)
       )
   }
   const csv = writeCsv(

@@ -6,7 +6,7 @@ Eine HAR-Datei (HTTP Archive) speichert Netzwerkanfragen als verschachteltes JSO
 
 ## Langsame oder große Anfragen finden
 
-Sortiere `duration_ms` absteigend oder gruppiere Zeilen nach `host`, um die Dienste mit dem meisten Datenverkehr zu finden. Dauerte eine Anfrage etwa 850 ms und betrug `wait_ms` 700, entfiel der größte Teil auf das Warten bis zum Beginn der Antwort.
+Sortiere `duration_ms` absteigend, um die langsamsten Anfragen zu finden. Vergleiche den Datenverkehr, indem du die verfügbaren Werte in `transfer_bytes` pro `host` summierst. Dauerte eine Anfrage etwa 850 ms und betrug `wait_ms` 700, entfiel der größte Teil auf das Warten bis zum Beginn der Antwort.
 
 - **Zeitmessung**. Die Phasenspalten verwenden Millisekunden. Die TLS-Zeit in `ssl_ms` ist in `connect_ms` enthalten. Wer beide addiert, zählt sie doppelt. Anfragen können sich überlappen, sodass die Summe ihrer Dauer die Ladezeit überschätzen kann.
 - **Größe**. `body_bytes` misst den aufgezeichneten Antwortinhalt und `content_bytes` dessen dekodierte Größe. `transfer_bytes` ist verfügbar, wenn der Browser `_transferSize` aufgezeichnet hat. Fehlende Messungen und negative Platzhalter bleiben leer. Null bleibt null.
