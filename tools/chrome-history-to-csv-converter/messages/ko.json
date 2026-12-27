@@ -1,0 +1,22 @@
+{
+  "chooseFile": "방문 기록 JSON 선택",
+  "changeFile": "파일 변경",
+  "dropHint": "Chrome 방문 기록 JSON을 여기에 놓으세요",
+  "privacy": "방문 기록은 이 브라우저에 남으며 페이지를 열지 않습니다.",
+  "example": "예시 사용",
+  "clear": "지우기",
+  "download": "CSV 다운로드",
+  "busy": "방문 기록 읽는 중…",
+  "error": "파일을 읽을 수 없습니다. 압축을 푼 UTF-8 JSON 파일을 선택하세요.",
+  "large": "50 MiB 이하, 방문 250,000건 이하의 파일을 선택하세요.",
+  "invalid": "Browser History 배열이 있는 Chrome 내보내기 파일을 선택하세요. 모든 방문에는 URL과 유효한 time_usec가 필요합니다.",
+  "empty": "이 Chrome 방문 기록에 방문이 없습니다.",
+  "total": "방문",
+  "sites": "고유 호스트 이름",
+  "preview": "최대 10건 미리보기입니다. CSV에는 개인 검색을 드러낼 수 있는 전체 URL과 모든 방문이 포함됩니다.",
+  "time": "방문 시간 (UTC)",
+  "host": "호스트 이름",
+  "title": "페이지 제목",
+  "sampleArticle": "도시 공원 지도",
+  "sampleBook": "도서관 운영 시간"
+}

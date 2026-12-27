@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Scegli JSON della cronologia",
+  "changeFile": "Cambia file",
+  "dropHint": "Rilascia qui il JSON della cronologia Chrome",
+  "privacy": "La cronologia rimane in questo browser. Nessuna pagina viene aperta.",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "download": "Scarica CSV",
+  "busy": "Lettura visite…",
+  "error": "Impossibile leggere il file. Scegli il file JSON UTF-8 estratto.",
+  "large": "Scegli un file fino a 50 MiB con al massimo 250.000 visite.",
+  "invalid": "Scegli un’esportazione Chrome con un array Browser History. Ogni visita richiede un URL e un timestamp time_usec valido.",
+  "empty": "Questa esportazione della cronologia Chrome non contiene visite.",
+  "total": "Visite",
+  "sites": "Nomi host unici",
+  "preview": "Anteprima di massimo 10 visite. Il CSV include tutte le visite e gli URL completi, che possono rivelare ricerche private.",
+  "time": "Visitato (UTC)",
+  "host": "Nome host",
+  "title": "Titolo pagina",
+  "sampleArticle": "Mappa del parco cittadino",
+  "sampleBook": "Orari della biblioteca"
+}

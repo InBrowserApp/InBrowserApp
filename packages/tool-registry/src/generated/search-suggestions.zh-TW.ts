@@ -1173,6 +1173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chromatic-tuner",
   },
   {
+    category: "web",
+    name: "Chrome 瀏覽紀錄轉 CSV",
+    slug: "chrome-history-to-csv-converter",
+  },
+  {
     category: "network",
     name: "Chrome NetLog 檢視器",
     slug: "chrome-netlog-viewer",

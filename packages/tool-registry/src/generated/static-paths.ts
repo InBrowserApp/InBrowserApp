@@ -21530,6 +21530,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "chrome-history-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "chrome-history-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "chrome-netlog-viewer",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "محول سجل Chrome إلى CSV",
+  "description": "حوّل ملف JSON لسجل Chrome من Google Takeout إلى CSV لبرنامج Excel. احتفظ بكل زيارة مع وقت UTC واسم المضيف والعنوان وURL الكامل. يبقى السجل في متصفحك."
+}

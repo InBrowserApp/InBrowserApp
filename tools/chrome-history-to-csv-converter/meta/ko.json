@@ -1,0 +1,4 @@
+{
+  "name": "Chrome 방문 기록 CSV 변환기",
+  "description": "Google 테이크아웃 Chrome 방문 기록 JSON을 CSV로 변환하고 각 방문의 UTC 시간, 호스트 이름, 제목과 전체 URL을 보존합니다."
+}

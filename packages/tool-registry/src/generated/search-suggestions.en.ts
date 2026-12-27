@@ -1173,6 +1173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chromatic-tuner",
   },
   {
+    category: "web",
+    name: "Chrome History to CSV Converter",
+    slug: "chrome-history-to-csv-converter",
+  },
+  {
     category: "network",
     name: "Chrome NetLog Viewer",
     slug: "chrome-netlog-viewer",

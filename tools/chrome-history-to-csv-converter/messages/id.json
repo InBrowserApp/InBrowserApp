@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih JSON riwayat",
+  "changeFile": "Ganti file",
+  "dropHint": "Jatuhkan JSON riwayat Chrome di sini",
+  "privacy": "Riwayat tetap di browser ini. Tidak ada halaman yang dibuka.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "download": "Unduh CSV",
+  "busy": "Membaca kunjungan…",
+  "error": "File tidak dapat dibaca. Pilih JSON UTF-8 yang telah diekstrak.",
+  "large": "Pilih file hingga 50 MiB dengan maksimal 250.000 kunjungan.",
+  "invalid": "Pilih ekspor Chrome dengan array Browser History. Setiap kunjungan memerlukan URL dan time_usec valid.",
+  "empty": "Ekspor riwayat Chrome ini tidak berisi kunjungan.",
+  "total": "Kunjungan",
+  "sites": "Nama host unik",
+  "preview": "Pratinjau hingga 10 kunjungan. CSV mencakup semua kunjungan dan URL lengkap yang dapat mengungkap pencarian pribadi.",
+  "time": "Dikunjungi (UTC)",
+  "host": "Nama host",
+  "title": "Judul halaman",
+  "sampleArticle": "Peta taman kota",
+  "sampleBook": "Jam buka perpustakaan"
+}

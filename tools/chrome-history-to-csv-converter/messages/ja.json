@@ -1,0 +1,22 @@
+{
+  "chooseFile": "履歴JSONを選択",
+  "changeFile": "ファイルを変更",
+  "dropHint": "Chrome履歴JSONをここにドロップ",
+  "privacy": "履歴はこのブラウザー内に留まり、ページは開きません。",
+  "example": "例を試す",
+  "clear": "クリア",
+  "download": "CSVをダウンロード",
+  "busy": "アクセス履歴を読み込み中…",
+  "error": "読み取れませんでした。展開したUTF-8 JSONを選択してください。",
+  "large": "50 MiB以下、アクセス250,000件以下のファイルを選択してください。",
+  "invalid": "Browser History配列を含むChromeエクスポートを選択してください。各アクセスにはURLと有効なtime_usecが必要です。",
+  "empty": "このChrome履歴にはアクセスがありません。",
+  "total": "アクセス数",
+  "sites": "一意のホスト名",
+  "preview": "最大10件のプレビューです。CSVには全アクセスと、個人の検索がわかる可能性のある完全なURLが含まれます。",
+  "time": "アクセス日時（UTC）",
+  "host": "ホスト名",
+  "title": "ページタイトル",
+  "sampleArticle": "都市公園の地図",
+  "sampleBook": "図書館の開館時間"
+}

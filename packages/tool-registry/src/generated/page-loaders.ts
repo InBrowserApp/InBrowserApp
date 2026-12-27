@@ -316,6 +316,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "chord-progression-builder": () =>
     import("@tool/chord-progression-builder/page"),
   "chromatic-tuner": () => import("@tool/chromatic-tuner/page"),
+  "chrome-history-to-csv-converter": () =>
+    import("@tool/chrome-history-to-csv-converter/page"),
   "chrome-netlog-viewer": () => import("@tool/chrome-netlog-viewer/page"),
   "cidr-parser": () => import("@tool/cidr-parser/page"),
   "cidrs-merger-excluder": () => import("@tool/cidrs-merger-excluder/page"),

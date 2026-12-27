@@ -1,0 +1,4 @@
+{
+  "name": "Chrome履歴をCSVに変換",
+  "description": "Google TakeoutのChrome履歴JSONをCSVに変換。各アクセスのUTC日時、ホスト名、タイトル、完全なURLを保持します。"
+}

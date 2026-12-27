@@ -1,0 +1,4 @@
+{
+  "name": "Chrome 浏览记录转 CSV",
+  "description": "将 Google 导出（Takeout）中的 Chrome 浏览记录 JSON 转换为可在 Excel 中打开的 CSV。保留每次访问的 UTC 时间、主机名、网页标题和完整网址，全部在本地处理。"
+}

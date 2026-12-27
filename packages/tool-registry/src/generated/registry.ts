@@ -31610,6 +31610,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["metronome", "microphone-test"],
   },
   {
+    slug: "chrome-history-to-csv-converter",
+    category: "web",
+    secondaryCategories: ["spreadsheet"],
+    icon: "clock3",
+    tags: [
+      "chrome history to CSV",
+      "google takeout",
+      "browser history",
+      "history.json",
+      "Chrome history export",
+      "browsing history",
+      "visit timestamps",
+      "time_usec",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "محول سجل Chrome إلى CSV",
+        description:
+          "حوّل ملف JSON لسجل Chrome من Google Takeout إلى CSV لبرنامج Excel. احتفظ بكل زيارة مع وقت UTC واسم المضيف والعنوان وURL الكامل. يبقى السجل في متصفحك.",
+      },
+      de: {
+        name: "Chrome-Verlauf in CSV umwandeln",
+        description:
+          "Den Chrome-Verlauf aus Google Takeout lokal von JSON in CSV für Excel umwandeln. Jeder Besuch enthält UTC-Zeit, Hostnamen, Seitentitel und vollständige URL.",
+      },
+      en: {
+        name: "Chrome History to CSV Converter",
+        description:
+          "Convert Google Takeout Chrome history JSON to CSV for Excel. Keep each visit with its UTC time, hostname, title and full URL. Your history stays in your browser.",
+      },
+      es: {
+        name: "Conversor del historial de Chrome a CSV",
+        description:
+          "Convierte el JSON del historial de Chrome de Google Takeout a CSV para Excel. Conserva cada visita con hora UTC, nombre de host, título y URL completa. El historial permanece en el navegador.",
+      },
+      fr: {
+        name: "Convertir l’historique Chrome en CSV",
+        description:
+          "Convertissez le JSON de l’historique Chrome de Google Takeout en CSV pour Excel. Retrouvez la date UTC, l’hôte, le titre et l’URL complète de chaque visite en local.",
+      },
+      he: {
+        name: "ממיר היסטוריית Chrome ל-CSV",
+        description:
+          "המרת JSON של היסטוריית Chrome מ-Google Takeout ל-CSV עבור Excel. שמרו כל ביקור עם זמן UTC, שם מארח, כותרת וכתובת מלאה. ההיסטוריה נשארת בדפדפן.",
+      },
+      hi: {
+        name: "Chrome इतिहास से CSV कन्वर्टर",
+        description:
+          "Google Takeout Chrome इतिहास JSON को Excel के लिए CSV में बदलें। हर विज़िट का UTC समय, होस्टनाम, शीर्षक और पूरा URL रखें। इतिहास ब्राउज़र में रहता है।",
+      },
+      id: {
+        name: "Konverter Riwayat Chrome ke CSV",
+        description:
+          "Ubah JSON riwayat Chrome dari Google Takeout menjadi CSV dengan waktu UTC, nama host, judul dan URL lengkap setiap kunjungan.",
+      },
+      it: {
+        name: "Cronologia Chrome in CSV",
+        description:
+          "Converti il JSON della cronologia Chrome di Google Takeout in CSV per Excel. Conserva ogni visita con ora UTC, nome host, titolo e URL completo. La cronologia rimane nel browser.",
+      },
+      ja: {
+        name: "Chrome履歴をCSVに変換",
+        description:
+          "Google TakeoutのChrome履歴JSONをCSVに変換。各アクセスのUTC日時、ホスト名、タイトル、完全なURLを保持します。",
+      },
+      ko: {
+        name: "Chrome 방문 기록 CSV 변환기",
+        description:
+          "Google 테이크아웃 Chrome 방문 기록 JSON을 CSV로 변환하고 각 방문의 UTC 시간, 호스트 이름, 제목과 전체 URL을 보존합니다.",
+      },
+      ms: {
+        name: "Penukar Sejarah Chrome kepada CSV",
+        description:
+          "Tukarkan JSON sejarah Chrome daripada Google Takeout kepada CSV dengan masa UTC, nama hos, tajuk dan URL penuh setiap lawatan.",
+      },
+      nl: {
+        name: "Chrome-geschiedenis naar CSV",
+        description:
+          "Converteer Google Takeout-JSON met Chrome-geschiedenis naar CSV voor Excel. Behoud elk bezoek met UTC-tijd, hostnaam, titel en volledige URL. Je geschiedenis blijft in de browser.",
+      },
+      no: {
+        name: "Konverter Chrome-logg til CSV",
+        description:
+          "Konverter Chrome-logg i JSON fra Google Takeout til CSV med UTC-tid, vertsnavn, tittel og full URL for hvert besøk.",
+      },
+      pl: {
+        name: "Konwerter historii Chrome na CSV",
+        description:
+          "Przekształć JSON historii Chrome z Google Takeout w CSV dla Excela. Zachowaj każde odwiedziny z czasem UTC, nazwą hosta, tytułem i pełnym URL. Historia pozostaje w przeglądarce.",
+      },
+      pt: {
+        name: "Histórico do Chrome para CSV",
+        description:
+          "Converta o JSON do histórico do Chrome do Google Takeout em CSV para Excel. Mantenha cada visita com horário UTC, nome do host, título e URL completa. O histórico permanece no navegador.",
+      },
+      ru: {
+        name: "Конвертер истории Chrome в CSV",
+        description:
+          "Преобразуйте JSON истории Chrome из Google Takeout в CSV для Excel. Сохраните каждое посещение с временем UTC, именем хоста, названием и полным URL. История остаётся в браузере.",
+      },
+      sv: {
+        name: "Konvertera Chrome-historik till CSV",
+        description:
+          "Konvertera Chrome-historik i JSON från Google Takeout till CSV med UTC-tid, värdnamn, titel och fullständig URL för varje besök.",
+      },
+      th: {
+        name: "แปลงประวัติ Chrome เป็น CSV",
+        description:
+          "แปลง JSON ประวัติ Chrome จาก Google Takeout เป็น CSV โดยเก็บเวลา UTC ชื่อโฮสต์ ชื่อหน้า และ URL เต็มของแต่ละครั้ง",
+      },
+      tr: {
+        name: "Chrome Geçmişini CSV’ye Dönüştür",
+        description:
+          "Google Takeout Chrome geçmişi JSON dosyasını Excel için CSV’ye dönüştürün. Her ziyareti UTC zamanı, ana bilgisayar adı, başlık ve tam URL ile saklayın. Geçmişiniz tarayıcıda kalır.",
+      },
+      vi: {
+        name: "Chuyển lịch sử Chrome sang CSV",
+        description:
+          "Chuyển JSON lịch sử Chrome từ Google Takeout sang CSV, giữ thời gian UTC, tên máy chủ, tiêu đề và URL đầy đủ của từng lượt truy cập.",
+      },
+      "zh-CN": {
+        name: "Chrome 浏览记录转 CSV",
+        description:
+          "将 Google 导出（Takeout）中的 Chrome 浏览记录 JSON 转换为可在 Excel 中打开的 CSV。保留每次访问的 UTC 时间、主机名、网页标题和完整网址，全部在本地处理。",
+      },
+      "zh-TW": {
+        name: "Chrome 瀏覽紀錄轉 CSV",
+        description:
+          "將 Google Takeout 的 Chrome 瀏覽紀錄 JSON 轉成 CSV，保留每次瀏覽的 UTC 時間、主機名稱、標題與完整網址。",
+      },
+    },
+    relatedGroups: ["urls"],
+    relatedTools: [
+      "bookmarks-to-csv-converter",
+      "csv-editor",
+      "domain-extractor",
+      "json-to-csv-converter",
+    ],
+  },
+  {
     slug: "chrome-netlog-viewer",
     category: "network",
     icon: "activity",
@@ -240953,6 +241094,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["music-practice"],
     relatedTools: ["metronome", "microphone-test"],
+  },
+  "chrome-history-to-csv-converter": {
+    slug: "chrome-history-to-csv-converter",
+    category: "web",
+    secondaryCategories: ["spreadsheet"],
+    icon: "clock3",
+    tags: [
+      "chrome history to CSV",
+      "google takeout",
+      "browser history",
+      "history.json",
+      "Chrome history export",
+      "browsing history",
+      "visit timestamps",
+      "time_usec",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "محول سجل Chrome إلى CSV",
+        description:
+          "حوّل ملف JSON لسجل Chrome من Google Takeout إلى CSV لبرنامج Excel. احتفظ بكل زيارة مع وقت UTC واسم المضيف والعنوان وURL الكامل. يبقى السجل في متصفحك.",
+      },
+      de: {
+        name: "Chrome-Verlauf in CSV umwandeln",
+        description:
+          "Den Chrome-Verlauf aus Google Takeout lokal von JSON in CSV für Excel umwandeln. Jeder Besuch enthält UTC-Zeit, Hostnamen, Seitentitel und vollständige URL.",
+      },
+      en: {
+        name: "Chrome History to CSV Converter",
+        description:
+          "Convert Google Takeout Chrome history JSON to CSV for Excel. Keep each visit with its UTC time, hostname, title and full URL. Your history stays in your browser.",
+      },
+      es: {
+        name: "Conversor del historial de Chrome a CSV",
+        description:
+          "Convierte el JSON del historial de Chrome de Google Takeout a CSV para Excel. Conserva cada visita con hora UTC, nombre de host, título y URL completa. El historial permanece en el navegador.",
+      },
+      fr: {
+        name: "Convertir l’historique Chrome en CSV",
+        description:
+          "Convertissez le JSON de l’historique Chrome de Google Takeout en CSV pour Excel. Retrouvez la date UTC, l’hôte, le titre et l’URL complète de chaque visite en local.",
+      },
+      he: {
+        name: "ממיר היסטוריית Chrome ל-CSV",
+        description:
+          "המרת JSON של היסטוריית Chrome מ-Google Takeout ל-CSV עבור Excel. שמרו כל ביקור עם זמן UTC, שם מארח, כותרת וכתובת מלאה. ההיסטוריה נשארת בדפדפן.",
+      },
+      hi: {
+        name: "Chrome इतिहास से CSV कन्वर्टर",
+        description:
+          "Google Takeout Chrome इतिहास JSON को Excel के लिए CSV में बदलें। हर विज़िट का UTC समय, होस्टनाम, शीर्षक और पूरा URL रखें। इतिहास ब्राउज़र में रहता है।",
+      },
+      id: {
+        name: "Konverter Riwayat Chrome ke CSV",
+        description:
+          "Ubah JSON riwayat Chrome dari Google Takeout menjadi CSV dengan waktu UTC, nama host, judul dan URL lengkap setiap kunjungan.",
+      },
+      it: {
+        name: "Cronologia Chrome in CSV",
+        description:
+          "Converti il JSON della cronologia Chrome di Google Takeout in CSV per Excel. Conserva ogni visita con ora UTC, nome host, titolo e URL completo. La cronologia rimane nel browser.",
+      },
+      ja: {
+        name: "Chrome履歴をCSVに変換",
+        description:
+          "Google TakeoutのChrome履歴JSONをCSVに変換。各アクセスのUTC日時、ホスト名、タイトル、完全なURLを保持します。",
+      },
+      ko: {
+        name: "Chrome 방문 기록 CSV 변환기",
+        description:
+          "Google 테이크아웃 Chrome 방문 기록 JSON을 CSV로 변환하고 각 방문의 UTC 시간, 호스트 이름, 제목과 전체 URL을 보존합니다.",
+      },
+      ms: {
+        name: "Penukar Sejarah Chrome kepada CSV",
+        description:
+          "Tukarkan JSON sejarah Chrome daripada Google Takeout kepada CSV dengan masa UTC, nama hos, tajuk dan URL penuh setiap lawatan.",
+      },
+      nl: {
+        name: "Chrome-geschiedenis naar CSV",
+        description:
+          "Converteer Google Takeout-JSON met Chrome-geschiedenis naar CSV voor Excel. Behoud elk bezoek met UTC-tijd, hostnaam, titel en volledige URL. Je geschiedenis blijft in de browser.",
+      },
+      no: {
+        name: "Konverter Chrome-logg til CSV",
+        description:
+          "Konverter Chrome-logg i JSON fra Google Takeout til CSV med UTC-tid, vertsnavn, tittel og full URL for hvert besøk.",
+      },
+      pl: {
+        name: "Konwerter historii Chrome na CSV",
+        description:
+          "Przekształć JSON historii Chrome z Google Takeout w CSV dla Excela. Zachowaj każde odwiedziny z czasem UTC, nazwą hosta, tytułem i pełnym URL. Historia pozostaje w przeglądarce.",
+      },
+      pt: {
+        name: "Histórico do Chrome para CSV",
+        description:
+          "Converta o JSON do histórico do Chrome do Google Takeout em CSV para Excel. Mantenha cada visita com horário UTC, nome do host, título e URL completa. O histórico permanece no navegador.",
+      },
+      ru: {
+        name: "Конвертер истории Chrome в CSV",
+        description:
+          "Преобразуйте JSON истории Chrome из Google Takeout в CSV для Excel. Сохраните каждое посещение с временем UTC, именем хоста, названием и полным URL. История остаётся в браузере.",
+      },
+      sv: {
+        name: "Konvertera Chrome-historik till CSV",
+        description:
+          "Konvertera Chrome-historik i JSON från Google Takeout till CSV med UTC-tid, värdnamn, titel och fullständig URL för varje besök.",
+      },
+      th: {
+        name: "แปลงประวัติ Chrome เป็น CSV",
+        description:
+          "แปลง JSON ประวัติ Chrome จาก Google Takeout เป็น CSV โดยเก็บเวลา UTC ชื่อโฮสต์ ชื่อหน้า และ URL เต็มของแต่ละครั้ง",
+      },
+      tr: {
+        name: "Chrome Geçmişini CSV’ye Dönüştür",
+        description:
+          "Google Takeout Chrome geçmişi JSON dosyasını Excel için CSV’ye dönüştürün. Her ziyareti UTC zamanı, ana bilgisayar adı, başlık ve tam URL ile saklayın. Geçmişiniz tarayıcıda kalır.",
+      },
+      vi: {
+        name: "Chuyển lịch sử Chrome sang CSV",
+        description:
+          "Chuyển JSON lịch sử Chrome từ Google Takeout sang CSV, giữ thời gian UTC, tên máy chủ, tiêu đề và URL đầy đủ của từng lượt truy cập.",
+      },
+      "zh-CN": {
+        name: "Chrome 浏览记录转 CSV",
+        description:
+          "将 Google 导出（Takeout）中的 Chrome 浏览记录 JSON 转换为可在 Excel 中打开的 CSV。保留每次访问的 UTC 时间、主机名、网页标题和完整网址，全部在本地处理。",
+      },
+      "zh-TW": {
+        name: "Chrome 瀏覽紀錄轉 CSV",
+        description:
+          "將 Google Takeout 的 Chrome 瀏覽紀錄 JSON 轉成 CSV，保留每次瀏覽的 UTC 時間、主機名稱、標題與完整網址。",
+      },
+    },
+    relatedGroups: ["urls"],
+    relatedTools: [
+      "bookmarks-to-csv-converter",
+      "csv-editor",
+      "domain-extractor",
+      "json-to-csv-converter",
+    ],
   },
   "chrome-netlog-viewer": {
     slug: "chrome-netlog-viewer",

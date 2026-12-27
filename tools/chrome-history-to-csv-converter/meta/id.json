@@ -1,0 +1,4 @@
+{
+  "name": "Konverter Riwayat Chrome ke CSV",
+  "description": "Ubah JSON riwayat Chrome dari Google Takeout menjadi CSV dengan waktu UTC, nama host, judul dan URL lengkap setiap kunjungan."
+}

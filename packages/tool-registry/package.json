@@ -241,6 +241,7 @@
     "@tool/chmod-calculator": "workspace:*",
     "@tool/chord-progression-builder": "workspace:*",
     "@tool/chromatic-tuner": "workspace:*",
+    "@tool/chrome-history-to-csv-converter": "workspace:*",
     "@tool/chrome-netlog-viewer": "workspace:*",
     "@tool/cidr-parser": "workspace:*",
     "@tool/cidrs-merger-excluder": "workspace:*",

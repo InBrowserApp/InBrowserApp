@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Wybierz JSON historii",
+  "changeFile": "Zmień plik",
+  "dropHint": "Upuść tutaj JSON historii Chrome",
+  "privacy": "Historia pozostaje w tej przeglądarce. Strony nie są otwierane.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "download": "Pobierz CSV",
+  "busy": "Odczytywanie odwiedzin…",
+  "error": "Nie udało się odczytać pliku. Wybierz rozpakowany JSON UTF-8.",
+  "large": "Wybierz plik do 50 MiB i maksymalnie 250 000 odwiedzin.",
+  "invalid": "Wybierz eksport Chrome z tablicą Browser History. Każde odwiedziny wymagają URL i poprawnego znacznika time_usec.",
+  "empty": "Ten eksport historii Chrome nie zawiera odwiedzin.",
+  "total": "Odwiedziny",
+  "sites": "Unikalne nazwy hostów",
+  "preview": "Podgląd do 10 odwiedzin. CSV zawiera wszystkie odwiedziny i pełne URL, które mogą ujawniać prywatne wyszukiwania.",
+  "time": "Odwiedzono (UTC)",
+  "host": "Nazwa hosta",
+  "title": "Tytuł strony",
+  "sampleArticle": "Mapa parku miejskiego",
+  "sampleBook": "Godziny otwarcia biblioteki"
+}

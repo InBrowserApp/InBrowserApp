@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Välj historik-JSON",
+  "changeFile": "Byt fil",
+  "dropHint": "Släpp Chrome-historikens JSON här",
+  "privacy": "Historiken stannar i webbläsaren. Inga sidor öppnas.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "download": "Ladda ner CSV",
+  "busy": "Läser besök…",
+  "error": "Kunde inte läsa filen. Välj den uppackade UTF-8-JSON-filen.",
+  "large": "Välj en fil på högst 50 MiB med högst 250 000 besök.",
+  "invalid": "Välj en Chrome-export med en Browser History-array. Varje besök behöver en URL och en giltig time_usec-tidsstämpel.",
+  "empty": "Chrome-historiken innehåller inga besök.",
+  "total": "Besök",
+  "sites": "Unika värdnamn",
+  "preview": "Förhandsvisning av högst 10 besök. CSV-filen innehåller alla besök och fullständiga URL:er som kan avslöja privata sökningar.",
+  "time": "Besökt (UTC)",
+  "host": "Värdnamn",
+  "title": "Sidtitel",
+  "sampleArticle": "Stadsparkskarta",
+  "sampleBook": "Bibliotekets öppettider"
+}
