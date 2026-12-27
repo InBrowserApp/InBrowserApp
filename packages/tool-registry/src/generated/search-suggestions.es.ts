@@ -29,6 +29,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Calculadora de flujo volumétrico para impresión 3D",
+    slug: "3d-printing-flow-rate-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "Visor de secciones 3D",
     slug: "3d-section-viewer",
   },

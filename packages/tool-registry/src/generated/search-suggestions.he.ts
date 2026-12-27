@@ -29,6 +29,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "מחשבון ספיקה להדפסת תלת־ממד",
+    slug: "3d-printing-flow-rate-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "מציג חתכים בתלת־ממד",
     slug: "3d-section-viewer",
   },

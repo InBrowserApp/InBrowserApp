@@ -1,0 +1,4 @@
+{
+  "name": "Volumestroom berekenen voor 3D-printen",
+  "description": "Bereken de volumestroom in mm³/s uit de lijnbreedte, laaghoogte en printsnelheid. Vul de maximale volumestroom van je hotend in voor de hoogste printsnelheid voor die laag."
+}

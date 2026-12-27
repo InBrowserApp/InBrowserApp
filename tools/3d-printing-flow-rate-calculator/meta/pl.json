@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator przepływu w druku 3D",
+  "description": "Oblicz przepływ objętościowy w mm³/s na podstawie szerokości linii, wysokości warstwy i prędkości druku. Podaj limit przepływu hotendu, aby poznać maksymalną prędkość dla tej warstwy."
+}

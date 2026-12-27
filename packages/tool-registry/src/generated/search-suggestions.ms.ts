@@ -29,6 +29,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Kalkulator Kadar Aliran Cetakan 3D",
+    slug: "3d-printing-flow-rate-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "Pemapar Keratan Rentas Model 3D",
     slug: "3d-section-viewer",
   },

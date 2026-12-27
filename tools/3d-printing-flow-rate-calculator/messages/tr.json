@@ -1,0 +1,20 @@
+{
+  "width": "Çizgi genişliği",
+  "height": "Katman yüksekliği",
+  "speed": "Baskı hızı",
+  "limit": "Akış sınırı",
+  "shape": "Çizgi kesiti",
+  "rectangle": "Dikdörtgen",
+  "rounded": "Yuvarlak uçlu",
+  "clear": "Temizle",
+  "example": "Örnek yükle",
+  "flow": "Gereken akış",
+  "maximum": "Akış sınırındaki hız",
+  "area": "Kesit alanı",
+  "under": "Akış sınırının altında",
+  "equal": "Akış sınırında",
+  "over": "Akış sınırının üstünde",
+  "hint": "Baskı hızını, akış sınırını veya ikisini de girin. Kullanacağınız nozul, malzeme ve sıcaklıkla test edilmiş bir sınır seçin.",
+  "invalid": "En fazla 6 ondalık basamaklı, {max} değerini aşmayan pozitif bir sayı girin.",
+  "narrow": "Yuvarlak uçlarda çizgi genişliği en az katman yüksekliği kadar olmalıdır."
+}

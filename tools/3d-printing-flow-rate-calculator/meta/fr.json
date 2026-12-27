@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de débit volumique en impression 3D",
+  "description": "Calculez le débit en mm³/s à partir de la largeur de ligne, de la hauteur de couche et de la vitesse d’impression. Le débit maximal de la tête chauffante donne la vitesse limite pour cette couche."
+}

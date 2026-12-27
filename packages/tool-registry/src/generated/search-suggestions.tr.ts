@@ -29,6 +29,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3D Baskı Hacimsel Akış Hesaplayıcı",
+    slug: "3d-printing-flow-rate-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "3B Kesit Görüntüleyici",
     slug: "3d-section-viewer",
   },

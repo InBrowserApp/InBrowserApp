@@ -1,0 +1,4 @@
+{
+  "name": "3D Printing Flow Rate Calculator",
+  "description": "Calculate volumetric flow in mm³/s from line width, layer height and print speed. Enter your hotend’s flow limit to find the maximum speed for that layer."
+}

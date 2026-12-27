@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna volymflöde vid 3D-utskrift",
+  "description": "Beräkna volymflödet i mm³/s utifrån linjebredd, lagerhöjd och utskriftshastighet. Ange flödesgränsen för din hotend för att få högsta hastighet för lagret."
+}

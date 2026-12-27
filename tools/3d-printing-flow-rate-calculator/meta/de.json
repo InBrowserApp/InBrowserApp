@@ -1,0 +1,4 @@
+{
+  "name": "Volumenstrom-Rechner für den 3D-Druck",
+  "description": "Berechne den Volumenstrom in mm³/s aus Linienbreite, Schichthöhe und Druckgeschwindigkeit. Mit dem Flusslimit deines Hotends erhältst du die maximale Druckgeschwindigkeit für diese Schicht."
+}

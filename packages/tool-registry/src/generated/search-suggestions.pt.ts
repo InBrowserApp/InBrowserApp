@@ -29,6 +29,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Calculadora de vazão volumétrica para impressão 3D",
+    slug: "3d-printing-flow-rate-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "Visualizador de seções 3D",
     slug: "3d-section-viewer",
   },

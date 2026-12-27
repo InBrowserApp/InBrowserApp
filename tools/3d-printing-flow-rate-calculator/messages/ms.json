@@ -1,0 +1,20 @@
+{
+  "width": "Lebar garisan",
+  "height": "Tinggi lapisan",
+  "speed": "Kelajuan cetakan",
+  "limit": "Had aliran",
+  "shape": "Keratan rentas garisan",
+  "rectangle": "Segi empat tepat",
+  "rounded": "Hujung bulat",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "flow": "Kadar aliran diperlukan",
+  "maximum": "Kelajuan pada had aliran",
+  "area": "Luas keratan rentas",
+  "under": "Di bawah had aliran",
+  "equal": "Mencapai had aliran",
+  "over": "Melebihi had aliran",
+  "hint": "Masukkan kelajuan cetakan, had aliran atau kedua-duanya. Gunakan had yang telah diuji dengan muncung, bahan dan suhu yang anda gunakan.",
+  "invalid": "Masukkan nombor positif sehingga {max} dengan maksimum 6 tempat perpuluhan.",
+  "narrow": "Untuk hujung bulat, lebar garisan mestilah sekurang-kurangnya sama dengan tinggi lapisan."
+}

@@ -11,6 +11,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/3d-model-turntable-video/page"),
   "3d-printing-cost-calculator": () =>
     import("@tool/3d-printing-cost-calculator/page"),
+  "3d-printing-flow-rate-calculator": () =>
+    import("@tool/3d-printing-flow-rate-calculator/page"),
   "3d-section-viewer": () => import("@tool/3d-section-viewer/page"),
   "3mf-part-merge-split": () => import("@tool/3mf-part-merge-split/page"),
   "3mf-to-stl-converter": () => import("@tool/3mf-to-stl-converter/page"),

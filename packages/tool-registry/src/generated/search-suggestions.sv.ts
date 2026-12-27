@@ -29,6 +29,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Beräkna volymflöde vid 3D-utskrift",
+    slug: "3d-printing-flow-rate-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "Snittvisare för 3D-modeller",
     slug: "3d-section-viewer",
   },

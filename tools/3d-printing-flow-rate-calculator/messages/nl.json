@@ -1,0 +1,20 @@
+{
+  "width": "Lijnbreedte",
+  "height": "Laaghoogte",
+  "speed": "Printsnelheid",
+  "limit": "Maximale volumestroom",
+  "shape": "Doorsnede van de lijn",
+  "rectangle": "Rechthoekig",
+  "rounded": "Afgeronde uiteinden",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "flow": "Benodigde volumestroom",
+  "maximum": "Snelheid bij maximale volumestroom",
+  "area": "Oppervlakte doorsnede",
+  "under": "Onder de limiet",
+  "equal": "Limiet bereikt",
+  "over": "Limiet overschreden",
+  "hint": "Vul de printsnelheid, de maximale volumestroom of beide in. Gebruik een maximum dat je met jouw nozzle, materiaal en temperatuur hebt getest.",
+  "invalid": "Vul een positief getal tot en met {max} in met maximaal 6 decimalen.",
+  "narrow": "Bij afgeronde uiteinden moet de lijn minstens zo breed zijn als de laag hoog is."
+}

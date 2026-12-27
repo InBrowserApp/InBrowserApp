@@ -29,6 +29,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "เครื่องคำนวณอัตราการไหลสำหรับการพิมพ์ 3 มิติ",
+    slug: "3d-printing-flow-rate-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "โปรแกรมดูหน้าตัดโมเดล 3 มิติ",
     slug: "3d-section-viewer",
   },

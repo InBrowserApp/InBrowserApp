@@ -29,6 +29,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Tính lưu lượng nhựa khi in 3D",
+    slug: "3d-printing-flow-rate-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "Trình xem mặt cắt mô hình 3D",
     slug: "3d-section-viewer",
   },

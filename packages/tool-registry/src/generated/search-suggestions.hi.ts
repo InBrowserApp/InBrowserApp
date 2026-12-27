@@ -29,6 +29,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3D प्रिंटिंग फ़्लो रेट कैलकुलेटर",
+    slug: "3d-printing-flow-rate-calculator",
+  },
+  {
+    category: "3d-cad",
     name: "3D सेक्शन व्यूअर",
     slug: "3d-section-viewer",
   },

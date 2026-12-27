@@ -1,0 +1,20 @@
+{
+  "width": "Linjebredd",
+  "height": "Lagerhöjd",
+  "speed": "Utskriftshastighet",
+  "limit": "Flödesgräns",
+  "shape": "Linjens tvärsnitt",
+  "rectangle": "Rektangulärt",
+  "rounded": "Rundade ändar",
+  "clear": "Rensa",
+  "example": "Läs in exempel",
+  "flow": "Nödvändigt flöde",
+  "maximum": "Hastighet vid flödesgränsen",
+  "area": "Tvärsnittsarea",
+  "under": "Under flödesgränsen",
+  "equal": "Vid flödesgränsen",
+  "over": "Över flödesgränsen",
+  "hint": "Ange utskriftshastighet, flödesgräns eller båda. Använd en gräns som du har testat med ditt munstycke, material och vald temperatur.",
+  "invalid": "Ange ett positivt tal upp till {max} med högst 6 decimaler.",
+  "narrow": "Med rundade ändar måste linjen vara minst lika bred som lagret är högt."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Beregn volumstrøm ved 3D-utskrift",
+  "description": "Beregn volumstrøm i mm³/s ut fra linjebredde, laghøyde og utskriftshastighet. Oppgi grensen for volumstrøm gjennom hotenden for å finne maksimal hastighet for laget."
+}
