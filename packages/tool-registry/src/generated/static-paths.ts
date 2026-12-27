@@ -12698,6 +12698,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "blood-sugar-converter",
+    language: "ar",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "de",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "en",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "es",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "fr",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "he",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "hi",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "id",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "it",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "ja",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "ko",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "ms",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "nl",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "no",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "pl",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "pt",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "ru",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "sv",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "th",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "tr",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "vi",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "bluetooth-le-explorer",
     language: "ar",
   },

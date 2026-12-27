@@ -693,6 +693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blank-guitar-diagrams",
   },
   {
+    category: "science",
+    name: "Przelicznik cukru we krwi",
+    slug: "blood-sugar-converter",
+  },
+  {
     category: "developer",
     name: "Eksplorator Bluetooth LE",
     slug: "bluetooth-le-explorer",

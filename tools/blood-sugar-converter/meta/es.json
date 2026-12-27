@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de glucosa en sangre",
+  "description": "Convierte valores de glucosa en sangre entre mg/dL, mmol/L y g/L. Introduce un resultado del medidor o del laboratorio en cualquier unidad y copia los tres valores con sus unidades."
+}

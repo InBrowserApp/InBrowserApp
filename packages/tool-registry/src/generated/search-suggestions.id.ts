@@ -693,6 +693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blank-guitar-diagrams",
   },
   {
+    category: "science",
+    name: "Konversi gula darah",
+    slug: "blood-sugar-converter",
+  },
+  {
     category: "developer",
     name: "Penjelajah Bluetooth LE",
     slug: "bluetooth-le-explorer",

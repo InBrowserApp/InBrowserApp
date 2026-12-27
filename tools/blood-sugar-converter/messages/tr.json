@@ -1,0 +1,10 @@
+{
+  "hint": "Kan şekeri ölçümünüzü herhangi bir alana girin.",
+  "example": "Örnek dene",
+  "clear": "Temizle",
+  "error": "{min} ile {max} {unit} arasında bir sayı girin.",
+  "copy": "Tüm değerleri kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "note": "Yalnızca glikoz içindir. Ölçüm cihazınızdaki veya laboratuvar raporundaki birimi kontrol edin."
+}

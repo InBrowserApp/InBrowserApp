@@ -693,6 +693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blank-guitar-diagrams",
   },
   {
+    category: "science",
+    name: "Blutzucker umrechnen",
+    slug: "blood-sugar-converter",
+  },
+  {
     category: "developer",
     name: "Bluetooth-LE-Explorer",
     slug: "bluetooth-le-explorer",

@@ -693,6 +693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blank-guitar-diagrams",
   },
   {
+    category: "science",
+    name: "Kan Şekeri Çevirici",
+    slug: "blood-sugar-converter",
+  },
+  {
     category: "developer",
     name: "Bluetooth LE Gezgini",
     slug: "bluetooth-le-explorer",

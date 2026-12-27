@@ -1,0 +1,10 @@
+{
+  "hint": "Introduce tu valor de glucosa en sangre en cualquier campo.",
+  "example": "Probar un ejemplo",
+  "clear": "Borrar",
+  "error": "Introduce un número entre {min} y {max} {unit}.",
+  "copy": "Copiar todos los valores",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar",
+  "note": "Solo para glucosa. Comprueba la unidad en tu medidor o informe de laboratorio."
+}

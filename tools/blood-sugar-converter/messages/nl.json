@@ -1,0 +1,10 @@
+{
+  "hint": "Vul je bloedsuikerwaarde in een willekeurig veld in.",
+  "example": "Probeer een voorbeeld",
+  "clear": "Wissen",
+  "error": "Voer een getal in van {min} tot {max} {unit}.",
+  "copy": "Alle waarden kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "note": "Alleen voor glucose. Controleer de eenheid op je meter of laboratoriumuitslag."
+}

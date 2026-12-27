@@ -1,0 +1,10 @@
+{
+  "hint": "Geben Sie Ihren Blutzuckerwert in ein beliebiges Feld ein.",
+  "example": "Beispiel ausprobieren",
+  "clear": "Löschen",
+  "error": "Geben Sie eine Zahl von {min} bis {max} {unit} ein.",
+  "copy": "Alle Werte kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "note": "Nur für Glukose. Prüfen Sie die Einheit auf Ihrem Messgerät oder Laborbefund."
+}

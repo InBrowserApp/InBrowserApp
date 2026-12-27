@@ -1,0 +1,10 @@
+{
+  "hint": "Introduza o valor da glicemia em qualquer campo.",
+  "example": "Experimentar um exemplo",
+  "clear": "Limpar",
+  "error": "Introduza um número entre {min} e {max} {unit}.",
+  "copy": "Copiar todos os valores",
+  "copied": "Copiado",
+  "copyFailed": "Não foi possível copiar",
+  "note": "Apenas para glicose. Verifique a unidade no medidor ou no relatório laboratorial."
+}

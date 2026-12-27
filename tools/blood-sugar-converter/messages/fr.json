@@ -1,0 +1,10 @@
+{
+  "hint": "Saisissez votre glycémie dans le champ de votre choix.",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "error": "Saisissez un nombre de {min} à {max} {unit}.",
+  "copy": "Copier toutes les valeurs",
+  "copied": "Copié",
+  "copyFailed": "Échec de la copie",
+  "note": "Pour le glucose uniquement. Vérifiez l’unité sur votre lecteur ou votre compte rendu de laboratoire."
+}

@@ -693,6 +693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blank-guitar-diagrams",
   },
   {
+    category: "science",
+    name: "혈당 단위 변환기",
+    slug: "blood-sugar-converter",
+  },
+  {
     category: "developer",
     name: "블루투스 LE 탐색기",
     slug: "bluetooth-le-explorer",

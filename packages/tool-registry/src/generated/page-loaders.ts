@@ -184,6 +184,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "blake3-hash-text-or-file": () =>
     import("@tool/blake3-hash-text-or-file/page"),
   "blank-guitar-diagrams": () => import("@tool/blank-guitar-diagrams/page"),
+  "blood-sugar-converter": () => import("@tool/blood-sugar-converter/page"),
   "bluetooth-le-explorer": () => import("@tool/bluetooth-le-explorer/page"),
   "blur-image": () => import("@tool/blur-image/page"),
   "bmi-calculator": () => import("@tool/bmi-calculator/page"),
