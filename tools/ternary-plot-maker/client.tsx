@@ -41,7 +41,10 @@ export default function TernaryPlotMaker({
   useEffect(() => setStatus("ready"), [])
   const result = useMemo(() => analyze(text, lang), [text, lang])
   const axes = keys.map((key, i) => label(names[i]!) || key)
-  const duplicate = new Set(axes).size !== 3
+  const conflicts = axes.map(
+    (axis) => axes.indexOf(axis) !== axes.lastIndexOf(axis)
+  )
+  const duplicate = conflicts.includes(true)
   const invalid = result.kind !== "valid" && result.kind !== "empty"
   const empty = !text.trim()
   const zoomLabel = zoomed ? m.zoomOut : m.zoomIn
@@ -66,6 +69,9 @@ export default function TernaryPlotMaker({
   }
   return (
     <fieldset
+      onChange={() => {
+        if (status === "failed") setStatus("ready")
+      }}
       disabled={status === "loading" || status === "busy"}
       className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] [&_button]:h-auto [&_button]:min-h-11 [&_button]:max-w-full [&_button]:whitespace-normal"
     >
@@ -127,6 +133,8 @@ export default function TernaryPlotMaker({
                 dir="auto"
                 className="h-11"
                 placeholder={keys[i]}
+                aria-invalid={conflicts[i]}
+                aria-describedby={conflicts[i] ? id + "duplicate" : undefined}
                 value={names[i]}
                 maxLength={24}
                 onChange={(e) =>
@@ -139,7 +147,11 @@ export default function TernaryPlotMaker({
           ))}
         </div>
         {duplicate && (
-          <p role="alert" className="text-sm text-destructive">
+          <p
+            id={id + "duplicate"}
+            role="alert"
+            className="text-sm text-destructive"
+          >
             {m.duplicate}
           </p>
         )}

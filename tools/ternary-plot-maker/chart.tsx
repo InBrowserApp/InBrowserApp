@@ -2,9 +2,11 @@ import { useLayoutEffect, useRef, type Ref } from "react"
 import { keys, type Sample } from "./core/plot"
 
 const width = 660
+const center = width / 2
+const apexY = 62
 const side = 492
 const altitude = (side * Math.sqrt(3)) / 2
-const base = 62 + altitude
+const base = apexY + altitude
 const ink = "#18243b"
 const colors = ["#1659ac", "#a03913", "#00715f"]
 
@@ -46,16 +48,16 @@ function Caption({
 // Edges AB, BC and CA carry the A, B and C scales respectively.
 function edges(t: number) {
   return [
-    [width / 2 - (side * (1 - t)) / 2, 62 + altitude * (1 - t)],
-    [width / 2 + side * (0.5 - t), base],
-    [width / 2 + (side * t) / 2, 62 + altitude * t],
+    [center - (side * (1 - t)) / 2, apexY + altitude * (1 - t)],
+    [center + side * (0.5 - t), base],
+    [center + (side * t) / 2, apexY + altitude * t],
   ] as const
 }
 
 function position({ amounts: [a, b, c], total }: Sample) {
   return [
-    width / 2 + (side * (c! - b!)) / (2 * total),
-    62 + altitude * ((total - a!) / total),
+    center + (side * (c! - b!)) / (2 * total),
+    apexY + altitude * ((total - a!) / total),
   ] as const
 }
 
@@ -100,7 +102,7 @@ export function Plot({
         direction="ltr"
       >
         <rect y={top} width={width} height={height} fill="white" />
-        {title && <Caption x={330} y={-12} max={600} text={title} />}
+        {title && <Caption x={center} y={-12} max={600} text={title} />}
         <polygon
           points={vertices.join(" ")}
           fill="#f8fafc"
@@ -137,7 +139,7 @@ export function Plot({
         {keys.map((key, i) => (
           <Caption
             key={key}
-            x={[330, 157, 503][i]!}
+            x={[center, 157, 503][i]!}
             y={i ? 556 : 34}
             max={i ? 282 : 480}
             color={colors[i]}
@@ -193,7 +195,7 @@ export function Plot({
               rx={10}
               fill="#f1f5f9"
             />
-            <Caption x={330} y={598} max={600} text={selected.name} />
+            <Caption x={center} y={598} max={600} text={selected.name} />
             {keys.map((key, i) => (
               <Caption
                 key={key}

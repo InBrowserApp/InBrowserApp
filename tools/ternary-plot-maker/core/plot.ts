@@ -61,9 +61,10 @@ export function analyze(text: string, lang: string) {
     }
     const total = amounts.reduce((a, b) => a + b)
     if (!total) return { kind: "zero", line } as const
+    const denominator = BigInt(total)
     const shares = amounts.map((value) => {
       const rounded = Number(
-        (BigInt(value) * 20000n + BigInt(total)) / (2n * BigInt(total))
+        (BigInt(value) * 20000n + denominator) / (2n * denominator)
       )
       if (value > 0 && !rounded) return "<" + percent.format(0.0001)
       if (value < total && rounded === 10000)

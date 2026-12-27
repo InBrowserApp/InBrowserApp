@@ -82,9 +82,18 @@ test("keeps data editable through validation errors, clear and restore", () => {
   edit("1;2;3")
   const top = screen.getByLabelText(m.top)
   fireEvent.change(top, { target: { value: "B" } })
-  expect(screen.getByRole("alert").textContent).toBe(m.duplicate)
+  const alert = screen.getByRole("alert")
+  expect(alert.textContent).toBe(m.duplicate)
+  for (const field of [top, screen.getByLabelText(m.left)]) {
+    expect(field.getAttribute("aria-invalid")).toBe("true")
+    expect(field.getAttribute("aria-describedby")).toBe(alert.id)
+  }
+  expect(screen.getByLabelText(m.right).getAttribute("aria-invalid")).toBe(
+    "false"
+  )
   expect(data().value).toBe("1;2;3")
   fireEvent.change(top, { target: { value: "Sand" } })
+  expect(top.hasAttribute("aria-describedby")).toBe(false)
   expect(screen.getByRole("img").textContent).toContain("Sand")
   click(m.clear)
   expect(document.activeElement).toBe(data())
@@ -110,6 +119,8 @@ test("exports the current figure and all rows, protects text fields and allows r
   })
   click(m.png)
   expect((await screen.findByRole("alert")).textContent).toBe(m.failed)
+  inspect("1")
+  expect(screen.queryByRole("alert")).toBeNull()
   click(m.png)
   await waitFor(() => expect(downloadBlob).toHaveBeenCalledTimes(1))
   expect(screen.queryByRole("alert")).toBeNull()
