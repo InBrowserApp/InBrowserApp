@@ -1,4 +1,4 @@
-import { useRef, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
@@ -20,6 +20,9 @@ export default function EnvDiff({
   lang: string
   messages: Messages
 }) {
+  // Disable native paste until the handler can prevent raw config from appearing.
+  const [ready, setReady] = useState(false)
+  useEffect(() => setReady(true), [])
   const [pair, setPair] = useState(empty)
   const pending = useRef<Partial<Record<Side, File>>>({})
   const n = new Intl.NumberFormat(lang).format
@@ -27,14 +30,19 @@ export default function EnvDiff({
     b = pair.b.values
   const diff = a && b ? compare(a, b) : null
   const same = diff && m.same + " · " + n(diff.same)
-  const report = diff
-    ? [
-        ...groups.map((key) =>
-          [m[key] + " · " + n(diff[key].length), ...diff[key]].join("\n")
-        ),
-        same,
-      ].join("\n\n")
-    : ""
+  const sections = diff
+    ? groups.map((key) => ({
+        key,
+        count: n(diff[key].length),
+        names: diff[key].join("\n"),
+      }))
+    : []
+  const report = [
+    ...sections.map(({ key, count, names }) =>
+      [m[key] + " · " + count, names].filter(Boolean).join("\n")
+    ),
+    same,
+  ].join("\n\n")
 
   function replace(next: Pair) {
     pending.current = {}
@@ -49,6 +57,12 @@ export default function EnvDiff({
     pending.current[side] = file
     const config = await readFile(file)
     if (pending.current[side] === file) update(side, config)
+  }
+  function receive(side: Side, data: DataTransfer) {
+    const file = data.files[0]
+    if (file) void load(side, file)
+    else if (data.types.includes("text/plain"))
+      update(side, parse(data.getData("text/plain")))
   }
   return (
     <div className="grid min-w-0 grid-cols-1 gap-4 [overflow-wrap:anywhere]">
@@ -68,6 +82,7 @@ export default function EnvDiff({
                   <input
                     className="sr-only"
                     type="file"
+                    disabled={!ready}
                     aria-label={m.choose + " · " + m[side]}
                     onChange={(e) => {
                       const file = e.target.files?.[0]
@@ -78,6 +93,7 @@ export default function EnvDiff({
                 </label>
               </div>
               <Textarea
+                disabled={!ready}
                 className="min-h-20 resize-none border-dashed bg-muted/30 px-3 py-6 text-center"
                 spellCheck={false}
                 autoComplete="off"
@@ -87,15 +103,12 @@ export default function EnvDiff({
                 onChange={() => {}}
                 onPaste={(e) => {
                   e.preventDefault()
-                  update(side, parse(e.clipboardData.getData("text/plain")))
+                  receive(side, e.clipboardData)
                 }}
                 onDragOver={(e) => e.preventDefault()}
                 onDrop={(e) => {
                   e.preventDefault()
-                  const file = e.dataTransfer.files[0]
-                  if (file) void load(side, file)
-                  else if (e.dataTransfer.types.includes("text/plain"))
-                    update(side, parse(e.dataTransfer.getData("text/plain")))
+                  receive(side, e.dataTransfer)
                 }}
               />
               <div role="status" className="text-sm empty:hidden">
@@ -159,17 +172,17 @@ export default function EnvDiff({
       {diff && (
         <section className="grid min-w-0 grid-cols-1 gap-4 rounded-xl border bg-muted/30 p-4">
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-            {groups.map((key) => (
+            {sections.map(({ key, count, names }) => (
               <div key={key}>
                 <h2 className="font-semibold">
-                  <bdi>{m[key]}</bdi> · {n(diff[key].length)}
+                  <bdi>{m[key]}</bdi> · {count}
                 </h2>
-                {diff[key].length > 0 && (
+                {names && (
                   <pre
                     dir="ltr"
                     className="mt-2 max-h-64 overflow-auto text-sm whitespace-pre-wrap"
                   >
-                    {diff[key].join("\n")}
+                    {names}
                   </pre>
                 )}
               </div>
@@ -177,7 +190,7 @@ export default function EnvDiff({
           </div>
           <div className="flex flex-wrap items-center gap-3 border-t pt-3">
             <p role="status" className="me-auto text-sm">
-              {groups.every((key) => !diff[key].length) && m.identical + " "}
+              {sections.every(({ names }) => !names) && m.identical + " "}
               {same}
             </p>
             <ToolCopyButton

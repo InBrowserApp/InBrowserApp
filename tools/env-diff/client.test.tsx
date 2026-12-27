@@ -1,4 +1,5 @@
-import { cleanup, render, screen, fireEvent } from "@testing-library/react"
+import { renderToString } from "react-dom/server"
+import { act, cleanup, render, screen, fireEvent } from "@testing-library/react"
 import { afterEach, test, expect } from "vitest"
 import { compare, parse, readFile } from "./core/diff"
 import Client from "./client"
@@ -49,7 +50,9 @@ test("keeps pasted data out of the DOM and drops stale reports on failure", () =
   const { container } = render(<Client lang="en" messages={m} />)
   const [a, b] = screen.getAllByRole("textbox")
   const paste = (target: HTMLElement, data: string) =>
-    fireEvent.paste(target, { clipboardData: { getData: () => data } })
+    fireEvent.paste(target, {
+      clipboardData: { files: [], types: ["text/plain"], getData: () => data },
+    })
   paste(a!, "K=private1\nX=1")
   paste(b!, "K=private2")
   screen.getByText("K")
@@ -64,4 +67,36 @@ test("keeps pasted data out of the DOM and drops stale reports on failure", () =
   fireEvent.click(screen.getByText(m.clear))
   fireEvent.click(screen.getByText(m.sample))
   screen.getByText("PORT")
+})
+
+test("blocks native input before hydration", () => {
+  const host = document.createElement("div")
+  host.innerHTML = renderToString(<Client lang="en" messages={m} />)
+  expect(
+    host.querySelectorAll("textarea:disabled,input[type=file]:disabled")
+  ).toHaveLength(4)
+})
+
+test("handles file-only paste and ignores unrelated clipboard items and stale file reads", async () => {
+  render(<Client lang="en" messages={m} />)
+  fireEvent.click(screen.getByText(m.sample))
+  const [a] = screen.getAllByRole("textbox")
+  fireEvent.paste(a!, { clipboardData: { files: [], types: ["text/html"] } })
+  screen.getByText("LOG_LEVEL")
+  const file = new File(["NEW=secret"], ".env")
+  fireEvent.paste(a!, { clipboardData: { files: [file], types: ["Files"] } })
+  await screen.findByText("NEW")
+  let finish!: (buffer: ArrayBuffer) => void
+  const delayed = {
+    size: 12,
+    arrayBuffer: () =>
+      new Promise<ArrayBuffer>((resolve) => {
+        finish = resolve
+      }),
+  }
+  fireEvent.paste(a!, { clipboardData: { files: [delayed], types: ["Files"] } })
+  fireEvent.click(screen.getByText(m.clear))
+  await act(async () => finish(new TextEncoder().encode("OLD=secret").buffer))
+  expect(screen.queryByText("Variables · 1")).toBeNull()
+  screen.getByText(m.sample)
 })
