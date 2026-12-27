@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณเงินสมทบ 401(k) จากนายจ้าง",
+    slug: "401k-match-calculator",
+  },
+  {
     category: "science",
     name: "เครื่องคำนวณไทเมอร์ 555",
     slug: "555-timer-calculator",

@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "finance",
+    name: "Calcolatore del contributo aziendale 401(k)",
+    slug: "401k-match-calculator",
+  },
+  {
     category: "science",
     name: "Calcolatore timer 555",
     slug: "555-timer-calculator",

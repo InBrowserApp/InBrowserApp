@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "finance",
+    name: "Calculateur d’abondement 401(k)",
+    slug: "401k-match-calculator",
+  },
+  {
     category: "science",
     name: "Calculateur NE555",
     slug: "555-timer-calculator",

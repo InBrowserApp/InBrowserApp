@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "finance",
+    name: "401(k) 고용주 매칭 계산기",
+    slug: "401k-match-calculator",
+  },
+  {
     category: "science",
     name: "555 타이머 계산기",
     slug: "555-timer-calculator",

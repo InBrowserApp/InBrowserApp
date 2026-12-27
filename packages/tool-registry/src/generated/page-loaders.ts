@@ -17,6 +17,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "3mf-part-merge-split": () => import("@tool/3mf-part-merge-split/page"),
   "3mf-to-stl-converter": () => import("@tool/3mf-to-stl-converter/page"),
   "3mf-viewer": () => import("@tool/3mf-viewer/page"),
+  "401k-match-calculator": () => import("@tool/401k-match-calculator/page"),
   "555-timer-calculator": () => import("@tool/555-timer-calculator/page"),
   "7z-to-zip-converter": () => import("@tool/7z-to-zip-converter/page"),
   "ab-test-sample-size-calculator": () =>

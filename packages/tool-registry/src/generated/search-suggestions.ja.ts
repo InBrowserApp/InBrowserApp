@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "finance",
+    name: "401(k) マッチング拠出計算機",
+    slug: "401k-match-calculator",
+  },
+  {
     category: "science",
     name: "555タイマー計算機",
     slug: "555-timer-calculator",
