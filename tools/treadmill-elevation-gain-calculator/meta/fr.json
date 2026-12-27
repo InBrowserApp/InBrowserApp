@@ -1,0 +1,4 @@
+{
+  "name": "Calcul du dénivelé positif sur tapis de course",
+  "description": "Calculez le dénivelé positif en mètres et en pieds à partir de la pente et de la distance ou du temps et de la vitesse. Cumulez les intervalles de pentes différentes."
+}

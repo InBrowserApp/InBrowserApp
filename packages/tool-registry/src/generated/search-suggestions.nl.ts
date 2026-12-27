@@ -6484,6 +6484,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Hoogtemeters op de loopband berekenen",
+    slug: "treadmill-elevation-gain-calculator",
+  },
+  {
+    category: "math",
     name: "Driehoek berekenen",
     slug: "triangle-calculator",
   },

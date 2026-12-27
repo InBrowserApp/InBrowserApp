@@ -6484,6 +6484,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator przewyższenia na bieżni",
+    slug: "treadmill-elevation-gain-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator trójkąta",
     slug: "triangle-calculator",
   },

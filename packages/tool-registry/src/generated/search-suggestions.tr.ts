@@ -6484,6 +6484,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Koşu Bandı Yükselti Kazancı Hesaplama",
+    slug: "treadmill-elevation-gain-calculator",
+  },
+  {
+    category: "math",
     name: "Üçgen Hesaplayıcı",
     slug: "triangle-calculator",
   },

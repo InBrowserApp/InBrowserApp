@@ -6484,6 +6484,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Kenaikan Altitud Treadmill",
+    slug: "treadmill-elevation-gain-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Segi Tiga",
     slug: "triangle-calculator",
   },

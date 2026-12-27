@@ -6484,6 +6484,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Tính độ cao tích lũy trên máy chạy bộ",
+    slug: "treadmill-elevation-gain-calculator",
+  },
+  {
+    category: "math",
     name: "Máy tính tam giác",
     slug: "triangle-calculator",
   },

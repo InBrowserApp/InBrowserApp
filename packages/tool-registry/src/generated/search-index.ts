@@ -168799,6 +168799,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "treadmill-elevation-gain-calculator",
+    category: "math",
+    secondaryCategories: ["games"],
+    icon: "footprints",
+    tags: [
+      "treadmill",
+      "incline",
+      "elevation gain",
+      "vertical ascent",
+      "grade",
+      "hill intervals",
+      "12-3-30",
+      "hiking",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الارتفاع المكتسب على جهاز المشي",
+        description:
+          "احسب الصعود المكافئ بالأمتار والأقدام من نسبة الميل والمسافة أو من الميل والسرعة والوقت. أضف فترات بميول مختلفة لمعرفة إجمالي الصعود.",
+      },
+      de: {
+        name: "Höhenmeter auf dem Laufband berechnen",
+        description:
+          "Berechne den Höhengewinn in Metern und Fuß aus Steigung und Strecke oder aus Steigung, Geschwindigkeit und Zeit. Addiere Laufbandintervalle mit unterschiedlicher Steigung.",
+      },
+      en: {
+        name: "Treadmill Elevation Gain Calculator",
+        description:
+          "Calculate treadmill elevation gain in feet and meters from incline and distance or speed and time. Add intervals at different grades to total your climb.",
+      },
+      es: {
+        name: "Calculadora de desnivel positivo en cinta de correr",
+        description:
+          "Calcula el desnivel positivo en metros y pies con la inclinación y la distancia o con la inclinación, la velocidad y el tiempo. Suma intervalos con distintas pendientes.",
+      },
+      fr: {
+        name: "Calcul du dénivelé positif sur tapis de course",
+        description:
+          "Calculez le dénivelé positif en mètres et en pieds à partir de la pente et de la distance ou du temps et de la vitesse. Cumulez les intervalles de pentes différentes.",
+      },
+      he: {
+        name: "מחשבון טיפוס מצטבר בהליכון",
+        description:
+          "חשבו את גובה הטיפוס המקביל במטרים וברגל לפי השיפוע והמרחק או לפי השיפוע, המהירות והזמן. חברו מקטעים בשיפועים שונים לקבלת הטיפוס המצטבר.",
+      },
+      hi: {
+        name: "ट्रेडमिल एलिवेशन गेन कैलकुलेटर",
+        description:
+          "ट्रेडमिल की ढलान और दूरी से या ढलान, गति और समय से चढ़ाई की ऊँचाई मीटर और फ़ुट में निकालें। अलग-अलग ढलानों वाले हिस्से जोड़कर कुल चढ़ाई जानें।",
+      },
+      id: {
+        name: "Kalkulator Elevation Gain Treadmill",
+        description:
+          "Hitung kenaikan elevasi dalam meter dan kaki dari kemiringan treadmill dan jarak atau dari kemiringan, kecepatan, dan waktu. Jumlahkan interval dengan kemiringan berbeda.",
+      },
+      it: {
+        name: "Calcolatore del dislivello positivo sul tapis roulant",
+        description:
+          "Calcola il dislivello positivo in metri e piedi dalla pendenza e dalla distanza, oppure da pendenza, velocità e tempo. Somma intervalli con pendenze diverse.",
+      },
+      ja: {
+        name: "トレッドミルの獲得標高計算ツール",
+        description:
+          "トレッドミルの傾斜率と距離、または傾斜率・速度・時間から獲得標高をメートルとフィートで計算。傾斜の異なる区間を追加して上りの合計も確認できます。",
+      },
+      ko: {
+        name: "러닝머신 누적 상승 고도 계산기",
+        description:
+          "러닝머신의 경사도와 거리 또는 경사도와 속도, 시간으로 누적 상승 고도를 미터와 피트 단위로 계산하세요. 경사가 다른 구간을 추가해 전체 오르막 높이를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kenaikan Altitud Treadmill",
+        description:
+          "Kira kenaikan altitud dalam meter dan kaki berdasarkan kecerunan serta jarak atau kelajuan dan masa. Tambah selang dengan kecerunan berbeza untuk mendapatkan jumlah pendakian.",
+      },
+      nl: {
+        name: "Hoogtemeters op de loopband berekenen",
+        description:
+          "Bereken het hoogteverschil in meters en voeten met de helling en afstand of met de helling, snelheid en tijd. Tel de hoogtemeters van verschillende intervallen bij elkaar op.",
+      },
+      no: {
+        name: "Beregn høydemeter på tredemølle",
+        description:
+          "Beregn stigning i meter og fot fra stigningsprosent og distanse eller fra stigningsprosent, hastighet og tid. Legg sammen intervaller med ulik stigning.",
+      },
+      pl: {
+        name: "Kalkulator przewyższenia na bieżni",
+        description:
+          "Oblicz sumę podejść w metrach i stopach na podstawie nachylenia i dystansu lub nachylenia, prędkości i czasu. Dodaj odcinki o różnym nachyleniu.",
+      },
+      pt: {
+        name: "Calculadora de ganho de elevação na esteira",
+        description:
+          "Calcule o ganho de elevação em metros e pés pela inclinação e distância ou pela inclinação, velocidade e tempo. Some trechos com inclinações diferentes.",
+      },
+      ru: {
+        name: "Калькулятор набора высоты на беговой дорожке",
+        description:
+          "Рассчитайте набор высоты в метрах и футах по уклону и дистанции или по уклону, скорости и времени. Сложите подъёмы на отрезках с разным уклоном.",
+      },
+      sv: {
+        name: "Beräkna höjdmeter på löpband",
+        description:
+          "Beräkna stigningen i meter och fot utifrån lutning och sträcka eller lutning, hastighet och tid. Lägg ihop intervaller med olika lutning.",
+      },
+      th: {
+        name: "เครื่องคำนวณความสูงสะสมบนลู่วิ่ง",
+        description:
+          "คำนวณความสูงสะสมขาขึ้นเป็นเมตรและฟุตจากความชันและระยะทาง หรือใช้ความชัน ความเร็ว และเวลา เพิ่มช่วงที่มีความชันต่างกันเพื่อหายอดรวม",
+      },
+      tr: {
+        name: "Koşu Bandı Yükselti Kazancı Hesaplama",
+        description:
+          "Eğim ve mesafeden veya eğim, hız ve süreden koşu bandındaki yükselti kazancını metre ve fit olarak hesaplayın. Farklı eğimlerdeki etapların tırmanışını toplayın.",
+      },
+      vi: {
+        name: "Tính độ cao tích lũy trên máy chạy bộ",
+        description:
+          "Tính tổng độ cao leo lên theo mét và feet từ độ dốc và quãng đường hoặc từ độ dốc, tốc độ và thời gian. Cộng các chặng có độ dốc khác nhau.",
+      },
+      "zh-CN": {
+        name: "跑步机爬升高度计算器",
+        description:
+          "输入跑步机坡度和距离，或按坡度、速度和时间计算等效爬升高度，同时显示米和英尺。可添加不同坡度的训练段，计算累计爬升。",
+      },
+      "zh-TW": {
+        name: "跑步機爬升高度計算機",
+        description:
+          "輸入跑步機坡度和距離，或依坡度、速度與時間計算等效爬升高度，以公尺和英尺顯示。可加入不同坡度的訓練區段，算出累積爬升。",
+      },
+    },
+  },
+  {
     slug: "triangle-calculator",
     category: "math",
     icon: "triangle",

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del dislivello positivo sul tapis roulant",
+  "description": "Calcola il dislivello positivo in metri e piedi dalla pendenza e dalla distanza, oppure da pendenza, velocità e tempo. Somma intervalli con pendenze diverse."
+}

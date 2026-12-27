@@ -1,0 +1,20 @@
+{
+  "interval": "Intervall",
+  "add": "Intervall hinzufügen",
+  "remove": "Intervall entfernen",
+  "grade": "Steigung (%)",
+  "speed": "Geschwindigkeit",
+  "minutes": "Minuten",
+  "distance": "Strecke auf dem Band",
+  "unit": "Einheit für Tempo oder Strecke",
+  "hint": "Wähle km/h oder mph für Geschwindigkeit und Zeit, km oder mi für die Strecke.",
+  "gain": "Höhenmeter im Aufstieg",
+  "note": "Flache und abschüssige Abschnitte zählen nur zur Strecke.",
+  "invalidGrade": "Gib einen Prozentwert von −100 bis 100 ein.",
+  "invalidValue": "Gib eine Zahl größer als 0 und höchstens 10.000 ein.",
+  "missing": "Fülle alle Intervalle aus, um die Summe zu sehen.",
+  "reset": "Zurücksetzen",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

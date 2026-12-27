@@ -119234,6 +119234,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "ar",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "de",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "en",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "es",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "fr",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "he",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "hi",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "id",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "it",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "ja",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "ko",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "ms",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "nl",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "no",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "pl",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "pt",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "ru",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "sv",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "th",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "tr",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "vi",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "treadmill-elevation-gain-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "triangle-calculator",
     language: "ar",
   },

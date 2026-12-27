@@ -1,0 +1,20 @@
+{
+  "interval": "Odcinek",
+  "add": "Dodaj odcinek",
+  "remove": "Usuń odcinek",
+  "grade": "Nachylenie (%)",
+  "speed": "Prędkość",
+  "minutes": "Minuty",
+  "distance": "Dystans na bieżni",
+  "unit": "Jednostka prędkości lub dystansu",
+  "hint": "Wybierz km/h lub mph, aby podać prędkość i czas, albo km lub mi, aby podać dystans.",
+  "gain": "Suma podejść",
+  "note": "Płaskie odcinki i zbiegi zwiększają tylko dystans.",
+  "invalidGrade": "Podaj wartość procentową od −100 do 100.",
+  "invalidValue": "Podaj liczbę większą od 0 i nie większą niż 10 000.",
+  "missing": "Uzupełnij wszystkie odcinki, aby zobaczyć sumę.",
+  "reset": "Resetuj",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

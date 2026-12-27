@@ -1,0 +1,20 @@
+{
+  "interval": "Etap",
+  "add": "Etap ekle",
+  "remove": "Etap sil",
+  "grade": "Eğim (%)",
+  "speed": "Hız",
+  "minutes": "Dakika",
+  "distance": "Bant mesafesi",
+  "unit": "Hız veya mesafe birimi",
+  "hint": "Hız ve süre için km/h veya mph, mesafe için km veya mi seçin.",
+  "gain": "Toplam tırmanış",
+  "note": "Düz ve inişli etaplar yalnızca mesafeye eklenir.",
+  "invalidGrade": "−100 ile 100 arasında bir yüzde girin.",
+  "invalidValue": "0’dan büyük ve en fazla 10.000 olan bir sayı girin.",
+  "missing": "Toplamı görmek için tüm etapları doldurun.",
+  "reset": "Sıfırla",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

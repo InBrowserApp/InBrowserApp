@@ -1,0 +1,20 @@
+{
+  "interval": "Intervalo",
+  "add": "Añadir intervalo",
+  "remove": "Eliminar intervalo",
+  "grade": "Inclinación (%)",
+  "speed": "Velocidad",
+  "minutes": "Minutos",
+  "distance": "Distancia en cinta",
+  "unit": "Unidad de velocidad o distancia",
+  "hint": "Elige km/h o mph para introducir velocidad y tiempo, o km o mi para la distancia.",
+  "gain": "Desnivel positivo acumulado",
+  "note": "Los tramos llanos y en bajada solo suman distancia.",
+  "invalidGrade": "Introduce un porcentaje entre −100 y 100.",
+  "invalidValue": "Introduce un número mayor que 0 y menor o igual que 10.000.",
+  "missing": "Completa todos los intervalos para ver el total.",
+  "reset": "Restablecer",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

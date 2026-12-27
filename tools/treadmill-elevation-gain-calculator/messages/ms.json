@@ -1,0 +1,20 @@
+{
+  "interval": "Selang",
+  "add": "Tambah selang",
+  "remove": "Buang selang",
+  "grade": "Kecerunan (%)",
+  "speed": "Kelajuan",
+  "minutes": "Minit",
+  "distance": "Jarak di treadmill",
+  "unit": "Unit kelajuan atau jarak",
+  "hint": "Pilih km/h atau mph untuk memasukkan kelajuan dan masa, atau km atau mi untuk jarak.",
+  "gain": "Jumlah kenaikan altitud",
+  "note": "Selang mendatar dan menurun hanya menambah jarak.",
+  "invalidGrade": "Masukkan peratusan dari −100 hingga 100.",
+  "invalidValue": "Masukkan nombor lebih daripada 0 dan tidak melebihi 10,000.",
+  "missing": "Lengkapkan setiap selang untuk melihat jumlahnya.",
+  "reset": "Tetapkan semula",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin"
+}

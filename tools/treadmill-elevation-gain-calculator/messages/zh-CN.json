@@ -1,0 +1,20 @@
+{
+  "interval": "训练段",
+  "add": "添加训练段",
+  "remove": "移除训练段",
+  "grade": "坡度 (%)",
+  "speed": "速度",
+  "minutes": "分钟",
+  "distance": "跑带距离",
+  "unit": "速度或距离单位",
+  "hint": "选 km/h 或 mph 输入速度和时间，选 km 或 mi 输入距离。",
+  "gain": "累计爬升",
+  "note": "平路和下坡段只计入距离。",
+  "invalidGrade": "请输入 −100 到 100 之间的百分比。",
+  "invalidValue": "请输入大于 0 且不超过 10,000 的数值。",
+  "missing": "填完每段数据即可查看总计。",
+  "reset": "重置",
+  "copy": "复制",
+  "copied": "已复制",
+  "failed": "复制失败"
+}
