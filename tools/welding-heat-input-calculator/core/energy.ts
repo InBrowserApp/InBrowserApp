@@ -44,18 +44,16 @@ export function calculate(input: Values, options: Options, lang: string) {
   const voltage = read("voltage")
   const current = read("current")
   const efficiency = read("efficiency")
-  let speed
-  if (options.timed) {
-    const length = read("length")
-    const time = read("time")
-    if (length && time)
-      speed = length.times(lengths[options.length]).times(60).div(time)
-  } else {
-    speed = read("speed")?.times(speeds[options.speed])
-  }
-  if (!voltage || !current || !efficiency || !speed) return { errors }
+  // Normalize either measurement to a distance in mm over a known time.
+  const distance = options.timed
+    ? read("length")?.times(lengths[options.length])
+    : read("speed")?.times(speeds[options.speed])
+  const seconds = options.timed ? read("time") : 60
+  if (!voltage || !current || !efficiency || !distance || !seconds)
+    return { errors }
+  const speed = options.timed ? distance.times(60).div(seconds) : distance
   const power = voltage.times(current).div(1000)
-  const arc = power.times(60).div(speed)
+  const arc = power.times(seconds).div(distance)
   return {
     errors,
     result: { speed, power, arc, net: arc.times(efficiency).div(100) },

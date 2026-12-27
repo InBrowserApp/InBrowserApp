@@ -14,6 +14,18 @@ const input = {
 }
 const opts: Options = { timed: false, speed: "mm/min", length: "mm" }
 test("computes equivalent passes and excludes inactive fields", () => {
+  for (const [speed, unit] of [
+    ["30", "cm/min"],
+    ["5", "mm/s"],
+  ] as const) {
+    expect(
+      calculate(
+        { ...input, speed },
+        { ...opts, speed: unit },
+        "en"
+      ).result!.net.toString()
+    ).toBe("0.768")
+  }
   for (const timed of [true, false]) {
     const r = calculate(
       { ...input, ...(timed ? { speed: "0" } : { time: "0" }) },
@@ -65,6 +77,11 @@ test("switches measurements, checks units, clears and restores", () => {
   expect(screen.getByText(m.percent)).toBeTruthy()
   fireEvent.click(screen.getByText(m.clear))
   fireEvent.click(screen.getByText(m.example))
+  expect(screen.getByText(/0.96 kJ\/mm/)).toBeTruthy()
+  fireEvent.click(screen.getByLabelText(m.timed))
+  fireEvent.click(screen.getByText(m.clear))
+  fireEvent.click(screen.getByText(m.example))
+  expect(screen.getByDisplayValue("100")).toBeTruthy()
   expect(screen.getByText(/0.96 kJ\/mm/)).toBeTruthy()
   change(m.voltage, "0.00000001")
   expect(screen.getByText(/4E-10 kJ\/mm/)).toBeTruthy()

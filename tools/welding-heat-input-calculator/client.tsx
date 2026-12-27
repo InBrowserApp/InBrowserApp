@@ -101,6 +101,7 @@ export default function WeldingHeatCalculator({
   function field(k: Field) {
     const error = errors[k]
     const key = id + k
+    const selectable = k === "speed" || k === "length"
     return (
       <div className="grid min-w-0 gap-1.5">
         <label htmlFor={key} className="text-sm font-medium">
@@ -128,11 +129,11 @@ export default function WeldingHeatCalculator({
           <span
             dir="ltr"
             id={key + "unit"}
-            className={k === "speed" || k === "length" ? "sr-only" : "text-sm"}
+            className={selectable ? "sr-only" : "text-sm"}
           >
             {unit(k)}
           </span>
-          {(k === "speed" || k === "length") && (
+          {selectable && (
             <select
               dir="ltr"
               className="h-11 w-28 rounded-lg border border-input bg-background px-2 dark:scheme-dark"
@@ -167,8 +168,12 @@ export default function WeldingHeatCalculator({
             variant="ghost"
             className={action}
             onClick={() => {
-              setValues(blank ? example : empty)
-              if (blank) setOptions(initial)
+              setValues(
+                blank
+                  ? { ...example, length: format(100), time: format(20) }
+                  : empty
+              )
+              if (blank) setOptions({ ...initial, timed })
               first.current?.focus()
               if (blank) queueMicrotask(() => first.current?.select())
             }}
@@ -177,7 +182,7 @@ export default function WeldingHeatCalculator({
             {blank ? m.example : m.clear}
           </Button>
         </div>
-        <div className="grid items-end gap-3 min-[380px]:grid-cols-2">
+        <div className="grid gap-x-3 gap-y-1.5 min-[380px]:grid-cols-2 min-[380px]:[&>div]:row-span-3 min-[380px]:[&>div]:grid-rows-subgrid">
           {field("voltage")}
           {field("current")}
         </div>
