@@ -1863,6 +1863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "duct-velocity-calculator",
   },
   {
+    category: "image",
+    name: "Duotone Image Generator",
+    slug: "duotone-image-generator",
+  },
+  {
     category: "developer",
     name: "Duplicate File Finder",
     slug: "duplicate-file-finder",

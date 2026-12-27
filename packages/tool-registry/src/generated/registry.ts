@@ -50157,6 +50157,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "duotone-image-generator",
+    category: "image",
+    icon: "palette",
+    tags: [
+      "duotone image generator",
+      "duotone filter",
+      "two tone photo",
+      "gradient map",
+      "duotone effect",
+      "recolor photo",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ صور ثنائية اللون",
+        description:
+          "حوّل صورتك إلى لونين مخصصين للظلال والإضاءات. عاين الخيارات واضبط القوة ونزّل PNG بالأبعاد الأصلية مع الشفافية.",
+      },
+      de: {
+        name: "Duotone-Bildgenerator",
+        description:
+          "Verwandle ein Foto mit eigenen Schatten- und Lichterfarben in ein Duotone-Bild. Vorschau, Stärke und PNG-Download in Originalgröße mit Transparenz.",
+      },
+      en: {
+        name: "Duotone Image Generator",
+        description:
+          "Turn a photo into a duotone image with custom shadow and highlight colors. Preview presets, adjust strength and download a full-size PNG with transparency preserved.",
+      },
+      es: {
+        name: "Generador de imágenes en duotono",
+        description:
+          "Convierte una foto en duotono con colores personalizados para sombras y luces. Previsualiza ajustes, cambia la intensidad y descarga un PNG a tamaño original con transparencia.",
+      },
+      fr: {
+        name: "Générateur d’images en bichromie",
+        description:
+          "Transformez une photo en bichromie avec vos couleurs d’ombres et de hautes lumières. Prévisualisez, réglez l’intensité et téléchargez un PNG à la taille d’origine avec transparence.",
+      },
+      he: {
+        name: "מחולל תמונה דו־גונית",
+        description:
+          "הפכו תמונה לדו־גונית עם צבעי צללים ובהירים מותאמים. צפו בהגדרות, כוונו עוצמה והורידו PNG במידות המקור עם שקיפות.",
+      },
+      hi: {
+        name: "डुओटोन इमेज जनरेटर",
+        description:
+          "फोटो को कस्टम छाया और उजले रंगों से डुओटोन बनाएँ। प्रीसेट देखें, तीव्रता बदलें और पारदर्शिता सहित मूल आकार PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Gambar Duotone",
+        description:
+          "Ubah foto menjadi duotone dengan warna bayangan dan sorotan khusus. Pratinjau preset, atur kekuatan, dan unduh PNG ukuran asli dengan transparansi.",
+      },
+      it: {
+        name: "Generatore di immagini bicromatiche",
+        description:
+          "Trasforma una foto in bicromia con colori personalizzati per ombre e luci. Visualizza le coppie, regola l’intensità e scarica un PNG a dimensione originale con trasparenza.",
+      },
+      ja: {
+        name: "デュオトーン画像生成ツール",
+        description:
+          "シャドウとハイライトの色を指定して写真をデュオトーンに変換します。プリセットをプレビューし、強さを調整して透明度を保った原寸PNGをダウンロードできます。",
+      },
+      ko: {
+        name: "듀오톤 이미지 생성기",
+        description:
+          "그림자와 하이라이트 색상을 지정해 사진을 듀오톤 이미지로 바꿉니다. 프리셋을 미리 보고 강도를 조절한 뒤 투명도를 유지한 원본 크기 PNG를 다운로드하세요.",
+      },
+      ms: {
+        name: "Penjana Imej Duotona",
+        description:
+          "Tukar foto kepada duotona dengan warna bayang dan sorotan tersuai. Pratonton praset, laras kekuatan dan muat turun PNG saiz asal dengan ketelusan.",
+      },
+      nl: {
+        name: "Duotone-afbeelding maken",
+        description:
+          "Maak een duotone van een foto met eigen schaduw- en hooglichtkleuren. Bekijk kleurparen, pas de sterkte aan en download een PNG op originele grootte met transparantie.",
+      },
+      no: {
+        name: "Lag duotonebilde",
+        description:
+          "Gjør et bilde om til duotone med egne farger for skygger og høylys. Forhåndsvis fargepar, juster styrken og last ned PNG i original størrelse med gjennomsiktighet.",
+      },
+      pl: {
+        name: "Generator obrazu dwutonowego",
+        description:
+          "Zamień zdjęcie w obraz dwutonowy z wybranymi kolorami cieni i świateł. Podejrzyj ustawienia, dostosuj intensywność i pobierz PNG w pełnym rozmiarze z zachowaną przezroczystością.",
+      },
+      pt: {
+        name: "Gerador de imagem em duotone",
+        description:
+          "Transforme uma foto em duotone com cores próprias para sombras e realces. Visualize pares, ajuste a intensidade e baixe um PNG no tamanho original com transparência.",
+      },
+      ru: {
+        name: "Создание двухтонового изображения",
+        description:
+          "Преобразуйте фото в двухтоновое изображение с выбранными цветами теней и светов. Просматривайте пресеты, меняйте интенсивность и скачивайте PNG исходного размера с прозрачностью.",
+      },
+      sv: {
+        name: "Skapa duotonebild",
+        description:
+          "Gör ett foto till duotone med egna färger för skuggor och högdagrar. Förhandsvisa färgpar, justera styrkan och ladda ner en PNG i originalstorlek med transparens.",
+      },
+      th: {
+        name: "เครื่องสร้างภาพดูโอโทน",
+        description:
+          "เปลี่ยนภาพเป็นดูโอโทนด้วยสีเงาและส่วนสว่างที่กำหนด ดูค่าตั้งต้น ปรับความแรง และดาวน์โหลด PNG ขนาดเดิมพร้อมความโปร่งใส",
+      },
+      tr: {
+        name: "Çift Tonlu Görüntü Oluşturucu",
+        description:
+          "Özel gölge ve açık ton renkleriyle fotoğrafı çift tonlu görüntüye dönüştürün. Hazır ayarları önizleyin, yoğunluğu ayarlayın ve saydamlığı korunmuş tam boyutlu PNG indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo ảnh duotone",
+        description:
+          "Biến ảnh thành duotone với màu vùng tối và vùng sáng tùy chọn. Xem mẫu, chỉnh cường độ và tải PNG kích thước gốc giữ độ trong suốt.",
+      },
+      "zh-CN": {
+        name: "双色调图像生成器",
+        description:
+          "为照片的阴影和高光分别选色，实时预览双色调效果。可切换配色、调整强度并下载保留透明度的原尺寸 PNG。",
+      },
+      "zh-TW": {
+        name: "雙色調影像產生器",
+        description:
+          "使用自訂陰影和亮部顏色將照片轉換為雙色調影像。預覽預設、調整強度並下載保留透明度的原始尺寸 PNG。",
+      },
+    },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: [
+      "image-palette-extractor",
+      "image-brightness-contrast",
+      "posterize-image",
+      "image-dithering",
+    ],
+  },
+  {
     slug: "duplicate-file-finder",
     category: "developer",
     icon: "layers",
@@ -240922,6 +241059,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "pipe-flow-rate-calculator",
       "area-calculator",
       "unit-converter",
+    ],
+  },
+  "duotone-image-generator": {
+    slug: "duotone-image-generator",
+    category: "image",
+    icon: "palette",
+    tags: [
+      "duotone image generator",
+      "duotone filter",
+      "two tone photo",
+      "gradient map",
+      "duotone effect",
+      "recolor photo",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ صور ثنائية اللون",
+        description:
+          "حوّل صورتك إلى لونين مخصصين للظلال والإضاءات. عاين الخيارات واضبط القوة ونزّل PNG بالأبعاد الأصلية مع الشفافية.",
+      },
+      de: {
+        name: "Duotone-Bildgenerator",
+        description:
+          "Verwandle ein Foto mit eigenen Schatten- und Lichterfarben in ein Duotone-Bild. Vorschau, Stärke und PNG-Download in Originalgröße mit Transparenz.",
+      },
+      en: {
+        name: "Duotone Image Generator",
+        description:
+          "Turn a photo into a duotone image with custom shadow and highlight colors. Preview presets, adjust strength and download a full-size PNG with transparency preserved.",
+      },
+      es: {
+        name: "Generador de imágenes en duotono",
+        description:
+          "Convierte una foto en duotono con colores personalizados para sombras y luces. Previsualiza ajustes, cambia la intensidad y descarga un PNG a tamaño original con transparencia.",
+      },
+      fr: {
+        name: "Générateur d’images en bichromie",
+        description:
+          "Transformez une photo en bichromie avec vos couleurs d’ombres et de hautes lumières. Prévisualisez, réglez l’intensité et téléchargez un PNG à la taille d’origine avec transparence.",
+      },
+      he: {
+        name: "מחולל תמונה דו־גונית",
+        description:
+          "הפכו תמונה לדו־גונית עם צבעי צללים ובהירים מותאמים. צפו בהגדרות, כוונו עוצמה והורידו PNG במידות המקור עם שקיפות.",
+      },
+      hi: {
+        name: "डुओटोन इमेज जनरेटर",
+        description:
+          "फोटो को कस्टम छाया और उजले रंगों से डुओटोन बनाएँ। प्रीसेट देखें, तीव्रता बदलें और पारदर्शिता सहित मूल आकार PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Gambar Duotone",
+        description:
+          "Ubah foto menjadi duotone dengan warna bayangan dan sorotan khusus. Pratinjau preset, atur kekuatan, dan unduh PNG ukuran asli dengan transparansi.",
+      },
+      it: {
+        name: "Generatore di immagini bicromatiche",
+        description:
+          "Trasforma una foto in bicromia con colori personalizzati per ombre e luci. Visualizza le coppie, regola l’intensità e scarica un PNG a dimensione originale con trasparenza.",
+      },
+      ja: {
+        name: "デュオトーン画像生成ツール",
+        description:
+          "シャドウとハイライトの色を指定して写真をデュオトーンに変換します。プリセットをプレビューし、強さを調整して透明度を保った原寸PNGをダウンロードできます。",
+      },
+      ko: {
+        name: "듀오톤 이미지 생성기",
+        description:
+          "그림자와 하이라이트 색상을 지정해 사진을 듀오톤 이미지로 바꿉니다. 프리셋을 미리 보고 강도를 조절한 뒤 투명도를 유지한 원본 크기 PNG를 다운로드하세요.",
+      },
+      ms: {
+        name: "Penjana Imej Duotona",
+        description:
+          "Tukar foto kepada duotona dengan warna bayang dan sorotan tersuai. Pratonton praset, laras kekuatan dan muat turun PNG saiz asal dengan ketelusan.",
+      },
+      nl: {
+        name: "Duotone-afbeelding maken",
+        description:
+          "Maak een duotone van een foto met eigen schaduw- en hooglichtkleuren. Bekijk kleurparen, pas de sterkte aan en download een PNG op originele grootte met transparantie.",
+      },
+      no: {
+        name: "Lag duotonebilde",
+        description:
+          "Gjør et bilde om til duotone med egne farger for skygger og høylys. Forhåndsvis fargepar, juster styrken og last ned PNG i original størrelse med gjennomsiktighet.",
+      },
+      pl: {
+        name: "Generator obrazu dwutonowego",
+        description:
+          "Zamień zdjęcie w obraz dwutonowy z wybranymi kolorami cieni i świateł. Podejrzyj ustawienia, dostosuj intensywność i pobierz PNG w pełnym rozmiarze z zachowaną przezroczystością.",
+      },
+      pt: {
+        name: "Gerador de imagem em duotone",
+        description:
+          "Transforme uma foto em duotone com cores próprias para sombras e realces. Visualize pares, ajuste a intensidade e baixe um PNG no tamanho original com transparência.",
+      },
+      ru: {
+        name: "Создание двухтонового изображения",
+        description:
+          "Преобразуйте фото в двухтоновое изображение с выбранными цветами теней и светов. Просматривайте пресеты, меняйте интенсивность и скачивайте PNG исходного размера с прозрачностью.",
+      },
+      sv: {
+        name: "Skapa duotonebild",
+        description:
+          "Gör ett foto till duotone med egna färger för skuggor och högdagrar. Förhandsvisa färgpar, justera styrkan och ladda ner en PNG i originalstorlek med transparens.",
+      },
+      th: {
+        name: "เครื่องสร้างภาพดูโอโทน",
+        description:
+          "เปลี่ยนภาพเป็นดูโอโทนด้วยสีเงาและส่วนสว่างที่กำหนด ดูค่าตั้งต้น ปรับความแรง และดาวน์โหลด PNG ขนาดเดิมพร้อมความโปร่งใส",
+      },
+      tr: {
+        name: "Çift Tonlu Görüntü Oluşturucu",
+        description:
+          "Özel gölge ve açık ton renkleriyle fotoğrafı çift tonlu görüntüye dönüştürün. Hazır ayarları önizleyin, yoğunluğu ayarlayın ve saydamlığı korunmuş tam boyutlu PNG indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo ảnh duotone",
+        description:
+          "Biến ảnh thành duotone với màu vùng tối và vùng sáng tùy chọn. Xem mẫu, chỉnh cường độ và tải PNG kích thước gốc giữ độ trong suốt.",
+      },
+      "zh-CN": {
+        name: "双色调图像生成器",
+        description:
+          "为照片的阴影和高光分别选色，实时预览双色调效果。可切换配色、调整强度并下载保留透明度的原尺寸 PNG。",
+      },
+      "zh-TW": {
+        name: "雙色調影像產生器",
+        description:
+          "使用自訂陰影和亮部顏色將照片轉換為雙色調影像。預覽預設、調整強度並下載保留透明度的原始尺寸 PNG。",
+      },
+    },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: [
+      "image-palette-extractor",
+      "image-brightness-contrast",
+      "posterize-image",
+      "image-dithering",
     ],
   },
   "duplicate-file-finder": {
