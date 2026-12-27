@@ -23,5 +23,7 @@
   "copied": "已复制",
   "failed": "无法复制",
   "clear": "清除",
-  "example": "加载示例"
+  "example": "加载示例",
+  "tooLong": "最多输入 24 个字符。",
+  "formatExample": "示例"
 }

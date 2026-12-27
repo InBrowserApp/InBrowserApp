@@ -24,7 +24,8 @@ export default function WaterLeakCalculator({
   const [unit, setUnit] = useState<Unit>("m³")
   const sample = samples[mode]
   const count = mode === "drips"
-  const empty = !sample.quantity && !sample.seconds && !price
+  const empty =
+    !sample.quantity.trim() && !sample.seconds.trim() && !price.trim()
   const { errors, result } = calculate(mode, sample, price, unit, lang)
   const quantityLabel = count ? m.count : m.amount + " (mL)"
   const isolate = (value: string) =>
@@ -32,8 +33,8 @@ export default function WaterLeakCalculator({
   const copy =
     result && !errors.price
       ? [
-          quantityLabel + " · " + sample.quantity,
-          m.seconds + " · " + sample.seconds,
+          quantityLabel + " · " + sample.quantity.trim(),
+          m.seconds + " · " + sample.seconds.trim(),
           ...(count ? [m.factor] : []),
           ...(price.trim()
             ? [m.price + " · " + isolate(price.trim() + " / " + unit)]
@@ -85,6 +86,13 @@ export default function WaterLeakCalculator({
             className="text-sm text-destructive"
           >
             {m[error]}
+            {error === "number" && (
+              <>
+                {" "}
+                {m.formatExample}{" "}
+                <bdi dir="ltr">{(2.5).toLocaleString(lang)}</bdi>
+              </>
+            )}
           </p>
         )}
       </div>

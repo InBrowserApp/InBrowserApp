@@ -23,5 +23,7 @@
   "copied": "Đã sao chép",
   "failed": "Không thể sao chép",
   "clear": "Xóa",
-  "example": "Dùng ví dụ"
+  "example": "Dùng ví dụ",
+  "tooLong": "Nhập tối đa 24 ký tự.",
+  "formatExample": "Ví dụ"
 }

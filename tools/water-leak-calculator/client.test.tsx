@@ -86,6 +86,7 @@ test("handles local decimal input, zero, very small readings and incomplete data
       "-1",
       { quantity: "whole", seconds: "positive", price: "nonnegative" },
     ],
+    ["drips", "abc", "", "", { quantity: "whole" }],
     ["drips", "1.5", "", "", { quantity: "whole" }],
     ["volume", "-1", "2", "no", { quantity: "nonnegative", price: "number" }],
     [
@@ -93,7 +94,7 @@ test("handles local decimal input, zero, very small readings and incomplete data
       "1e9",
       "x",
       "9".repeat(25),
-      { quantity: "number", seconds: "number", price: "number" },
+      { quantity: "number", seconds: "number", price: "tooLong" },
     ],
     ["drips", "1", "", "", {}],
   ] as const)
@@ -144,4 +145,14 @@ test("isolates units from surrounding right-to-left labels when copying", async 
       expect.stringContaining("\u20662 / m³\u2069")
     )
   )
+})
+test("shows the local decimal separator and restores costs after correction", () => {
+  render(<WaterLeakCalculator lang="de" messages={m} />)
+  const price = screen.getByLabelText(m.price)
+  fireEvent.change(price, { target: { value: "2.5" } })
+  expect(screen.getByRole("alert").textContent).toContain("2,5")
+  expect(screen.getByText("21,6 L")).toBeDefined()
+  fireEvent.change(price, { target: { value: "2,5" } })
+  expect(screen.getByText("19,71")).toBeDefined()
+  expect(screen.getByText(m.copy).closest("button")!.disabled).toBe(false)
 })

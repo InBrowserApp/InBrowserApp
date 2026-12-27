@@ -23,5 +23,7 @@
   "copied": "Copié",
   "failed": "Impossible de copier",
   "clear": "Effacer",
-  "example": "Charger un exemple"
+  "example": "Charger un exemple",
+  "tooLong": "Utilisez au maximum 24 caractères.",
+  "formatExample": "Exemple"
 }

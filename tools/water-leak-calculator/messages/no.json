@@ -23,5 +23,7 @@
   "copied": "Kopiert",
   "failed": "Kunne ikke kopiere",
   "clear": "Tøm",
-  "example": "Last inn eksempel"
+  "example": "Last inn eksempel",
+  "tooLong": "Bruk maksimalt 24 tegn.",
+  "formatExample": "Eksempel"
 }

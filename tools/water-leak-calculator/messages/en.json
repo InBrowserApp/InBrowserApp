@@ -23,5 +23,7 @@
   "copied": "Copied",
   "failed": "Could not copy",
   "clear": "Clear",
-  "example": "Load example"
+  "example": "Load example",
+  "tooLong": "Use no more than 24 characters.",
+  "formatExample": "Example"
 }

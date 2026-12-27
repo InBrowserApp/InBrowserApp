@@ -193897,7 +193897,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       en: {
         name: "Water Leak Calculator",
         description:
-          "Estimate how much water a dripping faucet or steady leak wastes per day, 30 days and year. Count drips or measure the water, then check the cost at your rate.",
+          "Estimate how much water a dripping faucet or steady leak wastes over 1 day, 30 days and 1 year. Count drips or measure the water, then check the cost at your rate.",
       },
       es: {
         name: "Calculadora de fugas de agua",
@@ -395610,7 +395610,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       en: {
         name: "Water Leak Calculator",
         description:
-          "Estimate how much water a dripping faucet or steady leak wastes per day, 30 days and year. Count drips or measure the water, then check the cost at your rate.",
+          "Estimate how much water a dripping faucet or steady leak wastes over 1 day, 30 days and 1 year. Count drips or measure the water, then check the cost at your rate.",
       },
       es: {
         name: "Calculadora de fugas de agua",

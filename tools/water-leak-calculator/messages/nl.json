@@ -23,5 +23,7 @@
   "copied": "Gekopieerd",
   "failed": "Kopiëren mislukt",
   "clear": "Wissen",
-  "example": "Voorbeeld laden"
+  "example": "Voorbeeld laden",
+  "tooLong": "Gebruik maximaal 24 tekens.",
+  "formatExample": "Voorbeeld"
 }

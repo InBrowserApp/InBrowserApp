@@ -23,5 +23,7 @@
   "copied": "Tersalin",
   "failed": "Tidak dapat menyalin",
   "clear": "Hapus",
-  "example": "Muat contoh"
+  "example": "Muat contoh",
+  "tooLong": "Gunakan maksimal 24 karakter.",
+  "formatExample": "Contoh"
 }

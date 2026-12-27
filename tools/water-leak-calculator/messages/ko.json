@@ -23,5 +23,7 @@
   "copied": "복사됨",
   "failed": "복사하지 못함",
   "clear": "지우기",
-  "example": "예시 불러오기"
+  "example": "예시 불러오기",
+  "tooLong": "24자 이내로 입력하세요.",
+  "formatExample": "예시"
 }

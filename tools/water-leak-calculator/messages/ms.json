@@ -23,5 +23,7 @@
   "copied": "Disalin",
   "failed": "Tidak dapat menyalin",
   "clear": "Kosongkan",
-  "example": "Muatkan contoh"
+  "example": "Muatkan contoh",
+  "tooLong": "Gunakan maksimum 24 aksara.",
+  "formatExample": "Contoh"
 }

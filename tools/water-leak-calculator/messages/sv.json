@@ -23,5 +23,7 @@
   "copied": "Kopierat",
   "failed": "Det gick inte att kopiera",
   "clear": "Rensa",
-  "example": "Ladda exempel"
+  "example": "Ladda exempel",
+  "tooLong": "Använd högst 24 tecken.",
+  "formatExample": "Exempel"
 }

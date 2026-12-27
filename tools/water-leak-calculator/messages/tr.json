@@ -23,5 +23,7 @@
   "copied": "Kopyalandı",
   "failed": "Kopyalanamadı",
   "clear": "Temizle",
-  "example": "Örneği yükle"
+  "example": "Örneği yükle",
+  "tooLong": "En fazla 24 karakter kullanın.",
+  "formatExample": "Örnek"
 }

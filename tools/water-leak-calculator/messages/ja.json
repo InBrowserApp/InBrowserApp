@@ -23,5 +23,7 @@
   "copied": "コピーしました",
   "failed": "コピーできませんでした",
   "clear": "クリア",
-  "example": "例を読み込む"
+  "example": "例を読み込む",
+  "tooLong": "24文字以内で入力してください。",
+  "formatExample": "入力例"
 }

@@ -10,15 +10,18 @@ export const units = {
   "100 ft³": new D("0.3048").pow(3).times(100000),
 }
 export type Unit = keyof typeof units
-export type Mode = "drips" | "volume"
+export type Mode = keyof typeof examples
 export const examples = {
   drips: { quantity: "60", seconds: "60" },
   volume: { quantity: "100", seconds: "300" },
 }
 type Sample = typeof examples.drips
-type ErrorKey = "number" | "whole" | "positive" | "nonnegative"
-const days = { day: 1, month: 30, year: 365 }
-const periods = ["day", "month", "year"] as const
+type ErrorKey = "tooLong" | "number" | "whole" | "positive" | "nonnegative"
+const periods = [
+  ["day", 1],
+  ["month", 30],
+  ["year", 365],
+] as const
 
 export function calculate(
   mode: Mode,
@@ -31,25 +34,22 @@ export function calculate(
   function read(key: keyof typeof errors, raw: string) {
     const text = raw.trim()
     if (!text) return
-    const parsed =
-      text.length > 24
-        ? null
-        : parseDecimalText(
-            text.replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
-            lang,
-            { allowGrouping: false }
-          )
-    if (parsed?.kind !== "valid" || /e/i.test(parsed.value)) {
-      errors[key] = "number"
+    if (text.length > 24) {
+      errors[key] = "tooLong"
+      return
+    }
+    const isCount = key === "quantity" && mode === "drips"
+    const parsed = parseDecimalText(
+      text.replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
+      lang,
+      { allowGrouping: false }
+    )
+    if (parsed.kind !== "valid" || /e/i.test(parsed.value)) {
+      errors[key] = isCount ? "whole" : "number"
       return
     }
     const value = new D(parsed.value)
-    if (
-      key === "quantity" &&
-      mode === "drips" &&
-      (value.lt(0) || !value.isInteger())
-    )
-      errors[key] = "whole"
+    if (isCount && (value.lt(0) || !value.isInteger())) errors[key] = "whole"
     else if (key === "seconds" && value.lte(0)) errors[key] = "positive"
     else if (value.lt(0)) errors[key] = "nonnegative"
     else return value.abs()
@@ -70,8 +70,8 @@ export function calculate(
       maximumFractionDigits: digits,
     }).format(n.toString() as `${number}`)
   }
-  const result = periods.map((period) => {
-    const numerator = perDay.times(days[period])
+  const result = periods.map(([period, days]) => {
+    const numerator = perDay.times(days)
     return {
       period,
       liters: format(numerator.div(seconds)) + " L",

@@ -23,5 +23,7 @@
   "copied": "Skopiowano",
   "failed": "Nie udało się skopiować",
   "clear": "Wyczyść",
-  "example": "Wczytaj przykład"
+  "example": "Wczytaj przykład",
+  "tooLong": "Użyj maksymalnie 24 znaków.",
+  "formatExample": "Przykład"
 }
