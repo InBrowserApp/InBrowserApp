@@ -2,7 +2,7 @@
 
 Saisissez la longueur d’onde dans le vide et choisissez son unité. Vous pouvez aussi partir de l’énergie, de la fréquence ou du nombre d’onde spectroscopique. L’unité détermine le sens de la valeur saisie. Par exemple, sélectionnez eV et entrez 2 pour obtenir une longueur d’onde dans le vide d’environ 619,92 nm.
 
-À **500 nm**, un photon possède une énergie d’environ **2,47968 eV**, soit 3,97289 × 10⁻¹⁹ J. Sa fréquence est de 599,584916 THz et son nombre d’onde de 20 000 cm⁻¹. Une mole de ces photons transporte environ 239,253 kJ.
+À **500 nm**, un photon possède une énergie d’environ **2,47968 eV**, soit 3,97289 × 10⁻¹⁹ J. Sa fréquence est de 599,584916 THz et son nombre d’onde de 20000 cm⁻¹. Une mole de ces photons transporte environ 239,253 kJ.
 
 ## Formule de l’énergie d’un photon
 

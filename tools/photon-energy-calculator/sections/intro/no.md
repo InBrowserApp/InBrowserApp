@@ -2,7 +2,7 @@
 
 Skriv inn en vakuumbølgelengde og velg enhet, eller start med energi, frekvens eller spektroskopisk bølgetall. Enhetsvalget bestemmer hvordan tallet leses. Velg for eksempel eV og skriv inn 2 for å finne en vakuumbølgelengde på omtrent 619,92 nm.
 
-Ved **500 nm** har et foton omtrent **2,47968 eV** energi, eller 3,97289 × 10⁻¹⁹ J. Frekvensen er 599,584916 THz og bølgetallet 20 000 cm⁻¹. Ett mol slike fotoner bærer omtrent 239,253 kJ.
+Ved **500 nm** har et foton omtrent **2,47968 eV** energi, eller 3,97289 × 10⁻¹⁹ J. Frekvensen er 599,584916 THz og bølgetallet 20000 cm⁻¹. Ett mol slike fotoner bærer omtrent 239,253 kJ.
 
 ## Formel for fotonenergi
 

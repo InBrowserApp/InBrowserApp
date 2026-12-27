@@ -2,7 +2,7 @@
 
 Boşluktaki dalga boyunu girip birimini seçin veya enerji, frekans ya da spektroskopik dalga sayısıyla başlayın. Birim seçimi sayının nasıl okunacağını belirler. Örneğin eV seçip 2 girerek yaklaşık 619,92 nm boşluk dalga boyunu bulun.
 
-**500 nm**'de bir fotonun enerjisi yaklaşık **2,47968 eV** veya 3,97289 × 10⁻¹⁹ J'dür. Frekansı 599,584916 THz, dalga sayısı 20.000 cm⁻¹'dir. Bu fotonların bir molü yaklaşık 239,253 kJ taşır.
+**500 nm**'de bir fotonun enerjisi yaklaşık **2,47968 eV** veya 3,97289 × 10⁻¹⁹ J'dür. Frekansı 599,584916 THz, dalga sayısı 20000 cm⁻¹'dir. Bu fotonların bir molü yaklaşık 239,253 kJ taşır.
 
 ## Foton enerjisi formülü
 

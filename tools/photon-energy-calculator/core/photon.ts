@@ -51,9 +51,9 @@ export function calculate(raw: string, unit: Unit, lang: string) {
   return {
     eV: j.div(e),
     J: j,
-    "kJ/mol": j.times(avogadro).div(1000),
+    "kJ/mol": j.div(joules["kJ/mol"]),
     nm: hc.div(j).times(1e9),
-    THz: j.div(h).div(1e12),
-    "cm⁻¹": j.div(hc).div(100),
+    THz: j.div(joules.THz),
+    "cm⁻¹": j.div(joules["cm⁻¹"]),
   }
 }

@@ -2,7 +2,7 @@
 
 Masukkan panjang gelombang vakum dan pilih satuannya, atau mulai dengan energi, frekuensi, atau bilangan gelombang spektroskopik. Pemilih satuan menentukan cara angka dibaca. Misalnya, pilih eV dan masukkan 2 untuk mendapatkan panjang gelombang vakum sekitar 619,92 nm.
 
-Pada **500 nm**, satu foton memiliki energi sekitar **2,47968 eV**, atau 3,97289 × 10⁻¹⁹ J. Frekuensinya 599,584916 THz dan bilangan gelombangnya 20.000 cm⁻¹. Satu mol foton ini membawa sekitar 239,253 kJ.
+Pada **500 nm**, satu foton memiliki energi sekitar **2,47968 eV**, atau 3,97289 × 10⁻¹⁹ J. Frekuensinya 599,584916 THz dan bilangan gelombangnya 20000 cm⁻¹. Satu mol foton ini membawa sekitar 239,253 kJ.
 
 ## Rumus energi foton
 

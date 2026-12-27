@@ -2,7 +2,7 @@
 
 Wpisz długość fali w próżni i wybierz jednostkę albo zacznij od energii, częstotliwości lub spektroskopowej liczby falowej. Wybrana jednostka określa sposób odczytu liczby. Na przykład wybierz eV i wpisz 2, aby otrzymać długość fali w próżni około 619,92 nm.
 
-Przy **500 nm** foton ma energię około **2,47968 eV**, czyli 3,97289 × 10⁻¹⁹ J. Jego częstotliwość to 599,584916 THz, a liczba falowa 20 000 cm⁻¹. Mol takich fotonów niesie około 239,253 kJ.
+Przy **500 nm** foton ma energię około **2,47968 eV**, czyli 3,97289 × 10⁻¹⁹ J. Jego częstotliwość to 599,584916 THz, a liczba falowa 20000 cm⁻¹. Mol takich fotonów niesie około 239,253 kJ.
 
 ## Wzór na energię fotonu
 

@@ -2,7 +2,7 @@
 
 Introduce una longitud de onda en el vacío y selecciona su unidad, o empieza con energía, frecuencia o número de onda espectroscópico. El selector indica cómo interpretar el número. Por ejemplo, selecciona eV e introduce 2 para obtener unos 619,92 nm en el vacío.
 
-A **500 nm**, un fotón tiene aproximadamente **2,47968 eV**, o 3,97289 × 10⁻¹⁹ J. Su frecuencia es 599,584916 THz y su número de onda es 20.000 cm⁻¹. Un mol de estos fotones transporta unos 239,253 kJ.
+A **500 nm**, un fotón tiene aproximadamente **2,47968 eV**, o 3,97289 × 10⁻¹⁹ J. Su frecuencia es 599,584916 THz y su número de onda es 20000 cm⁻¹. Un mol de estos fotones transporta unos 239,253 kJ.
 
 ## Fórmula de energía del fotón
 

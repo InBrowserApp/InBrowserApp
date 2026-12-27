@@ -2,7 +2,7 @@
 
 Masukkan panjang gelombang vakum dan pilih unitnya, atau mulakan dengan tenaga, frekuensi atau nombor gelombang spektroskopi. Pemilih unit menentukan cara nombor dibaca. Contohnya, pilih eV dan masukkan 2 untuk mendapat panjang gelombang vakum kira-kira 619.92 nm.
 
-Pada **500 nm**, satu foton mempunyai tenaga kira-kira **2.47968 eV**, atau 3.97289 × 10⁻¹⁹ J. Frekuensinya 599.584916 THz dan nombor gelombangnya 20,000 cm⁻¹. Satu mol foton ini membawa kira-kira 239.253 kJ.
+Pada **500 nm**, satu foton mempunyai tenaga kira-kira **2.47968 eV**, atau 3.97289 × 10⁻¹⁹ J. Frekuensinya 599.584916 THz dan nombor gelombangnya 20000 cm⁻¹. Satu mol foton ini membawa kira-kira 239.253 kJ.
 
 ## Formula tenaga foton
 

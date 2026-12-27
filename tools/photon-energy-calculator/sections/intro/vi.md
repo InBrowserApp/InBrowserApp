@@ -2,7 +2,7 @@
 
 Nhập bước sóng trong chân không và chọn đơn vị, hoặc bắt đầu bằng năng lượng, tần số hay số sóng phổ học. Bộ chọn đơn vị cho biết cách hiểu giá trị nhập. Ví dụ chọn eV và nhập 2 để được bước sóng chân không khoảng 619,92 nm.
 
-Ở **500 nm**, một photon có năng lượng khoảng **2,47968 eV**, hay 3,97289 × 10⁻¹⁹ J. Tần số là 599,584916 THz và số sóng là 20.000 cm⁻¹. Một mol photon này mang khoảng 239,253 kJ.
+Ở **500 nm**, một photon có năng lượng khoảng **2,47968 eV**, hay 3,97289 × 10⁻¹⁹ J. Tần số là 599,584916 THz và số sóng là 20000 cm⁻¹. Một mol photon này mang khoảng 239,253 kJ.
 
 ## Công thức năng lượng photon
 

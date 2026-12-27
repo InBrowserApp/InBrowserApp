@@ -2,7 +2,7 @@
 
 Informe um comprimento de onda no vácuo e selecione sua unidade, ou comece por energia, frequência ou número de onda espectroscópico. O seletor indica como interpretar o número. Por exemplo, selecione eV e informe 2 para obter cerca de 619,92 nm no vácuo.
 
-Em **500 nm**, um fóton tem cerca de **2,47968 eV**, ou 3,97289 × 10⁻¹⁹ J. Sua frequência é 599,584916 THz e seu número de onda é 20.000 cm⁻¹. Um mol desses fótons transporta cerca de 239,253 kJ.
+Em **500 nm**, um fóton tem cerca de **2,47968 eV**, ou 3,97289 × 10⁻¹⁹ J. Sua frequência é 599,584916 THz e seu número de onda é 20000 cm⁻¹. Um mol desses fótons transporta cerca de 239,253 kJ.
 
 ## Fórmula da energia do fóton
 

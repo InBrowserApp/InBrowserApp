@@ -2,7 +2,7 @@
 
 Enter a vacuum wavelength and select its unit, or start with energy, frequency or spectroscopic wavenumber. The unit selector tells the calculator how to read your number. For example, select eV and enter 2 to find a vacuum wavelength of about 619.92 nm.
 
-At **500 nm**, a photon has about **2.47968 eV** of energy, or 3.97289 × 10⁻¹⁹ J. Its frequency is 599.584916 THz and its wavenumber is 20,000 cm⁻¹. A mole of these photons carries about 239.253 kJ.
+At **500 nm**, a photon has about **2.47968 eV** of energy, or 3.97289 × 10⁻¹⁹ J. Its frequency is 599.584916 THz and its wavenumber is 20000 cm⁻¹. A mole of these photons carries about 239.253 kJ.
 
 ## Photon energy formula
 

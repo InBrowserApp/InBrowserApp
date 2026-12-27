@@ -2,7 +2,7 @@
 
 Ange en vakuumvåglängd och välj enhet, eller börja med energi, frekvens eller spektroskopiskt vågtal. Enhetsvalet styr hur talet tolkas. Välj till exempel eV och ange 2 för en vakuumvåglängd på cirka 619,92 nm.
 
-Vid **500 nm** har en foton cirka **2,47968 eV** energi, eller 3,97289 × 10⁻¹⁹ J. Frekvensen är 599,584916 THz och vågtalet 20 000 cm⁻¹. En mol av dessa fotoner bär cirka 239,253 kJ.
+Vid **500 nm** har en foton cirka **2,47968 eV** energi, eller 3,97289 × 10⁻¹⁹ J. Frekvensen är 599,584916 THz och vågtalet 20000 cm⁻¹. En mol av dessa fotoner bär cirka 239,253 kJ.
 
 ## Formeln för fotonenergi
 

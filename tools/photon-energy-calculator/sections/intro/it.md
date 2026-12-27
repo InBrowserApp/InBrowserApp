@@ -2,7 +2,7 @@
 
 Inserisci una lunghezza d’onda nel vuoto e seleziona l’unità, oppure parti da energia, frequenza o numero d’onda spettroscopico. Il selettore indica come interpretare il numero. Per esempio, seleziona eV e inserisci 2 per ottenere circa 619,92 nm nel vuoto.
 
-A **500 nm**, un fotone ha circa **2,47968 eV**, ovvero 3,97289 × 10⁻¹⁹ J. La frequenza è 599,584916 THz e il numero d’onda è 20.000 cm⁻¹. Una mole di questi fotoni trasporta circa 239,253 kJ.
+A **500 nm**, un fotone ha circa **2,47968 eV**, ovvero 3,97289 × 10⁻¹⁹ J. La frequenza è 599,584916 THz e il numero d’onda è 20000 cm⁻¹. Una mole di questi fotoni trasporta circa 239,253 kJ.
 
 ## Formula dell’energia del fotone
 

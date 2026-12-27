@@ -2,7 +2,7 @@
 
 Geben Sie eine Vakuumwellenlänge ein und wählen Sie die passende Einheit. Alternativ können Sie von der Energie, der Frequenz oder der spektroskopischen Wellenzahl ausgehen. Die Einheit bestimmt, wie der eingegebene Wert interpretiert wird. Wählen Sie beispielsweise eV und geben Sie 2 ein. Das entspricht rund 619,92 nm im Vakuum.
 
-Bei **500 nm** hat ein Photon eine Energie von etwa **2,47968 eV** oder 3,97289 × 10⁻¹⁹ J. Die Frequenz beträgt 599,584916 THz und die Wellenzahl 20.000 cm⁻¹. Ein Mol dieser Photonen trägt rund 239,253 kJ Energie.
+Bei **500 nm** hat ein Photon eine Energie von etwa **2,47968 eV** oder 3,97289 × 10⁻¹⁹ J. Die Frequenz beträgt 599,584916 THz und die Wellenzahl 20000 cm⁻¹. Ein Mol dieser Photonen trägt rund 239,253 kJ Energie.
 
 ## Formel für die Photonenenergie
 

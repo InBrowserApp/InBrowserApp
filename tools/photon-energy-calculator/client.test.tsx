@@ -1,12 +1,22 @@
 import { render, screen, cleanup, fireEvent } from "@testing-library/react"
 import { test, expect, afterEach } from "vitest"
 import Client from "./client"
-import { calculate, groups } from "./core/photon"
+import { calculate } from "./core/photon"
 import m from "./messages/en.json"
 afterEach(cleanup)
 test("agrees with 500 nm for equivalent vacuum spectral quantities", () => {
   for (const [value, unit] of [
     ["500", "nm"],
+    ["500000", "pm"],
+    ["0.0005", "mm"],
+    ["5e-7", "m"],
+    ["599584.916", "GHz"],
+    ["599584916", "MHz"],
+    ["599584916000000", "Hz"],
+    ["2.4796839686640052", "eV"],
+    ["2479.6839686640052", "meV"],
+    ["2.4796839686640052e-3", "keV"],
+    ["2.4796839686640052e-6", "MeV"],
     ["0.5", "µm"],
     ["5000", "Å"],
     ["20000", "cm⁻¹"],
@@ -18,8 +28,6 @@ test("agrees with 500 nm for equivalent vacuum spectral quantities", () => {
     expect(r.nm.toNumber()).toBeCloseTo(500, 10)
     expect(r.eV.toNumber()).toBeCloseTo(2.479683968664, 10)
   }
-  for (const u of Object.values(groups).flat())
-    expect(calculate("1", u, "en")!.J.gt(0)).toBe(true)
   expect(calculate("１，２５", "eV", "de")!.eV.toString()).toBe("1.25")
   for (const t of ["1,000", "-1", "1e-900", "1e400", "0", "9".repeat(65)])
     expect(calculate(t, "nm", "en")).toBeUndefined()

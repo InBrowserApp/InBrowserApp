@@ -2,7 +2,7 @@
 
 Vul een golflengte in vacuüm in en kies de eenheid, of begin met energie, frequentie of spectroscopisch golfgetal. De eenheidskeuze bepaalt hoe het getal wordt gelezen. Kies bijvoorbeeld eV en vul 2 in voor een golflengte in vacuüm van ongeveer 619,92 nm.
 
-Bij **500 nm** heeft een foton ongeveer **2,47968 eV**, of 3,97289 × 10⁻¹⁹ J. De frequentie is 599,584916 THz en het golfgetal is 20.000 cm⁻¹. Een mol van deze fotonen draagt ongeveer 239,253 kJ.
+Bij **500 nm** heeft een foton ongeveer **2,47968 eV**, of 3,97289 × 10⁻¹⁹ J. De frequentie is 599,584916 THz en het golfgetal is 20000 cm⁻¹. Een mol van deze fotonen draagt ongeveer 239,253 kJ.
 
 ## Formule voor fotonenergie
 

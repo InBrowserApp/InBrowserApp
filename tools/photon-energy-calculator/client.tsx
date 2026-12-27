@@ -10,6 +10,13 @@ const panel =
   "grid min-w-0 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5"
 const row = "flex flex-wrap items-center justify-between gap-2"
 const action = "h-auto min-h-11 max-w-full whitespace-normal"
+const outputs = [
+  ["energy", ["eV", "J"]],
+  ["wavelength", ["nm"]],
+  ["frequency", ["THz"]],
+  ["wavenumber", ["cm⁻¹"]],
+  ["molar", ["kJ/mol"]],
+] as const
 const presets = [405, 532, 633, 1064]
 export default function PhotonEnergyCalculator({
   lang,
@@ -39,12 +46,8 @@ export default function PhotonEnergyCalculator({
   function preset(value: number) {
     setUnit("nm")
     setRaw(format(value))
-    first.current?.focus()
-    queueMicrotask(() => first.current?.select())
   }
-  const values = keys.map((key) => {
-    const units =
-      key === "energy" ? (["eV", "J"] as const) : ([groups[key][0]] as const)
+  const values = outputs.map(([key, units]) => {
     const text = result
       ? units
           .map((u) => {
@@ -196,9 +199,7 @@ export default function PhotonEnergyCalculator({
                 <div
                   key={key}
                   className={
-                    key === "energy"
-                      ? "order-first grid min-w-0 gap-1 border-b pb-4"
-                      : row
+                    key === "energy" ? "grid min-w-0 gap-1 border-b pb-4" : row
                   }
                 >
                   <dt className="text-sm text-muted-foreground">{m[key]}</dt>
