@@ -34,7 +34,10 @@ export default function CsvToAnkiConverter({
   messages: Messages
 }) {
   const id = useId()
-  const [source, setSource] = useState("")
+  const [{ source, fileName }, setInput] = useState({
+    source: "",
+    fileName: "",
+  })
   const [header, setHeader] = useState(false)
   const [name, setName] = useState(m.defaultDeck)
   const [index, setIndex] = useState(0)
@@ -42,10 +45,10 @@ export default function CsvToAnkiConverter({
   const [building, setBuilding] = useState(false)
   const [failed, setFailed] = useState(false)
   const task = useTextFileImport(decode)
-  function edit(value: string) {
+  function edit(value: string, fileName = "") {
     task.cancel()
     setIndex(0)
-    setSource(value)
+    setInput({ source: value, fileName })
     setStatus(undefined)
     setFailed(false)
   }
@@ -57,13 +60,21 @@ export default function CsvToAnkiConverter({
       return
     }
     setStatus("reading")
-    void task.read(file, edit, () => setStatus("fileError"))
+    void task.read(
+      file,
+      (text) => edit(text.replace(/\r\n?/g, "\n"), file.name),
+      () => setStatus("fileError")
+    )
   }
-  const result = useMemo(() => parseCards(source, header), [source, header])
+  const result = useMemo(
+    () => parseCards(source, header, fileName),
+    [source, header, fileName]
+  )
   const cards = result?.cards
   const error = status === "reading" ? undefined : (status ?? result?.error)
   const clear = !!(source || status)
-  const invalid = !name.trim() || /[":\p{Cc}]/u.test(name)
+  const invalid =
+    !name.replace(/\p{Cf}/gu, "").trim() || /[":\p{Cc}]/u.test(name)
   async function download() {
     if (!cards || invalid) return
     setBuilding(true)
@@ -114,8 +125,8 @@ export default function CsvToAnkiConverter({
           className="field-sizing-fixed h-56 font-mono"
           spellCheck={false}
           placeholder={m.sample}
-          value={source.replace(/\r\n?/g, "\n")}
-          onChange={(e) => edit(e.target.value)}
+          value={source}
+          onChange={(e) => edit(e.target.value, fileName)}
           aria-invalid={!!error}
           aria-describedby={id + "hint"}
         />

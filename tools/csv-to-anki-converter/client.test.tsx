@@ -120,3 +120,27 @@ test("prefers spreadsheet columns over commas inside cells", () => {
   ])
   expect(parseCards('"A\tB",C', false)?.cards).toEqual([["A\tB", "C"]])
 })
+test("honors file delimiters and ignores other punctuation", () => {
+  const tsv = 'A\tParis, France\nB\t12" screen, laptop'
+  for (const file of ["", "cards.TSV"])
+    expect(parseCards(tsv, false, file)?.cards).toEqual([
+      ["A", "Paris, France"],
+      ["B", '12" screen, laptop'],
+    ])
+  expect(parseCards('Say "hello", please\tGreeting', false)?.cards).toEqual([
+    ['Say "hello", please', "Greeting"],
+  ])
+  expect(parseCards("France,Paris|Lyon|Nice", false)?.cards).toEqual([
+    ["France", "Paris|Lyon|Nice"],
+  ])
+  expect(parseCards("A,one;two;three", false)?.cards).toEqual([
+    ["A", "one;two;three"],
+  ])
+  expect(parseCards("sep=;\nA;one,two", false, "list.csv")?.cards).toEqual([
+    ["A", "one,two"],
+  ])
+  expect(parseCards('A,"one\ttwo"', false, "list.csv")?.cards).toEqual([
+    ["A", "one\ttwo"],
+  ])
+  expect(parseCards("A\tB\tC,D", false)?.error).toBe("pair")
+})
