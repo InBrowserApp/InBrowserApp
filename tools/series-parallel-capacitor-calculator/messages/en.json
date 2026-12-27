@@ -1,0 +1,17 @@
+{
+  "inputs": "Capacitors",
+  "example": "Try an example",
+  "clear": "Clear",
+  "add": "Add capacitor",
+  "remove": "Remove",
+  "unit": "Unit",
+  "positive": "Enter a positive capacitance.",
+  "range": "This value is too large or too small.",
+  "series": "In series",
+  "parallel": "In parallel",
+  "hint": "Enter a value for each capacitor to see both totals.",
+  "limit": "Up to 20 capacitors",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

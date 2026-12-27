@@ -5853,6 +5853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "serial-terminal",
   },
   {
+    category: "science",
+    name: "Kalkulator for kondensatorer i serie og parallell",
+    slug: "series-parallel-capacitor-calculator",
+  },
+  {
     category: "crypto",
     name: "SHA-1-hash tekst eller fil",
     slug: "sha1-hash-text-or-file",

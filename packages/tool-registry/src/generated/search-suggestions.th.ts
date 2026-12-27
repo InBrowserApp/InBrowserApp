@@ -5853,6 +5853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "serial-terminal",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณตัวเก็บประจุแบบอนุกรมและขนาน",
+    slug: "series-parallel-capacitor-calculator",
+  },
+  {
     category: "crypto",
     name: "แฮช SHA-1 ข้อความหรือไฟล์",
     slug: "sha1-hash-text-or-file",

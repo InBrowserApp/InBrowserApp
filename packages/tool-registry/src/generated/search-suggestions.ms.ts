@@ -5853,6 +5853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "serial-terminal",
   },
   {
+    category: "science",
+    name: "Kalkulator Kapasitor Siri dan Selari",
+    slug: "series-parallel-capacitor-calculator",
+  },
+  {
     category: "crypto",
     name: "Hash SHA-1 Teks atau Fail",
     slug: "sha1-hash-text-or-file",

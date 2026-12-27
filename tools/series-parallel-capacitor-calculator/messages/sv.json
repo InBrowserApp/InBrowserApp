@@ -1,0 +1,17 @@
+{
+  "inputs": "Kondensatorer",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "add": "Lägg till kondensator",
+  "remove": "Ta bort",
+  "unit": "Enhet",
+  "positive": "Ange en positiv kapacitans.",
+  "range": "Värdet är för stort eller för litet.",
+  "series": "I serie",
+  "parallel": "Parallellt",
+  "hint": "Ange ett värde för varje kondensator för att se båda resultaten.",
+  "limit": "Högst 20 kondensatorer",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

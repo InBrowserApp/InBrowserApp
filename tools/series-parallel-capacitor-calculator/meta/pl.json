@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator kondensatorów połączonych szeregowo i równolegle",
+  "description": "Oblicz pojemność zastępczą kondensatorów połączonych szeregowo i równolegle. Łącz jednostki pF, nF, µF, mF i F na jednej liście i porównuj wyniki podczas wpisywania."
+}

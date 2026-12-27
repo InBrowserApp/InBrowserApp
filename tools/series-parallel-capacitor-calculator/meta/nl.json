@@ -1,0 +1,4 @@
+{
+  "name": "Rekenmachine voor condensatoren in serie en parallel",
+  "description": "Bereken de vervangingscapaciteit van condensatoren in serie en parallel. Combineer pF, nF, µF, mF en F in één lijst en vergelijk beide uitkomsten tijdens het invoeren."
+}

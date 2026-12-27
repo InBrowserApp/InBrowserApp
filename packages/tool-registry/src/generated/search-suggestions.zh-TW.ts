@@ -5853,6 +5853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "serial-terminal",
   },
   {
+    category: "science",
+    name: "串聯與並聯電容計算器",
+    slug: "series-parallel-capacitor-calculator",
+  },
+  {
     category: "crypto",
     name: "SHA-1 雜湊文字或檔案",
     slug: "sha1-hash-text-or-file",

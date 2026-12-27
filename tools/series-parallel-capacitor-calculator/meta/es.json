@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de condensadores en serie y en paralelo",
+  "description": "Calcula la capacitancia equivalente de condensadores en serie y en paralelo. Combina pF, nF, µF, mF y F en una lista y compara ambos resultados mientras escribes."
+}

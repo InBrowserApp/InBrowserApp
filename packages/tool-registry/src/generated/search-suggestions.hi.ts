@@ -5853,6 +5853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "serial-terminal",
   },
   {
+    category: "science",
+    name: "श्रेणी और समानांतर संधारित्र कैलकुलेटर",
+    slug: "series-parallel-capacitor-calculator",
+  },
+  {
     category: "crypto",
     name: "SHA-1 हैश टेक्स्ट या फ़ाइल",
     slug: "sha1-hash-text-or-file",

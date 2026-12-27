@@ -1,0 +1,17 @@
+{
+  "inputs": "Condensatoren",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "add": "Condensator toevoegen",
+  "remove": "Verwijderen",
+  "unit": "Eenheid",
+  "positive": "Voer een positieve capaciteit in.",
+  "range": "Deze waarde is te groot of te klein.",
+  "series": "In serie",
+  "parallel": "Parallel",
+  "hint": "Voer voor elke condensator een waarde in om beide uitkomsten te zien.",
+  "limit": "Maximaal 20 condensatoren",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

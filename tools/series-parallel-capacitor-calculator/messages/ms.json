@@ -1,0 +1,17 @@
+{
+  "inputs": "Kapasitor",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "add": "Tambah kapasitor",
+  "remove": "Buang",
+  "unit": "Unit",
+  "positive": "Masukkan kemuatan positif.",
+  "range": "Nilai ini terlalu besar atau terlalu kecil.",
+  "series": "Siri",
+  "parallel": "Selari",
+  "hint": "Masukkan nilai setiap kapasitor untuk melihat kedua-dua jumlah.",
+  "limit": "Maksimum 20 kapasitor",
+  "copy": "Salin keputusan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

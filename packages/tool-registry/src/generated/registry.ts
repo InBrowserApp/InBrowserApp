@@ -157262,6 +157262,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["usb-device-inspector", "hid-report-viewer"],
   },
   {
+    slug: "series-parallel-capacitor-calculator",
+    category: "science",
+    secondaryCategories: ["developer"],
+    icon: "cpu",
+    tags: [
+      "capacitors in series",
+      "parallel capacitor calculator",
+      "equivalent capacitance",
+      "total capacitance",
+      "capacitor combination",
+      "pF nF µF",
+      "capacitor bank",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المكثفات على التوالي والتوازي",
+        description:
+          "احسب السعة المكافئة للمكثفات المتصلة على التوالي أو التوازي. امزج وحدات pF وnF وµF وmF وF في قائمة واحدة وقارن الناتجين أثناء الكتابة.",
+      },
+      de: {
+        name: "Rechner für Reihen- und Parallelschaltung von Kondensatoren",
+        description:
+          "Berechne die Gesamtkapazität von Kondensatoren in Reihen- und Parallelschaltung. Kombiniere pF, nF, µF, mF und F in einer Liste und vergleiche beide Ergebnisse während der Eingabe.",
+      },
+      en: {
+        name: "Series and Parallel Capacitor Calculator",
+        description:
+          "Calculate equivalent capacitance for capacitors in series and parallel. Mix pF, nF, µF, mF and F in one list and compare both totals as you type.",
+      },
+      es: {
+        name: "Calculadora de condensadores en serie y en paralelo",
+        description:
+          "Calcula la capacitancia equivalente de condensadores en serie y en paralelo. Combina pF, nF, µF, mF y F en una lista y compara ambos resultados mientras escribes.",
+      },
+      fr: {
+        name: "Calculateur de condensateurs en série et en parallèle",
+        description:
+          "Calculez la capacité équivalente de condensateurs en série et en parallèle. Mélangez pF, nF, µF, mF et F dans une liste et comparez les deux résultats pendant la saisie.",
+      },
+      he: {
+        name: "מחשבון קבלים בטור ובמקביל",
+        description:
+          "חישוב הקיבול השקול של קבלים המחוברים בטור ובמקביל. אפשר לשלב pF, nF, µF, mF ו־F באותה רשימה ולהשוות בין התוצאות תוך כדי הקלדה.",
+      },
+      hi: {
+        name: "श्रेणी और समानांतर संधारित्र कैलकुलेटर",
+        description:
+          "श्रेणी और समानांतर जुड़े संधारित्रों की तुल्य धारिता निकालें। एक सूची में pF, nF, µF, mF और F मिलाकर दर्ज करें और दोनों परिणामों की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Kapasitor Seri dan Paralel",
+        description:
+          "Hitung kapasitansi ekuivalen kapasitor seri dan paralel. Campur pF, nF, µF, mF, dan F dalam satu daftar dan bandingkan kedua hasil saat mengetik.",
+      },
+      it: {
+        name: "Calcolatore di condensatori in serie e in parallelo",
+        description:
+          "Calcola la capacità equivalente dei condensatori in serie e in parallelo. Combina pF, nF, µF, mF e F in un elenco e confronta i due risultati durante la digitazione.",
+      },
+      ja: {
+        name: "コンデンサの直列・並列計算機",
+        description:
+          "直列および並列接続したコンデンサの合成容量を計算します。pF、nF、µF、mF、F を混在させて入力し、両方の合計を比較できます。",
+      },
+      ko: {
+        name: "커패시터 직렬 및 병렬 계산기",
+        description:
+          "직렬과 병렬로 연결한 커패시터의 합성 정전 용량을 계산합니다. 한 목록에 pF, nF, µF, mF, F를 섞어 입력하면서 두 합계를 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kapasitor Siri dan Selari",
+        description:
+          "Kira kemuatan setara kapasitor dalam siri dan selari. Campurkan pF, nF, µF, mF dan F dalam satu senarai dan bandingkan kedua-dua jumlah semasa menaip.",
+      },
+      nl: {
+        name: "Rekenmachine voor condensatoren in serie en parallel",
+        description:
+          "Bereken de vervangingscapaciteit van condensatoren in serie en parallel. Combineer pF, nF, µF, mF en F in één lijst en vergelijk beide uitkomsten tijdens het invoeren.",
+      },
+      no: {
+        name: "Kalkulator for kondensatorer i serie og parallell",
+        description:
+          "Beregn ekvivalent kapasitans for kondensatorer i serie og parallell. Bland pF, nF, µF, mF og F i én liste og sammenlign begge resultatene mens du skriver.",
+      },
+      pl: {
+        name: "Kalkulator kondensatorów połączonych szeregowo i równolegle",
+        description:
+          "Oblicz pojemność zastępczą kondensatorów połączonych szeregowo i równolegle. Łącz jednostki pF, nF, µF, mF i F na jednej liście i porównuj wyniki podczas wpisywania.",
+      },
+      pt: {
+        name: "Calculadora de condensadores em série e em paralelo",
+        description:
+          "Calcula a capacitância equivalente de condensadores em série e em paralelo. Combina pF, nF, µF, mF e F numa lista e compara os dois resultados enquanto escreves.",
+      },
+      ru: {
+        name: "Калькулятор последовательного и параллельного соединения конденсаторов",
+        description:
+          "Рассчитайте эквивалентную ёмкость конденсаторов при последовательном и параллельном соединении. Сочетайте pF, nF, µF, mF и F в одном списке и сравнивайте результаты при вводе.",
+      },
+      sv: {
+        name: "Kalkylator för kondensatorer i serie och parallellt",
+        description:
+          "Beräkna ersättningskapacitansen för kondensatorer i serie och parallellt. Blanda pF, nF, µF, mF och F i en lista och jämför båda resultaten medan du skriver.",
+      },
+      th: {
+        name: "เครื่องคำนวณตัวเก็บประจุแบบอนุกรมและขนาน",
+        description:
+          "คำนวณค่าความจุสมมูลของตัวเก็บประจุที่ต่อแบบอนุกรมและขนาน ใส่ค่า pF, nF, µF, mF และ F ร่วมกันในรายการเดียวและเปรียบเทียบผลทั้งสองขณะพิมพ์",
+      },
+      tr: {
+        name: "Seri ve Paralel Kondansatör Hesaplayıcı",
+        description:
+          "Seri ve paralel bağlı kondansatörlerin eşdeğer kapasitesini hesaplayın. Aynı listede pF, nF, µF, mF ve F birimlerini kullanın ve yazarken iki sonucu karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính tụ điện nối tiếp và song song",
+        description:
+          "Tính điện dung tương đương của tụ điện mắc nối tiếp và song song. Kết hợp pF, nF, µF, mF và F trong một danh sách và so sánh hai kết quả khi nhập.",
+      },
+      "zh-CN": {
+        name: "电容串并联计算器",
+        description:
+          "计算电容器串联和并联的等效电容。每个电容可单独选择 pF、nF、µF、mF 或 F，输入后即可对比两种接法的结果。",
+      },
+      "zh-TW": {
+        name: "串聯與並聯電容計算器",
+        description:
+          "計算電容器串聯及並聯的等效電容。在同一清單中混用 pF、nF、µF、mF 和 F，輸入時比較兩種總值。",
+      },
+    },
+    relatedGroups: ["analog-circuits"],
+    relatedTools: [
+      "capacitor-code-calculator",
+      "rc-time-constant-calculator",
+      "reactance-calculator",
+      "rc-rlc-bode-plot",
+    ],
+  },
+  {
     slug: "sha1-hash-text-or-file",
     category: "crypto",
     icon: "lock",
@@ -353288,6 +353427,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["device-inspection"],
     relatedTools: ["usb-device-inspector", "hid-report-viewer"],
+  },
+  "series-parallel-capacitor-calculator": {
+    slug: "series-parallel-capacitor-calculator",
+    category: "science",
+    secondaryCategories: ["developer"],
+    icon: "cpu",
+    tags: [
+      "capacitors in series",
+      "parallel capacitor calculator",
+      "equivalent capacitance",
+      "total capacitance",
+      "capacitor combination",
+      "pF nF µF",
+      "capacitor bank",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المكثفات على التوالي والتوازي",
+        description:
+          "احسب السعة المكافئة للمكثفات المتصلة على التوالي أو التوازي. امزج وحدات pF وnF وµF وmF وF في قائمة واحدة وقارن الناتجين أثناء الكتابة.",
+      },
+      de: {
+        name: "Rechner für Reihen- und Parallelschaltung von Kondensatoren",
+        description:
+          "Berechne die Gesamtkapazität von Kondensatoren in Reihen- und Parallelschaltung. Kombiniere pF, nF, µF, mF und F in einer Liste und vergleiche beide Ergebnisse während der Eingabe.",
+      },
+      en: {
+        name: "Series and Parallel Capacitor Calculator",
+        description:
+          "Calculate equivalent capacitance for capacitors in series and parallel. Mix pF, nF, µF, mF and F in one list and compare both totals as you type.",
+      },
+      es: {
+        name: "Calculadora de condensadores en serie y en paralelo",
+        description:
+          "Calcula la capacitancia equivalente de condensadores en serie y en paralelo. Combina pF, nF, µF, mF y F en una lista y compara ambos resultados mientras escribes.",
+      },
+      fr: {
+        name: "Calculateur de condensateurs en série et en parallèle",
+        description:
+          "Calculez la capacité équivalente de condensateurs en série et en parallèle. Mélangez pF, nF, µF, mF et F dans une liste et comparez les deux résultats pendant la saisie.",
+      },
+      he: {
+        name: "מחשבון קבלים בטור ובמקביל",
+        description:
+          "חישוב הקיבול השקול של קבלים המחוברים בטור ובמקביל. אפשר לשלב pF, nF, µF, mF ו־F באותה רשימה ולהשוות בין התוצאות תוך כדי הקלדה.",
+      },
+      hi: {
+        name: "श्रेणी और समानांतर संधारित्र कैलकुलेटर",
+        description:
+          "श्रेणी और समानांतर जुड़े संधारित्रों की तुल्य धारिता निकालें। एक सूची में pF, nF, µF, mF और F मिलाकर दर्ज करें और दोनों परिणामों की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Kapasitor Seri dan Paralel",
+        description:
+          "Hitung kapasitansi ekuivalen kapasitor seri dan paralel. Campur pF, nF, µF, mF, dan F dalam satu daftar dan bandingkan kedua hasil saat mengetik.",
+      },
+      it: {
+        name: "Calcolatore di condensatori in serie e in parallelo",
+        description:
+          "Calcola la capacità equivalente dei condensatori in serie e in parallelo. Combina pF, nF, µF, mF e F in un elenco e confronta i due risultati durante la digitazione.",
+      },
+      ja: {
+        name: "コンデンサの直列・並列計算機",
+        description:
+          "直列および並列接続したコンデンサの合成容量を計算します。pF、nF、µF、mF、F を混在させて入力し、両方の合計を比較できます。",
+      },
+      ko: {
+        name: "커패시터 직렬 및 병렬 계산기",
+        description:
+          "직렬과 병렬로 연결한 커패시터의 합성 정전 용량을 계산합니다. 한 목록에 pF, nF, µF, mF, F를 섞어 입력하면서 두 합계를 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kapasitor Siri dan Selari",
+        description:
+          "Kira kemuatan setara kapasitor dalam siri dan selari. Campurkan pF, nF, µF, mF dan F dalam satu senarai dan bandingkan kedua-dua jumlah semasa menaip.",
+      },
+      nl: {
+        name: "Rekenmachine voor condensatoren in serie en parallel",
+        description:
+          "Bereken de vervangingscapaciteit van condensatoren in serie en parallel. Combineer pF, nF, µF, mF en F in één lijst en vergelijk beide uitkomsten tijdens het invoeren.",
+      },
+      no: {
+        name: "Kalkulator for kondensatorer i serie og parallell",
+        description:
+          "Beregn ekvivalent kapasitans for kondensatorer i serie og parallell. Bland pF, nF, µF, mF og F i én liste og sammenlign begge resultatene mens du skriver.",
+      },
+      pl: {
+        name: "Kalkulator kondensatorów połączonych szeregowo i równolegle",
+        description:
+          "Oblicz pojemność zastępczą kondensatorów połączonych szeregowo i równolegle. Łącz jednostki pF, nF, µF, mF i F na jednej liście i porównuj wyniki podczas wpisywania.",
+      },
+      pt: {
+        name: "Calculadora de condensadores em série e em paralelo",
+        description:
+          "Calcula a capacitância equivalente de condensadores em série e em paralelo. Combina pF, nF, µF, mF e F numa lista e compara os dois resultados enquanto escreves.",
+      },
+      ru: {
+        name: "Калькулятор последовательного и параллельного соединения конденсаторов",
+        description:
+          "Рассчитайте эквивалентную ёмкость конденсаторов при последовательном и параллельном соединении. Сочетайте pF, nF, µF, mF и F в одном списке и сравнивайте результаты при вводе.",
+      },
+      sv: {
+        name: "Kalkylator för kondensatorer i serie och parallellt",
+        description:
+          "Beräkna ersättningskapacitansen för kondensatorer i serie och parallellt. Blanda pF, nF, µF, mF och F i en lista och jämför båda resultaten medan du skriver.",
+      },
+      th: {
+        name: "เครื่องคำนวณตัวเก็บประจุแบบอนุกรมและขนาน",
+        description:
+          "คำนวณค่าความจุสมมูลของตัวเก็บประจุที่ต่อแบบอนุกรมและขนาน ใส่ค่า pF, nF, µF, mF และ F ร่วมกันในรายการเดียวและเปรียบเทียบผลทั้งสองขณะพิมพ์",
+      },
+      tr: {
+        name: "Seri ve Paralel Kondansatör Hesaplayıcı",
+        description:
+          "Seri ve paralel bağlı kondansatörlerin eşdeğer kapasitesini hesaplayın. Aynı listede pF, nF, µF, mF ve F birimlerini kullanın ve yazarken iki sonucu karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính tụ điện nối tiếp và song song",
+        description:
+          "Tính điện dung tương đương của tụ điện mắc nối tiếp và song song. Kết hợp pF, nF, µF, mF và F trong một danh sách và so sánh hai kết quả khi nhập.",
+      },
+      "zh-CN": {
+        name: "电容串并联计算器",
+        description:
+          "计算电容器串联和并联的等效电容。每个电容可单独选择 pF、nF、µF、mF 或 F，输入后即可对比两种接法的结果。",
+      },
+      "zh-TW": {
+        name: "串聯與並聯電容計算器",
+        description:
+          "計算電容器串聯及並聯的等效電容。在同一清單中混用 pF、nF、µF、mF 和 F，輸入時比較兩種總值。",
+      },
+    },
+    relatedGroups: ["analog-circuits"],
+    relatedTools: [
+      "capacitor-code-calculator",
+      "rc-time-constant-calculator",
+      "reactance-calculator",
+      "rc-rlc-bode-plot",
+    ],
   },
   "sha1-hash-text-or-file": {
     slug: "sha1-hash-text-or-file",

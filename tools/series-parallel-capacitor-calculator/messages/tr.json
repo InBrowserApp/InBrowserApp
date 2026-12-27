@@ -1,0 +1,17 @@
+{
+  "inputs": "Kondansatörler",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "add": "Kondansatör ekle",
+  "remove": "Kaldır",
+  "unit": "Birim",
+  "positive": "Pozitif bir kapasite girin.",
+  "range": "Bu değer çok büyük veya çok küçük.",
+  "series": "Seri",
+  "parallel": "Paralel",
+  "hint": "Her kondansatör için bir değer girerek iki sonucu görün.",
+  "limit": "En fazla 20 kondansatör",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för kondensatorer i serie och parallellt",
+  "description": "Beräkna ersättningskapacitansen för kondensatorer i serie och parallellt. Blanda pF, nF, µF, mF och F i en lista och jämför båda resultaten medan du skriver."
+}

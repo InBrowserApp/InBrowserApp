@@ -1,0 +1,4 @@
+{
+  "name": "Series and Parallel Capacitor Calculator",
+  "description": "Calculate equivalent capacitance for capacitors in series and parallel. Mix pF, nF, µF, mF and F in one list and compare both totals as you type."
+}

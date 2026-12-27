@@ -5853,6 +5853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "serial-terminal",
   },
   {
+    category: "science",
+    name: "Rechner für Reihen- und Parallelschaltung von Kondensatoren",
+    slug: "series-parallel-capacitor-calculator",
+  },
+  {
     category: "crypto",
     name: "SHA-1-Hash für Text oder Datei",
     slug: "sha1-hash-text-or-file",

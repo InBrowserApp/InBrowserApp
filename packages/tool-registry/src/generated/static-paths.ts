@@ -107642,6 +107642,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "series-parallel-capacitor-calculator",
+    language: "ar",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "de",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "en",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "es",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "fr",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "he",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "hi",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "id",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "it",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "ja",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "ko",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "ms",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "nl",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "no",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "pl",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "pt",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "ru",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "sv",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "th",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "tr",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "vi",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "series-parallel-capacitor-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "sha1-hash-text-or-file",
     language: "ar",
   },

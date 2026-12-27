@@ -1,0 +1,4 @@
+{
+  "name": "Rechner für Reihen- und Parallelschaltung von Kondensatoren",
+  "description": "Berechne die Gesamtkapazität von Kondensatoren in Reihen- und Parallelschaltung. Kombiniere pF, nF, µF, mF und F in einer Liste und vergleiche beide Ergebnisse während der Eingabe."
+}

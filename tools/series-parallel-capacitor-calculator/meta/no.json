@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for kondensatorer i serie og parallell",
+  "description": "Beregn ekvivalent kapasitans for kondensatorer i serie og parallell. Bland pF, nF, µF, mF og F i én liste og sammenlign begge resultatene mens du skriver."
+}
