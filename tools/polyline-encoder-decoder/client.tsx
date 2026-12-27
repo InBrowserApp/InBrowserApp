@@ -158,7 +158,12 @@ export default function PolylineConverter({
         </div>
       </div>
       {result?.points && (
-        <OfflineMap minZoom={-1} messages={m} features={route(result.points)} />
+        <OfflineMap
+          wrapLand
+          minZoom={-1}
+          messages={m}
+          features={route(result.points)}
+        />
       )}
     </fieldset>
   )
