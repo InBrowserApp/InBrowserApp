@@ -119510,6 +119510,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "tip-pool-calculator",
+    language: "ar",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "de",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "en",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "es",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "fr",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "he",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "hi",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "id",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "it",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "ja",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "ko",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "ms",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "nl",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "no",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "pl",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "pt",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "ru",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "sv",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "th",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "tr",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "vi",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "tip-pool-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "tire-size-calculator",
     language: "ar",
   },

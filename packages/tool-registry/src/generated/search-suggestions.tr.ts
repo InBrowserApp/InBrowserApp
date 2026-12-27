@@ -6498,6 +6498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tip-calculator",
   },
   {
+    category: "finance",
+    name: "Bahşiş Havuzu Hesaplayıcı",
+    slug: "tip-pool-calculator",
+  },
+  {
     category: "math",
     name: "Lastik Ölçüsü Hesaplayıcı",
     slug: "tire-size-calculator",
