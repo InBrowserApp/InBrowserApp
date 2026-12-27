@@ -22,5 +22,6 @@
   "unchanged": "Der Track liegt bereits innerhalb dieser Grenze. Senke sie, um Punkte zu entfernen.",
   "note": "Entfernte Punkte verlieren ihre Sensordaten. Die Datei enthält weiterhin Standort- und andere persönliche Daten.",
   "download": "GPX herunterladen",
-  "busy": "GPX wird gelesen…"
+  "busy": "GPX wird gelesen…",
+  "large": "Wähle eine GPX-Datei bis 32 MiB mit höchstens 200.000 Trackpunkten. Maximal 5.000 Segmente."
 }

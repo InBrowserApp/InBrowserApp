@@ -22,5 +22,6 @@
   "unchanged": "The track is already within this limit. Lower the limit to remove points.",
   "note": "Removed points lose their sensor readings. The file still contains location and other personal data.",
   "download": "Download GPX",
-  "busy": "Reading GPX…"
+  "busy": "Reading GPX…",
+  "large": "Choose a GPX file up to 32 MiB with at most 200,000 track points. The maximum is 5,000 segments."
 }

@@ -22,5 +22,6 @@
   "unchanged": "El trayecto ya está dentro del límite. Redúcelo para eliminar puntos.",
   "note": "Los puntos eliminados pierden sus lecturas de sensores. El archivo sigue conteniendo ubicación y otros datos personales.",
   "download": "Descargar GPX",
-  "busy": "Leyendo GPX…"
+  "busy": "Leyendo GPX…",
+  "large": "Elige un archivo GPX de hasta 32 MiB y 200.000 puntos de trayecto. Se admiten hasta 5.000 segmentos."
 }

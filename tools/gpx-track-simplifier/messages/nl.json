@@ -22,5 +22,6 @@
   "unchanged": "De track valt al binnen deze limiet. Verlaag de limiet om punten te verwijderen.",
   "note": "Verwijderde punten verliezen hun sensormetingen. Het bestand bevat nog locatie- en andere persoonlijke gegevens.",
   "download": "GPX downloaden",
-  "busy": "GPX lezen…"
+  "busy": "GPX lezen…",
+  "large": "Kies een GPX-bestand van maximaal 32 MiB met hoogstens 200.000 trackpunten. Maximaal 5.000 segmenten."
 }

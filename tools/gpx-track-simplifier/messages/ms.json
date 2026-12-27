@@ -22,5 +22,6 @@
   "unchanged": "Jejak sudah dalam had ini. Kurangkan had untuk membuang titik.",
   "note": "Bacaan penderia pada titik yang dibuang turut hilang. Fail masih mengandungi lokasi dan data peribadi lain.",
   "download": "Muat turun GPX",
-  "busy": "Membaca GPX…"
+  "busy": "Membaca GPX…",
+  "large": "Pilih fail GPX sehingga 32 MiB dengan maksimum 200,000 titik jejak. Maksimum 5,000 segmen."
 }

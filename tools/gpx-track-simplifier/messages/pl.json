@@ -22,5 +22,6 @@
   "unchanged": "Ślad już mieści się w limicie. Zmniejsz limit, aby usunąć punkty.",
   "note": "Usunięte punkty tracą pomiary czujników. Plik nadal zawiera lokalizację i inne dane osobiste.",
   "download": "Pobierz GPX",
-  "busy": "Odczytywanie GPX…"
+  "busy": "Odczytywanie GPX…",
+  "large": "Wybierz plik GPX do 32 MiB z maksymalnie 200 000 punktów śladu. Limit wynosi 5000 segmentów."
 }

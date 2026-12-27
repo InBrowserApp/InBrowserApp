@@ -9,7 +9,8 @@ type Point = {
   end: number
   removedAt: number
 }
-type Track = {
+export class TrackLimitError extends Error {}
+export type Track = {
   xml: string
   segments: Point[][]
   total: number
@@ -32,6 +33,7 @@ export function readTrack(xml: string): Track {
   const parser = new SaxesParser({ xmlns: true })
   const segments: Point[][] = []
   const path: string[] = []
+  let segment: Point[] | undefined
   let namespace = ""
   let start = 0
   let total = 0
@@ -56,22 +58,26 @@ export function readTrack(xml: string): Track {
     }
     path.push(tag.uri === namespace ? tag.local : "")
     if (path.length === 3 && path.join("/") === "gpx/trk/trkseg")
-      segments.push([])
+      segment = undefined
     if (path.length === 4 && path.join("/") === "gpx/trk/trkseg/trkpt") {
       const lat = coordinate(tag.attributes.lat?.value, 90)
       const lon = coordinate(tag.attributes.lon?.value, 180)
-      segments.at(-1)!.push({ lat, lon, start, end: 0, removedAt: 0 })
-      total++
+      if (!segment) {
+        if (segments.length >= 5000) throw new TrackLimitError()
+        segment = []
+        segments.push(segment)
+      }
+      segment.push({ lat, lon, start, end: 0, removedAt: 0 })
+      if (++total > 200_000) throw new TrackLimitError()
     }
   })
   parser.on("closetag", () => {
     if (path.length === 4 && path.join("/") === "gpx/trk/trkseg/trkpt")
-      segments.at(-1)!.at(-1)!.end = parser.position
+      segment!.at(-1)!.end = parser.position
     path.pop()
   })
   parser.write(xml).close()
-  const lines = segments.filter((s) => s.length)
-  return { xml, segments: lines, total, minimum: rank(lines, total) }
+  return { xml, segments, total, minimum: rank(segments, total) }
 }
 
 // Chord coordinates keep nearby samples close across the antimeridian.

@@ -22,5 +22,6 @@
   "unchanged": "Spåret ligger redan inom gränsen. Sänk gränsen för att ta bort punkter.",
   "note": "Borttagna punkter förlorar sina sensormätningar. Filen innehåller fortfarande platsdata och andra personliga uppgifter.",
   "download": "Ladda ner GPX",
-  "busy": "Läser GPX…"
+  "busy": "Läser GPX…",
+  "large": "Välj en GPX-fil på högst 32 MiB med högst 200 000 spårpunkter. Högst 5 000 segment."
 }

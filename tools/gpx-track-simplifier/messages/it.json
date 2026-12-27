@@ -22,5 +22,6 @@
   "unchanged": "La traccia rientra già nel limite. Riducilo per eliminare punti.",
   "note": "I punti eliminati perdono le letture dei sensori. Il file contiene ancora posizione e altri dati personali.",
   "download": "Scarica GPX",
-  "busy": "Lettura GPX…"
+  "busy": "Lettura GPX…",
+  "large": "Scegli un file GPX fino a 32 MiB con massimo 200.000 punti traccia. Sono ammessi al massimo 5.000 segmenti."
 }

@@ -22,5 +22,6 @@
   "unchanged": "İz zaten bu sınırın içinde. Nokta kaldırmak için sınırı düşürün.",
   "note": "Kaldırılan noktaların sensör ölçümleri kaybolur. Dosya konum ve diğer kişisel verileri içermeye devam eder.",
   "download": "GPX indir",
-  "busy": "GPX okunuyor…"
+  "busy": "GPX okunuyor…",
+  "large": "En fazla 32 MiB ve 200.000 iz noktası içeren bir GPX dosyası seçin. En fazla 5.000 bölüm olabilir."
 }

@@ -22,5 +22,6 @@
   "unchanged": "Hành trình đã nằm trong giới hạn này. Giảm giới hạn để xóa điểm.",
   "note": "Điểm bị xóa sẽ mất số đo cảm biến. Tệp vẫn chứa vị trí và dữ liệu cá nhân khác.",
   "download": "Tải GPX",
-  "busy": "Đang đọc GPX…"
+  "busy": "Đang đọc GPX…",
+  "large": "Chọn tệp GPX tối đa 32 MiB và 200.000 điểm hành trình. Tối đa 5.000 đoạn."
 }

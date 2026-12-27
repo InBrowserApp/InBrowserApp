@@ -22,5 +22,6 @@
   "unchanged": "A trilha já está dentro do limite. Reduza-o para remover pontos.",
   "note": "Os pontos removidos perdem as leituras dos sensores. O arquivo ainda contém localização e outros dados pessoais.",
   "download": "Baixar GPX",
-  "busy": "Lendo GPX…"
+  "busy": "Lendo GPX…",
+  "large": "Escolha um arquivo GPX de até 32 MiB e 200.000 pontos da trilha. O limite é de 5.000 segmentos."
 }

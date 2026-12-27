@@ -1,4 +1,4 @@
-import { useId, useMemo, useRef, useState } from "react"
+import { useId, useMemo, useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { OfflineMap } from "@workspace/ui/components/tool/offline-map"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -6,20 +6,18 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Download, Route } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { readGpxFile } from "@workspace/geospatial/gpx"
-import { readTrack, exportGpx, preview } from "./core/gpx"
+import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
+import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
+import type { Result } from "./worker"
+import { type Track, exportGpx, preview } from "./core/gpx"
 import { example } from "./example"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 type Props = { messages: Messages; lang: string }
-type Source = { name: string; track: ReturnType<typeof readTrack>; key: number }
+type Source = { name: string; track: Track }
 const button = "h-auto min-h-10 max-w-full whitespace-normal"
 
-function Editor({
-  messages: m,
-  lang,
-  source: { track, name },
-}: Props & { source: Source }) {
+function Editor({ messages: m, lang, track, name }: Props & Source) {
   const id = useId()
   const [input, setInput] = useState(
     String(Math.max(track.minimum, Math.min(5000, Math.floor(track.total / 2))))
@@ -27,10 +25,11 @@ function Editor({
   const [original, setOriginal] = useState(false)
   const limit = Number(input)
   const valid = Number.isSafeInteger(limit) && limit >= track.minimum
+  const canReduce = valid && limit < track.total
   const before = useMemo(() => preview(track, track.total), [track])
   const after = useMemo(
-    () => (valid && limit < track.total ? preview(track, limit) : before),
-    [track, before, valid, limit]
+    () => (canReduce ? preview(track, limit) : before),
+    [track, before, canReduce, limit]
   )
   const number = new Intl.NumberFormat(lang)
   const distance = new Intl.NumberFormat(lang, {
@@ -38,12 +37,16 @@ function Editor({
     unit: "kilometer",
     maximumFractionDigits: 3,
   })
-  const showingOriginal = original || !valid
+  const showingOriginal = original || !canReduce
   function download() {
     const blob = new Blob([exportGpx(track, limit)], {
       type: "application/gpx+xml",
     })
-    downloadBlob(blob, name.replace(/\.gpx$/i, "") + "-simplified.gpx")
+    const suffix = "-simplified.gpx"
+    downloadBlob(
+      blob,
+      fitDownloadName(name.replace(/\.gpx$/i, ""), suffix.length) + suffix
+    )
   }
   return (
     <div className="grid min-w-0 items-start gap-4 lg:grid-cols-[minmax(18rem,1fr)_minmax(0,1.6fr)]">
@@ -125,11 +128,7 @@ function Editor({
             <p className="text-sm">{m.unchanged}</p>
           )}
         </div>
-        <Button
-          className={button}
-          onClick={download}
-          disabled={!valid || limit >= track.total}
-        >
+        <Button className={button} onClick={download} disabled={!canReduce}>
           <Download aria-hidden="true" />
           {m.download}
         </Button>
@@ -150,7 +149,7 @@ function Editor({
                 variant={active ? "default" : "outline"}
                 size="sm"
                 aria-pressed={active}
-                disabled={!valid && k === "simplified"}
+                disabled={!canReduce && k === "simplified"}
                 onClick={() => setOriginal(k === "original")}
               >
                 {m[k]}
@@ -170,52 +169,42 @@ function Editor({
 }
 
 export default function Client({ messages, lang }: Props) {
-  const request = useRef(0)
-  const [source, setSource] = useState<Source>()
-  const [status, setStatus] = useState<"busy" | "invalid" | "empty" | "short">()
-  async function open(file?: File) {
-    const key = ++request.current
-    setStatus("busy")
-    try {
-      const text = file ? await readGpxFile(file) : example
-      if (key !== request.current) return
-      const track = readTrack(text)
-      if (track.total === track.minimum) {
-        setStatus(track.total ? "short" : "empty")
-        return
-      }
-      setSource({ track, key, name: file?.name ?? "loop.gpx" })
-      setStatus(undefined)
-    } catch {
-      if (key === request.current) setStatus("invalid")
-    }
+  const [name, setName] = useState("")
+  const [result, setResult] = useState<Result | "busy">()
+  const { run } = useWorkerTask<File, Result>(
+    () =>
+      new Worker(new URL("./worker.ts", import.meta.url), { type: "module" })
+  )
+  function open(file: File) {
+    setName(file.name)
+    setResult("busy")
+    run(file, setResult, () => setResult("invalid"))
   }
   return (
     <div className="grid min-w-0 gap-4">
       <FileDropPicker
-        name={source?.name ?? ""}
+        name={name}
+        compactName
         accept=".gpx,application/gpx+xml"
-        formats=".gpx"
+        formats=".gpx · 32 MiB"
         icon={Route}
         labels={messages}
-        example={{ label: messages.example, onClick: () => void open() }}
-        onFile={(file) => void open(file)}
+        example={{
+          label: messages.example,
+          onClick: () => open(new File([example], "loop.gpx")),
+        }}
+        onFile={open}
       />
-      {status && (
+      {typeof result === "string" && (
         <p
-          role={status === "busy" ? "status" : "alert"}
-          className={status === "busy" ? "text-sm" : "text-sm text-destructive"}
+          role={result === "busy" ? "status" : "alert"}
+          className={result === "busy" ? "text-sm" : "text-sm text-destructive"}
         >
-          {messages[status]}
+          {messages[result]}
         </p>
       )}
-      {source && (
-        <Editor
-          key={source.key}
-          source={source}
-          messages={messages}
-          lang={lang}
-        />
+      {typeof result === "object" && (
+        <Editor name={name} track={result} messages={messages} lang={lang} />
       )}
     </div>
   )

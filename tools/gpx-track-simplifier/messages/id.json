@@ -22,5 +22,6 @@
   "unchanged": "Jalur sudah sesuai batas ini. Turunkan batas untuk menghapus titik.",
   "note": "Pembacaan sensor pada titik yang dihapus ikut hilang. File masih berisi lokasi dan data pribadi lain.",
   "download": "Unduh GPX",
-  "busy": "Membaca GPX…"
+  "busy": "Membaca GPX…",
+  "large": "Pilih file GPX hingga 32 MiB dengan maksimal 200.000 titik jejak. Maksimal 5.000 segmen."
 }

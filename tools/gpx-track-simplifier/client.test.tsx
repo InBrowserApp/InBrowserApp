@@ -1,11 +1,24 @@
 // @vitest-environment jsdom
-import { act, cleanup, fireEvent, render, screen } from "@testing-library/react"
+import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { afterEach, expect, test, vi } from "vitest"
-import { readTrack, exportGpx, preview } from "./core/gpx"
+import { TrackLimitError, readTrack, exportGpx, preview } from "./core/gpx"
 import Client from "./client"
 import m from "./messages/en.json"
 import { example } from "./example"
+import "./worker"
+class TestWorker {
+  terminate = vi.fn()
+  onmessage!: (e: MessageEvent) => void
+  postMessage(file: File) {
+    void self.onmessage!(new MessageEvent("message", { data: file }))
+  }
+  constructor() {
+    vi.spyOn(self, "postMessage").mockImplementation((data) =>
+      this.onmessage(new MessageEvent("message", { data }))
+    )
+  }
+}
 
 vi.mock("@workspace/ui/components/tool/offline-map", () => ({
   OfflineMap: () => <div />,
@@ -14,6 +27,8 @@ vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
 afterEach(() => {
   cleanup()
   vi.clearAllMocks()
+  vi.restoreAllMocks()
+  vi.unstubAllGlobals()
 })
 const segment = (...pairs: number[][]) =>
   "<trkseg>" +
@@ -96,15 +111,17 @@ function button(name: string) {
   return screen.getByRole("button", { name })
 }
 test("adjusts the budget, compares previews and exports a fresh GPX", async () => {
+  vi.stubGlobal("Worker", TestWorker)
   render(<Client lang="en" messages={m} />)
   fireEvent.click(button(m.example))
-  const input = screen.getByRole("spinbutton")
+  const input = await screen.findByRole("spinbutton")
   const set = (value: string) => fireEvent.change(input, { target: { value } })
   set("1")
   expect(button(m.download)).toHaveProperty("disabled", true)
   expect(button(m.original)).toHaveProperty("ariaPressed", "true")
   set("241")
   screen.getByText(m.unchanged)
+  expect(button(m.simplified)).toHaveProperty("disabled", true)
   set("20")
   fireEvent.click(button(m.original))
   fireEvent.click(button(m.simplified))
@@ -113,7 +130,8 @@ test("adjusts the budget, compares previews and exports a fresh GPX", async () =
   expect(name).toBe("loop-simplified.gpx")
   expect(readTrack(await blob.text()).total).toBe(20)
 })
-test("rejects missing or irreducible tracks and ignores a stale selection", async () => {
+test("clears previous downloads when a replacement fails", async () => {
+  vi.stubGlobal("Worker", TestWorker)
   const { container } = render(<Client lang="en" messages={m} />)
   const input = container.querySelector("input[type=file]")!
   const pick = (file: Partial<File>) =>
@@ -128,21 +146,24 @@ test("rejects missing or irreducible tracks and ignores a stale selection", asyn
   }
   pick(new File([example], "local.GPX"))
   await screen.findByText("local.GPX")
-  let finish!: (data: ArrayBuffer) => void
-  const wait = new Promise<ArrayBuffer>((r) => {
-    finish = r
-  })
-  let fail!: (e: Error) => void
-  const bad = new Promise<ArrayBuffer>((_, reject) => {
-    fail = reject
-  })
-  pick({ arrayBuffer: () => bad })
-  pick({ arrayBuffer: () => wait })
+  await screen.findByRole("spinbutton")
+  pick(new File(["<bad/>"], "invalid.gpx"))
+  expect(screen.queryByRole("button", { name: m.download })).toBeNull()
+  await screen.findByText(m.invalid)
+  expect(screen.queryByRole("spinbutton")).toBeNull()
+  pick({ name: "large.gpx", size: 32 * 1024 * 1024 + 1 })
+  await screen.findByText(m.large)
+  vi.stubGlobal("Worker", undefined)
   pick(new File([example], "loop.gpx"))
-  await screen.findByText("loop.gpx")
-  await act(async () => {
-    finish(new ArrayBuffer(0))
-    fail(new Error("read"))
-  })
-  screen.getByText("loop.gpx")
+  await screen.findByText(m.invalid)
 })
+test("bounds map layers and points before ranking", () => {
+  expect(() => readTrack(gpx(segment([0, 0]).repeat(5001)))).toThrow(
+    TrackLimitError
+  )
+  expect(() =>
+    readTrack(
+      gpx("<trkseg>" + '<trkpt lat="0" lon="0"/>'.repeat(200001) + "</trkseg>")
+    )
+  ).toThrow(TrackLimitError)
+}, 20000)
