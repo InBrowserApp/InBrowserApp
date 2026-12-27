@@ -8,7 +8,13 @@ function read(raw: string, lang: string, kind: Mode | "rate") {
   const text = raw.trim().replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
   if (!text) return undefined
   if (text.length > 32 || /e/i.test(text)) return null
-  const parsed = parseDecimalText(text, lang)
+  const group = new Intl.NumberFormat(lang)
+    .formatToParts(10000)
+    .find((part) => part.type === "group")!.value
+  const parsed = parseDecimalText(
+    group.trim() ? text : text.replace(/[ \u00a0\u202f]/g, group),
+    lang
+  )
   if (parsed.kind !== "valid") return null
   const value = new D(parsed.value)
   if (value.lt(0)) return null

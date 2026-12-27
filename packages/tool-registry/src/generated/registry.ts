@@ -157640,7 +157640,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       hi: {
         name: "सैंपल से मिलीसेकंड कन्वर्टर",
         description:
-          "1 से 1,000,000 Hz तक किसी भी सैंपल दर पर ऑडियो सैंपल और मिलीसेकंड बदलें और बफ़र अवधि की तुलना करें।",
+          "1 से 10,00,000 Hz तक किसी भी सैंपल दर पर ऑडियो सैंपल और मिलीसेकंड बदलें और बफ़र अवधि की तुलना करें।",
       },
       id: {
         name: "Konverter Sampel ke Milidetik",
@@ -357274,7 +357274,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       hi: {
         name: "सैंपल से मिलीसेकंड कन्वर्टर",
         description:
-          "1 से 1,000,000 Hz तक किसी भी सैंपल दर पर ऑडियो सैंपल और मिलीसेकंड बदलें और बफ़र अवधि की तुलना करें।",
+          "1 से 10,00,000 Hz तक किसी भी सैंपल दर पर ऑडियो सैंपल और मिलीसेकंड बदलें और बफ़र अवधि की तुलना करें।",
       },
       id: {
         name: "Konverter Sampel ke Milidetik",

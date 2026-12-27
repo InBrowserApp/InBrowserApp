@@ -5,6 +5,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Input } from "@workspace/ui/components/ui/input"
 import { RotateCcw } from "@workspace/ui/icons"
+import type { Decimal } from "decimal.js"
 import { convert, type Mode } from "./core/samples"
 import type english from "./messages/en.json"
 
@@ -26,6 +27,8 @@ export default function SamplesToMsConverter({
     useGrouping: false,
     maximumFractionDigits: 6,
   }).format
+  const formatDecimal = (value: Decimal) =>
+    format(value.toFixed() as `${number}`)
   const defaults = { rate: format(48000), samples: format(256), ms: format(5) }
   const [values, setValues] = useState(defaults)
   const [mode, setMode] = useState<Mode>("samples")
@@ -37,9 +40,7 @@ export default function SamplesToMsConverter({
   )
   const fromMs = mode === "ms"
   const answer = fromMs ? m.nearest : m.ms
-  const value =
-    result &&
-    format((fromMs ? result.samples : result.ms).toFixed() as `${number}`)
+  const value = result && formatDecimal(fromMs ? result.samples : result.ms)
 
   function field(key: Mode | "rate", invalid: boolean) {
     return (
@@ -49,6 +50,7 @@ export default function SamplesToMsConverter({
           id={id + key}
           dir="ltr"
           autoComplete="off"
+          required
           inputMode={key === "ms" ? "decimal" : "numeric"}
           className="h-11 md:text-base"
           value={values[key]}
@@ -139,7 +141,13 @@ export default function SamplesToMsConverter({
           <div role="status" className="grid gap-2 tabular-nums">
             {result ? (
               <>
-                <strong className="text-3xl font-semibold">
+                <strong
+                  className={
+                    value && value.length > 11
+                      ? "text-base font-semibold sm:text-xl"
+                      : "text-3xl font-semibold"
+                  }
+                >
                   <bdi dir="ltr">
                     {value}
                     {!fromMs && " ms"}
@@ -148,9 +156,7 @@ export default function SamplesToMsConverter({
                 {fromMs && (
                   <p className="text-sm text-muted-foreground">
                     {m.actual}{" "}
-                    <bdi dir="ltr">
-                      {format(result.ms.toFixed() as `${number}`)} ms
-                    </bdi>
+                    <bdi dir="ltr">{formatDecimal(result.ms)} ms</bdi>
                   </p>
                 )}
               </>
@@ -162,7 +168,7 @@ export default function SamplesToMsConverter({
       </div>
       {buffers && (
         <div className={panel}>
-          <table className="w-full table-fixed tabular-nums">
+          <table className="w-full table-auto tabular-nums">
             <caption className="pb-3 text-start font-medium">
               {m.buffers}
             </caption>
@@ -177,9 +183,7 @@ export default function SamplesToMsConverter({
                 <tr key={samples} className="border-t">
                   <td className="py-2.5">{format(samples)}</td>
                   <td className="py-2.5 text-end">
-                    <bdi dir="ltr">
-                      {format(ms.toFixed() as `${number}`)} ms
-                    </bdi>
+                    <bdi dir="ltr">{formatDecimal(ms)}</bdi>
                   </td>
                 </tr>
               ))}

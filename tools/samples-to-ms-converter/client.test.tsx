@@ -17,6 +17,19 @@ test("computes per-channel durations at common and custom sample rates", () => {
   )
 })
 
+test("accepts space grouping only for locales that use it", () => {
+  for (const rate of ["48 000", "48\u00a0000", "48\u202f000"]) {
+    expect(convert(rate, "480", "samples", "fr").result?.ms.toString()).toBe(
+      "10"
+    )
+  }
+  expect(convert("48 00", "1", "samples", "fr").rate).toBeNull()
+  expect(convert("48 000", "1", "samples", "en").rate).toBeNull()
+  expect(convert("10,00,000", "1", "samples", "hi").rate?.toString()).toBe(
+    "1000000"
+  )
+})
+
 test("rounds halfway up and derives the actual time from whole samples", () => {
   for (const [time, count, duration] of [
     ["1", "44", "0.997732"],
@@ -56,7 +69,7 @@ test("updates the buffer table, preserves both inputs and clears stale results",
   const click = (name: string) =>
     fireEvent.click(screen.getByRole("button", { name }))
   click("44.1 kHz")
-  expect(screen.getByRole("table").textContent).toContain("5.804989 ms")
+  expect(screen.getByRole("table").textContent).toContain("5.804989")
   click(m.ms)
   expect(result()).toContain("221")
   fireEvent.change(screen.getByLabelText(m.ms), { target: { value: "1" } })
