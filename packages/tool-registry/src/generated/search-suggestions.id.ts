@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Konverter Ukuran Mata Bor",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "Kalkulator Irigasi Tetes",
     slug: "drip-irrigation-calculator",

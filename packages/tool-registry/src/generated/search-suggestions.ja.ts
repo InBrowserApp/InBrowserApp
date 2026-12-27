@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "ドリル径変換",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "点滴灌漑計算ツール",
     slug: "drip-irrigation-calculator",

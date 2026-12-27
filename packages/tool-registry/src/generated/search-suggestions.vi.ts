@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Công cụ đổi kích thước mũi khoan",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "Công cụ tính tưới nhỏ giọt",
     slug: "drip-irrigation-calculator",

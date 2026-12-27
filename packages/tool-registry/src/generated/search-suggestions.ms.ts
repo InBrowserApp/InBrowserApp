@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Penukar Saiz Mata Gerudi",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "Kalkulator Pengairan Titis",
     slug: "drip-irrigation-calculator",

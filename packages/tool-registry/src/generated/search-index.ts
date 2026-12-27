@@ -53631,6 +53631,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "drill-bit-size-converter",
+    category: "3d-cad",
+    secondaryCategories: ["science"],
+    icon: "drill",
+    tags: [
+      "drill bit size chart",
+      "drill size converter",
+      "number drills",
+      "letter drills",
+      "fractional inches",
+      "metric drill bits",
+      "drill diameter",
+      "machining",
+    ],
+    locales: {
+      ar: {
+        name: "محول مقاسات لقم الثقب",
+        description:
+          "حوّل مقاسات لقم الثقب بين المليمترات والبوصات العشرية والكسور والأرقام والحروف الأمريكية. قارن أقرب المقاسات وفروق الأقطار.",
+      },
+      de: {
+        name: "Bohrergrößen umrechnen",
+        description:
+          "Bohrergrößen zwischen Millimetern, Dezimalzoll, Brüchen sowie US-Nummern und -Buchstaben umrechnen. Finde die nächsten Größen und vergleiche die Durchmesserunterschiede.",
+      },
+      en: {
+        name: "Drill Bit Size Converter",
+        description:
+          "Convert drill bit sizes between millimeters, decimal inches, fractions, US numbers and letters. Find the closest bits in each set and compare diameter differences.",
+      },
+      es: {
+        name: "Conversor de tamaños de brocas",
+        description:
+          "Convierte tamaños de brocas entre milímetros, pulgadas decimales, fracciones y designaciones estadounidenses por número o letra. Encuentra las medidas más cercanas y compara sus diámetros.",
+      },
+      fr: {
+        name: "Convertisseur de tailles de forets",
+        description:
+          "Convertissez les tailles de forets entre millimètres, pouces décimaux, fractions et désignations américaines par numéro ou lettre. Comparez les diamètres des forets les plus proches.",
+      },
+      he: {
+        name: "ממיר מידות מקדחים",
+        description:
+          "המרת מידות מקדחים בין מילימטרים, אינץ׳ עשרוני, שברים, מספרים ואותיות אמריקאיים. השוואת המידות הקרובות והפרשי הקוטר.",
+      },
+      hi: {
+        name: "ड्रिल बिट आकार परिवर्तक",
+        description:
+          "ड्रिल बिट के आकार को मिलीमीटर, दशमलव इंच, भिन्न और अमेरिकी नंबर व अक्षरों के बीच बदलें। निकटतम आकार और व्यास का अंतर देखें।",
+      },
+      id: {
+        name: "Konverter Ukuran Mata Bor",
+        description:
+          "Konversi ukuran mata bor antara milimeter, inci desimal, pecahan, serta nomor dan huruf AS. Temukan ukuran terdekat dan bandingkan selisih diameternya.",
+      },
+      it: {
+        name: "Convertitore misure punte da trapano",
+        description:
+          "Converti le misure delle punte tra millimetri, pollici decimali, frazioni e designazioni americane a numero o lettera. Trova le misure più vicine e confronta le differenze di diametro.",
+      },
+      ja: {
+        name: "ドリル径変換",
+        description:
+          "ミリ、インチの小数・分数、米国式の番号・文字ドリル径を換算し、各系列で最も近いサイズと直径差を確認できます。",
+      },
+      ko: {
+        name: "드릴 비트 크기 변환기",
+        description:
+          "밀리미터, 소수 및 분수 인치, 미국식 번호와 문자 드릴 크기를 변환하고 각 계열의 가까운 크기와 지름 차이를 비교합니다.",
+      },
+      ms: {
+        name: "Penukar Saiz Mata Gerudi",
+        description:
+          "Tukar saiz mata gerudi antara milimeter, inci perpuluhan, pecahan serta nombor dan huruf AS. Cari saiz terdekat dan bandingkan perbezaan diameter.",
+      },
+      nl: {
+        name: "Boormaten omrekenen",
+        description:
+          "Reken boormaten om tussen millimeters, decimale inches, breuken en Amerikaanse nummers en letters. Vind de dichtstbijzijnde maten en vergelijk de diameterverschillen.",
+      },
+      no: {
+        name: "Omregner for borstørrelser",
+        description:
+          "Regn om borstørrelser mellom millimeter, desimaltommer, brøker og amerikanske nummer og bokstaver. Sammenlign nærmeste størrelser og forskjeller i diameter.",
+      },
+      pl: {
+        name: "Konwerter rozmiarów wierteł",
+        description:
+          "Przeliczaj rozmiary wierteł między milimetrami, calami dziesiętnymi i ułamkowymi oraz amerykańskimi numerami i literami. Porównuj najbliższe rozmiary i różnice średnic.",
+      },
+      pt: {
+        name: "Conversor de tamanhos de brocas",
+        description:
+          "Converta tamanhos de brocas entre milímetros, polegadas decimais, frações e designações americanas por número ou letra. Encontre as medidas mais próximas e compare as diferenças de diâmetro.",
+      },
+      ru: {
+        name: "Конвертер размеров свёрл",
+        description:
+          "Переводите размеры свёрл между миллиметрами, десятичными и дробными дюймами, американскими номерами и буквами. Сравнивайте ближайшие размеры и разницу диаметров.",
+      },
+      sv: {
+        name: "Omvandlare för borrstorlekar",
+        description:
+          "Omvandla borrstorlekar mellan millimeter, decimaltum, bråk samt amerikanska nummer och bokstäver. Hitta närmaste storlek och jämför diameterskillnader.",
+      },
+      th: {
+        name: "ตัวแปลงขนาดดอกสว่าน",
+        description:
+          "แปลงขนาดดอกสว่านระหว่างมิลลิเมตร นิ้วทศนิยม นิ้วเศษส่วน และเบอร์หรือตัวอักษรแบบอเมริกัน พร้อมเปรียบเทียบขนาดที่ใกล้เคียง",
+      },
+      tr: {
+        name: "Matkap Ucu Ölçüsü Dönüştürücü",
+        description:
+          "Matkap ucu ölçülerini milimetre, ondalık inç, kesir, ABD numara ve harf ölçüleri arasında dönüştürün. En yakın ölçüleri ve çap farklarını karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ đổi kích thước mũi khoan",
+        description:
+          "Chuyển đổi kích thước mũi khoan theo milimét, inch thập phân, phân số và số hoặc chữ cái kiểu Mỹ. Tìm cỡ gần nhất và so sánh chênh lệch đường kính.",
+      },
+      "zh-CN": {
+        name: "钻头尺寸转换器",
+        description:
+          "在毫米、十进制英寸、分数英寸和美制数字、字母钻头规格之间转换，查找各组最接近的钻头并比较直径差。",
+      },
+      "zh-TW": {
+        name: "鑽頭尺寸換算器",
+        description:
+          "換算毫米、十進位英吋、分數英吋與美制數字及字母鑽頭規格，找出各組最接近的鑽頭並比較直徑差。",
+      },
+    },
+  },
+  {
     slug: "drip-irrigation-calculator",
     category: "math",
     icon: "sprout",

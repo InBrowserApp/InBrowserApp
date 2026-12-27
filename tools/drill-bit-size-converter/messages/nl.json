@@ -1,0 +1,20 @@
+{
+  "input": "Boormaat of diameter",
+  "hint": "Getallen zonder eenheid zijn millimeters. Gebruik in voor decimale inches. Breuken zijn in inches.",
+  "examples": "Voorbeelden",
+  "clear": "Wissen",
+  "error": "Voer een diameter groter dan 0 en maximaal 25,4 mm (1 in), een nummer van #80 tot #1 of een letter van A tot Z in. Gebruik maximaal zes decimalen.",
+  "empty": "Voer een maat in of kies een voorbeeld.",
+  "diameter": "Nominale diameter",
+  "matches": "Boormaten in de buurt",
+  "metric": "Metrisch",
+  "fraction": "Breuken van een inch",
+  "number": "Nummerboren",
+  "letter": "Letterboren",
+  "nearest": "Dichtstbij",
+  "exact": "Exact",
+  "note": "De verschillen zijn in millimeters. Een plus betekent groter, een min kleiner. Controleer de tolerantie voordat je een boor vervangt.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

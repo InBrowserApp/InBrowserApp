@@ -1,0 +1,20 @@
+{
+  "input": "Tamaño o diámetro de broca",
+  "hint": "Los números sin unidad son milímetros. Usa in para pulgadas decimales. Las fracciones están en pulgadas.",
+  "examples": "Ejemplos",
+  "clear": "Borrar",
+  "error": "Introduce un diámetro mayor que 0 y hasta 25,4 mm (1 in), un número de #80 a #1 o una letra de A a Z. Usa hasta seis decimales.",
+  "empty": "Introduce una medida o elige un ejemplo.",
+  "diameter": "Diámetro nominal",
+  "matches": "Brocas cercanas",
+  "metric": "Métrica",
+  "fraction": "Fracciones de pulgada",
+  "number": "Brocas numeradas",
+  "letter": "Brocas por letra",
+  "nearest": "Más cercana",
+  "exact": "Exacta",
+  "note": "Las diferencias se expresan en milímetros. El signo más indica un diámetro mayor y el signo menos uno menor. Comprueba la tolerancia antes de sustituir una broca.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

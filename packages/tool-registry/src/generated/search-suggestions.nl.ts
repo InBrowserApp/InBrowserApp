@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Boormaten omrekenen",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "Druppelirrigatie berekenen",
     slug: "drip-irrigation-calculator",

@@ -1,3 +1,4 @@
+import { numberBits, letterBits, fractionalBits } from "@workspace/drill-bits"
 import { parseDecimalText } from "@workspace/localized-number"
 
 // Selected ISO 262 diameters and pitches in mm, coarse first.
@@ -61,31 +62,11 @@ export const threads = {
 }
 export type Series = keyof typeof threads
 
-// US drill gauges, in inches. #1–#54 cover the selected thread range.
-const numbered = [
-  0.228, 0.221, 0.213, 0.209, 0.2055, 0.204, 0.201, 0.199, 0.196, 0.1935, 0.191,
-  0.189, 0.185, 0.182, 0.18, 0.177, 0.173, 0.1695, 0.166, 0.161, 0.159, 0.157,
-  0.154, 0.152, 0.1495, 0.147, 0.144, 0.1405, 0.136, 0.1285, 0.12, 0.116, 0.113,
-  0.111, 0.11, 0.1065, 0.104, 0.1015, 0.0995, 0.098, 0.096, 0.0935, 0.089,
-  0.086, 0.082, 0.081, 0.0785, 0.076, 0.073, 0.07, 0.067, 0.0635, 0.0595, 0.055,
-]
-const lettered = [
-  0.234, 0.238, 0.242, 0.246, 0.25, 0.257, 0.261, 0.266, 0.272, 0.277, 0.281,
-  0.29, 0.295, 0.302, 0.316, 0.323, 0.332, 0.339, 0.348, 0.358, 0.368, 0.377,
-  0.386, 0.397, 0.404, 0.413,
-]
+// #1–#54 cover these thread sizes. E duplicates 1/4 inch.
 const inchBits = [
-  ...numbered.map((size, i) => ({ size, name: "#" + (i + 1) })),
-  ...lettered.map((size, i) => ({ size, name: String.fromCharCode(65 + i) })),
-  ...Array.from({ length: 63 }, (_, i) => {
-    let n = i + 1
-    let d = 64
-    while (n % 2 === 0) {
-      n /= 2
-      d /= 2
-    }
-    return { size: n / d, name: n + "/" + d }
-  }).filter((bit) => bit.size !== 0.25), // E and 1/4 inch are identical.
+  ...numberBits.slice(0, 54),
+  ...letterBits,
+  ...fractionalBits.filter((bit) => bit.size !== 0.25 && bit.size < 1),
 ]
 
 // Common metric drill increments change at 3 mm and 14 mm.

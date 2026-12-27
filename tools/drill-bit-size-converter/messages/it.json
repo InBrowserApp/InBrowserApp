@@ -1,0 +1,20 @@
+{
+  "input": "Misura o diametro della punta",
+  "hint": "I numeri senza unità sono in millimetri. Usa in per i pollici decimali. Le frazioni sono in pollici.",
+  "examples": "Esempi",
+  "clear": "Cancella",
+  "error": "Inserisci un diametro maggiore di 0 e fino a 25,4 mm (1 in), un numero da #80 a #1 o una lettera da A a Z. Usa al massimo sei decimali.",
+  "empty": "Inserisci una misura o scegli un esempio.",
+  "diameter": "Diametro nominale",
+  "matches": "Punte vicine",
+  "metric": "Metrica",
+  "fraction": "Frazioni di pollice",
+  "number": "Punte numerate",
+  "letter": "Punte a lettera",
+  "nearest": "Più vicina",
+  "exact": "Esatta",
+  "note": "Le differenze sono in millimetri. Il segno più indica un diametro maggiore, il meno uno minore. Controlla la tolleranza prima di sostituire una punta.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

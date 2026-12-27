@@ -1,0 +1,20 @@
+{
+  "input": "Bohrergröße oder Durchmesser",
+  "hint": "Zahlen ohne Einheit sind Millimeter. Verwende in für Dezimalzoll. Brüche stehen für Zoll.",
+  "examples": "Beispiele",
+  "clear": "Leeren",
+  "error": "Gib einen Durchmesser über 0 und bis 25,4 mm (1 in), eine Nummer von #80 bis #1 oder einen Buchstaben A–Z ein. Verwende höchstens sechs Nachkommastellen.",
+  "empty": "Gib eine Größe ein oder wähle ein Beispiel.",
+  "diameter": "Nenndurchmesser",
+  "matches": "Benachbarte Bohrergrößen",
+  "metric": "Metrisch",
+  "fraction": "Zollbrüche",
+  "number": "Nummernbohrer",
+  "letter": "Buchstabenbohrer",
+  "nearest": "Am nächsten",
+  "exact": "Exakt",
+  "note": "Die Unterschiede sind in Millimetern angegeben. Plus bedeutet größer, Minus kleiner. Prüfe die Toleranz, bevor du einen Bohrer ersetzt.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}
