@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de longueur de tracé SVG",
+  "description": "Mesurez la longueur et la boîte englobante de données de tracé SVG. Prévisualisez le tracé et trouvez les coordonnées à chaque pourcentage entier de sa longueur."
+}

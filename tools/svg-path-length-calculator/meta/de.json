@@ -1,0 +1,4 @@
+{
+  "name": "SVG-Pfadlänge berechnen",
+  "description": "Miss Länge und Begrenzungsrahmen aus SVG-Pfaddaten. Sieh den Pfad in der Vorschau und finde Koordinaten bei jedem ganzzahligen Prozentsatz seiner Länge."
+}

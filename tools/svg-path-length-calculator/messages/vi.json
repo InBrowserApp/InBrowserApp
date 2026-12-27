@@ -1,0 +1,23 @@
+{
+  "data": "Dữ liệu đường dẫn SVG (d)",
+  "hint": "Chỉ dán giá trị thuộc tính d, không có dấu nháy hoặc thẻ SVG.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "length": "Tổng độ dài",
+  "units": "Đơn vị người dùng SVG",
+  "bounds": "Hộp giới hạn",
+  "width": "Chiều rộng",
+  "height": "Chiều cao",
+  "preview": "Xem trước đường dẫn",
+  "position": "Vị trí trên đường dẫn",
+  "distance": "Khoảng cách",
+  "point": "Điểm (x, y)",
+  "copyLength": "Sao chép độ dài",
+  "copyPoint": "Sao chép tọa độ",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "empty": "Nhập dữ liệu đường dẫn để xem trước và đo.",
+  "invalid": "Kiểm tra dữ liệu đường dẫn. Bắt đầu bằng M hoặc m và hoàn thành mỗi lệnh.",
+  "limit": "Tối đa 50.000 ký tự và các số từ −10.000.000 đến 10.000.000.",
+  "zero": "Đường dẫn không có độ dài đo được. Hãy thêm đường thẳng hoặc đường cong."
+}

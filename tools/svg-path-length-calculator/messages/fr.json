@@ -1,0 +1,23 @@
+{
+  "data": "Données de tracé SVG (d)",
+  "hint": "Collez uniquement la valeur de l’attribut d, sans guillemets ni balises SVG.",
+  "clear": "Effacer",
+  "example": "Charger l’exemple",
+  "length": "Longueur totale",
+  "units": "Unités utilisateur SVG",
+  "bounds": "Boîte englobante",
+  "width": "Largeur",
+  "height": "Hauteur",
+  "preview": "Aperçu du tracé",
+  "position": "Position sur le tracé",
+  "distance": "Distance",
+  "point": "Point (x, y)",
+  "copyLength": "Copier la longueur",
+  "copyPoint": "Copier les coordonnées",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "empty": "Saisissez des données de tracé pour voir l’aperçu et les mesures.",
+  "invalid": "Vérifiez les données. Commencez par M ou m et complétez chaque commande.",
+  "limit": "Utilisez au maximum 50 000 caractères et des nombres entre −10 000 000 et 10 000 000.",
+  "zero": "Le tracé n’a pas de longueur mesurable. Ajoutez une ligne ou une courbe."
+}

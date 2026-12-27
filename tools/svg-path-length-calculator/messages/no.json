@@ -1,0 +1,23 @@
+{
+  "data": "SVG-banedata (d)",
+  "hint": "Lim bare inn verdien av d-attributtet uten anførselstegn eller SVG-tagger.",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "length": "Total lengde",
+  "units": "SVG-brukerenheter",
+  "bounds": "Avgrensningsboks",
+  "width": "Bredde",
+  "height": "Høyde",
+  "preview": "Forhåndsvisning av bane",
+  "position": "Posisjon langs banen",
+  "distance": "Avstand",
+  "point": "Punkt (x, y)",
+  "copyLength": "Kopier lengde",
+  "copyPoint": "Kopier koordinater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "empty": "Oppgi banedata for å se forhåndsvisning og målinger.",
+  "invalid": "Kontroller banedataene. Start med M eller m og fullfør hver kommando.",
+  "limit": "Bruk høyst 50 000 tegn og tall mellom −10 000 000 og 10 000 000.",
+  "zero": "Banen har ingen målbar lengde. Legg til en linje eller kurve."
+}

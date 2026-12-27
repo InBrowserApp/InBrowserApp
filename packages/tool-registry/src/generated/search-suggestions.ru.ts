@@ -6623,6 +6623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-optimizer",
   },
   {
+    category: "web",
+    name: "Калькулятор длины SVG-пути",
+    slug: "svg-path-length-calculator",
+  },
+  {
     category: "image",
     name: "Генератор SVG-спрайтов",
     slug: "svg-sprite-generator",

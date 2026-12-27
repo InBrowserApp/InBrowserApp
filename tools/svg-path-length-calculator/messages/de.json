@@ -1,0 +1,23 @@
+{
+  "data": "SVG-Pfaddaten (d)",
+  "hint": "Füge nur den Wert des d-Attributs ohne Anführungszeichen oder SVG-Tags ein.",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "length": "Gesamtlänge",
+  "units": "SVG-Benutzereinheiten",
+  "bounds": "Begrenzungsrahmen",
+  "width": "Breite",
+  "height": "Höhe",
+  "preview": "Pfadvorschau",
+  "position": "Position auf dem Pfad",
+  "distance": "Abstand",
+  "point": "Punkt (x, y)",
+  "copyLength": "Länge kopieren",
+  "copyPoint": "Koordinaten kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "empty": "Gib Pfaddaten für Vorschau und Messwerte ein.",
+  "invalid": "Prüfe die Pfaddaten. Beginne mit M oder m und vervollständige jeden Befehl.",
+  "limit": "Verwende höchstens 50.000 Zeichen und Zahlen zwischen −10.000.000 und 10.000.000.",
+  "zero": "Der Pfad hat keine messbare Länge. Füge eine Linie oder Kurve hinzu."
+}

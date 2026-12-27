@@ -1,0 +1,23 @@
+{
+  "data": "Data jalur SVG (d)",
+  "hint": "Tempel hanya nilai atribut d tanpa tanda kutip atau tag SVG.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "length": "Panjang total",
+  "units": "Satuan pengguna SVG",
+  "bounds": "Kotak pembatas",
+  "width": "Lebar",
+  "height": "Tinggi",
+  "preview": "Pratinjau jalur",
+  "position": "Posisi sepanjang jalur",
+  "distance": "Jarak",
+  "point": "Titik (x, y)",
+  "copyLength": "Salin panjang",
+  "copyPoint": "Salin koordinat",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "empty": "Masukkan data jalur untuk melihat pratinjau dan ukuran.",
+  "invalid": "Periksa data jalur. Mulai dengan M atau m dan lengkapi setiap perintah.",
+  "limit": "Maksimal 50.000 karakter dan angka antara −10.000.000 dan 10.000.000.",
+  "zero": "Jalur tidak memiliki panjang terukur. Tambahkan garis atau kurva."
+}

@@ -6623,6 +6623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-optimizer",
   },
   {
+    category: "web",
+    name: "SVG 경로 길이 계산기",
+    slug: "svg-path-length-calculator",
+  },
+  {
     category: "image",
     name: "SVG 스프라이트 생성기",
     slug: "svg-sprite-generator",

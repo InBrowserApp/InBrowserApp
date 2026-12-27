@@ -1,0 +1,4 @@
+{
+  "name": "SVG Path Length Calculator",
+  "description": "Paste SVG path data to measure its length and bounding box. Preview the path and find the coordinates at any whole percentage of its length."
+}
