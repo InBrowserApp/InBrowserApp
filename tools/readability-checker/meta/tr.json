@@ -1,0 +1,4 @@
+{
+  "name": "İngilizce Okunabilirlik Denetleyicisi",
+  "description": "İngilizce metnin Flesch Okuma Kolaylığı ve Flesch–Kincaid sınıf düzeyini kontrol edin. Düzenlenecek uzun cümleleri bulun ve değişikliklerin puanları nasıl etkilediğini görün."
+}

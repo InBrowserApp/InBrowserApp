@@ -107918,6 +107918,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "readability-checker",
+    language: "ar",
+  },
+  {
+    slug: "readability-checker",
+    language: "de",
+  },
+  {
+    slug: "readability-checker",
+    language: "en",
+  },
+  {
+    slug: "readability-checker",
+    language: "es",
+  },
+  {
+    slug: "readability-checker",
+    language: "fr",
+  },
+  {
+    slug: "readability-checker",
+    language: "he",
+  },
+  {
+    slug: "readability-checker",
+    language: "hi",
+  },
+  {
+    slug: "readability-checker",
+    language: "id",
+  },
+  {
+    slug: "readability-checker",
+    language: "it",
+  },
+  {
+    slug: "readability-checker",
+    language: "ja",
+  },
+  {
+    slug: "readability-checker",
+    language: "ko",
+  },
+  {
+    slug: "readability-checker",
+    language: "ms",
+  },
+  {
+    slug: "readability-checker",
+    language: "nl",
+  },
+  {
+    slug: "readability-checker",
+    language: "no",
+  },
+  {
+    slug: "readability-checker",
+    language: "pl",
+  },
+  {
+    slug: "readability-checker",
+    language: "pt",
+  },
+  {
+    slug: "readability-checker",
+    language: "ru",
+  },
+  {
+    slug: "readability-checker",
+    language: "sv",
+  },
+  {
+    slug: "readability-checker",
+    language: "th",
+  },
+  {
+    slug: "readability-checker",
+    language: "tr",
+  },
+  {
+    slug: "readability-checker",
+    language: "vi",
+  },
+  {
+    slug: "readability-checker",
+    language: "zh-CN",
+  },
+  {
+    slug: "readability-checker",
+    language: "zh-TW",
+  },
+  {
     slug: "reading-plan-calculator",
     language: "ar",
   },

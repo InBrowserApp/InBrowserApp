@@ -1,0 +1,23 @@
+{
+  "input": "English text",
+  "placeholder": "Paste a paragraph or load the example…",
+  "example": "Load example",
+  "clear": "Clear",
+  "results": "Readability scores",
+  "empty": "Add English prose to estimate its reading level.",
+  "invalid": "Enter English sentences with words written in the Latin alphabet.",
+  "limit": "Use no more than 50,000 characters. Your text has been kept in full.",
+  "unsupported": "Use a browser that supports Intl.Segmenter to identify sentences.",
+  "ease": "Flesch Reading Ease",
+  "grade": "Flesch–Kincaid Grade Level",
+  "guide": "Higher ease means easier reading. A grade of 8 suggests a US eighth-grade reading level.",
+  "short": "Short passages can give unstable scores. Try at least 100 words.",
+  "words": "Words",
+  "sentences": "Sentences",
+  "syllables": "Estimated syllables",
+  "review": "Long sentences",
+  "jump": "Select a sentence to highlight it in the editor. Up to three of the longest sentences over 20 words are shown.",
+  "copy": "Copy scores",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

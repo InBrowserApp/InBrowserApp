@@ -1,0 +1,4 @@
+{
+  "name": "Comprobador de legibilidad en inglés",
+  "description": "Comprueba Flesch Reading Ease y Flesch–Kincaid Grade Level para textos en inglés. Encuentra frases largas y observa cómo los cambios afectan a las puntuaciones."
+}

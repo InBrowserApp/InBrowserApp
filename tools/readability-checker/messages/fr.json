@@ -1,0 +1,23 @@
+{
+  "input": "Texte anglais",
+  "placeholder": "Collez un paragraphe ou chargez l’exemple…",
+  "example": "Charger l’exemple",
+  "clear": "Effacer",
+  "results": "Scores de lisibilité",
+  "empty": "Ajoutez un texte en anglais pour estimer son niveau de lecture.",
+  "invalid": "Saisissez des phrases anglaises dont les mots utilisent l’alphabet latin.",
+  "limit": "Utilisez 50 000 caractères au maximum. Votre texte a été conservé en entier.",
+  "unsupported": "Utilisez un navigateur compatible avec Intl.Segmenter pour identifier les phrases.",
+  "ease": "Flesch Reading Ease",
+  "grade": "Flesch–Kincaid Grade Level",
+  "guide": "Un score de facilité plus élevé indique une lecture plus facile. Le niveau 8 correspond à la huitième année scolaire aux États-Unis.",
+  "short": "Les textes courts peuvent donner des scores instables. Essayez avec au moins 100 mots.",
+  "words": "Mots",
+  "sentences": "Phrases",
+  "syllables": "Syllabes estimées",
+  "review": "Phrases longues",
+  "jump": "Sélectionnez une phrase pour la mettre en évidence dans l’éditeur. Jusqu’à trois des phrases les plus longues de plus de 20 mots sont affichées.",
+  "copy": "Copier les scores",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

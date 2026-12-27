@@ -1,0 +1,4 @@
+{
+  "name": "英文可读性检查器",
+  "description": "粘贴英文文本，计算 Flesch 阅读易度和 Flesch–Kincaid 阅读年级。点击长句定位原文，修改后实时查看分数变化。"
+}

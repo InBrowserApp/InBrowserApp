@@ -1,0 +1,23 @@
+{
+  "input": "Teks bahasa Inggris",
+  "placeholder": "Tempel paragraf atau muat contoh…",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "results": "Skor keterbacaan",
+  "empty": "Tambahkan prosa bahasa Inggris untuk memperkirakan tingkat baca.",
+  "invalid": "Masukkan kalimat bahasa Inggris dengan kata yang ditulis dalam alfabet Latin.",
+  "limit": "Gunakan maksimal 50.000 karakter. Teks Anda tetap tersimpan seluruhnya.",
+  "unsupported": "Gunakan browser yang mendukung Intl.Segmenter untuk mengenali kalimat.",
+  "ease": "Flesch Reading Ease",
+  "grade": "Tingkat kelas Flesch–Kincaid",
+  "guide": "Semakin tinggi skor kemudahan, semakin mudah dibaca. Tingkat 8 menunjukkan kemampuan baca kelas 8 di AS.",
+  "short": "Teks pendek dapat menghasilkan skor yang tidak stabil. Coba setidaknya 100 kata.",
+  "words": "Kata",
+  "sentences": "Kalimat",
+  "syllables": "Perkiraan suku kata",
+  "review": "Kalimat panjang",
+  "jump": "Pilih kalimat untuk menyorotnya di editor. Maksimal tiga kalimat terpanjang dengan lebih dari 20 kata ditampilkan.",
+  "copy": "Salin skor",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

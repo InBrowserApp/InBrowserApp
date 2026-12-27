@@ -1,0 +1,23 @@
+{
+  "input": "Englischer Text",
+  "placeholder": "Absatz einfügen oder Beispiel laden…",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "results": "Lesbarkeitswerte",
+  "empty": "Fügen Sie englischen Fließtext hinzu, um das Leseniveau zu schätzen.",
+  "invalid": "Geben Sie englische Sätze mit Wörtern in lateinischer Schrift ein.",
+  "limit": "Verwenden Sie höchstens 50.000 Zeichen. Ihr Text wurde vollständig erhalten.",
+  "unsupported": "Verwenden Sie einen Browser mit Unterstützung für Intl.Segmenter, um Sätze zu erkennen.",
+  "ease": "Flesch Reading Ease",
+  "grade": "Flesch–Kincaid Grade Level",
+  "guide": "Ein höherer Lesbarkeitswert bedeutet leichteres Lesen. Stufe 8 entspricht etwa der achten Klasse in den USA.",
+  "short": "Kurze Texte können unzuverlässige Werte ergeben. Versuchen Sie es mit mindestens 100 Wörtern.",
+  "words": "Wörter",
+  "sentences": "Sätze",
+  "syllables": "Geschätzte Silben",
+  "review": "Lange Sätze",
+  "jump": "Wählen Sie einen Satz aus, um ihn im Editor zu markieren. Angezeigt werden bis zu drei der längsten Sätze mit mehr als 20 Wörtern.",
+  "copy": "Werte kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}
