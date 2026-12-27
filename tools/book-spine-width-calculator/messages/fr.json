@@ -10,7 +10,7 @@
   "width": "Largeur finie",
   "height": "Hauteur finie",
   "bleed": "Fond perdu par bord extérieur",
-  "even": "Indiquez un nombre pair de pages entre 2 et 10 000, pages blanches comprises.",
+  "even": "Indiquez un nombre pair de pages entre 2 et 10 000, pages blanches comprises.",
   "positive": "Saisissez un nombre supérieur à zéro.",
   "nonnegative": "Saisissez zéro ou un nombre positif.",
   "range": "Vérifiez les dimensions. La couverture ne peut pas dépasser 5 m × 5 m.",

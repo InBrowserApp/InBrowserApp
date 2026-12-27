@@ -10,7 +10,7 @@
   "width": "Beskåret bredde",
   "height": "Beskåret høyde",
   "bleed": "Utfall per ytterkant",
-  "even": "Oppgi et partall fra 2 til 10 000 sider, inkludert blanke sider.",
+  "even": "Oppgi et partall fra 2 til 10 000 sider, inkludert blanke sider.",
   "positive": "Oppgi et tall større enn null.",
   "nonnegative": "Oppgi null eller et positivt tall.",
   "range": "Kontroller målene. Omslaget må passe innenfor 5 m × 5 m.",

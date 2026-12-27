@@ -40,6 +40,18 @@ test("checks page counts, custom settings and geometry", () => {
     v.pages.text = pages
     expect(calculate(v, "white", "in", "en").errors.pages).toBe("even")
   }
+  for (const [lang, count] of [
+    ["en", "10,000"],
+    ["de", "10.000"],
+    ["fr", "10 000"],
+  ] as const) {
+    v.pages.text = count
+    expect(calculate(v, "white", "in", lang).spine!.div(25.4).toString()).toBe(
+      "22.52"
+    )
+  }
+  v.pages.text = "10,00"
+  expect(calculate(v, "white", "in", "en").errors.pages).toBe("even")
   v.pages.text = "２００"
   v.ppi.text = "bad"
   expect(calculate(v, "ppi", "in", "en").errors.ppi).toBe("positive")
@@ -68,6 +80,10 @@ test("downloads a dimensioned guide and preserves values across unit changes", a
   expect(await blob.text()).toContain('width="322.59016mm" height="234.95mm"')
   change(m.unit, "mm")
   expect(screen.getByText("11.44016 mm")).toBeTruthy()
+  change(m.width + " (mm)", "127")
+  change(m.unit, "in")
+  expect(screen.getByText("10.7004 × 9.25 in")).toBeTruthy()
+  change(m.unit, "mm")
   change(m.paper, "caliper")
   expect(screen.getByText("10 mm")).toBeTruthy()
   change(m.caliper, "120")
@@ -81,6 +97,13 @@ test("downloads a dimensioned guide and preserves values across unit changes", a
   expect(screen.getByText(m.range)).toBeTruthy()
   fireEvent.click(screen.getByText(m.clear))
   expect(screen.getByText(m.empty)).toBeTruthy()
+  change(m.pages, "200")
+  change(m.ppi, "500")
+  expect(screen.getByText("10.16 mm")).toBeTruthy()
+  expect(
+    screen.getByRole("button", { name: m.download }).hasAttribute("disabled")
+  ).toBe(true)
+  fireEvent.click(screen.getByText(m.clear))
   fireEvent.click(screen.getByText(m.example))
   await Promise.resolve()
   expect(document.activeElement).toBe(screen.getByLabelText(m.pages))

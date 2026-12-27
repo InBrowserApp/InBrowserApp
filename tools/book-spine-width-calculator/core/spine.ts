@@ -50,7 +50,7 @@ export function calculate(
     const parsed =
       raw.length <= 20 && !/e/i.test(raw)
         ? parseDecimalText(lang === "ar" ? raw.replace(".", "٫") : raw, lang, {
-            allowGrouping: false,
+            allowGrouping: key === "pages",
           })
         : null
     if (parsed?.kind === "valid") {
@@ -72,25 +72,27 @@ export function calculate(
     width = read("width"),
     height = read("height"),
     bleed = read("bleed")
-  const custom =
-    paper === "ppi" || paper === "caliper" ? read(paper) : undefined
-  if (!pages || !width || !height || !bleed) return { display, errors }
+  const isCustom = paper === "ppi" || paper === "caliper"
+  const custom = isCustom ? read(paper) : undefined
+  if (!pages) return { display, errors }
   let spine: Decimal
-  if (paper === "ppi" || paper === "caliper") {
+  if (isCustom) {
     if (!custom) return { display, errors }
     spine =
       paper === "ppi"
         ? pages.times(25.4).div(custom)
         : pages.times(custom).div(2000)
   } else spine = pages.times(factors[paper]).times(25.4)
+  if (spine.gt(5000)) return { errors, display, range: true }
+  if (!width || !height || !bleed) return { display, errors, spine }
   const left = bleed.plus(width),
     right = left.plus(spine)
   const fullWidth = right.plus(left)
   const fullHeight = height.plus(bleed.times(2))
   if (fullWidth.gt(5000) || fullHeight.gt(5000))
-    return { errors, display, range: true }
+    return { errors, display, spine, range: true }
   const result = { spine, left, right, fullWidth, fullHeight, bleed }
-  return { errors, display, result }
+  return { errors, display, spine, result }
 }
 
 // Use the same physical dimensions for the preview and the downloaded overlay.

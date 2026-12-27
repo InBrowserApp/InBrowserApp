@@ -10,7 +10,7 @@
   "width": "Beskuren bredd",
   "height": "Beskuren höjd",
   "bleed": "Utfall per ytterkant",
-  "even": "Ange ett jämnt sidantal från 2 till 10 000, inklusive tomma sidor.",
+  "even": "Ange ett jämnt sidantal från 2 till 10 000, inklusive tomma sidor.",
   "positive": "Ange ett tal större än noll.",
   "nonnegative": "Ange noll eller ett positivt tal.",
   "range": "Kontrollera måtten. Omslaget måste rymmas inom 5 m × 5 m.",
