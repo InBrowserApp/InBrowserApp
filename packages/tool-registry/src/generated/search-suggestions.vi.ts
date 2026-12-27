@@ -6383,6 +6383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spoke-length-calculator",
   },
   {
+    category: "audio",
+    name: "Thống kê nghe Spotify",
+    slug: "spotify-listening-stats",
+  },
+  {
     category: "spreadsheet",
     name: "Công cụ xuất dữ liệu Excel và Apple Numbers",
     slug: "spreadsheet-data-export",

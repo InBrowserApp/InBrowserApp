@@ -1,0 +1,4 @@
+{
+  "name": "Spotify 收聽統計",
+  "description": "開啟 Spotify 播放紀錄 JSON 檔案或 ZIP，依年份查看收聽時間、熱門藝人和歌曲。無需登入，即可在本機分析近期或延伸紀錄。"
+}

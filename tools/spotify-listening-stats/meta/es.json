@@ -1,0 +1,4 @@
+{
+  "name": "Estadísticas de escucha de Spotify",
+  "description": "Abre archivos JSON o un ZIP del historial de streaming de Spotify para ver el tiempo de escucha y los artistas y canciones principales por año. Analiza el historial reciente o ampliado localmente sin iniciar sesión."
+}
