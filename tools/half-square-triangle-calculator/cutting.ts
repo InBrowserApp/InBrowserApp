@@ -1,5 +1,8 @@
 import { parseDecimalText } from "@workspace/localized-number"
 
+const yields = { two: 2, four: 4, eight: 8 } as const
+export type Method = keyof typeof yields
+
 const fractions = ["", "⅛", "¼", "⅜", "½", "⅝", "¾", "⅞"]
 
 export function inches(eighths: number, format: (n: number) => string) {
@@ -62,11 +65,8 @@ export function calculate(
   const trim = finished + 4
   const target = trim + (input.extra ? 2 : 0)
   const pair = target + 3
-  function batch(
-    method: "two" | "four" | "eight",
-    yieldCount: number,
-    cut: number
-  ) {
+  function batch(method: Method, cut: number) {
+    const yieldCount = yields[method]
     const each = Math.ceil(needed / yieldCount)
     const made = each * yieldCount
     return { method, cut, each, made, spare: made - needed }
@@ -78,11 +78,11 @@ export function calculate(
       needed,
       trim,
       plans: [
-        batch("two", 2, pair),
+        batch("two", pair),
         // Inside the perimeter seam the side spans the diagonal of one unit.
-        batch("four", 4, Math.ceil(target * Math.SQRT2) + 4),
-        batch("eight", 8, 2 * pair),
-      ],
+        batch("four", Math.ceil(target * Math.SQRT2) + 4),
+        batch("eight", 2 * pair),
+      ] as const,
     },
   }
 }

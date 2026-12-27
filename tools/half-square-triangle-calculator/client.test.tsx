@@ -42,12 +42,12 @@ test("leaves enough to trim after the diagonal or perimeter seams", () => {
       const [pair, four, eight] = sheet.plans
       expect(sheet.trim).toBe(n + 4)
       const target = sheet.trim + (extra ? 2 : 0)
-      expect(eight!.cut).toBe(2 * pair!.cut)
+      expect(eight.cut).toBe(2 * pair.cut)
       // A diagonal seam ¼″ away from the cut reduces the opened side by √2 × ¼″.
-      expect(pair!.cut - 2 * Math.SQRT2).toBeGreaterThanOrEqual(target)
-      expect(pair!.cut - 1 - 2 * Math.SQRT2).toBeLessThan(target)
-      expect((four!.cut - 4) ** 2).toBeGreaterThanOrEqual(2 * target ** 2)
-      expect((four!.cut - 5) ** 2).toBeLessThan(2 * target ** 2)
+      expect(pair.cut - 2 * Math.SQRT2).toBeGreaterThanOrEqual(target)
+      expect(pair.cut - 1 - 2 * Math.SQRT2).toBeLessThan(target)
+      expect((four.cut - 4) ** 2).toBeGreaterThanOrEqual(2 * target ** 2)
+      expect((four.cut - 5) ** 2).toBeLessThan(2 * target ** 2)
     }
 })
 

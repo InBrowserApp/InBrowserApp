@@ -3,19 +3,13 @@ import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
-import { calculate, inches } from "./cutting"
+import { calculate, inches, type Method } from "./cutting"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
 const action = "h-auto min-h-11 max-w-full whitespace-normal"
 
-function Diagram({
-  method,
-  guide,
-}: {
-  method: "two" | "four" | "eight"
-  guide: string
-}) {
+function Diagram({ method, guide }: { method: Method; guide: string }) {
   return (
     <svg
       viewBox="-6 -6 112 112"
@@ -160,8 +154,7 @@ export default function HalfSquareTriangleCalculator({
           </div>
           <div className="grid min-w-0 gap-3 md:grid-cols-3">
             {result.plans.map(({ method, cut, each, made, spare }) => {
-              const guide =
-                m[(method + "Guide") as "twoGuide" | "fourGuide" | "eightGuide"]
+              const guide = m[`${method}Guide` as const]
               const rows = [
                 [m.each, fmt(each)],
                 [m.made, fmt(made)],
