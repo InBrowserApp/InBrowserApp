@@ -31,8 +31,9 @@ type Result = {
 
 function count(raw: string, lang: string, max: number) {
   const text = raw.trim().replace(/[０-９]/g, (c) => c.normalize("NFKC"))
-  const n = /^\p{Nd}{1,3}$/u.test(text) && parseNumber(text, lang)
-  return n && n.kind === "valid" && n.value >= 1 && n.value <= max ? n.value : 0
+  if (!/^\p{Nd}{1,3}$/u.test(text)) return 0
+  const n = parseNumber(text, lang)
+  return n.kind === "valid" && n.value >= 1 && n.value <= max ? n.value : 0
 }
 
 export function calculate(

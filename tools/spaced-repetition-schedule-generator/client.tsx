@@ -65,10 +65,6 @@ export default function SpacedRepetitionScheduleGenerator({
     month: "short",
     year: "numeric",
   })
-  const copy =
-    plan?.days
-      .map((day) => dates.format(day.date) + "\n" + description(day, m))
-      .join("\n\n") ?? ""
   function field(k: keyof Inputs, hint?: string) {
     const error = errors[k]
     const help = error ? m[error] : hint
@@ -220,8 +216,15 @@ export default function SpacedRepetitionScheduleGenerator({
                 </Button>
                 <ToolCopyButton
                   className={action}
-                  key={copy}
-                  value={copy}
+                  key={JSON.stringify(input)}
+                  value={() =>
+                    plan.days
+                      .map(
+                        (day) =>
+                          dates.format(day.date) + "\n" + description(day, m)
+                      )
+                      .join("\n\n")
+                  }
                   copyLabel={m.copy}
                   copiedLabel={m.copied}
                   failedLabel={m.failed}

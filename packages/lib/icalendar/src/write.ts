@@ -107,5 +107,13 @@ export function writeCalendar(
       component.addPropertyWithValue("rrule", readRule(event.recurrence))
     calendar.addSubcomponent(component)
   }
-  return ICAL.stringify(calendar.toJSON())
+  // ical.js adds a leading space after folding. Reserve one of the 75
+  // octets per line for that space (RFC 5545 section 3.1).
+  const previous = ICAL.foldLength
+  try {
+    ICAL.foldLength = 74
+    return ICAL.stringify(calendar.toJSON())
+  } finally {
+    ICAL.foldLength = previous
+  }
 }
