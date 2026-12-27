@@ -1,0 +1,20 @@
+{
+  "trials": "Bài kiểm tra tính giờ",
+  "unit": "Đơn vị bể bơi",
+  "metres": "Mét",
+  "yards": "Yard",
+  "minutes": "Phút",
+  "seconds": "Giây",
+  "hint": "Dùng cùng bể và kiểu bơi cho cả hai bài kiểm tra. Đổi đơn vị vẫn giữ nguyên thời gian.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "pace": "Pace CSS",
+  "speed": "Tốc độ bơi tới hạn",
+  "targets": "Thời gian mỗi lượt theo CSS",
+  "empty": "Nhập cả hai thời gian hoàn thành để xem pace.",
+  "invalid": "Nhập thời gian dương. Phút phải là số nguyên không quá 999, giây nhỏ hơn 60 và có tối đa hai chữ số thập phân.",
+  "check": "Kiểm tra thời gian. Pace trung bình ở 200 phải nhanh hơn ở 400.",
+  "copy": "Sao chép tóm tắt",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

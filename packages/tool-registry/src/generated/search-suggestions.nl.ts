@@ -1379,6 +1379,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Kritische zwemsnelheid berekenen",
+    slug: "critical-swim-speed-calculator",
+  },
+  {
+    category: "time",
     name: "Cron-expressiegenerator",
     slug: "cron-expression-generator",
   },

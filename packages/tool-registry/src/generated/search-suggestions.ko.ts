@@ -1379,6 +1379,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "임계 수영 속도 계산기",
+    slug: "critical-swim-speed-calculator",
+  },
+  {
+    category: "time",
     name: "Cron 표현식 생성기",
     slug: "cron-expression-generator",
   },

@@ -1379,6 +1379,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Beräkna kritisk simhastighet",
+    slug: "critical-swim-speed-calculator",
+  },
+  {
+    category: "time",
     name: "Generator för cron-uttryck",
     slug: "cron-expression-generator",
   },

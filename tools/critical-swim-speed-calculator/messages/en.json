@@ -1,0 +1,20 @@
+{
+  "trials": "Time trials",
+  "unit": "Pool unit",
+  "metres": "Metres",
+  "yards": "Yards",
+  "minutes": "Minutes",
+  "seconds": "Seconds",
+  "hint": "Use the same pool and stroke for both tests. Switching units keeps your times.",
+  "example": "Load example",
+  "clear": "Clear",
+  "pace": "CSS pace",
+  "speed": "Critical swim speed",
+  "targets": "Repeat times at CSS",
+  "empty": "Enter both finish times to see your pace.",
+  "invalid": "Enter a positive time. Use whole minutes up to 999 and seconds below 60 with up to two decimal places.",
+  "check": "Check the times. Your average pace should be faster over 200 than over 400.",
+  "copy": "Copy summary",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

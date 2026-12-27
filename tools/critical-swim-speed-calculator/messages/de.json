@@ -1,0 +1,20 @@
+{
+  "trials": "Zeitversuche",
+  "unit": "Beckeneinheit",
+  "metres": "Meter",
+  "yards": "Yards",
+  "minutes": "Minuten",
+  "seconds": "Sekunden",
+  "hint": "Nutze für beide Tests dasselbe Becken und dieselbe Schwimmart. Beim Einheitenwechsel bleiben deine Zeiten erhalten.",
+  "example": "Beispiel laden",
+  "clear": "Löschen",
+  "pace": "CSS-Tempo",
+  "speed": "Kritische Schwimmgeschwindigkeit",
+  "targets": "Wiederholungszeiten bei CSS",
+  "empty": "Gib beide Endzeiten ein, um dein Tempo zu sehen.",
+  "invalid": "Gib eine positive Zeit ein: ganze Minuten bis 999 und Sekunden unter 60 mit höchstens zwei Dezimalstellen.",
+  "check": "Prüfe die Zeiten. Dein Durchschnittstempo über 200 sollte schneller sein als über 400.",
+  "copy": "Zusammenfassung kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

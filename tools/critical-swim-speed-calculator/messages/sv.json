@@ -1,0 +1,20 @@
+{
+  "trials": "Tidstester",
+  "unit": "Bassängenhet",
+  "metres": "Meter",
+  "yards": "Yard",
+  "minutes": "Minuter",
+  "seconds": "Sekunder",
+  "hint": "Använd samma bassäng och simsätt för båda testerna. Dina tider behålls när du byter enhet.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "pace": "CSS-tempo",
+  "speed": "Kritisk simhastighet",
+  "targets": "Repetitionstider vid CSS",
+  "empty": "Ange båda sluttiderna för att se ditt tempo.",
+  "invalid": "Ange en positiv tid: hela minuter upp till 999 och sekunder under 60 med högst två decimaler.",
+  "check": "Kontrollera tiderna. Ditt snittempo på 200 ska vara snabbare än på 400.",
+  "copy": "Kopiera sammanfattning",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera"
+}

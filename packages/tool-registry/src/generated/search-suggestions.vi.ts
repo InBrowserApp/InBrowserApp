@@ -1379,6 +1379,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Công cụ tính tốc độ bơi tới hạn",
+    slug: "critical-swim-speed-calculator",
+  },
+  {
+    category: "time",
     name: "Trình tạo biểu thức cron",
     slug: "cron-expression-generator",
   },

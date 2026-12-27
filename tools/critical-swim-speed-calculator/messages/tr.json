@@ -1,0 +1,20 @@
+{
+  "trials": "Zaman denemeleri",
+  "unit": "Havuz birimi",
+  "metres": "Metre",
+  "yards": "Yard",
+  "minutes": "Dakika",
+  "seconds": "Saniye",
+  "hint": "Her iki testte de aynı havuzu ve yüzme stilini kullanın. Birim değişikliği süreleri korur.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "pace": "CSS temposu",
+  "speed": "Kritik yüzme hızı",
+  "targets": "CSS tekrar süreleri",
+  "empty": "Temponuzu görmek için iki bitiş süresini de girin.",
+  "invalid": "Pozitif bir süre girin. Dakika 999’a kadar tam sayı, saniye 60’tan küçük ve en fazla iki ondalık basamaklı olmalıdır.",
+  "check": "Süreleri kontrol edin. 200’deki ortalama temponuz 400’dekinden daha hızlı olmalı.",
+  "copy": "Özeti kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

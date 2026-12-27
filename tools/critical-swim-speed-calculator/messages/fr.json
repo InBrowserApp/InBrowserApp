@@ -1,0 +1,20 @@
+{
+  "trials": "Tests chronométrés",
+  "unit": "Unité du bassin",
+  "metres": "Mètres",
+  "yards": "Yards",
+  "minutes": "Minutes",
+  "seconds": "Secondes",
+  "hint": "Utilisez le même bassin et la même nage pour les deux tests. Changer d’unité conserve vos temps.",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "pace": "Allure CSS",
+  "speed": "Vitesse critique de nage",
+  "targets": "Temps des répétitions à la CSS",
+  "empty": "Saisissez les deux temps finaux pour voir votre allure.",
+  "invalid": "Saisissez un temps positif : des minutes entières jusqu’à 999 et des secondes inférieures à 60 avec deux décimales au maximum.",
+  "check": "Vérifiez les temps. Votre allure moyenne sur 200 doit être plus rapide que sur 400.",
+  "copy": "Copier le résumé",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}
