@@ -1,5 +1,5 @@
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
-import type { Backing, Layout, Unit } from "./backing"
+import { fields, type Backing, type Layout, type Unit } from "./backing"
 import type { Messages } from "./client"
 
 const fractions = ["", "⅛", "¼", "⅜", "½", "⅝", "¾", "⅞"]
@@ -45,13 +45,13 @@ function Panels({
             height={(vertical ? length : span) * factor}
             fill={i % 2 ? "#99d8d1" : "#d1e7fd"}
             stroke="#47768b"
-            strokeWidth="0.8"
+            strokeWidth={Math.min(0.8, (span * factor) / 4)}
           />
         )
       })}
       <rect
-        x={x + (factor * (width - backing.width)) / 2}
-        y={y + (factor * (length - backing.length)) / 2}
+        x={(300 - factor * backing.width) / 2}
+        y={(180 - factor * backing.length) / 2}
         width={backing.width * factor}
         height={backing.length * factor}
         fill="none"
@@ -111,11 +111,7 @@ export function Plan({
     heading,
     ...(
       [
-        [m.width, size(backing.width)],
-        [m.length, size(backing.length)],
-        [m.fabric, size(backing.fabric)],
-        [m.extra, size(backing.extra)],
-        [m.seam, size(backing.seam)],
+        ...fields.map((key) => [m[key], size(backing[key])] as const),
         [m.target, dimensions(backing.targetWidth, backing.targetLength)],
         ...rows,
         [m.buy, buy],

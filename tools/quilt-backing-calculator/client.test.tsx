@@ -79,6 +79,22 @@ test("draws all joined panels and copies the selected dimensions with their unit
   expect(screen.getAllByText(m.narrow)).toHaveLength(2)
   expect(screen.queryByRole("img")).toBeNull()
 })
+test("keeps panel strokes within narrow strips at the layout limit", () => {
+  render(<Calculator lang="en" messages={m} />)
+  edit(m.extra, "0")
+  edit(m.seam, "0")
+  edit(m.fabric, "1")
+  edit(m.width, "1000")
+  const panel = screen.getAllByRole("img")[0]!
+  expect(panel.querySelectorAll("rect")).toHaveLength(1001)
+  const strip = panel.querySelector("rect")!
+  expect(Number(strip.getAttribute("stroke-width"))).toBeLessThan(
+    Number(strip.getAttribute("width"))
+  )
+  edit(m.width, "1000.001")
+  expect(screen.getByText(m.limit)).toBeTruthy()
+  expect(screen.getAllByRole("img")).toHaveLength(1)
+})
 test("handles RTL copy, failed attempts and a valid alternative when only one layout fits", async () => {
   const write = vi
     .spyOn(navigator.clipboard, "writeText")
