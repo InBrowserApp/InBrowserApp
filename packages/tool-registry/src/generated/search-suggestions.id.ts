@@ -573,6 +573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "base85-encoder",
   },
   {
+    category: "games",
+    name: "Kalkulator Statistik Pukulan Bisbol",
+    slug: "baseball-batting-stats-calculator",
+  },
+  {
     category: "web",
     name: "Decoder Basic Auth",
     slug: "basic-auth-decoder",

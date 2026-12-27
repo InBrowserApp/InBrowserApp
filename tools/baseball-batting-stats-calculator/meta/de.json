@@ -1,0 +1,4 @@
+{
+  "name": "Baseball-Schlagstatistik berechnen",
+  "description": "Berechne den Schlagdurchschnitt aus Hits und At-Bats. Ergänze Extra-Base-Hits, Walks, Hit by Pitch und Sacrifice Flies für OBP, SLG, OPS und Total Bases."
+}

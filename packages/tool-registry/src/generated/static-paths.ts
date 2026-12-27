@@ -10490,6 +10490,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "baseball-batting-stats-calculator",
+    language: "ar",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "de",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "en",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "es",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "fr",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "he",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "hi",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "id",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "it",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "ja",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "ko",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "ms",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "nl",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "no",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "pl",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "pt",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "ru",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "sv",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "th",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "tr",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "vi",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "baseball-batting-stats-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "basic-auth-decoder",
     language: "ar",
   },

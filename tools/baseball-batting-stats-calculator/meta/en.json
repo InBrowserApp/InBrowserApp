@@ -1,0 +1,4 @@
+{
+  "name": "Baseball Batting Stats Calculator",
+  "description": "Calculate batting average from hits and at-bats. Add extra-base hits, walks, hit-by-pitches and sacrifice flies to get OBP, slugging, OPS and total bases."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna slagstatistik i baseboll",
+  "description": "Beräkna slaggenomsnittet från hits och officiella at-bats. Lägg till extra-base hits, walks, hit by pitch och sacrifice flies för att få OBP, SLG, OPS och totalt antal baser."
+}

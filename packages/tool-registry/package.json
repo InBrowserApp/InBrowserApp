@@ -121,6 +121,7 @@
     "@tool/base64-encoder-decoder": "workspace:*",
     "@tool/base85-decoder": "workspace:*",
     "@tool/base85-encoder": "workspace:*",
+    "@tool/baseball-batting-stats-calculator": "workspace:*",
     "@tool/basic-auth-decoder": "workspace:*",
     "@tool/basic-auth-generator": "workspace:*",
     "@tool/basketball-tactics-board": "workspace:*",

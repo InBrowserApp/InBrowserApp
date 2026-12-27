@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de estatísticas de rebatidas no beisebol",
+  "description": "Calcule a média de rebatidas com rebatidas válidas e vezes oficiais ao bastão. Inclua rebatidas de bases extras, walks, boladas e flies de sacrifício para obter OBP, SLG, OPS e bases totais."
+}

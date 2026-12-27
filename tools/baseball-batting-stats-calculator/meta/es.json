@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de estadísticas de bateo",
+  "description": "Calcula el promedio de bateo con hits y turnos oficiales. Añade extrabases, bases por bolas, pelotazos y elevados de sacrificio para obtener OBP, slugging, OPS y bases totales."
+}
