@@ -1,0 +1,4 @@
+{
+  "name": "Crear un gráfico Q-Q",
+  "description": "Compara una muestra con la distribución normal o dos muestras de distinto tamaño. Consulta los pares de cuantiles y los valores de referencia y descarga el gráfico Q-Q o los datos en CSV."
+}

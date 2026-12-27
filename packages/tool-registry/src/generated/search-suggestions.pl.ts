@@ -5178,6 +5178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qif-to-csv-converter",
   },
   {
+    category: "diagram",
+    name: "Kreator wykresów Q-Q",
+    slug: "qq-plot-maker",
+  },
+  {
     category: "image",
     name: "Generator kodów QR",
     slug: "qr-code-generator",

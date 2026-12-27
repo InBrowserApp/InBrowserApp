@@ -95222,6 +95222,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "qq-plot-maker",
+    language: "ar",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "de",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "en",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "es",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "fr",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "he",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "hi",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "id",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "it",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "ja",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "ko",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "ms",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "nl",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "no",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "pl",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "pt",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "ru",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "sv",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "th",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "tr",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "vi",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "qq-plot-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "qr-code-generator",
     language: "ar",
   },

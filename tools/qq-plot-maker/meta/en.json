@@ -1,0 +1,4 @@
+{
+  "name": "Q-Q Plot Maker",
+  "description": "Make a normal Q-Q plot or compare two samples of different sizes. Inspect paired quantiles and reference values, then download the plot or CSV data."
+}

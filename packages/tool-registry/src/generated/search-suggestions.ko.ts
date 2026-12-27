@@ -5178,6 +5178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qif-to-csv-converter",
   },
   {
+    category: "diagram",
+    name: "Q-Q 플롯 만들기",
+    slug: "qq-plot-maker",
+  },
+  {
     category: "image",
     name: "QR 코드 생성기",
     slug: "qr-code-generator",
