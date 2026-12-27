@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Cooper-test-kalkulator",
+    slug: "cooper-test-calculator",
+  },
+  {
+    category: "math",
     name: "Lag et koordinatsystem",
     slug: "coordinate-plane-generator",
   },

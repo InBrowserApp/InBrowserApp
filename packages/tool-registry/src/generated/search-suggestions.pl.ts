@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator testu Coopera",
+    slug: "cooper-test-calculator",
+  },
+  {
+    category: "math",
     name: "Generator układu współrzędnych",
     slug: "coordinate-plane-generator",
   },

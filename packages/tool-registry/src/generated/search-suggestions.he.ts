@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון מבחן קופר",
+    slug: "cooper-test-calculator",
+  },
+  {
+    category: "math",
     name: "מחולל מערכת צירים",
     slug: "coordinate-plane-generator",
   },

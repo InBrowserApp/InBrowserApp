@@ -1,0 +1,22 @@
+{
+  "test": "Lari Cooper 12 menit",
+  "distance": "Jarak",
+  "track": "Lintasan 400 m",
+  "total": "Jarak dalam 12 menit",
+  "unit": "Satuan jarak",
+  "laps": "Putaran penuh",
+  "extra": "Tambahan meter",
+  "lapError": "Masukkan jumlah putaran berupa bilangan bulat mulai dari nol.",
+  "extraError": "Masukkan jarak dari 0 hingga kurang dari 400 m.",
+  "range": "Periksa jarak dan satuannya. Masukkan 505 hingga 5.000 m atau nilai yang setara.",
+  "reset": "Atur ulang contoh",
+  "estimate": "Perkiraan VO₂ maks",
+  "empty": "Masukkan jarak yang ditempuh dalam 12 menit.",
+  "paceKm": "Pace per kilometer",
+  "paceMi": "Pace per mil",
+  "lapTime": "Rata-rata waktu per putaran 400 m",
+  "note": "Tes lapangan ini memperkirakan kebugaran aerobik. Hasil bergantung pada intensitas dan kondisi lari.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

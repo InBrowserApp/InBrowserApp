@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор теста Купера",
+    slug: "cooper-test-calculator",
+  },
+  {
+    category: "math",
     name: "Генератор координатной плоскости",
     slug: "coordinate-plane-generator",
   },

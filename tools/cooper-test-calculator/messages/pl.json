@@ -1,0 +1,22 @@
+{
+  "test": "Bieg Coopera przez 12 minut",
+  "distance": "Dystans",
+  "track": "Bieżnia 400 m",
+  "total": "Dystans w 12 minut",
+  "unit": "Jednostka dystansu",
+  "laps": "Pełne okrążenia",
+  "extra": "Dodatkowe metry",
+  "lapError": "Podaj całkowitą liczbę okrążeń, nie mniejszą niż zero.",
+  "extraError": "Podaj dystans od 0 do mniej niż 400 m.",
+  "range": "Sprawdź dystans i jednostkę. Podaj od 505 do 5000 m lub równoważny dystans.",
+  "reset": "Przywróć przykład",
+  "estimate": "Szacowane VO₂ max",
+  "empty": "Podaj dystans przebyty w 12 minut.",
+  "paceKm": "Tempo na kilometr",
+  "paceMi": "Tempo na milę",
+  "lapTime": "Średni czas okrążenia 400 m",
+  "note": "Ten test terenowy pozwala oszacować wydolność tlenową. Wynik zależy od wysiłku i warunków biegu.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

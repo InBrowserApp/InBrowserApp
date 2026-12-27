@@ -1,0 +1,22 @@
+{
+  "test": "Test di Cooper: corsa di 12 minuti",
+  "distance": "Distanza",
+  "track": "Pista da 400 m",
+  "total": "Distanza in 12 minuti",
+  "unit": "Unità di distanza",
+  "laps": "Giri completi",
+  "extra": "Metri aggiuntivi",
+  "lapError": "Inserisci un numero intero di giri, da zero in su.",
+  "extraError": "Inserisci una distanza da 0 a meno di 400 m.",
+  "range": "Controlla distanza e unità. Inserisci da 505 a 5.000 m o il valore equivalente.",
+  "reset": "Ripristina esempio",
+  "estimate": "VO₂ max stimato",
+  "empty": "Inserisci la distanza percorsa in 12 minuti.",
+  "paceKm": "Passo per chilometro",
+  "paceMi": "Passo per miglio",
+  "lapTime": "Giro medio di 400 m",
+  "note": "Questo test sul campo stima la capacità aerobica. Il risultato dipende dallo sforzo e dalle condizioni di corsa.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

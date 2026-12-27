@@ -1,0 +1,22 @@
+{
+  "test": "Coopertest: 12 minuten lopen",
+  "distance": "Afstand",
+  "track": "Baan van 400 m",
+  "total": "Afstand in 12 minuten",
+  "unit": "Afstandseenheid",
+  "laps": "Volledige rondes",
+  "extra": "Extra meters",
+  "lapError": "Vul een geheel aantal rondes vanaf nul in.",
+  "extraError": "Vul een afstand van 0 tot minder dan 400 m in.",
+  "range": "Controleer de afstand en eenheid. Vul 505 tot 5.000 m of het equivalent in.",
+  "reset": "Voorbeeld herstellen",
+  "estimate": "Geschatte VO₂ max",
+  "empty": "Vul de afstand in die je in 12 minuten hebt afgelegd.",
+  "paceKm": "Tempo per kilometer",
+  "paceMi": "Tempo per mijl",
+  "lapTime": "Gemiddelde ronde van 400 m",
+  "note": "Deze veldtest schat je aerobe conditie. Het resultaat hangt af van je inspanning en de loopomstandigheden.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

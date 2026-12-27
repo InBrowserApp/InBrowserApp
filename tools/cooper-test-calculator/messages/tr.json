@@ -1,0 +1,22 @@
+{
+  "test": "Cooper 12 dakika koşusu",
+  "distance": "Mesafe",
+  "track": "400 m pist",
+  "total": "12 dakikadaki mesafe",
+  "unit": "Mesafe birimi",
+  "laps": "Tam turlar",
+  "extra": "Ek metre",
+  "lapError": "Sıfırdan başlayan bir tam tur sayısı girin.",
+  "extraError": "0 ile 400 m arasında, 400 metreden küçük bir mesafe girin.",
+  "range": "Mesafeyi ve birimi kontrol edin. 505 ile 5.000 m arasında veya buna eşdeğer bir mesafe girin.",
+  "reset": "Örneği sıfırla",
+  "estimate": "Tahmini VO₂ max",
+  "empty": "12 dakikada kat edilen mesafeyi girin.",
+  "paceKm": "Kilometre başına tempo",
+  "paceMi": "Mil başına tempo",
+  "lapTime": "Ortalama 400 m tur süresi",
+  "note": "Bu saha testi aerobik kondisyonu tahmin eder. Sonuçlar çabaya ve koşu koşullarına bağlıdır.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

@@ -1,0 +1,22 @@
+{
+  "test": "Cooper 12-minute run",
+  "distance": "Distance",
+  "track": "400 m track",
+  "total": "Distance in 12 minutes",
+  "unit": "Distance unit",
+  "laps": "Complete laps",
+  "extra": "Extra meters",
+  "lapError": "Enter a whole number of laps, starting at zero.",
+  "extraError": "Enter a distance from 0 to less than 400 m.",
+  "range": "Check the distance and unit. Enter 505 to 5,000 m or the equivalent.",
+  "reset": "Reset example",
+  "estimate": "Estimated VO₂ max",
+  "empty": "Enter the distance covered in 12 minutes.",
+  "paceKm": "Pace per kilometer",
+  "paceMi": "Pace per mile",
+  "lapTime": "Average 400 m lap",
+  "note": "This field test estimates aerobic fitness. Results depend on effort and running conditions.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

@@ -1,0 +1,22 @@
+{
+  "test": "Test de Cooper : course de 12 minutes",
+  "distance": "Distance",
+  "track": "Piste de 400 m",
+  "total": "Distance en 12 minutes",
+  "unit": "Unité de distance",
+  "laps": "Tours complets",
+  "extra": "Mètres supplémentaires",
+  "lapError": "Saisissez un nombre entier de tours, à partir de zéro.",
+  "extraError": "Saisissez une distance de 0 à moins de 400 m.",
+  "range": "Vérifiez la distance et l’unité. Saisissez de 505 à 5 000 m ou l’équivalent.",
+  "reset": "Rétablir l’exemple",
+  "estimate": "VO₂ max estimée",
+  "empty": "Saisissez la distance parcourue en 12 minutes.",
+  "paceKm": "Allure par kilomètre",
+  "paceMi": "Allure par mile",
+  "lapTime": "Tour de 400 m moyen",
+  "note": "Ce test de terrain estime la capacité aérobie. Le résultat dépend de l’effort et des conditions de course.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

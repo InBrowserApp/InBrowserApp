@@ -1,0 +1,22 @@
+{
+  "test": "Chạy Cooper 12 phút",
+  "distance": "Quãng đường",
+  "track": "Đường chạy 400 m",
+  "total": "Quãng đường trong 12 phút",
+  "unit": "Đơn vị quãng đường",
+  "laps": "Số vòng hoàn thành",
+  "extra": "Số mét chạy thêm",
+  "lapError": "Nhập số vòng nguyên từ 0 trở lên.",
+  "extraError": "Nhập quãng đường từ 0 đến dưới 400 m.",
+  "range": "Kiểm tra quãng đường và đơn vị. Nhập từ 505 đến 5.000 m hoặc giá trị tương đương.",
+  "reset": "Đặt lại ví dụ",
+  "estimate": "VO₂ tối đa ước tính",
+  "empty": "Nhập quãng đường đã chạy trong 12 phút.",
+  "paceKm": "Nhịp chạy mỗi kilômét",
+  "paceMi": "Nhịp chạy mỗi dặm",
+  "lapTime": "Thời gian trung bình mỗi vòng 400 m",
+  "note": "Bài kiểm tra thực địa này ước tính thể lực hiếu khí. Kết quả phụ thuộc vào mức gắng sức và điều kiện chạy.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

@@ -34386,6 +34386,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["url-parser-builder", "jwt-decoder-verifier"],
   },
   {
+    slug: "cooper-test-calculator",
+    category: "math",
+    secondaryCategories: ["games"],
+    icon: "activity",
+    tags: [
+      "Cooper test",
+      "12 minute run",
+      "VO2 max calculator",
+      "VO₂ max",
+      "aerobic fitness",
+      "running",
+      "400 m track",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار كوبر",
+        description:
+          "قدّر VO₂ max من جري لمدة ١٢ دقيقة. أدخل المسافة أو عدد لفات مضمار ٤٠٠ متر لمعرفة متوسط الوتيرة لكل كيلومتر وميل ولفة.",
+      },
+      de: {
+        name: "Cooper-Test-Rechner",
+        description:
+          "Schätze deine VO₂max anhand eines 12-Minuten-Laufs. Gib deine Strecke oder Runden auf einer 400-m-Bahn ein und sieh dein durchschnittliches Tempo pro Kilometer, Meile und Runde.",
+      },
+      en: {
+        name: "Cooper Test Calculator",
+        description:
+          "Estimate VO₂ max from a 12-minute run. Enter your distance or 400 m laps to see your average pace per kilometer, per mile and per lap.",
+      },
+      es: {
+        name: "Calculadora del test de Cooper",
+        description:
+          "Estima tu VO₂ máx. a partir de una carrera de 12 minutos. Introduce la distancia o las vueltas en una pista de 400 m para ver tu ritmo medio por kilómetro, milla y vuelta.",
+      },
+      fr: {
+        name: "Calculateur du test de Cooper",
+        description:
+          "Estimez votre VO₂ max à partir d’une course de 12 minutes. Saisissez votre distance ou vos tours de piste de 400 m pour connaître votre allure moyenne par kilomètre, par mile et par tour.",
+      },
+      he: {
+        name: "מחשבון מבחן קופר",
+        description:
+          "הערכת VO₂ max מריצה של 12 דקות. מזינים מרחק או הקפות במסלול של 400 מטר לקבלת קצב ממוצע לקילומטר, למייל ולהקפה.",
+      },
+      hi: {
+        name: "कूपर टेस्ट कैलकुलेटर",
+        description:
+          "12 मिनट की दौड़ से VO₂ max का अनुमान लगाएँ। दूरी या 400 मीटर ट्रैक के चक्कर दर्ज करके प्रति किलोमीटर, मील और चक्कर औसत गति देखें।",
+      },
+      id: {
+        name: "Kalkulator Tes Cooper",
+        description:
+          "Perkirakan VO₂ maks dari lari 12 menit. Masukkan jarak atau jumlah putaran lintasan 400 m untuk melihat pace rata-rata per kilometer, mil, dan putaran.",
+      },
+      it: {
+        name: "Calcolatore del test di Cooper",
+        description:
+          "Stima il VO₂ max da una corsa di 12 minuti. Inserisci la distanza o i giri su pista da 400 m per vedere il passo medio per chilometro, miglio e giro.",
+      },
+      ja: {
+        name: "クーパーテスト計算機",
+        description:
+          "12分間走の距離から最大酸素摂取量（VO₂ max）を推定します。距離または400 mトラックの周回数を入力すると、1 km、1マイル、1周あたりの平均ペースを確認できます。",
+      },
+      ko: {
+        name: "쿠퍼 테스트 계산기",
+        description:
+          "12분 달리기 거리로 최대 산소 섭취량(VO₂ max)을 추정합니다. 거리 또는 400m 트랙의 바퀴 수를 입력해 킬로미터, 마일, 한 바퀴당 평균 페이스를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Ujian Cooper",
+        description:
+          "Anggarkan VO₂ maksimum daripada larian 12 minit. Masukkan jarak atau bilangan pusingan trek 400 m untuk melihat rentak purata setiap kilometer, batu dan pusingan.",
+      },
+      nl: {
+        name: "Coopertest calculator",
+        description:
+          "Schat je VO₂ max met een looptest van 12 minuten. Vul je afstand of het aantal rondes op een baan van 400 m in en bekijk je gemiddelde tempo per kilometer, mijl en ronde.",
+      },
+      no: {
+        name: "Cooper-test-kalkulator",
+        description:
+          "Beregn et anslag for VO₂ maks fra en løpetest på 12 minutter. Legg inn distansen eller antall runder på en 400-metersbane for å se gjennomsnittsfarten per kilometer, mile og runde.",
+      },
+      pl: {
+        name: "Kalkulator testu Coopera",
+        description:
+          "Oszacuj VO₂ max na podstawie biegu przez 12 minut. Podaj dystans lub liczbę okrążeń bieżni 400 m, aby poznać średnie tempo na kilometr, milę i okrążenie.",
+      },
+      pt: {
+        name: "Calculadora do teste de Cooper",
+        description:
+          "Estime o VO₂ máx. a partir de uma corrida de 12 minutos. Informe a distância ou as voltas em uma pista de 400 m para ver o ritmo médio por quilômetro, milha e volta.",
+      },
+      ru: {
+        name: "Калькулятор теста Купера",
+        description:
+          "Оцените VO₂ max по результату 12-минутного бега. Укажите дистанцию или число кругов по дорожке длиной 400 м, чтобы узнать средний темп на километр, милю и круг.",
+      },
+      sv: {
+        name: "Kalkylator för Coopers test",
+        description:
+          "Uppskatta VO₂ max med ett löptest på 12 minuter. Ange distansen eller antalet varv på en 400-metersbana för att se ditt genomsnittliga tempo per kilometer, mile och varv.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบคูเปอร์",
+        description:
+          "ประเมิน VO₂ สูงสุดจากการวิ่ง 12 นาที ป้อนระยะทางหรือจำนวนรอบลู่วิ่ง 400 เมตรเพื่อดูเพซเฉลี่ยต่อกิโลเมตร ต่อไมล์ และต่อรอบ",
+      },
+      tr: {
+        name: "Cooper Testi Hesaplayıcı",
+        description:
+          "12 dakikalık koşudan VO₂ max tahmini yapın. Kilometre, mil ve tur başına ortalama temponuzu görmek için mesafeyi veya 400 m pistteki tur sayısını girin.",
+      },
+      vi: {
+        name: "Công cụ tính bài kiểm tra Cooper",
+        description:
+          "Ước tính VO₂ tối đa từ quãng đường chạy trong 12 phút. Nhập quãng đường hoặc số vòng sân 400 m để xem nhịp chạy trung bình theo kilômét, dặm và vòng.",
+      },
+      "zh-CN": {
+        name: "库珀 12 分钟跑测试计算器",
+        description:
+          "根据 12 分钟跑的距离估算最大摄氧量（VO₂ max）。输入距离或 400 米跑道圈数，查看每公里、每英里和每圈的平均配速。",
+      },
+      "zh-TW": {
+        name: "庫柏測驗計算機",
+        description:
+          "根據 12 分鐘跑的距離估算最大攝氧量（VO₂ max）。輸入距離或 400 公尺跑道圈數，查看每公里、每英里及每圈的平均配速。",
+      },
+    },
+    relatedTools: [
+      "running-pace-calculator",
+      "race-time-predictor",
+      "heart-rate-zone-calculator",
+      "stopwatch",
+    ],
+  },
+  {
     slug: "coordinate-plane-generator",
     category: "math",
     secondaryCategories: ["pdf"],
@@ -226117,6 +226255,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["web-request-inspection"],
     relatedTools: ["url-parser-builder", "jwt-decoder-verifier"],
+  },
+  "cooper-test-calculator": {
+    slug: "cooper-test-calculator",
+    category: "math",
+    secondaryCategories: ["games"],
+    icon: "activity",
+    tags: [
+      "Cooper test",
+      "12 minute run",
+      "VO2 max calculator",
+      "VO₂ max",
+      "aerobic fitness",
+      "running",
+      "400 m track",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار كوبر",
+        description:
+          "قدّر VO₂ max من جري لمدة ١٢ دقيقة. أدخل المسافة أو عدد لفات مضمار ٤٠٠ متر لمعرفة متوسط الوتيرة لكل كيلومتر وميل ولفة.",
+      },
+      de: {
+        name: "Cooper-Test-Rechner",
+        description:
+          "Schätze deine VO₂max anhand eines 12-Minuten-Laufs. Gib deine Strecke oder Runden auf einer 400-m-Bahn ein und sieh dein durchschnittliches Tempo pro Kilometer, Meile und Runde.",
+      },
+      en: {
+        name: "Cooper Test Calculator",
+        description:
+          "Estimate VO₂ max from a 12-minute run. Enter your distance or 400 m laps to see your average pace per kilometer, per mile and per lap.",
+      },
+      es: {
+        name: "Calculadora del test de Cooper",
+        description:
+          "Estima tu VO₂ máx. a partir de una carrera de 12 minutos. Introduce la distancia o las vueltas en una pista de 400 m para ver tu ritmo medio por kilómetro, milla y vuelta.",
+      },
+      fr: {
+        name: "Calculateur du test de Cooper",
+        description:
+          "Estimez votre VO₂ max à partir d’une course de 12 minutes. Saisissez votre distance ou vos tours de piste de 400 m pour connaître votre allure moyenne par kilomètre, par mile et par tour.",
+      },
+      he: {
+        name: "מחשבון מבחן קופר",
+        description:
+          "הערכת VO₂ max מריצה של 12 דקות. מזינים מרחק או הקפות במסלול של 400 מטר לקבלת קצב ממוצע לקילומטר, למייל ולהקפה.",
+      },
+      hi: {
+        name: "कूपर टेस्ट कैलकुलेटर",
+        description:
+          "12 मिनट की दौड़ से VO₂ max का अनुमान लगाएँ। दूरी या 400 मीटर ट्रैक के चक्कर दर्ज करके प्रति किलोमीटर, मील और चक्कर औसत गति देखें।",
+      },
+      id: {
+        name: "Kalkulator Tes Cooper",
+        description:
+          "Perkirakan VO₂ maks dari lari 12 menit. Masukkan jarak atau jumlah putaran lintasan 400 m untuk melihat pace rata-rata per kilometer, mil, dan putaran.",
+      },
+      it: {
+        name: "Calcolatore del test di Cooper",
+        description:
+          "Stima il VO₂ max da una corsa di 12 minuti. Inserisci la distanza o i giri su pista da 400 m per vedere il passo medio per chilometro, miglio e giro.",
+      },
+      ja: {
+        name: "クーパーテスト計算機",
+        description:
+          "12分間走の距離から最大酸素摂取量（VO₂ max）を推定します。距離または400 mトラックの周回数を入力すると、1 km、1マイル、1周あたりの平均ペースを確認できます。",
+      },
+      ko: {
+        name: "쿠퍼 테스트 계산기",
+        description:
+          "12분 달리기 거리로 최대 산소 섭취량(VO₂ max)을 추정합니다. 거리 또는 400m 트랙의 바퀴 수를 입력해 킬로미터, 마일, 한 바퀴당 평균 페이스를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Ujian Cooper",
+        description:
+          "Anggarkan VO₂ maksimum daripada larian 12 minit. Masukkan jarak atau bilangan pusingan trek 400 m untuk melihat rentak purata setiap kilometer, batu dan pusingan.",
+      },
+      nl: {
+        name: "Coopertest calculator",
+        description:
+          "Schat je VO₂ max met een looptest van 12 minuten. Vul je afstand of het aantal rondes op een baan van 400 m in en bekijk je gemiddelde tempo per kilometer, mijl en ronde.",
+      },
+      no: {
+        name: "Cooper-test-kalkulator",
+        description:
+          "Beregn et anslag for VO₂ maks fra en løpetest på 12 minutter. Legg inn distansen eller antall runder på en 400-metersbane for å se gjennomsnittsfarten per kilometer, mile og runde.",
+      },
+      pl: {
+        name: "Kalkulator testu Coopera",
+        description:
+          "Oszacuj VO₂ max na podstawie biegu przez 12 minut. Podaj dystans lub liczbę okrążeń bieżni 400 m, aby poznać średnie tempo na kilometr, milę i okrążenie.",
+      },
+      pt: {
+        name: "Calculadora do teste de Cooper",
+        description:
+          "Estime o VO₂ máx. a partir de uma corrida de 12 minutos. Informe a distância ou as voltas em uma pista de 400 m para ver o ritmo médio por quilômetro, milha e volta.",
+      },
+      ru: {
+        name: "Калькулятор теста Купера",
+        description:
+          "Оцените VO₂ max по результату 12-минутного бега. Укажите дистанцию или число кругов по дорожке длиной 400 м, чтобы узнать средний темп на километр, милю и круг.",
+      },
+      sv: {
+        name: "Kalkylator för Coopers test",
+        description:
+          "Uppskatta VO₂ max med ett löptest på 12 minuter. Ange distansen eller antalet varv på en 400-metersbana för att se ditt genomsnittliga tempo per kilometer, mile och varv.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบคูเปอร์",
+        description:
+          "ประเมิน VO₂ สูงสุดจากการวิ่ง 12 นาที ป้อนระยะทางหรือจำนวนรอบลู่วิ่ง 400 เมตรเพื่อดูเพซเฉลี่ยต่อกิโลเมตร ต่อไมล์ และต่อรอบ",
+      },
+      tr: {
+        name: "Cooper Testi Hesaplayıcı",
+        description:
+          "12 dakikalık koşudan VO₂ max tahmini yapın. Kilometre, mil ve tur başına ortalama temponuzu görmek için mesafeyi veya 400 m pistteki tur sayısını girin.",
+      },
+      vi: {
+        name: "Công cụ tính bài kiểm tra Cooper",
+        description:
+          "Ước tính VO₂ tối đa từ quãng đường chạy trong 12 phút. Nhập quãng đường hoặc số vòng sân 400 m để xem nhịp chạy trung bình theo kilômét, dặm và vòng.",
+      },
+      "zh-CN": {
+        name: "库珀 12 分钟跑测试计算器",
+        description:
+          "根据 12 分钟跑的距离估算最大摄氧量（VO₂ max）。输入距离或 400 米跑道圈数，查看每公里、每英里和每圈的平均配速。",
+      },
+      "zh-TW": {
+        name: "庫柏測驗計算機",
+        description:
+          "根據 12 分鐘跑的距離估算最大攝氧量（VO₂ max）。輸入距離或 400 公尺跑道圈數，查看每公里、每英里及每圈的平均配速。",
+      },
+    },
+    relatedTools: [
+      "running-pace-calculator",
+      "race-time-predictor",
+      "heart-rate-zone-calculator",
+      "stopwatch",
+    ],
   },
   "coordinate-plane-generator": {
     slug: "coordinate-plane-generator",

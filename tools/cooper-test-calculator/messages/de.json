@@ -1,0 +1,22 @@
+{
+  "test": "Cooper-Test: 12-Minuten-Lauf",
+  "distance": "Strecke",
+  "track": "400-m-Bahn",
+  "total": "Strecke in 12 Minuten",
+  "unit": "Streckeneinheit",
+  "laps": "Volle Runden",
+  "extra": "Zusätzliche Meter",
+  "lapError": "Gib eine ganze Rundenzahl ab null ein.",
+  "extraError": "Gib eine Strecke von 0 bis unter 400 m ein.",
+  "range": "Prüfe Strecke und Einheit. Gib 505 bis 5.000 m oder den entsprechenden Wert ein.",
+  "reset": "Beispiel zurücksetzen",
+  "estimate": "Geschätzte VO₂max",
+  "empty": "Gib die in 12 Minuten zurückgelegte Strecke ein.",
+  "paceKm": "Tempo pro Kilometer",
+  "paceMi": "Tempo pro Meile",
+  "lapTime": "Durchschnittliche 400-m-Runde",
+  "note": "Dieser Feldtest schätzt die aerobe Fitness. Das Ergebnis hängt von Anstrengung und Laufbedingungen ab.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

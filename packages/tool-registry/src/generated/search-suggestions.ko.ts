@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "쿠퍼 테스트 계산기",
+    slug: "cooper-test-calculator",
+  },
+  {
+    category: "math",
     name: "좌표평면 생성기",
     slug: "coordinate-plane-generator",
   },

@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Ujian Cooper",
+    slug: "cooper-test-calculator",
+  },
+  {
+    category: "math",
     name: "Penjana Satah Koordinat",
     slug: "coordinate-plane-generator",
   },

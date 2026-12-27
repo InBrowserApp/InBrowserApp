@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "कूपर टेस्ट कैलकुलेटर",
+    slug: "cooper-test-calculator",
+  },
+  {
+    category: "math",
     name: "निर्देशांक तल जनरेटर",
     slug: "coordinate-plane-generator",
   },

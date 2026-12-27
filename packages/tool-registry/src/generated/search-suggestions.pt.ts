@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora do teste de Cooper",
+    slug: "cooper-test-calculator",
+  },
+  {
+    category: "math",
     name: "Gerador de plano cartesiano",
     slug: "coordinate-plane-generator",
   },

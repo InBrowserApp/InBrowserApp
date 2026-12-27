@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "库珀 12 分钟跑测试计算器",
+    slug: "cooper-test-calculator",
+  },
+  {
+    category: "math",
     name: "平面直角坐标系生成器",
     slug: "coordinate-plane-generator",
   },

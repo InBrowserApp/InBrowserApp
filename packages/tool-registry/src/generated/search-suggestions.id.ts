@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Tes Cooper",
+    slug: "cooper-test-calculator",
+  },
+  {
+    category: "math",
     name: "Generator Bidang Koordinat",
     slug: "coordinate-plane-generator",
   },

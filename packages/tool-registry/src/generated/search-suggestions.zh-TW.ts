@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "庫柏測驗計算機",
+    slug: "cooper-test-calculator",
+  },
+  {
+    category: "math",
     name: "座標平面產生器",
     slug: "coordinate-plane-generator",
   },

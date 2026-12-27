@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkylator för Coopers test",
+    slug: "cooper-test-calculator",
+  },
+  {
+    category: "math",
     name: "Skapa koordinatsystem",
     slug: "coordinate-plane-generator",
   },
