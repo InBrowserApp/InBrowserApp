@@ -734,6 +734,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gzip-file-compressor": () => import("@tool/gzip-file-compressor/page"),
   "habit-tracker": () => import("@tool/habit-tracker/page"),
   "half-life-calculator": () => import("@tool/half-life-calculator/page"),
+  "half-square-triangle-calculator": () =>
+    import("@tool/half-square-triangle-calculator/page"),
   "halftone-image-generator": () =>
     import("@tool/halftone-image-generator/page"),
   "har-analyzer": () => import("@tool/har-analyzer/page"),

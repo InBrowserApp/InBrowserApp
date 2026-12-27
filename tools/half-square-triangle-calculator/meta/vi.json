@@ -1,0 +1,4 @@
+{
+  "name": "Tính kích thước cắt vải ghép khối HST",
+  "description": "Tính cạnh hình vuông ban đầu và số mảnh cần cắt cho từng loại vải. So sánh cách may 2, 4 hoặc 8 khối HST mỗi lần, xem sơ đồ cắt, kích thước sau khi xén và số khối dư."
+}

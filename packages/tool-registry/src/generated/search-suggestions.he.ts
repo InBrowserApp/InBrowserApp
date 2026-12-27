@@ -2833,6 +2833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "half-life-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון ריבועי טלאים משני משולשים (HST)",
+    slug: "half-square-triangle-calculator",
+  },
+  {
     category: "image",
     name: "אפקט רשת נקודות לתמונות",
     slug: "halftone-image-generator",

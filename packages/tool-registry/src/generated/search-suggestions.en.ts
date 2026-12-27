@@ -2833,6 +2833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "half-life-calculator",
   },
   {
+    category: "math",
+    name: "Half-Square Triangle Calculator",
+    slug: "half-square-triangle-calculator",
+  },
+  {
     category: "image",
     name: "Halftone Image Generator",
     slug: "halftone-image-generator",

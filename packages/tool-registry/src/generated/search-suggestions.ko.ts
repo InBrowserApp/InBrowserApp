@@ -2833,6 +2833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "half-life-calculator",
   },
   {
+    category: "math",
+    name: "하프 스퀘어 트라이앵글(HST) 계산기",
+    slug: "half-square-triangle-calculator",
+  },
+  {
     category: "image",
     name: "하프톤 이미지 만들기",
     slug: "halftone-image-generator",

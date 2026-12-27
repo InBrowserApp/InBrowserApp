@@ -2833,6 +2833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "half-life-calculator",
   },
   {
+    category: "math",
+    name: "Calcolatore per blocchi HST da patchwork",
+    slug: "half-square-triangle-calculator",
+  },
+  {
     category: "image",
     name: "Generatore di retino a mezzatinta",
     slug: "halftone-image-generator",

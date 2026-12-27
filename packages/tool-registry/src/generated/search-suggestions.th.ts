@@ -2833,6 +2833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "half-life-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณขนาดผ้าสำหรับบล็อก HST",
+    slug: "half-square-triangle-calculator",
+  },
+  {
     category: "image",
     name: "สร้างภาพฮาล์ฟโทน",
     slug: "halftone-image-generator",
