@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de valeur d’entreprise",
+  "description": "Calculez la valeur d’entreprise (EV) et la dette nette à partir de la capitalisation, de la dette et de la trésorerie. Ajoutez les actions préférentielles, les intérêts minoritaires et l’EBITDA pour obtenir EV/EBITDA."
+}

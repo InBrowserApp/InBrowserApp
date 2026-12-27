@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Nilai Perusahaan",
+  "description": "Hitung nilai perusahaan (EV) dan utang bersih dari kapitalisasi pasar, utang, dan kas. Sertakan ekuitas preferen dan kepentingan nonpengendali, lalu tambahkan EBITDA untuk EV/EBITDA."
+}

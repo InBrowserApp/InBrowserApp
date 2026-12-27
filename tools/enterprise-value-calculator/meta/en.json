@@ -1,0 +1,4 @@
+{
+  "name": "Enterprise Value Calculator",
+  "description": "Calculate enterprise value (EV) and net debt from market cap, debt and cash. Include preferred equity and minority interest, then add EBITDA to find EV/EBITDA."
+}

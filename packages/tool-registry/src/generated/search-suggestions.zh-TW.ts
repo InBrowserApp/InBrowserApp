@@ -2303,6 +2303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "企業價值計算機",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: ".env 轉換器",
     slug: "env-converter",

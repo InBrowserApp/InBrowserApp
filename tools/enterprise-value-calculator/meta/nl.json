@@ -1,0 +1,4 @@
+{
+  "name": "Ondernemingswaarde berekenen",
+  "description": "Bereken ondernemingswaarde (EV) en nettoschuld uit beurswaarde, schuld en kasmiddelen. Voeg preferent eigen vermogen, minderheidsbelangen en EBITDA toe voor EV/EBITDA."
+}

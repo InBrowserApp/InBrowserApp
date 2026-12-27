@@ -619,6 +619,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/engine-compression-ratio-calculator/page"),
   "engine-displacement-calculator": () =>
     import("@tool/engine-displacement-calculator/page"),
+  "enterprise-value-calculator": () =>
+    import("@tool/enterprise-value-calculator/page"),
   "env-converter": () => import("@tool/env-converter/page"),
   "env-diff": () => import("@tool/env-diff/page"),
   "envelope-printer": () => import("@tool/envelope-printer/page"),

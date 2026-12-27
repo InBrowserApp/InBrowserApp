@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de valor da empresa",
+  "description": "Calcule o valor da empresa (EV) e a dívida líquida com valor de mercado, dívida e caixa. Inclua ações preferenciais e participação de não controladores e adicione EBITDA para obter EV/EBITDA."
+}
