@@ -21,7 +21,8 @@ const panel =
 const select =
   "h-11 min-w-0 rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
 const label = "grid min-w-0 gap-1.5 text-sm font-medium"
-const initialUnits = {
+const initialDisplay = {
+  mode: example.mode,
   rise: example.riseUnit,
   value: example.valueUnit,
   output: example.valueUnit,
@@ -38,22 +39,35 @@ export default function RampCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [input, setInput] = useState(example)
-  const [display, setDisplay] = useState(initialUnits)
-  const { mode } = input
+  const [display, setDisplay] = useState(initialDisplay)
+  const { mode } = display
   const { rise, value, result, errors } = calculate(input, lang)
-  const editable = (x: number) =>
-    x.toLocaleString(lang, { useGrouping: false, maximumSignificantDigits: 12 })
-  function changeMode(next: Mode) {
-    setInput({
-      ...input,
-      mode: next,
-      valueUnit: display.value,
-      value: result
-        ? editable(result[next] / (isDistance(next) ? units[display.value] : 1))
-        : "",
+  function editable(x: number, precise = false) {
+    return x.toLocaleString(lang, {
+      useGrouping: false,
+      maximumSignificantDigits: precise ? 17 : 12,
     })
   }
-  function unit(key: keyof typeof display, name: string) {
+  // Switching views never feeds rounded dimensions back into the triangle.
+  // On the next edit, keep the measurement the user is looking at fixed.
+  const current =
+    result && mode !== input.mode
+      ? {
+          ...input,
+          mode,
+          valueUnit: display.value,
+          value: editable(
+            result[mode] / (isDistance(mode) ? units[display.value] : 1),
+            (mode === "length" && result.length < result.rise * 1.000001) ||
+              (mode === "angle" && result.angle > 89.9999)
+          ),
+        }
+      : input
+  function changeMode(next: Mode) {
+    setDisplay({ ...display, mode: next })
+    if (!result) setInput({ ...input, mode: next, value: "" })
+  }
+  function unit(key: "rise" | "value" | "output", name: string) {
     return (
       <select
         dir="ltr"
@@ -77,7 +91,7 @@ export default function RampCalculator({
     const error = errors[key]
     const hint = key === "value" && mode === "ratio"
     const converted =
-      distance && display[key] !== input[`${key}Unit`] && n && n > 0
+      distance && display[key] !== current[`${key}Unit`] && n && n > 0
     return (
       <div className={label}>
         <label htmlFor={id + key}>{name}</label>
@@ -96,10 +110,10 @@ export default function RampCalculator({
             inputMode="decimal"
             autoComplete="off"
             dir="ltr"
-            value={converted ? editable(n / units[display[key]]) : input[key]}
+            value={converted ? editable(n / units[display[key]]) : current[key]}
             onChange={(e) =>
               setInput({
-                ...input,
+                ...current,
                 [key]: e.target.value,
                 [key + "Unit"]: display[key],
               })
@@ -134,12 +148,12 @@ export default function RampCalculator({
     )
   }
   function format(n: number) {
-    return n.toLocaleString(
-      lang,
-      n >= 1e6 || n < 0.001
-        ? { notation: "scientific", maximumSignificantDigits: 4 }
-        : { maximumSignificantDigits: 6 }
-    )
+    const scientific = n >= 1e6 || n < 0.001
+    return n.toLocaleString(lang, {
+      useGrouping: false,
+      notation: scientific ? "scientific" : "standard",
+      maximumSignificantDigits: scientific ? 4 : 6,
+    })
   }
   const length = (n: number) =>
     format(n / units[display.output]) + " " + display.output
@@ -149,7 +163,9 @@ export default function RampCalculator({
     rise: length(result.rise),
     ratio: "1 : " + format(result.ratio),
     grade: format(result.grade) + "%",
-    angle: format(result.angle) + "°",
+    angle:
+      (result.angle > 89.9999 ? editable(result.angle) : format(result.angle)) +
+      "°",
   }
   const keys = ["run", "length", "rise", "ratio", "grade", "angle"] as const
   const copy = values
@@ -179,7 +195,7 @@ export default function RampCalculator({
             size="sm"
             onClick={() => {
               setInput(example)
-              setDisplay(initialUnits)
+              setDisplay(initialDisplay)
             }}
           >
             <RotateCcw />
@@ -219,7 +235,10 @@ export default function RampCalculator({
           {values ? (
             <dl className="grid grid-cols-2 gap-4">
               {keys.map((k, i) => (
-                <div key={k} className="grid content-start gap-1">
+                <div
+                  key={k}
+                  className="row-span-2 grid grid-rows-subgrid gap-1"
+                >
                   <dt className="text-sm text-muted-foreground">{m[k]}</dt>
                   <dd
                     className={
