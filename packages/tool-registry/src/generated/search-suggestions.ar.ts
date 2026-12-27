@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة مخزون الأمان",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة عمولة المبيعات",
     slug: "sales-commission-calculator",
   },

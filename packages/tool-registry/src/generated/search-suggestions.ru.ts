@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Калькулятор страхового запаса",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Калькулятор комиссии с продаж",
     slug: "sales-commission-calculator",
   },

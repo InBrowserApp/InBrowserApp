@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Beräkna säkerhetslager",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Provisionskalkylator",
     slug: "sales-commission-calculator",
   },

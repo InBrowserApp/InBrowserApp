@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון מלאי ביטחון",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון עמלות מכירה",
     slug: "sales-commission-calculator",
   },

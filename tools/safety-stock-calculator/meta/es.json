@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de stock de seguridad",
+  "description": "Calcula el stock de seguridad a partir de los máximos de demanda y plazo o de un nivel de servicio por ciclo objetivo. Muestra la reserva y el punto de pedido en unidades enteras."
+}

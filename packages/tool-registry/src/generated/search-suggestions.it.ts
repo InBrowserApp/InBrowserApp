@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calcolatore delle scorte di sicurezza",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Calcolatore provvigioni di vendita",
     slug: "sales-commission-calculator",
   },

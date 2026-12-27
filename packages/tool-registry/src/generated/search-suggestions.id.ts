@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Stok Pengaman",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Komisi Penjualan",
     slug: "sales-commission-calculator",
   },

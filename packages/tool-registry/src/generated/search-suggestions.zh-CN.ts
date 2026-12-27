@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "安全库存计算器",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "销售提成计算器",
     slug: "sales-commission-calculator",
   },

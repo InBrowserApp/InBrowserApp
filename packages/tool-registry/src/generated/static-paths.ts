@@ -108102,6 +108102,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "safety-stock-calculator",
+    language: "ar",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "de",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "en",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "es",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "fr",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "he",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "hi",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "id",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "it",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "ja",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "ko",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "ms",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "nl",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "no",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "pl",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "pt",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "ru",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "sv",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "th",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "tr",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "vi",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "sales-commission-calculator",
     language: "ar",
   },
