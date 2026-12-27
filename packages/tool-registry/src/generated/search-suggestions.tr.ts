@@ -5663,6 +5663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "Yıllık izin planlayıcı",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "PX, REM ve EM Dönüştürücüsü",
     slug: "px-rem-em-converter",

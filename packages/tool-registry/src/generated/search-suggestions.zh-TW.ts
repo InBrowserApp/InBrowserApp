@@ -5663,6 +5663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "特休連假計算機",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "PX、REM 與 EM 單位換算器",
     slug: "px-rem-em-converter",

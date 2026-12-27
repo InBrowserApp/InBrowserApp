@@ -104146,6 +104146,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pto-maximizer",
+    language: "ar",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "de",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "en",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "es",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "fr",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "he",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "hi",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "id",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "it",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "ja",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "ko",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "ms",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "nl",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "no",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "pl",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "pt",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "ru",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "sv",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "th",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "tr",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "vi",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "zh-CN",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "zh-TW",
+  },
+  {
     slug: "px-rem-em-converter",
     language: "ar",
   },

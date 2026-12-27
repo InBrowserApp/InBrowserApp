@@ -152434,6 +152434,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "pto-maximizer",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "PTO maximizer",
+      "vacation day optimizer",
+      "annual leave planner",
+      "maximize annual leave",
+      "longest break",
+      "long weekend",
+      "bridge days",
+      "holidays",
+    ],
+    locales: {
+      ar: {
+        name: "مخطط الإجازة السنوية",
+        description:
+          "اعرف متى تطلب إجازة لتحصل على أطول عطلة متصلة برصيدك المتاح. حدّد أيام العمل وسجّل العطلات والمناوبات الإضافية ثم انسخ التواريخ التي تحتاجها لطلب الإجازة.",
+      },
+      de: {
+        name: "Brückentage und Urlaub optimal planen",
+        description:
+          "Finde die längste Auszeit mit deinen Urlaubstagen. Lege Arbeitstage fest, markiere Feiertage oder Zusatzschichten und kopiere die Daten für den Urlaubsantrag.",
+      },
+      en: {
+        name: "PTO Maximizer",
+        description:
+          "Find the longest break you can take with your vacation days. Set your workweek, mark holidays or extra shifts and copy the exact dates to request off.",
+      },
+      es: {
+        name: "Planificador de vacaciones y puentes",
+        description:
+          "Encuentra el descanso más largo con tus días de vacaciones. Define tu semana laboral, marca festivos o turnos extra y copia las fechas que debes pedir.",
+      },
+      fr: {
+        name: "Optimiser ses congés et faire le pont",
+        description:
+          "Trouvez la plus longue pause possible avec vos congés. Indiquez vos jours de travail, marquez les jours fériés et les services en plus et copiez les dates à poser.",
+      },
+      he: {
+        name: "מחשבון לתכנון חופשה רצופה",
+        description:
+          "מצאו מתי לקחת ימי חופשה כדי ליהנות מהחופשה הרצופה הארוכה ביותר. בחרו ימי עבודה, סמנו חגים ומשמרות נוספות והעתיקו את התאריכים לבקשת החופשה.",
+      },
+      hi: {
+        name: "लंबी छुट्टी का प्लानर",
+        description:
+          "बची हुई छुट्टियों से पता करें कि आप लगातार कितने दिन की छुट्टी ले सकते हैं। काम के दिन चुनें, त्योहारों की छुट्टियाँ या अतिरिक्त शिफ़्ट दर्ज करें और जिन तारीखों की छुट्टी लेनी है उन्हें कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Cuti untuk Libur Panjang",
+        description:
+          "Cari libur terpanjang dengan jatah cuti Anda. Atur hari kerja, tandai hari libur atau sif tambahan, lalu salin tanggal yang perlu diajukan untuk cuti.",
+      },
+      it: {
+        name: "Pianificatore di ferie e ponti",
+        description:
+          "Trova il periodo di riposo più lungo con le ferie disponibili. Imposta i giorni lavorativi, segna festività e turni extra e copia le date da richiedere.",
+      },
+      ja: {
+        name: "有給休暇で連休を作る計算ツール",
+        description:
+          "有休を使って最も長く休める期間を検索。普段の出勤曜日を選び、祝日や臨時出勤日をカレンダーに反映して、有休を申請する日付をコピーできます。",
+      },
+      ko: {
+        name: "연차로 최장 연휴 찾기",
+        description:
+          "남은 연차로 가장 길게 쉴 수 있는 기간을 계산하세요. 평소 근무 요일을 고르고 달력에 공휴일과 추가 근무일을 표시한 뒤 연차를 신청할 날짜를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Cuti Panjang",
+        description:
+          "Cari tempoh rehat paling panjang dengan baki cuti tahunan anda. Tetapkan hari bekerja, tandakan cuti umum atau syif tambahan dan salin tarikh cuti yang perlu dipohon.",
+      },
+      nl: {
+        name: "Vakantiedagen slim plannen",
+        description:
+          "Ontdek hoe lang je achter elkaar vrij kunt zijn. Stel je werkweek in, markeer feestdagen en extra diensten en kopieer de dagen die je vrij moet vragen.",
+      },
+      no: {
+        name: "Planlegg ferie og inneklemte dager",
+        description:
+          "Finn den lengste sammenhengende friperioden med feriedagene dine. Velg arbeidsdager, marker helligdager og ekstravakter og kopier datoene du må søke fri for.",
+      },
+      pl: {
+        name: "Planer urlopu i długich weekendów",
+        description:
+          "Sprawdź, kiedy wziąć urlop, by mieć jak najwięcej dni wolnych z rzędu. Ustaw dni pracy, zaznacz święta i dodatkowe zmiany, a następnie skopiuj daty do wniosku urlopowego.",
+      },
+      pt: {
+        name: "Planejador de férias e feriados prolongados",
+        description:
+          "Encontre a folga mais longa com seus dias de férias. Defina a semana de trabalho, marque feriados e turnos extras e copie as datas que precisa solicitar.",
+      },
+      ru: {
+        name: "Планировщик отпуска и длинных выходных",
+        description:
+          "Узнайте, когда взять отпуск, чтобы отдыхать как можно дольше подряд. Выберите рабочие дни, отметьте праздники и дополнительные смены и скопируйте даты для заявления.",
+      },
+      sv: {
+        name: "Planera semester och klämdagar",
+        description:
+          "Hitta den längsta sammanhängande ledigheten med dina semesterdagar. Välj arbetsdagar, markera röda dagar och extrapass och kopiera datumen att söka ledigt för.",
+      },
+      th: {
+        name: "เครื่องมือวางแผนลาหยุดยาว",
+        description:
+          "หาช่วงหยุดติดต่อกันนานที่สุดด้วยวันลาที่มี กำหนดวันทำงานประจำ ระบุวันหยุดหรือกะพิเศษ แล้วคัดลอกวันที่ต้องยื่นลา",
+      },
+      tr: {
+        name: "Yıllık izin planlayıcı",
+        description:
+          "Yıllık izninizle kesintisiz en uzun tatili ne zaman yapabileceğinizi bulun. Çalışma günlerini seçin, resmî tatilleri ve ek vardiyaları işaretleyip izin alacağınız tarihleri kopyalayın.",
+      },
+      vi: {
+        name: "Tính lịch nghỉ phép dài nhất",
+        description:
+          "Tìm kỳ nghỉ liên tục dài nhất với số ngày phép hiện có. Chọn ngày làm việc trong tuần, đánh dấu ngày nghỉ lễ hoặc ca làm thêm rồi sao chép các ngày cần xin nghỉ.",
+      },
+      "zh-CN": {
+        name: "年假拼假计算器",
+        description:
+          "用手头的年假拼出一次最长连休。设置每周工作日，在日历上标记放假和补班日期，一键复制需要请假的具体日期。",
+      },
+      "zh-TW": {
+        name: "特休連假計算機",
+        description:
+          "算出手上的特休最多能連休幾天。設定每週上班日，在行事曆標記放假與補班日期，複製需要請假的日期清單。",
+      },
+    },
+    relatedGroups: ["date-calculations"],
+    relatedTools: [
+      "pto-accrual-calculator",
+      "business-days-calculator",
+      "printable-yearly-calendar",
+      "rotating-shift-schedule-generator",
+    ],
+  },
+  {
     slug: "px-rem-em-converter",
     category: "web",
     icon: "ruler",
@@ -363858,6 +363997,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "business-days-calculator",
       "work-hours-calculator",
       "time-adder",
+    ],
+  },
+  "pto-maximizer": {
+    slug: "pto-maximizer",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "PTO maximizer",
+      "vacation day optimizer",
+      "annual leave planner",
+      "maximize annual leave",
+      "longest break",
+      "long weekend",
+      "bridge days",
+      "holidays",
+    ],
+    locales: {
+      ar: {
+        name: "مخطط الإجازة السنوية",
+        description:
+          "اعرف متى تطلب إجازة لتحصل على أطول عطلة متصلة برصيدك المتاح. حدّد أيام العمل وسجّل العطلات والمناوبات الإضافية ثم انسخ التواريخ التي تحتاجها لطلب الإجازة.",
+      },
+      de: {
+        name: "Brückentage und Urlaub optimal planen",
+        description:
+          "Finde die längste Auszeit mit deinen Urlaubstagen. Lege Arbeitstage fest, markiere Feiertage oder Zusatzschichten und kopiere die Daten für den Urlaubsantrag.",
+      },
+      en: {
+        name: "PTO Maximizer",
+        description:
+          "Find the longest break you can take with your vacation days. Set your workweek, mark holidays or extra shifts and copy the exact dates to request off.",
+      },
+      es: {
+        name: "Planificador de vacaciones y puentes",
+        description:
+          "Encuentra el descanso más largo con tus días de vacaciones. Define tu semana laboral, marca festivos o turnos extra y copia las fechas que debes pedir.",
+      },
+      fr: {
+        name: "Optimiser ses congés et faire le pont",
+        description:
+          "Trouvez la plus longue pause possible avec vos congés. Indiquez vos jours de travail, marquez les jours fériés et les services en plus et copiez les dates à poser.",
+      },
+      he: {
+        name: "מחשבון לתכנון חופשה רצופה",
+        description:
+          "מצאו מתי לקחת ימי חופשה כדי ליהנות מהחופשה הרצופה הארוכה ביותר. בחרו ימי עבודה, סמנו חגים ומשמרות נוספות והעתיקו את התאריכים לבקשת החופשה.",
+      },
+      hi: {
+        name: "लंबी छुट्टी का प्लानर",
+        description:
+          "बची हुई छुट्टियों से पता करें कि आप लगातार कितने दिन की छुट्टी ले सकते हैं। काम के दिन चुनें, त्योहारों की छुट्टियाँ या अतिरिक्त शिफ़्ट दर्ज करें और जिन तारीखों की छुट्टी लेनी है उन्हें कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Cuti untuk Libur Panjang",
+        description:
+          "Cari libur terpanjang dengan jatah cuti Anda. Atur hari kerja, tandai hari libur atau sif tambahan, lalu salin tanggal yang perlu diajukan untuk cuti.",
+      },
+      it: {
+        name: "Pianificatore di ferie e ponti",
+        description:
+          "Trova il periodo di riposo più lungo con le ferie disponibili. Imposta i giorni lavorativi, segna festività e turni extra e copia le date da richiedere.",
+      },
+      ja: {
+        name: "有給休暇で連休を作る計算ツール",
+        description:
+          "有休を使って最も長く休める期間を検索。普段の出勤曜日を選び、祝日や臨時出勤日をカレンダーに反映して、有休を申請する日付をコピーできます。",
+      },
+      ko: {
+        name: "연차로 최장 연휴 찾기",
+        description:
+          "남은 연차로 가장 길게 쉴 수 있는 기간을 계산하세요. 평소 근무 요일을 고르고 달력에 공휴일과 추가 근무일을 표시한 뒤 연차를 신청할 날짜를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Cuti Panjang",
+        description:
+          "Cari tempoh rehat paling panjang dengan baki cuti tahunan anda. Tetapkan hari bekerja, tandakan cuti umum atau syif tambahan dan salin tarikh cuti yang perlu dipohon.",
+      },
+      nl: {
+        name: "Vakantiedagen slim plannen",
+        description:
+          "Ontdek hoe lang je achter elkaar vrij kunt zijn. Stel je werkweek in, markeer feestdagen en extra diensten en kopieer de dagen die je vrij moet vragen.",
+      },
+      no: {
+        name: "Planlegg ferie og inneklemte dager",
+        description:
+          "Finn den lengste sammenhengende friperioden med feriedagene dine. Velg arbeidsdager, marker helligdager og ekstravakter og kopier datoene du må søke fri for.",
+      },
+      pl: {
+        name: "Planer urlopu i długich weekendów",
+        description:
+          "Sprawdź, kiedy wziąć urlop, by mieć jak najwięcej dni wolnych z rzędu. Ustaw dni pracy, zaznacz święta i dodatkowe zmiany, a następnie skopiuj daty do wniosku urlopowego.",
+      },
+      pt: {
+        name: "Planejador de férias e feriados prolongados",
+        description:
+          "Encontre a folga mais longa com seus dias de férias. Defina a semana de trabalho, marque feriados e turnos extras e copie as datas que precisa solicitar.",
+      },
+      ru: {
+        name: "Планировщик отпуска и длинных выходных",
+        description:
+          "Узнайте, когда взять отпуск, чтобы отдыхать как можно дольше подряд. Выберите рабочие дни, отметьте праздники и дополнительные смены и скопируйте даты для заявления.",
+      },
+      sv: {
+        name: "Planera semester och klämdagar",
+        description:
+          "Hitta den längsta sammanhängande ledigheten med dina semesterdagar. Välj arbetsdagar, markera röda dagar och extrapass och kopiera datumen att söka ledigt för.",
+      },
+      th: {
+        name: "เครื่องมือวางแผนลาหยุดยาว",
+        description:
+          "หาช่วงหยุดติดต่อกันนานที่สุดด้วยวันลาที่มี กำหนดวันทำงานประจำ ระบุวันหยุดหรือกะพิเศษ แล้วคัดลอกวันที่ต้องยื่นลา",
+      },
+      tr: {
+        name: "Yıllık izin planlayıcı",
+        description:
+          "Yıllık izninizle kesintisiz en uzun tatili ne zaman yapabileceğinizi bulun. Çalışma günlerini seçin, resmî tatilleri ve ek vardiyaları işaretleyip izin alacağınız tarihleri kopyalayın.",
+      },
+      vi: {
+        name: "Tính lịch nghỉ phép dài nhất",
+        description:
+          "Tìm kỳ nghỉ liên tục dài nhất với số ngày phép hiện có. Chọn ngày làm việc trong tuần, đánh dấu ngày nghỉ lễ hoặc ca làm thêm rồi sao chép các ngày cần xin nghỉ.",
+      },
+      "zh-CN": {
+        name: "年假拼假计算器",
+        description:
+          "用手头的年假拼出一次最长连休。设置每周工作日，在日历上标记放假和补班日期，一键复制需要请假的具体日期。",
+      },
+      "zh-TW": {
+        name: "特休連假計算機",
+        description:
+          "算出手上的特休最多能連休幾天。設定每週上班日，在行事曆標記放假與補班日期，複製需要請假的日期清單。",
+      },
+    },
+    relatedGroups: ["date-calculations"],
+    relatedTools: [
+      "pto-accrual-calculator",
+      "business-days-calculator",
+      "printable-yearly-calendar",
+      "rotating-shift-schedule-generator",
     ],
   },
   "px-rem-em-converter": {

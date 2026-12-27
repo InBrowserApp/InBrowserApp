@@ -1139,6 +1139,7 @@
     "@tool/pst-to-mbox-converter": "workspace:*",
     "@tool/pst-viewer": "workspace:*",
     "@tool/pto-accrual-calculator": "workspace:*",
+    "@tool/pto-maximizer": "workspace:*",
     "@tool/px-rem-em-converter": "workspace:*",
     "@tool/qif-to-csv-converter": "workspace:*",
     "@tool/qq-plot-maker": "workspace:*",

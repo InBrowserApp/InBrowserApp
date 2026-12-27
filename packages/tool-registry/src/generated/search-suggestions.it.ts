@@ -5663,6 +5663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "Pianificatore di ferie e ponti",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "Convertitore di PX, REM ed EM",
     slug: "px-rem-em-converter",

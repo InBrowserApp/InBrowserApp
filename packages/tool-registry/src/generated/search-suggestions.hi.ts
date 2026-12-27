@@ -5663,6 +5663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "लंबी छुट्टी का प्लानर",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "px, rem और em कन्वर्टर",
     slug: "px-rem-em-converter",
