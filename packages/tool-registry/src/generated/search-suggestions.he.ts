@@ -1689,6 +1689,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "ממיר פורמט תאריך",
+    slug: "date-format-converter",
+  },
+  {
+    category: "time",
     name: "מחולל רשימת תאריכים",
     slug: "date-list-generator",
   },

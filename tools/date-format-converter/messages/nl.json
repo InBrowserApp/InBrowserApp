@@ -1,0 +1,23 @@
+{
+  "order": "Invoervolgorde",
+  "auto": "Automatisch",
+  "dmy": "Dag, maand, jaar",
+  "mdy": "Maand, dag, jaar",
+  "ymd": "Jaar, maand, dag",
+  "format": "Uitvoerformaat",
+  "long": "Lange datum",
+  "input": "Oorspronkelijke datums",
+  "output": "Omgezette datums",
+  "hint": "Eén numerieke datum per regel. Gebruik een jaar met vier cijfers en scheid de delen met /, - of een punt.",
+  "ambiguous": "Regel {line} kan twee datums betekenen. Kies dag of maand eerst.",
+  "compact": "Regel {line} heeft acht cijfers. Kies de invoervolgorde voor datums zonder scheidingstekens.",
+  "invalid": "Controleer regel {line}. Vul een geldige datum in de gekozen volgorde in zonder tijd.",
+  "limit": "Gebruik maximaal 10.000 rijen en 200.000 tekens tegelijk.",
+  "count": "Omgezette datums: {count}",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Datums kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "download": "TXT downloaden"
+}

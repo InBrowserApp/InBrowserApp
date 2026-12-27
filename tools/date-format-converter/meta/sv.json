@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera datumformat",
+  "description": "Konvertera en datumkolumn mellan DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD och andra format. Kontrollera tvetydiga datum, behåll tomma rader och kopiera eller ladda ner resultatet."
+}

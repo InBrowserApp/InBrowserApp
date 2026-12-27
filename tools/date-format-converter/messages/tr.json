@@ -1,0 +1,23 @@
+{
+  "order": "Giriş sırası",
+  "auto": "Otomatik",
+  "dmy": "Gün, ay, yıl",
+  "mdy": "Ay, gün, yıl",
+  "ymd": "Yıl, ay, gün",
+  "format": "Çıkış biçimi",
+  "long": "Uzun tarih",
+  "input": "Özgün tarihler",
+  "output": "Dönüştürülmüş tarihler",
+  "hint": "Her satıra sayısal bir tarih girin. Dört basamaklı yıl kullanın ve bölümleri /, - veya noktayla ayırın.",
+  "ambiguous": "{line}. satır iki farklı tarih anlamına gelebilir. Önce gün veya ay sırasını seçin.",
+  "compact": "{line}. satır sekiz basamaklı. Ayırıcı içermeyen tarihleri okumak için giriş sırasını seçin.",
+  "invalid": "{line}. satırı kontrol edin. Seçilen sırada, saat içermeyen geçerli bir tarih girin.",
+  "limit": "Bir seferde en fazla 10.000 satır ve 200.000 karakter kullanın.",
+  "count": "Dönüştürülen tarihler: {count}",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "copy": "Tarihleri kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "download": "TXT indir"
+}

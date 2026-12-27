@@ -1,0 +1,4 @@
+{
+  "name": "Datumsformat umwandeln",
+  "description": "Wandle eine Datumsspalte zwischen DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD und anderen Formaten um. Prüfe mehrdeutige Daten, erhalte Leerzeilen und kopiere oder lade das Ergebnis herunter."
+}

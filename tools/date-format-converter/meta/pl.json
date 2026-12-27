@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter formatu dat",
+  "description": "Konwertuj kolumnę dat między DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD i innymi formatami. Sprawdź niejednoznaczne daty, zachowaj puste wiersze i skopiuj lub pobierz wynik."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore di formato data",
+  "description": "Converti una colonna di date tra DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD e altri formati. Controlla le date ambigue, conserva le righe vuote e copia o scarica il risultato."
+}

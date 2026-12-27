@@ -1,0 +1,23 @@
+{
+  "order": "Urutan input",
+  "auto": "Otomatis",
+  "dmy": "Hari, bulan, tahun",
+  "mdy": "Bulan, hari, tahun",
+  "ymd": "Tahun, bulan, hari",
+  "format": "Format output",
+  "long": "Tanggal panjang",
+  "input": "Tanggal asli",
+  "output": "Tanggal hasil",
+  "hint": "Satu tanggal numerik per baris. Gunakan tahun empat digit dan pisahkan bagian dengan /, - atau titik.",
+  "ambiguous": "Baris {line} dapat berarti dua tanggal berbeda. Pilih hari atau bulan lebih dulu.",
+  "compact": "Baris {line} memiliki delapan digit. Pilih urutan input untuk membaca tanggal tanpa pemisah.",
+  "invalid": "Periksa baris {line}. Masukkan tanggal valid sesuai urutan yang dipilih tanpa waktu.",
+  "limit": "Gunakan maksimal 10.000 baris dan 200.000 karakter sekaligus.",
+  "count": "Tanggal dikonversi: {count}",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin tanggal",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "download": "Unduh TXT"
+}
