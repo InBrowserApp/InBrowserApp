@@ -1,6 +1,6 @@
 ## Comment exporter les données d’Apple Santé en CSV ?
 
-1. Sur votre iPhone, ouvrez Santé, touchez votre photo de profil ou vos initiales et choisissez **Exporter toutes les données de santé**. Enregistrez le fichier ZIP.
+1. Sur votre iPhone, ouvrez Santé, touchez votre photo de profil ou vos initiales et choisissez **Exporter toutes les données Santé**. Enregistrez le fichier ZIP.
 2. Décompressez l’archive et ouvrez `export.xml` dans le dossier obtenu. Laissez de côté `export_cda.xml` et les fichiers d’itinéraires.
 3. Consultez l’aperçu, puis téléchargez toutes les données ou un seul type, comme les pas (`StepCount`) ou la fréquence cardiaque (`HeartRate`). Pour un historique volumineux, gardez l’onglet ouvert pendant la lecture.
 

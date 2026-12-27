@@ -45,6 +45,7 @@ export default function AppleHealthToCsv({
     <div className="grid min-w-0 grid-cols-1 gap-4">
       <FileDropPicker
         name={name}
+        compactName
         labels={m}
         buttonRef={button}
         icon={Activity}
@@ -124,7 +125,7 @@ export default function AppleHealthToCsv({
                 </label>
               )}
               <p className="text-sm text-muted-foreground">{m.note}</p>
-              <div className="max-h-96 overflow-auto rounded-lg border">
+              <div key={type} className="max-h-96 overflow-auto rounded-lg border">
                 <table className="w-full table-fixed text-start text-sm">
                   <thead className="sticky top-0 bg-muted max-sm:sr-only">
                     <tr>

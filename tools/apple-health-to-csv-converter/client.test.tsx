@@ -98,9 +98,12 @@ test("exports all rows and removes stale results when replaced", async () => {
   await screen.findByText("82 count/min")
   fireEvent.click(screen.getByText(m.download))
   expect(vi.mocked(downloadBlob).mock.calls[0]![1]).toBe("apple-health.csv")
+  const viewport = () => screen.getByRole("table").parentElement!
+  viewport().scrollTop = 200
   fireEvent.change(screen.getByRole("combobox"), {
     target: { value: "HKQuantityTypeIdentifierStepCount" },
   })
+  expect(viewport().scrollTop).toBe(0)
   expect(container.querySelectorAll("tbody tr")).toHaveLength(2)
   fireEvent.click(screen.getByText(m.download))
   const [blob, name] = vi.mocked(downloadBlob).mock.calls[1]!

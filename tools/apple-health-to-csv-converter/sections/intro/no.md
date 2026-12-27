@@ -12,6 +12,6 @@ CSV-filen grupperer rader etter type og beholder opprinnelig rekkefølge innen h
 
 ## Hvorfor kan skrittsummen avvike fra Helse-appen?
 
-iPhone og Apple Watch kan registrere samme gåtur. Konvertereren beholder begge målingene uten å løse overlapp eller prioritere kilder. Filtrer etter kilde og kontroller intervallene før du summerer verdiene.
+iPhone og Apple Watch kan registrere samme gåtur. Konverteren beholder begge målingene uten å løse overlapp eller prioritere kilder. Filtrer etter kilde og kontroller intervallene før du summerer verdiene.
 
 UTF-8-CSV bruker komma og beskytter celler som ligner regnearkformler med en innledende apostrof. Importer datokolonner som tekst for å bevare opprinnelige forskyvninger. Bruk [CSV-redigereren](/no/tools/csv-editor/) for små utdrag eller [konverter CSV til Excel](/no/tools/csv-to-xlsx-converter/) for en arbeidsbok.
