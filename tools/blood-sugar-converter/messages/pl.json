@@ -1,0 +1,11 @@
+{
+  "hint": "Wpisz wynik poziomu cukru we krwi w dowolnym polu.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "error": "Wpisz liczbę od {min} do {max} {unit}.",
+  "copy": "Kopiuj wszystkie wartości",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "note": "Tylko dla glukozy. Sprawdź jednostkę na glukometrze lub w wyniku laboratoryjnym.",
+  "formatError": "Wpisz tylko liczbę, na przykład {example}."
+}

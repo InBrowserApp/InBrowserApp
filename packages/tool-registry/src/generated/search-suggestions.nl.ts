@@ -703,6 +703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blank-guitar-diagrams",
   },
   {
+    category: "science",
+    name: "Bloedsuiker omrekenen",
+    slug: "blood-sugar-converter",
+  },
+  {
     category: "developer",
     name: "Bluetooth LE-verkenner",
     slug: "bluetooth-le-explorer",

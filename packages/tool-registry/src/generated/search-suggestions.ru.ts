@@ -703,6 +703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blank-guitar-diagrams",
   },
   {
+    category: "science",
+    name: "Конвертер сахара в крови",
+    slug: "blood-sugar-converter",
+  },
+  {
     category: "developer",
     name: "Обозреватель Bluetooth LE",
     slug: "bluetooth-le-explorer",

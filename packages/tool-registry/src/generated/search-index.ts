@@ -18298,6 +18298,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "blood-sugar-converter",
+    category: "science",
+    secondaryCategories: ["math"],
+    icon: "droplets",
+    tags: [
+      "blood sugar converter",
+      "blood glucose",
+      "mg/dL to mmol/L",
+      "mmol/L to mg/dL",
+      "glucose meter",
+      "g/L",
+      "glucose concentration",
+    ],
+    locales: {
+      ar: {
+        name: "محول سكر الدم",
+        description:
+          "حوّل قراءات سكر الدم بين mg/dL وmmol/L وg/L. أدخل نتيجة جهاز القياس أو المختبر بأي وحدة وانسخ القيم الثلاث مع وحداتها.",
+      },
+      de: {
+        name: "Blutzucker umrechnen",
+        description:
+          "Blutzuckerwerte zwischen mg/dL, mmol/L und g/L umrechnen. Geben Sie einen Mess- oder Laborwert in einer beliebigen Einheit ein und kopieren Sie alle drei Werte mit Einheiten.",
+      },
+      en: {
+        name: "Blood Sugar Converter",
+        description:
+          "Convert blood glucose readings between mg/dL, mmol/L and g/L. Enter a meter or lab result in any unit and copy all three values with their units.",
+      },
+      es: {
+        name: "Convertidor de glucosa en sangre",
+        description:
+          "Convierte valores de glucosa en sangre entre mg/dL, mmol/L y g/L. Introduce un resultado del medidor o del laboratorio en cualquier unidad y copia los tres valores con sus unidades.",
+      },
+      fr: {
+        name: "Convertisseur de glycémie",
+        description:
+          "Convertissez les valeurs de glycémie entre mg/dL, mmol/L et g/L. Saisissez un résultat de lecteur ou de laboratoire dans une unité et copiez les trois valeurs avec leurs unités.",
+      },
+      he: {
+        name: "מחשבון להמרת סוכר בדם",
+        description:
+          "המרת ערכי גלוקוז בדם בין mg/dL, mmol/L ו-g/L. הזינו תוצאה ממד סוכר או ממעבדה בכל יחידה והעתיקו את שלושת הערכים עם היחידות.",
+      },
+      hi: {
+        name: "ब्लड शुगर कन्वर्टर",
+        description:
+          "रक्त ग्लूकोज़ की रीडिंग को mg/dL, mmol/L और g/L के बीच बदलें। मीटर या लैब का परिणाम किसी भी इकाई में दर्ज करें और तीनों मान उनकी इकाइयों सहित कॉपी करें।",
+      },
+      id: {
+        name: "Konversi gula darah",
+        description:
+          "Konversi hasil glukosa darah antara mg/dL, mmol/L, dan g/L. Masukkan hasil dari alat ukur atau laboratorium dan salin ketiga nilai beserta satuannya.",
+      },
+      it: {
+        name: "Convertitore glicemia",
+        description:
+          "Converti i valori della glicemia tra mg/dL, mmol/L e g/L. Inserisci un risultato del glucometro o di laboratorio in una qualsiasi unità e copia tutti e tre i valori con le rispettive unità.",
+      },
+      ja: {
+        name: "血糖値換算",
+        description:
+          "血糖値を mg/dL、mmol/L、g/L の間で換算します。血糖測定器や検査結果の数値を入力し、3つの値を単位付きでコピーできます。",
+      },
+      ko: {
+        name: "혈당 단위 변환기",
+        description:
+          "혈당 수치를 mg/dL, mmol/L, g/L 사이에서 변환합니다. 혈당 측정기나 검사 결과의 수치를 입력하고 세 값을 단위와 함께 복사하세요.",
+      },
+      ms: {
+        name: "Penukar gula dalam darah",
+        description:
+          "Tukar bacaan glukosa darah antara mg/dL, mmol/L dan g/L. Masukkan keputusan meter atau makmal dan salin ketiga-tiga nilai bersama unitnya.",
+      },
+      nl: {
+        name: "Bloedsuiker omrekenen",
+        description:
+          "Reken bloedglucosewaarden om tussen mg/dL, mmol/L en g/L. Voer een meter- of laboratoriumuitslag in een willekeurige eenheid in en kopieer alle drie de waarden met hun eenheden.",
+      },
+      no: {
+        name: "Blodsukkeromregner",
+        description:
+          "Regn om blodsukkerverdier mellom mg/dL, mmol/L og g/L. Skriv inn et resultat fra måler eller laboratorium i en valgfri enhet og kopier alle tre verdiene med enheter.",
+      },
+      pl: {
+        name: "Przelicznik cukru we krwi",
+        description:
+          "Przeliczaj wyniki glukozy we krwi między mg/dL, mmol/L i g/L. Wpisz wynik z glukometru lub laboratorium w dowolnej jednostce i skopiuj wszystkie trzy wartości z jednostkami.",
+      },
+      pt: {
+        name: "Conversor de glicemia",
+        description:
+          "Converta valores de glicemia entre mg/dL, mmol/L e g/L. Introduza um resultado do medidor ou do laboratório em qualquer unidade e copie os três valores com as respetivas unidades.",
+      },
+      ru: {
+        name: "Конвертер сахара в крови",
+        description:
+          "Переводите показатели глюкозы крови между mg/dL, mmol/L и g/L. Введите результат глюкометра или лаборатории в любой единице и скопируйте все три значения с единицами.",
+      },
+      sv: {
+        name: "Omvandla blodsocker",
+        description:
+          "Omvandla blodsockervärden mellan mg/dL, mmol/L och g/L. Ange ett värde från en mätare eller ett provsvar i valfri enhet och kopiera alla tre värden med enheter.",
+      },
+      th: {
+        name: "แปลงหน่วยน้ำตาลในเลือด",
+        description:
+          "แปลงค่าน้ำตาลในเลือดระหว่าง mg/dL, mmol/L และ g/L ป้อนค่าจากเครื่องตรวจหรือผลแล็บ แล้วคัดลอกทั้งสามค่าพร้อมหน่วย",
+      },
+      tr: {
+        name: "Kan Şekeri Çevirici",
+        description:
+          "Kan şekeri ölçümlerini mg/dL, mmol/L ve g/L arasında dönüştürün. Ölçüm cihazı veya laboratuvar sonucunu herhangi bir birimde girin ve üç değeri birimleriyle birlikte kopyalayın.",
+      },
+      vi: {
+        name: "Chuyển đổi đơn vị đường huyết",
+        description:
+          "Chuyển đổi chỉ số đường huyết giữa mg/dL, mmol/L và g/L. Nhập kết quả từ máy đo hoặc xét nghiệm và sao chép cả ba giá trị kèm đơn vị.",
+      },
+      "zh-CN": {
+        name: "血糖单位换算",
+        description:
+          "在 mg/dL、mmol/L 和 g/L 之间换算血糖值。输入血糖仪或实验室报告中的数值，复制带单位的三个结果。",
+      },
+      "zh-TW": {
+        name: "血糖單位換算",
+        description:
+          "在 mg/dL、mmol/L 和 g/L 之間換算血糖值。輸入血糖機或檢驗報告中的數值，複製附有單位的三個結果。",
+      },
+    },
+  },
+  {
     slug: "bluetooth-le-explorer",
     category: "developer",
     icon: "bluetooth",

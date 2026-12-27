@@ -1,0 +1,11 @@
+{
+  "hint": "Ange ditt blodsockervärde i valfritt fält.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "error": "Ange ett tal från {min} till {max} {unit}.",
+  "copy": "Kopiera alla värden",
+  "copied": "Kopierat",
+  "copyFailed": "Kunde inte kopiera",
+  "note": "Endast för glukos. Kontrollera enheten på din mätare eller ditt provsvar.",
+  "formatError": "Ange bara talet, till exempel {example}."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de glicemia",
+  "description": "Converta valores de glicemia entre mg/dL, mmol/L e g/L. Introduza um resultado do medidor ou do laboratório em qualquer unidade e copie os três valores com as respetivas unidades."
+}

@@ -703,6 +703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blank-guitar-diagrams",
   },
   {
+    category: "science",
+    name: "Convertitore glicemia",
+    slug: "blood-sugar-converter",
+  },
+  {
     category: "developer",
     name: "Esplora Bluetooth LE",
     slug: "bluetooth-le-explorer",

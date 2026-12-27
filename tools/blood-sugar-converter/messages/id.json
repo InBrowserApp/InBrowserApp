@@ -1,0 +1,11 @@
+{
+  "hint": "Masukkan nilai gula darah pada salah satu kolom.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "error": "Masukkan angka dari {min} hingga {max} {unit}.",
+  "copy": "Salin semua nilai",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin",
+  "note": "Hanya untuk glukosa. Periksa satuan pada alat ukur atau laporan laboratorium.",
+  "formatError": "Masukkan angkanya saja, misalnya {example}."
+}

@@ -1,0 +1,11 @@
+{
+  "hint": "Masukkan bacaan gula dalam darah dalam mana-mana ruang.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "error": "Masukkan nombor dari {min} hingga {max} {unit}.",
+  "copy": "Salin semua nilai",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin",
+  "note": "Untuk glukosa sahaja. Semak unit pada meter atau laporan makmal.",
+  "formatError": "Masukkan nombor sahaja, contohnya {example}."
+}

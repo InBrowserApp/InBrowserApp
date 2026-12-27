@@ -703,6 +703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "blank-guitar-diagrams",
   },
   {
+    category: "science",
+    name: "แปลงหน่วยน้ำตาลในเลือด",
+    slug: "blood-sugar-converter",
+  },
+  {
     category: "developer",
     name: "เครื่องมือสำรวจ Bluetooth LE",
     slug: "bluetooth-le-explorer",
