@@ -57,3 +57,13 @@ test("swaps original and target, toggles the diagram and copies a localized comp
   )
   expect(copy.mock.calls[0]![0]).toMatch(/70,70\s%/)
 })
+test("keeps width before height when copied into right-to-left text", async () => {
+  const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
+  render(<Tool lang="he" messages={m} />)
+  fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  await vi.waitFor(() =>
+    expect(copy).toHaveBeenCalledWith(
+      expect.stringContaining("\u2066197.55 × 279.39 mm · 7.78 × 11 in\u2069")
+    )
+  )
+})

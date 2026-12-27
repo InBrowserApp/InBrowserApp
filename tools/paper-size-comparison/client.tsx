@@ -69,16 +69,43 @@ export default function PaperSizeComparison({
   function dimensions([w, h]: Dimensions) {
     const pair = (unit: number) =>
       number.format(w / unit) + " × " + number.format(h / unit)
-    return pair(1) + " mm · " + pair(25.4) + " in"
+    return [pair(1) + " mm", pair(25.4) + " in"] as const
   }
+  const pageSize = dimensions(sizes[original]),
+    paperSize = dimensions(sizes[target]),
+    fittedSize = dimensions(scaled)
   const summary = [
-    [m.original, original + " · " + dimensions(sizes[original])],
-    [m.target, target + " · " + dimensions(sizes[target])],
+    [m.original, original + " · " + pageSize.join(" · ")],
+    [m.target, target + " · " + paperSize.join(" · ")],
     [m.scale, percent],
-    [m.scaled, dimensions(scaled)],
+    [m.scaled, fittedSize.join(" · ")],
   ]
-    .map(([label, value]) => label + " · " + value)
+    .map(
+      ([label, value]) =>
+        label +
+        " · " +
+        (lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value)
+    )
     .join("\n")
+  function measurement([mm, inches]: readonly [string, string]) {
+    return (
+      <bdi dir="ltr" className="text-sm tabular-nums">
+        <span className="inline-block">{mm}</span> ·{" "}
+        <span className="inline-block">{inches}</span>
+      </bdi>
+    )
+  }
+  function marker(key: keyof typeof line, label: string) {
+    return (
+      <span className="flex items-center gap-2">
+        <span
+          aria-hidden="true"
+          className={"w-6 shrink-0 border-t-2 " + line[key]}
+        />
+        <bdi>{label}</bdi>
+      </span>
+    )
+  }
   function picker(
     key: keyof typeof line,
     name: Paper,
@@ -87,13 +114,7 @@ export default function PaperSizeComparison({
     return (
       <div className="grid min-w-0 gap-1.5">
         <label className="grid min-w-0 gap-1.5 text-sm font-medium">
-          <span className="flex items-center gap-2">
-            <span
-              aria-hidden="true"
-              className={"w-6 shrink-0 border-t-2 " + line[key]}
-            />
-            {m[key]}
-          </span>
+          {marker(key, m[key])}
           <select
             value={name}
             onChange={(e) => change(e.target.value as Paper)}
@@ -104,9 +125,7 @@ export default function PaperSizeComparison({
             ))}
           </select>
         </label>
-        <bdi dir="ltr" className="text-sm tabular-nums">
-          {dimensions(sizes[name])}
-        </bdi>
+        {measurement(key === "original" ? pageSize : paperSize)}
       </div>
     )
   }
@@ -135,7 +154,7 @@ export default function PaperSizeComparison({
             <bdi dir="ltr">{percent}</bdi>
           </strong>
           <div className="text-sm">
-            {m.scaled} · <bdi dir="ltr">{dimensions(scaled)}</bdi>
+            {m.scaled} · {measurement(fittedSize)}
           </div>
         </div>
         <p className="text-sm text-muted-foreground">{m.hint}</p>
@@ -150,20 +169,8 @@ export default function PaperSizeComparison({
       </div>
       <div className="grid min-w-0 content-center gap-5 rounded-xl border bg-muted/30 p-4 sm:p-5">
         <div className="flex flex-wrap justify-center gap-x-5 gap-y-1 text-sm font-medium">
-          <span className="flex items-center gap-2">
-            <span
-              aria-hidden="true"
-              className={"w-6 border-t-2 " + line.original}
-            />
-            <bdi>{original}</bdi>
-          </span>
-          <span className="flex items-center gap-2">
-            <span
-              aria-hidden="true"
-              className={"w-6 border-t-2 " + line.target}
-            />
-            <bdi>{target}</bdi>
-          </span>
+          {marker("original", preview ? original + " · " + percent : original)}
+          {marker("target", target)}
         </div>
         <Overlay
           page={preview ? scaled : sizes[original]}
