@@ -84,7 +84,10 @@ export default function OpenChannelFlowCalculator({
   }
   const hints: Partial<Record<Field, string>> = {
     side: m.sideHint,
-    grade: m.gradeHint.replaceAll("{unit}", unit),
+    grade: m.gradeHint.replace(
+      /(\d+) \{unit\}/g,
+      "\u2066$1 " + unit + "\u2069"
+    ),
   }
   const output =
     result &&
