@@ -88,6 +88,10 @@ export default function DotsCalculator({
         },
       ]
     : []
+  const adjusted = result?.bound
+    ? m.adjusted.replace("{weight}", result.bound.toLocaleString(lang) + " kg")
+    : ""
+  const rounding = result && reverse ? m.round.replace("{unit}", units) : ""
   const copy = rows
     .map(
       ({ key, value }) =>
@@ -95,6 +99,8 @@ export default function DotsCalculator({
         " · " +
         (lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value)
     )
+    .concat(adjusted, rounding)
+    .filter(Boolean)
     .join("\n")
 
   function field(key: keyof Inputs) {
@@ -176,8 +182,7 @@ export default function DotsCalculator({
               <option>lb</option>
             </select>
           </label>
-          {field("body")}
-          <label className="grid min-w-0 content-start gap-2 text-sm font-medium">
+          <label className="grid min-w-0 gap-2 text-sm font-medium sm:col-span-2">
             {m.method}
             <select
               className={select}
@@ -189,13 +194,8 @@ export default function DotsCalculator({
               <option value="target">{m.target}</option>
             </select>
           </label>
-          <div className="grid min-w-0 gap-3 sm:col-span-2 sm:grid-cols-3">
-            {method === "lifts" ? (
-              lifts.map(field)
-            ) : (
-              <div className="sm:col-span-3">{field(method)}</div>
-            )}
-          </div>
+          {field("body")}
+          {method === "lifts" ? lifts.map(field) : field(method)}
         </div>
         <p className="text-sm text-muted-foreground">{m.hint}</p>
       </fieldset>
@@ -235,18 +235,13 @@ export default function DotsCalculator({
             </div>
           )}
         </dl>
-        {result?.bound && (
+        {adjusted && (
           <p role="status" className="text-sm">
-            {m.adjusted.replace(
-              "{weight}",
-              result.bound.toLocaleString(lang) + " kg"
-            )}
+            {adjusted}
           </p>
         )}
-        {result && reverse && (
-          <p className="text-sm text-muted-foreground">
-            {m.round.replace("{unit}", units)}
-          </p>
+        {rounding && (
+          <p className="text-sm text-muted-foreground">{rounding}</p>
         )}
       </section>
     </div>
