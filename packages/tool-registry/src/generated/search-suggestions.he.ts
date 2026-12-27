@@ -3548,6 +3548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "intel-hex-to-bin",
   },
   {
+    category: "finance",
+    name: "מחשבון יחס כיסוי ריבית",
+    slug: "interest-coverage-ratio-calculator",
+  },
+  {
     category: "pdf",
     name: "שילוב דפי PDF לסירוגין",
     slug: "interleave-pdf-pages",

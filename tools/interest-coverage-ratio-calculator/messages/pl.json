@@ -1,0 +1,22 @@
+{
+  "inputs": "Rachunek zysków i strat",
+  "ebit": "Zysk przed odsetkami i podatkiem (EBIT)",
+  "interest": "Koszty odsetkowe",
+  "target": "Docelowe pokrycie (×, opcjonalnie)",
+  "hint": "Użyj tego samego okresu, waluty i skali. Wpisz odsetki jako dodatni koszt, a stratę z minusem.",
+  "invalid": "Wpisz do 15 cyfr bez separatorów tysięcy.",
+  "positive": "Wpisz wartość większą od zera.",
+  "zero": "Bez kosztów odsetkowych wskaźnik jest niezdefiniowany.",
+  "results": "Pokrycie odsetek",
+  "ratio": "Wskaźnik pokrycia odsetek",
+  "required": "EBIT wymagany dla celu",
+  "surplus": "EBIT powyżej celu",
+  "shortfall": "Niedobór EBIT",
+  "met": "EBIT dokładnie osiąga cel.",
+  "empty": "Wpisz EBIT i koszty odsetkowe.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

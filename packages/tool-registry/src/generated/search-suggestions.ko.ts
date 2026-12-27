@@ -3548,6 +3548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "intel-hex-to-bin",
   },
   {
+    category: "finance",
+    name: "이자보상배율 계산기",
+    slug: "interest-coverage-ratio-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF 페이지 교차 결합",
     slug: "interleave-pdf-pages",

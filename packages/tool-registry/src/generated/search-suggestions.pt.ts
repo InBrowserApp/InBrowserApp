@@ -3548,6 +3548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "intel-hex-to-bin",
   },
   {
+    category: "finance",
+    name: "Calculadora de cobertura de juros",
+    slug: "interest-coverage-ratio-calculator",
+  },
+  {
     category: "pdf",
     name: "Intercalar páginas de PDF",
     slug: "interleave-pdf-pages",

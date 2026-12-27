@@ -3548,6 +3548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "intel-hex-to-bin",
   },
   {
+    category: "finance",
+    name: "Rentedekningsgrad-kalkulator",
+    slug: "interest-coverage-ratio-calculator",
+  },
+  {
     category: "pdf",
     name: "Flett PDF-sider annenhver gang",
     slug: "interleave-pdf-pages",

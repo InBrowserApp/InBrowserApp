@@ -3548,6 +3548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "intel-hex-to-bin",
   },
   {
+    category: "finance",
+    name: "Kalkulator Rasio Cakupan Bunga",
+    slug: "interest-coverage-ratio-calculator",
+  },
+  {
     category: "pdf",
     name: "Selang-seling Halaman PDF",
     slug: "interleave-pdf-pages",

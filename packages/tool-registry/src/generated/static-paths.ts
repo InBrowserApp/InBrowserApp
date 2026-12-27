@@ -65230,6 +65230,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "interest-coverage-ratio-calculator",
+    language: "ar",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "de",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "en",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "es",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "fr",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "he",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "hi",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "id",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "it",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "ja",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "ko",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "ms",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "nl",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "no",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "pl",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "pt",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "ru",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "sv",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "th",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "tr",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "vi",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "interleave-pdf-pages",
     language: "ar",
   },

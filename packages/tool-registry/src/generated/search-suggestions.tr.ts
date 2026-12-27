@@ -3548,6 +3548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "intel-hex-to-bin",
   },
   {
+    category: "finance",
+    name: "Faiz Karşılama Oranı Hesaplayıcı",
+    slug: "interest-coverage-ratio-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF Sayfalarını Sırayla Birleştirme",
     slug: "interleave-pdf-pages",

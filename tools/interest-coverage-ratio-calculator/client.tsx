@@ -4,13 +4,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import {
-  blank,
-  example,
-  calculate,
-  fields,
-  type Field,
-} from "./core/coverage"
+import { blank, example, calculate, fields, type Field } from "./core/coverage"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
@@ -36,8 +30,12 @@ export default function InterestCoverageCalculator({
   const copy =
     result && !errors.target
       ? [
-          ...fields.filter(k => input[k].trim()).map(k => m[k] + " · " + isolate(input[k].trim())),
-          ...metrics.flatMap(k => result[k] ? [m[k] + " · " + isolate(result[k])] : []),
+          ...fields
+            .filter((k) => input[k].trim())
+            .map((k) => m[k] + " · " + isolate(input[k].trim())),
+          ...metrics.flatMap((k) =>
+            result[k] ? [m[k] + " · " + isolate(result[k])] : []
+          ),
           ...(result.met ? [m.met] : []),
         ].join("\n")
       : ""
@@ -115,15 +113,34 @@ export default function InterestCoverageCalculator({
         <div role="status" className="grid gap-3 tabular-nums">
           {result ? (
             <>
-              {metrics.map(k => result[k] && (
-                <div className={bar + " border-t pt-3"} key={k}>
-                  <span className="text-sm font-medium">{m[k]}</span>
-                  <bdi dir="ltr" className={k === "ratio" ? "text-2xl font-semibold" : "text-lg font-medium"}>{result[k]}</bdi>
-                </div>
-              ))}
+              {metrics.map(
+                (k) =>
+                  result[k] && (
+                    <div className={bar + " border-t pt-3"} key={k}>
+                      <span className="text-sm font-medium">{m[k]}</span>
+                      <bdi
+                        dir="ltr"
+                        className={
+                          k === "ratio"
+                            ? "text-2xl font-semibold"
+                            : "text-lg font-medium"
+                        }
+                      >
+                        {result[k]}
+                      </bdi>
+                    </div>
+                  )
+              )}
               {result.met && <p>{m.met}</p>}
             </>
-          ) : !errors.ebit && !errors.interest && <p className="text-sm text-muted-foreground">{m.empty}</p>}
+          ) : errors.ebit || errors.interest ? (
+            <div className={bar + " border-t pt-3"}>
+              <span className="text-sm font-medium">{m.ratio}</span>
+              <span>—</span>
+            </div>
+          ) : (
+            <p className="text-sm text-muted-foreground">{m.empty}</p>
+          )}
         </div>
       </section>
     </div>
