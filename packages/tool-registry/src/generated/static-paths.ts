@@ -65874,6 +65874,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-key-sorter",
+    language: "ar",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "de",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "en",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "es",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "fr",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "he",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "hi",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "id",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "it",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "ja",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "ko",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "ms",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "nl",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "no",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "pl",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "pt",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "ru",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "sv",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "th",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "tr",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "vi",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-key-sorter",
+    language: "zh-TW",
+  },
+  {
     slug: "json-ld-generator",
     language: "ar",
   },

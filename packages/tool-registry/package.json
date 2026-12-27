@@ -723,6 +723,7 @@
     "@tool/json-flattener": "workspace:*",
     "@tool/json-formatter": "workspace:*",
     "@tool/json-jsonl-converter": "workspace:*",
+    "@tool/json-key-sorter": "workspace:*",
     "@tool/json-ld-generator": "workspace:*",
     "@tool/json-patch-applier": "workspace:*",
     "@tool/json-redactor": "workspace:*",

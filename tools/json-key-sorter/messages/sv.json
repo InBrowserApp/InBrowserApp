@@ -1,0 +1,19 @@
+{
+  "input": "JSON-indata",
+  "output": "Sorterad JSON",
+  "ascending": "Stigande",
+  "descending": "Fallande",
+  "hint": "Sorterar nycklar i varje objekt. Arrayelementen behåller sin ursprungliga ordning.",
+  "openFile": "Öppna fil",
+  "reading": "Läser fil…",
+  "fileError": "Filen kunde inte läsas. Välj en JSON-fil i UTF-8.",
+  "large": "Använd högst 1 MiB JSON, 50 000 värden och 64 nästlingsnivåer. Formaterade utdata får vara högst 2 MiB.",
+  "duplicate": "Två nycklar i samma objekt har samma namn. Byt namn på eller ta bort en före sortering.",
+  "invalid": "Kontrollera JSON-syntaxen. Använd dubbla citattecken, inga kommentarer och inga avslutande kommatecken.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "download": "Ladda ner JSON",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

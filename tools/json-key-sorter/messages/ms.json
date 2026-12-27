@@ -1,0 +1,19 @@
+{
+  "input": "JSON input",
+  "output": "JSON yang diisih",
+  "ascending": "Menaik",
+  "descending": "Menurun",
+  "hint": "Mengisih kunci dalam setiap objek. Unsur tatasusunan kekal dalam susunan asal.",
+  "openFile": "Buka fail",
+  "reading": "Sedang membaca fail…",
+  "fileError": "Fail tidak dapat dibaca. Pilih fail JSON UTF-8.",
+  "large": "Gunakan JSON sehingga 1 MiB, 50,000 nilai dan 64 aras sarang. Output berformat mesti muat dalam 2 MiB.",
+  "duplicate": "Dua kunci dalam objek yang sama mempunyai nama yang sama. Namakan semula atau buang salah satu sebelum mengisih.",
+  "invalid": "Semak sintaks JSON. Gunakan tanda petikan berganda, tanpa ulasan dan koma di hujung.",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "download": "Muat turun JSON",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

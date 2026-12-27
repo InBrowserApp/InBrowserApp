@@ -1,0 +1,4 @@
+{
+  "name": "Ordina chiavi JSON",
+  "description": "Ordina alfabeticamente le chiavi JSON negli oggetti annidati, anche negli array. Mantieni l’ordine degli array e i numeri grandi. Copia o scarica il JSON ordinato localmente."
+}

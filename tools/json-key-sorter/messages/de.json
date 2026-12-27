@@ -1,0 +1,19 @@
+{
+  "input": "JSON-Eingabe",
+  "output": "Sortiertes JSON",
+  "ascending": "Aufsteigend",
+  "descending": "Absteigend",
+  "hint": "Sortiert Schlüssel in jedem Objekt. Array-Elemente behalten ihre ursprüngliche Reihenfolge.",
+  "openFile": "Datei öffnen",
+  "reading": "Datei wird gelesen…",
+  "fileError": "Datei konnte nicht gelesen werden. Wähle eine UTF-8-JSON-Datei.",
+  "large": "Verwende höchstens 1 MiB JSON, 50.000 Werte und 64 Verschachtelungsebenen. Die formatierte Ausgabe darf höchstens 2 MiB groß sein.",
+  "duplicate": "Zwei Schlüssel im selben Objekt haben denselben Namen. Benenne einen um oder entferne ihn vor dem Sortieren.",
+  "invalid": "Prüfe die JSON-Syntax. Verwende doppelte Anführungszeichen, keine Kommentare und keine abschließenden Kommas.",
+  "example": "Beispiel laden",
+  "clear": "Löschen",
+  "download": "JSON herunterladen",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

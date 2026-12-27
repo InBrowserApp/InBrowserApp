@@ -3583,6 +3583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "json-jsonl-converter",
   },
   {
+    category: "json",
+    name: "JSON 키 정렬기",
+    slug: "json-key-sorter",
+  },
+  {
     category: "web",
     name: "JSON-LD 구조화된 데이터 생성기",
     slug: "json-ld-generator",

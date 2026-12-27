@@ -1,0 +1,4 @@
+{
+  "name": "Sắp xếp khóa JSON",
+  "description": "Sắp xếp khóa JSON theo thứ tự chữ cái trong các đối tượng lồng nhau, kể cả đối tượng trong mảng. Giữ nguyên thứ tự mảng và số lớn, rồi sao chép hoặc tải JSON đã sắp xếp trên thiết bị."
+}

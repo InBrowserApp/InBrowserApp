@@ -1,0 +1,19 @@
+{
+  "input": "JSON di input",
+  "output": "JSON ordinato",
+  "ascending": "Crescente",
+  "descending": "Decrescente",
+  "hint": "Ordina le chiavi di ogni oggetto. Gli elementi degli array mantengono l’ordine originale.",
+  "openFile": "Apri file",
+  "reading": "Lettura file…",
+  "fileError": "Impossibile leggere il file. Scegli un file JSON UTF-8.",
+  "large": "Usa fino a 1 MiB di JSON, 50.000 valori e 64 livelli di annidamento. L’output formattato deve rientrare in 2 MiB.",
+  "duplicate": "Due chiavi nello stesso oggetto hanno lo stesso nome. Rinomina o rimuovine una prima di ordinare.",
+  "invalid": "Controlla la sintassi JSON. Usa virgolette doppie, senza commenti né virgole finali.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "download": "Scarica JSON",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

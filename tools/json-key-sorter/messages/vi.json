@@ -1,0 +1,19 @@
+{
+  "input": "JSON đầu vào",
+  "output": "JSON đã sắp xếp",
+  "ascending": "Tăng dần",
+  "descending": "Giảm dần",
+  "hint": "Sắp xếp khóa trong mọi đối tượng. Các phần tử mảng giữ nguyên thứ tự ban đầu.",
+  "openFile": "Mở tệp",
+  "reading": "Đang đọc tệp…",
+  "fileError": "Không thể đọc tệp. Hãy chọn tệp JSON UTF-8.",
+  "large": "Giới hạn JSON 1 MiB, 50.000 giá trị và 64 cấp lồng nhau. Đầu ra đã định dạng phải nằm trong 2 MiB.",
+  "duplicate": "Hai khóa trong cùng một đối tượng có cùng tên. Hãy đổi tên hoặc xóa một khóa trước khi sắp xếp.",
+  "invalid": "Kiểm tra cú pháp JSON. Dùng dấu ngoặc kép, không dùng chú thích hoặc dấu phẩy cuối.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "download": "Tải JSON",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Trier les clés JSON",
+  "description": "Triez les clés JSON par ordre alphabétique dans les objets imbriqués, y compris dans les tableaux. Conservez l’ordre des tableaux et les grands nombres. Copiez ou téléchargez le JSON trié localement."
+}

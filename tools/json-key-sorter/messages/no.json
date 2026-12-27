@@ -1,0 +1,19 @@
+{
+  "input": "JSON-inndata",
+  "output": "Sortert JSON",
+  "ascending": "Stigende",
+  "descending": "Synkende",
+  "hint": "Sorterer nøkler i hvert objekt. Arrayelementene beholder sin opprinnelige rekkefølge.",
+  "openFile": "Åpne fil",
+  "reading": "Leser fil…",
+  "fileError": "Kunne ikke lese filen. Velg en JSON-fil i UTF-8.",
+  "large": "Bruk høyst 1 MiB JSON, 50 000 verdier og 64 nestingsnivåer. Formatert utdata må være høyst 2 MiB.",
+  "duplicate": "To nøkler i samme objekt har samme navn. Gi én nytt navn eller fjern den før sortering.",
+  "invalid": "Kontroller JSON-syntaksen. Bruk doble anførselstegn, ingen kommentarer og ingen avsluttende kommaer.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "download": "Last ned JSON",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

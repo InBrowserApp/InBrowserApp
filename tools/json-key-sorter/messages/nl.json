@@ -1,0 +1,19 @@
+{
+  "input": "JSON-invoer",
+  "output": "Gesorteerde JSON",
+  "ascending": "Oplopend",
+  "descending": "Aflopend",
+  "hint": "Sorteert sleutels in elk object. Array-elementen behouden hun oorspronkelijke volgorde.",
+  "openFile": "Bestand openen",
+  "reading": "Bestand lezen…",
+  "fileError": "Bestand kon niet worden gelezen. Kies een UTF-8 JSON-bestand.",
+  "large": "Gebruik maximaal 1 MiB JSON, 50.000 waarden en 64 nestniveaus. De opgemaakte uitvoer mag maximaal 2 MiB zijn.",
+  "duplicate": "Twee sleutels in hetzelfde object hebben dezelfde naam. Hernoem of verwijder er één vóór het sorteren.",
+  "invalid": "Controleer de JSON-syntaxis. Gebruik dubbele aanhalingstekens, geen opmerkingen en geen afsluitende komma’s.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "download": "JSON downloaden",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}
