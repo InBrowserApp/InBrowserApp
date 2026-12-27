@@ -1,0 +1,4 @@
+{
+  "name": "FOV-Rechner für Spiele",
+  "description": "Rechne das horizontale und vertikale Sichtfeld (FOV) für jedes Seitenverhältnis um oder berechne das Simracing-FOV aus der Größe eines flachen Monitors und dem Sitzabstand."
+}

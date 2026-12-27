@@ -1,0 +1,20 @@
+{
+  "source": "Dane wejściowe",
+  "horizontal": "Poziome FOV",
+  "vertical": "Pionowe FOV",
+  "monitor": "Rozmiar ekranu i odległość",
+  "angle": "Pole widzenia",
+  "diagonal": "Przekątna ekranu (cale)",
+  "distance": "Odległość oczu od ekranu",
+  "unit": "Jednostka odległości",
+  "ratio": "Proporcje obrazu lub rozdzielczość",
+  "width": "Szerokość",
+  "height": "Wysokość",
+  "reset": "Resetuj",
+  "angleError": "Podaj kąt większy niż 0° i mniejszy niż 180°.",
+  "lengthError": "Podaj wartość większą od zera.",
+  "ratioError": "Podaj szerokość i wysokość jako dodatnie liczby całkowite.",
+  "empty": "Uzupełnij pola, aby zobaczyć oba kąty.",
+  "hint": "Sprawdź, którego kąta używa gra. W przypadku monitora ultrapanoramicznego podaj rzeczywistą rozdzielczość.",
+  "screenHint": "Zmierz odległość w linii prostej od oczu do środka jednego płaskiego ekranu."
+}

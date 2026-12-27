@@ -1,0 +1,20 @@
+{
+  "source": "Ta utgangspunkt i",
+  "horizontal": "Horisontal FOV",
+  "vertical": "Vertikal FOV",
+  "monitor": "Skjermstørrelse og avstand",
+  "angle": "Synsfelt",
+  "diagonal": "Skjermdiagonal (tommer)",
+  "distance": "Avstand fra øyne til skjerm",
+  "unit": "Avstandsenhet",
+  "ratio": "Sideforhold eller oppløsning",
+  "width": "Bredde",
+  "height": "Høyde",
+  "reset": "Tilbakestill",
+  "angleError": "Oppgi en vinkel større enn 0° og mindre enn 180°.",
+  "lengthError": "Oppgi et mål større enn null.",
+  "ratioError": "Bruk positive heltall for bredde og høyde.",
+  "empty": "Fyll ut feltene for å se begge vinklene.",
+  "hint": "Sjekk hvilken vinkel spillet bruker. Oppgi faktisk oppløsning for en ultrabred skjerm.",
+  "screenHint": "Mål i rett linje fra øynene til midten av én flat skjerm."
+}

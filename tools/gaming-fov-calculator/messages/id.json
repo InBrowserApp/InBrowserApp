@@ -1,0 +1,20 @@
+{
+  "source": "Mulai dari",
+  "horizontal": "FOV horizontal",
+  "vertical": "FOV vertikal",
+  "monitor": "Ukuran layar dan jarak",
+  "angle": "Sudut pandang",
+  "diagonal": "Diagonal layar (inci)",
+  "distance": "Jarak mata ke layar",
+  "unit": "Satuan jarak",
+  "ratio": "Rasio aspek atau resolusi",
+  "width": "Lebar",
+  "height": "Tinggi",
+  "reset": "Atur ulang",
+  "angleError": "Masukkan sudut lebih dari 0° dan kurang dari 180°.",
+  "lengthError": "Masukkan ukuran lebih dari nol.",
+  "ratioError": "Gunakan bilangan bulat positif untuk lebar dan tinggi.",
+  "empty": "Lengkapi isian untuk melihat kedua sudut.",
+  "hint": "Periksa sudut yang digunakan game Anda. Untuk layar ultrawide, masukkan resolusi sebenarnya.",
+  "screenHint": "Ukur jarak lurus dari mata ke tengah satu layar datar."
+}

@@ -1,0 +1,20 @@
+{
+  "source": "Utgå från",
+  "horizontal": "Horisontell FOV",
+  "vertical": "Vertikal FOV",
+  "monitor": "Skärmstorlek och avstånd",
+  "angle": "Synfält",
+  "diagonal": "Skärmens diagonal (tum)",
+  "distance": "Avstånd från ögon till skärm",
+  "unit": "Avståndsenhet",
+  "ratio": "Bildförhållande eller upplösning",
+  "width": "Bredd",
+  "height": "Höjd",
+  "reset": "Återställ",
+  "angleError": "Ange en vinkel större än 0° och mindre än 180°.",
+  "lengthError": "Ange ett mått större än noll.",
+  "ratioError": "Använd positiva heltal för bredd och höjd.",
+  "empty": "Fyll i fälten för att se båda vinklarna.",
+  "hint": "Kontrollera vilken vinkel spelet använder. Ange den faktiska upplösningen för en ultrabred skärm.",
+  "screenHint": "Mät i en rak linje från ögonen till mitten av en enda platt skärm."
+}

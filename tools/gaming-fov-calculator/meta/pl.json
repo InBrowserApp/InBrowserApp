@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator FOV do gier",
+  "description": "Przelicz poziome i pionowe pole widzenia dla dowolnych proporcji obrazu lub oblicz FOV do simracingu na podstawie rozmiaru płaskiego monitora i odległości od ekranu."
+}

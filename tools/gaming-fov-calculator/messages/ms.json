@@ -1,0 +1,20 @@
+{
+  "source": "Mulakan dengan",
+  "horizontal": "FOV mendatar",
+  "vertical": "FOV menegak",
+  "monitor": "Saiz skrin dan jarak",
+  "angle": "Medan penglihatan",
+  "diagonal": "Pepenjuru skrin (inci)",
+  "distance": "Jarak mata ke skrin",
+  "unit": "Unit jarak",
+  "ratio": "Nisbah aspek atau resolusi",
+  "width": "Lebar",
+  "height": "Tinggi",
+  "reset": "Tetapkan semula",
+  "angleError": "Masukkan sudut lebih daripada 0° dan kurang daripada 180°.",
+  "lengthError": "Masukkan ukuran lebih daripada sifar.",
+  "ratioError": "Gunakan nombor bulat positif untuk lebar dan tinggi.",
+  "empty": "Lengkapkan maklumat untuk melihat kedua-dua sudut.",
+  "hint": "Semak sudut yang digunakan dalam permainan anda. Untuk skrin ultralebar, masukkan resolusi sebenar.",
+  "screenHint": "Ukur jarak lurus dari mata ke tengah satu skrin rata."
+}

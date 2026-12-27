@@ -1,0 +1,20 @@
+{
+  "source": "Uitgangspunt",
+  "horizontal": "Horizontale FOV",
+  "vertical": "Verticale FOV",
+  "monitor": "Schermgrootte en afstand",
+  "angle": "Gezichtsveld",
+  "diagonal": "Schermdiagonaal (inch)",
+  "distance": "Afstand van ogen tot scherm",
+  "unit": "Afstandseenheid",
+  "ratio": "Beeldverhouding of resolutie",
+  "width": "Breedte",
+  "height": "Hoogte",
+  "reset": "Herstellen",
+  "angleError": "Vul een hoek groter dan 0° en kleiner dan 180° in.",
+  "lengthError": "Vul een maat groter dan nul in.",
+  "ratioError": "Gebruik positieve gehele getallen voor de breedte en hoogte.",
+  "empty": "Vul de velden in om beide hoeken te zien.",
+  "hint": "Controleer welke hoek je game gebruikt. Vul voor een ultrawide scherm de werkelijke resolutie in.",
+  "screenHint": "Meet in een rechte lijn van je ogen tot het midden van één plat scherm."
+}

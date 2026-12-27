@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "games",
+    name: "حاسبة مجال الرؤية للألعاب (FOV)",
+    slug: "gaming-fov-calculator",
+  },
+  {
     category: "diagram",
     name: "إنشاء مخطط جانت",
     slug: "gantt-chart-maker",

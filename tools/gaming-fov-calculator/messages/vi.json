@@ -1,0 +1,20 @@
+{
+  "source": "Dữ liệu ban đầu",
+  "horizontal": "FOV ngang",
+  "vertical": "FOV dọc",
+  "monitor": "Màn hình và khoảng cách",
+  "angle": "Góc nhìn",
+  "diagonal": "Đường chéo màn hình (inch)",
+  "distance": "Khoảng cách từ mắt đến màn hình",
+  "unit": "Đơn vị khoảng cách",
+  "ratio": "Tỷ lệ khung hình hoặc độ phân giải",
+  "width": "Chiều rộng",
+  "height": "Chiều cao",
+  "reset": "Đặt lại",
+  "angleError": "Nhập góc lớn hơn 0° và nhỏ hơn 180°.",
+  "lengthError": "Nhập số đo lớn hơn 0.",
+  "ratioError": "Nhập số nguyên dương cho chiều rộng và chiều cao.",
+  "empty": "Điền đủ thông tin để xem cả hai góc.",
+  "hint": "Kiểm tra xem game dùng góc nào. Với màn hình siêu rộng, hãy nhập độ phân giải thực tế.",
+  "screenHint": "Đo theo đường thẳng từ mắt đến tâm của một màn hình phẳng duy nhất."
+}

@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "games",
+    name: "Calculadora de FOV para jogos",
+    slug: "gaming-fov-calculator",
+  },
+  {
     category: "diagram",
     name: "Criador de gráfico de Gantt",
     slug: "gantt-chart-maker",

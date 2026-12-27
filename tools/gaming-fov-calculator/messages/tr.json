@@ -1,0 +1,20 @@
+{
+  "source": "Başlangıç değeri",
+  "horizontal": "Yatay FOV",
+  "vertical": "Dikey FOV",
+  "monitor": "Ekran boyutu ve mesafe",
+  "angle": "Görüş açısı",
+  "diagonal": "Ekran köşegeni (inç)",
+  "distance": "Göz ile ekran arası mesafe",
+  "unit": "Mesafe birimi",
+  "ratio": "En boy oranı veya çözünürlük",
+  "width": "Genişlik",
+  "height": "Yükseklik",
+  "reset": "Sıfırla",
+  "angleError": "0° ile 180° arasında, bu değerler hariç bir açı girin.",
+  "lengthError": "Sıfırdan büyük bir ölçü girin.",
+  "ratioError": "Genişlik ve yükseklik için pozitif tam sayılar girin.",
+  "empty": "İki açıyı da görmek için alanları doldurun.",
+  "hint": "Oyununuzun hangi açıyı kullandığını kontrol edin. Ultra geniş ekranlarda gerçek çözünürlüğü girin.",
+  "screenHint": "Gözlerinizden tek bir düz ekranın merkezine kadar olan mesafeyi düz bir çizgi boyunca ölçün."
+}

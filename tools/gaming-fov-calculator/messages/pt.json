@@ -1,0 +1,20 @@
+{
+  "source": "Calcular a partir de",
+  "horizontal": "FOV horizontal",
+  "vertical": "FOV vertical",
+  "monitor": "Tamanho e distância",
+  "angle": "Campo de visão",
+  "diagonal": "Diagonal da tela (polegadas)",
+  "distance": "Distância dos olhos à tela",
+  "unit": "Unidade de distância",
+  "ratio": "Proporção da tela ou resolução",
+  "width": "Largura",
+  "height": "Altura",
+  "reset": "Redefinir",
+  "angleError": "Digite um ângulo maior que 0° e menor que 180°.",
+  "lengthError": "Digite uma medida maior que zero.",
+  "ratioError": "Use números inteiros positivos para a largura e a altura.",
+  "empty": "Preencha os campos para ver os dois ângulos.",
+  "hint": "Confira qual ângulo o jogo usa. Para uma tela ultrawide, informe a resolução real.",
+  "screenHint": "Meça em linha reta dos olhos ao centro de uma única tela plana."
+}
