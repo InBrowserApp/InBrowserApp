@@ -1,0 +1,4 @@
+{
+  "name": "Exportar revisiones de Word a CSV",
+  "description": "Extrae las revisiones del control de cambios de Word. Filtra el texto insertado, eliminado o movido por autor y descarga un CSV sin subir el archivo DOCX."
+}
