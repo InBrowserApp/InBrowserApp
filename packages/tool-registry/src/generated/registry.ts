@@ -175102,6 +175102,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["ssh-key-generator"],
   },
   {
+    slug: "stableford-calculator",
+    category: "games",
+    icon: "goal",
+    tags: [
+      "golf",
+      "Stableford points",
+      "golf scorecard",
+      "net score",
+      "playing handicap",
+      "stroke index",
+      "9 holes",
+      "18 holes",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ستابلفورد",
+        description:
+          "احسب نقاط ستابلفورد في 9 أو 18 حفرة. أدخل هانديكاب اللعب ونتائج الغولف لمعرفة الضربات لكل حفرة والنتائج الصافية ومجموع النقاط.",
+      },
+      de: {
+        name: "Stableford-Rechner",
+        description:
+          "Berechne Stableford-Punkte für 9 oder 18 Löcher. Gib Spielhandicap und Golfergebnisse ein und sieh Vorgabeschläge je Loch, Nettoergebnisse und die laufende Punktesumme.",
+      },
+      en: {
+        name: "Stableford Calculator",
+        description:
+          "Calculate Stableford points for 9 or 18 holes. Enter your playing handicap and golf scores to see strokes per hole, net scores and a running points total.",
+      },
+      es: {
+        name: "Calculadora Stableford",
+        description:
+          "Calcula puntos Stableford para 9 o 18 hoyos. Introduce tu hándicap de juego y tus resultados para ver los golpes por hoyo, los resultados netos y el total de puntos.",
+      },
+      fr: {
+        name: "Calculateur Stableford",
+        description:
+          "Calculez vos points Stableford sur 9 ou 18 trous. Saisissez votre handicap de jeu et vos scores pour voir les coups par trou, les scores nets et le total de points.",
+      },
+      he: {
+        name: "מחשבון סטייבלפורד",
+        description:
+          "חשבו נקודות סטייבלפורד עבור 9 או 18 גומות. הזינו את ההנדיקאפ למשחק ואת תוצאות הגולף כדי לראות חבטות לכל גומה, תוצאות נטו וסכום נקודות מצטבר.",
+      },
+      hi: {
+        name: "स्टेबलफोर्ड कैलकुलेटर",
+        description:
+          "9 या 18 होल के स्टेबलफोर्ड अंक निकालें। प्लेइंग हैंडीकैप और गोल्फ स्कोर दर्ज करके हर होल के हैंडीकैप स्ट्रोक, नेट स्कोर और कुल अंक देखें।",
+      },
+      id: {
+        name: "Kalkulator Stableford",
+        description:
+          "Hitung poin Stableford untuk 9 atau 18 hole. Masukkan handicap bermain dan skor golf untuk melihat pukulan handicap per hole, skor neto, dan total poin.",
+      },
+      it: {
+        name: "Calcolatore Stableford",
+        description:
+          "Calcola i punti Stableford per 9 o 18 buche. Inserisci handicap di gioco e risultati per vedere i colpi per buca, gli score netti e il totale progressivo dei punti.",
+      },
+      ja: {
+        name: "ステーブルフォード計算機",
+        description:
+          "9ホールまたは18ホールのステーブルフォードポイントを計算します。プレーイングハンディキャップと打数を入力すると、各ホールのハンディキャップ打数、ネットスコア、累計ポイントを確認できます。",
+      },
+      ko: {
+        name: "스테이블포드 계산기",
+        description:
+          "9홀 또는 18홀의 스테이블포드 점수를 계산합니다. 플레이 핸디캡과 타수를 입력하면 홀별 핸디캡 타수, 네트 스코어와 누적 점수를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Stableford",
+        description:
+          "Kira mata Stableford untuk 9 atau 18 lubang. Masukkan handicap permainan dan skor golf untuk melihat pukulan setiap lubang, skor bersih dan jumlah mata terkumpul.",
+      },
+      nl: {
+        name: "Stablefordcalculator",
+        description:
+          "Bereken Stablefordpunten voor 9 of 18 holes. Vul je playing handicap en golfscores in en bekijk slagen per hole, nettoscores en het lopende puntentotaal.",
+      },
+      no: {
+        name: "Stablefordkalkulator",
+        description:
+          "Beregn Stablefordpoeng for 9 eller 18 hull. Oppgi spillehandicap og golfresultater for å se slag per hull, nettoresultater og løpende poengsum.",
+      },
+      pl: {
+        name: "Kalkulator Stableford",
+        description:
+          "Oblicz punkty Stableford na 9 lub 18 dołkach. Wpisz handicap gry i wyniki golfa, aby zobaczyć uderzenia na dołek, wyniki netto i sumę punktów.",
+      },
+      pt: {
+        name: "Calculadora Stableford",
+        description:
+          "Calcule pontos Stableford para 9 ou 18 buracos. Introduza o handicap de jogo e os resultados para ver as pancadas por buraco, os resultados líquidos e o total de pontos.",
+      },
+      ru: {
+        name: "Калькулятор Стейблфорда",
+        description:
+          "Рассчитайте очки Стейблфорда за 9 или 18 лунок. Введите игровой гандикап и результаты, чтобы увидеть удары по лункам, чистый счёт и сумму очков.",
+      },
+      sv: {
+        name: "Stablefordräknare",
+        description:
+          "Beräkna Stablefordpoäng för 9 eller 18 hål. Ange spelhandicap och golfresultat för att se slag per hål, nettoresultat och löpande poängsumma.",
+      },
+      th: {
+        name: "เครื่องคำนวณคะแนน Stableford",
+        description:
+          "คำนวณคะแนน Stableford สำหรับ 9 หรือ 18 หลุม ป้อนแฮนดิแคปที่ใช้เล่นและจำนวนสโตรกเพื่อดูสโตรกแฮนดิแคป คะแนนเน็ต และคะแนนสะสม",
+      },
+      tr: {
+        name: "Stableford Hesaplayıcı",
+        description:
+          "9 veya 18 çukur için Stableford puanlarını hesaplayın. Oyun handikapınızı ve golf skorlarınızı girerek çukur başına vuruşları, net skorları ve toplam puanı görün.",
+      },
+      vi: {
+        name: "Máy tính điểm Stableford",
+        description:
+          "Tính điểm Stableford cho 9 hoặc 18 hố. Nhập handicap thi đấu và số gậy để xem số gậy được chấp theo hố, điểm net và tổng điểm.",
+      },
+      "zh-CN": {
+        name: "高尔夫定分式计分器（Stableford）",
+        description:
+          "按 Stableford 规则计算 9 洞或 18 洞高尔夫积分。输入比赛差点和每洞实际杆数，查看逐洞让杆、净杆和累计积分。",
+      },
+      "zh-TW": {
+        name: "高爾夫 Stableford 計分器",
+        description:
+          "依 Stableford 規則計算 9 洞或 18 洞高爾夫積分。輸入比賽差點和每洞實際桿數，查看各洞讓桿、淨桿和累計積分。",
+      },
+    },
+    relatedTools: [
+      "online-scoreboard",
+      "tournament-bracket-scheduler",
+      "random-team-generator",
+    ],
+  },
+  {
     slug: "staff-paper-generator",
     category: "music",
     secondaryCategories: ["pdf"],
@@ -382364,6 +382501,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["public-key-inspection"],
     relatedTools: ["ssh-key-generator"],
+  },
+  "stableford-calculator": {
+    slug: "stableford-calculator",
+    category: "games",
+    icon: "goal",
+    tags: [
+      "golf",
+      "Stableford points",
+      "golf scorecard",
+      "net score",
+      "playing handicap",
+      "stroke index",
+      "9 holes",
+      "18 holes",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ستابلفورد",
+        description:
+          "احسب نقاط ستابلفورد في 9 أو 18 حفرة. أدخل هانديكاب اللعب ونتائج الغولف لمعرفة الضربات لكل حفرة والنتائج الصافية ومجموع النقاط.",
+      },
+      de: {
+        name: "Stableford-Rechner",
+        description:
+          "Berechne Stableford-Punkte für 9 oder 18 Löcher. Gib Spielhandicap und Golfergebnisse ein und sieh Vorgabeschläge je Loch, Nettoergebnisse und die laufende Punktesumme.",
+      },
+      en: {
+        name: "Stableford Calculator",
+        description:
+          "Calculate Stableford points for 9 or 18 holes. Enter your playing handicap and golf scores to see strokes per hole, net scores and a running points total.",
+      },
+      es: {
+        name: "Calculadora Stableford",
+        description:
+          "Calcula puntos Stableford para 9 o 18 hoyos. Introduce tu hándicap de juego y tus resultados para ver los golpes por hoyo, los resultados netos y el total de puntos.",
+      },
+      fr: {
+        name: "Calculateur Stableford",
+        description:
+          "Calculez vos points Stableford sur 9 ou 18 trous. Saisissez votre handicap de jeu et vos scores pour voir les coups par trou, les scores nets et le total de points.",
+      },
+      he: {
+        name: "מחשבון סטייבלפורד",
+        description:
+          "חשבו נקודות סטייבלפורד עבור 9 או 18 גומות. הזינו את ההנדיקאפ למשחק ואת תוצאות הגולף כדי לראות חבטות לכל גומה, תוצאות נטו וסכום נקודות מצטבר.",
+      },
+      hi: {
+        name: "स्टेबलफोर्ड कैलकुलेटर",
+        description:
+          "9 या 18 होल के स्टेबलफोर्ड अंक निकालें। प्लेइंग हैंडीकैप और गोल्फ स्कोर दर्ज करके हर होल के हैंडीकैप स्ट्रोक, नेट स्कोर और कुल अंक देखें।",
+      },
+      id: {
+        name: "Kalkulator Stableford",
+        description:
+          "Hitung poin Stableford untuk 9 atau 18 hole. Masukkan handicap bermain dan skor golf untuk melihat pukulan handicap per hole, skor neto, dan total poin.",
+      },
+      it: {
+        name: "Calcolatore Stableford",
+        description:
+          "Calcola i punti Stableford per 9 o 18 buche. Inserisci handicap di gioco e risultati per vedere i colpi per buca, gli score netti e il totale progressivo dei punti.",
+      },
+      ja: {
+        name: "ステーブルフォード計算機",
+        description:
+          "9ホールまたは18ホールのステーブルフォードポイントを計算します。プレーイングハンディキャップと打数を入力すると、各ホールのハンディキャップ打数、ネットスコア、累計ポイントを確認できます。",
+      },
+      ko: {
+        name: "스테이블포드 계산기",
+        description:
+          "9홀 또는 18홀의 스테이블포드 점수를 계산합니다. 플레이 핸디캡과 타수를 입력하면 홀별 핸디캡 타수, 네트 스코어와 누적 점수를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Stableford",
+        description:
+          "Kira mata Stableford untuk 9 atau 18 lubang. Masukkan handicap permainan dan skor golf untuk melihat pukulan setiap lubang, skor bersih dan jumlah mata terkumpul.",
+      },
+      nl: {
+        name: "Stablefordcalculator",
+        description:
+          "Bereken Stablefordpunten voor 9 of 18 holes. Vul je playing handicap en golfscores in en bekijk slagen per hole, nettoscores en het lopende puntentotaal.",
+      },
+      no: {
+        name: "Stablefordkalkulator",
+        description:
+          "Beregn Stablefordpoeng for 9 eller 18 hull. Oppgi spillehandicap og golfresultater for å se slag per hull, nettoresultater og løpende poengsum.",
+      },
+      pl: {
+        name: "Kalkulator Stableford",
+        description:
+          "Oblicz punkty Stableford na 9 lub 18 dołkach. Wpisz handicap gry i wyniki golfa, aby zobaczyć uderzenia na dołek, wyniki netto i sumę punktów.",
+      },
+      pt: {
+        name: "Calculadora Stableford",
+        description:
+          "Calcule pontos Stableford para 9 ou 18 buracos. Introduza o handicap de jogo e os resultados para ver as pancadas por buraco, os resultados líquidos e o total de pontos.",
+      },
+      ru: {
+        name: "Калькулятор Стейблфорда",
+        description:
+          "Рассчитайте очки Стейблфорда за 9 или 18 лунок. Введите игровой гандикап и результаты, чтобы увидеть удары по лункам, чистый счёт и сумму очков.",
+      },
+      sv: {
+        name: "Stablefordräknare",
+        description:
+          "Beräkna Stablefordpoäng för 9 eller 18 hål. Ange spelhandicap och golfresultat för att se slag per hål, nettoresultat och löpande poängsumma.",
+      },
+      th: {
+        name: "เครื่องคำนวณคะแนน Stableford",
+        description:
+          "คำนวณคะแนน Stableford สำหรับ 9 หรือ 18 หลุม ป้อนแฮนดิแคปที่ใช้เล่นและจำนวนสโตรกเพื่อดูสโตรกแฮนดิแคป คะแนนเน็ต และคะแนนสะสม",
+      },
+      tr: {
+        name: "Stableford Hesaplayıcı",
+        description:
+          "9 veya 18 çukur için Stableford puanlarını hesaplayın. Oyun handikapınızı ve golf skorlarınızı girerek çukur başına vuruşları, net skorları ve toplam puanı görün.",
+      },
+      vi: {
+        name: "Máy tính điểm Stableford",
+        description:
+          "Tính điểm Stableford cho 9 hoặc 18 hố. Nhập handicap thi đấu và số gậy để xem số gậy được chấp theo hố, điểm net và tổng điểm.",
+      },
+      "zh-CN": {
+        name: "高尔夫定分式计分器（Stableford）",
+        description:
+          "按 Stableford 规则计算 9 洞或 18 洞高尔夫积分。输入比赛差点和每洞实际杆数，查看逐洞让杆、净杆和累计积分。",
+      },
+      "zh-TW": {
+        name: "高爾夫 Stableford 計分器",
+        description:
+          "依 Stableford 規則計算 9 洞或 18 洞高爾夫積分。輸入比賽差點和每洞實際桿數，查看各洞讓桿、淨桿和累計積分。",
+      },
+    },
+    relatedTools: [
+      "online-scoreboard",
+      "tournament-bracket-scheduler",
+      "random-team-generator",
+    ],
   },
   "staff-paper-generator": {
     slug: "staff-paper-generator",

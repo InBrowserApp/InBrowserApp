@@ -6503,6 +6503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
+    category: "games",
+    name: "מחשבון סטייבלפורד",
+    slug: "stableford-calculator",
+  },
+  {
     category: "music",
     name: "מחולל דפי תווים",
     slug: "staff-paper-generator",
