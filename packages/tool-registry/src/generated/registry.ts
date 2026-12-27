@@ -194127,6 +194127,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "weekly-meal-planner",
+    category: "time",
+    secondaryCategories: ["pdf"],
+    icon: "utensils",
+    tags: [
+      "weekly meal planner",
+      "meal plan template",
+      "weekly menu",
+      "grocery list",
+      "shopping list",
+      "meal prep",
+      "printable",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "مخطط الوجبات الأسبوعي",
+        description:
+          "خطط للفطور والغداء والعشاء على مدار سبعة أيام. انسخ قائمة التسوق أو اطبع مخططًا فارغًا أو احفظ قائمة الوجبات وقائمة التسوق الأسبوعية بصيغة PDF.",
+      },
+      de: {
+        name: "Wochenplan für Mahlzeiten",
+        description:
+          "Plane Frühstück, Mittag- und Abendessen für sieben Tage. Kopiere deine Einkaufsliste, drucke einen leeren Wochenplan aus oder speichere deinen Speiseplan mit Checkliste als PDF.",
+      },
+      en: {
+        name: "Weekly Meal Planner",
+        description:
+          "Plan breakfast, lunch and dinner for seven days. Copy your grocery list, print a blank meal planner or save your weekly menu and checklist as a PDF.",
+      },
+      es: {
+        name: "Planificador semanal de comidas",
+        description:
+          "Planifica desayunos, almuerzos y cenas para siete días. Copia la lista de la compra, imprime un plan vacío o guarda el menú y la lista de comprobación en PDF.",
+      },
+      fr: {
+        name: "Planning des repas de la semaine",
+        description:
+          "Planifiez les petits déjeuners, déjeuners et dîners sur sept jours. Copiez votre liste de courses, imprimez un planning vierge ou enregistrez votre menu et votre liste à cocher en PDF.",
+      },
+      he: {
+        name: "מתכנן ארוחות שבועי",
+        description:
+          "תכננו ארוחות בוקר, צהריים וערב לשבעה ימים. העתיקו רשימת קניות, הדפיסו תבנית ריקה או שמרו את התפריט והרשימה השבועית כקובץ PDF.",
+      },
+      hi: {
+        name: "साप्ताहिक भोजन योजना",
+        description:
+          "सात दिनों के नाश्ते, दोपहर और रात के खाने की योजना बनाएं। खरीदारी सूची कॉपी करें, खाली योजना प्रिंट करें या मेनू और सूची PDF में सेव करें।",
+      },
+      id: {
+        name: "Perencana Menu Mingguan",
+        description:
+          "Rencanakan sarapan, makan siang, dan makan malam selama tujuh hari. Salin daftar belanja, cetak rencana kosong, atau simpan menu dan daftar sebagai PDF.",
+      },
+      it: {
+        name: "Pianificatore settimanale dei pasti",
+        description:
+          "Organizza colazione, pranzo e cena per sette giorni. Copia la lista della spesa, stampa uno schema vuoto o salva il menu e la lista da spuntare in PDF.",
+      },
+      ja: {
+        name: "週間献立プランナー",
+        description:
+          "7日分の朝食、昼食、夕食を計画できます。買い物リストのコピー、空欄の献立表の印刷、献立とリストのPDF保存ができます。",
+      },
+      ko: {
+        name: "주간 식단 계획표",
+        description:
+          "7일간의 아침, 점심, 저녁을 계획하세요. 장보기 목록을 복사하거나 빈 식단표를 인쇄하고, 주간 식단과 목록을 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Perancang Menu Mingguan",
+        description:
+          "Rancang sarapan, makan tengah hari dan makan malam selama tujuh hari. Salin senarai barang dapur, cetak perancang kosong atau simpan menu dan senarai semak mingguan sebagai PDF.",
+      },
+      nl: {
+        name: "Weekmenuplanner",
+        description:
+          "Plan ontbijt, lunch en avondeten voor zeven dagen. Kopieer je boodschappenlijst, print een leeg weekmenu of sla je menu en afvinklijst op als pdf.",
+      },
+      no: {
+        name: "Ukemenyplanlegger",
+        description:
+          "Planlegg frokost, lunsj og middag for sju dager. Kopier handlelisten, skriv ut en tom ukeplan eller lagre ukemenyen og sjekklisten som PDF.",
+      },
+      pl: {
+        name: "Planer posiłków na tydzień",
+        description:
+          "Zaplanuj śniadania, obiady i kolacje na siedem dni. Skopiuj listę zakupów, wydrukuj pusty plan lub zapisz tygodniowe menu i listę jako PDF.",
+      },
+      pt: {
+        name: "Planeador semanal de refeições",
+        description:
+          "Planeie pequenos-almoços, almoços e jantares para sete dias. Copie a lista de compras, imprima um plano em branco ou guarde o menu e a lista de verificação em PDF.",
+      },
+      ru: {
+        name: "Планировщик питания на неделю",
+        description:
+          "Составьте меню завтраков, обедов и ужинов на семь дней. Скопируйте список покупок, распечатайте пустой план или сохраните меню и список в PDF.",
+      },
+      sv: {
+        name: "Veckomenyplanerare",
+        description:
+          "Planera frukost, lunch och middag för sju dagar. Kopiera inköpslistan, skriv ut en tom veckoplanering eller spara veckomenyn och checklistan som PDF.",
+      },
+      th: {
+        name: "วางแผนอาหารรายสัปดาห์",
+        description:
+          "วางแผนอาหารเช้า กลางวัน และเย็นตลอดเจ็ดวัน คัดลอกรายการซื้อของ พิมพ์ตารางเปล่า หรือบันทึกเมนูและรายการเป็น PDF",
+      },
+      tr: {
+        name: "Haftalık Yemek Planlayıcı",
+        description:
+          "Yedi gün için kahvaltı, öğle ve akşam yemeklerini planlayın. Alışveriş listenizi kopyalayın, boş bir plan yazdırın veya haftalık menünüzü ve listenizi PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Lập thực đơn tuần",
+        description:
+          "Lên kế hoạch bữa sáng, trưa và tối trong bảy ngày. Sao chép danh sách mua sắm, in bảng trống hoặc lưu thực đơn và danh sách dưới dạng PDF.",
+      },
+      "zh-CN": {
+        name: "一周食谱计划表",
+        description:
+          "规划七天的早餐、午餐和晚餐。复制购物清单、打印空白计划表，或将菜单和清单保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "一週菜單規劃表",
+        description:
+          "規劃七天的早餐、午餐和晚餐。複製採買清單、列印空白計畫表，或將菜單和清單儲存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "recipe-scaler",
+      "recipe-cost-calculator",
+      "unit-price-calculator",
+      "printable-weekly-schedule",
+    ],
+  },
+  {
     slug: "weighted-average-calculator",
     category: "math",
     icon: "calculator",
@@ -394866,6 +395005,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "csv-editor",
       "csv-to-xlsx-converter",
       "ical-event-generator",
+    ],
+  },
+  "weekly-meal-planner": {
+    slug: "weekly-meal-planner",
+    category: "time",
+    secondaryCategories: ["pdf"],
+    icon: "utensils",
+    tags: [
+      "weekly meal planner",
+      "meal plan template",
+      "weekly menu",
+      "grocery list",
+      "shopping list",
+      "meal prep",
+      "printable",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "مخطط الوجبات الأسبوعي",
+        description:
+          "خطط للفطور والغداء والعشاء على مدار سبعة أيام. انسخ قائمة التسوق أو اطبع مخططًا فارغًا أو احفظ قائمة الوجبات وقائمة التسوق الأسبوعية بصيغة PDF.",
+      },
+      de: {
+        name: "Wochenplan für Mahlzeiten",
+        description:
+          "Plane Frühstück, Mittag- und Abendessen für sieben Tage. Kopiere deine Einkaufsliste, drucke einen leeren Wochenplan aus oder speichere deinen Speiseplan mit Checkliste als PDF.",
+      },
+      en: {
+        name: "Weekly Meal Planner",
+        description:
+          "Plan breakfast, lunch and dinner for seven days. Copy your grocery list, print a blank meal planner or save your weekly menu and checklist as a PDF.",
+      },
+      es: {
+        name: "Planificador semanal de comidas",
+        description:
+          "Planifica desayunos, almuerzos y cenas para siete días. Copia la lista de la compra, imprime un plan vacío o guarda el menú y la lista de comprobación en PDF.",
+      },
+      fr: {
+        name: "Planning des repas de la semaine",
+        description:
+          "Planifiez les petits déjeuners, déjeuners et dîners sur sept jours. Copiez votre liste de courses, imprimez un planning vierge ou enregistrez votre menu et votre liste à cocher en PDF.",
+      },
+      he: {
+        name: "מתכנן ארוחות שבועי",
+        description:
+          "תכננו ארוחות בוקר, צהריים וערב לשבעה ימים. העתיקו רשימת קניות, הדפיסו תבנית ריקה או שמרו את התפריט והרשימה השבועית כקובץ PDF.",
+      },
+      hi: {
+        name: "साप्ताहिक भोजन योजना",
+        description:
+          "सात दिनों के नाश्ते, दोपहर और रात के खाने की योजना बनाएं। खरीदारी सूची कॉपी करें, खाली योजना प्रिंट करें या मेनू और सूची PDF में सेव करें।",
+      },
+      id: {
+        name: "Perencana Menu Mingguan",
+        description:
+          "Rencanakan sarapan, makan siang, dan makan malam selama tujuh hari. Salin daftar belanja, cetak rencana kosong, atau simpan menu dan daftar sebagai PDF.",
+      },
+      it: {
+        name: "Pianificatore settimanale dei pasti",
+        description:
+          "Organizza colazione, pranzo e cena per sette giorni. Copia la lista della spesa, stampa uno schema vuoto o salva il menu e la lista da spuntare in PDF.",
+      },
+      ja: {
+        name: "週間献立プランナー",
+        description:
+          "7日分の朝食、昼食、夕食を計画できます。買い物リストのコピー、空欄の献立表の印刷、献立とリストのPDF保存ができます。",
+      },
+      ko: {
+        name: "주간 식단 계획표",
+        description:
+          "7일간의 아침, 점심, 저녁을 계획하세요. 장보기 목록을 복사하거나 빈 식단표를 인쇄하고, 주간 식단과 목록을 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Perancang Menu Mingguan",
+        description:
+          "Rancang sarapan, makan tengah hari dan makan malam selama tujuh hari. Salin senarai barang dapur, cetak perancang kosong atau simpan menu dan senarai semak mingguan sebagai PDF.",
+      },
+      nl: {
+        name: "Weekmenuplanner",
+        description:
+          "Plan ontbijt, lunch en avondeten voor zeven dagen. Kopieer je boodschappenlijst, print een leeg weekmenu of sla je menu en afvinklijst op als pdf.",
+      },
+      no: {
+        name: "Ukemenyplanlegger",
+        description:
+          "Planlegg frokost, lunsj og middag for sju dager. Kopier handlelisten, skriv ut en tom ukeplan eller lagre ukemenyen og sjekklisten som PDF.",
+      },
+      pl: {
+        name: "Planer posiłków na tydzień",
+        description:
+          "Zaplanuj śniadania, obiady i kolacje na siedem dni. Skopiuj listę zakupów, wydrukuj pusty plan lub zapisz tygodniowe menu i listę jako PDF.",
+      },
+      pt: {
+        name: "Planeador semanal de refeições",
+        description:
+          "Planeie pequenos-almoços, almoços e jantares para sete dias. Copie a lista de compras, imprima um plano em branco ou guarde o menu e a lista de verificação em PDF.",
+      },
+      ru: {
+        name: "Планировщик питания на неделю",
+        description:
+          "Составьте меню завтраков, обедов и ужинов на семь дней. Скопируйте список покупок, распечатайте пустой план или сохраните меню и список в PDF.",
+      },
+      sv: {
+        name: "Veckomenyplanerare",
+        description:
+          "Planera frukost, lunch och middag för sju dagar. Kopiera inköpslistan, skriv ut en tom veckoplanering eller spara veckomenyn och checklistan som PDF.",
+      },
+      th: {
+        name: "วางแผนอาหารรายสัปดาห์",
+        description:
+          "วางแผนอาหารเช้า กลางวัน และเย็นตลอดเจ็ดวัน คัดลอกรายการซื้อของ พิมพ์ตารางเปล่า หรือบันทึกเมนูและรายการเป็น PDF",
+      },
+      tr: {
+        name: "Haftalık Yemek Planlayıcı",
+        description:
+          "Yedi gün için kahvaltı, öğle ve akşam yemeklerini planlayın. Alışveriş listenizi kopyalayın, boş bir plan yazdırın veya haftalık menünüzü ve listenizi PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Lập thực đơn tuần",
+        description:
+          "Lên kế hoạch bữa sáng, trưa và tối trong bảy ngày. Sao chép danh sách mua sắm, in bảng trống hoặc lưu thực đơn và danh sách dưới dạng PDF.",
+      },
+      "zh-CN": {
+        name: "一周食谱计划表",
+        description:
+          "规划七天的早餐、午餐和晚餐。复制购物清单、打印空白计划表，或将菜单和清单保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "一週菜單規劃表",
+        description:
+          "規劃七天的早餐、午餐和晚餐。複製採買清單、列印空白計畫表，或將菜單和清單儲存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "recipe-scaler",
+      "recipe-cost-calculator",
+      "unit-price-calculator",
+      "printable-weekly-schedule",
     ],
   },
   "weighted-average-calculator": {

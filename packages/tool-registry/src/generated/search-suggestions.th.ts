@@ -7218,6 +7218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "time",
+    name: "วางแผนอาหารรายสัปดาห์",
+    slug: "weekly-meal-planner",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณค่าเฉลี่ยถ่วงน้ำหนัก",
     slug: "weighted-average-calculator",

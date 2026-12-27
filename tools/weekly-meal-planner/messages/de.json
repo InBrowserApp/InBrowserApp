@@ -1,0 +1,16 @@
+{
+  "first": "Woche beginnt am",
+  "print": "Drucken oder als PDF speichern",
+  "clear": "Leeren",
+  "undo": "Leeren rückgängig machen",
+  "day": "Tag",
+  "breakfast": "Frühstück",
+  "lunch": "Mittagessen",
+  "dinner": "Abendessen",
+  "list": "Einkaufsliste",
+  "hint": "Pro Zeile eine Zutat eingeben.",
+  "copy": "Liste kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "title": "Wochenplan für Mahlzeiten"
+}

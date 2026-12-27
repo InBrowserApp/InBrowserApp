@@ -1,0 +1,16 @@
+{
+  "first": "Haftanın ilk günü",
+  "print": "Yazdır veya PDF kaydet",
+  "clear": "Temizle",
+  "undo": "Temizlemeyi geri al",
+  "day": "Gün",
+  "breakfast": "Kahvaltı",
+  "lunch": "Öğle yemeği",
+  "dinner": "Akşam yemeği",
+  "list": "Alışveriş listesi",
+  "hint": "Her satıra bir ürün ekleyin.",
+  "copy": "Listeyi kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "title": "Haftalık yemek planı"
+}

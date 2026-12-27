@@ -1855,6 +1855,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "webm-to-mp4-converter": () => import("@tool/webm-to-mp4-converter/page"),
   "wedding-seating-chart-maker": () =>
     import("@tool/wedding-seating-chart-maker/page"),
+  "weekly-meal-planner": () => import("@tool/weekly-meal-planner/page"),
   "weighted-average-calculator": () =>
     import("@tool/weighted-average-calculator/page"),
   "wet-bulb-calculator": () => import("@tool/wet-bulb-calculator/page"),
