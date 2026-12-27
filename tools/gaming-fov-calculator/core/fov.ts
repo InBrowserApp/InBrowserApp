@@ -59,23 +59,27 @@ export function calculate(
   }
   const w = read("width")
   const h = read("height")
-  let scale: number
   if (source === "monitor") {
     const diagonal = read("diagonal")
     const distance = read("distance")
     if (!w || !h || !diagonal || !distance) return { errors }
     const size = unit === "cm" ? diagonal * 2.54 : diagonal
-    scale = size / (2 * distance * Math.hypot(w, h))
-  } else {
-    const angle = read("angle")
-    if (!w || !h || !angle) return { errors }
-    scale = Math.tan(angle * halfDegree) / (source === "horizontal" ? w : h)
+    const scale = size / (2 * distance * Math.hypot(w, h))
+    return {
+      errors,
+      horizontal: Math.atan(scale * w) / halfDegree,
+      vertical: Math.atan(scale * h) / halfDegree,
+    }
   }
-  return {
-    errors,
-    horizontal: Math.atan(scale * w) / halfDegree,
-    vertical: Math.atan(scale * h) / halfDegree,
-  }
+  const angle = read("angle")
+  if (!w || !h || !angle) return { errors }
+  const axis = source === "horizontal" ? w : h
+  // Preserve the entered angle at rounding boundaries, including square views.
+  const project = (side: number) =>
+    side === axis
+      ? angle
+      : Math.atan(Math.tan(angle * halfDegree) * (side / axis)) / halfDegree
+  return { errors, horizontal: project(w), vertical: project(h) }
 }
 
 export function degrees(angle: number, lang: string) {

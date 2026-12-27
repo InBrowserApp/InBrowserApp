@@ -100,3 +100,22 @@ test("switches source, presets and units without losing the original distance, t
   click(m.reset)
   expect(screen.getByText("58.72°")).toBeTruthy()
 })
+
+test("keeps the entered axis unchanged at rounding boundaries when switching ratios", () => {
+  for (const [width, height] of [
+    ["16", "9"],
+    ["21", "9"],
+    ["4", "3"],
+    ["1", "1"],
+  ] as const) {
+    const size = { ...initial, width, height }
+    const h = calculate({ ...size, angle: "105.415" }, "horizontal", "cm", "en")
+    const v = calculate({ ...size, angle: "96.815" }, "vertical", "cm", "en")
+    expect(h.horizontal).toBe(105.415)
+    expect(v.vertical).toBe(96.815)
+    if (width === height) {
+      expect(h.vertical).toBe(h.horizontal)
+      expect(v.horizontal).toBe(v.vertical)
+    }
+  }
+})
