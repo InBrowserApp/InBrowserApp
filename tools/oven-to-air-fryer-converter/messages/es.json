@@ -1,0 +1,22 @@
+{
+  "oven": "Horno convencional",
+  "hint": "Usa el ajuste sin ventilador. Escribe la temperatura en °C o en °F.",
+  "temperature": "Temperatura",
+  "start": "Tiempo (min)",
+  "end": "Hasta (min, opcional)",
+  "clear": "Borrar",
+  "example": "Ver ejemplo",
+  "air": "Estimación para la freidora de aire",
+  "duration": "Tiempo de cocción",
+  "turn": "Agitar o dar la vuelta si hace falta",
+  "after": "Tras {time}",
+  "minutes": "{n} min",
+  "check": "Revisa la comida con antelación. Respeta los límites del aparato y mide la temperatura interior con un termómetro de cocina.",
+  "empty": "Introduce la temperatura del horno y el tiempo de cocción.",
+  "tempError": "Introduce una temperatura entre {low} y {high} con un decimal como máximo.",
+  "timeError": "Introduce un número entero de minutos entre 1 y 180.",
+  "orderError": "El segundo tiempo debe ser igual o superior al primero.",
+  "copy": "Copiar ajustes",
+  "copied": "Ajustes copiados",
+  "failed": "No se pudo copiar"
+}

@@ -5063,6 +5063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "oven-temperature-converter",
   },
   {
+    category: "math",
+    name: "Penukar Suhu dan Masa Ketuhar ke Air Fryer",
+    slug: "oven-to-air-fryer-converter",
+  },
+  {
     category: "finance",
     name: "Kalkulator Bayaran Kerja Lebih Masa",
     slug: "overtime-pay-calculator",

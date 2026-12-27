@@ -5063,6 +5063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "oven-temperature-converter",
   },
   {
+    category: "math",
+    name: "Dal forno alla friggitrice ad aria",
+    slug: "oven-to-air-fryer-converter",
+  },
+  {
     category: "finance",
     name: "Calcolatore straordinari",
     slug: "overtime-pay-calculator",

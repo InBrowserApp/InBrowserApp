@@ -5063,6 +5063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "oven-temperature-converter",
   },
   {
+    category: "math",
+    name: "Regn om tid og temperatur fra stekeovn til airfryer",
+    slug: "oven-to-air-fryer-converter",
+  },
+  {
     category: "finance",
     name: "Beregn overtidslønn",
     slug: "overtime-pay-calculator",

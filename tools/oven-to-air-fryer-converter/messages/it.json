@@ -1,0 +1,22 @@
+{
+  "oven": "Forno statico",
+  "hint": "Usa la temperatura indicata per la cottura senza ventola. Puoi inserirla in °C o °F.",
+  "temperature": "Temperatura",
+  "start": "Cottura (min)",
+  "end": "Fino a (min, facoltativo)",
+  "clear": "Cancella",
+  "example": "Prova l’esempio",
+  "air": "Stima per la friggitrice ad aria",
+  "duration": "Tempo di cottura",
+  "turn": "Scuoti il cestello o gira il cibo se serve",
+  "after": "Dopo {time}",
+  "minutes": "{n} min",
+  "check": "Controlla la cottura in anticipo. Rispetta i limiti dell’apparecchio e misura la temperatura al cuore con un termometro da cucina.",
+  "empty": "Inserisci la temperatura del forno e il tempo di cottura.",
+  "tempError": "Inserisci una temperatura tra {low} e {high} con al massimo un decimale.",
+  "timeError": "Inserisci un numero intero di minuti da 1 a 180.",
+  "orderError": "Il secondo tempo deve essere pari o superiore al primo.",
+  "copy": "Copia impostazioni",
+  "copied": "Impostazioni copiate",
+  "failed": "Copia non riuscita"
+}

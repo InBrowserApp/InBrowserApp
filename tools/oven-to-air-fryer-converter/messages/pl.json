@@ -1,0 +1,22 @@
+{
+  "oven": "Piekarnik bez termoobiegu",
+  "hint": "Użyj ustawienia bez wentylatora. Możesz zmienić temperaturę w dowolnym polu.",
+  "temperature": "Temperatura",
+  "start": "Czas pieczenia (min)",
+  "end": "Do (min, opcjonalnie)",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "air": "Orientacyjne ustawienia air fryera",
+  "duration": "Czas pieczenia",
+  "turn": "W razie potrzeby potrząśnij koszem lub obróć potrawę",
+  "after": "Po {time}",
+  "minutes": "{n} min",
+  "check": "Sprawdź potrawę wcześniej. Przestrzegaj ograniczeń urządzenia i zmierz temperaturę wewnątrz potrawy termometrem kuchennym.",
+  "empty": "Podaj temperaturę piekarnika i czas pieczenia.",
+  "tempError": "Podaj temperaturę od {low} do {high} z maksymalnie jednym miejscem po przecinku.",
+  "timeError": "Wpisz od 1 do 180 pełnych minut.",
+  "orderError": "Drugi czas nie może być krótszy niż pierwszy.",
+  "copy": "Kopiuj ustawienia",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

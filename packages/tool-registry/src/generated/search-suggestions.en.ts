@@ -5063,6 +5063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "oven-temperature-converter",
   },
   {
+    category: "math",
+    name: "Oven to Air Fryer Converter",
+    slug: "oven-to-air-fryer-converter",
+  },
+  {
     category: "finance",
     name: "Overtime Pay Calculator",
     slug: "overtime-pay-calculator",
