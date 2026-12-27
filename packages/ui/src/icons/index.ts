@@ -27,6 +27,7 @@ export {
   ArrowRight,
   AudioLines,
   Award,
+  Backpack,
   BadgeCheck,
   BadgePercent,
   BatteryCharging,

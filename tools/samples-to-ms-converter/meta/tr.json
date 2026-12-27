@@ -1,0 +1,4 @@
+{
+  "name": "Örnekten Milisaniyeye Dönüştürücü",
+  "description": "1 ile 1.000.000 Hz arasındaki örnekleme hızlarında ses örneklerini milisaniyeye ve tersine dönüştürün. En yakın tam örnek sayısını bulun ve ses arabelleği sürelerini karşılaştırın."
+}

@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון משקל תרמיל לטיול",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון אחוזי אופה",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "סטטיסטיקת קריאה ב-Goodreads",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "המרת Google Keep ל-Markdown",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "מחשבון זמן מחצית חיים",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "מחשבון ריבועי טלאים משני משולשים (HST)",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון מלאי ביטחון",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון עמלות מכירה",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "מציג תגובות SAML",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "ממיר דגימות למילישניות",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "סידור הושבה לחתונה",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "מתכנן ארוחות שבועי",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",

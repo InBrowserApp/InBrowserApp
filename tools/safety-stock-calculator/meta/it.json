@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore delle scorte di sicurezza",
+  "description": "Stima le scorte di sicurezza dai massimi di domanda e tempo di consegna o da un livello di servizio per ciclo desiderato. Mostra la riserva e il punto di riordino in unità intere."
+}

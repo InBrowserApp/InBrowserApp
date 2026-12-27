@@ -1,0 +1,18 @@
+{
+  "rate": "Tần số lấy mẫu (Hz)",
+  "input": "Chuyển đổi từ",
+  "samples": "Mẫu",
+  "ms": "Mili giây",
+  "nearest": "Số mẫu nguyên gần nhất",
+  "actual": "Thời lượng sau làm tròn",
+  "buffers": "Thời lượng bộ đệm",
+  "note": "Một bộ đệm ở tần số đã chọn. Độ trễ tổng còn phụ thuộc giao diện, trình điều khiển và plug-in.",
+  "rateError": "Nhập số nguyên từ 1 đến 1.000.000 Hz.",
+  "samplesError": "Nhập số nguyên không âm tối đa 12 chữ số.",
+  "msError": "Nhập số từ 0 trở lên với tối đa 9 chữ số trước và 6 chữ số sau dấu thập phân.",
+  "empty": "Nhập tần số lấy mẫu và giá trị cần đổi.",
+  "reset": "Đặt lại",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

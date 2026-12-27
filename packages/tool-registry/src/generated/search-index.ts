@@ -12681,6 +12681,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "backpacking-weight-calculator",
+    category: "math",
+    secondaryCategories: ["games"],
+    icon: "backpack",
+    tags: [
+      "backpacking weight calculator",
+      "pack weight",
+      "base weight",
+      "backpack weight",
+      "gear list",
+      "ultralight backpacking",
+      "hiking checklist",
+      "camping",
+      "worn weight",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وزن حقيبة الظهر",
+        description:
+          "أنشئ قائمة معدات المشي بالغرام أو الكيلوغرام أو الأونصة أو الرطل. احسب الوزن الأساسي ووزن الحقيبة عند الانطلاق مع الطعام والماء، وسجّل ما ترتديه منفصلًا وانسخ القائمة.",
+      },
+      de: {
+        name: "Rucksackgewicht berechnen",
+        description:
+          "Erstelle eine Packliste in g, kg, oz oder lb. Berechne Basisgewicht und Startgewicht mit Proviant und Wasser. Am Körper getragene Ausrüstung zählt separat.",
+      },
+      en: {
+        name: "Backpacking Weight Calculator",
+        description:
+          "Build a gear list in g, kg, oz or lb. Calculate base weight and starting pack weight with food and water, track worn gear separately and copy a packing checklist.",
+      },
+      es: {
+        name: "Calculadora del peso de la mochila",
+        description:
+          "Haz tu lista en g, kg, oz o lb. Calcula el peso base y el peso de salida con comida y agua. Registra aparte lo que llevas puesto y copia la lista.",
+      },
+      fr: {
+        name: "Calcul du poids du sac à dos",
+        description:
+          "Créez votre liste en g, kg, oz ou lb. Calculez le poids de base et le poids au départ avec vivres et eau. Suivez à part le matériel porté et copiez la liste.",
+      },
+      he: {
+        name: "מחשבון משקל תרמיל לטיול",
+        description:
+          "הכינו רשימת ציוד בגרמים, בקילוגרמים, באונקיות או בליברות. חשבו את משקל הבסיס ואת משקל התרמיל ביציאה עם אוכל ומים, הפרידו את הציוד שעליכם והעתיקו את רשימת האריזה.",
+      },
+      hi: {
+        name: "ट्रेकिंग बैग का वज़न कैलकुलेटर",
+        description:
+          "g, kg, oz या lb में सामान की सूची बनाएँ। बैग का बेस वेट और खाने-पानी समेत सफ़र की शुरुआत का वज़न निकालें। पहनी हुई चीज़ों का वज़न अलग रखें और चेकलिस्ट कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Berat Ransel Pendakian",
+        description:
+          "Buat daftar perlengkapan dalam g, kg, oz, atau lb. Hitung berat dasar dan berat ransel saat berangkat beserta makanan dan air. Catat barang yang dikenakan secara terpisah dan salin daftar periksa.",
+      },
+      it: {
+        name: "Calcolo del peso dello zaino",
+        description:
+          "Prepara la lista in g, kg, oz o lb. Calcola il peso base e il peso alla partenza con cibo e acqua. Registra a parte ciò che indossi e copia la lista.",
+      },
+      ja: {
+        name: "登山の装備重量計算ツール",
+        description:
+          "g・kg・oz・lbで装備リストを作り、ベースウェイトと食料や水を含む出発時のザック重量を計算。着用中の装備は別に集計し、持ち物チェックリストをコピーできます。",
+      },
+      ko: {
+        name: "백패킹 배낭 무게 계산기",
+        description:
+          "g, kg, oz, lb로 장비 목록을 작성하고 기본 무게와 식량, 물을 포함한 출발 시 배낭 무게를 계산하세요. 착용 장비는 따로 집계하고 준비물 목록을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Berat Beg Mendaki",
+        description:
+          "Senaraikan kelengkapan dalam g, kg, oz atau lb. Kira berat asas dan berat beg semasa bertolak termasuk makanan dan air. Rekod barang yang dipakai secara berasingan dan salin senarai semak.",
+      },
+      nl: {
+        name: "Rugzakgewicht berekenen",
+        description:
+          "Maak een paklijst in g, kg, oz of lb. Bereken het basisgewicht en het startgewicht met eten en water. Houd wat je aanhebt apart en kopieer de lijst.",
+      },
+      no: {
+        name: "Beregn sekkvekt for tur",
+        description:
+          "Lag en pakkeliste i g, kg, oz eller lb. Beregn grunnvekt og startvekt med mat og vann. Før det du har på kroppen separat, og kopier pakkelisten.",
+      },
+      pl: {
+        name: "Kalkulator wagi plecaka",
+        description:
+          "Przygotuj listę sprzętu w g, kg, oz lub lb. Oblicz wagę bazową i wagę plecaka na starcie z jedzeniem i wodą. Osobno zważ rzeczy, które masz na sobie, i skopiuj listę do pakowania.",
+      },
+      pt: {
+        name: "Calculadora de peso da mochila",
+        description:
+          "Monte sua lista em g, kg, oz ou lb. Calcule o peso base e o peso inicial com comida e água. Registre à parte o que está vestindo e copie a lista.",
+      },
+      ru: {
+        name: "Калькулятор веса рюкзака",
+        description:
+          "Составьте список снаряжения в г, кг, унциях или фунтах. Рассчитайте базовый вес и вес рюкзака на старте с едой и водой. Учтите одежду на себе отдельно и скопируйте список в поход.",
+      },
+      sv: {
+        name: "Beräkna packvikt för vandring",
+        description:
+          "Gör en packlista i g, kg, oz eller lb. Räkna ut basvikt och startvikt med mat och vatten. Håll det du har på dig separat och kopiera listan.",
+      },
+      th: {
+        name: "เครื่องคำนวณน้ำหนักเป้เดินป่า",
+        description:
+          "จัดรายการอุปกรณ์เป็น g, kg, oz หรือ lb คำนวณน้ำหนักพื้นฐานและน้ำหนักเป้ตอนออกเดินรวมอาหารและน้ำ แยกน้ำหนักของที่สวมใส่และคัดลอกรายการจัดเป้ได้",
+      },
+      tr: {
+        name: "Sırt çantası ağırlığı hesaplama",
+        description:
+          "Yürüyüş ekipmanınızı g, kg, oz veya lb ile listeleyin. Temel ağırlığı ve yiyeceklerle su dahil başlangıç ağırlığını hesaplayın. Üzerinizdekileri ayrı tutun ve listeyi kopyalayın.",
+      },
+      vi: {
+        name: "Tính trọng lượng ba lô trekking",
+        description:
+          "Lập danh sách đồ theo g, kg, oz hoặc lb. Tính trọng lượng cơ bản và trọng lượng ba lô lúc xuất phát gồm cả thức ăn và nước. Theo dõi riêng đồ mặc trên người và sao chép danh sách đóng gói.",
+      },
+      "zh-CN": {
+        name: "徒步背包重量计算器",
+        description:
+          "用 g、kg、oz 或 lb 记录徒步装备，计算基础重量和含食物、饮水的出发时背包总重。单独统计穿戴装备重量，还能复制打包清单。",
+      },
+      "zh-TW": {
+        name: "登山背包重量計算機",
+        description:
+          "用 g、kg、oz 或 lb 建立登山裝備清單，計算基礎重量及含糧食、飲水的出發時背包總重。穿戴裝備另計，還能複製打包清單。",
+      },
+    },
+  },
+  {
     slug: "bakers-percentage-calculator",
     category: "math",
     icon: "wheat",
@@ -70800,6 +70934,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "goodreads-reading-stats",
+    category: "ebook",
+    secondaryCategories: ["spreadsheet"],
+    icon: "book-open",
+    tags: [
+      "Goodreads CSV export",
+      "reading statistics",
+      "year in books",
+      "books per month",
+      "reading tracker",
+      "Goodreads wrapped",
+      "most read authors",
+    ],
+    locales: {
+      ar: {
+        name: "إحصاءات القراءة في Goodreads",
+        description:
+          "افتح ملف CSV المُصدّر من Goodreads لعرض الكتب المقروءة حسب السنة والشهر، ومجموع الصفحات، ومتوسط تقييمك والمؤلفين الأكثر قراءة. تبقى مكتبتك في متصفحك.",
+      },
+      de: {
+        name: "Goodreads-Lesestatistik",
+        description:
+          "Öffnen Sie Ihren Goodreads-CSV-Export und sehen Sie gelesene Bücher nach Jahr und Monat, Seitenzahl, Durchschnittsbewertung und meistgelesene Autoren. Ihre Bibliothek bleibt im Browser.",
+      },
+      en: {
+        name: "Goodreads Reading Stats",
+        description:
+          "Open your Goodreads CSV export to see books read by year and month, total pages, your average rating and most-read authors. Your library stays in your browser.",
+      },
+      es: {
+        name: "Estadísticas de lectura de Goodreads",
+        description:
+          "Abre tu exportación CSV de Goodreads para ver libros leídos por año y mes, páginas totales, valoración media y autores más leídos. Tu biblioteca permanece en el navegador.",
+      },
+      fr: {
+        name: "Statistiques de lecture Goodreads",
+        description:
+          "Ouvrez votre export CSV Goodreads pour voir vos livres lus par année et par mois, le total des pages, votre note moyenne et vos auteurs les plus lus. Votre bibliothèque reste dans votre navigateur.",
+      },
+      he: {
+        name: "סטטיסטיקת קריאה ב-Goodreads",
+        description:
+          "פתחו את קובץ ה-CSV שיוצא מ-Goodreads כדי לראות ספרים שנקראו לפי שנה וחודש, סך עמודים, ממוצע דירוג ומחברים נקראים ביותר. הספרייה נשארת בדפדפן.",
+      },
+      hi: {
+        name: "Goodreads पढ़ने के आँकड़े",
+        description:
+          "साल और महीने के हिसाब से पढ़ी किताबें, कुल पृष्ठ, अपनी औसत रेटिंग और सबसे अधिक पढ़े गए लेखक देखने के लिए Goodreads की CSV एक्सपोर्ट फ़ाइल खोलें। आपकी लाइब्रेरी आपके ब्राउज़र में रहती है।",
+      },
+      id: {
+        name: "Statistik Membaca Goodreads",
+        description:
+          "Buka CSV hasil ekspor Goodreads untuk melihat buku yang selesai dibaca per tahun dan bulan, total halaman, rata-rata penilaian, dan penulis yang paling banyak dibaca. Perpustakaan Anda tetap berada di browser.",
+      },
+      it: {
+        name: "Statistiche di lettura Goodreads",
+        description:
+          "Apri il CSV esportato da Goodreads per vedere libri letti per anno e mese, pagine totali, valutazione media e autori più letti. La tua libreria rimane nel browser.",
+      },
+      ja: {
+        name: "Goodreads 読書統計",
+        description:
+          "Goodreads の CSV エクスポートを開き、年別・月別の読了冊数、総ページ数、平均評価、よく読んだ著者を確認できます。ライブラリはブラウザ内に保持されます。",
+      },
+      ko: {
+        name: "Goodreads 독서 통계",
+        description:
+          "Goodreads CSV 내보내기 파일을 열어 연도별·월별 완독 권수, 총 페이지 수, 평균 평점과 많이 읽은 저자를 확인하세요. 서재는 브라우저에 남습니다.",
+      },
+      ms: {
+        name: "Statistik Bacaan Goodreads",
+        description:
+          "Buka fail CSV yang dieksport daripada Goodreads untuk melihat buku yang dibaca mengikut tahun dan bulan, jumlah halaman, penilaian purata dan pengarang paling banyak dibaca. Perpustakaan anda kekal dalam pelayar.",
+      },
+      nl: {
+        name: "Goodreads-leesstatistieken",
+        description:
+          "Open je Goodreads CSV-export voor gelezen boeken per jaar en maand, het totale aantal pagina’s, je gemiddelde beoordeling en meest gelezen auteurs. Je bibliotheek blijft in je browser.",
+      },
+      no: {
+        name: "Lesestatistikk for Goodreads",
+        description:
+          "Åpne CSV-eksporten fra Goodreads for å se leste bøker etter år og måned, totalt sidetall, gjennomsnittlig vurdering og mest leste forfattere. Biblioteket blir i nettleseren.",
+      },
+      pl: {
+        name: "Statystyki czytania Goodreads",
+        description:
+          "Otwórz eksport CSV z Goodreads, aby zobaczyć przeczytane książki według roku i miesiąca, liczbę stron, średnią ocenę i najczęściej czytanych autorów. Biblioteka pozostaje w przeglądarce.",
+      },
+      pt: {
+        name: "Estatísticas de leitura do Goodreads",
+        description:
+          "Abra sua exportação CSV do Goodreads para ver livros lidos por ano e mês, total de páginas, avaliação média e autores mais lidos. Sua biblioteca permanece no navegador.",
+      },
+      ru: {
+        name: "Статистика чтения Goodreads",
+        description:
+          "Откройте экспорт Goodreads в формате CSV, чтобы увидеть прочитанные книги по годам и месяцам, число страниц, среднюю оценку и самых читаемых авторов. Библиотека остаётся в браузере.",
+      },
+      sv: {
+        name: "Lässtatistik från Goodreads",
+        description:
+          "Öppna din CSV-export från Goodreads för att se lästa böcker per år och månad, totalt antal sidor, ditt genomsnittliga betyg och dina mest lästa författare. Ditt bibliotek stannar i webbläsaren.",
+      },
+      th: {
+        name: "สถิติการอ่าน Goodreads",
+        description:
+          "เปิดไฟล์ CSV ที่ส่งออกจาก Goodreads เพื่อดูจำนวนหนังสือที่อ่านจบรายปีและรายเดือน จำนวนหน้าทั้งหมด คะแนนเฉลี่ย และนักเขียนที่อ่านมากที่สุด ห้องสมุดของคุณอยู่ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Goodreads Okuma İstatistikleri",
+        description:
+          "Goodreads CSV dışa aktarımınızı açarak yıllara ve aylara göre okunan kitapları, toplam sayfaları, ortalama puanınızı ve en çok okunan yazarları görün. Kitaplığınız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Thống kê đọc sách Goodreads",
+        description:
+          "Mở tệp CSV xuất từ Goodreads để xem số sách đã đọc theo năm và tháng, tổng số trang, điểm đánh giá trung bình và tác giả được đọc nhiều nhất. Thư viện của bạn ở lại trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Goodreads 阅读统计",
+        description:
+          "打开 Goodreads CSV 导出文件，查看每年和每月读完的书、总页数、平均评分和阅读最多的作者。书库数据留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "Goodreads 閱讀統計",
+        description:
+          "開啟 Goodreads 匯出的 CSV，查看每年及每月讀完的書、總頁數、平均評分和閱讀最多的作者。書庫資料留在瀏覽器中。",
+      },
+    },
+  },
+  {
     slug: "google-keep-to-markdown",
     category: "document",
     secondaryCategories: ["text"],
@@ -74715,6 +74981,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "半衰期計算機",
         description:
           "計算指數衰減的半衰期、經過時間、初始量或剩餘量。比較時間單位，並查看衰變常數和平均壽命。",
+      },
+    },
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    category: "math",
+    icon: "scissors",
+    tags: [
+      "half-square triangle calculator",
+      "HST",
+      "magic 8",
+      "quilting",
+      "patchwork",
+      "cutting chart",
+      "seam allowance",
+      "trim size",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مربعات المثلثين للباتشورك (HST)",
+        description:
+          "احسب مقاس المربعات وعددها من كل قماش لخياطة وحدات HST. قارن بين صنع وحدتين أو أربع أو ثمانٍ دفعة واحدة، وراجع مخططات القص ومقاس التشذيب والوحدات الزائدة.",
+      },
+      de: {
+        name: "HST-Rechner für Half Square Triangles",
+        description:
+          "Berechne Größe und Anzahl der Ausgangsquadrate je Stoff für deinen Quilt. Vergleiche 2, 4 oder 8 HSTs pro Durchgang mit Schnittbildern, Trimmmaß und Überschuss.",
+      },
+      en: {
+        name: "Half-Square Triangle Calculator",
+        description:
+          "Find the starting square size and fabric counts for quilt HSTs. Compare two, four or eight at a time, with cutting diagrams, trim sizes and spare units.",
+      },
+      es: {
+        name: "Calculadora de bloques HST para patchwork",
+        description:
+          "Calcula el tamaño y la cantidad de cuadrados de cada tela para tus bloques HST. Compara los métodos de 2, 4 u 8 a la vez con esquemas de corte, medidas de ajuste y bloques sobrantes.",
+      },
+      fr: {
+        name: "Calculateur de carrés bicolores HST",
+        description:
+          "Calculez la taille et le nombre de carrés à couper par tissu pour vos HST en patchwork. Comparez les méthodes par 2, 4 ou 8 avec schémas de coupe, taille de recoupe et surplus.",
+      },
+      he: {
+        name: "מחשבון ריבועי טלאים משני משולשים (HST)",
+        description:
+          "חשבו את גודל הריבועים ומספרם מכל בד להכנת יחידות HST. השוו בין הכנת 2, 4 או 8 יחידות בבת אחת ובדקו תרשימי גזירה, מידות ליישור קצוות וכמות עודפת.",
+      },
+      hi: {
+        name: "हाफ़ स्क्वायर ट्रायंगल (HST) कैलकुलेटर",
+        description:
+          "पैचवर्क रजाई के HST ब्लॉक के लिए हर कपड़े से काटे जाने वाले वर्गों का माप और संख्या निकालें। एक बार में 2, 4 या 8 ब्लॉक बनाने के तरीके, छँटाई का माप और बचे ब्लॉक देखें।",
+      },
+      id: {
+        name: "Kalkulator Half-Square Triangle (HST)",
+        description:
+          "Hitung ukuran persegi awal dan jumlah potongan tiap kain untuk blok HST. Bandingkan cara membuat 2, 4, atau 8 blok sekaligus, lengkap dengan diagram potong, ukuran setelah dirapikan, dan sisa blok.",
+      },
+      it: {
+        name: "Calcolatore per blocchi HST da patchwork",
+        description:
+          "Calcola la misura e il numero di quadrati da tagliare per ogni tessuto. Confronta i metodi per ottenere 2, 4 o 8 HST alla volta con schemi di taglio, misure di rifilatura e blocchi in più.",
+      },
+      ja: {
+        name: "ハーフスクエアトライアングル（HST）計算ツール",
+        description:
+          "キルトのHSTに必要な正方形の裁ち寸法と布ごとの枚数を計算。2枚、4枚、8枚ずつ作る方法を比較し、裁断図や切りそろえる寸法、余る枚数を確認できます。",
+      },
+      ko: {
+        name: "하프 스퀘어 트라이앵글(HST) 계산기",
+        description:
+          "퀼트용 HST를 만들 때 처음 재단할 정사각형 크기와 원단별 수량을 계산하세요. 한 번에 2개, 4개, 8개씩 만드는 방법과 재단도, 다듬을 크기, 남는 수량을 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Half-Square Triangle (HST)",
+        description:
+          "Kira saiz potongan awal dan bilangan kepingan setiap kain untuk blok HST. Bandingkan cara membuat 2, 4 atau 8 blok sekali gus, lihat rajah potongan, saiz selepas dikemas dan baki blok.",
+      },
+      nl: {
+        name: "HST-calculator voor Half Square Triangles",
+        description:
+          "Bereken de maat en het aantal vierkanten per stof voor je quilt. Vergelijk 2, 4 of 8 HST’s tegelijk met snijschema’s, de maat voor het bijsnijden en het aantal extra blokjes.",
+      },
+      no: {
+        name: "HST-kalkulator for Half Square Triangles",
+        description:
+          "Beregn størrelsen og antallet kvadrater du skal skjære av hvert stoff. Sammenlign 2, 4 eller 8 HST-blokker om gangen med skjæretegninger, mål for renskjæring og antall til overs.",
+      },
+      pl: {
+        name: "Kalkulator bloków HST do patchworku",
+        description:
+          "Oblicz rozmiar i liczbę kwadratów na bloki HST. Porównaj szycie po 2, 4 lub 8 bloków, schematy cięcia, wymiary po wyrównaniu i liczbę bloków na zapas.",
+      },
+      pt: {
+        name: "Calculadora de blocos HST para patchwork",
+        description:
+          "Calcule o tamanho e a quantidade de quadrados de cada tecido. Compare os métodos para fazer 2, 4 ou 8 HSTs de uma vez, com esquemas de corte, medidas de refilo e blocos extras.",
+      },
+      ru: {
+        name: "Калькулятор блоков HST для пэчворка",
+        description:
+          "Рассчитайте размер и количество квадратов для блоков HST. Сравните схемы раскроя по 2, 4 или 8 блоков за раз, размеры для подрезки и число запасных блоков.",
+      },
+      sv: {
+        name: "HST-kalkylator för Half Square Triangles",
+        description:
+          "Beräkna storlek och antal kvadrater att skära ut av varje tyg. Jämför 2, 4 eller 8 HST-block åt gången med skärscheman, mått för renskärning och antal block som blir över.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดผ้าสำหรับบล็อก HST",
+        description:
+          "คำนวณขนาดผ้าสี่เหลี่ยมจัตุรัสที่ต้องตัดและจำนวนชิ้นของผ้าแต่ละลาย เปรียบเทียบวิธีทำบล็อก HST ครั้งละ 2, 4 หรือ 8 บล็อก พร้อมแผนภาพการตัด ขนาดหลังเล็ม และจำนวนบล็อกที่เหลือ",
+      },
+      tr: {
+        name: "Kırkyama HST blok hesaplayıcı",
+        description:
+          "İki üçgenden oluşan kare bloklar için kesilecek karelerin boyutunu ve sayısını hesaplayın. 2, 4 ve 8 blokluk kesim şemalarını, düzeltme ölçülerini ve artan blokları karşılaştırın.",
+      },
+      vi: {
+        name: "Tính kích thước cắt vải ghép khối HST",
+        description:
+          "Tính cạnh hình vuông ban đầu và số mảnh cần cắt cho từng loại vải. So sánh cách may 2, 4 hoặc 8 khối HST mỗi lần, xem sơ đồ cắt, kích thước sau khi xén và số khối dư.",
+      },
+      "zh-CN": {
+        name: "半方三角拼块（HST）裁剪计算器",
+        description:
+          "计算拼布用双色半方三角拼块的起始方布尺寸和每种布料的裁片数。比较一次做 2、4 或 8 块的方法，查看裁剪图、修方尺寸和多余块数。",
+      },
+      "zh-TW": {
+        name: "半方三角布塊（HST）裁剪計算機",
+        description:
+          "計算製作半方三角布塊所需的方布尺寸與每款布的裁片數。比較一次做 2、4 或 8 塊的方式，查看裁剪圖、修方尺寸和多出的布塊數。",
       },
     },
   },
@@ -153137,6 +153535,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "safety-stock-calculator",
+    category: "finance",
+    icon: "layers",
+    tags: [
+      "safety stock",
+      "buffer stock",
+      "inventory",
+      "lead time",
+      "demand variability",
+      "service level",
+      "reorder point",
+      "stockout",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مخزون الأمان",
+        description:
+          "قدّر مخزون الأمان من أقصى طلب ومدة توريد أو من مستوى خدمة مستهدف للدورة. اعرض المخزون ونقطة إعادة الطلب بوحدات صحيحة.",
+      },
+      de: {
+        name: "Sicherheitsbestand-Rechner",
+        description:
+          "Sicherheitsbestand aus Höchstbedarf und Lieferzeit oder einem angestrebten Zyklus-Servicegrad berechnen. Zeigt Reserve und Meldebestand in ganzen Einheiten.",
+      },
+      en: {
+        name: "Safety Stock Calculator",
+        description:
+          "Estimate safety stock from peak demand and lead time or a target cycle service level. See the reserve in whole units and the resulting reorder point.",
+      },
+      es: {
+        name: "Calculadora de stock de seguridad",
+        description:
+          "Calcula el stock de seguridad a partir de los máximos de demanda y plazo o de un nivel de servicio por ciclo objetivo. Muestra la reserva y el punto de pedido en unidades enteras.",
+      },
+      fr: {
+        name: "Calculateur de stock de sécurité",
+        description:
+          "Estimez le stock de sécurité selon les maxima de demande et de délai ou un taux de service par cycle cible. Affiche la réserve et le point de commande en unités entières.",
+      },
+      he: {
+        name: "מחשבון מלאי ביטחון",
+        description:
+          "העריכו מלאי ביטחון לפי ביקוש וזמן אספקה מרביים או לפי רמת שירות יעד למחזור. הציגו את המלאי ואת נקודת ההזמנה מחדש ביחידות שלמות.",
+      },
+      hi: {
+        name: "सुरक्षा स्टॉक कैलकुलेटर",
+        description:
+          "अधिकतम मांग और आपूर्ति समय या लक्षित चक्र सेवा स्तर से सुरक्षा स्टॉक का अनुमान लगाएं। पूर्ण इकाइयों में रिज़र्व और रीऑर्डर पॉइंट देखें।",
+      },
+      id: {
+        name: "Kalkulator Stok Pengaman",
+        description:
+          "Perkirakan stok pengaman dari permintaan dan waktu tunggu maksimum atau target tingkat layanan siklus. Lihat cadangan dalam unit bulat dan titik pemesanan ulang.",
+      },
+      it: {
+        name: "Calcolatore delle scorte di sicurezza",
+        description:
+          "Stima le scorte di sicurezza dai massimi di domanda e tempo di consegna o da un livello di servizio per ciclo desiderato. Mostra la riserva e il punto di riordino in unità intere.",
+      },
+      ja: {
+        name: "安全在庫計算機",
+        description:
+          "最大需要とリードタイム、または目標サイクルサービス水準から安全在庫を見積もり、整数の在庫数と発注点を表示します。",
+      },
+      ko: {
+        name: "안전 재고 계산기",
+        description:
+          "최대 수요와 리드 타임 또는 목표 사이클 서비스 수준으로 안전 재고를 추정하고 정수 단위 재고와 재주문점을 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Stok Keselamatan",
+        description:
+          "Anggarkan stok keselamatan daripada permintaan dan masa menunggu maksimum atau sasaran tahap perkhidmatan kitaran. Lihat rizab dalam unit bulat dan titik pesanan semula.",
+      },
+      nl: {
+        name: "Veiligheidsvoorraad calculator",
+        description:
+          "Bereken de veiligheidsvoorraad op basis van maximale vraag en levertijd of een gewenst serviceniveau per cyclus. Bekijk de reserve en het bestelpunt in hele eenheden.",
+      },
+      no: {
+        name: "Beregn sikkerhetslager",
+        description:
+          "Beregn sikkerhetslager ut fra maksimal etterspørsel og ledetid eller ønsket syklusservicenivå. Se reserve og bestillingspunkt i hele enheter.",
+      },
+      pl: {
+        name: "Kalkulator zapasu bezpieczeństwa",
+        description:
+          "Oszacuj zapas bezpieczeństwa na podstawie maksymalnego popytu i czasu dostawy lub docelowego poziomu obsługi cyklu. Zobacz zapas i punkt ponownego zamówienia w pełnych jednostkach.",
+      },
+      pt: {
+        name: "Calculadora de estoque de segurança",
+        description:
+          "Estime o estoque de segurança pelos máximos de demanda e prazo ou por um nível de serviço por ciclo desejado. Veja a reserva e o ponto de pedido em unidades inteiras.",
+      },
+      ru: {
+        name: "Калькулятор страхового запаса",
+        description:
+          "Оцените страховой запас по максимальному спросу и сроку поставки или целевому уровню обслуживания цикла. Узнайте запас и точку заказа в целых единицах.",
+      },
+      sv: {
+        name: "Beräkna säkerhetslager",
+        description:
+          "Beräkna säkerhetslager utifrån maximal efterfrågan och ledtid eller önskad cykelservicenivå. Se reserv och beställningspunkt i hela enheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณสต็อกปลอดภัย",
+        description:
+          "ประมาณสต็อกปลอดภัยจากอุปสงค์และระยะเวลารอสูงสุด หรือระดับบริการต่อรอบเป้าหมาย พร้อมดูจำนวนเต็มและจุดสั่งซื้อใหม่",
+      },
+      tr: {
+        name: "Emniyet Stoku Hesaplayıcı",
+        description:
+          "En yüksek talep ve tedarik süresinden veya hedef çevrim hizmet düzeyinden emniyet stokunu tahmin edin. Rezervi ve yeniden sipariş noktasını tam birimlerle görün.",
+      },
+      vi: {
+        name: "Máy tính tồn kho an toàn",
+        description:
+          "Ước tính tồn kho an toàn từ nhu cầu và thời gian chờ tối đa hoặc mức dịch vụ chu kỳ mục tiêu. Xem lượng dự trữ theo đơn vị nguyên và điểm đặt hàng lại.",
+      },
+      "zh-CN": {
+        name: "安全库存计算器",
+        description:
+          "根据最大需求和提前期或目标周期服务水平估算安全库存，查看以整数表示的库存储备和再订货点。",
+      },
+      "zh-TW": {
+        name: "安全庫存計算機",
+        description:
+          "根據最大需求與前置時間或目標週期服務水準估算安全庫存，查看整數庫存量與再訂購點。",
+      },
+    },
+  },
+  {
     slug: "sales-commission-calculator",
     category: "finance",
     icon: "badge-percent",
@@ -153529,6 +154059,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "SAML 回應檢視器",
         description:
           "解碼 Base64 SAML 回應或貼上 SAML 2.0 XML，排查 SSO 問題。在瀏覽器本機檢視狀態、簽發者、對象、接收者和有效時間。",
+      },
+    },
+  },
+  {
+    slug: "samples-to-ms-converter",
+    category: "audio",
+    secondaryCategories: ["music"],
+    icon: "audio-lines",
+    tags: [
+      "samples to milliseconds",
+      "ms to samples",
+      "audio buffer size",
+      "sample rate",
+      "audio latency calculator",
+      "plugin delay",
+      "sample frames",
+      "DAW",
+    ],
+    locales: {
+      ar: {
+        name: "محول العينات إلى مللي ثانية",
+        description:
+          "حوّل عينات الصوت إلى مللي ثانية والعكس عند أي معدل عينات من 1 إلى 1,000,000 Hz وقارن مدد المخازن الصوتية.",
+      },
+      de: {
+        name: "Samples in Millisekunden umrechnen",
+        description:
+          "Wandle Audio-Samples bei Abtastraten von 1 bis 1.000.000 Hz in Millisekunden und zurück um. Ermittle die nächste ganze Samplezahl und vergleiche Pufferdauern.",
+      },
+      en: {
+        name: "Samples to Milliseconds Converter",
+        description:
+          "Convert audio samples to ms and back at any sample rate from 1 to 1,000,000 Hz. Find the nearest whole sample and compare audio buffer durations.",
+      },
+      es: {
+        name: "Conversor de muestras a milisegundos",
+        description:
+          "Convierte muestras de audio a ms y viceversa con frecuencias de 1 a 1.000.000 Hz. Calcula el número entero más cercano y compara duraciones de búfer.",
+      },
+      fr: {
+        name: "Convertisseur d’échantillons en millisecondes",
+        description:
+          "Convertissez les échantillons audio en ms et inversement à une fréquence de 1 à 1 000 000 Hz. Trouvez le nombre entier le plus proche et comparez les durées de tampon.",
+      },
+      he: {
+        name: "ממיר דגימות למילישניות",
+        description:
+          "המירו דגימות שמע למילישניות ולהפך לפי קצב דגימה מ־1 עד 1,000,000 Hz והשוו משכי מאגר שמע.",
+      },
+      hi: {
+        name: "सैंपल से मिलीसेकंड कन्वर्टर",
+        description:
+          "1 से 10,00,000 Hz तक किसी भी सैंपल दर पर ऑडियो सैंपल और मिलीसेकंड बदलें और बफ़र अवधि की तुलना करें।",
+      },
+      id: {
+        name: "Konverter Sampel ke Milidetik",
+        description:
+          "Konversi sampel audio ke ms dan sebaliknya pada laju sampel 1 hingga 1.000.000 Hz. Bandingkan durasi buffer audio.",
+      },
+      it: {
+        name: "Convertitore campioni in millisecondi",
+        description:
+          "Converti campioni audio in ms e viceversa con frequenze da 1 a 1.000.000 Hz. Trova il numero intero più vicino e confronta la durata dei buffer.",
+      },
+      ja: {
+        name: "サンプル数とミリ秒の変換ツール",
+        description:
+          "1〜1,000,000 Hzの任意のサンプルレートで、音声のサンプル数とミリ秒を相互に変換します。最も近い整数のサンプル数を求め、バッファーの時間を比較できます。",
+      },
+      ko: {
+        name: "샘플과 밀리초 변환기",
+        description:
+          "1~1,000,000 Hz의 샘플 레이트에서 오디오 샘플과 밀리초를 서로 변환합니다. 가장 가까운 정수 샘플 수를 찾고 오디오 버퍼 길이를 비교하세요.",
+      },
+      ms: {
+        name: "Penukar Sampel kepada Milisaat",
+        description:
+          "Tukar sampel audio kepada ms dan sebaliknya pada kadar sampel 1 hingga 1,000,000 Hz. Bandingkan tempoh penimbal audio.",
+      },
+      nl: {
+        name: "Samples naar milliseconden omrekenen",
+        description:
+          "Reken audiosamples om naar ms en terug bij samplefrequenties van 1 tot 1.000.000 Hz. Bepaal het dichtstbijzijnde hele aantal en vergelijk bufferduren.",
+      },
+      no: {
+        name: "Konverter samplinger til millisekunder",
+        description:
+          "Konverter lydsamplinger til ms og tilbake ved samplingsfrekvenser fra 1 til 1 000 000 Hz. Finn nærmeste hele antall og sammenlign buffervarigheter.",
+      },
+      pl: {
+        name: "Konwerter próbek na milisekundy",
+        description:
+          "Przeliczaj próbki audio na milisekundy i odwrotnie przy częstotliwości próbkowania od 1 do 1 000 000 Hz. Znajdź najbliższą całkowitą liczbę próbek i porównaj czas trwania buforów.",
+      },
+      pt: {
+        name: "Conversor de amostras para milissegundos",
+        description:
+          "Converta amostras de áudio em ms e vice-versa com taxas de 1 a 1.000.000 Hz. Encontre o número inteiro mais próximo e compare durações de buffer.",
+      },
+      ru: {
+        name: "Конвертер сэмплов в миллисекунды",
+        description:
+          "Переводите аудиосэмплы в миллисекунды и обратно при частоте дискретизации от 1 до 1 000 000 Hz. Находите ближайшее целое число сэмплов и сравнивайте длительность буферов.",
+      },
+      sv: {
+        name: "Omvandla samplingar till millisekunder",
+        description:
+          "Omvandla ljudsamplingar till ms och tillbaka vid samplingsfrekvenser från 1 till 1 000 000 Hz. Hitta närmaste heltal och jämför bufferttider.",
+      },
+      th: {
+        name: "เครื่องแปลงแซมเปิลเป็นมิลลิวินาที",
+        description:
+          "แปลงจำนวนแซมเปิลเสียงเป็นมิลลิวินาทีและย้อนกลับที่อัตรา 1 ถึง 1,000,000 Hz พร้อมเปรียบเทียบระยะเวลาบัฟเฟอร์",
+      },
+      tr: {
+        name: "Örnekten Milisaniyeye Dönüştürücü",
+        description:
+          "1 ile 1.000.000 Hz arasındaki örnekleme hızlarında ses örneklerini milisaniyeye ve tersine dönüştürün. En yakın tam örnek sayısını bulun ve ses arabelleği sürelerini karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ đổi mẫu sang mili giây",
+        description:
+          "Chuyển mẫu âm thanh sang ms và ngược lại ở tần số lấy mẫu từ 1 đến 1.000.000 Hz. So sánh thời lượng bộ đệm.",
+      },
+      "zh-CN": {
+        name: "音频采样点与毫秒转换器",
+        description:
+          "按项目采样率将音频采样点数换算成毫秒，或从毫秒反推最接近的整数采样点数。比较不同缓冲区大小对应的时长，检查插件延迟和剪辑偏移量。",
+      },
+      "zh-TW": {
+        name: "取樣數與毫秒轉換器",
+        description:
+          "在 1 至 1,000,000 Hz 的任意取樣率下雙向轉換音訊取樣數和毫秒。找出最接近的整數取樣數並比較音訊緩衝區時長。",
       },
     },
   },
@@ -187852,6 +188515,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "婚禮座位表製作工具",
         description:
           "免費製作婚宴或活動座位表。匯入賓客名單、拖曳賓客排桌、檢查漏排和超額桌次，並列印桌位配置圖或匯出報到名單。",
+      },
+    },
+  },
+  {
+    slug: "weekly-meal-planner",
+    category: "time",
+    secondaryCategories: ["pdf"],
+    icon: "utensils",
+    tags: [
+      "weekly meal planner",
+      "meal plan template",
+      "weekly menu",
+      "grocery list",
+      "shopping list",
+      "meal prep",
+      "printable",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "مخطط الوجبات الأسبوعي",
+        description:
+          "خطط للفطور والغداء والعشاء على مدار سبعة أيام. انسخ قائمة التسوق أو اطبع مخططًا فارغًا أو احفظ قائمة الوجبات وقائمة التسوق الأسبوعية بصيغة PDF.",
+      },
+      de: {
+        name: "Wochenplan für Mahlzeiten",
+        description:
+          "Plane Frühstück, Mittag- und Abendessen für sieben Tage. Kopiere deine Einkaufsliste, drucke einen leeren Wochenplan aus oder speichere deinen Speiseplan mit Checkliste als PDF.",
+      },
+      en: {
+        name: "Weekly Meal Planner",
+        description:
+          "Plan breakfast, lunch and dinner for seven days. Copy your grocery list, print a blank meal planner or save your weekly menu and checklist as a PDF.",
+      },
+      es: {
+        name: "Planificador semanal de comidas",
+        description:
+          "Planifica desayunos, almuerzos y cenas para siete días. Copia la lista de la compra, imprime un plan vacío o guarda el menú y la lista de comprobación en PDF.",
+      },
+      fr: {
+        name: "Planning des repas de la semaine",
+        description:
+          "Planifiez les petits déjeuners, déjeuners et dîners sur sept jours. Copiez votre liste de courses, imprimez un planning vierge ou enregistrez votre menu et votre liste à cocher en PDF.",
+      },
+      he: {
+        name: "מתכנן ארוחות שבועי",
+        description:
+          "תכננו ארוחות בוקר, צהריים וערב לשבעה ימים. העתיקו רשימת קניות, הדפיסו תבנית ריקה או שמרו את התפריט והרשימה השבועית כקובץ PDF.",
+      },
+      hi: {
+        name: "साप्ताहिक भोजन योजना",
+        description:
+          "सात दिनों के नाश्ते, दोपहर और रात के खाने की योजना बनाएं। खरीदारी सूची कॉपी करें, खाली योजना प्रिंट करें या मेनू और सूची PDF में सेव करें।",
+      },
+      id: {
+        name: "Perencana Menu Mingguan",
+        description:
+          "Rencanakan sarapan, makan siang, dan makan malam selama tujuh hari. Salin daftar belanja, cetak rencana kosong, atau simpan menu dan daftar sebagai PDF.",
+      },
+      it: {
+        name: "Pianificatore settimanale dei pasti",
+        description:
+          "Organizza colazione, pranzo e cena per sette giorni. Copia la lista della spesa, stampa uno schema vuoto o salva il menu e la lista da spuntare in PDF.",
+      },
+      ja: {
+        name: "週間献立プランナー",
+        description:
+          "7日分の朝食、昼食、夕食を計画できます。買い物リストのコピー、空欄の献立表の印刷、献立とリストのPDF保存ができます。",
+      },
+      ko: {
+        name: "주간 식단 계획표",
+        description:
+          "7일간의 아침, 점심, 저녁을 계획하세요. 장보기 목록을 복사하거나 빈 식단표를 인쇄하고, 주간 식단과 목록을 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Perancang Menu Mingguan",
+        description:
+          "Rancang sarapan, makan tengah hari dan makan malam selama tujuh hari. Salin senarai barang dapur, cetak perancang kosong atau simpan menu dan senarai semak mingguan sebagai PDF.",
+      },
+      nl: {
+        name: "Weekmenuplanner",
+        description:
+          "Plan ontbijt, lunch en avondeten voor zeven dagen. Kopieer je boodschappenlijst, print een leeg weekmenu of sla je menu en afvinklijst op als pdf.",
+      },
+      no: {
+        name: "Ukemenyplanlegger",
+        description:
+          "Planlegg frokost, lunsj og middag for sju dager. Kopier handlelisten, skriv ut en tom ukeplan eller lagre ukemenyen og sjekklisten som PDF.",
+      },
+      pl: {
+        name: "Planer posiłków na tydzień",
+        description:
+          "Zaplanuj śniadania, obiady i kolacje na siedem dni. Skopiuj listę zakupów, wydrukuj pusty plan lub zapisz tygodniowe menu i listę jako PDF.",
+      },
+      pt: {
+        name: "Planeador semanal de refeições",
+        description:
+          "Planeie pequenos-almoços, almoços e jantares para sete dias. Copie a lista de compras, imprima um plano em branco ou guarde o menu e a lista de verificação em PDF.",
+      },
+      ru: {
+        name: "Планировщик питания на неделю",
+        description:
+          "Составьте меню завтраков, обедов и ужинов на семь дней. Скопируйте список покупок, распечатайте пустой план или сохраните меню и список в PDF.",
+      },
+      sv: {
+        name: "Veckomenyplanerare",
+        description:
+          "Planera frukost, lunch och middag för sju dagar. Kopiera inköpslistan, skriv ut en tom veckoplanering eller spara veckomenyn och checklistan som PDF.",
+      },
+      th: {
+        name: "วางแผนอาหารรายสัปดาห์",
+        description:
+          "วางแผนอาหารเช้า กลางวัน และเย็นตลอดเจ็ดวัน คัดลอกรายการซื้อของ พิมพ์ตารางเปล่า หรือบันทึกเมนูและรายการเป็น PDF",
+      },
+      tr: {
+        name: "Haftalık Yemek Planlayıcı",
+        description:
+          "Yedi gün için kahvaltı, öğle ve akşam yemeklerini planlayın. Alışveriş listenizi kopyalayın, boş bir plan yazdırın veya haftalık menünüzü ve listenizi PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Lập thực đơn tuần",
+        description:
+          "Lên kế hoạch bữa sáng, trưa và tối trong bảy ngày. Sao chép danh sách mua sắm, in bảng trống hoặc lưu thực đơn và danh sách dưới dạng PDF.",
+      },
+      "zh-CN": {
+        name: "一周食谱计划表",
+        description:
+          "规划七天的早餐、午餐和晚餐。复制购物清单、打印空白计划表，或将菜单和清单保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "一週菜單規劃表",
+        description:
+          "規劃七天的早餐、午餐和晚餐。複製採買清單、列印空白計畫表，或將菜單和清單儲存為 PDF。",
       },
     },
   },

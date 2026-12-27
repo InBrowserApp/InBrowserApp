@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Rugzakgewicht berekenen",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Bakkerspercentage berekenen",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "Goodreads-leesstatistieken",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "Google Keep naar Markdown",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Halveringstijd berekenen",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "HST-calculator voor Half Square Triangles",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Veiligheidsvoorraad calculator",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Commissie berekenen",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "SAML-responseviewer",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "Samples naar milliseconden omrekenen",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Tafelindeling voor bruiloften",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "Weekmenuplanner",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",

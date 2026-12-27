@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "登山の装備重量計算ツール",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "ベーカーズパーセント計算機",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "Goodreads 読書統計",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "Google Keep を Markdown に変換",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "半減期計算機",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "ハーフスクエアトライアングル（HST）計算ツール",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "安全在庫計算機",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "販売手数料計算機",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "SAML レスポンスビューアー",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "サンプル数とミリ秒の変換ツール",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "結婚式の席次表作成ツール",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "週間献立プランナー",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",

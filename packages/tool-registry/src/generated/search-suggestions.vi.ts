@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Tính trọng lượng ba lô trekking",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Máy tính tỷ lệ phần trăm làm bánh",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "Thống kê đọc sách Goodreads",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "Google Keep sang Markdown",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Máy tính chu kỳ bán rã",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "Tính kích thước cắt vải ghép khối HST",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Máy tính tồn kho an toàn",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Công cụ tính hoa hồng bán hàng",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Trình xem phản hồi SAML",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "Công cụ đổi mẫu sang mili giây",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Tạo sơ đồ chỗ ngồi tiệc cưới",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "Lập thực đơn tuần",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",

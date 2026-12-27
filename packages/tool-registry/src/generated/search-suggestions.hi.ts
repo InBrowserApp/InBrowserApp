@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "ट्रेकिंग बैग का वज़न कैलकुलेटर",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "बेकर प्रतिशत कैलकुलेटर",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "Goodreads पढ़ने के आँकड़े",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "Google Keep से Markdown",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "अर्धायु कैलकुलेटर",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "हाफ़ स्क्वायर ट्रायंगल (HST) कैलकुलेटर",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "सुरक्षा स्टॉक कैलकुलेटर",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "बिक्री कमीशन कैलकुलेटर",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "SAML Response व्यूअर",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "सैंपल से मिलीसेकंड कन्वर्टर",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "शादी का सीटिंग चार्ट बनाएं",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "साप्ताहिक भोजन योजना",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",

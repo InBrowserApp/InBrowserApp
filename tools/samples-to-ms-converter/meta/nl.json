@@ -1,0 +1,4 @@
+{
+  "name": "Samples naar milliseconden omrekenen",
+  "description": "Reken audiosamples om naar ms en terug bij samplefrequenties van 1 tot 1.000.000 Hz. Bepaal het dichtstbijzijnde hele aantal en vergelijk bufferduren."
+}

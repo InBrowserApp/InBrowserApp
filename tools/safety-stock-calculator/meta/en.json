@@ -1,0 +1,4 @@
+{
+  "name": "Safety Stock Calculator",
+  "description": "Estimate safety stock from peak demand and lead time or a target cycle service level. See the reserve in whole units and the resulting reorder point."
+}

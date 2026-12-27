@@ -1,0 +1,16 @@
+{
+  "first": "每週起始日",
+  "print": "列印或儲存 PDF",
+  "clear": "清除",
+  "undo": "復原清除",
+  "day": "星期",
+  "breakfast": "早餐",
+  "lunch": "午餐",
+  "dinner": "晚餐",
+  "list": "採買清單",
+  "hint": "每行輸入一項。",
+  "copy": "複製清單",
+  "copied": "已複製",
+  "failed": "無法複製",
+  "title": "一週菜單規劃表"
+}

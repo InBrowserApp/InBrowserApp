@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calcul du poids du sac à dos",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Calculateur de pourcentage du boulanger",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "Statistiques de lecture Goodreads",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "Google Keep vers Markdown",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Calculateur de demi-vie",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "Calculateur de carrés bicolores HST",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculateur de stock de sécurité",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculateur de commission sur ventes",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Visionneuse de réponses SAML",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "Convertisseur d’échantillons en millisecondes",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Plan de table de mariage en ligne",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "Planning des repas de la semaine",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",

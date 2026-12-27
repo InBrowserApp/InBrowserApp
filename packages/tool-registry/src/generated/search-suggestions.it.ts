@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calcolo del peso dello zaino",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Calcolatore percentuale del panettiere",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "Statistiche di lettura Goodreads",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "Da Google Keep a Markdown",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Calcolatore del tempo di dimezzamento",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "Calcolatore per blocchi HST da patchwork",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calcolatore delle scorte di sicurezza",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Calcolatore provvigioni di vendita",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Visualizzatore di risposte SAML",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "Convertitore campioni in millisecondi",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Piano dei tavoli per matrimoni",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "Pianificatore settimanale dei pasti",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",

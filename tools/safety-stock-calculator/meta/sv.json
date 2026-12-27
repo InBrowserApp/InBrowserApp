@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna säkerhetslager",
+  "description": "Beräkna säkerhetslager utifrån maximal efterfrågan och ledtid eller önskad cykelservicenivå. Se reserv och beställningspunkt i hela enheter."
+}

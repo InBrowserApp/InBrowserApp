@@ -1,0 +1,18 @@
+{
+  "rate": "Samplingsfrekvens (Hz)",
+  "input": "Konverter fra",
+  "samples": "Samplinger",
+  "ms": "Millisekunder",
+  "nearest": "Nærmeste hele antall samplinger",
+  "actual": "Varighet etter avrunding",
+  "buffers": "Buffervarighet",
+  "note": "Én buffer ved valgt frekvens. Total latenstid avhenger også av lydgrensesnitt, driver og programtillegg.",
+  "rateError": "Oppgi et heltall fra 1 til 1 000 000 Hz.",
+  "samplesError": "Oppgi et ikke-negativt heltall med opptil 12 sifre.",
+  "msError": "Oppgi null eller mer med opptil 9 sifre før og 6 etter desimaltegnet.",
+  "empty": "Oppgi samplingsfrekvens og en verdi.",
+  "reset": "Tilbakestill",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

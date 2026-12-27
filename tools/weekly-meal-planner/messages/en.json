@@ -1,0 +1,16 @@
+{
+  "first": "Start week on",
+  "print": "Print or save PDF",
+  "clear": "Clear",
+  "undo": "Undo clear",
+  "day": "Day",
+  "breakfast": "Breakfast",
+  "lunch": "Lunch",
+  "dinner": "Dinner",
+  "list": "Grocery list",
+  "hint": "Add one item per line.",
+  "copy": "Copy list",
+  "copied": "Copied",
+  "failed": "Could not copy",
+  "title": "Weekly meal plan"
+}

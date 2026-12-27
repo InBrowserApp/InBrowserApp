@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Rucksackgewicht berechnen",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Bäckerprozent-Rechner",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "Goodreads-Lesestatistik",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "Google Keep in Markdown",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Halbwertszeit-Rechner",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "HST-Rechner für Half Square Triangles",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Sicherheitsbestand-Rechner",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Provision berechnen",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "SAML-Antwort-Betrachter",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "Samples in Millisekunden umrechnen",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Sitzplan für die Hochzeit erstellen",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "Wochenplan für Mahlzeiten",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",

@@ -130,6 +130,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "award-certificate-maker": () => import("@tool/award-certificate-maker/page"),
   "awg-wire-size-converter": () => import("@tool/awg-wire-size-converter/page"),
   "azw3-to-pdf-converter": () => import("@tool/azw3-to-pdf-converter/page"),
+  "backpacking-weight-calculator": () =>
+    import("@tool/backpacking-weight-calculator/page"),
   "bakers-percentage-calculator": () =>
     import("@tool/bakers-percentage-calculator/page"),
   "balance-transfer-calculator": () =>
@@ -707,6 +709,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gltf-to-glb-converter": () => import("@tool/gltf-to-glb-converter/page"),
   "gltf-viewer": () => import("@tool/gltf-viewer/page"),
   "go-sgf-editor": () => import("@tool/go-sgf-editor/page"),
+  "goodreads-reading-stats": () => import("@tool/goodreads-reading-stats/page"),
   "google-keep-to-markdown": () => import("@tool/google-keep-to-markdown/page"),
   "google-shopping-feed-validator": () =>
     import("@tool/google-shopping-feed-validator/page"),
@@ -742,6 +745,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gzip-file-compressor": () => import("@tool/gzip-file-compressor/page"),
   "habit-tracker": () => import("@tool/habit-tracker/page"),
   "half-life-calculator": () => import("@tool/half-life-calculator/page"),
+  "half-square-triangle-calculator": () =>
+    import("@tool/half-square-triangle-calculator/page"),
   "halftone-image-generator": () =>
     import("@tool/halftone-image-generator/page"),
   "har-analyzer": () => import("@tool/har-analyzer/page"),
@@ -1509,10 +1514,12 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "running-pace-calculator": () => import("@tool/running-pace-calculator/page"),
   "s3-file-manager": () => import("@tool/s3-file-manager/page"),
   "safetensors-viewer": () => import("@tool/safetensors-viewer/page"),
+  "safety-stock-calculator": () => import("@tool/safety-stock-calculator/page"),
   "sales-commission-calculator": () =>
     import("@tool/sales-commission-calculator/page"),
   "sales-tax-calculator": () => import("@tool/sales-tax-calculator/page"),
   "saml-response-viewer": () => import("@tool/saml-response-viewer/page"),
+  "samples-to-ms-converter": () => import("@tool/samples-to-ms-converter/page"),
   "sankey-diagram-maker": () => import("@tool/sankey-diagram-maker/page"),
   "savings-goal-calculator": () => import("@tool/savings-goal-calculator/page"),
   "savings-withdrawal-calculator": () =>
@@ -1852,6 +1859,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "webm-to-mp4-converter": () => import("@tool/webm-to-mp4-converter/page"),
   "wedding-seating-chart-maker": () =>
     import("@tool/wedding-seating-chart-maker/page"),
+  "weekly-meal-planner": () => import("@tool/weekly-meal-planner/page"),
   "weighted-average-calculator": () =>
     import("@tool/weighted-average-calculator/page"),
   "wet-bulb-calculator": () => import("@tool/wet-bulb-calculator/page"),

@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة وزن حقيبة الظهر",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة نسبة الخبّاز",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "إحصاءات القراءة في Goodreads",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "تحويل Google Keep إلى Markdown",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "حاسبة عمر النصف",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "حاسبة مربعات المثلثين للباتشورك (HST)",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة مخزون الأمان",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة عمولة المبيعات",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "عارض استجابة SAML",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "محول العينات إلى مللي ثانية",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "أداة تخطيط جلوس حفلات الزفاف",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "مخطط الوجبات الأسبوعي",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",

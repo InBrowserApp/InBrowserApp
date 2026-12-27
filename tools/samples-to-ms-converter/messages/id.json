@@ -1,0 +1,18 @@
+{
+  "rate": "Laju sampel (Hz)",
+  "input": "Konversi dari",
+  "samples": "Sampel",
+  "ms": "Milidetik",
+  "nearest": "Jumlah sampel bulat terdekat",
+  "actual": "Durasi setelah pembulatan",
+  "buffers": "Durasi buffer",
+  "note": "Satu buffer pada laju terpilih. Latensi total juga bergantung pada antarmuka, driver, dan plug-in.",
+  "rateError": "Masukkan bilangan bulat dari 1 hingga 1.000.000 Hz.",
+  "samplesError": "Masukkan bilangan bulat tidak negatif hingga 12 digit.",
+  "msError": "Masukkan nol atau lebih dengan maksimal 9 digit sebelum desimal dan 6 sesudahnya.",
+  "empty": "Masukkan laju sampel dan nilai yang akan dikonversi.",
+  "reset": "Atur ulang",
+  "copy": "Salin",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

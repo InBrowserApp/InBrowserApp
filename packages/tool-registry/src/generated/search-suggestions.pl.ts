@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator wagi plecaka",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator procentów piekarskich",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "Statystyki czytania Goodreads",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "Google Keep do Markdown",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Kalkulator czasu połowicznego rozpadu",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "Kalkulator bloków HST do patchworku",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator zapasu bezpieczeństwa",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator prowizji od sprzedaży",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Przeglądarka odpowiedzi SAML",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "Konwerter próbek na milisekundy",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Kreator planu usadzenia gości na weselu",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "Planer posiłków na tydzień",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",

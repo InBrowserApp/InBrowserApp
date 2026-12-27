@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Backpacking Weight Calculator",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Baker’s Percentage Calculator",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "Goodreads Reading Stats",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "Google Keep to Markdown",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Half-Life Calculator",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "Half-Square Triangle Calculator",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Safety Stock Calculator",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Sales Commission Calculator",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "SAML Response Viewer",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "Samples to Milliseconds Converter",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Wedding Seating Chart Maker",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "Weekly Meal Planner",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",

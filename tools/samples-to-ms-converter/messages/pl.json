@@ -1,0 +1,18 @@
+{
+  "rate": "Częstotliwość próbkowania (Hz)",
+  "input": "Przelicz z",
+  "samples": "Próbki",
+  "ms": "Milisekundy",
+  "nearest": "Najbliższa całkowita liczba próbek",
+  "actual": "Czas po zaokrągleniu",
+  "buffers": "Czas trwania bufora",
+  "note": "Jeden bufor przy wybranej częstotliwości. Całkowite opóźnienie zależy też od interfejsu, sterownika i wtyczek.",
+  "rateError": "Wpisz liczbę całkowitą od 1 do 1 000 000 Hz.",
+  "samplesError": "Wpisz nieujemną liczbę całkowitą o maksymalnie 12 cyfrach.",
+  "msError": "Wpisz zero lub więcej, maksymalnie 9 cyfr przed separatorem i 6 po nim.",
+  "empty": "Wpisz częstotliwość próbkowania i wartość do przeliczenia.",
+  "reset": "Resetuj",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

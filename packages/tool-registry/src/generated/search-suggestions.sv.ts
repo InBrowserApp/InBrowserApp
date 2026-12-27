@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beräkna packvikt för vandring",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkylator för bagarprocent",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "Lässtatistik från Goodreads",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "Google Keep till Markdown",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Beräkna halveringstid",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "HST-kalkylator för Half Square Triangles",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Beräkna säkerhetslager",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Provisionskalkylator",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "SAML-svarsvisare",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "Omvandla samplingar till millisekunder",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Skapa bordsplacering för bröllop",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "Veckomenyplanerare",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",

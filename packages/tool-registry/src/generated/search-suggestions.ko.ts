@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "백패킹 배낭 무게 계산기",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "베이커스 퍼센트 계산기",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "Goodreads 독서 통계",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "Google Keep을 Markdown으로 변환",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "반감기 계산기",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "하프 스퀘어 트라이앵글(HST) 계산기",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "안전 재고 계산기",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "판매 수수료 계산기",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "SAML 응답 뷰어",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "샘플과 밀리초 변환기",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "결혼식 좌석 배치도 만들기",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "주간 식단 계획표",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",

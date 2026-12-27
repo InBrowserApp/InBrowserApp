@@ -1,0 +1,77 @@
+.meal-print {
+  display: none;
+}
+@media print {
+  @page meals {
+    size: portrait;
+    margin: 12mm;
+  }
+  body:has(> .meal-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .meal-print) > :not(.meal-print) {
+    display: none !important;
+  }
+  .meal-print {
+    display: block;
+    page: meals;
+    color: black;
+    background: white;
+    font: 11pt/1.35 sans-serif;
+    overflow-wrap: anywhere;
+  }
+  .meal-print h1 {
+    font-size: 18pt;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 5mm;
+  }
+  .meal-print table {
+    table-layout: fixed;
+    width: 100%;
+    border-collapse: collapse;
+  }
+  .meal-print :is(th, td) {
+    border: 1px solid #777;
+    padding: 2mm;
+    white-space: pre-wrap;
+  }
+  .meal-print th {
+    font-size: 10pt;
+    font-weight: bold;
+  }
+  .meal-print tr {
+    break-inside: avoid;
+  }
+  .meal-print td {
+    height: 21mm;
+    vertical-align: top;
+  }
+  .meal-print h2 {
+    font-size: 14pt;
+    font-weight: bold;
+    margin: 5mm 0 1mm;
+    break-after: avoid;
+  }
+  .meal-print ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 7mm;
+  }
+  .meal-print li {
+    break-inside: avoid;
+    min-height: 9mm;
+    border-bottom: 1px solid #aaa;
+    padding-block: 1.5mm;
+  }
+  .meal-print li::before {
+    content: "";
+    display: inline-block;
+    width: 3.5mm;
+    height: 3.5mm;
+    border: 1px solid;
+    margin-inline-end: 2mm;
+  }
+}

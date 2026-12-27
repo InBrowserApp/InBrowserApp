@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator zapasu bezpieczeństwa",
+  "description": "Oszacuj zapas bezpieczeństwa na podstawie maksymalnego popytu i czasu dostawy lub docelowego poziomu obsługi cyklu. Zobacz zapas i punkt ponownego zamówienia w pełnych jednostkach."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur d’échantillons en millisecondes",
+  "description": "Convertissez les échantillons audio en ms et inversement à une fréquence de 1 à 1 000 000 Hz. Trouvez le nombre entier le plus proche et comparez les durées de tampon."
+}

@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Berat Beg Mendaki",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Peratusan Pembuat Roti",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "Statistik Bacaan Goodreads",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "Google Keep ke Markdown",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Kalkulator Separuh Hayat",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "Kalkulator Half-Square Triangle (HST)",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Stok Keselamatan",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Komisen Jualan",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Pemapar Respons SAML",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "Penukar Sampel kepada Milisaat",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Pelan Tempat Duduk Majlis Perkahwinan",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "Perancang Menu Mingguan",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",

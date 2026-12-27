@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beregn sekkvekt for tur",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator for bakerprosent",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "Lesestatistikk for Goodreads",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "Google Keep til Markdown",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Beregn halveringstid",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "HST-kalkulator for Half Square Triangles",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Beregn sikkerhetslager",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Provisjonskalkulator",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "SAML-svarviser",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "Konverter samplinger til millisekunder",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Lag bordplan til bryllup",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "Ukemenyplanlegger",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",

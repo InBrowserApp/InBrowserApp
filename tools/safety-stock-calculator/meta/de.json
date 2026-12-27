@@ -1,0 +1,4 @@
+{
+  "name": "Sicherheitsbestand-Rechner",
+  "description": "Sicherheitsbestand aus Höchstbedarf und Lieferzeit oder einem angestrebten Zyklus-Servicegrad berechnen. Zeigt Reserve und Meldebestand in ganzen Einheiten."
+}

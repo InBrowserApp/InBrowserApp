@@ -1,0 +1,18 @@
+{
+  "rate": "Kadar sampel (Hz)",
+  "input": "Tukar daripada",
+  "samples": "Sampel",
+  "ms": "Milisaat",
+  "nearest": "Bilangan sampel bulat terdekat",
+  "actual": "Tempoh selepas pembundaran",
+  "buffers": "Tempoh penimbal",
+  "note": "Satu penimbal pada kadar dipilih. Latensi keseluruhan juga bergantung pada antara muka, pemacu dan pemalam.",
+  "rateError": "Masukkan nombor bulat dari 1 hingga 1,000,000 Hz.",
+  "samplesError": "Masukkan nombor bulat bukan negatif sehingga 12 digit.",
+  "msError": "Masukkan sifar atau lebih dengan maksimum 9 digit sebelum titik perpuluhan dan 6 selepasnya.",
+  "empty": "Masukkan kadar sampel dan nilai untuk ditukar.",
+  "reset": "Set semula",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

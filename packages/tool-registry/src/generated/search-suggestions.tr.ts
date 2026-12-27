@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Sırt çantası ağırlığı hesaplama",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Fırıncı Yüzdesi Hesaplayıcı",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "Goodreads Okuma İstatistikleri",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "Google Keep’ten Markdown’a",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Yarı Ömür Hesaplayıcı",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "Kırkyama HST blok hesaplayıcı",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Emniyet Stoku Hesaplayıcı",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Satış Komisyonu Hesaplayıcı",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "SAML Yanıt Görüntüleyici",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "Örnekten Milisaniyeye Dönüştürücü",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Düğün Oturma Planı Hazırlama Aracı",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "Haftalık Yemek Planlayıcı",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",

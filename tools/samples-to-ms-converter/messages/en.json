@@ -1,0 +1,18 @@
+{
+  "rate": "Sample rate (Hz)",
+  "input": "Convert from",
+  "samples": "Samples",
+  "ms": "Milliseconds",
+  "nearest": "Nearest whole sample count",
+  "actual": "Duration after rounding",
+  "buffers": "Buffer duration",
+  "note": "One buffer at the selected rate. Total latency also depends on your interface, driver and plug-ins.",
+  "rateError": "Enter a whole number from 1 to 1,000,000 Hz.",
+  "samplesError": "Enter a nonnegative whole number with up to 12 digits.",
+  "msError": "Enter zero or more, with up to 9 digits before the decimal point and 6 after it.",
+  "empty": "Enter a sample rate and a value to convert.",
+  "reset": "Reset",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

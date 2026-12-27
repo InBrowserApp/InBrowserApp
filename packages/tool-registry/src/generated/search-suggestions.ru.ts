@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор веса рюкзака",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Калькулятор пекарских процентов",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "Статистика чтения Goodreads",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "Google Keep в Markdown",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Калькулятор периода полураспада",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "Калькулятор блоков HST для пэчворка",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Калькулятор страхового запаса",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Калькулятор комиссии с продаж",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Просмотр ответа SAML",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "Конвертер сэмплов в миллисекунды",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "План рассадки гостей на свадьбе",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "Планировщик питания на неделю",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",

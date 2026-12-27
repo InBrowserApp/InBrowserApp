@@ -1,0 +1,16 @@
+{
+  "first": "Ngày đầu tuần",
+  "print": "In hoặc lưu PDF",
+  "clear": "Xóa",
+  "undo": "Hoàn tác xóa",
+  "day": "Ngày",
+  "breakfast": "Bữa sáng",
+  "lunch": "Bữa trưa",
+  "dinner": "Bữa tối",
+  "list": "Danh sách mua sắm",
+  "hint": "Nhập mỗi món trên một dòng.",
+  "copy": "Sao chép danh sách",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "title": "Thực đơn tuần"
+}

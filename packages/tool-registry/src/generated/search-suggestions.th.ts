@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณน้ำหนักเป้เดินป่า",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณเปอร์เซ็นต์เบเกอร์",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "สถิติการอ่าน Goodreads",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "Google Keep เป็น Markdown",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "เครื่องคำนวณครึ่งชีวิต",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "เครื่องคำนวณขนาดผ้าสำหรับบล็อก HST",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณสต็อกปลอดภัย",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณค่าคอมมิชชันจากยอดขาย",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "โปรแกรมดูการตอบกลับ SAML",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "เครื่องแปลงแซมเปิลเป็นมิลลิวินาที",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "เครื่องมือจัดผังที่นั่งงานแต่งงาน",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "วางแผนอาหารรายสัปดาห์",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",

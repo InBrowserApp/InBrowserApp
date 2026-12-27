@@ -1,0 +1,16 @@
+{
+  "first": "一周起始日",
+  "print": "打印或保存 PDF",
+  "clear": "清空",
+  "undo": "撤销清空",
+  "day": "星期",
+  "breakfast": "早餐",
+  "lunch": "午餐",
+  "dinner": "晚餐",
+  "list": "购物清单",
+  "hint": "每行输入一项。",
+  "copy": "复制清单",
+  "copied": "已复制",
+  "failed": "无法复制",
+  "title": "一周食谱计划表"
+}

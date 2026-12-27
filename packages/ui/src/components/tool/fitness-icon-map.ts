@@ -1,5 +1,6 @@
 import {
   Activity,
+  Backpack,
   Bike,
   Dumbbell,
   Scale,
@@ -8,6 +9,7 @@ import {
 
 export const fitnessIcons = {
   activity: Activity,
+  backpack: Backpack,
   bike: Bike,
   dumbbell: Dumbbell,
   scale: Scale,

@@ -1,0 +1,4 @@
+{
+  "name": "Thống kê đọc sách Goodreads",
+  "description": "Mở tệp CSV xuất từ Goodreads để xem số sách đã đọc theo năm và tháng, tổng số trang, điểm đánh giá trung bình và tác giả được đọc nhiều nhất. Thư viện của bạn ở lại trong trình duyệt."
+}

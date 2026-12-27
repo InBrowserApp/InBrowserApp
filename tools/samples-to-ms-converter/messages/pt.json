@@ -1,0 +1,18 @@
+{
+  "rate": "Taxa de amostragem (Hz)",
+  "input": "Converter de",
+  "samples": "Amostras",
+  "ms": "Milissegundos",
+  "nearest": "Número inteiro de amostras mais próximo",
+  "actual": "Duração após arredondamento",
+  "buffers": "Duração do buffer",
+  "note": "Um buffer na taxa escolhida. A latência total também depende da interface, do driver e dos plug-ins.",
+  "rateError": "Informe um inteiro de 1 a 1.000.000 Hz.",
+  "samplesError": "Informe um inteiro não negativo com até 12 dígitos.",
+  "msError": "Informe zero ou mais com até 9 dígitos antes da vírgula e 6 depois.",
+  "empty": "Informe uma taxa de amostragem e um valor.",
+  "reset": "Redefinir",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

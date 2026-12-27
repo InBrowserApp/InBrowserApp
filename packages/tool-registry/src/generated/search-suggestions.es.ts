@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora del peso de la mochila",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Calculadora de porcentaje de panadero",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "Estadísticas de lectura de Goodreads",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "Google Keep a Markdown",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Calculadora de semivida",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "Calculadora de bloques HST para patchwork",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de stock de seguridad",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de comisiones de venta",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Visor de respuestas SAML",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "Conversor de muestras a milisegundos",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Creador de planos de mesas para bodas",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "Planificador semanal de comidas",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",

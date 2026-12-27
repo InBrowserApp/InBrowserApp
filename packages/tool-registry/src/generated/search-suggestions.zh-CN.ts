@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "徒步背包重量计算器",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "烘焙百分比计算器",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "Goodreads 阅读统计",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "Google Keep 转 Markdown",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "半衰期计算器",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "半方三角拼块（HST）裁剪计算器",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "安全库存计算器",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "销售提成计算器",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "SAML 响应查看器",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "音频采样点与毫秒转换器",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "婚礼座位表制作工具",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "一周食谱计划表",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",

@@ -8926,6 +8926,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "backpacking-weight-calculator",
+    language: "ar",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "de",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "en",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "es",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "fr",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "he",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "hi",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "id",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "it",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "ja",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "ko",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "ms",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "nl",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "no",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "pl",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "pt",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "ru",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "sv",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "th",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "tr",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "vi",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bakers-percentage-calculator",
     language: "ar",
   },
@@ -49866,6 +49958,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "goodreads-reading-stats",
+    language: "ar",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "de",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "en",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "es",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "fr",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "he",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "hi",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "id",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "it",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "ja",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "ko",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "ms",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "nl",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "no",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "pl",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "pt",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "ru",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "sv",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "th",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "tr",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "vi",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "zh-CN",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "zh-TW",
+  },
+  {
     slug: "google-keep-to-markdown",
     language: "ar",
   },
@@ -52623,6 +52807,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "half-life-calculator",
+    language: "zh-TW",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "ar",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "de",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "en",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "es",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "fr",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "he",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "hi",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "id",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "it",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "ja",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "ko",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "ms",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "nl",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "no",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "pl",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "pt",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "ru",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "sv",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "th",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "tr",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "vi",
+  },
+  {
+    slug: "half-square-triangle-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "half-square-triangle-calculator",
     language: "zh-TW",
   },
   {
@@ -108102,6 +108378,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "safety-stock-calculator",
+    language: "ar",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "de",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "en",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "es",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "fr",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "he",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "hi",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "id",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "it",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "ja",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "ko",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "ms",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "nl",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "no",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "pl",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "pt",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "ru",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "sv",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "th",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "tr",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "vi",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "safety-stock-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "sales-commission-calculator",
     language: "ar",
   },
@@ -108375,6 +108743,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "saml-response-viewer",
+    language: "zh-TW",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "ar",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "de",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "en",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "es",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "fr",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "he",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "hi",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "id",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "it",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "ja",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "ko",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "ms",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "nl",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "no",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "pl",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "pt",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "ru",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "sv",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "th",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "tr",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "vi",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "samples-to-ms-converter",
     language: "zh-TW",
   },
   {
@@ -132571,6 +133031,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "wedding-seating-chart-maker",
+    language: "zh-TW",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "ar",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "de",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "en",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "es",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "fr",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "he",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "hi",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "id",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "it",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "ja",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "ko",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "ms",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "nl",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "no",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "pl",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "pt",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "ru",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "sv",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "th",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "tr",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "vi",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "zh-CN",
+  },
+  {
+    slug: "weekly-meal-planner",
     language: "zh-TW",
   },
   {

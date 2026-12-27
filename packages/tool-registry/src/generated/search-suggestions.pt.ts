@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora de peso da mochila",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Calculadora de porcentagem do padeiro",
     slug: "bakers-percentage-calculator",
   },
@@ -2713,6 +2718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "Estatísticas de leitura do Goodreads",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "document",
     name: "Google Keep para Markdown",
     slug: "google-keep-to-markdown",
@@ -2861,6 +2871,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Calculadora de meia-vida",
     slug: "half-life-calculator",
+  },
+  {
+    category: "math",
+    name: "Calculadora de blocos HST para patchwork",
+    slug: "half-square-triangle-calculator",
   },
   {
     category: "image",
@@ -5879,6 +5894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de estoque de segurança",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de comissão de vendas",
     slug: "sales-commission-calculator",
   },
@@ -5891,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Visualizador de resposta SAML",
     slug: "saml-response-viewer",
+  },
+  {
+    category: "audio",
+    name: "Conversor de amostras para milissegundos",
+    slug: "samples-to-ms-converter",
   },
   {
     category: "diagram",
@@ -7206,6 +7231,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Mapa de mesas para casamento",
     slug: "wedding-seating-chart-maker",
+  },
+  {
+    category: "time",
+    name: "Planeador semanal de refeições",
+    slug: "weekly-meal-planner",
   },
   {
     category: "math",
