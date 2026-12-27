@@ -1,0 +1,4 @@
+{
+  "name": "Google Keep в Markdown",
+  "description": "Преобразуйте заметки Google Keep из ZIP-архива Takeout или файлов JSON в Markdown. Сохраните списки, ярлыки и даты, затем скачайте заметки и доступные медиафайлы для Obsidian."
+}

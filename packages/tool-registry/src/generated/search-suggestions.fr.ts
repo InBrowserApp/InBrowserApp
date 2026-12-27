@@ -2728,6 +2728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "goodreads-reading-stats",
   },
   {
+    category: "document",
+    name: "Google Keep vers Markdown",
+    slug: "google-keep-to-markdown",
+  },
+  {
     category: "web",
     name: "Validateur de flux Google Shopping",
     slug: "google-shopping-feed-validator",

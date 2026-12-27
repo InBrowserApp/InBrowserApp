@@ -1,0 +1,4 @@
+{
+  "name": "Google Keep naar Markdown",
+  "description": "Converteer Google Keep-notities uit een Takeout-ZIP of JSON-bestanden naar Markdown. Behoud checklists, labels en datums en download notities en beschikbare media voor Obsidian."
+}

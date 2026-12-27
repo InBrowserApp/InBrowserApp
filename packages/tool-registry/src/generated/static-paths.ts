@@ -50142,6 +50142,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "google-keep-to-markdown",
+    language: "ar",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "de",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "en",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "es",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "fr",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "he",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "hi",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "id",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "it",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "ja",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "ko",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "ms",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "nl",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "no",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "pl",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "pt",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "ru",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "sv",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "th",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "tr",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "vi",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "zh-CN",
+  },
+  {
+    slug: "google-keep-to-markdown",
+    language: "zh-TW",
+  },
+  {
     slug: "google-shopping-feed-validator",
     language: "ar",
   },
