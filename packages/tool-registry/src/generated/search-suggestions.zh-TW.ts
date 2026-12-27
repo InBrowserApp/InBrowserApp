@@ -4908,6 +4908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "picture-frame-mat-calculator",
   },
   {
+    category: "math",
+    name: "掛畫間距計算機",
+    slug: "picture-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "線上圓餅圖產生器",
     slug: "pie-chart-maker",

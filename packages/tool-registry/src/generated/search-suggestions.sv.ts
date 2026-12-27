@@ -4908,6 +4908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "picture-frame-mat-calculator",
   },
   {
+    category: "math",
+    name: "Beräkna avstånd mellan tavlor",
+    slug: "picture-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Skapa cirkeldiagram",
     slug: "pie-chart-maker",

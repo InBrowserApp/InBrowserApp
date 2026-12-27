@@ -4908,6 +4908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "picture-frame-mat-calculator",
   },
   {
+    category: "math",
+    name: "Calcul de l’espacement entre cadres",
+    slug: "picture-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Créateur de diagrammes circulaires",
     slug: "pie-chart-maker",

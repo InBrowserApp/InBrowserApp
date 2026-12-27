@@ -4908,6 +4908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "picture-frame-mat-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de distancia entre cuadros",
+    slug: "picture-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Generador de gráficos circulares",
     slug: "pie-chart-maker",

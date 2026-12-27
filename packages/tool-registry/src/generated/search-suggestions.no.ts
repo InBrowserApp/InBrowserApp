@@ -4908,6 +4908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "picture-frame-mat-calculator",
   },
   {
+    category: "math",
+    name: "Beregn avstand mellom bilder",
+    slug: "picture-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Lag sektordiagram",
     slug: "pie-chart-maker",

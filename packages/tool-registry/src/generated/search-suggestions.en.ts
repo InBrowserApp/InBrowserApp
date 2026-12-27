@@ -4908,6 +4908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "picture-frame-mat-calculator",
   },
   {
+    category: "math",
+    name: "Picture Spacing Calculator",
+    slug: "picture-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Pie Chart Maker",
     slug: "pie-chart-maker",

@@ -1247,6 +1247,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "piano-chord-finder": () => import("@tool/piano-chord-finder/page"),
   "picture-frame-mat-calculator": () =>
     import("@tool/picture-frame-mat-calculator/page"),
+  "picture-spacing-calculator": () =>
+    import("@tool/picture-spacing-calculator/page"),
   "pie-chart-maker": () => import("@tool/pie-chart-maker/page"),
   "pipe-flow-rate-calculator": () =>
     import("@tool/pipe-flow-rate-calculator/page"),

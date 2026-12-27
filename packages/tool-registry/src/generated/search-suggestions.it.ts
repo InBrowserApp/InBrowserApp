@@ -4908,6 +4908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "picture-frame-mat-calculator",
   },
   {
+    category: "math",
+    name: "Calcolo della distanza tra quadri",
+    slug: "picture-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Generatore di grafici a torta",
     slug: "pie-chart-maker",

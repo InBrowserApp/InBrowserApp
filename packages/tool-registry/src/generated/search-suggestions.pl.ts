@@ -4908,6 +4908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "picture-frame-mat-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator odstępów między obrazami",
+    slug: "picture-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Generator wykresów kołowych",
     slug: "pie-chart-maker",
