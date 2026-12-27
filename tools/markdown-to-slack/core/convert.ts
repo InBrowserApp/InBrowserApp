@@ -12,13 +12,14 @@ function fence(text: string) {
   return "```\n" + text.replace(/`(?=``)/g, "`\u200b") + "\n```"
 }
 
+type Mode = "normal" | "heading" | "plain"
+
 export function convert(source: string) {
   // Marked fills every short table row to the header width before tokenizing.
-  const lines = source.split(/[\r\n]/)
+  const lines = source.split(/\r\n?|\n/)
   if (
     lines.some(
-      (line) =>
-        line.includes("|") && line.split("|").length * lines.length > 500_000
+      (line) => line.split(/\|[ \t]*:?-/).length * lines.length > 500_000
     )
   ) {
     throw new RangeError("Table too large")
@@ -28,15 +29,15 @@ export function convert(source: string) {
   function render(
     tokens: Token[],
     separator = "",
-    plain: boolean | "heading" = false
+    mode: Mode = "normal"
   ): string {
     return tokens
-      .map((token) => format(token as MarkedToken, plain))
+      .map((token) => format(token as MarkedToken, mode))
       .filter(Boolean)
       .join(separator)
   }
 
-  function format(token: MarkedToken, plain: boolean | "heading"): string {
+  function format(token: MarkedToken, mode: Mode): string {
     switch (token.type) {
       case "text":
         return token.tokens
@@ -60,12 +61,12 @@ export function convert(source: string) {
         const content = render(
           token.tokens,
           "",
-          token.type === "heading" ? "heading" : plain
+          token.type === "heading" ? "heading" : mode
         )
-        return plain || !content ? content : mark + content + mark
+        return mode !== "normal" || !content ? content : mark + content + mark
       }
       case "codespan":
-        return plain
+        return mode !== "normal"
           ? escapeText(token.text)
           : "`" + escapeText(token.text) + "`"
       case "code":
@@ -91,17 +92,20 @@ export function convert(source: string) {
         return fence(
           [token.header, ...token.rows]
             .map((row) =>
-              row.map((cell) => render(cell.tokens, "", true)).join("\t")
+              row.map((cell) => render(cell.tokens, "", "plain")).join("\t")
             )
             .join("\n")
         )
       case "image":
       case "link": {
-        const label = render(token.tokens, "", true)
-        if (plain === true) return label
+        const auto = token.type === "link" && token.autolink
+        const label = auto
+          ? escapeText(token.text)
+          : render(token.tokens, "", "plain")
+        if (mode === "plain") return label
         remaining -= token.href.length
         if (remaining < 0) throw new RangeError("Expanded links too long")
-        const url = decodeHTMLStrict(token.href)
+        const url = auto ? token.href : decodeHTMLStrict(token.href)
         if (!/^(?:https?:\/\/|mailto:)[^\s]/i.test(url) || !URL.canParse(url))
           return label || escapeText(url)
         const href = escapeText(url.replace(/[\s|<>]/g, encodeURIComponent))

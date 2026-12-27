@@ -17,6 +17,7 @@ import type en from "./messages/en.json"
 export type Messages = typeof en
 type Result = { text: string } | "error" | "none"
 
+const sectionLimit = 3000
 const panel =
   "grid min-w-0 gap-3 rounded-xl border bg-card p-4 sm:p-5 md:row-span-3 md:grid-rows-subgrid"
 const editor =
@@ -53,20 +54,26 @@ export default function MarkdownToSlack({
   const large =
     source.length > 100_000 ||
     (source.length > 50_000 && Array.from(source).length > 50_000)
-  const convert = useEffectEvent(() => {
+  const convert = useEffectEvent((finish: (result: Result) => void) => {
     run(
       source,
-      (text) => setResult(text ? { text } : "none"),
-      () => setResult("error")
+      (text) => finish(text ? { text } : "none"),
+      () => finish("error")
     )
   })
   useEffect(() => {
     if (large || !source.trim()) return
-    const timer = window.setTimeout(() => convert(), 120)
-    const timeout = window.setTimeout(() => {
-      cancel()
-      setResult((current) => current ?? "error")
-    }, 8000)
+    let timeout: number | undefined
+    const timer = window.setTimeout(() => {
+      timeout = window.setTimeout(() => {
+        cancel()
+        setResult("error")
+      }, 8000)
+      convert((result) => {
+        window.clearTimeout(timeout)
+        setResult(result)
+      })
+    }, 120)
     return () => {
       window.clearTimeout(timer)
       window.clearTimeout(timeout)
@@ -75,26 +82,24 @@ export default function MarkdownToSlack({
   }, [source, large, cancel])
   const text = typeof result === "object" ? result.text : ""
   const length = Array.from(text).length
-  const over = section && length > 3000
-  const output =
-    section && text
-      ? over
-        ? ""
-        : JSON.stringify(
-            { type: "section", text: { type: "mrkdwn", text, verbatim: true } },
-            null,
-            2
-          )
-      : text
+  const over = section && length > sectionLimit
+  let output = over ? "" : text
+  if (section && output) {
+    output = JSON.stringify(
+      { type: "section", text: { type: "mrkdwn", text, verbatim: true } },
+      null,
+      2
+    )
+  }
   const Action = source ? Eraser : BookOpen
   const status = large
-    ? m.large
+    ? "large"
     : over
-      ? m.over
+      ? "over"
       : typeof result === "string"
-        ? m[result]
+        ? result
         : !result && source.trim()
-          ? m.working
+          ? "working"
           : ""
   return (
     <div className="grid gap-4 md:grid-cols-2 md:gap-y-3">
@@ -163,19 +168,19 @@ export default function MarkdownToSlack({
                 {m.length}{" "}
                 <bdi>
                   {length.toLocaleString(lang)}
-                  {section && " / " + (3000).toLocaleString(lang)}
+                  {section && " / " + sectionLimit.toLocaleString(lang)}
                 </bdi>
               </p>
             )}
             {status && (
               <p
                 className={
-                  large || over || result === "error"
+                  status === "large" || status === "over" || status === "error"
                     ? "text-destructive"
                     : undefined
                 }
               >
-                {status}
+                {m[status]}
               </p>
             )}
           </div>

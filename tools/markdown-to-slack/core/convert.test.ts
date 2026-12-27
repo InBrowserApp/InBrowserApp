@@ -37,3 +37,18 @@ test("rejects a sparse table before the lexer expands empty cells", () => {
   const header = "x|".repeat(1000) + "\n" + "---|".repeat(1000)
   expect(() => convert(header + "\nx".repeat(600))).toThrow(RangeError)
 })
+
+test("only resolves character references in Markdown link destinations", () => {
+  expect(
+    convert(
+      "<https://a.org/a&copy;b> https://a.org/a&copy;b [x](https://a.org/a&copy;b)"
+    )
+  ).toBe(
+    "<https://a.org/a&amp;copy;b> <https://a.org/a&amp;copy;b> <https://a.org/a©b|x>"
+  )
+})
+
+test("a wide line of pipes in a code sample is not a table delimiter", () => {
+  const body = "|".repeat(500) + "\n" + "line\n".repeat(1000)
+  expect(convert("~~~\n" + body + "~~~")).toBe("```\n" + body + "```")
+})
