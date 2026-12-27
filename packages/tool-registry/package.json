@@ -1029,6 +1029,7 @@
     "@tool/plant-spacing-calculator": "workspace:*",
     "@tool/playback-speed-calculator": "workspace:*",
     "@tool/plot-digitizer": "workspace:*",
+    "@tool/plus-code-converter": "workspace:*",
     "@tool/ply-to-stl-obj-converter": "workspace:*",
     "@tool/ply-viewer": "workspace:*",
     "@tool/pmtiles-viewer": "workspace:*",

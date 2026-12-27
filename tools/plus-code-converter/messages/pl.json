@@ -1,0 +1,22 @@
+{
+  "encode": "Współrzędne na kod",
+  "decode": "Kod na współrzędne",
+  "point": "Szerokość, długość geograficzna",
+  "hint": "Użyj stopni dziesiętnych, najpierw szerokości. Przy przecinkach dziesiętnych rozdziel wartości średnikiem.",
+  "code": "Plus Code",
+  "alphabet": "Wpisz kod ze znakiem + bez nazw miejsc.",
+  "reference": "Pobliska szerokość i długość geograficzna",
+  "nearby": "Krótki kod powtarza się w różnych miejscach. Wpisz współrzędne blisko celu i sprawdź odtworzony obszar.",
+  "length": "Długość kodu bez znaku +",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "center": "Środek komórki",
+  "southwest": "Narożnik południowo-zachodni",
+  "northeast": "Narożnik północno-wschodni",
+  "empty": "Wpisz lokalizację, aby zobaczyć pełny Plus Code i współrzędne komórki.",
+  "invalidPoint": "Podaj szerokość od −90 do 90 i długość od −180 do 180.",
+  "invalidCode": "Sprawdź znaki, uzupełnienie i położenie znaku +.",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

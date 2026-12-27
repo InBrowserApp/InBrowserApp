@@ -1,0 +1,22 @@
+{
+  "encode": "Koordinat kepada kod",
+  "decode": "Kod kepada koordinat",
+  "point": "Latitud dan longitud",
+  "hint": "Gunakan darjah perpuluhan dengan latitud dahulu. Untuk koma perpuluhan, pisahkan nilai dengan koma bertitik.",
+  "code": "Plus Code",
+  "alphabet": "Masukkan kod dengan tanda + tanpa nama tempat.",
+  "reference": "Latitud dan longitud berdekatan",
+  "nearby": "Kod pendek berulang di tempat berbeza. Masukkan koordinat dekat lokasi yang dimaksudkan dan semak kawasan dipulihkan.",
+  "length": "Panjang kod tanpa tanda +",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "center": "Pusat sel",
+  "southwest": "Sudut barat daya",
+  "northeast": "Sudut timur laut",
+  "empty": "Masukkan lokasi untuk melihat Plus Code penuh dan koordinat sel.",
+  "invalidPoint": "Gunakan latitud −90 hingga 90 dan longitud −180 hingga 180.",
+  "invalidCode": "Semak aksara, pelapik dan kedudukan tanda +.",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,22 @@
+{
+  "encode": "Koordinat ke kode",
+  "decode": "Kode ke koordinat",
+  "point": "Lintang dan bujur",
+  "hint": "Gunakan derajat desimal dengan lintang lebih dulu. Untuk koma desimal, pisahkan nilai dengan titik koma.",
+  "code": "Plus Code",
+  "alphabet": "Masukkan kode dengan tanda + tanpa nama tempat.",
+  "reference": "Lintang dan bujur terdekat",
+  "nearby": "Kode pendek berulang di berbagai tempat. Masukkan koordinat dekat lokasi tujuan dan periksa area hasil.",
+  "length": "Panjang kode tanpa tanda +",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "center": "Pusat sel",
+  "southwest": "Sudut barat daya",
+  "northeast": "Sudut timur laut",
+  "empty": "Masukkan lokasi untuk melihat Plus Code lengkap dan koordinat sel.",
+  "invalidPoint": "Gunakan lintang −90 hingga 90 dan bujur −180 hingga 180.",
+  "invalidCode": "Periksa karakter, padding, dan posisi tanda +.",
+  "copy": "Salin",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

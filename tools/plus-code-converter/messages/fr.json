@@ -1,0 +1,22 @@
+{
+  "encode": "Coordonnées vers code",
+  "decode": "Code vers coordonnées",
+  "point": "Latitude, longitude",
+  "hint": "Utilisez les degrés décimaux, latitude en premier. Avec des virgules décimales, séparez les valeurs par un point-virgule.",
+  "code": "Plus Code",
+  "alphabet": "Saisissez le code avec son signe +. Omettez les noms de lieux.",
+  "reference": "Latitude, longitude proches",
+  "nearby": "Un code court se répète à différents endroits. Saisissez des coordonnées proches du lieu voulu et vérifiez la zone obtenue.",
+  "length": "Longueur du code sans le signe +",
+  "example": "Essayer l’exemple",
+  "clear": "Effacer",
+  "center": "Centre de la cellule",
+  "southwest": "Coin sud-ouest",
+  "northeast": "Coin nord-est",
+  "empty": "Saisissez un lieu pour voir son Plus Code complet et les coordonnées de la cellule.",
+  "invalidPoint": "Utilisez une latitude de −90 à 90 et une longitude de −180 à 180.",
+  "invalidCode": "Vérifiez les caractères, le remplissage et la position du signe +.",
+  "copy": "Copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

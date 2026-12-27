@@ -1,0 +1,22 @@
+{
+  "encode": "Tọa độ sang mã",
+  "decode": "Mã sang tọa độ",
+  "point": "Vĩ độ và kinh độ",
+  "hint": "Dùng độ thập phân, vĩ độ trước. Nếu dùng dấu phẩy thập phân, ngăn cách hai giá trị bằng dấu chấm phẩy.",
+  "code": "Plus Code",
+  "alphabet": "Nhập mã có dấu + và bỏ tên địa điểm.",
+  "reference": "Vĩ độ và kinh độ gần đó",
+  "nearby": "Mã ngắn lặp lại ở nhiều nơi. Nhập tọa độ gần vị trí muốn tìm và kiểm tra khu vực khôi phục.",
+  "length": "Độ dài mã không tính dấu +",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "center": "Tâm ô",
+  "southwest": "Góc tây nam",
+  "northeast": "Góc đông bắc",
+  "empty": "Nhập vị trí để xem Plus Code đầy đủ và tọa độ ô.",
+  "invalidPoint": "Dùng vĩ độ từ −90 đến 90 và kinh độ từ −180 đến 180.",
+  "invalidCode": "Kiểm tra ký tự, phần đệm và vị trí dấu +.",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

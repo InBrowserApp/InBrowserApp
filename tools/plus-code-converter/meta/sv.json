@@ -1,0 +1,4 @@
+{
+  "name": "Plus Code-omvandlare",
+  "description": "Omvandla GPS-koordinater till en Plus Code eller avkoda en kod till latitud, longitud och cellgränser. Återställ en kort kod med en närliggande referenspunkt."
+}

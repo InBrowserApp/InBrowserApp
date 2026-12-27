@@ -1307,6 +1307,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "playback-speed-calculator": () =>
     import("@tool/playback-speed-calculator/page"),
   "plot-digitizer": () => import("@tool/plot-digitizer/page"),
+  "plus-code-converter": () => import("@tool/plus-code-converter/page"),
   "ply-to-stl-obj-converter": () =>
     import("@tool/ply-to-stl-obj-converter/page"),
   "ply-viewer": () => import("@tool/ply-viewer/page"),
