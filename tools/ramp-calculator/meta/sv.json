@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna rampens längd och lutning",
+  "description": "Beräkna horisontellt avstånd och rampens sneda längd utifrån höjdskillnad och lutning. Ange ett uppmätt avstånd för att få lutningen som förhållande, procent och vinkel."
+}

@@ -1,0 +1,22 @@
+{
+  "rise": "Chênh lệch độ cao",
+  "known": "Số đo đã biết",
+  "ratio": "Tỷ lệ dốc (1:n)",
+  "grade": "Độ dốc (%)",
+  "angle": "Góc nghiêng",
+  "run": "Khoảng cách ngang",
+  "length": "Chiều dài mặt dốc",
+  "unit": "Đơn vị",
+  "output": "Đơn vị kết quả",
+  "diagram": "Hình chiếu cạnh của đường dốc",
+  "hint": "Với độ dốc 1:12, nhập 12. Mỗi 1 cm tăng chiều cao cần 12 cm theo phương ngang.",
+  "note": "Một đoạn dốc thẳng, không tính chiếu nghỉ. Hãy kiểm tra riêng quy định địa phương.",
+  "positive": "Nhập số lớn hơn 0.",
+  "angleError": "Nhập góc lớn hơn 0° và nhỏ hơn 90°.",
+  "lengthError": "Chiều dài mặt dốc phải lớn hơn chênh lệch độ cao.",
+  "missing": "Nhập chênh lệch độ cao và một số đo khác để xem kết quả.",
+  "reset": "Đặt lại ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

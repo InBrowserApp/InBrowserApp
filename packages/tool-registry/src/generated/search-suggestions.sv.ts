@@ -5453,6 +5453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rainwater-collection-calculator",
   },
   {
+    category: "math",
+    name: "Beräkna rampens längd och lutning",
+    slug: "ramp-calculator",
+  },
+  {
     category: "random",
     name: "Generator för slumpmässiga koordinater",
     slug: "random-coordinate-generator",

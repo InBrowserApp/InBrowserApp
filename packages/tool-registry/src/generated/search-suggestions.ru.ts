@@ -5453,6 +5453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rainwater-collection-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор длины и уклона пандуса",
+    slug: "ramp-calculator",
+  },
+  {
     category: "random",
     name: "Генератор случайных координат",
     slug: "random-coordinate-generator",

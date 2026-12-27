@@ -100282,6 +100282,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ramp-calculator",
+    language: "ar",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "de",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "en",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "es",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "fr",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "he",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "hi",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "id",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "it",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "ja",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "ko",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "ms",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "nl",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "no",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "pl",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "pt",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "ru",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "sv",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "th",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "tr",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "vi",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "ramp-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "random-coordinate-generator",
     language: "ar",
   },

@@ -1,0 +1,22 @@
+{
+  "rise": "Desnível",
+  "known": "Medida conhecida",
+  "ratio": "Razão (1:n)",
+  "grade": "Inclinação em %",
+  "angle": "Ângulo de inclinação",
+  "run": "Projeção horizontal",
+  "length": "Comprimento inclinado",
+  "unit": "Unidade",
+  "output": "Unidade do resultado",
+  "diagram": "Vista lateral da rampa",
+  "hint": "Para 1:12, digite 12. Cada cm de desnível exige 12 cm na horizontal.",
+  "note": "Um trecho reto sem patamares. Verifique as normas locais separadamente.",
+  "positive": "Informe um número maior que zero.",
+  "angleError": "Digite um ângulo maior que 0° e menor que 90°.",
+  "lengthError": "O comprimento inclinado deve ser maior que o desnível.",
+  "missing": "Informe o desnível e mais uma medida para ver os resultados.",
+  "reset": "Restaurar exemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

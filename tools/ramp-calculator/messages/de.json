@@ -1,0 +1,22 @@
+{
+  "rise": "Höhenunterschied",
+  "known": "Bekanntes Maß",
+  "ratio": "Verhältnis (1:n)",
+  "grade": "Steigung in %",
+  "angle": "Neigungswinkel",
+  "run": "Waagerechte Strecke",
+  "length": "Schräge Länge",
+  "unit": "Einheit",
+  "output": "Ergebniseinheit",
+  "diagram": "Seitenansicht der Rampe",
+  "hint": "Gib für 1:12 die Zahl 12 ein. Pro cm Höhe brauchst du 12 cm in der Waagerechten.",
+  "note": "Ein gerader Rampenlauf ohne Podeste. Prüfe die örtlichen Vorgaben separat.",
+  "positive": "Gib eine Zahl größer als null ein.",
+  "angleError": "Gib einen Winkel größer als 0° und kleiner als 90° ein.",
+  "lengthError": "Die schräge Länge muss größer als der Höhenunterschied sein.",
+  "missing": "Gib den Höhenunterschied und ein weiteres Maß ein.",
+  "reset": "Beispiel zurücksetzen",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

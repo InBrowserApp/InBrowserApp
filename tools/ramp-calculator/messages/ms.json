@@ -1,0 +1,22 @@
+{
+  "rise": "Beza ketinggian",
+  "known": "Ukuran diketahui",
+  "ratio": "Nisbah (1:n)",
+  "grade": "Kecerunan (%)",
+  "angle": "Sudut kecondongan",
+  "run": "Jarak mendatar",
+  "length": "Panjang condong",
+  "unit": "Unit",
+  "output": "Unit hasil",
+  "diagram": "Pandangan sisi tanjakan",
+  "hint": "Untuk 1:12, masukkan 12. Setiap kenaikan 1 cm memerlukan jarak mendatar 12 cm.",
+  "note": "Satu bahagian lurus tanpa pelantar. Semak syarat tempatan secara berasingan.",
+  "positive": "Masukkan nombor lebih daripada sifar.",
+  "angleError": "Masukkan sudut lebih daripada 0° dan kurang daripada 90°.",
+  "lengthError": "Panjang condong mesti melebihi beza ketinggian.",
+  "missing": "Masukkan beza ketinggian dan satu lagi ukuran untuk melihat hasil.",
+  "reset": "Set semula contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

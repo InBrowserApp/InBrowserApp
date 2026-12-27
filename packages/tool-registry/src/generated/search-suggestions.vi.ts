@@ -5453,6 +5453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rainwater-collection-calculator",
   },
   {
+    category: "math",
+    name: "Tính chiều dài và độ dốc đường dốc",
+    slug: "ramp-calculator",
+  },
+  {
     category: "random",
     name: "Trình tạo tọa độ ngẫu nhiên",
     slug: "random-coordinate-generator",

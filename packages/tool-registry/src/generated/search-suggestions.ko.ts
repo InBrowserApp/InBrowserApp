@@ -5453,6 +5453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rainwater-collection-calculator",
   },
   {
+    category: "math",
+    name: "경사로 길이 및 기울기 계산기",
+    slug: "ramp-calculator",
+  },
+  {
     category: "random",
     name: "무작위 좌표 생성기",
     slug: "random-coordinate-generator",

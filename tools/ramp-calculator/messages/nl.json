@@ -1,0 +1,22 @@
+{
+  "rise": "Hoogteverschil",
+  "known": "Bekende maat",
+  "ratio": "Verhouding (1:n)",
+  "grade": "Helling in %",
+  "angle": "Hellingshoek",
+  "run": "Horizontale afstand",
+  "length": "Schuine lengte",
+  "unit": "Eenheid",
+  "output": "Eenheid van de uitkomst",
+  "diagram": "Zijaanzicht van de hellingbaan",
+  "hint": "Vul bij 1:12 het getal 12 in. Per cm hoogte is 12 cm horizontale ruimte nodig.",
+  "note": "Eén recht deel zonder bordessen. Controleer de lokale eisen apart.",
+  "positive": "Vul een getal groter dan nul in.",
+  "angleError": "Vul een hoek groter dan 0° en kleiner dan 90° in.",
+  "lengthError": "De schuine lengte moet groter zijn dan het hoogteverschil.",
+  "missing": "Vul het hoogteverschil en een andere maat in om de uitkomst te zien.",
+  "reset": "Voorbeeld herstellen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

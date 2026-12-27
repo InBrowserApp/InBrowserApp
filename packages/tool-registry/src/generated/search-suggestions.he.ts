@@ -5453,6 +5453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rainwater-collection-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון אורך ושיפוע של רמפה",
+    slug: "ramp-calculator",
+  },
+  {
     category: "random",
     name: "מחולל קואורדינטות אקראיות",
     slug: "random-coordinate-generator",

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de longitud y pendiente de rampas",
+  "description": "Calcula la distancia horizontal y la longitud inclinada a partir del desnivel y la pendiente. Con una de las dos distancias, obtén la pendiente en proporción, porcentaje y grados."
+}

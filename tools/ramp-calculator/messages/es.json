@@ -1,0 +1,22 @@
+{
+  "rise": "Desnivel",
+  "known": "Dato conocido",
+  "ratio": "Relación (1:n)",
+  "grade": "Pendiente en %",
+  "angle": "Ángulo de pendiente",
+  "run": "Distancia horizontal",
+  "length": "Longitud inclinada",
+  "unit": "Unidad",
+  "output": "Unidad del resultado",
+  "diagram": "Vista lateral de la rampa",
+  "hint": "Para 1:12, introduce 12. Cada cm de desnivel requiere 12 cm en horizontal.",
+  "note": "Un tramo recto sin descansillos. Consulta aparte la normativa local.",
+  "positive": "Introduce un número mayor que cero.",
+  "angleError": "Introduce un ángulo mayor que 0° y menor que 90°.",
+  "lengthError": "La longitud inclinada debe superar el desnivel.",
+  "missing": "Introduce el desnivel y otra medida para ver los resultados.",
+  "reset": "Restablecer ejemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

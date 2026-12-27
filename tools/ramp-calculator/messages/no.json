@@ -1,0 +1,22 @@
+{
+  "rise": "Høydeforskjell",
+  "known": "Kjent mål",
+  "ratio": "Stigning (1:n)",
+  "grade": "Stigning i %",
+  "angle": "Helningsvinkel",
+  "run": "Horisontal avstand",
+  "length": "Skrå lengde",
+  "unit": "Enhet",
+  "output": "Resultatenhet",
+  "diagram": "Rampen sett fra siden",
+  "hint": "Skriv inn 12 for 1:12. Hver cm i høyden krever 12 cm horisontalt.",
+  "note": "Ett rett rampeløp uten repos. Sjekk lokale krav separat.",
+  "positive": "Oppgi et tall større enn null.",
+  "angleError": "Angi en vinkel større enn 0° og mindre enn 90°.",
+  "lengthError": "Skrå lengde må være større enn høydeforskjellen.",
+  "missing": "Angi høydeforskjellen og ett mål til for å se resultatene.",
+  "reset": "Tilbakestill eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}
