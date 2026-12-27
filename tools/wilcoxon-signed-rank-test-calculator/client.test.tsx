@@ -32,3 +32,11 @@ it("shows both rank sums in a right-to-left locale", () => {
   expect(screen.getAllByText("1.5")).toHaveLength(2)
   expect(screen.getByText("26.5").getAttribute("dir")).toBe("ltr")
 })
+
+it("preserves half ranks in eight-digit sums", () => {
+  render(<Client lang="en" messages={m} />)
+  fireEvent.change(screen.getByLabelText(m.input), {
+    target: { value: "0 -1\n0 1\n" + "0 2\n".repeat(4998) },
+  })
+  expect(screen.getByText("12,502,498.5")).toBeTruthy()
+})

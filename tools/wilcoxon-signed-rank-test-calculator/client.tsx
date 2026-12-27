@@ -4,6 +4,13 @@ import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { analyze, example } from "./core/signed"
 import type english from "./messages/en.json"
 export type Messages = typeof english
+function formatProbability(p: number, lang: string) {
+  const value = Math.max(1e-10, p).toLocaleString(lang, {
+    maximumSignificantDigits: p > 0.99999999 ? 15 : 8,
+  })
+  return p < 1e-10 ? "< " + value : value
+}
+
 const rows = [
   "p",
   "w",
@@ -25,19 +32,16 @@ export default function WilcoxonSignedRankTestCalculator({
 }) {
   const [text, setText] = useState("")
   const result = analyze(text, lang)
-  const show = new Intl.NumberFormat(lang, { maximumSignificantDigits: 8 })
-    .format
+  const show = new Intl.NumberFormat(lang).format
   const values = result.error
     ? null
-    : {
-        ...result,
-        p:
-          result.p < 1e-10
-            ? "< " + show(1e-10)
-            : result.p > 0.99999999
-              ? result.p.toLocaleString(lang, { maximumSignificantDigits: 15 })
-              : show(result.p),
-      }
+    : rows.map((key) => ({
+        key,
+        label: m[key],
+        value:
+          key === "p" ? formatProbability(result.p, lang) : show(result[key]),
+      }))
+  const method = result.error ? "" : m[result.method]
   const issue =
     result.error && result.error !== "empty"
       ? result.error === "invalid"
@@ -48,17 +52,15 @@ export default function WilcoxonSignedRankTestCalculator({
     ? [
         m.title,
         m.direction,
-        m[values.method],
-        ...rows.map((key) => {
-          const value = key === "p" ? values.p : show(values[key])
-          return (
-            m[key] +
+        method,
+        ...values.map(
+          ({ label, value }) =>
+            label +
             " — " +
             (lang === "ar" || lang === "he"
               ? "\u2066" + value + "\u2069"
               : value)
-          )
-        }),
+        ),
       ].join("\n")
     : ""
   return (
@@ -88,18 +90,16 @@ export default function WilcoxonSignedRankTestCalculator({
         <div role="status">
           {values ? (
             <>
-              <p className="text-sm text-muted-foreground">
-                {m[values.method]}
-              </p>
+              <p className="text-sm text-muted-foreground">{method}</p>
               <dl className="divide-y">
-                {rows.map((key) => (
+                {values.map(({ key, label, value }) => (
                   <div
                     key={key}
                     className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 py-2"
                   >
-                    <dt className="text-sm">{m[key]}</dt>
+                    <dt className="text-sm">{label}</dt>
                     <dd dir="ltr" className="font-semibold tabular-nums">
-                      {key === "p" ? values.p : show(values[key])}
+                      {value}
                     </dd>
                   </div>
                 ))}
