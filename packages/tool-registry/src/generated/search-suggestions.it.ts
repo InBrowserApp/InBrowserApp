@@ -1799,6 +1799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calcolatore del reinvestimento dei dividendi (DRIP)",
+    slug: "dividend-reinvestment-calculator",
+  },
+  {
+    category: "finance",
     name: "Calcolatore rendimento da dividendi",
     slug: "dividend-yield-calculator",
   },

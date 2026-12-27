@@ -1799,6 +1799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Pelaburan Semula Dividen (DRIP)",
+    slug: "dividend-reinvestment-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Hasil Dividen",
     slug: "dividend-yield-calculator",
   },

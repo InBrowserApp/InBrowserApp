@@ -1799,6 +1799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณการนำเงินปันผลไปลงทุนซ้ำ (DRIP)",
+    slug: "dividend-reinvestment-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณอัตราผลตอบแทนเงินปันผล",
     slug: "dividend-yield-calculator",
   },

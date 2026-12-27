@@ -1799,6 +1799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "股息再投资计算器（DRIP）",
+    slug: "dividend-reinvestment-calculator",
+  },
+  {
+    category: "finance",
     name: "股息率计算器",
     slug: "dividend-yield-calculator",
   },

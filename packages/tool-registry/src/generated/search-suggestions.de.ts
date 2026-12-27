@@ -1799,6 +1799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Dividenden-Wiederanlage-Rechner (DRIP)",
+    slug: "dividend-reinvestment-calculator",
+  },
+  {
+    category: "finance",
     name: "Dividendenrendite-Rechner",
     slug: "dividend-yield-calculator",
   },

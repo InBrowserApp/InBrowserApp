@@ -33030,6 +33030,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dividend-reinvestment-calculator",
+    language: "ar",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "de",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "en",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "es",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "fr",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "he",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "hi",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "id",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "it",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "ja",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "ko",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "ms",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "nl",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "no",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "pl",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "pt",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "ru",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "sv",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "th",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "tr",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "vi",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "dividend-yield-calculator",
     language: "ar",
   },

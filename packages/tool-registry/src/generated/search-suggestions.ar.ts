@@ -1799,6 +1799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة إعادة استثمار توزيعات الأرباح (DRIP)",
+    slug: "dividend-reinvestment-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة عائد توزيعات الأرباح",
     slug: "dividend-yield-calculator",
   },
