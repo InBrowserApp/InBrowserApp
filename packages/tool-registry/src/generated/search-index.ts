@@ -185234,6 +185234,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "treemap-maker",
+    category: "diagram",
+    secondaryCategories: ["spreadsheet", "math"],
+    icon: "layout-grid",
+    tags: [
+      "treemap maker",
+      "tree map chart",
+      "hierarchical data",
+      "nested rectangles",
+      "part to whole",
+      "proportional area",
+      "csv",
+      "spreadsheet",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء خريطة شجرية (Treemap)",
+        description:
+          "ألصق بيانات جدول لإنشاء خريطة شجرية. قارن البنود بمساحة المستطيلات، واطّلع على مجاميع المجموعات والنسب المئوية، ثم نزّل الرسم بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Treemap erstellen",
+        description:
+          "Erstelle eine Treemap aus Tabellendaten. Vergleiche Einträge anhand ihrer Fläche, prüfe Gruppensummen und Prozentanteile und lade das Diagramm als PNG oder SVG herunter.",
+      },
+      en: {
+        name: "Treemap Maker",
+        description:
+          "Paste spreadsheet values to make a treemap. Compare items by area, see group totals and percentages, and download the chart as PNG or SVG.",
+      },
+      es: {
+        name: "Generador de mapas de árbol",
+        description:
+          "Crea un mapa de árbol con datos de una hoja de cálculo. Compara áreas, consulta totales por grupo y porcentajes y descarga el gráfico en PNG o SVG.",
+      },
+      fr: {
+        name: "Créer un graphique en arborescence",
+        description:
+          "Créez un graphique en arborescence à partir d’un tableur. Comparez les surfaces, les totaux par groupe et les pourcentages, puis téléchargez le graphique en PNG ou SVG.",
+      },
+      he: {
+        name: "מחולל תרשימי מפת עץ",
+        description:
+          "הדביקו נתונים מגיליון אלקטרוני כדי ליצור מפת עץ. השוו פריטים לפי שטח המלבנים, בדקו סכומים ואחוזים לפי קבוצה והורידו את התרשים כקובץ PNG או SVG.",
+      },
+      hi: {
+        name: "ट्रीमैप मेकर",
+        description:
+          "स्प्रेडशीट के मान पेस्ट करके ट्रीमैप बनाएँ। आयतों के क्षेत्रफल से मदों की तुलना करें, हर समूह का कुल और प्रतिशत देखें और चार्ट PNG या SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Peta Pohon (Treemap)",
+        description:
+          "Tempel data dari lembar kerja untuk membuat treemap. Bandingkan luas tiap kotak, lihat jumlah dan persentase tiap kelompok, lalu unduh bagan dalam format PNG atau SVG.",
+      },
+      it: {
+        name: "Generatore di mappe ad albero",
+        description:
+          "Crea una mappa ad albero dai dati di un foglio di calcolo. Confronta le aree, consulta i totali per gruppo e le percentuali e scarica il grafico in PNG o SVG.",
+      },
+      ja: {
+        name: "ツリーマップ作成ツール",
+        description:
+          "表計算ソフトのデータを貼り付けてツリーマップを作成。面積で各項目の割合を比較し、グループ別の合計や比率を確認して、PNG または SVG で保存できます。",
+      },
+      ko: {
+        name: "트리맵 만들기",
+        description:
+          "스프레드시트 데이터를 붙여넣어 트리맵을 만드세요. 면적으로 항목별 비중을 비교하고 그룹별 합계와 비율을 확인한 뒤 PNG 또는 SVG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Carta Peta Pokok (Treemap)",
+        description:
+          "Tampal data hamparan untuk menghasilkan carta treemap. Bandingkan item mengikut luas, semak jumlah dan peratusan setiap kumpulan serta muat turun carta dalam format PNG atau SVG.",
+      },
+      nl: {
+        name: "Treemap maken",
+        description:
+          "Maak een treemap met gegevens uit een spreadsheet. Vergelijk de oppervlakten, bekijk groepstotalen en percentages en download de grafiek als PNG of SVG.",
+      },
+      no: {
+        name: "Lag trekart",
+        description:
+          "Lim inn data fra et regneark og lag et trekart. Sammenlign arealer, se gruppesummer og prosentandeler, og last ned diagrammet som PNG eller SVG.",
+      },
+      pl: {
+        name: "Generator mapy drzewa",
+        description:
+          "Wklej dane z arkusza i utwórz mapę drzewa. Porównaj pola prostokątów, sprawdź sumy grup i udziały procentowe. Pobierz wykres jako PNG lub SVG.",
+      },
+      pt: {
+        name: "Gerador de mapa de árvore",
+        description:
+          "Cole dados de uma planilha para criar um mapa de árvore. Compare as áreas, confira os totais por grupo e as porcentagens e baixe o gráfico em PNG ou SVG.",
+      },
+      ru: {
+        name: "Построение древовидной диаграммы",
+        description:
+          "Вставьте данные из таблицы и постройте карту дерева. Сравните площади прямоугольников, посмотрите суммы по группам и доли в процентах. Скачайте диаграмму в PNG или SVG.",
+      },
+      sv: {
+        name: "Skapa trädkarta",
+        description:
+          "Klistra in värden från ett kalkylblad och skapa en trädkarta. Jämför ytor, se gruppsummor och procentandelar och ladda ner diagrammet som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนภูมิทรีแมป",
+        description:
+          "วางข้อมูลจากสเปรดชีตเพื่อสร้างแผนภูมิทรีแมป เปรียบเทียบสัดส่วนของรายการด้วยพื้นที่ ดูยอดรวมและร้อยละของแต่ละกลุ่ม แล้วดาวน์โหลดเป็น PNG หรือ SVG",
+      },
+      tr: {
+        name: "Ağaç Haritası Oluşturucu",
+        description:
+          "Elektronik tablo verilerini yapıştırıp ağaç haritası oluşturun. Dikdörtgenlerin alanlarını karşılaştırın, grup toplamlarını ve yüzdeleri görün. Grafiği PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Tạo biểu đồ cây dạng ô (Treemap)",
+        description:
+          "Dán dữ liệu bảng tính để tạo biểu đồ treemap. So sánh các mục theo diện tích, xem tổng và tỷ lệ phần trăm của từng nhóm rồi tải biểu đồ dạng PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "矩形树图生成器",
+        description:
+          "粘贴电子表格数据生成矩形树图（Treemap），用面积比较各项占比，查看各组小计和百分比，下载 PNG 或 SVG 图表。",
+      },
+      "zh-TW": {
+        name: "矩形式樹狀結構圖產生器",
+        description:
+          "貼上試算表資料製作矩形式樹狀結構圖（Treemap），用面積比較各項占比，查看各組小計與百分比，並下載 PNG 或 SVG 圖表。",
+      },
+    },
+  },
+  {
     slug: "triangle-calculator",
     category: "math",
     icon: "triangle",

@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di mappe ad albero",
+  "description": "Crea una mappa ad albero dai dati di un foglio di calcolo. Confronta le aree, consulta i totali per gruppo e le percentuali e scarica il grafico in PNG o SVG."
+}
