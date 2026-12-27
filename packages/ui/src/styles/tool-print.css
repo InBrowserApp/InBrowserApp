@@ -3,6 +3,10 @@
 }
 
 @media print {
+  body:has(> .tool-print-report) {
+    background: white;
+  }
+
   body:has(> .tool-print-report) > :not(.tool-print-report) {
     display: none !important;
   }

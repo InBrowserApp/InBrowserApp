@@ -49388,6 +49388,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "doubles-rotation-generator",
+    category: "games",
+    icon: "users-round",
+    tags: [
+      "rotating doubles",
+      "doubles round robin generator",
+      "pickleball rotation",
+      "badminton doubles",
+      "tennis doubles scheduler",
+      "padel americano",
+      "switch partners",
+      "court assignments",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ جدول تناوب اللعب الزوجي",
+        description:
+          "خطط لمباريات البيكل بول أو التنس أو الريشة الطائرة أو البادل الزوجية. بدّل الشركاء ووازن وقت اللعب واعرف من يستريح واطبع توزيع الملاعب أو انسخه.",
+      },
+      de: {
+        name: "Doppel-Rotationsplan",
+        description:
+          "Plane Doppelspiele für Pickleball, Tennis, Badminton oder Padel. Wechsle Spielpartner, verteile die Spielzeit, sieh die Pausen und drucke oder kopiere die Platzbelegung.",
+      },
+      en: {
+        name: "Doubles Rotation Generator",
+        description:
+          "Plan doubles games for pickleball, tennis, badminton or padel. Rotate partners, balance playing time, see who sits out and print or copy the court assignments.",
+      },
+      es: {
+        name: "Generador de rotaciones de dobles",
+        description:
+          "Organiza partidos de dobles de pickleball, tenis, bádminton o pádel. Rota las parejas, equilibra el tiempo de juego, consulta quién descansa e imprime o copia la asignación de pistas.",
+      },
+      fr: {
+        name: "Générateur de rotations en double",
+        description:
+          "Planifiez des parties de pickleball, tennis, badminton ou padel en double. Changez de partenaires, équilibrez le temps de jeu, voyez qui est au repos et imprimez ou copiez la répartition des terrains.",
+      },
+      he: {
+        name: "מחולל סבבי זוגות",
+        description:
+          "תכננו משחקי זוגות בפיקלבול, טניס, בדמינטון או פאדל. החליפו שותפים, אזנו את זמן המשחק, ראו מי נח והדפיסו או העתיקו את השיבוץ למגרשים.",
+      },
+      hi: {
+        name: "युगल रोटेशन जनरेटर",
+        description:
+          "पिकलबॉल, टेनिस, बैडमिंटन या पैडल के युगल खेलों की योजना बनाएं। साथी बदलें, खेलने का समय संतुलित करें, आराम करने वाले खिलाड़ी देखें और कोर्ट आवंटन प्रिंट या कॉपी करें।",
+      },
+      id: {
+        name: "Pembuat Jadwal Rotasi Ganda",
+        description:
+          "Rencanakan pertandingan ganda pickleball, tenis, bulu tangkis, atau padel. Ganti pasangan, seimbangkan waktu bermain, lihat siapa yang beristirahat, dan cetak atau salin pembagian lapangan.",
+      },
+      it: {
+        name: "Generatore di rotazioni per il doppio",
+        description:
+          "Organizza partite di doppio di pickleball, tennis, badminton o padel. Cambia compagni, bilancia il tempo di gioco, controlla chi riposa e stampa o copia le assegnazioni dei campi.",
+      },
+      ja: {
+        name: "ダブルスのローテーション表作成",
+        description:
+          "ピックルボール、テニス、バドミントン、パデルのダブルス日程を作成。ペアを交代し、試合数を均等にし、休みの人を確認できます。コート割り当てはコピーや印刷もできます。",
+      },
+      ko: {
+        name: "복식 로테이션 대진표 생성기",
+        description:
+          "피클볼, 테니스, 배드민턴 또는 파델 복식 경기를 계획하세요. 파트너를 교체하고 경기 시간을 고르게 배분하며 쉬는 사람을 확인하고 코트 배정을 복사하거나 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Jadual Giliran Beregu",
+        description:
+          "Rancang perlawanan beregu pickleball, tenis, badminton atau padel. Tukar pasangan, seimbangkan masa bermain, lihat siapa yang berehat dan cetak atau salin pembahagian gelanggang.",
+      },
+      nl: {
+        name: "Generator voor dubbelrotaties",
+        description:
+          "Plan dubbelspellen voor pickleball, tennis, badminton of padel. Wissel partners, verdeel de speeltijd, bekijk wie pauze heeft en print of kopieer de baanindeling.",
+      },
+      no: {
+        name: "Generator for dobbelrotasjon",
+        description:
+          "Planlegg dobbelspill i pickleball, tennis, badminton eller padel. Bytt partner, fordel spilletiden, se hvem som står over og skriv ut eller kopier banefordelingen.",
+      },
+      pl: {
+        name: "Generator rotacji par",
+        description:
+          "Zaplanuj gry podwójne w pickleballa, tenisa, badmintona lub padla. Zmieniaj partnerów, wyrównuj czas gry, sprawdzaj, kto pauzuje, oraz drukuj lub kopiuj przydział kortów.",
+      },
+      pt: {
+        name: "Gerador de rotação de duplas",
+        description:
+          "Planeje jogos de duplas de pickleball, tênis, badminton ou padel. Alterne os parceiros, equilibre o tempo de jogo, veja quem descansa e imprima ou copie a distribuição das quadras.",
+      },
+      ru: {
+        name: "Генератор ротации пар",
+        description:
+          "Составьте расписание парных игр в пиклбол, теннис, бадминтон или падел. Меняйте партнёров, распределяйте игровое время, смотрите, кто отдыхает, и копируйте или печатайте распределение по кортам.",
+      },
+      sv: {
+        name: "Generator för dubbelrotation",
+        description:
+          "Planera dubbelspel i pickleball, tennis, badminton eller padel. Byt partner, fördela speltiden, se vem som står över och skriv ut eller kopiera banfördelningen.",
+      },
+      th: {
+        name: "เครื่องมือจัดตารางหมุนเวียนคู่",
+        description:
+          "วางแผนการแข่งขันประเภทคู่สำหรับพิกเคิลบอล เทนนิส แบดมินตัน หรือพาเดล สลับคู่ให้เวลาเล่นสมดุล ดูว่าใครพัก และพิมพ์หรือคัดลอกตารางสนามได้",
+      },
+      tr: {
+        name: "Çiftler Rotasyon Oluşturucu",
+        description:
+          "Pickleball, tenis, badminton veya padel çiftler maçlarını planlayın. Partnerleri değiştirin, oyun süresini dengeleyin, kimin dinlendiğini görün ve kort dağılımını yazdırın veya kopyalayın.",
+      },
+      vi: {
+        name: "Tạo lịch xoay vòng đánh đôi",
+        description:
+          "Lên lịch đánh đôi pickleball, quần vợt, cầu lông hoặc padel. Luân phiên bạn đánh, cân bằng thời gian thi đấu, xem ai nghỉ và in hoặc sao chép phân sân.",
+      },
+      "zh-CN": {
+        name: "双打轮换赛程生成器",
+        description:
+          "为匹克球、网球、羽毛球或板式网球安排双打比赛。轮换搭档、平衡上场时间、查看轮空名单，还可打印或复制场地安排。",
+      },
+      "zh-TW": {
+        name: "雙打輪替賽程產生器",
+        description:
+          "安排匹克球、網球、羽球或板式網球的雙打比賽。輪替搭檔、平衡上場時間、查看休息名單，並列印或複製場地安排。",
+      },
+    },
+  },
+  {
     slug: "download-time-calculator",
     category: "network",
     secondaryCategories: ["time"],

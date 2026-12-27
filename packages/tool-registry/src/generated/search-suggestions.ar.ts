@@ -1893,6 +1893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dots-calculator",
   },
   {
+    category: "games",
+    name: "منشئ جدول تناوب اللعب الزوجي",
+    slug: "doubles-rotation-generator",
+  },
+  {
     category: "network",
     name: "حاسبة وقت تنزيل الملفات",
     slug: "download-time-calculator",

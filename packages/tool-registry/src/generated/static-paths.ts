@@ -34778,6 +34778,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "doubles-rotation-generator",
+    language: "ar",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "de",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "en",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "es",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "fr",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "he",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "hi",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "id",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "it",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "ja",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "ko",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "ms",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "nl",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "no",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "pl",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "pt",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "ru",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "sv",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "th",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "tr",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "vi",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "doubles-rotation-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "download-time-calculator",
     language: "ar",
   },

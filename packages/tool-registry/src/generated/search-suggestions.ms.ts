@@ -1893,6 +1893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dots-calculator",
   },
   {
+    category: "games",
+    name: "Penjana Jadual Giliran Beregu",
+    slug: "doubles-rotation-generator",
+  },
+  {
     category: "network",
     name: "Kalkulator Masa Muat Turun",
     slug: "download-time-calculator",

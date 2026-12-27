@@ -1893,6 +1893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dots-calculator",
   },
   {
+    category: "games",
+    name: "Tạo lịch xoay vòng đánh đôi",
+    slug: "doubles-rotation-generator",
+  },
+  {
     category: "network",
     name: "Tính thời gian tải xuống",
     slug: "download-time-calculator",

@@ -1893,6 +1893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dots-calculator",
   },
   {
+    category: "games",
+    name: "Генератор ротации пар",
+    slug: "doubles-rotation-generator",
+  },
+  {
     category: "network",
     name: "Калькулятор времени скачивания файла",
     slug: "download-time-calculator",
