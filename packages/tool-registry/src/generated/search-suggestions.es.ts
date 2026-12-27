@@ -1434,6 +1434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Perfilador de datos CSV",
+    slug: "csv-data-profiler",
+  },
+  {
+    category: "spreadsheet",
     name: "Conversor de separadores CSV",
     slug: "csv-delimiter-converter",
   },

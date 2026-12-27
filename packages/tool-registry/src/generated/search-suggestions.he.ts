@@ -1434,6 +1434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "פרופיל נתוני CSV",
+    slug: "csv-data-profiler",
+  },
+  {
+    category: "spreadsheet",
     name: "ממיר מפרידים בקובצי CSV",
     slug: "csv-delimiter-converter",
   },

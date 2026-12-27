@@ -1,0 +1,4 @@
+{
+  "name": "CSV-dataprofilering",
+  "description": "Kontroller CSV- og TSV-kolonner for tomme celler, forskjellige verdier og verdier som forekommer én gang. Se de vanligste verdiene og last ned et kolonnesammendrag."
+}

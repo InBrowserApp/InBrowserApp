@@ -1,0 +1,4 @@
+{
+  "name": "CSV-Datenprofil",
+  "description": "Prüfe CSV- und TSV-Spalten auf leere Zellen, unterschiedliche und nur einmal vorkommende Werte. Sieh häufige Einträge an und lade eine Spaltenübersicht herunter."
+}

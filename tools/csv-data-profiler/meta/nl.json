@@ -1,0 +1,4 @@
+{
+  "name": "CSV-gegevensprofiel",
+  "description": "Controleer CSV- en TSV-kolommen op lege cellen, verschillende waarden en waarden die eenmaal voorkomen. Bekijk de meest voorkomende waarden en download een overzicht."
+}

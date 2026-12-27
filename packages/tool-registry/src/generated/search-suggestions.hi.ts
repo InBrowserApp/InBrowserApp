@@ -1434,6 +1434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV डेटा प्रोफ़ाइलर",
+    slug: "csv-data-profiler",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV सेपरेटर कनवर्टर",
     slug: "csv-delimiter-converter",
   },
