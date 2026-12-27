@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de watts par kilogramme à vélo",
+  "description": "Calculez le rapport puissance/poids en W/kg à partir des watts et du poids du cycliste en kg ou lb. Définissez un objectif pour connaître la puissance nécessaire et l’écart actuel."
+}

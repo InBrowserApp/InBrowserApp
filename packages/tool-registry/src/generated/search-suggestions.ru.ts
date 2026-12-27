@@ -7728,6 +7728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "waterfall-chart-maker",
   },
   {
+    category: "math",
+    name: "Калькулятор ватт на килограмм для велоспорта",
+    slug: "watts-per-kg-calculator",
+  },
+  {
     category: "science",
     name: "Калькулятор перевода ватт в амперы",
     slug: "watts-to-amps-calculator",

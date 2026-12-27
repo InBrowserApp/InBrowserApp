@@ -7728,6 +7728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "waterfall-chart-maker",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณกำลังต่อน้ำหนักสำหรับจักรยาน",
+    slug: "watts-per-kg-calculator",
+  },
+  {
     category: "science",
     name: "เครื่องคำนวณวัตต์เป็นแอมป์",
     slug: "watts-to-amps-calculator",

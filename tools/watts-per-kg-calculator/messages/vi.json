@@ -1,0 +1,23 @@
+{
+  "inputs": "Người đạp và công suất",
+  "weight": "Trọng lượng người đạp",
+  "unit": "Đơn vị trọng lượng",
+  "hint": "Không tính xe và dụng cụ.",
+  "power": "Công suất (W)",
+  "powerHint": "Dùng FTP hoặc công suất trung bình của một lượt đạp cụ thể.",
+  "target": "W/kg mục tiêu (không bắt buộc)",
+  "weightError": "Nhập trọng lượng người đạp lớn hơn 0.",
+  "powerError": "Nhập công suất bằng 0 hoặc số dương.",
+  "targetError": "Nhập W/kg mục tiêu là số dương hoặc để trống.",
+  "empty": "Nhập trọng lượng và công suất hoặc W/kg mục tiêu.",
+  "ratio": "Tỷ lệ công suất trên trọng lượng",
+  "required": "Công suất ở mục tiêu",
+  "below": "Công suất cần tăng",
+  "above": "Công suất vượt mục tiêu",
+  "met": "Đã đạt mục tiêu",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép tóm tắt",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

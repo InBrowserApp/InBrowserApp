@@ -7728,6 +7728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "waterfall-chart-maker",
   },
   {
+    category: "math",
+    name: "Kalkylator för watt per kilo vid cykling",
+    slug: "watts-per-kg-calculator",
+  },
+  {
     category: "science",
     name: "Omvandla watt till ampere",
     slug: "watts-to-amps-calculator",

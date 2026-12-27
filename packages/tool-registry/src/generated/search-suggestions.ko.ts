@@ -7728,6 +7728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "waterfall-chart-maker",
   },
   {
+    category: "math",
+    name: "자전거 파워 체중비 계산기",
+    slug: "watts-per-kg-calculator",
+  },
+  {
     category: "science",
     name: "와트 암페어 변환 계산기",
     slug: "watts-to-amps-calculator",

@@ -7728,6 +7728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "waterfall-chart-maker",
   },
   {
+    category: "math",
+    name: "حاسبة الواط لكل كيلوغرام لركوب الدراجات",
+    slug: "watts-per-kg-calculator",
+  },
+  {
     category: "science",
     name: "حاسبة تحويل الواط إلى أمبير",
     slug: "watts-to-amps-calculator",

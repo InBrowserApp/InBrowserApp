@@ -7728,6 +7728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "waterfall-chart-maker",
   },
   {
+    category: "math",
+    name: "骑行功率体重比计算器",
+    slug: "watts-per-kg-calculator",
+  },
+  {
     category: "science",
     name: "瓦特转安培计算器",
     slug: "watts-to-amps-calculator",

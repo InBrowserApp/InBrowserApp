@@ -2007,6 +2007,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/water-heating-time-calculator/page"),
   "water-leak-calculator": () => import("@tool/water-leak-calculator/page"),
   "waterfall-chart-maker": () => import("@tool/waterfall-chart-maker/page"),
+  "watts-per-kg-calculator": () => import("@tool/watts-per-kg-calculator/page"),
   "watts-to-amps-calculator": () =>
     import("@tool/watts-to-amps-calculator/page"),
   "wavelength-calculator": () => import("@tool/wavelength-calculator/page"),

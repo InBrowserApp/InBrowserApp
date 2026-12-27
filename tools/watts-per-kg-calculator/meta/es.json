@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de vatios por kilogramo para ciclismo",
+  "description": "Calcula la relación potencia-peso en W/kg a partir de los vatios y el peso del ciclista en kg o lb. Fija un objetivo para conocer la potencia necesaria y la diferencia con tu potencia actual."
+}

@@ -7728,6 +7728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "waterfall-chart-maker",
   },
   {
+    category: "math",
+    name: "Watt per kilogram calculator voor wielrennen",
+    slug: "watts-per-kg-calculator",
+  },
+  {
     category: "science",
     name: "Watt naar ampère omrekenen",
     slug: "watts-to-amps-calculator",
