@@ -62035,6 +62035,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "fixed-width-to-csv-converter",
+    category: "spreadsheet",
+    icon: "columns-2",
+    tags: [
+      "fixed width to CSV",
+      "fixed length records",
+      "FWF",
+      "flat file",
+      "column widths",
+      "TXT to CSV",
+      "PRN",
+    ],
+    locales: {
+      ar: {
+        name: "محول النص ذي العرض الثابت إلى CSV",
+        description:
+          "حوّل النص ثابت العرض إلى CSV واضبط عروض الحقول وافحص الصفوف القصيرة وعاين النتيجة قبل التنزيل.",
+      },
+      de: {
+        name: "Festbreitentext in CSV umwandeln",
+        description:
+          "Wandle Textdateien mit festen Feldbreiten im Browser in CSV um. Lege Breiten fest, entferne Füllzeichen, prüfe kurze Zeilen und sieh die Vorschau vor dem Download.",
+      },
+      en: {
+        name: "Fixed Width to CSV Converter",
+        description:
+          "Convert fixed-width text files to CSV in your browser. Set field widths, trim padding, check short rows and preview the result before downloading.",
+      },
+      es: {
+        name: "Convertidor de ancho fijo a CSV",
+        description:
+          "Convierte archivos de texto de ancho fijo a CSV en el navegador. Define anchos, elimina relleno, revisa filas cortas y previsualiza antes de descargar.",
+      },
+      fr: {
+        name: "Convertisseur de largeur fixe en CSV",
+        description:
+          "Convertissez des fichiers texte à largeur fixe en CSV dans le navigateur. Définissez les largeurs, retirez le remplissage et vérifiez les lignes courtes avant téléchargement.",
+      },
+      he: {
+        name: "ממיר רוחב קבוע ל־CSV",
+        description:
+          "המירו טקסט ברוחב קבוע ל־CSV בדפדפן. הגדירו רוחבי שדות, הסירו ריפוד ובדקו שורות קצרות ותצוגה מקדימה.",
+      },
+      hi: {
+        name: "फिक्स्ड विड्थ से CSV कन्वर्टर",
+        description:
+          "ब्राउज़र में निश्चित चौड़ाई वाला टेक्स्ट CSV में बदलें। फ़ील्ड चौड़ाई तय करें, पैडिंग हटाएँ और छोटे रो जाँचें।",
+      },
+      id: {
+        name: "Konverter Lebar Tetap ke CSV",
+        description:
+          "Ubah teks lebar tetap menjadi CSV di browser. Atur lebar bidang, pangkas bantalan, dan periksa baris pendek.",
+      },
+      it: {
+        name: "Convertitore da larghezza fissa a CSV",
+        description:
+          "Converti file di testo a larghezza fissa in CSV nel browser. Imposta le larghezze, rimuovi il riempimento e controlla righe brevi e anteprima prima del download.",
+      },
+      ja: {
+        name: "固定長テキストからCSVへの変換",
+        description:
+          "固定長テキストファイルをブラウザーでCSVに変換します。フィールド幅を設定し、余白を削除し、短い行を確認してから結果をプレビューできます。",
+      },
+      ko: {
+        name: "고정 너비 CSV 변환기",
+        description:
+          "브라우저에서 고정 너비 텍스트 파일을 CSV로 변환합니다. 필드 너비를 설정하고 채움 공백을 제거하며 짧은 행을 확인한 뒤 결과를 미리 볼 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Lebar Tetap kepada CSV",
+        description:
+          "Tukar teks lebar tetap kepada CSV dalam pelayar. Tetapkan lebar medan, pangkas ruang pelapik dan semak baris pendek.",
+      },
+      nl: {
+        name: "Vaste breedte naar CSV converteren",
+        description:
+          "Converteer tekst met vaste veldbreedtes naar CSV in je browser. Stel breedtes in, verwijder opvulling, controleer korte rijen en bekijk het resultaat vóór downloaden.",
+      },
+      no: {
+        name: "Konverter fast bredde til CSV",
+        description:
+          "Konverter tekstfiler med faste feltbredder til CSV i nettleseren. Angi bredder, fjern utfylling, kontroller korte rader og forhåndsvis før nedlasting.",
+      },
+      pl: {
+        name: "Konwerter tekstu o stałej szerokości na CSV",
+        description:
+          "Konwertuj pliki tekstowe o stałej szerokości na CSV w przeglądarce. Ustaw szerokości pól, usuń spacje wypełniające, sprawdź krótkie wiersze i wyświetl podgląd przed pobraniem.",
+      },
+      pt: {
+        name: "Conversor de largura fixa para CSV",
+        description:
+          "Converta arquivos de texto de largura fixa em CSV no navegador. Defina larguras, remova preenchimento, confira linhas curtas e visualize antes de baixar.",
+      },
+      ru: {
+        name: "Конвертер текста фиксированной ширины в CSV",
+        description:
+          "Преобразуйте текстовые файлы фиксированной ширины в CSV в браузере. Задайте ширину полей, удалите пробелы заполнения, проверьте короткие строки и просмотрите результат перед скачиванием.",
+      },
+      sv: {
+        name: "Omvandla fast bredd till CSV",
+        description:
+          "Omvandla textfiler med fasta fältbredder till CSV i webbläsaren. Ange bredder, ta bort utfyllnad, kontrollera korta rader och förhandsvisa före nedladdning.",
+      },
+      th: {
+        name: "เครื่องแปลงข้อมูลความกว้างคงที่เป็น CSV",
+        description:
+          "แปลงข้อความความกว้างคงที่เป็น CSV ในเบราว์เซอร์ กำหนดความกว้าง ตัดช่องว่าง และตรวจแถวสั้น",
+      },
+      tr: {
+        name: "Sabit Genişlikten CSV Dönüştürücü",
+        description:
+          "Sabit genişlikli metin dosyalarını tarayıcıda CSV biçimine dönüştürün. Alan genişliklerini belirleyin, dolgu boşluklarını kırpın, kısa satırları kontrol edin ve indirmeden önce sonucu önizleyin.",
+      },
+      vi: {
+        name: "Công cụ đổi dữ liệu độ rộng cố định sang CSV",
+        description:
+          "Chuyển văn bản độ rộng cố định thành CSV trong trình duyệt. Đặt độ rộng trường, cắt khoảng đệm và kiểm tra dòng ngắn.",
+      },
+      "zh-CN": {
+        name: "固定宽度转 CSV 转换器",
+        description:
+          "在浏览器中将固定宽度文本文件转换为 CSV。设置字段宽度、去除填充空格、检查短行并在下载前预览结果。",
+      },
+      "zh-TW": {
+        name: "固定寬度轉 CSV 轉換器",
+        description:
+          "在瀏覽器中將固定寬度文字檔轉換為 CSV。設定欄位寬度、去除填補空格、檢查短列並在下載前預覽結果。",
+      },
+    },
+  },
+  {
     slug: "flash-guide-number-calculator",
     category: "image",
     icon: "zap",

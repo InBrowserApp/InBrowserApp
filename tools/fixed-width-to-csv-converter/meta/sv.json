@@ -1,0 +1,4 @@
+{
+  "name": "Omvandla fast bredd till CSV",
+  "description": "Omvandla textfiler med fasta fältbredder till CSV i webbläsaren. Ange bredder, ta bort utfyllnad, kontrollera korta rader och förhandsvisa före nedladdning."
+}

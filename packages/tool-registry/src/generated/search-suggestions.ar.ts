@@ -2378,6 +2378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "محول النص ذي العرض الثابت إلى CSV",
+    slug: "fixed-width-to-csv-converter",
+  },
+  {
     category: "image",
     name: "حاسبة الرقم الدليلي للفلاش",
     slug: "flash-guide-number-calculator",

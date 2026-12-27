@@ -1,0 +1,4 @@
+{
+  "name": "Fixed Width to CSV Converter",
+  "description": "Convert fixed-width text files to CSV in your browser. Set field widths, trim padding, check short rows and preview the result before downloading."
+}

@@ -2378,6 +2378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "Festbreitentext in CSV umwandeln",
+    slug: "fixed-width-to-csv-converter",
+  },
+  {
     category: "image",
     name: "Leitzahlrechner für manuelles Blitzen",
     slug: "flash-guide-number-calculator",

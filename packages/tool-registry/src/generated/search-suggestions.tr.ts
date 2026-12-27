@@ -2378,6 +2378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "Sabit Genişlikten CSV Dönüştürücü",
+    slug: "fixed-width-to-csv-converter",
+  },
+  {
     category: "image",
     name: "Flaş Kılavuz Numarası Hesaplama",
     slug: "flash-guide-number-calculator",

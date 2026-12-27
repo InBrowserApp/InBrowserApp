@@ -1,0 +1,4 @@
+{
+  "name": "Festbreitentext in CSV umwandeln",
+  "description": "Wandle Textdateien mit festen Feldbreiten im Browser in CSV um. Lege Breiten fest, entferne Füllzeichen, prüfe kurze Zeilen und sieh die Vorschau vor dem Download."
+}

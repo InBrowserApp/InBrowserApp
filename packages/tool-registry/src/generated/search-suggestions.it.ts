@@ -2378,6 +2378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "Convertitore da larghezza fissa a CSV",
+    slug: "fixed-width-to-csv-converter",
+  },
+  {
     category: "image",
     name: "Calcolatore del numero guida del flash",
     slug: "flash-guide-number-calculator",

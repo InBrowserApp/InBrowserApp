@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de ancho fijo a CSV",
+  "description": "Convierte archivos de texto de ancho fijo a CSV en el navegador. Define anchos, elimina relleno, revisa filas cortas y previsualiza antes de descargar."
+}

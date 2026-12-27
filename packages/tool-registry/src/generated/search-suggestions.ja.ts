@@ -2378,6 +2378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "固定長テキストからCSVへの変換",
+    slug: "fixed-width-to-csv-converter",
+  },
+  {
     category: "image",
     name: "ストロボのガイドナンバー計算機",
     slug: "flash-guide-number-calculator",

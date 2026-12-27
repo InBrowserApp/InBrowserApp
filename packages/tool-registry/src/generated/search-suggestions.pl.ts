@@ -2378,6 +2378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "Konwerter tekstu o stałej szerokości na CSV",
+    slug: "fixed-width-to-csv-converter",
+  },
+  {
     category: "image",
     name: "Kalkulator liczby przewodniej lampy błyskowej",
     slug: "flash-guide-number-calculator",

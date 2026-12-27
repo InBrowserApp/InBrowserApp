@@ -2378,6 +2378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "고정 너비 CSV 변환기",
+    slug: "fixed-width-to-csv-converter",
+  },
+  {
     category: "image",
     name: "플래시 가이드 넘버 계산기",
     slug: "flash-guide-number-calculator",

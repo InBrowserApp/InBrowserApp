@@ -626,6 +626,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "fit-to-csv-converter": () => import("@tool/fit-to-csv-converter/page"),
   "fit-viewer": () => import("@tool/fit-viewer/page"),
   "fits-viewer": () => import("@tool/fits-viewer/page"),
+  "fixed-width-to-csv-converter": () =>
+    import("@tool/fixed-width-to-csv-converter/page"),
   "flash-guide-number-calculator": () =>
     import("@tool/flash-guide-number-calculator/page"),
   "flashcard-maker": () => import("@tool/flashcard-maker/page"),

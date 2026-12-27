@@ -2378,6 +2378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fits-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "เครื่องแปลงข้อมูลความกว้างคงที่เป็น CSV",
+    slug: "fixed-width-to-csv-converter",
+  },
+  {
     category: "image",
     name: "เครื่องคำนวณไกด์นัมเบอร์แฟลช",
     slug: "flash-guide-number-calculator",
