@@ -103462,6 +103462,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "m3u-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["audio", "video"],
+    icon: "list-music",
+    tags: [
+      "M3U to CSV",
+      "M3U8 to Excel",
+      "IPTV channel list",
+      "playlist export",
+      "EXTINF",
+      "tvg-id",
+      "group-title",
+      "music library",
+    ],
+    locales: {
+      ar: {
+        name: "محول M3U إلى CSV",
+        description:
+          "صدّر قوائم M3U أو M3U8 إلى CSV وعاين المقاطع وقنوات IPTV بالعناوين والمسارات والمجموعات دون جلب الوسائط.",
+      },
+      de: {
+        name: "M3U in CSV umwandeln",
+        description:
+          "Exportiere M3U- oder M3U8-Wiedergabelisten als CSV für Excel. Prüfe Titel, Pfade, URLs, Gruppen und Dauer von Titeln und IPTV-Kanälen ohne Medien abzurufen.",
+      },
+      en: {
+        name: "M3U to CSV Converter",
+        description:
+          "Export M3U or M3U8 playlists to CSV for Excel. Preview tracks and IPTV channels with titles, paths, URLs, groups and durations without fetching media.",
+      },
+      es: {
+        name: "Convertidor de M3U a CSV",
+        description:
+          "Exporta listas M3U o M3U8 a CSV para Excel. Revisa pistas y canales IPTV con títulos, rutas, URL, grupos y duración sin cargar medios.",
+      },
+      fr: {
+        name: "Convertisseur M3U en CSV",
+        description:
+          "Exportez des listes M3U ou M3U8 en CSV pour Excel. Vérifiez titres, chemins, URL, groupes et durées des pistes et chaînes IPTV sans charger les médias.",
+      },
+      he: {
+        name: "ממיר M3U ל־CSV",
+        description:
+          "ייצאו רשימות M3U או M3U8 ל־CSV עבור Excel. צפו ברצועות וערוצי IPTV עם כותרות, נתיבים וקבוצות ללא טעינת מדיה.",
+      },
+      hi: {
+        name: "M3U से CSV कन्वर्टर",
+        description:
+          "M3U या M3U8 प्लेलिस्ट Excel के लिए CSV में निर्यात करें। मीडिया लोड किए बिना शीर्षक, पथ और समूह देखें।",
+      },
+      id: {
+        name: "Konverter M3U ke CSV",
+        description:
+          "Ekspor daftar putar M3U atau M3U8 ke CSV untuk Excel. Tinjau judul, jalur, grup, dan durasi tanpa mengambil media.",
+      },
+      it: {
+        name: "Convertitore M3U in CSV",
+        description:
+          "Esporta playlist M3U o M3U8 in CSV per Excel. Controlla brani e canali IPTV con titoli, percorsi, URL, gruppi e durate senza caricare contenuti.",
+      },
+      ja: {
+        name: "M3UからCSVへの変換ツール",
+        description:
+          "M3UやM3U8のプレイリストをExcel向けCSVに出力します。メディアを取得せずに曲やIPTVチャンネルのタイトル、パス、URL、グループ、再生時間を確認できます。",
+      },
+      ko: {
+        name: "M3U CSV 변환기",
+        description:
+          "M3U 또는 M3U8 재생 목록을 Excel용 CSV로 내보냅니다. 미디어를 가져오지 않고 곡과 IPTV 채널의 제목, 경로, URL, 그룹과 길이를 미리 보세요.",
+      },
+      ms: {
+        name: "Penukar M3U kepada CSV",
+        description:
+          "Eksport senarai main M3U atau M3U8 kepada CSV untuk Excel. Pratonton tajuk, laluan, kumpulan dan tempoh tanpa mengambil media.",
+      },
+      nl: {
+        name: "M3U naar CSV converteren",
+        description:
+          "Exporteer M3U- of M3U8-afspeellijsten naar CSV voor Excel. Bekijk nummers en IPTV-kanalen met titels, paden, URL’s, groepen en duur zonder media op te halen.",
+      },
+      no: {
+        name: "Konverter M3U til CSV",
+        description:
+          "Eksporter M3U- eller M3U8-spillelister til CSV for Excel. Se spor og IPTV-kanaler med titler, stier, URL-er, grupper og varighet uten å hente medier.",
+      },
+      pl: {
+        name: "Konwerter M3U na CSV",
+        description:
+          "Eksportuj listy odtwarzania M3U lub M3U8 do CSV dla Excela. Przeglądaj tytuły, ścieżki, adresy URL, grupy i czasy utworów oraz kanałów IPTV bez pobierania mediów.",
+      },
+      pt: {
+        name: "Conversor de M3U para CSV",
+        description:
+          "Exporte listas M3U ou M3U8 para CSV no Excel. Confira faixas e canais IPTV com títulos, caminhos, URLs, grupos e durações sem carregar mídia.",
+      },
+      ru: {
+        name: "Конвертер M3U в CSV",
+        description:
+          "Экспортируйте плейлисты M3U или M3U8 в CSV для Excel. Просматривайте названия, пути, URL, группы и длительности треков и IPTV-каналов без загрузки медиа.",
+      },
+      sv: {
+        name: "Omvandla M3U till CSV",
+        description:
+          "Exportera M3U- eller M3U8-spellistor till CSV för Excel. Granska spår och IPTV-kanaler med titlar, sökvägar, URL:er, grupper och längder utan att hämta medier.",
+      },
+      th: {
+        name: "เครื่องแปลง M3U เป็น CSV",
+        description:
+          "ส่งออกรายการเล่น M3U หรือ M3U8 เป็น CSV สำหรับ Excel ดูชื่อ พาธ กลุ่ม และระยะเวลาโดยไม่ดึงสื่อ",
+      },
+      tr: {
+        name: "M3U’dan CSV’ye Dönüştürücü",
+        description:
+          "M3U veya M3U8 çalma listelerini Excel için CSV olarak dışa aktarın. Medyayı getirmeden parça ve IPTV kanallarının başlıklarını, yollarını, URL’lerini, gruplarını ve sürelerini önizleyin.",
+      },
+      vi: {
+        name: "Công cụ chuyển M3U sang CSV",
+        description:
+          "Xuất danh sách phát M3U hoặc M3U8 thành CSV cho Excel. Xem trước tiêu đề, đường dẫn, nhóm và thời lượng mà không tải media.",
+      },
+      "zh-CN": {
+        name: "M3U 转 CSV 转换器",
+        description:
+          "将 M3U 或 M3U8 播放列表导出为适用于 Excel 的 CSV。预览曲目和 IPTV 频道的标题、路径、网址、分组和时长，无需获取媒体。",
+      },
+      "zh-TW": {
+        name: "M3U 轉 CSV 轉換器",
+        description:
+          "將 M3U 或 M3U8 播放清單匯出為適用於 Excel 的 CSV。預覽曲目和 IPTV 頻道的標題、路徑、網址、群組和長度，無須擷取媒體。",
+      },
+    },
+  },
+  {
     slug: "mac-address-block-lookup",
     category: "network",
     icon: "blocks",

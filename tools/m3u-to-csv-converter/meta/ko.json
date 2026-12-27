@@ -1,0 +1,4 @@
+{
+  "name": "M3U CSV 변환기",
+  "description": "M3U 또는 M3U8 재생 목록을 Excel용 CSV로 내보냅니다. 미디어를 가져오지 않고 곡과 IPTV 채널의 제목, 경로, URL, 그룹과 길이를 미리 보세요."
+}

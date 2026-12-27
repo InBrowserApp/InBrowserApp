@@ -1,0 +1,4 @@
+{
+  "name": "M3U to CSV Converter",
+  "description": "Export M3U or M3U8 playlists to CSV for Excel. Preview tracks and IPTV channels with titles, paths, URLs, groups and durations without fetching media."
+}

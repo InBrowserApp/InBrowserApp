@@ -1,0 +1,4 @@
+{
+  "name": "M3U in CSV umwandeln",
+  "description": "Exportiere M3U- oder M3U8-Wiedergabelisten als CSV für Excel. Prüfe Titel, Pfade, URLs, Gruppen und Dauer von Titeln und IPTV-Kanälen ohne Medien abzurufen."
+}

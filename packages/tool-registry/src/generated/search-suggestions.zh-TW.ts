@@ -3973,6 +3973,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "m3u-path-converter",
   },
   {
+    category: "spreadsheet",
+    name: "M3U 轉 CSV 轉換器",
+    slug: "m3u-to-csv-converter",
+  },
+  {
     category: "network",
     name: "MAC 位址區塊查詢",
     slug: "mac-address-block-lookup",

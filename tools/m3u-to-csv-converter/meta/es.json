@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de M3U a CSV",
+  "description": "Exporta listas M3U o M3U8 a CSV para Excel. Revisa pistas y canales IPTV con títulos, rutas, URL, grupos y duración sin cargar medios."
+}

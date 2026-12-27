@@ -801,6 +801,7 @@
     "@tool/ltspice-raw-viewer": "workspace:*",
     "@tool/lut-preview": "workspace:*",
     "@tool/m3u-path-converter": "workspace:*",
+    "@tool/m3u-to-csv-converter": "workspace:*",
     "@tool/mac-address-block-lookup": "workspace:*",
     "@tool/mac-address-formatter": "workspace:*",
     "@tool/mac-address-lookup": "workspace:*",
