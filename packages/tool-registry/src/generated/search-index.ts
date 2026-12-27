@@ -150669,6 +150669,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "roe-roa-calculator",
+    category: "finance",
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "ROE",
+      "ROA",
+      "return on equity",
+      "return on assets",
+      "equity multiplier",
+      "profitability ratios",
+      "financial leverage",
+      "net income",
+      "shareholders' equity",
+      "average total assets",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة العائد على حقوق المساهمين والأصول",
+        description:
+          "احسب العائد على حقوق المساهمين (ROE) والعائد على الأصول (ROA) من صافي الدخل وأرصدة أول المدة وآخرها أو المتوسطات، وقارن بينهما باستخدام مضاعف حقوق المساهمين.",
+      },
+      de: {
+        name: "ROE und ROA berechnen",
+        description:
+          "Berechne Eigenkapitalrendite (ROE) und Gesamtkapitalrendite (ROA) aus Periodenergebnis und Anfangs- und Endbeständen oder Durchschnittswerten. Vergleiche beide mit dem Eigenkapitalmultiplikator.",
+      },
+      en: {
+        name: "ROE and ROA Calculator",
+        description:
+          "Calculate return on equity (ROE) and return on assets (ROA) from net income and opening and closing balances or averages. Compare both with the equity multiplier.",
+      },
+      es: {
+        name: "Calculadora de ROE y ROA",
+        description:
+          "Calcula la rentabilidad del patrimonio (ROE) y del activo (ROA) a partir del resultado neto y los saldos iniciales y finales o medios. Compáralas con el multiplicador del patrimonio.",
+      },
+      fr: {
+        name: "Calculateur de ROE et ROA",
+        description:
+          "Calculez la rentabilité des capitaux propres (ROE) et des actifs (ROA) à partir du résultat net et des soldes initiaux et finaux ou moyens. Comparez-les avec le multiplicateur des capitaux propres.",
+      },
+      he: {
+        name: "מחשבון תשואה על ההון ועל הנכסים",
+        description:
+          "חישוב תשואה על ההון (ROE) ותשואה על הנכסים (ROA) לפי רווח נקי ויתרות פתיחה וסגירה או ממוצעים, והשוואה באמצעות מכפיל ההון.",
+      },
+      hi: {
+        name: "ROE और ROA कैलकुलेटर",
+        description:
+          "शुद्ध आय और शुरुआती व अंतिम शेष या औसत से इक्विटी पर रिटर्न (ROE) और परिसंपत्तियों पर रिटर्न (ROA) निकालें। इक्विटी गुणक से दोनों की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator ROE dan ROA",
+        description:
+          "Hitung pengembalian ekuitas (ROE) dan aset (ROA) dari laba bersih serta saldo awal dan akhir atau rata-rata. Bandingkan keduanya dengan pengganda ekuitas.",
+      },
+      it: {
+        name: "Calcolatore ROE e ROA",
+        description:
+          "Calcola la redditività del patrimonio netto (ROE) e delle attività (ROA) dal risultato netto e dai saldi iniziali e finali o medi. Confrontale con il moltiplicatore del patrimonio netto.",
+      },
+      ja: {
+        name: "ROE・ROA計算機",
+        description:
+          "当期純損益と期首・期末残高または平均残高から自己資本利益率（ROE）と総資産利益率（ROA）を計算し、財務レバレッジで比較します。",
+      },
+      ko: {
+        name: "ROE·ROA 계산기",
+        description:
+          "순이익과 기초·기말 잔액 또는 평균 잔액으로 자기자본이익률(ROE)과 총자산순이익률(ROA)을 계산하고 자기자본승수로 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator ROE dan ROA",
+        description:
+          "Kira pulangan ekuiti (ROE) dan pulangan aset (ROA) daripada pendapatan bersih dan baki awal serta akhir atau purata. Bandingkan kedua-duanya dengan pengganda ekuiti.",
+      },
+      nl: {
+        name: "ROE en ROA berekenen",
+        description:
+          "Bereken rendement op eigen vermogen (ROE) en activa (ROA) uit nettowinst en begin- en eindsaldi of gemiddelden. Vergelijk beide met de eigenvermogensmultiplier.",
+      },
+      no: {
+        name: "ROE og ROA-kalkulator",
+        description:
+          "Beregn egenkapitalrentabilitet (ROE) og totalkapitalrentabilitet (ROA) fra resultat og inngående og utgående balanser eller gjennomsnitt. Sammenlign med egenkapitalmultiplikatoren.",
+      },
+      pl: {
+        name: "Kalkulator ROE i ROA",
+        description:
+          "Oblicz rentowność kapitału własnego (ROE) i aktywów (ROA) z wyniku netto oraz sald początkowych i końcowych lub średnich. Porównaj je z mnożnikiem kapitału.",
+      },
+      pt: {
+        name: "Calculadora de ROE e ROA",
+        description:
+          "Calcule o retorno sobre o patrimônio líquido (ROE) e sobre os ativos (ROA) a partir do resultado líquido e dos saldos inicial e final ou médios. Compare-os com o multiplicador do patrimônio líquido.",
+      },
+      ru: {
+        name: "Калькулятор ROE и ROA",
+        description:
+          "Рассчитайте рентабельность капитала (ROE) и активов (ROA) по чистой прибыли и остаткам на начало и конец или средним значениям. Сравните их с мультипликатором капитала.",
+      },
+      sv: {
+        name: "ROE och ROA-kalkylator",
+        description:
+          "Beräkna avkastning på eget kapital (ROE) och tillgångar (ROA) från resultat och ingående och utgående saldon eller medelvärden. Jämför med kapitalmultiplikatorn.",
+      },
+      th: {
+        name: "เครื่องคำนวณ ROE และ ROA",
+        description:
+          "คำนวณอัตราผลตอบแทนต่อส่วนของผู้ถือหุ้น (ROE) และต่อสินทรัพย์ (ROA) จากกำไรสุทธิและยอดต้นงวด ปลายงวด หรือยอดเฉลี่ย พร้อมเปรียบเทียบด้วยตัวคูณส่วนของผู้ถือหุ้น",
+      },
+      tr: {
+        name: "ROE ve ROA Hesaplayıcı",
+        description:
+          "Net kâr ve dönem başı ve sonu bakiyelerinden veya ortalamalardan öz kaynak kârlılığını (ROE) ve aktif kârlılığını (ROA) hesaplayın. Öz kaynak çarpanıyla karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính ROE và ROA",
+        description:
+          "Tính tỷ suất lợi nhuận trên vốn chủ sở hữu (ROE) và trên tài sản (ROA) từ lợi nhuận ròng và số dư đầu kỳ, cuối kỳ hoặc bình quân. So sánh bằng hệ số nhân vốn chủ sở hữu.",
+      },
+      "zh-CN": {
+        name: "净资产收益率与资产收益率计算器",
+        description:
+          "根据净利润及期初、期末余额或平均余额计算净资产收益率（ROE）和资产收益率（ROA），并用权益乘数比较两者。",
+      },
+      "zh-TW": {
+        name: "股東權益報酬率與資產報酬率計算機",
+        description:
+          "根據淨利及期初、期末餘額或平均餘額計算股東權益報酬率（ROE）和資產報酬率（ROA），並用權益乘數比較兩者。",
+      },
+    },
+  },
+  {
     slug: "roi-calculator",
     category: "finance",
     icon: "chart-line",

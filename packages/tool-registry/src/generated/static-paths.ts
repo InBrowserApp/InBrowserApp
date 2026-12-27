@@ -106354,6 +106354,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "roe-roa-calculator",
+    language: "ar",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "de",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "en",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "es",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "fr",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "he",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "hi",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "id",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "it",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "ja",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "ko",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "ms",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "nl",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "no",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "pl",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "pt",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "ru",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "sv",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "th",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "tr",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "vi",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "roe-roa-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "roi-calculator",
     language: "ar",
   },

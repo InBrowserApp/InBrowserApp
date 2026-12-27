@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de ROE y ROA",
+  "description": "Calcula la rentabilidad del patrimonio (ROE) y del activo (ROA) a partir del resultado neto y los saldos iniciales y finales o medios. Compáralas con el multiplicador del patrimonio."
+}

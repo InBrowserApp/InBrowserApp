@@ -5784,6 +5784,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון תשואה על ההון ועל הנכסים",
+    slug: "roe-roa-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון תשואה על השקעה (ROI)",
     slug: "roi-calculator",
   },

@@ -5784,6 +5784,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "股東權益報酬率與資產報酬率計算機",
+    slug: "roe-roa-calculator",
+  },
+  {
+    category: "finance",
     name: "投資報酬率（ROI）計算機",
     slug: "roi-calculator",
   },

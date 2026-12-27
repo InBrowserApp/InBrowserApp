@@ -5784,6 +5784,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "ROE·ROA 계산기",
+    slug: "roe-roa-calculator",
+  },
+  {
+    category: "finance",
     name: "투자수익률(ROI) 계산기",
     slug: "roi-calculator",
   },

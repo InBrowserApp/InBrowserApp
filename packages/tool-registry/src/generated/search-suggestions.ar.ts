@@ -5784,6 +5784,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة العائد على حقوق المساهمين والأصول",
+    slug: "roe-roa-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة العائد على الاستثمار (ROI)",
     slug: "roi-calculator",
   },

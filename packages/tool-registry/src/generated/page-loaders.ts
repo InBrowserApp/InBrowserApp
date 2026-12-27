@@ -1488,6 +1488,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "roas-calculator": () => import("@tool/roas-calculator/page"),
   "robots-txt-generator": () => import("@tool/robots-txt-generator/page"),
   "robots-txt-tester": () => import("@tool/robots-txt-tester/page"),
+  "roe-roa-calculator": () => import("@tool/roe-roa-calculator/page"),
   "roi-calculator": () => import("@tool/roi-calculator/page"),
   "roll-length-calculator": () => import("@tool/roll-length-calculator/page"),
   "roman-numeral-converter": () => import("@tool/roman-numeral-converter/page"),

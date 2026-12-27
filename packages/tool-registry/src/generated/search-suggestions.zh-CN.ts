@@ -5784,6 +5784,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "净资产收益率与资产收益率计算器",
+    slug: "roe-roa-calculator",
+  },
+  {
+    category: "finance",
     name: "投资回报率（ROI）计算器",
     slug: "roi-calculator",
   },
