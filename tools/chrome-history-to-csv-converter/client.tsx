@@ -114,6 +114,7 @@ export default function ChromeHistoryToCsv({
           </div>
           {data && (
             <>
+              <p className="text-sm text-muted-foreground">{m.preview}</p>
               <div className="max-h-96 overflow-auto rounded-lg border">
                 <table className="w-full table-fixed text-start text-sm">
                   <thead className="sticky top-0 bg-muted max-sm:sr-only">
@@ -160,8 +161,6 @@ export default function ChromeHistoryToCsv({
                   </tbody>
                 </table>
               </div>
-
-              <p className="text-sm text-muted-foreground">{m.preview}</p>
             </>
           )}
         </section>

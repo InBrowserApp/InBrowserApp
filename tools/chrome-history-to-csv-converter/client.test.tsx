@@ -119,3 +119,20 @@ test("reports an unavailable worker", () => {
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText(m.error)).toBeTruthy()
 })
+test("writes one header and protects the first row after each batch", async () => {
+  const records = Array.from({ length: 2001 }, (_, i) => ({
+    ...visit,
+    time_usec: i,
+    title: "=" + i,
+  }))
+  const result = await convert(file(history(records)))
+  if ("error" in result) throw Error(result.error)
+  const lines = (await result.file.text()).trim().split("\r\n")
+  expect(result.total).toBe(2001)
+  expect(lines).toHaveLength(2002)
+  expect(lines.filter((line) => line.startsWith("visited_utc,"))).toHaveLength(
+    1
+  )
+  for (const i of [0, 999, 1000, 1999, 2000])
+    expect(lines[i + 1]).toContain(`,"'=${i}",${visit.url},,${i}`)
+})

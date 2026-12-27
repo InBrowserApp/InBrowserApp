@@ -5,7 +5,23 @@ export type Result =
   | { error: "large" | "invalid" | "error" | "empty" }
   | { total: number; sites: number; preview: string[][]; file: Blob }
 
-function row(visit: unknown) {
+function previewCell(value: string) {
+  return value.length > 512
+    ? value.slice(0, 511).replace(/[\uD800-\uDBFF]$/, "") + "…"
+    : value
+}
+function row(
+  visit: unknown
+):
+  | [
+      utc: string,
+      hostname: string,
+      title: string,
+      url: string,
+      transition: string,
+      micros: string,
+    ]
+  | undefined {
   if (!visit || typeof visit !== "object") return
   const {
     url,
@@ -58,33 +74,32 @@ export async function convert(file: File): Promise<Result> {
   if (!visits.length) return { error: "empty" }
   if (visits.length > 250000) return { error: "large" }
   const hosts = new Set<string>()
-  const rows: string[][] = []
+  const chunks: BlobPart[] = ["\uFEFF"]
+  const batch: string[][] = [
+    ["visited_utc", "hostname", "title", "url", "page_transition", "time_usec"],
+  ]
   const preview: string[][] = []
-  for (const visit of visits) {
+  for (const [i, visit] of visits.entries()) {
     const cells = row(visit)
     if (!cells) return { error: "invalid" }
     if (cells[1]) hosts.add(cells[1])
-    if (preview.length < 10)
-      preview.push(
-        cells
-          .slice(0, 3)
-          .map((value) =>
-            value.length > 512
-              ? value.slice(0, 511).replace(/[\uD800-\uDBFF]$/, "") + "…"
-              : value
-          )
+    if (i < 10) preview.push(cells.slice(0, 3).map(previewCell))
+    batch.push(cells.map(guardCsvDelimiters))
+    if ((i + 1) % 1000 === 0 || i + 1 === visits.length) {
+      const [first, ...rest] = batch
+      const csv = writeCsv(
+        first!,
+        rest,
+        /^[\s\p{Default_Ignorable_Code_Point}]*[=+@\-＝＋＠－]/u
       )
-    rows.push(cells.map(guardCsvDelimiters))
+      chunks.push(new Blob([csv]))
+      batch.length = 0
+    }
   }
-  const csv = writeCsv(
-    ["visited_utc", "hostname", "title", "url", "page_transition", "time_usec"],
-    rows,
-    /^[\s\p{Default_Ignorable_Code_Point}]*[=+@\-＝＋＠－]/u
-  )
   return {
-    total: rows.length,
+    total: visits.length,
     sites: hosts.size,
     preview,
-    file: new Blob(["\ufeff", csv], { type: "text/csv;charset=utf-8" }),
+    file: new Blob(chunks, { type: "text/csv;charset=utf-8" }),
   }
 }
