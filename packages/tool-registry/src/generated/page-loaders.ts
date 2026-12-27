@@ -948,6 +948,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "list-comparer": () => import("@tool/list-comparer/page"),
   "list-randomizer": () => import("@tool/list-randomizer/page"),
   "lithophane-maker": () => import("@tool/lithophane-maker/page"),
+  "loading-meter-calculator": () =>
+    import("@tool/loading-meter-calculator/page"),
   "loan-amortization-calculator": () =>
     import("@tool/loan-amortization-calculator/page"),
   "loan-apr-calculator": () => import("@tool/loan-apr-calculator/page"),

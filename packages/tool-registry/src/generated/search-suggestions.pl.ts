@@ -3733,6 +3733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lithophane-maker",
   },
   {
+    category: "math",
+    name: "Kalkulator metrów ładunkowych (LDM)",
+    slug: "loading-meter-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator rat kredytu",
     slug: "loan-amortization-calculator",
