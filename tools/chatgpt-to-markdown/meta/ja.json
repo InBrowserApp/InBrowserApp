@@ -1,0 +1,4 @@
+{
+  "name": "ChatGPT を Markdown に変換",
+  "description": "ChatGPT のエクスポート ZIP または conversations.json をローカルで Markdown に変換します。タイトルで会話を探し、1件をコピーするか、会話ごとに .md ファイルを含む ZIP をダウンロードできます。"
+}

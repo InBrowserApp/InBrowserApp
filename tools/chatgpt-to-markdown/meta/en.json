@@ -1,0 +1,4 @@
+{
+  "name": "ChatGPT to Markdown",
+  "description": "Convert a ChatGPT export ZIP or conversations.json into Markdown locally. Find a chat by title, copy one transcript or download a ZIP with one .md file per chat."
+}
