@@ -1549,6 +1549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV 欄位去識別工具",
+    slug: "csv-column-redactor",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV 資料分析工具",
     slug: "csv-data-profiler",
   },

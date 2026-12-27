@@ -1,0 +1,4 @@
+{
+  "name": "CSV Sütunlarını Gizleme",
+  "description": "CSV ve TSV dosyalarındaki hassas sütunları maskeleyin veya kaldırın ya da tekrarlanan değerleri tutarlı kimliklerle değiştirin. Düzenlenen tabloyu tarayıcınızda yerel olarak önizleyin ve dışa aktarın."
+}

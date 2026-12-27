@@ -5,7 +5,9 @@
   "type": "module",
   "exports": {
     "./manifest": "./manifest.ts",
-    "./page": "./index.astro"
+    "./page": "./index.astro",
+    "./results": "./results.tsx",
+    "./table": "./core/unpivot.ts"
   },
   "dependencies": {
     "@tool/csv-duplicate-remover": "workspace:*",

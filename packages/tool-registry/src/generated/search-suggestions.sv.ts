@@ -1549,6 +1549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Dölj CSV-kolumner",
+    slug: "csv-column-redactor",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV-dataprofil",
     slug: "csv-data-profiler",
   },

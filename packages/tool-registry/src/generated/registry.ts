@@ -41714,6 +41714,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "csv-column-redactor",
+    category: "spreadsheet",
+    icon: "eye-off",
+    tags: [
+      "CSV redactor",
+      "CSV anonymizer",
+      "mask CSV columns",
+      "remove CSV columns",
+      "pseudonymize data",
+      "data masking",
+      "redact personal information",
+      "TSV",
+    ],
+    locales: {
+      ar: {
+        name: "تنقيح أعمدة CSV",
+        description:
+          "أخفِ الأعمدة الحساسة في ملفات CSV وTSV أو احذفها أو استبدل القيم المتكررة بمعرّفات متسقة. عاين الجدول المعدّل وصدّره محليًا في متصفحك.",
+      },
+      de: {
+        name: "CSV-Spalten schwärzen",
+        description:
+          "Sensible Spalten in CSV- und TSV-Dateien maskieren oder entfernen und wiederkehrende Werte durch gleichbleibende IDs ersetzen. Tabelle lokal im Browser prüfen und exportieren.",
+      },
+      en: {
+        name: "CSV Column Redactor",
+        description:
+          "Mask or remove sensitive columns in CSV and TSV files, or replace repeated values with consistent IDs. Preview and export the edited table locally in your browser.",
+      },
+      es: {
+        name: "Ocultar columnas CSV",
+        description:
+          "Enmascara o elimina columnas sensibles de archivos CSV y TSV, o sustituye valores repetidos por identificadores constantes. Previsualiza y exporta la tabla localmente en el navegador.",
+      },
+      fr: {
+        name: "Masquer les colonnes CSV",
+        description:
+          "Masquez ou supprimez les colonnes sensibles des fichiers CSV et TSV, ou remplacez les valeurs répétées par des identifiants cohérents. Prévisualisez et exportez le tableau localement dans le navigateur.",
+      },
+      he: {
+        name: "השחרת עמודות CSV",
+        description:
+          "הסתירו או הסירו עמודות רגישות בקובצי CSV ו־TSV או החליפו ערכים חוזרים במזהים עקביים. הציגו וייצאו את הטבלה הערוכה מקומית בדפדפן.",
+      },
+      hi: {
+        name: "CSV कॉलम छिपाने का टूल",
+        description:
+          "CSV और TSV फ़ाइलों में संवेदनशील कॉलम छिपाएँ या हटाएँ, या दोहराए गए मानों को एक जैसे ID से बदलें। संपादित तालिका का प्रीव्यू देखें और उसे ब्राउज़र में ही एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Penyunting Kolom CSV",
+        description:
+          "Samarkan atau hapus kolom sensitif dalam berkas CSV dan TSV, atau ganti nilai berulang dengan ID yang konsisten. Pratinjau dan ekspor tabel yang diedit secara lokal di browser.",
+      },
+      it: {
+        name: "Oscura colonne CSV",
+        description:
+          "Maschera o rimuovi colonne sensibili nei file CSV e TSV oppure sostituisci i valori ripetuti con ID coerenti. Visualizza ed esporta la tabella localmente nel browser.",
+      },
+      ja: {
+        name: "CSV 列マスキング",
+        description:
+          "CSV や TSV の機密列をマスクまたは削除し、繰り返し現れる値を一貫した ID に置き換えます。ブラウザー内で編集結果をプレビューして書き出せます。",
+      },
+      ko: {
+        name: "CSV 열 가리기",
+        description:
+          "CSV 및 TSV 파일의 민감한 열을 가리거나 삭제하고 반복되는 값을 일관된 ID로 바꿉니다. 브라우저에서 편집한 표를 미리 보고 내보냅니다.",
+      },
+      ms: {
+        name: "Penyunting Lajur CSV",
+        description:
+          "Lindungi atau buang lajur sensitif dalam fail CSV dan TSV, atau gantikan nilai berulang dengan ID yang konsisten. Pratonton dan eksport jadual yang diedit secara setempat dalam pelayar.",
+      },
+      nl: {
+        name: "CSV-kolommen afschermen",
+        description:
+          "Maskeer of verwijder gevoelige kolommen in CSV- en TSV-bestanden of vervang herhaalde waarden door consistente ID’s. Bekijk en exporteer de tabel lokaal in je browser.",
+      },
+      no: {
+        name: "Skjul CSV-kolonner",
+        description:
+          "Masker eller fjern sensitive kolonner i CSV- og TSV-filer eller erstatt gjentatte verdier med konsekvente ID-er. Forhåndsvis og eksporter tabellen lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Redaktor kolumn CSV",
+        description:
+          "Maskuj lub usuwaj wrażliwe kolumny w plikach CSV i TSV albo zastępuj powtarzające się wartości spójnymi identyfikatorami. Wyświetl podgląd i wyeksportuj tabelę lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Ocultar colunas CSV",
+        description:
+          "Oculte ou remova colunas sensíveis em arquivos CSV e TSV ou substitua valores repetidos por IDs consistentes. Visualize e exporte a tabela localmente no navegador.",
+      },
+      ru: {
+        name: "Редактор столбцов CSV",
+        description:
+          "Маскируйте или удаляйте конфиденциальные столбцы в файлах CSV и TSV либо заменяйте повторяющиеся значения одинаковыми идентификаторами. Просматривайте и экспортируйте таблицу локально в браузере.",
+      },
+      sv: {
+        name: "Dölj CSV-kolumner",
+        description:
+          "Maskera eller ta bort känsliga kolumner i CSV- och TSV-filer eller ersätt upprepade värden med konsekventa ID:n. Förhandsgranska och exportera tabellen lokalt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือปกปิดคอลัมน์ CSV",
+        description:
+          "ปกปิดหรือลบคอลัมน์ที่ละเอียดอ่อนในไฟล์ CSV และ TSV หรือแทนค่าที่ซ้ำด้วย ID ที่สอดคล้องกัน ดูตัวอย่างและส่งออกตารางที่แก้ไขในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "CSV Sütunlarını Gizleme",
+        description:
+          "CSV ve TSV dosyalarındaki hassas sütunları maskeleyin veya kaldırın ya da tekrarlanan değerleri tutarlı kimliklerle değiştirin. Düzenlenen tabloyu tarayıcınızda yerel olarak önizleyin ve dışa aktarın.",
+      },
+      vi: {
+        name: "Công cụ che cột CSV",
+        description:
+          "Che hoặc xóa cột nhạy cảm trong tệp CSV và TSV, hoặc thay các giá trị lặp lại bằng ID nhất quán. Xem trước và xuất bảng đã sửa ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "CSV 列脱敏工具",
+        description:
+          "屏蔽或删除 CSV 和 TSV 文件中的敏感列，或将重复值替换为一致的 ID。在浏览器本地预览并导出编辑后的表格。",
+      },
+      "zh-TW": {
+        name: "CSV 欄位去識別工具",
+        description:
+          "遮罩或移除 CSV 與 TSV 檔案中的敏感欄位，或將重複值替換為一致的 ID。在瀏覽器本機預覽並匯出編輯後的表格。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "csv-editor",
+      "csv-data-profiler",
+      "text-redactor",
+      "json-redactor",
+    ],
+  },
+  {
     slug: "csv-data-profiler",
     category: "spreadsheet",
     icon: "chart-bar",
@@ -250918,6 +251057,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "css-cubic-bezier-generator",
       "css-clip-path-generator",
       "css-border-radius-generator",
+    ],
+  },
+  "csv-column-redactor": {
+    slug: "csv-column-redactor",
+    category: "spreadsheet",
+    icon: "eye-off",
+    tags: [
+      "CSV redactor",
+      "CSV anonymizer",
+      "mask CSV columns",
+      "remove CSV columns",
+      "pseudonymize data",
+      "data masking",
+      "redact personal information",
+      "TSV",
+    ],
+    locales: {
+      ar: {
+        name: "تنقيح أعمدة CSV",
+        description:
+          "أخفِ الأعمدة الحساسة في ملفات CSV وTSV أو احذفها أو استبدل القيم المتكررة بمعرّفات متسقة. عاين الجدول المعدّل وصدّره محليًا في متصفحك.",
+      },
+      de: {
+        name: "CSV-Spalten schwärzen",
+        description:
+          "Sensible Spalten in CSV- und TSV-Dateien maskieren oder entfernen und wiederkehrende Werte durch gleichbleibende IDs ersetzen. Tabelle lokal im Browser prüfen und exportieren.",
+      },
+      en: {
+        name: "CSV Column Redactor",
+        description:
+          "Mask or remove sensitive columns in CSV and TSV files, or replace repeated values with consistent IDs. Preview and export the edited table locally in your browser.",
+      },
+      es: {
+        name: "Ocultar columnas CSV",
+        description:
+          "Enmascara o elimina columnas sensibles de archivos CSV y TSV, o sustituye valores repetidos por identificadores constantes. Previsualiza y exporta la tabla localmente en el navegador.",
+      },
+      fr: {
+        name: "Masquer les colonnes CSV",
+        description:
+          "Masquez ou supprimez les colonnes sensibles des fichiers CSV et TSV, ou remplacez les valeurs répétées par des identifiants cohérents. Prévisualisez et exportez le tableau localement dans le navigateur.",
+      },
+      he: {
+        name: "השחרת עמודות CSV",
+        description:
+          "הסתירו או הסירו עמודות רגישות בקובצי CSV ו־TSV או החליפו ערכים חוזרים במזהים עקביים. הציגו וייצאו את הטבלה הערוכה מקומית בדפדפן.",
+      },
+      hi: {
+        name: "CSV कॉलम छिपाने का टूल",
+        description:
+          "CSV और TSV फ़ाइलों में संवेदनशील कॉलम छिपाएँ या हटाएँ, या दोहराए गए मानों को एक जैसे ID से बदलें। संपादित तालिका का प्रीव्यू देखें और उसे ब्राउज़र में ही एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Penyunting Kolom CSV",
+        description:
+          "Samarkan atau hapus kolom sensitif dalam berkas CSV dan TSV, atau ganti nilai berulang dengan ID yang konsisten. Pratinjau dan ekspor tabel yang diedit secara lokal di browser.",
+      },
+      it: {
+        name: "Oscura colonne CSV",
+        description:
+          "Maschera o rimuovi colonne sensibili nei file CSV e TSV oppure sostituisci i valori ripetuti con ID coerenti. Visualizza ed esporta la tabella localmente nel browser.",
+      },
+      ja: {
+        name: "CSV 列マスキング",
+        description:
+          "CSV や TSV の機密列をマスクまたは削除し、繰り返し現れる値を一貫した ID に置き換えます。ブラウザー内で編集結果をプレビューして書き出せます。",
+      },
+      ko: {
+        name: "CSV 열 가리기",
+        description:
+          "CSV 및 TSV 파일의 민감한 열을 가리거나 삭제하고 반복되는 값을 일관된 ID로 바꿉니다. 브라우저에서 편집한 표를 미리 보고 내보냅니다.",
+      },
+      ms: {
+        name: "Penyunting Lajur CSV",
+        description:
+          "Lindungi atau buang lajur sensitif dalam fail CSV dan TSV, atau gantikan nilai berulang dengan ID yang konsisten. Pratonton dan eksport jadual yang diedit secara setempat dalam pelayar.",
+      },
+      nl: {
+        name: "CSV-kolommen afschermen",
+        description:
+          "Maskeer of verwijder gevoelige kolommen in CSV- en TSV-bestanden of vervang herhaalde waarden door consistente ID’s. Bekijk en exporteer de tabel lokaal in je browser.",
+      },
+      no: {
+        name: "Skjul CSV-kolonner",
+        description:
+          "Masker eller fjern sensitive kolonner i CSV- og TSV-filer eller erstatt gjentatte verdier med konsekvente ID-er. Forhåndsvis og eksporter tabellen lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Redaktor kolumn CSV",
+        description:
+          "Maskuj lub usuwaj wrażliwe kolumny w plikach CSV i TSV albo zastępuj powtarzające się wartości spójnymi identyfikatorami. Wyświetl podgląd i wyeksportuj tabelę lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Ocultar colunas CSV",
+        description:
+          "Oculte ou remova colunas sensíveis em arquivos CSV e TSV ou substitua valores repetidos por IDs consistentes. Visualize e exporte a tabela localmente no navegador.",
+      },
+      ru: {
+        name: "Редактор столбцов CSV",
+        description:
+          "Маскируйте или удаляйте конфиденциальные столбцы в файлах CSV и TSV либо заменяйте повторяющиеся значения одинаковыми идентификаторами. Просматривайте и экспортируйте таблицу локально в браузере.",
+      },
+      sv: {
+        name: "Dölj CSV-kolumner",
+        description:
+          "Maskera eller ta bort känsliga kolumner i CSV- och TSV-filer eller ersätt upprepade värden med konsekventa ID:n. Förhandsgranska och exportera tabellen lokalt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือปกปิดคอลัมน์ CSV",
+        description:
+          "ปกปิดหรือลบคอลัมน์ที่ละเอียดอ่อนในไฟล์ CSV และ TSV หรือแทนค่าที่ซ้ำด้วย ID ที่สอดคล้องกัน ดูตัวอย่างและส่งออกตารางที่แก้ไขในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "CSV Sütunlarını Gizleme",
+        description:
+          "CSV ve TSV dosyalarındaki hassas sütunları maskeleyin veya kaldırın ya da tekrarlanan değerleri tutarlı kimliklerle değiştirin. Düzenlenen tabloyu tarayıcınızda yerel olarak önizleyin ve dışa aktarın.",
+      },
+      vi: {
+        name: "Công cụ che cột CSV",
+        description:
+          "Che hoặc xóa cột nhạy cảm trong tệp CSV và TSV, hoặc thay các giá trị lặp lại bằng ID nhất quán. Xem trước và xuất bảng đã sửa ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "CSV 列脱敏工具",
+        description:
+          "屏蔽或删除 CSV 和 TSV 文件中的敏感列，或将重复值替换为一致的 ID。在浏览器本地预览并导出编辑后的表格。",
+      },
+      "zh-TW": {
+        name: "CSV 欄位去識別工具",
+        description:
+          "遮罩或移除 CSV 與 TSV 檔案中的敏感欄位，或將重複值替換為一致的 ID。在瀏覽器本機預覽並匯出編輯後的表格。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "csv-editor",
+      "csv-data-profiler",
+      "text-redactor",
+      "json-redactor",
     ],
   },
   "csv-data-profiler": {

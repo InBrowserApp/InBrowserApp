@@ -1549,6 +1549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV 列マスキング",
+    slug: "csv-column-redactor",
+  },
+  {
+    category: "spreadsheet",
     name: "CSVデータプロファイラー",
     slug: "csv-data-profiler",
   },

@@ -1549,6 +1549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "เครื่องมือปกปิดคอลัมน์ CSV",
+    slug: "csv-column-redactor",
+  },
+  {
+    category: "spreadsheet",
     name: "เครื่องมือวิเคราะห์ข้อมูล CSV",
     slug: "csv-data-profiler",
   },

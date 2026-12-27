@@ -28430,6 +28430,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "csv-column-redactor",
+    language: "ar",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "de",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "en",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "es",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "fr",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "he",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "hi",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "id",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "it",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "ja",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "ko",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "ms",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "nl",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "no",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "pl",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "pt",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "ru",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "sv",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "th",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "tr",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "vi",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-column-redactor",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-data-profiler",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "CSV-kolommen afschermen",
+  "description": "Maskeer of verwijder gevoelige kolommen in CSV- en TSV-bestanden of vervang herhaalde waarden door consistente ID’s. Bekijk en exporteer de tabel lokaal in je browser."
+}

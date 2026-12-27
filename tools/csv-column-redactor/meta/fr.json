@@ -1,0 +1,4 @@
+{
+  "name": "Masquer les colonnes CSV",
+  "description": "Masquez ou supprimez les colonnes sensibles des fichiers CSV et TSV, ou remplacez les valeurs répétées par des identifiants cohérents. Prévisualisez et exportez le tableau localement dans le navigateur."
+}
