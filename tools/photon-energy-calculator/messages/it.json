@@ -1,0 +1,22 @@
+{
+  "input": "Valore noto",
+  "unit": "Unità di ingresso",
+  "wavelength": "Lunghezza d’onda nel vuoto",
+  "frequency": "Frequenza",
+  "wavenumber": "Numero d’onda",
+  "energy": "Energia per fotone",
+  "molar": "Energia per mole di fotoni",
+  "hint": "Scegli l’unità del valore inserito. È accettata la notazione scientifica come 3.2e-19.",
+  "examples": "Lunghezze d’onda comuni",
+  "visible": "Intervallo visibile approssimativo",
+  "shorter": "Inferiore all’intervallo visibile",
+  "longer": "Superiore all’intervallo visibile",
+  "positive": "Inserisci un numero positivo senza separatori delle migliaia.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "result": "Energia del fotone",
+  "empty": "Inserisci un valore per vedere tutte le conversioni.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

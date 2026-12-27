@@ -1,0 +1,22 @@
+{
+  "input": "Known value",
+  "unit": "Input unit",
+  "wavelength": "Vacuum wavelength",
+  "frequency": "Frequency",
+  "wavenumber": "Wavenumber",
+  "energy": "Energy per photon",
+  "molar": "Energy per mole of photons",
+  "hint": "Choose the unit of your input. Scientific notation such as 3.2e-19 is accepted.",
+  "examples": "Common wavelengths",
+  "visible": "Approximate visible range",
+  "shorter": "Shorter than the visible range",
+  "longer": "Longer than the visible range",
+  "positive": "Enter a positive number without thousands separators.",
+  "clear": "Clear",
+  "example": "Load example",
+  "result": "Photon energy",
+  "empty": "Enter one value to see all conversions.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

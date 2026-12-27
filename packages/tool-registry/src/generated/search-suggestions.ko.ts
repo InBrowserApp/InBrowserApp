@@ -5303,6 +5303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-to-pencil-sketch",
   },
   {
+    category: "science",
+    name: "광자 에너지 계산기",
+    slug: "photon-energy-calculator",
+  },
+  {
     category: "text",
     name: "구문 빈도 카운터",
     slug: "phrase-frequency-counter",

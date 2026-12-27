@@ -1,0 +1,22 @@
+{
+  "input": "Nilai diketahui",
+  "unit": "Satuan masukan",
+  "wavelength": "Panjang gelombang vakum",
+  "frequency": "Frekuensi",
+  "wavenumber": "Bilangan gelombang",
+  "energy": "Energi per foton",
+  "molar": "Energi per mol foton",
+  "hint": "Pilih satuan masukan. Notasi ilmiah seperti 3.2e-19 diterima.",
+  "examples": "Panjang gelombang umum",
+  "visible": "Kisaran tampak perkiraan",
+  "shorter": "Lebih pendek dari kisaran tampak",
+  "longer": "Lebih panjang dari kisaran tampak",
+  "positive": "Masukkan angka positif tanpa pemisah ribuan.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "result": "Energi foton",
+  "empty": "Masukkan satu nilai untuk melihat semua konversi.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

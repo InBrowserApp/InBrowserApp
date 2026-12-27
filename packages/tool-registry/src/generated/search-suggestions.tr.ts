@@ -5303,6 +5303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-to-pencil-sketch",
   },
   {
+    category: "science",
+    name: "Foton Enerjisi Hesaplayıcı",
+    slug: "photon-energy-calculator",
+  },
+  {
     category: "text",
     name: "İfade Sıklığı Sayacı",
     slug: "phrase-frequency-counter",

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore energia del fotone",
+  "description": "Converti la lunghezza d’onda in nm in energia del fotone in eV o joule e viceversa. Calcola frequenza, numero d’onda ed energia per mole di fotoni in kJ/mol."
+}

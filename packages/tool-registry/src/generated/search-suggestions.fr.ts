@@ -5303,6 +5303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-to-pencil-sketch",
   },
   {
+    category: "science",
+    name: "Calcul de l’énergie d’un photon",
+    slug: "photon-energy-calculator",
+  },
+  {
     category: "text",
     name: "Fréquence des mots et des expressions",
     slug: "phrase-frequency-counter",

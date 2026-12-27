@@ -1,0 +1,22 @@
+{
+  "input": "Kjent verdi",
+  "unit": "Inndataenhet",
+  "wavelength": "Vakuumbølgelengde",
+  "frequency": "Frekvens",
+  "wavenumber": "Bølgetall",
+  "energy": "Energi per foton",
+  "molar": "Energi per mol fotoner",
+  "hint": "Velg inndataenhet. Standardform som 3.2e-19 godtas.",
+  "examples": "Vanlige bølgelengder",
+  "visible": "Omtrentlig synlig område",
+  "shorter": "Kortere enn det synlige området",
+  "longer": "Lengre enn det synlige området",
+  "positive": "Skriv inn et positivt tall uten tusenskilletegn.",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "result": "Fotonenergi",
+  "empty": "Skriv inn én verdi for å se alle konverteringer.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

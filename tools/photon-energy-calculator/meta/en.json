@@ -1,0 +1,4 @@
+{
+  "name": "Photon Energy Calculator",
+  "description": "Convert wavelength in nm to photon energy in eV or joules and back. Find frequency, wavenumber and energy per mole of photons in kJ/mol."
+}

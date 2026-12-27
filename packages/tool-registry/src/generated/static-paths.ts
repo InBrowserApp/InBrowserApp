@@ -97522,6 +97522,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "photon-energy-calculator",
+    language: "ar",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "de",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "en",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "es",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "fr",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "he",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "hi",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "id",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "it",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "ja",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "ko",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "ms",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "nl",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "no",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "pl",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "pt",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "ru",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "sv",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "th",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "tr",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "vi",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "photon-energy-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "phrase-frequency-counter",
     language: "ar",
   },

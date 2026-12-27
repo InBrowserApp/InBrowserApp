@@ -1,0 +1,22 @@
+{
+  "input": "Känt värde",
+  "unit": "Inmatningsenhet",
+  "wavelength": "Vakuumvåglängd",
+  "frequency": "Frekvens",
+  "wavenumber": "Vågtal",
+  "energy": "Energi per foton",
+  "molar": "Energi per mol fotoner",
+  "hint": "Välj inmatningsenhet. Grundpotensform som 3.2e-19 accepteras.",
+  "examples": "Vanliga våglängder",
+  "visible": "Ungefärligt synligt område",
+  "shorter": "Kortare än det synliga området",
+  "longer": "Längre än det synliga området",
+  "positive": "Ange ett positivt tal utan tusentalsavgränsare.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "result": "Fotonenergi",
+  "empty": "Ange ett värde för att se alla omvandlingar.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

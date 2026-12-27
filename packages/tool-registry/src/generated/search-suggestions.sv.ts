@@ -5303,6 +5303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-to-pencil-sketch",
   },
   {
+    category: "science",
+    name: "Fotonenergikalkylator",
+    slug: "photon-energy-calculator",
+  },
+  {
     category: "text",
     name: "Räkna frasfrekvens",
     slug: "phrase-frequency-counter",

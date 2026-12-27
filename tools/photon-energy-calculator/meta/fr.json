@@ -1,0 +1,4 @@
+{
+  "name": "Calcul de l’énergie d’un photon",
+  "description": "Convertissez une longueur d’onde en nm en énergie en eV ou en joules et inversement. Calculez la fréquence, le nombre d’onde et l’énergie en kJ/mol."
+}

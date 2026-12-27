@@ -1,0 +1,22 @@
+{
+  "input": "Bekannter Wert",
+  "unit": "Eingabeeinheit",
+  "wavelength": "Vakuumwellenlänge",
+  "frequency": "Frequenz",
+  "wavenumber": "Wellenzahl",
+  "energy": "Energie pro Photon",
+  "molar": "Energie pro Mol Photonen",
+  "hint": "Wählen Sie die Einheit des Eingabewerts. Auch wissenschaftliche Schreibweise wie 3,2e-19 ist möglich.",
+  "examples": "Häufige Wellenlängen",
+  "visible": "Ungefährer sichtbarer Bereich",
+  "shorter": "Kürzere Wellenlänge als sichtbares Licht",
+  "longer": "Längere Wellenlänge als sichtbares Licht",
+  "positive": "Geben Sie eine positive Zahl ohne Tausendertrennzeichen ein.",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "result": "Photonenenergie",
+  "empty": "Geben Sie einen Wert ein, um alle Umrechnungen zu sehen.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}
