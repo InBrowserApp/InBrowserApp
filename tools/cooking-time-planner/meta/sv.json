@@ -1,0 +1,4 @@
+{
+  "name": "Tidsschema för matlagning",
+  "description": "Räkna bakåt från serveringstiden för att se när varje rätt ska förberedas, tillagas och vila. Se vilka moment som överlappar och skriv ut schemat."
+}

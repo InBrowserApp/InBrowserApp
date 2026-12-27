@@ -1,0 +1,4 @@
+{
+  "name": "Pianificatore dei tempi di cucina",
+  "description": "Parti dall’ora del pasto per calcolare i tempi di preparazione, cottura e riposo di ogni piatto. Verifica le sovrapposizioni e stampa la scaletta del menu."
+}

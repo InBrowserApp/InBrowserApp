@@ -1378,6 +1378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cookie-parser",
   },
   {
+    category: "time",
+    name: "調理時間の逆算ツール",
+    slug: "cooking-time-planner",
+  },
+  {
     category: "math",
     name: "クーパーテスト計算機",
     slug: "cooper-test-calculator",

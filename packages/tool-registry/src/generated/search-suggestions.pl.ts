@@ -1378,6 +1378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cookie-parser",
   },
   {
+    category: "time",
+    name: "Planer gotowania",
+    slug: "cooking-time-planner",
+  },
+  {
     category: "math",
     name: "Kalkulator testu Coopera",
     slug: "cooper-test-calculator",

@@ -35991,6 +35991,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "cooking-time-planner",
+    category: "time",
+    icon: "utensils",
+    tags: [
+      "cooking time planner",
+      "cooking schedule",
+      "dinner timing calculator",
+      "meal timeline",
+      "roast dinner planner",
+      "holiday cooking",
+      "serving time",
+      "multiple dishes",
+    ],
+    locales: {
+      ar: {
+        name: "مخطط أوقات الطهي",
+        description:
+          "حدّد موعد تقديم الوجبة واحسب متى تبدأ كل طبق حسب أوقات التحضير والطهي والراحة. اكتشف تداخل المواعيد واطبع جدولًا لكل خطوات إعداد الوجبة.",
+      },
+      de: {
+        name: "Zeitplan fürs Kochen erstellen",
+        description:
+          "Plane vom Servieren aus rückwärts, wann du jedes Gericht vorbereitest, garst und ruhen lässt. Erkenne Überschneidungen und drucke den Zeitplan für das ganze Menü.",
+      },
+      en: {
+        name: "Cooking Time Planner",
+        description:
+          "Set a serving time and work back from each dish’s prep, cooking and resting times. Spot overlaps and print a step-by-step schedule for the whole meal.",
+      },
+      es: {
+        name: "Planificador de tiempos de cocina",
+        description:
+          "Calcula cuándo preparar, cocinar y dejar reposar cada plato a partir de la hora de servir. Detecta tareas que coinciden e imprime el horario de toda la comida.",
+      },
+      fr: {
+        name: "Planning de cuisson pour plusieurs plats",
+        description:
+          "Partez de l’heure du repas pour planifier la préparation, la cuisson et le repos de chaque plat. Repérez les chevauchements et imprimez le planning de cuisine.",
+      },
+      he: {
+        name: "תכנון זמני בישול לארוחה",
+        description:
+          "קבעו שעת הגשה וחשבו מתי להתחיל לפי זמני ההכנה, הבישול והמנוחה של כל מנה. בדקו אילו שלבים חופפים והדפיסו לוח זמנים מפורט לכל הארוחה.",
+      },
+      hi: {
+        name: "खाना बनाने का टाइम प्लानर",
+        description:
+          "खाना परोसने का समय तय करें और हर डिश की तैयारी, पकाने और पकने के बाद रखने के समय से शुरुआत का वक्त निकालें। साथ पड़ने वाले काम देखें और पूरी रसोई का टाइमटेबल प्रिंट करें।",
+      },
+      id: {
+        name: "Perencana Waktu Memasak",
+        description:
+          "Tentukan jam makan, lalu hitung mundur waktu persiapan, memasak, dan mendiamkan tiap hidangan. Periksa jadwal yang bertabrakan dan cetak urutan langkah untuk seluruh menu.",
+      },
+      it: {
+        name: "Pianificatore dei tempi di cucina",
+        description:
+          "Parti dall’ora del pasto per calcolare i tempi di preparazione, cottura e riposo di ogni piatto. Verifica le sovrapposizioni e stampa la scaletta del menu.",
+      },
+      ja: {
+        name: "調理時間の逆算ツール",
+        description:
+          "食卓に出したい時刻から、各料理の下ごしらえ、調理、休ませる時間を逆算。作業の重なりを確認し、献立全体の段取りを印刷できます。",
+      },
+      ko: {
+        name: "요리 시간 역산 계산기",
+        description:
+          "상차림 시간에 맞춰 요리별 재료 준비, 조리, 조리 후 잠시 두는 시간을 거꾸로 계산하세요. 겹치는 단계를 확인하고 한 끼 전체의 조리 순서를 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Perancang Masa Memasak",
+        description:
+          "Tetapkan waktu hidangan dan kira secara mengundur masa untuk menyediakan bahan, memasak dan merehatkan setiap hidangan. Semak pertindihan dan cetak jadual memasak untuk seluruh menu.",
+      },
+      nl: {
+        name: "Tijdschema voor koken maken",
+        description:
+          "Reken vanaf etenstijd terug wanneer je elk gerecht moet voorbereiden, bereiden en laten rusten. Zie welke stappen overlappen en print het kookschema.",
+      },
+      no: {
+        name: "Tidsplan for matlaging",
+        description:
+          "Regn bakover fra serveringstiden for å se når hver rett skal forberedes, tilberedes og hvile. Se hvilke trinn som overlapper, og skriv ut tidsplanen.",
+      },
+      pl: {
+        name: "Planer gotowania",
+        description:
+          "Podaj godzinę podania posiłku i oblicz, kiedy zacząć przygotowanie każdej potrawy. Sprawdź, które etapy się pokrywają, i wydrukuj plan gotowania krok po kroku.",
+      },
+      pt: {
+        name: "Planejador de tempo de preparo das refeições",
+        description:
+          "Defina a hora de servir e calcule quando preparar, cozinhar e deixar cada prato descansar. Confira as etapas simultâneas e imprima o cronograma da refeição.",
+      },
+      ru: {
+        name: "Планировщик времени приготовления блюд",
+        description:
+          "Укажите время подачи и узнайте, когда начинать готовить каждое блюдо. Учтите подготовку, приготовление и отдых блюд, проверьте совпадения по времени и распечатайте пошаговый план.",
+      },
+      sv: {
+        name: "Tidsschema för matlagning",
+        description:
+          "Räkna bakåt från serveringstiden för att se när varje rätt ska förberedas, tillagas och vila. Se vilka moment som överlappar och skriv ut schemat.",
+      },
+      th: {
+        name: "วางแผนเวลาทำอาหาร",
+        description:
+          "กำหนดเวลาเสิร์ฟแล้วคำนวณย้อนกลับจากเวลาเตรียม ปรุง และพักอาหารแต่ละจาน ดูขั้นตอนที่เวลาทับซ้อนกันและพิมพ์ตารางทำอาหารทั้งมื้อได้",
+      },
+      tr: {
+        name: "Yemek pişirme planlayıcısı",
+        description:
+          "Servis saatini seçin. Her yemeğin hazırlık, pişirme ve dinlendirme sürelerine göre ne zaman başlayacağınızı hesaplayın. Çakışmaları görün ve adım adım planı yazdırın.",
+      },
+      vi: {
+        name: "Lập lịch nấu ăn",
+        description:
+          "Chọn giờ ăn để tính ngược thời gian sơ chế, nấu và để nghỉ cho từng món. Xem các bước trùng giờ và in lịch nấu từng bước cho cả bữa ăn.",
+      },
+      "zh-CN": {
+        name: "做饭时间规划器",
+        description:
+          "设定上桌时间，根据每道菜的备菜、烹饪和静置时长倒推开工时间。查看哪些步骤时间重叠，打印整顿饭的烹饪时间表。",
+      },
+      "zh-TW": {
+        name: "料理時間規劃器",
+        description:
+          "設定上桌時間，依每道菜的備料、烹調和靜置時間倒推何時開始。查看哪些步驟時間重疊，列印整餐的料理時間表。",
+      },
+    },
+  },
+  {
     slug: "cooper-test-calculator",
     category: "math",
     secondaryCategories: ["games"],

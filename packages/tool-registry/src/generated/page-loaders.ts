@@ -372,6 +372,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "confusion-matrix-calculator": () =>
     import("@tool/confusion-matrix-calculator/page"),
   "cookie-parser": () => import("@tool/cookie-parser/page"),
+  "cooking-time-planner": () => import("@tool/cooking-time-planner/page"),
   "cooper-test-calculator": () => import("@tool/cooper-test-calculator/page"),
   "coordinate-plane-generator": () =>
     import("@tool/coordinate-plane-generator/page"),
