@@ -52,9 +52,9 @@ export function blend(pixels: ImageData, tile: Size) {
 export function render(
   photo: LoadedImageSource,
   percent: number,
-  preview = false
+  preview = false,
+  canvas = document.createElement("canvas")
 ) {
-  const canvas = document.createElement("canvas")
   const scale = preview
     ? Math.min(1, 1200 / Math.max(photo.width, photo.height))
     : 1

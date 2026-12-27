@@ -18,5 +18,7 @@
   "single": "Tek döşeme",
   "overlap": "Kenar örtüşmesi",
   "size": "PNG döşeme boyutu",
-  "hint": "Daha fazla örtüşme geçişleri yumuşatır ve döşeme boyutunu küçültür. Yalnızca bir döşeme kaydedilir."
+  "hint": "Daha fazla örtüşme geçişleri yumuşatır ve döşeme boyutunu küçültür. Yalnızca bir döşeme kaydedilir.",
+  "actual": "Gerçek boyut",
+  "fit": "Görünüme sığdır"
 }

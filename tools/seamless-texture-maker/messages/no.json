@@ -18,5 +18,7 @@
   "single": "Enkeltrute",
   "overlap": "Kantoverlapping",
   "size": "Størrelse på PNG-ruten",
-  "hint": "Mer overlapping gjør overgangene mykere og reduserer størrelsen på ruten. Bare én rute lagres."
+  "hint": "Mer overlapping gjør overgangene mykere og reduserer størrelsen på ruten. Bare én rute lagres.",
+  "actual": "Faktisk størrelse",
+  "fit": "Tilpass visning"
 }

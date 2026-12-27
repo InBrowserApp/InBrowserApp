@@ -24,7 +24,6 @@ vi.mock("@workspace/raster-image/browser-canvas", () => ({
 }))
 vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
 
-const put = vi.fn()
 const file = new File(["png"], "photo.png", { type: "image/png" })
 const source = {
   image: document.createElement("canvas"),
@@ -41,9 +40,8 @@ beforeEach(() => {
     function (this: HTMLCanvasElement) {
       return {
         canvas: this,
-        fillRect: vi.fn(),
         drawImage: vi.fn(),
-        putImageData: put,
+        putImageData: vi.fn(),
         getImageData: () => ({
           data: new Uint8ClampedArray(this.width * this.height * 4),
           width: this.width,
@@ -182,4 +180,26 @@ test("ignores a late failure after a replacement has loaded", async () => {
   await screen.findByText(m.download)
   await act(async () => stale.reject(new Error()))
   expect(screen.queryByRole("alert")).toBeNull()
+})
+
+test("lets the keyboard pan the actual tile and uses it for export", async () => {
+  const upload = setup()
+  load.mockResolvedValueOnce({ ...source, width: 8, height: 8192 })
+  upload()
+  const click = (text: string) =>
+    fireEvent.click(screen.getByRole("button", { name: text }))
+  await screen.findByText(m.download)
+  click(m.single)
+  click(m.actual)
+  expect(screen.getByRole("region").tabIndex).toBe(0)
+  expect(screen.getByRole("img").getAttribute("height")).toBe("6554")
+  click(m.download)
+  await waitFor(() =>
+    expect(downloadBlob).toHaveBeenCalledWith(file, "photo-tile.png")
+  )
+  expect(encode.mock.calls[0]![0]).toBe(screen.getByRole("img"))
+  click(m.fit)
+  click(m.actual)
+  fireEvent.change(screen.getByRole("slider"), { target: { value: "30" } })
+  screen.getByText(m.actual)
 })

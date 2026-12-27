@@ -107,7 +107,11 @@ function Editor({
 }) {
   const canvas = useRef<HTMLCanvasElement>(null)
   const [overlap, setOverlap] = useState(20)
-  const [mode, setMode] = useState<"original" | "repeat" | "single">("repeat")
+  const [mode, setMode] = useState<"original" | "repeat" | "single" | "actual">(
+    "repeat"
+  )
+  const actual = mode === "actual"
+  const single = mode === "single" || actual
   const [failed, setFailed] = useState(false)
   const [state, setState] = useState<"saving" | "saveError" | null>(null)
   const { width, height } = tileSize(photo, overlap)
@@ -117,33 +121,31 @@ function Editor({
   useLayoutEffect(() => {
     const target = canvas.current!
     try {
-      const tile = render(photo, mode === "original" ? 0 : overlap, true)
-      const count = mode === "single" ? 1 : 3
-      const scale = Math.min(
-        1,
-        1500 / (count * Math.max(tile.width, tile.height))
-      )
-      const w = Math.max(1, Math.round(tile.width * scale))
-      const h = Math.max(1, Math.round(tile.height * scale))
-      target.width = w * count
-      target.height = h * count
-      target.style.setProperty("--ratio", String(w / h))
-      const ctx = target.getContext("2d")!
-      ctx.imageSmoothingQuality = "high"
-      for (let y = 0; y < count; y++)
-        for (let x = 0; x < count; x++) {
-          ctx.drawImage(tile, x * w, y * h, w, h)
-        }
+      if (single) {
+        render(photo, overlap, !actual, target)
+      } else {
+        const tile = render(photo, mode === "original" ? 0 : overlap, true)
+        const scale = Math.min(1, 500 / Math.max(tile.width, tile.height))
+        const w = Math.max(1, Math.round(tile.width * scale))
+        const h = Math.max(1, Math.round(tile.height * scale))
+        target.width = w * 3
+        target.height = h * 3
+        const ctx = target.getContext("2d")!
+        ctx.imageSmoothingQuality = "high"
+        for (let y = 0; y < 3; y++)
+          for (let x = 0; x < 3; x++) ctx.drawImage(tile, x * w, y * h, w, h)
+      }
+      target.style.setProperty("--ratio", String(target.width / target.height))
       setFailed(false)
     } catch {
       target.width = 0
       setFailed(true)
     }
-  }, [photo, mode, overlap])
+  }, [photo, mode, overlap, actual, single])
   async function save() {
     setState("saving")
     try {
-      const tile = render(photo, overlap)
+      const tile = actual ? canvas.current! : render(photo, overlap)
       const blob = await canvasBlob(tile, "image/png", 1)
       if (!blob) throw new Error("PNG unavailable")
       const stem = photo.name.replace(/\.[^.]+$/, "") || "image"
@@ -167,21 +169,37 @@ function Editor({
               key={k}
               type="button"
               className="min-h-10 rounded-lg px-1 py-1 text-sm font-medium text-muted-foreground aria-pressed:bg-background aria-pressed:text-foreground aria-pressed:shadow-sm"
-              aria-pressed={mode === k}
+              aria-pressed={k === "single" ? single : mode === k}
               onClick={() => setMode(k)}
             >
               {m[k]}
             </button>
           ))}
         </div>
-        <div className="flex min-h-32 items-center justify-center overflow-hidden rounded-xl border bg-muted/40">
+        <div
+          dir="ltr"
+          role="region"
+          aria-label={m.preview}
+          // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard panning at actual size.
+          tabIndex={actual ? 0 : undefined}
+          className="max-h-[35svh] min-h-32 overflow-auto rounded-xl border bg-muted/40 md:max-h-[28rem]"
+        >
           <canvas
             ref={canvas}
             role="img"
             aria-label={m[mode]}
-            className="block h-auto w-full max-w-[calc(35svh*var(--ratio))] bg-muted bg-[conic-gradient(var(--color-border)_25%,transparent_0_50%,var(--color-border)_0_75%,transparent_0)] bg-size-[20px_20px] md:max-w-[calc(28rem*var(--ratio))]"
+            className={`mx-auto block bg-muted bg-[conic-gradient(var(--color-border)_25%,transparent_0_50%,var(--color-border)_0_75%,transparent_0)] bg-size-[20px_20px] ${actual ? "max-w-none" : "h-auto w-full max-w-[calc(35svh*var(--ratio))] md:max-w-[calc(28rem*var(--ratio))]"}`}
           />
         </div>
+        {single && (
+          <Button
+            variant="outline"
+            className="h-auto min-h-10 justify-self-center whitespace-normal"
+            onClick={() => setMode(actual ? "single" : "actual")}
+          >
+            {actual ? m.fit : m.actual}
+          </Button>
+        )}
         {failed && (
           <p role="alert" className="text-sm text-destructive">
             {m.previewError}
@@ -210,6 +228,7 @@ function Editor({
               setOverlap(e.currentTarget.valueAsNumber)
               setState(null)
               if (mode === "original") setMode("repeat")
+              if (actual) setMode("single")
             }}
           />
         </label>

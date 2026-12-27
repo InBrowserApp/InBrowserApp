@@ -18,5 +18,7 @@
   "single": "Tessera singola",
   "overlap": "Sovrapposizione dei bordi",
   "size": "Dimensione della tessera PNG",
-  "hint": "Una sovrapposizione maggiore ammorbidisce le transizioni e riduce la dimensione della tessera. Viene salvata una sola tessera."
+  "hint": "Una sovrapposizione maggiore ammorbidisce le transizioni e riduce la dimensione della tessera. Viene salvata una sola tessera.",
+  "actual": "Dimensioni reali",
+  "fit": "Adatta alla vista"
 }

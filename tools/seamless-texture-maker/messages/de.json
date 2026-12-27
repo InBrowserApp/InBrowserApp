@@ -18,5 +18,7 @@
   "single": "Einzelne Kachel",
   "overlap": "Randüberlappung",
   "size": "Größe der PNG-Kachel",
-  "hint": "Mehr Überlappung glättet Übergänge und verkleinert die Kachel. Gespeichert wird nur eine Kachel."
+  "hint": "Mehr Überlappung glättet Übergänge und verkleinert die Kachel. Gespeichert wird nur eine Kachel.",
+  "actual": "Tatsächliche Größe",
+  "fit": "An Ansicht anpassen"
 }

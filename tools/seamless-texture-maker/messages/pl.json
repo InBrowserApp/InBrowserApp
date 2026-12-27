@@ -18,5 +18,7 @@
   "single": "Jeden kafelek",
   "overlap": "Nakładanie krawędzi",
   "size": "Rozmiar kafelka PNG",
-  "hint": "Większe nakładanie wygładza przejścia i zmniejsza rozmiar kafelka. Zapisywany jest tylko jeden kafelek."
+  "hint": "Większe nakładanie wygładza przejścia i zmniejsza rozmiar kafelka. Zapisywany jest tylko jeden kafelek.",
+  "actual": "Rzeczywisty rozmiar",
+  "fit": "Dopasuj do widoku"
 }

@@ -18,5 +18,7 @@
   "single": "Satu ubin",
   "overlap": "Tumpang tindih tepi",
   "size": "Ukuran ubin PNG",
-  "hint": "Tumpang tindih yang lebih besar menghaluskan peralihan dan memperkecil ukuran ubin. Hanya satu ubin yang disimpan."
+  "hint": "Tumpang tindih yang lebih besar menghaluskan peralihan dan memperkecil ukuran ubin. Hanya satu ubin yang disimpan.",
+  "actual": "Ukuran sebenarnya",
+  "fit": "Sesuaikan tampilan"
 }

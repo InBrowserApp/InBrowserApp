@@ -18,5 +18,7 @@
   "single": "Tuile unique",
   "overlap": "Chevauchement des bords",
   "size": "Taille de la tuile PNG",
-  "hint": "Un chevauchement plus important adoucit les transitions et réduit la taille de la tuile. Une seule tuile est enregistrée."
+  "hint": "Un chevauchement plus important adoucit les transitions et réduit la taille de la tuile. Une seule tuile est enregistrée.",
+  "actual": "Taille réelle",
+  "fit": "Ajuster à la vue"
 }

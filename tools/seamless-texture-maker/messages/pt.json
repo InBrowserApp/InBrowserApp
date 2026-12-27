@@ -18,5 +18,7 @@
   "single": "Bloco único",
   "overlap": "Sobreposição das bordas",
   "size": "Tamanho do bloco PNG",
-  "hint": "Mais sobreposição suaviza as transições e reduz o tamanho do bloco. Apenas um bloco é salvo."
+  "hint": "Mais sobreposição suaviza as transições e reduz o tamanho do bloco. Apenas um bloco é salvo.",
+  "actual": "Tamanho real",
+  "fit": "Ajustar à tela"
 }

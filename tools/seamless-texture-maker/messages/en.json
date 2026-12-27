@@ -18,5 +18,7 @@
   "single": "Single tile",
   "overlap": "Edge overlap",
   "size": "PNG tile size",
-  "hint": "More overlap softens transitions and reduces the tile size. Only one tile is saved."
+  "hint": "More overlap softens transitions and reduces the tile size. Only one tile is saved.",
+  "actual": "Actual size",
+  "fit": "Fit to view"
 }

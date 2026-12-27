@@ -18,5 +18,7 @@
   "single": "Satu jubin",
   "overlap": "Pertindihan tepi",
   "size": "Saiz jubin PNG",
-  "hint": "Pertindihan yang lebih besar melembutkan peralihan dan mengurangkan saiz jubin. Hanya satu jubin disimpan."
+  "hint": "Pertindihan yang lebih besar melembutkan peralihan dan mengurangkan saiz jubin. Hanya satu jubin disimpan.",
+  "actual": "Saiz sebenar",
+  "fit": "Muat dalam paparan"
 }

@@ -18,5 +18,7 @@
   "single": "Enkele tegel",
   "overlap": "Overlap van randen",
   "size": "Grootte van PNG-tegel",
-  "hint": "Meer overlap verzacht overgangen en verkleint de tegel. Er wordt slechts één tegel opgeslagen."
+  "hint": "Meer overlap verzacht overgangen en verkleint de tegel. Er wordt slechts één tegel opgeslagen.",
+  "actual": "Ware grootte",
+  "fit": "Passend weergeven"
 }

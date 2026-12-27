@@ -18,5 +18,7 @@
   "single": "En ruta",
   "overlap": "Kantöverlappning",
   "size": "PNG-rutans storlek",
-  "hint": "Mer överlappning mjukar upp övergångar och minskar rutans storlek. Endast en ruta sparas."
+  "hint": "Mer överlappning mjukar upp övergångar och minskar rutans storlek. Endast en ruta sparas.",
+  "actual": "Faktisk storlek",
+  "fit": "Anpassa till vy"
 }

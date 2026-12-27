@@ -18,5 +18,7 @@
   "single": "Una tesela",
   "overlap": "Solapamiento de bordes",
   "size": "Tamaño de la tesela PNG",
-  "hint": "Un mayor solapamiento suaviza las transiciones y reduce el tamaño de la tesela. Solo se guarda una tesela."
+  "hint": "Un mayor solapamiento suaviza las transiciones y reduce el tamaño de la tesela. Solo se guarda una tesela.",
+  "actual": "Tamaño real",
+  "fit": "Ajustar a la vista"
 }

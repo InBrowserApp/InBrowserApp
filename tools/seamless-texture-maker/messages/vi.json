@@ -18,5 +18,7 @@
   "single": "Một ô",
   "overlap": "Phần chồng mép",
   "size": "Kích thước ô PNG",
-  "hint": "Tăng phần chồng giúp chuyển tiếp mềm hơn và làm ô nhỏ hơn. Chỉ một ô được lưu."
+  "hint": "Tăng phần chồng giúp chuyển tiếp mềm hơn và làm ô nhỏ hơn. Chỉ một ô được lưu.",
+  "actual": "Kích thước thực",
+  "fit": "Vừa khung xem"
 }
