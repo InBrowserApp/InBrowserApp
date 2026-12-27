@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del d di Cohen",
+  "description": "Calcola il d di Cohen e il g di Hedges dalle medie, deviazioni standard e numerosità di due gruppi indipendenti. Visualizza la deviazione standard combinata e la direzione dell’effetto."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Cohens d Rechner",
+  "description": "Berechnen Sie Cohens d und Hedges’ g aus Mittelwerten, Standardabweichungen und Stichprobengrößen zweier unabhängiger Gruppen. Sehen Sie die gepoolte Standardabweichung und die Effektrichtung."
+}

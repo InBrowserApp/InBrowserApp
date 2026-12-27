@@ -263,6 +263,7 @@
     "@tool/code-screenshot-generator": "workspace:*",
     "@tool/coffee-extraction-yield-calculator": "workspace:*",
     "@tool/coffee-to-water-ratio-calculator": "workspace:*",
+    "@tool/cohens-d-calculator": "workspace:*",
     "@tool/color-blindness-simulator": "workspace:*",
     "@tool/color-contrast-checker": "workspace:*",
     "@tool/color-contrast-matrix": "workspace:*",

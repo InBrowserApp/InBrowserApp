@@ -1,0 +1,4 @@
+{
+  "name": "Cohen’s d 계산기",
+  "description": "독립된 두 집단의 평균, 표준편차와 표본 크기로 Cohen’s d와 Hedges’ g를 계산하고 합동 표준편차와 효과의 방향을 확인합니다."
+}

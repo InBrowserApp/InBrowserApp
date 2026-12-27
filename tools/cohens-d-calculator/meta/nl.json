@@ -1,0 +1,4 @@
+{
+  "name": "Cohens d-calculator",
+  "description": "Bereken Cohens d en Hedges’ g op basis van gemiddelden, standaardafwijkings en steekproefgroottes van twee onafhankelijke groepen. Bekijk de gepoolde standaardafwijking en de richting van het effect."
+}

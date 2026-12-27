@@ -23554,6 +23554,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cohens-d-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "de",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "en",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "es",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "he",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "id",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "it",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "no",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "th",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cohens-d-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "color-blindness-simulator",
     language: "ar",
   },

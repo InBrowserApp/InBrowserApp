@@ -1,0 +1,4 @@
+{
+  "name": "Cohen’s d Calculator",
+  "description": "Calculate Cohen’s d and Hedges’ g from two independent groups’ means, standard deviations and sample sizes. See the pooled SD and the direction of the effect."
+}

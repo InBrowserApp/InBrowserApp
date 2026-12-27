@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora do d de Cohen",
+  "description": "Calcule o d de Cohen e o g de Hedges a partir das médias, desvios-padrão e tamanhos de amostra de dois grupos independentes. Veja o desvio-padrão combinado e a direção do efeito."
+}

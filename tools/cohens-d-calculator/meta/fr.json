@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur du d de Cohen",
+  "description": "Calculez le d de Cohen et le g de Hedges à partir des moyennes, écarts-types et tailles de deux échantillons indépendants. Consultez l’écart-type combiné et le sens de l’effet."
+}

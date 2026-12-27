@@ -1283,6 +1283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "coffee-to-water-ratio-calculator",
   },
   {
+    category: "math",
+    name: "Cohen’s d Calculator",
+    slug: "cohens-d-calculator",
+  },
+  {
     category: "image",
     name: "Color Blindness Simulator",
     slug: "color-blindness-simulator",
