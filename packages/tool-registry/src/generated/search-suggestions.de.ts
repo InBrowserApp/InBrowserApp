@@ -5389,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Emojis aus Text entfernen",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "Zeilenumbrüche entfernen",
     slug: "remove-line-breaks",
   },

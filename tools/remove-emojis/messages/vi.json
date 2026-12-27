@@ -1,0 +1,15 @@
+{
+  "source": "Văn bản gốc",
+  "paste": "Dán tin nhắn, chú thích hoặc danh sách…",
+  "example": "Tải ví dụ",
+  "sample": "Giờ☕️cà phê 👩🏽‍💻\nDu lịch🇯🇵2026 ✈️\n© Studio #42",
+  "clear": "Xóa",
+  "space": "Chèn dấu cách giữa các từ bị emoji ngăn cách",
+  "result": "Văn bản không có emoji",
+  "empty": "Văn bản đã làm sạch sẽ xuất hiện ở đây",
+  "unchanged": "Không tìm thấy emoji.",
+  "removed": "Chỉ có emoji hoặc ký tự khoảng trắng.",
+  "copy": "Sao chép văn bản",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

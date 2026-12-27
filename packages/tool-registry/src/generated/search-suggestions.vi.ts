@@ -5389,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Xóa emoji khỏi văn bản",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "Xóa dấu ngắt dòng",
     slug: "remove-line-breaks",
   },

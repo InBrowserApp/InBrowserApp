@@ -5389,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Удалить эмодзи из текста",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "Удаление разрывов строк",
     slug: "remove-line-breaks",
   },

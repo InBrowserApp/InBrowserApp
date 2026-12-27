@@ -5389,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Buang Emoji daripada Teks",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "Buang Pemisah Baris",
     slug: "remove-line-breaks",
   },

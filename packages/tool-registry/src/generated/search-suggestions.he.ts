@@ -5389,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "הסרת אמוג׳י מטקסט",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "הסרת מעברי שורה",
     slug: "remove-line-breaks",
   },

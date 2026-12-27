@@ -144602,6 +144602,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "remove-emojis",
+    category: "text",
+    icon: "eraser",
+    tags: [
+      "remove emojis",
+      "emoji remover",
+      "strip emoji",
+      "clean text",
+      "Unicode",
+      "emoji sequences",
+    ],
+    locales: {
+      ar: {
+        name: "إزالة الإيموجي من النص",
+        description:
+          "الصق النص لإزالة الإيموجي، بما في ذلك الأعلام والعائلات والأشخاص بمختلف ألوان البشرة. انسخ النتيجة مع الاحتفاظ بالرموز العادية وفواصل الأسطر.",
+      },
+      de: {
+        name: "Emojis aus Text entfernen",
+        description:
+          "Entferne Emojis wie Flaggen, Familien und Personen mit verschiedenen Hauttönen aus deinem Text. Kopiere das Ergebnis mit allen normalen Zeichen und Zeilenumbrüchen.",
+      },
+      en: {
+        name: "Remove Emojis from Text",
+        description:
+          "Paste text to remove emojis, including flags, families and people with different skin tones. Copy the result with ordinary symbols and line breaks intact.",
+      },
+      es: {
+        name: "Eliminar emojis del texto",
+        description:
+          "Pega el texto para eliminar emojis de banderas, familias y personas con distintos tonos de piel. Copia el resultado sin perder los símbolos comunes ni los saltos de línea.",
+      },
+      fr: {
+        name: "Supprimer les émojis d’un texte",
+        description:
+          "Supprimez les émojis de votre texte, y compris les drapeaux, les familles et les personnages de différentes couleurs de peau. Les symboles usuels et les retours à la ligne sont préservés.",
+      },
+      he: {
+        name: "הסרת אמוג׳י מטקסט",
+        description:
+          "הדביקו טקסט להסרת אמוג׳י כמו דגלים, משפחות ואנשים בגוני עור שונים. העתיקו את התוצאה תוך שמירה על סמלים רגילים ומעברי שורה.",
+      },
+      hi: {
+        name: "टेक्स्ट से इमोजी हटाएँ",
+        description:
+          "टेक्स्ट पेस्ट करके झंडों, परिवारों और अलग-अलग त्वचा के रंग वाले लोगों के इमोजी हटाएँ। सामान्य चिह्न और लाइन ब्रेक जस के तस रखते हुए नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Hapus Emoji dari Teks",
+        description:
+          "Tempel teks untuk menghapus emoji bendera, keluarga, dan orang dengan berbagai warna kulit. Salin hasilnya tanpa mengubah simbol biasa dan pergantian baris.",
+      },
+      it: {
+        name: "Rimuovere le emoji dal testo",
+        description:
+          "Incolla il testo per rimuovere emoji come bandiere, famiglie e persone con diverse tonalità di pelle. Copia il risultato mantenendo i simboli comuni e le interruzioni di riga.",
+      },
+      ja: {
+        name: "テキストから絵文字を削除",
+        description:
+          "文章を貼り付けるだけで、国旗や家族、肌の色を指定した人物などの絵文字を削除できます。通常の記号や改行を残したまま、結果をコピーできます。",
+      },
+      ko: {
+        name: "텍스트에서 이모지 제거",
+        description:
+          "텍스트를 붙여 넣으면 국기, 가족, 다양한 피부색의 인물 이모지를 제거합니다. 일반 기호와 줄바꿈은 그대로 유지되며 결과를 바로 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Buang Emoji daripada Teks",
+        description:
+          "Tampal teks untuk membuang emoji seperti bendera, keluarga dan orang dengan pelbagai tona kulit. Salin hasilnya tanpa mengubah simbol biasa dan pemisah baris.",
+      },
+      nl: {
+        name: "Emoji’s uit tekst verwijderen",
+        description:
+          "Verwijder emoji’s zoals vlaggen, gezinnen en personen met verschillende huidskleuren uit je tekst. Kopieer het resultaat met behoud van gewone symbolen en regeleinden.",
+      },
+      no: {
+        name: "Fjern emojier fra tekst",
+        description:
+          "Lim inn tekst for å fjerne emojier som flagg, familier og personer med ulike hudtoner. Kopier resultatet med vanlige symboler og linjeskift i behold.",
+      },
+      pl: {
+        name: "Usuń emoji z tekstu",
+        description:
+          "Wklej tekst, aby usunąć emoji, w tym flagi, rodziny i postacie o różnych odcieniach skóry. Skopiuj wynik z zachowaniem zwykłych symboli i podziałów wierszy.",
+      },
+      pt: {
+        name: "Remover emojis do texto",
+        description:
+          "Cole o texto para remover emojis de bandeiras, famílias e pessoas com diferentes tons de pele. Copie o resultado preservando os símbolos comuns e as quebras de linha.",
+      },
+      ru: {
+        name: "Удалить эмодзи из текста",
+        description:
+          "Вставьте текст, чтобы удалить эмодзи, в том числе флаги, семьи и людей с разными оттенками кожи. Скопируйте результат с сохранением обычных символов и переносов строк.",
+      },
+      sv: {
+        name: "Ta bort emojier från text",
+        description:
+          "Klistra in text för att ta bort emojier som flaggor, familjer och personer med olika hudtoner. Kopiera resultatet med vanliga symboler och radbrytningar kvar.",
+      },
+      th: {
+        name: "ลบอีโมจิออกจากข้อความ",
+        description:
+          "วางข้อความเพื่อลบอีโมจิ เช่น ธง ครอบครัว และคนที่มีสีผิวต่างกัน แล้วคัดลอกผลลัพธ์ได้ทันที โดยยังคงสัญลักษณ์ทั่วไปและการขึ้นบรรทัดใหม่ไว้",
+      },
+      tr: {
+        name: "Metinden Emoji Kaldır",
+        description:
+          "Bayrak, aile ve farklı ten renklerindeki insan emojilerini kaldırmak için metni yapıştırın. Normal simgeleri ve satır sonlarını koruyarak sonucu kopyalayın.",
+      },
+      vi: {
+        name: "Xóa emoji khỏi văn bản",
+        description:
+          "Dán văn bản để xóa emoji như cờ, gia đình và hình người với các màu da khác nhau. Sao chép kết quả mà vẫn giữ nguyên ký hiệu thông thường và dấu xuống dòng.",
+      },
+      "zh-CN": {
+        name: "从文本中移除表情符号",
+        description:
+          "粘贴聊天记录、商品标题或社交媒体文案，自动移除 Emoji 表情。支持国旗、家庭和不同肤色的人物表情，保留普通符号和换行。",
+      },
+      "zh-TW": {
+        name: "從文字移除表情符號",
+        description:
+          "貼上聊天記錄、商品標題或社群貼文，移除國旗、家庭和不同膚色的人物等 Emoji 表情符號。保留一般符號與換行，可直接複製結果。",
+      },
+    },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: [
+      "emoji-picker",
+      "unicode-invisible-character-checker",
+      "remove-accents",
+      "text-diff",
+    ],
+  },
+  {
     slug: "remove-line-breaks",
     category: "text",
     icon: "text-wrap",
@@ -336194,6 +336331,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "unicode-normalizer",
       "slug-generator",
       "case-converter",
+      "text-diff",
+    ],
+  },
+  "remove-emojis": {
+    slug: "remove-emojis",
+    category: "text",
+    icon: "eraser",
+    tags: [
+      "remove emojis",
+      "emoji remover",
+      "strip emoji",
+      "clean text",
+      "Unicode",
+      "emoji sequences",
+    ],
+    locales: {
+      ar: {
+        name: "إزالة الإيموجي من النص",
+        description:
+          "الصق النص لإزالة الإيموجي، بما في ذلك الأعلام والعائلات والأشخاص بمختلف ألوان البشرة. انسخ النتيجة مع الاحتفاظ بالرموز العادية وفواصل الأسطر.",
+      },
+      de: {
+        name: "Emojis aus Text entfernen",
+        description:
+          "Entferne Emojis wie Flaggen, Familien und Personen mit verschiedenen Hauttönen aus deinem Text. Kopiere das Ergebnis mit allen normalen Zeichen und Zeilenumbrüchen.",
+      },
+      en: {
+        name: "Remove Emojis from Text",
+        description:
+          "Paste text to remove emojis, including flags, families and people with different skin tones. Copy the result with ordinary symbols and line breaks intact.",
+      },
+      es: {
+        name: "Eliminar emojis del texto",
+        description:
+          "Pega el texto para eliminar emojis de banderas, familias y personas con distintos tonos de piel. Copia el resultado sin perder los símbolos comunes ni los saltos de línea.",
+      },
+      fr: {
+        name: "Supprimer les émojis d’un texte",
+        description:
+          "Supprimez les émojis de votre texte, y compris les drapeaux, les familles et les personnages de différentes couleurs de peau. Les symboles usuels et les retours à la ligne sont préservés.",
+      },
+      he: {
+        name: "הסרת אמוג׳י מטקסט",
+        description:
+          "הדביקו טקסט להסרת אמוג׳י כמו דגלים, משפחות ואנשים בגוני עור שונים. העתיקו את התוצאה תוך שמירה על סמלים רגילים ומעברי שורה.",
+      },
+      hi: {
+        name: "टेक्स्ट से इमोजी हटाएँ",
+        description:
+          "टेक्स्ट पेस्ट करके झंडों, परिवारों और अलग-अलग त्वचा के रंग वाले लोगों के इमोजी हटाएँ। सामान्य चिह्न और लाइन ब्रेक जस के तस रखते हुए नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Hapus Emoji dari Teks",
+        description:
+          "Tempel teks untuk menghapus emoji bendera, keluarga, dan orang dengan berbagai warna kulit. Salin hasilnya tanpa mengubah simbol biasa dan pergantian baris.",
+      },
+      it: {
+        name: "Rimuovere le emoji dal testo",
+        description:
+          "Incolla il testo per rimuovere emoji come bandiere, famiglie e persone con diverse tonalità di pelle. Copia il risultato mantenendo i simboli comuni e le interruzioni di riga.",
+      },
+      ja: {
+        name: "テキストから絵文字を削除",
+        description:
+          "文章を貼り付けるだけで、国旗や家族、肌の色を指定した人物などの絵文字を削除できます。通常の記号や改行を残したまま、結果をコピーできます。",
+      },
+      ko: {
+        name: "텍스트에서 이모지 제거",
+        description:
+          "텍스트를 붙여 넣으면 국기, 가족, 다양한 피부색의 인물 이모지를 제거합니다. 일반 기호와 줄바꿈은 그대로 유지되며 결과를 바로 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Buang Emoji daripada Teks",
+        description:
+          "Tampal teks untuk membuang emoji seperti bendera, keluarga dan orang dengan pelbagai tona kulit. Salin hasilnya tanpa mengubah simbol biasa dan pemisah baris.",
+      },
+      nl: {
+        name: "Emoji’s uit tekst verwijderen",
+        description:
+          "Verwijder emoji’s zoals vlaggen, gezinnen en personen met verschillende huidskleuren uit je tekst. Kopieer het resultaat met behoud van gewone symbolen en regeleinden.",
+      },
+      no: {
+        name: "Fjern emojier fra tekst",
+        description:
+          "Lim inn tekst for å fjerne emojier som flagg, familier og personer med ulike hudtoner. Kopier resultatet med vanlige symboler og linjeskift i behold.",
+      },
+      pl: {
+        name: "Usuń emoji z tekstu",
+        description:
+          "Wklej tekst, aby usunąć emoji, w tym flagi, rodziny i postacie o różnych odcieniach skóry. Skopiuj wynik z zachowaniem zwykłych symboli i podziałów wierszy.",
+      },
+      pt: {
+        name: "Remover emojis do texto",
+        description:
+          "Cole o texto para remover emojis de bandeiras, famílias e pessoas com diferentes tons de pele. Copie o resultado preservando os símbolos comuns e as quebras de linha.",
+      },
+      ru: {
+        name: "Удалить эмодзи из текста",
+        description:
+          "Вставьте текст, чтобы удалить эмодзи, в том числе флаги, семьи и людей с разными оттенками кожи. Скопируйте результат с сохранением обычных символов и переносов строк.",
+      },
+      sv: {
+        name: "Ta bort emojier från text",
+        description:
+          "Klistra in text för att ta bort emojier som flaggor, familjer och personer med olika hudtoner. Kopiera resultatet med vanliga symboler och radbrytningar kvar.",
+      },
+      th: {
+        name: "ลบอีโมจิออกจากข้อความ",
+        description:
+          "วางข้อความเพื่อลบอีโมจิ เช่น ธง ครอบครัว และคนที่มีสีผิวต่างกัน แล้วคัดลอกผลลัพธ์ได้ทันที โดยยังคงสัญลักษณ์ทั่วไปและการขึ้นบรรทัดใหม่ไว้",
+      },
+      tr: {
+        name: "Metinden Emoji Kaldır",
+        description:
+          "Bayrak, aile ve farklı ten renklerindeki insan emojilerini kaldırmak için metni yapıştırın. Normal simgeleri ve satır sonlarını koruyarak sonucu kopyalayın.",
+      },
+      vi: {
+        name: "Xóa emoji khỏi văn bản",
+        description:
+          "Dán văn bản để xóa emoji như cờ, gia đình và hình người với các màu da khác nhau. Sao chép kết quả mà vẫn giữ nguyên ký hiệu thông thường và dấu xuống dòng.",
+      },
+      "zh-CN": {
+        name: "从文本中移除表情符号",
+        description:
+          "粘贴聊天记录、商品标题或社交媒体文案，自动移除 Emoji 表情。支持国旗、家庭和不同肤色的人物表情，保留普通符号和换行。",
+      },
+      "zh-TW": {
+        name: "從文字移除表情符號",
+        description:
+          "貼上聊天記錄、商品標題或社群貼文，移除國旗、家庭和不同膚色的人物等 Emoji 表情符號。保留一般符號與換行，可直接複製結果。",
+      },
+    },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: [
+      "emoji-picker",
+      "unicode-invisible-character-checker",
+      "remove-accents",
       "text-diff",
     ],
   },

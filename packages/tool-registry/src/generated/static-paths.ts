@@ -99086,6 +99086,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "remove-emojis",
+    language: "ar",
+  },
+  {
+    slug: "remove-emojis",
+    language: "de",
+  },
+  {
+    slug: "remove-emojis",
+    language: "en",
+  },
+  {
+    slug: "remove-emojis",
+    language: "es",
+  },
+  {
+    slug: "remove-emojis",
+    language: "fr",
+  },
+  {
+    slug: "remove-emojis",
+    language: "he",
+  },
+  {
+    slug: "remove-emojis",
+    language: "hi",
+  },
+  {
+    slug: "remove-emojis",
+    language: "id",
+  },
+  {
+    slug: "remove-emojis",
+    language: "it",
+  },
+  {
+    slug: "remove-emojis",
+    language: "ja",
+  },
+  {
+    slug: "remove-emojis",
+    language: "ko",
+  },
+  {
+    slug: "remove-emojis",
+    language: "ms",
+  },
+  {
+    slug: "remove-emojis",
+    language: "nl",
+  },
+  {
+    slug: "remove-emojis",
+    language: "no",
+  },
+  {
+    slug: "remove-emojis",
+    language: "pl",
+  },
+  {
+    slug: "remove-emojis",
+    language: "pt",
+  },
+  {
+    slug: "remove-emojis",
+    language: "ru",
+  },
+  {
+    slug: "remove-emojis",
+    language: "sv",
+  },
+  {
+    slug: "remove-emojis",
+    language: "th",
+  },
+  {
+    slug: "remove-emojis",
+    language: "tr",
+  },
+  {
+    slug: "remove-emojis",
+    language: "vi",
+  },
+  {
+    slug: "remove-emojis",
+    language: "zh-CN",
+  },
+  {
+    slug: "remove-emojis",
+    language: "zh-TW",
+  },
+  {
     slug: "remove-line-breaks",
     language: "ar",
   },

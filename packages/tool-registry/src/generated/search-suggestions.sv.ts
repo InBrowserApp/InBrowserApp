@@ -5389,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Ta bort emojier från text",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "Ta bort radbrytningar",
     slug: "remove-line-breaks",
   },

@@ -5389,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Metinden Emoji Kaldır",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "Satır Sonlarını Kaldırma",
     slug: "remove-line-breaks",
   },
