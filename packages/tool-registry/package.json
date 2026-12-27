@@ -510,6 +510,7 @@
     "@tool/gif-speed-changer": "workspace:*",
     "@tool/gif-to-animated-webp-converter": "workspace:*",
     "@tool/gif-to-apng-converter": "workspace:*",
+    "@tool/gini-coefficient-calculator": "workspace:*",
     "@tool/git-patch-viewer": "workspace:*",
     "@tool/github-actions-workflow-validator": "workspace:*",
     "@tool/gitignore-generator": "workspace:*",

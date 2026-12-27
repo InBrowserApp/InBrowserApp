@@ -1,0 +1,4 @@
+{
+  "name": "Calcul du coefficient de Gini",
+  "description": "Calculez le coefficient et l’indice de Gini à partir de valeurs ou d’un tableau d’effectifs. Tracez la courbe de Lorenz, comparez les parts par tranche de 10 % et exportez le graphique ou les données."
+}

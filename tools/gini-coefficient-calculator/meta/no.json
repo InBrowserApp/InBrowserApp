@@ -1,0 +1,4 @@
+{
+  "name": "Beregn Gini-koeffisienten",
+  "description": "Beregn Gini-koeffisienten og Gini-indeksen fra enkeltverdier eller en frekvenstabell. Se Lorenz-kurven, sammenlign andeler per desilgruppe og eksporter grafen eller dataene."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Gini katsayısı hesaplama",
+  "description": "Değer listesinden veya frekans tablosundan Gini katsayısını ve endeksini hesaplayın. Lorenz eğrisini çizin, yüzde 10'luk grupların paylarını karşılaştırın ve grafiği veya verileri indirin."
+}

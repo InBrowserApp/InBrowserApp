@@ -67752,6 +67752,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "gini-coefficient-calculator",
+    category: "math",
+    secondaryCategories: ["diagram", "spreadsheet"],
+    icon: "chart-line",
+    tags: [
+      "Gini coefficient",
+      "Lorenz curve",
+      "Gini index",
+      "income inequality",
+      "decile shares",
+      "frequency table",
+      "wealth distribution",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معامل جيني",
+        description:
+          "احسب معامل جيني ومؤشر جيني من قائمة قيم أو جدول تكراري. ارسم منحنى لورنز وقارن حصص الفئات العشرية ونزّل الرسم أو البيانات.",
+      },
+      de: {
+        name: "Gini-Koeffizient berechnen",
+        description:
+          "Berechne Gini-Koeffizient und Gini-Index aus Einzelwerten oder einer Häufigkeitstabelle. Vergleiche die Anteile der Dezilgruppen und exportiere die Lorenzkurve oder ihre Daten.",
+      },
+      en: {
+        name: "Gini Coefficient Calculator",
+        description:
+          "Calculate the Gini coefficient and Gini index from values or a frequency table. Plot the Lorenz curve, compare decile shares and export the chart or data.",
+      },
+      es: {
+        name: "Calculadora del coeficiente de Gini",
+        description:
+          "Calcula el coeficiente y el índice de Gini con valores individuales o una tabla de frecuencias. Traza la curva de Lorenz, compara las participaciones por decil y exporta el gráfico o los datos.",
+      },
+      fr: {
+        name: "Calcul du coefficient de Gini",
+        description:
+          "Calculez le coefficient et l’indice de Gini à partir de valeurs ou d’un tableau d’effectifs. Tracez la courbe de Lorenz, comparez les parts par tranche de 10 % et exportez le graphique ou les données.",
+      },
+      he: {
+        name: "מחשבון מדד ג׳יני",
+        description:
+          "חשבו את מקדם ג׳יני ואת מדד ג׳יני מרשימת ערכים או מטבלת שכיחויות. שרטטו את עקומת לורנץ, השוו בין חלקי העשירונים והורידו את התרשים או את הנתונים.",
+      },
+      hi: {
+        name: "गिनी गुणांक कैलकुलेटर",
+        description:
+          "मानों की सूची या आवृत्ति तालिका से गिनी गुणांक और गिनी सूचकांक निकालें। लॉरेंज वक्र देखें, दस बराबर समूहों के हिस्सों की तुलना करें और चार्ट या डेटा डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Koefisien Gini",
+        description:
+          "Hitung rasio Gini dan indeks Gini dari daftar nilai atau tabel frekuensi. Buat kurva Lorenz, bandingkan pangsa tiap desil, lalu unduh grafik atau datanya.",
+      },
+      it: {
+        name: "Calcolo del coefficiente di Gini",
+        description:
+          "Calcola il coefficiente e l’indice di Gini da valori singoli o da una tabella di frequenze. Traccia la curva di Lorenz, confronta le quote per decile ed esporta il grafico o i dati.",
+      },
+      ja: {
+        name: "ジニ係数計算ツール",
+        description:
+          "個々の観測値や度数分布表からジニ係数とジニ指数を計算。ローレンツ曲線を描き、十分位階級別のシェアを比較して、グラフやデータをダウンロードできます。",
+      },
+      ko: {
+        name: "지니계수 계산기",
+        description:
+          "개별 관측값이나 도수분포표로 지니계수와 지니지수를 계산하세요. 로렌츠 곡선을 그리고 10분위별 점유율을 비교한 뒤 그래프나 데이터를 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pekali Gini",
+        description:
+          "Kira pekali Gini dan indeks Gini daripada senarai nilai atau jadual kekerapan. Plot lengkung Lorenz, bandingkan bahagian setiap desil dan muat turun graf atau data.",
+      },
+      nl: {
+        name: "Gini-coëfficiënt berekenen",
+        description:
+          "Bereken de Gini-coëfficiënt en de Gini-index met losse waarden of een frequentietabel. Bekijk de Lorenzcurve, vergelijk aandelen per decielgroep en exporteer de grafiek of de gegevens.",
+      },
+      no: {
+        name: "Beregn Gini-koeffisienten",
+        description:
+          "Beregn Gini-koeffisienten og Gini-indeksen fra enkeltverdier eller en frekvenstabell. Se Lorenz-kurven, sammenlign andeler per desilgruppe og eksporter grafen eller dataene.",
+      },
+      pl: {
+        name: "Kalkulator współczynnika Giniego",
+        description:
+          "Oblicz współczynnik i indeks Giniego z listy wartości lub tabeli liczebności. Wykreśl krzywą Lorenza, porównaj udziały grup decylowych i pobierz wykres lub dane.",
+      },
+      pt: {
+        name: "Calculadora do coeficiente de Gini",
+        description:
+          "Calcule o coeficiente e o índice de Gini com valores individuais ou uma tabela de frequências. Trace a curva de Lorenz, compare as parcelas por decil e exporte o gráfico ou os dados.",
+      },
+      ru: {
+        name: "Калькулятор коэффициента Джини",
+        description:
+          "Рассчитайте коэффициент и индекс Джини по списку значений или таблице частот. Постройте кривую Лоренца, сравните доли децильных групп и скачайте график или данные.",
+      },
+      sv: {
+        name: "Beräkna Ginikoefficienten",
+        description:
+          "Beräkna Ginikoefficienten och Giniindex från enskilda värden eller en frekvenstabell. Visa Lorenzkurvan, jämför andelar per decilgrupp och exportera diagrammet eller data.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าสัมประสิทธิ์จีนี",
+        description:
+          "คำนวณค่าสัมประสิทธิ์จีนีและดัชนีจีนีจากรายการข้อมูลหรือตารางแจกแจงความถี่ วาดเส้นโค้งลอเรนซ์ เปรียบเทียบส่วนแบ่งตามกลุ่มเดไซล์ แล้วดาวน์โหลดกราฟหรือข้อมูล",
+      },
+      tr: {
+        name: "Gini katsayısı hesaplama",
+        description:
+          "Değer listesinden veya frekans tablosundan Gini katsayısını ve endeksini hesaplayın. Lorenz eğrisini çizin, yüzde 10'luk grupların paylarını karşılaştırın ve grafiği veya verileri indirin.",
+      },
+      vi: {
+        name: "Tính hệ số Gini",
+        description:
+          "Tính hệ số Gini và chỉ số Gini từ danh sách giá trị hoặc bảng tần số. Vẽ đường cong Lorenz, so sánh tỷ trọng của 10 nhóm thập phân vị và tải biểu đồ hoặc dữ liệu.",
+      },
+      "zh-CN": {
+        name: "基尼系数计算器",
+        description:
+          "输入各项观测值或频数表，计算基尼系数和基尼指数。绘制洛伦兹曲线，比较各十分位组的份额，下载图表或导出数据。",
+      },
+      "zh-TW": {
+        name: "吉尼係數計算機",
+        description:
+          "輸入個別觀測值或次數分配表，計算吉尼係數與吉尼指數。繪製羅倫茲曲線、比較各十分位組的占比，並下載圖表或匯出資料。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "pareto-chart-maker",
+      "histogram-maker",
+      "box-plot-maker",
+      "weighted-average-calculator",
+    ],
+  },
+  {
     slug: "git-patch-viewer",
     category: "developer",
     icon: "file-diff",
@@ -256021,6 +256160,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "apng-to-gif-converter",
       "gif-to-animated-webp-converter",
       "apng-maker",
+    ],
+  },
+  "gini-coefficient-calculator": {
+    slug: "gini-coefficient-calculator",
+    category: "math",
+    secondaryCategories: ["diagram", "spreadsheet"],
+    icon: "chart-line",
+    tags: [
+      "Gini coefficient",
+      "Lorenz curve",
+      "Gini index",
+      "income inequality",
+      "decile shares",
+      "frequency table",
+      "wealth distribution",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معامل جيني",
+        description:
+          "احسب معامل جيني ومؤشر جيني من قائمة قيم أو جدول تكراري. ارسم منحنى لورنز وقارن حصص الفئات العشرية ونزّل الرسم أو البيانات.",
+      },
+      de: {
+        name: "Gini-Koeffizient berechnen",
+        description:
+          "Berechne Gini-Koeffizient und Gini-Index aus Einzelwerten oder einer Häufigkeitstabelle. Vergleiche die Anteile der Dezilgruppen und exportiere die Lorenzkurve oder ihre Daten.",
+      },
+      en: {
+        name: "Gini Coefficient Calculator",
+        description:
+          "Calculate the Gini coefficient and Gini index from values or a frequency table. Plot the Lorenz curve, compare decile shares and export the chart or data.",
+      },
+      es: {
+        name: "Calculadora del coeficiente de Gini",
+        description:
+          "Calcula el coeficiente y el índice de Gini con valores individuales o una tabla de frecuencias. Traza la curva de Lorenz, compara las participaciones por decil y exporta el gráfico o los datos.",
+      },
+      fr: {
+        name: "Calcul du coefficient de Gini",
+        description:
+          "Calculez le coefficient et l’indice de Gini à partir de valeurs ou d’un tableau d’effectifs. Tracez la courbe de Lorenz, comparez les parts par tranche de 10 % et exportez le graphique ou les données.",
+      },
+      he: {
+        name: "מחשבון מדד ג׳יני",
+        description:
+          "חשבו את מקדם ג׳יני ואת מדד ג׳יני מרשימת ערכים או מטבלת שכיחויות. שרטטו את עקומת לורנץ, השוו בין חלקי העשירונים והורידו את התרשים או את הנתונים.",
+      },
+      hi: {
+        name: "गिनी गुणांक कैलकुलेटर",
+        description:
+          "मानों की सूची या आवृत्ति तालिका से गिनी गुणांक और गिनी सूचकांक निकालें। लॉरेंज वक्र देखें, दस बराबर समूहों के हिस्सों की तुलना करें और चार्ट या डेटा डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Koefisien Gini",
+        description:
+          "Hitung rasio Gini dan indeks Gini dari daftar nilai atau tabel frekuensi. Buat kurva Lorenz, bandingkan pangsa tiap desil, lalu unduh grafik atau datanya.",
+      },
+      it: {
+        name: "Calcolo del coefficiente di Gini",
+        description:
+          "Calcola il coefficiente e l’indice di Gini da valori singoli o da una tabella di frequenze. Traccia la curva di Lorenz, confronta le quote per decile ed esporta il grafico o i dati.",
+      },
+      ja: {
+        name: "ジニ係数計算ツール",
+        description:
+          "個々の観測値や度数分布表からジニ係数とジニ指数を計算。ローレンツ曲線を描き、十分位階級別のシェアを比較して、グラフやデータをダウンロードできます。",
+      },
+      ko: {
+        name: "지니계수 계산기",
+        description:
+          "개별 관측값이나 도수분포표로 지니계수와 지니지수를 계산하세요. 로렌츠 곡선을 그리고 10분위별 점유율을 비교한 뒤 그래프나 데이터를 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pekali Gini",
+        description:
+          "Kira pekali Gini dan indeks Gini daripada senarai nilai atau jadual kekerapan. Plot lengkung Lorenz, bandingkan bahagian setiap desil dan muat turun graf atau data.",
+      },
+      nl: {
+        name: "Gini-coëfficiënt berekenen",
+        description:
+          "Bereken de Gini-coëfficiënt en de Gini-index met losse waarden of een frequentietabel. Bekijk de Lorenzcurve, vergelijk aandelen per decielgroep en exporteer de grafiek of de gegevens.",
+      },
+      no: {
+        name: "Beregn Gini-koeffisienten",
+        description:
+          "Beregn Gini-koeffisienten og Gini-indeksen fra enkeltverdier eller en frekvenstabell. Se Lorenz-kurven, sammenlign andeler per desilgruppe og eksporter grafen eller dataene.",
+      },
+      pl: {
+        name: "Kalkulator współczynnika Giniego",
+        description:
+          "Oblicz współczynnik i indeks Giniego z listy wartości lub tabeli liczebności. Wykreśl krzywą Lorenza, porównaj udziały grup decylowych i pobierz wykres lub dane.",
+      },
+      pt: {
+        name: "Calculadora do coeficiente de Gini",
+        description:
+          "Calcule o coeficiente e o índice de Gini com valores individuais ou uma tabela de frequências. Trace a curva de Lorenz, compare as parcelas por decil e exporte o gráfico ou os dados.",
+      },
+      ru: {
+        name: "Калькулятор коэффициента Джини",
+        description:
+          "Рассчитайте коэффициент и индекс Джини по списку значений или таблице частот. Постройте кривую Лоренца, сравните доли децильных групп и скачайте график или данные.",
+      },
+      sv: {
+        name: "Beräkna Ginikoefficienten",
+        description:
+          "Beräkna Ginikoefficienten och Giniindex från enskilda värden eller en frekvenstabell. Visa Lorenzkurvan, jämför andelar per decilgrupp och exportera diagrammet eller data.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าสัมประสิทธิ์จีนี",
+        description:
+          "คำนวณค่าสัมประสิทธิ์จีนีและดัชนีจีนีจากรายการข้อมูลหรือตารางแจกแจงความถี่ วาดเส้นโค้งลอเรนซ์ เปรียบเทียบส่วนแบ่งตามกลุ่มเดไซล์ แล้วดาวน์โหลดกราฟหรือข้อมูล",
+      },
+      tr: {
+        name: "Gini katsayısı hesaplama",
+        description:
+          "Değer listesinden veya frekans tablosundan Gini katsayısını ve endeksini hesaplayın. Lorenz eğrisini çizin, yüzde 10'luk grupların paylarını karşılaştırın ve grafiği veya verileri indirin.",
+      },
+      vi: {
+        name: "Tính hệ số Gini",
+        description:
+          "Tính hệ số Gini và chỉ số Gini từ danh sách giá trị hoặc bảng tần số. Vẽ đường cong Lorenz, so sánh tỷ trọng của 10 nhóm thập phân vị và tải biểu đồ hoặc dữ liệu.",
+      },
+      "zh-CN": {
+        name: "基尼系数计算器",
+        description:
+          "输入各项观测值或频数表，计算基尼系数和基尼指数。绘制洛伦兹曲线，比较各十分位组的份额，下载图表或导出数据。",
+      },
+      "zh-TW": {
+        name: "吉尼係數計算機",
+        description:
+          "輸入個別觀測值或次數分配表，計算吉尼係數與吉尼指數。繪製羅倫茲曲線、比較各十分位組的占比，並下載圖表或匯出資料。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "pareto-chart-maker",
+      "histogram-maker",
+      "box-plot-maker",
+      "weighted-average-calculator",
     ],
   },
   "git-patch-viewer": {

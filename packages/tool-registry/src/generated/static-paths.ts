@@ -46278,6 +46278,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gini-coefficient-calculator",
+    language: "ar",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "de",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "en",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "es",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "fr",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "he",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "hi",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "id",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "it",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "ja",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "ko",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "ms",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "nl",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "no",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "pl",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "pt",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "ru",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "sv",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "th",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "tr",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "vi",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "gini-coefficient-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "git-patch-viewer",
     language: "ar",
   },
