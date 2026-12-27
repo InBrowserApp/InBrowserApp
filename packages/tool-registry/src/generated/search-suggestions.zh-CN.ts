@@ -634,7 +634,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
-    name: "BibTeX 转 CSV 转换器",
+    name: "BibTeX 文献转 CSV",
     slug: "bibtex-to-csv-converter",
   },
   {

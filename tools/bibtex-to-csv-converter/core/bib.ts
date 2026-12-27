@@ -1,7 +1,8 @@
 import { writeCsv } from "@workspace/record-csv"
 import { guardCsvDelimiters } from "@workspace/record-csv/preview"
 export type Result =
-  | { error: "invalid" | "large" | "empty" | "error" }
+  | { error: "invalid"; line: number }
+  | { error: "large" | "empty" | "error" }
   | { total: number; columns: number; preview: string[][]; file: Blob }
 
 function parse(text: string) {
@@ -67,51 +68,79 @@ function parse(text: string) {
     }
     return end === firstEnd ? first : text.slice(start, end)
   }
-  const rows: Map<string, string>[] = []
-  const names = new Set(["citation_key", "entry_type"])
-  while (i < text.length) {
-    skip()
-    if (i >= text.length) break
-    if (text[i] !== "@") {
-      token(/[^@%]+/y)
-      continue
-    }
-    i++
-    const type = token(/[a-zA-Z][\w-]*/y).toLowerCase()
-    const close = take("{") ? "}" : ")"
-    if (close === ")") requireToken("(")
-    if (["string", "preamble", "comment"].includes(type)) {
-      literal(close)
-      continue
-    }
-    const key = token(/[^\s,{}()="]+/y)
-    requireToken(",")
-    const fields = new Map([
-      ["citation_key", key],
-      ["entry_type", type],
-    ])
-    while (!take(close)) {
-      let name = token(/[a-zA-Z_][\w.:-]*/y).toLowerCase()
-      if (
-        name === "citation_key" ||
-        name === "entry_type" ||
-        name.startsWith("field.")
-      ) {
-        name = "field." + name
+  const rows: string[][] = []
+  const preview: string[][] = []
+  const columns = new Map([
+    ["citation_key", 0],
+    ["entry_type", 1],
+  ])
+  let entryStart = 0
+  try {
+    while (i < text.length) {
+      skip()
+      if (i >= text.length) break
+      if (text[i] !== "@") {
+        token(/[^@%]+/y)
+        continue
       }
-      if (fields.has(name)) throw new SyntaxError()
-      requireToken("=")
-      fields.set(name, value())
-      names.add(name)
-      if (!take(",")) {
+      entryStart = i++
+      const type = token(/[a-zA-Z][\w-]*/y).toLowerCase()
+      const close = take("{") ? "}" : ")"
+      if (close === ")") requireToken("(")
+      if (type === "comment") {
+        literal(close)
+        continue
+      }
+      if (type === "string" || type === "preamble") {
+        if (type === "string") {
+          token(/[\w.:-]+/y)
+          requireToken("=")
+        }
+        value()
+        take(",")
         requireToken(close)
-        break
+        continue
+      }
+      const key = token(/[^\s,{}="]+/y)
+      requireToken(",")
+      const row = [key, type]
+      while (!take(close)) {
+        let name = token(/[\w.:-]+/y).toLowerCase()
+        // Keep source fields distinct from both metadata columns.
+        if (
+          name === "citation_key" ||
+          name === "entry_type" ||
+          name.startsWith("field.")
+        )
+          name = "field." + name
+        const column = columns.get(name) ?? columns.size
+        if (row[column] !== undefined) throw new SyntaxError()
+        columns.set(name, column)
+        requireToken("=")
+        row[column] = value()
+        if (!take(",")) {
+          requireToken(close)
+          break
+        }
+      }
+      rows.push(row)
+      if (rows.length * columns.size > 1000000)
+        return { error: "large" } as const
+      if (preview.length < 10) {
+        const get = (field: string) => row[columns.get(field) ?? -1] ?? ""
+        const year =
+          get("year") || get("date").match(/^\d{4}(?=$|[-/])/)?.[0] || ""
+        preview.push([key, get("title"), get("author"), year].map(clip))
       }
     }
-    rows.push(fields)
-    if (rows.length * names.size > 1000000) return { error: "large" } as const
+  } catch {
+    let line = 1
+    for (let j = 0; j < entryStart; j++) {
+      if (text[j] === "\n" || (text[j] === "\r" && text[j + 1] !== "\n")) line++
+    }
+    return { error: "invalid", line } as const
   }
-  return { rows, headers: [...names] }
+  return { rows, headers: [...columns.keys()], preview }
 }
 
 function clip(value: string) {
@@ -130,30 +159,25 @@ export async function convert(file: File): Promise<Result> {
   } catch {
     return { error: "error" }
   }
-  let result
-  try {
-    result = parse(source)
-  } catch {
-    return { error: "invalid" }
-  }
+  const result = parse(source)
   if (result.error) return result
-  const { rows, headers } = result
+  const { rows, headers, preview } = result
   if (!rows.length) return { error: "empty" }
+  for (const row of rows) {
+    row.forEach((value, i) => {
+      row[i] = guardCsvDelimiters(value)
+    })
+    row.length = headers.length
+  }
   const csv = writeCsv(
     headers,
-    rows.map((row) => headers.map((k) => guardCsvDelimiters(row.get(k) ?? ""))),
+    rows,
     /^[\s\p{Default_Ignorable_Code_Point}]*[=+@\-＝＋＠－]/u
   )
   return {
     total: rows.length,
     columns: headers.length,
-    preview: rows
-      .slice(0, 10)
-      .map((row) =>
-        ["citation_key", "title", "author", "year"].map((key) =>
-          clip(row.get(key) ?? "")
-        )
-      ),
+    preview,
     file: new Blob(["\ufeff", csv], { type: "text/csv;charset=utf-8" }),
   }
 }

@@ -17159,12 +17159,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Chuyển tệp BibTeX .bib sang CSV cho Excel hoặc Google Sheets. Xuất khóa trích dẫn, tiêu đề, tác giả, DOI và trường tùy chỉnh ngay trong trình duyệt, mỗi tài liệu một hàng.",
       },
       "zh-CN": {
-        name: "BibTeX 转 CSV 转换器",
+        name: "BibTeX 文献转 CSV",
         description:
           "将 BibTeX .bib 文件转换为适用于 Excel 或 Google Sheets 的 CSV。在浏览器中导出引用键、标题、作者、DOI 和自定义字段，每条文献占一行。",
       },
       "zh-TW": {
-        name: "BibTeX 轉 CSV 轉換器",
+        name: "BibTeX 文獻轉 CSV",
         description:
           "將 BibTeX .bib 檔案轉換為適用於 Excel 或 Google Sheets 的 CSV。在瀏覽器中匯出引用鍵、標題、作者、DOI 和自訂欄位，每筆文獻佔一列。",
       },
@@ -216103,12 +216103,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Chuyển tệp BibTeX .bib sang CSV cho Excel hoặc Google Sheets. Xuất khóa trích dẫn, tiêu đề, tác giả, DOI và trường tùy chỉnh ngay trong trình duyệt, mỗi tài liệu một hàng.",
       },
       "zh-CN": {
-        name: "BibTeX 转 CSV 转换器",
+        name: "BibTeX 文献转 CSV",
         description:
           "将 BibTeX .bib 文件转换为适用于 Excel 或 Google Sheets 的 CSV。在浏览器中导出引用键、标题、作者、DOI 和自定义字段，每条文献占一行。",
       },
       "zh-TW": {
-        name: "BibTeX 轉 CSV 轉換器",
+        name: "BibTeX 文獻轉 CSV",
         description:
           "將 BibTeX .bib 檔案轉換為適用於 Excel 或 Google Sheets 的 CSV。在瀏覽器中匯出引用鍵、標題、作者、DOI 和自訂欄位，每筆文獻佔一列。",
       },

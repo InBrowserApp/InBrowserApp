@@ -66,7 +66,10 @@ test("rejects broken entries even after a complete reference", async () => {
     "@misc{x, title=}",
     "@misc{x, 1=}",
   ])
-    expect(await convert(file(article + bad))).toEqual({ error: "invalid" })
+    expect(await convert(file(article + "\r\n% comment\r" + bad))).toEqual({
+      error: "invalid",
+      line: 4,
+    })
   expect(await convert(file("  \n@comment{nothing}\n"))).toEqual({
     error: "empty",
   })
@@ -122,4 +125,14 @@ test("reports an unavailable worker", () => {
   render(<Client lang="en" messages={m} />)
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText(m.error)).toBeTruthy()
+})
+
+test("does not swallow adjacent records when macros contain parentheses", async () => {
+  const { csv, preview } = await read(
+    '@misc{A,title={A}}\n@string(open="(")\n@misc(10.1002/(SICI)abc,date={2024-02-11},180-Day-Usage-Count={02})\n@string(close=")")\n@preamble({(})\n@misc{C,title={C}}'
+  )
+  expect(preview.map((row) => row[0])).toEqual(["A", "10.1002/(SICI)abc", "C"])
+  expect(preview[1]?.[3]).toBe("2024")
+  expect(csv).toContain("10.1002/(SICI)abc,misc,,2024-02-11,02")
+  expect(csv).toContain("C,misc,C,,")
 })

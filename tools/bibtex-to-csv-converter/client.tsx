@@ -72,7 +72,12 @@ export default function BibtexToCsv({
               </div>
             ) : result && "error" in result ? (
               <p role="alert" className="text-destructive">
-                {m[result.error]}
+                {result.error === "invalid" && (
+                  <strong className="block">
+                    {m.line} <bdi>{num(result.line)}</bdi>
+                  </strong>
+                )}{" "}
+                <span>{m[result.error]}</span>
               </p>
             ) : (
               <p role="status">{m.busy}</p>
