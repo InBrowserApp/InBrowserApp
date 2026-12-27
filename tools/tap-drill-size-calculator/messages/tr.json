@@ -1,0 +1,18 @@
+{
+  "system": "Diş serisi",
+  "metric": "Metrik",
+  "thread": "Diş ölçüsü",
+  "major": "Dış çap",
+  "pitch": "Adım",
+  "target": "Hedef diş yüksekliği (%)",
+  "range": "0 değerinden büyük ve 100 değerini aşmayan bir yüzde girin.",
+  "hint": "Yalnızca 60° kesici kılavuzlar içindir. Malzemeniz için kılavuz üreticisinin tablosunu kontrol edin.",
+  "diameter": "Hesaplanan delik çapı",
+  "nearby": "Yakın matkaplar",
+  "bit": "Matkap",
+  "size": "Çap",
+  "height": "Diş yüksekliği",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

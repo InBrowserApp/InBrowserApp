@@ -1,0 +1,18 @@
+{
+  "system": "Schroefdraadserie",
+  "metric": "Metrisch",
+  "thread": "Schroefdraadmaat",
+  "major": "Buitendiameter",
+  "pitch": "Spoed",
+  "target": "Gewenste draadhoogte (%)",
+  "range": "Voer een percentage groter dan 0 en maximaal 100 in.",
+  "hint": "Alleen voor snijtappen met 60°. Raadpleeg de tabel van de tapfabrikant voor je materiaal.",
+  "diameter": "Berekende gatdiameter",
+  "nearby": "Vergelijkbare boormaten",
+  "bit": "Boor",
+  "size": "Diameter",
+  "height": "Draadhoogte",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

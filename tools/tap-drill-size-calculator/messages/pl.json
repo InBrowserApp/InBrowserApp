@@ -1,0 +1,18 @@
+{
+  "system": "Seria gwintu",
+  "metric": "Metryczny",
+  "thread": "Rozmiar gwintu",
+  "major": "Średnica zewnętrzna",
+  "pitch": "Skok",
+  "target": "Docelowa wysokość gwintu (%)",
+  "range": "Podaj wartość większą od 0 i nie większą niż 100.",
+  "hint": "Tylko dla gwintowników skrawających o kącie 60°. Sprawdź tabelę producenta gwintownika dla danego materiału.",
+  "diameter": "Obliczona średnica otworu",
+  "nearby": "Najbliższe wiertła",
+  "bit": "Wiertło",
+  "size": "Średnica",
+  "height": "Wysokość gwintu",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

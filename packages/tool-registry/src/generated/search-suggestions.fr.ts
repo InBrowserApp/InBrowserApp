@@ -6213,6 +6213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tank-volume-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Calculateur de diamètre de perçage pour taraudage",
+    slug: "tap-drill-size-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Convertisseur TCX en CSV",
     slug: "tcx-to-csv-converter",

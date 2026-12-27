@@ -6213,6 +6213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tank-volume-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Kernloch-Rechner",
+    slug: "tap-drill-size-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "TCX in CSV umwandeln",
     slug: "tcx-to-csv-converter",

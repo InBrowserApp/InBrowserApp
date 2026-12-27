@@ -1,0 +1,18 @@
+{
+  "system": "Seri ulir",
+  "metric": "Metrik",
+  "thread": "Ukuran ulir",
+  "major": "Diameter luar",
+  "pitch": "Pitch",
+  "target": "Target tinggi ulir (%)",
+  "range": "Masukkan persentase lebih dari 0 dan tidak lebih dari 100.",
+  "hint": "Hanya untuk tap potong 60°. Periksa tabel produsen tap untuk bahan Anda.",
+  "diameter": "Diameter lubang hasil perhitungan",
+  "nearby": "Bor terdekat",
+  "bit": "Bor",
+  "size": "Diameter",
+  "height": "Tinggi ulir",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

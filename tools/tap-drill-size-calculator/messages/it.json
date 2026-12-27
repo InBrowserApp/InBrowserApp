@@ -1,0 +1,18 @@
+{
+  "system": "Serie di filettatura",
+  "metric": "Metrica",
+  "thread": "Dimensione filettatura",
+  "major": "Diametro esterno",
+  "pitch": "Passo",
+  "target": "Altezza filetto desiderata (%)",
+  "range": "Inserisci una percentuale maggiore di 0 e non superiore a 100.",
+  "hint": "Solo per maschi a taglio da 60°. Consulta la tabella del produttore per il materiale.",
+  "diameter": "Diametro foro calcolato",
+  "nearby": "Punte vicine",
+  "bit": "Punta",
+  "size": "Diametro",
+  "height": "Altezza filetto",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}
