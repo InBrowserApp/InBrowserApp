@@ -77,6 +77,10 @@ test("wraps the preview and its endpoints without changing the source", () => {
     ],
   })
   expect(points[1]).toEqual([-179, 3])
+  const halfTurns = convert("0,0\n20,180\n0,0", "encode", 5)!.points!
+  expect(route(halfTurns)[1]?.geometry).toMatchObject({
+    coordinates: halfTurns,
+  })
 })
 test("converts in both directions, copies, clears and hides stale results on error", async () => {
   const write = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
@@ -88,6 +92,8 @@ test("converts in both directions, copies, clears and hides stale results on err
     fireEvent.change(box(name), { target: { value } })
   click(m.decode)
   click(m.example)
+  expect(box(m.code).selectionStart).toBe(0)
+  expect(box(m.code).selectionEnd).toBe(code.length)
   expect(box(m.coords).value).toBe(coords)
   click(m.copy)
   await screen.findByText(m.copied)

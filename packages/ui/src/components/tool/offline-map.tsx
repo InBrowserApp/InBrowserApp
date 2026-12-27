@@ -60,6 +60,7 @@ function OfflineMap({
   highlight,
   labels,
   preserveView = false,
+  minZoom = 1,
   onPosition,
   vertices,
   streetMap,
@@ -72,6 +73,7 @@ function OfflineMap({
   highlight?: readonly [number, number]
   labels?: ReadonlyMap<number, string>
   preserveView?: boolean
+  minZoom?: number
   onPosition?: (position: MapPosition) => void
   vertices?: MapVertices
   streetMap?: boolean
@@ -97,7 +99,7 @@ function OfflineMap({
           // A new file can remove the map before Leaflet’s zoom transition finishes.
           zoomAnimation: false,
           attributionControl: true,
-          minZoom: 1,
+          minZoom,
           maxZoom: 20,
           scrollWheelZoom: false,
         })
@@ -129,7 +131,7 @@ function OfflineMap({
       resize?.disconnect()
       map?.remove()
     }
-  }, [])
+  }, [minZoom])
 
   useEffect(() => {
     if (!state) return

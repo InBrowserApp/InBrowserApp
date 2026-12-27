@@ -73,9 +73,13 @@ export function convert(raw: string, mode: Mode, precision: number) {
 // Keep adjacent longitudes together across the date line, for display only.
 export function route(points: Position[]): Feature[] {
   let previous = points[0]![0]
+  let offset = 0
   const coordinates = points.map(([lon, lat]): Position => {
-    previous = lon + 360 * Math.round((previous - lon) / 360)
-    return [previous, lat]
+    const jump = lon - previous
+    if (jump > 180) offset -= 360
+    if (jump < -180) offset += 360
+    previous = lon
+    return [lon + offset, lat]
   })
   const first = coordinates[0]!
   const features: Feature[] = [

@@ -1,4 +1,5 @@
-import { useEffect, useId, useState } from "react"
+import { useEffect, useId, useRef, useState } from "react"
+import { flushSync } from "react-dom"
 import { OfflineMap } from "@workspace/ui/components/tool/offline-map"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -18,6 +19,7 @@ export default function PolylineConverter({
   lang: string
 }) {
   const id = useId()
+  const source = useRef<HTMLTextAreaElement>(null)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [mode, setMode] = useState<Mode>("decode")
@@ -83,14 +85,14 @@ export default function PolylineConverter({
               className={action}
               variant="outline"
               onClick={() => {
-                update(
-                  value
-                    ? ""
-                    : encode
-                      ? sample
-                      : convert(sample, "encode", precision)!.output!
-                )
-                document.getElementById(id)?.focus()
+                const next = value
+                  ? ""
+                  : encode
+                    ? sample
+                    : convert(sample, "encode", precision)!.output!
+                flushSync(() => update(next))
+                source.current?.focus()
+                if (next) source.current?.select()
               }}
             >
               {value ? m.clear : m.example}
@@ -102,6 +104,7 @@ export default function PolylineConverter({
             autoCorrect="off"
             autoCapitalize="off"
             spellCheck={false}
+            ref={source}
             id={id}
             value={value}
             onChange={(e) => update(e.target.value)}
@@ -155,7 +158,7 @@ export default function PolylineConverter({
         </div>
       </div>
       {result?.points && (
-        <OfflineMap messages={m} features={route(result.points)} />
+        <OfflineMap minZoom={-1} messages={m} features={route(result.points)} />
       )}
     </fieldset>
   )
