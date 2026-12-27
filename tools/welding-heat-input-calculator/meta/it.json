@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore apporto termico di saldatura",
+  "description": "Calcola energia d’arco e apporto termico netto in kJ/mm e kJ/in da tensione, corrente, rendimento e velocità di avanzamento oppure lunghezza del cordone e tempo d’arco."
+}

@@ -7409,6 +7409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calculadora de aporte térmico de soldadura",
+    slug: "welding-heat-input-calculator",
+  },
+  {
+    category: "science",
     name: "Calculadora de temperatura de bulbo húmedo",
     slug: "wet-bulb-calculator",
   },

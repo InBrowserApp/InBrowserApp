@@ -7409,6 +7409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Công cụ tính nhiệt đầu vào khi hàn",
+    slug: "welding-heat-input-calculator",
+  },
+  {
+    category: "science",
     name: "Máy tính nhiệt độ bầu ướt",
     slug: "wet-bulb-calculator",
   },

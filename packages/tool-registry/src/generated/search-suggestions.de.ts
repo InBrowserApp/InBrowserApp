@@ -7409,6 +7409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Wärmeeinbringung beim Schweißen berechnen",
+    slug: "welding-heat-input-calculator",
+  },
+  {
+    category: "science",
     name: "Feuchtkugeltemperatur-Rechner",
     slug: "wet-bulb-calculator",
   },

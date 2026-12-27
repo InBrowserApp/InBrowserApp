@@ -7409,6 +7409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "מחשבון כניסת חום בריתוך",
+    slug: "welding-heat-input-calculator",
+  },
+  {
+    category: "science",
     name: "מחשבון טמפרטורת מדחום לח",
     slug: "wet-bulb-calculator",
   },

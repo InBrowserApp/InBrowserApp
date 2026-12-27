@@ -7409,6 +7409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calcul de l’apport de chaleur en soudage",
+    slug: "welding-heat-input-calculator",
+  },
+  {
+    category: "science",
     name: "Calculateur de température humide",
     slug: "wet-bulb-calculator",
   },

@@ -7409,6 +7409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "เครื่องคำนวณความร้อนป้อนในการเชื่อม",
+    slug: "welding-heat-input-calculator",
+  },
+  {
+    category: "science",
     name: "เครื่องคำนวณอุณหภูมิกระเปาะเปียก",
     slug: "wet-bulb-calculator",
   },

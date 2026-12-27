@@ -7409,6 +7409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "焊接热输入计算器",
+    slug: "welding-heat-input-calculator",
+  },
+  {
+    category: "science",
     name: "湿球温度计算器",
     slug: "wet-bulb-calculator",
   },

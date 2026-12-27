@@ -7409,6 +7409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kaynak Isı Girdisi Hesaplayıcı",
+    slug: "welding-heat-input-calculator",
+  },
+  {
+    category: "science",
     name: "Yaş Termometre Hesaplayıcı",
     slug: "wet-bulb-calculator",
   },

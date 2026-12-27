@@ -1,0 +1,4 @@
+{
+  "name": "Welding Heat Input Calculator",
+  "description": "Calculate arc energy and net welding heat input in kJ/mm and kJ/in from voltage, current, efficiency and travel speed or weld length and arc time."
+}

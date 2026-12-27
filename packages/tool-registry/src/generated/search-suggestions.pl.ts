@@ -7409,6 +7409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator energii liniowej spawania",
+    slug: "welding-heat-input-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator temperatury termometru mokrego",
     slug: "wet-bulb-calculator",
   },

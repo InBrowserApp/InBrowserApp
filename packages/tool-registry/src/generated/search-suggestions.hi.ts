@@ -7409,6 +7409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "वेल्डिंग हीट इनपुट कैलकुलेटर",
+    slug: "welding-heat-input-calculator",
+  },
+  {
+    category: "science",
     name: "वेट बल्ब तापमान कैलकुलेटर",
     slug: "wet-bulb-calculator",
   },

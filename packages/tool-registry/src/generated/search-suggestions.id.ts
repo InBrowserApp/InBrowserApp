@@ -7409,6 +7409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Masukan Panas Pengelasan",
+    slug: "welding-heat-input-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Suhu Bola Basah",
     slug: "wet-bulb-calculator",
   },

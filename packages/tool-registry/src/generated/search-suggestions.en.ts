@@ -7409,6 +7409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Welding Heat Input Calculator",
+    slug: "welding-heat-input-calculator",
+  },
+  {
+    category: "science",
     name: "Wet Bulb Calculator",
     slug: "wet-bulb-calculator",
   },

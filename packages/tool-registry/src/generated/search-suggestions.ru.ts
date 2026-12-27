@@ -7409,6 +7409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Калькулятор тепловложения при сварке",
+    slug: "welding-heat-input-calculator",
+  },
+  {
+    category: "science",
     name: "Калькулятор температуры влажного термометра",
     slug: "wet-bulb-calculator",
   },

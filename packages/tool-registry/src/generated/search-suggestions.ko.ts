@@ -7409,6 +7409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "용접 입열량 계산기",
+    slug: "welding-heat-input-calculator",
+  },
+  {
+    category: "science",
     name: "습구 온도 계산기",
     slug: "wet-bulb-calculator",
   },

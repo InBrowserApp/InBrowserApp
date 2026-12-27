@@ -199403,6 +199403,148 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "welding-heat-input-calculator",
+    category: "science",
+    icon: "zap",
+    tags: [
+      "welding heat input",
+      "arc energy",
+      "travel speed",
+      "kJ/mm",
+      "kJ/in",
+      "SMAW",
+      "MIG",
+      "MAG",
+      "TIG",
+      "GTAW",
+      "GMAW",
+      "thermal efficiency",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المدخل الحراري للحام",
+        description:
+          "احسب طاقة القوس والمدخل الحراري الصافي من الجهد والتيار والكفاءة والسرعة أو طول اللحام وزمن القوس.",
+      },
+      de: {
+        name: "Wärmeeinbringung beim Schweißen berechnen",
+        description:
+          "Streckenenergie und Wärmeeinbringung in kJ/mm und kJ/in aus Spannung, Strom, Wirkungsgrad und Schweißgeschwindigkeit oder Nahtlänge und Zeit berechnen.",
+      },
+      en: {
+        name: "Welding Heat Input Calculator",
+        description:
+          "Calculate arc energy and net welding heat input in kJ/mm and kJ/in from voltage, current, efficiency and travel speed or weld length and arc time.",
+      },
+      es: {
+        name: "Calculadora de aporte térmico de soldadura",
+        description:
+          "Calcula la energía del arco y el aporte térmico neto en kJ/mm y kJ/in a partir de tensión, corriente, rendimiento y velocidad de avance o longitud y tiempo de arco.",
+      },
+      fr: {
+        name: "Calcul de l’apport de chaleur en soudage",
+        description:
+          "Calculez l’énergie de l’arc et l’apport de chaleur en kJ/mm et kJ/in selon la tension, l’intensité, le rendement et la vitesse ou la durée du cordon.",
+      },
+      he: {
+        name: "מחשבון כניסת חום בריתוך",
+        description:
+          "חישוב אנרגיית קשת וכניסת חום נטו לפי מתח, זרם, נצילות ומהירות התקדמות או אורך ריתוך וזמן קשת.",
+      },
+      hi: {
+        name: "वेल्डिंग हीट इनपुट कैलकुलेटर",
+        description:
+          "वोल्टेज, करंट, दक्षता और यात्रा गति या वेल्ड लंबाई व आर्क समय से आर्क ऊर्जा और शुद्ध हीट इनपुट निकालें।",
+      },
+      id: {
+        name: "Kalkulator Masukan Panas Pengelasan",
+        description:
+          "Hitung energi busur dan masukan panas bersih dari tegangan, arus, efisiensi dan kecepatan gerak atau panjang las serta waktu busur.",
+      },
+      it: {
+        name: "Calcolatore apporto termico di saldatura",
+        description:
+          "Calcola energia d’arco e apporto termico netto in kJ/mm e kJ/in da tensione, corrente, rendimento e velocità di avanzamento oppure lunghezza del cordone e tempo d’arco.",
+      },
+      ja: {
+        name: "溶接入熱計算機",
+        description:
+          "電圧、電流、熱効率と溶接速度または溶接長・アーク時間からアークエネルギーと正味入熱を計算します。",
+      },
+      ko: {
+        name: "용접 입열량 계산기",
+        description:
+          "전압, 전류, 열효율과 용접 속도 또는 용접 길이 및 아크 시간으로 아크 에너지와 순 입열량을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Input Haba Kimpalan",
+        description:
+          "Kira tenaga arka dan input haba bersih daripada voltan, arus, kecekapan dan kelajuan gerak atau panjang kimpalan dan masa arka.",
+      },
+      nl: {
+        name: "Warmte-inbreng bij lassen berekenen",
+        description:
+          "Bereken boogenergie en netto warmte-inbreng in kJ/mm en kJ/in uit spanning, stroom, rendement en lassnelheid of laslengte en boogtijd.",
+      },
+      no: {
+        name: "Kalkulator for varmetilførsel ved sveising",
+        description:
+          "Beregn lysbueenergi og netto varmetilførsel fra spenning, strøm, virkningsgrad og sveisehastighet eller lengde og buetid.",
+      },
+      pl: {
+        name: "Kalkulator energii liniowej spawania",
+        description:
+          "Oblicz energię łuku i efektywną energię liniową z napięcia, prądu, sprawności oraz prędkości lub długości i czasu łuku.",
+      },
+      pt: {
+        name: "Calculadora de aporte térmico de soldagem",
+        description:
+          "Calcule energia do arco e aporte térmico líquido em kJ/mm e kJ/in a partir de tensão, corrente, eficiência e velocidade de deslocamento ou comprimento da solda e tempo de arco.",
+      },
+      ru: {
+        name: "Калькулятор тепловложения при сварке",
+        description:
+          "Рассчитайте энергию дуги и эффективное тепловложение по напряжению, току, КПД и скорости или длине и времени дуги.",
+      },
+      sv: {
+        name: "Kalkylator för svetsens värmetillförsel",
+        description:
+          "Beräkna ljusbågsenergi och nettovärmetillförsel från spänning, ström, verkningsgrad och svetshastighet eller längd och bågtid.",
+      },
+      th: {
+        name: "เครื่องคำนวณความร้อนป้อนในการเชื่อม",
+        description:
+          "คำนวณพลังงานอาร์กและความร้อนป้อนสุทธิจากแรงดัน กระแส ประสิทธิภาพ และความเร็วเชื่อมหรือความยาวกับเวลาอาร์ก",
+      },
+      tr: {
+        name: "Kaynak Isı Girdisi Hesaplayıcı",
+        description:
+          "Gerilim, akım, verim ve ilerleme hızı veya kaynak uzunluğu ve ark süresinden ark enerjisini ve net ısı girdisini hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính nhiệt đầu vào khi hàn",
+        description:
+          "Tính năng lượng hồ quang và nhiệt đầu vào thực từ điện áp, dòng điện, hiệu suất và tốc độ hàn hoặc chiều dài cùng thời gian hồ quang.",
+      },
+      "zh-CN": {
+        name: "焊接热输入计算器",
+        description:
+          "根据电弧电压、焊接电流、热效率和焊接速度，计算电弧线能量和净热输入（kJ/mm、kJ/in）。也可输入焊缝长度和燃弧时间换算焊速。",
+      },
+      "zh-TW": {
+        name: "焊接熱輸入計算機",
+        description:
+          "依電壓、電流、熱效率及行進速度或焊縫長度與電弧時間，計算電弧能量及淨熱輸入。",
+      },
+    },
+    relatedTools: [
+      "ohms-law-calculator",
+      "specific-heat-calculator",
+      "watts-to-amps-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "wet-bulb-calculator",
     category: "science",
     icon: "droplets",
@@ -405280,6 +405422,148 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "standard-deviation-percentile-calculator",
       "unit-price-calculator",
       "percentage-change-calculator",
+    ],
+  },
+  "welding-heat-input-calculator": {
+    slug: "welding-heat-input-calculator",
+    category: "science",
+    icon: "zap",
+    tags: [
+      "welding heat input",
+      "arc energy",
+      "travel speed",
+      "kJ/mm",
+      "kJ/in",
+      "SMAW",
+      "MIG",
+      "MAG",
+      "TIG",
+      "GTAW",
+      "GMAW",
+      "thermal efficiency",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المدخل الحراري للحام",
+        description:
+          "احسب طاقة القوس والمدخل الحراري الصافي من الجهد والتيار والكفاءة والسرعة أو طول اللحام وزمن القوس.",
+      },
+      de: {
+        name: "Wärmeeinbringung beim Schweißen berechnen",
+        description:
+          "Streckenenergie und Wärmeeinbringung in kJ/mm und kJ/in aus Spannung, Strom, Wirkungsgrad und Schweißgeschwindigkeit oder Nahtlänge und Zeit berechnen.",
+      },
+      en: {
+        name: "Welding Heat Input Calculator",
+        description:
+          "Calculate arc energy and net welding heat input in kJ/mm and kJ/in from voltage, current, efficiency and travel speed or weld length and arc time.",
+      },
+      es: {
+        name: "Calculadora de aporte térmico de soldadura",
+        description:
+          "Calcula la energía del arco y el aporte térmico neto en kJ/mm y kJ/in a partir de tensión, corriente, rendimiento y velocidad de avance o longitud y tiempo de arco.",
+      },
+      fr: {
+        name: "Calcul de l’apport de chaleur en soudage",
+        description:
+          "Calculez l’énergie de l’arc et l’apport de chaleur en kJ/mm et kJ/in selon la tension, l’intensité, le rendement et la vitesse ou la durée du cordon.",
+      },
+      he: {
+        name: "מחשבון כניסת חום בריתוך",
+        description:
+          "חישוב אנרגיית קשת וכניסת חום נטו לפי מתח, זרם, נצילות ומהירות התקדמות או אורך ריתוך וזמן קשת.",
+      },
+      hi: {
+        name: "वेल्डिंग हीट इनपुट कैलकुलेटर",
+        description:
+          "वोल्टेज, करंट, दक्षता और यात्रा गति या वेल्ड लंबाई व आर्क समय से आर्क ऊर्जा और शुद्ध हीट इनपुट निकालें।",
+      },
+      id: {
+        name: "Kalkulator Masukan Panas Pengelasan",
+        description:
+          "Hitung energi busur dan masukan panas bersih dari tegangan, arus, efisiensi dan kecepatan gerak atau panjang las serta waktu busur.",
+      },
+      it: {
+        name: "Calcolatore apporto termico di saldatura",
+        description:
+          "Calcola energia d’arco e apporto termico netto in kJ/mm e kJ/in da tensione, corrente, rendimento e velocità di avanzamento oppure lunghezza del cordone e tempo d’arco.",
+      },
+      ja: {
+        name: "溶接入熱計算機",
+        description:
+          "電圧、電流、熱効率と溶接速度または溶接長・アーク時間からアークエネルギーと正味入熱を計算します。",
+      },
+      ko: {
+        name: "용접 입열량 계산기",
+        description:
+          "전압, 전류, 열효율과 용접 속도 또는 용접 길이 및 아크 시간으로 아크 에너지와 순 입열량을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Input Haba Kimpalan",
+        description:
+          "Kira tenaga arka dan input haba bersih daripada voltan, arus, kecekapan dan kelajuan gerak atau panjang kimpalan dan masa arka.",
+      },
+      nl: {
+        name: "Warmte-inbreng bij lassen berekenen",
+        description:
+          "Bereken boogenergie en netto warmte-inbreng in kJ/mm en kJ/in uit spanning, stroom, rendement en lassnelheid of laslengte en boogtijd.",
+      },
+      no: {
+        name: "Kalkulator for varmetilførsel ved sveising",
+        description:
+          "Beregn lysbueenergi og netto varmetilførsel fra spenning, strøm, virkningsgrad og sveisehastighet eller lengde og buetid.",
+      },
+      pl: {
+        name: "Kalkulator energii liniowej spawania",
+        description:
+          "Oblicz energię łuku i efektywną energię liniową z napięcia, prądu, sprawności oraz prędkości lub długości i czasu łuku.",
+      },
+      pt: {
+        name: "Calculadora de aporte térmico de soldagem",
+        description:
+          "Calcule energia do arco e aporte térmico líquido em kJ/mm e kJ/in a partir de tensão, corrente, eficiência e velocidade de deslocamento ou comprimento da solda e tempo de arco.",
+      },
+      ru: {
+        name: "Калькулятор тепловложения при сварке",
+        description:
+          "Рассчитайте энергию дуги и эффективное тепловложение по напряжению, току, КПД и скорости или длине и времени дуги.",
+      },
+      sv: {
+        name: "Kalkylator för svetsens värmetillförsel",
+        description:
+          "Beräkna ljusbågsenergi och nettovärmetillförsel från spänning, ström, verkningsgrad och svetshastighet eller längd och bågtid.",
+      },
+      th: {
+        name: "เครื่องคำนวณความร้อนป้อนในการเชื่อม",
+        description:
+          "คำนวณพลังงานอาร์กและความร้อนป้อนสุทธิจากแรงดัน กระแส ประสิทธิภาพ และความเร็วเชื่อมหรือความยาวกับเวลาอาร์ก",
+      },
+      tr: {
+        name: "Kaynak Isı Girdisi Hesaplayıcı",
+        description:
+          "Gerilim, akım, verim ve ilerleme hızı veya kaynak uzunluğu ve ark süresinden ark enerjisini ve net ısı girdisini hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính nhiệt đầu vào khi hàn",
+        description:
+          "Tính năng lượng hồ quang và nhiệt đầu vào thực từ điện áp, dòng điện, hiệu suất và tốc độ hàn hoặc chiều dài cùng thời gian hồ quang.",
+      },
+      "zh-CN": {
+        name: "焊接热输入计算器",
+        description:
+          "根据电弧电压、焊接电流、热效率和焊接速度，计算电弧线能量和净热输入（kJ/mm、kJ/in）。也可输入焊缝长度和燃弧时间换算焊速。",
+      },
+      "zh-TW": {
+        name: "焊接熱輸入計算機",
+        description:
+          "依電壓、電流、熱效率及行進速度或焊縫長度與電弧時間，計算電弧能量及淨熱輸入。",
+      },
+    },
+    relatedTools: [
+      "ohms-law-calculator",
+      "specific-heat-calculator",
+      "watts-to-amps-calculator",
+      "unit-converter",
     ],
   },
   "wet-bulb-calculator": {

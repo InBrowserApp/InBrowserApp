@@ -7409,6 +7409,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "حاسبة المدخل الحراري للحام",
+    slug: "welding-heat-input-calculator",
+  },
+  {
+    category: "science",
     name: "حاسبة درجة حرارة البصيلة الرطبة",
     slug: "wet-bulb-calculator",
   },
