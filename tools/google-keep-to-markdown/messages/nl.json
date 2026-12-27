@@ -18,6 +18,7 @@
   "media": "Mediabestanden",
   "skipped": "Overgeslagen bestanden",
   "missing": "Ontbrekende of niet-ondersteunde bijlagen",
+  "mediaOnly": "Er konden geen notities worden geconverteerd. Open de Takeout-ZIP met de oorspronkelijke bijlagen.",
   "search": "Titels zoeken",
   "select": "Notitie",
   "matches": "Geen overeenkomende notities.",

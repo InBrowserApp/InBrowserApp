@@ -18,6 +18,7 @@
   "media": "Fail media",
   "skipped": "Fail dilangkau",
   "missing": "Lampiran tiada atau tidak disokong",
+  "mediaOnly": "Tiada nota yang dapat ditukar. Buka ZIP Takeout yang mengandungi lampiran asal.",
   "search": "Cari tajuk",
   "select": "Nota",
   "matches": "Tiada nota yang sepadan.",

@@ -18,6 +18,7 @@
   "media": "Medya dosyaları",
   "skipped": "Atlanan dosyalar",
   "missing": "Eksik veya desteklenmeyen ekler",
+  "mediaOnly": "Hiçbir not dönüştürülemedi. Orijinal ekleri içeren Takeout ZIP dosyasını açın.",
   "search": "Başlıklarda ara",
   "select": "Not",
   "matches": "Eşleşen not yok.",

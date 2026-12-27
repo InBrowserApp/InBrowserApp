@@ -18,6 +18,7 @@
   "media": "Ficheiros multimédia",
   "skipped": "Ficheiros ignorados",
   "missing": "Anexos em falta ou não suportados",
+  "mediaOnly": "Não foi possível converter nenhuma nota. Abra o ZIP do Takeout que contém os anexos originais.",
   "search": "Pesquisar títulos",
   "select": "Nota",
   "matches": "Nenhuma nota corresponde à pesquisa.",

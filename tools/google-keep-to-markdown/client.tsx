@@ -93,15 +93,19 @@ export default function Client({
   const picker = useRef<HTMLButtonElement>(null)
   useEffect(() => () => packing.current?.abort(), [])
   function open(files: File[]) {
-    cancel()
     packing.current?.abort()
     setBatch(undefined)
     setQuery("")
     setIndex(0)
     setError(undefined)
-    setName(files.map((f) => f.name).join(", "))
+    setName(
+      files.length > 1
+        ? files[0]!.name + " (+" + fmt(files.length - 1) + ")"
+        : (files[0]?.name ?? "")
+    )
     setBusy(files.length ? "reading" : undefined)
     if (!files.length) {
+      cancel()
       picker.current?.focus()
       return
     }

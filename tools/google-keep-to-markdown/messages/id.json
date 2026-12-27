@@ -18,6 +18,7 @@
   "media": "File media",
   "skipped": "File dilewati",
   "missing": "Lampiran hilang atau tidak didukung",
+  "mediaOnly": "Tidak ada catatan yang dapat dikonversi. Buka ZIP Takeout yang berisi lampiran asli.",
   "search": "Cari judul",
   "select": "Catatan",
   "matches": "Tidak ada catatan yang cocok.",

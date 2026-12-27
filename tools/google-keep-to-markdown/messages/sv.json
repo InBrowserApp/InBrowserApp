@@ -18,6 +18,7 @@
   "media": "Mediefiler",
   "skipped": "Överhoppade filer",
   "missing": "Saknade bilagor eller bilagor som inte stöds",
+  "mediaOnly": "Inga anteckningar kunde konverteras. Öppna Takeout-ZIP-filen som innehåller originalbilagorna.",
   "search": "Sök bland titlar",
   "select": "Anteckning",
   "matches": "Inga matchande anteckningar.",

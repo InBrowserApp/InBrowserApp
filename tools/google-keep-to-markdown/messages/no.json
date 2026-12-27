@@ -18,6 +18,7 @@
   "media": "Mediefiler",
   "skipped": "Hoppet over filer",
   "missing": "Manglende eller ustøttede vedlegg",
+  "mediaOnly": "Ingen notater kunne konverteres. Åpne Takeout-ZIP-filen som inneholder de opprinnelige vedleggene.",
   "search": "Søk i titler",
   "select": "Notat",
   "matches": "Ingen samsvarende notater.",

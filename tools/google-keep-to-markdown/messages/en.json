@@ -18,6 +18,7 @@
   "media": "Media files",
   "skipped": "Skipped files",
   "missing": "Missing or unsupported attachments",
+  "mediaOnly": "No notes could be converted. Open the Takeout ZIP containing the original attachments.",
   "search": "Search titles",
   "select": "Note",
   "matches": "No matching notes.",

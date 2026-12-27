@@ -18,6 +18,7 @@
   "media": "媒体文件",
   "skipped": "已跳过的文件",
   "missing": "缺失或不支持的附件",
+  "mediaOnly": "无法转换任何笔记。请打开包含原始附件的 Takeout ZIP。",
   "search": "搜索标题",
   "select": "笔记",
   "matches": "没有匹配的笔记。",

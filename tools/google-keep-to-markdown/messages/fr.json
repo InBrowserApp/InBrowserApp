@@ -18,6 +18,7 @@
   "media": "Fichiers multimédias",
   "skipped": "Fichiers ignorés",
   "missing": "Pièces jointes manquantes ou non prises en charge",
+  "mediaOnly": "Aucune note n’a pu être convertie. Ouvrez le ZIP Takeout contenant les pièces jointes d’origine.",
   "search": "Rechercher dans les titres",
   "select": "Note",
   "matches": "Aucune note correspondante.",

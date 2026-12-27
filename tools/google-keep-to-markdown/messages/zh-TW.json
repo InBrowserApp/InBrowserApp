@@ -18,6 +18,7 @@
   "media": "媒體檔案",
   "skipped": "已略過的檔案",
   "missing": "遺失或不支援的附件",
+  "mediaOnly": "無法轉換任何筆記。請開啟包含原始附件的 Takeout ZIP。",
   "search": "搜尋標題",
   "select": "筆記",
   "matches": "沒有符合的筆記。",

@@ -18,6 +18,7 @@
   "media": "Mediendateien",
   "skipped": "Übersprungene Dateien",
   "missing": "Fehlende oder nicht unterstützte Anhänge",
+  "mediaOnly": "Keine Notizen konnten umgewandelt werden. Öffne das Takeout-ZIP mit den ursprünglichen Anhängen.",
   "search": "Titel durchsuchen",
   "select": "Notiz",
   "matches": "Keine passenden Notizen.",

@@ -7,7 +7,7 @@ export type Batch = {
   missing: number
   skipped: number
 }
-export type Failure = "empty" | "large" | "invalid"
+export type Failure = "empty" | "mediaOnly" | "large" | "invalid"
 export type Input = { files: File[]; untitled: string }
 
 function date(value: unknown) {
@@ -17,8 +17,8 @@ function date(value: unknown) {
 }
 const plain = (s: string) =>
   s
-    .replace(/[\\*\x60_[\]<>~$|]/g, "\\$&")
-    .replace(/^([ \t]*)([#+-]|={2,})/gm, "$1\\$2")
+    .replace(/[\\*\x60_[\]<>~$|]|&(?=[a-zA-Z#])|#$/gm, "\\$&")
+    .replace(/^([ \t]*)([#+=-])/gm, "$1\\$2")
     .replace(/^([ \t]*\d+)([.)])/gm, "$1\\$2")
 const list = (v: unknown): unknown[] => (Array.isArray(v) ? v : [])
 function object(value: unknown): value is Record<string, unknown> {
@@ -43,6 +43,7 @@ function decode(data: ArrayBuffer) {
 function markdown(
   note: Record<string, unknown>,
   title: string,
+  untitled: string,
   links: string[]
 ) {
   const meta: string[] = []
@@ -56,12 +57,11 @@ function markdown(
   if (edited) meta.push("updated: " + edited)
   if (note.isArchived === true) meta.push("archived: true")
   if (note.isPinned === true) meta.push("pinned: true")
-  const sections = ["# " + plain(title)]
-  if (meta.length) sections.unshift(["---", ...meta, "---"].join("\n"))
+  const sections: string[] = []
   if (typeof note.textContent === "string" && note.textContent.trim())
     sections.push(plain(note.textContent).replace(/\r\n?|\n/g, "  \n"))
   const tasks = list(note.listContent).flatMap((item) =>
-    object(item) && typeof item.text === "string"
+    object(item) && typeof item.text === "string" && item.text.trim()
       ? [
           "- [" +
             (item.isChecked === true ? "x" : " ") +
@@ -71,6 +71,9 @@ function markdown(
       : []
   )
   if (tasks.length) sections.push(tasks.join("\n"))
+  if (!title && !sections.length && !links.length) return
+  sections.unshift("# " + plain(title || untitled))
+  if (meta.length) sections.unshift(["---", ...meta, "---"].join("\n"))
   return [...sections, ...links].join("\n\n") + "\n"
 }
 
@@ -151,12 +154,8 @@ export async function openFiles({
           (image ? "!" : "") + "[" + file.name + "](media/" + file.name + ")"
         )
       }
-      if (
-        !title &&
-        !(typeof data.textContent === "string" && data.textContent.trim()) &&
-        !list(data.listContent).length &&
-        !links.length
-      ) {
+      const content = markdown(data, title, untitled, links)
+      if (!content) {
         skipped++
         continue
       }
@@ -167,14 +166,16 @@ export async function openFiles({
         .replace(/[<>:"/\\|?*\p{Cc}\p{Bidi_Control}#[\]^]/gu, "-")
       const name =
         String(notes.length + 1).padStart(4, "0") + "-" + stem + ".md"
-      const file = new File([markdown(data, heading, links)], name, {
+      const file = new File([content], name, {
         type: "text/markdown;charset=utf-8",
       })
       notes.push({ title: heading, file })
     }
     return notes.length
       ? { notes, skipped, missing, media: [...media.values()] }
-      : "empty"
+      : missing
+        ? "mediaOnly"
+        : "empty"
   } finally {
     await zip?.dispose()
   }

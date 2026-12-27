@@ -43,9 +43,9 @@ function setup() {
     }
   )
   const { container } = render(<Client messages={m} lang="en" />)
-  return () => {
+  return (files = [new File([], "keep.zip")]) => {
     fireEvent.change(container.querySelector("input")!, {
-      target: { files: [new File([], "keep.zip")] },
+      target: { files },
     })
     const reader = jobs.at(-1)!
     return {
@@ -147,4 +147,10 @@ it("opens the example with a checklist", () => {
   setup()
   click(m.example)
   expect(screen.getByText(m.reading)).toBeTruthy()
+})
+it("summarizes multi-file selections and explains missing media", () => {
+  const { reply } = setup()([new File([], "a.json"), new File([], "b.json")])
+  expect(screen.getByText("a.json (+1)")).toBeTruthy()
+  reply("mediaOnly")
+  expect(screen.getByRole("alert").textContent).toBe(m.mediaOnly)
 })

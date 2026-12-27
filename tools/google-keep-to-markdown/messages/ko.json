@@ -18,6 +18,7 @@
   "media": "미디어 파일",
   "skipped": "건너뛴 파일",
   "missing": "누락되었거나 지원되지 않는 첨부파일",
+  "mediaOnly": "변환할 수 있는 메모가 없습니다. 원본 첨부파일이 포함된 Takeout ZIP을 여세요.",
   "search": "제목 검색",
   "select": "메모",
   "matches": "일치하는 메모가 없습니다.",

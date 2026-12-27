@@ -18,6 +18,7 @@
   "media": "Tệp phương tiện",
   "skipped": "Tệp đã bỏ qua",
   "missing": "Tệp đính kèm bị thiếu hoặc không được hỗ trợ",
+  "mediaOnly": "Không thể chuyển đổi ghi chú nào. Hãy mở ZIP Takeout chứa các tệp đính kèm gốc.",
   "search": "Tìm theo tiêu đề",
   "select": "Ghi chú",
   "matches": "Không có ghi chú phù hợp.",

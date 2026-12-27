@@ -151,3 +151,23 @@ it("reports archive errors without exposing note content", async () => {
     vi.unstubAllGlobals()
   }
 })
+it("distinguishes unavailable media from an unusable checklist", async () => {
+  const photo = file({
+    isTrashed: false,
+    attachments: [{ filePath: "missing.png" }],
+  })
+  expect(await open(photo)).toBe("mediaOnly")
+  expect(await open(await zip({ "Keep/photo.json": photo }))).toBe("mediaOnly")
+  expect(
+    await open(file({ isTrashed: false, listContent: [null, { text: "  " }] }))
+  ).toBe("empty")
+})
+it("preserves literal heading markers and HTML entities", async () => {
+  const batch = await open(
+    file({ ...note, title: "Plan #", textContent: "AT&amp;T\nChapter\n=" })
+  )
+  if (typeof batch === "string") throw Error(batch)
+  expect(await batch.notes[0]!.file.text()).toContain(
+    "# Plan \\#\n\nAT\\&amp;T  \nChapter  \n\\="
+  )
+})

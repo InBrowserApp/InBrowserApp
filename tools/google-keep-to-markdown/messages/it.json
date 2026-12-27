@@ -18,6 +18,7 @@
   "media": "File multimediali",
   "skipped": "File ignorati",
   "missing": "Allegati mancanti o non supportati",
+  "mediaOnly": "Nessuna nota è stata convertita. Apri lo ZIP di Takeout contenente gli allegati originali.",
   "search": "Cerca nei titoli",
   "select": "Nota",
   "matches": "Nessuna nota corrispondente.",

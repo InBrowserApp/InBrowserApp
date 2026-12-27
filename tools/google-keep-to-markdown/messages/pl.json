@@ -18,6 +18,7 @@
   "media": "Pliki multimedialne",
   "skipped": "Pominięte pliki",
   "missing": "Brakujące lub nieobsługiwane załączniki",
+  "mediaOnly": "Nie udało się przekonwertować żadnej notatki. Otwórz plik ZIP Takeout zawierający oryginalne załączniki.",
   "search": "Szukaj w tytułach",
   "select": "Notatka",
   "matches": "Brak pasujących notatek.",
