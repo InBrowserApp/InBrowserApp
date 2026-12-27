@@ -1,0 +1,4 @@
+{
+  "name": "BibTeX’ten CSV’ye Dönüştürücü",
+  "description": "BibTeX .bib dosyasını Excel veya Google Sheets için CSV’ye dönüştürün. Atıf anahtarlarını, başlıkları, yazarları, DOI bilgilerini ve özel alanları tarayıcınızda her kaynak için bir satır olarak dışa aktarın."
+}

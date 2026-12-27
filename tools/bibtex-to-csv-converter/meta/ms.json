@@ -1,0 +1,4 @@
+{
+  "name": "Penukar BibTeX kepada CSV",
+  "description": "Tukar fail BibTeX .bib kepada CSV untuk Excel atau Google Sheets. Eksport kunci petikan, tajuk, pengarang, DOI dan medan tersuai dalam pelayar, satu baris bagi setiap rujukan."
+}

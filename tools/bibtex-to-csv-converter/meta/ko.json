@@ -1,0 +1,4 @@
+{
+  "name": "BibTeX CSV 변환기",
+  "description": "BibTeX .bib 파일을 Excel 또는 Google 스프레드시트용 CSV로 변환합니다. 브라우저에서 인용 키, 제목, 저자, DOI와 사용자 지정 필드를 내보내며 참고문헌마다 한 행을 만듭니다."
+}

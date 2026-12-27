@@ -1,0 +1,4 @@
+{
+  "name": "BibTeX CSV 変換",
+  "description": "BibTeX の .bib ファイルを Excel や Google スプレッドシート向けの CSV に変換します。引用キー、タイトル、著者、DOI、カスタムフィールドをブラウザーで書き出し、文献ごとに1行にまとめます。"
+}

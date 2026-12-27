@@ -633,6 +633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bibliography-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Công cụ chuyển BibTeX sang CSV",
+    slug: "bibtex-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "Trình xác thực BIC/SWIFT",
     slug: "bic-swift-validator",

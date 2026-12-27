@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ chuyển BibTeX sang CSV",
+  "description": "Chuyển tệp BibTeX .bib sang CSV cho Excel hoặc Google Sheets. Xuất khóa trích dẫn, tiêu đề, tác giả, DOI và trường tùy chỉnh ngay trong trình duyệt, mỗi tài liệu một hàng."
+}

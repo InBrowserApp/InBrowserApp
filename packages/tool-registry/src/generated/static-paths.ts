@@ -11594,6 +11594,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bibtex-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "bibtex-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "bic-swift-validator",
     language: "ar",
   },
