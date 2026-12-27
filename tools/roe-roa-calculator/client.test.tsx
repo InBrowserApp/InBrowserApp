@@ -112,7 +112,7 @@ test("loads, copies, flags errors and clears the example", async () => {
   screen.getByText("20%")
   fireEvent.click(screen.getByText(m.copy))
   await screen.findByText(m.copied)
-  expect(writeText.mock.calls[0]![0]).toContain("2.5×")
+  expect(writeText.mock.calls[0]![0]).toContain(m.multiple + " · 2.5×")
   edit("assetsStart", "1")
   screen.getByText(m.excess)
   expect(screen.getByRole("button", { name: m.copy })).toHaveProperty(
@@ -135,4 +135,35 @@ test("switches modes and displays warnings for a single ratio", () => {
   fireEvent.click(screen.getByRole("checkbox"))
   edit("income", "bad")
   screen.getByText(m.invalid)
+})
+test("accepts pasted statement spacing only for locales with space grouping", () => {
+  for (const lang of ["fr", "no", "pl", "ru", "sv"]) {
+    for (const separator of [" ", "\u00a0", "\u202f"]) {
+      expect(
+        solve(
+          { income: "12" + separator + "000", equity: "60 000" },
+          true,
+          lang
+        ).result?.roe
+      ).toBe(new Intl.NumberFormat(lang, { style: "percent" }).format(0.2))
+    }
+    expect(solve({ income: "12 00" }, false, lang).errors.income).toBe(
+      "invalid"
+    )
+  }
+  expect(solve({ income: "12 000" }).errors.income).toBe("invalid")
+})
+
+test("preserves average mode on clear and example and isolates RTL values", async () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Client lang="he" messages={m} />)
+  fireEvent.click(screen.getByRole("checkbox"))
+  fireEvent.click(screen.getByText(m.example))
+  expect(screen.getByLabelText(m.equity)).toHaveProperty("value", "60000")
+  fireEvent.click(screen.getByText(m.copy))
+  await screen.findByText(m.copied)
+  expect(writeText.mock.calls[0]![0]).toContain("\u20662.5×\u2069")
+  fireEvent.click(screen.getByText(m.clear))
+  expect(screen.getByLabelText(m.assets)).toHaveProperty("value", "")
 })

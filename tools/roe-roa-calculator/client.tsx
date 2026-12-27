@@ -35,10 +35,12 @@ export default function ReturnsCalculator({
   const [known, setKnown] = useState(false)
   const empty = Object.values(input).every((v) => !v.trim())
   const { result, notes, errors } = calculate(input, known, lang)
+  const isolate = (s: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + s + "\u2069" : s
   const copy = result
     ? [
         ...metrics.flatMap((k) =>
-          result[k] ? [m[k] + " · \u2066" + result[k] + "\u2069"] : []
+          result[k] ? [m[k] + " · " + isolate(result[k])] : []
         ),
         ...notes.map((k) => m[k]),
       ].join("\n")
@@ -95,8 +97,18 @@ export default function ReturnsCalculator({
             size="sm"
             className={action}
             onClick={() => {
-              setInput(empty ? example : blank)
-              setKnown(false)
+              setInput(
+                empty
+                  ? known
+                    ? {
+                        ...blank,
+                        income: example.income,
+                        equity: "60000",
+                        assets: "150000",
+                      }
+                    : example
+                  : blank
+              )
               document.getElementById(id + "income")?.focus()
             }}
           >

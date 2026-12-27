@@ -28,6 +28,10 @@ export const balances = [
 export const averages = ["equity", "assets"] as const
 
 export function calculate(input: typeof blank, known: boolean, lang: string) {
+  const amount = new Intl.NumberFormat(lang, { maximumFractionDigits: 16 })
+  const group = amount
+    .formatToParts(100000)
+    .find((part) => part.type === "group")!.value
   const values: Partial<Record<Field, Decimal>> = {}
   const errors: Partial<Record<Field, "invalid" | "negative" | "excess">> = {}
   const fields: Field[] = ["income", ...(known ? averages : balances.flat())]
@@ -43,9 +47,13 @@ export function calculate(input: typeof blank, known: boolean, lang: string) {
       continue
     }
     const text = raw.replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC"))
-    const parsed = parseDecimalText(text, lang, {
-      allowGrouping: !/^[+-]?[0٠०๐]/u.test(text),
-    })
+    const parsed = parseDecimalText(
+      group.trim() ? text : text.replace(/[ \u00a0\u202f]/g, group),
+      lang,
+      {
+        allowGrouping: !/^[+-]?[0٠०๐]/u.test(text),
+      }
+    )
     if (parsed.kind !== "valid") {
       errors[key] = "invalid"
       continue
@@ -71,7 +79,6 @@ export function calculate(input: typeof blank, known: boolean, lang: string) {
   }
   if (Object.keys(errors).length || !income || (!equity && !assets))
     return { errors }
-  const amount = new Intl.NumberFormat(lang, { maximumFractionDigits: 16 })
   const percent = new Intl.NumberFormat(lang, {
     style: "percent",
     maximumFractionDigits: 4,
