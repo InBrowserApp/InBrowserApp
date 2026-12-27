@@ -3988,6 +3988,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lc-resonant-frequency-calculator",
   },
   {
+    category: "developer",
+    name: "LCOV-visare för radernas täckning",
+    slug: "lcov-viewer",
+  },
+  {
     category: "science",
     name: "Beräkna motstånd för LED",
     slug: "led-resistor-calculator",

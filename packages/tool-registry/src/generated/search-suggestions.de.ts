@@ -3988,6 +3988,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lc-resonant-frequency-calculator",
   },
   {
+    category: "developer",
+    name: "LCOV-Bericht zur Zeilenabdeckung",
+    slug: "lcov-viewer",
+  },
+  {
     category: "science",
     name: "LED-Vorwiderstand berechnen",
     slug: "led-resistor-calculator",

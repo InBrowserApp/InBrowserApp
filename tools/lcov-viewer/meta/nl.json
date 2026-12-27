@@ -1,0 +1,4 @@
+{
+  "name": "LCOV-regeldekking bekijken",
+  "description": "Open lcov.info lokaal voor totale regeldekking en dekking per bestand, vind hiaten en kopieer ongedekte regelnummers. Geen broncode nodig."
+}

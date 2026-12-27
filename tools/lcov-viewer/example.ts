@@ -1,0 +1,19 @@
+export const example = `TN:unit
+SF:src/cart.ts
+DA:1,2
+DA:2,1
+DA:5,0
+DA:6,0
+DA:8,1
+DA:9,0
+end_of_record
+SF:src/price.ts
+DA:1,1
+DA:3,1
+DA:4,1
+DA:8,0
+end_of_record
+SF:src/format.ts
+DA:1,1
+DA:2,1
+end_of_record`

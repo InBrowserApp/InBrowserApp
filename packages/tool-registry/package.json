@@ -804,6 +804,7 @@
     "@tool/latex-to-mathml-converter": "workspace:*",
     "@tool/latitude-longitude-distance-calculator": "workspace:*",
     "@tool/lc-resonant-frequency-calculator": "workspace:*",
+    "@tool/lcov-viewer": "workspace:*",
     "@tool/led-resistor-calculator": "workspace:*",
     "@tool/legacy-motorola-system-key-generator": "workspace:*",
     "@tool/lighting-diagram-editor": "workspace:*",

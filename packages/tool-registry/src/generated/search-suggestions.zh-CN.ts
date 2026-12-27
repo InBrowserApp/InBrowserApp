@@ -3988,6 +3988,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lc-resonant-frequency-calculator",
   },
   {
+    category: "developer",
+    name: "LCOV 行覆盖率查看器",
+    slug: "lcov-viewer",
+  },
+  {
     category: "science",
     name: "LED 限流电阻计算器",
     slug: "led-resistor-calculator",

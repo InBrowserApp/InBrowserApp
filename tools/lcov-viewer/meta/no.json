@@ -1,0 +1,4 @@
+{
+  "name": "LCOV-visning for linjedekning",
+  "description": "Åpne lcov.info lokalt for å sjekke samlet linjedekning og dekning per fil, og kopier numre på linjer som ikke er dekket."
+}

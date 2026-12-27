@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka pokrycia linii LCOV",
+  "description": "Otwórz lcov.info lokalnie, aby sprawdzić ogólne i plikowe pokrycie linii, znaleźć luki i skopiować numery niepokrytych linii. Kod źródłowy nie jest potrzebny."
+}

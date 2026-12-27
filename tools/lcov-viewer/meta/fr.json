@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse de rapports LCOV",
+  "description": "Ouvrez lcov.info en local pour vérifier la couverture des lignes par fichier et au total. Copiez les numéros des lignes non couvertes sans fournir le code source."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de cobertura de linhas LCOV",
+  "description": "Abra lcov.info localmente para verificar a cobertura geral e por arquivo, encontrar lacunas e copiar números de linhas não cobertas. Não é necessário código-fonte."
+}

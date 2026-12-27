@@ -1,0 +1,4 @@
+{
+  "name": "Penampil Cakupan Baris LCOV",
+  "description": "Buka lcov.info secara lokal untuk memeriksa cakupan baris keseluruhan dan per file serta menyalin nomor baris yang belum tercakup."
+}

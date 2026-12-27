@@ -107243,6 +107243,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "lcov-viewer",
+    category: "developer",
+    icon: "chart-bar",
+    tags: [
+      "LCOV viewer",
+      "lcov.info",
+      "line coverage",
+      "code coverage report",
+      "uncovered lines",
+      "Istanbul",
+      "genhtml",
+      "test coverage",
+    ],
+    locales: {
+      ar: {
+        name: "عارض تغطية الأسطر LCOV",
+        description:
+          "افتح lcov.info محليًا لفحص تغطية الأسطر الإجمالية ولكل ملف، والعثور على الفجوات ونسخ أرقام الأسطر غير المغطاة دون الحاجة للشيفرة المصدرية.",
+      },
+      de: {
+        name: "LCOV-Bericht zur Zeilenabdeckung",
+        description:
+          "Öffne lcov.info lokal, prüfe die Zeilenabdeckung insgesamt und je Datei und kopiere die Nummern nicht abgedeckter Zeilen. Kein Quellcode nötig.",
+      },
+      en: {
+        name: "LCOV Line Coverage Viewer",
+        description:
+          "Open lcov.info locally to check overall and per-file line coverage, find files with gaps and copy uncovered line numbers. No source code required.",
+      },
+      es: {
+        name: "Visor de cobertura de líneas LCOV",
+        description:
+          "Abre lcov.info localmente para consultar la cobertura total y por archivo, encontrar huecos y copiar números de líneas sin cubrir. No requiere código fuente.",
+      },
+      fr: {
+        name: "Visionneuse de rapports LCOV",
+        description:
+          "Ouvrez lcov.info en local pour vérifier la couverture des lignes par fichier et au total. Copiez les numéros des lignes non couvertes sans fournir le code source.",
+      },
+      he: {
+        name: "מציג כיסוי שורות LCOV",
+        description:
+          "פתחו lcov.info מקומית לבדיקת כיסוי שורות כולל ולפי קובץ, למציאת פערים ולהעתקת מספרי שורות שלא כוסו. אין צורך בקוד מקור.",
+      },
+      hi: {
+        name: "LCOV लाइन कवरेज व्यूअर",
+        description:
+          "समग्र और प्रति फ़ाइल लाइन कवरेज जाँचने, कमियाँ खोजने और बिना कवर लाइनों के नंबर कॉपी करने के लिए lcov.info स्थानीय रूप से खोलें। स्रोत कोड आवश्यक नहीं।",
+      },
+      id: {
+        name: "Penampil Cakupan Baris LCOV",
+        description:
+          "Buka lcov.info secara lokal untuk memeriksa cakupan baris keseluruhan dan per file serta menyalin nomor baris yang belum tercakup.",
+      },
+      it: {
+        name: "Visualizzatore copertura righe LCOV",
+        description:
+          "Apri lcov.info localmente per controllare la copertura complessiva e per file, trovare lacune e copiare i numeri delle righe non coperte. Non serve il codice sorgente.",
+      },
+      ja: {
+        name: "LCOV行カバレッジビューアー",
+        description:
+          "lcov.infoをローカルで開き、全体・ファイル別の行カバレッジを確認。未実行行の番号をコピーできます。",
+      },
+      ko: {
+        name: "LCOV 줄 커버리지 뷰어",
+        description:
+          "lcov.info를 로컬에서 열어 전체 및 파일별 줄 커버리지를 확인하고 실행되지 않은 줄 번호를 복사합니다.",
+      },
+      ms: {
+        name: "Pemapar Liputan Baris LCOV",
+        description:
+          "Buka lcov.info secara setempat untuk menyemak liputan baris keseluruhan dan setiap fail serta menyalin nombor baris yang tidak diliputi.",
+      },
+      nl: {
+        name: "LCOV-regeldekking bekijken",
+        description:
+          "Open lcov.info lokaal voor totale regeldekking en dekking per bestand, vind hiaten en kopieer ongedekte regelnummers. Geen broncode nodig.",
+      },
+      no: {
+        name: "LCOV-visning for linjedekning",
+        description:
+          "Åpne lcov.info lokalt for å sjekke samlet linjedekning og dekning per fil, og kopier numre på linjer som ikke er dekket.",
+      },
+      pl: {
+        name: "Przeglądarka pokrycia linii LCOV",
+        description:
+          "Otwórz lcov.info lokalnie, aby sprawdzić ogólne i plikowe pokrycie linii, znaleźć luki i skopiować numery niepokrytych linii. Kod źródłowy nie jest potrzebny.",
+      },
+      pt: {
+        name: "Visualizador de cobertura de linhas LCOV",
+        description:
+          "Abra lcov.info localmente para verificar a cobertura geral e por arquivo, encontrar lacunas e copiar números de linhas não cobertas. Não é necessário código-fonte.",
+      },
+      ru: {
+        name: "Просмотр покрытия строк LCOV",
+        description:
+          "Откройте lcov.info локально, чтобы проверить общее покрытие строк и покрытие файлов, найти пробелы и скопировать номера непокрытых строк. Исходный код не нужен.",
+      },
+      sv: {
+        name: "LCOV-visare för radernas täckning",
+        description:
+          "Öppna lcov.info lokalt för att kontrollera total och filvis radtäckning samt kopiera nummer på otäckta rader.",
+      },
+      th: {
+        name: "โปรแกรมดูความครอบคลุมบรรทัด LCOV",
+        description:
+          "เปิด lcov.info ในเครื่องเพื่อตรวจความครอบคลุมรวมและรายไฟล์ พร้อมคัดลอกหมายเลขบรรทัดที่ไม่ครอบคลุม",
+      },
+      tr: {
+        name: "LCOV Satır Kapsamı Görüntüleyici",
+        description:
+          "Genel ve dosya başına satır kapsamını kontrol etmek, eksikleri bulmak ve kapsanmayan satır numaralarını kopyalamak için lcov.info dosyasını yerel açın. Kaynak kod gerekmez.",
+      },
+      vi: {
+        name: "Trình xem độ bao phủ dòng LCOV",
+        description:
+          "Mở lcov.info trên máy để xem độ bao phủ dòng tổng thể và từng tệp, đồng thời sao chép số dòng chưa được thực thi.",
+      },
+      "zh-CN": {
+        name: "LCOV 行覆盖率查看器",
+        description:
+          "在浏览器本地打开 lcov.info，查看整体和各文件的行覆盖率，筛选覆盖不全的文件并复制未覆盖的行号。无需提供源码。",
+      },
+      "zh-TW": {
+        name: "LCOV 行覆蓋率檢視器",
+        description:
+          "在本機開啟 lcov.info，查看整體與各檔案的行覆蓋率並複製未覆蓋行號，無須原始碼。",
+      },
+    },
+    relatedTools: [
+      "junit-xml-viewer",
+      "text-log-viewer",
+      "github-actions-workflow-validator",
+    ],
+  },
+  {
     slug: "led-resistor-calculator",
     category: "science",
     secondaryCategories: ["developer"],
@@ -320742,6 +320879,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "rc-rlc-bode-plot",
       "capacitor-code-calculator",
       "series-parallel-capacitor-calculator",
+    ],
+  },
+  "lcov-viewer": {
+    slug: "lcov-viewer",
+    category: "developer",
+    icon: "chart-bar",
+    tags: [
+      "LCOV viewer",
+      "lcov.info",
+      "line coverage",
+      "code coverage report",
+      "uncovered lines",
+      "Istanbul",
+      "genhtml",
+      "test coverage",
+    ],
+    locales: {
+      ar: {
+        name: "عارض تغطية الأسطر LCOV",
+        description:
+          "افتح lcov.info محليًا لفحص تغطية الأسطر الإجمالية ولكل ملف، والعثور على الفجوات ونسخ أرقام الأسطر غير المغطاة دون الحاجة للشيفرة المصدرية.",
+      },
+      de: {
+        name: "LCOV-Bericht zur Zeilenabdeckung",
+        description:
+          "Öffne lcov.info lokal, prüfe die Zeilenabdeckung insgesamt und je Datei und kopiere die Nummern nicht abgedeckter Zeilen. Kein Quellcode nötig.",
+      },
+      en: {
+        name: "LCOV Line Coverage Viewer",
+        description:
+          "Open lcov.info locally to check overall and per-file line coverage, find files with gaps and copy uncovered line numbers. No source code required.",
+      },
+      es: {
+        name: "Visor de cobertura de líneas LCOV",
+        description:
+          "Abre lcov.info localmente para consultar la cobertura total y por archivo, encontrar huecos y copiar números de líneas sin cubrir. No requiere código fuente.",
+      },
+      fr: {
+        name: "Visionneuse de rapports LCOV",
+        description:
+          "Ouvrez lcov.info en local pour vérifier la couverture des lignes par fichier et au total. Copiez les numéros des lignes non couvertes sans fournir le code source.",
+      },
+      he: {
+        name: "מציג כיסוי שורות LCOV",
+        description:
+          "פתחו lcov.info מקומית לבדיקת כיסוי שורות כולל ולפי קובץ, למציאת פערים ולהעתקת מספרי שורות שלא כוסו. אין צורך בקוד מקור.",
+      },
+      hi: {
+        name: "LCOV लाइन कवरेज व्यूअर",
+        description:
+          "समग्र और प्रति फ़ाइल लाइन कवरेज जाँचने, कमियाँ खोजने और बिना कवर लाइनों के नंबर कॉपी करने के लिए lcov.info स्थानीय रूप से खोलें। स्रोत कोड आवश्यक नहीं।",
+      },
+      id: {
+        name: "Penampil Cakupan Baris LCOV",
+        description:
+          "Buka lcov.info secara lokal untuk memeriksa cakupan baris keseluruhan dan per file serta menyalin nomor baris yang belum tercakup.",
+      },
+      it: {
+        name: "Visualizzatore copertura righe LCOV",
+        description:
+          "Apri lcov.info localmente per controllare la copertura complessiva e per file, trovare lacune e copiare i numeri delle righe non coperte. Non serve il codice sorgente.",
+      },
+      ja: {
+        name: "LCOV行カバレッジビューアー",
+        description:
+          "lcov.infoをローカルで開き、全体・ファイル別の行カバレッジを確認。未実行行の番号をコピーできます。",
+      },
+      ko: {
+        name: "LCOV 줄 커버리지 뷰어",
+        description:
+          "lcov.info를 로컬에서 열어 전체 및 파일별 줄 커버리지를 확인하고 실행되지 않은 줄 번호를 복사합니다.",
+      },
+      ms: {
+        name: "Pemapar Liputan Baris LCOV",
+        description:
+          "Buka lcov.info secara setempat untuk menyemak liputan baris keseluruhan dan setiap fail serta menyalin nombor baris yang tidak diliputi.",
+      },
+      nl: {
+        name: "LCOV-regeldekking bekijken",
+        description:
+          "Open lcov.info lokaal voor totale regeldekking en dekking per bestand, vind hiaten en kopieer ongedekte regelnummers. Geen broncode nodig.",
+      },
+      no: {
+        name: "LCOV-visning for linjedekning",
+        description:
+          "Åpne lcov.info lokalt for å sjekke samlet linjedekning og dekning per fil, og kopier numre på linjer som ikke er dekket.",
+      },
+      pl: {
+        name: "Przeglądarka pokrycia linii LCOV",
+        description:
+          "Otwórz lcov.info lokalnie, aby sprawdzić ogólne i plikowe pokrycie linii, znaleźć luki i skopiować numery niepokrytych linii. Kod źródłowy nie jest potrzebny.",
+      },
+      pt: {
+        name: "Visualizador de cobertura de linhas LCOV",
+        description:
+          "Abra lcov.info localmente para verificar a cobertura geral e por arquivo, encontrar lacunas e copiar números de linhas não cobertas. Não é necessário código-fonte.",
+      },
+      ru: {
+        name: "Просмотр покрытия строк LCOV",
+        description:
+          "Откройте lcov.info локально, чтобы проверить общее покрытие строк и покрытие файлов, найти пробелы и скопировать номера непокрытых строк. Исходный код не нужен.",
+      },
+      sv: {
+        name: "LCOV-visare för radernas täckning",
+        description:
+          "Öppna lcov.info lokalt för att kontrollera total och filvis radtäckning samt kopiera nummer på otäckta rader.",
+      },
+      th: {
+        name: "โปรแกรมดูความครอบคลุมบรรทัด LCOV",
+        description:
+          "เปิด lcov.info ในเครื่องเพื่อตรวจความครอบคลุมรวมและรายไฟล์ พร้อมคัดลอกหมายเลขบรรทัดที่ไม่ครอบคลุม",
+      },
+      tr: {
+        name: "LCOV Satır Kapsamı Görüntüleyici",
+        description:
+          "Genel ve dosya başına satır kapsamını kontrol etmek, eksikleri bulmak ve kapsanmayan satır numaralarını kopyalamak için lcov.info dosyasını yerel açın. Kaynak kod gerekmez.",
+      },
+      vi: {
+        name: "Trình xem độ bao phủ dòng LCOV",
+        description:
+          "Mở lcov.info trên máy để xem độ bao phủ dòng tổng thể và từng tệp, đồng thời sao chép số dòng chưa được thực thi.",
+      },
+      "zh-CN": {
+        name: "LCOV 行覆盖率查看器",
+        description:
+          "在浏览器本地打开 lcov.info，查看整体和各文件的行覆盖率，筛选覆盖不全的文件并复制未覆盖的行号。无需提供源码。",
+      },
+      "zh-TW": {
+        name: "LCOV 行覆蓋率檢視器",
+        description:
+          "在本機開啟 lcov.info，查看整體與各檔案的行覆蓋率並複製未覆蓋行號，無須原始碼。",
+      },
+    },
+    relatedTools: [
+      "junit-xml-viewer",
+      "text-log-viewer",
+      "github-actions-workflow-validator",
     ],
   },
   "led-resistor-calculator": {
