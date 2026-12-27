@@ -17,9 +17,10 @@ export function parse(text: string): Configuration {
   // Invalid assignments may include sensitive fragments. Keep only the line number.
   if (!diagnostics.length) return { values }
   const warnings = { duplicate: [] as number[], smartQuote: [] as number[] }
-  for (const { code, severity, line } of diagnostics) {
-    if (severity === "error") return { issue: "invalid", line }
-    if (code === "duplicate" || code === "smartQuote") warnings[code].push(line)
+  for (const { code, line } of diagnostics) {
+    if (code !== "duplicate" && code !== "smartQuote")
+      return { issue: "invalid", line }
+    warnings[code].push(line)
   }
   return { values, warnings }
 }
