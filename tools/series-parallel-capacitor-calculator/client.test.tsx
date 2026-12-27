@@ -77,3 +77,17 @@ test("bounds the list and lets the user resume editing", () => {
   fireEvent.click(screen.getByLabelText(m.remove + " C1"))
   expect(screen.queryByText(m.limit)).toBeNull()
 })
+test("accepts the same lower limit in any unit", () => {
+  expect(
+    calculate([c("1e-50", "F"), c("1e-38", "pF"), c("1e-44")], "en").totals
+  ).toEqual({ series: "3.333333333E-39 pF", parallel: "3E-38 pF" })
+})
+test("moves focus to the new or surviving field after row changes", () => {
+  render(<Client lang="en" messages={m} />)
+  fireEvent.click(screen.getByText(m.add))
+  expect(document.activeElement).toBe(screen.getByLabelText("C3"))
+  fireEvent.click(screen.getByLabelText(m.remove + " C1"))
+  expect(document.activeElement).toBe(screen.getByLabelText("C1"))
+  fireEvent.click(screen.getByText(m.example))
+  expect(document.activeElement).toBe(screen.getByLabelText("C1"))
+})

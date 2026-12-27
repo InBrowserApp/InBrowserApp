@@ -14,7 +14,8 @@ function read({ value, unit }: Capacitor, lang: string) {
   if (parsed.kind === "empty") return null
   if (parsed.kind === "invalid" || Number(parsed.value) <= 0) return "positive"
   const farads = Number(parsed.value) * units[unit]
-  if (farads < 1e-50 || farads > 1e50) return "range"
+  // Compare exponents so unit conversion roundoff at the limits is harmless.
+  if (Math.abs(Math.log10(farads)) > 50) return "range"
   return farads
 }
 function display(farads: number, lang: string) {

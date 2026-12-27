@@ -1,3 +1,4 @@
+import { flushSync } from "react-dom"
 import { useId, useRef, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -50,16 +51,20 @@ export default function CapacitorCalculator({
   function update(index: number, patch: Partial<Capacitor>) {
     setRows(rows.map((row, i) => (i === index ? { ...row, ...patch } : row)))
   }
+  function replaceRows(nextRows: Row[], index: number) {
+    flushSync(() => setRows(nextRows))
+    document.getElementById(id + index)!.focus()
+  }
   function reset(example: boolean) {
-    setRows(
+    replaceRows(
       example
         ? [
             { id: 0, value: "100", unit: "nF" },
             { id: 1, value: (0.1).toLocaleString(lang), unit: "µF" },
           ]
-        : blank
+        : blank,
+      0
     )
-    document.getElementById(id + "0")!.focus()
   }
   const keys = ["series", "parallel"] as const
   const copy = totals ? keys.map((k) => m[k] + "  " + totals[k]).join("\n") : ""
@@ -124,8 +129,10 @@ export default function CapacitorCalculator({
                     size="icon"
                     aria-label={m.remove + " " + name}
                     onClick={() => {
-                      setRows(rows.filter((r) => r !== row))
-                      document.getElementById(id + Math.max(0, i - 1))!.focus()
+                      replaceRows(
+                        rows.filter((r) => r !== row),
+                        Math.max(0, i - 1)
+                      )
                     }}
                   >
                     <Trash2 />
@@ -146,10 +153,13 @@ export default function CapacitorCalculator({
             className={action}
             disabled={rows.length === 20}
             onClick={() =>
-              setRows([
-                ...rows,
-                { id: next.current++, value: "", unit: rows.at(-1)!.unit },
-              ])
+              replaceRows(
+                [
+                  ...rows,
+                  { id: next.current++, value: "", unit: rows.at(-1)!.unit },
+                ],
+                rows.length
+              )
             }
           >
             <Plus />
