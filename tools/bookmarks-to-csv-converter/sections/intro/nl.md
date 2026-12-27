@@ -8,6 +8,8 @@ Zet het UTF-8-HTML-bestand hier neer, controleer de voorvertoning en download de
 
 Elke webbladwijzer krijgt één rij in de oorspronkelijke volgorde. De kolomkoppen zijn `URL`, `Title`, `Folder` en `AddedUTC`. Een bladwijzer in de map Standaarden binnen Werk heeft bijvoorbeeld het pad `Werk/Standaarden`. Links op het hoogste niveau hebben een lege map. Herhaalde adressen blijven behouden, ook als de titels gelijk zijn.
 
+In mapnamen wordt `/` vervangen door `~1` en `~` door `~0`. De bladwijzergenerator herstelt deze tekens met behulp van de extra kolom `FolderEncoding`.
+
 De converter leest `ADD_DATE` als Unix-seconden en schrijft indien beschikbaar een UTC-tijdstempel. Ontbrekende datums blijven leeg. Titels en paden die spreadsheetformules kunnen beginnen krijgen een apostrof vooraan.
 
 ## Welke items worden overgeslagen?

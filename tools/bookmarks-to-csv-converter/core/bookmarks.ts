@@ -45,11 +45,11 @@ function added(value: string) {
   return new Date(seconds * 1000).toISOString().replace(".000Z", "Z")
 }
 function webAddress(value: string) {
-  if (!/^https?:\/\/[^/\s]/i.test(value) || /[\p{Cc}\\]/u.test(value))
+  if (!/^https?:\/\/[^/\s]/i.test(value) || /[\s\p{Cc}\\]/u.test(value))
     return false
   try {
     const u = new URL(value)
-    return !u.username && !u.password
+    return !u.username && !u.password && !/[,;]/.test(u.hostname)
   } catch {
     return false
   }
@@ -89,32 +89,36 @@ export async function convert(file: File): Promise<Result> {
         if (scope) scope.pending = ""
         if (!visit(node, depth + 1, { path, pending: "" })) return false
       } else if (scope && node.tagName === "h3") {
-        scope.pending = label(node)
+        // Escape individual names as JSON Pointer tokens before joining the path.
+        scope.pending = label(node).replaceAll("~", "~0").replaceAll("/", "~1")
       } else if (scope && node.tagName === "a") {
         const url = attr(node, "href").trim()
         if (!webAddress(url) || guard(url) !== url) {
           skipped++
           continue
         }
-        const title = label(node)
+        const title = guard(label(node))
         remaining -= url.length + title.length + scope.path.length + 32
         if (remaining < 0) return false
-        rows.push([url, title, scope.path, added(attr(node, "add_date"))])
+        rows.push([
+          url,
+          title,
+          guard(scope.path),
+          added(attr(node, "add_date")),
+        ])
       } else if (!visit(node, depth + 1, scope)) return false
     }
     return true
   }
   if (!visit(parse(source), 0)) return large
   if (!rows.length) return { error: "empty" }
-  const csv = writeCsv(
-    ["URL", "Title", "Folder", "AddedUTC"],
-    rows.map(([url, title, path, date]) => [
-      url,
-      guard(title),
-      guard(path),
-      date,
-    ])
-  )
+  const headers = ["URL", "Title", "Folder", "AddedUTC"]
+  const csv = rows.some((row) => row[2].includes("~"))
+    ? writeCsv(
+        [...headers, "FolderEncoding"],
+        rows.map((row) => [...row, row[2].includes("~") ? "JSONPointer" : ""])
+      )
+    : writeCsv(headers, rows)
   return {
     preview: rows.slice(0, 50),
     total: rows.length,

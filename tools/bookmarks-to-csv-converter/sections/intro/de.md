@@ -8,6 +8,8 @@ Lege die UTF-8-kodierte HTML-Datei hier ab, prüfe die Vorschau und lade die CSV
 
 Jedes Web-Lesezeichen erhält eine Zeile in der ursprünglichen Reihenfolge. Die Spalten heißen `URL`, `Title`, `Folder` und `AddedUTC`. Für den Unterordner Standards im Ordner Work lautet der Pfad `Work/Standards`. Auf der obersten Ebene bleibt das Ordnerfeld leer. Wiederholte Adressen bleiben auch bei gleichem Titel erhalten.
 
+In Ordnernamen wird `/` zu `~1` und `~` zu `~0`. Der Lesezeichen-Generator stellt die ursprünglichen Zeichen mithilfe der zusätzlichen Spalte `FolderEncoding` wieder her.
+
 Der Konverter liest `ADD_DATE` als Unix-Zeit in Sekunden und gibt den Zeitpunkt in UTC aus. Fehlende Daten bleiben leer. Titel und Pfade, die eine Tabelle als Formel lesen könnte, erhalten einen vorangestellten Apostroph.
 
 ## Welche Einträge werden übersprungen?

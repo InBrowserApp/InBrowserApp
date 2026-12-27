@@ -8,6 +8,8 @@ Suelta aquí el archivo HTML en UTF-8, revisa la vista previa y descarga el CSV.
 
 Cada marcador web ocupa una fila en el orden original. Las cabeceras son `URL`, `Title`, `Folder` y `AddedUTC`. Por ejemplo, un marcador en una carpeta Estándares dentro de Trabajo tiene la ruta `Trabajo/Estándares`. Los enlaces del nivel superior tienen la carpeta vacía. Las direcciones repetidas permanecen en el archivo aunque coincidan los títulos.
 
+Dentro de un nombre de carpeta, `/` se sustituye por `~1` y `~` por `~0`. El generador de marcadores usa la columna adicional `FolderEncoding` para restaurar estos caracteres.
+
 El conversor lee `ADD_DATE` como segundos Unix y escribe una fecha y hora UTC cuando está disponible. Las fechas ausentes quedan vacías. Los títulos y rutas que podrían iniciar fórmulas reciben un apóstrofo inicial.
 
 ## ¿Qué entradas se omiten?

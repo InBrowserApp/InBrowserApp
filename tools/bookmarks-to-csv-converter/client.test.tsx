@@ -119,3 +119,37 @@ test("loads deeply wrapped bookmark labels without recursive calls", async () =>
     preview: [["https://example.org/", "name", "", ""]],
   })
 })
+
+test("rejects joined addresses and raw spaces but keeps URL path punctuation", async () => {
+  const data = await convert(
+    file(`<dl>
+      <dt><a href="https://a.example;https://b.example">joined</a>
+      <dt><a href="https://a.example%2Cb.example">comma</a>
+      <dt><a href="https://a.example/path with spaces">spaces</a>
+      <dt><a href="https://a.example/a,b;c%20d">valid</a>
+    </dl>`)
+  )
+  expect(data).toMatchObject({
+    skipped: 3,
+    preview: [["https://a.example/a,b;c%20d", "valid", "", ""]],
+  })
+})
+
+test("keeps literal slashes and escape sequences distinct from folder boundaries", async () => {
+  const data = await convert(
+    file(`<dl>
+      <dt><h3>UI/UX</h3><dl>${link}</dl>
+      <dt><h3>UI</h3><dl><dt><h3>UX</h3><dl>${link}</dl></dl>
+      <dt><h3>UI~1UX</h3><dl>${link}</dl>
+    </dl>`)
+  )
+  if ("error" in data) throw Error(data.error)
+  expect(data.preview.map((row) => row[2])).toEqual([
+    "UI~1UX",
+    "UI/UX",
+    "UI~01UX",
+  ])
+  const csv = await data.file.text()
+  expect(csv).toContain("URL,Title,Folder,AddedUTC,FolderEncoding")
+  expect(csv).toContain("UI~1UX,2024-01-01T00:00:00Z,JSONPointer")
+})

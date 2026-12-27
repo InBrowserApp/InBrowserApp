@@ -8,6 +8,8 @@ Rilascia qui il file HTML UTF-8, controlla l’anteprima e scarica il CSV. April
 
 Ogni segnalibro web occupa una riga nell’ordine originale. Le intestazioni sono `URL`, `Title`, `Folder` e `AddedUTC`. Per esempio, un segnalibro nella cartella Standard dentro Lavoro ha il percorso `Lavoro/Standard`. I link al livello principale hanno la cartella vuota. Gli indirizzi ripetuti restano nel file anche se i titoli coincidono.
 
+Nei nomi delle cartelle, `/` diventa `~1` e `~` diventa `~0`. Il generatore di segnalibri ripristina questi caratteri grazie alla colonna aggiuntiva `FolderEncoding`.
+
 Il convertitore legge `ADD_DATE` come secondi Unix e scrive data e ora UTC quando disponibili. Le date mancanti rimangono vuote. Titoli e percorsi che potrebbero avviare formule ricevono un apostrofo iniziale.
 
 ## Quali voci vengono ignorate?

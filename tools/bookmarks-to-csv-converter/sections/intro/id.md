@@ -8,6 +8,8 @@ Jatuhkan file HTML UTF-8 di sini, periksa pratinjau, lalu unduh CSV. Buka di Exc
 
 Setiap bookmark web menjadi satu baris dalam urutan asli. Judul kolomnya `URL`, `Title`, `Folder`, dan `AddedUTC`. Misalnya folder Standards di dalam Work memiliki jalur `Work/Standards`. Tautan tingkat teratas memiliki folder kosong. Alamat berulang tetap disimpan meskipun judulnya sama.
 
+Dalam nama folder, `/` diganti dengan `~1` dan `~` dengan `~0`. Pembuat HTML markah menggunakan kolom tambahan `FolderEncoding` untuk mengembalikan karakter aslinya.
+
 Konverter membaca `ADD_DATE` sebagai detik Unix dan menulis cap waktu UTC jika tersedia. Tanggal yang hilang dibiarkan kosong. Judul dan jalur yang dapat diawali rumus spreadsheet diberi apostrof di depan.
 
 ## Entri apa yang dilewati?

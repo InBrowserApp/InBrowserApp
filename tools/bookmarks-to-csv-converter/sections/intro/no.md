@@ -8,6 +8,8 @@ Slipp UTF-8-HTML-filen her, kontroller forhåndsvisningen og last ned CSV-filen.
 
 Hvert nettbokmerke får én rad i opprinnelig rekkefølge. Kolonneoverskriftene er `URL`, `Title`, `Folder` og `AddedUTC`. Et bokmerke i mappen Standarder inni Arbeid får for eksempel banen `Arbeid/Standarder`. Lenker på toppnivå har tom mappe. Gjentatte adresser beholdes selv om titlene er like.
 
+I mappenavn blir `/` til `~1` og `~` til `~0`. Bokmerkegeneratoren bruker den ekstra kolonnen `FolderEncoding` til å gjenopprette tegnene.
+
 Konvertereren leser `ADD_DATE` som Unix-sekunder og skriver et UTC-tidsstempel når det finnes. Manglende datoer står tomme. Titler og baner som kan starte regnearkformler får en innledende apostrof.
 
 ## Hvilke oppføringer hoppes over?

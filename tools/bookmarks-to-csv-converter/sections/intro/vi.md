@@ -8,6 +8,8 @@ Thả tệp HTML UTF-8 vào đây, kiểm tra bản xem trước và tải CSV. 
 
 Mỗi dấu trang web tạo một dòng theo thứ tự ban đầu. Các cột là `URL`, `Title`, `Folder` và `AddedUTC`. Ví dụ, thư mục Standards bên trong Work có đường dẫn `Work/Standards`. Liên kết cấp cao nhất có ô thư mục trống. Địa chỉ trùng vẫn được giữ lại ngay cả khi tiêu đề giống nhau.
 
+Trong tên thư mục, `/` được thay bằng `~1` và `~` bằng `~0`. Trình tạo dấu trang dùng cột bổ sung `FolderEncoding` để khôi phục các ký tự gốc.
+
 Công cụ đọc `ADD_DATE` dưới dạng giây Unix và ghi dấu thời gian UTC khi có dữ liệu. Ngày thiếu để trống. Tiêu đề và đường dẫn có thể bắt đầu bằng công thức bảng tính được thêm dấu nháy đơn ở đầu.
 
 ## Những mục nào bị bỏ qua?

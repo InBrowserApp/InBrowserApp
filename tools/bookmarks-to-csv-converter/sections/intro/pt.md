@@ -8,6 +8,8 @@ Solte aqui o arquivo HTML em UTF-8, confira a prévia e baixe o CSV. Abra-o no E
 
 Cada favorito da web ocupa uma linha na ordem original. Os cabeçalhos são `URL`, `Title`, `Folder` e `AddedUTC`. Por exemplo, um favorito na pasta Padrões dentro de Trabalho tem o caminho `Trabalho/Padrões`. Links no nível principal têm a pasta vazia. Endereços repetidos permanecem no arquivo mesmo quando os títulos coincidem.
 
+Nos nomes das pastas, `/` vira `~1` e `~` vira `~0`. O gerador de favoritos usa a coluna extra `FolderEncoding` para restaurar esses caracteres.
+
 O conversor lê `ADD_DATE` como segundos Unix e escreve data e hora UTC quando disponíveis. Datas ausentes ficam em branco. Títulos e caminhos que possam iniciar fórmulas recebem um apóstrofo inicial.
 
 ## Quais entradas são ignoradas?

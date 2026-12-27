@@ -8,6 +8,8 @@ Upuść tutaj plik HTML w UTF-8, sprawdź podgląd i pobierz CSV. Otwórz go w E
 
 Każda zakładka internetowa zajmuje jeden wiersz w pierwotnej kolejności. Nagłówki to `URL`, `Title`, `Folder` i `AddedUTC`. Na przykład zakładka w folderze Standards wewnątrz Work ma ścieżkę `Work/Standards`. Linki na najwyższym poziomie mają pusty folder. Powtarzające się adresy pozostają w pliku, nawet gdy tytuły są takie same.
 
+W nazwach folderów `/` zmienia się na `~1`, a `~` na `~0`. Generator zakładek przywraca te znaki na podstawie dodatkowej kolumny `FolderEncoding`.
+
 Konwerter odczytuje `ADD_DATE` jako sekundy Unix i zapisuje znacznik czasu UTC, jeśli jest dostępny. Brakujące daty pozostają puste. Przed tytułami i ścieżkami mogącymi rozpoczynać formułę arkusza dodawany jest apostrof.
 
 ## Które wpisy są pomijane?

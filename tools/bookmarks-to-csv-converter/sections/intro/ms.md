@@ -8,6 +8,8 @@ Lepaskan fail HTML UTF-8 di sini, semak pratonton dan muat turun CSV. Buka dalam
 
 Setiap penanda halaman web menjadi satu baris mengikut urutan asal. Pengepala ialah `URL`, `Title`, `Folder` dan `AddedUTC`. Contohnya folder Standards dalam Work mempunyai laluan `Work/Standards`. Pautan peringkat teratas mempunyai folder kosong. Alamat berulang kekal walaupun tajuknya sama.
 
+Dalam nama folder, `/` digantikan dengan `~1` dan `~` dengan `~0`. Penjana HTML tandabuku menggunakan lajur tambahan `FolderEncoding` untuk memulihkan aksara asal.
+
 Penukar membaca `ADD_DATE` sebagai saat Unix dan menulis cap masa UTC apabila tersedia. Tarikh yang tiada dibiarkan kosong. Tajuk dan laluan yang boleh bermula dengan formula hamparan ditambah apostrof di hadapan.
 
 ## Entri yang manakah dilangkau?

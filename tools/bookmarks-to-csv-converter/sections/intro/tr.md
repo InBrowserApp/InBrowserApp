@@ -8,6 +8,8 @@ UTF-8 HTML dosyasını buraya bırakın, önizlemeyi kontrol edin ve CSV'yi indi
 
 Her web yer imi özgün sırasıyla bir satır alır. Başlıklar `URL`, `Title`, `Folder` ve `AddedUTC` şeklindedir. Örneğin Work içindeki Standards klasöründeki bir yer iminin yolu `Work/Standards` olur. En üst düzey bağlantıların klasörü boştur. Başlıklar aynı olsa bile yinelenen adresler dosyada kalır.
 
+Klasör adlarında `/` yerine `~1`, `~` yerine `~0` yazılır. Yer imi oluşturucu, eklenen `FolderEncoding` sütununu kullanarak özgün karakterleri geri yükler.
+
 Dönüştürücü `ADD_DATE` değerini Unix saniyesi olarak okur ve varsa UTC zaman damgası yazar. Eksik tarihler boş kalır. Elektronik tablo formülü başlatabilecek başlık ve yolların önüne kesme işareti eklenir.
 
 ## Hangi girişler atlanır?

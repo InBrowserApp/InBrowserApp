@@ -8,6 +8,8 @@ Déposez le fichier HTML encodé en UTF-8, vérifiez l’aperçu et télécharge
 
 Chaque favori web occupe une ligne dans l’ordre d’origine. Les colonnes sont `URL`, `Title`, `Folder` et `AddedUTC`. Par exemple, le dossier Standards placé dans Work donne le chemin `Work/Standards`. Pour un favori à la racine, le dossier reste vide. Les adresses en double sont conservées même si les titres sont identiques.
 
+Dans un nom de dossier, `/` devient `~1` et `~` devient `~0`. Le générateur de favoris rétablit ces caractères grâce à la colonne supplémentaire `FolderEncoding`.
+
 La valeur `ADD_DATE` est lue en secondes Unix et convertie en date et heure UTC. Les dates manquantes restent vides. Une apostrophe précède les titres et chemins que le tableur pourrait interpréter comme des formules.
 
 ## Quels éléments sont ignorés ?

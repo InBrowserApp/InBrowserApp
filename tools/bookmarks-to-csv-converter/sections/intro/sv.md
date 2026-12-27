@@ -8,6 +8,8 @@ Släpp UTF-8-HTML-filen här, granska förhandsvisningen och ladda ner CSV-filen
 
 Varje webbokmärke får en rad i ursprunglig ordning. Kolumnrubrikerna är `URL`, `Title`, `Folder` och `AddedUTC`. Ett bokmärke i mappen Standarder inuti Arbete får exempelvis sökvägen `Arbete/Standarder`. Länkar på toppnivå har tom mapp. Upprepade adresser finns kvar även om titlarna är lika.
 
+I mappnamn ersätts `/` med `~1` och `~` med `~0`. Bokmärkesgeneratorn återställer tecknen med hjälp av den extra kolumnen `FolderEncoding`.
+
 Konverteraren läser `ADD_DATE` som Unix-sekunder och skriver en UTC-tidsstämpel när den finns. Saknade datum lämnas tomma. Titlar och sökvägar som kan inleda kalkylbladsformler får en inledande apostrof.
 
 ## Vilka poster hoppas över?

@@ -8,6 +8,8 @@ Drop the UTF-8 HTML file here, check the preview and download the CSV. Open it i
 
 Each web bookmark gets one row in the original order. The headers are `URL`, `Title`, `Folder` and `AddedUTC`. For example, a bookmark in a Standards folder inside Work has the path `Work/Standards`. Top-level links have an empty folder. Repeated addresses stay in the file even if the titles match.
 
+Within a folder name, `/` becomes `~1` and `~` becomes `~0`. The Bookmarks HTML Generator uses the extra `FolderEncoding` column to restore these characters.
+
 The converter reads `ADD_DATE` as Unix seconds and writes a UTC timestamp when available. Missing dates stay blank. Titles and paths that could start spreadsheet formulas get a leading apostrophe.
 
 ## Which entries are skipped?
