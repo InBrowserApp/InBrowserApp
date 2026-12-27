@@ -2,7 +2,7 @@ import { parseDecimalText } from "@workspace/localized-number"
 
 export type Inputs = Record<"minutes" | "seconds" | "package" | "oven", string>
 
-export function clock(seconds: number) {
+function clock(seconds: number) {
   return Math.floor(seconds / 60) + ":" + String(seconds % 60).padStart(2, "0")
 }
 export function calculate(input: Inputs, lang: string) {
