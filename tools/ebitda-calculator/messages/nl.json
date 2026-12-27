@@ -1,0 +1,21 @@
+{
+  "start": "Begin met",
+  "net": "Nettowinst",
+  "ebit": "EBIT",
+  "interest": "Netto rentelasten",
+  "tax": "Winstbelasting",
+  "da": "Afschrijvingen op materiële en immateriële activa",
+  "revenue": "Omzet (optioneel)",
+  "hint": "Gebruik dezelfde periode, valuta en schaal. Vul 0 in voor kosten die niet van toepassing zijn.",
+  "signs": "Vul een verlies, netto rentebaten of belastingvoordeel als negatief bedrag in.",
+  "invalid": "Vul maximaal 15 cijfers in zonder duizendtalscheidingstekens.",
+  "nonnegative": "Vul nul of een positieve kostenpost in.",
+  "positive": "Vul een positieve omzet in of laat het veld leeg.",
+  "margin": "EBITDA-marge",
+  "empty": "Vul de verplichte bedragen in om de berekening te zien.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

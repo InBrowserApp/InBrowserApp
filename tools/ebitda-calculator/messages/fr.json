@@ -1,0 +1,21 @@
+{
+  "start": "Point de départ",
+  "net": "Résultat net",
+  "ebit": "EBIT",
+  "interest": "Charges d’intérêts nettes",
+  "tax": "Charge d’impôt sur les bénéfices",
+  "da": "Dotations aux amortissements des immobilisations corporelles et incorporelles",
+  "revenue": "Chiffre d’affaires (facultatif)",
+  "hint": "Utilisez la même période, la même devise et la même échelle. Saisissez 0 pour toute charge non applicable.",
+  "signs": "Saisissez une perte, des produits d’intérêts nets ou un avantage fiscal en nombre négatif.",
+  "invalid": "Saisissez au maximum 15 chiffres sans séparateur de milliers.",
+  "nonnegative": "Saisissez une charge nulle ou positive.",
+  "positive": "Saisissez un chiffre d’affaires positif ou laissez le champ vide.",
+  "margin": "Marge d’EBITDA",
+  "empty": "Renseignez les montants obligatoires pour voir le calcul.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

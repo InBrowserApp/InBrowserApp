@@ -39470,6 +39470,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ebitda-calculator",
+    language: "ar",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "de",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "en",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "es",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "fr",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "he",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "hi",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "id",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "it",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "ja",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "ko",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "ms",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "nl",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "no",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "pl",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "pt",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "ru",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "sv",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "th",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "tr",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "vi",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "ebitda-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "ebook-text-html-export",
     language: "ar",
   },

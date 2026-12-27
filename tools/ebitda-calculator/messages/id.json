@@ -1,0 +1,21 @@
+{
+  "start": "Mulai dengan",
+  "net": "Laba bersih",
+  "ebit": "EBIT",
+  "interest": "Beban bunga neto",
+  "tax": "Beban pajak penghasilan",
+  "da": "Depresiasi dan amortisasi (D&A)",
+  "revenue": "Pendapatan (opsional)",
+  "hint": "Gunakan periode, mata uang, dan satuan yang sama. Masukkan 0 untuk biaya yang tidak berlaku.",
+  "signs": "Gunakan angka negatif untuk rugi bersih, pendapatan bunga neto, atau manfaat pajak penghasilan.",
+  "invalid": "Masukkan hingga 15 digit tanpa pemisah ribuan.",
+  "nonnegative": "Masukkan biaya nol atau positif.",
+  "positive": "Masukkan pendapatan positif atau biarkan kosong.",
+  "margin": "Margin EBITDA",
+  "empty": "Isi jumlah yang wajib untuk melihat perhitungan.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

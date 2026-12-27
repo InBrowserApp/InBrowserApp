@@ -2148,6 +2148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "e-invoice-viewer",
   },
   {
+    category: "finance",
+    name: "Kalkulator EBITDA",
+    slug: "ebitda-calculator",
+  },
+  {
     category: "ebook",
     name: "Konwerter e-booków na TXT / HTML",
     slug: "ebook-text-html-export",

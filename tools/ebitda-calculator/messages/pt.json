@@ -1,0 +1,21 @@
+{
+  "start": "Começar com",
+  "net": "Resultado líquido",
+  "ebit": "EBIT",
+  "interest": "Gasto líquido com juros",
+  "tax": "Gasto com imposto sobre o rendimento",
+  "da": "Depreciações e amortizações",
+  "revenue": "Receita (opcional)",
+  "hint": "Use o mesmo período, moeda e escala. Introduza 0 para cada gasto que não se aplique.",
+  "signs": "Introduza valores negativos para prejuízo, rendimento líquido de juros ou benefício fiscal.",
+  "invalid": "Introduza até 15 dígitos sem separadores de milhares.",
+  "nonnegative": "Introduza um gasto igual a zero ou positivo.",
+  "positive": "Introduza uma receita positiva ou deixe em branco.",
+  "margin": "Margem EBITDA",
+  "empty": "Preencha os valores obrigatórios para ver o cálculo.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

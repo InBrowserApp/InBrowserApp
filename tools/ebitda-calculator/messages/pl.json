@@ -1,0 +1,21 @@
+{
+  "start": "Punkt wyjścia",
+  "net": "Zysk netto",
+  "ebit": "EBIT",
+  "interest": "Koszty odsetkowe netto",
+  "tax": "Podatek dochodowy",
+  "da": "Amortyzacja (D&A)",
+  "revenue": "Przychody (opcjonalnie)",
+  "hint": "Użyj tego samego okresu, waluty i skali. Wpisz 0 dla kosztu, który nie występuje.",
+  "signs": "Stratę, przychody odsetkowe netto i korzyść podatkową wpisz ze znakiem minus.",
+  "invalid": "Wpisz maksymalnie 15 cyfr bez separatorów tysięcy.",
+  "nonnegative": "Wpisz zero lub dodatnią kwotę kosztu.",
+  "positive": "Wpisz dodatnie przychody lub pozostaw pole puste.",
+  "margin": "Marża EBITDA",
+  "empty": "Wypełnij wymagane pola, aby zobaczyć obliczenie.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

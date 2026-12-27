@@ -1,0 +1,4 @@
+{
+  "name": "EBITDA計算機",
+  "description": "当期純利益またはEBITからEBITDAとEBITDAマージンを計算。純支払利息、法人税、減価償却費の影響を確認できます。"
+}

@@ -1,0 +1,21 @@
+{
+  "start": "Start with",
+  "net": "Net income",
+  "ebit": "EBIT",
+  "interest": "Net interest expense",
+  "tax": "Income tax expense",
+  "da": "Depreciation and amortization (D&A)",
+  "revenue": "Revenue (optional)",
+  "hint": "Use the same period, currency and scale. Enter 0 for any expense that does not apply.",
+  "signs": "Use negative amounts for a loss, net interest income or an income tax benefit.",
+  "invalid": "Enter up to 15 digits without thousands separators.",
+  "nonnegative": "Enter zero or a positive expense.",
+  "positive": "Enter positive revenue or leave it blank.",
+  "margin": "EBITDA margin",
+  "empty": "Fill in the required amounts to see the calculation.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

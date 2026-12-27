@@ -1,0 +1,21 @@
+{
+  "start": "Partir de",
+  "net": "Beneficio neto",
+  "ebit": "EBIT",
+  "interest": "Gasto neto por intereses",
+  "tax": "Gasto por impuesto sobre beneficios",
+  "da": "Depreciación y amortización",
+  "revenue": "Ingresos (opcional)",
+  "hint": "Usa el mismo período, moneda y escala. Introduce 0 para los gastos que no correspondan.",
+  "signs": "Introduce importes negativos para una pérdida, ingresos netos por intereses o un beneficio fiscal.",
+  "invalid": "Introduce hasta 15 dígitos sin separadores de miles.",
+  "nonnegative": "Introduce un gasto igual a cero o positivo.",
+  "positive": "Introduce ingresos positivos o deja el campo vacío.",
+  "margin": "Margen EBITDA",
+  "empty": "Completa los importes obligatorios para ver el cálculo.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Error al copiar"
+}

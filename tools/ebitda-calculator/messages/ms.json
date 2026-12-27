@@ -1,0 +1,21 @@
+{
+  "start": "Mulakan dengan",
+  "net": "Pendapatan bersih",
+  "ebit": "EBIT",
+  "interest": "Perbelanjaan faedah bersih",
+  "tax": "Perbelanjaan cukai pendapatan",
+  "da": "Susut nilai dan pelunasan (D&A)",
+  "revenue": "Hasil (pilihan)",
+  "hint": "Gunakan tempoh, mata wang dan unit yang sama. Masukkan 0 untuk perbelanjaan yang tidak berkenaan.",
+  "signs": "Gunakan nilai negatif untuk kerugian bersih, pendapatan faedah bersih atau manfaat cukai pendapatan.",
+  "invalid": "Masukkan sehingga 15 digit tanpa pemisah ribu.",
+  "nonnegative": "Masukkan perbelanjaan sifar atau positif.",
+  "positive": "Masukkan hasil positif atau biarkan kosong.",
+  "margin": "Margin EBITDA",
+  "empty": "Isi jumlah yang diperlukan untuk melihat pengiraan.",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

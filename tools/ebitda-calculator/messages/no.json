@@ -1,0 +1,21 @@
+{
+  "start": "Start med",
+  "net": "Nettoresultat",
+  "ebit": "EBIT",
+  "interest": "Netto rentekostnad",
+  "tax": "Inntektsskattekostnad",
+  "da": "Avskrivninger på materielle og immaterielle eiendeler",
+  "revenue": "Omsetning (valgfritt)",
+  "hint": "Bruk samme periode, valuta og skala. Skriv 0 for kostnader som ikke gjelder.",
+  "signs": "Skriv negative beløp for tap, netto renteinntekt eller skattefordel.",
+  "invalid": "Skriv inn opptil 15 sifre uten tusenskilletegn.",
+  "nonnegative": "Skriv inn null eller en positiv kostnad.",
+  "positive": "Skriv inn positiv omsetning eller la feltet stå tomt.",
+  "margin": "EBITDA-margin",
+  "empty": "Fyll inn de obligatoriske beløpene for å se beregningen.",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}
