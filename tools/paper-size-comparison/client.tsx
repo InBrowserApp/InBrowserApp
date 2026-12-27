@@ -176,7 +176,7 @@ export default function PaperSizeComparison({
           page={preview ? scaled : sizes[original]}
           target={sizes[target]}
         />
-        <div className="grid grid-cols-2 gap-2">
+        <div className="grid grid-cols-1 gap-2 min-[360px]:grid-cols-2">
           {[false, true].map((mode) => (
             <Button
               key={String(mode)}
