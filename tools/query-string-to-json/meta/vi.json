@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển chuỗi truy vấn sang JSON",
+  "description": "Chuyển tham số truy vấn URL sang JSON và chuyển JSON trở lại chuỗi truy vấn. Giải mã dấu cách và Unicode, giữ các khóa lặp dưới dạng mảng và sao chép kết quả."
+}

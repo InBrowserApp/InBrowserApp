@@ -142061,6 +142061,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "query-string-to-json",
+    category: "web",
+    secondaryCategories: ["json"],
+    icon: "braces",
+    tags: [
+      "query string to JSON",
+      "JSON to query string",
+      "URL parameters",
+      "query params",
+      "URLSearchParams",
+      "form data",
+      "application/x-www-form-urlencoded",
+      "URL to JSON",
+    ],
+    locales: {
+      ar: {
+        name: "محول سلسلة الاستعلام إلى JSON",
+        description:
+          "حوّل معلمات استعلام URL إلى JSON والعكس. فك ترميز المسافات وUnicode، واحتفظ بالمفاتيح المتكررة كمصفوفات وانسخ النتيجة.",
+      },
+      de: {
+        name: "Query-String in JSON umwandeln",
+        description:
+          "URL-Parameter in JSON umwandeln und umgekehrt. Leerzeichen und Unicode dekodieren, Werte gleicher Schlüssel als Arrays behalten und das Ergebnis kopieren.",
+      },
+      en: {
+        name: "Query String to JSON Converter",
+        description:
+          "Turn URL query parameters into JSON and convert JSON back to a query string. Decode spaces and Unicode, keep repeated keys as arrays and copy the result.",
+      },
+      es: {
+        name: "Conversor de cadena de consulta a JSON",
+        description:
+          "Convierte parámetros de URL a JSON y viceversa. Decodifica espacios y caracteres Unicode y agrupa los valores de cada clave repetida en un array.",
+      },
+      fr: {
+        name: "Convertisseur de chaîne de requête en JSON",
+        description:
+          "Convertissez les paramètres d’URL en JSON et inversement. Décodez les espaces et les caractères Unicode et regroupez les valeurs de même clé en tableaux.",
+      },
+      he: {
+        name: "ממיר מחרוזת שאילתה ל־JSON",
+        description:
+          "המרת פרמטרים של שאילתת URL ל־JSON ובחזרה. פענוח רווחים ו־Unicode, שמירת מפתחות חוזרים כמערכים והעתקת התוצאה.",
+      },
+      hi: {
+        name: "क्वेरी स्ट्रिंग से JSON कन्वर्टर",
+        description:
+          "URL क्वेरी पैरामीटर को JSON में और JSON को वापस क्वेरी स्ट्रिंग में बदलें। स्पेस और Unicode डिकोड करें, दोहराई गई कुंजियों को ऐरे में रखें और परिणाम कॉपी करें।",
+      },
+      id: {
+        name: "Konverter String Kueri ke JSON",
+        description:
+          "Ubah parameter kueri URL ke JSON atau sebaliknya. Dekode spasi dan Unicode, kelompokkan nilai dengan kunci yang sama dalam array, lalu salin hasilnya.",
+      },
+      it: {
+        name: "Convertitore da query string a JSON",
+        description:
+          "Converti i parametri di query URL in JSON e JSON in una query string. Decodifica spazi e Unicode, conserva le chiavi ripetute come array e copia il risultato.",
+      },
+      ja: {
+        name: "クエリ文字列から JSON への変換",
+        description:
+          "URL のクエリパラメーターを JSON に変換し、JSON をクエリ文字列に戻します。空白と Unicode をデコードし、重複キーを配列として保持して結果をコピーできます。",
+      },
+      ko: {
+        name: "쿼리 문자열 JSON 변환기",
+        description:
+          "URL 쿼리 매개변수를 JSON으로 바꾸고 JSON을 쿼리 문자열로 다시 변환합니다. 공백과 Unicode를 디코딩하고 반복된 키를 배열로 유지한 뒤 결과를 복사합니다.",
+      },
+      ms: {
+        name: "Penukar Rentetan Pertanyaan kepada JSON",
+        description:
+          "Tukar parameter URL kepada JSON dan sebaliknya. Nyahkod ruang dan Unicode, kumpulkan nilai bagi kunci berulang dalam tatasusunan dan salin hasilnya.",
+      },
+      nl: {
+        name: "Querystring naar JSON omzetten",
+        description:
+          "Zet URL-parameters om naar JSON en omgekeerd. Decodeer spaties en Unicode en groepeer waarden met dezelfde sleutel in een array.",
+      },
+      no: {
+        name: "Konverter spørringsstreng til JSON",
+        description:
+          "Konverter URL-parametere til JSON og omvendt. Dekod mellomrom og Unicode, samle verdier med samme nøkkel i en liste og kopier resultatet.",
+      },
+      pl: {
+        name: "Konwerter ciągu zapytania na JSON",
+        description:
+          "Zamieniaj parametry zapytania URL na JSON i z powrotem. Dekoduj spacje i Unicode, zachowuj powtarzające się klucze jako tablice i kopiuj wynik.",
+      },
+      pt: {
+        name: "Conversor de string de consulta para JSON",
+        description:
+          "Converta parâmetros de URL em JSON e vice-versa. Decodifique espaços e caracteres Unicode e agrupe os valores de chaves repetidas em arrays.",
+      },
+      ru: {
+        name: "Конвертер строки запроса в JSON",
+        description:
+          "Преобразуйте параметры запроса URL в JSON и обратно. Декодируйте пробелы и Unicode, сохраняйте повторяющиеся ключи как массивы и копируйте результат.",
+      },
+      sv: {
+        name: "Konvertera frågesträng till JSON",
+        description:
+          "Konvertera URL-parametrar till JSON och tvärtom. Avkoda mellanslag och Unicode, samla värden med samma nyckel i en array och kopiera resultatet.",
+      },
+      th: {
+        name: "ตัวแปลงสตริงการสืบค้นเป็น JSON",
+        description:
+          "แปลงพารามิเตอร์การสืบค้นใน URL เป็น JSON และแปลง JSON กลับเป็นสตริงการสืบค้น ถอดรหัสช่องว่างและ Unicode เก็บคีย์ซ้ำเป็นอาร์เรย์และคัดลอกผลลัพธ์",
+      },
+      tr: {
+        name: "Sorgu Dizesinden JSON’a Dönüştürücü",
+        description:
+          "URL parametrelerini JSON’a, JSON’ı sorgu dizesine dönüştürün. Aynı anahtarın değerlerini dizide toplayın, boşlukları ve Unicode karakterleri çözün.",
+      },
+      vi: {
+        name: "Chuyển chuỗi truy vấn sang JSON",
+        description:
+          "Chuyển tham số truy vấn URL sang JSON và chuyển JSON trở lại chuỗi truy vấn. Giải mã dấu cách và Unicode, giữ các khóa lặp dưới dạng mảng và sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "URL 参数与 JSON 互转",
+        description:
+          "将 URL 查询参数转换为 JSON，也可将 JSON 转回查询字符串。解码空格和 Unicode，将重复键保留为数组并复制结果。",
+      },
+      "zh-TW": {
+        name: "URL 參數與 JSON 互轉",
+        description:
+          "將 URL 查詢參數轉換為 JSON，也能將 JSON 轉回查詢字串。解碼空格和 Unicode，將重複的鍵保留為陣列並複製結果。",
+      },
+    },
+  },
+  {
     slug: "quilt-backing-calculator",
     category: "math",
     icon: "scissors",

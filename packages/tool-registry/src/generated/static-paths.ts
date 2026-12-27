@@ -100282,6 +100282,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "query-string-to-json",
+    language: "ar",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "de",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "en",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "es",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "fr",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "he",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "hi",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "id",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "it",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "ja",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "ko",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "ms",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "nl",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "no",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "pl",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "pt",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "ru",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "sv",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "th",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "tr",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "vi",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "zh-CN",
+  },
+  {
+    slug: "query-string-to-json",
+    language: "zh-TW",
+  },
+  {
     slug: "quilt-backing-calculator",
     language: "ar",
   },

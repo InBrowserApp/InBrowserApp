@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter ciągu zapytania na JSON",
+  "description": "Zamieniaj parametry zapytania URL na JSON i z powrotem. Dekoduj spacje i Unicode, zachowuj powtarzające się klucze jako tablice i kopiuj wynik."
+}

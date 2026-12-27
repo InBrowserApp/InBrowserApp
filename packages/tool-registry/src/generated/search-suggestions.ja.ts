@@ -5453,6 +5453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quadratic-equation-solver",
   },
   {
+    category: "web",
+    name: "クエリ文字列から JSON への変換",
+    slug: "query-string-to-json",
+  },
+  {
     category: "math",
     name: "キルトの裏布用尺計算ツール",
     slug: "quilt-backing-calculator",

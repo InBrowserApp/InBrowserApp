@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera frågesträng till JSON",
+  "description": "Konvertera URL-parametrar till JSON och tvärtom. Avkoda mellanslag och Unicode, samla värden med samma nyckel i en array och kopiera resultatet."
+}

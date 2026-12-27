@@ -1,0 +1,22 @@
+{
+  "query": "Ciąg zapytania",
+  "json": "JSON",
+  "swap": "Zmień kierunek",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "paste": "Wklej ciąg zapytania lub pełny adres URL",
+  "object": "Wklej obiekt JSON",
+  "empty": "Tutaj pojawi się wynik.",
+  "hint": "Powtarzające się klucze tworzą tablice. Wartości pozostają ciągami znaków.",
+  "reverseHint": "Użyj płaskiego obiektu. Tablice tworzą powtarzające się klucze.",
+  "noQuery": "Nie znaleziono parametrów. Wpisz zapytanie, np. name=Ana, lub adres URL z ciągiem zapytania.",
+  "invalidURL": "Sprawdź adres URL lub wklej sam ciąg zapytania.",
+  "encoding": "Sprawdź kodowanie procentowe i UTF-8. Dosłowny znak % zapisz jako %25.",
+  "invalidJson": "Sprawdź składnię JSON. Użyj podwójnych cudzysłowów i unikalnych kluczy.",
+  "shape": "Użyj niepustego obiektu zawierającego ciągi znaków, liczby, wartości logiczne lub niepuste tablice tych wartości.",
+  "switch": "To wygląda na JSON. Zmień kierunek, aby przekształcić go w ciąg zapytania.",
+  "large": "Skróć dane wejściowe. Każda strona jest ograniczona do 100 000 jednostek kodowych UTF-16."
+}

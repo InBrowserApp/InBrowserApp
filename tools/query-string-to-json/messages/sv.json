@@ -1,0 +1,22 @@
+{
+  "query": "Frågesträng",
+  "json": "JSON",
+  "swap": "Byt riktning",
+  "example": "Läs in exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "paste": "Klistra in en frågesträng eller en fullständig URL",
+  "object": "Klistra in ett JSON-objekt",
+  "empty": "Resultatet visas här.",
+  "hint": "Upprepade nycklar blir arrayer. Värden förblir strängar.",
+  "reverseHint": "Använd ett platt objekt. Arrayer ger upprepade nycklar.",
+  "noQuery": "Inga parametrar hittades. Ange en fråga som name=Ana eller en URL med en frågesträng.",
+  "invalidURL": "Kontrollera URL:en eller klistra in bara frågesträngen.",
+  "encoding": "Kontrollera procentkodningen och UTF-8-kodningen. Skriv ett bokstavligt % som %25.",
+  "invalidJson": "Kontrollera JSON-syntaxen. Använd dubbla citattecken och unika nycklar.",
+  "shape": "Använd ett icke-tomt objekt med strängar, tal, booleska värden eller icke-tomma arrayer med sådana värden.",
+  "switch": "Det här ser ut som JSON. Byt riktning för att konvertera det till en frågesträng.",
+  "large": "Korta ned indata. Varje sida är begränsad till 100 000 UTF-16-kodenheter."
+}

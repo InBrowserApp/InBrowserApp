@@ -5453,6 +5453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quadratic-equation-solver",
   },
   {
+    category: "web",
+    name: "쿼리 문자열 JSON 변환기",
+    slug: "query-string-to-json",
+  },
+  {
     category: "math",
     name: "퀼트 뒷감 소요량 계산기",
     slug: "quilt-backing-calculator",

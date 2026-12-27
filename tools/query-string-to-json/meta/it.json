@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da query string a JSON",
+  "description": "Converti i parametri di query URL in JSON e JSON in una query string. Decodifica spazi e Unicode, conserva le chiavi ripetute come array e copia il risultato."
+}

@@ -1,0 +1,22 @@
+{
+  "query": "String kueri",
+  "json": "JSON",
+  "swap": "Ubah arah",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "copy": "Salin",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "paste": "Tempel string kueri atau URL lengkap",
+  "object": "Tempel objek JSON",
+  "empty": "Hasil akan muncul di sini.",
+  "hint": "Kunci berulang menjadi array. Nilai tetap berupa string.",
+  "reverseHint": "Gunakan objek datar. Array menghasilkan kunci berulang.",
+  "noQuery": "Parameter tidak ditemukan. Masukkan kueri seperti name=Ana atau URL dengan string kueri.",
+  "invalidURL": "Periksa URL atau tempel hanya string kuerinya.",
+  "encoding": "Periksa escape persen dan pengodean UTF-8. Tulis tanda % literal sebagai %25.",
+  "invalidJson": "Periksa sintaks JSON. Gunakan tanda kutip ganda dan kunci yang unik.",
+  "shape": "Gunakan objek tidak kosong dengan nilai berupa string, angka, boolean, atau array tidak kosong berisi nilai tersebut.",
+  "switch": "Ini tampaknya JSON. Ubah arah untuk mengonversinya menjadi string kueri.",
+  "large": "Persingkat input. Setiap sisi dibatasi hingga 100.000 unit kode UTF-16."
+}

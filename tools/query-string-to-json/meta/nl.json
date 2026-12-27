@@ -1,0 +1,4 @@
+{
+  "name": "Querystring naar JSON omzetten",
+  "description": "Zet URL-parameters om naar JSON en omgekeerd. Decodeer spaties en Unicode en groepeer waarden met dezelfde sleutel in een array."
+}

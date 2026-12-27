@@ -1,0 +1,22 @@
+{
+  "query": "Chuỗi truy vấn",
+  "json": "JSON",
+  "swap": "Đổi chiều",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "paste": "Dán chuỗi truy vấn hoặc URL đầy đủ",
+  "object": "Dán đối tượng JSON",
+  "empty": "Kết quả sẽ xuất hiện ở đây.",
+  "hint": "Khóa lặp trở thành mảng. Giá trị vẫn là chuỗi.",
+  "reverseHint": "Dùng đối tượng phẳng. Mảng tạo ra các khóa lặp.",
+  "noQuery": "Không tìm thấy tham số. Nhập truy vấn như name=Ana hoặc URL có chuỗi truy vấn.",
+  "invalidURL": "Kiểm tra URL hoặc chỉ dán chuỗi truy vấn.",
+  "encoding": "Kiểm tra mã hóa phần trăm và UTF-8. Viết dấu % nguyên văn thành %25.",
+  "invalidJson": "Kiểm tra cú pháp JSON. Dùng dấu ngoặc kép và các khóa không trùng nhau.",
+  "shape": "Dùng đối tượng không rỗng với giá trị là chuỗi, số, boolean hoặc mảng không rỗng chứa các giá trị đó.",
+  "switch": "Đây có vẻ là JSON. Đổi chiều để chuyển sang chuỗi truy vấn.",
+  "large": "Rút ngắn dữ liệu nhập. Mỗi bên giới hạn 100.000 đơn vị mã UTF-16."
+}

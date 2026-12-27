@@ -1,0 +1,4 @@
+{
+  "name": "URL 參數與 JSON 互轉",
+  "description": "將 URL 查詢參數轉換為 JSON，也能將 JSON 轉回查詢字串。解碼空格和 Unicode，將重複的鍵保留為陣列並複製結果。"
+}

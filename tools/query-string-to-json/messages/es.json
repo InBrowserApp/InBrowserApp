@@ -1,0 +1,22 @@
+{
+  "query": "Cadena de consulta",
+  "json": "JSON",
+  "swap": "Invertir",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Error al copiar",
+  "paste": "Pega una cadena de consulta o una URL completa",
+  "object": "Pega un objeto JSON",
+  "empty": "El resultado aparecerá aquí.",
+  "hint": "Las claves repetidas se convierten en matrices. Los valores siguen siendo cadenas.",
+  "reverseHint": "Usa un objeto plano. Las matrices generan claves repetidas.",
+  "noQuery": "No se encontraron parámetros. Introduce una consulta como name=Ana o una URL con una cadena de consulta.",
+  "invalidURL": "Comprueba la URL o pega solo la cadena de consulta.",
+  "encoding": "Comprueba las secuencias de escape porcentuales y la codificación UTF-8. Escribe un % literal como %25.",
+  "invalidJson": "Comprueba la sintaxis JSON. Usa comillas dobles y claves únicas.",
+  "shape": "Usa un objeto no vacío con cadenas, números, booleanos o matrices no vacías de esos valores.",
+  "switch": "Esto parece JSON. Invierte la dirección para convertirlo en una cadena de consulta.",
+  "large": "Acorta la entrada. Cada lado está limitado a 100.000 unidades de código UTF-16."
+}

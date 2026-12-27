@@ -1,0 +1,22 @@
+{
+  "query": "String de consulta",
+  "json": "JSON",
+  "swap": "Inverter",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "paste": "Cole uma string de consulta ou uma URL completa",
+  "object": "Cole um objeto JSON",
+  "empty": "O resultado aparecerá aqui.",
+  "hint": "Chaves repetidas tornam-se arrays. Os valores continuam como strings.",
+  "reverseHint": "Use um objeto plano. Arrays produzem chaves repetidas.",
+  "noQuery": "Nenhum parâmetro encontrado. Digite uma consulta como name=Ana ou uma URL com uma string de consulta.",
+  "invalidURL": "Verifique a URL ou cole apenas a string de consulta.",
+  "encoding": "Verifique as sequências de escape percentuais e a codificação UTF-8. Escreva um % literal como %25.",
+  "invalidJson": "Verifique a sintaxe JSON. Use aspas duplas e chaves únicas.",
+  "shape": "Use um objeto não vazio com strings, números, booleanos ou arrays não vazios desses valores.",
+  "switch": "Isto parece ser JSON. Inverta a direção para convertê-lo em uma string de consulta.",
+  "large": "Encurte a entrada. Cada lado é limitado a 100.000 unidades de código UTF-16."
+}

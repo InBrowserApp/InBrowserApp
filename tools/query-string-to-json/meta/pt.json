@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de string de consulta para JSON",
+  "description": "Converta parâmetros de URL em JSON e vice-versa. Decodifique espaços e caracteres Unicode e agrupe os valores de chaves repetidas em arrays."
+}

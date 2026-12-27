@@ -1,0 +1,4 @@
+{
+  "name": "Konverter String Kueri ke JSON",
+  "description": "Ubah parameter kueri URL ke JSON atau sebaliknya. Dekode spasi dan Unicode, kelompokkan nilai dengan kunci yang sama dalam array, lalu salin hasilnya."
+}

@@ -1,0 +1,22 @@
+{
+  "query": "Query string",
+  "json": "JSON",
+  "swap": "Swap",
+  "example": "Load example",
+  "clear": "Clear",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "paste": "Paste a query string or a full URL",
+  "object": "Paste a JSON object",
+  "empty": "The result will appear here.",
+  "hint": "Repeated keys become arrays. Values stay as strings.",
+  "reverseHint": "Use a flat object. Arrays produce repeated keys.",
+  "noQuery": "No parameters found. Enter a query such as name=Ana or a URL with a query string.",
+  "invalidURL": "Check the URL or paste just the query string.",
+  "encoding": "Check the percent escapes and UTF-8 encoding. Write a literal % as %25.",
+  "invalidJson": "Check the JSON syntax. Use double quotes and unique keys.",
+  "shape": "Use a nonempty object with strings, numbers, booleans or nonempty arrays of those values.",
+  "switch": "This looks like JSON. Swap to convert it to a query string.",
+  "large": "Shorten the input. Each side is limited to 100,000 UTF-16 code units."
+}

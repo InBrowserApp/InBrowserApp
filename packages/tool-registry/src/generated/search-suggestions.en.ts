@@ -5453,6 +5453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quadratic-equation-solver",
   },
   {
+    category: "web",
+    name: "Query String to JSON Converter",
+    slug: "query-string-to-json",
+  },
+  {
     category: "math",
     name: "Quilt Backing Calculator",
     slug: "quilt-backing-calculator",
