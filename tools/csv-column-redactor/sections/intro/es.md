@@ -9,7 +9,7 @@ Abre un archivo UTF-8 o pega celdas de una hoja de cálculo. La primera fila deb
 
 ## Compartir una muestra sin nombres de clientes
 
-Supongamos que la primera columna contiene `Mina`, `Leo` y `Mina` en tres pedidos. Sustituye esa columna por identificadores para obtener `ID-1-1`, `ID-1-2` y `ID-1-1`. Elimina la columna de correo y conserva los importes. Quien reciba la tabla puede agrupar el primer y el tercer pedido sin ver el nombre del cliente.
+Supongamos que la primera columna contiene `Mina`, `Leo` y `Mina` en tres pedidos. Sustituye esa columna por identificadores para obtener `ID-1-1`, `ID-1-2` y `ID-1-1`. Elimina la columna de correo y conserva los números de pedido. Quien reciba la tabla puede agrupar el primer y el tercer pedido sin ver el nombre del cliente.
 
 Los identificadores se asignan por separado en cada columna según el orden de aparición. Pueden cambiar si reordenas las filas. No los uses para relacionar clientes entre distintas exportaciones.
 

@@ -9,7 +9,7 @@ Buka berkas UTF-8 atau tempel sel dari spreadsheet. Baris pertama harus berisi n
 
 ## Bagikan contoh tanpa nama pelanggan
 
-Misalkan kolom pertama berisi `Mina`, `Leo`, dan `Mina` untuk tiga pesanan. Ganti kolom itu dengan ID untuk mendapatkan `ID-1-1`, `ID-1-2`, dan `ID-1-1`. Hapus kolom email dan pertahankan jumlah pesanan. Penerima dapat mengelompokkan pesanan pertama dan ketiga tanpa melihat nama pelanggan.
+Misalkan kolom pertama berisi `Mina`, `Leo`, dan `Mina` untuk tiga pesanan. Ganti kolom itu dengan ID untuk mendapatkan `ID-1-1`, `ID-1-2`, dan `ID-1-1`. Hapus kolom email dan pertahankan nomor pesanan. Penerima dapat mengelompokkan pesanan pertama dan ketiga tanpa melihat nama pelanggan.
 
 ID diberikan secara terpisah untuk setiap kolom menurut urutan kemunculan pertama. ID dapat berubah jika urutan baris diubah. Jangan gunakan ID untuk mencocokkan pelanggan di antara hasil ekspor yang berbeda.
 

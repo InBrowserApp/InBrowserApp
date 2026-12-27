@@ -32,9 +32,10 @@
   "mask": "Maskele",
   "remove": "Kaldır",
   "alias": "Kimliklerle değiştir",
-  "hint": "Her hassas sütun için bir işlem seçin. Diğer sütunlar ve başlıklar görünür kalır.",
+  "hint": "Her sütunun nasıl işleneceğini seçin. Sütunu kaldırmadığınız sürece ilk satır başlık olarak görünür.",
   "privacy": "Paylaşmadan önce çıktıyı kontrol edin. Tekrarlanan kimlikler ve kalan ayrıntılar bir kişinin kimliğini ortaya çıkarabilir.",
   "none": "Dışa aktarmak için en az bir değeri değiştirin veya bir sütunu kaldırın.",
   "allRemoved": "Çıktıda en az bir sütun bırakın.",
-  "rows": "Çıktı satırları"
+  "rows": "Çıktı satırları",
+  "exportCollision": "Formüllerin çalışmasını önlemek için kesme işareti eklendiğinde bazı sütun adları aynı oluyor. Çakışan sütunları yeniden adlandırın."
 }

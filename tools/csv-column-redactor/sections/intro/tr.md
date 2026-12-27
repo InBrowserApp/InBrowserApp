@@ -9,7 +9,7 @@ Bir UTF-8 dosyası açın veya bir elektronik tablodan hücreleri yapıştırın
 
 ## Müşteri adları olmadan bir örnek paylaşın
 
-İlk sütunda üç sipariş için `Mina`, `Leo` ve `Mina` bulunduğunu varsayın. Bu sütunu kimliklerle değiştirerek `ID-1-1`, `ID-1-2` ve `ID-1-1` elde edin. E-posta sütununu kaldırın ve sipariş tutarlarını koruyun. Alıcı müşterinin adını görmeden birinci ve üçüncü siparişleri gruplayabilir.
+İlk sütunda üç sipariş için `Mina`, `Leo` ve `Mina` bulunduğunu varsayın. Bu sütunu kimliklerle değiştirerek `ID-1-1`, `ID-1-2` ve `ID-1-1` elde edin. E-posta sütununu kaldırın ve sipariş numaralarını koruyun. Alıcı müşterinin adını görmeden birinci ve üçüncü siparişleri gruplayabilir.
 
 Kimlikler her sütun için ayrı ayrı ilk görünme sırasına göre atanır. Satırların sırasını değiştirince kimlikler değişebilir. Farklı dışa aktarımlardaki müşterileri eşleştirmek için bunları kullanmayın.
 

@@ -9,7 +9,7 @@ Open een UTF-8-bestand of plak cellen uit een spreadsheet. De eerste rij moet un
 
 ## Een voorbeeld zonder klantnamen delen
 
-Stel dat de eerste kolom `Mina`, `Leo` en `Mina` bevat voor drie bestellingen. Vervang die kolom door ID’s om `ID-1-1`, `ID-1-2` en `ID-1-1` te krijgen. Verwijder de e-mailkolom en behoud de bestelbedragen. De ontvanger kan de eerste en derde bestelling groeperen zonder de klantnaam te zien.
+Stel dat de eerste kolom `Mina`, `Leo` en `Mina` bevat voor drie bestellingen. Vervang die kolom door ID’s om `ID-1-1`, `ID-1-2` en `ID-1-1` te krijgen. Verwijder de e-mailkolom en behoud de bestelnummers. De ontvanger kan de eerste en derde bestelling groeperen zonder de klantnaam te zien.
 
 De ID’s worden per kolom afzonderlijk toegekend in volgorde van eerste voorkomen. Ze kunnen veranderen als je de rijen herschikt. Gebruik ze niet om klanten tussen verschillende exports te koppelen.
 

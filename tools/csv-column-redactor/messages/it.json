@@ -32,9 +32,10 @@
   "mask": "Maschera",
   "remove": "Rimuovi",
   "alias": "Sostituisci con ID",
-  "hint": "Scegli un’azione per ogni colonna sensibile. Le altre colonne e le intestazioni restano visibili.",
+  "hint": "Scegli come trattare ogni colonna. La prima riga resta visibile come intestazione, a meno che non rimuovi la colonna.",
   "privacy": "Controlla il risultato prima di condividerlo. ID ripetuti e dettagli conservati possono ancora identificare una persona.",
   "none": "Modifica almeno un valore o rimuovi una colonna per esportare.",
   "allRemoved": "Mantieni almeno una colonna nel risultato.",
-  "rows": "Righe risultanti"
+  "rows": "Righe risultanti",
+  "exportCollision": "Dopo l’aggiunta degli apostrofi per impedire l’esecuzione di formule, alcuni nomi di colonna coincidono. Rinomina le colonne interessate."
 }

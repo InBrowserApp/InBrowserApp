@@ -32,9 +32,10 @@
   "mask": "Mask",
   "remove": "Remove",
   "alias": "Replace with IDs",
-  "hint": "Choose an action for each sensitive column. Other columns and headers stay visible.",
+  "hint": "Choose how to handle each column. Row one stays visible as headers unless you remove the column.",
   "privacy": "Review the output before sharing. Repeated IDs and remaining details may still identify someone.",
   "none": "Change at least one value or remove a column to export.",
   "allRemoved": "Keep at least one column in the output.",
-  "rows": "Output rows"
+  "rows": "Output rows",
+  "exportCollision": "Some column names collide after adding apostrophes to prevent formula execution. Rename the conflicting columns."
 }

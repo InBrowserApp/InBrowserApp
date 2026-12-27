@@ -9,7 +9,7 @@ Ouvrez un fichier UTF-8 ou collez des cellules d’un tableur. La première lign
 
 ## Partager un échantillon sans noms de clients
 
-Supposons que la première colonne contienne `Mina`, `Leo` et `Mina` pour trois commandes. Remplacez cette colonne par des identifiants pour obtenir `ID-1-1`, `ID-1-2` et `ID-1-1`. Supprimez la colonne des adresses e-mail et conservez les montants. Le destinataire peut regrouper la première et la troisième commande sans voir le nom du client.
+Supposons que la première colonne contienne `Mina`, `Leo` et `Mina` pour trois commandes. Remplacez cette colonne par des identifiants pour obtenir `ID-1-1`, `ID-1-2` et `ID-1-1`. Supprimez la colonne des adresses e-mail et conservez les numéros de commande. Le destinataire peut regrouper la première et la troisième commande sans voir le nom du client.
 
 Les identifiants sont attribués séparément pour chaque colonne dans l’ordre de première apparition. Ils peuvent changer si vous réordonnez les lignes. Ne les utilisez pas pour rapprocher des clients entre différents exports.
 

@@ -9,7 +9,7 @@ Apri un file UTF-8 o incolla celle da un foglio di calcolo. La prima riga deve c
 
 ## Condividere un campione senza nomi dei clienti
 
-Supponiamo che la prima colonna contenga `Mina`, `Leo` e `Mina` per tre ordini. Sostituisci la colonna con ID per ottenere `ID-1-1`, `ID-1-2` e `ID-1-1`. Rimuovi la colonna email e mantieni gli importi. Chi riceve la tabella può raggruppare il primo e il terzo ordine senza vedere il nome del cliente.
+Supponiamo che la prima colonna contenga `Mina`, `Leo` e `Mina` per tre ordini. Sostituisci la colonna con ID per ottenere `ID-1-1`, `ID-1-2` e `ID-1-1`. Rimuovi la colonna email e mantieni i numeri degli ordini. Chi riceve la tabella può raggruppare il primo e il terzo ordine senza vedere il nome del cliente.
 
 Gli ID sono assegnati separatamente per ogni colonna nell’ordine di prima comparsa. Possono cambiare se riordini le righe. Non usarli per collegare clienti tra esportazioni diverse.
 

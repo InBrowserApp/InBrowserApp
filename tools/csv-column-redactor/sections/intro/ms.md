@@ -9,7 +9,7 @@ Buka fail UTF-8 atau tampal sel daripada hamparan. Baris pertama mesti mengandun
 
 ## Kongsi contoh tanpa nama pelanggan
 
-Katakan lajur pertama menyenaraikan `Mina`, `Leo` dan `Mina` untuk tiga pesanan. Gantikan lajur itu dengan ID untuk mendapat `ID-1-1`, `ID-1-2` dan `ID-1-1`. Buang lajur e-mel dan kekalkan jumlah pesanan. Penerima boleh mengumpulkan pesanan pertama dan ketiga tanpa melihat nama pelanggan.
+Katakan lajur pertama menyenaraikan `Mina`, `Leo` dan `Mina` untuk tiga pesanan. Gantikan lajur itu dengan ID untuk mendapat `ID-1-1`, `ID-1-2` dan `ID-1-1`. Buang lajur e-mel dan kekalkan nombor pesanan. Penerima boleh mengumpulkan pesanan pertama dan ketiga tanpa melihat nama pelanggan.
 
 ID diberikan secara berasingan bagi setiap lajur mengikut urutan kemunculan pertama. ID mungkin berubah apabila baris disusun semula. Jangan gunakannya untuk memadankan pelanggan antara eksport yang berbeza.
 

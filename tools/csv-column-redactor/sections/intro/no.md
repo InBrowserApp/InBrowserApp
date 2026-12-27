@@ -9,7 +9,7 @@
 
 ## Del et eksempel uten kundenavn
 
-Anta at den første kolonnen inneholder `Mina`, `Leo` og `Mina` for tre bestillinger. Erstatt kolonnen med ID-er for å få `ID-1-1`, `ID-1-2` og `ID-1-1`. Fjern e-postkolonnen og behold bestillingsbeløpene. Mottakeren kan gruppere den første og tredje bestillingen uten å se kundens navn.
+Anta at den første kolonnen inneholder `Mina`, `Leo` og `Mina` for tre bestillinger. Erstatt kolonnen med ID-er for å få `ID-1-1`, `ID-1-2` og `ID-1-1`. Fjern e-postkolonnen og behold bestillingsnumrene. Mottakeren kan gruppere den første og tredje bestillingen uten å se kundens navn.
 
 ID-ene tildeles separat for hver kolonne i rekkefølgen verdiene først vises. De kan endres når du endrer rekkefølgen på radene. Ikke bruk dem til å koble kunder mellom ulike eksporter.
 

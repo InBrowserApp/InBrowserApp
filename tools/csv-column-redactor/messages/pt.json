@@ -32,9 +32,10 @@
   "mask": "Mascarar",
   "remove": "Remover",
   "alias": "Substituir por IDs",
-  "hint": "Escolha uma ação para cada coluna sensível. As demais colunas e os cabeçalhos permanecem visíveis.",
+  "hint": "Escolha como tratar cada coluna. A primeira linha permanece visível como cabeçalho, a menos que você remova a coluna.",
   "privacy": "Revise o resultado antes de compartilhar. IDs repetidos e detalhes restantes ainda podem identificar uma pessoa.",
   "none": "Altere pelo menos um valor ou remova uma coluna para exportar.",
   "allRemoved": "Mantenha pelo menos uma coluna no resultado.",
-  "rows": "Linhas de saída"
+  "rows": "Linhas de saída",
+  "exportCollision": "Após adicionar apóstrofos para impedir a execução de fórmulas, alguns nomes de coluna ficam duplicados. Renomeie as colunas em conflito."
 }

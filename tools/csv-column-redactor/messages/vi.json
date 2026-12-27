@@ -32,9 +32,10 @@
   "mask": "Che",
   "remove": "Xóa",
   "alias": "Thay bằng ID",
-  "hint": "Chọn thao tác cho từng cột nhạy cảm. Các cột và tiêu đề khác vẫn hiển thị.",
+  "hint": "Chọn cách xử lý từng cột. Hàng đầu vẫn hiển thị làm tiêu đề trừ khi bạn xóa cột đó.",
   "privacy": "Kiểm tra kết quả trước khi chia sẻ. ID lặp lại và thông tin còn lại vẫn có thể giúp nhận diện một người.",
   "none": "Thay đổi ít nhất một giá trị hoặc xóa một cột để xuất.",
   "allRemoved": "Giữ ít nhất một cột trong kết quả.",
-  "rows": "Số hàng kết quả"
+  "rows": "Số hàng kết quả",
+  "exportCollision": "Sau khi thêm dấu nháy đơn để ngăn công thức chạy, một số tên cột bị trùng. Hãy đổi tên các cột trùng nhau."
 }

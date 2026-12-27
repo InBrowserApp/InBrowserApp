@@ -32,9 +32,10 @@
   "mask": "Masker",
   "remove": "Fjern",
   "alias": "Erstatt med ID-er",
-  "hint": "Velg en handling for hver sensitive kolonne. Andre kolonner og overskrifter forblir synlige.",
+  "hint": "Velg hvordan hver kolonne skal behandles. Første rad forblir synlig som overskrifter med mindre du fjerner kolonnen.",
   "privacy": "Kontroller resultatet før du deler det. Gjentatte ID-er og gjenværende detaljer kan fortsatt identifisere noen.",
   "none": "Endre minst én verdi eller fjern en kolonne for å eksportere.",
   "allRemoved": "Behold minst én kolonne i resultatet.",
-  "rows": "Utdatarekker"
+  "rows": "Utdatarekker",
+  "exportCollision": "Når apostrofer legges til for å hindre kjøring av formler, blir noen kolonnenavn like. Gi de aktuelle kolonnene nye navn."
 }

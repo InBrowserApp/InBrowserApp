@@ -9,7 +9,7 @@ Abra um arquivo UTF-8 ou cole células de uma planilha. A primeira linha deve co
 
 ## Compartilhar uma amostra sem nomes de clientes
 
-Suponha que a primeira coluna contenha `Mina`, `Leo` e `Mina` em três pedidos. Substitua a coluna por IDs para obter `ID-1-1`, `ID-1-2` e `ID-1-1`. Remova a coluna de e-mail e mantenha os valores dos pedidos. Quem receber a tabela poderá agrupar o primeiro e o terceiro pedido sem ver o nome do cliente.
+Suponha que a primeira coluna contenha `Mina`, `Leo` e `Mina` em três pedidos. Substitua a coluna por IDs para obter `ID-1-1`, `ID-1-2` e `ID-1-1`. Remova a coluna de e-mail e mantenha os números dos pedidos. Quem receber a tabela poderá agrupar o primeiro e o terceiro pedido sem ver o nome do cliente.
 
 Os IDs são atribuídos separadamente em cada coluna por ordem de primeira ocorrência. Eles podem mudar quando as linhas são reordenadas. Não os use para relacionar clientes entre exportações diferentes.
 

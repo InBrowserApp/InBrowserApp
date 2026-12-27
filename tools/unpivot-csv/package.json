@@ -7,6 +7,7 @@
     "./manifest": "./manifest.ts",
     "./page": "./index.astro",
     "./results": "./results.tsx",
+    "./style": "./style.ts",
     "./table": "./core/unpivot.ts"
   },
   "dependencies": {

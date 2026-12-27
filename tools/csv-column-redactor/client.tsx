@@ -1,5 +1,5 @@
-import { actions, panel, select } from "./style"
-import { useCallback, useState, useMemo, useId } from "react"
+import { actions, panel, select } from "@tool/unpivot-csv/style"
+import { useCallback, useState, useId } from "react"
 import {
   ToolOpenTextFile,
   useTextFileImport,
@@ -22,6 +22,12 @@ async function decode(file: File) {
   if (!text.trim() || text.includes("\0")) throw new Error("invalid")
   return text
 }
+function sheet(source: string, delimiter = "", filename = "") {
+  const parsed = read(source, delimiter)
+  const names = parsed?.records && headers(parsed.records)
+  return { source, filename, delimiter, parsed, names }
+}
+
 export default function CsvColumnRedactor({
   messages: m,
   lang,
@@ -30,11 +36,11 @@ export default function CsvColumnRedactor({
   lang: string
 }) {
   const id = useId()
-  const [filename, setFilename] = useState("")
-  const [source, setSource] = useState("")
-  const [delimiter, setDelimiter] = useState("")
+  const [current, setCurrent] = useState(() => sheet(""))
+  const [pending, setPending] = useState<ReturnType<typeof sheet>>()
+  const { filename, source, delimiter, parsed, names } = pending ?? current
   const hydrate = useCallback((node: HTMLTextAreaElement | null) => {
-    if (node?.value) setSource(node.value)
+    if (node?.value) setCurrent(sheet(node.value))
   }, [])
   const [rules, setRules] = useState<Rules>({})
   const example = [
@@ -49,13 +55,18 @@ export default function CsvColumnRedactor({
   const [fileError, setFileError] = useState("")
   const [reading, setReading] = useState(false)
   const task = useTextFileImport(decode)
-  function edit(value: string, name = "") {
-    setRules({})
-    setFilename(name)
+  function edit(next: ReturnType<typeof sheet>, actions: Rules = {}) {
     task.cancel()
-    setSource(value)
     setReading(false)
     setFileError("")
+    // Keep the active table and its rules until a replacement parses correctly.
+    if (next.filename && current.names && !next.names) {
+      setPending(next)
+      return
+    }
+    setPending(undefined)
+    setCurrent(next)
+    setRules(actions)
   }
   function open(file: File) {
     task.cancel()
@@ -69,8 +80,7 @@ export default function CsvColumnRedactor({
     void task.read(
       file,
       (text) => {
-        edit(text, file.name)
-        setDelimiter(/\.tsv$/i.test(file.name) ? "\t" : "")
+        edit(sheet(text, /\.tsv$/i.test(file.name) ? "\t" : "", file.name))
       },
       () => {
         setReading(false)
@@ -78,15 +88,7 @@ export default function CsvColumnRedactor({
       }
     )
   }
-  const parsed = useMemo(
-    () =>
-      source.includes("\0")
-        ? { error: "invalid" as const }
-        : read(source, delimiter),
-    [source, delimiter]
-  )
   const data = parsed?.records
-  const names = data && headers(data)
   const error = parsed?.error
     ? parsed.error === "uneven"
       ? m.uneven.replace("{n}", parsed.row.toLocaleString(lang))
@@ -99,7 +101,7 @@ export default function CsvColumnRedactor({
     ([, v]) => v === parsed?.format?.delimiter
   )?.[0] as keyof typeof separators | undefined
   const ready = names && !reading && !fileError
-  const output = ready ? redact(data, rules) : undefined
+  const output = ready && data ? redact(data, rules) : undefined
   return (
     <div
       className={
@@ -123,9 +125,8 @@ export default function CsvColumnRedactor({
               variant="ghost"
               size="sm"
               onClick={() => {
-                edit(clear ? "" : example)
-                if (!clear) setRules({ 0: "alias", 1: "remove" })
-                setDelimiter("")
+                if (clear) edit(sheet(""))
+                else edit(sheet(example), { 0: "alias", 1: "remove" })
               }}
             >
               {clear ? <Eraser /> : <Sparkles />}
@@ -151,35 +152,33 @@ export default function CsvColumnRedactor({
             placeholder={m.placeholder}
             className="field-sizing-fixed h-44 font-mono"
             value={source}
-            onChange={(e) => edit(e.target.value)}
+            onChange={(e) => edit(sheet(e.target.value, delimiter))}
             aria-invalid={!!error}
             aria-describedby={error ? id + "error" : undefined}
           />
         )}
-        {fileError && (
+        {(fileError || error) && (
           <div className={actions}>
-            <p role="alert" className="text-sm text-destructive">
-              {fileError}
+            <p
+              role="alert"
+              className="text-sm text-destructive"
+              id={id + "error"}
+            >
+              {fileError || error}
             </p>
-            {names && (
+            {current.names && (
               <Button
                 size="sm"
                 variant="outline"
-                onClick={() => setFileError("")}
+                onClick={() => {
+                  setPending(undefined)
+                  setFileError("")
+                }}
               >
                 {m.back}
               </Button>
             )}
           </div>
-        )}
-        {error && (
-          <p
-            role="alert"
-            className="text-sm text-destructive"
-            id={id + "error"}
-          >
-            {error}
-          </p>
         )}
         <label className="grid min-w-0 content-end gap-1 text-sm font-medium">
           {m.separator}
@@ -187,8 +186,7 @@ export default function CsvColumnRedactor({
             className={select}
             value={delimiter}
             onChange={(e) => {
-              setDelimiter(e.target.value)
-              setRules({})
+              edit(sheet(source, e.target.value, filename))
             }}
           >
             {Object.entries(separators).map(([key, value]) => (

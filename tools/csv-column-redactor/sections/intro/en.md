@@ -9,7 +9,7 @@ Open a UTF-8 file or paste cells from a spreadsheet. The first row must contain 
 
 ## Share a sample without customer names
 
-Suppose the first column lists `Mina`, `Leo` and `Mina` on three orders. Replace that column with IDs to get `ID-1-1`, `ID-1-2` and `ID-1-1`. Remove the email column and keep the order amounts. The recipient can group the first and third orders without seeing the customer’s name.
+Suppose the first column lists `Mina`, `Leo` and `Mina` on three orders. Replace that column with IDs to get `ID-1-1`, `ID-1-2` and `ID-1-1`. Remove the email column and keep the order numbers. The recipient can group the first and third orders without seeing the customer’s name.
 
 The IDs are assigned in order of first appearance separately for each column. They may change when you reorder rows. Do not use them to match customers across different exports.
 

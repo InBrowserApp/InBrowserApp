@@ -9,7 +9,7 @@
 
 ## Ein Beispiel ohne Kundennamen teilen
 
-Angenommen, die erste Spalte enthält `Mina`, `Leo` und `Mina` für drei Bestellungen. Ersetze sie durch IDs, um `ID-1-1`, `ID-1-2` und `ID-1-1` zu erhalten. Entferne die E-Mail-Spalte und behalte die Bestellbeträge. Empfangende können die erste und dritte Bestellung gruppieren, ohne den Namen zu sehen.
+Angenommen, die erste Spalte enthält `Mina`, `Leo` und `Mina` für drei Bestellungen. Ersetze sie durch IDs, um `ID-1-1`, `ID-1-2` und `ID-1-1` zu erhalten. Entferne die E-Mail-Spalte und behalte die Bestellnummern. Empfangende können die erste und dritte Bestellung gruppieren, ohne den Namen zu sehen.
 
 Die IDs werden für jede Spalte getrennt in der Reihenfolge ihres ersten Auftretens vergeben. Beim Umordnen der Zeilen können sie sich ändern. Verwende sie nicht, um Kunden über verschiedene Exporte hinweg zuzuordnen.
 

@@ -32,9 +32,10 @@
   "mask": "Enmascarar",
   "remove": "Eliminar",
   "alias": "Sustituir por identificadores",
-  "hint": "Elige una acción para cada columna sensible. Las demás columnas y los encabezados siguen visibles.",
+  "hint": "Elige cómo tratar cada columna. La primera fila permanece visible como encabezados salvo que elimines la columna.",
   "privacy": "Revisa el resultado antes de compartirlo. Los identificadores repetidos y otros datos pueden seguir identificando a alguien.",
   "none": "Cambia al menos un valor o elimina una columna para exportar.",
   "allRemoved": "Conserva al menos una columna en el resultado.",
-  "rows": "Filas de salida"
+  "rows": "Filas de salida",
+  "exportCollision": "Al añadir apóstrofos para impedir la ejecución de fórmulas, algunos nombres de columna coinciden. Cambia el nombre de las columnas afectadas."
 }

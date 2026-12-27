@@ -32,9 +32,10 @@
   "mask": "Maskuj",
   "remove": "Usuń",
   "alias": "Zastąp identyfikatorami",
-  "hint": "Wybierz działanie dla każdej wrażliwej kolumny. Pozostałe kolumny i nagłówki pozostaną widoczne.",
+  "hint": "Wybierz sposób obsługi każdej kolumny. Pierwszy wiersz pozostaje widoczny jako nagłówki, chyba że usuniesz kolumnę.",
   "privacy": "Sprawdź wynik przed udostępnieniem. Powtarzające się identyfikatory i pozostałe szczegóły mogą nadal pozwalać na identyfikację osoby.",
   "none": "Aby wyeksportować, zmień co najmniej jedną wartość lub usuń kolumnę.",
   "allRemoved": "Zachowaj co najmniej jedną kolumnę w wyniku.",
-  "rows": "Wiersze wynikowe"
+  "rows": "Wiersze wynikowe",
+  "exportCollision": "Po dodaniu apostrofów zapobiegających wykonywaniu formuł niektóre nazwy kolumn są takie same. Zmień nazwy kolidujących kolumn."
 }

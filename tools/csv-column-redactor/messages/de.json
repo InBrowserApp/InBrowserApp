@@ -32,9 +32,10 @@
   "mask": "Maskieren",
   "remove": "Entfernen",
   "alias": "Durch IDs ersetzen",
-  "hint": "Wähle für jede sensible Spalte eine Aktion. Andere Spalten und Überschriften bleiben sichtbar.",
+  "hint": "Wähle für jede Spalte eine Aktion. Die erste Zeile bleibt als Überschrift sichtbar, sofern du die Spalte nicht entfernst.",
   "privacy": "Prüfe das Ergebnis vor dem Teilen. Wiederholte IDs und verbleibende Details können Personen weiterhin identifizieren.",
   "none": "Ändere mindestens einen Wert oder entferne eine Spalte, um zu exportieren.",
   "allRemoved": "Behalte mindestens eine Spalte im Ergebnis.",
-  "rows": "Ausgabezeilen"
+  "rows": "Ausgabezeilen",
+  "exportCollision": "Nach dem Hinzufügen von Apostrophen zum Schutz vor Formeln sind einige Spaltennamen doppelt. Benenne die betroffenen Spalten um."
 }

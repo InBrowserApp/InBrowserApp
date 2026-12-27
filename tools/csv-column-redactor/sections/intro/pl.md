@@ -9,7 +9,7 @@ Otwórz plik UTF-8 lub wklej komórki z arkusza. Pierwszy wiersz musi zawierać 
 
 ## Udostępnij próbkę bez nazwisk klientów
 
-Załóżmy, że pierwsza kolumna zawiera `Mina`, `Leo` i `Mina` dla trzech zamówień. Zastąp wartości identyfikatorami, aby otrzymać `ID-1-1`, `ID-1-2` i `ID-1-1`. Usuń kolumnę z adresami e-mail i zachowaj kwoty zamówień. Odbiorca może pogrupować pierwsze i trzecie zamówienie bez poznania nazwiska klienta.
+Załóżmy, że pierwsza kolumna zawiera `Mina`, `Leo` i `Mina` dla trzech zamówień. Zastąp wartości identyfikatorami, aby otrzymać `ID-1-1`, `ID-1-2` i `ID-1-1`. Usuń kolumnę z adresami e-mail i zachowaj numery zamówień. Odbiorca może pogrupować pierwsze i trzecie zamówienie bez poznania nazwiska klienta.
 
 Identyfikatory są przydzielane według kolejności pierwszego wystąpienia, osobno dla każdej kolumny. Mogą się zmienić po zmianie kolejności wierszy. Nie używaj ich do łączenia klientów między różnymi eksportami.
 

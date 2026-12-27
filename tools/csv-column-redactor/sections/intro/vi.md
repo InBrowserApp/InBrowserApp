@@ -9,7 +9,7 @@ Mở tệp UTF-8 hoặc dán các ô từ bảng tính. Hàng đầu tiên phả
 
 ## Chia sẻ mẫu không có tên khách hàng
 
-Giả sử cột đầu tiên ghi `Mina`, `Leo` và `Mina` cho ba đơn hàng. Thay cột đó bằng ID để nhận `ID-1-1`, `ID-1-2` và `ID-1-1`. Xóa cột email và giữ lại số tiền đơn hàng. Người nhận có thể nhóm đơn hàng thứ nhất và thứ ba mà không thấy tên khách hàng.
+Giả sử cột đầu tiên ghi `Mina`, `Leo` và `Mina` cho ba đơn hàng. Thay cột đó bằng ID để nhận `ID-1-1`, `ID-1-2` và `ID-1-1`. Xóa cột email và giữ lại mã đơn hàng. Người nhận có thể nhóm đơn hàng thứ nhất và thứ ba mà không thấy tên khách hàng.
 
 ID được gán riêng cho từng cột theo thứ tự xuất hiện đầu tiên. ID có thể thay đổi khi bạn sắp xếp lại các hàng. Đừng dùng chúng để đối chiếu khách hàng giữa các lần xuất khác nhau.
 

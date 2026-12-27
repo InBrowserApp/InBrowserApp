@@ -9,7 +9,7 @@
 
 ## Dela ett exempel utan kundnamn
 
-Anta att den första kolumnen innehåller `Mina`, `Leo` och `Mina` för tre beställningar. Ersätt kolumnen med ID:n för att få `ID-1-1`, `ID-1-2` och `ID-1-1`. Ta bort e-postkolumnen och behåll beställningsbeloppen. Mottagaren kan gruppera den första och tredje beställningen utan att se kundens namn.
+Anta att den första kolumnen innehåller `Mina`, `Leo` och `Mina` för tre beställningar. Ersätt kolumnen med ID:n för att få `ID-1-1`, `ID-1-2` och `ID-1-1`. Ta bort e-postkolumnen och behåll beställningsnumren. Mottagaren kan gruppera den första och tredje beställningen utan att se kundens namn.
 
 ID:n tilldelas separat för varje kolumn i den ordning värdena först förekommer. De kan ändras när du ändrar radernas ordning. Använd dem inte för att koppla ihop kunder mellan olika exporter.
 

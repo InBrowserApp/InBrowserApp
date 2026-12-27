@@ -32,9 +32,10 @@
   "mask": "Maskeren",
   "remove": "Verwijderen",
   "alias": "Vervangen door ID’s",
-  "hint": "Kies een actie voor elke gevoelige kolom. Andere kolommen en kolomkoppen blijven zichtbaar.",
+  "hint": "Kies wat je met elke kolom doet. De eerste rij blijft zichtbaar als kolomkoppen tenzij je de kolom verwijdert.",
   "privacy": "Controleer het resultaat voordat je het deelt. Herhaalde ID’s en overgebleven gegevens kunnen iemand nog steeds identificeren.",
   "none": "Wijzig minstens één waarde of verwijder een kolom om te exporteren.",
   "allRemoved": "Behoud minstens één kolom in het resultaat.",
-  "rows": "Uitvoerrijen"
+  "rows": "Uitvoerrijen",
+  "exportCollision": "Na toevoeging van apostrofs om formules te blokkeren zijn sommige kolomnamen gelijk. Hernoem de conflicterende kolommen."
 }

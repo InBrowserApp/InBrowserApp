@@ -32,9 +32,10 @@
   "mask": "Masquer",
   "remove": "Supprimer",
   "alias": "Remplacer par des identifiants",
-  "hint": "Choisissez une action pour chaque colonne sensible. Les autres colonnes et les en-têtes restent visibles.",
+  "hint": "Choisissez comment traiter chaque colonne. La première ligne reste visible comme en-têtes sauf si vous supprimez la colonne.",
   "privacy": "Vérifiez le résultat avant de le partager. Les identifiants répétés et les détails conservés peuvent encore identifier une personne.",
   "none": "Modifiez au moins une valeur ou supprimez une colonne pour exporter.",
   "allRemoved": "Conservez au moins une colonne dans le résultat.",
-  "rows": "Lignes produites"
+  "rows": "Lignes produites",
+  "exportCollision": "Après l’ajout d’apostrophes pour empêcher l’exécution de formules, certains noms de colonnes sont identiques. Renommez les colonnes concernées."
 }
