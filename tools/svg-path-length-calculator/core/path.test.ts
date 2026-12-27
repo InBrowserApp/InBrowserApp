@@ -1,4 +1,4 @@
-import { expect, test } from "vitest"
+import { expect, test, vi } from "vitest"
 import { fit, validate } from "./path"
 
 test("accepts compact numbers, repeated groups, smooth curves and close commands", () => {
@@ -16,6 +16,8 @@ test("rejects incomplete syntax rather than measuring a prefix", () => {
     "L1 2",
     "Make",
     "M0",
+    "M0 0H3H5.",
+    "M0 0H3L1.e2 3",
     "M0,0 L1,2 Q",
     "M0 0l1.2e- 4",
     "M0 0Z1 2",
@@ -41,4 +43,18 @@ test("gives horizontal and vertical paths a positive viewBox", () => {
   expect(fit({ x: 4, y: 6, width: 0, height: 100 }).viewBox).toBe(
     "-5 -3 18 118"
   )
+})
+
+test("checks native support without rejecting multiline paths", () => {
+  const supports = vi.fn(
+    (_property: string, value: string) =>
+      value === 'path("M0 0")' || value === 'path("M0 0 H3")'
+  )
+  vi.stubGlobal("CSS", { supports })
+  try {
+    expect(validate("M0 0\nH3")).toBeUndefined()
+    expect(validate("M0 0H3H" + "0".repeat(48) + "1H7")).toBe("invalid")
+  } finally {
+    vi.unstubAllGlobals()
+  }
 })

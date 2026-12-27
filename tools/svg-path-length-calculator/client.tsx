@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState } from "react"
+import { useEffect, useId, useMemo, useRef, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
@@ -15,6 +15,7 @@ function measure(path: SVGPathElement, position: number) {
   const length = path.getTotalLength()
   if (!length) return null
   const box = path.getBBox()
+  if (!box.width && !box.height) return null
   const distance = (length * position) / 100
   const point = path.getPointAtLength(distance)
   return { length, box, distance, point, ...fit(box) }
@@ -27,9 +28,10 @@ export default function SvgPathLengthCalculator({
 }) {
   const [data, setData] = useState(example)
   const [position, setPosition] = useState(50)
+  const input = useRef<HTMLTextAreaElement>(null)
   const path = useRef<SVGPathElement>(null)
   const id = useId()
-  const issue = validate(data)
+  const issue = useMemo(() => validate(data), [data])
   const [result, setResult] = useState<ReturnType<typeof measure>>()
   useEffect(() => {
     setResult(path.current ? measure(path.current, position) : undefined)
@@ -60,6 +62,7 @@ export default function SvgPathLengthCalculator({
             {m.data}
           </label>
           <Textarea
+            ref={input}
             id={id}
             dir="ltr"
             spellCheck={false}
@@ -86,11 +89,19 @@ export default function SvgPathLengthCalculator({
             onClick={() => {
               setData(example)
               setPosition(50)
+              requestAnimationFrame(() => input.current?.select())
             }}
           >
             {m.example}
           </Button>
-          <Button variant="ghost" disabled={!data} onClick={() => setData("")}>
+          <Button
+            variant="ghost"
+            disabled={!data}
+            onClick={() => {
+              setData("")
+              input.current?.focus()
+            }}
+          >
             {m.clear}
           </Button>
         </div>

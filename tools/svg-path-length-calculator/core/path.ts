@@ -15,7 +15,7 @@ const counts: Record<string, number> = {
 }
 export function validate(path: string) {
   if (path.length > 50000) return "limit"
-  const number = /[+-]?(?:\d+\.?\d*|\.\d+)(?:[eE][+-]?\d+)?/y
+  const number = /[+-]?(?:\d+(?:\.\d+)?|\.\d+)(?:[eE][+-]?\d+)?/y
   const flag = /[01]/y
   const space = /[ \t\r\n]*/y
   let i = 0
@@ -52,6 +52,12 @@ export function validate(path: string) {
       }
     } while (i < path.length && !/[a-z]/i.test(path[i]!))
   }
+  // A browser can reject syntactically valid but unusually long numbers.
+  if (
+    globalThis.CSS?.supports?.("d", 'path("M0 0")') &&
+    !CSS.supports("d", 'path("' + path.replace(/[\r\n]/g, " ") + '")')
+  )
+    return "invalid"
   return undefined
 }
 
