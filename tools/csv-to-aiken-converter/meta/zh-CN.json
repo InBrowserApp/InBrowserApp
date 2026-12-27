@@ -1,0 +1,4 @@
+{
+  "name": "CSV 转 Aiken 转换器",
+  "description": "将 CSV 或粘贴的电子表格题目转换为 Moodle Aiken 格式。检查答案、预览选择题并在本地下载 UTF-8 TXT 文件。"
+}

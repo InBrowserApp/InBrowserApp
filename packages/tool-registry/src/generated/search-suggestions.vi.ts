@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "finance",
+    name: "Công cụ tính khoản đối ứng 401(k)",
+    slug: "401k-match-calculator",
+  },
+  {
     category: "science",
     name: "Công cụ tính IC định thời 555",
     slug: "555-timer-calculator",
@@ -356,6 +361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Công cụ tính chuyên cần",
     slug: "attendance-calculator",
+  },
+  {
+    category: "audio",
+    name: "Bộ chuyển đổi nhãn Audacity",
+    slug: "audacity-label-converter",
   },
   {
     category: "audio",
@@ -908,6 +918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bvh-viewer",
   },
   {
+    category: "math",
+    name: "Công cụ tính kích thước cánh tủ",
+    slug: "cabinet-door-size-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Đo lường CAD 2D",
     slug: "cad-measurement",
@@ -966,6 +981,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Đổi hợp âm guitar theo capo",
     slug: "capo-chord-transposer",
+  },
+  {
+    category: "science",
+    name: "Máy tính lượng khí thải CO₂ của ô tô",
+    slug: "car-co2-emissions-calculator",
   },
   {
     category: "finance",
@@ -1056,6 +1076,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Máy tính khối tâm",
     slug: "center-of-mass-calculator",
+  },
+  {
+    category: "science",
+    name: "Máy tính lực hướng tâm",
+    slug: "centripetal-force-calculator",
   },
   {
     category: "network",
@@ -1158,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chromatic-tuner",
   },
   {
+    category: "web",
+    name: "Chuyển lịch sử Chrome sang CSV",
+    slug: "chrome-history-to-csv-converter",
+  },
+  {
     category: "network",
     name: "Trình xem NetLog Chrome",
     slug: "chrome-netlog-viewer",
@@ -1186,6 +1216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Vòng quãng năm tương tác",
     slug: "circle-of-fifths",
+  },
+  {
+    category: "math",
+    name: "Tính rập chân váy xòe tròn",
+    slug: "circle-skirt-calculator",
   },
   {
     category: "crypto",
@@ -1529,6 +1564,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Công cụ che cột CSV",
+    slug: "csv-column-redactor",
+  },
+  {
+    category: "spreadsheet",
     name: "Công cụ phân tích dữ liệu CSV",
     slug: "csv-data-profiler",
   },
@@ -1568,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-splitter",
   },
   {
+    category: "spreadsheet",
+    name: "Chuyển đổi CSV sang Aiken",
+    slug: "csv-to-aiken-converter",
+  },
+  {
     category: "geo",
     name: "Trình chuyển đổi CSV sang GPX",
     slug: "csv-to-gpx-converter",
@@ -1581,6 +1626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Trình chuyển CSV → JSON",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "json",
+    name: "Trình chuyển đổi CSV sang JSONL",
+    slug: "csv-to-jsonl-converter",
   },
   {
     category: "geo",
@@ -1671,6 +1721,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Công cụ tính vải may rèm",
     slug: "curtain-fabric-calculator",
+  },
+  {
+    category: "finance",
+    name: "Công cụ tính chi phí thu hút khách hàng",
+    slug: "customer-acquisition-cost-calculator",
   },
   {
     category: "finance",
@@ -2449,6 +2504,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Tính thể tích củi xếp chồng",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "Máy tính kiểm định chính xác Fisher",
     slug: "fishers-exact-test-calculator",
   },
@@ -2568,6 +2628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fret-calculator",
   },
   {
+    category: "math",
+    name: "Máy tính kiểm định Friedman",
+    slug: "friedman-test-calculator",
+  },
+  {
     category: "finance",
     name: "Tính chi phí xăng dầu",
     slug: "fuel-cost-calculator",
@@ -2576,6 +2641,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Máy tính mức tiêu thụ nhiên liệu",
     slug: "fuel-economy-calculator",
+  },
+  {
+    category: "science",
+    name: "Công cụ tính kích thước kim phun nhiên liệu",
+    slug: "fuel-injector-size-calculator",
   },
   {
     category: "diagram",
@@ -2806,6 +2876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Điều chỉnh thời gian vệt đường GPX",
     slug: "gpx-time-shifter",
+  },
+  {
+    category: "geo",
+    name: "Công cụ tạo dấu thời gian GPX",
+    slug: "gpx-timestamp-generator",
   },
   {
     category: "geo",
@@ -3503,6 +3578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "iso-week-number-calculator",
   },
   {
+    category: "pdf",
+    name: "Tạo giấy isometric để vẽ hình chiếu trục đo",
+    slug: "isometric-paper-generator",
+  },
+  {
     category: "developer",
     name: "Trình chuyển ISZ sang ISO",
     slug: "isz-to-iso-converter",
@@ -3546,6 +3626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Trình chuyển đổi JSON ↔ JSONL",
     slug: "json-jsonl-converter",
+  },
+  {
+    category: "json",
+    name: "Sắp xếp khóa JSON",
+    slug: "json-key-sorter",
   },
   {
     category: "web",
@@ -4163,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbtiles-viewer",
   },
   {
+    category: "math",
+    name: "Máy tính kiểm định McNemar",
+    slug: "mcnemar-test-calculator",
+  },
+  {
     category: "crypto",
     name: "Hash MD4 văn bản hoặc tệp",
     slug: "md4-hash-text-or-file",
@@ -4296,6 +4386,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Trình xem Microsoft Word (DOC và DOCX)",
     slug: "microsoft-word-viewer",
+  },
+  {
+    category: "math",
+    name: "Chuyển đổi thời gian lò vi sóng",
+    slug: "microwave-time-converter",
   },
   {
     category: "music",
@@ -4556,6 +4651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Trình xem NetCDF Classic",
     slug: "netcdf-classic-viewer",
+  },
+  {
+    category: "video",
+    name: "Thống kê xem Netflix",
+    slug: "netflix-viewing-stats",
   },
   {
     category: "document",
@@ -4873,6 +4973,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pallet-calculator",
   },
   {
+    category: "document",
+    name: "So sánh khổ giấy",
+    slug: "paper-size-comparison",
+  },
+  {
     category: "math",
     name: "Công cụ tính khối lượng giấy",
     slug: "paper-weight-calculator",
@@ -4901,6 +5006,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Máy tính thời gian hoàn vốn",
     slug: "payback-period-calculator",
+  },
+  {
+    category: "time",
+    name: "Tạo lịch nhận lương",
+    slug: "payday-calendar-generator",
   },
   {
     category: "finance",
@@ -5103,6 +5213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "Máy tính tỷ số P/E",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "Máy tính sai số phần trăm",
     slug: "percent-error-calculator",
@@ -5201,6 +5316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Máy tính lưu lượng ống",
     slug: "pipe-flow-rate-calculator",
+  },
+  {
+    category: "science",
+    name: "Công cụ tính tổn thất áp suất đường ống",
+    slug: "pipe-pressure-drop-calculator",
   },
   {
     category: "science",
@@ -5431,6 +5551,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Thanh phân số để in",
     slug: "printable-fraction-strips",
+  },
+  {
+    category: "math",
+    name: "Bảng các số từ 1 đến 100 để in",
+    slug: "printable-hundreds-chart",
   },
   {
     category: "time",
@@ -5743,6 +5868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "math",
+    name: "Máy tính nguy cơ tương đối và tỷ số odds",
+    slug: "relative-risk-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Công cụ tính lượng sợi in 3D còn lại",
     slug: "remaining-filament-calculator",
@@ -5781,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Xóa ghi chú người thuyết trình khỏi PowerPoint",
     slug: "remove-powerpoint-notes",
+  },
+  {
+    category: "image",
+    name: "Đổi tên ảnh theo ngày chụp",
+    slug: "rename-photos-by-date",
   },
   {
     category: "finance",
@@ -5928,6 +6063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roof-pitch-calculator",
   },
   {
+    category: "math",
+    name: "Máy tính tấm lợp bitum",
+    slug: "roof-shingle-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Công cụ bố trí nội thất phòng",
     slug: "room-layout-planner",
@@ -6071,6 +6211,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Công cụ vẽ biểu đồ phân tán",
     slug: "scatter-plot-maker",
+  },
+  {
+    category: "time",
+    name: "Tính số ngày lưu trú Schengen 90/180",
+    slug: "schengen-calculator",
   },
   {
     category: "math",
@@ -6273,6 +6418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "simple-interest-calculator",
   },
   {
+    category: "science",
+    name: "Máy tính con lắc đơn",
+    slug: "simple-pendulum-calculator",
+  },
+  {
     category: "crypto",
     name: "Băm văn bản hoặc tệp bằng SipHash-128-2-4",
     slug: "siphash-128-2-4-hash-text-or-file",
@@ -6398,6 +6548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spoke-length-calculator",
   },
   {
+    category: "audio",
+    name: "Thống kê nghe Spotify",
+    slug: "spotify-listening-stats",
+  },
+  {
     category: "spreadsheet",
     name: "Công cụ xuất dữ liệu Excel và Apple Numbers",
     slug: "spreadsheet-data-export",
@@ -6411,6 +6566,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Ghép và tách sprite sheet",
     slug: "sprite-sheet-tool",
+  },
+  {
+    category: "science",
+    name: "Máy tính bánh răng trụ răng thẳng",
+    slug: "spur-gear-calculator",
   },
   {
     category: "developer",
@@ -6446,6 +6606,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Vân tay khóa công khai SSH",
     slug: "ssh-public-key-fingerprint",
+  },
+  {
+    category: "games",
+    name: "Máy tính điểm Stableford",
+    slug: "stableford-calculator",
   },
   {
     category: "music",
@@ -6618,6 +6783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-optimizer",
   },
   {
+    category: "web",
+    name: "Công cụ tính độ dài đường dẫn SVG",
+    slug: "svg-path-length-calculator",
+  },
+  {
     category: "image",
     name: "Trình tạo sprite SVG",
     slug: "svg-sprite-generator",
@@ -6671,6 +6841,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "Chuyển tab thành dấu cách",
     slug: "tabs-to-spaces-converter",
+  },
+  {
+    category: "math",
+    name: "Công cụ tính thời gian takt",
+    slug: "takt-time-calculator",
   },
   {
     category: "math",
@@ -6786,6 +6961,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "Trình chỉnh sửa TextGrid",
     slug: "textgrid-editor",
+  },
+  {
+    category: "science",
+    name: "Công cụ tính phương trình thấu kính mỏng",
+    slug: "thin-lens-equation-calculator",
   },
   {
     category: "image",
@@ -7273,6 +7453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vin-validator",
   },
   {
+    category: "diagram",
+    name: "Vẽ biểu đồ violin",
+    slug: "violin-plot-maker",
+  },
+  {
     category: "network",
     name: "Công cụ tính mạng con IPv4 theo VLSM",
     slug: "vlsm-calculator",
@@ -7298,6 +7483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "Công cụ tính VSWR và suy hao phản xạ",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "Máy tính chi phí sử dụng vốn bình quân gia quyền",
     slug: "wacc-calculator",
@@ -7306,6 +7496,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Công cụ tính tỷ lệ vòng eo trên chiều cao",
     slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
+    name: "Công cụ tính khoảng cách phào chỉ tường",
+    slug: "wall-paneling-calculator",
   },
   {
     category: "math",
@@ -7386,6 +7581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Tính trung bình có trọng số",
     slug: "weighted-average-calculator",
+  },
+  {
+    category: "science",
+    name: "Công cụ tính nhiệt đầu vào khi hàn",
+    slug: "welding-heat-input-calculator",
   },
   {
     category: "science",

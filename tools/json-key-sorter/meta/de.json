@@ -1,0 +1,4 @@
+{
+  "name": "JSON-Schlüssel sortieren",
+  "description": "Sortiere JSON-Schlüssel alphabetisch in verschachtelten Objekten, auch in Arrays. Array-Reihenfolge und große Zahlen bleiben erhalten. Kopiere oder lade das Ergebnis lokal herunter."
+}

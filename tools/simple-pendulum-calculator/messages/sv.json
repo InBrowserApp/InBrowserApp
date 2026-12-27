@@ -1,0 +1,20 @@
+{
+  "known": "Känt värde",
+  "length": "Pendellängd",
+  "period": "Period",
+  "frequency": "Frekvens",
+  "unit": "Längdenhet",
+  "gravity": "Tyngdacceleration",
+  "angle": "Utslagsvinkel",
+  "hint": "Mät från lodrätt nedåt. Lämna tomt för småvinkelapproximationen.",
+  "half": "Halv period",
+  "increase": "Periodökning jämfört med små vinklar",
+  "positive": "Ange ett positivt tal utan grupperingsavgränsare.",
+  "range": "Ange en vinkel från 0° till 90°.",
+  "limit": "Använd mindre extrema värden för att hålla resultatet inom intervallet.",
+  "empty": "Ange känt värde och tyngdacceleration.",
+  "reset": "Återställ",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

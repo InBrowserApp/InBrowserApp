@@ -1,0 +1,4 @@
+{
+  "name": "Beregn kostnad per ny kunde",
+  "description": "Beregn CAC ut fra utgifter til salg og markedsføring og antall nye betalende kunder. Anslå tilbakebetalingstiden med ny MRR og bruttomargin."
+}

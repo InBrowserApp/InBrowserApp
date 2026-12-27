@@ -1,0 +1,4 @@
+{
+  "name": "Taktzeitrechner",
+  "description": "Berechne Taktzeit und stündliche Produktionsziele aus Schichtdauer, Pausen und Kundenbedarf. Vergleiche die tatsächliche Zykluszeit, um Kapazität und Fehlmenge zu ermitteln."
+}

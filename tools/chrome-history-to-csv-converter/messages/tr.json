@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Geçmiş JSON dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Chrome geçmişi JSON dosyasını buraya bırakın",
+  "privacy": "Geçmişiniz bu tarayıcıda kalır. Sayfalar açılmaz.",
+  "example": "Örneği deneyin",
+  "clear": "Temizle",
+  "download": "CSV indir",
+  "busy": "Ziyaretler okunuyor…",
+  "error": "Dosya okunamadı. Çıkarılmış UTF-8 JSON dosyasını seçin.",
+  "large": "En fazla 50 MiB ve 250.000 ziyaret içeren dosya seçin.",
+  "invalid": "Browser History dizisi içeren Chrome dışa aktarımı seçin. Her ziyaret URL ve geçerli time_usec zaman damgası gerektirir.",
+  "empty": "Bu Chrome geçmişi dışa aktarımında ziyaret yok.",
+  "total": "Ziyaretler",
+  "sites": "Benzersiz ana bilgisayar adları",
+  "preview": "En fazla 10 ziyaretin önizlemesi. CSV tüm ziyaretleri ve özel aramaları açığa çıkarabilecek tam URL’leri içerir.",
+  "time": "Ziyaret zamanı (UTC)",
+  "host": "Ana bilgisayar adı",
+  "title": "Sayfa başlığı",
+  "sampleArticle": "Şehir parkı haritası",
+  "sampleBook": "Kütüphane açılış saatleri"
+}

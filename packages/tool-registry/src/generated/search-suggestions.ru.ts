@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "finance",
+    name: "Калькулятор взноса работодателя в 401(k)",
+    slug: "401k-match-calculator",
+  },
+  {
     category: "science",
     name: "Калькулятор таймера 555",
     slug: "555-timer-calculator",
@@ -356,6 +361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Калькулятор посещаемости",
     slug: "attendance-calculator",
+  },
+  {
+    category: "audio",
+    name: "Конвертер меток Audacity",
+    slug: "audacity-label-converter",
   },
   {
     category: "audio",
@@ -908,6 +918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bvh-viewer",
   },
   {
+    category: "math",
+    name: "Калькулятор размеров дверцы шкафа",
+    slug: "cabinet-door-size-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Измерения на 2D-чертежах САПР",
     slug: "cad-measurement",
@@ -966,6 +981,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Пересчёт аккордов для каподастра",
     slug: "capo-chord-transposer",
+  },
+  {
+    category: "science",
+    name: "Калькулятор выбросов CO₂ автомобиля",
+    slug: "car-co2-emissions-calculator",
   },
   {
     category: "finance",
@@ -1056,6 +1076,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Калькулятор центра масс",
     slug: "center-of-mass-calculator",
+  },
+  {
+    category: "science",
+    name: "Калькулятор центростремительной силы",
+    slug: "centripetal-force-calculator",
   },
   {
     category: "network",
@@ -1158,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chromatic-tuner",
   },
   {
+    category: "web",
+    name: "Конвертер истории Chrome в CSV",
+    slug: "chrome-history-to-csv-converter",
+  },
+  {
     category: "network",
     name: "Просмотр Chrome NetLog",
     slug: "chrome-netlog-viewer",
@@ -1186,6 +1216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Интерактивный квинтовый круг",
     slug: "circle-of-fifths",
+  },
+  {
+    category: "math",
+    name: "Калькулятор выкройки юбки-солнце",
+    slug: "circle-skirt-calculator",
   },
   {
     category: "crypto",
@@ -1529,6 +1564,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Редактор столбцов CSV",
+    slug: "csv-column-redactor",
+  },
+  {
+    category: "spreadsheet",
     name: "Профиль данных CSV",
     slug: "csv-data-profiler",
   },
@@ -1568,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-splitter",
   },
   {
+    category: "spreadsheet",
+    name: "Конвертер CSV в Aiken",
+    slug: "csv-to-aiken-converter",
+  },
+  {
     category: "geo",
     name: "Конвертер CSV в GPX",
     slug: "csv-to-gpx-converter",
@@ -1581,6 +1626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Конвертер CSV → JSON",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "json",
+    name: "Конвертер CSV в JSONL",
+    slug: "csv-to-jsonl-converter",
   },
   {
     category: "geo",
@@ -1671,6 +1721,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Калькулятор ткани для штор",
     slug: "curtain-fabric-calculator",
+  },
+  {
+    category: "finance",
+    name: "Калькулятор стоимости привлечения клиента",
+    slug: "customer-acquisition-cost-calculator",
   },
   {
     category: "finance",
@@ -2449,6 +2504,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор объёма дров",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "Калькулятор точного критерия Фишера",
     slug: "fishers-exact-test-calculator",
   },
@@ -2568,6 +2628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fret-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор критерия Фридмана",
+    slug: "friedman-test-calculator",
+  },
+  {
     category: "finance",
     name: "Калькулятор расхода и стоимости топлива",
     slug: "fuel-cost-calculator",
@@ -2576,6 +2641,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Калькулятор расхода топлива",
     slug: "fuel-economy-calculator",
+  },
+  {
+    category: "science",
+    name: "Калькулятор производительности форсунок",
+    slug: "fuel-injector-size-calculator",
   },
   {
     category: "diagram",
@@ -2806,6 +2876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Коррекция времени GPX",
     slug: "gpx-time-shifter",
+  },
+  {
+    category: "geo",
+    name: "Генератор времени GPX",
+    slug: "gpx-timestamp-generator",
   },
   {
     category: "geo",
@@ -3503,6 +3578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "iso-week-number-calculator",
   },
   {
+    category: "pdf",
+    name: "Генератор изометрической сетки для печати",
+    slug: "isometric-paper-generator",
+  },
+  {
     category: "developer",
     name: "Конвертер ISZ в ISO",
     slug: "isz-to-iso-converter",
@@ -3546,6 +3626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Конвертер JSON ↔ JSONL",
     slug: "json-jsonl-converter",
+  },
+  {
+    category: "json",
+    name: "Сортировка ключей JSON",
+    slug: "json-key-sorter",
   },
   {
     category: "web",
@@ -4163,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbtiles-viewer",
   },
   {
+    category: "math",
+    name: "Калькулятор критерия Мак-Немара",
+    slug: "mcnemar-test-calculator",
+  },
+  {
     category: "crypto",
     name: "MD4-хеш текста или файла",
     slug: "md4-hash-text-or-file",
@@ -4296,6 +4386,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Просмотр Microsoft Word (DOC и DOCX)",
     slug: "microsoft-word-viewer",
+  },
+  {
+    category: "math",
+    name: "Конвертер времени для микроволновки",
+    slug: "microwave-time-converter",
   },
   {
     category: "music",
@@ -4556,6 +4651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "NetCDF Classic Viewer",
     slug: "netcdf-classic-viewer",
+  },
+  {
+    category: "video",
+    name: "Статистика просмотров Netflix",
+    slug: "netflix-viewing-stats",
   },
   {
     category: "document",
@@ -4873,6 +4973,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pallet-calculator",
   },
   {
+    category: "document",
+    name: "Сравнение форматов бумаги",
+    slug: "paper-size-comparison",
+  },
+  {
     category: "math",
     name: "Калькулятор веса бумаги",
     slug: "paper-weight-calculator",
@@ -4901,6 +5006,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Калькулятор срока окупаемости инвестиций",
     slug: "payback-period-calculator",
+  },
+  {
+    category: "time",
+    name: "Календарь выплат зарплаты",
+    slug: "payday-calendar-generator",
   },
   {
     category: "finance",
@@ -5103,6 +5213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "Калькулятор P/E",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "Калькулятор погрешности в процентах",
     slug: "percent-error-calculator",
@@ -5201,6 +5316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Калькулятор расхода в трубе",
     slug: "pipe-flow-rate-calculator",
+  },
+  {
+    category: "science",
+    name: "Калькулятор потерь давления в трубе",
+    slug: "pipe-pressure-drop-calculator",
   },
   {
     category: "science",
@@ -5431,6 +5551,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Дробные полоски для печати",
     slug: "printable-fraction-strips",
+  },
+  {
+    category: "math",
+    name: "Таблица чисел от 1 до 100 для печати",
+    slug: "printable-hundreds-chart",
   },
   {
     category: "time",
@@ -5743,6 +5868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "math",
+    name: "Калькулятор относительного риска и отношения шансов",
+    slug: "relative-risk-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Калькулятор остатка филамента",
     slug: "remaining-filament-calculator",
@@ -5781,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Удалить заметки докладчика из PowerPoint",
     slug: "remove-powerpoint-notes",
+  },
+  {
+    category: "image",
+    name: "Переименование фотографий по дате съёмки",
+    slug: "rename-photos-by-date",
   },
   {
     category: "finance",
@@ -5928,6 +6063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roof-pitch-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор гибкой черепицы",
+    slug: "roof-shingle-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Планировщик комнаты и расстановки мебели",
     slug: "room-layout-planner",
@@ -6071,6 +6211,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Построение диаграммы рассеяния",
     slug: "scatter-plot-maker",
+  },
+  {
+    category: "time",
+    name: "Калькулятор дней в Шенгене 90/180",
+    slug: "schengen-calculator",
   },
   {
     category: "math",
@@ -6273,6 +6418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "simple-interest-calculator",
   },
   {
+    category: "science",
+    name: "Калькулятор математического маятника",
+    slug: "simple-pendulum-calculator",
+  },
+  {
     category: "crypto",
     name: "Хеш SipHash-128-2-4 для текста или файла",
     slug: "siphash-128-2-4-hash-text-or-file",
@@ -6398,6 +6548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spoke-length-calculator",
   },
   {
+    category: "audio",
+    name: "Статистика прослушиваний Spotify",
+    slug: "spotify-listening-stats",
+  },
+  {
     category: "spreadsheet",
     name: "Экспорт данных Excel и Apple Numbers",
     slug: "spreadsheet-data-export",
@@ -6411,6 +6566,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Создание и нарезка листов спрайтов",
     slug: "sprite-sheet-tool",
+  },
+  {
+    category: "science",
+    name: "Калькулятор прямозубых колёс",
+    slug: "spur-gear-calculator",
   },
   {
     category: "developer",
@@ -6446,6 +6606,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Отпечаток открытого ключа SSH",
     slug: "ssh-public-key-fingerprint",
+  },
+  {
+    category: "games",
+    name: "Калькулятор Стейблфорда",
+    slug: "stableford-calculator",
   },
   {
     category: "music",
@@ -6618,6 +6783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-optimizer",
   },
   {
+    category: "web",
+    name: "Калькулятор длины SVG-пути",
+    slug: "svg-path-length-calculator",
+  },
+  {
     category: "image",
     name: "Генератор SVG-спрайтов",
     slug: "svg-sprite-generator",
@@ -6671,6 +6841,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "Замена табуляции пробелами",
     slug: "tabs-to-spaces-converter",
+  },
+  {
+    category: "math",
+    name: "Калькулятор времени такта",
+    slug: "takt-time-calculator",
   },
   {
     category: "math",
@@ -6786,6 +6961,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "Редактор TextGrid",
     slug: "textgrid-editor",
+  },
+  {
+    category: "science",
+    name: "Калькулятор формулы тонкой линзы",
+    slug: "thin-lens-equation-calculator",
   },
   {
     category: "image",
@@ -7273,6 +7453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vin-validator",
   },
   {
+    category: "diagram",
+    name: "Построение скрипичной диаграммы",
+    slug: "violin-plot-maker",
+  },
+  {
     category: "network",
     name: "Калькулятор подсетей IPv4 с VLSM",
     slug: "vlsm-calculator",
@@ -7298,6 +7483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "Калькулятор КСВН и обратных потерь",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "Калькулятор WACC",
     slug: "wacc-calculator",
@@ -7306,6 +7496,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Калькулятор отношения талии к росту",
     slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
+    name: "Калькулятор раскладки молдингов на стене",
+    slug: "wall-paneling-calculator",
   },
   {
     category: "math",
@@ -7386,6 +7581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Калькулятор средневзвешенного значения",
     slug: "weighted-average-calculator",
+  },
+  {
+    category: "science",
+    name: "Калькулятор тепловложения при сварке",
+    slug: "welding-heat-input-calculator",
   },
   {
     category: "science",

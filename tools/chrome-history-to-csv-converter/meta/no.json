@@ -1,0 +1,4 @@
+{
+  "name": "Konverter Chrome-logg til CSV",
+  "description": "Konverter Chrome-logg i JSON fra Google Takeout til CSV med UTC-tid, vertsnavn, tittel og full URL for hvert besøk."
+}

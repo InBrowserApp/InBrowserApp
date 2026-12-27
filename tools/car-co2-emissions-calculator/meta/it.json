@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore delle emissioni di CO₂ dell’auto",
+  "description": "Stima la CO₂ allo scarico di un viaggio in auto e per persona. Usa la distanza e il consumo di benzina o diesel oppure inserisci il valore di CO₂ del veicolo in g/km o g/mi."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "JSON Key Sorter",
+  "description": "Sort JSON keys alphabetically in nested objects, including objects inside arrays. Keep array order and large numbers intact. Copy or download sorted JSON locally."
+}

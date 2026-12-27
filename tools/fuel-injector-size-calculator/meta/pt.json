@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de vazão de bicos injetores",
+  "description": "Estime a vazão de bicos de injeção no coletor em cc/min e lb/h pela potência, BSFC e ciclo de trabalho. Informe a vazão nominal para estimar a potência no virabrequim."
+}

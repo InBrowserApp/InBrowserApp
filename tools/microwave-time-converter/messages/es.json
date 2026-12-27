@@ -1,0 +1,23 @@
+{
+  "settings": "Instrucciones de cocción",
+  "minutes": "Minutos",
+  "seconds": "Segundos",
+  "package": "Potencia indicada en el envase",
+  "oven": "Tu microondas",
+  "hint": "Usa la potencia de salida del microondas en vatios, no la potencia eléctrica de entrada.",
+  "result": "Tiempo de calentamiento estimado",
+  "units": "Minutos : segundos",
+  "note": "Sigue las instrucciones del envase. Respeta el tiempo de reposo indicado y comprueba que la comida esté caliente por completo.",
+  "chart": "Misma fase de calentamiento a otras potencias",
+  "power": "Potencia",
+  "time": "Tiempo",
+  "empty": "Introduce un tiempo y ambas potencias.",
+  "invalid": "Usa números enteros entre 0 y 9999.",
+  "watts": "Introduce un número entero entre 1 y 9999 W.",
+  "zero": "Introduce al menos un segundo de calentamiento.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

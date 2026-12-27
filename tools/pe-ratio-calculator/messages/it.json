@@ -1,0 +1,21 @@
+{
+  "inputs": "Prezzo e utili per azione",
+  "price": "Prezzo attuale dell’azione",
+  "past": "Utile per azione degli ultimi 12 mesi",
+  "future": "Utile per azione stimato per i prossimi 12 mesi",
+  "hint": "Inserisci uno o entrambi gli utili per azione (EPS) nella stessa valuta del prezzo. Usa il segno meno per una perdita.",
+  "invalid": "Inserisci fino a 15 cifre senza separatori delle migliaia.",
+  "positive": "Il prezzo dell’azione deve essere maggiore di zero.",
+  "results": "Valutazione",
+  "trailing": "P/E storico",
+  "forward": "P/E prospettico",
+  "yield": "Rendimento degli utili",
+  "zero": "Il P/E non è definito quando gli utili sono zero.",
+  "loss": "Una perdita rende il multiplo P/E inadatto al confronto.",
+  "empty": "Inserisci il prezzo dell’azione e almeno un EPS.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

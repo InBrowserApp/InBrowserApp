@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore di etichette Audacity",
+  "description": "Converti le etichette TXT di Audacity in timestamp o gli elenchi di capitoli in etichette. Conserva gli intervalli e le frazioni oppure copia gli inizi in secondi interi."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "CSVからAikenへの変換",
+  "description": "CSVや貼り付けた表計算の問題をMoodleのAiken形式に変換します。正解を確認し、選択問題をプレビューしてUTF-8のTXTファイルを端末にダウンロードできます。"
+}

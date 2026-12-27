@@ -1,0 +1,4 @@
+{
+  "name": "CSV를 Aiken으로 변환",
+  "description": "CSV 또는 붙여 넣은 스프레드시트 문제를 Moodle Aiken 형식으로 변환합니다. 정답을 확인하고 객관식 문제를 미리 본 뒤 UTF-8 TXT 파일을 기기에 다운로드하세요."
+}

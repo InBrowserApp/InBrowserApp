@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter CSV na JSONL",
+  "description": "Konwertuj CSV lub TSV na JSON Lines (NDJSON) w przeglądarce. Zachowaj identyfikatory jako tekst lub wykryj wartości JSON, wyświetl obiekt dla każdego wiersza i pobierz plik .jsonl."
+}

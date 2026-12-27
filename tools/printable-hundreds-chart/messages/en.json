@@ -1,0 +1,19 @@
+{
+  "range": "Number range",
+  "multiples": "Highlight multiples of",
+  "multiple": "Multiple of {n}",
+  "none": "None",
+  "random": "Hide 20 at random",
+  "blank": "Hide all",
+  "show": "Show all",
+  "hint": "Select a square to hide or reveal its number. Use the arrow keys to move.",
+  "count": "Blank squares",
+  "hide": "Hide {n}",
+  "reveal": "Reveal number in row {row}, column {col}",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "include": "Print answer key on a second page",
+  "print": "Print / Save as PDF",
+  "title": "Number chart",
+  "key": "Answer key"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Histórico do Chrome para CSV",
+  "description": "Converta o JSON do histórico do Chrome do Google Takeout em CSV para Excel. Mantenha cada visita com horário UTC, nome do host, título e URL completa. O histórico permanece no navegador."
+}

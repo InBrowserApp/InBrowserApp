@@ -1,0 +1,4 @@
+{
+  "name": "Zmiana nazw zdjęć według daty wykonania",
+  "description": "Zmień nazwy zdjęć zbiorczo według daty i godziny EXIF. Sprawdź nazwy umożliwiające sortowanie, rozwiąż konflikty i pobierz ZIP z oryginałami pod nowymi nazwami bez przesyłania zdjęć."
+}

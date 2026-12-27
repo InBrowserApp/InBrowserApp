@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Geschiedenis-JSON kiezen",
+  "changeFile": "Bestand wijzigen",
+  "dropHint": "Zet hier je Chrome-geschiedenis-JSON neer",
+  "privacy": "Je geschiedenis blijft in deze browser. Er worden geen pagina’s geopend.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "download": "CSV downloaden",
+  "busy": "Bezoeken lezen…",
+  "error": "Kan dit bestand niet lezen. Kies het uitgepakte UTF-8-JSON-bestand.",
+  "large": "Kies een bestand van maximaal 50 MiB met hoogstens 250.000 bezoeken.",
+  "invalid": "Kies een Chrome-export met een Browser History-array. Elk bezoek heeft een URL en geldige time_usec-tijdstempel nodig.",
+  "empty": "Deze Chrome-geschiedenisexport bevat geen bezoeken.",
+  "total": "Bezoeken",
+  "sites": "Unieke hostnamen",
+  "preview": "Voorvertoning van maximaal 10 bezoeken. De CSV bevat elk bezoek en volledige URL’s, die privézoekopdrachten kunnen onthullen.",
+  "time": "Bezocht (UTC)",
+  "host": "Hostnaam",
+  "title": "Paginatitel",
+  "sampleArticle": "Kaart van het stadspark",
+  "sampleBook": "Openingstijden bibliotheek"
+}

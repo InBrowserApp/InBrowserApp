@@ -1,0 +1,4 @@
+{
+  "name": "CSV to Aiken Converter",
+  "description": "Convert CSV or pasted spreadsheet questions to Moodle Aiken format. Check answer keys, preview multiple-choice questions and download a UTF-8 TXT file locally."
+}

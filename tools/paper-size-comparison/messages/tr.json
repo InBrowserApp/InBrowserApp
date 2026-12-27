@@ -1,0 +1,13 @@
+{
+  "original": "Orijinal sayfa",
+  "target": "Hedef kağıt",
+  "swap": "Boyutları değiştir",
+  "scale": "Sığdırma ölçeği",
+  "scaled": "Ölçeklenmiş sayfa",
+  "compare": "Boyutları karşılaştır",
+  "preview": "Sığdırma önizlemesi",
+  "hint": "Hesaplama kenarlıksız baskı varsayar. Yazıcınız yalnızca tam yüzde kabul ediyorsa aşağı yuvarlayın.",
+  "copy": "Karşılaştırmayı kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

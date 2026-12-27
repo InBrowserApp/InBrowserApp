@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för SVG-banlängd",
+  "description": "Mät längd och begränsningsruta från SVG-bandata. Förhandsvisa banan och hitta koordinater vid varje heltalsprocent av längden."
+}

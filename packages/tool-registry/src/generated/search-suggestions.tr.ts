@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "finance",
+    name: "401(k) İşveren Eşleştirme Hesaplayıcısı",
+    slug: "401k-match-calculator",
+  },
+  {
     category: "science",
     name: "555 Zamanlayıcı Hesaplayıcı",
     slug: "555-timer-calculator",
@@ -356,6 +361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Ders Devam Oranı Hesaplama",
     slug: "attendance-calculator",
+  },
+  {
+    category: "audio",
+    name: "Audacity Etiket Dönüştürücü",
+    slug: "audacity-label-converter",
   },
   {
     category: "audio",
@@ -908,6 +918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bvh-viewer",
   },
   {
+    category: "math",
+    name: "Dolap Kapağı Ölçüsü Hesaplayıcı",
+    slug: "cabinet-door-size-calculator",
+  },
+  {
     category: "3d-cad",
     name: "2B CAD Ölçümü",
     slug: "cad-measurement",
@@ -966,6 +981,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Gitar Kaposu İçin Akor Dönüştürücü",
     slug: "capo-chord-transposer",
+  },
+  {
+    category: "science",
+    name: "Otomobil CO₂ Emisyon Hesaplayıcı",
+    slug: "car-co2-emissions-calculator",
   },
   {
     category: "finance",
@@ -1056,6 +1076,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Kütle Merkezi Hesaplayıcı",
     slug: "center-of-mass-calculator",
+  },
+  {
+    category: "science",
+    name: "Merkezcil Kuvvet Hesaplayıcı",
+    slug: "centripetal-force-calculator",
   },
   {
     category: "network",
@@ -1158,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chromatic-tuner",
   },
   {
+    category: "web",
+    name: "Chrome Geçmişini CSV’ye Dönüştür",
+    slug: "chrome-history-to-csv-converter",
+  },
+  {
     category: "network",
     name: "Chrome NetLog Görüntüleyici",
     slug: "chrome-netlog-viewer",
@@ -1186,6 +1216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Etkileşimli Beşliler Çemberi",
     slug: "circle-of-fifths",
+  },
+  {
+    category: "math",
+    name: "Kloş etek hesaplama",
+    slug: "circle-skirt-calculator",
   },
   {
     category: "crypto",
@@ -1529,6 +1564,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV Sütunlarını Gizleme",
+    slug: "csv-column-redactor",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV Veri Profili",
     slug: "csv-data-profiler",
   },
@@ -1568,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-splitter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV’den Aiken’a Dönüştürücü",
+    slug: "csv-to-aiken-converter",
+  },
+  {
     category: "geo",
     name: "CSV’den GPX’e Dönüştürücü",
     slug: "csv-to-gpx-converter",
@@ -1581,6 +1626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "CSV → JSON Dönüştürücü",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "json",
+    name: "CSV - JSONL Dönüştürücü",
+    slug: "csv-to-jsonl-converter",
   },
   {
     category: "geo",
@@ -1671,6 +1721,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Perdelik Kumaş Hesaplayıcı",
     slug: "curtain-fabric-calculator",
+  },
+  {
+    category: "finance",
+    name: "Müşteri Edinme Maliyeti Hesaplayıcı",
+    slug: "customer-acquisition-cost-calculator",
   },
   {
     category: "finance",
@@ -2449,6 +2504,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Yakacak Odun Hacmi Hesaplama",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "Fisher Kesin Testi Hesaplayıcı",
     slug: "fishers-exact-test-calculator",
   },
@@ -2568,6 +2628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fret-calculator",
   },
   {
+    category: "math",
+    name: "Friedman Testi Hesaplayıcı",
+    slug: "friedman-test-calculator",
+  },
+  {
     category: "finance",
     name: "Yakıt Maliyeti Hesaplama",
     slug: "fuel-cost-calculator",
@@ -2576,6 +2641,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Yakıt Tüketimi Hesaplayıcı",
     slug: "fuel-economy-calculator",
+  },
+  {
+    category: "science",
+    name: "Yakıt Enjektörü Debisi Hesaplayıcı",
+    slug: "fuel-injector-size-calculator",
   },
   {
     category: "diagram",
@@ -2806,6 +2876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "GPX Zaman Düzeltici",
     slug: "gpx-time-shifter",
+  },
+  {
+    category: "geo",
+    name: "GPX Zaman Damgası Oluşturucu",
+    slug: "gpx-timestamp-generator",
   },
   {
     category: "geo",
@@ -3503,6 +3578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "iso-week-number-calculator",
   },
   {
+    category: "pdf",
+    name: "İzometrik Kâğıt Oluşturucu",
+    slug: "isometric-paper-generator",
+  },
+  {
     category: "developer",
     name: "ISZ'den ISO'ya Dönüştürücü",
     slug: "isz-to-iso-converter",
@@ -3546,6 +3626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON ↔ JSONL Dönüştürücü",
     slug: "json-jsonl-converter",
+  },
+  {
+    category: "json",
+    name: "JSON Anahtar Sıralayıcı",
+    slug: "json-key-sorter",
   },
   {
     category: "web",
@@ -4163,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbtiles-viewer",
   },
   {
+    category: "math",
+    name: "McNemar Testi Hesaplayıcı",
+    slug: "mcnemar-test-calculator",
+  },
+  {
     category: "crypto",
     name: "MD4 Hash Metin veya Dosya",
     slug: "md4-hash-text-or-file",
@@ -4296,6 +4386,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Microsoft Word Görüntüleyici (DOC ve DOCX)",
     slug: "microsoft-word-viewer",
+  },
+  {
+    category: "math",
+    name: "Mikrodalga Süre Dönüştürücü",
+    slug: "microwave-time-converter",
   },
   {
     category: "music",
@@ -4556,6 +4651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "NetCDF Classic Viewer",
     slug: "netcdf-classic-viewer",
+  },
+  {
+    category: "video",
+    name: "Netflix İzleme İstatistikleri",
+    slug: "netflix-viewing-stats",
   },
   {
     category: "document",
@@ -4873,6 +4973,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pallet-calculator",
   },
   {
+    category: "document",
+    name: "Kağıt Boyutu Karşılaştırma",
+    slug: "paper-size-comparison",
+  },
+  {
     category: "math",
     name: "Kağıt Ağırlığı Hesaplayıcı",
     slug: "paper-weight-calculator",
@@ -4901,6 +5006,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Yatırım Geri Ödeme Süresi Hesaplama",
     slug: "payback-period-calculator",
+  },
+  {
+    category: "time",
+    name: "Maaş ödeme takvimi oluşturucu",
+    slug: "payday-calendar-generator",
   },
   {
     category: "finance",
@@ -5103,6 +5213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "F/K Oranı Hesaplayıcı",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "Yüzde Hata Hesaplama",
     slug: "percent-error-calculator",
@@ -5201,6 +5316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Boru Debisi Hesaplayıcı",
     slug: "pipe-flow-rate-calculator",
+  },
+  {
+    category: "science",
+    name: "Boru Basınç Kaybı Hesaplayıcı",
+    slug: "pipe-pressure-drop-calculator",
   },
   {
     category: "science",
@@ -5431,6 +5551,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Yazdırılabilir Kesir Şeritleri",
     slug: "printable-fraction-strips",
+  },
+  {
+    category: "math",
+    name: "Yazdırılabilir yüzlük tablo",
+    slug: "printable-hundreds-chart",
   },
   {
     category: "time",
@@ -5743,6 +5868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "math",
+    name: "Göreli Risk ve Odds Oranı Hesaplayıcı",
+    slug: "relative-risk-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Kalan Filament Hesaplayıcı",
     slug: "remaining-filament-calculator",
@@ -5781,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "PowerPoint Konuşmacı Notlarını Kaldır",
     slug: "remove-powerpoint-notes",
+  },
+  {
+    category: "image",
+    name: "Fotoğrafları Çekim Tarihine Göre Yeniden Adlandır",
+    slug: "rename-photos-by-date",
   },
   {
     category: "finance",
@@ -5928,6 +6063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roof-pitch-calculator",
   },
   {
+    category: "math",
+    name: "Çatı Shingle Hesaplayıcı",
+    slug: "roof-shingle-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Oda Yerleşim Planlayıcısı",
     slug: "room-layout-planner",
@@ -6071,6 +6211,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Dağılım Grafiği Oluşturucu",
     slug: "scatter-plot-maker",
+  },
+  {
+    category: "time",
+    name: "Schengen 90/180 gün hesaplama",
+    slug: "schengen-calculator",
   },
   {
     category: "math",
@@ -6273,6 +6418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "simple-interest-calculator",
   },
   {
+    category: "science",
+    name: "Basit Sarkaç Hesaplayıcı",
+    slug: "simple-pendulum-calculator",
+  },
+  {
     category: "crypto",
     name: "SipHash-128-2-4 Metin veya Dosya Karması",
     slug: "siphash-128-2-4-hash-text-or-file",
@@ -6398,6 +6548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spoke-length-calculator",
   },
   {
+    category: "audio",
+    name: "Spotify Dinleme İstatistikleri",
+    slug: "spotify-listening-stats",
+  },
+  {
     category: "spreadsheet",
     name: "Excel ve Apple Numbers Veri Dışa Aktarıcı",
     slug: "spreadsheet-data-export",
@@ -6411,6 +6566,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Sprite Sayfası Paketleme ve Bölme",
     slug: "sprite-sheet-tool",
+  },
+  {
+    category: "science",
+    name: "Düz Dişli Hesaplayıcı",
+    slug: "spur-gear-calculator",
   },
   {
     category: "developer",
@@ -6446,6 +6606,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "SSH Ortak Anahtar Parmak İzi",
     slug: "ssh-public-key-fingerprint",
+  },
+  {
+    category: "games",
+    name: "Stableford Hesaplayıcı",
+    slug: "stableford-calculator",
   },
   {
     category: "music",
@@ -6618,6 +6783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-optimizer",
   },
   {
+    category: "web",
+    name: "SVG Yol Uzunluğu Hesaplayıcı",
+    slug: "svg-path-length-calculator",
+  },
+  {
     category: "image",
     name: "SVG Sprite Oluşturucu",
     slug: "svg-sprite-generator",
@@ -6671,6 +6841,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "Sekmeleri Boşluğa Dönüştürme",
     slug: "tabs-to-spaces-converter",
+  },
+  {
+    category: "math",
+    name: "Takt Süresi Hesaplayıcı",
+    slug: "takt-time-calculator",
   },
   {
     category: "math",
@@ -6786,6 +6961,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "TextGrid Düzenleyici",
     slug: "textgrid-editor",
+  },
+  {
+    category: "science",
+    name: "İnce Mercek Denklemi Hesaplayıcı",
+    slug: "thin-lens-equation-calculator",
   },
   {
     category: "image",
@@ -7273,6 +7453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vin-validator",
   },
   {
+    category: "diagram",
+    name: "Keman Grafiği Oluşturucu",
+    slug: "violin-plot-maker",
+  },
+  {
     category: "network",
     name: "IPv4 VLSM Hesaplayıcı",
     slug: "vlsm-calculator",
@@ -7298,6 +7483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "VSWR ve Geri Dönüş Kaybı Hesaplayıcı",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "AOSM Hesaplayıcı",
     slug: "wacc-calculator",
@@ -7306,6 +7496,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Bel-Boy Oranı Hesaplama",
     slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
+    name: "Duvar Çıtası Hesaplama",
+    slug: "wall-paneling-calculator",
   },
   {
     category: "math",
@@ -7386,6 +7581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Ağırlıklı Ortalama Hesaplayıcı",
     slug: "weighted-average-calculator",
+  },
+  {
+    category: "science",
+    name: "Kaynak Isı Girdisi Hesaplayıcı",
+    slug: "welding-heat-input-calculator",
   },
   {
     category: "science",

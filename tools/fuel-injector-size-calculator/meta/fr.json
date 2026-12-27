@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de débit d’injecteur",
+  "description": "Estimez le débit d’injecteurs indirects en cc/min et lb/h selon la puissance, le BSFC et le rapport cyclique. Saisissez un débit nominal pour estimer la puissance au vilebrequin."
+}

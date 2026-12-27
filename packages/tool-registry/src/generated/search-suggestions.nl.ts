@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "finance",
+    name: "401(k)-werkgeversbijdrage berekenen",
+    slug: "401k-match-calculator",
+  },
+  {
     category: "science",
     name: "555-timercalculator",
     slug: "555-timer-calculator",
@@ -356,6 +361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Aanwezigheid berekenen",
     slug: "attendance-calculator",
+  },
+  {
+    category: "audio",
+    name: "Audacity-labelconverter",
+    slug: "audacity-label-converter",
   },
   {
     category: "audio",
@@ -908,6 +918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bvh-viewer",
   },
   {
+    category: "math",
+    name: "Rekenhulp voor kastdeurafmetingen",
+    slug: "cabinet-door-size-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Meten in 2D-CAD",
     slug: "cad-measurement",
@@ -966,6 +981,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Akkoorden omrekenen met een capo",
     slug: "capo-chord-transposer",
+  },
+  {
+    category: "science",
+    name: "CO₂-uitstoot van autoritten berekenen",
+    slug: "car-co2-emissions-calculator",
   },
   {
     category: "finance",
@@ -1056,6 +1076,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Massamiddelpunt berekenen",
     slug: "center-of-mass-calculator",
+  },
+  {
+    category: "science",
+    name: "Middelpuntzoekende kracht berekenen",
+    slug: "centripetal-force-calculator",
   },
   {
     category: "network",
@@ -1158,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chromatic-tuner",
   },
   {
+    category: "web",
+    name: "Chrome-geschiedenis naar CSV",
+    slug: "chrome-history-to-csv-converter",
+  },
+  {
     category: "network",
     name: "Chrome NetLog Viewer",
     slug: "chrome-netlog-viewer",
@@ -1186,6 +1216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Interactieve kwintencirkel",
     slug: "circle-of-fifths",
+  },
+  {
+    category: "math",
+    name: "Cirkelrok berekenen",
+    slug: "circle-skirt-calculator",
   },
   {
     category: "crypto",
@@ -1529,6 +1564,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV-kolommen afschermen",
+    slug: "csv-column-redactor",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV-gegevensprofiel",
     slug: "csv-data-profiler",
   },
@@ -1568,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-splitter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV naar Aiken converteren",
+    slug: "csv-to-aiken-converter",
+  },
+  {
     category: "geo",
     name: "Converter van CSV naar GPX",
     slug: "csv-to-gpx-converter",
@@ -1581,6 +1626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "CSV → JSON-converter",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "json",
+    name: "CSV naar JSONL converteren",
+    slug: "csv-to-jsonl-converter",
   },
   {
     category: "geo",
@@ -1671,6 +1721,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Gordijnstofcalculator",
     slug: "curtain-fabric-calculator",
+  },
+  {
+    category: "finance",
+    name: "Klantacquisitiekosten berekenen",
+    slug: "customer-acquisition-cost-calculator",
   },
   {
     category: "finance",
@@ -2449,6 +2504,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Volume van haardhout berekenen",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "Rekenmachine voor Fishers exacte toets",
     slug: "fishers-exact-test-calculator",
   },
@@ -2568,6 +2628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fret-calculator",
   },
   {
+    category: "math",
+    name: "Friedmantoets-calculator",
+    slug: "friedman-test-calculator",
+  },
+  {
     category: "finance",
     name: "Brandstofkosten berekenen",
     slug: "fuel-cost-calculator",
@@ -2576,6 +2641,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Brandstofverbruik calculator",
     slug: "fuel-economy-calculator",
+  },
+  {
+    category: "science",
+    name: "Brandstofinjector berekenen",
+    slug: "fuel-injector-size-calculator",
   },
   {
     category: "diagram",
@@ -2806,6 +2876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "GPX-tijdstempels corrigeren",
     slug: "gpx-time-shifter",
+  },
+  {
+    category: "geo",
+    name: "GPX-tijdstempels maken",
+    slug: "gpx-timestamp-generator",
   },
   {
     category: "geo",
@@ -3503,6 +3578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "iso-week-number-calculator",
   },
   {
+    category: "pdf",
+    name: "Isometrisch papier maken",
+    slug: "isometric-paper-generator",
+  },
+  {
     category: "developer",
     name: "ISZ-naar-ISO-converter",
     slug: "isz-to-iso-converter",
@@ -3546,6 +3626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON naar JSONL converteren en omgekeerd",
     slug: "json-jsonl-converter",
+  },
+  {
+    category: "json",
+    name: "JSON-sleutels sorteren",
+    slug: "json-key-sorter",
   },
   {
     category: "web",
@@ -4163,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbtiles-viewer",
   },
   {
+    category: "math",
+    name: "McNemar-toetscalculator",
+    slug: "mcnemar-test-calculator",
+  },
+  {
     category: "crypto",
     name: "MD4-hash tekst of bestand",
     slug: "md4-hash-text-or-file",
@@ -4296,6 +4386,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Microsoft Word-viewer (DOC en DOCX)",
     slug: "microsoft-word-viewer",
+  },
+  {
+    category: "math",
+    name: "Magnetrontijd omrekenen",
+    slug: "microwave-time-converter",
   },
   {
     category: "music",
@@ -4556,6 +4651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "NetCDF Classic Viewer",
     slug: "netcdf-classic-viewer",
+  },
+  {
+    category: "video",
+    name: "Netflix-kijkstatistieken",
+    slug: "netflix-viewing-stats",
   },
   {
     category: "document",
@@ -4873,6 +4973,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pallet-calculator",
   },
   {
+    category: "document",
+    name: "Papierformaten vergelijken",
+    slug: "paper-size-comparison",
+  },
+  {
     category: "math",
     name: "Papiergewicht berekenen",
     slug: "paper-weight-calculator",
@@ -4901,6 +5006,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Terugverdientijd berekenen",
     slug: "payback-period-calculator",
+  },
+  {
+    category: "time",
+    name: "Salariskalender maken",
+    slug: "payday-calendar-generator",
   },
   {
     category: "finance",
@@ -5103,6 +5213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "K/W-verhouding berekenen",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "Procentuele afwijking berekenen",
     slug: "percent-error-calculator",
@@ -5201,6 +5316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Debiet in een leiding berekenen",
     slug: "pipe-flow-rate-calculator",
+  },
+  {
+    category: "science",
+    name: "Drukverlies in leidingen berekenen",
+    slug: "pipe-pressure-drop-calculator",
   },
   {
     category: "science",
@@ -5431,6 +5551,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Breukenstroken om af te drukken",
     slug: "printable-fraction-strips",
+  },
+  {
+    category: "math",
+    name: "Honderdveld om af te drukken",
+    slug: "printable-hundreds-chart",
   },
   {
     category: "time",
@@ -5743,6 +5868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "math",
+    name: "Calculator voor relatief risico en oddsratio",
+    slug: "relative-risk-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Resterend filament berekenen",
     slug: "remaining-filament-calculator",
@@ -5781,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Sprekersnotities uit PowerPoint verwijderen",
     slug: "remove-powerpoint-notes",
+  },
+  {
+    category: "image",
+    name: "Foto’s hernoemen op opnamedatum",
+    slug: "rename-photos-by-date",
   },
   {
     category: "finance",
@@ -5928,6 +6063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roof-pitch-calculator",
   },
   {
+    category: "math",
+    name: "Dakshinglecalculator",
+    slug: "roof-shingle-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Kamerindeling planner",
     slug: "room-layout-planner",
@@ -6071,6 +6211,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Spreidingsdiagram maken",
     slug: "scatter-plot-maker",
+  },
+  {
+    category: "time",
+    name: "Schengencalculator voor de 90/180-dagenregel",
+    slug: "schengen-calculator",
   },
   {
     category: "math",
@@ -6273,6 +6418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "simple-interest-calculator",
   },
   {
+    category: "science",
+    name: "Slinger calculator",
+    slug: "simple-pendulum-calculator",
+  },
+  {
     category: "crypto",
     name: "SipHash-128-2-4-hash voor tekst of bestand",
     slug: "siphash-128-2-4-hash-text-or-file",
@@ -6398,6 +6548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spoke-length-calculator",
   },
   {
+    category: "audio",
+    name: "Spotify luisterstatistieken",
+    slug: "spotify-listening-stats",
+  },
+  {
     category: "spreadsheet",
     name: "Excel- en Apple Numbers-gegevens exporteren",
     slug: "spreadsheet-data-export",
@@ -6411,6 +6566,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Spritesheets maken en splitsen",
     slug: "sprite-sheet-tool",
+  },
+  {
+    category: "science",
+    name: "Rechte tandwielcalculator",
+    slug: "spur-gear-calculator",
   },
   {
     category: "developer",
@@ -6446,6 +6606,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Vingerafdruk van openbare SSH-sleutel",
     slug: "ssh-public-key-fingerprint",
+  },
+  {
+    category: "games",
+    name: "Stablefordcalculator",
+    slug: "stableford-calculator",
   },
   {
     category: "music",
@@ -6618,6 +6783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-optimizer",
   },
   {
+    category: "web",
+    name: "SVG-padlengte berekenen",
+    slug: "svg-path-length-calculator",
+  },
+  {
     category: "image",
     name: "SVG-sprites maken",
     slug: "svg-sprite-generator",
@@ -6671,6 +6841,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "Tabs naar spaties omzetten",
     slug: "tabs-to-spaces-converter",
+  },
+  {
+    category: "math",
+    name: "Taktijdcalculator",
+    slug: "takt-time-calculator",
   },
   {
     category: "math",
@@ -6786,6 +6961,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "TextGrid-editor",
     slug: "textgrid-editor",
+  },
+  {
+    category: "science",
+    name: "Dunne-lensformule berekenen",
+    slug: "thin-lens-equation-calculator",
   },
   {
     category: "image",
@@ -7273,6 +7453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vin-validator",
   },
   {
+    category: "diagram",
+    name: "Vioolplot maken",
+    slug: "violin-plot-maker",
+  },
+  {
     category: "network",
     name: "IPv4 VLSM-calculator",
     slug: "vlsm-calculator",
@@ -7298,6 +7483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "Calculator voor VSWR en retourverlies",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "WACC berekenen",
     slug: "wacc-calculator",
@@ -7306,6 +7496,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Taille-lengteverhouding berekenen",
     slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
+    name: "Lambrisering met lijsten berekenen",
+    slug: "wall-paneling-calculator",
   },
   {
     category: "math",
@@ -7386,6 +7581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Gewogen gemiddelde berekenen",
     slug: "weighted-average-calculator",
+  },
+  {
+    category: "science",
+    name: "Warmte-inbreng bij lassen berekenen",
+    slug: "welding-heat-input-calculator",
   },
   {
     category: "science",

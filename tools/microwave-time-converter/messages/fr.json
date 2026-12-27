@@ -1,0 +1,23 @@
+{
+  "settings": "Instructions de cuisson",
+  "minutes": "Minutes",
+  "seconds": "Secondes",
+  "package": "Puissance sur l’emballage",
+  "oven": "Votre micro-ondes",
+  "hint": "Utilisez la puissance de sortie du micro-ondes en watts, pas sa puissance électrique absorbée.",
+  "result": "Temps de chauffe estimé",
+  "units": "Minutes : secondes",
+  "note": "Suivez les instructions de l’emballage. Respectez le temps de repos indiqué et vérifiez que l’aliment est chaud partout.",
+  "chart": "Même étape de chauffe à d’autres puissances",
+  "power": "Puissance",
+  "time": "Temps",
+  "empty": "Saisissez un temps et les deux puissances.",
+  "invalid": "Utilisez des nombres entiers de 0 à 9999.",
+  "watts": "Saisissez un nombre entier de 1 à 9999 W.",
+  "zero": "Saisissez au moins une seconde de chauffe.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

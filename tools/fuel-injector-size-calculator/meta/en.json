@@ -1,0 +1,4 @@
+{
+  "name": "Fuel Injector Size Calculator",
+  "description": "Estimate port injector flow in cc/min and lb/h from engine power, BSFC and duty cycle. Enter an injector rating to estimate crankshaft power in hp and kW."
+}

@@ -1,0 +1,22 @@
+{
+  "spend": "Coûts commerciaux et marketing totaux",
+  "customers": "Nouveaux clients payants",
+  "hint": "Utilisez les coûts et les nouveaux clients de la même période d’acquisition. Gardez une seule devise.",
+  "optional": "Récupération du CAC (facultatif)",
+  "mrr": "Revenu mensuel récurrent des nouveaux clients",
+  "margin": "Marge brute (%)",
+  "amountError": "Saisissez un montant positif ou nul.",
+  "countError": "Saisissez un entier supérieur à zéro.",
+  "marginError": "Saisissez un pourcentage entre 0 et 100.",
+  "cac": "Coût par nouveau client (CAC)",
+  "profit": "Bénéfice brut mensuel par nouveau client",
+  "months": "Délai de récupération du CAC (mois)",
+  "none": "Sans bénéfice brut, le coût d’acquisition ne peut pas être récupéré.",
+  "prompt": "Saisissez les coûts d’acquisition et le nombre de nouveaux clients payants.",
+  "more": "Ajoutez le revenu mensuel et la marge brute pour estimer le délai.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

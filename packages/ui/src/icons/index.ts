@@ -168,6 +168,7 @@ export {
   ListMusic,
   Merge,
   Mic,
+  Microwave,
   Mouse,
   MousePointerClick,
   Music,

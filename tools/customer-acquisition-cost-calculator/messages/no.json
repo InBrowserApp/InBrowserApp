@@ -1,0 +1,22 @@
+{
+  "spend": "Totale salgs- og markedsføringskostnader",
+  "customers": "Nye betalende kunder",
+  "hint": "Bruk kostnader og nye kunder fra samme anskaffelsesperiode. Bruk én valuta.",
+  "optional": "Tilbakebetaling av CAC (valgfritt)",
+  "mrr": "Månedlig gjentakende inntekt fra nye kunder",
+  "margin": "Bruttomargin (%)",
+  "amountError": "Skriv inn null eller et positivt beløp.",
+  "countError": "Skriv inn et heltall større enn null.",
+  "marginError": "Skriv inn en prosent fra 0 til 100.",
+  "cac": "Kostnad per ny kunde (CAC)",
+  "profit": "Månedlig bruttofortjeneste per ny kunde",
+  "months": "Tilbakebetalingstid for CAC (måneder)",
+  "none": "Uten bruttofortjeneste kan anskaffelseskostnaden ikke dekkes inn.",
+  "prompt": "Skriv inn anskaffelseskostnader og antall nye betalende kunder.",
+  "more": "Legg til månedsinntekt og bruttomargin for å anslå tiden.",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

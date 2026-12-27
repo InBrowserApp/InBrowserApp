@@ -4,6 +4,9 @@ function unique(names: string[]) {
   const keys = names.map((s) => s.trim())
   return !keys.includes("") && new Set(keys).size === keys.length
 }
+export function uniqueAfterProtection(names: string[]) {
+  return unique(names.map(protect))
+}
 export function headers(records: string[][]) {
   const names = records[0]!
   return records.length > 1 && unique(names) ? names : null
@@ -23,8 +26,8 @@ export function unpivot(
   const header = [...ids.map((i) => names[i]!), attribute.trim(), value.trim()]
   if (!unique(header)) return { error: "collision" as const }
   if (
-    !unique(header.map(protect)) ||
-    !unique(measures.map((i) => protect(names[i]!)))
+    !uniqueAfterProtection(header) ||
+    !uniqueAfterProtection(measures.map((i) => names[i]!))
   )
     return { error: "exportCollision" as const }
 

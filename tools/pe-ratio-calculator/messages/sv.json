@@ -1,0 +1,21 @@
+{
+  "inputs": "Aktiekurs och vinst",
+  "price": "Aktuell aktiekurs",
+  "past": "Vinst per aktie senaste 12 månaderna",
+  "future": "Beräknad vinst per aktie nästa 12 månader",
+  "hint": "Ange ett eller båda värdena för vinst per aktie (EPS) i samma valuta som kursen. Använd minustecken för förlust.",
+  "invalid": "Ange högst 15 siffror utan tusentalsavgränsare.",
+  "positive": "Aktiekursen måste vara större än noll.",
+  "results": "Värdering",
+  "trailing": "Historiskt P/E",
+  "forward": "Framåtblickande P/E",
+  "yield": "Vinstavkastning",
+  "zero": "P/E är odefinierat när vinsten är noll.",
+  "loss": "Vid förlust är P/E-talet olämpligt för jämförelse.",
+  "empty": "Ange en aktiekurs och minst ett EPS-värde.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

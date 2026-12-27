@@ -1,0 +1,18 @@
+{
+  "input": "Wejściowy JSON",
+  "output": "Posortowany JSON",
+  "ascending": "Rosnąco",
+  "descending": "Malejąco",
+  "openFile": "Otwórz plik",
+  "reading": "Odczytywanie pliku…",
+  "fileError": "Nie można odczytać pliku. Wybierz plik JSON w UTF-8.",
+  "large": "Użyj maksymalnie 1 MiB JSON, 50 000 wartości i 64 poziomów zagnieżdżenia. Sformatowany wynik musi zmieścić się w 2 MiB.",
+  "duplicate": "Dwa klucze w tym samym obiekcie mają tę samą nazwę. Zmień nazwę lub usuń jeden przed sortowaniem.",
+  "invalid": "Sprawdź składnię JSON. Użyj podwójnych cudzysłowów, bez komentarzy i przecinków końcowych.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "download": "Pobierz JSON",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "finance",
+    name: "מחשבון התאמת מעסיק ל־⁦401(k)⁩",
+    slug: "401k-match-calculator",
+  },
+  {
     category: "science",
     name: "מחשבון טיימר 555",
     slug: "555-timer-calculator",
@@ -356,6 +361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "מחשבון נוכחות",
     slug: "attendance-calculator",
+  },
+  {
+    category: "audio",
+    name: "ממיר תוויות Audacity",
+    slug: "audacity-label-converter",
   },
   {
     category: "audio",
@@ -908,6 +918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bvh-viewer",
   },
   {
+    category: "math",
+    name: "מחשבון מידות לדלת ארון",
+    slug: "cabinet-door-size-calculator",
+  },
+  {
     category: "3d-cad",
     name: "מדידה בשרטוטי CAD דו־ממדיים",
     slug: "cad-measurement",
@@ -966,6 +981,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "מחשבון אקורדים לקאפו",
     slug: "capo-chord-transposer",
+  },
+  {
+    category: "science",
+    name: "מחשבון פליטות CO₂ לרכב",
+    slug: "car-co2-emissions-calculator",
   },
   {
     category: "finance",
@@ -1056,6 +1076,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "מחשבון מרכז מסה",
     slug: "center-of-mass-calculator",
+  },
+  {
+    category: "science",
+    name: "מחשבון כוח צנטריפטלי",
+    slug: "centripetal-force-calculator",
   },
   {
     category: "network",
@@ -1158,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chromatic-tuner",
   },
   {
+    category: "web",
+    name: "ממיר היסטוריית Chrome ל-CSV",
+    slug: "chrome-history-to-csv-converter",
+  },
+  {
     category: "network",
     name: "מציג Chrome NetLog",
     slug: "chrome-netlog-viewer",
@@ -1186,6 +1216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "מעגל הקווינטות האינטראקטיבי",
     slug: "circle-of-fifths",
+  },
+  {
+    category: "math",
+    name: "מחשבון גזרה לחצאית קלוש",
+    slug: "circle-skirt-calculator",
   },
   {
     category: "crypto",
@@ -1529,6 +1564,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "השחרת עמודות CSV",
+    slug: "csv-column-redactor",
+  },
+  {
+    category: "spreadsheet",
     name: "פרופיל נתוני CSV",
     slug: "csv-data-profiler",
   },
@@ -1568,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-splitter",
   },
   {
+    category: "spreadsheet",
+    name: "ממיר CSV ל־Aiken",
+    slug: "csv-to-aiken-converter",
+  },
+  {
     category: "geo",
     name: "ממיר CSV ל־GPX",
     slug: "csv-to-gpx-converter",
@@ -1581,6 +1626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "ממיר CSV → JSON",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "json",
+    name: "ממיר CSV ל-JSONL",
+    slug: "csv-to-jsonl-converter",
   },
   {
     category: "geo",
@@ -1671,6 +1721,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "מחשבון בד לווילונות",
     slug: "curtain-fabric-calculator",
+  },
+  {
+    category: "finance",
+    name: "מחשבון עלות רכישת לקוח",
+    slug: "customer-acquisition-cost-calculator",
   },
   {
     category: "finance",
@@ -2449,6 +2504,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון קורד לעצי הסקה",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון המבחן המדויק של פישר",
     slug: "fishers-exact-test-calculator",
   },
@@ -2568,6 +2628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fret-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון מבחן פרידמן",
+    slug: "friedman-test-calculator",
+  },
+  {
     category: "finance",
     name: "מחשבון עלות דלק",
     slug: "fuel-cost-calculator",
@@ -2576,6 +2641,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "מחשבון צריכת דלק",
     slug: "fuel-economy-calculator",
+  },
+  {
+    category: "science",
+    name: "מחשבון גודל מזרקי דלק",
+    slug: "fuel-injector-size-calculator",
   },
   {
     category: "diagram",
@@ -2806,6 +2876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "תיקון זמני מסלול GPX",
     slug: "gpx-time-shifter",
+  },
+  {
+    category: "geo",
+    name: "מחולל חותמות זמן ל-GPX",
+    slug: "gpx-timestamp-generator",
   },
   {
     category: "geo",
@@ -3503,6 +3578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "iso-week-number-calculator",
   },
   {
+    category: "pdf",
+    name: "מחולל נייר איזומטרי",
+    slug: "isometric-paper-generator",
+  },
+  {
     category: "developer",
     name: "ממיר ISZ ל־ISO",
     slug: "isz-to-iso-converter",
@@ -3546,6 +3626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "ממיר JSON ↔ JSONL",
     slug: "json-jsonl-converter",
+  },
+  {
+    category: "json",
+    name: "מיון מפתחות JSON",
+    slug: "json-key-sorter",
   },
   {
     category: "web",
@@ -4163,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbtiles-viewer",
   },
   {
+    category: "math",
+    name: "מחשבון מבחן מקנמר",
+    slug: "mcnemar-test-calculator",
+  },
+  {
     category: "crypto",
     name: "האש MD4 טקסט או קובץ",
     slug: "md4-hash-text-or-file",
@@ -4296,6 +4386,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "מציג קובצי Microsoft Word (DOC ו־DOCX)",
     slug: "microsoft-word-viewer",
+  },
+  {
+    category: "math",
+    name: "ממיר זמני מיקרוגל",
+    slug: "microwave-time-converter",
   },
   {
     category: "music",
@@ -4556,6 +4651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "מציג NetCDF Classic",
     slug: "netcdf-classic-viewer",
+  },
+  {
+    category: "video",
+    name: "סטטיסטיקות צפייה ב-Netflix",
+    slug: "netflix-viewing-stats",
   },
   {
     category: "document",
@@ -4873,6 +4973,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pallet-calculator",
   },
   {
+    category: "document",
+    name: "השוואת גדלי נייר",
+    slug: "paper-size-comparison",
+  },
+  {
     category: "math",
     name: "מחשבון משקל נייר",
     slug: "paper-weight-calculator",
@@ -4901,6 +5006,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "מחשבון תקופת החזר השקעה",
     slug: "payback-period-calculator",
+  },
+  {
+    category: "time",
+    name: "יצירת לוח מועדי תשלום שכר",
+    slug: "payday-calendar-generator",
   },
   {
     category: "finance",
@@ -5103,6 +5213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "מחשבון מכפיל רווח",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "מחשבון שגיאה באחוזים",
     slug: "percent-error-calculator",
@@ -5201,6 +5316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "מחשבון ספיקת צינור",
     slug: "pipe-flow-rate-calculator",
+  },
+  {
+    category: "science",
+    name: "מחשבון מפל לחץ בצינור",
+    slug: "pipe-pressure-drop-calculator",
   },
   {
     category: "science",
@@ -5431,6 +5551,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "רצועות שברים להדפסה",
     slug: "printable-fraction-strips",
+  },
+  {
+    category: "math",
+    name: "לוח המאה להדפסה",
+    slug: "printable-hundreds-chart",
   },
   {
     category: "time",
@@ -5743,6 +5868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "math",
+    name: "מחשבון סיכון יחסי ויחס סיכויים",
+    slug: "relative-risk-calculator",
+  },
+  {
     category: "3d-cad",
     name: "מחשבון פילמנט שנותר בסליל",
     slug: "remaining-filament-calculator",
@@ -5781,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "הסרת הערות דובר מ־PowerPoint",
     slug: "remove-powerpoint-notes",
+  },
+  {
+    category: "image",
+    name: "שינוי שמות תמונות לפי תאריך הצילום",
+    slug: "rename-photos-by-date",
   },
   {
     category: "finance",
@@ -5928,6 +6063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roof-pitch-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון רעפי אספלט לגג",
+    slug: "roof-shingle-calculator",
+  },
+  {
     category: "3d-cad",
     name: "תכנון סידור רהיטים בחדר",
     slug: "room-layout-planner",
@@ -6071,6 +6211,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "יצירת תרשים פיזור",
     slug: "scatter-plot-maker",
+  },
+  {
+    category: "time",
+    name: "מחשבון ימי שהייה בשנגן 90/180",
+    slug: "schengen-calculator",
   },
   {
     category: "math",
@@ -6273,6 +6418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "simple-interest-calculator",
   },
   {
+    category: "science",
+    name: "מחשבון מטוטלת פשוטה",
+    slug: "simple-pendulum-calculator",
+  },
+  {
     category: "crypto",
     name: "גיבוב טקסט או קובץ עם SipHash-128-2-4",
     slug: "siphash-128-2-4-hash-text-or-file",
@@ -6398,6 +6548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spoke-length-calculator",
   },
   {
+    category: "audio",
+    name: "סטטיסטיקות האזנה ב-Spotify",
+    slug: "spotify-listening-stats",
+  },
+  {
     category: "spreadsheet",
     name: "ייצוא נתונים מ־Excel ו־Apple Numbers",
     slug: "spreadsheet-data-export",
@@ -6411,6 +6566,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "אריזה ופיצול של גיליונות ספרייטים",
     slug: "sprite-sheet-tool",
+  },
+  {
+    category: "science",
+    name: "מחשבון גלגלי שיניים ישרים",
+    slug: "spur-gear-calculator",
   },
   {
     category: "developer",
@@ -6446,6 +6606,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "טביעת אצבע של מפתח ציבורי SSH",
     slug: "ssh-public-key-fingerprint",
+  },
+  {
+    category: "games",
+    name: "מחשבון סטייבלפורד",
+    slug: "stableford-calculator",
   },
   {
     category: "music",
@@ -6618,6 +6783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-optimizer",
   },
   {
+    category: "web",
+    name: "מחשבון אורך נתיב SVG",
+    slug: "svg-path-length-calculator",
+  },
+  {
     category: "image",
     name: "מחולל ספרייטים של SVG",
     slug: "svg-sprite-generator",
@@ -6671,6 +6841,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "המרת טאבים לרווחים",
     slug: "tabs-to-spaces-converter",
+  },
+  {
+    category: "math",
+    name: "מחשבון זמן טאקט",
+    slug: "takt-time-calculator",
   },
   {
     category: "math",
@@ -6786,6 +6961,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "עורך TextGrid",
     slug: "textgrid-editor",
+  },
+  {
+    category: "science",
+    name: "מחשבון משוואת העדשה הדקה",
+    slug: "thin-lens-equation-calculator",
   },
   {
     category: "image",
@@ -7273,6 +7453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vin-validator",
   },
   {
+    category: "diagram",
+    name: "מחולל תרשימי כינור",
+    slug: "violin-plot-maker",
+  },
+  {
     category: "network",
     name: "מחשבון VLSM לתת־רשתות IPv4",
     slug: "vlsm-calculator",
@@ -7298,6 +7483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "מחשבון VSWR והפסד החזרה",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "מחשבון עלות הון ממוצעת משוקללת WACC",
     slug: "wacc-calculator",
@@ -7306,6 +7496,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "מחשבון יחס היקף מותניים לגובה",
     slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
+    name: "מחשבון פריסת פסי קיר דקורטיביים",
+    slug: "wall-paneling-calculator",
   },
   {
     category: "math",
@@ -7386,6 +7581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "מחשבון ממוצע משוקלל",
     slug: "weighted-average-calculator",
+  },
+  {
+    category: "science",
+    name: "מחשבון כניסת חום בריתוך",
+    slug: "welding-heat-input-calculator",
   },
   {
     category: "science",

@@ -1,0 +1,4 @@
+{
+  "name": "JSON-sleutels sorteren",
+  "description": "Sorteer JSON-sleutels alfabetisch in geneste objecten, ook binnen arrays. Behoud de arrayvolgorde en grote getallen. Kopieer of download de gesorteerde JSON lokaal."
+}

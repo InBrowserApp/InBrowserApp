@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "finance",
+    name: "401(k) 雇主配比計算機",
+    slug: "401k-match-calculator",
+  },
+  {
     category: "science",
     name: "555 定時器計算機",
     slug: "555-timer-calculator",
@@ -356,6 +361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "出席率計算機",
     slug: "attendance-calculator",
+  },
+  {
+    category: "audio",
+    name: "Audacity 標籤轉換器",
+    slug: "audacity-label-converter",
   },
   {
     category: "audio",
@@ -908,6 +918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bvh-viewer",
   },
   {
+    category: "math",
+    name: "櫥櫃門尺寸計算機",
+    slug: "cabinet-door-size-calculator",
+  },
+  {
     category: "3d-cad",
     name: "2D CAD 測量",
     slug: "cad-measurement",
@@ -966,6 +981,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "移調夾和弦換算",
     slug: "capo-chord-transposer",
+  },
+  {
+    category: "science",
+    name: "汽車 CO₂ 排放計算機",
+    slug: "car-co2-emissions-calculator",
   },
   {
     category: "finance",
@@ -1056,6 +1076,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "質心計算機",
     slug: "center-of-mass-calculator",
+  },
+  {
+    category: "science",
+    name: "向心力計算機",
+    slug: "centripetal-force-calculator",
   },
   {
     category: "network",
@@ -1158,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chromatic-tuner",
   },
   {
+    category: "web",
+    name: "Chrome 瀏覽紀錄轉 CSV",
+    slug: "chrome-history-to-csv-converter",
+  },
+  {
     category: "network",
     name: "Chrome NetLog 檢視器",
     slug: "chrome-netlog-viewer",
@@ -1186,6 +1216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "互動式五度圈",
     slug: "circle-of-fifths",
+  },
+  {
+    category: "math",
+    name: "圓裙裁剪計算機",
+    slug: "circle-skirt-calculator",
   },
   {
     category: "crypto",
@@ -1529,6 +1564,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV 欄位去識別工具",
+    slug: "csv-column-redactor",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV 資料分析工具",
     slug: "csv-data-profiler",
   },
@@ -1568,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-splitter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV 轉 Aiken 轉換器",
+    slug: "csv-to-aiken-converter",
+  },
+  {
     category: "geo",
     name: "CSV 轉 GPX 轉換器",
     slug: "csv-to-gpx-converter",
@@ -1581,6 +1626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "CSV 轉 JSON 轉換器",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "json",
+    name: "CSV 轉 JSONL 轉換器",
+    slug: "csv-to-jsonl-converter",
   },
   {
     category: "geo",
@@ -1671,6 +1721,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "窗簾布料用量計算機",
     slug: "curtain-fabric-calculator",
+  },
+  {
+    category: "finance",
+    name: "客戶獲取成本計算機",
+    slug: "customer-acquisition-cost-calculator",
   },
   {
     category: "finance",
@@ -2449,6 +2504,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "木柴堆疊體積計算機",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "Fisher 精確檢定計算器",
     slug: "fishers-exact-test-calculator",
   },
@@ -2568,6 +2628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fret-calculator",
   },
   {
+    category: "math",
+    name: "Friedman 檢定計算機",
+    slug: "friedman-test-calculator",
+  },
+  {
     category: "finance",
     name: "油費計算機",
     slug: "fuel-cost-calculator",
@@ -2576,6 +2641,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "油耗計算機",
     slug: "fuel-economy-calculator",
+  },
+  {
+    category: "science",
+    name: "噴油嘴流量計算機",
+    slug: "fuel-injector-size-calculator",
   },
   {
     category: "diagram",
@@ -2806,6 +2876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "GPX 軌跡時間校正",
     slug: "gpx-time-shifter",
+  },
+  {
+    category: "geo",
+    name: "GPX 時間戳記產生器",
+    slug: "gpx-timestamp-generator",
   },
   {
     category: "geo",
@@ -3503,6 +3578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "iso-week-number-calculator",
   },
   {
+    category: "pdf",
+    name: "等角格紙產生器",
+    slug: "isometric-paper-generator",
+  },
+  {
     category: "developer",
     name: "ISZ 轉 ISO 轉換器",
     slug: "isz-to-iso-converter",
@@ -3546,6 +3626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON 與 JSONL 雙向轉換器",
     slug: "json-jsonl-converter",
+  },
+  {
+    category: "json",
+    name: "JSON 鍵排序工具",
+    slug: "json-key-sorter",
   },
   {
     category: "web",
@@ -4163,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbtiles-viewer",
   },
   {
+    category: "math",
+    name: "McNemar 檢定計算機",
+    slug: "mcnemar-test-calculator",
+  },
+  {
     category: "crypto",
     name: "MD4 雜湊文字或檔案",
     slug: "md4-hash-text-or-file",
@@ -4296,6 +4386,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Microsoft Word（DOC 與 DOCX）檢視器",
     slug: "microsoft-word-viewer",
+  },
+  {
+    category: "math",
+    name: "微波爐加熱時間換算器",
+    slug: "microwave-time-converter",
   },
   {
     category: "music",
@@ -4556,6 +4651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "NetCDF Classic 檢視器",
     slug: "netcdf-classic-viewer",
+  },
+  {
+    category: "video",
+    name: "Netflix 觀看統計",
+    slug: "netflix-viewing-stats",
   },
   {
     category: "document",
@@ -4873,6 +4973,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pallet-calculator",
   },
   {
+    category: "document",
+    name: "紙張尺寸比較",
+    slug: "paper-size-comparison",
+  },
+  {
     category: "math",
     name: "紙張重量計算機",
     slug: "paper-weight-calculator",
@@ -4901,6 +5006,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "投資回收期計算機",
     slug: "payback-period-calculator",
+  },
+  {
+    category: "time",
+    name: "發薪日曆產生器",
+    slug: "payday-calendar-generator",
   },
   {
     category: "finance",
@@ -5103,6 +5213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "本益比計算機",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "百分比誤差計算機",
     slug: "percent-error-calculator",
@@ -5201,6 +5316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "管道流量計算機",
     slug: "pipe-flow-rate-calculator",
+  },
+  {
+    category: "science",
+    name: "管道壓力損失計算機",
+    slug: "pipe-pressure-drop-calculator",
   },
   {
     category: "science",
@@ -5431,6 +5551,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "可列印分數條",
     slug: "printable-fraction-strips",
+  },
+  {
+    category: "math",
+    name: "可列印的百數表",
+    slug: "printable-hundreds-chart",
   },
   {
     category: "time",
@@ -5743,6 +5868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "math",
+    name: "相對風險與勝算比計算器",
+    slug: "relative-risk-calculator",
+  },
+  {
     category: "3d-cad",
     name: "3D 列印線材餘量計算機",
     slug: "remaining-filament-calculator",
@@ -5781,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "移除 PowerPoint 演講者備忘稿",
     slug: "remove-powerpoint-notes",
+  },
+  {
+    category: "image",
+    name: "依拍攝日期重新命名照片",
+    slug: "rename-photos-by-date",
   },
   {
     category: "finance",
@@ -5928,6 +6063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roof-pitch-calculator",
   },
   {
+    category: "math",
+    name: "瀝青瓦用量計算機",
+    slug: "roof-shingle-calculator",
+  },
+  {
     category: "3d-cad",
     name: "房間配置規劃工具",
     slug: "room-layout-planner",
@@ -6071,6 +6211,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "線上散佈圖產生器",
     slug: "scatter-plot-maker",
+  },
+  {
+    category: "time",
+    name: "申根區 90/180 天停留計算機",
+    slug: "schengen-calculator",
   },
   {
     category: "math",
@@ -6273,6 +6418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "simple-interest-calculator",
   },
   {
+    category: "science",
+    name: "單擺計算機",
+    slug: "simple-pendulum-calculator",
+  },
+  {
     category: "crypto",
     name: "SipHash-128-2-4 文字或檔案雜湊",
     slug: "siphash-128-2-4-hash-text-or-file",
@@ -6398,6 +6548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spoke-length-calculator",
   },
   {
+    category: "audio",
+    name: "Spotify 收聽統計",
+    slug: "spotify-listening-stats",
+  },
+  {
     category: "spreadsheet",
     name: "Excel 與 Apple Numbers 資料匯出工具",
     slug: "spreadsheet-data-export",
@@ -6411,6 +6566,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "精靈圖集打包與切割",
     slug: "sprite-sheet-tool",
+  },
+  {
+    category: "science",
+    name: "直齒輪計算機",
+    slug: "spur-gear-calculator",
   },
   {
     category: "developer",
@@ -6446,6 +6606,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "SSH 公開金鑰指紋",
     slug: "ssh-public-key-fingerprint",
+  },
+  {
+    category: "games",
+    name: "高爾夫 Stableford 計分器",
+    slug: "stableford-calculator",
   },
   {
     category: "music",
@@ -6618,6 +6783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-optimizer",
   },
   {
+    category: "web",
+    name: "SVG 路徑長度計算機",
+    slug: "svg-path-length-calculator",
+  },
+  {
     category: "image",
     name: "SVG Sprite 產生器",
     slug: "svg-sprite-generator",
@@ -6671,6 +6841,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "Tab 與空格轉換器",
     slug: "tabs-to-spaces-converter",
+  },
+  {
+    category: "math",
+    name: "生產節拍計算機",
+    slug: "takt-time-calculator",
   },
   {
     category: "math",
@@ -6786,6 +6961,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "TextGrid 編輯器",
     slug: "textgrid-editor",
+  },
+  {
+    category: "science",
+    name: "薄透鏡公式計算機",
+    slug: "thin-lens-equation-calculator",
   },
   {
     category: "image",
@@ -7273,6 +7453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vin-validator",
   },
   {
+    category: "diagram",
+    name: "小提琴圖產生器",
+    slug: "violin-plot-maker",
+  },
+  {
     category: "network",
     name: "IPv4 VLSM 子網路計算機",
     slug: "vlsm-calculator",
@@ -7298,6 +7483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "駐波比與回波損耗計算機",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "加權平均資金成本計算機",
     slug: "wacc-calculator",
@@ -7306,6 +7496,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "腰高比計算器",
     slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
+    name: "牆面線板分格計算機",
+    slug: "wall-paneling-calculator",
   },
   {
     category: "math",
@@ -7386,6 +7581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "加權平均數計算機",
     slug: "weighted-average-calculator",
+  },
+  {
+    category: "science",
+    name: "焊接熱輸入計算機",
+    slug: "welding-heat-input-calculator",
   },
   {
     category: "science",

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choose history JSON",
+  "changeFile": "Change file",
+  "dropHint": "Drop your Chrome history JSON here",
+  "privacy": "Your history stays in this browser. No pages are opened.",
+  "example": "Try an example",
+  "clear": "Clear",
+  "download": "Download CSV",
+  "busy": "Reading visits…",
+  "error": "Could not read this file. Choose the extracted UTF-8 JSON file.",
+  "large": "Choose a file up to 50 MiB with at most 250,000 visits.",
+  "invalid": "Choose a Chrome export with a Browser History array. Every visit needs a URL and a valid time_usec timestamp.",
+  "empty": "This Chrome history export contains no visits.",
+  "total": "Visits",
+  "sites": "Unique hostnames",
+  "preview": "Preview of up to 10 visits. The CSV includes every visit and full URLs, which can reveal private searches.",
+  "time": "Visited (UTC)",
+  "host": "Hostname",
+  "title": "Page title",
+  "sampleArticle": "City park map",
+  "sampleBook": "Library opening hours"
+}

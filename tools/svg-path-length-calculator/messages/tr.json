@@ -1,0 +1,23 @@
+{
+  "data": "SVG yol verisi (d)",
+  "hint": "Yalnızca d özniteliğinin değerini tırnak veya SVG etiketleri olmadan yapıştırın.",
+  "clear": "Temizle",
+  "example": "Örnek yükle",
+  "length": "Toplam uzunluk",
+  "units": "SVG kullanıcı birimleri",
+  "bounds": "Sınırlayıcı kutu",
+  "width": "Genişlik",
+  "height": "Yükseklik",
+  "preview": "Yol önizlemesi",
+  "position": "Yol üzerindeki konum",
+  "distance": "Mesafe",
+  "point": "Nokta (x, y)",
+  "copyLength": "Uzunluğu kopyala",
+  "copyPoint": "Koordinatları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "empty": "Önizleme ve ölçümleri görmek için yol verisi girin.",
+  "invalid": "Yol verisini kontrol edin. M veya m ile başlayın ve her komutu tamamlayın.",
+  "limit": "En fazla 50.000 karakter kullanın ve sayıları −10.000.000 ile 10.000.000 arasında tutun.",
+  "zero": "Yolun ölçülebilir uzunluğu yok. Bir çizgi veya eğri ekleyin."
+}

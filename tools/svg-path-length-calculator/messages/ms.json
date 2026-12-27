@@ -1,0 +1,23 @@
+{
+  "data": "Data laluan SVG (d)",
+  "hint": "Tampal nilai atribut d sahaja tanpa petikan atau tag SVG.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "length": "Jumlah panjang",
+  "units": "Unit pengguna SVG",
+  "bounds": "Kotak sempadan",
+  "width": "Lebar",
+  "height": "Tinggi",
+  "preview": "Pratonton laluan",
+  "position": "Kedudukan sepanjang laluan",
+  "distance": "Jarak",
+  "point": "Titik (x, y)",
+  "copyLength": "Salin panjang",
+  "copyPoint": "Salin koordinat",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "empty": "Masukkan data laluan untuk melihat pratonton dan ukuran.",
+  "invalid": "Semak data laluan. Mulakan dengan M atau m dan lengkapkan setiap arahan.",
+  "limit": "Maksimum 50,000 aksara dan nombor antara −10,000,000 hingga 10,000,000.",
+  "zero": "Laluan tiada panjang boleh diukur. Tambah garis atau lengkung."
+}

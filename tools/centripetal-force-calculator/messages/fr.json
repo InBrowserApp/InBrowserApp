@@ -1,0 +1,22 @@
+{
+  "radius": "Rayon",
+  "speed": "Vitesse ou fréquence de rotation",
+  "mass": "Masse (facultatif)",
+  "radiusUnit": "Unité du rayon",
+  "speedUnit": "Unité de vitesse ou rotation",
+  "massUnit": "Unité de masse",
+  "force": "Force centripète",
+  "acceleration": "Accélération centripète",
+  "linear": "Vitesse tangentielle",
+  "angular": "Vitesse angulaire",
+  "rpm": "Fréquence de rotation",
+  "period": "Temps par tour",
+  "addMass": "Saisissez la masse pour calculer la force.",
+  "positive": "Saisissez un nombre positif sans séparateur de milliers.",
+  "limit": "Utilisez des valeurs moins extrêmes pour garder le résultat dans la plage.",
+  "empty": "Saisissez un rayon et une vitesse ou fréquence de rotation.",
+  "reset": "Réinitialiser",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

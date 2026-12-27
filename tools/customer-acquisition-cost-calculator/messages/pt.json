@@ -1,0 +1,22 @@
+{
+  "spend": "Custos totais de vendas e marketing",
+  "customers": "Novos clientes pagantes",
+  "hint": "Use custos e novos clientes do mesmo período de aquisição. Mantenha uma só moeda.",
+  "optional": "Retorno do CAC (opcional)",
+  "mrr": "Receita recorrente mensal dos novos clientes",
+  "margin": "Margem bruta (%)",
+  "amountError": "Insira zero ou um valor positivo.",
+  "countError": "Insira um número inteiro maior que zero.",
+  "marginError": "Insira uma porcentagem de 0 a 100.",
+  "cac": "Custo por novo cliente (CAC)",
+  "profit": "Lucro bruto mensal por novo cliente",
+  "months": "Prazo de retorno do CAC (meses)",
+  "none": "Sem lucro bruto, o custo de aquisição não pode ser recuperado.",
+  "prompt": "Insira os custos de aquisição e o número de novos clientes pagantes.",
+  "more": "Adicione a receita mensal e a margem bruta para estimar o retorno.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

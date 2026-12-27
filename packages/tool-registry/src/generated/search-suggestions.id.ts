@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "finance",
+    name: "Kalkulator Padanan 401(k)",
+    slug: "401k-match-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator Timer 555",
     slug: "555-timer-calculator",
@@ -356,6 +361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator Kehadiran",
     slug: "attendance-calculator",
+  },
+  {
+    category: "audio",
+    name: "Konverter Label Audacity",
+    slug: "audacity-label-converter",
   },
   {
     category: "audio",
@@ -908,6 +918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bvh-viewer",
   },
   {
+    category: "math",
+    name: "Kalkulator Ukuran Pintu Kabinet",
+    slug: "cabinet-door-size-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Pengukuran CAD 2D",
     slug: "cad-measurement",
@@ -966,6 +981,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Konversi Kunci Gitar dengan Capo",
     slug: "capo-chord-transposer",
+  },
+  {
+    category: "science",
+    name: "Kalkulator Emisi CO₂ Mobil",
+    slug: "car-co2-emissions-calculator",
   },
   {
     category: "finance",
@@ -1056,6 +1076,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Kalkulator Pusat Massa",
     slug: "center-of-mass-calculator",
+  },
+  {
+    category: "science",
+    name: "Kalkulator Gaya Sentripetal",
+    slug: "centripetal-force-calculator",
   },
   {
     category: "network",
@@ -1158,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chromatic-tuner",
   },
   {
+    category: "web",
+    name: "Konverter Riwayat Chrome ke CSV",
+    slug: "chrome-history-to-csv-converter",
+  },
+  {
     category: "network",
     name: "Penampil NetLog Chrome",
     slug: "chrome-netlog-viewer",
@@ -1186,6 +1216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Lingkaran Kuint Interaktif",
     slug: "circle-of-fifths",
+  },
+  {
+    category: "math",
+    name: "Kalkulator Pola Rok Lingkaran",
+    slug: "circle-skirt-calculator",
   },
   {
     category: "crypto",
@@ -1529,6 +1564,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Penyunting Kolom CSV",
+    slug: "csv-column-redactor",
+  },
+  {
+    category: "spreadsheet",
     name: "Pemprofil Data CSV",
     slug: "csv-data-profiler",
   },
@@ -1568,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-splitter",
   },
   {
+    category: "spreadsheet",
+    name: "Konverter CSV ke Aiken",
+    slug: "csv-to-aiken-converter",
+  },
+  {
     category: "geo",
     name: "Konverter CSV ke GPX",
     slug: "csv-to-gpx-converter",
@@ -1581,6 +1626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Pengonversi CSV → JSON",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "json",
+    name: "Konverter CSV ke JSONL",
+    slug: "csv-to-jsonl-converter",
   },
   {
     category: "geo",
@@ -1671,6 +1721,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator Kain Gorden",
     slug: "curtain-fabric-calculator",
+  },
+  {
+    category: "finance",
+    name: "Kalkulator Biaya Akuisisi Pelanggan",
+    slug: "customer-acquisition-cost-calculator",
   },
   {
     category: "finance",
@@ -2449,6 +2504,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Cord Kayu Bakar",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Uji Eksak Fisher",
     slug: "fishers-exact-test-calculator",
   },
@@ -2568,6 +2628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fret-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Uji Friedman",
+    slug: "friedman-test-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator Biaya BBM",
     slug: "fuel-cost-calculator",
@@ -2576,6 +2641,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator Konsumsi BBM",
     slug: "fuel-economy-calculator",
+  },
+  {
+    category: "science",
+    name: "Kalkulator Ukuran Injektor Bahan Bakar",
+    slug: "fuel-injector-size-calculator",
   },
   {
     category: "diagram",
@@ -2806,6 +2876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Koreksi Waktu GPX",
     slug: "gpx-time-shifter",
+  },
+  {
+    category: "geo",
+    name: "Pembuat Cap Waktu GPX",
+    slug: "gpx-timestamp-generator",
   },
   {
     category: "geo",
@@ -3503,6 +3578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "iso-week-number-calculator",
   },
   {
+    category: "pdf",
+    name: "Pembuat Kertas Isometrik",
+    slug: "isometric-paper-generator",
+  },
+  {
     category: "developer",
     name: "Konverter ISZ ke ISO",
     slug: "isz-to-iso-converter",
@@ -3546,6 +3626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Konverter JSON ↔ JSONL",
     slug: "json-jsonl-converter",
+  },
+  {
+    category: "json",
+    name: "Pengurut Kunci JSON",
+    slug: "json-key-sorter",
   },
   {
     category: "web",
@@ -4163,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbtiles-viewer",
   },
   {
+    category: "math",
+    name: "Kalkulator Uji McNemar",
+    slug: "mcnemar-test-calculator",
+  },
+  {
     category: "crypto",
     name: "Hash MD4 Teks atau File",
     slug: "md4-hash-text-or-file",
@@ -4296,6 +4386,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Penampil Microsoft Word (DOC dan DOCX)",
     slug: "microsoft-word-viewer",
+  },
+  {
+    category: "math",
+    name: "Konverter Waktu Microwave",
+    slug: "microwave-time-converter",
   },
   {
     category: "music",
@@ -4556,6 +4651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Penampil NetCDF Classic",
     slug: "netcdf-classic-viewer",
+  },
+  {
+    category: "video",
+    name: "Statistik Tontonan Netflix",
+    slug: "netflix-viewing-stats",
   },
   {
     category: "document",
@@ -4873,6 +4973,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pallet-calculator",
   },
   {
+    category: "document",
+    name: "Perbandingan Ukuran Kertas",
+    slug: "paper-size-comparison",
+  },
+  {
     category: "math",
     name: "Kalkulator Berat Kertas",
     slug: "paper-weight-calculator",
@@ -4901,6 +5006,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Kalkulator Payback Period",
     slug: "payback-period-calculator",
+  },
+  {
+    category: "time",
+    name: "Pembuat Kalender Gajian",
+    slug: "payday-calendar-generator",
   },
   {
     category: "finance",
@@ -5103,6 +5213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "Kalkulator Rasio P/E",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator Persentase Galat",
     slug: "percent-error-calculator",
@@ -5201,6 +5316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Kalkulator Laju Aliran Pipa",
     slug: "pipe-flow-rate-calculator",
+  },
+  {
+    category: "science",
+    name: "Kalkulator Penurunan Tekanan Pipa",
+    slug: "pipe-pressure-drop-calculator",
   },
   {
     category: "science",
@@ -5431,6 +5551,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Potongan Pecahan Siap Cetak",
     slug: "printable-fraction-strips",
+  },
+  {
+    category: "math",
+    name: "Tabel Angka 1–100 Siap Cetak",
+    slug: "printable-hundreds-chart",
   },
   {
     category: "time",
@@ -5743,6 +5868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "math",
+    name: "Kalkulator Risiko Relatif dan Rasio Odds",
+    slug: "relative-risk-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Kalkulator Sisa Filamen",
     slug: "remaining-filament-calculator",
@@ -5781,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Hapus Catatan Pembicara dari PowerPoint",
     slug: "remove-powerpoint-notes",
+  },
+  {
+    category: "image",
+    name: "Ubah Nama Foto Berdasarkan Tanggal Pengambilan",
+    slug: "rename-photos-by-date",
   },
   {
     category: "finance",
@@ -5928,6 +6063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roof-pitch-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Sirap Atap",
+    slug: "roof-shingle-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Perencana Tata Letak Ruangan",
     slug: "room-layout-planner",
@@ -6071,6 +6211,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Pembuat Diagram Pencar",
     slug: "scatter-plot-maker",
+  },
+  {
+    category: "time",
+    name: "Kalkulator Masa Tinggal Schengen 90/180 Hari",
+    slug: "schengen-calculator",
   },
   {
     category: "math",
@@ -6273,6 +6418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "simple-interest-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Bandul Sederhana",
+    slug: "simple-pendulum-calculator",
+  },
+  {
     category: "crypto",
     name: "Hash Teks atau File SipHash-128-2-4",
     slug: "siphash-128-2-4-hash-text-or-file",
@@ -6398,6 +6548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spoke-length-calculator",
   },
   {
+    category: "audio",
+    name: "Statistik Mendengarkan Spotify",
+    slug: "spotify-listening-stats",
+  },
+  {
     category: "spreadsheet",
     name: "Pengekspor Data Excel dan Apple Numbers",
     slug: "spreadsheet-data-export",
@@ -6411,6 +6566,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Gabungkan dan Pisahkan Sprite Sheet",
     slug: "sprite-sheet-tool",
+  },
+  {
+    category: "science",
+    name: "Kalkulator Roda Gigi Lurus",
+    slug: "spur-gear-calculator",
   },
   {
     category: "developer",
@@ -6446,6 +6606,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Sidik Jari Kunci Publik SSH",
     slug: "ssh-public-key-fingerprint",
+  },
+  {
+    category: "games",
+    name: "Kalkulator Stableford",
+    slug: "stableford-calculator",
   },
   {
     category: "music",
@@ -6618,6 +6783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-optimizer",
   },
   {
+    category: "web",
+    name: "Kalkulator Panjang Jalur SVG",
+    slug: "svg-path-length-calculator",
+  },
+  {
     category: "image",
     name: "Pembuat Sprite SVG",
     slug: "svg-sprite-generator",
@@ -6671,6 +6841,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "Konverter Tab ke Spasi",
     slug: "tabs-to-spaces-converter",
+  },
+  {
+    category: "math",
+    name: "Kalkulator Waktu Takt",
+    slug: "takt-time-calculator",
   },
   {
     category: "math",
@@ -6786,6 +6961,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "Editor TextGrid",
     slug: "textgrid-editor",
+  },
+  {
+    category: "science",
+    name: "Kalkulator Persamaan Lensa Tipis",
+    slug: "thin-lens-equation-calculator",
   },
   {
     category: "image",
@@ -7273,6 +7453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vin-validator",
   },
   {
+    category: "diagram",
+    name: "Pembuat Violin Plot",
+    slug: "violin-plot-maker",
+  },
+  {
     category: "network",
     name: "Kalkulator Subnet IPv4 VLSM",
     slug: "vlsm-calculator",
@@ -7298,6 +7483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator VSWR dan Return Loss",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator WACC",
     slug: "wacc-calculator",
@@ -7306,6 +7496,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator Rasio Lingkar Pinggang terhadap Tinggi Badan",
     slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
+    name: "Kalkulator Jarak Lis Dinding",
+    slug: "wall-paneling-calculator",
   },
   {
     category: "math",
@@ -7386,6 +7581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator Rata-Rata Tertimbang",
     slug: "weighted-average-calculator",
+  },
+  {
+    category: "science",
+    name: "Kalkulator Masukan Panas Pengelasan",
+    slug: "welding-heat-input-calculator",
   },
   {
     category: "science",

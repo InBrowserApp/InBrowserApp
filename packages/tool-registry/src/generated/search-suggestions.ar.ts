@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "finance",
+    name: "حاسبة مساهمة صاحب العمل في ⁦401(k)⁩",
+    slug: "401k-match-calculator",
+  },
+  {
     category: "science",
     name: "حاسبة المؤقت 555",
     slug: "555-timer-calculator",
@@ -356,6 +361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "حاسبة نسبة الحضور",
     slug: "attendance-calculator",
+  },
+  {
+    category: "audio",
+    name: "محوّل علامات Audacity",
+    slug: "audacity-label-converter",
   },
   {
     category: "audio",
@@ -908,6 +918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bvh-viewer",
   },
   {
+    category: "math",
+    name: "حاسبة مقاس باب الخزانة",
+    slug: "cabinet-door-size-calculator",
+  },
+  {
     category: "3d-cad",
     name: "القياس في رسومات CAD ثنائية الأبعاد",
     slug: "cad-measurement",
@@ -966,6 +981,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "تحويل كوردات الغيتار بالكابو",
     slug: "capo-chord-transposer",
+  },
+  {
+    category: "science",
+    name: "حاسبة انبعاثات CO₂ للسيارة",
+    slug: "car-co2-emissions-calculator",
   },
   {
     category: "finance",
@@ -1056,6 +1076,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "حاسبة مركز الكتلة",
     slug: "center-of-mass-calculator",
+  },
+  {
+    category: "science",
+    name: "حاسبة القوة الجاذبة المركزية",
+    slug: "centripetal-force-calculator",
   },
   {
     category: "network",
@@ -1158,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chromatic-tuner",
   },
   {
+    category: "web",
+    name: "محول سجل Chrome إلى CSV",
+    slug: "chrome-history-to-csv-converter",
+  },
+  {
     category: "network",
     name: "عارض Chrome NetLog",
     slug: "chrome-netlog-viewer",
@@ -1186,6 +1216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "دائرة الخامسات التفاعلية",
     slug: "circle-of-fifths",
+  },
+  {
+    category: "math",
+    name: "حاسبة باترون التنورة الكلوش",
+    slug: "circle-skirt-calculator",
   },
   {
     category: "crypto",
@@ -1529,6 +1564,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "تنقيح أعمدة CSV",
+    slug: "csv-column-redactor",
+  },
+  {
+    category: "spreadsheet",
     name: "تحليل بيانات CSV",
     slug: "csv-data-profiler",
   },
@@ -1568,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-splitter",
   },
   {
+    category: "spreadsheet",
+    name: "محوّل CSV إلى Aiken",
+    slug: "csv-to-aiken-converter",
+  },
+  {
     category: "geo",
     name: "محوّل CSV إلى GPX",
     slug: "csv-to-gpx-converter",
@@ -1581,6 +1626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "محول CSV → JSON",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "json",
+    name: "محول CSV إلى JSONL",
+    slug: "csv-to-jsonl-converter",
   },
   {
     category: "geo",
@@ -1671,6 +1721,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "حاسبة قماش الستائر",
     slug: "curtain-fabric-calculator",
+  },
+  {
+    category: "finance",
+    name: "حاسبة تكلفة اكتساب العميل",
+    slug: "customer-acquisition-cost-calculator",
   },
   {
     category: "finance",
@@ -2449,6 +2504,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة كورد الحطب",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة اختبار فيشر الدقيق",
     slug: "fishers-exact-test-calculator",
   },
@@ -2568,6 +2628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fret-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة اختبار فريدمان",
+    slug: "friedman-test-calculator",
+  },
+  {
     category: "finance",
     name: "حاسبة تكلفة الوقود",
     slug: "fuel-cost-calculator",
@@ -2576,6 +2641,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "حاسبة استهلاك الوقود",
     slug: "fuel-economy-calculator",
+  },
+  {
+    category: "science",
+    name: "حاسبة حجم حاقن الوقود",
+    slug: "fuel-injector-size-calculator",
   },
   {
     category: "diagram",
@@ -2806,6 +2876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "تصحيح توقيت مسارات GPX",
     slug: "gpx-time-shifter",
+  },
+  {
+    category: "geo",
+    name: "مولّد الطوابع الزمنية لـ GPX",
+    slug: "gpx-timestamp-generator",
   },
   {
     category: "geo",
@@ -3503,6 +3578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "iso-week-number-calculator",
   },
   {
+    category: "pdf",
+    name: "مولّد ورق الرسم الأيزومتري",
+    slug: "isometric-paper-generator",
+  },
+  {
     category: "developer",
     name: "محوّل ISZ إلى ISO",
     slug: "isz-to-iso-converter",
@@ -3546,6 +3626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "محوّل JSON ↔ JSONL",
     slug: "json-jsonl-converter",
+  },
+  {
+    category: "json",
+    name: "ترتيب مفاتيح JSON",
+    slug: "json-key-sorter",
   },
   {
     category: "web",
@@ -4163,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbtiles-viewer",
   },
   {
+    category: "math",
+    name: "حاسبة اختبار مكنيمار",
+    slug: "mcnemar-test-calculator",
+  },
+  {
     category: "crypto",
     name: "تجزئة MD4 للنص أو الملف",
     slug: "md4-hash-text-or-file",
@@ -4296,6 +4386,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "عارض Microsoft Word (DOC وDOCX)",
     slug: "microsoft-word-viewer",
+  },
+  {
+    category: "math",
+    name: "محول وقت الميكروويف",
+    slug: "microwave-time-converter",
   },
   {
     category: "music",
@@ -4556,6 +4651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "عارض NetCDF Classic",
     slug: "netcdf-classic-viewer",
+  },
+  {
+    category: "video",
+    name: "إحصاءات مشاهدة Netflix",
+    slug: "netflix-viewing-stats",
   },
   {
     category: "document",
@@ -4873,6 +4973,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pallet-calculator",
   },
   {
+    category: "document",
+    name: "مقارنة مقاسات الورق",
+    slug: "paper-size-comparison",
+  },
+  {
     category: "math",
     name: "حاسبة وزن الورق",
     slug: "paper-weight-calculator",
@@ -4901,6 +5006,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "حاسبة فترة استرداد الاستثمار",
     slug: "payback-period-calculator",
+  },
+  {
+    category: "time",
+    name: "إنشاء تقويم مواعيد صرف الرواتب",
+    slug: "payday-calendar-generator",
   },
   {
     category: "finance",
@@ -5103,6 +5213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "حاسبة مكرر الربحية",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "حاسبة الخطأ المئوي",
     slug: "percent-error-calculator",
@@ -5201,6 +5316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "حاسبة معدل تدفق الأنابيب",
     slug: "pipe-flow-rate-calculator",
+  },
+  {
+    category: "science",
+    name: "حاسبة هبوط الضغط في الأنابيب",
+    slug: "pipe-pressure-drop-calculator",
   },
   {
     category: "science",
@@ -5431,6 +5551,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "شرائط الكسور القابلة للطباعة",
     slug: "printable-fraction-strips",
+  },
+  {
+    category: "math",
+    name: "لوحة المئة للطباعة",
+    slug: "printable-hundreds-chart",
   },
   {
     category: "time",
@@ -5743,6 +5868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "math",
+    name: "حاسبة الخطر النسبي ونسبة الأرجحية",
+    slug: "relative-risk-calculator",
+  },
+  {
     category: "3d-cad",
     name: "حاسبة خيط الطباعة المتبقي",
     slug: "remaining-filament-calculator",
@@ -5781,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "إزالة ملاحظات المحاضر من PowerPoint",
     slug: "remove-powerpoint-notes",
+  },
+  {
+    category: "image",
+    name: "إعادة تسمية الصور حسب تاريخ الالتقاط",
+    slug: "rename-photos-by-date",
   },
   {
     category: "finance",
@@ -5928,6 +6063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roof-pitch-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة ألواح السقف الإسفلتية",
+    slug: "roof-shingle-calculator",
+  },
+  {
     category: "3d-cad",
     name: "مخطط توزيع الأثاث",
     slug: "room-layout-planner",
@@ -6071,6 +6211,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "إنشاء مخطط مبعثر",
     slug: "scatter-plot-maker",
+  },
+  {
+    category: "time",
+    name: "حاسبة أيام الإقامة في شنغن 90/180",
+    slug: "schengen-calculator",
   },
   {
     category: "math",
@@ -6273,6 +6418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "simple-interest-calculator",
   },
   {
+    category: "science",
+    name: "حاسبة البندول البسيط",
+    slug: "simple-pendulum-calculator",
+  },
+  {
     category: "crypto",
     name: "حساب تجزئة SipHash-128-2-4 للنص أو الملف",
     slug: "siphash-128-2-4-hash-text-or-file",
@@ -6398,6 +6548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spoke-length-calculator",
   },
   {
+    category: "audio",
+    name: "إحصاءات الاستماع على Spotify",
+    slug: "spotify-listening-stats",
+  },
+  {
     category: "spreadsheet",
     name: "مصدّر بيانات Excel وApple Numbers",
     slug: "spreadsheet-data-export",
@@ -6411,6 +6566,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "تجميع لوحات السبرايت وتقسيمها",
     slug: "sprite-sheet-tool",
+  },
+  {
+    category: "science",
+    name: "حاسبة التروس المستقيمة",
+    slug: "spur-gear-calculator",
   },
   {
     category: "developer",
@@ -6446,6 +6606,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "بصمة مفتاح SSH العام",
     slug: "ssh-public-key-fingerprint",
+  },
+  {
+    category: "games",
+    name: "حاسبة ستابلفورد",
+    slug: "stableford-calculator",
   },
   {
     category: "music",
@@ -6618,6 +6783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-optimizer",
   },
   {
+    category: "web",
+    name: "حاسبة طول مسار SVG",
+    slug: "svg-path-length-calculator",
+  },
+  {
     category: "image",
     name: "مولّد سبرايت SVG",
     slug: "svg-sprite-generator",
@@ -6671,6 +6841,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "تحويل علامات الجدولة إلى مسافات",
     slug: "tabs-to-spaces-converter",
+  },
+  {
+    category: "math",
+    name: "حاسبة زمن التاكت",
+    slug: "takt-time-calculator",
   },
   {
     category: "math",
@@ -6786,6 +6961,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "محرّر TextGrid",
     slug: "textgrid-editor",
+  },
+  {
+    category: "science",
+    name: "حاسبة معادلة العدسة الرقيقة",
+    slug: "thin-lens-equation-calculator",
   },
   {
     category: "image",
@@ -7273,6 +7453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vin-validator",
   },
   {
+    category: "diagram",
+    name: "أداة رسم مخطط الكمان",
+    slug: "violin-plot-maker",
+  },
+  {
     category: "network",
     name: "حاسبة الشبكات الفرعية VLSM لعناوين IPv4",
     slug: "vlsm-calculator",
@@ -7298,6 +7483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "حاسبة VSWR وفقد الإرجاع",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "حاسبة المتوسط المرجح لتكلفة رأس المال WACC",
     slug: "wacc-calculator",
@@ -7306,6 +7496,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "حاسبة نسبة محيط الخصر إلى الطول",
     slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
+    name: "حاسبة توزيع براويز الحائط",
+    slug: "wall-paneling-calculator",
   },
   {
     category: "math",
@@ -7386,6 +7581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "حاسبة المتوسط الموزون",
     slug: "weighted-average-calculator",
+  },
+  {
+    category: "science",
+    name: "حاسبة المدخل الحراري للحام",
+    slug: "welding-heat-input-calculator",
   },
   {
     category: "science",

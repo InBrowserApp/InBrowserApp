@@ -1,0 +1,4 @@
+{
+  "name": "Konverter CSV ke JSONL",
+  "description": "Konversi CSV atau TSV ke JSON Lines (NDJSON) di browser. Pertahankan ID sebagai teks atau deteksi nilai JSON, pratinjau objek per baris, dan unduh file .jsonl."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora do teste de Friedman",
+  "description": "Compare três ou mais amostras relacionadas com o teste de Friedman. Cole medições repetidas para obter Q corrigido para empates, um valor p aproximado, W de Kendall e postos médios."
+}

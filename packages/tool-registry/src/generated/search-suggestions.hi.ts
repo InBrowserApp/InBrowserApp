@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "finance",
+    name: "401(k) नियोक्ता मैच कैलकुलेटर",
+    slug: "401k-match-calculator",
+  },
+  {
     category: "science",
     name: "555 टाइमर कैलकुलेटर",
     slug: "555-timer-calculator",
@@ -356,6 +361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "उपस्थिति कैलकुलेटर",
     slug: "attendance-calculator",
+  },
+  {
+    category: "audio",
+    name: "Audacity लेबल कन्वर्टर",
+    slug: "audacity-label-converter",
   },
   {
     category: "audio",
@@ -908,6 +918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bvh-viewer",
   },
   {
+    category: "math",
+    name: "कैबिनेट दरवाज़े का आकार कैलकुलेटर",
+    slug: "cabinet-door-size-calculator",
+  },
+  {
     category: "3d-cad",
     name: "2D CAD माप",
     slug: "cad-measurement",
@@ -966,6 +981,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "गिटार कैपो कॉर्ड कैलकुलेटर",
     slug: "capo-chord-transposer",
+  },
+  {
+    category: "science",
+    name: "कार CO₂ उत्सर्जन कैलकुलेटर",
+    slug: "car-co2-emissions-calculator",
   },
   {
     category: "finance",
@@ -1056,6 +1076,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "द्रव्यमान केंद्र कैलकुलेटर",
     slug: "center-of-mass-calculator",
+  },
+  {
+    category: "science",
+    name: "अभिकेंद्रीय बल कैलकुलेटर",
+    slug: "centripetal-force-calculator",
   },
   {
     category: "network",
@@ -1158,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chromatic-tuner",
   },
   {
+    category: "web",
+    name: "Chrome इतिहास से CSV कन्वर्टर",
+    slug: "chrome-history-to-csv-converter",
+  },
+  {
     category: "network",
     name: "Chrome NetLog व्यूअर",
     slug: "chrome-netlog-viewer",
@@ -1186,6 +1216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "इंटरैक्टिव पंचम चक्र",
     slug: "circle-of-fifths",
+  },
+  {
+    category: "math",
+    name: "सर्कल स्कर्ट कटिंग कैलकुलेटर",
+    slug: "circle-skirt-calculator",
   },
   {
     category: "crypto",
@@ -1529,6 +1564,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV कॉलम छिपाने का टूल",
+    slug: "csv-column-redactor",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV डेटा प्रोफ़ाइलर",
     slug: "csv-data-profiler",
   },
@@ -1568,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-splitter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV से Aiken कनवर्टर",
+    slug: "csv-to-aiken-converter",
+  },
+  {
     category: "geo",
     name: "CSV से GPX कन्वर्टर",
     slug: "csv-to-gpx-converter",
@@ -1581,6 +1626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "CSV → JSON परिवर्तक",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "json",
+    name: "CSV से JSONL कन्वर्टर",
+    slug: "csv-to-jsonl-converter",
   },
   {
     category: "geo",
@@ -1671,6 +1721,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "परदे के कपड़े का कैलकुलेटर",
     slug: "curtain-fabric-calculator",
+  },
+  {
+    category: "finance",
+    name: "ग्राहक प्राप्ति लागत कैलकुलेटर",
+    slug: "customer-acquisition-cost-calculator",
   },
   {
     category: "finance",
@@ -2449,6 +2504,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "जलाऊ लकड़ी का आयतन कैलकुलेटर",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "फिशर सटीक परीक्षण कैलकुलेटर",
     slug: "fishers-exact-test-calculator",
   },
@@ -2568,6 +2628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fret-calculator",
   },
   {
+    category: "math",
+    name: "फ्रीडमैन परीक्षण कैलकुलेटर",
+    slug: "friedman-test-calculator",
+  },
+  {
     category: "finance",
     name: "ईंधन लागत कैलकुलेटर",
     slug: "fuel-cost-calculator",
@@ -2576,6 +2641,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "ईंधन दक्षता कैलकुलेटर",
     slug: "fuel-economy-calculator",
+  },
+  {
+    category: "science",
+    name: "फ्यूल इंजेक्टर साइज़ कैलकुलेटर",
+    slug: "fuel-injector-size-calculator",
   },
   {
     category: "diagram",
@@ -2806,6 +2876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "GPX ट्रैक का समय सुधारें",
     slug: "gpx-time-shifter",
+  },
+  {
+    category: "geo",
+    name: "GPX टाइमस्टैम्प जनरेटर",
+    slug: "gpx-timestamp-generator",
   },
   {
     category: "geo",
@@ -3503,6 +3578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "iso-week-number-calculator",
   },
   {
+    category: "pdf",
+    name: "आइसोमेट्रिक पेपर जनरेटर",
+    slug: "isometric-paper-generator",
+  },
+  {
     category: "developer",
     name: "ISZ से ISO कन्वर्टर",
     slug: "isz-to-iso-converter",
@@ -3546,6 +3626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON ↔ JSONL कन्वर्टर",
     slug: "json-jsonl-converter",
+  },
+  {
+    category: "json",
+    name: "JSON कुंजी सॉर्टर",
+    slug: "json-key-sorter",
   },
   {
     category: "web",
@@ -4163,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbtiles-viewer",
   },
   {
+    category: "math",
+    name: "मैकनेमर परीक्षण कैलकुलेटर",
+    slug: "mcnemar-test-calculator",
+  },
+  {
     category: "crypto",
     name: "MD4 हैश टेक्स्ट या फ़ाइल",
     slug: "md4-hash-text-or-file",
@@ -4296,6 +4386,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Microsoft Word (DOC और DOCX) व्यूअर",
     slug: "microsoft-word-viewer",
+  },
+  {
+    category: "math",
+    name: "माइक्रोवेव समय कन्वर्टर",
+    slug: "microwave-time-converter",
   },
   {
     category: "music",
@@ -4556,6 +4651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "NetCDF Classic व्यूअर",
     slug: "netcdf-classic-viewer",
+  },
+  {
+    category: "video",
+    name: "Netflix देखने के आँकड़े",
+    slug: "netflix-viewing-stats",
   },
   {
     category: "document",
@@ -4873,6 +4973,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pallet-calculator",
   },
   {
+    category: "document",
+    name: "कागज़ के आकार की तुलना",
+    slug: "paper-size-comparison",
+  },
+  {
     category: "math",
     name: "कागज़ वजन कैलकुलेटर",
     slug: "paper-weight-calculator",
@@ -4901,6 +5006,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "पेबैक अवधि कैलकुलेटर",
     slug: "payback-period-calculator",
+  },
+  {
+    category: "time",
+    name: "सैलरी कैलेंडर बनाएँ",
+    slug: "payday-calendar-generator",
   },
   {
     category: "finance",
@@ -5103,6 +5213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "पी/ई अनुपात कैलकुलेटर",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "प्रतिशत त्रुटि कैलकुलेटर",
     slug: "percent-error-calculator",
@@ -5201,6 +5316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "पाइप प्रवाह दर कैलकुलेटर",
     slug: "pipe-flow-rate-calculator",
+  },
+  {
+    category: "science",
+    name: "पाइप दबाव गिरावट कैलकुलेटर",
+    slug: "pipe-pressure-drop-calculator",
   },
   {
     category: "science",
@@ -5431,6 +5551,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "प्रिंट करने योग्य भिन्न पट्टियाँ",
     slug: "printable-fraction-strips",
+  },
+  {
+    category: "math",
+    name: "1 से 100 तक गिनती का प्रिंट करने योग्य चार्ट",
+    slug: "printable-hundreds-chart",
   },
   {
     category: "time",
@@ -5743,6 +5868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "math",
+    name: "सापेक्ष जोखिम और ऑड्स अनुपात कैलकुलेटर",
+    slug: "relative-risk-calculator",
+  },
+  {
     category: "3d-cad",
     name: "बचे हुए फ़िलामेंट का कैलकुलेटर",
     slug: "remaining-filament-calculator",
@@ -5781,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "PowerPoint से वक्ता नोट्स हटाएँ",
     slug: "remove-powerpoint-notes",
+  },
+  {
+    category: "image",
+    name: "तस्वीरों के नाम खींचने की तारीख से बदलें",
+    slug: "rename-photos-by-date",
   },
   {
     category: "finance",
@@ -5928,6 +6063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roof-pitch-calculator",
   },
   {
+    category: "math",
+    name: "रूफ शिंगल कैलकुलेटर",
+    slug: "roof-shingle-calculator",
+  },
+  {
     category: "3d-cad",
     name: "कमरे का लेआउट प्लानर",
     slug: "room-layout-planner",
@@ -6071,6 +6211,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "स्कैटर प्लॉट मेकर",
     slug: "scatter-plot-maker",
+  },
+  {
+    category: "time",
+    name: "शेंगेन 90/180 दिन कैलकुलेटर",
+    slug: "schengen-calculator",
   },
   {
     category: "math",
@@ -6273,6 +6418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "simple-interest-calculator",
   },
   {
+    category: "science",
+    name: "सरल लोलक कैलकुलेटर",
+    slug: "simple-pendulum-calculator",
+  },
+  {
     category: "crypto",
     name: "SipHash-128-2-4 टेक्स्ट या फ़ाइल हैश करें",
     slug: "siphash-128-2-4-hash-text-or-file",
@@ -6398,6 +6548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spoke-length-calculator",
   },
   {
+    category: "audio",
+    name: "Spotify सुनने के आँकड़े",
+    slug: "spotify-listening-stats",
+  },
+  {
     category: "spreadsheet",
     name: "Excel और Apple Numbers डेटा एक्सपोर्टर",
     slug: "spreadsheet-data-export",
@@ -6411,6 +6566,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "स्प्राइट शीट पैकर और स्प्लिटर",
     slug: "sprite-sheet-tool",
+  },
+  {
+    category: "science",
+    name: "स्पर गियर कैलकुलेटर",
+    slug: "spur-gear-calculator",
   },
   {
     category: "developer",
@@ -6446,6 +6606,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "SSH सार्वजनिक कुंजी फिंगरप्रिंट",
     slug: "ssh-public-key-fingerprint",
+  },
+  {
+    category: "games",
+    name: "स्टेबलफोर्ड कैलकुलेटर",
+    slug: "stableford-calculator",
   },
   {
     category: "music",
@@ -6618,6 +6783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-optimizer",
   },
   {
+    category: "web",
+    name: "SVG पाथ लंबाई कैलकुलेटर",
+    slug: "svg-path-length-calculator",
+  },
+  {
     category: "image",
     name: "SVG स्प्राइट जेनरेटर",
     slug: "svg-sprite-generator",
@@ -6671,6 +6841,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "टैब और स्पेस कनवर्टर",
     slug: "tabs-to-spaces-converter",
+  },
+  {
+    category: "math",
+    name: "टैक्ट टाइम कैलकुलेटर",
+    slug: "takt-time-calculator",
   },
   {
     category: "math",
@@ -6786,6 +6961,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "TextGrid संपादक",
     slug: "textgrid-editor",
+  },
+  {
+    category: "science",
+    name: "पतले लेंस समीकरण कैलकुलेटर",
+    slug: "thin-lens-equation-calculator",
   },
   {
     category: "image",
@@ -7273,6 +7453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vin-validator",
   },
   {
+    category: "diagram",
+    name: "वायलिन प्लॉट मेकर",
+    slug: "violin-plot-maker",
+  },
+  {
     category: "network",
     name: "IPv4 VLSM कैलकुलेटर",
     slug: "vlsm-calculator",
@@ -7298,6 +7483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "VSWR और रिटर्न लॉस कैलकुलेटर",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "पूंजी की भारित औसत लागत कैलकुलेटर (WACC)",
     slug: "wacc-calculator",
@@ -7306,6 +7496,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "कमर और लंबाई के अनुपात का कैलकुलेटर",
     slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
+    name: "वॉल पैनलिंग कैलकुलेटर",
+    slug: "wall-paneling-calculator",
   },
   {
     category: "math",
@@ -7386,6 +7581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "भारित औसत कैलकुलेटर",
     slug: "weighted-average-calculator",
+  },
+  {
+    category: "science",
+    name: "वेल्डिंग हीट इनपुट कैलकुलेटर",
+    slug: "welding-heat-input-calculator",
   },
   {
     category: "science",

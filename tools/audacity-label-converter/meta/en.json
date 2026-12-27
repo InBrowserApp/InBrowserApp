@@ -1,0 +1,4 @@
+{
+  "name": "Audacity Label Converter",
+  "description": "Convert Audacity TXT labels to timestamps or turn chapter lists into Audacity labels. Keep region times and fractions or copy whole-second chapter starts."
+}

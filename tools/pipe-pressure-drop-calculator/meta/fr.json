@@ -1,0 +1,4 @@
+{
+  "name": "Calcul des pertes de charge en conduite",
+  "description": "Calculez la chute de pression en kPa, bar et psi dans un tuyau droit avec la formule de Darcy-Weisbach à partir du débit, du diamètre, de la longueur et de la rugosité."
+}

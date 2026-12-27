@@ -1,0 +1,4 @@
+{
+  "name": "Calculator voor VSWR en retourverlies",
+  "description": "Reken VSWR, retourverlies, S11 in dB, grootte van de reflectiecoëfficiënt en gereflecteerd vermogen om. Bekijk het mismatchverlies van een antenne of RF-poort."
+}

@@ -1,0 +1,18 @@
+{
+  "input": "JSON de entrada",
+  "output": "JSON ordenado",
+  "ascending": "Ascendente",
+  "descending": "Descendente",
+  "openFile": "Abrir archivo",
+  "reading": "Leyendo archivo…",
+  "fileError": "No se pudo leer el archivo. Elige un archivo JSON UTF-8.",
+  "large": "Usa hasta 1 MiB de JSON, 50.000 valores y 64 niveles de anidamiento. La salida formateada debe caber en 2 MiB.",
+  "duplicate": "Dos claves del mismo objeto tienen el mismo nombre. Cambia o elimina una antes de ordenar.",
+  "invalid": "Revisa la sintaxis JSON. Usa comillas dobles, sin comentarios ni comas finales.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "download": "Descargar JSON",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

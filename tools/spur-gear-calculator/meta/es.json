@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de engranajes rectos",
+  "description": "Calcula los diámetros primitivo, exterior y de raíz y la distancia entre ejes de engranajes rectos estándar. Estima el módulo o el paso diametral a partir del diámetro exterior medido."
+}

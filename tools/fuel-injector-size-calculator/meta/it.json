@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore portata iniettori",
+  "description": "Stima la portata degli iniettori nel condotto in cc/min e lb/h da potenza, BSFC e ciclo di lavoro. Inserisci la portata nominale per stimare la potenza all’albero."
+}

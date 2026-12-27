@@ -1,0 +1,20 @@
+{
+  "known": "Valor conhecido",
+  "length": "Comprimento do pêndulo",
+  "period": "Período",
+  "frequency": "Frequência",
+  "unit": "Unidade de comprimento",
+  "gravity": "Aceleração da gravidade",
+  "angle": "Ângulo de soltura",
+  "hint": "Meça a partir da vertical para baixo. Deixe em branco para a aproximação de pequenos ângulos.",
+  "half": "Meio período",
+  "increase": "Aumento do período em relação a pequenos ângulos",
+  "positive": "Insira um número positivo sem separadores de milhar.",
+  "range": "Insira um ângulo de 0° a 90°.",
+  "limit": "Use valores menos extremos para manter o resultado no intervalo.",
+  "empty": "Insira o valor conhecido e a gravidade.",
+  "reset": "Redefinir",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

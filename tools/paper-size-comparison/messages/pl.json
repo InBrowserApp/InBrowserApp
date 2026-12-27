@@ -1,0 +1,13 @@
+{
+  "original": "Oryginalna strona",
+  "target": "Papier docelowy",
+  "swap": "Zamień formaty",
+  "scale": "Skala dopasowania",
+  "scaled": "Strona po skalowaniu",
+  "compare": "Porównaj formaty",
+  "preview": "Podgląd dopasowania",
+  "hint": "Zakłada druk do krawędzi. Jeśli drukarka przyjmuje tylko pełne procenty, zaokrąglij w dół.",
+  "copy": "Kopiuj porównanie",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

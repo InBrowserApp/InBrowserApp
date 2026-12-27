@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "finance",
+    name: "Kalkulator dopłaty pracodawcy do 401(k)",
+    slug: "401k-match-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator układu 555",
     slug: "555-timer-calculator",
@@ -356,6 +361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator frekwencji",
     slug: "attendance-calculator",
+  },
+  {
+    category: "audio",
+    name: "Konwerter etykiet Audacity",
+    slug: "audacity-label-converter",
   },
   {
     category: "audio",
@@ -908,6 +918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bvh-viewer",
   },
   {
+    category: "math",
+    name: "Kalkulator wymiarów drzwiczek szafki",
+    slug: "cabinet-door-size-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Pomiary CAD 2D",
     slug: "cad-measurement",
@@ -966,6 +981,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Transpozycja akordów z kapodastrem",
     slug: "capo-chord-transposer",
+  },
+  {
+    category: "science",
+    name: "Kalkulator emisji CO₂ samochodu",
+    slug: "car-co2-emissions-calculator",
   },
   {
     category: "finance",
@@ -1056,6 +1076,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Kalkulator środka masy",
     slug: "center-of-mass-calculator",
+  },
+  {
+    category: "science",
+    name: "Kalkulator siły dośrodkowej",
+    slug: "centripetal-force-calculator",
   },
   {
     category: "network",
@@ -1158,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chromatic-tuner",
   },
   {
+    category: "web",
+    name: "Konwerter historii Chrome na CSV",
+    slug: "chrome-history-to-csv-converter",
+  },
+  {
     category: "network",
     name: "Chrome NetLog Viewer",
     slug: "chrome-netlog-viewer",
@@ -1186,6 +1216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Interaktywne koło kwintowe",
     slug: "circle-of-fifths",
+  },
+  {
+    category: "math",
+    name: "Kalkulator spódnicy z koła",
+    slug: "circle-skirt-calculator",
   },
   {
     category: "crypto",
@@ -1529,6 +1564,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Redaktor kolumn CSV",
+    slug: "csv-column-redactor",
+  },
+  {
+    category: "spreadsheet",
     name: "Profilowanie danych CSV",
     slug: "csv-data-profiler",
   },
@@ -1568,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-splitter",
   },
   {
+    category: "spreadsheet",
+    name: "Konwerter CSV na Aiken",
+    slug: "csv-to-aiken-converter",
+  },
+  {
     category: "geo",
     name: "Konwerter CSV na GPX",
     slug: "csv-to-gpx-converter",
@@ -1581,6 +1626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Konwerter CSV → JSON",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "json",
+    name: "Konwerter CSV na JSONL",
+    slug: "csv-to-jsonl-converter",
   },
   {
     category: "geo",
@@ -1671,6 +1721,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator tkaniny na zasłony",
     slug: "curtain-fabric-calculator",
+  },
+  {
+    category: "finance",
+    name: "Kalkulator kosztu pozyskania klienta",
+    slug: "customer-acquisition-cost-calculator",
   },
   {
     category: "finance",
@@ -2449,6 +2504,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator objętości drewna opałowego",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator dokładnego testu Fishera",
     slug: "fishers-exact-test-calculator",
   },
@@ -2568,6 +2628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fret-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator testu Friedmana",
+    slug: "friedman-test-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator kosztów paliwa",
     slug: "fuel-cost-calculator",
@@ -2576,6 +2641,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator zużycia paliwa",
     slug: "fuel-economy-calculator",
+  },
+  {
+    category: "science",
+    name: "Kalkulator wydajności wtryskiwaczy",
+    slug: "fuel-injector-size-calculator",
   },
   {
     category: "diagram",
@@ -2806,6 +2876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Korekta znaczników czasu GPX",
     slug: "gpx-time-shifter",
+  },
+  {
+    category: "geo",
+    name: "Generator znaczników czasu GPX",
+    slug: "gpx-timestamp-generator",
   },
   {
     category: "geo",
@@ -3503,6 +3578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "iso-week-number-calculator",
   },
   {
+    category: "pdf",
+    name: "Generator papieru izometrycznego",
+    slug: "isometric-paper-generator",
+  },
+  {
     category: "developer",
     name: "Konwerter ISZ na ISO",
     slug: "isz-to-iso-converter",
@@ -3546,6 +3626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Konwerter JSON ↔ JSONL",
     slug: "json-jsonl-converter",
+  },
+  {
+    category: "json",
+    name: "Sortowanie kluczy JSON",
+    slug: "json-key-sorter",
   },
   {
     category: "web",
@@ -4163,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbtiles-viewer",
   },
   {
+    category: "math",
+    name: "Kalkulator testu McNemara",
+    slug: "mcnemar-test-calculator",
+  },
+  {
     category: "crypto",
     name: "Hash MD4 tekstu lub pliku",
     slug: "md4-hash-text-or-file",
@@ -4296,6 +4386,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Przeglądarka Microsoft Word (DOC i DOCX)",
     slug: "microsoft-word-viewer",
+  },
+  {
+    category: "math",
+    name: "Przelicznik czasu w mikrofalówce",
+    slug: "microwave-time-converter",
   },
   {
     category: "music",
@@ -4556,6 +4651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "NetCDF Classic Viewer",
     slug: "netcdf-classic-viewer",
+  },
+  {
+    category: "video",
+    name: "Statystyki oglądania Netflix",
+    slug: "netflix-viewing-stats",
   },
   {
     category: "document",
@@ -4873,6 +4973,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pallet-calculator",
   },
   {
+    category: "document",
+    name: "Porównanie formatów papieru",
+    slug: "paper-size-comparison",
+  },
+  {
     category: "math",
     name: "Kalkulator wagi papieru",
     slug: "paper-weight-calculator",
@@ -4901,6 +5006,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Kalkulator okresu zwrotu inwestycji",
     slug: "payback-period-calculator",
+  },
+  {
+    category: "time",
+    name: "Generator kalendarza wypłat",
+    slug: "payday-calendar-generator",
   },
   {
     category: "finance",
@@ -5103,6 +5213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "Kalkulator wskaźnika C/Z",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator błędu procentowego",
     slug: "percent-error-calculator",
@@ -5201,6 +5316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Kalkulator przepływu w rurze",
     slug: "pipe-flow-rate-calculator",
+  },
+  {
+    category: "science",
+    name: "Kalkulator spadku ciśnienia w rurze",
+    slug: "pipe-pressure-drop-calculator",
   },
   {
     category: "science",
@@ -5431,6 +5551,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Paski ułamkowe do wydruku",
     slug: "printable-fraction-strips",
+  },
+  {
+    category: "math",
+    name: "Tablica liczb do 100 do druku",
+    slug: "printable-hundreds-chart",
   },
   {
     category: "time",
@@ -5743,6 +5868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "math",
+    name: "Kalkulator ryzyka względnego i ilorazu szans",
+    slug: "relative-risk-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Kalkulator pozostałego filamentu",
     slug: "remaining-filament-calculator",
@@ -5781,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Usuń notatki prelegenta z PowerPointa",
     slug: "remove-powerpoint-notes",
+  },
+  {
+    category: "image",
+    name: "Zmiana nazw zdjęć według daty wykonania",
+    slug: "rename-photos-by-date",
   },
   {
     category: "finance",
@@ -5928,6 +6063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roof-pitch-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator gontu bitumicznego",
+    slug: "roof-shingle-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Planer układu pokoju",
     slug: "room-layout-planner",
@@ -6071,6 +6211,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Generator wykresów punktowych",
     slug: "scatter-plot-maker",
+  },
+  {
+    category: "time",
+    name: "Kalkulator pobytu w strefie Schengen 90/180",
+    slug: "schengen-calculator",
   },
   {
     category: "math",
@@ -6273,6 +6418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "simple-interest-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator wahadła matematycznego",
+    slug: "simple-pendulum-calculator",
+  },
+  {
     category: "crypto",
     name: "SipHash-128-2-4: haszowanie tekstu lub pliku",
     slug: "siphash-128-2-4-hash-text-or-file",
@@ -6398,6 +6548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spoke-length-calculator",
   },
   {
+    category: "audio",
+    name: "Statystyki słuchania Spotify",
+    slug: "spotify-listening-stats",
+  },
+  {
     category: "spreadsheet",
     name: "Eksport danych Excel i Apple Numbers",
     slug: "spreadsheet-data-export",
@@ -6411,6 +6566,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Tworzenie i dzielenie arkuszy sprite’ów",
     slug: "sprite-sheet-tool",
+  },
+  {
+    category: "science",
+    name: "Kalkulator kół zębatych prostych",
+    slug: "spur-gear-calculator",
   },
   {
     category: "developer",
@@ -6446,6 +6606,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Odcisk klucza publicznego SSH",
     slug: "ssh-public-key-fingerprint",
+  },
+  {
+    category: "games",
+    name: "Kalkulator Stableford",
+    slug: "stableford-calculator",
   },
   {
     category: "music",
@@ -6618,6 +6783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-optimizer",
   },
   {
+    category: "web",
+    name: "Kalkulator długości ścieżki SVG",
+    slug: "svg-path-length-calculator",
+  },
+  {
     category: "image",
     name: "Generator sprite’ów SVG",
     slug: "svg-sprite-generator",
@@ -6671,6 +6841,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "Zamiana tabulatorów na spacje",
     slug: "tabs-to-spaces-converter",
+  },
+  {
+    category: "math",
+    name: "Kalkulator czasu taktu",
+    slug: "takt-time-calculator",
   },
   {
     category: "math",
@@ -6786,6 +6961,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "Edytor TextGrid",
     slug: "textgrid-editor",
+  },
+  {
+    category: "science",
+    name: "Kalkulator równania cienkiej soczewki",
+    slug: "thin-lens-equation-calculator",
   },
   {
     category: "image",
@@ -7273,6 +7453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vin-validator",
   },
   {
+    category: "diagram",
+    name: "Generator wykresów skrzypcowych",
+    slug: "violin-plot-maker",
+  },
+  {
     category: "network",
     name: "Kalkulator podsieci IPv4 VLSM",
     slug: "vlsm-calculator",
@@ -7298,6 +7483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator VSWR i tłumienia odbiciowego",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator WACC",
     slug: "wacc-calculator",
@@ -7306,6 +7496,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator stosunku obwodu talii do wzrostu",
     slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
+    name: "Kalkulator rozstawu listew ściennych",
+    slug: "wall-paneling-calculator",
   },
   {
     category: "math",
@@ -7386,6 +7581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator średniej ważonej",
     slug: "weighted-average-calculator",
+  },
+  {
+    category: "science",
+    name: "Kalkulator energii liniowej spawania",
+    slug: "welding-heat-input-calculator",
   },
   {
     category: "science",

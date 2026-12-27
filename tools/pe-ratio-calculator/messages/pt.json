@@ -1,0 +1,21 @@
+{
+  "inputs": "Preço e lucro por ação",
+  "price": "Preço atual da ação",
+  "past": "LPA dos últimos 12 meses",
+  "future": "LPA estimado para os próximos 12 meses",
+  "hint": "Insira um ou ambos os valores de lucro por ação (LPA) na mesma moeda do preço. Use sinal de menos para prejuízo.",
+  "invalid": "Insira até 15 dígitos sem separadores de milhar.",
+  "positive": "O preço da ação deve ser maior que zero.",
+  "results": "Avaliação",
+  "trailing": "P/L histórico",
+  "forward": "P/L projetado",
+  "yield": "Rendimento dos lucros",
+  "zero": "O P/L é indefinido quando o lucro é zero.",
+  "loss": "Um prejuízo torna o múltiplo P/L inadequado para comparação.",
+  "empty": "Insira o preço da ação e pelo menos um LPA.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

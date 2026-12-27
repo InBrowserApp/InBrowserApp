@@ -1,0 +1,18 @@
+{
+  "input": "JSON masukan",
+  "output": "JSON terurut",
+  "ascending": "Menaik",
+  "descending": "Menurun",
+  "openFile": "Buka file",
+  "reading": "Membaca file…",
+  "fileError": "File tidak dapat dibaca. Pilih file JSON UTF-8.",
+  "large": "Gunakan JSON hingga 1 MiB, 50.000 nilai, dan 64 tingkat bersarang. Hasil terformat harus muat dalam 2 MiB.",
+  "duplicate": "Dua kunci dalam objek yang sama memiliki nama yang sama. Ubah nama atau hapus salah satunya sebelum mengurutkan.",
+  "invalid": "Periksa sintaks JSON. Gunakan tanda kutip ganda, tanpa komentar dan koma di akhir.",
+  "example": "Muat contoh",
+  "clear": "Bersihkan",
+  "download": "Unduh JSON",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

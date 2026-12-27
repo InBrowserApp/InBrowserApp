@@ -1,0 +1,21 @@
+{
+  "inputs": "Hisse fiyatı ve kazanç",
+  "price": "Güncel hisse fiyatı",
+  "past": "Son 12 aylık hisse başına kâr",
+  "future": "Gelecek 12 ay için tahmini hisse başına kâr",
+  "hint": "Hisse başına kâr (HBK) değerlerinden birini veya ikisini fiyatla aynı para biriminde girin. Zarar için eksi işareti kullanın.",
+  "invalid": "Binlik ayırıcı kullanmadan en fazla 15 basamak girin.",
+  "positive": "Hisse fiyatı sıfırdan büyük olmalıdır.",
+  "results": "Değerleme",
+  "trailing": "Geçmiş F/K",
+  "forward": "İleriye dönük F/K",
+  "yield": "Kazanç getirisi",
+  "zero": "Kazanç sıfırken F/K tanımsızdır.",
+  "loss": "Zarar, F/K çarpanını karşılaştırma için uygunsuz kılar.",
+  "empty": "Hisse fiyatını ve en az bir HBK değerini girin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

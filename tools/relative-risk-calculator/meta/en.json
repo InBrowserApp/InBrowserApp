@@ -1,0 +1,4 @@
+{
+  "name": "Relative Risk and Odds Ratio Calculator",
+  "description": "Enter a 2×2 table to calculate relative risk (RR), odds ratio (OR), approximate 95% confidence intervals, event rates and the risk difference between two groups."
+}

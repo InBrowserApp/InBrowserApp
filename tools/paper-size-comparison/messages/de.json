@@ -1,0 +1,13 @@
+{
+  "original": "Originalseite",
+  "target": "Zielpapier",
+  "swap": "Formate tauschen",
+  "scale": "Druckmaßstab",
+  "scaled": "Skalierte Seite",
+  "compare": "Formate vergleichen",
+  "preview": "Vorschau",
+  "hint": "Randloser Druck angenommen. Bei ganzen Prozentwerten abrunden.",
+  "copy": "Vergleich kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

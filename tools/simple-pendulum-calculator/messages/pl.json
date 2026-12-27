@@ -1,0 +1,20 @@
+{
+  "known": "Znana wartość",
+  "length": "Długość wahadła",
+  "period": "Okres",
+  "frequency": "Częstotliwość",
+  "unit": "Jednostka długości",
+  "gravity": "Przyspieszenie grawitacyjne",
+  "angle": "Kąt wychylenia",
+  "hint": "Mierz od pionu w dół. Pozostaw puste dla przybliżenia małych kątów.",
+  "half": "Połowa okresu",
+  "increase": "Wzrost okresu względem małych kątów",
+  "positive": "Wpisz dodatnią liczbę bez separatorów grupowania.",
+  "range": "Wpisz kąt od 0° do 90°.",
+  "limit": "Użyj mniej skrajnych wartości, aby wynik mieścił się w zakresie.",
+  "empty": "Wpisz znaną wartość i przyspieszenie grawitacyjne.",
+  "reset": "Resetuj",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

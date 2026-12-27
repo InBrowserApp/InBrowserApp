@@ -1,0 +1,4 @@
+{
+  "name": "Calcul de l’apport de chaleur en soudage",
+  "description": "Calculez l’énergie de l’arc et l’apport de chaleur en kJ/mm et kJ/in selon la tension, l’intensité, le rendement et la vitesse ou la durée du cordon."
+}

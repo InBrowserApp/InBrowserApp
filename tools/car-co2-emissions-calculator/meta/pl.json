@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator emisji CO₂ samochodu",
+  "description": "Oszacuj emisję CO₂ z rury wydechowej podczas podróży samochodem oraz na osobę. Podaj dystans i zużycie benzyny lub oleju napędowego albo wartość emisji pojazdu w g/km lub g/mi."
+}

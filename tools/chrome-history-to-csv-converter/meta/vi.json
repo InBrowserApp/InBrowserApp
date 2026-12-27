@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển lịch sử Chrome sang CSV",
+  "description": "Chuyển JSON lịch sử Chrome từ Google Takeout sang CSV, giữ thời gian UTC, tên máy chủ, tiêu đề và URL đầy đủ của từng lượt truy cập."
+}

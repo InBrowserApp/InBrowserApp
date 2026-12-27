@@ -1,0 +1,23 @@
+{
+  "data": "Dane ścieżki SVG (d)",
+  "hint": "Wklej tylko wartość atrybutu d bez cudzysłowów i znaczników SVG.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "length": "Długość całkowita",
+  "units": "Jednostki użytkownika SVG",
+  "bounds": "Obwiednia",
+  "width": "Szerokość",
+  "height": "Wysokość",
+  "preview": "Podgląd ścieżki",
+  "position": "Pozycja na ścieżce",
+  "distance": "Odległość",
+  "point": "Punkt (x, y)",
+  "copyLength": "Kopiuj długość",
+  "copyPoint": "Kopiuj współrzędne",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się",
+  "empty": "Wpisz dane ścieżki, aby zobaczyć podgląd i pomiary.",
+  "invalid": "Sprawdź dane ścieżki. Zacznij od M lub m i uzupełnij każde polecenie.",
+  "limit": "Użyj maksymalnie 50 000 znaków i liczb od −10 000 000 do 10 000 000.",
+  "zero": "Ścieżka nie ma mierzalnej długości. Dodaj linię lub krzywą."
+}

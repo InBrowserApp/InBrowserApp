@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator VSWR i tłumienia odbiciowego",
+  "description": "Przeliczaj VSWR, tłumienie odbiciowe, S11 w dB, moduł współczynnika odbicia i moc odbitą. Sprawdź stratę niedopasowania anteny lub portu RF."
+}

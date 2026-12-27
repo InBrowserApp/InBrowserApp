@@ -1,0 +1,13 @@
+{
+  "original": "Página original",
+  "target": "Papel de destino",
+  "swap": "Intercambiar",
+  "scale": "Escala de impresión",
+  "scaled": "Página escalada",
+  "compare": "Comparar",
+  "preview": "Vista previa",
+  "hint": "Se supone impresión sin bordes. Redondea hacia abajo si solo se admiten porcentajes enteros.",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Error al copiar"
+}

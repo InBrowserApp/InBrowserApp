@@ -1,0 +1,4 @@
+{
+  "name": "Đổi tên ảnh theo ngày chụp",
+  "description": "Đổi tên hàng loạt ảnh theo ngày giờ EXIF. Xem trước tên có thể sắp xếp, xử lý tên trùng và tải ZIP mà không cần tải ảnh lên."
+}

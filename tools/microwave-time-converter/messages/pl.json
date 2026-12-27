@@ -1,0 +1,23 @@
+{
+  "settings": "Instrukcja przygotowania",
+  "minutes": "Minuty",
+  "seconds": "Sekundy",
+  "package": "Moc na opakowaniu",
+  "oven": "Twoja kuchenka",
+  "hint": "Użyj mocy wyjściowej mikrofal w watach, a nie pobieranej mocy elektrycznej.",
+  "result": "Szacowany czas podgrzewania",
+  "units": "Minuty : sekundy",
+  "note": "Postępuj zgodnie z instrukcją na opakowaniu. Zachowaj podany czas odstawienia i sprawdź, czy potrawa jest gorąca w całej objętości.",
+  "chart": "Ten sam etap podgrzewania przy innych mocach",
+  "power": "Moc",
+  "time": "Czas",
+  "empty": "Wpisz czas i obie moce.",
+  "invalid": "Użyj liczb całkowitych od 0 do 9999.",
+  "watts": "Wpisz liczbę całkowitą od 1 do 9999 W.",
+  "zero": "Podaj co najmniej jedną sekundę podgrzewania.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

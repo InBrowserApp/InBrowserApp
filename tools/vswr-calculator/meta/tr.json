@@ -1,0 +1,4 @@
+{
+  "name": "VSWR ve Geri Dönüş Kaybı Hesaplayıcı",
+  "description": "VSWR, geri dönüş kaybı, dB cinsinden S11, yansıma katsayısı büyüklüğü ve yansıyan güç arasında dönüşüm yapın. Anten veya RF portunun uyumsuzluk kaybını görün."
+}

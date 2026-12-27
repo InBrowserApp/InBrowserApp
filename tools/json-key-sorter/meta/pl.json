@@ -1,0 +1,4 @@
+{
+  "name": "Sortowanie kluczy JSON",
+  "description": "Sortuj alfabetycznie klucze JSON w zagnieżdżonych obiektach, także w tablicach. Zachowaj kolejność tablic i duże liczby. Skopiuj lub pobierz wynik lokalnie."
+}

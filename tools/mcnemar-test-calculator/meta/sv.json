@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för McNemars test",
+  "description": "Jämför parade ja/nej-utfall i en 2×2-tabell. Få exakt tvåsidigt p-värde för McNemars test, antal i varje riktning och procent före och efter."
+}

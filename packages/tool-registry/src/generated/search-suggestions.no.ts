@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "finance",
+    name: "401(k)-kalkulator for arbeidsgiverbidrag",
+    slug: "401k-match-calculator",
+  },
+  {
     category: "science",
     name: "555-timerkalkulator",
     slug: "555-timer-calculator",
@@ -356,6 +361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Oppmøtekalkulator",
     slug: "attendance-calculator",
+  },
+  {
+    category: "audio",
+    name: "Audacity-kommentarkonverterer",
+    slug: "audacity-label-converter",
   },
   {
     category: "audio",
@@ -908,6 +918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bvh-viewer",
   },
   {
+    category: "math",
+    name: "Kalkulator for skapdørmål",
+    slug: "cabinet-door-size-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Måling i 2D-CAD",
     slug: "cad-measurement",
@@ -966,6 +981,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Transponer gitarakkorder med capo",
     slug: "capo-chord-transposer",
+  },
+  {
+    category: "science",
+    name: "Beregn bilens CO₂-utslipp",
+    slug: "car-co2-emissions-calculator",
   },
   {
     category: "finance",
@@ -1056,6 +1076,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Massesenterkalkulator",
     slug: "center-of-mass-calculator",
+  },
+  {
+    category: "science",
+    name: "Sentripetalkraft-kalkulator",
+    slug: "centripetal-force-calculator",
   },
   {
     category: "network",
@@ -1158,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chromatic-tuner",
   },
   {
+    category: "web",
+    name: "Konverter Chrome-logg til CSV",
+    slug: "chrome-history-to-csv-converter",
+  },
+  {
     category: "network",
     name: "Chrome NetLog Viewer",
     slug: "chrome-netlog-viewer",
@@ -1186,6 +1216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Interaktiv kvintsirkel",
     slug: "circle-of-fifths",
+  },
+  {
+    category: "math",
+    name: "Beregn mål til sirkelskjørt",
+    slug: "circle-skirt-calculator",
   },
   {
     category: "crypto",
@@ -1529,6 +1564,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Skjul CSV-kolonner",
+    slug: "csv-column-redactor",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV-dataprofilering",
     slug: "csv-data-profiler",
   },
@@ -1568,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-splitter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV til Aiken-konverterer",
+    slug: "csv-to-aiken-converter",
+  },
+  {
     category: "geo",
     name: "Omformer fra CSV til GPX",
     slug: "csv-to-gpx-converter",
@@ -1581,6 +1626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "CSV → JSON-omformer",
     slug: "csv-to-json-converter",
+  },
+  {
+    category: "json",
+    name: "CSV til JSONL-konverterer",
+    slug: "csv-to-jsonl-converter",
   },
   {
     category: "geo",
@@ -1671,6 +1721,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator for gardinstoff",
     slug: "curtain-fabric-calculator",
+  },
+  {
+    category: "finance",
+    name: "Beregn kostnad per ny kunde",
+    slug: "customer-acquisition-cost-calculator",
   },
   {
     category: "finance",
@@ -2449,6 +2504,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beregn vedvolum",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator for Fishers eksakte test",
     slug: "fishers-exact-test-calculator",
   },
@@ -2568,6 +2628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fret-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator for Friedmans test",
+    slug: "friedman-test-calculator",
+  },
+  {
     category: "finance",
     name: "Drivstoffkalkulator",
     slug: "fuel-cost-calculator",
@@ -2576,6 +2641,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Beregn drivstofforbruk",
     slug: "fuel-economy-calculator",
+  },
+  {
+    category: "science",
+    name: "Kalkulator for injektorstørrelse",
+    slug: "fuel-injector-size-calculator",
   },
   {
     category: "diagram",
@@ -2806,6 +2876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Korriger tidsstempler i GPX",
     slug: "gpx-time-shifter",
+  },
+  {
+    category: "geo",
+    name: "Lag tidsstempler for GPX",
+    slug: "gpx-timestamp-generator",
   },
   {
     category: "geo",
@@ -3503,6 +3578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "iso-week-number-calculator",
   },
   {
+    category: "pdf",
+    name: "Lag isometrisk papir",
+    slug: "isometric-paper-generator",
+  },
+  {
     category: "developer",
     name: "ISZ til ISO-konverterer",
     slug: "isz-to-iso-converter",
@@ -3546,6 +3626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Konverter mellom JSON og JSONL",
     slug: "json-jsonl-converter",
+  },
+  {
+    category: "json",
+    name: "Sorter JSON-nøkler",
+    slug: "json-key-sorter",
   },
   {
     category: "web",
@@ -4163,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbtiles-viewer",
   },
   {
+    category: "math",
+    name: "Kalkulator for McNemars test",
+    slug: "mcnemar-test-calculator",
+  },
+  {
     category: "crypto",
     name: "MD4-hash tekst eller fil",
     slug: "md4-hash-text-or-file",
@@ -4296,6 +4386,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Microsoft Word-viser (DOC og DOCX)",
     slug: "microsoft-word-viewer",
+  },
+  {
+    category: "math",
+    name: "Omregner for mikrobølgetid",
+    slug: "microwave-time-converter",
   },
   {
     category: "music",
@@ -4556,6 +4651,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "NetCDF Classic-visning",
     slug: "netcdf-classic-viewer",
+  },
+  {
+    category: "video",
+    name: "Netflix-seerstatistikk",
+    slug: "netflix-viewing-stats",
   },
   {
     category: "document",
@@ -4873,6 +4973,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pallet-calculator",
   },
   {
+    category: "document",
+    name: "Sammenlign papirstørrelser",
+    slug: "paper-size-comparison",
+  },
+  {
     category: "math",
     name: "Papirvektkalkulator",
     slug: "paper-weight-calculator",
@@ -4901,6 +5006,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Beregn tilbakebetalingstid",
     slug: "payback-period-calculator",
+  },
+  {
+    category: "time",
+    name: "Lag en lønnskalender",
+    slug: "payday-calendar-generator",
   },
   {
     category: "finance",
@@ -5103,6 +5213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
+    category: "finance",
+    name: "P/E-kalkulator",
+    slug: "pe-ratio-calculator",
+  },
+  {
     category: "science",
     name: "Beregn prosentvis feil",
     slug: "percent-error-calculator",
@@ -5201,6 +5316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Beregn volumstrøm i rør",
     slug: "pipe-flow-rate-calculator",
+  },
+  {
+    category: "science",
+    name: "Kalkulator for trykkfall i rør",
+    slug: "pipe-pressure-drop-calculator",
   },
   {
     category: "science",
@@ -5431,6 +5551,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Brøkstrimler til utskrift",
     slug: "printable-fraction-strips",
+  },
+  {
+    category: "math",
+    name: "Hundrerrute til utskrift",
+    slug: "printable-hundreds-chart",
   },
   {
     category: "time",
@@ -5743,6 +5868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "math",
+    name: "Kalkulator for relativ risiko og oddsratio",
+    slug: "relative-risk-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Beregn gjenværende filament",
     slug: "remaining-filament-calculator",
@@ -5781,6 +5911,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Fjern foredragsnotater fra PowerPoint",
     slug: "remove-powerpoint-notes",
+  },
+  {
+    category: "image",
+    name: "Gi bilder nye navn etter opptaksdato",
+    slug: "rename-photos-by-date",
   },
   {
     category: "finance",
@@ -5928,6 +6063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roof-pitch-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator for takshingel",
+    slug: "roof-shingle-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Planlegger for rominnredning",
     slug: "room-layout-planner",
@@ -6071,6 +6211,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Lag punktdiagram",
     slug: "scatter-plot-maker",
+  },
+  {
+    category: "time",
+    name: "Schengen-kalkulator for 90/180-dagersregelen",
+    slug: "schengen-calculator",
   },
   {
     category: "math",
@@ -6273,6 +6418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "simple-interest-calculator",
   },
   {
+    category: "science",
+    name: "Enkel pendel-kalkulator",
+    slug: "simple-pendulum-calculator",
+  },
+  {
     category: "crypto",
     name: "SipHash-128-2-4-hash tekst eller fil",
     slug: "siphash-128-2-4-hash-text-or-file",
@@ -6398,6 +6548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spoke-length-calculator",
   },
   {
+    category: "audio",
+    name: "Spotify lyttestatistikk",
+    slug: "spotify-listening-stats",
+  },
+  {
     category: "spreadsheet",
     name: "Eksporter data fra Excel og Apple Numbers",
     slug: "spreadsheet-data-export",
@@ -6411,6 +6566,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Pakk og del opp spriteark",
     slug: "sprite-sheet-tool",
+  },
+  {
+    category: "science",
+    name: "Tannhjulkalkulator for rette tenner",
+    slug: "spur-gear-calculator",
   },
   {
     category: "developer",
@@ -6446,6 +6606,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "SSH offentlig nøkkelfingeravtrykk",
     slug: "ssh-public-key-fingerprint",
+  },
+  {
+    category: "games",
+    name: "Stablefordkalkulator",
+    slug: "stableford-calculator",
   },
   {
     category: "music",
@@ -6618,6 +6783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-optimizer",
   },
   {
+    category: "web",
+    name: "Kalkulator for SVG-banelengde",
+    slug: "svg-path-length-calculator",
+  },
+  {
     category: "image",
     name: "Lag en SVG-sprite",
     slug: "svg-sprite-generator",
@@ -6671,6 +6841,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "Gjør om tabulatorer til mellomrom",
     slug: "tabs-to-spaces-converter",
+  },
+  {
+    category: "math",
+    name: "Takttidskalkulator",
+    slug: "takt-time-calculator",
   },
   {
     category: "math",
@@ -6786,6 +6961,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "audio",
     name: "TextGrid-redigerer",
     slug: "textgrid-editor",
+  },
+  {
+    category: "science",
+    name: "Kalkulator for tynn linse",
+    slug: "thin-lens-equation-calculator",
   },
   {
     category: "image",
@@ -7273,6 +7453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vin-validator",
   },
   {
+    category: "diagram",
+    name: "Lag fiolinplott",
+    slug: "violin-plot-maker",
+  },
+  {
     category: "network",
     name: "IPv4 VLSM-kalkulator",
     slug: "vlsm-calculator",
@@ -7298,6 +7483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator for VSWR og returtap",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "WACC-kalkulator",
     slug: "wacc-calculator",
@@ -7306,6 +7496,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Beregn midje-høyde-forhold",
     slug: "waist-to-height-ratio-calculator",
+  },
+  {
+    category: "math",
+    name: "Beregn brystpanel med lister",
+    slug: "wall-paneling-calculator",
   },
   {
     category: "math",
@@ -7386,6 +7581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Beregn vektet gjennomsnitt",
     slug: "weighted-average-calculator",
+  },
+  {
+    category: "science",
+    name: "Kalkulator for varmetilførsel ved sveising",
+    slug: "welding-heat-input-calculator",
   },
   {
     category: "science",

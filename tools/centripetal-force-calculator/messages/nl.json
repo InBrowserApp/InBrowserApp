@@ -1,0 +1,22 @@
+{
+  "radius": "Straal",
+  "speed": "Snelheid of toerental",
+  "mass": "Massa (optioneel)",
+  "radiusUnit": "Eenheid straal",
+  "speedUnit": "Eenheid snelheid of toerental",
+  "massUnit": "Eenheid massa",
+  "force": "Middelpuntzoekende kracht",
+  "acceleration": "Middelpuntzoekende versnelling",
+  "linear": "Tangentiaalsnelheid",
+  "angular": "Hoeksnelheid",
+  "rpm": "Toerental",
+  "period": "Tijd per omwenteling",
+  "addMass": "Vul de massa in om de kracht te berekenen.",
+  "positive": "Vul een positief getal zonder groeperingstekens in.",
+  "limit": "Gebruik minder extreme waarden om het resultaat binnen bereik te houden.",
+  "empty": "Vul een straal en snelheid of toerental in.",
+  "reset": "Herstellen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

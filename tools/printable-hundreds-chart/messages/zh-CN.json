@@ -1,0 +1,19 @@
+{
+  "range": "数字范围",
+  "multiples": "标出哪个数的倍数",
+  "multiple": "{n} 的倍数",
+  "none": "不标记",
+  "random": "随机隐藏 20 个数",
+  "blank": "全部隐藏",
+  "show": "全部显示",
+  "hint": "选择方格即可隐藏或显示其中的数字。用方向键移动。",
+  "count": "空白格数",
+  "hide": "隐藏 {n}",
+  "reveal": "显示第 {row} 行第 {col} 列的数字",
+  "paper": "纸张大小",
+  "letter": "美国信纸（Letter）",
+  "include": "在第二页打印答案",
+  "print": "打印 / 另存为 PDF",
+  "title": "数表",
+  "key": "参考答案"
+}

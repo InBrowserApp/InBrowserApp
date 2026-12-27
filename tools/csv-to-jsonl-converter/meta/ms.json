@@ -1,0 +1,4 @@
+{
+  "name": "Penukar CSV kepada JSONL",
+  "description": "Tukar CSV atau TSV kepada JSON Lines (NDJSON) dalam pelayar. Kekalkan ID sebagai teks atau kesan nilai JSON, pratonton objek bagi setiap baris dan muat turun fail .jsonl."
+}

@@ -1,0 +1,23 @@
+{
+  "settings": "Hướng dẫn làm nóng",
+  "minutes": "Phút",
+  "seconds": "Giây",
+  "package": "Công suất trên bao bì",
+  "oven": "Công suất lò của bạn",
+  "hint": "Dùng công suất đầu ra vi sóng tính bằng watt, không dùng công suất điện đầu vào.",
+  "result": "Thời gian làm nóng ước tính",
+  "units": "Phút : giây",
+  "note": "Làm theo hướng dẫn trên bao bì. Giữ nguyên thời gian để yên và kiểm tra thức ăn đã nóng đều bên trong.",
+  "chart": "Cùng bước làm nóng ở các công suất khác",
+  "power": "Công suất",
+  "time": "Thời gian",
+  "empty": "Nhập thời gian và cả hai mức công suất.",
+  "invalid": "Nhập số nguyên từ 0 đến 9999.",
+  "watts": "Nhập số nguyên từ 1 đến 9999 W.",
+  "zero": "Nhập thời gian làm nóng ít nhất một giây.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

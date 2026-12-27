@@ -1,0 +1,4 @@
+{
+  "name": "Máy tính kiểm định Friedman",
+  "description": "So sánh từ ba mẫu liên quan trở lên bằng kiểm định Friedman. Dán các phép đo lặp lại để nhận Q hiệu chỉnh hạng bằng nhau, giá trị p xấp xỉ, W của Kendall và hạng trung bình."
+}

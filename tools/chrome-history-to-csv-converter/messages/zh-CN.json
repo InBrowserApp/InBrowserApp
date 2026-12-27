@@ -1,0 +1,22 @@
+{
+  "chooseFile": "选择浏览记录 JSON 文件",
+  "changeFile": "更换文件",
+  "dropHint": "将 Chrome 浏览记录 JSON 文件拖到这里",
+  "privacy": "浏览记录仅在本地处理，不会打开记录中的网页。",
+  "example": "试用示例",
+  "clear": "清空",
+  "download": "下载 CSV",
+  "busy": "正在读取浏览记录…",
+  "error": "无法读取此文件。请选择解压后的 UTF-8 JSON 文件。",
+  "large": "请选择不超过 50 MiB 且访问记录不超过 250,000 条的文件。",
+  "invalid": "请选择含 Browser History 数组的 Chrome 导出文件。每条记录都需要网址和有效的 time_usec 时间戳。",
+  "empty": "此 Chrome 导出文件中没有访问记录。",
+  "total": "访问次数",
+  "sites": "不同主机名数",
+  "preview": "最多预览 10 条记录。CSV 包含所有访问记录及完整网址，可能透露私人搜索内容。",
+  "time": "访问时间（UTC）",
+  "host": "主机名",
+  "title": "网页标题",
+  "sampleArticle": "城市公园地图",
+  "sampleBook": "图书馆开放时间"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "CSV - JSONL Dönüştürücü",
+  "description": "CSV veya TSV verilerini tarayıcınızda JSON Lines (NDJSON) biçimine dönüştürün. Kimlikleri metin olarak koruyun veya JSON değerlerini algılayın, her satır için bir nesneyi önizleyin ve .jsonl dosyası indirin."
+}

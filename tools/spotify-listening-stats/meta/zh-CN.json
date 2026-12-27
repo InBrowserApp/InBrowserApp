@@ -1,0 +1,4 @@
+{
+  "name": "Spotify 收听统计",
+  "description": "打开 Spotify 播放历史 JSON 文件或 ZIP，按年份查看收听时长、热门艺人和歌曲。无需登录，在本地分析近期或扩展历史。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Penyunting Kolom CSV",
+  "description": "Samarkan atau hapus kolom sensitif dalam berkas CSV dan TSV, atau ganti nilai berulang dengan ID yang konsisten. Pratinjau dan ekspor tabel yang diedit secara lokal di browser."
+}

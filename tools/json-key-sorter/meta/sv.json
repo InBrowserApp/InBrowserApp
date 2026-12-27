@@ -1,0 +1,4 @@
+{
+  "name": "Sortera JSON-nycklar",
+  "description": "Sortera JSON-nycklar alfabetiskt i nästlade objekt, även i arrayer. Behåll arrayordningen och stora tal. Kopiera eller ladda ner sorterad JSON lokalt."
+}

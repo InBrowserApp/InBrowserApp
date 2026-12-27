@@ -1,0 +1,4 @@
+{
+  "name": "Otomobil CO₂ Emisyon Hesaplayıcı",
+  "description": "Bir otomobil yolculuğunun egzoz CO₂ emisyonunu ve kişi başına düşen miktarı tahmin edin. Mesafe ile benzin veya dizel tüketimini kullanın ya da aracın CO₂ değerini g/km veya g/mil olarak girin."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del takt time",
+  "description": "Calcola il takt time e gli obiettivi di produzione oraria dalla durata del turno, dalle pause e dalla domanda. Confronta il tempo ciclo effettivo per conoscere capacità ed eventuale ammanco."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Biaya Akuisisi Pelanggan",
+  "description": "Hitung CAC dari biaya penjualan dan pemasaran serta jumlah pelanggan baru yang membayar. Gunakan pendapatan berulang bulanan baru dan margin kotor untuk memperkirakan periode balik modal CAC."
+}

@@ -1,0 +1,19 @@
+{
+  "range": "Sayı aralığı",
+  "multiples": "Katları vurgulanacak sayı",
+  "multiple": "{n} sayısının katı",
+  "none": "Yok",
+  "random": "Rastgele 20 sayı gizle",
+  "blank": "Tümünü gizle",
+  "show": "Tümünü göster",
+  "hint": "Sayıyı gizlemek veya göstermek için kareyi seçin. Ok tuşlarıyla hareket edin.",
+  "count": "Boş kare sayısı",
+  "hide": "{n} sayısını gizle",
+  "reveal": "{row}. satır ve {col}. sütundaki sayıyı göster",
+  "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "include": "Cevap anahtarını ikinci sayfaya yazdır",
+  "print": "Yazdır / PDF olarak kaydet",
+  "title": "Sayı tablosu",
+  "key": "Cevap anahtarı"
+}

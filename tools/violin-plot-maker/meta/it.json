@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di grafici a violino",
+  "description": "Confronta le distribuzioni di un massimo di sei colonne di un foglio di calcolo. Regola la levigatura, mostra osservazioni e quartili e salva il grafico a violino in PNG o SVG."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de horários GPX",
+  "description": "Adicione horários a uma trilha GPX a partir de um início em UTC e velocidade média ou duração. Veja a chegada estimada e baixe uma cópia com horários localmente."
+}

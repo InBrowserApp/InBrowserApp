@@ -1,0 +1,20 @@
+{
+  "known": "Valor conocido",
+  "length": "Longitud del péndulo",
+  "period": "Periodo",
+  "frequency": "Frecuencia",
+  "unit": "Unidad de longitud",
+  "gravity": "Aceleración gravitatoria",
+  "angle": "Ángulo de liberación",
+  "hint": "Mide desde la vertical hacia abajo. Déjalo vacío para la aproximación de ángulo pequeño.",
+  "half": "Semiperiodo",
+  "increase": "Aumento del periodo frente a ángulos pequeños",
+  "positive": "Introduce un número positivo sin separadores de miles.",
+  "range": "Introduce un ángulo de 0° a 90°.",
+  "limit": "Usa valores menos extremos para mantener el resultado dentro del rango.",
+  "empty": "Introduce el valor conocido y la gravedad.",
+  "reset": "Restablecer",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

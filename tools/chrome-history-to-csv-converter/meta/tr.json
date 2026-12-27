@@ -1,0 +1,4 @@
+{
+  "name": "Chrome Geçmişini CSV’ye Dönüştür",
+  "description": "Google Takeout Chrome geçmişi JSON dosyasını Excel için CSV’ye dönüştürün. Her ziyareti UTC zamanı, ana bilgisayar adı, başlık ve tam URL ile saklayın. Geçmişiniz tarayıcıda kalır."
+}

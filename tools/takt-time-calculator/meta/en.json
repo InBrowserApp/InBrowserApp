@@ -1,0 +1,4 @@
+{
+  "name": "Takt Time Calculator",
+  "description": "Calculate takt time and hourly production targets from shift length, breaks and customer demand. Compare actual cycle time to see capacity and any shortfall."
+}

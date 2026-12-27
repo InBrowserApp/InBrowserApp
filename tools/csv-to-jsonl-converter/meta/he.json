@@ -1,0 +1,4 @@
+{
+  "name": "ממיר CSV ל-JSONL",
+  "description": "המרת CSV או TSV ל-JSON Lines ‏(NDJSON) בדפדפן. אפשר לשמור מזהים כטקסט או לזהות ערכי JSON, להציג אובייקט לכל שורה ולהוריד קובץ ‎.jsonl."
+}

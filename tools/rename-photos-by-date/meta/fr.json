@@ -1,0 +1,4 @@
+{
+  "name": "Renommer les photos par date de prise de vue",
+  "description": "Renommez des photos par lot selon la date et l’heure EXIF. Vérifiez les noms triables et téléchargez les originaux renommés dans un ZIP sans envoyer vos photos."
+}
