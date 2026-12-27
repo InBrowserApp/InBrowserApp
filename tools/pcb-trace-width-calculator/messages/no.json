@@ -13,7 +13,7 @@
   "outer": "Ytre lag",
   "inner": "Indre lag",
   "limit": "Utenfor diagrammets område. Formelen ekstrapoleres.",
-  "note": "Kun et IPC-2221-estimat. Kontroller lagoppbygging, kjøling og produksjonsgrenser.",
+  "note": "IPC-2221-estimat. Kontroller lagoppbygging og kjøling. Bruk minst produsentens minste banebredde.",
   "empty": "Fyll inn alle tre verdiene for å sammenligne lag.",
   "invalid": "Skriv inn et tall større enn null.",
   "example": "Last eksempel",

@@ -13,7 +13,7 @@
   "outer": "Strato esterno",
   "inner": "Strato interno",
   "limit": "Fuori dall’intervallo del grafico. La formula viene estrapolata.",
-  "note": "Solo una stima IPC-2221. Verifica stackup, raffreddamento e limiti di produzione.",
+  "note": "Stima IPC-2221. Verifica lo stackup e il raffreddamento. Usa almeno la larghezza minima delle piste indicata dal produttore.",
   "empty": "Inserisci tutti e tre i valori per confrontare gli strati.",
   "invalid": "Inserisci un numero maggiore di zero.",
   "example": "Carica esempio",

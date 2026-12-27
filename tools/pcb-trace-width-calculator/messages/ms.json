@@ -13,7 +13,7 @@
   "outer": "Lapisan luar",
   "inner": "Lapisan dalam",
   "limit": "Di luar julat carta. Anggaran ini mengekstrapolasi formula.",
-  "note": "Anggaran IPC-2221 sahaja. Semak susunan lapisan papan, penyejukan dan had fabrikasi.",
+  "note": "Anggaran IPC-2221. Semak susunan lapisan dan penyejukan. Gunakan sekurang-kurangnya lebar jejak minimum pengilang.",
   "empty": "Isi ketiga-tiga nilai untuk membandingkan lapisan.",
   "invalid": "Masukkan nombor yang lebih besar daripada sifar.",
   "example": "Muatkan contoh",

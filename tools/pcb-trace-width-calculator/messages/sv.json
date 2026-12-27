@@ -13,7 +13,7 @@
   "outer": "Yttre lager",
   "inner": "Inre lager",
   "limit": "Utanför diagrammets intervall. Formeln extrapoleras.",
-  "note": "Endast en IPC-2221-uppskattning. Kontrollera lageruppbyggnad, kylning och tillverkningsgränser.",
+  "note": "IPC-2221-uppskattning. Kontrollera lageruppbyggnad och kylning. Använd minst tillverkarens minsta ledarbredd.",
   "empty": "Fyll i alla tre värden för att jämföra lager.",
   "invalid": "Ange ett tal större än noll.",
   "example": "Ladda exempel",

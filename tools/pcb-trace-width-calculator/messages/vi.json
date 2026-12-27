@@ -13,7 +13,7 @@
   "outer": "Lớp ngoài",
   "inner": "Lớp trong",
   "limit": "Ngoài phạm vi biểu đồ. Ước tính này ngoại suy công thức.",
-  "note": "Chỉ là ước tính theo IPC-2221. Hãy kiểm tra cấu trúc lớp, khả năng làm mát và giới hạn chế tạo.",
+  "note": "Ước tính theo IPC-2221. Kiểm tra cấu trúc lớp và khả năng làm mát. Dùng chiều rộng đường mạch ít nhất bằng mức tối thiểu của nhà sản xuất.",
   "empty": "Nhập cả ba giá trị để so sánh các lớp.",
   "invalid": "Nhập số lớn hơn không.",
   "example": "Tải ví dụ",

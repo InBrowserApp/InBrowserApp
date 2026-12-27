@@ -13,7 +13,7 @@
   "outer": "Camada externa",
   "inner": "Camada interna",
   "limit": "Fora do intervalo do gráfico. A fórmula é extrapolada.",
-  "note": "Apenas uma estimativa IPC-2221. Verifique o empilhamento, a refrigeração e os limites de fabricação.",
+  "note": "Estimativa IPC-2221. Verifique o empilhamento e a refrigeração. Use no mínimo a largura de pista indicada pelo fabricante.",
   "empty": "Preencha os três valores para comparar as camadas.",
   "invalid": "Insira um número maior que zero.",
   "example": "Carregar exemplo",

@@ -13,7 +13,7 @@
   "outer": "Outer layer",
   "inner": "Inner layer",
   "limit": "Outside the chart range. This estimate extrapolates the formula.",
-  "note": "IPC-2221 estimate only. Verify the board stackup, cooling and fabrication limits.",
+  "note": "IPC-2221 estimate. Check the stackup and cooling. Use at least the fabricator’s minimum trace width.",
   "empty": "Fill in all three values to compare layers.",
   "invalid": "Enter a number greater than zero.",
   "example": "Load example",

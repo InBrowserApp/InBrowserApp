@@ -13,7 +13,7 @@
   "outer": "Couche externe",
   "inner": "Couche interne",
   "limit": "Hors de la plage du graphique. La formule est extrapolée.",
-  "note": "Estimation IPC-2221 uniquement. Vérifiez l’empilage, le refroidissement et les limites de fabrication.",
+  "note": "Estimation IPC-2221. Vérifiez l’empilage et le refroidissement. Utilisez au minimum la largeur de piste imposée par le fabricant.",
   "empty": "Renseignez les trois valeurs pour comparer les couches.",
   "invalid": "Saisissez un nombre supérieur à zéro.",
   "example": "Charger un exemple",

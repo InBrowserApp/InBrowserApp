@@ -13,7 +13,7 @@
   "outer": "Buitenlaag",
   "inner": "Binnenlaag",
   "limit": "Buiten het bereik van de grafiek. De formule wordt geëxtrapoleerd.",
-  "note": "Alleen een IPC-2221-schatting. Controleer de laagopbouw, koeling en productiegrenzen.",
+  "note": "IPC-2221-schatting. Controleer de laagopbouw en koeling. Gebruik ten minste de minimale spoorbreedte van de fabrikant.",
   "empty": "Vul alle drie de waarden in om lagen te vergelijken.",
   "invalid": "Voer een getal groter dan nul in.",
   "example": "Voorbeeld laden",

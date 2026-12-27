@@ -13,7 +13,7 @@
   "outer": "Außenlage",
   "inner": "Innenlage",
   "limit": "Außerhalb des Diagrammbereichs. Die Formel wird extrapoliert.",
-  "note": "Nur eine IPC-2221-Schätzung. Lagenaufbau, Kühlung und Fertigungsgrenzen prüfen.",
+  "note": "IPC-2221-Schätzung. Lagenaufbau und Kühlung prüfen. Mindestens die vom Hersteller vorgegebene Leiterbahnbreite verwenden.",
   "empty": "Alle drei Werte eingeben, um die Lagen zu vergleichen.",
   "invalid": "Eine Zahl größer als null eingeben.",
   "example": "Beispiel laden",

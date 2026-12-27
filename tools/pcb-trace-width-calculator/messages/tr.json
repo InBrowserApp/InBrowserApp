@@ -13,7 +13,7 @@
   "outer": "Dış katman",
   "inner": "İç katman",
   "limit": "Grafik aralığının dışında. Bu tahmin formülü aralık dışında kullanır.",
-  "note": "Yalnızca IPC-2221 tahminidir. Kart katman yapısını, soğutmayı ve üretim sınırlarını doğrulayın.",
+  "note": "IPC-2221 tahmini. Katman yapısını ve soğutmayı kontrol edin. En az üreticinin belirttiği minimum iz genişliğini kullanın.",
   "empty": "Katmanları karşılaştırmak için üç değeri de girin.",
   "invalid": "Sıfırdan büyük bir sayı girin.",
   "example": "Örneği yükle",

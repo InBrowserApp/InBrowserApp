@@ -53,10 +53,9 @@ export function calculate(target: Target, input: Inputs, lang: string) {
           ? "rise"
           : null
   if (!known || !rise || !copper) return { invalid }
-  const amps = forWidth
+  const normalized = forWidth
     ? known.div(input.currentUnit === "mA" ? 1000 : 1)
-    : undefined
-  const width = known.div(input.widthUnit === "mm" ? "0.0254" : 1)
+    : known.div(input.widthUnit === "mm" ? "0.0254" : 1)
   const thickness = copper.div("25.4")
   const thermal = rise.pow("0.44")
   const outside =
@@ -64,10 +63,12 @@ export function calculate(target: Target, input: Inputs, lang: string) {
 
   function layer(key: "outer" | "inner", k: string, max: number) {
     const coefficient = thermal.times(k)
-    const mil = amps
-      ? amps.div(coefficient).pow(new D(1).div("0.725")).div(thickness)
-      : width
-    const current = amps ?? coefficient.times(mil.times(thickness).pow("0.725"))
+    const mil = forWidth
+      ? normalized.div(coefficient).pow(new D(1).div("0.725")).div(thickness)
+      : normalized
+    const current = forWidth
+      ? normalized
+      : coefficient.times(mil.times(thickness).pow("0.725"))
     return {
       key,
       mil,
@@ -78,6 +79,5 @@ export function calculate(target: Target, input: Inputs, lang: string) {
   return {
     invalid,
     results: [layer("outer", "0.048", 35), layer("inner", "0.024", 17.5)],
-    copper,
   }
 }

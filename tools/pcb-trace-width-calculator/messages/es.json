@@ -13,7 +13,7 @@
   "outer": "Capa externa",
   "inner": "Capa interna",
   "limit": "Fuera del rango de la gráfica. La fórmula se extrapola.",
-  "note": "Solo una estimación IPC-2221. Comprueba el apilado, la refrigeración y los límites de fabricación.",
+  "note": "Estimación IPC-2221. Comprueba el apilado y la refrigeración. Usa al menos el ancho mínimo de pista indicado por el fabricante.",
   "empty": "Introduce los tres valores para comparar las capas.",
   "invalid": "Introduce un número mayor que cero.",
   "example": "Cargar ejemplo",

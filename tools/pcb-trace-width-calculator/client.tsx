@@ -25,7 +25,7 @@ export default function PcbTraceWidthCalculator({
   const forWidth = target === "width"
   const source = forWidth ? "current" : "width"
   const unit = forWidth ? "currentUnit" : "widthUnit"
-  const { invalid, results, copper } = calculate(target, input, lang)
+  const { invalid, results } = calculate(target, input, lang)
   const heading = forWidth ? m.widthResult : m.currentResult
   const rows = results?.map(({ key, mil, current, limited }) => ({
     name: m[key],
@@ -41,6 +41,26 @@ export default function PcbTraceWidthCalculator({
     ?.filter((r) => r.limited)
     .map((r) => r.name)
     .join(" · ")
+  const warning = marked && marked + " · " + m.limit
+  const copper =
+    input.copper === "custom"
+      ? input.custom.trim()
+      : Number(input.copper).toLocaleString(lang)
+  const line = (label: string, value: string) =>
+    label + " · \u2066" + value + "\u2069"
+  const copy =
+    rows &&
+    [
+      line(heading, "IPC-2221"),
+      line(m[source], input[source].trim() + " " + input[unit]),
+      line(m.copper, copper + " µm"),
+      line(m.rise, input.rise.trim() + " °C"),
+      ...rows.map((r) => line(r.name, r.primary + " · " + r.secondary)),
+      warning,
+      m.note,
+    ]
+      .filter(Boolean)
+      .join("\n")
   function field(
     key: "width" | "current" | "rise" | "custom",
     suffix?: string
@@ -158,26 +178,10 @@ export default function PcbTraceWidthCalculator({
       <section className={panel + " bg-muted/20"}>
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="font-semibold">{heading}</h2>
-          {rows && copper && (
+          {copy && (
             <ToolCopyButton
-              value={() =>
-                [
-                  heading + " · IPC-2221",
-                  m[source] + " · " + input[source].trim() + " " + input[unit],
-                  m.copper + " · " + format(copper, lang) + " µm",
-                  m.rise + " · " + input.rise.trim() + " °C",
-                  ...rows.map(
-                    (r) =>
-                      r.name +
-                      " · " +
-                      r.primary +
-                      " · " +
-                      r.secondary +
-                      (r.limited ? " · " + m.limit : "")
-                  ),
-                  m.note,
-                ].join("\n")
-              }
+              key={copy}
+              value={copy}
               copyLabel={m.copy}
               copiedLabel={m.copied}
               failedLabel={m.copyFailed}
@@ -210,9 +214,9 @@ export default function PcbTraceWidthCalculator({
           ) : (
             <p className="text-muted-foreground">{invalid ? "—" : m.empty}</p>
           )}
-          {marked && (
+          {warning && (
             <p className="text-sm text-amber-800 dark:text-amber-300">
-              {marked} · {m.limit}
+              {warning}
             </p>
           )}
         </div>
