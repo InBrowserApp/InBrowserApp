@@ -131540,7 +131540,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     slug: "paper-size-comparison",
     category: "document",
     secondaryCategories: ["math"],
-    icon: "layers",
+    icon: "ratio",
     tags: [
       "paper size comparison",
       "A4 vs Letter",
@@ -337837,7 +337837,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     slug: "paper-size-comparison",
     category: "document",
     secondaryCategories: ["math"],
-    icon: "layers",
+    icon: "ratio",
     tags: [
       "paper size comparison",
       "A4 vs Letter",

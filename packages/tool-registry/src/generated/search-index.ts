@@ -127494,7 +127494,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     slug: "paper-size-comparison",
     category: "document",
     secondaryCategories: ["math"],
-    icon: "layers",
+    icon: "ratio",
     tags: [
       "paper size comparison",
       "A4 vs Letter",

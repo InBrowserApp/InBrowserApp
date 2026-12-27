@@ -2,7 +2,7 @@ import { defineTool } from "@workspace/tool-sdk"
 export const tool = defineTool({
   category: "document",
   secondaryCategories: ["math"],
-  icon: "layers",
+  icon: "ratio",
   relatedTools: [
     "print-size-calculator",
     "resize-pdf-pages",
