@@ -51,7 +51,7 @@ export function calculate(values: typeof blank, lang: string) {
   const occupancy = new D(100).minus(read("vacancy"))
   const costs = read("expenses").plus(read("payment"))
   const target = read("target")
-  const hasCash = values.cash.trim() || values.fees.trim()
+  const hasCash = values.cash.trim()
   if (hasCash && !errors.cash && !errors.fees && invested.isZero())
     errors.cash = "zero"
   if (Object.keys(errors).length || !hasCash || !values.rent.trim())
@@ -73,7 +73,7 @@ export function calculate(values: typeof blank, lang: string) {
       annual,
       rate: annual.div(invested),
       required,
-      target,
+      target: target.div(100),
     },
   }
 }

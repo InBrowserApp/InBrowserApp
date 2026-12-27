@@ -25,15 +25,22 @@ export default function CashReturnCalculator({
   const [values, setValues] = useState(example)
   const empty = fields.every((k) => !values[k].trim())
   const { errors, result } = calculate(values, lang)
-  const rate = result ? display(result.rate, lang, true) : "—"
+  const target = result ? display(result.target, lang, true) : ""
+  const rounded = result ? display(result.rate, lang, true) : "—"
+  const rate =
+    result && rounded === target && result.rate.lt(result.target)
+      ? "< " + target
+      : rounded
   const rows = result
     ? [
         [m.invested, display(result.invested, lang)],
         [m.monthly, display(result.monthly, lang)],
         [m.annual, display(result.annual, lang)],
         [
-          m.required + " (" + display(result.target.div(100), lang, true) + ")",
-          result.required ? display(result.required, lang) : m.unreachable,
+          m.required + " (" + target + ")",
+          result.required === null
+            ? m.unreachable
+            : display(result.required, lang),
         ],
       ]
     : []
@@ -78,10 +85,15 @@ export default function CashReturnCalculator({
                   ref={k === "cash" ? first : undefined}
                   dir="ltr"
                   autoComplete="off"
+                  required={k === "cash" || k === "rent"}
                   inputMode="decimal"
                   className="h-11 tabular-nums md:text-base"
                   value={values[k]}
-                  placeholder={k === "cash" || k === "rent" ? undefined : "0"}
+                  placeholder={
+                    k === "cash" || k === "rent"
+                      ? undefined
+                      : (0).toLocaleString(lang)
+                  }
                   onFocus={(e) => e.target.select()}
                   onChange={(e) =>
                     setValues({ ...values, [k]: e.target.value })

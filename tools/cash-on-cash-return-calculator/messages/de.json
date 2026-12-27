@@ -18,7 +18,7 @@
   "unreachable": "Bei 100 % Leerstand unerreichbar",
   "note": "Vor Einkommensteuer. Wertsteigerung und Vermögensaufbau durch Tilgung zählen nicht zum Cashflow.",
   "invalid": "Gib eine nicht negative Zahl mit höchstens zwei Nachkommastellen ein.",
-  "range": "Gib einen Wert von 0 bis 100 mit höchstens zwei Nachkommastellen ein.",
+  "range": "0 bis 100, maximal zwei Dezimalstellen.",
   "zero": "Das eingesetzte Kapital einschließlich Nebenkosten muss positiv sein.",
   "missing": "Gib Eigenkapital und Monatsmiete ein, um die Rendite zu sehen.",
   "copy": "Ergebnisse kopieren",
