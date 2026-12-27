@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Choisir un fichier MT940",
+  "changeFile": "Changer de fichier",
+  "dropHint": "Déposez un relevé bancaire ici",
+  "privacy": "Votre relevé reste dans ce navigateur.",
+  "example": "Essayer avec un exemple",
+  "clear": "Effacer",
+  "download": "Télécharger le CSV",
+  "busy": "Lecture des opérations…",
+  "error": "Lecture impossible. Essayez un export MT940 en texte brut.",
+  "large": "Choisissez un fichier de 8 Mio maximum contenant au plus 50 000 opérations.",
+  "invalid": "Vérifiez le format MT940. Chaque relevé doit comporter un compte, les soldes initial et final et des lignes d’opérations valides.",
+  "empty": "Aucune opération trouvée. Choisissez un relevé contenant des lignes :61:.",
+  "legacy": "Fichier lu en Windows-1252. Vérifiez les accents et caractères spéciaux avant d’utiliser le CSV.",
+  "total": "Opérations",
+  "preview": "Aperçu des 10 premières opérations. Le CSV contient toutes les opérations et leurs références.",
+  "date": "Date de valeur (YYMMDD)",
+  "account": "Compte",
+  "amount": "Montant",
+  "details": "Libellé",
+  "samplePayment": "Fournitures de bureau",
+  "sampleRefund": "Remboursement fournisseur"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Convertir un relevé MT940 en CSV",
+  "description": "Convertissez vos relevés bancaires SWIFT MT940 en CSV pour Excel. Vérifiez montants signés, devises, comptes et références dans votre navigateur, sans envoyer le fichier."
+}

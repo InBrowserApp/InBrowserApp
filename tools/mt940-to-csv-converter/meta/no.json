@@ -1,0 +1,4 @@
+{
+  "name": "MT940 til CSV",
+  "description": "Konverter SWIFT MT940-kontoutskrifter til CSV for Excel. Forhåndsvis transaksjoner med fortegn på beløp, valutaer, kontoer og referanser. Filen blir i nettleseren."
+}

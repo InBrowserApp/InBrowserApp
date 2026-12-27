@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Scegli file MT940",
+  "changeFile": "Sostituisci file",
+  "dropHint": "Rilascia qui un estratto conto",
+  "privacy": "L’estratto conto rimane in questo browser.",
+  "example": "Prova un estratto di esempio",
+  "clear": "Cancella",
+  "download": "Scarica CSV",
+  "busy": "Lettura transazioni…",
+  "error": "Impossibile leggere il file. Prova un’esportazione MT940 in testo semplice.",
+  "large": "Scegli un file fino a 8 MiB con al massimo 50.000 transazioni.",
+  "invalid": "Controlla il formato MT940. Ogni estratto richiede un conto, saldi iniziale e finale e righe di transazione valide.",
+  "empty": "Nessuna transazione trovata. Scegli un estratto con registrazioni etichettate :61:.",
+  "legacy": "Letto come Windows-1252. Controlla accenti e caratteri speciali prima di usare il CSV.",
+  "total": "Transazioni",
+  "preview": "Anteprima delle prime 10 transazioni. Il CSV include tutte le transazioni e i relativi riferimenti.",
+  "date": "Data valuta (YYMMDD)",
+  "account": "Conto",
+  "amount": "Importo",
+  "details": "Dettagli",
+  "samplePayment": "Forniture per ufficio",
+  "sampleRefund": "Rimborso del fornitore"
+}

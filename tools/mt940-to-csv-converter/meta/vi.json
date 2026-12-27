@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển MT940 sang CSV",
+  "description": "Chuyển sao kê ngân hàng SWIFT MT940 sang CSV, xem trước giao dịch với số tiền có dấu, loại tiền, tài khoản và tham chiếu."
+}

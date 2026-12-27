@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Velg MT940-fil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Slipp en kontoutskrift her",
+  "privacy": "Kontoutskriften blir i nettleseren.",
+  "example": "Prøv et eksempelutdrag",
+  "clear": "Tøm",
+  "download": "Last ned CSV",
+  "busy": "Leser transaksjoner…",
+  "error": "Kunne ikke lese filen. Prøv en MT940-eksport som ren tekst.",
+  "large": "Velg en fil på høyst 8 MiB med maksimalt 50 000 transaksjoner.",
+  "invalid": "Sjekk MT940-formatet. Hver kontoutskrift trenger konto, inngående og utgående saldo og gyldige transaksjonslinjer.",
+  "empty": "Ingen transaksjoner funnet. Velg en kontoutskrift med poster merket :61:.",
+  "legacy": "Lest som Windows-1252. Kontroller aksenter og spesialtegn før du bruker CSV-filen.",
+  "total": "Transaksjoner",
+  "preview": "Forhåndsvisning av de første 10 transaksjonene. CSV-filen inneholder alle transaksjoner og referansene deres.",
+  "date": "Valutadato (YYMMDD)",
+  "account": "Konto",
+  "amount": "Beløp",
+  "details": "Detaljer",
+  "samplePayment": "Kontorrekvisita",
+  "sampleRefund": "Refusjon fra leverandør"
+}

@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Choose MT940 file",
+  "changeFile": "Replace file",
+  "dropHint": "Drop a bank statement here",
+  "privacy": "Your bank statement stays in this browser.",
+  "example": "Try a sample statement",
+  "clear": "Clear",
+  "download": "Download CSV",
+  "busy": "Reading transactions…",
+  "error": "Could not read this file. Try a plain text MT940 export.",
+  "large": "Choose a file up to 8 MiB with at most 50,000 transactions.",
+  "invalid": "Check the MT940 format. Each statement needs an account, opening and closing balances and valid transaction lines.",
+  "empty": "No transactions found. Choose a statement with entries tagged :61:.",
+  "legacy": "Read as Windows-1252. Check accents and special characters before using the CSV.",
+  "total": "Transactions",
+  "preview": "Preview of the first 10 transactions. The CSV includes all transactions and their references.",
+  "date": "Value date (YYMMDD)",
+  "account": "Account",
+  "amount": "Amount",
+  "details": "Details",
+  "samplePayment": "Office supplies",
+  "sampleRefund": "Supplier refund"
+}

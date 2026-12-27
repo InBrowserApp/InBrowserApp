@@ -1,0 +1,23 @@
+{
+  "chooseFile": "MT940-Datei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Kontoauszug hier ablegen",
+  "privacy": "Dein Kontoauszug bleibt in diesem Browser.",
+  "example": "Beispielkontoauszug testen",
+  "clear": "Leeren",
+  "download": "CSV herunterladen",
+  "busy": "Buchungen werden gelesen…",
+  "error": "Datei nicht lesbar. Versuche es mit einem MT940-Export im Textformat.",
+  "large": "Wähle eine Datei mit höchstens 8 MiB und 50.000 Buchungen.",
+  "invalid": "Prüfe das MT940-Format. Jeder Auszug braucht eine Kontokennung, Anfangs- und Schlusssaldo sowie gültige Buchungszeilen.",
+  "empty": "Keine Buchungen gefunden. Wähle einen Auszug mit Buchungszeilen im Feld :61:.",
+  "legacy": "Als Windows-1252 gelesen. Prüfe Umlaute und Sonderzeichen vor der Verwendung der CSV-Datei.",
+  "total": "Buchungen",
+  "preview": "Die Vorschau zeigt die ersten 10 Buchungen. Die CSV-Datei enthält alle Buchungen mit Referenzen.",
+  "date": "Wertstellung (YYMMDD)",
+  "account": "Konto",
+  "amount": "Betrag",
+  "details": "Buchungstext",
+  "samplePayment": "Bürobedarf",
+  "sampleRefund": "Erstattung vom Lieferanten"
+}

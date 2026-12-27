@@ -1,0 +1,4 @@
+{
+  "name": "MT940 in CSV umwandeln",
+  "description": "Wandle SWIFT-MT940-Kontoauszüge in CSV für Excel um. Prüfe Buchungen mit Vorzeichen, Währungen, Konten und Referenzen. Die Datei bleibt in deinem Browser."
+}

@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Pilih fail MT940",
+  "changeFile": "Gantikan fail",
+  "dropHint": "Lepaskan penyata bank di sini",
+  "privacy": "Penyata bank kekal dalam pelayar ini.",
+  "example": "Cuba contoh penyata",
+  "clear": "Kosongkan",
+  "download": "Muat turun CSV",
+  "busy": "Membaca transaksi…",
+  "error": "Fail tidak dapat dibaca. Cuba eksport MT940 teks biasa.",
+  "large": "Pilih fail sehingga 8 MiB dengan maksimum 50,000 transaksi.",
+  "invalid": "Semak format MT940. Setiap penyata memerlukan akaun, baki awal dan akhir serta baris transaksi yang sah.",
+  "empty": "Tiada transaksi ditemui. Pilih penyata dengan entri :61:.",
+  "legacy": "Dibaca sebagai Windows-1252. Semak aksen dan aksara khas sebelum menggunakan CSV.",
+  "total": "Transaksi",
+  "preview": "Pratonton 10 transaksi pertama. CSV mengandungi semua transaksi dan rujukannya.",
+  "date": "Tarikh nilai (YYMMDD)",
+  "account": "Akaun",
+  "amount": "Amaun",
+  "details": "Butiran",
+  "samplePayment": "Bekalan pejabat",
+  "sampleRefund": "Bayaran balik pembekal"
+}

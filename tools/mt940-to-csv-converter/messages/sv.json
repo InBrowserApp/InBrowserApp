@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Välj MT940-fil",
+  "changeFile": "Byt fil",
+  "dropHint": "Släpp ett kontoutdrag här",
+  "privacy": "Ditt kontoutdrag stannar i webbläsaren.",
+  "example": "Prova ett exempelutdrag",
+  "clear": "Rensa",
+  "download": "Ladda ner CSV",
+  "busy": "Läser transaktioner…",
+  "error": "Kunde inte läsa filen. Prova en MT940-export som ren text.",
+  "large": "Välj en fil på högst 8 MiB med högst 50 000 transaktioner.",
+  "invalid": "Kontrollera MT940-formatet. Varje kontoutdrag behöver konto, ingående och utgående saldo samt giltiga transaktionsrader.",
+  "empty": "Inga transaktioner hittades. Välj ett kontoutdrag med poster märkta :61:.",
+  "legacy": "Läst som Windows-1252. Kontrollera accenter och specialtecken innan du använder CSV-filen.",
+  "total": "Transaktioner",
+  "preview": "Förhandsvisning av de första 10 transaktionerna. CSV-filen innehåller alla transaktioner och deras referenser.",
+  "date": "Valutadag (YYMMDD)",
+  "account": "Konto",
+  "amount": "Belopp",
+  "details": "Detaljer",
+  "samplePayment": "Kontorsmaterial",
+  "sampleRefund": "Återbetalning från leverantör"
+}
