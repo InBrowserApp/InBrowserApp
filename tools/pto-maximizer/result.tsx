@@ -17,7 +17,12 @@ export function Result({
   select: (index: number) => void
 }) {
   const { length, used, starts } = result
-  if (!length) return <p className="text-sm text-muted-foreground">{m.empty}</p>
+  if (!length)
+    return (
+      <div role="status" className="text-sm text-muted-foreground">
+        {m.empty}
+      </div>
+    )
   const number = new Intl.NumberFormat(lang).format
   const dates = new Intl.DateTimeFormat(lang, {
     timeZone: "UTC",

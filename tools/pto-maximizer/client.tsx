@@ -1,4 +1,4 @@
-import { useEffect, useId, useState } from "react"
+import { useEffect, useId, useMemo, useState } from "react"
 import { MAX_ISO_DATE, MIN_ISO_DATE } from "@workspace/calendar-date"
 import { names } from "@workspace/calendar-date/month"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -33,7 +33,7 @@ export default function PtoMaximizer({
   useEffect(() => setInput(defaults()), [])
   const ready = input !== initial
   const { days, result, dateError, budgetError } = calculate(input, lang)
-  const labels = names(lang).weekdays
+  const labels = useMemo(() => names(lang).weekdays, [lang])
   function update(change: Partial<Plan>) {
     setInput({ ...input, ...change })
     select(0)
@@ -124,12 +124,7 @@ export default function PtoMaximizer({
                   const week = work
                     ? input.week.filter((day) => day !== i)
                     : [...input.week, i]
-                  const changes = Object.fromEntries(
-                    Object.entries(input.changes).filter(
-                      ([iso]) => new Date(iso).getUTCDay() !== i
-                    )
-                  )
-                  update({ week, changes })
+                  update({ week })
                 }}
               >
                 {labels[i]!.short}
@@ -144,7 +139,7 @@ export default function PtoMaximizer({
         >
           <WorkCalendar
             key={input.start + input.end}
-            {...{ days, input, lang, m, update }}
+            {...{ days, input, lang, m, labels, update }}
           />
         </section>
       )}

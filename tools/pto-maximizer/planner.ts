@@ -72,11 +72,10 @@ export function calculate(input: Input, lang: string) {
       ? Number(parsed.value)
       : NaN
   const budgetError = !(limit >= 0 && limit <= 366)
-  const errors = { budgetError }
-  if (!first || !last) return { ...errors, dateError: "dateError" as const }
-  if (last < first) return { ...errors, dateError: "orderError" as const }
+  if (!first || !last) return { budgetError, dateError: "dateError" as const }
+  if (last < first) return { budgetError, dateError: "orderError" as const }
   const count = calendarDayDifference(first, last) + 1
-  if (count > 366) return { ...errors, dateError: "rangeError" as const }
+  if (count > 366) return { budgetError, dateError: "rangeError" as const }
   const days = Array.from({ length: count }, (_, i) => {
     const date = shiftCalendarDays(first, i)!
     const iso = toISODate(date)

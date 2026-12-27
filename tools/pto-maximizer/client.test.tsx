@@ -115,3 +115,22 @@ test("copies just the selected plan and updates a holiday without dropping the d
   expect(screen.getByText(m.budgetError)).toBeDefined()
   expect(container.querySelector("dd")).toBeNull()
 })
+
+test("keeps explicit holidays and extra shifts when the workweek changes", () => {
+  const { container } = render(<Calculator lang="en" messages={m} />)
+  fireEvent.click(screen.getByText(m.example))
+  const monday = screen.getByRole("button", { name: "Monday" })
+  fireEvent.click(monday)
+  fireEvent.click(monday)
+  expect(container.querySelector("dd")?.textContent).toBe("9")
+  fireEvent.click(monday)
+  fireEvent.click(screen.getByRole("button", { name: /May 3, 2027, Day off/ }))
+  expect(
+    screen.getByRole("button", { name: /May 3, 2027, Workday, Changed/ })
+  ).toBeDefined()
+  fireEvent.click(monday)
+  fireEvent.click(monday)
+  expect(
+    screen.getByRole("button", { name: /May 3, 2027, Workday, Changed/ })
+  ).toBeDefined()
+})

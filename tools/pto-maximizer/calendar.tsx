@@ -1,7 +1,7 @@
 import { useState, type KeyboardEvent } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { ChevronLeft, ChevronRight, Undo2 } from "@workspace/ui/icons"
-import { calendar, names } from "@workspace/calendar-date/month"
+import { calendar, type names } from "@workspace/calendar-date/month"
 import type { Day, Input, Messages } from "./planner"
 
 const mark = "ring-2 ring-inset ring-sky-600 dark:ring-sky-400"
@@ -12,17 +12,18 @@ export function WorkCalendar({
   days,
   input,
   lang,
+  labels,
   m,
   update,
 }: {
   days: Day[]
   input: Input
   lang: string
+  labels: ReturnType<typeof names>["weekdays"]
   m: Messages
   update: (change: Partial<Input>) => void
 }) {
   const [month, setMonth] = useState(0)
-  const labels = names(lang).weekdays
   const months = [...new Set(days.map((d) => d.iso.slice(0, 7)))]
   const visible = days.filter((d) => d.iso.startsWith(months[month]!))
   const first = visible[0]!.date
@@ -56,15 +57,16 @@ export function WorkCalendar({
   }
   function toggle(day: Day) {
     const changes = { ...input.changes }
-    if (day.iso in changes) delete changes[day.iso]
-    else changes[day.iso] = !day.work
+    const work = !day.work
+    if (work === input.week.includes(day.date.getUTCDay()))
+      delete changes[day.iso]
+    else changes[day.iso] = work
     update({ changes })
   }
   return (
     <>
       <div className="flex flex-wrap items-center justify-between gap-1">
         <h2 className="font-semibold">{m.calendar}</h2>
-
         <Button
           variant="ghost"
           className="h-auto min-h-10 max-w-full whitespace-normal"
