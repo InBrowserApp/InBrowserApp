@@ -1,0 +1,22 @@
+{
+  "input": "純文字",
+  "open": "開啟 TXT",
+  "paste": "貼上清單或文字區塊…",
+  "example": "試用範例",
+  "clear": "清除",
+  "mode": "YAML 格式",
+  "list": "每行一個項目",
+  "block": "單一字串",
+  "listHint": "略過空白行，保留各項目中的空格。",
+  "blockHint": "將整段文字保留為單一值，包括空白行。",
+  "output": "YAML",
+  "empty": "YAML 會顯示在這裡。",
+  "copy": "複製 YAML",
+  "copied": "已複製",
+  "failed": "複製失敗",
+  "download": "下載 YAML",
+  "readError": "請開啟不含二進位資料的 UTF-8 純文字檔案。",
+  "limit": "文字最多 256 KiB、10,000 行。",
+  "reading": "正在讀取檔案…",
+  "privacy": "文字只會留在此瀏覽器中。"
+}

@@ -1,0 +1,22 @@
+{
+  "input": "일반 텍스트",
+  "open": "TXT 열기",
+  "paste": "목록이나 텍스트 블록을 붙여넣으세요…",
+  "example": "예제 사용",
+  "clear": "지우기",
+  "mode": "YAML 형식",
+  "list": "한 줄에 항목 하나",
+  "block": "단일 문자열",
+  "listHint": "빈 줄은 건너뛰고 각 항목의 공백은 유지합니다.",
+  "blockHint": "빈 줄을 포함한 전체 텍스트를 하나의 값으로 유지합니다.",
+  "output": "YAML",
+  "empty": "YAML이 여기에 표시됩니다.",
+  "copy": "YAML 복사",
+  "copied": "복사됨",
+  "failed": "복사 실패",
+  "download": "YAML 다운로드",
+  "readError": "바이너리 데이터가 없는 UTF-8 일반 텍스트 파일을 여세요.",
+  "limit": "텍스트는 최대 256 KiB, 10,000줄까지 사용할 수 있습니다.",
+  "reading": "파일 읽는 중…",
+  "privacy": "텍스트는 이 브라우저에만 남습니다."
+}

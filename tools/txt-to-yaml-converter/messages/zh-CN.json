@@ -1,0 +1,22 @@
+{
+  "input": "纯文本",
+  "open": "打开 TXT",
+  "paste": "粘贴列表或文本块…",
+  "example": "试用示例",
+  "clear": "清除",
+  "mode": "YAML 格式",
+  "list": "每行一项",
+  "block": "单个字符串",
+  "listHint": "跳过空行，保留每项中的空格。",
+  "blockHint": "将整个文本保留为一个值，包括空行。",
+  "output": "YAML",
+  "empty": "YAML 将显示在这里。",
+  "copy": "复制 YAML",
+  "copied": "已复制",
+  "failed": "复制失败",
+  "download": "下载 YAML",
+  "readError": "请打开不含二进制数据的 UTF-8 纯文本文件。",
+  "limit": "文本最多 256 KiB 和 10,000 行。",
+  "reading": "正在读取文件…",
+  "privacy": "文本只保留在此浏览器中。"
+}

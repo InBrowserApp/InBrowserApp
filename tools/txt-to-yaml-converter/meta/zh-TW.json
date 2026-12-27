@@ -1,0 +1,4 @@
+{
+  "name": "TXT 轉 YAML 轉換器",
+  "description": "將純文字轉成 YAML 清單或單一多行字串。貼上文字行或開啟 UTF-8 TXT 檔案，預覽 YAML，然後在本機複製或下載。"
+}
