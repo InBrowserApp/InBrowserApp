@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Máy tính xung lượng và động lượng",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Máy tính mặt phẳng nghiêng",
     slug: "inclined-plane-calculator",
   },

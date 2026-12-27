@@ -4,14 +4,31 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { RotateCcw } from "@workspace/ui/icons"
-import {calculate, example, fields, initial, units, type Method, type Field} from "./core/impulse"
+import {
+  calculate,
+  example,
+  fields,
+  initial,
+  units,
+  type Method,
+  type Field,
+} from "./core/impulse"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
 const panel = "grid min-w-0 gap-4 rounded-xl border p-4 sm:p-5"
 const action = "h-auto min-h-10 max-w-full whitespace-normal"
-const labels = {impulse:"N·s",change:"kg·m/s",start:"kg·m/s",end:"kg·m/s",average:"N"}
-const metrics = {motion:["impulse","start","end","average"],push:["impulse","change"]} as const
+const labels = {
+  impulse: "N·s",
+  change: "kg·m/s",
+  start: "kg·m/s",
+  end: "kg·m/s",
+  average: "N",
+}
+const metrics = {
+  motion: ["impulse", "start", "end", "average"],
+  push: ["impulse", "change"],
+} as const
 export default function ImpulseCalculator({
   lang,
   messages: m,
@@ -22,17 +39,23 @@ export default function ImpulseCalculator({
   const id = useId()
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const [method,setMethod]=useState<Method>("motion")
-  const [input,setInput]=useState(example)
-  const [unit,setUnit]=useState(initial)
-  const {result,errors}=calculate(input,unit,method,lang)
-  const rows=metrics[method].map(k=>{
-    const value=result?.[k]
-    if(!value)return {k,text:""}
-    const n=value.isZero()?0:value.toNumber()
-    const text=n.toLocaleString(lang,{maximumSignificantDigits:9,useGrouping:false,
-      notation: Math.abs(n)>=1e10 || (n!==0 && Math.abs(n)<1e-5)?"scientific":"standard"})
-    return {k,text:text+" "+labels[k]}
+  const [method, setMethod] = useState<Method>("motion")
+  const [input, setInput] = useState(example)
+  const [unit, setUnit] = useState(initial)
+  const { result, errors } = calculate(input, unit, method, lang)
+  const rows = metrics[method].map((k) => {
+    const value = result?.[k]
+    if (!value) return { k, text: "" }
+    const n = value.isZero() ? 0 : value.toNumber()
+    const text = n.toLocaleString(lang, {
+      maximumSignificantDigits: 9,
+      useGrouping: false,
+      notation:
+        Math.abs(n) >= 1e10 || (n !== 0 && Math.abs(n) < 1e-5)
+          ? "scientific"
+          : "standard",
+    })
+    return { k, text: text + " " + labels[k] }
   })
   const copy = rows
     .filter((row) => row.text)
@@ -46,13 +69,15 @@ export default function ImpulseCalculator({
   function field(k: Field) {
     return (
       <div className="grid min-w-0 gap-1.5" key={k}>
-        <Label htmlFor={id + k}>{k==="time" && method==="motion"?m.optional:m[k]}</Label>
+        <Label htmlFor={id + k}>
+          {k === "time" && method === "motion" ? m.optional : m[k]}
+        </Label>
         <div className="flex min-w-0 items-center gap-2">
           <Input
             id={id + k}
-            required={k !== "time" || method==="push"}
+            required={k !== "time" || method === "push"}
             dir="ltr"
-            inputMode={k==="mass" || k==="time"?"decimal":"text"}
+            inputMode={k === "mass" || k === "time" ? "decimal" : "text"}
             autoComplete="off"
             className="h-11 min-w-0 flex-1 tabular-nums md:text-base"
             aria-invalid={!!errors[k]}
@@ -98,14 +123,19 @@ export default function ImpulseCalculator({
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-2">
       <fieldset disabled={!ready} className={panel}>
         <div className="grid min-w-0 gap-1.5">
-  <Label htmlFor={id+"method"}>{m.method}</Label>
-  <select id={id+"method"} className="h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base dark:scheme-dark" value={method} onChange={e=>setMethod(e.target.value as Method)}>
-    <option value="motion">{m.motion}</option>
-    <option value="push">{m.push}</option>
-  </select>
-</div>
-{fields[method].map(field)}
-<p className="text-sm text-muted-foreground">{m.sign}</p>
+          <Label htmlFor={id + "method"}>{m.method}</Label>
+          <select
+            id={id + "method"}
+            className="h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base dark:scheme-dark"
+            value={method}
+            onChange={(e) => setMethod(e.target.value as Method)}
+          >
+            <option value="motion">{m.motion}</option>
+            <option value="push">{m.push}</option>
+          </select>
+        </div>
+        {fields[method].map(field)}
+        <p className="text-sm text-muted-foreground">{m.sign}</p>
         <Button
           variant="ghost"
           size="sm"
@@ -126,9 +156,7 @@ export default function ImpulseCalculator({
             {rows.map(({ k, text }) => (
               <div
                 key={k}
-                aria-live={
-                  k === "impulse" ? "polite" : undefined
-                }
+                aria-live={k === "impulse" ? "polite" : undefined}
                 aria-atomic="true"
                 className="flex flex-wrap items-center justify-between gap-2 border-b pb-3"
               >
@@ -154,10 +182,9 @@ export default function ImpulseCalculator({
               </div>
             ))}
           </dl>
-          {!result &&
-            !Object.keys(errors).length && (
-              <p className="text-sm text-muted-foreground">{m.empty}</p>
-            )}
+          {!result && !Object.keys(errors).length && (
+            <p className="text-sm text-muted-foreground">{m.empty}</p>
+          )}
         </div>
         <ToolCopyButton
           key={copy}

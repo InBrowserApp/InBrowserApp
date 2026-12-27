@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calculadora de impulso y cantidad de movimiento",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Calculadora de plano inclinado",
     slug: "inclined-plane-calculator",
   },

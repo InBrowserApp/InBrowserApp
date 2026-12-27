@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Impuls dan Momentum",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Bidang Miring",
     slug: "inclined-plane-calculator",
   },

@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Impuls og bevegelsesmengde",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Skråplankalkulator",
     slug: "inclined-plane-calculator",
   },

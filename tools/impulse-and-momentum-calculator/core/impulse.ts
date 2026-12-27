@@ -12,46 +12,88 @@ export const units = {
   force: { N: 1, kN: 1000, lbf: 4.4482216152605 },
 }
 export const fields = {
-  motion: ["mass","before","after","time"],
-  push: ["force","time"],
+  motion: ["mass", "before", "after", "time"],
+  push: ["force", "time"],
 } as const
 export type Method = keyof typeof fields
 export type Field = keyof typeof units
 export type Selection = { [K in Field]: keyof (typeof units)[K] }
-export const initial: Selection = {mass:"g",before:"m/s",after:"m/s",time:"ms",force:"N"}
-export const example = {mass:"200",before:"10",after:"-5",time:"30",force:"-100"}
+export const initial: Selection = {
+  mass: "g",
+  before: "m/s",
+  after: "m/s",
+  time: "ms",
+  force: "N",
+}
+export const example = {
+  mass: "200",
+  before: "10",
+  after: "-5",
+  time: "30",
+  force: "-100",
+}
 
-export function calculate(input: typeof example, unit: Selection, method: Method, lang: string): {
-  errors: Partial<Record<Field,"invalid"|"positive">>
-  result?: { impulse:Decimal; start?:Decimal; end?:Decimal; average?:Decimal; change?:Decimal }
+export function calculate(
+  input: typeof example,
+  unit: Selection,
+  method: Method,
+  lang: string
+): {
+  errors: Partial<Record<Field, "invalid" | "positive">>
+  result?: {
+    impulse: Decimal
+    start?: Decimal
+    end?: Decimal
+    average?: Decimal
+    change?: Decimal
+  }
 } {
-  const errors: Partial<Record<Field,"invalid"|"positive">> = {}
-  const values: Partial<Record<Field,Decimal>> = {}
+  const errors: Partial<Record<Field, "invalid" | "positive">> = {}
+  const values: Partial<Record<Field, Decimal>> = {}
   for (const key of fields[method]) {
     const raw = input[key].trim()
     if (!raw) continue
-    const parsed = raw.length <= 48 && parseDecimalText(
-      raw.replaceAll("−","-").replace(/[０-９．，＋－]/g,c=>c.normalize("NFKC")),
-      lang,{allowGrouping:false})
-    if (!parsed || parsed.kind !== "valid" || /e/i.test(raw) || raw.replace(/\P{Nd}/gu,"").length > 15) {
-      errors[key]="invalid"
+    const parsed =
+      raw.length <= 48 &&
+      parseDecimalText(
+        raw
+          .replaceAll("−", "-")
+          .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC")),
+        lang,
+        { allowGrouping: false }
+      )
+    if (
+      !parsed ||
+      parsed.kind !== "valid" ||
+      /e/i.test(raw) ||
+      raw.replace(/\P{Nd}/gu, "").length > 15
+    ) {
+      errors[key] = "invalid"
       continue
     }
     const n = new D(parsed.value)
-    if ((key==="mass" || key==="time") && n.lte(0)) {
-      errors[key]="positive"
+    if ((key === "mass" || key === "time") && n.lte(0)) {
+      errors[key] = "positive"
       continue
     }
-    const factors: Record<string,number> = units[key]
+    const factors: Record<string, number> = units[key]
     values[key] = n.times(factors[unit[key]]!)
   }
-  const {mass,before,after,force,time}=values
-  if (method==="push") {
+  const { mass, before, after, force, time } = values
+  if (method === "push") {
     const impulse = force && time && force.times(time)
-    return {errors, result:impulse && {impulse,change:impulse}}
+    return { errors, result: impulse && { impulse, change: impulse } }
   }
-  if (!mass || !before || !after || errors.time) return {errors}
-  const momentum = (v:Decimal)=>mass.times(v).div(3.6)
+  if (!mass || !before || !after || errors.time) return { errors }
+  const momentum = (v: Decimal) => mass.times(v).div(3.6)
   const impulse = momentum(after.minus(before))
-  return {errors,result:{impulse,start:momentum(before),end:momentum(after),average:time && impulse.div(time)}}
+  return {
+    errors,
+    result: {
+      impulse,
+      start: momentum(before),
+      end: momentum(after),
+      average: time && impulse.div(time),
+    },
+  }
 }

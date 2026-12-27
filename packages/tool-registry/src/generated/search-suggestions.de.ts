@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kraftstoß und Impuls berechnen",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Schiefe-Ebene-Rechner",
     slug: "inclined-plane-calculator",
   },

@@ -65322,6 +65322,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "impulse-and-momentum-calculator",
+    language: "ar",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "de",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "en",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "es",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "fr",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "he",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "hi",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "id",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "it",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "ja",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "ko",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "ms",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "nl",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "no",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "pl",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "pt",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "ru",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "sv",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "th",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "tr",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "vi",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "inclined-plane-calculator",
     language: "ar",
   },

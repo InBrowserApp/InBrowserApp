@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "İtme ve Momentum Hesaplayıcı",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Eğik Düzlem Hesaplayıcı",
     slug: "inclined-plane-calculator",
   },

@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Impulse and Momentum Calculator",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Inclined Plane Calculator",
     slug: "inclined-plane-calculator",
   },

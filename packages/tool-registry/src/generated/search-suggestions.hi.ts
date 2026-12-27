@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "आवेग और संवेग कैलकुलेटर",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "आनत तल कैलकुलेटर",
     slug: "inclined-plane-calculator",
   },

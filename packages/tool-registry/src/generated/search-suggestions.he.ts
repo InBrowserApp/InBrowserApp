@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "מחשבון מתקף ותנע",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "מחשבון מישור משופע",
     slug: "inclined-plane-calculator",
   },

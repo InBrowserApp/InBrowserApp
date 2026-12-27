@@ -3554,6 +3554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "충격량과 운동량 계산기",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "빗면 계산기",
     slug: "inclined-plane-calculator",
   },
