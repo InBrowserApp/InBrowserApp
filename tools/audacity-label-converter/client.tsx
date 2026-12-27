@@ -16,10 +16,15 @@ const actions =
   "flex flex-wrap items-center gap-2 [&_button]:min-h-10 [&_button]:h-auto [&_button]:whitespace-normal [&_button]:max-w-full"
 const panel =
   "grid min-w-0 grid-cols-1 content-start gap-3 rounded-xl border bg-card p-4 sm:p-5"
+const filenames = {
+  labels: "audacity-labels.txt",
+  times: "timestamps.txt",
+  chapters: "chapters.txt",
+}
 async function decode(file: File) {
-  return new TextDecoder("utf-8", { fatal: true }).decode(
-    await file.arrayBuffer()
-  )
+  return new TextDecoder("utf-8", { fatal: true })
+    .decode(await file.arrayBuffer())
+    .replace(/\r\n?/g, "\n")
 }
 export default function AudacityLabelConverter({
   lang,
@@ -58,13 +63,8 @@ export default function AudacityLabelConverter({
   const result = useMemo(() => convert(source, compact), [source, compact])
   const output = status ? "" : (result?.text ?? "")
   const error = status === "reading" ? undefined : (status ?? result?.error)
-  const format = output
-    ? result?.fromLabels
-      ? compact
-        ? "chapters"
-        : "times"
-      : "labels"
-    : "output"
+  const format = status ? undefined : result?.format
+  const heading = format ? m[format] : m.output
   const clear = !!(source || status)
   return (
     <div className="grid min-w-0 items-start gap-4 lg:grid-cols-2">
@@ -99,7 +99,7 @@ export default function AudacityLabelConverter({
           className="field-sizing-fixed h-56 font-mono"
           spellCheck={false}
           placeholder={sample}
-          value={source.replace(/\r\n?/g, "\n")}
+          value={source}
           onChange={(e) => edit(e.target.value)}
           aria-invalid={!!error}
           aria-describedby={id + "-hint"}
@@ -124,7 +124,7 @@ export default function AudacityLabelConverter({
       </section>
       <section className={panel} aria-busy={status === "reading"}>
         <div className={actions + " justify-between"}>
-          <h2 className="font-medium">{m[format]}</h2>
+          <h2 className="font-medium">{heading}</h2>
           <div className={actions}>
             <ToolCopyButton
               key={output}
@@ -137,13 +137,10 @@ export default function AudacityLabelConverter({
               size="sm"
               disabled={!output}
               onClick={() =>
+                format &&
                 downloadBlob(
                   new Blob([output], { type: "text/plain;charset=utf-8" }),
-                  format === "labels"
-                    ? "audacity-labels.txt"
-                    : format === "times"
-                      ? "timestamps.txt"
-                      : "chapters.txt"
+                  filenames[format]
                 )
               }
             >
@@ -152,20 +149,25 @@ export default function AudacityLabelConverter({
             </Button>
           </div>
         </div>
-        {output && result?.fromLabels && (
+        {format && format !== "labels" && (
           <div className="space-y-1 text-sm">
             <label className="flex min-h-10 items-center gap-2 font-medium">
               <input
                 type="checkbox"
                 className="size-4 shrink-0 accent-foreground dark:scheme-dark"
+                aria-describedby={compact ? id + "-loss" : undefined}
                 checked={compact}
                 onChange={(e) => setCompact(e.target.checked)}
               />
               {m.short}
             </label>
             {compact && (
-              <p className="text-muted-foreground">
-                {m.loss} {result.check && m.check}
+              <p
+                id={id + "-loss"}
+                role="status"
+                className="text-muted-foreground"
+              >
+                {m.loss} {result?.check && m.check}
               </p>
             )}
           </div>
@@ -173,7 +175,7 @@ export default function AudacityLabelConverter({
         {output ? (
           <Textarea
             readOnly
-            aria-label={m[format]}
+            aria-label={heading}
             value={output.slice(0, previewLimit)}
             dir="ltr"
             spellCheck={false}

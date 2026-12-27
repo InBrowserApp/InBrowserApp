@@ -2,27 +2,23 @@ export const limit = 256 * 1024
 const second = 1_000_000
 
 // Work in integer microseconds, including at whole-second boundaries.
-function seconds(raw: string) {
+function seconds(raw: string, offset = 0) {
   const match = /^(\d+)(?:[.,](\d{1,6}))?$/.exec(raw)
   if (!match) return
   const value =
-    Number(match[1]) * second + Number((match[2] ?? "").padEnd(6, "0"))
+    (offset + Number(match[1])) * second +
+    Number((match[2] ?? "").padEnd(6, "0"))
   return Number.isSafeInteger(value) && value < 1e15 ? value : undefined
 }
 function time(raw: string) {
-  const parts = raw.split(":")
-  if (parts.length !== 2 && parts.length !== 3) return
-  const [hours, minutes, secs] = parts.length === 3 ? parts : ["0", ...parts]
-  if (
-    !/^\d+$/.test(hours!) ||
-    !(parts.length === 3 ? /^[0-5]\d$/ : /^\d+$/).test(minutes!) ||
-    !/^[0-5]\d(?:[.,]|$)/.test(secs!)
-  )
-    return
-  const value =
-    (Number(hours) * 3600 + Number(minutes) * 60) * second +
-    Number(seconds(secs!))
-  return Number.isSafeInteger(value) && value < 1e15 ? value : undefined
+  const match = /^(\d+):(?:([0-5]\d):)?([0-5]\d(?:[.,]\d+)?)$/.exec(raw)
+  if (!match) return
+  const [, first, minutes, secs] = match
+  const offset =
+    minutes === undefined
+      ? Number(first) * 60
+      : Number(first) * 3600 + Number(minutes) * 60
+  return seconds(secs!, offset)
 }
 function stamp(value: number, short: boolean) {
   const whole = Math.floor(value / second)
@@ -47,7 +43,7 @@ function decimal(value: number) {
   )
 }
 function label(line: string) {
-  const fields = line.split("\t")
+  const fields = line.split("\t", 4)
   if (fields.length < 2 || fields.length > 3) return
   return {
     start: seconds(fields[0]!.trim()),
@@ -57,12 +53,15 @@ function label(line: string) {
 }
 function note(line: string) {
   const split = line.search(/[ \t]/)
-  const token = (split < 0 ? line : line.slice(0, split))
+  const token = split < 0 ? line : line.slice(0, split)
+  // Bound Unicode normalization to a time range, never the title.
+  if (token.length > 64) return
+  const normalized = token
     .normalize("NFKC")
     .replace(/[\u0660-\u0669\u06f0-\u06f9]/g, (d) =>
       String(d.charCodeAt(0) % 16)
     )
-  const range = token.split(/[-–]/)
+  const range = normalized.split(/[-–]/)
   if (range.length > 2) return
   const start = time(range[0]!)
   const end = range.length === 1 ? start : time(range[1]!)
@@ -102,7 +101,7 @@ export function convert(source: string, compact: boolean) {
   return {
     text: output.join("\n") + "\n",
     count: output.length,
-    fromLabels,
+    format: fromLabels ? (compact ? "chapters" : "times") : "labels",
     check,
   } as const
 }

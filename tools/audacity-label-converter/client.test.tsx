@@ -109,3 +109,11 @@ test("reads a replacement after invalid file selection", async () => {
   open(new TextEncoder().encode("2\t2\tName"))
   await screen.findByText(m.count.replace("{n}", "1"))
 })
+test("bounds malformed timestamp tokens without limiting title length", () => {
+  const marks = "\u0300".repeat(65000) + "\u0323".repeat(65000)
+  expect(convert("00:00" + marks, false)?.error).toBe("invalid")
+  const title = "Long interview ".repeat(1000)
+  expect(convert("01:00 " + title, false)?.text).toBe(
+    "60.000000\t60.000000\t" + title + "\n"
+  )
+})
