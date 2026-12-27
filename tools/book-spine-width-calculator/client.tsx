@@ -195,7 +195,7 @@ export default function BookSpineCalculator({
           <figure className="grid gap-2">
             <div className="grid place-items-center rounded-lg border bg-muted/40 p-3">
               <img
-                alt=""
+                alt={m.cover}
                 src={"data:image/svg+xml," + encodeURIComponent(svg)}
                 className="max-h-44 max-w-full bg-white shadow-sm"
               />

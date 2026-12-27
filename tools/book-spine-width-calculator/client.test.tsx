@@ -72,6 +72,7 @@ test("downloads a dimensioned guide and preserves values across unit changes", a
   render(<Client lang="en" messages={m} />)
   const change = (label: string, value: string) =>
     fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  expect(screen.getByRole("img", { name: m.cover })).toBeTruthy()
   expect(screen.getByText("0.4504 in")).toBeTruthy()
   expect(screen.getByText("12.7004 × 9.25 in")).toBeTruthy()
   expect(screen.getByText("6.125 · 6.5754 in")).toBeTruthy()
