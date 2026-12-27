@@ -22,7 +22,7 @@ it("rounds the distance once, converts units and keeps the same track result", (
     )
 })
 it("handles partial laps and blank remainders", () => {
-  const track = { ...example, track: true }
+  const track = { ...example, track: true, laps: "6" }
   expect(calculate({ ...track, extra: "" }, "en").result?.meters).toBe(2400)
   expect(calculate({ ...track, extra: "99.5" }, "en").result?.meters).toBe(2500)
   expect(calculate({ ...track, laps: "" }, "en").result).toBeUndefined()

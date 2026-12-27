@@ -31,3 +31,27 @@ it("renders the estimate in RTL locales", () => {
   render(<Tool lang="ar" messages={m} />)
   screen.getByText(/mL\/kg\/min/)
 })
+
+it("keeps unfinished drafts without reviving the example or a previous result", () => {
+  render(<Tool lang="en" messages={m} />)
+  const click = (name: string) =>
+    fireEvent.click(screen.getByRole("button", { name }))
+  const edit = (name: string, value: string) =>
+    fireEvent.change(screen.getByLabelText(name), { target: { value } })
+  edit(m.total, "")
+  click(m.track)
+  screen.getByText(m.empty)
+  edit(m.laps, "7")
+  screen.getByText("2,800 m")
+  click(m.distance)
+  edit(m.total, "2.7")
+  click(m.track)
+  screen.getByText(m.empty)
+  expect(
+    screen.getByRole("button", { name: m.copy }).hasAttribute("disabled")
+  ).toBe(true)
+  click(m.distance)
+  screen.getByDisplayValue("2.7")
+  edit(m.unit, "km")
+  screen.getByText("2,700 m")
+})

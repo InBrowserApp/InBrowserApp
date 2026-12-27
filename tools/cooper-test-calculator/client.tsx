@@ -3,7 +3,13 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { RotateCcw } from "@workspace/ui/icons"
-import { calculate, example, changeMode, type Unit } from "./core/cooper"
+import {
+  calculate,
+  example,
+  changeMode,
+  type Field,
+  type Unit,
+} from "./core/cooper"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 const panel =
@@ -37,7 +43,7 @@ export default function CooperTestCalculator({
         ),
       ].join("\n")
     : ""
-  function field(k: "distance" | "laps" | "extra") {
+  function field(k: Field) {
     const error = errors[k]
     return (
       <div className="grid min-w-0 gap-2">
@@ -131,7 +137,7 @@ export default function CooperTestCalculator({
           <h2 className="font-medium">{m.estimate}</h2>
           <ToolCopyButton
             className={action}
-            key={copy}
+            key={result?.meters}
             value={copy}
             copyLabel={m.copy}
             copiedLabel={m.copied}

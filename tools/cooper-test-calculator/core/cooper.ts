@@ -6,11 +6,12 @@ export type Unit = keyof typeof scale
 export const example = {
   distance: "2400",
   unit: "m" as Unit,
-  laps: "6",
-  extra: "0",
+  laps: "",
+  extra: "",
   track: false,
 }
 type Inputs = typeof example
+export type Field = "distance" | "laps" | "extra"
 
 function read(text: string, lang: string) {
   const parsed = parseDecimalText(
@@ -28,9 +29,7 @@ function pace(meters: number, segment: number) {
 }
 
 export function calculate(input: Inputs, lang: string) {
-  const errors: Partial<
-    Record<"distance" | "laps" | "extra", "range" | "lapError" | "extraError">
-  > = {}
+  const errors: Partial<Record<Field, "range" | "lapError" | "extraError">> = {}
   let meters: number
   if (input.track) {
     const laps = read(input.laps, lang)
@@ -63,7 +62,7 @@ export function calculate(input: Inputs, lang: string) {
         (vo2.isZero() ? "< " + format(0.1) : format(vo2.toNumber())) +
         " mL/kg/min",
       total: meters.toLocaleString(lang) + " m",
-      paceKm: pace(meters, 1000),
+      paceKm: pace(meters, scale.km),
       paceMi: pace(meters, scale.mi),
       lapTime: pace(meters, 400),
     },
@@ -78,6 +77,7 @@ export function changeMode(
 ): Inputs {
   const track = mode === "track"
   const unit = track ? input.unit : mode
+  // Preserve unfinished drafts. A valid conversion replaces the inactive fields.
   if (!meters) return { ...input, track, unit }
   const format = new Intl.NumberFormat(lang, {
     useGrouping: false,
@@ -86,8 +86,8 @@ export function changeMode(
   return {
     track,
     unit,
-    distance: format(meters / scale[unit]),
-    laps: format(Math.floor(meters / 400)),
-    extra: format(meters % 400),
+    distance: track ? "" : format(meters / scale[unit]),
+    laps: track ? format(Math.floor(meters / 400)) : "",
+    extra: track ? format(meters % 400) : "",
   }
 }
