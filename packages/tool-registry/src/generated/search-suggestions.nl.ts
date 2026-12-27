@@ -2119,6 +2119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Compressieverhouding motor berekenen",
+    slug: "engine-compression-ratio-calculator",
+  },
+  {
+    category: "science",
     name: "Motorcilinderinhoud berekenen",
     slug: "engine-displacement-calculator",
   },

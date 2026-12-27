@@ -2119,6 +2119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Verdichtungsverhältnis berechnen",
+    slug: "engine-compression-ratio-calculator",
+  },
+  {
+    category: "science",
     name: "Hubraumrechner",
     slug: "engine-displacement-calculator",
   },

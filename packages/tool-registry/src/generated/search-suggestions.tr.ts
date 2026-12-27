@@ -2119,6 +2119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Motor Sıkıştırma Oranı Hesaplayıcı",
+    slug: "engine-compression-ratio-calculator",
+  },
+  {
+    category: "science",
     name: "Motor Hacmi Hesaplayıcı",
     slug: "engine-displacement-calculator",
   },

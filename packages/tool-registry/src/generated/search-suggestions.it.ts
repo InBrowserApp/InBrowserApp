@@ -2119,6 +2119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calcolatore rapporto di compressione",
+    slug: "engine-compression-ratio-calculator",
+  },
+  {
+    category: "science",
     name: "Calcolatore cilindrata motore",
     slug: "engine-displacement-calculator",
   },

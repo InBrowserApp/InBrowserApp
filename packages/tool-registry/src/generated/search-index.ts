@@ -55279,6 +55279,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "engine-compression-ratio-calculator",
+    category: "science",
+    icon: "car",
+    tags: [
+      "engine compression ratio calculator",
+      "static compression ratio",
+      "piston dome",
+      "piston dish",
+      "head gasket",
+      "deck clearance",
+      "combustion chamber",
+      "bore and stroke",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة انضغاط المحرك",
+        description:
+          "احسب نسبة الانضغاط الهندسية من قطر الأسطوانة والشوط وحجم الغرفة والحشية وموضع المكبس وشكله.",
+      },
+      de: {
+        name: "Verdichtungsverhältnis berechnen",
+        description:
+          "Berechne die statische Verdichtung aus Bohrung, Hub, Brennraum, Zylinderkopfdichtung und Kolbenform. Vergleiche Kolbenüberstand und Kolbenrückstand in mm oder Zoll.",
+      },
+      en: {
+        name: "Engine Compression Ratio Calculator",
+        description:
+          "Calculate static compression ratio from bore, stroke, chamber volume, head gasket, deck clearance and piston dish or dome. Compare parts in mm or inches.",
+      },
+      es: {
+        name: "Calculadora de relación de compresión",
+        description:
+          "Calcula la relación de compresión estática a partir del diámetro, carrera, volumen de cámara, junta de culata, distancia al plano del bloque y cavidad o domo del pistón. Compara piezas en mm o pulgadas.",
+      },
+      fr: {
+        name: "Calcul du rapport volumétrique moteur",
+        description:
+          "Calculez le taux de compression statique à partir de l’alésage, de la course, de la chambre, du joint de culasse et du piston. Saisissez les cotes en mm ou en pouces.",
+      },
+      he: {
+        name: "מחשבון יחס דחיסה למנוע",
+        description:
+          "חישוב יחס דחיסה סטטי לפי קוטר, מהלך, תא שריפה, אטם, מיקום הבוכנה וצורתה.",
+      },
+      hi: {
+        name: "इंजन संपीड़न अनुपात कैलकुलेटर",
+        description:
+          "बोर, स्ट्रोक, चैंबर, गैस्केट और पिस्टन की स्थिति व आकार से स्थैतिक संपीड़न अनुपात निकालें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Kompresi Mesin",
+        description:
+          "Hitung rasio kompresi statis dari bore, langkah, ruang bakar, gasket, jarak deck, dan bentuk piston.",
+      },
+      it: {
+        name: "Calcolatore rapporto di compressione",
+        description:
+          "Calcola il rapporto di compressione statico da alesaggio, corsa, volume della camera, guarnizione di testa, distanza dal piano e cavità o duomo del pistone. Confronta componenti in mm o pollici.",
+      },
+      ja: {
+        name: "エンジン圧縮比計算機",
+        description:
+          "ボア、ストローク、燃焼室、ガスケット、デッキクリアランス、ピストン形状から静的圧縮比を計算します。",
+      },
+      ko: {
+        name: "엔진 압축비 계산기",
+        description:
+          "보어, 스트로크, 연소실, 가스켓, 데크 간격과 피스톤 형상으로 정적 압축비를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Mampatan Enjin",
+        description:
+          "Kira nisbah mampatan statik daripada gerek, lejang, kebuk pembakaran, gasket, jarak dek dan bentuk omboh.",
+      },
+      nl: {
+        name: "Compressieverhouding motor berekenen",
+        description:
+          "Bereken de statische compressieverhouding uit boring, slag, verbrandingskamer, koppakking en zuigerpositie en -vorm.",
+      },
+      no: {
+        name: "Beregn motorens kompresjonsforhold",
+        description:
+          "Beregn statisk kompresjonsforhold fra sylinderboring, slaglengde, forbrenningskammer, pakning, dekkhøyde og stempelform.",
+      },
+      pl: {
+        name: "Kalkulator stopnia sprężania silnika",
+        description:
+          "Oblicz statyczny stopień sprężania z wymiarów cylindra, komory, uszczelki, położenia i kształtu tłoka.",
+      },
+      pt: {
+        name: "Calculadora da taxa de compressão do motor",
+        description:
+          "Calcule a taxa de compressão estática pelo diâmetro, curso, câmara, junta e posição e formato do pistão.",
+      },
+      ru: {
+        name: "Калькулятор степени сжатия двигателя",
+        description:
+          "Расчёт статической степени сжатия по диаметру, ходу, объёму камеры, прокладке, положению и форме поршня.",
+      },
+      sv: {
+        name: "Beräkna motorns kompressionsförhållande",
+        description:
+          "Beräkna statiskt kompressionsförhållande från cylinderborrning, slaglängd, förbränningsrum, packning, deckhöjd och kolvform.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนกำลังอัดเครื่องยนต์",
+        description:
+          "คำนวณกำลังอัดเชิงเรขาคณิตจากกระบอกสูบ ช่วงชัก ห้องเผาไหม้ ปะเก็น ระยะเด็ค และรูปหัวลูกสูบ",
+      },
+      tr: {
+        name: "Motor Sıkıştırma Oranı Hesaplayıcı",
+        description:
+          "Silindir çapı, strok, yanma odası, conta, piston konumu ve tepe hacminden statik sıkıştırma oranını hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ số nén động cơ",
+        description:
+          "Tính tỷ số nén tĩnh từ đường kính xi lanh, hành trình, buồng cháy, gioăng, khoảng cách mặt máy và hình dạng đỉnh piston.",
+      },
+      "zh-CN": {
+        name: "发动机压缩比计算器",
+        description:
+          "输入缸径、行程、燃烧室容积、缸垫尺寸和活塞位置，计算发动机静态压缩比与单缸余隙容积。支持毫米和英寸，可比较凹顶与凸顶活塞。",
+      },
+      "zh-TW": {
+        name: "引擎壓縮比計算機",
+        description:
+          "依缸徑、行程、燃燒室、汽缸床墊片、凸出或凹陷活塞及頂隙計算靜態壓縮比。",
+      },
+    },
+  },
+  {
     slug: "engine-displacement-calculator",
     category: "science",
     icon: "car",

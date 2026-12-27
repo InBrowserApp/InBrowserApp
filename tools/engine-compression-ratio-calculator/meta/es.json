@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de relación de compresión",
+  "description": "Calcula la relación de compresión estática a partir del diámetro, carrera, volumen de cámara, junta de culata, distancia al plano del bloque y cavidad o domo del pistón. Compara piezas en mm o pulgadas."
+}

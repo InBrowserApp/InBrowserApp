@@ -2119,6 +2119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "เครื่องคำนวณอัตราส่วนกำลังอัดเครื่องยนต์",
+    slug: "engine-compression-ratio-calculator",
+  },
+  {
+    category: "science",
     name: "เครื่องคำนวณความจุกระบอกสูบ",
     slug: "engine-displacement-calculator",
   },

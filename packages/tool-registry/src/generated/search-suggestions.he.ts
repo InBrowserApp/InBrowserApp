@@ -2119,6 +2119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "מחשבון יחס דחיסה למנוע",
+    slug: "engine-compression-ratio-calculator",
+  },
+  {
+    category: "science",
     name: "מחשבון נפח מנוע",
     slug: "engine-displacement-calculator",
   },

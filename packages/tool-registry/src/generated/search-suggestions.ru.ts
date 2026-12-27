@@ -2119,6 +2119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Калькулятор степени сжатия двигателя",
+    slug: "engine-compression-ratio-calculator",
+  },
+  {
+    category: "science",
     name: "Калькулятор объёма двигателя",
     slug: "engine-displacement-calculator",
   },

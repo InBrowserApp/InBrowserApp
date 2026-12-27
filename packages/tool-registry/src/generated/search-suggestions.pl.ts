@@ -2119,6 +2119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator stopnia sprężania silnika",
+    slug: "engine-compression-ratio-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator pojemności silnika",
     slug: "engine-displacement-calculator",
   },

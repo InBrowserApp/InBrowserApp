@@ -1,0 +1,4 @@
+{
+  "name": "Calcul du rapport volumétrique moteur",
+  "description": "Calculez le taux de compression statique à partir de l’alésage, de la course, de la chambre, du joint de culasse et du piston. Saisissez les cotes en mm ou en pouces."
+}

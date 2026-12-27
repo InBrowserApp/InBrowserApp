@@ -1,0 +1,4 @@
+{
+  "name": "Verdichtungsverhältnis berechnen",
+  "description": "Berechne die statische Verdichtung aus Bohrung, Hub, Brennraum, Zylinderkopfdichtung und Kolbenform. Vergleiche Kolbenüberstand und Kolbenrückstand in mm oder Zoll."
+}

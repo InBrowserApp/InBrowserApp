@@ -2119,6 +2119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Nisbah Mampatan Enjin",
+    slug: "engine-compression-ratio-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Sesaran Enjin",
     slug: "engine-displacement-calculator",
   },
