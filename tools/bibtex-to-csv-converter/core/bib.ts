@@ -51,10 +51,11 @@ function parse(text: string) {
     }
     throw new SyntaxError()
   }
+  const bare = /[^\s,{}()="#%]+/y
   function part() {
     if (take("{")) return literal("}")
     if (take('"')) return literal('"')
-    return token(/[^\s,{}()="#%]+/y)
+    return token(bare)
   }
   function value() {
     skip()
@@ -92,7 +93,7 @@ function parse(text: string) {
       }
       if (type === "string" || type === "preamble") {
         if (type === "string") {
-          token(/[\w.:+/?-]+/y)
+          token(bare)
           requireToken("=")
         }
         value()

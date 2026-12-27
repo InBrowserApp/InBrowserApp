@@ -152,3 +152,10 @@ test("does not swallow adjacent records when macros contain parentheses", async 
   expect(csv).toContain("10.1002/(SICI)abc,misc,,2024-02-11,02")
   expect(csv).toContain("C,misc,C,,")
 })
+
+test("accepts the same macro names in declarations and values", async () => {
+  const { csv } = await read(
+    '@string{C++ = "C++ Journal"}\n@misc{k,journal=C++}'
+  )
+  expect(csv).toContain("k,misc,C++")
+})
