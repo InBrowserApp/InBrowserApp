@@ -2433,6 +2433,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "math",
+    name: "Beklenen değer hesaplama",
+    slug: "expected-value-calculator",
+  },
+  {
     category: "finance",
     name: "Fon Gider Oranı Hesaplayıcı",
     slug: "expense-ratio-calculator",

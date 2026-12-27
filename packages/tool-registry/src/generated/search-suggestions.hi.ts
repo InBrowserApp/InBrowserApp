@@ -2433,6 +2433,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "math",
+    name: "अपेक्षित मान कैलकुलेटर",
+    slug: "expected-value-calculator",
+  },
+  {
     category: "finance",
     name: "व्यय अनुपात कैलकुलेटर",
     slug: "expense-ratio-calculator",

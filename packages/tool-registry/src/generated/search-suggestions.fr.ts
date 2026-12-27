@@ -2433,6 +2433,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "math",
+    name: "Calculateur d’espérance mathématique",
+    slug: "expected-value-calculator",
+  },
+  {
     category: "finance",
     name: "Calculatrice de frais de fonds",
     slug: "expense-ratio-calculator",

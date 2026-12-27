@@ -2433,6 +2433,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "math",
+    name: "מחשבון תוחלת, שונות וסטיית תקן",
+    slug: "expected-value-calculator",
+  },
+  {
     category: "finance",
     name: "מחשבון שיעור הוצאות קרן",
     slug: "expense-ratio-calculator",

@@ -2433,6 +2433,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "math",
+    name: "Beräkna väntevärde",
+    slug: "expected-value-calculator",
+  },
+  {
     category: "finance",
     name: "Beräkna fondavgifter",
     slug: "expense-ratio-calculator",

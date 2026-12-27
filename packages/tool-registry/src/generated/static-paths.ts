@@ -44714,6 +44714,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "expected-value-calculator",
+    language: "ar",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "de",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "en",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "es",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "fr",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "he",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "hi",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "id",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "it",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "ja",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "ko",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "ms",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "nl",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "no",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "pl",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "pt",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "ru",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "sv",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "th",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "tr",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "vi",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "expense-ratio-calculator",
     language: "ar",
   },

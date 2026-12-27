@@ -2433,6 +2433,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "math",
+    name: "기댓값 계산기",
+    slug: "expected-value-calculator",
+  },
+  {
     category: "finance",
     name: "펀드 총보수비율 계산기",
     slug: "expense-ratio-calculator",

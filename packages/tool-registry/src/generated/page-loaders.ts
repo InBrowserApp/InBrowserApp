@@ -649,6 +649,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "excel-workbook-splitter": () => import("@tool/excel-workbook-splitter/page"),
   "exif-to-csv-converter": () => import("@tool/exif-to-csv-converter/page"),
   "exif-viewer": () => import("@tool/exif-viewer/page"),
+  "expected-value-calculator": () =>
+    import("@tool/expected-value-calculator/page"),
   "expense-ratio-calculator": () =>
     import("@tool/expense-ratio-calculator/page"),
   "exposure-triangle-practice": () =>

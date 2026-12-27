@@ -2433,6 +2433,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "math",
+    name: "期待値計算機",
+    slug: "expected-value-calculator",
+  },
+  {
     category: "finance",
     name: "投資信託の経費率計算機",
     slug: "expense-ratio-calculator",

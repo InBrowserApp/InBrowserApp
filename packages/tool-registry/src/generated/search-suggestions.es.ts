@@ -2433,6 +2433,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "math",
+    name: "Calculadora de esperanza matemática",
+    slug: "expected-value-calculator",
+  },
+  {
     category: "finance",
     name: "Calculadora de gastos de fondos",
     slug: "expense-ratio-calculator",
