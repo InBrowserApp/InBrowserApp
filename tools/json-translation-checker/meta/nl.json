@@ -1,0 +1,4 @@
+{
+  "name": "JSON-vertalingen controleren",
+  "description": "Vergelijk twee JSON-taalbestanden op ontbrekende of extra sleutels, lege vertalingen, typewijzigingen en afwijkende plaatsaanduidingen. Controleer je i18n-bestanden lokaal in de browser."
+}
