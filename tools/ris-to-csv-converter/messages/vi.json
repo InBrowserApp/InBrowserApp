@@ -12,7 +12,7 @@
   "invalid": "Kiểm tra định dạng RIS. Mỗi tài liệu phải bắt đầu bằng TY và kết thúc bằng ER.",
   "total": "Tài liệu tham khảo",
   "columns": "Cột",
-  "preview": "Xem trước các trường được chọn. CSV gồm mọi bản ghi và thẻ.",
+  "preview": "Bản xem trước hiển thị một số trường của 10 tài liệu tham khảo đầu tiên. CSV gồm mọi bản ghi và thẻ.",
   "type": "Loại",
   "title": "Tiêu đề",
   "authors": "Tác giả",

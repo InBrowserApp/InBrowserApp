@@ -12,7 +12,7 @@
   "invalid": "Sprawdź format RIS. Każdy opis musi zaczynać się od TY i kończyć na ER.",
   "total": "Opisy",
   "columns": "Kolumny",
-  "preview": "Podgląd wybranych pól. CSV zawiera wszystkie rekordy i znaczniki.",
+  "preview": "Podgląd pokazuje część pól z pierwszych 10 pozycji. CSV zawiera wszystkie rekordy i znaczniki.",
   "type": "Typ",
   "title": "Tytuł",
   "authors": "Autorzy",

@@ -12,7 +12,7 @@
   "invalid": "Kontrollera RIS-formatet. Varje referens måste börja med TY och sluta med ER.",
   "total": "Referenser",
   "columns": "Kolumner",
-  "preview": "Förhandsvisning av valda fält. CSV-filen innehåller alla poster och taggar.",
+  "preview": "Förhandsvisningen visar några fält från de första 10 referenserna. CSV-filen innehåller alla poster och taggar.",
   "type": "Typ",
   "title": "Titel",
   "authors": "Författare",

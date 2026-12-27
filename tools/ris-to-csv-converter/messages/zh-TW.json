@@ -12,7 +12,7 @@
   "invalid": "請檢查 RIS 格式。每筆文獻必須以 TY 開始、ER 結束。",
   "total": "參考文獻",
   "columns": "欄位",
-  "preview": "所選欄位預覽；CSV 包含所有紀錄與標籤。",
+  "preview": "僅預覽前 10 筆文獻的部分欄位。CSV 包含所有紀錄與標籤。",
   "type": "類型",
   "title": "標題",
   "authors": "作者",

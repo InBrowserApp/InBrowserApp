@@ -98,6 +98,16 @@ describe("convertReferences", () => {
     ])
   })
 
+  it("keeps indented RIS fields when the first line has been trimmed", () => {
+    const source =
+      "    TY  - JOUR\n    TI  - Maps\n    AU  - Lee, Jo\n    ER  -"
+    expect(JSON.parse(converted(source, "json").output)[0]).toMatchObject({
+      type: "article-journal",
+      title: "Maps",
+      author: [{ family: "Lee", given: "Jo" }],
+    })
+  })
+
   it("handles repeated RIS authors, legacy tags, continuation lines and blank values", () => {
     const source = [
       "",

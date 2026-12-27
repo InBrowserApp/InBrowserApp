@@ -12,7 +12,7 @@
   "invalid": "Controleer het RIS-formaat. Elke referentie moet met TY beginnen en met ER eindigen.",
   "total": "Referenties",
   "columns": "Kolommen",
-  "preview": "Voorvertoning van geselecteerde velden. De CSV bevat alle records en tags.",
+  "preview": "Het voorbeeld toont enkele velden van de eerste 10 referenties. De CSV bevat alle records en tags.",
   "type": "Type",
   "title": "Titel",
   "authors": "Auteurs",

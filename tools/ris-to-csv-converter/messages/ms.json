@@ -12,7 +12,7 @@
   "invalid": "Semak format RIS. Setiap rujukan mesti bermula dengan TY dan berakhir dengan ER.",
   "total": "Rujukan",
   "columns": "Lajur",
-  "preview": "Pratonton medan terpilih. CSV mengandungi semua rekod dan tag.",
+  "preview": "Pratonton memaparkan beberapa medan daripada 10 rujukan pertama. CSV mengandungi semua rekod dan tag.",
   "type": "Jenis",
   "title": "Tajuk",
   "authors": "Pengarang",

@@ -14,7 +14,7 @@ const journal =
   "TY  - JOURN\nTI  - =SUM(A1)\nAU  - Smith, Anne\nAU  - Doe, Jo\nAU  - Chen, Li\nKW  - field\nKW  - study\n    notes\nPY  - 2023\nC1  - report;=1+1\nER  -"
 test("keeps source tags, author order, continuations and protects formula prefixes", async () => {
   const r = await convert(
-    file(journal + "\nTY  - BOOK\nT1  - Maps\nY1  - 2022\nER  -")
+    file(journal + "\n  TY  - BOOK\n  T1  - Maps\n  Y1  - 2022\n  ER  -")
   )
   if ("error" in r) throw Error(r.error)
   expect(r.preview[1]).toEqual(["BOOK", "Maps", "", "2022"])
@@ -35,6 +35,25 @@ test("keeps wrapped values with their tags even when the first line is empty", a
   expect(r.preview[0]).toEqual(["JOUR", "Maps", "", ""])
   expect(await r.file.text()).toContain("JOUR,Maps,First\u2028second,one | two")
 })
+test("previews mixed authors in order and preserves empty and wrapped fields", async () => {
+  const r = await convert(
+    file(`TY  - JOUR
+C1  -
+Y1  - 1900
+DA  - 1950
+A1  - First
+AU  - Second
+A1  - Third
+AB  - Trade
+      US - Canada
+ER  -`)
+  )
+  if ("error" in r) throw Error(r.error)
+  expect(r.preview[0]).toEqual(["JOUR", "", "First | Second | Third", "1950"])
+  expect(await r.file.text()).toBe(
+    "\uFEFFTY,C1,Y1,DA,A1,AU,AB\r\nJOUR,,1900,1950,First | Third,Second,Trade US - Canada\r\n"
+  )
+})
 test("limits only the preview of long fields", async () => {
   const title = "研究".repeat(500)
   const r = await convert(file(`TY  - JOUR\nTI  -\nT1  - ${title}\nER  -`))
@@ -52,6 +71,7 @@ test("rejects invalid UTF-8, broken boundaries and excessive tables", async () =
     "TY  -\nER  -",
     "TY  - JOUR\nER  - extra\nER  -",
     "TY  - BOOK\nTY  - JOUR\nER  -",
+    "TY  - JOUR\nTI  - Paper\n      TY  - BOOK\n      TI  - Another\nER  -",
   ])
     expect(await convert(file(text))).toEqual({ error: "invalid" })
   expect(await convert(new File([new Uint8Array([255])], "bad"))).toEqual({

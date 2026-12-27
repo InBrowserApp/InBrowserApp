@@ -12,7 +12,7 @@
   "invalid": "Prüfe das RIS-Format. Jeder Eintrag muss mit TY beginnen und mit ER enden.",
   "total": "Einträge",
   "columns": "Spalten",
-  "preview": "Die Vorschau zeigt ausgewählte Felder. Die CSV enthält alle Einträge und Feldkürzel.",
+  "preview": "Die Vorschau zeigt einige Felder der ersten 10 Einträge. Die CSV enthält alle Einträge und Feldkürzel.",
   "type": "Typ",
   "title": "Titel",
   "authors": "Autoren",

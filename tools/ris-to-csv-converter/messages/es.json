@@ -12,7 +12,7 @@
   "invalid": "Comprueba el formato RIS. Cada referencia debe empezar con TY y terminar con ER.",
   "total": "Referencias",
   "columns": "Columnas",
-  "preview": "Vista previa de campos seleccionados. El CSV incluye todos los registros y etiquetas.",
+  "preview": "La vista previa muestra algunos campos de las primeras 10 referencias. El CSV incluye todos los registros y etiquetas.",
   "type": "Tipo",
   "title": "Título",
   "authors": "Autores",

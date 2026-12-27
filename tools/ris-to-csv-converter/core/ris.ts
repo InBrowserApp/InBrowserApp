@@ -18,18 +18,23 @@ export async function convert(file: File): Promise<Result> {
   } catch {
     return { error: "error" }
   }
+  const tags = new Set<string>()
+  const authors: string[][] = []
+  const previewLimit = 10
   let records
   try {
-    records = readRisRecords(text)
+    records = readRisRecords(text, (index, tag, value) => {
+      tags.add(tag)
+      if (index < previewLimit && value && (tag === "A1" || tag === "AU")) {
+        authors[index] ??= []
+        authors[index].push(value)
+      }
+    })
   } catch {
     return { error: "invalid" }
   }
   if (!records.length) return { error: "invalid" }
-  const tags = new Set<string>()
-  for (const record of records) {
-    for (const tag of Object.keys(record)) tags.add(tag)
-    if (tags.size * records.length > 1000000) return { error: "large" }
-  }
+  if (tags.size * records.length > 1000000) return { error: "large" }
   const headers = [...tags]
   const csv = writeCsv(
     headers,
@@ -40,13 +45,13 @@ export async function convert(file: File): Promise<Result> {
     total: records.length,
     columns: headers.length,
     preview: records
-      .slice(0, 10)
-      .map((r) =>
+      .slice(0, previewLimit)
+      .map((r, index) =>
         [
           r.TY,
           cell(r.TI ?? r.T1),
-          cell(r.AU ?? r.A1),
-          cell(r.PY ?? r.Y1 ?? r.DA),
+          cell(authors[index]),
+          cell(r.PY ?? r.DA ?? r.Y1),
         ].map((value) =>
           value.length > 512
             ? value.slice(0, 511).replace(/[\uD800-\uDBFF]$/, "") + "…"

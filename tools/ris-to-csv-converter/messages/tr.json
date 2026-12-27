@@ -12,7 +12,7 @@
   "invalid": "RIS biçimini kontrol edin. Her kaynak TY ile başlamalı ve ER ile bitmelidir.",
   "total": "Kaynaklar",
   "columns": "Sütunlar",
-  "preview": "Seçili alanların önizlemesi. CSV tüm kayıtları ve etiketleri içerir.",
+  "preview": "Önizlemede ilk 10 kaydın bazı alanları gösterilir. CSV tüm kayıtları ve etiketleri içerir.",
   "type": "Tür",
   "title": "Başlık",
   "authors": "Yazarlar",

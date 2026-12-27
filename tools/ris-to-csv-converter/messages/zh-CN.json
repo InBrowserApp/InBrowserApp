@@ -12,7 +12,7 @@
   "invalid": "请检查 RIS 格式。每条文献必须以 TY 开头、以 ER 结束。",
   "total": "文献数",
   "columns": "列数",
-  "preview": "仅预览部分字段。CSV 包含所有文献记录和标签。",
+  "preview": "仅预览前 10 条文献的部分字段。CSV 包含所有文献记录和标签。",
   "type": "类型",
   "title": "标题",
   "authors": "作者",

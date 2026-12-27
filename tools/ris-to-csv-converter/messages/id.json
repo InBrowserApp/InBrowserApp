@@ -12,7 +12,7 @@
   "invalid": "Periksa format RIS. Setiap referensi harus dimulai dengan TY dan diakhiri ER.",
   "total": "Referensi",
   "columns": "Kolom",
-  "preview": "Pratinjau bidang terpilih. CSV mencakup semua rekaman dan tag.",
+  "preview": "Pratinjau menampilkan beberapa bidang dari 10 referensi pertama. CSV mencakup semua rekaman dan tag.",
   "type": "Jenis",
   "title": "Judul",
   "authors": "Penulis",
