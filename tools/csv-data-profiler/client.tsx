@@ -1,5 +1,6 @@
+import { flushSync } from "react-dom"
 import { actions, panel, select } from "./style"
-import { useCallback, useState, useMemo, useId } from "react"
+import { useCallback, useRef, useState, useMemo, useId } from "react"
 import {
   ToolOpenTextFile,
   useTextFileImport,
@@ -18,7 +19,10 @@ async function decode(file: File) {
     fatal: true,
     ignoreBOM: true,
   }).decode(await file.arrayBuffer())
-  if (/^\uFEFF?[\r\n]*$/.test(text) || text.includes("\0"))
+  if (
+    /^\uFEFF?(?:sep=[,;\t|][\r\n])?[\r\n]*$/i.test(text) ||
+    text.includes("\0")
+  )
     throw new Error("invalid")
   return text
 }
@@ -33,7 +37,9 @@ export default function CsvDataProfiler({
   const [filename, setFilename] = useState("")
   const [source, setSource] = useState("")
   const [delimiter, setDelimiter] = useState("")
+  const input = useRef<HTMLTextAreaElement>(null)
   const hydrate = useCallback((node: HTMLTextAreaElement | null) => {
+    input.current = node
     if (node?.value) setSource(node.value)
   }, [])
   const [header, setHeader] = useState(true)
@@ -72,7 +78,10 @@ export default function CsvDataProfiler({
       () => setStatus("fileError")
     )
   }
-  const parsed = useMemo(() => read(source, delimiter), [source, delimiter])
+  const parsed = useMemo(
+    () => (status ? null : read(source, delimiter)),
+    [source, delimiter, status]
+  )
   const data = parsed?.records
 
   const error = parsed?.error
@@ -104,9 +113,13 @@ export default function CsvDataProfiler({
               variant="ghost"
               size="sm"
               onClick={() => {
-                edit(clear ? "" : example())
-                setHeader(true)
-                setDelimiter("")
+                flushSync(() => {
+                  edit(clear ? "" : example())
+                  setHeader(true)
+                  setDelimiter("")
+                })
+                input.current?.focus()
+                if (!clear) input.current?.select()
               }}
             >
               {clear ? <Eraser /> : <Sparkles />}
@@ -190,7 +203,7 @@ export default function CsvDataProfiler({
           </label>
         </div>
       </div>
-      {data && !error && !status && (
+      {data && !error && (
         <Results m={m} records={data} header={header} lang={lang} />
       )}
     </div>

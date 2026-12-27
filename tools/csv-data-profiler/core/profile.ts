@@ -29,7 +29,11 @@ export function report(data: ReturnType<typeof profile>, headings: string[]) {
     ...data.columns.map(({ label, blanks, distinct, once }, i) => {
       // Keep headers on one line even when pasted into a spreadsheet.
       const name = label.replace(/[\t\r\n]/g, " ")
-      const safe = /^\s*[=+@\-＝＋＠－]/u.test(name) ? "'" + name : name
+      // Some spreadsheets open comma CSVs with the system's semicolon separator.
+      const safe = name.replace(
+        /(^|;)(?=[\p{Default_Ignorable_Code_Point}\s]*[=+@\-＝＋＠－])/gu,
+        "$1'"
+      )
       return [
         String(i + 1),
         safe,

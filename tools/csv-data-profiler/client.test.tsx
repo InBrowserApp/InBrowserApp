@@ -62,12 +62,32 @@ test("reports counts without data and protects formula-like headings", () => {
     "#,Name,Rows,Empty,Distinct,Once\r\n1,'=1+1,1,0,1,1\r\n2,' ＠x,1,0,1,1\r\n3,\"a,b c\",1,1,0,0\r\n"
   )
 })
+test("protects hidden formula prefixes and semicolon-delimited imports", () => {
+  const csv = report(
+    profile(
+      [
+        ["foo;=1+1;bar", "\u200b＠value", "a;b"],
+        ["x", "y", "z"],
+      ],
+      true
+    ),
+    ["#", "Name", "Rows", "Empty", "Distinct", "Once"]
+  )
+  expect(
+    read(csv, ",")
+      ?.records?.slice(1)
+      .map((row) => row[1])
+  ).toEqual(["foo;'=1+1;bar", "'\u200b＠value", "a;b"])
+})
 function click(name: string) {
   fireEvent.click(screen.getByRole("button", { name }))
 }
 test("downloads a summary and recovers from an uneven row, ambiguous separator or header only", async () => {
   render(<Tool lang="en" messages={m} />)
   click(m.example)
+  const input = screen.getByRole<HTMLTextAreaElement>("textbox")
+  expect(input.selectionEnd).toBe(input.value.length)
+  expect(input.selectionStart).toBe(0)
   click(m.download)
   const [file, name] = vi.mocked(downloadBlob).mock.calls.at(-1)!
   expect(name).toBe("column-summary.csv")
@@ -100,7 +120,12 @@ test("hides stale results for unreadable files and restores previous input", asy
   expect(screen.queryByText(m.download)).toBeNull()
   click(m.back)
   screen.getByText(m.download)
-  for (const data of [new Uint8Array([255]), "a\0", ""]) {
+  for (const data of [
+    new Uint8Array([255]),
+    "a\0",
+    "",
+    "\uFEFFsep=;\r\n\r\n",
+  ]) {
     load(new File([data], "bad.csv"))
     await screen.findByText(m.fileError)
     click(m.back)
@@ -110,6 +135,15 @@ test("hides stale results for unreadable files and restores previous input", asy
     await screen.findByText(name)
     screen.getByText(m.summary)
   }
+  click(m.clear)
+  const input = screen.getByRole("textbox")
+  expect(document.activeElement).toBe(input)
+  fireEvent.change(input, { target: { value: "id,title\n001" } })
+  load(new File([new Uint8Array([255])], "bad.csv"))
+  await screen.findByText(m.fileError)
+  expect(screen.getAllByRole("alert")).toHaveLength(1)
+  click(m.back)
+  screen.getByText(m.uneven.replace("{n}", "2"))
 })
 test("profiles data pasted before hydration", () => {
   const ui = <Tool lang="en" messages={m} />
