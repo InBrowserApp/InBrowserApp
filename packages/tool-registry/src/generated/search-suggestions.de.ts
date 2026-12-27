@@ -5363,6 +5363,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rc-time-constant-calculator",
   },
   {
+    category: "science",
+    name: "Blindwiderstand berechnen",
+    slug: "reactance-calculator",
+  },
+  {
     category: "games",
     name: "Reaktionszeit-Test",
     slug: "reaction-time-test",

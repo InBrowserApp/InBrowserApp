@@ -1,0 +1,20 @@
+{
+  "capacitor": "Capacitor",
+  "inductor": "Inductor",
+  "solve": "Calculate",
+  "capacitance": "Capacitance",
+  "inductance": "Inductance",
+  "frequency": "Frequency",
+  "reactance": "Reactance magnitude",
+  "unit": "Unit for {field}",
+  "impedance": "Ideal impedance",
+  "leads": "Current leads voltage by 90°.",
+  "lags": "Current lags voltage by 90°.",
+  "invalid": "Enter a number greater than zero with up to 15 digits.",
+  "empty": "Enter both known values to calculate the result.",
+  "example": "Load example",
+  "clear": "Clear",
+  "copy": "Copy calculation",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

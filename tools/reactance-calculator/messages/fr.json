@@ -1,0 +1,20 @@
+{
+  "capacitor": "Condensateur",
+  "inductor": "Bobine",
+  "solve": "Calculer",
+  "capacitance": "Capacité",
+  "inductance": "Inductance",
+  "frequency": "Fréquence",
+  "reactance": "Module de la réactance",
+  "unit": "Unité pour {field}",
+  "impedance": "Impédance idéale",
+  "leads": "Le courant est en avance de 90° sur la tension.",
+  "lags": "Le courant est en retard de 90° sur la tension.",
+  "invalid": "Saisissez un nombre supérieur à zéro comportant 15 chiffres au maximum.",
+  "empty": "Saisissez les deux valeurs connues pour calculer le résultat.",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "copy": "Copier le calcul",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

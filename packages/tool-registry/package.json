@@ -1079,6 +1079,7 @@
     "@tool/ray-optics-simulator": "workspace:*",
     "@tool/rc-rlc-bode-plot": "workspace:*",
     "@tool/rc-time-constant-calculator": "workspace:*",
+    "@tool/reactance-calculator": "workspace:*",
     "@tool/reaction-time-test": "workspace:*",
     "@tool/reading-plan-calculator": "workspace:*",
     "@tool/reading-speed-test": "workspace:*",

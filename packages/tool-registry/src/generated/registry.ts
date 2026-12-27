@@ -143952,6 +143952,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "reactance-calculator",
+    category: "science",
+    secondaryCategories: ["developer"],
+    icon: "activity",
+    tags: [
+      "capacitive reactance",
+      "inductive reactance",
+      "capacitor impedance",
+      "inductor impedance",
+      "XC",
+      "XL",
+      "frequency",
+      "AC circuits",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المفاعلة",
+        description:
+          "احسب المفاعلة السعوية أو الحثية بالأوم، أو أوجد السعة أو المحاثة أو التردد اللازم لمفاعلة محددة. اعرض المعاوقة المثالية للتيار المتردد.",
+      },
+      de: {
+        name: "Blindwiderstand berechnen",
+        description:
+          "Berechnen Sie den kapazitiven oder induktiven Blindwiderstand in Ohm oder ermitteln Sie Kapazität, Induktivität oder Frequenz für einen vorgegebenen Betrag. Die ideale Wechselstromimpedanz wird ebenfalls angezeigt.",
+      },
+      en: {
+        name: "Reactance Calculator",
+        description:
+          "Calculate capacitive or inductive reactance in ohms, or find the capacitance, inductance or frequency needed for a target reactance. See the ideal AC impedance.",
+      },
+      es: {
+        name: "Calculadora de reactancia",
+        description:
+          "Calcula la reactancia capacitiva o inductiva en ohmios, o determina la capacitancia, inductancia o frecuencia para una reactancia dada. Consulta la impedancia ideal en corriente alterna.",
+      },
+      fr: {
+        name: "Calculateur de réactance",
+        description:
+          "Calculez la réactance capacitive ou inductive en ohms, ou déterminez la capacité, l’inductance ou la fréquence correspondant à une réactance donnée. Consultez l’impédance idéale en courant alternatif.",
+      },
+      he: {
+        name: "מחשבון היגב",
+        description:
+          "חישוב היגב קיבולי או השראותי באוהם, או מציאת הקיבול, ההשראות או התדר הדרושים להיגב נתון. הצגת העכבה האידיאלית בזרם חילופין.",
+      },
+      hi: {
+        name: "रिएक्टेंस कैलकुलेटर",
+        description:
+          "धारिता या प्रेरक रिएक्टेंस ओम में निकालें, या किसी निर्धारित रिएक्टेंस के लिए धारिता, प्रेरकत्व या आवृत्ति पता करें। आदर्श AC प्रतिबाधा देखें।",
+      },
+      id: {
+        name: "Kalkulator Reaktansi",
+        description:
+          "Hitung reaktansi kapasitif atau induktif dalam ohm, atau cari kapasitansi, induktansi, atau frekuensi untuk reaktansi target. Lihat juga impedansi AC ideal.",
+      },
+      it: {
+        name: "Calcolatore di reattanza",
+        description:
+          "Calcola la reattanza capacitiva o induttiva in ohm oppure trova capacità, induttanza o frequenza per una reattanza desiderata. Visualizza l’impedenza ideale in corrente alternata.",
+      },
+      ja: {
+        name: "リアクタンス計算機",
+        description:
+          "容量リアクタンスや誘導リアクタンスをオーム単位で計算します。目標値から静電容量、インダクタンス、周波数を求め、理想的な交流インピーダンスも確認できます。",
+      },
+      ko: {
+        name: "리액턴스 계산기",
+        description:
+          "용량성 또는 유도성 리액턴스를 옴 단위로 계산하거나 목표 리액턴스에 필요한 정전용량, 인덕턴스 또는 주파수를 구합니다. 이상적인 교류 임피던스도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Reaktans",
+        description:
+          "Kira reaktans kapasitif atau induktif dalam ohm, atau cari kapasitans, induktans atau frekuensi untuk reaktans sasaran. Lihat impedans AC ideal.",
+      },
+      nl: {
+        name: "Reactantiecalculator",
+        description:
+          "Bereken de capacitieve of inductieve reactantie in ohm, of bepaal de capaciteit, inductantie of frequentie voor een gewenste reactantie. Bekijk de ideale impedantie bij wisselstroom.",
+      },
+      no: {
+        name: "Reaktanskalkulator",
+        description:
+          "Beregn kapasitiv eller induktiv reaktans i ohm, eller finn kapasitansen, induktansen eller frekvensen som gir en ønsket reaktans. Se den ideelle impedansen ved vekselstrøm.",
+      },
+      pl: {
+        name: "Kalkulator reaktancji",
+        description:
+          "Oblicz reaktancję pojemnościową lub indukcyjną w omach albo wyznacz pojemność, indukcyjność lub częstotliwość dla zadanej reaktancji. Sprawdź impedancję idealną.",
+      },
+      pt: {
+        name: "Calculadora de reatância",
+        description:
+          "Calcule a reatância capacitiva ou indutiva em ohms, ou encontre a capacitância, a indutância ou a frequência para uma reatância desejada. Veja a impedância ideal em corrente alternada.",
+      },
+      ru: {
+        name: "Калькулятор реактивного сопротивления",
+        description:
+          "Рассчитайте ёмкостное или индуктивное сопротивление в омах либо найдите ёмкость, индуктивность или частоту для заданного сопротивления. Посмотрите идеальный импеданс переменного тока.",
+      },
+      sv: {
+        name: "Reaktanskalkylator",
+        description:
+          "Beräkna kapacitiv eller induktiv reaktans i ohm, eller ta reda på vilken kapacitans, induktans eller frekvens som ger en önskad reaktans. Se den ideala impedansen vid växelström.",
+      },
+      th: {
+        name: "เครื่องคำนวณรีแอกแตนซ์",
+        description:
+          "คำนวณรีแอกแตนซ์เชิงความจุหรือเชิงเหนี่ยวนำเป็นโอห์ม หรือหาค่าความจุ ความเหนี่ยวนำ หรือความถี่ที่ต้องใช้สำหรับรีแอกแตนซ์เป้าหมาย พร้อมดูอิมพีแดนซ์ AC ในอุดมคติ",
+      },
+      tr: {
+        name: "Reaktans Hesaplayıcı",
+        description:
+          "Kapasitif veya endüktif reaktansı ohm cinsinden hesaplayın ya da hedef reaktans için gereken kapasiteyi, endüktansı veya frekansı bulun. İdeal AC empedansını görün.",
+      },
+      vi: {
+        name: "Máy tính điện kháng",
+        description:
+          "Tính dung kháng hoặc cảm kháng theo đơn vị ôm, hoặc tìm điện dung, điện cảm hay tần số cần thiết cho điện kháng mục tiêu. Xem trở kháng xoay chiều lý tưởng.",
+      },
+      "zh-CN": {
+        name: "电抗计算器",
+        description:
+          "计算容抗或感抗的欧姆值，或根据目标电抗求所需的电容、电感或频率，并查看理想交流阻抗。",
+      },
+      "zh-TW": {
+        name: "電抗計算機",
+        description:
+          "計算容抗或感抗的歐姆值，或依目標電抗求所需的電容、電感或頻率，並查看理想交流阻抗。",
+      },
+    },
+    relatedGroups: ["analog-circuits"],
+    relatedTools: [
+      "capacitor-code-calculator",
+      "rc-rlc-bode-plot",
+      "rc-time-constant-calculator",
+      "ohms-law-calculator",
+    ],
+  },
+  {
     slug: "reaction-time-test",
     category: "games",
     icon: "zap",
@@ -336929,6 +337069,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedTools: [
       "rc-rlc-bode-plot",
       "voltage-divider-calculator",
+      "ohms-law-calculator",
+    ],
+  },
+  "reactance-calculator": {
+    slug: "reactance-calculator",
+    category: "science",
+    secondaryCategories: ["developer"],
+    icon: "activity",
+    tags: [
+      "capacitive reactance",
+      "inductive reactance",
+      "capacitor impedance",
+      "inductor impedance",
+      "XC",
+      "XL",
+      "frequency",
+      "AC circuits",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المفاعلة",
+        description:
+          "احسب المفاعلة السعوية أو الحثية بالأوم، أو أوجد السعة أو المحاثة أو التردد اللازم لمفاعلة محددة. اعرض المعاوقة المثالية للتيار المتردد.",
+      },
+      de: {
+        name: "Blindwiderstand berechnen",
+        description:
+          "Berechnen Sie den kapazitiven oder induktiven Blindwiderstand in Ohm oder ermitteln Sie Kapazität, Induktivität oder Frequenz für einen vorgegebenen Betrag. Die ideale Wechselstromimpedanz wird ebenfalls angezeigt.",
+      },
+      en: {
+        name: "Reactance Calculator",
+        description:
+          "Calculate capacitive or inductive reactance in ohms, or find the capacitance, inductance or frequency needed for a target reactance. See the ideal AC impedance.",
+      },
+      es: {
+        name: "Calculadora de reactancia",
+        description:
+          "Calcula la reactancia capacitiva o inductiva en ohmios, o determina la capacitancia, inductancia o frecuencia para una reactancia dada. Consulta la impedancia ideal en corriente alterna.",
+      },
+      fr: {
+        name: "Calculateur de réactance",
+        description:
+          "Calculez la réactance capacitive ou inductive en ohms, ou déterminez la capacité, l’inductance ou la fréquence correspondant à une réactance donnée. Consultez l’impédance idéale en courant alternatif.",
+      },
+      he: {
+        name: "מחשבון היגב",
+        description:
+          "חישוב היגב קיבולי או השראותי באוהם, או מציאת הקיבול, ההשראות או התדר הדרושים להיגב נתון. הצגת העכבה האידיאלית בזרם חילופין.",
+      },
+      hi: {
+        name: "रिएक्टेंस कैलकुलेटर",
+        description:
+          "धारिता या प्रेरक रिएक्टेंस ओम में निकालें, या किसी निर्धारित रिएक्टेंस के लिए धारिता, प्रेरकत्व या आवृत्ति पता करें। आदर्श AC प्रतिबाधा देखें।",
+      },
+      id: {
+        name: "Kalkulator Reaktansi",
+        description:
+          "Hitung reaktansi kapasitif atau induktif dalam ohm, atau cari kapasitansi, induktansi, atau frekuensi untuk reaktansi target. Lihat juga impedansi AC ideal.",
+      },
+      it: {
+        name: "Calcolatore di reattanza",
+        description:
+          "Calcola la reattanza capacitiva o induttiva in ohm oppure trova capacità, induttanza o frequenza per una reattanza desiderata. Visualizza l’impedenza ideale in corrente alternata.",
+      },
+      ja: {
+        name: "リアクタンス計算機",
+        description:
+          "容量リアクタンスや誘導リアクタンスをオーム単位で計算します。目標値から静電容量、インダクタンス、周波数を求め、理想的な交流インピーダンスも確認できます。",
+      },
+      ko: {
+        name: "리액턴스 계산기",
+        description:
+          "용량성 또는 유도성 리액턴스를 옴 단위로 계산하거나 목표 리액턴스에 필요한 정전용량, 인덕턴스 또는 주파수를 구합니다. 이상적인 교류 임피던스도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Reaktans",
+        description:
+          "Kira reaktans kapasitif atau induktif dalam ohm, atau cari kapasitans, induktans atau frekuensi untuk reaktans sasaran. Lihat impedans AC ideal.",
+      },
+      nl: {
+        name: "Reactantiecalculator",
+        description:
+          "Bereken de capacitieve of inductieve reactantie in ohm, of bepaal de capaciteit, inductantie of frequentie voor een gewenste reactantie. Bekijk de ideale impedantie bij wisselstroom.",
+      },
+      no: {
+        name: "Reaktanskalkulator",
+        description:
+          "Beregn kapasitiv eller induktiv reaktans i ohm, eller finn kapasitansen, induktansen eller frekvensen som gir en ønsket reaktans. Se den ideelle impedansen ved vekselstrøm.",
+      },
+      pl: {
+        name: "Kalkulator reaktancji",
+        description:
+          "Oblicz reaktancję pojemnościową lub indukcyjną w omach albo wyznacz pojemność, indukcyjność lub częstotliwość dla zadanej reaktancji. Sprawdź impedancję idealną.",
+      },
+      pt: {
+        name: "Calculadora de reatância",
+        description:
+          "Calcule a reatância capacitiva ou indutiva em ohms, ou encontre a capacitância, a indutância ou a frequência para uma reatância desejada. Veja a impedância ideal em corrente alternada.",
+      },
+      ru: {
+        name: "Калькулятор реактивного сопротивления",
+        description:
+          "Рассчитайте ёмкостное или индуктивное сопротивление в омах либо найдите ёмкость, индуктивность или частоту для заданного сопротивления. Посмотрите идеальный импеданс переменного тока.",
+      },
+      sv: {
+        name: "Reaktanskalkylator",
+        description:
+          "Beräkna kapacitiv eller induktiv reaktans i ohm, eller ta reda på vilken kapacitans, induktans eller frekvens som ger en önskad reaktans. Se den ideala impedansen vid växelström.",
+      },
+      th: {
+        name: "เครื่องคำนวณรีแอกแตนซ์",
+        description:
+          "คำนวณรีแอกแตนซ์เชิงความจุหรือเชิงเหนี่ยวนำเป็นโอห์ม หรือหาค่าความจุ ความเหนี่ยวนำ หรือความถี่ที่ต้องใช้สำหรับรีแอกแตนซ์เป้าหมาย พร้อมดูอิมพีแดนซ์ AC ในอุดมคติ",
+      },
+      tr: {
+        name: "Reaktans Hesaplayıcı",
+        description:
+          "Kapasitif veya endüktif reaktansı ohm cinsinden hesaplayın ya da hedef reaktans için gereken kapasiteyi, endüktansı veya frekansı bulun. İdeal AC empedansını görün.",
+      },
+      vi: {
+        name: "Máy tính điện kháng",
+        description:
+          "Tính dung kháng hoặc cảm kháng theo đơn vị ôm, hoặc tìm điện dung, điện cảm hay tần số cần thiết cho điện kháng mục tiêu. Xem trở kháng xoay chiều lý tưởng.",
+      },
+      "zh-CN": {
+        name: "电抗计算器",
+        description:
+          "计算容抗或感抗的欧姆值，或根据目标电抗求所需的电容、电感或频率，并查看理想交流阻抗。",
+      },
+      "zh-TW": {
+        name: "電抗計算機",
+        description:
+          "計算容抗或感抗的歐姆值，或依目標電抗求所需的電容、電感或頻率，並查看理想交流阻抗。",
+      },
+    },
+    relatedGroups: ["analog-circuits"],
+    relatedTools: [
+      "capacitor-code-calculator",
+      "rc-rlc-bode-plot",
+      "rc-time-constant-calculator",
       "ohms-law-calculator",
     ],
   },

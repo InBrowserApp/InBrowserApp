@@ -1,0 +1,20 @@
+{
+  "capacitor": "Kondensator",
+  "inductor": "Spule",
+  "solve": "Berechnen",
+  "capacitance": "Kapazität",
+  "inductance": "Induktivität",
+  "frequency": "Frequenz",
+  "reactance": "Blindwiderstand |X|",
+  "unit": "Einheit für {field}",
+  "impedance": "Ideale Impedanz",
+  "leads": "Der Strom eilt der Spannung um 90° voraus.",
+  "lags": "Der Strom hinkt der Spannung um 90° nach.",
+  "invalid": "Geben Sie eine Zahl größer als null mit höchstens 15 Ziffern ein.",
+  "empty": "Geben Sie beide bekannten Werte ein, um das Ergebnis zu berechnen.",
+  "example": "Beispiel laden",
+  "clear": "Zurücksetzen",
+  "copy": "Berechnung kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

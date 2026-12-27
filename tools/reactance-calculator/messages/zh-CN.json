@@ -1,0 +1,20 @@
+{
+  "capacitor": "电容器",
+  "inductor": "电感器",
+  "solve": "计算",
+  "capacitance": "电容",
+  "inductance": "电感",
+  "frequency": "频率",
+  "reactance": "电抗大小",
+  "unit": "{field}的单位",
+  "impedance": "理想阻抗",
+  "leads": "电流超前电压 90°。",
+  "lags": "电流滞后电压 90°。",
+  "invalid": "请输入大于零且最多包含 15 位数字的数值。",
+  "empty": "请输入两个已知值以计算结果。",
+  "example": "加载示例",
+  "clear": "清除",
+  "copy": "复制计算结果",
+  "copied": "已复制",
+  "failed": "复制失败"
+}

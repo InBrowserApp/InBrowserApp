@@ -1,0 +1,20 @@
+{
+  "capacitor": "Kapasitor",
+  "inductor": "Induktor",
+  "solve": "Hitung",
+  "capacitance": "Kapasitansi",
+  "inductance": "Induktansi",
+  "frequency": "Frekuensi",
+  "reactance": "Besar reaktansi",
+  "unit": "Satuan untuk {field}",
+  "impedance": "Impedansi ideal",
+  "leads": "Arus mendahului tegangan sebesar 90°.",
+  "lags": "Arus tertinggal 90° dari tegangan.",
+  "invalid": "Masukkan angka lebih dari nol dengan maksimal 15 digit.",
+  "empty": "Masukkan kedua nilai yang diketahui untuk menghitung hasil.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "copy": "Salin perhitungan",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

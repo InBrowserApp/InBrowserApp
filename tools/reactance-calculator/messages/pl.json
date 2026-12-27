@@ -1,0 +1,20 @@
+{
+  "capacitor": "Kondensator",
+  "inductor": "Cewka",
+  "solve": "Oblicz",
+  "capacitance": "Pojemność",
+  "inductance": "Indukcyjność",
+  "frequency": "Częstotliwość",
+  "reactance": "Wartość reaktancji",
+  "unit": "Jednostka: {field}",
+  "impedance": "Impedancja idealna",
+  "leads": "Prąd wyprzedza napięcie o 90°.",
+  "lags": "Prąd jest opóźniony względem napięcia o 90°.",
+  "invalid": "Wpisz liczbę większą od zera, zawierającą najwyżej 15 cyfr.",
+  "empty": "Wpisz obie znane wartości, aby obliczyć wynik.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj obliczenie",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

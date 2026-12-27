@@ -5363,6 +5363,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rc-time-constant-calculator",
   },
   {
+    category: "science",
+    name: "리액턴스 계산기",
+    slug: "reactance-calculator",
+  },
+  {
     category: "games",
     name: "반응 속도 테스트",
     slug: "reaction-time-test",
