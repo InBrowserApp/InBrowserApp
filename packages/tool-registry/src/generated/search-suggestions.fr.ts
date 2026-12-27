@@ -6248,6 +6248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "smd-resistor-code-calculator",
   },
   {
+    category: "spreadsheet",
+    name: "Convertir une sauvegarde SMS en CSV",
+    slug: "sms-backup-to-csv-converter",
+  },
+  {
     category: "text",
     name: "Compteur de caractères SMS",
     slug: "sms-character-counter",

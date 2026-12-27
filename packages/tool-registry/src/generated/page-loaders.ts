@@ -1616,6 +1616,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "sm3-hash-text-or-file": () => import("@tool/sm3-hash-text-or-file/page"),
   "smd-resistor-code-calculator": () =>
     import("@tool/smd-resistor-code-calculator/page"),
+  "sms-backup-to-csv-converter": () =>
+    import("@tool/sms-backup-to-csv-converter/page"),
   "sms-character-counter": () => import("@tool/sms-character-counter/page"),
   "soil-calculator": () => import("@tool/soil-calculator/page"),
   "solar-panel-calculator": () => import("@tool/solar-panel-calculator/page"),

@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Chọn bản sao lưu XML",
+  "changeFile": "Thay tệp",
+  "dropHint": "Thả tệp SMS Backup & Restore vào đây",
+  "privacy": "Tin nhắn chỉ nằm trong trình duyệt này.",
+  "example": "Dùng bản sao lưu mẫu",
+  "clear": "Xóa",
+  "download": "Tải CSV",
+  "busy": "Đang đọc tin nhắn…",
+  "error": "Không thể đọc bản sao lưu. Hãy thử tệp XML trên máy.",
+  "large": "Chọn bản sao lưu tối đa 64 MiB và 100.000 tin nhắn.",
+  "invalid": "Chọn bản sao lưu tin nhắn UTF-8 đầy đủ từ SMS Backup & Restore. Không hỗ trợ nhật ký cuộc gọi và ZIP.",
+  "empty": "Bản sao lưu không có tin nhắn SMS hoặc MMS.",
+  "total": "Tin nhắn",
+  "preview": "Hiển thị 10 tin đầu. CSV gồm tất cả các dòng.",
+  "date": "Ngày (UTC)",
+  "address": "Địa chỉ",
+  "body": "Tin nhắn",
+  "type": "Loại",
+  "note": "CSV gồm văn bản và chi tiết tin nhắn, không gồm tệp đa phương tiện.",
+  "sampleOne": "Gặp ở nhà ga nhé?",
+  "sampleTwo": "Ừ, lúc 10 giờ."
+}

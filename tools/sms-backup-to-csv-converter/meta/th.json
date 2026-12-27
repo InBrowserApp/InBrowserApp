@@ -1,0 +1,4 @@
+{
+  "name": "แปลงข้อมูลสำรอง SMS เป็น CSV",
+  "description": "แปลง XML จาก Android SMS Backup & Restore เป็น CSV ในเบราว์เซอร์ ส่งออกข้อความ SMS และ MMS รายชื่อ เบอร์โทร และวันที่ UTC"
+}

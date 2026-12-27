@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Velg XML-sikkerhetskopi",
+  "changeFile": "Bytt fil",
+  "dropHint": "Slipp en SMS Backup & Restore-fil her",
+  "privacy": "Meldingene blir i denne nettleseren.",
+  "example": "Prøv en eksempelsikkerhetskopi",
+  "clear": "Tøm",
+  "download": "Last ned CSV",
+  "busy": "Leser meldinger…",
+  "error": "Kunne ikke lese sikkerhetskopien. Prøv en lokal XML-fil.",
+  "large": "Velg en mindre sikkerhetskopi på høyst 64 MiB og 100 000 meldinger.",
+  "invalid": "Velg en komplett UTF-8-meldingssikkerhetskopi fra SMS Backup & Restore. Anropslogger og ZIP støttes ikke.",
+  "empty": "Sikkerhetskopien inneholder ingen SMS- eller MMS-meldinger.",
+  "total": "Meldinger",
+  "preview": "Viser de første 10 meldingene. CSV-filen inneholder alle radene.",
+  "date": "Dato (UTC)",
+  "address": "Adresse",
+  "body": "Melding",
+  "type": "Type",
+  "note": "CSV-filen inneholder tekst og meldingsdetaljer, men ikke mediefiler.",
+  "sampleOne": "Møtes ved stasjonen?",
+  "sampleTwo": "Ja, klokken 10."
+}

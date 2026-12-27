@@ -1,0 +1,4 @@
+{
+  "name": "短信备份转 CSV",
+  "description": "将 Android 版 SMS Backup & Restore 的 XML 备份转为 CSV，导出短信、彩信文字、联系人、电话号码和 UTC 时间。浏览器本地处理，无需上传消息。"
+}

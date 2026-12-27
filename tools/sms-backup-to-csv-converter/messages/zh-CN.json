@@ -1,0 +1,23 @@
+{
+  "chooseFile": "选择 XML 备份",
+  "changeFile": "更换文件",
+  "dropHint": "将 SMS Backup & Restore 备份拖到这里",
+  "privacy": "消息只在当前浏览器中处理。",
+  "example": "试用示例备份",
+  "clear": "清空",
+  "download": "下载 CSV",
+  "busy": "正在读取消息…",
+  "error": "无法读取备份，请选择本地 XML 文件。",
+  "large": "请选择不超过 64 MiB 且最多包含 10 万条消息的备份。",
+  "invalid": "请选择 SMS Backup & Restore 生成的完整 UTF-8 消息备份。不支持通话记录和 ZIP 压缩包。",
+  "empty": "备份中没有短信或彩信。",
+  "total": "消息数",
+  "preview": "仅预览前 10 条消息，CSV 包含全部记录。",
+  "date": "时间（UTC）",
+  "address": "号码或地址",
+  "body": "正文",
+  "type": "类型",
+  "note": "CSV 包含文字和消息详情，不含媒体文件。",
+  "sampleOne": "车站见吗？",
+  "sampleTwo": "好，十点见。"
+}

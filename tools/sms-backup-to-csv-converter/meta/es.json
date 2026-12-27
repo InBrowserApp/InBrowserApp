@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de copia SMS a CSV",
+  "description": "Convierte XML de Android SMS Backup & Restore a CSV en el navegador. Exporta texto SMS y MMS, contactos, números y fechas UTC sin subir los mensajes."
+}

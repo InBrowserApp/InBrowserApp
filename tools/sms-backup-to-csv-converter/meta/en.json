@@ -1,0 +1,4 @@
+{
+  "name": "SMS Backup to CSV Converter",
+  "description": "Convert Android SMS Backup & Restore XML to CSV in your browser. Export SMS and MMS text, contacts, phone numbers and UTC dates without uploading your messages."
+}

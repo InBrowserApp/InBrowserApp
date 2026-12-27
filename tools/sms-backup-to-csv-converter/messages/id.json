@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Pilih cadangan XML",
+  "changeFile": "Ganti file",
+  "dropHint": "Jatuhkan file SMS Backup & Restore di sini",
+  "privacy": "Pesan tetap berada di browser ini.",
+  "example": "Coba cadangan contoh",
+  "clear": "Hapus",
+  "download": "Unduh CSV",
+  "busy": "Membaca pesan…",
+  "error": "Cadangan tidak dapat dibaca. Coba file XML lokal.",
+  "large": "Pilih cadangan maksimal 64 MiB dan 100.000 pesan.",
+  "invalid": "Pilih cadangan pesan UTF-8 lengkap dari SMS Backup & Restore. Log panggilan dan ZIP tidak didukung.",
+  "empty": "Cadangan ini tidak berisi pesan SMS atau MMS.",
+  "total": "Pesan",
+  "preview": "Menampilkan 10 pesan pertama. CSV mencakup semua baris.",
+  "date": "Tanggal (UTC)",
+  "address": "Alamat",
+  "body": "Pesan",
+  "type": "Jenis",
+  "note": "CSV mencakup teks dan detail pesan, tanpa file media.",
+  "sampleOne": "Bertemu di stasiun?",
+  "sampleTwo": "Ya, pukul 10."
+}

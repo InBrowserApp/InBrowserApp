@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Pilih sandaran XML",
+  "changeFile": "Gantikan fail",
+  "dropHint": "Lepaskan fail SMS Backup & Restore di sini",
+  "privacy": "Mesej kekal dalam pelayar ini.",
+  "example": "Cuba contoh sandaran",
+  "clear": "Kosongkan",
+  "download": "Muat turun CSV",
+  "busy": "Membaca mesej…",
+  "error": "Sandaran tidak dapat dibaca. Cuba fail XML setempat.",
+  "large": "Pilih sandaran sehingga 64 MiB dan 100,000 mesej.",
+  "invalid": "Pilih sandaran mesej UTF-8 lengkap daripada SMS Backup & Restore. Log panggilan dan ZIP tidak disokong.",
+  "empty": "Sandaran ini tiada mesej SMS atau MMS.",
+  "total": "Mesej",
+  "preview": "Memaparkan 10 mesej pertama. CSV mengandungi semua baris.",
+  "date": "Tarikh (UTC)",
+  "address": "Alamat",
+  "body": "Mesej",
+  "type": "Jenis",
+  "note": "CSV mengandungi teks dan butiran mesej, tidak termasuk fail media.",
+  "sampleOne": "Jumpa di stesen?",
+  "sampleTwo": "Ya, pukul 10."
+}

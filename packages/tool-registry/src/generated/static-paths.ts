@@ -114910,6 +114910,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sms-backup-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "sms-backup-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "sms-character-counter",
     language: "ar",
   },

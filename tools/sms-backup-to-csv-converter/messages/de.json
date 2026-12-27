@@ -1,0 +1,23 @@
+{
+  "chooseFile": "XML-Backup auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Backup aus SMS Backup & Restore hier ablegen",
+  "privacy": "Deine Nachrichten bleiben im Browser.",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "download": "CSV herunterladen",
+  "busy": "Nachrichten werden gelesen…",
+  "error": "Backup nicht lesbar. Versuche es mit einer lokalen XML-Datei.",
+  "large": "Wähle ein Backup mit höchstens 100.000 Nachrichten und maximal 64 MiB.",
+  "invalid": "Wähle ein vollständiges UTF-8-Nachrichtenbackup aus SMS Backup & Restore. Anruflisten und ZIP-Dateien werden nicht unterstützt.",
+  "empty": "Dieses Backup enthält keine SMS oder MMS.",
+  "total": "Nachrichten",
+  "preview": "Vorschau der ersten 10 Nachrichten. Die CSV enthält alle Zeilen.",
+  "date": "Datum (UTC)",
+  "address": "Nummer oder Adresse",
+  "body": "Nachricht",
+  "type": "Typ",
+  "note": "Die CSV enthält Text und Nachrichtendetails. Mediendateien werden ausgelassen.",
+  "sampleOne": "Treffen wir uns am Bahnhof?",
+  "sampleTwo": "Ja, um zehn."
+}

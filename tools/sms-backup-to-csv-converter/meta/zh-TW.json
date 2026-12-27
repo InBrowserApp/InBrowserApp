@@ -1,0 +1,4 @@
+{
+  "name": "SMS 備份轉 CSV 工具",
+  "description": "在瀏覽器中將 Android SMS Backup & Restore XML 轉成 CSV，匯出簡訊、多媒體訊息文字、聯絡人、電話及 UTC 日期。"
+}
