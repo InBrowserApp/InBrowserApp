@@ -4719,6 +4719,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Hent skrifter fra PDF",
+    slug: "pdf-font-extractor",
+  },
+  {
+    category: "pdf",
     name: "Fyll ut PDF-skjema",
     slug: "pdf-form-filler",
   },

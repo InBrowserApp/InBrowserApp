@@ -1,0 +1,21 @@
+{
+  "chooseFile": "选择 PDF",
+  "changeFile": "更换 PDF",
+  "dropHint": "或将 PDF 拖放到此处",
+  "privacy": "PDF 和字体文件始终保留在此设备上。",
+  "hint": "最大 32 MiB。请仅提取您有权使用的字体。",
+  "busy": "正在提取字体…",
+  "cancel": "取消",
+  "limit": "此 PDF 超出大小或资源限制。请尝试较小的文档。",
+  "locked": "此 PDF 已加密。请选择未加密的副本。",
+  "failed": "无法读取 PDF。请尝试其他文件。",
+  "empty": "未找到字体文件。PDF 可能使用未嵌入的字体、绘制的文字或扫描图像。",
+  "count": "已提取字体（{n}）",
+  "subset": "子集前缀",
+  "note": "子集可能只包含此 PDF 中使用的字符。提取的文件可能无法安装。",
+  "skipped": "无法读取或不支持的字体流：{n}",
+  "download": "下载",
+  "all": "下载 ZIP",
+  "zipping": "正在创建 ZIP…",
+  "zipError": "无法创建 ZIP。请逐个下载文件。"
+}

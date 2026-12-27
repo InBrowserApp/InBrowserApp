@@ -4719,6 +4719,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "استخراج الخطوط من PDF",
+    slug: "pdf-font-extractor",
+  },
+  {
+    category: "pdf",
     name: "تعبئة نماذج PDF",
     slug: "pdf-form-filler",
   },

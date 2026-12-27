@@ -1202,6 +1202,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/pdf-compatible-ai-viewer/page"),
   "pdf-compressor": () => import("@tool/pdf-compressor/page"),
   "pdf-font-checker": () => import("@tool/pdf-font-checker/page"),
+  "pdf-font-extractor": () => import("@tool/pdf-font-extractor/page"),
   "pdf-form-filler": () => import("@tool/pdf-form-filler/page"),
   "pdf-form-to-excel": () => import("@tool/pdf-form-to-excel/page"),
   "pdf-image-extractor": () => import("@tool/pdf-image-extractor/page"),

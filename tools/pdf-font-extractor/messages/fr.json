@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choisir un PDF",
+  "changeFile": "Changer de PDF",
+  "dropHint": "ou déposez un PDF ici",
+  "privacy": "Votre PDF et les fichiers de police restent sur cet appareil.",
+  "hint": "Jusqu’à 32 Mio. Extrayez uniquement les polices que vous êtes autorisé à utiliser.",
+  "busy": "Extraction des polices…",
+  "cancel": "Annuler",
+  "limit": "Ce PDF dépasse les limites de taille ou de ressources. Essayez un document plus petit.",
+  "locked": "Ce PDF est chiffré. Choisissez une copie non chiffrée.",
+  "failed": "Impossible de lire le PDF. Essayez un autre fichier.",
+  "empty": "Aucun fichier de police trouvé. Le PDF peut utiliser des polices non incorporées, des lettres dessinées ou des images numérisées.",
+  "count": "Polices extraites ({n})",
+  "subset": "Préfixe de sous-ensemble",
+  "note": "Les sous-ensembles peuvent contenir uniquement les caractères utilisés dans ce PDF. Les fichiers extraits ne sont pas nécessairement installables.",
+  "skipped": "Flux de police illisibles ou non pris en charge : {n}",
+  "download": "Télécharger",
+  "all": "Télécharger le ZIP",
+  "zipping": "Création du ZIP…",
+  "zipError": "Impossible de créer le ZIP. Téléchargez les fichiers séparément."
+}

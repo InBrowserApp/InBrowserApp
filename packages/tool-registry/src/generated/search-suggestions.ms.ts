@@ -4719,6 +4719,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Pengekstrak Fon PDF",
+    slug: "pdf-font-extractor",
+  },
+  {
+    category: "pdf",
     name: "Isi Borang PDF",
     slug: "pdf-form-filler",
   },

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "PDF seç",
+  "changeFile": "PDF değiştir",
+  "dropHint": "veya PDF dosyasını buraya bırakın",
+  "privacy": "PDF ve yazı tipi dosyalarınız bu cihazda kalır.",
+  "hint": "En fazla 32 MiB. Yalnızca kullanma izniniz olan yazı tiplerini çıkarın.",
+  "busy": "Yazı tipleri çıkarılıyor…",
+  "cancel": "İptal",
+  "limit": "Bu PDF boyut veya kaynak sınırlarını aşıyor. Daha küçük bir belge deneyin.",
+  "locked": "Bu PDF şifrelenmiş. Şifrelenmemiş bir kopya seçin.",
+  "failed": "PDF okunamadı. Başka bir dosya deneyin.",
+  "empty": "Yazı tipi dosyası bulunamadı. PDF gömülü olmayan yazı tipleri, çizilmiş harfler veya taranmış görüntüler kullanıyor olabilir.",
+  "count": "Çıkarılan yazı tipleri ({n})",
+  "subset": "Alt küme öneki",
+  "note": "Alt kümeler yalnızca bu PDF içinde kullanılan karakterleri içerebilir. Çıkarılan dosyalar yüklenemeyebilir.",
+  "skipped": "Okunamayan veya desteklenmeyen yazı tipi akışları: {n}",
+  "download": "İndir",
+  "all": "ZIP indir",
+  "zipping": "ZIP oluşturuluyor…",
+  "zipError": "ZIP oluşturulamadı. Dosyaları tek tek indirin."
+}

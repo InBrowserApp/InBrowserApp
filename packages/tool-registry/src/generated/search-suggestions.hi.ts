@@ -4719,6 +4719,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF से फ़ॉन्ट निकालें",
+    slug: "pdf-font-extractor",
+  },
+  {
+    category: "pdf",
     name: "PDF फ़ॉर्म भरें",
     slug: "pdf-form-filler",
   },

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih PDF",
+  "changeFile": "Ganti PDF",
+  "dropHint": "atau letakkan PDF di sini",
+  "privacy": "PDF dan file font tetap berada di perangkat ini.",
+  "hint": "Maksimal 32 MiB. Ekstrak hanya font yang diizinkan untuk Anda gunakan.",
+  "busy": "Mengekstrak font…",
+  "cancel": "Batal",
+  "limit": "PDF ini melampaui batas ukuran atau sumber daya. Coba dokumen yang lebih kecil.",
+  "locked": "PDF ini dienkripsi. Pilih salinan yang tidak dienkripsi.",
+  "failed": "PDF tidak dapat dibaca. Coba file lain.",
+  "empty": "Tidak ada file font yang ditemukan. PDF mungkin menggunakan font yang tidak disematkan, huruf yang digambar, atau gambar hasil pindai.",
+  "count": "Font yang diekstrak ({n})",
+  "subset": "Awalan subset",
+  "note": "Subset mungkin hanya berisi karakter yang digunakan dalam PDF ini. File hasil ekstraksi mungkin tidak dapat dipasang.",
+  "skipped": "Stream font yang tidak dapat dibaca atau tidak didukung: {n}",
+  "download": "Unduh",
+  "all": "Unduh ZIP",
+  "zipping": "Membuat ZIP…",
+  "zipError": "ZIP tidak dapat dibuat. Unduh file satu per satu."
+}

@@ -122815,6 +122815,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pdf-font-extractor",
+    category: "pdf",
+    icon: "scan-text",
+    tags: [
+      "extract fonts",
+      "embedded fonts",
+      "PDF fonts",
+      "TrueType",
+      "OpenType",
+      "CFF",
+      "font subset",
+      "font files",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج الخطوط من PDF",
+        description:
+          "استخرج الخطوط المضمنة في PDF من متصفحك. افحص أسماء المجموعات الفرعية والصيغ، ثم نزّل ملفات الخطوط منفردة أو احفظها معاً في ملف ZIP.",
+      },
+      de: {
+        name: "PDF-Schriftarten extrahieren",
+        description:
+          "Eingebettete Schriftarten im Browser aus einem PDF extrahieren. Teilmengennamen und Formate prüfen und einzelne Schriftdateien oder alle zusammen als ZIP herunterladen.",
+      },
+      en: {
+        name: "PDF Font Extractor",
+        description:
+          "Extract embedded fonts from a PDF in your browser. Check subset names and formats, then download individual font files or save them together in a ZIP.",
+      },
+      es: {
+        name: "Extraer fuentes de PDF",
+        description:
+          "Extrae fuentes incrustadas en un PDF desde el navegador. Comprueba los nombres de subconjunto y los formatos, y descarga archivos individuales o juntos en un ZIP.",
+      },
+      fr: {
+        name: "Extraire les polices d’un PDF",
+        description:
+          "Extrayez les polices incorporées à un PDF dans votre navigateur. Vérifiez les noms de sous-ensembles et les formats, puis téléchargez les fichiers séparément ou dans un ZIP.",
+      },
+      he: {
+        name: "חילוץ גופנים מ-PDF",
+        description:
+          "חלצו גופנים מוטמעים מ-PDF בדפדפן. בדקו שמות של תת־קבוצות ותבניות, והורידו קובצי גופנים בנפרד או שמרו אותם יחד ב-ZIP.",
+      },
+      hi: {
+        name: "PDF से फ़ॉन्ट निकालें",
+        description:
+          "ब्राउज़र में PDF से एम्बेडेड फ़ॉन्ट निकालें। सबसेट नाम और फ़ॉर्मैट जाँचें, फिर फ़ॉन्ट फ़ाइलें अलग-अलग डाउनलोड करें या एक साथ ZIP में सहेजें।",
+      },
+      id: {
+        name: "Ekstraktor Font PDF",
+        description:
+          "Ekstrak font yang disematkan dalam PDF di browser. Periksa nama subset dan format, lalu unduh file font satu per satu atau bersama dalam ZIP.",
+      },
+      it: {
+        name: "Estrarre font da PDF",
+        description:
+          "Estrai i font incorporati in un PDF nel browser. Controlla nomi dei sottoinsiemi e formati, poi scarica singoli file o raccoglili in uno ZIP.",
+      },
+      ja: {
+        name: "PDF フォント抽出",
+        description:
+          "PDF に埋め込まれたフォントをブラウザーで抽出します。サブセット名と形式を確認し、フォントファイルを個別または ZIP でまとめてダウンロードできます。",
+      },
+      ko: {
+        name: "PDF 글꼴 추출기",
+        description:
+          "브라우저에서 PDF에 포함된 글꼴을 추출합니다. 하위 집합 이름과 형식을 확인하고 글꼴 파일을 개별적으로 또는 ZIP으로 함께 다운로드하세요.",
+      },
+      ms: {
+        name: "Pengekstrak Fon PDF",
+        description:
+          "Ekstrak fon yang dibenamkan dalam PDF dalam pelayar. Semak nama subset dan format, kemudian muat turun fail fon satu demi satu atau bersama dalam ZIP.",
+      },
+      nl: {
+        name: "Lettertypen uit PDF halen",
+        description:
+          "Haal ingesloten lettertypen in je browser uit een PDF. Controleer subsetnamen en formaten en download losse bestanden of samen als ZIP.",
+      },
+      no: {
+        name: "Hent skrifter fra PDF",
+        description:
+          "Hent innebygde skrifter fra en PDF i nettleseren. Kontroller delsettnavn og formater, og last ned enkeltfiler eller samle dem i en ZIP-fil.",
+      },
+      pl: {
+        name: "Wyodrębnianie fontów z PDF",
+        description:
+          "Wyodrębnij osadzone fonty z pliku PDF w przeglądarce. Sprawdź nazwy podzbiorów i formaty, a następnie pobierz pojedyncze pliki fontów lub zapisz je razem w ZIP.",
+      },
+      pt: {
+        name: "Extrair fontes de PDF",
+        description:
+          "Extraia fontes incorporadas a um PDF no navegador. Confira nomes de subconjuntos e formatos e baixe arquivos individuais ou juntos em um ZIP.",
+      },
+      ru: {
+        name: "Извлечение шрифтов из PDF",
+        description:
+          "Извлекайте встроенные шрифты из PDF в браузере. Проверяйте имена подмножеств и форматы, скачивайте отдельные файлы шрифтов или сохраняйте их вместе в ZIP.",
+      },
+      sv: {
+        name: "Extrahera teckensnitt från PDF",
+        description:
+          "Extrahera inbäddade teckensnitt från en PDF i webbläsaren. Kontrollera delmängdsnamn och format och ladda ner enskilda filer eller alla i en ZIP-fil.",
+      },
+      th: {
+        name: "เครื่องมือแยกฟอนต์ PDF",
+        description:
+          "แยกฟอนต์ที่ฝังใน PDF ผ่านเบราว์เซอร์ ตรวจสอบชื่อชุดย่อยและรูปแบบ แล้วดาวน์โหลดไฟล์ฟอนต์ทีละไฟล์หรือรวมเป็น ZIP",
+      },
+      tr: {
+        name: "PDF Yazı Tipi Çıkarıcı",
+        description:
+          "PDF dosyasına gömülü yazı tiplerini tarayıcınızda çıkarın. Alt küme adlarını ve biçimleri inceleyin, ardından yazı tipi dosyalarını tek tek indirin veya birlikte ZIP olarak kaydedin.",
+      },
+      vi: {
+        name: "Trích xuất phông chữ PDF",
+        description:
+          "Trích xuất phông chữ được nhúng trong PDF ngay trên trình duyệt. Kiểm tra tên tập con và định dạng, rồi tải từng tệp phông hoặc tải tất cả trong ZIP.",
+      },
+      "zh-CN": {
+        name: "PDF 字体提取器",
+        description:
+          "在浏览器中提取 PDF 内嵌字体。检查子集名称和格式，下载单个字体文件或将多个文件打包为 ZIP。",
+      },
+      "zh-TW": {
+        name: "PDF 字型擷取器",
+        description:
+          "在瀏覽器中擷取 PDF 內嵌字型。檢查子集名稱和格式，下載個別字型檔案或將多個檔案儲存為 ZIP。",
+      },
+    },
+  },
+  {
     slug: "pdf-form-filler",
     category: "pdf",
     icon: "file-pen-line",

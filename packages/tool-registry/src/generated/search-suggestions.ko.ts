@@ -4719,6 +4719,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF 글꼴 추출기",
+    slug: "pdf-font-extractor",
+  },
+  {
+    category: "pdf",
     name: "PDF 양식 채우기",
     slug: "pdf-form-filler",
   },

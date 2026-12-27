@@ -4719,6 +4719,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "เครื่องมือแยกฟอนต์ PDF",
+    slug: "pdf-font-extractor",
+  },
+  {
+    category: "pdf",
     name: "กรอกแบบฟอร์ม PDF",
     slug: "pdf-form-filler",
   },

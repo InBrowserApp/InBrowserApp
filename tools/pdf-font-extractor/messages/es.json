@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Elegir PDF",
+  "changeFile": "Cambiar PDF",
+  "dropHint": "o arrastra aquí un PDF",
+  "privacy": "El PDF y los archivos de fuentes permanecen en este dispositivo.",
+  "hint": "Hasta 32 MiB. Extrae solo fuentes que tengas permiso para usar.",
+  "busy": "Extrayendo fuentes…",
+  "cancel": "Cancelar",
+  "limit": "Este PDF supera los límites de tamaño o recursos. Prueba con un documento más pequeño.",
+  "locked": "Este PDF está cifrado. Elige una copia sin cifrar.",
+  "failed": "No se pudo leer el PDF. Prueba otro archivo.",
+  "empty": "No se encontraron archivos de fuentes. El PDF puede usar fuentes no incrustadas, letras dibujadas o imágenes escaneadas.",
+  "count": "Fuentes extraídas ({n})",
+  "subset": "Prefijo de subconjunto",
+  "note": "Los subconjuntos pueden contener solo los caracteres usados en este PDF. Es posible que los archivos extraídos no se puedan instalar.",
+  "skipped": "Flujos de fuentes ilegibles o no compatibles: {n}",
+  "download": "Descargar",
+  "all": "Descargar ZIP",
+  "zipping": "Creando ZIP…",
+  "zipError": "No se pudo crear el ZIP. Descarga los archivos por separado."
+}
