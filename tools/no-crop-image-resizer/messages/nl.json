@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Afbeelding kiezen",
+  "changeFile": "Afbeelding wijzigen",
+  "dropHint": "of zet hier een stilstaande afbeelding neer",
+  "privacy": "Je afbeelding blijft in deze browser.",
+  "example": "Voorbeeld proberen",
+  "loading": "Afbeelding lezen…",
+  "failed": "Afbeelding kon niet worden geopend. Kies een stilstaande PNG, JPEG of WebP tot 24 megapixels en 8.192 pixels per zijde.",
+  "original": "Origineel",
+  "reset": "Herstellen",
+  "download": "PNG downloaden",
+  "saving": "PNG voorbereiden…",
+  "saveError": "PNG kon niet worden gemaakt. Probeer een kleinere afbeelding.",
+  "limit": "Bestanden mogen maximaal 64 MiB zijn.",
+  "sampleName": "Zonsondergang in de woestijn",
+  "previewError": "Foto kon niet worden weergegeven. Probeer een kleinere afbeelding.",
+  "preview": "Volledige foto met wazige achtergrond",
+  "format": "Uitvoerformaat",
+  "size": "Fotogrootte",
+  "blur": "Achtergrondvervaging",
+  "same": "De foto vult dit kader. Verklein de foto om de achtergrond langs de randen te zien."
+}

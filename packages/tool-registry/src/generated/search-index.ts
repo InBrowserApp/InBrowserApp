@@ -116962,6 +116962,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "no-crop-image-resizer",
+    category: "image",
+    icon: "ratio",
+    tags: [
+      "no crop",
+      "fit photo",
+      "resize without cropping",
+      "blurred background",
+      "square photo",
+      "Instagram story",
+      "aspect ratio",
+      "PNG",
+    ],
+    locales: {
+      ar: {
+        name: "تغيير حجم الصورة دون قص",
+        description:
+          "ضع الصورة كاملة في إطار مربع أو عمودي أو أفقي أو إطار قصة دون قصها. املأ الحواف بخلفية ضبابية ونزّل الصورة بصيغة PNG.",
+      },
+      de: {
+        name: "Bildgröße ohne Zuschneiden ändern",
+        description:
+          "Passe ein ganzes Foto ohne Zuschneiden in ein quadratisches, Hochformat-, Story- oder Querformatbild ein. Fülle die Ränder mit einem unscharfen Hintergrund und lade ein PNG herunter.",
+      },
+      en: {
+        name: "No Crop Image Resizer",
+        description:
+          "Fit a whole photo into a square, portrait, story or landscape frame without cropping. Fill the edges with a blurred background and download a PNG.",
+      },
+      es: {
+        name: "Cambiar tamaño de imagen sin recortar",
+        description:
+          "Ajusta una foto completa a un marco cuadrado, vertical, de historia u horizontal sin recortarla. Rellena los bordes con un fondo desenfocado y descarga un PNG.",
+      },
+      fr: {
+        name: "Redimensionner une image sans recadrage",
+        description:
+          "Adaptez une photo entière à un cadre carré, portrait, story ou paysage sans la recadrer. Remplissez les bords avec un arrière-plan flou et téléchargez un PNG.",
+      },
+      he: {
+        name: "שינוי גודל תמונה ללא חיתוך",
+        description:
+          "התאימו תמונה שלמה למסגרת מרובעת, אנכית, אופקית או לסטורי בלי לחתוך אותה. מלאו את השוליים ברקע מטושטש והורידו קובץ PNG.",
+      },
+      hi: {
+        name: "बिना क्रॉप किए इमेज का आकार बदलें",
+        description:
+          "पूरी फ़ोटो को बिना काटे वर्गाकार, पोर्ट्रेट, स्टोरी या लैंडस्केप फ़्रेम में फ़िट करें। किनारों को धुंधली पृष्ठभूमि से भरें और PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Ubah Ukuran Gambar Tanpa Memotong",
+        description:
+          "Muat seluruh foto ke bingkai persegi, potret, story, atau lanskap tanpa memotong. Isi tepinya dengan latar buram dan unduh PNG.",
+      },
+      it: {
+        name: "Ridimensiona immagini senza ritaglio",
+        description:
+          "Adatta una foto intera a un formato quadrato, verticale, storia o orizzontale senza ritagliarla. Riempi i bordi con uno sfondo sfocato e scarica un PNG.",
+      },
+      ja: {
+        name: "切り抜かない画像リサイズ",
+        description:
+          "写真全体を切り抜かずに正方形、縦長、ストーリー、横長のフレームに収めます。余白をぼかした背景で埋め、PNGをダウンロードできます。",
+      },
+      ko: {
+        name: "자르지 않고 이미지 크기 조절",
+        description:
+          "사진 전체를 자르지 않고 정사각형, 세로형, 스토리 또는 가로형 프레임에 맞춥니다. 가장자리를 흐린 배경으로 채우고 PNG로 다운로드하세요.",
+      },
+      ms: {
+        name: "Ubah Saiz Imej Tanpa Pangkas",
+        description:
+          "Muatkan seluruh foto dalam bingkai segi empat sama, potret, cerita atau landskap tanpa memangkasnya. Isi tepi dengan latar belakang kabur dan muat turun PNG.",
+      },
+      nl: {
+        name: "Afbeelding vergroten of verkleinen zonder bijsnijden",
+        description:
+          "Pas een volledige foto zonder bijsnijden in een vierkant, staand, story- of liggend kader. Vul de randen met een wazige achtergrond en download een PNG.",
+      },
+      no: {
+        name: "Endre bildestørrelse uten beskjæring",
+        description:
+          "Tilpass hele bildet til en kvadratisk, stående, story- eller liggende ramme uten å beskjære. Fyll kantene med en uskarp bakgrunn og last ned en PNG.",
+      },
+      pl: {
+        name: "Zmiana rozmiaru zdjęcia bez przycinania",
+        description:
+          "Dopasuj całe zdjęcie do kwadratowej, pionowej lub poziomej ramki albo relacji bez przycinania. Wypełnij brzegi rozmytym tłem i pobierz PNG.",
+      },
+      pt: {
+        name: "Redimensionar imagem sem cortar",
+        description:
+          "Ajuste uma foto inteira a um quadro quadrado, vertical, de story ou horizontal sem cortá-la. Preencha as bordas com um fundo desfocado e baixe um PNG.",
+      },
+      ru: {
+        name: "Изменение размера фото без обрезки",
+        description:
+          "Поместите всё фото в квадратную, вертикальную, горизонтальную рамку или рамку для истории без обрезки. Заполните края размытым фоном и скачайте PNG.",
+      },
+      sv: {
+        name: "Ändra bildstorlek utan beskärning",
+        description:
+          "Anpassa ett helt foto till en kvadratisk, stående, story- eller liggande ram utan beskärning. Fyll kanterna med en suddig bakgrund och ladda ner en PNG.",
+      },
+      th: {
+        name: "ปรับขนาดภาพโดยไม่ครอป",
+        description:
+          "ใส่ภาพทั้งภาพในกรอบสี่เหลี่ยมจัตุรัส แนวตั้ง สตอรี่ หรือแนวนอนโดยไม่ครอป เติมขอบด้วยพื้นหลังเบลอและดาวน์โหลด PNG",
+      },
+      tr: {
+        name: "Kırpmadan Görsel Boyutlandırma",
+        description:
+          "Fotoğrafın tamamını kırpmadan kare, dikey, hikâye veya yatay bir çerçeveye sığdırın. Kenarları bulanık arka planla doldurup PNG indirin.",
+      },
+      vi: {
+        name: "Đổi kích thước ảnh không cắt",
+        description:
+          "Đưa toàn bộ ảnh vào khung vuông, dọc, story hoặc ngang mà không cắt. Lấp phần thừa bằng nền mờ và tải PNG.",
+      },
+      "zh-CN": {
+        name: "免裁剪调整图片尺寸",
+        description:
+          "调整照片比例，保留完整画面，用模糊背景填充留白。支持方形、竖版帖子、竖屏故事和横屏尺寸，可下载 PNG。",
+      },
+      "zh-TW": {
+        name: "免裁切調整圖片尺寸",
+        description:
+          "將完整照片放入正方形、直式、限時動態或橫式畫框，不需裁切。以模糊背景填滿邊緣並下載 PNG。",
+      },
+    },
+  },
+  {
     slug: "noise-exposure-calculator",
     category: "audio",
     secondaryCategories: ["science"],

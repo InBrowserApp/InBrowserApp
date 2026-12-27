@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choisir une image",
+  "changeFile": "Changer d’image",
+  "dropHint": "ou déposez une image fixe ici",
+  "privacy": "Votre image reste dans ce navigateur.",
+  "example": "Essayer un exemple",
+  "loading": "Lecture de l’image…",
+  "failed": "Impossible d’ouvrir cette image. Choisissez un PNG, JPEG ou WebP fixe de 24 mégapixels et 8 192 pixels par côté maximum.",
+  "original": "Original",
+  "reset": "Réinitialiser",
+  "download": "Télécharger le PNG",
+  "saving": "Préparation du PNG…",
+  "saveError": "Impossible de créer le PNG. Essayez une image plus petite.",
+  "limit": "Les fichiers peuvent atteindre 64 Mio.",
+  "sampleName": "Coucher de soleil dans le désert",
+  "previewError": "Impossible d’afficher cette photo. Essayez une image plus petite.",
+  "preview": "Photo entière avec arrière-plan flou",
+  "format": "Taille de sortie",
+  "size": "Taille de la photo",
+  "blur": "Flou de l’arrière-plan",
+  "same": "La photo remplit ce cadre. Réduisez sa taille pour voir l’arrière-plan sur les bords."
+}

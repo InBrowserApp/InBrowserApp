@@ -82618,6 +82618,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "no-crop-image-resizer",
+    language: "ar",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "de",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "en",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "es",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "fr",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "he",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "hi",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "id",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "it",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "ja",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "ko",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "ms",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "nl",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "no",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "pl",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "pt",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "ru",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "sv",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "th",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "tr",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "vi",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "zh-CN",
+  },
+  {
+    slug: "no-crop-image-resizer",
+    language: "zh-TW",
+  },
+  {
     slug: "noise-exposure-calculator",
     language: "ar",
   },

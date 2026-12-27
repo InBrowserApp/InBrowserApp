@@ -4493,6 +4493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nmea-to-gpx-converter",
   },
   {
+    category: "image",
+    name: "बिना क्रॉप किए इमेज का आकार बदलें",
+    slug: "no-crop-image-resizer",
+  },
+  {
     category: "audio",
     name: "शोर जोखिम कैलकुलेटर",
     slug: "noise-exposure-calculator",

@@ -4493,6 +4493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nmea-to-gpx-converter",
   },
   {
+    category: "image",
+    name: "Ändra bildstorlek utan beskärning",
+    slug: "no-crop-image-resizer",
+  },
+  {
     category: "audio",
     name: "Kalkylator för bullerexponering",
     slug: "noise-exposure-calculator",
