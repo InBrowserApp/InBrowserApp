@@ -4,7 +4,7 @@ export const units = { m: 1, cm: 0.01, mm: 0.001, ft: 0.3048, in: 0.0254 }
 export type Unit = keyof typeof units
 export const knowns = ["length", "period", "frequency"] as const
 export type Known = (typeof knowns)[number]
-export type Inputs = { value: string; gravity: string; angle: string }
+export type Inputs = { value: string | number; gravity: string; angle: string }
 
 export function format(n: number, lang: string) {
   const scientific = n > 0 && (n < 1e-5 || n >= 1e9)
@@ -42,15 +42,17 @@ export function calculate(
 ) {
   const errors: Partial<Record<keyof Inputs, "positive" | "range">> = {}
   function read(key: keyof Inputs) {
+    const raw = input[key]
+    if (typeof raw === "number") return raw
     const parsed = parseDecimalText(
-      input[key].replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC")),
+      raw.replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC")),
       lang,
       { allowGrouping: false }
     )
     const angle = key === "angle"
     if (parsed.kind === "empty") return angle ? 0 : undefined
     const n = parsed.kind === "valid" ? Number(parsed.value) : NaN
-    if (angle ? n >= 0 && n <= 90 : n > 0) return n
+    if (angle ? n >= 0 && n <= 90 : n > 0) return Math.abs(n)
     errors[key] = angle ? "range" : "positive"
     return
   }
@@ -59,19 +61,22 @@ export function calculate(
     angle = read("angle")
   if (!value || !gravity || angle === undefined) return { errors }
   const delta = extension(angle)
-  const factor = (2 * Math.PI * (1 + delta)) / Math.sqrt(gravity)
+  const scale =
+    (2 * Math.PI * (1 + delta) * Math.sqrt(units[unit])) / Math.sqrt(gravity)
   const period =
     known === "length"
-      ? factor * Math.sqrt(value * units[unit])
+      ? scale * Math.sqrt(value)
       : known === "period"
         ? value
         : 1 / value
-  const length =
-    known === "length" ? value : (period / factor) ** 2 / units[unit]
+  const length = known === "length" ? value : (period / scale) ** 2
   const frequency = known === "frequency" ? value : 1 / period
   const half = period / 2
   if (
-    ![length, period, frequency, half].every((n) => n > 0 && Number.isFinite(n))
+    (angle > 0 && delta === 0) ||
+    ![length, period, frequency, half].every(
+      (n) => n >= 2 ** -1022 && Number.isFinite(n)
+    )
   )
     return { errors, limit: true }
   return {

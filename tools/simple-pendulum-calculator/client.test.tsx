@@ -53,6 +53,8 @@ test("validates missing, out of range and invalid numbers", () => {
   })
   expect(solve("length", "oops", "-1").result).toBeUndefined()
   expect(solve("length", "1", "0", "m", "").result).toBeUndefined()
+  expect(solve("period", "4e-162", "", "mm").limit).toBe(true)
+  expect(solve("length", "1", "1e-200").limit).toBe(true)
   expect(solve("period", "1e200").limit).toBe(true)
 })
 test("uses localized decimals without interpreting thousands separators", () => {
@@ -105,4 +107,15 @@ test("isolates measurements on the RTL clipboard", async () => {
   fireEvent.click(screen.getByText(m.copy))
   await screen.findByText(m.copied)
   expect(writeText.mock.calls[0]![0]).toContain("\u20669.80665 m/s²\u2069")
+})
+
+test("preserves measurements across switches and localizes percentages", () => {
+  render(<Client lang="tr" messages={m} />)
+  change(m.angle, "60")
+  screen.getByText("%7,31820071")
+  change(m.known, "period")
+  change(m.known, "frequency")
+  change(m.known, "length")
+  expect(screen.getByLabelText(m.length)).toHaveProperty("value", "1")
+  screen.getByText("1 m")
 })

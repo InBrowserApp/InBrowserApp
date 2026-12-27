@@ -33,7 +33,7 @@ export default function PendulumCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const defaults = { value: "1", gravity: format(9.80665, lang), angle: "" }
-  const [input, setInput] = useState(defaults)
+  const [input, setInput] = useState<Inputs>(defaults)
   const [known, setKnown] = useState<Known>("length")
   const [unit, setUnit] = useState<Unit>("m")
   const { result, errors, limit } = calculate(known, input, unit, lang)
@@ -44,12 +44,15 @@ export default function PendulumCalculator({
     gravity: "m/s²",
     angle: "°",
     half: "s",
-    increase: "%",
   }
-  function display(k: keyof typeof labels) {
-    return result
-      ? format(result[k], lang) + (k === "angle" ? "" : " ") + labels[k]
-      : "—"
+  function display(k: keyof typeof labels | "increase") {
+    if (!result) return "—"
+    if (k === "increase")
+      return (result.increase / 100).toLocaleString(lang, {
+        style: "percent",
+        maximumSignificantDigits: 9,
+      })
+    return format(result[k], lang) + (k === "angle" ? "" : " ") + labels[k]
   }
   const copy = result
     ? ([...metrics, "gravity", "angle"] as const)
@@ -99,7 +102,11 @@ export default function PendulumCalculator({
               (key === "angle" ? " " + id + "hint" : "") +
               (error ? " " + id + key + "error" : "")
             }
-            value={input[key]}
+            value={
+              typeof input[key] === "number"
+                ? format(input[key], lang)
+                : input[key]
+            }
             onChange={(e) =>
               setInput({
                 ...input,
@@ -157,7 +164,7 @@ export default function PendulumCalculator({
               const next = e.target.value as Known
               setInput({
                 ...input,
-                value: result ? format(result[next], lang) : "",
+                value: result?.[next] ?? "",
               })
               setKnown(next)
             }}
@@ -179,7 +186,7 @@ export default function PendulumCalculator({
       <section className={panel + " bg-muted/30"}>
         <div
           role="status"
-          aria-atomic="true"
+          aria-atomic="false"
           className="grid min-w-0 gap-4 tabular-nums"
         >
           <dl className="grid min-w-0 gap-3">
