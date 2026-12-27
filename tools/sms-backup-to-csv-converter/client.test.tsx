@@ -25,7 +25,7 @@ test("keeps SMS and group MMS in source order without media", async () => {
   expect(r.preview[1]).toEqual([
     "2024-01-01 00:00:01",
     "MMS",
-    "123~456~cc~bcc",
+    "123~456",
     "A & B\n好\n🙂",
   ])
   const csv = await r.file.text()
@@ -42,7 +42,7 @@ test("rejects damaged, partial, unrelated and oversized input", async () => {
     "<smses>",
     "<smses count='2'>" + sms + "</smses>",
     "<smses count='no'/>",
-    ...["date", "read", "type", "body"].map(
+    ...["date", "read", "type", "body", "address"].map(
       (k) => "<smses>" + sms.replace(k, "missing") + "</smses>"
     ),
     ...['date="tomorrow"', 'type="sent"', 'read="2"'].map(
@@ -109,4 +109,24 @@ test("reports an unavailable worker", () => {
   render(<Client lang="en" messages={m} />)
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText(m.error)).toBeTruthy()
+})
+test("uses stable MMS sequence numbers only when complete and guards alternate CSV delimiters", async () => {
+  const parts =
+    '<part ct="text/plain" seq="2" text="end"/><part ct="text/plain" seq="0" text="note;=1+1"/><part ct="text/plain" seq="0" text="second"/>'
+  const record = (p: string) =>
+    '<mms date="0" msg_box="1" read="1"><parts>' + p + "</parts></mms>"
+  const r = await convert(
+    file(
+      "<smses>" +
+        record(parts) +
+        record(parts.replace('seq="2"', "")) +
+        "</smses>"
+    )
+  )
+  if ("error" in r) throw Error(r.error)
+  expect(r.preview.map((row) => row[3])).toEqual([
+    "note;=1+1\nsecond\nend",
+    "end\nnote;=1+1\nsecond",
+  ])
+  expect(await r.file.text()).toContain("note;'=1+1\nsecond\nend")
 })
