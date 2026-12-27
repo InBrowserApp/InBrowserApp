@@ -1574,6 +1574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Lag en lasteindikator i CSS",
+    slug: "css-spinner-generator",
+  },
+  {
+    category: "web",
     name: "CSS-tekstskyggegenerator",
     slug: "css-text-shadow-generator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di indicatori di caricamento CSS",
+  "description": "Crea un indicatore di caricamento CSS con anello, punti o barre. Controlla dimensione, colore e velocità, poi copia HTML e CSS con testo di stato e supporto per il movimento ridotto."
+}

@@ -1574,6 +1574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS लोडिंग संकेतक जनरेटर",
+    slug: "css-spinner-generator",
+  },
+  {
+    category: "web",
     name: "CSS टेक्स्ट शैडो जनरेटर",
     slug: "css-text-shadow-generator",
   },

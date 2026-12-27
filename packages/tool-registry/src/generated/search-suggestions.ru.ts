@@ -1574,6 +1574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Генератор индикатора загрузки CSS",
+    slug: "css-spinner-generator",
+  },
+  {
+    category: "web",
     name: "Генератор тени текста CSS",
     slug: "css-text-shadow-generator",
   },

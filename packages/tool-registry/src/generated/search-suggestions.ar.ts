@@ -1574,6 +1574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "مولّد مؤشر تحميل CSS",
+    slug: "css-spinner-generator",
+  },
+  {
+    category: "web",
     name: "مولّد ظل النص CSS",
     slug: "css-text-shadow-generator",
   },

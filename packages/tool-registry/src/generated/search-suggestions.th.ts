@@ -1574,6 +1574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "เครื่องมือสร้าง CSS Spinner",
+    slug: "css-spinner-generator",
+  },
+  {
+    category: "web",
     name: "เครื่องมือสร้างเงาข้อความ CSS",
     slug: "css-text-shadow-generator",
   },

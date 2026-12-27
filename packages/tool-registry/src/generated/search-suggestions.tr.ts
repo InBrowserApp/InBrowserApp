@@ -1574,6 +1574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS Yükleme Göstergesi Oluşturucu",
+    slug: "css-spinner-generator",
+  },
+  {
+    category: "web",
     name: "CSS Metin Gölgesi Oluşturucu",
     slug: "css-text-shadow-generator",
   },

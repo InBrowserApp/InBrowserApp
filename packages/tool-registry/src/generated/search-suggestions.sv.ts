@@ -1574,6 +1574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Skapa en laddningsindikator i CSS",
+    slug: "css-spinner-generator",
+  },
+  {
+    category: "web",
     name: "CSS-textskuggegenerator",
     slug: "css-text-shadow-generator",
   },
