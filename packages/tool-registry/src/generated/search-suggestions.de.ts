@@ -1734,6 +1734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Verschuldungsgrad berechnen",
+    slug: "debt-to-equity-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Schuldendienstquote berechnen",
     slug: "debt-to-income-ratio-calculator",
   },

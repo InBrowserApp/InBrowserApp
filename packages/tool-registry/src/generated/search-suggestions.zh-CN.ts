@@ -1734,6 +1734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "债务权益比率计算器",
+    slug: "debt-to-equity-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "债务收入比计算器",
     slug: "debt-to-income-ratio-calculator",
   },

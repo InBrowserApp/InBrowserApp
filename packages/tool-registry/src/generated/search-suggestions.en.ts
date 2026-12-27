@@ -1734,6 +1734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Debt-to-Equity Ratio Calculator",
+    slug: "debt-to-equity-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Debt-to-Income Ratio Calculator",
     slug: "debt-to-income-ratio-calculator",
   },

@@ -1734,6 +1734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calcolatore del rapporto debito-patrimonio netto",
+    slug: "debt-to-equity-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Calcolatore del rapporto rate-reddito",
     slug: "debt-to-income-ratio-calculator",
   },

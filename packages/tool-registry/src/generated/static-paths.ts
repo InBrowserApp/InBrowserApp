@@ -31834,6 +31834,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "ar",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "de",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "en",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "es",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "fr",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "he",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "hi",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "id",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "it",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "ja",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "ko",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "ms",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "nl",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "no",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "pl",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "pt",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "ru",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "sv",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "th",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "tr",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "vi",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "debt-to-equity-ratio-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "debt-to-income-ratio-calculator",
     language: "ar",
   },

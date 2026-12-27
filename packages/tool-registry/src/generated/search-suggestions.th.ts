@@ -1734,6 +1734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณอัตราส่วนหนี้สินต่อส่วนของผู้ถือหุ้น",
+    slug: "debt-to-equity-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณสัดส่วนภาระหนี้ต่อรายได้",
     slug: "debt-to-income-ratio-calculator",
   },

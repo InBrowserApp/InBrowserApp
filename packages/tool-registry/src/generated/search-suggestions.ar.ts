@@ -1734,6 +1734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة نسبة الدين إلى حقوق المساهمين",
+    slug: "debt-to-equity-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة نسبة مدفوعات الديون إلى الدخل",
     slug: "debt-to-income-ratio-calculator",
   },

@@ -1734,6 +1734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Máy tính tỷ lệ nợ trên vốn chủ sở hữu",
+    slug: "debt-to-equity-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Công cụ tính tỷ lệ nợ trên thu nhập",
     slug: "debt-to-income-ratio-calculator",
   },

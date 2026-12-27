@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de deuda sobre patrimonio",
+  "description": "Calcula la relación deuda-patrimonio (D/E) como múltiplo y porcentaje. Usa deuda total, deuda a corto y largo plazo o el pasivo total del balance."
+}

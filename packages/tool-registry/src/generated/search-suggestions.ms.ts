@@ -1734,6 +1734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Nisbah Hutang kepada Ekuiti",
+    slug: "debt-to-equity-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Nisbah Bayaran Hutang kepada Pendapatan",
     slug: "debt-to-income-ratio-calculator",
   },

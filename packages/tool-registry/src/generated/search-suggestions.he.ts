@@ -1734,6 +1734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון יחס חוב להון",
+    slug: "debt-to-equity-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון יחס החזר חובות להכנסה",
     slug: "debt-to-income-ratio-calculator",
   },

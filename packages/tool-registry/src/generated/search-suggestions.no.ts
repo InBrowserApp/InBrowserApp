@@ -1734,6 +1734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Gjeldsgrad-kalkulator",
+    slug: "debt-to-equity-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator for gjeldsbetaling mot inntekt",
     slug: "debt-to-income-ratio-calculator",
   },

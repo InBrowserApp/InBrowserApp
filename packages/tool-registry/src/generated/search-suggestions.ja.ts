@@ -1734,6 +1734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "負債資本倍率計算機",
+    slug: "debt-to-equity-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "返済負担率（DTI）計算機",
     slug: "debt-to-income-ratio-calculator",
   },

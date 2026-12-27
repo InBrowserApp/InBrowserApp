@@ -1734,6 +1734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Skuldsättningsgrad-kalkylator",
+    slug: "debt-to-equity-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkylator för skuldbetalningar i förhållande till inkomst",
     slug: "debt-to-income-ratio-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del rapporto debito-patrimonio netto",
+  "description": "Calcola il rapporto debito-patrimonio netto (D/E) come multiplo e percentuale. Usa il debito totale, quello a breve e lungo termine o tutte le passività di bilancio."
+}
