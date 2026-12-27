@@ -130,6 +130,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "award-certificate-maker": () => import("@tool/award-certificate-maker/page"),
   "awg-wire-size-converter": () => import("@tool/awg-wire-size-converter/page"),
   "azw3-to-pdf-converter": () => import("@tool/azw3-to-pdf-converter/page"),
+  "backpacking-weight-calculator": () =>
+    import("@tool/backpacking-weight-calculator/page"),
   "bakers-percentage-calculator": () =>
     import("@tool/bakers-percentage-calculator/page"),
   "balance-transfer-calculator": () =>

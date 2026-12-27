@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Sırt çantası ağırlığı hesaplama",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Fırıncı Yüzdesi Hesaplayıcı",
     slug: "bakers-percentage-calculator",
   },

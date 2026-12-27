@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון משקל תרמיל לטיול",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון אחוזי אופה",
     slug: "bakers-percentage-calculator",
   },

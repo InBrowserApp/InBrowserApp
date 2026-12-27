@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "登山の装備重量計算ツール",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "ベーカーズパーセント計算機",
     slug: "bakers-percentage-calculator",
   },

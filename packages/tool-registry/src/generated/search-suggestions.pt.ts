@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora de peso da mochila",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Calculadora de porcentagem do padeiro",
     slug: "bakers-percentage-calculator",
   },

@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator wagi plecaka",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator procentów piekarskich",
     slug: "bakers-percentage-calculator",
   },

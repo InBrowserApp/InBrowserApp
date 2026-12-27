@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Tính trọng lượng ba lô trekking",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Máy tính tỷ lệ phần trăm làm bánh",
     slug: "bakers-percentage-calculator",
   },

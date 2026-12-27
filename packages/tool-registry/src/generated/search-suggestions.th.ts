@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณน้ำหนักเป้เดินป่า",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณเปอร์เซ็นต์เบเกอร์",
     slug: "bakers-percentage-calculator",
   },

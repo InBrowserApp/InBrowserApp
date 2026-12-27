@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calcul du poids du sac à dos",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Calculateur de pourcentage du boulanger",
     slug: "bakers-percentage-calculator",
   },
