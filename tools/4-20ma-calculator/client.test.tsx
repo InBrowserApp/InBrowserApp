@@ -1,8 +1,10 @@
-import { render, screen, fireEvent } from "@testing-library/react"
-import { expect, test } from "vitest"
+import { cleanup, render, screen, fireEvent } from "@testing-library/react"
+import { afterEach, expect, test } from "vitest"
 import Client from "./client"
 import { calculate, example } from "./core/loop"
 import m from "./messages/en.json"
+
+afterEach(cleanup)
 
 test("maps live zero, midpoint and all five check points", () => {
   const { table, result } = calculate(example, "current", "en")
@@ -82,4 +84,29 @@ test("switches the known quantity and recovers from errors", () => {
   fireEvent.click(screen.getByText(m.reset))
   expect(screen.getByLabelText(m.current)).toHaveProperty("value", "12")
   screen.getByRole("table", { name: m.table })
+})
+test("keeps distinct check points on offset ranges and preserves the entry across repeating conversions", () => {
+  render(<Client lang="en" messages={m} />)
+  const change = (element: HTMLElement, value: string) =>
+    fireEvent.change(element, { target: { value } })
+  const source = screen.getByRole("combobox")
+  change(screen.getByLabelText(m.start), "1000000000000")
+  change(screen.getByLabelText(m.end), "1000000000001")
+  screen.getByText("1000000000000.25")
+  change(source, "value")
+  expect(screen.getByLabelText(m.value)).toHaveProperty(
+    "value",
+    "1000000000000.5"
+  )
+  change(source, "current")
+  expect(screen.getByLabelText(m.current)).toHaveProperty("value", "12")
+  change(screen.getByLabelText(m.start), "0")
+  change(screen.getByLabelText(m.end), "3")
+  change(source, "value")
+  change(screen.getByLabelText(m.value), "1.00")
+  change(source, "percent")
+  change(source, "value")
+  expect(screen.getByLabelText(m.value)).toHaveProperty("value", "1.00")
+  change(screen.getByLabelText(m.unit), "kg\t/m³")
+  screen.getByRole("columnheader", { name: "Process value · kg /m³" })
 })

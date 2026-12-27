@@ -1,3 +1,4 @@
+/// <reference lib="es2023.intl" />
 import { useId, useState } from "react"
 import type { Decimal } from "decimal.js"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
@@ -18,30 +19,51 @@ export default function CurrentLoopCalculator({
   messages: Messages
 }) {
   const id = useId()
-  const [input, setInput] = useState(example)
+  const [input, setInput] = useState({
+    ...example,
+    entered: "current" as Quantity,
+  })
   const [source, setSource] = useState<Quantity>("current")
-  const { errors, result, table, outside } = calculate(input, source, lang)
-  const units = { current: "mA", value: input.unit.trim(), percent: "%" }
+  const { errors, result, table, outside } = calculate(
+    input,
+    input.entered,
+    lang
+  )
+  const units = {
+    current: "mA",
+    value: input.unit.trim().replace(/\s+/g, " "),
+    percent: "%",
+  }
   const formatter = new Intl.NumberFormat(lang, {
     useGrouping: false,
-    maximumSignificantDigits: 12,
+    maximumFractionDigits: 100,
   })
-  const n = (d: Decimal) => formatter.format(d.toNumber())
+  const n = (d: Decimal) => formatter.format(d.toFixed() as `${number}`)
+  // Only division by the configured span can produce a repeating decimal.
+  function display(key: Quantity) {
+    if (!result) return ""
+    const d = result[key]
+    return n(input.entered === "value" && key !== "value" ? d.toSD(12) : d)
+  }
+  const reading = input.entered === source ? input.reading : display(source)
   const outputs = quantities.filter((key) => key !== source)
   const rows = table?.map((row) => quantities.map((key) => n(row[key])))
   const label = (key: Quantity) =>
     [m[key], units[key]].filter(Boolean).join(" · ")
-  const summary =
-    result && rows
-      ? [
-          ...quantities.map((key) => [label(key), n(result[key])].join("\t")),
-          ...(outside ? [m.outside] : []),
-          "",
-          m.table,
-          quantities.map(label).join("\t"),
-          ...rows.map((row) => row.join("\t")),
-        ].join("\n")
-      : ""
+  const summary = rows
+    ? [
+        ...(result
+          ? [
+              ...quantities.map((key) => [label(key), display(key)].join("\t")),
+              ...(outside ? [m.outside] : []),
+              "",
+            ]
+          : []),
+        m.table,
+        quantities.map(label).join("\t"),
+        ...rows.map((row) => row.join("\t")),
+      ].join("\n")
+    : ""
   function field(key: "start" | "end" | "unit" | "reading") {
     const error = key === "unit" ? undefined : errors[key]
     return (
@@ -55,12 +77,17 @@ export default function CurrentLoopCalculator({
             dir={key === "unit" ? "auto" : "ltr"}
             autoComplete="off"
             className={control}
-            value={input[key]}
+            value={key === "reading" ? reading : input[key]}
             maxLength={key === "unit" ? 16 : undefined}
             required={key !== "unit"}
             aria-invalid={!!error}
             aria-describedby={error ? id + key + "Error" : undefined}
-            onChange={(e) => setInput({ ...input, [key]: e.target.value })}
+            onChange={(e) => {
+              // Keep the original measurement until the user edits a numeric field.
+              const base =
+                key === "unit" ? input : { ...input, reading, entered: source }
+              setInput({ ...base, [key]: e.target.value })
+            }}
           />
           {key === "reading" && units[source] && (
             <bdi className="max-w-1/3 shrink-0 text-sm text-muted-foreground">
@@ -98,7 +125,7 @@ export default function CurrentLoopCalculator({
             value={source}
             onChange={(e) => {
               const next = e.target.value as Quantity
-              setInput({ ...input, reading: result ? n(result[next]) : "" })
+              if (!result) setInput({ ...input, entered: next, reading: "" })
               setSource(next)
             }}
           >
@@ -114,7 +141,7 @@ export default function CurrentLoopCalculator({
           variant="outline"
           className="h-11 justify-self-start"
           onClick={() => {
-            setInput(example)
+            setInput({ ...example, entered: "current" })
             setSource("current")
           }}
         >
@@ -132,7 +159,7 @@ export default function CurrentLoopCalculator({
                     <dt className="text-sm text-muted-foreground">{m[key]}</dt>
                     <dd className="text-2xl font-semibold">
                       <bdi dir="ltr">
-                        {n(result[key])} <bdi>{units[key]}</bdi>
+                        {display(key)} <bdi>{units[key]}</bdi>
                       </bdi>
                     </dd>
                   </div>
