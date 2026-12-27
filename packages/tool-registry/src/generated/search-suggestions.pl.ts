@@ -2608,6 +2608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator wydajności wtryskiwaczy",
+    slug: "fuel-injector-size-calculator",
+  },
+  {
     category: "diagram",
     name: "Kreator wykresów lejkowych",
     slug: "funnel-chart-maker",

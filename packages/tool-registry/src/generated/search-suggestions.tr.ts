@@ -2608,6 +2608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "science",
+    name: "Yakıt Enjektörü Debisi Hesaplayıcı",
+    slug: "fuel-injector-size-calculator",
+  },
+  {
     category: "diagram",
     name: "Huni grafiği oluşturucu",
     slug: "funnel-chart-maker",

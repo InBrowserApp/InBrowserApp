@@ -1,0 +1,4 @@
+{
+  "name": "Brandstofinjector berekenen",
+  "description": "Schat de opbrengst van poortinjectoren in cc/min en lb/h uit motorvermogen, BSFC en dutycycle. Vul een nominale opbrengst in voor geschat krukasvermogen."
+}

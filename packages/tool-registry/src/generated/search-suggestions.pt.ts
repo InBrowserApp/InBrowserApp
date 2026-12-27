@@ -2608,6 +2608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "science",
+    name: "Calculadora de vazão de bicos injetores",
+    slug: "fuel-injector-size-calculator",
+  },
+  {
     category: "diagram",
     name: "Gerador de gráfico de funil",
     slug: "funnel-chart-maker",

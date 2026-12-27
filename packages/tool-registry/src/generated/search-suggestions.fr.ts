@@ -2608,6 +2608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "science",
+    name: "Calculateur de débit d’injecteur",
+    slug: "fuel-injector-size-calculator",
+  },
+  {
     category: "diagram",
     name: "Créateur de graphiques en entonnoir",
     slug: "funnel-chart-maker",

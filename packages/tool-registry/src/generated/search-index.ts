@@ -68111,6 +68111,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "fuel-injector-size-calculator",
+    category: "science",
+    icon: "fuel",
+    tags: [
+      "fuel injector sizing",
+      "injector flow rate",
+      "injector horsepower",
+      "port injection",
+      "BSFC",
+      "brake specific fuel consumption",
+      "injector duty cycle",
+      "cc/min",
+      "lb/hr",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة حجم حاقن الوقود",
+        description:
+          "قدّر تدفق حاقنات المنفذ من قدرة المحرك ومعدل استهلاك الوقود ودورة التشغيل، أو قدّر قدرة المحرك من تدفق الحاقن.",
+      },
+      de: {
+        name: "Einspritzdüsen-Größe berechnen",
+        description:
+          "Schätze den Durchfluss von Saugrohreinspritzdüsen in cc/min und lb/h aus Motorleistung, BSFC und Tastgrad. Gib eine Düsenleistung für die geschätzte Kurbelwellenleistung ein.",
+      },
+      en: {
+        name: "Fuel Injector Size Calculator",
+        description:
+          "Estimate port injector flow in cc/min and lb/h from engine power, BSFC and duty cycle. Enter an injector rating to estimate crankshaft power in hp and kW.",
+      },
+      es: {
+        name: "Calculadora de tamaño de inyectores",
+        description:
+          "Estima el caudal de inyectores de puerto en cc/min y lb/h a partir de potencia, BSFC y ciclo de trabajo. Introduce el caudal nominal para estimar potencia al cigüeñal.",
+      },
+      fr: {
+        name: "Calculateur de débit d’injecteur",
+        description:
+          "Estimez le débit d’injecteurs indirects en cc/min et lb/h selon la puissance, le BSFC et le rapport cyclique. Saisissez un débit nominal pour estimer la puissance au vilebrequin.",
+      },
+      he: {
+        name: "מחשבון גודל מזרקי דלק",
+        description:
+          "הערכת ספיקת מזרקי סעפת לפי הספק המנוע, צריכת דלק סגולית ומחזור עבודה, או הספק לפי ספיקת המזרק.",
+      },
+      hi: {
+        name: "फ्यूल इंजेक्टर साइज़ कैलकुलेटर",
+        description:
+          "इंजन पावर, BSFC और ड्यूटी साइकल से पोर्ट इंजेक्टर का फ्लो या इंजेक्टर रेटिंग से इंजन पावर का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator Ukuran Injektor Bahan Bakar",
+        description:
+          "Perkirakan aliran injektor port dari daya mesin, BSFC dan siklus kerja atau daya mesin dari aliran injektor.",
+      },
+      it: {
+        name: "Calcolatore portata iniettori",
+        description:
+          "Stima la portata degli iniettori nel condotto in cc/min e lb/h da potenza, BSFC e ciclo di lavoro. Inserisci la portata nominale per stimare la potenza all’albero.",
+      },
+      ja: {
+        name: "燃料インジェクター容量計算ツール",
+        description:
+          "エンジン出力、BSFC、デューティ比からポート噴射インジェクターの流量をcc/minとlb/hで推定します。定格流量からクランク軸出力をhpとkWで推定することもできます。",
+      },
+      ko: {
+        name: "연료 인젝터 용량 계산기",
+        description:
+          "엔진 출력, BSFC와 듀티 사이클로 포트 분사 인젝터 유량을 cc/min과 lb/h로 추정합니다. 인젝터 정격 유량을 입력해 크랭크축 출력을 hp와 kW로 추정하세요.",
+      },
+      ms: {
+        name: "Kalkulator Saiz Injektor Bahan Api",
+        description:
+          "Anggarkan aliran injektor port daripada kuasa enjin, BSFC dan kitar tugas atau kuasa enjin daripada aliran injektor.",
+      },
+      nl: {
+        name: "Brandstofinjector berekenen",
+        description:
+          "Schat de opbrengst van poortinjectoren in cc/min en lb/h uit motorvermogen, BSFC en dutycycle. Vul een nominale opbrengst in voor geschat krukasvermogen.",
+      },
+      no: {
+        name: "Kalkulator for injektorstørrelse",
+        description:
+          "Beregn anslått dyseflow for innsugsinnsprøytning i cc/min og lb/h fra motoreffekt, BSFC og driftssyklus. Oppgi nominell flow for å anslå veivakseleffekt.",
+      },
+      pl: {
+        name: "Kalkulator wydajności wtryskiwaczy",
+        description:
+          "Oszacuj wydatek wtryskiwaczy kanałowych w cc/min i lb/h na podstawie mocy silnika, BSFC i współczynnika wypełnienia. Wpisz wydajność wtryskiwacza, aby oszacować moc na wale w hp i kW.",
+      },
+      pt: {
+        name: "Calculadora de vazão de bicos injetores",
+        description:
+          "Estime a vazão de bicos de injeção no coletor em cc/min e lb/h pela potência, BSFC e ciclo de trabalho. Informe a vazão nominal para estimar a potência no virabrequim.",
+      },
+      ru: {
+        name: "Калькулятор производительности форсунок",
+        description:
+          "Оцените расход форсунок распределённого впрыска в cc/min и lb/h по мощности двигателя, BSFC и рабочему циклу. По производительности форсунки оцените мощность на коленвале в hp и kW.",
+      },
+      sv: {
+        name: "Kalkylator för bränslespridare",
+        description:
+          "Uppskatta flöde för insugsspridare i cc/min och lb/h utifrån motoreffekt, BSFC och arbetscykel. Ange nominellt flöde för att uppskatta vevaxeleffekt.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดหัวฉีดน้ำมัน",
+        description:
+          "ประเมินอัตราการไหลของหัวฉีดพอร์ตจากกำลังเครื่องยนต์ BSFC และดิวตี้ไซเคิล หรือประเมินกำลังจากอัตราการไหลของหัวฉีด",
+      },
+      tr: {
+        name: "Yakıt Enjektörü Debisi Hesaplayıcı",
+        description:
+          "Motor gücü, BSFC ve görev döngüsünden port enjektörü debisini cc/min ve lb/h olarak tahmin edin. Krank mili gücünü hp ve kW olarak tahmin etmek için enjektör değerini girin.",
+      },
+      vi: {
+        name: "Công cụ tính kích thước kim phun nhiên liệu",
+        description:
+          "Ước tính lưu lượng kim phun đường nạp từ công suất động cơ, BSFC và chu kỳ làm việc hoặc ước tính công suất từ lưu lượng kim phun.",
+      },
+      "zh-CN": {
+        name: "喷油嘴流量计算器",
+        description:
+          "根据发动机功率、BSFC 和占空比估算进气道喷油嘴的 cc/min 和 lb/h 流量。输入喷油嘴额定流量可估算曲轴功率，单位为 hp 和 kW。",
+      },
+      "zh-TW": {
+        name: "噴油嘴流量計算機",
+        description:
+          "根據引擎功率、BSFC 和占空比估算進氣道噴油嘴的 cc/min 和 lb/h 流量。輸入噴油嘴額定流量可估算曲軸功率，單位為 hp 和 kW。",
+      },
+    },
+  },
+  {
     slug: "funnel-chart-maker",
     category: "diagram",
     secondaryCategories: ["spreadsheet"],

@@ -2608,6 +2608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "science",
+    name: "燃料インジェクター容量計算ツール",
+    slug: "fuel-injector-size-calculator",
+  },
+  {
     category: "diagram",
     name: "ファネルチャート作成ツール",
     slug: "funnel-chart-maker",

@@ -2608,6 +2608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "science",
+    name: "Einspritzdüsen-Größe berechnen",
+    slug: "fuel-injector-size-calculator",
+  },
+  {
     category: "diagram",
     name: "Trichterdiagramm erstellen",
     slug: "funnel-chart-maker",

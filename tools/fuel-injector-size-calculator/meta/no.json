@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for injektorstørrelse",
+  "description": "Beregn anslått dyseflow for innsugsinnsprøytning i cc/min og lb/h fra motoreffekt, BSFC og driftssyklus. Oppgi nominell flow for å anslå veivakseleffekt."
+}

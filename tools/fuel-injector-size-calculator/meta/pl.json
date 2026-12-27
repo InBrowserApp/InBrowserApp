@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator wydajności wtryskiwaczy",
+  "description": "Oszacuj wydatek wtryskiwaczy kanałowych w cc/min i lb/h na podstawie mocy silnika, BSFC i współczynnika wypełnienia. Wpisz wydajność wtryskiwacza, aby oszacować moc na wale w hp i kW."
+}

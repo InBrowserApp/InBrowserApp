@@ -2608,6 +2608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "science",
+    name: "Công cụ tính kích thước kim phun nhiên liệu",
+    slug: "fuel-injector-size-calculator",
+  },
+  {
     category: "diagram",
     name: "Tạo biểu đồ phễu chuyển đổi",
     slug: "funnel-chart-maker",

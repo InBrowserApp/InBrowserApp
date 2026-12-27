@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för bränslespridare",
+  "description": "Uppskatta flöde för insugsspridare i cc/min och lb/h utifrån motoreffekt, BSFC och arbetscykel. Ange nominellt flöde för att uppskatta vevaxeleffekt."
+}
