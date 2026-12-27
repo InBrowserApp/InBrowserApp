@@ -2138,6 +2138,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "image",
+    name: "Calculadora de exposição equivalente",
+    slug: "equivalent-exposure-calculator",
+  },
+  {
     category: "diagram",
     name: "Editor de diagramas entidade-relacionamento",
     slug: "er-diagram-editor",

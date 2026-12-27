@@ -2138,6 +2138,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "image",
+    name: "Eşdeğer Pozlama Hesaplayıcı",
+    slug: "equivalent-exposure-calculator",
+  },
+  {
     category: "diagram",
     name: "ER Diyagramı Düzenleyici",
     slug: "er-diagram-editor",

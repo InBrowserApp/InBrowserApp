@@ -1,0 +1,17 @@
+{
+  "reference": "Referens",
+  "target": "Nya värden",
+  "solve": "Beräkna",
+  "aperture": "Bländare",
+  "shutter": "Slutartid",
+  "iso": "ISO",
+  "match": "Närmaste vanliga inställning",
+  "exact": "Beräknat värde",
+  "difference": "Skillnad i ljusstyrka (steg)",
+  "ev": "Referens-EV vid ISO 100",
+  "range": "Det beräknade värdet ligger utanför inställningarna i listan. Försök ändra en annan inställning.",
+  "reset": "Återställ",
+  "copy": "Kopiera inställningar",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

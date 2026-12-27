@@ -2138,6 +2138,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "image",
+    name: "เครื่องคำนวณค่าแสงเทียบเท่า",
+    slug: "equivalent-exposure-calculator",
+  },
+  {
     category: "diagram",
     name: "โปรแกรมแก้ไขแผนภาพ ER",
     slug: "er-diagram-editor",

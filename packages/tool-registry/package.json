@@ -434,6 +434,7 @@
     "@tool/epub-to-word-converter": "workspace:*",
     "@tool/epub-validator": "workspace:*",
     "@tool/equation-editor": "workspace:*",
+    "@tool/equivalent-exposure-calculator": "workspace:*",
     "@tool/er-diagram-editor": "workspace:*",
     "@tool/error-bar-graph-maker": "workspace:*",
     "@tool/eu-vat-number-validator": "workspace:*",

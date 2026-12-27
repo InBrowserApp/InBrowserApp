@@ -1,0 +1,17 @@
+{
+  "reference": "Referanse",
+  "target": "Nye verdier",
+  "solve": "Beregn",
+  "aperture": "Blender",
+  "shutter": "Lukkertid",
+  "iso": "ISO",
+  "match": "Nærmeste vanlige innstilling",
+  "exact": "Beregnet verdi",
+  "difference": "Forskjell i lysstyrke (trinn)",
+  "ev": "Referanse-EV ved ISO 100",
+  "range": "Den beregnede verdien ligger utenfor innstillingene i listen. Prøv å endre en annen innstilling.",
+  "reset": "Tilbakestill",
+  "copy": "Kopier innstillinger",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

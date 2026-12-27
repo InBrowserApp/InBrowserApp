@@ -39286,6 +39286,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "equivalent-exposure-calculator",
+    language: "ar",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "de",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "en",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "es",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "fr",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "he",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "hi",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "id",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "it",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "ja",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "ko",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "ms",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "nl",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "no",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "pl",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "pt",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "ru",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "sv",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "th",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "tr",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "vi",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "equivalent-exposure-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "er-diagram-editor",
     language: "ar",
   },

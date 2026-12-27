@@ -1,0 +1,17 @@
+{
+  "reference": "Referenz",
+  "target": "Neue Werte",
+  "solve": "Berechnen",
+  "aperture": "Blende",
+  "shutter": "Verschlusszeit",
+  "iso": "ISO",
+  "match": "Nächste übliche Einstellung",
+  "exact": "Berechneter Wert",
+  "difference": "Helligkeitsunterschied (Blendenstufen)",
+  "ev": "Referenz-Lichtwert bei ISO 100",
+  "range": "Der berechnete Wert liegt außerhalb der aufgeführten Einstellungen. Ändere eine andere Einstellung.",
+  "reset": "Zurücksetzen",
+  "copy": "Einstellungen kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

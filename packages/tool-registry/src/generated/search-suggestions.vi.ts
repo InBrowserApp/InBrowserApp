@@ -2138,6 +2138,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "image",
+    name: "Máy tính phơi sáng tương đương",
+    slug: "equivalent-exposure-calculator",
+  },
+  {
     category: "diagram",
     name: "Trình chỉnh sửa sơ đồ ER",
     slug: "er-diagram-editor",

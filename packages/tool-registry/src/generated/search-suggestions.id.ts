@@ -2138,6 +2138,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "image",
+    name: "Kalkulator Eksposur Setara",
+    slug: "equivalent-exposure-calculator",
+  },
+  {
     category: "diagram",
     name: "Editor Diagram ER",
     slug: "er-diagram-editor",

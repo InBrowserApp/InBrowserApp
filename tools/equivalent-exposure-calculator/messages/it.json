@@ -1,0 +1,17 @@
+{
+  "reference": "Riferimento",
+  "target": "Nuovi valori",
+  "solve": "Calcola",
+  "aperture": "Apertura",
+  "shutter": "Tempo di scatto",
+  "iso": "ISO",
+  "match": "Impostazione comune più vicina",
+  "exact": "Valore calcolato",
+  "difference": "Differenza di luminosità (stop)",
+  "ev": "EV di riferimento a ISO 100",
+  "range": "Il valore calcolato è fuori dalle impostazioni elencate. Prova a modificarne un’altra.",
+  "reset": "Ripristina",
+  "copy": "Copia impostazioni",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

@@ -1,0 +1,17 @@
+{
+  "reference": "기준 설정",
+  "target": "새 설정",
+  "solve": "계산할 값",
+  "aperture": "조리개",
+  "shutter": "셔터 속도",
+  "iso": "ISO",
+  "match": "가장 가까운 일반 설정",
+  "exact": "계산값",
+  "difference": "밝기 차이 (스톱)",
+  "ev": "ISO 100 기준 EV",
+  "range": "계산값이 표시된 설정 범위를 벗어났습니다. 다른 설정을 변경해 보세요.",
+  "reset": "초기화",
+  "copy": "설정 복사",
+  "copied": "복사됨",
+  "failed": "복사 실패"
+}
