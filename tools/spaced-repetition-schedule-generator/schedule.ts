@@ -77,11 +77,12 @@ export function calculate(
     return { errors: { exam: "fitError" } }
 
   // Every review is relative to that topic's first day, including after a weekend.
+  const sessions = [0, ...offsets]
   const byDay = new Map<number, Day>()
   let reviews = 0
   for (const [i, topic] of topics.entries()) {
     const first = Math.floor(i / pace)
-    for (const offset of [0, ...offsets]) {
+    for (const offset of sessions) {
       const index = first + offset
       if (index >= cutoff) break
       let day = byDay.get(index)

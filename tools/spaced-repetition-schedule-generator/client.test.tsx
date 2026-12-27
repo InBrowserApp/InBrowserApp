@@ -137,3 +137,19 @@ test("copies the full schedule and hides stale exports until corrections are mad
   click(m.clear)
   expect(screen.getByText(m.prompt)).toBeDefined()
 })
+
+test("keeps the user's study settings when inserting example topics", () => {
+  render(<Calculator lang="en" messages={m} />)
+  const fill = (name: string, value: string) =>
+    fireEvent.change(screen.getByLabelText(name), { target: { value } })
+  fill(m.start, "2028-04-01")
+  fill(m.exam, "2028-04-03")
+  fill(m.pace, "2")
+  fill(m.offsets, "3 5")
+  fireEvent.click(screen.getByRole("button", { name: m.example }))
+  expect(
+    screen.getAllByRole("time").map((el) => el.getAttribute("datetime"))
+  ).toEqual(["2028-04-01", "2028-04-02"])
+  expect(screen.getByRole("status").textContent).toContain(m.excluded)
+  expect(screen.getByDisplayValue("3 5")).toBeDefined()
+})

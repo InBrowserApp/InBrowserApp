@@ -44,27 +44,27 @@ export default function SpacedRepetitionScheduleGenerator({
     set((current) => ({ ...current, ...change }))
     setFailed(false)
   }
-  function reset(topics = "") {
+  function reset() {
     if (examRef.current) examRef.current.value = ""
     setPartialExam(false)
-    update({ ...initial, topics, start: toLocalISODate(new Date()) })
+    update({ ...initial, start: toLocalISODate(new Date()) })
   }
   // A partially typed date can have an empty value without firing change.
   function checkExam() {
     setPartialExam(!!examRef.current?.validity.badInput)
   }
   const { errors, plan } = calculate(input, lang, partialExam)
-  const format = new Intl.DateTimeFormat(lang, {
+  const dates = new Intl.DateTimeFormat(lang, {
     calendar: "gregory",
     timeZone: "UTC",
     weekday: "short",
     day: "numeric",
     month: "short",
     year: "numeric",
-  }).format
+  })
   const copy =
     plan?.days
-      .map((day) => format(day.date) + "\n" + description(day, m))
+      .map((day) => dates.format(day.date) + "\n" + description(day, m))
       .join("\n\n") ?? ""
   function field(k: keyof Inputs, hint?: string) {
     const error = errors[k]
@@ -140,12 +140,12 @@ export default function SpacedRepetitionScheduleGenerator({
             <Button
               variant="outline"
               className={action}
-              onClick={() => reset(m.sample)}
+              onClick={() => update({ topics: m.sample })}
             >
               {m.example}
             </Button>
           )}
-          <Button variant="ghost" className={action} onClick={() => reset()}>
+          <Button variant="ghost" className={action} onClick={reset}>
             {m.clear}
           </Button>
         </div>
@@ -158,6 +158,12 @@ export default function SpacedRepetitionScheduleGenerator({
           {plan ? (
             <>
               <div role="status" className="grid gap-2">
+                <p className="text-sm">
+                  {dates.formatRange(
+                    plan.days[0]!.date,
+                    plan.days.at(-1)!.date
+                  )}
+                </p>
                 <dl className="grid grid-cols-2 gap-3">
                   {(["days", "reviews"] as const).map((key) => (
                     <div
@@ -233,7 +239,7 @@ export default function SpacedRepetitionScheduleGenerator({
                       className="font-semibold"
                       dateTime={toISODate(day.date)}
                     >
-                      {format(day.date)}
+                      {dates.format(day.date)}
                     </time>
                     {tasks.map(
                       (k) =>
