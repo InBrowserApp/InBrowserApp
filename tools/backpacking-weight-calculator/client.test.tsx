@@ -118,3 +118,17 @@ test("works without storage and leaves zero quantities off the copied checklist"
   expect(screen.getByRole("alert").textContent).toBe(m.weightError)
   expect(screen.queryByText("3.4 kg")).toBeNull()
 })
+
+test("waits for a new item's weight without announcing an error while naming it", () => {
+  vi.stubGlobal("localStorage", { getItem: () => null, setItem: vi.fn() })
+  render(<Calculator lang="en" messages={m} />)
+  fireEvent.change(screen.getByLabelText(m.item), { target: { value: "Tent" } })
+  expect(screen.queryByRole("alert")).toBeNull()
+  expect(screen.getByText(m.incomplete)).toBeDefined()
+  expect(screen.getByLabelText(m.each).getAttribute("aria-required")).toBe(
+    "true"
+  )
+  fireEvent.change(screen.getByLabelText(m.each), { target: { value: "800" } })
+  expect(screen.getByRole("status").textContent).toContain("0.8 kg")
+  expect(screen.queryByText(m.incomplete)).toBeNull()
+})

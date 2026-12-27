@@ -56,6 +56,14 @@ export default function BackpackingWeightCalculator({
   function focus(row: Item) {
     requestAnimationFrame(() => document.getElementById(id + row.id)?.focus())
   }
+  function removeItem(index?: number) {
+    const remaining =
+      index === undefined || rows.length === 1
+        ? [blank(next.current++)]
+        : rows.filter((_, i) => i !== index)
+    change(remaining, true)
+    focus(remaining[Math.min(index ?? 0, remaining.length - 1)]!)
+  }
   const { lines, totals, invalid } = calculate(rows, lang)
   const empty = isBlank(rows)
   const weight = formatWeight(lang)
@@ -88,49 +96,9 @@ export default function BackpackingWeightCalculator({
       disabled={!ready}
       className="flex min-w-0 flex-col gap-4 text-sm [overflow-wrap:anywhere] [&_button]:h-auto [&_button]:min-h-11 [&_button]:max-w-full [&_button]:whitespace-normal"
     >
-      <section className="order-last grid min-w-0 gap-3 rounded-xl border bg-muted/30 p-4 md:order-first">
-        <dl
-          role="status"
-          className="grid min-w-0 grid-cols-2 gap-4 tabular-nums md:grid-cols-4"
-        >
-          {stats.map((s) => (
-            <div
-              key={s.label}
-              className="row-span-3 grid min-w-0 grid-rows-subgrid gap-1"
-            >
-              <dt className="self-end text-muted-foreground">{s.label}</dt>
-              <dd className="text-xl font-semibold sm:text-2xl">
-                <bdi dir="ltr">{s.kg}</bdi>
-              </dd>
-              <dd className="text-muted-foreground">
-                <bdi dir="ltr">{s.lb}</bdi>
-              </dd>
-            </div>
-          ))}
-        </dl>
-        {invalid ? (
-          <p className="text-destructive">{m.incomplete}</p>
-        ) : (
-          <ToolCopyButton
-            key={checklist}
-            value={checklist}
-            copyLabel={m.copy}
-            copiedLabel={m.copied}
-            failedLabel={m.failed}
-            variant="default"
-            className="justify-self-start"
-          />
-        )}
-      </section>
       <div className="flex flex-wrap items-center justify-between gap-x-3">
         <h2 className="text-base font-medium">{m.list}</h2>
         <div className="flex flex-wrap items-center gap-2">
-          {undo && (
-            <Button variant="outline" onClick={() => change(undo)}>
-              <Undo2 />
-              {m.undo}
-            </Button>
-          )}
           {empty ? (
             <Button
               variant="outline"
@@ -143,14 +111,7 @@ export default function BackpackingWeightCalculator({
               {m.example}
             </Button>
           ) : (
-            <Button
-              variant="ghost"
-              onClick={() => {
-                const first = blank(next.current++)
-                change([first], true)
-                focus(first)
-              }}
-            >
+            <Button variant="ghost" onClick={() => removeItem()}>
               {m.clear}
             </Button>
           )}
@@ -181,18 +142,7 @@ export default function BackpackingWeightCalculator({
               edit={(patch) =>
                 change(rows.map((r) => (r === row ? { ...r, ...patch } : r)))
               }
-              remove={
-                empty
-                  ? undefined
-                  : () => {
-                      const remaining =
-                        rows.length === 1
-                          ? [blank(next.current++)]
-                          : rows.filter((r) => r !== row)
-                      change(remaining, true)
-                      focus(remaining[Math.min(i, remaining.length - 1)]!)
-                    }
-              }
+              remove={empty ? undefined : () => removeItem(i)}
             />
           )
         })}
@@ -209,12 +159,51 @@ export default function BackpackingWeightCalculator({
           <Plus />
           {m.add}
         </Button>
+        {undo && (
+          <Button variant="outline" onClick={() => change(undo)}>
+            <Undo2 />
+            {m.undo}
+          </Button>
+        )}
         {ready && (!empty || failed) && (
           <span className="text-muted-foreground">
             {failed ? m.unsaved : m.saved}
           </span>
         )}
       </div>
+      {invalid ? (
+        <p className="text-muted-foreground">{m.incomplete}</p>
+      ) : (
+        <section className="grid min-w-0 gap-3 rounded-xl border bg-muted/30 p-4">
+          <div role="status">
+            <dl className="grid min-w-0 grid-cols-2 gap-4 tabular-nums md:grid-cols-4">
+              {stats.map((s) => (
+                <div
+                  key={s.label}
+                  className="row-span-3 grid min-w-0 grid-rows-subgrid gap-1"
+                >
+                  <dt className="self-end text-muted-foreground">{s.label}</dt>
+                  <dd className="text-xl font-semibold sm:text-2xl">
+                    <bdi dir="ltr">{s.kg}</bdi>
+                  </dd>
+                  <dd className="text-muted-foreground">
+                    <bdi dir="ltr">{s.lb}</bdi>
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+          <ToolCopyButton
+            key={checklist}
+            value={checklist}
+            copyLabel={m.copy}
+            copiedLabel={m.copied}
+            failedLabel={m.failed}
+            variant="default"
+            className="justify-self-start"
+          />
+        </section>
+      )}
     </fieldset>
   )
 }

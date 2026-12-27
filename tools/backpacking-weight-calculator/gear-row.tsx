@@ -29,16 +29,25 @@ export function GearRow({
   remove: (() => void) | undefined
 }) {
   const label = m.item + " " + index
+  const missing =
+    error === "weightError"
+      ? !row.weight.trim()
+      : error === "quantityError" && !row.quantity.trim()
   function amount(k: "quantity" | "weight") {
     const problem = error === k + "Error"
     return (
       <Input
-        className={control}
+        className={
+          problem && missing
+            ? control + " border-dashed border-foreground/50 bg-muted/50"
+            : control
+        }
         dir="ltr"
         inputMode={k === "quantity" ? "numeric" : "decimal"}
         aria-label={k === "quantity" ? m.quantity : m.each}
-        aria-invalid={problem}
-        aria-describedby={problem ? prefix + "error" : undefined}
+        aria-required={problem && missing}
+        aria-invalid={problem && !missing}
+        aria-describedby={problem && !missing ? prefix + "error" : undefined}
         value={row[k]}
         onFocus={(e) => e.currentTarget.select()}
         onChange={(e) => edit({ [k]: e.target.value })}
@@ -114,7 +123,7 @@ export function GearRow({
       >
         <Trash2 />
       </Button>
-      {error && (
+      {error && !missing && (
         <p
           role="alert"
           id={prefix + "error"}
