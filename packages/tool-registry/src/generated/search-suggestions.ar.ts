@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "محوّل علامات Audacity",
+    slug: "audacity-label-converter",
+  },
+  {
+    category: "audio",
     name: "محوّل صيغ الصوت",
     slug: "audio-converter",
   },

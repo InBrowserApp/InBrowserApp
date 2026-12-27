@@ -101,6 +101,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "astrophotography-exposure-calculator": () =>
     import("@tool/astrophotography-exposure-calculator/page"),
   "attendance-calculator": () => import("@tool/attendance-calculator/page"),
+  "audacity-label-converter": () =>
+    import("@tool/audacity-label-converter/page"),
   "audio-converter": () => import("@tool/audio-converter/page"),
   "audio-equalizer": () => import("@tool/audio-equalizer/page"),
   "audio-fade-in-out": () => import("@tool/audio-fade-in-out/page"),

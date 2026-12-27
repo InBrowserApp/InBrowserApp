@@ -9687,6 +9687,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "audacity-label-converter",
+    category: "audio",
+    secondaryCategories: ["text"],
+    icon: "bookmark",
+    tags: [
+      "Audacity labels",
+      "label track",
+      "Audacity to timestamps",
+      "YouTube chapters",
+      "timestamp to Audacity",
+      "region labels",
+      "audio markers",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل علامات Audacity",
+        description:
+          "حوّل علامات TXT من Audacity إلى طوابع زمنية أو قوائم الفصول إلى علامات Audacity. احتفظ بأوقات المناطق والكسور أو انسخ بدايات الفصول بالثواني الكاملة.",
+      },
+      de: {
+        name: "Audacity-Textmarken-Konverter",
+        description:
+          "Audacity-TXT-Textmarken in Zeitstempel oder Kapitellisten in Audacity-Textmarken umwandeln. Bereichszeiten und Nachkommastellen erhalten oder Kapitelanfänge in ganzen Sekunden kopieren.",
+      },
+      en: {
+        name: "Audacity Label Converter",
+        description:
+          "Convert Audacity TXT labels to timestamps or turn chapter lists into Audacity labels. Keep region times and fractions or copy whole-second chapter starts.",
+      },
+      es: {
+        name: "Conversor de etiquetas de Audacity",
+        description:
+          "Convierte etiquetas TXT de Audacity en marcas de tiempo o listas de capítulos en etiquetas. Conserva los intervalos y las fracciones o copia los inicios en segundos enteros.",
+      },
+      fr: {
+        name: "Convertisseur de marqueurs Audacity",
+        description:
+          "Convertissez les marqueurs TXT d’Audacity en horodatages ou les listes de chapitres en marqueurs Audacity. Conservez les plages et les fractions de seconde ou copiez les débuts en secondes entières.",
+      },
+      he: {
+        name: "ממיר תוויות Audacity",
+        description:
+          "המרת תוויות TXT של Audacity לחותמות זמן או רשימות פרקים לתוויות Audacity. אפשר לשמור זמני אזורים ושברי שנייה או להעתיק התחלות פרקים בשניות שלמות.",
+      },
+      hi: {
+        name: "Audacity लेबल कन्वर्टर",
+        description:
+          "Audacity के TXT लेबल को टाइमस्टैम्प या चैप्टर सूची को Audacity लेबल में बदलें। क्षेत्र का समय और सेकंड के अंश रखें या चैप्टर की शुरुआत पूरे सेकंड में कॉपी करें।",
+      },
+      id: {
+        name: "Konverter Label Audacity",
+        description:
+          "Ubah label TXT Audacity menjadi stempel waktu atau daftar bab menjadi label Audacity. Pertahankan waktu rentang dan pecahan atau salin awal bab dalam detik bulat.",
+      },
+      it: {
+        name: "Convertitore di etichette Audacity",
+        description:
+          "Converti le etichette TXT di Audacity in timestamp o gli elenchi di capitoli in etichette. Conserva gli intervalli e le frazioni oppure copia gli inizi in secondi interi.",
+      },
+      ja: {
+        name: "Audacity ラベル変換",
+        description:
+          "Audacity の TXT ラベルをタイムスタンプに、チャプター一覧を Audacity ラベルに変換します。範囲の時刻と小数を保持するか、秒単位の開始時刻をコピーできます。",
+      },
+      ko: {
+        name: "Audacity 레이블 변환기",
+        description:
+          "Audacity TXT 레이블을 타임스탬프로 바꾸거나 챕터 목록을 Audacity 레이블로 변환합니다. 구간 시간과 소수를 유지하거나 초 단위 시작점을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Label Audacity",
+        description:
+          "Tukar label TXT Audacity kepada cap masa atau senarai bab kepada label Audacity. Kekalkan masa rantau dan pecahan atau salin permulaan bab dalam saat penuh.",
+      },
+      nl: {
+        name: "Audacity-labelconverter",
+        description:
+          "Zet Audacity-TXT-labels om naar tijdstempels of hoofdstuklijsten naar Audacity-labels. Behoud bereikstijden en fracties of kopieer hoofdstukbeginnen in hele seconden.",
+      },
+      no: {
+        name: "Audacity-kommentarkonverterer",
+        description:
+          "Konverter TXT-kommentarer fra Audacity til tidsstempler eller kapittellister til Audacity-kommentarer. Behold områdetider og brøkdeler, eller kopier kapittelstarter i hele sekunder.",
+      },
+      pl: {
+        name: "Konwerter etykiet Audacity",
+        description:
+          "Konwertuj etykiety TXT Audacity na znaczniki czasu lub listy rozdziałów na etykiety Audacity. Zachowaj czasy obszarów i ułamki sekund albo kopiuj początki rozdziałów w pełnych sekundach.",
+      },
+      pt: {
+        name: "Conversor de rótulos do Audacity",
+        description:
+          "Converta rótulos TXT do Audacity em marcações de tempo ou listas de capítulos em rótulos. Preserve os intervalos e as frações ou copie os inícios em segundos inteiros.",
+      },
+      ru: {
+        name: "Конвертер меток Audacity",
+        description:
+          "Преобразуйте метки TXT из Audacity в отметки времени или списки глав в метки Audacity. Сохраняйте время областей и доли секунды или копируйте начала глав в целых секундах.",
+      },
+      sv: {
+        name: "Audacity-etikettkonverterare",
+        description:
+          "Konvertera Audacitys TXT-etiketter till tidsstämplar eller kapitellistor till Audacity-etiketter. Behåll intervall och bråkdelar eller kopiera kapitelstarter i hela sekunder.",
+      },
+      th: {
+        name: "ตัวแปลงป้ายกำกับ Audacity",
+        description:
+          "แปลงป้ายกำกับ TXT ของ Audacity เป็นเวลาหรือแปลงรายการบทเป็นป้ายกำกับ Audacity เก็บเวลาช่วงและเศษวินาที หรือคัดลอกจุดเริ่มบทเป็นวินาทีเต็ม",
+      },
+      tr: {
+        name: "Audacity Etiket Dönüştürücü",
+        description:
+          "Audacity TXT etiketlerini zaman damgalarına veya bölüm listelerini Audacity etiketlerine dönüştürün. Bölge zamanlarını ve saniye kesirlerini koruyun ya da bölüm başlangıçlarını tam saniye olarak kopyalayın.",
+      },
+      vi: {
+        name: "Bộ chuyển đổi nhãn Audacity",
+        description:
+          "Chuyển nhãn TXT của Audacity thành dấu thời gian hoặc danh sách chương thành nhãn Audacity. Giữ thời gian vùng và phần thập phân hoặc sao chép điểm bắt đầu theo giây nguyên.",
+      },
+      "zh-CN": {
+        name: "Audacity 标签转换器",
+        description:
+          "将 Audacity TXT 标签转换为时间戳，或将章节列表转换为 Audacity 标签。保留区域时间和小数，或复制整秒章节起点。",
+      },
+      "zh-TW": {
+        name: "Audacity 標籤轉換器",
+        description:
+          "將 Audacity TXT 標籤轉為時間戳記，或將章節清單轉為 Audacity 標籤。保留區域時間與小數，或複製整秒章節起點。",
+      },
+    },
+    relatedGroups: ["podcast-publishing"],
+    relatedTools: [
+      "podcast-chapter-generator",
+      "audio-trimmer-merger",
+      "timecode-calculator",
+      "subtitle-converter",
+    ],
+  },
+  {
     slug: "audio-converter",
     category: "audio",
     icon: "arrow-left-right",
@@ -218475,6 +218614,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "final-grade-calculator",
       "percentage-calculator",
       "gpa-calculator",
+    ],
+  },
+  "audacity-label-converter": {
+    slug: "audacity-label-converter",
+    category: "audio",
+    secondaryCategories: ["text"],
+    icon: "bookmark",
+    tags: [
+      "Audacity labels",
+      "label track",
+      "Audacity to timestamps",
+      "YouTube chapters",
+      "timestamp to Audacity",
+      "region labels",
+      "audio markers",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل علامات Audacity",
+        description:
+          "حوّل علامات TXT من Audacity إلى طوابع زمنية أو قوائم الفصول إلى علامات Audacity. احتفظ بأوقات المناطق والكسور أو انسخ بدايات الفصول بالثواني الكاملة.",
+      },
+      de: {
+        name: "Audacity-Textmarken-Konverter",
+        description:
+          "Audacity-TXT-Textmarken in Zeitstempel oder Kapitellisten in Audacity-Textmarken umwandeln. Bereichszeiten und Nachkommastellen erhalten oder Kapitelanfänge in ganzen Sekunden kopieren.",
+      },
+      en: {
+        name: "Audacity Label Converter",
+        description:
+          "Convert Audacity TXT labels to timestamps or turn chapter lists into Audacity labels. Keep region times and fractions or copy whole-second chapter starts.",
+      },
+      es: {
+        name: "Conversor de etiquetas de Audacity",
+        description:
+          "Convierte etiquetas TXT de Audacity en marcas de tiempo o listas de capítulos en etiquetas. Conserva los intervalos y las fracciones o copia los inicios en segundos enteros.",
+      },
+      fr: {
+        name: "Convertisseur de marqueurs Audacity",
+        description:
+          "Convertissez les marqueurs TXT d’Audacity en horodatages ou les listes de chapitres en marqueurs Audacity. Conservez les plages et les fractions de seconde ou copiez les débuts en secondes entières.",
+      },
+      he: {
+        name: "ממיר תוויות Audacity",
+        description:
+          "המרת תוויות TXT של Audacity לחותמות זמן או רשימות פרקים לתוויות Audacity. אפשר לשמור זמני אזורים ושברי שנייה או להעתיק התחלות פרקים בשניות שלמות.",
+      },
+      hi: {
+        name: "Audacity लेबल कन्वर्टर",
+        description:
+          "Audacity के TXT लेबल को टाइमस्टैम्प या चैप्टर सूची को Audacity लेबल में बदलें। क्षेत्र का समय और सेकंड के अंश रखें या चैप्टर की शुरुआत पूरे सेकंड में कॉपी करें।",
+      },
+      id: {
+        name: "Konverter Label Audacity",
+        description:
+          "Ubah label TXT Audacity menjadi stempel waktu atau daftar bab menjadi label Audacity. Pertahankan waktu rentang dan pecahan atau salin awal bab dalam detik bulat.",
+      },
+      it: {
+        name: "Convertitore di etichette Audacity",
+        description:
+          "Converti le etichette TXT di Audacity in timestamp o gli elenchi di capitoli in etichette. Conserva gli intervalli e le frazioni oppure copia gli inizi in secondi interi.",
+      },
+      ja: {
+        name: "Audacity ラベル変換",
+        description:
+          "Audacity の TXT ラベルをタイムスタンプに、チャプター一覧を Audacity ラベルに変換します。範囲の時刻と小数を保持するか、秒単位の開始時刻をコピーできます。",
+      },
+      ko: {
+        name: "Audacity 레이블 변환기",
+        description:
+          "Audacity TXT 레이블을 타임스탬프로 바꾸거나 챕터 목록을 Audacity 레이블로 변환합니다. 구간 시간과 소수를 유지하거나 초 단위 시작점을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Label Audacity",
+        description:
+          "Tukar label TXT Audacity kepada cap masa atau senarai bab kepada label Audacity. Kekalkan masa rantau dan pecahan atau salin permulaan bab dalam saat penuh.",
+      },
+      nl: {
+        name: "Audacity-labelconverter",
+        description:
+          "Zet Audacity-TXT-labels om naar tijdstempels of hoofdstuklijsten naar Audacity-labels. Behoud bereikstijden en fracties of kopieer hoofdstukbeginnen in hele seconden.",
+      },
+      no: {
+        name: "Audacity-kommentarkonverterer",
+        description:
+          "Konverter TXT-kommentarer fra Audacity til tidsstempler eller kapittellister til Audacity-kommentarer. Behold områdetider og brøkdeler, eller kopier kapittelstarter i hele sekunder.",
+      },
+      pl: {
+        name: "Konwerter etykiet Audacity",
+        description:
+          "Konwertuj etykiety TXT Audacity na znaczniki czasu lub listy rozdziałów na etykiety Audacity. Zachowaj czasy obszarów i ułamki sekund albo kopiuj początki rozdziałów w pełnych sekundach.",
+      },
+      pt: {
+        name: "Conversor de rótulos do Audacity",
+        description:
+          "Converta rótulos TXT do Audacity em marcações de tempo ou listas de capítulos em rótulos. Preserve os intervalos e as frações ou copie os inícios em segundos inteiros.",
+      },
+      ru: {
+        name: "Конвертер меток Audacity",
+        description:
+          "Преобразуйте метки TXT из Audacity в отметки времени или списки глав в метки Audacity. Сохраняйте время областей и доли секунды или копируйте начала глав в целых секундах.",
+      },
+      sv: {
+        name: "Audacity-etikettkonverterare",
+        description:
+          "Konvertera Audacitys TXT-etiketter till tidsstämplar eller kapitellistor till Audacity-etiketter. Behåll intervall och bråkdelar eller kopiera kapitelstarter i hela sekunder.",
+      },
+      th: {
+        name: "ตัวแปลงป้ายกำกับ Audacity",
+        description:
+          "แปลงป้ายกำกับ TXT ของ Audacity เป็นเวลาหรือแปลงรายการบทเป็นป้ายกำกับ Audacity เก็บเวลาช่วงและเศษวินาที หรือคัดลอกจุดเริ่มบทเป็นวินาทีเต็ม",
+      },
+      tr: {
+        name: "Audacity Etiket Dönüştürücü",
+        description:
+          "Audacity TXT etiketlerini zaman damgalarına veya bölüm listelerini Audacity etiketlerine dönüştürün. Bölge zamanlarını ve saniye kesirlerini koruyun ya da bölüm başlangıçlarını tam saniye olarak kopyalayın.",
+      },
+      vi: {
+        name: "Bộ chuyển đổi nhãn Audacity",
+        description:
+          "Chuyển nhãn TXT của Audacity thành dấu thời gian hoặc danh sách chương thành nhãn Audacity. Giữ thời gian vùng và phần thập phân hoặc sao chép điểm bắt đầu theo giây nguyên.",
+      },
+      "zh-CN": {
+        name: "Audacity 标签转换器",
+        description:
+          "将 Audacity TXT 标签转换为时间戳，或将章节列表转换为 Audacity 标签。保留区域时间和小数，或复制整秒章节起点。",
+      },
+      "zh-TW": {
+        name: "Audacity 標籤轉換器",
+        description:
+          "將 Audacity TXT 標籤轉為時間戳記，或將章節清單轉為 Audacity 標籤。保留區域時間與小數，或複製整秒章節起點。",
+      },
+    },
+    relatedGroups: ["podcast-publishing"],
+    relatedTools: [
+      "podcast-chapter-generator",
+      "audio-trimmer-merger",
+      "timecode-calculator",
+      "subtitle-converter",
     ],
   },
   "audio-converter": {

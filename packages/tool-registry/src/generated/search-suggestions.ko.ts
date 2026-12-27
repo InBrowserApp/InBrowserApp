@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Audacity 레이블 변환기",
+    slug: "audacity-label-converter",
+  },
+  {
+    category: "audio",
     name: "오디오 변환기",
     slug: "audio-converter",
   },

@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Bộ chuyển đổi nhãn Audacity",
+    slug: "audacity-label-converter",
+  },
+  {
+    category: "audio",
     name: "Trình chuyển đổi âm thanh",
     slug: "audio-converter",
   },
