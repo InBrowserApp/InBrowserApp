@@ -25,5 +25,8 @@
   "sampleTime": "5 min",
   "sampleIngredients": "3 cucchiai di olio d’oliva\n1 cucchiaio di succo di limone\n1 cucchiaino di senape di Digione\n1 pizzico di sale",
   "sampleSteps": "1. Sbatti il succo di limone, la senape e il sale in una ciotolina.\n\n2. Versa lentamente l’olio continuando a mescolare. Condisci l’insalata poco prima di servire.",
-  "overflow": "Accorcia la ricetta affinché occupi al massimo 60 schede."
+  "overflow": "Accorcia la ricetta affinché occupi al massimo 60 schede.",
+  "undo": "Annulla",
+  "zoomIn": "Ingrandisci",
+  "zoomOut": "Riduci"
 }

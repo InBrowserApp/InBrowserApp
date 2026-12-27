@@ -25,5 +25,8 @@
   "sampleTime": "5 phút",
   "sampleIngredients": "3 muỗng canh dầu ô liu\n1 muỗng canh nước cốt chanh\n1 muỗng cà phê mù tạt Dijon\n1 nhúm muối",
   "sampleSteps": "1. Đánh đều nước cốt chanh, mù tạt và muối trong bát nhỏ.\n\n2. Vừa đánh vừa rót dầu từ từ. Trộn với salad ngay trước khi dùng.",
-  "overflow": "Rút ngắn công thức để vừa tối đa 60 thẻ."
+  "overflow": "Rút ngắn công thức để vừa tối đa 60 thẻ.",
+  "undo": "Hoàn tác",
+  "zoomIn": "Phóng to",
+  "zoomOut": "Thu nhỏ"
 }

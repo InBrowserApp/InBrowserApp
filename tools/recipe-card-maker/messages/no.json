@@ -25,5 +25,8 @@
   "sampleTime": "5 min",
   "sampleIngredients": "3 ss olivenolje\n1 ss sitronsaft\n1 ts dijonsennep\n1 klype salt",
   "sampleSteps": "1. Visp sammen sitronsaft, sennep og salt i en liten bolle.\n\n2. Hell sakte i oljen mens du visper. Bland med salaten rett før servering.",
-  "overflow": "Kort ned oppskriften slik at den får plass på høyst 60 kort."
+  "overflow": "Kort ned oppskriften slik at den får plass på høyst 60 kort.",
+  "undo": "Angre",
+  "zoomIn": "Zoom inn",
+  "zoomOut": "Zoom ut"
 }

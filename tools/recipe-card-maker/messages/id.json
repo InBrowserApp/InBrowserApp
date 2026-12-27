@@ -25,5 +25,8 @@
   "sampleTime": "5 menit",
   "sampleIngredients": "3 sendok makan minyak zaitun\n1 sendok makan air lemon\n1 sendok teh mustard Dijon\n1 sejumput garam",
   "sampleSteps": "1. Kocok air lemon, mustard, dan garam dalam mangkuk kecil.\n\n2. Tuang minyak perlahan sambil terus dikocok. Campurkan dengan salad sesaat sebelum disajikan.",
-  "overflow": "Persingkat resep agar muat dalam maksimal 60 kartu."
+  "overflow": "Persingkat resep agar muat dalam maksimal 60 kartu.",
+  "undo": "Urungkan",
+  "zoomIn": "Perbesar",
+  "zoomOut": "Perkecil"
 }

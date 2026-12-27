@@ -28,7 +28,13 @@ test("recognizes both column limits, continuation boundaries and excessively wid
     ctx as CanvasRenderingContext2D
   )
   const make = (patch: Partial<typeof blank>, small = false) =>
-    layout({ ...blank, ...patch }, small, "en", "Servings", "Time")
+    layout(
+      { ...blank, ...patch },
+      small ? "small" : "large",
+      "en",
+      "Servings",
+      "Time"
+    )
   expect(make({}).count).toBe(1)
   expect(make({ ingredients: "x\n".repeat(12) }).count).toBe(1)
   expect(make({ ingredients: "x\n".repeat(13) }).count).toBe(2)
@@ -36,4 +42,19 @@ test("recognizes both column limits, continuation boundaries and excessively wid
   expect(make({ time: "1".repeat(45) }).error).toBe("long")
   expect(make({ steps: "x".repeat(10001) }).error).toBe("limit")
   expect(make({ ingredients: "a\n".repeat(481) }, true).error).toBe("overflow")
+})
+
+test("keeps fractional quantities together at line and card boundaries", () => {
+  for (const amount of ["1/2", "1 1/2", "2 ½", "١⁄٢", "1 / 4"]) {
+    const lines = wrap(
+      "Cook.\n".repeat(11) +
+        "Mix gently until smooth and then carefully add " +
+        amount +
+        " tsp of salt.",
+      "en",
+      (s) => s.length <= 49
+    )
+    expect(lines?.[11]).toBe("Mix gently until smooth and then carefully add")
+    expect(lines?.[12]).toBe(amount + " tsp of salt.")
+  }
 })

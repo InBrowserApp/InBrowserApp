@@ -7,6 +7,37 @@ export const blank = {
 }
 export type Recipe = typeof blank
 
+export const cards = {
+  large: {
+    width: 576,
+    height: 384,
+    rows: 12,
+    perSheet: 2,
+    top: 111,
+    titleSize: 23,
+  },
+  small: {
+    width: 480,
+    height: 288,
+    rows: 8,
+    perSheet: 3,
+    top: 100,
+    titleSize: 20,
+  },
+}
+
+// Segmenters split at the slash in 1/2. Keep fractions, including mixed
+// numbers, together so a continuation never starts with the denominator.
+function* pieces(text: string, words: Intl.Segmenter) {
+  const parts = text.split(
+    /((?:\p{Nd}{1,4} )?\p{Nd}{1,4} *[/⁄／] *\p{Nd}{1,4}|\p{Nd}{1,4} ?[¼½¾⅐-⅞])/u
+  )
+  for (const [i, part] of parts.entries()) {
+    if (i % 2) yield part
+    else for (const word of words.segment(part)) yield word.segment
+  }
+}
+
 // Measure complete lines so kerning and complex-script shaping are included.
 // Only split inside a word when the word itself cannot fit the column.
 export function wrap(
@@ -19,8 +50,9 @@ export function wrap(
   const lines: string[] = []
   for (const paragraph of text.trim().split(/\r\n?|\n/)) {
     let line = ""
-    for (const { segment } of words.segment(
-      paragraph.trim().replace(/\s+/g, " ")
+    for (const segment of pieces(
+      paragraph.trim().replace(/\s+/g, " "),
+      words
     )) {
       if (fits(line + segment)) {
         line += segment
@@ -47,7 +79,7 @@ export function wrap(
 
 export function layout(
   input: Recipe,
-  small: boolean,
+  size: keyof typeof cards,
   lang: string,
   serves: string,
   time: string
@@ -55,9 +87,7 @@ export function layout(
   const { ingredients, steps } = input
   if (ingredients.length + steps.length > 10000)
     return { error: "limit" } as const
-  const width = small ? 480 : 576
-  const height = small ? 288 : 384
-  const rows = small ? 8 : 12
+  const { width, height, rows, top, titleSize } = cards[size]
   const split = Math.round(width * 0.4)
   const ctx = document.createElement("canvas").getContext("2d")!
   const sizes = { name: 0, serves: 0, time: 0 }
@@ -69,7 +99,7 @@ export function layout(
       : (key === "serves" ? serves : time) + "   " + input[key]
     ctx.font = (title ? "bold " : "") + "100px Arial, sans-serif"
     sizes[key] = Math.min(
-      title ? (small ? 20 : 23) : 14,
+      title ? titleSize : 14,
       (available * 96) / ctx.measureText(text).width
     )
     if (sizes[key] < 13) return { error: "long", field: key } as const
@@ -82,5 +112,5 @@ export function layout(
   if (!left || !right || Math.max(left.length, right.length) > rows * 60)
     return { error: "overflow" } as const
   const count = Math.ceil(Math.max(left.length, right.length) / rows)
-  return { width, height, rows, split, sizes, left, right, count }
+  return { width, height, rows, top, split, sizes, left, right, count }
 }

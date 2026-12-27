@@ -25,5 +25,8 @@
   "sampleTime": "5 dk",
   "sampleIngredients": "3 yemek kaşığı zeytinyağı\n1 yemek kaşığı limon suyu\n1 çay kaşığı Dijon hardalı\n1 tutam tuz",
   "sampleSteps": "1. Limon suyu, hardal ve tuzu küçük bir kâsede çırpın.\n\n2. Çırpmaya devam ederek yağı yavaşça ekleyin. Servisten hemen önce salatayla karıştırın.",
-  "overflow": "Tarifi en fazla 60 karta sığacak şekilde kısaltın."
+  "overflow": "Tarifi en fazla 60 karta sığacak şekilde kısaltın.",
+  "undo": "Geri al",
+  "zoomIn": "Yakınlaştır",
+  "zoomOut": "Uzaklaştır"
 }

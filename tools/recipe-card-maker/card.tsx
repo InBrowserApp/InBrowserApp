@@ -19,9 +19,9 @@ export function Card({
   const rtl = lang === "ar" || lang === "he"
 
   if (!result || result.error) return
-  const { width, height, rows, split, sizes, left, right } = result
+  const { width, height, rows, top, split, sizes, left, right } = result
   const x = (start: number) => (rtl ? width - start : start)
-  const top = rows === 8 ? 100 : 111
+
   function column(label: string, lines: string[], start: number, end: number) {
     return (
       <g>

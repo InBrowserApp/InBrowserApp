@@ -25,5 +25,8 @@
   "sampleTime": "5 min",
   "sampleIngredients": "3 colheres de sopa de azeite\n1 colher de sopa de suco de limão\n1 colher de chá de mostarda Dijon\n1 pitada de sal",
   "sampleSteps": "1. Misture o suco de limão, a mostarda e o sal em uma tigela pequena.\n\n2. Adicione o azeite lentamente, mexendo sempre. Misture à salada pouco antes de servir.",
-  "overflow": "Encurte a receita para caber em até 60 cartões."
+  "overflow": "Encurte a receita para caber em até 60 cartões.",
+  "undo": "Desfazer",
+  "zoomIn": "Ampliar",
+  "zoomOut": "Reduzir"
 }

@@ -25,5 +25,8 @@
   "sampleTime": "5 min",
   "sampleIngredients": "3 cucharadas de aceite de oliva\n1 cucharada de zumo de limón\n1 cucharadita de mostaza de Dijon\n1 pizca de sal",
   "sampleSteps": "1. Bate el zumo de limón, la mostaza y la sal en un bol pequeño.\n\n2. Añade el aceite lentamente sin dejar de batir. Mezcla con la ensalada justo antes de servir.",
-  "overflow": "Acorta la receta para que quepa en 60 tarjetas como máximo."
+  "overflow": "Acorta la receta para que quepa en 60 tarjetas como máximo.",
+  "undo": "Deshacer",
+  "zoomIn": "Acercar",
+  "zoomOut": "Alejar"
 }

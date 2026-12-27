@@ -25,5 +25,8 @@
   "sampleTime": "5 min",
   "sampleIngredients": "3 c. à soupe d’huile d’olive\n1 c. à soupe de jus de citron\n1 c. à café de moutarde de Dijon\n1 pincée de sel",
   "sampleSteps": "1. Fouettez le jus de citron, la moutarde et le sel dans un petit bol.\n\n2. Versez lentement l’huile en fouettant. Mélangez à la salade juste avant de servir.",
-  "overflow": "Raccourcissez la recette pour qu’elle tienne sur 60 fiches au maximum."
+  "overflow": "Raccourcissez la recette pour qu’elle tienne sur 60 fiches au maximum.",
+  "undo": "Annuler",
+  "zoomIn": "Zoom avant",
+  "zoomOut": "Zoom arrière"
 }

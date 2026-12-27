@@ -8,9 +8,12 @@ import {
   ChevronLeft,
   ChevronRight,
   Eraser,
+  Undo2,
+  ZoomIn,
+  ZoomOut,
   Printer,
 } from "@workspace/ui/icons"
-import { blank, layout, type Recipe } from "./core/layout"
+import { blank, cards, layout, type Recipe } from "./core/layout"
 import type english from "./messages/en.json"
 import { Card } from "./card"
 import "./card.css"
@@ -28,22 +31,36 @@ export default function RecipeCardMaker({
 }) {
   const id = useId()
   const [input, setInput] = useState(blank)
-  const [small, setSmall] = useState(false)
+  const [size, setSize] = useState<keyof typeof cards>("large")
+  const [restore, setRestore] = useState<Recipe>()
+  const [zoom, setZoom] = useState(false)
   const [paper, setPaper] = useState("a4")
   const [page, setPage] = useState(0)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
+  const recipe = useMemo(
+    () => ({
+      ...input,
+      name: input.name.trim(),
+      serves: input.serves.trim(),
+      time: input.time.trim(),
+    }),
+    [input]
+  )
   const result = useMemo(
-    () => (ready ? layout(input, small, lang, m.serves, m.time) : undefined),
-    [input, small, lang, m, ready]
+    () => (ready ? layout(recipe, size, lang, m.serves, m.time) : undefined),
+    [recipe, size, lang, m, ready]
   )
   const error = result?.error
   const empty = Object.values(input).every((v) => !v.trim())
-  const perSheet = small ? 3 : 2
+  const { perSheet } = cards[size]
   const total = result?.count ?? 1
+  const printCount = empty ? perSheet : total
   const index = Math.min(page, total - 1)
   function card(i: number) {
-    return <Card input={input} lang={lang} m={m} i={i} result={result} />
+    return (
+      <Card key={i} input={recipe} lang={lang} m={m} i={i} result={result} />
+    )
   }
   function field(k: keyof Recipe) {
     const bad =
@@ -56,7 +73,10 @@ export default function RecipeCardMaker({
       "aria-describedby": bad ? id : undefined,
       onChange: (
         e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
-      ) => setInput({ ...input, [k]: e.target.value }),
+      ) => {
+        setRestore(undefined)
+        setInput({ ...input, [k]: e.target.value })
+      },
     }
     return (
       <label className="grid min-w-0 gap-1.5 text-sm font-medium">
@@ -81,12 +101,27 @@ export default function RecipeCardMaker({
       <div className="grid min-w-0 gap-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="font-medium">{m.editor}</h2>
+          {restore && (
+            <Button
+              className={button}
+              size="sm"
+              variant="outline"
+              onClick={() => {
+                setInput(restore)
+                setRestore(undefined)
+              }}
+            >
+              <Undo2 />
+              {m.undo}
+            </Button>
+          )}
           <Button
             variant="ghost"
             size="sm"
             className={button}
             onClick={() => {
               setPage(0)
+              setRestore(empty ? undefined : input)
               setInput(
                 empty
                   ? {
@@ -113,16 +148,16 @@ export default function RecipeCardMaker({
         {field("steps")}
         <p className="text-sm text-muted-foreground">{m.hint}</p>
       </div>
-      <div className="grid min-w-0 gap-3">
+      <div className="@container grid min-w-0 gap-3">
         <div className="grid grid-cols-2 items-end gap-3">
           <label className="grid min-w-0 gap-1.5 text-sm font-medium">
             {m.size}
             <select
               className={select}
-              value={small ? "small" : "large"}
+              value={size}
               onChange={(e) => {
                 setPage(0)
-                setSmall(e.target.value === "small")
+                setSize(e.target.value === "small" ? "small" : "large")
               }}
             >
               <option value="large">{m.large}</option>
@@ -155,6 +190,15 @@ export default function RecipeCardMaker({
                       .replace("{index}", String(index + 1))
                       .replace("{total}", String(total))}
               </p>
+              <Button
+                variant="outline"
+                size="icon"
+                className="ms-auto @min-[40rem]:hidden"
+                aria-label={zoom ? m.zoomOut : m.zoomIn}
+                onClick={() => setZoom(!zoom)}
+              >
+                {zoom ? <ZoomOut /> : <ZoomIn />}
+              </Button>
               {total > 1 && (
                 <div className="flex gap-1">
                   <Button
@@ -178,7 +222,11 @@ export default function RecipeCardMaker({
                 </div>
               )}
             </div>
-            <div className="rounded-lg border bg-muted p-3">{card(index)}</div>
+            <div className="overflow-x-auto rounded-lg border bg-muted p-3">
+              <div className={zoom ? "@max-[40rem]:min-w-[38rem]" : undefined}>
+                {card(index)}
+              </div>
+            </div>
           </>
         )}
         <Button
@@ -198,22 +246,19 @@ export default function RecipeCardMaker({
             className="recipe-print"
             aria-hidden="true"
             data-paper={paper}
-            data-small={small}
+            data-small={size === "small"}
           >
-            {Array.from({ length: Math.ceil(total / perSheet) }, (_, p) => (
-              <div key={p} className="recipe-page">
-                {Array.from(
-                  {
-                    length: empty
-                      ? perSheet
-                      : Math.min(perSheet, total - p * perSheet),
-                  },
-                  (_, j) => (
-                    <div key={j}>{card(p * perSheet + j)}</div>
-                  )
-                )}
-              </div>
-            ))}
+            {Array.from(
+              { length: Math.ceil(printCount / perSheet) },
+              (_, p) => (
+                <div key={p} className="recipe-page">
+                  {Array.from(
+                    { length: Math.min(perSheet, printCount - p * perSheet) },
+                    (_, j) => card(p * perSheet + j)
+                  )}
+                </div>
+              )
+            )}
           </div>,
           document.body
         )}

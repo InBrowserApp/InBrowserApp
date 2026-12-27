@@ -25,5 +25,8 @@
   "sampleTime": "5 min",
   "sampleIngredients": "3 łyżki oliwy\n1 łyżka soku z cytryny\n1 łyżeczka musztardy Dijon\n1 szczypta soli",
   "sampleSteps": "1. W małej misce wymieszaj trzepaczką sok z cytryny, musztardę i sól.\n\n2. Powoli wlewaj oliwę, cały czas mieszając. Polej sałatkę tuż przed podaniem.",
-  "overflow": "Skróć przepis tak, aby zmieścił się na maksymalnie 60 kartach."
+  "overflow": "Skróć przepis tak, aby zmieścił się na maksymalnie 60 kartach.",
+  "undo": "Cofnij",
+  "zoomIn": "Powiększ",
+  "zoomOut": "Pomniejsz"
 }

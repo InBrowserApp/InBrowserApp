@@ -25,5 +25,8 @@
   "sampleTime": "5 min",
   "sampleIngredients": "3 msk olivolja\n1 msk citronsaft\n1 tsk dijonsenap\n1 nypa salt",
   "sampleSteps": "1. Vispa ihop citronsaft, senap och salt i en liten skål.\n\n2. Häll långsamt i oljan under vispning. Blanda med salladen strax före servering.",
-  "overflow": "Korta receptet så att det ryms på högst 60 kort."
+  "overflow": "Korta receptet så att det ryms på högst 60 kort.",
+  "undo": "Ångra",
+  "zoomIn": "Zooma in",
+  "zoomOut": "Zooma ut"
 }

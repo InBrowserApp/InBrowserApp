@@ -25,5 +25,8 @@
   "sampleTime": "5 min",
   "sampleIngredients": "3 eetlepels olijfolie\n1 eetlepel citroensap\n1 theelepel dijonmosterd\n1 snufje zout",
   "sampleSteps": "1. Klop het citroensap, de mosterd en het zout in een kleine kom.\n\n2. Giet al kloppend langzaam de olie erbij. Meng vlak voor het serveren door de salade.",
-  "overflow": "Maak het recept korter zodat het op maximaal 60 kaarten past."
+  "overflow": "Maak het recept korter zodat het op maximaal 60 kaarten past.",
+  "undo": "Ongedaan maken",
+  "zoomIn": "Inzoomen",
+  "zoomOut": "Uitzoomen"
 }

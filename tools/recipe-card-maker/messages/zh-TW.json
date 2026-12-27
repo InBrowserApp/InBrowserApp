@@ -25,5 +25,8 @@
   "sampleTime": "5 分鐘",
   "sampleIngredients": "3 大匙橄欖油\n1 大匙檸檬汁\n1 小匙第戎芥末\n1 小撮鹽",
   "sampleSteps": "1. 在小碗中攪拌檸檬汁、芥末和鹽。\n\n2. 邊攪拌邊慢慢倒入橄欖油。食用前拌入沙拉。",
-  "overflow": "請縮短食譜，使其不超過 60 張卡片。"
+  "overflow": "請縮短食譜，使其不超過 60 張卡片。",
+  "undo": "復原",
+  "zoomIn": "放大",
+  "zoomOut": "縮小"
 }

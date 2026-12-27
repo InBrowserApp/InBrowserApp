@@ -25,5 +25,8 @@
   "sampleTime": "5 Min.",
   "sampleIngredients": "3 EL Olivenöl\n1 EL Zitronensaft\n1 TL Dijon-Senf\n1 Prise Salz",
   "sampleSteps": "1. Zitronensaft, Senf und Salz in einer kleinen Schüssel verrühren.\n\n2. Das Öl unter Rühren langsam zugießen. Kurz vor dem Servieren mit dem Salat mischen.",
-  "overflow": "Das Rezept kürzen, damit es auf höchstens 60 Karten passt."
+  "overflow": "Das Rezept kürzen, damit es auf höchstens 60 Karten passt.",
+  "undo": "Rückgängig",
+  "zoomIn": "Vergrößern",
+  "zoomOut": "Verkleinern"
 }

@@ -25,5 +25,8 @@
   "sampleTime": "5 分钟",
   "sampleIngredients": "3 汤匙橄榄油\n1 汤匙柠檬汁\n1 茶匙第戎芥末\n1 小撮盐",
   "sampleSteps": "1. 在小碗中搅拌柠檬汁、芥末和盐。\n\n2. 边搅拌边慢慢倒入橄榄油。食用前拌入沙拉。",
-  "overflow": "请缩短食谱，使其不超过 60 张卡片。"
+  "overflow": "请缩短食谱，使其不超过 60 张卡片。",
+  "undo": "撤销",
+  "zoomIn": "放大",
+  "zoomOut": "缩小"
 }
