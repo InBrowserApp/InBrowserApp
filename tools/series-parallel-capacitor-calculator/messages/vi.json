@@ -1,0 +1,17 @@
+{
+  "inputs": "Tụ điện",
+  "example": "Thử ví dụ",
+  "clear": "Xóa hết",
+  "add": "Thêm tụ điện",
+  "remove": "Xóa",
+  "unit": "Đơn vị",
+  "positive": "Nhập điện dung dương.",
+  "range": "Giá trị này quá lớn hoặc quá nhỏ.",
+  "series": "Nối tiếp",
+  "parallel": "Song song",
+  "hint": "Nhập giá trị của từng tụ điện để xem cả hai kết quả.",
+  "limit": "Tối đa 20 tụ điện",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

@@ -5888,6 +5888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "serial-terminal",
   },
   {
+    category: "science",
+    name: "Seri ve Paralel Kondansatör Hesaplayıcı",
+    slug: "series-parallel-capacitor-calculator",
+  },
+  {
     category: "crypto",
     name: "SHA-1 Hash Metin veya Dosya",
     slug: "sha1-hash-text-or-file",

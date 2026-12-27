@@ -5888,6 +5888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "serial-terminal",
   },
   {
+    category: "science",
+    name: "커패시터 직렬 및 병렬 계산기",
+    slug: "series-parallel-capacitor-calculator",
+  },
+  {
     category: "crypto",
     name: "SHA-1 해시 텍스트 또는 파일",
     slug: "sha1-hash-text-or-file",

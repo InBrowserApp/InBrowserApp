@@ -5888,6 +5888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "serial-terminal",
   },
   {
+    category: "science",
+    name: "Máy tính tụ điện nối tiếp và song song",
+    slug: "series-parallel-capacitor-calculator",
+  },
+  {
     category: "crypto",
     name: "Hash SHA-1 văn bản hoặc tệp",
     slug: "sha1-hash-text-or-file",

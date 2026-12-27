@@ -5888,6 +5888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "serial-terminal",
   },
   {
+    category: "science",
+    name: "Rekenmachine voor condensatoren in serie en parallel",
+    slug: "series-parallel-capacitor-calculator",
+  },
+  {
     category: "crypto",
     name: "SHA-1-hash tekst of bestand",
     slug: "sha1-hash-text-or-file",

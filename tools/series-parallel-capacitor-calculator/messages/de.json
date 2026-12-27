@@ -1,0 +1,17 @@
+{
+  "inputs": "Kondensatoren",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "add": "Kondensator hinzufügen",
+  "remove": "Entfernen",
+  "unit": "Einheit",
+  "positive": "Gib eine positive Kapazität ein.",
+  "range": "Dieser Wert ist zu groß oder zu klein.",
+  "series": "In Reihe",
+  "parallel": "Parallel",
+  "hint": "Gib für jeden Kondensator einen Wert ein, um beide Ergebnisse zu sehen.",
+  "limit": "Bis zu 20 Kondensatoren",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

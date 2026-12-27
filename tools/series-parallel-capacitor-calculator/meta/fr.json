@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de condensateurs en série et en parallèle",
+  "description": "Calculez la capacité équivalente de condensateurs en série et en parallèle. Mélangez pF, nF, µF, mF et F dans une liste et comparez les deux résultats pendant la saisie."
+}

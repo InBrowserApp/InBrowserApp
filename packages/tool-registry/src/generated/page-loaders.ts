@@ -1504,6 +1504,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "secret-santa-generator": () => import("@tool/secret-santa-generator/page"),
   "sequence-calculator": () => import("@tool/sequence-calculator/page"),
   "serial-terminal": () => import("@tool/serial-terminal/page"),
+  "series-parallel-capacitor-calculator": () =>
+    import("@tool/series-parallel-capacitor-calculator/page"),
   "sha1-hash-text-or-file": () => import("@tool/sha1-hash-text-or-file/page"),
   "sha224-hash-text-or-file": () =>
     import("@tool/sha224-hash-text-or-file/page"),

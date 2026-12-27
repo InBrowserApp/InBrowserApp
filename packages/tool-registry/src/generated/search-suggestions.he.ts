@@ -5888,6 +5888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "serial-terminal",
   },
   {
+    category: "science",
+    name: "מחשבון קבלים בטור ובמקביל",
+    slug: "series-parallel-capacitor-calculator",
+  },
+  {
     category: "crypto",
     name: "האש SHA-1 טקסט או קובץ",
     slug: "sha1-hash-text-or-file",

@@ -1,0 +1,17 @@
+{
+  "inputs": "Kondensatorer",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "add": "Legg til kondensator",
+  "remove": "Fjern",
+  "unit": "Enhet",
+  "positive": "Skriv inn en positiv kapasitans.",
+  "range": "Verdien er for stor eller for liten.",
+  "series": "I serie",
+  "parallel": "I parallell",
+  "hint": "Skriv inn en verdi for hver kondensator for å se begge resultatene.",
+  "limit": "Opptil 20 kondensatorer",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

@@ -1184,6 +1184,7 @@
     "@tool/secret-santa-generator": "workspace:*",
     "@tool/sequence-calculator": "workspace:*",
     "@tool/serial-terminal": "workspace:*",
+    "@tool/series-parallel-capacitor-calculator": "workspace:*",
     "@tool/sha1-hash-text-or-file": "workspace:*",
     "@tool/sha224-hash-text-or-file": "workspace:*",
     "@tool/sha256-hash-text-or-file": "workspace:*",

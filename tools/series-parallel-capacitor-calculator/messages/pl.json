@@ -1,0 +1,17 @@
+{
+  "inputs": "Kondensatory",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "add": "Dodaj kondensator",
+  "remove": "Usuń",
+  "unit": "Jednostka",
+  "positive": "Wpisz dodatnią pojemność.",
+  "range": "Ta wartość jest za duża lub za mała.",
+  "series": "Szeregowo",
+  "parallel": "Równolegle",
+  "hint": "Wpisz wartość każdego kondensatora, aby zobaczyć oba wyniki.",
+  "limit": "Do 20 kondensatorów",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

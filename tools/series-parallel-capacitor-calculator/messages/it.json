@@ -1,0 +1,17 @@
+{
+  "inputs": "Condensatori",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "add": "Aggiungi condensatore",
+  "remove": "Rimuovi",
+  "unit": "Unità",
+  "positive": "Inserisci una capacità positiva.",
+  "range": "Questo valore è troppo grande o troppo piccolo.",
+  "series": "In serie",
+  "parallel": "In parallelo",
+  "hint": "Inserisci un valore per ogni condensatore per vedere entrambi i risultati.",
+  "limit": "Fino a 20 condensatori",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}
