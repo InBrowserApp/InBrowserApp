@@ -14,7 +14,7 @@ Prosenten beskriver gjengehøyden som står igjen etter boring, sammenlignet med
 - **M8 × 1,25** ved 75% gir omtrent 6,782 mm. Et bor på 6,8 mm gir omtrent 74%.
 - **1/4-20 UNC** ved 75% gir omtrent 0,2013 tomme. Et bor nr. 7 måler 0,2010 tomme.
 
-Å trekke én stigning fra nominell diameter er et raskt overslag for omtrent 77% gjengehøyde. Tabellen sammenligner nærliggende bor i trinn på 0,1 mm eller etter nummer, bokstav og tommebrøk. Et større hull gir mindre gjengehøyde og reduserer vanligvis dreiemomentet ved gjenging.
+Å trekke én stigning fra nominell diameter er et raskt overslag for omtrent 77% gjengehøyde. Tabellen sammenligner nærliggende bor i trinn på 0,05 / 0,1 / 0,25 mm eller etter nummer, bokstav og tommebrøk. Et større hull gir mindre gjengehøyde og reduserer vanligvis dreiemomentet ved gjenging.
 
 ## Kontroller gjengetappen og materialet
 

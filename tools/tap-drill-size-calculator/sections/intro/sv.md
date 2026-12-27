@@ -14,7 +14,7 @@ Procenttalet beskriver gänghöjden som återstår efter borrningen jämfört me
 - **M8 × 1,25** vid 75% ger cirka 6,782 mm. Ett borr på 6,8 mm ger cirka 74%.
 - **1/4-20 UNC** vid 75% ger cirka 0,2013 tum. Ett borr nr 7 mäter 0,2010 tum.
 
-Att dra av en stigning från nominell diameter ger en snabb uppskattning för cirka 77% gänghöjd. Tabellen jämför närliggande borrar i steg om 0,1 mm eller efter nummer, bokstav och tumbråk. Ett större hål lämnar mindre gänga och minskar oftast gängningsmomentet.
+Att dra av en stigning från nominell diameter ger en snabb uppskattning för cirka 77% gänghöjd. Tabellen jämför närliggande borrar i steg om 0,05 / 0,1 / 0,25 mm eller efter nummer, bokstav och tumbråk. Ett större hål lämnar mindre gänga och minskar oftast gängningsmomentet.
 
 ## Kontrollera gängtappen och materialet
 

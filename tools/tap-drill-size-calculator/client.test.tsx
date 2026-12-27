@@ -15,7 +15,18 @@ test("compares the calculated and available drill diameters", () => {
   expect(solve("metric", "M6 × 1").nearby[0]!.size).toBe(5)
   expect(
     solve("metric", "M3 × 0.5", "0.1").nearby.map((bit) => bit.size)
-  ).toEqual([2.9, 2.8, 2.7])
+  ).toEqual([2.95, 2.9, 2.85])
+})
+test("uses finer metric drills below 3 mm and quarter steps above 14 mm", () => {
+  const small = solve("metric", "M2.5 × 0.45")
+  expect(small.nearby[0]!.size).toBe(2.05)
+  expect(small.nearby[0]!.height).toBeCloseTo(76.98, 2)
+  expect(solve("metric", "M16 × 2").nearby.map((bit) => bit.size)).toEqual([
+    14, 13.9, 14.25,
+  ])
+  expect(solve("metric", "M20 × 2.5").nearby.map((bit) => bit.size)).toEqual([
+    17.5, 17.75, 17.25,
+  ])
 })
 test("distinguishes inch series and reduces fractional drill labels", () => {
   const unc = solve("UNC", "1/4-20")

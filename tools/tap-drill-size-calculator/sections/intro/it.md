@@ -14,7 +14,7 @@ La percentuale descrive l’altezza del filetto lasciata dalla foratura rispetto
 - **M8 × 1,25** al 75% dà circa 6,782 mm. Una punta da 6,8 mm dà circa il 74%.
 - **1/4-20 UNC** al 75% dà circa 0,2013 pollici. Una punta n. 7 misura 0,2010 pollici.
 
-Sottrarre un passo dal diametro nominale è una stima rapida per un’altezza del filetto di circa il 77%. La tabella confronta le punte vicine con incrementi di 0,1 mm oppure per numero, lettera e frazione di pollice. Un foro più grande lascia meno filetto e generalmente riduce la coppia di maschiatura.
+Sottrarre un passo dal diametro nominale è una stima rapida per un’altezza del filetto di circa il 77%. La tabella confronta le punte vicine con incrementi di 0,05 / 0,1 / 0,25 mm oppure per numero, lettera e frazione di pollice. Un foro più grande lascia meno filetto e generalmente riduce la coppia di maschiatura.
 
 ## Controllare il maschio e il materiale
 

@@ -88,6 +88,14 @@ const inchBits = [
   }).filter((bit) => bit.size !== 0.25), // E and 1/4 inch are identical.
 ]
 
+// Common metric drill increments change at 3 mm and 14 mm.
+// https://en.wikipedia.org/wiki/Drill_bit_sizes#Metric_drill_bit_sizes
+const metricBits = [
+  ...Array.from({ length: 40 }, (_, i) => (20 + i) / 20),
+  ...Array.from({ length: 110 }, (_, i) => (30 + i) / 10),
+  ...Array.from({ length: 40 }, (_, i) => (56 + i) / 4),
+].map((size) => ({ size, name: "" }))
+
 export function calculate(
   series: Series,
   name: string,
@@ -96,21 +104,16 @@ export function calculate(
 ) {
   const thread = threads[series].find((t) => t.name === name)!
   const parsed = parseDecimalText(
-    raw.trim().replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
+    raw.replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
     lang,
     { allowGrouping: false }
   )
   const target = parsed.kind === "valid" ? Number(parsed.value) : NaN
-  if (!(target > 0 && target <= 100)) return { thread, error: !!raw.trim() }
+  if (!(target > 0 && target <= 100))
+    return { thread, error: parsed.kind !== "empty" }
   const full = ((3 * Math.sqrt(3)) / 4) * thread.pitch
   const diameter = thread.major - (full * target) / 100
-  const bits =
-    series === "metric"
-      ? Array.from({ length: 7 }, (_, i) => ({
-          size: (Math.round(diameter * 10) + i - 3) / 10,
-          name: "",
-        }))
-      : inchBits
+  const bits = series === "metric" ? metricBits : inchBits
   const nearby = bits
     .map((bit) => ({
       ...bit,

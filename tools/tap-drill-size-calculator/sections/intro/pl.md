@@ -14,7 +14,7 @@ Procent opisuje wysokość gwintu pozostałą po wierceniu względem umownego pe
 - **M8 × 1,25** przy 75% daje około 6,782 mm. Wiertło 6,8 mm daje około 74%.
 - **1/4-20 UNC** przy 75% daje około 0,2013 cala. Wiertło #7 ma średnicę 0,2010 cala.
 
-Odjęcie jednego skoku od średnicy nominalnej daje szybki szacunek dla wysokości gwintu około 77%. Tabela porównuje pobliskie wiertła co 0,1 mm lub według numeru, litery i ułamka cala. Większy otwór pozostawia mniej gwintu i zwykle zmniejsza moment gwintowania.
+Odjęcie jednego skoku od średnicy nominalnej daje szybki szacunek dla wysokości gwintu około 77%. Tabela porównuje pobliskie wiertła co 0,05 / 0,1 / 0,25 mm lub według numeru, litery i ułamka cala. Większy otwór pozostawia mniej gwintu i zwykle zmniejsza moment gwintowania.
 
 ## Sprawdź gwintownik i materiał
 

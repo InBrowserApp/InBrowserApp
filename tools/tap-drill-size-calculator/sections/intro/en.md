@@ -14,7 +14,7 @@ The percentage describes the thread height left by drilling, measured against a 
 - **M8 × 1.25** at 75% gives about 6.782 mm. A 6.8 mm drill gives about 74%.
 - **1/4-20 UNC** at 75% gives about 0.2013 in. A #7 drill measures 0.2010 in.
 
-Subtracting one pitch from the nominal diameter is a quick estimate for about 77% thread height. The table compares nearby drills in 0.1 mm steps or by number, letter and fractional inch size. A larger hole leaves less thread and generally reduces tapping torque.
+Subtracting one pitch from the nominal diameter is a quick estimate for about 77% thread height. The metric table uses 0.05 mm steps below 3 mm, 0.1 mm steps from 3 to 14 mm and 0.25 mm steps above 14 mm. Inch drills are listed by number, letter or fraction. A larger hole leaves less thread and generally reduces tapping torque.
 
 ## Check the tap and material
 

@@ -14,7 +14,7 @@ Peratus ini menerangkan ketinggian ulir selepas penggerudian berbanding profil u
 - **M8 × 1.25** pada 75% memberikan kira-kira 6.782 mm. Gerudi 6.8 mm memberikan kira-kira 74%.
 - **1/4-20 UNC** pada 75% memberikan kira-kira 0.2013 inci. Gerudi #7 berukuran 0.2010 inci.
 
-Menolak satu pic daripada diameter nominal memberikan anggaran pantas untuk ketinggian ulir kira-kira 77%. Jadual membandingkan gerudi berdekatan dalam sela 0.1 mm atau mengikut saiz inci bernombor, huruf dan pecahan. Lubang yang lebih besar meninggalkan kurang ulir dan biasanya mengurangkan tork mengetap.
+Menolak satu pic daripada diameter nominal memberikan anggaran pantas untuk ketinggian ulir kira-kira 77%. Jadual membandingkan gerudi berdekatan dalam sela 0.05 / 0.1 / 0.25 mm atau mengikut saiz inci bernombor, huruf dan pecahan. Lubang yang lebih besar meninggalkan kurang ulir dan biasanya mengurangkan tork mengetap.
 
 ## Periksa tap dan bahan
 

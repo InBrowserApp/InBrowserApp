@@ -14,7 +14,7 @@ Persentase ini menyatakan tinggi ulir setelah pengeboran dibandingkan dengan pro
 - **M8 × 1,25** pada 75% menghasilkan sekitar 6,782 mm. Bor 6,8 mm menghasilkan sekitar 74%.
 - **1/4-20 UNC** pada 75% menghasilkan sekitar 0,2013 inci. Bor #7 berukuran 0,2010 inci.
 
-Mengurangi diameter nominal dengan satu pitch memberi perkiraan cepat untuk tinggi ulir sekitar 77%. Tabel membandingkan bor terdekat dengan selang 0,1 mm atau berdasarkan ukuran inci bernomor, huruf, dan pecahan. Lubang lebih besar menyisakan lebih sedikit ulir dan umumnya mengurangi torsi pengetapan.
+Mengurangi diameter nominal dengan satu pitch memberi perkiraan cepat untuk tinggi ulir sekitar 77%. Tabel membandingkan bor terdekat dengan selang 0,05 / 0,1 / 0,25 mm atau berdasarkan ukuran inci bernomor, huruf, dan pecahan. Lubang lebih besar menyisakan lebih sedikit ulir dan umumnya mengurangi torsi pengetapan.
 
 ## Periksa tap dan bahan
 

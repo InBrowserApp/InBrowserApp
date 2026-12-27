@@ -1,4 +1,4 @@
-import { useEffect, useId, useState } from "react"
+import { useEffect, useId, useMemo, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -45,8 +45,14 @@ export default function TapDrillSizeCalculator({
     fmt(bit.height, 1) + "%",
   ])
   const headings = [m.bit, m.size + " (in)", m.height]
+  const threadNumber = useMemo(
+    () => new Intl.NumberFormat(lang, { maximumFractionDigits: 2 }).format,
+    [lang]
+  )
   function label(t: typeof thread) {
-    return metric ? "M" + fmt(t.major, 2) + " × " + fmt(t.pitch, 2) : t.name
+    return metric
+      ? "M" + threadNumber(t.major) + " × " + threadNumber(t.pitch)
+      : t.name
   }
   const copy =
     result && rows
