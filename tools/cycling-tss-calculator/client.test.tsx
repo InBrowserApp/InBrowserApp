@@ -32,6 +32,21 @@ test("uses unrounded power ratios and the full timer duration", () => {
     (100 * (211 / 237) ** 2 * 5400.25) / 3600,
     2
   )
+  expect(
+    calculate(
+      {
+        ...blank,
+        ftp: "200",
+        np: "200",
+        hours: "1",
+        seconds: "0.01799999999999999",
+      },
+      "en"
+    ).result
+  ).toMatchObject({
+    tss: "100",
+    duration: "3600.01799999999999999 s",
+  })
   expect(calculate({ ...example, np: "٢٠٠" }, "ar").invalid).toEqual([])
 })
 test("distinguishes missing fields from zero or malformed values", () => {
@@ -86,6 +101,11 @@ test("ignores cancelled reads and keeps the rider’s own FTP", () => {
   fireEvent.click(screen.getByText(m.example))
   fireEvent.change(minutes!, { target: { value: "40" } })
   pick()
+  reply("missing")
+  expect(ftp!.value).toBe("")
+  expect(np!.value).toBe("")
+  expect(minutes!.value).toBe("40")
+  pick()
   reply({ watts: 175, milliseconds: 3600100 })
   expect(ftp!.value).toBe("")
   expect(np!.value).toBe("175")
@@ -101,6 +121,13 @@ test("ignores cancelled reads and keeps the rider’s own FTP", () => {
   fireEvent.change(ftp!, { target: { value: "240" } })
   expect(screen.queryByText("100")).toBeNull()
   expect(screen.getByText(m.missing)).toBeDefined()
+  expect(np!.value).toBe("")
+  fireEvent.change(np!, { target: { value: "180" } })
+  expect(
+    screen.getByRole<HTMLButtonElement>("button", { name: m.copy }).disabled
+  ).toBe(true)
+  fireEvent.change(minutes!, { target: { value: "60" } })
+  expect(screen.getAllByText("56,25")).toHaveLength(2)
   pick()
   act(() => workers.at(-1)!.onerror!(new ErrorEvent("error")))
   expect(screen.getByText(m.invalid)).toBeDefined()

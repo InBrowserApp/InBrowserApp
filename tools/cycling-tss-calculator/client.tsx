@@ -12,7 +12,6 @@ const panel =
   "grid min-w-0 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5"
 const bar = "flex flex-wrap items-center justify-between gap-2"
 const action = "h-auto min-h-10 max-w-full whitespace-normal"
-type Draft = Ride & { exampleFtp?: boolean }
 type Status = Exclude<ImportResult, object> | "loading" | "loaded"
 export default function CyclingTssCalculator({
   lang,
@@ -23,19 +22,24 @@ export default function CyclingTssCalculator({
 }) {
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const [ride, setRide] = useState<Draft>(blank)
+  const [base, setBase] = useState(blank)
+  const [edits, setEdits] = useState<Partial<Ride>>({})
+  const ride = { ...base, ...edits }
   const [status, setStatus] = useState<Status>()
   const id = useId()
   const { run, cancel } = useWorkerTask<File, ImportResult>(
     () =>
       new Worker(new URL("./worker.ts", import.meta.url), { type: "module" })
   )
-  function reset(next: Draft) {
+  function reset(next: Ride) {
     cancel()
     setStatus(undefined)
-    setRide(next)
+    setBase(next)
+    setEdits({})
   }
   function open(file: File) {
+    // A failed import must not mix a new ride with example or previous FIT values.
+    setBase(blank)
     setStatus("loading")
     run(
       file,
@@ -47,13 +51,14 @@ export default function CyclingTssCalculator({
         const { watts, milliseconds: ms } = reply
         const format = new Intl.NumberFormat(lang, { useGrouping: false })
           .format
-        setRide((current) => ({
-          ftp: current.exampleFtp ? "" : current.ftp,
+        setEdits((current) => ({ ftp: current.ftp ?? "" }))
+        setBase({
+          ...blank,
           np: format(watts),
           hours: format(Math.floor(ms / 3600000)),
           minutes: format(Math.floor(ms / 60000) % 60),
           seconds: format((ms % 60000) / 1000),
-        }))
+        })
         setStatus("loaded")
       },
       () => setStatus("invalid")
@@ -96,13 +101,11 @@ export default function CyclingTssCalculator({
           value={ride[key]}
           onChange={(e) => {
             const value = e.target.value
-            if (key === "ftp") {
-              setRide((current) => ({
-                ...current,
-                ftp: value,
-                exampleFtp: false,
-              }))
-            } else reset({ ...ride, [key]: value })
+            if (key !== "ftp") {
+              cancel()
+              setStatus(undefined)
+            }
+            setEdits((current) => ({ ...current, [key]: value }))
           }}
         />
       </label>
@@ -117,9 +120,7 @@ export default function CyclingTssCalculator({
             variant="ghost"
             size="sm"
             className={action}
-            onClick={() =>
-              reset(hasInput ? blank : { ...example, exampleFtp: true })
-            }
+            onClick={() => reset(hasInput ? blank : example)}
           >
             {hasInput ? m.clear : m.example}
           </Button>

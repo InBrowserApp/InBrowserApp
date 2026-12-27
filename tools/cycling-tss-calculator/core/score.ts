@@ -1,3 +1,4 @@
+/// <reference lib="es2023.intl" />
 import { Decimal } from "decimal.js"
 import { parseDecimalText } from "@workspace/localized-number"
 
@@ -50,7 +51,7 @@ export function calculate(ride: Ride, lang: string) {
     maximumSignificantDigits: 6,
     useGrouping: false,
   })
-  const format = (n: Decimal) => fmt.format(n.toNumber())
+  const format = (n: Decimal) => fmt.format(n.toFixed() as `${number}`)
   return {
     invalid,
     result: {
@@ -58,10 +59,10 @@ export function calculate(ride: Ride, lang: string) {
       intensity: format(np.div(ftp)),
       perHour: format(perHour),
       duration:
-        duration.toNumber().toLocaleString(lang, {
+        new Intl.NumberFormat(lang, {
           maximumFractionDigits: 20,
           useGrouping: false,
-        }) + " s",
+        }).format(duration.toFixed() as `${number}`) + " s",
     },
   }
 }
