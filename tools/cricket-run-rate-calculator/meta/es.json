@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de ritmo de carreras en críquet",
+  "description": "Calcula el ritmo actual y el necesario según el marcador y los overs jugados. Consulta las carreras que faltan, las bolas restantes y la proyección en T20 y ODI."
+}

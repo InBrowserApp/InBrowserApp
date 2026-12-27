@@ -1338,6 +1338,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "credit-card-validator",
   },
   {
+    category: "games",
+    name: "Kalkulator tempa zdobywania runów w krykiecie",
+    slug: "cricket-run-rate-calculator",
+  },
+  {
     category: "time",
     name: "Kalkulator ścieżki krytycznej CPM",
     slug: "critical-path-calculator",

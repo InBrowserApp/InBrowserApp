@@ -24566,6 +24566,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cricket-run-rate-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "de",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "en",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "es",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "he",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "id",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "it",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "no",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "th",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cricket-run-rate-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "critical-path-calculator",
     language: "ar",
   },

@@ -1338,6 +1338,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "credit-card-validator",
   },
   {
+    category: "games",
+    name: "Run rate berekenen bij cricket",
+    slug: "cricket-run-rate-calculator",
+  },
+  {
     category: "time",
     name: "Het kritieke pad berekenen",
     slug: "critical-path-calculator",

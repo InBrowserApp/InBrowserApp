@@ -34905,6 +34905,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "cricket-run-rate-calculator",
+    category: "games",
+    icon: "gauge",
+    tags: [
+      "cricket run rate calculator",
+      "required run rate",
+      "current run rate",
+      "CRR",
+      "RRR",
+      "cricket chase",
+      "overs to balls",
+      "projected score",
+      "T20",
+      "ODI",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معدل التسجيل في الكريكيت",
+        description:
+          "احسب معدل التسجيل الحالي والمطلوب لكل أوفر في الكريكيت. اعرف عدد النقاط اللازمة للفوز والكرات المتبقية والنتيجة المتوقعة في مباريات T20 وODI.",
+      },
+      de: {
+        name: "Run-Rate-Rechner für Cricket",
+        description:
+          "Berechne die aktuelle und die nötige Run Rate aus Spielstand und Overs. Prüfe fehlende Runs, verbleibende Bälle und die Prognose für T20 und ODI.",
+      },
+      en: {
+        name: "Cricket Run Rate Calculator",
+        description:
+          "Calculate current and required run rates in cricket from the score and overs bowled. Check runs needed, balls remaining or a projected total for T20 and ODI matches.",
+      },
+      es: {
+        name: "Calculadora de ritmo de carreras en críquet",
+        description:
+          "Calcula el ritmo actual y el necesario según el marcador y los overs jugados. Consulta las carreras que faltan, las bolas restantes y la proyección en T20 y ODI.",
+      },
+      fr: {
+        name: "Calcul du run rate au cricket",
+        description:
+          "Calculez le rythme actuel et le rythme requis au cricket. Vérifiez les points à marquer, les balles restantes et le score projeté en T20 ou ODI.",
+      },
+      he: {
+        name: "מחשבון קצב צבירת נקודות בקריקט",
+        description:
+          "חשבו את קצב צבירת הנקודות הנוכחי והדרוש לאובר בקריקט. בדקו כמה נקודות חסרות לניצחון, כמה הגשות נותרו ומה התוצאה הצפויה במשחקי T20 ו־ODI.",
+      },
+      hi: {
+        name: "क्रिकेट रन रेट कैलकुलेटर",
+        description:
+          "स्कोर और खेले गए ओवर से मौजूदा और ज़रूरी रन रेट निकालें। टी20 और वनडे में जानें कि कितनी गेंदों पर कितने रन चाहिए या पारी का स्कोर कितना हो सकता है।",
+      },
+      id: {
+        name: "Kalkulator Run Rate Kriket",
+        description:
+          "Hitung run rate saat ini dan yang dibutuhkan dari skor dan jumlah over. Cek sisa bola, run yang dibutuhkan, atau perkiraan skor akhir pertandingan T20 dan ODI.",
+      },
+      it: {
+        name: "Calcolatore del run rate nel cricket",
+        description:
+          "Calcola il run rate attuale e quello richiesto dal punteggio e dagli over giocati. Controlla le corse mancanti, i lanci residui e la proiezione per T20 e ODI.",
+      },
+      ja: {
+        name: "クリケットのランレート計算機",
+        description:
+          "得点と投球済みのオーバー数から現在のランレートと勝利に必要なランレートを計算。T20やODIで残りの球数と必要な得点、予想最終スコアを確認できます。",
+      },
+      ko: {
+        name: "크리켓 런레이트 계산기",
+        description:
+          "현재 점수와 진행한 오버 수로 현재 런레이트와 승리에 필요한 런레이트를 계산하세요. T20과 ODI 경기에서 남은 공 수와 필요한 점수 또는 예상 최종 점수를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kadar Larian Kriket",
+        description:
+          "Kira kadar larian semasa dan kadar yang diperlukan berdasarkan skor dan bilangan over. Semak baki bola, larian yang diperlukan atau anggaran skor akhir perlawanan T20 dan ODI.",
+      },
+      nl: {
+        name: "Run rate berekenen bij cricket",
+        description:
+          "Bereken de huidige en benodigde run rate bij cricket. Bekijk hoeveel runs je nodig hebt, hoeveel ballen er over zijn en de verwachte eindscore bij T20 en ODI.",
+      },
+      no: {
+        name: "Beregn run rate i cricket",
+        description:
+          "Beregn poengtempoet nå og tempoet som kreves ut fra stillingen og spilte overs. Se hvor mange poeng og kast som gjenstår, eller anslå sluttsummen i T20 og ODI.",
+      },
+      pl: {
+        name: "Kalkulator tempa zdobywania runów w krykiecie",
+        description:
+          "Oblicz aktualne i wymagane tempo zdobywania runów na over. Sprawdź, ilu runów brakuje, ile rzutów zostało i jaki wynik można osiągnąć w meczach T20 i ODI.",
+      },
+      pt: {
+        name: "Calculadora de corridas por over no críquete",
+        description:
+          "Calcule o ritmo atual e o necessário com base no placar e nos overs jogados. Confira quantas corridas faltam, as bolas restantes e a projeção em T20 e ODI.",
+      },
+      ru: {
+        name: "Калькулятор темпа набора ранов в крикете",
+        description:
+          "Рассчитайте текущий и необходимый темп набора ранов за овер. Узнайте, сколько ранов нужно для победы, сколько подач осталось и каким может быть итоговый счёт в T20 и ODI.",
+      },
+      sv: {
+        name: "Beräkna run rate i cricket",
+        description:
+          "Beräkna aktuell och nödvändig poängtakt i cricket. Se hur många poäng som behövs och hur många kast som återstår eller uppskatta slutpoängen i T20 och ODI.",
+      },
+      th: {
+        name: "เครื่องคำนวณรันเรตคริกเกต",
+        description:
+          "คำนวณรันเรตปัจจุบันและรันเรตที่ต้องทำจากคะแนนและจำนวนโอเวอร์ที่เล่นไป ดูจำนวนลูกที่เหลือ รันที่ต้องทำเพิ่ม หรือคาดการณ์คะแนนรวมในเกม T20 และ ODI",
+      },
+      tr: {
+        name: "Krikette sayı ortalaması hesaplama",
+        description:
+          "Krikette over başına mevcut ve gereken sayı ortalamasını hesaplayın. T20 ve ODI maçlarında kaç sayı gerektiğini, kalan atışları ve tahmini skoru görün.",
+      },
+      vi: {
+        name: "Tính tốc độ ghi điểm cricket",
+        description:
+          "Tính tốc độ ghi điểm hiện tại và cần đạt từ số điểm và số over đã chơi. Xem số bóng còn lại, số điểm cần ghi thêm hoặc dự đoán tổng điểm trong trận T20 và ODI.",
+      },
+      "zh-CN": {
+        name: "板球得分率计算器",
+        description:
+          "输入板球比赛的得分和已投轮数，计算当前得分率和追分所需得分率。查看 T20 或 ODI 比赛还剩多少球、还需多少分，或预测全局总分。",
+      },
+      "zh-TW": {
+        name: "板球得分率計算機",
+        description:
+          "輸入板球比賽的得分及已投輪數，計算目前得分率與追分所需得分率。查看 T20 或 ODI 比賽還剩幾球、還差幾分，或預估整局總分。",
+      },
+    },
+  },
+  {
     slug: "critical-path-calculator",
     category: "time",
     secondaryCategories: ["spreadsheet"],

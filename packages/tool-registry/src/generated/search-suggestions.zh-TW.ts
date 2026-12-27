@@ -1338,6 +1338,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "credit-card-validator",
   },
   {
+    category: "games",
+    name: "板球得分率計算機",
+    slug: "cricket-run-rate-calculator",
+  },
+  {
     category: "time",
     name: "要徑計算機",
     slug: "critical-path-calculator",

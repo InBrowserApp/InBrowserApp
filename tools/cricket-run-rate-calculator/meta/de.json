@@ -1,0 +1,4 @@
+{
+  "name": "Run-Rate-Rechner für Cricket",
+  "description": "Berechne die aktuelle und die nötige Run Rate aus Spielstand und Overs. Prüfe fehlende Runs, verbleibende Bälle und die Prognose für T20 und ODI."
+}
