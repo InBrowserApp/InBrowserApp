@@ -14,7 +14,7 @@
   "remove": "Letzten Gang entfernen",
   "hint": "Eingangsumdrehungen pro Ausgangsumdrehung eingeben. Falls die Gangübersetzungen die Achsübersetzung bereits enthalten, dort 1 eingeben.",
   "summary": "Vergleich nach Gang",
-  "overall": "Gesamtübersetzung",
+  "overall": "Gesamt­übersetzung",
   "empty": "Gib für jedes Feld einen Wert ein, um Gänge zu vergleichen.",
   "invalid": "Verwende positive Zahlen mit höchstens 12 Zeichen und ohne Tausendertrennzeichen. Geschwindigkeit und Drehzahl dürfen null sein.",
   "codeError": "Gib eine Reifengröße wie 205/55 R16 ein.",

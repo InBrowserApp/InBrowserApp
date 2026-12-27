@@ -1,3 +1,4 @@
+/// <reference lib="es2023.intl" />
 import { parseDecimalText } from "@workspace/localized-number"
 import { tire } from "@tool/tire-size-calculator/tire"
 import { Decimal } from "decimal.js"
@@ -60,40 +61,37 @@ export function calculate(input: Inputs, lang: string) {
   const fmt = (value: Decimal, places: number) => {
     const rounded = value.toDecimalPlaces(places)
     const scientific = (!value.isZero() && rounded.isZero()) || value.e >= 12
-    return (scientific ? value : rounded)
-      .toNumber()
-      .toLocaleString(
-        lang,
-        scientific
-          ? { notation: "scientific", maximumSignificantDigits: 6 }
-          : { useGrouping: false, maximumFractionDigits: places }
-      )
+    return new Intl.NumberFormat(
+      lang,
+      scientific
+        ? { notation: "scientific", maximumSignificantDigits: 6 }
+        : { useGrouping: false, maximumFractionDigits: places }
+    ).format(value.toFixed() as `${number}`)
   }
   // Distance traveled in millimeters per hour at one wheel RPM.
   const travel = circumference.mul(60)
   const rows = gears.map((gear, i) => {
     const ratio = gear!.mul(final)
-    const values =
-      known === "speed"
-        ? [
-            fmt(
-              given
-                .mul(unit === "mph" ? 1609344 : 1000000)
-                .mul(ratio)
-                .div(travel),
-              0
-            ),
-          ]
-        : [
-            fmt(given.mul(travel).div(ratio).div(1000000), 2),
-            fmt(given.mul(travel).div(ratio).div(1609344), 2),
-          ]
+    const values = []
+    if (known === "speed") {
+      const rpm = given
+        .mul(unit === "mph" ? 1609344 : 1000000)
+        .mul(ratio)
+        .div(travel)
+      values.push(fmt(rpm, 0))
+    } else {
+      const distance = given.mul(travel).div(ratio)
+      values.push(fmt(distance.div(1000000), 2), fmt(distance.div(1609344), 2))
+    }
     return [(i + 1).toLocaleString(lang), fmt(ratio, 6), ...values]
   })
   return {
     invalid,
     codeError,
     rows,
-    circumference: fmt(circumference, 2) + " mm",
+    circumference:
+      (input.method === "measured"
+        ? input.measured.trim()
+        : fmt(circumference, 2)) + " mm",
   }
 }

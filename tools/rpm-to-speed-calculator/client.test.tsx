@@ -80,3 +80,17 @@ test("updates each gear, changes input mode, clears and restores the example", (
   click(m.example)
   screen.getByText("2687")
 })
+
+test("preserves measured input and rounds decimal strings without losing precision", () => {
+  const measured = run({
+    method: "measured",
+    measured: "1985.175",
+    known: "rpm",
+    rpm: "1900",
+  })
+  expect(measured.circumference).toBe("1985.175 mm")
+  expect(measured.rows?.[0]?.[2]).toBe("16.16")
+  expect(
+    run({ final: "123456789013", gears: ["0.123456"] }).rows?.[0]?.[1]
+  ).toBe("15241481344.388928")
+})

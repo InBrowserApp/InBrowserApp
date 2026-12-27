@@ -238,43 +238,48 @@ export default function RpmCalculator({
           />
         </div>
         {rows ? (
-          <div className="grid gap-4" role="status">
+          <div className="grid min-w-0 grid-cols-1 gap-4" role="status">
             <div className={bar + " text-sm"}>
               <bdi dir="ltr" className="text-xl font-semibold">
                 {given}
               </bdi>
               <span>
-                {m.measured} <bdi dir="ltr">{circumference}</bdi>
+                {m.measured}{" "}
+                <bdi className="inline-block" dir="ltr">
+                  {circumference}
+                </bdi>
               </span>
             </div>
-            <table className="w-full table-fixed text-end text-sm tabular-nums">
-              <thead>
-                <tr>
-                  {heads.map((h) => (
-                    <th
-                      key={h}
-                      className="border-b px-1 pb-3 text-end text-xs font-medium hyphens-auto text-muted-foreground first:text-start sm:text-sm"
-                    >
-                      {h}
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {rows.map((row) => (
-                  <tr key={row[0]} className="border-b last:border-0">
-                    {row.map((v, j) => (
-                      <td
-                        key={j}
-                        className="px-1 py-3 first:text-start last:font-semibold"
+            <div className="overflow-x-auto">
+              <table className="w-full text-end text-sm tabular-nums">
+                <thead>
+                  <tr>
+                    {heads.map((h) => (
+                      <th
+                        key={h}
+                        className="border-b px-1 pb-3 text-end text-xs font-medium hyphens-auto text-muted-foreground first:min-w-11 first:text-start sm:text-sm"
                       >
-                        <bdi dir="ltr">{v}</bdi>
-                      </td>
+                        {h}
+                      </th>
                     ))}
                   </tr>
-                ))}
-              </tbody>
-            </table>
+                </thead>
+                <tbody>
+                  {rows.map((row) => (
+                    <tr key={row[0]} className="border-b last:border-0">
+                      {row.map((v, j) => (
+                        <td
+                          key={j}
+                          className="px-1 py-3 whitespace-nowrap first:text-start last:font-semibold"
+                        >
+                          <bdi dir="ltr">{v}</bdi>
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
             <p className="text-sm text-muted-foreground">{m.note}</p>
           </div>
         ) : (
