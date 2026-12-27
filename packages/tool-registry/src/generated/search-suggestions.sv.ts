@@ -2283,6 +2283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "eoq-calculator",
   },
   {
+    category: "math",
+    name: "Kalkylator för epoxiharts",
+    slug: "epoxy-resin-calculator",
+  },
+  {
     category: "geo",
     name: "EPSG-koordinattransformerare",
     slug: "epsg-coordinate-transformer",

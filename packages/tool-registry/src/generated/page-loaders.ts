@@ -612,6 +612,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "env-diff": () => import("@tool/env-diff/page"),
   "envelope-printer": () => import("@tool/envelope-printer/page"),
   "eoq-calculator": () => import("@tool/eoq-calculator/page"),
+  "epoxy-resin-calculator": () => import("@tool/epoxy-resin-calculator/page"),
   "epsg-coordinate-transformer": () =>
     import("@tool/epsg-coordinate-transformer/page"),
   "epub-metadata-editor": () => import("@tool/epub-metadata-editor/page"),

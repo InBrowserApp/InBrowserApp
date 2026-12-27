@@ -2283,6 +2283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "eoq-calculator",
   },
   {
+    category: "math",
+    name: "Calculateur de résine époxy",
+    slug: "epoxy-resin-calculator",
+  },
+  {
     category: "geo",
     name: "Transformateur de coordonnées EPSG",
     slug: "epsg-coordinate-transformer",

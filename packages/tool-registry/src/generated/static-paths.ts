@@ -41954,6 +41954,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "epoxy-resin-calculator",
+    language: "ar",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "de",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "en",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "es",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "fr",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "he",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "hi",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "id",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "it",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "ja",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "ko",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "ms",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "nl",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "no",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "pl",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "pt",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "ru",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "sv",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "th",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "tr",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "vi",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "epoxy-resin-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "epsg-coordinate-transformer",
     language: "ar",
   },

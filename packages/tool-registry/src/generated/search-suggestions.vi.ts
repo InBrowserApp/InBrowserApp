@@ -2283,6 +2283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "eoq-calculator",
   },
   {
+    category: "math",
+    name: "Máy tính lượng nhựa epoxy",
+    slug: "epoxy-resin-calculator",
+  },
+  {
     category: "geo",
     name: "Trình chuyển đổi tọa độ EPSG",
     slug: "epsg-coordinate-transformer",
