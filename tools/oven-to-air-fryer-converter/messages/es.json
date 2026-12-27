@@ -9,7 +9,7 @@
   "air": "Estimación para la freidora de aire",
   "duration": "Tiempo de cocción",
   "turn": "Agitar o dar la vuelta si hace falta",
-  "after": "A los {time}",
+  "after": "Tras {time}",
   "minutes": "{n} min",
   "check": "Revisa la comida con antelación. Respeta los límites del aparato y mide la temperatura interior con un termómetro de cocina.",
   "empty": "Introduce la temperatura del horno y el tiempo de cocción.",

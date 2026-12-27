@@ -11,6 +11,10 @@ export type Inputs = {
 }
 type ErrorKey = "tempError" | "timeError" | "orderError"
 
+function dial(degrees: number) {
+  return Math.round(degrees / 5) * 5
+}
+
 export function estimate(
   { scale, temperature, start, end }: Inputs,
   lang: string
@@ -51,8 +55,8 @@ export function estimate(
     errors,
     original,
     result: {
-      C: Math.round((adjusted - 32) / 9) * 5,
-      F: Math.round(adjusted / 5) * 5,
+      C: dial((adjusted - 32) / 1.8),
+      F: dial(adjusted),
       from,
       to,
       start: minutes,

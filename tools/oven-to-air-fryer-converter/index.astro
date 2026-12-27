@@ -28,7 +28,7 @@ const Intro = resolveLocale<AstroComponentFactory>(
 
 <ToolPageShell title={meta.name} description={meta.description}>
   <OvenToAirFryerConverter client:load lang={lang} messages={messages} />
-  <ToolArticle className="wrap-anywhere">
+  <ToolArticle className="wrap-anywhere [&_bdi]:whitespace-nowrap">
     <Intro />
   </ToolArticle>
 </ToolPageShell>
