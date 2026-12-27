@@ -1868,6 +1868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "math",
+    name: "滴灌计算器",
+    slug: "drip-irrigation-calculator",
+  },
+  {
     category: "music",
     name: "在线鼓机",
     slug: "drum-machine",

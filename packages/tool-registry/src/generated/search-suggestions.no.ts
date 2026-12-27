@@ -1868,6 +1868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator for dryppvanning",
+    slug: "drip-irrigation-calculator",
+  },
+  {
     category: "music",
     name: "Trommemaskin på nett",
     slug: "drum-machine",

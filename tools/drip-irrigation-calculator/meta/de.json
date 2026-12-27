@@ -1,0 +1,4 @@
+{
+  "name": "Rechner für Tropfbewässerung",
+  "description": "Berechne Laufzeit oder Wassermenge pro Pflanze aus Tropferdurchfluss und Tropferzahl. Prüfe Zonendurchfluss und Wasserverbrauch in Litern oder US-Gallonen."
+}

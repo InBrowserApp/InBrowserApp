@@ -1868,6 +1868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Irigasi Tetes",
+    slug: "drip-irrigation-calculator",
+  },
+  {
     category: "music",
     name: "Mesin Drum Online",
     slug: "drum-machine",

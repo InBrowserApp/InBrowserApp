@@ -1868,6 +1868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator nawadniania kroplowego",
+    slug: "drip-irrigation-calculator",
+  },
+  {
     category: "music",
     name: "Automat perkusyjny online",
     slug: "drum-machine",

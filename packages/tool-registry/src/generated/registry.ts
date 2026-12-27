@@ -50288,6 +50288,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "drip-irrigation-calculator",
+    category: "math",
+    icon: "sprout",
+    tags: [
+      "drip irrigation",
+      "dripper",
+      "emitter flow rate",
+      "watering time",
+      "zone flow",
+      "GPH",
+      "drip irrigation run time",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الري بالتنقيط",
+        description:
+          "احسب مدة تشغيل الري بالتنقيط أو كمية الماء لكل نبتة من تدفق النقاطات وعددها، وتحقق من تدفق المنطقة واستهلاك الماء.",
+      },
+      de: {
+        name: "Rechner für Tropfbewässerung",
+        description:
+          "Berechne Laufzeit oder Wassermenge pro Pflanze aus Tropferdurchfluss und Tropferzahl. Prüfe Zonendurchfluss und Wasserverbrauch in Litern oder US-Gallonen.",
+      },
+      en: {
+        name: "Drip Irrigation Calculator",
+        description:
+          "Calculate drip irrigation run time or water per plant from emitter flow and dripper count. Check total zone flow and water use in liters or US gallons.",
+      },
+      es: {
+        name: "Calculadora de riego por goteo",
+        description:
+          "Calcula el tiempo de riego o el agua por planta a partir del caudal y número de goteros. Consulta el caudal de la zona y el consumo en litros o galones estadounidenses.",
+      },
+      fr: {
+        name: "Calculateur d’arrosage goutte à goutte",
+        description:
+          "Calculez la durée ou le volume d’eau par plante selon le débit et le nombre de goutteurs. Vérifiez le débit de zone et la consommation en litres ou gallons américains.",
+      },
+      he: {
+        name: "מחשבון השקיה בטפטוף",
+        description:
+          "חשבו זמן השקיה או מים לצמח לפי ספיקת טפטפת ומספר הטפטפות. בדקו ספיקה וצריכת מים באזור.",
+      },
+      hi: {
+        name: "ड्रिप सिंचाई कैलकुलेटर",
+        description:
+          "ड्रिपर की प्रवाह दर और संख्या से सिंचाई का समय या प्रति पौधा पानी निकालें और क्षेत्र का कुल प्रवाह जाँचें।",
+      },
+      id: {
+        name: "Kalkulator Irigasi Tetes",
+        description:
+          "Hitung lama irigasi tetes atau air per tanaman dari debit dan jumlah penetes. Periksa debit zona dan total penggunaan air.",
+      },
+      it: {
+        name: "Calcolatore irrigazione a goccia",
+        description:
+          "Calcola durata o acqua per pianta da portata e numero di gocciolatori. Controlla la portata della zona e il consumo in litri o galloni USA.",
+      },
+      ja: {
+        name: "点滴灌漑計算ツール",
+        description:
+          "点滴灌水の運転時間または1株あたりの水量を、エミッタの流量と数から計算します。区画の総流量と使用水量をリットルまたは米ガロンで確認できます。",
+      },
+      ko: {
+        name: "점적 관수 계산기",
+        description:
+          "점적기 유량과 개수로 점적 관수 가동 시간 또는 식물당 물의 양을 계산합니다. 구역 총유량과 사용량을 리터 또는 미국 갤런으로 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pengairan Titis",
+        description:
+          "Kira masa pengairan titis atau air setiap pokok daripada aliran dan bilangan penitis. Semak aliran zon dan jumlah air.",
+      },
+      nl: {
+        name: "Druppelirrigatie berekenen",
+        description:
+          "Bereken de looptijd of hoeveelheid water per plant uit druppeldebiet en aantal druppelaars. Controleer zonedebiet en waterverbruik in liters of Amerikaanse gallons.",
+      },
+      no: {
+        name: "Kalkulator for dryppvanning",
+        description:
+          "Beregn vanningstid eller vann per plante fra drypperens vannmengde og antall dryppere. Sjekk samlet vannføring og forbruk i liter eller amerikanske gallon.",
+      },
+      pl: {
+        name: "Kalkulator nawadniania kroplowego",
+        description:
+          "Oblicz czas pracy nawadniania kroplowego lub ilość wody na roślinę na podstawie wydatku i liczby kroplowników. Sprawdź łączny przepływ sekcji i zużycie w litrach lub galonach amerykańskich.",
+      },
+      pt: {
+        name: "Calculadora de irrigação por gotejamento",
+        description:
+          "Calcule o tempo de irrigação ou a água por planta a partir da vazão e do número de gotejadores. Confira a vazão da zona e o consumo em litros ou galões americanos.",
+      },
+      ru: {
+        name: "Калькулятор капельного полива",
+        description:
+          "Рассчитайте время работы капельного полива или объём воды на растение по расходу и числу капельниц. Проверьте общий расход зоны и потребление воды в литрах или американских галлонах.",
+      },
+      sv: {
+        name: "Kalkylator för droppbevattning",
+        description:
+          "Beräkna bevattningstid eller vatten per planta från droppflöde och antal droppare. Kontrollera zonflöde och vattenåtgång i liter eller amerikanska gallon.",
+      },
+      th: {
+        name: "เครื่องคำนวณน้ำหยด",
+        description:
+          "คำนวณเวลาระบบน้ำหยดหรือปริมาณน้ำต่อต้นจากอัตราไหลและจำนวนหัวน้ำหยด พร้อมตรวจอัตราไหลรวมของโซน",
+      },
+      tr: {
+        name: "Damla Sulama Hesaplayıcı",
+        description:
+          "Damlatıcı debisi ve sayısından damla sulama çalışma süresini veya bitki başına suyu hesaplayın. Bölge toplam debisini ve su kullanımını litre veya ABD galonu olarak kontrol edin.",
+      },
+      vi: {
+        name: "Công cụ tính tưới nhỏ giọt",
+        description:
+          "Tính thời gian chạy hoặc lượng nước mỗi cây từ lưu lượng và số đầu nhỏ giọt. Xem lưu lượng khu tưới và tổng nước.",
+      },
+      "zh-CN": {
+        name: "滴灌计算器",
+        description:
+          "根据滴头流量和数量计算滴灌运行时间或每株植物的用水量。查看分区总流量和用水量，支持升和美制加仑。",
+      },
+      "zh-TW": {
+        name: "滴灌計算機",
+        description:
+          "根據滴頭流量和數量計算滴灌運行時間或每株植物的用水量。查看分區總流量和用水量，支援公升和美制加侖。",
+      },
+    },
+    relatedTools: [
+      "sprinkler-run-time-calculator",
+      "rainwater-collection-calculator",
+      "pipe-flow-rate-calculator",
+      "timer",
+    ],
+  },
+  {
     slug: "drum-machine",
     category: "music",
     icon: "drum",
@@ -243962,6 +244099,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "time-adder",
       "timer",
       "file-splitter-joiner",
+    ],
+  },
+  "drip-irrigation-calculator": {
+    slug: "drip-irrigation-calculator",
+    category: "math",
+    icon: "sprout",
+    tags: [
+      "drip irrigation",
+      "dripper",
+      "emitter flow rate",
+      "watering time",
+      "zone flow",
+      "GPH",
+      "drip irrigation run time",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الري بالتنقيط",
+        description:
+          "احسب مدة تشغيل الري بالتنقيط أو كمية الماء لكل نبتة من تدفق النقاطات وعددها، وتحقق من تدفق المنطقة واستهلاك الماء.",
+      },
+      de: {
+        name: "Rechner für Tropfbewässerung",
+        description:
+          "Berechne Laufzeit oder Wassermenge pro Pflanze aus Tropferdurchfluss und Tropferzahl. Prüfe Zonendurchfluss und Wasserverbrauch in Litern oder US-Gallonen.",
+      },
+      en: {
+        name: "Drip Irrigation Calculator",
+        description:
+          "Calculate drip irrigation run time or water per plant from emitter flow and dripper count. Check total zone flow and water use in liters or US gallons.",
+      },
+      es: {
+        name: "Calculadora de riego por goteo",
+        description:
+          "Calcula el tiempo de riego o el agua por planta a partir del caudal y número de goteros. Consulta el caudal de la zona y el consumo en litros o galones estadounidenses.",
+      },
+      fr: {
+        name: "Calculateur d’arrosage goutte à goutte",
+        description:
+          "Calculez la durée ou le volume d’eau par plante selon le débit et le nombre de goutteurs. Vérifiez le débit de zone et la consommation en litres ou gallons américains.",
+      },
+      he: {
+        name: "מחשבון השקיה בטפטוף",
+        description:
+          "חשבו זמן השקיה או מים לצמח לפי ספיקת טפטפת ומספר הטפטפות. בדקו ספיקה וצריכת מים באזור.",
+      },
+      hi: {
+        name: "ड्रिप सिंचाई कैलकुलेटर",
+        description:
+          "ड्रिपर की प्रवाह दर और संख्या से सिंचाई का समय या प्रति पौधा पानी निकालें और क्षेत्र का कुल प्रवाह जाँचें।",
+      },
+      id: {
+        name: "Kalkulator Irigasi Tetes",
+        description:
+          "Hitung lama irigasi tetes atau air per tanaman dari debit dan jumlah penetes. Periksa debit zona dan total penggunaan air.",
+      },
+      it: {
+        name: "Calcolatore irrigazione a goccia",
+        description:
+          "Calcola durata o acqua per pianta da portata e numero di gocciolatori. Controlla la portata della zona e il consumo in litri o galloni USA.",
+      },
+      ja: {
+        name: "点滴灌漑計算ツール",
+        description:
+          "点滴灌水の運転時間または1株あたりの水量を、エミッタの流量と数から計算します。区画の総流量と使用水量をリットルまたは米ガロンで確認できます。",
+      },
+      ko: {
+        name: "점적 관수 계산기",
+        description:
+          "점적기 유량과 개수로 점적 관수 가동 시간 또는 식물당 물의 양을 계산합니다. 구역 총유량과 사용량을 리터 또는 미국 갤런으로 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pengairan Titis",
+        description:
+          "Kira masa pengairan titis atau air setiap pokok daripada aliran dan bilangan penitis. Semak aliran zon dan jumlah air.",
+      },
+      nl: {
+        name: "Druppelirrigatie berekenen",
+        description:
+          "Bereken de looptijd of hoeveelheid water per plant uit druppeldebiet en aantal druppelaars. Controleer zonedebiet en waterverbruik in liters of Amerikaanse gallons.",
+      },
+      no: {
+        name: "Kalkulator for dryppvanning",
+        description:
+          "Beregn vanningstid eller vann per plante fra drypperens vannmengde og antall dryppere. Sjekk samlet vannføring og forbruk i liter eller amerikanske gallon.",
+      },
+      pl: {
+        name: "Kalkulator nawadniania kroplowego",
+        description:
+          "Oblicz czas pracy nawadniania kroplowego lub ilość wody na roślinę na podstawie wydatku i liczby kroplowników. Sprawdź łączny przepływ sekcji i zużycie w litrach lub galonach amerykańskich.",
+      },
+      pt: {
+        name: "Calculadora de irrigação por gotejamento",
+        description:
+          "Calcule o tempo de irrigação ou a água por planta a partir da vazão e do número de gotejadores. Confira a vazão da zona e o consumo em litros ou galões americanos.",
+      },
+      ru: {
+        name: "Калькулятор капельного полива",
+        description:
+          "Рассчитайте время работы капельного полива или объём воды на растение по расходу и числу капельниц. Проверьте общий расход зоны и потребление воды в литрах или американских галлонах.",
+      },
+      sv: {
+        name: "Kalkylator för droppbevattning",
+        description:
+          "Beräkna bevattningstid eller vatten per planta från droppflöde och antal droppare. Kontrollera zonflöde och vattenåtgång i liter eller amerikanska gallon.",
+      },
+      th: {
+        name: "เครื่องคำนวณน้ำหยด",
+        description:
+          "คำนวณเวลาระบบน้ำหยดหรือปริมาณน้ำต่อต้นจากอัตราไหลและจำนวนหัวน้ำหยด พร้อมตรวจอัตราไหลรวมของโซน",
+      },
+      tr: {
+        name: "Damla Sulama Hesaplayıcı",
+        description:
+          "Damlatıcı debisi ve sayısından damla sulama çalışma süresini veya bitki başına suyu hesaplayın. Bölge toplam debisini ve su kullanımını litre veya ABD galonu olarak kontrol edin.",
+      },
+      vi: {
+        name: "Công cụ tính tưới nhỏ giọt",
+        description:
+          "Tính thời gian chạy hoặc lượng nước mỗi cây từ lưu lượng và số đầu nhỏ giọt. Xem lưu lượng khu tưới và tổng nước.",
+      },
+      "zh-CN": {
+        name: "滴灌计算器",
+        description:
+          "根据滴头流量和数量计算滴灌运行时间或每株植物的用水量。查看分区总流量和用水量，支持升和美制加仑。",
+      },
+      "zh-TW": {
+        name: "滴灌計算機",
+        description:
+          "根據滴頭流量和數量計算滴灌運行時間或每株植物的用水量。查看分區總流量和用水量，支援公升和美制加侖。",
+      },
+    },
+    relatedTools: [
+      "sprinkler-run-time-calculator",
+      "rainwater-collection-calculator",
+      "pipe-flow-rate-calculator",
+      "timer",
     ],
   },
   "drum-machine": {

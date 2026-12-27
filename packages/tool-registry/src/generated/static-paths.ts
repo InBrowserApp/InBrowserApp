@@ -34318,6 +34318,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "drip-irrigation-calculator",
+    language: "ar",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "de",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "en",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "es",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "fr",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "he",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "hi",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "id",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "it",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "ja",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "ko",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "ms",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "nl",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "no",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "pl",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "pt",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "ru",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "sv",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "th",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "tr",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "vi",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "drip-irrigation-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "drum-machine",
     language: "ar",
   },
