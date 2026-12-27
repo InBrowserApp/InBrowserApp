@@ -6798,6 +6798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "science",
+    name: "얇은 렌즈 방정식 계산기",
+    slug: "thin-lens-equation-calculator",
+  },
+  {
     category: "image",
     name: "TIFF 병합 및 분할",
     slug: "tiff-merger-splitter",

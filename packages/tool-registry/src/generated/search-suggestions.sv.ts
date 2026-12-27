@@ -6798,6 +6798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "science",
+    name: "Kalkylator för tunna linsens formel",
+    slug: "thin-lens-equation-calculator",
+  },
+  {
     category: "image",
     name: "Slå ihop och dela TIFF-filer",
     slug: "tiff-merger-splitter",

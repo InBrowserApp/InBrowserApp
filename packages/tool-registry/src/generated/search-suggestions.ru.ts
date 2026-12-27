@@ -6798,6 +6798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "science",
+    name: "Калькулятор формулы тонкой линзы",
+    slug: "thin-lens-equation-calculator",
+  },
+  {
     category: "image",
     name: "Объединение и разделение TIFF",
     slug: "tiff-merger-splitter",

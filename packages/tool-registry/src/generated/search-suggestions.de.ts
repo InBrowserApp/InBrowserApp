@@ -6798,6 +6798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "science",
+    name: "Linsengleichung berechnen",
+    slug: "thin-lens-equation-calculator",
+  },
+  {
     category: "image",
     name: "TIFF zusammenführen und aufteilen",
     slug: "tiff-merger-splitter",

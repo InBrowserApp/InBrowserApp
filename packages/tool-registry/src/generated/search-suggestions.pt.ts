@@ -6798,6 +6798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "science",
+    name: "Calculadora de lentes delgadas",
+    slug: "thin-lens-equation-calculator",
+  },
+  {
     category: "image",
     name: "Combinar e dividir arquivos TIFF",
     slug: "tiff-merger-splitter",

@@ -6798,6 +6798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "science",
+    name: "מחשבון משוואת העדשה הדקה",
+    slug: "thin-lens-equation-calculator",
+  },
+  {
     category: "image",
     name: "מיזוג ופיצול קובצי TIFF",
     slug: "tiff-merger-splitter",

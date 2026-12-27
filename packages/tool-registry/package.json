@@ -1366,6 +1366,7 @@
     "@tool/text-to-pdf-converter": "workspace:*",
     "@tool/text-wrapper": "workspace:*",
     "@tool/textgrid-editor": "workspace:*",
+    "@tool/thin-lens-equation-calculator": "workspace:*",
     "@tool/tiff-merger-splitter": "workspace:*",
     "@tool/tile-layout-planner": "workspace:*",
     "@tool/time-adder": "workspace:*",

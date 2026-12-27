@@ -182996,6 +182996,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["audio-pitch-analyzer", "ipa-keyboard"],
   },
   {
+    slug: "thin-lens-equation-calculator",
+    category: "science",
+    icon: "search",
+    tags: [
+      "thin lens equation calculator",
+      "focal length",
+      "image distance",
+      "object distance",
+      "lens formula",
+      "magnification",
+      "converging lens",
+      "diverging lens",
+      "ray diagram",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معادلة العدسة الرقيقة",
+        description:
+          "احسب مسافة الصورة أو الجسم أو البعد البؤري. اعرض التكبير وارتفاع الصورة ومخطط الأشعة لعدسة رقيقة مجمعة أو مفرقة.",
+      },
+      de: {
+        name: "Linsengleichung berechnen",
+        description:
+          "Berechne Bildweite, Gegenstandsweite oder Brennweite einer dünnen Linse. Sieh Vergrößerung, Bildhöhe und Strahlengang für Sammel- und Zerstreuungslinsen.",
+      },
+      en: {
+        name: "Thin Lens Equation Calculator",
+        description:
+          "Solve for image distance, object distance or focal length. See magnification, image height and a ray diagram for a converging or diverging thin lens.",
+      },
+      es: {
+        name: "Calculadora de lentes delgadas",
+        description:
+          "Calcula la distancia de imagen, distancia de objeto o distancia focal. Consulta el aumento, la altura de imagen y un diagrama de rayos para una lente delgada convergente o divergente.",
+      },
+      fr: {
+        name: "Calcul de lentille mince",
+        description:
+          "Calculez la distance focale, la distance objet ou la distance image. Visualisez les rayons, le grandissement et la taille de l’image pour les deux types de lentilles.",
+      },
+      he: {
+        name: "מחשבון משוואת העדשה הדקה",
+        description:
+          "חשבו מרחק דמות, מרחק עצם או אורך מוקד. צפו בהגדלה, בגובה הדמות ובתרשים קרניים לעדשה מרכזת או מפזרת.",
+      },
+      hi: {
+        name: "पतले लेंस समीकरण कैलकुलेटर",
+        description:
+          "प्रतिबिंब दूरी, वस्तु दूरी या फोकस दूरी निकालें। अभिसारी या अपसारी पतले लेंस का आवर्धन, प्रतिबिंब ऊँचाई और किरण आरेख देखें।",
+      },
+      id: {
+        name: "Kalkulator Persamaan Lensa Tipis",
+        description:
+          "Hitung jarak bayangan, jarak benda, atau panjang fokus dan lihat perbesaran serta diagram sinar lensa konvergen atau divergen.",
+      },
+      it: {
+        name: "Calcolatore delle lenti sottili",
+        description:
+          "Calcola distanza dell’immagine, distanza dell’oggetto o lunghezza focale. Visualizza ingrandimento, altezza dell’immagine e diagramma dei raggi per una lente sottile convergente o divergente.",
+      },
+      ja: {
+        name: "薄レンズの公式計算機",
+        description:
+          "像距離、物体距離、焦点距離を求め、収束・発散レンズの倍率、像の高さ、光線図を確認します。",
+      },
+      ko: {
+        name: "얇은 렌즈 방정식 계산기",
+        description:
+          "상거리, 물체거리 또는 초점거리를 구하고 수렴·발산 렌즈의 배율과 광선도를 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Persamaan Kanta Nipis",
+        description:
+          "Cari jarak imej, jarak objek atau jarak fokus serta lihat pembesaran dan rajah sinar kanta menumpu atau mencapah.",
+      },
+      nl: {
+        name: "Dunne-lensformule berekenen",
+        description:
+          "Bereken beeldafstand, voorwerpsafstand of brandpuntsafstand. Bekijk vergroting, beeldhoogte en een stralendiagram voor een convergerende of divergerende dunne lens.",
+      },
+      no: {
+        name: "Kalkulator for tynn linse",
+        description:
+          "Beregn bildeavstand, objektavstand eller brennvidde og se forstørrelse, bildehøyde og strålediagram.",
+      },
+      pl: {
+        name: "Kalkulator równania cienkiej soczewki",
+        description:
+          "Oblicz odległość obrazu, przedmiotu lub ogniskową. Zobacz powiększenie, wysokość obrazu i bieg promieni dla soczewki skupiającej lub rozpraszającej.",
+      },
+      pt: {
+        name: "Calculadora de lentes delgadas",
+        description:
+          "Calcule distância da imagem, distância do objeto ou distância focal. Veja ampliação, altura da imagem e diagrama de raios de uma lente delgada convergente ou divergente.",
+      },
+      ru: {
+        name: "Калькулятор формулы тонкой линзы",
+        description:
+          "Рассчитайте расстояние до изображения или предмета либо фокусное расстояние. Посмотрите увеличение, высоту изображения и ход лучей для собирающей или рассеивающей линзы.",
+      },
+      sv: {
+        name: "Kalkylator för tunna linsens formel",
+        description:
+          "Beräkna bildavstånd, föremålsavstånd eller brännvidd och se förstoring, bildhöjd och strålgång.",
+      },
+      th: {
+        name: "เครื่องคำนวณสมการเลนส์บาง",
+        description:
+          "หาตำแหน่งภาพ ระยะวัตถุ หรือทางยาวโฟกัส พร้อมกำลังขยาย ความสูงภาพ และแผนภาพรังสี",
+      },
+      tr: {
+        name: "İnce Mercek Denklemi Hesaplayıcı",
+        description:
+          "Görüntü uzaklığını, cisim uzaklığını veya odak uzaklığını bulun. Yakınsak ya da ıraksak ince mercek için büyütmeyi, görüntü yüksekliğini ve ışın şemasını görün.",
+      },
+      vi: {
+        name: "Công cụ tính phương trình thấu kính mỏng",
+        description:
+          "Tìm khoảng cách ảnh, khoảng cách vật hoặc tiêu cự; xem độ phóng đại, chiều cao ảnh và sơ đồ tia.",
+      },
+      "zh-CN": {
+        name: "薄透镜公式计算器",
+        description:
+          "已知任意两个量，求像距、物距或焦距。查看薄透镜的放大率、像高和成像光路图，判断凸透镜或凹透镜所成的是实像还是虚像。",
+      },
+      "zh-TW": {
+        name: "薄透鏡公式計算機",
+        description:
+          "求像距、物距或焦距，查看會聚或發散薄透鏡的放大率、像高及光線圖。",
+      },
+    },
+    relatedTools: [
+      "ray-optics-simulator",
+      "focal-length-simulator",
+      "telescope-magnification-calculator",
+    ],
+  },
+  {
     slug: "tiff-merger-splitter",
     category: "image",
     secondaryCategories: ["document"],
@@ -388736,6 +388874,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["speech-annotation"],
     relatedTools: ["audio-pitch-analyzer", "ipa-keyboard"],
+  },
+  "thin-lens-equation-calculator": {
+    slug: "thin-lens-equation-calculator",
+    category: "science",
+    icon: "search",
+    tags: [
+      "thin lens equation calculator",
+      "focal length",
+      "image distance",
+      "object distance",
+      "lens formula",
+      "magnification",
+      "converging lens",
+      "diverging lens",
+      "ray diagram",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معادلة العدسة الرقيقة",
+        description:
+          "احسب مسافة الصورة أو الجسم أو البعد البؤري. اعرض التكبير وارتفاع الصورة ومخطط الأشعة لعدسة رقيقة مجمعة أو مفرقة.",
+      },
+      de: {
+        name: "Linsengleichung berechnen",
+        description:
+          "Berechne Bildweite, Gegenstandsweite oder Brennweite einer dünnen Linse. Sieh Vergrößerung, Bildhöhe und Strahlengang für Sammel- und Zerstreuungslinsen.",
+      },
+      en: {
+        name: "Thin Lens Equation Calculator",
+        description:
+          "Solve for image distance, object distance or focal length. See magnification, image height and a ray diagram for a converging or diverging thin lens.",
+      },
+      es: {
+        name: "Calculadora de lentes delgadas",
+        description:
+          "Calcula la distancia de imagen, distancia de objeto o distancia focal. Consulta el aumento, la altura de imagen y un diagrama de rayos para una lente delgada convergente o divergente.",
+      },
+      fr: {
+        name: "Calcul de lentille mince",
+        description:
+          "Calculez la distance focale, la distance objet ou la distance image. Visualisez les rayons, le grandissement et la taille de l’image pour les deux types de lentilles.",
+      },
+      he: {
+        name: "מחשבון משוואת העדשה הדקה",
+        description:
+          "חשבו מרחק דמות, מרחק עצם או אורך מוקד. צפו בהגדלה, בגובה הדמות ובתרשים קרניים לעדשה מרכזת או מפזרת.",
+      },
+      hi: {
+        name: "पतले लेंस समीकरण कैलकुलेटर",
+        description:
+          "प्रतिबिंब दूरी, वस्तु दूरी या फोकस दूरी निकालें। अभिसारी या अपसारी पतले लेंस का आवर्धन, प्रतिबिंब ऊँचाई और किरण आरेख देखें।",
+      },
+      id: {
+        name: "Kalkulator Persamaan Lensa Tipis",
+        description:
+          "Hitung jarak bayangan, jarak benda, atau panjang fokus dan lihat perbesaran serta diagram sinar lensa konvergen atau divergen.",
+      },
+      it: {
+        name: "Calcolatore delle lenti sottili",
+        description:
+          "Calcola distanza dell’immagine, distanza dell’oggetto o lunghezza focale. Visualizza ingrandimento, altezza dell’immagine e diagramma dei raggi per una lente sottile convergente o divergente.",
+      },
+      ja: {
+        name: "薄レンズの公式計算機",
+        description:
+          "像距離、物体距離、焦点距離を求め、収束・発散レンズの倍率、像の高さ、光線図を確認します。",
+      },
+      ko: {
+        name: "얇은 렌즈 방정식 계산기",
+        description:
+          "상거리, 물체거리 또는 초점거리를 구하고 수렴·발산 렌즈의 배율과 광선도를 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Persamaan Kanta Nipis",
+        description:
+          "Cari jarak imej, jarak objek atau jarak fokus serta lihat pembesaran dan rajah sinar kanta menumpu atau mencapah.",
+      },
+      nl: {
+        name: "Dunne-lensformule berekenen",
+        description:
+          "Bereken beeldafstand, voorwerpsafstand of brandpuntsafstand. Bekijk vergroting, beeldhoogte en een stralendiagram voor een convergerende of divergerende dunne lens.",
+      },
+      no: {
+        name: "Kalkulator for tynn linse",
+        description:
+          "Beregn bildeavstand, objektavstand eller brennvidde og se forstørrelse, bildehøyde og strålediagram.",
+      },
+      pl: {
+        name: "Kalkulator równania cienkiej soczewki",
+        description:
+          "Oblicz odległość obrazu, przedmiotu lub ogniskową. Zobacz powiększenie, wysokość obrazu i bieg promieni dla soczewki skupiającej lub rozpraszającej.",
+      },
+      pt: {
+        name: "Calculadora de lentes delgadas",
+        description:
+          "Calcule distância da imagem, distância do objeto ou distância focal. Veja ampliação, altura da imagem e diagrama de raios de uma lente delgada convergente ou divergente.",
+      },
+      ru: {
+        name: "Калькулятор формулы тонкой линзы",
+        description:
+          "Рассчитайте расстояние до изображения или предмета либо фокусное расстояние. Посмотрите увеличение, высоту изображения и ход лучей для собирающей или рассеивающей линзы.",
+      },
+      sv: {
+        name: "Kalkylator för tunna linsens formel",
+        description:
+          "Beräkna bildavstånd, föremålsavstånd eller brännvidd och se förstoring, bildhöjd och strålgång.",
+      },
+      th: {
+        name: "เครื่องคำนวณสมการเลนส์บาง",
+        description:
+          "หาตำแหน่งภาพ ระยะวัตถุ หรือทางยาวโฟกัส พร้อมกำลังขยาย ความสูงภาพ และแผนภาพรังสี",
+      },
+      tr: {
+        name: "İnce Mercek Denklemi Hesaplayıcı",
+        description:
+          "Görüntü uzaklığını, cisim uzaklığını veya odak uzaklığını bulun. Yakınsak ya da ıraksak ince mercek için büyütmeyi, görüntü yüksekliğini ve ışın şemasını görün.",
+      },
+      vi: {
+        name: "Công cụ tính phương trình thấu kính mỏng",
+        description:
+          "Tìm khoảng cách ảnh, khoảng cách vật hoặc tiêu cự; xem độ phóng đại, chiều cao ảnh và sơ đồ tia.",
+      },
+      "zh-CN": {
+        name: "薄透镜公式计算器",
+        description:
+          "已知任意两个量，求像距、物距或焦距。查看薄透镜的放大率、像高和成像光路图，判断凸透镜或凹透镜所成的是实像还是虚像。",
+      },
+      "zh-TW": {
+        name: "薄透鏡公式計算機",
+        description:
+          "求像距、物距或焦距，查看會聚或發散薄透鏡的放大率、像高及光線圖。",
+      },
+    },
+    relatedTools: [
+      "ray-optics-simulator",
+      "focal-length-simulator",
+      "telescope-magnification-calculator",
+    ],
   },
   "tiff-merger-splitter": {
     slug: "tiff-merger-splitter",

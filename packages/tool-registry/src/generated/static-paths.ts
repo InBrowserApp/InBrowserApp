@@ -125030,6 +125030,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "thin-lens-equation-calculator",
+    language: "ar",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "de",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "en",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "es",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "fr",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "he",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "hi",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "id",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "it",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "ja",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "ko",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "ms",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "nl",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "no",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "pl",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "pt",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "ru",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "sv",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "th",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "tr",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "vi",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "thin-lens-equation-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "tiff-merger-splitter",
     language: "ar",
   },
