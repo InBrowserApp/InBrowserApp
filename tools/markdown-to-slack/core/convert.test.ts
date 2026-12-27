@@ -36,6 +36,7 @@ test.each([
   ],
   ["[Doc](//user@example.org/file)", "Doc"],
   ["![](https://user:password@example.org:bad/)", ""],
+  ["<https://user:password@example.org:bad/>", ""],
   ["---", "———"],
   ["[ref]: https://a.org", ""],
 ])("converts %s", (input, expected) => expect(convert(input)).toBe(expected))
