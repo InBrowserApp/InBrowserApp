@@ -6218,6 +6218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sourdough-starter-calculator",
   },
   {
+    category: "time",
+    name: "Cronograma de revisão espaçada",
+    slug: "spaced-repetition-schedule-generator",
+  },
+  {
     category: "audio",
     name: "Calculadora SPL para alto-falantes",
     slug: "speaker-spl-calculator",

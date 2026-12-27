@@ -6218,6 +6218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sourdough-starter-calculator",
   },
   {
+    category: "time",
+    name: "Penjana Jadual Ulang Kaji Berjarak",
+    slug: "spaced-repetition-schedule-generator",
+  },
+  {
     category: "audio",
     name: "Kalkulator SPL Pembesar Suara",
     slug: "speaker-spl-calculator",

@@ -114358,6 +114358,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "spaced-repetition-schedule-generator",
+    language: "ar",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "de",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "en",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "es",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "fr",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "he",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "hi",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "id",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "it",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "ja",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "ko",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "ms",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "nl",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "no",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "pl",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "pt",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "ru",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "sv",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "th",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "tr",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "vi",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "spaced-repetition-schedule-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "speaker-spl-calculator",
     language: "ar",
   },

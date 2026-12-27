@@ -6218,6 +6218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sourdough-starter-calculator",
   },
   {
+    category: "time",
+    name: "Lernplan mit Spaced Repetition erstellen",
+    slug: "spaced-repetition-schedule-generator",
+  },
+  {
     category: "audio",
     name: "Lautsprecher-Schalldruckrechner",
     slug: "speaker-spl-calculator",

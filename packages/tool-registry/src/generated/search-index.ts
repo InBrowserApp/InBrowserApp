@@ -162019,6 +162019,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "spaced-repetition-schedule-generator",
+    category: "time",
+    icon: "calendar-clock",
+    tags: [
+      "spaced repetition schedule",
+      "spaced practice",
+      "study planner",
+      "review dates",
+      "revision timetable",
+      "1 3 7 14 30",
+      "exam revision",
+      "study calendar",
+      "active recall",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء جدول التكرار المتباعد",
+        description:
+          "حوّل قائمة موضوعاتك إلى خطة مذاكرة يومية. حدّد أيام المراجعة وأنهِ الخطة قبل الامتحان ونزّل جدول التكرار المتباعد بصيغة ‎.ics لإضافته إلى تقويمك.",
+      },
+      de: {
+        name: "Lernplan mit Spaced Repetition erstellen",
+        description:
+          "Erstelle einen täglichen Lernplan aus deiner Themenliste. Lege Wiederholungstage fest, plane bis zur Prüfung und exportiere den Plan als Kalenderdatei (.ics).",
+      },
+      en: {
+        name: "Spaced Repetition Schedule Generator",
+        description:
+          "Turn a topic list into a daily study plan. Set review days, stop before an exam and export your spaced repetition schedule to a calendar file (.ics).",
+      },
+      es: {
+        name: "Plan de estudio con repetición espaciada",
+        description:
+          "Convierte una lista de temas en un plan diario. Elige los días de repaso, termina antes del examen y exporta el plan a tu calendario en formato .ics.",
+      },
+      fr: {
+        name: "Planning de révision par répétition espacée",
+        description:
+          "Créez un planning quotidien à partir de vos sujets. Choisissez les jours de révision, arrêtez-vous avant l’examen et exportez le planning au format .ics.",
+      },
+      he: {
+        name: "יצירת לוח חזרות במרווחי זמן",
+        description:
+          "הפכו רשימת נושאים לתוכנית לימוד יומית. קבעו מועדי חזרה, סיימו ללמוד לפני הבחינה והורידו את התוכנית כקובץ ‎.ics לייבוא ליומן.",
+      },
+      hi: {
+        name: "स्पेस्ड रिपीटिशन टाइमटेबल बनाएँ",
+        description:
+          "विषयों की सूची से रोज़ की पढ़ाई का प्लान बनाएँ। रिविज़न के दिन तय करें, शेड्यूल परीक्षा से पहले तक रखें और कैलेंडर फ़ाइल (.ics) डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Jadwal Belajar Spaced Repetition",
+        description:
+          "Ubah daftar topik menjadi jadwal belajar harian. Atur hari pengulangan, batasi jadwal hingga sehari sebelum ujian, lalu ekspor ke file kalender (.ics).",
+      },
+      it: {
+        name: "Piano di studio con ripetizione dilazionata",
+        description:
+          "Trasforma gli argomenti in un piano di studio giornaliero. Scegli i giorni di ripasso, fermati prima dell’esame ed esporta il calendario in formato .ics.",
+      },
+      ja: {
+        name: "間隔反復学習スケジュール作成ツール",
+        description:
+          "学習項目のリストから毎日の学習計画を作成。復習日を指定し、試験前日までの予定をカレンダーファイル（.ics）に書き出せます。",
+      },
+      ko: {
+        name: "간격 반복 학습 계획표 만들기",
+        description:
+          "학습 주제 목록으로 매일의 공부 계획을 세우세요. 복습 날짜를 정하고 시험 전날까지만 일정을 배정한 뒤 캘린더 파일(.ics)로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Jadual Ulang Kaji Berjarak",
+        description:
+          "Tukar senarai topik kepada rancangan belajar harian. Tetapkan hari ulang kaji, tamatkan jadual sebelum peperiksaan dan eksport ke fail kalendar (.ics).",
+      },
+      nl: {
+        name: "Studieplanning voor gespreid herhalen",
+        description:
+          "Maak een dagplanning van je onderwerpen. Kies wanneer je herhaalt, stop vóór je examen en exporteer je studieplanning als agendabestand (.ics).",
+      },
+      no: {
+        name: "Studieplan med spredt repetisjon",
+        description:
+          "Lag en daglig leseplan fra en liste med temaer. Velg repetisjonsdager, avslutt før eksamen og eksporter planen som en kalenderfil (.ics).",
+      },
+      pl: {
+        name: "Generator planu powtórek w odstępach czasu",
+        description:
+          "Zamień listę tematów w plan nauki na każdy dzień. Ustal terminy powtórek, zakończ naukę przed egzaminem i pobierz plan do kalendarza w pliku .ics.",
+      },
+      pt: {
+        name: "Cronograma de revisão espaçada",
+        description:
+          "Transforme sua lista de tópicos em um plano diário de estudos. Defina os dias de revisão, termine antes da prova e exporte o cronograma para a agenda em .ics.",
+      },
+      ru: {
+        name: "Генератор расписания интервальных повторений",
+        description:
+          "Составьте план занятий по дням из списка тем. Задайте сроки повторений, завершите занятия до экзамена и скачайте расписание для календаря в формате .ics.",
+      },
+      sv: {
+        name: "Studieplan för utspridd repetition",
+        description:
+          "Gör ett dagsschema av din ämneslista. Välj när du ska repetera, avsluta före provet och exportera studieplanen som en kalenderfil (.ics).",
+      },
+      th: {
+        name: "เครื่องมือจัดตารางทบทวนแบบเว้นระยะ",
+        description:
+          "เปลี่ยนรายการหัวข้อเป็นตารางอ่านหนังสือรายวัน กำหนดวันทบทวน จัดตารางให้จบก่อนสอบ และส่งออกเป็นไฟล์ปฏิทิน (.ics)",
+      },
+      tr: {
+        name: "Aralıklı tekrar programı oluşturucu",
+        description:
+          "Konu listenizden günlük çalışma programı oluşturun. Tekrar günlerini belirleyin, programı sınavdan önce bitirin ve takviminize eklemek için .ics dosyasını indirin.",
+      },
+      vi: {
+        name: "Tạo lịch ôn tập ngắt quãng",
+        description:
+          "Lập kế hoạch học hằng ngày từ danh sách chủ đề. Chọn ngày ôn tập, giới hạn lịch đến trước ngày thi và xuất lịch ôn tập ngắt quãng thành tệp lịch (.ics).",
+      },
+      "zh-CN": {
+        name: "间隔复习计划生成器",
+        description:
+          "根据学习主题生成每日学习计划。自定义间隔复习的时间，安排在考试前完成，并将复习计划导出为日历文件（.ics）。",
+      },
+      "zh-TW": {
+        name: "間隔複習計畫產生器",
+        description:
+          "將主題清單排成每日讀書計畫，自訂複習時間，讓進度安排在考試前結束，並將間隔複習計畫匯出為行事曆檔案（.ics）。",
+      },
+    },
+  },
+  {
     slug: "speaker-spl-calculator",
     category: "audio",
     secondaryCategories: ["science"],

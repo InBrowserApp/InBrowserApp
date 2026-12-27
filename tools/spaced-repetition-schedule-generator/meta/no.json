@@ -1,0 +1,4 @@
+{
+  "name": "Studieplan med spredt repetisjon",
+  "description": "Lag en daglig leseplan fra en liste med temaer. Velg repetisjonsdager, avslutt før eksamen og eksporter planen som en kalenderfil (.ics)."
+}

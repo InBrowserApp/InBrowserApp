@@ -1,0 +1,4 @@
+{
+  "name": "Pembuat Jadwal Belajar Spaced Repetition",
+  "description": "Ubah daftar topik menjadi jadwal belajar harian. Atur hari pengulangan, batasi jadwal hingga sehari sebelum ujian, lalu ekspor ke file kalender (.ics)."
+}

@@ -6218,6 +6218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sourdough-starter-calculator",
   },
   {
+    category: "time",
+    name: "間隔反復学習スケジュール作成ツール",
+    slug: "spaced-repetition-schedule-generator",
+  },
+  {
     category: "audio",
     name: "スピーカー音圧レベル計算ツール",
     slug: "speaker-spl-calculator",
