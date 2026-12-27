@@ -3249,6 +3249,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Pembetulan Suhu Hidrometer",
+    slug: "hydrometer-temperature-correction",
+  },
+  {
+    category: "science",
     name: "Kalkulator Tekanan Hidrostatik",
     slug: "hydrostatic-pressure-calculator",
   },

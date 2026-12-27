@@ -3249,6 +3249,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Hydrometer Temperature Correction Calculator",
+    slug: "hydrometer-temperature-correction",
+  },
+  {
+    category: "science",
     name: "Hydrostatic Pressure Calculator",
     slug: "hydrostatic-pressure-calculator",
   },

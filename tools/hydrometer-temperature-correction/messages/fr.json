@@ -1,0 +1,19 @@
+{
+  "readings": "Relevés du densimètre",
+  "gravity": "Densité relative mesurée",
+  "hint": "Saisissez 1,050 ou 1050 avec quatre décimales au maximum.",
+  "sample": "Température de l’échantillon",
+  "calibration": "Température de calibration",
+  "presets": "Températures de calibration courantes",
+  "unit": "Unité de température",
+  "gravityError": "Saisissez une densité relative entre 0,900 et 1,300 avec quatre décimales au maximum.",
+  "tempError": "Saisissez une température entre {min} et {max}.",
+  "result": "Densité relative corrigée",
+  "change": "Variation de densité relative",
+  "empty": "Saisissez un relevé et les deux températures.",
+  "note": "Pour une mesure plus fiable, rapprochez la température de l’échantillon de celle indiquée sur le densimètre.",
+  "copy": "Copier la densité corrigée",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "reset": "Réinitialiser"
+}

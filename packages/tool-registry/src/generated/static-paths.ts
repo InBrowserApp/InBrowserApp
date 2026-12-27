@@ -59710,6 +59710,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "hydrometer-temperature-correction",
+    language: "ar",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "de",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "en",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "es",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "fr",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "he",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "hi",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "id",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "it",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "ja",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "ko",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "ms",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "nl",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "no",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "pl",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "pt",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "ru",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "sv",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "th",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "tr",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "vi",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "zh-CN",
+  },
+  {
+    slug: "hydrometer-temperature-correction",
+    language: "zh-TW",
+  },
+  {
     slug: "hydrostatic-pressure-calculator",
     language: "ar",
   },

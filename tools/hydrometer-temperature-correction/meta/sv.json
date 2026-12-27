@@ -1,0 +1,4 @@
+{
+  "name": "Korrigera SG för temperatur",
+  "description": "Korrigera hydrometerns mätvärde vid bryggning utifrån provets och instrumentets kalibreringstemperatur i °C eller °F. Kopiera korrigerad densitet för att beräkna alkoholhalten."
+}

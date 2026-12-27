@@ -1,0 +1,4 @@
+{
+  "name": "Correção de temperatura do densímetro",
+  "description": "Corrija a leitura do densímetro de cerveja conforme a temperatura da amostra e a calibração em °C ou °F. Copie a densidade corrigida para calcular o teor alcoólico."
+}

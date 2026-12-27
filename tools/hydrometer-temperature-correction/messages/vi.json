@@ -1,0 +1,19 @@
+{
+  "readings": "Số đo tỷ trọng kế",
+  "gravity": "Tỷ trọng đo được",
+  "hint": "Nhập 1,050 hoặc 1050. Tối đa bốn chữ số thập phân.",
+  "sample": "Nhiệt độ mẫu",
+  "calibration": "Nhiệt độ hiệu chuẩn",
+  "presets": "Nhiệt độ hiệu chuẩn thường gặp",
+  "unit": "Đơn vị nhiệt độ",
+  "gravityError": "Nhập tỷ trọng từ 0,900 đến 1,300 với tối đa bốn chữ số thập phân.",
+  "tempError": "Nhập nhiệt độ từ {min} đến {max}.",
+  "result": "Tỷ trọng đã hiệu chỉnh",
+  "change": "Thay đổi tỷ trọng",
+  "empty": "Nhập số đo và cả hai nhiệt độ.",
+  "note": "Để số đo đáng tin cậy hơn, đưa mẫu về gần nhiệt độ hiệu chuẩn ghi trên tỷ trọng kế.",
+  "copy": "Sao chép SG đã hiệu chỉnh",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "reset": "Đặt lại"
+}

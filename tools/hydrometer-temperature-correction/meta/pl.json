@@ -1,0 +1,4 @@
+{
+  "name": "Korekta temperatury areometru",
+  "description": "Skoryguj odczyt areometru piwowarskiego według temperatury próbki i kalibracji w °C lub °F. Skopiuj wynik do obliczenia zawartości alkoholu."
+}

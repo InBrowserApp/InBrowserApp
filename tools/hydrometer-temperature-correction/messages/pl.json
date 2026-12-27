@@ -1,0 +1,19 @@
+{
+  "readings": "Odczyty areometru",
+  "gravity": "Zmierzona gęstość względna",
+  "hint": "Wpisz 1,050 lub 1050, maksymalnie cztery miejsca po przecinku.",
+  "sample": "Temperatura próbki",
+  "calibration": "Temperatura kalibracji",
+  "presets": "Typowe temperatury kalibracji",
+  "unit": "Jednostka temperatury",
+  "gravityError": "Wpisz gęstość od 0,900 do 1,300, maksymalnie cztery miejsca po przecinku.",
+  "tempError": "Wpisz temperaturę od {min} do {max}.",
+  "result": "Skorygowana gęstość względna",
+  "change": "Zmiana gęstości względnej",
+  "empty": "Wpisz odczyt i obie temperatury.",
+  "note": "Aby uzyskać bardziej wiarygodny odczyt, zbliż temperaturę próbki do temperatury kalibracji podanej na areometrze.",
+  "copy": "Kopiuj skorygowane SG",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "reset": "Resetuj"
+}

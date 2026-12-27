@@ -1,0 +1,19 @@
+{
+  "readings": "Bacaan hidrometer",
+  "gravity": "Graviti tentu yang diukur",
+  "hint": "Masukkan 1.050 atau 1050. Gunakan sehingga empat tempat perpuluhan.",
+  "sample": "Suhu sampel",
+  "calibration": "Suhu penentukuran",
+  "presets": "Suhu penentukuran lazim",
+  "unit": "Unit suhu",
+  "gravityError": "Masukkan graviti tentu dari 0.900 hingga 1.300 dengan sehingga empat tempat perpuluhan.",
+  "tempError": "Masukkan suhu dari {min} hingga {max}.",
+  "result": "Graviti tentu yang dibetulkan",
+  "change": "Perubahan graviti tentu",
+  "empty": "Masukkan bacaan dan kedua-dua suhu.",
+  "note": "Untuk bacaan yang lebih boleh dipercayai, dekatkan suhu sampel kepada suhu penentukuran yang tertera pada hidrometer.",
+  "copy": "Salin SG yang dibetulkan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "reset": "Set semula"
+}

@@ -3249,6 +3249,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Korrigera SG för temperatur",
+    slug: "hydrometer-temperature-correction",
+  },
+  {
+    category: "science",
     name: "Beräkna hydrostatiskt tryck",
     slug: "hydrostatic-pressure-calculator",
   },

@@ -3249,6 +3249,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Hiệu chỉnh nhiệt độ tỷ trọng kế",
+    slug: "hydrometer-temperature-correction",
+  },
+  {
+    category: "science",
     name: "Máy tính áp suất thủy tĩnh",
     slug: "hydrostatic-pressure-calculator",
   },

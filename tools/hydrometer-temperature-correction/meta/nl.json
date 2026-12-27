@@ -1,0 +1,4 @@
+{
+  "name": "Temperatuurcorrectie voor hydrometers",
+  "description": "Corrigeer een hydrometermeting bij het brouwen op basis van de monster- en kalibratietemperatuur in °C of °F. Kopieer de gecorrigeerde dichtheid voor de alcoholberekening."
+}

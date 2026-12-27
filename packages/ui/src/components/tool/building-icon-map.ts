@@ -6,6 +6,7 @@ import {
   Fence,
   House,
   Snowflake,
+  Thermometer,
 } from "@workspace/ui/icons"
 
 export const buildingIcons = {
@@ -16,4 +17,5 @@ export const buildingIcons = {
   fence: Fence,
   house: House,
   snowflake: Snowflake,
+  thermometer: Thermometer,
 }

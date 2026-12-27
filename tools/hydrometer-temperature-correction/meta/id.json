@@ -1,0 +1,4 @@
+{
+  "name": "Koreksi Suhu Hidrometer",
+  "description": "Koreksi pembacaan hidrometer pembuatan bir berdasarkan suhu sampel dan suhu kalibrasi dalam °C atau °F. Salin berat jenis terkoreksi untuk menghitung ABV."
+}

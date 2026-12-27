@@ -3249,6 +3249,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "ปรับแก้อุณหภูมิไฮโดรมิเตอร์",
+    slug: "hydrometer-temperature-correction",
+  },
+  {
+    category: "science",
     name: "เครื่องคำนวณความดันสถิตของของเหลว",
     slug: "hydrostatic-pressure-calculator",
   },

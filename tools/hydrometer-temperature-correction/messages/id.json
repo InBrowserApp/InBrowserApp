@@ -1,0 +1,19 @@
+{
+  "readings": "Pembacaan hidrometer",
+  "gravity": "Berat jenis terukur",
+  "hint": "Masukkan 1,050 atau 1050. Maksimal empat angka desimal.",
+  "sample": "Suhu sampel",
+  "calibration": "Suhu kalibrasi",
+  "presets": "Suhu kalibrasi umum",
+  "unit": "Satuan suhu",
+  "gravityError": "Masukkan berat jenis dari 0,900 sampai 1,300 dengan maksimal empat angka desimal.",
+  "tempError": "Masukkan suhu dari {min} sampai {max}.",
+  "result": "Berat jenis terkoreksi",
+  "change": "Perubahan berat jenis",
+  "empty": "Masukkan pembacaan dan kedua suhu.",
+  "note": "Agar pembacaan lebih andal, dekatkan suhu sampel ke suhu kalibrasi yang tertera pada hidrometer.",
+  "copy": "Salin SG terkoreksi",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "reset": "Atur ulang"
+}

@@ -3249,6 +3249,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Temperatuurcorrectie voor hydrometers",
+    slug: "hydrometer-temperature-correction",
+  },
+  {
+    category: "science",
     name: "Hydrostatische druk berekenen",
     slug: "hydrostatic-pressure-calculator",
   },

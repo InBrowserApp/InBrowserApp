@@ -3249,6 +3249,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "תיקון טמפרטורה להידרומטר",
+    slug: "hydrometer-temperature-correction",
+  },
+  {
+    category: "science",
     name: "מחשבון לחץ הידרוסטטי",
     slug: "hydrostatic-pressure-calculator",
   },
