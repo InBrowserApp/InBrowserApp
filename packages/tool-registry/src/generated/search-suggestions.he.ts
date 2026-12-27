@@ -3498,6 +3498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "iso-week-number-calculator",
   },
   {
+    category: "pdf",
+    name: "מחולל נייר איזומטרי",
+    slug: "isometric-paper-generator",
+  },
+  {
     category: "developer",
     name: "ממיר ISZ ל־ISO",
     slug: "isz-to-iso-converter",

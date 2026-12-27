@@ -3498,6 +3498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "iso-week-number-calculator",
   },
   {
+    category: "pdf",
+    name: "Skapa isometriskt papper",
+    slug: "isometric-paper-generator",
+  },
+  {
     category: "developer",
     name: "ISZ till ISO-konverterare",
     slug: "isz-to-iso-converter",

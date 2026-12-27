@@ -3498,6 +3498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "iso-week-number-calculator",
   },
   {
+    category: "pdf",
+    name: "Tạo giấy isometric để vẽ hình chiếu trục đo",
+    slug: "isometric-paper-generator",
+  },
+  {
     category: "developer",
     name: "Trình chuyển ISZ sang ISO",
     slug: "isz-to-iso-converter",

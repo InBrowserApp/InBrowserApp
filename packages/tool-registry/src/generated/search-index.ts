@@ -91143,6 +91143,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "isometric-paper-generator",
+    category: "pdf",
+    secondaryCategories: ["math", "diagram"],
+    icon: "box",
+    tags: [
+      "isometric graph paper",
+      "isometric dot paper",
+      "triangular grid",
+      "equilateral triangle paper",
+      "30 degree grid",
+      "3D sketches",
+      "printable PDF",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد ورق الرسم الأيزومتري",
+        description:
+          "أنشئ ورق رسم متساوي القياس بخطوط أو نقاط لرسم أشكال ثلاثية الأبعاد. اختر طول ضلع المثلث واتجاه الشبكة ومقاس الورق ثم نزّل ملف PDF للطباعة على A4 أو US Letter.",
+      },
+      de: {
+        name: "Isometriepapier erstellen",
+        description:
+          "Erstelle Isometriepapier mit Linien oder Punkten für 3D-Skizzen. Wähle die Seitenlänge der Dreiecke, Rasterrichtung und Papierformat und lade ein PDF in A4 oder US Letter herunter.",
+      },
+      en: {
+        name: "Isometric Paper Generator",
+        description:
+          "Make printable isometric graph paper or dot paper for 3D sketches. Choose a triangle side length, grid direction and page size, then download an A4 or US Letter PDF.",
+      },
+      es: {
+        name: "Generador de papel isométrico",
+        description:
+          "Crea papel isométrico de líneas o puntos para bocetos en 3D. Elige el lado de los triángulos, la orientación de la cuadrícula y el tamaño del papel. Descarga el PDF en A4 o Carta.",
+      },
+      fr: {
+        name: "Générateur de papier isométrique",
+        description:
+          "Créez du papier isométrique à lignes ou à points pour vos croquis en 3D. Choisissez le côté des triangles, l’orientation de la grille et le format, puis téléchargez le PDF A4 ou US Letter.",
+      },
+      he: {
+        name: "מחולל נייר איזומטרי",
+        description:
+          "צרו נייר איזומטרי להדפסה עם רשת קווים או נקודות לסקיצות תלת־ממדיות. בחרו אורך צלע, כיוון רשת וגודל נייר והורידו קובץ PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "आइसोमेट्रिक पेपर जनरेटर",
+        description:
+          "3D स्केच के लिए रेखाओं या बिंदुओं वाला आइसोमेट्रिक ग्राफ़ पेपर बनाएँ। त्रिभुज की भुजा की लंबाई, ग्रिड की दिशा और कागज़ का आकार चुनें। प्रिंट के लिए A4 या US Letter PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Kertas Isometrik",
+        description:
+          "Buat kertas isometrik bergaris atau bertitik untuk sketsa 3D. Pilih panjang sisi segitiga, arah kisi, dan ukuran kertas, lalu unduh PDF A4 atau US Letter siap cetak.",
+      },
+      it: {
+        name: "Generatore di carta isometrica",
+        description:
+          "Crea carta isometrica a linee o a punti per schizzi in 3D. Scegli il lato dei triangoli, l’orientamento della griglia e il formato della pagina. Scarica il PDF in A4 o US Letter.",
+      },
+      ja: {
+        name: "アイソメ用紙作成ツール",
+        description:
+          "立体スケッチ用の等角方眼紙やドット用紙を作成。正三角形の一辺の長さ、方眼の向き、用紙サイズを選び、A4または米国レターの印刷用PDFをダウンロードできます。",
+      },
+      ko: {
+        name: "등각 모눈종이 만들기",
+        description:
+          "입체 스케치에 쓸 등각 모눈종이나 등각 점 종이를 만드세요. 정삼각형의 한 변 길이와 격자 방향, 용지 크기를 선택하고 인쇄용 A4 또는 미국 레터 PDF로 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Kertas Isometrik",
+        description:
+          "Hasilkan kertas graf isometrik atau kertas titik isometrik untuk lakaran 3D. Pilih panjang sisi segi tiga, arah grid dan saiz kertas, kemudian muat turun PDF A4 atau US Letter untuk dicetak.",
+      },
+      nl: {
+        name: "Isometrisch papier maken",
+        description:
+          "Maak isometrisch papier met lijnen of stippen voor 3D-schetsen. Kies de lengte van de driehoekszijden, de rasterrichting en het papierformaat. Download de pdf op A4 of US Letter.",
+      },
+      no: {
+        name: "Lag isometrisk papir",
+        description:
+          "Lag isometrisk papir med linjer eller prikker til 3D-skisser. Velg sidelengde på trekantene, retning på rutenettet og papirformat. Last ned en PDF i A4 eller US Letter.",
+      },
+      pl: {
+        name: "Generator papieru izometrycznego",
+        description:
+          "Przygotuj papier izometryczny w linie lub kropki do szkiców 3D. Wybierz długość boku trójkąta, kierunek siatki i format arkusza. Pobierz PDF do druku na A4 lub US Letter.",
+      },
+      pt: {
+        name: "Gerador de papel isométrico",
+        description:
+          "Crie papel isométrico com linhas ou pontos para esboços em 3D. Escolha o lado dos triângulos, a orientação da malha e o tamanho da folha. Baixe o PDF em A4 ou Carta.",
+      },
+      ru: {
+        name: "Генератор изометрической сетки для печати",
+        description:
+          "Создайте бумагу с изометрической сеткой из линий или точек для объёмных эскизов. Выберите длину стороны треугольника и направление сетки. Скачайте PDF формата A4 или US Letter.",
+      },
+      sv: {
+        name: "Skapa isometriskt papper",
+        description:
+          "Skapa isometriskt papper med linjer eller prickar för 3D-skisser. Välj trianglarnas sidlängd, rutnätets riktning och pappersformat. Ladda ner en PDF i A4 eller US Letter.",
+      },
+      th: {
+        name: "เครื่องมือสร้างกระดาษไอโซเมตริก",
+        description:
+          "สร้างกระดาษกราฟหรือกระดาษจุดไอโซเมตริกสำหรับร่างภาพ 3 มิติ เลือกความยาวด้านของรูปสามเหลี่ยม ทิศทางเส้นกริด และขนาดกระดาษ แล้วดาวน์โหลด PDF ขนาด A4 หรือ US Letter สำหรับพิมพ์",
+      },
+      tr: {
+        name: "İzometrik Kâğıt Oluşturucu",
+        description:
+          "Üç boyutlu çizimler için çizgili veya noktalı izometrik kâğıt hazırlayın. Üçgenin kenar uzunluğunu, ızgara yönünü ve kâğıt boyutunu seçip A4 veya US Letter boyutunda PDF indirin.",
+      },
+      vi: {
+        name: "Tạo giấy isometric để vẽ hình chiếu trục đo",
+        description:
+          "Tạo giấy kẻ lưới hoặc giấy chấm isometric để phác thảo hình 3D. Chọn độ dài cạnh tam giác, hướng lưới và khổ giấy rồi tải PDF khổ A4 hoặc US Letter để in.",
+      },
+      "zh-CN": {
+        name: "等轴测网格纸生成器",
+        description:
+          "制作适合画立体草图的等轴测网格纸或点阵纸。选择等边三角形的边长、网格方向和纸张大小，下载可打印的 A4 或美式 Letter 尺寸 PDF。",
+      },
+      "zh-TW": {
+        name: "等角格紙產生器",
+        description:
+          "製作適合繪製立體草圖的等角格紙或等角點紙。選擇正三角形邊長、格線方向與紙張大小，下載可列印的 A4 或美規 Letter 尺寸 PDF。",
+      },
+    },
+  },
+  {
     slug: "isz-to-iso-converter",
     category: "developer",
     icon: "arrow-left-right",
