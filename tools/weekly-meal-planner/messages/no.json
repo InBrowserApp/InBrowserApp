@@ -1,0 +1,16 @@
+{
+  "first": "Ukens første dag",
+  "print": "Skriv ut eller lagre som PDF",
+  "clear": "Tøm",
+  "undo": "Angre tømming",
+  "day": "Dag",
+  "breakfast": "Frokost",
+  "lunch": "Lunsj",
+  "dinner": "Middag",
+  "list": "Handleliste",
+  "hint": "Legg til én vare per linje.",
+  "copy": "Kopier liste",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere",
+  "title": "Ukemeny"
+}

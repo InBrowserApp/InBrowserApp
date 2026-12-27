@@ -1,0 +1,16 @@
+{
+  "first": "Eerste dag van de week",
+  "print": "Afdrukken of opslaan als pdf",
+  "clear": "Wissen",
+  "undo": "Wissen ongedaan maken",
+  "day": "Dag",
+  "breakfast": "Ontbijt",
+  "lunch": "Lunch",
+  "dinner": "Avondeten",
+  "list": "Boodschappenlijst",
+  "hint": "Voeg één product per regel toe.",
+  "copy": "Lijst kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "title": "Weekmenu"
+}

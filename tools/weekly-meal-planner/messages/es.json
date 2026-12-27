@@ -1,0 +1,16 @@
+{
+  "first": "Primer día de la semana",
+  "print": "Imprimir o guardar en PDF",
+  "clear": "Borrar",
+  "undo": "Deshacer borrado",
+  "day": "Día",
+  "breakfast": "Desayuno",
+  "lunch": "Almuerzo",
+  "dinner": "Cena",
+  "list": "Lista de la compra",
+  "hint": "Añade un producto por línea.",
+  "copy": "Copiar lista",
+  "copied": "Copiada",
+  "failed": "No se pudo copiar",
+  "title": "Menú semanal"
+}

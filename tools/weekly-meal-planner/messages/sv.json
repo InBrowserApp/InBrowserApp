@@ -1,0 +1,16 @@
+{
+  "first": "Veckans första dag",
+  "print": "Skriv ut eller spara som PDF",
+  "clear": "Rensa",
+  "undo": "Ångra rensning",
+  "day": "Dag",
+  "breakfast": "Frukost",
+  "lunch": "Lunch",
+  "dinner": "Middag",
+  "list": "Inköpslista",
+  "hint": "Lägg till en vara per rad.",
+  "copy": "Kopiera lista",
+  "copied": "Kopierad",
+  "failed": "Kunde inte kopiera",
+  "title": "Veckomeny"
+}

@@ -5,6 +5,7 @@ import {
   Moon,
   Sun,
   Timer,
+  Utensils,
 } from "@workspace/ui/icons"
 
 export const timeIcons = {
@@ -14,4 +15,5 @@ export const timeIcons = {
   moon: Moon,
   sun: Sun,
   timer: Timer,
+  utensils: Utensils,
 }

@@ -131838,6 +131838,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "weekly-meal-planner",
+    language: "ar",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "de",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "en",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "es",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "fr",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "he",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "hi",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "id",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "it",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "ja",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "ko",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "ms",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "nl",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "no",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "pl",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "pt",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "ru",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "sv",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "th",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "tr",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "vi",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "zh-CN",
+  },
+  {
+    slug: "weekly-meal-planner",
+    language: "zh-TW",
+  },
+  {
     slug: "weighted-average-calculator",
     language: "ar",
   },

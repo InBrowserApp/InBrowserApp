@@ -1,0 +1,16 @@
+{
+  "first": "Hari pertama minggu",
+  "print": "Cetak atau simpan PDF",
+  "clear": "Hapus",
+  "undo": "Urungkan penghapusan",
+  "day": "Hari",
+  "breakfast": "Sarapan",
+  "lunch": "Makan siang",
+  "dinner": "Makan malam",
+  "list": "Daftar belanja",
+  "hint": "Masukkan satu item per baris.",
+  "copy": "Salin daftar",
+  "copied": "Tersalin",
+  "failed": "Tidak dapat menyalin",
+  "title": "Menu mingguan"
+}

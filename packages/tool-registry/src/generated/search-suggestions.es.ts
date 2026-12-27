@@ -7168,6 +7168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "time",
+    name: "Planificador semanal de comidas",
+    slug: "weekly-meal-planner",
+  },
+  {
     category: "math",
     name: "Calculadora de media ponderada",
     slug: "weighted-average-calculator",
