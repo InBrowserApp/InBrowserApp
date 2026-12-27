@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState } from "react"
+import { flushSync } from "react-dom"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -66,7 +67,7 @@ export default function ConfusionMatrixCalculator({
             onFocus={(e) => e.currentTarget.select()}
             onPaste={(e) => {
               const text = e.clipboardData.getData("text")
-              if (!text.includes("\t") && !/[\n\r,]/.test(text.trim())) return
+              if (!text.includes("\t") && !/[\n\r,[]/.test(text.trim())) return
               e.preventDefault()
               const table = pasteTable(text)
               if (table) update(table)
@@ -118,8 +119,9 @@ export default function ConfusionMatrixCalculator({
             size="sm"
             variant="ghost"
             onClick={() => {
-              update(empty ? example : blank)
+              flushSync(() => update(empty ? example : blank))
               first.current?.focus()
+              if (empty) first.current?.select()
             }}
           >
             {empty ? <BookOpen /> : <Eraser />}

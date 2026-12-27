@@ -26,6 +26,19 @@ test("reads actual rows and predicted columns from a spreadsheet or CSV", () => 
   })
   expect(r.balanced).toBeCloseTo(0.85)
 })
+test("accepts printed NumPy matrices and nested lists without guessing the shape", () => {
+  const expected = { tn: "123", fp: "0", fn: "5", tp: "60" }
+  expect(pasteTable("[[123   0]\n [  5  60]]\n")).toEqual(expected)
+  expect(pasteTable("[[123, 0], [5, 60]]")).toEqual(expected)
+  for (const s of [
+    "[[1 2 3]\n [4 5 6]]",
+    "[[1, 2, 3, 4]]",
+    "[[1,2],[3]]",
+    "[[1.5 2]\n [3 4]]",
+  ])
+    expect(pasteTable(s)).toBeNull()
+})
+
 test("distinguishes zero from an undefined denominator", () => {
   expect(metrics(50, 0, 0, 0)).toMatchObject({
     accuracy: 1,
@@ -62,7 +75,7 @@ test("edits, pastes, recovers, copies and restores the example", () => {
   const writeText = vi.fn()
   vi.stubGlobal("navigator", { clipboard: { writeText } })
   render(<Calculator lang="en" messages={m} />)
-  const first = screen.getByLabelText("True negatives (TN)")
+  const first = screen.getByLabelText<HTMLInputElement>("True negatives (TN)")
   const click = (name: string) =>
     fireEvent.click(screen.getByRole("button", { name }))
   const paste = (value: string) =>
@@ -75,6 +88,7 @@ test("edits, pastes, recovers, copies and restores the example", () => {
   expect(document.activeElement).toBe(first)
   screen.getByText(m.empty)
   click(m.example)
+  expect([first.selectionStart, first.selectionEnd]).toEqual([0, 2])
   paste("5")
   paste("1,2,3\n4,5,6")
   screen.getByText(m.shape)

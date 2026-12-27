@@ -4,6 +4,19 @@ export type Field = (typeof fields)[number]
 export type Counts = Record<Field, string>
 
 export function pasteTable(text: string): Counts | null {
+  // Printed NumPy arrays use whitespace, while nested lists use commas.
+  const trimmed = text.trim()
+  if (trimmed.startsWith("[")) {
+    const matrix =
+      trimmed.match(
+        /^\[\s*\[\s*(\d+)\s+(\d+)\s*\]\s+\[\s*(\d+)\s+(\d+)\s*\]\s*\]$/
+      ) ??
+      trimmed.match(
+        /^\[\s*\[\s*(\d+)\s*,\s*(\d+)\s*\]\s*,\s*\[\s*(\d+)\s*,\s*(\d+)\s*\]\s*\]$/
+      )
+    if (!matrix) return null
+    return { tn: matrix[1]!, fp: matrix[2]!, fn: matrix[3]!, tp: matrix[4]! }
+  }
   const rows = text.replace(/(?:\r\n?|\n)$/, "").split(/\r\n?|\n/, 3)
   const separator = text.includes("\t") ? "\t" : ","
   const [first, second] = rows.map((row) =>
