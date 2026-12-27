@@ -1514,6 +1514,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "screenshot-stitcher": () => import("@tool/screenshot-stitcher/page"),
   "scrypt-key-derivation": () => import("@tool/scrypt-key-derivation/page"),
   "secret-santa-generator": () => import("@tool/secret-santa-generator/page"),
+  "seed-starting-calculator": () =>
+    import("@tool/seed-starting-calculator/page"),
   "sequence-calculator": () => import("@tool/sequence-calculator/page"),
   "serial-terminal": () => import("@tool/serial-terminal/page"),
   "series-parallel-capacitor-calculator": () =>

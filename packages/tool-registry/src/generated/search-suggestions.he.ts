@@ -5908,6 +5908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "secret-santa-generator",
   },
   {
+    category: "time",
+    name: "מחשבון מועדי זריעה בבית",
+    slug: "seed-starting-calculator",
+  },
+  {
     category: "math",
     name: "מחשבון סדרות חשבוניות והנדסיות",
     slug: "sequence-calculator",
