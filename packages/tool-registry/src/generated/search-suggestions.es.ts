@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "finance",
+    name: "Calculadora de aportación patronal al 401(k)",
+    slug: "401k-match-calculator",
+  },
+  {
     category: "science",
     name: "Calculadora del temporizador 555",
     slug: "555-timer-calculator",

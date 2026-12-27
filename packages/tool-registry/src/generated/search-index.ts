@@ -1318,6 +1318,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "401k-match-calculator",
+    category: "finance",
+    icon: "piggy-bank",
+    tags: [
+      "401k match",
+      "401(k) employer match",
+      "matching contributions",
+      "company match",
+      "paycheck",
+      "tiered match",
+      "retirement savings",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مساهمة صاحب العمل في ⁦401(k)⁩",
+        description:
+          "قدّر مساهمة صاحب العمل المطابقة في خطة ⁦401(k)⁩ لكل راتب أو سنة، وقارن بين شريحتين لمعرفة المساهمة اللازمة للحصول على المطابقة الكاملة.",
+      },
+      de: {
+        name: "401(k)-Match-Rechner",
+        description:
+          "Berechnen Sie den 401(k)-Zuschuss pro Gehaltszahlung oder Jahr und den Beitrag für den vollen Zuschuss bei einer oder zwei Stufen.",
+      },
+      en: {
+        name: "401(k) Match Calculator",
+        description:
+          "Estimate your employer’s 401(k) match per paycheck or year. Model a one- or two-tier match and see how much more to contribute for the full match.",
+      },
+      es: {
+        name: "Calculadora de aportación patronal al 401(k)",
+        description:
+          "Estima la aportación de tu empleador al 401(k) por nómina o por año. Compara uno o dos tramos y calcula cuánto aportar para obtener el máximo.",
+      },
+      fr: {
+        name: "Calculateur d’abondement 401(k)",
+        description:
+          "Estimez l’abondement de votre employeur au 401(k) par paie ou par an. Calculez le versement nécessaire pour atteindre le maximum sur un ou deux paliers.",
+      },
+      he: {
+        name: "מחשבון התאמת מעסיק ל־⁦401(k)⁩",
+        description:
+          "אמדו את תרומת המעסיק התואמת ל־⁦401(k)⁩ למשכורת או לשנה, והשוו בין מדרגות ההתאמה כדי לראות כמה להוסיף לקבלת ההתאמה המלאה.",
+      },
+      hi: {
+        name: "401(k) नियोक्ता मैच कैलकुलेटर",
+        description:
+          "हर वेतन भुगतान या साल के लिए नियोक्ता के 401(k) मैच का अनुमान लगाएँ। एक या दो मैच स्तरों की तुलना करें और पूरा मैच पाने के लिए आवश्यक अतिरिक्त योगदान देखें।",
+      },
+      id: {
+        name: "Kalkulator Padanan 401(k)",
+        description:
+          "Perkirakan kontribusi padanan 401(k) pemberi kerja per periode gaji atau tahun. Bandingkan satu atau dua tingkat dan lihat tambahan kontribusi untuk mendapat padanan penuh.",
+      },
+      it: {
+        name: "Calcolatore del contributo aziendale 401(k)",
+        description:
+          "Stima il contributo del datore di lavoro al tuo 401(k) per busta paga o anno. Confronta una o due fasce e scopri quanto versare per ottenere il massimo.",
+      },
+      ja: {
+        name: "401(k) マッチング拠出計算機",
+        description:
+          "給与ごとまたは年間の雇用主による 401(k) マッチング拠出を試算。1 段階または 2 段階の条件を比較し、満額を得るための追加拠出額を確認できます。",
+      },
+      ko: {
+        name: "401(k) 고용주 매칭 계산기",
+        description:
+          "급여 지급 시마다 또는 연간 401(k) 고용주 매칭 금액을 추정합니다. 한두 단계의 매칭 조건을 비교하고 최대 매칭을 받기 위한 추가 납입액을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Padanan 401(k)",
+        description:
+          "Anggarkan caruman padanan 401(k) majikan bagi setiap gaji atau setahun. Bandingkan satu atau dua peringkat dan lihat tambahan caruman untuk mendapat padanan penuh.",
+      },
+      nl: {
+        name: "401(k)-werkgeversbijdrage berekenen",
+        description:
+          "Schat de werkgeversbijdrage aan uw 401(k) per loonbetaling of jaar. Vergelijk één of twee schijven en bekijk hoeveel extra u moet inleggen voor de maximale bijdrage.",
+      },
+      no: {
+        name: "401(k)-kalkulator for arbeidsgiverbidrag",
+        description:
+          "Beregn arbeidsgiverens bidrag til 401(k) per lønning eller år. Sammenlign ett eller to trinn og se hvor mye mer du må spare for fullt bidrag.",
+      },
+      pl: {
+        name: "Kalkulator dopłaty pracodawcy do 401(k)",
+        description:
+          "Oszacuj dopłatę pracodawcy do 401(k) na wypłatę lub na rok. Porównaj jeden albo dwa progi i sprawdź, ile dopłacić, by uzyskać pełną dopłatę.",
+      },
+      pt: {
+        name: "Calculadora de contribuição patronal 401(k)",
+        description:
+          "Estime a contribuição do empregador para o seu 401(k) por pagamento ou por ano. Compare uma ou duas faixas e veja quanto contribuir para receber o máximo.",
+      },
+      ru: {
+        name: "Калькулятор взноса работодателя в 401(k)",
+        description:
+          "Оцените встречный взнос работодателя в 401(k) за одну выплату или за год. Сравните один или два уровня и узнайте, сколько добавить для полного взноса работодателя.",
+      },
+      sv: {
+        name: "401(k)-kalkylator för arbetsgivarbidrag",
+        description:
+          "Uppskatta arbetsgivarens bidrag till din 401(k) per löneutbetalning eller år. Jämför ett eller två steg och se hur mycket mer du behöver sätta in för fullt bidrag.",
+      },
+      th: {
+        name: "เครื่องคำนวณเงินสมทบ 401(k) จากนายจ้าง",
+        description:
+          "ประมาณเงินสมทบ 401(k) จากนายจ้างต่อรอบค่าจ้างหรือต่อปี เปรียบเทียบเงื่อนไขหนึ่งหรือสองขั้น และดูว่าต้องสมทบเพิ่มเท่าใดจึงจะได้รับเต็มจำนวน",
+      },
+      tr: {
+        name: "401(k) İşveren Eşleştirme Hesaplayıcısı",
+        description:
+          "401(k) işveren katkısını maaş dönemi veya yıl bazında hesaplayın. Bir veya iki kademede tam katkı almak için ne kadar yatırmanız gerektiğini görün.",
+      },
+      vi: {
+        name: "Công cụ tính khoản đối ứng 401(k)",
+        description:
+          "Ước tính khoản đối ứng 401(k) của chủ lao động theo kỳ lương hoặc năm. So sánh một hoặc hai bậc đối ứng và xem cần đóng thêm bao nhiêu để nhận tối đa.",
+      },
+      "zh-CN": {
+        name: "401(k) 雇主配比计算器",
+        description:
+          "估算每次发薪或每年的 401(k) 雇主配比。比较一个或两个配比档位，查看获得全额配比还需缴纳多少。",
+      },
+      "zh-TW": {
+        name: "401(k) 雇主配比計算機",
+        description:
+          "估算每次發薪或每年的 401(k) 雇主配比，比較一個或兩個配比級距，查看取得全額配比還需提撥多少。",
+      },
+    },
+  },
+  {
     slug: "555-timer-calculator",
     category: "science",
     secondaryCategories: ["developer"],

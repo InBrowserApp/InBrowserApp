@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "finance",
+    name: "401(k)-Match-Rechner",
+    slug: "401k-match-calculator",
+  },
+  {
     category: "science",
     name: "555-Timer-Rechner",
     slug: "555-timer-calculator",

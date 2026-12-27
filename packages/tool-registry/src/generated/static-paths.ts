@@ -922,6 +922,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "401k-match-calculator",
+    language: "ar",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "de",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "en",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "es",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "fr",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "he",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "hi",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "id",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "it",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "ja",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "ko",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "ms",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "nl",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "no",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "pl",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "pt",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "ru",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "sv",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "th",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "tr",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "vi",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "401k-match-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "555-timer-calculator",
     language: "ar",
   },

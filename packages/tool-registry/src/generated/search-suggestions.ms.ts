@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "finance",
+    name: "Kalkulator Padanan 401(k)",
+    slug: "401k-match-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator Pemasa 555",
     slug: "555-timer-calculator",
