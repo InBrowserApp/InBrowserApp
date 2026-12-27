@@ -1,8 +1,6 @@
-import { useId, useRef, useState, useCallback } from "react"
+import { useState } from "react"
+import { PairedMeasurements as GroupMeasurements } from "@workspace/ui/components/tool/paired-measurements"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
-import { Button } from "@workspace/ui/components/ui/button"
-import { Textarea } from "@workspace/ui/components/ui/textarea"
-import { BookOpen, Eraser } from "@workspace/ui/icons"
 import { analyze, example } from "./core/kruskal"
 import type english from "./messages/en.json"
 export type Messages = typeof english
@@ -15,13 +13,7 @@ export default function KruskalWallisTestCalculator({
   lang: string
   messages: Messages
 }) {
-  const id = useId()
-  const input = useRef<HTMLTextAreaElement>(null)
   const [text, setText] = useState("")
-  const attach = useCallback((node: HTMLTextAreaElement | null) => {
-    input.current = node
-    if (node) setText(node.value)
-  }, [])
   const result = analyze(text, lang)
   const issue =
     result.error === "invalid"
@@ -34,48 +26,13 @@ export default function KruskalWallisTestCalculator({
   const output = result.error ? null : report(result, m, lang)
   return (
     <div className="grid min-w-0 gap-4 md:grid-cols-2">
-      <div className={panel}>
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <label htmlFor={id} className="font-medium">
-            {m.input}
-          </label>
-          <Button
-            size="sm"
-            variant={text ? "ghost" : "outline"}
-            className="h-auto min-h-10 whitespace-normal"
-            onClick={() => {
-              setText(text ? "" : example)
-              input.current?.focus()
-            }}
-          >
-            {text ? <Eraser /> : <BookOpen />}
-            {text ? m.clear : m.example}
-          </Button>
-        </div>
-        <p id={id + "guide"} className="text-sm text-muted-foreground">
-          {m.guide}
-        </p>
-        <Textarea
-          id={id}
-          ref={attach}
-          dir="ltr"
-          wrap="off"
-          spellCheck={false}
-          className="field-sizing-fixed h-52 resize-y font-mono text-base [tab-size:8] md:min-h-64 md:grow"
-          placeholder={example}
-          value={text}
-          onChange={(e) => setText(e.target.value)}
-          aria-invalid={!!issue}
-          aria-describedby={id + "guide" + (issue ? " " + id + "error" : "")}
-        />
-        <p
-          id={id + "error"}
-          aria-live="polite"
-          className="text-sm text-destructive empty:sr-only"
-        >
-          {issue}
-        </p>
-      </div>
+      <GroupMeasurements
+        messages={m}
+        text={text}
+        setText={setText}
+        example={example}
+        issue={issue}
+      />
       <section className={panel}>
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="font-medium">{m.title}</h2>
@@ -91,7 +48,7 @@ export default function KruskalWallisTestCalculator({
           )}
         </div>
         <p className="text-sm text-muted-foreground">{m.method}</p>
-        <div role="status">
+        <div role="status" className="grid min-w-0 gap-3">
           {output ? (
             <dl className="divide-y">
               {output.stats.map(([label, value]) => (
@@ -111,10 +68,16 @@ export default function KruskalWallisTestCalculator({
               {issue ? "—" : result.error === "few" ? m.few : m.empty}
             </p>
           )}
+          {result.error === "few" && result.column && (
+            <p className="text-sm text-muted-foreground">
+              {m.group} {result.column.toLocaleString(lang)} ·{" "}
+              <bdi dir="ltr">n = {result.count.toLocaleString(lang)}</bdi>
+            </p>
+          )}
+          {output?.warning && (
+            <p className="text-sm text-muted-foreground">{output.warning}</p>
+          )}
         </div>
-        {output?.warning && (
-          <p className="text-sm text-muted-foreground">{output.warning}</p>
-        )}
         {output && (
           <div
             role="region"

@@ -22,7 +22,13 @@ export function parseColumns(text: string, lang: string) {
     }
   }
   if (!n) return { error: "empty" } as const
-  if (columns.length < 2 || columns.some((values) => values.length < 2))
-    return { error: "few" } as const
+  if (columns.length < 2) return { error: "few" } as const
+  const short = columns.findIndex((values) => values.length < 2)
+  if (short !== -1)
+    return {
+      error: "few",
+      column: short + 1,
+      count: columns[short]!.length,
+    } as const
   return { columns, n }
 }
