@@ -6753,6 +6753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "science",
+    name: "Công cụ tính phương trình thấu kính mỏng",
+    slug: "thin-lens-equation-calculator",
+  },
+  {
     category: "image",
     name: "Ghép và tách TIFF",
     slug: "tiff-merger-splitter",

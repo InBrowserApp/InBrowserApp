@@ -6753,6 +6753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "science",
+    name: "Kalkulator Persamaan Lensa Tipis",
+    slug: "thin-lens-equation-calculator",
+  },
+  {
     category: "image",
     name: "Penggabung dan Pemisah TIFF",
     slug: "tiff-merger-splitter",

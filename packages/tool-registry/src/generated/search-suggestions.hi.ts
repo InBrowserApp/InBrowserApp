@@ -6753,6 +6753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "science",
+    name: "पतले लेंस समीकरण कैलकुलेटर",
+    slug: "thin-lens-equation-calculator",
+  },
+  {
     category: "image",
     name: "TIFF मर्ज करें और बाँटें",
     slug: "tiff-merger-splitter",

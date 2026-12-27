@@ -6753,6 +6753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณสมการเลนส์บาง",
+    slug: "thin-lens-equation-calculator",
+  },
+  {
     category: "image",
     name: "รวมและแยกไฟล์ TIFF",
     slug: "tiff-merger-splitter",

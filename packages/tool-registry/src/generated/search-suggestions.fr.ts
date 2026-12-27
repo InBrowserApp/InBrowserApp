@@ -6753,6 +6753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "science",
+    name: "Calcul de lentille mince",
+    slug: "thin-lens-equation-calculator",
+  },
+  {
     category: "image",
     name: "Fusionner et diviser des fichiers TIFF",
     slug: "tiff-merger-splitter",

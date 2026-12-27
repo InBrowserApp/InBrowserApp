@@ -6753,6 +6753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "science",
+    name: "İnce Mercek Denklemi Hesaplayıcı",
+    slug: "thin-lens-equation-calculator",
+  },
+  {
     category: "image",
     name: "TIFF Birleştirme ve Bölme",
     slug: "tiff-merger-splitter",

@@ -6753,6 +6753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "science",
+    name: "Kalkulator równania cienkiej soczewki",
+    slug: "thin-lens-equation-calculator",
+  },
+  {
     category: "image",
     name: "Scalanie i dzielenie plików TIFF",
     slug: "tiff-merger-splitter",

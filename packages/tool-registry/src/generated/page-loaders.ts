@@ -1747,6 +1747,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "text-to-pdf-converter": () => import("@tool/text-to-pdf-converter/page"),
   "text-wrapper": () => import("@tool/text-wrapper/page"),
   "textgrid-editor": () => import("@tool/textgrid-editor/page"),
+  "thin-lens-equation-calculator": () =>
+    import("@tool/thin-lens-equation-calculator/page"),
   "tiff-merger-splitter": () => import("@tool/tiff-merger-splitter/page"),
   "tile-layout-planner": () => import("@tool/tile-layout-planner/page"),
   "time-adder": () => import("@tool/time-adder/page"),

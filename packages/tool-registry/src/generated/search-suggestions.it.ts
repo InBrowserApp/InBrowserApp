@@ -6753,6 +6753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "science",
+    name: "Calcolatore delle lenti sottili",
+    slug: "thin-lens-equation-calculator",
+  },
+  {
     category: "image",
     name: "Unisci e dividi file TIFF",
     slug: "tiff-merger-splitter",
