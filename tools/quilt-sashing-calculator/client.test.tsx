@@ -4,6 +4,7 @@ import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { readCsvRows } from "@workspace/record-csv"
 import { calculate, example, type Input, type Unit } from "./plan"
 import Client from "./client"
+import { colors } from "./preview"
 import m from "./messages/en.json"
 
 vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
@@ -135,21 +136,22 @@ const edit = (label: string, value: string) =>
 const toggle = (name: string) => fireEvent.click(screen.getByLabelText(name))
 test("draws all cuts, recovers from errors and preserves separate plans per unit", () => {
   render(<Client lang="en" messages={m} />)
-  const image = () => screen.getByRole("img")
-  expect(
-    image()
-      .querySelector('path[fill="#dc843b"]')
+  const squares = () =>
+    screen
+      .getByRole("img")
+      .querySelector(`path[fill="${colors.squares}"]`)
       ?.getAttribute("d")
-      ?.match(/M/g)
-  ).toHaveLength(12)
+      ?.match(/M/g) ?? []
+  expect(squares()).toHaveLength(12)
   const field = screen.getByLabelText<HTMLInputElement>(m.width + " (in)")
   fireEvent.focus(field)
   expect(field.selectionEnd).toBe(2)
   toggle(m.frame)
+  expect(squares()).toHaveLength(30)
   expect(screen.getByText("58.5 × 72.5 in")).toBeTruthy()
   toggle(m.stones)
   expect(screen.getByText(m.join)).toBeTruthy()
-  expect(image().querySelector('path[fill="#dc843b"]')).toBeNull()
+  expect(squares()).toHaveLength(0)
   edit(m.unit, "cm")
   expect(screen.getByText("135 × 170 cm")).toBeTruthy()
   edit(m.rows, "")
