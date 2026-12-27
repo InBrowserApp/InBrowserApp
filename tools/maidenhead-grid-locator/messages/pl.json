@@ -2,7 +2,7 @@
   "input": "Szerokość, długość lub lokator",
   "hint": "Podaj stopnie dziesiętne, najpierw szerokość. Dla południa i zachodu użyj minusa. Przykład: 41.7148, -72.727 lub FN31pr.",
   "precision": "Długość lokatora",
-  "characters": "{n} znaków",
+  "characters": "Liczba znaków: {n}",
   "other": "Drugi lokator (opcjonalnie)",
   "otherHint": "Dodaj lokator, aby oszacować odległość i azymut między środkami pól.",
   "example": "Wczytaj przykład",

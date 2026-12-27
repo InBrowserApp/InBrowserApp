@@ -48,10 +48,14 @@ export function decode(input: string) {
   }
 }
 
+export function looksLikeLocator(raw: string) {
+  return /^[a-z]/i.test(raw.trimStart())
+}
+
 export function convert(raw: string, length: number) {
   const text = raw.trim()
   if (!text) return null
-  if (/^[a-z]/i.test(text)) return decode(text) ?? "invalidCode"
+  if (looksLikeLocator(text)) return decode(text) ?? "invalidCode"
   const pair = parsePair(text)
   if (!pair || pair === "invalid") return "invalidPoint"
   const lon = index(pair.lon, 120),

@@ -5,11 +5,19 @@ import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { convert, decode, path } from "./locator"
+import { convert, decode, looksLikeLocator, path } from "./locator"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 const sample = { input: "41.7148, -72.727", other: "IO91wm" }
 const blank = { input: "", other: "" }
+function formatDistance(km: number, lang: string) {
+  const meters = km < 1
+  return (
+    (meters ? km * 1000 : km).toLocaleString(lang, {
+      maximumFractionDigits: 2,
+    }) + (meters ? " m" : " km")
+  )
+}
 export default function MaidenheadLocator({
   lang,
   messages: m,
@@ -27,15 +35,7 @@ export default function MaidenheadLocator({
   const result = typeof output === "string" ? null : output
   const other = decode(inputs.other)
   const route = result && other && path(result, other)
-  function field(key: keyof typeof sample) {
-    const first = key === "input"
-    const error = first
-      ? typeof output === "string"
-        ? m[output]
-        : null
-      : inputs.other.trim() && !other
-        ? m.invalidCode
-        : null
+  function field(key: keyof typeof sample, hint: string, error: string | null) {
     return (
       <div className="grid min-w-0 gap-1.5">
         <label htmlFor={id + key} className="text-sm font-medium">
@@ -57,14 +57,13 @@ export default function MaidenheadLocator({
           }
         />
         <div className="grid gap-1 text-sm" id={id + key + "help"}>
-          {error && (
+          {error ? (
             <p role="alert" className="text-destructive">
               {error}
             </p>
+          ) : (
+            <p className="text-muted-foreground">{hint}</p>
           )}
-          <p className="text-muted-foreground">
-            {first ? m.hint : m.otherHint}
-          </p>
         </div>
       </div>
     )
@@ -75,8 +74,8 @@ export default function MaidenheadLocator({
         disabled={!ready}
         className="grid min-w-0 gap-4 rounded-xl border p-4 sm:p-5"
       >
-        {field("input")}
-        {!/^[a-z]/i.test(inputs.input.trim()) && (
+        {field("input", m.hint, typeof output === "string" ? m[output] : null)}
+        {!looksLikeLocator(inputs.input) && (
           <label className="grid min-w-0 gap-1.5 text-sm font-medium">
             {m.precision}
             <select
@@ -92,13 +91,17 @@ export default function MaidenheadLocator({
             </select>
           </label>
         )}
-        {field("other")}
+        {field(
+          "other",
+          m.otherHint,
+          inputs.other.trim() && !other ? m.invalidCode : null
+        )}
         <Button
           variant="outline"
           className="h-auto min-h-11 max-w-full justify-self-start whitespace-normal"
           onClick={() => {
             setInputs(filled ? blank : sample)
-            setLength(6)
+            if (!filled) setLength(6)
             document.getElementById(id + "input")?.focus()
           }}
         >
@@ -160,12 +163,7 @@ export default function MaidenheadLocator({
                     {m.distance}
                   </dt>
                   <dd className="font-medium">
-                    <bdi dir="ltr">
-                      {route.km.toLocaleString(lang, {
-                        maximumFractionDigits: 2,
-                      })}{" "}
-                      km
-                    </bdi>
+                    <bdi dir="ltr">{formatDistance(route.km, lang)}</bdi>
                   </dd>
                   {route.bearing === undefined ? (
                     <dd className="text-sm">{m.same}</dd>
