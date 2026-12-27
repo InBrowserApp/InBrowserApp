@@ -33,7 +33,7 @@ test("equal mixed velocities cancel and elapsed time is optional", () => {
       { ...initial, force: "kN" },
       "push",
       "de"
-    ).result!.change?.toNumber()
+    ).result!.impulse.toNumber()
   ).toBe(-45)
 })
 test("rejects invalid durations, masses and malformed inputs", () => {
@@ -67,6 +67,8 @@ test.each(["en", "he"])(
     edit(m.optional, "")
     screen.getByText(m.addTime)
     edit(m.method, "push")
+    screen.getByText((-3).toLocaleString(lang) + " kg·m/s")
+    edit(m.time, "")
     screen.getByText(m.empty)
     edit(m.time, "0")
     screen.getByText(m.positive)
@@ -78,7 +80,26 @@ test.each(["en", "he"])(
     await screen.findByText(m.copied)
     expect(writeText.mock.calls[0]![0]).toContain("-3 N·s")
     edit(m.method, "motion")
+    screen.getByText(m.addTime)
     edit(m.after, "10")
     screen.getByText("0 N·s")
   }
 )
+
+test("keeps times and units independent and distinguishes close momenta", () => {
+  render(<Client lang="en" messages={m} />)
+  const edit = (label: string, value: string) =>
+    fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  edit(m.timeUnit, "s")
+  edit(m.optional, "2")
+  expect(
+    screen.getByText("-1.5 N").closest("[aria-live]")?.getAttribute("aria-live")
+  ).toBe("polite")
+  edit(m.method, "push")
+  screen.getByText("-3 N·s")
+  edit(m.method, "motion")
+  screen.getByText("-1.5 N")
+  edit(m.after, "10.00000001")
+  screen.getByText("2.000000002 kg·m/s")
+  screen.getByText("2E-9 N·s")
+})

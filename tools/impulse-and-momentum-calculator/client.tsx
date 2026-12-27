@@ -1,3 +1,4 @@
+/// <reference lib="es2023.intl" />
 import { useEffect, useId, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -18,6 +19,7 @@ export type Messages = typeof english
 
 const panel = "grid min-w-0 gap-4 rounded-xl border p-4 sm:p-5"
 const action = "h-auto min-h-10 max-w-full whitespace-normal"
+const defaults = { input: example, unit: initial }
 const labels = {
   impulse: "N·s",
   change: "kg·m/s",
@@ -40,21 +42,26 @@ export default function ImpulseCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [method, setMethod] = useState<Method>("motion")
-  const [input, setInput] = useState(example)
-  const [unit, setUnit] = useState(initial)
+  const motion = useState(defaults)
+  const push = useState(defaults)
+  const [{ input, unit }, setDraft] = method === "motion" ? motion : push
   const { result, errors } = calculate(input, unit, method, lang)
+  const closeMomenta =
+    result?.start &&
+    result.end &&
+    !result.impulse.isZero() &&
+    result.start.toSD(9).eq(result.end.toSD(9))
   const rows = metrics[method].map((k) => {
-    const value = result?.[k]
+    const value = result?.[k === "change" ? "impulse" : k]
     if (!value) return { k, text: "" }
-    const n = value.isZero() ? 0 : value.toNumber()
-    const text = n.toLocaleString(lang, {
-      maximumSignificantDigits: 9,
+    const n = value.abs()
+    const text = new Intl.NumberFormat(lang, {
+      maximumSignificantDigits:
+        closeMomenta && (k === "start" || k === "end") ? 21 : 9,
       useGrouping: false,
       notation:
-        Math.abs(n) >= 1e10 || (n !== 0 && Math.abs(n) < 1e-5)
-          ? "scientific"
-          : "standard",
-    })
+        n.gte(1e10) || (!n.isZero() && n.lt(1e-5)) ? "scientific" : "standard",
+    }).format(value.toFixed() as `${number}`)
     return { k, text: text + " " + labels[k] }
   })
   const copy = rows
@@ -86,9 +93,12 @@ export default function ImpulseCalculator({
             }
             value={input[k]}
             onChange={(e) =>
-              setInput({
-                ...input,
-                [k]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+              setDraft({
+                unit,
+                input: {
+                  ...input,
+                  [k]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+                },
               })
             }
           />
@@ -100,7 +110,9 @@ export default function ImpulseCalculator({
             className="h-11 w-24 rounded-lg border border-input bg-background px-2 text-base dark:scheme-dark"
             aria-label={m[`${k}Unit`]}
             value={unit[k]}
-            onChange={(e) => setUnit({ ...unit, [k]: e.target.value })}
+            onChange={(e) =>
+              setDraft({ input, unit: { ...unit, [k]: e.target.value } })
+            }
           >
             {Object.keys(units[k]).map((u) => (
               <option key={u}>{u}</option>
@@ -141,8 +153,7 @@ export default function ImpulseCalculator({
           size="sm"
           className={action + " justify-self-start"}
           onClick={() => {
-            setInput(example)
-            setUnit(initial)
+            setDraft(defaults)
             document.getElementById(id + fields[method][0])?.focus()
           }}
         >
@@ -156,7 +167,9 @@ export default function ImpulseCalculator({
             {rows.map(({ k, text }) => (
               <div
                 key={k}
-                aria-live={k === "impulse" ? "polite" : undefined}
+                aria-live={
+                  k === "impulse" || k === "average" ? "polite" : undefined
+                }
                 aria-atomic="true"
                 className="flex flex-wrap items-center justify-between gap-2 border-b pb-3"
               >

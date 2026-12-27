@@ -45,7 +45,6 @@ export function calculate(
     start?: Decimal
     end?: Decimal
     average?: Decimal
-    change?: Decimal
   }
 } {
   const errors: Partial<Record<Field, "invalid" | "positive">> = {}
@@ -82,7 +81,7 @@ export function calculate(
   const { mass, before, after, force, time } = values
   if (method === "push") {
     const impulse = force && time && force.times(time)
-    return { errors, result: impulse && { impulse, change: impulse } }
+    return { errors, result: impulse && { impulse } }
   }
   if (!mass || !before || !after || errors.time) return { errors }
   const momentum = (v: Decimal) => mass.times(v).div(3.6)
