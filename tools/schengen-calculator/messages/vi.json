@@ -24,7 +24,7 @@
   "fits": "Trong giới hạn 90/180 ngày",
   "over": "Vượt giới hạn 90/180 ngày",
   "firstOver": "Ngày đầu tiên vượt giới hạn",
-  "later": "Ngày nhập cảnh thay thế sớm nhất nếu giữ nguyên số ngày",
+  "later": "Khoảng ngày đi và về sớm nhất nếu giữ nguyên số ngày",
   "instead": "Giả định bạn hoãn chuyến đi này và không có chuyến nào khác trước ngày mới.",
   "long": "Lưu trú liên tục hơn 90 ngày luôn vượt giới hạn này.",
   "pastWarning": "Lịch sử lưu trú đã có giai đoạn vượt 90 ngày trong 180 ngày. Hãy hỏi cơ quan có thẩm quyền trước khi đi.",

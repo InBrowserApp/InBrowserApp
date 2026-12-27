@@ -49,7 +49,6 @@ export function calculate({ start, end, stays }: Input) {
 
   // Offsets are relative to the planned entry, which is day zero.
   const days = new Set<number>()
-  let pastWarning = false
   for (const stay of stays) {
     if (stay.entry === "" && stay.exit === "") continue
     const a = parse(stay.entry)
@@ -62,16 +61,16 @@ export function calculate({ start, end, stays }: Input) {
     else if (entry) {
       const first = -calendarDayDifference(entry, a)
       const last = -calendarDayDifference(entry, b)
-      // A longer stay is already over the limit. Only its last 179 days can affect the plan.
-      if (last - first >= 90) pastWarning = true
+      // The last 179 days suffice for the plan and reveal any stay over 90 days.
       for (let d = Math.max(first, last - 178); d <= last; d++) days.add(d)
     }
   }
   if (!entry || Object.keys(errors).length) return { errors }
 
   const history = [...days].sort((a, b) => a - b)
-  if (history.some((day, i) => i >= 90 && day - history[i - 90]! < 180))
-    pastWarning = true
+  const pastWarning = history.some(
+    (day, i) => i >= 90 && day - history[i - 90]! < 180
+  )
   const recent = history.filter((day) => day >= -179)
   const priorDays = (offset: number) =>
     recent.filter((day) => day >= offset - 179).length

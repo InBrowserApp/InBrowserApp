@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState } from "react"
+import { MIN_ISO_DATE, MAX_ISO_DATE } from "@workspace/calendar-date"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input as DateField } from "@workspace/ui/components/ui/input"
 import { BookOpen, Eraser, Plus, Trash2 } from "@workspace/ui/icons"
@@ -41,10 +42,13 @@ export default function SchengenCalculator({
   function update(change: Partial<Input>) {
     setInput((current) => ({ ...current, ...change }))
   }
+  function focus(key: string) {
+    requestAnimationFrame(() => document.getElementById(id + key)?.focus())
+  }
   function field(k: "start" | "end" | "entry" | "exit", index?: number) {
     const stay = index === undefined ? undefined : input.stays[index]
     const key = stay?.id ?? k
-    const name = id + k + key
+    const name = id + k + (stay?.id ?? "")
     const issue = errors[key]
     const value = k === "start" || k === "end" ? input[k] : stay![k]
     function change(text: DateInput) {
@@ -68,8 +72,8 @@ export default function SchengenCalculator({
           id={name}
           dir="ltr"
           autoComplete="off"
-          min={k === "start" ? minStart : "0001-01-01"}
-          max={k === "start" ? maxStart : "9999-12-31"}
+          min={k === "start" ? minStart : MIN_ISO_DATE}
+          max={k === "start" ? maxStart : MAX_ISO_DATE}
           className="h-11 min-w-0 md:text-base dark:scheme-dark"
           value={value ?? ""}
           aria-invalid={!!issue}
@@ -85,7 +89,7 @@ export default function SchengenCalculator({
     const issue = errors[key]
     return (
       issue && (
-        <p id={id + "error" + key} role="alert" className={error}>
+        <p id={id + "error" + key} role="status" className={error}>
           {m[issue]}
         </p>
       )
@@ -102,6 +106,7 @@ export default function SchengenCalculator({
             onClick={() => {
               setInput(empty ? example : blank)
               setRevision((v) => v + 1)
+              focus("start")
             }}
           >
             {empty ? <BookOpen /> : <Eraser />}
@@ -132,9 +137,11 @@ export default function SchengenCalculator({
                   "{n}",
                   (i + 1).toLocaleString(lang)
                 )}
-                onClick={() =>
+                onClick={() => {
+                  const nextStay = input.stays[i + 1]
                   update({ stays: input.stays.filter((s) => s !== stay) })
-                }
+                  focus(nextStay ? "entry" + nextStay.id : "add")
+                }}
               >
                 <Trash2 />
               </Button>
@@ -143,11 +150,13 @@ export default function SchengenCalculator({
           </div>
         ))}
         <Button
+          id={id + "add"}
           className={action + " justify-self-start"}
           variant="outline"
           onClick={() => {
             const n = next.current++
             update({ stays: [...input.stays, { id: n, entry: "", exit: "" }] })
+            focus("entry" + n)
           }}
         >
           <Plus />

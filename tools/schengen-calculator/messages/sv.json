@@ -24,7 +24,7 @@
   "fits": "Inom gränsen för 90/180 dagar",
   "over": "Över gränsen för 90/180 dagar",
   "firstOver": "Första dag över gränsen",
-  "later": "Tidigaste alternativa inresa för lika lång vistelse",
+  "later": "Tidigaste alternativa resperiod för samma antal dagar",
   "instead": "Beräkningen förutsätter att du skjuter upp resan och inte gör andra besök under tiden.",
   "long": "Ingen sammanhängande vistelse över 90 dagar ryms inom regeln.",
   "pastWarning": "Dina tidigare vistelser överstiger redan 90 dagar under en 180-dagarsperiod. Kontakta berörda myndigheter före resan.",

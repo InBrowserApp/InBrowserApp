@@ -24,7 +24,7 @@
   "fits": "Dalam batas 90/180 hari",
   "over": "Melebihi batas 90/180 hari",
   "firstOver": "Hari pertama melebihi batas",
-  "later": "Tanggal masuk alternatif paling awal untuk durasi yang sama",
+  "later": "Rentang tanggal alternatif paling awal untuk durasi yang sama",
   "instead": "Diasumsikan perjalanan ini ditunda dan tidak ada kunjungan lain hingga saat itu.",
   "long": "Masa tinggal lebih dari 90 hari berturut-turut selalu melebihi batas ini.",
   "pastWarning": "Riwayat Anda sudah melebihi 90 hari dalam suatu periode 180 hari. Hubungi pihak berwenang sebelum bepergian.",

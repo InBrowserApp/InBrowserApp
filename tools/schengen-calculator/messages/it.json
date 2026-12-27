@@ -24,7 +24,7 @@
   "fits": "Entro il limite di 90/180 giorni",
   "over": "Oltre il limite di 90/180 giorni",
   "firstOver": "Primo giorno oltre il limite",
-  "later": "Primo ingresso alternativo a parità di durata",
+  "later": "Prime date alternative per un viaggio di pari durata",
   "instead": "Si presume che tu rinvii il viaggio senza fare altre visite nel frattempo.",
   "long": "Nessun soggiorno continuativo oltre 90 giorni rispetta questa regola.",
   "pastWarning": "I soggiorni precedenti superano già 90 giorni in un periodo di 180 giorni. Consulta le autorità competenti prima di viaggiare.",

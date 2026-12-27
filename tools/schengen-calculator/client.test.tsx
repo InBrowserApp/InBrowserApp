@@ -114,10 +114,13 @@ test("updates and copies the alternative, removes an incomplete visit and clears
     expect.stringContaining("May 31, 2027 – Jul 1, 2027")
   )
   click(m.add)
+  await vi.waitFor(() =>
+    expect(document.activeElement).toBe(screen.getByLabelText("Entry 2"))
+  )
   fireEvent.change(screen.getByLabelText("Entry 2"), {
     target: { value: "2027-04-01" },
   })
-  expect(screen.getByRole("alert").textContent).toBe(m.pairError)
+  expect(screen.getByRole("status").textContent).toBe(m.pairError)
   expect(screen.queryByText(m.over)).toBeNull()
   click("Remove stay 2")
   fireEvent.change(screen.getByLabelText(m.end), {

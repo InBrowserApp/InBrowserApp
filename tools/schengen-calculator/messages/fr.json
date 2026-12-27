@@ -24,7 +24,7 @@
   "fits": "Limite des 90/180 jours respectée",
   "over": "Limite des 90/180 jours dépassée",
   "firstOver": "Premier jour de dépassement",
-  "later": "Première autre date d’entrée pour la même durée",
+  "later": "Premières dates possibles pour un séjour de même durée",
   "instead": "Le calcul suppose que vous reportez le voyage sans autre séjour entre-temps.",
   "long": "Aucun séjour continu de plus de 90 jours ne respecte cette règle.",
   "pastWarning": "Vos séjours précédents dépassent déjà 90 jours sur une période de 180 jours. Consultez les autorités compétentes avant de voyager.",

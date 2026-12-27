@@ -24,7 +24,7 @@
   "fits": "Innenfor grensen på 90/180 dager",
   "over": "Over grensen på 90/180 dager",
   "firstOver": "Første dag over grensen",
-  "later": "Tidligste alternative innreise for like langt opphold",
+  "later": "Tidligste alternative reiseperiode med samme varighet",
   "instead": "Beregningen forutsetter at du utsetter reisen uten andre besøk i mellomtiden.",
   "long": "Ingen sammenhengende opphold over 90 dager er innenfor denne regelen.",
   "pastWarning": "Tidligere opphold overstiger allerede 90 dager i en periode på 180 dager. Kontakt relevante myndigheter før reisen.",

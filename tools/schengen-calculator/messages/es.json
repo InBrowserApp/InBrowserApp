@@ -24,7 +24,7 @@
   "fits": "Dentro del límite de 90/180 días",
   "over": "Supera el límite de 90/180 días",
   "firstOver": "Primer día que supera el límite",
-  "later": "Primera entrada alternativa para la misma duración",
+  "later": "Primeras fechas alternativas para un viaje de igual duración",
   "instead": "Se presupone que aplazas el viaje y no haces otras visitas hasta entonces.",
   "long": "Ninguna estancia continua de más de 90 días cumple esta regla.",
   "pastWarning": "Tus estancias anteriores ya superan los 90 días en un período de 180 días. Consulta a las autoridades competentes antes de viajar.",

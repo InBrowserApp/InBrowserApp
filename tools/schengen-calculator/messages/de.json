@@ -24,7 +24,7 @@
   "fits": "90/180-Tage-Grenze eingehalten",
   "over": "90/180-Tage-Grenze überschritten",
   "firstOver": "Erster Tag über der Grenze",
-  "later": "Früheste alternative Einreise bei gleicher Reisedauer",
+  "later": "Frühester alternativer Reisezeitraum bei gleicher Dauer",
   "instead": "Vorausgesetzt, du verschiebst diese Reise und reist bis dahin nicht erneut ein.",
   "long": "Mehr als 90 Tage am Stück sind nach dieser Regel nicht möglich.",
   "pastWarning": "Deine früheren Aufenthalte überschreiten bereits 90 Tage innerhalb von 180 Tagen. Kläre das vor der Reise mit den zuständigen Behörden.",
