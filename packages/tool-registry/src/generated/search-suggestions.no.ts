@@ -7378,6 +7378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vin-validator",
   },
   {
+    category: "diagram",
+    name: "Lag fiolinplott",
+    slug: "violin-plot-maker",
+  },
+  {
     category: "network",
     name: "IPv4 VLSM-kalkulator",
     slug: "vlsm-calculator",

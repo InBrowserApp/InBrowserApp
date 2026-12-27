@@ -1,0 +1,4 @@
+{
+  "name": "Generador de gráficos de violín",
+  "description": "Compara distribuciones de hasta seis columnas de una hoja de cálculo. Ajusta el suavizado, muestra las observaciones y los cuartiles y guarda el gráfico de violín en PNG o SVG."
+}

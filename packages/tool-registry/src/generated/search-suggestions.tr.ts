@@ -7378,6 +7378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vin-validator",
   },
   {
+    category: "diagram",
+    name: "Keman Grafiği Oluşturucu",
+    slug: "violin-plot-maker",
+  },
+  {
     category: "network",
     name: "IPv4 VLSM Hesaplayıcı",
     slug: "vlsm-calculator",

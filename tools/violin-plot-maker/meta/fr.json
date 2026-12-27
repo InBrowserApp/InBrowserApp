@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de diagrammes en violon",
+  "description": "Comparez les distributions de six colonnes de tableur au maximum. Réglez le lissage, affichez les observations et les quartiles, puis téléchargez le diagramme en violon en PNG ou SVG."
+}

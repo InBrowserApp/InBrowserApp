@@ -1482,6 +1482,7 @@
     "@tool/video-watermark": "workspace:*",
     "@tool/video-waveform-vectorscope": "workspace:*",
     "@tool/vin-validator": "workspace:*",
+    "@tool/violin-plot-maker": "workspace:*",
     "@tool/vlsm-calculator": "workspace:*",
     "@tool/volleyball-rotation-diagram": "workspace:*",
     "@tool/voltage-divider-calculator": "workspace:*",

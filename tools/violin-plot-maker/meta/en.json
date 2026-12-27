@@ -1,0 +1,4 @@
+{
+  "name": "Violin Plot Maker",
+  "description": "Compare distributions from up to six spreadsheet columns. Adjust smoothing, show individual observations and quartiles, and save a violin plot as PNG or SVG."
+}

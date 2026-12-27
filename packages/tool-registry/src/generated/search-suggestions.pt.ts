@@ -7378,6 +7378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vin-validator",
   },
   {
+    category: "diagram",
+    name: "Gerador de gráfico de violino",
+    slug: "violin-plot-maker",
+  },
+  {
     category: "network",
     name: "Calculadora VLSM para IPv4",
     slug: "vlsm-calculator",

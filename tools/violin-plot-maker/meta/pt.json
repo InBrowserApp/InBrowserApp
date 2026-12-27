@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de gráfico de violino",
+  "description": "Compare distribuições de até seis colunas de uma planilha. Ajuste a suavização, exiba observações individuais e quartis e salve o gráfico de violino em PNG ou SVG."
+}
