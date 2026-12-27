@@ -1,4 +1,5 @@
 import { useEffect, useId, useMemo, useRef, useState } from "react"
+import { flushSync } from "react-dom"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
@@ -93,15 +94,18 @@ export default function HeatmapMaker({
             variant="ghost"
             size="sm"
             onClick={() => {
-              edit(empty ? example : "")
-              if (empty) {
-                setOptions(defaultOptions)
-                setTitle("")
-                setMode("global")
-                setShow(true)
-                setZoomed(false)
-              }
+              flushSync(() => {
+                edit(empty ? example : "")
+                if (empty) {
+                  setOptions(defaultOptions)
+                  setTitle("")
+                  setMode("global")
+                  setShow(true)
+                  setZoomed(false)
+                }
+              })
               area.current!.focus()
+              if (empty) area.current!.select()
             }}
           >
             {empty ? <BookOpen /> : <Eraser />}
@@ -164,7 +168,7 @@ export default function HeatmapMaker({
                 delimiter: e.target.value as Options["delimiter"],
               })
             }
-            className="h-11 min-w-0 flex-auto rounded-lg border border-input bg-background px-2 text-base sm:text-sm"
+            className="h-11 min-w-0 flex-auto rounded-lg border border-input bg-background px-2 text-base sm:text-sm dark:scheme-dark"
           >
             {(Object.keys(delimiters) as Options["delimiter"][]).map((k) => (
               <option key={k} value={k}>
@@ -189,7 +193,7 @@ export default function HeatmapMaker({
             <label className="flex min-w-0 flex-wrap items-center gap-2 text-sm font-medium">
               {m.scale}
               <select
-                className="h-11 min-w-0 flex-auto rounded-lg border border-input bg-background px-2 text-base sm:text-sm"
+                className="h-11 min-w-0 flex-auto rounded-lg border border-input bg-background px-2 text-base sm:text-sm dark:scheme-dark"
                 value={mode}
                 onChange={(e) => setMode(e.target.value as Mode)}
               >

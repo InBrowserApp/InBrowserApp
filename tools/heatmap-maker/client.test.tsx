@@ -187,6 +187,8 @@ test("recomputes the chart, maintains original values and restores the example",
   click(m.example)
   expect(screen.getByRole("img").textContent).toContain("-8")
   expect(document.activeElement).toBe(data())
+  expect(data().selectionStart).toBe(0)
+  expect(data().selectionEnd).toBe(data().value.length)
 })
 test("recovers after a failed download", async () => {
   render(<Plotter messages={m} lang="en" />)
