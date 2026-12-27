@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "घर किराए पर लें या खरीदें? तुलना कैलकुलेटर",
+    slug: "rent-vs-buy-calculator",
+  },
+  {
+    category: "finance",
     name: "रेंटल यील्ड कैलकुलेटर",
     slug: "rental-yield-calculator",
   },

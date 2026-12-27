@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Rent vs. Buy Calculator",
+    slug: "rent-vs-buy-calculator",
+  },
+  {
+    category: "finance",
     name: "Rental Yield Calculator",
     slug: "rental-yield-calculator",
   },

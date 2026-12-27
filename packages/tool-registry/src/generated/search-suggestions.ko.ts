@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "월세 vs 매매 비교 계산기",
+    slug: "rent-vs-buy-calculator",
+  },
+  {
+    category: "finance",
     name: "임대 수익률 계산기",
     slug: "rental-yield-calculator",
   },

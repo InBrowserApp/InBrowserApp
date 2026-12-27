@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de alquiler o compra de vivienda",
+    slug: "rent-vs-buy-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de rentabilidad del alquiler",
     slug: "rental-yield-calculator",
   },

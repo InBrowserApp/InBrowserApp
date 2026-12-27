@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Affitto o acquisto? Calcola cosa conviene",
+    slug: "rent-vs-buy-calculator",
+  },
+  {
+    category: "finance",
     name: "Calcolatore rendimento da affitto",
     slug: "rental-yield-calculator",
   },

@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Sewa atau Beli Rumah",
+    slug: "rent-vs-buy-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Rental Yield",
     slug: "rental-yield-calculator",
   },

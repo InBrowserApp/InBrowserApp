@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Mieten oder kaufen? Vergleichsrechner",
+    slug: "rent-vs-buy-calculator",
+  },
+  {
+    category: "finance",
     name: "Mietrendite-Rechner",
     slug: "rental-yield-calculator",
   },

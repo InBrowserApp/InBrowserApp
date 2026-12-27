@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Acheter ou louer ? Simulateur immobilier",
+    slug: "rent-vs-buy-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculatrice de rendement locatif",
     slug: "rental-yield-calculator",
   },

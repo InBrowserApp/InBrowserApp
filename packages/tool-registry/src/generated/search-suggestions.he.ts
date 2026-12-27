@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון שכירות מול רכישת דירה",
+    slug: "rent-vs-buy-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון תשואת שכירות",
     slug: "rental-yield-calculator",
   },

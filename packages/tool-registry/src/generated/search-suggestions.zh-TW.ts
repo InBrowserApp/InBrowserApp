@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "租屋買房比較試算",
+    slug: "rent-vs-buy-calculator",
+  },
+  {
+    category: "finance",
     name: "租金報酬率計算機",
     slug: "rental-yield-calculator",
   },

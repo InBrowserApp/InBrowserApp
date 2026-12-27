@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Wynajem czy kupno mieszkania? Kalkulator",
+    slug: "rent-vs-buy-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator rentowności najmu",
     slug: "rental-yield-calculator",
   },

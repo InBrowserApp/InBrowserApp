@@ -110402,6 +110402,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rent-vs-buy-calculator",
+    language: "ar",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "de",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "en",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "es",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "fr",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "he",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "hi",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "id",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "it",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "ja",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "ko",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "ms",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "nl",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "no",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "pl",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "pt",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "ru",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "sv",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "th",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "tr",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "vi",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "rent-vs-buy-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "rental-yield-calculator",
     language: "ar",
   },
