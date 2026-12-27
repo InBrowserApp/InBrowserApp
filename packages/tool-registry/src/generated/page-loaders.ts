@@ -1767,6 +1767,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "white-balance": () => import("@tool/white-balance/page"),
   "white-noise-generator": () => import("@tool/white-noise-generator/page"),
   "wind-chill-calculator": () => import("@tool/wind-chill-calculator/page"),
+  "wind-rose-generator": () => import("@tool/wind-rose-generator/page"),
   "wkt-geojson-converter": () => import("@tool/wkt-geojson-converter/page"),
   "word-cloud-generator": () => import("@tool/word-cloud-generator/page"),
   "word-comment-extractor": () => import("@tool/word-comment-extractor/page"),

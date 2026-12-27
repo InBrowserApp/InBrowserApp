@@ -1,0 +1,4 @@
+{
+  "name": "Vẽ biểu đồ hoa gió",
+  "description": "Vẽ hoa gió từ số liệu quan trắc hướng và tốc độ gió. Chia thành 8 hoặc 16 hướng, đếm số lần lặng gió và tải biểu đồ hoặc bảng tần suất dạng CSV."
+}

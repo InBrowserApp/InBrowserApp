@@ -127514,6 +127514,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "wind-rose-generator",
+    language: "ar",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "de",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "en",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "es",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "fr",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "he",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "hi",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "id",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "it",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "ja",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "ko",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "ms",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "nl",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "no",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "pl",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "pt",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "ru",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "sv",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "th",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "tr",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "vi",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "wkt-geojson-converter",
     language: "ar",
   },

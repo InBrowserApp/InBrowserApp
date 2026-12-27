@@ -1,0 +1,4 @@
+{
+  "name": "Pembuat Mawar Angin",
+  "description": "Buat diagram mawar angin (wind rose) dari data arah dan kecepatan angin. Kelompokkan ke dalam 8 atau 16 sektor, hitung kejadian angin tenang, lalu unduh grafik atau tabel frekuensi CSV."
+}

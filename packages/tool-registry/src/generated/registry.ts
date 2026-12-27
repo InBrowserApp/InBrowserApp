@@ -186202,6 +186202,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["dew-point-calculator", "unit-converter"],
   },
   {
+    slug: "wind-rose-generator",
+    category: "diagram",
+    secondaryCategories: ["science", "spreadsheet"],
+    icon: "wind",
+    tags: [
+      "wind rose generator",
+      "wind rose diagram",
+      "windrose plot",
+      "wind direction frequency",
+      "wind speed distribution",
+      "wind sectors",
+      "meteorology",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء وردة الرياح",
+        description:
+          "ارسم وردة الرياح من قياسات الاتجاه والسرعة. وزّع الرصدات على 8 أو 16 قطاعًا واحسب حالات السكون، ثم نزّل الرسم أو جدول التكرارات بصيغة CSV.",
+      },
+      de: {
+        name: "Windrose erstellen",
+        description:
+          "Erstelle eine Windrose aus Windrichtungen und Windgeschwindigkeiten. Gruppiere die Messungen in 8 oder 16 Sektoren, erfasse Windstille und exportiere die Grafik oder die Häufigkeitstabelle als CSV.",
+      },
+      en: {
+        name: "Wind Rose Generator",
+        description:
+          "Plot wind direction and speed from weather observations. Group readings into 8 or 16 sectors, count calms and export a wind rose or CSV frequency table.",
+      },
+      es: {
+        name: "Crear una rosa de los vientos",
+        description:
+          "Genera una rosa de los vientos con datos de dirección y velocidad. Agrupa las observaciones en 8 o 16 sectores, cuenta las calmas y exporta el gráfico o la tabla de frecuencias en CSV.",
+      },
+      fr: {
+        name: "Créer une rose des vents",
+        description:
+          "Tracez une rose des vents à partir des directions et vitesses observées. Regroupez les relevés en 8 ou 16 secteurs, comptez les calmes et exportez le graphique ou le tableau des fréquences au format CSV.",
+      },
+      he: {
+        name: "יצירת שושנת רוחות",
+        description:
+          "צרו שושנת רוחות מנתוני כיוון הרוח ומהירותה. חלקו את התצפיות ל־8 או ל־16 גזרות, ספרו מצבי שקט והורידו את התרשים או טבלת שכיחויות בקובץ CSV.",
+      },
+      hi: {
+        name: "विंड रोज़ चार्ट मेकर",
+        description:
+          "हवा की दिशा और गति के आँकड़ों से पवन गुलाब बनाएँ। 8 या 16 दिशा खंड चुनें, शांत हवा के प्रेक्षण गिनें और चार्ट या आवृत्ति तालिका डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Mawar Angin",
+        description:
+          "Buat diagram mawar angin (wind rose) dari data arah dan kecepatan angin. Kelompokkan ke dalam 8 atau 16 sektor, hitung kejadian angin tenang, lalu unduh grafik atau tabel frekuensi CSV.",
+      },
+      it: {
+        name: "Crea una rosa dei venti",
+        description:
+          "Traccia una rosa dei venti dai dati di direzione e velocità. Raggruppa le osservazioni in 8 o 16 settori, conta le calme ed esporta il grafico o la tabella delle frequenze in CSV.",
+      },
+      ja: {
+        name: "風配図作成ツール",
+        description:
+          "風向と風速の観測データから風配図を作成。8方位または16方位で風速階級別の回数と静穏の回数を集計し、グラフや風向別出現頻度表（CSV）をダウンロードできます。",
+      },
+      ko: {
+        name: "바람장미 그리기",
+        description:
+          "풍향과 풍속 관측 자료로 바람장미(풍배도)를 그리세요. 8방위 또는 16방위로 나누어 풍속 구간별 횟수와 정온 횟수를 집계하고 그래프 이미지나 풍향별 빈도표 CSV 파일을 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Mawar Angin",
+        description:
+          "Plot arah dan kelajuan angin daripada data cuaca. Bahagikan bacaan kepada 8 atau 16 sektor, kira kejadian angin tenang dan muat turun mawar angin atau jadual kekerapan CSV.",
+      },
+      nl: {
+        name: "Windroos maken",
+        description:
+          "Maak een windroos met metingen van windrichting en windsnelheid. Verdeel de metingen over 8 of 16 sectoren, tel windstiltes en exporteer de grafiek of de frequentietabel als CSV.",
+      },
+      no: {
+        name: "Lag en vindrose",
+        description:
+          "Lag en vindrose fra målinger av vindretning og vindhastighet. Fordel målingene på 8 eller 16 sektorer, tell målinger med vindstille og last ned diagrammet eller en frekvenstabell i CSV-format.",
+      },
+      pl: {
+        name: "Generator róży wiatrów",
+        description:
+          "Utwórz różę wiatrów z pomiarów kierunku i prędkości wiatru. Wybierz 8 lub 16 sektorów, policz cisze i pobierz wykres lub tabelę częstości w formacie CSV.",
+      },
+      pt: {
+        name: "Gerador de rosa dos ventos",
+        description:
+          "Crie uma rosa dos ventos com dados de direção e velocidade. Agrupe as observações em 8 ou 16 setores, conte os registros de calmaria e exporte o gráfico ou a tabela de frequências em CSV.",
+      },
+      ru: {
+        name: "Построение розы ветров онлайн",
+        description:
+          "Постройте розу ветров по данным о направлении и скорости ветра. Выберите 8 или 16 секторов, подсчитайте штили и скачайте график или таблицу повторяемости в CSV.",
+      },
+      sv: {
+        name: "Skapa en vindros",
+        description:
+          "Skapa en vindros från mätningar av vindriktning och vindhastighet. Gruppera mätningarna i 8 eller 16 sektorer, räkna vindstilla tillfällen och exportera diagrammet eller en frekvenstabell i CSV-format.",
+      },
+      th: {
+        name: "เครื่องมือสร้างผังลม",
+        description:
+          "สร้างผังลมจากข้อมูลตรวจวัดทิศทางและความเร็วลม แบ่งเป็น 8 หรือ 16 ทิศ นับจำนวนครั้งที่ลมสงบ แล้วดาวน์โหลดแผนภาพกุหลาบลมหรือตารางความถี่แบบ CSV",
+      },
+      tr: {
+        name: "Rüzgâr gülü oluşturucu",
+        description:
+          "Rüzgâr yönü ve hız ölçümlerinden rüzgâr gülü oluşturun. 8 veya 16 yön dilimi seçin, sakin gözlemleri sayın ve grafiği ya da CSV frekans tablosunu indirin.",
+      },
+      vi: {
+        name: "Vẽ biểu đồ hoa gió",
+        description:
+          "Vẽ hoa gió từ số liệu quan trắc hướng và tốc độ gió. Chia thành 8 hoặc 16 hướng, đếm số lần lặng gió và tải biểu đồ hoặc bảng tần suất dạng CSV.",
+      },
+      "zh-CN": {
+        name: "风玫瑰图生成器",
+        description:
+          "根据气象观测数据绘制风向风速玫瑰图。按 8 或 16 个方位统计风向频率和各风速档的次数，计入静风，下载图表或 CSV 频率表。",
+      },
+      "zh-TW": {
+        name: "風花圖產生器",
+        description:
+          "用風向與風速觀測資料繪製風花圖（風玫瑰圖）。依 8 或 16 個方位統計各風速級距的次數及靜風次數，下載圖表或 CSV 風向頻率表。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "crosswind-calculator",
+      "histogram-maker",
+      "radar-chart-maker",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "wkt-geojson-converter",
     category: "geo",
     secondaryCategories: ["json"],
@@ -377384,6 +377523,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["dew-point-calculator", "unit-converter"],
+  },
+  "wind-rose-generator": {
+    slug: "wind-rose-generator",
+    category: "diagram",
+    secondaryCategories: ["science", "spreadsheet"],
+    icon: "wind",
+    tags: [
+      "wind rose generator",
+      "wind rose diagram",
+      "windrose plot",
+      "wind direction frequency",
+      "wind speed distribution",
+      "wind sectors",
+      "meteorology",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء وردة الرياح",
+        description:
+          "ارسم وردة الرياح من قياسات الاتجاه والسرعة. وزّع الرصدات على 8 أو 16 قطاعًا واحسب حالات السكون، ثم نزّل الرسم أو جدول التكرارات بصيغة CSV.",
+      },
+      de: {
+        name: "Windrose erstellen",
+        description:
+          "Erstelle eine Windrose aus Windrichtungen und Windgeschwindigkeiten. Gruppiere die Messungen in 8 oder 16 Sektoren, erfasse Windstille und exportiere die Grafik oder die Häufigkeitstabelle als CSV.",
+      },
+      en: {
+        name: "Wind Rose Generator",
+        description:
+          "Plot wind direction and speed from weather observations. Group readings into 8 or 16 sectors, count calms and export a wind rose or CSV frequency table.",
+      },
+      es: {
+        name: "Crear una rosa de los vientos",
+        description:
+          "Genera una rosa de los vientos con datos de dirección y velocidad. Agrupa las observaciones en 8 o 16 sectores, cuenta las calmas y exporta el gráfico o la tabla de frecuencias en CSV.",
+      },
+      fr: {
+        name: "Créer une rose des vents",
+        description:
+          "Tracez une rose des vents à partir des directions et vitesses observées. Regroupez les relevés en 8 ou 16 secteurs, comptez les calmes et exportez le graphique ou le tableau des fréquences au format CSV.",
+      },
+      he: {
+        name: "יצירת שושנת רוחות",
+        description:
+          "צרו שושנת רוחות מנתוני כיוון הרוח ומהירותה. חלקו את התצפיות ל־8 או ל־16 גזרות, ספרו מצבי שקט והורידו את התרשים או טבלת שכיחויות בקובץ CSV.",
+      },
+      hi: {
+        name: "विंड रोज़ चार्ट मेकर",
+        description:
+          "हवा की दिशा और गति के आँकड़ों से पवन गुलाब बनाएँ। 8 या 16 दिशा खंड चुनें, शांत हवा के प्रेक्षण गिनें और चार्ट या आवृत्ति तालिका डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Mawar Angin",
+        description:
+          "Buat diagram mawar angin (wind rose) dari data arah dan kecepatan angin. Kelompokkan ke dalam 8 atau 16 sektor, hitung kejadian angin tenang, lalu unduh grafik atau tabel frekuensi CSV.",
+      },
+      it: {
+        name: "Crea una rosa dei venti",
+        description:
+          "Traccia una rosa dei venti dai dati di direzione e velocità. Raggruppa le osservazioni in 8 o 16 settori, conta le calme ed esporta il grafico o la tabella delle frequenze in CSV.",
+      },
+      ja: {
+        name: "風配図作成ツール",
+        description:
+          "風向と風速の観測データから風配図を作成。8方位または16方位で風速階級別の回数と静穏の回数を集計し、グラフや風向別出現頻度表（CSV）をダウンロードできます。",
+      },
+      ko: {
+        name: "바람장미 그리기",
+        description:
+          "풍향과 풍속 관측 자료로 바람장미(풍배도)를 그리세요. 8방위 또는 16방위로 나누어 풍속 구간별 횟수와 정온 횟수를 집계하고 그래프 이미지나 풍향별 빈도표 CSV 파일을 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Mawar Angin",
+        description:
+          "Plot arah dan kelajuan angin daripada data cuaca. Bahagikan bacaan kepada 8 atau 16 sektor, kira kejadian angin tenang dan muat turun mawar angin atau jadual kekerapan CSV.",
+      },
+      nl: {
+        name: "Windroos maken",
+        description:
+          "Maak een windroos met metingen van windrichting en windsnelheid. Verdeel de metingen over 8 of 16 sectoren, tel windstiltes en exporteer de grafiek of de frequentietabel als CSV.",
+      },
+      no: {
+        name: "Lag en vindrose",
+        description:
+          "Lag en vindrose fra målinger av vindretning og vindhastighet. Fordel målingene på 8 eller 16 sektorer, tell målinger med vindstille og last ned diagrammet eller en frekvenstabell i CSV-format.",
+      },
+      pl: {
+        name: "Generator róży wiatrów",
+        description:
+          "Utwórz różę wiatrów z pomiarów kierunku i prędkości wiatru. Wybierz 8 lub 16 sektorów, policz cisze i pobierz wykres lub tabelę częstości w formacie CSV.",
+      },
+      pt: {
+        name: "Gerador de rosa dos ventos",
+        description:
+          "Crie uma rosa dos ventos com dados de direção e velocidade. Agrupe as observações em 8 ou 16 setores, conte os registros de calmaria e exporte o gráfico ou a tabela de frequências em CSV.",
+      },
+      ru: {
+        name: "Построение розы ветров онлайн",
+        description:
+          "Постройте розу ветров по данным о направлении и скорости ветра. Выберите 8 или 16 секторов, подсчитайте штили и скачайте график или таблицу повторяемости в CSV.",
+      },
+      sv: {
+        name: "Skapa en vindros",
+        description:
+          "Skapa en vindros från mätningar av vindriktning och vindhastighet. Gruppera mätningarna i 8 eller 16 sektorer, räkna vindstilla tillfällen och exportera diagrammet eller en frekvenstabell i CSV-format.",
+      },
+      th: {
+        name: "เครื่องมือสร้างผังลม",
+        description:
+          "สร้างผังลมจากข้อมูลตรวจวัดทิศทางและความเร็วลม แบ่งเป็น 8 หรือ 16 ทิศ นับจำนวนครั้งที่ลมสงบ แล้วดาวน์โหลดแผนภาพกุหลาบลมหรือตารางความถี่แบบ CSV",
+      },
+      tr: {
+        name: "Rüzgâr gülü oluşturucu",
+        description:
+          "Rüzgâr yönü ve hız ölçümlerinden rüzgâr gülü oluşturun. 8 veya 16 yön dilimi seçin, sakin gözlemleri sayın ve grafiği ya da CSV frekans tablosunu indirin.",
+      },
+      vi: {
+        name: "Vẽ biểu đồ hoa gió",
+        description:
+          "Vẽ hoa gió từ số liệu quan trắc hướng và tốc độ gió. Chia thành 8 hoặc 16 hướng, đếm số lần lặng gió và tải biểu đồ hoặc bảng tần suất dạng CSV.",
+      },
+      "zh-CN": {
+        name: "风玫瑰图生成器",
+        description:
+          "根据气象观测数据绘制风向风速玫瑰图。按 8 或 16 个方位统计风向频率和各风速档的次数，计入静风，下载图表或 CSV 频率表。",
+      },
+      "zh-TW": {
+        name: "風花圖產生器",
+        description:
+          "用風向與風速觀測資料繪製風花圖（風玫瑰圖）。依 8 或 16 個方位統計各風速級距的次數及靜風次數，下載圖表或 CSV 風向頻率表。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "crosswind-calculator",
+      "histogram-maker",
+      "radar-chart-maker",
+      "unit-converter",
+    ],
   },
   "wkt-geojson-converter": {
     slug: "wkt-geojson-converter",
