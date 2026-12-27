@@ -1,0 +1,4 @@
+{
+  "name": "แปลงไทม์ไลน์ Google Maps เป็น GPX",
+  "description": "แปลง Timeline.json หรือ location-history.json เป็น GPX ในเบราว์เซอร์ เลือกวันที่ UTC และเก็บช่วงเส้นทางพร้อมเวลา"
+}

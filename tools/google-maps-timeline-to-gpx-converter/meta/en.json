@@ -1,0 +1,4 @@
+{
+  "name": "Google Maps Timeline to GPX Converter",
+  "description": "Convert Timeline.json or location-history.json to GPX in your browser. Select UTC dates and keep recorded path segments and timestamps without uploading your location history."
+}

@@ -2943,6 +2943,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-keep-to-markdown",
   },
   {
+    category: "geo",
+    name: "Chuyển dòng thời gian Google Maps sang GPX",
+    slug: "google-maps-timeline-to-gpx-converter",
+  },
+  {
     category: "web",
     name: "Trình kiểm tra nguồn cấp dữ liệu Google Shopping",
     slug: "google-shopping-feed-validator",

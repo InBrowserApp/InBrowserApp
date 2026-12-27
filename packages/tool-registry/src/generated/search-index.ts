@@ -76894,6 +76894,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "google-maps-timeline-to-gpx-converter",
+    category: "geo",
+    icon: "route",
+    tags: [
+      "Google Maps Timeline",
+      "Timeline.json",
+      "location-history.json",
+      "Timeline to GPX",
+      "location history",
+      "GPS track",
+      "geotag photos",
+    ],
+    locales: {
+      ar: {
+        name: "محول المخطط الزمني في خرائط Google إلى GPX",
+        description:
+          "حوّل Timeline.json أو location-history.json إلى GPX في المتصفح. اختر تواريخ UTC واحتفظ بمقاطع المسار المسجلة وأوقاتها دون رفع سجل المواقع.",
+      },
+      de: {
+        name: "Google Maps-Zeitachse in GPX umwandeln",
+        description:
+          "Wandle Timeline.json oder location-history.json im Browser in GPX um. Filtere nach UTC-Datum und behalte Segmente und Zeitstempel, ohne Standortdaten hochzuladen.",
+      },
+      en: {
+        name: "Google Maps Timeline to GPX Converter",
+        description:
+          "Convert Timeline.json or location-history.json to GPX in your browser. Select UTC dates and keep recorded path segments and timestamps without uploading your location history.",
+      },
+      es: {
+        name: "Cronología de Google Maps a GPX",
+        description:
+          "Convierte Timeline.json o location-history.json a GPX en el navegador. Selecciona fechas UTC y conserva segmentos y horas registrados sin subir el historial de ubicaciones.",
+      },
+      fr: {
+        name: "Convertisseur de trajets Google Maps en GPX",
+        description:
+          "Convertissez Timeline.json ou location-history.json en GPX dans votre navigateur. Filtrez par date UTC et conservez les segments et horaires sans envoyer vos trajets.",
+      },
+      he: {
+        name: "ממיר ציר הזמן של מפות Google ל-GPX",
+        description:
+          "המרת Timeline.json או location-history.json ל-GPX בדפדפן. בחרו תאריכי UTC ושמרו מקטעי מסלול וזמנים מוקלטים בלי להעלות היסטוריית מיקומים.",
+      },
+      hi: {
+        name: "Google Maps टाइमलाइन से GPX कन्वर्टर",
+        description:
+          "Timeline.json या location-history.json को ब्राउज़र में GPX में बदलें। UTC तारीखें चुनें और स्थान इतिहास अपलोड किए बिना रिकॉर्ड किए पथ खंड और समय रखें।",
+      },
+      id: {
+        name: "Konverter Linimasa Google Maps ke GPX",
+        description:
+          "Ubah Timeline.json atau location-history.json menjadi GPX di browser, pilih tanggal UTC dan pertahankan segmen jalur serta cap waktu.",
+      },
+      it: {
+        name: "Cronologia di Google Maps in GPX",
+        description:
+          "Converti Timeline.json o location-history.json in GPX nel browser. Seleziona date UTC e conserva segmenti e timestamp registrati senza caricare la cronologia delle posizioni.",
+      },
+      ja: {
+        name: "GoogleマップのタイムラインをGPXに変換",
+        description:
+          "Timeline.jsonやlocation-history.jsonをブラウザーでGPXに変換。UTC日付を選択し、記録された経路と日時を保持します。",
+      },
+      ko: {
+        name: "Google 지도 타임라인 GPX 변환기",
+        description:
+          "Timeline.json 또는 location-history.json을 브라우저에서 GPX로 변환하고 UTC 날짜를 선택해 기록된 경로와 시간을 보존합니다.",
+      },
+      ms: {
+        name: "Penukar Garis Masa Google Maps kepada GPX",
+        description:
+          "Tukarkan Timeline.json atau location-history.json kepada GPX dalam pelayar, pilih tarikh UTC dan kekalkan segmen laluan serta cap masa.",
+      },
+      nl: {
+        name: "Google Maps-tijdlijn naar GPX",
+        description:
+          "Converteer Timeline.json of location-history.json naar GPX in je browser. Selecteer UTC-datums en behoud geregistreerde padsegmenten en tijdstempels zonder je locatiegeschiedenis te uploaden.",
+      },
+      no: {
+        name: "Konverter Google Maps-tidslinje til GPX",
+        description:
+          "Konverter Timeline.json eller location-history.json til GPX i nettleseren. Velg UTC-datoer og behold registrerte sporsegmenter og tidsstempler.",
+      },
+      pl: {
+        name: "Konwerter osi czasu Google Maps do GPX",
+        description:
+          "Przekształć Timeline.json lub location-history.json w GPX w przeglądarce. Wybierz daty UTC i zachowaj segmenty trasy oraz znaczniki czasu bez przesyłania historii lokalizacji.",
+      },
+      pt: {
+        name: "Linha do tempo do Google Maps para GPX",
+        description:
+          "Converta Timeline.json ou location-history.json em GPX no navegador. Selecione datas UTC e mantenha segmentos e horários registrados sem enviar seu histórico de localização.",
+      },
+      ru: {
+        name: "Конвертер хронологии Google Карт в GPX",
+        description:
+          "Преобразуйте Timeline.json или location-history.json в GPX в браузере. Выберите даты UTC и сохраните сегменты пути и время без загрузки истории местоположений.",
+      },
+      sv: {
+        name: "Konvertera Google Maps tidslinje till GPX",
+        description:
+          "Konvertera Timeline.json eller location-history.json till GPX i webbläsaren. Välj UTC-datum och behåll inspelade spårsegment och tidsstämplar.",
+      },
+      th: {
+        name: "แปลงไทม์ไลน์ Google Maps เป็น GPX",
+        description:
+          "แปลง Timeline.json หรือ location-history.json เป็น GPX ในเบราว์เซอร์ เลือกวันที่ UTC และเก็บช่วงเส้นทางพร้อมเวลา",
+      },
+      tr: {
+        name: "Google Haritalar Zaman Çizelgesini GPX’e Dönüştür",
+        description:
+          "Timeline.json veya location-history.json dosyasını tarayıcıda GPX’e dönüştürün. UTC tarihleri seçip konum geçmişini yüklemeden kaydedilmiş yol parçalarını ve zamanları koruyun.",
+      },
+      vi: {
+        name: "Chuyển dòng thời gian Google Maps sang GPX",
+        description:
+          "Chuyển Timeline.json hoặc location-history.json sang GPX trong trình duyệt, chọn ngày UTC và giữ các đoạn đường cùng dấu thời gian.",
+      },
+      "zh-CN": {
+        name: "Google 地图时间轴转 GPX",
+        description:
+          "在浏览器本地将 Timeline.json 或 location-history.json 转换为 GPX。可按 UTC 日期筛选，保留原始轨迹分段和时间戳，无需上传位置记录。",
+      },
+      "zh-TW": {
+        name: "Google 地圖時間軸轉 GPX",
+        description:
+          "在瀏覽器中將 Timeline.json 或 location-history.json 轉成 GPX，選擇 UTC 日期並保留記錄的路徑區段與時間。",
+      },
+    },
+  },
+  {
     slug: "google-shopping-feed-validator",
     category: "web",
     secondaryCategories: ["json"],

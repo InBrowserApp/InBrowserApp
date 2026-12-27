@@ -1,0 +1,4 @@
+{
+  "name": "محول المخطط الزمني في خرائط Google إلى GPX",
+  "description": "حوّل Timeline.json أو location-history.json إلى GPX في المتصفح. اختر تواريخ UTC واحتفظ بمقاطع المسار المسجلة وأوقاتها دون رفع سجل المواقع."
+}

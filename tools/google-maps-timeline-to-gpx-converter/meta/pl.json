@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter osi czasu Google Maps do GPX",
+  "description": "Przekształć Timeline.json lub location-history.json w GPX w przeglądarce. Wybierz daty UTC i zachowaj segmenty trasy oraz znaczniki czasu bez przesyłania historii lokalizacji."
+}

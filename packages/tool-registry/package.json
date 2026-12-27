@@ -595,6 +595,7 @@
     "@tool/go-sgf-editor": "workspace:*",
     "@tool/goodreads-reading-stats": "workspace:*",
     "@tool/google-keep-to-markdown": "workspace:*",
+    "@tool/google-maps-timeline-to-gpx-converter": "workspace:*",
     "@tool/google-shopping-feed-validator": "workspace:*",
     "@tool/gpa-calculator": "workspace:*",
     "@tool/gpu-information": "workspace:*",
