@@ -7,7 +7,7 @@ export type Batch = {
   missing: number
   skipped: number
 }
-export type Failure = "empty" | "mediaOnly" | "large" | "invalid"
+export type Failure = "empty" | "missing" | "mediaOnly" | "large" | "invalid"
 export type Input = { files: File[]; untitled: string }
 
 function date(value: unknown) {
@@ -171,11 +171,10 @@ export async function openFiles({
       })
       notes.push({ title: heading, file })
     }
-    return notes.length
-      ? { notes, skipped, missing, media: [...media.values()] }
-      : missing
-        ? "mediaOnly"
-        : "empty"
+    if (notes.length)
+      return { notes, skipped, missing, media: [...media.values()] }
+    if (!missing) return "empty"
+    return zip ? "missing" : "mediaOnly"
   } finally {
     await zip?.dispose()
   }

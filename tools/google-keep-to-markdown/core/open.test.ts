@@ -157,7 +157,7 @@ it("distinguishes unavailable media from an unusable checklist", async () => {
     attachments: [{ filePath: "missing.png" }],
   })
   expect(await open(photo)).toBe("mediaOnly")
-  expect(await open(await zip({ "Keep/photo.json": photo }))).toBe("mediaOnly")
+  expect(await open(await zip({ "Keep/photo.json": photo }))).toBe("missing")
   expect(
     await open(file({ isTrashed: false, listContent: [null, { text: "  " }] }))
   ).toBe("empty")
