@@ -588,6 +588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "baseball-batting-stats-calculator",
   },
   {
+    category: "games",
+    name: "Máy tính thống kê ném bóng chày",
+    slug: "baseball-pitching-stats-calculator",
+  },
+  {
     category: "web",
     name: "Trình giải mã Basic Auth",
     slug: "basic-auth-decoder",

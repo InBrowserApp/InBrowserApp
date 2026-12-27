@@ -1,0 +1,4 @@
+{
+  "name": "Baseball Pitching-Statistik-Rechner",
+  "description": "Berechne ERA, WHIP, K/9 und weitere Pitching-Statistiken aus einem Baseball- oder Softball-Spielbericht. Gib angebrochene Innings wie 5.2 ein und wähle 9, 7 oder 6 Innings als ERA-Basis."
+}

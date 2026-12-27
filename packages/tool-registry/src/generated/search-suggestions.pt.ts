@@ -588,6 +588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "baseball-batting-stats-calculator",
   },
   {
+    category: "games",
+    name: "Calculadora de estatísticas de arremesso de beisebol",
+    slug: "baseball-pitching-stats-calculator",
+  },
+  {
     category: "web",
     name: "Decodificador de Basic Auth",
     slug: "basic-auth-decoder",

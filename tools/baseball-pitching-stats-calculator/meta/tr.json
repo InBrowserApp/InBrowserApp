@@ -1,0 +1,4 @@
+{
+  "name": "Beyzbol Atıcı İstatistikleri Hesaplayıcı",
+  "description": "Beyzbol veya softbol maç cetvelinden ERA, WHIP, K/9 ve diğer atıcı istatistiklerini hesaplayın. 5.2 gibi tamamlanmamış devreleri girin ve ERA için 9, 7 veya 6 devrelik esas seçin."
+}

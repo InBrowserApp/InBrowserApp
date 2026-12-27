@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de statistiques de lanceur au baseball",
+  "description": "Calculez la moyenne de points mérités, le WHIP, le K/9 et d’autres statistiques à partir d’une feuille de match de baseball ou de softball. Saisissez des manches partielles comme 5.2 et choisissez une base de 9, 7 ou 6 manches pour la moyenne."
+}

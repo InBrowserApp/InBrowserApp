@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de estadísticas de pitcheo de béisbol",
+  "description": "Calcula ERA, WHIP, K/9 y otras estadísticas de pitcheo a partir de la planilla de béisbol o sóftbol. Introduce entradas parciales como 5.2 y elige una base de 9, 7 o 6 entradas para ERA."
+}

@@ -588,6 +588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "baseball-batting-stats-calculator",
   },
   {
+    category: "games",
+    name: "حاسبة إحصاءات رامي البيسبول",
+    slug: "baseball-pitching-stats-calculator",
+  },
+  {
     category: "web",
     name: "مفكك تشفير المصادقة الأساسية",
     slug: "basic-auth-decoder",

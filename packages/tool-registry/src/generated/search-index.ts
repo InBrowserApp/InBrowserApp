@@ -15290,6 +15290,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "baseball-pitching-stats-calculator",
+    category: "games",
+    icon: "circle-dot",
+    tags: [
+      "ERA calculator",
+      "WHIP calculator",
+      "baseball pitching stats",
+      "softball ERA",
+      "earned run average",
+      "innings pitched",
+      "strikeouts per nine",
+      "K/BB",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة إحصاءات رامي البيسبول",
+        description:
+          "احسب ERA وWHIP وK/9 وغيرها من إحصاءات الرامي من سجل مباراة بيسبول أو سوفتبول. أدخل الأشواط الجزئية مثل 5.2 واختر أساس ERA من 9 أو 7 أو 6 أشواط.",
+      },
+      de: {
+        name: "Baseball Pitching-Statistik-Rechner",
+        description:
+          "Berechne ERA, WHIP, K/9 und weitere Pitching-Statistiken aus einem Baseball- oder Softball-Spielbericht. Gib angebrochene Innings wie 5.2 ein und wähle 9, 7 oder 6 Innings als ERA-Basis.",
+      },
+      en: {
+        name: "Baseball Pitching Stats Calculator",
+        description:
+          "Calculate ERA, WHIP, K/9 and other pitching stats from a baseball or softball box score. Enter partial innings like 5.2 and choose a 9, 7 or 6 inning ERA basis.",
+      },
+      es: {
+        name: "Calculadora de estadísticas de pitcheo de béisbol",
+        description:
+          "Calcula ERA, WHIP, K/9 y otras estadísticas de pitcheo a partir de la planilla de béisbol o sóftbol. Introduce entradas parciales como 5.2 y elige una base de 9, 7 o 6 entradas para ERA.",
+      },
+      fr: {
+        name: "Calculateur de statistiques de lanceur au baseball",
+        description:
+          "Calculez la moyenne de points mérités, le WHIP, le K/9 et d’autres statistiques à partir d’une feuille de match de baseball ou de softball. Saisissez des manches partielles comme 5.2 et choisissez une base de 9, 7 ou 6 manches pour la moyenne.",
+      },
+      he: {
+        name: "מחשבון סטטיסטיקת מגיש בבייסבול",
+        description:
+          "חשבו ERA, WHIP, K/9 ונתוני הגשה נוספים מתוך רישום משחק בייסבול או סופטבול. הזינו אינינגים חלקיים כמו 5.2 ובחרו בסיס של 9, 7 או 6 אינינגים לחישוב ERA.",
+      },
+      hi: {
+        name: "बेसबॉल पिचिंग आँकड़े कैलकुलेटर",
+        description:
+          "बेसबॉल या सॉफ्टबॉल के बॉक्स स्कोर से ERA, WHIP, K/9 और अन्य पिचिंग आँकड़े निकालें। 5.2 जैसी आंशिक इनिंग दर्ज करें और ERA का आधार 9, 7 या 6 इनिंग चुनें।",
+      },
+      id: {
+        name: "Kalkulator Statistik Pitching Bisbol",
+        description:
+          "Hitung ERA, WHIP, K/9 dan statistik pitching lainnya dari catatan pertandingan bisbol atau sofbol. Masukkan inning parsial seperti 5.2 dan pilih dasar ERA 9, 7 atau 6 inning.",
+      },
+      it: {
+        name: "Calcolatore delle statistiche di lancio nel baseball",
+        description:
+          "Calcola ERA, WHIP, K/9 e altre statistiche di lancio dal tabellino di baseball o softball. Inserisci inning parziali come 5.2 e scegli una base ERA di 9, 7 o 6 inning.",
+      },
+      ja: {
+        name: "野球投手成績計算機",
+        description:
+          "野球やソフトボールのスコアから防御率、WHIP、K/9などを計算します。5.2のような端数の投球回を入力し、防御率の基準を9回、7回、6回から選べます。",
+      },
+      ko: {
+        name: "야구 투수 기록 계산기",
+        description:
+          "야구나 소프트볼 기록표로 평균자책점, WHIP, K/9 등을 계산하세요. 5.2처럼 이닝을 입력하고 평균자책점 기준을 9이닝, 7이닝 또는 6이닝으로 선택할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Statistik Pembaling Besbol",
+        description:
+          "Kira ERA, WHIP, K/9 dan statistik pembaling lain daripada rekod perlawanan besbol atau sofbol. Masukkan inning separa seperti 5.2 dan pilih asas ERA 9, 7 atau 6 inning.",
+      },
+      nl: {
+        name: "Baseball pitching-statistieken calculator",
+        description:
+          "Bereken ERA, WHIP, K/9 en andere pitching-statistieken uit een wedstrijdformulier voor honkbal of softbal. Voer gedeeltelijke innings in zoals 5.2 en kies 9, 7 of 6 innings als basis voor ERA.",
+      },
+      no: {
+        name: "Kalkulator for pitchingstatistikk i baseball",
+        description:
+          "Beregn ERA, WHIP, K/9 og annen pitchingstatistikk fra kampskjemaet i baseball eller softball. Oppgi deler av innings som 5.2 og velg 9, 7 eller 6 innings som grunnlag for ERA.",
+      },
+      pl: {
+        name: "Kalkulator statystyk miotacza",
+        description:
+          "Oblicz ERA, WHIP, K/9 i inne statystyki miotacza na podstawie protokołu meczu baseballowego lub softballowego. Wpisz niepełne inningi, np. 5.2, i wybierz podstawę ERA wynoszącą 9, 7 lub 6 inningów.",
+      },
+      pt: {
+        name: "Calculadora de estatísticas de arremesso de beisebol",
+        description:
+          "Calcule ERA, WHIP, K/9 e outras estatísticas de arremesso a partir da súmula de beisebol ou softbol. Informe entradas parciais como 5.2 e escolha uma base de 9, 7 ou 6 entradas para o ERA.",
+      },
+      ru: {
+        name: "Калькулятор статистики питчера",
+        description:
+          "Рассчитайте ERA, WHIP, K/9 и другие показатели питчера по протоколу бейсбольного или софтбольного матча. Вводите неполные иннинги, например 5.2, и выбирайте основу ERA из 9, 7 или 6 иннингов.",
+      },
+      sv: {
+        name: "Kalkylator för pitchingstatistik i baseboll",
+        description:
+          "Beräkna ERA, WHIP, K/9 och annan pitchingstatistik från matchprotokollet i baseboll eller softboll. Ange delar av innings som 5.2 och välj 9, 7 eller 6 innings som grund för ERA.",
+      },
+      th: {
+        name: "เครื่องคำนวณสถิติพิทเชอร์เบสบอล",
+        description:
+          "คำนวณ ERA, WHIP, K/9 และสถิติพิทเชอร์จากบ็อกซ์สกอร์เบสบอลหรือซอฟต์บอล ป้อนอินนิงบางส่วนเช่น 5.2 และเลือกฐาน ERA เป็น 9, 7 หรือ 6 อินนิง",
+      },
+      tr: {
+        name: "Beyzbol Atıcı İstatistikleri Hesaplayıcı",
+        description:
+          "Beyzbol veya softbol maç cetvelinden ERA, WHIP, K/9 ve diğer atıcı istatistiklerini hesaplayın. 5.2 gibi tamamlanmamış devreleri girin ve ERA için 9, 7 veya 6 devrelik esas seçin.",
+      },
+      vi: {
+        name: "Máy tính thống kê ném bóng chày",
+        description:
+          "Tính ERA, WHIP, K/9 và các chỉ số ném bóng từ bảng thống kê bóng chày hoặc bóng mềm. Nhập số hiệp lẻ như 5.2 và chọn cơ sở ERA là 9, 7 hoặc 6 hiệp.",
+      },
+      "zh-CN": {
+        name: "棒球投手数据计算器",
+        description:
+          "根据棒球或垒球记分表计算防御率、WHIP、K/9 等投手数据。输入 5.2 这样的投球局数，并选择以 9 局、7 局或 6 局计算防御率。",
+      },
+      "zh-TW": {
+        name: "棒球投手數據計算機",
+        description:
+          "根據棒球或壘球記分表計算防禦率、WHIP、K/9 等投手數據。輸入 5.2 這樣的投球局數，並選擇以 9 局、7 局或 6 局計算防禦率。",
+      },
+    },
+  },
+  {
     slug: "basic-auth-decoder",
     category: "web",
     icon: "lock",

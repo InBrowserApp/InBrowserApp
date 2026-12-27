@@ -157,6 +157,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "base85-encoder": () => import("@tool/base85-encoder/page"),
   "baseball-batting-stats-calculator": () =>
     import("@tool/baseball-batting-stats-calculator/page"),
+  "baseball-pitching-stats-calculator": () =>
+    import("@tool/baseball-pitching-stats-calculator/page"),
   "basic-auth-decoder": () => import("@tool/basic-auth-decoder/page"),
   "basic-auth-generator": () => import("@tool/basic-auth-generator/page"),
   "basketball-tactics-board": () =>

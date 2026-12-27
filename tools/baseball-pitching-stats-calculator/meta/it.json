@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore delle statistiche di lancio nel baseball",
+  "description": "Calcola ERA, WHIP, K/9 e altre statistiche di lancio dal tabellino di baseball o softball. Inserisci inning parziali come 5.2 e scegli una base ERA di 9, 7 o 6 inning."
+}

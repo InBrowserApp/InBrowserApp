@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Statistik Pitching Bisbol",
+  "description": "Hitung ERA, WHIP, K/9 dan statistik pitching lainnya dari catatan pertandingan bisbol atau sofbol. Masukkan inning parsial seperti 5.2 dan pilih dasar ERA 9, 7 atau 6 inning."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de estatísticas de arremesso de beisebol",
+  "description": "Calcule ERA, WHIP, K/9 e outras estatísticas de arremesso a partir da súmula de beisebol ou softbol. Informe entradas parciais como 5.2 e escolha uma base de 9, 7 ou 6 entradas para o ERA."
+}

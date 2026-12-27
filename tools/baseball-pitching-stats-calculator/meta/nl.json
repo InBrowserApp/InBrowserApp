@@ -1,0 +1,4 @@
+{
+  "name": "Baseball pitching-statistieken calculator",
+  "description": "Bereken ERA, WHIP, K/9 en andere pitching-statistieken uit een wedstrijdformulier voor honkbal of softbal. Voer gedeeltelijke innings in zoals 5.2 en kies 9, 7 of 6 innings als basis voor ERA."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Baseball Pitching Stats Calculator",
+  "description": "Calculate ERA, WHIP, K/9 and other pitching stats from a baseball or softball box score. Enter partial innings like 5.2 and choose a 9, 7 or 6 inning ERA basis."
+}
