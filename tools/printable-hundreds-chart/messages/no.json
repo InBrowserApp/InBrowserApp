@@ -1,0 +1,18 @@
+{
+  "range": "Tallområde",
+  "multiples": "Marker multipler av",
+  "none": "Ingen",
+  "random": "Skjul 20 tilfeldige tall",
+  "blank": "Skjul alle",
+  "show": "Vis alle",
+  "hint": "Velg en rute for å skjule eller vise tallet. Flytt med piltastene.",
+  "count": "Tomme ruter",
+  "hide": "Skjul {n}",
+  "reveal": "Vis tallet i rad {row}, kolonne {col}",
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "include": "Skriv ut fasit på en egen side",
+  "print": "Skriv ut / Lagre som PDF",
+  "title": "Tallrute",
+  "key": "Fasit"
+}

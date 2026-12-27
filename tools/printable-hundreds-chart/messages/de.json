@@ -1,0 +1,18 @@
+{
+  "range": "Zahlenraum",
+  "multiples": "Vielfache markieren von",
+  "none": "Keine",
+  "random": "20 zufällige Zahlen ausblenden",
+  "blank": "Alle ausblenden",
+  "show": "Alle anzeigen",
+  "hint": "Wähle ein Feld, um die Zahl ein- oder auszublenden. Mit den Pfeiltasten wechselst du das Feld.",
+  "count": "Leere Felder",
+  "hide": "{n} ausblenden",
+  "reveal": "Zahl in Zeile {row}, Spalte {col} anzeigen",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "include": "Lösungen auf einer zweiten Seite drucken",
+  "print": "Drucken / Als PDF speichern",
+  "title": "Zahlentafel",
+  "key": "Lösungsblatt"
+}

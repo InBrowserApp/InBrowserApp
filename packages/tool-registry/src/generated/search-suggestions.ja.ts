@@ -5508,6 +5508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "math",
+    name: "100までの数字の表・印刷用プリント",
+    slug: "printable-hundreds-chart",
+  },
+  {
     category: "time",
     name: "印刷用月間カレンダー",
     slug: "printable-monthly-calendar",

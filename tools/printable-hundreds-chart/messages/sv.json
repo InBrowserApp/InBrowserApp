@@ -1,0 +1,18 @@
+{
+  "range": "Talområde",
+  "multiples": "Markera multiplar av",
+  "none": "Inga",
+  "random": "Dölj 20 slumpvalda tal",
+  "blank": "Dölj alla",
+  "show": "Visa alla",
+  "hint": "Välj en ruta för att dölja eller visa talet. Flytta med piltangenterna.",
+  "count": "Tomma rutor",
+  "hide": "Dölj {n}",
+  "reveal": "Visa talet på rad {row}, kolumn {col}",
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "include": "Skriv ut facit på en andra sida",
+  "print": "Skriv ut / Spara som PDF",
+  "title": "Talruta",
+  "key": "Facit"
+}

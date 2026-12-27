@@ -5508,6 +5508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "math",
+    name: "ตารางร้อย 1–100 สำหรับพิมพ์",
+    slug: "printable-hundreds-chart",
+  },
+  {
     category: "time",
     name: "ปฏิทินรายเดือนสำหรับพิมพ์",
     slug: "printable-monthly-calendar",

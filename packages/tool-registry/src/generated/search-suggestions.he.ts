@@ -5508,6 +5508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "math",
+    name: "לוח המאה להדפסה",
+    slug: "printable-hundreds-chart",
+  },
+  {
     category: "time",
     name: "לוח שנה חודשי להדפסה",
     slug: "printable-monthly-calendar",

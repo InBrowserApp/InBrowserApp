@@ -5508,6 +5508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "math",
+    name: "Таблица чисел от 1 до 100 для печати",
+    slug: "printable-hundreds-chart",
+  },
+  {
     category: "time",
     name: "Месячный календарь для печати",
     slug: "printable-monthly-calendar",

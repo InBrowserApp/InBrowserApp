@@ -1,0 +1,18 @@
+{
+  "range": "Getallenbereik",
+  "multiples": "Markeer veelvouden van",
+  "none": "Geen",
+  "random": "Verberg 20 willekeurige getallen",
+  "blank": "Alles verbergen",
+  "show": "Alles tonen",
+  "hint": "Kies een vakje om het getal te verbergen of te tonen. Gebruik de pijltjestoetsen om te navigeren.",
+  "count": "Lege vakjes",
+  "hide": "Verberg {n}",
+  "reveal": "Toon het getal in rij {row}, kolom {col}",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "include": "Antwoordblad op een tweede pagina afdrukken",
+  "print": "Afdrukken / Opslaan als PDF",
+  "title": "Getallenkaart",
+  "key": "Antwoordblad"
+}

@@ -1,0 +1,18 @@
+{
+  "range": "Rango de números",
+  "multiples": "Resaltar múltiplos de",
+  "none": "Ninguno",
+  "random": "Ocultar 20 al azar",
+  "blank": "Ocultar todo",
+  "show": "Mostrar todo",
+  "hint": "Selecciona una casilla para ocultar o mostrar su número. Usa las flechas del teclado para moverte.",
+  "count": "Casillas vacías",
+  "hide": "Ocultar {n}",
+  "reveal": "Mostrar el número de la fila {row}, columna {col}",
+  "paper": "Tamaño del papel",
+  "letter": "Carta (EE. UU.)",
+  "include": "Imprimir las soluciones en una segunda página",
+  "print": "Imprimir / Guardar como PDF",
+  "title": "Tabla de números",
+  "key": "Soluciones"
+}

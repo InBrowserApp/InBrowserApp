@@ -5508,6 +5508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "math",
+    name: "1부터 100까지 수 배열표 인쇄",
+    slug: "printable-hundreds-chart",
+  },
+  {
     category: "time",
     name: "인쇄용 월간 달력",
     slug: "printable-monthly-calendar",

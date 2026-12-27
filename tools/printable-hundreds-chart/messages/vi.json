@@ -1,0 +1,18 @@
+{
+  "range": "Phạm vi số",
+  "multiples": "Đánh dấu bội của",
+  "none": "Không đánh dấu",
+  "random": "Ẩn ngẫu nhiên 20 số",
+  "blank": "Ẩn tất cả",
+  "show": "Hiện tất cả",
+  "hint": "Chọn một ô để ẩn hoặc hiện số trong ô. Dùng phím mũi tên để di chuyển.",
+  "count": "Số ô trống",
+  "hide": "Ẩn số {n}",
+  "reveal": "Hiện số ở hàng {row}, cột {col}",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "include": "In đáp án ở trang thứ hai",
+  "print": "In / Lưu dưới dạng PDF",
+  "title": "Bảng số",
+  "key": "Đáp án"
+}

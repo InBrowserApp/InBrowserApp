@@ -1,0 +1,18 @@
+{
+  "range": "Julat nombor",
+  "multiples": "Tandakan gandaan bagi",
+  "none": "Tiada",
+  "random": "Sembunyikan 20 nombor secara rawak",
+  "blank": "Sembunyikan semua",
+  "show": "Paparkan semua",
+  "hint": "Pilih petak untuk menyembunyikan atau memaparkan nombornya. Gunakan kekunci anak panah untuk bergerak.",
+  "count": "Petak kosong",
+  "hide": "Sembunyikan {n}",
+  "reveal": "Paparkan nombor pada baris {row}, lajur {col}",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "include": "Cetak skema jawapan pada halaman kedua",
+  "print": "Cetak / Simpan sebagai PDF",
+  "title": "Carta nombor",
+  "key": "Skema jawapan"
+}

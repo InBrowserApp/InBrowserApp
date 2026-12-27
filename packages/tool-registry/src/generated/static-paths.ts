@@ -101294,6 +101294,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-hundreds-chart",
+    language: "ar",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "de",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "en",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "es",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "fr",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "he",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "hi",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "id",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "it",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "ja",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "ko",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "ms",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "nl",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "no",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "pl",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "pt",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "ru",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "sv",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "th",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "tr",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "vi",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-hundreds-chart",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-monthly-calendar",
     language: "ar",
   },

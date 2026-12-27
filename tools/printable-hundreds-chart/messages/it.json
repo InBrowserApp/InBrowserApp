@@ -1,0 +1,18 @@
+{
+  "range": "Intervallo di numeri",
+  "multiples": "Evidenzia i multipli di",
+  "none": "Nessuno",
+  "random": "Nascondi 20 numeri a caso",
+  "blank": "Nascondi tutto",
+  "show": "Mostra tutto",
+  "hint": "Seleziona una casella per nascondere o mostrare il numero. Usa le frecce della tastiera per spostarti.",
+  "count": "Caselle vuote",
+  "hide": "Nascondi {n}",
+  "reveal": "Mostra il numero nella riga {row}, colonna {col}",
+  "paper": "Formato carta",
+  "letter": "Lettera USA",
+  "include": "Stampa le soluzioni su una seconda pagina",
+  "print": "Stampa / Salva come PDF",
+  "title": "Tabella dei numeri",
+  "key": "Soluzioni"
+}

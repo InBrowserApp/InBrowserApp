@@ -1421,6 +1421,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/printable-flashcard-maker/page"),
   "printable-fraction-strips": () =>
     import("@tool/printable-fraction-strips/page"),
+  "printable-hundreds-chart": () =>
+    import("@tool/printable-hundreds-chart/page"),
   "printable-monthly-calendar": () =>
     import("@tool/printable-monthly-calendar/page"),
   "printable-name-tag-maker": () =>

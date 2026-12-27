@@ -148177,6 +148177,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "printable-hundreds-chart",
+    category: "math",
+    secondaryCategories: ["pdf"],
+    icon: "grid-3x3",
+    tags: [
+      "hundreds chart",
+      "100 chart",
+      "hundred square",
+      "120 chart",
+      "printable number chart",
+      "blank number grid",
+      "skip counting",
+      "missing numbers worksheet",
+    ],
+    locales: {
+      ar: {
+        name: "لوحة المئة للطباعة",
+        description:
+          "اطبع لوحة الأعداد من 1 إلى 100، أو من 0 إلى 99، أو من 1 إلى 120. ميّز المضاعفات وأخفِ أعدادًا للتدريب أو أنشئ شبكة فارغة مع خيار طباعة صفحة الإجابات.",
+      },
+      de: {
+        name: "Hundertertafel zum Ausdrucken",
+        description:
+          "Drucke Zahlentafeln von 1–100, 0–99 oder 1–120. Markiere Vielfache, blende Zahlen zum Üben aus oder erstelle ein leeres Raster mit optionalem Lösungsblatt.",
+      },
+      en: {
+        name: "Printable Hundreds Chart",
+        description:
+          "Print a 1–100, 0–99 or 1–120 number chart. Highlight multiples, hide numbers for practice or make a blank grid with an optional answer key.",
+      },
+      es: {
+        name: "Tabla del 100 para imprimir",
+        description:
+          "Imprime una tabla del 1 al 100, del 0 al 99 o del 1 al 120. Resalta múltiplos, oculta números o crea una cuadrícula en blanco con soluciones opcionales.",
+      },
+      fr: {
+        name: "Tableau des nombres de 1 à 100 à imprimer",
+        description:
+          "Imprimez un tableau de 1 à 100, de 0 à 99 ou de 1 à 120. Surlignez les multiples, masquez des nombres ou créez une grille vide avec un corrigé facultatif.",
+      },
+      he: {
+        name: "לוח המאה להדפסה",
+        description:
+          "הדפיסו לוח מספרים מ־1 עד 100, מ־0 עד 99 או מ־1 עד 120. הדגישו כפולות, הסתירו מספרים לתרגול או הכינו לוח ריק. אפשר להוסיף דף תשובות.",
+      },
+      hi: {
+        name: "1 से 100 तक गिनती का प्रिंट करने योग्य चार्ट",
+        description:
+          "1–100, 0–99 या 1–120 का संख्या चार्ट प्रिंट करें। गुणज चिह्नित करें, अभ्यास के लिए संख्याएँ छिपाएँ या खाली खानों का चार्ट बनाएँ। चाहें तो उत्तर भी प्रिंट करें।",
+      },
+      id: {
+        name: "Tabel Angka 1–100 Siap Cetak",
+        description:
+          "Cetak tabel angka 1–100, 0–99, atau 1–120. Tandai kelipatan, sembunyikan angka untuk latihan, atau buat tabel kosong. Tambahkan kunci jawaban jika perlu.",
+      },
+      it: {
+        name: "Tabella del 100 da stampare",
+        description:
+          "Stampa la tabella dei numeri da 1 a 100, da 0 a 99 o da 1 a 120. Evidenzia i multipli, nascondi numeri o crea una griglia vuota con soluzioni facoltative.",
+      },
+      ja: {
+        name: "100までの数字の表・印刷用プリント",
+        description:
+          "1～100、0～99、1～120の数字の表を印刷できます。倍数に印を付けたり、数字を隠して穴埋め問題や空欄の表を作ったりできます。解答も印刷できます。",
+      },
+      ko: {
+        name: "1부터 100까지 수 배열표 인쇄",
+        description:
+          "1–100, 0–99, 1–120 수 배열표를 인쇄하세요. 배수를 표시하거나 숫자를 숨겨 빈칸 채우기 학습지와 빈 표를 만들고 정답지도 함께 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Carta Seratus untuk Dicetak",
+        description:
+          "Cetak carta nombor 1–100, 0–99 atau 1–120. Tandakan gandaan, sembunyikan nombor untuk latihan atau buat petak kosong. Sertakan skema jawapan jika perlu.",
+      },
+      nl: {
+        name: "Honderdveld om af te drukken",
+        description:
+          "Print een honderdveld van 1–100 of 0–99 of een getallenkaart van 1–120. Markeer veelvouden, verberg getallen of maak een leeg rooster met een apart antwoordblad.",
+      },
+      no: {
+        name: "Hundrerrute til utskrift",
+        description:
+          "Skriv ut en hundrerrute med 1–100 eller 0–99 eller en tallrute med 1–120. Marker multipler, skjul tall eller lag et tomt rutenett med valgfri fasit.",
+      },
+      pl: {
+        name: "Tablica liczb do 100 do druku",
+        description:
+          "Wydrukuj tablicę liczb 1–100, 0–99 lub 1–120. Zaznacz wielokrotności, ukryj liczby do uzupełnienia lub przygotuj pustą siatkę. Możesz dodać klucz odpowiedzi.",
+      },
+      pt: {
+        name: "Quadro numérico de 1 a 100 para imprimir",
+        description:
+          "Imprima um quadro numérico de 1 a 100, 0 a 99 ou 1 a 120. Destaque múltiplos, oculte números ou crie uma grade em branco com gabarito opcional.",
+      },
+      ru: {
+        name: "Таблица чисел от 1 до 100 для печати",
+        description:
+          "Распечатайте таблицу чисел 1–100, 0–99 или 1–120. Выделите кратные числа, скройте часть чисел для тренировки или подготовьте пустую сетку. Можно добавить лист с ответами.",
+      },
+      sv: {
+        name: "Hundraruta att skriva ut",
+        description:
+          "Skriv ut en hundraruta med 1–100 eller 0–99 eller en talruta med 1–120. Markera multiplar, dölj tal eller skapa ett tomt rutnät med valfritt facit.",
+      },
+      th: {
+        name: "ตารางร้อย 1–100 สำหรับพิมพ์",
+        description:
+          "พิมพ์ตารางตัวเลข 1–100, 0–99 หรือ 1–120 เน้นพหุคูณ ซ่อนตัวเลขเพื่อฝึกเติมคำตอบ หรือทำตารางเปล่า พร้อมเลือกพิมพ์เฉลยได้",
+      },
+      tr: {
+        name: "Yazdırılabilir yüzlük tablo",
+        description:
+          "1–100, 0–99 veya 1–120 sayı tablosunu yazdırın. Bir sayının katlarını vurgulayın, eksik sayı etkinliği ya da boş tablo hazırlayın. Dilerseniz cevap anahtarı ekleyin.",
+      },
+      vi: {
+        name: "Bảng các số từ 1 đến 100 để in",
+        description:
+          "In bảng số 1–100, 0–99 hoặc 1–120. Đánh dấu bội của một số, ẩn số để luyện tập hoặc tạo bảng ô trống. Có thể in thêm trang đáp án.",
+      },
+      "zh-CN": {
+        name: "可打印的百数表",
+        description:
+          "打印 1–100、0–99 或 1–120 数表。标出指定数的倍数，隐藏部分数字做填空练习，或制作空白方格表，还可另附答案页。",
+      },
+      "zh-TW": {
+        name: "可列印的百數表",
+        description:
+          "列印 1–100、0–99 或 1–120 數字表。標示指定數的倍數、隱藏部分數字製作填空學習單，或建立空白格子表，也可另附解答頁。",
+      },
+    },
+    relatedTools: [
+      "number-line-generator",
+      "math-worksheet-generator",
+      "multiplication-chart",
+      "printable-fraction-strips",
+    ],
+  },
+  {
     slug: "printable-monthly-calendar",
     category: "time",
     secondaryCategories: ["pdf"],
@@ -357243,6 +357382,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "fraction-calculator",
       "number-line-generator",
       "math-worksheet-generator",
+    ],
+  },
+  "printable-hundreds-chart": {
+    slug: "printable-hundreds-chart",
+    category: "math",
+    secondaryCategories: ["pdf"],
+    icon: "grid-3x3",
+    tags: [
+      "hundreds chart",
+      "100 chart",
+      "hundred square",
+      "120 chart",
+      "printable number chart",
+      "blank number grid",
+      "skip counting",
+      "missing numbers worksheet",
+    ],
+    locales: {
+      ar: {
+        name: "لوحة المئة للطباعة",
+        description:
+          "اطبع لوحة الأعداد من 1 إلى 100، أو من 0 إلى 99، أو من 1 إلى 120. ميّز المضاعفات وأخفِ أعدادًا للتدريب أو أنشئ شبكة فارغة مع خيار طباعة صفحة الإجابات.",
+      },
+      de: {
+        name: "Hundertertafel zum Ausdrucken",
+        description:
+          "Drucke Zahlentafeln von 1–100, 0–99 oder 1–120. Markiere Vielfache, blende Zahlen zum Üben aus oder erstelle ein leeres Raster mit optionalem Lösungsblatt.",
+      },
+      en: {
+        name: "Printable Hundreds Chart",
+        description:
+          "Print a 1–100, 0–99 or 1–120 number chart. Highlight multiples, hide numbers for practice or make a blank grid with an optional answer key.",
+      },
+      es: {
+        name: "Tabla del 100 para imprimir",
+        description:
+          "Imprime una tabla del 1 al 100, del 0 al 99 o del 1 al 120. Resalta múltiplos, oculta números o crea una cuadrícula en blanco con soluciones opcionales.",
+      },
+      fr: {
+        name: "Tableau des nombres de 1 à 100 à imprimer",
+        description:
+          "Imprimez un tableau de 1 à 100, de 0 à 99 ou de 1 à 120. Surlignez les multiples, masquez des nombres ou créez une grille vide avec un corrigé facultatif.",
+      },
+      he: {
+        name: "לוח המאה להדפסה",
+        description:
+          "הדפיסו לוח מספרים מ־1 עד 100, מ־0 עד 99 או מ־1 עד 120. הדגישו כפולות, הסתירו מספרים לתרגול או הכינו לוח ריק. אפשר להוסיף דף תשובות.",
+      },
+      hi: {
+        name: "1 से 100 तक गिनती का प्रिंट करने योग्य चार्ट",
+        description:
+          "1–100, 0–99 या 1–120 का संख्या चार्ट प्रिंट करें। गुणज चिह्नित करें, अभ्यास के लिए संख्याएँ छिपाएँ या खाली खानों का चार्ट बनाएँ। चाहें तो उत्तर भी प्रिंट करें।",
+      },
+      id: {
+        name: "Tabel Angka 1–100 Siap Cetak",
+        description:
+          "Cetak tabel angka 1–100, 0–99, atau 1–120. Tandai kelipatan, sembunyikan angka untuk latihan, atau buat tabel kosong. Tambahkan kunci jawaban jika perlu.",
+      },
+      it: {
+        name: "Tabella del 100 da stampare",
+        description:
+          "Stampa la tabella dei numeri da 1 a 100, da 0 a 99 o da 1 a 120. Evidenzia i multipli, nascondi numeri o crea una griglia vuota con soluzioni facoltative.",
+      },
+      ja: {
+        name: "100までの数字の表・印刷用プリント",
+        description:
+          "1～100、0～99、1～120の数字の表を印刷できます。倍数に印を付けたり、数字を隠して穴埋め問題や空欄の表を作ったりできます。解答も印刷できます。",
+      },
+      ko: {
+        name: "1부터 100까지 수 배열표 인쇄",
+        description:
+          "1–100, 0–99, 1–120 수 배열표를 인쇄하세요. 배수를 표시하거나 숫자를 숨겨 빈칸 채우기 학습지와 빈 표를 만들고 정답지도 함께 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Carta Seratus untuk Dicetak",
+        description:
+          "Cetak carta nombor 1–100, 0–99 atau 1–120. Tandakan gandaan, sembunyikan nombor untuk latihan atau buat petak kosong. Sertakan skema jawapan jika perlu.",
+      },
+      nl: {
+        name: "Honderdveld om af te drukken",
+        description:
+          "Print een honderdveld van 1–100 of 0–99 of een getallenkaart van 1–120. Markeer veelvouden, verberg getallen of maak een leeg rooster met een apart antwoordblad.",
+      },
+      no: {
+        name: "Hundrerrute til utskrift",
+        description:
+          "Skriv ut en hundrerrute med 1–100 eller 0–99 eller en tallrute med 1–120. Marker multipler, skjul tall eller lag et tomt rutenett med valgfri fasit.",
+      },
+      pl: {
+        name: "Tablica liczb do 100 do druku",
+        description:
+          "Wydrukuj tablicę liczb 1–100, 0–99 lub 1–120. Zaznacz wielokrotności, ukryj liczby do uzupełnienia lub przygotuj pustą siatkę. Możesz dodać klucz odpowiedzi.",
+      },
+      pt: {
+        name: "Quadro numérico de 1 a 100 para imprimir",
+        description:
+          "Imprima um quadro numérico de 1 a 100, 0 a 99 ou 1 a 120. Destaque múltiplos, oculte números ou crie uma grade em branco com gabarito opcional.",
+      },
+      ru: {
+        name: "Таблица чисел от 1 до 100 для печати",
+        description:
+          "Распечатайте таблицу чисел 1–100, 0–99 или 1–120. Выделите кратные числа, скройте часть чисел для тренировки или подготовьте пустую сетку. Можно добавить лист с ответами.",
+      },
+      sv: {
+        name: "Hundraruta att skriva ut",
+        description:
+          "Skriv ut en hundraruta med 1–100 eller 0–99 eller en talruta med 1–120. Markera multiplar, dölj tal eller skapa ett tomt rutnät med valfritt facit.",
+      },
+      th: {
+        name: "ตารางร้อย 1–100 สำหรับพิมพ์",
+        description:
+          "พิมพ์ตารางตัวเลข 1–100, 0–99 หรือ 1–120 เน้นพหุคูณ ซ่อนตัวเลขเพื่อฝึกเติมคำตอบ หรือทำตารางเปล่า พร้อมเลือกพิมพ์เฉลยได้",
+      },
+      tr: {
+        name: "Yazdırılabilir yüzlük tablo",
+        description:
+          "1–100, 0–99 veya 1–120 sayı tablosunu yazdırın. Bir sayının katlarını vurgulayın, eksik sayı etkinliği ya da boş tablo hazırlayın. Dilerseniz cevap anahtarı ekleyin.",
+      },
+      vi: {
+        name: "Bảng các số từ 1 đến 100 để in",
+        description:
+          "In bảng số 1–100, 0–99 hoặc 1–120. Đánh dấu bội của một số, ẩn số để luyện tập hoặc tạo bảng ô trống. Có thể in thêm trang đáp án.",
+      },
+      "zh-CN": {
+        name: "可打印的百数表",
+        description:
+          "打印 1–100、0–99 或 1–120 数表。标出指定数的倍数，隐藏部分数字做填空练习，或制作空白方格表，还可另附答案页。",
+      },
+      "zh-TW": {
+        name: "可列印的百數表",
+        description:
+          "列印 1–100、0–99 或 1–120 數字表。標示指定數的倍數、隱藏部分數字製作填空學習單，或建立空白格子表，也可另附解答頁。",
+      },
+    },
+    relatedTools: [
+      "number-line-generator",
+      "math-worksheet-generator",
+      "multiplication-chart",
+      "printable-fraction-strips",
     ],
   },
   "printable-monthly-calendar": {

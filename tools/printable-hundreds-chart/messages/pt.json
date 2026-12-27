@@ -1,0 +1,18 @@
+{
+  "range": "Intervalo numérico",
+  "multiples": "Destacar múltiplos de",
+  "none": "Nenhum",
+  "random": "Ocultar 20 ao acaso",
+  "blank": "Ocultar todos",
+  "show": "Mostrar todos",
+  "hint": "Selecione uma casa para ocultar ou mostrar o número. Use as setas do teclado para se mover.",
+  "count": "Casas em branco",
+  "hide": "Ocultar {n}",
+  "reveal": "Mostrar o número da linha {row}, coluna {col}",
+  "paper": "Tamanho do papel",
+  "letter": "Carta (EUA)",
+  "include": "Imprimir o gabarito em uma segunda página",
+  "print": "Imprimir / Salvar como PDF",
+  "title": "Quadro numérico",
+  "key": "Gabarito"
+}
