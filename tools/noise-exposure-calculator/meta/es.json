@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de exposición al ruido",
+  "description": "Calcula la dosis diaria de ruido y el promedio ponderado de 8 horas a partir de niveles en dBA y duraciones. Consulta la contribución de cada periodo según la regla de 3 dB de NIOSH."
+}

@@ -1,0 +1,23 @@
+{
+  "hint": "Geben Sie einzelne Zeiträume eines Tages ein. Berücksichtigen Sie nur Pegel von 80 bis 140 dBA.",
+  "period": "Zeitraum {n}",
+  "level": "Pegel (dBA)",
+  "hours": "Stunden",
+  "minutes": "Minuten",
+  "remove": "Zeitraum {n} entfernen",
+  "add": "Zeitraum hinzufügen",
+  "clear": "Leeren",
+  "example": "Beispiel ausprobieren",
+  "levelError": "Geben Sie einen Schallpegel von 80 bis 140 dBA ein.",
+  "timeError": "Geben Sie ganze Stunden (0–24) und Minuten (0–59) ein, insgesamt mindestens eine Minute.",
+  "dayError": "Die Gesamtdauer darf 24 Stunden nicht überschreiten.",
+  "dose": "Tägliche Lärmdosis",
+  "partial": "Dosis",
+  "average": "Zeitgewichteter 8-Stunden-Mittelwert",
+  "duration": "Erfasste Zeit (h:mm)",
+  "basis": "NIOSH · 85 dBA für 8 Stunden · 3 dB Austauschrate",
+  "note": "100 % sind der empfohlene Tagesgrenzwert. Auch niedrigere Dosen bergen Risiken. Diese Schätzung kann weder plötzliche Spitzen beurteilen noch die Einhaltung von Vorschriften nachweisen.",
+  "copy": "Zusammenfassung kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

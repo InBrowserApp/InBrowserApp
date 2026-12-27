@@ -4313,6 +4313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nmea-to-gpx-converter",
   },
   {
+    category: "audio",
+    name: "Kalkulator Pendedahan Bunyi Bising",
+    slug: "noise-exposure-calculator",
+  },
+  {
     category: "image",
     name: "Penjana Peta Normal",
     slug: "normal-map-generator",

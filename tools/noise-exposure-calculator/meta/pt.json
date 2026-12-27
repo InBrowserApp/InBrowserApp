@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de exposição ao ruído",
+  "description": "Estime a dose diária de ruído e a média ponderada de 8 horas a partir dos níveis em dBA e das durações. Veja a contribuição de cada período segundo a regra de 3 dB do NIOSH."
+}

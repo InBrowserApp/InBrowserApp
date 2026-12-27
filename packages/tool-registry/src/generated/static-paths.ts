@@ -79306,6 +79306,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "noise-exposure-calculator",
+    language: "ar",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "de",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "en",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "es",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "fr",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "he",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "hi",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "id",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "it",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "ja",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "ko",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "ms",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "nl",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "no",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "pl",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "pt",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "ru",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "sv",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "th",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "tr",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "vi",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "noise-exposure-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "normal-map-generator",
     language: "ar",
   },

@@ -1,0 +1,23 @@
+{
+  "hint": "Enter separate periods from one day. Include only levels from 80 to 140 dBA.",
+  "period": "Period {n}",
+  "level": "Level (dBA)",
+  "hours": "Hours",
+  "minutes": "Minutes",
+  "remove": "Remove period {n}",
+  "add": "Add period",
+  "clear": "Clear",
+  "example": "Try an example",
+  "levelError": "Enter a sound level from 80 to 140 dBA.",
+  "timeError": "Use whole hours (0–24) and minutes (0–59), totaling at least one minute.",
+  "dayError": "The total duration cannot exceed 24 hours.",
+  "dose": "Daily noise dose",
+  "partial": "Dose",
+  "average": "8-hour time-weighted average",
+  "duration": "Recorded time (h:mm)",
+  "basis": "NIOSH · 85 dBA for 8 hours · 3 dB exchange rate",
+  "note": "100% is the recommended daily limit. Lower doses still carry risk. This estimate cannot assess sudden peaks or establish compliance.",
+  "copy": "Copy summary",
+  "copied": "Copied",
+  "copyFailed": "Couldn’t copy"
+}

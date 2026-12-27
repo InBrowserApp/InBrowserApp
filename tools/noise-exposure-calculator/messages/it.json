@@ -1,0 +1,23 @@
+{
+  "hint": "Inserisci i singoli periodi di una giornata. Includi solo livelli da 80 a 140 dBA.",
+  "period": "Periodo {n}",
+  "level": "Livello (dBA)",
+  "hours": "Ore",
+  "minutes": "Minuti",
+  "remove": "Rimuovi periodo {n}",
+  "add": "Aggiungi periodo",
+  "clear": "Cancella",
+  "example": "Prova un esempio",
+  "levelError": "Inserisci un livello sonoro da 80 a 140 dBA.",
+  "timeError": "Usa ore intere (0–24) e minuti interi (0–59), per un totale di almeno un minuto.",
+  "dayError": "La durata totale non può superare 24 ore.",
+  "dose": "Dose giornaliera di rumore",
+  "partial": "Dose",
+  "average": "Media ponderata su 8 ore",
+  "duration": "Tempo registrato (h:mm)",
+  "basis": "NIOSH · 85 dBA per 8 ore · tasso di scambio di 3 dB",
+  "note": "Il 100% è il limite giornaliero raccomandato. Anche dosi inferiori comportano rischi. Questa stima non può valutare i picchi improvvisi né stabilire la conformità alle norme.",
+  "copy": "Copia riepilogo",
+  "copied": "Copiato",
+  "copyFailed": "Copia non riuscita"
+}

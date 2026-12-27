@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator narażenia na hałas",
+  "description": "Oszacuj dzienną dawkę hałasu i średni poziom ważony czasem dla 8 godzin na podstawie poziomów dBA i czasu trwania. Sprawdź wkład każdego okresu według zasady 3 dB NIOSH."
+}
