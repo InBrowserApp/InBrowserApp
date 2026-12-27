@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore stipendio mensile proporzionale",
+  "description": "Stima la retribuzione lorda per un mese parziale in caso di assunzione, cessazione o assenza non retribuita. Confronta giorni lavorativi e di calendario secondo l’orario settimanale."
+}

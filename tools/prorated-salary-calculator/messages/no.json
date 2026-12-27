@@ -1,0 +1,23 @@
+{
+  "salary": "Brutto månedslønn",
+  "month": "Lønnsmåned",
+  "first": "Første ansettelsesdag",
+  "last": "Siste ansettelsesdag",
+  "schedule": "Planlagte arbeidsdager",
+  "leave": "Ulønnede dager",
+  "hint": "Velg hele ulønnede dager nedenfor. Begge ansettelsesdatoene teller. Bytte av måned tilbakestiller datoene.",
+  "reset": "Tilbakestill datoer",
+  "invalid": "Oppgi en positiv lønn med opptil 9 heltallssifre og 2 desimaler.",
+  "invalidMonth": "Oppgi en gyldig måned i formatet YYYY-MM.",
+  "order": "Siste dag må være på eller etter første dag.",
+  "missing": "Velg minst én arbeidsdag.",
+  "empty": "Oppgi full månedslønn for å sammenligne anslag.",
+  "result": "Anslått bruttolønn",
+  "work": "Arbeidsdager",
+  "calendar": "Kalenderdager",
+  "days": "Betalte dager / dager i måneden",
+  "note": "Bruk metoden i lønnsrutinene dine. Skatt og trekk er ikke inkludert.",
+  "copy": "Kopier sammenligning",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

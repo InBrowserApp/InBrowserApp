@@ -1,0 +1,23 @@
+{
+  "salary": "Salário bruto mensal",
+  "month": "Mês de pagamento",
+  "first": "Primeiro dia de vínculo",
+  "last": "Último dia de vínculo",
+  "schedule": "Dias de trabalho previstos",
+  "leave": "Dias não remunerados",
+  "hint": "Selecione abaixo os dias inteiros não remunerados. As duas datas de vínculo contam. Alterar o mês redefine as datas.",
+  "reset": "Redefinir datas",
+  "invalid": "Informe um salário positivo com até 9 dígitos inteiros e 2 casas decimais.",
+  "invalidMonth": "Informe um mês válido no formato YYYY-MM.",
+  "order": "O último dia deve ser igual ou posterior ao primeiro.",
+  "missing": "Selecione ao menos um dia de trabalho.",
+  "empty": "Informe o salário mensal completo para comparar as estimativas.",
+  "result": "Salário bruto estimado",
+  "work": "Dias de trabalho",
+  "calendar": "Dias corridos",
+  "days": "Dias pagos / dias no mês",
+  "note": "Use o método da sua política de folha. Impostos e descontos não estão incluídos.",
+  "copy": "Copiar comparação",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

@@ -1,0 +1,23 @@
+{
+  "salary": "Stipendio mensile lordo",
+  "month": "Mese di paga",
+  "first": "Primo giorno di impiego",
+  "last": "Ultimo giorno di impiego",
+  "schedule": "Giorni lavorativi previsti",
+  "leave": "Giorni non retribuiti",
+  "hint": "Seleziona sotto le giornate intere non retribuite. Entrambe le date di impiego contano. Cambiare mese reimposta le date.",
+  "reset": "Reimposta date",
+  "invalid": "Inserisci uno stipendio positivo con al massimo 9 cifre intere e 2 decimali.",
+  "invalidMonth": "Inserisci un mese valido nel formato YYYY-MM.",
+  "order": "L’ultimo giorno deve essere uguale o successivo al primo.",
+  "missing": "Seleziona almeno un giorno lavorativo.",
+  "empty": "Inserisci lo stipendio mensile completo per confrontare le stime.",
+  "result": "Retribuzione lorda stimata",
+  "work": "Giorni lavorativi",
+  "calendar": "Giorni di calendario",
+  "days": "Giorni pagati / giorni del mese",
+  "note": "Usa il metodo previsto dalla tua gestione paghe. Imposte e trattenute sono escluse.",
+  "copy": "Copia confronto",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

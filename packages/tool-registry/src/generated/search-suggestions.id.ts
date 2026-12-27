@@ -5123,6 +5123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prorated-rent-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Gaji Prorata",
+    slug: "prorated-salary-calculator",
+  },
+  {
     category: "pdf",
     name: "Lindungi PDF dengan Kata Sandi",
     slug: "protect-pdf",

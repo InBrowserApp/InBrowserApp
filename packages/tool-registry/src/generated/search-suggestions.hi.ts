@@ -5123,6 +5123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prorated-rent-calculator",
   },
   {
+    category: "finance",
+    name: "आनुपातिक वेतन कैलकुलेटर",
+    slug: "prorated-salary-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF में पासवर्ड लगाएँ",
     slug: "protect-pdf",

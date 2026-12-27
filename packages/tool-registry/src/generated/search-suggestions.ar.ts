@@ -5123,6 +5123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prorated-rent-calculator",
   },
   {
+    category: "finance",
+    name: "حاسبة الراتب الجزئي",
+    slug: "prorated-salary-calculator",
+  },
+  {
     category: "pdf",
     name: "حماية ملف PDF بكلمة مرور",
     slug: "protect-pdf",

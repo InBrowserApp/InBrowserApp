@@ -5123,6 +5123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prorated-rent-calculator",
   },
   {
+    category: "finance",
+    name: "Anteiliges Monatsgehalt berechnen",
+    slug: "prorated-salary-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF mit Passwort schützen",
     slug: "protect-pdf",

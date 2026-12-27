@@ -5123,6 +5123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prorated-rent-calculator",
   },
   {
+    category: "finance",
+    name: "Prorated Salary Calculator",
+    slug: "prorated-salary-calculator",
+  },
+  {
     category: "pdf",
     name: "Password Protect PDF",
     slug: "protect-pdf",

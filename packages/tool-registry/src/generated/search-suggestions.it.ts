@@ -5123,6 +5123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prorated-rent-calculator",
   },
   {
+    category: "finance",
+    name: "Calcolatore stipendio mensile proporzionale",
+    slug: "prorated-salary-calculator",
+  },
+  {
     category: "pdf",
     name: "Proteggi PDF con password",
     slug: "protect-pdf",

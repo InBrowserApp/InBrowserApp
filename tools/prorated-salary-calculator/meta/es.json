@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de salario prorrateado",
+  "description": "Estima el salario bruto de un mes parcial por alta, baja o permiso no remunerado. Compara métodos por días laborales y naturales según tu horario semanal."
+}

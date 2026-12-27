@@ -1031,6 +1031,7 @@
     "@tool/projectile-motion-calculator": "workspace:*",
     "@tool/projector-throw-distance-calculator": "workspace:*",
     "@tool/prorated-rent-calculator": "workspace:*",
+    "@tool/prorated-salary-calculator": "workspace:*",
     "@tool/protect-pdf": "workspace:*",
     "@tool/psd-viewer": "workspace:*",
     "@tool/pst-to-mbox-converter": "workspace:*",

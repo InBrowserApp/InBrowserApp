@@ -1,0 +1,23 @@
+{
+  "salary": "Bruto maandsalaris",
+  "month": "Loonmaand",
+  "first": "Eerste dag in dienst",
+  "last": "Laatste dag in dienst",
+  "schedule": "Ingeplande werkdagen",
+  "leave": "Onbetaalde dagen",
+  "hint": "Selecteer hieronder volledige onbetaalde dagen. Beide datums tellen mee. Bij een andere maand worden de datums hersteld.",
+  "reset": "Datums herstellen",
+  "invalid": "Vul een positief salaris in met maximaal 9 hele cijfers en 2 decimalen.",
+  "invalidMonth": "Vul een geldige maand in als YYYY-MM.",
+  "order": "De laatste dag moet op of na de eerste liggen.",
+  "missing": "Selecteer minstens één werkdag.",
+  "empty": "Vul je volledige maandsalaris in om schattingen te vergelijken.",
+  "result": "Geschat brutoloon",
+  "work": "Werkdagen",
+  "calendar": "Kalenderdagen",
+  "days": "Betaalde dagen / dagen in de maand",
+  "note": "Gebruik de methode van je salarisadministratie. Belastingen en inhoudingen zijn uitgesloten.",
+  "copy": "Vergelijking kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

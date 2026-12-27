@@ -5123,6 +5123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prorated-rent-calculator",
   },
   {
+    category: "finance",
+    name: "급여 일할 계산기",
+    slug: "prorated-salary-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF 암호 설정",
     slug: "protect-pdf",

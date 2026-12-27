@@ -5123,6 +5123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prorated-rent-calculator",
   },
   {
+    category: "finance",
+    name: "月薪按天折算计算器",
+    slug: "prorated-salary-calculator",
+  },
+  {
     category: "pdf",
     name: "为 PDF 添加密码",
     slug: "protect-pdf",

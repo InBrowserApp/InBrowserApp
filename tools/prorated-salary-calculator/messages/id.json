@@ -1,0 +1,23 @@
+{
+  "salary": "Gaji bruto bulanan",
+  "month": "Bulan gaji",
+  "first": "Hari pertama bekerja",
+  "last": "Hari terakhir bekerja",
+  "schedule": "Hari kerja terjadwal",
+  "leave": "Tanggal tidak dibayar",
+  "hint": "Pilih tanggal penuh yang tidak dibayar. Kedua tanggal kerja dihitung. Mengubah bulan mengatur ulang tanggal.",
+  "reset": "Atur ulang tanggal",
+  "invalid": "Masukkan gaji positif dengan maksimal 9 digit bulat dan 2 desimal.",
+  "invalidMonth": "Masukkan bulan valid dalam format YYYY-MM.",
+  "order": "Hari terakhir harus sama dengan atau setelah hari pertama.",
+  "missing": "Pilih setidaknya satu hari kerja.",
+  "empty": "Masukkan gaji bulanan penuh untuk membandingkan perkiraan.",
+  "result": "Perkiraan gaji bruto",
+  "work": "Hari kerja",
+  "calendar": "Hari kalender",
+  "days": "Hari dibayar / hari dalam bulan",
+  "note": "Gunakan metode kebijakan penggajian Anda. Pajak dan potongan tidak termasuk.",
+  "copy": "Salin perbandingan",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

@@ -5123,6 +5123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prorated-rent-calculator",
   },
   {
+    category: "finance",
+    name: "Калькулятор зарплаты за неполный месяц",
+    slug: "prorated-salary-calculator",
+  },
+  {
     category: "pdf",
     name: "Защитить PDF паролем",
     slug: "protect-pdf",

@@ -1,0 +1,23 @@
+{
+  "salary": "Miesięczne wynagrodzenie brutto",
+  "month": "Miesiąc rozliczenia",
+  "first": "Pierwszy dzień zatrudnienia",
+  "last": "Ostatni dzień zatrudnienia",
+  "schedule": "Planowane dni pracy",
+  "leave": "Dni bezpłatne",
+  "hint": "Wybierz poniżej pełne dni bezpłatne. Obie daty zatrudnienia są uwzględniane. Zmiana miesiąca resetuje daty.",
+  "reset": "Resetuj daty",
+  "invalid": "Wpisz dodatnie wynagrodzenie z maksymalnie 9 cyframi całkowitymi i 2 miejscami po przecinku.",
+  "invalidMonth": "Wpisz poprawny miesiąc w formacie YYYY-MM.",
+  "order": "Ostatni dzień nie może być wcześniejszy niż pierwszy.",
+  "missing": "Wybierz co najmniej jeden dzień pracy.",
+  "empty": "Wpisz pełne miesięczne wynagrodzenie, aby porównać szacunki.",
+  "result": "Szacowane wynagrodzenie brutto",
+  "work": "Dni robocze",
+  "calendar": "Dni kalendarzowe",
+  "days": "Dni płatne / dni w miesiącu",
+  "note": "Użyj metody określonej w zasadach płacowych. Podatki i potrącenia są wyłączone.",
+  "copy": "Kopiuj porównanie",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

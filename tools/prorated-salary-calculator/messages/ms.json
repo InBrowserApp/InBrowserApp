@@ -1,0 +1,23 @@
+{
+  "salary": "Gaji kasar bulanan",
+  "month": "Bulan gaji",
+  "first": "Hari pertama bekerja",
+  "last": "Hari terakhir bekerja",
+  "schedule": "Hari bekerja dijadualkan",
+  "leave": "Tarikh tanpa gaji",
+  "hint": "Pilih tarikh penuh tanpa gaji di bawah. Kedua-dua tarikh pekerjaan dikira. Menukar bulan menetapkan semula tarikh.",
+  "reset": "Set semula tarikh",
+  "invalid": "Masukkan gaji positif dengan maksimum 9 digit bulat dan 2 perpuluhan.",
+  "invalidMonth": "Masukkan bulan sah dalam format YYYY-MM.",
+  "order": "Hari terakhir mesti sama dengan atau selepas hari pertama.",
+  "missing": "Pilih sekurang-kurangnya satu hari bekerja.",
+  "empty": "Masukkan gaji bulanan penuh untuk membandingkan anggaran.",
+  "result": "Anggaran gaji kasar",
+  "work": "Hari bekerja",
+  "calendar": "Hari kalendar",
+  "days": "Hari bergaji / hari dalam bulan",
+  "note": "Gunakan kaedah dalam dasar gaji anda. Cukai dan potongan tidak termasuk.",
+  "copy": "Salin perbandingan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

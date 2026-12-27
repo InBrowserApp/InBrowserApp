@@ -94210,6 +94210,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "prorated-salary-calculator",
+    language: "ar",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "de",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "en",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "es",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "fr",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "he",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "hi",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "id",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "it",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "ja",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "ko",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "ms",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "nl",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "no",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "pl",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "pt",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "ru",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "sv",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "th",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "tr",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "vi",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "prorated-salary-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "protect-pdf",
     language: "ar",
   },
