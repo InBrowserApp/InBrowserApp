@@ -663,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bend-allowance-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณผ้ากุ๊นเฉลียงแบบต่อเนื่อง",
+    slug: "bias-binding-calculator",
+  },
+  {
     category: "text",
     name: "เครื่องมือแปลงรูปแบบรายการอ้างอิง",
     slug: "bibliography-converter",

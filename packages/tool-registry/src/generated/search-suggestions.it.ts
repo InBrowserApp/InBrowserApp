@@ -663,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bend-allowance-calculator",
   },
   {
+    category: "math",
+    name: "Calcolatore dello sbieco continuo",
+    slug: "bias-binding-calculator",
+  },
+  {
     category: "text",
     name: "Convertitore di riferimenti bibliografici",
     slug: "bibliography-converter",

@@ -139,6 +139,7 @@
     "@tool/beam-reaction-calculator": "workspace:*",
     "@tool/belt-length-calculator": "workspace:*",
     "@tool/bend-allowance-calculator": "workspace:*",
+    "@tool/bias-binding-calculator": "workspace:*",
     "@tool/bibliography-converter": "workspace:*",
     "@tool/bibtex-to-csv-converter": "workspace:*",
     "@tool/bic-swift-validator": "workspace:*",

@@ -663,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bend-allowance-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator ciągłej lamówki ze skosu",
+    slug: "bias-binding-calculator",
+  },
+  {
     category: "text",
     name: "Konwerter bibliografii",
     slug: "bibliography-converter",

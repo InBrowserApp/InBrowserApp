@@ -12146,6 +12146,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bias-binding-calculator",
+    language: "ar",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "de",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "en",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "es",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "fr",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "he",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "hi",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "id",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "it",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "ja",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "ko",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "ms",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "nl",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "no",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "pl",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "pt",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "ru",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "sv",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "th",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "tr",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "vi",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "bias-binding-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bibliography-converter",
     language: "ar",
   },
