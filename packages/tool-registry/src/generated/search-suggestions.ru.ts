@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bond-yield-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор толщины корешка книги",
+    slug: "book-spine-width-calculator",
+  },
+  {
     category: "web",
     name: "Генератор HTML закладок",
     slug: "bookmarks-html-generator",

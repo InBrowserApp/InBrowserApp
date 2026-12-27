@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bond-yield-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון רוחב שדרת ספר",
+    slug: "book-spine-width-calculator",
+  },
+  {
     category: "web",
     name: "מחולל HTML לסימניות",
     slug: "bookmarks-html-generator",

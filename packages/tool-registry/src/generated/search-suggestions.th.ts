@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bond-yield-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณความกว้างสันหนังสือ",
+    slug: "book-spine-width-calculator",
+  },
+  {
     category: "web",
     name: "เครื่องมือสร้าง HTML บุ๊กมาร์ก",
     slug: "bookmarks-html-generator",

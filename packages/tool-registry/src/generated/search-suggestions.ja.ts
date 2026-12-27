@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bond-yield-calculator",
   },
   {
+    category: "math",
+    name: "本の背幅計算機",
+    slug: "book-spine-width-calculator",
+  },
+  {
     category: "web",
     name: "ブックマーク HTML ジェネレーター",
     slug: "bookmarks-html-generator",

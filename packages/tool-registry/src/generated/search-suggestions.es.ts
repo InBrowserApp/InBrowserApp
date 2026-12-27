@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bond-yield-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de ancho de lomo",
+    slug: "book-spine-width-calculator",
+  },
+  {
     category: "web",
     name: "Generador HTML de marcadores",
     slug: "bookmarks-html-generator",

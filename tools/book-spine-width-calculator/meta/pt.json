@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de largura da lombada",
+  "description": "Calcule a largura da lombada de um livro de capa comum e o tamanho completo da capa com sangria. Use opções de papel KDP, espessura da folha ou páginas por polegada e baixe uma guia SVG em escala."
+}

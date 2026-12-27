@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bond-yield-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de largura da lombada",
+    slug: "book-spine-width-calculator",
+  },
+  {
     category: "web",
     name: "Gerador de HTML de favoritos",
     slug: "bookmarks-html-generator",

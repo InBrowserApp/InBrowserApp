@@ -20527,6 +20527,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "book-spine-width-calculator",
+    category: "math",
+    secondaryCategories: ["document"],
+    icon: "book-open",
+    tags: [
+      "book spine width",
+      "paperback cover size",
+      "KDP spine calculator",
+      "book cover template",
+      "trim size",
+      "paper thickness",
+      "pages per inch",
+      "bleed",
+      "SVG",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة عرض كعب الكتاب",
+        description:
+          "احسب عرض كعب الكتاب ذي الغلاف الورقي وحجم الغلاف الكامل مع النزف. استخدم خيارات ورق KDP أو سماكة الورقة أو الصفحات في البوصة ونزّل دليل SVG بمقياس رسم.",
+      },
+      de: {
+        name: "Buchrückenbreite berechnen",
+        description:
+          "Berechne Buchrücken und Umschlagformat mit Beschnitt für Taschenbücher. Wähle KDP-Papier, Blattdicke oder Seiten pro Zoll und lade eine maßstabsgetreue SVG-Vorlage herunter.",
+      },
+      en: {
+        name: "Book Spine Width Calculator",
+        description:
+          "Calculate paperback spine width and full cover size with bleed. Use KDP paper options, sheet thickness or pages per inch. Download a scaled SVG guide for your cover.",
+      },
+      es: {
+        name: "Calculadora de ancho de lomo",
+        description:
+          "Calcula el ancho del lomo de un libro de tapa blanda y el tamaño completo de cubierta con sangrado. Usa opciones de papel KDP, grosor de hoja o páginas por pulgada y descarga una guía SVG a escala.",
+      },
+      fr: {
+        name: "Calcul de l’épaisseur du dos d’un livre",
+        description:
+          "Calculez la largeur du dos et les dimensions de la couverture d’un livre broché avec fond perdu. Choisissez un papier KDP ou indiquez l’épaisseur d’une feuille. Téléchargez le gabarit SVG.",
+      },
+      he: {
+        name: "מחשבון רוחב שדרת ספר",
+        description:
+          "חישוב רוחב שדרת כריכה רכה וגודל הכריכה המלאה עם גלישה. השתמשו באפשרויות נייר KDP, בעובי גיליון או במספר עמודים לאינץ׳ והורידו מדריך SVG בקנה מידה.",
+      },
+      hi: {
+        name: "किताब की रीढ़ की चौड़ाई कैलकुलेटर",
+        description:
+          "पेपरबैक रीढ़ की चौड़ाई और ब्लीड सहित पूरे कवर का आकार निकालें। KDP कागज़, शीट की मोटाई या प्रति इंच पृष्ठ उपयोग करें और स्केल किया SVG गाइड डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Lebar Punggung Buku",
+        description:
+          "Hitung lebar punggung buku paperback dan ukuran sampul lengkap dengan bleed berdasarkan kertas KDP, ketebalan lembar atau halaman per inci.",
+      },
+      it: {
+        name: "Calcolatore larghezza dorso",
+        description:
+          "Calcola la larghezza del dorso di un libro brossurato e la copertina completa con abbondanza. Usa carta KDP, spessore del foglio o pagine per pollice e scarica una guida SVG in scala.",
+      },
+      ja: {
+        name: "本の背幅計算機",
+        description:
+          "ペーパーバックの背幅と塗り足しを含む表紙サイズを計算。KDP用紙、紙厚、PPIから選び、実寸SVGガイドを保存できます。",
+      },
+      ko: {
+        name: "책등 너비 계산기",
+        description:
+          "페이퍼백 책등과 재단 여백을 포함한 전체 표지 크기를 계산하고 실제 크기 SVG 가이드를 다운로드합니다.",
+      },
+      ms: {
+        name: "Kalkulator Lebar Tulang Buku",
+        description:
+          "Kira lebar tulang buku kulit lembut dan saiz kulit penuh dengan bleed berdasarkan kertas KDP, ketebalan helaian atau halaman per inci.",
+      },
+      nl: {
+        name: "Boekrugbreedte berekenen",
+        description:
+          "Bereken de rugbreedte van een paperback en het volledige omslagformaat met afloop. Gebruik KDP-papier, veldikte of pagina’s per inch en download een SVG-hulplijn op schaal.",
+      },
+      no: {
+        name: "Kalkulator for bokryggens bredde",
+        description:
+          "Beregn ryggbredde og helt omslag med utfall for en bok med mykt omslag. Bruk KDP-papir, arktykkelse eller sider per tomme, og last ned en SVG-guide i målestokk.",
+      },
+      pl: {
+        name: "Kalkulator grubości grzbietu książki",
+        description:
+          "Oblicz grubość grzbietu książki w miękkiej oprawie i rozmiar pełnej okładki ze spadami. Użyj papieru KDP, grubości arkusza lub liczby stron na cal i pobierz szablon SVG.",
+      },
+      pt: {
+        name: "Calculadora de largura da lombada",
+        description:
+          "Calcule a largura da lombada de um livro de capa comum e o tamanho completo da capa com sangria. Use opções de papel KDP, espessura da folha ou páginas por polegada e baixe uma guia SVG em escala.",
+      },
+      ru: {
+        name: "Калькулятор толщины корешка книги",
+        description:
+          "Рассчитайте толщину корешка мягкой обложки и размер полной обложки с вылетами. Используйте бумагу KDP, толщину листа или страниц на дюйм и скачайте SVG-направляющую.",
+      },
+      sv: {
+        name: "Kalkylator för bokryggens bredd",
+        description:
+          "Beräkna ryggbredd och helt omslag med utfall för en mjukbandad bok. Använd KDP-papper, arktjocklek eller sidor per tum och ladda ner en skalad SVG-guide.",
+      },
+      th: {
+        name: "เครื่องคำนวณความกว้างสันหนังสือ",
+        description:
+          "คำนวณสันหนังสือปกอ่อนและขนาดปกเต็มรวมระยะตัดตกจากกระดาษ KDP ความหนาแผ่น หรือจำนวนหน้าต่อนิ้ว พร้อมดาวน์โหลด SVG",
+      },
+      tr: {
+        name: "Kitap Sırtı Genişliği Hesaplayıcı",
+        description:
+          "Karton kapaklı kitap sırtı genişliğini ve taşma paylı tam kapak boyutunu hesaplayın. KDP kâğıdı, yaprak kalınlığı veya inç başına sayfa kullanın ve ölçekli SVG kılavuzu indirin.",
+      },
+      vi: {
+        name: "Công cụ tính độ dày gáy sách",
+        description:
+          "Tính độ rộng gáy sách bìa mềm và kích thước bìa gồm bleed theo giấy KDP, độ dày tờ hoặc số trang trên inch; tải hướng dẫn SVG.",
+      },
+      "zh-CN": {
+        name: "书脊宽度计算器",
+        description:
+          "根据内页数和纸张厚度计算平装书的书脊宽度及含出血的封面展开尺寸。可选 KDP 纸张、单张厚度或每英寸页数，下载等比例 SVG 定位图。",
+      },
+      "zh-TW": {
+        name: "書背寬度計算機",
+        description:
+          "計算平裝書書背寬度及含出血的完整封面尺寸，支援 KDP 紙張、紙張厚度或每英吋頁數，並下載等比例 SVG。",
+      },
+    },
+    relatedTools: [
+      "paper-weight-calculator",
+      "print-size-calculator",
+      "pdf-bleed-checker",
+    ],
+  },
+  {
     slug: "bookmarks-html-generator",
     category: "web",
     secondaryCategories: ["spreadsheet"],
@@ -218773,6 +218912,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "npv-calculator",
       "dividend-yield-calculator",
       "apy-calculator",
+    ],
+  },
+  "book-spine-width-calculator": {
+    slug: "book-spine-width-calculator",
+    category: "math",
+    secondaryCategories: ["document"],
+    icon: "book-open",
+    tags: [
+      "book spine width",
+      "paperback cover size",
+      "KDP spine calculator",
+      "book cover template",
+      "trim size",
+      "paper thickness",
+      "pages per inch",
+      "bleed",
+      "SVG",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة عرض كعب الكتاب",
+        description:
+          "احسب عرض كعب الكتاب ذي الغلاف الورقي وحجم الغلاف الكامل مع النزف. استخدم خيارات ورق KDP أو سماكة الورقة أو الصفحات في البوصة ونزّل دليل SVG بمقياس رسم.",
+      },
+      de: {
+        name: "Buchrückenbreite berechnen",
+        description:
+          "Berechne Buchrücken und Umschlagformat mit Beschnitt für Taschenbücher. Wähle KDP-Papier, Blattdicke oder Seiten pro Zoll und lade eine maßstabsgetreue SVG-Vorlage herunter.",
+      },
+      en: {
+        name: "Book Spine Width Calculator",
+        description:
+          "Calculate paperback spine width and full cover size with bleed. Use KDP paper options, sheet thickness or pages per inch. Download a scaled SVG guide for your cover.",
+      },
+      es: {
+        name: "Calculadora de ancho de lomo",
+        description:
+          "Calcula el ancho del lomo de un libro de tapa blanda y el tamaño completo de cubierta con sangrado. Usa opciones de papel KDP, grosor de hoja o páginas por pulgada y descarga una guía SVG a escala.",
+      },
+      fr: {
+        name: "Calcul de l’épaisseur du dos d’un livre",
+        description:
+          "Calculez la largeur du dos et les dimensions de la couverture d’un livre broché avec fond perdu. Choisissez un papier KDP ou indiquez l’épaisseur d’une feuille. Téléchargez le gabarit SVG.",
+      },
+      he: {
+        name: "מחשבון רוחב שדרת ספר",
+        description:
+          "חישוב רוחב שדרת כריכה רכה וגודל הכריכה המלאה עם גלישה. השתמשו באפשרויות נייר KDP, בעובי גיליון או במספר עמודים לאינץ׳ והורידו מדריך SVG בקנה מידה.",
+      },
+      hi: {
+        name: "किताब की रीढ़ की चौड़ाई कैलकुलेटर",
+        description:
+          "पेपरबैक रीढ़ की चौड़ाई और ब्लीड सहित पूरे कवर का आकार निकालें। KDP कागज़, शीट की मोटाई या प्रति इंच पृष्ठ उपयोग करें और स्केल किया SVG गाइड डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Lebar Punggung Buku",
+        description:
+          "Hitung lebar punggung buku paperback dan ukuran sampul lengkap dengan bleed berdasarkan kertas KDP, ketebalan lembar atau halaman per inci.",
+      },
+      it: {
+        name: "Calcolatore larghezza dorso",
+        description:
+          "Calcola la larghezza del dorso di un libro brossurato e la copertina completa con abbondanza. Usa carta KDP, spessore del foglio o pagine per pollice e scarica una guida SVG in scala.",
+      },
+      ja: {
+        name: "本の背幅計算機",
+        description:
+          "ペーパーバックの背幅と塗り足しを含む表紙サイズを計算。KDP用紙、紙厚、PPIから選び、実寸SVGガイドを保存できます。",
+      },
+      ko: {
+        name: "책등 너비 계산기",
+        description:
+          "페이퍼백 책등과 재단 여백을 포함한 전체 표지 크기를 계산하고 실제 크기 SVG 가이드를 다운로드합니다.",
+      },
+      ms: {
+        name: "Kalkulator Lebar Tulang Buku",
+        description:
+          "Kira lebar tulang buku kulit lembut dan saiz kulit penuh dengan bleed berdasarkan kertas KDP, ketebalan helaian atau halaman per inci.",
+      },
+      nl: {
+        name: "Boekrugbreedte berekenen",
+        description:
+          "Bereken de rugbreedte van een paperback en het volledige omslagformaat met afloop. Gebruik KDP-papier, veldikte of pagina’s per inch en download een SVG-hulplijn op schaal.",
+      },
+      no: {
+        name: "Kalkulator for bokryggens bredde",
+        description:
+          "Beregn ryggbredde og helt omslag med utfall for en bok med mykt omslag. Bruk KDP-papir, arktykkelse eller sider per tomme, og last ned en SVG-guide i målestokk.",
+      },
+      pl: {
+        name: "Kalkulator grubości grzbietu książki",
+        description:
+          "Oblicz grubość grzbietu książki w miękkiej oprawie i rozmiar pełnej okładki ze spadami. Użyj papieru KDP, grubości arkusza lub liczby stron na cal i pobierz szablon SVG.",
+      },
+      pt: {
+        name: "Calculadora de largura da lombada",
+        description:
+          "Calcule a largura da lombada de um livro de capa comum e o tamanho completo da capa com sangria. Use opções de papel KDP, espessura da folha ou páginas por polegada e baixe uma guia SVG em escala.",
+      },
+      ru: {
+        name: "Калькулятор толщины корешка книги",
+        description:
+          "Рассчитайте толщину корешка мягкой обложки и размер полной обложки с вылетами. Используйте бумагу KDP, толщину листа или страниц на дюйм и скачайте SVG-направляющую.",
+      },
+      sv: {
+        name: "Kalkylator för bokryggens bredd",
+        description:
+          "Beräkna ryggbredd och helt omslag med utfall för en mjukbandad bok. Använd KDP-papper, arktjocklek eller sidor per tum och ladda ner en skalad SVG-guide.",
+      },
+      th: {
+        name: "เครื่องคำนวณความกว้างสันหนังสือ",
+        description:
+          "คำนวณสันหนังสือปกอ่อนและขนาดปกเต็มรวมระยะตัดตกจากกระดาษ KDP ความหนาแผ่น หรือจำนวนหน้าต่อนิ้ว พร้อมดาวน์โหลด SVG",
+      },
+      tr: {
+        name: "Kitap Sırtı Genişliği Hesaplayıcı",
+        description:
+          "Karton kapaklı kitap sırtı genişliğini ve taşma paylı tam kapak boyutunu hesaplayın. KDP kâğıdı, yaprak kalınlığı veya inç başına sayfa kullanın ve ölçekli SVG kılavuzu indirin.",
+      },
+      vi: {
+        name: "Công cụ tính độ dày gáy sách",
+        description:
+          "Tính độ rộng gáy sách bìa mềm và kích thước bìa gồm bleed theo giấy KDP, độ dày tờ hoặc số trang trên inch; tải hướng dẫn SVG.",
+      },
+      "zh-CN": {
+        name: "书脊宽度计算器",
+        description:
+          "根据内页数和纸张厚度计算平装书的书脊宽度及含出血的封面展开尺寸。可选 KDP 纸张、单张厚度或每英寸页数，下载等比例 SVG 定位图。",
+      },
+      "zh-TW": {
+        name: "書背寬度計算機",
+        description:
+          "計算平裝書書背寬度及含出血的完整封面尺寸，支援 KDP 紙張、紙張厚度或每英吋頁數，並下載等比例 SVG。",
+      },
+    },
+    relatedTools: [
+      "paper-weight-calculator",
+      "print-size-calculator",
+      "pdf-bleed-checker",
     ],
   },
   "bookmarks-html-generator": {
