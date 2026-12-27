@@ -1531,6 +1531,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "reading-plan-calculator": () => import("@tool/reading-plan-calculator/page"),
   "reading-speed-test": () => import("@tool/reading-speed-test/page"),
   "rebar-calculator": () => import("@tool/rebar-calculator/page"),
+  "recipe-card-maker": () => import("@tool/recipe-card-maker/page"),
   "recipe-cost-calculator": () => import("@tool/recipe-cost-calculator/page"),
   "recipe-scaler": () => import("@tool/recipe-scaler/page"),
   "refinance-calculator": () => import("@tool/refinance-calculator/page"),

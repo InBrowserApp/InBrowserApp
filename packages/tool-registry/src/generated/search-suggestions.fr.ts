@@ -5898,6 +5898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rebar-calculator",
   },
   {
+    category: "document",
+    name: "Créateur de fiches de recettes à imprimer",
+    slug: "recipe-card-maker",
+  },
+  {
     category: "finance",
     name: "Calculateur du coût de recette",
     slug: "recipe-cost-calculator",

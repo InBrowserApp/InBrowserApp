@@ -5898,6 +5898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rebar-calculator",
   },
   {
+    category: "document",
+    name: "Crea schede ricetta da stampare",
+    slug: "recipe-card-maker",
+  },
+  {
     category: "finance",
     name: "Calcolatore del costo delle ricette",
     slug: "recipe-cost-calculator",

@@ -1,0 +1,53 @@
+.recipe-print {
+  display: none;
+}
+.recipe-card {
+  display: block;
+  background: white;
+  color: #213830;
+  font:
+    14px Arial,
+    sans-serif;
+  print-color-adjust: exact;
+}
+@media print {
+  @page recipe-a4 {
+    size: A4 portrait;
+    margin: 0;
+  }
+  @page recipe-letter {
+    size: letter portrait;
+    margin: 0;
+  }
+  body:has(> .recipe-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .recipe-print) > :not(.recipe-print) {
+    display: none !important;
+  }
+  .recipe-print {
+    display: block;
+    page: recipe-a4;
+  }
+  .recipe-print[data-paper="letter"] {
+    page: recipe-letter;
+  }
+  .recipe-page {
+    padding-top: 0.75in;
+    break-inside: avoid;
+  }
+  .recipe-page + .recipe-page {
+    break-before: page;
+  }
+  .recipe-card {
+    width: 6in;
+    height: 4in;
+    margin-inline: auto;
+  }
+  .recipe-print[data-small="true"] .recipe-card {
+    width: 5in;
+    height: 3in;
+  }
+}

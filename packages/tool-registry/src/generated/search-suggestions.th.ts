@@ -5898,6 +5898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rebar-calculator",
   },
   {
+    category: "document",
+    name: "เครื่องทำการ์ดสูตรอาหารสำหรับพิมพ์",
+    slug: "recipe-card-maker",
+  },
+  {
     category: "finance",
     name: "เครื่องคำนวณต้นทุนสูตรอาหาร",
     slug: "recipe-cost-calculator",
