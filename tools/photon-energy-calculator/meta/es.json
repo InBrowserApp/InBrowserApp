@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de energía de fotones",
+  "description": "Convierte longitud de onda en nm a energía de fotón en eV o julios y viceversa. Calcula frecuencia, número de onda y energía por mol de fotones en kJ/mol."
+}

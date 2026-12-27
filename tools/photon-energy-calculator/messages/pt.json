@@ -1,0 +1,22 @@
+{
+  "input": "Valor conhecido",
+  "unit": "Unidade de entrada",
+  "wavelength": "Comprimento de onda no vácuo",
+  "frequency": "Frequência",
+  "wavenumber": "Número de onda",
+  "energy": "Energia por fóton",
+  "molar": "Energia por mol de fótons",
+  "hint": "Escolha a unidade da entrada. Notação científica como 3.2e-19 é aceita.",
+  "examples": "Comprimentos de onda comuns",
+  "visible": "Faixa visível aproximada",
+  "shorter": "Menor que a faixa visível",
+  "longer": "Maior que a faixa visível",
+  "positive": "Informe um número positivo sem separadores de milhar.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "result": "Energia do fóton",
+  "empty": "Informe um valor para ver todas as conversões.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

@@ -1,0 +1,22 @@
+{
+  "input": "Znana wartość",
+  "unit": "Jednostka wejściowa",
+  "wavelength": "Długość fali w próżni",
+  "frequency": "Częstotliwość",
+  "wavenumber": "Liczba falowa",
+  "energy": "Energia fotonu",
+  "molar": "Energia mola fotonów",
+  "hint": "Wybierz jednostkę wejściową. Dopuszczalny jest zapis naukowy, np. 3.2e-19.",
+  "examples": "Typowe długości fal",
+  "visible": "Przybliżony zakres widzialny",
+  "shorter": "Krótsza niż zakres widzialny",
+  "longer": "Dłuższa niż zakres widzialny",
+  "positive": "Wpisz dodatnią liczbę bez separatorów tysięcy.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "result": "Energia fotonu",
+  "empty": "Wpisz jedną wartość, aby zobaczyć przeliczenia.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

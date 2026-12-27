@@ -1,0 +1,22 @@
+{
+  "input": "Valor conocido",
+  "unit": "Unidad de entrada",
+  "wavelength": "Longitud de onda en el vacío",
+  "frequency": "Frecuencia",
+  "wavenumber": "Número de onda",
+  "energy": "Energía por fotón",
+  "molar": "Energía por mol de fotones",
+  "hint": "Elige la unidad de entrada. Se admite notación científica como 3.2e-19.",
+  "examples": "Longitudes de onda comunes",
+  "visible": "Intervalo visible aproximado",
+  "shorter": "Menor que el intervalo visible",
+  "longer": "Mayor que el intervalo visible",
+  "positive": "Introduce un número positivo sin separadores de miles.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "result": "Energía del fotón",
+  "empty": "Introduce un valor para ver todas las conversiones.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

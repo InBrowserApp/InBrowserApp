@@ -5323,6 +5323,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-to-pencil-sketch",
   },
   {
+    category: "science",
+    name: "Photonenenergie berechnen",
+    slug: "photon-energy-calculator",
+  },
+  {
     category: "text",
     name: "Wörter und Wortgruppen zählen",
     slug: "phrase-frequency-counter",

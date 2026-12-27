@@ -1,0 +1,22 @@
+{
+  "input": "已知量",
+  "unit": "输入单位",
+  "wavelength": "真空波长",
+  "frequency": "频率",
+  "wavenumber": "波数",
+  "energy": "单个光子的能量",
+  "molar": "每摩尔光子的能量",
+  "hint": "请选择输入值的单位。支持 3.2e-19 等科学记数法。",
+  "examples": "常用波长",
+  "visible": "可见光范围（近似）",
+  "shorter": "波长短于可见光范围",
+  "longer": "波长长于可见光范围",
+  "positive": "请输入正数，不要使用千位分隔符。",
+  "clear": "清空",
+  "example": "载入示例",
+  "result": "光子能量",
+  "empty": "输入一个数值即可查看所有换算结果。",
+  "copy": "复制结果",
+  "copied": "已复制",
+  "failed": "复制失败"
+}

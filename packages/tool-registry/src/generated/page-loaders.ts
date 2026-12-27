@@ -1376,6 +1376,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "photo-date-stamp": () => import("@tool/photo-date-stamp/page"),
   "photo-gps-map": () => import("@tool/photo-gps-map/page"),
   "photo-to-pencil-sketch": () => import("@tool/photo-to-pencil-sketch/page"),
+  "photon-energy-calculator": () =>
+    import("@tool/photon-energy-calculator/page"),
   "phrase-frequency-counter": () =>
     import("@tool/phrase-frequency-counter/page"),
   "piano-chord-finder": () => import("@tool/piano-chord-finder/page"),

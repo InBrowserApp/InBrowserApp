@@ -1,0 +1,22 @@
+{
+  "input": "Giá trị đã biết",
+  "unit": "Đơn vị đầu vào",
+  "wavelength": "Bước sóng trong chân không",
+  "frequency": "Tần số",
+  "wavenumber": "Số sóng",
+  "energy": "Năng lượng mỗi photon",
+  "molar": "Năng lượng mỗi mol photon",
+  "hint": "Chọn đơn vị đầu vào. Có thể dùng ký hiệu khoa học như 3.2e-19.",
+  "examples": "Bước sóng thường gặp",
+  "visible": "Vùng khả kiến xấp xỉ",
+  "shorter": "Ngắn hơn vùng khả kiến",
+  "longer": "Dài hơn vùng khả kiến",
+  "positive": "Nhập số dương không có dấu phân cách hàng nghìn.",
+  "clear": "Xóa",
+  "example": "Dùng ví dụ",
+  "result": "Năng lượng photon",
+  "empty": "Nhập một giá trị để xem tất cả chuyển đổi.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

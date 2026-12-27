@@ -5323,6 +5323,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-to-pencil-sketch",
   },
   {
+    category: "science",
+    name: "Công cụ tính năng lượng photon",
+    slug: "photon-energy-calculator",
+  },
+  {
     category: "text",
     name: "Công cụ đếm tần suất cụm từ",
     slug: "phrase-frequency-counter",

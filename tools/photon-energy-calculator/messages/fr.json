@@ -1,0 +1,22 @@
+{
+  "input": "Valeur connue",
+  "unit": "Unité de saisie",
+  "wavelength": "Longueur d’onde dans le vide",
+  "frequency": "Fréquence",
+  "wavenumber": "Nombre d’onde",
+  "energy": "Énergie par photon",
+  "molar": "Énergie par mole de photons",
+  "hint": "Choisissez l’unité de la valeur saisie. La notation scientifique est acceptée, par exemple 3,2e-19.",
+  "examples": "Longueurs d’onde courantes",
+  "visible": "Domaine visible approximatif",
+  "shorter": "Longueur d’onde inférieure au domaine visible",
+  "longer": "Longueur d’onde supérieure au domaine visible",
+  "positive": "Saisissez un nombre strictement positif sans séparateur de milliers.",
+  "clear": "Effacer",
+  "example": "Charger l’exemple",
+  "result": "Énergie du photon",
+  "empty": "Saisissez une valeur pour obtenir toutes les conversions.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

@@ -1,0 +1,22 @@
+{
+  "input": "Nilai diketahui",
+  "unit": "Unit input",
+  "wavelength": "Panjang gelombang vakum",
+  "frequency": "Frekuensi",
+  "wavenumber": "Nombor gelombang",
+  "energy": "Tenaga setiap foton",
+  "molar": "Tenaga setiap mol foton",
+  "hint": "Pilih unit input. Notasi saintifik seperti 3.2e-19 diterima.",
+  "examples": "Panjang gelombang lazim",
+  "visible": "Julat tampak anggaran",
+  "shorter": "Lebih pendek daripada julat tampak",
+  "longer": "Lebih panjang daripada julat tampak",
+  "positive": "Masukkan nombor positif tanpa pemisah ribu.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "result": "Tenaga foton",
+  "empty": "Masukkan satu nilai untuk melihat semua penukaran.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

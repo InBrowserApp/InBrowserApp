@@ -138715,6 +138715,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "photon-energy-calculator",
+    category: "science",
+    icon: "atom",
+    tags: [
+      "photon energy",
+      "nm to eV",
+      "eV to nm",
+      "wavelength to energy",
+      "Planck constant",
+      "spectroscopic wavenumber",
+      "frequency",
+      "electronvolt",
+      "joules per photon",
+      "kJ/mol",
+      "spectroscopy",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طاقة الفوتون",
+        description:
+          "حوّل الطول الموجي بالنانو متر إلى طاقة فوتون بالإلكترون فولت أو الجول والعكس. احسب التردد والعدد الموجي وطاقة مول الفوتونات بالكيلوجول/مول.",
+      },
+      de: {
+        name: "Photonenenergie berechnen",
+        description:
+          "Wellenlänge in nm in Photonenenergie in eV oder Joule umrechnen und umgekehrt. Frequenz, Wellenzahl und Energie pro Mol Photonen in kJ/mol bestimmen.",
+      },
+      en: {
+        name: "Photon Energy Calculator",
+        description:
+          "Convert wavelength in nm to photon energy in eV or joules and back. Find frequency, wavenumber and energy per mole of photons in kJ/mol.",
+      },
+      es: {
+        name: "Calculadora de energía de fotones",
+        description:
+          "Convierte longitud de onda en nm a energía de fotón en eV o julios y viceversa. Calcula frecuencia, número de onda y energía por mol de fotones en kJ/mol.",
+      },
+      fr: {
+        name: "Calcul de l’énergie d’un photon",
+        description:
+          "Convertissez une longueur d’onde en nm en énergie en eV ou en joules et inversement. Calculez la fréquence, le nombre d’onde et l’énergie en kJ/mol.",
+      },
+      he: {
+        name: "מחשבון אנרגיית פוטון",
+        description:
+          "המרת אורך גל בננומטר לאנרגיית פוטון ב-eV או בג׳אול ולהפך. חשבו תדירות, מספר גל ואנרגיה למול פוטונים ב-kJ/mol.",
+      },
+      hi: {
+        name: "फोटॉन ऊर्जा कैलकुलेटर",
+        description:
+          "nm में तरंगदैर्ध्य को फोटॉन ऊर्जा eV या जूल में और वापस बदलें। आवृत्ति, तरंग संख्या और प्रति मोल फोटॉन ऊर्जा kJ/mol में निकालें।",
+      },
+      id: {
+        name: "Kalkulator Energi Foton",
+        description:
+          "Konversi panjang gelombang vakum, energi foton, frekuensi dan bilangan gelombang serta hitung energi per mol foton.",
+      },
+      it: {
+        name: "Calcolatore energia del fotone",
+        description:
+          "Converti la lunghezza d’onda in nm in energia del fotone in eV o joule e viceversa. Calcola frequenza, numero d’onda ed energia per mole di fotoni in kJ/mol.",
+      },
+      ja: {
+        name: "光子エネルギー計算機",
+        description:
+          "波長、周波数、波数、光子エネルギーを相互換算し、光子1モルあたりのエネルギーも求めます。",
+      },
+      ko: {
+        name: "광자 에너지 계산기",
+        description:
+          "파장, 진동수, 파수와 광자 에너지를 변환하고 광자 1몰당 에너지를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Tenaga Foton",
+        description:
+          "Tukarkan panjang gelombang vakum, tenaga foton, frekuensi dan nombor gelombang serta kira tenaga setiap mol foton.",
+      },
+      nl: {
+        name: "Fotonenergie berekenen",
+        description:
+          "Reken golflengte in nm om naar fotonenergie in eV of joule en terug. Bepaal frequentie, golfgetal en energie per mol fotonen in kJ/mol.",
+      },
+      no: {
+        name: "Kalkulator for fotonenergi",
+        description:
+          "Konverter vakuumbølgelengde, fotonenergi, frekvens og bølgetall og beregn energi per mol fotoner.",
+      },
+      pl: {
+        name: "Kalkulator energii fotonu",
+        description:
+          "Przelicz długość fali w nm na energię fotonu w eV lub dżulach i odwrotnie. Oblicz częstotliwość, liczbę falową i energię mola fotonów w kJ/mol.",
+      },
+      pt: {
+        name: "Calculadora de energia do fóton",
+        description:
+          "Converta comprimento de onda em nm para energia do fóton em eV ou joules e vice-versa. Calcule frequência, número de onda e energia por mol de fótons em kJ/mol.",
+      },
+      ru: {
+        name: "Калькулятор энергии фотона",
+        description:
+          "Преобразуйте длину волны в нм в энергию фотона в эВ или джоулях и обратно. Найдите частоту, волновое число и энергию моля фотонов в кДж/моль.",
+      },
+      sv: {
+        name: "Fotonenergikalkylator",
+        description:
+          "Omvandla vakuumvåglängd, fotonenergi, frekvens och vågtal samt beräkna energi per mol fotoner.",
+      },
+      th: {
+        name: "เครื่องคำนวณพลังงานโฟตอน",
+        description:
+          "แปลงความยาวคลื่น พลังงานโฟตอน ความถี่และเลขคลื่น พร้อมหาพลังงานต่อโมลของโฟตอน",
+      },
+      tr: {
+        name: "Foton Enerjisi Hesaplayıcı",
+        description:
+          "nm cinsinden dalga boyunu eV veya joule cinsinden foton enerjisine ve tersine dönüştürün. Frekansı, dalga sayısını ve mol başına enerjiyi bulun.",
+      },
+      vi: {
+        name: "Công cụ tính năng lượng photon",
+        description:
+          "Chuyển đổi bước sóng chân không, năng lượng photon, tần số và số sóng; tính năng lượng trên một mol photon.",
+      },
+      "zh-CN": {
+        name: "光子能量计算器",
+        description:
+          "在真空波长（nm）与光子能量（eV、J）之间双向换算，同时计算频率、光谱波数和每摩尔光子的能量（kJ/mol）。",
+      },
+      "zh-TW": {
+        name: "光子能量計算機",
+        description:
+          "換算真空波長、頻率、波數與光子能量，並計算每莫耳光子的能量。",
+      },
+    },
+  },
+  {
     slug: "phrase-frequency-counter",
     category: "text",
     icon: "list-ordered",

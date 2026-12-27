@@ -1,0 +1,22 @@
+{
+  "input": "Bilinen değer",
+  "unit": "Girdi birimi",
+  "wavelength": "Boşluktaki dalga boyu",
+  "frequency": "Frekans",
+  "wavenumber": "Dalga sayısı",
+  "energy": "Foton başına enerji",
+  "molar": "Bir mol fotonun enerjisi",
+  "hint": "Girdi birimini seçin. 3.2e-19 gibi bilimsel gösterim kabul edilir.",
+  "examples": "Yaygın dalga boyları",
+  "visible": "Yaklaşık görünür aralık",
+  "shorter": "Görünür aralıktan kısa",
+  "longer": "Görünür aralıktan uzun",
+  "positive": "Binlik ayırıcı kullanmadan pozitif sayı girin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "result": "Foton enerjisi",
+  "empty": "Tüm dönüşümleri görmek için bir değer girin.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

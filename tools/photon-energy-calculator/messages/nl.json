@@ -1,0 +1,22 @@
+{
+  "input": "Bekende waarde",
+  "unit": "Invoereenheid",
+  "wavelength": "Golflengte in vacuüm",
+  "frequency": "Frequentie",
+  "wavenumber": "Golfgetal",
+  "energy": "Energie per foton",
+  "molar": "Energie per mol fotonen",
+  "hint": "Kies de eenheid van je invoer. Wetenschappelijke notatie zoals 3.2e-19 wordt geaccepteerd.",
+  "examples": "Veelvoorkomende golflengtes",
+  "visible": "Benaderd zichtbaar bereik",
+  "shorter": "Korter dan het zichtbare bereik",
+  "longer": "Langer dan het zichtbare bereik",
+  "positive": "Vul een positief getal zonder scheidingstekens voor duizendtallen in.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "result": "Fotonenergie",
+  "empty": "Vul één waarde in om alle omzettingen te zien.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}
