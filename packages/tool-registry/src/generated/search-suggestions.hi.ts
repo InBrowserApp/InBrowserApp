@@ -6539,6 +6539,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "ट्रेडमिल एलिवेशन गेन कैलकुलेटर",
+    slug: "treadmill-elevation-gain-calculator",
+  },
+  {
+    category: "math",
     name: "त्रिभुज कैलकुलेटर",
     slug: "triangle-calculator",
   },

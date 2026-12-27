@@ -1,0 +1,20 @@
+{
+  "interval": "Chặng",
+  "add": "Thêm chặng",
+  "remove": "Xóa chặng",
+  "grade": "Độ dốc (%)",
+  "speed": "Tốc độ",
+  "minutes": "Số phút",
+  "distance": "Quãng đường trên băng chạy",
+  "unit": "Đơn vị tốc độ hoặc quãng đường",
+  "hint": "Chọn km/h hoặc mph để nhập tốc độ và thời gian, hoặc km hoặc mi để nhập quãng đường.",
+  "gain": "Tổng độ cao leo lên",
+  "note": "Chặng bằng phẳng và xuống dốc chỉ được tính vào quãng đường.",
+  "invalidGrade": "Nhập tỷ lệ phần trăm từ −100 đến 100.",
+  "invalidValue": "Nhập số lớn hơn 0 và không quá 10.000.",
+  "missing": "Điền đủ từng chặng để xem tổng cộng.",
+  "reset": "Đặt lại",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

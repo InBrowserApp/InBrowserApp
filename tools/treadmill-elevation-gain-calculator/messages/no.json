@@ -1,0 +1,20 @@
+{
+  "interval": "Intervall",
+  "add": "Legg til intervall",
+  "remove": "Fjern intervall",
+  "grade": "Stigning (%)",
+  "speed": "Hastighet",
+  "minutes": "Minutter",
+  "distance": "Distanse på mølla",
+  "unit": "Enhet for hastighet eller distanse",
+  "hint": "Velg km/h eller mph for hastighet og tid, eller km eller mi for distanse.",
+  "gain": "Høydemeter oppover",
+  "note": "Flate intervaller og nedoverbakker teller bare med i distansen.",
+  "invalidGrade": "Oppgi en prosent fra −100 til 100.",
+  "invalidValue": "Oppgi et tall større enn 0 og høyst 10 000.",
+  "missing": "Fyll ut alle intervallene for å se summen.",
+  "reset": "Tilbakestill",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

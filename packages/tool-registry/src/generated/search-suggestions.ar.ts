@@ -6539,6 +6539,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة الارتفاع المكتسب على جهاز المشي",
+    slug: "treadmill-elevation-gain-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة المثلث",
     slug: "triangle-calculator",
   },

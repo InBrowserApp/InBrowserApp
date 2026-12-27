@@ -1,0 +1,20 @@
+{
+  "interval": "Interval",
+  "add": "Interval toevoegen",
+  "remove": "Interval verwijderen",
+  "grade": "Helling (%)",
+  "speed": "Snelheid",
+  "minutes": "Minuten",
+  "distance": "Afstand op de band",
+  "unit": "Eenheid voor snelheid of afstand",
+  "hint": "Kies km/h of mph voor snelheid en tijd, of km of mi voor afstand.",
+  "gain": "Totale stijging",
+  "note": "Vlakke en dalende stukken tellen alleen mee voor de afstand.",
+  "invalidGrade": "Vul een percentage van −100 tot 100 in.",
+  "invalidValue": "Vul een getal groter dan 0 en maximaal 10.000 in.",
+  "missing": "Vul alle intervallen in om het totaal te zien.",
+  "reset": "Herstellen",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

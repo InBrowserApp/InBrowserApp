@@ -6539,6 +6539,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "跑步机爬升高度计算器",
+    slug: "treadmill-elevation-gain-calculator",
+  },
+  {
+    category: "math",
     name: "三角形计算器",
     slug: "triangle-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de desnivel positivo en cinta de correr",
+  "description": "Calcula el desnivel positivo en metros y pies con la inclinación y la distancia o con la inclinación, la velocidad y el tiempo. Suma intervalos con distintas pendientes."
+}

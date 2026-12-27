@@ -1,0 +1,4 @@
+{
+  "name": "Höhenmeter auf dem Laufband berechnen",
+  "description": "Berechne den Höhengewinn in Metern und Fuß aus Steigung und Strecke oder aus Steigung, Geschwindigkeit und Zeit. Addiere Laufbandintervalle mit unterschiedlicher Steigung."
+}

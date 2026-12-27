@@ -6539,6 +6539,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beregn høydemeter på tredemølle",
+    slug: "treadmill-elevation-gain-calculator",
+  },
+  {
+    category: "math",
     name: "Trekantkalkulator",
     slug: "triangle-calculator",
   },

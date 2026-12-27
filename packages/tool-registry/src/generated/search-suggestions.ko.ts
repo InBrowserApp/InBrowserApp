@@ -6539,6 +6539,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "러닝머신 누적 상승 고도 계산기",
+    slug: "treadmill-elevation-gain-calculator",
+  },
+  {
+    category: "math",
     name: "삼각형 계산기",
     slug: "triangle-calculator",
   },

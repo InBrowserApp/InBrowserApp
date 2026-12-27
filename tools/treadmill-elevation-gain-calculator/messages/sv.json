@@ -1,0 +1,20 @@
+{
+  "interval": "Intervall",
+  "add": "Lägg till intervall",
+  "remove": "Ta bort intervall",
+  "grade": "Lutning (%)",
+  "speed": "Hastighet",
+  "minutes": "Minuter",
+  "distance": "Sträcka på bandet",
+  "unit": "Enhet för hastighet eller sträcka",
+  "hint": "Välj km/h eller mph för hastighet och tid, eller km eller mi för sträcka.",
+  "gain": "Höjdmeter uppför",
+  "note": "Platta intervaller och nedförsbackar räknas bara in i sträckan.",
+  "invalidGrade": "Ange en procentsats från −100 till 100.",
+  "invalidValue": "Ange ett tal större än 0 och högst 10 000.",
+  "missing": "Fyll i alla intervaller för att se summan.",
+  "reset": "Återställ",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera"
+}

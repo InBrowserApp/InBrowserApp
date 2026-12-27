@@ -1,0 +1,20 @@
+{
+  "interval": "Interval",
+  "add": "Add interval",
+  "remove": "Remove interval",
+  "grade": "Incline (%)",
+  "speed": "Speed",
+  "minutes": "Minutes",
+  "distance": "Belt distance",
+  "unit": "Speed or distance unit",
+  "hint": "Choose km/h or mph for speed and time, or km or mi for distance.",
+  "gain": "Total elevation gain",
+  "note": "Flat and downhill intervals count toward distance only.",
+  "invalidGrade": "Enter a percentage from −100 to 100.",
+  "invalidValue": "Enter a number greater than 0 and up to 10,000.",
+  "missing": "Complete each interval to see the total.",
+  "reset": "Reset",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

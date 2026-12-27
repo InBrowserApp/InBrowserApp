@@ -1,0 +1,20 @@
+{
+  "interval": "Interval",
+  "add": "Tambah interval",
+  "remove": "Hapus interval",
+  "grade": "Kemiringan (%)",
+  "speed": "Kecepatan",
+  "minutes": "Menit",
+  "distance": "Jarak di treadmill",
+  "unit": "Satuan kecepatan atau jarak",
+  "hint": "Pilih km/h atau mph untuk memasukkan kecepatan dan waktu, atau km atau mi untuk jarak.",
+  "gain": "Total kenaikan elevasi",
+  "note": "Interval datar dan menurun hanya menambah jarak.",
+  "invalidGrade": "Masukkan persentase dari −100 hingga 100.",
+  "invalidValue": "Masukkan angka lebih dari 0 dan tidak lebih dari 10.000.",
+  "missing": "Lengkapi setiap interval untuk melihat totalnya.",
+  "reset": "Atur ulang",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

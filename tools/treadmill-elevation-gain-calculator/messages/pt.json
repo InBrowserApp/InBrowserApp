@@ -1,0 +1,20 @@
+{
+  "interval": "Trecho",
+  "add": "Adicionar trecho",
+  "remove": "Remover trecho",
+  "grade": "Inclinação (%)",
+  "speed": "Velocidade",
+  "minutes": "Minutos",
+  "distance": "Distância na esteira",
+  "unit": "Unidade de velocidade ou distância",
+  "hint": "Escolha km/h ou mph para informar velocidade e tempo, ou km ou mi para a distância.",
+  "gain": "Ganho total de elevação",
+  "note": "Trechos planos e em descida só contam para a distância.",
+  "invalidGrade": "Digite uma porcentagem de −100 a 100.",
+  "invalidValue": "Digite um número maior que 0 e menor ou igual a 10.000.",
+  "missing": "Preencha todos os trechos para ver o total.",
+  "reset": "Redefinir",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar"
+}
