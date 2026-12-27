@@ -4933,6 +4933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "payback-period-calculator",
   },
   {
+    category: "time",
+    name: "급여일 달력 만들기",
+    slug: "payday-calendar-generator",
+  },
+  {
     category: "finance",
     name: "결제 수수료 계산기",
     slug: "payment-processing-fee-calculator",

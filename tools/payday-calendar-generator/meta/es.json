@@ -1,0 +1,4 @@
+{
+  "name": "Generador de calendario de pagos de nómina",
+  "description": "Consulta las fechas de cobro del año y detecta los meses con tres pagos. Elige la frecuencia de tu nómina y descarga el calendario o un archivo CSV."
+}

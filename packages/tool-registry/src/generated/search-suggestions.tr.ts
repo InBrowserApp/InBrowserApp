@@ -4933,6 +4933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "payback-period-calculator",
   },
   {
+    category: "time",
+    name: "Maaş ödeme takvimi oluşturucu",
+    slug: "payday-calendar-generator",
+  },
+  {
     category: "finance",
     name: "Ödeme İşlem Ücreti Hesaplama",
     slug: "payment-processing-fee-calculator",

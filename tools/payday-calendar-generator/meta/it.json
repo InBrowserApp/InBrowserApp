@@ -1,0 +1,4 @@
+{
+  "name": "Calendario dei pagamenti dello stipendio",
+  "description": "Pianifica le date di pagamento dello stipendio, individua i mesi con tre accrediti e scarica il calendario annuale o il file CSV in base alla frequenza scelta."
+}
