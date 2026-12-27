@@ -2303,6 +2303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "finance",
+    name: "Calculadora de diluição de capital",
+    slug: "equity-dilution-calculator",
+  },
+  {
     category: "image",
     name: "Calculadora de exposição equivalente",
     slug: "equivalent-exposure-calculator",

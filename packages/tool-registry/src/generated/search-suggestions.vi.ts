@@ -2303,6 +2303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "finance",
+    name: "Máy tính pha loãng cổ phần",
+    slug: "equity-dilution-calculator",
+  },
+  {
     category: "image",
     name: "Máy tính phơi sáng tương đương",
     slug: "equivalent-exposure-calculator",

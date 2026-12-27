@@ -2303,6 +2303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "finance",
+    name: "Verwässerung von Anteilen berechnen",
+    slug: "equity-dilution-calculator",
+  },
+  {
     category: "image",
     name: "Gleichwertige Belichtung berechnen",
     slug: "equivalent-exposure-calculator",

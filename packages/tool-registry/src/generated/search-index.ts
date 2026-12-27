@@ -60137,6 +60137,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "equity-dilution-calculator",
+    category: "finance",
+    icon: "chart-pie",
+    tags: [
+      "equity dilution calculator",
+      "startup funding",
+      "founder dilution",
+      "share dilution",
+      "pre-money valuation",
+      "post-money valuation",
+      "ownership percentage",
+      "cap table",
+      "priced round",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تخفيف الملكية",
+        description:
+          "اعرف نسبة ملكيتك في شركتك الناشئة بعد كل جولة تمويل. أدخل التقييم قبل الاستثمار أو بعده لمقارنة التخفيف والحصص النهائية للمستثمرين.",
+      },
+      de: {
+        name: "Verwässerung von Anteilen berechnen",
+        description:
+          "Ermitteln Sie Ihren Anteil nach jeder Finanzierungsrunde. Vergleichen Sie die Verwässerung und die Anteile der Investoren anhand von Pre-Money- oder Post-Money-Bewertungen.",
+      },
+      en: {
+        name: "Equity Dilution Calculator",
+        description:
+          "See how much of your startup you’ll own after each funding round. Enter pre-money or post-money valuations to compare dilution and final investor stakes.",
+      },
+      es: {
+        name: "Calculadora de dilución de capital",
+        description:
+          "Calcula qué parte de tu startup conservarás tras cada ronda. Compara la dilución y las participaciones de los inversores con valoraciones pre-money o post-money.",
+      },
+      fr: {
+        name: "Calculateur de dilution du capital",
+        description:
+          "Découvrez votre part après chaque tour de financement. Comparez la dilution et les parts des investisseurs à partir des valorisations pre-money ou post-money.",
+      },
+      he: {
+        name: "מחשבון דילול אחזקות",
+        description:
+          "בדקו מה יהיה שיעור האחזקה שלכם בסטארטאפ אחרי כל סבב גיוס. הזינו שווי לפני הכסף או אחריו כדי להשוות את הדילול ואת חלקם הסופי של המשקיעים.",
+      },
+      hi: {
+        name: "इक्विटी डाइल्यूशन कैलकुलेटर",
+        description:
+          "हर फंडिंग राउंड के बाद स्टार्टअप में अपना स्वामित्व देखें। डाइल्यूशन और निवेशकों की अंतिम हिस्सेदारी की तुलना के लिए प्री-मनी या पोस्ट-मनी वैल्यूएशन दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Dilusi Saham",
+        description:
+          "Lihat persentase kepemilikan startup Anda setelah setiap putaran pendanaan. Masukkan valuasi pra-uang atau pasca-uang untuk membandingkan dilusi dan kepemilikan akhir investor.",
+      },
+      it: {
+        name: "Calcolatore della diluizione del capitale",
+        description:
+          "Scopri la quota che manterrai dopo ogni round di finanziamento. Confronta diluizione e quote degli investitori con valutazioni pre-money o post-money.",
+      },
+      ja: {
+        name: "株式希薄化計算機",
+        description:
+          "資金調達の各ラウンド後に保有する株式の割合を確認します。プレマネーまたはポストマネー評価額を入力し、希薄化と投資家の最終持分を比較できます。",
+      },
+      ko: {
+        name: "지분 희석 계산기",
+        description:
+          "투자 유치 라운드마다 스타트업 지분이 얼마나 남는지 확인하세요. 투자 전 또는 투자 후 기업가치를 입력해 희석률과 투자자의 최종 지분을 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pencairan Ekuiti",
+        description:
+          "Lihat pegangan anda dalam syarikat pemula selepas setiap pusingan pembiayaan. Masukkan penilaian pra-wang atau pasca-wang untuk membandingkan pencairan dan pegangan akhir pelabur.",
+      },
+      nl: {
+        name: "Verwatering van aandelen berekenen",
+        description:
+          "Bekijk welk deel van je startup je na elke financieringsronde behoudt. Vergelijk verwatering en aandelen van investeerders met pre-money- of post-moneywaarderingen.",
+      },
+      no: {
+        name: "Kalkulator for utvanning av eierskap",
+        description:
+          "Se hvor stor del av oppstartsbedriften du eier etter hver finansieringsrunde. Sammenlign utvanning og investorenes eierandeler med verdsettelse før eller etter investeringen.",
+      },
+      pl: {
+        name: "Kalkulator rozwodnienia udziałów",
+        description:
+          "Sprawdź, jaki udział w startupie zachowasz po każdej rundzie finansowania. Wpisz wycenę przed inwestycją lub po niej, aby porównać rozwodnienie i końcowe udziały inwestorów.",
+      },
+      pt: {
+        name: "Calculadora de diluição de capital",
+        description:
+          "Veja quanto da sua startup manterá após cada rodada. Compare a diluição e as participações dos investidores usando avaliações pre-money ou post-money.",
+      },
+      ru: {
+        name: "Калькулятор размывания доли",
+        description:
+          "Узнайте, какая доля стартапа останется у вас после каждого раунда финансирования. Введите оценку до или после инвестиций, чтобы сравнить размывание и итоговые доли инвесторов.",
+      },
+      sv: {
+        name: "Kalkylator för ägarutspädning",
+        description:
+          "Se hur stor del av ditt startupbolag du äger efter varje finansieringsrunda. Jämför utspädning och investerarnas ägarandelar med värdering före eller efter investeringen.",
+      },
+      th: {
+        name: "เครื่องคำนวณการลดสัดส่วนหุ้น",
+        description:
+          "ดูสัดส่วนความเป็นเจ้าของสตาร์ทอัพหลังการระดมทุนแต่ละรอบ ป้อนมูลค่าก่อนหรือหลังการลงทุนเพื่อเปรียบเทียบการลดสัดส่วนและหุ้นสุดท้ายของนักลงทุน",
+      },
+      tr: {
+        name: "Hisse Seyrelmesi Hesaplayıcı",
+        description:
+          "Her yatırım turundan sonra girişiminizin ne kadarına sahip olacağınızı görün. Seyrelmeyi ve yatırımcıların nihai paylarını karşılaştırmak için yatırım öncesi veya sonrası değerlemeleri girin.",
+      },
+      vi: {
+        name: "Máy tính pha loãng cổ phần",
+        description:
+          "Xem tỷ lệ sở hữu startup sau mỗi vòng gọi vốn. Nhập định giá trước hoặc sau đầu tư để so sánh mức pha loãng và tỷ lệ sở hữu cuối cùng của nhà đầu tư.",
+      },
+      "zh-CN": {
+        name: "股权稀释计算器",
+        description:
+          "查看每轮融资后您在初创公司的持股比例。输入投前或投后估值，比较稀释程度和投资者最终持股比例。",
+      },
+      "zh-TW": {
+        name: "股權稀釋計算機",
+        description:
+          "查看每輪募資後您在新創公司的持股比例。輸入投前或投後估值，比較稀釋程度及投資人最終持股比例。",
+      },
+    },
+  },
+  {
     slug: "equivalent-exposure-calculator",
     category: "image",
     icon: "camera",

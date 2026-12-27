@@ -2303,6 +2303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "finance",
+    name: "Kalkulator for utvanning av eierskap",
+    slug: "equity-dilution-calculator",
+  },
+  {
     category: "image",
     name: "Beregn tilsvarende eksponering",
     slug: "equivalent-exposure-calculator",

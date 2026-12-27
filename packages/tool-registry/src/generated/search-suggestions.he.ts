@@ -2303,6 +2303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "finance",
+    name: "מחשבון דילול אחזקות",
+    slug: "equity-dilution-calculator",
+  },
+  {
     category: "image",
     name: "מחשבון חשיפה שקולה",
     slug: "equivalent-exposure-calculator",

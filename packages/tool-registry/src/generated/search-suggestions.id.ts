@@ -2303,6 +2303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "finance",
+    name: "Kalkulator Dilusi Saham",
+    slug: "equity-dilution-calculator",
+  },
+  {
     category: "image",
     name: "Kalkulator Eksposur Setara",
     slug: "equivalent-exposure-calculator",

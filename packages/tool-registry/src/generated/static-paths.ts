@@ -42322,6 +42322,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "equity-dilution-calculator",
+    language: "ar",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "de",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "en",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "es",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "fr",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "he",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "hi",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "id",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "it",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "ja",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "ko",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "ms",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "nl",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "no",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "pl",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "pt",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "ru",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "sv",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "th",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "tr",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "vi",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "equity-dilution-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "equivalent-exposure-calculator",
     language: "ar",
   },

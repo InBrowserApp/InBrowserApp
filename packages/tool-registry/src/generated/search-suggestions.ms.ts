@@ -2303,6 +2303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "finance",
+    name: "Kalkulator Pencairan Ekuiti",
+    slug: "equity-dilution-calculator",
+  },
+  {
     category: "image",
     name: "Kalkulator Pendedahan Setara",
     slug: "equivalent-exposure-calculator",

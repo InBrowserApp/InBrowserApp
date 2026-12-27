@@ -2303,6 +2303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "finance",
+    name: "Калькулятор размывания доли",
+    slug: "equity-dilution-calculator",
+  },
+  {
     category: "image",
     name: "Калькулятор эквивалентной экспозиции",
     slug: "equivalent-exposure-calculator",

@@ -2303,6 +2303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "finance",
+    name: "Hisse Seyrelmesi Hesaplayıcı",
+    slug: "equity-dilution-calculator",
+  },
+  {
     category: "image",
     name: "Eşdeğer Pozlama Hesaplayıcı",
     slug: "equivalent-exposure-calculator",

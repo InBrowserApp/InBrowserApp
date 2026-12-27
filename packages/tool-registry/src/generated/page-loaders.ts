@@ -617,6 +617,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "epub-to-word-converter": () => import("@tool/epub-to-word-converter/page"),
   "epub-validator": () => import("@tool/epub-validator/page"),
   "equation-editor": () => import("@tool/equation-editor/page"),
+  "equity-dilution-calculator": () =>
+    import("@tool/equity-dilution-calculator/page"),
   "equivalent-exposure-calculator": () =>
     import("@tool/equivalent-exposure-calculator/page"),
   "er-diagram-editor": () => import("@tool/er-diagram-editor/page"),
