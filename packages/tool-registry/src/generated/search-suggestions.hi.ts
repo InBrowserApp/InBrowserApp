@@ -3014,6 +3014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "हाइड्रोलिक सिलेंडर बल कैलकुलेटर",
+    slug: "hydraulic-cylinder-force-calculator",
+  },
+  {
+    category: "science",
     name: "द्रवस्थैतिक दबाव कैलकुलेटर",
     slug: "hydrostatic-pressure-calculator",
   },

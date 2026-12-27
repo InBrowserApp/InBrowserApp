@@ -1,0 +1,22 @@
+{
+  "input": "Dimensi dan tekanan silinder",
+  "bore": "Diameter dalam silinder",
+  "rod": "Diameter batang",
+  "pressure": "Tekanan ukur",
+  "unit": "Satuan untuk {field}",
+  "hint": "Gunakan diameter dalam silinder yang diukur melintasi piston.",
+  "positive": "Masukkan angka positif hingga 16 karakter.",
+  "nonnegative": "Masukkan nol atau angka positif hingga 16 karakter.",
+  "order": "Diameter batang harus lebih kecil dari diameter dalam.",
+  "result": "Gaya teoretis",
+  "push": "Ekstensi (dorong)",
+  "pull": "Retraksi (tarik)",
+  "area": "Luas efektif",
+  "empty": "Masukkan kedua diameter dan tekanan.",
+  "note": "Mengasumsikan tanpa gesekan atau tekanan balik. Gaya ini bukan kapasitas angkat terukur.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

@@ -3014,6 +3014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Калькулятор усилия гидроцилиндра",
+    slug: "hydraulic-cylinder-force-calculator",
+  },
+  {
+    category: "science",
     name: "Калькулятор гидростатического давления",
     slug: "hydrostatic-pressure-calculator",
   },

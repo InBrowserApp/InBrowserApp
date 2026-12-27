@@ -81072,6 +81072,148 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "hydraulic-cylinder-force-calculator",
+    category: "science",
+    icon: "cylinder",
+    tags: [
+      "hydraulic cylinder force",
+      "hydraulic ram",
+      "piston area",
+      "bore diameter",
+      "rod diameter",
+      "extension force",
+      "retraction force",
+      "push pull",
+      "psi",
+      "bar",
+      "kN",
+      "lbf",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قوة الأسطوانة الهيدروليكية",
+        description:
+          "احسب قوتي دفع وسحب الأسطوانة الهيدروليكية بالكيلو نيوتن ورطل القوة من قطر التجويف وقطر القضيب والضغط. قارن المساحات الفعالة للتمدد والتراجع.",
+      },
+      de: {
+        name: "Kraft eines Hydraulikzylinders berechnen",
+        description:
+          "Berechne Druckkraft und Zugkraft eines Hydraulikzylinders in kN und lbf aus Kolben- und Stangendurchmesser sowie Druck. Vergleiche die wirksamen Flächen.",
+      },
+      en: {
+        name: "Hydraulic Cylinder Force Calculator",
+        description:
+          "Calculate hydraulic cylinder push and pull forces in kN and lbf from bore, rod diameter and pressure. Compare effective areas for extension and retraction.",
+      },
+      es: {
+        name: "Calculadora de fuerza de cilindro hidráulico",
+        description:
+          "Calcula las fuerzas de empuje y tiro en kN y lbf a partir del diámetro interior, diámetro del vástago y presión. Compara las áreas efectivas de extensión y retracción.",
+      },
+      fr: {
+        name: "Calcul de la force d’un vérin hydraulique",
+        description:
+          "Calculez les forces de poussée et de traction en kN et lbf selon l’alésage, le diamètre de tige et la pression. Comparez les surfaces utiles du vérin hydraulique.",
+      },
+      he: {
+        name: "מחשבון כוח צילינדר הידראולי",
+        description:
+          "חישוב כוחות הדחיפה והמשיכה של צילינדר הידראולי ב-kN וב-lbf לפי קוטר פנימי, קוטר מוט ולחץ. השוו שטחים פעילים ביציאה ובחזרה.",
+      },
+      hi: {
+        name: "हाइड्रोलिक सिलेंडर बल कैलकुलेटर",
+        description:
+          "बोर, रॉड व्यास और दबाव से हाइड्रोलिक सिलेंडर के धक्का और खींचने के बल kN और lbf में निकालें। विस्तार और वापसी के प्रभावी क्षेत्र की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Gaya Silinder Hidrolik",
+        description:
+          "Hitung gaya dorong dan tarik dari diameter dalam silinder, diameter batang dan tekanan, serta bandingkan luas efektif.",
+      },
+      it: {
+        name: "Calcolatore forza cilindro idraulico",
+        description:
+          "Calcola le forze di spinta e tiro in kN e lbf da diametro interno, diametro dello stelo e pressione. Confronta le aree efficaci in estensione e retrazione.",
+      },
+      ja: {
+        name: "油圧シリンダー推力計算機",
+        description:
+          "シリンダー内径、ロッド径、圧力から押し力と引き力をkN・lbfで計算し、伸長時と収縮時の有効面積を比較します。",
+      },
+      ko: {
+        name: "유압 실린더 힘 계산기",
+        description:
+          "실린더 내경, 로드 직경과 압력으로 전진 및 후진 힘과 유효 면적을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Daya Silinder Hidraulik",
+        description:
+          "Kira daya tolak dan tarik daripada diameter dalam silinder, diameter rod dan tekanan serta bandingkan luas berkesan.",
+      },
+      nl: {
+        name: "Hydraulische cilinderkracht berekenen",
+        description:
+          "Bereken duw- en trekkracht van een hydraulische cilinder in kN en lbf uit binnendiameter, stangdiameter en druk. Vergelijk effectieve oppervlakken bij uit- en inschuiven.",
+      },
+      no: {
+        name: "Kraftkalkulator for hydraulikksylinder",
+        description:
+          "Beregn hydraulikksylinderens skyve- og trekkraft i kN og lbf fra innvendig diameter, stempelstangdiameter og trykk. Sammenlign effektive arealer for utgående og inngående slag.",
+      },
+      pl: {
+        name: "Kalkulator siły siłownika hydraulicznego",
+        description:
+          "Oblicz siłę wysuwu i wsuwu siłownika w kN i lbf na podstawie średnicy cylindra, tłoczyska i ciśnienia. Porównaj powierzchnie czynne.",
+      },
+      pt: {
+        name: "Calculadora de força de cilindro hidráulico",
+        description:
+          "Calcule as forças de avanço e retorno em kN e lbf a partir do diâmetro interno, diâmetro da haste e pressão. Compare as áreas efetivas de avanço e retorno.",
+      },
+      ru: {
+        name: "Калькулятор усилия гидроцилиндра",
+        description:
+          "Рассчитайте усилия выдвижения и втягивания гидроцилиндра в кН и lbf по диаметрам цилиндра и штока и давлению. Сравните эффективные площади.",
+      },
+      sv: {
+        name: "Kraftkalkylator för hydraulcylinder",
+        description:
+          "Beräkna hydraulcylinderns tryck- och dragkraft i kN och lbf från innerdiameter, kolvstångsdiameter och tryck. Jämför effektiva areor för utgående och ingående slag.",
+      },
+      th: {
+        name: "เครื่องคำนวณแรงกระบอกไฮดรอลิก",
+        description:
+          "คำนวณแรงดันออกและแรงดึงกลับจากเส้นผ่านศูนย์กลางกระบอก ก้าน และความดัน พร้อมเปรียบเทียบพื้นที่ทำงาน",
+      },
+      tr: {
+        name: "Hidrolik Silindir Kuvveti Hesaplayıcı",
+        description:
+          "Silindir iç çapı, mil çapı ve basınçtan hidrolik silindirin itme ve çekme kuvvetlerini kN ve lbf cinsinden hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính lực xi lanh thủy lực",
+        description:
+          "Tính lực đẩy và kéo của xi lanh từ đường kính trong, đường kính cần và áp suất; so sánh diện tích tác dụng.",
+      },
+      "zh-CN": {
+        name: "液压缸推力与拉力计算器",
+        description:
+          "输入缸径、活塞杆直径和工作压力，计算液压缸伸出时的理论推力和回缩时的理论拉力。对比两侧有效面积，查看千牛（kN）和磅力（lbf）结果。",
+      },
+      "zh-TW": {
+        name: "液壓缸推拉力計算機",
+        description:
+          "依缸徑、活塞桿直徑及壓力計算液壓缸伸出與縮回的理論作用力和有效面積。",
+      },
+    },
+    relatedTools: [
+      "force-calculator",
+      "hydrostatic-pressure-calculator",
+      "pipe-flow-rate-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "hydrostatic-pressure-calculator",
     category: "science",
     icon: "gauge",
@@ -279176,6 +279318,148 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "hwp-text-extractor",
       "hwp-to-image-converter",
       "hwp-to-pdf-converter",
+    ],
+  },
+  "hydraulic-cylinder-force-calculator": {
+    slug: "hydraulic-cylinder-force-calculator",
+    category: "science",
+    icon: "cylinder",
+    tags: [
+      "hydraulic cylinder force",
+      "hydraulic ram",
+      "piston area",
+      "bore diameter",
+      "rod diameter",
+      "extension force",
+      "retraction force",
+      "push pull",
+      "psi",
+      "bar",
+      "kN",
+      "lbf",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قوة الأسطوانة الهيدروليكية",
+        description:
+          "احسب قوتي دفع وسحب الأسطوانة الهيدروليكية بالكيلو نيوتن ورطل القوة من قطر التجويف وقطر القضيب والضغط. قارن المساحات الفعالة للتمدد والتراجع.",
+      },
+      de: {
+        name: "Kraft eines Hydraulikzylinders berechnen",
+        description:
+          "Berechne Druckkraft und Zugkraft eines Hydraulikzylinders in kN und lbf aus Kolben- und Stangendurchmesser sowie Druck. Vergleiche die wirksamen Flächen.",
+      },
+      en: {
+        name: "Hydraulic Cylinder Force Calculator",
+        description:
+          "Calculate hydraulic cylinder push and pull forces in kN and lbf from bore, rod diameter and pressure. Compare effective areas for extension and retraction.",
+      },
+      es: {
+        name: "Calculadora de fuerza de cilindro hidráulico",
+        description:
+          "Calcula las fuerzas de empuje y tiro en kN y lbf a partir del diámetro interior, diámetro del vástago y presión. Compara las áreas efectivas de extensión y retracción.",
+      },
+      fr: {
+        name: "Calcul de la force d’un vérin hydraulique",
+        description:
+          "Calculez les forces de poussée et de traction en kN et lbf selon l’alésage, le diamètre de tige et la pression. Comparez les surfaces utiles du vérin hydraulique.",
+      },
+      he: {
+        name: "מחשבון כוח צילינדר הידראולי",
+        description:
+          "חישוב כוחות הדחיפה והמשיכה של צילינדר הידראולי ב-kN וב-lbf לפי קוטר פנימי, קוטר מוט ולחץ. השוו שטחים פעילים ביציאה ובחזרה.",
+      },
+      hi: {
+        name: "हाइड्रोलिक सिलेंडर बल कैलकुलेटर",
+        description:
+          "बोर, रॉड व्यास और दबाव से हाइड्रोलिक सिलेंडर के धक्का और खींचने के बल kN और lbf में निकालें। विस्तार और वापसी के प्रभावी क्षेत्र की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Gaya Silinder Hidrolik",
+        description:
+          "Hitung gaya dorong dan tarik dari diameter dalam silinder, diameter batang dan tekanan, serta bandingkan luas efektif.",
+      },
+      it: {
+        name: "Calcolatore forza cilindro idraulico",
+        description:
+          "Calcola le forze di spinta e tiro in kN e lbf da diametro interno, diametro dello stelo e pressione. Confronta le aree efficaci in estensione e retrazione.",
+      },
+      ja: {
+        name: "油圧シリンダー推力計算機",
+        description:
+          "シリンダー内径、ロッド径、圧力から押し力と引き力をkN・lbfで計算し、伸長時と収縮時の有効面積を比較します。",
+      },
+      ko: {
+        name: "유압 실린더 힘 계산기",
+        description:
+          "실린더 내경, 로드 직경과 압력으로 전진 및 후진 힘과 유효 면적을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Daya Silinder Hidraulik",
+        description:
+          "Kira daya tolak dan tarik daripada diameter dalam silinder, diameter rod dan tekanan serta bandingkan luas berkesan.",
+      },
+      nl: {
+        name: "Hydraulische cilinderkracht berekenen",
+        description:
+          "Bereken duw- en trekkracht van een hydraulische cilinder in kN en lbf uit binnendiameter, stangdiameter en druk. Vergelijk effectieve oppervlakken bij uit- en inschuiven.",
+      },
+      no: {
+        name: "Kraftkalkulator for hydraulikksylinder",
+        description:
+          "Beregn hydraulikksylinderens skyve- og trekkraft i kN og lbf fra innvendig diameter, stempelstangdiameter og trykk. Sammenlign effektive arealer for utgående og inngående slag.",
+      },
+      pl: {
+        name: "Kalkulator siły siłownika hydraulicznego",
+        description:
+          "Oblicz siłę wysuwu i wsuwu siłownika w kN i lbf na podstawie średnicy cylindra, tłoczyska i ciśnienia. Porównaj powierzchnie czynne.",
+      },
+      pt: {
+        name: "Calculadora de força de cilindro hidráulico",
+        description:
+          "Calcule as forças de avanço e retorno em kN e lbf a partir do diâmetro interno, diâmetro da haste e pressão. Compare as áreas efetivas de avanço e retorno.",
+      },
+      ru: {
+        name: "Калькулятор усилия гидроцилиндра",
+        description:
+          "Рассчитайте усилия выдвижения и втягивания гидроцилиндра в кН и lbf по диаметрам цилиндра и штока и давлению. Сравните эффективные площади.",
+      },
+      sv: {
+        name: "Kraftkalkylator för hydraulcylinder",
+        description:
+          "Beräkna hydraulcylinderns tryck- och dragkraft i kN och lbf från innerdiameter, kolvstångsdiameter och tryck. Jämför effektiva areor för utgående och ingående slag.",
+      },
+      th: {
+        name: "เครื่องคำนวณแรงกระบอกไฮดรอลิก",
+        description:
+          "คำนวณแรงดันออกและแรงดึงกลับจากเส้นผ่านศูนย์กลางกระบอก ก้าน และความดัน พร้อมเปรียบเทียบพื้นที่ทำงาน",
+      },
+      tr: {
+        name: "Hidrolik Silindir Kuvveti Hesaplayıcı",
+        description:
+          "Silindir iç çapı, mil çapı ve basınçtan hidrolik silindirin itme ve çekme kuvvetlerini kN ve lbf cinsinden hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính lực xi lanh thủy lực",
+        description:
+          "Tính lực đẩy và kéo của xi lanh từ đường kính trong, đường kính cần và áp suất; so sánh diện tích tác dụng.",
+      },
+      "zh-CN": {
+        name: "液压缸推力与拉力计算器",
+        description:
+          "输入缸径、活塞杆直径和工作压力，计算液压缸伸出时的理论推力和回缩时的理论拉力。对比两侧有效面积，查看千牛（kN）和磅力（lbf）结果。",
+      },
+      "zh-TW": {
+        name: "液壓缸推拉力計算機",
+        description:
+          "依缸徑、活塞桿直徑及壓力計算液壓缸伸出與縮回的理論作用力和有效面積。",
+      },
+    },
+    relatedTools: [
+      "force-calculator",
+      "hydrostatic-pressure-calculator",
+      "pipe-flow-rate-calculator",
+      "unit-converter",
     ],
   },
   "hydrostatic-pressure-calculator": {

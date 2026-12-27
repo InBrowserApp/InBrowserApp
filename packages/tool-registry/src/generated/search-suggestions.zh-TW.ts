@@ -3014,6 +3014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "液壓缸推拉力計算機",
+    slug: "hydraulic-cylinder-force-calculator",
+  },
+  {
+    category: "science",
     name: "靜水壓力計算器",
     slug: "hydrostatic-pressure-calculator",
   },

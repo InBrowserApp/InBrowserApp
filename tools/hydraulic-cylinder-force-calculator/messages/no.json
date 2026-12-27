@@ -1,0 +1,22 @@
+{
+  "input": "Sylindermål og trykk",
+  "bore": "Sylinderens innvendige diameter",
+  "rod": "Stempelstangens diameter",
+  "pressure": "Manometertrykk",
+  "unit": "Enhet for {field}",
+  "hint": "Bruk sylinderens innvendige diameter, målt på tvers av stempelet.",
+  "positive": "Oppgi et positivt tall med høyst 16 tegn.",
+  "nonnegative": "Oppgi null eller et positivt tall med høyst 16 tegn.",
+  "order": "Stempelstangens diameter må være mindre enn sylinderens innvendige diameter.",
+  "result": "Teoretisk kraft",
+  "push": "Utgående slag (skyvekraft)",
+  "pull": "Inngående slag (trekkraft)",
+  "area": "Effektivt areal",
+  "empty": "Oppgi begge diameterne og trykket.",
+  "note": "Forutsetter ingen friksjon eller returtrykk. Kreftene angir ikke godkjent løftekapasitet.",
+  "example": "Last eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

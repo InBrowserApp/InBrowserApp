@@ -3014,6 +3014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Daya Silinder Hidraulik",
+    slug: "hydraulic-cylinder-force-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Tekanan Hidrostatik",
     slug: "hydrostatic-pressure-calculator",
   },

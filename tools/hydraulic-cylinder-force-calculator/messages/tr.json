@@ -1,0 +1,22 @@
+{
+  "input": "Silindir ölçüleri ve basınç",
+  "bore": "Silindir iç çapı",
+  "rod": "Mil çapı",
+  "pressure": "Gösterge basıncı",
+  "unit": "{field} için birim",
+  "hint": "Piston boyunca ölçülen silindir iç çapını kullanın.",
+  "positive": "En fazla 16 karakterli pozitif sayı girin.",
+  "nonnegative": "En fazla 16 karakterli sıfır veya pozitif sayı girin.",
+  "order": "Mil çapı silindir iç çapından küçük olmalıdır.",
+  "result": "Teorik kuvvet",
+  "push": "İleri hareket (itme)",
+  "pull": "Geri hareket (çekme)",
+  "area": "Etkin alan",
+  "empty": "İki çapı ve basıncı girin.",
+  "note": "Sürtünme veya dönüş basıncı olmadığı varsayılır. Bu kuvvetler anma kaldırma kapasitesi değildir.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

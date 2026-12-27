@@ -609,6 +609,7 @@
     "@tool/hwp-to-image-converter": "workspace:*",
     "@tool/hwp-to-pdf-converter": "workspace:*",
     "@tool/hwp-viewer": "workspace:*",
+    "@tool/hydraulic-cylinder-force-calculator": "workspace:*",
     "@tool/hydrostatic-pressure-calculator": "workspace:*",
     "@tool/iban-validator": "workspace:*",
     "@tool/ical-event-generator": "workspace:*",

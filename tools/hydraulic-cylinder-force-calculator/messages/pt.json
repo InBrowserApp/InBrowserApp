@@ -1,0 +1,22 @@
+{
+  "input": "Dimensões do cilindro e pressão",
+  "bore": "Diâmetro interno",
+  "rod": "Diâmetro da haste",
+  "pressure": "Pressão manométrica",
+  "unit": "Unidade para {field}",
+  "hint": "Use o diâmetro interno do cilindro, medido através do pistão.",
+  "positive": "Informe um número positivo com até 16 caracteres.",
+  "nonnegative": "Informe zero ou um número positivo com até 16 caracteres.",
+  "order": "O diâmetro da haste deve ser menor que o diâmetro interno.",
+  "result": "Força teórica",
+  "push": "Avanço (empuxo)",
+  "pull": "Retorno (tração)",
+  "area": "Área efetiva",
+  "empty": "Informe os dois diâmetros e a pressão.",
+  "note": "Considera ausência de atrito e contrapressão. Essas forças não são capacidades nominais de elevação.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

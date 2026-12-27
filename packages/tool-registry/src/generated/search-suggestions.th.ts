@@ -3014,6 +3014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "เครื่องคำนวณแรงกระบอกไฮดรอลิก",
+    slug: "hydraulic-cylinder-force-calculator",
+  },
+  {
+    category: "science",
     name: "เครื่องคำนวณความดันสถิตของของเหลว",
     slug: "hydrostatic-pressure-calculator",
   },

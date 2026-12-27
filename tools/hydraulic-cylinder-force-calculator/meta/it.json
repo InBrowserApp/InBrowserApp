@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore forza cilindro idraulico",
+  "description": "Calcola le forze di spinta e tiro in kN e lbf da diametro interno, diametro dello stelo e pressione. Confronta le aree efficaci in estensione e retrazione."
+}

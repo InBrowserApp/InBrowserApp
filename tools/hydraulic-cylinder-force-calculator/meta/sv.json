@@ -1,0 +1,4 @@
+{
+  "name": "Kraftkalkylator för hydraulcylinder",
+  "description": "Beräkna hydraulcylinderns tryck- och dragkraft i kN och lbf från innerdiameter, kolvstångsdiameter och tryck. Jämför effektiva areor för utgående och ingående slag."
+}

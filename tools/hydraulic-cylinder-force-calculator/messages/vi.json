@@ -1,0 +1,22 @@
+{
+  "input": "Kích thước xi lanh và áp suất",
+  "bore": "Đường kính trong xi lanh",
+  "rod": "Đường kính cần",
+  "pressure": "Áp suất dư",
+  "unit": "Đơn vị của {field}",
+  "hint": "Dùng đường kính trong của xi lanh đo ngang piston.",
+  "positive": "Nhập số dương tối đa 16 ký tự.",
+  "nonnegative": "Nhập số không âm tối đa 16 ký tự.",
+  "order": "Đường kính cần phải nhỏ hơn đường kính trong.",
+  "result": "Lực lý thuyết",
+  "push": "Duỗi ra (đẩy)",
+  "pull": "Thu vào (kéo)",
+  "area": "Diện tích tác dụng",
+  "empty": "Nhập hai đường kính và áp suất.",
+  "note": "Giả định không có ma sát hoặc áp suất phía hồi. Các lực này không phải tải trọng nâng định mức.",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

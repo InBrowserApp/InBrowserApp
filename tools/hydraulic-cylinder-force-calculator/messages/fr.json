@@ -1,0 +1,22 @@
+{
+  "input": "Dimensions et pression",
+  "bore": "Alésage du vérin",
+  "rod": "Diamètre de la tige",
+  "pressure": "Pression relative",
+  "unit": "Unité de mesure – {field}",
+  "hint": "Utilisez le diamètre intérieur du vérin, qui correspond au diamètre du piston.",
+  "positive": "Saisissez un nombre positif de 16 caractères maximum.",
+  "nonnegative": "Saisissez zéro ou un nombre positif de 16 caractères maximum.",
+  "order": "Le diamètre de la tige doit être inférieur à l’alésage.",
+  "result": "Force théorique",
+  "push": "Sortie de tige (poussée)",
+  "pull": "Rentrée de tige (traction)",
+  "area": "Surface utile",
+  "empty": "Indiquez les deux diamètres et la pression.",
+  "note": "Le calcul néglige les frottements et la contre-pression au retour. Ces forces ne donnent pas la capacité nominale de levage.",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

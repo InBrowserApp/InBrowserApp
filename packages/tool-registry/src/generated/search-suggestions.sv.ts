@@ -3014,6 +3014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kraftkalkylator för hydraulcylinder",
+    slug: "hydraulic-cylinder-force-calculator",
+  },
+  {
+    category: "science",
     name: "Beräkna hydrostatiskt tryck",
     slug: "hydrostatic-pressure-calculator",
   },

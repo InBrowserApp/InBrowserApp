@@ -1,0 +1,22 @@
+{
+  "input": "Dimensi dan tekanan silinder",
+  "bore": "Diameter dalam silinder",
+  "rod": "Diameter rod",
+  "pressure": "Tekanan tolok",
+  "unit": "Unit untuk {field}",
+  "hint": "Gunakan diameter dalam silinder yang diukur merentasi omboh.",
+  "positive": "Masukkan nombor positif sehingga 16 aksara.",
+  "nonnegative": "Masukkan sifar atau nombor positif sehingga 16 aksara.",
+  "order": "Diameter rod mesti lebih kecil daripada diameter dalam.",
+  "result": "Daya teori",
+  "push": "Pemanjangan (tolak)",
+  "pull": "Penarikan balik (tarik)",
+  "area": "Luas berkesan",
+  "empty": "Masukkan kedua-dua diameter dan tekanan.",
+  "note": "Mengandaikan tiada geseran atau tekanan balik. Daya ini bukan kapasiti angkat berkadar.",
+  "example": "Muat contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

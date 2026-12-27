@@ -3014,6 +3014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Hidrolik Silindir Kuvveti Hesaplayıcı",
+    slug: "hydraulic-cylinder-force-calculator",
+  },
+  {
+    category: "science",
     name: "Hidrostatik Basınç Hesaplayıcı",
     slug: "hydrostatic-pressure-calculator",
   },

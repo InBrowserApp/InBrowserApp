@@ -1,0 +1,4 @@
+{
+  "name": "Hydraulic Cylinder Force Calculator",
+  "description": "Calculate hydraulic cylinder push and pull forces in kN and lbf from bore, rod diameter and pressure. Compare effective areas for extension and retraction."
+}

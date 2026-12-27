@@ -3014,6 +3014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator siły siłownika hydraulicznego",
+    slug: "hydraulic-cylinder-force-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator ciśnienia hydrostatycznego",
     slug: "hydrostatic-pressure-calculator",
   },
