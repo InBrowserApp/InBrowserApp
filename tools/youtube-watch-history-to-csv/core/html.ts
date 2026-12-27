@@ -7,6 +7,7 @@ export function readHtml(source: string, append: (entry: Entry) => void) {
   let cell: Entry | undefined
   let depth = 0,
     first = true,
+    channelLine = false,
     text = "",
     link: "title" | "channel" | undefined
   let ignore = false
@@ -18,12 +19,13 @@ export function readHtml(source: string, append: (entry: Entry) => void) {
   function finishLine(entry: Entry) {
     const value = text.trim()
     text = ""
-    if (first) first = !entry.url && !value
-    else if (value) {
+    if (first) first = !entry.url && !entry.title && !value
+    else if (value && !channelLine) {
       // When a channel has no link, the next nonempty line is the time.
-      if (entry.time) entry.channel = entry.time
+      if (entry.time && !entry.channel) entry.channel = entry.time
       entry.time = value
     }
+    channelLine = false
   }
   const tokenizer: Tokenizer = new Tokenizer(
     {},
@@ -70,6 +72,7 @@ export function readHtml(source: string, append: (entry: Entry) => void) {
             cell.url = url
             link = "title"
           } else {
+            channelLine = true
             cell.channelUrl = url
             link = "channel"
           }

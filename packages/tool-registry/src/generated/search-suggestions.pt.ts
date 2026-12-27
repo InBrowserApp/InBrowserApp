@@ -7909,7 +7909,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
-    name: "Histórico do YouTube para CSV",
+    name: "Histórico de exibição do YouTube para CSV",
     slug: "youtube-watch-history-to-csv",
   },
   {

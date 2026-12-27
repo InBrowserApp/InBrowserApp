@@ -103,6 +103,22 @@ test("keeps unlinked channels and times through blank lines and guards hyphen ID
     'Yesterday,Film,Channel,"\'-1234567890",https://youtu.be/-1234567890,\r\n'
   )
 })
+test("keeps channel annotations out of names and timestamps and counts unlinked titles", async () => {
+  const card =
+    '<div class="content-cell"><a href="https://youtu.be/Example0001">Film</a><br><a href="https://youtube.com/@studio">Studio</a> (verified)'
+  const data = await rows(
+    card +
+      "<br>Sunday</div>" +
+      card +
+      '</div><div class="content-cell"><a>Unavailable</a></div>'
+  )
+  expect(data.skipped).toBe(1)
+  expect(data.preview).toEqual([
+    ["Sunday", "Film", "Studio"],
+    ["", "Film", "Studio"],
+  ])
+  expect(await data.file.text()).not.toContain("verified")
+})
 test("bounds the preview and protects every CSV batch from formulas", async () => {
   const title = "a".repeat(510) + "🙂end"
   const data = await rows(

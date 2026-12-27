@@ -68,6 +68,7 @@ export default function YouTubeHistoryToCsv({
     <div className="grid min-w-0 grid-cols-1 gap-4">
       <FileDropPicker
         name={name}
+        compactName
         labels={m}
         buttonRef={button}
         accept=".json,.html,.htm,application/json,text/html"

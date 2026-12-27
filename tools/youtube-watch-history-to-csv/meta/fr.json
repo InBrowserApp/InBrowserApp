@@ -1,4 +1,4 @@
 {
-  "name": "Historique YouTube en CSV",
-  "description": "Convertissez l’historique des vidéos regardées YouTube de Google Takeout en HTML ou JSON en CSV pour Excel. Conservez dates, liens et chaînes dans votre navigateur."
+  "name": "Historique des vidéos regardées sur YouTube en CSV",
+  "description": "Convertissez en CSV pour Excel votre historique de visionnage YouTube au format HTML ou JSON de Google Takeout. Les données restent dans votre navigateur."
 }

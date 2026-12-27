@@ -206356,14 +206356,14 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Convert YouTube watch history from Google Takeout HTML or JSON to CSV for Excel. Keep watch dates, video links and channels in your browser.",
       },
       es: {
-        name: "Historial de YouTube a CSV",
+        name: "Historial de reproducciones de YouTube a CSV",
         description:
           "Convierte el historial de reproducciones de YouTube de Google Takeout en HTML o JSON a CSV para Excel. Conserva fechas, enlaces y canales en tu navegador.",
       },
       fr: {
-        name: "Historique YouTube en CSV",
+        name: "Historique des vidéos regardées sur YouTube en CSV",
         description:
-          "Convertissez l’historique des vidéos regardées YouTube de Google Takeout en HTML ou JSON en CSV pour Excel. Conservez dates, liens et chaînes dans votre navigateur.",
+          "Convertissez en CSV pour Excel votre historique de visionnage YouTube au format HTML ou JSON de Google Takeout. Les données restent dans votre navigateur.",
       },
       he: {
         name: "המרת היסטוריית צפייה ב-YouTube ל-CSV",
@@ -206381,7 +206381,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Konversi histori tontonan YouTube dari HTML atau JSON Google Takeout ke CSV untuk Excel. Simpan tanggal tontonan, tautan video, dan channel di browser.",
       },
       it: {
-        name: "Cronologia YouTube in CSV",
+        name: "Cronologia delle visualizzazioni di YouTube in CSV",
         description:
           "Converti la cronologia delle visualizzazioni YouTube di Google Takeout da HTML o JSON a CSV per Excel. Mantieni date, link e canali nel browser.",
       },
@@ -206416,7 +206416,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Konwertuj historię oglądania YouTube z pliku HTML lub JSON Google Takeout do CSV dla Excela. Zachowaj daty, linki filmów i kanały w przeglądarce.",
       },
       pt: {
-        name: "Histórico do YouTube para CSV",
+        name: "Histórico de exibição do YouTube para CSV",
         description:
           "Converta o histórico de exibição do YouTube do Google Takeout em HTML ou JSON para CSV no Excel. Mantenha datas, links e canais no navegador.",
       },
