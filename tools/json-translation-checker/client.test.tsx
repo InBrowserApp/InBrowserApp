@@ -33,7 +33,9 @@ test("rejects collisions, malformed objects and oversized inputs or expanded pat
   expect(parse("é".repeat(limit)).error).toBe("large")
   expect(parse('{"a":[]}').data).toEqual({a:[]})
   const name="x".repeat(3000)
-  expect(compare({[name]:Array(800).fill("hi")},{[name]:[]})).toBeUndefined()
+  const longPaths = { [name]: Array(800).fill("hi") }
+  expect(compare(longPaths, longPaths)).toEqual([])
+  expect(compare(longPaths, { [name]: [] })).toBeUndefined()
 })
 
 test("filters the example, recovers from invalid input and clears both panels",()=>{

@@ -64,30 +64,32 @@ function tokens(text: string) {
 export function compare(source: Dictionary, target: Dictionary) {
   const rows: Finding[] = []
   let remaining = 2 * limit
+  function add(row: Finding) {
+    remaining -= row.path.length
+    rows.push(row)
+  }
   function walk(a: Dictionary, b: Dictionary, parent: string) {
     for (const key of new Set([...Object.keys(a), ...Object.keys(b)])) {
       const path = parent + "[" + (Array.isArray(a) ? key : JSON.stringify(key)) + "]"
-      remaining -= path.length
-      if (remaining < 0) return
-      if (!Object.hasOwn(a, key)) rows.push({ category: "extra", path })
-      else if (!Object.hasOwn(b, key)) rows.push({ category: "missing", path })
+      if (!Object.hasOwn(a, key)) add({ category: "extra", path })
+      else if (!Object.hasOwn(b, key)) add({ category: "missing", path })
       else {
         const left = a[key]
         const right = b[key]
         if (kind(left) !== kind(right)) {
-          rows.push({category:"type",path,detail:kind(left)+" → "+kind(right)})
+          add({category:"type",path,detail:kind(left)+" → "+kind(right)})
         } else if (typeof left === "string" && typeof right === "string") {
-          if (left.trim() && !right.trim()) rows.push({category:"empty",path})
+          if (left.trim() && !right.trim()) add({category:"empty",path})
           else {
             const from = tokens(left)
             const to = tokens(right)
-            if (from !== to) rows.push({category:"tokens",path,detail:(from || "∅")+" → "+(to || "∅")})
+            if (from !== to) add({category:"tokens",path,detail:(from || "∅")+" → "+(to || "∅")})
           }
         } else if (left && typeof left === "object") {
           walk(left as Dictionary, right as Dictionary, path)
-          if (remaining < 0) return
         }
       }
+      if (remaining < 0) return
     }
   }
   walk(source,target,"$")
