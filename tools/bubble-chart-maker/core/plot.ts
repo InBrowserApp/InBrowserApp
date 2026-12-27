@@ -9,12 +9,16 @@ export function label(value: string) {
     .normalize()
 }
 
-// Use ten-thousandths to distinguish close coordinates even at large offsets.
-function number(value: string, lang: string) {
+function decimal(value: string, lang: string) {
   const raw = value
     .replaceAll("−", "-")
     .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC"))
-  const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
+  return parseDecimalText(raw, lang, { allowGrouping: false })
+}
+
+// Use ten-thousandths to distinguish close coordinates even at large offsets.
+function number(value: string, lang: string) {
+  const parsed = decimal(value, lang)
   if (
     parsed.kind === "valid" &&
     /^[+-]?(?:\d{1,9}(?:\.\d{0,4})?|\.\d{1,4})$/.test(parsed.value)
@@ -31,6 +35,23 @@ export type Point = {
   index: number
 }
 
+// Numeric fields distinguish decimal commas from column separators. Check the
+// first two records so punctuation in a header or a name cannot decide a tie.
+function numericSeparator(text: string, lang: string) {
+  if (/^\uFEFF?sep=/i.test(text)) return undefined
+  for (const line of text.trimStart().split(/[\r\n]+/, 2)) {
+    const delimiter = ["\t", ";", ","].find((s) => {
+      const cells = line.split(s, 3)
+      return (
+        cells.length === 3 &&
+        cells.every((cell) => decimal(cell, lang).kind === "valid")
+      )
+    })
+    if (delimiter) return delimiter
+  }
+  return undefined
+}
+
 export function analyze(text: string, lang: string, names: boolean) {
   const limit = { kind: "limit" } as const
   const empty = { kind: "empty" } as const
@@ -38,13 +59,7 @@ export function analyze(text: string, lang: string, names: boolean) {
   if (!text.trim()) return empty
   const rows: { cells: string[]; row: number }[] = []
   try {
-    // A decimal comma in every numeric field can outnumber the separators.
-    const first = text
-      .trimStart()
-      .split(/[\r\n]/, 1)[0]!
-      .replace(/"[^"]*"/g, "")
-    const separator = ["\t", ";"].find((s) => first.split(s).length >= 3)
-    const csv = parseCsv(text, "", "utf-8", separator)
+    const csv = parseCsv(text, "", "utf-8", numericSeparator(text, lang))
     const offset = csv.format.directive ? 2 : 1
     for (const [i, cells] of csv.rows.entries())
       if (!csv.blankRows?.has(i)) rows.push({ cells, row: i + offset })
@@ -64,8 +79,8 @@ export function analyze(text: string, lang: string, names: boolean) {
         .slice(0, 3)
         .every(
           (s) =>
-            number(s, lang) !== undefined ||
-            /^[-+−]?[.,]?\p{Nd}[\p{Nd}.,]*$/u.test(s)
+            decimal(s, lang).kind === "valid" ||
+            /^[-+−]?[.,]?\p{Nd}[\p{Nd}.,]*(?:[eE][-+−]?\p{Nd}+)?$/u.test(s)
         )
     )
       return { kind: "header" } as const

@@ -153,3 +153,31 @@ test("localizes the example with decimal commas and preserves all three quantiti
     analyze(rows.replaceAll(",", "."), "en", true)
   )
 })
+
+test("keeps punctuation in names and does not discard numeric rows as headings", () => {
+  const data = "1,2,3,A;B;C\n4,5,6,D"
+  expect(analyze(data, "en", false)).toMatchObject({
+    points: [{ name: "A;B;C" }, { name: "D" }],
+  })
+  expect(analyze("1,2,3,A;1;2;3;4", "en", false)).toMatchObject({
+    points: [{ name: "A;1;2;3;4" }],
+  })
+  for (const size of ["3e2", "3.14E-2", "3,14e2", "3.12345", "1000000000"]) {
+    const rows = "1;2;" + size + "\n2;4;8"
+    expect(analyze(rows, "en", true).kind).toBe("header")
+    expect(analyze(rows, "en", false)).toEqual({ kind: "invalid", row: 1 })
+  }
+})
+
+test("distinguishes commas in headers from decimal commas in the first data row", () => {
+  for (const separator of [";", "\t"]) {
+    const raw = "Preis, €;Gewicht, kg;Menge\n1,2;3,4;5".replaceAll(
+      ";",
+      separator
+    )
+    expect(analyze(raw, "de", true)).toMatchObject({
+      headers: ["Preis, €", "Gewicht, kg", "Menge"],
+      points: [{ x: 12000, y: 34000, size: 50000 }],
+    })
+  }
+})
