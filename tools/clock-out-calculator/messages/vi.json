@@ -15,10 +15,11 @@
   "missing": "Nhập giờ vào làm và số giờ mục tiêu.",
   "invalidTarget": "Nhập mục tiêu lớn hơn 0 và không quá 168 giờ.",
   "invalidWorked": "Nhập từ 0 đến 168 giờ hoặc để trống.",
-  "invalidBreak": "Nhập số phút nguyên từ 0 đến 1.439 hoặc để trống.",
+  "invalidBreak": "Nhập số phút nguyên từ 0 đến 1439 hoặc để trống.",
   "clear": "Xóa",
   "example": "Tải ví dụ",
   "copy": "Sao chép kết quả",
   "copied": "Đã sao chép",
-  "failed": "Sao chép thất bại"
+  "failed": "Sao chép thất bại",
+  "invalidHours": "Dùng dạng H:MM với số phút từ 00 đến 59 hoặc nhập số giờ thập phân."
 }

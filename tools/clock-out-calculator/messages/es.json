@@ -20,5 +20,6 @@
   "example": "Cargar ejemplo",
   "copy": "Copiar resultado",
   "copied": "Copiado",
-  "failed": "No se pudo copiar"
+  "failed": "No se pudo copiar",
+  "invalidHours": "Usa H:MM con minutos de 00 a 59 o introduce las horas en formato decimal."
 }

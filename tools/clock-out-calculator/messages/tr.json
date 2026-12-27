@@ -20,5 +20,6 @@
   "example": "Örneği yükle",
   "copy": "Sonucu kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalama başarısız"
+  "failed": "Kopyalama başarısız",
+  "invalidHours": "S:DD biçiminde dakikayı 00 ile 59 arasında yazın veya saati ondalık olarak girin."
 }

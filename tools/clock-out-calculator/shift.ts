@@ -31,15 +31,19 @@ export function duration(n: number) {
 
 export function calculate(input: typeof example, lang: string) {
   const errors: Partial<
-    Record<Field, "invalidTarget" | "invalidWorked" | "invalidBreak">
+    Record<
+      Field,
+      "invalidHours" | "invalidTarget" | "invalidWorked" | "invalidBreak"
+    >
   > = {}
   const target = minutes(input.target, lang)
   const worked = minutes(input.worked, lang)
   const pause = minutes(input.pause, lang, true)
-  if (input.target.trim() && (!target || target.lte(0) || target.gt(168 * 60)))
+  if (!target) errors.target = "invalidHours"
+  else if (input.target.trim() && (target.lte(0) || target.gt(168 * 60)))
     errors.target = "invalidTarget"
-  if (!worked || worked.lt(0) || worked.gt(168 * 60))
-    errors.worked = "invalidWorked"
+  if (!worked) errors.worked = "invalidHours"
+  else if (worked.lt(0) || worked.gt(168 * 60)) errors.worked = "invalidWorked"
   if (!pause || !pause.isInteger() || pause.lt(0) || pause.gte(1440))
     errors.pause = "invalidBreak"
   if (Object.keys(errors).length) return { errors }

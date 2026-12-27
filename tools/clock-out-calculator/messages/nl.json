@@ -20,5 +20,6 @@
   "example": "Voorbeeld laden",
   "copy": "Resultaat kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "invalidHours": "Gebruik U:MM met minuten van 00 tot en met 59 of voer decimale uren in."
 }

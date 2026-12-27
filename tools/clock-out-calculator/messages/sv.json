@@ -20,5 +20,6 @@
   "example": "Ladda exempel",
   "copy": "Kopiera resultat",
   "copied": "Kopierat",
-  "failed": "Kopieringen misslyckades"
+  "failed": "Kopieringen misslyckades",
+  "invalidHours": "Använd T:MM med minuter från 00 till 59 eller ange timmar i decimalform."
 }

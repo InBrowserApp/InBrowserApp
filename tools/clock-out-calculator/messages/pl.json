@@ -20,5 +20,6 @@
   "example": "Wczytaj przykład",
   "copy": "Kopiuj wynik",
   "copied": "Skopiowano",
-  "failed": "Nie udało się skopiować"
+  "failed": "Nie udało się skopiować",
+  "invalidHours": "Użyj formatu G:MM z minutami od 00 do 59 lub wpisz godziny w postaci dziesiętnej."
 }

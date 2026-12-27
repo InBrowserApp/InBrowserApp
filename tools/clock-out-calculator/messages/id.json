@@ -15,10 +15,11 @@
   "missing": "Masukkan jam masuk dan target jam kerja.",
   "invalidTarget": "Masukkan target lebih dari 0 hingga 168 jam.",
   "invalidWorked": "Masukkan 0 hingga 168 jam atau kosongkan.",
-  "invalidBreak": "Masukkan menit bulat dari 0 hingga 1.439 atau kosongkan.",
+  "invalidBreak": "Masukkan menit bulat dari 0 hingga 1439 atau kosongkan.",
   "clear": "Hapus",
   "example": "Muat contoh",
   "copy": "Salin hasil",
   "copied": "Tersalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "invalidHours": "Gunakan H:MM dengan menit dari 00 hingga 59 atau masukkan jam desimal."
 }

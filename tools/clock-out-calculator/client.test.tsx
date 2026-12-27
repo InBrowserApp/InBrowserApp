@@ -46,9 +46,15 @@ test("uses exact minutes until the final ceiling, including overnight", () => {
 test("recognizes native digits and rejects invalid input", () => {
   for (const target of ["７：３０", "٧:٣٠", "۷:۳۰", "७:३०", "๗:๓๐"])
     expect(plan({ target }).remaining).toBe(450)
-  for (const target of ["0", "-1", "168:01", "1:60", "1e1", "9".repeat(25)])
+  for (const target of ["0", "-1", "168:01"])
     expect(plan({ target }).errors.target).toBe("invalidTarget")
-  for (const worked of ["x", "-0.1", "169"])
+  for (const value of ["34:60", "1:2", "1e1", "9".repeat(25)]) {
+    expect(plan({ target: value, worked: value }).errors).toEqual({
+      target: "invalidHours",
+      worked: "invalidHours",
+    })
+  }
+  for (const worked of ["-0.1", "169"])
     expect(plan({ worked }).errors.worked).toBe("invalidWorked")
   for (const pause of ["0:20", "1.2", "-1", "1440"])
     expect(plan({ pause }).errors.pause).toBe("invalidBreak")

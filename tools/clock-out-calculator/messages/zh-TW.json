@@ -15,10 +15,11 @@
   "missing": "請輸入上班打卡時間與目標工作時數。",
   "invalidTarget": "請輸入大於 0 且不超過 168 小時的目標。",
   "invalidWorked": "請輸入 0 至 168 小時，或留空。",
-  "invalidBreak": "請輸入 0 至 1,439 的整數分鐘，或留空。",
+  "invalidBreak": "請輸入 0 至 1439 的整數分鐘，或留空。",
   "clear": "清除",
   "example": "載入範例",
   "copy": "複製結果",
   "copied": "已複製",
-  "failed": "複製失敗"
+  "failed": "複製失敗",
+  "invalidHours": "請輸入「小時:分鐘」（分鐘為 00 至 59），或以小數表示時數。"
 }

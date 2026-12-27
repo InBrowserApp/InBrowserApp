@@ -15,10 +15,11 @@
   "missing": "Masukkan waktu masuk dan sasaran jam bekerja.",
   "invalidTarget": "Masukkan sasaran lebih daripada 0 hingga 168 jam.",
   "invalidWorked": "Masukkan 0 hingga 168 jam atau biarkan kosong.",
-  "invalidBreak": "Masukkan minit bulat dari 0 hingga 1,439 atau biarkan kosong.",
+  "invalidBreak": "Masukkan minit bulat dari 0 hingga 1439 atau biarkan kosong.",
   "clear": "Kosongkan",
   "example": "Muat contoh",
   "copy": "Salin hasil",
   "copied": "Disalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "invalidHours": "Gunakan H:MM dengan minit dari 00 hingga 59 atau masukkan jam perpuluhan."
 }

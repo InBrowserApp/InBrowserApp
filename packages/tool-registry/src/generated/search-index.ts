@@ -33126,7 +33126,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       "zh-CN": {
         name: "下班时间计算器",
         description:
-          "计算工作 8 小时或每周 40 小时的下班时间，支持未带薪休息、已工作时长和跨夜班次。",
+          "计算工作 8 小时或每周 40 小时的下班时间，支持无薪休息、已工作时长和跨夜班次。",
       },
       "zh-TW": {
         name: "下班時間計算機",

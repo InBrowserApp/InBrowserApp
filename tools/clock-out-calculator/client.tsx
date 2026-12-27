@@ -38,7 +38,7 @@ export default function ClockOutCalculator({
         </Label>
         <Input
           id={id + k}
-          className="h-11 min-w-0 tabular-nums md:text-base"
+          className="h-11 min-w-0 tabular-nums md:text-base dark:[color-scheme:dark]"
           dir="ltr"
           type={k === "start" ? "time" : "text"}
           inputMode={k === "pause" ? "numeric" : undefined}
@@ -93,6 +93,7 @@ export default function ClockOutCalculator({
         <div className={row}>
           <h2 className="font-medium">{m.end}</h2>
           <ToolCopyButton
+            disabled={!ready}
             key={copy}
             className={action}
             value={copy}

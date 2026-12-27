@@ -20,5 +20,6 @@
   "example": "Last inn eksempel",
   "copy": "Kopier resultat",
   "copied": "Kopiert",
-  "failed": "Kopiering mislyktes"
+  "failed": "Kopiering mislyktes",
+  "invalidHours": "Bruk T:MM med minutter fra 00 til 59, eller oppgi timer i desimalform."
 }
