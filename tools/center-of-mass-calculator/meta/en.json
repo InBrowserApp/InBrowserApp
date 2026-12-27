@@ -1,0 +1,4 @@
+{
+  "name": "Center of Mass Calculator",
+  "description": "Find the center of mass and total mass of a system in 1D, 2D or 3D. Paste masses and coordinates from a spreadsheet and see the balance point on a plot."
+}

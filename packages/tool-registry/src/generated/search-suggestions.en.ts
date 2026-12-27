@@ -1018,6 +1018,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cctv-storage-calculator",
   },
   {
+    category: "science",
+    name: "Center of Mass Calculator",
+    slug: "center-of-mass-calculator",
+  },
+  {
     category: "network",
     name: "X.509 Certificate & Public Key Parser",
     slug: "certificate-public-key-parser",

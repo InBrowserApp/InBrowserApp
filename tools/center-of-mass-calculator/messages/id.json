@@ -1,0 +1,17 @@
+{
+  "input": "Massa dan koordinat",
+  "hint": "Satu titik per baris. Masukkan massa, lalu x, dan jika perlu y dan z. Pisahkan angka dengan spasi atau tab. Gunakan satuan yang konsisten.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "center": "Pusat massa",
+  "points": "Titik",
+  "total": "Massa total",
+  "invalid": "Periksa baris {line}. Masukkan massa dan satu hingga tiga koordinat, dengan jumlah kolom yang sama di setiap baris.",
+  "positive": "Massa pada baris {line} harus lebih besar dari nol.",
+  "large": "Gunakan maksimal 1000 titik dan 100000 karakter.",
+  "legend": "Lingkaran menandai titik. Tanda silang menandai pusat massa.",
+  "projection": "Tampak atas bidang xy",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

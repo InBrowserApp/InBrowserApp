@@ -1,0 +1,17 @@
+{
+  "input": "Khối lượng và tọa độ",
+  "hint": "Mỗi dòng một điểm. Nhập khối lượng rồi đến x, có thể thêm y và z. Ngăn cách các số bằng dấu cách hoặc tab. Dùng đơn vị thống nhất.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "center": "Khối tâm",
+  "points": "Điểm",
+  "total": "Tổng khối lượng",
+  "invalid": "Kiểm tra dòng {line}. Nhập một khối lượng và từ một đến ba tọa độ, với cùng số cột trên mỗi dòng.",
+  "positive": "Khối lượng ở dòng {line} phải lớn hơn không.",
+  "large": "Dùng tối đa 1000 điểm và 100000 ký tự.",
+  "legend": "Vòng tròn đánh dấu các điểm. Dấu chữ thập đánh dấu khối tâm.",
+  "projection": "Nhìn từ trên xuống mặt phẳng xy",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

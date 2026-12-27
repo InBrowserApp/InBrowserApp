@@ -18678,6 +18678,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "center-of-mass-calculator",
+    language: "ar",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "de",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "en",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "es",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "fr",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "he",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "hi",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "id",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "it",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "ja",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "ko",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "ms",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "nl",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "no",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "pl",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "pt",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "ru",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "sv",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "th",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "tr",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "vi",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "center-of-mass-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "certificate-public-key-parser",
     language: "ar",
   },

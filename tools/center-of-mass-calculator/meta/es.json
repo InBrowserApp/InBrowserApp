@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora del centro de masas",
+  "description": "Calcula el centro de masas y la masa total de un sistema en 1D, 2D o 3D. Pega masas y coordenadas de una hoja de cálculo y consulta el punto de equilibrio en una gráfica."
+}
