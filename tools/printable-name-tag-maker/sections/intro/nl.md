@@ -10,4 +10,4 @@ Meet het papieren kaartje dat in de houder past. Op een A4-vel passen acht kaart
 
 Kies in het afdrukvenster het juiste papierformaat, stel de schaal in op 100%, verwijder marges en schakel kop- en voetteksten uit. Druk een proefvel op gewoon papier af en meet een kaartje voordat je de batch afdrukt. Knip langs de lijnen en schuif elk vlak kaartje in de houder.
 
-Gebruik de [presentielijstmaker](/tools/sign-in-sheet-generator/) om aankomsten bij te houden of de [tafelkaartjesmaker](/tools/place-card-maker/) voor gevouwen kaartjes die op tafel blijven staan. De deelnemerslijst blijft in dit tabblad en wordt gewist bij het opnieuw laden.
+Gebruik de [presentielijstmaker](/nl/tools/sign-in-sheet-generator/) om aankomsten bij te houden of de [tafelkaartjesmaker](/nl/tools/place-card-maker/) voor gevouwen kaartjes die op tafel blijven staan. De deelnemerslijst blijft in dit tabblad en wordt gewist bij het opnieuw laden.

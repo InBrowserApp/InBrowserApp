@@ -10,4 +10,4 @@ Mål papirinnlegget som passer i holderen. Et A4-ark har plass til åtte skilt p
 
 Velg riktig papirstørrelse i utskriftsdialogen, sett skaleringen til 100 %, fjern margene og slå av topptekst og bunntekst. Skriv ut et prøveark på vanlig papir og mål et skilt før du skriver ut hele omgangen. Klipp langs linjene og skyv hvert flate innlegg inn i holderen.
 
-Bruk [verktøyet for oppmøtelister](/tools/sign-in-sheet-generator/) til å registrere ankomster eller [verktøyet for bordkort](/tools/place-card-maker/) til brettede kort som står på bordet. Deltakerlisten blir i denne fanen og tømmes når siden lastes inn på nytt.
+Bruk [verktøyet for oppmøtelister](/no/tools/sign-in-sheet-generator/) til å registrere ankomster eller [verktøyet for bordkort](/no/tools/place-card-maker/) til brettede kort som står på bordet. Deltakerlisten blir i denne fanen og tømmes når siden lastes inn på nytt.

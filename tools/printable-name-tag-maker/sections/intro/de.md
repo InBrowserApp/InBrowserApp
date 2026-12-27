@@ -10,4 +10,4 @@ Miss die Papiereinlage, die in die Hülle passt. Auf ein A4-Blatt passen acht Sc
 
 Wähle im Druckdialog das passende Papierformat, stelle die Skalierung auf 100 %, entferne die Ränder und schalte Kopf- und Fußzeilen aus. Drucke ein Testblatt auf Normalpapier und miss ein Schild, bevor du alle druckst. Schneide entlang der Linien und schiebe jede flache Einlage in ihre Hülle.
 
-Mit dem [Anwesenheitslisten-Generator](/tools/sign-in-sheet-generator/) erfasst du Ankünfte und mit dem [Tischkarten-Generator](/tools/place-card-maker/) erstellst du gefaltete Tischkarten. Die Teilnahmeliste bleibt in diesem Tab und wird beim Neuladen gelöscht.
+Mit dem [Anwesenheitslisten-Generator](/de/tools/sign-in-sheet-generator/) erfasst du Ankünfte und mit dem [Tischkarten-Generator](/de/tools/place-card-maker/) erstellst du gefaltete Tischkarten. Die Teilnahmeliste bleibt in diesem Tab und wird beim Neuladen gelöscht.

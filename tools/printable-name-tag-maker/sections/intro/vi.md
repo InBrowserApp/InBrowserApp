@@ -10,4 +10,4 @@ Bạn cũng có thể nhập mỗi người trên một dòng. Ví dụ `Maya Ch
 
 Chọn đúng khổ giấy trong hộp thoại in, đặt tỷ lệ 100%, bỏ lề và tắt đầu trang cùng chân trang. In thử một tờ giấy thường và đo thẻ trước khi in toàn bộ. Cắt theo đường kẻ và đưa thẻ phẳng vào bao.
 
-Dùng [công cụ tạo bảng điểm danh](/tools/sign-in-sheet-generator/) để theo dõi người đến hoặc [công cụ làm thẻ xếp chỗ](/tools/place-card-maker/) để tạo thẻ gấp đứng trên bàn. Danh sách người tham dự được giữ trong thẻ trình duyệt này và bị xóa khi tải lại.
+Dùng [công cụ tạo bảng điểm danh](/vi/tools/sign-in-sheet-generator/) để theo dõi người đến hoặc [công cụ làm thẻ xếp chỗ](/vi/tools/place-card-maker/) để tạo thẻ gấp đứng trên bàn. Danh sách người tham dự được giữ trong thẻ trình duyệt này và bị xóa khi tải lại.

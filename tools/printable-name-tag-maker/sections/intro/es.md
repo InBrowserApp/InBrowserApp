@@ -10,4 +10,4 @@ Mide la tarjeta de papel que cabe en el portacredencial. Una hoja A4 admite ocho
 
 En el diálogo de impresión, elige el tamaño de papel correspondiente, ajusta la escala al 100 %, elimina los márgenes y desactiva los encabezados y pies de página. Imprime una hoja de prueba en papel normal y mide una identificación antes de imprimir el lote. Recorta por las líneas y desliza cada tarjeta plana en su portacredencial.
 
-Usa el [generador de hojas de asistencia](/tools/sign-in-sheet-generator/) para registrar las llegadas o el [creador de tarjetas de mesa](/tools/place-card-maker/) para obtener tarjetas plegadas que se sostienen sobre la mesa. La lista permanece en esta pestaña y se borra al recargarla.
+Usa el [generador de hojas de asistencia](/es/tools/sign-in-sheet-generator/) para registrar las llegadas o el [creador de tarjetas de mesa](/es/tools/place-card-maker/) para obtener tarjetas plegadas que se sostienen sobre la mesa. La lista permanece en esta pestaña y se borra al recargarla.

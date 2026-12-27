@@ -10,4 +10,4 @@ Mesurez la fiche en papier qui entre dans le porte-badge. Une feuille A4 contien
 
 Dans la boîte de dialogue d’impression, choisissez le bon format de papier, réglez l’échelle à 100 %, supprimez les marges et désactivez les en-têtes et pieds de page. Imprimez une feuille d’essai sur papier ordinaire et mesurez un badge avant d’imprimer le lot. Découpez le long des lignes et glissez chaque fiche à plat dans son porte-badge.
 
-Utilisez le [générateur de feuilles de présence](/tools/sign-in-sheet-generator/) pour suivre les arrivées ou le [créateur de marque-places](/tools/place-card-maker/) pour créer des cartes pliées à poser sur une table. La liste reste dans cet onglet et s’efface au rechargement.
+Utilisez le [générateur de feuilles de présence](/fr/tools/sign-in-sheet-generator/) pour suivre les arrivées ou le [créateur de marque-places](/fr/tools/place-card-maker/) pour créer des cartes pliées à poser sur une table. La liste reste dans cet onglet et s’efface au rechargement.

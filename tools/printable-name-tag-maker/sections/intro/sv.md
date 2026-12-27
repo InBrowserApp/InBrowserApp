@@ -10,4 +10,4 @@ Mät pappersinlägget som passar i hållaren. Ett A4-ark rymmer åtta skyltar p�
 
 Välj rätt pappersstorlek i utskriftsdialogen, ställ in skalan på 100 %, ta bort marginalerna och stäng av sidhuvud och sidfot. Skriv ut ett provark på vanligt papper och mät en skylt innan du skriver ut hela omgången. Klipp längs linjerna och skjut in varje plant inlägg i hållaren.
 
-Använd [verktyget för närvarolistor](/tools/sign-in-sheet-generator/) för att registrera ankomster eller [verktyget för placeringskort](/tools/place-card-maker/) för vikta kort som står på bordet. Deltagarlistan stannar i den här fliken och rensas när sidan laddas om.
+Använd [verktyget för närvarolistor](/sv/tools/sign-in-sheet-generator/) för att registrera ankomster eller [verktyget för placeringskort](/sv/tools/place-card-maker/) för vikta kort som står på bordet. Deltagarlistan stannar i den här fliken och rensas när sidan laddas om.

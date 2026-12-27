@@ -26,7 +26,7 @@ export default function PrintableNameTagMaker({
   const [ready, setReady] = useState(false)
   const id = useId()
   useEffect(() => setReady(true), [])
-  const event = title.trim()
+  const event = title.trim().replace(/\t+/g, " ")
   const result = useMemo(
     () => (ready ? readTags(text, event) : undefined),
     [ready, text, event]
@@ -39,6 +39,20 @@ export default function PrintableNameTagMaker({
   const error =
     result?.error && m[result.error].replace("{line}", String(result.line))
   const eventError = result?.error === "eventLong"
+
+  const alert = error && (
+    <p id={id + "-error"} role="alert" className="text-destructive">
+      {error}
+    </p>
+  )
+
+  function edit(value: string) {
+    setText(value)
+    if (!value.trim()) {
+      setPage(0)
+      setExtra(0)
+    }
+  }
 
   function sheet(i: number) {
     return (
@@ -99,16 +113,14 @@ export default function PrintableNameTagMaker({
           aria-invalid={eventError}
           aria-describedby={eventError ? id + "-error" : undefined}
         />
+        {eventError && alert}
         <div className="flex items-center justify-between gap-2">
           <label htmlFor={id}>{m.list}</label>
           <Button
             variant="outline"
             type="button"
             className={action}
-            onClick={() => {
-              setText(text ? "" : m.sample)
-              setPage(0)
-            }}
+            onClick={() => edit(text ? "" : m.sample)}
           >
             {text ? m.clear : m.example}
           </Button>
@@ -116,21 +128,17 @@ export default function PrintableNameTagMaker({
         <Textarea
           id={id}
           value={text}
-          onChange={(e) => setText(e.target.value)}
+          onChange={(e) => edit(e.target.value)}
           dir="auto"
           spellCheck={false}
           placeholder={m.sample}
           className="field-sizing-fixed min-h-36 resize-y text-base font-normal [unicode-bidi:plaintext] md:min-h-52 md:text-base"
           aria-invalid={!!error && !eventError}
           aria-describedby={
-            error ? id + "-error " + id + "-hint" : id + "-hint"
+            error && !eventError ? id + "-error " + id + "-hint" : id + "-hint"
           }
         />
-        {error && (
-          <p id={id + "-error"} role="alert" className="text-destructive">
-            {error}
-          </p>
-        )}
+        {!eventError && alert}
         <p id={id + "-hint"} className="font-normal text-muted-foreground">
           {m.hint}
         </p>

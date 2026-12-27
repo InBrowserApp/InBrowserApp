@@ -23,6 +23,7 @@ export function readTags(text: string, event: string) {
   const ctx = document.createElement("canvas").getContext("2d")!
   // Reserve both side margins and room for font rounding at print resolution.
   function size(value: string, max: number, bold = true) {
+    if (!value) return max
     ctx.font = (bold ? "bold " : "") + "100px Arial, sans-serif"
     return Math.min(max, 8200 / ctx.measureText(value).width)
   }

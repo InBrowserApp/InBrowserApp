@@ -10,4 +10,4 @@ Ukur sisipan kertas yang muat dalam pemegang. Satu helaian A4 memuatkan lapan ta
 
 Pilih saiz kertas yang sepadan dalam dialog cetakan, tetapkan skala kepada 100%, buang jidar dan matikan pengepala serta pengaki. Cetak satu helaian ujian pada kertas biasa dan ukur tanda nama sebelum mencetak semua helaian. Potong sepanjang garisan dan masukkan setiap sisipan rata ke dalam pemegangnya.
 
-Gunakan [penjana senarai kehadiran](/tools/sign-in-sheet-generator/) untuk menjejak ketibaan atau [pembuat kad tempat duduk](/tools/place-card-maker/) untuk kad berlipat yang berdiri di atas meja. Senarai peserta kekal dalam tab ini dan dikosongkan apabila halaman dimuat semula.
+Gunakan [penjana senarai kehadiran](/ms/tools/sign-in-sheet-generator/) untuk menjejak ketibaan atau [pembuat kad tempat duduk](/ms/tools/place-card-maker/) untuk kad berlipat yang berdiri di atas meja. Senarai peserta kekal dalam tab ini dan dikosongkan apabila halaman dimuat semula.

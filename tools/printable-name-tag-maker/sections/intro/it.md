@@ -10,4 +10,4 @@ Misura l’inserto di carta che entra nel portabadge. Un foglio A4 contiene otto
 
 Nella finestra di stampa scegli il formato di carta corrispondente, imposta la scala al 100%, elimina i margini e disattiva intestazioni e piè di pagina. Stampa un foglio di prova su carta comune e misura un badge prima di stampare il gruppo. Taglia lungo le linee e inserisci ogni cartoncino piatto nel portabadge.
 
-Usa il [generatore di fogli firme](/tools/sign-in-sheet-generator/) per registrare gli arrivi o il [creatore di segnaposto](/tools/place-card-maker/) per ottenere cartoncini piegati da appoggiare sul tavolo. L’elenco rimane in questa scheda e si cancella quando la ricarichi.
+Usa il [generatore di fogli firme](/it/tools/sign-in-sheet-generator/) per registrare gli arrivi o il [creatore di segnaposto](/it/tools/place-card-maker/) per ottenere cartoncini piegati da appoggiare sul tavolo. L’elenco rimane in questa scheda e si cancella quando la ricarichi.

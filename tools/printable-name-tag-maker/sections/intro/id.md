@@ -10,4 +10,4 @@ Ukur kertas yang muat di dalam tempat tanda nama. Satu lembar A4 memuat delapan 
 
 Samakan ukuran kertas pada dialog cetak, atur skala ke 100%, hapus margin, dan matikan kepala serta kaki halaman. Cetak satu lembar percobaan pada kertas biasa dan ukur tanda sebelum mencetak semuanya. Potong mengikuti garis dan masukkan kertas tanpa melipatnya ke dalam tempat tanda nama.
 
-Gunakan [pembuat daftar hadir](/tools/sign-in-sheet-generator/) untuk mencatat kedatangan atau [pembuat kartu nama meja](/tools/place-card-maker/) untuk kartu lipat yang berdiri di atas meja. Daftar peserta tersimpan di tab ini dan terhapus saat halaman dimuat ulang.
+Gunakan [pembuat daftar hadir](/id/tools/sign-in-sheet-generator/) untuk mencatat kedatangan atau [pembuat kartu nama meja](/id/tools/place-card-maker/) untuk kartu lipat yang berdiri di atas meja. Daftar peserta tersimpan di tab ini dan terhapus saat halaman dimuat ulang.

@@ -59,7 +59,7 @@ test("prints all sheets separately from the current preview and allows blank ins
     fireEvent.change(screen.getByLabelText(label), { target: { value } })
   const preview = () => container.querySelector(".nt-sheet")!
   expect(sheets()[0]?.children).toHaveLength(8)
-  change(m.event, "Open Day")
+  change(m.event, "Open\t\tDay")
   click(m.example)
   expect(preview().textContent).toContain("Maya Chen")
   change(m.list, "Pat\n".repeat(6) + "Alex")
@@ -81,3 +81,27 @@ test("prints all sheets separately from the current preview and allows blank ins
   change(m.event, "W".repeat(60))
   expect(screen.getByRole("alert").textContent).toBe(m.eventLong)
 })
+
+test.each(["clear", "delete"])(
+  "resets pagination and blank tags after %s",
+  (method) => {
+    render(<Maker messages={m} />)
+    const list = screen.getByLabelText(m.list)
+    const paste = () =>
+      fireEvent.change(list, { target: { value: "Lee\n".repeat(9) } })
+    paste()
+    fireEvent.change(screen.getByLabelText(m.blanks), {
+      target: { value: "3" },
+    })
+    fireEvent.click(screen.getByRole("button", { name: m.next }))
+    if (method === "clear")
+      fireEvent.click(screen.getByRole("button", { name: m.clear }))
+    else fireEvent.change(list, { target: { value: "" } })
+    paste()
+    expect(screen.getByLabelText(m.blanks)).toHaveProperty("value", "0")
+    expect(screen.getByRole("button", { name: m.previous })).toHaveProperty(
+      "disabled",
+      true
+    )
+  }
+)

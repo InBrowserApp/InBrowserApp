@@ -10,4 +10,4 @@ Meça o cartão de papel que cabe no porta-crachá. Uma folha A4 comporta oito c
 
 Na janela de impressão, escolha o tamanho de papel correspondente, ajuste a escala para 100%, remova as margens e desative cabeçalhos e rodapés. Imprima uma folha de teste em papel comum e meça um crachá antes de imprimir o lote. Recorte pelas linhas e deslize cada cartão plano no porta-crachá.
 
-Use o [gerador de lista de presença](/tools/sign-in-sheet-generator/) para registrar as chegadas ou o [criador de cartões de mesa](/tools/place-card-maker/) para criar cartões dobrados que ficam em pé sobre a mesa. A lista permanece nesta aba e é apagada ao recarregar a página.
+Use o [gerador de lista de presença](/pt/tools/sign-in-sheet-generator/) para registrar as chegadas ou o [criador de cartões de mesa](/pt/tools/place-card-maker/) para criar cartões dobrados que ficam em pé sobre a mesa. A lista permanece nesta aba e é apagada ao recarregar a página.

@@ -10,4 +10,4 @@ Kılıfa sığan kağıt eki ölçün. Bir A4 sayfasına 90 × 60 mm boyutunda s
 
 Yazdırma penceresinde uygun kağıt boyutunu seçin, ölçeği %100 yapın, kenar boşluklarını kaldırın ve üst ve alt bilgileri kapatın. Tümünü yazdırmadan önce düz kağıda bir deneme sayfası yazdırın ve bir isimliği ölçün. Çizgiler boyunca kesin ve her düz eki kılıfına yerleştirin.
 
-Gelenleri takip etmek için [katılım çizelgesi oluşturucuyu](/tools/sign-in-sheet-generator/), masada duran katlanmış kartlar için [masa kartı oluşturucuyu](/tools/place-card-maker/) kullanın. Katılımcı listesi bu sekmede kalır ve sayfa yenilendiğinde silinir.
+Gelenleri takip etmek için [katılım çizelgesi oluşturucuyu](/tr/tools/sign-in-sheet-generator/), masada duran katlanmış kartlar için [masa kartı oluşturucuyu](/tr/tools/place-card-maker/) kullanın. Katılımcı listesi bu sekmede kalır ve sayfa yenilendiğinde silinir.

@@ -10,4 +10,4 @@ Zmierz papierową wkładkę pasującą do etui. Na arkuszu A4 mieści się osiem
 
 W oknie drukowania wybierz odpowiedni rozmiar papieru, ustaw skalę 100%, usuń marginesy i wyłącz nagłówki oraz stopki. Wydrukuj próbny arkusz na zwykłym papierze i zmierz identyfikator przed wydrukowaniem całej partii. Wytnij wzdłuż linii i wsuń każdą płaską wkładkę do etui.
 
-Użyj [generatora listy obecności](/tools/sign-in-sheet-generator/), aby śledzić przybycie uczestników, lub [kreatora winietek](/tools/place-card-maker/), aby utworzyć składane kartki stojące na stole. Lista uczestników pozostaje w tej karcie i znika po jej odświeżeniu.
+Użyj [generatora listy obecności](/pl/tools/sign-in-sheet-generator/), aby śledzić przybycie uczestników, lub [kreatora winietek](/pl/tools/place-card-maker/), aby utworzyć składane kartki stojące na stole. Lista uczestników pozostaje w tej karcie i znika po jej odświeżeniu.
