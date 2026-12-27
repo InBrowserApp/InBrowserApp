@@ -4948,6 +4948,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "picture-frame-mat-calculator",
   },
   {
+    category: "math",
+    name: "Tablo aralığı hesaplama",
+    slug: "picture-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Pasta Grafiği Oluşturucu",
     slug: "pie-chart-maker",

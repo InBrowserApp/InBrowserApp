@@ -128771,6 +128771,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "picture-spacing-calculator",
+    category: "math",
+    icon: "image",
+    tags: [
+      "picture spacing calculator",
+      "picture hanging calculator",
+      "gallery wall",
+      "hang pictures evenly",
+      "frame spacing",
+      "wall art",
+      "center marks",
+      "picture frames",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المسافات بين اللوحات",
+        description:
+          "وزّع اللوحات بالتساوي على الحائط أو وسّط المجموعة بمسافة ثابتة بين الإطارات. عاين ترتيب الإطارات المختلفة المقاسات واعرف مواضع مراكزها وحوافها بدءًا من اليسار.",
+      },
+      de: {
+        name: "Abstand zwischen Bildern berechnen",
+        description:
+          "Hänge Bilder gleichmäßig auf oder zentriere eine Bildergruppe mit festem Abstand. Sieh in der Vorschau, wo die Kanten und Mitten der Rahmen von links aus liegen.",
+      },
+      en: {
+        name: "Picture Spacing Calculator",
+        description:
+          "Space pictures evenly on a wall or center a group with a fixed gap. Preview mixed frame sizes and get center and edge measurements from the left.",
+      },
+      es: {
+        name: "Calculadora de distancia entre cuadros",
+        description:
+          "Distribuye los cuadros a distancias iguales o centra el conjunto con una separación fija. Visualiza marcos de distintos tamaños y mide bordes y centros desde la izquierda.",
+      },
+      fr: {
+        name: "Calcul de l’espacement entre cadres",
+        description:
+          "Répartissez les cadres sur un mur ou centrez-les avec un écart fixe. Visualisez les différents formats et repérez les bords et les centres depuis la gauche.",
+      },
+      he: {
+        name: "מחשבון מרווחים בין תמונות",
+        description:
+          "פזרו תמונות במרווחים שווים על הקיר או מרכזו קבוצה עם מרווח לבחירתכם. צפו בסידור מסגרות בגדלים שונים וקבלו מידות למרכז ולקצוות של כל מסגרת משמאל.",
+      },
+      hi: {
+        name: "तस्वीरों के बीच दूरी का कैलकुलेटर",
+        description:
+          "दीवार पर तस्वीरें बराबर दूरी पर लगाएँ या तय अंतर रखकर पूरे समूह को बीच में रखें। अलग-अलग चौड़ाई के फ्रेम का लेआउट और बाएँ सिरे से उनके केंद्र और किनारों की दूरी देखें।",
+      },
+      id: {
+        name: "Kalkulator Jarak Bingkai Foto",
+        description:
+          "Atur jarak bingkai di dinding secara merata atau tentukan jarak tetap agar susunan berada di tengah. Lihat pratinjau berbagai ukuran bingkai dan posisi tepi serta titik tengah dari kiri.",
+      },
+      it: {
+        name: "Calcolo della distanza tra quadri",
+        description:
+          "Disponi i quadri a distanze uguali o centra il gruppo con uno spazio fisso. Visualizza cornici di misure diverse e individua bordi e centri partendo da sinistra.",
+      },
+      ja: {
+        name: "額縁の間隔計算機",
+        description:
+          "壁に額縁を等間隔で並べたり、間隔を指定して全体を中央に配置したりできます。幅の異なる額縁の配置をプレビューし、左端から各額縁の中心と両端までの距離を確認できます。",
+      },
+      ko: {
+        name: "액자 간격 계산기",
+        description:
+          "벽에 액자를 같은 간격으로 걸거나 간격을 정해 전체를 가운데에 맞춰 보세요. 크기가 다른 액자의 배치를 미리 보고 왼쪽 기준점에서 각 액자의 중심과 양쪽 끝까지 거리를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Jarak Bingkai Gambar",
+        description:
+          "Susun bingkai pada jarak yang sama atau tetapkan jarak untuk meletakkan susunan di tengah dinding. Pratonton bingkai pelbagai saiz dan dapatkan ukuran tepi serta titik tengah dari kiri.",
+      },
+      nl: {
+        name: "Afstand tussen lijsten berekenen",
+        description:
+          "Hang lijsten op gelijke afstand of centreer een groep met een vaste tussenruimte. Bekijk verschillende formaten en meet de randen en middelpunten vanaf links.",
+      },
+      no: {
+        name: "Beregn avstand mellom bilder",
+        description:
+          "Heng bilder med jevne mellomrom eller sentrer en gruppe med fast avstand. Se rammer i ulike størrelser og få mål til kanter og midtpunkter fra venstre.",
+      },
+      pl: {
+        name: "Kalkulator odstępów między obrazami",
+        description:
+          "Rozmieść obrazy równomiernie na ścianie lub wyśrodkuj je z wybranym odstępem. Zobacz układ ram różnej wielkości i odległości do ich środków i krawędzi od lewej strony.",
+      },
+      pt: {
+        name: "Calculadora de distância entre quadros",
+        description:
+          "Distribua quadros com espaços iguais ou centralize o conjunto com distância fixa. Veja molduras de tamanhos diferentes e meça bordas e centros a partir da esquerda.",
+      },
+      ru: {
+        name: "Калькулятор расстояния между картинами",
+        description:
+          "Распределите картины по стене равномерно или разместите их по центру с заданным интервалом. Посмотрите схему и узнайте расстояния от левого края до центров и краёв рам.",
+      },
+      sv: {
+        name: "Beräkna avstånd mellan tavlor",
+        description:
+          "Häng tavlor med jämna mellanrum eller centrera en grupp med ett fast avstånd. Se ramar i olika storlekar och få mått till kanter och mittpunkter från vänster.",
+      },
+      th: {
+        name: "คำนวณระยะห่างกรอบรูป",
+        description:
+          "จัดกรอบรูปบนผนังให้ห่างเท่ากัน หรือกำหนดช่องไฟแล้วจัดทั้งกลุ่มให้อยู่กึ่งกลาง ดูตัวอย่างกรอบหลายขนาดพร้อมระยะจากด้านซ้ายถึงขอบและกึ่งกลางแต่ละกรอบ",
+      },
+      tr: {
+        name: "Tablo aralığı hesaplama",
+        description:
+          "Tabloları duvara eşit aralıklarla yerleştirin veya aralığı seçip grubu ortalayın. Farklı boyutlardaki çerçevelerin yerleşimini ve soldan ölçülen merkez ve kenar konumlarını görün.",
+      },
+      vi: {
+        name: "Tính khoảng cách treo tranh",
+        description:
+          "Treo tranh cách đều hoặc đặt khoảng cách cố định để căn giữa cả nhóm. Xem trước bố cục với nhiều cỡ khung và đo từ đầu bên trái đến tâm và các mép từng khung.",
+      },
+      "zh-CN": {
+        name: "挂画间距计算器",
+        description:
+          "把多幅画等距挂在墙上，或指定画框间距后让整组居中。预览不同尺寸的画框排布，查看各画框中心和两侧边缘距左端的位置。",
+      },
+      "zh-TW": {
+        name: "掛畫間距計算機",
+        description:
+          "將多幅畫等距掛在牆上，或指定畫框間距後讓整組置中。預覽不同尺寸的畫框配置，查看各畫框中心與兩側邊緣到左端的距離。",
+      },
+    },
+  },
+  {
     slug: "pie-chart-maker",
     category: "diagram",
     secondaryCategories: ["math"],

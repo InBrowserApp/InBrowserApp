@@ -4948,6 +4948,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "picture-frame-mat-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Jarak Bingkai Foto",
+    slug: "picture-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Pembuat Diagram Lingkaran",
     slug: "pie-chart-maker",

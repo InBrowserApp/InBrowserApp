@@ -4948,6 +4948,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "picture-frame-mat-calculator",
   },
   {
+    category: "math",
+    name: "額縁の間隔計算機",
+    slug: "picture-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "円グラフ作成ツール",
     slug: "pie-chart-maker",

@@ -4948,6 +4948,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "picture-frame-mat-calculator",
   },
   {
+    category: "math",
+    name: "액자 간격 계산기",
+    slug: "picture-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "원그래프 만들기",
     slug: "pie-chart-maker",

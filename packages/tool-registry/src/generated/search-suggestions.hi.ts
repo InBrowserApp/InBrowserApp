@@ -4948,6 +4948,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "picture-frame-mat-calculator",
   },
   {
+    category: "math",
+    name: "तस्वीरों के बीच दूरी का कैलकुलेटर",
+    slug: "picture-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "पाई चार्ट मेकर",
     slug: "pie-chart-maker",

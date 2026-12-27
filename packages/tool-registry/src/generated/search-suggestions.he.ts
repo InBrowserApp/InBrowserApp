@@ -4948,6 +4948,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "picture-frame-mat-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון מרווחים בין תמונות",
+    slug: "picture-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "מחולל תרשימי עוגה",
     slug: "pie-chart-maker",

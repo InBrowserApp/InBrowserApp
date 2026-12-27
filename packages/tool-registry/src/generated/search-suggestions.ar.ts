@@ -4948,6 +4948,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "picture-frame-mat-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة المسافات بين اللوحات",
+    slug: "picture-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "إنشاء مخطط دائري",
     slug: "pie-chart-maker",

@@ -4948,6 +4948,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "picture-frame-mat-calculator",
   },
   {
+    category: "math",
+    name: "Tính khoảng cách treo tranh",
+    slug: "picture-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Công cụ vẽ biểu đồ tròn",
     slug: "pie-chart-maker",

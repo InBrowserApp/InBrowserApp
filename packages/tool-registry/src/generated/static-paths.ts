@@ -90990,6 +90990,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "picture-spacing-calculator",
+    language: "ar",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "de",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "en",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "es",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "fr",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "he",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "hi",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "id",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "it",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "ja",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "ko",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "ms",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "nl",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "no",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "pl",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "pt",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "ru",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "sv",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "th",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "tr",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "vi",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "picture-spacing-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "pie-chart-maker",
     language: "ar",
   },

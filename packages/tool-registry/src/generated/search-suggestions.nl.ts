@@ -4948,6 +4948,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "picture-frame-mat-calculator",
   },
   {
+    category: "math",
+    name: "Afstand tussen lijsten berekenen",
+    slug: "picture-spacing-calculator",
+  },
+  {
     category: "diagram",
     name: "Cirkeldiagram maken",
     slug: "pie-chart-maker",

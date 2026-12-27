@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de distancia entre cuadros",
+  "description": "Distribuye los cuadros a distancias iguales o centra el conjunto con una separación fija. Visualiza marcos de distintos tamaños y mide bordes y centros desde la izquierda."
+}
