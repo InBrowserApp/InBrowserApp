@@ -69,22 +69,15 @@ export default function ListToRegex({
             const oversized = text.length - selected + pasted.length > maxLength
             setRejected(oversized)
             if (oversized) return e.preventDefault()
-            // Chromium can stall when replacing a selection with thousands of lines.
-            if (
-              pasted &&
-              selected &&
-              Math.max(selected, pasted.length) > 10_000
-            ) {
-              e.preventDefault()
-              field.setRangeText(pasted, selectionStart, selectionEnd, "end")
-              setText(field.value)
-            }
+            // Reapply the selection to avoid a Chromium stall on multiline
+            // replacement while keeping native paste and undo.
+            if (selected) field.setSelectionRange(selectionStart, selectionEnd)
           }}
           onChange={(e) => {
             setRejected(false)
             setText(e.target.value)
           }}
-          aria-invalid={!result}
+          aria-invalid={text.length > maxLength}
           aria-describedby={!result ? id + "error" : undefined}
         />
         {!result && (
@@ -93,6 +86,7 @@ export default function ListToRegex({
             id={id + "error"}
             className="text-sm text-destructive"
           >
+            {rejected && m.rejected + " "}
             {m.limit}
           </p>
         )}
@@ -101,7 +95,10 @@ export default function ListToRegex({
           <select
             className="h-10 min-w-0 grow rounded-lg border border-input bg-background px-2"
             value={mode}
-            onChange={(e) => setMode(e.target.value as Mode)}
+            onChange={(e) => {
+              setRejected(false)
+              setMode(e.target.value as Mode)
+            }}
           >
             {modes.map((k) => (
               <option key={k} value={k}>
@@ -113,7 +110,10 @@ export default function ListToRegex({
         <label className="flex w-fit items-center gap-2 text-sm">
           <Checkbox
             checked={trim}
-            onCheckedChange={(v) => setTrim(v === true)}
+            onCheckedChange={(v) => {
+              setRejected(false)
+              setTrim(v === true)
+            }}
           />
           {m.trim}
         </label>

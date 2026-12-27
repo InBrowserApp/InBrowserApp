@@ -16,5 +16,6 @@
   "limit": "Använd en kortare lista. Indata är begränsade till 100 000 UTF-16-kodenheter.",
   "copy": "Kopiera regex",
   "copied": "Kopierat",
-  "failed": "Kopieringen misslyckades"
+  "failed": "Kopieringen misslyckades",
+  "rejected": "Inklistringen avbröts. Listan är oförändrad."
 }

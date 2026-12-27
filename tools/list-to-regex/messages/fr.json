@@ -16,5 +16,6 @@
   "limit": "Utilisez une liste plus courte. La saisie est limitée à 100 000 unités de code UTF-16.",
   "copy": "Copier la regex",
   "copied": "Copié",
-  "failed": "Échec de la copie"
+  "failed": "Échec de la copie",
+  "rejected": "Collage annulé. La liste reste inchangée."
 }

@@ -23,7 +23,7 @@ it("changes matching modes and removes stale output on error or clear", () => {
   expect(output.value).toBe("")
 })
 
-it("replaces selections with large lists and rejects oversized pastes without losing input", () => {
+it("preserves native paste for valid selections and recovers from rejected pastes", () => {
   render(<Client lang="en" messages={m} />)
   const field = screen.getByLabelText<HTMLTextAreaElement>(m.input)
   const paste = (data: string) =>
@@ -33,11 +33,17 @@ it("replaces selections with large lists and rejects oversized pastes without lo
   expect(paste("x")).toBe(true)
   expect(paste("x".repeat(99999))).toBe(false)
   expect(field.value).toBe("A-B")
-  expect(screen.getByRole("alert").textContent).toBe(m.limit)
-  expect(paste("\r\n".repeat(50001))).toBe(false)
-  expect(field.value).toBe("A" + "\n".repeat(50001) + "B")
+  expect(screen.getByRole("alert").textContent).toContain(m.rejected)
+  expect(field.getAttribute("aria-invalid")).toBe("false")
+  const output = screen.getByLabelText<HTMLTextAreaElement>(m.output)
+  expect(output.value).toBe("")
+  fireEvent.change(screen.getByRole("combobox"), {
+    target: { value: "contains" },
+  })
+  expect(output.value).toBe("A-B")
   expect(screen.queryByRole("alert")).toBeNull()
-  expect(screen.getByLabelText<HTMLTextAreaElement>(m.output).value).toBe(
-    "^(?:A|B)$"
-  )
+  field.setSelectionRange(1, 2)
+  expect(paste("\r\n".repeat(99998))).toBe(true)
+  field.setSelectionRange(0, 0)
+  expect(paste("ok")).toBe(true)
 })

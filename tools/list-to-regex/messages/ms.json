@@ -16,5 +16,6 @@
   "limit": "Gunakan senarai yang lebih pendek. Had input ialah 100,000 unit kod UTF-16.",
   "copy": "Salin regex",
   "copied": "Disalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "rejected": "Tampalan dibatalkan. Senarai tidak berubah."
 }

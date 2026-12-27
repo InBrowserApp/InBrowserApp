@@ -16,5 +16,6 @@
   "limit": "Gunakan daftar yang lebih pendek. Batas input adalah 100.000 unit kode UTF-16.",
   "copy": "Salin regex",
   "copied": "Tersalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "rejected": "Penempelan dibatalkan. Daftar tidak berubah."
 }

@@ -16,5 +16,6 @@
   "limit": "Use a shorter list. The input limit is 100,000 UTF-16 code units.",
   "copy": "Copy regex",
   "copied": "Copied",
-  "failed": "Copy failed"
+  "failed": "Copy failed",
+  "rejected": "Paste canceled. The list is unchanged."
 }

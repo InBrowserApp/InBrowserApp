@@ -16,5 +16,6 @@
   "limit": "Use uma lista menor. O limite de entrada é de 100.000 unidades de código UTF-16.",
   "copy": "Copiar regex",
   "copied": "Copiado",
-  "failed": "Falha ao copiar"
+  "failed": "Falha ao copiar",
+  "rejected": "Colagem cancelada. A lista não foi alterada."
 }

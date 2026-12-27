@@ -16,5 +16,6 @@
   "limit": "Usa un elenco più corto. Il limite di input è di 100.000 unità di codice UTF-16.",
   "copy": "Copia regex",
   "copied": "Copiato",
-  "failed": "Copia non riuscita"
+  "failed": "Copia non riuscita",
+  "rejected": "Inserimento annullato. L’elenco è rimasto invariato."
 }

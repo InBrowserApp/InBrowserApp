@@ -16,5 +16,6 @@
   "limit": "Hãy dùng danh sách ngắn hơn. Giới hạn đầu vào là 100.000 đơn vị mã UTF-16.",
   "copy": "Sao chép regex",
   "copied": "Đã sao chép",
-  "failed": "Sao chép thất bại"
+  "failed": "Sao chép thất bại",
+  "rejected": "Đã hủy thao tác dán. Danh sách không thay đổi."
 }

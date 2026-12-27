@@ -16,5 +16,6 @@
   "limit": "Bruk en kortere liste. Grensen er 100 000 UTF-16-kodeenheter.",
   "copy": "Kopier regex",
   "copied": "Kopiert",
-  "failed": "Kopiering mislyktes"
+  "failed": "Kopiering mislyktes",
+  "rejected": "Innlimingen ble avbrutt. Listen er uendret."
 }

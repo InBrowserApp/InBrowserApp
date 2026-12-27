@@ -16,5 +16,6 @@
   "limit": "Gebruik een kortere lijst. De invoerlimiet is 100.000 UTF-16-code-eenheden.",
   "copy": "Regex kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "rejected": "Plakken geannuleerd. De lijst is niet gewijzigd."
 }

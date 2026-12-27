@@ -16,5 +16,6 @@
   "limit": "Verwenden Sie eine kürzere Liste. Die Eingabe ist auf 100.000 UTF-16-Codeeinheiten begrenzt.",
   "copy": "Regex kopieren",
   "copied": "Kopiert",
-  "failed": "Kopieren fehlgeschlagen"
+  "failed": "Kopieren fehlgeschlagen",
+  "rejected": "Einfügen abgebrochen. Die Liste wurde nicht geändert."
 }

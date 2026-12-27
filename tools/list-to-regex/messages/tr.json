@@ -16,5 +16,6 @@
   "limit": "Daha kısa bir liste kullanın. Girdi sınırı 100.000 UTF-16 kod birimidir.",
   "copy": "Düzenli ifadeyi kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalama başarısız"
+  "failed": "Kopyalama başarısız",
+  "rejected": "Yapıştırma iptal edildi. Liste değişmedi."
 }

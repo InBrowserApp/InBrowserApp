@@ -16,5 +16,6 @@
   "limit": "Użyj krótszej listy. Limit danych wejściowych to 100 000 jednostek kodowych UTF-16.",
   "copy": "Kopiuj wyrażenie",
   "copied": "Skopiowano",
-  "failed": "Kopiowanie nie powiodło się"
+  "failed": "Kopiowanie nie powiodło się",
+  "rejected": "Anulowano wklejanie. Lista pozostała bez zmian."
 }
