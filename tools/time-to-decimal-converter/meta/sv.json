@@ -1,0 +1,4 @@
+{
+  "name": "Omvandla tid till decimaltimmar",
+  "description": "Omvandla timmar och minuter till decimaltimmar eller decimaltimmar till H:MM:SS. Klistra in en tidrapportkolumn och kopiera resultat med tomma rader bevarade."
+}

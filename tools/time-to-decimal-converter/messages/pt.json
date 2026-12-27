@@ -1,0 +1,14 @@
+{
+  "input": "Durações",
+  "hint": "Uma duração por linha. Misture H:MM, H:MM:SS e horas decimais. Linhas vazias mantêm sua posição.",
+  "decimal": "Horas decimais",
+  "time": "Horas, minutos e segundos",
+  "places": "Casas decimais",
+  "invalid": "Confira a linha {line}. Use H:MM, H:MM:SS ou horas decimais. Minutos e segundos devem ser menores que 60.",
+  "limit": "Use até 500 linhas e 20.000 caracteres.",
+  "example": "Usar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

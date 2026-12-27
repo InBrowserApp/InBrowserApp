@@ -6239,6 +6239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "เครื่องแปลงเวลาเป็นชั่วโมงทศนิยม",
+    slug: "time-to-decimal-converter",
+  },
+  {
+    category: "time",
     name: "ตัวแปลงเขตเวลา",
     slug: "time-zone-converter",
   },

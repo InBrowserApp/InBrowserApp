@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de tempo em horas decimais",
+  "description": "Converta horas e minutos em horas decimais ou horas decimais em H:MM:SS. Cole uma coluna de apontamento e copie os resultados preservando linhas vazias."
+}

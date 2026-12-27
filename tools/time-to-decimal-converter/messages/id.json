@@ -1,0 +1,14 @@
+{
+  "input": "Durasi",
+  "hint": "Satu durasi per baris. Campurkan H:MM, H:MM:SS, dan jam desimal. Baris kosong tetap di tempat.",
+  "decimal": "Jam desimal",
+  "time": "Jam, menit, dan detik",
+  "places": "Angka desimal",
+  "invalid": "Periksa baris {line}. Gunakan H:MM, H:MM:SS atau jam desimal. Menit dan detik harus kurang dari 60.",
+  "limit": "Maksimal 500 baris dan 20.000 karakter.",
+  "example": "Gunakan contoh",
+  "clear": "Hapus",
+  "copy": "Salin",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

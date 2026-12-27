@@ -6239,6 +6239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "ממיר זמן לשעות עשרוניות",
+    slug: "time-to-decimal-converter",
+  },
+  {
+    category: "time",
     name: "ממיר אזורי זמן",
     slug: "time-zone-converter",
   },

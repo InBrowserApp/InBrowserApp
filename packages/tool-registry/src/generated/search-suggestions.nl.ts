@@ -6239,6 +6239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Tijd naar decimale uren omrekenen",
+    slug: "time-to-decimal-converter",
+  },
+  {
+    category: "time",
     name: "Tijdzoneconverter",
     slug: "time-zone-converter",
   },

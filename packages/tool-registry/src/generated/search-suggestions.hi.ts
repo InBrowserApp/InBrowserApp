@@ -6239,6 +6239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "समय से दशमलव घंटे कन्वर्टर",
+    slug: "time-to-decimal-converter",
+  },
+  {
+    category: "time",
     name: "समय क्षेत्र परिवर्तक",
     slug: "time-zone-converter",
   },

@@ -6239,6 +6239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Zeit in Dezimalstunden umrechnen",
+    slug: "time-to-decimal-converter",
+  },
+  {
+    category: "time",
     name: "Zeitzonen-Konverter",
     slug: "time-zone-converter",
   },

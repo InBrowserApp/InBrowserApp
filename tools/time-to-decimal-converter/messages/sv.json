@@ -1,0 +1,14 @@
+{
+  "input": "Tidslängder",
+  "hint": "En tidslängd per rad. Blanda H:MM, H:MM:SS och decimaltimmar. Tomma rader behåller sin plats.",
+  "decimal": "Decimaltimmar",
+  "time": "Timmar, minuter och sekunder",
+  "places": "Decimaler",
+  "invalid": "Kontrollera rad {line}. Använd H:MM, H:MM:SS eller decimaltimmar. Minuter och sekunder måste vara under 60.",
+  "limit": "Använd högst 500 rader och 20 000 tecken.",
+  "example": "Använd exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

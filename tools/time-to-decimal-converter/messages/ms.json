@@ -1,0 +1,14 @@
+{
+  "input": "Tempoh",
+  "hint": "Satu tempoh setiap baris. Campurkan H:MM, H:MM:SS dan jam perpuluhan. Baris kosong kekal di tempatnya.",
+  "decimal": "Jam perpuluhan",
+  "time": "Jam, minit dan saat",
+  "places": "Tempat perpuluhan",
+  "invalid": "Semak baris {line}. Gunakan H:MM, H:MM:SS atau jam perpuluhan. Minit dan saat mesti kurang daripada 60.",
+  "limit": "Sehingga 500 baris dan 20,000 aksara.",
+  "example": "Gunakan contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

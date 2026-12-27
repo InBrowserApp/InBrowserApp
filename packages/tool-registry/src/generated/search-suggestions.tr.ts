@@ -6239,6 +6239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Süreyi Ondalık Saate Dönüştürücü",
+    slug: "time-to-decimal-converter",
+  },
+  {
+    category: "time",
     name: "Saat Dilimi Dönüştürücü",
     slug: "time-zone-converter",
   },

@@ -6239,6 +6239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "時分秒與十進位小時換算",
+    slug: "time-to-decimal-converter",
+  },
+  {
+    category: "time",
     name: "時區轉換器",
     slug: "time-zone-converter",
   },

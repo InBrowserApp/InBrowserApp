@@ -6239,6 +6239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "محول الوقت إلى ساعات عشرية",
+    slug: "time-to-decimal-converter",
+  },
+  {
+    category: "time",
     name: "محول المناطق الزمنية",
     slug: "time-zone-converter",
   },
