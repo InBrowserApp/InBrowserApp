@@ -2773,6 +2773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "half-life-calculator",
   },
   {
+    category: "image",
+    name: "Penjana Imej Halftone",
+    slug: "halftone-image-generator",
+  },
+  {
     category: "network",
     name: "Penganalisis Rangkaian HAR",
     slug: "har-analyzer",

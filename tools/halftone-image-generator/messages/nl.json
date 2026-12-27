@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Kies een afbeelding",
+  "changeFile": "Andere afbeelding",
+  "dropHint": "of sleep hier een stilstaande afbeelding naartoe",
+  "privacy": "Je afbeelding blijft in deze browser.",
+  "example": "Probeer een voorbeeld",
+  "sampleName": "Apollo 11",
+  "loading": "Afbeelding lezen…",
+  "failed": "Kies een stilstaande PNG, JPEG of WebP van maximaal 12 megapixels en 8192 pixels per zijde. Bestanden mogen maximaal 64 MiB zijn.",
+  "amount": "Puntafstand",
+  "original": "Origineel",
+  "actual": "Ware grootte",
+  "fit": "Passend weergeven",
+  "reset": "Herstellen",
+  "processing": "Raster maken…",
+  "download": "PNG downloaden",
+  "saving": "PNG voorbereiden…",
+  "saveError": "Afbeelding maken mislukt. Probeer een kleiner bestand.",
+  "hint": "Bij meer afstand worden de punten groter. Bekijk het raster op ware grootte. Transparante delen krijgen de papierkleur.",
+  "processed": "Puntraster",
+  "ink": "Inktkleur",
+  "paper": "Papierkleur"
+}

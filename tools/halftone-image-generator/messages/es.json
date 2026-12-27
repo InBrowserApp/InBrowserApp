@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Elegir imagen",
+  "changeFile": "Cambiar imagen",
+  "dropHint": "o arrastra aquí una imagen estática",
+  "privacy": "Tu imagen permanece en este navegador.",
+  "example": "Probar un ejemplo",
+  "sampleName": "Apollo 11",
+  "loading": "Leyendo imagen…",
+  "failed": "Elige un PNG, JPEG o WebP estático de hasta 12 megapíxeles y 8192 píxeles por lado. Los archivos pueden tener hasta 64 MiB.",
+  "amount": "Separación entre puntos",
+  "original": "Original",
+  "actual": "Tamaño real",
+  "fit": "Ajustar a la vista",
+  "reset": "Restablecer",
+  "processing": "Creando la trama…",
+  "download": "Descargar PNG",
+  "saving": "Preparando PNG…",
+  "saveError": "No se pudo crear la imagen. Prueba con un archivo más pequeño.",
+  "hint": "Al separar los puntos, aumenta su tamaño. Revisa la trama a tamaño real. Las zonas transparentes toman el color del papel.",
+  "processed": "Semitono",
+  "ink": "Color de tinta",
+  "paper": "Color del papel"
+}

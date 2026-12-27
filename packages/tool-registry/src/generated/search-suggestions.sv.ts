@@ -2773,6 +2773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "half-life-calculator",
   },
   {
+    category: "image",
+    name: "Skapa bilder med punktraster",
+    slug: "halftone-image-generator",
+  },
+  {
     category: "network",
     name: "HAR-nätverksanalysator",
     slug: "har-analyzer",

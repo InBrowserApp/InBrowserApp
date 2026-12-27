@@ -74621,6 +74621,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "halftone-image-generator",
+    category: "image",
+    icon: "circle-dot",
+    tags: [
+      "halftone generator",
+      "halftone dots",
+      "comic book effect",
+      "newspaper photo",
+      "dot screen",
+      "halftone pattern",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل الصور إلى نقاط هافتون",
+        description:
+          "حوّل صورتك إلى نمط من النقاط بأسلوب الصحف والقصص المصورة. اضبط تباعد النقاط ولوني الحبر والورق، ثم نزّل الصورة بصيغة PNG بأبعادها الأصلية.",
+      },
+      de: {
+        name: "Halbtonraster-Generator",
+        description:
+          "Verwandle Fotos in ein Punktraster wie im Comic oder Zeitungsdruck. Wähle Punktabstand, Druck- und Papierfarbe und lade das PNG in Originalgröße herunter.",
+      },
+      en: {
+        name: "Halftone Image Generator",
+        description:
+          "Turn a photo into a comic or newspaper halftone dot pattern. Adjust dot spacing and ink and paper colors, then download a full-size PNG in your browser.",
+      },
+      es: {
+        name: "Generador de imágenes en semitono",
+        description:
+          "Aplica a tus fotos una trama de puntos de cómic o periódico. Ajusta la separación y los colores de tinta y papel y descarga el PNG a tamaño original.",
+      },
+      fr: {
+        name: "Générateur de trame de demi-teintes",
+        description:
+          "Donnez à vos photos un effet de trame façon BD ou journal. Réglez l’espacement des points et les couleurs de l’encre et du papier, puis téléchargez le PNG au format d’origine.",
+      },
+      he: {
+        name: "אפקט רשת נקודות לתמונות",
+        description:
+          "הפכו תמונה להדפס בסגנון עיתון או קומיקס. בחרו את המרווח בין הנקודות ואת צבעי הדיו והנייר והורידו קובץ PNG במידות המקוריות.",
+      },
+      hi: {
+        name: "हाफ़टोन इमेज जनरेटर",
+        description:
+          "फ़ोटो को कॉमिक्स या अख़बार जैसे बिंदुओं के पैटर्न में बदलें। बिंदुओं की दूरी और स्याही व कागज़ के रंग चुनें और मूल आकार में PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Gambar Halftone",
+        description:
+          "Ubah foto menjadi pola titik ala komik atau koran. Atur jarak antartitik serta warna tinta dan kertas, lalu unduh PNG dalam ukuran asli.",
+      },
+      it: {
+        name: "Generatore di retino a mezzatinta",
+        description:
+          "Trasforma una foto in un retino a punti in stile fumetto o giornale. Regola la distanza tra i punti e i colori di inchiostro e carta e scarica il PNG nelle dimensioni originali.",
+      },
+      ja: {
+        name: "ハーフトーン網点画像メーカー",
+        description:
+          "写真を漫画や新聞のような網点に変換。ドットの間隔とインク・用紙の色を調整し、元の画像と同じピクセル数で PNG をダウンロードできます。",
+      },
+      ko: {
+        name: "하프톤 이미지 만들기",
+        description:
+          "사진에 만화나 신문 인쇄물 같은 망점 효과를 적용하세요. 점 간격과 잉크색, 종이색을 조절하고 원본 크기의 PNG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Imej Halftone",
+        description:
+          "Tukar foto kepada corak titik seperti dalam komik atau surat khabar. Laraskan jarak antara titik serta warna dakwat dan kertas, kemudian muat turun PNG pada saiz asal.",
+      },
+      nl: {
+        name: "Halftoonraster maken",
+        description:
+          "Geef je foto een puntraster zoals in strips of kranten. Kies de afstand tussen de punten en de kleur van de inkt en het papier. Download de PNG op origineel formaat.",
+      },
+      no: {
+        name: "Lag bilder med punktraster",
+        description:
+          "Gi bildet et raster som i aviser eller tegneserier. Juster avstanden mellom punktene, velg farge på trykksverte og papir og last ned en PNG i original størrelse.",
+      },
+      pl: {
+        name: "Generator rastra punktowego",
+        description:
+          "Zamień zdjęcie w układ kropek jak w komiksie lub gazecie. Ustaw odstęp między punktami oraz kolory farby i papieru. Pobierz PNG w oryginalnym rozmiarze.",
+      },
+      pt: {
+        name: "Gerador de imagens em meio-tom",
+        description:
+          "Aplique às fotos uma retícula de pontos no estilo de quadrinhos ou jornais. Ajuste o espaçamento e as cores da tinta e do papel e baixe o PNG no tamanho original.",
+      },
+      ru: {
+        name: "Генератор полутонового растра",
+        description:
+          "Превратите фото в узор из точек в стиле комикса или газеты. Выберите расстояние между точками, цвет краски и бумаги и скачайте PNG в исходном размере.",
+      },
+      sv: {
+        name: "Skapa bilder med punktraster",
+        description:
+          "Ge fotot ett raster som i serier eller dagstidningar. Välj punktavstånd, tryckfärg och pappersfärg och ladda ner en PNG i originalstorlek.",
+      },
+      th: {
+        name: "สร้างภาพฮาล์ฟโทน",
+        description:
+          "เปลี่ยนรูปเป็นลายจุดแบบการ์ตูนหรือหนังสือพิมพ์ ปรับระยะห่างระหว่างจุด สีหมึกและสีกระดาษ แล้วดาวน์โหลด PNG ขนาดเท่าต้นฉบับ",
+      },
+      tr: {
+        name: "Yarım Ton Görüntü Oluşturucu",
+        description:
+          "Fotoğrafa çizgi roman veya gazete baskısı gibi noktalı tram efekti verin. Nokta aralığını, mürekkep ve kâğıt renklerini seçip PNG’yi özgün boyutunda indirin.",
+      },
+      vi: {
+        name: "Tạo ảnh chấm halftone",
+        description:
+          "Biến ảnh thành họa tiết chấm tròn như trên truyện tranh hoặc báo in. Chỉnh khoảng cách giữa các chấm, màu mực và màu giấy rồi tải PNG về với kích thước gốc.",
+      },
+      "zh-CN": {
+        name: "半调网点图片生成器",
+        description:
+          "将照片转成漫画或报纸印刷风格的半调网点图。调整网点间距、油墨颜色和纸张颜色，在浏览器中下载与原图像素尺寸相同的 PNG。",
+      },
+      "zh-TW": {
+        name: "半色調網點圖片產生器",
+        description:
+          "將照片轉成漫畫或報紙印刷風格的網點圖。自訂網點間距、油墨和紙張顏色，再從瀏覽器下載與原圖像素尺寸相同的 PNG。",
+      },
+    },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: [
+      "image-dithering",
+      "duotone-image-generator",
+      "posterize-image",
+      "image-resizer",
+    ],
+  },
+  {
     slug: "har-analyzer",
     category: "network",
     icon: "network",
@@ -269266,6 +269403,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "scientific-notation-converter",
       "periodic-table",
       "unit-converter",
+    ],
+  },
+  "halftone-image-generator": {
+    slug: "halftone-image-generator",
+    category: "image",
+    icon: "circle-dot",
+    tags: [
+      "halftone generator",
+      "halftone dots",
+      "comic book effect",
+      "newspaper photo",
+      "dot screen",
+      "halftone pattern",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل الصور إلى نقاط هافتون",
+        description:
+          "حوّل صورتك إلى نمط من النقاط بأسلوب الصحف والقصص المصورة. اضبط تباعد النقاط ولوني الحبر والورق، ثم نزّل الصورة بصيغة PNG بأبعادها الأصلية.",
+      },
+      de: {
+        name: "Halbtonraster-Generator",
+        description:
+          "Verwandle Fotos in ein Punktraster wie im Comic oder Zeitungsdruck. Wähle Punktabstand, Druck- und Papierfarbe und lade das PNG in Originalgröße herunter.",
+      },
+      en: {
+        name: "Halftone Image Generator",
+        description:
+          "Turn a photo into a comic or newspaper halftone dot pattern. Adjust dot spacing and ink and paper colors, then download a full-size PNG in your browser.",
+      },
+      es: {
+        name: "Generador de imágenes en semitono",
+        description:
+          "Aplica a tus fotos una trama de puntos de cómic o periódico. Ajusta la separación y los colores de tinta y papel y descarga el PNG a tamaño original.",
+      },
+      fr: {
+        name: "Générateur de trame de demi-teintes",
+        description:
+          "Donnez à vos photos un effet de trame façon BD ou journal. Réglez l’espacement des points et les couleurs de l’encre et du papier, puis téléchargez le PNG au format d’origine.",
+      },
+      he: {
+        name: "אפקט רשת נקודות לתמונות",
+        description:
+          "הפכו תמונה להדפס בסגנון עיתון או קומיקס. בחרו את המרווח בין הנקודות ואת צבעי הדיו והנייר והורידו קובץ PNG במידות המקוריות.",
+      },
+      hi: {
+        name: "हाफ़टोन इमेज जनरेटर",
+        description:
+          "फ़ोटो को कॉमिक्स या अख़बार जैसे बिंदुओं के पैटर्न में बदलें। बिंदुओं की दूरी और स्याही व कागज़ के रंग चुनें और मूल आकार में PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Gambar Halftone",
+        description:
+          "Ubah foto menjadi pola titik ala komik atau koran. Atur jarak antartitik serta warna tinta dan kertas, lalu unduh PNG dalam ukuran asli.",
+      },
+      it: {
+        name: "Generatore di retino a mezzatinta",
+        description:
+          "Trasforma una foto in un retino a punti in stile fumetto o giornale. Regola la distanza tra i punti e i colori di inchiostro e carta e scarica il PNG nelle dimensioni originali.",
+      },
+      ja: {
+        name: "ハーフトーン網点画像メーカー",
+        description:
+          "写真を漫画や新聞のような網点に変換。ドットの間隔とインク・用紙の色を調整し、元の画像と同じピクセル数で PNG をダウンロードできます。",
+      },
+      ko: {
+        name: "하프톤 이미지 만들기",
+        description:
+          "사진에 만화나 신문 인쇄물 같은 망점 효과를 적용하세요. 점 간격과 잉크색, 종이색을 조절하고 원본 크기의 PNG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Imej Halftone",
+        description:
+          "Tukar foto kepada corak titik seperti dalam komik atau surat khabar. Laraskan jarak antara titik serta warna dakwat dan kertas, kemudian muat turun PNG pada saiz asal.",
+      },
+      nl: {
+        name: "Halftoonraster maken",
+        description:
+          "Geef je foto een puntraster zoals in strips of kranten. Kies de afstand tussen de punten en de kleur van de inkt en het papier. Download de PNG op origineel formaat.",
+      },
+      no: {
+        name: "Lag bilder med punktraster",
+        description:
+          "Gi bildet et raster som i aviser eller tegneserier. Juster avstanden mellom punktene, velg farge på trykksverte og papir og last ned en PNG i original størrelse.",
+      },
+      pl: {
+        name: "Generator rastra punktowego",
+        description:
+          "Zamień zdjęcie w układ kropek jak w komiksie lub gazecie. Ustaw odstęp między punktami oraz kolory farby i papieru. Pobierz PNG w oryginalnym rozmiarze.",
+      },
+      pt: {
+        name: "Gerador de imagens em meio-tom",
+        description:
+          "Aplique às fotos uma retícula de pontos no estilo de quadrinhos ou jornais. Ajuste o espaçamento e as cores da tinta e do papel e baixe o PNG no tamanho original.",
+      },
+      ru: {
+        name: "Генератор полутонового растра",
+        description:
+          "Превратите фото в узор из точек в стиле комикса или газеты. Выберите расстояние между точками, цвет краски и бумаги и скачайте PNG в исходном размере.",
+      },
+      sv: {
+        name: "Skapa bilder med punktraster",
+        description:
+          "Ge fotot ett raster som i serier eller dagstidningar. Välj punktavstånd, tryckfärg och pappersfärg och ladda ner en PNG i originalstorlek.",
+      },
+      th: {
+        name: "สร้างภาพฮาล์ฟโทน",
+        description:
+          "เปลี่ยนรูปเป็นลายจุดแบบการ์ตูนหรือหนังสือพิมพ์ ปรับระยะห่างระหว่างจุด สีหมึกและสีกระดาษ แล้วดาวน์โหลด PNG ขนาดเท่าต้นฉบับ",
+      },
+      tr: {
+        name: "Yarım Ton Görüntü Oluşturucu",
+        description:
+          "Fotoğrafa çizgi roman veya gazete baskısı gibi noktalı tram efekti verin. Nokta aralığını, mürekkep ve kâğıt renklerini seçip PNG’yi özgün boyutunda indirin.",
+      },
+      vi: {
+        name: "Tạo ảnh chấm halftone",
+        description:
+          "Biến ảnh thành họa tiết chấm tròn như trên truyện tranh hoặc báo in. Chỉnh khoảng cách giữa các chấm, màu mực và màu giấy rồi tải PNG về với kích thước gốc.",
+      },
+      "zh-CN": {
+        name: "半调网点图片生成器",
+        description:
+          "将照片转成漫画或报纸印刷风格的半调网点图。调整网点间距、油墨颜色和纸张颜色，在浏览器中下载与原图像素尺寸相同的 PNG。",
+      },
+      "zh-TW": {
+        name: "半色調網點圖片產生器",
+        description:
+          "將照片轉成漫畫或報紙印刷風格的網點圖。自訂網點間距、油墨和紙張顏色，再從瀏覽器下載與原圖像素尺寸相同的 PNG。",
+      },
+    },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: [
+      "image-dithering",
+      "duotone-image-generator",
+      "posterize-image",
+      "image-resizer",
     ],
   },
   "har-analyzer": {
