@@ -52,14 +52,30 @@ test("compares localized fuel readings and both directions of label conversion",
     )
   ).toBe("1e-7")
 })
+test("accepts distances grouped for the active locale", () => {
+  for (const [lang, distance] of [
+    ["en", "1,200"],
+    ["de", "1.200"],
+    ["fr", "1 200"],
+  ] as const) {
+    expect(
+      solve({ distance, rating: "120", mode: "rating" }, lang).total.toNumber()
+    ).toBe(144)
+  }
+  expect(
+    calculate({ ...example, distance: "1,20" }, "en").errors.distance
+  ).toBe("positive")
+})
 test("switches sources, validates quantities and copies the trip scope", async () => {
   render(<Client lang="en" messages={m} />)
   const click = (name: string) =>
     fireEvent.click(screen.getByRole("button", { name }))
   const fill = (name: string, value: string) =>
     fireEvent.change(screen.getByLabelText(name), { target: { value } })
-  const select = (i: number, value: string) =>
-    fireEvent.change(screen.getAllByRole("combobox")[i]!, { target: { value } })
+  const select = (name: string, value: string) =>
+    fireEvent.change(screen.getByRole("combobox", { name }), {
+      target: { value },
+    })
   const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
   try {
     fill(m.distance, "100")
@@ -77,14 +93,20 @@ test("switches sources, validates quantities and copies the trip scope", async (
     click(m.copy)
     await screen.findByText(m.copied)
     expect(copy).toHaveBeenCalledWith(expect.stringContaining(m.scope))
+    expect(copy).toHaveBeenCalledWith(
+      expect.stringContaining(m.people + " · 3")
+    )
+    expect(copy).toHaveBeenCalledWith(
+      expect.stringContaining(m.distance + " · 100 km")
+    )
     fill(m.people, "1.5")
     expect(screen.getByRole("alert").textContent).toBe(m.whole)
     fill(m.people, "1")
     click(m.economy)
     expect(screen.getByDisplayValue("7")).toBeTruthy()
-    select(1, "diesel")
-    select(2, "mpg (US)")
-    select(0, "mi")
+    select(m.fuel, "diesel")
+    select(m.unit.replace("{field}", m.economy), "mpg (US)")
+    select(m.unit.replace("{field}", m.distance), "mi")
     fill(m.economy, "25")
     expect(screen.getByText("4 US gal")).toBeTruthy()
     click(m.copy)

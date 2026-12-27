@@ -72,7 +72,7 @@ export function calculate(input: Trip, lang: string) {
     const parsed = parseDecimalText(
       text.replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
       lang === "th" ? "th-u-nu-thai" : lang,
-      { allowGrouping: false }
+      { allowGrouping: key === "distance" }
     )
     if (parsed.kind === "valid") {
       const n = new D(parsed.value)

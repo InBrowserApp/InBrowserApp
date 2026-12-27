@@ -52,7 +52,12 @@ export default function CarEmissionsCalculator({
             value={input[key]}
             aria-invalid={!!error}
             aria-describedby={error ? id + key + "-error" : undefined}
-            onChange={(e) => setInput({ ...input, [key]: e.target.value })}
+            onChange={(e) =>
+              setInput({
+                ...input,
+                [key]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+              })
+            }
           />
           {unit && (
             <select
@@ -95,8 +100,6 @@ export default function CarEmissionsCalculator({
       [m.share, format(share, lang) + " kg"],
     ]
     const rows = [
-      [m.distance, input.distance.trim() + " " + input.distanceUnit],
-      [m.people, input.people.trim()],
       [m.intensity, format(intensity, lang) + " g/" + input.distanceUnit],
       ...(fuel ? [[m.used, format(fuel.amount, lang) + " " + fuel.unit]] : []),
     ]
@@ -109,7 +112,18 @@ export default function CarEmissionsCalculator({
         (factors[input.fuel] / 1000).toLocaleString(lang) +
         " kg CO₂\u2069"
     const copy = [
-      ...[...primary, ...rows].map((row) => row.join(" · ")),
+      ...[
+        ...primary,
+        [m.distance, input.distance.trim() + " " + input.distanceUnit],
+        [m.people, input.people.trim()],
+        [
+          m[input.mode],
+          input[input.mode].trim() +
+            " " +
+            input[input.mode === "economy" ? "economyUnit" : "ratingUnit"],
+        ],
+        ...rows,
+      ].map((row) => row.join(" · ")),
       factor,
       m.scope,
     ]
@@ -144,15 +158,14 @@ export default function CarEmissionsCalculator({
             </p>
           )}
         </div>
-        <div>
-          <ToolCopyButton
-            key={copy}
-            value={copy}
-            copyLabel={m.copy}
-            copiedLabel={m.copied}
-            failedLabel={m.copyFailed}
-          />
-        </div>
+        <ToolCopyButton
+          className={action + " justify-self-start"}
+          key={copy}
+          value={copy}
+          copyLabel={m.copy}
+          copiedLabel={m.copied}
+          failedLabel={m.copyFailed}
+        />
         <p className="text-sm leading-relaxed text-muted-foreground">
           {m.scope}
         </p>
