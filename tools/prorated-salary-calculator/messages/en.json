@@ -1,0 +1,23 @@
+{
+  "salary": "Gross monthly salary",
+  "month": "Pay month",
+  "first": "First day employed",
+  "last": "Last day employed",
+  "schedule": "Scheduled workdays",
+  "leave": "Unpaid dates",
+  "hint": "Select full unpaid dates below. Both employment dates count. Changing the month resets the dates.",
+  "reset": "Reset dates",
+  "invalid": "Enter a positive salary with up to 9 whole digits and 2 decimal places.",
+  "invalidMonth": "Enter a valid month in YYYY-MM format.",
+  "order": "The last day must be on or after the first.",
+  "missing": "Select at least one workday.",
+  "empty": "Enter your full monthly salary to compare estimates.",
+  "result": "Estimated gross pay",
+  "work": "Workdays",
+  "calendar": "Calendar days",
+  "days": "Paid days / days in month",
+  "note": "Use the method in your payroll policy. Taxes and deductions are excluded.",
+  "copy": "Copy comparison",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

@@ -136655,6 +136655,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "prorated-salary-calculator",
+    category: "finance",
+    secondaryCategories: ["time"],
+    icon: "banknote",
+    tags: [
+      "prorated salary calculator",
+      "pro rata salary",
+      "partial month salary",
+      "incomplete month",
+      "unpaid leave",
+      "gross pay",
+      "first paycheck",
+      "final paycheck",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الراتب الجزئي",
+        description:
+          "قدّر الراتب الإجمالي لجزء من الشهر عند بدء العمل أو تركه أو أخذ إجازة غير مدفوعة، وقارن طريقتي أيام العمل والأيام التقويمية.",
+      },
+      de: {
+        name: "Anteiliges Monatsgehalt berechnen",
+        description:
+          "Schätze das Bruttogehalt für einen Teilmonat bei Eintritt, Austritt oder unbezahltem Urlaub. Vergleiche Arbeits- und Kalendertage anhand deines Wochenplans.",
+      },
+      en: {
+        name: "Prorated Salary Calculator",
+        description:
+          "Estimate gross pay for a partial month when starting or leaving a job or taking unpaid leave. Compare workday and calendar-day methods using your weekly schedule.",
+      },
+      es: {
+        name: "Calculadora de salario prorrateado",
+        description:
+          "Estima el salario bruto de un mes parcial por alta, baja o permiso no remunerado. Compara métodos por días laborales y naturales según tu horario semanal.",
+      },
+      fr: {
+        name: "Calculateur de salaire au prorata",
+        description:
+          "Estimez le salaire brut pour un mois incomplet lors d’une embauche, d’un départ ou d’un congé sans solde. Comparez jours travaillés et calendaires selon votre planning.",
+      },
+      he: {
+        name: "מחשבון שכר יחסי",
+        description:
+          "העריכו שכר ברוטו לחלק מחודש בעת תחילת עבודה, עזיבה או חופשה ללא תשלום. השוו שיטות ימי עבודה וימים קלנדריים.",
+      },
+      hi: {
+        name: "आनुपातिक वेतन कैलकुलेटर",
+        description:
+          "नौकरी शुरू या छोड़ने अथवा अवैतनिक छुट्टी पर आंशिक महीने का सकल वेतन अनुमानित करें। कार्यदिवस और कैलेंडर दिन की विधियों की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Gaji Prorata",
+        description:
+          "Perkirakan gaji bruto untuk sebagian bulan saat mulai, berhenti, atau mengambil cuti tidak dibayar. Bandingkan metode hari kerja dan kalender.",
+      },
+      it: {
+        name: "Calcolatore stipendio mensile proporzionale",
+        description:
+          "Stima la retribuzione lorda per un mese parziale in caso di assunzione, cessazione o assenza non retribuita. Confronta giorni lavorativi e di calendario secondo l’orario settimanale.",
+      },
+      ja: {
+        name: "給与の日割り計算ツール",
+        description:
+          "月途中の入社・退職や無給休暇に伴う額面給与を推定します。週の勤務予定に基づき、所定労働日数と暦日数による方法を比較できます。",
+      },
+      ko: {
+        name: "급여 일할 계산기",
+        description:
+          "월중 입사, 퇴사 또는 무급 휴가 시 세전 급여를 추정합니다. 주간 근무 일정에 따라 근무일과 달력일 방식의 결과를 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Gaji Prorata",
+        description:
+          "Anggarkan gaji kasar bagi sebahagian bulan ketika mula atau berhenti kerja atau mengambil cuti tanpa gaji. Bandingkan kaedah hari bekerja dan hari kalendar.",
+      },
+      nl: {
+        name: "Salaris naar rato berekenen",
+        description:
+          "Schat het brutoloon voor een gedeeltelijke maand bij indiensttreding, vertrek of onbetaald verlof. Vergelijk werkdag- en kalenderdagmethoden met je weekrooster.",
+      },
+      no: {
+        name: "Kalkulator for forholdsmessig månedslønn",
+        description:
+          "Beregn anslått bruttolønn for en del av måneden ved oppstart, avslutning eller ulønnet permisjon. Sammenlign arbeidsdager og kalenderdager med ukeplanen din.",
+      },
+      pl: {
+        name: "Kalkulator wynagrodzenia za część miesiąca",
+        description:
+          "Oszacuj wynagrodzenie brutto za niepełny miesiąc przy rozpoczęciu lub zakończeniu pracy albo urlopie bezpłatnym. Porównaj metody dni roboczych i kalendarzowych według tygodniowego grafiku.",
+      },
+      pt: {
+        name: "Calculadora de salário proporcional",
+        description:
+          "Estime o salário bruto de um mês parcial por admissão, desligamento ou licença não remunerada. Compare dias úteis e corridos conforme sua jornada semanal.",
+      },
+      ru: {
+        name: "Калькулятор зарплаты за неполный месяц",
+        description:
+          "Оцените зарплату до вычетов при приёме, увольнении или неоплачиваемом отпуске в течение месяца. Сравните методы рабочих и календарных дней с учётом недельного графика.",
+      },
+      sv: {
+        name: "Kalkylator för proportionell månadslön",
+        description:
+          "Uppskatta bruttolön för en del av månaden vid anställning, avslut eller obetald ledighet. Jämför arbetsdagar och kalenderdagar med ditt veckoschema.",
+      },
+      th: {
+        name: "เครื่องคำนวณเงินเดือนตามส่วน",
+        description:
+          "ประมาณเงินเดือนก่อนหักสำหรับเดือนที่ทำงานไม่เต็มเมื่อเริ่มงาน ลาออก หรือลาโดยไม่รับค่าจ้าง เปรียบเทียบวิธีวันทำงานและวันปฏิทิน",
+      },
+      tr: {
+        name: "Kısmi Aylık Maaş Hesaplayıcı",
+        description:
+          "İşe başlama, işten ayrılma veya ücretsiz izin nedeniyle eksik bir ayın brüt ücretini tahmin edin. Haftalık çalışma düzeninize göre iş günü ve takvim günü yöntemlerini karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính lương theo tỷ lệ",
+        description:
+          "Ước tính lương gộp cho tháng làm việc không trọn khi bắt đầu, nghỉ việc hoặc nghỉ không lương. So sánh cách tính theo ngày làm việc và ngày lịch.",
+      },
+      "zh-CN": {
+        name: "月薪按天折算计算器",
+        description:
+          "入职或离职当月工资怎么算？输入税前月薪和在职日期，标记无薪假，对比按工作日和自然日折算的工资。",
+      },
+      "zh-TW": {
+        name: "未滿月薪資試算",
+        description:
+          "試算到職、離職當月或請無薪假時的薪資。輸入稅前月薪與在職日期，比較按工作日和日曆日計算的金額。",
+      },
+    },
+    relatedTools: [
+      "hourly-to-salary-calculator",
+      "business-days-calculator",
+      "work-hours-calculator",
+      "pto-accrual-calculator",
+    ],
+  },
+  {
     slug: "protect-pdf",
     category: "pdf",
     icon: "lock",
@@ -326308,6 +326447,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "monthly-budget-calculator",
       "bill-splitter",
       "rental-yield-calculator",
+    ],
+  },
+  "prorated-salary-calculator": {
+    slug: "prorated-salary-calculator",
+    category: "finance",
+    secondaryCategories: ["time"],
+    icon: "banknote",
+    tags: [
+      "prorated salary calculator",
+      "pro rata salary",
+      "partial month salary",
+      "incomplete month",
+      "unpaid leave",
+      "gross pay",
+      "first paycheck",
+      "final paycheck",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الراتب الجزئي",
+        description:
+          "قدّر الراتب الإجمالي لجزء من الشهر عند بدء العمل أو تركه أو أخذ إجازة غير مدفوعة، وقارن طريقتي أيام العمل والأيام التقويمية.",
+      },
+      de: {
+        name: "Anteiliges Monatsgehalt berechnen",
+        description:
+          "Schätze das Bruttogehalt für einen Teilmonat bei Eintritt, Austritt oder unbezahltem Urlaub. Vergleiche Arbeits- und Kalendertage anhand deines Wochenplans.",
+      },
+      en: {
+        name: "Prorated Salary Calculator",
+        description:
+          "Estimate gross pay for a partial month when starting or leaving a job or taking unpaid leave. Compare workday and calendar-day methods using your weekly schedule.",
+      },
+      es: {
+        name: "Calculadora de salario prorrateado",
+        description:
+          "Estima el salario bruto de un mes parcial por alta, baja o permiso no remunerado. Compara métodos por días laborales y naturales según tu horario semanal.",
+      },
+      fr: {
+        name: "Calculateur de salaire au prorata",
+        description:
+          "Estimez le salaire brut pour un mois incomplet lors d’une embauche, d’un départ ou d’un congé sans solde. Comparez jours travaillés et calendaires selon votre planning.",
+      },
+      he: {
+        name: "מחשבון שכר יחסי",
+        description:
+          "העריכו שכר ברוטו לחלק מחודש בעת תחילת עבודה, עזיבה או חופשה ללא תשלום. השוו שיטות ימי עבודה וימים קלנדריים.",
+      },
+      hi: {
+        name: "आनुपातिक वेतन कैलकुलेटर",
+        description:
+          "नौकरी शुरू या छोड़ने अथवा अवैतनिक छुट्टी पर आंशिक महीने का सकल वेतन अनुमानित करें। कार्यदिवस और कैलेंडर दिन की विधियों की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Gaji Prorata",
+        description:
+          "Perkirakan gaji bruto untuk sebagian bulan saat mulai, berhenti, atau mengambil cuti tidak dibayar. Bandingkan metode hari kerja dan kalender.",
+      },
+      it: {
+        name: "Calcolatore stipendio mensile proporzionale",
+        description:
+          "Stima la retribuzione lorda per un mese parziale in caso di assunzione, cessazione o assenza non retribuita. Confronta giorni lavorativi e di calendario secondo l’orario settimanale.",
+      },
+      ja: {
+        name: "給与の日割り計算ツール",
+        description:
+          "月途中の入社・退職や無給休暇に伴う額面給与を推定します。週の勤務予定に基づき、所定労働日数と暦日数による方法を比較できます。",
+      },
+      ko: {
+        name: "급여 일할 계산기",
+        description:
+          "월중 입사, 퇴사 또는 무급 휴가 시 세전 급여를 추정합니다. 주간 근무 일정에 따라 근무일과 달력일 방식의 결과를 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Gaji Prorata",
+        description:
+          "Anggarkan gaji kasar bagi sebahagian bulan ketika mula atau berhenti kerja atau mengambil cuti tanpa gaji. Bandingkan kaedah hari bekerja dan hari kalendar.",
+      },
+      nl: {
+        name: "Salaris naar rato berekenen",
+        description:
+          "Schat het brutoloon voor een gedeeltelijke maand bij indiensttreding, vertrek of onbetaald verlof. Vergelijk werkdag- en kalenderdagmethoden met je weekrooster.",
+      },
+      no: {
+        name: "Kalkulator for forholdsmessig månedslønn",
+        description:
+          "Beregn anslått bruttolønn for en del av måneden ved oppstart, avslutning eller ulønnet permisjon. Sammenlign arbeidsdager og kalenderdager med ukeplanen din.",
+      },
+      pl: {
+        name: "Kalkulator wynagrodzenia za część miesiąca",
+        description:
+          "Oszacuj wynagrodzenie brutto za niepełny miesiąc przy rozpoczęciu lub zakończeniu pracy albo urlopie bezpłatnym. Porównaj metody dni roboczych i kalendarzowych według tygodniowego grafiku.",
+      },
+      pt: {
+        name: "Calculadora de salário proporcional",
+        description:
+          "Estime o salário bruto de um mês parcial por admissão, desligamento ou licença não remunerada. Compare dias úteis e corridos conforme sua jornada semanal.",
+      },
+      ru: {
+        name: "Калькулятор зарплаты за неполный месяц",
+        description:
+          "Оцените зарплату до вычетов при приёме, увольнении или неоплачиваемом отпуске в течение месяца. Сравните методы рабочих и календарных дней с учётом недельного графика.",
+      },
+      sv: {
+        name: "Kalkylator för proportionell månadslön",
+        description:
+          "Uppskatta bruttolön för en del av månaden vid anställning, avslut eller obetald ledighet. Jämför arbetsdagar och kalenderdagar med ditt veckoschema.",
+      },
+      th: {
+        name: "เครื่องคำนวณเงินเดือนตามส่วน",
+        description:
+          "ประมาณเงินเดือนก่อนหักสำหรับเดือนที่ทำงานไม่เต็มเมื่อเริ่มงาน ลาออก หรือลาโดยไม่รับค่าจ้าง เปรียบเทียบวิธีวันทำงานและวันปฏิทิน",
+      },
+      tr: {
+        name: "Kısmi Aylık Maaş Hesaplayıcı",
+        description:
+          "İşe başlama, işten ayrılma veya ücretsiz izin nedeniyle eksik bir ayın brüt ücretini tahmin edin. Haftalık çalışma düzeninize göre iş günü ve takvim günü yöntemlerini karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính lương theo tỷ lệ",
+        description:
+          "Ước tính lương gộp cho tháng làm việc không trọn khi bắt đầu, nghỉ việc hoặc nghỉ không lương. So sánh cách tính theo ngày làm việc và ngày lịch.",
+      },
+      "zh-CN": {
+        name: "月薪按天折算计算器",
+        description:
+          "入职或离职当月工资怎么算？输入税前月薪和在职日期，标记无薪假，对比按工作日和自然日折算的工资。",
+      },
+      "zh-TW": {
+        name: "未滿月薪資試算",
+        description:
+          "試算到職、離職當月或請無薪假時的薪資。輸入稅前月薪與在職日期，比較按工作日和日曆日計算的金額。",
+      },
+    },
+    relatedTools: [
+      "hourly-to-salary-calculator",
+      "business-days-calculator",
+      "work-hours-calculator",
+      "pto-accrual-calculator",
     ],
   },
   "protect-pdf": {

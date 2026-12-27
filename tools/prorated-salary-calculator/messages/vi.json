@@ -1,0 +1,23 @@
+{
+  "salary": "Lương gộp tháng",
+  "month": "Tháng trả lương",
+  "first": "Ngày làm việc đầu tiên",
+  "last": "Ngày làm việc cuối cùng",
+  "schedule": "Ngày làm việc theo lịch",
+  "leave": "Ngày không lương",
+  "hint": "Chọn các ngày không lương trọn ngày bên dưới. Tính cả ngày đầu và cuối làm việc. Đổi tháng sẽ đặt lại ngày.",
+  "reset": "Đặt lại ngày",
+  "invalid": "Nhập lương dương với tối đa 9 chữ số nguyên và 2 chữ số thập phân.",
+  "invalidMonth": "Nhập tháng hợp lệ theo YYYY-MM.",
+  "order": "Ngày cuối phải bằng hoặc sau ngày đầu.",
+  "missing": "Chọn ít nhất một ngày làm việc.",
+  "empty": "Nhập lương tháng đầy đủ để so sánh ước tính.",
+  "result": "Lương gộp ước tính",
+  "work": "Ngày làm việc",
+  "calendar": "Ngày lịch",
+  "days": "Ngày được trả / ngày trong tháng",
+  "note": "Dùng phương pháp theo chính sách lương. Chưa gồm thuế và khoản khấu trừ.",
+  "copy": "Sao chép so sánh",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

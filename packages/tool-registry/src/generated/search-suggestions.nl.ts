@@ -5093,6 +5093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prorated-rent-calculator",
   },
   {
+    category: "finance",
+    name: "Salaris naar rato berekenen",
+    slug: "prorated-salary-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF beveiligen met een wachtwoord",
     slug: "protect-pdf",

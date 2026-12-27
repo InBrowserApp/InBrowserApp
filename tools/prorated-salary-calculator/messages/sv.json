@@ -1,0 +1,23 @@
+{
+  "salary": "Bruttomånadslön",
+  "month": "Lönemånad",
+  "first": "Första anställningsdag",
+  "last": "Sista anställningsdag",
+  "schedule": "Schemalagda arbetsdagar",
+  "leave": "Obetalda dagar",
+  "hint": "Välj hela obetalda dagar nedan. Båda anställningsdatumen räknas. Datum återställs när månaden ändras.",
+  "reset": "Återställ datum",
+  "invalid": "Ange en positiv lön med högst 9 heltalssiffror och 2 decimaler.",
+  "invalidMonth": "Ange en giltig månad i formatet YYYY-MM.",
+  "order": "Sista dagen måste vara samma som eller efter den första.",
+  "missing": "Välj minst en arbetsdag.",
+  "empty": "Ange full månadslön för att jämföra uppskattningar.",
+  "result": "Uppskattad bruttolön",
+  "work": "Arbetsdagar",
+  "calendar": "Kalenderdagar",
+  "days": "Betalda dagar / dagar i månaden",
+  "note": "Använd metoden i era lönerutiner. Skatt och avdrag ingår inte.",
+  "copy": "Kopiera jämförelse",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

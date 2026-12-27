@@ -1,0 +1,23 @@
+{
+  "salary": "Brüt aylık maaş",
+  "month": "Ücret ayı",
+  "first": "İlk çalışma günü",
+  "last": "Son çalışma günü",
+  "schedule": "Planlanan iş günleri",
+  "leave": "Ücretsiz günler",
+  "hint": "Aşağıdan tam gün ücretsiz tarihleri seçin. İlk ve son çalışma günleri hesaba katılır. Ay değişince tarihler sıfırlanır.",
+  "reset": "Tarihleri sıfırla",
+  "invalid": "En fazla 9 tam ve 2 ondalık basamaklı pozitif maaş girin.",
+  "invalidMonth": "YYYY-MM biçiminde geçerli bir ay girin.",
+  "order": "Son gün ilk günden önce olamaz.",
+  "missing": "En az bir iş günü seçin.",
+  "empty": "Tahminleri karşılaştırmak için tam aylık maaşınızı girin.",
+  "result": "Tahmini brüt ücret",
+  "work": "İş günleri",
+  "calendar": "Takvim günleri",
+  "days": "Ücretli günler / ayın günleri",
+  "note": "Bordro politikanızdaki yöntemi kullanın. Vergi ve kesintiler hariçtir.",
+  "copy": "Karşılaştırmayı kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

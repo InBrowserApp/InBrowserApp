@@ -5093,6 +5093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prorated-rent-calculator",
   },
   {
+    category: "finance",
+    name: "Kısmi Aylık Maaş Hesaplayıcı",
+    slug: "prorated-salary-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF’yi Parolayla Koru",
     slug: "protect-pdf",

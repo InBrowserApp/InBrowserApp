@@ -1,0 +1,23 @@
+{
+  "salary": "Salario bruto mensual",
+  "month": "Mes de pago",
+  "first": "Primer día de empleo",
+  "last": "Último día de empleo",
+  "schedule": "Días laborales programados",
+  "leave": "Días no remunerados",
+  "hint": "Selecciona abajo días completos no remunerados. Ambas fechas de empleo cuentan. Cambiar el mes restablece las fechas.",
+  "reset": "Restablecer fechas",
+  "invalid": "Introduce un salario positivo con hasta 9 dígitos enteros y 2 decimales.",
+  "invalidMonth": "Introduce un mes válido en formato YYYY-MM.",
+  "order": "El último día debe ser igual o posterior al primero.",
+  "missing": "Selecciona al menos un día laboral.",
+  "empty": "Introduce tu salario mensual completo para comparar.",
+  "result": "Salario bruto estimado",
+  "work": "Días laborales",
+  "calendar": "Días naturales",
+  "days": "Días pagados / días del mes",
+  "note": "Usa el método de tu política de nómina. Se excluyen impuestos y deducciones.",
+  "copy": "Copiar comparación",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

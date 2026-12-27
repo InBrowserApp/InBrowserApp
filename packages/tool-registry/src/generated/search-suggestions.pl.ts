@@ -5093,6 +5093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prorated-rent-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator wynagrodzenia za część miesiąca",
+    slug: "prorated-salary-calculator",
+  },
+  {
     category: "pdf",
     name: "Zabezpiecz PDF hasłem",
     slug: "protect-pdf",

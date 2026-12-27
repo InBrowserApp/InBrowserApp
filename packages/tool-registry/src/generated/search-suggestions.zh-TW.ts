@@ -5093,6 +5093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prorated-rent-calculator",
   },
   {
+    category: "finance",
+    name: "未滿月薪資試算",
+    slug: "prorated-salary-calculator",
+  },
+  {
     category: "pdf",
     name: "為 PDF 設定密碼",
     slug: "protect-pdf",

@@ -1,0 +1,23 @@
+{
+  "salary": "Bruttomonatsgehalt",
+  "month": "Abrechnungsmonat",
+  "first": "Erster Beschäftigungstag",
+  "last": "Letzter Beschäftigungstag",
+  "schedule": "Geplante Arbeitstage",
+  "leave": "Unbezahlte Tage",
+  "hint": "Wähle unten ganze unbezahlte Tage. Beide Beschäftigungsdaten zählen mit. Ein Monatswechsel setzt die Daten zurück.",
+  "reset": "Daten zurücksetzen",
+  "invalid": "Gib ein positives Gehalt mit höchstens 9 Vorkomma- und 2 Nachkommastellen ein.",
+  "invalidMonth": "Gib einen gültigen Monat im Format YYYY-MM ein.",
+  "order": "Der letzte Tag muss am oder nach dem ersten liegen.",
+  "missing": "Wähle mindestens einen Arbeitstag.",
+  "empty": "Gib dein volles Monatsgehalt für den Vergleich ein.",
+  "result": "Geschätztes Bruttogehalt",
+  "work": "Arbeitstage",
+  "calendar": "Kalendertage",
+  "days": "Bezahlte Tage / Tage im Monat",
+  "note": "Verwende die Methode deiner Lohnabrechnung. Steuern und Abzüge sind ausgeschlossen.",
+  "copy": "Vergleich kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

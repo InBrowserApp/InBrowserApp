@@ -5093,6 +5093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prorated-rent-calculator",
   },
   {
+    category: "finance",
+    name: "Công cụ tính lương theo tỷ lệ",
+    slug: "prorated-salary-calculator",
+  },
+  {
     category: "pdf",
     name: "Đặt mật khẩu cho PDF",
     slug: "protect-pdf",

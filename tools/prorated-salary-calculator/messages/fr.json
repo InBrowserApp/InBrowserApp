@@ -1,0 +1,23 @@
+{
+  "salary": "Salaire mensuel brut",
+  "month": "Mois de paie",
+  "first": "Premier jour d’emploi",
+  "last": "Dernier jour d’emploi",
+  "schedule": "Jours de travail prévus",
+  "leave": "Jours non payés",
+  "hint": "Sélectionnez ci-dessous les journées entières non payées. Les deux dates d’emploi comptent. Changer de mois réinitialise les dates.",
+  "reset": "Réinitialiser les dates",
+  "invalid": "Saisissez un salaire positif avec au maximum 9 chiffres entiers et 2 décimales.",
+  "invalidMonth": "Saisissez un mois valide au format YYYY-MM.",
+  "order": "Le dernier jour doit être égal ou postérieur au premier.",
+  "missing": "Sélectionnez au moins un jour travaillé.",
+  "empty": "Saisissez votre salaire mensuel complet pour comparer.",
+  "result": "Salaire brut estimé",
+  "work": "Jours travaillés",
+  "calendar": "Jours calendaires",
+  "days": "Jours payés / jours du mois",
+  "note": "Utilisez la méthode de votre paie. Impôts et retenues sont exclus.",
+  "copy": "Copier la comparaison",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}
