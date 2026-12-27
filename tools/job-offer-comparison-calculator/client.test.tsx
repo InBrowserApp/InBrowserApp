@@ -82,6 +82,21 @@ test("accepts localized grouping, decimal marks and digits", () => {
   }
 })
 
+test("accepts pasted salaries from the guide but rejects malformed groups", () => {
+  for (const lang of ["es", "fr", "no", "pl", "ru", "sv"]) {
+    const result = calculate(offers({ base: "80 000,25" }), lang).result
+    expect(result?.a.recurring.toString()).toBe("80000.25")
+    expect(calculate(offers({ base: "80 00" }), lang).result).toBeUndefined()
+  }
+  for (const [lang, base] of [
+    ["de", "0.125"],
+    ["en", "0,125"],
+    ["ar", "٠٬١٢٥"],
+  ] as const) {
+    expect(calculate(offers({ base }), lang).result).toBeUndefined()
+  }
+})
+
 test("rejects negative amounts, percentages, exponents and excess precision on either side", () => {
   for (const bad of [
     "-5",
@@ -109,6 +124,7 @@ test("swaps all six amounts, copies the comparison and hides stale results on er
   const field = input(m.a + " " + m.base)
   expect(screen.getByText(m.prompt)).toBeDefined()
   click(m.example)
+  expect(document.activeElement).not.toBe(field)
   expect(field.value).toBe("80000")
   expect(screen.getByText("86,000")).toBeDefined()
   click(m.copy)

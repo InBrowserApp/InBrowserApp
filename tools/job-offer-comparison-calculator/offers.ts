@@ -42,9 +42,19 @@ export const example: Offers = {
 }
 
 function amount(raw: string, lang: string) {
-  const text = raw.trim().replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
-  if (text.length > 24) return
-  const parsed = parseDecimalText(text, lang)
+  if (raw.length > 24) return
+  let text = raw.replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
+  if (/\s/.test(text)) {
+    const group = new Intl.NumberFormat(lang)
+      .formatToParts(12345)
+      .find((part) => part.type === "group")!.value
+    if (!group.trim() || lang === "es")
+      text = text.replace(/[ \u00a0\u202f]/g, group)
+  }
+  // A fractional amount like 0,125 must never become 125.
+  const parsed = parseDecimalText(text, lang, {
+    allowGrouping: !/^\+?[0٠०๐]/u.test(text),
+  })
   if (
     parsed.kind === "valid" &&
     /^\+?\d{1,12}(?:\.\d{0,2})?$/.test(parsed.value)

@@ -72,7 +72,7 @@ export default function JobOfferComparisonCalculator({
             className={action}
             onClick={() => {
               setInput(empty ? example : blank)
-              first.current?.focus()
+              if (!empty) first.current?.focus()
             }}
           >
             {empty ? <BookOpen /> : <Eraser />}
