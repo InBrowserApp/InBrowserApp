@@ -133,6 +133,7 @@
     "@tool/belt-length-calculator": "workspace:*",
     "@tool/bend-allowance-calculator": "workspace:*",
     "@tool/bibliography-converter": "workspace:*",
+    "@tool/bibtex-to-csv-converter": "workspace:*",
     "@tool/bic-swift-validator": "workspace:*",
     "@tool/bike-gear-calculator": "workspace:*",
     "@tool/bilingual-subtitle-merger": "workspace:*",

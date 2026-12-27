@@ -1,0 +1,4 @@
+{
+  "name": "BibTeX naar CSV-converter",
+  "description": "Converteer een BibTeX-bestand met extensie .bib naar CSV voor Excel of Google Sheets. Exporteer citatiesleutels, titels, auteurs, DOI’s en aangepaste velden in de browser, één rij per referentie."
+}

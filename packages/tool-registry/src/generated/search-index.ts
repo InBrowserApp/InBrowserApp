@@ -16498,6 +16498,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "bibtex-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["text"],
+    icon: "book-open",
+    tags: [
+      "BibTeX to CSV",
+      "BibTeX to Excel",
+      "BIB to CSV",
+      "BibLaTeX",
+      "Zotero",
+      "JabRef",
+      "citation keys",
+      "reference list",
+      "literature review",
+    ],
+    locales: {
+      ar: {
+        name: "محول BibTeX إلى CSV",
+        description:
+          "حوّل ملف BibTeX بامتداد .bib إلى CSV لاستخدامه في Excel أو Google Sheets. صدّر مفاتيح الاستشهاد والعناوين والمؤلفين ومعرّفات DOI والحقول المخصصة في متصفحك في صف لكل مرجع.",
+      },
+      de: {
+        name: "BibTeX-zu-CSV-Konverter",
+        description:
+          "Eine BibTeX-Datei im Format .bib in CSV für Excel oder Google Sheets umwandeln. Zitierschlüssel, Titel, Autoren, DOIs und eigene Felder im Browser exportieren, eine Zeile pro Referenz.",
+      },
+      en: {
+        name: "BibTeX to CSV Converter",
+        description:
+          "Convert a BibTeX .bib file to CSV for Excel or Google Sheets. Export citation keys, titles, authors, DOIs and custom fields in your browser, one row per reference.",
+      },
+      es: {
+        name: "Conversor de BibTeX a CSV",
+        description:
+          "Convierte un archivo BibTeX .bib a CSV para Excel o Google Sheets. Exporta claves de cita, títulos, autores, DOI y campos personalizados en el navegador, una fila por referencia.",
+      },
+      fr: {
+        name: "Convertisseur BibTeX vers CSV",
+        description:
+          "Convertissez un fichier BibTeX .bib en CSV pour Excel ou Google Sheets. Exportez les clés de citation, titres, auteurs, DOI et champs personnalisés dans le navigateur, une ligne par référence.",
+      },
+      he: {
+        name: "ממיר BibTeX ל־CSV",
+        description:
+          "המרת קובץ BibTeX בסיומת .bib ל־CSV עבור Excel או Google Sheets. ייצוא מפתחות ציטוט, כותרות, מחברים, מזהי DOI ושדות מותאמים בדפדפן, בשורה לכל מקור.",
+      },
+      hi: {
+        name: "BibTeX से CSV कन्वर्टर",
+        description:
+          "BibTeX .bib फ़ाइल को Excel या Google Sheets के लिए CSV में बदलें। ब्राउज़र में उद्धरण कुंजी, शीर्षक, लेखक, DOI और कस्टम फ़ील्ड निर्यात करें। हर संदर्भ एक पंक्ति में होगा।",
+      },
+      id: {
+        name: "Konverter BibTeX ke CSV",
+        description:
+          "Ubah berkas BibTeX .bib menjadi CSV untuk Excel atau Google Sheets. Ekspor kunci sitasi, judul, penulis, DOI, dan bidang khusus di browser, satu baris per referensi.",
+      },
+      it: {
+        name: "Convertitore da BibTeX a CSV",
+        description:
+          "Converti un file BibTeX .bib in CSV per Excel o Google Sheets. Esporta chiavi di citazione, titoli, autori, DOI e campi personalizzati nel browser, una riga per riferimento.",
+      },
+      ja: {
+        name: "BibTeX CSV 変換",
+        description:
+          "BibTeX の .bib ファイルを Excel や Google スプレッドシート向けの CSV に変換します。引用キー、タイトル、著者、DOI、カスタムフィールドをブラウザーで書き出し、文献ごとに1行にまとめます。",
+      },
+      ko: {
+        name: "BibTeX CSV 변환기",
+        description:
+          "BibTeX .bib 파일을 Excel 또는 Google 스프레드시트용 CSV로 변환합니다. 브라우저에서 인용 키, 제목, 저자, DOI와 사용자 지정 필드를 내보내며 참고문헌마다 한 행을 만듭니다.",
+      },
+      ms: {
+        name: "Penukar BibTeX kepada CSV",
+        description:
+          "Tukar fail BibTeX .bib kepada CSV untuk Excel atau Google Sheets. Eksport kunci petikan, tajuk, pengarang, DOI dan medan tersuai dalam pelayar, satu baris bagi setiap rujukan.",
+      },
+      nl: {
+        name: "BibTeX naar CSV-converter",
+        description:
+          "Converteer een BibTeX-bestand met extensie .bib naar CSV voor Excel of Google Sheets. Exporteer citatiesleutels, titels, auteurs, DOI’s en aangepaste velden in de browser, één rij per referentie.",
+      },
+      no: {
+        name: "BibTeX til CSV-konverterer",
+        description:
+          "Konverter en BibTeX-fil med endelsen .bib til CSV for Excel eller Google Sheets. Eksporter siteringsnøkler, titler, forfattere, DOI-er og egendefinerte felt i nettleseren, én rad per referanse.",
+      },
+      pl: {
+        name: "Konwerter BibTeX na CSV",
+        description:
+          "Konwertuj plik BibTeX .bib do CSV dla programów Excel i Google Sheets. Eksportuj w przeglądarce klucze cytowań, tytuły, autorów, identyfikatory DOI i pola własne, po jednym wierszu na źródło.",
+      },
+      pt: {
+        name: "Conversor de BibTeX para CSV",
+        description:
+          "Converta um ficheiro BibTeX .bib em CSV para Excel ou Google Sheets. Exporte chaves de citação, títulos, autores, DOI e campos personalizados no navegador, uma linha por referência.",
+      },
+      ru: {
+        name: "Конвертер BibTeX в CSV",
+        description:
+          "Преобразуйте файл BibTeX .bib в CSV для Excel или Google Sheets. Экспортируйте ключи цитирования, названия, авторов, DOI и пользовательские поля в браузере, по одной строке на источник.",
+      },
+      sv: {
+        name: "BibTeX till CSV-konverterare",
+        description:
+          "Konvertera en BibTeX-fil med ändelsen .bib till CSV för Excel eller Google Sheets. Exportera citeringsnycklar, titlar, författare, DOI och egna fält i webbläsaren, en rad per referens.",
+      },
+      th: {
+        name: "ตัวแปลง BibTeX เป็น CSV",
+        description:
+          "แปลงไฟล์ BibTeX .bib เป็น CSV สำหรับ Excel หรือ Google Sheets ส่งออกคีย์อ้างอิง ชื่อเรื่อง ผู้แต่ง DOI และฟิลด์กำหนดเองในเบราว์เซอร์ โดยแต่ละรายการอยู่หนึ่งแถว",
+      },
+      tr: {
+        name: "BibTeX’ten CSV’ye Dönüştürücü",
+        description:
+          "BibTeX .bib dosyasını Excel veya Google Sheets için CSV’ye dönüştürün. Atıf anahtarlarını, başlıkları, yazarları, DOI bilgilerini ve özel alanları tarayıcınızda her kaynak için bir satır olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Công cụ chuyển BibTeX sang CSV",
+        description:
+          "Chuyển tệp BibTeX .bib sang CSV cho Excel hoặc Google Sheets. Xuất khóa trích dẫn, tiêu đề, tác giả, DOI và trường tùy chỉnh ngay trong trình duyệt, mỗi tài liệu một hàng.",
+      },
+      "zh-CN": {
+        name: "BibTeX 转 CSV 转换器",
+        description:
+          "将 BibTeX .bib 文件转换为适用于 Excel 或 Google Sheets 的 CSV。在浏览器中导出引用键、标题、作者、DOI 和自定义字段，每条文献占一行。",
+      },
+      "zh-TW": {
+        name: "BibTeX 轉 CSV 轉換器",
+        description:
+          "將 BibTeX .bib 檔案轉換為適用於 Excel 或 Google Sheets 的 CSV。在瀏覽器中匯出引用鍵、標題、作者、DOI 和自訂欄位，每筆文獻佔一列。",
+      },
+    },
+  },
+  {
     slug: "bic-swift-validator",
     category: "finance",
     icon: "file-text",

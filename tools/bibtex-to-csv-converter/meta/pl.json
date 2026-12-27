@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter BibTeX na CSV",
+  "description": "Konwertuj plik BibTeX .bib do CSV dla programów Excel i Google Sheets. Eksportuj w przeglądarce klucze cytowań, tytuły, autorów, identyfikatory DOI i pola własne, po jednym wierszu na źródło."
+}

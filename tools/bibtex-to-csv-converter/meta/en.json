@@ -1,0 +1,4 @@
+{
+  "name": "BibTeX to CSV Converter",
+  "description": "Convert a BibTeX .bib file to CSV for Excel or Google Sheets. Export citation keys, titles, authors, DOIs and custom fields in your browser, one row per reference."
+}
