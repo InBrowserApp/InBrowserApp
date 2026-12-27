@@ -41,7 +41,7 @@ export default function CurrentRatioCalculator({
   function field(key: Field) {
     const optional = key === "cash" || key === "due"
     const error = invalid.includes(key)
-    const inconsistent = optional && excess
+    const inconsistent = optional && excess && !!input[key].trim()
     return (
       <div className="grid min-w-0 gap-1.5">
         <Label htmlFor={id + key} className="leading-snug">
@@ -129,11 +129,12 @@ export default function CurrentRatioCalculator({
         )}
       </fieldset>
       <section className={panel + " bg-muted/30 tabular-nums"}>
-        <div role="status" aria-atomic="true" className="grid gap-3">
+        <div role="status" aria-atomic="false" className="grid gap-3">
           <dl className="grid gap-3">
             {metrics.map((k) => (
               <div
                 key={k}
+                aria-atomic="true"
                 className={
                   k === "current"
                     ? "grid gap-1"
@@ -161,7 +162,8 @@ export default function CurrentRatioCalculator({
                 <p className="text-sm">{m.zero}</p>
               ) : (
                 valid &&
-                !result.quick && (
+                !result.quick &&
+                (input.cash.trim() || input.due.trim()) && (
                   <p className="text-sm text-muted-foreground">{m.complete}</p>
                 )
               )}

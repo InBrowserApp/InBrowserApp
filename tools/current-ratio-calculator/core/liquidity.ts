@@ -40,19 +40,18 @@ export function calculate(input: Values, lang: string) {
   const subtotal = (cash ?? new D(0)).plus(due ?? 0)
   const excess = !!assets && subtotal.gt(assets)
   if (!assets || !debts) return { invalid, excess }
-  const money = new Intl.NumberFormat(lang, { maximumFractionDigits: 15 })
-  const multiples = new Intl.NumberFormat(lang, { maximumFractionDigits: 4 })
+  const numbers = new Intl.NumberFormat(lang, { maximumFractionDigits: 15 })
   function format(n: Decimal) {
-    return money.format(n.toFixed() as `${number}`)
+    return numbers.format(n.toFixed() as `${number}`)
   }
   function ratio(n: Decimal, denominator: Decimal) {
     if (denominator.isZero()) return undefined
     const exact = n.div(denominator)
     const rounded = exact.toDecimalPlaces(4)
     if (rounded.isZero() && !exact.isZero())
-      return "<" + multiples.format(0.0001) + "×"
+      return "<" + numbers.format(0.0001) + "×"
     const mark = rounded.eq(1) && !exact.eq(1) ? (exact.lt(1) ? "<" : ">") : ""
-    return mark + multiples.format(rounded.toFixed() as `${number}`) + "×"
+    return mark + format(rounded) + "×"
   }
   const capital = assets.minus(debts)
   const direction: "equal" | "above" | "below" = capital.isZero()

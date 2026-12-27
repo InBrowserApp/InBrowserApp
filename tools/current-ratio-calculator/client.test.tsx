@@ -113,3 +113,21 @@ test("explains zero liabilities in RTL clipboard text", async () => {
   expect(writeText.mock.calls[0]![0]).toContain("\u2066150,000\u2069")
   expect(writeText.mock.calls[0]![0]).toContain(m.zero)
 })
+
+test("leaves unused optional fields unflagged", () => {
+  render(<Client lang="en" messages={m} />)
+  edit("assets", "100")
+  edit("debts", "50")
+  screen.getByText("2×")
+  expect(screen.queryByText(m.complete)).toBeNull()
+  edit("cash", "101")
+  screen.getByText(m.excess)
+  expect(screen.getByLabelText(m.cash).getAttribute("aria-invalid")).toBe(
+    "true"
+  )
+  expect(screen.getByLabelText(m.due).getAttribute("aria-invalid")).toBe(
+    "false"
+  )
+  edit("cash", "100")
+  screen.getByText(m.complete)
+})
