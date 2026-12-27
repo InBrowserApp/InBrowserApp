@@ -92,6 +92,15 @@ test("copies results and products, suppresses stale results and restores the exa
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining("60\t0.25\t15")
   )
+  fill("1 1/3\n2 ?")
+  expect(screen.getByRole("status").textContent).toContain("2/3 (0.666")
+  click(m.copy)
+  await screen.findByText(m.copied)
+  expect(writeText).toHaveBeenLastCalledWith(
+    expect.stringContaining("2/3 (0.666")
+  )
+  fill("1 1/3\n2 2/3")
+  expect(screen.getByRole("status").textContent).toContain("1.666")
   fill("1 1/3\n2 1/3")
   expect(screen.getByRole("alert").textContent).toContain("0.333")
   expect(screen.queryByRole("table")).toBeNull()

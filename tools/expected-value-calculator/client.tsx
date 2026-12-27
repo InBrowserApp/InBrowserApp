@@ -1,5 +1,6 @@
 /// <reference lib="es2023.intl" />
 import { useEffect, useId, useMemo, useRef, useState } from "react"
+import { formatFraction, type Fraction } from "@workspace/fraction-math"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -38,7 +39,15 @@ export default function ExpectedValueCalculator({
       n.sd() <= 24 ? n : n.toSignificantDigits(Math.max(12, n.e + 7))
     return numbers.format(rounded.toFixed() as `${number}`)
   }
-  const num = (f: Parameters<typeof decimal>[0]) => format(decimal(f))
+  const num = (f: Fraction) => format(decimal(f))
+  function probability(f: Fraction) {
+    const n = decimal(f)
+    const exact = formatFraction(f)
+    // A rounded decimal may fail the exact total check when pasted back.
+    return (n.dp() > 20 || n.e < -7) && exact.length <= 24
+      ? exact + " (" + format(n) + ")"
+      : format(n)
+  }
   function isolate(value: string) {
     return lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value
   }
@@ -46,7 +55,7 @@ export default function ExpectedValueCalculator({
     output.line !== undefined
       ? m[output.kind].replace("{line}", output.line.toLocaleString(lang))
       : output.gap !== undefined
-        ? m[output.kind].replace("{gap}", isolate(num(output.gap)))
+        ? m[output.kind].replace("{gap}", isolate(probability(output.gap)))
         : output.kind === "limit"
           ? m.limit
           : undefined
@@ -55,7 +64,9 @@ export default function ExpectedValueCalculator({
         [m.expected, num(result.mean)],
         [m.variance, num(result.variance)],
         [m.sd, format(decimal(result.variance).sqrt())],
-        ...(result.missing ? [[m.missing, num(result.missing)] as const] : []),
+        ...(result.missing
+          ? [[m.missing, probability(result.missing)] as const]
+          : []),
       ] as const)
     : []
   const rows = result?.rows.map(({ x, p, product }) => [
@@ -64,14 +75,6 @@ export default function ExpectedValueCalculator({
     num(product),
   ])
   const headings = [m.outcome, m.probability, m.product]
-  const copy = rows
-    ? [
-        ...stats.map(([k, v]) => k + " — " + isolate(v)),
-        "",
-        headings.join("\t"),
-        ...rows.map((row) => row.join("\t")),
-      ].join("\n")
-    : ""
   return (
     <div className="grid min-w-0 gap-4 wrap-anywhere">
       <div className="grid min-w-0 gap-4 md:grid-cols-2">
@@ -123,12 +126,19 @@ export default function ExpectedValueCalculator({
         <section className={panel + " bg-muted/25 tabular-nums"}>
           <div className={bar}>
             <h2 className="font-semibold">{m.expected}</h2>
-            {copy && (
+            {rows && (
               <ToolCopyButton
                 className={action}
-                key={copy}
+                key={input}
                 disabled={!ready}
-                value={copy}
+                value={() =>
+                  [
+                    ...stats.map(([k, v]) => k + " — " + isolate(v)),
+                    "",
+                    headings.join("\t"),
+                    ...rows.map((row) => row.join("\t")),
+                  ].join("\n")
+                }
                 copyLabel={m.copy}
                 copiedLabel={m.copied}
                 failedLabel={m.failed}
@@ -159,8 +169,15 @@ export default function ExpectedValueCalculator({
       </div>
       {rows && (
         <div className="min-w-0">
-          <h2 className="mb-3 font-semibold">{m.breakdown}</h2>
-          <div className="max-h-80 overflow-auto rounded-xl border">
+          <h2 className="mb-3 font-semibold" id={id + "table"}>
+            {m.breakdown}
+          </h2>
+          <div
+            role="region"
+            aria-labelledby={id + "table"}
+            tabIndex={0}
+            className="max-h-80 overflow-auto rounded-xl border"
+          >
             <table
               aria-label={m.breakdown}
               className="w-full text-end text-xs tabular-nums sm:text-sm"

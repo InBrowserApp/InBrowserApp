@@ -26,10 +26,11 @@ export function calculate(input: string, lang: string) {
       .replace(/[％；，？]/g, (c) => c.normalize("NFKC"))
       .replaceAll("٪", "%")
     const cells = /[\t;؛]/
-    const columns = cells.test(row) ? row.split(cells) : row.trim().split(/\s+/)
+    const hasDelimiter = cells.test(row)
+    const columns = hasDelimiter ? row.split(cells) : row.trim().split(/\s+/)
     // Accept a space before or after the percent sign, but not a third column.
     if (
-      !cells.test(row) &&
+      !hasDelimiter &&
       columns.length === 3 &&
       (columns[1] === "%" || columns[2] === "%")
     ) {
