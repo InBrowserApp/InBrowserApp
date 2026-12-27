@@ -115,7 +115,6 @@ export default function TextRepeater({
                 dir="auto"
                 className="h-11 font-mono font-normal md:text-base"
                 value={custom}
-                placeholder=" | "
                 onChange={(e) => setCustom(e.target.value)}
               />
             </label>

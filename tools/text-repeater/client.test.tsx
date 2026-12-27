@@ -52,6 +52,7 @@ test("copies and exports even beyond the preview and disables stale actions", as
   expect(out.value).toBe("Go Go Go")
   change(screen.getByLabelText(m.input), "A")
   change(screen.getByRole("combobox"), "custom")
+  expect(out.value).toBe("AAA")
   change(screen.getByLabelText(m.delimiter), "|")
   change(screen.getByLabelText(m.count), "100000")
   screen.getByText(m.preview)
