@@ -4588,6 +4588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "netcdf-classic-viewer",
   },
   {
+    category: "video",
+    name: "Statystyki oglądania Netflix",
+    slug: "netflix-viewing-stats",
+  },
+  {
     category: "document",
     name: "Przeglądarka plików NFO",
     slug: "nfo-viewer",

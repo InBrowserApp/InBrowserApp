@@ -1,0 +1,4 @@
+{
+  "name": "Netflix-seerstatistikk",
+  "description": "Åpne CSV-filen med Netflix-seerhistorikk for oppføringer per år og måned, aktive dager, lengste rekke og travleste datoer. Historikken blir i nettleseren."
+}

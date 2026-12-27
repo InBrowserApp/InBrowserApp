@@ -84366,6 +84366,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "netflix-viewing-stats",
+    language: "ar",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "de",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "en",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "es",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "fr",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "he",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "hi",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "id",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "it",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "ja",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "ko",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "ms",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "nl",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "no",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "pl",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "pt",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "ru",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "sv",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "th",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "tr",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "vi",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "zh-CN",
+  },
+  {
+    slug: "netflix-viewing-stats",
+    language: "zh-TW",
+  },
+  {
     slug: "nfo-viewer",
     language: "ar",
   },
