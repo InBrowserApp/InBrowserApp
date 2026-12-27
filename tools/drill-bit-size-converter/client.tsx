@@ -28,11 +28,18 @@ export default function DrillBitSizeConverter({
     maximumFractionDigits: 6,
     useGrouping: false,
   }).format
-  const format = (value: number) =>
-    value > 0 && value < 0.0000005 ? "<" + fmt(0.000001) : fmt(value)
-  const diameter = result
-    ? format(result.mm) + " mm · " + format(result.inch) + " in"
-    : ""
+  function format(value: number) {
+    // Remove subtraction noise before rounding equal distances to six places.
+    const clean = Number(value.toFixed(12))
+    return clean < 0.000001
+      ? clean.toLocaleString(lang, {
+          notation: "scientific",
+          maximumSignificantDigits: 3,
+        })
+      : fmt(clean)
+  }
+  const metric = result && format(result.mm) + " mm"
+  const inches = result && format(result.inch) + " in"
   const rows = result?.rows.map(({ kind, nearby }) => ({
     title: m[kind],
     items: nearby.map(({ name, mm, delta, closest }) => ({
@@ -51,20 +58,23 @@ export default function DrillBitSizeConverter({
   }))
   const isolate = (value: string) =>
     lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value
-  const copy = [
-    isolate(diameter),
-    ...(rows ?? []).map(({ title, items }) => {
-      const best = items.find((item) => item.closest)!
-      return (
-        title +
-        " · " +
-        m.nearest +
-        ": " +
-        isolate(best.label + " (" + best.difference + ")")
-      )
-    }),
-    m.note,
-  ].join("\n")
+  const copy =
+    rows &&
+    (() =>
+      [
+        isolate(metric + " · " + inches),
+        ...rows.map(({ title, items }) => {
+          const best = items.find((item) => item.closest)!
+          return (
+            title +
+            " · " +
+            m.nearest +
+            ": " +
+            isolate(best.label + " (" + best.difference + ")")
+          )
+        }),
+        m.note,
+      ].join("\n"))
   return (
     <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere]">
       <div className="grid min-w-0 gap-4 lg:grid-cols-2">
@@ -96,17 +106,8 @@ export default function DrillBitSizeConverter({
             value={text}
             onChange={(e) => setText(e.target.value)}
             aria-invalid={invalid}
-            aria-describedby={invalid ? id + "-error" : id + "-hint"}
+            aria-describedby={id + "-hint"}
           />
-          {invalid && (
-            <p
-              role="alert"
-              id={id + "-error"}
-              className="text-sm text-destructive"
-            >
-              {m.error}
-            </p>
-          )}
           <div
             role="group"
             aria-label={m.examples}
@@ -125,16 +126,24 @@ export default function DrillBitSizeConverter({
               </Button>
             ))}
           </div>
-          <p className="text-sm text-muted-foreground" id={id + "-hint"}>
-            {m.hint}
+          <p
+            role={invalid ? "alert" : undefined}
+            className={
+              invalid
+                ? "text-sm text-destructive"
+                : "text-sm text-muted-foreground"
+            }
+            id={id + "-hint"}
+          >
+            {invalid ? m.error : m.hint}
           </p>
         </fieldset>
         <section className={panel}>
           <div className={bar}>
             <h2 className="font-medium">{m.diameter}</h2>
-            {result && (
+            {copy && (
               <ToolCopyButton
-                key={copy}
+                key={text}
                 disabled={!ready}
                 className={action}
                 value={copy}
@@ -154,17 +163,19 @@ export default function DrillBitSizeConverter({
                   className="text-3xl font-semibold tabular-nums"
                   dir="ltr"
                 >
-                  {format(result.mm)} mm
+                  {metric}
                 </strong>
                 <span
                   className="text-lg text-muted-foreground tabular-nums"
                   dir="ltr"
                 >
-                  {format(result.inch)} in
+                  {inches}
                 </span>
               </>
             ) : (
-              <p className="text-sm text-muted-foreground">{m.empty}</p>
+              <p className="text-sm text-muted-foreground">
+                {invalid ? "—" : m.empty}
+              </p>
             )}
           </div>
         </section>

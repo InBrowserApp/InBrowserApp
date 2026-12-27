@@ -67,7 +67,7 @@ test("removes stale comparisons and restores the lookup from an example", () => 
   const status = () => screen.getByRole("status").textContent
   expect(status()).toContain("5.1054 mm")
   fireEvent.change(input, { target: { value: "0.000001" } })
-  expect(status()).toContain("<0.000001 in")
+  expect(status()).toContain("3.94E-8 in")
   fireEvent.change(input, { target: { value: "#81" } })
   expect(screen.getByRole("alert").textContent).toBe(m.error)
   expect(screen.queryByText(m.matches)).toBeNull()
@@ -79,15 +79,36 @@ test("removes stale comparisons and restores the lookup from an example", () => 
   expect(screen.getAllByText(m.exact)).toHaveLength(2)
 })
 
-test("keeps units and signed differences next to values in RTL clipboards", async () => {
-  const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
-  try {
-    render(<Tool lang="he" messages={m} />)
-    fireEvent.click(screen.getByRole("button", { name: m.copy }))
-    await screen.findByText(m.copied)
-    expect(copy.mock.calls[0]![0]).toContain("\u20665.1054 mm · 0.201 in\u2069")
-    expect(copy.mock.calls[0]![0]).toContain("\u20665.1 mm (−0.0054)\u2069")
-  } finally {
-    copy.mockRestore()
+test.each(["en", "he"])(
+  "copies dimensions and signed differences in %s",
+  async (lang) => {
+    const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
+    try {
+      render(<Tool lang={lang} messages={m} />)
+      fireEvent.click(screen.getByRole("button", { name: m.copy }))
+      await screen.findByText(m.copied)
+      const copied = copy.mock.calls[0]![0]
+      expect(copied).toContain(
+        lang === "he"
+          ? "\u20665.1054 mm · 0.201 in\u2069"
+          : "5.1054 mm · 0.201 in"
+      )
+      expect(copied).toContain("5.1 mm (−0.0054)")
+    } finally {
+      copy.mockRestore()
+    }
   }
+)
+
+test("displays equal offsets at half steps and preserves signs below display precision", () => {
+  render(<Tool lang="en" messages={m} />)
+  const change = (value: string) =>
+    fireEvent.change(screen.getByLabelText(m.input), { target: { value } })
+  change("5/128")
+  expect(screen.getByText("−0.198438")).toBeTruthy()
+  expect(screen.getByText("+0.198438")).toBeTruthy()
+  change("0.492126 in")
+  expect(screen.getByText("−4E-7")).toBeTruthy()
+  change("0.003937 in")
+  expect(screen.getByText("+2E-7")).toBeTruthy()
 })
