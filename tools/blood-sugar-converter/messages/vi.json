@@ -6,5 +6,6 @@
   "copy": "Sao chép tất cả giá trị",
   "copied": "Đã sao chép",
   "copyFailed": "Không thể sao chép",
-  "note": "Chỉ dành cho glucose. Kiểm tra đơn vị trên máy đo hoặc phiếu xét nghiệm."
+  "note": "Chỉ dành cho glucose. Kiểm tra đơn vị trên máy đo hoặc phiếu xét nghiệm.",
+  "formatError": "Chỉ nhập số, ví dụ {example}."
 }

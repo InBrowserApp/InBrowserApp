@@ -6,5 +6,6 @@
   "copy": "Copier toutes les valeurs",
   "copied": "Copié",
   "copyFailed": "Échec de la copie",
-  "note": "Pour le glucose uniquement. Vérifiez l’unité sur votre lecteur ou votre compte rendu de laboratoire."
+  "note": "Pour le glucose uniquement. Vérifiez l’unité sur votre lecteur ou votre compte rendu de laboratoire.",
+  "formatError": "Saisissez uniquement le nombre, par exemple {example}."
 }

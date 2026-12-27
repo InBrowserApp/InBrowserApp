@@ -12,11 +12,11 @@ export type Unit = (typeof units)[number]
 export function convert(raw: string, source: Unit, lang: string) {
   const text = raw.trim().replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
   if (!text) return
-  if (text.length > 16 || /e/i.test(text)) return null
+  if (text.length > 16 || /e/i.test(text)) return "format"
   const parsed = parseDecimalText(text, lang, { allowGrouping: false })
-  if (parsed.kind !== "valid") return null
+  if (parsed.kind !== "valid") return "format"
   const value = new Decimal(parsed.value)
-  if (value.lt(source.min) || value.gt(source.max)) return null
+  if (value.lt(source.min) || value.gt(source.max)) return "range"
 
   // Use the original reading for both outputs, without intermediate rounding.
   const mg = value.times(source.factor)

@@ -3,6 +3,7 @@
   "example": "Try an example",
   "clear": "Clear",
   "error": "Enter a number from {min} to {max} {unit}.",
+  "formatError": "Enter just the number, for example {example}.",
   "copy": "Copy all values",
   "copied": "Copied",
   "copyFailed": "Couldn’t copy",

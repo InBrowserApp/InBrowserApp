@@ -18,15 +18,9 @@ it("respects the locale without treating grouped values as readings", () => {
   expect(convert(" ５．５ ", mmol, "ja")).toEqual(["99", "５．５", "0.99"])
   expect(convert("٥٫٥", mmol, "ar")?.[0]).toBe((99).toLocaleString("ar"))
   expect(convert("", mg, "en")).toBeUndefined()
-  for (const raw of [
-    "1,000",
-    "-90",
-    "0",
-    "1e2",
-    "1801",
-    "90 mg/dL",
-    "9".repeat(17),
-  ])
-    expect(convert(raw, mg, "en")).toBeNull()
-  expect(convert("0.09", mmol, "en")).toBeNull()
+  for (const raw of ["1,000", "1e2", "90 mg/dL", "9".repeat(17)])
+    expect(convert(raw, mg, "en")).toBe("format")
+  for (const raw of ["-90", "0", "1801"])
+    expect(convert(raw, mg, "en")).toBe("range")
+  expect(convert("0.09", mmol, "en")).toBe("range")
 })

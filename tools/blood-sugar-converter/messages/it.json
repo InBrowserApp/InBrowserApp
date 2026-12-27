@@ -6,5 +6,6 @@
   "copy": "Copia tutti i valori",
   "copied": "Copiato",
   "copyFailed": "Copia non riuscita",
-  "note": "Solo per il glucosio. Controlla l’unità sul glucometro o sul referto di laboratorio."
+  "note": "Solo per il glucosio. Controlla l’unità sul glucometro o sul referto di laboratorio.",
+  "formatError": "Inserisci solo il numero, per esempio {example}."
 }

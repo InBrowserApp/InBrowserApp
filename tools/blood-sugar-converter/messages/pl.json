@@ -6,5 +6,6 @@
   "copy": "Kopiuj wszystkie wartości",
   "copied": "Skopiowano",
   "copyFailed": "Nie udało się skopiować",
-  "note": "Tylko dla glukozy. Sprawdź jednostkę na glukometrze lub w wyniku laboratoryjnym."
+  "note": "Tylko dla glukozy. Sprawdź jednostkę na glukometrze lub w wyniku laboratoryjnym.",
+  "formatError": "Wpisz tylko liczbę, na przykład {example}."
 }

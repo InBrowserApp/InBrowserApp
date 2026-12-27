@@ -6,5 +6,6 @@
   "copy": "Alle waarden kopiëren",
   "copied": "Gekopieerd",
   "copyFailed": "Kopiëren mislukt",
-  "note": "Alleen voor glucose. Controleer de eenheid op je meter of laboratoriumuitslag."
+  "note": "Alleen voor glucose. Controleer de eenheid op je meter of laboratoriumuitslag.",
+  "formatError": "Voer alleen het getal in, bijvoorbeeld {example}."
 }

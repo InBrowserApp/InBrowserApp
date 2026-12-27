@@ -6,5 +6,6 @@
   "copy": "Salin semua nilai",
   "copied": "Disalin",
   "copyFailed": "Tidak dapat menyalin",
-  "note": "Hanya untuk glukosa. Periksa satuan pada alat ukur atau laporan laboratorium."
+  "note": "Hanya untuk glukosa. Periksa satuan pada alat ukur atau laporan laboratorium.",
+  "formatError": "Masukkan angkanya saja, misalnya {example}."
 }

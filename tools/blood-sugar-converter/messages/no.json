@@ -6,5 +6,6 @@
   "copy": "Kopier alle verdiene",
   "copied": "Kopiert",
   "copyFailed": "Kunne ikke kopiere",
-  "note": "Kun for glukose. Kontroller enheten på måleren eller laboratoriesvaret."
+  "note": "Kun for glukose. Kontroller enheten på måleren eller laboratoriesvaret.",
+  "formatError": "Skriv bare inn tallet, for eksempel {example}."
 }

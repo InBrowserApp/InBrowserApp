@@ -6,5 +6,6 @@
   "copy": "Alle Werte kopieren",
   "copied": "Kopiert",
   "copyFailed": "Kopieren fehlgeschlagen",
-  "note": "Nur für Glukose. Prüfen Sie die Einheit auf Ihrem Messgerät oder Laborbefund."
+  "note": "Nur für Glukose. Prüfen Sie die Einheit auf Ihrem Messgerät oder Laborbefund.",
+  "formatError": "Geben Sie nur die Zahl ein, zum Beispiel {example}."
 }

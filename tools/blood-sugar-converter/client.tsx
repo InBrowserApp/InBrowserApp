@@ -17,13 +17,32 @@ export default function BloodSugarConverter({
 }) {
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const [source, setSource] = useState<Unit>(units[0])
-  const [value, setValue] = useState("")
+  const [{ source, value }, setReading] = useState<{
+    source: Unit
+    value: string
+  }>({ source: units[0], value: "" })
   const [focused, setFocused] = useState<Unit>()
   const first = useRef<HTMLInputElement>(null)
   const error = useId()
-  const results = convert(value, source, lang)
-  const empty = results === undefined
+  const result = convert(value, source, lang)
+  const results = Array.isArray(result) ? result : undefined
+  const empty = result === undefined
+  const incomplete =
+    focused === source &&
+    /^[0٠०๐０]?(?:[.,٫，．][0٠०๐０]?)?$/u.test(value.trim())
+  let errorMessage = ""
+  if (!incomplete && result === "format") {
+    errorMessage = m.formatError.replace(
+      "{example}",
+      (99 / source.factor).toLocaleString(lang)
+    )
+  }
+  if (!incomplete && result === "range") {
+    errorMessage = m.error
+      .replace("{min}", source.min.toLocaleString(lang))
+      .replace("{max}", source.max.toLocaleString(lang, { useGrouping: false }))
+      .replace("{unit}", source.symbol)
+  }
   const copy =
     results?.map((v, i) => v + " " + units[i]!.symbol).join(" · ") ?? ""
   return (
@@ -38,8 +57,10 @@ export default function BloodSugarConverter({
           variant="outline"
           className="h-auto min-h-10 whitespace-normal"
           onClick={() => {
-            setSource(units[0])
-            setValue(empty ? (90).toLocaleString(lang) : "")
+            setReading({
+              source: units[0],
+              value: empty ? (90).toLocaleString(lang) : "",
+            })
             first.current?.focus()
             if (empty) queueMicrotask(() => first.current?.select())
           }}
@@ -51,9 +72,7 @@ export default function BloodSugarConverter({
       <div className="grid gap-4 sm:grid-cols-3">
         {units.map((unit, i) => {
           const active = unit === source
-          const incomplete =
-            focused === unit && /^[0٠०๐０]?[.,٫，．]?$/u.test(value.trim())
-          const invalid = active && results === null && !incomplete
+          const invalid = active && !!errorMessage
           return (
             <div className="grid min-w-0 content-start gap-2" key={unit.symbol}>
               <label className="grid gap-2 font-medium">
@@ -71,23 +90,22 @@ export default function BloodSugarConverter({
                   }}
                   onBlur={() => setFocused(undefined)}
                   value={active ? value : (results?.[i] ?? "")}
-                  onChange={(e) => {
-                    setSource(unit)
-                    setValue(e.target.value.replace(/\p{Bidi_Control}/gu, ""))
-                  }}
+                  onInput={(e) =>
+                    setReading({
+                      source: unit,
+                      value: e.currentTarget.value.replace(
+                        /\p{Bidi_Control}/gu,
+                        ""
+                      ),
+                    })
+                  }
                   aria-invalid={invalid}
                   aria-describedby={invalid ? error : undefined}
                 />
               </label>
               {invalid && (
                 <p role="alert" id={error} className="text-sm text-destructive">
-                  {m.error
-                    .replace("{min}", unit.min.toLocaleString(lang))
-                    .replace(
-                      "{max}",
-                      unit.max.toLocaleString(lang, { useGrouping: false })
-                    )
-                    .replace("{unit}", unit.symbol)}
+                  {errorMessage}
                 </p>
               )}
             </div>

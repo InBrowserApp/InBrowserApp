@@ -29,16 +29,31 @@ it("copies labeled readings and returns focus on clear", async () => {
 it("changes sources, strips direction overrides and clears stale output", () => {
   const fields = setup()
   const grams = fields[2]!
-  fireEvent.change(fields[1]!, { target: { value: "\u202e5.6\u202c" } })
+  fireEvent.input(fields[1]!, { target: { value: "\u202e5.6\u202c" } })
   expect(fields.map((f) => f.value)).toEqual(["101", "5.6", "1.01"])
   fireEvent.focus(grams)
-  fireEvent.change(grams, { target: { value: "0." } })
+  fireEvent.input(grams, { target: { value: "0." } })
   expect(screen.queryByRole("alert")).toBeNull()
   expect(fields[0]?.value).toBe("")
+  fireEvent.input(grams, { target: { value: "0.0" } })
+  expect(screen.queryByRole("alert")).toBeNull()
   fireEvent.blur(grams)
   expect(screen.getByRole("alert").textContent).toBe(
     "Enter a number from 0.01 to 18 g/L."
   )
-  fireEvent.change(grams, { target: { value: "1.26" } })
+  fireEvent.input(grams, { target: { value: "1.26" } })
   expect(fields.map((f) => f.value)).toEqual(["126", "7.0", "1.26"])
+})
+
+it("uses a pasted reading even when it matches the rounded display", () => {
+  const fields = setup()
+  fireEvent.input(fields[0]!, { target: { value: "100" } })
+  fireEvent.focus(fields[1]!)
+  expect(fields.map((f) => f.value)).toEqual(["100", "5.6", "1.00"])
+  fireEvent.input(fields[1]!, { target: { value: "5.6" } })
+  expect(fields.map((f) => f.value)).toEqual(["101", "5.6", "1.01"])
+  fireEvent.input(fields[1]!, { target: { value: "5,6" } })
+  expect(screen.getByRole("alert").textContent).toBe(
+    "Enter just the number, for example 5.5."
+  )
 })
