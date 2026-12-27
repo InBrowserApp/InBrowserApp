@@ -25426,6 +25426,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "car-co2-emissions-calculator",
+    category: "science",
+    icon: "car",
+    tags: [
+      "car CO2 emissions calculator",
+      "trip carbon footprint",
+      "tailpipe emissions",
+      "CO₂ per km",
+      "gasoline",
+      "diesel",
+      "petrol",
+      "MPG",
+      "carpool",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة انبعاثات CO₂ للسيارة",
+        description:
+          "قدّر انبعاثات CO₂ من عادم السيارة للرحلة ولكل شخص. استخدم المسافة مع استهلاك البنزين أو الديزل، أو أدخل معدل انبعاثات السيارة بالغرام لكل كيلومتر أو ميل.",
+      },
+      de: {
+        name: "CO₂-Rechner für Autofahrten",
+        description:
+          "Schätzen Sie die CO₂-Auspuffemissionen einer Autofahrt insgesamt und pro Person. Nutzen Sie Strecke und Benzin- oder Dieselverbrauch oder den CO₂-Wert Ihres Fahrzeugs in g/km oder g/mi.",
+      },
+      en: {
+        name: "Car CO₂ Emissions Calculator",
+        description:
+          "Estimate tailpipe CO₂ for a car trip and per person. Use distance with gasoline or diesel fuel economy, or enter your vehicle’s CO₂ rating in g/km or g/mi.",
+      },
+      es: {
+        name: "Calculadora de emisiones de CO₂ del coche",
+        description:
+          "Estima el CO₂ del tubo de escape de un viaje en coche y por persona. Usa la distancia y el consumo de gasolina o diésel, o introduce el valor de CO₂ del vehículo en g/km o g/mi.",
+      },
+      fr: {
+        name: "Calculateur des émissions de CO₂ en voiture",
+        description:
+          "Estimez le CO₂ émis à l’échappement pour un trajet en voiture et par personne. Utilisez la distance et la consommation d’essence ou de diesel, ou indiquez le taux de CO₂ du véhicule en g/km ou g/mi.",
+      },
+      he: {
+        name: "מחשבון פליטות CO₂ לרכב",
+        description:
+          "חשבו אומדן לפליטות CO₂ מצינור הפליטה לנסיעה ולכל אדם. השתמשו במרחק ובצריכת דלק בנזין או דיזל, או הזינו את דירוג פליטות הרכב בגרם לקילומטר או למייל.",
+      },
+      hi: {
+        name: "कार CO₂ उत्सर्जन कैलकुलेटर",
+        description:
+          "कार की यात्रा से टेलपाइप CO₂ और प्रति व्यक्ति उत्सर्जन का अनुमान लगाएं। दूरी और पेट्रोल या डीजल की ईंधन दक्षता डालें, या वाहन की CO₂ रेटिंग g/km या g/mi में दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Emisi CO₂ Mobil",
+        description:
+          "Perkirakan CO₂ dari knalpot untuk perjalanan mobil dan per orang. Masukkan jarak dan konsumsi bensin atau solar, atau masukkan angka emisi CO₂ kendaraan dalam g/km atau g/mi.",
+      },
+      it: {
+        name: "Calcolatore delle emissioni di CO₂ dell’auto",
+        description:
+          "Stima la CO₂ allo scarico di un viaggio in auto e per persona. Usa la distanza e il consumo di benzina o diesel oppure inserisci il valore di CO₂ del veicolo in g/km o g/mi.",
+      },
+      ja: {
+        name: "自動車の CO₂ 排出量計算",
+        description:
+          "自動車の走行時と一人あたりの排気 CO₂ 排出量を推定します。距離とガソリンまたはディーゼルの燃費、または車両の CO₂ 排出量を g/km か g/mi で入力します。",
+      },
+      ko: {
+        name: "자동차 CO₂ 배출량 계산기",
+        description:
+          "자동차 주행 시 배출되는 CO₂ 총량과 1인당 배출량을 추정합니다. 거리와 휘발유 또는 경유 연비를 입력하거나 차량의 CO₂ 배출량을 g/km 또는 g/mi로 입력하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pelepasan CO₂ Kereta",
+        description:
+          "Anggarkan CO₂ ekzos bagi perjalanan kereta dan setiap orang. Masukkan jarak dan penggunaan petrol atau diesel, atau masukkan kadar CO₂ kenderaan dalam g/km atau g/mi.",
+      },
+      nl: {
+        name: "CO₂-uitstoot van autoritten berekenen",
+        description:
+          "Schat de CO₂-uitstoot uit de uitlaat voor een autorit en per persoon. Gebruik afstand en benzine- of dieselverbruik of voer de CO₂-waarde van de auto in g/km of g/mi in.",
+      },
+      no: {
+        name: "Beregn bilens CO₂-utslipp",
+        description:
+          "Beregn et anslag for CO₂ fra eksosrøret på en biltur og per person. Bruk avstand og bensin- eller dieselforbruk, eller oppgi bilens CO₂-verdi i g/km eller g/mi.",
+      },
+      pl: {
+        name: "Kalkulator emisji CO₂ samochodu",
+        description:
+          "Oszacuj emisję CO₂ z rury wydechowej podczas podróży samochodem oraz na osobę. Podaj dystans i zużycie benzyny lub oleju napędowego albo wartość emisji pojazdu w g/km lub g/mi.",
+      },
+      pt: {
+        name: "Calculadora de emissões de CO₂ do carro",
+        description:
+          "Estime o CO₂ emitido pelo escape numa viagem de carro e por pessoa. Use a distância e o consumo de gasolina ou gasóleo, ou introduza o valor de CO₂ do veículo em g/km ou g/mi.",
+      },
+      ru: {
+        name: "Калькулятор выбросов CO₂ автомобиля",
+        description:
+          "Оцените выбросы CO₂ из выхлопной трубы за поездку и на человека. Укажите расстояние и расход бензина или дизельного топлива либо показатель выбросов автомобиля в г/км или г/милю.",
+      },
+      sv: {
+        name: "Beräkna bilens CO₂-utsläpp",
+        description:
+          "Uppskatta CO₂ från avgasröret för en bilresa och per person. Använd sträcka och bensin- eller dieselförbrukning eller ange bilens CO₂-värde i g/km eller g/mi.",
+      },
+      th: {
+        name: "เครื่องคำนวณการปล่อย CO₂ จากรถยนต์",
+        description:
+          "ประเมิน CO₂ จากท่อไอเสียตลอดการเดินทางและต่อคน ใส่ระยะทางและอัตราสิ้นเปลืองน้ำมันเบนซินหรือดีเซล หรือใส่ค่า CO₂ ของรถเป็น g/km หรือ g/mi",
+      },
+      tr: {
+        name: "Otomobil CO₂ Emisyon Hesaplayıcı",
+        description:
+          "Bir otomobil yolculuğunun egzoz CO₂ emisyonunu ve kişi başına düşen miktarı tahmin edin. Mesafe ile benzin veya dizel tüketimini kullanın ya da aracın CO₂ değerini g/km veya g/mil olarak girin.",
+      },
+      vi: {
+        name: "Máy tính lượng khí thải CO₂ của ô tô",
+        description:
+          "Ước tính CO₂ từ ống xả cho chuyến đi và mỗi người. Nhập quãng đường cùng mức tiêu thụ xăng hoặc dầu diesel, hoặc nhập mức phát thải CO₂ của xe theo g/km hoặc g/mi.",
+      },
+      "zh-CN": {
+        name: "汽车 CO₂ 排放计算器",
+        description:
+          "估算汽车行程及每人的尾气 CO₂ 排放。输入距离和汽油或柴油油耗，或输入车辆的 CO₂ 排放值，单位为 g/km 或 g/mi。",
+      },
+      "zh-TW": {
+        name: "汽車 CO₂ 排放計算機",
+        description:
+          "估算汽車行程及每人的尾氣 CO₂ 排放。輸入距離和汽油或柴油油耗，或輸入車輛的 CO₂ 排放值，單位為 g/km 或 g/mi。",
+      },
+    },
+  },
+  {
     slug: "car-lease-calculator",
     category: "finance",
     icon: "car",

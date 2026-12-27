@@ -1,0 +1,4 @@
+{
+  "name": "Car CO₂ Emissions Calculator",
+  "description": "Estimate tailpipe CO₂ for a car trip and per person. Use distance with gasoline or diesel fuel economy, or enter your vehicle’s CO₂ rating in g/km or g/mi."
+}

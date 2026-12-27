@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de emisiones de CO₂ del coche",
+  "description": "Estima el CO₂ del tubo de escape de un viaje en coche y por persona. Usa la distancia y el consumo de gasolina o diésel, o introduce el valor de CO₂ del vehículo en g/km o g/mi."
+}

@@ -201,6 +201,7 @@
     "@tool/candle-wax-calculator": "workspace:*",
     "@tool/capacitor-code-calculator": "workspace:*",
     "@tool/capo-chord-transposer": "workspace:*",
+    "@tool/car-co2-emissions-calculator": "workspace:*",
     "@tool/car-lease-calculator": "workspace:*",
     "@tool/case-converter": "workspace:*",
     "@tool/cash-conversion-cycle-calculator": "workspace:*",

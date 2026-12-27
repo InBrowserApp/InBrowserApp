@@ -973,6 +973,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "capo-chord-transposer",
   },
   {
+    category: "science",
+    name: "Kalkulator emisji CO₂ samochodu",
+    slug: "car-co2-emissions-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator leasingu samochodu",
     slug: "car-lease-calculator",

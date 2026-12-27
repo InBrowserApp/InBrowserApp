@@ -17850,6 +17850,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "car-co2-emissions-calculator",
+    language: "ar",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "de",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "en",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "es",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "fr",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "he",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "hi",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "id",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "it",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "ja",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "ko",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "ms",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "nl",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "no",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "pl",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "pt",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "ru",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "sv",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "th",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "tr",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "vi",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "car-co2-emissions-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "car-lease-calculator",
     language: "ar",
   },

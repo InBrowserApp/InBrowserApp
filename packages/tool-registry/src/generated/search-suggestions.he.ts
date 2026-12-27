@@ -973,6 +973,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "capo-chord-transposer",
   },
   {
+    category: "science",
+    name: "מחשבון פליטות CO₂ לרכב",
+    slug: "car-co2-emissions-calculator",
+  },
+  {
     category: "finance",
     name: "מחשבון ליסינג לרכב",
     slug: "car-lease-calculator",
