@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de rayon d’arc",
+  "description": "Calculez le rayon d’un arc de cercle à partir de la longueur de sa corde et de sa hauteur, ou flèche. Obtenez la longueur de l’arc, le diamètre, l’angle au centre et l’aire du segment pour un petit ou un grand arc."
+}

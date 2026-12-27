@@ -1,0 +1,23 @@
+{
+  "chord": "Koordelengte",
+  "height": "Booghoogte (pijl)",
+  "hint": "Meet de rechte afstand tussen de eindpunten en meet daarna loodrecht van het midden van die lijn naar de boog.",
+  "unit": "Eenheid",
+  "unitHint": "Gebruik voor beide metingen dezelfde eenheid. Als je het label wijzigt, blijven de getallen gelijk.",
+  "minor": "Kleine boog",
+  "major": "Grote boog",
+  "half": "Halve cirkel",
+  "radius": "Straal",
+  "diameter": "Diameter",
+  "length": "Booglengte",
+  "angle": "Middelpuntshoek",
+  "area": "Oppervlakte van het segment",
+  "invalid": "Voer een positief getal zonder duizendtalscheiding in.",
+  "empty": "Voer de koordelengte en de booghoogte in.",
+  "range": "Deze metingen vallen buiten het rekenbereik.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}
