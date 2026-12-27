@@ -7343,6 +7343,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vin-validator",
   },
   {
+    category: "diagram",
+    name: "Generator wykresów skrzypcowych",
+    slug: "violin-plot-maker",
+  },
+  {
     category: "network",
     name: "Kalkulator podsieci IPv4 VLSM",
     slug: "vlsm-calculator",

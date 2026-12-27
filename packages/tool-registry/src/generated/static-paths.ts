@@ -135058,6 +135058,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "violin-plot-maker",
+    language: "ar",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "de",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "en",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "es",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "fr",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "he",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "hi",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "id",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "it",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "ja",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "ko",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "ms",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "nl",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "no",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "pl",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "pt",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "ru",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "sv",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "th",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "tr",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "vi",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "violin-plot-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "vlsm-calculator",
     language: "ar",
   },

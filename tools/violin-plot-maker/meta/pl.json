@@ -1,0 +1,4 @@
+{
+  "name": "Generator wykresów skrzypcowych",
+  "description": "Porównaj rozkłady danych z maksymalnie sześciu kolumn arkusza. Ustaw wygładzanie, zobacz poszczególne obserwacje i kwartyle. Pobierz wykres skrzypcowy jako PNG lub SVG."
+}

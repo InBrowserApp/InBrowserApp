@@ -1,0 +1,4 @@
+{
+  "name": "Lag fiolinplott",
+  "description": "Sammenlign fordelinger fra opptil seks kolonner i et regneark. Juster glattingen, vis enkeltobservasjoner og kvartiler, og lagre fiolinplottet som PNG eller SVG."
+}

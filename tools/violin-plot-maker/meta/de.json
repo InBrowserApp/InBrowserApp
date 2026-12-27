@@ -1,0 +1,4 @@
+{
+  "name": "Violinplot erstellen",
+  "description": "Vergleiche Verteilungen aus bis zu sechs Tabellenspalten. Passe die Glättung an, zeige Einzelwerte und Quartile und speichere den Violinplot als PNG oder SVG."
+}

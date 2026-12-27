@@ -1895,6 +1895,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "video-waveform-vectorscope": () =>
     import("@tool/video-waveform-vectorscope/page"),
   "vin-validator": () => import("@tool/vin-validator/page"),
+  "violin-plot-maker": () => import("@tool/violin-plot-maker/page"),
   "vlsm-calculator": () => import("@tool/vlsm-calculator/page"),
   "volleyball-rotation-diagram": () =>
     import("@tool/volleyball-rotation-diagram/page"),

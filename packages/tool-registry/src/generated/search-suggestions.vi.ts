@@ -7343,6 +7343,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vin-validator",
   },
   {
+    category: "diagram",
+    name: "Vẽ biểu đồ violin",
+    slug: "violin-plot-maker",
+  },
+  {
     category: "network",
     name: "Công cụ tính mạng con IPv4 theo VLSM",
     slug: "vlsm-calculator",

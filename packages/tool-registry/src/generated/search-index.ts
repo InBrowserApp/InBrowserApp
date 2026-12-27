@@ -191459,6 +191459,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "violin-plot-maker",
+    category: "diagram",
+    secondaryCategories: ["math", "science"],
+    icon: "chart-candlestick",
+    tags: [
+      "violin plot maker",
+      "violin chart",
+      "kernel density estimate",
+      "Gaussian KDE",
+      "distribution comparison",
+      "median",
+      "quartiles",
+    ],
+    locales: {
+      ar: {
+        name: "أداة رسم مخطط الكمان",
+        description:
+          "قارن توزيعات البيانات في ستة أعمدة كحد أقصى من جدول بيانات. اضبط التنعيم واعرض المشاهدات الفردية والربيعات، ثم نزّل مخطط الكمان بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Violinplot erstellen",
+        description:
+          "Vergleiche Verteilungen aus bis zu sechs Tabellenspalten. Passe die Glättung an, zeige Einzelwerte und Quartile und speichere den Violinplot als PNG oder SVG.",
+      },
+      en: {
+        name: "Violin Plot Maker",
+        description:
+          "Compare distributions from up to six spreadsheet columns. Adjust smoothing, show individual observations and quartiles, and save a violin plot as PNG or SVG.",
+      },
+      es: {
+        name: "Generador de gráficos de violín",
+        description:
+          "Compara distribuciones de hasta seis columnas de una hoja de cálculo. Ajusta el suavizado, muestra las observaciones y los cuartiles y guarda el gráfico de violín en PNG o SVG.",
+      },
+      fr: {
+        name: "Générateur de diagrammes en violon",
+        description:
+          "Comparez les distributions de six colonnes de tableur au maximum. Réglez le lissage, affichez les observations et les quartiles, puis téléchargez le diagramme en violon en PNG ou SVG.",
+      },
+      he: {
+        name: "מחולל תרשימי כינור",
+        description:
+          "השוו התפלגויות של נתונים מעד שש עמודות בגיליון אלקטרוני. כוונו את ההחלקה, הציגו תצפיות בודדות ורבעונים והורידו תרשים כינור כקובץ PNG או SVG.",
+      },
+      hi: {
+        name: "वायलिन प्लॉट मेकर",
+        description:
+          "स्प्रेडशीट के अधिकतम छह कॉलम के वितरण की तुलना करें। स्मूदिंग बदलें, अलग-अलग प्रेक्षण और चतुर्थक देखें और वायलिन प्लॉट PNG या SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Violin Plot",
+        description:
+          "Bandingkan distribusi hingga enam kolom data dari spreadsheet. Atur penghalusan, tampilkan tiap pengamatan dan kuartil, lalu simpan diagram biola sebagai PNG atau SVG.",
+      },
+      it: {
+        name: "Generatore di grafici a violino",
+        description:
+          "Confronta le distribuzioni di un massimo di sei colonne di un foglio di calcolo. Regola la levigatura, mostra osservazioni e quartili e salva il grafico a violino in PNG o SVG.",
+      },
+      ja: {
+        name: "バイオリンプロット作成ツール",
+        description:
+          "表計算ソフトから最大6列のデータを貼り付けて分布を比較。滑らかさを調整し、個々の観測値や四分位数を確認して、バイオリン図をPNGやSVGで保存できます。",
+      },
+      ko: {
+        name: "바이올린 플롯 만들기",
+        description:
+          "스프레드시트에서 최대 6개 열을 붙여넣어 분포를 비교하세요. 평활화 정도를 조절하고 개별 관측값과 사분위수를 확인한 뒤 바이올린 플롯을 PNG 또는 SVG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Plot Violin",
+        description:
+          "Bandingkan taburan data sehingga enam lajur hamparan. Laraskan pelicinan, lihat setiap pemerhatian dan kuartil, kemudian simpan plot violin sebagai PNG atau SVG.",
+      },
+      nl: {
+        name: "Vioolplot maken",
+        description:
+          "Vergelijk verdelingen uit maximaal zes kolommen van een spreadsheet. Pas de afvlakking aan, toon afzonderlijke waarnemingen en kwartielen en sla de vioolplot op als PNG of SVG.",
+      },
+      no: {
+        name: "Lag fiolinplott",
+        description:
+          "Sammenlign fordelinger fra opptil seks kolonner i et regneark. Juster glattingen, vis enkeltobservasjoner og kvartiler, og lagre fiolinplottet som PNG eller SVG.",
+      },
+      pl: {
+        name: "Generator wykresów skrzypcowych",
+        description:
+          "Porównaj rozkłady danych z maksymalnie sześciu kolumn arkusza. Ustaw wygładzanie, zobacz poszczególne obserwacje i kwartyle. Pobierz wykres skrzypcowy jako PNG lub SVG.",
+      },
+      pt: {
+        name: "Gerador de gráfico de violino",
+        description:
+          "Compare distribuições de até seis colunas de uma planilha. Ajuste a suavização, exiba observações individuais e quartis e salve o gráfico de violino em PNG ou SVG.",
+      },
+      ru: {
+        name: "Построение скрипичной диаграммы",
+        description:
+          "Сравните распределения данных из таблицы (до шести столбцов). Настройте сглаживание, посмотрите отдельные наблюдения и квартили, скачайте скрипичную диаграмму в PNG или SVG.",
+      },
+      sv: {
+        name: "Skapa fioldiagram",
+        description:
+          "Jämför fördelningar från upp till sex kolumner i ett kalkylblad. Justera utjämningen, visa enskilda observationer och kvartiler och spara fioldiagrammet som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนภาพไวโอลิน",
+        description:
+          "เปรียบเทียบการแจกแจงของข้อมูลจากสเปรดชีตได้สูงสุด 6 คอลัมน์ ปรับความเรียบของเส้นโค้ง ดูค่าสังเกตแต่ละค่าและควอร์ไทล์ แล้วบันทึกแผนภาพไวโอลินเป็น PNG หรือ SVG",
+      },
+      tr: {
+        name: "Keman Grafiği Oluşturucu",
+        description:
+          "Elektronik tablodan en fazla altı sütunun dağılımını karşılaştırın. Yumuşatmayı ayarlayın, gözlemleri ve çeyrekleri inceleyin. Keman grafiğini PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Vẽ biểu đồ violin",
+        description:
+          "So sánh phân phối dữ liệu từ tối đa 6 cột trong bảng tính. Điều chỉnh độ làm mượt, xem từng giá trị quan sát và các tứ phân vị, rồi lưu biểu đồ violin dưới dạng PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "小提琴图生成器",
+        description:
+          "粘贴电子表格中最多 6 列数据，用小提琴图比较各组分布。可调整平滑程度，查看单个观测值和四分位数，下载 PNG 或 SVG。",
+      },
+      "zh-TW": {
+        name: "小提琴圖產生器",
+        description:
+          "貼上試算表中最多 6 欄資料，用小提琴圖比較各組分布。可調整平滑程度、查看個別觀測值與四分位數，並下載 PNG 或 SVG。",
+      },
+    },
+  },
+  {
     slug: "vlsm-calculator",
     category: "network",
     icon: "network",
