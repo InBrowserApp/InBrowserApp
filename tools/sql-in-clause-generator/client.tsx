@@ -4,11 +4,11 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Eraser, FileText } from "@workspace/ui/icons"
-import { clause, defaults, tooLarge, type Options } from "./core/clause"
+import { clause, defaults, readLines, type Options } from "./core/clause"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
-const example = "0012\nO'Brien\nACME, West"
+const textExample = "0012\nO'Brien\nACME, West"
 const editor =
   "field-sizing-fixed h-44 resize-y font-mono text-base md:h-64 md:text-base"
 const bar = "flex min-h-10 flex-wrap items-center justify-between gap-2"
@@ -30,6 +30,7 @@ export default function SQLInClauseGenerator({
   const [input, setInput] = useState("")
   const [rejected, setRejected] = useState(false)
   const [options, setOptions] = useState(defaults)
+  const example = options.kind === "integer" ? "547\n998\n1024" : textExample
   const result = rejected ? { error: "limit" as const } : clause(input, options)
   const error =
     result.error === "limit"
@@ -106,10 +107,10 @@ export default function SQLInClauseGenerator({
               size="sm"
               className={action}
               onClick={() => {
-                if (!input) setOptions(defaults)
                 setInput(input ? "" : example)
                 setRejected(false)
                 source.current?.focus()
+                if (!input) queueMicrotask(() => source.current?.select())
               }}
             >
               {input ? <Eraser /> : <FileText />}
@@ -129,7 +130,7 @@ export default function SQLInClauseGenerator({
             onPaste={(e) => {
               const { selectionStart, selectionEnd } = e.currentTarget
               const pasted = e.clipboardData.getData("text/plain")
-              const oversized = tooLarge(
+              const oversized = !readLines(
                 input.slice(0, selectionStart) +
                   pasted +
                   input.slice(selectionEnd)

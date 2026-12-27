@@ -7,17 +7,19 @@ export const defaults = {
 }
 export type Options = typeof defaults
 
-export function tooLarge(input: string) {
-  if (input.length > 100000) return true
-  const rows = input.split(/\r\n?|\n/)
-  return rows.length > 1000 + (rows.at(-1) === "" ? 1 : 0)
+export function readLines(input: string) {
+  if (input.length > 100000) return null
+  const rows = input.split(/\r\n?|\n/, 1002)
+  if (rows.at(-1) === "") rows.pop()
+  return rows.length > 1000 ? null : rows
 }
 
 export function clause(input: string, options: Options) {
-  if (tooLarge(input)) return { error: "limit" } as const
+  const rows = readLines(input)
+  if (!rows) return { error: "limit" } as const
   const values: string[] = []
   const seen = new Set<string>()
-  for (const [index, line] of input.split(/\r\n?|\n/).entries()) {
+  for (const [index, line] of rows.entries()) {
     if (!line.trim()) continue
     if (line.includes("\0")) return { error: "nul", line: index + 1 } as const
     const raw = options.trim ? line.trim() : line
@@ -31,8 +33,10 @@ export function clause(input: string, options: Options) {
     } else {
       value = "'" + raw.replaceAll("'", "''") + "'"
     }
-    if (options.unique && seen.has(value)) continue
-    seen.add(value)
+    if (options.unique) {
+      if (seen.has(value)) continue
+      seen.add(value)
+    }
     values.push(value)
   }
   const list = options.multiline
