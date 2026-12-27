@@ -17,12 +17,12 @@ type Props = { messages: Messages; lang: string }
 export default function GoodreadsReadingStats({ messages: m, lang }: Props) {
   const [result, setResult] = useState<Result | "loading">()
   const [name, setName] = useState("")
-  const { run, cancel } = useWorkerTask<Blob, Result>(
+  const { run, cancel } = useWorkerTask<File, Result>(
     () =>
       new Worker(new URL("./worker.ts", import.meta.url), { type: "module" })
   )
-  function open(file: Blob, label: string) {
-    setName(label)
+  function open(file: File) {
+    setName(file.name)
     setResult("loading")
     run(file, setResult, () => setResult("invalid"))
   }
@@ -30,16 +30,18 @@ export default function GoodreadsReadingStats({ messages: m, lang }: Props) {
     <div className="grid grid-cols-1 gap-4">
       <section className={panel}>
         <h2 className="font-medium">{m.library}</h2>
-        <p className="text-sm text-muted-foreground">{m.hint}</p>
+        {!(result instanceof Map) && (
+          <p className="text-sm text-muted-foreground">{m.hint}</p>
+        )}
         <div className={actions}>
           <ToolOpenTextFile
             accept=".csv,text/csv"
-            onFile={(file) => open(file, file.name)}
+            onFile={open}
             label={m.open}
           />
           <Button
             variant="outline"
-            onClick={() => open(new Blob([example]), "goodreads-example.csv")}
+            onClick={() => open(new File([example], "goodreads-example.csv"))}
           >
             {m.example}
           </Button>
@@ -85,16 +87,20 @@ function Report({ library, messages: m, lang }: Props & { library: Library }) {
   })
   const label = (value: string) =>
     value === "all" || value === "undated" ? m[value] : value
-  const periods = [...library.keys()].slice(1)
+  const undated = key === "all" ? library.get("undated")?.books : undefined
   const trend: [string, number][] =
     key === "all"
-      ? periods.map((k) => [label(k), library.get(k)!.books])
+      ? [...library]
+          .filter(([k]) => k !== "all" && k !== "undated")
+          .map(([year, summary]) => [year, summary.books])
       : key === "undated"
         ? []
         : stats.months.map((n, i) => [month.format(Date.UTC(2000, i)), n])
   const title = key === "all" ? m.years : m.months
   const metrics = [
-    [m.books, number(stats.books)],
+    undated
+      ? [m.books, number(stats.books), m.undated, number(undated)]
+      : [m.books, number(stats.books)],
     [
       m.pages,
       stats.withPages ? number(stats.pages) : "—",
@@ -108,17 +114,18 @@ function Report({ library, messages: m, lang }: Props & { library: Library }) {
       number(stats.rated),
     ],
   ]
-  const copy = [
-    label(key),
-    ...metrics.flatMap(([name, value, detail, count]) => [
-      name + ": " + value,
-      ...(detail ? [detail + ": " + count] : []),
-    ]),
-    ...(trend.length ? [title] : []),
-    ...trend.map(([period, n]) => period + ": " + number(n)),
-    stats.authors.length ? m.authors : m.none,
-    ...stats.authors.map(([author, n]) => author + ": " + number(n)),
-  ].join("\n")
+  const copy = () =>
+    [
+      label(key),
+      ...metrics.flatMap(([name, value, detail, count]) => [
+        name + ": " + value,
+        ...(detail ? [detail + ": " + count] : []),
+      ]),
+      ...(trend.length ? [title] : []),
+      ...trend.map(([period, n]) => period + ": " + number(n)),
+      stats.authors.length ? m.authors : m.none,
+      ...stats.authors.map(([author, n]) => author + ": " + number(n)),
+    ].join("\n")
   const max = Math.max(1, ...trend.map(([, n]) => n))
   return (
     <>
@@ -166,7 +173,9 @@ function Report({ library, messages: m, lang }: Props & { library: Library }) {
             </div>
           ))}
         </dl>
-        <p className="text-sm text-muted-foreground">{m.note}</p>
+        {key === "all" && (
+          <p className="text-sm text-muted-foreground">{m.note}</p>
+        )}
       </section>
       <div className="grid grid-cols-1 items-start gap-4 md:grid-cols-2">
         {trend.length > 0 && (

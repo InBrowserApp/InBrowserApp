@@ -83,14 +83,19 @@ export function parse(source: string): Result {
       const group = groups.get(key) ?? bucket()
       groups.set(key, group)
       if (finished) group.months[finished.month]!++
+      const pages =
+        /^\d+$/.test(count) && +count > 0 && Number.isSafeInteger(+count)
+          ? BigInt(+count)
+          : 0n
+      const stars = /^[1-5]$/.test(rating) ? +rating : 0
       for (const stats of [all, group]) {
         stats.books++
-        if (/^\d+$/.test(count) && +count > 0 && Number.isSafeInteger(+count)) {
-          stats.pages += BigInt(+count)
+        if (pages) {
+          stats.pages += pages
           stats.withPages++
         }
-        if (/^[1-5]$/.test(rating)) {
-          stats.stars += +rating
+        if (stars) {
+          stats.stars += stars
           stats.rated++
         }
         if (author)
