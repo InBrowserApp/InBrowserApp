@@ -5344,6 +5344,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Remover emojis do texto",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "Remover quebras de linha",
     slug: "remove-line-breaks",
   },

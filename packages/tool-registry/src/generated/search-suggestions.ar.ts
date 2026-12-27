@@ -5344,6 +5344,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "إزالة الإيموجي من النص",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "إزالة فواصل الأسطر",
     slug: "remove-line-breaks",
   },

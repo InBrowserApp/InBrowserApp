@@ -5344,6 +5344,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Usuń emoji z tekstu",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "Usuwanie podziałów wierszy",
     slug: "remove-line-breaks",
   },

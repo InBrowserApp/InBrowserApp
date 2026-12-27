@@ -5344,6 +5344,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "टेक्स्ट से इमोजी हटाएँ",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "लाइन ब्रेक हटाएँ",
     slug: "remove-line-breaks",
   },

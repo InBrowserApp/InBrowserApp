@@ -5344,6 +5344,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "从文本中移除表情符号",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "去除换行符",
     slug: "remove-line-breaks",
   },

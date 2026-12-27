@@ -1075,6 +1075,7 @@
     "@tool/regex-tester-replacer": "workspace:*",
     "@tool/remaining-filament-calculator": "workspace:*",
     "@tool/remove-accents": "workspace:*",
+    "@tool/remove-emojis": "workspace:*",
     "@tool/remove-line-breaks": "workspace:*",
     "@tool/remove-pdf-annotations": "workspace:*",
     "@tool/remove-pdf-owner-password": "workspace:*",

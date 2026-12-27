@@ -5344,6 +5344,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "텍스트에서 이모지 제거",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "줄바꿈 제거",
     slug: "remove-line-breaks",
   },

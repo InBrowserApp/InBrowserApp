@@ -1,0 +1,15 @@
+{
+  "source": "Teks asal",
+  "paste": "Tampal mesej, kapsyen atau senarai…",
+  "example": "Muat contoh",
+  "sample": "Rehat☕️kopi 👩🏽‍💻\nPercutian🇯🇵2026 ✈️\n© Studio #42",
+  "clear": "Kosongkan",
+  "space": "Sisipkan ruang antara perkataan yang dipisahkan oleh emoji",
+  "result": "Teks tanpa emoji",
+  "empty": "Teks yang dibersihkan akan muncul di sini",
+  "unchanged": "Tiada emoji ditemui.",
+  "removed": "Hanya emoji atau aksara ruang kosong ditemui.",
+  "copy": "Salin teks",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

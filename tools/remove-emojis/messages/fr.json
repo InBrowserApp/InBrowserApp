@@ -1,0 +1,15 @@
+{
+  "source": "Texte original",
+  "paste": "Collez un message, une légende ou une liste…",
+  "example": "Charger un exemple",
+  "sample": "Pause☕️café 👩🏽‍💻\nVoyage🇯🇵2026 ✈️\n© Studio #42",
+  "clear": "Effacer",
+  "space": "Insérer une espace entre les mots séparés par des émojis",
+  "result": "Texte sans émojis",
+  "empty": "Le texte nettoyé apparaîtra ici",
+  "unchanged": "Aucun émoji trouvé.",
+  "removed": "Le texte ne contenait que des émojis ou des espaces.",
+  "copy": "Copier le texte",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

@@ -5344,6 +5344,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "ลบอีโมจิออกจากข้อความ",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "ลบการขึ้นบรรทัดใหม่",
     slug: "remove-line-breaks",
   },

@@ -5344,6 +5344,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "テキストから絵文字を削除",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "改行削除ツール",
     slug: "remove-line-breaks",
   },

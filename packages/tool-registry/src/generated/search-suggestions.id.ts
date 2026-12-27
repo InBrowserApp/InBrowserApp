@@ -5344,6 +5344,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Hapus Emoji dari Teks",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "Hapus Pemisah Baris",
     slug: "remove-line-breaks",
   },
