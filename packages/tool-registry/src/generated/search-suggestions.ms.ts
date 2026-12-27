@@ -6293,6 +6293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "smd-resistor-code-calculator",
   },
   {
+    category: "spreadsheet",
+    name: "Penukar Sandaran SMS kepada CSV",
+    slug: "sms-backup-to-csv-converter",
+  },
+  {
     category: "text",
     name: "Pengira Aksara SMS",
     slug: "sms-character-counter",

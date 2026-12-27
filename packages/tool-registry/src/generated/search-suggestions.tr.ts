@@ -6293,6 +6293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "smd-resistor-code-calculator",
   },
   {
+    category: "spreadsheet",
+    name: "SMS Yedeğini CSV’ye Dönüştür",
+    slug: "sms-backup-to-csv-converter",
+  },
+  {
     category: "text",
     name: "SMS Karakter Sayacı",
     slug: "sms-character-counter",

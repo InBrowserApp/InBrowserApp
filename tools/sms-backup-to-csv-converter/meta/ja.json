@@ -1,0 +1,4 @@
+{
+  "name": "SMSバックアップCSV変換",
+  "description": "AndroidのSMS Backup & RestoreのXMLをブラウザーでCSVに変換。SMS・MMS本文、連絡先、電話番号、UTC日時を出力します。"
+}

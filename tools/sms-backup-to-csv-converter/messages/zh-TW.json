@@ -1,0 +1,23 @@
+{
+  "chooseFile": "選擇 XML 備份",
+  "changeFile": "更換檔案",
+  "dropHint": "將 SMS Backup & Restore 檔案拖放至此",
+  "privacy": "訊息留在此瀏覽器中。",
+  "example": "試用範例備份",
+  "clear": "清除",
+  "download": "下載 CSV",
+  "busy": "正在讀取訊息…",
+  "error": "無法讀取備份，請試用本機 XML 檔案。",
+  "large": "請選擇不超過 64 MiB、最多 100,000 則訊息的備份。",
+  "invalid": "請選擇 SMS Backup & Restore 的完整 UTF-8 訊息備份；不支援通話記錄與 ZIP。",
+  "empty": "此備份沒有 SMS 或 MMS 訊息。",
+  "total": "訊息",
+  "preview": "顯示前 10 則；CSV 包含所有列。",
+  "date": "日期（UTC）",
+  "address": "地址",
+  "body": "訊息",
+  "type": "類型",
+  "note": "CSV 包含文字及訊息詳細資料，不含媒體檔案。",
+  "sampleOne": "車站見？",
+  "sampleTwo": "好，十點見。"
+}

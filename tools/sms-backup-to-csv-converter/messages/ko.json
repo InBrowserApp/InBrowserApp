@@ -1,0 +1,23 @@
+{
+  "chooseFile": "XML 백업 선택",
+  "changeFile": "파일 교체",
+  "dropHint": "SMS Backup & Restore 파일을 여기에 놓으세요",
+  "privacy": "메시지는 이 브라우저에 남습니다.",
+  "example": "샘플 백업 사용",
+  "clear": "지우기",
+  "download": "CSV 다운로드",
+  "busy": "메시지 읽는 중…",
+  "error": "백업을 읽을 수 없습니다. 로컬 XML 파일을 사용하세요.",
+  "large": "64 MiB 이하, 메시지 100,000개 이하의 백업을 선택하세요.",
+  "invalid": "SMS Backup & Restore의 완전한 UTF-8 메시지 백업을 선택하세요. 통화 기록과 ZIP은 지원하지 않습니다.",
+  "empty": "백업에 SMS 또는 MMS 메시지가 없습니다.",
+  "total": "메시지",
+  "preview": "처음 10개를 표시합니다. CSV에는 모든 행이 포함됩니다.",
+  "date": "날짜 (UTC)",
+  "address": "주소",
+  "body": "메시지",
+  "type": "유형",
+  "note": "CSV에는 텍스트와 메시지 세부 정보가 포함되며 미디어 파일은 제외됩니다.",
+  "sampleOne": "역에서 만날까요?",
+  "sampleTwo": "네, 10시에요."
+}

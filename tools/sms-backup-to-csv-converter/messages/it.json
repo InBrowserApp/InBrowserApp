@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Scegli backup XML",
+  "changeFile": "Sostituisci file",
+  "dropHint": "Rilascia qui un file SMS Backup & Restore",
+  "privacy": "I messaggi rimangono in questo browser.",
+  "example": "Prova un backup di esempio",
+  "clear": "Cancella",
+  "download": "Scarica CSV",
+  "busy": "Lettura messaggi…",
+  "error": "Impossibile leggere il backup. Prova un file XML locale.",
+  "large": "Scegli un backup fino a 100.000 messaggi e 64 MiB.",
+  "invalid": "Scegli un backup completo di messaggi UTF-8 di SMS Backup & Restore. Registri chiamate e file ZIP non sono supportati.",
+  "empty": "Questo backup non contiene messaggi SMS o MMS.",
+  "total": "Messaggi",
+  "preview": "Mostrati i primi 10 messaggi. Il CSV include tutte le righe.",
+  "date": "Data (UTC)",
+  "address": "Indirizzo",
+  "body": "Messaggio",
+  "type": "Tipo",
+  "note": "Il CSV include testo e dettagli dei messaggi. I file multimediali sono esclusi.",
+  "sampleOne": "Ci vediamo alla stazione?",
+  "sampleTwo": "Sì, alle 10."
+}

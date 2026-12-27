@@ -164020,6 +164020,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "sms-backup-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["text"],
+    icon: "messages-square",
+    tags: [
+      "SMS Backup & Restore",
+      "SMS XML to CSV",
+      "Android text messages",
+      "MMS",
+      "SyncTech",
+      "SMS to Excel",
+      "message archive",
+    ],
+    locales: {
+      ar: {
+        name: "محول نسخ SMS الاحتياطية إلى CSV",
+        description:
+          "حوّل ملف XML من تطبيق SMS Backup & Restore على Android إلى CSV في المتصفح. صدّر نصوص SMS وMMS وجهات الاتصال وأرقام الهواتف وتواريخ UTC دون رفع رسائلك.",
+      },
+      de: {
+        name: "SMS-Backup in CSV umwandeln",
+        description:
+          "Wandle XML-Dateien aus SMS Backup & Restore für Android in CSV um. Exportiere SMS, MMS-Texte, Namen, Rufnummern und UTC-Zeitstempel lokal im Browser.",
+      },
+      en: {
+        name: "SMS Backup to CSV Converter",
+        description:
+          "Convert Android SMS Backup & Restore XML to CSV in your browser. Export SMS and MMS text, contacts, phone numbers and UTC dates without uploading your messages.",
+      },
+      es: {
+        name: "Conversor de copia SMS a CSV",
+        description:
+          "Convierte XML de Android SMS Backup & Restore a CSV en el navegador. Exporta texto SMS y MMS, contactos, números y fechas UTC sin subir los mensajes.",
+      },
+      fr: {
+        name: "Convertir une sauvegarde SMS en CSV",
+        description:
+          "Convertissez le XML de SMS Backup & Restore pour Android en CSV. Exportez les textes des SMS et MMS, contacts, numéros et dates UTC dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר גיבוי SMS ל-CSV",
+        description:
+          "המרת XML של Android SMS Backup & Restore ל-CSV בדפדפן. ייצוא טקסט SMS ו-MMS, אנשי קשר, מספרי טלפון ותאריכי UTC בלי להעלות את ההודעות.",
+      },
+      hi: {
+        name: "SMS बैकअप से CSV कन्वर्टर",
+        description:
+          "Android SMS Backup & Restore XML को ब्राउज़र में CSV में बदलें। संदेश अपलोड किए बिना SMS और MMS टेक्स्ट, संपर्क, फ़ोन नंबर और UTC तारीखें निर्यात करें।",
+      },
+      id: {
+        name: "Konverter Cadangan SMS ke CSV",
+        description:
+          "Ubah XML Android SMS Backup & Restore menjadi CSV di browser, termasuk teks SMS dan MMS, kontak, nomor telepon dan tanggal UTC.",
+      },
+      it: {
+        name: "Convertitore backup SMS in CSV",
+        description:
+          "Converti XML Android di SMS Backup & Restore in CSV nel browser. Esporta testo SMS e MMS, contatti, numeri di telefono e date UTC senza caricare i messaggi.",
+      },
+      ja: {
+        name: "SMSバックアップCSV変換",
+        description:
+          "AndroidのSMS Backup & RestoreのXMLをブラウザーでCSVに変換。SMS・MMS本文、連絡先、電話番号、UTC日時を出力します。",
+      },
+      ko: {
+        name: "SMS 백업 CSV 변환기",
+        description:
+          "Android SMS Backup & Restore XML을 브라우저에서 CSV로 변환하고 SMS·MMS 텍스트, 연락처, 전화번호와 UTC 날짜를 내보냅니다.",
+      },
+      ms: {
+        name: "Penukar Sandaran SMS kepada CSV",
+        description:
+          "Tukarkan XML Android SMS Backup & Restore kepada CSV dalam pelayar, termasuk teks SMS dan MMS, kenalan, nombor telefon dan tarikh UTC.",
+      },
+      nl: {
+        name: "Sms-back-up naar CSV",
+        description:
+          "Converteer Android SMS Backup & Restore-XML naar CSV in je browser. Exporteer sms- en mms-tekst, contacten, telefoonnummers en UTC-datums zonder je berichten te uploaden.",
+      },
+      no: {
+        name: "Konverter SMS-sikkerhetskopi til CSV",
+        description:
+          "Konverter XML fra Android SMS Backup & Restore til CSV i nettleseren med SMS- og MMS-tekst, kontakter, telefonnumre og UTC-datoer.",
+      },
+      pl: {
+        name: "Konwerter kopii SMS na CSV",
+        description:
+          "Przekształć XML Android SMS Backup & Restore w CSV w przeglądarce. Eksportuj tekst SMS i MMS, kontakty, numery telefonów i daty UTC bez przesyłania wiadomości.",
+      },
+      pt: {
+        name: "Conversor de backup de SMS para CSV",
+        description:
+          "Converta XML do Android SMS Backup & Restore em CSV no navegador. Exporte textos SMS e MMS, contatos, números e datas UTC sem enviar suas mensagens.",
+      },
+      ru: {
+        name: "Конвертер SMS Backup в CSV",
+        description:
+          "Преобразуйте XML Android SMS Backup & Restore в CSV в браузере. Экспортируйте текст SMS и MMS, контакты, номера телефонов и даты UTC без загрузки сообщений.",
+      },
+      sv: {
+        name: "Konvertera SMS-säkerhetskopia till CSV",
+        description:
+          "Konvertera XML från Android SMS Backup & Restore till CSV i webbläsaren med SMS- och MMS-text, kontakter, telefonnummer och UTC-datum.",
+      },
+      th: {
+        name: "แปลงข้อมูลสำรอง SMS เป็น CSV",
+        description:
+          "แปลง XML จาก Android SMS Backup & Restore เป็น CSV ในเบราว์เซอร์ ส่งออกข้อความ SMS และ MMS รายชื่อ เบอร์โทร และวันที่ UTC",
+      },
+      tr: {
+        name: "SMS Yedeğini CSV’ye Dönüştür",
+        description:
+          "Android SMS Backup & Restore XML dosyasını tarayıcınızda CSV’ye dönüştürün. SMS ve MMS metinlerini, kişileri, telefon numaralarını ve UTC tarihlerini mesajları yüklemeden dışa aktarın.",
+      },
+      vi: {
+        name: "Chuyển bản sao lưu SMS sang CSV",
+        description:
+          "Chuyển XML Android SMS Backup & Restore sang CSV trong trình duyệt, xuất văn bản SMS và MMS, liên hệ, số điện thoại và ngày UTC.",
+      },
+      "zh-CN": {
+        name: "短信备份转 CSV",
+        description:
+          "将 Android 版 SMS Backup & Restore 的 XML 备份转为 CSV，导出短信、彩信文字、联系人、电话号码和 UTC 时间。浏览器本地处理，无需上传消息。",
+      },
+      "zh-TW": {
+        name: "SMS 備份轉 CSV 工具",
+        description:
+          "在瀏覽器中將 Android SMS Backup & Restore XML 轉成 CSV，匯出簡訊、多媒體訊息文字、聯絡人、電話及 UTC 日期。",
+      },
+    },
+  },
+  {
     slug: "sms-character-counter",
     category: "text",
     icon: "messages-square",

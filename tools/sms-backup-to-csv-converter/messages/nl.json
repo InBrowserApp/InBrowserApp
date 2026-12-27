@@ -1,0 +1,23 @@
+{
+  "chooseFile": "XML-back-up kiezen",
+  "changeFile": "Bestand vervangen",
+  "dropHint": "Zet hier een SMS Backup & Restore-bestand neer",
+  "privacy": "Je berichten blijven in deze browser.",
+  "example": "Voorbeeldback-up proberen",
+  "clear": "Wissen",
+  "download": "CSV downloaden",
+  "busy": "Berichten lezen…",
+  "error": "Kan deze back-up niet lezen. Probeer een lokaal XML-bestand.",
+  "large": "Kies een kleinere back-up met maximaal 100.000 berichten en 64 MiB.",
+  "invalid": "Kies een volledige UTF-8-berichtenback-up van SMS Backup & Restore. Oproeplijsten en ZIP-bestanden worden niet ondersteund.",
+  "empty": "Deze back-up bevat geen sms- of mms-berichten.",
+  "total": "Berichten",
+  "preview": "De eerste 10 berichten worden getoond. De CSV bevat alle rijen.",
+  "date": "Datum (UTC)",
+  "address": "Adres",
+  "body": "Bericht",
+  "type": "Type",
+  "note": "De CSV bevat tekst en berichtgegevens. Mediabestanden zijn uitgesloten.",
+  "sampleOne": "Afspreken bij het station?",
+  "sampleTwo": "Ja, om 10 uur."
+}

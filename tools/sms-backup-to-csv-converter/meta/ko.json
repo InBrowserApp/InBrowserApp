@@ -1,0 +1,4 @@
+{
+  "name": "SMS 백업 CSV 변환기",
+  "description": "Android SMS Backup & Restore XML을 브라우저에서 CSV로 변환하고 SMS·MMS 텍스트, 연락처, 전화번호와 UTC 날짜를 내보냅니다."
+}

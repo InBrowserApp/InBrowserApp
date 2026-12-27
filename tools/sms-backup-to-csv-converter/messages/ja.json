@@ -1,0 +1,23 @@
+{
+  "chooseFile": "XMLバックアップを選択",
+  "changeFile": "ファイルを変更",
+  "dropHint": "SMS Backup & Restoreファイルをここにドロップ",
+  "privacy": "メッセージはこのブラウザー内に留まります。",
+  "example": "サンプルを試す",
+  "clear": "クリア",
+  "download": "CSVをダウンロード",
+  "busy": "メッセージを読み込み中…",
+  "error": "読み取れませんでした。端末内のXMLファイルをお試しください。",
+  "large": "64 MiB以下、メッセージ100,000件以下のバックアップを選択してください。",
+  "invalid": "SMS Backup & Restoreの完全なUTF-8メッセージバックアップを選択してください。通話履歴とZIPは非対応です。",
+  "empty": "SMSまたはMMSがありません。",
+  "total": "メッセージ",
+  "preview": "先頭10件を表示しています。CSVにはすべての行が含まれます。",
+  "date": "日時（UTC）",
+  "address": "アドレス",
+  "body": "メッセージ",
+  "type": "種類",
+  "note": "CSVには本文とメッセージの詳細が含まれます。メディアファイルは含まれません。",
+  "sampleOne": "駅で待ち合わせ？",
+  "sampleTwo": "はい、10時に。"
+}

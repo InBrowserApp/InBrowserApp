@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Välj XML-säkerhetskopia",
+  "changeFile": "Byt fil",
+  "dropHint": "Släpp en SMS Backup & Restore-fil här",
+  "privacy": "Meddelandena stannar i webbläsaren.",
+  "example": "Prova en exempelbackup",
+  "clear": "Rensa",
+  "download": "Ladda ner CSV",
+  "busy": "Läser meddelanden…",
+  "error": "Kunde inte läsa säkerhetskopian. Prova en lokal XML-fil.",
+  "large": "Välj en mindre säkerhetskopia med högst 100 000 meddelanden och 64 MiB.",
+  "invalid": "Välj en komplett UTF-8-meddelandebackup från SMS Backup & Restore. Samtalsloggar och ZIP stöds inte.",
+  "empty": "Säkerhetskopian innehåller inga SMS eller MMS.",
+  "total": "Meddelanden",
+  "preview": "Visar de första 10 meddelandena. CSV-filen innehåller alla rader.",
+  "date": "Datum (UTC)",
+  "address": "Adress",
+  "body": "Meddelande",
+  "type": "Typ",
+  "note": "CSV-filen innehåller text och meddelandedetaljer, men inte mediefiler.",
+  "sampleOne": "Ses vi vid stationen?",
+  "sampleTwo": "Ja, klockan 10."
+}

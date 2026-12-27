@@ -1,0 +1,23 @@
+{
+  "chooseFile": "XML yedeği seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "SMS Backup & Restore dosyasını buraya bırakın",
+  "privacy": "Mesajlarınız bu tarayıcıda kalır.",
+  "example": "Örnek yedeği deneyin",
+  "clear": "Temizle",
+  "download": "CSV indir",
+  "busy": "Mesajlar okunuyor…",
+  "error": "Yedek okunamadı. Yerel bir XML dosyası deneyin.",
+  "large": "En fazla 100.000 mesaj ve 64 MiB içeren daha küçük bir yedek seçin.",
+  "invalid": "SMS Backup & Restore uygulamasından tam bir UTF-8 mesaj yedeği seçin. Arama kayıtları ve ZIP dosyaları desteklenmez.",
+  "empty": "Bu yedekte SMS veya MMS mesajı yok.",
+  "total": "Mesajlar",
+  "preview": "İlk 10 mesaj gösteriliyor. CSV tüm satırları içerir.",
+  "date": "Tarih (UTC)",
+  "address": "Adres",
+  "body": "Mesaj",
+  "type": "Tür",
+  "note": "CSV metin ve mesaj ayrıntılarını içerir. Medya dosyaları hariçtir.",
+  "sampleOne": "İstasyonda buluşalım mı?",
+  "sampleTwo": "Evet, saat 10’da."
+}
