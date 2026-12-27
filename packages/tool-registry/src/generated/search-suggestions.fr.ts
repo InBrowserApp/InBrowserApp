@@ -7453,6 +7453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "verify-pdf-signatures",
   },
   {
+    category: "games",
+    name: "Calculateur de saut vertical",
+    slug: "vertical-jump-calculator",
+  },
+  {
     category: "video",
     name: "Supprimer ou remplacer le son d’une vidéo",
     slug: "video-audio-editor",

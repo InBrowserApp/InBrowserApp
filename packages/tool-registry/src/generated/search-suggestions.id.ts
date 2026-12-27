@@ -7453,6 +7453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "verify-pdf-signatures",
   },
   {
+    category: "games",
+    name: "Kalkulator Lompatan Vertikal",
+    slug: "vertical-jump-calculator",
+  },
+  {
     category: "video",
     name: "Hapus atau Ganti Audio pada Video",
     slug: "video-audio-editor",

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de salto vertical",
+  "description": "Estima la altura del salto vertical en cm y pulgadas mediante fotogramas de vídeo, tiempo de vuelo o marcas de alcance. Comprueba el efecto de un fotograma."
+}

@@ -7453,6 +7453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "verify-pdf-signatures",
   },
   {
+    category: "games",
+    name: "Dikey Sıçrama Hesaplayıcı",
+    slug: "vertical-jump-calculator",
+  },
+  {
     category: "video",
     name: "Video Sesini Kaldırma veya Değiştirme",
     slug: "video-audio-editor",

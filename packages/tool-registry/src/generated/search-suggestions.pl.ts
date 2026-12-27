@@ -7453,6 +7453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "verify-pdf-signatures",
   },
   {
+    category: "games",
+    name: "Kalkulator wyskoku pionowego",
+    slug: "vertical-jump-calculator",
+  },
+  {
     category: "video",
     name: "Usuń lub zastąp dźwięk w filmie",
     slug: "video-audio-editor",

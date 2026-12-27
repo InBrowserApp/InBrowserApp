@@ -1934,6 +1934,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "vector-calculator": () => import("@tool/vector-calculator/page"),
   "venn-diagram-maker": () => import("@tool/venn-diagram-maker/page"),
   "verify-pdf-signatures": () => import("@tool/verify-pdf-signatures/page"),
+  "vertical-jump-calculator": () =>
+    import("@tool/vertical-jump-calculator/page"),
   "video-audio-editor": () => import("@tool/video-audio-editor/page"),
   "video-audio-extractor": () => import("@tool/video-audio-extractor/page"),
   "video-bitrate-calculator": () =>

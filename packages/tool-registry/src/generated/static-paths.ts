@@ -137082,6 +137082,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "vertical-jump-calculator",
+    language: "ar",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "de",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "en",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "es",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "fr",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "he",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "hi",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "id",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "it",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "ja",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "ko",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "ms",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "nl",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "no",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "pl",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "pt",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "ru",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "sv",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "th",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "tr",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "vi",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "vertical-jump-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "video-audio-editor",
     language: "ar",
   },

@@ -7453,6 +7453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "verify-pdf-signatures",
   },
   {
+    category: "games",
+    name: "Máy tính bật nhảy thẳng đứng",
+    slug: "vertical-jump-calculator",
+  },
+  {
     category: "video",
     name: "Tắt tiếng hoặc thay âm thanh video",
     slug: "video-audio-editor",

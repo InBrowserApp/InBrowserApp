@@ -7453,6 +7453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "verify-pdf-signatures",
   },
   {
+    category: "games",
+    name: "ऊर्ध्वाधर छलांग कैलकुलेटर",
+    slug: "vertical-jump-calculator",
+  },
+  {
     category: "video",
     name: "वीडियो का ऑडियो हटाएँ या बदलें",
     slug: "video-audio-editor",

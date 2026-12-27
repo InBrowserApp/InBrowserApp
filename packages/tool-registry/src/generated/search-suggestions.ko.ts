@@ -7453,6 +7453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "verify-pdf-signatures",
   },
   {
+    category: "games",
+    name: "수직 점프 계산기",
+    slug: "vertical-jump-calculator",
+  },
+  {
     category: "video",
     name: "동영상 오디오 제거 및 교체",
     slug: "video-audio-editor",
