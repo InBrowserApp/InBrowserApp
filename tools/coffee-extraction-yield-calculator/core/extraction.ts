@@ -7,6 +7,14 @@ export type Mode = "yield" | "targetTds"
 export type Field = "dose" | "mass" | "tds" | "target"
 export type Values = Record<Field, string>
 
+export function percentText(text: string) {
+  return text
+    .replace(/[\u061c\u200e\u200f\u2066-\u2069]/g, "")
+    .trim()
+    .replace(/^[%٪％]|[%٪％]$/, "")
+    .trim()
+}
+
 export function calculate(values: Values, mode: Mode, lang: string) {
   const errors: Partial<Record<Field, "weightError" | "percentError">> = {}
   function read(key: Field) {
@@ -15,7 +23,7 @@ export function calculate(values: Values, mode: Mode, lang: string) {
       .trim()
       .replace(/[０-９．，％]/g, (c) => c.normalize("NFKC"))
     if (!text) return
-    const raw = percent ? text.replace(/[%٪]$/, "") : text
+    const raw = percent ? percentText(text) : text
     const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
     if (
       parsed.kind === "valid" &&
@@ -32,17 +40,20 @@ export function calculate(values: Values, mode: Mode, lang: string) {
   const measured = mode === "yield"
   const percent = read(measured ? "tds" : "target")
   if (!dose || !mass || !percent) return { errors }
-  const solids = percent.times(measured ? mass : dose).div(100)
+  const [source, destination] = measured ? [mass, dose] : [dose, mass]
+  const solids = percent.times(source).div(100)
   if (solids.gt(dose) || solids.gt(mass)) return { errors, impossible: true }
-  const answer = solids.times(100).div(measured ? dose : mass)
+  const answer = solids.times(100).div(destination)
   return { errors, result: { solids, answer } }
 }
 
 export function format(n: Decimal, lang: string) {
   return new Intl.NumberFormat(
     lang,
-    n.gt(0) && n.lt("0.01")
-      ? { maximumSignificantDigits: 3 }
-      : { maximumFractionDigits: 2 }
+    n.gt(0) && n.lt("0.0001")
+      ? { notation: "scientific", maximumSignificantDigits: 3 }
+      : n.gt(0) && n.lt("0.01")
+        ? { maximumSignificantDigits: 3 }
+        : { maximumFractionDigits: 2 }
   ).format(n.toFixed() as `${number}`)
 }

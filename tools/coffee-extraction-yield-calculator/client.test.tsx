@@ -69,5 +69,37 @@ test("switches modes without overwriting readings, clears stale output and loads
 test("accepts Arabic digits", () => {
   render(<Client lang="ar" messages={m} />)
   fireEvent.change(screen.getByLabelText(m.tds), { target: { value: "١٠٪" } })
-  expect(screen.getByText("20%")).toBeTruthy()
+  expect(
+    screen.getByText(
+      new Intl.NumberFormat("ar", { style: "percent" }).format(0.2)
+    )
+  ).toBeTruthy()
+})
+test("reads localized percent signs and bidirectional marks", () => {
+  for (const lang of ["ar", "tr", "fr"]) {
+    const tds = new Intl.NumberFormat(lang, {
+      style: "percent",
+      maximumFractionDigits: 2,
+    }).format(0.013)
+    expect(
+      calculate({ ...input, tds }, "yield", lang).result!.answer.toString()
+    ).toBe("19.5")
+  }
+  const trace = calculate(
+    { ...input, tds: "0.00000001" },
+    "yield",
+    "en"
+  ).result!
+  expect(format(trace.answer, "en")).toBe("1.5E-7")
+})
+test("loads filter weights and both readings in target mode", () => {
+  render(<Client lang="en" messages={m} />)
+  const solve = screen.getByLabelText(m.solve)
+  fireEvent.change(solve, { target: { value: "targetTds" } })
+  fireEvent.click(screen.getByText(m.filter))
+  expect(screen.getByText("1.33%")).toBeTruthy()
+  expect(screen.getByText("4 g")).toBeTruthy()
+  fireEvent.change(solve, { target: { value: "yield" } })
+  expect(screen.getByText("19.5%")).toBeTruthy()
+  expect(screen.getByText("3.9 g")).toBeTruthy()
 })
