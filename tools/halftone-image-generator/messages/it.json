@@ -16,7 +16,7 @@
   "download": "Scarica PNG",
   "saving": "Preparazione PNG…",
   "saveError": "Impossibile creare l’immagine. Prova un file più piccolo.",
-  "hint": "Più distanzi i punti, più diventano grandi. Controlla il retino a dimensioni reali. Le aree trasparenti prendono il colore della carta.",
+  "hint": "Più distanzi i punti, più diventano grandi. Controlla il retino a dimensioni reali. Il PNG è opaco.",
   "processed": "Retino",
   "ink": "Colore inchiostro",
   "paper": "Colore carta"

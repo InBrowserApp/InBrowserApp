@@ -2,7 +2,7 @@
 
 PNG, JPEG veya WebP biçiminde durağan bir görüntü açın ya da Apollo 11 fotoğrafını deneyin. Gazete baskısı için beyaz kâğıt üzerine siyah mürekkeple ve **12 px** aralıkla başlayın. Çizgi roman afişi için açık sarı üzerine laciverti deneyin. Yüksek kontrast konuyu öne çıkarır.
 
-İndirmeden önce **Gerçek boyut** seçeneğini kullanın. Küçültülmüş önizlemede noktalar gri görünebilir veya dalgalı şeritler (hare) oluşabilir. PNG özgün piksel boyutlarını korur. Saydam alanlar kâğıt rengiyle dolar.
+İndirmeden önce **Gerçek boyut** seçeneğini kullanın. Küçültülmüş önizlemede noktalar gri görünebilir veya dalgalı şeritler (hare) oluşabilir. PNG özgün piksel boyutlarını korur. Her hücrenin ortalama mürekkep kaplama oranı hesaplanırken saydam piksellerin oranı sıfır kabul edilir. Yine de aynı hücredeki tram noktası bu pikselleri kaplayabilir.
 
 ## Nokta aralığı neyi değiştirir?
 

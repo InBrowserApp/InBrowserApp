@@ -16,7 +16,7 @@
   "download": "Descargar PNG",
   "saving": "Preparando PNG…",
   "saveError": "No se pudo crear la imagen. Prueba con un archivo más pequeño.",
-  "hint": "Al separar los puntos, aumenta su tamaño. Revisa la trama a tamaño real. Las zonas transparentes toman el color del papel.",
+  "hint": "Al separar los puntos, aumenta su tamaño. Revisa la trama a tamaño real. El PNG es opaco.",
   "processed": "Semitono",
   "ink": "Color de tinta",
   "paper": "Color del papel"

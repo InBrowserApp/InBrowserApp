@@ -2,7 +2,7 @@
 
 Abre una imagen fija PNG, JPEG o WebP o prueba la foto del Apollo 11. Empieza con **12 px** de separación y tinta negra sobre papel blanco para imitar un periódico. Para un cartel de cómic, prueba azul marino sobre amarillo claro. Un buen contraste ayuda a distinguir el motivo.
 
-Selecciona **Tamaño real** antes de descargar. Al cambiar la escala de la vista previa, los puntos pueden verse grises o aparecer ondas (muaré). El PNG conserva las dimensiones originales en píxeles y rellena las zonas transparentes con el color del papel.
+Selecciona **Tamaño real** antes de descargar. Al cambiar la escala de la vista previa, los puntos pueden verse grises o aparecer ondas (muaré). El PNG conserva las dimensiones originales en píxeles. Al calcular la cobertura media de tinta de una celda, los píxeles transparentes cuentan como cero, aunque el punto de esa celda puede cubrirlos.
 
 ## Cómo influye la separación
 

@@ -2,7 +2,7 @@
 
 Abra uma imagem estática em PNG, JPEG ou WebP ou teste a foto da Apollo 11. Para simular um jornal, comece com **12 px** de espaçamento e tinta preta sobre papel branco. Para um pôster de quadrinhos, experimente azul-escuro sobre amarelo-claro. Um bom contraste destaca o assunto da foto.
 
-Selecione **Tamanho real** antes de baixar. Na prévia reduzida, os pontos podem parecer cinza ou formar ondas (efeito moiré). O PNG mantém as dimensões originais em pixels e preenche as áreas transparentes com a cor do papel.
+Selecione **Tamanho real** antes de baixar. Na prévia reduzida, os pontos podem parecer cinza ou formar ondas (efeito moiré). O PNG mantém as dimensões originais em pixels. No cálculo da cobertura média de tinta por célula, os pixels transparentes contam como zero. Ainda assim, o ponto da mesma célula pode cobri-los.
 
 ## Como o espaçamento afeta o resultado
 

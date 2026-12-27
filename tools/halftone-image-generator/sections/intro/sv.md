@@ -2,7 +2,7 @@
 
 Öppna en stillbild i PNG, JPEG eller WebP eller prova fotot från Apollo 11. Börja med **12 px** mellan punkterna och svart på vitt för att efterlikna tidningstryck. Prova mörkblått på ljusgult för en affisch i seriestil. Tydlig kontrast lyfter fram motivet.
 
-Välj **Faktisk storlek** innan du laddar ner bilden. I en förminskad förhandsvisning kan punkterna se grå ut eller bilda vågiga band (moaré). PNG-filen behåller originalets pixelmått. Genomskinliga partier får papperets färg.
+Välj **Faktisk storlek** innan du laddar ner bilden. I en förminskad förhandsvisning kan punkterna se grå ut eller bilda vågiga band (moaré). PNG-filen behåller originalets pixelmått. När den genomsnittliga färgtäckningen i en ruta beräknas räknas genomskinliga pixlar som noll. Rasterpunkten i samma ruta kan ändå täcka dem.
 
 ## Hur påverkar punktavståndet bilden?
 

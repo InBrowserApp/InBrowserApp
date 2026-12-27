@@ -2,7 +2,7 @@
 
 Åpne et stillbilde i PNG, JPEG eller WebP, eller prøv bildet fra Apollo 11. Start med **12 px** mellom punktene og svart på hvitt for å etterligne avistrykk. Prøv mørkeblått på lysegult til en tegneserieplakat. God kontrast gjør motivet tydelig.
 
-Velg **Faktisk størrelse** før du laster ned. I en skalert forhåndsvisning kan punktene se grå ut eller danne bølgemønstre (moaré). PNG-filen beholder de opprinnelige pikselmålene. Gjennomsiktige områder får papirfargen.
+Velg **Faktisk størrelse** før du laster ned. I en skalert forhåndsvisning kan punktene se grå ut eller danne bølgemønstre (moaré). PNG-filen beholder de opprinnelige pikselmålene. Når gjennomsnittlig fargedekning beregnes for en rute, teller gjennomsiktige piksler som null. Rasterpunktet i samme rute kan likevel dekke dem.
 
 ## Hva gjør punktavstanden?
 

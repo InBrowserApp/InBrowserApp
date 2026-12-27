@@ -16,7 +16,7 @@
   "download": "Tải PNG",
   "saving": "Đang chuẩn bị PNG…",
   "saveError": "Không thể tạo ảnh. Hãy thử tệp nhỏ hơn.",
-  "hint": "Khoảng cách càng lớn, chấm càng to. Xem ở kích thước thực để kiểm tra. Vùng trong suốt sẽ có màu giấy.",
+  "hint": "Khoảng cách càng lớn, chấm càng to. Xem ở kích thước thực để kiểm tra. Ảnh PNG không có vùng trong suốt.",
   "processed": "Halftone",
   "ink": "Màu mực",
   "paper": "Màu giấy"

@@ -2,7 +2,7 @@
 
 Apri un’immagine statica PNG, JPEG o WebP oppure prova la foto di Apollo 11. Per un effetto giornale, imposta **12 px** di distanza e usa il nero su carta bianca. Per un poster a fumetti prova il blu scuro su giallo chiaro. Un buon contrasto fa risaltare il soggetto.
 
-Prima di scaricare, scegli **Dimensioni reali**. Nell’anteprima ridotta i punti possono sembrare grigi o formare onde (effetto moiré). Il PNG mantiene le dimensioni originali in pixel e sostituisce le aree trasparenti con il colore della carta.
+Prima di scaricare, scegli **Dimensioni reali**. Nell’anteprima ridotta i punti possono sembrare grigi o formare onde (effetto moiré). Il PNG mantiene le dimensioni originali in pixel. Nel calcolo della copertura media d’inchiostro di ogni cella, i pixel trasparenti valgono zero. Il punto della stessa cella può comunque coprirli.
 
 ## Come scegliere la distanza
 

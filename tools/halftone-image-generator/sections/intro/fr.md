@@ -2,7 +2,7 @@
 
 Ouvrez une image fixe PNG, JPEG ou WebP, ou essayez la photo d’Apollo 11. Pour un effet journal, partez de **12 px** entre les points, en noir sur blanc. Pour une affiche de BD, essayez le bleu marine sur jaune pâle. Un contraste marqué détache le sujet du fond.
 
-Sélectionnez **Taille réelle** avant le téléchargement. Un aperçu redimensionné peut griser les points ou faire apparaître des ondulations (moiré). Le PNG garde les dimensions d’origine en pixels et remplace la transparence par la couleur du papier.
+Sélectionnez **Taille réelle** avant le téléchargement. Un aperçu redimensionné peut griser les points ou faire apparaître des ondulations (moiré). Le PNG garde les dimensions d’origine en pixels. Pour calculer la couverture moyenne d’encre d’une case, les pixels transparents comptent pour zéro. Le point de cette case peut toutefois les recouvrir.
 
 ## Quel espacement choisir ?
 

@@ -2,7 +2,7 @@
 
 Öffne ein Standbild im Format PNG, JPEG oder WebP oder probiere das Foto von Apollo 11 aus. **12 px** Abstand und Schwarz auf Weiß wirken wie Zeitungsdruck. Für ein Comicplakat passt Dunkelblau auf Hellgelb. Ein kräftiger Kontrast macht das Motiv gut erkennbar.
 
-Wähle vor dem Download **Tatsächliche Größe**. Beim Skalieren können Punkte grau wirken oder wellige Streifen entstehen (Moiré). Das PNG behält die ursprünglichen Pixelmaße. Transparente Stellen erhalten die Papierfarbe.
+Wähle vor dem Download **Tatsächliche Größe**. Beim Skalieren können Punkte grau wirken oder wellige Streifen entstehen (Moiré). Das PNG behält die ursprünglichen Pixelmaße. Bei der mittleren Farbdeckung einer Zelle zählen transparente Pixel mit null. Der Rasterpunkt in derselben Zelle kann sie dennoch überdecken.
 
 ## Was bewirkt der Punktabstand?
 

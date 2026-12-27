@@ -16,7 +16,7 @@
   "download": "Pobierz PNG",
   "saving": "Przygotowywanie PNG…",
   "saveError": "Nie udało się utworzyć obrazu. Spróbuj mniejszego pliku.",
-  "hint": "Większy odstęp daje większe punkty. Sprawdź wzór w rzeczywistym rozmiarze. Przezroczyste obszary przyjmą kolor papieru.",
+  "hint": "Większy odstęp daje większe punkty. Sprawdź wzór w rzeczywistym rozmiarze. Plik PNG jest nieprzezroczysty.",
   "processed": "Raster",
   "ink": "Kolor farby",
   "paper": "Kolor papieru"

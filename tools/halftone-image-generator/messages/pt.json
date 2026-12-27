@@ -16,7 +16,7 @@
   "download": "Baixar PNG",
   "saving": "Preparando PNG…",
   "saveError": "Não foi possível criar a imagem. Tente um arquivo menor.",
-  "hint": "Quanto maior o espaçamento, maiores os pontos. Confira a retícula no tamanho real. Áreas transparentes recebem a cor do papel.",
+  "hint": "Quanto maior o espaçamento, maiores os pontos. Confira a retícula no tamanho real. O PNG é opaco.",
   "processed": "Meio-tom",
   "ink": "Cor da tinta",
   "paper": "Cor do papel"

@@ -2,7 +2,7 @@
 
 Mở ảnh tĩnh PNG, JPEG hoặc WebP hoặc thử ảnh Apollo 11. Để có hiệu ứng báo in, đặt khoảng cách **12 px** và dùng mực đen trên giấy trắng. Với áp phích truyện tranh, hãy thử mực xanh đậm trên giấy vàng nhạt. Hai màu tương phản giúp chủ thể nổi bật.
 
-Chọn **Kích thước thực** trước khi tải xuống. Khi thu nhỏ bản xem trước, các chấm có thể trông như màu xám hoặc tạo thành vân sóng (moiré). Ảnh PNG giữ nguyên kích thước theo pixel và tô màu giấy vào vùng trong suốt.
+Chọn **Kích thước thực** trước khi tải xuống. Khi thu nhỏ bản xem trước, các chấm có thể trông như màu xám hoặc tạo thành vân sóng (moiré). Ảnh PNG giữ nguyên kích thước theo pixel. Khi tính độ phủ mực trung bình của mỗi ô, điểm ảnh trong suốt có độ phủ bằng 0. Tuy vậy, chấm mực trong cùng ô vẫn có thể lan đến vị trí đó.
 
 ## Khoảng cách giữa các chấm ảnh hưởng thế nào?
 

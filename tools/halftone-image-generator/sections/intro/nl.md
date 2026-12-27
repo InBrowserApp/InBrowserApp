@@ -2,7 +2,7 @@
 
 Open een stilstaand PNG-, JPEG- of WebP-beeld of probeer de foto van Apollo 11. Begin met **12 px** tussen de punten en zwart op wit voor een kranteneffect. Voor een stripposter werkt donkerblauw op lichtgeel goed. Sterk contrast laat het onderwerp uitkomen.
 
-Kies vóór het downloaden **Ware grootte**. In een verkleinde weergave kunnen punten grijs lijken of golvende strepen vormen (moiré). De PNG behoudt de oorspronkelijke pixelafmetingen. Transparante delen krijgen de papierkleur.
+Kies vóór het downloaden **Ware grootte**. In een verkleinde weergave kunnen punten grijs lijken of golvende strepen vormen (moiré). De PNG behoudt de oorspronkelijke pixelafmetingen. Bij de berekening van de gemiddelde inktdekking per vakje tellen transparante pixels als nul. De rasterpunt in dat vakje kan ze toch bedekken.
 
 ## Wat doet de puntafstand?
 

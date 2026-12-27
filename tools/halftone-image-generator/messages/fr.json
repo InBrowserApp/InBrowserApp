@@ -16,7 +16,7 @@
   "download": "Télécharger le PNG",
   "saving": "Préparation du PNG…",
   "saveError": "Impossible de créer l’image. Essayez un fichier plus petit.",
-  "hint": "Plus les points sont espacés, plus ils sont gros. Vérifiez la trame en taille réelle. Les zones transparentes prennent la couleur du papier.",
+  "hint": "Plus les points sont espacés, plus ils sont gros. Vérifiez la trame en taille réelle. Le PNG est opaque.",
   "processed": "Trame",
   "ink": "Couleur de l’encre",
   "paper": "Couleur du papier"

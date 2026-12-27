@@ -30,8 +30,8 @@ export function halftoneRows(
   colors: typeof defaults
 ) {
   const { width, height, data } = source
-  const ink = rgb(colors.ink)
   const paper = rgb(colors.paper)
+  const delta = rgb(colors.ink).map((value, c) => value - paper[c]!)
   // Only the last column and row can have smaller cells.
   const cells = new Map<number, ReturnType<typeof screenCell>>()
   return (output: ImageData, top: number) => {
@@ -63,9 +63,7 @@ export function halftoneRows(
             const { start, count } = cell[(row - y) * w + dx]!
             const amount = Math.min(1, Math.max(0, (area - start) / count))
             for (let c = 0; c < 3; c++) {
-              output.data[dest++] = Math.round(
-                paper[c]! + (ink[c]! - paper[c]!) * amount
-              )
+              output.data[dest++] = Math.round(paper[c]! + delta[c]! * amount)
             }
             output.data[dest++] = 255
           }

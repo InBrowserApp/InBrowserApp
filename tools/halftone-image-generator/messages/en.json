@@ -16,7 +16,7 @@
   "download": "Download PNG",
   "saving": "Preparing PNG…",
   "saveError": "Could not create the image. Try a smaller file.",
-  "hint": "Wider spacing makes larger dots. Check the pattern at actual size. Transparent pixels count as paper.",
+  "hint": "Wider spacing makes larger dots. Check the pattern at actual size. The PNG is opaque.",
   "processed": "Halftone",
   "ink": "Ink color",
   "paper": "Paper color"

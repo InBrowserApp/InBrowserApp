@@ -16,7 +16,7 @@
   "download": "Ladda ner PNG",
   "saving": "Förbereder PNG…",
   "saveError": "Bilden kunde inte skapas. Prova en mindre fil.",
-  "hint": "Större avstånd ger större punkter. Granska rastret i faktisk storlek. Genomskinliga områden får papperets färg.",
+  "hint": "Större avstånd ger större punkter. Granska rastret i faktisk storlek. PNG-filen är ogenomskinlig.",
   "processed": "Punktraster",
   "ink": "Tryckfärg",
   "paper": "Pappersfärg"

@@ -48,6 +48,16 @@ test("maps shadow, highlight and transparency to the selected colors in tiny cel
     expect([...out.data]).toEqual(expected)
   }
 })
+test("shares ink over a mixed cell without preserving source alpha", () => {
+  const source = pixels(4, 4)
+  source.data[3] = 255
+  const out = pixels(4, 4)
+  halftoneRows(source, 4, defaults)(out, 0)
+  // One black pixel worth of ink is shared by four equally central pixels.
+  const expected = pixels(4, 4, [255, 255, 255, 255])
+  for (const i of [5, 6, 9, 10]) expected.data.set([191, 191, 191, 255], i * 4)
+  expect(out.data).toEqual(expected.data)
+})
 test("respects cell boundaries, partial cells and strips through the middle of dots", () => {
   const source = pixels(13, 11)
   source.data.forEach((_, i) => (source.data[i] = (i * 71) % 256))

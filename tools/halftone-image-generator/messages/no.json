@@ -16,7 +16,7 @@
   "download": "Last ned PNG",
   "saving": "Klargjør PNG…",
   "saveError": "Kunne ikke opprette bildet. Prøv en mindre fil.",
-  "hint": "Større avstand gir større punkter. Sjekk mønsteret i faktisk størrelse. Gjennomsiktige områder får samme farge som papiret.",
+  "hint": "Større avstand gir større punkter. Sjekk mønsteret i faktisk størrelse. PNG-filen er ugjennomsiktig.",
   "processed": "Punktraster",
   "ink": "Trykkfarge",
   "paper": "Papirfarge"

@@ -16,7 +16,7 @@
   "download": "Unduh PNG",
   "saving": "Menyiapkan PNG…",
   "saveError": "Gambar tidak dapat dibuat. Coba file yang lebih kecil.",
-  "hint": "Makin renggang jaraknya, makin besar titiknya. Periksa pola pada ukuran sebenarnya. Area transparan mengikuti warna kertas.",
+  "hint": "Makin renggang jaraknya, makin besar titiknya. Periksa pola pada ukuran sebenarnya. PNG tidak transparan.",
   "processed": "Halftone",
   "ink": "Warna tinta",
   "paper": "Warna kertas"

@@ -2,7 +2,7 @@
 
 Open a still PNG, JPEG or WebP, or try the Apollo 11 photo. Start with **12 px** spacing and black ink on white paper for a newspaper effect. For a two-color comic poster, try dark blue ink on pale yellow paper. Choose contrasting colors so the subject remains easy to recognize.
 
-Check the pattern at **Actual size** before downloading the PNG. A scaled preview can make the dots look gray or create wavy bands called moiré. The download keeps the original pixel dimensions. Transparent areas take on the paper color.
+Check the pattern at **Actual size** before downloading the PNG. A scaled preview can make the dots look gray or create wavy bands called moiré. The download keeps the original pixel dimensions. The PNG is opaque. Transparent pixels add no ink to the cell average, but a dot can extend over a transparent part of the same cell.
 
 ## How dot spacing changes the picture
 

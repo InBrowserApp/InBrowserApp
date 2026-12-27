@@ -16,7 +16,7 @@
   "download": "PNG herunterladen",
   "saving": "PNG wird vorbereitet…",
   "saveError": "Bild konnte nicht erstellt werden. Versuche eine kleinere Datei.",
-  "hint": "Mehr Abstand ergibt größere Punkte. Prüfe das Raster in tatsächlicher Größe. Transparente Flächen erhalten die Papierfarbe.",
+  "hint": "Mehr Abstand ergibt größere Punkte. Prüfe das Raster in tatsächlicher Größe. Das PNG ist deckend.",
   "processed": "Halbtonraster",
   "ink": "Druckfarbe",
   "paper": "Papierfarbe"

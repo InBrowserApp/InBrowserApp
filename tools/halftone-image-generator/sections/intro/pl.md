@@ -2,7 +2,7 @@
 
 Otwórz statyczny obraz PNG, JPEG lub WebP albo wypróbuj zdjęcie z misji Apollo 11. Odstęp **12 px** i czarna farba na białym papierze dają efekt druku gazetowego. Na plakacie komiksowym sprawdzi się granat na jasnożółtym tle. Mocny kontrast uwydatnia główny motyw.
 
-Przed pobraniem wybierz **Rzeczywisty rozmiar**. W pomniejszonym podglądzie punkty mogą wyglądać na szare lub tworzyć faliste pasy (morę). PNG zachowuje oryginalne wymiary w pikselach. Przezroczyste obszary przyjmują kolor papieru.
+Przed pobraniem wybierz **Rzeczywisty rozmiar**. W pomniejszonym podglądzie punkty mogą wyglądać na szare lub tworzyć faliste pasy (morę). PNG zachowuje oryginalne wymiary w pikselach. Przy obliczaniu średniego pokrycia farbą w komórce przezroczyste piksele mają wartość zero. Mimo to punkt rastra w tej samej komórce może je zakryć.
 
 ## Jak dobrać odstęp między punktami?
 

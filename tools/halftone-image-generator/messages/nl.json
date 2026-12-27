@@ -16,7 +16,7 @@
   "download": "PNG downloaden",
   "saving": "PNG voorbereiden…",
   "saveError": "Afbeelding maken mislukt. Probeer een kleiner bestand.",
-  "hint": "Bij meer afstand worden de punten groter. Bekijk het raster op ware grootte. Transparante delen krijgen de papierkleur.",
+  "hint": "Bij meer afstand worden de punten groter. Bekijk het raster op ware grootte. De PNG is ondoorzichtig.",
   "processed": "Puntraster",
   "ink": "Inktkleur",
   "paper": "Papierkleur"

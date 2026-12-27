@@ -2,7 +2,7 @@
 
 Buka imej pegun PNG, JPEG atau WebP atau cuba foto Apollo 11. Mulakan dengan jarak **12 px** dan dakwat hitam pada kertas putih untuk kesan cetakan surat khabar. Untuk poster komik, cuba biru tua pada kuning pucat. Warna yang kontras menyerlahkan subjek.
 
-Pilih **Saiz sebenar** sebelum memuat turun. Dalam pratonton yang dikecilkan, titik mungkin kelihatan kelabu atau membentuk jalur beralun (moiré). PNG mengekalkan dimensi piksel asal. Bahagian lutsinar diisi dengan warna kertas.
+Pilih **Saiz sebenar** sebelum memuat turun. Dalam pratonton yang dikecilkan, titik mungkin kelihatan kelabu atau membentuk jalur beralun (moiré). PNG mengekalkan dimensi piksel asal. Semasa mengira purata liputan dakwat setiap petak, piksel lutsinar diberi nilai sifar. Namun, titik dakwat dalam petak yang sama boleh menutupinya.
 
 ## Kesan jarak antara titik
 

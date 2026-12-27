@@ -2,7 +2,7 @@
 
 Buka gambar diam PNG, JPEG, atau WebP, atau coba foto Apollo 11. Mulai dengan jarak **12 px** dan tinta hitam di atas kertas putih untuk meniru cetakan koran. Untuk poster komik, coba biru tua di atas kuning pucat. Warna yang kontras memperjelas objek.
 
-Pilih **Ukuran sebenarnya** sebelum mengunduh. Saat pratinjau diperkecil, titik bisa tampak abu-abu atau membentuk gelombang (moiré). Ukuran piksel PNG tetap sama dengan aslinya. Area transparan diisi dengan warna kertas.
+Pilih **Ukuran sebenarnya** sebelum mengunduh. Saat pratinjau diperkecil, titik bisa tampak abu-abu atau membentuk gelombang (moiré). Ukuran piksel PNG tetap sama dengan aslinya. Saat menghitung rata-rata cakupan tinta tiap sel, piksel transparan bernilai nol. Titik tinta di sel yang sama tetap bisa menutupinya.
 
 ## Pengaruh jarak antartitik
 
