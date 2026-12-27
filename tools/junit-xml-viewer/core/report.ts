@@ -29,6 +29,7 @@ export async function readReport(file: File): Promise<Result> {
   if (file.size > 20 * 1024 * 1024) return { error: "large" }
   const parser = new SaxesParser()
   const path: string[] = []
+  let pathSize = 0
   const suites: { name: string }[] = []
   const cases: Case[] = []
   let current: Case | undefined
@@ -50,7 +51,13 @@ export async function readReport(file: File): Promise<Result> {
       invalid()
     if (name === "testsuite") {
       if (parent && parent !== "testsuite" && parent !== "testsuites") invalid()
-      suites.push({ name: a.name ?? "" })
+      const suiteName = [suites.at(-1)?.name, a.name]
+        .filter(Boolean)
+        .join(" / ")
+      // Bound repeated parent names when deeply nested suites share a long prefix.
+      pathSize += suiteName.length
+      if (pathSize > 20 * 1024 * 1024) throw RangeError()
+      suites.push({ name: suiteName })
     } else if (name === "testcase") {
       if (parent !== "testsuite" || !a.name?.trim()) invalid()
       const time = a.time?.trim()
@@ -91,13 +98,10 @@ export async function readReport(file: File): Promise<Result> {
       capture = false
     }
   })
+  const bytes = await file.arrayBuffer()
   try {
     parser
-      .write(
-        new TextDecoder("utf-8", { fatal: true }).decode(
-          await file.arrayBuffer()
-        )
-      )
+      .write(new TextDecoder("utf-8", { fatal: true }).decode(bytes))
       .close()
   } catch (e) {
     return { error: e instanceof RangeError ? "large" : "invalid" }

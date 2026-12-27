@@ -35,14 +35,28 @@ function Report({ cases, lang, messages: m }: Props & { cases: Case[] }) {
     return totals
   }, [cases])
   const search = query.trim().toLowerCase()
-  const matches = cases.filter(
-    (c) =>
-      (filter === "all" || filter === c.status) &&
-      (!search ||
-        [c.name, c.className, c.suite.name].some((t) =>
-          t.toLowerCase().includes(search)
-        ))
-  )
+  const matches = useMemo(() => {
+    if (!search && filter === "all") return cases
+    const suiteMatches = new Map<Case["suite"], boolean>()
+    return cases.filter((c) => {
+      if (filter !== "all" && filter !== c.status) return false
+      if (
+        !search ||
+        c.name.toLowerCase().includes(search) ||
+        c.className.toLowerCase().includes(search)
+      )
+        return true
+      if (!suiteMatches.has(c.suite))
+        suiteMatches.set(c.suite, c.suite.name.toLowerCase().includes(search))
+      return suiteMatches.get(c.suite)
+    })
+  }, [cases, filter, search])
+  const list = useRef<HTMLUListElement>(null)
+  function goToPage(next: number) {
+    setPage(next)
+    list.current!.focus({ preventScroll: true })
+    list.current!.scrollIntoView({ block: "start" })
+  }
   const start = page * pageSize
   const pages = Math.ceil(matches.length / pageSize)
   return (
@@ -84,7 +98,11 @@ function Report({ cases, lang, messages: m }: Props & { cases: Case[] }) {
           {m.none}
         </p>
       ) : (
-        <ul className="divide-y rounded-xl border">
+        <ul
+          ref={list}
+          tabIndex={-1}
+          className="scroll-mt-20 divide-y rounded-xl border focus-visible:outline-ring"
+        >
           {matches.slice(start, start + pageSize).map((c) => (
             <li key={c.id} className="grid min-w-0 gap-2 p-3 text-sm">
               <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
@@ -135,7 +153,7 @@ function Report({ cases, lang, messages: m }: Props & { cases: Case[] }) {
             className={action}
             variant="outline"
             disabled={!page}
-            onClick={() => setPage(page - 1)}
+            onClick={() => goToPage(page - 1)}
           >
             {m.previous}
           </Button>
@@ -146,7 +164,7 @@ function Report({ cases, lang, messages: m }: Props & { cases: Case[] }) {
             className={action}
             variant="outline"
             disabled={page + 1 === pages}
-            onClick={() => setPage(page + 1)}
+            onClick={() => goToPage(page + 1)}
           >
             {m.next}
           </Button>

@@ -25,9 +25,9 @@ test("counts cases, keeps duplicate names and orders outcomes by precedence", as
   expect(
     r.cases.map((c) => [c.name, c.status, c.suite.name, c.seconds])
   ).toEqual([
-    ["same", "errorStatus", "inner", ""],
+    ["same", "errorStatus", "outer / inner", ""],
     ["other", "failed", "outer", "0.0"],
-    ["same", "passed", "inner", ""],
+    ["same", "passed", "outer / inner", ""],
   ])
   expect(r.cases[0]!.details).toContain("error · A · B\n<test>")
   expect(r.cases[0]!.details).toContain("system-err\nwarning")
@@ -46,6 +46,15 @@ test("does not trust broken XML, missing names, DTDs or totals alone", async () 
     expect(await parse(s)).toEqual({ error: "invalid" })
   expect(await parse('<testsuite tests="4"/>')).toEqual({ error: "empty" })
   expect(await readReport({ size: 21e6 } as File)).toEqual({ error: "large" })
+  expect(
+    await parse(
+      '<testsuite name="' +
+        "a".repeat(30000) +
+        '">' +
+        "<testsuite/>".repeat(700) +
+        "</testsuite>"
+    )
+  ).toEqual({ error: "large" })
   expect(await parse(cases(50001))).toEqual({ error: "large" })
 })
 test("filters, copies, pages, replaces and clears reports", async () => {
@@ -84,9 +93,29 @@ test("filters, copies, pages, replaces and clears reports", async () => {
     fireEvent.change(container.querySelector('input[type="file"]')!, {
       target: { files: [file(xml)] },
     })
-  load(cases(26))
+  load(
+    "<testsuites>" +
+      ["payments", "orders"]
+        .map(
+          (name) =>
+            '<testsuite name="' +
+            name +
+            '"><testsuite name="unit"><testcase name="total"/><testcase name="price"/></testsuite></testsuite>'
+        )
+        .join("") +
+      "</testsuites>"
+  )
+  await screen.findAllByText("payments / unit")
+  search("PAYMENTS")
+  expect(screen.getAllByText("total")).toHaveLength(1)
+  expect(screen.queryByText("orders / unit")).toBeNull()
+  load(cases(51))
   await screen.findByText("case0")
+  const list = screen.getByRole("list")
+  list.scrollIntoView = vi.fn()
   fireEvent.click(screen.getByText(m.next))
+  expect(document.activeElement).toBe(list)
+  expect(list.scrollIntoView).toHaveBeenCalled()
   expect(screen.getByText("case25")).toBeTruthy()
   fireEvent.click(screen.getByText(m.previous))
   expect(screen.getByText("case0")).toBeTruthy()
