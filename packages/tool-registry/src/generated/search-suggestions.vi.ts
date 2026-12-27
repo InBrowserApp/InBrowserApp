@@ -2439,6 +2439,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Tính thể tích củi xếp chồng",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "Máy tính kiểm định chính xác Fisher",
     slug: "fishers-exact-test-calculator",
   },

@@ -2439,6 +2439,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Brennholzrechner",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "Rechner für den exakten Fisher-Test",
     slug: "fishers-exact-test-calculator",
   },

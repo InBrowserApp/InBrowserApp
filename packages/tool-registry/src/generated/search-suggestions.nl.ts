@@ -2439,6 +2439,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Volume van haardhout berekenen",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "Rekenmachine voor Fishers exacte toets",
     slug: "fishers-exact-test-calculator",
   },

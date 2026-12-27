@@ -2439,6 +2439,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณคอร์ดฟืน",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณการทดสอบแม่นตรงของฟิชเชอร์",
     slug: "fishers-exact-test-calculator",
   },

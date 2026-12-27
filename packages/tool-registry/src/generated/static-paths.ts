@@ -44806,6 +44806,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "firewood-cord-calculator",
+    language: "ar",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "de",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "en",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "es",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "fr",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "he",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "hi",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "id",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "it",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "ja",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "ko",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "ms",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "nl",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "no",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "pl",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "pt",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "ru",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "sv",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "th",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "tr",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "vi",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "firewood-cord-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "fishers-exact-test-calculator",
     language: "ar",
   },

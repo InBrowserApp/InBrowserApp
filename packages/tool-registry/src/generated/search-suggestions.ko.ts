@@ -2439,6 +2439,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "장작 부피 계산기",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "피셔의 정확 검정 계산기",
     slug: "fishers-exact-test-calculator",
   },

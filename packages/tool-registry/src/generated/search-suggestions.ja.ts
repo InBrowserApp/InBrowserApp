@@ -2439,6 +2439,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "薪の体積計算ツール",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "フィッシャーの正確確率検定計算機",
     slug: "fishers-exact-test-calculator",
   },

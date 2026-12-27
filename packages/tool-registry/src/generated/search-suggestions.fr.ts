@@ -2439,6 +2439,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculateur de cordes de bois",
+    slug: "firewood-cord-calculator",
+  },
+  {
+    category: "math",
     name: "Calculateur du test exact de Fisher",
     slug: "fishers-exact-test-calculator",
   },
