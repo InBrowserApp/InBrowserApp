@@ -8,6 +8,8 @@ Use o período entre a semeadura e o transplante. Os dias para germinação indi
 
 Escolha a data estimada da última geada da primavera na sua região, incluindo o ano. Se a variedade deve ir para fora duas semanas depois, selecione **Depois desta data** e informe **14 dias**. Com 1º de maio como referência, o transplante será em 15 de maio. Só antecipe o transplante de culturas resistentes ao frio se houver orientação local nesse sentido.
 
+Confira a data de referência na embalagem. Se a orientação for semear de 6 a 8 semanas antes da última geada e você for transplantar 2 semanas depois dessa geada, informe de 8 a 10 semanas antes do transplante.
+
 Se já souber a data do transplante, use-a sem ajustes. A última geada é uma estimativa. Confira as temperaturas noturnas, a temperatura do solo e as necessidades da variedade antes de levar as mudas para fora.
 
 ## Quando iniciar a aclimatação das mudas?

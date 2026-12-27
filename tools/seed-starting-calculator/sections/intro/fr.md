@@ -8,6 +8,8 @@ Utilisez le délai entre le semis et la plantation. Le délai de germination ind
 
 Sélectionnez la date estimée de la dernière gelée printanière dans votre région, année comprise. Si la variété se plante deux semaines plus tard, choisissez **Après cette date** et indiquez **14 jours**. Avec le 1er mai comme référence, la plantation tombe le 15 mai. Pour une culture résistante au froid, avancez la plantation uniquement si les recommandations locales le permettent.
 
+Vérifiez la date de référence sur le sachet. Si vous devez semer 6 à 8 semaines avant la dernière gelée et que vous plantez 2 semaines après celle-ci, indiquez 8 à 10 semaines avant la plantation.
+
 Si vous connaissez déjà la date de plantation, utilisez-la sans décalage. La dernière gelée reste une estimation. Vérifiez les températures nocturnes, la chaleur du sol et les besoins de la variété avant de sortir les plants.
 
 ## Quand commencer l’endurcissement des plants ?

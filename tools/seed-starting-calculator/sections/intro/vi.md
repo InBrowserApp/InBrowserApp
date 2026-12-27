@@ -8,6 +8,8 @@ Dùng khoảng thời gian từ lúc gieo đến khi đem cây con đi trồng. 
 
 Chọn ngày dự kiến xuất hiện sương muối lần cuối vào mùa xuân tại địa phương, nhớ chọn đúng năm. Nếu giống cây của bạn cần trồng sau đó hai tuần, chọn **Sau ngày này** và nhập **14 ngày**. Với ngày mốc là 1 tháng 5, ngày trồng sẽ là 15 tháng 5. Với cây chịu lạnh, chỉ trồng sớm hơn khi có khuyến cáo của địa phương.
 
+Kiểm tra xem bao bì hạt giống hướng dẫn đếm ngược từ ngày nào. Nếu cần gieo trước đợt sương muối cuối cùng từ 6 đến 8 tuần và bạn định trồng cây con 2 tuần sau đợt sương đó, hãy nhập 8 đến 10 tuần trước ngày trồng.
+
 Nếu đã biết ngày trồng, hãy chọn ngày đó và mục “Đúng ngày này”. Ngày sương muối chỉ là dự tính. Trước khi đưa cây ra ngoài, hãy kiểm tra nhiệt độ ban đêm, nhiệt độ đất và yêu cầu của giống cây.
 
 ## Khi nào nên bắt đầu luyện cây con?

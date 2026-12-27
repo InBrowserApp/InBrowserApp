@@ -8,6 +8,8 @@ Gunakan waktu dari semai hingga pindah tanam. Lama perkecambahan menunjukkan kap
 
 Pilih perkiraan tanggal embun beku terakhir pada musim semi di daerah Anda, lengkap dengan tahunnya. Jika varietas Anda perlu dipindah dua minggu kemudian, pilih **Setelah tanggal ini** dan masukkan **14 hari**. Dengan tanggal acuan 1 Mei, jadwal pindah tanam jatuh pada 15 Mei. Untuk tanaman tahan dingin, majukan tanggal hanya jika ada anjuran setempat.
 
+Periksa tanggal acuan pada kemasan benih. Jika benih harus disemai 6 hingga 8 minggu sebelum embun beku terakhir dan Anda akan pindah tanam 2 minggu setelah embun beku terakhir, masukkan 8 hingga 10 minggu sebelum pindah tanam.
+
 Jika tanggal pindah tanam sudah pasti, pilih tanggal tersebut dan opsi “Pada tanggal ini”. Tanggal embun beku hanyalah perkiraan. Periksa suhu malam hari, suhu tanah, dan kebutuhan varietas sebelum memindahkan bibit ke luar ruangan.
 
 ## Kapan mulai membiasakan bibit dengan kondisi luar?

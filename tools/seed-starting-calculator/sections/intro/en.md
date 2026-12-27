@@ -8,6 +8,8 @@ Use the time from sowing to transplanting. Days to germination describe when see
 
 Choose your local estimate for the last spring frost, including the year. If your variety should go outside two weeks later, choose **after** and enter **14 days**. A May 1 reference date then gives a May 15 transplant date. For a cold-tolerant crop, use an earlier date only if local guidance supports it.
 
+Check which date the packet counts back from. If it says to sow **6 to 8 weeks before the last frost** and you transplant two weeks after that frost date, enter **8 to 10 weeks before transplanting**.
+
 If you already know your transplant date, use it directly with no adjustment. A frost date is an estimate. Check nighttime temperatures, soil warmth and the needs of your variety before moving seedlings outside.
 
 ## When should I start hardening off seedlings?

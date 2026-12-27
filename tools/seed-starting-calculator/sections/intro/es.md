@@ -8,6 +8,8 @@ Usa el tiempo entre la siembra y el trasplante. Los días de germinación indica
 
 Elige la fecha estimada de la última helada de primavera en tu zona, incluido el año. Si la variedad se trasplanta dos semanas después, selecciona **Después de esta fecha** e indica **14 días**. Con el 1 de mayo como referencia, el trasplante será el 15 de mayo. Adelanta la fecha para cultivos resistentes al frío solo si lo recomiendan en tu zona.
 
+Comprueba qué fecha toma como referencia el sobre. Si indica sembrar de 6 a 8 semanas antes de la última helada y vas a trasplantar 2 semanas después de esa helada, introduce de 8 a 10 semanas antes del trasplante.
+
 Si ya conoces la fecha de trasplante, úsala sin ajustes. La última helada es una estimación. Comprueba las temperaturas nocturnas, la temperatura del suelo y las necesidades de la variedad antes de sacar las plantas.
 
 ## ¿Cuándo empezar a aclimatar las plantas?

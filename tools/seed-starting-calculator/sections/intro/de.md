@@ -8,6 +8,8 @@ Entscheidend ist die Zeit von der Aussaat bis zum Auspflanzen. Die Keimdauer gib
 
 Wähle den voraussichtlich letzten Frost im Frühjahr für deinen Ort einschließlich des Jahres. Soll die Sorte zwei Wochen später ins Freie, wähle **Nach diesem Tag** und gib **14 Tage** ein. Aus dem 1. Mai wird so der 15. Mai als Pflanztermin. Pflanze kältetolerante Arten nur früher aus, wenn es regionale Empfehlungen dafür gibt.
 
+Achte darauf, von welchem Termin die Samentüte zurückrechnet. Sollst du 6 bis 8 Wochen vor dem letzten Frost aussäen und pflanzt du 2 Wochen danach aus, gib 8 bis 10 Wochen vor dem Auspflanzen ein.
+
 Kennst du den Pflanztermin bereits, verwende ihn ohne Verschiebung. Der letzte Frost lässt sich nur schätzen. Prüfe vor dem Auspflanzen die Nachttemperaturen, die Bodenwärme und die Ansprüche deiner Sorte.
 
 ## Wann beginne ich mit dem Abhärten?

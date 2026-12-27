@@ -8,6 +8,8 @@ Tohum ekiminden fide dikimine kadar geçen süreyi kullanın. Çimlenme süresi 
 
 Bölgenizde ilkbaharın son donu için öngörülen tarihi yılıyla birlikte seçin. Yetiştirdiğiniz çeşidi iki hafta sonra dikmeniz gerekiyorsa **Bu tarihten sonra** seçeneğini işaretleyin ve **14 gün** girin. Referans tarihi 1 Mayıs ise dikim tarihi 15 Mayıs olur. Soğuğa dayanıklı bitkilerde yalnızca bölgenizdeki öneriler uygunsa daha erken bir tarih seçin.
 
+Paketteki sürenin hangi tarihten geriye doğru hesaplandığına bakın. Son dondan 6 ila 8 hafta önce ekim öneriliyorsa ve fideleri son dondan 2 hafta sonra dikecekseniz ekimden dikime kadar geçen süreyi 8 ila 10 hafta olarak girin.
+
 Dikim tarihini biliyorsanız doğrudan o tarihi ve “Bu tarihte” seçeneğini kullanın. Son don tarihi bir tahmindir. Fideleri dışarı çıkarmadan önce gece sıcaklıklarını, toprağın ne kadar ısındığını ve çeşidin ihtiyaçlarını kontrol edin.
 
 ## Fideleri dış ortama alıştırmaya ne zaman başlamalıyım?

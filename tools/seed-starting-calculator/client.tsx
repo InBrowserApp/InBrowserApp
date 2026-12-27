@@ -22,8 +22,8 @@ export default function SeedStartingCalculator({
   const [ready, setReady] = useState(false)
   const [failed, setFailed] = useState(false)
   useEffect(() => setReady(true), [])
-  function update(values: Values) {
-    set(values)
+  function update(values: Partial<Values>) {
+    set((current) => ({ ...current, ...values }))
     setFailed(false)
   }
   const { events, errors } = calculate(input, lang)
@@ -57,7 +57,12 @@ export default function SeedStartingCalculator({
               ? { maxLength: 100 }
               : { inputMode: "numeric" as const })}
           value={input[key]}
-          onChange={(e) => update({ ...input, [key]: e.target.value })}
+          onFocus={
+            key === "date" || key === "crop"
+              ? undefined
+              : (e) => e.currentTarget.select()
+          }
+          onChange={(e) => update({ [key]: e.target.value })}
           aria-invalid={!!error}
           aria-describedby={help ? id + key + "help" : undefined}
         />
@@ -88,7 +93,7 @@ export default function SeedStartingCalculator({
               className="h-11 min-w-0 rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
               value={input.timing}
               onChange={(e) =>
-                update({ ...input, timing: e.target.value as Values["timing"] })
+                update({ timing: e.target.value as Values["timing"] })
               }
             >
               {(["same", "before", "after"] as const).map((k) => (

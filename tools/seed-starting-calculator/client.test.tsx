@@ -107,3 +107,15 @@ test("updates dates, copies a labeled schedule and hides stale downloads", async
   click(m.clear)
   expect(screen.getByText(m.prompt)).toBeDefined()
 })
+test("translates a frost-relative packet range to transplant weeks", () => {
+  const a = run({
+    date: "2028-05-01",
+    timing: "after",
+    offset: "14",
+    min: "8",
+    max: "10",
+  })
+  const b = run({ date: "2028-05-01" })
+  expect(a.events?.slice(0, 2)).toEqual(b.events?.slice(0, 2))
+  expect(a.events?.at(-1)?.date.toISOString()).toBe("2028-05-15T00:00:00.000Z")
+})

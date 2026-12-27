@@ -8,6 +8,8 @@ Gunakan tempoh dari tarikh semaian hingga anak benih dipindahkan. Tempoh percamb
 
 Pilih anggaran tarikh fros terakhir pada musim bunga di kawasan anda, termasuk tahunnya. Jika varieti anda perlu dipindahkan dua minggu kemudian, pilih **Selepas tarikh ini** dan masukkan **14 hari**. Jika tarikh rujukan ialah 1 Mei, tarikh pemindahan ialah 15 Mei. Bagi tanaman tahan sejuk, awalkan tarikh hanya jika disarankan dalam panduan penanaman tempatan.
 
+Semak tarikh rujukan pada bungkusan benih. Jika benih perlu disemai 6 hingga 8 minggu sebelum fros terakhir dan anak benih akan dipindahkan 2 minggu selepas fros terakhir, masukkan 8 hingga 10 minggu sebelum pemindahan.
+
 Jika tarikh pemindahan sudah ditetapkan, pilih tarikh itu dan pilihan “Pada tarikh ini”. Tarikh fros hanyalah anggaran. Semak suhu malam, suhu tanah dan keperluan varieti sebelum memindahkan anak benih ke luar.
 
 ## Bila perlu mula menyesuaikan anak benih dengan persekitaran luar?

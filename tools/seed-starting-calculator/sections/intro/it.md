@@ -8,6 +8,8 @@ Usa il tempo tra la semina e il trapianto. I giorni di germinazione indicano qua
 
 Scegli la data stimata dell’ultima gelata primaverile nella tua zona, anno compreso. Se la varietà va trapiantata due settimane più tardi, seleziona **Dopo questa data** e inserisci **14 giorni**. Partendo dal 1° maggio, il trapianto cade il 15 maggio. Per le colture resistenti al freddo anticipa il trapianto solo se lo consigliano le indicazioni locali.
 
+Controlla la data di riferimento sulla bustina. Se indica di seminare da 6 a 8 settimane prima dell’ultima gelata e trapianti 2 settimane dopo la gelata, inserisci da 8 a 10 settimane prima del trapianto.
+
 Se conosci la data del trapianto, usala senza modifiche. L’ultima gelata è una stima. Prima di portare fuori le piantine, verifica le temperature notturne, la temperatura del terreno e le esigenze della varietà.
 
 ## Quando iniziare l’acclimatamento delle piantine?
