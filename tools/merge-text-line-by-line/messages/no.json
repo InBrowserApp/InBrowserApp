@@ -1,0 +1,23 @@
+{
+  "first": "Første kolonne",
+  "second": "Andre kolonne",
+  "hint": "Lim inn ett element per linje. Tomme linjer beholder plassen sin.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "swap": "Bytt om kolonnene",
+  "separator": "Skilletegn",
+  "space": "Mellomrom",
+  "tab": "Tabulator",
+  "none": "Ingen",
+  "custom": "Egendefinert",
+  "delimiter": "Egendefinert skilletegn",
+  "result": "Sammenslått tekst",
+  "empty": "Skriv inn tekst i begge kolonnene for å se de sammenslåtte linjene.",
+  "different": "Kolonnene har ulik lengde. Manglende verdier blir stående tomme.",
+  "limit": "Bruk opptil 100 000 linjer og 1 million tegn per kolonne og opptil 32 tegn for skilletegnet.",
+  "preview": "Forhåndsvisningen er forkortet. Kopier eller last ned hele teksten.",
+  "copy": "Kopier tekst",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "download": "Last ned TXT"
+}

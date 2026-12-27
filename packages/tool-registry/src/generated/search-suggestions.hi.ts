@@ -3893,6 +3893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "merge-text-files",
   },
   {
+    category: "text",
+    name: "टेक्स्ट को लाइन दर लाइन जोड़ें",
+    slug: "merge-text-line-by-line",
+  },
+  {
     category: "diagram",
     name: "Mermaid प्रीव्यूअर",
     slug: "mermaid-previewer",

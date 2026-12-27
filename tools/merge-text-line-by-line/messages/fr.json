@@ -1,0 +1,23 @@
+{
+  "first": "Première colonne",
+  "second": "Deuxième colonne",
+  "hint": "Collez un élément par ligne. Les lignes vides gardent leur place.",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "swap": "Inverser les colonnes",
+  "separator": "Séparateur",
+  "space": "Espace",
+  "tab": "Tabulation",
+  "none": "Aucun",
+  "custom": "Personnalisé",
+  "delimiter": "Séparateur personnalisé",
+  "result": "Texte combiné",
+  "empty": "Saisissez du texte dans les deux colonnes pour voir les lignes combinées.",
+  "different": "Les colonnes sont de longueurs différentes. Les valeurs manquantes restent vides.",
+  "limit": "Utilisez au maximum 100 000 lignes et 1 million de caractères par colonne, et 32 caractères pour le séparateur.",
+  "preview": "Aperçu raccourci. Copiez ou téléchargez le texte complet.",
+  "copy": "Copier le texte",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "download": "Télécharger en TXT"
+}

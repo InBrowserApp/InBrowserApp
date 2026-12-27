@@ -71578,6 +71578,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "merge-text-line-by-line",
+    language: "ar",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "de",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "en",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "es",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "fr",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "he",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "hi",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "id",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "it",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "ja",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "ko",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "ms",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "nl",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "no",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "pl",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "pt",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "ru",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "sv",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "th",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "tr",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "vi",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "zh-CN",
+  },
+  {
+    slug: "merge-text-line-by-line",
+    language: "zh-TW",
+  },
+  {
     slug: "mermaid-previewer",
     language: "ar",
   },

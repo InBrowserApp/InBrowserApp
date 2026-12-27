@@ -1,0 +1,23 @@
+{
+  "first": "Erste Spalte",
+  "second": "Zweite Spalte",
+  "hint": "Ein Eintrag pro Zeile. Leerzeilen behalten ihren Platz.",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "swap": "Spalten tauschen",
+  "separator": "Trennzeichen",
+  "space": "Leerzeichen",
+  "tab": "Tabulator",
+  "none": "Keines",
+  "custom": "Benutzerdefiniert",
+  "delimiter": "Eigenes Trennzeichen",
+  "result": "Kombinierter Text",
+  "empty": "Geben Sie Text in beide Spalten ein, um die kombinierten Zeilen zu sehen.",
+  "different": "Die Spalten sind unterschiedlich lang. Fehlende Werte bleiben leer.",
+  "limit": "Pro Spalte sind bis zu 100.000 Zeilen und 1 Million Zeichen erlaubt, für das Trennzeichen bis zu 32 Zeichen.",
+  "preview": "Vorschau gekürzt. Kopieren oder laden Sie den gesamten Text herunter.",
+  "copy": "Text kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "download": "TXT herunterladen"
+}

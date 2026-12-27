@@ -3893,6 +3893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "merge-text-files",
   },
   {
+    category: "text",
+    name: "Ghép văn bản theo từng dòng",
+    slug: "merge-text-line-by-line",
+  },
+  {
     category: "diagram",
     name: "Trình xem trước Mermaid",
     slug: "mermaid-previewer",

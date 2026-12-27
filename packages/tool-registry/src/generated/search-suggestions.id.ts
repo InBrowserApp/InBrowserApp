@@ -3893,6 +3893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "merge-text-files",
   },
   {
+    category: "text",
+    name: "Gabungkan Teks per Baris",
+    slug: "merge-text-line-by-line",
+  },
+  {
     category: "diagram",
     name: "Pratinjau Mermaid",
     slug: "mermaid-previewer",

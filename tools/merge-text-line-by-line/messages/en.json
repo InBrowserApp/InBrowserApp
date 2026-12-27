@@ -1,0 +1,23 @@
+{
+  "first": "First column",
+  "second": "Second column",
+  "hint": "Paste one item per line. Blank lines keep their place.",
+  "example": "Try an example",
+  "clear": "Clear",
+  "swap": "Swap columns",
+  "separator": "Separator",
+  "space": "Space",
+  "tab": "Tab",
+  "none": "None",
+  "custom": "Custom",
+  "delimiter": "Custom separator",
+  "result": "Merged text",
+  "empty": "Enter text in both columns to see the merged lines.",
+  "different": "The columns have different lengths. Missing values are left blank.",
+  "limit": "Use up to 100,000 lines and 1 million characters per column, and up to 32 characters for the separator.",
+  "preview": "Preview shortened. Copy or download to get all the text.",
+  "copy": "Copy text",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "download": "Download TXT"
+}

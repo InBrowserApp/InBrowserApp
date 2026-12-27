@@ -3893,6 +3893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "merge-text-files",
   },
   {
+    category: "text",
+    name: "دمج النصوص سطرًا بسطر",
+    slug: "merge-text-line-by-line",
+  },
+  {
     category: "diagram",
     name: "معاين Mermaid",
     slug: "mermaid-previewer",

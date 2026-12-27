@@ -104281,6 +104281,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "merge-text-line-by-line",
+    category: "text",
+    icon: "columns-2",
+    tags: [
+      "merge text",
+      "line by line",
+      "combine columns",
+      "zip lists",
+      "join lines",
+      "paste",
+    ],
+    locales: {
+      ar: {
+        name: "دمج النصوص سطرًا بسطر",
+        description:
+          "ادمج قائمتين حسب أرقام الأسطر مع الحفاظ على الأسطر الفارغة. اختر مسافة أو علامة جدولة أو فاصلًا مخصصًا، ثم انسخ النتيجة أو نزّلها.",
+      },
+      de: {
+        name: "Text Zeile für Zeile kombinieren",
+        description:
+          "Zwei Listen anhand ihrer Zeilennummern kombinieren. Leerzeilen bleiben ausgerichtet; wählen Sie ein Leerzeichen, einen Tabulator oder ein eigenes Trennzeichen und kopieren oder laden Sie das Ergebnis herunter.",
+      },
+      en: {
+        name: "Merge Text Line by Line",
+        description:
+          "Combine two lists by matching line numbers. Keep blank rows aligned, choose a space, tab or custom separator and copy or download the merged text.",
+      },
+      es: {
+        name: "Combinar texto línea por línea",
+        description:
+          "Combina dos listas según el número de línea. Mantén alineadas las líneas vacías, elige un espacio, un tabulador o un separador personalizado y copia o descarga el resultado.",
+      },
+      fr: {
+        name: "Combiner du texte ligne par ligne",
+        description:
+          "Combinez deux listes selon le numéro de ligne. Conservez les lignes vides alignées, choisissez un espace, une tabulation ou un séparateur personnalisé, puis copiez ou téléchargez le résultat.",
+      },
+      he: {
+        name: "מיזוג טקסט שורה אחר שורה",
+        description:
+          "מזגו שתי רשימות לפי מספרי השורות. שימרו על שורות ריקות, בחרו רווח, טאב או מפריד מותאם והעתיקו או הורידו את התוצאה.",
+      },
+      hi: {
+        name: "टेक्स्ट को लाइन दर लाइन जोड़ें",
+        description:
+          "दो सूचियों को लाइन नंबर के अनुसार जोड़ें। खाली लाइनें उसी जगह रखें, स्पेस, टैब या अपना सेपरेटर चुनें और परिणाम कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Gabungkan Teks per Baris",
+        description:
+          "Gabungkan dua daftar berdasarkan nomor baris. Pertahankan posisi baris kosong, pilih pemisah spasi, tab, atau khusus, lalu salin atau unduh hasilnya.",
+      },
+      it: {
+        name: "Combinare testo riga per riga",
+        description:
+          "Combina due elenchi in base al numero di riga. Mantieni allineate le righe vuote, scegli uno spazio, una tabulazione o un separatore personalizzato e copia o scarica il risultato.",
+      },
+      ja: {
+        name: "テキストを行ごとに結合",
+        description:
+          "2つのリストを行番号に合わせて結合します。空行の位置を保ち、空白、タブ、任意の区切り文字を選んで結果をコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "텍스트 줄별 병합",
+        description:
+          "두 목록을 줄 번호에 맞춰 합칩니다. 빈 줄의 위치를 유지하고 공백, 탭 또는 사용자 지정 구분자를 선택한 뒤 결과를 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Gabung Teks Baris demi Baris",
+        description:
+          "Gabungkan dua senarai mengikut nombor baris. Kekalkan kedudukan baris kosong, pilih pemisah ruang, tab atau tersuai, kemudian salin atau muat turun hasilnya.",
+      },
+      nl: {
+        name: "Tekst regel voor regel combineren",
+        description:
+          "Combineer twee lijsten op regelnummer. Houd lege regels op hun plaats, kies een spatie, tab of eigen scheidingsteken en kopieer of download het resultaat.",
+      },
+      no: {
+        name: "Slå sammen tekst linje for linje",
+        description:
+          "Slå sammen to lister etter linjenummer. Behold tomme linjer på riktig plass, velg mellomrom, tabulator eller et eget skilletegn og kopier eller last ned resultatet.",
+      },
+      pl: {
+        name: "Łączenie tekstu wiersz po wierszu",
+        description:
+          "Połącz dwie listy według numerów wierszy. Zachowaj puste wiersze, wybierz spację, tabulator lub własny separator i skopiuj albo pobierz wynik.",
+      },
+      pt: {
+        name: "Combinar texto linha a linha",
+        description:
+          "Combine duas listas pelo número da linha. Mantenha as linhas vazias alinhadas, escolha um espaço, tabulação ou separador personalizado e copie ou baixe o resultado.",
+      },
+      ru: {
+        name: "Объединение текста построчно",
+        description:
+          "Объединяйте два списка по номерам строк. Сохраняйте пустые строки, выбирайте пробел, табуляцию или свой разделитель и копируйте или скачивайте результат.",
+      },
+      sv: {
+        name: "Kombinera text rad för rad",
+        description:
+          "Kombinera två listor efter radnummer. Behåll tomma rader på rätt plats, välj blanksteg, tabb eller en egen avgränsare och kopiera eller ladda ner resultatet.",
+      },
+      th: {
+        name: "รวมข้อความทีละบรรทัด",
+        description:
+          "รวมสองรายการตามหมายเลขบรรทัดโดยรักษาตำแหน่งบรรทัดว่าง เลือกตัวคั่นเป็นช่องว่าง แท็บ หรือกำหนดเอง แล้วคัดลอกหรือดาวน์โหลดผลลัพธ์",
+      },
+      tr: {
+        name: "Metinleri Satır Satır Birleştir",
+        description:
+          "İki listeyi satır numaralarına göre birleştirin. Boş satırları koruyun, boşluk, sekme veya özel ayraç seçin ve sonucu kopyalayın ya da indirin.",
+      },
+      vi: {
+        name: "Ghép văn bản theo từng dòng",
+        description:
+          "Ghép hai danh sách theo số dòng, giữ nguyên vị trí dòng trống. Chọn dấu cách, tab hoặc dấu phân cách tùy chỉnh rồi sao chép hoặc tải kết quả.",
+      },
+      "zh-CN": {
+        name: "逐行合并文本",
+        description:
+          "按行号合并两个列表，保留空行的位置。选择空格、制表符或自定义分隔符，然后复制或下载结果。",
+      },
+      "zh-TW": {
+        name: "逐行合併文字",
+        description:
+          "依行號合併兩個清單，保留空白行的位置。選擇空格、定位字元或自訂分隔符號，然後複製或下載結果。",
+      },
+    },
+    relatedTools: [
+      "list-combination-generator",
+      "join-csv-files",
+      "merge-text-files",
+      "add-prefix-suffix",
+    ],
+  },
+  {
     slug: "mermaid-previewer",
     category: "diagram",
     secondaryCategories: ["developer"],
@@ -292965,6 +293101,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "text-log-viewer",
       "merge-csv-files",
       "file-splitter-joiner",
+    ],
+  },
+  "merge-text-line-by-line": {
+    slug: "merge-text-line-by-line",
+    category: "text",
+    icon: "columns-2",
+    tags: [
+      "merge text",
+      "line by line",
+      "combine columns",
+      "zip lists",
+      "join lines",
+      "paste",
+    ],
+    locales: {
+      ar: {
+        name: "دمج النصوص سطرًا بسطر",
+        description:
+          "ادمج قائمتين حسب أرقام الأسطر مع الحفاظ على الأسطر الفارغة. اختر مسافة أو علامة جدولة أو فاصلًا مخصصًا، ثم انسخ النتيجة أو نزّلها.",
+      },
+      de: {
+        name: "Text Zeile für Zeile kombinieren",
+        description:
+          "Zwei Listen anhand ihrer Zeilennummern kombinieren. Leerzeilen bleiben ausgerichtet; wählen Sie ein Leerzeichen, einen Tabulator oder ein eigenes Trennzeichen und kopieren oder laden Sie das Ergebnis herunter.",
+      },
+      en: {
+        name: "Merge Text Line by Line",
+        description:
+          "Combine two lists by matching line numbers. Keep blank rows aligned, choose a space, tab or custom separator and copy or download the merged text.",
+      },
+      es: {
+        name: "Combinar texto línea por línea",
+        description:
+          "Combina dos listas según el número de línea. Mantén alineadas las líneas vacías, elige un espacio, un tabulador o un separador personalizado y copia o descarga el resultado.",
+      },
+      fr: {
+        name: "Combiner du texte ligne par ligne",
+        description:
+          "Combinez deux listes selon le numéro de ligne. Conservez les lignes vides alignées, choisissez un espace, une tabulation ou un séparateur personnalisé, puis copiez ou téléchargez le résultat.",
+      },
+      he: {
+        name: "מיזוג טקסט שורה אחר שורה",
+        description:
+          "מזגו שתי רשימות לפי מספרי השורות. שימרו על שורות ריקות, בחרו רווח, טאב או מפריד מותאם והעתיקו או הורידו את התוצאה.",
+      },
+      hi: {
+        name: "टेक्स्ट को लाइन दर लाइन जोड़ें",
+        description:
+          "दो सूचियों को लाइन नंबर के अनुसार जोड़ें। खाली लाइनें उसी जगह रखें, स्पेस, टैब या अपना सेपरेटर चुनें और परिणाम कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Gabungkan Teks per Baris",
+        description:
+          "Gabungkan dua daftar berdasarkan nomor baris. Pertahankan posisi baris kosong, pilih pemisah spasi, tab, atau khusus, lalu salin atau unduh hasilnya.",
+      },
+      it: {
+        name: "Combinare testo riga per riga",
+        description:
+          "Combina due elenchi in base al numero di riga. Mantieni allineate le righe vuote, scegli uno spazio, una tabulazione o un separatore personalizzato e copia o scarica il risultato.",
+      },
+      ja: {
+        name: "テキストを行ごとに結合",
+        description:
+          "2つのリストを行番号に合わせて結合します。空行の位置を保ち、空白、タブ、任意の区切り文字を選んで結果をコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "텍스트 줄별 병합",
+        description:
+          "두 목록을 줄 번호에 맞춰 합칩니다. 빈 줄의 위치를 유지하고 공백, 탭 또는 사용자 지정 구분자를 선택한 뒤 결과를 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Gabung Teks Baris demi Baris",
+        description:
+          "Gabungkan dua senarai mengikut nombor baris. Kekalkan kedudukan baris kosong, pilih pemisah ruang, tab atau tersuai, kemudian salin atau muat turun hasilnya.",
+      },
+      nl: {
+        name: "Tekst regel voor regel combineren",
+        description:
+          "Combineer twee lijsten op regelnummer. Houd lege regels op hun plaats, kies een spatie, tab of eigen scheidingsteken en kopieer of download het resultaat.",
+      },
+      no: {
+        name: "Slå sammen tekst linje for linje",
+        description:
+          "Slå sammen to lister etter linjenummer. Behold tomme linjer på riktig plass, velg mellomrom, tabulator eller et eget skilletegn og kopier eller last ned resultatet.",
+      },
+      pl: {
+        name: "Łączenie tekstu wiersz po wierszu",
+        description:
+          "Połącz dwie listy według numerów wierszy. Zachowaj puste wiersze, wybierz spację, tabulator lub własny separator i skopiuj albo pobierz wynik.",
+      },
+      pt: {
+        name: "Combinar texto linha a linha",
+        description:
+          "Combine duas listas pelo número da linha. Mantenha as linhas vazias alinhadas, escolha um espaço, tabulação ou separador personalizado e copie ou baixe o resultado.",
+      },
+      ru: {
+        name: "Объединение текста построчно",
+        description:
+          "Объединяйте два списка по номерам строк. Сохраняйте пустые строки, выбирайте пробел, табуляцию или свой разделитель и копируйте или скачивайте результат.",
+      },
+      sv: {
+        name: "Kombinera text rad för rad",
+        description:
+          "Kombinera två listor efter radnummer. Behåll tomma rader på rätt plats, välj blanksteg, tabb eller en egen avgränsare och kopiera eller ladda ner resultatet.",
+      },
+      th: {
+        name: "รวมข้อความทีละบรรทัด",
+        description:
+          "รวมสองรายการตามหมายเลขบรรทัดโดยรักษาตำแหน่งบรรทัดว่าง เลือกตัวคั่นเป็นช่องว่าง แท็บ หรือกำหนดเอง แล้วคัดลอกหรือดาวน์โหลดผลลัพธ์",
+      },
+      tr: {
+        name: "Metinleri Satır Satır Birleştir",
+        description:
+          "İki listeyi satır numaralarına göre birleştirin. Boş satırları koruyun, boşluk, sekme veya özel ayraç seçin ve sonucu kopyalayın ya da indirin.",
+      },
+      vi: {
+        name: "Ghép văn bản theo từng dòng",
+        description:
+          "Ghép hai danh sách theo số dòng, giữ nguyên vị trí dòng trống. Chọn dấu cách, tab hoặc dấu phân cách tùy chỉnh rồi sao chép hoặc tải kết quả.",
+      },
+      "zh-CN": {
+        name: "逐行合并文本",
+        description:
+          "按行号合并两个列表，保留空行的位置。选择空格、制表符或自定义分隔符，然后复制或下载结果。",
+      },
+      "zh-TW": {
+        name: "逐行合併文字",
+        description:
+          "依行號合併兩個清單，保留空白行的位置。選擇空格、定位字元或自訂分隔符號，然後複製或下載結果。",
+      },
+    },
+    relatedTools: [
+      "list-combination-generator",
+      "join-csv-files",
+      "merge-text-files",
+      "add-prefix-suffix",
     ],
   },
   "mermaid-previewer": {

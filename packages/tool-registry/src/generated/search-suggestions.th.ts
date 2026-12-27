@@ -3893,6 +3893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "merge-text-files",
   },
   {
+    category: "text",
+    name: "รวมข้อความทีละบรรทัด",
+    slug: "merge-text-line-by-line",
+  },
+  {
     category: "diagram",
     name: "โปรแกรมดูตัวอย่าง Mermaid",
     slug: "mermaid-previewer",
