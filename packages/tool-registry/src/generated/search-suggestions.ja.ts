@@ -7693,6 +7693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "waterfall-chart-maker",
   },
   {
+    category: "math",
+    name: "自転車のパワーウェイトレシオ計算",
+    slug: "watts-per-kg-calculator",
+  },
+  {
     category: "science",
     name: "ワット・アンペア変換計算機",
     slug: "watts-to-amps-calculator",

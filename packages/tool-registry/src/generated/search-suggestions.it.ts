@@ -7693,6 +7693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "waterfall-chart-maker",
   },
   {
+    category: "math",
+    name: "Calcolatore watt per chilogrammo per ciclismo",
+    slug: "watts-per-kg-calculator",
+  },
+  {
     category: "science",
     name: "Calcolatore da watt ad ampere",
     slug: "watts-to-amps-calculator",

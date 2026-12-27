@@ -1,0 +1,23 @@
+{
+  "inputs": "Ciclista e potência",
+  "weight": "Peso do ciclista",
+  "unit": "Unidade de peso",
+  "hint": "Exclua a bicicleta e os equipamentos.",
+  "power": "Potência em watts",
+  "powerHint": "Use o FTP ou a potência média de um esforço específico.",
+  "target": "Meta em W/kg (opcional)",
+  "weightError": "Informe um peso maior que zero.",
+  "powerError": "Informe zero ou um valor positivo de watts.",
+  "targetError": "Informe uma meta W/kg positiva ou deixe o campo vazio.",
+  "empty": "Informe o peso do ciclista e os watts ou uma meta W/kg.",
+  "ratio": "Relação potência-peso",
+  "required": "Potência para a meta",
+  "below": "Potência adicional necessária",
+  "above": "Potência acima da meta",
+  "met": "Meta atingida",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar resumo",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

@@ -7693,6 +7693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "waterfall-chart-maker",
   },
   {
+    category: "math",
+    name: "साइकिलिंग वाट प्रति किलोग्राम कैलकुलेटर",
+    slug: "watts-per-kg-calculator",
+  },
+  {
     category: "science",
     name: "वाट से एम्पीयर कैलकुलेटर",
     slug: "watts-to-amps-calculator",

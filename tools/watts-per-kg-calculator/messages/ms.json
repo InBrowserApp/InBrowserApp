@@ -1,0 +1,23 @@
+{
+  "inputs": "Penunggang dan kuasa",
+  "weight": "Berat penunggang",
+  "unit": "Unit berat",
+  "hint": "Tidak termasuk basikal dan peralatan.",
+  "power": "Kuasa dalam watt",
+  "powerHint": "Gunakan FTP atau kuasa purata untuk kayuhan tertentu.",
+  "target": "Sasaran W/kg (pilihan)",
+  "weightError": "Masukkan berat penunggang yang lebih daripada sifar.",
+  "powerError": "Masukkan sifar atau watt positif.",
+  "targetError": "Masukkan sasaran W/kg positif atau biarkan kosong.",
+  "empty": "Masukkan berat penunggang dan watt atau sasaran W/kg.",
+  "ratio": "Nisbah kuasa kepada berat",
+  "required": "Kuasa pada sasaran",
+  "below": "Kuasa tambahan diperlukan",
+  "above": "Kuasa melebihi sasaran",
+  "met": "Sasaran tercapai",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin ringkasan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

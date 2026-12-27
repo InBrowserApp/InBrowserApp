@@ -7693,6 +7693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "waterfall-chart-maker",
   },
   {
+    category: "math",
+    name: "Bisiklet için watt/kilogram hesaplayıcı",
+    slug: "watts-per-kg-calculator",
+  },
+  {
     category: "science",
     name: "Watt Amper Çevirme Hesaplayıcısı",
     slug: "watts-to-amps-calculator",

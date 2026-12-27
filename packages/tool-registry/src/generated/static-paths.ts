@@ -141498,6 +141498,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "watts-per-kg-calculator",
+    language: "ar",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "de",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "en",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "es",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "fr",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "he",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "hi",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "id",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "it",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "ja",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "ko",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "ms",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "nl",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "no",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "pl",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "pt",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "ru",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "sv",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "th",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "tr",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "vi",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "watts-to-amps-calculator",
     language: "ar",
   },

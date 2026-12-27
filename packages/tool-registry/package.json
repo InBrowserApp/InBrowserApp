@@ -1545,6 +1545,7 @@
     "@tool/water-heating-time-calculator": "workspace:*",
     "@tool/water-leak-calculator": "workspace:*",
     "@tool/waterfall-chart-maker": "workspace:*",
+    "@tool/watts-per-kg-calculator": "workspace:*",
     "@tool/watts-to-amps-calculator": "workspace:*",
     "@tool/wavelength-calculator": "workspace:*",
     "@tool/webarchive-to-html-converter": "workspace:*",

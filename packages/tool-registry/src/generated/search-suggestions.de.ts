@@ -7693,6 +7693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "waterfall-chart-maker",
   },
   {
+    category: "math",
+    name: "Watt-pro-Kilogramm-Rechner für den Radsport",
+    slug: "watts-per-kg-calculator",
+  },
+  {
     category: "science",
     name: "Watt in Ampere umrechnen",
     slug: "watts-to-amps-calculator",

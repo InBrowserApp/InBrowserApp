@@ -7693,6 +7693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "waterfall-chart-maker",
   },
   {
+    category: "math",
+    name: "מחשבון ואט לקילוגרם לרכיבה",
+    slug: "watts-per-kg-calculator",
+  },
+  {
     category: "science",
     name: "מחשבון המרה מוואט לאמפר",
     slug: "watts-to-amps-calculator",

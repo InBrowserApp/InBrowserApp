@@ -7693,6 +7693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "waterfall-chart-maker",
   },
   {
+    category: "math",
+    name: "Calculadora de vatios por kilogramo para ciclismo",
+    slug: "watts-per-kg-calculator",
+  },
+  {
     category: "science",
     name: "Calculadora de vatios a amperios",
     slug: "watts-to-amps-calculator",

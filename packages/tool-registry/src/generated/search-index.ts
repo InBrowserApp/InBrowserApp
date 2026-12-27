@@ -200735,6 +200735,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "watts-per-kg-calculator",
+    category: "math",
+    icon: "bike",
+    tags: [
+      "watts per kg calculator",
+      "cycling power to weight ratio",
+      "W/kg",
+      "watt per kilo",
+      "FTP",
+      "cycling watts",
+      "indoor cycling",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الواط لكل كيلوغرام لركوب الدراجات",
+        description:
+          "احسب نسبة القدرة إلى الوزن بوحدة W/kg من القدرة بالواط ووزن الراكب بالكيلوغرام أو الرطل. حدد هدفًا لمعرفة القدرة المطلوبة والفرق عن قدرتك الحالية.",
+      },
+      de: {
+        name: "Watt-pro-Kilogramm-Rechner für den Radsport",
+        description:
+          "Berechnen Sie das Leistungsgewicht in W/kg aus Leistung und Fahrergewicht in kg oder lb. Ermitteln Sie die nötige Leistung und die Differenz zu einem W/kg-Ziel.",
+      },
+      en: {
+        name: "Cycling Watts per Kilogram Calculator",
+        description:
+          "Calculate cycling power-to-weight ratio in W/kg from watts and rider weight in kg or lb. Set a target W/kg to see the watts needed and the gap to your current power.",
+      },
+      es: {
+        name: "Calculadora de vatios por kilogramo para ciclismo",
+        description:
+          "Calcula la relación potencia-peso en W/kg a partir de los vatios y el peso del ciclista en kg o lb. Fija un objetivo para conocer la potencia necesaria y la diferencia con tu potencia actual.",
+      },
+      fr: {
+        name: "Calculateur de watts par kilogramme à vélo",
+        description:
+          "Calculez le rapport puissance/poids en W/kg à partir des watts et du poids du cycliste en kg ou lb. Définissez un objectif pour connaître la puissance nécessaire et l’écart actuel.",
+      },
+      he: {
+        name: "מחשבון ואט לקילוגרם לרכיבה",
+        description:
+          "חישוב יחס הספק למשקל ב־W/kg לפי הספק בוואט ומשקל הרוכב בקילוגרמים או בליברות. הגדירו יעד כדי לראות את ההספק הנדרש ואת הפער מההספק הנוכחי.",
+      },
+      hi: {
+        name: "साइकिलिंग वाट प्रति किलोग्राम कैलकुलेटर",
+        description:
+          "वाट में पावर और kg या lb में राइडर के वज़न से W/kg में पावर और वज़न का अनुपात निकालें। लक्ष्य तय करके ज़रूरी पावर और मौजूदा पावर से अंतर देखें।",
+      },
+      id: {
+        name: "Kalkulator daya per kilogram bersepeda",
+        description:
+          "Hitung W/kg dari watt dan berat pesepeda dalam kg atau lb. Tetapkan target W/kg untuk melihat daya yang dibutuhkan dan selisihnya dari daya saat ini.",
+      },
+      it: {
+        name: "Calcolatore watt per chilogrammo per ciclismo",
+        description:
+          "Calcola il rapporto potenza/peso in W/kg dai watt e dal peso del ciclista in kg o lb. Imposta un obiettivo per vedere la potenza necessaria e la differenza rispetto a quella attuale.",
+      },
+      ja: {
+        name: "自転車のパワーウェイトレシオ計算",
+        description:
+          "ワット数と体重（kg または lb）から W/kg を計算します。目標 W/kg に必要なパワーと現在との差も確認できます。",
+      },
+      ko: {
+        name: "자전거 파워 체중비 계산기",
+        description:
+          "와트와 라이더 체중(kg 또는 lb)으로 W/kg을 계산합니다. 목표 W/kg에 필요한 파워와 현재 파워의 차이도 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator kuasa per kilogram berbasikal",
+        description:
+          "Kira W/kg daripada watt dan berat penunggang dalam kg atau lb. Tetapkan sasaran W/kg untuk melihat kuasa yang diperlukan dan perbezaan daripada kuasa semasa.",
+      },
+      nl: {
+        name: "Watt per kilogram calculator voor wielrennen",
+        description:
+          "Bereken je vermogen-gewichtsverhouding in W/kg met je vermogen in watt en je gewicht in kg of lb. Stel een doel in om het benodigde vermogen en het verschil te zien.",
+      },
+      no: {
+        name: "Watt per kilo-kalkulator for sykling",
+        description:
+          "Beregn forholdet mellom effekt og vekt i W/kg fra watt og rytterens vekt i kg eller lb. Sett et mål for å se nødvendig effekt og forskjellen fra din nåværende effekt.",
+      },
+      pl: {
+        name: "Kalkulator watów na kilogram dla kolarzy",
+        description:
+          "Oblicz stosunek mocy do masy w W/kg na podstawie mocy i masy kolarza w kg lub funtach. Ustal cel, aby zobaczyć potrzebną moc i różnicę względem obecnej.",
+      },
+      pt: {
+        name: "Calculadora de watts por quilograma para ciclismo",
+        description:
+          "Calcule a relação potência-peso em W/kg a partir dos watts e do peso do ciclista em kg ou lb. Defina uma meta para ver a potência necessária e a diferença em relação à atual.",
+      },
+      ru: {
+        name: "Калькулятор ватт на килограмм для велоспорта",
+        description:
+          "Рассчитайте отношение мощности к весу в Вт/кг по мощности и весу велосипедиста в килограммах или фунтах. Укажите цель, чтобы узнать нужную мощность и разницу с текущей.",
+      },
+      sv: {
+        name: "Kalkylator för watt per kilo vid cykling",
+        description:
+          "Beräkna effekt i förhållande till kroppsvikt i W/kg från watt och cyklistens vikt i kg eller lb. Ange ett mål för att se effekten som krävs och skillnaden mot din nuvarande effekt.",
+      },
+      th: {
+        name: "เครื่องคำนวณกำลังต่อน้ำหนักสำหรับจักรยาน",
+        description:
+          "คำนวณ W/kg จากกำลังวัตต์และน้ำหนักนักปั่นเป็นกิโลกรัมหรือปอนด์ ตั้งเป้า W/kg เพื่อดูกำลังที่ต้องใช้และส่วนต่างจากกำลังปัจจุบัน",
+      },
+      tr: {
+        name: "Bisiklet için watt/kilogram hesaplayıcı",
+        description:
+          "Watt cinsinden güç ve kg veya lb cinsinden bisikletçi ağırlığıyla güç/ağırlık oranını hesaplayın. Hedef W/kg için gereken gücü ve mevcut güçle farkı görün.",
+      },
+      vi: {
+        name: "Máy tính công suất trên trọng lượng khi đạp xe",
+        description:
+          "Tính W/kg từ công suất và trọng lượng người đạp theo kg hoặc lb. Đặt W/kg mục tiêu để xem công suất cần đạt và chênh lệch so với hiện tại.",
+      },
+      "zh-CN": {
+        name: "骑行功率体重比计算器",
+        description:
+          "根据功率和骑手体重计算 W/kg，支持千克或磅。设置目标 W/kg，查看所需功率和与当前功率的差距。",
+      },
+      "zh-TW": {
+        name: "自行車功率體重比計算器",
+        description:
+          "以功率和騎士體重計算 W/kg，支援公斤或磅。設定目標 W/kg，查看所需功率及與目前功率的差距。",
+      },
+    },
+  },
+  {
     slug: "watts-to-amps-calculator",
     category: "science",
     icon: "zap",

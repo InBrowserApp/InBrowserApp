@@ -7693,6 +7693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "waterfall-chart-maker",
   },
   {
+    category: "math",
+    name: "Máy tính công suất trên trọng lượng khi đạp xe",
+    slug: "watts-per-kg-calculator",
+  },
+  {
     category: "science",
     name: "Công cụ đổi watt sang ampe",
     slug: "watts-to-amps-calculator",

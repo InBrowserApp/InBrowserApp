@@ -7693,6 +7693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "waterfall-chart-maker",
   },
   {
+    category: "math",
+    name: "Kalkulator watów na kilogram dla kolarzy",
+    slug: "watts-per-kg-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator watów na ampery",
     slug: "watts-to-amps-calculator",

@@ -1,0 +1,23 @@
+{
+  "inputs": "騎乘資料",
+  "weight": "騎士體重",
+  "unit": "體重單位",
+  "hint": "不含自行車及裝備。",
+  "power": "功率（瓦）",
+  "powerHint": "填入 FTP 或某段時間的平均功率。",
+  "target": "目標 W/kg（選填）",
+  "weightError": "請輸入大於零的騎士體重。",
+  "powerError": "請輸入零或正數的瓦數。",
+  "targetError": "請輸入正數的目標 W/kg，或留空。",
+  "empty": "請輸入騎士體重，以及功率或目標 W/kg。",
+  "ratio": "功率體重比",
+  "required": "目標所需功率",
+  "below": "還需增加的功率",
+  "above": "超過目標的功率",
+  "met": "已達成目標",
+  "example": "載入範例",
+  "clear": "清除",
+  "copy": "複製摘要",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}
