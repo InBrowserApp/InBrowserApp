@@ -7238,6 +7238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "驻波比与回波损耗计算器",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "加权平均资本成本计算器",
     slug: "wacc-calculator",

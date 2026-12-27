@@ -7238,6 +7238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณ VSWR และการสูญเสียย้อนกลับ",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "เครื่องคำนวณต้นทุนเงินทุนถัวเฉลี่ยถ่วงน้ำหนัก",
     slug: "wacc-calculator",

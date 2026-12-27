@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore ROS e perdita di ritorno",
+  "description": "Converti ROS, perdita di ritorno, S11 in dB, modulo del coefficiente di riflessione e potenza riflessa. Visualizza la perdita per disadattamento di un’antenna o porta RF."
+}

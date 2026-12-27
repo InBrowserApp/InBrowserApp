@@ -1,0 +1,4 @@
+{
+  "name": "VSWR-Rechner",
+  "description": "Wandle VSWR, Rückflussdämpfung, S11 in dB, Betrag des Reflexionsfaktors und reflektierte Leistung um. Ermittle die Fehlanpassungsdämpfung einer Antenne oder eines HF-Ports."
+}

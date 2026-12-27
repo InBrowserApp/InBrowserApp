@@ -7238,6 +7238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "Calculator voor VSWR en retourverlies",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "WACC berekenen",
     slug: "wacc-calculator",

@@ -7238,6 +7238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "VSWR・リターンロス計算ツール",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "加重平均資本コスト計算機",
     slug: "wacc-calculator",

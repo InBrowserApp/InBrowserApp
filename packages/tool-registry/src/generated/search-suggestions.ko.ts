@@ -7238,6 +7238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "VSWR 및 반사 손실 계산기",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "가중평균자본비용 계산기",
     slug: "wacc-calculator",

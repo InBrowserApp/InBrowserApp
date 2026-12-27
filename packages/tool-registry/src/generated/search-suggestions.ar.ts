@@ -7238,6 +7238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "حاسبة VSWR وفقد الإرجاع",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "حاسبة المتوسط المرجح لتكلفة رأس المال WACC",
     slug: "wacc-calculator",

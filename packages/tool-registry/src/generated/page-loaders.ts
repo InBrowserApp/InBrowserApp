@@ -1860,6 +1860,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/voltage-divider-calculator/page"),
   "volume-calculator": () => import("@tool/volume-calculator/page"),
   "vpd-calculator": () => import("@tool/vpd-calculator/page"),
+  "vswr-calculator": () => import("@tool/vswr-calculator/page"),
   "wacc-calculator": () => import("@tool/wacc-calculator/page"),
   "waist-to-height-ratio-calculator": () =>
     import("@tool/waist-to-height-ratio-calculator/page"),

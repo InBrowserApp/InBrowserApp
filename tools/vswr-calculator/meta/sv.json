@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för VSWR och returförlust",
+  "description": "Omvandla VSWR, returförlust, S11 i dB, reflektionskoefficientens belopp och reflekterad effekt. Se missanpassningsförlust för en antenn eller RF-port."
+}

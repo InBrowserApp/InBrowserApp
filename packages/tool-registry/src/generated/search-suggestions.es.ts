@@ -7238,6 +7238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "Calculadora de ROE y pérdida de retorno",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "Calculadora del WACC",
     slug: "wacc-calculator",

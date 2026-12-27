@@ -7238,6 +7238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "VSWR और रिटर्न लॉस कैलकुलेटर",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "पूंजी की भारित औसत लागत कैलकुलेटर (WACC)",
     slug: "wacc-calculator",

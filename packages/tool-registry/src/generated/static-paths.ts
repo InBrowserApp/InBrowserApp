@@ -133126,6 +133126,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "vswr-calculator",
+    language: "ar",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "de",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "en",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "es",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "fr",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "he",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "hi",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "id",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "it",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "ja",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "ko",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "ms",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "nl",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "no",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "pl",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "pt",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "ru",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "sv",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "th",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "tr",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "vi",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "vswr-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "wacc-calculator",
     language: "ar",
   },

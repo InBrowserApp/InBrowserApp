@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator VSWR dan Return Loss",
+  "description": "Konversi VSWR, return loss, S11, magnitudo koefisien refleksi dan daya pantul serta lihat mismatch loss port RF."
+}
