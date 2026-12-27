@@ -1,3 +1,4 @@
+import { tooLarge } from "./core/limits"
 import { useEffect, useEffectEvent, useId, useRef, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { ToolOpenTextFile } from "@workspace/ui/components/tool/tool-open-text-file"
@@ -41,15 +42,12 @@ export default function FixedWidthToCsvConverter({
         type: "module",
       })
   )
-  const process = useEffectEvent(() =>
-    run(request, setState, () => setState({ kind: "error" }))
-  )
+  const process = useEffectEvent(() => {
+    if (!state) run(request, setState, () => setState({ kind: "error" }))
+  })
   useEffect(() => {
     if (!request.source) return
-    const timer = window.setTimeout(
-      process,
-      typeof request.source === "string" ? 150 : 0
-    )
+    const timer = window.setTimeout(process, 150)
     return () => window.clearTimeout(timer)
   }, [request])
   function update(change: Partial<Request>) {
@@ -102,6 +100,21 @@ export default function FixedWidthToCsvConverter({
             className={area}
             dir="ltr"
             value={source}
+            onPaste={(e) => {
+              const { selectionStart, selectionEnd } = e.currentTarget
+              const pasted = e.clipboardData.getData("text/plain")
+              if (
+                tooLarge(
+                  source.slice(0, selectionStart) +
+                    pasted +
+                    source.slice(selectionEnd)
+                )
+              ) {
+                e.preventDefault()
+                cancel()
+                setState({ kind: "limit" })
+              }
+            }}
             spellCheck={false}
             placeholder={example}
             ref={field}
@@ -177,6 +190,7 @@ export default function FixedWidthToCsvConverter({
           className={area}
           dir="ltr"
           readOnly
+          wrap="off"
           spellCheck={false}
           value={
             result?.text
@@ -215,6 +229,11 @@ export default function FixedWidthToCsvConverter({
             {m.download}
           </Button>
         </div>
+        {result?.warning && (
+          <p role="status" className="text-sm">
+            {m.warning}
+          </p>
+        )}
         {clipped && (
           <p className="text-sm text-muted-foreground">{m.preview}</p>
         )}

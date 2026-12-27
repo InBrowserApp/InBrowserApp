@@ -23,5 +23,6 @@
   "invalid": "Utilisez du texte UTF-8 sans octet nul.",
   "limit": "Utilisez au maximum 5 Mo et 500 000 cellules.",
   "noData": "Aucune ligne non vide trouvée.",
-  "error": "Impossible de lire ce fichier. Essayez de coller le texte."
+  "error": "Impossible de lire ce fichier. Essayez de coller le texte.",
+  "warning": "Certains champs peuvent être interprétés comme des formules. Importez les données non fiables comme texte."
 }

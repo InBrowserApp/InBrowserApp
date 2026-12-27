@@ -23,5 +23,6 @@
   "invalid": "Gebruik UTF-8-tekst zonder nulbytes.",
   "limit": "Gebruik maximaal 5 MB en 500.000 cellen.",
   "noData": "Geen niet-lege regels gevonden.",
-  "error": "Bestand kon niet worden gelezen. Probeer de tekst te plakken."
+  "error": "Bestand kon niet worden gelezen. Probeer de tekst te plakken.",
+  "warning": "Sommige velden kunnen als formules worden geïnterpreteerd. Importeer niet-vertrouwde gegevens als tekst."
 }

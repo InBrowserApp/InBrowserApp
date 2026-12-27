@@ -23,5 +23,6 @@
   "invalid": "Använd UTF-8-text utan nollbyte.",
   "limit": "Använd högst 5 MB och 500 000 celler.",
   "noData": "Inga rader med innehåll hittades.",
-  "error": "Filen kunde inte läsas. Försök klistra in texten."
+  "error": "Filen kunde inte läsas. Försök klistra in texten.",
+  "warning": "Vissa fält kan tolkas som formler. Importera opålitliga data som text."
 }

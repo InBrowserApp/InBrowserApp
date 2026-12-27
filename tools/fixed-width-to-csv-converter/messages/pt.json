@@ -23,5 +23,6 @@
   "invalid": "Use texto UTF-8 sem bytes nulos.",
   "limit": "Use até 5 MB e 500.000 células.",
   "noData": "Nenhuma linha não vazia encontrada.",
-  "error": "Não foi possível ler o arquivo. Tente colar o texto."
+  "error": "Não foi possível ler o arquivo. Tente colar o texto.",
+  "warning": "Alguns campos podem ser interpretados como fórmulas. Importe dados não confiáveis como texto."
 }

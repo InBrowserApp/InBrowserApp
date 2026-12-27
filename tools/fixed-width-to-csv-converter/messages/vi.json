@@ -23,5 +23,6 @@
   "invalid": "Dùng văn bản UTF-8 không có byte không.",
   "limit": "Tối đa 5 MB và 500.000 ô.",
   "noData": "Không tìm thấy dòng có nội dung.",
-  "error": "Không thể đọc tệp. Hãy thử dán văn bản."
+  "error": "Không thể đọc tệp. Hãy thử dán văn bản.",
+  "warning": "Một số trường có thể được hiểu là công thức. Nhập dữ liệu không đáng tin dưới dạng văn bản."
 }

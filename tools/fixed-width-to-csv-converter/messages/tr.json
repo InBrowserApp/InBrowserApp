@@ -23,5 +23,6 @@
   "invalid": "Sıfır baytı içermeyen UTF-8 metin kullanın.",
   "limit": "En fazla 5 MB ve 500.000 hücre kullanın.",
   "noData": "Boş olmayan satır bulunamadı.",
-  "error": "Dosya okunamadı. Metni yapıştırmayı deneyin."
+  "error": "Dosya okunamadı. Metni yapıştırmayı deneyin.",
+  "warning": "Bazı alanlar formül olarak yorumlanabilir. Güvenilmeyen verileri metin olarak içe aktarın."
 }

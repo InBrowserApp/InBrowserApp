@@ -23,5 +23,6 @@
   "invalid": "Bruk UTF-8-tekst uten nullbyte.",
   "limit": "Bruk opptil 5 MB og 500 000 celler.",
   "noData": "Fant ingen linjer med innhold.",
-  "error": "Kunne ikke lese filen. Prøv å lime inn teksten."
+  "error": "Kunne ikke lese filen. Prøv å lime inn teksten.",
+  "warning": "Noen felt kan tolkes som formler. Importer upålitelige data som tekst."
 }

@@ -13,6 +13,7 @@ test("retains zeros, quotes, commas and interior spaces across record endings", 
     rows: 3,
     columns: 3,
     short: 0,
+    warning: false,
     text: '0007,"Lee, Sam",West\r\n0012,Ana Cruz,North\r\n0099,"""A""",South',
   })
 })
@@ -63,5 +64,12 @@ test("reads UTF-8 files strictly and enforces input and cell limits", async () =
   }
   expect(await run("a\n".repeat(5001), "1,".repeat(99) + "*")).toEqual({
     kind: "limit",
+  })
+})
+
+test("flags potential spreadsheet formulas without changing the field", async () => {
+  expect(await run("AB =1+1", "2,*")).toMatchObject({
+    text: "AB,=1+1",
+    warning: true,
   })
 })

@@ -23,5 +23,6 @@
   "invalid": "Gunakan teks UTF-8 tanpa bait sifar.",
   "limit": "Sehingga 5 MB dan 500,000 sel.",
   "noData": "Tiada baris tidak kosong ditemui.",
-  "error": "Fail tidak dapat dibaca. Cuba tampal teks."
+  "error": "Fail tidak dapat dibaca. Cuba tampal teks.",
+  "warning": "Sesetengah medan mungkin ditafsir sebagai formula. Import data tidak dipercayai sebagai teks."
 }

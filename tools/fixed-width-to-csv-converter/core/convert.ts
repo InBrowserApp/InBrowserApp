@@ -1,3 +1,4 @@
+import { maxBytes, tooLarge } from "./limits"
 import { serializeCsvRow } from "@workspace/record-csv/table"
 
 export type Request = { source: string | File; widths: string; trim: boolean }
@@ -8,11 +9,10 @@ export type Result =
       rows: number
       columns: number
       short: number
+      warning: boolean
     }
   | { kind: "tabs" | "overflow"; line: number }
   | { kind: "layout" | "limit" | "noData" | "invalid" | "error" }
-
-const maxBytes = 5_000_000
 
 export async function convert({
   source,
@@ -37,11 +37,7 @@ export async function convert({
   const sizes = fields.map(Number)
   let text: string
   if (typeof source === "string") {
-    if (
-      source.length > maxBytes ||
-      new TextEncoder().encode(source).length > maxBytes
-    )
-      return { kind: "limit" }
+    if (tooLarge(source)) return { kind: "limit" }
     text = source.replace(/^\uFEFF/, "")
   } else {
     if (source.size > maxBytes) return { kind: "limit" }
@@ -55,6 +51,7 @@ export async function convert({
   if (text.includes("\0")) return { kind: "invalid" }
   let line = 0,
     short = 0
+  let warning = false
   const records: string[] = []
   for (const [, row] of text.matchAll(/([^\r\n]*)(?:\r\n?|\n|$)/g)) {
     line++
@@ -71,6 +68,7 @@ export async function convert({
     if (rest) cells.push(chars.slice(position).join(""))
     else if (position < chars.length) return { kind: "overflow", line }
     if (position > chars.length) short++
+    warning ||= cells.some((cell) => /^\s*[=+@\-＝＋＠－]/u.test(cell))
     records.push(
       serializeCsvRow(trim ? cells.map((cell) => cell.trim()) : cells, ",")
     )
@@ -82,5 +80,6 @@ export async function convert({
     rows: records.length,
     columns,
     short,
+    warning,
   }
 }

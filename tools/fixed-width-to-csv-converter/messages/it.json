@@ -23,5 +23,6 @@
   "invalid": "Usa testo UTF-8 senza byte nulli.",
   "limit": "Usa al massimo 5 MB e 500.000 celle.",
   "noData": "Nessuna riga non vuota trovata.",
-  "error": "Impossibile leggere il file. Prova a incollare il testo."
+  "error": "Impossibile leggere il file. Prova a incollare il testo.",
+  "warning": "Alcuni campi potrebbero essere interpretati come formule. Importa i dati non attendibili come testo."
 }

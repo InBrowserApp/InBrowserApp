@@ -23,5 +23,6 @@
   "invalid": "Gunakan teks UTF-8 tanpa byte nol.",
   "limit": "Maksimal 5 MB dan 500.000 sel.",
   "noData": "Tidak ada baris yang tidak kosong.",
-  "error": "File tidak dapat dibaca. Coba tempel teks."
+  "error": "File tidak dapat dibaca. Coba tempel teks.",
+  "warning": "Beberapa bidang mungkin ditafsirkan sebagai rumus. Impor data tidak tepercaya sebagai teks."
 }

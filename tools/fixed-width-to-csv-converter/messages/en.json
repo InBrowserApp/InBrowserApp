@@ -23,5 +23,6 @@
   "invalid": "Use UTF-8 text without zero bytes.",
   "limit": "Use up to 5 MB and 500,000 cells.",
   "noData": "No nonempty lines found.",
-  "error": "Could not read this file. Try pasting the text."
+  "error": "Could not read this file. Try pasting the text.",
+  "warning": "Some fields may be interpreted as formulas. Import untrusted data as text."
 }
