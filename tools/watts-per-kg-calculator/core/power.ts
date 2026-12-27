@@ -13,7 +13,7 @@ export type Inputs = {
 
 function read(raw: string, lang: string, zero = false) {
   const text = raw.trim()
-  if (/e/i.test(text)) return
+  if (text.length > 64 || /e/i.test(text)) return
   const parsed = parseDecimalText(text, lang, { allowGrouping: false })
   if (parsed.kind !== "valid") return
   const value = new D(parsed.value)

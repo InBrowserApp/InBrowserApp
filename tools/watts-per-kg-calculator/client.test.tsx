@@ -32,6 +32,9 @@ test("supports localized decimals, rejects invalid fields independently", () => 
   expect(r.ratio?.isZero()).toBe(true)
   expect(r.required?.toString()).toBe("262.5")
   const tiny = "0.00000000000000001"
+  expect(
+    calculate({ ...base, power: "0".repeat(1000) }, "kg", "en").errors.power
+  ).toBe(true)
   for (const bad of ["-1", "2e7", "12345678901234567", tiny, "oops"]) {
     expect(
       calculate(
