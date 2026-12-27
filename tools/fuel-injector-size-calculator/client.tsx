@@ -28,7 +28,14 @@ export default function FuelInjectorSizeCalculator({
   const [target, setTarget] = useState<Target>("size")
   const [input, setInput] = useState(() => example(lang))
   const [selected, setSelected] = useState(defaults)
-  const { result, invalid } = calculate(input, selected, target, lang)
+  // Keep the last entered quantities independent of rounded display conversions.
+  const [entered, setEntered] = useState(defaults)
+  const { result, invalid } = calculate(input, entered, target, lang)
+  function display(key: Quantity) {
+    return selected[key] === entered[key]
+      ? input[key]
+      : switchUnit(input, key, selected[key], lang)
+  }
   const sizing = target === "size"
   const n = new Intl.NumberFormat(lang, {
     useGrouping: false,
@@ -52,6 +59,7 @@ export default function FuelInjectorSizeCalculator({
     : ""
   function field(key: keyof Values, suffix?: string) {
     const error = invalid[key]
+    const quantity = key === "power" || key === "flow" || key === "bsfc"
     return (
       <div className="grid min-w-0 gap-1.5">
         <label className="text-sm font-medium" htmlFor={id + key}>
@@ -65,12 +73,21 @@ export default function FuelInjectorSizeCalculator({
             autoComplete="off"
             className="h-11 md:text-base"
             required
-            value={input[key]}
-            onChange={(e) => setInput({ ...input, [key]: e.target.value })}
+            value={quantity ? display(key) : input[key]}
+            onChange={(e) => {
+              const next = { ...input, [key]: e.target.value }
+              if (quantity) setEntered({ ...entered, [key]: selected[key] })
+              if (key === "density" && entered.flow !== selected.flow) {
+                // Hold the displayed rating fixed when its conversion factor changes.
+                next.flow = display("flow")
+                setEntered({ ...entered, flow: selected.flow })
+              }
+              setInput(next)
+            }}
             aria-invalid={!!error}
             aria-describedby={error ? id + key + "Error" : undefined}
           />
-          {(key === "power" || key === "flow" || key === "bsfc") && unit(key)}
+          {quantity && unit(key)}
         </div>
         {error && (
           <p
@@ -96,7 +113,6 @@ export default function FuelInjectorSizeCalculator({
         }
         onChange={(e) => {
           const next = Number(e.target.value)
-          setInput({ ...input, [key]: switchUnit(input, key, next, lang) })
           setSelected({ ...selected, [key]: next })
         }}
       >
@@ -140,6 +156,7 @@ export default function FuelInjectorSizeCalculator({
           className="h-11 justify-self-start"
           onClick={() => {
             setInput(example(lang))
+            setEntered(defaults)
             setSelected(defaults)
             setTarget("size")
           }}

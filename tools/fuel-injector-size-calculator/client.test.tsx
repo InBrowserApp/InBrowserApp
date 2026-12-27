@@ -1,8 +1,9 @@
-import { render, screen, fireEvent } from "@testing-library/react"
-import { test, expect } from "vitest"
+import { cleanup, render, screen, fireEvent } from "@testing-library/react"
+import { afterEach, test, expect } from "vitest"
 import Client from "./client"
 import { calculate, example, switchUnit } from "./core/injector"
 import m from "./messages/en.json"
+afterEach(cleanup)
 const input = example("en")
 const defaults = { power: 0, flow: 0, bsfc: 0 }
 test("sizes static ratings independently of actual fuel demand", () => {
@@ -100,4 +101,36 @@ test("keeps the estimate on unit change and clears stale results", () => {
   screen.getByText(m.countError)
   fireEvent.click(screen.getByText(m.reset))
   screen.getByText("31.25 lb/h")
+})
+test("checks fractional counts before floating point rounding", () => {
+  for (const count of ["3.9999999999999999", "4.0000000000000001"]) {
+    expect(
+      calculate({ ...input, count }, defaults, "size", "en").invalid.count
+    ).toBe("countError")
+  }
+  expect(
+    calculate({ ...input, count: "4.0" }, defaults, "size", "en").result?.lb
+  ).toBe(31.25)
+})
+test("restores exact entries on round trips and keeps the displayed rating on density edits", () => {
+  render(<Client lang="en" messages={m} />)
+  const change = (element: HTMLElement, value: string) =>
+    fireEvent.change(element, { target: { value } })
+  const [power, , , bsfc, density] = screen.getAllByRole("textbox")
+  const [unit, specific] = screen.getAllByRole("combobox")
+  change(power!, "300")
+  change(bsfc!, "0.55")
+  for (const value of ["1", "0"]) {
+    change(unit!, value)
+    change(specific!, value)
+  }
+  screen.getByDisplayValue("300")
+  screen.getByDisplayValue("0.55")
+  fireEvent.click(screen.getByText(m.capacity))
+  const flow = screen.getAllByRole("combobox")[0]!
+  change(flow, "1")
+  change(density!, "1")
+  screen.getByDisplayValue("49.604009")
+  change(flow, "0")
+  screen.getByDisplayValue("375")
 })
