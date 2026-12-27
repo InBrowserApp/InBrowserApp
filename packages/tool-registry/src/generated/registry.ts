@@ -25142,6 +25142,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "cash-on-cash-return-calculator",
+    category: "finance",
+    icon: "house",
+    tags: [
+      "cash on cash return",
+      "CoC return",
+      "rental property",
+      "cash flow",
+      "real estate investment",
+      "target rent",
+      "cash invested",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة العائد على النقد المستثمر",
+        description:
+          "احسب العائد السنوي لعقار مؤجر بعد الشغور والمصروفات وأقساط القرض، والإيجار الشهري اللازم للعائد المستهدف.",
+      },
+      de: {
+        name: "Cash-on-Cash-Rendite berechnen",
+        description:
+          "Berechne die jährliche Cash-on-Cash-Rendite einer vermieteten Immobilie nach Leerstand, Kosten und Kreditraten. Ermittle die Monatsmiete für deine Zielrendite.",
+      },
+      en: {
+        name: "Cash-on-Cash Return Calculator",
+        description:
+          "Calculate annual cash-on-cash return for a rental property after vacancy, expenses and loan payments. Find the monthly rent needed for your target return.",
+      },
+      es: {
+        name: "Calculadora de rentabilidad sobre efectivo",
+        description:
+          "Calcula la rentabilidad anual sobre efectivo de un inmueble en alquiler tras desocupación, gastos y cuotas del préstamo. Averigua el alquiler mensual necesario para tu objetivo.",
+      },
+      fr: {
+        name: "Rendement cash-on-cash en immobilier",
+        description:
+          "Calculez le rendement annuel des liquidités investies dans un bien locatif après vacance, charges et crédit. Trouvez le loyer mensuel nécessaire pour atteindre votre objectif.",
+      },
+      he: {
+        name: "מחשבון תשואה על מזומן מושקע",
+        description:
+          "חשבו תשואה שנתית על מזומן מושקע בנכס להשכרה לאחר תקופות ריקות, הוצאות ותשלומי הלוואה, ואת שכר הדירה הנדרש ליעד.",
+      },
+      hi: {
+        name: "नकद निवेश पर रिटर्न कैलकुलेटर",
+        description:
+          "खाली रहने, खर्च और ऋण भुगतान के बाद किराये की संपत्ति पर वार्षिक नकद रिटर्न और लक्ष्य के लिए आवश्यक मासिक किराया निकालें।",
+      },
+      id: {
+        name: "Kalkulator Imbal Hasil Tunai Properti",
+        description:
+          "Hitung imbal hasil tunai sebelum pajak setelah kekosongan, biaya dan cicilan, serta sewa bulanan untuk target Anda.",
+      },
+      it: {
+        name: "Calcolo del rendimento cash-on-cash",
+        description:
+          "Calcola il rendimento annuo cash-on-cash di un immobile in affitto dopo sfitto, spese e rate del prestito. Trova l’affitto mensile necessario per il tuo obiettivo.",
+      },
+      ja: {
+        name: "キャッシュ・オン・キャッシュ利回り計算機",
+        description:
+          "空室、経費、ローン返済後の税引前キャッシュフローから現金投資利回りを計算し、目標利回りに必要な家賃を求めます。",
+      },
+      ko: {
+        name: "현금 투자 수익률 계산기",
+        description:
+          "공실, 운영비와 대출 상환 후 임대 부동산의 세전 현금 수익률과 목표 수익률에 필요한 월 임대료를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pulangan Tunai atas Tunai",
+        description:
+          "Kira pulangan tunai sebelum cukai bagi hartanah sewa selepas kekosongan, perbelanjaan dan bayaran pinjaman, serta sewa untuk sasaran.",
+      },
+      nl: {
+        name: "Rendement op eigen inbreng berekenen",
+        description:
+          "Bereken het jaarlijkse cash-on-cashrendement van een verhuurde woning na leegstand, kosten en leningbetalingen. Vind de maandhuur die nodig is voor je doel.",
+      },
+      no: {
+        name: "Cash-on-cash-avkastning ved utleie",
+        description:
+          "Beregn årlig cash-on-cash-avkastning for en utleieeiendom etter ledighet, kostnader og lånebetalinger. Finn månedsleien som trengs for målet ditt.",
+      },
+      pl: {
+        name: "Kalkulator zwrotu z zainwestowanej gotówki",
+        description:
+          "Oblicz roczny zwrot gotówkowy z najmu po pustostanie, kosztach i ratach oraz czynsz potrzebny do osiągnięcia celu.",
+      },
+      pt: {
+        name: "Calculadora de retorno cash-on-cash",
+        description:
+          "Calcule o retorno anual cash-on-cash de um imóvel alugado após vacância, despesas e parcelas do empréstimo. Descubra o aluguel mensal necessário para sua meta.",
+      },
+      ru: {
+        name: "Калькулятор доходности аренды на вложенные деньги",
+        description:
+          "Рассчитайте годовую доходность вложенных средств от аренды после простоя, расходов и платежей по кредиту и аренду для целевой доходности.",
+      },
+      sv: {
+        name: "Cash-on-cash-avkastning vid uthyrning",
+        description:
+          "Beräkna årlig cash-on-cash-avkastning för en uthyrningsfastighet efter vakans, kostnader och lånebetalningar. Hitta månadshyran som krävs för ditt mål.",
+      },
+      th: {
+        name: "เครื่องคำนวณผลตอบแทนเงินสดจากค่าเช่า",
+        description:
+          "คำนวณผลตอบแทนเงินสดก่อนภาษีหลังหักห้องว่าง ค่าใช้จ่าย และค่างวด พร้อมหาค่าเช่าที่ต้องการสำหรับเป้าหมาย",
+      },
+      tr: {
+        name: "Nakit Yatırım Getirisi Hesaplayıcı",
+        description:
+          "Kiralık mülkün boşluk, gider ve kredi ödemeleri sonrası yıllık nakit yatırım getirisini ve hedef getiri için gereken kirayı hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ suất sinh lời trên vốn tiền mặt",
+        description:
+          "Tính tỷ suất sinh lời tiền mặt trước thuế của bất động sản cho thuê sau tỷ lệ trống, chi phí và khoản vay; tìm tiền thuê để đạt mục tiêu.",
+      },
+      "zh-CN": {
+        name: "出租房现金回报率计算器",
+        description:
+          "扣除空置损失、运营费用和每月还贷额，计算出租房的税前年现金回报率（Cash-on-Cash Return）、月现金流和达到目标回报率所需的最低月租。",
+      },
+      "zh-TW": {
+        name: "出租房現金投資報酬率計算機",
+        description:
+          "計算出租物業扣除空置、營運費用及貸款後的稅前現金投資報酬率，並估算目標報酬所需月租。",
+      },
+    },
+    relatedTools: [
+      "rental-yield-calculator",
+      "dscr-calculator",
+      "mortgage-calculator",
+      "roi-calculator",
+    ],
+  },
+  {
     slug: "cash-runway-calculator",
     category: "finance",
     icon: "trending-down",
@@ -215073,6 +215210,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "monthly-budget-calculator",
       "bill-splitter",
       "invoice-receipt-generator",
+    ],
+  },
+  "cash-on-cash-return-calculator": {
+    slug: "cash-on-cash-return-calculator",
+    category: "finance",
+    icon: "house",
+    tags: [
+      "cash on cash return",
+      "CoC return",
+      "rental property",
+      "cash flow",
+      "real estate investment",
+      "target rent",
+      "cash invested",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة العائد على النقد المستثمر",
+        description:
+          "احسب العائد السنوي لعقار مؤجر بعد الشغور والمصروفات وأقساط القرض، والإيجار الشهري اللازم للعائد المستهدف.",
+      },
+      de: {
+        name: "Cash-on-Cash-Rendite berechnen",
+        description:
+          "Berechne die jährliche Cash-on-Cash-Rendite einer vermieteten Immobilie nach Leerstand, Kosten und Kreditraten. Ermittle die Monatsmiete für deine Zielrendite.",
+      },
+      en: {
+        name: "Cash-on-Cash Return Calculator",
+        description:
+          "Calculate annual cash-on-cash return for a rental property after vacancy, expenses and loan payments. Find the monthly rent needed for your target return.",
+      },
+      es: {
+        name: "Calculadora de rentabilidad sobre efectivo",
+        description:
+          "Calcula la rentabilidad anual sobre efectivo de un inmueble en alquiler tras desocupación, gastos y cuotas del préstamo. Averigua el alquiler mensual necesario para tu objetivo.",
+      },
+      fr: {
+        name: "Rendement cash-on-cash en immobilier",
+        description:
+          "Calculez le rendement annuel des liquidités investies dans un bien locatif après vacance, charges et crédit. Trouvez le loyer mensuel nécessaire pour atteindre votre objectif.",
+      },
+      he: {
+        name: "מחשבון תשואה על מזומן מושקע",
+        description:
+          "חשבו תשואה שנתית על מזומן מושקע בנכס להשכרה לאחר תקופות ריקות, הוצאות ותשלומי הלוואה, ואת שכר הדירה הנדרש ליעד.",
+      },
+      hi: {
+        name: "नकद निवेश पर रिटर्न कैलकुलेटर",
+        description:
+          "खाली रहने, खर्च और ऋण भुगतान के बाद किराये की संपत्ति पर वार्षिक नकद रिटर्न और लक्ष्य के लिए आवश्यक मासिक किराया निकालें।",
+      },
+      id: {
+        name: "Kalkulator Imbal Hasil Tunai Properti",
+        description:
+          "Hitung imbal hasil tunai sebelum pajak setelah kekosongan, biaya dan cicilan, serta sewa bulanan untuk target Anda.",
+      },
+      it: {
+        name: "Calcolo del rendimento cash-on-cash",
+        description:
+          "Calcola il rendimento annuo cash-on-cash di un immobile in affitto dopo sfitto, spese e rate del prestito. Trova l’affitto mensile necessario per il tuo obiettivo.",
+      },
+      ja: {
+        name: "キャッシュ・オン・キャッシュ利回り計算機",
+        description:
+          "空室、経費、ローン返済後の税引前キャッシュフローから現金投資利回りを計算し、目標利回りに必要な家賃を求めます。",
+      },
+      ko: {
+        name: "현금 투자 수익률 계산기",
+        description:
+          "공실, 운영비와 대출 상환 후 임대 부동산의 세전 현금 수익률과 목표 수익률에 필요한 월 임대료를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pulangan Tunai atas Tunai",
+        description:
+          "Kira pulangan tunai sebelum cukai bagi hartanah sewa selepas kekosongan, perbelanjaan dan bayaran pinjaman, serta sewa untuk sasaran.",
+      },
+      nl: {
+        name: "Rendement op eigen inbreng berekenen",
+        description:
+          "Bereken het jaarlijkse cash-on-cashrendement van een verhuurde woning na leegstand, kosten en leningbetalingen. Vind de maandhuur die nodig is voor je doel.",
+      },
+      no: {
+        name: "Cash-on-cash-avkastning ved utleie",
+        description:
+          "Beregn årlig cash-on-cash-avkastning for en utleieeiendom etter ledighet, kostnader og lånebetalinger. Finn månedsleien som trengs for målet ditt.",
+      },
+      pl: {
+        name: "Kalkulator zwrotu z zainwestowanej gotówki",
+        description:
+          "Oblicz roczny zwrot gotówkowy z najmu po pustostanie, kosztach i ratach oraz czynsz potrzebny do osiągnięcia celu.",
+      },
+      pt: {
+        name: "Calculadora de retorno cash-on-cash",
+        description:
+          "Calcule o retorno anual cash-on-cash de um imóvel alugado após vacância, despesas e parcelas do empréstimo. Descubra o aluguel mensal necessário para sua meta.",
+      },
+      ru: {
+        name: "Калькулятор доходности аренды на вложенные деньги",
+        description:
+          "Рассчитайте годовую доходность вложенных средств от аренды после простоя, расходов и платежей по кредиту и аренду для целевой доходности.",
+      },
+      sv: {
+        name: "Cash-on-cash-avkastning vid uthyrning",
+        description:
+          "Beräkna årlig cash-on-cash-avkastning för en uthyrningsfastighet efter vakans, kostnader och lånebetalningar. Hitta månadshyran som krävs för ditt mål.",
+      },
+      th: {
+        name: "เครื่องคำนวณผลตอบแทนเงินสดจากค่าเช่า",
+        description:
+          "คำนวณผลตอบแทนเงินสดก่อนภาษีหลังหักห้องว่าง ค่าใช้จ่าย และค่างวด พร้อมหาค่าเช่าที่ต้องการสำหรับเป้าหมาย",
+      },
+      tr: {
+        name: "Nakit Yatırım Getirisi Hesaplayıcı",
+        description:
+          "Kiralık mülkün boşluk, gider ve kredi ödemeleri sonrası yıllık nakit yatırım getirisini ve hedef getiri için gereken kirayı hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ suất sinh lời trên vốn tiền mặt",
+        description:
+          "Tính tỷ suất sinh lời tiền mặt trước thuế của bất động sản cho thuê sau tỷ lệ trống, chi phí và khoản vay; tìm tiền thuê để đạt mục tiêu.",
+      },
+      "zh-CN": {
+        name: "出租房现金回报率计算器",
+        description:
+          "扣除空置损失、运营费用和每月还贷额，计算出租房的税前年现金回报率（Cash-on-Cash Return）、月现金流和达到目标回报率所需的最低月租。",
+      },
+      "zh-TW": {
+        name: "出租房現金投資報酬率計算機",
+        description:
+          "計算出租物業扣除空置、營運費用及貸款後的稅前現金投資報酬率，並估算目標報酬所需月租。",
+      },
+    },
+    relatedTools: [
+      "rental-yield-calculator",
+      "dscr-calculator",
+      "mortgage-calculator",
+      "roi-calculator",
     ],
   },
   "cash-runway-calculator": {

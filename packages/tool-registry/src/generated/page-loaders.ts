@@ -246,6 +246,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "car-lease-calculator": () => import("@tool/car-lease-calculator/page"),
   "case-converter": () => import("@tool/case-converter/page"),
   "cash-counter": () => import("@tool/cash-counter/page"),
+  "cash-on-cash-return-calculator": () =>
+    import("@tool/cash-on-cash-return-calculator/page"),
   "cash-runway-calculator": () => import("@tool/cash-runway-calculator/page"),
   "cb7-reader": () => import("@tool/cb7-reader/page"),
   "cb7-to-pdf-converter": () => import("@tool/cb7-to-pdf-converter/page"),

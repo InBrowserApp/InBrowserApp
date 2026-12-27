@@ -934,6 +934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "出租房现金回报率计算器",
+    slug: "cash-on-cash-return-calculator",
+  },
+  {
+    category: "finance",
     name: "现金跑道与烧钱率计算器",
     slug: "cash-runway-calculator",
   },

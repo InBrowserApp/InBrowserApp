@@ -934,6 +934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון תשואה על מזומן מושקע",
+    slug: "cash-on-cash-return-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון Runway וקצב שריפת מזומנים",
     slug: "cash-runway-calculator",
   },

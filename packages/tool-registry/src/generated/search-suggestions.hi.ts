@@ -934,6 +934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "नकद निवेश पर रिटर्न कैलकुलेटर",
+    slug: "cash-on-cash-return-calculator",
+  },
+  {
+    category: "finance",
     name: "कैश रनवे और बर्न रेट कैलकुलेटर",
     slug: "cash-runway-calculator",
   },

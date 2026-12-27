@@ -934,6 +934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Калькулятор доходности аренды на вложенные деньги",
+    slug: "cash-on-cash-return-calculator",
+  },
+  {
+    category: "finance",
     name: "Калькулятор runway и burn rate для стартапа",
     slug: "cash-runway-calculator",
   },

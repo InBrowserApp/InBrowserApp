@@ -934,6 +934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة العائد على النقد المستثمر",
+    slug: "cash-on-cash-return-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة مدة كفاية السيولة ومعدل حرق النقد",
     slug: "cash-runway-calculator",
   },

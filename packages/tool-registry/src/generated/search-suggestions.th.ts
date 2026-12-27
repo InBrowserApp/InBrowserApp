@@ -934,6 +934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณผลตอบแทนเงินสดจากค่าเช่า",
+    slug: "cash-on-cash-return-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณ Cash Runway และ Burn Rate",
     slug: "cash-runway-calculator",
   },

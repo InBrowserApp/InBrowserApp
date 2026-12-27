@@ -934,6 +934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Nakit Yatırım Getirisi Hesaplayıcı",
+    slug: "cash-on-cash-return-calculator",
+  },
+  {
+    category: "finance",
     name: "Nakit Yakma Hızı ve Nakit Ömrü Hesaplama",
     slug: "cash-runway-calculator",
   },

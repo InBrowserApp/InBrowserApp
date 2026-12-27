@@ -934,6 +934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Rendement cash-on-cash en immobilier",
+    slug: "cash-on-cash-return-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculateur de runway et de burn rate",
     slug: "cash-runway-calculator",
   },
