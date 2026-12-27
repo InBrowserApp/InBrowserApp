@@ -33,6 +33,10 @@ test("keeps a paste before hydration and escapes headers and values in the fragm
   expect(html).toContain(code())
   const doc = new DOMParser().parseFromString(html, "text/html")
   expect(doc.documentElement.lang).toBe("fr")
+  expect(doc.querySelector("style")?.textContent).toContain(
+    "white-space:pre-wrap"
+  )
+  expect(code()).not.toContain("<style>")
   expect(doc.querySelector("img,b")).toBeNull()
   expect(
     [...doc.querySelectorAll("thead th[scope=col]")].map(

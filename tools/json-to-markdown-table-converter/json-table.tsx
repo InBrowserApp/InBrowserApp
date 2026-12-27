@@ -182,7 +182,7 @@ export function JsonTable({
                 className="max-h-72 overflow-auto rounded-lg focus-visible:ring-2 focus-visible:ring-ring"
               >
                 <table className="w-max min-w-full border-collapse text-sm whitespace-pre-wrap [&_td]:max-w-60 [&_td]:border [&_td]:p-2 [&_td]:align-top [&_th]:max-w-60 [&_th]:border [&_th]:bg-muted [&_th]:p-2 [&_th]:text-start">
-                  <thead className="sticky top-0">
+                  <thead>
                     <tr>
                       {result.header.map((name, i) => (
                         <th key={i} scope="col" dir="auto">
@@ -213,7 +213,6 @@ export function JsonTable({
         )}
         <div className={actions}>
           <ToolCopyButton
-            disabled={!table}
             key={table}
             value={table}
             copyLabel={m.copy}
