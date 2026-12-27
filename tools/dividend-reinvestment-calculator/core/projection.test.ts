@@ -106,5 +106,9 @@ it("keeps tiny balances visible even at extreme rates", () => {
   expect(
     run({ priceGrowth: "-99.9999", years: "100", dividend: "0" }).result?.cash
   ).toBe("5.000e-597")
-  expect(run({ dividend: "0.000001" }).result?.paid).toBe("1E-4")
+  expect(run({ dividend: "0.000001" }).result?.paid).toBe("0.0001")
+  expect(run({ dividend: "0.000001", shares: "0.1" }).result?.paid).toBe("1E-7")
+  expect(
+    run({ shares: "1", price: "100", dividend: "1" }, "fr").result?.difference
+  ).toBe("0,003756")
 })

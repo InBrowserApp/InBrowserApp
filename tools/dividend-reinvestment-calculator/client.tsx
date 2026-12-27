@@ -88,15 +88,22 @@ export default function DividendReinvestmentCalculator({
           </Button>
         </div>
         {fields.map((k) => {
-          if (k === "frequency")
-            return (
-              <div
-                key={k}
-                className="col-span-full row-span-3 grid min-w-0 grid-rows-subgrid gap-y-1.5 sm:col-span-1"
-              >
-                <Label htmlFor={id + k} className="self-end leading-snug">
-                  {m.frequency}
-                </Label>
+          const error = k === "frequency" ? undefined : errors[k]
+          return (
+            <div
+              key={k}
+              className={cn(
+                "row-span-3 grid min-w-0 grid-rows-subgrid gap-y-1.5",
+                (k === "dividend" || k === "frequency") &&
+                  "col-span-full sm:col-span-1",
+                k === "years" && "col-span-full"
+              )}
+            >
+              <Label htmlFor={id + k} className="self-end leading-snug">
+                {m[k]}
+              </Label>
+
+              {k === "frequency" ? (
                 <select
                   id={id + k}
                   className="h-11 w-full min-w-0 rounded-lg border border-input bg-background px-3"
@@ -116,45 +123,31 @@ export default function DividendReinvestmentCalculator({
                     )
                   )}
                 </select>
-              </div>
-            )
-          const error = errors[k]
-          return (
-            <div
-              key={k}
-              className={cn(
-                "row-span-3 grid min-w-0 grid-rows-subgrid gap-y-1.5",
-                k === "dividend" && "col-span-full sm:col-span-1",
-                k === "years" && "col-span-full"
+              ) : (
+                <Input
+                  ref={k === "shares" ? first : undefined}
+                  id={id + k}
+                  dir="ltr"
+                  inputMode={
+                    k === "years"
+                      ? "numeric"
+                      : k === "priceGrowth" || k === "dividendGrowth"
+                        ? "text"
+                        : "decimal"
+                  }
+                  autoComplete="off"
+                  className="h-11 tabular-nums md:text-base"
+                  value={input[k]}
+                  aria-invalid={!!error}
+                  aria-describedby={error ? id + k + "error" : undefined}
+                  onChange={(e) =>
+                    setInput({
+                      ...input,
+                      [k]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+                    })
+                  }
+                />
               )}
-            >
-              <Label htmlFor={id + k} className="self-end leading-snug">
-                {m[k]}
-              </Label>
-
-              <Input
-                ref={k === "shares" ? first : undefined}
-                id={id + k}
-                dir="ltr"
-                inputMode={
-                  k === "years"
-                    ? "numeric"
-                    : k === "priceGrowth" || k === "dividendGrowth"
-                      ? "text"
-                      : "decimal"
-                }
-                autoComplete="off"
-                className="h-11 tabular-nums md:text-base"
-                value={input[k]}
-                aria-invalid={!!error}
-                aria-describedby={error ? id + k + "error" : undefined}
-                onChange={(e) =>
-                  setInput({
-                    ...input,
-                    [k]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
-                  })
-                }
-              />
               {error && (
                 <p
                   role="alert"
@@ -182,8 +175,11 @@ export default function DividendReinvestmentCalculator({
             className="h-auto min-h-9 max-w-full whitespace-normal"
           />
         </div>
+        <p className="sr-only" role="status">
+          {result && line(m.difference, result.difference)}
+        </p>
         {result ? (
-          <dl className="divide-y tabular-nums" aria-live="polite">
+          <dl className="divide-y tabular-nums">
             {rows.map((k, i) => (
               <div
                 key={k}
@@ -216,47 +212,52 @@ export default function DividendReinvestmentCalculator({
         )}
         <p className="text-sm text-muted-foreground">{m.note}</p>
       </section>
-      {schedule && (
-        <details className="col-span-full min-w-0 rounded-xl border bg-card">
-          <summary className="cursor-pointer p-4 font-medium">
-            {m.schedule}
-          </summary>
-          <div className="max-h-96 overflow-auto">
-            <table
-              className="w-full text-end text-sm tabular-nums"
-              aria-label={m.schedule}
-            >
-              <thead className="sticky top-0 z-10 bg-muted">
-                <tr>
-                  {columns.map((k) => (
-                    <th
-                      key={k}
-                      scope="col"
-                      className="bg-muted px-2 py-3 text-end font-medium [overflow-wrap:normal] first:sticky first:start-0 sm:px-4"
-                    >
-                      {m[k]}
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {schedule.map((row) => (
-                  <tr key={row.year} className="border-t">
+      <details
+        hidden={!schedule}
+        className="col-span-full min-w-0 rounded-xl border bg-card"
+      >
+        {schedule && (
+          <>
+            <summary className="cursor-pointer p-4 font-medium">
+              {m.schedule}
+            </summary>
+            <div className="max-h-96 overflow-auto">
+              <table
+                className="w-full text-end text-sm tabular-nums"
+                aria-label={m.schedule}
+              >
+                <thead className="sticky top-0 z-10 bg-muted">
+                  <tr>
                     {columns.map((k) => (
-                      <td
+                      <th
                         key={k}
-                        className="px-2 py-2 whitespace-nowrap first:sticky first:start-0 first:bg-card sm:px-4"
+                        scope="col"
+                        className="bg-muted px-2 py-3 text-end font-medium [overflow-wrap:normal] first:sticky first:start-0 sm:px-4"
                       >
-                        <bdi dir="ltr">{row[k]}</bdi>
-                      </td>
+                        {m[k]}
+                      </th>
                     ))}
                   </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </details>
-      )}
+                </thead>
+                <tbody>
+                  {schedule.map((row) => (
+                    <tr key={row.year} className="border-t">
+                      {columns.map((k) => (
+                        <td
+                          key={k}
+                          className="px-2 py-2 whitespace-nowrap first:sticky first:start-0 first:bg-card sm:px-4"
+                        >
+                          <bdi dir="ltr">{row[k]}</bdi>
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </>
+        )}
+      </details>
     </div>
   )
 }

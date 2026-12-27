@@ -82,9 +82,9 @@ export function calculate(input: Entries, lang: string) {
   function format(value: Decimal) {
     const x = value.toSignificantDigits(44)
     if (x.e < -300) return x.toExponential(3)
-    return (!x.isZero() && x.abs().lt("0.005") ? small : money).format(
-      x.toFixed() as `${number}`
-    )
+    const valueText = x.toFixed() as `${number}`
+    if (x.isZero() || x.abs().gte("0.005")) return money.format(valueText)
+    return (x.abs().lt("0.000001") ? small : quantity).format(valueText)
   }
   const schedule = []
   for (let year = 1; year <= years.toNumber(); year++) {

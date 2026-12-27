@@ -12,17 +12,22 @@ it("updates both projections, hides stale values on errors and restores the exam
   change(m.frequency, "annual")
   expect(screen.getByText("0.00")).toBeTruthy()
   change(m.priceGrowth, "")
+  const comparison = screen.getByText(m.schedule).closest("details")!
+  comparison.open = true
   change(m.price, "0")
   expect(screen.getByRole("alert").textContent).toBe(m.positive)
   expect(screen.queryByText(m.schedule)).toBeNull()
   change(m.price, "1")
+  expect(screen.getByText(m.schedule).closest("details")?.open).toBe(true)
   change(m.years, "100")
   expect(screen.getByRole("alert").textContent).toBe(m.large)
   fireEvent.click(screen.getByText(m.clear))
   expect(document.activeElement).toBe(screen.getByLabelText(m.shares))
   expect(screen.getByText(m.empty)).toBeTruthy()
   fireEvent.click(screen.getByText(m.example))
-  expect(screen.getByText("859.73")).toBeTruthy()
+  expect(screen.getByRole("status").textContent).toBe(
+    m.difference + " — 859.73"
+  )
 })
 it("accepts Arabic decimal input and strips direction controls", () => {
   render(<Client lang="ar" messages={m} />)
