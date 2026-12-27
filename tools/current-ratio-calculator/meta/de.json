@@ -1,0 +1,4 @@
+{
+  "name": "Liquiditätsgrade berechnen",
+  "description": "Berechne Liquidität 3. Grades und Nettoumlaufvermögen aus der Bilanz. Ergänze liquide Mittel, kurzfristige Wertpapiere und Forderungen für den Vergleich mit der Quick Ratio."
+}

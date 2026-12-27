@@ -1593,6 +1593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณอัตราส่วนทุนหมุนเวียนและทุนหมุนเวียนเร็ว",
+    slug: "current-ratio-calculator",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณผ้าม่าน",
     slug: "curtain-fabric-calculator",

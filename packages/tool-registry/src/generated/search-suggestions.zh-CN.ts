@@ -1593,6 +1593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "流动比率和速动比率计算器",
+    slug: "current-ratio-calculator",
+  },
+  {
     category: "math",
     name: "窗帘用布计算器",
     slug: "curtain-fabric-calculator",

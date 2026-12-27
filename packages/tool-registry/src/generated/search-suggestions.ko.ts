@@ -1593,6 +1593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "유동비율과 당좌비율 계산기",
+    slug: "current-ratio-calculator",
+  },
+  {
     category: "math",
     name: "커튼 원단 계산기",
     slug: "curtain-fabric-calculator",

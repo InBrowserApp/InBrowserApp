@@ -1593,6 +1593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Kalkulator Nisbah Semasa dan Nisbah Pantas",
+    slug: "current-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Kain Langsir",
     slug: "curtain-fabric-calculator",

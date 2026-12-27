@@ -42872,6 +42872,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["time-zone-converter", "time-diff-calculator"],
   },
   {
+    slug: "current-ratio-calculator",
+    category: "finance",
+    icon: "scale",
+    tags: [
+      "current ratio",
+      "quick ratio",
+      "acid-test ratio",
+      "liquidity ratios",
+      "net working capital",
+      "balance sheet",
+      "current assets",
+      "current liabilities",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة التداول ونسبة السيولة السريعة",
+        description:
+          "احسب نسبة التداول وصافي رأس المال العامل من الميزانية وأضف النقد والأوراق المالية والذمم المدينة لمقارنة نسبة السيولة السريعة.",
+      },
+      de: {
+        name: "Liquiditätsgrade berechnen",
+        description:
+          "Berechne Liquidität 3. Grades und Nettoumlaufvermögen aus der Bilanz. Ergänze liquide Mittel, kurzfristige Wertpapiere und Forderungen für den Vergleich mit der Quick Ratio.",
+      },
+      en: {
+        name: "Current Ratio and Quick Ratio Calculator",
+        description:
+          "Calculate the current ratio and net working capital from your balance sheet. Add cash, marketable securities and receivables to compare the quick ratio.",
+      },
+      es: {
+        name: "Calculadora de liquidez corriente y prueba ácida",
+        description:
+          "Calcula la razón corriente y el capital de trabajo neto a partir del balance. Añade efectivo, valores negociables y cuentas por cobrar para comparar la prueba ácida.",
+      },
+      fr: {
+        name: "Calculateur de liquidité générale et réduite",
+        description:
+          "Calculez le ratio de liquidité générale et le fonds de roulement net à partir du bilan. Ajoutez la trésorerie, les titres négociables et les créances pour comparer la liquidité réduite.",
+      },
+      he: {
+        name: "מחשבון יחס שוטף ויחס מהיר",
+        description:
+          "חשבו יחס שוטף והון חוזר נטו מהמאזן והוסיפו מזומן, ניירות ערך וחייבים להשוואת היחס המהיר.",
+      },
+      hi: {
+        name: "चालू अनुपात और त्वरित अनुपात कैलकुलेटर",
+        description:
+          "बैलेंस शीट से चालू अनुपात और शुद्ध कार्यशील पूंजी निकालें। त्वरित अनुपात की तुलना के लिए नकद, प्रतिभूतियाँ और प्राप्य जोड़ें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Lancar dan Rasio Cepat",
+        description:
+          "Hitung rasio lancar dan modal kerja bersih dari neraca. Tambahkan kas, surat berharga dan piutang untuk membandingkan rasio cepat.",
+      },
+      it: {
+        name: "Calcolo del current ratio e del quick ratio",
+        description:
+          "Calcola l’indice di disponibilità e il capitale circolante netto dal bilancio. Aggiungi liquidità, titoli negoziabili e crediti per confrontare il quick ratio.",
+      },
+      ja: {
+        name: "流動比率・当座比率計算機",
+        description:
+          "貸借対照表から流動比率と正味運転資本を計算。現金、換金しやすい有価証券、債権を入力して当座比率も比較できます。",
+      },
+      ko: {
+        name: "유동비율과 당좌비율 계산기",
+        description:
+          "재무상태표에서 유동비율과 순운전자본을 계산하세요. 현금, 환금성 유가증권과 매출채권을 입력해 당좌비율도 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Semasa dan Nisbah Pantas",
+        description:
+          "Kira nisbah semasa dan modal kerja bersih daripada kunci kira-kira. Tambah tunai, sekuriti dan penghutang untuk membandingkan nisbah pantas.",
+      },
+      nl: {
+        name: "Current ratio en quick ratio berekenen",
+        description:
+          "Bereken de current ratio en het netto werkkapitaal uit de balans. Voeg kasmiddelen, verhandelbare effecten en vorderingen toe om de quick ratio te vergelijken.",
+      },
+      no: {
+        name: "Likviditetsgrad-kalkulator",
+        description:
+          "Beregn likviditetsgrad 1 og netto arbeidskapital fra balansen. Legg til kontanter, omsettelige verdipapirer og fordringer for å sammenligne likviditetsgrad 2.",
+      },
+      pl: {
+        name: "Kalkulator płynności bieżącej i szybkiej",
+        description:
+          "Oblicz wskaźnik płynności bieżącej i kapitał obrotowy netto z bilansu. Dodaj środki pieniężne, zbywalne papiery i należności, aby porównać wskaźnik płynności szybkiej.",
+      },
+      pt: {
+        name: "Calculadora de liquidez corrente e liquidez seca",
+        description:
+          "Calcule a liquidez corrente e o capital de giro líquido a partir do balanço. Adicione caixa, títulos negociáveis e recebíveis para comparar a liquidez seca.",
+      },
+      ru: {
+        name: "Калькулятор текущей и быстрой ликвидности",
+        description:
+          "Рассчитайте коэффициент текущей ликвидности и чистый оборотный капитал по балансу. Добавьте деньги, ликвидные ценные бумаги и дебиторскую задолженность для сравнения быстрой ликвидности.",
+      },
+      sv: {
+        name: "Likviditetsgrad-kalkylator",
+        description:
+          "Beräkna balanslikviditet och rörelsekapital från balansräkningen. Lägg till kassa, omsättbara värdepapper och fordringar för att jämföra kassalikviditet.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนทุนหมุนเวียนและทุนหมุนเวียนเร็ว",
+        description:
+          "คำนวณอัตราส่วนทุนหมุนเวียนและเงินทุนหมุนเวียนสุทธิจากงบแสดงฐานะการเงิน เพิ่มเงินสด หลักทรัพย์ที่เปลี่ยนเป็นเงินสดได้ และลูกหนี้เพื่อเปรียบเทียบอัตราส่วนทุนหมุนเวียนเร็ว",
+      },
+      tr: {
+        name: "Cari Oran ve Asit-Test Oranı Hesaplayıcı",
+        description:
+          "Bilançodan cari oranı ve net işletme sermayesini hesaplayın. Asit-test oranını karşılaştırmak için nakit, menkul kıymetler ve alacakları ekleyin.",
+      },
+      vi: {
+        name: "Máy tính tỷ số thanh toán hiện hành và thanh toán nhanh",
+        description:
+          "Tính tỷ số thanh toán hiện hành và vốn lưu động ròng từ bảng cân đối kế toán. Thêm tiền, chứng khoán dễ chuyển đổi và khoản phải thu để so sánh tỷ số thanh toán nhanh.",
+      },
+      "zh-CN": {
+        name: "流动比率和速动比率计算器",
+        description:
+          "根据资产负债表计算流动比率和营运资金净额。输入现金、可变现证券和应收账款，比较速动比率。",
+      },
+      "zh-TW": {
+        name: "流動比率與速動比率計算機",
+        description:
+          "根據資產負債表計算流動比率和淨營運資金。輸入現金、可變現證券與應收帳款，比較速動比率。",
+      },
+    },
+    relatedTools: [
+      "cash-conversion-cycle-calculator",
+      "inventory-turnover-calculator",
+      "cash-runway-calculator",
+      "dscr-calculator",
+    ],
+  },
+  {
     slug: "curtain-fabric-calculator",
     category: "math",
     icon: "scissors",
@@ -239036,6 +239174,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["clock-synchronization"],
     relatedTools: ["time-zone-converter", "time-diff-calculator"],
+  },
+  "current-ratio-calculator": {
+    slug: "current-ratio-calculator",
+    category: "finance",
+    icon: "scale",
+    tags: [
+      "current ratio",
+      "quick ratio",
+      "acid-test ratio",
+      "liquidity ratios",
+      "net working capital",
+      "balance sheet",
+      "current assets",
+      "current liabilities",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة التداول ونسبة السيولة السريعة",
+        description:
+          "احسب نسبة التداول وصافي رأس المال العامل من الميزانية وأضف النقد والأوراق المالية والذمم المدينة لمقارنة نسبة السيولة السريعة.",
+      },
+      de: {
+        name: "Liquiditätsgrade berechnen",
+        description:
+          "Berechne Liquidität 3. Grades und Nettoumlaufvermögen aus der Bilanz. Ergänze liquide Mittel, kurzfristige Wertpapiere und Forderungen für den Vergleich mit der Quick Ratio.",
+      },
+      en: {
+        name: "Current Ratio and Quick Ratio Calculator",
+        description:
+          "Calculate the current ratio and net working capital from your balance sheet. Add cash, marketable securities and receivables to compare the quick ratio.",
+      },
+      es: {
+        name: "Calculadora de liquidez corriente y prueba ácida",
+        description:
+          "Calcula la razón corriente y el capital de trabajo neto a partir del balance. Añade efectivo, valores negociables y cuentas por cobrar para comparar la prueba ácida.",
+      },
+      fr: {
+        name: "Calculateur de liquidité générale et réduite",
+        description:
+          "Calculez le ratio de liquidité générale et le fonds de roulement net à partir du bilan. Ajoutez la trésorerie, les titres négociables et les créances pour comparer la liquidité réduite.",
+      },
+      he: {
+        name: "מחשבון יחס שוטף ויחס מהיר",
+        description:
+          "חשבו יחס שוטף והון חוזר נטו מהמאזן והוסיפו מזומן, ניירות ערך וחייבים להשוואת היחס המהיר.",
+      },
+      hi: {
+        name: "चालू अनुपात और त्वरित अनुपात कैलकुलेटर",
+        description:
+          "बैलेंस शीट से चालू अनुपात और शुद्ध कार्यशील पूंजी निकालें। त्वरित अनुपात की तुलना के लिए नकद, प्रतिभूतियाँ और प्राप्य जोड़ें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Lancar dan Rasio Cepat",
+        description:
+          "Hitung rasio lancar dan modal kerja bersih dari neraca. Tambahkan kas, surat berharga dan piutang untuk membandingkan rasio cepat.",
+      },
+      it: {
+        name: "Calcolo del current ratio e del quick ratio",
+        description:
+          "Calcola l’indice di disponibilità e il capitale circolante netto dal bilancio. Aggiungi liquidità, titoli negoziabili e crediti per confrontare il quick ratio.",
+      },
+      ja: {
+        name: "流動比率・当座比率計算機",
+        description:
+          "貸借対照表から流動比率と正味運転資本を計算。現金、換金しやすい有価証券、債権を入力して当座比率も比較できます。",
+      },
+      ko: {
+        name: "유동비율과 당좌비율 계산기",
+        description:
+          "재무상태표에서 유동비율과 순운전자본을 계산하세요. 현금, 환금성 유가증권과 매출채권을 입력해 당좌비율도 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Semasa dan Nisbah Pantas",
+        description:
+          "Kira nisbah semasa dan modal kerja bersih daripada kunci kira-kira. Tambah tunai, sekuriti dan penghutang untuk membandingkan nisbah pantas.",
+      },
+      nl: {
+        name: "Current ratio en quick ratio berekenen",
+        description:
+          "Bereken de current ratio en het netto werkkapitaal uit de balans. Voeg kasmiddelen, verhandelbare effecten en vorderingen toe om de quick ratio te vergelijken.",
+      },
+      no: {
+        name: "Likviditetsgrad-kalkulator",
+        description:
+          "Beregn likviditetsgrad 1 og netto arbeidskapital fra balansen. Legg til kontanter, omsettelige verdipapirer og fordringer for å sammenligne likviditetsgrad 2.",
+      },
+      pl: {
+        name: "Kalkulator płynności bieżącej i szybkiej",
+        description:
+          "Oblicz wskaźnik płynności bieżącej i kapitał obrotowy netto z bilansu. Dodaj środki pieniężne, zbywalne papiery i należności, aby porównać wskaźnik płynności szybkiej.",
+      },
+      pt: {
+        name: "Calculadora de liquidez corrente e liquidez seca",
+        description:
+          "Calcule a liquidez corrente e o capital de giro líquido a partir do balanço. Adicione caixa, títulos negociáveis e recebíveis para comparar a liquidez seca.",
+      },
+      ru: {
+        name: "Калькулятор текущей и быстрой ликвидности",
+        description:
+          "Рассчитайте коэффициент текущей ликвидности и чистый оборотный капитал по балансу. Добавьте деньги, ликвидные ценные бумаги и дебиторскую задолженность для сравнения быстрой ликвидности.",
+      },
+      sv: {
+        name: "Likviditetsgrad-kalkylator",
+        description:
+          "Beräkna balanslikviditet och rörelsekapital från balansräkningen. Lägg till kassa, omsättbara värdepapper och fordringar för att jämföra kassalikviditet.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนทุนหมุนเวียนและทุนหมุนเวียนเร็ว",
+        description:
+          "คำนวณอัตราส่วนทุนหมุนเวียนและเงินทุนหมุนเวียนสุทธิจากงบแสดงฐานะการเงิน เพิ่มเงินสด หลักทรัพย์ที่เปลี่ยนเป็นเงินสดได้ และลูกหนี้เพื่อเปรียบเทียบอัตราส่วนทุนหมุนเวียนเร็ว",
+      },
+      tr: {
+        name: "Cari Oran ve Asit-Test Oranı Hesaplayıcı",
+        description:
+          "Bilançodan cari oranı ve net işletme sermayesini hesaplayın. Asit-test oranını karşılaştırmak için nakit, menkul kıymetler ve alacakları ekleyin.",
+      },
+      vi: {
+        name: "Máy tính tỷ số thanh toán hiện hành và thanh toán nhanh",
+        description:
+          "Tính tỷ số thanh toán hiện hành và vốn lưu động ròng từ bảng cân đối kế toán. Thêm tiền, chứng khoán dễ chuyển đổi và khoản phải thu để so sánh tỷ số thanh toán nhanh.",
+      },
+      "zh-CN": {
+        name: "流动比率和速动比率计算器",
+        description:
+          "根据资产负债表计算流动比率和营运资金净额。输入现金、可变现证券和应收账款，比较速动比率。",
+      },
+      "zh-TW": {
+        name: "流動比率與速動比率計算機",
+        description:
+          "根據資產負債表計算流動比率和淨營運資金。輸入現金、可變現證券與應收帳款，比較速動比率。",
+      },
+    },
+    relatedTools: [
+      "cash-conversion-cycle-calculator",
+      "inventory-turnover-calculator",
+      "cash-runway-calculator",
+      "dscr-calculator",
+    ],
   },
   "curtain-fabric-calculator": {
     slug: "curtain-fabric-calculator",

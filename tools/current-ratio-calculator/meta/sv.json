@@ -1,0 +1,4 @@
+{
+  "name": "Likviditetsgrad-kalkylator",
+  "description": "Beräkna balanslikviditet och rörelsekapital från balansräkningen. Lägg till kassa, omsättbara värdepapper och fordringar för att jämföra kassalikviditet."
+}

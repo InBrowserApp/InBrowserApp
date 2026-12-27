@@ -1593,6 +1593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Kalkulator płynności bieżącej i szybkiej",
+    slug: "current-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator tkaniny na zasłony",
     slug: "curtain-fabric-calculator",

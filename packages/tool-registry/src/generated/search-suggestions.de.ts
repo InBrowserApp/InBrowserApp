@@ -1593,6 +1593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Liquiditätsgrade berechnen",
+    slug: "current-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Stoffbedarf für Vorhänge",
     slug: "curtain-fabric-calculator",

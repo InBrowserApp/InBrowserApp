@@ -29258,6 +29258,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "current-ratio-calculator",
+    language: "ar",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "de",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "en",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "es",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "fr",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "he",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "hi",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "id",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "it",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "ja",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "ko",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "ms",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "nl",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "no",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "pl",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "pt",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "ru",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "sv",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "th",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "tr",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "vi",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "current-ratio-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "curtain-fabric-calculator",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de liquidité générale et réduite",
+  "description": "Calculez le ratio de liquidité générale et le fonds de roulement net à partir du bilan. Ajoutez la trésorerie, les titres négociables et les créances pour comparer la liquidité réduite."
+}

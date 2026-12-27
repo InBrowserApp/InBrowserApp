@@ -1593,6 +1593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Current Ratio and Quick Ratio Calculator",
+    slug: "current-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Curtain Fabric Calculator",
     slug: "curtain-fabric-calculator",

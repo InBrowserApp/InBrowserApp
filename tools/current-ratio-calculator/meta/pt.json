@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de liquidez corrente e liquidez seca",
+  "description": "Calcule a liquidez corrente e o capital de giro líquido a partir do balanço. Adicione caixa, títulos negociáveis e recebíveis para comparar a liquidez seca."
+}

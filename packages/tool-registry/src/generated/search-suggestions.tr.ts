@@ -1593,6 +1593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Cari Oran ve Asit-Test Oranı Hesaplayıcı",
+    slug: "current-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Perdelik Kumaş Hesaplayıcı",
     slug: "curtain-fabric-calculator",
