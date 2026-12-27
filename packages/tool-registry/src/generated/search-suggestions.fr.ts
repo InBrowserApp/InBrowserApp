@@ -5813,6 +5813,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-layout-designer",
   },
   {
+    category: "math",
+    name: "Calculateur de bandes intermédiaires pour quilt",
+    slug: "quilt-sashing-calculator",
+  },
+  {
     category: "image",
     name: "Créateur d’images de citations",
     slug: "quote-image-maker",

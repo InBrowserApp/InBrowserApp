@@ -5813,6 +5813,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-layout-designer",
   },
   {
+    category: "math",
+    name: "حاسبة الشرائط الفاصلة بين وحدات اللحاف",
+    slug: "quilt-sashing-calculator",
+  },
+  {
     category: "image",
     name: "صانع صور الاقتباسات",
     slug: "quote-image-maker",

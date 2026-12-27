@@ -5813,6 +5813,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-layout-designer",
   },
   {
+    category: "math",
+    name: "Калькулятор разделительных полос для квилта",
+    slug: "quilt-sashing-calculator",
+  },
+  {
     category: "image",
     name: "Создать изображение с цитатой",
     slug: "quote-image-maker",

@@ -5813,6 +5813,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-layout-designer",
   },
   {
+    category: "math",
+    name: "Calcolatore delle strisce di separazione per quilt",
+    slug: "quilt-sashing-calculator",
+  },
+  {
     category: "image",
     name: "Creatore di immagini con citazioni",
     slug: "quote-image-maker",

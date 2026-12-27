@@ -5813,6 +5813,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-layout-designer",
   },
   {
+    category: "math",
+    name: "Calculadora de faixas entre blocos de patchwork",
+    slug: "quilt-sashing-calculator",
+  },
+  {
     category: "image",
     name: "Criador de imagens com frases",
     slug: "quote-image-maker",

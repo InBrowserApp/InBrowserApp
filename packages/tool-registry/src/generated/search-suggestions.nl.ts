@@ -5813,6 +5813,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-layout-designer",
   },
   {
+    category: "math",
+    name: "Tussenstroken voor een quilt berekenen",
+    slug: "quilt-sashing-calculator",
+  },
+  {
     category: "image",
     name: "Citaatafbeelding maken",
     slug: "quote-image-maker",

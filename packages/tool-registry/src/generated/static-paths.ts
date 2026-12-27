@@ -106906,6 +106906,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "quilt-sashing-calculator",
+    language: "ar",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "de",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "en",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "es",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "fr",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "he",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "hi",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "id",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "it",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "ja",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "ko",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "ms",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "nl",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "no",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "pl",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "pt",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "ru",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "sv",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "th",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "tr",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "vi",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "quote-image-maker",
     language: "ar",
   },

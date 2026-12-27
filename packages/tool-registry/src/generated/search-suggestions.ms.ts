@@ -5813,6 +5813,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-layout-designer",
   },
   {
+    category: "math",
+    name: "Kalkulator Jalur Pemisah Kuilt",
+    slug: "quilt-sashing-calculator",
+  },
+  {
     category: "image",
     name: "Pembuat Imej Petikan",
     slug: "quote-image-maker",

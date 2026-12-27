@@ -5813,6 +5813,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-layout-designer",
   },
   {
+    category: "math",
+    name: "キルトのラティス用尺計算",
+    slug: "quilt-sashing-calculator",
+  },
+  {
     category: "image",
     name: "引用画像メーカー",
     slug: "quote-image-maker",

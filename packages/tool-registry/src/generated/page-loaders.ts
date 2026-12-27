@@ -1513,6 +1513,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/quilt-binding-calculator/page"),
   "quilt-border-calculator": () => import("@tool/quilt-border-calculator/page"),
   "quilt-layout-designer": () => import("@tool/quilt-layout-designer/page"),
+  "quilt-sashing-calculator": () =>
+    import("@tool/quilt-sashing-calculator/page"),
   "quote-image-maker": () => import("@tool/quote-image-maker/page"),
   "race-time-predictor": () => import("@tool/race-time-predictor/page"),
   "radar-chart-maker": () => import("@tool/radar-chart-maker/page"),

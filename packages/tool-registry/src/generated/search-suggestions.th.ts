@@ -5813,6 +5813,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-layout-designer",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณผ้าคั่นบล็อกควิลต์",
+    slug: "quilt-sashing-calculator",
+  },
+  {
     category: "image",
     name: "เครื่องสร้างภาพข้อความอ้างอิง",
     slug: "quote-image-maker",

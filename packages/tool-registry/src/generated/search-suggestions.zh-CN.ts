@@ -5813,6 +5813,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-layout-designer",
   },
   {
+    category: "math",
+    name: "拼布被间隔条用量计算器",
+    slug: "quilt-sashing-calculator",
+  },
+  {
     category: "image",
     name: "语录图片生成器",
     slug: "quote-image-maker",

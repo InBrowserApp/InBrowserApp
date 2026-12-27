@@ -5813,6 +5813,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-layout-designer",
   },
   {
+    category: "math",
+    name: "Beregn mellomremser til quilt",
+    slug: "quilt-sashing-calculator",
+  },
+  {
     category: "image",
     name: "Lag sitatbilde",
     slug: "quote-image-maker",
