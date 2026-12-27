@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Velg PDF",
+  "changeFile": "Bytt PDF",
+  "dropHint": "eller slipp en PDF her",
+  "privacy": "PDF-filen og skriftfilene blir på denne enheten.",
+  "hint": "Opptil 32 MiB. Hent bare skrifter du har tillatelse til å bruke.",
+  "busy": "Henter skrifter…",
+  "cancel": "Avbryt",
+  "limit": "Denne PDF-filen overskrider grensene for størrelse eller ressurser. Prøv et mindre dokument.",
+  "locked": "Denne PDF-filen er kryptert. Velg en ukryptert kopi.",
+  "failed": "Kunne ikke lese PDF-filen. Prøv en annen fil.",
+  "empty": "Fant ingen skriftfiler. PDF-filen kan bruke skrifter som ikke er innebygd, tegnede bokstaver eller skannede bilder.",
+  "count": "Hentede skrifter ({n})",
+  "subset": "Delsettsprefiks",
+  "note": "Delsett kan inneholde bare tegnene som brukes i denne PDF-filen. De hentede filene kan være umulige å installere.",
+  "skipped": "Uleselige eller ustøttede skriftstrømmer: {n}",
+  "download": "Last ned",
+  "all": "Last ned ZIP",
+  "zipping": "Oppretter ZIP…",
+  "zipError": "Kunne ikke opprette ZIP-filen. Last ned filene enkeltvis."
+}

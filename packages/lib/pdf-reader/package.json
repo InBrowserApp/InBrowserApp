@@ -12,7 +12,8 @@
     "./conversion": "./src/conversion.ts",
     "./text-layout": "./src/text-layout.ts",
     "./original-images": "./src/original-images.ts",
-    "./bookmarks": "./src/bookmarks.ts"
+    "./bookmarks": "./src/bookmarks.ts",
+    "./font-resources": "./src/font-resources.ts"
   },
   "dependencies": {
     "pdf-lib": "catalog:",

@@ -1,0 +1,4 @@
+{
+  "name": "PDF-Schriftarten extrahieren",
+  "description": "Eingebettete Schriftarten im Browser aus einem PDF extrahieren. Teilmengennamen und Formate prüfen und einzelne Schriftdateien oder alle zusammen als ZIP herunterladen."
+}

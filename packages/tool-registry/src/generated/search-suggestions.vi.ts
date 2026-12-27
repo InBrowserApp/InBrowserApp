@@ -4699,6 +4699,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Trích xuất phông chữ PDF",
+    slug: "pdf-font-extractor",
+  },
+  {
+    category: "pdf",
     name: "Điền biểu mẫu PDF",
     slug: "pdf-form-filler",
   },

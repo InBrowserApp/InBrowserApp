@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Chọn PDF",
+  "changeFile": "Đổi PDF",
+  "dropHint": "hoặc thả PDF vào đây",
+  "privacy": "PDF và tệp phông chữ được giữ trên thiết bị này.",
+  "hint": "Tối đa 32 MiB. Chỉ trích xuất phông chữ bạn được phép sử dụng.",
+  "busy": "Đang trích xuất phông chữ…",
+  "cancel": "Hủy",
+  "limit": "PDF này vượt giới hạn kích thước hoặc tài nguyên. Hãy thử tài liệu nhỏ hơn.",
+  "locked": "PDF này đã được mã hóa. Hãy chọn bản sao không mã hóa.",
+  "failed": "Không thể đọc PDF. Hãy thử tệp khác.",
+  "empty": "Không tìm thấy tệp phông chữ. PDF có thể dùng phông chưa nhúng, chữ được vẽ hoặc ảnh quét.",
+  "count": "Phông chữ đã trích xuất ({n})",
+  "subset": "Tiền tố tập con",
+  "note": "Tập con có thể chỉ chứa các ký tự được dùng trong PDF này. Tệp trích xuất có thể không cài đặt được.",
+  "skipped": "Luồng phông không đọc được hoặc không được hỗ trợ: {n}",
+  "download": "Tải xuống",
+  "all": "Tải ZIP",
+  "zipping": "Đang tạo ZIP…",
+  "zipError": "Không thể tạo ZIP. Hãy tải từng tệp."
+}

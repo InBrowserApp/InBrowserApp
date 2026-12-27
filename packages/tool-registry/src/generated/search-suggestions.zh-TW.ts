@@ -4699,6 +4699,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF 字型擷取器",
+    slug: "pdf-font-extractor",
+  },
+  {
+    category: "pdf",
     name: "PDF 表單填寫",
     slug: "pdf-form-filler",
   },

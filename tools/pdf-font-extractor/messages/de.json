@@ -1,0 +1,21 @@
+{
+  "chooseFile": "PDF auswählen",
+  "changeFile": "PDF wechseln",
+  "dropHint": "oder PDF hier ablegen",
+  "privacy": "Dein PDF und die Schriftdateien bleiben auf diesem Gerät.",
+  "hint": "Bis zu 32 MiB. Extrahiere nur Schriftarten, die du verwenden darfst.",
+  "busy": "Schriftarten werden extrahiert…",
+  "cancel": "Abbrechen",
+  "limit": "Dieses PDF überschreitet die Größen- oder Ressourcengrenzen. Versuche ein kleineres Dokument.",
+  "locked": "Dieses PDF ist verschlüsselt. Wähle eine unverschlüsselte Kopie.",
+  "failed": "Das PDF konnte nicht gelesen werden. Versuche eine andere Datei.",
+  "empty": "Keine Schriftdateien gefunden. Das PDF verwendet möglicherweise nicht eingebettete Schriften, gezeichnete Buchstaben oder gescannte Bilder.",
+  "count": "Extrahierte Schriftarten ({n})",
+  "subset": "Teilmengenpräfix",
+  "note": "Teilmengen können nur die in diesem PDF verwendeten Zeichen enthalten. Extrahierte Dateien lassen sich möglicherweise nicht installieren.",
+  "skipped": "Nicht lesbare oder nicht unterstützte Schriftstreams: {n}",
+  "download": "Herunterladen",
+  "all": "ZIP herunterladen",
+  "zipping": "ZIP wird erstellt…",
+  "zipError": "Das ZIP konnte nicht erstellt werden. Lade die Dateien einzeln herunter."
+}

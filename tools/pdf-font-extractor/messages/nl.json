@@ -1,0 +1,21 @@
+{
+  "chooseFile": "PDF kiezen",
+  "changeFile": "PDF wijzigen",
+  "dropHint": "of sleep hier een PDF naartoe",
+  "privacy": "Je PDF en lettertypebestanden blijven op dit apparaat.",
+  "hint": "Tot 32 MiB. Extraheer alleen lettertypen die je mag gebruiken.",
+  "busy": "Lettertypen extraheren…",
+  "cancel": "Annuleren",
+  "limit": "Deze PDF overschrijdt de limieten voor grootte of bronnen. Probeer een kleiner document.",
+  "locked": "Deze PDF is versleuteld. Kies een onversleutelde kopie.",
+  "failed": "De PDF kon niet worden gelezen. Probeer een ander bestand.",
+  "empty": "Geen lettertypebestanden gevonden. De PDF gebruikt mogelijk niet-ingesloten lettertypen, getekende letters of gescande afbeeldingen.",
+  "count": "Geëxtraheerde lettertypen ({n})",
+  "subset": "Subsetprefix",
+  "note": "Subsets bevatten mogelijk alleen de tekens die in deze PDF worden gebruikt. Geëxtraheerde bestanden zijn mogelijk niet installeerbaar.",
+  "skipped": "Onleesbare of niet-ondersteunde lettertypestreams: {n}",
+  "download": "Downloaden",
+  "all": "ZIP downloaden",
+  "zipping": "ZIP maken…",
+  "zipError": "De ZIP kon niet worden gemaakt. Download de bestanden afzonderlijk."
+}

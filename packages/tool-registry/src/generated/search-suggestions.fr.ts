@@ -4699,6 +4699,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Extraire les polices d’un PDF",
+    slug: "pdf-font-extractor",
+  },
+  {
+    category: "pdf",
     name: "Remplir un formulaire PDF",
     slug: "pdf-form-filler",
   },

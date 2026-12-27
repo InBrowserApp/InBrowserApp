@@ -4699,6 +4699,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF Yazı Tipi Çıkarıcı",
+    slug: "pdf-font-extractor",
+  },
+  {
+    category: "pdf",
     name: "PDF Formu Doldurma",
     slug: "pdf-form-filler",
   },

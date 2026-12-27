@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choose PDF",
+  "changeFile": "Change PDF",
+  "dropHint": "or drop a PDF here",
+  "privacy": "Your PDF and font files stay on this device.",
+  "hint": "Up to 32 MiB. Only extract fonts you have permission to use.",
+  "busy": "Extracting fonts…",
+  "cancel": "Cancel",
+  "limit": "This PDF exceeds the size or resource limits. Try a smaller document.",
+  "locked": "This PDF is encrypted. Choose an unencrypted copy.",
+  "failed": "Could not read the PDF. Try another file.",
+  "empty": "No font files found. The PDF may use unembedded fonts, drawn letters or scanned images.",
+  "count": "Extracted fonts ({n})",
+  "subset": "Subset prefix",
+  "note": "Subsets may contain only the characters used in this PDF. Extracted files may not be installable.",
+  "skipped": "Unreadable or unsupported font streams: {n}",
+  "download": "Download",
+  "all": "Download ZIP",
+  "zipping": "Creating ZIP…",
+  "zipError": "Could not create the ZIP. Download the files individually."
+}

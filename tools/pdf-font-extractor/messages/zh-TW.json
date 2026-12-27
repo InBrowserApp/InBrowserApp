@@ -1,0 +1,21 @@
+{
+  "chooseFile": "選擇 PDF",
+  "changeFile": "更換 PDF",
+  "dropHint": "或將 PDF 拖放至此",
+  "privacy": "PDF 和字型檔案都留在此裝置上。",
+  "hint": "上限為 32 MiB。請只擷取您有權使用的字型。",
+  "busy": "正在擷取字型…",
+  "cancel": "取消",
+  "limit": "此 PDF 超出大小或資源限制。請試用較小的文件。",
+  "locked": "此 PDF 已加密。請選擇未加密的副本。",
+  "failed": "無法讀取 PDF。請試用其他檔案。",
+  "empty": "找不到字型檔案。PDF 可能使用未嵌入的字型、繪製的文字或掃描影像。",
+  "count": "已擷取的字型（{n}）",
+  "subset": "子集前綴",
+  "note": "子集可能只包含此 PDF 使用的字元。擷取的檔案可能無法安裝。",
+  "skipped": "無法讀取或不支援的字型串流：{n}",
+  "download": "下載",
+  "all": "下載 ZIP",
+  "zipping": "正在建立 ZIP…",
+  "zipError": "無法建立 ZIP。請逐一下載檔案。"
+}

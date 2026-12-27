@@ -4699,6 +4699,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Extrahera teckensnitt från PDF",
+    slug: "pdf-font-extractor",
+  },
+  {
+    category: "pdf",
     name: "Fyll i PDF-formulär",
     slug: "pdf-form-filler",
   },

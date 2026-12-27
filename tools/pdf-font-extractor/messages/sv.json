@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Välj PDF",
+  "changeFile": "Byt PDF",
+  "dropHint": "eller släpp en PDF här",
+  "privacy": "Din PDF och teckensnittsfilerna stannar på den här enheten.",
+  "hint": "Högst 32 MiB. Extrahera bara teckensnitt som du har rätt att använda.",
+  "busy": "Extraherar teckensnitt…",
+  "cancel": "Avbryt",
+  "limit": "PDF-filen överskrider gränserna för storlek eller resurser. Prova ett mindre dokument.",
+  "locked": "Den här PDF-filen är krypterad. Välj en okrypterad kopia.",
+  "failed": "Det gick inte att läsa PDF-filen. Prova en annan fil.",
+  "empty": "Inga teckensnittsfiler hittades. PDF-filen kan använda teckensnitt som inte är inbäddade, ritade bokstäver eller skannade bilder.",
+  "count": "Extraherade teckensnitt ({n})",
+  "subset": "Delmängdsprefix",
+  "note": "Delmängder kan innehålla endast de tecken som används i PDF-filen. Extraherade filer kanske inte går att installera.",
+  "skipped": "Oläsliga teckensnittsströmmar eller strömmar som inte stöds: {n}",
+  "download": "Ladda ner",
+  "all": "Ladda ner ZIP",
+  "zipping": "Skapar ZIP…",
+  "zipError": "Det gick inte att skapa ZIP-filen. Ladda ner filerna en och en."
+}

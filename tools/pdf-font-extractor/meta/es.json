@@ -1,0 +1,4 @@
+{
+  "name": "Extraer fuentes de PDF",
+  "description": "Extrae fuentes incrustadas en un PDF desde el navegador. Comprueba los nombres de subconjunto y los formatos, y descarga archivos individuales o juntos en un ZIP."
+}

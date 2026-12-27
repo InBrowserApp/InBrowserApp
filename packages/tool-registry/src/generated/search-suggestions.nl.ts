@@ -4699,6 +4699,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Lettertypen uit PDF halen",
+    slug: "pdf-font-extractor",
+  },
+  {
+    category: "pdf",
     name: "PDF-formulier invullen",
     slug: "pdf-form-filler",
   },

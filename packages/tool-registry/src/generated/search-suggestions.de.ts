@@ -4699,6 +4699,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF-Schriftarten extrahieren",
+    slug: "pdf-font-extractor",
+  },
+  {
+    category: "pdf",
     name: "PDF-Formular ausfüllen",
     slug: "pdf-form-filler",
   },

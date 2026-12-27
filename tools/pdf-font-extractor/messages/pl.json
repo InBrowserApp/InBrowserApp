@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Wybierz PDF",
+  "changeFile": "Zmień PDF",
+  "dropHint": "lub upuść tutaj plik PDF",
+  "privacy": "Plik PDF i pliki fontów pozostają na tym urządzeniu.",
+  "hint": "Do 32 MiB. Wyodrębniaj tylko fonty, do których użycia masz uprawnienia.",
+  "busy": "Wyodrębnianie fontów…",
+  "cancel": "Anuluj",
+  "limit": "Ten PDF przekracza limit rozmiaru lub zasobów. Spróbuj użyć mniejszego dokumentu.",
+  "locked": "Ten plik PDF jest zaszyfrowany. Wybierz niezaszyfrowaną kopię.",
+  "failed": "Nie udało się odczytać pliku PDF. Spróbuj użyć innego pliku.",
+  "empty": "Nie znaleziono plików fontów. PDF może używać nieosadzonych fontów, liter zamienionych na krzywe lub zeskanowanych obrazów.",
+  "count": "Wyodrębnione fonty ({n})",
+  "subset": "Prefiks podzbioru",
+  "note": "Podzbiory mogą zawierać tylko znaki użyte w tym PDF. Wyodrębnionych plików może nie dać się zainstalować.",
+  "skipped": "Nieczytelne lub nieobsługiwane strumienie fontów: {n}",
+  "download": "Pobierz",
+  "all": "Pobierz ZIP",
+  "zipping": "Tworzenie ZIP…",
+  "zipError": "Nie udało się utworzyć ZIP. Pobierz pliki pojedynczo."
+}

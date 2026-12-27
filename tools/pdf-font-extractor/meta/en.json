@@ -1,0 +1,4 @@
+{
+  "name": "PDF Font Extractor",
+  "description": "Extract embedded fonts from a PDF in your browser. Check subset names and formats, then download individual font files or save them together in a ZIP."
+}

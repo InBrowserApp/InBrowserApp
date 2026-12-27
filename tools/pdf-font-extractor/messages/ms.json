@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih PDF",
+  "changeFile": "Tukar PDF",
+  "dropHint": "atau lepaskan PDF di sini",
+  "privacy": "PDF dan fail fon kekal pada peranti ini.",
+  "hint": "Maksimum 32 MiB. Ekstrak hanya fon yang anda dibenarkan gunakan.",
+  "busy": "Mengekstrak fon…",
+  "cancel": "Batal",
+  "limit": "PDF ini melebihi had saiz atau sumber. Cuba dokumen yang lebih kecil.",
+  "locked": "PDF ini disulitkan. Pilih salinan yang tidak disulitkan.",
+  "failed": "PDF tidak dapat dibaca. Cuba fail lain.",
+  "empty": "Tiada fail fon ditemui. PDF mungkin menggunakan fon yang tidak dibenamkan, huruf yang dilukis atau imej imbasan.",
+  "count": "Fon yang diekstrak ({n})",
+  "subset": "Awalan subset",
+  "note": "Subset mungkin hanya mengandungi aksara yang digunakan dalam PDF ini. Fail yang diekstrak mungkin tidak dapat dipasang.",
+  "skipped": "Aliran fon yang tidak dapat dibaca atau tidak disokong: {n}",
+  "download": "Muat turun",
+  "all": "Muat turun ZIP",
+  "zipping": "Mencipta ZIP…",
+  "zipError": "ZIP tidak dapat dicipta. Muat turun fail satu demi satu."
+}

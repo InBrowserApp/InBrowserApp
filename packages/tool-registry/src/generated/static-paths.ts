@@ -86390,6 +86390,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pdf-font-extractor",
+    language: "ar",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "de",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "en",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "es",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "fr",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "he",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "hi",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "id",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "it",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "ja",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "ko",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "ms",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "nl",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "no",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "pl",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "pt",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "ru",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "sv",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "th",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "tr",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "vi",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "pdf-font-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "pdf-form-filler",
     language: "ar",
   },
