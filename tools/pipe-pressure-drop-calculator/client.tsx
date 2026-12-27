@@ -85,6 +85,13 @@ export default function PipePressureDropCalculator({
         { key: "factor", value: number(result.factor) }
       )
     }
+    const re = number(result.re)
+    const prefix =
+      result.regime === "laminar" && re === format(2300)
+        ? "<"
+        : result.regime === "turbulent" && re === format(4000)
+          ? ">"
+          : ""
     results.push(
       {
         key: "velocity",
@@ -93,7 +100,7 @@ export default function PipePressureDropCalculator({
           " · " +
           number(result.velocity / 0.3048, "ft/s"),
       },
-      { key: "re", value: number(result.re) }
+      { key: "re", value: prefix + re }
     )
   }
   const note = result?.regime === "transition" ? m.warning : m.note
@@ -113,7 +120,8 @@ export default function PipePressureDropCalculator({
   function field(k: Field) {
     const error = errors[k]
     const key = id + k
-    const selectable = k !== "density"
+    const choices = Object.keys(units[k])
+    const selectable = choices.length > 1
     return (
       <div className="grid min-w-0 gap-1.5">
         <label htmlFor={key} className="text-sm font-medium">
@@ -159,7 +167,7 @@ export default function PipePressureDropCalculator({
                 setSelected({ ...selected, [k]: e.target.value })
               }
             >
-              {Object.keys(units[k]).map((u) => (
+              {choices.map((u) => (
                 <option key={u}>{u}</option>
               ))}
             </select>

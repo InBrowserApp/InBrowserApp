@@ -1,9 +1,12 @@
 import { render, screen, fireEvent, cleanup } from "@testing-library/react"
-import { afterEach, test, expect } from "vitest"
+import { afterEach, test, expect, vi } from "vitest"
 import { calculate, defaults } from "./core/loss"
 import Client from "./client"
 import m from "./messages/en.json"
-afterEach(cleanup)
+afterEach(() => {
+  cleanup()
+  vi.unstubAllGlobals()
+})
 const example = {
   flow: "60",
   diameter: "25",
@@ -56,6 +59,10 @@ test("withholds transition results and restores the water properties and example
   const change = (label: string, value: string) =>
     fireEvent.change(screen.getByLabelText(label), { target: { value } })
   expect(screen.getByText(/17.4327 kPa/)).toBeTruthy()
+  change(m.flow, "2.719938")
+  expect(screen.getByText("<2300")).toBeTruthy()
+  change(m.flow, "4.73033")
+  expect(screen.getByText(">4000")).toBeTruthy()
   change(m.flow, "4")
   expect(screen.getByText(m.warning)).toBeTruthy()
   expect(screen.queryByText(/kPa/)).toBeNull()
@@ -72,8 +79,20 @@ test("withholds transition results and restores the water properties and example
   change(m.flow, "0.000001")
   expect(screen.getByText(m.laminar)).toBeTruthy()
 })
-test("supports Arabic input and clipboard formatting", () => {
+test("supports Arabic input and clipboard formatting", async () => {
+  const writeText = vi
+    .fn<(text: string) => Promise<void>>()
+    .mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
   render(<Client lang="ar" messages={m} />)
   fireEvent.change(screen.getByLabelText(m.flow), { target: { value: "٦٠.٥" } })
   expect(screen.getByText(m.turbulent)).toBeTruthy()
+  fireEvent.click(screen.getByText(m.copy))
+  await screen.findByText(m.copied)
+  expect(writeText.mock.calls[0]![0]).toContain("\u2066٦٠.٥ L/min\u2069")
+  fireEvent.change(screen.getByLabelText(m.flow), { target: { value: "4" } })
+  fireEvent.click(screen.getByText(m.copy))
+  await screen.findByText(m.copied)
+  expect(writeText.mock.calls[1]![0]).toContain(m.warning)
+  expect(writeText.mock.calls[1]![0]).not.toContain("kPa")
 })
