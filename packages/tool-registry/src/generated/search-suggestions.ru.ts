@@ -1868,6 +1868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "doppler-effect-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор DOTS",
+    slug: "dots-calculator",
+  },
+  {
     category: "network",
     name: "Калькулятор времени скачивания файла",
     slug: "download-time-calculator",

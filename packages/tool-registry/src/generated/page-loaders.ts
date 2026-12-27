@@ -496,6 +496,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "domain-extractor": () => import("@tool/domain-extractor/page"),
   "doppler-effect-calculator": () =>
     import("@tool/doppler-effect-calculator/page"),
+  "dots-calculator": () => import("@tool/dots-calculator/page"),
   "download-time-calculator": () =>
     import("@tool/download-time-calculator/page"),
   "drip-irrigation-calculator": () =>

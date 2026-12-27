@@ -50287,6 +50287,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "dots-calculator",
+    category: "math",
+    secondaryCategories: ["games"],
+    icon: "dumbbell",
+    tags: [
+      "DOTS calculator",
+      "powerlifting score",
+      "DOTS points",
+      "powerlifting total",
+      "squat",
+      "bench press",
+      "deadlift",
+      "dynamic objective team scoring",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة DOTS",
+        description:
+          "احسب نقاط DOTS لرفع الأثقال من وزن الجسم والمجموع أو الرفعات الثلاث، واعرف المجموع المطلوب لهدفك بالكيلوغرام أو الرطل.",
+      },
+      de: {
+        name: "DOTS-Rechner",
+        description:
+          "Berechne deinen DOTS-Wert im Kraftdreikampf aus Körpergewicht und Total oder drei Versuchen. Ermittle das Total für einen Zielwert in Kilogramm oder Pfund.",
+      },
+      en: {
+        name: "DOTS Calculator",
+        description:
+          "Calculate your powerlifting DOTS score from bodyweight and a total or three lifts. Find the total needed for a target score in kilograms or pounds.",
+      },
+      es: {
+        name: "Calculadora DOTS",
+        description:
+          "Calcula tu puntuación DOTS de powerlifting a partir del peso corporal y un total o tres levantamientos. Encuentra el total necesario para una meta en kilogramos o libras.",
+      },
+      fr: {
+        name: "Calculateur DOTS",
+        description:
+          "Calculez votre score DOTS de force athlétique à partir du poids de corps et d’un total ou de trois mouvements. Trouvez le total nécessaire pour un score cible en kilogrammes ou en livres.",
+      },
+      he: {
+        name: "מחשבון DOTS",
+        description:
+          "חשבו ניקוד DOTS להרמת כוח לפי משקל גוף וסך כולל או שלוש הרמות, ומצאו סך נדרש ליעד בקילוגרמים או בפאונדים.",
+      },
+      hi: {
+        name: "DOTS कैलकुलेटर",
+        description:
+          "शरीर के वजन और कुल या तीन लिफ्ट से पावरलिफ्टिंग DOTS स्कोर निकालें और लक्ष्य के लिए आवश्यक कुल वजन देखें।",
+      },
+      id: {
+        name: "Kalkulator DOTS",
+        description:
+          "Hitung skor DOTS angkat beban dari berat badan dan total atau tiga angkatan, lalu cari total untuk target dalam kilogram atau pon.",
+      },
+      it: {
+        name: "Calcolatore DOTS",
+        description:
+          "Calcola il punteggio DOTS nel powerlifting da peso corporeo e totale o tre alzate. Trova il totale necessario per un obiettivo in chilogrammi o libbre.",
+      },
+      ja: {
+        name: "DOTS計算ツール",
+        description:
+          "体重とトータル記録または3種目の記録からパワーリフティングのDOTSスコアを計算します。目標スコアに必要なトータルをkgまたはポンドで求めます。",
+      },
+      ko: {
+        name: "DOTS 계산기",
+        description:
+          "체중과 합계 또는 세 종목 기록으로 파워리프팅 DOTS 점수를 계산합니다. 목표 점수에 필요한 합계를 킬로그램이나 파운드로 구하세요.",
+      },
+      ms: {
+        name: "Kalkulator DOTS",
+        description:
+          "Kira skor DOTS angkat kuasa daripada berat badan dan jumlah atau tiga angkatan, serta cari jumlah untuk sasaran dalam kilogram atau paun.",
+      },
+      nl: {
+        name: "DOTS-calculator",
+        description:
+          "Bereken je DOTS-score voor powerlifting uit lichaamsgewicht en totaal of drie lifts. Bepaal het totaal voor een doelscore in kilogram of pond.",
+      },
+      no: {
+        name: "DOTS-kalkulator",
+        description:
+          "Beregn DOTS-poeng i styrkeløft fra kroppsvekt og total eller tre løft. Finn totalen som trengs for et mål i kilo eller pund.",
+      },
+      pl: {
+        name: "Kalkulator DOTS",
+        description:
+          "Oblicz wynik DOTS w trójboju siłowym na podstawie masy ciała i sumy lub trzech bojów. Sprawdź sumę potrzebną do docelowego wyniku w kilogramach lub funtach.",
+      },
+      pt: {
+        name: "Calculadora DOTS",
+        description:
+          "Calcule sua pontuação DOTS no powerlifting pelo peso corporal e total ou três levantamentos. Encontre o total necessário para uma meta em quilogramas ou libras.",
+      },
+      ru: {
+        name: "Калькулятор DOTS",
+        description:
+          "Рассчитайте результат DOTS в пауэрлифтинге по весу тела и сумме или трём упражнениям. Узнайте сумму для целевого результата в килограммах или фунтах.",
+      },
+      sv: {
+        name: "DOTS-kalkylator",
+        description:
+          "Beräkna din DOTS-poäng i styrkelyft från kroppsvikt och total eller tre lyft. Hitta totalen som krävs för ett mål i kilogram eller pund.",
+      },
+      th: {
+        name: "เครื่องคำนวณ DOTS",
+        description:
+          "คำนวณคะแนน DOTS ยกกำลังจากน้ำหนักตัวและยอดรวมหรือท่าทั้งสาม พร้อมหายอดรวมสำหรับคะแนนเป้าหมาย",
+      },
+      tr: {
+        name: "DOTS Hesaplayıcı",
+        description:
+          "Vücut ağırlığı ve toplam veya üç kaldırıştan powerlifting DOTS puanını hesaplayın. Hedef puan için gereken toplamı kilogram veya libre olarak bulun.",
+      },
+      vi: {
+        name: "Công cụ tính DOTS",
+        description:
+          "Tính điểm DOTS powerlifting từ cân nặng và tổng hoặc ba động tác, đồng thời tìm tổng cần thiết cho điểm mục tiêu.",
+      },
+      "zh-CN": {
+        name: "DOTS 计算器",
+        description:
+          "根据体重和总成绩或三项成绩计算力量举 DOTS 分数，并以千克或磅计算达到目标分数所需的总成绩。",
+      },
+      "zh-TW": {
+        name: "DOTS 計算機",
+        description:
+          "根據體重和總成績或三項成績計算健力 DOTS 分數，並以公斤或磅計算達到目標分數所需的總成績。",
+      },
+    },
+    relatedTools: [
+      "one-rep-max-calculator",
+      "barbell-plate-calculator",
+      "unit-converter",
+      "interval-timer",
+    ],
+  },
+  {
     slug: "download-time-calculator",
     category: "network",
     secondaryCategories: ["time"],
@@ -245208,6 +245347,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "wavelength-calculator",
       "note-frequency-calculator",
       "speed-distance-time-calculator",
+    ],
+  },
+  "dots-calculator": {
+    slug: "dots-calculator",
+    category: "math",
+    secondaryCategories: ["games"],
+    icon: "dumbbell",
+    tags: [
+      "DOTS calculator",
+      "powerlifting score",
+      "DOTS points",
+      "powerlifting total",
+      "squat",
+      "bench press",
+      "deadlift",
+      "dynamic objective team scoring",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة DOTS",
+        description:
+          "احسب نقاط DOTS لرفع الأثقال من وزن الجسم والمجموع أو الرفعات الثلاث، واعرف المجموع المطلوب لهدفك بالكيلوغرام أو الرطل.",
+      },
+      de: {
+        name: "DOTS-Rechner",
+        description:
+          "Berechne deinen DOTS-Wert im Kraftdreikampf aus Körpergewicht und Total oder drei Versuchen. Ermittle das Total für einen Zielwert in Kilogramm oder Pfund.",
+      },
+      en: {
+        name: "DOTS Calculator",
+        description:
+          "Calculate your powerlifting DOTS score from bodyweight and a total or three lifts. Find the total needed for a target score in kilograms or pounds.",
+      },
+      es: {
+        name: "Calculadora DOTS",
+        description:
+          "Calcula tu puntuación DOTS de powerlifting a partir del peso corporal y un total o tres levantamientos. Encuentra el total necesario para una meta en kilogramos o libras.",
+      },
+      fr: {
+        name: "Calculateur DOTS",
+        description:
+          "Calculez votre score DOTS de force athlétique à partir du poids de corps et d’un total ou de trois mouvements. Trouvez le total nécessaire pour un score cible en kilogrammes ou en livres.",
+      },
+      he: {
+        name: "מחשבון DOTS",
+        description:
+          "חשבו ניקוד DOTS להרמת כוח לפי משקל גוף וסך כולל או שלוש הרמות, ומצאו סך נדרש ליעד בקילוגרמים או בפאונדים.",
+      },
+      hi: {
+        name: "DOTS कैलकुलेटर",
+        description:
+          "शरीर के वजन और कुल या तीन लिफ्ट से पावरलिफ्टिंग DOTS स्कोर निकालें और लक्ष्य के लिए आवश्यक कुल वजन देखें।",
+      },
+      id: {
+        name: "Kalkulator DOTS",
+        description:
+          "Hitung skor DOTS angkat beban dari berat badan dan total atau tiga angkatan, lalu cari total untuk target dalam kilogram atau pon.",
+      },
+      it: {
+        name: "Calcolatore DOTS",
+        description:
+          "Calcola il punteggio DOTS nel powerlifting da peso corporeo e totale o tre alzate. Trova il totale necessario per un obiettivo in chilogrammi o libbre.",
+      },
+      ja: {
+        name: "DOTS計算ツール",
+        description:
+          "体重とトータル記録または3種目の記録からパワーリフティングのDOTSスコアを計算します。目標スコアに必要なトータルをkgまたはポンドで求めます。",
+      },
+      ko: {
+        name: "DOTS 계산기",
+        description:
+          "체중과 합계 또는 세 종목 기록으로 파워리프팅 DOTS 점수를 계산합니다. 목표 점수에 필요한 합계를 킬로그램이나 파운드로 구하세요.",
+      },
+      ms: {
+        name: "Kalkulator DOTS",
+        description:
+          "Kira skor DOTS angkat kuasa daripada berat badan dan jumlah atau tiga angkatan, serta cari jumlah untuk sasaran dalam kilogram atau paun.",
+      },
+      nl: {
+        name: "DOTS-calculator",
+        description:
+          "Bereken je DOTS-score voor powerlifting uit lichaamsgewicht en totaal of drie lifts. Bepaal het totaal voor een doelscore in kilogram of pond.",
+      },
+      no: {
+        name: "DOTS-kalkulator",
+        description:
+          "Beregn DOTS-poeng i styrkeløft fra kroppsvekt og total eller tre løft. Finn totalen som trengs for et mål i kilo eller pund.",
+      },
+      pl: {
+        name: "Kalkulator DOTS",
+        description:
+          "Oblicz wynik DOTS w trójboju siłowym na podstawie masy ciała i sumy lub trzech bojów. Sprawdź sumę potrzebną do docelowego wyniku w kilogramach lub funtach.",
+      },
+      pt: {
+        name: "Calculadora DOTS",
+        description:
+          "Calcule sua pontuação DOTS no powerlifting pelo peso corporal e total ou três levantamentos. Encontre o total necessário para uma meta em quilogramas ou libras.",
+      },
+      ru: {
+        name: "Калькулятор DOTS",
+        description:
+          "Рассчитайте результат DOTS в пауэрлифтинге по весу тела и сумме или трём упражнениям. Узнайте сумму для целевого результата в килограммах или фунтах.",
+      },
+      sv: {
+        name: "DOTS-kalkylator",
+        description:
+          "Beräkna din DOTS-poäng i styrkelyft från kroppsvikt och total eller tre lyft. Hitta totalen som krävs för ett mål i kilogram eller pund.",
+      },
+      th: {
+        name: "เครื่องคำนวณ DOTS",
+        description:
+          "คำนวณคะแนน DOTS ยกกำลังจากน้ำหนักตัวและยอดรวมหรือท่าทั้งสาม พร้อมหายอดรวมสำหรับคะแนนเป้าหมาย",
+      },
+      tr: {
+        name: "DOTS Hesaplayıcı",
+        description:
+          "Vücut ağırlığı ve toplam veya üç kaldırıştan powerlifting DOTS puanını hesaplayın. Hedef puan için gereken toplamı kilogram veya libre olarak bulun.",
+      },
+      vi: {
+        name: "Công cụ tính DOTS",
+        description:
+          "Tính điểm DOTS powerlifting từ cân nặng và tổng hoặc ba động tác, đồng thời tìm tổng cần thiết cho điểm mục tiêu.",
+      },
+      "zh-CN": {
+        name: "DOTS 计算器",
+        description:
+          "根据体重和总成绩或三项成绩计算力量举 DOTS 分数，并以千克或磅计算达到目标分数所需的总成绩。",
+      },
+      "zh-TW": {
+        name: "DOTS 計算機",
+        description:
+          "根據體重和總成績或三項成績計算健力 DOTS 分數，並以公斤或磅計算達到目標分數所需的總成績。",
+      },
+    },
+    relatedTools: [
+      "one-rep-max-calculator",
+      "barbell-plate-calculator",
+      "unit-converter",
+      "interval-timer",
     ],
   },
   "download-time-calculator": {
