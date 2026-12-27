@@ -105,6 +105,7 @@ export {
   Divide,
   Download,
   DoorStairwell,
+  Drill,
   Drum,
   Ear,
   Eraser,

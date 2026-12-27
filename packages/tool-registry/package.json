@@ -415,6 +415,7 @@
     "@tool/dots-calculator": "workspace:*",
     "@tool/doubles-rotation-generator": "workspace:*",
     "@tool/download-time-calculator": "workspace:*",
+    "@tool/drill-bit-size-converter": "workspace:*",
     "@tool/drip-irrigation-calculator": "workspace:*",
     "@tool/drum-machine": "workspace:*",
     "@tool/drywall-calculator": "workspace:*",

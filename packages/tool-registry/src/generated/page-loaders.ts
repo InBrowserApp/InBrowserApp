@@ -554,6 +554,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/doubles-rotation-generator/page"),
   "download-time-calculator": () =>
     import("@tool/download-time-calculator/page"),
+  "drill-bit-size-converter": () =>
+    import("@tool/drill-bit-size-converter/page"),
   "drip-irrigation-calculator": () =>
     import("@tool/drip-irrigation-calculator/page"),
   "drum-machine": () => import("@tool/drum-machine/page"),

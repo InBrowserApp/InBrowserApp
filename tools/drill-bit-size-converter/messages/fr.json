@@ -1,0 +1,20 @@
+{
+  "input": "Taille ou diamètre du foret",
+  "hint": "Les nombres sans unité sont en millimètres. Utilisez in pour les pouces décimaux. Les fractions sont en pouces.",
+  "examples": "Exemples",
+  "clear": "Effacer",
+  "error": "Saisissez un diamètre supérieur à 0 et jusqu’à 25,4 mm (1 in), un numéro de #80 à #1 ou une lettre de A à Z. Utilisez au plus six décimales.",
+  "empty": "Saisissez une taille ou choisissez un exemple.",
+  "diameter": "Diamètre nominal",
+  "matches": "Forets proches",
+  "metric": "Métrique",
+  "fraction": "Fractions de pouce",
+  "number": "Forets numérotés",
+  "letter": "Forets désignés par une lettre",
+  "nearest": "Plus proche",
+  "exact": "Exact",
+  "note": "Les écarts sont exprimés en millimètres. Un signe plus indique un diamètre supérieur, un signe moins un diamètre inférieur. Vérifiez la tolérance avant de remplacer un foret.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

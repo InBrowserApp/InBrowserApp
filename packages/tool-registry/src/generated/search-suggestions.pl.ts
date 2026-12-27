@@ -2043,6 +2043,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Konwerter rozmiarów wierteł",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "Kalkulator nawadniania kroplowego",
     slug: "drip-irrigation-calculator",

@@ -2043,6 +2043,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Conversor de tamanhos de brocas",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "Calculadora de irrigação por gotejamento",
     slug: "drip-irrigation-calculator",

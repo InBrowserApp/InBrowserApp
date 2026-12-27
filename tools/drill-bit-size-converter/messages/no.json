@@ -1,0 +1,20 @@
+{
+  "input": "Borstørrelse eller diameter",
+  "hint": "Tall uten enhet er millimeter. Bruk in for desimaltommer. Brøker er i tommer.",
+  "examples": "Eksempler",
+  "clear": "Tøm",
+  "error": "Angi en diameter over 0 og opptil 25,4 mm (1 in), et nummer fra #80 til #1 eller en bokstav A–Z. Bruk opptil seks desimaler.",
+  "empty": "Angi en størrelse eller velg et eksempel.",
+  "diameter": "Nominell diameter",
+  "matches": "Nærliggende bor",
+  "metric": "Metrisk",
+  "fraction": "Tommer som brøk",
+  "number": "Nummerbor",
+  "letter": "Bokstavbor",
+  "nearest": "Nærmest",
+  "exact": "Nøyaktig",
+  "note": "Forskjellene er i millimeter. Pluss betyr større og minus betyr mindre. Kontroller toleransen før du bytter bor.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

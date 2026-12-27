@@ -2043,6 +2043,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "محول مقاسات لقم الثقب",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "حاسبة الري بالتنقيط",
     slug: "drip-irrigation-calculator",

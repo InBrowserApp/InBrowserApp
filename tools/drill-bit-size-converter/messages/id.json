@@ -1,0 +1,20 @@
+{
+  "input": "Ukuran atau diameter mata bor",
+  "hint": "Angka tanpa satuan berarti milimeter. Gunakan in untuk inci desimal. Pecahan dinyatakan dalam inci.",
+  "examples": "Contoh",
+  "clear": "Hapus",
+  "error": "Masukkan diameter lebih dari 0 hingga 25,4 mm (1 in), nomor #80 hingga #1, atau huruf A–Z. Gunakan maksimal enam angka desimal.",
+  "empty": "Masukkan ukuran atau pilih contoh.",
+  "diameter": "Diameter nominal",
+  "matches": "Mata bor terdekat",
+  "metric": "Metrik",
+  "fraction": "Inci pecahan",
+  "number": "Bor nomor",
+  "letter": "Bor huruf",
+  "nearest": "Terdekat",
+  "exact": "Tepat",
+  "note": "Selisih dalam milimeter. Tanda tambah berarti lebih besar, tanda minus berarti lebih kecil. Periksa toleransi sebelum mengganti mata bor.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

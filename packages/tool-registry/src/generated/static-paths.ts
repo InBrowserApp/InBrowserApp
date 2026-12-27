@@ -37538,6 +37538,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "drill-bit-size-converter",
+    language: "ar",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "de",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "en",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "es",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "fr",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "he",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "hi",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "id",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "it",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "ja",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "ko",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "ms",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "nl",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "no",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "pl",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "pt",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "ru",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "sv",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "th",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "tr",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "vi",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "drip-irrigation-calculator",
     language: "ar",
   },

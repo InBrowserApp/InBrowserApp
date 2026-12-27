@@ -1,0 +1,20 @@
+{
+  "input": "Rozmiar wiertła lub średnica",
+  "hint": "Liczby bez jednostki oznaczają milimetry. Dla cali dziesiętnych użyj in. Ułamki oznaczają cale.",
+  "examples": "Przykłady",
+  "clear": "Wyczyść",
+  "error": "Podaj średnicę większą od 0 i nie większą niż 25,4 mm (1 in), numer od #80 do #1 lub literę A–Z. Użyj najwyżej sześciu miejsc po przecinku.",
+  "empty": "Podaj rozmiar lub wybierz przykład.",
+  "diameter": "Średnica nominalna",
+  "matches": "Zbliżone wiertła",
+  "metric": "Metryczne",
+  "fraction": "Cale ułamkowe",
+  "number": "Wiertła numerowane",
+  "letter": "Wiertła literowe",
+  "nearest": "Najbliższy",
+  "exact": "Dokładny",
+  "note": "Różnice podano w milimetrach. Plus oznacza większą średnicę, minus mniejszą. Przed zamianą sprawdź tolerancję.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

@@ -1,0 +1,20 @@
+{
+  "input": "Saiz atau diameter mata gerudi",
+  "hint": "Nombor tanpa unit bermaksud milimeter. Gunakan in untuk inci perpuluhan. Pecahan dalam inci.",
+  "examples": "Contoh",
+  "clear": "Kosongkan",
+  "error": "Masukkan diameter melebihi 0 hingga 25.4 mm (1 in), nombor #80 hingga #1 atau huruf A–Z. Gunakan sehingga enam tempat perpuluhan.",
+  "empty": "Masukkan saiz atau pilih contoh.",
+  "diameter": "Diameter nominal",
+  "matches": "Mata gerudi terdekat",
+  "metric": "Metrik",
+  "fraction": "Inci pecahan",
+  "number": "Gerudi nombor",
+  "letter": "Gerudi huruf",
+  "nearest": "Terdekat",
+  "exact": "Tepat",
+  "note": "Perbezaan dalam milimeter. Tanda tambah bermaksud lebih besar, tanda tolak lebih kecil. Semak toleransi sebelum menggantikan mata gerudi.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,20 @@
+{
+  "input": "Matkap ucu ölçüsü veya çapı",
+  "hint": "Birimsiz sayılar milimetredir. Ondalık inç için in kullanın. Kesirler inçtir.",
+  "examples": "Örnekler",
+  "clear": "Temizle",
+  "error": "0’dan büyük ve en fazla 25,4 mm (1 in) çap, #80 ile #1 arasında bir numara veya A–Z arası bir harf girin. En fazla altı ondalık basamak kullanın.",
+  "empty": "Bir ölçü girin veya örnek seçin.",
+  "diameter": "Anma çapı",
+  "matches": "Yakın matkap uçları",
+  "metric": "Metrik",
+  "fraction": "Kesirli inç",
+  "number": "Numaralı matkaplar",
+  "letter": "Harfli matkaplar",
+  "nearest": "En yakın",
+  "exact": "Tam eşleşme",
+  "note": "Farklar milimetre cinsindendir. Artı daha büyük, eksi daha küçük demektir. Ucu değiştirmeden önce toleransı kontrol edin.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

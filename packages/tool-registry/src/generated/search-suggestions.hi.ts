@@ -2043,6 +2043,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "ड्रिल बिट आकार परिवर्तक",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "ड्रिप सिंचाई कैलकुलेटर",
     slug: "drip-irrigation-calculator",

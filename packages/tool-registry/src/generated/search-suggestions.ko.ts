@@ -2043,6 +2043,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "드릴 비트 크기 변환기",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "점적 관수 계산기",
     slug: "drip-irrigation-calculator",
