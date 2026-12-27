@@ -5863,6 +5863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "math",
+    name: "相對風險與勝算比計算器",
+    slug: "relative-risk-calculator",
+  },
+  {
     category: "3d-cad",
     name: "3D 列印線材餘量計算機",
     slug: "remaining-filament-calculator",

@@ -5863,6 +5863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "math",
+    name: "حاسبة الخطر النسبي ونسبة الأرجحية",
+    slug: "relative-risk-calculator",
+  },
+  {
     category: "3d-cad",
     name: "حاسبة خيط الطباعة المتبقي",
     slug: "remaining-filament-calculator",

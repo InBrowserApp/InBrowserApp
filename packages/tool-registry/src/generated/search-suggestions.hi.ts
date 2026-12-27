@@ -5863,6 +5863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "math",
+    name: "सापेक्ष जोखिम और ऑड्स अनुपात कैलकुलेटर",
+    slug: "relative-risk-calculator",
+  },
+  {
     category: "3d-cad",
     name: "बचे हुए फ़िलामेंट का कैलकुलेटर",
     slug: "remaining-filament-calculator",

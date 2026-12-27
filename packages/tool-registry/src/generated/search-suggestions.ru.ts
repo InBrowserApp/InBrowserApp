@@ -5863,6 +5863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "math",
+    name: "Калькулятор относительного риска и отношения шансов",
+    slug: "relative-risk-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Калькулятор остатка филамента",
     slug: "remaining-filament-calculator",

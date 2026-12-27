@@ -5863,6 +5863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "math",
+    name: "Máy tính nguy cơ tương đối và tỷ số odds",
+    slug: "relative-risk-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Công cụ tính lượng sợi in 3D còn lại",
     slug: "remaining-filament-calculator",

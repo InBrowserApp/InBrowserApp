@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator ryzyka względnego i ilorazu szans",
+  "description": "Wprowadź tabelę 2×2, aby obliczyć ryzyko względne (RR), iloraz szans (OR), przybliżone 95% przedziały ufności, częstości zdarzeń i różnicę ryzyka między grupami."
+}

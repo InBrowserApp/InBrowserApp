@@ -1,0 +1,4 @@
+{
+  "name": "Rechner für relatives Risiko und Odds Ratio",
+  "description": "Geben Sie eine 2×2-Tabelle ein, um relatives Risiko (RR), Odds Ratio (OR), näherungsweise 95%-Konfidenzintervalle, Ereignisraten und die Risikodifferenz zweier Gruppen zu berechnen."
+}

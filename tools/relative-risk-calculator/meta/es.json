@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de riesgo relativo y odds ratio",
+  "description": "Introduce una tabla 2×2 para calcular el riesgo relativo (RR), la odds ratio (OR), los intervalos de confianza aproximados del 95 %, las tasas de eventos y la diferencia de riesgo entre dos grupos."
+}

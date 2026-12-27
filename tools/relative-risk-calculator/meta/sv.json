@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för relativ risk och oddskvot",
+  "description": "Ange en 2×2-tabell för att beräkna relativ risk (RR), oddskvot (OR), ungefärliga 95-procentiga konfidensintervall, händelseandelar och riskskillnaden mellan två grupper."
+}

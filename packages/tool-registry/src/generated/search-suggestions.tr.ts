@@ -5863,6 +5863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "math",
+    name: "Göreli Risk ve Odds Oranı Hesaplayıcı",
+    slug: "relative-risk-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Kalan Filament Hesaplayıcı",
     slug: "remaining-filament-calculator",

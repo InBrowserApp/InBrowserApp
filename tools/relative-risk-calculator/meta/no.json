@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for relativ risiko og oddsratio",
+  "description": "Skriv inn en 2×2-tabell for å beregne relativ risiko (RR), oddsratio (OR), omtrentlige 95 % konfidensintervaller, hendelsesandeler og risikoforskjellen mellom to grupper."
+}

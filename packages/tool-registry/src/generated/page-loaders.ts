@@ -1517,6 +1517,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "refinance-calculator": () => import("@tool/refinance-calculator/page"),
   "refresh-rate-test": () => import("@tool/refresh-rate-test/page"),
   "regex-tester-replacer": () => import("@tool/regex-tester-replacer/page"),
+  "relative-risk-calculator": () =>
+    import("@tool/relative-risk-calculator/page"),
   "remaining-filament-calculator": () =>
     import("@tool/remaining-filament-calculator/page"),
   "remove-accents": () => import("@tool/remove-accents/page"),
