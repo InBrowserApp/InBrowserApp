@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Wybierz historię oglądania",
+  "changeFile": "Zmień plik",
+  "dropHint": "Upuść tutaj historię oglądania YouTube w HTML lub JSON",
+  "privacy": "Historia pozostaje w przeglądarce. Filmy ani miniatury nie są ładowane.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "download": "Pobierz CSV",
+  "busy": "Odczytywanie historii oglądania…",
+  "error": "Nie udało się odczytać pliku. Wybierz rozpakowany plik HTML lub JSON w UTF-8.",
+  "large": "Wybierz plik do 64 MiB z maksymalnie 250 000 wpisów.",
+  "empty": "Nie znaleziono linków do filmów. Wybierz historię oglądania YouTube z Google Takeout.",
+  "total": "Wiersze",
+  "skipped": "Pominięte",
+  "preview": "Podgląd do 10 wierszy. Wpisy bez rozpoznanego linku do filmu są pomijane.",
+  "time": "Data i czas oglądania",
+  "title": "Film lub aktywność",
+  "channel": "Kanał",
+  "sampleOne": "Spacer po mieście",
+  "sampleTwo": "Jak narysować panoramę miasta"
+}

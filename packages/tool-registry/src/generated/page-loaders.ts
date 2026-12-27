@@ -2064,6 +2064,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "yaml-to-json-converter": () => import("@tool/yaml-to-json-converter/page"),
   "yaml-to-toml-converter": () => import("@tool/yaml-to-toml-converter/page"),
   "yarn-calculator": () => import("@tool/yarn-calculator/page"),
+  "youtube-watch-history-to-csv": () =>
+    import("@tool/youtube-watch-history-to-csv/page"),
   "z-score-calculator": () => import("@tool/z-score-calculator/page"),
   "zip-creator": () => import("@tool/zip-creator/page"),
   "zip-file-recovery": () => import("@tool/zip-file-recovery/page"),

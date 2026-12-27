@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choisir l’historique",
+  "changeFile": "Changer de fichier",
+  "dropHint": "Déposez ici l’historique YouTube en HTML ou JSON",
+  "privacy": "Votre historique reste dans ce navigateur. Aucune vidéo ni miniature n’est chargée.",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "download": "Télécharger le CSV",
+  "busy": "Lecture de l’historique…",
+  "error": "Impossible de lire ce fichier. Choisissez le fichier HTML ou JSON extrait en UTF-8.",
+  "large": "Choisissez un fichier de 64 Mio et 250 000 entrées maximum.",
+  "empty": "Aucun lien vidéo trouvé. Choisissez l’historique YouTube de Google Takeout.",
+  "total": "Lignes",
+  "skipped": "Ignorées",
+  "preview": "Aperçu de 10 lignes maximum. Les entrées sans lien vidéo reconnu sont ignorées.",
+  "time": "Date et heure de visionnage",
+  "title": "Vidéo ou activité",
+  "channel": "Chaîne",
+  "sampleOne": "Une promenade en ville",
+  "sampleTwo": "Comment dessiner une skyline"
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choose watch history",
+  "changeFile": "Change file",
+  "dropHint": "Drop your YouTube watch history HTML or JSON here",
+  "privacy": "Your history stays in this browser. No videos or thumbnails are loaded.",
+  "example": "Try an example",
+  "clear": "Clear",
+  "download": "Download CSV",
+  "busy": "Reading watch history…",
+  "error": "Could not read this file. Choose the extracted UTF-8 HTML or JSON file.",
+  "large": "Choose a file up to 64 MiB with at most 250,000 entries.",
+  "empty": "No video links found. Choose YouTube watch history from Google Takeout.",
+  "total": "Rows",
+  "skipped": "Skipped",
+  "preview": "Preview of up to 10 rows. Entries without a recognized video link are skipped.",
+  "time": "Watch date and time",
+  "title": "Video or activity",
+  "channel": "Channel",
+  "sampleOne": "A walk through the city",
+  "sampleTwo": "How to draw a skyline"
+}

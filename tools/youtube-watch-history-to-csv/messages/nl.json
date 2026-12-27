@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Kijkgeschiedenis kiezen",
+  "changeFile": "Bestand wijzigen",
+  "dropHint": "Zet hier je YouTube-kijkgeschiedenis als HTML of JSON neer",
+  "privacy": "Je geschiedenis blijft in deze browser. Er worden geen video’s of thumbnails geladen.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "download": "CSV downloaden",
+  "busy": "Kijkgeschiedenis lezen…",
+  "error": "Bestand kon niet worden gelezen. Kies het uitgepakte UTF-8 HTML- of JSON-bestand.",
+  "large": "Kies een bestand van maximaal 64 MiB met hoogstens 250.000 vermeldingen.",
+  "empty": "Geen videolinks gevonden. Kies YouTube-kijkgeschiedenis uit Google Takeout.",
+  "total": "Rijen",
+  "skipped": "Overgeslagen",
+  "preview": "Voorbeeld van maximaal 10 rijen. Vermeldingen zonder herkende videolink worden overgeslagen.",
+  "time": "Kijkdatum en -tijd",
+  "title": "Video of activiteit",
+  "channel": "Kanaal",
+  "sampleOne": "Een wandeling door de stad",
+  "sampleTwo": "Zo teken je een skyline"
+}

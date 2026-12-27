@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Escolher histórico",
+  "changeFile": "Trocar arquivo",
+  "dropHint": "Solte aqui o histórico do YouTube em HTML ou JSON",
+  "privacy": "Seu histórico fica neste navegador. Nenhum vídeo ou miniatura é carregado.",
+  "example": "Testar um exemplo",
+  "clear": "Limpar",
+  "download": "Baixar CSV",
+  "busy": "Lendo histórico…",
+  "error": "Não foi possível ler o arquivo. Escolha o HTML ou JSON extraído em UTF-8.",
+  "large": "Escolha um arquivo de até 64 MiB e 250.000 entradas.",
+  "empty": "Nenhum link de vídeo encontrado. Escolha o histórico do YouTube do Google Takeout.",
+  "total": "Linhas",
+  "skipped": "Ignoradas",
+  "preview": "Prévia de até 10 linhas. Entradas sem link de vídeo reconhecido são ignoradas.",
+  "time": "Data e hora de exibição",
+  "title": "Vídeo ou atividade",
+  "channel": "Canal",
+  "sampleOne": "Um passeio pela cidade",
+  "sampleTwo": "Como desenhar uma paisagem urbana"
+}

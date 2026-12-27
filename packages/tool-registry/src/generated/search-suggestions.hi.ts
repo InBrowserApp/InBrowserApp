@@ -7958,6 +7958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "web",
+    name: "YouTube देखने का इतिहास CSV में बदलें",
+    slug: "youtube-watch-history-to-csv",
+  },
+  {
     category: "math",
     name: "Z-स्कोर कैलकुलेटर",
     slug: "z-score-calculator",

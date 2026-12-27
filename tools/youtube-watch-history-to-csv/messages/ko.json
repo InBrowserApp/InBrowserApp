@@ -1,0 +1,21 @@
+{
+  "chooseFile": "시청 기록 선택",
+  "changeFile": "파일 변경",
+  "dropHint": "YouTube 시청 기록 HTML 또는 JSON을 여기에 놓으세요",
+  "privacy": "기록은 이 브라우저에 남습니다. 동영상이나 미리보기 이미지는 불러오지 않습니다.",
+  "example": "예시 사용",
+  "clear": "지우기",
+  "download": "CSV 다운로드",
+  "busy": "시청 기록 읽는 중…",
+  "error": "파일을 읽을 수 없습니다. 압축을 푼 UTF-8 HTML 또는 JSON 파일을 선택하세요.",
+  "large": "최대 64 MiB, 250,000개 항목의 파일을 선택하세요.",
+  "empty": "동영상 링크가 없습니다. Google Takeout의 YouTube 시청 기록을 선택하세요.",
+  "total": "행 수",
+  "skipped": "건너뜀",
+  "preview": "최대 10행을 미리 봅니다. 인식 가능한 동영상 링크가 없는 항목은 건너뜁니다.",
+  "time": "시청 날짜 및 시간",
+  "title": "동영상 또는 활동",
+  "channel": "채널",
+  "sampleOne": "도시 산책",
+  "sampleTwo": "도시 풍경 그리기"
+}

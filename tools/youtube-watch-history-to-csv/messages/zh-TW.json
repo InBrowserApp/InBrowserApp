@@ -1,0 +1,21 @@
+{
+  "chooseFile": "選擇觀看記錄",
+  "changeFile": "更換檔案",
+  "dropHint": "將 YouTube 觀看記錄 HTML 或 JSON 拖放至此",
+  "privacy": "紀錄保留在此瀏覽器中，不會載入影片或縮圖。",
+  "example": "試用範例",
+  "clear": "清除",
+  "download": "下載 CSV",
+  "busy": "正在讀取觀看記錄…",
+  "error": "無法讀取此檔案，請選擇解壓縮後的 UTF-8 HTML 或 JSON 檔案。",
+  "large": "請選擇不超過 64 MiB、最多 250,000 筆紀錄的檔案。",
+  "empty": "找不到影片連結，請選擇 Google Takeout 匯出的 YouTube 觀看記錄。",
+  "total": "列數",
+  "skipped": "已略過",
+  "preview": "最多預覽 10 列。沒有可辨識影片連結的項目會被略過。",
+  "time": "觀看日期和時間",
+  "title": "影片或活動",
+  "channel": "頻道",
+  "sampleOne": "漫步城市",
+  "sampleTwo": "如何畫城市天際線"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "YouTube-seerlogg til CSV",
+  "description": "Konverter YouTube-seerlogg fra Google Takeout HTML eller JSON til CSV for Excel. Behold visningstider, videolenker og kanaler i nettleseren."
+}

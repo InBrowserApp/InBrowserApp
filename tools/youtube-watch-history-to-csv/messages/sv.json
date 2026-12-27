@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Välj visningshistorik",
+  "changeFile": "Byt fil",
+  "dropHint": "Släpp YouTube-visningshistoriken som HTML eller JSON här",
+  "privacy": "Historiken stannar i webbläsaren. Inga videor eller miniatyrer laddas.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "download": "Ladda ner CSV",
+  "busy": "Läser visningshistorik…",
+  "error": "Kunde inte läsa filen. Välj den uppackade UTF-8 HTML- eller JSON-filen.",
+  "large": "Välj en fil på högst 64 MiB med högst 250 000 poster.",
+  "empty": "Inga videolänkar hittades. Välj YouTube-visningshistorik från Google Takeout.",
+  "total": "Rader",
+  "skipped": "Överhoppade",
+  "preview": "Förhandsvisning av högst 10 rader. Poster utan igenkänd videolänk hoppas över.",
+  "time": "Visningsdatum och tid",
+  "title": "Video eller aktivitet",
+  "channel": "Kanal",
+  "sampleOne": "En promenad genom staden",
+  "sampleTwo": "Så ritar du en stadssiluett"
+}
