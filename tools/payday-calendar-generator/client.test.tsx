@@ -180,3 +180,18 @@ test("keeps month end separate from the first of two monthly paydays", () => {
   change(m.frequency, "twice")
   expect(screen.getByLabelText<HTMLSelectElement>(m.first).value).toBe("10")
 })
+
+test("distinguishes an incomplete native date from an untouched payday on blur", () => {
+  render(<Calculator lang="en" messages={m} />)
+  const date = screen.getByLabelText<HTMLInputElement>(m.anchor)
+  fireEvent.blur(date)
+  expect(screen.queryByRole("alert")).toBeNull()
+  Object.defineProperty(date, "validity", { value: { badInput: true } })
+  fireEvent.blur(date)
+  expect(screen.getByRole("alert").textContent).toBe(m.dateError)
+  expect(date.getAttribute("aria-invalid")).toBe("true")
+  expect(screen.queryByText(m.prompt)).toBeNull()
+  fireEvent.click(screen.getByText(m.example))
+  expect(screen.queryByRole("alert")).toBeNull()
+  expect(screen.getByRole("table")).toBeDefined()
+})

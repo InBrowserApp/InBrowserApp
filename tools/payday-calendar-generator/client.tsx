@@ -33,17 +33,25 @@ export default function PaydayCalendarGenerator({
 }) {
   const id = useId()
   const [input, setInput] = useState(initial)
+  const [badAnchor, setBadAnchor] = useState(false)
   const [ready, setReady] = useState(false)
   useEffect(() => {
     setInput(current())
     setReady(true)
   }, [])
   function update(fields: Partial<Schedule>) {
+    if (
+      fields.anchor !== undefined ||
+      fields.frequency === "monthly" ||
+      fields.frequency === "twice"
+    )
+      setBadAnchor(false)
     setInput({ ...input, ...fields })
   }
   const { frequency } = input
   const anchored = frequency === "weekly" || frequency === "biweekly"
   const { plan, errors } = calculate(input)
+  if (badAnchor) errors.anchor = "dateError"
   const number = new Intl.NumberFormat(lang, { useGrouping: false }).format
   function daySelect(k: "day" | "first" | "second") {
     const error = k === "second" && !!errors.second
@@ -155,6 +163,7 @@ export default function PaydayCalendarGenerator({
               value={input.anchor}
               aria-invalid={!!errors.anchor}
               aria-describedby={id + "anchorHint"}
+              onBlur={(e) => setBadAnchor(e.currentTarget.validity.badInput)}
               onChange={(e) => update({ anchor: e.currentTarget.value })}
             />
             <p
