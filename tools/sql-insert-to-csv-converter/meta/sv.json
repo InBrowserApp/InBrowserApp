@@ -1,0 +1,4 @@
+{
+  "name": "Omvandla SQL INSERT till CSV",
+  "description": "Omvandla SQL INSERT-satser till CSV utan att köra en databas. Klistra in flera rader eller öppna en SQL-fil och ladda ner CSV lokalt."
+}

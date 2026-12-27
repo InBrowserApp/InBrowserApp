@@ -1354,6 +1354,7 @@
     "@tool/spur-gear-calculator": "workspace:*",
     "@tool/sql-formatter-and-linter": "workspace:*",
     "@tool/sql-in-clause-generator": "workspace:*",
+    "@tool/sql-insert-to-csv-converter": "workspace:*",
     "@tool/sqlite-to-sql": "workspace:*",
     "@tool/sqlite-viewer": "workspace:*",
     "@tool/sri-hash-generator": "workspace:*",

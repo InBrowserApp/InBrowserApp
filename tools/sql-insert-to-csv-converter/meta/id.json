@@ -1,0 +1,4 @@
+{
+  "name": "Konverter SQL INSERT ke CSV",
+  "description": "Konversi pernyataan SQL INSERT ke CSV tanpa menjalankan basis data. Tempel beberapa baris atau buka file .sql, lihat pratinjau kolom, lalu unduh CSV langsung dari browser."
+}

@@ -175802,6 +175802,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "sql-insert-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["developer"],
+    icon: "database",
+    tags: [
+      "SQL to CSV",
+      "INSERT INTO",
+      "SQL INSERT to CSV",
+      "VALUES",
+      "SQL seed data",
+      "SQLite",
+      "PostgreSQL",
+      "spreadsheet",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل أوامر ⁦SQL INSERT⁩ إلى CSV",
+        description:
+          "حوّل أوامر ⁦SQL INSERT⁩ إلى CSV دون تشغيل قاعدة بيانات. الصق عدة صفوف أو افتح ملف ⁦.sql⁩، ثم عاين الأعمدة ونزّل ملف CSV مباشرة من متصفحك.",
+      },
+      de: {
+        name: "SQL INSERT in CSV umwandeln",
+        description:
+          "Wandle SQL-INSERT-Anweisungen in CSV um, ohne eine Datenbank auszuführen. Füge mehrere Zeilen ein oder öffne eine SQL-Datei und lade CSV lokal herunter.",
+      },
+      en: {
+        name: "SQL INSERT to CSV Converter",
+        description:
+          "Convert SQL INSERT statements to CSV without running a database. Paste multiple rows or open a .sql file, preview the columns and download CSV locally.",
+      },
+      es: {
+        name: "Convertidor de SQL INSERT a CSV",
+        description:
+          "Convierte sentencias SQL INSERT a CSV sin ejecutar una base de datos. Pega varias filas o abre un archivo SQL y descarga el CSV localmente.",
+      },
+      fr: {
+        name: "Convertisseur SQL INSERT en CSV",
+        description:
+          "Convertissez des instructions SQL INSERT en CSV sans exécuter de base de données. Collez plusieurs lignes ou ouvrez un fichier SQL et téléchargez le CSV localement.",
+      },
+      he: {
+        name: "המרת פקודות ⁦SQL INSERT⁩ ל־CSV",
+        description:
+          "המירו פקודות ⁦SQL INSERT⁩ ל־CSV בלי להפעיל מסד נתונים. הדביקו כמה שורות או פתחו קובץ ⁦.sql⁩, בדקו את העמודות והורידו את קובץ ה־CSV ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "SQL INSERT से CSV कन्वर्टर",
+        description:
+          "डेटाबेस चलाए बिना SQL INSERT स्टेटमेंट को CSV में बदलें। कई पंक्तियाँ चिपकाएँ या .sql फ़ाइल खोलें, कॉलम का प्रीव्यू देखें और ब्राउज़र से ही CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter SQL INSERT ke CSV",
+        description:
+          "Konversi pernyataan SQL INSERT ke CSV tanpa menjalankan basis data. Tempel beberapa baris atau buka file .sql, lihat pratinjau kolom, lalu unduh CSV langsung dari browser.",
+      },
+      it: {
+        name: "Convertitore SQL INSERT in CSV",
+        description:
+          "Converti istruzioni SQL INSERT in CSV senza eseguire un database. Incolla più righe o apri un file SQL e scarica il CSV localmente.",
+      },
+      ja: {
+        name: "SQL INSERTからCSVへの変換",
+        description:
+          "データベースを実行せずにSQL INSERT文をCSVに変換します。複数行を貼り付けるか.sqlファイルを開き、ローカルで列を確認してCSVをダウンロードできます。",
+      },
+      ko: {
+        name: "SQL INSERT CSV 변환기",
+        description:
+          "데이터베이스를 실행하지 않고 SQL INSERT 문을 CSV로 변환합니다. 여러 행을 붙여 넣거나 .sql 파일을 열고 로컬에서 열을 미리 본 뒤 CSV를 다운로드하세요。",
+      },
+      ms: {
+        name: "Penukar SQL INSERT kepada CSV",
+        description:
+          "Tukar pernyataan SQL INSERT kepada CSV tanpa menjalankan pangkalan data. Tampal beberapa baris atau buka fail .sql, pratonton lajur dan muat turun CSV terus daripada pelayar.",
+      },
+      nl: {
+        name: "SQL INSERT naar CSV converteren",
+        description:
+          "Converteer SQL INSERT-instructies naar CSV zonder een database uit te voeren. Plak meerdere rijen of open een SQL-bestand en download CSV lokaal.",
+      },
+      no: {
+        name: "Konverter SQL INSERT til CSV",
+        description:
+          "Konverter SQL INSERT-setninger til CSV uten å kjøre en database. Lim inn flere rader eller åpne en SQL-fil og last ned CSV lokalt.",
+      },
+      pl: {
+        name: "Konwerter SQL INSERT na CSV",
+        description:
+          "Konwertuj instrukcje SQL INSERT na CSV bez uruchamiania bazy danych. Wklej wiele wierszy lub otwórz plik .sql, podejrzyj kolumny i pobierz CSV lokalnie.",
+      },
+      pt: {
+        name: "Conversor de SQL INSERT para CSV",
+        description:
+          "Converta instruções SQL INSERT em CSV sem executar um banco de dados. Cole várias linhas ou abra um arquivo SQL e baixe o CSV localmente.",
+      },
+      ru: {
+        name: "Конвертер SQL INSERT в CSV",
+        description:
+          "Преобразуйте операторы SQL INSERT в CSV без запуска базы данных. Вставьте несколько строк или откройте .sql, просмотрите столбцы и скачайте CSV локально.",
+      },
+      sv: {
+        name: "Omvandla SQL INSERT till CSV",
+        description:
+          "Omvandla SQL INSERT-satser till CSV utan att köra en databas. Klistra in flera rader eller öppna en SQL-fil och ladda ner CSV lokalt.",
+      },
+      th: {
+        name: "แปลงคำสั่ง SQL INSERT เป็น CSV",
+        description:
+          "แปลงคำสั่ง SQL INSERT เป็น CSV โดยไม่ต้องเปิดใช้ฐานข้อมูล วางข้อมูลหลายแถวหรือเปิดไฟล์ .sql ดูตัวอย่างคอลัมน์ แล้วดาวน์โหลด CSV ได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "SQL INSERT’ten CSV’ye Dönüştürücü",
+        description:
+          "Veritabanı çalıştırmadan SQL INSERT ifadelerini CSV’ye dönüştürün. Birden çok satır yapıştırın veya .sql dosyası açın, sütunları önizleyin ve CSV’yi yerel olarak indirin.",
+      },
+      vi: {
+        name: "Chuyển SQL INSERT sang CSV",
+        description:
+          "Chuyển câu lệnh SQL INSERT sang CSV mà không cần chạy cơ sở dữ liệu. Dán nhiều hàng hoặc mở tệp .sql, xem trước các cột rồi tải CSV ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "SQL INSERT 转 CSV 转换器",
+        description:
+          "无需运行数据库即可将 SQL INSERT 语句转换为 CSV。粘贴多行或打开 .sql 文件，在本地预览列并下载 CSV。",
+      },
+      "zh-TW": {
+        name: "SQL INSERT 轉 CSV 轉換器",
+        description:
+          "無須執行資料庫即可將 SQL INSERT 陳述式轉換為 CSV。貼上多列或開啟 .sql 檔案，在本機預覽欄位並下載 CSV。",
+      },
+    },
+  },
+  {
     slug: "sqlite-to-sql",
     category: "developer",
     icon: "database",

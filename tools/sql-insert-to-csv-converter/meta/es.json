@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de SQL INSERT a CSV",
+  "description": "Convierte sentencias SQL INSERT a CSV sin ejecutar una base de datos. Pega varias filas o abre un archivo SQL y descarga el CSV localmente."
+}

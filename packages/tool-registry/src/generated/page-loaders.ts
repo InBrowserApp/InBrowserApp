@@ -1762,6 +1762,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "sql-formatter-and-linter": () =>
     import("@tool/sql-formatter-and-linter/page"),
   "sql-in-clause-generator": () => import("@tool/sql-in-clause-generator/page"),
+  "sql-insert-to-csv-converter": () =>
+    import("@tool/sql-insert-to-csv-converter/page"),
   "sqlite-to-sql": () => import("@tool/sqlite-to-sql/page"),
   "sqlite-viewer": () => import("@tool/sqlite-viewer/page"),
   "sri-hash-generator": () => import("@tool/sri-hash-generator/page"),
