@@ -21,6 +21,6 @@
   "invalid": "Enter a positive value up to 9999 with at most 3 decimal places.",
   "allowance": "Enter 0 to 9999 with at most 3 decimal places.",
   "percent": "Enter 0 to 99% with at most 3 decimal places.",
-  "narrow": "The shorter side must fit a full strip at 45° after seam allowances.",
+  "narrow": "The shorter side must fit at least two full strips at 45° after seam allowances.",
   "small": "For such a short length, cut a single bias strip directly."
 }

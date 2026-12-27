@@ -21,6 +21,6 @@
   "invalid": "Gib einen positiven Wert bis 9999 mit höchstens 3 Nachkommastellen ein.",
   "allowance": "Gib 0 bis 9999 mit höchstens 3 Nachkommastellen ein.",
   "percent": "Gib 0 bis 99 % mit höchstens 3 Nachkommastellen ein.",
-  "narrow": "Die kürzere Seite muss nach Abzug der Nahtzugaben einen ganzen Streifen bei 45° aufnehmen.",
+  "narrow": "Die kürzere Seite muss nach Abzug der Nahtzugaben mindestens zwei ganze Streifen bei 45° aufnehmen.",
   "small": "Schneide für eine so kurze Länge einen einzelnen Schrägstreifen direkt zu."
 }

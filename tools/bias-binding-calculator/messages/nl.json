@@ -21,6 +21,6 @@
   "invalid": "Vul een positieve waarde tot 9999 in met maximaal 3 decimalen.",
   "allowance": "Vul een waarde van 0 tot 9999 in met maximaal 3 decimalen.",
   "percent": "Vul een waarde van 0 tot 99% in met maximaal 3 decimalen.",
-  "narrow": "De kortste zijde moet na aftrek van de naadtoeslagen een volledige strook onder 45° bevatten.",
+  "narrow": "De kortste zijde moet na aftrek van de naadtoeslagen minstens twee volledige stroken onder 45° bevatten.",
   "small": "Knip voor zo’n korte lengte direct één strook schuin van draad."
 }

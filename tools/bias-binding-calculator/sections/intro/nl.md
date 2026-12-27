@@ -8,4 +8,6 @@ Voor **180 cm** band uit stroken van 4 cm met 10% knipverlies is `180 × 4 ÷ 0.
 
 Meet een rechthoek nadat je de zelfkanten hebt verwijderd en de randen haaks hebt geknipt. Bij een stuk van **30 × 40 cm** met 0,6 cm naadtoeslag is het bruikbare oppervlak `28.8 × 38.8 cm²`. Deel door de knipbreedte van 4 cm voor 279,36 cm band vóór het bijknippen. Na aftrek van 10% blijft ongeveer **251,4 cm** over.
 
+De kortste zijde moet na aftrek van de naadtoeslagen minstens twee volledige stroken onder 45° bevatten.
+
 Deze oppervlakteschatting gaat uit van de doorlopende buismethode. Maak van de diagonale snede een parallellogram, teken evenwijdige stroken en laat de randen bij het naaien van de buis één strook verspringen. De werkelijke opbrengst hangt af van het aantal volledige stroken en het bijknippen van de uiteinden. Verhoog het verlies bij smalle restjes of brede stroken. Gebruik voor rechte stroken over de stofbreedte de [rekenhulp voor quiltranden](../quilt-binding-calculator/).

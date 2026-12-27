@@ -70,12 +70,19 @@ export default function BiasBindingCalculator({
   useEffect(() => setReady(true), [])
   const [mode, setMode] = useState<Mode>("square")
   const [unit, setUnit] = useState<"cm" | "in">("cm")
-  const [plans, setPlans] = useState<
-    Record<typeof unit, ReturnType<typeof example>>
-  >(() => ({ cm: example("cm", lang), in: example("in", lang) }))
+  const [plans, setPlans] = useState(() => ({
+    cm: example("cm", lang),
+    in: example("in", lang),
+  }))
   const input = plans[unit]
   const update = (changes: Partial<typeof input>) =>
     setPlans({ ...plans, [unit]: { ...input, ...changes } })
+  function populate(clear: boolean) {
+    const sample = example(unit, lang)
+    const next = { ...input }
+    for (const key of fields[mode]) next[key] = clear ? "" : sample[key]
+    setPlans({ ...plans, [unit]: next })
+  }
   const result = estimate(mode, input, lang)
   const fmt = new Intl.NumberFormat(lang, { maximumFractionDigits: 3 }).format
   const dimension = (n: number) =>
@@ -171,16 +178,14 @@ export default function BiasBindingCalculator({
           <Button
             className="h-auto min-h-10 whitespace-normal"
             variant="outline"
-            onClick={() => update(example(unit, lang))}
+            onClick={() => populate(false)}
           >
             {m.example}
           </Button>
           <Button
             className="h-auto min-h-10 whitespace-normal"
             variant="ghost"
-            onClick={() =>
-              update({ target: "", length: "", width: "", strip: "" })
-            }
+            onClick={() => populate(true)}
           >
             {m.clear}
           </Button>

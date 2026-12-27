@@ -21,6 +21,6 @@
   "invalid": "Ange ett positivt värde upp till 9999 med högst 3 decimaler.",
   "allowance": "Ange 0 till 9999 med högst 3 decimaler.",
   "percent": "Ange 0 till 99 % med högst 3 decimaler.",
-  "narrow": "Den kortare sidan måste rymma en hel remsa i 45° efter sömsmånerna.",
+  "narrow": "Den kortare sidan måste rymma minst två hela remsor i 45° efter sömsmånerna.",
   "small": "För en så kort längd kan du klippa en enda snedremsa direkt."
 }

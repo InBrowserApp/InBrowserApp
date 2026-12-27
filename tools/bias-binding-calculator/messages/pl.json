@@ -21,6 +21,6 @@
   "invalid": "Wpisz dodatnią wartość do 9999 z maksymalnie 3 miejscami po przecinku.",
   "allowance": "Wpisz wartość od 0 do 9999 z maksymalnie 3 miejscami po przecinku.",
   "percent": "Wpisz wartość od 0 do 99% z maksymalnie 3 miejscami po przecinku.",
-  "narrow": "Krótszy bok po odjęciu zapasów na szwy musi pomieścić pełny pasek pod kątem 45°.",
+  "narrow": "Krótszy bok po odjęciu zapasów na szwy musi pomieścić co najmniej dwa pełne paski pod kątem 45°.",
   "small": "Przy tak małej długości wytnij bezpośrednio jeden pasek ze skosu."
 }

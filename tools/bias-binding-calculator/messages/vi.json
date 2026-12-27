@@ -21,6 +21,6 @@
   "invalid": "Nhập giá trị lớn hơn 0 đến 9999 với tối đa 3 chữ số thập phân.",
   "allowance": "Nhập giá trị từ 0 đến 9999 với tối đa 3 chữ số thập phân.",
   "percent": "Nhập giá trị từ 0 đến 99% với tối đa 3 chữ số thập phân.",
-  "narrow": "Cạnh ngắn sau khi trừ phần chừa may phải đủ chỗ cho một dải hoàn chỉnh ở góc 45°.",
+  "narrow": "Cạnh ngắn sau khi trừ phần chừa may phải đủ chỗ cho ít nhất hai dải nguyên khổ ở góc 45°.",
   "small": "Với chiều dài ngắn như vậy, hãy cắt trực tiếp một dải vải xéo."
 }

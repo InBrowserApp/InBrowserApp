@@ -21,6 +21,6 @@
   "invalid": "Skriv inn en positiv verdi opptil 9999 med høyst 3 desimaler.",
   "allowance": "Skriv inn 0 til 9999 med høyst 3 desimaler.",
   "percent": "Skriv inn 0 til 99 % med høyst 3 desimaler.",
-  "narrow": "Den korteste siden må ha plass til en hel remse i 45° etter sømmonnene.",
+  "narrow": "Den korteste siden må ha plass til minst to hele remser i 45° etter sømmonnene.",
   "small": "For en så kort lengde kan du klippe én skråremse direkte."
 }

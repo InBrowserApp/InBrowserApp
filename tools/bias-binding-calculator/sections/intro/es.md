@@ -8,4 +8,6 @@ Para obtener **180 cm** de bies con tiras de 4 cm y un 10 % de desperdicio, calc
 
 Mide un rectángulo después de quitar los orillos y escuadrar los bordes. Con una pieza de **30 × 40 cm** y márgenes de 0,6 cm, el área útil es `28.8 × 38.8 cm²`. Divídela entre 4 cm de ancho de corte para obtener 279,36 cm de bies antes de recortar los extremos. Al reservar un 10 %, quedan unos **251,4 cm**.
 
+El lado más corto debe permitir al menos dos tiras completas a 45° después de descontar los márgenes.
+
 Esta estimación de área supone el método del tubo continuo. Forma un paralelogramo con el corte diagonal, marca tiras paralelas y desplaza los bordes una tira al coser el tubo. El resultado real depende de cuántas tiras completas quepan y de cómo recortes los extremos. Aumenta el desperdicio para retales estrechos o tiras anchas. Para tiras rectas cortadas a lo ancho de la tela, usa la [calculadora de borde para quilt](../quilt-binding-calculator/).

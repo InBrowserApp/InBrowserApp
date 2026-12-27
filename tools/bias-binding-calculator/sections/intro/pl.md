@@ -8,4 +8,6 @@ Na **180 cm** lamówki z pasków o szerokości 4 cm przy 10% odpadu zaplanuj `18
 
 Zmierz prostokąt po usunięciu krajki i wyrównaniu brzegów. Dla kawałka **30 × 40 cm** i zapasów na szwy 0,6 cm powierzchnia użytkowa wynosi `28.8 × 38.8 cm²`. Podziel ją przez szerokość cięcia 4 cm, aby otrzymać 279,36 cm lamówki przed przycięciem. Po odjęciu 10% zostaje około **251,4 cm**.
 
+Krótszy bok po odjęciu zapasów na szwy musi pomieścić co najmniej dwa pełne paski pod kątem 45°.
+
 Szacunek powierzchni zakłada metodę ciągłego tunelu. Ułóż przeciętą po przekątnej tkaninę w równoległobok, zaznacz równoległe paski i przesuń brzegi o jeden pasek podczas zszywania tunelu. Faktyczna długość zależy od liczby pełnych pasków i przycięcia końców. Zwiększ zapas na odpad przy wąskich resztkach lub szerokich paskach. Do prostych pasków ciętych w poprzek belki użyj [kalkulatora lamówki do quiltu](../quilt-binding-calculator/).

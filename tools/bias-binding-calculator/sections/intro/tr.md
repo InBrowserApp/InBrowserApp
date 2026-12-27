@@ -8,4 +8,6 @@ Verev biye yaka çevresinde, dalgalı yorgan kenarlarında ve fitilde esner çü
 
 Kumaşın dokuma kenarlarını çıkarıp kenarları düzelttikten sonra dikdörtgeni ölçün. **30 × 40 cm** bir parçada 0,6 cm dikiş payıyla kullanılabilir alan `28.8 × 38.8 cm²` olur. Bunu 4 cm kesim genişliğine bölünce uçlar düzeltilmeden önce 279,36 cm biye çıkar. %10 ayrıldığında yaklaşık **251,4 cm** kalır.
 
+Dikiş payları çıkarıldıktan sonra kısa kenara 45° açıda en az iki tam şerit sığmalıdır.
+
 Bu alan tahmini kesintisiz tüp yöntemini esas alır. Çapraz kesilmiş parçayı paralelkenar oluşturacak şekilde yeniden düzenleyin, paralel şeritleri işaretleyin ve tüpü dikerken kenarları bir şerit kadar kaydırın. Gerçek uzunluk sığan tam şeritlerin sayısına ve uçların nasıl kesildiğine bağlıdır. Dar parçalarda veya geniş şeritlerde fire payını artırın. Kumaş topunun eni boyunca kesilen düz şeritler için [yorgan kenar biye hesaplayıcısını](../quilt-binding-calculator/) kullanın.

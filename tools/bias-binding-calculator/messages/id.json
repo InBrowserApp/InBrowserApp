@@ -21,6 +21,6 @@
   "invalid": "Masukkan nilai lebih dari 0 hingga 9999 dengan maksimal 3 angka desimal.",
   "allowance": "Masukkan nilai 0 hingga 9999 dengan maksimal 3 angka desimal.",
   "percent": "Masukkan nilai 0 hingga 99% dengan maksimal 3 angka desimal.",
-  "narrow": "Sisi yang lebih pendek harus cukup untuk satu setrip utuh pada sudut 45° setelah kampuh dikurangi.",
+  "narrow": "Sisi yang lebih pendek harus cukup untuk setidaknya dua setrip utuh pada sudut 45° setelah kampuh dikurangi.",
   "small": "Untuk panjang sesingkat ini, potong satu setrip serong secara langsung."
 }

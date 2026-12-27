@@ -8,4 +8,6 @@ Pour obtenir **180 cm** de biais avec des bandes de 4 cm et 10 % de pertes, pré
 
 Mesurez un rectangle après avoir retiré les lisières et mis les bords à angle droit. Pour une pièce de **30 × 40 cm** avec 0,6 cm de marge, la surface utile est de `28.8 × 38.8 cm²`. Divisée par une largeur de coupe de 4 cm, elle donne 279,36 cm de biais avant la coupe des extrémités. Après 10 % de pertes, il reste environ **251,4 cm**.
 
+Après déduction des marges, le côté le plus court doit permettre de couper au moins deux bandes entières à 45°.
+
 Cette estimation suppose la méthode du tube continu. Assemblez la coupe diagonale en parallélogramme, tracez des bandes parallèles et décalez les bords d’une bande en cousant le tube. Le résultat dépend du nombre de bandes complètes et de la coupe des extrémités. Augmentez les pertes pour les chutes étroites ou les bandes larges. Pour des bandes droites coupées dans la largeur du tissu, utilisez le [calculateur de bordure de quilt](../quilt-binding-calculator/).

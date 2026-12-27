@@ -8,4 +8,6 @@ To make **180 cm** of tape from 4 cm strips with 10% cutting waste, plan for `18
 
 Measure a rectangle after removing the selvages and squaring the edges. With a **30 × 40 cm** piece and 0.6 cm seams, the usable area is `28.8 × 38.8 cm²`. Divide by a 4 cm cut width for 279.36 cm of tape before trimming. Setting aside 10% leaves about **251.4 cm**.
 
+The shorter side must fit at least two full strips at 45° after seam allowances.
+
 This area estimate assumes the continuous tube method. Rearrange the diagonal cut into a parallelogram, mark parallel strips and offset the edges by one strip when sewing the tube. The actual yield depends on how many complete strips fit and how you trim the ends. Increase the waste allowance for narrow remnants or wide strips. For straight strips cut across a bolt, use the [quilt binding calculator](../quilt-binding-calculator/).

@@ -8,4 +8,6 @@ Dây viền xéo co giãn theo cổ áo, mép chăn chần gợn sóng và đư�
 
 Đo hình chữ nhật sau khi bỏ biên vải và cắt vuông các mép. Với mảnh **30 × 40 cm** và phần chừa may 0,6 cm, diện tích sử dụng là `28.8 × 38.8 cm²`. Chia cho chiều rộng cắt 4 cm được 279,36 cm dây trước khi xén. Dự phòng 10% còn khoảng **251,4 cm**.
 
+Cạnh ngắn sau khi trừ phần chừa may phải đủ chỗ cho ít nhất hai dải nguyên khổ ở góc 45°.
+
 Ước tính diện tích này dựa trên cách may ống liên tục. Ghép lại mảnh vải cắt chéo thành hình bình hành, đánh dấu các dải song song và dịch hai mép lệch một dải khi may thành ống. Chiều dài thực tế phụ thuộc vào số dải nguyên và cách xén hai đầu. Tăng mức hao hụt khi vải thừa hẹp hoặc dải rộng. Để cắt các dải thẳng ngang khổ vải, hãy dùng [công cụ tính viền chăn chần](../quilt-binding-calculator/).

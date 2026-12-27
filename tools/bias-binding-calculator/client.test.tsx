@@ -29,6 +29,12 @@ test("calculates from net area, accounting for loss only once", () => {
   expect(plan({ width: "1" }, "yield").message).toBe("narrow")
   expect(estimate("yield", example("in", "de"), "de").raw).toBe(205.625)
 })
+test("requires two diagonal bands for an offset tube seam", () => {
+  expect(plan({ target: "20" }).side).toBe(13)
+  expect(plan({ width: "11", length: "11" }, "yield").message).toBe("narrow")
+  expect(plan({ width: "12.513" }, "yield").message).toBe("narrow")
+  expect(plan({ width: "12.514" }, "yield").raw).toBeDefined()
+})
 test("rejects invalid sizes and deductions", () => {
   expect(plan({ target: "" }).message).toBe("empty")
   expect(plan({ strip: "0" }).message).toBe("invalid")
@@ -49,9 +55,9 @@ test("switches modes and retains independent unit inputs", () => {
   const unit = screen.getByRole("combobox")
   fireEvent.change(unit, { target: { value: "in" } })
   expect(output()).toContain("185.063 in")
-  fireEvent.change(width, { target: { value: "0.002" } })
+  fireEvent.change(width, { target: { value: "0.003" } })
   fireEvent.change(screen.getByRole("textbox", { name: m.length }), {
-    target: { value: "0.002" },
+    target: { value: "0.003" },
   })
   fireEvent.change(screen.getByRole("textbox", { name: m.seam }), {
     target: { value: "0" },
@@ -62,7 +68,7 @@ test("switches modes and retains independent unit inputs", () => {
   fireEvent.change(screen.getByRole("textbox", { name: m.loss }), {
     target: { value: "99" },
   })
-  expect(output()).toContain("0.00004 in")
+  expect(output()).toContain("0.00009 in")
   fireEvent.change(unit, { target: { value: "cm" } })
   expect(output()).toBe(m.invalid)
   fireEvent.click(screen.getByText(m.clear))

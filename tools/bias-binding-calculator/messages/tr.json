@@ -21,6 +21,6 @@
   "invalid": "En fazla 3 ondalık basamaklı, 9999 değerine kadar pozitif bir sayı girin.",
   "allowance": "En fazla 3 ondalık basamaklı, 0 ile 9999 arasında bir sayı girin.",
   "percent": "En fazla 3 ondalık basamaklı, %0 ile %99 arasında bir sayı girin.",
-  "narrow": "Dikiş payları çıkarıldıktan sonra kısa kenara 45° açıda tam bir şerit sığmalıdır.",
+  "narrow": "Dikiş payları çıkarıldıktan sonra kısa kenara 45° açıda en az iki tam şerit sığmalıdır.",
   "small": "Bu kadar kısa bir uzunluk için doğrudan tek bir verev şerit kesin."
 }

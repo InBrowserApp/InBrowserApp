@@ -21,6 +21,6 @@
   "invalid": "Masukkan nilai positif hingga 9999 dengan maksimum 3 tempat perpuluhan.",
   "allowance": "Masukkan nilai dari 0 hingga 9999 dengan maksimum 3 tempat perpuluhan.",
   "percent": "Masukkan nilai dari 0 hingga 99% dengan maksimum 3 tempat perpuluhan.",
-  "narrow": "Sisi yang lebih pendek mesti memuatkan satu jalur penuh pada sudut 45° selepas basi jahitan ditolak.",
+  "narrow": "Sisi yang lebih pendek mesti memuatkan sekurang-kurangnya dua jalur penuh pada sudut 45° selepas basi jahitan ditolak.",
   "small": "Untuk panjang yang begitu pendek, potong satu jalur serong secara terus."
 }

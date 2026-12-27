@@ -8,4 +8,6 @@ Per ottenere **180 cm** di sbieco da strisce di 4 cm con il 10% di scarto, calco
 
 Misura un rettangolo dopo aver tolto le cimose e squadrato i bordi. Con un pezzo di **30 × 40 cm** e margini di 0,6 cm, l’area utile è `28.8 × 38.8 cm²`. Dividila per la larghezza di taglio di 4 cm e ottieni 279,36 cm prima di rifilare le estremità. Dedotto il 10%, restano circa **251,4 cm**.
 
+Il lato più corto deve contenere almeno due strisce intere a 45° dopo aver sottratto i margini.
+
 Questa stima dell’area presuppone il metodo del tubo continuo. Disponi il taglio diagonale a parallelogramma, traccia strisce parallele e sfalsa i bordi di una striscia quando cuci il tubo. La resa effettiva dipende dal numero di strisce intere e da come rifili le estremità. Aumenta lo scarto per ritagli stretti o strisce larghe. Per strisce dritte tagliate lungo la larghezza della stoffa, usa il [calcolatore del bordo per quilt](../quilt-binding-calculator/).

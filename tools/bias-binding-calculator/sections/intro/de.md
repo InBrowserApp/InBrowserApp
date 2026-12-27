@@ -8,4 +8,6 @@ Für **180 cm** Band aus 4 cm breiten Streifen und 10 % Verschnitt brauchst du `
 
 Miss ein Rechteck, nachdem du die Webkanten entfernt und die Kanten rechtwinklig zugeschnitten hast. Bei einem Stück von **30 × 40 cm** und 0,6 cm Nahtzugabe beträgt die nutzbare Fläche `28.8 × 38.8 cm²`. Geteilt durch 4 cm Schnittbreite ergibt das 279,36 cm Band vor dem Zuschneiden der Enden. Nach Abzug von 10 % bleiben etwa **251,4 cm**.
 
+Die kürzere Seite muss nach Abzug der Nahtzugaben mindestens zwei ganze Streifen bei 45° aufnehmen.
+
 Diese Flächenschätzung setzt die Schlauchmethode voraus. Setze den diagonalen Zuschnitt zu einem Parallelogramm zusammen, markiere parallele Streifen und versetze die Kanten beim Nähen des Schlauchs um einen Streifen. Der tatsächliche Ertrag hängt von der Anzahl vollständiger Streifen und vom Zuschneiden der Enden ab. Erhöhe den Verschnitt bei schmalen Resten oder breiten Streifen. Für gerade Streifen quer zur Stoffbahn nutze den [Quilt-Einfassungsrechner](../quilt-binding-calculator/).

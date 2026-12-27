@@ -8,4 +8,6 @@ Para obter **180 cm** de viés com tiras de 4 cm e 10% de desperdício, conte co
 
 Meça um retângulo depois de retirar as ourelas e esquadrar as bordas. Com uma peça de **30 × 40 cm** e margens de 0,6 cm, a área útil é `28.8 × 38.8 cm²`. Divida pela largura de corte de 4 cm para obter 279,36 cm antes de aparar as pontas. Reservando 10%, restam cerca de **251,4 cm**.
 
+O lado mais curto deve comportar pelo menos duas tiras inteiras a 45° após descontar as margens.
+
 Esta estimativa de área pressupõe o método do tubo contínuo. Reorganize o corte diagonal num paralelogramo, marque tiras paralelas e desloque as bordas uma tira ao costurar o tubo. O rendimento real depende do número de tiras completas e do modo como apara as pontas. Aumente o desperdício para retalhos estreitos ou tiras largas. Para tiras retas cortadas na largura do tecido, use a [calculadora de acabamento de quilt](../quilt-binding-calculator/).

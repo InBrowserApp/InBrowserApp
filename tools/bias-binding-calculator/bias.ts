@@ -56,12 +56,13 @@ export function estimate(mode: Mode, input: Values, lang: string) {
   }
   const { strip, seam, loss } = values
   const keep = (100 - loss) / 100
-  const minWidth = strip * Math.SQRT2
+  // Offsetting the tube seam by one strip requires two full diagonal bands.
+  const minWidth = 2 * strip * Math.SQRT2
   if (mode === "square") {
     const inside = Math.sqrt((values.target * strip) / keep)
     if (values.target < 2 * strip * keep - 1e-10)
       return { message: "small" } as const
-    const minimum = inside + 2 * seam
+    const minimum = Math.max(inside, minWidth) + 2 * seam
     // Avoid adding a whole unit due to floating-point noise at exact squares.
     const side = Math.ceil(minimum - 1e-10)
     return { side, minimum, tape: ((side - 2 * seam) ** 2 / strip) * keep }

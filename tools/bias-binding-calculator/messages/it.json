@@ -21,6 +21,6 @@
   "invalid": "Inserisci un valore positivo fino a 9999 con al massimo 3 decimali.",
   "allowance": "Inserisci un valore da 0 a 9999 con al massimo 3 decimali.",
   "percent": "Inserisci un valore da 0 a 99% con al massimo 3 decimali.",
-  "narrow": "Il lato più corto deve contenere una striscia intera a 45° dopo aver sottratto i margini.",
+  "narrow": "Il lato più corto deve contenere almeno due strisce intere a 45° dopo aver sottratto i margini.",
   "small": "Per una lunghezza così corta, taglia direttamente una sola striscia in sbieco."
 }

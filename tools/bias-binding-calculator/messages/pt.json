@@ -21,6 +21,6 @@
   "invalid": "Insira um valor positivo até 9999 com no máximo 3 casas decimais.",
   "allowance": "Insira um valor de 0 a 9999 com no máximo 3 casas decimais.",
   "percent": "Insira um valor de 0 a 99% com no máximo 3 casas decimais.",
-  "narrow": "O lado mais curto deve comportar uma tira inteira a 45° após descontar as margens.",
+  "narrow": "O lado mais curto deve comportar pelo menos duas tiras inteiras a 45° após descontar as margens.",
   "small": "Para um comprimento tão curto, corte diretamente uma única tira em viés."
 }

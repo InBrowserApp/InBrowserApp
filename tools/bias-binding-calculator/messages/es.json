@@ -21,6 +21,6 @@
   "invalid": "Introduce un valor positivo hasta 9999 con un máximo de 3 decimales.",
   "allowance": "Introduce un valor de 0 a 9999 con un máximo de 3 decimales.",
   "percent": "Introduce un valor de 0 a 99 % con un máximo de 3 decimales.",
-  "narrow": "El lado más corto debe permitir una tira completa a 45° después de descontar los márgenes.",
+  "narrow": "El lado más corto debe permitir al menos dos tiras completas a 45° después de descontar los márgenes.",
   "small": "Para una longitud tan corta, corta directamente una sola tira al bies."
 }
