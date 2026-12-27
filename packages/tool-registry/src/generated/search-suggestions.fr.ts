@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Convertisseur de marqueurs Audacity",
+    slug: "audacity-label-converter",
+  },
+  {
+    category: "audio",
     name: "Convertisseur audio",
     slug: "audio-converter",
   },

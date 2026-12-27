@@ -1,0 +1,4 @@
+{
+  "name": "Audacity 레이블 변환기",
+  "description": "Audacity TXT 레이블을 타임스탬프로 바꾸거나 챕터 목록을 Audacity 레이블로 변환합니다. 구간 시간과 소수를 유지하거나 초 단위 시작점을 복사할 수 있습니다."
+}

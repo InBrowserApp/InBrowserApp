@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Audacity 標籤轉換器",
+    slug: "audacity-label-converter",
+  },
+  {
+    category: "audio",
     name: "音訊轉換器",
     slug: "audio-converter",
   },

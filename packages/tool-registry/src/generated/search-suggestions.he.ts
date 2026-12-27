@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "ממיר תוויות Audacity",
+    slug: "audacity-label-converter",
+  },
+  {
+    category: "audio",
     name: "ממיר קובצי שמע",
     slug: "audio-converter",
   },

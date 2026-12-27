@@ -6626,6 +6626,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "audacity-label-converter",
+    language: "ar",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "de",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "en",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "es",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "fr",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "he",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "hi",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "id",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "it",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "ja",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "ko",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "ms",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "nl",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "no",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "pl",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "pt",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "ru",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "sv",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "th",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "tr",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "vi",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "audacity-label-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "audio-converter",
     language: "ar",
   },

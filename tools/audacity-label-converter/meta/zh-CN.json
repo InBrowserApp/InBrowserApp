@@ -1,0 +1,4 @@
+{
+  "name": "Audacity 标签转换器",
+  "description": "将 Audacity TXT 标签转换为时间戳，或将章节列表转换为 Audacity 标签。保留区域时间和小数，或复制整秒章节起点。"
+}

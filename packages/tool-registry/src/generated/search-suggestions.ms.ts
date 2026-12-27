@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Penukar Label Audacity",
+    slug: "audacity-label-converter",
+  },
+  {
+    category: "audio",
     name: "Penukar Audio",
     slug: "audio-converter",
   },

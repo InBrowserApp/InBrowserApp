@@ -364,6 +364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Konwerter etykiet Audacity",
+    slug: "audacity-label-converter",
+  },
+  {
+    category: "audio",
     name: "Konwerter audio",
     slug: "audio-converter",
   },

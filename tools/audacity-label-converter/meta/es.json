@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de etiquetas de Audacity",
+  "description": "Convierte etiquetas TXT de Audacity en marcas de tiempo o listas de capítulos en etiquetas. Conserva los intervalos y las fracciones o copia los inicios en segundos enteros."
+}
