@@ -87,8 +87,8 @@ export default function CsvToJsonlConverter({
   }
   function open(file: File) {
     worker.cancel()
-    task.cancel()
     if (file.size > limit) {
+      task.cancel()
       setOutcome("large")
       return
     }
@@ -144,12 +144,12 @@ export default function CsvToJsonlConverter({
         <Textarea
           ref={editor}
           id={id}
-          className="field-sizing-fixed h-48 font-mono"
+          className="field-sizing-fixed h-48 font-mono placeholder:font-sans"
           placeholder={m.placeholder}
           spellCheck={false}
           autoCapitalize="none"
           autoCorrect="off"
-          dir="ltr"
+          dir={source ? "ltr" : undefined}
           // Match the textarea's LF-only value so blur cannot rewrite imported CRLF data.
           readOnly={partial}
           value={(partial ? preview(source, 4096) : source).replace(
@@ -269,9 +269,9 @@ export default function CsvToJsonlConverter({
           </div>
         </div>
         <Textarea
-          dir="ltr"
+          dir={result ? "ltr" : undefined}
           id={id + "output"}
-          className="field-sizing-fixed h-80 font-mono"
+          className="field-sizing-fixed h-80 font-mono placeholder:font-sans"
           readOnly
           value={preview(result?.text ?? "", previewLimit)}
           placeholder={status === "working" ? m.working : m.empty}

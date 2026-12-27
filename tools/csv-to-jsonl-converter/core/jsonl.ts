@@ -15,13 +15,15 @@ export function convert(
   if (!table || table.error) return table
   const { records, columns, delimiter: used } = table
   const first = records[0]!
-  const keys = header ? first : first.map((_, i) => "column" + (i + 1))
-  if (header && records.length === 1)
-    return { error: "onlyHeader", delimiter: used } as const
-  if (keys.some((key) => !key.trim()) || new Set(keys).size !== columns)
-    return { error: "keys", delimiter: used } as const
+  if (header) {
+    if (records.length === 1)
+      return { error: "onlyHeader", delimiter: used } as const
+    if (first.some((key) => !key.trim()) || new Set(first).size !== columns)
+      return { error: "keys", delimiter: used } as const
+  }
 
   // Serialize fields in source order, without coercing long numbers or special keys.
+  const keys = header ? first : first.map((_, i) => "column" + (i + 1))
   const names = keys.map((key) => JSON.stringify(key) + ":")
   const lines: string[] = []
   let bytes = 0
