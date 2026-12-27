@@ -64,7 +64,14 @@ export function formatInvoiceAmounts(
   return {
     taxPercent:
       showTaxRate && taxRate.gt(0)
-        ? formatExact(quantity, taxRate) + "%"
+        ? new Intl.NumberFormat(lang, { style: "percent" })
+            .formatToParts(0)
+            .map((part) =>
+              part.type === "integer"
+                ? formatExact(quantity, taxRate)
+                : part.value
+            )
+            .join("")
         : undefined,
     lines: totals.lines.map((line) => ({
       id: line.id,

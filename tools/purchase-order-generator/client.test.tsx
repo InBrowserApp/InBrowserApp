@@ -20,8 +20,8 @@ const printButton = () =>
 const change = (name: string, value: string) =>
   fireEvent.change(screen.getByLabelText(name), { target: { value } })
 const paper = () => document.querySelector(".invoice-print")
-function order() {
-  render(<Client lang="en" common={common} messages={m} />)
+function order(lang = "en") {
+  render(<Client lang={lang} common={common} messages={m} />)
   expect(screen.queryByRole("radio")).toBeNull()
   expect(printButton().disabled).toBe(true)
   change(m.number, "PO-123")
@@ -111,4 +111,11 @@ test("an unfinished order date blocks printing until the browser accepts it", ()
   validity.mockRestore()
   fireEvent.input(date)
   expect(printButton().disabled).toBe(false)
+})
+
+test("places the percent sign before a Turkish tax rate without rounding the input", () => {
+  order("tr")
+  change(common.unitPrice, "8,50")
+  change(common.taxRate, "5,125")
+  expect(paper()?.textContent).toContain("(%5,125)")
 })
