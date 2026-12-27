@@ -2783,6 +2783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "half-life-calculator",
   },
   {
+    category: "image",
+    name: "하프톤 이미지 만들기",
+    slug: "halftone-image-generator",
+  },
+  {
     category: "network",
     name: "HAR 네트워크 분석기",
     slug: "har-analyzer",

@@ -2783,6 +2783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "half-life-calculator",
   },
   {
+    category: "image",
+    name: "Halbtonraster-Generator",
+    slug: "halftone-image-generator",
+  },
+  {
     category: "network",
     name: "HAR-Netzwerkanalyse",
     slug: "har-analyzer",

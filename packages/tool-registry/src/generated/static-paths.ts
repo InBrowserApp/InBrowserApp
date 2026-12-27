@@ -51154,6 +51154,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "halftone-image-generator",
+    language: "ar",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "de",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "en",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "es",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "fr",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "he",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "hi",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "id",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "it",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "ja",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "ko",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "ms",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "nl",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "no",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "pl",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "pt",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "ru",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "sv",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "th",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "tr",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "vi",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "halftone-image-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "har-analyzer",
     language: "ar",
   },

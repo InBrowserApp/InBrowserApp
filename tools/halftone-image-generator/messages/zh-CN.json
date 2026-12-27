@@ -1,0 +1,23 @@
+{
+  "chooseFile": "选择图片",
+  "changeFile": "更换图片",
+  "dropHint": "或将静态图片拖到这里",
+  "privacy": "图片仅在本机处理。",
+  "example": "试用示例",
+  "sampleName": "阿波罗11号",
+  "loading": "正在读取图片…",
+  "failed": "请选择不超过 64 MiB、1200 万像素且每边不超过 8192 像素的静态 PNG、JPEG 或 WebP。",
+  "amount": "网点间距",
+  "original": "原图",
+  "actual": "实际尺寸",
+  "fit": "显示全图",
+  "reset": "重置",
+  "processing": "正在生成网点图…",
+  "download": "下载 PNG",
+  "saving": "正在准备 PNG…",
+  "saveError": "无法生成图片，请尝试较小的文件。",
+  "hint": "间距越大，网点越大。请按实际尺寸查看效果。导出的 PNG 不透明。",
+  "processed": "半调网点",
+  "ink": "油墨颜色",
+  "paper": "纸张颜色"
+}

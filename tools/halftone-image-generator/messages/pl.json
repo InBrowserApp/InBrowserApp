@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Wybierz obraz",
+  "changeFile": "Zmień obraz",
+  "dropHint": "lub upuść tutaj nieruchomy obraz",
+  "privacy": "Obraz pozostaje w tej przeglądarce.",
+  "example": "Wypróbuj przykład",
+  "sampleName": "Apollo 11",
+  "loading": "Odczytywanie obrazu…",
+  "failed": "Wybierz nieruchomy PNG, JPEG lub WebP do 12 megapikseli i 8192 pikseli na bok. Plik może mieć do 64 MiB.",
+  "amount": "Odstęp między punktami",
+  "original": "Oryginał",
+  "actual": "Rzeczywisty rozmiar",
+  "fit": "Dopasuj do widoku",
+  "reset": "Resetuj",
+  "processing": "Tworzenie rastra…",
+  "download": "Pobierz PNG",
+  "saving": "Przygotowywanie PNG…",
+  "saveError": "Nie udało się utworzyć obrazu. Spróbuj mniejszego pliku.",
+  "hint": "Większy odstęp daje większe punkty. Sprawdź wzór w rzeczywistym rozmiarze. Plik PNG jest nieprzezroczysty.",
+  "processed": "Raster",
+  "ink": "Kolor farby",
+  "paper": "Kolor papieru"
+}
