@@ -29,7 +29,8 @@ export default function LeverageCalculator({
   const id = useId()
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const [input, setInput] = useState(blank)
+  const [draft, setDraft] = useState<typeof blank | null>(blank)
+  const input = draft ?? example
   const [basis, setBasis] = useState<Basis>("total")
   const empty = Object.values(input).every((v) => !v.trim())
   const { result, errors } = calculate(input, basis, lang)
@@ -65,12 +66,15 @@ export default function LeverageCalculator({
           autoComplete="off"
           className="h-11 tabular-nums md:text-base"
           value={input[key]}
-          onChange={(e) =>
-            setInput({
-              ...input,
-              [key]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
-            })
-          }
+          onChange={(e) => {
+            const next = { ...(draft ?? blank) }
+            // Keep only visible example amounts when a preview becomes a manual entry.
+            if (!draft) {
+              for (const field of fields(basis)) next[field] = example[field]
+            }
+            next[key] = e.target.value.replace(/\p{Bidi_Control}/gu, "")
+            setDraft(next)
+          }}
           aria-invalid={!!error}
           aria-describedby={error ? id + key + "error" : id + "hint"}
         />
@@ -96,7 +100,7 @@ export default function LeverageCalculator({
             size="sm"
             className={action}
             onClick={() => {
-              setInput(empty ? example : blank)
+              setDraft(empty ? null : blank)
               document.getElementById(id + fields(basis)[0])?.focus()
             }}
           >

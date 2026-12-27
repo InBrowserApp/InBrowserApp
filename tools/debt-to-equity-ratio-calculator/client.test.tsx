@@ -60,6 +60,10 @@ test("sums exactly and rounds each display independently", () => {
 })
 test("accepts financial statement formats in the active locale", () => {
   expect(
+    solve({ liabilities: "1,00,000", equity: "80,000" }, "liabilities", "hi")
+      .result?.multiple
+  ).toBe("1.25×")
+  expect(
     solve({ total: "１．０００，５０", equity: "2001" }, "total", "de").result
       ?.multiple
   ).toBe("0,5×")
@@ -81,7 +85,8 @@ test("keeps inputs across switches, clears hidden fields and restores focus", ()
   screen.getByText(m.negative)
   expect(screen.getByText(m.copy).closest("button")?.disabled).toBe(true)
   radio(m.liabilities)
-  screen.getByText("1.25×")
+  expect(screen.getAllByRole("textbox")[0]).toHaveProperty("value", "")
+  expect(screen.getByText(m.copy).closest("button")?.disabled).toBe(true)
   radio(m.split)
   expect(screen.getByLabelText(m.short)).toHaveProperty("value", "-2")
   fireEvent.click(screen.getByText(m.clear))
@@ -106,3 +111,20 @@ test.each(["en", "he"])(
     )
   }
 )
+
+test("does not mix hidden example debts with an edited balance sheet", () => {
+  render(<Client lang="en" messages={m} />)
+  fireEvent.click(screen.getByText(m.example))
+  fireEvent.change(screen.getByLabelText(m.equity), {
+    target: { value: "50000" },
+  })
+  screen.getByText("1.2×")
+  fireEvent.click(screen.getByRole("radio", { name: m.split }))
+  expect(screen.getByLabelText(m.short)).toHaveProperty("value", "")
+  expect(screen.getByLabelText(m.long)).toHaveProperty("value", "")
+  fireEvent.change(screen.getByLabelText(m.short), {
+    target: { value: "30000" },
+  })
+  fireEvent.change(screen.getByLabelText(m.long), { target: { value: "0" } })
+  screen.getByText("0.6×")
+})
