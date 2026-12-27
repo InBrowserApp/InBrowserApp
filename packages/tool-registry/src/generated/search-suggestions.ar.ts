@@ -5663,6 +5663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "retirement-calculator",
   },
   {
+    category: "finance",
+    name: "حاسبة الاحتفاظ بالإيرادات (NRR وGRR)",
+    slug: "revenue-retention-calculator",
+  },
+  {
     category: "audio",
     name: "حاسبة زمن الارتداد الصوتي",
     slug: "reverberation-time-calculator",

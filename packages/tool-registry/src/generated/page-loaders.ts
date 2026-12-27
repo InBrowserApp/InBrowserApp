@@ -1452,6 +1452,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/resistor-combination-calculator/page"),
   "resize-pdf-pages": () => import("@tool/resize-pdf-pages/page"),
   "retirement-calculator": () => import("@tool/retirement-calculator/page"),
+  "revenue-retention-calculator": () =>
+    import("@tool/revenue-retention-calculator/page"),
   "reverberation-time-calculator": () =>
     import("@tool/reverberation-time-calculator/page"),
   "reverse-ip-lookup": () => import("@tool/reverse-ip-lookup/page"),

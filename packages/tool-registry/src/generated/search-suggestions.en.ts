@@ -5663,6 +5663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "retirement-calculator",
   },
   {
+    category: "finance",
+    name: "Revenue Retention Calculator (NRR and GRR)",
+    slug: "revenue-retention-calculator",
+  },
+  {
     category: "audio",
     name: "Reverberation Time Calculator",
     slug: "reverberation-time-calculator",

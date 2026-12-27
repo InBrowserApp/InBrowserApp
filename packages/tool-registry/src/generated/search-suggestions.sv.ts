@@ -5663,6 +5663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "retirement-calculator",
   },
   {
+    category: "finance",
+    name: "Beräkna intäktsretention (NRR och GRR)",
+    slug: "revenue-retention-calculator",
+  },
+  {
     category: "audio",
     name: "Beräkna efterklangstid",
     slug: "reverberation-time-calculator",

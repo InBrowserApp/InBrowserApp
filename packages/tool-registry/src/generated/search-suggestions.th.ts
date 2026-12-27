@@ -5663,6 +5663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "retirement-calculator",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณอัตราการรักษารายได้ (NRR และ GRR)",
+    slug: "revenue-retention-calculator",
+  },
+  {
     category: "audio",
     name: "เครื่องคำนวณระยะเวลาก้อง (RT60)",
     slug: "reverberation-time-calculator",

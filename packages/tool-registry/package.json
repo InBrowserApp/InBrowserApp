@@ -1139,6 +1139,7 @@
     "@tool/resistor-combination-calculator": "workspace:*",
     "@tool/resize-pdf-pages": "workspace:*",
     "@tool/retirement-calculator": "workspace:*",
+    "@tool/revenue-retention-calculator": "workspace:*",
     "@tool/reverberation-time-calculator": "workspace:*",
     "@tool/reverse-ip-lookup": "workspace:*",
     "@tool/reverse-text": "workspace:*",

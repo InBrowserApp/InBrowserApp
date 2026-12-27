@@ -5663,6 +5663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "retirement-calculator",
   },
   {
+    category: "finance",
+    name: "매출 유지율 계산기(NRR·GRR)",
+    slug: "revenue-retention-calculator",
+  },
+  {
     category: "audio",
     name: "잔향 시간 계산기",
     slug: "reverberation-time-calculator",

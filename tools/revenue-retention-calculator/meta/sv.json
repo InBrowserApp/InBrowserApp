@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna intäktsretention (NRR och GRR)",
+  "description": "Beräkna NRR och GRR från total MRR eller ARR eller två kolumner med intäkter per kund. Se hur uppgraderingar väger upp nedgraderingar och uppsägningar."
+}

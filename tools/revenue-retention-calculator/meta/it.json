@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo della retention dei ricavi (NRR e GRR)",
+  "description": "Calcola la retention netta e lorda dei ricavi dai totali MRR o ARR o da due colonne per cliente. Verifica se gli upgrade compensano downgrade e disdette."
+}

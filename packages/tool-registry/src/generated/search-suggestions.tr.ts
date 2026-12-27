@@ -5663,6 +5663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "retirement-calculator",
   },
   {
+    category: "finance",
+    name: "Gelir elde tutma oranı hesaplama (NRR ve GRR)",
+    slug: "revenue-retention-calculator",
+  },
+  {
     category: "audio",
     name: "Çınlama Süresi Hesaplayıcısı",
     slug: "reverberation-time-calculator",
