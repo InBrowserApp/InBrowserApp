@@ -4,7 +4,7 @@ Wklej tekst ze strony internetowej, pliku PDF lub arkusza. Domyślnie narzędzie
 
 ## Oczyść komórki bez przesuwania kolumn
 
-Gdy kopiujesz zakres z Excela lub Arkuszy Google, w schowku komórki są zwykle oddzielone tabulatorami, a wiersze znakami nowego wiersza. Pozostaw zamianę tabulatorów wyłączoną, aby oczyścić każdą komórkę osobno. Dwa kolejne tabulatory nadal wyznaczają pustą kolumnę, więc wynik można wkleić w ten sam zakres.
+Gdy kopiujesz zakres z Excela lub Arkuszy Google, w schowku komórki są zwykle oddzielone tabulatorami, a wiersze znakami nowego wiersza. Pozostaw zamianę tabulatorów wyłączoną, aby oczyścić każdą komórkę osobno. Dwa kolejne tabulatory nadal wyznaczają pustą kolumnę, więc wynik można wkleić w ten sam zakres. Dane są przetwarzane jako zwykły tekst, więc sprawdź podgląd, jeśli w samej komórce jest tabulator lub znak nowego wiersza.
 
 Aby zamienić tabelę w wiersze zwykłego tekstu, zastąp tabulatory spacjami i pozostaw włączone łączenie spacji. Jeśli chcesz usunąć tylko skrajne spacje, wyłącz zarówno łączenie spacji, jak i zamianę spacji nierozdzielających. Sprawdź w podglądzie wcięcia kodu i wyrównanie danych o stałej szerokości pól.
 

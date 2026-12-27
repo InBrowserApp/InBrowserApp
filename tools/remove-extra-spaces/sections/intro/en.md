@@ -4,7 +4,7 @@ Paste text from a web page, a PDF or a spreadsheet. By default, the tool removes
 
 ## Trim spreadsheet cells and keep columns
 
-Copy a range from Excel or Google Sheets. The clipboard usually puts a tab between cells and a line break between rows. Leave tab conversion off to trim each cell separately. Two consecutive tabs still mark an empty column, so you can paste the result back into the same grid.
+Copy a range from Excel or Google Sheets. The clipboard usually puts a tab between cells and a line break between rows. Leave tab conversion off to trim each cell separately. Two consecutive tabs still mark an empty column, so you can paste the result back into the same grid. This is plain text, so check the preview if a cell itself contains a tab or line break.
 
 To turn a table into plain lines of words, convert tabs to spaces and keep the repeated-space option on. To remove only leading and trailing spaces, turn off both repeated-space and nonbreaking-space replacement. Check the preview before cleaning code or fixed-width data where indentation and alignment matter.
 

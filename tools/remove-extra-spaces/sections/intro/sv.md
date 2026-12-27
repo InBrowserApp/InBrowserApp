@@ -4,7 +4,7 @@ Klistra in text från en webbsida, en pdf eller ett kalkylblad. Som standard tas
 
 ## Rensa celler utan att flytta kolumner
 
-När du kopierar ett område från Excel eller Google Kalkylark skiljer urklipp vanligtvis cellerna åt med tabbar och raderna med radbrytningar. Låt tabbkonverteringen vara avstängd för att rensa varje cell för sig. Två tabbar i följd markerar fortfarande en tom kolumn, så resultatet kan klistras in i samma område.
+När du kopierar ett område från Excel eller Google Kalkylark skiljer urklipp vanligtvis cellerna åt med tabbar och raderna med radbrytningar. Låt tabbkonverteringen vara avstängd för att rensa varje cell för sig. Två tabbar i följd markerar fortfarande en tom kolumn, så resultatet kan klistras in i samma område. Uppgifterna behandlas som ren text, så kontrollera förhandsvisningen om en cell innehåller en tabb eller radbrytning.
 
 För att få vanliga textrader kan du omvandla tabbar till mellanslag och låta flera mellanslag slås ihop. Vill du bara rensa i början och slutet, stäng av både sammanslagningen och ersättningen av hårda mellanslag. Kontrollera indrag och justering i förhandsvisningen när du arbetar med kod eller data med fast fältbredd.
 

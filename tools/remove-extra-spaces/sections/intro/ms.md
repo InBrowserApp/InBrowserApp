@@ -4,7 +4,7 @@ Tampal teks daripada halaman web, PDF atau hamparan. Secara lalai, alat ini memb
 
 ## Bersihkan sel tanpa mengubah kedudukan lajur
 
-Apabila anda menyalin julat daripada Excel atau Google Sheets, papan klip biasanya menggunakan tab antara sel dan pemisah baris antara baris. Biarkan penukaran tab dimatikan untuk membersihkan setiap sel secara berasingan. Dua tab berturutan masih menandakan lajur kosong. Anda boleh menampal hasilnya semula ke dalam julat yang sama.
+Apabila anda menyalin julat daripada Excel atau Google Sheets, papan klip biasanya menggunakan tab antara sel dan pemisah baris antara baris. Biarkan penukaran tab dimatikan untuk membersihkan setiap sel secara berasingan. Dua tab berturutan masih menandakan lajur kosong. Anda boleh menampal hasilnya semula ke dalam julat yang sama. Data diproses sebagai teks biasa, jadi semak pratonton jika sel itu sendiri mengandungi tab atau pemisah baris.
 
 Untuk menukar jadual kepada baris teks biasa, tukar tab kepada ruang dan biarkan pilihan penggabungan ruang dihidupkan. Untuk membuang ruang di awal dan akhir sahaja, matikan penggabungan ruang dan penggantian ruang tanpa putus. Semak inden kod dan penjajaran data berlebar tetap dalam pratonton.
 

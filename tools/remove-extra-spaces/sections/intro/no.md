@@ -4,7 +4,7 @@ Lim inn tekst fra en nettside, en PDF eller et regneark. Som standard fjernes me
 
 ## Rydd i cellene og behold kolonnene
 
-Når du kopierer et område fra Excel eller Google Regneark, skiller utklippstavlen vanligvis celler med tabulatorer og rader med linjeskift. La omgjøring av tabulatorer være avslått for å behandle hver celle for seg. To tabulatorer på rad markerer fortsatt en tom kolonne, så du kan lime resultatet tilbake i samme område.
+Når du kopierer et område fra Excel eller Google Regneark, skiller utklippstavlen vanligvis celler med tabulatorer og rader med linjeskift. La omgjøring av tabulatorer være avslått for å behandle hver celle for seg. To tabulatorer på rad markerer fortsatt en tom kolonne, så du kan lime resultatet tilbake i samme område. Dataene behandles som ren tekst, så sjekk forhåndsvisningen hvis en celle inneholder en tabulator eller et linjeskift.
 
 Vil du gjøre tabellen om til vanlige tekstlinjer, gjør du tabulatorer om til mellomrom og lar flere mellomrom bli til ett. Hvis du bare vil fjerne mellomrom i starten og slutten, slår du av både sammenslåing og erstatning av harde mellomrom. Kontroller innrykk og justering i forhåndsvisningen for kode og data med fast feltbredde.
 

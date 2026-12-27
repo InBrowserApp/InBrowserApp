@@ -4,7 +4,7 @@ Pega texto de una página web, un PDF o una hoja de cálculo. De forma predeterm
 
 ## Limpiar celdas y conservar las columnas
 
-Al copiar un rango de Excel o de Hojas de cálculo de Google, el portapapeles suele separar las celdas con tabulaciones y las filas con saltos de línea. Deja desactivada la conversión de tabulaciones para limpiar cada celda por separado. Dos tabulaciones seguidas siguen indicando una columna vacía, así que puedes pegar los datos en el mismo rango.
+Al copiar un rango de Excel o de Hojas de cálculo de Google, el portapapeles suele separar las celdas con tabulaciones y las filas con saltos de línea. Deja desactivada la conversión de tabulaciones para limpiar cada celda por separado. Dos tabulaciones seguidas siguen indicando una columna vacía, así que puedes pegar los datos en el mismo rango. Como se procesa texto sin formato, revisa la vista previa si una celda contiene una tabulación o un salto de línea.
 
 Para convertir la tabla en líneas de texto, transforma las tabulaciones en espacios y mantén activa la reducción de espacios consecutivos. Para quitar solo los espacios iniciales y finales, desactiva tanto esa reducción como la sustitución de espacios de no separación. Si trabajas con código o datos de ancho fijo, comprueba la sangría y la alineación en la vista previa.
 

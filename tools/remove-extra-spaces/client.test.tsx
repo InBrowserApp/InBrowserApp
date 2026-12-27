@@ -1,3 +1,4 @@
+import { renderToString } from "react-dom/server"
 import { afterEach, expect, test, vi } from "vitest"
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
@@ -70,4 +71,18 @@ test("shows change status, exports UTF-8, clears and recovers from oversize inpu
   edit(" OK ")
   expect(screen.queryByRole("alert")).toBeNull()
   expect(output.value).toBe("OK")
+})
+
+test("keeps text pasted before hydration when settings change", () => {
+  const view = <RemoveExtraSpaces lang="en" messages={m} />
+  const container = document.body.appendChild(document.createElement("div"))
+  container.innerHTML = renderToString(view)
+  const text = "  Before   hydration  "
+  fireEvent.change(screen.getByLabelText(m.source), { target: { value: text } })
+  render(view, { container, hydrate: true })
+  const output = screen.getByLabelText(m.result) as HTMLTextAreaElement
+  expect(output.value).toBe("Before hydration")
+  fireEvent.click(screen.getByRole("checkbox", { name: m.collapse }))
+  expect(output.value).toBe("Before   hydration")
+  expect(screen.getByLabelText(m.source)).toHaveProperty("value", text)
 })

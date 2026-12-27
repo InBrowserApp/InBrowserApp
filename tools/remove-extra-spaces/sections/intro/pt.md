@@ -4,7 +4,7 @@ Cole texto de uma página da web, de um PDF ou de uma planilha. Por padrão, a f
 
 ## Limpar as células sem deslocar as colunas
 
-Ao copiar um intervalo do Excel ou do Planilhas Google, a área de transferência geralmente separa as células por tabulações e as linhas por quebras de linha. Deixe a conversão de tabulações desativada para limpar cada célula separadamente. Duas tabulações seguidas continuam indicando uma coluna vazia, o que permite colar o resultado no mesmo intervalo.
+Ao copiar um intervalo do Excel ou do Planilhas Google, a área de transferência geralmente separa as células por tabulações e as linhas por quebras de linha. Deixe a conversão de tabulações desativada para limpar cada célula separadamente. Duas tabulações seguidas continuam indicando uma coluna vazia, o que permite colar o resultado no mesmo intervalo. Como os dados são tratados como texto simples, confira a prévia se houver uma tabulação ou quebra de linha dentro de uma célula.
 
 Para transformar a tabela em linhas de texto, converta tabulações em espaços e mantenha a redução de espaços consecutivos ativada. Para remover apenas os espaços iniciais e finais, desative essa redução e a substituição de espaços não separáveis. Confira o recuo e o alinhamento na prévia ao limpar código ou dados de largura fixa.
 

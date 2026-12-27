@@ -4,7 +4,7 @@ Collez du texte provenant d’une page web, d’un PDF ou d’un tableur. Par d�
 
 ## Nettoyer les cellules sans décaler les colonnes
 
-Quand vous copiez une plage depuis Excel ou Google Sheets, le presse-papiers sépare généralement les cellules par des tabulations et les lignes par des sauts de ligne. Laissez la conversion des tabulations désactivée pour traiter chaque cellule séparément. Deux tabulations consécutives délimitent toujours une colonne vide. Vous pouvez donc recoller le résultat dans la même plage.
+Quand vous copiez une plage depuis Excel ou Google Sheets, le presse-papiers sépare généralement les cellules par des tabulations et les lignes par des sauts de ligne. Laissez la conversion des tabulations désactivée pour traiter chaque cellule séparément. Deux tabulations consécutives délimitent toujours une colonne vide. Vous pouvez donc recoller le résultat dans la même plage. Le traitement se fait en texte brut, donc vérifiez l’aperçu si une cellule contient elle-même une tabulation ou un saut de ligne.
 
 Pour transformer le tableau en lignes de texte, convertissez les tabulations en espaces et gardez la réduction des espaces successives activée. Pour ne supprimer que les espaces aux extrémités, désactivez cette réduction et le remplacement des espaces insécables. Vérifiez les retraits et l’alignement dans l’aperçu pour le code ou les données à largeur fixe.
 

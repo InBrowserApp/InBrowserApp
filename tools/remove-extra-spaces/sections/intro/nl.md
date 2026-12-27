@@ -4,7 +4,7 @@ Plak tekst van een webpagina, uit een pdf of uit een spreadsheet. Standaard verd
 
 ## Cellen opschonen zonder kolommen te verschuiven
 
-Als je een bereik uit Excel of Google Spreadsheets kopieert, staan op het klembord meestal tabs tussen de cellen en regeleinden tussen de rijen. Laat het omzetten van tabs uit om elke cel apart op te schonen. Twee opeenvolgende tabs geven nog steeds een lege kolom aan. Je kunt de uitkomst dus in hetzelfde bereik terugplakken.
+Als je een bereik uit Excel of Google Spreadsheets kopieert, staan op het klembord meestal tabs tussen de cellen en regeleinden tussen de rijen. Laat het omzetten van tabs uit om elke cel apart op te schonen. Twee opeenvolgende tabs geven nog steeds een lege kolom aan. Je kunt de uitkomst dus in hetzelfde bereik terugplakken. Omdat de gegevens als platte tekst worden verwerkt, is het verstandig het voorbeeld te controleren als een cel zelf een tab of regeleinde bevat.
 
 Voor gewone tekstregels zet je tabs om in spaties en laat je opeenvolgende spaties samenvoegen. Wil je alleen spaties aan de uiteinden weghalen, schakel dan zowel het samenvoegen als het vervangen van vaste spaties uit. Controleer in het voorbeeld de inspringing van code en de uitlijning van gegevens met vaste veldbreedtes.
 

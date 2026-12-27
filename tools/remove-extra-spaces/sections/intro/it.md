@@ -4,7 +4,7 @@ Incolla testo da una pagina web, da un PDF o da un foglio di calcolo. Per impost
 
 ## Ripulire le celle senza spostare le colonne
 
-Quando copi un intervallo da Excel o Fogli Google, negli appunti le celle sono di solito separate da tabulazioni e le righe da un a capo. Lascia disattivata la conversione delle tabulazioni per ripulire ogni cella separatamente. Due tabulazioni consecutive continuano a indicare una colonna vuota, così puoi incollare il risultato nello stesso intervallo.
+Quando copi un intervallo da Excel o Fogli Google, negli appunti le celle sono di solito separate da tabulazioni e le righe da un a capo. Lascia disattivata la conversione delle tabulazioni per ripulire ogni cella separatamente. Due tabulazioni consecutive continuano a indicare una colonna vuota, così puoi incollare il risultato nello stesso intervallo. Poiché i dati vengono trattati come testo semplice, controlla l’anteprima se una cella contiene una tabulazione o un a capo.
 
 Per ottenere semplici righe di testo, converti le tabulazioni in spazi e mantieni attiva la riduzione degli spazi consecutivi. Per togliere solo gli spazi iniziali e finali, disattiva sia la riduzione sia la sostituzione degli spazi unificatori. Controlla nell’anteprima i rientri del codice e l’allineamento dei dati a larghezza fissa.
 

@@ -4,7 +4,7 @@ Dán văn bản từ trang web, tệp PDF hoặc bảng tính. Theo mặc địn
 
 ## Làm sạch từng ô mà không làm lệch cột
 
-Khi bạn sao chép một vùng từ Excel hoặc Google Trang tính, bảng nhớ tạm thường dùng ký tự tab để ngăn cách các ô và dấu xuống dòng để tách các hàng. Giữ tùy chọn đổi tab ở trạng thái tắt để xử lý riêng từng ô. Hai tab liên tiếp vẫn đánh dấu một cột trống nên bạn có thể dán kết quả vào đúng vùng ban đầu.
+Khi bạn sao chép một vùng từ Excel hoặc Google Trang tính, bảng nhớ tạm thường dùng ký tự tab để ngăn cách các ô và dấu xuống dòng để tách các hàng. Giữ tùy chọn đổi tab ở trạng thái tắt để xử lý riêng từng ô. Hai tab liên tiếp vẫn đánh dấu một cột trống nên bạn có thể dán kết quả vào đúng vùng ban đầu. Dữ liệu được xử lý dưới dạng văn bản thuần túy, nên hãy kiểm tra bản xem trước nếu trong ô có ký tự tab hoặc dấu xuống dòng.
 
 Để chuyển bảng thành các dòng văn bản thuần túy, hãy đổi tab thành khoảng trắng và giữ tùy chọn gộp khoảng trắng. Nếu chỉ muốn xóa khoảng trắng ở đầu và cuối, hãy tắt cả tùy chọn gộp và thay khoảng trắng không ngắt. Khi xử lý mã hoặc dữ liệu có độ rộng cố định, hãy kiểm tra cách thụt lề và căn chỉnh trong bản xem trước.
 

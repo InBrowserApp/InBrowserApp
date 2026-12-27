@@ -1,4 +1,4 @@
-import { useId, useRef, useState } from "react"
+import { useCallback, useId, useRef, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Card, CardContent } from "@workspace/ui/components/ui/card"
@@ -26,6 +26,11 @@ export default function RemoveExtraSpaces({
   const id = useId()
   const source = useRef<HTMLTextAreaElement>(null)
   const [text, setText] = useState("")
+  const readInput = useCallback((node: HTMLTextAreaElement | null) => {
+    source.current = node
+    // Preserve text pasted before hydration.
+    if (node) setText(node.value)
+  }, [])
   const [options, setOptions] = useState(defaults)
   const tooLong = text.length > inputLimit
   const result = tooLong ? "" : cleanSpaces(text, options)
@@ -54,7 +59,7 @@ export default function RemoveExtraSpaces({
           </div>
           <Textarea
             id={id}
-            ref={source}
+            ref={readInput}
             value={text}
             dir="auto"
             spellCheck={false}

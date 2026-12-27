@@ -4,7 +4,7 @@ Bir web sayfasından, PDF’den veya elektronik tablodan metin yapıştırın. V
 
 ## Sütunları kaydırmadan hücreleri temizleyin
 
-Excel veya Google E-Tablolar’dan bir aralık kopyaladığınızda panoda genellikle hücreler sekmeyle, satırlar satır sonuyla ayrılır. Her hücreyi ayrı temizlemek için sekme dönüşümünü kapalı tutun. Art arda iki sekme hâlâ boş bir sütunu gösterir. Böylece sonucu aynı aralığa geri yapıştırabilirsiniz.
+Excel veya Google E-Tablolar’dan bir aralık kopyaladığınızda panoda genellikle hücreler sekmeyle, satırlar satır sonuyla ayrılır. Her hücreyi ayrı temizlemek için sekme dönüşümünü kapalı tutun. Art arda iki sekme hâlâ boş bir sütunu gösterir. Böylece sonucu aynı aralığa geri yapıştırabilirsiniz. Veriler düz metin olarak işlendiğinden hücrenin içinde sekme veya satır sonu varsa önizlemeyi kontrol edin.
 
 Tabloyu düz metin satırlarına dönüştürmek için sekmeleri boşluğa çevirin ve tekrarlanan boşlukları teke indirme seçeneğini açık tutun. Yalnızca baştaki ve sondaki boşlukları silmek için hem bu seçeneği hem de bölünemez boşlukları değiştirmeyi kapatın. Kod veya sabit genişlikli verilerde girinti ve hizalamayı önizlemede kontrol edin.
 

@@ -4,7 +4,7 @@ Tempel teks dari halaman web, PDF, atau spreadsheet. Secara default, alat ini me
 
 ## Bersihkan sel tanpa menggeser kolom
 
-Saat Anda menyalin rentang dari Excel atau Google Spreadsheet, papan klip biasanya memisahkan sel dengan tab dan baris dengan karakter baris baru. Biarkan konversi tab nonaktif agar setiap sel dibersihkan secara terpisah. Dua tab berturut-turut tetap menandai kolom kosong sehingga hasilnya dapat ditempel kembali ke rentang yang sama.
+Saat Anda menyalin rentang dari Excel atau Google Spreadsheet, papan klip biasanya memisahkan sel dengan tab dan baris dengan karakter baris baru. Biarkan konversi tab nonaktif agar setiap sel dibersihkan secara terpisah. Dua tab berturut-turut tetap menandai kolom kosong sehingga hasilnya dapat ditempel kembali ke rentang yang sama. Karena data diproses sebagai teks biasa, periksa pratinjau jika ada tab atau baris baru di dalam sel.
 
 Untuk mengubah tabel menjadi baris teks biasa, ubah tab menjadi spasi dan biarkan penggabungan spasi aktif. Jika hanya ingin menghapus spasi di awal dan akhir, nonaktifkan penggabungan spasi dan penggantian spasi tak terputus. Periksa indentasi kode dan perataan data berlebar tetap di pratinjau.
 

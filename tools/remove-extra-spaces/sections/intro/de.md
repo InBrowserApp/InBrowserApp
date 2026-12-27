@@ -4,7 +4,7 @@ Füge Text aus einer Webseite, einer PDF-Datei oder einer Tabelle ein. Standardm
 
 ## Zellen bereinigen, ohne Spalten zu verschieben
 
-Beim Kopieren eines Bereichs aus Excel oder Google Tabellen trennt die Zwischenablage Zellen meist durch Tabulatoren und Zeilen durch Umbrüche. Lass die Umwandlung von Tabulatoren ausgeschaltet, damit jede Zelle einzeln bereinigt wird. Zwei aufeinanderfolgende Tabulatoren markieren weiterhin eine leere Spalte. So passt das Ergebnis wieder in den ursprünglichen Bereich.
+Beim Kopieren eines Bereichs aus Excel oder Google Tabellen trennt die Zwischenablage Zellen meist durch Tabulatoren und Zeilen durch Umbrüche. Lass die Umwandlung von Tabulatoren ausgeschaltet, damit jede Zelle einzeln bereinigt wird. Zwei aufeinanderfolgende Tabulatoren markieren weiterhin eine leere Spalte. So passt das Ergebnis wieder in den ursprünglichen Bereich. Da die Daten als reiner Text verarbeitet werden, prüfe die Vorschau, wenn eine Zelle selbst Tabulatoren oder Zeilenumbrüche enthält.
 
 Für einfachen Text mit durch Leerzeichen getrennten Wörtern wandle Tabulatoren um und lasse das Zusammenfassen von Leerzeichen aktiviert. Willst du nur die äußeren Leerzeichen entfernen, deaktiviere das Zusammenfassen und das Ersetzen geschützter Leerzeichen. Prüfe bei Code und Daten mit festen Feldbreiten die Einrückung und Ausrichtung in der Vorschau.
 
