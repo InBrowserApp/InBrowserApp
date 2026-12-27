@@ -42112,6 +42112,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "csv-to-aiken-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["text"],
+    icon: "list-todo",
+    tags: [
+      "CSV to Aiken",
+      "Moodle quiz",
+      "Excel to Aiken",
+      "multiple choice questions",
+      "question bank",
+      "TSV",
+      "MCQ",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل CSV إلى Aiken",
+        description:
+          "حوّل أسئلة CSV أو جداول البيانات إلى صيغة Aiken في Moodle، وتحقق من الإجابات ونزّل ملف TXT بترميز UTF-8 محليًا.",
+      },
+      de: {
+        name: "CSV-zu-Aiken-Konverter",
+        description:
+          "CSV- oder Tabellenfragen in das Moodle-Aiken-Format umwandeln, Lösungsschlüssel prüfen und eine UTF-8-TXT-Datei lokal herunterladen.",
+      },
+      en: {
+        name: "CSV to Aiken Converter",
+        description:
+          "Convert CSV or pasted spreadsheet questions to Moodle Aiken format. Check answer keys, preview multiple-choice questions and download a UTF-8 TXT file locally.",
+      },
+      es: {
+        name: "Convertidor de CSV a Aiken",
+        description:
+          "Convierte preguntas CSV o de una hoja de cálculo al formato Aiken de Moodle, comprueba las respuestas y descarga un archivo TXT UTF-8 localmente.",
+      },
+      fr: {
+        name: "Convertisseur CSV vers Aiken",
+        description:
+          "Convertissez des questions CSV ou de tableur au format Aiken de Moodle, vérifiez les réponses et téléchargez un fichier TXT UTF-8 localement.",
+      },
+      he: {
+        name: "ממיר CSV ל־Aiken",
+        description:
+          "המרת שאלות מקובץ CSV או מגיליון לפורמט Aiken של Moodle, בדיקת תשובות והורדת קובץ TXT מקומי בקידוד UTF-8.",
+      },
+      hi: {
+        name: "CSV से Aiken कनवर्टर",
+        description:
+          "CSV या स्प्रेडशीट के प्रश्नों को Moodle Aiken प्रारूप में बदलें, उत्तर जाँचें और UTF-8 TXT फ़ाइल स्थानीय रूप से डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter CSV ke Aiken",
+        description:
+          "Ubah soal CSV atau spreadsheet yang ditempel menjadi format Aiken Moodle. Periksa kunci jawaban, pratinjau soal pilihan ganda, dan unduh file TXT UTF-8 secara lokal.",
+      },
+      it: {
+        name: "Convertitore da CSV a Aiken",
+        description:
+          "Converti domande CSV o da fogli di calcolo nel formato Aiken di Moodle, controlla le risposte e scarica localmente un file TXT UTF-8.",
+      },
+      ja: {
+        name: "CSVからAikenへの変換",
+        description:
+          "CSVや貼り付けた表計算の問題をMoodleのAiken形式に変換します。正解を確認し、選択問題をプレビューしてUTF-8のTXTファイルを端末にダウンロードできます。",
+      },
+      ko: {
+        name: "CSV를 Aiken으로 변환",
+        description:
+          "CSV 또는 붙여 넣은 스프레드시트 문제를 Moodle Aiken 형식으로 변환합니다. 정답을 확인하고 객관식 문제를 미리 본 뒤 UTF-8 TXT 파일을 기기에 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar CSV kepada Aiken",
+        description:
+          "Tukar soalan CSV atau hamparan yang ditampal kepada format Aiken Moodle. Semak jawapan, pratonton soalan aneka pilihan dan muat turun fail TXT UTF-8 secara setempat.",
+      },
+      nl: {
+        name: "CSV naar Aiken converteren",
+        description:
+          "Zet CSV- of spreadsheetvragen om naar Moodle Aiken, controleer antwoorden en download lokaal een UTF-8-TXT-bestand.",
+      },
+      no: {
+        name: "CSV til Aiken-konverterer",
+        description:
+          "Konverter spørsmål fra CSV eller regneark til Moodle Aiken-format, kontroller svarene og last ned en lokal TXT-fil i UTF-8.",
+      },
+      pl: {
+        name: "Konwerter CSV na Aiken",
+        description:
+          "Konwertuj pytania z CSV lub arkusza do formatu Aiken Moodle, sprawdź odpowiedzi i pobierz lokalnie plik TXT w UTF-8.",
+      },
+      pt: {
+        name: "Conversor de CSV para Aiken",
+        description:
+          "Converta perguntas de CSV ou planilha para o formato Aiken do Moodle, confira as respostas e baixe localmente um arquivo TXT UTF-8.",
+      },
+      ru: {
+        name: "Конвертер CSV в Aiken",
+        description:
+          "Преобразуйте вопросы из CSV или таблицы в формат Aiken для Moodle, проверьте ответы и скачайте локальный TXT-файл UTF-8.",
+      },
+      sv: {
+        name: "Konvertera CSV till Aiken",
+        description:
+          "Konvertera CSV- eller kalkylbladsfrågor till Moodles Aiken-format, kontrollera svaren och hämta en UTF-8-kodad TXT-fil lokalt.",
+      },
+      th: {
+        name: "ตัวแปลง CSV เป็น Aiken",
+        description:
+          "แปลงคำถามจาก CSV หรือตารางที่วางเป็นรูปแบบ Aiken ของ Moodle ตรวจคำตอบ ดูตัวอย่างคำถามแบบเลือกตอบ และดาวน์โหลดไฟล์ TXT แบบ UTF-8 ในเครื่อง",
+      },
+      tr: {
+        name: "CSV’den Aiken’a Dönüştürücü",
+        description:
+          "CSV veya hesap tablosu sorularını Moodle Aiken formatına dönüştürün, cevapları kontrol edin ve yerel olarak UTF-8 TXT dosyası indirin.",
+      },
+      vi: {
+        name: "Chuyển đổi CSV sang Aiken",
+        description:
+          "Chuyển câu hỏi CSV hoặc bảng tính đã dán sang định dạng Aiken của Moodle. Kiểm tra đáp án, xem trước câu hỏi trắc nghiệm và tải tệp TXT UTF-8 về máy.",
+      },
+      "zh-CN": {
+        name: "CSV 转 Aiken 转换器",
+        description:
+          "将 CSV 或粘贴的电子表格题目转换为 Moodle Aiken 格式。检查答案、预览选择题并在本地下载 UTF-8 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 Aiken 轉換器",
+        description:
+          "將 CSV 或貼上的試算表題目轉換為 Moodle Aiken 格式。檢查答案、預覽選擇題並在本機下載 UTF-8 TXT 檔案。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "csv-editor",
+      "spreadsheet-data-export",
+      "flashcard-maker",
+      "csv-to-text-template",
+    ],
+  },
+  {
     slug: "csv-to-gpx-converter",
     category: "geo",
     secondaryCategories: ["spreadsheet"],
@@ -246187,6 +246326,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "join-csv-files",
       "csv-editor",
       "csv-random-sampler",
+    ],
+  },
+  "csv-to-aiken-converter": {
+    slug: "csv-to-aiken-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["text"],
+    icon: "list-todo",
+    tags: [
+      "CSV to Aiken",
+      "Moodle quiz",
+      "Excel to Aiken",
+      "multiple choice questions",
+      "question bank",
+      "TSV",
+      "MCQ",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل CSV إلى Aiken",
+        description:
+          "حوّل أسئلة CSV أو جداول البيانات إلى صيغة Aiken في Moodle، وتحقق من الإجابات ونزّل ملف TXT بترميز UTF-8 محليًا.",
+      },
+      de: {
+        name: "CSV-zu-Aiken-Konverter",
+        description:
+          "CSV- oder Tabellenfragen in das Moodle-Aiken-Format umwandeln, Lösungsschlüssel prüfen und eine UTF-8-TXT-Datei lokal herunterladen.",
+      },
+      en: {
+        name: "CSV to Aiken Converter",
+        description:
+          "Convert CSV or pasted spreadsheet questions to Moodle Aiken format. Check answer keys, preview multiple-choice questions and download a UTF-8 TXT file locally.",
+      },
+      es: {
+        name: "Convertidor de CSV a Aiken",
+        description:
+          "Convierte preguntas CSV o de una hoja de cálculo al formato Aiken de Moodle, comprueba las respuestas y descarga un archivo TXT UTF-8 localmente.",
+      },
+      fr: {
+        name: "Convertisseur CSV vers Aiken",
+        description:
+          "Convertissez des questions CSV ou de tableur au format Aiken de Moodle, vérifiez les réponses et téléchargez un fichier TXT UTF-8 localement.",
+      },
+      he: {
+        name: "ממיר CSV ל־Aiken",
+        description:
+          "המרת שאלות מקובץ CSV או מגיליון לפורמט Aiken של Moodle, בדיקת תשובות והורדת קובץ TXT מקומי בקידוד UTF-8.",
+      },
+      hi: {
+        name: "CSV से Aiken कनवर्टर",
+        description:
+          "CSV या स्प्रेडशीट के प्रश्नों को Moodle Aiken प्रारूप में बदलें, उत्तर जाँचें और UTF-8 TXT फ़ाइल स्थानीय रूप से डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter CSV ke Aiken",
+        description:
+          "Ubah soal CSV atau spreadsheet yang ditempel menjadi format Aiken Moodle. Periksa kunci jawaban, pratinjau soal pilihan ganda, dan unduh file TXT UTF-8 secara lokal.",
+      },
+      it: {
+        name: "Convertitore da CSV a Aiken",
+        description:
+          "Converti domande CSV o da fogli di calcolo nel formato Aiken di Moodle, controlla le risposte e scarica localmente un file TXT UTF-8.",
+      },
+      ja: {
+        name: "CSVからAikenへの変換",
+        description:
+          "CSVや貼り付けた表計算の問題をMoodleのAiken形式に変換します。正解を確認し、選択問題をプレビューしてUTF-8のTXTファイルを端末にダウンロードできます。",
+      },
+      ko: {
+        name: "CSV를 Aiken으로 변환",
+        description:
+          "CSV 또는 붙여 넣은 스프레드시트 문제를 Moodle Aiken 형식으로 변환합니다. 정답을 확인하고 객관식 문제를 미리 본 뒤 UTF-8 TXT 파일을 기기에 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar CSV kepada Aiken",
+        description:
+          "Tukar soalan CSV atau hamparan yang ditampal kepada format Aiken Moodle. Semak jawapan, pratonton soalan aneka pilihan dan muat turun fail TXT UTF-8 secara setempat.",
+      },
+      nl: {
+        name: "CSV naar Aiken converteren",
+        description:
+          "Zet CSV- of spreadsheetvragen om naar Moodle Aiken, controleer antwoorden en download lokaal een UTF-8-TXT-bestand.",
+      },
+      no: {
+        name: "CSV til Aiken-konverterer",
+        description:
+          "Konverter spørsmål fra CSV eller regneark til Moodle Aiken-format, kontroller svarene og last ned en lokal TXT-fil i UTF-8.",
+      },
+      pl: {
+        name: "Konwerter CSV na Aiken",
+        description:
+          "Konwertuj pytania z CSV lub arkusza do formatu Aiken Moodle, sprawdź odpowiedzi i pobierz lokalnie plik TXT w UTF-8.",
+      },
+      pt: {
+        name: "Conversor de CSV para Aiken",
+        description:
+          "Converta perguntas de CSV ou planilha para o formato Aiken do Moodle, confira as respostas e baixe localmente um arquivo TXT UTF-8.",
+      },
+      ru: {
+        name: "Конвертер CSV в Aiken",
+        description:
+          "Преобразуйте вопросы из CSV или таблицы в формат Aiken для Moodle, проверьте ответы и скачайте локальный TXT-файл UTF-8.",
+      },
+      sv: {
+        name: "Konvertera CSV till Aiken",
+        description:
+          "Konvertera CSV- eller kalkylbladsfrågor till Moodles Aiken-format, kontrollera svaren och hämta en UTF-8-kodad TXT-fil lokalt.",
+      },
+      th: {
+        name: "ตัวแปลง CSV เป็น Aiken",
+        description:
+          "แปลงคำถามจาก CSV หรือตารางที่วางเป็นรูปแบบ Aiken ของ Moodle ตรวจคำตอบ ดูตัวอย่างคำถามแบบเลือกตอบ และดาวน์โหลดไฟล์ TXT แบบ UTF-8 ในเครื่อง",
+      },
+      tr: {
+        name: "CSV’den Aiken’a Dönüştürücü",
+        description:
+          "CSV veya hesap tablosu sorularını Moodle Aiken formatına dönüştürün, cevapları kontrol edin ve yerel olarak UTF-8 TXT dosyası indirin.",
+      },
+      vi: {
+        name: "Chuyển đổi CSV sang Aiken",
+        description:
+          "Chuyển câu hỏi CSV hoặc bảng tính đã dán sang định dạng Aiken của Moodle. Kiểm tra đáp án, xem trước câu hỏi trắc nghiệm và tải tệp TXT UTF-8 về máy.",
+      },
+      "zh-CN": {
+        name: "CSV 转 Aiken 转换器",
+        description:
+          "将 CSV 或粘贴的电子表格题目转换为 Moodle Aiken 格式。检查答案、预览选择题并在本地下载 UTF-8 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 Aiken 轉換器",
+        description:
+          "將 CSV 或貼上的試算表題目轉換為 Moodle Aiken 格式。檢查答案、預覽選擇題並在本機下載 UTF-8 TXT 檔案。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "csv-editor",
+      "spreadsheet-data-export",
+      "flashcard-maker",
+      "csv-to-text-template",
     ],
   },
   "csv-to-gpx-converter": {

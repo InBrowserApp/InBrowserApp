@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera CSV till Aiken",
+  "description": "Konvertera CSV- eller kalkylbladsfrågor till Moodles Aiken-format, kontrollera svaren och hämta en UTF-8-kodad TXT-fil lokalt."
+}
