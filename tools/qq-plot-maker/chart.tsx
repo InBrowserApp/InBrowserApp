@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef, type Ref } from "react"
+import { memo, useLayoutEffect, useRef, type Ref } from "react"
 import type { Comparison } from "./core/quantiles"
 import type { Messages } from "./client"
 
@@ -48,7 +48,7 @@ function Caption({
   )
 }
 
-export function Plot({
+export const Plot = memo(function Plot({
   svg,
   result,
   two,
@@ -75,7 +75,7 @@ export function Plot({
     maximumFractionDigits: 6,
     useGrouping: false,
   })
-  const zTick = new Intl.NumberFormat(lang, { maximumFractionDigits: 2 })
+  const short = new Intl.NumberFormat(lang, { maximumFractionDigits: 2 })
   const detailed = new Intl.NumberFormat(lang, {
     maximumFractionDigits: 8,
     useGrouping: false,
@@ -104,7 +104,7 @@ export function Plot({
         <Caption
           x={line ? 211 : 398}
           y={82}
-          text={m.pairs + " · " + points.length.toLocaleString(lang)}
+          text={m.pairs + " · " + short.format(points.length)}
           max={240}
         />
         {line && (
@@ -133,7 +133,7 @@ export function Plot({
             (range[0] * (4 - i) + range[1] * i) / 4
           const horizontal = two
             ? tick.format(value(x))
-            : zTick.format(i === 2 ? 0 : value(x))
+            : short.format(i === 2 ? 0 : value(x))
           return (
             <g key={i}>
               <path
@@ -189,7 +189,7 @@ export function Plot({
             strokeWidth={1.5}
           >
             <title>
-              {(i + 1).toLocaleString(lang) +
+              {short.format(i + 1) +
                 " · (" +
                 detailed.format(p.x) +
                 ", " +
@@ -201,4 +201,4 @@ export function Plot({
       </svg>
     </div>
   )
-}
+})

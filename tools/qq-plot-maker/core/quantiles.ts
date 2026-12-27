@@ -8,8 +8,9 @@ export function parse(raw: string, lang: string) {
   const limit = { kind: "limit" } as const
   if (raw.length > 50000) return limit
   const sorted: number[] = []
-  for (const value of raw.split(/[\s;；؛]+/u)) {
-    if (!value) continue
+  // Nonbreaking spaces can group thousands. Keep them inside the token for validation.
+  for (const value of raw.split(/[ \t\r\n\u2028\u2029\u3000;；؛]+/u)) {
+    if (!value.trim()) continue
     if (sorted.length === 2000) return limit
     const parsed = parseDecimalText(value.replaceAll("−", "-"), lang, {
       allowGrouping: false,
@@ -87,15 +88,17 @@ export function compare(a: number[], b?: number[]) {
       reference: slope ? center + slope * x : null,
     })
   }
-  const x = [points[0]!.x, points.at(-1)!.x] as const
-  const y = bounds(points[0]!.y, points.at(-1)!.y)
+  const first = points[0]!
+  const last = points.at(-1)!
+  const x = [first.x, last.x] as const
+  const y = bounds(first.y, last.y)
   // Clip the quartile line to the sample range so a long extrapolation cannot compress the plot.
   const line = slope
     ? ([
         Math.max(x[0], (y[0] - center) / slope),
-        Math.max(y[0], points[0]!.reference!),
+        Math.max(y[0], first.reference!),
         Math.min(x[1], (y[1] - center) / slope),
-        Math.min(y[1], points.at(-1)!.reference!),
+        Math.min(y[1], last.reference!),
       ] as const)
     : null
   return { points, x, y, line }

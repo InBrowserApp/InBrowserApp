@@ -54,6 +54,23 @@ test("handles ties, collapsed quartiles and very close values", () => {
   const close = sorted("9999999.9999;9999999.9997;9999999.9998")
   expect(compare(close).points[1]!.reference).toBeCloseTo(9999999.9998, 7)
 })
+test("does not split grouped numbers into extra observations on paste", () => {
+  for (const [lang, space] of [
+    ["fr", "\u202f"],
+    ["ru", "\u00a0"],
+  ] as const) {
+    expect(
+      parse("3,5\n1" + space + "234,56\n2" + space + "345,67", lang)
+    ).toEqual({
+      kind: "invalid",
+      index: 2,
+    })
+    expect(sorted("3,5 1234,56\n2345,67", lang)).toEqual([
+      35000, 12345600, 23456700,
+    ])
+  }
+  expect(sorted("2\u30003；4")).toEqual([20000, 30000, 40000])
+})
 test("parses local decimals and reports invalid values by position", () => {
   expect(sorted("1,25;−0,5\n0\t2", "de")).toEqual([-5000, 0, 12500, 20000])
   expect(sorted("١٫٢٥؛٤", "ar")).toEqual([12500, 40000])
