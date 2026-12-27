@@ -30,6 +30,12 @@ test.each([
   ["[User](https://name:secret@example.org/path)", "User"],
   ["<https://name:secret@example.org/path>", "https://example.org/path"],
   ["![](https://user@example.org/img)", "https://example.org/img"],
+  [
+    "x|y\n---|---\n![](//name:secret@example.org/doc)|![](ftp://user:pass@example.org/img.png)",
+    "```\nx\ty\n//example.org/doc\tftp://example.org/img.png\n```",
+  ],
+  ["[Doc](//user@example.org/file)", "Doc"],
+  ["![](https://user:password@example.org:bad/)", ""],
   ["---", "———"],
   ["[ref]: https://a.org", ""],
 ])("converts %s", (input, expected) => expect(convert(input)).toBe(expected))

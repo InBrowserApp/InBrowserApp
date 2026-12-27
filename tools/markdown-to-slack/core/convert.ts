@@ -106,21 +106,24 @@ export function convert(source: string) {
         remaining -= token.href.length
         if (remaining < 0) throw new RangeError("Expanded links too long")
         const url = auto ? token.href : decodeHTMLStrict(token.href)
-        if (!/^(?:https?:\/\/|mailto:)[^\s]/i.test(url))
-          return label || escapeText(url)
         let target: URL
         try {
-          target = new URL(url)
+          target = new URL(url, "https://example.invalid")
         } catch {
-          return label || escapeText(url)
+          return auto ? "" : label
         }
         // Don't copy credentials hidden in a Markdown destination into a notification.
         if (target.username || target.password) {
           if (!auto && label) return label
           target.username = target.password = ""
-          return escapeText(target.href)
+          return escapeText(
+            url.startsWith("//")
+              ? target.href.slice(target.protocol.length)
+              : target.href
+          )
         }
-        if (mode === "plain") return label || escapeText(url)
+        if (mode === "plain" || !/^(?:https?:\/\/|mailto:)[^\s]/i.test(url))
+          return label || escapeText(url)
         const href = escapeText(url.replace(/[\s|<>]/g, encodeURIComponent))
         if (!label || label === href || href === "mailto:" + label)
           return "<" + href + ">"
