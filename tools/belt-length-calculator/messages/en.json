@@ -1,0 +1,21 @@
+{
+  "solve": "Calculate",
+  "length": "Belt length",
+  "distance": "Center distance",
+  "unit": "Unit",
+  "a": "Pitch diameter A",
+  "b": "Pitch diameter B",
+  "hint": "Use pitch dimensions for an open belt with no idler.",
+  "span": "Straight span",
+  "wrapA": "Wrap angle A",
+  "wrapB": "Wrap angle B",
+  "example": "Load example",
+  "clear": "Clear",
+  "positive": "Enter a positive number without grouping separators.",
+  "overlap": "Center distance must exceed half the sum of the diameters.",
+  "short": "This belt is too short to keep the pulleys apart.",
+  "empty": "Enter both diameters and the known dimension to see the belt path.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

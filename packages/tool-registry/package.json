@@ -129,6 +129,7 @@
     "@tool/bayes-theorem-calculator": "workspace:*",
     "@tool/bcrypt-hash-password": "workspace:*",
     "@tool/bcrypt-hash-password-verifier": "workspace:*",
+    "@tool/belt-length-calculator": "workspace:*",
     "@tool/bend-allowance-calculator": "workspace:*",
     "@tool/bibliography-converter": "workspace:*",
     "@tool/bic-swift-validator": "workspace:*",

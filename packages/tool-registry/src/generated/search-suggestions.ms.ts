@@ -613,6 +613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bcrypt-hash-password-verifier",
   },
   {
+    category: "science",
+    name: "Kalkulator Panjang Tali Sawat",
+    slug: "belt-length-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Kalkulator Elaun Bengkok",
     slug: "bend-allowance-calculator",

@@ -11226,6 +11226,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "belt-length-calculator",
+    language: "ar",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "de",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "en",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "es",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "fr",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "he",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "hi",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "id",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "it",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "ja",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "ko",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "ms",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "nl",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "no",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "pl",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "pt",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "ru",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "sv",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "th",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "tr",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "vi",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bend-allowance-calculator",
     language: "ar",
   },

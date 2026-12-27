@@ -1,0 +1,21 @@
+{
+  "solve": "Calcular",
+  "length": "Comprimento da correia",
+  "distance": "Distância entre eixos",
+  "unit": "Unidade",
+  "a": "Diâmetro primitivo A",
+  "b": "Diâmetro primitivo B",
+  "hint": "Use dimensões primitivas para uma correia aberta sem polia tensora.",
+  "span": "Trecho reto",
+  "wrapA": "Ângulo de contacto A",
+  "wrapB": "Ângulo de contacto B",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "positive": "Introduza um número positivo sem separadores de milhares.",
+  "overlap": "A distância entre eixos deve ser superior a metade da soma dos diâmetros.",
+  "short": "Esta correia é demasiado curta para manter as polias separadas.",
+  "empty": "Introduza os dois diâmetros e a dimensão conhecida para ver o percurso da correia.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

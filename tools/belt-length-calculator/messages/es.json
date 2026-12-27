@@ -1,0 +1,21 @@
+{
+  "solve": "Calcular",
+  "length": "Longitud de correa",
+  "distance": "Distancia entre ejes",
+  "unit": "Unidad",
+  "a": "Diámetro primitivo A",
+  "b": "Diámetro primitivo B",
+  "hint": "Usa dimensiones primitivas para una correa abierta sin polea tensora.",
+  "span": "Tramo recto",
+  "wrapA": "Ángulo de contacto A",
+  "wrapB": "Ángulo de contacto B",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "positive": "Introduce un número positivo sin separadores de miles.",
+  "overlap": "La distancia entre ejes debe superar la mitad de la suma de los diámetros.",
+  "short": "Esta correa es demasiado corta para mantener separadas las poleas.",
+  "empty": "Introduce ambos diámetros y la dimensión conocida para ver el recorrido de la correa.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

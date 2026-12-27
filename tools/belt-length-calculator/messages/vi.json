@@ -1,0 +1,21 @@
+{
+  "solve": "Tính",
+  "length": "Chiều dài dây đai",
+  "distance": "Khoảng cách tâm",
+  "unit": "Đơn vị",
+  "a": "Đường kính vòng chia A",
+  "b": "Đường kính vòng chia B",
+  "hint": "Dùng kích thước vòng chia cho bộ truyền đai hở không có puli căng.",
+  "span": "Đoạn thẳng",
+  "wrapA": "Góc ôm A",
+  "wrapB": "Góc ôm B",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "positive": "Nhập số dương không có dấu phân nhóm hàng nghìn.",
+  "overlap": "Khoảng cách tâm phải lớn hơn một nửa tổng hai đường kính.",
+  "short": "Dây đai quá ngắn để giữ hai puli cách nhau.",
+  "empty": "Nhập hai đường kính và kích thước đã biết để xem đường đi của dây đai.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

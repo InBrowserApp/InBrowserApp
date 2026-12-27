@@ -1,0 +1,21 @@
+{
+  "solve": "Kira",
+  "length": "Panjang tali sawat",
+  "distance": "Jarak pusat",
+  "unit": "Unit",
+  "a": "Diameter pic A",
+  "b": "Diameter pic B",
+  "hint": "Gunakan dimensi pic untuk tali sawat terbuka tanpa takal pemalas.",
+  "span": "Bahagian lurus",
+  "wrapA": "Sudut lilitan A",
+  "wrapB": "Sudut lilitan B",
+  "example": "Muat contoh",
+  "clear": "Kosongkan",
+  "positive": "Masukkan nombor positif tanpa pemisah ribuan.",
+  "overlap": "Jarak pusat mesti melebihi separuh jumlah diameter.",
+  "short": "Tali sawat ini terlalu pendek untuk memisahkan takal.",
+  "empty": "Masukkan kedua-dua diameter dan dimensi yang diketahui untuk melihat laluan tali sawat.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

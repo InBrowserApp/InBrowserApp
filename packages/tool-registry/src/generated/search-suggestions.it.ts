@@ -613,6 +613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bcrypt-hash-password-verifier",
   },
   {
+    category: "science",
+    name: "Calcolatore lunghezza cinghia",
+    slug: "belt-length-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Calcolatore sviluppo piega",
     slug: "bend-allowance-calculator",
