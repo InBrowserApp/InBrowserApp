@@ -6,9 +6,20 @@ import {
   List,
   TriangleAlert,
 } from "@workspace/ui/icons"
+import type { ReactNode } from "react"
+import type { Mapping, tableFor } from "./core/data"
 import type { Messages } from "./copy"
 import { formatAmount } from "./core/amount"
 import type { convertRows } from "./core/transactions"
+
+export type StatementOutput = {
+  name: string
+  header: number
+  table: ReturnType<typeof tableFor>
+  mapping: Mapping
+  result: ReturnType<typeof convertRows> | null
+}
+export type RenderOutput = (statement: StatementOutput) => ReactNode
 
 const previewSize = 12
 
@@ -41,7 +52,7 @@ export function Preview({
       </div>
       {result && transactions.length > 0 ? (
         <>
-          <dl className="grid grid-cols-2 gap-2 min-[384px]:grid-cols-3">
+          <dl className="grid gap-2 sm:grid-cols-3">
             {[
               {
                 label: m.count,
@@ -64,7 +75,7 @@ export function Preview({
             ].map(({ label, value, Icon, color }) => (
               <div
                 key={label}
-                className="min-w-0 rounded-lg border bg-muted/25 px-3 py-2.5"
+                className="flex min-w-0 flex-wrap items-center justify-between gap-x-2 rounded-lg border bg-muted/25 px-3 py-2 sm:block"
               >
                 <dt className="flex items-center gap-1.5 text-xs text-muted-foreground">
                   <Icon
@@ -75,7 +86,7 @@ export function Preview({
                 </dt>
                 <dd
                   className={
-                    "mt-1 text-base font-semibold break-all tabular-nums " +
+                    "text-base font-semibold break-all tabular-nums sm:mt-1 " +
                     color
                   }
                 >
@@ -85,24 +96,24 @@ export function Preview({
             ))}
           </dl>
           <div className="overflow-x-auto rounded-lg border">
-            <table className="w-full table-fixed text-sm">
+            <table className="w-full text-xs [overflow-wrap:anywhere] sm:table-fixed sm:text-sm">
               <thead className="bg-muted/40 text-muted-foreground">
                 <tr>
                   <th
                     scope="col"
-                    className="w-[27%] px-2.5 py-2 text-start font-medium sm:px-3"
+                    className="w-[27%] px-1.5 py-2 text-start font-medium sm:px-3"
                   >
                     {m.date}
                   </th>
                   <th
                     scope="col"
-                    className="px-2.5 py-2 text-start font-medium sm:px-3"
+                    className="px-1.5 py-2 text-start font-medium sm:px-3"
                   >
                     {m.description}
                   </th>
                   <th
                     scope="col"
-                    className="w-[28%] px-2.5 py-2 text-end font-medium sm:px-3"
+                    className="w-[28%] px-1.5 py-2 text-end font-medium sm:px-3"
                   >
                     {m.amount}{" "}
                     {currency && (
@@ -116,15 +127,15 @@ export function Preview({
                   .slice(0, previewSize)
                   .map(({ date, description, amount, row }) => (
                     <tr key={row} className="border-t">
-                      <td className="px-2.5 py-2 text-muted-foreground tabular-nums sm:px-3">
+                      <td className="px-1.5 py-2 text-muted-foreground tabular-nums max-sm:[overflow-wrap:normal] sm:px-3">
                         <bdi>{dateFormat.format(new Date(date))}</bdi>
                       </td>
-                      <td className="px-2.5 py-2 break-words sm:px-3">
+                      <td className="px-1.5 py-2 break-words sm:px-3">
                         <bdi>{description || "—"}</bdi>
                       </td>
                       <td
                         className={
-                          "px-2.5 py-2 text-end break-all tabular-nums sm:px-3 " +
+                          "px-1.5 py-2 text-end tabular-nums max-sm:whitespace-nowrap sm:px-3 sm:break-all " +
                           (amount > 0n
                             ? "text-emerald-700 dark:text-emerald-400"
                             : "")

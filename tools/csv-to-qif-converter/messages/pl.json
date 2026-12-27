@@ -1,0 +1,18 @@
+{
+  "title": "Ustawienia QIF",
+  "bank": "Rachunek bankowy",
+  "cash": "Gotówka",
+  "payee": "Odbiorca",
+  "memo": "Notatka",
+  "category": "Kategoria",
+  "inputDate": "Kolejność dat w CSV",
+  "outputDate": "Format daty w QIF",
+  "first": "Pierwsza transakcja QIF",
+  "download": "Pobierz QIF",
+  "invalid": "Popraw pominięte wiersze przed pobraniem. Sprawdź kolumny daty i kwoty lub edytuj plik CSV i otwórz go ponownie.",
+  "width": "Niektóre wiersze transakcji mają inną liczbę pól niż nagłówek. Sprawdź separator i ujmij pola zawierające przecinki w cudzysłowy.",
+  "duplicate": "Wybierz inną kolumnę dla każdego pola.",
+  "reserved": "Kategorie zawierają symbole transferu lub klasy QIF. Usuń nawiasy kwadratowe, ukośniki i pionowe kreski albo ustaw kategorię na Brak.",
+  "limit": "Użyj pliku do 8 MiB, zawierającego najwyżej 50 000 wierszy danych.",
+  "rows": "Wiersze do poprawy ({count})"
+}

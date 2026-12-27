@@ -425,6 +425,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "csv-to-ofx-converter": () => import("@tool/csv-to-ofx-converter/page"),
   "csv-to-parquet-converter": () =>
     import("@tool/csv-to-parquet-converter/page"),
+  "csv-to-qif-converter": () => import("@tool/csv-to-qif-converter/page"),
   "csv-to-sql-insert-converter": () =>
     import("@tool/csv-to-sql-insert-converter/page"),
   "csv-to-text-template": () => import("@tool/csv-to-text-template/page"),

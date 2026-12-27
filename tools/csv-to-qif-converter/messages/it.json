@@ -1,0 +1,18 @@
+{
+  "title": "Impostazioni QIF",
+  "bank": "Conto bancario",
+  "cash": "Contanti",
+  "payee": "Beneficiario",
+  "memo": "Promemoria",
+  "category": "Categoria",
+  "inputDate": "Ordine della data nel CSV",
+  "outputDate": "Formato della data nel QIF",
+  "first": "Primo movimento QIF",
+  "download": "Scarica QIF",
+  "invalid": "Correggi le righe ignorate prima di scaricare. Controlla le colonne della data e dell’importo oppure modifica il CSV e riaprilo.",
+  "width": "Alcune righe hanno un numero di campi diverso dall’intestazione. Controlla il separatore e racchiudi tra virgolette i campi contenenti virgole.",
+  "duplicate": "Scegli una colonna diversa per ogni campo.",
+  "reserved": "Le categorie contengono simboli QIF per trasferimenti o classi. Rimuovi parentesi quadre, barre oblique e barre verticali oppure imposta Categoria su Nessuna.",
+  "limit": "Usa un file di massimo 8 MiB e 50.000 righe di dati.",
+  "rows": "Righe da correggere ({count})"
+}

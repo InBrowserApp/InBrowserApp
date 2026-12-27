@@ -1,0 +1,4 @@
+{
+  "name": "CSV-zu-QIF-Konverter",
+  "description": "Bank- oder Kreditkarten-CSV lokal in QIF umwandeln. Spalten zuordnen, Ein- und Ausgänge prüfen, Datumsformat wählen und QIF vor dem Download ansehen."
+}

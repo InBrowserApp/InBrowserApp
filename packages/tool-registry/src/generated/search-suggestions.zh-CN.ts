@@ -1584,6 +1584,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV 转 QIF 转换器",
+    slug: "csv-to-qif-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV 转 SQL INSERT",
     slug: "csv-to-sql-insert-converter",
   },

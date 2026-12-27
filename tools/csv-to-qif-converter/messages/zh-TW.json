@@ -1,0 +1,18 @@
+{
+  "title": "QIF 設定",
+  "bank": "銀行帳戶",
+  "cash": "現金",
+  "payee": "收款對象",
+  "memo": "備忘錄",
+  "category": "類別",
+  "inputDate": "CSV 日期順序",
+  "outputDate": "QIF 日期格式",
+  "first": "第一筆 QIF 交易",
+  "download": "下載 QIF",
+  "invalid": "下載前請修正略過的列。檢查日期和金額欄位，或編輯 CSV 後重新開啟。",
+  "width": "部分交易列的欄位數與標題列不同。檢查分隔符，並用引號括住含逗號的欄位。",
+  "duplicate": "每個欄位請選擇不同的欄。",
+  "reserved": "類別包含 QIF 轉帳或分類符號。請移除方括號、斜線和直線，或將類別設為無。",
+  "limit": "檔案上限為 8 MiB，資料最多 50,000 列。",
+  "rows": "需修正的列 ({count})"
+}

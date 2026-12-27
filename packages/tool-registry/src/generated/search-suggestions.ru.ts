@@ -1584,6 +1584,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Конвертер CSV в QIF",
+    slug: "csv-to-qif-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Конвертер CSV в команды SQL INSERT",
     slug: "csv-to-sql-insert-converter",
   },

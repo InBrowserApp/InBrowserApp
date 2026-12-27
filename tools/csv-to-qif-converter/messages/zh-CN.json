@@ -1,0 +1,18 @@
+{
+  "title": "QIF 设置",
+  "bank": "银行账户",
+  "cash": "现金",
+  "payee": "收款方",
+  "memo": "备注",
+  "category": "类别",
+  "inputDate": "CSV 日期顺序",
+  "outputDate": "QIF 日期格式",
+  "first": "第一笔 QIF 交易",
+  "download": "下载 QIF",
+  "invalid": "下载前请修正跳过的行。检查日期和金额列，或编辑 CSV 后重新打开。",
+  "width": "部分交易行的字段数与表头不同。检查分隔符，并将含逗号的字段用引号括起。",
+  "duplicate": "每个字段请选择不同的列。",
+  "reserved": "类别包含 QIF 转账或分类符号。请删除方括号、斜杠和竖线，或将类别设为无。",
+  "limit": "文件不超过 8 MiB，数据不超过 50,000 行。",
+  "rows": "需修正的行 ({count})"
+}

@@ -1584,6 +1584,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV से QIF कन्वर्टर",
+    slug: "csv-to-qif-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV से SQL INSERT बनाएँ",
     slug: "csv-to-sql-insert-converter",
   },

@@ -7,6 +7,7 @@ import { findHeader, sampleRows, tableFor } from "./core/data"
 import type { ReadSource, Source } from "./core/data"
 import { Field, Select } from "./fields"
 import { MappingEditor } from "./mapping-editor"
+import type { RenderOutput } from "./preview"
 import type { Settings } from "./mapping-editor"
 
 type LoadedSource = Source & { request: number }
@@ -16,11 +17,13 @@ export default function Workspace({
   messages: m,
   variant,
   read,
+  renderOutput,
 }: {
   lang: string
   messages: Messages
   variant: Variant
   read: ReadSource
+  renderOutput?: RenderOutput
 }) {
   const input = useRef<HTMLInputElement>(null)
   const sequence = useRef(0)
@@ -155,6 +158,7 @@ export default function Workspace({
           <StatementEditor
             key={source.request}
             source={source}
+            renderOutput={renderOutput}
             excel={excel}
             lang={lang}
             m={m}
@@ -166,6 +170,7 @@ export default function Workspace({
 }
 
 type EditorProps = {
+  renderOutput?: RenderOutput
   source: Source
   excel: boolean
   lang: string
@@ -197,7 +202,13 @@ const defaultSettings: Settings = {
   balance: "",
 }
 
-function StatementEditor({ source, excel, lang, m }: EditorProps) {
+function StatementEditor({
+  source,
+  excel,
+  lang,
+  m,
+  renderOutput,
+}: EditorProps) {
   const [{ sheetIndex, header }, setSelection] = useState(() =>
     firstSheet(source.sheets)
   )
@@ -260,6 +271,7 @@ function StatementEditor({ source, excel, lang, m }: EditorProps) {
         <MappingEditor
           key={sheetIndex + ":" + header}
           name={source.name}
+          renderOutput={renderOutput}
           lang={lang}
           m={m}
           date1904={date1904}

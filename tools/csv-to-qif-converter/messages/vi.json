@@ -1,0 +1,18 @@
+{
+  "title": "Cài đặt QIF",
+  "bank": "Tài khoản ngân hàng",
+  "cash": "Tiền mặt",
+  "payee": "Người nhận",
+  "memo": "Ghi nhớ",
+  "category": "Danh mục",
+  "inputDate": "Thứ tự ngày trong CSV",
+  "outputDate": "Định dạng ngày QIF",
+  "first": "Giao dịch QIF đầu tiên",
+  "download": "Tải QIF",
+  "invalid": "Sửa các dòng bị bỏ qua trước khi tải xuống. Kiểm tra cột ngày và số tiền, hoặc sửa CSV rồi mở lại.",
+  "width": "Một số dòng giao dịch có số trường khác hàng tiêu đề. Kiểm tra dấu phân cách và đặt trường chứa dấu phẩy trong dấu ngoặc kép.",
+  "duplicate": "Chọn một cột khác nhau cho mỗi trường.",
+  "reserved": "Danh mục chứa ký hiệu chuyển khoản hoặc lớp của QIF. Xóa dấu ngoặc vuông, dấu gạch chéo và dấu gạch đứng, hoặc đặt Danh mục thành Không có.",
+  "limit": "Dùng tệp tối đa 8 MiB và tối đa 50.000 dòng dữ liệu.",
+  "rows": "Hàng cần sửa ({count})"
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Tetapan QIF",
+  "bank": "Akaun bank",
+  "cash": "Tunai",
+  "payee": "Penerima",
+  "memo": "Memo",
+  "category": "Kategori",
+  "inputDate": "Susunan tarikh CSV",
+  "outputDate": "Format tarikh QIF",
+  "first": "Transaksi QIF pertama",
+  "download": "Muat turun QIF",
+  "invalid": "Betulkan baris yang dilangkau sebelum memuat turun. Semak lajur tarikh dan amaun, atau edit CSV dan buka semula.",
+  "width": "Sesetengah baris transaksi mempunyai bilangan medan yang berbeza daripada pengepala. Semak pemisah dan letakkan medan yang mengandungi koma dalam tanda petikan.",
+  "duplicate": "Pilih lajur yang berbeza untuk setiap medan.",
+  "reserved": "Kategori mengandungi simbol pindahan atau kelas QIF. Buang kurungan siku, garis miring dan garis tegak, atau tetapkan Kategori kepada Tiada.",
+  "limit": "Gunakan fail sehingga 8 MiB dengan maksimum 50,000 baris data.",
+  "rows": "Baris yang perlu dibetulkan ({count})"
+}

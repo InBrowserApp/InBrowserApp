@@ -9,7 +9,7 @@ import { writeOfx } from "./core/ofx"
 import type { Account } from "./core/ofx"
 import { convertRows, hasMapping } from "./core/transactions"
 import { Field, OptionalInput, Select } from "./fields"
-import { Preview } from "./preview"
+import { Preview, type RenderOutput } from "./preview"
 
 const currencies = new Set(Intl.supportedValuesOf("currency"))
 
@@ -24,6 +24,7 @@ export function MappingEditor({
   m,
   settings,
   setSettings,
+  renderOutput,
 }: {
   lang: string
   m: Messages
@@ -31,6 +32,7 @@ export function MappingEditor({
   date1904?: boolean
   header: number
   table: ReturnType<typeof tableFor>
+  renderOutput?: RenderOutput
   settings: Settings
   setSettings: (settings: Settings) => void
 }) {
@@ -168,88 +170,96 @@ export function MappingEditor({
               {m.flip}
             </label>
           )}
-          <OptionalInput
-            label={m.currency}
-            value={settings.currency}
-            maxLength={3}
-            onChange={(event) =>
-              update("currency", event.target.value.toUpperCase())
-            }
-            aria-invalid={!validCurrency}
-            className="w-24 font-mono uppercase"
-          />
+          {!renderOutput && (
+            <OptionalInput
+              label={m.currency}
+              value={settings.currency}
+              maxLength={3}
+              onChange={(event) =>
+                update("currency", event.target.value.toUpperCase())
+              }
+              aria-invalid={!validCurrency}
+              className="w-24 font-mono uppercase"
+            />
+          )}
         </div>
-        <details className="group border-t pt-3">
-          <summary className="flex cursor-pointer list-none items-center gap-1.5 text-sm font-medium [&::-webkit-details-marker]:hidden">
-            {m.account}
-            <ChevronDown
-              aria-hidden="true"
-              className="size-4 shrink-0 group-open:rotate-180"
-            />
-          </summary>
-          <div className="mt-3 grid gap-3 sm:grid-cols-2 xl:grid-cols-1">
-            <Field label={m.accountType}>
-              <Select
-                value={settings.type}
-                onChange={(event) =>
-                  update("type", event.target.value as Account["type"])
-                }
-              >
-                <option value="checking">{m.checking}</option>
-                <option value="savings">{m.savings}</option>
-                <option value="card">{m.card}</option>
-              </Select>
-            </Field>
-            <OptionalInput
-              label={m.accountId}
-              value={settings.id}
-              maxLength={22}
-              placeholder={m.optional}
-              onChange={(event) => update("id", event.target.value)}
-            />
-            {settings.type !== "card" && (
-              <OptionalInput
-                label={m.bankId}
-                value={settings.bank}
-                maxLength={9}
-                placeholder={m.optional}
-                onChange={(event) => update("bank", event.target.value)}
+        {!renderOutput && (
+          <details className="group border-t pt-3">
+            <summary className="flex cursor-pointer list-none items-center gap-1.5 text-sm font-medium [&::-webkit-details-marker]:hidden">
+              {m.account}
+              <ChevronDown
+                aria-hidden="true"
+                className="size-4 shrink-0 group-open:rotate-180"
               />
-            )}
-            <OptionalInput
-              label={m.balance}
-              value={settings.balance}
-              placeholder={m.optional}
-              onChange={(event) => update("balance", event.target.value)}
-              aria-invalid={invalidBalance}
-            />
-          </div>
-        </details>
-        {accountError && (
+            </summary>
+            <div className="mt-3 grid gap-3 sm:grid-cols-2 xl:grid-cols-1">
+              <Field label={m.accountType}>
+                <Select
+                  value={settings.type}
+                  onChange={(event) =>
+                    update("type", event.target.value as Account["type"])
+                  }
+                >
+                  <option value="checking">{m.checking}</option>
+                  <option value="savings">{m.savings}</option>
+                  <option value="card">{m.card}</option>
+                </Select>
+              </Field>
+              <OptionalInput
+                label={m.accountId}
+                value={settings.id}
+                maxLength={22}
+                placeholder={m.optional}
+                onChange={(event) => update("id", event.target.value)}
+              />
+              {settings.type !== "card" && (
+                <OptionalInput
+                  label={m.bankId}
+                  value={settings.bank}
+                  maxLength={9}
+                  placeholder={m.optional}
+                  onChange={(event) => update("bank", event.target.value)}
+                />
+              )}
+              <OptionalInput
+                label={m.balance}
+                value={settings.balance}
+                placeholder={m.optional}
+                onChange={(event) => update("balance", event.target.value)}
+                aria-invalid={invalidBalance}
+              />
+            </div>
+          </details>
+        )}
+        {!renderOutput && accountError && (
           <p role="status" className="text-sm text-destructive">
             {accountError}
           </p>
         )}
       </section>
-      <Preview
-        m={m}
-        lang={lang}
-        result={result}
-        currency={validCurrency ? currency : ""}
-        blocked={Boolean(accountError)}
-        download={() => {
-          if (!result?.transactions.length || accountError) return
-          const ofx = writeOfx(result.transactions, {
-            ...settings,
-            currency,
-            balance,
-          })
-          downloadBlob(
-            new Blob([ofx], { type: "application/x-ofx; charset=utf-8" }),
-            name.replace(/\.[^.]+$/, "") + ".ofx"
-          )
-        }}
-      />
+      {renderOutput ? (
+        renderOutput({ name, header, table, mapping, result })
+      ) : (
+        <Preview
+          m={m}
+          lang={lang}
+          result={result}
+          currency={validCurrency ? currency : ""}
+          blocked={Boolean(accountError)}
+          download={() => {
+            if (!result?.transactions.length || accountError) return
+            const ofx = writeOfx(result.transactions, {
+              ...settings,
+              currency,
+              balance,
+            })
+            downloadBlob(
+              new Blob([ofx], { type: "application/x-ofx; charset=utf-8" }),
+              name.replace(/\.[^.]+$/, "") + ".ofx"
+            )
+          }}
+        />
+      )}
     </div>
   )
 }

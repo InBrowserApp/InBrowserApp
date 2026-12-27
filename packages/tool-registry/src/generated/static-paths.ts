@@ -29074,6 +29074,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "csv-to-qif-converter",
+    language: "ar",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "de",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "en",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "es",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "fr",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "he",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "hi",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "id",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "it",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "ja",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "ko",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "ms",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "nl",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "no",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "pl",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "pt",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "ru",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "sv",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "th",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "tr",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "vi",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-to-qif-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-to-sql-insert-converter",
     language: "ar",
   },

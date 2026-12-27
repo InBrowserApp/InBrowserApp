@@ -1,0 +1,4 @@
+{
+  "name": "CSV to QIF Converter",
+  "description": "Convert bank or credit card CSV files to QIF locally. Match columns, check deposits and withdrawals, choose the date format and preview the QIF before download."
+}

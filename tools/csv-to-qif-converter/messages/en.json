@@ -1,0 +1,18 @@
+{
+  "title": "QIF settings",
+  "bank": "Bank account",
+  "cash": "Cash",
+  "payee": "Payee",
+  "memo": "Memo",
+  "category": "Category",
+  "inputDate": "CSV date order",
+  "outputDate": "QIF date format",
+  "first": "First QIF transaction",
+  "download": "Download QIF",
+  "invalid": "Fix the skipped rows before downloading. Check the date and amount columns, or edit the CSV and reopen it.",
+  "width": "Some transaction rows have a different number of fields than the header. Check the separator and quote fields containing commas.",
+  "duplicate": "Choose a different column for each field.",
+  "reserved": "Categories contain QIF transfer or class symbols. Remove brackets, slashes and vertical bars, or set Category to None.",
+  "limit": "Use a file up to 8 MiB with at most 50,000 data rows.",
+  "rows": "Rows to fix ({count})"
+}
