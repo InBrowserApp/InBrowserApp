@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Escolher arquivo de favoritos",
+  "changeFile": "Alterar arquivo",
+  "dropHint": "Solte um arquivo HTML de favoritos aqui",
+  "privacy": "O arquivo permanece neste navegador. Links e ícones nunca são abertos.",
+  "example": "Experimentar um exemplo",
+  "clear": "Limpar",
+  "download": "Baixar CSV",
+  "busy": "Lendo favoritos…",
+  "error": "Não foi possível ler o arquivo. Exporte os favoritos como HTML UTF-8 e tente novamente.",
+  "large": "O arquivo excede 20 MiB ou a lista expandida é grande demais. Tente uma exportação menor.",
+  "empty": "Nenhum favorito da web compatível encontrado. Escolha uma exportação HTML do navegador com links HTTP ou HTTPS.",
+  "total": "Favoritos",
+  "skipped": "Links ignorados",
+  "preview": "Exibindo os primeiros 50 favoritos. O CSV inclui todos os aceitos.",
+  "folder": "Pasta",
+  "title": "Título",
+  "added": "Data de adição (UTC)",
+  "sampleFolder": "Leitura",
+  "sampleChild": "Padrões da web"
+}

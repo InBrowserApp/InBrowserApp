@@ -753,6 +753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bookmarks-html-generator",
   },
   {
+    category: "web",
+    name: "محول الإشارات المرجعية إلى CSV",
+    slug: "bookmarks-to-csv-converter",
+  },
+  {
     category: "geo",
     name: "مولّد مخطط طبقات الجسّة",
     slug: "borehole-log-generator",

@@ -200,6 +200,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "bond-yield-calculator": () => import("@tool/bond-yield-calculator/page"),
   "bookmarks-html-generator": () =>
     import("@tool/bookmarks-html-generator/page"),
+  "bookmarks-to-csv-converter": () =>
+    import("@tool/bookmarks-to-csv-converter/page"),
   "borehole-log-generator": () => import("@tool/borehole-log-generator/page"),
   "bowling-score-calculator": () =>
     import("@tool/bowling-score-calculator/page"),

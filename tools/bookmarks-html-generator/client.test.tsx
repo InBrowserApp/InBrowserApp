@@ -142,3 +142,17 @@ test("preserves punctuation in a URL column and quoted header", () => {
     parse('URL;"Notes, extra";Title\nhttps://x.com/;z;OK')?.items?.[0]?.title
   ).toBe("OK")
 })
+
+test("decodes only explicitly escaped folder names from bookmark exports", () => {
+  const data = parse(`URL,Folder,FolderEncoding
+https://example.org,UI~1UX,JSONPointer
+https://example.org,UI~01UX,JSONPointer
+https://example.org,UI~1UX,
+https://example.org,UI/UX,`)
+  expect(data?.items?.map((item) => item.path)).toEqual([
+    ["UI/UX"],
+    ["UI~1UX"],
+    ["UI~1UX"],
+    ["UI", "UX"],
+  ])
+})

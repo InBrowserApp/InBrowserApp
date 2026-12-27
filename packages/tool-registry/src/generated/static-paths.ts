@@ -13802,6 +13802,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bookmarks-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "bookmarks-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "borehole-log-generator",
     language: "ar",
   },

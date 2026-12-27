@@ -753,6 +753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bookmarks-html-generator",
   },
   {
+    category: "web",
+    name: "แปลงบุ๊กมาร์กเป็น CSV",
+    slug: "bookmarks-to-csv-converter",
+  },
+  {
     category: "geo",
     name: "เครื่องมือสร้างบันทึกหลุมเจาะ",
     slug: "borehole-log-generator",

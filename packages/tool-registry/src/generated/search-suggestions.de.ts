@@ -753,6 +753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bookmarks-html-generator",
   },
   {
+    category: "web",
+    name: "Lesezeichen in CSV umwandeln",
+    slug: "bookmarks-to-csv-converter",
+  },
+  {
     category: "geo",
     name: "Bohrprofil-Generator",
     slug: "borehole-log-generator",

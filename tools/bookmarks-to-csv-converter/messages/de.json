@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Lesezeichendatei wählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "HTML-Datei mit Lesezeichen hier ablegen",
+  "privacy": "Die Datei bleibt im Browser. Links und Symbole werden nicht geladen.",
+  "example": "Beispiel testen",
+  "clear": "Leeren",
+  "download": "CSV herunterladen",
+  "busy": "Lesezeichen werden gelesen…",
+  "error": "Datei nicht lesbar. Exportiere die Lesezeichen als HTML in UTF-8 und versuche es erneut.",
+  "large": "Die Datei überschreitet 20 MiB oder die Liste mit Ordnerpfaden ist zu groß. Verwende einen kleineren Export.",
+  "empty": "Keine passenden Lesezeichen gefunden. Wähle einen HTML-Export deines Browsers mit HTTP- oder HTTPS-Links.",
+  "total": "Lesezeichen",
+  "skipped": "Übersprungene Links",
+  "preview": "Die Vorschau zeigt die ersten 50 Lesezeichen. Die CSV enthält alle übernommenen Lesezeichen.",
+  "folder": "Ordner",
+  "title": "Titel",
+  "added": "Hinzugefügt (UTC)",
+  "sampleFolder": "Leseliste",
+  "sampleChild": "Webstandards"
+}

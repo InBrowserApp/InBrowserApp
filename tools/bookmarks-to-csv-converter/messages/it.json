@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Scegli file dei segnalibri",
+  "changeFile": "Cambia file",
+  "dropHint": "Rilascia qui un file HTML di segnalibri",
+  "privacy": "Il file rimane in questo browser. Link e icone non vengono mai aperti.",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "download": "Scarica CSV",
+  "busy": "Lettura segnalibri…",
+  "error": "Impossibile leggere il file. Esporta i segnalibri come HTML UTF-8 e riprova.",
+  "large": "Il file supera 20 MiB o l’elenco espanso è troppo grande. Prova un’esportazione più piccola.",
+  "empty": "Nessun segnalibro web supportato. Scegli un’esportazione HTML del browser con link HTTP o HTTPS.",
+  "total": "Segnalibri",
+  "skipped": "Link ignorati",
+  "preview": "Mostrati i primi 50 segnalibri. Il CSV include tutti quelli accettati.",
+  "folder": "Cartella",
+  "title": "Titolo",
+  "added": "Data di aggiunta (UTC)",
+  "sampleFolder": "Letture",
+  "sampleChild": "Standard web"
+}

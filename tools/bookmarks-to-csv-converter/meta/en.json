@@ -1,0 +1,4 @@
+{
+  "name": "Bookmarks to CSV Converter",
+  "description": "Convert a Chrome, Edge or Firefox bookmarks HTML file to CSV. Keep titles, URLs, nested folder paths and dates added. Preview the results locally before downloading."
+}

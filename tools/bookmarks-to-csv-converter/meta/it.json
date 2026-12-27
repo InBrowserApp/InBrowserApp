@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore segnalibri in CSV",
+  "description": "Converti un file HTML di segnalibri di Chrome, Edge o Firefox in CSV. Conserva titoli, URL, percorsi di cartelle annidate e date di aggiunta. Controlla l’anteprima locale prima del download."
+}

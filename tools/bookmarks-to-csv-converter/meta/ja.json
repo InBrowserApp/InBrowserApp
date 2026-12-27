@@ -1,0 +1,4 @@
+{
+  "name": "ブックマークCSV変換ツール",
+  "description": "Chrome、Edge、FirefoxのブックマークHTMLをCSVに変換。タイトル、URL、階層フォルダー、追加日を端末内で確認できます。"
+}

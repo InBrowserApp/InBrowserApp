@@ -753,6 +753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bookmarks-html-generator",
   },
   {
+    category: "web",
+    name: "Yer İmlerini CSV’ye Dönüştür",
+    slug: "bookmarks-to-csv-converter",
+  },
+  {
     category: "geo",
     name: "Sondaj Logu Oluşturma Aracı",
     slug: "borehole-log-generator",

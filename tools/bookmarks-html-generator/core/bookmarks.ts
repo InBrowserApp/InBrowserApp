@@ -62,12 +62,19 @@ export function parse(source: string) {
   const urlColumn = header.indexOf("url")
   const titleColumn = header.indexOf("title")
   const folderColumn = header.indexOf("folder")
+  const encodingColumn = header.indexOf("folderencoding")
   const items: Bookmark[] = []
   const skipped: number[] = []
   for (const [index, row] of rows.entries()) {
     if (row.every((cell) => !cell.trim())) continue
     const url = webAddress(row[urlColumn]?.trim() ?? "")
-    const path = (row[folderColumn] ?? "").split("/").map(label).filter(Boolean)
+    let path = (row[folderColumn] ?? "").split("/").map(label).filter(Boolean)
+    // Only decode rows explicitly marked by the bookmarks CSV exporter.
+    if (row[encodingColumn] === "JSONPointer") {
+      path = path.map((part) =>
+        part.replaceAll("~1", "/").replaceAll("~0", "~")
+      )
+    }
     if (!url || path.length > 20 || row.length > header.length) {
       skipped.push(index + offset)
       continue

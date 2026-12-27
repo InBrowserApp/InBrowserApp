@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih file bookmark",
+  "changeFile": "Ganti file",
+  "dropHint": "Jatuhkan file HTML bookmark di sini",
+  "privacy": "File tetap di browser ini. Tautan dan ikon tidak pernah dibuka.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "download": "Unduh CSV",
+  "busy": "Membaca bookmark…",
+  "error": "File tidak dapat dibaca. Ekspor bookmark sebagai HTML UTF-8 lalu coba lagi.",
+  "large": "File melebihi 20 MiB atau daftar yang diperluas terlalu besar. Coba ekspor yang lebih kecil.",
+  "empty": "Tidak ada bookmark web yang didukung. Pilih ekspor HTML bookmark browser dengan tautan HTTP atau HTTPS.",
+  "total": "Bookmark",
+  "skipped": "Tautan dilewati",
+  "preview": "Menampilkan 50 bookmark pertama. CSV memuat semua bookmark yang diterima.",
+  "folder": "Folder",
+  "title": "Judul",
+  "added": "Tanggal ditambahkan (UTC)",
+  "sampleFolder": "Bacaan",
+  "sampleChild": "Standar web"
+}

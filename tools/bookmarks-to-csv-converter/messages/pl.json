@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Wybierz plik zakładek",
+  "changeFile": "Zmień plik",
+  "dropHint": "Upuść tutaj plik HTML zakładek",
+  "privacy": "Plik pozostaje w tej przeglądarce. Linki i ikony nie są otwierane.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "download": "Pobierz CSV",
+  "busy": "Odczytywanie zakładek…",
+  "error": "Nie udało się odczytać pliku. Wyeksportuj zakładki jako HTML w UTF-8 i spróbuj ponownie.",
+  "large": "Plik przekracza 20 MiB lub rozwinięta lista jest zbyt duża. Spróbuj mniejszego eksportu.",
+  "empty": "Nie znaleziono obsługiwanych zakładek internetowych. Wybierz eksport HTML zakładek przeglądarki z linkami HTTP lub HTTPS.",
+  "total": "Zakładki",
+  "skipped": "Pominięte linki",
+  "preview": "Wyświetlono pierwsze 50 zakładek. CSV zawiera wszystkie zaakceptowane zakładki.",
+  "folder": "Folder",
+  "title": "Tytuł",
+  "added": "Data dodania (UTC)",
+  "sampleFolder": "Czytanie",
+  "sampleChild": "Standardy sieciowe"
+}

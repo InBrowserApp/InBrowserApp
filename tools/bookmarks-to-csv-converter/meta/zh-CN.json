@@ -1,0 +1,4 @@
+{
+  "name": "浏览器书签转 CSV",
+  "description": "将 Chrome、Edge 或 Firefox 导出的书签 HTML 文件转换为 CSV 表格，保留标题、网址、多级文件夹路径和添加时间。在浏览器本地预览并下载。"
+}

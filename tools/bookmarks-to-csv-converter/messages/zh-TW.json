@@ -1,0 +1,21 @@
+{
+  "chooseFile": "選擇書籤檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "將書籤 HTML 檔案拖放至此",
+  "privacy": "檔案留在此瀏覽器中，不會開啟連結或圖示。",
+  "example": "試用範例",
+  "clear": "清除",
+  "download": "下載 CSV",
+  "busy": "正在讀取書籤…",
+  "error": "無法讀取檔案。請將書籤匯出為 UTF-8 HTML 後重試。",
+  "large": "檔案超過 20 MiB 或展開後清單過大，請使用較小的匯出檔。",
+  "empty": "找不到支援的網頁書籤。請選擇包含 HTTP 或 HTTPS 連結的書籤 HTML 匯出檔。",
+  "total": "書籤",
+  "skipped": "略過的連結",
+  "preview": "顯示前 50 筆書籤；CSV 包含所有接受的書籤。",
+  "folder": "資料夾",
+  "title": "標題",
+  "added": "加入日期（UTC）",
+  "sampleFolder": "閱讀",
+  "sampleChild": "網頁標準"
+}

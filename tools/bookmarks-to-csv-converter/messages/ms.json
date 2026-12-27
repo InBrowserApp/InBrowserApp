@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih fail penanda halaman",
+  "changeFile": "Tukar fail",
+  "dropHint": "Lepaskan fail HTML penanda halaman di sini",
+  "privacy": "Fail kekal dalam pelayar ini. Pautan dan ikon tidak dibuka.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "download": "Muat turun CSV",
+  "busy": "Membaca penanda halaman…",
+  "error": "Fail tidak dapat dibaca. Eksport penanda halaman sebagai HTML UTF-8 dan cuba lagi.",
+  "large": "Fail melebihi 20 MiB atau senarai yang dikembangkan terlalu besar. Cuba eksport yang lebih kecil.",
+  "empty": "Tiada penanda halaman web yang disokong. Pilih eksport HTML pelayar yang mempunyai pautan HTTP atau HTTPS.",
+  "total": "Penanda halaman",
+  "skipped": "Pautan dilangkau",
+  "preview": "Memaparkan 50 penanda halaman pertama. CSV mengandungi semua penanda halaman yang diterima.",
+  "folder": "Folder",
+  "title": "Tajuk",
+  "added": "Tarikh ditambah (UTC)",
+  "sampleFolder": "Bacaan",
+  "sampleChild": "Piawaian web"
+}

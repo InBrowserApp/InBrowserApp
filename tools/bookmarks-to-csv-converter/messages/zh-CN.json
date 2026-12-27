@@ -1,0 +1,21 @@
+{
+  "chooseFile": "选择书签文件",
+  "changeFile": "更换文件",
+  "dropHint": "将书签 HTML 文件拖到这里",
+  "privacy": "文件仅在浏览器内处理，不会打开书签网址或加载图标。",
+  "example": "试用示例",
+  "clear": "清空",
+  "download": "下载 CSV",
+  "busy": "正在读取书签…",
+  "error": "无法读取文件。请将书签导出为 UTF-8 编码的 HTML 文件后重试。",
+  "large": "文件超过 20 MiB 或展开后的列表过大。请改用较小的导出文件。",
+  "empty": "未找到支持的网页书签。请选择浏览器导出的 HTML 文件，其中应包含 HTTP 或 HTTPS 链接。",
+  "total": "书签数",
+  "skipped": "已跳过的链接",
+  "preview": "仅预览前 50 条书签，CSV 包含全部符合条件的书签。",
+  "folder": "文件夹",
+  "title": "标题",
+  "added": "添加时间 (UTC)",
+  "sampleFolder": "阅读清单",
+  "sampleChild": "网页标准"
+}
