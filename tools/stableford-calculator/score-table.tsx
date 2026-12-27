@@ -1,3 +1,4 @@
+import { Fragment, useId } from "react"
 import { Input } from "@workspace/ui/components/ui/input"
 import { normalize, type Hole, type score } from "./core/score"
 import type { Messages } from "./client"
@@ -12,17 +13,16 @@ export function ScoreTable({
   messages: m,
   holes,
   result,
-  adjusted,
   edit,
 }: {
   start: number
   messages: Messages
   holes: Hole[]
   result: ReturnType<typeof score>
-  adjusted: boolean
   edit: (i: number, change: Partial<Hole>) => void
 }) {
-  const { rows, total, needsIndex } = result
+  const id = useId()
+  const { rows, total, needsIndex, adjusted } = result
   const title = start === 0 ? m.front : m.back
   const points = rows
     .slice(start, start + 9)
@@ -71,6 +71,7 @@ export function ScoreTable({
                 <Input
                   aria-label={label(m[key])}
                   aria-invalid={invalid}
+                  aria-describedby={invalid ? id + i + key : undefined}
                   dir="ltr"
                   inputMode="numeric"
                   autoComplete="off"
@@ -84,39 +85,60 @@ export function ScoreTable({
               )
             }
             return (
-              <tr key={i} className="border-t [&_td]:px-0.5 [&_td]:py-1">
-                <th scope="row" className="font-medium">
-                  {i + 1}
-                </th>
-                <td>
-                  <select
-                    className={
-                      field +
-                      " rounded-md border border-input bg-background dark:scheme-dark"
-                    }
-                    aria-label={label(m.par)}
-                    value={hole.par}
-                    onChange={(e) => edit(i, { par: Number(e.target.value) })}
-                  >
-                    {[2, 3, 4, 5, 6].map((n) => (
-                      <option key={n}>{n}</option>
-                    ))}
-                  </select>
-                </td>
-                {needsIndex && <td>{input("index", row.indexError)}</td>}
-                {adjusted && (
-                  <td dir="ltr" className="text-muted-foreground">
-                    {signed(row.strokes)}
+              <Fragment key={i}>
+                <tr className="border-t [&_td]:px-0.5 [&_td]:py-1">
+                  <th scope="row" className="font-medium">
+                    {i + 1}
+                  </th>
+                  <td>
+                    <select
+                      className={
+                        field +
+                        " rounded-md border border-input bg-background dark:scheme-dark"
+                      }
+                      aria-label={label(m.par)}
+                      value={hole.par}
+                      onChange={(e) => edit(i, { par: Number(e.target.value) })}
+                    >
+                      {[2, 3, 4, 5, 6].map((n) => (
+                        <option key={n}>{n}</option>
+                      ))}
+                    </select>
                   </td>
+                  {needsIndex && <td>{input("index", row.indexError)}</td>}
+                  {adjusted && (
+                    <td dir="ltr" className="text-muted-foreground">
+                      {signed(row.strokes)}
+                    </td>
+                  )}
+                  <td>{input("gross", row.scoreError)}</td>
+                  <td dir="ltr" title={row.pickup ? m.pickup : undefined}>
+                    {shown(row.net)}
+                  </td>
+                  <td className="bg-muted/60 font-semibold">
+                    {shown(row.points)}
+                  </td>
+                </tr>
+                {(row.indexError || row.scoreError) && (
+                  <tr>
+                    <td
+                      colSpan={5 + Number(needsIndex) + Number(adjusted)}
+                      className="pb-2 text-start text-destructive"
+                    >
+                      {row.indexError && (
+                        <p role="alert" id={id + i + "index"}>
+                          {m.indexError.replace("{max}", String(holes.length))}
+                        </p>
+                      )}
+                      {row.scoreError && (
+                        <p role="alert" id={id + i + "gross"}>
+                          {m.scoreError}
+                        </p>
+                      )}
+                    </td>
+                  </tr>
                 )}
-                <td>{input("gross", row.scoreError)}</td>
-                <td dir="ltr" title={row.pickup ? m.pickup : undefined}>
-                  {shown(row.net)}
-                </td>
-                <td className="bg-muted/60 font-semibold">
-                  {shown(row.points)}
-                </td>
-              </tr>
+              </Fragment>
             )
           })}
         </tbody>

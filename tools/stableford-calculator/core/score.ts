@@ -94,6 +94,7 @@ export function score({ handicap, plus, holes }: Card) {
       ? undefined
       : rows.reduce((sum, row) => sum + (row.points ?? 0), 0)
   return {
+    adjusted: amount > 0,
     handicapError,
     needsIndex,
     rows,

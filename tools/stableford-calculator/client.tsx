@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react"
+import { useEffect, useId, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -23,7 +23,8 @@ export default function StablefordCalculator({
   messages: Messages
 }) {
   const [round, setRound] = useState(initial)
-  const [previous, remember] = useState<Card>()
+  const [backups, remember] = useState<Partial<Record<Size, Card>>>({})
+  const handicapId = useId()
   const [unavailable, warn] = useState(false)
   useEffect(() => {
     try {
@@ -33,23 +34,20 @@ export default function StablefordCalculator({
     }
   }, [])
   const size = round.size
+  const previous = backups[size]
   const current = round[size]
   const { handicap, plus, holes } = current
   const result = score(current)
-  const {
-    rows,
-    played,
-    total,
-    needsIndex,
-    handicapError,
-    indexError,
-    scoreError,
-  } = result
-  const adjusted = !handicapError && Number(handicap) > 0
+  const { rows, played, total, needsIndex, handicapError, adjusted } = result
+  const hasScores = holes.some((h) => h.gross)
+  const pristine =
+    !hasScores &&
+    handicap === "0" &&
+    !plus &&
+    holes.every((h) => h.par === 4 && !h.index)
   const replaceMax = (s: string) => s.replace("{max}", String(size))
-  function save(next: typeof round, backup?: Card) {
+  function save(next: typeof round) {
     setRound(next)
-    remember(backup)
     try {
       sessionStorage.setItem(storageKey, JSON.stringify(next))
     } catch {
@@ -57,7 +55,8 @@ export default function StablefordCalculator({
     }
   }
   function update(change: Partial<Card>, backup?: Card) {
-    save({ ...round, [size]: { ...current, ...change } }, backup)
+    remember({ ...backups, [size]: backup })
+    save({ ...round, [size]: { ...current, ...change } })
   }
   function edit(i: number, change: Partial<Hole>) {
     update({ holes: holes.map((h, j) => (i === j ? { ...h, ...change } : h)) })
@@ -101,7 +100,7 @@ export default function StablefordCalculator({
           .join("\n")
       : ""
 
-  const table = { messages: m, holes, result, adjusted, edit }
+  const table = { messages: m, holes, result, edit }
   return (
     <div
       data-tool="stableford-calculator"
@@ -136,6 +135,7 @@ export default function StablefordCalculator({
               autoComplete="off"
               value={handicap}
               aria-invalid={handicapError}
+              aria-describedby={handicapError ? handicapId : undefined}
               className="h-11 w-32 max-w-full md:text-base"
               dir="ltr"
               onFocus={(e) => e.target.select()}
@@ -180,56 +180,36 @@ export default function StablefordCalculator({
             failedLabel={m.failed}
           />
         </div>
-        <div className="grid gap-1 text-sm text-muted-foreground">
-          <p>{m.hint}</p>
-          {needsIndex && <p>{replaceMax(m.siHint)}</p>}
-          {adjusted && !needsIndex && <p>H · {m.strokes}</p>}
-          {unavailable && <p>{m.noStorage}</p>}
-          {handicapError && (
-            <p role="alert" className="text-destructive">
-              {m.handicapError}
-            </p>
-          )}
-          {indexError && (
-            <p role="alert" className="text-destructive">
-              {replaceMax(m.indexError)}
-            </p>
-          )}
-          {scoreError && (
-            <p role="alert" className="text-destructive">
-              {m.scoreError}
-            </p>
-          )}
-        </div>
         <div className="flex flex-wrap gap-2">
-          {!holes.some((h) => h.gross) ? (
-            <Button
-              className={action}
-              variant="outline"
-              onClick={() => update(card(size, true), current)}
-            >
-              {m.example}
-            </Button>
-          ) : (
-            <Button
-              className={action}
-              variant="outline"
-              onClick={() =>
-                update(
-                  { holes: holes.map((h) => ({ ...h, gross: "" })) },
-                  current
-                )
-              }
-            >
-              {m.clear}
-            </Button>
-          )}
           <Button
             className={action}
             variant="outline"
+            disabled={!hasScores}
+            onClick={() =>
+              update(
+                { holes: holes.map((h) => ({ ...h, gross: "" })) },
+                current
+              )
+            }
+          >
+            {m.clear}
+          </Button>
+
+          <Button
+            className={action}
+            variant="outline"
+            disabled={pristine}
             onClick={() => update(card(size), current)}
           >
             {m.reset}
+          </Button>
+          <Button
+            disabled={!pristine}
+            className={action}
+            variant="outline"
+            onClick={() => update(card(size, true), previous ?? current)}
+          >
+            {m.example}
           </Button>
           {previous && (
             <Button
@@ -239,6 +219,17 @@ export default function StablefordCalculator({
             >
               {m.undo}
             </Button>
+          )}
+        </div>
+        <div className="grid gap-1 text-sm text-muted-foreground">
+          <p>{m.hint}</p>
+          {needsIndex && <p>{replaceMax(m.siHint)}</p>}
+          {adjusted && !needsIndex && <p>H · {m.strokes}</p>}
+          {unavailable && <p>{m.noStorage}</p>}
+          {handicapError && (
+            <p role="alert" id={handicapId} className="text-destructive">
+              {m.handicapError}
+            </p>
           )}
         </div>
       </div>
