@@ -1,26 +1,30 @@
-import { useId, useState } from "react"
+import { useId, useState, useEffect, useRef } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { CalendarClock, Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
+import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
-import type { Result } from "./worker"
-import { type Track, exportGpx } from "./core/gpx"
+import type { Result, Summary, Timing } from "./worker"
+
 import { example } from "./example"
 import { schedule, clock, type Unit, type Mode } from "./core/timing"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 type Props = { messages: Messages; lang: string }
-type Source = { name: string; track: Track }
+type Source = {
+  saving: boolean
+  save: (timing: Timing) => void
+  track: Summary
+}
 const button = "h-auto min-h-10 max-w-full whitespace-normal"
 const select =
   "h-11 min-w-0 rounded-md border border-input bg-background px-2 text-base dark:scheme-dark"
 const panel = "grid min-w-0 gap-4 rounded-xl border p-4 sm:p-5"
 
-function Editor({ messages: m, lang, track, name }: Props & Source) {
+function Editor({ messages: m, lang, track, saving, save }: Props & Source) {
   const id = useId()
   const [anchor, setAnchor] = useState(() =>
     new Date().toISOString().slice(0, 16)
@@ -38,7 +42,7 @@ function Editor({ messages: m, lang, track, name }: Props & Source) {
   )
   const error = typeof timing === "string" ? timing : null
   const rows = {
-    points: track.points.length.toLocaleString(lang),
+    points: track.count.toLocaleString(lang),
     distance: new Intl.NumberFormat(lang, {
       style: "unit",
       unit: "kilometer",
@@ -50,7 +54,7 @@ function Editor({ messages: m, lang, track, name }: Props & Source) {
         ? timing.finish.replace("T", " ").replace(/(\.000)?Z$/, "")
         : "—",
   }
-  const suffix = "-estimated.gpx"
+
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-2">
       <div className={panel}>
@@ -58,13 +62,13 @@ function Editor({ messages: m, lang, track, name }: Props & Source) {
           <Label htmlFor={id}>{m.start}</Label>
           <Input
             type="datetime-local"
-            step="1"
+            step="0.001"
             dir="ltr"
             id={id}
             value={anchor}
             min="0001-01-01T00:00"
-            max="9999-12-31T23:59:59"
-            className="h-11 min-w-0 md:text-base dark:scheme-dark"
+            max="9999-12-31T23:59:59.999"
+            className="h-11 min-w-0 max-[360px]:px-1 max-[360px]:text-sm md:text-base dark:scheme-dark"
             aria-invalid={error === "badStart"}
             aria-describedby={error === "badStart" ? id + "error" : undefined}
             onChange={(e) => setAnchor(e.target.value)}
@@ -147,27 +151,11 @@ function Editor({ messages: m, lang, track, name }: Props & Source) {
         {track.replace && <p className="text-sm font-medium">{m.replace}</p>}
         <Button
           className={button + " justify-self-start"}
-          disabled={!!error}
-          onClick={
-            typeof timing === "object"
-              ? () => {
-                  downloadBlob(
-                    new Blob(
-                      [exportGpx(track, timing.start, timing.duration)],
-                      {
-                        type: "application/gpx+xml",
-                      }
-                    ),
-                    fitDownloadName(
-                      name.replace(/\.gpx$/i, ""),
-                      suffix.length
-                    ) + suffix
-                  )
-                }
-              : undefined
-          }
+          disabled={!!error || saving}
+          aria-busy={saving}
+          onClick={typeof timing === "object" ? () => save(timing) : undefined}
         >
-          <Download />
+          {saving ? <Spinner aria-hidden="true" /> : <Download />}
           {m.download}
         </Button>
       </section>
@@ -177,14 +165,45 @@ function Editor({ messages: m, lang, track, name }: Props & Source) {
 export default function Client({ messages, lang }: Props) {
   const [name, setName] = useState("")
   const [result, setResult] = useState<Result | "reading">()
-  const { run } = useWorkerTask<File, Result>(
-    () =>
-      new Worker(new URL("./worker.ts", import.meta.url), { type: "module" })
-  )
+  const [saving, setSaving] = useState(false)
+  const active = useRef<Worker | null>(null)
+  useEffect(() => () => active.current?.terminate(), [])
   function open(file: File) {
+    active.current?.terminate()
+    active.current = null
+    setSaving(false)
     setName(file.name)
     setResult("reading")
-    run(file, setResult, () => setResult("invalid"))
+    try {
+      const worker = new Worker(new URL("./worker.ts", import.meta.url), {
+        type: "module",
+      })
+      active.current = worker
+      function receive(data: Result | Blob) {
+        if (active.current !== worker) return
+        if (data instanceof Blob) {
+          const suffix = "-estimated.gpx"
+          setSaving(false)
+          downloadBlob(
+            data,
+            fitDownloadName(file.name.replace(/\.gpx$/i, ""), suffix.length) +
+              suffix
+          )
+          return
+        }
+        if (typeof data === "string") {
+          worker.terminate()
+          active.current = null
+        }
+        setResult(data)
+      }
+      worker.onmessage = ({ data }: MessageEvent<Result | Blob>) =>
+        receive(data)
+      worker.onerror = worker.onmessageerror = () => receive("invalid")
+      worker.postMessage(file)
+    } catch {
+      setResult("invalid")
+    }
   }
   return (
     <div className="grid min-w-0 gap-4">
@@ -212,7 +231,16 @@ export default function Client({ messages, lang }: Props) {
         </p>
       )}
       {typeof result === "object" && (
-        <Editor name={name} track={result} messages={messages} lang={lang} />
+        <Editor
+          saving={saving}
+          save={({ start, duration }) => {
+            setSaving(true)
+            active.current!.postMessage({ start, duration })
+          }}
+          track={result}
+          messages={messages}
+          lang={lang}
+        />
       )}
     </div>
   )

@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { cleanup, fireEvent, render, screen } from "@testing-library/react"
+import { act, cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { afterEach, expect, test, vi } from "vitest"
 import { TrackLimitError, readTrack, exportGpx } from "./core/gpx"
@@ -171,4 +171,46 @@ test("clears previous downloads when a replacement fails", async () => {
   vi.stubGlobal("Worker", undefined)
   pick(new File([example], "loop.gpx"))
   await screen.findByText(m.invalid)
+})
+test("normalizes native input and ignores distance noise at equivalent coordinates", () => {
+  expect(
+    schedule(6000, "2024-02-29T09:00:00.123", "speed", "１２．０", "km/h", "ja")
+  ).toMatchObject({ finish: "2024-02-29T09:30:00.123Z" })
+  expect(
+    readTrack(gpx(segment([90, 0], [90, 120]) + segment([0, -180], [0, 180])))
+      .distance
+  ).toBe(0)
+})
+test("terminates the prior export and ignores late replies when replacing a file", () => {
+  const workers: DeferredWorker[] = []
+  class DeferredWorker {
+    terminate = vi.fn()
+    postMessage = vi.fn()
+    onmessage!: (e: MessageEvent) => void
+    onerror!: () => void
+    constructor() {
+      workers.push(this)
+    }
+  }
+  vi.stubGlobal("Worker", DeferredWorker)
+  const { container } = render(<Client lang="en" messages={m} />)
+  fireEvent.click(button(m.example))
+  const first = workers[0]!
+  act(() =>
+    first.onmessage(
+      new MessageEvent("message", {
+        data: { count: 2, distance: 1000, replace: false },
+      })
+    )
+  )
+  fireEvent.click(button(m.download))
+  expect(button(m.download)).toHaveProperty("disabled", true)
+  fireEvent.change(container.querySelector("input[type=file]")!, {
+    target: { files: [new File([""], "other.gpx")] },
+  })
+  expect(first.terminate).toHaveBeenCalledOnce()
+  act(() => first.onmessage(new MessageEvent("message", { data: new Blob() })))
+  expect(downloadBlob).not.toHaveBeenCalled()
+  act(() => workers[1]!.onerror())
+  screen.getByText(m.invalid)
 })

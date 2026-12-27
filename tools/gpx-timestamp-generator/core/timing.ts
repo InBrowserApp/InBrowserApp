@@ -12,13 +12,17 @@ export function schedule(
 ) {
   const start = Date.parse(anchor + "Z")
   if (
-    !/^\d{4}-\d\d-\d\dT\d\d:\d\d(:\d\d)?$/.test(anchor) ||
+    !/^\d{4}-\d\d-\d\dT\d\d:\d\d(:\d\d(\.\d{1,3})?)?$/.test(anchor) ||
     anchor.startsWith("0000") ||
     !Number.isFinite(start) ||
     !new Date(start).toISOString().startsWith(anchor)
   )
     return "badStart"
-  const value = parseDecimalText(amount, lang, { allowGrouping: false })
+  const value = parseDecimalText(
+    amount.replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC")),
+    lang,
+    { allowGrouping: false }
+  )
   if (value.kind !== "valid" || Number(value.value) <= 0) return "positive"
   const n = Number(value.value)
   const ms =

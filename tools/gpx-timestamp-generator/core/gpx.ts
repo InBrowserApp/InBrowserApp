@@ -63,7 +63,11 @@ export function readTrack(xml: string): Track {
         lat: coordinate(tag.attributes.lat?.value, 90),
         lon: coordinate(tag.attributes.lon?.value, 180),
       }
-      if (previous) distance += gpxDistanceBetween(previous, position)
+      if (previous) {
+        const step = gpxDistanceBetween(previous, position)
+        // Equivalent longitudes at the poles and date line can differ by roundoff.
+        if (step > 1e-6) distance += step
+      }
       previous = position
       const end = parser.position
       point = {
