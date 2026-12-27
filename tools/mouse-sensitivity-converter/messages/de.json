@@ -1,0 +1,19 @@
+{
+  "source": "Ausgangspunkt",
+  "measured": "Gemessene Strecke",
+  "sensitivity": "Empfindlichkeit im Spiel",
+  "distance": "Strecke pro Drehung (cm)",
+  "dpi": "Aktuelle DPI",
+  "target": "Neue DPI (optional)",
+  "same": "Wie aktuelle DPI",
+  "desired": "Maus-DPI",
+  "hint": "Gleicht horizontale Drehungen ohne Zoom ab; verwendet den Standard-Yaw jedes Spiels und keine Mausbeschleunigung.",
+  "results": "Passende Empfindlichkeit",
+  "travel": "Mausweg pro 360°",
+  "missing": "Gib positive Werte ein, um passende Einstellungen zu sehen.",
+  "positive": "Gib eine Zahl größer als null ein.",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "reset": "Beispiel zurücksetzen"
+}

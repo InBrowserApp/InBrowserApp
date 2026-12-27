@@ -4394,6 +4394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "device",
+    name: "Convertitore di sensibilità del mouse",
+    slug: "mouse-sensitivity-converter",
+  },
+  {
+    category: "device",
     name: "Test del mouse",
     slug: "mouse-tester",
   },

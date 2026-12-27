@@ -1,0 +1,19 @@
+{
+  "source": "Starting point",
+  "measured": "Measured distance (cm/360°)",
+  "sensitivity": "In-game sensitivity",
+  "distance": "Distance per full turn (cm)",
+  "dpi": "Current DPI",
+  "target": "New DPI (optional)",
+  "same": "Same as current DPI",
+  "desired": "Mouse DPI",
+  "hint": "Matches horizontal turns without zoom, using each game’s default yaw and no mouse acceleration.",
+  "results": "Matching sensitivity",
+  "travel": "Mouse travel per 360°",
+  "missing": "Enter positive values to see matching settings.",
+  "positive": "Enter a number greater than zero.",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "reset": "Reset example"
+}

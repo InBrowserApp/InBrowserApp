@@ -1135,6 +1135,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "mortgage-calculator": () => import("@tool/mortgage-calculator/page"),
   "mortgage-recast-calculator": () =>
     import("@tool/mortgage-recast-calculator/page"),
+  "mouse-sensitivity-converter": () =>
+    import("@tool/mouse-sensitivity-converter/page"),
   "mouse-tester": () => import("@tool/mouse-tester/page"),
   "mov-to-mp4-converter": () => import("@tool/mov-to-mp4-converter/page"),
   "mp3-tag-editor": () => import("@tool/mp3-tag-editor/page"),

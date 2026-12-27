@@ -4394,6 +4394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "device",
+    name: "Fare Hassasiyeti Dönüştürücü",
+    slug: "mouse-sensitivity-converter",
+  },
+  {
+    category: "device",
     name: "Fare Testi",
     slug: "mouse-tester",
   },

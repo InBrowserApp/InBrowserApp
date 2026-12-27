@@ -4394,6 +4394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "device",
+    name: "Muisgevoeligheid omrekenen",
+    slug: "mouse-sensitivity-converter",
+  },
+  {
+    category: "device",
     name: "Muistester",
     slug: "mouse-tester",
   },

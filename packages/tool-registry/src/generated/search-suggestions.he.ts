@@ -4394,6 +4394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "device",
+    name: "ממיר רגישות עכבר",
+    slug: "mouse-sensitivity-converter",
+  },
+  {
+    category: "device",
     name: "בודק עכבר",
     slug: "mouse-tester",
   },

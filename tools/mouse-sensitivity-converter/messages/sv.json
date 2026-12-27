@@ -1,0 +1,19 @@
+{
+  "source": "Utgångspunkt",
+  "measured": "Uppmätt sträcka (cm/360°)",
+  "sensitivity": "Känslighet i spelet",
+  "distance": "Sträcka per helt varv (cm)",
+  "dpi": "Nuvarande DPI",
+  "target": "Nytt DPI (valfritt)",
+  "same": "Samma som nuvarande DPI",
+  "desired": "Musens DPI",
+  "hint": "Matchar horisontella rotationer utan zoom, med varje spels standardvärde för yaw och utan musacceleration.",
+  "results": "Motsvarande känslighet",
+  "travel": "Musrörelse per 360°",
+  "missing": "Ange positiva värden för att se motsvarande inställningar.",
+  "positive": "Ange ett tal större än noll.",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades",
+  "reset": "Återställ exemplet"
+}

@@ -1,0 +1,19 @@
+{
+  "source": "起始設定",
+  "measured": "實測距離（cm/360°）",
+  "sensitivity": "遊戲內靈敏度",
+  "distance": "轉一圈的距離（cm）",
+  "dpi": "目前 DPI",
+  "target": "新 DPI（選填）",
+  "same": "與目前 DPI 相同",
+  "desired": "滑鼠 DPI",
+  "hint": "使用各遊戲的預設水平旋轉係數，不考慮開鏡和滑鼠加速，配對水平轉身。",
+  "results": "對應靈敏度",
+  "travel": "轉一圈的滑鼠移動距離",
+  "missing": "請輸入正數以查看對應設定。",
+  "positive": "請輸入大於零的數字。",
+  "copy": "複製",
+  "copied": "已複製",
+  "failed": "複製失敗",
+  "reset": "重設範例"
+}

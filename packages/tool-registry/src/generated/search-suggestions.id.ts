@@ -4394,6 +4394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "device",
+    name: "Konverter Sensitivitas Mouse",
+    slug: "mouse-sensitivity-converter",
+  },
+  {
+    category: "device",
     name: "Penguji Mouse",
     slug: "mouse-tester",
   },

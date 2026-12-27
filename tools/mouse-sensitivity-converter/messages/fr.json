@@ -1,0 +1,19 @@
+{
+  "source": "Point de départ",
+  "measured": "Distance mesurée (cm/360°)",
+  "sensitivity": "Sensibilité en jeu",
+  "distance": "Distance par tour complet (cm)",
+  "dpi": "DPI actuel",
+  "target": "Nouveau DPI (facultatif)",
+  "same": "Identique au DPI actuel",
+  "desired": "DPI de la souris",
+  "hint": "Harmonise les rotations horizontales sans zoom, avec le yaw par défaut de chaque jeu et sans accélération de la souris.",
+  "results": "Sensibilité équivalente",
+  "travel": "Déplacement pour 360°",
+  "missing": "Saisissez des valeurs positives pour voir les réglages équivalents.",
+  "positive": "Saisissez un nombre supérieur à zéro.",
+  "copy": "Copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "reset": "Réinitialiser l’exemple"
+}

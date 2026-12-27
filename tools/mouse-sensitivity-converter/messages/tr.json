@@ -1,0 +1,19 @@
+{
+  "source": "Başlangıç",
+  "measured": "Ölçülen mesafe (cm/360°)",
+  "sensitivity": "Oyun içi hassasiyet",
+  "distance": "Tam dönüş mesafesi (cm)",
+  "dpi": "Mevcut DPI",
+  "target": "Yeni DPI (isteğe bağlı)",
+  "same": "Mevcut DPI ile aynı",
+  "desired": "Fare DPI değeri",
+  "hint": "Her oyunun varsayılan yaw değerini kullanarak ve fare hızlandırması olmadan, yakınlaştırmasız yatay dönüşleri eşleştirir.",
+  "results": "Eşleşen hassasiyet",
+  "travel": "360° için fare hareketi",
+  "missing": "Eşleşen ayarları görmek için pozitif değerler girin.",
+  "positive": "Sıfırdan büyük bir sayı girin.",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "reset": "Örneği sıfırla"
+}
