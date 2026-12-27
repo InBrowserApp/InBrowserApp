@@ -8,7 +8,7 @@
   "loading": "Geschiedenis analyseren…",
   "invalid": "Deze export kan niet worden gelezen. Kies één Spotify ZIP of de uitgepakte JSON-bestanden met streaminggeschiedenis.",
   "empty": "Geen muziekafspeelbeurten gevonden. Controleer of de muziekgeschiedenis titels, artiesten en een positieve luistertijd bevat.",
-  "large": "Selecteer minder geschiedenisbestanden. De limieten zijn 32 MiB per JSON-bestand, 512 MiB in totaal en 500.000 records.",
+  "large": "Elk JSON-bestand mag maximaal 32 MiB groot zijn. De totale limiet is 512 MiB en 500.000 records. Als je slechts een deel selecteert, zijn de totalen onvolledig.",
   "skipped": "Uitgesloten records uit alle bestanden",
   "period": "Periode",
   "all": "Alle jaren",

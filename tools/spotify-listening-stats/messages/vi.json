@@ -8,7 +8,7 @@
   "loading": "Đang phân tích lịch sử…",
   "invalid": "Không thể đọc dữ liệu xuất này. Chọn một tệp ZIP Spotify hoặc các tệp JSON lịch sử phát đã giải nén.",
   "empty": "Không tìm thấy lượt phát nhạc. Kiểm tra lịch sử nhạc có tên bài hát, nghệ sĩ và thời gian nghe lớn hơn không.",
-  "large": "Chọn ít tệp lịch sử hơn. Giới hạn là 32 MiB mỗi tệp JSON, tổng cộng 512 MiB và 500.000 bản ghi.",
+  "large": "Mỗi tệp JSON phải có dung lượng không quá 32 MiB. Giới hạn tổng là 512 MiB và 500.000 bản ghi. Nếu chỉ chọn một phần tệp, tổng số sẽ không đầy đủ.",
   "skipped": "Bản ghi bị loại khỏi tất cả tệp",
   "period": "Khoảng thời gian",
   "all": "Tất cả các năm",

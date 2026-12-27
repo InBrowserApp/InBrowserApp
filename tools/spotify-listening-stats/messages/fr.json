@@ -8,7 +8,7 @@
   "loading": "Analyse de l’historique…",
   "invalid": "Impossible de lire cette exportation. Choisissez un ZIP Spotify ou les fichiers JSON extraits de l’historique de streaming.",
   "empty": "Aucune lecture musicale trouvée. Vérifiez que l’historique contient des titres, des artistes et une durée d’écoute positive.",
-  "large": "Sélectionnez moins de fichiers. Les limites sont de 32 Mio par fichier JSON, 512 Mio au total et 500 000 entrées.",
+  "large": "Chaque fichier JSON doit peser au maximum 32 Mio. La limite totale est de 512 Mio et 500 000 entrées. Une sélection partielle donne des totaux incomplets.",
   "skipped": "Entrées exclues de tous les fichiers",
   "period": "Période",
   "all": "Toutes les années",

@@ -8,7 +8,7 @@
   "loading": "Verlauf wird analysiert…",
   "invalid": "Dieser Export kann nicht gelesen werden. Wähle ein Spotify ZIP oder die entpackten JSON-Dateien des Streaming-Verlaufs.",
   "empty": "Keine Musikwiedergaben gefunden. Prüfe, ob der Musikverlauf Titelnamen, Künstler und positive Hörzeiten enthält.",
-  "large": "Wähle weniger Verlaufsdateien. Die Grenzen liegen bei 32 MiB pro JSON-Datei, 512 MiB insgesamt und 500.000 Einträgen.",
+  "large": "Jede JSON-Datei darf höchstens 32 MiB groß sein. Insgesamt gelten Grenzen von 512 MiB und 500.000 Einträgen. Eine Teilmenge ergibt unvollständige Summen.",
   "skipped": "Ausgeschlossene Einträge aus allen Dateien",
   "period": "Zeitraum",
   "all": "Alle Jahre",

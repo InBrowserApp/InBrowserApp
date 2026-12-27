@@ -8,7 +8,7 @@
   "loading": "Analisi della cronologia…",
   "invalid": "Impossibile leggere questa esportazione. Scegli uno ZIP Spotify o i file JSON estratti della cronologia dello streaming.",
   "empty": "Nessuna riproduzione musicale trovata. Verifica che la cronologia contenga titoli, artisti e tempo di ascolto positivo.",
-  "large": "Seleziona meno file di cronologia. I limiti sono 32 MiB per file JSON, 512 MiB totali e 500.000 record.",
+  "large": "Ogni file JSON deve essere al massimo di 32 MiB. Il limite totale è di 512 MiB e 500.000 record. Se selezioni solo alcuni file, i totali saranno parziali.",
   "skipped": "Record esclusi da tutti i file",
   "period": "Periodo",
   "all": "Tutti gli anni",

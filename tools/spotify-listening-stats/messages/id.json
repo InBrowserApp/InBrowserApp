@@ -8,7 +8,7 @@
   "loading": "Menganalisis riwayat…",
   "invalid": "Ekspor ini tidak dapat dibaca. Pilih satu ZIP Spotify atau file JSON riwayat streaming yang telah diekstrak.",
   "empty": "Tidak ada pemutaran musik yang ditemukan. Periksa riwayat musik yang memiliki nama lagu, artis, dan waktu mendengarkan lebih dari nol.",
-  "large": "Pilih lebih sedikit file riwayat. Batasnya 32 MiB per file JSON, total 512 MiB, dan 500.000 catatan.",
+  "large": "Setiap file JSON harus berukuran 32 MiB atau lebih kecil. Batas totalnya adalah 512 MiB dan 500.000 catatan. Memilih sebagian file menghasilkan total yang tidak lengkap.",
   "skipped": "Catatan yang dikecualikan dari semua file",
   "period": "Periode",
   "all": "Semua tahun",

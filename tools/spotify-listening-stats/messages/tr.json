@@ -8,7 +8,7 @@
   "loading": "Geçmiş analiz ediliyor…",
   "invalid": "Bu dışa aktarma okunamıyor. Bir Spotify ZIP arşivi veya çıkarılmış dinleme geçmişi JSON dosyalarını seçin.",
   "empty": "Müzik dinleme kaydı bulunamadı. Parça adı, sanatçı ve sıfırdan büyük dinleme süresi içeren müzik geçmişini kontrol edin.",
-  "large": "Daha az geçmiş dosyası seçin. Sınırlar JSON dosyası başına 32 MiB, toplam 512 MiB ve 500.000 kayıttır.",
+  "large": "Her JSON dosyası en fazla 32 MiB olmalıdır. Toplam sınır 512 MiB ve 500.000 kayıttır. Dosyaların yalnızca bir kısmını seçerseniz toplamlar eksik olur.",
   "skipped": "Tüm dosyalarda dışlanan kayıtlar",
   "period": "Dönem",
   "all": "Tüm yıllar",

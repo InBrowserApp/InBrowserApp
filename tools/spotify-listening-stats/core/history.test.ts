@@ -92,7 +92,7 @@ it("opens only matching music history entries from an account archive", async ()
   const input = new File([zip], "mydata.zip")
   const data = await analyze([input])
   if (typeof data === "string") throw Error(data)
-  expect(data.periods.get("all")!.plays).toBe(4)
+  expect(data.periods.get("2025")!.plays).toBe(4)
   expect(await analyze([input, file([])])).toBe("invalid")
 })
 it("limits bytes before reading and bounds the total record count", async () => {

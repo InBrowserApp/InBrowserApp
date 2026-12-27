@@ -8,7 +8,7 @@
   "loading": "Menganalisis sejarah…",
   "invalid": "Eksport ini tidak dapat dibaca. Pilih satu ZIP Spotify atau fail JSON sejarah penstriman yang telah diekstrak.",
   "empty": "Tiada mainan muzik ditemui. Semak sejarah muzik yang mempunyai nama lagu, artis dan masa mendengar lebih daripada sifar.",
-  "large": "Pilih lebih sedikit fail sejarah. Hadnya ialah 32 MiB bagi setiap fail JSON, jumlah 512 MiB dan 500,000 rekod.",
+  "large": "Setiap fail JSON mestilah 32 MiB atau lebih kecil. Had keseluruhan ialah 512 MiB dan 500,000 rekod. Memilih sebahagian fail menghasilkan jumlah yang tidak lengkap.",
   "skipped": "Rekod yang dikecualikan daripada semua fail",
   "period": "Tempoh",
   "all": "Semua tahun",

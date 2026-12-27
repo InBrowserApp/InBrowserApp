@@ -13,33 +13,46 @@ const panel =
   "grid min-w-0 grid-cols-1 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5"
 const action = "h-auto min-h-10 max-w-full whitespace-normal"
 export default function Client({ lang, messages: m }: Props) {
-  const [result, setResult] = useState<Result | "loading">()
-  const [name, setName] = useState("")
+  const [report, setReport] = useState<{
+    name: string
+    data: History
+    period: string
+  }>()
+  const [attempt, setAttempt] = useState<{
+    name: string
+    status: Exclude<Result, History> | "loading"
+  }>()
   const picker = useRef<HTMLButtonElement>(null)
   const { run, cancel } = useWorkerTask<File[], Result>(
     () =>
       new Worker(new URL("./worker.ts", import.meta.url), { type: "module" })
   )
   function open(files: File[]) {
-    setName(
+    const name =
       files.length > 1
         ? files[0]!.name + " (+" + (files.length - 1).toLocaleString(lang) + ")"
         : files[0]!.name
-    )
-    setResult("loading")
-    run(files, setResult, () => setResult("invalid"))
+    setAttempt({ name, status: "loading" })
+    function finish(data: Result) {
+      if (typeof data === "string") setAttempt({ name, status: data })
+      else {
+        setReport({ name, data, period: data.periods.keys().next().value! })
+        setAttempt(undefined)
+      }
+    }
+    run(files, finish, () => finish("invalid"))
   }
   function clear() {
     cancel()
-    setName("")
-    setResult(undefined)
+    setAttempt(undefined)
+    setReport(undefined)
     picker.current?.focus()
   }
   return (
     <div className="grid min-w-0 grid-cols-1 gap-4 text-sm [overflow-wrap:anywhere]">
       <FileDropPicker
         compactName
-        name={name}
+        name={report?.name ?? attempt?.name ?? ""}
         accept=".zip,.json"
         formats="ZIP · JSON"
         icon={Headphones}
@@ -51,22 +64,39 @@ export default function Client({ lang, messages: m }: Props) {
         }}
         onFiles={open}
       />
-      {typeof result === "string" && (
+      {attempt && (
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border p-4">
-          {result === "loading" ? (
-            <p role="status">{m.loading}</p>
-          ) : (
-            <p role="alert" className="text-destructive">
-              {m[result]}
-            </p>
+          <p
+            role={attempt.status === "loading" ? "status" : "alert"}
+            className={
+              attempt.status === "loading"
+                ? "text-muted-foreground"
+                : "text-destructive"
+            }
+          >
+            {report && (
+              <>
+                <bdi>{attempt.name}</bdi> ·{" "}
+              </>
+            )}
+            {m[attempt.status]}
+          </p>
+          {!report && (
+            <Button variant="ghost" className={action} onClick={clear}>
+              {m.clear}
+            </Button>
           )}
-          <Button variant="ghost" className={action} onClick={clear}>
-            {m.clear}
-          </Button>
         </div>
       )}
-      {result && typeof result !== "string" && (
-        <Report data={result} lang={lang} messages={m} clear={clear} />
+      {report && (
+        <Report
+          data={report.data}
+          period={report.period}
+          setPeriod={(period) => setReport({ ...report, period })}
+          lang={lang}
+          messages={m}
+          clear={clear}
+        />
       )}
     </div>
   )
@@ -76,8 +106,14 @@ function Report({
   lang,
   messages: m,
   clear,
-}: Props & { data: History; clear: () => void }) {
-  const [period, setPeriod] = useState("all")
+  period,
+  setPeriod,
+}: Props & {
+  data: History
+  clear: () => void
+  period: string
+  setPeriod: (period: string) => void
+}) {
   const stats = data.periods.get(period)!
   const number = new Intl.NumberFormat(lang).format
   const minutes = new Intl.NumberFormat(lang, {
@@ -98,7 +134,9 @@ function Report({
     month: "short",
   })
   const label = period === "all" ? m.all : period
-  const annual = period === "all" && data.periods.size > 2
+  const annual = period === "all"
+  const trendHeading = annual ? m.years : m.months
+  const skipped = data.skipped ? m.skipped + " · " + number(data.skipped) : ""
   const trend: [string, number][] = annual
     ? [...data.periods]
         .slice(1)
@@ -137,29 +175,35 @@ function Report({
             number(i + 1) + ". " + name + " · " + duration(ms)
         ),
       ]),
-      annual ? m.years : m.months,
+      trendHeading,
       ...trend.map(([name, time]) => name + " · " + duration(time)),
-      ...(data.skipped ? [m.skipped + " · " + number(data.skipped)] : []),
+      ...(skipped ? [skipped] : []),
     ].join("\n")
   }
   return (
     <>
       <section className={panel}>
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <label className="flex max-w-full flex-wrap items-center gap-2 font-medium">
-            {m.period}
-            <select
-              value={period}
-              className="h-11 max-w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
-              onChange={(e) => setPeriod(e.target.value)}
-            >
-              {[...data.periods.keys()].map((k) => (
-                <option key={k} value={k}>
-                  {k === "all" ? m.all : k}
-                </option>
-              ))}
-            </select>
-          </label>
+          {data.periods.size === 1 ? (
+            <span className="font-medium">
+              {m.period} · {period}
+            </span>
+          ) : (
+            <label className="flex max-w-full flex-wrap items-center gap-2 font-medium">
+              {m.period}
+              <select
+                value={period}
+                className="h-11 max-w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
+                onChange={(e) => setPeriod(e.target.value)}
+              >
+                {[...data.periods.keys()].map((k) => (
+                  <option key={k} value={k}>
+                    {k === "all" ? m.all : k}
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
           <div className="flex flex-wrap gap-2">
             <ToolCopyButton
               key={period}
@@ -190,11 +234,7 @@ function Report({
         </dl>
         <div className="grid gap-1 text-muted-foreground">
           <p>{m.note}</p>
-          {data.skipped > 0 && (
-            <p>
-              {m.skipped} · {number(data.skipped)}
-            </p>
-          )}
+          {skipped && <p>{skipped}</p>}
         </div>
       </section>
       <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
@@ -219,9 +259,7 @@ function Report({
         ))}
       </div>
       <section className={panel}>
-        <h2 className="text-base font-semibold">
-          {annual ? m.years : m.months}
-        </h2>
+        <h2 className="text-base font-semibold">{trendHeading}</h2>
         <dl className="grid grid-cols-[auto_1fr_auto] items-center gap-x-3 gap-y-2 tabular-nums">
           {trend.map(([name, time]) => (
             <div className="contents" key={name}>

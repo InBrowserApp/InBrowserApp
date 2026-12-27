@@ -121,9 +121,12 @@ export async function analyze(files: File[]): Promise<Result> {
       }
     }
     if (!all.plays) return "empty"
-    const periods = new Map([["all", report(all)]])
-    for (const year of [...years.keys()].sort().reverse())
-      periods.set(year, report(years.get(year)!))
+    const periods: History["periods"] = new Map()
+    if (years.size > 1) periods.set("all", report(all))
+    for (const [year, values] of [...years].sort(
+      ([a], [b]) => Number(b) - Number(a)
+    ))
+      periods.set(year, report(values))
     return { periods, skipped }
   } finally {
     await zip?.dispose()

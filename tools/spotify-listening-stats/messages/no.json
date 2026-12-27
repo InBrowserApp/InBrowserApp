@@ -8,7 +8,7 @@
   "loading": "Analyserer historikk…",
   "invalid": "Kan ikke lese denne eksporten. Velg én Spotify ZIP eller de utpakkede JSON-filene med strømmehistorikk.",
   "empty": "Fant ingen musikkavspillinger. Kontroller at musikkhistorikken inneholder låttitler, artister og positiv lyttetid.",
-  "large": "Velg færre historikkfiler. Grensene er 32 MiB per JSON-fil, 512 MiB totalt og 500 000 oppføringer.",
+  "large": "Hver JSON-fil må være på høyst 32 MiB. Totalgrensen er 512 MiB og 500 000 oppføringer. Velger du bare noen filer, blir summene ufullstendige.",
   "skipped": "Utelatte oppføringer fra alle filer",
   "period": "Periode",
   "all": "Alle år",

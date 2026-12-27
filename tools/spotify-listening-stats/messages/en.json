@@ -8,7 +8,7 @@
   "loading": "Analyzing history…",
   "invalid": "Cannot read this export. Choose one Spotify ZIP or the extracted streaming history JSON files.",
   "empty": "No music plays found. Check for music history with track names, artists and positive listening time.",
-  "large": "Select fewer history files. Limits are 32 MiB per JSON file, 512 MiB total and 500,000 records.",
+  "large": "Each JSON file must be 32 MiB or smaller. The total limit is 512 MiB and 500,000 records. Selecting a subset gives partial totals.",
   "skipped": "Excluded records across all files",
   "period": "Period",
   "all": "All years",
