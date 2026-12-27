@@ -83,3 +83,15 @@ test("copies absolute marks and recovers from an oversized layout", async () => 
   click(m.example)
   expect(screen.getByRole("table")).toBeDefined()
 })
+test("announces reordered centers even when the gaps stay the same", () => {
+  render(<Calculator lang="en" messages={m} />)
+  const reorder = (value: string) =>
+    fireEvent.change(screen.getByLabelText(m.widths), { target: { value } })
+  reorder("20 40 60")
+  expect(screen.getByRole("status").textContent).toContain("40 · 100 · 180")
+  reorder("60 40 20")
+  expect(screen.getByRole("status").textContent).toContain("60 · 140 · 200")
+  reorder("1 ".repeat(50))
+  expect(screen.getByRole("region", { name: m.layout }).tabIndex).toBe(0)
+  expect(screen.getByRole("status").textContent).not.toContain("Center ·")
+})

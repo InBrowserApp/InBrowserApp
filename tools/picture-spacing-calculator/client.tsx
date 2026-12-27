@@ -121,6 +121,13 @@ export default function PictureSpacingCalculator({
       <section className={panel + " tabular-nums"}>
         <div role="status" className="grid min-w-0 gap-3">
           <h2 className="font-semibold">{m.layout}</h2>
+          {result && (
+            <span key={copy} className="sr-only">
+              {rows.length <= 5
+                ? m.center + " · " + rows.map((row) => row[2]).join(" · ")
+                : m.origin}
+            </span>
+          )}
           {result ? (
             <dl className="flex flex-wrap gap-x-6 gap-y-2">
               {summary.map(([name, v]) => (
@@ -171,8 +178,17 @@ export default function PictureSpacingCalculator({
               })}
             </div>
             <p className="text-sm text-muted-foreground">{m.origin}</p>
-            <div className="max-h-80 overflow-auto">
-              <table className="w-full text-sm" dir="ltr">
+            <div
+              className="max-h-80 overflow-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+              role="region"
+              aria-label={m.layout}
+              // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Long measurement tables scroll independently of the page.
+              tabIndex={rows.length > 7 ? 0 : undefined}
+            >
+              <table
+                className="w-full border-separate border-spacing-0 text-sm [overflow-wrap:normal]"
+                dir="ltr"
+              >
                 <thead className="sticky top-0 bg-background text-muted-foreground">
                   <tr>
                     {headers.map((h) => (
@@ -189,7 +205,7 @@ export default function PictureSpacingCalculator({
                 </thead>
                 <tbody>
                   {rows.map(([index, left, center, right]) => (
-                    <tr key={index} className="border-t text-right">
+                    <tr key={index} className="text-right [&>*]:border-t">
                       <th
                         scope="row"
                         className="px-1 py-2 text-left font-normal"
