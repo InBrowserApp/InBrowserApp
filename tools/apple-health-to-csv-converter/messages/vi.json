@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Chọn export.xml",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Giải nén bản xuất Apple Health và thả export.xml vào đây",
+  "privacy": "Dữ liệu sức khỏe chỉ nằm trong trình duyệt này.",
+  "example": "Dùng dữ liệu mẫu",
+  "clear": "Xóa",
+  "download": "Tải CSV",
+  "busy": "Đang đọc bản ghi… Bản xuất lớn có thể mất vài phút.",
+  "error": "Không thể đọc tệp. Hãy thử bản sao export.xml trên máy.",
+  "large": "Chọn bản xuất tối đa 2 GiB với không quá 1.000 loại bản ghi.",
+  "invalid": "Chọn export.xml Apple Health UTF-8 đầy đủ. Không hỗ trợ tài liệu lâm sàng export_cda.xml.",
+  "zip": "Giải nén trước rồi chọn export.xml trong thư mục Apple Health.",
+  "empty": "Không tìm thấy bản ghi sức khỏe. Bài tập và tóm tắt hoạt động tách biệt với số đo.",
+  "total": "Bản ghi",
+  "preview": "Xem trước 10 dòng đầu. CSV gồm mọi bản ghi đã chọn.",
+  "date": "Ngày bắt đầu",
+  "source": "Nguồn",
+  "value": "Giá trị và đơn vị",
+  "type": "Loại bản ghi",
+  "all": "Mọi loại",
+  "note": "Mỗi bản ghi một dòng. Giá trị từ các nguồn có thể chồng lấn. Không gồm bài tập và tóm tắt hoạt động."
+}

@@ -1,0 +1,23 @@
+{
+  "chooseFile": "export.xml 선택",
+  "changeFile": "파일 변경",
+  "dropHint": "Apple 건강 내보내기 압축을 풀고 export.xml을 여기에 놓으세요",
+  "privacy": "건강 데이터는 이 브라우저에 남습니다.",
+  "example": "샘플 데이터 사용",
+  "clear": "지우기",
+  "download": "CSV 다운로드",
+  "busy": "기록 읽는 중… 큰 파일은 몇 분 걸릴 수 있습니다.",
+  "error": "파일을 읽을 수 없습니다. 로컬 export.xml을 사용하세요.",
+  "large": "2 GiB 이하, 기록 유형 1,000개 이하인 내보내기 파일을 선택하세요.",
+  "invalid": "완전한 UTF-8 Apple 건강 export.xml을 선택하세요. 임상 문서 export_cda.xml은 지원하지 않습니다.",
+  "zip": "먼저 압축을 풀고 Apple Health 폴더의 export.xml을 선택하세요.",
+  "empty": "건강 기록이 없습니다. 운동과 활동 요약은 측정값과 별개입니다.",
+  "total": "기록",
+  "preview": "처음 10행의 미리보기입니다. CSV에는 선택한 모든 기록이 포함됩니다.",
+  "date": "시작 날짜",
+  "source": "출처",
+  "value": "값과 단위",
+  "type": "기록 유형",
+  "all": "모든 유형",
+  "note": "기록당 한 행입니다. 서로 다른 출처의 값은 겹칠 수 있습니다. 운동과 활동 요약은 제외됩니다."
+}
