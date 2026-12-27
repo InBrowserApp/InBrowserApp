@@ -11,6 +11,7 @@ function date(year: number, month: number, day: number) {
 }
 
 function readDate(raw: string) {
+  if (raw.length > 64) return
   const text = raw
     .replace(/\p{Bidi_Control}/gu, "")
     .replace(/[０-９．／－]/g, (c) => c.normalize("NFKC"))
@@ -52,7 +53,9 @@ function summarize(days: Day[]) {
     .map(({ time, titles }) => ({
       time,
       count: titles.length,
-      titles: titles.slice(0, 10),
+      titles: titles
+        .slice(0, 10)
+        .map((title) => title.replace(/^(.{512}).+$/su, "$1…")),
     }))
   return {
     entries,
@@ -79,7 +82,7 @@ export function parse(source: string, order?: Order): Result {
     sample = ""
   let error: ErrorKey | undefined
   Papa.parse<string[]>(source, {
-    delimiter: source.split(/\r?\n/, 1)[0]!.includes(";") ? ";" : ",",
+    delimiter: source.split(/[\r\n]/, 1)[0]!.includes(";") ? ";" : ",",
     skipEmptyLines: true,
     step({ data, errors }, parser) {
       const title = data[0]?.trim(),

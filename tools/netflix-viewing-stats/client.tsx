@@ -22,6 +22,8 @@ export default function NetflixViewingStats({ messages: m, lang }: Props) {
     () =>
       new Worker(new URL("./worker.ts", import.meta.url), { type: "module" })
   )
+  const sample =
+    typeof result === "object" && "sample" in result ? result.sample : undefined
   function open(file: File, order?: Order) {
     setFile(file)
     setOrder(order)
@@ -64,27 +66,25 @@ export default function NetflixViewingStats({ messages: m, lang }: Props) {
         {file && (
           <bdi className="text-sm text-muted-foreground">{file.name}</bdi>
         )}
-        {file &&
-          result &&
-          typeof result === "object" &&
-          ("sample" in result || order) && (
-            <div className={actions}>
-              <p className="text-sm font-medium">
-                {m.order}{" "}
-                {"sample" in result && <bdi dir="ltr">{result.sample}</bdi>}
-              </p>
-              {(["mdy", "dmy"] as const).map((value) => (
-                <Button
-                  key={value}
-                  variant={order === value ? "default" : "outline"}
-                  aria-pressed={order === value}
-                  onClick={() => open(file, value)}
-                >
-                  {m[value]}
-                </Button>
-              ))}
-            </div>
-          )}
+        {file && (order || sample) && (
+          <div className={actions}>
+            <p className="text-sm font-medium">
+              {m.order} {sample && <bdi dir="ltr">{sample}</bdi>}
+            </p>
+            {(["mdy", "dmy"] as const).map((value) => (
+              <Button
+                key={value}
+                variant={order === value ? "default" : "outline"}
+                aria-pressed={order === value}
+                onClick={() => {
+                  if (value !== order) open(file, value)
+                }}
+              >
+                {m[value]}
+              </Button>
+            ))}
+          </div>
+        )}
         {typeof result === "string" &&
           (result === "loading" ? (
             <p role="status">{m.loading}</p>

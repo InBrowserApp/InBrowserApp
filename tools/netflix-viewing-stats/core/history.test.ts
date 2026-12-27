@@ -78,3 +78,17 @@ test("keeps full totals when limiting the busiest dates and title previews", () 
   expect(stats.busy[0]?.count).toBe(15)
   expect(stats.busy[0]?.titles).toHaveLength(10)
 })
+
+test("uses only the header to detect delimiters with CR row endings", () => {
+  const report = parse('Title,Date\r"Foo; Bar",12/31/25')
+  expect(report).toBeInstanceOf(Map)
+  expect(parse("Title,Date\nA," + "1".repeat(65))).toBe("dates")
+})
+test("abbreviates long title previews without merging distinct records", () => {
+  const prefix = "🎬".repeat(512)
+  const stats = history(prefix + "A,12/31/25\n" + prefix + "B,12/31/25").get(
+    "all"
+  )!
+  expect(stats.titles).toBe(2)
+  expect(stats.busy[0]?.titles).toEqual([prefix + "…", prefix + "…"])
+})
