@@ -6463,6 +6463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sprite-sheet-tool",
   },
   {
+    category: "science",
+    name: "Kugghjulskalkylator för raka kuggar",
+    slug: "spur-gear-calculator",
+  },
+  {
     category: "developer",
     name: "SQL-formaterare och linter",
     slug: "sql-formatter-and-linter",

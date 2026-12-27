@@ -6463,6 +6463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sprite-sheet-tool",
   },
   {
+    category: "science",
+    name: "Kalkulator kół zębatych prostych",
+    slug: "spur-gear-calculator",
+  },
+  {
     category: "developer",
     name: "Formatowanie i lintowanie SQL",
     slug: "sql-formatter-and-linter",

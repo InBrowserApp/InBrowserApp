@@ -1681,6 +1681,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "sprinkler-run-time-calculator": () =>
     import("@tool/sprinkler-run-time-calculator/page"),
   "sprite-sheet-tool": () => import("@tool/sprite-sheet-tool/page"),
+  "spur-gear-calculator": () => import("@tool/spur-gear-calculator/page"),
   "sql-formatter-and-linter": () =>
     import("@tool/sql-formatter-and-linter/page"),
   "sql-in-clause-generator": () => import("@tool/sql-in-clause-generator/page"),

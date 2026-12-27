@@ -1,0 +1,4 @@
+{
+  "name": "Stirnrad-Rechner",
+  "description": "Berechne Teilkreis-, Kopfkreis- und Fußkreisdurchmesser sowie Achsabstand für Standard-Stirnräder. Schätze Modul oder Diametral Pitch aus dem gemessenen Kopfkreisdurchmesser."
+}

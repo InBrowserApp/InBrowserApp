@@ -6463,6 +6463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sprite-sheet-tool",
   },
   {
+    category: "science",
+    name: "מחשבון גלגלי שיניים ישרים",
+    slug: "spur-gear-calculator",
+  },
+  {
     category: "developer",
     name: "מעצב SQL ובודק תקינות",
     slug: "sql-formatter-and-linter",

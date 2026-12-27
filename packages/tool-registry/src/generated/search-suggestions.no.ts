@@ -6463,6 +6463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sprite-sheet-tool",
   },
   {
+    category: "science",
+    name: "Tannhjulkalkulator for rette tenner",
+    slug: "spur-gear-calculator",
+  },
+  {
     category: "developer",
     name: "SQL-formatter og linter",
     slug: "sql-formatter-and-linter",
