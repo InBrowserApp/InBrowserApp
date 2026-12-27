@@ -1,0 +1,23 @@
+{
+  "input": "Văn bản cần lặp",
+  "placeholder": "Nhập hoặc dán văn bản",
+  "count": "Số bản sao",
+  "separator": "Dấu phân cách",
+  "line": "Xuống dòng",
+  "space": "Dấu cách",
+  "comma": "Dấu phẩy và dấu cách",
+  "tab": "Tab",
+  "none": "Không có",
+  "custom": "Tùy chỉnh",
+  "delimiter": "Dấu phân cách tùy chỉnh",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "result": "Văn bản đã lặp",
+  "invalid": "Nhập số nguyên từ 1 đến 100.000, không dùng dấu phân nhóm chữ số.",
+  "large": "Kết quả vượt quá 1 MiB. Hãy giảm số bản sao hoặc rút ngắn văn bản hay dấu phân cách.",
+  "preview": "Bản xem trước đã được rút gọn. Sao chép hoặc tải xuống để lấy toàn bộ văn bản.",
+  "copy": "Sao chép văn bản",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "download": "Tải TXT"
+}

@@ -1,0 +1,23 @@
+{
+  "input": "Tekrarlanacak metin",
+  "placeholder": "Metni yazın veya yapıştırın",
+  "count": "Kopya sayısı",
+  "separator": "Ayraç",
+  "line": "Yeni satır",
+  "space": "Boşluk",
+  "comma": "Virgül ve boşluk",
+  "tab": "Sekme",
+  "none": "Yok",
+  "custom": "Özel",
+  "delimiter": "Özel ayraç",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "result": "Tekrarlanan metin",
+  "invalid": "Basamak grubu ayıracı kullanmadan 1 ile 100000 arasında bir tam sayı girin.",
+  "large": "Sonuç 1 MiB sınırını aşıyor. Kopya sayısını azaltın veya metni ya da ayracı kısaltın.",
+  "preview": "Önizleme kısaltıldı. Metnin tamamını kopyalayın veya indirin.",
+  "copy": "Metni kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "download": "TXT indir"
+}

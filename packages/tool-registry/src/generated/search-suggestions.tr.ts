@@ -6994,6 +6994,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Metin Tekrarlayıcı",
+    slug: "text-repeater",
+  },
+  {
+    category: "text",
     name: "Metin Bölücü",
     slug: "text-splitter",
   },

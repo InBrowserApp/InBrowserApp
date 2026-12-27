@@ -1,0 +1,23 @@
+{
+  "input": "Tekst do powtórzenia",
+  "placeholder": "Wpisz lub wklej tekst",
+  "count": "Liczba kopii",
+  "separator": "Separator",
+  "line": "Nowy wiersz",
+  "space": "Spacja",
+  "comma": "Przecinek i spacja",
+  "tab": "Tabulator",
+  "none": "Brak",
+  "custom": "Własny",
+  "delimiter": "Własny separator",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "result": "Powtórzony tekst",
+  "invalid": "Wpisz liczbę całkowitą od 1 do 100000 bez separatorów grup cyfr.",
+  "large": "Wynik przekracza 1 MiB. Zmniejsz liczbę kopii albo skróć tekst lub separator.",
+  "preview": "Podgląd skrócono. Skopiuj lub pobierz cały tekst.",
+  "copy": "Kopiuj tekst",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "download": "Pobierz TXT"
+}

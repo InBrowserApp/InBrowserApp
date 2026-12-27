@@ -1,0 +1,23 @@
+{
+  "input": "Texto para repetir",
+  "placeholder": "Escribe o pega texto",
+  "count": "Número de copias",
+  "separator": "Separador",
+  "line": "Nueva línea",
+  "space": "Espacio",
+  "comma": "Coma y espacio",
+  "tab": "Tabulación",
+  "none": "Ninguno",
+  "custom": "Personalizado",
+  "delimiter": "Separador personalizado",
+  "example": "Probar un ejemplo",
+  "clear": "Borrar",
+  "result": "Texto repetido",
+  "invalid": "Introduce un número entero del 1 al 100000 sin separadores de miles.",
+  "large": "El resultado supera 1 MiB. Reduce el número de copias o acorta el texto o el separador.",
+  "preview": "Vista previa abreviada. Copia o descarga el texto para obtener el resultado completo.",
+  "copy": "Copiar texto",
+  "copied": "Copiado",
+  "failed": "Error al copiar",
+  "download": "Descargar TXT"
+}

@@ -6994,6 +6994,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "مكرر النص",
+    slug: "text-repeater",
+  },
+  {
+    category: "text",
     name: "مقسّم النصوص",
     slug: "text-splitter",
   },

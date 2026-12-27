@@ -6994,6 +6994,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Gjenta tekst",
+    slug: "text-repeater",
+  },
+  {
+    category: "text",
     name: "Del opp tekst",
     slug: "text-splitter",
   },

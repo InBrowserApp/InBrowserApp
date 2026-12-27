@@ -1,0 +1,23 @@
+{
+  "input": "Text to repeat",
+  "placeholder": "Type or paste text",
+  "count": "Number of copies",
+  "separator": "Separator",
+  "line": "New line",
+  "space": "Space",
+  "comma": "Comma and space",
+  "tab": "Tab",
+  "none": "None",
+  "custom": "Custom",
+  "delimiter": "Custom separator",
+  "example": "Try an example",
+  "clear": "Clear",
+  "result": "Repeated text",
+  "invalid": "Enter a whole number from 1 to 100,000 without grouping separators.",
+  "large": "The result exceeds 1 MiB. Reduce the number of copies or shorten the text or separator.",
+  "preview": "Preview shortened. Copy or download to get the full text.",
+  "copy": "Copy text",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "download": "Download TXT"
+}

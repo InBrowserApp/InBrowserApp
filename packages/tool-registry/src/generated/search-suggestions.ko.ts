@@ -6994,6 +6994,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "텍스트 반복 생성기",
+    slug: "text-repeater",
+  },
+  {
+    category: "text",
     name: "텍스트 분할기",
     slug: "text-splitter",
   },

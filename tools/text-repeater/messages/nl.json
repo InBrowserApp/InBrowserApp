@@ -1,0 +1,23 @@
+{
+  "input": "Te herhalen tekst",
+  "placeholder": "Typ of plak tekst",
+  "count": "Aantal kopieën",
+  "separator": "Scheidingsteken",
+  "line": "Nieuwe regel",
+  "space": "Spatie",
+  "comma": "Komma en spatie",
+  "tab": "Tab",
+  "none": "Geen",
+  "custom": "Aangepast",
+  "delimiter": "Aangepast scheidingsteken",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "result": "Herhaalde tekst",
+  "invalid": "Voer een geheel getal van 1 tot 100000 in zonder duizendtalscheidingstekens.",
+  "large": "Het resultaat is groter dan 1 MiB. Verminder het aantal kopieën of maak de tekst of het scheidingsteken korter.",
+  "preview": "Voorbeeld ingekort. Kopieer of download de tekst voor het volledige resultaat.",
+  "copy": "Tekst kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "download": "TXT downloaden"
+}

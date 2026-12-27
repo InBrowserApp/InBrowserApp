@@ -6994,6 +6994,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "文本重复生成器",
+    slug: "text-repeater",
+  },
+  {
+    category: "text",
     name: "文本拆分工具",
     slug: "text-splitter",
   },

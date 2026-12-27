@@ -1,0 +1,23 @@
+{
+  "input": "Tekst som skal gjentas",
+  "placeholder": "Skriv eller lim inn tekst",
+  "count": "Antall kopier",
+  "separator": "Skilletegn",
+  "line": "Ny linje",
+  "space": "Mellomrom",
+  "comma": "Komma og mellomrom",
+  "tab": "Tabulator",
+  "none": "Ingen",
+  "custom": "Egendefinert",
+  "delimiter": "Egendefinert skilletegn",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "result": "Gjentatt tekst",
+  "invalid": "Skriv inn et heltall fra 1 til 100000 uten tusenskilletegn.",
+  "large": "Resultatet overstiger 1 MiB. Reduser antall kopier eller forkort teksten eller skilletegnet.",
+  "preview": "Forhåndsvisningen er forkortet. Kopier eller last ned teksten for å få hele resultatet.",
+  "copy": "Kopier tekst",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "download": "Last ned TXT"
+}

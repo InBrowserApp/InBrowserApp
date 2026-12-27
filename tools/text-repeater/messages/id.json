@@ -1,0 +1,23 @@
+{
+  "input": "Teks yang akan diulang",
+  "placeholder": "Ketik atau tempel teks",
+  "count": "Jumlah salinan",
+  "separator": "Pemisah",
+  "line": "Baris baru",
+  "space": "Spasi",
+  "comma": "Koma dan spasi",
+  "tab": "Tab",
+  "none": "Tanpa pemisah",
+  "custom": "Kustom",
+  "delimiter": "Pemisah kustom",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "result": "Teks berulang",
+  "invalid": "Masukkan bilangan bulat dari 1 hingga 100.000 tanpa pemisah ribuan.",
+  "large": "Hasil melebihi 1 MiB. Kurangi jumlah salinan atau pendekkan teks atau pemisah.",
+  "preview": "Pratinjau dipersingkat. Salin atau unduh untuk mendapatkan teks lengkap.",
+  "copy": "Salin teks",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Unduh TXT"
+}
