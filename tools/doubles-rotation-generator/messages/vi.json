@@ -5,7 +5,6 @@
   "rounds": "Vòng",
   "count": "Người chơi: {n}",
   "duplicate": "Hãy dùng các tên khác nhau. Thêm chữ viết tắt để phân biệt người trùng tên.",
-  "courtError": "Chọn từ 1 đến {n} sân. Mỗi sân cần bốn người chơi.",
   "roundError": "Nhập một số nguyên từ 1 đến 32.",
   "example": "Thử ví dụ",
   "clear": "Xóa",

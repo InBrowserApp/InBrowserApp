@@ -5,7 +5,6 @@
   "rounds": "Rodadas",
   "count": "Jogadores: {n}",
   "duplicate": "Use nomes diferentes. Acrescente uma inicial para distinguir pessoas com o mesmo nome.",
-  "courtError": "Escolha entre 1 e {n} quadras. Cada quadra precisa de quatro jogadores.",
   "roundError": "Digite um número inteiro de 1 a 32.",
   "example": "Testar um exemplo",
   "clear": "Limpar",

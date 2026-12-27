@@ -5,7 +5,6 @@
   "rounds": "Putaran",
   "count": "Pemain: {n}",
   "duplicate": "Gunakan nama yang berbeda. Tambahkan inisial untuk membedakan pemain dengan nama yang sama.",
-  "courtError": "Pilih 1 sampai {n} lapangan. Setiap lapangan memerlukan empat pemain.",
   "roundError": "Masukkan bilangan bulat dari 1 sampai 32.",
   "example": "Coba contoh",
   "clear": "Hapus",

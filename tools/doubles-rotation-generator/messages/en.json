@@ -5,7 +5,6 @@
   "rounds": "Rounds",
   "count": "Players: {n}",
   "duplicate": "Use different names. Add an initial to distinguish players with the same name.",
-  "courtError": "Choose between 1 and {n} courts. Each court needs four players.",
   "roundError": "Enter a whole number from 1 to 32.",
   "example": "Try an example",
   "clear": "Clear",

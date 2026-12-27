@@ -20,36 +20,34 @@ export default function DoublesRotationGenerator({
 }) {
   const id = useId()
   const [text, setText] = useState("")
-  const [courts, setCourts] = useState<string | null>(null)
+  const [courts, setCourts] = useState<number | null>(null)
   const [rounds, setRounds] = useState("3")
   const names = readPlayers(text)
   const n = names.length
   const num = new Intl.NumberFormat(lang).format
   const label = (s: string, k: number) => s.replace("{n}", num(k))
   const max = Math.min(8, Math.max(1, Math.floor(n / 4)))
-  const c = Number(courts ?? max)
-  const invalidNames = n < 4 || n > 32
+  const c = Math.min(courts ?? max, max)
   const duplicate = new Set(names).size !== n
-  const courtError = !Number.isInteger(c) || c < 1 || c > max
+  const playerError = n < 4 || n > 32 || duplicate
+  const showPlayerError = Boolean(text) && playerError
   const r = Number(rounds)
   const roundError = !Number.isInteger(r) || r < 1 || r > 32
-  const plan =
-    invalidNames || duplicate || courtError || roundError
-      ? null
-      : rotation(n, c, r)
+  const plan = playerError || roundError ? null : rotation(n, c, r)
   const list = (ids: number[], separator: string) =>
     ids.map((i) => names[i]).join(separator)
-  const schedule = plan?.schedule.map(({ matches, rest }, i) => ({
-    title: label(m.round, i + 1),
-    courts: matches.map(([a, b], j) => ({
-      court: label(m.court, j + 1),
-      left: list(a, " + "),
-      right: list(b, " + "),
-    })),
-    rest: list(rest, ", "),
-  }))
+  const schedule =
+    plan?.schedule.map(({ matches, rest }, i) => ({
+      title: label(m.round, i + 1),
+      courts: matches.map(([a, b], j) => ({
+        court: label(m.court, j + 1),
+        left: list(a, " + "),
+        right: list(b, " + "),
+      })),
+      rest: list(rest, ", "),
+    })) ?? []
   const copy = schedule
-    ?.map((round) =>
+    .map((round) =>
       [
         round.title,
         ...round.courts.map(
@@ -60,7 +58,7 @@ export default function DoublesRotationGenerator({
       ].join("\n")
     )
     .join("\n\n")
-  const draw = schedule?.map(({ title, courts, rest }) => (
+  const draw = schedule.map(({ title, courts, rest }) => (
     <section
       key={title}
       className="grid min-w-0 gap-2 rounded-xl border p-3 text-sm print:block print:break-inside-avoid print:px-2 print:py-1 print:text-xs"
@@ -120,16 +118,14 @@ export default function DoublesRotationGenerator({
             onChange={(e) => setText(e.target.value)}
             className="field-sizing-fixed resize-y md:text-base"
             placeholder={example.split("\n").slice(0, 4).join("\n")}
-            aria-invalid={!!text && (invalidNames || duplicate)}
+            aria-invalid={showPlayerError}
             aria-describedby={id + "hint"}
           />
           <p
             id={id + "hint"}
             className={
               "text-sm " +
-              (text && (invalidNames || duplicate)
-                ? "text-destructive"
-                : "text-muted-foreground")
+              (showPlayerError ? "text-destructive" : "text-muted-foreground")
             }
           >
             {duplicate ? m.duplicate : m.hint}
@@ -145,16 +141,17 @@ export default function DoublesRotationGenerator({
           <div className="grid grid-cols-2 items-end gap-3">
             <label className="grid min-w-0 gap-2 text-sm font-medium">
               {m.courts}
-              <Input
-                type="number"
-                min={1}
-                max={max}
-                value={courts ?? max}
-                onChange={(e) => setCourts(e.target.value)}
-                aria-invalid={courtError}
-                aria-describedby={courtError ? id + "court" : undefined}
-                className="h-11 md:text-base"
-              />
+              <select
+                value={c}
+                onChange={(e) => setCourts(Number(e.target.value))}
+                className="h-11 min-w-0 rounded-lg border border-input bg-background px-2 text-base dark:scheme-dark"
+              >
+                {Array.from({ length: max }, (_, i) => (
+                  <option key={i} value={i + 1}>
+                    {num(i + 1)}
+                  </option>
+                ))}
+              </select>
             </label>
             <label className="grid min-w-0 gap-2 text-sm font-medium">
               {m.rounds}
@@ -170,11 +167,6 @@ export default function DoublesRotationGenerator({
               />
             </label>
           </div>
-          {courtError && (
-            <p id={id + "court"} className="text-sm text-destructive">
-              {label(m.courtError, max)}
-            </p>
-          )}
           {roundError && (
             <p id={id + "round"} className="text-sm text-destructive">
               {m.roundError}
@@ -187,7 +179,7 @@ export default function DoublesRotationGenerator({
             <div className="flex flex-wrap gap-2">
               <ToolCopyButton
                 key={copy}
-                value={copy!}
+                value={copy}
                 variant="default"
                 size="default"
                 copyLabel={m.copy}

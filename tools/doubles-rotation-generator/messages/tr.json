@@ -5,7 +5,6 @@
   "rounds": "Turlar",
   "count": "Oyuncular: {n}",
   "duplicate": "Farklı isimler kullanın. Aynı isimli oyuncuları ayırmak için bir baş harf ekleyin.",
-  "courtError": "1 ile {n} arasında kort seçin. Her kort için dört oyuncu gerekir.",
   "roundError": "1 ile 32 arasında bir tam sayı girin.",
   "example": "Örneği dene",
   "clear": "Temizle",

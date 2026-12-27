@@ -5,7 +5,6 @@
   "rounds": "Pusingan",
   "count": "Pemain: {n}",
   "duplicate": "Gunakan nama yang berbeza. Tambah huruf awal untuk membezakan pemain yang sama nama.",
-  "courtError": "Pilih 1 hingga {n} gelanggang. Setiap gelanggang memerlukan empat pemain.",
   "roundError": "Masukkan nombor bulat dari 1 hingga 32.",
   "example": "Cuba contoh",
   "clear": "Kosongkan",

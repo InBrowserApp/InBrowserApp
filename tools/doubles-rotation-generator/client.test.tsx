@@ -38,6 +38,7 @@ test("fills available courts and keeps all prefixes balanced for uneven groups",
     [6, 1],
     [11, 2],
     [16, 2],
+    [17, 2],
     [22, 5],
     [32, 1],
   ] as const) {
@@ -69,7 +70,8 @@ test("copies the draw, prints every round and clears stale output when editing",
   vi.stubGlobal("print", print)
   render(<DoublesRotationGenerator lang="en" messages={m} />)
   const players = screen.getByRole("textbox")
-  const [courts, rounds] = screen.getAllByRole("spinbutton")
+  const courts = screen.getByRole("combobox")
+  const rounds = screen.getByRole("spinbutton")
   const change = (el: HTMLElement, value: string) =>
     fireEvent.change(el, { target: { value } })
   fireEvent.click(screen.getByText(m.example))
@@ -87,18 +89,26 @@ test("copies the draw, prints every round and clears stale output when editing",
   change(players, "A\nB\nC")
   expect(screen.queryByText(m.schedule)).toBeNull()
   change(players, "A\nB\nC\nD")
-  change(courts!, "2")
-  expect(screen.getByText(m.courtError.replace("{n}", "1"))).toBeDefined()
-  change(courts!, "1")
-  change(rounds!, "0")
+  expect(screen.getAllByRole("option")).toHaveLength(1)
+  change(rounds, "0")
   expect(screen.getByText(m.roundError)).toBeDefined()
-  change(rounds!, "1")
+  change(rounds, "1")
   fireEvent.click(screen.getByText(m.copy))
   await waitFor(() =>
     expect(writeText).toHaveBeenCalledWith("Round 1\nCourt 1 · A + B vs D + C")
   )
-  change(players, "A\nB\nC\nD\nE\nF")
+  change(players, "A\nB\nC\nD\nE\nF\nG\nH")
+  change(courts, "1")
   expect(screen.getByText(m.balance)).toBeDefined()
   change(players, "")
   expect(screen.queryByText(m.print)).toBeNull()
+})
+
+test("mixes partners across batches instead of repeating the same quartets", () => {
+  const plan = rotation(16, 1, 32)
+  expect(plan.games).toEqual(Array(16).fill(8))
+  expect(plan.partners).toEqual(plan.games)
+})
+test("ignores invisible rows and stray zero-width spaces", () => {
+  expect(readPlayers("Ana\n\u200b\nAna\u200b\n\u200d")).toEqual(["Ana", "Ana"])
 })

@@ -5,7 +5,6 @@
   "rounds": "Runder",
   "count": "Spillere: {n}",
   "duplicate": "Bruk ulike navn. Legg til en initial for å skille spillere med samme navn.",
-  "courtError": "Velg mellom 1 og {n} baner. Hver bane trenger fire spillere.",
   "roundError": "Skriv inn et heltall fra 1 til 32.",
   "example": "Prøv et eksempel",
   "clear": "Tøm",

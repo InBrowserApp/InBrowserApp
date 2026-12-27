@@ -5,7 +5,6 @@
   "rounds": "Runden",
   "count": "Spieler: {n}",
   "duplicate": "Verwende unterschiedliche Namen. Ergänze bei gleichen Namen eine Initiale.",
-  "courtError": "Wähle zwischen 1 und {n} Plätzen. Jeder Platz benötigt vier Spieler.",
   "roundError": "Gib eine ganze Zahl von 1 bis 32 ein.",
   "example": "Beispiel ausprobieren",
   "clear": "Leeren",

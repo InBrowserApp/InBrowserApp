@@ -5,7 +5,6 @@
   "rounds": "Rondas",
   "count": "Jugadores: {n}",
   "duplicate": "Usa nombres diferentes. Añade una inicial para distinguir a quienes tengan el mismo nombre.",
-  "courtError": "Elige entre 1 y {n} pistas. Cada pista necesita cuatro jugadores.",
   "roundError": "Introduce un número entero entre 1 y 32.",
   "example": "Probar un ejemplo",
   "clear": "Borrar",

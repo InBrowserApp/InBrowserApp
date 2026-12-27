@@ -5,7 +5,6 @@
   "rounds": "Manches",
   "count": "Joueurs : {n}",
   "duplicate": "Utilisez des noms différents. Ajoutez une initiale pour distinguer les homonymes.",
-  "courtError": "Choisissez entre 1 et {n} terrains. Chaque terrain nécessite quatre joueurs.",
   "roundError": "Saisissez un nombre entier de 1 à 32.",
   "example": "Essayer un exemple",
   "clear": "Effacer",

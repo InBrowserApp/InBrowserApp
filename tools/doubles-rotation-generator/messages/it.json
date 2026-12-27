@@ -5,7 +5,6 @@
   "rounds": "Turni",
   "count": "Giocatori: {n}",
   "duplicate": "Usa nomi diversi. Aggiungi un’iniziale per distinguere chi ha lo stesso nome.",
-  "courtError": "Scegli da 1 a {n} campi. Ogni campo richiede quattro giocatori.",
   "roundError": "Inserisci un numero intero da 1 a 32.",
   "example": "Prova un esempio",
   "clear": "Cancella",

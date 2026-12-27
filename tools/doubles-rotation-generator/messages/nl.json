@@ -5,7 +5,6 @@
   "rounds": "Rondes",
   "count": "Spelers: {n}",
   "duplicate": "Gebruik verschillende namen. Voeg een initiaal toe bij spelers met dezelfde naam.",
-  "courtError": "Kies tussen 1 en {n} banen. Per baan zijn vier spelers nodig.",
   "roundError": "Voer een geheel getal van 1 tot en met 32 in.",
   "example": "Voorbeeld proberen",
   "clear": "Wissen",

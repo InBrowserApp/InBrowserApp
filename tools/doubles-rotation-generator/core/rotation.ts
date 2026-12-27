@@ -35,15 +35,14 @@ export function rotation(count: number, courts: number, rounds: number) {
   const lastPlayed = players.map(() => -1)
   const schedule = Array.from({ length: rounds }, (_, r) => {
     let teams: Pair<number>[]
-    let rest: number[]
-    if (count === seats) {
-      teams = circle(players, r)
-      rest = []
+    if (count % seats === 0) {
+      // Form partnerships across the entire roster before filling courts in batches.
+      const batches = count / seats
+      const pairs = circle(players, Math.floor(r / batches))
+      teams = pairs.splice(((r % batches) * seats) / 2, seats / 2)
     } else if (count === seats + 1) {
       // A dummy in the fixed slot gives one different player a bye each round.
-      const [bye, ...pairs] = circle([-1, ...players], r)
-      rest = [bye![1]]
-      teams = pairs
+      teams = circle([-1, ...players], r).slice(1)
     } else {
       // Rotate ties in the queue so successive cycles mix the groups.
       const queue = players
@@ -53,7 +52,6 @@ export function rotation(count: number, courts: number, rounds: number) {
             games[a]! - games[b]! ||
             (count < 2 * seats ? lastPlayed[a]! - lastPlayed[b]! : 0)
         )
-      rest = queue.slice(seats)
       teams = leastRepeated(queue.slice(0, seats), (a, b) => partners[a]![b]!)
     }
     for (const [a, b] of teams) {
@@ -63,6 +61,7 @@ export function rotation(count: number, courts: number, rounds: number) {
       partners[a]![b]!++
       partners[b]![a]!++
     }
+    const rest = players.filter((i) => lastPlayed[i] !== r)
     const matches = leastRepeated(
       teams,
       ([a, b], [c, d]) =>
@@ -94,9 +93,9 @@ export function readPlayers(value: string) {
     .map((s) =>
       s
         .normalize()
-        .replace(/\p{Bidi_Control}/gu, "")
+        .replace(/[\p{Bidi_Control}\u200b\ufeff]/gu, "")
         .trim()
         .replace(/\s+/g, " ")
     )
-    .filter(Boolean)
+    .filter((name) => /[^\p{Default_Ignorable_Code_Point}\s]/u.test(name))
 }

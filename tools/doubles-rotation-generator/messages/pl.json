@@ -5,7 +5,6 @@
   "rounds": "Rundy",
   "count": "Gracze: {n}",
   "duplicate": "Użyj różnych imion. Dodaj inicjał, aby odróżnić osoby o tym samym imieniu.",
-  "courtError": "Wybierz od 1 do {n} kortów. Na każdym korcie potrzeba czterech graczy.",
   "roundError": "Wpisz liczbę całkowitą od 1 do 32.",
   "example": "Wypróbuj przykład",
   "clear": "Wyczyść",

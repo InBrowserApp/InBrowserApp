@@ -5,7 +5,6 @@
   "rounds": "Omgångar",
   "count": "Spelare: {n}",
   "duplicate": "Använd olika namn. Lägg till en initial för att skilja spelare med samma namn åt.",
-  "courtError": "Välj mellan 1 och {n} banor. Varje bana behöver fyra spelare.",
   "roundError": "Ange ett heltal från 1 till 32.",
   "example": "Prova ett exempel",
   "clear": "Rensa",
