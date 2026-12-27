@@ -5498,6 +5498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ripemd320-hash-text-or-file",
   },
   {
+    category: "spreadsheet",
+    name: "แปลง RIS เป็น CSV",
+    slug: "ris-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "เครื่องคำนวณ ROAS",
     slug: "roas-calculator",

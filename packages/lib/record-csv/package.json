@@ -9,6 +9,7 @@
     "./preview": "./src/preview.ts",
     ".": "./src/index.ts",
     "./record-endings": "./src/record-endings.ts",
+    "./ris": "./src/ris.ts",
     "./table": "./src/table.ts"
   },
   "dependencies": {

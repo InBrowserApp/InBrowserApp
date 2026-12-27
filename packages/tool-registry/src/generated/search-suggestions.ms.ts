@@ -5498,6 +5498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ripemd320-hash-text-or-file",
   },
   {
+    category: "spreadsheet",
+    name: "Penukar RIS kepada CSV",
+    slug: "ris-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "Kalkulator ROAS",
     slug: "roas-calculator",

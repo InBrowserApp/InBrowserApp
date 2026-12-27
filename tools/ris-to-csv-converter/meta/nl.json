@@ -1,0 +1,4 @@
+{
+  "name": "RIS naar CSV",
+  "description": "Converteer RIS-referenties naar CSV voor Excel of Google Spreadsheets. Behoud auteurs, titels, samenvattingen, trefwoorden, DOI’s en eigen tags op één rij per referentie."
+}

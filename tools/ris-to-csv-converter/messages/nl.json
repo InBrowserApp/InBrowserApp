@@ -1,0 +1,22 @@
+{
+  "chooseFile": "RIS-bestand kiezen",
+  "changeFile": "Bestand wijzigen",
+  "dropHint": "Zet hier een referentie-export neer",
+  "privacy": "Je referenties blijven in deze browser.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "download": "CSV downloaden",
+  "busy": "Referenties lezen…",
+  "error": "Kan dit bestand niet lezen. Kies een RIS-export in UTF-8.",
+  "large": "Het bestand is groter dan 10 MiB of de tabel bevat meer dan één miljoen cellen. Exporteer minder referenties tegelijk.",
+  "invalid": "Controleer het RIS-formaat. Elke referentie moet met TY beginnen en met ER eindigen.",
+  "total": "Referenties",
+  "columns": "Kolommen",
+  "preview": "Voorvertoning van geselecteerde velden. De CSV bevat alle records en tags.",
+  "type": "Type",
+  "title": "Titel",
+  "authors": "Auteurs",
+  "year": "Publicatiedatum",
+  "sampleArticle": "Stadsparken in kaart",
+  "sampleBook": "Een gids voor open kaarten"
+}

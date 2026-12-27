@@ -1405,6 +1405,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/ripemd256-hash-text-or-file/page"),
   "ripemd320-hash-text-or-file": () =>
     import("@tool/ripemd320-hash-text-or-file/page"),
+  "ris-to-csv-converter": () => import("@tool/ris-to-csv-converter/page"),
   "roas-calculator": () => import("@tool/roas-calculator/page"),
   "robots-txt-generator": () => import("@tool/robots-txt-generator/page"),
   "robots-txt-tester": () => import("@tool/robots-txt-tester/page"),

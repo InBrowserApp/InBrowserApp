@@ -12,6 +12,7 @@
     "@citation-js/plugin-bibtex": "catalog:",
     "@citation-js/plugin-csl": "catalog:",
     "@citation-js/plugin-ris": "catalog:",
+    "@workspace/record-csv": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
     "dompurify": "catalog:"

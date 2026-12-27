@@ -1,0 +1,22 @@
+{
+  "chooseFile": "RIS 파일 선택",
+  "changeFile": "파일 변경",
+  "dropHint": "참고문헌 내보내기 파일을 여기에 놓으세요",
+  "privacy": "참고문헌은 이 브라우저에 남습니다.",
+  "example": "예시 사용",
+  "clear": "지우기",
+  "download": "CSV 다운로드",
+  "busy": "참고문헌 읽는 중…",
+  "error": "파일을 읽을 수 없습니다. UTF-8 RIS 내보내기 파일을 선택하세요.",
+  "large": "파일이 10 MiB를 초과하거나 표가 100만 셀을 초과합니다. 한 번에 더 적은 참고문헌을 내보내세요.",
+  "invalid": "RIS 형식을 확인하세요. 각 참고문헌은 TY로 시작하고 ER로 끝나야 합니다.",
+  "total": "참고문헌",
+  "columns": "열",
+  "preview": "선택한 필드의 미리보기입니다. CSV에는 모든 레코드와 태그가 포함됩니다.",
+  "type": "유형",
+  "title": "제목",
+  "authors": "저자",
+  "year": "출판일",
+  "sampleArticle": "도시 공원 지도화",
+  "sampleBook": "열린 지도 안내서"
+}

@@ -101110,6 +101110,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ris-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "ris-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "roas-calculator",
     language: "ar",
   },

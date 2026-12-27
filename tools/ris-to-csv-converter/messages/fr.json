@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choisir un fichier RIS",
+  "changeFile": "Changer de fichier",
+  "dropHint": "Déposez ici vos références exportées",
+  "privacy": "Vos références restent dans ce navigateur.",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "download": "Télécharger le CSV",
+  "busy": "Lecture des références…",
+  "error": "Fichier illisible. Choisissez un export RIS encodé en UTF-8.",
+  "large": "Le fichier dépasse 10 Mio ou le tableau dépasse un million de cellules. Exportez les références par lots plus petits.",
+  "invalid": "Vérifiez le format RIS. Chaque référence doit commencer par TY et finir par ER.",
+  "total": "Références",
+  "columns": "Colonnes",
+  "preview": "L’aperçu présente certains champs. Le CSV contient toutes les références et toutes les balises.",
+  "type": "Type",
+  "title": "Titre",
+  "authors": "Auteurs",
+  "year": "Date de publication",
+  "sampleArticle": "Cartographie des parcs urbains",
+  "sampleBook": "Guide des cartes libres"
+}

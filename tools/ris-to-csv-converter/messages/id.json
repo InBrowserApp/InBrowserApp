@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih file RIS",
+  "changeFile": "Ganti file",
+  "dropHint": "Jatuhkan ekspor referensi di sini",
+  "privacy": "Referensi tetap berada di browser ini.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "download": "Unduh CSV",
+  "busy": "Membaca referensi…",
+  "error": "File tidak dapat dibaca. Pilih ekspor RIS UTF-8.",
+  "large": "File melebihi 10 MiB atau tabel melebihi satu juta sel. Ekspor lebih sedikit referensi sekaligus.",
+  "invalid": "Periksa format RIS. Setiap referensi harus dimulai dengan TY dan diakhiri ER.",
+  "total": "Referensi",
+  "columns": "Kolom",
+  "preview": "Pratinjau bidang terpilih. CSV mencakup semua rekaman dan tag.",
+  "type": "Jenis",
+  "title": "Judul",
+  "authors": "Penulis",
+  "year": "Tanggal publikasi",
+  "sampleArticle": "Memetakan taman kota",
+  "sampleBook": "Panduan peta terbuka"
+}

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih fail RIS",
+  "changeFile": "Tukar fail",
+  "dropHint": "Lepaskan eksport rujukan di sini",
+  "privacy": "Rujukan kekal dalam pelayar ini.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "download": "Muat turun CSV",
+  "busy": "Membaca rujukan…",
+  "error": "Fail tidak dapat dibaca. Pilih eksport RIS UTF-8.",
+  "large": "Fail melebihi 10 MiB atau jadual melebihi satu juta sel. Eksport lebih sedikit rujukan sekali gus.",
+  "invalid": "Semak format RIS. Setiap rujukan mesti bermula dengan TY dan berakhir dengan ER.",
+  "total": "Rujukan",
+  "columns": "Lajur",
+  "preview": "Pratonton medan terpilih. CSV mengandungi semua rekod dan tag.",
+  "type": "Jenis",
+  "title": "Tajuk",
+  "authors": "Pengarang",
+  "year": "Tarikh penerbitan",
+  "sampleArticle": "Memetakan taman bandar",
+  "sampleBook": "Panduan peta terbuka"
+}

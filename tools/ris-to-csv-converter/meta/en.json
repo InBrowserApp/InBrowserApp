@@ -1,0 +1,4 @@
+{
+  "name": "RIS to CSV Converter",
+  "description": "Convert RIS references to a CSV file for Excel or Google Sheets. Keep authors, titles, abstracts, keywords, DOIs and custom tags in one row per reference."
+}

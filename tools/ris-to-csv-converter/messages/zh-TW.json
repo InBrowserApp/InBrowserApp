@@ -1,0 +1,22 @@
+{
+  "chooseFile": "選擇 RIS 檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "將參考文獻匯出檔拖放至此",
+  "privacy": "參考文獻留在此瀏覽器中。",
+  "example": "試用範例",
+  "clear": "清除",
+  "download": "下載 CSV",
+  "busy": "正在讀取參考文獻…",
+  "error": "無法讀取檔案，請選擇 UTF-8 RIS 匯出檔。",
+  "large": "檔案超過 10 MiB 或表格超過一百萬個儲存格，請減少每次匯出的文獻數量。",
+  "invalid": "請檢查 RIS 格式。每筆文獻必須以 TY 開始、ER 結束。",
+  "total": "參考文獻",
+  "columns": "欄位",
+  "preview": "所選欄位預覽；CSV 包含所有紀錄與標籤。",
+  "type": "類型",
+  "title": "標題",
+  "authors": "作者",
+  "year": "出版日期",
+  "sampleArticle": "城市公園製圖",
+  "sampleBook": "開放地圖指南"
+}

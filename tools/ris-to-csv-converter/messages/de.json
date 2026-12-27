@@ -1,0 +1,22 @@
+{
+  "chooseFile": "RIS-Datei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Literaturexport hier ablegen",
+  "privacy": "Die Literaturdaten bleiben in deinem Browser.",
+  "example": "Beispiel testen",
+  "clear": "Leeren",
+  "download": "CSV herunterladen",
+  "busy": "Literaturdaten werden gelesen…",
+  "error": "Datei nicht lesbar. Wähle eine UTF-8-kodierte RIS-Datei.",
+  "large": "Die Datei überschreitet 10 MiB oder die Tabelle eine Million Zellen. Exportiere weniger Einträge auf einmal.",
+  "invalid": "Prüfe das RIS-Format. Jeder Eintrag muss mit TY beginnen und mit ER enden.",
+  "total": "Einträge",
+  "columns": "Spalten",
+  "preview": "Die Vorschau zeigt ausgewählte Felder. Die CSV enthält alle Einträge und Feldkürzel.",
+  "type": "Typ",
+  "title": "Titel",
+  "authors": "Autoren",
+  "year": "Erscheinungsdatum",
+  "sampleArticle": "Stadtparks kartieren",
+  "sampleBook": "Leitfaden für offene Karten"
+}

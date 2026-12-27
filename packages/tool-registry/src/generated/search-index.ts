@@ -143130,6 +143130,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "ris-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["text"],
+    icon: "book-open",
+    tags: [
+      "RIS to CSV",
+      "RIS to Excel",
+      "bibliography",
+      "citation export",
+      "references",
+      "Zotero",
+      "EndNote",
+      "literature review",
+      "research information systems",
+    ],
+    locales: {
+      ar: {
+        name: "محول RIS إلى CSV",
+        description:
+          "حوّل المراجع بصيغة RIS إلى ملف CSV لبرنامج Excel أو Google Sheets. احتفظ بالمؤلفين والعناوين والملخصات والكلمات المفتاحية ومعرّفات DOI والوسوم المخصصة في صف لكل مرجع.",
+      },
+      de: {
+        name: "RIS in CSV umwandeln",
+        description:
+          "Wandle RIS-Literaturdaten in CSV für Excel oder Google Tabellen um. Jede Quelle erhält eine Zeile mit Autoren, Titel, Abstract, Schlagwörtern, DOI und eigenen Feldern.",
+      },
+      en: {
+        name: "RIS to CSV Converter",
+        description:
+          "Convert RIS references to a CSV file for Excel or Google Sheets. Keep authors, titles, abstracts, keywords, DOIs and custom tags in one row per reference.",
+      },
+      es: {
+        name: "Conversor de RIS a CSV",
+        description:
+          "Convierte referencias RIS a CSV para Excel o Google Sheets. Conserva autores, títulos, resúmenes, palabras clave, DOI y etiquetas personalizadas en una fila por referencia.",
+      },
+      fr: {
+        name: "Convertir RIS en CSV",
+        description:
+          "Convertissez les références RIS en CSV pour Excel ou Google Sheets. Conservez les auteurs, titres, résumés, mots-clés, DOI et champs personnalisés sur une ligne par référence.",
+      },
+      he: {
+        name: "ממיר RIS ל-CSV",
+        description:
+          "המרת מקורות RIS לקובץ CSV עבור Excel או Google Sheets, עם מחברים, כותרות, תקצירים, מילות מפתח, מזהי DOI ותגיות מותאמות בשורה לכל מקור.",
+      },
+      hi: {
+        name: "RIS से CSV कन्वर्टर",
+        description:
+          "RIS संदर्भों को Excel या Google Sheets के लिए CSV में बदलें। लेखक, शीर्षक, सार, कीवर्ड, DOI और कस्टम टैग हर संदर्भ की एक पंक्ति में रखें।",
+      },
+      id: {
+        name: "Konverter RIS ke CSV",
+        description:
+          "Ubah referensi RIS menjadi CSV untuk Excel atau Google Sheets, dengan penulis, judul, abstrak, kata kunci, DOI, dan tag khusus.",
+      },
+      it: {
+        name: "Convertitore RIS in CSV",
+        description:
+          "Converti riferimenti RIS in un CSV per Excel o Google Fogli. Conserva autori, titoli, abstract, parole chiave, DOI e tag personalizzati in una riga per riferimento.",
+      },
+      ja: {
+        name: "RISからCSVへの変換ツール",
+        description:
+          "RISの文献情報をExcelやスプレッドシート用CSVに変換。著者、タイトル、抄録、キーワード、DOI、独自タグを文献ごとに1行にまとめます。",
+      },
+      ko: {
+        name: "RIS를 CSV로 변환",
+        description:
+          "RIS 참고문헌을 Excel 또는 Google Sheets용 CSV로 변환합니다. 저자, 제목, 초록, 키워드, DOI와 사용자 태그를 참고문헌당 한 행에 보관합니다.",
+      },
+      ms: {
+        name: "Penukar RIS kepada CSV",
+        description:
+          "Tukarkan rujukan RIS kepada CSV untuk Excel atau Google Sheets, termasuk pengarang, tajuk, abstrak, kata kunci, DOI dan tag tersuai.",
+      },
+      nl: {
+        name: "RIS naar CSV",
+        description:
+          "Converteer RIS-referenties naar CSV voor Excel of Google Spreadsheets. Behoud auteurs, titels, samenvattingen, trefwoorden, DOI’s en eigen tags op één rij per referentie.",
+      },
+      no: {
+        name: "RIS til CSV",
+        description:
+          "Konverter RIS-referanser til CSV for Excel eller Google Regneark. Behold forfattere, titler, sammendrag, nøkkelord, DOI og egendefinerte tagger på én rad per referanse.",
+      },
+      pl: {
+        name: "Konwerter RIS na CSV",
+        description:
+          "Przekształć opisy bibliograficzne RIS w CSV dla Excela lub Google Sheets. Zachowaj autorów, tytuły, abstrakty, słowa kluczowe, DOI i własne znaczniki w jednym wierszu na rekord.",
+      },
+      pt: {
+        name: "Conversor de RIS para CSV",
+        description:
+          "Converta referências RIS em CSV para Excel ou Google Planilhas. Mantenha autores, títulos, resumos, palavras-chave, DOIs e etiquetas personalizadas em uma linha por referência.",
+      },
+      ru: {
+        name: "Конвертер RIS в CSV",
+        description:
+          "Преобразуйте библиографические записи RIS в CSV для Excel или Google Sheets. Сохраните авторов, названия, аннотации, ключевые слова, DOI и пользовательские теги в одной строке на запись.",
+      },
+      sv: {
+        name: "RIS till CSV",
+        description:
+          "Konvertera RIS-referenser till CSV för Excel eller Google Kalkylark. Behåll författare, titlar, sammanfattningar, nyckelord, DOI och egna taggar på en rad per referens.",
+      },
+      th: {
+        name: "แปลง RIS เป็น CSV",
+        description:
+          "แปลงรายการอ้างอิง RIS เป็น CSV สำหรับ Excel หรือ Google Sheets โดยเก็บผู้แต่ง ชื่อ บทคัดย่อ คำสำคัญ DOI และแท็กกำหนดเอง",
+      },
+      tr: {
+        name: "RIS’ten CSV’ye Dönüştürücü",
+        description:
+          "RIS kaynaklarını Excel veya Google Sheets için CSV’ye dönüştürün. Yazarları, başlıkları, özetleri, anahtar kelimeleri, DOI’leri ve özel etiketleri kaynak başına bir satırda tutun.",
+      },
+      vi: {
+        name: "Chuyển RIS sang CSV",
+        description:
+          "Chuyển tài liệu tham khảo RIS sang CSV cho Excel hoặc Google Sheets, giữ tác giả, tiêu đề, tóm tắt, từ khóa, DOI và thẻ tùy chỉnh.",
+      },
+      "zh-CN": {
+        name: "RIS 文献转 CSV",
+        description:
+          "将 RIS 文献记录转换为可在 Excel 或 Google 表格中打开的 CSV 文件。每条文献占一行，保留作者、标题、摘要、关键词、DOI 和自定义字段。",
+      },
+      "zh-TW": {
+        name: "RIS 轉 CSV 工具",
+        description:
+          "將 RIS 參考文獻轉成 Excel 或 Google 試算表用的 CSV，每筆保留作者、標題、摘要、關鍵字、DOI 及自訂標籤。",
+      },
+    },
+  },
+  {
     slug: "roas-calculator",
     category: "finance",
     icon: "chart-no-axes-column-increasing",

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Chọn tệp RIS",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Thả tệp xuất tài liệu tham khảo vào đây",
+  "privacy": "Tài liệu tham khảo chỉ nằm trong trình duyệt này.",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa",
+  "download": "Tải CSV",
+  "busy": "Đang đọc tài liệu tham khảo…",
+  "error": "Không thể đọc tệp. Hãy chọn tệp RIS UTF-8.",
+  "large": "Tệp vượt 10 MiB hoặc bảng vượt một triệu ô. Hãy xuất ít tài liệu hơn mỗi lần.",
+  "invalid": "Kiểm tra định dạng RIS. Mỗi tài liệu phải bắt đầu bằng TY và kết thúc bằng ER.",
+  "total": "Tài liệu tham khảo",
+  "columns": "Cột",
+  "preview": "Xem trước các trường được chọn. CSV gồm mọi bản ghi và thẻ.",
+  "type": "Loại",
+  "title": "Tiêu đề",
+  "authors": "Tác giả",
+  "year": "Ngày xuất bản",
+  "sampleArticle": "Lập bản đồ công viên đô thị",
+  "sampleBook": "Hướng dẫn bản đồ mở"
+}

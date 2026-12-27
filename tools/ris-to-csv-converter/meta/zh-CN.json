@@ -1,0 +1,4 @@
+{
+  "name": "RIS 文献转 CSV",
+  "description": "将 RIS 文献记录转换为可在 Excel 或 Google 表格中打开的 CSV 文件。每条文献占一行，保留作者、标题、摘要、关键词、DOI 和自定义字段。"
+}
