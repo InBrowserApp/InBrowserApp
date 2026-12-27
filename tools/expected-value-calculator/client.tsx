@@ -175,8 +175,9 @@ export default function ExpectedValueCalculator({
           <div
             role="region"
             aria-labelledby={id + "table"}
+            // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Enable keyboard scrolling of the results table.
             tabIndex={0}
-            className="max-h-80 overflow-auto rounded-xl border"
+            className="max-h-80 overflow-auto rounded-xl border focus-visible:ring-2 focus-visible:ring-ring"
           >
             <table
               aria-label={m.breakdown}
