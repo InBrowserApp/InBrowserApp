@@ -1,0 +1,4 @@
+{
+  "name": "Confusion Matrix Calculator",
+  "description": "Enter true and false positives and negatives to calculate accuracy, precision, recall, F1 score and specificity for a binary classifier. Copy counts and metrics."
+}

@@ -349,6 +349,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cone-template-generator": () => import("@tool/cone-template-generator/page"),
   "confidence-interval-calculator": () =>
     import("@tool/confidence-interval-calculator/page"),
+  "confusion-matrix-calculator": () =>
+    import("@tool/confusion-matrix-calculator/page"),
   "cookie-parser": () => import("@tool/cookie-parser/page"),
   "cooper-test-calculator": () => import("@tool/cooper-test-calculator/page"),
   "coordinate-plane-generator": () =>

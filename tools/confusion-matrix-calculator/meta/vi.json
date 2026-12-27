@@ -1,0 +1,4 @@
+{
+  "name": "Tính các chỉ số từ ma trận nhầm lẫn",
+  "description": "Nhập TN, FP, FN và TP để tính độ chính xác tổng thể, precision, recall, điểm F1 và độ đặc hiệu cho phân loại nhị phân. Sao chép số lượng và các chỉ số."
+}

@@ -35229,6 +35229,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "confusion-matrix-calculator",
+    category: "math",
+    secondaryCategories: ["developer"],
+    icon: "table-2",
+    tags: [
+      "confusion matrix",
+      "classification metrics",
+      "precision and recall",
+      "F1 score",
+      "sensitivity and specificity",
+      "false positive rate",
+      "balanced accuracy",
+      "machine learning",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مصفوفة الالتباس",
+        description:
+          "أدخل أعداد TN وFP وFN وTP لحساب الدقة الكلية والقيمة التنبؤية الإيجابية والاستدعاء ودرجة F1 والنوعية للتصنيف الثنائي. انسخ الأعداد والمقاييس.",
+      },
+      de: {
+        name: "Konfusionsmatrix-Rechner",
+        description:
+          "Berechne aus TN, FP, FN und TP die Genauigkeit, Präzision, den Recall, den F1-Score und die Spezifität eines binären Klassifikators. Kopiere die Matrix und Kennzahlen.",
+      },
+      en: {
+        name: "Confusion Matrix Calculator",
+        description:
+          "Enter true and false positives and negatives to calculate accuracy, precision, recall, F1 score and specificity for a binary classifier. Copy counts and metrics.",
+      },
+      es: {
+        name: "Calculadora de matriz de confusión",
+        description:
+          "Introduce TN, FP, FN y TP para calcular exactitud, precisión, sensibilidad, puntuación F1 y especificidad en clasificación binaria. Copia los recuentos y las métricas.",
+      },
+      fr: {
+        name: "Calculateur de matrice de confusion",
+        description:
+          "Calculez l’exactitude, la précision, le rappel, le score F1 et la spécificité d’un classifieur binaire à partir de TN, FP, FN et TP. Copiez les effectifs et les indicateurs.",
+      },
+      he: {
+        name: "מחשבון מטריצת בלבול",
+        description:
+          "הזינו את הספירות TN, FP, FN ו־TP כדי לחשב שיעור הצלחה, דיוק, רגישות, ציון F1 וסגוליות בסיווג בינארי. העתיקו את הספירות והמדדים.",
+      },
+      hi: {
+        name: "कन्फ़्यूज़न मैट्रिक्स कैलकुलेटर",
+        description:
+          "बाइनरी क्लासिफ़िकेशन के लिए TN, FP, FN और TP डालकर एक्यूरेसी, प्रिसिज़न, रीकॉल, F1 स्कोर और स्पेसिफ़िसिटी निकालें। गिनती और मेट्रिक कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Confusion Matrix",
+        description:
+          "Masukkan TN, FP, FN, dan TP untuk menghitung akurasi, presisi, recall, skor F1, dan spesifisitas klasifikasi biner. Salin jumlah kasus dan metrik.",
+      },
+      it: {
+        name: "Calcolatore della matrice di confusione",
+        description:
+          "Calcola accuratezza, precisione, richiamo, punteggio F1 e specificità di un classificatore binario da TN, FP, FN e TP. Copia conteggi e metriche.",
+      },
+      ja: {
+        name: "混同行列計算ツール",
+        description:
+          "二値分類の真陰性・偽陽性・偽陰性・真陽性の件数を入力して、正解率、適合率、再現率、F1 スコア、特異度を計算。混同行列と評価指標をまとめてコピーできます。",
+      },
+      ko: {
+        name: "혼동 행렬 계산기",
+        description:
+          "이진 분류의 TN, FP, FN, TP 건수를 입력해 정확도, 정밀도, 재현율, F1 점수와 특이도를 계산하세요. 분류 건수와 평가 지표를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Matriks Kekeliruan",
+        description:
+          "Masukkan TN, FP, FN dan TP untuk mengira ketepatan keseluruhan, kejituan, sensitiviti, skor F1 dan kekhususan bagi pengelasan binari. Salin bilangan kes dan metrik.",
+      },
+      nl: {
+        name: "Confusiematrix berekenen",
+        description:
+          "Bereken met TN, FP, FN en TP de nauwkeurigheid, precisie, recall, F1-score en specificiteit van een binaire classificatie. Kopieer de aantallen en scores.",
+      },
+      no: {
+        name: "Kalkulator for forvirringsmatrise",
+        description:
+          "Beregn nøyaktighet, presisjon, sensitivitet, F1-skår og spesifisitet for binær klassifisering fra TN, FP, FN og TP. Kopier antall og resultater.",
+      },
+      pl: {
+        name: "Kalkulator macierzy pomyłek",
+        description:
+          "Podaj TN, FP, FN i TP, aby obliczyć dokładność, precyzję, czułość, miarę F1 i swoistość klasyfikacji binarnej. Skopiuj liczebności i wyniki.",
+      },
+      pt: {
+        name: "Calculadora de matriz de confusão",
+        description:
+          "Informe TN, FP, FN e TP para calcular acurácia, precisão, recall, pontuação F1 e especificidade na classificação binária. Copie as contagens e métricas.",
+      },
+      ru: {
+        name: "Калькулятор матрицы ошибок",
+        description:
+          "Введите TN, FP, FN и TP для расчёта доли верных ответов, точности, полноты, F1-меры и специфичности бинарного классификатора. Скопируйте матрицу и метрики.",
+      },
+      sv: {
+        name: "Beräkna förväxlingsmatris",
+        description:
+          "Ange TN, FP, FN och TP för att beräkna andel rätt, precision, sensitivitet, F1-värde och specificitet vid binär klassificering. Kopiera antal och mått.",
+      },
+      th: {
+        name: "เครื่องคำนวณเมทริกซ์ความสับสน",
+        description:
+          "กรอกจำนวน TN, FP, FN และ TP เพื่อคำนวณความถูกต้อง ความแม่นยำ ความไว คะแนน F1 และความจำเพาะของการจำแนกสองคลาส พร้อมคัดลอกจำนวนและตัวชี้วัด",
+      },
+      tr: {
+        name: "Karışıklık Matrisi Hesaplayıcı",
+        description:
+          "İkili sınıflandırma için TN, FP, FN ve TP sayılarını girerek doğruluk, kesinlik, duyarlılık, F1 skoru ve özgüllük değerlerini hesaplayın. Sayıları ve sonuçları kopyalayın.",
+      },
+      vi: {
+        name: "Tính các chỉ số từ ma trận nhầm lẫn",
+        description:
+          "Nhập TN, FP, FN và TP để tính độ chính xác tổng thể, precision, recall, điểm F1 và độ đặc hiệu cho phân loại nhị phân. Sao chép số lượng và các chỉ số.",
+      },
+      "zh-CN": {
+        name: "混淆矩阵计算器",
+        description:
+          "输入二分类的真负例、假正例、假负例和真正例数量，计算准确率、精确率、召回率、F1 分数和特异度。可一键复制矩阵计数和评估指标。",
+      },
+      "zh-TW": {
+        name: "混淆矩陣計算機",
+        description:
+          "輸入二元分類的真陰性、偽陽性、偽陰性與真陽性筆數，計算準確率、精確率、召回率、F1 分數及特異度。可一次複製矩陣筆數與評估指標。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "bayes-theorem-calculator",
+      "chi-square-test-calculator",
+      "fishers-exact-test-calculator",
+      "percentage-calculator",
+    ],
+  },
+  {
     slug: "cookie-parser",
     category: "web",
     icon: "network",
@@ -237078,6 +237218,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedTools: [
       "standard-deviation-percentile-calculator",
       "survey-sample-size-calculator",
+    ],
+  },
+  "confusion-matrix-calculator": {
+    slug: "confusion-matrix-calculator",
+    category: "math",
+    secondaryCategories: ["developer"],
+    icon: "table-2",
+    tags: [
+      "confusion matrix",
+      "classification metrics",
+      "precision and recall",
+      "F1 score",
+      "sensitivity and specificity",
+      "false positive rate",
+      "balanced accuracy",
+      "machine learning",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مصفوفة الالتباس",
+        description:
+          "أدخل أعداد TN وFP وFN وTP لحساب الدقة الكلية والقيمة التنبؤية الإيجابية والاستدعاء ودرجة F1 والنوعية للتصنيف الثنائي. انسخ الأعداد والمقاييس.",
+      },
+      de: {
+        name: "Konfusionsmatrix-Rechner",
+        description:
+          "Berechne aus TN, FP, FN und TP die Genauigkeit, Präzision, den Recall, den F1-Score und die Spezifität eines binären Klassifikators. Kopiere die Matrix und Kennzahlen.",
+      },
+      en: {
+        name: "Confusion Matrix Calculator",
+        description:
+          "Enter true and false positives and negatives to calculate accuracy, precision, recall, F1 score and specificity for a binary classifier. Copy counts and metrics.",
+      },
+      es: {
+        name: "Calculadora de matriz de confusión",
+        description:
+          "Introduce TN, FP, FN y TP para calcular exactitud, precisión, sensibilidad, puntuación F1 y especificidad en clasificación binaria. Copia los recuentos y las métricas.",
+      },
+      fr: {
+        name: "Calculateur de matrice de confusion",
+        description:
+          "Calculez l’exactitude, la précision, le rappel, le score F1 et la spécificité d’un classifieur binaire à partir de TN, FP, FN et TP. Copiez les effectifs et les indicateurs.",
+      },
+      he: {
+        name: "מחשבון מטריצת בלבול",
+        description:
+          "הזינו את הספירות TN, FP, FN ו־TP כדי לחשב שיעור הצלחה, דיוק, רגישות, ציון F1 וסגוליות בסיווג בינארי. העתיקו את הספירות והמדדים.",
+      },
+      hi: {
+        name: "कन्फ़्यूज़न मैट्रिक्स कैलकुलेटर",
+        description:
+          "बाइनरी क्लासिफ़िकेशन के लिए TN, FP, FN और TP डालकर एक्यूरेसी, प्रिसिज़न, रीकॉल, F1 स्कोर और स्पेसिफ़िसिटी निकालें। गिनती और मेट्रिक कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Confusion Matrix",
+        description:
+          "Masukkan TN, FP, FN, dan TP untuk menghitung akurasi, presisi, recall, skor F1, dan spesifisitas klasifikasi biner. Salin jumlah kasus dan metrik.",
+      },
+      it: {
+        name: "Calcolatore della matrice di confusione",
+        description:
+          "Calcola accuratezza, precisione, richiamo, punteggio F1 e specificità di un classificatore binario da TN, FP, FN e TP. Copia conteggi e metriche.",
+      },
+      ja: {
+        name: "混同行列計算ツール",
+        description:
+          "二値分類の真陰性・偽陽性・偽陰性・真陽性の件数を入力して、正解率、適合率、再現率、F1 スコア、特異度を計算。混同行列と評価指標をまとめてコピーできます。",
+      },
+      ko: {
+        name: "혼동 행렬 계산기",
+        description:
+          "이진 분류의 TN, FP, FN, TP 건수를 입력해 정확도, 정밀도, 재현율, F1 점수와 특이도를 계산하세요. 분류 건수와 평가 지표를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Matriks Kekeliruan",
+        description:
+          "Masukkan TN, FP, FN dan TP untuk mengira ketepatan keseluruhan, kejituan, sensitiviti, skor F1 dan kekhususan bagi pengelasan binari. Salin bilangan kes dan metrik.",
+      },
+      nl: {
+        name: "Confusiematrix berekenen",
+        description:
+          "Bereken met TN, FP, FN en TP de nauwkeurigheid, precisie, recall, F1-score en specificiteit van een binaire classificatie. Kopieer de aantallen en scores.",
+      },
+      no: {
+        name: "Kalkulator for forvirringsmatrise",
+        description:
+          "Beregn nøyaktighet, presisjon, sensitivitet, F1-skår og spesifisitet for binær klassifisering fra TN, FP, FN og TP. Kopier antall og resultater.",
+      },
+      pl: {
+        name: "Kalkulator macierzy pomyłek",
+        description:
+          "Podaj TN, FP, FN i TP, aby obliczyć dokładność, precyzję, czułość, miarę F1 i swoistość klasyfikacji binarnej. Skopiuj liczebności i wyniki.",
+      },
+      pt: {
+        name: "Calculadora de matriz de confusão",
+        description:
+          "Informe TN, FP, FN e TP para calcular acurácia, precisão, recall, pontuação F1 e especificidade na classificação binária. Copie as contagens e métricas.",
+      },
+      ru: {
+        name: "Калькулятор матрицы ошибок",
+        description:
+          "Введите TN, FP, FN и TP для расчёта доли верных ответов, точности, полноты, F1-меры и специфичности бинарного классификатора. Скопируйте матрицу и метрики.",
+      },
+      sv: {
+        name: "Beräkna förväxlingsmatris",
+        description:
+          "Ange TN, FP, FN och TP för att beräkna andel rätt, precision, sensitivitet, F1-värde och specificitet vid binär klassificering. Kopiera antal och mått.",
+      },
+      th: {
+        name: "เครื่องคำนวณเมทริกซ์ความสับสน",
+        description:
+          "กรอกจำนวน TN, FP, FN และ TP เพื่อคำนวณความถูกต้อง ความแม่นยำ ความไว คะแนน F1 และความจำเพาะของการจำแนกสองคลาส พร้อมคัดลอกจำนวนและตัวชี้วัด",
+      },
+      tr: {
+        name: "Karışıklık Matrisi Hesaplayıcı",
+        description:
+          "İkili sınıflandırma için TN, FP, FN ve TP sayılarını girerek doğruluk, kesinlik, duyarlılık, F1 skoru ve özgüllük değerlerini hesaplayın. Sayıları ve sonuçları kopyalayın.",
+      },
+      vi: {
+        name: "Tính các chỉ số từ ma trận nhầm lẫn",
+        description:
+          "Nhập TN, FP, FN và TP để tính độ chính xác tổng thể, precision, recall, điểm F1 và độ đặc hiệu cho phân loại nhị phân. Sao chép số lượng và các chỉ số.",
+      },
+      "zh-CN": {
+        name: "混淆矩阵计算器",
+        description:
+          "输入二分类的真负例、假正例、假负例和真正例数量，计算准确率、精确率、召回率、F1 分数和特异度。可一键复制矩阵计数和评估指标。",
+      },
+      "zh-TW": {
+        name: "混淆矩陣計算機",
+        description:
+          "輸入二元分類的真陰性、偽陽性、偽陰性與真陽性筆數，計算準確率、精確率、召回率、F1 分數及特異度。可一次複製矩陣筆數與評估指標。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "bayes-theorem-calculator",
+      "chi-square-test-calculator",
+      "fishers-exact-test-calculator",
+      "percentage-calculator",
     ],
   },
   "cookie-parser": {

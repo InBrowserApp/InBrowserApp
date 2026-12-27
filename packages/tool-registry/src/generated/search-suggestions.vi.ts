@@ -1308,6 +1308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "confidence-interval-calculator",
   },
   {
+    category: "math",
+    name: "Tính các chỉ số từ ma trận nhầm lẫn",
+    slug: "confusion-matrix-calculator",
+  },
+  {
     category: "web",
     name: "Trình phân tích Cookie",
     slug: "cookie-parser",

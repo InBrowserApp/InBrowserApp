@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de matriz de confusión",
+  "description": "Introduce TN, FP, FN y TP para calcular exactitud, precisión, sensibilidad, puntuación F1 y especificidad en clasificación binaria. Copia los recuentos y las métricas."
+}

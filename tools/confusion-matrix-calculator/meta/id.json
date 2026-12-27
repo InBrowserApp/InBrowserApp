@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Confusion Matrix",
+  "description": "Masukkan TN, FP, FN, dan TP untuk menghitung akurasi, presisi, recall, skor F1, dan spesifisitas klasifikasi biner. Salin jumlah kasus dan metrik."
+}

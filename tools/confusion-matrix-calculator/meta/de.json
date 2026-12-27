@@ -1,0 +1,4 @@
+{
+  "name": "Konfusionsmatrix-Rechner",
+  "description": "Berechne aus TN, FP, FN und TP die Genauigkeit, Präzision, den Recall, den F1-Score und die Spezifität eines binären Klassifikators. Kopiere die Matrix und Kennzahlen."
+}

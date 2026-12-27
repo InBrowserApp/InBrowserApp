@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de matrice de confusion",
+  "description": "Calculez l’exactitude, la précision, le rappel, le score F1 et la spécificité d’un classifieur binaire à partir de TN, FP, FN et TP. Copiez les effectifs et les indicateurs."
+}
