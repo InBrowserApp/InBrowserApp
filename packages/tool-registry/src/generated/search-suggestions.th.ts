@@ -5428,6 +5428,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reverse-text",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณเลขเรย์โนลส์",
+    slug: "reynolds-number-calculator",
+  },
+  {
     category: "music",
     name: "ฝึกฟังและบันทึกจังหวะ",
     slug: "rhythm-dictation",

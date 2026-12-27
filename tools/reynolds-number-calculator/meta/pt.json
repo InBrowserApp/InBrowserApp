@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora do número de Reynolds",
+  "description": "Calcule o número de Reynolds a partir da velocidade, comprimento e viscosidade para água, ar ou um fluido personalizado. Verifique se o escoamento em tubo circular é laminar, de transição ou turbulento."
+}

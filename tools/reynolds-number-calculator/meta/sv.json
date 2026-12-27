@@ -1,0 +1,4 @@
+{
+  "name": "Reynoldstal-kalkylator",
+  "description": "Beräkna Reynoldstal från hastighet, längd och viskositet för vatten, luft eller en egen fluid. Kontrollera om flödet i ett runt rör är laminärt, i övergång eller turbulent."
+}

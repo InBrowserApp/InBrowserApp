@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del numero di Reynolds",
+  "description": "Calcola il numero di Reynolds da velocità, lunghezza e viscosità per acqua, aria o un fluido personalizzato. Verifica se il flusso in un tubo circolare è laminare, di transizione o turbolento."
+}

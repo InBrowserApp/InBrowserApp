@@ -1,0 +1,4 @@
+{
+  "name": "Reynolds-Zahl berechnen",
+  "description": "Berechne die Reynolds-Zahl aus Geschwindigkeit, Länge und Viskosität für Wasser, Luft oder ein eigenes Fluid. Prüfe, ob die Strömung im runden Rohr laminar, im Übergang oder turbulent ist."
+}

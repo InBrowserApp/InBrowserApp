@@ -5428,6 +5428,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reverse-text",
   },
   {
+    category: "science",
+    name: "Kalkulator Bilangan Reynolds",
+    slug: "reynolds-number-calculator",
+  },
+  {
     category: "music",
     name: "Latihan Dikte Ritme",
     slug: "rhythm-dictation",

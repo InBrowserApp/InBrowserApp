@@ -1,0 +1,4 @@
+{
+  "name": "Reynolds Number Calculator",
+  "description": "Calculate Reynolds number from speed, length and viscosity for water, air or a custom fluid. Check whether round pipe flow is laminar, transitional or turbulent."
+}

@@ -141290,6 +141290,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "reynolds-number-calculator",
+    category: "science",
+    icon: "wind",
+    tags: [
+      "Reynolds number",
+      "pipe flow",
+      "laminar flow",
+      "turbulent flow",
+      "transitional flow",
+      "kinematic viscosity",
+      "dynamic viscosity",
+      "fluid mechanics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة رقم رينولدز",
+        description:
+          "احسب رقم رينولدز من السرعة والطول واللزوجة للماء أو الهواء أو مائع مخصص، وافحص نظام الجريان في أنبوب دائري.",
+      },
+      de: {
+        name: "Reynolds-Zahl berechnen",
+        description:
+          "Berechne die Reynolds-Zahl aus Geschwindigkeit, Länge und Viskosität für Wasser, Luft oder ein eigenes Fluid. Prüfe, ob die Strömung im runden Rohr laminar, im Übergang oder turbulent ist.",
+      },
+      en: {
+        name: "Reynolds Number Calculator",
+        description:
+          "Calculate Reynolds number from speed, length and viscosity for water, air or a custom fluid. Check whether round pipe flow is laminar, transitional or turbulent.",
+      },
+      es: {
+        name: "Calculadora del número de Reynolds",
+        description:
+          "Calcula el número de Reynolds a partir de la velocidad, longitud y viscosidad para agua, aire u otro fluido. Comprueba si el flujo en una tubería circular es laminar, de transición o turbulento.",
+      },
+      fr: {
+        name: "Calculateur du nombre de Reynolds",
+        description:
+          "Calculez le nombre de Reynolds à partir de la vitesse, de la longueur et de la viscosité pour l’eau, l’air ou un fluide personnalisé. Déterminez si l’écoulement en conduite circulaire est laminaire, transitoire ou turbulent.",
+      },
+      he: {
+        name: "מחשבון מספר ריינולדס",
+        description:
+          "חשבו מספר ריינולדס ממהירות, אורך וצמיגות למים, אוויר או זורם מותאם ובדקו משטר זרימה בצינור עגול.",
+      },
+      hi: {
+        name: "रेनल्ड्स संख्या कैलकुलेटर",
+        description:
+          "पानी, हवा या अन्य द्रव की चाल, लंबाई और श्यानता से रेनल्ड्स संख्या निकालें और गोल पाइप की प्रवाह अवस्था देखें।",
+      },
+      id: {
+        name: "Kalkulator Bilangan Reynolds",
+        description:
+          "Hitung bilangan Reynolds dari kecepatan, panjang dan viskositas untuk air, udara atau fluida lain dan periksa rezim aliran pipa bundar.",
+      },
+      it: {
+        name: "Calcolatore del numero di Reynolds",
+        description:
+          "Calcola il numero di Reynolds da velocità, lunghezza e viscosità per acqua, aria o un fluido personalizzato. Verifica se il flusso in un tubo circolare è laminare, di transizione o turbolento.",
+      },
+      ja: {
+        name: "レイノルズ数計算機",
+        description:
+          "流速、長さ、粘度から水、空気、任意の流体のレイノルズ数を計算し、円管内の流れが層流、遷移流、乱流のどれに近いか確認できます。",
+      },
+      ko: {
+        name: "레이놀즈 수 계산기",
+        description:
+          "속도, 길이와 점성으로 물, 공기 또는 사용자 지정 유체의 레이놀즈 수를 계산하고 원형 관의 흐름이 층류, 천이류 또는 난류인지 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nombor Reynolds",
+        description:
+          "Kira nombor Reynolds daripada kelajuan, panjang dan kelikatan untuk air, udara atau bendalir lain dan semak rejim aliran paip bulat.",
+      },
+      nl: {
+        name: "Reynoldsgetal berekenen",
+        description:
+          "Bereken het Reynoldsgetal uit snelheid, lengte en viscositeit voor water, lucht of een eigen vloeistof. Controleer of stroming in een ronde buis laminair, in overgang of turbulent is.",
+      },
+      no: {
+        name: "Reynoldstall-kalkulator",
+        description:
+          "Beregn Reynoldstall fra fart, lengde og viskositet for vann, luft eller en egendefinert væske. Se om strømning i et rundt rør er laminær, i overgang eller turbulent.",
+      },
+      pl: {
+        name: "Kalkulator liczby Reynoldsa",
+        description:
+          "Oblicz liczbę Reynoldsa z prędkości, długości i lepkości wody, powietrza lub własnego płynu. Sprawdź, czy przepływ w okrągłej rurze jest laminarny, przejściowy czy turbulentny.",
+      },
+      pt: {
+        name: "Calculadora do número de Reynolds",
+        description:
+          "Calcule o número de Reynolds a partir da velocidade, comprimento e viscosidade para água, ar ou um fluido personalizado. Verifique se o escoamento em tubo circular é laminar, de transição ou turbulento.",
+      },
+      ru: {
+        name: "Калькулятор числа Рейнольдса",
+        description:
+          "Рассчитайте число Рейнольдса по скорости, длине и вязкости воды, воздуха или другой среды. Определите ламинарный, переходный или турбулентный режим течения в круглой трубе.",
+      },
+      sv: {
+        name: "Reynoldstal-kalkylator",
+        description:
+          "Beräkna Reynoldstal från hastighet, längd och viskositet för vatten, luft eller en egen fluid. Kontrollera om flödet i ett runt rör är laminärt, i övergång eller turbulent.",
+      },
+      th: {
+        name: "เครื่องคำนวณเลขเรย์โนลส์",
+        description:
+          "คำนวณเลขเรย์โนลส์จากความเร็ว ความยาว และความหนืดของน้ำ อากาศ หรือของไหลที่กำหนดเอง พร้อมตรวจสอบการไหลในท่อกลมว่าเป็นแบบราบเรียบ ช่วงเปลี่ยนผ่าน หรือปั่นป่วน",
+      },
+      tr: {
+        name: "Reynolds Sayısı Hesaplayıcı",
+        description:
+          "Su, hava veya özel bir akışkan için hız, uzunluk ve viskoziteden Reynolds sayısını hesaplayın. Dairesel borudaki akışın laminer, geçişte veya türbülanslı olup olmadığını görün.",
+      },
+      vi: {
+        name: "Máy tính số Reynolds",
+        description:
+          "Tính số Reynolds từ vận tốc, chiều dài và độ nhớt của nước, không khí hoặc chất lưu tùy chọn. Kiểm tra dòng trong ống tròn là chảy tầng, chuyển tiếp hay chảy rối.",
+      },
+      "zh-CN": {
+        name: "雷诺数计算器",
+        description:
+          "根据流速、长度和黏度计算水、空气或自定义流体的雷诺数，判断圆管流动可能属于层流、过渡流还是湍流。",
+      },
+      "zh-TW": {
+        name: "雷諾數計算機",
+        description:
+          "根據流速、長度與黏度計算水、空氣或自訂流體的雷諾數，判斷圓管流動可能屬於層流、過渡流或紊流。",
+      },
+    },
+  },
+  {
     slug: "rhythm-dictation",
     category: "music",
     icon: "ear",
