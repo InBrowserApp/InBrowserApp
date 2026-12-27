@@ -175401,6 +175401,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "stem-and-leaf-plot-maker",
+    category: "math",
+    secondaryCategories: ["diagram", "science"],
+    icon: "chart-bar",
+    tags: [
+      "stem and leaf plot maker",
+      "stem-and-leaf diagram",
+      "stemplot generator",
+      "back-to-back stem and leaf plot",
+      "split stems",
+      "leaf unit",
+      "ordered data",
+      "median",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء مخطط الساق والأوراق",
+        description:
+          "أنشئ مخطط الساق والأوراق مع مفتاح للقراءة من قائمة أعداد. قسّم الصفوف المزدحمة وقارن عينتين على جانبي الساق وانسخ المخطط إلى ورقة عمل.",
+      },
+      de: {
+        name: "Stamm-Blatt-Diagramm erstellen",
+        description:
+          "Erstelle aus Zahlen ein Stamm-Blatt-Diagramm mit Lesebeispiel. Teile lange Zeilen, vergleiche zwei Stichproben an gemeinsamen Stämmen und kopiere das Diagramm für ein Arbeitsblatt.",
+      },
+      en: {
+        name: "Stem-and-Leaf Plot Maker",
+        description:
+          "Make a stem-and-leaf plot with a key from a list of numbers. Split crowded stems, compare two samples back to back and copy the plot for a worksheet.",
+      },
+      es: {
+        name: "Generador de diagramas de tallo y hojas",
+        description:
+          "Crea un diagrama de tallo y hojas con clave de lectura. Divide los tallos más largos, compara dos muestras en un diagrama doble y cópialo en una hoja de ejercicios.",
+      },
+      fr: {
+        name: "Générateur de diagrammes à tiges et à feuilles",
+        description:
+          "Créez un diagramme à tiges et à feuilles avec une clé de lecture. Dédoublez les tiges, comparez deux échantillons dos à dos et copiez le diagramme dans une fiche d’exercices.",
+      },
+      he: {
+        name: "מחולל דיאגרמת גזע ועלים",
+        description:
+          "צרו דיאגרמת גזע ועלים עם מקרא מרשימת מספרים. פצלו שורות ארוכות, השוו שני מדגמים משני צדי הגזע והעתיקו את הדיאגרמה לדף עבודה.",
+      },
+      hi: {
+        name: "तना और पत्ती आलेख जनरेटर",
+        description:
+          "संख्याओं की सूची से तना और पत्ती आलेख बनाएँ और उसे पढ़ने की कुंजी देखें। लंबी पंक्तियाँ बाँटें, दो नमूनों की आमने-सामने तुलना करें और आलेख वर्कशीट में कॉपी करें।",
+      },
+      id: {
+        name: "Pembuat Diagram Batang dan Daun",
+        description:
+          "Masukkan daftar angka untuk membuat diagram batang dan daun beserta kuncinya. Pisahkan baris yang padat, bandingkan dua sampel secara berdampingan, lalu salin diagram ke lembar kerja.",
+      },
+      it: {
+        name: "Generatore di diagrammi ramo-foglia",
+        description:
+          "Crea un diagramma ramo-foglia con una chiave di lettura. Dividi i rami più affollati, confronta due campioni sui lati opposti e copia il grafico in una scheda di esercizi.",
+      },
+      ja: {
+        name: "幹葉図作成ツール",
+        description:
+          "数値を入力して、読み方の例が付いた幹葉図を作成。葉の多い行を分割したり、幹の左右に2つの標本を並べて比較したりできます。図は学習プリントにコピーできます。",
+      },
+      ko: {
+        name: "줄기와 잎 그림 만들기",
+        description:
+          "숫자를 입력해 읽는 예가 있는 줄기와 잎 그림을 만드세요. 잎이 많은 줄을 나누고 두 표본을 좌우로 비교하거나 그림을 학습지에 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembina Plot Batang dan Daun",
+        description:
+          "Masukkan senarai nombor untuk membina plot batang dan daun berserta kekunci. Pecahkan baris yang padat, bandingkan dua sampel secara belakang membelakang dan salin plot ke lembaran kerja.",
+      },
+      nl: {
+        name: "Steelbladdiagram maken",
+        description:
+          "Maak een steelbladdiagram met een leesvoorbeeld. Splits volle rijen, vergelijk twee steekproeven in een dubbel steelbladdiagram en kopieer het diagram naar een werkblad.",
+      },
+      no: {
+        name: "Lag stamme-og-blad-diagram",
+        description:
+          "Lag et stamme-og-blad-diagram med leseeksempel. Del lange rader, sammenlign to utvalg på hver sin side av stammen og kopier diagrammet til et oppgaveark.",
+      },
+      pl: {
+        name: "Generator wykresu łodyga i liście",
+        description:
+          "Utwórz wykres typu „łodyga i liście” z objaśnieniem zapisu. Podziel długie wiersze, porównaj dwie próby po obu stronach łodyg i skopiuj wykres do karty pracy.",
+      },
+      pt: {
+        name: "Gerador de diagrama de ramos e folhas",
+        description:
+          "Crie um diagrama de ramos e folhas com legenda. Divida os ramos com muitas folhas, compare duas amostras em lados opostos e copie o diagrama para uma lista de exercícios.",
+      },
+      ru: {
+        name: "Построение диаграммы «стебель и листья»",
+        description:
+          "Постройте диаграмму «стебель и листья» с пояснением по списку чисел. Разделите длинные строки, сравните две выборки на одной диаграмме и скопируйте её в задание.",
+      },
+      sv: {
+        name: "Skapa stam- och bladdiagram",
+        description:
+          "Skapa ett stam- och bladdiagram med läsexempel. Dela upp långa rader, jämför två stickprov på var sin sida om stammen och kopiera diagrammet till ett övningsblad.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนภาพต้น-ใบ",
+        description:
+          "ป้อนตัวเลขเพื่อสร้างแผนภาพต้น-ใบพร้อมสัญลักษณ์กำกับ แยกแถวที่มีใบมาก เปรียบเทียบข้อมูลสองกลุ่มแบบสองด้าน แล้วคัดลอกแผนภาพไปใช้ในใบงาน",
+      },
+      tr: {
+        name: "Dal ve Yaprak Grafiği Oluşturucu",
+        description:
+          "Sayı listesinden okuma anahtarlı dal ve yaprak grafiği oluşturun. Uzun satırları bölün, iki örneklemi sırt sırta karşılaştırın ve grafiği çalışma kâğıdına kopyalayın.",
+      },
+      vi: {
+        name: "Tạo biểu đồ thân và lá",
+        description:
+          "Nhập dãy số để tạo biểu đồ thân và lá có chú giải. Tách các hàng nhiều lá, so sánh hai mẫu trên cùng một cột thân và sao chép biểu đồ vào phiếu học tập.",
+      },
+      "zh-CN": {
+        name: "茎叶图生成器",
+        description:
+          "输入一组数据，生成带读图示例的茎叶图。可把过长的行拆成两行，用背靠背茎叶图比较两组样本，再复制到练习题中。",
+      },
+      "zh-TW": {
+        name: "莖葉圖產生器",
+        description:
+          "輸入一組數據，製作附讀圖範例的莖葉圖（幹葉圖）。可將過長的列拆成兩列，用背對背莖葉圖比較兩組樣本，並複製到學習單。",
+      },
+    },
+  },
+  {
     slug: "step-to-glb-converter",
     category: "3d-cad",
     icon: "arrow-left-right",

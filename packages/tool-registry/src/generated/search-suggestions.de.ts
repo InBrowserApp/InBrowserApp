@@ -6723,6 +6723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "standard-deviation-percentile-calculator",
   },
   {
+    category: "math",
+    name: "Stamm-Blatt-Diagramm erstellen",
+    slug: "stem-and-leaf-plot-maker",
+  },
+  {
     category: "3d-cad",
     name: "STEP-zu-GLB-Konverter",
     slug: "step-to-glb-converter",
