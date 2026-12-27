@@ -28,7 +28,7 @@ export default function EbitdaCalculator({
     start === "net"
       ? ["net", "interest", "tax", "da", "revenue"]
       : ["ebit", "da", "revenue"]
-  const empty = fields.every((k) => !input[k].trim())
+  const empty = Object.values(input).every((value) => !value.trim())
   const { result, errors } = calculate(input, start, lang)
   function line(label: string, value: string) {
     return (
@@ -37,13 +37,14 @@ export default function EbitdaCalculator({
       (lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value)
     )
   }
-  const copy = result
-    ? [
-        line(m.ebit, result.ebit),
-        line("EBITDA", result.equation),
-        ...(result.margin ? [line(m.margin, result.margin)] : []),
-      ].join("\n")
-    : ""
+  const copy =
+    result && !errors.revenue
+      ? [
+          line(m.ebit, result.ebit),
+          line("EBITDA", result.equation),
+          ...(result.margin ? [line(m.margin, result.margin)] : []),
+        ].join("\n")
+      : ""
   function field(key: Field) {
     const error = errors[key]
     const required = key !== "revenue"

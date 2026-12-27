@@ -95,6 +95,12 @@ test.each(["en", "ar"])(
     click(m.copy)
     await screen.findByText(m.copied)
     expect(write).toHaveBeenCalledWith(expect.stringContaining(m.margin))
+    edit(m.revenue, "0")
+    screen.getByText(m.positive)
+    expect(screen.queryByText(m.margin)).toBeNull()
+    expect(
+      screen.getByRole("button", { name: m.copy }).hasAttribute("disabled")
+    ).toBe(true)
     edit(m.revenue, "")
     expect(screen.queryByText(m.margin)).toBeNull()
     edit(m.da, "-1")
@@ -113,3 +119,23 @@ test.each(["en", "ar"])(
     )
   }
 )
+
+test("keeps unfinished entries when switching the starting point", () => {
+  render(<Client lang="en" messages={m} />)
+  const click = (name: string) =>
+    fireEvent.click(screen.getByRole("button", { name }))
+  for (const [current, other] of [
+    [m.net, m.ebit],
+    [m.ebit, m.net],
+  ] as const) {
+    fireEvent.change(screen.getByLabelText(current), {
+      target: { value: "123" },
+    })
+    click(other)
+    expect(screen.queryByRole("button", { name: m.example })).toBeNull()
+    click(current)
+    screen.getByDisplayValue("123")
+    click(m.clear)
+    click(other)
+  }
+})

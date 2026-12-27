@@ -60,7 +60,7 @@ export function calculate(input: typeof blank, start: Start, lang: string) {
   const tax = start === "net" ? read("tax") : new D(0)
   const da = read("da")
   const revenue = read("revenue")
-  if (!base || !interest || !tax || !da || errors.revenue) return { errors }
+  if (!base || !interest || !tax || !da) return { errors }
   const ebit = base.plus(interest).plus(tax)
   const total = ebit.plus(da)
   const amounts = new Intl.NumberFormat(lang, { maximumFractionDigits: 15 })
