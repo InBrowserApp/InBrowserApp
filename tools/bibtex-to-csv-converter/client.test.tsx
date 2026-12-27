@@ -31,6 +31,20 @@ test("keeps keys and custom fields and skips comments, preambles and definitions
     'citation_key,entry_type,author,title,year,publisher,custom_id\r\nlee:24,article,"Lee, Kim and Costa, Ana",An {API} guide,0024,,\r\nlee:24,book,,Text,,"site # "" Press""",001\r\n'
   )
 })
+test("keeps DOI keys and reads parentheses in string and preamble values", async () => {
+  const doi = "10.1016/S0001-8708(03)00013-7"
+  const { preview, csv } = await read(
+    `@string(prefix = "(Intro")
+@preamble({continued)})
+@misc{${doi},title=prefix,custom/id={001}}
+@article(${doi},title="Another")
+@misc{abc=123, title={Third}}
+@misc{empty}`
+  )
+  expect(preview.map(([key]) => key)).toEqual([doi, doi, "abc=123", "empty"])
+  expect(csv).toContain("custom/id")
+  expect(csv).toContain(",misc,prefix,001")
+})
 test("retains nested braces, LaTeX, multiline fields and collisions", async () => {
   const title = "An {A, B} \\{test\\} \\LaTeX\nline"
   const { csv, preview } = await read(
@@ -60,6 +74,8 @@ test("rejects broken entries even after a complete reference", async () => {
     "@book{a,title={bad}",
     '@book{a,title="broken}',
     "@bad abc",
+    "@string(broken = {missing end}",
+    "@misc{broken title={Missing separator}}",
     "@misc{,}",
     "@misc{x,a=1,A=2}",
     "@book{a,title={broken",

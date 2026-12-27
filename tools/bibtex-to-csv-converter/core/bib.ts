@@ -85,15 +85,14 @@ function parse(text: string) {
       }
       entryStart = i++
       const type = token(/[a-zA-Z][\w-]*/y).toLowerCase()
-      const close = take("{") ? "}" : ")"
-      if (close === ")") requireToken("(")
+      const close = token(/[({]/y) === "{" ? "}" : ")"
       if (type === "comment") {
         literal(close)
         continue
       }
       if (type === "string" || type === "preamble") {
         if (type === "string") {
-          token(/[\w.:-]+/y)
+          token(/[\w.:+/?-]+/y)
           requireToken("=")
         }
         value()
@@ -101,11 +100,13 @@ function parse(text: string) {
         requireToken(close)
         continue
       }
-      const key = token(/[^\s,{}="]+/y)
-      requireToken(",")
+      // BibTeX keys may contain DOI punctuation and URL query parameters.
+      const key = token(/[^\s,{}"]+/y)
+      skip()
+      if (text[i] !== close) requireToken(",")
       const row = [key, type]
       while (!take(close)) {
-        let name = token(/[\w.:-]+/y).toLowerCase()
+        let name = token(/[\w.:+/?-]+/y).toLowerCase()
         // Keep source fields distinct from both metadata columns.
         if (
           name === "citation_key" ||

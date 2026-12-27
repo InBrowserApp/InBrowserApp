@@ -142,11 +142,7 @@ export default function BibtexToCsv({
                             >
                               {headers[j]}
                             </span>
-                            <bdi
-                              dir="auto"
-                              className="line-clamp-3"
-                              title={cell}
-                            >
+                            <bdi className="line-clamp-3" title={cell}>
                               {cell || "—"}
                             </bdi>
                           </td>
