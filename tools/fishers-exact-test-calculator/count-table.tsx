@@ -13,7 +13,10 @@ import { range } from "./core/counts"
 import type english from "./messages/en.json"
 export { parseCounts } from "./core/counts"
 
-type Messages = Omit<typeof english, "less" | "greater" | "odds" | "margin">
+type Messages = Omit<
+  typeof english,
+  "less" | "greater" | "odds" | "margin" | "two" | "total"
+>
 const blank = ["", "", "", ""]
 const card = "grid min-w-0 gap-3 rounded-xl border bg-card p-4 sm:p-5"
 const header = "flex flex-wrap items-center justify-between gap-2"
@@ -156,7 +159,11 @@ export function CountTable({
                         value={cells[i]}
                         inputMode="numeric"
                         autoComplete="off"
-                        className="h-11 px-1 text-center tabular-nums"
+                        className={
+                          cells[i]!.length > 6
+                            ? "h-11 px-0 text-center text-xs tabular-nums sm:text-sm"
+                            : "h-11 px-1 text-center tabular-nums"
+                        }
                         aria-label={group + " · " + label}
                         aria-invalid={
                           !!issue && (invalid === undefined || invalid === i)
@@ -207,11 +214,11 @@ export function CountTable({
                 <div
                   key={label}
                   aria-atomic="true"
-                  className="grid grid-cols-[1fr_auto] items-baseline gap-x-3 py-2 first:pt-0"
+                  className="flex flex-wrap items-baseline gap-x-3 gap-y-1 py-2 first:pt-0"
                 >
                   <dt className="text-sm">{label}</dt>
-                  <dd dir="ltr" className="text-end font-semibold tabular-nums">
-                    {value}
+                  <dd className="grow text-end font-semibold tabular-nums">
+                    <bdi dir="ltr">{value}</bdi>
                   </dd>
                 </div>
               ))}

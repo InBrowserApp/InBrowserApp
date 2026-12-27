@@ -1,0 +1,4 @@
+{
+  "name": "Göreli Risk ve Odds Oranı Hesaplayıcı",
+  "description": "Göreli risk (RR), odds oranı (OR), yaklaşık %95 güven aralıkları, olay oranları ve iki grup arasındaki risk farkını hesaplamak için 2×2 tablo girin."
+}

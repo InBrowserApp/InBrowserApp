@@ -1,0 +1,4 @@
+{
+  "name": "Calculator voor relatief risico en oddsratio",
+  "description": "Voer een 2×2-tabel in om het relatieve risico (RR), de oddsratio (OR), benaderde 95%-betrouwbaarheidsintervallen, gebeurtenispercentages en het risicoverschil tussen twee groepen te berekenen."
+}

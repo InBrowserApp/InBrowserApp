@@ -151917,6 +151917,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "relative-risk-calculator",
+    category: "math",
+    icon: "table-2",
+    tags: [
+      "relative risk",
+      "risk ratio",
+      "odds ratio",
+      "risk difference",
+      "95% confidence interval",
+      "2x2 contingency table",
+      "RR",
+      "OR",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الخطر النسبي ونسبة الأرجحية",
+        description:
+          "أدخل جدول 2×2 لحساب الخطر النسبي (RR) ونسبة الأرجحية (OR) وفواصل الثقة التقريبية 95% ومعدلات الحدث وفرق الخطر بين مجموعتين.",
+      },
+      de: {
+        name: "Rechner für relatives Risiko und Odds Ratio",
+        description:
+          "Geben Sie eine 2×2-Tabelle ein, um relatives Risiko (RR), Odds Ratio (OR), näherungsweise 95%-Konfidenzintervalle, Ereignisraten und die Risikodifferenz zweier Gruppen zu berechnen.",
+      },
+      en: {
+        name: "Relative Risk and Odds Ratio Calculator",
+        description:
+          "Enter a 2×2 table to calculate relative risk (RR), odds ratio (OR), approximate 95% confidence intervals, event rates and the risk difference between two groups.",
+      },
+      es: {
+        name: "Calculadora de riesgo relativo y odds ratio",
+        description:
+          "Introduce una tabla 2×2 para calcular el riesgo relativo (RR), la odds ratio (OR), los intervalos de confianza aproximados del 95 %, las tasas de eventos y la diferencia de riesgo entre dos grupos.",
+      },
+      fr: {
+        name: "Calculateur de risque relatif et d’odds ratio",
+        description:
+          "Saisissez un tableau 2×2 pour calculer le risque relatif (RR), l’odds ratio (OR), les intervalles de confiance approximatifs à 95 %, les taux d’événement et la différence de risque entre deux groupes.",
+      },
+      he: {
+        name: "מחשבון סיכון יחסי ויחס סיכויים",
+        description:
+          "הזינו טבלת 2×2 לחישוב סיכון יחסי (RR), יחס סיכויים (OR), רווחי סמך מקורבים של 95%, שיעורי אירוע והפרש הסיכונים בין שתי קבוצות.",
+      },
+      hi: {
+        name: "सापेक्ष जोखिम और ऑड्स अनुपात कैलकुलेटर",
+        description:
+          "सापेक्ष जोखिम (RR), ऑड्स अनुपात (OR), अनुमानित 95% विश्वास अंतराल, घटना दर और दो समूहों के जोखिम का अंतर निकालने के लिए 2×2 तालिका भरें।",
+      },
+      id: {
+        name: "Kalkulator Risiko Relatif dan Rasio Odds",
+        description:
+          "Masukkan tabel 2×2 untuk menghitung risiko relatif (RR), rasio odds (OR), interval kepercayaan 95% perkiraan, tingkat kejadian, dan selisih risiko antara dua kelompok.",
+      },
+      it: {
+        name: "Calcolatore di rischio relativo e odds ratio",
+        description:
+          "Inserisci una tabella 2×2 per calcolare rischio relativo (RR), odds ratio (OR), intervalli di confidenza approssimati al 95%, tassi di evento e differenza di rischio tra due gruppi.",
+      },
+      ja: {
+        name: "相対リスク・オッズ比計算機",
+        description:
+          "2×2表を入力して、2群の相対リスク（RR）、オッズ比（OR）、近似95%信頼区間、イベント発生率、リスク差を計算します。",
+      },
+      ko: {
+        name: "상대위험도 및 오즈비 계산기",
+        description:
+          "2×2 표를 입력하여 두 집단의 상대위험도(RR), 오즈비(OR), 근사 95% 신뢰구간, 사건 발생률과 위험도 차이를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Risiko Relatif dan Nisbah Odds",
+        description:
+          "Masukkan jadual 2×2 untuk mengira risiko relatif (RR), nisbah odds (OR), selang keyakinan 95% anggaran, kadar kejadian dan perbezaan risiko antara dua kumpulan.",
+      },
+      nl: {
+        name: "Calculator voor relatief risico en oddsratio",
+        description:
+          "Voer een 2×2-tabel in om het relatieve risico (RR), de oddsratio (OR), benaderde 95%-betrouwbaarheidsintervallen, gebeurtenispercentages en het risicoverschil tussen twee groepen te berekenen.",
+      },
+      no: {
+        name: "Kalkulator for relativ risiko og oddsratio",
+        description:
+          "Skriv inn en 2×2-tabell for å beregne relativ risiko (RR), oddsratio (OR), omtrentlige 95 % konfidensintervaller, hendelsesandeler og risikoforskjellen mellom to grupper.",
+      },
+      pl: {
+        name: "Kalkulator ryzyka względnego i ilorazu szans",
+        description:
+          "Wprowadź tabelę 2×2, aby obliczyć ryzyko względne (RR), iloraz szans (OR), przybliżone 95% przedziały ufności, częstości zdarzeń i różnicę ryzyka między grupami.",
+      },
+      pt: {
+        name: "Calculadora de risco relativo e odds ratio",
+        description:
+          "Insira uma tabela 2×2 para calcular o risco relativo (RR), a odds ratio (OR), intervalos de confiança aproximados de 95%, taxas de eventos e a diferença de risco entre dois grupos.",
+      },
+      ru: {
+        name: "Калькулятор относительного риска и отношения шансов",
+        description:
+          "Введите таблицу 2×2, чтобы рассчитать относительный риск (RR), отношение шансов (OR), приблизительные 95% доверительные интервалы, частоты событий и разность рисков двух групп.",
+      },
+      sv: {
+        name: "Kalkylator för relativ risk och oddskvot",
+        description:
+          "Ange en 2×2-tabell för att beräkna relativ risk (RR), oddskvot (OR), ungefärliga 95-procentiga konfidensintervall, händelseandelar och riskskillnaden mellan två grupper.",
+      },
+      th: {
+        name: "เครื่องคำนวณความเสี่ยงสัมพัทธ์และอัตราส่วนออดส์",
+        description:
+          "ป้อนตาราง 2×2 เพื่อคำนวณความเสี่ยงสัมพัทธ์ (RR) อัตราส่วนออดส์ (OR) ช่วงความเชื่อมั่น 95% โดยประมาณ อัตราการเกิดเหตุการณ์ และผลต่างความเสี่ยงระหว่างสองกลุ่ม",
+      },
+      tr: {
+        name: "Göreli Risk ve Odds Oranı Hesaplayıcı",
+        description:
+          "Göreli risk (RR), odds oranı (OR), yaklaşık %95 güven aralıkları, olay oranları ve iki grup arasındaki risk farkını hesaplamak için 2×2 tablo girin.",
+      },
+      vi: {
+        name: "Máy tính nguy cơ tương đối và tỷ số odds",
+        description:
+          "Nhập bảng 2×2 để tính nguy cơ tương đối (RR), tỷ số odds (OR), khoảng tin cậy 95% xấp xỉ, tỷ lệ biến cố và chênh lệch nguy cơ giữa hai nhóm.",
+      },
+      "zh-CN": {
+        name: "相对风险与比值比计算器",
+        description:
+          "输入 2×2 表，计算两组的相对风险（RR）、比值比（OR）、近似 95% 置信区间、事件发生率和风险差。",
+      },
+      "zh-TW": {
+        name: "相對風險與勝算比計算器",
+        description:
+          "輸入 2×2 表，計算兩組的相對風險（RR）、勝算比（OR）、近似 95% 信賴區間、事件發生率及風險差。",
+      },
+    },
+  },
+  {
     slug: "remaining-filament-calculator",
     category: "3d-cad",
     icon: "scale",

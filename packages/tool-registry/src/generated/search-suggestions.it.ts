@@ -5828,6 +5828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "math",
+    name: "Calcolatore di rischio relativo e odds ratio",
+    slug: "relative-risk-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Calcolatore del filamento residuo",
     slug: "remaining-filament-calculator",

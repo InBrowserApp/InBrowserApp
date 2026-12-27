@@ -6,11 +6,11 @@ function count(value: string) {
   return !digits ? null : /^\d+$/.test(digits) ? Number(digits) : NaN
 }
 
-export function parseCounts(cells: string[]) {
+export function parseCounts(cells: string[], limit = 10000) {
   const values = cells.map(count)
   const invalid = values.findIndex(Number.isNaN)
   if (invalid >= 0) return { error: "invalid", invalid } as const
-  if (values.reduce<number>((sum, n) => sum + (n ?? 0), 0) > 10000)
+  if (values.reduce<number>((sum, n) => sum + (n ?? 0), 0) > limit)
     return { error: "limit" } as const
   const [a, b, c, d] = values
   if (a == null || b == null || c == null || d == null) return {}

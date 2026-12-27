@@ -107182,6 +107182,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "relative-risk-calculator",
+    language: "ar",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "de",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "en",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "es",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "fr",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "he",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "hi",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "id",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "it",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "ja",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "ko",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "ms",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "nl",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "no",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "pl",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "pt",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "ru",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "sv",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "th",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "tr",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "vi",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "relative-risk-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "remaining-filament-calculator",
     language: "ar",
   },

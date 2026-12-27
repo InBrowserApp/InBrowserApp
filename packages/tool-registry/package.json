@@ -1172,6 +1172,7 @@
     "@tool/refinance-calculator": "workspace:*",
     "@tool/refresh-rate-test": "workspace:*",
     "@tool/regex-tester-replacer": "workspace:*",
+    "@tool/relative-risk-calculator": "workspace:*",
     "@tool/remaining-filament-calculator": "workspace:*",
     "@tool/remove-accents": "workspace:*",
     "@tool/remove-emojis": "workspace:*",

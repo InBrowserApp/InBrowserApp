@@ -5828,6 +5828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณความเสี่ยงสัมพัทธ์และอัตราส่วนออดส์",
+    slug: "relative-risk-calculator",
+  },
+  {
     category: "3d-cad",
     name: "เครื่องคำนวณเส้นพิมพ์ 3 มิติคงเหลือ",
     slug: "remaining-filament-calculator",

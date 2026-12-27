@@ -5828,6 +5828,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "math",
+    name: "상대위험도 및 오즈비 계산기",
+    slug: "relative-risk-calculator",
+  },
+  {
     category: "3d-cad",
     name: "필라멘트 잔량 계산기",
     slug: "remaining-filament-calculator",
