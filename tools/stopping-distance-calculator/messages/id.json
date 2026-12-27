@@ -1,0 +1,21 @@
+{
+  "speed": "Kecepatan awal",
+  "unit": "Satuan kecepatan",
+  "reaction": "Waktu reaksi",
+  "deceleration": "Perlambatan pengereman",
+  "hint": "Masukkan kecepatan yang berkurang setiap detik sebagai nilai positif.",
+  "positive": "Masukkan angka lebih besar dari nol.",
+  "nonnegative": "Masukkan nol atau angka positif.",
+  "range": "Nilai berada di luar rentang perhitungan.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "total": "Total jarak berhenti",
+  "thinking": "Jarak reaksi",
+  "braking": "Jarak pengereman",
+  "time": "Waktu hingga berhenti",
+  "empty": "Masukkan ketiga nilai untuk memperkirakan jarak berhenti.",
+  "note": "Mengasumsikan pengereman konstan di jalan datar. Jarak aktual berbeda; jangan gunakan perkiraan ini untuk menentukan jarak aman mengikuti kendaraan.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,21 @@
+{
+  "speed": "Beginsnelheid",
+  "unit": "Snelheidseenheid",
+  "reaction": "Reactietijd",
+  "deceleration": "Vertraging bij remmen",
+  "hint": "Vul het snelheidsverlies per seconde in als positieve waarde.",
+  "positive": "Vul een getal groter dan nul in.",
+  "nonnegative": "Vul nul of een positief getal in.",
+  "range": "Deze waarden vallen buiten het berekeningsbereik.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "total": "Totale stopafstand",
+  "thinking": "Reactieafstand",
+  "braking": "Remweg",
+  "time": "Tijd tot stilstand",
+  "empty": "Vul alle drie de waarden in om de stopafstand te schatten.",
+  "note": "Gaat uit van constant remmen op vlak terrein. Werkelijke afstanden verschillen. Gebruik deze schatting niet om een veilige volgafstand te bepalen.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

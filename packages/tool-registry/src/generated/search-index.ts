@@ -160659,6 +160659,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "stopping-distance-calculator",
+    category: "science",
+    icon: "car",
+    tags: [
+      "stopping distance",
+      "braking distance",
+      "reaction distance",
+      "thinking distance",
+      "stopping time",
+      "vehicle speed",
+      "deceleration",
+      "mph",
+      "km/h",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مسافة التوقف",
+        description:
+          "قدّر مسافة رد الفعل ومسافة الكبح وزمن التوقف الإجمالي من السرعة وزمن الاستجابة والتباطؤ. أدخل كم/س أو ميل/س واعرض المسافات بالأمتار والأقدام.",
+      },
+      de: {
+        name: "Anhalteweg berechnen",
+        description:
+          "Berechne Reaktionsweg, Bremsweg und Anhaltezeit aus Geschwindigkeit, Reaktionszeit und Bremsverzögerung. Gib km/h oder mph ein und erhalte die Strecken in Metern und Fuß.",
+      },
+      en: {
+        name: "Stopping Distance Calculator",
+        description:
+          "Estimate reaction distance, braking distance and total stopping time from speed, reaction time and deceleration. Enter km/h or mph and see distances in meters and feet.",
+      },
+      es: {
+        name: "Calculadora de distancia de detención",
+        description:
+          "Estima la distancia de reacción, la distancia de frenado y el tiempo total de detención a partir de velocidad, tiempo de reacción y desaceleración. Introduce km/h o mph y consulta distancias en metros y pies.",
+      },
+      fr: {
+        name: "Calcul de la distance d’arrêt",
+        description:
+          "Estimez la distance de réaction, la distance de freinage et le temps d’arrêt selon la vitesse, le temps de réaction et la décélération. Résultats en mètres et en pieds.",
+      },
+      he: {
+        name: "מחשבון מרחק עצירה",
+        description:
+          "הערכת מרחק תגובה, מרחק בלימה וזמן עצירה כולל לפי מהירות, זמן תגובה ותאוטה. הזינו קמ״ש או מייל לשעה וצפו במרחקים במטרים וברגל.",
+      },
+      hi: {
+        name: "रुकने की दूरी कैलकुलेटर",
+        description:
+          "गति, प्रतिक्रिया समय और मंदन से प्रतिक्रिया दूरी, ब्रेकिंग दूरी और कुल रुकने का समय अनुमानित करें। किमी/घं या mph दर्ज करके दूरी मीटर और फीट में देखें।",
+      },
+      id: {
+        name: "Kalkulator Jarak Berhenti",
+        description:
+          "Perkirakan jarak reaksi, jarak pengereman, dan waktu berhenti dari kecepatan, waktu reaksi, dan perlambatan.",
+      },
+      it: {
+        name: "Calcolatore dello spazio di arresto",
+        description:
+          "Stima spazio di reazione, spazio di frenata e tempo totale di arresto da velocità, tempo di reazione e decelerazione. Inserisci km/h o mph e visualizza le distanze in metri e piedi.",
+      },
+      ja: {
+        name: "自動車の停止距離計算機",
+        description:
+          "速度、反応時間、減速度から空走距離・制動距離・停止時間を概算。km/hまたはmphで入力できます。",
+      },
+      ko: {
+        name: "자동차 정지거리 계산기",
+        description:
+          "속도, 반응 시간과 감속도로 공주거리, 제동거리 및 정지 시간을 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator Jarak Berhenti",
+        description:
+          "Anggarkan jarak tindak balas, jarak membrek dan masa berhenti daripada kelajuan, masa tindak balas dan nyahpecutan.",
+      },
+      nl: {
+        name: "Stopafstandcalculator",
+        description:
+          "Schat reactieafstand, remweg en totale stoptijd op basis van snelheid, reactietijd en vertraging. Vul km/u of mph in en bekijk afstanden in meters en voet.",
+      },
+      no: {
+        name: "Stopplengdekalkulator",
+        description:
+          "Anslå reaksjonslengde, bremselengde og samlet stopptid fra fart, reaksjonstid og retardasjon. Oppgi km/t eller mph og se avstander i meter og fot.",
+      },
+      pl: {
+        name: "Kalkulator drogi zatrzymania",
+        description:
+          "Oszacuj drogę reakcji, drogę hamowania i całkowity czas zatrzymania na podstawie prędkości, czasu reakcji i opóźnienia. Wpisz km/h lub mph i zobacz odległości w metrach i stopach.",
+      },
+      pt: {
+        name: "Calculadora de distância de parada",
+        description:
+          "Estime a distância de reação, a distância de frenagem e o tempo total de parada a partir da velocidade, tempo de reação e desaceleração. Informe km/h ou mph e veja distâncias em metros e pés.",
+      },
+      ru: {
+        name: "Калькулятор остановочного пути",
+        description:
+          "Рассчитайте путь реакции, тормозной и полный остановочный путь и время по скорости, времени реакции и замедлению. Введите км/ч или мили/ч и получите расстояния в метрах и футах.",
+      },
+      sv: {
+        name: "Kalkylator för stoppsträcka",
+        description:
+          "Uppskatta reaktionssträcka, bromssträcka och total stopptid från hastighet, reaktionstid och retardation. Ange km/h eller mph och se sträckor i meter och fot.",
+      },
+      th: {
+        name: "เครื่องคำนวณระยะหยุดรถ",
+        description:
+          "ประมาณระยะปฏิกิริยา ระยะเบรก และเวลาหยุดจากความเร็ว เวลาโต้ตอบ และอัตราการลดความเร็ว",
+      },
+      tr: {
+        name: "Durma Mesafesi Hesaplayıcı",
+        description:
+          "Hız, tepki süresi ve yavaşlamadan tepki mesafesini, fren mesafesini ve toplam durma süresini tahmin edin. Hızı km/sa veya mph girip mesafeleri metre ve fit olarak görün.",
+      },
+      vi: {
+        name: "Công cụ tính quãng đường dừng xe",
+        description:
+          "Ước tính quãng đường phản ứng, quãng đường phanh và thời gian dừng từ tốc độ, thời gian phản ứng và gia tốc chậm dần.",
+      },
+      "zh-CN": {
+        name: "停车距离计算器",
+        description:
+          "输入车速、反应时间和制动减速度，估算反应距离、制动距离、总停车距离和停车时间。车速支持千米/小时和英里/小时，距离同时显示米和英尺。",
+      },
+      "zh-TW": {
+        name: "汽車停止距離計算機",
+        description:
+          "依速度、反應時間與減速度估算反應距離、煞車距離及停止時間，支援 km/h 與 mph。",
+      },
+    },
+  },
+  {
     slug: "stopwatch",
     category: "time",
     icon: "wrench",

@@ -1,0 +1,21 @@
+{
+  "speed": "Tốc độ ban đầu",
+  "unit": "Đơn vị tốc độ",
+  "reaction": "Thời gian phản ứng",
+  "deceleration": "Độ lớn gia tốc chậm dần khi phanh",
+  "hint": "Nhập lượng tốc độ giảm mỗi giây dưới dạng số dương.",
+  "positive": "Nhập số lớn hơn 0.",
+  "nonnegative": "Nhập số bằng 0 hoặc lớn hơn.",
+  "range": "Các giá trị nằm ngoài phạm vi tính toán.",
+  "clear": "Xóa",
+  "example": "Dùng ví dụ",
+  "total": "Tổng quãng đường dừng",
+  "thinking": "Quãng đường phản ứng",
+  "braking": "Quãng đường phanh",
+  "time": "Thời gian đến khi dừng",
+  "empty": "Nhập đủ ba giá trị để ước tính.",
+  "note": "Giả định phanh đều trên đường bằng. Quãng đường thực tế thay đổi; không dùng ước tính này để xác định khoảng cách theo xe an toàn.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

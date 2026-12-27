@@ -1,0 +1,4 @@
+{
+  "name": "Anhalteweg berechnen",
+  "description": "Berechne Reaktionsweg, Bremsweg und Anhaltezeit aus Geschwindigkeit, Reaktionszeit und Bremsverzögerung. Gib km/h oder mph ein und erhalte die Strecken in Metern und Fuß."
+}

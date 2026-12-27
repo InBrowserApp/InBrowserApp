@@ -113438,6 +113438,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "stopping-distance-calculator",
+    language: "ar",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "de",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "en",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "es",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "fr",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "he",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "hi",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "id",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "it",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "ja",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "ko",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "ms",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "nl",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "no",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "pl",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "pt",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "ru",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "sv",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "th",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "tr",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "vi",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "stopping-distance-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "stopwatch",
     language: "ar",
   },

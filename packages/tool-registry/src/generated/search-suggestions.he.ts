@@ -6168,6 +6168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stock-profit-calculator",
   },
   {
+    category: "science",
+    name: "מחשבון מרחק עצירה",
+    slug: "stopping-distance-calculator",
+  },
+  {
     category: "time",
     name: "סטופר",
     slug: "stopwatch",

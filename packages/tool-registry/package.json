@@ -1240,6 +1240,7 @@
     "@tool/stl-viewer": "workspace:*",
     "@tool/stock-position-size-calculator": "workspace:*",
     "@tool/stock-profit-calculator": "workspace:*",
+    "@tool/stopping-distance-calculator": "workspace:*",
     "@tool/stopwatch": "workspace:*",
     "@tool/storyboard-editor": "workspace:*",
     "@tool/stripe-payout-reconciliation": "workspace:*",

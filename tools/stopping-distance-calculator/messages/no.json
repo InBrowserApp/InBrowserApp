@@ -1,0 +1,21 @@
+{
+  "speed": "Starthastighet",
+  "unit": "Hastighetsenhet",
+  "reaction": "Reaksjonstid",
+  "deceleration": "Bremseretardasjon",
+  "hint": "Oppgi farten som tapes hvert sekund som en positiv verdi.",
+  "positive": "Oppgi et tall større enn null.",
+  "nonnegative": "Oppgi null eller et positivt tall.",
+  "range": "Verdiene er utenfor beregningsområdet.",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "total": "Total stopplengde",
+  "thinking": "Reaksjonslengde",
+  "braking": "Bremselengde",
+  "time": "Tid til stopp",
+  "empty": "Oppgi alle tre verdiene for å anslå stopplengden.",
+  "note": "Forutsetter konstant bremsing på flat mark. Faktiske lengder varierer. Ikke bruk anslaget til å fastsette trygg avstand til kjøretøy foran.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}
