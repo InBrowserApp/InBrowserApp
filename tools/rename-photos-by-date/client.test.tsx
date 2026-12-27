@@ -61,6 +61,8 @@ test("exports only eligible files with the previewed names and retries failed ZI
   const select = setup()
   const worker = select([file, new File([], "other.png")])
   act(() => worker.onmessage({ data: [{ stamp }, { error: "missing" }] }))
+  select(Array(301).fill(file))
+  screen.getByText(m.limit)
   screen.getByText(stamp + ".JPG")
   screen.getByText(m.missing)
   fireEvent.click(screen.getByRole("checkbox"))

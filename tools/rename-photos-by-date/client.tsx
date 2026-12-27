@@ -6,7 +6,7 @@ import { Checkbox } from "@workspace/ui/components/ui/checkbox"
 import { Camera, Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
-import { names, type Capture } from "./core/names"
+import { filename, names, type Capture } from "./core/names"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
@@ -49,7 +49,6 @@ export default function Client({
     setBatch(undefined)
   }
   function read(files: File[]) {
-    clear()
     if (
       files.length > 300 ||
       files.reduce((sum, f) => sum + f.size, 0) > 500_000_000
@@ -57,6 +56,7 @@ export default function Client({
       setError("limit")
       return
     }
+    clear()
     setBatch({ files })
     run(
       files,
@@ -92,10 +92,7 @@ export default function Client({
       }
     }
   }
-  const sample =
-    (compact ? example.replaceAll("-", "") : example) +
-    (keep ? "_IMG_4081" : "") +
-    ".JPG"
+  const sample = filename("IMG_4081.JPG", example, compact, keep)
   return (
     <div
       data-tool="rename-photos-by-date"
@@ -152,7 +149,8 @@ export default function Client({
         <div className="flex flex-wrap items-baseline gap-2 rounded-xl border bg-muted/40 p-4 text-sm">
           <span className="text-muted-foreground">{m.example}</span>
           <bdi dir="ltr" className="font-mono">
-            IMG_4081.JPG → {sample}
+            IMG_4081.JPG → {sample.base}
+            {sample.ext}
           </bdi>
         </div>
       ) : !batch.captures ? (

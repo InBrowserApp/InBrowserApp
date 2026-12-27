@@ -26,18 +26,7 @@ export function names(
   return files.map((file, i) => {
     const info = captures[i]!
     if ("error" in info) return { file, error: info.error }
-    const dot = file.name.lastIndexOf(".")
-    const ext = file.name.slice(dot)
-    const stamp = compact ? info.stamp.replaceAll("-", "") : info.stamp
-    const original = file.name
-      .slice(0, dot)
-      .replace(/[<>:"/\\|?*\p{Cc}\p{Bidi_Control}]/gu, "_")
-      .trim()
-    // Leave space for the largest suffix in a 300-file selection.
-    const base = fitDownloadName(
-      stamp + (keep && original ? "_" + original : "") + ext,
-      4
-    ).slice(0, -ext.length)
+    const { base, ext } = filename(file.name, info.stamp, compact, keep)
     for (let n = 1; ; n++) {
       const path =
         base + (n === 1 ? "" : "_" + String(n).padStart(3, "0")) + ext
@@ -48,4 +37,25 @@ export function names(
       }
     }
   })
+}
+
+export function filename(
+  name: string,
+  time: string,
+  compact: boolean,
+  keep: boolean
+) {
+  const dot = name.lastIndexOf(".")
+  const ext = name.slice(dot)
+  const stamp = compact ? time.replaceAll("-", "") : time
+  const original = name
+    .slice(0, dot)
+    .replace(/[<>:"/\\|?*\p{Cc}\p{Bidi_Control}]/gu, "_")
+    .trim()
+  // Leave space for the largest suffix in a 300-file selection.
+  const base = fitDownloadName(
+    stamp + (keep && original ? "_" + original : "") + ext,
+    4
+  ).slice(0, -ext.length)
+  return { base, ext }
 }
