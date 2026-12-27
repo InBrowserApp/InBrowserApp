@@ -1,4 +1,4 @@
-import { afterEach, it, expect } from "vitest"
+import { afterEach, it, expect, vi } from "vitest"
 import { render, screen, cleanup, fireEvent } from "@testing-library/react"
 import Client from "./client"
 import m from "./messages/en.json"
@@ -29,4 +29,27 @@ it("updates the plan, removes optional days and recovers from mistakes", () => {
 it("supports right-to-left plans", () => {
   render(<Client lang="he" messages={m} />)
   expect(screen.getByText("3,841").getAttribute("dir")).toBe("ltr")
+})
+it("accepts a daily visitor count copied from a saved plan", async () => {
+  const writeText = vi
+    .spyOn(navigator.clipboard, "writeText")
+    .mockResolvedValue()
+  try {
+    render(<Client lang="en" messages={m} />)
+    fireEvent.click(screen.getByText(m.copy))
+    await screen.findByText(m.copied)
+    const copied = writeText.mock.calls[0]![0]
+    const traffic = copied
+      .split("\n")
+      .find((row) => row.startsWith(m.traffic))!
+      .split(" — ")[1]
+    expect(traffic).toBe("1000")
+    const input = screen.getByLabelText(m.traffic)
+    fireEvent.change(input, { target: { value: "" } })
+    expect(screen.queryByText(m.days)).toBeNull()
+    fireEvent.change(input, { target: { value: traffic } })
+    expect(screen.getByText("8")).toBeTruthy()
+  } finally {
+    writeText.mockRestore()
+  }
 })

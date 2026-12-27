@@ -59,7 +59,14 @@ export default function AbTestSampleSizeCalculator({
         line([m.target, show(r.target)]),
         line([m.alpha, percent(input.alpha)]),
         line([m.power, percent(input.power)]),
-        ...(r.traffic ? [line([m.traffic, show(r.traffic)])] : []),
+        ...(r.traffic
+          ? [
+              line([
+                m.traffic,
+                r.traffic.toLocaleString(lang, { useGrouping: false }),
+              ]),
+            ]
+          : []),
         ...rows.map(line),
       ].join("\n")
   const error = r.field && (

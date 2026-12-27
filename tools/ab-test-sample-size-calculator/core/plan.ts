@@ -10,12 +10,12 @@ export const defaults = {
 }
 
 function read(raw: string, lang: string, count = false) {
-  if (!raw.trim()) return null
   const parsed = parseDecimalText(
     raw.replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
     lang,
     { allowGrouping: false }
   )
+  if (parsed.kind === "empty") return null
   if (parsed.kind !== "valid") return undefined
   const n = Number(parsed.value)
   if (count)
