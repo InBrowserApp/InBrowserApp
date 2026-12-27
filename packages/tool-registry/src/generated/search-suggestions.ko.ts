@@ -6478,6 +6478,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
+    category: "games",
+    name: "스테이블포드 계산기",
+    slug: "stableford-calculator",
+  },
+  {
     category: "music",
     name: "오선지 만들기",
     slug: "staff-paper-generator",

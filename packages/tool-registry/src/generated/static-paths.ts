@@ -119142,6 +119142,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "stableford-calculator",
+    language: "ar",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "de",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "en",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "es",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "fr",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "he",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "hi",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "id",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "it",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "ja",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "ko",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "ms",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "nl",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "no",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "pl",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "pt",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "ru",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "sv",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "th",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "tr",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "vi",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "stableford-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "staff-paper-generator",
     language: "ar",
   },

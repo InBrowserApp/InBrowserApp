@@ -6478,6 +6478,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
+    category: "games",
+    name: "Calculadora Stableford",
+    slug: "stableford-calculator",
+  },
+  {
     category: "music",
     name: "Gerador de papel pautado musical",
     slug: "staff-paper-generator",
