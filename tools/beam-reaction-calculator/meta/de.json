@@ -1,0 +1,4 @@
+{
+  "name": "Auflagerreaktionen berechnen",
+  "description": "Berechne beide Auflagerreaktionen eines einfach gelagerten Balkens mit Einzellasten und einer gleichmäßig verteilten Last. Prüfe Lastbild, Momente und Gesamtkraft."
+}

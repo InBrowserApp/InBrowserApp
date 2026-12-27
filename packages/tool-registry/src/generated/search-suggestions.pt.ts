@@ -624,6 +624,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calculadora de reações de uma viga",
+    slug: "beam-reaction-calculator",
+  },
+  {
+    category: "science",
     name: "Calculadora de comprimento de correia",
     slug: "belt-length-calculator",
   },

@@ -624,6 +624,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calcolo delle reazioni vincolari di una trave",
+    slug: "beam-reaction-calculator",
+  },
+  {
+    category: "science",
     name: "Calcolatore lunghezza cinghia",
     slug: "belt-length-calculator",
   },

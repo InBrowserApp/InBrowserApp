@@ -624,6 +624,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "बीम सपोर्ट प्रतिक्रिया कैलकुलेटर",
+    slug: "beam-reaction-calculator",
+  },
+  {
+    category: "science",
     name: "बेल्ट लंबाई कैलकुलेटर",
     slug: "belt-length-calculator",
   },

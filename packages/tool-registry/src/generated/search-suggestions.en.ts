@@ -624,6 +624,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Beam Reaction Calculator",
+    slug: "beam-reaction-calculator",
+  },
+  {
+    category: "science",
     name: "Belt Length Calculator",
     slug: "belt-length-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna upplagsreaktioner för en balk",
+  "description": "Beräkna båda upplagsreaktionerna för en fritt upplagd balk med punktlaster och en jämnt utbredd last. Kontrollera lastdiagrammet, momenten och den totala kraften."
+}

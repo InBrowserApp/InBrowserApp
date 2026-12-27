@@ -624,6 +624,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calcul des réactions d’une poutre",
+    slug: "beam-reaction-calculator",
+  },
+  {
+    category: "science",
     name: "Calculateur de longueur de courroie",
     slug: "belt-length-calculator",
   },

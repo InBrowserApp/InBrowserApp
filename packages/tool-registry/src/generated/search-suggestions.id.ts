@@ -624,6 +624,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Reaksi Tumpuan Balok",
+    slug: "beam-reaction-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Panjang Sabuk",
     slug: "belt-length-calculator",
   },

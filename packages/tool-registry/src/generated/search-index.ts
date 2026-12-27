@@ -16232,6 +16232,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "beam-reaction-calculator",
+    category: "science",
+    icon: "scale",
+    tags: [
+      "beam reaction calculator",
+      "support reactions",
+      "simply supported beam",
+      "point loads",
+      "uniformly distributed load",
+      "UDL",
+      "pin and roller",
+      "static equilibrium",
+      "moment balance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ردود أفعال الجائز",
+        description:
+          "احسب ردود الأفعال عند مسندي جائز بسيط الارتكاز تحت أحمال مركزة وحمل موزع بانتظام. راجع مخطط الأحمال والعزوم والقوة الكلية.",
+      },
+      de: {
+        name: "Auflagerreaktionen berechnen",
+        description:
+          "Berechne beide Auflagerreaktionen eines einfach gelagerten Balkens mit Einzellasten und einer gleichmäßig verteilten Last. Prüfe Lastbild, Momente und Gesamtkraft.",
+      },
+      en: {
+        name: "Beam Reaction Calculator",
+        description:
+          "Find both support reactions on a simply supported beam with point loads and a uniform load. Check the load diagram, moments and total force.",
+      },
+      es: {
+        name: "Calculadora de reacciones de una viga",
+        description:
+          "Calcula las dos reacciones de apoyo de una viga simplemente apoyada con cargas puntuales y una carga uniforme. Comprueba el diagrama de cargas, los momentos y la fuerza total.",
+      },
+      fr: {
+        name: "Calcul des réactions d’une poutre",
+        description:
+          "Calculez les deux réactions d’appui d’une poutre simplement appuyée soumise à des charges ponctuelles et à une charge uniforme. Vérifiez le schéma des charges, les moments et la force totale.",
+      },
+      he: {
+        name: "מחשבון תגובות סמכים לקורה",
+        description:
+          "חישוב תגובות שני הסמכים בקורה פשוטה תחת עומסים מרוכזים ועומס אחיד. אפשר לבדוק את תרשים העומסים, המומנטים והכוח הכולל.",
+      },
+      hi: {
+        name: "बीम सपोर्ट प्रतिक्रिया कैलकुलेटर",
+        description:
+          "बिंदु भार और समान वितरित भार वाली सरल समर्थित बीम के दोनों सपोर्ट की प्रतिक्रियाएँ निकालें। भार आरेख, आघूर्ण और कुल बल देखें।",
+      },
+      id: {
+        name: "Kalkulator Reaksi Tumpuan Balok",
+        description:
+          "Hitung reaksi kedua tumpuan balok sederhana dengan beban titik dan beban merata. Periksa diagram beban, momen, dan gaya total.",
+      },
+      it: {
+        name: "Calcolo delle reazioni vincolari di una trave",
+        description:
+          "Calcola le due reazioni vincolari di una trave semplicemente appoggiata con carichi concentrati e un carico uniforme. Controlla il diagramma dei carichi, i momenti e la forza totale.",
+      },
+      ja: {
+        name: "梁の支点反力計算",
+        description:
+          "集中荷重と等分布荷重を受ける単純梁の両支点の反力を求め、荷重図、モーメント、合計荷重を確認します。",
+      },
+      ko: {
+        name: "보 지점 반력 계산기",
+        description:
+          "집중 하중과 등분포 하중을 받는 단순보의 양쪽 지점 반력을 구하고 하중도, 모멘트와 총하중을 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Tindak Balas Sokongan Rasuk",
+        description:
+          "Cari tindak balas kedua-dua sokongan rasuk mudah disokong dengan beban titik dan beban seragam. Semak rajah beban, momen dan jumlah daya.",
+      },
+      nl: {
+        name: "Oplegreacties van een balk berekenen",
+        description:
+          "Bereken beide oplegreacties van een eenvoudig opgelegde balk met puntlasten en een gelijkmatig verdeelde belasting. Controleer het belastingsdiagram, de momenten en de totale kracht.",
+      },
+      no: {
+        name: "Beregn oppleggskrefter for en bjelke",
+        description:
+          "Beregn begge oppleggskreftene for en fritt opplagt bjelke med punktlaster og en jevnt fordelt last. Kontroller lastdiagrammet, momentene og den totale kraften.",
+      },
+      pl: {
+        name: "Kalkulator reakcji podpór belki",
+        description:
+          "Oblicz reakcje obu podpór belki swobodnie podpartej pod obciążeniami skupionymi i równomiernym. Sprawdź schemat obciążeń, momenty i siłę całkowitą.",
+      },
+      pt: {
+        name: "Calculadora de reações de uma viga",
+        description:
+          "Calcule as duas reações de apoio de uma viga simplesmente apoiada com cargas concentradas e uma carga uniforme. Confira o diagrama de cargas, os momentos e a força total.",
+      },
+      ru: {
+        name: "Калькулятор реакций опор балки",
+        description:
+          "Рассчитайте реакции обеих опор шарнирно опёртой балки при сосредоточенных и равномерно распределённой нагрузках. Проверьте схему нагрузок, моменты и суммарную силу.",
+      },
+      sv: {
+        name: "Beräkna upplagsreaktioner för en balk",
+        description:
+          "Beräkna båda upplagsreaktionerna för en fritt upplagd balk med punktlaster och en jämnt utbredd last. Kontrollera lastdiagrammet, momenten och den totala kraften.",
+      },
+      th: {
+        name: "เครื่องคำนวณแรงปฏิกิริยาที่รองรับคาน",
+        description:
+          "คำนวณแรงปฏิกิริยาที่จุดรองรับทั้งสองของคานรองรับอย่างง่ายภายใต้แรงกระทำเป็นจุดและแรงกระจายสม่ำเสมอ พร้อมดูแผนภาพแรง โมเมนต์ และแรงรวม",
+      },
+      tr: {
+        name: "Kiriş Mesnet Tepkisi Hesaplayıcı",
+        description:
+          "Tekil ve düzgün yayılı yükler altındaki basit mesnetli bir kirişin iki mesnet tepkisini hesaplayın. Yük diyagramını, momentleri ve toplam kuvveti kontrol edin.",
+      },
+      vi: {
+        name: "Máy tính phản lực gối đỡ dầm",
+        description:
+          "Tính phản lực tại hai gối của dầm đơn giản chịu tải trọng tập trung và tải phân bố đều. Xem sơ đồ tải, mô men và tổng lực.",
+      },
+      "zh-CN": {
+        name: "梁支座反力计算器",
+        description:
+          "计算简支梁在集中荷载和均布荷载下两端的支座反力，并查看荷载图、力矩和总力。",
+      },
+      "zh-TW": {
+        name: "梁支承反力計算器",
+        description:
+          "計算簡支梁在集中載重與均布載重下兩端的支承反力，並查看載重圖、力矩及總力。",
+      },
+    },
+  },
+  {
     slug: "belt-length-calculator",
     category: "science",
     icon: "cog",

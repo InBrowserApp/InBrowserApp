@@ -1,0 +1,4 @@
+{
+  "name": "Beam Reaction Calculator",
+  "description": "Find both support reactions on a simply supported beam with point loads and a uniform load. Check the load diagram, moments and total force."
+}

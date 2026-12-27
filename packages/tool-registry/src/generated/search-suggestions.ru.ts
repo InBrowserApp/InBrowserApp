@@ -624,6 +624,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Калькулятор реакций опор балки",
+    slug: "beam-reaction-calculator",
+  },
+  {
+    category: "science",
     name: "Калькулятор длины ремня",
     slug: "belt-length-calculator",
   },

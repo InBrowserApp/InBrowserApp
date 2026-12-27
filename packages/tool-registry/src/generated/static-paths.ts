@@ -11410,6 +11410,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "beam-reaction-calculator",
+    language: "ar",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "de",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "en",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "es",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "fr",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "he",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "hi",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "id",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "it",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "ja",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "ko",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "ms",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "nl",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "no",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "pl",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "pt",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "ru",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "sv",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "th",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "tr",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "vi",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "beam-reaction-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "belt-length-calculator",
     language: "ar",
   },

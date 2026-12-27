@@ -1,0 +1,4 @@
+{
+  "name": "Calcul des réactions d’une poutre",
+  "description": "Calculez les deux réactions d’appui d’une poutre simplement appuyée soumise à des charges ponctuelles et à une charge uniforme. Vérifiez le schéma des charges, les moments et la force totale."
+}

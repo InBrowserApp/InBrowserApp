@@ -624,6 +624,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator reakcji podpór belki",
+    slug: "beam-reaction-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator długości pasa",
     slug: "belt-length-calculator",
   },

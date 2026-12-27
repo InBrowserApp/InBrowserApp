@@ -624,6 +624,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kiriş Mesnet Tepkisi Hesaplayıcı",
+    slug: "beam-reaction-calculator",
+  },
+  {
+    category: "science",
     name: "Kayış Uzunluğu Hesaplayıcı",
     slug: "belt-length-calculator",
   },

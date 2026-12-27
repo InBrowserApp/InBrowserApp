@@ -624,6 +624,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "梁支承反力計算器",
+    slug: "beam-reaction-calculator",
+  },
+  {
+    category: "science",
     name: "皮帶長度計算器",
     slug: "belt-length-calculator",
   },
