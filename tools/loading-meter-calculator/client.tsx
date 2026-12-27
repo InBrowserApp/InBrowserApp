@@ -34,6 +34,7 @@ export default function LoadingMeterCalculator({
       ] as const)
     : []
   const value = total ? format(total.total, lang) + " LDM" : "—"
+  const subtotals = groups.map((g) => (g.ldm ? format(g.ldm, lang) : "—"))
   const copy = total
     ? [
         m.total + ": " + value,
@@ -48,10 +49,7 @@ export default function LoadingMeterCalculator({
           "LDM",
         ].join("\t"),
         ...rows.map((r, i) =>
-          [
-            ...fields.map((key) => r[key].trim()),
-            format(groups[i]!.ldm!, lang),
-          ].join("\t")
+          [...fields.map((key) => r[key].trim()), subtotals[i]].join("\t")
         ),
       ].join("\n")
     : ""
@@ -84,8 +82,9 @@ export default function LoadingMeterCalculator({
           inputMode={whole ? "numeric" : "decimal"}
           className="h-11 min-w-0 tabular-nums md:text-base"
           autoComplete="off"
-          aria-invalid={bad}
-          aria-describedby={bad ? id + "status" : undefined}
+          required
+          aria-invalid={bad || !value.trim()}
+          aria-describedby={bad || !value.trim() ? id + "status" : undefined}
           value={value}
           onChange={(e) =>
             change(e.target.value.replace(/\p{Bidi_Control}/gu, ""))
@@ -95,7 +94,7 @@ export default function LoadingMeterCalculator({
     )
   }
   return (
-    <div className="grid items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
+    <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
       <fieldset className={panel} disabled={!ready}>
         <div className={bar}>
           <h2 className="font-medium">{m.cargo}</h2>
@@ -122,15 +121,18 @@ export default function LoadingMeterCalculator({
           }
           const n = (i + 1).toLocaleString(lang)
           return (
-            <fieldset key={i} className="grid min-w-0 gap-3 border-t pt-4">
-              <legend className="sr-only">{m.group.replace("{n}", n)}</legend>
+            <fieldset
+              aria-labelledby={id + i + "group"}
+              key={i}
+              className="grid min-w-0 gap-3 border-t pt-4"
+            >
               <div className={bar}>
-                <span className="text-sm font-medium">
+                <span id={id + i + "group"} className="text-sm font-medium">
                   {m.group.replace("{n}", n)}
                 </span>
                 <div className="flex items-center gap-2">
                   <bdi className="font-medium tabular-nums">
-                    {group.ldm ? format(group.ldm, lang) + " LDM" : "—"}
+                    {group.ldm ? subtotals[i] + " LDM" : "—"}
                   </bdi>
                   {rows.length > 1 && (
                     <Button
@@ -219,6 +221,7 @@ export default function LoadingMeterCalculator({
           )}
         </div>
         <ToolCopyButton
+          disabled={!ready}
           key={copy}
           value={copy}
           variant="default"
