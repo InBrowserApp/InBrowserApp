@@ -34,7 +34,8 @@ export type History = {
 export type Result = History | "invalid" | "empty" | "large"
 
 function name(value: unknown) {
-  if (typeof value === "string") return value.replace(/\s+/g, " ").trim()
+  if (typeof value === "string")
+    return value.replace(/\s+/g, " ").trim().normalize()
   return undefined
 }
 function play(row: unknown) {

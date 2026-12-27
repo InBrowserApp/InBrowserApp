@@ -45,6 +45,24 @@ it("combines both exports with UTC boundaries and separates artists sharing a ti
   expect(data.periods.get("2025")!.months[0]).toBe(91000)
   expect(JSON.stringify([...data.periods])).not.toContain("secret")
 })
+it("groups canonically equivalent artist and track names across exports", async () => {
+  const recent = { ...basic, artistName: "Café", trackName: "Été" }
+  const extended = {
+    ...full,
+    master_metadata_album_artist_name: "Cafe\u0301",
+    master_metadata_track_name: "E\u0301te\u0301",
+  }
+  const result = await analyze([file([recent]), file([extended])])
+  if (typeof result === "string") throw Error(result)
+  expect(result.periods.get("all")).toMatchObject({
+    plays: 2,
+    artists: 1,
+    tracks: 1,
+    topArtists: [["Café", 120000]],
+    topTracks: [{ artist: "Café", title: "Été", time: 120000 }],
+  })
+})
+
 it("excludes zero time, malformed dates and nonmusic rows", async () => {
   const rows = [
     null,
