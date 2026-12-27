@@ -34,7 +34,7 @@
   "frequent": "Valores mais frequentes",
   "download": "Baixar resumo CSV",
   "empty": "Cole uma tabela ou abra um arquivo UTF-8. Seus dados permanecem neste navegador.",
-  "hint": "As contagens excluem células vazias. Expanda uma coluna para ver até cinco valores e suas contagens.",
+  "hint": "Expanda uma coluna para ver até cinco valores e suas contagens.",
   "none": "Nenhum valor não vazio.",
   "back": "Voltar aos dados",
   "reading": "Lendo arquivo…"

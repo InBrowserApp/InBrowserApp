@@ -34,7 +34,7 @@
   "frequent": "Najczęstsze wartości",
   "download": "Pobierz podsumowanie CSV",
   "empty": "Wklej tabelę lub otwórz plik UTF-8. Dane pozostają w tej przeglądarce.",
-  "hint": "Zliczenia nie obejmują pustych komórek. Rozwiń kolumnę, aby zobaczyć do pięciu wartości i liczbę ich wystąpień.",
+  "hint": "Rozwiń kolumnę, aby zobaczyć do pięciu wartości i liczbę ich wystąpień.",
   "none": "Brak niepustych wartości.",
   "back": "Wróć do danych",
   "reading": "Odczytywanie pliku…"

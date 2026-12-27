@@ -34,7 +34,7 @@
   "frequent": "Most frequent values",
   "download": "Download summary CSV",
   "empty": "Paste a table or open a UTF-8 file. Your data stays in this browser.",
-  "hint": "Counts exclude empty cells. Expand a column to see up to five values and their counts.",
+  "hint": "Expand a column to see up to five values and their counts.",
   "none": "No nonempty values.",
   "back": "Back to data",
   "reading": "Reading file…"

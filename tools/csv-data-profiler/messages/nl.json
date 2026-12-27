@@ -34,7 +34,7 @@
   "frequent": "Meest voorkomende waarden",
   "download": "Overzicht als CSV downloaden",
   "empty": "Plak een tabel of open een UTF-8-bestand. Je gegevens blijven in deze browser.",
-  "hint": "Lege cellen tellen niet mee. Klap een kolom uit om maximaal vijf waarden en hun aantallen te zien.",
+  "hint": "Klap een kolom uit om maximaal vijf waarden en hun aantallen te zien.",
   "none": "Geen niet-lege waarden.",
   "back": "Terug naar gegevens",
   "reading": "Bestand lezen…"

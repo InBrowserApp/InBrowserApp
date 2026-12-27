@@ -34,7 +34,7 @@
   "frequent": "Valori più frequenti",
   "download": "Scarica riepilogo CSV",
   "empty": "Incolla una tabella o apri un file UTF-8. I dati restano in questo browser.",
-  "hint": "I conteggi escludono le celle vuote. Espandi una colonna per vedere fino a cinque valori e le rispettive frequenze.",
+  "hint": "Espandi una colonna per vedere fino a cinque valori e le rispettive frequenze.",
   "none": "Nessun valore non vuoto.",
   "back": "Torna ai dati",
   "reading": "Lettura del file…"

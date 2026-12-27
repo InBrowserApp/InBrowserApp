@@ -34,7 +34,7 @@
   "frequent": "Vanligaste värden",
   "download": "Ladda ner sammanfattning som CSV",
   "empty": "Klistra in en tabell eller öppna en UTF-8-fil. Dina data stannar i webbläsaren.",
-  "hint": "Tomma celler räknas inte med. Expandera en kolumn för att se upp till fem värden och deras antal.",
+  "hint": "Expandera en kolumn för att se upp till fem värden och deras antal.",
   "none": "Inga icke-tomma värden.",
   "back": "Tillbaka till data",
   "reading": "Läser fil…"

@@ -34,7 +34,7 @@
   "frequent": "Valeurs les plus fréquentes",
   "download": "Télécharger le résumé CSV",
   "empty": "Collez un tableau ou ouvrez un fichier UTF-8. Vos données restent dans ce navigateur.",
-  "hint": "Les cellules vides sont exclues des comptes. Développez une colonne pour voir jusqu’à cinq valeurs et leurs nombres.",
+  "hint": "Développez une colonne pour voir jusqu’à cinq valeurs et leur fréquence.",
   "none": "Aucune valeur non vide.",
   "back": "Retour aux données",
   "reading": "Lecture du fichier…"

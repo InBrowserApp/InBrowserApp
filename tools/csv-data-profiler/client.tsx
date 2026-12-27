@@ -14,9 +14,13 @@ import { Results } from "./results"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 async function decode(file: File) {
-  return new TextDecoder("utf-8", { fatal: true, ignoreBOM: true }).decode(
-    await file.arrayBuffer()
-  )
+  const text = new TextDecoder("utf-8", {
+    fatal: true,
+    ignoreBOM: true,
+  }).decode(await file.arrayBuffer())
+  if (/^\uFEFF?[\r\n]*$/.test(text) || text.includes("\0"))
+    throw new Error("invalid")
+  return text
 }
 export default function CsvDataProfiler({
   messages: m,
@@ -33,50 +37,39 @@ export default function CsvDataProfiler({
     if (node?.value) setSource(node.value)
   }, [])
   const [header, setHeader] = useState(true)
-  const example = [
-    ["ID", m.item],
-    ["A7", m.tea],
-    ["B8", m.coffee],
-    ["A7", m.tea],
-    ["", m.tea],
-  ]
-    .map((r) => serializeCsvRow(r, ","))
-    .join("\n")
+  const example = () =>
+    [
+      ["ID", m.item],
+      ["A7", m.tea],
+      ["B8", m.coffee],
+      ["A7", m.tea],
+      ["", m.tea],
+    ]
+      .map((r) => serializeCsvRow(r, ","))
+      .join("\n")
 
-  const [fileError, setFileError] = useState("")
-  const [reading, setReading] = useState(false)
+  const [status, setStatus] = useState<"large" | "reading" | "fileError">()
   const task = useTextFileImport(decode)
   function edit(value: string, name = "") {
     setFilename(name)
     task.cancel()
     setSource(value)
-    setReading(false)
-    setFileError("")
+    setStatus(undefined)
   }
   function open(file: File) {
-    task.cancel()
-    setReading(false)
-    setFileError("")
     if (file.size > limit) {
-      setFileError(m.large)
+      task.cancel()
+      setStatus("large")
       return
     }
-    setReading(true)
+    setStatus("reading")
     void task.read(
       file,
       (text) => {
-        if (!text.trim() || text.includes("\0")) {
-          setReading(false)
-          setFileError(m.fileError)
-          return
-        }
         edit(text, file.name)
         setDelimiter(/\.tsv$/i.test(file.name) ? "\t" : "")
       },
-      () => {
-        setReading(false)
-        setFileError(m.fileError)
-      }
+      () => setStatus("fileError")
     )
   }
   const parsed = useMemo(() => read(source, delimiter), [source, delimiter])
@@ -89,7 +82,7 @@ export default function CsvDataProfiler({
     : header && data?.length === 1
       ? m.onlyHeader
       : ""
-  const clear = !!filename || !!source || !!fileError || reading
+  const clear = !!source || !!status
   const detected = Object.entries(separators).find(
     ([, v]) => v === parsed?.format?.delimiter
   )?.[0] as keyof typeof separators | undefined
@@ -111,7 +104,7 @@ export default function CsvDataProfiler({
               variant="ghost"
               size="sm"
               onClick={() => {
-                edit(clear ? "" : example)
+                edit(clear ? "" : example())
                 setHeader(true)
                 setDelimiter("")
               }}
@@ -121,7 +114,7 @@ export default function CsvDataProfiler({
             </Button>
           </div>
         </div>
-        {!source && !fileError && !reading && (
+        {!parsed && !status && (
           <p className="text-sm text-muted-foreground">{m.empty}</p>
         )}
         {filename ? (
@@ -142,17 +135,17 @@ export default function CsvDataProfiler({
             aria-describedby={error ? id + "error" : undefined}
           />
         )}
-        {reading && <p role="status">{m.reading}</p>}
-        {fileError && (
+        {status === "reading" && <p role="status">{m.reading}</p>}
+        {status && status !== "reading" && (
           <div className={actions}>
             <p role="alert" className="text-sm text-destructive">
-              {fileError}
+              {m[status]}
             </p>
             {source && (
               <Button
                 size="sm"
                 variant="outline"
-                onClick={() => setFileError("")}
+                onClick={() => setStatus(undefined)}
               >
                 {m.back}
               </Button>
@@ -197,7 +190,7 @@ export default function CsvDataProfiler({
           </label>
         </div>
       </div>
-      {data && !error && !fileError && !reading && (
+      {data && !error && !status && (
         <Results m={m} records={data} header={header} lang={lang} />
       )}
     </div>

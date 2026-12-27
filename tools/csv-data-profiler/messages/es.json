@@ -34,7 +34,7 @@
   "frequent": "Valores más frecuentes",
   "download": "Descargar resumen CSV",
   "empty": "Pega una tabla o abre un archivo UTF-8. Tus datos permanecen en este navegador.",
-  "hint": "Los recuentos excluyen las celdas vacías. Despliega una columna para ver hasta cinco valores y sus recuentos.",
+  "hint": "Despliega una columna para ver hasta cinco valores y sus recuentos.",
   "none": "No hay valores no vacíos.",
   "back": "Volver a los datos",
   "reading": "Leyendo archivo…"

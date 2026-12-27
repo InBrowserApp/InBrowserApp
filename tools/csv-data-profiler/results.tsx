@@ -7,8 +7,7 @@ import { profile, report } from "./core/profile"
 import type { Messages } from "./client"
 import { actions, panel } from "./style"
 
-const grid =
-  "grid grid-cols-3 items-start gap-2 md:grid-cols-[minmax(0,2fr)_repeat(3,minmax(0,1fr))]"
+const grid = "gap-2 md:grid-cols-[minmax(0,2fr)_repeat(3,minmax(0,1fr))]"
 const metrics = ["blanks", "distinct", "once"] as const
 
 export function Results({
@@ -73,7 +72,7 @@ export function Results({
       <div className="min-w-0 divide-y text-sm tabular-nums">
         <div
           aria-hidden="true"
-          className="hidden grid-cols-[minmax(0,2fr)_repeat(3,minmax(0,1fr))] gap-2 pb-2 text-muted-foreground md:grid"
+          className={grid + " hidden pb-2 text-muted-foreground md:grid"}
         >
           <span>{m.name}</span>
           {metrics.map((k) => (
@@ -87,7 +86,7 @@ export function Results({
               <summary
                 className={
                   grid +
-                  " cursor-pointer list-none rounded-sm py-3 hover:bg-muted/50 focus-visible:outline-2 [&::-webkit-details-marker]:hidden"
+                  " grid cursor-pointer list-none grid-cols-3 items-start rounded-sm py-3 hover:bg-muted/50 focus-visible:outline-2 [&::-webkit-details-marker]:hidden"
                 }
               >
                 <span className="col-span-3 flex min-w-0 items-center gap-2 font-medium md:col-span-1">

@@ -34,7 +34,7 @@
   "frequent": "En sık değerler",
   "download": "Özeti CSV indir",
   "empty": "Bir tablo yapıştırın veya UTF-8 dosyası açın. Verileriniz bu tarayıcıda kalır.",
-  "hint": "Sayılara boş hücreler dahil değildir. En fazla beş değeri ve sayılarını görmek için bir sütunu genişletin.",
+  "hint": "En fazla beş değeri ve sayılarını görmek için bir sütunu genişletin.",
   "none": "Boş olmayan değer yok.",
   "back": "Verilere dön",
   "reading": "Dosya okunuyor…"

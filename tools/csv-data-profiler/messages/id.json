@@ -34,7 +34,7 @@
   "frequent": "Nilai paling sering",
   "download": "Unduh CSV ringkasan",
   "empty": "Tempel tabel atau buka file UTF-8. Data tetap berada di browser ini.",
-  "hint": "Hitungan tidak mencakup sel kosong. Perluas kolom untuk melihat hingga lima nilai dan jumlahnya.",
+  "hint": "Perluas kolom untuk melihat hingga lima nilai dan jumlahnya.",
   "none": "Tidak ada nilai yang tidak kosong.",
   "back": "Kembali ke data",
   "reading": "Membaca file…"

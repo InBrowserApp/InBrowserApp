@@ -121,3 +121,26 @@ test("profiles data pasted before hydration", () => {
   render(ui, { container, hydrate: true })
   screen.getByText('"001"')
 })
+
+test("treats whitespace as data and skips only blank records", async () => {
+  const { container } = render(<Tool lang="en" messages={m} />)
+  for (const value of ["\n\n", "sep=,\n\n"]) {
+    fireEvent.change(screen.getByRole("textbox"), { target: { value } })
+    screen.getByText(m.empty)
+  }
+  for (const [name, value] of [
+    ["empty.tsv", "\t\n\t\n"],
+    ["spaces.csv", " \n  \n"],
+  ] as const) {
+    fireEvent.change(screen.getByRole("textbox"), { target: { value } })
+    const summary = screen.getAllByRole("group").map((x) => x.textContent)
+    fireEvent.change(container.querySelector("input[type=file]")!, {
+      target: { files: [new File([value], name)] },
+    })
+    await screen.findByText(name)
+    expect(screen.getAllByRole("group").map((x) => x.textContent)).toEqual(
+      summary
+    )
+    click(m.clear)
+  }
+})

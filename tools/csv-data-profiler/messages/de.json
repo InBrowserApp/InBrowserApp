@@ -34,7 +34,7 @@
   "frequent": "Häufigste Werte",
   "download": "Übersicht als CSV herunterladen",
   "empty": "Füge eine Tabelle ein oder öffne eine UTF-8-Datei. Deine Daten bleiben in diesem Browser.",
-  "hint": "Die Anzahl schließt leere Zellen aus. Klappe eine Spalte auf, um bis zu fünf Werte und ihre Häufigkeit zu sehen.",
+  "hint": "Klappe eine Spalte auf, um bis zu fünf Werte und ihre Häufigkeit zu sehen.",
   "none": "Keine nicht leeren Werte.",
   "back": "Zurück zu den Daten",
   "reading": "Datei wird gelesen…"

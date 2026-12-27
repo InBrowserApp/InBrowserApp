@@ -34,7 +34,7 @@
   "frequent": "Nilai paling kerap",
   "download": "Muat turun CSV ringkasan",
   "empty": "Tampal jadual atau buka fail UTF-8. Data anda kekal dalam pelayar ini.",
-  "hint": "Kiraan tidak termasuk sel kosong. Kembangkan lajur untuk melihat sehingga lima nilai dan bilangannya.",
+  "hint": "Kembangkan lajur untuk melihat sehingga lima nilai dan bilangannya.",
   "none": "Tiada nilai tidak kosong.",
   "back": "Kembali ke data",
   "reading": "Membaca fail…"

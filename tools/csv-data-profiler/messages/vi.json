@@ -34,7 +34,7 @@
   "frequent": "Giá trị phổ biến nhất",
   "download": "Tải CSV tóm tắt",
   "empty": "Dán bảng hoặc mở tệp UTF-8. Dữ liệu được giữ trong trình duyệt này.",
-  "hint": "Số đếm không gồm ô trống. Mở rộng cột để xem tối đa năm giá trị và số lần xuất hiện.",
+  "hint": "Mở rộng cột để xem tối đa năm giá trị và số lần xuất hiện.",
   "none": "Không có giá trị không trống.",
   "back": "Quay lại dữ liệu",
   "reading": "Đang đọc tệp…"
