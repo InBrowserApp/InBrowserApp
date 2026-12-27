@@ -1023,6 +1023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cctv-storage-calculator",
   },
   {
+    category: "science",
+    name: "מחשבון מרכז מסה",
+    slug: "center-of-mass-calculator",
+  },
+  {
     category: "network",
     name: "מנתח אישורי X.509 ומפתחות ציבוריים",
     slug: "certificate-public-key-parser",

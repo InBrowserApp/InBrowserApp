@@ -1,0 +1,17 @@
+{
+  "input": "Massa en coördinaten",
+  "hint": "Eén punt per regel. Voer de massa in, gevolgd door x en eventueel y en z. Scheid getallen met spaties of tabs. Gebruik consistente eenheden.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "center": "Massamiddelpunt",
+  "points": "Punten",
+  "total": "Totale massa",
+  "invalid": "Controleer regel {line}. Voer een massa en één tot drie coördinaten in, met op elke regel evenveel kolommen.",
+  "positive": "De massa op regel {line} moet groter zijn dan nul.",
+  "large": "Gebruik maximaal 1000 punten en 100000 tekens.",
+  "legend": "De cirkels geven de punten aan. Het kruis geeft het massamiddelpunt aan.",
+  "projection": "Bovenaanzicht van het xy-vlak",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

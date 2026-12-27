@@ -1,0 +1,17 @@
+{
+  "input": "Kütle ve koordinatlar",
+  "hint": "Her satıra bir nokta girin. Önce kütleyi, ardından x ve isteğe bağlı olarak y ve z değerlerini girin. Sayıları boşluk veya sekmeyle ayırın. Tutarlı birimler kullanın.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "center": "Kütle merkezi",
+  "points": "Noktalar",
+  "total": "Toplam kütle",
+  "invalid": "{line}. satırı kontrol edin. Bir kütle ve bir ila üç koordinat girin. Her satırdaki sütun sayısı aynı olmalıdır.",
+  "positive": "{line}. satırdaki kütle sıfırdan büyük olmalıdır.",
+  "large": "En fazla 1000 nokta ve 100000 karakter kullanın.",
+  "legend": "Daireler noktaları, çarpı işareti kütle merkezini gösterir.",
+  "projection": "xy düzleminin üstten görünümü",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

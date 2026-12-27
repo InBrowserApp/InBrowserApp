@@ -1,0 +1,17 @@
+{
+  "input": "Massa och koordinater",
+  "hint": "En punkt per rad. Ange massa och sedan x samt valfritt y och z. Skilj talen med mellanslag eller tabbar. Använd konsekventa enheter.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "center": "Masscentrum",
+  "points": "Punkter",
+  "total": "Total massa",
+  "invalid": "Kontrollera rad {line}. Ange en massa och en till tre koordinater med samma antal kolumner på varje rad.",
+  "positive": "Massan måste vara större än noll på rad {line}.",
+  "large": "Använd högst 1000 punkter och 100000 tecken.",
+  "legend": "Cirklar markerar punkterna. Korset markerar masscentrum.",
+  "projection": "Vy ovanifrån av xy-planet",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

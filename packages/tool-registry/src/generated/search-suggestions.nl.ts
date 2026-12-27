@@ -1023,6 +1023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cctv-storage-calculator",
   },
   {
+    category: "science",
+    name: "Massamiddelpunt berekenen",
+    slug: "center-of-mass-calculator",
+  },
+  {
     category: "network",
     name: "Parser voor X.509-certificaten en openbare sleutels",
     slug: "certificate-public-key-parser",

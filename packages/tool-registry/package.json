@@ -211,6 +211,7 @@
     "@tool/cbz-to-epub-converter": "workspace:*",
     "@tool/cbz-to-pdf-converter": "workspace:*",
     "@tool/cctv-storage-calculator": "workspace:*",
+    "@tool/center-of-mass-calculator": "workspace:*",
     "@tool/certificate-public-key-parser": "workspace:*",
     "@tool/chatgpt-to-markdown": "workspace:*",
     "@tool/chd-to-bin-cue-converter": "workspace:*",

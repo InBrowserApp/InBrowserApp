@@ -1,0 +1,17 @@
+{
+  "input": "Jisim dan koordinat",
+  "hint": "Satu titik setiap baris. Masukkan jisim, kemudian x dan jika perlu y dan z. Pisahkan nombor dengan ruang atau tab. Gunakan unit yang konsisten.",
+  "example": "Muat contoh",
+  "clear": "Kosongkan",
+  "center": "Pusat jisim",
+  "points": "Titik",
+  "total": "Jumlah jisim",
+  "invalid": "Semak baris {line}. Masukkan jisim dan satu hingga tiga koordinat dengan bilangan lajur yang sama pada setiap baris.",
+  "positive": "Jisim pada baris {line} mesti lebih besar daripada sifar.",
+  "large": "Gunakan sehingga 1000 titik dan 100000 aksara.",
+  "legend": "Bulatan menandakan titik. Tanda silang menandakan pusat jisim.",
+  "projection": "Pandangan atas satah xy",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

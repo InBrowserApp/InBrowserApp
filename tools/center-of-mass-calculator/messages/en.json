@@ -1,0 +1,17 @@
+{
+  "input": "Mass and coordinates",
+  "hint": "One point per line. Enter mass, then x, optionally y and z. Separate numbers with spaces or tabs. Use consistent units.",
+  "example": "Load example",
+  "clear": "Clear",
+  "center": "Center of mass",
+  "points": "Points",
+  "total": "Total mass",
+  "invalid": "Check line {line}. Enter a mass and one to three coordinates, with the same number of columns on every line.",
+  "positive": "Mass must be greater than zero on line {line}.",
+  "large": "Use up to 1000 points and 100000 characters.",
+  "legend": "Circles mark the points. The cross marks the center of mass.",
+  "projection": "Top view of the xy plane",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

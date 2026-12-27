@@ -1,0 +1,17 @@
+{
+  "input": "Massa e coordinate",
+  "hint": "Un punto per riga. Inserisci la massa, poi x e, facoltativamente, y e z. Separa i numeri con spazi o tabulazioni. Usa unità coerenti.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "center": "Centro di massa",
+  "points": "Punti",
+  "total": "Massa totale",
+  "invalid": "Controlla la riga {line}. Inserisci una massa e da una a tre coordinate, con lo stesso numero di colonne in ogni riga.",
+  "positive": "La massa deve essere maggiore di zero nella riga {line}.",
+  "large": "Usa al massimo 1000 punti e 100000 caratteri.",
+  "legend": "I cerchi indicano i punti. La croce indica il centro di massa.",
+  "projection": "Vista dall’alto del piano xy",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

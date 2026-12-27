@@ -1,0 +1,17 @@
+{
+  "input": "Masy i współrzędne",
+  "hint": "Jeden punkt w każdym wierszu. Wpisz masę, potem x i opcjonalnie y oraz z. Oddziel liczby spacjami lub tabulatorami. Używaj spójnych jednostek.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "center": "Środek masy",
+  "points": "Punkty",
+  "total": "Masa całkowita",
+  "invalid": "Sprawdź wiersz {line}. Wpisz masę i od jednej do trzech współrzędnych. Każdy wiersz musi mieć tyle samo kolumn.",
+  "positive": "Masa w wierszu {line} musi być większa od zera.",
+  "large": "Możesz użyć do 1000 punktów i 100000 znaków.",
+  "legend": "Okręgi oznaczają punkty, a krzyżyk środek masy.",
+  "projection": "Widok z góry na płaszczyznę xy",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

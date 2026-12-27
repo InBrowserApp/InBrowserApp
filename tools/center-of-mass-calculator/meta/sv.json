@@ -1,0 +1,4 @@
+{
+  "name": "Masscentrumsberäknare",
+  "description": "Beräkna masscentrum och total massa för ett system i 1D, 2D eller 3D. Klistra in massor och koordinater från ett kalkylblad och se balanspunkten i ett diagram."
+}

@@ -268,6 +268,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cbz-to-epub-converter": () => import("@tool/cbz-to-epub-converter/page"),
   "cbz-to-pdf-converter": () => import("@tool/cbz-to-pdf-converter/page"),
   "cctv-storage-calculator": () => import("@tool/cctv-storage-calculator/page"),
+  "center-of-mass-calculator": () =>
+    import("@tool/center-of-mass-calculator/page"),
   "certificate-public-key-parser": () =>
     import("@tool/certificate-public-key-parser/page"),
   "chatgpt-to-markdown": () => import("@tool/chatgpt-to-markdown/page"),

@@ -26683,6 +26683,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "center-of-mass-calculator",
+    category: "science",
+    secondaryCategories: ["math"],
+    icon: "axis-3d",
+    tags: [
+      "center of mass",
+      "centre of mass",
+      "center of gravity",
+      "balance point",
+      "point masses",
+      "mass distribution",
+      "1D 2D 3D",
+      "weighted coordinates",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مركز الكتلة",
+        description:
+          "احسب مركز الكتلة والكتلة الكلية لنظام في بعد واحد أو بعدين أو ثلاثة أبعاد. الصق الكتل والإحداثيات من جدول بيانات وشاهد نقطة الاتزان على رسم بياني.",
+      },
+      de: {
+        name: "Schwerpunktrechner",
+        description:
+          "Berechne Schwerpunkt und Gesamtmasse eines Systems in 1D, 2D oder 3D. Füge Massen und Koordinaten aus einer Tabelle ein und sieh den Gleichgewichtspunkt im Diagramm.",
+      },
+      en: {
+        name: "Center of Mass Calculator",
+        description:
+          "Find the center of mass and total mass of a system in 1D, 2D or 3D. Paste masses and coordinates from a spreadsheet and see the balance point on a plot.",
+      },
+      es: {
+        name: "Calculadora del centro de masas",
+        description:
+          "Calcula el centro de masas y la masa total de un sistema en 1D, 2D o 3D. Pega masas y coordenadas de una hoja de cálculo y consulta el punto de equilibrio en una gráfica.",
+      },
+      fr: {
+        name: "Calculateur de centre de masse",
+        description:
+          "Calculez le centre de masse et la masse totale d’un système en 1D, 2D ou 3D. Collez des masses et des coordonnées depuis un tableur et visualisez le point d’équilibre sur un graphique.",
+      },
+      he: {
+        name: "מחשבון מרכז מסה",
+        description:
+          "מצאו את מרכז המסה והמסה הכוללת של מערכת בממד אחד, שניים או שלושה. הדביקו מסות וקואורדינטות מגיליון נתונים וצפו בנקודת האיזון בתרשים.",
+      },
+      hi: {
+        name: "द्रव्यमान केंद्र कैलकुलेटर",
+        description:
+          "1D, 2D या 3D निकाय का द्रव्यमान केंद्र और कुल द्रव्यमान निकालें। स्प्रेडशीट से द्रव्यमान और निर्देशांक चिपकाकर ग्राफ पर संतुलन बिंदु देखें।",
+      },
+      id: {
+        name: "Kalkulator Pusat Massa",
+        description:
+          "Cari pusat massa dan massa total sistem 1D, 2D, atau 3D. Tempel massa dan koordinat dari spreadsheet untuk melihat titik keseimbangan pada grafik.",
+      },
+      it: {
+        name: "Calcolatore del centro di massa",
+        description:
+          "Calcola il centro di massa e la massa totale di un sistema in 1D, 2D o 3D. Incolla masse e coordinate da un foglio di calcolo e visualizza il punto di equilibrio su un grafico.",
+      },
+      ja: {
+        name: "質量中心計算機",
+        description:
+          "1次元、2次元、3次元の系の質量中心と総質量を求めます。表計算ソフトから質量と座標を貼り付け、平衡点をグラフで確認できます。",
+      },
+      ko: {
+        name: "질량 중심 계산기",
+        description:
+          "1차원, 2차원 또는 3차원 계의 질량 중심과 총질량을 구합니다. 스프레드시트에서 질량과 좌표를 붙여 넣고 그래프에서 균형점을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pusat Jisim",
+        description:
+          "Cari pusat jisim dan jumlah jisim sistem 1D, 2D atau 3D. Tampal jisim dan koordinat daripada hamparan untuk melihat titik keseimbangan pada graf.",
+      },
+      nl: {
+        name: "Massamiddelpunt berekenen",
+        description:
+          "Bereken het massamiddelpunt en de totale massa van een systeem in 1D, 2D of 3D. Plak massa’s en coördinaten uit een spreadsheet en bekijk het balanspunt in een grafiek.",
+      },
+      no: {
+        name: "Massesenterkalkulator",
+        description:
+          "Beregn massesenter og total masse for et system i 1D, 2D eller 3D. Lim inn masser og koordinater fra et regneark og se balansepunktet i et diagram.",
+      },
+      pl: {
+        name: "Kalkulator środka masy",
+        description:
+          "Oblicz środek masy i całkowitą masę układu w jednym, dwóch lub trzech wymiarach. Wklej masy i współrzędne z arkusza i zobacz punkt równowagi na wykresie.",
+      },
+      pt: {
+        name: "Calculadora do centro de massa",
+        description:
+          "Calcule o centro de massa e a massa total de um sistema em 1D, 2D ou 3D. Cole massas e coordenadas de uma planilha e veja o ponto de equilíbrio em um gráfico.",
+      },
+      ru: {
+        name: "Калькулятор центра масс",
+        description:
+          "Найдите центр масс и общую массу системы в одном, двух или трёх измерениях. Вставьте массы и координаты из таблицы и посмотрите точку равновесия на графике.",
+      },
+      sv: {
+        name: "Masscentrumsberäknare",
+        description:
+          "Beräkna masscentrum och total massa för ett system i 1D, 2D eller 3D. Klistra in massor och koordinater från ett kalkylblad och se balanspunkten i ett diagram.",
+      },
+      th: {
+        name: "เครื่องคำนวณจุดศูนย์กลางมวล",
+        description:
+          "หาจุดศูนย์กลางมวลและมวลรวมของระบบ 1 มิติ 2 มิติ หรือ 3 มิติ วางมวลและพิกัดจากสเปรดชีตเพื่อดูจุดสมดุลบนกราฟ",
+      },
+      tr: {
+        name: "Kütle Merkezi Hesaplayıcı",
+        description:
+          "Bir sistemin kütle merkezini ve toplam kütlesini bir, iki veya üç boyutta bulun. Kütleleri ve koordinatları bir tablodan yapıştırın ve denge noktasını grafikte görün.",
+      },
+      vi: {
+        name: "Máy tính khối tâm",
+        description:
+          "Tìm khối tâm và tổng khối lượng của hệ một, hai hoặc ba chiều. Dán khối lượng và tọa độ từ bảng tính để xem điểm cân bằng trên biểu đồ.",
+      },
+      "zh-CN": {
+        name: "质心计算器",
+        description:
+          "计算一维、二维或三维系统的质心和总质量。粘贴电子表格中的质量和坐标，在图中查看平衡点。",
+      },
+      "zh-TW": {
+        name: "質心計算機",
+        description:
+          "計算一維、二維或三維系統的質心和總質量。貼上試算表中的質量和座標，在圖中查看平衡點。",
+      },
+    },
+  },
+  {
     slug: "certificate-public-key-parser",
     category: "network",
     secondaryCategories: ["crypto"],

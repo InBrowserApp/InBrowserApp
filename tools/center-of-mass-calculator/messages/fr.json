@@ -1,0 +1,17 @@
+{
+  "input": "Masse et coordonnées",
+  "hint": "Un point par ligne. Saisissez la masse, puis x et éventuellement y et z. Séparez les nombres par des espaces ou des tabulations. Utilisez des unités cohérentes.",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "center": "Centre de masse",
+  "points": "Points",
+  "total": "Masse totale",
+  "invalid": "Vérifiez la ligne {line}. Saisissez une masse et une à trois coordonnées, avec le même nombre de colonnes sur chaque ligne.",
+  "positive": "La masse doit être supérieure à zéro à la ligne {line}.",
+  "large": "Utilisez au plus 1000 points et 100000 caractères.",
+  "legend": "Les cercles indiquent les points. La croix indique le centre de masse.",
+  "projection": "Vue de dessus du plan xy",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

@@ -1,0 +1,17 @@
+{
+  "input": "Masa y coordenadas",
+  "hint": "Un punto por línea. Introduce la masa y después x y, si quieres, y y z. Separa los números con espacios o tabulaciones. Usa unidades coherentes.",
+  "example": "Cargar ejemplo",
+  "clear": "Limpiar",
+  "center": "Centro de masas",
+  "points": "Puntos",
+  "total": "Masa total",
+  "invalid": "Revisa la línea {line}. Introduce una masa y entre una y tres coordenadas, con el mismo número de columnas en cada línea.",
+  "positive": "La masa debe ser mayor que cero en la línea {line}.",
+  "large": "Usa como máximo 1000 puntos y 100000 caracteres.",
+  "legend": "Los círculos marcan los puntos. La cruz marca el centro de masas.",
+  "projection": "Vista superior del plano xy",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

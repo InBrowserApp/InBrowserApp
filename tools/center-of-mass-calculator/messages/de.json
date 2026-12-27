@@ -1,0 +1,17 @@
+{
+  "input": "Masse und Koordinaten",
+  "hint": "Ein Punkt pro Zeile. Gib die Masse und dann x sowie optional y und z ein. Trenne Zahlen durch Leerzeichen oder Tabulatoren. Verwende einheitliche Einheiten.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "center": "Schwerpunkt",
+  "points": "Punkte",
+  "total": "Gesamtmasse",
+  "invalid": "Prüfe Zeile {line}. Gib eine Masse und eine bis drei Koordinaten ein. Jede Zeile muss gleich viele Spalten haben.",
+  "positive": "Die Masse in Zeile {line} muss größer als null sein.",
+  "large": "Verwende höchstens 1000 Punkte und 100000 Zeichen.",
+  "legend": "Kreise markieren die Punkte. Das Kreuz markiert den Schwerpunkt.",
+  "projection": "Draufsicht auf die xy-Ebene",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

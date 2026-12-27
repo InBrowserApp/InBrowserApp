@@ -1,0 +1,17 @@
+{
+  "input": "Masse og koordinater",
+  "hint": "Ett punkt per linje. Skriv inn masse, deretter x og eventuelt y og z. Skill tallene med mellomrom eller tabulatorer. Bruk konsekvente enheter.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "center": "Massesenter",
+  "points": "Punkter",
+  "total": "Total masse",
+  "invalid": "Kontroller linje {line}. Skriv inn en masse og én til tre koordinater, med samme antall kolonner på hver linje.",
+  "positive": "Massen må være større enn null på linje {line}.",
+  "large": "Bruk høyst 1000 punkter og 100000 tegn.",
+  "legend": "Sirklene markerer punktene. Krysset markerer massesenteret.",
+  "projection": "Sett ovenfra på xy-planet",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Schwerpunktrechner",
+  "description": "Berechne Schwerpunkt und Gesamtmasse eines Systems in 1D, 2D oder 3D. Füge Massen und Koordinaten aus einer Tabelle ein und sieh den Gleichgewichtspunkt im Diagramm."
+}

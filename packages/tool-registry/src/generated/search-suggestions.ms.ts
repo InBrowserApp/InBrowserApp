@@ -1023,6 +1023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cctv-storage-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Pusat Jisim",
+    slug: "center-of-mass-calculator",
+  },
+  {
     category: "network",
     name: "Penghurai Sijil X.509 & Kunci Awam",
     slug: "certificate-public-key-parser",
