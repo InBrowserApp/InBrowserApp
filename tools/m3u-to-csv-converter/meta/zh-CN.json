@@ -1,0 +1,4 @@
+{
+  "name": "M3U 转 CSV 转换器",
+  "description": "将 M3U 或 M3U8 播放列表导出为适用于 Excel 的 CSV。预览曲目和 IPTV 频道的标题、路径、网址、分组和时长，无需获取媒体。"
+}

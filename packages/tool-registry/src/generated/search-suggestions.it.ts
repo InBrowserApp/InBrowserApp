@@ -3953,6 +3953,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "m3u-path-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Convertitore M3U in CSV",
+    slug: "m3u-to-csv-converter",
+  },
+  {
     category: "network",
     name: "Ricerca di blocchi di indirizzi MAC",
     slug: "mac-address-block-lookup",

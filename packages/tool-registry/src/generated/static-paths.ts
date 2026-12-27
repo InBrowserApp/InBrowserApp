@@ -72682,6 +72682,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "m3u-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "m3u-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "mac-address-block-lookup",
     language: "ar",
   },
