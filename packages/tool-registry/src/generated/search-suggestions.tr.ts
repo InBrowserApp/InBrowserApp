@@ -6438,6 +6438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sprite-sheet-tool",
   },
   {
+    category: "science",
+    name: "Düz Dişli Hesaplayıcı",
+    slug: "spur-gear-calculator",
+  },
+  {
     category: "developer",
     name: "SQL Biçimlendirici ve Linter",
     slug: "sql-formatter-and-linter",

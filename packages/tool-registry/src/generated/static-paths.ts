@@ -118406,6 +118406,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "spur-gear-calculator",
+    language: "ar",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "de",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "en",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "es",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "fr",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "he",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "hi",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "id",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "it",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "ja",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "ko",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "ms",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "nl",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "no",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "pl",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "pt",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "ru",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "sv",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "th",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "tr",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "vi",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "spur-gear-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "sql-formatter-and-linter",
     language: "ar",
   },

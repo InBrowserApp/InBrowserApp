@@ -1294,6 +1294,7 @@
     "@tool/spreadsheet-data-export": "workspace:*",
     "@tool/sprinkler-run-time-calculator": "workspace:*",
     "@tool/sprite-sheet-tool": "workspace:*",
+    "@tool/spur-gear-calculator": "workspace:*",
     "@tool/sql-formatter-and-linter": "workspace:*",
     "@tool/sql-in-clause-generator": "workspace:*",
     "@tool/sqlite-to-sql": "workspace:*",

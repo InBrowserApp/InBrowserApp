@@ -6438,6 +6438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sprite-sheet-tool",
   },
   {
+    category: "science",
+    name: "Calculadora de engrenagens cilíndricas de dentes retos",
+    slug: "spur-gear-calculator",
+  },
+  {
     category: "developer",
     name: "Formatador e Linter de SQL",
     slug: "sql-formatter-and-linter",

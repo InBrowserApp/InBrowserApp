@@ -6438,6 +6438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sprite-sheet-tool",
   },
   {
+    category: "science",
+    name: "Calculateur d’engrenages droits",
+    slug: "spur-gear-calculator",
+  },
+  {
     category: "developer",
     name: "Formateur et linter SQL",
     slug: "sql-formatter-and-linter",

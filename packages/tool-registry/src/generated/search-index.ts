@@ -167861,6 +167861,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "spur-gear-calculator",
+    category: "science",
+    icon: "cog",
+    tags: [
+      "spur gear calculator",
+      "gear module",
+      "diametral pitch",
+      "pitch diameter",
+      "gear outside diameter",
+      "gear center distance",
+      "involute",
+      "gear teeth",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التروس المستقيمة",
+        description:
+          "احسب أقطار دائرة القسمة والرأس والجذر والمسافة بين المحورين للتروس المستقيمة القياسية. قدّر موديول الترس أو الخطوة القطرية من قطر الرأس المقاس.",
+      },
+      de: {
+        name: "Stirnrad-Rechner",
+        description:
+          "Berechne Teilkreis-, Kopfkreis- und Fußkreisdurchmesser sowie Achsabstand für Standard-Stirnräder. Schätze Modul oder Diametral Pitch aus dem gemessenen Kopfkreisdurchmesser.",
+      },
+      en: {
+        name: "Spur Gear Calculator",
+        description:
+          "Find pitch, outside and root diameters and shaft center distance for standard spur gears. Estimate gear module or diametral pitch from a measured outside diameter.",
+      },
+      es: {
+        name: "Calculadora de engranajes rectos",
+        description:
+          "Calcula los diámetros primitivo, exterior y de raíz y la distancia entre ejes de engranajes rectos estándar. Estima el módulo o el paso diametral a partir del diámetro exterior medido.",
+      },
+      fr: {
+        name: "Calculateur d’engrenages droits",
+        description:
+          "Calculez les diamètres primitif, extérieur et de pied ainsi que l’entraxe des engrenages droits standard. Estimez le module ou le pas diamétral à partir du diamètre extérieur mesuré.",
+      },
+      he: {
+        name: "מחשבון גלגלי שיניים ישרים",
+        description:
+          "חישוב קוטרי החלוקה, הראש והשורש והמרחק בין צירים בגלגלי שיניים ישרים תקניים. אפשר לאמוד מודול או פסיעה קוטרית מקוטר ראש שנמדד.",
+      },
+      hi: {
+        name: "स्पर गियर कैलकुलेटर",
+        description:
+          "मानक स्पर गियर के पिच, बाहरी और रूट व्यास तथा शाफ्ट केंद्र दूरी की गणना करें। मापे गए बाहरी व्यास से मॉड्यूल या डायमेट्रल पिच का अनुमान लगाएं।",
+      },
+      id: {
+        name: "Kalkulator Roda Gigi Lurus",
+        description:
+          "Hitung diameter jarak bagi, diameter luar dan akar serta jarak pusat poros roda gigi lurus standar. Perkirakan modul atau diametral pitch dari diameter luar terukur.",
+      },
+      it: {
+        name: "Calcolatore di ingranaggi cilindrici a denti diritti",
+        description:
+          "Calcola i diametri primitivo, esterno e di piede e l’interasse degli ingranaggi standard a denti diritti. Stima il modulo o il passo diametrale dal diametro esterno misurato.",
+      },
+      ja: {
+        name: "平歯車計算機",
+        description:
+          "標準的な平歯車のピッチ円直径、歯先円直径、歯底円直径、軸間距離を求めます。測定した歯先円直径からモジュールやダイヤメトラルピッチを推定します。",
+      },
+      ko: {
+        name: "평기어 계산기",
+        description:
+          "표준 평기어의 피치원, 이끝원, 이뿌리원 지름과 축 중심 거리를 구합니다. 측정한 이끝원 지름으로 모듈 또는 지름 피치를 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator Gear Taji",
+        description:
+          "Cari diameter pic, luar dan akar serta jarak pusat aci untuk gear taji standard. Anggarkan modul atau pic diametral daripada diameter luar yang diukur.",
+      },
+      nl: {
+        name: "Rechte tandwielcalculator",
+        description:
+          "Bereken steek-, buiten- en voetdiameter en de hartafstand van standaard rechte tandwielen. Schat de module of diametral pitch uit een gemeten buitendiameter.",
+      },
+      no: {
+        name: "Tannhjulkalkulator for rette tenner",
+        description:
+          "Beregn delings-, ytter- og fotdiameter samt akselavstand for standard tannhjul med rette tenner. Anslå modul eller diametral pitch fra målt ytterdiameter.",
+      },
+      pl: {
+        name: "Kalkulator kół zębatych prostych",
+        description:
+          "Oblicz średnice podziałowe, wierzchołków i stóp oraz odległość osi standardowych kół zębatych prostych. Oszacuj moduł lub podziałkę średnicową na podstawie zmierzonej średnicy wierzchołków.",
+      },
+      pt: {
+        name: "Calculadora de engrenagens cilíndricas de dentes retos",
+        description:
+          "Calcule os diâmetros primitivo, externo e de raiz e a distância entre eixos de engrenagens retas padrão. Estime o módulo ou passo diametral a partir do diâmetro externo medido.",
+      },
+      ru: {
+        name: "Калькулятор прямозубых колёс",
+        description:
+          "Рассчитайте делительный диаметр, диаметры вершин и впадин и межосевое расстояние стандартных прямозубых колёс. Оцените модуль или питч по измеренному диаметру вершин.",
+      },
+      sv: {
+        name: "Kugghjulskalkylator för raka kuggar",
+        description:
+          "Beräkna delnings-, ytter- och fotdiameter samt axelavstånd för standardkugghjul med raka kuggar. Uppskatta modul eller diametral pitch från uppmätt ytterdiameter.",
+      },
+      th: {
+        name: "เครื่องคำนวณเฟืองตรง",
+        description:
+          "คำนวณเส้นผ่านศูนย์กลางวงกลมพิตช์ วงยอดฟัน วงโคนฟัน และระยะห่างศูนย์กลางเพลาของเฟืองตรงมาตรฐาน ประมาณโมดูลหรือไดอะเมทรัลพิตช์จากเส้นผ่านศูนย์กลางวงยอดฟันที่วัดได้",
+      },
+      tr: {
+        name: "Düz Dişli Hesaplayıcı",
+        description:
+          "Standart düz dişlilerin bölüm, baş ve dip çaplarını ve mil merkezleri arasındaki mesafeyi hesaplayın. Ölçülen baş çapından modülü veya diametral adımı tahmin edin.",
+      },
+      vi: {
+        name: "Máy tính bánh răng trụ răng thẳng",
+        description:
+          "Tính đường kính vòng chia, vòng đỉnh, vòng chân và khoảng cách tâm trục của bánh răng thẳng tiêu chuẩn. Ước tính mô đun hoặc bước kính từ đường kính vòng đỉnh đo được.",
+      },
+      "zh-CN": {
+        name: "直齿轮计算器",
+        description:
+          "计算标准直齿轮的分度圆直径、齿顶圆直径、齿根圆直径和轴中心距。根据测量的齿顶圆直径估算模数或径节。",
+      },
+      "zh-TW": {
+        name: "直齒輪計算機",
+        description:
+          "計算標準直齒輪的節圓直徑、齒頂圓直徑、齒根圓直徑及軸中心距。依測得的齒頂圓直徑估算模數或徑節。",
+      },
+    },
+  },
+  {
     slug: "sql-formatter-and-linter",
     category: "developer",
     icon: "braces",

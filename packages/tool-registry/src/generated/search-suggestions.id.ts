@@ -6438,6 +6438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sprite-sheet-tool",
   },
   {
+    category: "science",
+    name: "Kalkulator Roda Gigi Lurus",
+    slug: "spur-gear-calculator",
+  },
+  {
     category: "developer",
     name: "Pemformat & Pemeriksa SQL",
     slug: "sql-formatter-and-linter",
