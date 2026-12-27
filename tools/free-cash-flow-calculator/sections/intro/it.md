@@ -7,6 +7,6 @@ Per esempio, un’impresa riporta 150 milioni di flusso operativo e spende 30 mi
 ## Cosa indicano margine e rendimento del FCF?
 
 - Il **margine FCF** divide il flusso di cassa libero per i ricavi. Nell’esempio, 120 ÷ 800 = **15%**. Ogni 100 di vendite hanno generato 15 di liquidità dopo le spese in conto capitale.
-- Il **rendimento FCF** divide il flusso di cassa libero per il valore di mercato del capitale proprio. Con una capitalizzazione di 2.400 milioni, 120 ÷ 2.400 = **5%**. Usa un anno intero o gli ultimi 12 mesi di flussi per un rendimento annuo. Il calcolatore usa il periodo inserito senza annualizzarlo.
+- Il **rendimento FCF** divide il flusso di cassa libero per il valore di mercato del capitale proprio. Con una capitalizzazione di 2400 milioni, 120 ÷ 2400 = **5%**. Usa un anno intero o gli ultimi 12 mesi di flussi per un rendimento annuo. Il calcolatore usa il periodo inserito senza annualizzarlo.
 
 Un risultato negativo indica che l’attività operativa non ha coperto le spese in conto capitale. Un grande investimento può causarlo anche in un anno redditizio. Controlla come l’impresa definisce il FCF prima di confrontarla con altre. Possono restare da pagare debiti e altri impegni. Per i dividendi effettivi rispetto al prezzo dell’azione, consulta il [rendimento da dividendi](../dividend-yield-calculator/). Per confrontare il prezzo con l’utile contabile, consulta il [rapporto P/E](../pe-ratio-calculator/).

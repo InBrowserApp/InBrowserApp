@@ -7,6 +7,6 @@ For example, a company reports 150 million in operating cash flow and spends 30 
 ## What do FCF margin and yield tell you?
 
 - **FCF margin** divides free cash flow by revenue. In the example, 120 ÷ 800 = **15%**. Every 100 in sales generated 15 in cash after capital spending.
-- **FCF yield** divides free cash flow by the market value of the company's equity. At a market capitalization of 2,400 million, 120 ÷ 2,400 = **5%**. Use a full year or the latest 12 months of cash flow for an annual yield. The calculator uses the period you enter without annualizing it.
+- **FCF yield** divides free cash flow by the market value of the company's equity. At a market capitalization of 2400 million, 120 ÷ 2400 = **5%**. Use a full year or the latest 12 months of cash flow for an annual yield. The calculator uses the period you enter without annualizing it.
 
 A negative result means operations did not cover capital spending. A major investment can cause this even in a profitable year. Check how the company defines FCF before comparing it with peers. Debt repayments and other commitments may still be due. For actual dividends relative to share price, see [dividend yield](../dividend-yield-calculator/). To compare price with accounting earnings, see the [P/E ratio](../pe-ratio-calculator/).

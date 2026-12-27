@@ -7,6 +7,6 @@ Een bedrijf rapporteert bijvoorbeeld 150 miljoen operationele kasstroom en beste
 ## Wat betekenen FCF-marge en -rendement?
 
 - **FCF-marge** is de vrije kasstroom gedeeld door de omzet. In het voorbeeld is 120 ÷ 800 = **15%**. Van elke 100 euro omzet bleef na investeringen 15 euro over.
-- **FCF-rendement** is de vrije kasstroom gedeeld door de marktwaarde van het eigen vermogen. Bij een beurswaarde van 2.400 miljoen is 120 ÷ 2.400 = **5%**. Gebruik een volledig jaar of de laatste 12 maanden kasstroom voor een jaarrendement. De calculator gebruikt de ingevulde periode zonder deze op jaarbasis om te rekenen.
+- **FCF-rendement** is de vrije kasstroom gedeeld door de marktwaarde van het eigen vermogen. Bij een beurswaarde van 2400 miljoen is 120 ÷ 2400 = **5%**. Gebruik een volledig jaar of de laatste 12 maanden kasstroom voor een jaarrendement. De calculator gebruikt de ingevulde periode zonder deze op jaarbasis om te rekenen.
 
 Een negatief resultaat betekent dat operationele kasstroom de investeringen niet dekte. Een grote investering kan dit ook in een winstgevend jaar veroorzaken. Controleer de FCF-definitie van het bedrijf vóór vergelijking met sectorgenoten. Aflossingen en andere verplichtingen kunnen nog verschuldigd zijn. Zie [dividendrendement](../dividend-yield-calculator/) voor werkelijke uitkeringen ten opzichte van de koers. Zie de [K/W-verhouding](../pe-ratio-calculator/) voor koers ten opzichte van boekhoudkundige winst.

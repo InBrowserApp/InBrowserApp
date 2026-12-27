@@ -7,6 +7,6 @@ Por ejemplo, una empresa presenta 150 millones de flujo operativo y gasta 30 mil
 ## ¿Qué indican el margen y la rentabilidad del FCF?
 
 - El **margen de FCF** divide el flujo de caja libre entre los ingresos. En el ejemplo, 120 ÷ 800 = **15 %**. Cada 100 de ventas generaron 15 de efectivo después de la inversión en capital.
-- La **rentabilidad del FCF** divide el flujo de caja libre entre el valor de mercado del patrimonio de la empresa. Con una capitalización de 2.400 millones, 120 ÷ 2.400 = **5 %**. Usa un año completo o los últimos 12 meses de flujo para una rentabilidad anual. La calculadora usa el periodo introducido sin anualizarlo.
+- La **rentabilidad del FCF** divide el flujo de caja libre entre el valor de mercado del patrimonio de la empresa. Con una capitalización de 2400 millones, 120 ÷ 2400 = **5 %**. Usa un año completo o los últimos 12 meses de flujo para una rentabilidad anual. La calculadora usa el periodo introducido sin anualizarlo.
 
 Un resultado negativo significa que las operaciones no cubrieron la inversión en capital. Una inversión importante puede causarlo incluso en un año rentable. Comprueba cómo define la empresa el FCF antes de compararla con otras. Aún pueden vencer pagos de deuda y otros compromisos. Para dividendos reales respecto al precio de la acción, consulta la [rentabilidad por dividendo](../dividend-yield-calculator/). Para comparar el precio con el beneficio contable, consulta el [PER](../pe-ratio-calculator/).

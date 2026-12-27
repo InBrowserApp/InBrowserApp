@@ -50,10 +50,9 @@ export function calculate(input: typeof blank, lang: string) {
     market = read("market")
   if (!operating || !capex) return { errors }
   const fcf = operating.minus(capex)
-  const format = (n: Decimal) =>
-    new Intl.NumberFormat(lang, { maximumFractionDigits: 15 }).format(
-      n.toFixed() as `${number}`
-    )
+  const amounts = new Intl.NumberFormat(lang, { maximumFractionDigits: 15 })
+  const format = (n: Decimal) => amounts.format(n.toFixed() as `${number}`)
+  const total = format(fcf)
   function ratio(base: Decimal | undefined) {
     if (!base) return
     const value = fcf.div(base)
@@ -69,8 +68,8 @@ export function calculate(input: typeof blank, lang: string) {
   return {
     errors,
     result: {
-      total: format(fcf),
-      equation: format(operating) + " − " + format(capex) + " = " + format(fcf),
+      total,
+      equation: format(operating) + " − " + format(capex) + " = " + total,
       margin: ratio(revenue),
       yield: ratio(market),
     },

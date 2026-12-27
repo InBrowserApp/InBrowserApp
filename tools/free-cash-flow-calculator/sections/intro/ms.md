@@ -7,6 +7,6 @@ Contohnya, syarikat melaporkan aliran tunai pengoperasian 150 juta dan membelanj
 ## Apakah makna margin dan hasil FCF?
 
 - **Margin FCF** membahagikan aliran tunai bebas dengan hasil. Dalam contoh, 120 ÷ 800 = **15%**. Setiap 100 jualan menjana 15 tunai selepas perbelanjaan modal.
-- **Hasil FCF** membahagikan aliran tunai bebas dengan nilai pasaran ekuiti syarikat. Pada permodalan pasaran 2,400 juta, 120 ÷ 2,400 = **5%**. Gunakan aliran tunai setahun penuh atau 12 bulan terkini untuk hasil tahunan. Kalkulator menggunakan tempoh yang dimasukkan tanpa menjadikannya tahunan.
+- **Hasil FCF** membahagikan aliran tunai bebas dengan nilai pasaran ekuiti syarikat. Pada permodalan pasaran 2400 juta, 120 ÷ 2400 = **5%**. Gunakan aliran tunai setahun penuh atau 12 bulan terkini untuk hasil tahunan. Kalkulator menggunakan tempoh yang dimasukkan tanpa menjadikannya tahunan.
 
 Hasil negatif bermaksud operasi tidak menampung perbelanjaan modal. Pelaburan besar boleh menyebabkan ini walaupun pada tahun yang menguntungkan. Semak cara syarikat mentakrifkan FCF sebelum membandingkannya dengan syarikat setara. Bayaran balik hutang dan komitmen lain mungkin masih perlu dibayar. Untuk dividen sebenar berbanding harga saham, lihat [hasil dividen](../dividend-yield-calculator/). Untuk membandingkan harga dengan pendapatan perakaunan, lihat [nisbah P/E](../pe-ratio-calculator/).

@@ -11,6 +11,7 @@ export type Messages = typeof english
 const panel = "grid min-w-0 gap-4 rounded-xl border p-4 sm:p-5"
 const action = "h-auto min-h-10 max-w-full whitespace-normal"
 const bar = "flex flex-wrap items-center justify-between gap-2"
+const ratios = ["margin", "yield"] as const
 export default function FreeCashFlowCalculator({
   lang,
   messages: m,
@@ -30,12 +31,14 @@ export default function FreeCashFlowCalculator({
     result && !Object.keys(errors).length
       ? [
           m.results + " · " + isolate(result.equation),
-          ...(result.margin ? [m.margin + " · " + isolate(result.margin)] : []),
-          ...(result.yield ? [m.yield + " · " + isolate(result.yield)] : []),
+          ...ratios.flatMap((k) =>
+            result[k] ? [m[k] + " · " + isolate(result[k])] : []
+          ),
         ].join("\n")
       : ""
   function field(key: Field) {
     const error = errors[key]
+    const required = key === "operating" || key === "capex"
     return (
       <div key={key} className="grid min-w-0 gap-1.5">
         <Label htmlFor={id + key} className="self-end leading-snug">
@@ -43,11 +46,9 @@ export default function FreeCashFlowCalculator({
         </Label>
         <Input
           id={id + key}
-          required={key === "operating" || key === "capex"}
+          required={required}
           dir="ltr"
-          inputMode={
-            key === "operating" || key === "capex" ? "text" : "decimal"
-          }
+          inputMode={required ? "text" : "decimal"}
           autoComplete="off"
           className="h-11 tabular-nums md:text-base"
           value={input[key]}
@@ -59,9 +60,9 @@ export default function FreeCashFlowCalculator({
           }
           aria-invalid={!!error}
           aria-describedby={
-            error
-              ? id + key + "error"
-              : id + (key === "capex" ? "spending" : "hint")
+            id +
+            (key === "capex" ? "spending" : "hint") +
+            (error ? " " + id + key + "error" : "")
           }
         />
         {key === "capex" && (
@@ -128,7 +129,7 @@ export default function FreeCashFlowCalculator({
               {result.equation}
             </bdi>
           )}
-          {(["margin", "yield"] as const).map((k) => (
+          {ratios.map((k) => (
             <div key={k} className={bar + " border-t pt-3"}>
               <span className="text-sm font-medium">{m[k]}</span>
               <bdi className="text-lg font-medium" dir="ltr">
