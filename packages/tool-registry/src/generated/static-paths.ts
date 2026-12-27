@@ -34502,6 +34502,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dots-calculator",
+    language: "ar",
+  },
+  {
+    slug: "dots-calculator",
+    language: "de",
+  },
+  {
+    slug: "dots-calculator",
+    language: "en",
+  },
+  {
+    slug: "dots-calculator",
+    language: "es",
+  },
+  {
+    slug: "dots-calculator",
+    language: "fr",
+  },
+  {
+    slug: "dots-calculator",
+    language: "he",
+  },
+  {
+    slug: "dots-calculator",
+    language: "hi",
+  },
+  {
+    slug: "dots-calculator",
+    language: "id",
+  },
+  {
+    slug: "dots-calculator",
+    language: "it",
+  },
+  {
+    slug: "dots-calculator",
+    language: "ja",
+  },
+  {
+    slug: "dots-calculator",
+    language: "ko",
+  },
+  {
+    slug: "dots-calculator",
+    language: "ms",
+  },
+  {
+    slug: "dots-calculator",
+    language: "nl",
+  },
+  {
+    slug: "dots-calculator",
+    language: "no",
+  },
+  {
+    slug: "dots-calculator",
+    language: "pl",
+  },
+  {
+    slug: "dots-calculator",
+    language: "pt",
+  },
+  {
+    slug: "dots-calculator",
+    language: "ru",
+  },
+  {
+    slug: "dots-calculator",
+    language: "sv",
+  },
+  {
+    slug: "dots-calculator",
+    language: "th",
+  },
+  {
+    slug: "dots-calculator",
+    language: "tr",
+  },
+  {
+    slug: "dots-calculator",
+    language: "vi",
+  },
+  {
+    slug: "dots-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "dots-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "download-time-calculator",
     language: "ar",
   },
