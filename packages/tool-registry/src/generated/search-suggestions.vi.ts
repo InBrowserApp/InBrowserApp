@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "science",
+    name: "Công cụ tính 4–20 mA",
+    slug: "4-20ma-calculator",
+  },
+  {
     category: "finance",
     name: "Công cụ tính khoản đối ứng 401(k)",
     slug: "401k-match-calculator",

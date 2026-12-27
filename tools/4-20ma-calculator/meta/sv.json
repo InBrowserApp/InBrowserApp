@@ -1,0 +1,4 @@
+{
+  "name": "4–20 mA-kalkylator",
+  "description": "Omvandla slingström, processvärde och procent av mätspannet för en linjär transmitter. Ange värden vid 4 och 20 mA och kopiera en kalibreringstabell med fem punkter."
+}

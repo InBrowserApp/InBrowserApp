@@ -922,6 +922,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "4-20ma-calculator",
+    language: "ar",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "de",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "en",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "es",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "fr",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "he",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "hi",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "id",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "it",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "ja",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "ko",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "ms",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "nl",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "no",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "pl",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "pt",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "ru",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "sv",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "th",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "tr",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "vi",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "4-20ma-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "401k-match-calculator",
     language: "ar",
   },

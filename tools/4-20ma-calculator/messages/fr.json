@@ -1,0 +1,18 @@
+{
+  "start": "Valeur à 4 mA",
+  "end": "Valeur à 20 mA",
+  "unit": "Unité (facultatif)",
+  "source": "Grandeur connue",
+  "current": "Courant de boucle",
+  "value": "Valeur de procédé",
+  "percent": "Pourcentage d’échelle",
+  "table": "Cinq points d’étalonnage",
+  "empty": "Renseignez la plage et la mesure pour voir la conversion.",
+  "number": "Saisissez un nombre valide.",
+  "equal": "Les deux bornes doivent être différentes.",
+  "outside": "Hors de la plage 4–20 mA. Il s’agit d’une extrapolation linéaire. Vérifiez les limites et réglages de défaut du transmetteur.",
+  "reset": "Réinitialiser",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

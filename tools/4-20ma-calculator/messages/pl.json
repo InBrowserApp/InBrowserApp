@@ -1,0 +1,18 @@
+{
+  "start": "Wartość przy 4 mA",
+  "end": "Wartość przy 20 mA",
+  "unit": "Jednostka (opcjonalnie)",
+  "source": "Znana wielkość",
+  "current": "Prąd pętli",
+  "value": "Wartość procesowa",
+  "percent": "Procent zakresu",
+  "table": "Pięć punktów kalibracyjnych",
+  "empty": "Uzupełnij zakres i odczyt, aby zobaczyć wynik.",
+  "number": "Wpisz poprawną liczbę.",
+  "equal": "Wartości końcowe muszą się różnić.",
+  "outside": "Poza zakresem 4–20 mA. To ekstrapolacja liniowa. Sprawdź ograniczenia przetwornika i ustawienia awarii.",
+  "reset": "Resetuj",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

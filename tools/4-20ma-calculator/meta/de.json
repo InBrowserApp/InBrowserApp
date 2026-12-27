@@ -1,0 +1,4 @@
+{
+  "name": "4–20-mA-Rechner",
+  "description": "Wandle Schleifenstrom, Prozesswert und Prozent der Messspanne für einen linearen Messumformer um. Gib die Werte bei 4 und 20 mA ein und kopiere eine Fünfpunkt-Kalibriertabelle."
+}

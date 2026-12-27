@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore 4–20 mA",
+  "description": "Converti corrente di loop, valore di processo e percentuale di span per un trasmettitore lineare. Inserisci i valori a 4 e 20 mA e copia una tabella di calibrazione a cinque punti."
+}

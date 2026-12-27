@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de 4–20 mA",
+  "description": "Convierte corriente de lazo, valor de proceso y porcentaje de escala para un transmisor lineal. Introduce los extremos a 4 y 20 mA y copia una tabla de calibración de cinco puntos."
+}

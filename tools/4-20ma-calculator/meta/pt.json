@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora 4–20 mA",
+  "description": "Converta corrente de malha, valor de processo e porcentagem da faixa para um transmissor linear. Informe os valores em 4 e 20 mA e copie uma tabela de calibração de cinco pontos."
+}

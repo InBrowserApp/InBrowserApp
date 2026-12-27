@@ -1,0 +1,18 @@
+{
+  "start": "Nilai pada 4 mA",
+  "end": "Nilai pada 20 mA",
+  "unit": "Satuan (opsional)",
+  "source": "Besaran yang diketahui",
+  "current": "Arus loop",
+  "value": "Nilai proses",
+  "percent": "Persentase rentang",
+  "table": "Lima titik kalibrasi",
+  "empty": "Lengkapi rentang dan pembacaan untuk melihat konversi.",
+  "number": "Masukkan angka yang valid.",
+  "equal": "Kedua nilai batas harus berbeda.",
+  "outside": "Di luar rentang 4–20 mA. Ini adalah ekstrapolasi linear. Periksa batas pemancar dan pengaturan gangguan.",
+  "reset": "Atur ulang",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

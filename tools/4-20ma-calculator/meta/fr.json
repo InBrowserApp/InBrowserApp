@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur 4–20 mA",
+  "description": "Convertissez courant de boucle, valeur de procédé et pourcentage d’échelle pour un transmetteur linéaire. Saisissez les valeurs à 4 et 20 mA et copiez une table d’étalonnage à cinq points."
+}

@@ -1,0 +1,18 @@
+{
+  "start": "Valor em 4 mA",
+  "end": "Valor em 20 mA",
+  "unit": "Unidade (opcional)",
+  "source": "Grandeza conhecida",
+  "current": "Corrente de malha",
+  "value": "Valor de processo",
+  "percent": "Porcentagem da faixa",
+  "table": "Cinco pontos de calibração",
+  "empty": "Preencha a faixa e a leitura para ver a conversão.",
+  "number": "Informe um número válido.",
+  "equal": "Os dois extremos devem ser diferentes.",
+  "outside": "Fora da faixa de 4–20 mA. Esta é uma extrapolação linear. Confira os limites e ajustes de falha do transmissor.",
+  "reset": "Redefinir",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

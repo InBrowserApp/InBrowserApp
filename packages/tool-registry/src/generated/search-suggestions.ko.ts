@@ -53,6 +53,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "3mf-viewer",
   },
   {
+    category: "science",
+    name: "4–20 mA 계산기",
+    slug: "4-20ma-calculator",
+  },
+  {
     category: "finance",
     name: "401(k) 고용주 매칭 계산기",
     slug: "401k-match-calculator",

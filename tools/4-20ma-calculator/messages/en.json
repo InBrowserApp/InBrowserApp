@@ -1,0 +1,18 @@
+{
+  "start": "Value at 4 mA",
+  "end": "Value at 20 mA",
+  "unit": "Unit (optional)",
+  "source": "Known quantity",
+  "current": "Loop current",
+  "value": "Process value",
+  "percent": "Percent of span",
+  "table": "Five calibration points",
+  "empty": "Complete the range and reading to see the conversion.",
+  "number": "Enter a valid number.",
+  "equal": "The two endpoints must be different.",
+  "outside": "Outside the 4–20 mA range. This is a linear extrapolation. Check the transmitter limits and fault settings.",
+  "reset": "Reset",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

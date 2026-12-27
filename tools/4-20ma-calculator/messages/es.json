@@ -1,0 +1,18 @@
+{
+  "start": "Valor a 4 mA",
+  "end": "Valor a 20 mA",
+  "unit": "Unidad (opcional)",
+  "source": "Magnitud conocida",
+  "current": "Corriente de lazo",
+  "value": "Valor de proceso",
+  "percent": "Porcentaje de escala",
+  "table": "Cinco puntos de calibración",
+  "empty": "Completa el rango y la lectura para ver la conversión.",
+  "number": "Introduce un número válido.",
+  "equal": "Los dos extremos deben ser distintos.",
+  "outside": "Fuera del rango de 4–20 mA. Es una extrapolación lineal. Comprueba los límites y ajustes de fallo del transmisor.",
+  "reset": "Restablecer",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

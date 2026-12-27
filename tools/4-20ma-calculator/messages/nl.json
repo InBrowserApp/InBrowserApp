@@ -1,0 +1,18 @@
+{
+  "start": "Waarde bij 4 mA",
+  "end": "Waarde bij 20 mA",
+  "unit": "Eenheid (optioneel)",
+  "source": "Bekende grootheid",
+  "current": "Lusstroom",
+  "value": "Proceswaarde",
+  "percent": "Percentage van de span",
+  "table": "Vijf kalibratiepunten",
+  "empty": "Vul bereik en meting in voor de omrekening.",
+  "number": "Vul een geldig getal in.",
+  "equal": "De twee eindpunten moeten verschillen.",
+  "outside": "Buiten het bereik van 4–20 mA. Dit is lineaire extrapolatie. Controleer transmitterlimieten en foutinstellingen.",
+  "reset": "Resetten",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}
