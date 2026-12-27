@@ -1,0 +1,4 @@
+{
+  "name": "Cohen’s d 计算器",
+  "description": "根据两个独立组的均值、标准差和样本量计算 Cohen’s d 和 Hedges’ g，并查看合并标准差及效应方向。"
+}

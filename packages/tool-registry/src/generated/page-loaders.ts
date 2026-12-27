@@ -350,6 +350,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/coffee-extraction-yield-calculator/page"),
   "coffee-to-water-ratio-calculator": () =>
     import("@tool/coffee-to-water-ratio-calculator/page"),
+  "cohens-d-calculator": () => import("@tool/cohens-d-calculator/page"),
   "color-blindness-simulator": () =>
     import("@tool/color-blindness-simulator/page"),
   "color-contrast-checker": () => import("@tool/color-contrast-checker/page"),

@@ -34874,6 +34874,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "cohens-d-calculator",
+    category: "math",
+    icon: "chart-bar",
+    tags: [
+      "Cohen's d",
+      "Hedges' g",
+      "effect size",
+      "standardized mean difference",
+      "pooled standard deviation",
+      "independent groups",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة d لكوهين",
+        description:
+          "احسب d لكوهين وg لهيدجز من متوسطات مجموعتين مستقلتين وانحرافاتهما المعيارية وأحجام عينتيهما. اعرض الانحراف المعياري المجمّع واتجاه الأثر.",
+      },
+      de: {
+        name: "Cohens d Rechner",
+        description:
+          "Berechnen Sie Cohens d und Hedges’ g aus Mittelwerten, Standardabweichungen und Stichprobengrößen zweier unabhängiger Gruppen. Sehen Sie die gepoolte Standardabweichung und die Effektrichtung.",
+      },
+      en: {
+        name: "Cohen’s d Calculator",
+        description:
+          "Calculate Cohen’s d and Hedges’ g from two independent groups’ means, standard deviations and sample sizes. See the pooled SD and the direction of the effect.",
+      },
+      es: {
+        name: "Calculadora de la d de Cohen",
+        description:
+          "Calcula la d de Cohen y la g de Hedges a partir de las medias, desviaciones estándar y tamaños de muestra de dos grupos independientes. Consulta la desviación estándar combinada y la dirección del efecto.",
+      },
+      fr: {
+        name: "Calculateur du d de Cohen",
+        description:
+          "Calculez le d de Cohen et le g de Hedges à partir des moyennes, écarts-types et tailles de deux échantillons indépendants. Consultez l’écart-type combiné et le sens de l’effet.",
+      },
+      he: {
+        name: "מחשבון d של כהן",
+        description:
+          "חישוב d של כהן ו־g של הדג׳ס לפי ממוצעים, סטיות תקן וגודלי מדגם של שתי קבוצות בלתי תלויות. הצגת סטיית התקן המשוקללת וכיוון האפקט.",
+      },
+      hi: {
+        name: "कोहेन के d का कैलकुलेटर",
+        description:
+          "दो स्वतंत्र समूहों के माध्य, मानक विचलन और नमूना आकार से कोहेन का d और हेजेस का g निकालें। संयुक्त मानक विचलन और प्रभाव की दिशा देखें।",
+      },
+      id: {
+        name: "Kalkulator Cohen’s d",
+        description:
+          "Hitung Cohen’s d dan Hedges’ g dari rata-rata, simpangan baku, dan ukuran sampel dua kelompok independen. Lihat simpangan baku gabungan dan arah efek.",
+      },
+      it: {
+        name: "Calcolatore del d di Cohen",
+        description:
+          "Calcola il d di Cohen e il g di Hedges dalle medie, deviazioni standard e numerosità di due gruppi indipendenti. Visualizza la deviazione standard combinata e la direzione dell’effetto.",
+      },
+      ja: {
+        name: "Cohen’s d 計算機",
+        description:
+          "独立した2群の平均値、標準偏差、標本サイズから Cohen’s d と Hedges’ g を計算し、プールした標準偏差と効果の方向を確認します。",
+      },
+      ko: {
+        name: "Cohen’s d 계산기",
+        description:
+          "독립된 두 집단의 평균, 표준편차와 표본 크기로 Cohen’s d와 Hedges’ g를 계산하고 합동 표준편차와 효과의 방향을 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Cohen’s d",
+        description:
+          "Kira Cohen’s d dan Hedges’ g daripada min, sisihan piawai dan saiz sampel dua kumpulan bebas. Lihat sisihan piawai terkumpul dan arah kesan.",
+      },
+      nl: {
+        name: "Cohens d-calculator",
+        description:
+          "Bereken Cohens d en Hedges’ g op basis van gemiddelden, standaardafwijkings en steekproefgroottes van twee onafhankelijke groepen. Bekijk de gepoolde standaardafwijking en de richting van het effect.",
+      },
+      no: {
+        name: "Kalkulator for Cohens d",
+        description:
+          "Beregn Cohens d og Hedges’ g fra gjennomsnitt, standardavvik og utvalgsstørrelser for to uavhengige grupper. Se det samlede standardavviket og effektens retning.",
+      },
+      pl: {
+        name: "Kalkulator d Cohena",
+        description:
+          "Oblicz d Cohena i g Hedgesa na podstawie średnich, odchyleń standardowych i liczebności dwóch niezależnych grup. Sprawdź połączone odchylenie standardowe i kierunek efektu.",
+      },
+      pt: {
+        name: "Calculadora do d de Cohen",
+        description:
+          "Calcule o d de Cohen e o g de Hedges a partir das médias, desvios-padrão e tamanhos de amostra de dois grupos independentes. Veja o desvio-padrão combinado e a direção do efeito.",
+      },
+      ru: {
+        name: "Калькулятор d Коэна",
+        description:
+          "Рассчитайте d Коэна и g Хеджеса по средним, стандартным отклонениям и объёмам двух независимых выборок. Посмотрите объединённое стандартное отклонение и направление эффекта.",
+      },
+      sv: {
+        name: "Kalkylator för Cohens d",
+        description:
+          "Beräkna Cohens d och Hedges g utifrån medelvärden, standardavvikelser och stickprovsstorlekar för två oberoende grupper. Se den poolade standardavvikelsen och effektens riktning.",
+      },
+      th: {
+        name: "เครื่องคำนวณ Cohen’s d",
+        description:
+          "คำนวณ Cohen’s d และ Hedges’ g จากค่าเฉลี่ย ส่วนเบี่ยงเบนมาตรฐาน และขนาดตัวอย่างของสองกลุ่มอิสระ พร้อมดูส่วนเบี่ยงเบนมาตรฐานรวมและทิศทางของผล",
+      },
+      tr: {
+        name: "Cohen d Hesaplayıcı",
+        description:
+          "İki bağımsız grubun ortalamaları, standart sapmaları ve örneklem büyüklüklerinden Cohen d ve Hedges g değerlerini hesaplayın. Birleştirilmiş standart sapmayı ve etkinin yönünü görün.",
+      },
+      vi: {
+        name: "Máy tính Cohen’s d",
+        description:
+          "Tính Cohen’s d và Hedges’ g từ trung bình, độ lệch chuẩn và cỡ mẫu của hai nhóm độc lập. Xem độ lệch chuẩn gộp và chiều của hiệu ứng.",
+      },
+      "zh-CN": {
+        name: "Cohen’s d 计算器",
+        description:
+          "根据两个独立组的均值、标准差和样本量计算 Cohen’s d 和 Hedges’ g，并查看合并标准差及效应方向。",
+      },
+      "zh-TW": {
+        name: "Cohen’s d 計算器",
+        description:
+          "根據兩個獨立組別的平均數、標準差及樣本數計算 Cohen’s d 和 Hedges’ g，並查看合併標準差及效果方向。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "two-sample-t-test-calculator",
+      "standard-deviation-percentile-calculator",
+      "paired-t-test-calculator",
+      "one-way-anova-calculator",
+    ],
+  },
+  {
     slug: "color-blindness-simulator",
     category: "image",
     icon: "eye",
@@ -250450,6 +250587,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "ratio-calculator",
       "unit-converter",
       "stopwatch",
+    ],
+  },
+  "cohens-d-calculator": {
+    slug: "cohens-d-calculator",
+    category: "math",
+    icon: "chart-bar",
+    tags: [
+      "Cohen's d",
+      "Hedges' g",
+      "effect size",
+      "standardized mean difference",
+      "pooled standard deviation",
+      "independent groups",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة d لكوهين",
+        description:
+          "احسب d لكوهين وg لهيدجز من متوسطات مجموعتين مستقلتين وانحرافاتهما المعيارية وأحجام عينتيهما. اعرض الانحراف المعياري المجمّع واتجاه الأثر.",
+      },
+      de: {
+        name: "Cohens d Rechner",
+        description:
+          "Berechnen Sie Cohens d und Hedges’ g aus Mittelwerten, Standardabweichungen und Stichprobengrößen zweier unabhängiger Gruppen. Sehen Sie die gepoolte Standardabweichung und die Effektrichtung.",
+      },
+      en: {
+        name: "Cohen’s d Calculator",
+        description:
+          "Calculate Cohen’s d and Hedges’ g from two independent groups’ means, standard deviations and sample sizes. See the pooled SD and the direction of the effect.",
+      },
+      es: {
+        name: "Calculadora de la d de Cohen",
+        description:
+          "Calcula la d de Cohen y la g de Hedges a partir de las medias, desviaciones estándar y tamaños de muestra de dos grupos independientes. Consulta la desviación estándar combinada y la dirección del efecto.",
+      },
+      fr: {
+        name: "Calculateur du d de Cohen",
+        description:
+          "Calculez le d de Cohen et le g de Hedges à partir des moyennes, écarts-types et tailles de deux échantillons indépendants. Consultez l’écart-type combiné et le sens de l’effet.",
+      },
+      he: {
+        name: "מחשבון d של כהן",
+        description:
+          "חישוב d של כהן ו־g של הדג׳ס לפי ממוצעים, סטיות תקן וגודלי מדגם של שתי קבוצות בלתי תלויות. הצגת סטיית התקן המשוקללת וכיוון האפקט.",
+      },
+      hi: {
+        name: "कोहेन के d का कैलकुलेटर",
+        description:
+          "दो स्वतंत्र समूहों के माध्य, मानक विचलन और नमूना आकार से कोहेन का d और हेजेस का g निकालें। संयुक्त मानक विचलन और प्रभाव की दिशा देखें।",
+      },
+      id: {
+        name: "Kalkulator Cohen’s d",
+        description:
+          "Hitung Cohen’s d dan Hedges’ g dari rata-rata, simpangan baku, dan ukuran sampel dua kelompok independen. Lihat simpangan baku gabungan dan arah efek.",
+      },
+      it: {
+        name: "Calcolatore del d di Cohen",
+        description:
+          "Calcola il d di Cohen e il g di Hedges dalle medie, deviazioni standard e numerosità di due gruppi indipendenti. Visualizza la deviazione standard combinata e la direzione dell’effetto.",
+      },
+      ja: {
+        name: "Cohen’s d 計算機",
+        description:
+          "独立した2群の平均値、標準偏差、標本サイズから Cohen’s d と Hedges’ g を計算し、プールした標準偏差と効果の方向を確認します。",
+      },
+      ko: {
+        name: "Cohen’s d 계산기",
+        description:
+          "독립된 두 집단의 평균, 표준편차와 표본 크기로 Cohen’s d와 Hedges’ g를 계산하고 합동 표준편차와 효과의 방향을 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Cohen’s d",
+        description:
+          "Kira Cohen’s d dan Hedges’ g daripada min, sisihan piawai dan saiz sampel dua kumpulan bebas. Lihat sisihan piawai terkumpul dan arah kesan.",
+      },
+      nl: {
+        name: "Cohens d-calculator",
+        description:
+          "Bereken Cohens d en Hedges’ g op basis van gemiddelden, standaardafwijkings en steekproefgroottes van twee onafhankelijke groepen. Bekijk de gepoolde standaardafwijking en de richting van het effect.",
+      },
+      no: {
+        name: "Kalkulator for Cohens d",
+        description:
+          "Beregn Cohens d og Hedges’ g fra gjennomsnitt, standardavvik og utvalgsstørrelser for to uavhengige grupper. Se det samlede standardavviket og effektens retning.",
+      },
+      pl: {
+        name: "Kalkulator d Cohena",
+        description:
+          "Oblicz d Cohena i g Hedgesa na podstawie średnich, odchyleń standardowych i liczebności dwóch niezależnych grup. Sprawdź połączone odchylenie standardowe i kierunek efektu.",
+      },
+      pt: {
+        name: "Calculadora do d de Cohen",
+        description:
+          "Calcule o d de Cohen e o g de Hedges a partir das médias, desvios-padrão e tamanhos de amostra de dois grupos independentes. Veja o desvio-padrão combinado e a direção do efeito.",
+      },
+      ru: {
+        name: "Калькулятор d Коэна",
+        description:
+          "Рассчитайте d Коэна и g Хеджеса по средним, стандартным отклонениям и объёмам двух независимых выборок. Посмотрите объединённое стандартное отклонение и направление эффекта.",
+      },
+      sv: {
+        name: "Kalkylator för Cohens d",
+        description:
+          "Beräkna Cohens d och Hedges g utifrån medelvärden, standardavvikelser och stickprovsstorlekar för två oberoende grupper. Se den poolade standardavvikelsen och effektens riktning.",
+      },
+      th: {
+        name: "เครื่องคำนวณ Cohen’s d",
+        description:
+          "คำนวณ Cohen’s d และ Hedges’ g จากค่าเฉลี่ย ส่วนเบี่ยงเบนมาตรฐาน และขนาดตัวอย่างของสองกลุ่มอิสระ พร้อมดูส่วนเบี่ยงเบนมาตรฐานรวมและทิศทางของผล",
+      },
+      tr: {
+        name: "Cohen d Hesaplayıcı",
+        description:
+          "İki bağımsız grubun ortalamaları, standart sapmaları ve örneklem büyüklüklerinden Cohen d ve Hedges g değerlerini hesaplayın. Birleştirilmiş standart sapmayı ve etkinin yönünü görün.",
+      },
+      vi: {
+        name: "Máy tính Cohen’s d",
+        description:
+          "Tính Cohen’s d và Hedges’ g từ trung bình, độ lệch chuẩn và cỡ mẫu của hai nhóm độc lập. Xem độ lệch chuẩn gộp và chiều của hiệu ứng.",
+      },
+      "zh-CN": {
+        name: "Cohen’s d 计算器",
+        description:
+          "根据两个独立组的均值、标准差和样本量计算 Cohen’s d 和 Hedges’ g，并查看合并标准差及效应方向。",
+      },
+      "zh-TW": {
+        name: "Cohen’s d 計算器",
+        description:
+          "根據兩個獨立組別的平均數、標準差及樣本數計算 Cohen’s d 和 Hedges’ g，並查看合併標準差及效果方向。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "two-sample-t-test-calculator",
+      "standard-deviation-percentile-calculator",
+      "paired-t-test-calculator",
+      "one-way-anova-calculator",
     ],
   },
   "color-blindness-simulator": {

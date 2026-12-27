@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for Cohens d",
+  "description": "Beregn Cohens d og Hedges’ g fra gjennomsnitt, standardavvik og utvalgsstørrelser for to uavhengige grupper. Se det samlede standardavviket og effektens retning."
+}

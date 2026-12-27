@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för Cohens d",
+  "description": "Beräkna Cohens d och Hedges g utifrån medelvärden, standardavvikelser och stickprovsstorlekar för två oberoende grupper. Se den poolade standardavvikelsen och effektens riktning."
+}
