@@ -52,9 +52,17 @@ test("blocks unsafe colors and empty labels and allows recovery", () => {
   edit(m.hex, "#FFF")
   expect(screen.getByRole("alert").textContent).toBe(m.invalid)
   expect(button(m.copyCss)).toHaveProperty("disabled", true)
+  edit(m.label, " ")
+  expect(screen.getAllByRole("alert")).toHaveLength(2)
+  for (const [name, message] of [
+    [m.label, m.empty],
+    [m.hex, m.invalid],
+  ] as const) {
+    const id = screen.getByLabelText(name).getAttribute("aria-describedby")
+    expect(document.getElementById(id!)?.textContent).toBe(message)
+  }
   edit(m.color, "#c0ffee")
   expect(button(m.copyCss)).toHaveProperty("disabled", false)
-  edit(m.label, " ")
   expect(screen.getByRole("alert").textContent).toBe(m.empty)
   expect(button(m.copyHtml)).toHaveProperty("disabled", true)
   edit(m.label, "Saving…")

@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react"
+import { useEffect, useId, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
@@ -16,6 +16,8 @@ export default function CssSpinnerGenerator({
 }: {
   messages: Messages
 }) {
+  const colorError = useId()
+  const labelError = useId()
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [settings, set] = useState(defaults)
@@ -84,11 +86,7 @@ export default function CssSpinnerGenerator({
       className="grid min-w-0 gap-4 [overflow-wrap:anywhere]"
     >
       <div className="grid min-w-0 items-start gap-4 md:grid-cols-2">
-        <section
-          className={
-            panel + " top-0 z-10 md:top-4 [@media(min-height:42rem)]:sticky"
-          }
-        >
+        <section className={panel + " md:sticky md:top-4"}>
           <div className={bar}>
             <h2 className="font-medium">{m.preview}</h2>
             <Button
@@ -132,9 +130,7 @@ export default function CssSpinnerGenerator({
                 </div>
               </>
             ) : (
-              <p role="alert" className="text-center text-sm">
-                {!css ? m.invalid : m.empty}
-              </p>
+              <span aria-hidden="true">—</span>
             )}
           </div>
           <label className="flex min-h-9 cursor-pointer items-center gap-2 text-sm font-medium">
@@ -150,12 +146,7 @@ export default function CssSpinnerGenerator({
             {m.reduced}
           </p>
         </section>
-        <section
-          className={
-            panel +
-            " max-md:[&_button]:scroll-mt-96 max-md:[&_input]:scroll-mt-96"
-          }
-        >
+        <section className={panel}>
           <div className={bar}>
             <h2 className="font-medium">{m.settings}</h2>
             <Button
@@ -206,11 +197,21 @@ export default function CssSpinnerGenerator({
                 spellCheck={false}
                 value={settings.color}
                 aria-invalid={!css}
+                aria-describedby={css ? undefined : colorError}
                 onChange={(e) =>
                   set({ ...settings, color: e.target.value.trim() })
                 }
               />
             </div>
+            {!css && (
+              <p
+                id={colorError}
+                role="alert"
+                className="text-sm text-destructive"
+              >
+                {m.invalid}
+              </p>
+            )}
           </div>
           <label className="grid min-w-0 gap-2 text-sm font-medium">
             {m.label}
@@ -218,11 +219,20 @@ export default function CssSpinnerGenerator({
               dir="auto"
               className="h-11 min-w-0 font-normal md:text-base"
               value={label}
-              maxLength={80}
               aria-invalid={!html}
+              aria-describedby={html ? undefined : labelError}
               onChange={(e) => setLabel(e.target.value)}
             />
           </label>
+          {!html && (
+            <p
+              id={labelError}
+              role="alert"
+              className="text-sm text-destructive"
+            >
+              {m.empty}
+            </p>
+          )}
         </section>
       </div>
       {output("HTML", html, m.copyHtml)}
