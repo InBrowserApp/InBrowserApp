@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Görsel seç",
+  "changeFile": "Görseli değiştir",
+  "dropHint": "veya sabit bir görseli buraya bırakın",
+  "privacy": "Görseliniz bu tarayıcıda kalır.",
+  "example": "Örneği dene",
+  "loading": "Görsel okunuyor…",
+  "failed": "Görsel açılamadı. En fazla 24 megapiksel ve kenar başına 8.192 piksel olan sabit PNG, JPEG veya WebP seçin.",
+  "original": "Orijinal",
+  "reset": "Sıfırla",
+  "download": "PNG indir",
+  "saving": "PNG hazırlanıyor…",
+  "saveError": "PNG oluşturulamadı. Daha küçük bir görsel deneyin.",
+  "limit": "Dosyalar en fazla 64 MiB olabilir.",
+  "sampleName": "Çölde gün batımı",
+  "previewError": "Fotoğraf gösterilemedi. Daha küçük bir görsel deneyin.",
+  "preview": "Bulanık arka planlı tam fotoğraf",
+  "format": "Çıktı boyutu",
+  "size": "Fotoğraf boyutu",
+  "blur": "Arka plan bulanıklığı",
+  "same": "Fotoğraf çerçeveyi dolduruyor. Arka planı görmek için fotoğrafı küçültün."
+}

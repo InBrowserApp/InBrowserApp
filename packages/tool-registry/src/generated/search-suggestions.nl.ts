@@ -4483,6 +4483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nmea-to-gpx-converter",
   },
   {
+    category: "image",
+    name: "Afbeelding vergroten of verkleinen zonder bijsnijden",
+    slug: "no-crop-image-resizer",
+  },
+  {
     category: "audio",
     name: "Rekentool voor blootstelling aan lawaai",
     slug: "noise-exposure-calculator",

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Scegli immagine",
+  "changeFile": "Cambia immagine",
+  "dropHint": "oppure trascina qui un’immagine statica",
+  "privacy": "L’immagine rimane nel browser.",
+  "example": "Prova un esempio",
+  "loading": "Lettura immagine…",
+  "failed": "Impossibile aprire l’immagine. Scegli un PNG, JPEG o WebP statico fino a 24 megapixel e 8.192 pixel per lato.",
+  "original": "Originale",
+  "reset": "Ripristina",
+  "download": "Scarica PNG",
+  "saving": "Preparazione PNG…",
+  "saveError": "Impossibile creare il PNG. Prova un’immagine più piccola.",
+  "limit": "I file possono essere fino a 64 MiB.",
+  "sampleName": "Tramonto nel deserto",
+  "previewError": "Impossibile mostrare la foto. Prova un’immagine più piccola.",
+  "preview": "Foto intera con sfondo sfocato",
+  "format": "Dimensioni di output",
+  "size": "Dimensioni della foto",
+  "blur": "Sfocatura dello sfondo",
+  "same": "La foto riempie questa cornice. Riducine le dimensioni per vedere lo sfondo."
+}

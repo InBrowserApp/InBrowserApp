@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Välj bild",
+  "changeFile": "Byt bild",
+  "dropHint": "eller släpp en stillbild här",
+  "privacy": "Bilden stannar i webbläsaren.",
+  "example": "Prova ett exempel",
+  "loading": "Läser bild…",
+  "failed": "Bilden kunde inte öppnas. Välj en stillbild i PNG, JPEG eller WebP på högst 24 megapixlar och 8 192 pixlar per sida.",
+  "original": "Original",
+  "reset": "Återställ",
+  "download": "Ladda ner PNG",
+  "saving": "Förbereder PNG…",
+  "saveError": "PNG-filen kunde inte skapas. Prova en mindre bild.",
+  "limit": "Filer får vara högst 64 MiB.",
+  "sampleName": "Solnedgång i öknen",
+  "previewError": "Fotot kunde inte visas. Prova en mindre bild.",
+  "preview": "Hela fotot med suddig bakgrund",
+  "format": "Utdataformat",
+  "size": "Fotostorlek",
+  "blur": "Bakgrundsoskärpa",
+  "same": "Fotot fyller ramen. Minska fotostorleken för att se bakgrunden."
+}

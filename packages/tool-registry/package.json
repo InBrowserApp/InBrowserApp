@@ -903,6 +903,7 @@
     "@tool/nft-metadata-viewer": "workspace:*",
     "@tool/nifti-viewer": "workspace:*",
     "@tool/nmea-to-gpx-converter": "workspace:*",
+    "@tool/no-crop-image-resizer": "workspace:*",
     "@tool/noise-exposure-calculator": "workspace:*",
     "@tool/normal-map-generator": "workspace:*",
     "@tool/note-frequency-calculator": "workspace:*",

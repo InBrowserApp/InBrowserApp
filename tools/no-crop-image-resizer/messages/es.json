@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Elegir imagen",
+  "changeFile": "Cambiar imagen",
+  "dropHint": "o arrastra aquí una imagen estática",
+  "privacy": "Tu imagen permanece en este navegador.",
+  "example": "Probar un ejemplo",
+  "loading": "Leyendo imagen…",
+  "failed": "No se pudo abrir la imagen. Elige un PNG, JPEG o WebP estático de hasta 24 megapíxeles y 8.192 píxeles por lado.",
+  "original": "Original",
+  "reset": "Restablecer",
+  "download": "Descargar PNG",
+  "saving": "Preparando PNG…",
+  "saveError": "No se pudo crear el PNG. Prueba con una imagen más pequeña.",
+  "limit": "Los archivos pueden ocupar hasta 64 MiB.",
+  "sampleName": "Atardecer en el desierto",
+  "previewError": "No se pudo mostrar la foto. Prueba una imagen más pequeña.",
+  "preview": "Foto completa con fondo desenfocado",
+  "format": "Tamaño de salida",
+  "size": "Tamaño de la foto",
+  "blur": "Desenfoque del fondo",
+  "same": "La foto llena este marco. Reduce su tamaño para ver el fondo."
+}

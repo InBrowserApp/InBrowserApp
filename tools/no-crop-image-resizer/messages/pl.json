@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Wybierz obraz",
+  "changeFile": "Zmień obraz",
+  "dropHint": "lub upuść tutaj nieruchomy obraz",
+  "privacy": "Obraz pozostaje w przeglądarce.",
+  "example": "Wypróbuj przykład",
+  "loading": "Odczytywanie obrazu…",
+  "failed": "Nie udało się otworzyć obrazu. Wybierz nieruchomy PNG, JPEG lub WebP do 24 megapikseli i 8 192 pikseli na bok.",
+  "original": "Oryginał",
+  "reset": "Resetuj",
+  "download": "Pobierz PNG",
+  "saving": "Przygotowywanie PNG…",
+  "saveError": "Nie udało się utworzyć PNG. Spróbuj mniejszego obrazu.",
+  "limit": "Pliki mogą mieć do 64 MiB.",
+  "sampleName": "Zachód słońca na pustyni",
+  "previewError": "Nie udało się wyświetlić zdjęcia. Spróbuj mniejszego obrazu.",
+  "preview": "Całe zdjęcie na rozmytym tle",
+  "format": "Rozmiar wyjściowy",
+  "size": "Rozmiar zdjęcia",
+  "blur": "Rozmycie tła",
+  "same": "Zdjęcie wypełnia ramkę. Zmniejsz je, aby zobaczyć tło."
+}
