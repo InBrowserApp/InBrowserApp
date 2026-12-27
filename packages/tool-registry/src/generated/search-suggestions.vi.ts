@@ -2714,6 +2714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Công cụ giảm điểm hành trình GPX",
+    slug: "gpx-track-simplifier",
+  },
+  {
+    category: "geo",
     name: "Cắt hành trình GPX và bảo vệ quyền riêng tư",
     slug: "gpx-track-trimmer",
   },

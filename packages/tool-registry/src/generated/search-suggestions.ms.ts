@@ -2714,6 +2714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Pemudah Jejak GPX",
+    slug: "gpx-track-simplifier",
+  },
+  {
+    category: "geo",
     name: "Pangkas Jejak GPX & Privasi",
     slug: "gpx-track-trimmer",
   },

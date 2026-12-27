@@ -2714,6 +2714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Penyederhana Jalur GPX",
+    slug: "gpx-track-simplifier",
+  },
+  {
+    category: "geo",
     name: "Pangkas Jalur GPX & Privasi",
     slug: "gpx-track-trimmer",
   },

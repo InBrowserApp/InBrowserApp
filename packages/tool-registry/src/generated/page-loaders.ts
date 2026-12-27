@@ -703,6 +703,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gpx-to-geojson-converter": () =>
     import("@tool/gpx-to-geojson-converter/page"),
   "gpx-track-merge-split": () => import("@tool/gpx-track-merge-split/page"),
+  "gpx-track-simplifier": () => import("@tool/gpx-track-simplifier/page"),
   "gpx-track-trimmer": () => import("@tool/gpx-track-trimmer/page"),
   "gpx-viewer": () => import("@tool/gpx-viewer/page"),
   "graph-paper-generator": () => import("@tool/graph-paper-generator/page"),

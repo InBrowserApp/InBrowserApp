@@ -2714,6 +2714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Uprość ślad GPX",
+    slug: "gpx-track-simplifier",
+  },
+  {
+    category: "geo",
     name: "Przycinanie śladu GPX i ochrona prywatności",
     slug: "gpx-track-trimmer",
   },

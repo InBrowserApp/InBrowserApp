@@ -1,0 +1,4 @@
+{
+  "name": "GPX Track Simplifier",
+  "description": "Reduce GPX track points to a limit for your GPS device. Compare distance and shape on an offline map, then download a smaller GPX file without uploading it."
+}

@@ -2714,6 +2714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX-Track vereinfachen",
+    slug: "gpx-track-simplifier",
+  },
+  {
+    category: "geo",
     name: "GPX-Tracks kürzen und Privatsphäre schützen",
     slug: "gpx-track-trimmer",
   },

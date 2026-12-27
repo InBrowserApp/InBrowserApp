@@ -73033,6 +73033,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["gpx-track-trimmer", "gpx-viewer"],
   },
   {
+    slug: "gpx-track-simplifier",
+    category: "geo",
+    icon: "route",
+    tags: [
+      "GPX simplifier",
+      "reduce GPX points",
+      "compress GPX",
+      "GPS track",
+      "track points",
+      "track simplification",
+      "hiking",
+      "cycling",
+    ],
+    locales: {
+      ar: {
+        name: "مبسّط مسارات GPX",
+        description:
+          "قلّل نقاط مسار GPX إلى الحد المناسب لجهاز GPS. قارن المسافة والشكل على خريطة دون اتصال، ثم نزّل ملفًا أصغر دون رفعه.",
+      },
+      de: {
+        name: "GPX-Track vereinfachen",
+        description:
+          "Reduziere GPX-Trackpunkte auf eine Grenze für dein GPS-Gerät. Vergleiche Strecke und Form auf einer Offline-Karte und lade eine kleinere GPX-Datei ohne Upload herunter.",
+      },
+      en: {
+        name: "GPX Track Simplifier",
+        description:
+          "Reduce GPX track points to a limit for your GPS device. Compare distance and shape on an offline map, then download a smaller GPX file without uploading it.",
+      },
+      es: {
+        name: "Simplificador de trayectos GPX",
+        description:
+          "Reduce los puntos de un trayecto GPX al límite de tu dispositivo GPS. Compara distancia y forma en un mapa sin conexión y descarga un GPX más pequeño sin subirlo.",
+      },
+      fr: {
+        name: "Simplificateur de traces GPX",
+        description:
+          "Réduisez les points d’une trace GPX à la limite de votre GPS. Comparez distance et forme sur une carte hors ligne, puis téléchargez un GPX plus léger sans le téléverser.",
+      },
+      he: {
+        name: "פישוט מסלולי GPX",
+        description:
+          "צמצמו את מספר הנקודות במסלול GPX לפי מגבלת מכשיר ה־GPS. השוו מרחק וצורה במפה ללא חיבור והורידו קובץ קטן יותר בלי להעלות אותו.",
+      },
+      hi: {
+        name: "GPX ट्रैक सरल करें",
+        description:
+          "GPS डिवाइस की सीमा के अनुसार GPX ट्रैक के बिंदु घटाएँ। ऑफ़लाइन नक्शे पर दूरी और आकार की तुलना करें और बिना अपलोड किए छोटी फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Penyederhana Jalur GPX",
+        description:
+          "Kurangi titik jalur GPX sesuai batas perangkat GPS. Bandingkan jarak dan bentuk pada peta offline, lalu unduh file yang lebih kecil tanpa mengunggahnya.",
+      },
+      it: {
+        name: "Semplificatore di tracce GPX",
+        description:
+          "Riduci i punti di una traccia GPX al limite del tuo dispositivo GPS. Confronta distanza e forma su una mappa offline e scarica un GPX più leggero senza caricarlo.",
+      },
+      ja: {
+        name: "GPXトラック簡略化ツール",
+        description:
+          "GPS機器の上限に合わせてGPXトラックポイントを削減。オフライン地図で距離と形状を比較し、アップロードせずに小さなGPXファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "GPX 트랙 간소화 도구",
+        description:
+          "GPS 기기 제한에 맞게 GPX 트랙 포인트를 줄이세요. 오프라인 지도에서 거리와 모양을 비교하고 업로드 없이 더 작은 GPX 파일을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemudah Jejak GPX",
+        description:
+          "Kurangkan titik jejak GPX mengikut had peranti GPS. Bandingkan jarak dan bentuk pada peta luar talian, kemudian muat turun fail lebih kecil tanpa memuat naiknya.",
+      },
+      nl: {
+        name: "GPX-track vereenvoudigen",
+        description:
+          "Verminder GPX-trackpunten tot een limiet voor je GPS-apparaat. Vergelijk afstand en vorm op een offline kaart en download een kleiner GPX-bestand zonder upload.",
+      },
+      no: {
+        name: "Forenkle GPX-spor",
+        description:
+          "Reduser GPX-sporpunkter til en grense for GPS-enheten. Sammenlign avstand og form på et frakoblet kart og last ned en mindre GPX-fil uten opplasting.",
+      },
+      pl: {
+        name: "Uprość ślad GPX",
+        description:
+          "Zmniejsz liczbę punktów śladu GPX do limitu urządzenia GPS. Porównaj odległość i kształt na mapie offline, a następnie pobierz mniejszy plik bez wysyłania go.",
+      },
+      pt: {
+        name: "Simplificador de trilhas GPX",
+        description:
+          "Reduza os pontos de uma trilha GPX ao limite do seu GPS. Compare distância e formato em um mapa offline e baixe um GPX menor sem enviá-lo.",
+      },
+      ru: {
+        name: "Упростить трек GPX",
+        description:
+          "Уменьшите число точек трека GPX до предела устройства GPS. Сравните расстояние и форму на автономной карте и скачайте меньший файл без загрузки на сервер.",
+      },
+      sv: {
+        name: "Förenkla GPX-spår",
+        description:
+          "Minska GPX-spårpunkter till en gräns för din GPS-enhet. Jämför avstånd och form på en offlinekarta och ladda ner en mindre GPX-fil utan uppladdning.",
+      },
+      th: {
+        name: "เครื่องลดจุดแทร็ก GPX",
+        description:
+          "ลดจุดแทร็ก GPX ให้ไม่เกินขีดจำกัดของอุปกรณ์ GPS เปรียบเทียบระยะทางและรูปทรงบนแผนที่ออฟไลน์ แล้วดาวน์โหลดไฟล์ GPX ที่เล็กลงโดยไม่ต้องอัปโหลด",
+      },
+      tr: {
+        name: "GPX İz Sadeleştirici",
+        description:
+          "GPX iz noktalarını GPS cihazınızın sınırına indirin. Çevrimdışı haritada mesafeyi ve şekli karşılaştırın, ardından yükleme yapmadan daha küçük bir GPX indirin.",
+      },
+      vi: {
+        name: "Công cụ giảm điểm hành trình GPX",
+        description:
+          "Giảm số điểm hành trình GPX theo giới hạn thiết bị GPS. So sánh khoảng cách và hình dạng trên bản đồ ngoại tuyến rồi tải tệp GPX nhỏ hơn mà không cần tải lên.",
+      },
+      "zh-CN": {
+        name: "GPX 轨迹简化工具",
+        description:
+          "将 GPX 轨迹点减少到 GPS 设备的限制以内。在离线地图上比较距离和形状，然后下载较小的 GPX 文件，无需上传。",
+      },
+      "zh-TW": {
+        name: "GPX 航跡簡化工具",
+        description:
+          "將 GPX 航跡點減少到 GPS 裝置的限制以內。在離線地圖上比較距離和形狀，再下載較小的 GPX 檔案，無須上傳。",
+      },
+    },
+    relatedGroups: ["gpx-track-editing"],
+    relatedTools: [
+      "gpx-viewer",
+      "gpx-track-trimmer",
+      "gpx-track-merge-split",
+      "geojson-simplifier",
+    ],
+  },
+  {
     slug: "gpx-track-trimmer",
     category: "geo",
     icon: "scissors",
@@ -270861,6 +271000,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["gpx-track-editing"],
     relatedTools: ["gpx-track-trimmer", "gpx-viewer"],
+  },
+  "gpx-track-simplifier": {
+    slug: "gpx-track-simplifier",
+    category: "geo",
+    icon: "route",
+    tags: [
+      "GPX simplifier",
+      "reduce GPX points",
+      "compress GPX",
+      "GPS track",
+      "track points",
+      "track simplification",
+      "hiking",
+      "cycling",
+    ],
+    locales: {
+      ar: {
+        name: "مبسّط مسارات GPX",
+        description:
+          "قلّل نقاط مسار GPX إلى الحد المناسب لجهاز GPS. قارن المسافة والشكل على خريطة دون اتصال، ثم نزّل ملفًا أصغر دون رفعه.",
+      },
+      de: {
+        name: "GPX-Track vereinfachen",
+        description:
+          "Reduziere GPX-Trackpunkte auf eine Grenze für dein GPS-Gerät. Vergleiche Strecke und Form auf einer Offline-Karte und lade eine kleinere GPX-Datei ohne Upload herunter.",
+      },
+      en: {
+        name: "GPX Track Simplifier",
+        description:
+          "Reduce GPX track points to a limit for your GPS device. Compare distance and shape on an offline map, then download a smaller GPX file without uploading it.",
+      },
+      es: {
+        name: "Simplificador de trayectos GPX",
+        description:
+          "Reduce los puntos de un trayecto GPX al límite de tu dispositivo GPS. Compara distancia y forma en un mapa sin conexión y descarga un GPX más pequeño sin subirlo.",
+      },
+      fr: {
+        name: "Simplificateur de traces GPX",
+        description:
+          "Réduisez les points d’une trace GPX à la limite de votre GPS. Comparez distance et forme sur une carte hors ligne, puis téléchargez un GPX plus léger sans le téléverser.",
+      },
+      he: {
+        name: "פישוט מסלולי GPX",
+        description:
+          "צמצמו את מספר הנקודות במסלול GPX לפי מגבלת מכשיר ה־GPS. השוו מרחק וצורה במפה ללא חיבור והורידו קובץ קטן יותר בלי להעלות אותו.",
+      },
+      hi: {
+        name: "GPX ट्रैक सरल करें",
+        description:
+          "GPS डिवाइस की सीमा के अनुसार GPX ट्रैक के बिंदु घटाएँ। ऑफ़लाइन नक्शे पर दूरी और आकार की तुलना करें और बिना अपलोड किए छोटी फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Penyederhana Jalur GPX",
+        description:
+          "Kurangi titik jalur GPX sesuai batas perangkat GPS. Bandingkan jarak dan bentuk pada peta offline, lalu unduh file yang lebih kecil tanpa mengunggahnya.",
+      },
+      it: {
+        name: "Semplificatore di tracce GPX",
+        description:
+          "Riduci i punti di una traccia GPX al limite del tuo dispositivo GPS. Confronta distanza e forma su una mappa offline e scarica un GPX più leggero senza caricarlo.",
+      },
+      ja: {
+        name: "GPXトラック簡略化ツール",
+        description:
+          "GPS機器の上限に合わせてGPXトラックポイントを削減。オフライン地図で距離と形状を比較し、アップロードせずに小さなGPXファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "GPX 트랙 간소화 도구",
+        description:
+          "GPS 기기 제한에 맞게 GPX 트랙 포인트를 줄이세요. 오프라인 지도에서 거리와 모양을 비교하고 업로드 없이 더 작은 GPX 파일을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemudah Jejak GPX",
+        description:
+          "Kurangkan titik jejak GPX mengikut had peranti GPS. Bandingkan jarak dan bentuk pada peta luar talian, kemudian muat turun fail lebih kecil tanpa memuat naiknya.",
+      },
+      nl: {
+        name: "GPX-track vereenvoudigen",
+        description:
+          "Verminder GPX-trackpunten tot een limiet voor je GPS-apparaat. Vergelijk afstand en vorm op een offline kaart en download een kleiner GPX-bestand zonder upload.",
+      },
+      no: {
+        name: "Forenkle GPX-spor",
+        description:
+          "Reduser GPX-sporpunkter til en grense for GPS-enheten. Sammenlign avstand og form på et frakoblet kart og last ned en mindre GPX-fil uten opplasting.",
+      },
+      pl: {
+        name: "Uprość ślad GPX",
+        description:
+          "Zmniejsz liczbę punktów śladu GPX do limitu urządzenia GPS. Porównaj odległość i kształt na mapie offline, a następnie pobierz mniejszy plik bez wysyłania go.",
+      },
+      pt: {
+        name: "Simplificador de trilhas GPX",
+        description:
+          "Reduza os pontos de uma trilha GPX ao limite do seu GPS. Compare distância e formato em um mapa offline e baixe um GPX menor sem enviá-lo.",
+      },
+      ru: {
+        name: "Упростить трек GPX",
+        description:
+          "Уменьшите число точек трека GPX до предела устройства GPS. Сравните расстояние и форму на автономной карте и скачайте меньший файл без загрузки на сервер.",
+      },
+      sv: {
+        name: "Förenkla GPX-spår",
+        description:
+          "Minska GPX-spårpunkter till en gräns för din GPS-enhet. Jämför avstånd och form på en offlinekarta och ladda ner en mindre GPX-fil utan uppladdning.",
+      },
+      th: {
+        name: "เครื่องลดจุดแทร็ก GPX",
+        description:
+          "ลดจุดแทร็ก GPX ให้ไม่เกินขีดจำกัดของอุปกรณ์ GPS เปรียบเทียบระยะทางและรูปทรงบนแผนที่ออฟไลน์ แล้วดาวน์โหลดไฟล์ GPX ที่เล็กลงโดยไม่ต้องอัปโหลด",
+      },
+      tr: {
+        name: "GPX İz Sadeleştirici",
+        description:
+          "GPX iz noktalarını GPS cihazınızın sınırına indirin. Çevrimdışı haritada mesafeyi ve şekli karşılaştırın, ardından yükleme yapmadan daha küçük bir GPX indirin.",
+      },
+      vi: {
+        name: "Công cụ giảm điểm hành trình GPX",
+        description:
+          "Giảm số điểm hành trình GPX theo giới hạn thiết bị GPS. So sánh khoảng cách và hình dạng trên bản đồ ngoại tuyến rồi tải tệp GPX nhỏ hơn mà không cần tải lên.",
+      },
+      "zh-CN": {
+        name: "GPX 轨迹简化工具",
+        description:
+          "将 GPX 轨迹点减少到 GPS 设备的限制以内。在离线地图上比较距离和形状，然后下载较小的 GPX 文件，无需上传。",
+      },
+      "zh-TW": {
+        name: "GPX 航跡簡化工具",
+        description:
+          "將 GPX 航跡點減少到 GPS 裝置的限制以內。在離線地圖上比較距離和形狀，再下載較小的 GPX 檔案，無須上傳。",
+      },
+    },
+    relatedGroups: ["gpx-track-editing"],
+    relatedTools: [
+      "gpx-viewer",
+      "gpx-track-trimmer",
+      "gpx-track-merge-split",
+      "geojson-simplifier",
+    ],
   },
   "gpx-track-trimmer": {
     slug: "gpx-track-trimmer",

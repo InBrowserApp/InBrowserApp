@@ -2714,6 +2714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Forenkle GPX-spor",
+    slug: "gpx-track-simplifier",
+  },
+  {
+    category: "geo",
     name: "Beskjær GPX-spor og beskytt personvernet",
     slug: "gpx-track-trimmer",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Simplificador de trilhas GPX",
+  "description": "Reduza os pontos de uma trilha GPX ao limite do seu GPS. Compare distância e formato em um mapa offline e baixe um GPX menor sem enviá-lo."
+}

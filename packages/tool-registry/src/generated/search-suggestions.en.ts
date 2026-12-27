@@ -2714,6 +2714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX Track Simplifier",
+    slug: "gpx-track-simplifier",
+  },
+  {
+    category: "geo",
     name: "GPX Track Trimmer & Privacy",
     slug: "gpx-track-trimmer",
   },
