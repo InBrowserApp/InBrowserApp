@@ -23278,6 +23278,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "clock-out-calculator",
+    language: "ar",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "de",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "en",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "es",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "fr",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "he",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "hi",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "id",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "it",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "ja",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "ko",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "ms",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "nl",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "no",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "pl",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "pt",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "ru",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "sv",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "th",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "tr",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "vi",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "code-minifier",
     language: "ar",
   },
@@ -106903,6 +106995,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "quilt-layout-designer",
+    language: "zh-TW",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "ar",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "de",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "en",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "es",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "fr",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "he",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "hi",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "id",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "it",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "ja",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "ko",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "ms",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "nl",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "no",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "pl",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "pt",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "ru",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "sv",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "th",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "tr",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "vi",
+  },
+  {
+    slug: "quilt-sashing-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "quilt-sashing-calculator",
     language: "zh-TW",
   },
   {

@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna sluttid för arbetspasset",
+  "description": "Beräkna när du kan sluta efter 8 timmars arbete eller en arbetsvecka på 40 timmar. Ta med obetalda raster och redan arbetade timmar, även om passet slutar efter midnatt."
+}

@@ -1268,6 +1268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "click-speed-test",
   },
   {
+    category: "time",
+    name: "Калькулятор времени окончания работы",
+    slug: "clock-out-calculator",
+  },
+  {
     category: "developer",
     name: "Минификатор HTML, CSS и JavaScript",
     slug: "code-minifier",
@@ -5811,6 +5816,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Конструктор раскладки лоскутного одеяла",
     slug: "quilt-layout-designer",
+  },
+  {
+    category: "math",
+    name: "Калькулятор разделительных полос для квилта",
+    slug: "quilt-sashing-calculator",
   },
   {
     category: "image",

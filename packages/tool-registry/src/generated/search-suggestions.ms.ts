@@ -1268,6 +1268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "click-speed-test",
   },
   {
+    category: "time",
+    name: "Kalkulator Waktu Pulang Kerja",
+    slug: "clock-out-calculator",
+  },
+  {
     category: "developer",
     name: "Pengecil HTML, CSS dan JavaScript",
     slug: "code-minifier",
@@ -5811,6 +5816,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Pereka Susun Atur Kuilt Tampal Cantum",
     slug: "quilt-layout-designer",
+  },
+  {
+    category: "math",
+    name: "Kalkulator Jalur Pemisah Kuilt",
+    slug: "quilt-sashing-calculator",
   },
   {
     category: "image",

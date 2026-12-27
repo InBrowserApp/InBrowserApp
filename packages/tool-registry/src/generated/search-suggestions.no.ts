@@ -1268,6 +1268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "click-speed-test",
   },
   {
+    category: "time",
+    name: "Beregn sluttid for arbeidsdagen",
+    slug: "clock-out-calculator",
+  },
+  {
     category: "developer",
     name: "Minifisering av HTML, CSS og JavaScript",
     slug: "code-minifier",
@@ -5811,6 +5816,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Lappeteppeplanlegger",
     slug: "quilt-layout-designer",
+  },
+  {
+    category: "math",
+    name: "Beregn mellomremser til quilt",
+    slug: "quilt-sashing-calculator",
   },
   {
     category: "image",

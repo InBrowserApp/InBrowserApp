@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur d’heure de départ",
+  "description": "Calculez votre heure de départ après 8 heures de travail ou une semaine de 40 heures, en tenant compte des pauses non payées et des heures déjà travaillées, même après minuit."
+}

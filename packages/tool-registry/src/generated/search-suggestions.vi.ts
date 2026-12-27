@@ -1268,6 +1268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "click-speed-test",
   },
   {
+    category: "time",
+    name: "Công cụ tính giờ tan làm",
+    slug: "clock-out-calculator",
+  },
+  {
     category: "developer",
     name: "Công cụ rút gọn HTML, CSS và JavaScript",
     slug: "code-minifier",
@@ -5811,6 +5816,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Thiết kế bố cục chăn ghép vải",
     slug: "quilt-layout-designer",
+  },
+  {
+    category: "math",
+    name: "Công cụ tính vải may dải ngăn khối chăn ghép",
+    slug: "quilt-sashing-calculator",
   },
   {
     category: "image",

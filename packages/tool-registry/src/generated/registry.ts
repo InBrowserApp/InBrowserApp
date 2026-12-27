@@ -34208,6 +34208,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["mouse-tester", "reaction-time-test", "typing-speed-test"],
   },
   {
+    slug: "clock-out-calculator",
+    category: "time",
+    icon: "clock3",
+    tags: [
+      "clock out time",
+      "shift end",
+      "8 hour shift",
+      "40 hour week",
+      "lunch break",
+      "clock in",
+      "what time can I leave work",
+      "punch out",
+      "timesheet",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وقت الانصراف من العمل",
+        description:
+          "اعرف وقت الانصراف بعد وردية من 8 ساعات أو أسبوع عمل من 40 ساعة. احتسب فترات الراحة غير مدفوعة الأجر والساعات المنجزة، حتى إذا انتهت الوردية بعد منتصف الليل.",
+      },
+      de: {
+        name: "Feierabend-Rechner",
+        description:
+          "Berechnen Sie, wann Sie nach 8 Arbeitsstunden oder einer 40-Stunden-Woche Feierabend haben. Berücksichtigen Sie unbezahlte Pausen und bereits geleistete Stunden, auch bei Schichtende nach Mitternacht.",
+      },
+      en: {
+        name: "Clock Out Calculator",
+        description:
+          "Find what time to clock out for an 8-hour shift or a 40-hour week. Include unpaid breaks and hours already worked, even if your shift ends after midnight.",
+      },
+      es: {
+        name: "Calculadora de hora de salida",
+        description:
+          "Calcula a qué hora salir tras una jornada de 8 horas o una semana de 40 horas. Incluye pausas no pagadas y horas ya trabajadas, incluso si el turno termina después de medianoche.",
+      },
+      fr: {
+        name: "Calculateur d’heure de départ",
+        description:
+          "Calculez votre heure de départ après 8 heures de travail ou une semaine de 40 heures, en tenant compte des pauses non payées et des heures déjà travaillées, même après minuit.",
+      },
+      he: {
+        name: "מחשבון שעת סיום עבודה",
+        description:
+          "גלו מתי לסיים משמרת של 8 שעות או שבוע עבודה של 40 שעות. אפשר לכלול הפסקות ללא תשלום ושעות שכבר עבדתם, גם כשהמשמרת מסתיימת אחרי חצות.",
+      },
+      hi: {
+        name: "काम खत्म करने का समय कैलकुलेटर",
+        description:
+          "8 घंटे की शिफ्ट या 40 घंटे के कार्य सप्ताह के लिए काम खत्म करने का समय जानें। अवैतनिक ब्रेक और पहले काम किए घंटे जोड़ें, भले ही शिफ्ट आधी रात के बाद खत्म हो।",
+      },
+      id: {
+        name: "Kalkulator Jam Pulang Kerja",
+        description:
+          "Hitung jam pulang untuk kerja 8 jam atau 40 jam seminggu, termasuk istirahat tidak dibayar, jam yang sudah dikerjakan, dan sif lintas tengah malam.",
+      },
+      it: {
+        name: "Calcolatore dell’orario di uscita",
+        description:
+          "Calcola a che ora uscire dopo 8 ore di lavoro o una settimana di 40 ore. Includi le pause non pagate e le ore già lavorate, anche se il turno termina dopo mezzanotte.",
+      },
+      ja: {
+        name: "退勤時間計算機",
+        description:
+          "8時間勤務や週40時間勤務の退勤時刻を計算。無給休憩、勤務済み時間、日付をまたぐシフトにも対応。",
+      },
+      ko: {
+        name: "퇴근 시간 계산기",
+        description:
+          "8시간 근무 또는 주 40시간 근무 후 퇴근 시간을 계산하세요. 무급 휴게시간, 이미 근무한 시간과 야간 근무도 반영합니다.",
+      },
+      ms: {
+        name: "Kalkulator Waktu Pulang Kerja",
+        description:
+          "Kira waktu pulang selepas bekerja 8 jam atau 40 jam seminggu, termasuk rehat tanpa gaji, jam yang sudah bekerja dan syif merentas tengah malam.",
+      },
+      nl: {
+        name: "Eindtijd werk berekenen",
+        description:
+          "Bereken hoe laat je klaar bent na 8 werkuren of een werkweek van 40 uur. Houd rekening met onbetaalde pauzes en al gewerkte uren, ook als je dienst na middernacht eindigt.",
+      },
+      no: {
+        name: "Beregn sluttid for arbeidsdagen",
+        description:
+          "Beregn når du kan gå etter 8 arbeidstimer eller en arbeidsuke på 40 timer. Ta med ubetalte pauser og timer du allerede har jobbet, også når vakten slutter etter midnatt.",
+      },
+      pl: {
+        name: "Kalkulator godziny zakończenia pracy",
+        description:
+          "Sprawdź, o której zakończyć 8-godzinną zmianę lub 40-godzinny tydzień pracy. Uwzględnij bezpłatne przerwy i przepracowane godziny, także gdy zmiana kończy się po północy.",
+      },
+      pt: {
+        name: "Calculadora de horário de saída",
+        description:
+          "Calcule a que horas sair após uma jornada de 8 horas ou uma semana de 40 horas. Inclua pausas não pagas e horas já trabalhadas, mesmo quando o turno termina depois da meia-noite.",
+      },
+      ru: {
+        name: "Калькулятор времени окончания работы",
+        description:
+          "Узнайте, когда закончить 8-часовую смену или 40-часовую рабочую неделю. Учитывайте неоплачиваемые перерывы и отработанные часы, даже если смена заканчивается после полуночи.",
+      },
+      sv: {
+        name: "Beräkna sluttid för arbetspasset",
+        description:
+          "Beräkna när du kan sluta efter 8 timmars arbete eller en arbetsvecka på 40 timmar. Ta med obetalda raster och redan arbetade timmar, även om passet slutar efter midnatt.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาเลิกงาน",
+        description:
+          "คำนวณเวลาเลิกงานสำหรับการทำงาน 8 ชั่วโมงหรือ 40 ชั่วโมงต่อสัปดาห์ รวมเวลาพักไม่รับค่าจ้าง ชั่วโมงที่ทำแล้ว และกะข้ามคืน",
+      },
+      tr: {
+        name: "İşten Çıkış Saati Hesaplama",
+        description:
+          "8 saatlik vardiya veya 40 saatlik çalışma haftası için işten çıkış saatinizi bulun. Vardiya gece yarısından sonra bitse bile ücretsiz molaları ve önceden çalışılan saatleri hesaba katın.",
+      },
+      vi: {
+        name: "Công cụ tính giờ tan làm",
+        description:
+          "Tính giờ tan làm sau ca 8 tiếng hoặc tuần 40 tiếng, có tính thời gian nghỉ không lương, số giờ đã làm và ca qua đêm.",
+      },
+      "zh-CN": {
+        name: "下班时间计算器",
+        description:
+          "计算工作 8 小时或每周 40 小时的下班时间，支持无薪休息、已工作时长和跨夜班次。",
+      },
+      "zh-TW": {
+        name: "下班時間計算機",
+        description:
+          "計算工作 8 小時或每週 40 小時的下班時間，支援無薪休息、已工作時數和跨夜班次。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: [
+      "work-hours-calculator",
+      "time-to-decimal-converter",
+      "time-diff-calculator",
+      "overtime-pay-calculator",
+    ],
+  },
+  {
     slug: "code-minifier",
     category: "developer",
     icon: "minimize-2",
@@ -156547,6 +156687,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["craft-pattern-design"],
   },
   {
+    slug: "quilt-sashing-calculator",
+    category: "math",
+    icon: "scissors",
+    tags: [
+      "quilt sashing calculator",
+      "cornerstones",
+      "patchwork",
+      "quilt blocks",
+      "fabric yardage",
+      "width of fabric",
+      "WOF",
+      "seam allowance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الشرائط الفاصلة بين وحدات اللحاف",
+        description:
+          "احسب كمية القماش للشرائط الفاصلة ومربعات التقاطع في اللحاف المرقّع. عاين التوزيع والمقاس النهائي ونزّل قائمة القص شاملة بدلات الخياطة.",
+      },
+      de: {
+        name: "Zwischenstreifen für Quilts berechnen",
+        description:
+          "Berechne den Stoffbedarf für Zwischenstreifen und Eckquadrate im Quilt. Prüfe die Anordnung und die fertige Größe und lade die Zuschnittliste mit Nahtzugaben herunter.",
+      },
+      en: {
+        name: "Quilt Sashing Calculator",
+        description:
+          "Calculate fabric for quilt sashing and cornerstones. Preview the layout, check the finished quilt size and download a cutting list with seam allowances.",
+      },
+      es: {
+        name: "Calculadora de tiras de separación para quilts",
+        description:
+          "Calcula la tela para las tiras de separación y los cuadrados de unión. Revisa el diseño y el tamaño final del quilt y descarga la lista de cortes con márgenes de costura.",
+      },
+      fr: {
+        name: "Calculateur de bandes intermédiaires pour quilt",
+        description:
+          "Calculez le métrage des bandes intermédiaires et des carrés de jonction. Vérifiez le plan et les dimensions finies du quilt, puis téléchargez la liste de coupe, marges comprises.",
+      },
+      he: {
+        name: "מחשבון רצועות הפרדה לשמיכת טלאים",
+        description:
+          "חשבו כמה בד צריך לרצועות ההפרדה בין הבלוקים ולריבועים במפגשים. בדקו את הפריסה ואת מידות השמיכה המוכנה והורידו רשימת גזירה הכוללת קצבאות תפר.",
+      },
+      hi: {
+        name: "क्विल्ट सैशिंग कैलकुलेटर",
+        description:
+          "क्विल्ट के ब्लॉक के बीच की पट्टियों और उनके मिलान पर लगने वाले चौकोर टुकड़ों के लिए कपड़ा निकालें। लेआउट और तैयार माप देखें। सिलाई के मार्जिन समेत कटाई की सूची डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Sashing Quilt",
+        description:
+          "Hitung kebutuhan kain untuk strip pemisah blok quilt dan kotak di persilangannya. Lihat tata letak, periksa ukuran jadi, lalu unduh daftar potong lengkap dengan kampuh.",
+      },
+      it: {
+        name: "Calcolatore delle strisce di separazione per quilt",
+        description:
+          "Calcola il tessuto per le strisce di separazione e i quadrati di raccordo. Controlla lo schema e le dimensioni finite del quilt e scarica la lista di taglio con i margini di cucitura.",
+      },
+      ja: {
+        name: "キルトのラティス用尺計算",
+        description:
+          "パッチワークのブロックをつなぐラティスと交点の正方形に必要な用尺を計算。配置と仕上がり寸法を確認し、縫い代込みの裁断表をダウンロードできます。",
+      },
+      ko: {
+        name: "퀼트 새싱 원단 계산기",
+        description:
+          "퀼트 블록 사이에 넣는 새싱과 교차점의 코너스톤에 필요한 원단을 계산하세요. 배치와 완성 크기를 확인하고 시접이 포함된 재단표를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Jalur Pemisah Kuilt",
+        description:
+          "Kira keperluan kain untuk jalur pemisah blok kuilt dan petak di persilangan. Lihat susun atur, semak saiz siap dan muat turun senarai potongan termasuk basi kelim.",
+      },
+      nl: {
+        name: "Tussenstroken voor een quilt berekenen",
+        description:
+          "Bereken hoeveel stof je nodig hebt voor tussenstroken en hoekblokjes. Bekijk de indeling en de afgewerkte maat van je quilt en download de snijlijst inclusief naadtoeslag.",
+      },
+      no: {
+        name: "Beregn mellomremser til quilt",
+        description:
+          "Beregn stoffbehovet til mellomremser og hjørneruter. Se hvordan quilten blir, sjekk ferdige mål og last ned en skjæreliste med sømmonn.",
+      },
+      pl: {
+        name: "Kalkulator pasków między blokami quiltu",
+        description:
+          "Oblicz ilość tkaniny na paski rozdzielające bloki patchworkowe i kwadraty na ich skrzyżowaniach. Sprawdź układ i gotowe wymiary quiltu. Pobierz listę krojenia z zapasami na szwy.",
+      },
+      pt: {
+        name: "Calculadora de faixas entre blocos de patchwork",
+        description:
+          "Calcule o tecido para as faixas entre blocos e os quadrados de união. Confira o desenho e o tamanho final do quilt e baixe a lista de cortes com margens de costura.",
+      },
+      ru: {
+        name: "Калькулятор разделительных полос для квилта",
+        description:
+          "Рассчитайте расход ткани на полосы между блоками квилта и квадраты на их пересечениях. Проверьте схему и готовый размер, скачайте список деталей с припусками на швы.",
+      },
+      sv: {
+        name: "Beräkna mellanremsor till en quilt",
+        description:
+          "Beräkna tygåtgången för mellanremsor och hörnrutor. Granska placeringen, kontrollera quiltens färdiga mått och ladda ner en skärlista med sömsmån.",
+      },
+      th: {
+        name: "เครื่องคำนวณผ้าคั่นบล็อกควิลต์",
+        description:
+          "คำนวณผ้าที่ใช้ทำแถบคั่นบล็อกและสี่เหลี่ยมจัตุรัสตรงจุดตัด ดูแบบและขนาดควิลต์สำเร็จ พร้อมดาวน์โหลดรายการตัดที่รวมเผื่อตะเข็บแล้ว",
+      },
+      tr: {
+        name: "Kırkyama Ara Şerit Hesaplayıcı",
+        description:
+          "Kırkyama blokları arasındaki şeritler ve kesişim kareleri için gereken kumaşı hesaplayın. Yerleşimi ve bitmiş ölçüleri kontrol edin, dikiş paylı kesim listesini indirin.",
+      },
+      vi: {
+        name: "Công cụ tính vải may dải ngăn khối chăn ghép",
+        description:
+          "Tính lượng vải may dải ngăn giữa các khối và ô vuông tại giao điểm. Xem bố cục, kiểm tra kích thước chăn thành phẩm và tải bảng cắt đã tính phần chừa may.",
+      },
+      "zh-CN": {
+        name: "拼布被间隔条用量计算器",
+        description:
+          "计算拼布被间隔条和交点小方块的用布量。预览拼块布局，核对成品尺寸，下载已含缝份的裁剪清单。",
+      },
+      "zh-TW": {
+        name: "拼布被間隔條用量計算器",
+        description:
+          "試算拼布被間隔條和交叉處小方塊的用布量。預覽布塊配置、確認完成尺寸，並下載含縫份的裁切清單。",
+      },
+    },
+    relatedTools: [
+      "quilt-layout-designer",
+      "quilt-border-calculator",
+      "quilt-backing-calculator",
+      "quilt-binding-calculator",
+    ],
+  },
+  {
     slug: "quote-image-maker",
     category: "image",
     secondaryCategories: ["text"],
@@ -249507,6 +249785,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["input-device-tests"],
     relatedTools: ["mouse-tester", "reaction-time-test", "typing-speed-test"],
+  },
+  "clock-out-calculator": {
+    slug: "clock-out-calculator",
+    category: "time",
+    icon: "clock3",
+    tags: [
+      "clock out time",
+      "shift end",
+      "8 hour shift",
+      "40 hour week",
+      "lunch break",
+      "clock in",
+      "what time can I leave work",
+      "punch out",
+      "timesheet",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وقت الانصراف من العمل",
+        description:
+          "اعرف وقت الانصراف بعد وردية من 8 ساعات أو أسبوع عمل من 40 ساعة. احتسب فترات الراحة غير مدفوعة الأجر والساعات المنجزة، حتى إذا انتهت الوردية بعد منتصف الليل.",
+      },
+      de: {
+        name: "Feierabend-Rechner",
+        description:
+          "Berechnen Sie, wann Sie nach 8 Arbeitsstunden oder einer 40-Stunden-Woche Feierabend haben. Berücksichtigen Sie unbezahlte Pausen und bereits geleistete Stunden, auch bei Schichtende nach Mitternacht.",
+      },
+      en: {
+        name: "Clock Out Calculator",
+        description:
+          "Find what time to clock out for an 8-hour shift or a 40-hour week. Include unpaid breaks and hours already worked, even if your shift ends after midnight.",
+      },
+      es: {
+        name: "Calculadora de hora de salida",
+        description:
+          "Calcula a qué hora salir tras una jornada de 8 horas o una semana de 40 horas. Incluye pausas no pagadas y horas ya trabajadas, incluso si el turno termina después de medianoche.",
+      },
+      fr: {
+        name: "Calculateur d’heure de départ",
+        description:
+          "Calculez votre heure de départ après 8 heures de travail ou une semaine de 40 heures, en tenant compte des pauses non payées et des heures déjà travaillées, même après minuit.",
+      },
+      he: {
+        name: "מחשבון שעת סיום עבודה",
+        description:
+          "גלו מתי לסיים משמרת של 8 שעות או שבוע עבודה של 40 שעות. אפשר לכלול הפסקות ללא תשלום ושעות שכבר עבדתם, גם כשהמשמרת מסתיימת אחרי חצות.",
+      },
+      hi: {
+        name: "काम खत्म करने का समय कैलकुलेटर",
+        description:
+          "8 घंटे की शिफ्ट या 40 घंटे के कार्य सप्ताह के लिए काम खत्म करने का समय जानें। अवैतनिक ब्रेक और पहले काम किए घंटे जोड़ें, भले ही शिफ्ट आधी रात के बाद खत्म हो।",
+      },
+      id: {
+        name: "Kalkulator Jam Pulang Kerja",
+        description:
+          "Hitung jam pulang untuk kerja 8 jam atau 40 jam seminggu, termasuk istirahat tidak dibayar, jam yang sudah dikerjakan, dan sif lintas tengah malam.",
+      },
+      it: {
+        name: "Calcolatore dell’orario di uscita",
+        description:
+          "Calcola a che ora uscire dopo 8 ore di lavoro o una settimana di 40 ore. Includi le pause non pagate e le ore già lavorate, anche se il turno termina dopo mezzanotte.",
+      },
+      ja: {
+        name: "退勤時間計算機",
+        description:
+          "8時間勤務や週40時間勤務の退勤時刻を計算。無給休憩、勤務済み時間、日付をまたぐシフトにも対応。",
+      },
+      ko: {
+        name: "퇴근 시간 계산기",
+        description:
+          "8시간 근무 또는 주 40시간 근무 후 퇴근 시간을 계산하세요. 무급 휴게시간, 이미 근무한 시간과 야간 근무도 반영합니다.",
+      },
+      ms: {
+        name: "Kalkulator Waktu Pulang Kerja",
+        description:
+          "Kira waktu pulang selepas bekerja 8 jam atau 40 jam seminggu, termasuk rehat tanpa gaji, jam yang sudah bekerja dan syif merentas tengah malam.",
+      },
+      nl: {
+        name: "Eindtijd werk berekenen",
+        description:
+          "Bereken hoe laat je klaar bent na 8 werkuren of een werkweek van 40 uur. Houd rekening met onbetaalde pauzes en al gewerkte uren, ook als je dienst na middernacht eindigt.",
+      },
+      no: {
+        name: "Beregn sluttid for arbeidsdagen",
+        description:
+          "Beregn når du kan gå etter 8 arbeidstimer eller en arbeidsuke på 40 timer. Ta med ubetalte pauser og timer du allerede har jobbet, også når vakten slutter etter midnatt.",
+      },
+      pl: {
+        name: "Kalkulator godziny zakończenia pracy",
+        description:
+          "Sprawdź, o której zakończyć 8-godzinną zmianę lub 40-godzinny tydzień pracy. Uwzględnij bezpłatne przerwy i przepracowane godziny, także gdy zmiana kończy się po północy.",
+      },
+      pt: {
+        name: "Calculadora de horário de saída",
+        description:
+          "Calcule a que horas sair após uma jornada de 8 horas ou uma semana de 40 horas. Inclua pausas não pagas e horas já trabalhadas, mesmo quando o turno termina depois da meia-noite.",
+      },
+      ru: {
+        name: "Калькулятор времени окончания работы",
+        description:
+          "Узнайте, когда закончить 8-часовую смену или 40-часовую рабочую неделю. Учитывайте неоплачиваемые перерывы и отработанные часы, даже если смена заканчивается после полуночи.",
+      },
+      sv: {
+        name: "Beräkna sluttid för arbetspasset",
+        description:
+          "Beräkna när du kan sluta efter 8 timmars arbete eller en arbetsvecka på 40 timmar. Ta med obetalda raster och redan arbetade timmar, även om passet slutar efter midnatt.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาเลิกงาน",
+        description:
+          "คำนวณเวลาเลิกงานสำหรับการทำงาน 8 ชั่วโมงหรือ 40 ชั่วโมงต่อสัปดาห์ รวมเวลาพักไม่รับค่าจ้าง ชั่วโมงที่ทำแล้ว และกะข้ามคืน",
+      },
+      tr: {
+        name: "İşten Çıkış Saati Hesaplama",
+        description:
+          "8 saatlik vardiya veya 40 saatlik çalışma haftası için işten çıkış saatinizi bulun. Vardiya gece yarısından sonra bitse bile ücretsiz molaları ve önceden çalışılan saatleri hesaba katın.",
+      },
+      vi: {
+        name: "Công cụ tính giờ tan làm",
+        description:
+          "Tính giờ tan làm sau ca 8 tiếng hoặc tuần 40 tiếng, có tính thời gian nghỉ không lương, số giờ đã làm và ca qua đêm.",
+      },
+      "zh-CN": {
+        name: "下班时间计算器",
+        description:
+          "计算工作 8 小时或每周 40 小时的下班时间，支持无薪休息、已工作时长和跨夜班次。",
+      },
+      "zh-TW": {
+        name: "下班時間計算機",
+        description:
+          "計算工作 8 小時或每週 40 小時的下班時間，支援無薪休息、已工作時數和跨夜班次。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: [
+      "work-hours-calculator",
+      "time-to-decimal-converter",
+      "time-diff-calculator",
+      "overtime-pay-calculator",
+    ],
   },
   "code-minifier": {
     slug: "code-minifier",
@@ -371846,6 +372264,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["craft-pattern-design"],
+  },
+  "quilt-sashing-calculator": {
+    slug: "quilt-sashing-calculator",
+    category: "math",
+    icon: "scissors",
+    tags: [
+      "quilt sashing calculator",
+      "cornerstones",
+      "patchwork",
+      "quilt blocks",
+      "fabric yardage",
+      "width of fabric",
+      "WOF",
+      "seam allowance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الشرائط الفاصلة بين وحدات اللحاف",
+        description:
+          "احسب كمية القماش للشرائط الفاصلة ومربعات التقاطع في اللحاف المرقّع. عاين التوزيع والمقاس النهائي ونزّل قائمة القص شاملة بدلات الخياطة.",
+      },
+      de: {
+        name: "Zwischenstreifen für Quilts berechnen",
+        description:
+          "Berechne den Stoffbedarf für Zwischenstreifen und Eckquadrate im Quilt. Prüfe die Anordnung und die fertige Größe und lade die Zuschnittliste mit Nahtzugaben herunter.",
+      },
+      en: {
+        name: "Quilt Sashing Calculator",
+        description:
+          "Calculate fabric for quilt sashing and cornerstones. Preview the layout, check the finished quilt size and download a cutting list with seam allowances.",
+      },
+      es: {
+        name: "Calculadora de tiras de separación para quilts",
+        description:
+          "Calcula la tela para las tiras de separación y los cuadrados de unión. Revisa el diseño y el tamaño final del quilt y descarga la lista de cortes con márgenes de costura.",
+      },
+      fr: {
+        name: "Calculateur de bandes intermédiaires pour quilt",
+        description:
+          "Calculez le métrage des bandes intermédiaires et des carrés de jonction. Vérifiez le plan et les dimensions finies du quilt, puis téléchargez la liste de coupe, marges comprises.",
+      },
+      he: {
+        name: "מחשבון רצועות הפרדה לשמיכת טלאים",
+        description:
+          "חשבו כמה בד צריך לרצועות ההפרדה בין הבלוקים ולריבועים במפגשים. בדקו את הפריסה ואת מידות השמיכה המוכנה והורידו רשימת גזירה הכוללת קצבאות תפר.",
+      },
+      hi: {
+        name: "क्विल्ट सैशिंग कैलकुलेटर",
+        description:
+          "क्विल्ट के ब्लॉक के बीच की पट्टियों और उनके मिलान पर लगने वाले चौकोर टुकड़ों के लिए कपड़ा निकालें। लेआउट और तैयार माप देखें। सिलाई के मार्जिन समेत कटाई की सूची डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Sashing Quilt",
+        description:
+          "Hitung kebutuhan kain untuk strip pemisah blok quilt dan kotak di persilangannya. Lihat tata letak, periksa ukuran jadi, lalu unduh daftar potong lengkap dengan kampuh.",
+      },
+      it: {
+        name: "Calcolatore delle strisce di separazione per quilt",
+        description:
+          "Calcola il tessuto per le strisce di separazione e i quadrati di raccordo. Controlla lo schema e le dimensioni finite del quilt e scarica la lista di taglio con i margini di cucitura.",
+      },
+      ja: {
+        name: "キルトのラティス用尺計算",
+        description:
+          "パッチワークのブロックをつなぐラティスと交点の正方形に必要な用尺を計算。配置と仕上がり寸法を確認し、縫い代込みの裁断表をダウンロードできます。",
+      },
+      ko: {
+        name: "퀼트 새싱 원단 계산기",
+        description:
+          "퀼트 블록 사이에 넣는 새싱과 교차점의 코너스톤에 필요한 원단을 계산하세요. 배치와 완성 크기를 확인하고 시접이 포함된 재단표를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Jalur Pemisah Kuilt",
+        description:
+          "Kira keperluan kain untuk jalur pemisah blok kuilt dan petak di persilangan. Lihat susun atur, semak saiz siap dan muat turun senarai potongan termasuk basi kelim.",
+      },
+      nl: {
+        name: "Tussenstroken voor een quilt berekenen",
+        description:
+          "Bereken hoeveel stof je nodig hebt voor tussenstroken en hoekblokjes. Bekijk de indeling en de afgewerkte maat van je quilt en download de snijlijst inclusief naadtoeslag.",
+      },
+      no: {
+        name: "Beregn mellomremser til quilt",
+        description:
+          "Beregn stoffbehovet til mellomremser og hjørneruter. Se hvordan quilten blir, sjekk ferdige mål og last ned en skjæreliste med sømmonn.",
+      },
+      pl: {
+        name: "Kalkulator pasków między blokami quiltu",
+        description:
+          "Oblicz ilość tkaniny na paski rozdzielające bloki patchworkowe i kwadraty na ich skrzyżowaniach. Sprawdź układ i gotowe wymiary quiltu. Pobierz listę krojenia z zapasami na szwy.",
+      },
+      pt: {
+        name: "Calculadora de faixas entre blocos de patchwork",
+        description:
+          "Calcule o tecido para as faixas entre blocos e os quadrados de união. Confira o desenho e o tamanho final do quilt e baixe a lista de cortes com margens de costura.",
+      },
+      ru: {
+        name: "Калькулятор разделительных полос для квилта",
+        description:
+          "Рассчитайте расход ткани на полосы между блоками квилта и квадраты на их пересечениях. Проверьте схему и готовый размер, скачайте список деталей с припусками на швы.",
+      },
+      sv: {
+        name: "Beräkna mellanremsor till en quilt",
+        description:
+          "Beräkna tygåtgången för mellanremsor och hörnrutor. Granska placeringen, kontrollera quiltens färdiga mått och ladda ner en skärlista med sömsmån.",
+      },
+      th: {
+        name: "เครื่องคำนวณผ้าคั่นบล็อกควิลต์",
+        description:
+          "คำนวณผ้าที่ใช้ทำแถบคั่นบล็อกและสี่เหลี่ยมจัตุรัสตรงจุดตัด ดูแบบและขนาดควิลต์สำเร็จ พร้อมดาวน์โหลดรายการตัดที่รวมเผื่อตะเข็บแล้ว",
+      },
+      tr: {
+        name: "Kırkyama Ara Şerit Hesaplayıcı",
+        description:
+          "Kırkyama blokları arasındaki şeritler ve kesişim kareleri için gereken kumaşı hesaplayın. Yerleşimi ve bitmiş ölçüleri kontrol edin, dikiş paylı kesim listesini indirin.",
+      },
+      vi: {
+        name: "Công cụ tính vải may dải ngăn khối chăn ghép",
+        description:
+          "Tính lượng vải may dải ngăn giữa các khối và ô vuông tại giao điểm. Xem bố cục, kiểm tra kích thước chăn thành phẩm và tải bảng cắt đã tính phần chừa may.",
+      },
+      "zh-CN": {
+        name: "拼布被间隔条用量计算器",
+        description:
+          "计算拼布被间隔条和交点小方块的用布量。预览拼块布局，核对成品尺寸，下载已含缝份的裁剪清单。",
+      },
+      "zh-TW": {
+        name: "拼布被間隔條用量計算器",
+        description:
+          "試算拼布被間隔條和交叉處小方塊的用布量。預覽布塊配置、確認完成尺寸，並下載含縫份的裁切清單。",
+      },
+    },
+    relatedTools: [
+      "quilt-layout-designer",
+      "quilt-border-calculator",
+      "quilt-backing-calculator",
+      "quilt-binding-calculator",
+    ],
   },
   "quote-image-maker": {
     slug: "quote-image-maker",

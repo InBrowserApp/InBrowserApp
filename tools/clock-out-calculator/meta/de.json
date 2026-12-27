@@ -1,0 +1,4 @@
+{
+  "name": "Feierabend-Rechner",
+  "description": "Berechnen Sie, wann Sie nach 8 Arbeitsstunden oder einer 40-Stunden-Woche Feierabend haben. Berücksichtigen Sie unbezahlte Pausen und bereits geleistete Stunden, auch bei Schichtende nach Mitternacht."
+}

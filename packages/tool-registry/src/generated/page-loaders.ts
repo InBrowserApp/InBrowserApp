@@ -342,6 +342,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/classroom-seating-chart-maker/page"),
   "clear-notebook-outputs": () => import("@tool/clear-notebook-outputs/page"),
   "click-speed-test": () => import("@tool/click-speed-test/page"),
+  "clock-out-calculator": () => import("@tool/clock-out-calculator/page"),
   "code-minifier": () => import("@tool/code-minifier/page"),
   "code-screenshot-generator": () =>
     import("@tool/code-screenshot-generator/page"),
@@ -1513,6 +1514,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/quilt-binding-calculator/page"),
   "quilt-border-calculator": () => import("@tool/quilt-border-calculator/page"),
   "quilt-layout-designer": () => import("@tool/quilt-layout-designer/page"),
+  "quilt-sashing-calculator": () =>
+    import("@tool/quilt-sashing-calculator/page"),
   "quote-image-maker": () => import("@tool/quote-image-maker/page"),
   "race-time-predictor": () => import("@tool/race-time-predictor/page"),
   "radar-chart-maker": () => import("@tool/radar-chart-maker/page"),

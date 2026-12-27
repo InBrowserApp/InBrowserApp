@@ -1268,6 +1268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "click-speed-test",
   },
   {
+    category: "time",
+    name: "İşten Çıkış Saati Hesaplama",
+    slug: "clock-out-calculator",
+  },
+  {
     category: "developer",
     name: "HTML, CSS ve JavaScript Küçültme Aracı",
     slug: "code-minifier",
@@ -5811,6 +5816,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Kırkyama yorgan düzeni tasarım aracı",
     slug: "quilt-layout-designer",
+  },
+  {
+    category: "math",
+    name: "Kırkyama Ara Şerit Hesaplayıcı",
+    slug: "quilt-sashing-calculator",
   },
   {
     category: "image",

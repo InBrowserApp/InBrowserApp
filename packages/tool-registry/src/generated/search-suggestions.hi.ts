@@ -1268,6 +1268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "click-speed-test",
   },
   {
+    category: "time",
+    name: "काम खत्म करने का समय कैलकुलेटर",
+    slug: "clock-out-calculator",
+  },
+  {
     category: "developer",
     name: "HTML, CSS और JavaScript मिनिफ़ायर",
     slug: "code-minifier",
@@ -5811,6 +5816,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "पैचवर्क रजाई लेआउट डिज़ाइनर",
     slug: "quilt-layout-designer",
+  },
+  {
+    category: "math",
+    name: "क्विल्ट सैशिंग कैलकुलेटर",
+    slug: "quilt-sashing-calculator",
   },
   {
     category: "image",

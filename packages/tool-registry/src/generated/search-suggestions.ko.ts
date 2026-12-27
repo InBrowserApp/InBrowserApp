@@ -1268,6 +1268,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "click-speed-test",
   },
   {
+    category: "time",
+    name: "퇴근 시간 계산기",
+    slug: "clock-out-calculator",
+  },
+  {
     category: "developer",
     name: "HTML, CSS 및 JavaScript 압축기",
     slug: "code-minifier",
@@ -5811,6 +5816,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "퀼트 배치 디자이너",
     slug: "quilt-layout-designer",
+  },
+  {
+    category: "math",
+    name: "퀼트 새싱 원단 계산기",
+    slug: "quilt-sashing-calculator",
   },
   {
     category: "image",
